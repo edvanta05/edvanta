@@ -210,13 +210,14 @@ export default function SiteHeader() {
               );
             })}
           </nav>
-          <nav aria-label="Edvanta" className="ml-auto flex shrink-0 items-center gap-3 sm:gap-5">
+          {/* Enlaces con toda la altura de la franja (40 px): área táctil de al menos 24 px (WCAG 2.5.8; auditoría 12-dic-2026). */}
+          <nav aria-label="Edvanta" className="ml-auto flex h-full shrink-0 items-stretch gap-3 sm:gap-5">
             {TOP_LINKS.map((l) => (
               <Link
                 key={l.to}
                 to={l.to}
                 aria-current={activo(l.to) ? 'page' : undefined}
-                className={`hidden text-[13.5px] transition-colors hover:text-edvanta-blue md:inline ${activo(l.to) ? 'font-semibold text-edvanta-blue' : 'text-edvanta-muted'}`}
+                className={`hidden items-center text-[13.5px] transition-colors hover:text-edvanta-blue md:inline-flex ${activo(l.to) ? 'font-semibold text-edvanta-blue' : 'text-edvanta-muted'}`}
               >
                 {l.label}
               </Link>
@@ -224,7 +225,7 @@ export default function SiteHeader() {
             <Link
               to="/aula"
               onClick={() => trackEvent('nav_click', { item: 'aula_virtual' })}
-              className="inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-edvanta-blue transition-colors hover:text-edvanta-teal"
+              className="inline-flex min-w-6 items-center gap-1.5 text-[13.5px] font-semibold text-edvanta-blue transition-colors hover:text-edvanta-teal"
             >
               <MonitorPlay className="h-4 w-4" aria-hidden="true" />
               <span className="hidden sm:inline">Aula virtual</span>

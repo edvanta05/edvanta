@@ -56,6 +56,7 @@ export default function StudyTools({ slug }) {
     <div className="mt-8 border-t border-gray-200 pt-6">
       <div className="flex flex-wrap items-center gap-2 mb-4">
         <button
+          type="button"
           onClick={toggleHighlight}
           className="inline-flex items-center gap-1.5 px-4 py-2 bg-edvanta-light hover:bg-edvanta-soft text-edvanta-blue text-xs font-semibold rounded-full border border-edvanta-border transition-colors"
         >
@@ -65,20 +66,24 @@ export default function StudyTools({ slug }) {
           Subrayar selección
         </button>
         <button
+          type="button"
+          aria-expanded={showHighlights}
           onClick={() => setShowHighlights(!showHighlights)}
           className={`inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold rounded-full border transition-colors ${
             showHighlights ? 'bg-edvanta-light text-edvanta-blue border-edvanta-blue/40' : 'bg-white text-gray-600 border-gray-200 hover:bg-gray-50'
           }`}
         >
-          📌 Subrayado ({highlights.length})
+          Subrayado ({highlights.length})
         </button>
         <button
+          type="button"
+          aria-expanded={showNotes}
           onClick={() => setShowNotes(!showNotes)}
           className={`inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold rounded-full border transition-colors ${
             showNotes ? 'bg-teal-100 text-edvanta-tealdark border-edvanta-teal' : 'bg-white text-gray-600 border-gray-200 hover:bg-gray-50'
           }`}
         >
-          📝 Notas ({notes.length})
+          Notas ({notes.length})
         </button>
       </div>
 
