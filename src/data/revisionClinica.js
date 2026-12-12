@@ -677,7 +677,7 @@ const LIMPIADOS_POR_KARLA_2026_12_08 = [
 
 /**
  * 12 de diciembre de 2026: Karla aprobó por escrito («Revisado y aprobado»)
- * el lote 1 de artículos FST redactados a fondo, después de ver las
+ * los lotes 1 y 2 de artículos redactados a fondo, después de ver las
  * afirmaciones con su fuente: ficha técnica y prospecto de Eutirox (AEMPS,
  * CIMA), MedlinePlus en español (levotiroxina), American Thyroid Association
  * (Thyroid Hormone Treatment y Thyroid Function Tests) y Punto Azul.
@@ -691,6 +691,13 @@ const REVISADOS_POR_KARLA_2026_12_12 = [
   'levotiroxina-y-antiacidos',
   'como-guardar-levotiroxina',
   'tsh-y-t4-libre',
+  // Lote 2, aprobado el mismo día («Sí, apruebo») con sus fuentes: NIDDK
+  // (gastritis, dispepsia y estreñimiento) y ATA (Hypothyroidism, CAM,
+  // Thyroid Surgery y Post Operative Expectations).
+  'dieta-para-la-gastritis',
+  'alimentacion-e-hipotiroidismo',
+  'fibra-y-estrenimiento-hipotiroidismo',
+  'cansancio-despues-de-tiroidectomia',
 ];
 
 export const REVISION_CLINICA = Object.fromEntries([
