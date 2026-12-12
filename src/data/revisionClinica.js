@@ -698,6 +698,14 @@ const REVISADOS_POR_KARLA_2026_12_12 = [
   'alimentacion-e-hipotiroidismo',
   'fibra-y-estrenimiento-hipotiroidismo',
   'cansancio-despues-de-tiroidectomia',
+  // Lote 3, aprobado el mismo día («Sí, apruebo») con sus fuentes: EMA y CUM
+  // (Deanxit), INVIMA e ICH (CTD), FDA e INVIMA (Rx7), NIDDK, ATA y CIMA
+  // (estreñimiento), Mayo Clinic y NIAMS (ácido úrico), ATA, CIMA y NHLBI
+  // (insomnio). También aprobó las 3 noticias del lote (Deanxit, CTD y Rx7),
+  // que no van en este registro porque no son artículos de salud.
+  'estrenimiento-e-hipotiroidismo',
+  'dieta-para-el-acido-urico',
+  'insomnio-y-tiroides',
 ];
 
 export const REVISION_CLINICA = Object.fromEntries([
