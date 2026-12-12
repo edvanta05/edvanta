@@ -47,7 +47,7 @@ robots: "index, follow"
 
 La levotiroxina es una molécula que se absorbe en el intestino delgado, y ese paso es más delicado de lo que parece. Cuando en el mismo momento llegan iones de hierro o de calcio, una parte de la hormona se une a ellos y forma complejos que el intestino no absorbe. Esa fracción simplemente se elimina.
 
-El resultado no se nota al día siguiente. Se nota semanas después, cuando la TSH sube y aparecen otra vez el cansancio, el frío o la piel seca, aunque nunca hayas olvidado una pastilla. Por eso, en consulta, cuando alguien me dice «tomo la levotiroxina juiciosamente y la TSH no baja», una de mis primeras preguntas es qué más toma por la mañana.
+El resultado no se nota al día siguiente. Se nota semanas después, cuando la TSH sube y aparecen otra vez el cansancio, el frío o la piel seca, aunque nunca hayas olvidado una pastilla. Por eso, cuando alguien dice «tomo la levotiroxina juiciosamente y la TSH no baja», una de las primeras preguntas que vale la pena hacer es qué más toma por la mañana.
 
 La ficha técnica lo explica así: los fármacos con aluminio, hierro y sales de calcio pueden reducir el efecto de la levotiroxina, y por eso la levotiroxina debe administrarse como mínimo 2 horas antes que ellos [1].
 
@@ -120,7 +120,7 @@ La ficha técnica indica que la TSH es el parámetro más fiable para vigilar el
 
 Para entender tus resultados, lee [qué significan la TSH y la T4 libre](/articulos/tsh-y-t4-libre). Si quieres aprender a manejar tu tratamiento paso a paso, el [curso de autocuidado de la tiroides](/curso-de-autocuidado-de-la-tiroides) dedica una clase a la levotiroxina y sus interacciones.
 
-## Errores frecuentes que veo en consulta
+## Errores frecuentes
 
 - **Tomar todo junto «para no olvidar».** Es comprensible, pero es justamente lo que hace que la dosis rinda menos.
 - **Suspender el calcio por miedo a la interacción.** El calcio formulado después de una cirugía de tiroides es necesario; se separa, no se elimina.
