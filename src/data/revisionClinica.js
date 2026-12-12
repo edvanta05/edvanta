@@ -675,6 +675,24 @@ const LIMPIADOS_POR_KARLA_2026_12_08 = [
   'trimetoprim-sulfametoxazol-para-que-sirve',
 ];
 
+/**
+ * 12 de diciembre de 2026: Karla aprobó por escrito («Revisado y aprobado»)
+ * el lote 1 de artículos FST redactados a fondo, después de ver las
+ * afirmaciones con su fuente: ficha técnica y prospecto de Eutirox (AEMPS,
+ * CIMA), MedlinePlus en español (levotiroxina), American Thyroid Association
+ * (Thyroid Hormone Treatment y Thyroid Function Tests) y Punto Azul.
+ * Reemplaza la fecha de su revisión anterior (9-nov).
+ */
+const KARLA_2026_12_12 = { ...KARLA_2026_11_09, reviewedAt: '2026-12-12' };
+
+const REVISADOS_POR_KARLA_2026_12_12 = [
+  'levotiroxina-hierro-calcio',
+  'olvide-tomar-levotiroxina',
+  'levotiroxina-y-antiacidos',
+  'como-guardar-levotiroxina',
+  'tsh-y-t4-libre',
+];
+
 export const REVISION_CLINICA = Object.fromEntries([
   ...REVISADOS_POR_KARLA_2026_11_09.map((slug) => [slug, KARLA_2026_11_09]),
   ...REVISADOS_POR_KARLA_2026_11_12.map((slug) => [slug, KARLA_2026_11_12]),
@@ -690,6 +708,7 @@ export const REVISION_CLINICA = Object.fromEntries([
   ...REVISADOS_POR_KARLA_2026_12_06.map((slug) => [slug, KARLA_2026_12_06]),
   ...REVISADOS_POR_KARLA_2026_12_07.map((slug) => [slug, KARLA_2026_12_07]),
   ...LIMPIADOS_POR_KARLA_2026_12_08.map((slug) => [slug, KARLA_2026_12_08]),
+  ...REVISADOS_POR_KARLA_2026_12_12.map((slug) => [slug, KARLA_2026_12_12]),
 ]);
 
 /**
