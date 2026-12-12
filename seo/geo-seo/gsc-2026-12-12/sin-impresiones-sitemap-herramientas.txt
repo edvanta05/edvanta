@@ -1,0 +1,2 @@
+/herramientas/analizador-ats-de-hoja-de-vida
+/herramientas/perfil-profesional-para-empresas

@@ -5,6 +5,7 @@
  * Son resúmenes educativos, sin dosis ni promesas de cura. Se indexan
  * solo después de la revisión clínica (REVISION_BIBLIOTECA).
  */
+import { estaPodada } from '../seo/podaPorRendimiento.js';
 
 const raw = `
 manzanilla|Manzanilla|planta|Se usa tradicionalmente para molestias digestivas leves, nerviosismo y como ayuda para dormir.|Alergia a la familia de las margaritas; puede interactuar con anticoagulantes.|Evidencia limitada y de baja calidad para la mayoría de usos.
@@ -229,7 +230,8 @@ export const REVISION_BIBLIOTECA = Object.fromEntries(
   }]),
 );
 export const articuloRevisado = (slug) => Boolean(REVISION_BIBLIOTECA[slug]);
-export const robotsDeArticuloSalud = (slug) => (articuloRevisado(slug) ? 'index,follow' : 'noindex,follow');
+// Poda por rendimiento (12-dic-2026): cero impresiones y ficha delgada → fuera del índice.
+export const robotsDeArticuloSalud = (slug) => (articuloRevisado(slug) && !estaPodada(`/salud/${slug}`) ? 'index,follow' : 'noindex,follow');
 
 export const CATEGORIAS_SALUD = {
   planta: 'Plantas medicinales',

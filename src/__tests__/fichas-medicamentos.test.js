@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { FICHAS, META_FICHAS, REVISION_FICHAS, fichaPorSlug, robotsDeFicha } from '../data/medicamentos/fichas.js';
+import { estaPodada } from '../data/seo/podaPorRendimiento.js';
 
 describe('fichas de medicamentos', () => {
   it('tiene 100 fichas con slug único', () => {
@@ -21,6 +22,7 @@ describe('fichas de medicamentos', () => {
 
   it('las 100 fichas están revisadas y se indexan', () => {
     expect(Object.keys(REVISION_FICHAS)).toHaveLength(100);
-    for (const f of FICHAS) expect(robotsDeFicha(f.slug)).toBe('index,follow');
+    // Se indexan las que no salieron por la poda del 12-dic.
+    for (const f of FICHAS) expect(robotsDeFicha(f.slug)).toBe(estaPodada(`/medicamentos/${f.slug}`) ? 'noindex,follow' : 'index,follow');
   });
 });

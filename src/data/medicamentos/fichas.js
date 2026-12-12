@@ -1,4 +1,5 @@
 import { LINKEDIN_URL } from '../../config/links.js';
+import { estaPodada } from '../seo/podaPorRendimiento.js';
 
 /**
  * Fichas rápidas de medicamentos para pacientes.
@@ -231,7 +232,8 @@ export const REVISION_FICHAS = {
   'aripiprazol': { revisor: 'Karla Hernández, Química Farmacéutica', revisorUrl: LINKEDIN_URL, reviewedAt: '2026-11-18' },
 };
 export const fichaRevisada = (slug) => Boolean(REVISION_FICHAS[slug]);
-export const robotsDeFicha = (slug) => (fichaRevisada(slug) ? 'index,follow' : 'noindex,follow');
+// Poda por rendimiento (12-dic-2026): cero impresiones y ficha delgada → fuera del índice.
+export const robotsDeFicha = (slug) => (fichaRevisada(slug) && !estaPodada(`/medicamentos/${slug}`) ? 'index,follow' : 'noindex,follow');
 
 export const META_FICHAS = {
   titulo: 'Fichas de medicamentos para pacientes | Edvanta',

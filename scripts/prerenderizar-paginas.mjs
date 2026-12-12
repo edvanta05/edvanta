@@ -52,6 +52,7 @@ const {
 } = await importar('scripts/lib/contenido-grafo-profesional.mjs');
 const { cargarCatalogoDeCursos, contenidoCatalogo } = await importar('scripts/lib/contenido-catalogo.mjs');
 const { baseDeApi } = await importar('scripts/lib/base-de-api.mjs');
+const { estaPodada } = await importar('src/data/seo/podaPorRendimiento.js');
 const articulosPacientes = articulosParaPacientes(articulos, 30);
 
 const plantilla = readFileSync(path.join(dist, 'index.html'), 'utf8');
@@ -79,6 +80,8 @@ function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edva
     .replace(/(<meta name="twitter:title" content=")[^"]*(")/, `$1${t}$2`)
     .replace(/(<meta name="twitter:description" content=")[^"]*(")/, `$1${d}$2`)
     .replace(/(<meta name="twitter:image" content=")[^"]*(")/, `$1${imagen}$2`);
+  // Poda por rendimiento (12-dic-2026): cero impresiones y página delgada → noindex.
+  if (estaPodada(canonical)) robots = 'noindex,follow';
   if (robots) {
     html = html.replace(/<meta name="robots"[^>]*>/, `<meta name="robots" content="${esc(robots)}" />`);
   }

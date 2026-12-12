@@ -1,0 +1,681 @@
+/casos-clinicos	1979	
+/casos-clinicos/acv-isquemico	1060	2026-11-18
+/casos-clinicos/anafilaxia	1084	2026-11-17
+/casos-clinicos/anemia-ferropenica	999	2026-11-17
+/casos-clinicos/angina-estable	1269	2026-11-17
+/casos-clinicos/ansiedad	1151	2026-11-17
+/casos-clinicos/anticoagulacion-con-warfarina	1354	2026-11-17
+/casos-clinicos/apnea-del-sueno	1024	2026-11-18
+/casos-clinicos/artritis-reumatoide	1049	2026-11-17
+/casos-clinicos/artrosis	1156	2026-11-17
+/casos-clinicos/asma	1334	2026-11-17
+/casos-clinicos/bronquiolitis	1007	2026-11-18
+/casos-clinicos/calculos-renales	1069	2026-11-18
+/casos-clinicos/celulitis	1003	2026-11-17
+/casos-clinicos/cetoacidosis-diabetica	1176	2026-11-17
+/casos-clinicos/cirrosis	919	2026-11-18
+/casos-clinicos/crisis-hipertensiva	1403	2026-11-17
+/casos-clinicos/dengue	1019	2026-11-18
+/casos-clinicos/depresion	1265	2026-11-17
+/casos-clinicos/diabetes-gestacional	1138	2026-11-18
+/casos-clinicos/diabetes-tipo-1	1389	2026-11-17
+/casos-clinicos/diarrea-aguda	1061	2026-11-17
+/casos-clinicos/dislipidemia	1455	2026-11-17
+/casos-clinicos/embolia-pulmonar	1105	2026-11-18
+/casos-clinicos/enfermedad-renal-cronica	1262	2026-11-17
+/casos-clinicos/epilepsia	1206	2026-11-17
+/casos-clinicos/epoc	1176	2026-11-17
+/casos-clinicos/esquizofrenia	1042	2026-11-17
+/casos-clinicos/estrenimiento	1110	2026-11-17
+/casos-clinicos/faringoamigdalitis	1107	2026-11-17
+/casos-clinicos/fibrilacion-auricular	1480	2026-11-17
+/casos-clinicos/gota	1145	2026-11-17
+/casos-clinicos/hepatitis-c	1015	2026-11-18
+/casos-clinicos/herpes-zoster	1127	2026-11-17
+/casos-clinicos/hipertiroidismo	1147	2026-11-17
+/casos-clinicos/hipotiroidismo	1300	2026-11-17
+/casos-clinicos/infeccion-urinaria	1243	2026-11-17
+/casos-clinicos/insomnio	1160	2026-11-17
+/casos-clinicos/insuficiencia-cardiaca	1506	2026-11-17
+/casos-clinicos/insuficiencia-suprarrenal	1104	2026-11-17
+/casos-clinicos/intoxicacion-por-acetaminofen	1051	2026-11-17
+/casos-clinicos/meningitis-bacteriana	1015	2026-11-18
+/casos-clinicos/migrana	1177	2026-11-17
+/casos-clinicos/neumonia-adquirida-en-la-comunidad	1234	2026-11-17
+/casos-clinicos/obesidad	1410	2026-11-17
+/casos-clinicos/osteoporosis	1186	2026-11-17
+/casos-clinicos/otitis-media-aguda	1148	2026-11-17
+/casos-clinicos/pancreatitis-aguda	975	2026-11-18
+/casos-clinicos/parkinson	1122	2026-11-17
+/casos-clinicos/pielonefritis	1177	2026-11-17
+/casos-clinicos/preeclampsia	1311	2026-11-17
+/casos-clinicos/rinitis-alergica	1131	2026-11-17
+/casos-clinicos/sepsis	989	2026-11-18
+/casos-clinicos/sindrome-coronario-agudo	1250	2026-11-18
+/casos-clinicos/sindrome-de-intestino-irritable	1103	2026-11-17
+/casos-clinicos/sindrome-metabolico	1058	2026-11-18
+/casos-clinicos/sinusitis-aguda	1064	2026-11-18
+/casos-clinicos/trombosis-venosa-profunda	1156	2026-11-18
+/casos-clinicos/tuberculosis	1138	2026-11-17
+/casos-clinicos/vaginosis-bacteriana	1157	2026-11-17
+/comunidades	937	
+/comunidades/ansiedad-e-insomnio	706	
+/comunidades/artrosis-y-dolor-cronico	714	
+/comunidades/asma	662	
+/comunidades/calculos-renales	655	
+/comunidades/colesterol-alto	678	
+/comunidades/colon-irritable	616	
+/comunidades/diabetes-tipo-2	796	
+/comunidades/enfermedad-renal-cronica	682	
+/comunidades/epoc	602	
+/comunidades/estrenimiento	606	
+/comunidades/fibrilacion-auricular	631	
+/comunidades/gastritis-y-reflujo	651	
+/comunidades/gota-y-acido-urico	656	
+/comunidades/higado-graso	597	
+/comunidades/hipertension-arterial	808	
+/comunidades/infeccion-urinaria	650	
+/comunidades/insuficiencia-cardiaca	655	
+/comunidades/migrana	609	
+/comunidades/obesidad	770	
+/comunidades/osteoporosis-y-menopausia	638	
+/comunidades/piel-y-dermatologia	668	
+/comunidades/salud-mental	705	
+/comunidades/tiroides	824	
+/enfermedades/hashimoto	860	
+/enfermedades/hipertiroidismo	815	
+/enfermedades/hipotiroidismo	1035	
+/enfermedades/levotiroxina	997	
+/enfermedades/nodulos-tiroideos	762	
+/enfermedades/salud-metabolica	882	
+/enfermedades/vivir-sin-tiroides	861	
+/examenes	614	
+/examenes/examen-avanzado-de-antibacterianos	1118	
+/examenes/examen-avanzado-de-asma	1120	
+/examenes/examen-avanzado-de-asma-y-epoc	1091	
+/examenes/examen-avanzado-de-cardiologia-aguda	1099	
+/examenes/examen-avanzado-de-diabetes	1217	
+/examenes/examen-avanzado-de-diabetes-y-comorbilidades	1074	
+/examenes/examen-avanzado-de-farmacologia-cardiovascular	1287	
+/examenes/examen-avanzado-de-farmacologia-oncologica	1064	
+/examenes/examen-avanzado-de-hemostasia	1136	
+/examenes/examen-avanzado-de-infecciones-bacterianas	1062	
+/examenes/examen-avanzado-de-oncologia-de-soporte	1056	
+/examenes/examen-avanzado-de-trombosis-y-anticoagulacion	992	
+/examenes/examen-de-antibioticos	936	
+/examenes/examen-de-asma-y-epoc	892	
+/examenes/examen-de-atencion-farmaceutica	1026	
+/examenes/examen-de-diabetes-tipo-2	918	
+/examenes/examen-de-farmacologia-cardiovascular	841	
+/examenes/examen-de-insuficiencia-cardiaca	857	
+/medicamentos	782	
+/medicamentos/acarbosa	158	
+/medicamentos/acido-bempedoico	161	
+/medicamentos/acido-ursodesoxicolico	158	
+/medicamentos/amiodarona	161	
+/medicamentos/beclometasona	161	
+/medicamentos/bisoprolol	157	
+/medicamentos/budesonida	167	
+/medicamentos/bumetanida	158	
+/medicamentos/cefuroxima	171	
+/medicamentos/citalopram	158	
+/medicamentos/clonidina	167	
+/medicamentos/clortalidona	150	
+/medicamentos/colistina	160	
+/medicamentos/dexketoprofeno	169	
+/medicamentos/digoxina	168	
+/medicamentos/diltiazem	162	
+/medicamentos/doxazosina	153	
+/medicamentos/dulaglutida	170	
+/medicamentos/dupilumab	161	
+/medicamentos/escitalopram	155	
+/medicamentos/etofenamato	165	
+/medicamentos/famotidina	152	
+/medicamentos/fenofibrato	160	
+/medicamentos/fluticasona	158	
+/medicamentos/formoterol	167	
+/medicamentos/gemfibrozilo	153	
+/medicamentos/glimepirida	154	
+/medicamentos/glipizida	154	
+/medicamentos/granisetron	157	
+/medicamentos/griseofulvina	161	
+/medicamentos/hidralazina	155	
+/medicamentos/indapamida	150	
+/medicamentos/insulina-aspart	169	
+/medicamentos/insulina-degludec	166	
+/medicamentos/insulina-glargina	163	
+/medicamentos/insulina-lispro	169	
+/medicamentos/insulina-nph	169	
+/medicamentos/ipratropio	159	
+/medicamentos/isosorbide	152	
+/medicamentos/ivabradina	167	
+/medicamentos/labetalol	156	
+/medicamentos/linezolid	157	
+/medicamentos/mebeverina	157	
+/medicamentos/mepolizumab	152	
+/medicamentos/mesalazina	160	
+/medicamentos/minociclina	164	
+/medicamentos/minoxidil	158	
+/medicamentos/misoprostol	162	
+/medicamentos/nebivolol	161	
+/medicamentos/nifedipino	154	
+/medicamentos/nitroglicerina	159	
+/medicamentos/omalizumab	159	
+/medicamentos/oseltamivir	160	
+/medicamentos/pantoprazol	160	
+/medicamentos/paroxetina	156	
+/medicamentos/pioglitazona	167	
+/medicamentos/piroxicam	164	
+/medicamentos/rabeprazol	160	
+/medicamentos/ranolazina	160	
+/medicamentos/rifaximina	158	
+/medicamentos/roflumilast	162	
+/medicamentos/sacubitrilo-valsartan	162	
+/medicamentos/salmeterol	167	
+/medicamentos/sucralfato	154	
+/medicamentos/sulfasalazina	158	
+/medicamentos/terbinafina	165	
+/medicamentos/tiotropio	164	
+/medicamentos/torasemida	156	
+/medicamentos/trimebutina	163	
+/medicamentos/umeclidinio	160	
+/medicamentos/verapamilo	160	
+/medicamentos/voriconazol	156	
+/salud/acai	142	
+/salud/aceite-de-coco	160	
+/salud/aceite-de-oliva	168	
+/salud/acido-borico	154	
+/salud/acido-folico	165	
+/salud/acido-hialuronico	152	
+/salud/adapaleno	139	
+/salud/agua-oxigenada	149	
+/salud/ajo	164	
+/salud/albahaca	159	
+/salud/alcachofa	151	
+/salud/alcohol-etilico	146	
+/salud/aloe-vera	165	
+/salud/aminoacidos-ramificados	146	
+/salud/anis	156	
+/salud/arandano	149	
+/salud/arginina	152	
+/salud/arnica	156	
+/salud/ashwagandha	155	
+/salud/avena	145	
+/salud/berberina	145	
+/salud/beta-alanina	148	
+/salud/biotina	166	
+/salud/boldo	154	
+/salud/buprenorfina	138	
+/salud/cabergolina	139	
+/salud/cacao	162	
+/salud/cafe	162	
+/salud/cafeina	160	
+/salud/calcio	151	
+/salud/calendula	157	
+/salud/canela	165	
+/salud/carbamazepina	136	
+/salud/cardo-mariano	155	
+/salud/carnitina	148	
+/salud/cebolla	159	
+/salud/cedron	143	
+/salud/champu-anticaspa	150	
+/salud/chancapiedra	146	
+/salud/ciclosporina	136	
+/salud/citrulina	147	
+/salud/clavo	162	
+/salud/clorhexidina	151	
+/salud/clorofila	147	
+/salud/coenzima-q10	148	
+/salud/cola-de-caballo	160	
+/salud/colageno	145	
+/salud/colina	149	
+/salud/comino	144	
+/salud/creatina	155	
+/salud/crema-hidratante	152	
+/salud/cromo	145	
+/salud/curcuma	157	
+/salud/denosumab	139	
+/salud/desodorante	148	
+/salud/donepezilo	144	
+/salud/dutasterida	138	
+/salud/electrolitos	156	
+/salud/enjuague-bucal	151	
+/salud/enzimas-digestivas	148	
+/salud/equinacea	154	
+/salud/espirulina	153	
+/salud/eucalipto	155	
+/salud/fenitoina	141	
+/salud/finasterida	140	
+/salud/fosforo	148	
+/salud/gel-antibacterial	164	
+/salud/ginkgo	158	
+/salud/ginseng	158	
+/salud/glucosamina	154	
+/salud/goji	146	
+/salud/granada	147	
+/salud/graviola	146	
+/salud/guarana	149	
+/salud/hamamelis	147	
+/salud/hierbabuena	167	
+/salud/hierro	150	
+/salud/hinojo	160	
+/salud/jabon-de-azufre	152	
+/salud/jalea-real	144	
+/salud/jengibre	164	
+/salud/lactasa	156	
+/salud/lamotrigina	135	
+/salud/laurel	151	
+/salud/lavanda	165	
+/salud/levetiracetam	138	
+/salud/levodopa-carbidopa	146	
+/salud/lidocaina	144	
+/salud/lino	149	
+/salud/litio	136	
+/salud/llanten	152	
+/salud/locion-calamina	149	
+/salud/luteina	143	
+/salud/maca	151	
+/salud/magnesio	145	
+/salud/manzanilla	165	
+/salud/melatonina	149	
+/salud/melisa	152	
+/salud/memantina	138	
+/salud/menta	182	
+/salud/metilfenidato	136	
+/salud/micofenolato	134	
+/salud/miel	154	
+/salud/mirabegron	135	
+/salud/morfina	134	
+/salud/moringa	154	
+/salud/noni	150	
+/salud/olivo	150	
+/salud/omega-3	156	
+/salud/oregano	162	
+/salud/ortiga	159	
+/salud/oxibutinina	133	
+/salud/oxicodona	133	
+/salud/parche-de-nicotina	156	
+/salud/pasiflora	142	
+/salud/pasta-dental-fluor	155	
+/salud/polen	147	
+/salud/potasio	156	
+/salud/prebioticos	142	
+/salud/probioticos	153	
+/salud/propiltiouracilo	137	
+/salud/propoloe	148	
+/salud/propranolol	142	
+/salud/protector-solar	159	
+/salud/proteina-whey	146	
+/salud/quinoa	155	
+/salud/resveratrol	140	
+/salud/risedronato	133	
+/salud/romero	161	
+/salud/sales-de-rehidratacion	157	
+/salud/salvia	150	
+/salud/sauco	148	
+/salud/selenio	148	
+/salud/sildenafilo	140	
+/salud/silimarina	140	
+/salud/sirolimus	138	
+/salud/solifenacina	134	
+/salud/suero-fisiologico	151	
+/salud/suero-oral	155	
+/salud/sumatriptan	135	
+/salud/tacrolimus	140	
+/salud/tadalafilo	143	
+/salud/te-negro	155	
+/salud/te-verde	155	
+/salud/teriparatida	134	
+/salud/tila	148	
+/salud/tomillo	153	
+/salud/topiramato	139	
+/salud/toronjil	141	
+/salud/una-de-gato	148	
+/salud/uva-ursi	153	
+/salud/valeriana	162	
+/salud/valproato	137	
+/salud/vaselina	158	
+/salud/vinagre-de-manzana	159	
+/salud/vitamina-a	167	
+/salud/vitamina-b1	158	
+/salud/vitamina-b12	162	
+/salud/vitamina-b2	158	
+/salud/vitamina-b3	168	
+/salud/vitamina-b5	166	
+/salud/vitamina-b6	161	
+/salud/vitamina-d	166	
+/salud/yodo	159	
+/salud/yodo-povidona	148	
+/salud/zeaxantina	142	
+/salud/zinc	156	
+/vademecum/abemaciclib	1681	2026-11-22
+/vademecum/abiraterona	1645	2026-11-22
+/vademecum/alergia-y-vias-respiratorias	1263	2026-11-16
+/vademecum/alopurinol	1145	2026-11-16
+/vademecum/amitriptilina	1211	2026-11-16
+/vademecum/amoxicilina	1245	2026-11-16
+/vademecum/amoxicilina-acido-clavulanico	1192	2026-11-13
+/vademecum/anastrozol	1586	2026-11-22
+/vademecum/antimicoticos-antivirales-y-antiparasitarios	1038	2026-11-16
+/vademecum/atezolizumab	1830	2026-11-22
+/vademecum/azacitidina	1547	2026-11-22
+/vademecum/betametasona	1112	2026-11-16
+/vademecum/bevacizumab	1734	2026-11-22
+/vademecum/bisacodilo	1090	2026-11-16
+/vademecum/bortezomib	1654	2026-11-22
+/vademecum/cabozantinib	1606	2026-11-22
+/vademecum/capecitabina	1716	2026-11-22
+/vademecum/carboplatino	1613	2026-11-22
+/vademecum/carfilzomib	1587	2026-11-22
+/vademecum/carvedilol	1225	2026-11-16
+/vademecum/cefalexina	1084	2026-11-13
+/vademecum/ceftriaxona	1400	2026-11-13
+/vademecum/celecoxib	1617	2026-11-16
+/vademecum/cetirizina	1198	2026-11-16
+/vademecum/cetuximab	1676	2026-11-22
+/vademecum/ciclofosfamida	1639	2026-11-22
+/vademecum/ciprofloxacino	1122	2026-11-13
+/vademecum/cisplatino	1648	2026-11-22
+/vademecum/claritromicina	1459	2026-11-13
+/vademecum/clindamicina	1125	2026-11-13
+/vademecum/clonazepam	1145	2026-11-16
+/vademecum/clorfeniramina	1135	2026-11-16
+/vademecum/daratumumab	1723	2026-11-22
+/vademecum/dasatinib	1774	2026-11-22
+/vademecum/desloratadina	954	2026-11-16
+/vademecum/diclofenaco	1612	2026-11-16
+/vademecum/dicloxacilina	1263	2026-11-13
+/vademecum/dimenhidrinato	1182	2026-11-16
+/vademecum/docetaxel	1767	2026-11-22
+/vademecum/domperidona	1247	2026-11-16
+/vademecum/doxiciclina	1205	2026-11-13
+/vademecum/doxorrubicina	1701	2026-11-22
+/vademecum/durvalumab	1833	2026-11-22
+/vademecum/enzalutamida	1765	2026-11-22
+/vademecum/espironolactona	1174	2026-11-16
+/vademecum/etoricoxib	1646	2026-11-16
+/vademecum/everolimus	1561	2026-11-22
+/vademecum/filgrastim	1567	2026-11-22
+/vademecum/finerenona	1927	2026-11-17
+/vademecum/fluorouracilo	1586	2026-11-22
+/vademecum/fosfomicina	1303	2026-11-13
+/vademecum/furosemida	1220	2026-11-16
+/vademecum/gabapentina	1280	2026-11-16
+/vademecum/gemcitabina	1512	2026-11-22
+/vademecum/gliclazida	1947	2026-11-17
+/vademecum/hidroclorotiazida	2384	2026-11-12
+/vademecum/hidroxicarbamida	1506	2026-11-22
+/vademecum/ibrutinib	1702	2026-11-22
+/vademecum/imatinib	2207	2026-11-12
+/vademecum/ipilimumab	1772	2026-11-22
+/vademecum/irinotecan	1609	2026-11-22
+/vademecum/ketoconazol	992	2026-11-16
+/vademecum/ketorolaco	1254	2026-11-16
+/vademecum/lactulosa	1143	2026-11-16
+/vademecum/lenalidomida	1741	2026-11-22
+/vademecum/lenvatinib	1551	2026-11-22
+/vademecum/letrozol	1622	2026-11-22
+/vademecum/levofloxacino	1294	2026-11-13
+/vademecum/medicamentos-para-el-aparato-digestivo	1341	2026-11-16
+/vademecum/medicamentos-para-la-diabetes-tipo-2	2188	2026-11-12
+/vademecum/medicamentos-para-la-dislipidemia	1908	2026-11-12
+/vademecum/medicamentos-para-la-enfermedad-renal-cronica	774	2026-11-17
+/vademecum/medicamentos-para-la-tiroides	606	2026-11-16
+/vademecum/meloxicam	1716	2026-11-16
+/vademecum/metocarbamol	1301	2026-11-16
+/vademecum/metoprolol	1209	2026-11-16
+/vademecum/metronidazol	1389	2026-11-13
+/vademecum/montelukast	1253	2026-11-16
+/vademecum/naproxeno	1422	2026-11-16
+/vademecum/nilotinib	1779	2026-11-22
+/vademecum/nistatina	1020	2026-11-16
+/vademecum/nitrofurantoina	1143	2026-11-13
+/vademecum/nivolumab	1884	2026-11-22
+/vademecum/olaparib	1650	2026-11-22
+/vademecum/osimertinib	1660	2026-11-22
+/vademecum/oxaliplatino	1650	2026-11-22
+/vademecum/paclitaxel	1701	2026-11-22
+/vademecum/palbociclib	1666	2026-11-22
+/vademecum/pegfilgrastim	1471	2026-11-22
+/vademecum/pembrolizumab	2069	2026-11-12
+/vademecum/pemetrexed	1553	2026-11-22
+/vademecum/penicilina-benzatinica	1312	2026-11-13
+/vademecum/pertuzumab	1680	2026-11-22
+/vademecum/pomalidomida	1624	2026-11-22
+/vademecum/prednisolona	1300	2026-11-16
+/vademecum/quetiapina	1186	2026-11-16
+/vademecum/ribociclib	1705	2026-11-22
+/vademecum/rituximab	1742	2026-11-22
+/vademecum/ruxolitinib	1604	2026-11-22
+/vademecum/salbutamol	1314	2026-11-16
+/vademecum/salud-mental-y-sistema-nervioso	1291	2026-11-16
+/vademecum/secnidazol	1363	2026-11-13
+/vademecum/sorafenib	1535	2026-11-22
+/vademecum/sunitinib	1561	2026-11-22
+/vademecum/tamoxifeno	1678	2026-11-22
+/vademecum/temozolomida	1466	2026-11-22
+/vademecum/tramadol	1395	2026-11-16
+/vademecum/trastuzumab-deruxtecan	1765	2026-11-22
+/vademecum/trimetoprim-sulfametoxazol	1146	2026-11-13
+/vademecum/valsartan	1196	2026-11-16
+/vademecum/venetoclax	1713	2026-11-22
+/academia	42	
+/academia/curso/autocuidado-de-la-tiroides	37	
+/academia/retos	36	
+/academia/retos/activa-quema	37	
+/academia/retos/core-girl	32	
+/academia/retos/dumbbell-girl	33	
+/academia/retos/full-body-girl	37	
+/academia/retos/legs-booty	37	
+/academia/retos/low-impact-girl	31	
+/academia/retos/pilates-princess	40	
+/academia/retos/soft-girl-reset	34	
+/academia/retos/strong-girl	37	
+/academia/retos/walk-glow	35	
+/alianzas	380	
+/certificaciones	24	
+/competencias	648	
+/comunidad	1088	
+/comunidad/temas	1132	
+/comunidad/temas/asuntos-regulatorios	262	
+/comunidad/temas/asuntos-regulatorios/etiquetado-y-publicidad	363	
+/comunidad/temas/asuntos-regulatorios/farmacovigilancia-en-la-practica	407	
+/comunidad/temas/asuntos-regulatorios/registro-sanitario-paso-a-paso	371	
+/comunidad/temas/asuntos-regulatorios/reporte-de-eventos-adversos	366	
+/comunidad/temas/calidad-farmaceutica	212	
+/comunidad/temas/calidad-farmaceutica/bpm-en-servicios-farmaceuticos	393	
+/comunidad/temas/calidad-farmaceutica/manejo-de-desviaciones	376	
+/comunidad/temas/calidad-farmaceutica/validacion-de-procesos	360	
+/comunidad/temas/carrera-farmaceutica	245	
+/comunidad/temas/carrera-farmaceutica/entrevista-farmaceutica	391	
+/comunidad/temas/carrera-farmaceutica/hoja-de-vida-farmaceutica	367	
+/comunidad/temas/carrera-farmaceutica/primer-empleo-farmaceutico	383	
+/comunidad/temas/comunidad-profesional	159	
+/comunidad/temas/comunidad-profesional/comunidad-de-quimicos-farmaceuticos	343	
+/comunidad/temas/comunidad-profesional/networking-farmaceutico	348	
+/comunidad/temas/educacion-para-pacientes	175	
+/comunidad/temas/educacion-para-pacientes/comunidad-de-pacientes-con-seguridad	325	
+/comunidad/temas/educacion-para-pacientes/educacion-farmaceutica-para-pacientes	338	
+/comunidad/temas/farmacia-clinica	238	
+/comunidad/temas/farmacia-clinica/atencion-farmaceutica-en-drogueria	402	
+/comunidad/temas/farmacia-clinica/conciliacion-de-medicamentos	438	
+/comunidad/temas/farmacia-clinica/seguimiento-farmacoterapeutico	424	
+/comunidad/temas/habilidades-blandas	198	
+/comunidad/temas/habilidades-blandas/comunicacion-clinica-con-pacientes	380	
+/comunidad/temas/habilidades-blandas/liderazgo-en-servicio-farmaceutico	360	
+/comunidad/temas/instituciones	210	
+/comunidad/temas/instituciones/capacitacion-en-servicio-farmaceutico-hospitalario	363	
+/comunidad/temas/instituciones/indicadores-de-formacion-en-salud	346	
+/comunidad/temas/instituciones/plan-de-capacitacion-para-equipos-de-farmacia	357	
+/comunidad/temas/marketing-farmaceutica	187	
+/comunidad/temas/marketing-farmaceutica/contenido-cientifico-para-redes	364	
+/comunidad/temas/marketing-farmaceutica/marketing-farmaceutico-responsable	339	
+/comunidad/temas/webinars-y-formacion	194	
+/comunidad/temas/webinars-y-formacion/como-aprovechar-un-webinar	355	
+/comunidad/temas/webinars-y-formacion/organizar-un-webinar-para-equipos-de-salud	343	
+/conecta	26	
+/contacto	98	
+/curso-de-operacion-segura-del-servicio-farmaceutico	37	
+/cursos/coursera	33	
+/cursos/edutin	33	
+/descargo-medico	179	
+/empleo/ofertas-para-quimicos-farmaceuticos	40	
+/empleo/plantillas-de-correo-para-recursos-humanos	33	
+/emprendimiento-farmaceutico	37	
+/empresas/almacenamiento-y-distribucion	396	
+/empresas/auxiliares-de-farmacia	498	
+/empresas/control-de-calidad	414	
+/empresas/datos-e-inteligencia-artificial	385	
+/empresas/ingenieria-y-metrologia	415	
+/empresas/investigacion-clinica	412	
+/empresas/marketing	34	
+/empresas/marketing/comunicacion-cientifica	201	
+/empresas/marketing/estrategia-y-posicionamiento	216	
+/empresas/marketing/formacion-de-equipos	194	
+/empresas/marketing/landing-pages-y-campanas	191	
+/empresas/marketing/materiales-comerciales	182	
+/empresas/produccion-y-bpm	422	
+/empresas/recluta-talento-farmaceutico	31	
+/empresas/regentes-de-farmacia	513	
+/escuelas/asuntos-regulatorios	140	
+/escuelas/marketing-y-comunicacion-farmaceutica	29	
+/escuelas/salud-y-farmacia-clinica	279	
+/fuentes	296	
+/guia/alimentacion-antiinflamatoria	337	
+/guia/aprende-a-comer-con-hipertiroidismo-y-graves	331	
+/guia/aprende-a-comer-con-hipotiroidismo	402	
+/guia/atencion-farmaceutica-hipertension-arterial	404	
+/guia/caida-del-cabello-y-tiroides	389	
+/guia/coleccion-bienestar-tiroideo	452	
+/guia/curso-autocuidado-de-la-tiroides	340	
+/guia/desinflama-tu-estomago-21-dias	367	
+/guia/diario-de-emociones-hipertiroidismo	299	
+/guia/diario-de-emociones-hipotiroidismo	358	
+/guia/farmacocinetica-clinica-aplicada	439	
+/guia/fundamentos-gestion-integral-farmacoterapia	352	
+/guia/guia-completa-de-ayunos	373	
+/guia/guia-de-probioticos	333	
+/guia/guia-definitiva-hipertiroidismo	337	
+/guia/guia-definitiva-hipotiroidismo	389	
+/guia/guia-yodoterapia-i-131	357	
+/guia/jugos-digestivos-para-tu-tiroides	345	
+/guia/levotiroxina-sin-sorpresas	418	
+/guia/metodo-linkedin-edutin	606	
+/guia/nutrir-tu-tiroides-hashimoto	390	
+/guia/plan-de-cuidados-farmacoterapeutico	336	
+/guia/problemas-farmacoterapeuticos	314	
+/guia/sana-tu-metabolismo	347	
+/guia/seguridad-del-medicamento	395	
+/guia/stewardship-farmaceutico-proa	367	
+/guia/terapia-de-reemplazo-enzimatico	364	
+/guias	662	
+/hoja-de-vida	52	
+/instituciones/paquetes/biblioteca-contigo	320	
+/instituciones/paquetes/comunicacion-con-evidencia	290	
+/instituciones/paquetes/ruta-contigo	332	
+/metodologia	314	
+/ofertas	1314	
+/oportunidades	24	
+/politica-de-revision-clinica	403	
+/politica-editorial	488	
+/practicas-profesionales-farmaceuticas	33	
+/proyectos	30	
+/reembolsos	265	
+/sobre-edvanta	398	
+/terminos	297	
+/tratamiento-de-datos	379	
+/vitrina-de-talento-farmaceutico	40	
+/webinars	687	
+/webinars/bpm-y-documentacion-que-resiste-auditorias	401	
+/webinars/capacitacion-para-equipos-de-farmacia	415	
+/webinars/como-preparar-una-visita-del-invima	397	
+/webinars/comunicacion-clinica-con-pacientes	381	
+/webinars/conciliacion-de-medicamentos-sin-errores	393	
+/webinars/entrevistas-farmaceuticas-que-convencen	396	
+/webinars/farmacovigilancia-desde-el-mostrador	406	
+/webinars/liderazgo-en-el-servicio-farmaceutico	382	
+/webinars/marketing-farmaceutico-responsable	412	
+/webinars/primer-empleo-farmaceutico	437	
+/webinars/seguimiento-farmacoterapeutico-en-la-practica	412	
+/webinars/webinars-que-si-ensenan	404	
+/carreras/asuntos-regulatorios	-1	2026-08-17
+/carreras/control-de-calidad	-1	2026-10-29
+/carreras/datos-para-la-industria-farmaceutica	-1	2026-10-29
+/carreras/inteligencia-artificial-en-la-industria-farmaceutica	-1	2026-10-29
+/carreras/investigacion-y-desarrollo	-1	2026-10-29
+/carreras/medical-affairs	-1	2026-08-17
+/carreras/produccion-farmaceutica	-1	2026-08-17
+/carreras/validaciones	-1	2026-08-17
+/competencias/auditorias	-1	2026-08-17
+/competencias/buenas-practicas-de-manufactura	-1	2026-10-29
+/competencias/calidad-de-proveedores	-1	2026-11-10
+/competencias/comunicacion-cientifica	-1	2026-08-17
+/competencias/control-de-cambios	-1	2026-11-10
+/competencias/desviaciones-y-capa	-1	2026-10-29
+/competencias/dossiers-regulatorios	-1	2026-08-17
+/competencias/evaluacion-de-causalidad	-1	2026-10-29
+/competencias/excel	-1	2026-11-10
+/competencias/farmacovigilancia	-1	2026-11-10
+/competencias/formulacion	-1	2026-08-17
+/competencias/formulacion-cosmetica	-1	2026-08-17
+/competencias/gestion-de-casos-de-seguridad	-1	2026-10-29
+/competencias/gestion-de-proyectos	-1	2026-10-29
+/competencias/gestion-de-riesgos-de-calidad	-1	2026-10-29
+/competencias/gestion-documental	-1	2026-08-17
+/competencias/gobernanza-de-datos	-1	2026-10-29
+/competencias/hoja-de-vida-profesional	-1	2026-11-10
+/competencias/industria-farmaceutica	-1	2026-11-10
+/competencias/integridad-de-datos	-1	2026-10-29
+/competencias/inteligencia-artificial-aplicada	-1	2026-10-29
+/competencias/investigacion-y-desarrollo	-1	2026-10-29
+/competencias/lectura-critica-de-evidencia	-1	2026-10-29
+/competencias/liderazgo-operativo	-1	2026-08-17
+/competencias/medical-affairs	-1	2026-11-10
+/competencias/mejora-continua	-1	2026-11-10
+/competencias/microbiologia	-1	2026-08-17
+/competencias/pensamiento-critico	-1	2026-08-17
+/competencias/power-bi	-1	2026-11-10
+/competencias/produccion-farmaceutica	-1	2026-11-10
+/competencias/python-para-datos	-1	2026-10-29
+/competencias/quimica-analitica	-1	2026-08-17
+/competencias/regulacion-sanitaria	-1	2026-08-17
+/competencias/seguridad-y-salud-en-el-trabajo	-1	2026-11-10
+/competencias/sistemas-de-gestion-de-calidad	-1	2026-11-10
+/competencias/six-sigma	-1	2026-11-10
+/competencias/tecnologia-farmaceutica	-1	2026-08-17
+/competencias/validacion-de-metodos-analiticos	-1	2026-10-29
+/competencias/validacion-de-procesos	-1	2026-10-29
+/competencias/visualizacion-de-datos	-1	2026-10-29
+/rutas/datos-para-la-industria-farmaceutica	-1	2026-10-29
+/rutas/farmacovigilancia	-1	2026-08-17
+/rutas/formulacion-cosmetica	-1	2026-10-29
+/rutas/ia-para-profesionales-farmaceuticos	-1	2026-10-29
+/rutas/investigacion-y-desarrollo	-1	2026-10-29
+/rutas/medical-affairs	-1	2026-08-17
+/rutas/produccion-farmaceutica	-1	2026-10-29
+/rutas/validaciones-farmaceuticas	-1	2026-10-29
+/br/artigos	125	
+/br/cursos	164	
+/br/cursos/assuntos-regulatorios-no-brasil	84	
+/br/cursos/boas-praticas-de-fabricacao	81	
+/br/cursos/controle-de-qualidade-de-medicamentos	81	
+/br/cursos/farmacoterapia-da-hipertensao-arterial	81	
+/br/cursos/farmacoterapia-do-diabetes	82	
+/br/cursos/farmacovigilancia	85	
+/br/guias	178	
+/br/guias/atencao-farmaceutica-na-pratica	90	
+/br/guias/checklist-de-boas-praticas	95	
+/br/guias/investigacao-de-resultados-oos	103	
+/br/guias/notificacao-em-farmacovigilancia	106	
+/br/guias/primeiros-passos-em-assuntos-regulatorios	105	
+/br/guias/rotina-de-levotiroxina	103	
+/articulos/capacitacion-farmaceutica-para-instituciones	979	
+/articulos/comunidad-de-quimicos-farmaceuticos-como-elegir	1055	
+/articulos/comunidad-farmaceutica-para-estudiantes	858	
+/articulos/curso-webinar-o-diplomado	887	
+/articulos/educacion-continua-farmaceutica	835	
+/articulos/medir-impacto-capacitacion-servicio-farmaceutico	856	
+/articulos/mentoria-farmaceutica	912	
+/articulos/red-profesional-farmaceutica-networking	1025	
+/articulos/webinar-corporativo-sector-salud	770	
+/articulos/webinars-para-quimicos-farmaceuticos	833	

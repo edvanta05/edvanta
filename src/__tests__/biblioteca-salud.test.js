@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { BIBLIOTECA_SALUD, CATEGORIAS_SALUD, META_BIBLIOTECA, articuloDeSalud, robotsDeArticuloSalud } from '../data/salud/biblioteca.js';
+import { estaPodada } from '../data/seo/podaPorRendimiento.js';
 
 describe('biblioteca de salud', () => {
   it('tiene 200 artículos con slug único y campos completos', () => {
@@ -19,7 +20,8 @@ describe('biblioteca de salud', () => {
     expect(META_BIBLIOTECA.descripcion.length).toBeLessThanOrEqual(155);
   });
 
-  it('los 200 artículos están revisados e indexables', () => {
-    for (const a of BIBLIOTECA_SALUD) expect(robotsDeArticuloSalud(a.slug)).toBe('index,follow');
+  // Revisados todos; se indexan los que no salieron por la poda del 12-dic.
+  it('los 200 artículos están revisados e indexables (salvo la poda por rendimiento)', () => {
+    for (const a of BIBLIOTECA_SALUD) expect(robotsDeArticuloSalud(a.slug)).toBe(estaPodada(`/salud/${a.slug}`) ? 'noindex,follow' : 'index,follow');
   });
 });

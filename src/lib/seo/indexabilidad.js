@@ -1,3 +1,5 @@
+import { estaPodada } from '../../data/seo/podaPorRendimiento.js';
+
 const MARCAS_SALUD = new Set(['fst', 'contigo', 'atenfarma']);
 
 const CATEGORIAS_SALUD = new Set([
@@ -67,6 +69,8 @@ export function puedeIndexarse(articulo = {}) {
   if (esNoticiaDePlantilla(articulo)) return false;
   if (esGuiaDeCursosDePlantilla(articulo)) return false;
   if (esLoteMasivo(articulo)) return false;
+  // Poda por rendimiento (12-dic-2026, src/data/seo/podaPorRendimiento.js).
+  if (articulo.slug && estaPodada(`/articulos/${articulo.slug}`)) return false;
   return !esContenidoDeSalud(articulo) || tieneRevisionClinica(articulo);
 }
 

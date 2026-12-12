@@ -1,0 +1,15 @@
+/br/artigos
+/br/cursos
+/br/cursos/assuntos-regulatorios-no-brasil
+/br/cursos/boas-praticas-de-fabricacao
+/br/cursos/controle-de-qualidade-de-medicamentos
+/br/cursos/farmacoterapia-da-hipertensao-arterial
+/br/cursos/farmacoterapia-do-diabetes
+/br/cursos/farmacovigilancia
+/br/guias
+/br/guias/atencao-farmaceutica-na-pratica
+/br/guias/checklist-de-boas-praticas
+/br/guias/investigacao-de-resultados-oos
+/br/guias/notificacao-em-farmacovigilancia
+/br/guias/primeiros-passos-em-assuntos-regulatorios
+/br/guias/rotina-de-levotiroxina

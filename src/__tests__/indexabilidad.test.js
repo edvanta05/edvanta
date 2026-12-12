@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { estaPodada } from '../data/seo/podaPorRendimiento.js';
 import {
   esContenidoDeSalud,
   esNoticiaDePlantilla,
@@ -61,7 +62,7 @@ describe('indexabilidad de artículos', () => {
     for (const slug of reescritas) {
       const a = noticias.find((n) => n.slug === slug);
       expect(a, slug).toBeTruthy();
-      expect(puedeIndexarse(a), slug).toBe(true);
+      expect(puedeIndexarse(a), slug).toBe(!estaPodada(`/articulos/${slug}`));
       expect(a.mdPath, slug).toMatch(/^\/articulos\/articulos_edvanta\/noticias-(invima|internacionales)\/[a-z0-9-]+\.md$/);
       expect(a.mdPath.endsWith(`/${slug}.md`), slug).toBe(true);
       expect(a.seoTitle.length, slug).toBeLessThanOrEqual(60);
