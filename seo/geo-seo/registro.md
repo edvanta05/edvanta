@@ -39,6 +39,10 @@ Lo usa el workflow `/edvanta-geo-seo`. Cada cambio se anota con su fecha, el hal
 | 2026-12-11 | Duplicada: `/curso-de-manipulacion-de-alimentos-en-edutin` con título casi igual al del curso propio | `a54490d` | esa ficha | Desplegado: «Curso de manipulación de alimentos en Edutin Academy». Indexación de la ficha propia solicitada en GSC (11-dic, 12:5x) |
 | 2026-12-11 | LCP 2,9 s (43 URL de artículos): Google Fonts bloqueante y capturas del cuerpo pedidas al inicio | `bec657f` | plantilla de artículos (y todo el sitio por `index.html`) | Desplegado; hoja de fuentes `non-blocking` y fuentes aplicadas; imágenes del cuerpo con `loading=lazy`. El dato real lo da GSC/CrUX en ~28 días; validación de CWV ya estaba «Iniciada» |
 | 2026-12-11 | Prueba de Assist que fallaba según la fecha del día | `6489bf1` | — | 703/703 pruebas API, 880/880 frontend |
+| 2026-12-12 | Pesos: 59 imágenes de `public/img` sobre 100 KB (14,1 MB en total; portada de guía de 1,8 MB, karla.png de 696 KB) | `779b0a3` | portadas, foto de autora, logo PNG, og, WebP de secciones | Recomprimidas en su sitio con el mismo nombre: 5,5 MB. Auditoría estática: 0 imágenes de más de 150 KB |
+| 2026-12-12 | Enlaces: 2 destinos rotos (`/contigo/ruta-oncologica/interes` en 61 artículos, `/guias/guia-ayunos`) y 21 enlaces que pasaban por una 301 | `0d4e000` | 119 archivos, 360 enlaces | Auditoría estática sobre 4.793 HTML: 0 rotos, 0 con redirección, 0 mal escritos. 6 redirecciones 301 nuevas en nginx |
+| 2026-12-12 | Botones: enlaces de la franja superior con 20 px de alto (bajo el mínimo de 24 px); botones de estudio con emojis y sin `type` | `e6a25b6` | todas las páginas (cabecera) y artículos | 0 botones o enlaces sin nombre en 10 plantillas revisadas en vivo |
+| 2026-12-12 | Enlazado: el HTML de `/cursos` no enlazaba ninguna ficha; 33 fichas sin ningún enlace interno | `142176f` | `/cursos` → 239 fichas → sus clases | En producción, `/cursos` enlaza las 239 fichas del sitemap |
 
 ### Pendiente tras el 11-dic
 
