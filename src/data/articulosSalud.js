@@ -89,8 +89,8 @@ export const articulosSalud = [
     '6 min'),
   a('dieta-para-la-gastritis', 'contigo', 'Nutrición y recetas',
     'Dieta para la gastritis: qué comer, qué evitar y menú de ejemplo',
-    'Qué comer cuando tienes gastritis, qué alimentos y hábitos empeoran los síntomas, mitos como la leche y un menú de un día para orientarte.',
-    '6 min'),
+    'Recomendaciones para la gastritis: qué comer, qué alimentos suelen empeorar los síntomas, cómo descubrir los tuyos y por qué la dieta alivia pero no cura.',
+    '11 min', { updated: '2026-12-12' }),
 
   // ─── Enfermedades y síntomas ───────────────────────────────
   a('sintomas-de-diabetes-tipo-2', 'contigo', 'Enfermedades y síntomas',
