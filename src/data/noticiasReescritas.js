@@ -163,11 +163,11 @@ export const NOTICIAS_REESCRITAS = {
   'invima-precisa-la-implementacion-del-ctd-para-medicamentos-quimicos-y-biologicos': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-invima/invima-precisa-la-implementacion-del-ctd-para-medicamentos-quimicos-y-biologicos.md',
-    updated: '2026-11-09',
-    readingTime: '2 min',
+    updated: '2026-12-12',
+    readingTime: '8 min',
     seoTitle: 'Formato CTD en el INVIMA: ruta para químicos y biológicos',
-    seoDescription: 'El INVIMA implementará el CTD de forma gradual (Circular 1000-017-2026), con mesas por módulo antes de hacerlo obligatorio. Qué hacer desde ya.',
-    description: 'El INVIMA implementará el CTD de forma gradual (Circular 1000-017-2026), con mesas por módulo antes de hacerlo obligatorio. Qué hacer desde ya.',
+    seoDescription: 'El INVIMA implementará el CTD de forma gradual (Circular 1000-017-2026): qué cambió en la Oficina Virtual, los 5 módulos del ICH y cómo prepararse.',
+    description: 'El INVIMA implementará el CTD de forma gradual (Circular 1000-017-2026): qué cambió en la Oficina Virtual, los 5 módulos del ICH y cómo prepararse.',
     autor: 'Equipo editorial de Edvanta'
   },
   'invima-abre-consulta-para-actualizar-su-comision-revisora': {
@@ -296,11 +296,11 @@ export const NOTICIAS_REESCRITAS = {
   'fda-detecta-diclofenaco-y-dexametasona-no-declarados-en-rx7-articulaciones': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/fda-detecta-diclofenaco-y-dexametasona-no-declarados-en-rx7-articulaciones.md',
-    updated: '2026-11-09',
-    readingTime: '2 min',
+    updated: '2026-12-12',
+    readingTime: '8 min',
     seoTitle: 'RX7 Articulaciones tiene diclofenaco y dexametasona ocultos',
-    seoDescription: 'La FDA encontró diclofenaco y dexametasona no declarados en RX7 Articulaciones, vendido para el dolor articular. Riesgos y cómo suspenderlo.',
-    description: 'La FDA encontró diclofenaco y dexametasona no declarados en RX7 Articulaciones, vendido para el dolor articular. Riesgos y cómo suspenderlo.',
+    seoDescription: 'La FDA halló diclofenaco y dexametasona ocultos en RX7 Articulaciones. Riesgos, cómo suspenderlo y las 19 alertas de 2026 sobre productos para el dolor.',
+    description: 'La FDA halló diclofenaco y dexametasona ocultos en RX7 Articulaciones. Riesgos, cómo suspenderlo y las 19 alertas de 2026 sobre productos para el dolor.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-desmiente-que-la-ivermectina-cure-el-cancer': {
@@ -326,11 +326,11 @@ export const NOTICIAS_REESCRITAS = {
   'prac-inicia-revision-de-deanxit-por-efectos-neurologicos-y-psiquiatricos': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/prac-inicia-revision-de-deanxit-por-efectos-neurologicos-y-psiquiatricos.md',
-    updated: '2026-11-09',
-    readingTime: '2 min',
+    updated: '2026-12-12',
+    readingTime: '8 min',
     seoTitle: 'Deanxit en revisión en Europa por efectos neurológicos',
-    seoDescription: 'El PRAC revisa Deanxit (flupentixol y melitraceno) por reportes de temblores, rigidez y problemas de memoria. Qué hacer si lo toma.',
-    description: 'El PRAC revisa Deanxit (flupentixol y melitraceno) por reportes de temblores, rigidez y problemas de memoria. Qué hacer si lo toma.',
+    seoDescription: 'El PRAC revisa Deanxit (flupentixol y melitraceno) por temblores, rigidez y problemas de memoria. Estado al 12-dic, qué pasa en Colombia y qué hacer.',
+    description: 'El PRAC revisa Deanxit (flupentixol y melitraceno) por temblores, rigidez y problemas de memoria. Estado al 12-dic, qué pasa en Colombia y qué hacer.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-publica-plan-para-implementar-ich-e8-r1-e-ich-e6-r3': {
