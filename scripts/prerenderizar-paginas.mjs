@@ -49,6 +49,7 @@ const {
 const {
   cargarGrafoProfesional, contenidoCarreras, contenidoCompetencias, contenidoRutas,
 } = await importar('scripts/lib/contenido-grafo-profesional.mjs');
+const { cargarCatalogoDeCursos, contenidoCatalogo } = await importar('scripts/lib/contenido-catalogo.mjs');
 const articulosPacientes = articulosParaPacientes(articulos, 30);
 
 const plantilla = readFileSync(path.join(dist, 'index.html'), 'utf8');
@@ -622,6 +623,16 @@ const contenidoDeHub = {
 };
 for (const r of RUTAS_FIJAS) {
   if (contenidoDeHub[r.ruta]) r.contenido = `${contenidoDeHub[r.ruta]}${r.contenido || ''}`;
+}
+
+// /cursos con el enlace a cada ficha del sitemap (scripts/lib/contenido-catalogo.mjs).
+const catalogo = await cargarCatalogoDeCursos(SITIO);
+if (catalogo.length) {
+  const rutaCursos = RUTAS_FIJAS.find((r) => r.ruta === '/cursos');
+  if (rutaCursos) rutaCursos.contenido = `${contenidoCatalogo(catalogo)}${rutaCursos.contenido || ''}`;
+  console.log(`Catálogo de /cursos: ${catalogo.length} fichas enlazadas`);
+} else {
+  console.warn('Catálogo de /cursos: la API no respondió; queda sin la lista de fichas.');
 }
 console.log(`Grafo profesional: ${grafoProfesional.carreras.length} carreras, ${grafoProfesional.rutas.length} rutas y ${grafoProfesional.competencias.length} competencias en sus hubs`);
 
