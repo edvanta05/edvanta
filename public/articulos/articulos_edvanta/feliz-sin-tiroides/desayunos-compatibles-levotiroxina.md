@@ -291,7 +291,7 @@ Sin harina refinada, sin lácteos y sin soya. El plátano aporta dulzor natural 
 
 ### ¿Por qué es compatible?**
 
-Este batido está formulado sin soya, sin lácteos y con una cantidad moderada de fibra. La piña y el jengibre aportan propiedades antiinflamatorias. Para más recetas de batidos, consulta nuestra [Guía de Jugos Funcionales para la Tiroides](/guias/jugos-funcionales).
+Este batido está formulado sin soya, sin lácteos y con una cantidad moderada de fibra. La piña y el jengibre aportan propiedades antiinflamatorias. Para más recetas de batidos, consulta nuestra [Guía de Jugos Funcionales para la Tiroides](/guia/jugos-digestivos-para-tu-tiroides).
 
 ## Desayuno 7: Wrap de huevo y vegetales
 
@@ -348,15 +348,15 @@ No necesariamente. Si esperaste 45-60 minutos después de la levotiroxina, un de
 
 Desayunar de forma compatible con la levotiroxina no significa renunciar al sabor ni a la nutrición. Con un poco de planificación, puedes disfrutar de desayunos variados, deliciosos y seguros. La clave está en respetar el tiempo de espera, evitar los interferentes principales cerca de la dosis y mantener un patrón estable.
 
-Para más ideas de comidas compatibles con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo) y el [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo).
+Para más ideas de comidas compatibles con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y el [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo).
 
 ## Artículos relacionados
 
 - [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
 - [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
 - [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
-- [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo)
-- [Jugos Funcionales para la Tiroides](/guias/jugos-funcionales)
+- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
+- [Jugos Funcionales para la Tiroides](/guia/jugos-digestivos-para-tu-tiroides)
 
 ## Referencias
 

@@ -72,7 +72,7 @@ Estudios observacionales han encontrado que patrones alimentarios ricos en omega
 
 Es importante aclarar: **las semillas de lino y chía no reducen los anticuerpos tiroideos por sí solas ni revierten el daño glandular.** Su valor está en contribuir a un patrón alimentario antiinflamatorio que, junto con el tratamiento médico, puede favorecer el bienestar general.
 
-Si deseas profundizar en este enfoque, te recomendamos nuestra guía [Dieta Antiinflamatoria para la Tiroides](/guias/dieta-antiinflamatoria).
+Si deseas profundizar en este enfoque, te recomendamos nuestra guía [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria).
 
 ## Fibra: beneficio y precaución
 
@@ -203,15 +203,15 @@ Las semillas de lino y chía son alimentos nutricionalmente densos que pueden fo
 
 La precaución fundamental es la separación horaria de la levotiroxina. Consumidas en cantidades moderadas y en los momentos adecuados, estas semillas no interfieren con el tratamiento y pueden contribuir positivamente a tu bienestar digestivo y general.
 
-Para complementar esta información, te invitamos a explorar nuestra [Guía de Autocuidado para la Tiroides](/guias/autocuidado) y la [Colección Sana tu Tiroides](/guias/coleccion-sana-tiroides).
+Para complementar esta información, te invitamos a explorar nuestra [Guía de Autocuidado para la Tiroides](/guia/curso-autocuidado-de-la-tiroides) y la [Colección Sana tu Tiroides](/guia/coleccion-bienestar-tiroideo).
 
 ## Artículos relacionados
 
 - [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
 - [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
 - [Batido antiinflamatorio para la tiroides](/articulos/batido-antiinflamatorio-tiroides)
-- [Dieta Antiinflamatoria para la Tiroides](/guias/dieta-antiinflamatoria)
-- [Nutrición tiroidea: guía de alimentos](/nutricion-tiroidea)
+- [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria)
+- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 

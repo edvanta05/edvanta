@@ -54,7 +54,7 @@ Existen medicamentos aprobados para tratar la obesidad. Suelen indicarse a perso
 Pide una cita médica si:
 
 - Subiste de peso rápido sin cambiar tus hábitos.
-- Tienes cansancio extremo, frío constante, caída del cabello o estreñimiento (pueden ser señales de [problemas de tiroides](/pacientes/tiroides)).
+- Tienes cansancio extremo, frío constante, caída del cabello o estreñimiento (pueden ser señales de [problemas de tiroides](/contigo/tiroides)).
 - Tienes diabetes, hipertensión, hígado graso o tomas medicamentos que pueden afectar el peso.
 - Has intentado varias veces sin resultados o tienes atracones.
 

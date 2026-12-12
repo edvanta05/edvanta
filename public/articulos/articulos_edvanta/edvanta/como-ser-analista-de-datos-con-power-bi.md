@@ -56,13 +56,13 @@ No es un científico de datos (que construye modelos predictivos complejos) ni u
 | Habilidad | Nivel requerido | Dónde aprenderla |
 |---|---|---|
 | Excel (tablas dinámicas, fórmulas) | Intermedio | Práctica diaria |
-| Power BI (Power Query, DAX, visualizaciones) | Intermedio-avanzado | [Curso de Power BI](/cursos/power-bi) |
+| Power BI (Power Query, DAX, visualizaciones) | Intermedio-avanzado | [Curso de Power BI](/curso-de-power-bi) |
 | SQL básico (SELECT, JOIN, GROUP BY) | Básico-intermedio | Cursos en línea |
 | Pensamiento analítico | Alto | Se desarrolla con práctica |
 | Comunicación de datos | Alto | Presentar hallazgos regularmente |
 | Estadística descriptiva | Básico | [Curso de análisis de datos](https://edutin.com/sh-20360) |
 
-El [curso de Power BI](/cursos/power-bi) es tu punto de partida ideal. Cubre desde la instalación hasta dashboards profesionales.
+El [curso de Power BI](/curso-de-power-bi) es tu punto de partida ideal. Cubre desde la instalación hasta dashboards profesionales.
 
 ## Salario en Latinoamérica
 
@@ -73,7 +73,7 @@ El [curso de Power BI](/cursos/power-bi) es tu punto de partida ideal. Cubre des
 | Perú | S/ 2,500 - S/ 4,500 | S/ 5,000 - S/ 9,000 | S/ 9,000 - S/ 15,000+ |
 | Chile | $800,000 - $1,200,000 CLP | $1,400,000 - $2,200,000 CLP | $2,200,000 - $3,500,000+ CLP |
 
-Los analistas que combinan Power BI con conocimientos de negocio (finanzas, operaciones, marketing) suelen ganar más que los que solo saben la herramienta. La [ruta de datos y Power BI](/rutas/datos-y-power-bi) integra análisis con mejora de procesos.
+Los analistas que combinan Power BI con conocimientos de negocio (finanzas, operaciones, marketing) suelen ganar más que los que solo saben la herramienta. La [ruta de datos y Power BI](/rutas/datos-para-la-industria-farmaceutica) integra análisis con mejora de procesos.
 
 ## Plan de 6 meses desde cero
 
@@ -86,7 +86,7 @@ Los analistas que combinan Power BI con conocimientos de negocio (finanzas, oper
 - Instala Power BI Desktop.
 - Aprende Power Query: importar, limpiar, transformar.
 - Crea tus primeras visualizaciones.
-- Toma el [curso de Power BI](/cursos/power-bi).
+- Toma el [curso de Power BI](/curso-de-power-bi).
 
 ### Mes 3: Modelo de datos y DAX
 - Aprende a relacionar tablas (esquema estrella).
@@ -100,7 +100,7 @@ Los analistas que combinan Power BI con conocimientos de negocio (finanzas, oper
 
 ### Mes 5: SQL y análisis avanzado
 - Aprende SQL básico (consultas, joins, agrupaciones).
-- Complementa con [Lean Six Sigma](/cursos/lean-six-sigma) para análisis de procesos.
+- Complementa con [Lean Six Sigma](/curso-de-lean-six-sigma) para análisis de procesos.
 
 ### Mes 6: Búsqueda laboral
 - Optimiza tu LinkedIn con tus dashboards.

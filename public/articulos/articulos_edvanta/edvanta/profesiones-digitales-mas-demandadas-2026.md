@@ -40,15 +40,15 @@ El mercado laboral digital sigue creciendo a doble dígito en Latinoamérica. Se
 
 | # | Profesión | Demanda | Salario junior (COP) | Salario senior (COP) | Formación clave |
 |---|---|---|---|---|---|
-| 1 | Analista de datos / BI | Muy alta | $2.2M - $3.5M | $5M - $9M | [Power BI](/cursos/power-bi) |
+| 1 | Analista de datos / BI | Muy alta | $2.2M - $3.5M | $5M - $9M | [Power BI](/curso-de-power-bi) |
 | 2 | Especialista en ciberseguridad | Muy alta | $3M - $5M | $8M - $15M | Cursos especializados |
-| 3 | Gestor de proyectos ágiles | Alta | $2.5M - $4M | $6M - $12M | [Gestión de proyectos](/cursos/gestion-de-proyectos) |
+| 3 | Gestor de proyectos ágiles | Alta | $2.5M - $4M | $6M - $12M | [Gestión de proyectos](/curso-de-gestion-de-proyectos) |
 | 4 | Desarrollador full stack | Alta | $2.5M - $4.5M | $7M - $14M | Bootcamps |
 | 5 | Especialista en marketing digital | Alta | $1.8M - $3M | $4M - $8M | [Marketing digital](https://edutin.com/sh-14836) |
-| 6 | Coordinador HSEQ | Alta | $2.5M - $4M | $5M - $9M | [Ruta HSEQ](/rutas/seguridad-ambiente-y-sostenibilidad) |
+| 6 | Coordinador HSEQ | Alta | $2.5M - $4M | $5M - $9M | [Ruta HSEQ](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) |
 | 7 | Especialista en cloud (AWS/Azure) | Muy alta | $3.5M - $6M | $10M - $20M | Certificaciones cloud |
 | 8 | Diseñador UX/UI | Media-alta | $2M - $3.5M | $5M - $9M | Cursos especializados |
-| 9 | Auditor de sistemas de gestión | Alta | $1.8M - $2.8M | $4M - $7M | [Auditoría](/cursos/auditoria) |
+| 9 | Auditor de sistemas de gestión | Alta | $1.8M - $2.8M | $4M - $7M | [Auditoría](/curso-de-auditoria) |
 | 10 | Especialista en automatización (RPA) | Media-alta | $2.5M - $4M | $6M - $11M | [Python](https://edutin.com/sh-16658) |
 
 ## Análisis detallado por profesión
@@ -57,7 +57,7 @@ El mercado laboral digital sigue creciendo a doble dígito en Latinoamérica. Se
 
 La profesión digital más accesible para personas sin background técnico. Con Excel, Power BI y SQL básico puedes empezar. La demanda crece en todos los sectores: retail, banca, salud, logística.
 
-**Ruta recomendada:** [Power BI](/cursos/power-bi) → [Lean Six Sigma](/cursos/lean-six-sigma) → [Análisis de datos](https://edutin.com/sh-20360)
+**Ruta recomendada:** [Power BI](/curso-de-power-bi) → [Lean Six Sigma](/curso-de-lean-six-sigma) → [Análisis de datos](https://edutin.com/sh-20360)
 
 ### 2. Especialista en ciberseguridad
 
@@ -65,7 +65,7 @@ La escasez de talento es crítica. Según (ISC)², hay un déficit global de 3.4
 
 ### 3. Gestor de proyectos ágiles
 
-Scrum Master, Product Owner, Agile Coach. La certificación Scrum Master (CSM) es accesible y tiene buen retorno. Combínala con [gestión de proyectos](/cursos/gestion-de-proyectos) tradicional para un perfil híbrido.
+Scrum Master, Product Owner, Agile Coach. La certificación Scrum Master (CSM) es accesible y tiene buen retorno. Combínala con [gestión de proyectos](/curso-de-gestion-de-proyectos) tradicional para un perfil híbrido.
 
 ### 4. Desarrollador full stack
 
@@ -73,11 +73,11 @@ Alta demanda pero también alta competencia en niveles junior. Diferenciarse req
 
 ### 5. Especialista en marketing digital
 
-SEO, SEM, analytics, content marketing. El [curso de marketing digital](https://edutin.com/sh-14836) cubre las bases. Complementa con [Power BI](/cursos/power-bi) para analizar campañas.
+SEO, SEM, analytics, content marketing. El [curso de marketing digital](https://edutin.com/sh-14836) cubre las bases. Complementa con [Power BI](/curso-de-power-bi) para analizar campañas.
 
 ### 6. Coordinador HSEQ
 
-El perfil integrado más buscado en industria. Combina calidad, ambiente y seguridad. La [ruta de seguridad, ambiente y sostenibilidad](/rutas/seguridad-ambiente-y-sostenibilidad) te prepara en 3-4 meses.
+El perfil integrado más buscado en industria. Combina calidad, ambiente y seguridad. La [ruta de seguridad, ambiente y sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) te prepara en 3-4 meses.
 
 ### 7. Especialista en cloud
 
@@ -89,7 +89,7 @@ Alta demanda en tecnología y creciente en sectores tradicionales. Combina creat
 
 ### 9. Auditor de sistemas de gestión
 
-ISO 9001, ISO 14001, ISO 45001. Perfil estable, demanda constante. El [curso de auditoría](/cursos/auditoria) es el punto de partida. La [ruta de calidad y auditoría](/rutas/calidad-y-auditoria) integra todo lo necesario.
+ISO 9001, ISO 14001, ISO 45001. Perfil estable, demanda constante. El [curso de auditoría](/curso-de-auditoria) es el punto de partida. La [ruta de calidad y auditoría](/rutas/aseguramiento-de-calidad-desde-cero) integra todo lo necesario.
 
 ### 10. Especialista en automatización (RPA)
 

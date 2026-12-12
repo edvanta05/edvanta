@@ -26,7 +26,7 @@ robots: "index, follow"
 
 # Qué es Lean y cómo ayuda a mejorar procesos
 
-Lean es una filosofía de gestión que busca maximizar el valor para el cliente eliminando todo lo que no lo agrega. Nació en Toyota después de la Segunda Guerra Mundial, cuando la empresa japonesa no podía competir con la producción en masa de Estados Unidos y tuvo que inventar una forma de hacer más con menos. Hoy, Lean se aplica en fábricas, hospitales, bancos, empresas de software, consultorios y cualquier lugar donde existan procesos que puedan mejorarse. El [curso de Lean](/cursos/lean) te enseña a identificar desperdicios y aplicar herramientas como 5S, VSM y Kaizen en tu entorno.
+Lean es una filosofía de gestión que busca maximizar el valor para el cliente eliminando todo lo que no lo agrega. Nació en Toyota después de la Segunda Guerra Mundial, cuando la empresa japonesa no podía competir con la producción en masa de Estados Unidos y tuvo que inventar una forma de hacer más con menos. Hoy, Lean se aplica en fábricas, hospitales, bancos, empresas de software, consultorios y cualquier lugar donde existan procesos que puedan mejorarse. El [curso de Lean](/curso-de-lean) te enseña a identificar desperdicios y aplicar herramientas como 5S, VSM y Kaizen en tu entorno.
 
 > **Aviso editorial:** Este artículo resume conceptos con fines educativos. La implementación de Lean debe adaptarse al contexto y la cultura de cada organización.
 
@@ -71,7 +71,7 @@ En lugar de producir grandes lotes basados en pronósticos (push), se produce so
 
 ### 5. Buscar la perfección (Kaizen)
 
-Lean no es un proyecto con fecha de cierre. Es una cultura de mejora continua donde cada persona, todos los días, busca pequeñas formas de hacer mejor su trabajo. La palabra japonesa Kaizen significa "cambio para mejorar" y resume esta mentalidad. Si quieres llevar la mejora de procesos al siguiente nivel con análisis de datos, el [curso de Lean Six Sigma](/cursos/lean-six-sigma) combina la eficiencia de Lean con el rigor estadístico de Six Sigma.
+Lean no es un proyecto con fecha de cierre. Es una cultura de mejora continua donde cada persona, todos los días, busca pequeñas formas de hacer mejor su trabajo. La palabra japonesa Kaizen significa "cambio para mejorar" y resume esta mentalidad. Si quieres llevar la mejora de procesos al siguiente nivel con análisis de datos, el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) combina la eficiencia de Lean con el rigor estadístico de Six Sigma.
 
 ## Los 8 desperdicios
 
@@ -137,13 +137,13 @@ El principio es el mismo: identificar qué agrega valor al cliente (paciente, us
 
 ## Ruta de aprendizaje sugerida
 
-1. [Lean](/cursos/lean) — Fundamentos, principios, desperdicios, 5S, VSM, Kaizen.
-2. [Lean Six Sigma](/cursos/lean-six-sigma) — Complementa Lean con análisis de datos y metodología DMAIC para resolver problemas complejos.
-3. [Gestión de proyectos](/cursos/gestion-de-proyectos) — Aprende a planificar y ejecutar iniciativas de mejora como proyectos estructurados.
-4. [Gestión de calidad](/cursos/gestion-de-calidad) — Integra Lean con sistemas de gestión, indicadores y mejora continua.
-5. [Power BI](/cursos/power-bi) — Construye dashboards para medir el impacto de las mejoras Lean.
+1. [Lean](/curso-de-lean) — Fundamentos, principios, desperdicios, 5S, VSM, Kaizen.
+2. [Lean Six Sigma](/curso-de-lean-six-sigma) — Complementa Lean con análisis de datos y metodología DMAIC para resolver problemas complejos.
+3. [Gestión de proyectos](/curso-de-gestion-de-proyectos) — Aprende a planificar y ejecutar iniciativas de mejora como proyectos estructurados.
+4. [Gestión de calidad](/curso-de-gestion-de-calidad) — Integra Lean con sistemas de gestión, indicadores y mejora continua.
+5. [Power BI](/curso-de-power-bi) — Construye dashboards para medir el impacto de las mejoras Lean.
 
-También te recomendamos la [ruta de proyectos y mejora de procesos](/rutas/proyectos-y-mejora-de-procesos) de Edvanta.
+También te recomendamos la [ruta de proyectos y mejora de procesos](/articulos/cursos-de-gestion-de-proyectos-con-certificado) de Edvanta.
 
 ## Preguntas frecuentes
 

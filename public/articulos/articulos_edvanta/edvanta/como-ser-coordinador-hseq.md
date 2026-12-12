@@ -52,11 +52,11 @@ HSEQ significa Health, Safety, Environment and Quality (Salud, Seguridad, Ambien
 
 | Área | Conocimientos | Curso recomendado |
 |---|---|---|
-| Calidad | ISO 9001, procesos, indicadores, NC | [Gestión de calidad](/cursos/gestion-de-calidad) |
-| Ambiente | ISO 14001, aspectos/impactos, residuos | [Gestión ambiental](/cursos/gestion-ambiental) |
-| Seguridad | ISO 45001, peligros/riesgos, prevención | [Seguridad y salud en el trabajo](/cursos/seguridad-y-salud-en-el-trabajo) |
-| Auditoría | ISO 19011, planificación, hallazgos | [Auditoría](/cursos/auditoria) |
-| Datos | Power BI, dashboards HSEQ | [Power BI](/cursos/power-bi) |
+| Calidad | ISO 9001, procesos, indicadores, NC | [Gestión de calidad](/curso-de-gestion-de-calidad) |
+| Ambiente | ISO 14001, aspectos/impactos, residuos | [Gestión ambiental](/curso-de-gestion-ambiental) |
+| Seguridad | ISO 45001, peligros/riesgos, prevención | [Seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) |
+| Auditoría | ISO 19011, planificación, hallazgos | [Auditoría](/curso-de-auditoria) |
+| Datos | Power BI, dashboards HSEQ | [Power BI](/curso-de-power-bi) |
 
 ## Certificaciones clave
 
@@ -77,13 +77,13 @@ HSEQ significa Health, Safety, Environment and Quality (Salud, Seguridad, Ambien
 
 ## Plan de formación recomendado
 
-1. [Gestión de calidad](/cursos/gestion-de-calidad) — fundamentos de sistemas de gestión.
-2. [Seguridad y salud en el trabajo](/cursos/seguridad-y-salud-en-el-trabajo) — peligros, riesgos, prevención.
-3. [Gestión ambiental](/cursos/gestion-ambiental) — aspectos, impactos, residuos.
-4. [Auditoría](/cursos/auditoria) — verificación de sistemas.
-5. [Power BI](/cursos/power-bi) — dashboards de indicadores HSEQ.
+1. [Gestión de calidad](/curso-de-gestion-de-calidad) — fundamentos de sistemas de gestión.
+2. [Seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) — peligros, riesgos, prevención.
+3. [Gestión ambiental](/curso-de-gestion-ambiental) — aspectos, impactos, residuos.
+4. [Auditoría](/curso-de-auditoria) — verificación de sistemas.
+5. [Power BI](/curso-de-power-bi) — dashboards de indicadores HSEQ.
 
-La [ruta de seguridad, ambiente y sostenibilidad](/rutas/seguridad-ambiente-y-sostenibilidad) integra estos cursos en un itinerario estructurado.
+La [ruta de seguridad, ambiente y sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) integra estos cursos en un itinerario estructurado.
 
 ## Preguntas frecuentes
 

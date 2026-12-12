@@ -26,7 +26,7 @@ robots: "index, follow"
 
 # Qué es Lean Six Sigma y cuándo conviene aprenderlo
 
-Lean Six Sigma es la combinación de dos metodologías de mejora de procesos: Lean, que elimina desperdicios y acelera el flujo, y Six Sigma, que reduce la variabilidad y los defectos usando datos y análisis estadístico. Juntas forman un enfoque potente para resolver problemas de proceso de manera estructurada, basada en evidencia y orientada a resultados medibles. El [curso de Lean Six Sigma](/cursos/lean-six-sigma) te enseña a aplicar DMAIC y las herramientas estadísticas esenciales para liderar proyectos de mejora.
+Lean Six Sigma es la combinación de dos metodologías de mejora de procesos: Lean, que elimina desperdicios y acelera el flujo, y Six Sigma, que reduce la variabilidad y los defectos usando datos y análisis estadístico. Juntas forman un enfoque potente para resolver problemas de proceso de manera estructurada, basada en evidencia y orientada a resultados medibles. El [curso de Lean Six Sigma](/curso-de-lean-six-sigma) te enseña a aplicar DMAIC y las herramientas estadísticas esenciales para liderar proyectos de mejora.
 
 > **Aviso editorial:** Este artículo resume conceptos con fines educativos. La aplicación de Lean Six Sigma debe adaptarse al contexto de cada organización.
 
@@ -64,7 +64,7 @@ La unión fue natural: Lean acelera el proceso eliminando lo que sobra; Six Sigm
 | Ritmo | Mejoras rápidas (Kaizen events) | Proyectos estructurados (semanas a meses) |
 | Resultado típico | Menos tiempo de ciclo, menos inventario | Menos defectos, menos variabilidad |
 
-Un profesional que domina ambos puede elegir la herramienta correcta según el problema: si el proceso es lento y burocrático, aplica Lean. Si el proceso tiene resultados impredecibles, aplica Six Sigma. Si tiene ambos problemas, aplica Lean Six Sigma. Para visualizar y analizar los datos que sustentan tus proyectos de mejora, el [curso de Power BI](/cursos/power-bi) te permite construir dashboards que comuniquen resultados con claridad.
+Un profesional que domina ambos puede elegir la herramienta correcta según el problema: si el proceso es lento y burocrático, aplica Lean. Si el proceso tiene resultados impredecibles, aplica Six Sigma. Si tiene ambos problemas, aplica Lean Six Sigma. Para visualizar y analizar los datos que sustentan tus proyectos de mejora, el [curso de Power BI](/curso-de-power-bi) te permite construir dashboards que comuniquen resultados con claridad.
 
 ## La estructura de cinturones
 
@@ -117,17 +117,17 @@ Depende de tu objetivo:
 - **Si quieres complementar tu perfil profesional:** un Yellow Belt o Green Belt agrega una competencia valorada en supervisores, coordinadores y gerentes de cualquier área.
 - **Si solo quieres resolver un problema puntual:** no necesitas certificarte. Aprende DMAIC, aplica el método y mide los resultados. La certificación es para validar competencias, no para aprender.
 
-El [curso de Lean Six Sigma](/cursos/lean-six-sigma) recomendado por Edvanta te da las bases para entender y aplicar la metodología, tanto si buscas certificarte como si solo quieres resolver problemas con método.
+El [curso de Lean Six Sigma](/curso-de-lean-six-sigma) recomendado por Edvanta te da las bases para entender y aplicar la metodología, tanto si buscas certificarte como si solo quieres resolver problemas con método.
 
 ## Ruta de aprendizaje sugerida
 
-1. [Lean](/cursos/lean) — Empieza por aquí. Entiende los desperdicios, el flujo de valor y las herramientas básicas (5S, VSM, Kaizen).
-2. [Lean Six Sigma](/cursos/lean-six-sigma) — Aprende DMAIC, las herramientas estadísticas básicas y cómo estructurar un proyecto de mejora.
-3. [Power BI](/cursos/power-bi) — Domina la visualización y el análisis de datos. Six Sigma sin datos es solo intuición.
-4. [Gestión de proyectos](/cursos/gestion-de-proyectos) — Aprende a gestionar proyectos de mejora con alcance, cronograma y recursos definidos.
-5. [Gestión de calidad](/cursos/gestion-de-calidad) — Integra la mejora de procesos con sistemas de gestión, indicadores y auditorías.
+1. [Lean](/curso-de-lean) — Empieza por aquí. Entiende los desperdicios, el flujo de valor y las herramientas básicas (5S, VSM, Kaizen).
+2. [Lean Six Sigma](/curso-de-lean-six-sigma) — Aprende DMAIC, las herramientas estadísticas básicas y cómo estructurar un proyecto de mejora.
+3. [Power BI](/curso-de-power-bi) — Domina la visualización y el análisis de datos. Six Sigma sin datos es solo intuición.
+4. [Gestión de proyectos](/curso-de-gestion-de-proyectos) — Aprende a gestionar proyectos de mejora con alcance, cronograma y recursos definidos.
+5. [Gestión de calidad](/curso-de-gestion-de-calidad) — Integra la mejora de procesos con sistemas de gestión, indicadores y auditorías.
 
-También te recomendamos explorar la [ruta de calidad y auditoría](/rutas/calidad-y-auditoria) y la [ruta de proyectos y mejora de procesos](/rutas/proyectos-y-mejora-de-procesos) de Edvanta.
+También te recomendamos explorar la [ruta de calidad y auditoría](/rutas/aseguramiento-de-calidad-desde-cero) y la [ruta de proyectos y mejora de procesos](/articulos/cursos-de-gestion-de-proyectos-con-certificado) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -145,7 +145,7 @@ Green Belt lidera proyectos de mejora en su área, usualmente a tiempo parcial (
 
 ### ¿Puedo tomar el curso de Lean Six Sigma sin haber tomado Lean?
 
-Sí. El [curso de Lean Six Sigma](/cursos/lean-six-sigma) incluye los fundamentos de ambas metodologías. Sin embargo, si tu interés principal es la eficiencia y la eliminación de desperdicios, empezar por el [curso de Lean](/cursos/lean) te dará una base más sólida en esa área específica.
+Sí. El [curso de Lean Six Sigma](/curso-de-lean-six-sigma) incluye los fundamentos de ambas metodologías. Sin embargo, si tu interés principal es la eficiencia y la eliminación de desperdicios, empezar por el [curso de Lean](/curso-de-lean) te dará una base más sólida en esa área específica.
 
 ---
 

@@ -61,10 +61,10 @@ La diferencia está en la intencionalidad. Un curso aislado dice "tuve curiosida
 
 | Área | Cursos recomendados |
 |---|---|
-| Calidad y mejora | [Gestión de calidad](/cursos/gestion-de-calidad), [Auditoría](/cursos/auditoria), [Lean Six Sigma](/cursos/lean-six-sigma) |
-| Datos y analítica | [Power BI](/cursos/power-bi), [Excel](https://edutin.com/sh-10219), [Análisis de datos](https://edutin.com/sh-20360) |
-| Proyectos | [Gestión de proyectos](/cursos/gestion-de-proyectos), [Lean](/cursos/lean) |
-| HSEQ | [Seguridad y salud en el trabajo](/cursos/seguridad-y-salud-en-el-trabajo), [Gestión ambiental](/cursos/gestion-ambiental) |
+| Calidad y mejora | [Gestión de calidad](/curso-de-gestion-de-calidad), [Auditoría](/curso-de-auditoria), [Lean Six Sigma](/curso-de-lean-six-sigma) |
+| Datos y analítica | [Power BI](/curso-de-power-bi), [Excel](https://edutin.com/sh-10219), [Análisis de datos](https://edutin.com/sh-20360) |
+| Proyectos | [Gestión de proyectos](/curso-de-gestion-de-proyectos), [Lean](/curso-de-lean) |
+| HSEQ | [Seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo), [Gestión ambiental](/curso-de-gestion-ambiental) |
 | Marketing | [Marketing digital](https://edutin.com/sh-14836) |
 | Administrativo | [Asistente administrativo](https://edutin.com/sh-21034), [Gestión del talento humano](https://edutin.com/sh-22969) |
 
@@ -80,10 +80,10 @@ No hagas cursos al azar. Diseña una ruta con propósito:
 
 Ejemplo para perfil de analista de calidad:
 
-1. [Gestión de calidad](/cursos/gestion-de-calidad) — fundamentos (mes 1)
-2. [Auditoría](/cursos/auditoria) — verificación (mes 2)
-3. [Lean Six Sigma](/cursos/lean-six-sigma) — mejora de procesos (mes 3)
-4. [Power BI](/cursos/power-bi) — dashboards de indicadores (mes 4)
+1. [Gestión de calidad](/curso-de-gestion-de-calidad) — fundamentos (mes 1)
+2. [Auditoría](/curso-de-auditoria) — verificación (mes 2)
+3. [Lean Six Sigma](/curso-de-lean-six-sigma) — mejora de procesos (mes 3)
+4. [Power BI](/curso-de-power-bi) — dashboards de indicadores (mes 4)
 
 ## Cómo presentar los cursos en tu CV
 
@@ -143,10 +143,10 @@ Esto demuestra aplicación práctica, no solo acumulación de certificados.
 
 | Perfil actual | Perfil objetivo | Ruta recomendada |
 |---|---|---|
-| Administrativo | Analista de calidad | [Gestión de calidad](/cursos/gestion-de-calidad) → [Auditoría](/cursos/auditoria) → [Power BI](/cursos/power-bi) |
-| Operario/técnico | Coordinador HSEQ | [SST](/cursos/seguridad-y-salud-en-el-trabajo) → [Gestión ambiental](/cursos/gestion-ambiental) → [Auditoría](/cursos/auditoria) |
-| Cualquier área | Analista de datos | [Power BI](/cursos/power-bi) → [Excel](https://edutin.com/sh-10219) → [Análisis de datos](https://edutin.com/sh-20360) |
-| Profesional junior | Gestor de proyectos | [Gestión de proyectos](/cursos/gestion-de-proyectos) → [Lean](/cursos/lean) → [Lean Six Sigma](/cursos/lean-six-sigma) |
+| Administrativo | Analista de calidad | [Gestión de calidad](/curso-de-gestion-de-calidad) → [Auditoría](/curso-de-auditoria) → [Power BI](/curso-de-power-bi) |
+| Operario/técnico | Coordinador HSEQ | [SST](/curso-de-seguridad-y-salud-en-el-trabajo) → [Gestión ambiental](/curso-de-gestion-ambiental) → [Auditoría](/curso-de-auditoria) |
+| Cualquier área | Analista de datos | [Power BI](/curso-de-power-bi) → [Excel](https://edutin.com/sh-10219) → [Análisis de datos](https://edutin.com/sh-20360) |
+| Profesional junior | Gestor de proyectos | [Gestión de proyectos](/curso-de-gestion-de-proyectos) → [Lean](/curso-de-lean) → [Lean Six Sigma](/curso-de-lean-six-sigma) |
 
 ## Preguntas frecuentes
 

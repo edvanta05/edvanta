@@ -167,7 +167,7 @@ D) Toma de decisiones basada en evidencia
 - Paso 1: Recordar los 7 principios: enfoque al cliente, liderazgo, compromiso de las personas, enfoque a procesos, mejora, decisiones basadas en evidencia, gestión de relaciones.
 - Paso 2: "Reducción de costos" no está en la lista. Es un resultado deseable, no un principio. **Respuesta: C**.
 
-Si quieres dominar estos conceptos, te recomendamos nuestro [Curso de Gestión de Calidad](/cursos/gestion-de-calidad) y el [curso de Gestión de calidad de Edutin](https://edutin.com/sh-9060).
+Si quieres dominar estos conceptos, te recomendamos nuestro [Curso de Gestión de Calidad](/curso-de-gestion-de-calidad) y el [curso de Gestión de calidad de Edutin](https://edutin.com/sh-9060).
 
 ### Ejemplo 3: Análisis de datos
 
@@ -184,7 +184,7 @@ D) M
 - Paso 3: M (Power Query) se usa para transformación de datos, no para medidas. Se elimina D.
 - Paso 4: DAX (Data Analysis Expressions) es el lenguaje para medidas. **Respuesta: C**.
 
-Para profundizar, consulta nuestro [Curso de Power BI](/cursos/power-bi) y el [curso de Power BI de Edutin](https://edutin.com/sh-9086).
+Para profundizar, consulta nuestro [Curso de Power BI](/curso-de-power-bi) y el [curso de Power BI de Edutin](https://edutin.com/sh-9086).
 
 ## Cómo prepararse antes del examen
 
@@ -259,8 +259,8 @@ No cambies una respuesta solo porque "esta otra opción suena bien".
 - [Curso de Gestión del tiempo en Edutin](https://edutin.com/sh-15974): aprende a administrar el tiempo bajo presión.
 
 En Edvanta también ofrecemos:
-- [Curso de Auditoría](/cursos/auditoria): prepárate para exámenes de certificación en auditoría.
-- [Ruta de Calidad y Auditoría](/rutas/calidad-y-auditoria): donde los exámenes de certificación ISO son un requisito frecuente.
+- [Curso de Auditoría](/curso-de-auditoria): prepárate para exámenes de certificación en auditoría.
+- [Ruta de Calidad y Auditoría](/rutas/aseguramiento-de-calidad-desde-cero): donde los exámenes de certificación ISO son un requisito frecuente.
 
 ## Preguntas frecuentes
 

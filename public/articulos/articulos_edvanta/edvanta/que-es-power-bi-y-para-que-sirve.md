@@ -26,7 +26,7 @@ robots: "index, follow"
 
 # Qué es Power BI y para qué sirve en el trabajo
 
-Power BI es una plataforma de Microsoft para conectar datos, transformarlos, modelarlos y convertirlos en informes visuales interactivos. En palabras simples: toma datos que están dispersos en Excel, bases de datos, sistemas de gestión o páginas web, los organiza y los presenta como dashboards que cualquier persona puede entender. Si quieres dominar esta herramienta desde cero, el [curso de Power BI](/cursos/power-bi) te ofrece una ruta estructurada con ejercicios prácticos.
+Power BI es una plataforma de Microsoft para conectar datos, transformarlos, modelarlos y convertirlos en informes visuales interactivos. En palabras simples: toma datos que están dispersos en Excel, bases de datos, sistemas de gestión o páginas web, los organiza y los presenta como dashboards que cualquier persona puede entender. Si quieres dominar esta herramienta desde cero, el [curso de Power BI](/curso-de-power-bi) te ofrece una ruta estructurada con ejercicios prácticos.
 
 > **Aviso editorial:** Este artículo tiene fines educativos. Las funcionalidades, precios y requisitos de Power BI pueden cambiar. Consulta la documentación oficial de Microsoft para información actualizada.
 
@@ -86,7 +86,7 @@ Un gráfico bien diseñado comunica más que una tabla de números. Power BI per
 
 ### Hacer análisis que Excel no puede
 
-Power BI maneja millones de filas sin problemas, relaciona tablas de distintas fuentes, aplica transformaciones complejas con Power Query y crea medidas dinámicas con DAX. Son capacidades que Excel tiene de forma limitada o que requieren complementos. Si además quieres aplicar el análisis de datos a la mejora de procesos, el [curso de Lean Six Sigma](/cursos/lean-six-sigma) te enseña a usar datos para reducir defectos y variabilidad.
+Power BI maneja millones de filas sin problemas, relaciona tablas de distintas fuentes, aplica transformaciones complejas con Power Query y crea medidas dinámicas con DAX. Son capacidades que Excel tiene de forma limitada o que requieren complementos. Si además quieres aplicar el análisis de datos a la mejora de procesos, el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) te enseña a usar datos para reducir defectos y variabilidad.
 
 ### Colaborar con datos actualizados
 
@@ -100,7 +100,7 @@ Un dashboard de ventas puede mostrar: facturación por mes, comparación contra 
 
 ### Calidad
 
-Un dashboard de calidad puede incluir: tasa de defectos por línea de producción, no conformidades abiertas vs. cerradas, tiempo promedio de cierre de acciones correctivas, resultados de auditorías por área y quejas de clientes por categoría. Si trabajas en este ámbito, el [curso de gestión de calidad](/cursos/gestion-de-calidad) te da las bases para entender qué indicadores monitorear y cómo interpretarlos.
+Un dashboard de calidad puede incluir: tasa de defectos por línea de producción, no conformidades abiertas vs. cerradas, tiempo promedio de cierre de acciones correctivas, resultados de auditorías por área y quejas de clientes por categoría. Si trabajas en este ámbito, el [curso de gestión de calidad](/curso-de-gestion-de-calidad) te da las bases para entender qué indicadores monitorear y cómo interpretarlos.
 
 ### Operaciones y logística
 
@@ -130,7 +130,7 @@ No necesitas saber programar para empezar con Power BI, pero ayuda tener:
 - **Lógica de datos:** entender qué es una tabla, una fila, una columna y cómo se relacionan.
 - **Curiosidad analítica:** querer entender qué dicen los números, no solo mostrarlos.
 
-Si vienes de Excel, la transición es natural. Power Query de Power BI se parece a las transformaciones que haces con fórmulas; las tablas dinámicas de Excel tienen su equivalente en las visualizaciones de Power BI. Para quienes buscan una formación guiada en análisis de datos, la [ruta de datos y Power BI](/rutas/datos-y-power-bi) ofrece un itinerario completo desde los fundamentos hasta dashboards profesionales.
+Si vienes de Excel, la transición es natural. Power Query de Power BI se parece a las transformaciones que haces con fórmulas; las tablas dinámicas de Excel tienen su equivalente en las visualizaciones de Power BI. Para quienes buscan una formación guiada en análisis de datos, la [ruta de datos y Power BI](/rutas/datos-para-la-industria-farmaceutica) ofrece un itinerario completo desde los fundamentos hasta dashboards profesionales.
 
 ## Power BI vs Excel: ¿cuándo usar cada uno?
 
@@ -177,7 +177,7 @@ Si estás empezando desde cero, este orden te ayudará a construir bases sólida
 
 6. **Publica y comparte.** Sube tu reporte a Power BI Service, configura la actualización programada, crea un dashboard y compártelo con alguien para recibir retroalimentación.
 
-Para seguir esta ruta con contenido guiado, ejercicios prácticos y un curso estructurado, puedes consultar el [curso de Power BI](/cursos/power-bi) que Edvanta recomienda como parte de su ruta de aprendizaje en datos y analítica.
+Para seguir esta ruta con contenido guiado, ejercicios prácticos y un curso estructurado, puedes consultar el [curso de Power BI](/curso-de-power-bi) que Edvanta recomienda como parte de su ruta de aprendizaje en datos y analítica.
 
 ## Preguntas frecuentes
 
@@ -199,7 +199,7 @@ Con dedicación de algunas horas por semana, en un mes puedes crear dashboards b
 
 ### ¿Power BI reemplaza a Excel?
 
-No. Son herramientas complementarias. Excel sigue siendo mejor para análisis ad-hoc, modelos financieros, simulaciones y trabajo individual con datos. Power BI es mejor para dashboards interactivos, colaboración, grandes volúmenes de datos y actualización automática. La mayoría de los profesionales usan ambos. Si tu objetivo es aplicar estas habilidades en la mejora de procesos, el [curso de Lean Six Sigma](/cursos/lean-six-sigma) te enseña a usar datos para reducir defectos y variabilidad con metodología DMAIC.
+No. Son herramientas complementarias. Excel sigue siendo mejor para análisis ad-hoc, modelos financieros, simulaciones y trabajo individual con datos. Power BI es mejor para dashboards interactivos, colaboración, grandes volúmenes de datos y actualización automática. La mayoría de los profesionales usan ambos. Si tu objetivo es aplicar estas habilidades en la mejora de procesos, el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) te enseña a usar datos para reducir defectos y variabilidad con metodología DMAIC.
 
 ---
 

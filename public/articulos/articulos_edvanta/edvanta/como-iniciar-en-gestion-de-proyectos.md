@@ -26,7 +26,7 @@ robots: "index, follow"
 
 # Cómo iniciar en gestión de proyectos sin experiencia previa
 
-Nadie te va a dar un proyecto de un millón de dólares para que aprendas. Pero puedes empezar con lo que tienes a mano: un evento, una mejora en tu área, una iniciativa personal. La gestión de proyectos se aprende haciendo, y cuanto más pequeño el primer proyecto, más rápido el aprendizaje. El [curso de gestión de proyectos](/cursos/gestion-de-proyectos) te da las bases estructuradas para planificar, ejecutar y cerrar proyectos con método.
+Nadie te va a dar un proyecto de un millón de dólares para que aprendas. Pero puedes empezar con lo que tienes a mano: un evento, una mejora en tu área, una iniciativa personal. La gestión de proyectos se aprende haciendo, y cuanto más pequeño el primer proyecto, más rápido el aprendizaje. El [curso de gestión de proyectos](/curso-de-gestion-de-proyectos) te da las bases estructuradas para planificar, ejecutar y cerrar proyectos con método.
 
 > **Aviso editorial:** Este artículo ofrece orientación educativa. La práctica de gestión de proyectos debe adaptarse al contexto y los requisitos de cada organización.
 
@@ -50,7 +50,7 @@ Nadie te va a dar un proyecto de un millón de dólares para que aprendas. Pero 
 - Implementar un cambio en tu área (nuevo formato, nuevo procedimiento, nuevo software).
 - Planificar unas vacaciones familiares (destino, vuelos, alojamiento, actividades, presupuesto).
 
-Cada una de estas actividades tiene alcance, tiempo, costo, interesados y riesgos. Si las abordas con método, estás gestionando proyectos. La diferencia entre el principiante y el profesional no es el tamaño del proyecto: es el método. Si además quieres que tus proyectos sean más eficientes eliminando desperdicios, el [curso de Lean](/cursos/lean) te enseña a optimizar el flujo de trabajo y reducir lo que no agrega valor.
+Cada una de estas actividades tiene alcance, tiempo, costo, interesados y riesgos. Si las abordas con método, estás gestionando proyectos. La diferencia entre el principiante y el profesional no es el tamaño del proyecto: es el método. Si además quieres que tus proyectos sean más eficientes eliminando desperdicios, el [curso de Lean](/curso-de-lean) te enseña a optimizar el flujo de trabajo y reducir lo que no agrega valor.
 
 ## Tu primer proyecto: dónde encontrarlo
 
@@ -138,13 +138,13 @@ Guarda esta documentación. Cuando te pregunten en una entrevista "¿has gestion
 
 ## Ruta de formación recomendada
 
-1. [Gestión de proyectos](/cursos/gestion-de-proyectos) — Fundamentos, ciclo de vida, herramientas y roles.
-2. [Lean](/cursos/lean) — Agrega eficiencia a tus proyectos eliminando desperdicios y mejorando el flujo.
-3. [Lean Six Sigma](/cursos/lean-six-sigma) — Complementa con análisis de datos y metodología DMAIC para resolver problemas de raíz.
-4. [Power BI](/cursos/power-bi) — Construye dashboards de avance de proyectos para comunicar con claridad.
-5. [Gestión de calidad](/cursos/gestion-de-calidad) — Procesos, indicadores y mejora continua aplicados a la gestión de proyectos.
+1. [Gestión de proyectos](/curso-de-gestion-de-proyectos) — Fundamentos, ciclo de vida, herramientas y roles.
+2. [Lean](/curso-de-lean) — Agrega eficiencia a tus proyectos eliminando desperdicios y mejorando el flujo.
+3. [Lean Six Sigma](/curso-de-lean-six-sigma) — Complementa con análisis de datos y metodología DMAIC para resolver problemas de raíz.
+4. [Power BI](/curso-de-power-bi) — Construye dashboards de avance de proyectos para comunicar con claridad.
+5. [Gestión de calidad](/curso-de-gestion-de-calidad) — Procesos, indicadores y mejora continua aplicados a la gestión de proyectos.
 
-También te recomendamos la [ruta de proyectos y mejora de procesos](/rutas/proyectos-y-mejora-de-procesos) de Edvanta, que integra estos cursos en un itinerario de aprendizaje.
+También te recomendamos la [ruta de proyectos y mejora de procesos](/articulos/cursos-de-gestion-de-proyectos-con-certificado) de Edvanta, que integra estos cursos en un itinerario de aprendizaje.
 
 ## Preguntas frecuentes
 
@@ -158,7 +158,7 @@ El CAPM (Certified Associate in Project Management) del PMI está diseñado para
 
 ### ¿Ágil o predictivo para empezar?
 
-Aprende los fundamentos de ambos. El enfoque predictivo te da la disciplina de planificar. El enfoque ágil te da la flexibilidad de adaptarte. La mayoría de los proyectos reales usan un híbrido. El [curso de gestión de proyectos](/cursos/gestion-de-proyectos) cubre las bases de ambos enfoques.
+Aprende los fundamentos de ambos. El enfoque predictivo te da la disciplina de planificar. El enfoque ágil te da la flexibilidad de adaptarte. La mayoría de los proyectos reales usan un híbrido. El [curso de gestión de proyectos](/curso-de-gestion-de-proyectos) cubre las bases de ambos enfoques.
 
 ---
 

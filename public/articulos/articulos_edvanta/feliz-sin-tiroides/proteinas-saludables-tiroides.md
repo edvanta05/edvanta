@@ -216,15 +216,15 @@ La proteína es un pilar de la alimentación compatible con la salud tiroidea. P
 
 La clave está en la variedad: rotar las fuentes de proteína asegura un espectro completo de aminoácidos y micronutrientes.
 
-Para más información sobre alimentación y tiroides, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo) y la [Colección Sana tu Tiroides](/guias/coleccion-sana-tiroides).
+Para más información sobre alimentación y tiroides, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y la [Colección Sana tu Tiroides](/guia/coleccion-bienestar-tiroideo).
 
 ## Artículos relacionados
 
 - [5 almuerzos antiinflamatorios para hipotiroidismo](/articulos/almuerzos-antiinflamatorios-hipotiroidismo)
 - [Ensaladas completas para la tiroides](/articulos/ensaladas-completas-tiroides)
 - [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
-- [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo)
-- [Nutrición tiroidea: guía de alimentos](/nutricion-tiroidea)
+- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
+- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 

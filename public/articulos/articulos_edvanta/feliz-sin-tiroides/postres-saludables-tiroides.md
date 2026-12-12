@@ -265,15 +265,15 @@ Disfrutar de un postre no está reñido con cuidar tu salud tiroidea. La clave e
 
 Estos postres no solo son seguros para tu tratamiento: son nutritivos, saciantes y deliciosos. Porque el autocuidado también incluye darte gustos que te hagan bien.
 
-Para más recetas compatibles con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo) y la [Colección Sana tu Tiroides](/guias/coleccion-sana-tiroides).
+Para más recetas compatibles con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y la [Colección Sana tu Tiroides](/guia/coleccion-bienestar-tiroideo).
 
 ## Artículos relacionados
 
 - [Snacks saludables para la tiroides](/articulos/snacks-saludables-tiroides)
 - [7 desayunos compatibles con la levotiroxina](/articulos/desayunos-compatibles-levotiroxina)
 - [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
-- [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo)
-- [Nutrición tiroidea: guía de alimentos](/nutricion-tiroidea)
+- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
+- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 

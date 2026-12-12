@@ -77,7 +77,7 @@ Lo que realmente importa es la formación específica en sistemas de gestión y 
 - Análisis de causa raíz.
 - Conocimiento del sector donde se audita (farmacéutico, manufactura, servicios).
 
-El [curso de gestión de calidad](/cursos/gestion-de-calidad) te da las bases del sistema que vas a auditar. Sin entender el SGC, no puedes evaluarlo.
+El [curso de gestión de calidad](/curso-de-gestion-de-calidad) te da las bases del sistema que vas a auditar. Sin entender el SGC, no puedes evaluarlo.
 
 ## Certificaciones que necesitas
 
@@ -89,7 +89,7 @@ El [curso de gestión de calidad](/cursos/gestion-de-calidad) te da las bases de
 
 La certificación de auditor interno es suficiente para empezar. La de auditor líder es necesaria si quieres auditar para organismos certificadores o como consultor independiente.
 
-El [curso de auditoría](/cursos/auditoria) cubre las bases de la práctica de auditoría aplicables a cualquier norma de sistemas de gestión.
+El [curso de auditoría](/curso-de-auditoria) cubre las bases de la práctica de auditoría aplicables a cualquier norma de sistemas de gestión.
 
 ## Habilidades clave
 
@@ -113,7 +113,7 @@ El [curso de auditoría](/cursos/auditoria) cubre las bases de la práctica de a
 
 *Fuente: estimaciones basadas en portales de empleo (Computrabajo, Indeed, LinkedIn) a julio 2026. Los valores pueden variar.*
 
-Los auditores con certificación de auditor líder y experiencia en normas adicionales (ISO 14001, ISO 45001) suelen estar en el rango superior. La [ruta de calidad y auditoría](/rutas/calidad-y-auditoria) integra estas competencias.
+Los auditores con certificación de auditor líder y experiencia en normas adicionales (ISO 14001, ISO 45001) suelen estar en el rango superior. La [ruta de calidad y auditoría](/rutas/aseguramiento-de-calidad-desde-cero) integra estas competencias.
 
 ## Plan de carrera paso a paso
 
@@ -121,14 +121,14 @@ Los auditores con certificación de auditor líder y experiencia en normas adici
 
 - Estudia los principios de gestión de calidad.
 - Lee ISO 9001:2015 (no la memorices, entiéndela).
-- Toma el [curso de gestión de calidad](/cursos/gestion-de-calidad) para dominar procesos, indicadores y mejora continua.
+- Toma el [curso de gestión de calidad](/curso-de-gestion-de-calidad) para dominar procesos, indicadores y mejora continua.
 
 ### Fase 2: Formación en auditoría (1 mes)
 
 - Toma un curso de auditor interno ISO 9001 (16-24 horas).
 - Estudia ISO 19011:2018.
 - Practica redactando hallazgos con el formato criterio-evidencia-conclusión.
-- Toma el [curso de auditoría](/cursos/auditoria) para reforzar la práctica.
+- Toma el [curso de auditoría](/curso-de-auditoria) para reforzar la práctica.
 
 ### Fase 3: Práctica supervisada (2-3 meses)
 
@@ -140,7 +140,7 @@ Los auditores con certificación de auditor líder y experiencia en normas adici
 
 - Obtén tu certificado de auditor interno.
 - Si tu sector lo requiere, especialízate (ISO 13485 para dispositivos médicos, ISO 22000 para alimentos).
-- Complementa con [Lean Six Sigma](/cursos/lean-six-sigma) para agregar herramientas de mejora a tu perfil.
+- Complementa con [Lean Six Sigma](/curso-de-lean-six-sigma) para agregar herramientas de mejora a tu perfil.
 
 ### Fase 5: Crecimiento profesional (1-2 años)
 
@@ -171,7 +171,7 @@ Sí, una vez que tienes experiencia y certificación de auditor líder. Los audi
 
 ### ¿Qué normas adicionales debería aprender?
 
-Después de ISO 9001, las más valoradas son ISO 14001 (gestión ambiental) e ISO 45001 (seguridad y salud en el trabajo). El perfil HSEQ integrado es muy buscado. La [ruta de seguridad, ambiente y sostenibilidad](/rutas/seguridad-ambiente-y-sostenibilidad) cubre estas áreas.
+Después de ISO 9001, las más valoradas son ISO 14001 (gestión ambiental) e ISO 45001 (seguridad y salud en el trabajo). El perfil HSEQ integrado es muy buscado. La [ruta de seguridad, ambiente y sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) cubre estas áreas.
 
 ---
 

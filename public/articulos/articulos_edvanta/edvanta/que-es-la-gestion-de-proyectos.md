@@ -26,7 +26,7 @@ robots: "index, follow"
 
 # Qué es la gestión de proyectos y cómo se aplica
 
-Un proyecto es un esfuerzo temporal que se emprende para crear un producto, servicio o resultado único. La gestión de proyectos es la aplicación de conocimientos, habilidades, herramientas y técnicas a las actividades del proyecto para cumplir sus requisitos. Dicho en simple: es el arte y la ciencia de convertir una idea en un resultado concreto, con un plazo, un presupuesto y un equipo definidos. El [curso de gestión de proyectos](/cursos/gestion-de-proyectos) te enseña las bases para planificar, ejecutar y cerrar proyectos con método.
+Un proyecto es un esfuerzo temporal que se emprende para crear un producto, servicio o resultado único. La gestión de proyectos es la aplicación de conocimientos, habilidades, herramientas y técnicas a las actividades del proyecto para cumplir sus requisitos. Dicho en simple: es el arte y la ciencia de convertir una idea en un resultado concreto, con un plazo, un presupuesto y un equipo definidos. El [curso de gestión de proyectos](/curso-de-gestion-de-proyectos) te enseña las bases para planificar, ejecutar y cerrar proyectos con método.
 
 > **Aviso editorial:** Este artículo resume conceptos con fines educativos. La práctica de gestión de proyectos debe adaptarse al contexto, la metodología y los requisitos de cada organización.
 
@@ -80,7 +80,7 @@ El Project Management Institute (PMI) estructura la gestión de proyectos en cin
 
 ### 2. Planificación
 
-Es la fase más importante y la que más se salta. Planificar no es perder tiempo: es reducir la incertidumbre antes de gastar recursos. Muchos proyectos de mejora se benefician de incorporar principios de eficiencia; el [curso de Lean](/cursos/lean) te enseña a eliminar desperdicios y optimizar el flujo de trabajo. Incluye:
+Es la fase más importante y la que más se salta. Planificar no es perder tiempo: es reducir la incertidumbre antes de gastar recursos. Muchos proyectos de mejora se benefician de incorporar principios de eficiencia; el [curso de Lean](/curso-de-lean) te enseña a eliminar desperdicios y optimizar el flujo de trabajo. Incluye:
 
 - **Alcance detallado:** qué se entrega, con qué especificaciones, qué queda fuera.
 - **EDT (estructura de desglose del trabajo):** descomposición del proyecto en paquetes de trabajo manejables.
@@ -146,7 +146,7 @@ No necesitas software costoso para gestionar proyectos. Estas herramientas cubre
 
 ## Ruta de aprendizaje sugerida
 
-1. **Fundamentos.** Comprende el ciclo de vida del proyecto, el triángulo de hierro y los roles. El [curso de gestión de proyectos](/cursos/gestion-de-proyectos) te da las bases estructuradas.
+1. **Fundamentos.** Comprende el ciclo de vida del proyecto, el triángulo de hierro y los roles. El [curso de gestión de proyectos](/curso-de-gestion-de-proyectos) te da las bases estructuradas.
 
 2. **Herramientas prácticas.** Aprende a hacer un cronograma, una matriz de riesgos y un informe de avance. Practica con un proyecto real, por pequeño que sea.
 
@@ -154,11 +154,11 @@ No necesitas software costoso para gestionar proyectos. Estas herramientas cubre
 
 4. **Habilidades blandas.** Negociación, comunicación, resolución de conflictos, liderazgo sin autoridad jerárquica. Son tan importantes como las técnicas.
 
-5. **Mejora de procesos.** Complementa con el [curso de Lean](/cursos/lean) y el [curso de Lean Six Sigma](/cursos/lean-six-sigma) para agregar herramientas de eficiencia y reducción de desperdicios a tus proyectos.
+5. **Mejora de procesos.** Complementa con el [curso de Lean](/curso-de-lean) y el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) para agregar herramientas de eficiencia y reducción de desperdicios a tus proyectos.
 
-6. **Datos e indicadores.** Usa el [curso de Power BI](/cursos/power-bi) para construir dashboards de avance de proyectos.
+6. **Datos e indicadores.** Usa el [curso de Power BI](/curso-de-power-bi) para construir dashboards de avance de proyectos.
 
-También te recomendamos la [ruta de proyectos y mejora de procesos](/rutas/proyectos-y-mejora-de-procesos) de Edvanta.
+También te recomendamos la [ruta de proyectos y mejora de procesos](/articulos/cursos-de-gestion-de-proyectos-con-certificado) de Edvanta.
 
 ## Preguntas frecuentes
 

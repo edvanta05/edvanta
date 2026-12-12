@@ -252,8 +252,8 @@ En matemáticas, química y física:
 - [Curso de Productividad en Edutin](https://edutin.com/sh-15975): organiza tu tiempo para mantener la consistencia en los repasos.
 
 En Edvanta también ofrecemos:
-- [Curso de Power BI](/cursos/power-bi): aplica repetición espaciada para dominar fórmulas DAX.
-- [Ruta de Datos y Power BI](/rutas/datos-y-power-bi): donde la memorización de funciones y sintaxis es clave.
+- [Curso de Power BI](/curso-de-power-bi): aplica repetición espaciada para dominar fórmulas DAX.
+- [Ruta de Datos y Power BI](/rutas/datos-para-la-industria-farmaceutica): donde la memorización de funciones y sintaxis es clave.
 
 ## Preguntas frecuentes
 

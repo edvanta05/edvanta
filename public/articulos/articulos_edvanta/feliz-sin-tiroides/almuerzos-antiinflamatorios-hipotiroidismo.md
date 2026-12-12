@@ -346,7 +346,7 @@ Sí. La trucha, la sardina y el jurel también son ricos en omega-3. El atún fr
 
 ### ¿Estos almuerzos son aptos para Hashimoto?
 
-Sí. Todas las recetas están diseñadas con ingredientes antiinflamatorios que pueden ser beneficiosos como parte de una estrategia de autocuidado para personas con tiroiditis de Hashimoto. Para más información, consulta nuestra [Dieta Antiinflamatoria para la Tiroides](/guias/dieta-antiinflamatoria).
+Sí. Todas las recetas están diseñadas con ingredientes antiinflamatorios que pueden ser beneficiosos como parte de una estrategia de autocuidado para personas con tiroiditis de Hashimoto. Para más información, consulta nuestra [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria).
 
 ### ¿Puedo incluir lácteos en estos almuerzos?
 
@@ -356,15 +356,15 @@ Si tu levotiroxina es matutina y el almuerzo es al mediodía, han pasado al meno
 
 Estos cinco almuerzos demuestran que comer de forma antiinflamatoria y compatible con tu tratamiento tiroideo no es sinónimo de comidas aburridas o restrictivas. Con ingredientes accesibles y preparaciones sencillas, puedes nutrir tu cuerpo con los nutrientes que necesita mientras disfrutas de platos variados y sabrosos.
 
-Para más ideas de comidas, te invitamos a explorar nuestro [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo) y la guía [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo).
+Para más ideas de comidas, te invitamos a explorar nuestro [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo) y la guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo).
 
 ## Artículos relacionados
 
 - [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
 - [Cenas ligeras para hipotiroidismo](/articulos/cenas-ligeras-hipotiroidismo)
-- [Dieta Antiinflamatoria para la Tiroides](/guias/dieta-antiinflamatoria)
-- [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo)
-- [Nutrición tiroidea: guía de alimentos](/nutricion-tiroidea)
+- [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria)
+- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
+- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 

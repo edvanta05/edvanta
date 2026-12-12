@@ -208,7 +208,7 @@ Los adaptógenos como la ashwagandha y la rhodiola representan un área de inter
 
 La mejor estrategia de autocuidado para la tiroides sigue siendo la que tiene mayor respaldo científico: tomar la levotiroxina correctamente, mantener una alimentación equilibrada con propiedades antiinflamatorias, hacer actividad física regular, dormir bien y manejar el estrés con herramientas basadas en evidencia.
 
-Para profundizar en estrategias de autocuidado seguras y basadas en evidencia, te invitamos a explorar nuestra [Guía de Autocuidado para la Tiroides](/guias/autocuidado) y la [Colección Sana tu Tiroides](/guias/coleccion-sana-tiroides).
+Para profundizar en estrategias de autocuidado seguras y basadas en evidencia, te invitamos a explorar nuestra [Guía de Autocuidado para la Tiroides](/guia/curso-autocuidado-de-la-tiroides) y la [Colección Sana tu Tiroides](/guia/coleccion-bienestar-tiroideo).
 
 ## Artículos relacionados
 
@@ -216,7 +216,7 @@ Para profundizar en estrategias de autocuidado seguras y basadas en evidencia, t
 - [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
 - [Vivir sin tiroides](/articulos/vivir-sin-tiroides)
 - [Tiroiditis de Hashimoto](/enfermedades/hashimoto)
-- [Guía de Autocuidado para la Tiroides](/guias/autocuidado)
+- [Guía de Autocuidado para la Tiroides](/guia/curso-autocuidado-de-la-tiroides)
 
 ## Referencias
 

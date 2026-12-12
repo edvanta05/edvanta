@@ -194,8 +194,8 @@ La técnica Feynman es ideal para grupos de estudio. Cada miembro prepara una ex
 - [Curso de Química en Edutin](https://edutin.com/sh-9355): aplica Feynman a conceptos químicos abstractos.
 
 En Edvanta también ofrecemos:
-- [Curso de Auditoría](/cursos/auditoria): explica hallazgos de auditoría en lenguaje claro.
-- [Ruta de Calidad y Auditoría](/rutas/calidad-y-auditoria): donde la comunicación clara de conceptos técnicos es esencial.
+- [Curso de Auditoría](/curso-de-auditoria): explica hallazgos de auditoría en lenguaje claro.
+- [Ruta de Calidad y Auditoría](/rutas/aseguramiento-de-calidad-desde-cero): donde la comunicación clara de conceptos técnicos es esencial.
 
 ## Preguntas frecuentes
 

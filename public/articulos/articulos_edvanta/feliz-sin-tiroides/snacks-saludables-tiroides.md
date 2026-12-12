@@ -184,15 +184,15 @@ Combina proteína con carbohidrato complejo: un huevo duro con una fruta, hummus
 
 Los snacks pueden ser aliados de tu salud tiroidea cuando los eliges con criterio. La regla de oro es la misma que para cualquier comida: separar de la levotiroxina, evitar interferentes cerca de la dosis y preferir alimentos reales sobre productos ultraprocesados.
 
-Para más ideas de alimentación compatible con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo) y el [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo).
+Para más ideas de alimentación compatible con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y el [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo).
 
 ## Artículos relacionados
 
 - [7 desayunos compatibles con la levotiroxina](/articulos/desayunos-compatibles-levotiroxina)
 - [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
 - [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
-- [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo)
-- [Nutrición tiroidea: guía de alimentos](/nutricion-tiroidea)
+- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
+- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 

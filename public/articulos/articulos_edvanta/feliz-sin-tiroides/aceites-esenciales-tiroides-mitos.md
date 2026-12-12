@@ -206,15 +206,15 @@ Los aceites esenciales pueden tener un lugar en el bienestar general como recurs
 
 La aromaterapia debe entenderse como lo que es: una herramienta de bienestar, no un tratamiento médico. Si decides usarla, hazlo con información, precaución y siempre en comunicación con tu equipo de salud.
 
-Para conocer estrategias de autocuidado con respaldo científico, te invitamos a explorar nuestra [Guía de Autocuidado para la Tiroides](/guias/autocuidado) y la [Colección Sana tu Tiroides](/guias/coleccion-sana-tiroides).
+Para conocer estrategias de autocuidado con respaldo científico, te invitamos a explorar nuestra [Guía de Autocuidado para la Tiroides](/guia/curso-autocuidado-de-la-tiroides) y la [Colección Sana tu Tiroides](/guia/coleccion-bienestar-tiroideo).
 
 ## Artículos relacionados
 
 - [Adaptógenos y tiroides: lo que dice la evidencia](/articulos/adaptogenos-tiroides-ashwagandha)
 - [Infusión de jengibre y cúrcuma: propiedades y precauciones](/articulos/infusion-jengibre-curcuma-tiroides)
-- [Guía de Autocuidado para la Tiroides](/guias/autocuidado)
+- [Guía de Autocuidado para la Tiroides](/guia/curso-autocuidado-de-la-tiroides)
 - [Hipotiroidismo: información completa](/enfermedades/hipotiroidismo)
-- [Nutrición tiroidea: guía de alimentos](/nutricion-tiroidea)
+- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 

@@ -26,7 +26,7 @@ robots: "index, follow"
 
 # Salidas laborales en gestión ambiental y sostenibilidad
 
-La gestión ambiental dejó de ser un área marginal para convertirse en una función estratégica dentro de las organizaciones. Regulaciones más estrictas, presión de consumidores, criterios de inversión ESG y la urgencia del cambio climático están creando una demanda creciente de profesionales que sepan gestionar impactos ambientales, cumplir requisitos legales y mejorar el desempeño sostenible. Si quieres formarte en esta área, el [curso de gestión ambiental](/cursos/gestion-ambiental) te da las bases conceptuales y prácticas para empezar.
+La gestión ambiental dejó de ser un área marginal para convertirse en una función estratégica dentro de las organizaciones. Regulaciones más estrictas, presión de consumidores, criterios de inversión ESG y la urgencia del cambio climático están creando una demanda creciente de profesionales que sepan gestionar impactos ambientales, cumplir requisitos legales y mejorar el desempeño sostenible. Si quieres formarte en esta área, el [curso de gestión ambiental](/curso-de-gestion-ambiental) te da las bases conceptuales y prácticas para empezar.
 
 > **Aviso editorial:** Este artículo describe tendencias del mercado laboral con fines de orientación educativa. Las condiciones específicas dependen del país, el sector y la coyuntura económica.
 
@@ -49,7 +49,7 @@ Tres fuerzas están impulsando la demanda de profesionales ambientales:
 - **Presión del mercado.** Las grandes empresas exigen a sus proveedores demostrar gestión ambiental. Las certificaciones ISO 14001 ya no son un diferenciador: son un requisito para entrar a muchas cadenas de suministro.
 - **Transición energética y economía circular.** La migración hacia energías limpias, la reducción de plásticos de un solo uso, la logística inversa y el ecodiseño están creando roles que no existían hace diez años.
 
-Según la Organización Internacional del Trabajo (OIT), la transición hacia una economía verde podría crear 24 millones de empleos a nivel global para 2030, muchos de ellos vinculados a la gestión ambiental, la eficiencia energética y la economía circular [1]. Para aprovechar esta demanda, el [curso de seguridad y salud en el trabajo](/cursos/seguridad-y-salud-en-el-trabajo) complementa tu perfil hacia el enfoque HSEQ que buscan las empresas.
+Según la Organización Internacional del Trabajo (OIT), la transición hacia una economía verde podría crear 24 millones de empleos a nivel global para 2030, muchos de ellos vinculados a la gestión ambiental, la eficiencia energética y la economía circular [1]. Para aprovechar esta demanda, el [curso de seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) complementa tu perfil hacia el enfoque HSEQ que buscan las empresas.
 
 ## Roles y cargos más demandados
 
@@ -63,7 +63,7 @@ Es el punto de entrada más común. Sus funciones incluyen:
 - Preparar informes para autoridades ambientales.
 - Realizar inspecciones internas y acompañar auditorías.
 
-**Formación típica:** técnico o tecnólogo en gestión ambiental, ingeniería ambiental o carreras afines. Un curso estructurado como el [curso de gestión ambiental](/cursos/gestion-ambiental) fortalece las bases conceptuales y prácticas.
+**Formación típica:** técnico o tecnólogo en gestión ambiental, ingeniería ambiental o carreras afines. Un curso estructurado como el [curso de gestión ambiental](/curso-de-gestion-ambiental) fortalece las bases conceptuales y prácticas.
 
 ### Coordinador HSEQ
 
@@ -75,7 +75,7 @@ Es el perfil integrado más buscado, especialmente en industria, construcción y
 - Reportar indicadores de desempeño a la dirección.
 - Liderar campañas de cultura ambiental y prevención de riesgos.
 
-**Formación típica:** profesional en ingeniería, administración o ciencias, con formación complementaria en sistemas de gestión. Las rutas de Edvanta en [calidad y auditoría](/rutas/calidad-y-auditoria) y [seguridad, ambiente y sostenibilidad](/rutas/seguridad-ambiente-y-sostenibilidad) están diseñadas para construir este perfil.
+**Formación típica:** profesional en ingeniería, administración o ciencias, con formación complementaria en sistemas de gestión. Las rutas de Edvanta en [calidad y auditoría](/rutas/aseguramiento-de-calidad-desde-cero) y [seguridad, ambiente y sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) están diseñadas para construir este perfil.
 
 ### Especialista en sostenibilidad
 
@@ -110,7 +110,7 @@ Puede ser interno (empleado de la organización) o externo (organismo certificad
 - Verificar el cierre de no conformidades.
 - Recomendar mejoras al sistema.
 
-**Formación típica:** curso de auditor interno o auditor líder en ISO 14001, más horas de práctica supervisada. El [curso de auditoría](/cursos/auditoria) de Edvanta cubre las bases de la práctica de auditoría aplicables a cualquier norma.
+**Formación típica:** curso de auditor interno o auditor líder en ISO 14001, más horas de práctica supervisada. El [curso de auditoría](/curso-de-auditoria) de Edvanta cubre las bases de la práctica de auditoría aplicables a cualquier norma.
 
 ## Sectores que contratan
 
@@ -134,11 +134,11 @@ No basta con saber que existe una ley: hay que saber interpretarla, aplicarla y 
 
 ### Manejo de datos e indicadores
 
-La gestión ambiental moderna se basa en datos. Saber recolectar, analizar y presentar indicadores de consumo, residuos y emisiones es tan importante como conocer la norma. Un dashboard de desempeño ambiental en Power BI comunica más que un informe de 50 páginas. El [curso de Power BI](/cursos/power-bi) te da esta habilidad.
+La gestión ambiental moderna se basa en datos. Saber recolectar, analizar y presentar indicadores de consumo, residuos y emisiones es tan importante como conocer la norma. Un dashboard de desempeño ambiental en Power BI comunica más que un informe de 50 páginas. El [curso de Power BI](/curso-de-power-bi) te da esta habilidad.
 
 ### Auditoría y verificación
 
-Saber auditar un SGA es una competencia transversal que aplica a cualquier sector. Implica planificar, entrevistar, recolectar evidencias, redactar hallazgos y hacer seguimiento. El [curso de auditoría](/cursos/auditoria) cubre estas bases.
+Saber auditar un SGA es una competencia transversal que aplica a cualquier sector. Implica planificar, entrevistar, recolectar evidencias, redactar hallazgos y hacer seguimiento. El [curso de auditoría](/curso-de-auditoria) cubre estas bases.
 
 ### Comunicación y formación
 
@@ -146,23 +146,23 @@ El coordinador ambiental pasa buena parte de su tiempo capacitando a otros: expl
 
 ### Visión integrada (HSEQ)
 
-Las organizaciones valoran cada vez más profesionales que entiendan la interrelación entre calidad, ambiente y seguridad. Un hallazgo ambiental puede tener causas en un proceso de calidad; un riesgo de seguridad puede generar un impacto ambiental. La [ruta de seguridad, ambiente y sostenibilidad](/rutas/seguridad-ambiente-y-sostenibilidad) de Edvanta está diseñada para desarrollar esta visión integrada.
+Las organizaciones valoran cada vez más profesionales que entiendan la interrelación entre calidad, ambiente y seguridad. Un hallazgo ambiental puede tener causas en un proceso de calidad; un riesgo de seguridad puede generar un impacto ambiental. La [ruta de seguridad, ambiente y sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) de Edvanta está diseñada para desarrollar esta visión integrada.
 
 ## Cómo construir un perfil competitivo
 
 ### Si estás empezando desde cero
 
-1. **Fórmate en los fundamentos.** Toma el [curso de gestión ambiental](/cursos/gestion-ambiental) para entender aspectos, impactos, requisitos legales, residuos e indicadores.
-2. **Complementa con seguridad.** El [curso de seguridad y salud en el trabajo](/cursos/seguridad-y-salud-en-el-trabajo) amplía tu perfil hacia HSEQ, que es lo que más contrata el mercado.
-3. **Aprende a medir.** Toma el [curso de Power BI](/cursos/power-bi) para construir dashboards de indicadores ambientales.
+1. **Fórmate en los fundamentos.** Toma el [curso de gestión ambiental](/curso-de-gestion-ambiental) para entender aspectos, impactos, requisitos legales, residuos e indicadores.
+2. **Complementa con seguridad.** El [curso de seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) amplía tu perfil hacia HSEQ, que es lo que más contrata el mercado.
+3. **Aprende a medir.** Toma el [curso de Power BI](/curso-de-power-bi) para construir dashboards de indicadores ambientales.
 4. **Practica en tu entorno.** Así no trabajes en el área, identifica aspectos ambientales de tu hogar u oficina: ¿cuánta agua consumen? ¿qué residuos generan? ¿cómo podrían reducir?
 5. **Busca práctica.** Postúlate a pasantías, voluntariados o roles junior en áreas HSEQ.
 
 ### Si ya trabajas en calidad o seguridad
 
-1. **Amplía hacia ambiente.** Tu conocimiento de sistemas de gestión (procesos, indicadores, auditorías) es directamente transferible. El [curso de gestión ambiental](/cursos/gestion-ambiental) te da la capa técnica que te falta.
+1. **Amplía hacia ambiente.** Tu conocimiento de sistemas de gestión (procesos, indicadores, auditorías) es directamente transferible. El [curso de gestión ambiental](/curso-de-gestion-ambiental) te da la capa técnica que te falta.
 2. **Integra los tres sistemas.** Aprende a identificar sinergias entre calidad, ambiente y seguridad: un mismo formato puede servir para tres normas; una misma auditoría puede cubrir tres sistemas.
-3. **Certifícate como auditor.** El [curso de auditoría](/cursos/auditoria) te prepara para auditar cualquier sistema de gestión.
+3. **Certifícate como auditor.** El [curso de auditoría](/curso-de-auditoria) te prepara para auditar cualquier sistema de gestión.
 
 ## El valor del perfil HSEQ integrado
 
@@ -172,15 +172,15 @@ El perfil HSEQ (calidad, ambiente, seguridad y salud en el trabajo) es uno de lo
 - **Visión sistémica.** Los problemas reales no respetan las fronteras entre calidad, ambiente y seguridad. Un derrame es un incidente ambiental y también de seguridad. Un producto no conforme puede generar un residuo peligroso.
 - **Escalabilidad profesional.** Un coordinador HSEQ puede crecer hacia jefatura HSEQ, gerencia de sostenibilidad o consultoría independiente.
 
-Para construir este perfil, Edvanta recomienda la [ruta de seguridad, ambiente y sostenibilidad](/rutas/seguridad-ambiente-y-sostenibilidad), que integra los cursos de gestión ambiental, seguridad y salud en el trabajo, y auditoría.
+Para construir este perfil, Edvanta recomienda la [ruta de seguridad, ambiente y sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis), que integra los cursos de gestión ambiental, seguridad y salud en el trabajo, y auditoría.
 
 ## Ruta de formación recomendada
 
-1. [Gestión ambiental](/cursos/gestion-ambiental) — Fundamentos, aspectos, impactos, residuos, indicadores.
-2. [Seguridad y salud en el trabajo](/cursos/seguridad-y-salud-en-el-trabajo) — Peligros, riesgos, prevención, cultura de seguridad.
-3. [Auditoría](/cursos/auditoria) — Planificación, evidencias, hallazgos, informes, seguimiento.
-4. [Power BI](/cursos/power-bi) — Dashboards de indicadores HSEQ para reportar resultados con claridad.
-5. [Gestión de calidad](/cursos/gestion-de-calidad) — Procesos, indicadores, no conformidades, mejora continua (complemento para el perfil HSEQ completo).
+1. [Gestión ambiental](/curso-de-gestion-ambiental) — Fundamentos, aspectos, impactos, residuos, indicadores.
+2. [Seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) — Peligros, riesgos, prevención, cultura de seguridad.
+3. [Auditoría](/curso-de-auditoria) — Planificación, evidencias, hallazgos, informes, seguimiento.
+4. [Power BI](/curso-de-power-bi) — Dashboards de indicadores HSEQ para reportar resultados con claridad.
+5. [Gestión de calidad](/curso-de-gestion-de-calidad) — Procesos, indicadores, no conformidades, mejora continua (complemento para el perfil HSEQ completo).
 
 ## Preguntas frecuentes
 

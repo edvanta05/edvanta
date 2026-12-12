@@ -285,14 +285,14 @@ Si tu cena fue ligera y temprano, un snack pequeño antes de dormir puede ser ac
 
 Una cena ligera, nutritiva y bien planificada puede mejorar tu digestión, tu sueño y la estabilidad de tu tratamiento tiroideo. La clave está en elegir proteínas de fácil digestión, vegetales cocidos, porciones moderadas y respetar el intervalo con tu dosis de levotiroxina si es nocturna.
 
-Para más ideas de comidas, te invitamos a explorar nuestro [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo) y la guía [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo).
+Para más ideas de comidas, te invitamos a explorar nuestro [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo) y la guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo).
 
 ## Artículos relacionados
 
 - [5 almuerzos antiinflamatorios para hipotiroidismo](/articulos/almuerzos-antiinflamatorios-hipotiroidismo)
 - [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
 - [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
-- [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo)
+- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
 - [Sopas y cremas para la tiroides](/articulos/sopas-y-cremas-tiroides)
 
 ## Referencias

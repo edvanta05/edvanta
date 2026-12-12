@@ -51,7 +51,7 @@ Tres palabras clave en esta definición:
 - **Independiente:** el auditor no debe auditar su propio trabajo. Si eres responsable de un proceso, otra persona debe auditarlo. La independencia protege la objetividad.
 - **Documentado:** todo se registra. El plan, las listas de verificación, las evidencias recolectadas, los hallazgos, el informe. Sin documentación, no hay auditoría.
 
-El propósito de una auditoría no es encontrar culpables ni castigar errores. Es verificar que el sistema de gestión funciona, identificar oportunidades de mejora y dar confianza a la organización y a sus partes interesadas de que los procesos están bajo control. Si quieres formarte en esta disciplina, el [curso de auditoría](/cursos/auditoria) te enseña el proceso completo desde la planificación hasta el seguimiento.
+El propósito de una auditoría no es encontrar culpables ni castigar errores. Es verificar que el sistema de gestión funciona, identificar oportunidades de mejora y dar confianza a la organización y a sus partes interesadas de que los procesos están bajo control. Si quieres formarte en esta disciplina, el [curso de auditoría](/curso-de-auditoria) te enseña el proceso completo desde la planificación hasta el seguimiento.
 
 ## Tipos de auditoría
 
@@ -73,7 +73,7 @@ Las auditorías se clasifican según quién las realiza y qué auditan:
 
 ## El proceso paso a paso
 
-Una auditoría típica sigue seis etapas. Aunque los nombres pueden variar según la organización, la lógica es la misma. Antes de auditar, conviene entender el sistema que se va a evaluar; el [curso de gestión de calidad](/cursos/gestion-de-calidad) te da las bases sobre procesos, indicadores y mejora continua.
+Una auditoría típica sigue seis etapas. Aunque los nombres pueden variar según la organización, la lógica es la misma. Antes de auditar, conviene entender el sistema que se va a evaluar; el [curso de gestión de calidad](/curso-de-gestion-de-calidad) te da las bases sobre procesos, indicadores y mejora continua.
 
 ### 1. Planificación
 
@@ -94,7 +94,7 @@ Al inicio de la auditoría, el equipo auditor se reúne con los responsables del
 - Resolver dudas logísticas (acceso a documentos, recorridos, disponibilidad de personas).
 - Reafirmar el carácter confidencial de la información.
 
-La reunión de apertura no debería tomar más de 15 a 30 minutos. Su propósito es alinear expectativas, no presentar la auditoría como una amenaza. Si estás construyendo tu perfil en esta área, la [ruta de calidad y auditoría](/rutas/calidad-y-auditoria) integra formación en sistemas de gestión y práctica de auditoría en un solo itinerario.
+La reunión de apertura no debería tomar más de 15 a 30 minutos. Su propósito es alinear expectativas, no presentar la auditoría como una amenaza. Si estás construyendo tu perfil en esta área, la [ruta de calidad y auditoría](/rutas/aseguramiento-de-calidad-desde-cero) integra formación en sistemas de gestión y práctica de auditoría en un solo itinerario.
 
 ### 3. Recolección de evidencias
 
@@ -206,7 +206,7 @@ Si quieres desarrollar competencias como auditor, este orden puede ayudarte:
 
 7. **Complementa con formación estructurada.** Un curso de auditoría te dará el marco conceptual y la práctica guiada que necesitas.
 
-Para desarrollar estas competencias con una ruta guiada, puedes consultar el [curso de auditoría](/cursos/auditoria) recomendado por Edvanta. También te puede interesar complementar con el [curso de gestión de calidad](/cursos/gestion-de-calidad) para entender mejor el sistema que vas a auditar.
+Para desarrollar estas competencias con una ruta guiada, puedes consultar el [curso de auditoría](/curso-de-auditoria) recomendado por Edvanta. También te puede interesar complementar con el [curso de gestión de calidad](/curso-de-gestion-de-calidad) para entender mejor el sistema que vas a auditar.
 
 ## Preguntas frecuentes
 
@@ -224,7 +224,7 @@ Depende del alcance. Una auditoría interna de un proceso puede tomar de 2 a 4 h
 
 ### ¿Qué pasa si encuentro una no conformidad grave?
 
-Se documenta, se presenta en la reunión de cierre y se acuerda un plazo para la acción correctiva. Si es una auditoría de certificación, una no conformidad mayor puede impedir la certificación hasta que se cierre. En una auditoría interna, es una oportunidad valiosa para mejorar antes de que el problema crezca. Para desarrollar un criterio sólido en la clasificación de hallazgos, el [curso de Lean Six Sigma](/cursos/lean-six-sigma) te entrena en el análisis de causas con datos, una habilidad que complementa perfectamente el perfil de auditor.
+Se documenta, se presenta en la reunión de cierre y se acuerda un plazo para la acción correctiva. Si es una auditoría de certificación, una no conformidad mayor puede impedir la certificación hasta que se cierre. En una auditoría interna, es una oportunidad valiosa para mejorar antes de que el problema crezca. Para desarrollar un criterio sólido en la clasificación de hallazgos, el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) te entrena en el análisis de causas con datos, una habilidad que complementa perfectamente el perfil de auditor.
 
 ---
 

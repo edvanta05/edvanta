@@ -214,15 +214,15 @@ El vinagre de manzana es un alimento tradicional con algunos beneficios document
 
 Si decides consumirlo, hazlo diluido, con moderación, separado de tu levotiroxina y como parte de una alimentación equilibrada. No esperes que el vinagre de manzana haga el trabajo que corresponde a tu medicación, tu alimentación y tu estilo de vida.
 
-Para aprender más sobre alimentación y tiroides, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo) y la [Colección Sana tu Tiroides](/guias/coleccion-sana-tiroides).
+Para aprender más sobre alimentación y tiroides, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y la [Colección Sana tu Tiroides](/guia/coleccion-bienestar-tiroideo).
 
 ## Artículos relacionados
 
 - [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
 - [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
 - [Infusión de jengibre y cúrcuma: propiedades y precauciones](/articulos/infusion-jengibre-curcuma-tiroides)
-- [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo)
-- [Nutrición tiroidea: guía de alimentos](/nutricion-tiroidea)
+- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
+- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 

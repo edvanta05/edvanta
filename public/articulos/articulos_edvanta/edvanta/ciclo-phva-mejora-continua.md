@@ -350,7 +350,7 @@ Los que pueda gestionar sin perder el foco. Una organización pequeña puede man
 
 ### ¿El PHVA reemplaza otras metodologías como DMAIC o Lean?
 
-No. Son complementarias. DMAIC es un PHVA más estructurado, con énfasis en datos y estadística. Lean añade el enfoque en eliminar desperdicios. Puedes usar PHVA para mejoras cotidianas y DMAIC para proyectos de alto impacto que requieren análisis estadístico. Si quieres profundizar en metodologías de mejora basadas en datos, el [curso de Lean Six Sigma](/cursos/lean-six-sigma) ofrece una ruta estructurada.
+No. Son complementarias. DMAIC es un PHVA más estructurado, con énfasis en datos y estadística. Lean añade el enfoque en eliminar desperdicios. Puedes usar PHVA para mejoras cotidianas y DMAIC para proyectos de alto impacto que requieren análisis estadístico. Si quieres profundizar en metodologías de mejora basadas en datos, el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) ofrece una ruta estructurada.
 
 ### ¿Necesito documentar cada PHVA?
 

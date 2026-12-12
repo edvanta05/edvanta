@@ -67,7 +67,7 @@ El estrés oxidativo está implicado en la fisiopatología de varias enfermedade
 
 Es importante aclarar que este efecto es complementario y no constituye un tratamiento. Una taza de té verde no revierte el daño tiroideo establecido, pero puede formar parte de un patrón alimentario con propiedades antiinflamatorias.
 
-Si quieres profundizar en cómo la alimentación puede ayudar a reducir la inflamación, te recomendamos nuestra guía [Dieta Antiinflamatoria para la Tiroides](/guias/dieta-antiinflamatoria).
+Si quieres profundizar en cómo la alimentación puede ayudar a reducir la inflamación, te recomendamos nuestra guía [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria).
 
 ### Salud cardiovascular
 
@@ -206,15 +206,15 @@ El té verde es una bebida con propiedades antioxidantes y antiinflamatorias que
 
 Dos a tres tazas al día, separadas de la medicación y de las comidas ricas en hierro, representan un consumo moderado y razonable para la mayoría de las personas. Como siempre, la decisión final debe tomarse en consulta con tu equipo de salud.
 
-Para complementar esta información, te invitamos a explorar nuestra guía [Jugos Funcionales para la Tiroides](/guias/jugos-funcionales), donde encontrarás recetas de bebidas diseñadas para apoyar tu bienestar tiroideo.
+Para complementar esta información, te invitamos a explorar nuestra guía [Jugos Funcionales para la Tiroides](/guia/jugos-digestivos-para-tu-tiroides), donde encontrarás recetas de bebidas diseñadas para apoyar tu bienestar tiroideo.
 
 ## Artículos relacionados
 
 - [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
 - [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
 - [Infusión de jengibre y cúrcuma: propiedades y precauciones](/articulos/infusion-jengibre-curcuma-tiroides)
-- [Dieta Antiinflamatoria para la Tiroides](/guias/dieta-antiinflamatoria)
-- [Nutrición tiroidea: guía de alimentos](/nutricion-tiroidea)
+- [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria)
+- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 

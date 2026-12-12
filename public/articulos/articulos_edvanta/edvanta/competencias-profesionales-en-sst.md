@@ -26,7 +26,7 @@ robots: "index, follow"
 
 # Competencias profesionales en SST para fortalecer tu perfil
 
-Tener el título no basta. En seguridad y salud en el trabajo, lo que diferencia a un profesional competente de uno que solo cumple expedientes son las habilidades prácticas: saber inspeccionar sin ser superficial, investigar incidentes sin buscar culpables, comunicar riesgos sin generar pánico y medir resultados sin maquillar indicadores. El [curso de seguridad y salud en el trabajo](/cursos/seguridad-y-salud-en-el-trabajo) te ayuda a desarrollar estas competencias desde los fundamentos.
+Tener el título no basta. En seguridad y salud en el trabajo, lo que diferencia a un profesional competente de uno que solo cumple expedientes son las habilidades prácticas: saber inspeccionar sin ser superficial, investigar incidentes sin buscar culpables, comunicar riesgos sin generar pánico y medir resultados sin maquillar indicadores. El [curso de seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) te ayuda a desarrollar estas competencias desde los fundamentos.
 
 > **Aviso editorial:** Este artículo describe competencias deseables con fines de orientación educativa. Los requisitos específicos dependen de la legislación de cada país y del perfil del cargo.
 
@@ -121,9 +121,9 @@ Son necesarios pero insuficientes. Miden el pasado, no previenen el futuro.
 - Porcentaje de trabajadores capacitados en temas críticos.
 - Porcentaje de acciones correctivas cerradas con verificación de eficacia.
 
-Los indicadores proactivos son más valiosos porque permiten actuar antes de que ocurra un accidente. Si las inspecciones están bajando, los reportes disminuyen y las acciones no se cierran, el sistema se está debilitando aunque la tasa de accidentalidad aún no lo refleje. Muchas organizaciones integran la SST con la gestión ambiental en un solo sistema HSEQ; el [curso de gestión ambiental](/cursos/gestion-ambiental) te prepara para ampliar tu perfil hacia esta visión integrada.
+Los indicadores proactivos son más valiosos porque permiten actuar antes de que ocurra un accidente. Si las inspecciones están bajando, los reportes disminuyen y las acciones no se cierran, el sistema se está debilitando aunque la tasa de accidentalidad aún no lo refleje. Muchas organizaciones integran la SST con la gestión ambiental en un solo sistema HSEQ; el [curso de gestión ambiental](/curso-de-gestion-ambiental) te prepara para ampliar tu perfil hacia esta visión integrada.
 
-Un dashboard en Power BI con estos indicadores, actualizado mensualmente, comunica más que un informe de 30 páginas. El [curso de Power BI](/cursos/power-bi) te da esta habilidad.
+Un dashboard en Power BI con estos indicadores, actualizado mensualmente, comunica más que un informe de 30 páginas. El [curso de Power BI](/curso-de-power-bi) te da esta habilidad.
 
 ## Formación y entrenamiento
 
@@ -149,13 +149,13 @@ El profesional de SST no tiene autoridad sobre todos los trabajadores, pero nece
 
 ## Ruta de formación recomendada
 
-1. [Seguridad y salud en el trabajo](/cursos/seguridad-y-salud-en-el-trabajo) — Fundamentos, peligros, riesgos, jerarquía de controles, sistema de gestión.
-2. [Gestión ambiental](/cursos/gestion-ambiental) — Amplía tu perfil hacia HSEQ integrando ambiente.
-3. [Auditoría](/cursos/auditoria) — Aprende a verificar sistemas de gestión y redactar hallazgos.
-4. [Power BI](/cursos/power-bi) — Construye dashboards de indicadores SST para reportar con claridad.
-5. [Gestión de calidad](/cursos/gestion-de-calidad) — Procesos, indicadores, no conformidades y mejora continua (complemento para perfil HSEQ).
+1. [Seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) — Fundamentos, peligros, riesgos, jerarquía de controles, sistema de gestión.
+2. [Gestión ambiental](/curso-de-gestion-ambiental) — Amplía tu perfil hacia HSEQ integrando ambiente.
+3. [Auditoría](/curso-de-auditoria) — Aprende a verificar sistemas de gestión y redactar hallazgos.
+4. [Power BI](/curso-de-power-bi) — Construye dashboards de indicadores SST para reportar con claridad.
+5. [Gestión de calidad](/curso-de-gestion-de-calidad) — Procesos, indicadores, no conformidades y mejora continua (complemento para perfil HSEQ).
 
-También te recomendamos explorar la [ruta de seguridad, ambiente y sostenibilidad](/rutas/seguridad-ambiente-y-sostenibilidad) de Edvanta, que integra estos cursos en un itinerario de aprendizaje estructurado.
+También te recomendamos explorar la [ruta de seguridad, ambiente y sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) de Edvanta, que integra estos cursos en un itinerario de aprendizaje estructurado.
 
 ## Preguntas frecuentes
 

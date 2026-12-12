@@ -44,7 +44,7 @@ En abril de 2026, el Ministerio de Salud afirmó que no existía un desabastecim
 
 ## Qué significa para el servicio farmacéutico
 
-Si el proyecto se convierte en norma, los servicios farmacéuticos y los gestores tendrán nuevas obligaciones de reporte y de información al usuario. Los equipos de farmacia necesitarán procesos claros de inventario, rotación y comunicación. El curso en vivo de Edvanta [Operación segura del servicio farmacéutico](/cursos/en-vivo/operacion-segura-servicio-farmaceutico) trabaja la recepción, el almacenamiento y la rotación desde la práctica.
+Si el proyecto se convierte en norma, los servicios farmacéuticos y los gestores tendrán nuevas obligaciones de reporte y de información al usuario. Los equipos de farmacia necesitarán procesos claros de inventario, rotación y comunicación. El curso en vivo de Edvanta [Operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico) trabaja la recepción, el almacenamiento y la rotación desde la práctica.
 
 ## Fuentes
 

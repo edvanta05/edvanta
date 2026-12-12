@@ -117,7 +117,7 @@ Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
 No tienes que entender todo esto en soledad.
 
 - **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Tu Ruta Oncológica](/contigo/ruta-oncologica/interes).** Deja tu interés y te avisamos cuando abra la ruta de acompañamiento para pacientes en tratamiento oncológico y sus familias.
+- **[Tu Ruta Oncológica](/contigo/oncologica/interes).** Deja tu interés y te avisamos cuando abra la ruta de acompañamiento para pacientes en tratamiento oncológico y sus familias.
 - **[Comunidad de ansiedad e insomnio](/comunidades/ansiedad-e-insomnio).** Para la ansiedad y el insomnio que pueden aparecer durante el diagnóstico y el tratamiento: herramientas y acompañamiento con reglas claras.
 
 Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.

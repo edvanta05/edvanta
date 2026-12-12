@@ -26,7 +26,7 @@ robots: "index, follow"
 
 # Qué es la gestión ambiental en una organización
 
-La gestión ambiental es el conjunto de actividades coordinadas que una organización realiza para controlar sus impactos sobre el medio ambiente, cumplir requisitos legales y mejorar su desempeño ambiental de manera continua. No es solo sembrar árboles o reciclar papel: es integrar criterios ambientales en cada decisión operativa, desde la compra de materias primas hasta la disposición final de residuos. El [curso de gestión ambiental](/cursos/gestion-ambiental) te da las bases para entender aspectos, impactos, requisitos legales e indicadores de desempeño.
+La gestión ambiental es el conjunto de actividades coordinadas que una organización realiza para controlar sus impactos sobre el medio ambiente, cumplir requisitos legales y mejorar su desempeño ambiental de manera continua. No es solo sembrar árboles o reciclar papel: es integrar criterios ambientales en cada decisión operativa, desde la compra de materias primas hasta la disposición final de residuos. El [curso de gestión ambiental](/curso-de-gestion-ambiental) te da las bases para entender aspectos, impactos, requisitos legales e indicadores de desempeño.
 
 > **Aviso editorial:** Este artículo resume conceptos con fines educativos. La implementación de un sistema de gestión ambiental debe ajustarse a la normativa aplicable en cada país y sector.
 
@@ -51,7 +51,7 @@ La norma ISO 14001 define un sistema de gestión ambiental (SGA) como la parte d
 - ¿Qué puede fallar y causar un daño ambiental (derrame, fuga, incendio)?
 - ¿Cómo se mejora año tras año el desempeño ambiental?
 
-La gestión ambiental no es exclusiva de fábricas o mineras. Un hospital genera residuos peligrosos, consume agua y energía, y usa sustancias químicas. Una oficina consume papel, electricidad y genera residuos electrónicos. Un restaurante genera residuos orgánicos, consume agua y puede verter grasas al alcantarillado. Toda organización interactúa con el medio ambiente. Si quieres desarrollar un perfil integrado que combine ambiente, seguridad y calidad, la [ruta de seguridad, ambiente y sostenibilidad](/rutas/seguridad-ambiente-y-sostenibilidad) te ofrece un itinerario completo hacia el enfoque HSEQ.
+La gestión ambiental no es exclusiva de fábricas o mineras. Un hospital genera residuos peligrosos, consume agua y energía, y usa sustancias químicas. Una oficina consume papel, electricidad y genera residuos electrónicos. Un restaurante genera residuos orgánicos, consume agua y puede verter grasas al alcantarillado. Toda organización interactúa con el medio ambiente. Si quieres desarrollar un perfil integrado que combine ambiente, seguridad y calidad, la [ruta de seguridad, ambiente y sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) te ofrece un itinerario completo hacia el enfoque HSEQ.
 
 ## Por qué importa hoy
 
@@ -82,7 +82,7 @@ Un SGA basado en ISO 14001 incluye estos elementos:
 | Auditoría interna | ¿El SGA funciona como dice que funciona? |
 | Revisión por la dirección | ¿El SGA sigue siendo adecuado? |
 
-La estructura es similar a la de cualquier sistema de gestión (calidad, SST) porque todas las normas ISO de sistemas de gestión comparten la estructura de alto nivel (Anexo SL). Esto facilita la integración: una organización puede tener un solo sistema que cubra calidad, ambiente y seguridad (HSEQ). El [curso de seguridad y salud en el trabajo](/cursos/seguridad-y-salud-en-el-trabajo) complementa tu perfil hacia el enfoque HSEQ integrado que el mercado laboral demanda.
+La estructura es similar a la de cualquier sistema de gestión (calidad, SST) porque todas las normas ISO de sistemas de gestión comparten la estructura de alto nivel (Anexo SL). Esto facilita la integración: una organización puede tener un solo sistema que cubra calidad, ambiente y seguridad (HSEQ). El [curso de seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) complementa tu perfil hacia el enfoque HSEQ integrado que el mercado laboral demanda.
 
 ## Aspectos e impactos ambientales
 
@@ -169,15 +169,15 @@ Lo que no se mide no se mejora. Algunos indicadores comunes:
 
 Si quieres desarrollar competencias en gestión ambiental, esta ruta te da un orden lógico:
 
-1. **Fundamentos.** Comprende qué es un sistema de gestión, cómo se estructura y qué significa el ciclo PHVA aplicado al ambiente. El [curso de gestión ambiental](/cursos/gestion-ambiental) te da las bases conceptuales y prácticas.
+1. **Fundamentos.** Comprende qué es un sistema de gestión, cómo se estructura y qué significa el ciclo PHVA aplicado al ambiente. El [curso de gestión ambiental](/curso-de-gestion-ambiental) te da las bases conceptuales y prácticas.
 
 2. **Normativa.** Estudia los requisitos legales ambientales de tu país. En Colombia: decreto 1076 de 2015, licencias ambientales, permisos de vertimientos, residuos peligrosos.
 
 3. **Norma ISO 14001.** Lee la norma, entiende sus requisitos y compáralos con la realidad de una organización que conozcas.
 
-4. **Herramientas complementarias.** La gestión ambiental se integra con otras disciplinas. El [curso de seguridad y salud en el trabajo](/cursos/seguridad-y-salud-en-el-trabajo) complementa tu perfil hacia HSEQ. El [curso de auditoría](/cursos/auditoria) te prepara para verificar el SGA.
+4. **Herramientas complementarias.** La gestión ambiental se integra con otras disciplinas. El [curso de seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) complementa tu perfil hacia HSEQ. El [curso de auditoría](/curso-de-auditoria) te prepara para verificar el SGA.
 
-5. **Datos e indicadores.** Aprende a medir, analizar y presentar datos ambientales. El [curso de Power BI](/cursos/power-bi) te ayuda a construir dashboards de desempeño ambiental.
+5. **Datos e indicadores.** Aprende a medir, analizar y presentar datos ambientales. El [curso de Power BI](/curso-de-power-bi) te ayuda a construir dashboards de desempeño ambiental.
 
 6. **Práctica.** Participa en la identificación de aspectos ambientales de tu organización, acompaña auditorías internas, lidera campañas de reducción de residuos o ahorro de agua.
 

@@ -26,7 +26,7 @@ robots: "index, follow"
 
 # Metodología DMAIC: define, mide, analiza, mejora y controla
 
-DMAIC es el método estructurado de Six Sigma para resolver problemas de proceso. Sus cinco fases —Define, Measure, Analyze, Improve, Control— guían al equipo desde la identificación del problema hasta la implementación de soluciones sostenibles, usando datos en cada paso para tomar decisiones basadas en evidencia, no en opiniones. El [curso de Lean Six Sigma](/cursos/lean-six-sigma) te enseña a aplicar DMAIC con herramientas estadísticas y casos prácticos.
+DMAIC es el método estructurado de Six Sigma para resolver problemas de proceso. Sus cinco fases —Define, Measure, Analyze, Improve, Control— guían al equipo desde la identificación del problema hasta la implementación de soluciones sostenibles, usando datos en cada paso para tomar decisiones basadas en evidencia, no en opiniones. El [curso de Lean Six Sigma](/curso-de-lean-six-sigma) te enseña a aplicar DMAIC con herramientas estadísticas y casos prácticos.
 
 > **Aviso editorial:** Este artículo resume conceptos con fines educativos. La aplicación de DMAIC debe adaptarse al contexto, los recursos y la cultura de cada organización.
 
@@ -195,7 +195,7 @@ Una empresa de servicios facturaba 2,000 documentos al mes con una tasa de error
 
 ### Control
 
-- Implementaron un dashboard en Power BI que muestra la tasa de error semanal por tipo y por facturador. Si quieres aprender a construir dashboards como este, el [curso de Power BI](/cursos/power-bi) te enseña desde la conexión de datos hasta la publicación de informes interactivos.
+- Implementaron un dashboard en Power BI que muestra la tasa de error semanal por tipo y por facturador. Si quieres aprender a construir dashboards como este, el [curso de Power BI](/curso-de-power-bi) te enseña desde la conexión de datos hasta la publicación de informes interactivos.
 - Establecieron alerta automática si la tasa supera el 3%.
 - Actualizaron el procedimiento de facturación.
 - Capacitaron a todo el equipo de facturación.
@@ -215,13 +215,13 @@ Una empresa de servicios facturaba 2,000 documentos al mes con una tasa de error
 
 ## Ruta de aprendizaje
 
-1. [Lean Six Sigma](/cursos/lean-six-sigma) — Aprende DMAIC completo, herramientas estadísticas y cómo estructurar proyectos de mejora.
-2. [Lean](/cursos/lean) — Complementa con eliminación de desperdicios, 5S, VSM y Kaizen.
-3. [Power BI](/cursos/power-bi) — Construye los dashboards de las fases Measure y Control.
-4. [Gestión de proyectos](/cursos/gestion-de-proyectos) — Gestiona tu proyecto DMAIC con alcance, cronograma y recursos.
-5. [Gestión de calidad](/cursos/gestion-de-calidad) — Integra la mejora de procesos con sistemas de gestión e indicadores.
+1. [Lean Six Sigma](/curso-de-lean-six-sigma) — Aprende DMAIC completo, herramientas estadísticas y cómo estructurar proyectos de mejora.
+2. [Lean](/curso-de-lean) — Complementa con eliminación de desperdicios, 5S, VSM y Kaizen.
+3. [Power BI](/curso-de-power-bi) — Construye los dashboards de las fases Measure y Control.
+4. [Gestión de proyectos](/curso-de-gestion-de-proyectos) — Gestiona tu proyecto DMAIC con alcance, cronograma y recursos.
+5. [Gestión de calidad](/curso-de-gestion-de-calidad) — Integra la mejora de procesos con sistemas de gestión e indicadores.
 
-También te recomendamos la [ruta de calidad y auditoría](/rutas/calidad-y-auditoria) y la [ruta de proyectos y mejora de procesos](/rutas/proyectos-y-mejora-de-procesos) de Edvanta.
+También te recomendamos la [ruta de calidad y auditoría](/rutas/aseguramiento-de-calidad-desde-cero) y la [ruta de proyectos y mejora de procesos](/articulos/cursos-de-gestion-de-proyectos-con-certificado) de Edvanta.
 
 ## Preguntas frecuentes
 
@@ -239,7 +239,7 @@ Idealmente sí. Los mejores proyectos DMAIC involucran a quien ejecuta el proces
 
 ### ¿Puedo aplicar DMAIC sin ser cinturón verde o negro?
 
-Sí. La metodología es de dominio público. Puedes aprenderla por tu cuenta o mediante un curso como el [curso de Lean Six Sigma](/cursos/lean-six-sigma) y aplicarla a problemas de tu área. La certificación valida tu competencia, pero no es un requisito para usar el método.
+Sí. La metodología es de dominio público. Puedes aprenderla por tu cuenta o mediante un curso como el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) y aplicarla a problemas de tu área. La certificación valida tu competencia, pero no es un requisito para usar el método.
 
 ---
 

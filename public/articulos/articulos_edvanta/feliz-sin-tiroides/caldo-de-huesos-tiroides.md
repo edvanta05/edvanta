@@ -71,7 +71,7 @@ Para las personas con enfermedades tiroideas, el caldo de huesos ofrece tres ven
 
 Existe una relación bidireccional entre la salud intestinal y la función tiroidea. La permeabilidad intestinal aumentada se ha asociado con enfermedades autoinmunes, incluyendo la tiroiditis de Hashimoto [2]. Los nutrientes del caldo de huesos, particularmente la glicina y la gelatina, pueden contribuir al mantenimiento de la barrera intestinal como parte de una alimentación integral.
 
-Si quieres profundizar en este tema, te invitamos a consultar nuestra guía [Dieta Antiinflamatoria para la Tiroides](/guias/dieta-antiinflamatoria), donde abordamos la relación entre inflamación, intestino y tiroides.
+Si quieres profundizar en este tema, te invitamos a consultar nuestra guía [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria), donde abordamos la relación entre inflamación, intestino y tiroides.
 
 ## Receta paso a paso
 
@@ -185,7 +185,7 @@ Una a dos tazas al día (250-500 ml) es una cantidad razonable para la mayoría 
 
 ### ¿El caldo de huesos rompe el ayuno?
 
-Sí, el caldo de huesos contiene aminoácidos y pequeñas cantidades de grasa que interrumpen el ayuno en sentido estricto. Si practicas ayuno intermitente como estrategia de autocuidado, consulta nuestra [Guía de Ayunos para la Tiroides](/guias/guia-ayunos) para entender cómo compatibilizar ambas prácticas.
+Sí, el caldo de huesos contiene aminoácidos y pequeñas cantidades de grasa que interrumpen el ayuno en sentido estricto. Si practicas ayuno intermitente como estrategia de autocuidado, consulta nuestra [Guía de Ayunos para la Tiroides](/guia/guia-completa-de-ayunos) para entender cómo compatibilizar ambas prácticas.
 
 ## Conclusión
 
@@ -193,15 +193,15 @@ El caldo de huesos es una preparación culinaria tradicional que ofrece colágen
 
 Como siempre, la clave está en la moderación, la separación horaria de la levotiroxina y la comunicación con tu equipo de salud. Un caldo no reemplaza la medicación, pero una alimentación consciente y sostenida puede marcar una diferencia significativa en tu bienestar diario.
 
-Para seguir aprendiendo, te invitamos a explorar la [Colección Sana tu Tiroides](/guias/coleccion-sana-tiroides), donde encontrarás guías completas sobre alimentación, autocuidado y manejo integral de la salud tiroidea.
+Para seguir aprendiendo, te invitamos a explorar la [Colección Sana tu Tiroides](/guia/coleccion-bienestar-tiroideo), donde encontrarás guías completas sobre alimentación, autocuidado y manejo integral de la salud tiroidea.
 
 ## Artículos relacionados
 
 - [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
 - [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
-- [Dieta Antiinflamatoria para la Tiroides](/guias/dieta-antiinflamatoria)
+- [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria)
 - [Sopas y cremas para la tiroides](/articulos/sopas-y-cremas-tiroides)
-- [Guía de Ayunos para la Tiroides](/guias/guia-ayunos)
+- [Guía de Ayunos para la Tiroides](/guia/guia-completa-de-ayunos)
 
 ## Referencias
 

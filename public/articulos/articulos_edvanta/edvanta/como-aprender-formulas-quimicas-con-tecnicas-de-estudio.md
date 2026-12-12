@@ -222,8 +222,8 @@ Para complementar tu aprendizaje de química, te recomendamos los siguientes rec
 - [Curso de Neurociencia en Edutin](https://edutin.com/sh-15973): entiende cómo tu cerebro procesa y almacena información química.
 
 En Edvanta también ofrecemos rutas de aprendizaje relacionadas:
-- [Ruta de Seguridad, Ambiente y Sostenibilidad](/rutas/seguridad-ambiente-y-sostenibilidad): donde la química ambiental es un pilar fundamental.
-- [Curso de Gestión Ambiental](/cursos/gestion-ambiental): aplica conceptos químicos a la protección del medio ambiente.
+- [Ruta de Seguridad, Ambiente y Sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis): donde la química ambiental es un pilar fundamental.
+- [Curso de Gestión Ambiental](/curso-de-gestion-ambiental): aplica conceptos químicos a la protección del medio ambiente.
 
 ## Preguntas frecuentes
 

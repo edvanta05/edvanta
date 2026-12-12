@@ -284,15 +284,15 @@ No, siempre que las consumas separadas de la dosis. Si tu levotiroxina es matuti
 
 Las sopas y cremas son una herramienta culinaria valiosa para las personas con enfermedades tiroideas. Fáciles de digerir, hidratantes y versátiles, permiten concentrar nutrientes en un formato reconfortante. Con un buen caldo de huesos como base y vegetales ricos en minerales, cada tazón es una inversión en tu bienestar.
 
-Para más recetas compatibles con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo) y el [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo).
+Para más recetas compatibles con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y el [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo).
 
 ## Artículos relacionados
 
 - [Caldo de huesos: preparación, nutrientes y tiroides](/articulos/caldo-de-huesos-tiroides)
 - [Cenas ligeras para hipotiroidismo](/articulos/cenas-ligeras-hipotiroidismo)
 - [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
-- [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo)
-- [Nutrición tiroidea: guía de alimentos](/nutricion-tiroidea)
+- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
+- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 

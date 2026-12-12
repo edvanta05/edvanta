@@ -221,7 +221,7 @@ Un dashboard (tablero de control) es la representación visual de los indicadore
 
 Para equipos que están empezando, Excel o Google Sheets con gráficos de tendencia y formato condicional (semáforos) es más que suficiente. La herramienta no hace la calidad: la disciplina de medir, analizar y actuar sí.
 
-Si tu organización maneja datos de múltiples fuentes y necesita dashboards interactivos, un [curso de Power BI](/cursos/power-bi) puede ayudarte a llevar el seguimiento de indicadores al siguiente nivel.
+Si tu organización maneja datos de múltiples fuentes y necesita dashboards interactivos, un [curso de Power BI](/curso-de-power-bi) puede ayudarte a llevar el seguimiento de indicadores al siguiente nivel.
 
 ## Análisis de tendencias y acciones
 

@@ -221,15 +221,15 @@ El magnesio es un mineral fundamental para la salud general y tiene relevancia e
 
 La mejor estrategia es obtener magnesio a través de una alimentación variada rica en vegetales de hoja verde, semillas, frutos secos, legumbres y chocolate oscuro. Si se considera la suplementación, debe hacerse bajo supervisión profesional y con la separación horaria adecuada de la levotiroxina.
 
-Para seguir aprendiendo sobre nutrición y tiroides, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo) y la [Guía de Autocuidado para la Tiroides](/guias/autocuidado).
+Para seguir aprendiendo sobre nutrición y tiroides, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y la [Guía de Autocuidado para la Tiroides](/guia/curso-autocuidado-de-la-tiroides).
 
 ## Artículos relacionados
 
 - [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
 - [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
 - [Semillas de lino y chía para la tiroides](/articulos/semillas-de-lino-tiroides)
-- [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo)
-- [Nutrición tiroidea: guía de alimentos](/nutricion-tiroidea)
+- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
+- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 

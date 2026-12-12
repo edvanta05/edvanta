@@ -53,11 +53,11 @@ Muchas personas cometen el error de empezar por las visualizaciones: abren Power
 5. **Visualizar** (gráficos y dashboards)
 6. **Publicar y compartir** (Power BI Service)
 
-Si sigues este orden, cada etapa se apoya en la anterior y evitas tener que rehacer trabajo. Para quienes buscan una formación integral en datos, la [ruta de datos y Power BI](/rutas/datos-y-power-bi) ofrece un itinerario completo que cubre desde los fundamentos hasta dashboards profesionales.
+Si sigues este orden, cada etapa se apoya en la anterior y evitas tener que rehacer trabajo. Para quienes buscan una formación integral en datos, la [ruta de datos y Power BI](/rutas/datos-para-la-industria-farmaceutica) ofrece un itinerario completo que cubre desde los fundamentos hasta dashboards profesionales.
 
 ## Etapa 1: Fundamentos de datos
 
-Antes de abrir Power BI, necesitas entender algunos conceptos básicos sobre datos. No toma más de una semana y te ahorrará meses de confusión. Si estás dando tus primeros pasos en esta herramienta, el [curso de Power BI](/cursos/power-bi) te guía desde la instalación hasta dashboards profesionales.
+Antes de abrir Power BI, necesitas entender algunos conceptos básicos sobre datos. No toma más de una semana y te ahorrará meses de confusión. Si estás dando tus primeros pasos en esta herramienta, el [curso de Power BI](/curso-de-power-bi) te guía desde la instalación hasta dashboards profesionales.
 
 ### Lo que debes aprender
 
@@ -124,7 +124,7 @@ Con los datos que limpiaste en la etapa 2:
 
 ## Etapa 4: Visualizaciones
 
-Aquí es donde los datos se convierten en información que cualquiera puede entender. Pero visualizar no es solo elegir un gráfico bonito: es elegir el gráfico correcto para lo que quieres comunicar. Complementar estas habilidades con el [curso de Lean Six Sigma](/cursos/lean-six-sigma) te permitirá aplicar análisis de datos a la mejora de procesos reales.
+Aquí es donde los datos se convierten en información que cualquiera puede entender. Pero visualizar no es solo elegir un gráfico bonito: es elegir el gráfico correcto para lo que quieres comunicar. Complementar estas habilidades con el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) te permitirá aplicar análisis de datos a la mejora de procesos reales.
 
 ### Lo que debes aprender
 
@@ -210,7 +210,7 @@ Un portafolio de dashboards es la mejor carta de presentación para buscar traba
 4. **Publica tu trabajo.** Crea un perfil en LinkedIn, publica capturas de tus dashboards, explica qué analizaste y qué encontraste. O crea un sitio sencillo con enlaces a tus reportes publicados en Power BI Service.
 5. **Documenta tu proceso.** Para cada dashboard, explica: qué datos usaste, cómo los transformaste, qué modelo creaste, qué medidas escribiste y qué conclusiones obtuviste.
 
-Para desarrollar estas habilidades con un curso estructurado que te guíe paso a paso, puedes consultar el [curso de Power BI](/cursos/power-bi) recomendado por Edvanta. También te puede interesar complementar con el [curso de Lean Six Sigma](/cursos/lean-six-sigma) si quieres aplicar análisis de datos a la mejora de procesos.
+Para desarrollar estas habilidades con un curso estructurado que te guíe paso a paso, puedes consultar el [curso de Power BI](/curso-de-power-bi) recomendado por Edvanta. También te puede interesar complementar con el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) si quieres aplicar análisis de datos a la mejora de procesos.
 
 ## Preguntas frecuentes
 
@@ -228,7 +228,7 @@ Sí. De hecho, muchas personas que aprenden Power BI vienen de Excel. Power Quer
 
 ### ¿Qué sigue después de esta ruta?
 
-Una vez que domines lo básico, puedes profundizar en: DAX avanzado (funciones de iteración, contexto de evaluación), Power Query avanzado (lenguaje M), optimización de modelos grandes, integración con Python y R, Power BI Embedded, administración de Power BI Service y certificación oficial de Microsoft (PL-300). Si quieres aplicar tus habilidades de datos a la mejora de procesos, el [curso de Lean Six Sigma](/cursos/lean-six-sigma) te enseña a usar análisis estadístico para reducir defectos y variabilidad.
+Una vez que domines lo básico, puedes profundizar en: DAX avanzado (funciones de iteración, contexto de evaluación), Power Query avanzado (lenguaje M), optimización de modelos grandes, integración con Python y R, Power BI Embedded, administración de Power BI Service y certificación oficial de Microsoft (PL-300). Si quieres aplicar tus habilidades de datos a la mejora de procesos, el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) te enseña a usar análisis estadístico para reducir defectos y variabilidad.
 
 ---
 

@@ -26,7 +26,7 @@ robots: "index, follow"
 
 # Qué es seguridad y salud en el trabajo
 
-La seguridad y salud en el trabajo (SST) es la disciplina que busca prevenir lesiones, enfermedades y daños a la salud de los trabajadores, promoviendo condiciones laborales seguras y saludables. No es un conjunto de carteleras ni una charla anual: es una función sistemática que identifica peligros, evalúa riesgos, implementa controles y verifica que funcionen. El [curso de seguridad y salud en el trabajo](/cursos/seguridad-y-salud-en-el-trabajo) te da las bases para comprender y aplicar estos conceptos en cualquier organización.
+La seguridad y salud en el trabajo (SST) es la disciplina que busca prevenir lesiones, enfermedades y daños a la salud de los trabajadores, promoviendo condiciones laborales seguras y saludables. No es un conjunto de carteleras ni una charla anual: es una función sistemática que identifica peligros, evalúa riesgos, implementa controles y verifica que funcionen. El [curso de seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) te da las bases para comprender y aplicar estos conceptos en cualquier organización.
 
 > **Aviso editorial:** Este artículo resume conceptos con fines educativos. La implementación de SST debe ajustarse a la legislación de cada país y a las condiciones específicas de cada organización.
 
@@ -120,7 +120,7 @@ Características de una cultura de seguridad madura:
 - **Aprendizaje, no culpa:** cuando ocurre un incidente, la pregunta no es "¿quién fue?" sino "¿qué falló en el sistema para que esto pudiera ocurrir?".
 - **Mejora continua:** los indicadores de SST se revisan periódicamente y las acciones correctivas se verifican, no solo se documentan.
 
-Construir cultura de seguridad toma años, pero empieza con decisiones concretas: reconocer a quien reporta un peligro, investigar incidentes sin buscar culpables, invertir en controles de ingeniería antes que en sanciones. Muchas organizaciones integran la SST con la gestión ambiental en un solo sistema; el [curso de gestión ambiental](/cursos/gestion-ambiental) te ayuda a ampliar tu perfil hacia el enfoque HSEQ. Si quieres una ruta completa que cubra ambos frentes, la [ruta de seguridad, ambiente y sostenibilidad](/rutas/seguridad-ambiente-y-sostenibilidad) integra estos conocimientos en un itinerario estructurado.
+Construir cultura de seguridad toma años, pero empieza con decisiones concretas: reconocer a quien reporta un peligro, investigar incidentes sin buscar culpables, invertir en controles de ingeniería antes que en sanciones. Muchas organizaciones integran la SST con la gestión ambiental en un solo sistema; el [curso de gestión ambiental](/curso-de-gestion-ambiental) te ayuda a ampliar tu perfil hacia el enfoque HSEQ. Si quieres una ruta completa que cubra ambos frentes, la [ruta de seguridad, ambiente y sostenibilidad](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) integra estos conocimientos en un itinerario estructurado.
 
 ## Errores frecuentes
 
@@ -132,17 +132,17 @@ Construir cultura de seguridad toma años, pero empieza con decisiones concretas
 
 ## Ruta de aprendizaje sugerida
 
-1. **Fundamentos SST.** Comprende peligros, riesgos, jerarquía de controles y componentes del sistema. El [curso de seguridad y salud en el trabajo](/cursos/seguridad-y-salud-en-el-trabajo) te da las bases.
+1. **Fundamentos SST.** Comprende peligros, riesgos, jerarquía de controles y componentes del sistema. El [curso de seguridad y salud en el trabajo](/curso-de-seguridad-y-salud-en-el-trabajo) te da las bases.
 
 2. **Normativa.** Estudia la legislación de tu país. En Colombia: Decreto 1072 de 2015, Resolución 0312 de 2019 (estándares mínimos), normas sectoriales.
 
 3. **Norma ISO 45001.** Lee la norma y entiende su estructura. Compárala con ISO 9001 e ISO 14001 para identificar sinergias.
 
-4. **Perfil HSEQ integrado.** Complementa con el [curso de gestión ambiental](/cursos/gestion-ambiental) y el [curso de gestión de calidad](/cursos/gestion-de-calidad) para construir un perfil integrado.
+4. **Perfil HSEQ integrado.** Complementa con el [curso de gestión ambiental](/curso-de-gestion-ambiental) y el [curso de gestión de calidad](/curso-de-gestion-de-calidad) para construir un perfil integrado.
 
-5. **Auditoría.** Aprende a verificar sistemas de gestión con el [curso de auditoría](/cursos/auditoria).
+5. **Auditoría.** Aprende a verificar sistemas de gestión con el [curso de auditoría](/curso-de-auditoria).
 
-6. **Indicadores.** Usa el [curso de Power BI](/cursos/power-bi) para construir dashboards de accidentalidad, ausentismo y cumplimiento.
+6. **Indicadores.** Usa el [curso de Power BI](/curso-de-power-bi) para construir dashboards de accidentalidad, ausentismo y cumplimiento.
 
 ## Preguntas frecuentes
 

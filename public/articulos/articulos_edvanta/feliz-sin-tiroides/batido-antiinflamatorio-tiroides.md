@@ -57,7 +57,7 @@ Un batido ofrece ventajas prácticas:
 - **Rapidez:** Se prepara en menos de 5 minutos.
 - **Versatilidad:** Puede adaptarse a preferencias, estaciones y disponibilidad de ingredientes.
 
-Si quieres profundizar en el enfoque antiinflamatorio aplicado a la tiroides, te recomendamos nuestra guía [Dieta Antiinflamatoria para la Tiroides](/guias/dieta-antiinflamatoria).
+Si quieres profundizar en el enfoque antiinflamatorio aplicado a la tiroides, te recomendamos nuestra guía [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria).
 
 ## Ingredientes y su justificación nutricional
 
@@ -194,15 +194,15 @@ Este batido antiinflamatorio es una preparación alimentaria sencilla, nutritiva
 
 La clave está en la separación horaria de la levotiroxina, la moderación en las porciones y la comunicación con tu equipo de salud. Un batido no cambia el curso de una enfermedad tiroidea, pero una alimentación consciente, sostenida en el tiempo y guiada por información de calidad, sí puede marcar una diferencia en tu bienestar diario.
 
-Para seguir aprendiendo sobre alimentación y tiroides, te invitamos a explorar nuestra [Guía de Jugos Funcionales para la Tiroides](/guias/jugos-funcionales) y la [Colección Sana tu Tiroides](/guias/coleccion-sana-tiroides).
+Para seguir aprendiendo sobre alimentación y tiroides, te invitamos a explorar nuestra [Guía de Jugos Funcionales para la Tiroides](/guia/jugos-digestivos-para-tu-tiroides) y la [Colección Sana tu Tiroides](/guia/coleccion-bienestar-tiroideo).
 
 ## Artículos relacionados
 
 - [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
 - [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
-- [Dieta Antiinflamatoria para la Tiroides](/guias/dieta-antiinflamatoria)
-- [Jugos Funcionales para la Tiroides](/guias/jugos-funcionales)
-- [Nutrición tiroidea: guía de alimentos](/nutricion-tiroidea)
+- [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria)
+- [Jugos Funcionales para la Tiroides](/guia/jugos-digestivos-para-tu-tiroides)
+- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 

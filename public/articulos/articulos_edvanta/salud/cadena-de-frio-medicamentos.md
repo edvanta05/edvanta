@@ -55,7 +55,7 @@ Siempre revisa las condiciones del empaque o del inserto: son las que mandan.
 
 ## Formación práctica
 
-La cadena de frío es uno de los temas del curso en vivo [Operación segura del servicio farmacéutico](/cursos/en-vivo/operacion-segura-servicio-farmaceutico), dirigido a auxiliares y regentes. Conoce también las [funciones del auxiliar de farmacia](/articulos/funciones-auxiliar-de-farmacia).
+La cadena de frío es uno de los temas del curso en vivo [Operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico), dirigido a auxiliares y regentes. Conoce también las [funciones del auxiliar de farmacia](/articulos/funciones-auxiliar-de-farmacia).
 
 ## Preguntas frecuentes
 

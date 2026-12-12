@@ -247,15 +247,15 @@ El batch cooking es una de las estrategias de autocuidado más poderosas para pe
 
 No necesitas ser un chef ni pasar todo el domingo en la cocina. Con 2-3 horas de preparación inteligente, puedes tener la semana resuelta y dedicar tu energía a lo que realmente importa.
 
-Para más herramientas de organización, te invitamos a explorar nuestro [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo) y la guía [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo).
+Para más herramientas de organización, te invitamos a explorar nuestro [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo) y la guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo).
 
 ## Artículos relacionados
 
 - [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
 - [7 desayunos compatibles con la levotiroxina](/articulos/desayunos-compatibles-levotiroxina)
 - [5 almuerzos antiinflamatorios para hipotiroidismo](/articulos/almuerzos-antiinflamatorios-hipotiroidismo)
-- [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo)
-- [Guía de Autocuidado para la Tiroides](/guias/autocuidado)
+- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
+- [Guía de Autocuidado para la Tiroides](/guia/curso-autocuidado-de-la-tiroides)
 
 ## Referencias
 

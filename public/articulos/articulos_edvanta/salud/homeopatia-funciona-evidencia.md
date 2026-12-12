@@ -34,7 +34,7 @@ Los productos homeopáticos muy diluidos rara vez causan efectos tóxicos direct
 
 El **Decreto 3554 de 2004** regula el registro sanitario, la fabricación, el control de calidad, la importación, la comercialización, la publicidad y la vigilancia de los medicamentos homeopáticos para uso humano. El INVIMA otorga sus registros y vigila su calidad. Los preparados magistrales y oficinales elaborados en farmacias homeopáticas autorizadas tienen reglas propias.
 
-Si eres profesional del sector y trabajas con estos productos, la [Escuela de Asuntos Regulatorios](/escuelas/regulatorios) de Edvanta tiene un curso sobre su regulación.
+Si eres profesional del sector y trabajas con estos productos, la [Escuela de Asuntos Regulatorios](/escuelas/asuntos-regulatorios) de Edvanta tiene un curso sobre su regulación.
 
 ## Si decides usar homeopatía
 

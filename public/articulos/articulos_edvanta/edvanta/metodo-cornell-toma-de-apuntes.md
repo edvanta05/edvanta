@@ -246,8 +246,8 @@ Puedes encontrar plantillas Cornell gratuitas en formato PDF para imprimir. Busc
 - [Curso de Psicología del aprendizaje en Edutin](https://edutin.com/sh-15972): explora las teorías del aprendizaje que respaldan el método Cornell.
 
 En Edvanta también ofrecemos:
-- [Curso de Gestión de Calidad](/cursos/gestion-de-calidad): aplica sistemas de documentación estructurada.
-- [Ruta de Calidad y Auditoría](/rutas/calidad-y-auditoria): donde la organización de información es clave.
+- [Curso de Gestión de Calidad](/curso-de-gestion-de-calidad): aplica sistemas de documentación estructurada.
+- [Ruta de Calidad y Auditoría](/rutas/aseguramiento-de-calidad-desde-cero): donde la organización de información es clave.
 
 ## Preguntas frecuentes
 

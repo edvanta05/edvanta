@@ -152,7 +152,7 @@ function markdown(f) {
     : `Al ${FECHA_TEXTO} no encontramos registros sanitarios vigentes con ${f.cumNombre || f.nombre.toLowerCase()} en el Código Único de Medicamentos (CUM) del INVIMA [2]. Pregunta a tu especialista cómo se accede a él en Colombia.`;
   md.push(`## ${f.nombre} en Colombia\n\n${cum}\n\nEs un medicamento de alto costo. Lo formula el especialista y lo entrega o lo aplica la red de tu EPS. Según el caso, se formula dentro del plan de beneficios o por MIPRES, la herramienta del Ministerio de Salud para lo que no se financia con la UPC. Si la entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu médico para no interrumpir el tratamiento.`);
 
-  const onco = area.onco ? ' Si recibes tratamiento contra el cáncer, también puedes dejar tu interés en [Tu Ruta Oncológica](/contigo/ruta-oncologica/interes).' : '';
+  const onco = area.onco ? ' Si recibes tratamiento contra el cáncer, también puedes dejar tu interés en [Tu Ruta Oncológica](/contigo/oncologica/interes).' : '';
   md.push(`## Acompañamiento de Edvanta Contigo\n\nEn [Edvanta Contigo](/contigo) encuentras rutas educativas para pacientes y cuidadores. Estamos preparando [Contigo Alto Costo](/contigo/alto-costo), un programa con químicos farmacéuticos para personas que usan medicamentos de alto costo: en su página ves cómo funcionará y cuándo abre el registro.${onco} Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.`);
 
   const guias = GUIAS_DE[f.slug] || [];

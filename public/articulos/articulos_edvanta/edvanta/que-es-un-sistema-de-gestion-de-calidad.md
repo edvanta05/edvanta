@@ -51,13 +51,13 @@ Un SGC responde cuatro preguntas básicas sobre cualquier actividad de la organi
 3. ¿Qué pasa si algo sale mal?
 4. ¿Cómo se mejora para la próxima vez?
 
-Estas preguntas se aplican tanto a una fábrica que produce medicamentos como a un consultorio que atiende pacientes, una empresa de software que libera actualizaciones o un emprendimiento que vende por internet. El SGC no depende del tamaño ni del sector: depende de la decisión de trabajar con orden. Si quieres construir una base sólida en esta disciplina, el [curso de gestión de calidad](/cursos/gestion-de-calidad) te guía desde los fundamentos hasta la mejora continua.
+Estas preguntas se aplican tanto a una fábrica que produce medicamentos como a un consultorio que atiende pacientes, una empresa de software que libera actualizaciones o un emprendimiento que vende por internet. El SGC no depende del tamaño ni del sector: depende de la decisión de trabajar con orden. Si quieres construir una base sólida en esta disciplina, el [curso de gestión de calidad](/curso-de-gestion-de-calidad) te guía desde los fundamentos hasta la mejora continua.
 
 La norma ISO 9000 define un sistema de gestión como el conjunto de elementos interrelacionados de una organización para establecer políticas, objetivos y procesos para lograr dichos objetivos [1]. La calidad, en este contexto, no significa lujo ni perfección: significa que el producto o servicio cumple con lo que se espera de él de forma repetible.
 
 ## Por qué importa un SGC
 
-Las organizaciones que operan sin un SGC suelen enfrentar los mismos problemas: cada persona hace las cosas a su manera, los errores se repiten porque nadie documentó la solución, los clientes reciben respuestas distintas según quién los atienda y cuando alguien se va, el conocimiento se va con esa persona. Verificar que el sistema realmente funcione es el rol de la auditoría; el [curso de auditoría](/cursos/auditoria) te prepara para evaluar sistemas de gestión con método y criterio.
+Las organizaciones que operan sin un SGC suelen enfrentar los mismos problemas: cada persona hace las cosas a su manera, los errores se repiten porque nadie documentó la solución, los clientes reciben respuestas distintas según quién los atienda y cuando alguien se va, el conocimiento se va con esa persona. Verificar que el sistema realmente funcione es el rol de la auditoría; el [curso de auditoría](/curso-de-auditoria) te prepara para evaluar sistemas de gestión con método y criterio.
 
 Un SGC ayuda a:
 
@@ -117,7 +117,7 @@ Un SGC funcional suele incluir estos elementos:
 | No conformidades y acciones correctivas | ¿Qué hacemos cuando algo falla? |
 | Revisión por la dirección | ¿El sistema sigue siendo adecuado? |
 
-No todos los componentes necesitan el mismo nivel de detalle. Una empresa de 5 personas puede tener un SGC simple pero efectivo; una de 500 necesitará más estructura. Lo importante es que cada componente cumpla una función real, no que exista solo para mostrar en una auditoría. Si tu interés está en la verificación de sistemas, la [ruta de calidad y auditoría](/rutas/calidad-y-auditoria) integra estos conocimientos con práctica guiada.
+No todos los componentes necesitan el mismo nivel de detalle. Una empresa de 5 personas puede tener un SGC simple pero efectivo; una de 500 necesitará más estructura. Lo importante es que cada componente cumpla una función real, no que exista solo para mostrar en una auditoría. Si tu interés está en la verificación de sistemas, la [ruta de calidad y auditoría](/rutas/aseguramiento-de-calidad-desde-cero) integra estos conocimientos con práctica guiada.
 
 ## Enfoque por procesos
 
@@ -163,7 +163,7 @@ El ciclo PHVA (Planificar, Hacer, Verificar, Actuar), también conocido como cic
 3. **Verificar:** medir si la solución funcionó.
 4. **Actuar:** si funcionó, estandarizar; si no, ajustar y repetir.
 
-La mejora continua no requiere grandes proyectos. A veces, cambiar el orden de dos pasos en un procedimiento o agregar una lista de verificación reduce errores más que una reingeniería completa. Si quieres llevar este enfoque al siguiente nivel con análisis de datos, el [curso de Lean Six Sigma](/cursos/lean-six-sigma) te enseña a aplicar DMAIC para resolver problemas de proceso con evidencia estadística.
+La mejora continua no requiere grandes proyectos. A veces, cambiar el orden de dos pasos en un procedimiento o agregar una lista de verificación reduce errores más que una reingeniería completa. Si quieres llevar este enfoque al siguiente nivel con análisis de datos, el [curso de Lean Six Sigma](/curso-de-lean-six-sigma) te enseña a aplicar DMAIC para resolver problemas de proceso con evidencia estadística.
 
 ## Errores frecuentes al empezar
 
@@ -190,7 +190,7 @@ Si estás empezando en gestión de calidad, este orden puede ayudarte a construi
 5. **Estudia los requisitos de ISO 9001.** No para memorizar cláusulas, sino para entender qué espera la norma de un SGC.
 6. **Complementa con formación estructurada.** Un curso puede ayudarte a ordenar conceptos y practicar con casos guiados.
 
-Para profundizar en estos temas con una ruta guiada, puedes consultar el [curso de gestión de calidad](/cursos/gestion-de-calidad) que Edvanta recomienda como parte de su ruta de aprendizaje en calidad y mejora organizacional.
+Para profundizar en estos temas con una ruta guiada, puedes consultar el [curso de gestión de calidad](/curso-de-gestion-de-calidad) que Edvanta recomienda como parte de su ruta de aprendizaje en calidad y mejora organizacional.
 
 ## Preguntas frecuentes
 

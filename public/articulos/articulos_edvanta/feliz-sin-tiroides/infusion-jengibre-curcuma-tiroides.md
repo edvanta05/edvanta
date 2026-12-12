@@ -75,7 +75,7 @@ Es importante aclarar desde el principio: **esta infusión no trata ni cura ning
 
 Tanto el jengibre como la cúrcuma han mostrado capacidad para reducir marcadores inflamatorios como la proteína C reactiva (PCR) y citoquinas proinflamatorias en diversos estudios [1,3]. En personas con tiroiditis de Hashimoto, donde la inflamación crónica daña progresivamente la glándula, una alimentación con propiedades antiinflamatorias puede ser una estrategia de autocuidado complementaria.
 
-Si deseas profundizar en este enfoque, te recomendamos nuestra guía [Dieta Antiinflamatoria para la Tiroides](/guias/dieta-antiinflamatoria), donde explicamos los fundamentos y ofrecemos un plan práctico.
+Si deseas profundizar en este enfoque, te recomendamos nuestra guía [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria), donde explicamos los fundamentos y ofrecemos un plan práctico.
 
 ### Alivio de molestias digestivas
 
@@ -206,15 +206,15 @@ La infusión de jengibre y cúrcuma es una preparación casera que puede formar 
 
 La regla más importante es la separación horaria de la levotiroxina y la comunicación con tu equipo de salud. Una taza de infusión no anula el efecto de un tratamiento bien llevado, pero la falta de información sí puede generar riesgos evitables.
 
-Si quieres aprender más sobre cómo la alimentación puede apoyar tu salud tiroidea, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo), donde encontrarás un enfoque completo y basado en evidencia.
+Si quieres aprender más sobre cómo la alimentación puede apoyar tu salud tiroidea, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo), donde encontrarás un enfoque completo y basado en evidencia.
 
 ## Artículos relacionados
 
 - [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
 - [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
-- [Dieta Antiinflamatoria para la Tiroides](/guias/dieta-antiinflamatoria)
+- [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria)
 - [Hipotiroidismo: información completa](/enfermedades/hipotiroidismo)
-- [Nutrición tiroidea: guía de alimentos](/nutricion-tiroidea)
+- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 

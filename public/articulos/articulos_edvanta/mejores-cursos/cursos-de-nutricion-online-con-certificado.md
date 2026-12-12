@@ -36,7 +36,7 @@ En Colombia, la referencia oficial para la población general son las **Guías A
 
 En el mostrador, las preguntas sobre alimentación llegan todos los días: «¿me tomo la pastilla con comida?», «¿puedo tomar este suplemento con mi medicamento?», «¿qué debo comer si tengo diabetes?». Algunos ejemplos de por qué importa:
 
-- **Levotiroxina:** se toma en ayunas y separada de los suplementos de calcio o hierro, que reducen su absorción. Lo explicamos en la página de [nutrición tiroidea](/nutricion-tiroidea).
+- **Levotiroxina:** se toma en ayunas y separada de los suplementos de calcio o hierro, que reducen su absorción. Lo explicamos en la página de [nutrición tiroidea](/enfermedades/nutricion-tiroidea).
 - **Warfarina:** no se trata de eliminar los alimentos con vitamina K, sino de mantener su consumo estable para que el efecto del anticoagulante no cambie.
 - **Toronja (pomelo):** interactúa con algunos medicamentos, como ciertas estatinas, porque aumenta su concentración en sangre.
 - **Metformina:** las molestias digestivas suelen disminuir si se toma con las comidas, según la indicación médica.

@@ -224,7 +224,7 @@ A continuación, un mapa conceptual descrito textualmente sobre la clasificació
                                                     (6)
 ```
 
-Cada principio se conecta con su definición mediante palabras de enlace. Por ejemplo: "Enfoque al cliente → *implica* → comprender las necesidades actuales y futuras de los clientes". Si quieres dominar estos principios, te recomendamos nuestro [Curso de Gestión de Calidad](/cursos/gestion-de-calidad) y el [curso de Gestión de calidad de Edutin](https://edutin.com/sh-9060).
+Cada principio se conecta con su definición mediante palabras de enlace. Por ejemplo: "Enfoque al cliente → *implica* → comprender las necesidades actuales y futuras de los clientes". Si quieres dominar estos principios, te recomendamos nuestro [Curso de Gestión de Calidad](/curso-de-gestion-de-calidad) y el [curso de Gestión de calidad de Edutin](https://edutin.com/sh-9060).
 
 ## Herramientas digitales para crear mapas
 
@@ -277,9 +277,9 @@ Cada principio se conecta con su definición mediante palabras de enlace. Por ej
 - [Curso de Gestión de calidad en Edutin](https://edutin.com/sh-9060): aplica mapas a sistemas de gestión.
 
 En Edvanta también ofrecemos:
-- [Curso de Gestión de Calidad](/cursos/gestion-de-calidad): domina los 7 principios con mapas conceptuales.
-- [Curso de Lean Six Sigma](/cursos/lean-six-sigma): organiza las fases DMAIC visualmente.
-- [Ruta de Proyectos y Mejora de Procesos](/rutas/proyectos-y-mejora-de-procesos): donde los mapas son herramientas diarias.
+- [Curso de Gestión de Calidad](/curso-de-gestion-de-calidad): domina los 7 principios con mapas conceptuales.
+- [Curso de Lean Six Sigma](/curso-de-lean-six-sigma): organiza las fases DMAIC visualmente.
+- [Ruta de Proyectos y Mejora de Procesos](/articulos/cursos-de-gestion-de-proyectos-con-certificado): donde los mapas son herramientas diarias.
 
 ## Preguntas frecuentes
 

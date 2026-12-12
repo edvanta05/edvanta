@@ -203,14 +203,14 @@ El aloe vera puede ser un recurso complementario útil para aliviar el estreñim
 
 Sin embargo, el aloe no sustituye un abordaje integral: la optimización de la dosis de levotiroxina, una alimentación rica en fibra e hidratación, la actividad física y la atención a otros factores que afectan el tránsito intestinal son las bases del manejo del estreñimiento en personas con hipotiroidismo.
 
-Para seguir aprendiendo sobre alimentación y salud digestiva en el contexto tiroideo, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo) y la [Guía de Autocuidado para la Tiroides](/guias/autocuidado).
+Para seguir aprendiendo sobre alimentación y salud digestiva en el contexto tiroideo, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y la [Guía de Autocuidado para la Tiroides](/guia/curso-autocuidado-de-la-tiroides).
 
 ## Artículos relacionados
 
 - [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
 - [Semillas de lino y chía para la tiroides](/articulos/semillas-de-lino-tiroides)
 - [Magnesio y relajación muscular](/articulos/magnesio-relajacion-muscular-tiroides)
-- [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo)
+- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
 - [Hipotiroidismo: información completa](/enfermedades/hipotiroidismo)
 
 ## Referencias

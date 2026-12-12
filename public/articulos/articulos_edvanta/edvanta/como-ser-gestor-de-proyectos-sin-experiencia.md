@@ -52,7 +52,7 @@ Define alcance, planifica actividades, asigna recursos, gestiona riesgos, comuni
 | Híbrida | La mayoría de proyectos reales | Media |
 | Lean | Mejora de procesos | Media |
 
-El [curso de gestión de proyectos](/cursos/gestion-de-proyectos) cubre los fundamentos de todas estas metodologías.
+El [curso de gestión de proyectos](/curso-de-gestion-de-proyectos) cubre los fundamentos de todas estas metodologías.
 
 ## Cómo ganar experiencia sin trabajo formal
 
@@ -61,7 +61,7 @@ El [curso de gestión de proyectos](/cursos/gestion-de-proyectos) cubre los fund
 - **Lidera un proyecto voluntario:** ONGs, comunidades, grupos estudiantiles siempre necesitan quien organice.
 - **Documenta todo:** crea un portafolio con cada mini-proyecto: problema, alcance, equipo, duración, resultado, lecciones aprendidas.
 
-Complementa con el [curso de Lean](/cursos/lean) para agregar eficiencia a tus proyectos.
+Complementa con el [curso de Lean](/curso-de-lean) para agregar eficiencia a tus proyectos.
 
 ## Certificaciones y su costo
 
@@ -84,14 +84,14 @@ Empieza con el CAPM o un curso de Scrum Master. El PMP requiere experiencia comp
 
 ## Plan de 6 meses
 
-1. [Gestión de proyectos](/cursos/gestion-de-proyectos) — fundamentos y metodologías.
-2. [Lean](/cursos/lean) — eficiencia y eliminación de desperdicios.
-3. [Lean Six Sigma](/cursos/lean-six-sigma) — DMAIC y análisis de datos.
-4. [Power BI](/cursos/power-bi) — dashboards de avance de proyectos.
+1. [Gestión de proyectos](/curso-de-gestion-de-proyectos) — fundamentos y metodologías.
+2. [Lean](/curso-de-lean) — eficiencia y eliminación de desperdicios.
+3. [Lean Six Sigma](/curso-de-lean-six-sigma) — DMAIC y análisis de datos.
+4. [Power BI](/curso-de-power-bi) — dashboards de avance de proyectos.
 5. Ejecuta 2-3 mini-proyectos y documenta tu portafolio.
 6. Obtén el CAPM o CSM.
 
-La [ruta de proyectos y mejora de procesos](/rutas/proyectos-y-mejora-de-procesos) integra estos cursos.
+La [ruta de proyectos y mejora de procesos](/articulos/cursos-de-gestion-de-proyectos-con-certificado) integra estos cursos.
 
 ## Preguntas frecuentes
 

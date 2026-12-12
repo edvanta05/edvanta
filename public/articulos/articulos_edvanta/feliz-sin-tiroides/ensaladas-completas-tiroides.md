@@ -289,15 +289,15 @@ Sí, con algunas precauciones: guarda el aderezo por separado, añade los ingred
 
 Una ensalada completa es una de las formas más eficientes de nutrir tu tiroides: combina proteína, grasas saludables, fibra y una amplia variedad de vitaminas y minerales en un solo plato. La clave está en construirla con intención, asegurando que cada componente aporte valor nutricional.
 
-Para más ideas de alimentación compatible con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo) y el [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo).
+Para más ideas de alimentación compatible con tu tratamiento, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y el [Menú Semanal para Hipotiroidismo](/articulos/menu-semanal-hipotiroidismo).
 
 ## Artículos relacionados
 
 - [5 almuerzos antiinflamatorios para hipotiroidismo](/articulos/almuerzos-antiinflamatorios-hipotiroidismo)
 - [Menú semanal completo para hipotiroidismo](/articulos/menu-semanal-hipotiroidismo)
 - [Proteínas saludables para la tiroides](/articulos/proteinas-saludables-tiroides)
-- [Cómo Comer con Hipotiroidismo](/guias/comer-hipotiroidismo)
-- [Nutrición tiroidea: guía de alimentos](/nutricion-tiroidea)
+- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
+- [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 
