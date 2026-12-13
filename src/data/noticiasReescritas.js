@@ -81,11 +81,11 @@ export const NOTICIAS_REESCRITAS = {
   'invima-advierte-que-dialux-se-comercializa-ilegalmente-como-suplemento': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-invima/invima-advierte-que-dialux-se-comercializa-ilegalmente-como-suplemento.md',
-    updated: '2026-11-09',
-    readingTime: '2 min',
+    updated: '2026-12-12',
+    readingTime: '8 min',
     seoTitle: 'Dialux para el azúcar no tiene registro: alerta del INVIMA',
-    seoDescription: 'Alerta 357-2026: Dialux se vende como suplemento para controlar el azúcar sin registro sanitario. Por qué es un riesgo para las personas con diabetes.',
-    description: 'Alerta 357-2026: Dialux se vende como suplemento para controlar el azúcar sin registro sanitario. Por qué es un riesgo para las personas con diabetes.',
+    seoDescription: 'Alerta 357-2026: Dialux se vende como suplemento para controlar el azúcar sin registro sanitario. Qué dice la norma, riesgos y qué hacer si lo usas.',
+    description: 'Alerta 357-2026: Dialux se vende como suplemento para controlar el azúcar sin registro sanitario. Qué dice la norma, riesgos y qué hacer si lo usas.',
     autor: 'Equipo editorial de Edvanta'
   },
   'invima-alerta-sobre-flexacil-ultra-6-ch-en-capsulas': {
@@ -215,11 +215,11 @@ export const NOTICIAS_REESCRITAS = {
   'chmp-recomienda-foundayo-orforglipron-oral-para-obesidad-y-diabetes-tipo-2': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/chmp-recomienda-foundayo-orforglipron-oral-para-obesidad-y-diabetes-tipo-2.md',
-    updated: '2026-11-09',
-    readingTime: '2 min',
+    updated: '2026-12-12',
+    readingTime: '8 min',
     seoTitle: 'Foundayo (orforglipron): la EMA recomienda el GLP-1 oral',
-    seoDescription: 'La EMA recomendó autorizar Foundayo, un GLP-1 en tableta diaria para el control del peso y la diabetes tipo 2. Resultados de los estudios y precauciones.',
-    description: 'La EMA recomendó autorizar Foundayo, un GLP-1 en tableta diaria para el control del peso y la diabetes tipo 2. Resultados de los estudios y precauciones.',
+    seoDescription: 'La EMA recomendó Foundayo (orforglipron), un GLP-1 en tableta diaria para peso y diabetes tipo 2. Resultados, efectos adversos y su estado en Colombia.',
+    description: 'La EMA recomendó Foundayo (orforglipron), un GLP-1 en tableta diaria para peso y diabetes tipo 2. Resultados, efectos adversos y su estado en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-incauta-plumas-falsificadas-para-perdida-de-peso-valoradas-en-dos-millones-de-libras': {
@@ -393,11 +393,11 @@ export const NOTICIAS_REESCRITAS = {
   'fda-aprueba-pritelivir-para-lesiones-por-herpes-simple-resistente': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/fda-aprueba-pritelivir-para-lesiones-por-herpes-simple-resistente.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
+    updated: '2026-12-12',
+    readingTime: '8 min',
     seoTitle: 'Pritelivir (Hovilpri): para qué sirve y aprobación FDA',
-    seoDescription: 'La FDA aprobó el pritelivir para herpes simple que no responde al aciclovir en adultos inmunocomprometidos. Para qué sirve, evidencia y Colombia.',
-    description: 'La FDA aprobó el pritelivir para herpes simple que no responde al aciclovir en adultos inmunocomprometidos. Para qué sirve, evidencia y Colombia.',
+    seoDescription: 'La FDA aprobó el pritelivir (Hovilpri) para herpes simple que no responde al aciclovir en inmunocomprometidos. Evidencia, dosis, interacciones y Colombia.',
+    description: 'La FDA aprobó el pritelivir (Hovilpri) para herpes simple que no responde al aciclovir en inmunocomprometidos. Evidencia, dosis, interacciones y Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-detecta-tres-farmacos-no-declarados-en-ort-flx': {
