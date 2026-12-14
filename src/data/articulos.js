@@ -80,7 +80,7 @@ const legacyArticulos = [
     category: 'Feliz Sin Tiroides',
     title: 'Té verde y tiroides: beneficios antioxidantes y lo que debes saber',
     description: 'Propiedades del té verde, su efecto sobre la absorción de levotiroxina, cantidad segura y mejores horarios para consumirlo.',
-    readingTime: '8 min',
+    readingTime: '11 min',
     date: '2026-07-17',
     image: '/images/articulos/como-tomar-levotiroxina-correctamente.webp',
     mdPath: `${BASE}/feliz-sin-tiroides/te-verde-tiroides-beneficios-precauciones.md`,
