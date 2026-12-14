@@ -708,6 +708,24 @@ const REVISADOS_POR_KARLA_2026_12_12 = [
   'insomnio-y-tiroides',
 ];
 
+/**
+ * 13 de diciembre de 2026: Karla aprobó por escrito («Sí, apruebo») el lote 4
+ * y los cambios en té verde y alimentos con levotiroxina, después de ver las
+ * afirmaciones con su fuente: AAD, ATA y CIMA (caída del cabello); ficha de
+ * Xenical en CIMA y CUM (orlistat); NCCIH, FDA, ficha de Eutirox y PubMed (té
+ * verde); ATA y fichas de Eutirox y Xenical (alimentos y suplementos).
+ * También aprobó las 3 noticias del lote (Foundayo, pritelivir y Dialux), que
+ * no van en este registro porque no son artículos de salud.
+ */
+const KARLA_2026_12_13 = { ...KARLA_2026_11_09, reviewedAt: '2026-12-13' };
+
+const REVISADOS_POR_KARLA_2026_12_13 = [
+  'caida-del-cabello-despues-de-tiroidectomia',
+  'orlistat-para-bajar-de-peso',
+  'te-verde-tiroides-beneficios-precauciones',
+  'alimentos-suplementos-levotiroxina',
+];
+
 export const REVISION_CLINICA = Object.fromEntries([
   ...REVISADOS_POR_KARLA_2026_11_09.map((slug) => [slug, KARLA_2026_11_09]),
   ...REVISADOS_POR_KARLA_2026_11_12.map((slug) => [slug, KARLA_2026_11_12]),
@@ -724,6 +742,7 @@ export const REVISION_CLINICA = Object.fromEntries([
   ...REVISADOS_POR_KARLA_2026_12_07.map((slug) => [slug, KARLA_2026_12_07]),
   ...LIMPIADOS_POR_KARLA_2026_12_08.map((slug) => [slug, KARLA_2026_12_08]),
   ...REVISADOS_POR_KARLA_2026_12_12.map((slug) => [slug, KARLA_2026_12_12]),
+  ...REVISADOS_POR_KARLA_2026_12_13.map((slug) => [slug, KARLA_2026_12_13]),
 ]);
 
 /**
