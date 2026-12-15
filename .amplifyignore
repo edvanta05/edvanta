@@ -1,0 +1,4 @@
+# No son entradas del build: no subirlos a Amplify.
+backups/
+capturas-curso/
+.mcp.json

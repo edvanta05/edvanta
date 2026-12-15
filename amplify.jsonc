@@ -1,0 +1,344 @@
+// Amplify Gen 3 — edvanta.co
+// routes: traducción de nginx.conf. "/" sirve el inicio prerenderizado
+// (inicio.html) y los 301 son los "location = ..." de nginx (máximo 100 rutas;
+// Amplify no conserva la query string en una redirección).
+// /api/*: sin la API (sigue en Coolify) responde 404 en vez del index.html.
+// deploy.build: amplify-urls-limpias copia x.html a x/index.html (Amplify no sirve /x desde x.html).
+// spa_fallback: las secciones de la app (aula, fst-app, cuenta…) cargan index.html.
+{
+  "name": "edvanta",
+  "env": {
+    "production": {},
+    "preview": {}
+  },
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build && node scripts/amplify-urls-limpias.mjs dist",
+    "output_directory": "dist"
+  },
+  "spa_fallback": "/index.html",
+  "routes": {
+    "/api/*": {
+      "to": "/__api-no-disponible__.json"
+    },
+    "/": {
+      "to": "/inicio.html"
+    },
+    "/inicio.html": {
+      "to": "/",
+      "status": 301
+    },
+    "/index-es.html": {
+      "to": "/",
+      "status": 301
+    },
+    "/empresas": {
+      "to": "/instituciones",
+      "status": 301
+    },
+    "/empresas/": {
+      "to": "/instituciones",
+      "status": 301
+    },
+    "/empresas/capacitacion": {
+      "to": "/instituciones/paquetes/equipo-que-cuida",
+      "status": 301
+    },
+    "/aprende": {
+      "to": "/escuelas",
+      "status": 301
+    },
+    "/encuesta/calidad": {
+      "to": "/unete/cursos?area=calidad",
+      "status": 301
+    },
+    "/encuesta/farmacia-clinica": {
+      "to": "/unete/cursos?area=farmacia-clinica",
+      "status": 301
+    },
+    "/encuesta/farmacologia": {
+      "to": "/unete/cursos?area=farmacologia",
+      "status": 301
+    },
+    "/encuesta/asuntos-regulatorios": {
+      "to": "/unete/cursos?area=asuntos-regulatorios",
+      "status": 301
+    },
+    "/encuesta/webinars": {
+      "to": "/unete/profesionales?area=webinars",
+      "status": 301
+    },
+    "/herramientas/cv-builder": {
+      "to": "/herramientas/creador-de-hoja-de-vida",
+      "status": 301
+    },
+    "/herramientas/analizador-ats": {
+      "to": "/herramientas/analizador-ats-de-hoja-de-vida",
+      "status": 301
+    },
+    "/herramientas/correos-rrhh": {
+      "to": "/herramientas/plantillas-de-correo-para-recursos-humanos",
+      "status": 301
+    },
+    "/herramientas/banco-vacantes": {
+      "to": "/herramientas/banco-de-vacantes-farmaceuticas",
+      "status": 301
+    },
+    "/herramientas/linkedin": {
+      "to": "/herramientas/guia-para-mejorar-linkedin",
+      "status": 301
+    },
+    "/herramientas/practicas": {
+      "to": "/herramientas/practicas-farmaceuticas",
+      "status": 301
+    },
+    "/herramientas/emprende": {
+      "to": "/herramientas/emprendimiento-farmaceutico",
+      "status": 301
+    },
+    "/herramientas/perfil-empresas": {
+      "to": "/herramientas/perfil-profesional-para-empresas",
+      "status": 301
+    },
+    "/competencias/change-control": {
+      "to": "/competencias/control-de-cambios",
+      "status": 301
+    },
+    "/competencias/supplier-quality": {
+      "to": "/competencias/calidad-de-proveedores",
+      "status": 301
+    },
+    "/rutas/calidad-y-auditoria": {
+      "to": "/rutas/aseguramiento-de-calidad-desde-cero",
+      "status": 301
+    },
+    "/rutas/datos-y-power-bi": {
+      "to": "/rutas/datos-para-la-industria-farmaceutica",
+      "status": 301
+    },
+    "/rutas/seguridad-ambiente-y-sostenibilidad": {
+      "to": "/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis",
+      "status": 301
+    },
+    "/rutas/proyectos-y-mejora-de-procesos": {
+      "to": "/articulos/cursos-de-gestion-de-proyectos-con-certificado",
+      "status": 301
+    },
+    "/cursos/en-vivo/operacion-segura-servicio-farmaceutico": {
+      "to": "/curso-de-operacion-segura-del-servicio-farmaceutico",
+      "status": 301
+    },
+    "/cursos-gratis": {
+      "to": "/cursos",
+      "status": 301
+    },
+    "/pacientes": {
+      "to": "/contigo",
+      "status": 301
+    },
+    "/levotiroxina": {
+      "to": "/enfermedades/levotiroxina",
+      "status": 301
+    },
+    "/nutricion-tiroidea": {
+      "to": "/enfermedades/nutricion-tiroidea",
+      "status": 301
+    },
+    "/pacientes/tiroides": {
+      "to": "/contigo/tiroides",
+      "status": 301
+    },
+    "/escuelas/salud": {
+      "to": "/escuelas/salud-y-farmacia-clinica",
+      "status": 301
+    },
+    "/escuelas/calidad": {
+      "to": "/escuelas/calidad-y-produccion-farmaceutica",
+      "status": 301
+    },
+    "/escuelas/regulatorios": {
+      "to": "/escuelas/asuntos-regulatorios",
+      "status": 301
+    },
+    "/escuelas/marketing": {
+      "to": "/escuelas/marketing-y-comunicacion-farmaceutica",
+      "status": 301
+    },
+    "/empleo/ofertas-qf": {
+      "to": "/empleo/ofertas-para-quimicos-farmaceuticos",
+      "status": 301
+    },
+    "/empleo/correos": {
+      "to": "/empleo/plantillas-de-correo-para-recursos-humanos",
+      "status": 301
+    },
+    "/vocacion": {
+      "to": "/orientacion-vocacional",
+      "status": 301
+    },
+    "/linkedin": {
+      "to": "/linkedin-farmaceutico",
+      "status": 301
+    },
+    "/practicas": {
+      "to": "/practicas-profesionales-farmaceuticas",
+      "status": 301
+    },
+    "/emprendimientos": {
+      "to": "/emprendimiento-farmaceutico",
+      "status": 301
+    },
+    "/talento": {
+      "to": "/vitrina-de-talento-farmaceutico",
+      "status": 301
+    },
+    "/empresas/talento": {
+      "to": "/empresas/recluta-talento-farmaceutico",
+      "status": 301
+    },
+    "/guias/autocuidado": {
+      "to": "/guia/curso-autocuidado-de-la-tiroides",
+      "status": 301
+    },
+    "/guias/guia-ayunos": {
+      "to": "/guia/guia-completa-de-ayunos",
+      "status": 301
+    },
+    "/contigo/ruta-diabetes/interes": {
+      "to": "/contigo/diabetes/interes",
+      "status": 301
+    },
+    "/contigo/ruta-renal/interes": {
+      "to": "/contigo/renal/interes",
+      "status": 301
+    },
+    "/contigo/ruta-cardiovascular/interes": {
+      "to": "/contigo/cardiovascular/interes",
+      "status": 301
+    },
+    "/contigo/ruta-respiratoria/interes": {
+      "to": "/contigo/respiratoria/interes",
+      "status": 301
+    },
+    "/contigo/ruta-oncologica/interes": {
+      "to": "/contigo/oncologica/interes",
+      "status": 301
+    },
+    "/guias/jugos-funcionales": {
+      "to": "/guia/jugos-digestivos-para-tu-tiroides",
+      "status": 301
+    },
+    "/guias/dieta-antiinflamatoria": {
+      "to": "/guia/alimentacion-antiinflamatoria",
+      "status": 301
+    },
+    "/guias/comer-hipotiroidismo": {
+      "to": "/guia/aprende-a-comer-con-hipotiroidismo",
+      "status": 301
+    },
+    "/guias/coleccion-sana-tiroides": {
+      "to": "/guia/coleccion-bienestar-tiroideo",
+      "status": 301
+    },
+    "/articulos/gestion-de-calidad": {
+      "to": "/articulos/categoria/gestion-de-calidad",
+      "status": 301
+    },
+    "/articulos/feliz-sin-tiroides": {
+      "to": "/articulos/categoria/feliz-sin-tiroides",
+      "status": 301
+    },
+    "/articulos/atencion-farmaceutica": {
+      "to": "/articulos/categoria/atencion-farmaceutica",
+      "status": 301
+    },
+    "/articulos/materia-farmacologia-general-que-es": {
+      "to": "/articulos/farmacologia-general-guia-de-estudio",
+      "status": 301
+    },
+    "/articulos/materia-farmacologia-general-como-estudiar": {
+      "to": "/articulos/farmacologia-general-guia-de-estudio",
+      "status": 301
+    },
+    "/articulos/materia-farmacologia-general-temario": {
+      "to": "/articulos/farmacologia-general-guia-de-estudio",
+      "status": 301
+    },
+    "/articulos/materia-farmacologia-general-glosario": {
+      "to": "/articulos/farmacologia-general-guia-de-estudio",
+      "status": 301
+    },
+    "/articulos/materia-farmacologia-general-errores": {
+      "to": "/articulos/farmacologia-general-guia-de-estudio",
+      "status": 301
+    },
+    "/articulos/materia-farmacologia-general-examen": {
+      "to": "/articulos/farmacologia-general-guia-de-estudio",
+      "status": 301
+    },
+    "/articulos/materia-farmacologia-general-plan-30-dias": {
+      "to": "/articulos/farmacologia-general-guia-de-estudio",
+      "status": 301
+    },
+    "/articulos/materia-farmacologia-general-preguntas-frecuentes": {
+      "to": "/articulos/farmacologia-general-guia-de-estudio",
+      "status": 301
+    },
+    "/articulos/materia-farmacologia-general-recursos": {
+      "to": "/articulos/farmacologia-general-guia-de-estudio",
+      "status": 301
+    },
+    "/articulos/materia-farmacologia-general-salidas": {
+      "to": "/articulos/farmacologia-general-guia-de-estudio",
+      "status": 301
+    },
+    "/feliz-sin-tiroides/guias": {
+      "to": "/feliz-sin-tiroides",
+      "status": 301
+    },
+    "/feliz-sin-tiroides/herramientas": {
+      "to": "/fst-app",
+      "status": 301
+    },
+    "/feliz-sin-tiroides/academy": {
+      "to": "/academia",
+      "status": 301
+    },
+    "/feliz-sin-tiroides/atencion-farmaceutica": {
+      "to": "/feliz-sin-tiroides",
+      "status": 301
+    },
+    "/feliz-sin-tiroides/sobre-mi": {
+      "to": "/sobre-edvanta",
+      "status": 301
+    },
+    "/feliz-sin-tiroides/comunidad": {
+      "to": "/feliz-sin-tiroides",
+      "status": 301
+    },
+    "/mi-cuidado/medicamentos": {
+      "to": "/fst-app/levotiroxina",
+      "status": 301
+    },
+    "/mi-cuidado/laboratorios": {
+      "to": "/fst-app/laboratorios",
+      "status": 301
+    },
+    "/mi-cuidado/consultas/preparar": {
+      "to": "/fst-app/consulta",
+      "status": 301
+    },
+    "/mi-cuidado/comunidad": {
+      "to": "/feliz-sin-tiroides",
+      "status": 301
+    },
+    "/herramientas/": {
+      "to": "/herramientas",
+      "status": 301
+    },
+    "/recursos/": {
+      "to": "/recursos",
+      "status": 301
+    }
+  }
+}
