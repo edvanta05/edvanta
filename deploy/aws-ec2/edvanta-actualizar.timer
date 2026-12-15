@@ -1,0 +1,9 @@
+[Unit]
+Description=Revisa cada 2 minutos si la API de edvanta tiene cambios
+
+[Timer]
+OnBootSec=1min
+OnUnitInactiveSec=2min
+
+[Install]
+WantedBy=timers.target

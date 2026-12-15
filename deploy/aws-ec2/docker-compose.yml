@@ -1,0 +1,57 @@
+# API de edvanta en EC2 (cuenta AWS Pharmarket, us-east-1).
+# La levanta /usr/local/bin/edvanta-actualizar (deploy/aws-ec2/actualizar.sh):
+# no hace falta correr nada a mano.
+#
+# - api: el mismo Dockerfile.api de siempre. Sus variables salen del secreto
+#   edvanta/api/produccion de AWS Secrets Manager (el actualizador las escribe
+#   en /opt/edvanta/api.env, solo legible por root).
+# - caddy: HTTPS para api.edvanta.co con certificado automático de Let's Encrypt.
+# - Archivos del aula: en S3 (AULA_S3_BUCKET). /data/aula solo guarda las
+#   partes de una subida mientras llega completa.
+# - Credenciales de AWS dentro del contenedor: las del rol de la instancia
+#   (IMDSv2, con límite de saltos 2 para que lleguen al contenedor).
+name: edvanta
+
+services:
+  api:
+    build:
+      context: /opt/edvanta/repo
+      dockerfile: Dockerfile.api
+    restart: unless-stopped
+    env_file:
+      - path: /opt/edvanta/api.env
+        format: raw
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      AULA_STORAGE_DIR: /data/aula
+      AWS_REGION: us-east-1
+    volumes:
+      - /opt/edvanta/data/aula:/data/aula
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - /opt/edvanta/deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - api
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  caddy-data:
+  caddy-config:

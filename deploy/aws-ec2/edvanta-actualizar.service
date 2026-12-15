@@ -1,0 +1,10 @@
+[Unit]
+Description=Actualiza la API de edvanta (codigo de main y secretos de AWS)
+After=docker.service network-online.target
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/edvanta-actualizar
+TimeoutStartSec=1800

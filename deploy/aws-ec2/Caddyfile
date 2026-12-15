@@ -1,0 +1,7 @@
+# HTTPS de la API. El certificado lo emite Let's Encrypt solo, en cuanto
+# api.edvanta.co apunte a la IP elástica de la instancia (registro A en
+# Cloudflare, "solo DNS": el proxy de Cloudflare corta subidas de más de 100 MB).
+api.edvanta.co {
+	encode zstd gzip
+	reverse_proxy api:3000
+}
