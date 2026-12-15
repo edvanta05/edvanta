@@ -45,9 +45,9 @@ export const SECCIONES = [
 ];
 
 /** Lee de la API todos los cursos propios publicados (hay más de 60: por público y por área). */
-export async function cursosPropios(sitio, { timeoutMs = 8000 } = {}) {
+export async function cursosPropios(sitio, { timeoutMs = 8000, api = sitio } = {}) {
   const leer = async (q) => {
-    const r = await fetch(`${sitio}/api/cursos-edvanta?${q}`, {
+    const r = await fetch(`${api}/api/cursos-edvanta?${q}`, {
       signal: AbortSignal.timeout(timeoutMs), headers: { 'User-Agent': 'edvanta-prerender' },
     });
     if (!r.ok) throw new Error(`${q}: ${r.status}`);

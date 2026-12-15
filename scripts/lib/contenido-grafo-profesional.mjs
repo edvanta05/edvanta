@@ -60,10 +60,10 @@ export function contenidoCompetencias(competencias = []) {
 }
 
 /** Lee las tres listas de la API pública. Lo que falle queda vacío. */
-export async function cargarGrafoProfesional(sitio, { timeoutMs = 8000, fetcher = globalThis.fetch } = {}) {
+export async function cargarGrafoProfesional(sitio, { timeoutMs = 8000, fetcher = globalThis.fetch, api = sitio } = {}) {
   const leer = async (ruta) => {
     try {
-      const r = await fetcher(`${sitio}${ruta}`, { signal: AbortSignal.timeout(timeoutMs), headers: { 'User-Agent': 'edvanta-prerender' } });
+      const r = await fetcher(`${api}${ruta}`, { signal: AbortSignal.timeout(timeoutMs), headers: { 'User-Agent': 'edvanta-prerender' } });
       if (!r.ok) return [];
       const j = await r.json();
       return Array.isArray(j?.data) ? j.data : [];

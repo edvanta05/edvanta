@@ -50,6 +50,7 @@ const {
   cargarGrafoProfesional, contenidoCarreras, contenidoCompetencias, contenidoRutas,
 } = await importar('scripts/lib/contenido-grafo-profesional.mjs');
 const { cargarCatalogoDeCursos, contenidoCatalogo } = await importar('scripts/lib/contenido-catalogo.mjs');
+const { baseDeApi } = await importar('scripts/lib/base-de-api.mjs');
 const articulosPacientes = articulosParaPacientes(articulos, 30);
 
 const plantilla = readFileSync(path.join(dist, 'index.html'), 'utf8');
@@ -586,7 +587,7 @@ const tipoSchema = (tipo) => tipo || 'WebPage';
  */
 async function cargarRetos() {
   const leer = async (ruta) => {
-    const r = await fetch(`${SITIO}${ruta}`, { signal: AbortSignal.timeout(8000), headers: { 'User-Agent': 'edvanta-prerender' } });
+    const r = await fetch(`${baseDeApi()}${ruta}`, { signal: AbortSignal.timeout(8000), headers: { 'User-Agent': 'edvanta-prerender' } });
     if (!r.ok) throw new Error(`${ruta}: ${r.status}`);
     return r.json();
   };
@@ -615,7 +616,7 @@ if (retosApi) {
 }
 
 // Hubs del grafo profesional: la lista de sus páginas (scripts/lib/contenido-grafo-profesional.mjs).
-const grafoProfesional = await cargarGrafoProfesional(SITIO);
+const grafoProfesional = await cargarGrafoProfesional(SITIO, { api: baseDeApi() });
 const contenidoDeHub = {
   '/carreras': contenidoCarreras(grafoProfesional.carreras),
   '/rutas': contenidoRutas(grafoProfesional.rutas),
@@ -626,7 +627,7 @@ for (const r of RUTAS_FIJAS) {
 }
 
 // /cursos con el enlace a cada ficha del sitemap (scripts/lib/contenido-catalogo.mjs).
-const catalogo = await cargarCatalogoDeCursos(SITIO);
+const catalogo = await cargarCatalogoDeCursos(SITIO, { api: baseDeApi() });
 if (catalogo.length) {
   const rutaCursos = RUTAS_FIJAS.find((r) => r.ruta === '/cursos');
   if (rutaCursos) rutaCursos.contenido = `${contenidoCatalogo(catalogo)}${rutaCursos.contenido || ''}`;
@@ -734,7 +735,7 @@ console.log(`Páginas fijas prerenderizadas: ${enSitemap.length} (herramientas, 
 // lo sirve solo para «/» (location = /). Ver scripts/lib/enlaces-del-inicio.mjs.
 let cursosDelInicio = [];
 try {
-  cursosDelInicio = await cursosPropios(SITIO);
+  cursosDelInicio = await cursosPropios(SITIO, { api: baseDeApi() });
 } catch (e) {
   console.warn(`Inicio: no se pudo leer la API de cursos (${e.message}); va sin la lista de cursos.`);
 }

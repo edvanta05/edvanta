@@ -64,7 +64,7 @@ import fstAppRoutes from './routes/fst-app.js';
 import { crearRutasAltoCosto } from './routes/contigo-alto-costo.js';
 import { createAulaRouter, startAula } from './routes/aula/index.js';
 import { fromPgPool } from './lib/aula/db.js';
-import { createDiskStorage } from './lib/aula/storage.js';
+import { createAulaStorage } from './lib/aula/storage-s3.js';
 import { parseAdminEmails, parseAdminHashes } from './lib/aula/accounts.js';
 import { enviarCorreo, sendEmail, fromWithName } from './lib/resend.js';
 import { sincronizarContactos } from './lib/aula/crm-contactos.js';
@@ -119,6 +119,8 @@ app.use(cors({
     return callback(new Error(`Origen no permitido: ${origin}`));
   },
   methods: ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+  // La cookie de sesión del aula viaja entre edvanta.co y api.edvanta.co.
+  credentials: true,
 }));
 
 // Registro de peticiones. Con 100.000 visitas al día, una línea por
@@ -415,7 +417,7 @@ app.use('/api', crearRutasPublicas({
 
 // Aula virtual empresarial (cuentas propias, sesiones por cookie)
 const aulaDb = fromPgPool(pool);
-const aulaStorage = createDiskStorage(process.env.AULA_STORAGE_DIR || './.data/aula');
+const aulaStorage = createAulaStorage(process.env);
 const aulaAdminHashes = parseAdminHashes(process.env.AULA_ADMIN_EMAIL_HASHES);
 const aulaMailer = {
   // Devuelve el id de Resend (o true) si salió y false si no: el embudo y
@@ -531,7 +533,7 @@ async function start() {
         } catch (e) {
           console.error(JSON.stringify({
             level: 'error', ns: 'aula', msg: 'El aula no pudo arrancar', error: e.message, code: e.code,
-            hint: 'Revisa que AULA_STORAGE_DIR exista y sea escribible, y que la migración 029 se haya aplicado.',
+            hint: 'Revisa que AULA_STORAGE_DIR exista y sea escribible (y, con AULA_S3_BUCKET, que el bucket exista y las credenciales de AWS sirvan), y que la migración 029 se haya aplicado.',
           }));
         }
         // Certificados pagados de cursos completos que nadie emitió: se emiten ya.

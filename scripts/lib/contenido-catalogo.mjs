@@ -18,10 +18,11 @@ const esc = (t) => String(t ?? '')
   .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 
 /** Lee las fichas del sitemap y les pone título y categoría. */
-export async function cargarCatalogoDeCursos(sitio, { timeoutMs = 8000, fetcher = globalThis.fetch } = {}) {
+export async function cargarCatalogoDeCursos(sitio, { timeoutMs = 8000, fetcher = globalThis.fetch, api = sitio } = {}) {
+  // El sitemap sale del sitio; lo que empieza por /api/ sale de la API (otro origen).
   const pedir = async (ruta, tipo = 'json') => {
     try {
-      const r = await fetcher(`${sitio}${ruta}`, { signal: AbortSignal.timeout(timeoutMs), headers: { 'User-Agent': 'edvanta-prerender' } });
+      const r = await fetcher(`${ruta.startsWith('/api/') ? api : sitio}${ruta}`, { signal: AbortSignal.timeout(timeoutMs), headers: { 'User-Agent': 'edvanta-prerender' } });
       if (!r.ok) return null;
       return tipo === 'json' ? await r.json() : await r.text();
     } catch {
