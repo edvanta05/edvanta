@@ -17,6 +17,8 @@
  * ============================================================
  */
 
+import { esPortadaFinal } from '../portadas.js';
+
 /* ── Áreas del catálogo (filas del inicio) ─────────────────── */
 
 export const AREAS_DEL_INICIO = [
@@ -149,7 +151,9 @@ export function portadaDeArticulo(a) {
 // de otro libro («Probióticos» con la de «Jugos digestivos»). En el
 // catálogo llevan una portada hecha con su título, para no mostrar la de
 // otro libro.
-export const tienePortadaPrestada = (ebook) => /^(nuev|plan)/i.test(ebook.tag || '');
+// Desde el 15-dic-2026 casi todas tienen portada final (portadas.js): con
+// ella ya no es prestada.
+export const tienePortadaPrestada = (ebook) => /^(nuev|plan)/i.test(ebook.tag || '') && !esPortadaFinal(ebook.cover?.image);
 
 export const GRUPOS_FST = [
   {

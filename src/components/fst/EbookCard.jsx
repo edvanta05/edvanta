@@ -3,10 +3,13 @@ import { waLink, FST_COLECCION_HOTMART } from '../../config/links';
 import { trackEvent } from '../../utils/analytics';
 import { trackLeadEvent } from '../../lib/leadEvents';
 import Icon from '../Icon';
+import { esPortadaFinal, portadaChica } from '../../data/portadas';
 
 export default function EbookCard({ ebook, details, recommended = false }) {
   const cardRef = useRef(null);
-  const adaptedCover = ebook.price == null && Boolean(ebook.cover.image);
+  const portadaFinal = esPortadaFinal(ebook.cover.image);
+  // Las guías sin portada propia usaban la de otro libro, atenuada bajo su título.
+  const adaptedCover = !portadaFinal && ebook.price == null && Boolean(ebook.cover.image);
   // Todos los productos redirigen a Hotmart. Los que no tienen enlace propio
   // van a la Colección (el más vendido) para no perder la oportunidad de venta.
   const buyUrl = ebook.checkoutUrl || ebook.hotmartUrl || FST_COLECCION_HOTMART;
@@ -45,9 +48,9 @@ export default function EbookCard({ ebook, details, recommended = false }) {
       className={`scroll-mt-28 flex h-full flex-col overflow-hidden rounded-lg border bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-lg ${recommended ? 'border-edvanta-blue ring-2 ring-edvanta-border ring-offset-4' : ebook.featured ? 'border-edvanta-violet ring-1 ring-edvanta-border' : 'border-edvanta-border'}`}
     >
       {/* Cover */}
-      <div className={`relative aspect-[3/4] flex items-center justify-center overflow-hidden ${ebook.cover.image ? 'bg-edvanta-bg' : `bg-gradient-to-br ${ebook.cover.gradient}`}`}>
+      <div className={`relative ${portadaFinal ? 'aspect-[2/3]' : 'aspect-[3/4]'} flex items-center justify-center overflow-hidden ${ebook.cover.image ? 'bg-edvanta-bg' : `bg-gradient-to-br ${ebook.cover.gradient}`}`}>
         {ebook.cover.image
-          ? <img src={ebook.cover.image} alt={ebook.name} loading="lazy" className={`h-full w-full object-cover ${adaptedCover ? 'scale-105 opacity-35' : ''}`} />
+          ? <img src={portadaChica(ebook.cover.image)} alt={ebook.name} width={portadaFinal ? 400 : undefined} height={portadaFinal ? 600 : undefined} loading="lazy" decoding="async" className={`h-full w-full object-cover ${adaptedCover ? 'scale-105 opacity-35' : ''}`} />
           : <Icon name="book" className="h-14 w-14 text-white" />}
         {adaptedCover && (
           <div className="absolute inset-0 flex flex-col items-center justify-center bg-[#031D5C]/75 px-6 text-center text-white">

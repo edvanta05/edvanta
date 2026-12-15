@@ -76,6 +76,8 @@ export default function ComunidadesIndex() {
         <section className="relative overflow-hidden border-b border-edvanta-border bg-edvanta-bg">
           <div className="mx-auto max-w-6xl px-4 pb-12 pt-10 sm:px-6 sm:pb-16 sm:pt-14 lg:px-8">
             <Breadcrumb items={[{ label: 'Inicio', to: '/' }, { label: 'Comunidades' }]} />
+            <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_360px] lg:items-center lg:gap-12">
+            <div>
             <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-edvanta-teal/30 bg-white px-3.5 py-1.5 text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">
               <Users className="h-4 w-4" aria-hidden="true" />
               Grupos de apoyo Edvanta
@@ -107,6 +109,16 @@ export default function ComunidadesIndex() {
               <ShieldCheck className="h-4 w-4 text-edvanta-teal" aria-hidden="true" />
               Acceso gratuito. No se comparten dosis ni datos clínicos.
             </p>
+            </div>
+            <img
+              src="/img/fotos/grupo-de-apoyo-en-el-celular-800.webp"
+              alt="Hombre mayor leyendo en su celular los mensajes de su grupo de apoyo, sentado en el balcón de su casa"
+              width="800"
+              height="800"
+              decoding="async"
+              className="mx-auto mt-8 aspect-square w-full max-w-[360px] rounded-[28px] object-cover shadow-[0_28px_60px_-36px_rgba(3,29,92,.55)] ring-1 ring-edvanta-border lg:mt-6"
+            />
+            </div>
           </div>
         </section>
 
@@ -142,7 +154,12 @@ export default function ComunidadesIndex() {
           )}
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {visibles.map((c) => (
-              <article key={c.slug} className="flex h-full flex-col rounded-2xl border border-edvanta-border bg-white p-5 shadow-[0_1px_2px_rgba(23,34,59,.04)] transition hover:-translate-y-0.5 hover:border-edvanta-teal/40 hover:shadow-[0_12px_36px_rgba(23,34,59,.10)]">
+              <article key={c.slug} className="flex h-full flex-col overflow-hidden rounded-2xl border border-edvanta-border bg-white p-5 shadow-[0_1px_2px_rgba(23,34,59,.04)] transition hover:-translate-y-0.5 hover:border-edvanta-teal/40 hover:shadow-[0_12px_36px_rgba(23,34,59,.10)]">
+                {c.foto && (
+                  <Link to={c.ruta} tabIndex={-1} aria-hidden="true" className="-mx-5 -mt-5 mb-4 block">
+                    <img src={c.foto} alt="" width="440" height="440" loading="lazy" decoding="async" className="aspect-[16/10] w-full object-cover" />
+                  </Link>
+                )}
                 <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">
                   <HeartPulse className="h-4 w-4" aria-hidden="true" />
                   {c.nombre}

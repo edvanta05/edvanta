@@ -99,7 +99,7 @@ export default function BibliotecaHome() {
 
   const nuevosIds = new Set(filas.nuevos.slice(0, 4).map((c) => c.id));
   const tarjeta = (fila) => (c) => <TarjetaCurso curso={c} fila={fila} nuevo={nuevosIds.has(c.id)} />;
-  const guias = KITS_PROFESIONALES.filter((k) => k.imagen);
+  const guias = KITS_PROFESIONALES.filter((k) => k.imagen || k.portada);
   const masNuevo = filas.nuevos[0];
 
   return (

@@ -24,6 +24,7 @@ import { GUIAS_VENTA } from '../data/guiasVenta';
 import { enviarSolicitud } from '../lib/solicitudes';
 import { trackEvent } from '../utils/analytics';
 import { updatePageSeo } from '../utils/seo';
+import { portadaChica } from '../data/portadas';
 
 const PAIS_POR_REGION = {
   CO: 'Colombia', MX: 'México', PE: 'Perú', EC: 'Ecuador', CL: 'Chile', AR: 'Argentina', VE: 'Venezuela', BO: 'Bolivia',
@@ -66,7 +67,7 @@ function Resultado({ publico, conf, datos }) {
 
   const tarjetaGuia = (g) => (
     <Link key={g.slug} to={`/guia/${g.slug}`} onClick={() => trackEvent('unete_resultado_click', { publico, destino: g.slug })} className="group flex items-center gap-3 rounded-[14px] border border-edvanta-border bg-white p-3 transition hover:border-edvanta-teal/60 hover:shadow-[var(--ds-sh-sm)]">
-      {g.portada && <img src={g.portada} alt="" width="64" height="64" className="h-16 w-16 shrink-0 rounded-[10px] object-cover" />}
+      {g.portada && <img src={portadaChica(g.portada)} alt="" width="48" height="72" loading="lazy" decoding="async" className="h-[72px] w-12 shrink-0 rounded-[8px] object-cover object-top" />}
       <span className="min-w-0 flex-1 text-[14px] font-semibold leading-snug text-edvanta-deep group-hover:text-edvanta-blue">{g.titulo}</span>
       <ArrowRight className="h-4 w-4 shrink-0 text-edvanta-tealdark" aria-hidden="true" />
     </Link>

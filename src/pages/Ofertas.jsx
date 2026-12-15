@@ -21,6 +21,7 @@ import { PROMOCION, promoActiva } from '../data/promocion';
 import { useRevelar } from '../hooks/useRevelar';
 import { trackEvent } from '../utils/analytics';
 import { updatePageSeo } from '../utils/seo';
+import { esPortadaFinal, portadaChica } from '../data/portadas';
 
 const FILTROS = [
   ['todas', 'Todas'],
@@ -42,7 +43,7 @@ function Tarjeta({ g, i }) {
       <div className="relative aspect-[4/3] overflow-hidden bg-gradient-to-br from-[#F6F3FE] via-white to-[#F0FAF9] p-4">
         <InsigniaDescuento className="absolute left-3 top-3 z-10" />
         {g.portada
-          ? <img src={g.portada} alt="" loading="lazy" decoding="async" className="mx-auto h-full w-auto max-w-full rounded-[10px] object-contain shadow-[0_18px_30px_-20px_rgba(3,29,92,.6)] transition duration-500 group-hover:scale-[1.04]" />
+          ? <img src={portadaChica(g.portada)} alt="" width="400" height="600" loading="lazy" decoding="async" className="mx-auto h-full w-auto max-w-full rounded-[10px] object-contain shadow-[0_18px_30px_-20px_rgba(3,29,92,.6)] transition duration-500 group-hover:scale-[1.04]" />
           : <div className="mx-auto h-full w-[72%] overflow-hidden rounded-[10px] shadow-[0_18px_30px_-20px_rgba(3,29,92,.6)] transition duration-500 group-hover:scale-[1.04]"><PortadaGenerada titulo={g.titulo} sello={MARCAS[g.marca].sello} tono={TONO[g.marca]} /></div>}
       </div>
       <div className="flex flex-1 flex-col p-4">
@@ -97,8 +98,8 @@ export default function Ofertas() {
             </div>
             {/* Collage de portadas */}
             <div className="relative mx-auto hidden h-[26rem] w-full max-w-md sm:block" aria-hidden="true">
-              {GUIAS_VENTA.filter((g) => g.portada?.includes('/guias/')).slice(0, 4).map((g, i) => (
-                <img key={g.slug} src={g.portada} alt="" className="ed-collage absolute w-[58%] rounded-[14px] shadow-[0_28px_50px_-26px_rgba(3,29,92,.7)]"
+              {GUIAS_VENTA.filter((g) => esPortadaFinal(g.portada)).slice(0, 4).map((g, i) => (
+                <img key={g.slug} src={portadaChica(g.portada)} alt="" width="400" height="600" className="ed-collage absolute w-[58%] rounded-[14px] shadow-[0_28px_50px_-26px_rgba(3,29,92,.7)]"
                   style={{ left: `${[2, 40, 10, 44][i]}%`, top: `${[0, 6, 48, 52][i]}%`, transform: `rotate(${[-8, 6, 4, -5][i]}deg)`, zIndex: [1, 2, 3, 4][i], animationDelay: `${i * 0.6}s` }} />
               ))}
             </div>

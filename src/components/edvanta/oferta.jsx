@@ -20,6 +20,7 @@ import {
 import { apiUrl } from '../../config/api';
 import { ESTADOS, ORIGENES } from '../../data/edvanta/estados';
 import { formatoPrecio, productoPorSlug } from '../../data/edvanta/productos';
+import { portadaChica } from '../../data/portadas';
 
 export const ICONOS_ESCUELA = { HeartPulse, ShieldCheck, FileCheck2, Megaphone, MessagesSquare };
 
@@ -176,8 +177,15 @@ export function ProductoCard({ producto, onVerKit }) {
         <EstadoBadge estado={p.estado} />
         <PublicoBadge publico={p.publico} />
       </div>
-      <p className="mt-5 text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">{p.tipoTexto}</p>
-      <h3 className="mt-1.5 font-display text-lg font-extrabold leading-snug text-edvanta-deep">{p.nombre}</h3>
+      <div className="mt-5 flex items-start gap-4">
+        <div className="min-w-0 flex-1">
+          <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">{p.tipoTexto}</p>
+          <h3 className="mt-1.5 font-display text-lg font-extrabold leading-snug text-edvanta-deep">{p.nombre}</h3>
+        </div>
+        {p.portada && (
+          <img src={portadaChica(p.portada)} alt={`Portada de «${p.nombre}»`} width="400" height="600" loading="lazy" decoding="async" className="h-auto w-20 shrink-0 rounded-[8px] shadow-[0_12px_24px_-16px_rgba(3,29,92,.6)] ring-1 ring-edvanta-border" />
+        )}
+      </div>
       {p.dirigidoA && <p className="mt-2 text-sm leading-6 text-edvanta-muted"><span className="font-semibold text-edvanta-deep">Para: </span>{p.dirigidoA}</p>}
       <ul className="mt-4 flex-1 space-y-2 text-sm text-edvanta-deep">
         {datos.map(({ icon: I, texto, k }) => (

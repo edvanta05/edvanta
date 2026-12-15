@@ -23,6 +23,7 @@ import { ebooks as EBOOKS_FST } from './fst.js';
 import { productosAtenFarma } from './atenfarma.js';
 import { PRECIOS_GUIAS } from './preciosGuias.js';
 import { seoDeGuia } from './seoGuias.js';
+import { portadaDe } from './portadas.js';
 import { recortarDescripcion, tituloQueCabe } from '../../api/lib/meta-seo.js';
 
 export const MARCAS = {
@@ -62,7 +63,7 @@ const EDVANTA = [
     antetitulo: 'Ebook · Claude para químicos farmacéuticos',
     h1: 'Haz tus cálculos de control de calidad con Claude, y aprende a verificarlos',
     bajada: '20 ejercicios con caso, datos y prompt: cálculos farmacopeicos, estadística e investigaciones. Comparas cada resultado con una clave de respuestas calculada con código.',
-    portada: '/img/guias/claude-control-de-calidad.webp',
+    portada: '/img/portadas/claude-control-de-calidad-farmaceutica.webp',
     formato: 'Ebook en PDF',
     datos: [['20', 'ejercicios con caso, datos y prompt'], ['3', 'bloques: cálculos, estadística e investigaciones'], ['14', 'referencias USP, ICH, FDA e ISO']],
     dolores: [
@@ -101,7 +102,7 @@ const EDVANTA = [
     antetitulo: 'Ebook · 20 trucos de Claude',
     h1: 'Menos tiempo redactando POE, hallazgos y CAPA. Más tiempo asegurando la calidad.',
     bajada: '20 trucos de Claude para documentos, auditorías y desviaciones. Cada uno con el prompt listo para pegar, qué verificar y su respaldo normativo.',
-    portada: '/img/guias/claude-aseguramiento-de-calidad.webp',
+    portada: '/img/portadas/claude-aseguramiento-de-calidad-farmaceutica.webp',
     formato: 'Ebook en PDF',
     datos: [['20', 'trucos con el prompt listo para pegar'], ['3', 'bloques: documentos, auditorías y CAPA'], ['1', 'plantilla de investigación imprimible']],
     dolores: [
@@ -142,7 +143,7 @@ const EDVANTA = [
     antetitulo: 'Ebook · Claude para químicos farmacéuticos',
     h1: 'Más tiempo con el paciente. Menos tiempo frente al formato.',
     bajada: '20 prompts para ordenar el caso, detectar problemas, documentar y educar con Claude, sin delegar el juicio clínico.',
-    portada: '/img/guias/claude-farmacia-asistencial.webp',
+    portada: '/img/portadas/claude-farmacia-asistencial.webp',
     formato: 'Ebook en PDF',
     datos: [['20', 'prompts para la práctica clínica'], ['7', 'etapas del Método Dáder'], ['1', 'hoja de intervención imprimible']],
     dolores: [
@@ -181,7 +182,7 @@ const EDVANTA = [
     antetitulo: 'Guía práctica · 10 automatizaciones con Claude',
     h1: 'Deja de repetir tareas. Diseña flujos que trabajan por ti cada semana.',
     bajada: '10 automatizaciones con Claude para documentos, información y seguimiento del servicio farmacéutico. Con la instrucción lista para copiar y el control humano en cada flujo.',
-    portada: '/img/guias/claude-automatizacion-de-tareas.webp',
+    portada: '/img/portadas/claude-automatizacion-de-tareas-farmaceuticas.webp',
     formato: 'Guía en PDF',
     datos: [['10', 'automatizaciones listas para configurar'], ['5', 'herramientas de Claude, de simple a avanzada'], ['30', 'días de plan para implementarlas']],
     dolores: [
@@ -222,7 +223,7 @@ const EDVANTA = [
     antetitulo: 'Guía práctica · Edición 2026',
     h1: 'Genera ingresos recomendando cursos gratuitos en LinkedIn',
     bajada: 'El sistema que Karla usa cada día como afiliada de Edutin Academy: qué publicar, a quién, a qué hora y cómo responder. Paso a paso y con sus números reales.',
-    portada: '/img/guias/metodo-linkedin-edutin.webp',
+    portada: '/img/portadas/metodo-linkedin-edutin.webp',
     formato: 'Guía en PDF + banco de copies en Excel',
     datos: [['12', 'módulos con una tarea al final de cada uno'], ['1.050', 'copies en español y portugués'], ['30', 'días de plan, semana por semana']],
     prueba: [['34.700+', 'seguidores en LinkedIn'], ['2.213', 'comentarios en una sola publicación'], ['USD 3.110', 'de beneficio en una sola campaña'], ['45 min', 'al día, sin pagar anuncios']],
@@ -583,8 +584,11 @@ const PREGUNTAS_FST = [
   ['¿Esta guía reemplaza a mi médico?', 'No. Es material educativo escrito en lenguaje de paciente. No reemplaza la valoración, el diagnóstico ni el tratamiento de tu equipo de salud.'],
 ];
 
+// La portada final de cada guía sale de portadas.js por su slug. Si una guía
+// nueva aún no tiene, conserva la que traiga en sus datos (o ninguna).
 export const GUIAS_VENTA = [...EDVANTA, ...ATENFARMA, ...FELIZ_SIN_TIROIDES].map((g) => ({
   ...g,
+  portada: portadaDe(g.slug) || g.portada,
   preguntas: [...(g.marca === 'fst' ? PREGUNTAS_FST : []), ...(g.preguntas || [])],
 }));
 

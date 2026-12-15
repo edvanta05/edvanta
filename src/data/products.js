@@ -12,6 +12,7 @@
 export const products = [
   {
     id: 'atencion-farmaceutica',
+    portada: '/img/portadas/kit-atencion-farmaceutica.webp',
     name: 'Kit de Atención Farmacéutica Pro',
     shortName: 'Atención Farmacéutica',
     category: 'Atención Farmacéutica con enfoque clínico',
@@ -62,6 +63,7 @@ export const products = [
   },
   {
     id: 'calidad-farmaceutica',
+    portada: '/img/portadas/kit-calidad-farmaceutica.webp',
     name: 'Sistema de Calidad Farmacéutica 360',
     shortName: 'Calidad Farmacéutica 360',
     category: 'Gestión documental, BPM, BPA y auditorías',
@@ -114,6 +116,7 @@ export const products = [
   },
   {
     id: 'calidad-auditoria',
+    portada: '/img/portadas/kit-calidad-auditoria.webp',
     name: 'Pack Calidad, Auditoría y Mejora Continua Pro',
     shortName: 'Calidad & Auditoría',
     category: 'ISO 9001, Auditoría, Indicadores y Mejora Continua',
@@ -160,6 +163,7 @@ export const products = [
   },
   {
     id: 'calidad-clinica',
+    portada: '/img/portadas/kit-calidad-clinica.webp',
     name: 'Pack Calidad Clínica y Seguridad del Paciente',
     shortName: 'Calidad Clínica',
     category: 'Calidad Clínica, Seguridad del Paciente y Riesgo Clínico',
@@ -203,6 +207,7 @@ export const products = [
   },
   {
     id: 'indicadores-dashboards',
+    portada: '/img/portadas/kit-indicadores-dashboards.webp',
     name: 'Suite de Indicadores y Dashboards Pro',
     shortName: 'Indicadores & Dashboards',
     category: 'KPIs, dashboards y análisis de datos',
@@ -251,6 +256,7 @@ export const products = [
   },
   {
     id: 'empleabilidad-farmasalud',
+    portada: '/img/portadas/kit-empleabilidad-farmasalud.webp',
     name: 'Kit de Empleabilidad FarmaSalud',
     shortName: 'Empleabilidad FarmaSalud',
     category: 'CV, LinkedIn y portafolio profesional',

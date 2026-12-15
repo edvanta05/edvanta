@@ -440,6 +440,37 @@ const HERRAMIENTAS = {
   },
 };
 
+/**
+ * Foto de cada comunidad (public/img/comunidades/<slug>.webp) con su texto
+ * alternativo: describe lo que se ve, no la enfermedad. Las genera
+ * scripts/importar-imagenes-drive.mjs desde la carpeta de Drive del sitio.
+ */
+const FOTO_DE_COMUNIDAD = {
+  tiroides: 'Mujer tomando su medicamento con un vaso de agua en la cocina',
+  'hipertension-arterial': 'Hombre midiéndose la presión arterial en casa con un tensiómetro de brazo',
+  'diabetes-tipo-2': 'Mujer midiéndose la glucosa en casa antes del desayuno',
+  'colesterol-alto': 'Pareja escogiendo verduras frescas en una plaza de mercado',
+  'insuficiencia-cardiaca': 'Hombre pesándose en una báscula en el baño de su casa',
+  asma: 'Mujer usando su inhalador sentada en la sala',
+  epoc: 'Hombre mayor caminando por un parque arbolado',
+  obesidad: 'Mujer caminando al aire libre con ropa deportiva',
+  'higado-graso': 'Hombre sirviendo un plato de verduras frescas en la cocina',
+  'gastritis-y-reflujo': 'Mujer tomando una infusión caliente sentada en el sofá',
+  'colon-irritable': 'Mujer anotando en su diario de alimentos junto a un plato saludable',
+  estrenimiento: 'Mujer mayor con un vaso de agua y fruta fresca en la cocina',
+  'infeccion-urinaria': 'Mujer tomando agua de su botella mientras trabaja en el escritorio',
+  'artrosis-y-dolor-cronico': 'Mujer mayor haciendo estiramientos suaves sobre una colchoneta en casa',
+  migrana: 'Mujer descansando con los ojos cerrados en un sillón, con luz tenue',
+  'ansiedad-e-insomnio': 'Hombre joven leyendo un libro en la cama antes de dormir',
+  'gota-y-acido-urico': 'Hombre sirviéndose un vaso de agua en la cocina',
+  'enfermedad-renal-cronica': 'Mujer mayor revisando sus resultados con una profesional de la salud',
+  'fibrilacion-auricular': 'Hombre mayor organizando sus medicamentos en un pastillero semanal',
+  'salud-mental': 'Dos mujeres conversando con una taza de café',
+  'piel-y-dermatologia': 'Mujer aplicándose crema en el rostro frente al espejo',
+  'osteoporosis-y-menopausia': 'Mujer haciendo ejercicio con una banda elástica sobre una colchoneta',
+  'calculos-renales': 'Hombre llenando su botella de agua en la cocina',
+};
+
 export const COMUNIDADES = [
   {
     slug: 'tiroides',
@@ -1461,7 +1492,17 @@ export const COMUNIDADES = [
 ].map((c) => {
   const whatsapp = whatsappDe(c);
   // `entrar`: el grupo de WhatsApp si ya existe; si no, el chat con Karla.
-  return { ...c, ruta: `/comunidades/${c.slug}`, whatsapp, entrar: c.grupoWhatsapp || whatsapp, entraAlGrupo: Boolean(c.grupoWhatsapp) };
+  return {
+    ...c,
+    ruta: `/comunidades/${c.slug}`,
+    whatsapp,
+    entrar: c.grupoWhatsapp || whatsapp,
+    entraAlGrupo: Boolean(c.grupoWhatsapp),
+    // Foto cuadrada (440 px) y cabecera 1200×600 de la comunidad.
+    foto: FOTO_DE_COMUNIDAD[c.slug] ? `/img/comunidades/${c.slug}.webp` : null,
+    fotoAlt: FOTO_DE_COMUNIDAD[c.slug] || '',
+    cabecera: FOTO_DE_COMUNIDAD[c.slug] ? `/img/comunidades/${c.slug}-cabecera.webp` : null,
+  };
 });
 
 function whatsappDe(c) {

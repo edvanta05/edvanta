@@ -33,6 +33,7 @@ import { enviarSolicitud } from '../lib/solicitudes';
 import { trackEvent } from '../utils/analytics';
 import { conOrigen } from '../lib/hotmart';
 import { updatePageSeo } from '../utils/seo';
+import { esPortadaFinal, portadaChica } from '../data/portadas';
 
 const SITIO = 'https://edvanta.co';
 const TONO_PORTADA = { edvanta: 0, atenfarma: 1, fst: 2 };
@@ -44,7 +45,7 @@ function Portada({ guia, grande = false, sello = false }) {
       {sello && promoActiva() && <span className="ed-sello" aria-hidden="true"><span><b>−{PROMOCION.porcentaje}%</b><span>OFF</span></span></span>}
       <div className={`ed-libro__tapa ${guia.portada ? 'ed-libro__tapa--imagen' : ''}`}>
         {guia.portada ? (
-          <img src={guia.portada} alt={`Portada de «${guia.titulo}»`} width="900" height="900" className="block h-auto w-full" fetchpriority={grande ? 'high' : undefined} />
+          <img src={guia.portada} alt={`Portada de «${guia.titulo}»`} width={esPortadaFinal(guia.portada) ? 800 : 900} height={esPortadaFinal(guia.portada) ? 1200 : 900} className="block h-auto w-full" fetchpriority={grande ? 'high' : undefined} />
         ) : (
           <PortadaGenerada titulo={guia.titulo} sello={marca.sello} tono={TONO_PORTADA[guia.marca]} />
         )}
@@ -284,7 +285,8 @@ export default function GuiaVenta() {
                 <span className="inline-flex items-center gap-1.5"><ShieldCheck className="h-3.5 w-3.5 text-edvanta-tealdark" aria-hidden="true" /> Con la garantía de reembolso de Hotmart</span>
               </p>
             </div>
-            <div className="mx-auto w-full max-w-[22rem] lg:max-w-none">
+            {/* La portada final es vertical (2:3): se limita su ancho para que el héroe no crezca. */}
+            <div className={`mx-auto w-full ${esPortadaFinal(guia.portada) ? 'max-w-[17rem] sm:max-w-[20rem] lg:max-w-[23rem]' : 'max-w-[22rem] lg:max-w-none'}`}>
               <Portada guia={guia} grande sello />
             </div>
           </div>
@@ -473,7 +475,7 @@ export default function GuiaVenta() {
                   <Link key={g.slug} to={`/guia/${g.slug}`} onClick={() => trackEvent('guia_relacionada_click', { desde: guia.slug, hacia: g.slug })} className="group">
                     <div className="relative aspect-[4/5] overflow-hidden rounded-[var(--ds-r-lg)] bg-edvanta-bg ring-1 ring-edvanta-border transition duration-300 group-hover:-translate-y-1 group-hover:shadow-[var(--ds-sh-md)]">
                       <InsigniaDescuento className="absolute left-2 top-2 z-10" />
-                      {g.portada ? <img src={g.portada} alt="" loading="lazy" className="h-full w-full object-contain p-2" /> : <PortadaGenerada titulo={g.titulo} sello={MARCAS[g.marca].sello} tono={TONO_PORTADA[g.marca]} />}
+                      {g.portada ? <img src={portadaChica(g.portada)} alt="" width="400" height="600" loading="lazy" decoding="async" className="h-full w-full object-contain p-2" /> : <PortadaGenerada titulo={g.titulo} sello={MARCAS[g.marca].sello} tono={TONO_PORTADA[g.marca]} />}
                     </div>
                     <h3 className="mt-3 line-clamp-2 text-sm font-semibold leading-snug text-edvanta-deep group-hover:text-edvanta-blue">{g.titulo}</h3>
                   </Link>

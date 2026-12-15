@@ -36,6 +36,7 @@ import { updatePageSeo } from '../utils/seo';
 import { trackEvent } from '../utils/analytics';
 import { trackLeadEvent } from '../lib/leadEvents';
 import { trackFstClick } from '../lib/fstClicks';
+import { esPortadaFinal, portadaChica } from '../data/portadas';
 
 const WA_ATENCION = 'Hola Karla, quiero conocer la atención farmacéutica personalizada.';
 
@@ -72,9 +73,12 @@ const enHotmart = { target: '_blank', rel: 'noopener noreferrer sponsored' };
 function EbookCard({ e, onComprar }) {
   return (
     <article className="ebook ds-card ds-card--interactive flex w-[80%] shrink-0 snap-start flex-col overflow-hidden sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)] xl:w-[calc(25%-15px)]">
-      <div className="relative aspect-[16/11] overflow-hidden bg-edvanta-lilac">
+      <div className={`relative aspect-[16/11] overflow-hidden bg-edvanta-lilac ${esPortadaFinal(e.cover?.image) ? 'p-3' : ''}`}>
         {rutaDeGuia(e.id) && <InsigniaDescuento className="absolute left-3 top-3 z-10" />}
-        {e.cover?.image && <img src={e.cover.image} alt={e.name} width="800" height="550" loading="lazy" decoding="async" className="h-full w-full object-cover" />}
+        {/* La portada final es vertical (2:3): se muestra entera, no recortada. */}
+        {esPortadaFinal(e.cover?.image)
+          ? <img src={portadaChica(e.cover.image)} alt={`Portada de ${e.name}`} width="400" height="600" loading="lazy" decoding="async" className="mx-auto h-full w-auto max-w-full rounded-[8px] object-contain shadow-[0_14px_26px_-18px_rgba(3,29,92,.6)]" />
+          : e.cover?.image && <img src={e.cover.image} alt={e.name} width="800" height="550" loading="lazy" decoding="async" className="h-full w-full object-cover" />}
       </div>
       <div className="flex flex-1 flex-col p-5">
         {e.tag && <span className="ds-chip ds-chip--violet mb-3 self-start">{e.tag}</span>}

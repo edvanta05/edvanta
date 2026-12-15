@@ -674,6 +674,8 @@ for (const r of RUTAS_FIJAS) {
     titulo: r.titulo,
     descripcion: r.descripcion,
     canonical,
+    // Imagen para compartir propia de la ruta (p. ej. la cabecera de una comunidad).
+    ...(r.imagen ? { imagen: `${SITIO}${r.imagen}` } : {}),
     jsonLd: grafo,
     robots: r.robots || null,
     cuerpo,

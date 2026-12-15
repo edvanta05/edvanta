@@ -118,7 +118,7 @@ describe('App carga sin errores', () => {
       expect(document.querySelector('script[data-jsonld="articulo"]')).toBeTruthy();
       expect(document.querySelector('script[data-prerender]')).toBeNull();
     }, { timeout: 10000 });
-    expect(document.querySelector('img[src="/img/publicos/pacientes.webp"]')?.alt).toMatch(/Ibuprofeno/i);
+    expect(document.querySelector('img[src="/img/temas/farmacologia-general.webp"]')?.alt).toMatch(/Ibuprofeno/i);
 
     unmount();
     global.fetch = fetchOriginal;

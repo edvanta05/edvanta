@@ -69,7 +69,7 @@ const porId = (id) => A_LA_VENTA.find((e) => e.id === id);
 
 // Lo gratis: cada uno lleva a su página en Edvanta.
 const GRATIS = [
-  { id: 'guia-levotiroxina', titulo: 'Cómo tomar la levotiroxina correctamente', to: '/recurso/levotiroxina', accion: 'Descargar gratis', tono: 1 },
+  { id: 'guia-levotiroxina', titulo: 'Cómo tomar la levotiroxina correctamente', to: '/recurso/levotiroxina', accion: 'Descargar gratis', tono: 1, portada: '/img/portadas/como-tomar-la-levotiroxina-correctamente.webp' },
   { id: 'curso-autocuidado', titulo: 'Curso de autocuidado de la tiroides', to: '/academia/curso/autocuidado-de-la-tiroides', accion: 'Empezar el curso', tono: 0 },
   { id: 'retos', titulo: 'Retos de movimiento de 7 días', to: '/academia/retos', accion: 'Elegir mi reto', tono: 2 },
   { id: 'recetas', titulo: 'Recetas para tu tiroides', to: '/recetas', accion: 'Buscar recetas', tono: 1 },

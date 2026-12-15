@@ -227,11 +227,8 @@ export default function RecursoLevotiroxina() {
           <div className="relative mx-auto">
             <div className="animate-float relative w-56 rotate-2 md:w-64">
               <div className="absolute -right-3 -top-3 z-10 rotate-6 rounded-lg bg-edvanta-teal px-3 py-1 text-xs font-black uppercase tracking-wider text-white shadow-lg">Gratis</div>
-              <div className="flex aspect-[3/4] flex-col items-center justify-center rounded-2xl bg-white p-6 text-center shadow-2xl ring-1 ring-black/5">
-                <img src="/img/port-logofelizsintiroides.jpg" alt="" className="mb-4 h-16 w-16 rounded-full object-contain" />
-                <p className="font-display text-lg font-extrabold leading-tight text-edvanta-deep">Cómo tomar la levotiroxina correctamente</p>
-                <div className="my-3 h-px w-12 bg-teal-300" />
-                <p className="text-xs text-edvanta-subtle">Guía PDF · Karla Hernández, Q.F.</p>
+              <div className="relative aspect-[2/3] overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-black/5">
+                <img src="/img/portadas/como-tomar-la-levotiroxina-correctamente.webp" alt="Portada de la guía gratuita «Cómo tomar la levotiroxina correctamente», de Karla Hernández, Química Farmacéutica" width="800" height="1200" fetchpriority="high" decoding="async" className="h-full w-full object-cover" />
                 {!unlocked && (
                   <div className="absolute inset-0 flex items-center justify-center rounded-2xl bg-[#031D5C]/25 backdrop-blur-[1px]">
                     <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white text-teal-600 shadow-lg"><Svg d={I.lock} className="h-6 w-6" /></span>
@@ -336,7 +333,7 @@ export default function RecursoLevotiroxina() {
             </div>
             <div className="relative mx-auto">
               <div className="absolute inset-0 -rotate-6 rounded-3xl bg-white/10" aria-hidden="true" />
-              <img src="/img/port-coleccion.jpg" alt="Colección Sana tu Tiroides" className="relative w-full max-w-xs rounded-2xl shadow-2xl" />
+              <img src="/img/portadas/coleccion-bienestar-tiroideo.webp" alt="Portada de la Colección Bienestar Tiroideo desde 0" width="800" height="1200" loading="lazy" decoding="async" className="relative h-auto w-full max-w-xs rounded-2xl shadow-2xl" />
             </div>
           </div>
         </div>

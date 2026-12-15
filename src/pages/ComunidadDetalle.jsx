@@ -39,6 +39,7 @@ export default function ComunidadDetalle() {
       description: descripcionDeComunidad(comunidad),
       canonical,
       type: 'website',
+      ...(comunidad.cabecera ? { image: `${SITIO}${comunidad.cabecera}` } : {}),
       keywords: comunidad.keywords,
       jsonLdId: 'comunidad',
       jsonLd: {
@@ -107,6 +108,8 @@ export default function ComunidadDetalle() {
               { label: 'Comunidades', to: '/comunidades' },
               { label: comunidad.nombre },
             ]} />
+            <div className={comunidad.foto ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_340px] lg:items-center lg:gap-12' : ''}>
+            <div>
             <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-edvanta-teal/30 bg-white px-3.5 py-1.5 text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">
               <HeartPulse className="h-4 w-4" aria-hidden="true" />
               Grupo de apoyo · {comunidad.nombre}
@@ -161,6 +164,18 @@ export default function ComunidadDetalle() {
               </span>
               <span>WhatsApp de Karla: +57 300 633 2244</span>
             </p>
+            </div>
+            {comunidad.foto && (
+              <img
+                src={comunidad.foto}
+                alt={comunidad.fotoAlt}
+                width="440"
+                height="440"
+                decoding="async"
+                className="mx-auto mt-8 aspect-square w-full max-w-[340px] rounded-[28px] object-cover shadow-[0_28px_60px_-36px_rgba(3,29,92,.55)] ring-1 ring-edvanta-border lg:mt-6"
+              />
+            )}
+            </div>
           </div>
         </section>
 

@@ -3,6 +3,7 @@ import { ArrowRight, Lock } from 'lucide-react';
 import { BotonWhatsApp } from '../edvanta/embudo';
 import { InsigniaDescuento } from '../edvanta/promo';
 import { rutaDeGuia } from '../../data/guiasVenta';
+import { portadaChica, portadaDe } from '../../data/portadas';
 
 /**
  * Tarjeta de un producto que se vende en Hotmart.
@@ -11,11 +12,14 @@ import { rutaDeGuia } from '../../data/guiasVenta';
  */
 export default function HotmartCard({ product }) {
   const pagina = rutaDeGuia(product.id);
+  const portada = portadaDe(pagina?.replace('/guia/', ''));
 
   return (
     <div className="ds-card ds-card--interactive flex flex-col overflow-hidden">
-      <div className={`relative flex aspect-[4/3] items-center justify-center bg-gradient-to-br ${product.cover.gradient}`}>
-        <span className="text-6xl drop-shadow-sm" aria-hidden="true">{product.cover.emoji}</span>
+      <div className={`relative flex aspect-[4/3] items-center justify-center bg-gradient-to-br ${portada ? 'from-[#F6F3FE] via-white to-[#F0FAF9] p-3' : product.cover.gradient}`}>
+        {portada
+          ? <img src={portadaChica(portada)} alt={`Portada de «${product.name}»`} width="400" height="600" loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-contain p-3 drop-shadow-[0_10px_14px_rgba(3,29,92,.22)]" />
+          : <span className="text-6xl drop-shadow-sm" aria-hidden="true">{product.cover.emoji}</span>}
         <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-2.5 py-0.5 text-xs font-semibold text-edvanta-deep">{product.tag}</span>
         {pagina && <InsigniaDescuento className="absolute right-3 top-3" />}
       </div>

@@ -37,6 +37,7 @@ import { enviarSolicitud } from '../../lib/solicitudes';
 import { trackEvent } from '../../utils/analytics';
 import { BotonWhatsApp, enlaceWhatsApp, irAWhatsApp, prepararVentana } from './embudo';
 import { InsigniaDescuento } from './promo';
+import { esPortadaFinal, portadaChica } from '../../data/portadas';
 
 /* ── Datos ─────────────────────────────────────────────────── */
 
@@ -289,10 +290,10 @@ export function PortadaGenerada({ titulo, sello, logo, tono = 0 }) {
 export function TarjetaLibro({ libro, fila }) {
   const contenido = (
     <>
-      <div className="relative aspect-[3/4] overflow-hidden rounded-[var(--ds-r)] bg-edvanta-bg shadow-[var(--ds-sh-sm)] ring-1 ring-edvanta-border transition duration-300 group-hover:-translate-y-1 group-hover:shadow-[var(--ds-sh-md)]">
+      <div className={`relative ${esPortadaFinal(libro.portada) ? 'aspect-[2/3]' : 'aspect-[3/4]'} overflow-hidden rounded-[var(--ds-r)] bg-edvanta-bg shadow-[var(--ds-sh-sm)] ring-1 ring-edvanta-border transition duration-300 group-hover:-translate-y-1 group-hover:shadow-[var(--ds-sh-md)]`}>
         {libro.oferta && <InsigniaDescuento className="absolute left-2 top-2 z-10" />}
         {libro.portada ? (
-          <img src={libro.portada} alt="" width="300" height="400" loading="lazy" decoding="async" onError={ocultarSiFalla} className="h-full w-full object-cover" />
+          <img src={portadaChica(libro.portada)} alt="" width={esPortadaFinal(libro.portada) ? 400 : 300} height={esPortadaFinal(libro.portada) ? 600 : 400} loading="lazy" decoding="async" onError={ocultarSiFalla} className="h-full w-full object-cover" />
         ) : (
           <PortadaGenerada titulo={libro.titulo} sello={libro.sello} logo={libro.logo} tono={libro.tono} />
         )}
@@ -326,9 +327,16 @@ export function TarjetaGuia({ guia, onAbrir }) {
       onClick={() => { trackEvent('catalogo_click', { fila: 'guias', guia: guia.slug }); onAbrir(guia); }}
       className="group ds-card ds-card--interactive flex h-full w-full flex-col overflow-hidden text-left outline-none focus-visible:ring-2 focus-visible:ring-edvanta-teal"
     >
-      <div className="relative aspect-[4/3] w-full overflow-hidden bg-edvanta-bg">
-        <img src={guia.imagen} alt="" width="640" height="480" loading="lazy" decoding="async" onError={ocultarSiFalla} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.05]" />
-      </div>
+      {guia.portada ? (
+        // Portada final del kit (2:3): entera, sobre un fondo suave, como en /ofertas.
+        <div className="relative aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-[#F6F3FE] via-white to-[#F0FAF9] p-3">
+          <img src={portadaChica(guia.portada)} alt="" width="400" height="600" loading="lazy" decoding="async" onError={ocultarSiFalla} className="mx-auto h-full w-auto max-w-full rounded-[8px] object-contain shadow-[0_14px_26px_-18px_rgba(3,29,92,.6)] transition duration-500 group-hover:scale-[1.04]" />
+        </div>
+      ) : (
+        <div className="relative aspect-[4/3] w-full overflow-hidden bg-edvanta-bg">
+          <img src={guia.imagen} alt="" width="640" height="480" loading="lazy" decoding="async" onError={ocultarSiFalla} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.05]" />
+        </div>
+      )}
       <div className="flex w-full flex-1 flex-col p-4">
         <h3 className="line-clamp-2 font-display text-base font-bold leading-snug text-edvanta-deep group-hover:text-edvanta-blue">{guia.nombre}</h3>
         {guia.kit?.category && <p className="mt-1 line-clamp-2 text-xs leading-5 text-edvanta-muted">{guia.kit.category}</p>}

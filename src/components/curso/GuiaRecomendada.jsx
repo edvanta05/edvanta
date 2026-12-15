@@ -18,6 +18,7 @@ import { PRECIOS_GUIAS } from '../../data/preciosGuias';
 import { PROMOCION, conCupon, promoActiva } from '../../data/promocion';
 import { conOrigen } from '../../lib/hotmart';
 import { trackEvent } from '../../utils/analytics';
+import { esPortadaFinal, portadaChica } from '../../data/portadas';
 
 const TONO = { edvanta: 0, atenfarma: 1, fst: 2 };
 const pesos = (n) => `COP ${Number(n).toLocaleString('es-CO')}`;
@@ -45,7 +46,7 @@ export default function GuiaRecomendada({ curso, guia: elegida = null, origen = 
       <div className={`flex gap-4 ${compacta ? 'items-center' : 'flex-col sm:flex-row sm:items-center sm:gap-6'}`}>
         <div className={`${compacta ? 'w-20' : 'w-28 sm:w-32'} shrink-0 overflow-hidden rounded-xl shadow-[0_10px_24px_-14px_rgba(8,46,134,.45)]`}>
           {guia.portada ? (
-            <img src={guia.portada} alt={`Portada de «${guia.titulo}»`} loading="lazy" decoding="async" width="300" height="300" className="block h-auto w-full" />
+            <img src={portadaChica(guia.portada)} alt={`Portada de «${guia.titulo}»`} loading="lazy" decoding="async" width={esPortadaFinal(guia.portada) ? 400 : 300} height={esPortadaFinal(guia.portada) ? 600 : 300} className="block h-auto w-full" />
           ) : (
             <PortadaGenerada titulo={guia.titulo} sello={marca.sello} tono={TONO[guia.marca]} />
           )}

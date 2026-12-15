@@ -24,6 +24,7 @@ import { BLOG_CURSOS_500 } from './blogCursos500.js';
 import { VADEMECUM_ARTICULOS_1000 } from './vademecumArticulos1000.js';
 import { ESTUDIANTES_ARTICULOS_1000 } from './estudiantesArticulos1000.js';
 import { GUIAS_MATERIAS, SLUGS_REEMPLAZADOS } from './guiasMaterias.js';
+import { conImagenDeArticulo } from './imagenDeArticulo.js';
 
 const BASE = '/articulos/articulos_edvanta';
 
@@ -1515,13 +1516,14 @@ const FST50_SLUGS = new Set(ARTICULOS_FST50.map((a) => a.slug));
 export const articulos = [
   ...ARTICULOS_BASE.filter((a) => !FST50_SLUGS.has(a.slug)),
   ...ARTICULOS_FST50,
-].map((a) => ({
+].map((a) => conImagenDeArticulo({
   ...a,
   ...(FST50_SLUGS.has(a.slug) ? {} : (SEO_ARTICULOS[a.slug] || {})),
   // Revisor y fecha de la revisión clínica (revisionClinica.js), si la hubo.
   ...(REVISION_CLINICA[a.slug] || {}),
   // Noticias del INVIMA reescritas con contenido propio (noticiasReescritas.js).
   ...(NOTICIAS_REESCRITAS[a.slug] || {}),
+// Cabecera por tema o comunidad en vez de la foto genérica (imagenDeArticulo.js).
 }));
 
 export const getArticulo = (slug) => articulos.find(a => a.slug === slug);

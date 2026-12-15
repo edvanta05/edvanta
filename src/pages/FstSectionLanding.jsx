@@ -8,6 +8,7 @@ import { ebooks } from '../data/fst';
 import { FST_COMMUNITY_URL, waLink } from '../config/links';
 import { updatePageSeo } from '../utils/seo';
 import { trackEvent } from '../utils/analytics';
+import { esPortadaFinal, portadaChica } from '../data/portadas';
 
 const bookGroups = [
   { id: 'todos', label: 'Todos' },
@@ -80,7 +81,7 @@ function GuideTile({ book }) {
   const url = book.checkoutUrl || book.hotmartUrl;
   return (
     <article className="flex h-full flex-col overflow-hidden rounded-lg border border-[#dfe5e8] bg-white">
-      <img src={book.cover.image} alt={`Portada de ${book.name}`} loading="lazy" decoding="async" className="aspect-[3/4] w-full bg-[#f4f7f7] object-cover" />
+      <img src={portadaChica(book.cover.image)} alt={`Portada de ${book.name}`} loading="lazy" decoding="async" className={`${esPortadaFinal(book.cover.image) ? 'aspect-[2/3]' : 'aspect-[3/4]'} w-full bg-[#f4f7f7] object-cover`} />
       <div className="flex flex-1 flex-col p-4">
         <h2 className="text-base font-bold leading-snug text-[#102c52]">{book.name}</h2>
         <p className="mt-3 text-sm font-semibold text-[#0b8176]">{book.price ? `$ ${book.price.toLocaleString('es-CO')} COP` : 'Consulta el precio en Hotmart'}</p>

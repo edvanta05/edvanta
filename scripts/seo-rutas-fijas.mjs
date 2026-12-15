@@ -399,6 +399,7 @@ for (const c of COMUNIDADES) {
     seccion: 'Comunidades',
     seccionUrl: '/comunidades',
     h1: c.titulo,
+    imagen: c.cabecera,
     enlaces: [['Todos los grupos de apoyo', '/comunidades'], ['Artículos', '/articulos'], ['Cursos', '/cursos']],
     contenido: contenidoComunidad(c),
     extraJsonLd: [faqJsonLd(preguntasDeComunidad(c, (s) => porSlug.get(s)?.title || null))],

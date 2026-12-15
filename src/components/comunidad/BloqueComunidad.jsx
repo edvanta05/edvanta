@@ -52,13 +52,20 @@ export default function BloqueComunidad({ comunidad, articuloSlug = '', origen =
   return (
     <section className="mt-10 overflow-hidden rounded-[20px] border border-edvanta-teal/25 bg-white shadow-[0_24px_60px_-40px_rgba(3,29,92,.55)]">
       <div className="bg-gradient-to-br from-edvanta-mint/70 via-edvanta-mint/25 to-white p-6 sm:p-7">
-        <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[.14em] text-edvanta-tealdark">
-          <Users className="h-4 w-4" aria-hidden="true" />
-          Grupo de apoyo gratis
-        </p>
-        <h2 className="mt-2 font-display text-2xl font-extrabold leading-tight text-edvanta-deep">
-          Grupo de apoyo de {corto}
-        </h2>
+        <div className="flex items-center gap-4">
+          {comunidad.foto && (
+            <img src={comunidad.foto} alt={comunidad.fotoAlt} width="440" height="440" loading="lazy" decoding="async" className="h-20 w-20 shrink-0 rounded-2xl object-cover shadow-[0_14px_30px_-18px_rgba(3,29,92,.6)] ring-1 ring-white sm:h-28 sm:w-28" />
+          )}
+          <div className="min-w-0">
+            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[.14em] text-edvanta-tealdark">
+              <Users className="h-4 w-4" aria-hidden="true" />
+              Grupo de apoyo gratis
+            </p>
+            <h2 className="mt-2 font-display text-2xl font-extrabold leading-tight text-edvanta-deep">
+              Grupo de apoyo de {corto}
+            </h2>
+          </div>
+        </div>
         <p className="mt-2 max-w-2xl text-[15px] leading-7 text-edvanta-ink/80">
           No tienes que resolverlo a solas. Un espacio por WhatsApp para {paraDeComunidad(comunidad)} y sus
           cuidadores: experiencias, preguntas y educación clara. No reemplaza a tu equipo de salud y no se

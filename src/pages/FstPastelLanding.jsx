@@ -6,6 +6,7 @@ import { ebooks } from '../data/fst';
 import { FST_COMMUNITY_URL, EMAIL, INSTAGRAM_URL, waLink } from '../config/links';
 import { trackEvent } from '../utils/analytics';
 import { updatePageSeo } from '../utils/seo';
+import { portadaChica } from '../data/portadas';
 
 const featuredIds = [
   'fst-coleccion-sana',
@@ -110,7 +111,7 @@ export default function FstPastelLanding() {
                 const colors = ['bg-[#F8EAF2]', 'bg-[#E9F4F1]', 'bg-[#FDEFD9]', 'bg-[#EEE9FB]'];
                 return (
                   <article key={book.id} className="flex snap-start flex-col overflow-hidden rounded-2xl border border-[#EDE9F8] bg-white transition hover:-translate-y-1 hover:shadow-[0_14px_34px_rgba(56,48,92,.08)]">
-                    <div className={`flex aspect-[16/10] items-center justify-center ${colors[index]}`}><img src={book.cover.image} alt={`Portada de ${book.name}`} loading="lazy" className="h-full w-full object-contain" /></div>
+                    <div className={`flex aspect-[16/10] items-center justify-center ${colors[index]}`}><img src={portadaChica(book.cover.image)} alt={`Portada de ${book.name}`} loading="lazy" decoding="async" className="h-full w-full object-contain" /></div>
                     <div className="flex flex-1 flex-col p-5">
                       <h3 className="text-lg font-semibold leading-snug text-[#38305C]">{book.name}</h3>
                       <p className="mt-2 line-clamp-2 text-sm leading-6">{book.description}</p>

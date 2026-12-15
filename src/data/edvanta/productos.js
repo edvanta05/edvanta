@@ -83,6 +83,7 @@ export const PRODUCTOS = [
   {
     slug: 'guia-levotiroxina',
     nombre: 'Cómo tomar la levotiroxina correctamente',
+    portada: '/img/portadas/como-tomar-la-levotiroxina-correctamente.webp',
     tipo: 'guia',
     tipoTexto: 'Guía gratuita en PDF',
     escuela: 'salud-y-farmacia-clinica',
@@ -153,6 +154,8 @@ export const KITS_PROFESIONALES = KITS.map((k) => ({
   precio: k.price,
   origen: 'propio',
   imagen: k.image,
+  // Portada final del kit (2:3). Los kits sin foto propia se muestran con ella.
+  portada: k.portada || null,
   // Sin precio tachado ni «Más vendido»: el precio «antes» de products.js es
   // solo visual y la etiqueta no tiene datos de ventas que la respalden.
   kit: { ...k, comparePrice: null, badge: null },
