@@ -1,9 +1,9 @@
 /**
  * Almacenamiento de archivos del aula.
  *
- * Hoy los archivos viven en un volumen del contenedor de la API
- * (AULA_STORAGE_DIR). La interfaz de `createDiskStorage` es la que
- * tendría que cumplir un driver de S3/R2 si se migra después.
+ * Por defecto los archivos viven en un volumen del contenedor de la API
+ * (AULA_STORAGE_DIR). La interfaz de `createDiskStorage` es la que cumple
+ * también el driver de S3 (storage-s3.js, que se activa con AULA_S3_BUCKET).
  *
  * Las subidas llegan en partes de 64 MB (Cloudflare corta las peticiones
  * de más de 100 MB) y el primer trozo se compara con la firma real del
@@ -166,6 +166,14 @@ export function newStorageKey(extension, now = new Date()) {
   return `${y}/${m}/${crypto.randomUUID()}.${extension}`;
 }
 
+/** SHA-256 (hex) de un archivo local, leído en streaming. */
+export function hashFile(file) {
+  const hash = crypto.createHash('sha256');
+  return new Promise((resolve, reject) => {
+    fs.createReadStream(file).on('data', (chunk) => hash.update(chunk)).on('end', () => resolve(hash.digest('hex'))).on('error', reject);
+  });
+}
+
 export function createDiskStorage(rootDir) {
   const root = path.resolve(rootDir);
   const filesDir = path.join(root, 'files');
@@ -198,6 +206,11 @@ export function createDiskStorage(rootDir) {
       await fsp.rm(tempPath(key), { force: true });
     },
 
+    /** Ruta local de la parte temporal (el driver de S3 la sube desde ahí). */
+    tempFile(key) {
+      return tempPath(key);
+    },
+
     async tempSize(key) {
       try {
         return (await fsp.stat(tempPath(key))).size;
@@ -210,14 +223,11 @@ export function createDiskStorage(rootDir) {
     async finalize(key) {
       const from = tempPath(key);
       const to = finalPath(key);
-      const hash = crypto.createHash('sha256');
-      await new Promise((resolve, reject) => {
-        fs.createReadStream(from).on('data', (chunk) => hash.update(chunk)).on('end', resolve).on('error', reject);
-      });
+      const sha256 = await hashFile(from);
       await fsp.mkdir(path.dirname(to), { recursive: true });
       await fsp.rename(from, to);
       const { size } = await fsp.stat(to);
-      return { sha256: hash.digest('hex'), size };
+      return { sha256, size };
     },
 
     /** Copia un archivo que ya está en disco (datos demostrativos, importaciones). */
