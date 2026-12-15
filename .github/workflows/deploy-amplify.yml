@@ -1,0 +1,49 @@
+# Despliega edvanta.co en AWS Amplify Gen 3 (cuenta Pharmarket) con cada push a main.
+#
+# - Sin secretos en el repo: GitHub entrega un token OIDC de corta duración y AWS
+#   lo cambia por credenciales temporales del rol edvanta-github-deploy. Ese rol
+#   solo lo puede asumir la rama main de kmhernandez-dev/edvanta y solo puede
+#   crear despliegues en el entorno production de la app edvanta.
+# - Amplify compila del lado del servidor con deploy.install / deploy.build de
+#   amplify.jsonc y con las variables del entorno production (aws amplifygen3 var).
+# - Lo que excluye .amplifyignore (backups/, capturas-curso/) no se sube.
+# - Para relanzarlo a mano: Actions → "Desplegar en Amplify" → Run workflow.
+name: Desplegar en Amplify
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  id-token: write # pedir el token OIDC de GitHub
+  contents: read
+
+concurrency:
+  group: amplify-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      # El AWS CLI preinstalado del runner puede no traer "aws amplifygen3".
+      # Se instala fuera del checkout para que no se suba con el código.
+      - name: AWS CLI v2 al día
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -sSfo awscliv2.zip https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip
+          unzip -q awscliv2.zip && sudo ./aws/install --update
+          aws --version && aws amplifygen3 help > /dev/null
+
+      - name: Credenciales temporales de AWS (OIDC)
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::702155868613:role/edvanta-github-deploy
+          aws-region: us-east-1
+
+      - name: Desplegar producción
+        run: aws amplifygen3 deploy --env production --app edvanta
