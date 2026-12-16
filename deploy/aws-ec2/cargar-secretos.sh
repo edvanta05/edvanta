@@ -32,8 +32,9 @@ revisar() {
   local k=$1 v=$2
   case $k in
     PAYPAL_CLIENT_ID)
-      [[ $v =~ ^A[A-Za-z0-9_-]{40,}$ ]] ||
-        echo "no es un Client ID de PayPal: lo pegado empieza con «${v:0:4}…» y tiene ${#v} caracteres. El de la app (pestaña Live) empieza con «A» y tiene unos 80." ;;
+      # Suele empezar con «A»; quien decide es PayPal (más abajo), aquí solo el largo.
+      [[ $v =~ ^[A-Za-z0-9_-]{40,}$ ]] ||
+        echo "no es un Client ID de PayPal: lo pegado empieza con «${v:0:4}…» y tiene ${#v} caracteres. El de la app (pestaña Live) tiene unos 80 y suele empezar con «A»." ;;
     PAYPAL_CLIENT_SECRET)
       [[ $v =~ ^[A-Za-z0-9_-]{40,}$ ]] ||
         echo "no es un Secret de PayPal: tiene ${#v} caracteres (son unos 80, letras, números, - y _)." ;;
