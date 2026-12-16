@@ -12,7 +12,7 @@ empresas. Vive en `/aula` (participantes) y `/aula/admin` (administración).
 | Reglas | `api/lib/aula/` | Acceso, cuentas, almacenamiento, auditoría. Sin Express. |
 | Datos | `api/migrations/029_aula_schema.sql` | Tablas `aula_*` en el mismo PostgreSQL de la API. |
 | Archivos | Volumen `aula-files` → `/data/aula` | Descargas siempre pasan por la API con verificación de permiso. |
-| Correo | Resend (`api/lib/resend.js`) | Invitaciones y recuperación de contraseña. |
+| Correo | Brevo (`api/lib/correo.js`; Resend de respaldo) | Invitaciones y recuperación de contraseña. |
 
 No toca la academia de Feliz Sin Tiroides (`academia_*`) ni el directorio
 público (`companies`, `professional_groups`).
@@ -197,7 +197,7 @@ textos.
 | Variable | Obligatoria | Uso |
 |---|---|---|
 | `DATABASE_URL` | sí | PostgreSQL (ya existente). |
-| `RESEND_API_KEY`, `FROM_EMAIL` | sí | Correos del aula (ya existentes). |
+| `BREVO_API_KEY`, `FROM_EMAIL` | sí | Correos del aula. `BREVO_WEBHOOK_TOKEN` para los eventos (CRM). |
 | `SITE_URL` | sí | Base de los enlaces de invitación (`https://edvanta.co`). |
 | `AULA_ADMIN_EMAILS` | no | Correos que siempre son administradores. Por defecto `contacto@edvanta.co` (en `docker-compose.yaml`). |
 | `AULA_ADMIN_EMAIL_HASHES` | no | Administradores designados por la huella SHA-256 de su correo (el repositorio es público: así el correo no queda publicado). La cuenta se crea cuando esa persona pide su enlace en `/aula/recuperar`. |

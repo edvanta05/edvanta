@@ -3,7 +3,7 @@
  * pagos aprobados con PayPal. Es lo mismo que hace el webhook de Mercado
  * Pago (routes/mp-webhook.js), que por ahora conserva su copia.
  */
-import { fromWithName, sendEmail } from '../resend.js';
+import { fromWithName, sendEmail } from '../correo.js';
 import { enviarCorreoEmbudo } from './correos-embudo.js';
 import { emitirYAvisar } from './certificado-automatico.js';
 

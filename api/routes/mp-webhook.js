@@ -9,7 +9,7 @@
 import { pool, query } from '../db.js';
 import { fromPgPool } from '../lib/aula/db.js';
 import { aprobarPagosDeCertificados } from '../lib/aula/checkout.js';
-import { fromWithName, sendEmail } from '../lib/resend.js';
+import { fromWithName, sendEmail } from '../lib/correo.js';
 import { avisarCertificadosPagados } from '../lib/aula/aviso-pago.js';
 import { cartaCorreo, enlace, esc, nota, parrafo, recuadro } from '../lib/aula/correo-diseno.js';
 import { getDownload } from './create-preference.js';

@@ -19,7 +19,7 @@ Production target: `https://edvanta.co`.
 - Database: PostgreSQL with `orders` table.
 - Payments: Mercado Pago through `api/routes/create-preference.js`.
 - Webhook: `api/routes/mp-webhook.js`.
-- Emails: Resend via `api/lib/resend.js`.
+- Emails: Brevo via `api/lib/correo.js` (Resend only as fallback). Events webhook: `/api/correos/brevo`.
 - Deploy: Coolify Docker Compose using `docker-compose.yaml`.
 - Frontend image: `Dockerfile`.
 - Backend image: `Dockerfile.api`.

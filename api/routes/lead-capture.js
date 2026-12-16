@@ -1,4 +1,4 @@
-import { sendEmail, fromWithName } from '../lib/resend.js';
+import { sendEmail, fromWithName } from '../lib/correo.js';
 import { FREE_GUIDES } from '../lib/free-guides.js';
 import { pool } from '../db.js';
 import {

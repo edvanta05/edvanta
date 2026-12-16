@@ -44,7 +44,7 @@ export function adminContactosRouter({ mailer = null, siteUrl = 'https://edvanta
 
   router.get('/contactos/resumen', route(async (req, res) => {
     const resumen = await resumenCrm(req.aula.db);
-    res.json({ ...resumen, webhookConfigurado: Boolean(process.env.RESEND_WEBHOOK_SECRET) });
+    res.json({ ...resumen, webhookConfigurado: Boolean(process.env.BREVO_WEBHOOK_TOKEN || process.env.RESEND_WEBHOOK_SECRET) });
   }));
 
   router.get('/contactos.csv', route(async (req, res) => {

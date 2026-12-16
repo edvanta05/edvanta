@@ -192,7 +192,7 @@ Backend runtime:
 | `API_URL` | Recomendado | `notification_url` de Mercado Pago. Con proxy puede ser `https://edvanta.co` |
 | `DATABASE_URL` | Si | Conexion PostgreSQL |
 | `MP_ACCESS_TOKEN` | Si | Mercado Pago |
-| `RESEND_API_KEY` | Si | Resend |
+| `BREVO_API_KEY` | Si | Brevo (correos; `RESEND_API_KEY` solo de respaldo) |
 | `FROM_EMAIL` | Si | Remitente verificado |
 | `NOTIFY_EMAIL` | Recomendado | Lead notifications |
 | `ADMIN_TOKEN` | Si | Protege `/api/list-orders` |
@@ -279,5 +279,5 @@ Si `edvanta.co` devuelve `503`:
 3. Confirmar que el dominio esta asignado al servicio `web`, puerto 80.
 4. Confirmar que Cloudflare apunta a la IP correcta del servidor Coolify.
 5. Confirmar que Traefik ve el servicio.
-6. Confirmar que `DATABASE_URL`, `MP_ACCESS_TOKEN`, `RESEND_API_KEY`, `FROM_EMAIL` y `ADMIN_TOKEN` existen.
+6. Confirmar que `DATABASE_URL`, `MP_ACCESS_TOKEN`, `BREVO_API_KEY`, `FROM_EMAIL` y `ADMIN_TOKEN` existen.
 7. Probar desde Coolify shell: `wget -q -O - http://api:3000/health`.

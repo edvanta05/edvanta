@@ -3,10 +3,17 @@
  *  correo-eventos.js — Lo que pasa con cada correo después de salir
  *  (EDV-CRM-001, docs/crm/CRM-CONTACTOS-Y-CORREOS.md)
  *
- *  Resend avisa por webhook cada vez que un correo se envía, se entrega,
- *  se demora, se abre, recibe un clic, rebota, recibe una queja (spam),
- *  falla o se suprime. Cada aviso queda en crm_correo_eventos, una tabla
- *  que solo admite inserciones, con la huella SHA-256 del cuerpo recibido.
+ *  Brevo (y antes Resend) avisa por webhook cada vez que un correo se
+ *  envía, se entrega, se demora, se abre, recibe un clic, rebota, recibe
+ *  una queja (spam), falla o se bloquea. Cada aviso queda en
+ *  crm_correo_eventos, una tabla que solo admite inserciones, con la
+ *  huella SHA-256 del cuerpo recibido. La columna resend_id guarda el id
+ *  del correo de cualquiera de los dos (lib/correo.js, idDeMensaje).
+ *
+ *  BREVO. No firma: el webhook se crea con un token (BREVO_WEBHOOK_TOKEN)
+ *  que llega como «Authorization: Bearer …» o en X-Webhook-Token. Un aviso
+ *  no trae id propio: se arma con evento, id del correo y momento, y uno
+ *  repetido se ignora igual.
  *
  *  FIRMA. Resend firma con Svix: encabezados svix-id, svix-timestamp y
  *  svix-signature («v1,<base64>», puede traer varias separadas por
@@ -26,6 +33,7 @@
  */
 import { createHash, createHmac, timingSafeEqual } from 'node:crypto';
 import { normalizarCorreo } from './crm-contactos.js';
+import { idDeMensaje } from '../correo.js';
 
 export const TIPOS_DE_EVENTO = Object.freeze({
   'email.sent': 'enviado',
@@ -133,11 +141,124 @@ export async function registrarEvento(db, aviso, { eventoId, huella }) {
   const tipo = TIPOS_DE_EVENTO[aviso?.type];
   if (!tipo) return { ignorado: true };
   const data = aviso.data || {};
-  const destinatarios = [...new Set((Array.isArray(data.to) ? data.to : [data.to]).map(normalizarCorreo).filter(Boolean))];
-  if (!destinatarios.length) return { ignorado: true };
   const fecha = new Date(aviso.created_at || data.created_at || Date.now());
-  const ocurrido = Number.isNaN(fecha.getTime()) ? new Date() : fecha;
-  const supresion = supresionDeEvento(tipo, data);
+  return registrarNormalizado(db, {
+    tipo,
+    destinatarios: Array.isArray(data.to) ? data.to : [data.to],
+    mensajeId: data.email_id,
+    asunto: data.subject,
+    enlace: tipo === 'clic' ? data.click?.link : null,
+    campana: campanaDe(data.tags),
+    detalle: detalleDe(tipo, data),
+    supresion: supresionDeEvento(tipo, data),
+    ocurrido: fecha,
+  }, { eventoId, huella });
+}
+
+// ── Brevo ────────────────────────────────────────────────────
+
+/** Evento de Brevo («event» del aviso) → tipo del CRM. Los demás se ignoran. */
+export const TIPOS_DE_BREVO = Object.freeze({
+  request: 'enviado',
+  delivered: 'entregado',
+  deferred: 'demorado',
+  opened: 'abierto',
+  unique_opened: 'abierto',
+  click: 'clic',
+  soft_bounce: 'rebote',
+  hard_bounce: 'rebote',
+  invalid_email: 'rebote',
+  spam: 'queja',
+  blocked: 'suprimido',
+  error: 'fallido',
+});
+
+/** El token del webhook de Brevo, comparado en tiempo constante. */
+export function verificarTokenBrevo({ token, autorizacion, encabezado }) {
+  if (!token) return { ok: false, motivo: 'sin-token' };
+  const bearer = /^Bearer\s+(.+)$/i.exec(String(autorizacion || '').trim())?.[1];
+  const dado = String(bearer || encabezado || '').trim();
+  if (!dado) return { ok: false, motivo: 'sin-token-recibido' };
+  const a = createHash('sha256').update(dado).digest();
+  const b = createHash('sha256').update(String(token)).digest();
+  return timingSafeEqual(a, b) ? { ok: true } : { ok: false, motivo: 'token-no-coincide' };
+}
+
+/** Qué supresión produce un aviso de Brevo, si alguna. */
+export function supresionDeBrevo(evento, motivo = '') {
+  if (evento === 'spam') return 'queja';
+  if (evento === 'hard_bounce' || evento === 'invalid_email') return 'rebote';
+  // Bloqueado: Brevo no lo envió porque el correo ya rebotó o se quejó antes.
+  if (evento === 'blocked') return /spam|complain|queja/i.test(String(motivo)) ? 'queja' : 'rebote';
+  return null;
+}
+
+/** El momento del aviso: ts_event en segundos; ts_epoch puede venir en ms. */
+function momentoDeBrevo(a) {
+  const n = (v) => (Number.isFinite(Number(v)) && Number(v) > 0 ? Number(v) : null);
+  const s = n(a.ts_event) ?? n(a.ts);
+  if (s) return new Date(s * 1000);
+  const e = n(a.ts_epoch);
+  if (e) return new Date(e > 1e12 ? e : e * 1000);
+  const f = new Date(a.date || Date.now());
+  return Number.isNaN(f.getTime()) ? new Date() : f;
+}
+
+function campanaDeBrevo(tags) {
+  const t = (Array.isArray(tags) ? tags : []).find((x) => /^(campana|campaign):/.test(String(x)));
+  return t ? corto(String(t).replace(/^[^:]+:/, ''), 120) : null;
+}
+
+function detalleDeBrevo(tipo, evento, a) {
+  const mensaje = corto(a.reason, 300);
+  if (tipo === 'rebote') return { tipo: evento === 'soft_bounce' ? 'Temporary' : 'Permanent', subtipo: evento, mensaje };
+  if (tipo === 'fallido') return { motivo: mensaje };
+  if (tipo === 'suprimido' || tipo === 'demorado') return { mensaje };
+  return {};
+}
+
+/**
+ * Registra un aviso de Brevo ya autenticado (o varios, si llegan en lote).
+ * @returns {{ ignorado?: boolean, repetido?: boolean, registrados?: number, suprimidos?: number }}
+ */
+export async function registrarEventoBrevo(db, aviso, { huella }) {
+  if (Array.isArray(aviso)) {
+    let registrados = 0;
+    let suprimidos = 0;
+    for (const uno of aviso) {
+      const r = await registrarEventoBrevo(db, uno, { huella });
+      registrados += r.registrados || 0;
+      suprimidos += r.suprimidos || 0;
+    }
+    return registrados ? { registrados, suprimidos } : { ignorado: true };
+  }
+  const evento = String(aviso?.event || '');
+  const tipo = TIPOS_DE_BREVO[evento];
+  if (!tipo) return { ignorado: true };
+  const mensajeId = idDeMensaje(aviso['message-id']);
+  const momento = aviso.ts_epoch ?? aviso.ts_event ?? aviso.ts ?? '';
+  const eventoId = mensajeId ? `brevo:${evento}:${mensajeId}:${momento}` : `brevo:${evento}:${huella}`;
+  return registrarNormalizado(db, {
+    tipo,
+    destinatarios: [aviso.email],
+    mensajeId,
+    asunto: aviso.subject,
+    enlace: tipo === 'clic' ? aviso.link : null,
+    campana: campanaDeBrevo(aviso.tags),
+    detalle: detalleDeBrevo(tipo, evento, aviso),
+    supresion: supresionDeBrevo(evento, aviso.reason),
+    ocurrido: momentoDeBrevo(aviso),
+  }, { eventoId, huella });
+}
+
+// ── Común ────────────────────────────────────────────────────
+
+/** Guarda un aviso ya traducido y aplica sus efectos (rebote, queja). */
+async function registrarNormalizado(db, ev, { eventoId, huella }) {
+  const destinatarios = [...new Set(ev.destinatarios.map(normalizarCorreo).filter(Boolean))];
+  if (!destinatarios.length) return { ignorado: true };
+  const ocurrido = Number.isNaN(ev.ocurrido.getTime()) ? new Date() : ev.ocurrido;
+  const { tipo, supresion } = ev;
 
   return db.tx(async (t) => {
     let registrados = 0;
@@ -149,9 +270,9 @@ export async function registrarEvento(db, aviso, { eventoId, huella }) {
          ON CONFLICT (evento_id, correo) DO NOTHING
          RETURNING id`,
         [
-          String(eventoId).slice(0, 200), tipo, corto(data.email_id, 200), correo, corto(data.subject, 300),
-          tipo === 'clic' ? enlaceSeguro(data.click?.link) : null, campanaDe(data.tags),
-          JSON.stringify(detalleDe(tipo, data)), huella, ocurrido,
+          String(eventoId).slice(0, 200), tipo, idDeMensaje(ev.mensajeId), correo, corto(ev.asunto, 300),
+          tipo === 'clic' ? enlaceSeguro(ev.enlace) : null, ev.campana,
+          JSON.stringify(ev.detalle), huella, ocurrido,
         ],
       );
       if (!rows.length) continue; // aviso repetido: sus efectos ya se aplicaron

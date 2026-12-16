@@ -554,7 +554,7 @@ export default function Contactos() {
               Avisos de Resend:{' '}
               {r.webhookConfigurado
                 ? (r.ultimoEventoEl ? `conectado · último aviso ${hace(r.ultimoEventoEl)}` : 'configurado, sin avisos todavía')
-                : 'sin conectar (falta RESEND_WEBHOOK_SECRET): no se ven entregas, aperturas ni rebotes'}
+                : 'sin conectar (falta BREVO_WEBHOOK_TOKEN): no se ven entregas, aperturas ni rebotes'}
             </span>
           </div>
 

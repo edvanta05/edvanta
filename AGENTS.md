@@ -139,7 +139,7 @@ Windows note: use `npm.cmd` if PowerShell blocks `npm.ps1`.
 | `api/server.js` | Express app and health endpoints |
 | `api/lib/catalog.js` | Server-side product prices; source of truth for checkout |
 | `api/lib/free-guides.js` | Free guide URLs |
-| `api/lib/resend.js` | Email helper |
+| `api/lib/correo.js` | Email helper (Brevo; Resend fallback) |
 | `api/routes/create-preference.js` | Mercado Pago preference creation and download map |
 | `api/routes/mp-webhook.js` | Payment confirmation, order log, download email |
 | `api/routes/lead-capture.js` | Lead capture endpoint |
@@ -313,7 +313,7 @@ Backend runtime:
 - `MP_WEBHOOK_SECRET` (Mercado Pago app > Webhooks > Configurar notificaciones; validates `x-signature`)
 - `MP_IVA_CERO` (optional, `si` = send IVA 0 in preferences; tax decision for the owner)
 - `PAYPAL_ENV` (`sandbox` | `live`), `PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET`, `PAYPAL_WEBHOOK_ID`, `PAYPAL_USD_OFERTA` (15), `PAYPAL_USD_LISTA` (50). These enable PayPal for courses in USD (`api/lib/paypal.js`, `/api/aula/me/paypal/*`, `/api/paypal-webhook`). The button is hidden while the client id or secret is missing.
-- `RESEND_API_KEY`
+- `BREVO_API_KEY` (or `RESEND_API_KEY` as fallback), `BREVO_WEBHOOK_TOKEN`
 - `FROM_EMAIL`
 - `NOTIFY_EMAIL`
 - `ADMIN_TOKEN`

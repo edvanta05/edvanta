@@ -66,9 +66,9 @@ import { createAulaRouter, startAula } from './routes/aula/index.js';
 import { fromPgPool } from './lib/aula/db.js';
 import { createAulaStorage } from './lib/aula/storage-s3.js';
 import { parseAdminEmails, parseAdminHashes } from './lib/aula/accounts.js';
-import { enviarCorreo, sendEmail, fromWithName } from './lib/resend.js';
+import { enviarCorreo, sendEmail, fromWithName, proveedorDeCorreo } from './lib/correo.js';
 import { sincronizarContactos } from './lib/aula/crm-contactos.js';
-import { crearRutaDeEventos } from './routes/correo-eventos.js';
+import { crearRutaDeEventos, crearRutaDeEventosBrevo } from './routes/correo-eventos.js';
 import { correrEmbudoProgramado } from './lib/aula/embudo-programado.js';
 import { configDeCampana, correrCampana } from './lib/aula/campana-gestion-calidad.js';
 import { secretoDeBajas } from './lib/aula/bajas.js';
@@ -105,9 +105,9 @@ app.disable('x-powered-by');
 
 // ── Middlewares ──────────────────────────────────────────────
 // El aula trae su propio parser (contenidos más largos y subidas por partes).
-// Los eventos de Resend necesitan el cuerpo crudo para verificar la firma.
+// Los eventos de correo (Resend, Brevo) llegan crudos: firma y huella del cuerpo exacto.
 const jsonSmall = express.json({ limit: '128kb' });
-const conParserPropio = (p) => p.startsWith('/api/aula/') || p.startsWith('/api/correos/eventos');
+const conParserPropio = (p) => p.startsWith('/api/aula/') || p.startsWith('/api/correos/eventos') || p.startsWith('/api/correos/brevo');
 app.use((req, res, next) => (conParserPropio(req.path) ? next() : jsonSmall(req, res, next)));
 
 app.use(cors({
@@ -198,6 +198,9 @@ app.get('/api/health', (_req, res) => {
     paypal: process.env.PAYPAL_CLIENT_ID && process.env.PAYPAL_CLIENT_SECRET ? 'configured' : 'missing',
     paypal_modo: String(process.env.PAYPAL_ENV || '').trim().toLowerCase() === 'live' ? 'live' : 'sandbox',
     paypal_webhook: process.env.PAYPAL_WEBHOOK_ID ? 'configured' : 'missing',
+    // Quién envía los correos (lib/correo.js): Brevo; Resend solo de respaldo.
+    correo: proveedorDeCorreo() || 'missing',
+    brevo_webhook: process.env.BREVO_WEBHOOK_TOKEN ? 'configured' : 'missing',
     resend: process.env.RESEND_API_KEY ? 'configured' : 'missing',
     // Ventas de guías: sin el hottok, Hotmart no puede avisar las compras.
     hotmart_webhook: process.env.HOTMART_HOTTOK ? 'configured' : 'missing',
@@ -206,7 +209,7 @@ app.get('/api/health', (_req, res) => {
     // cualquier intento y no hay forma de distinguirlo de teclearlo mal.
     admin_token: process.env.ADMIN_TOKEN ? 'configured' : 'missing',
     jwt_secret: process.env.JWT_SECRET ? 'configured' : 'missing',
-    // Sin FROM_EMAIL no sale ningún correo, aunque RESEND_API_KEY esté
+    // Sin FROM_EMAIL no sale ningún correo, aunque BREVO_API_KEY esté
     // puesta: el remitente es obligatorio y el envío falla en silencio.
     from_email: process.env.FROM_EMAIL ? 'configured' : 'missing',
     // El enlace de invitación se arma con SITE_URL. Si falta, cae en el
@@ -420,7 +423,7 @@ const aulaDb = fromPgPool(pool);
 const aulaStorage = createAulaStorage(process.env);
 const aulaAdminHashes = parseAdminHashes(process.env.AULA_ADMIN_EMAIL_HASHES);
 const aulaMailer = {
-  // Devuelve el id de Resend (o true) si salió y false si no: el embudo y
+  // Devuelve el id del correo (o true) si salió y false si no: el embudo y
   // las campañas guardan el id para unir cada envío con sus eventos (CRM).
   send: async ({ to, subject, html, headers, tags }) => {
     const r = await enviarCorreo({ to, subject, html, headers, tags, from: fromWithName('Edvanta') || undefined });
@@ -442,9 +445,10 @@ app.use('/api/aula', createAulaRouter({
 // abandonados (HOTMART_HOTTOK en Coolify; ver routes/hotmart-webhook.js).
 app.use('/api/hotmart/webhook', crearWebhookHotmart({ db: aulaDb }));
 
-// Eventos de cada correo que avisa Resend (entregado, abierto, clic, rebote,
-// queja): alimentan el CRM y suprimen rebotes y quejas. Sin
-// RESEND_WEBHOOK_SECRET responde 503 (routes/correo-eventos.js).
+// Eventos de cada correo (entregado, abierto, clic, rebote, queja): alimentan
+// el CRM y suprimen rebotes y quejas. Brevo con BREVO_WEBHOOK_TOKEN; Resend
+// (respaldo) con RESEND_WEBHOOK_SECRET. Sin su clave, 503 (routes/correo-eventos.js).
+app.use('/api/correos/brevo', crearRutaDeEventosBrevo({ db: aulaDb, token: process.env.BREVO_WEBHOOK_TOKEN || null }));
 app.use('/api/correos/eventos', crearRutaDeEventos({ db: aulaDb, secreto: process.env.RESEND_WEBHOOK_SECRET || null }));
 
 // Baja de los correos comerciales con un clic (Ley 1581): el enlace de
@@ -495,7 +499,7 @@ async function start() {
     cors_origins: ALLOWED_ORIGINS,
     has_database_url: !!process.env.DATABASE_URL,
     has_mp_token: !!process.env.MP_ACCESS_TOKEN,
-    has_resend_key: !!process.env.RESEND_API_KEY,
+    correo: proveedorDeCorreo() || 'missing',
     site_url: process.env.SITE_URL || '(not set)',
     api_url: process.env.API_URL || '(not set)',
   }));

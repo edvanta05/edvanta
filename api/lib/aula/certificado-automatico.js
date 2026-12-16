@@ -21,7 +21,7 @@ import { many, one } from './db.js';
 import { AulaError } from './http.js';
 import { emitirCertificado } from './certificados.js';
 import { enviarCorreoEmbudo } from './correos-embudo.js';
-import { fromWithName, sendEmail } from '../resend.js';
+import { fromWithName, sendEmail } from '../correo.js';
 
 const mailerPorDefecto = () => ({
   send: ({ to, subject, html }) => sendEmail({ to, subject, html, from: fromWithName('Edvanta') || undefined }),
