@@ -93,7 +93,7 @@ export default function RecordatorioCertificado({
       </ul>
       <PrecioCertificado oferta={pago} compacto />
       {error && <p role="alert" className="aula-cert-tarjeta__error">{error.message}</p>}
-      <Btn variant="gradient" onClick={pagar} loading={pagando} loadingLabel="Abriendo Mercado Pago…">
+      <Btn variant="gradient" onClick={pagar} loading={pagando} loadingLabel="Abriendo el pago…">
         Estudiar con certificado
       </Btn>
     </aside>

@@ -4,7 +4,7 @@
  *
  *  · estado: visitante | fuera | dentro (y `listo` cuando ya se sabe).
  *  · conCertificado(): crea la cuenta si hace falta (vuelve con
- *    ?camino=certificado), inscribe y abre Mercado Pago; al pagar vuelve
+ *    ?camino=certificado), inscribe y abre el pago (Mercado Pago o PayPal); al pagar vuelve
  *    a «Tu certificado» en el aula.
  *  · gratis(): crea la cuenta si hace falta, inscribe y entra al aula.
  */
@@ -55,7 +55,7 @@ export function useInscripcion(ficha, { volverTras = '' } = {}) {
     setTrabajando('certificado');
     if (!(await asegurarInscripcion('certificado'))) { setTrabajando(null); return; }
     const p = await pagarCertificado(id, `${enAula}/certificado`);
-    if (p.ok) { window.location.href = p.initPoint; return; }
+    if (p.ok) { window.location.href = p.destino; return; }
     setTrabajando(null);
     if (p.motivo === 'sin_sesion') registro('certificado');
     else if (p.motivo === 'certificado_pagado' || p.motivo === 'certificado_emitido') navigate(`${enAula}/certificado`);

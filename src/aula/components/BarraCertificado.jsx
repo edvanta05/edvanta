@@ -67,7 +67,7 @@ export default function BarraCertificado({ courseId, cursoSlug, volverA, muestra
         {cursoSlug && <span className="aula-barra-cert__detalle"> · <Link to={`/${cursoSlug}/inscripcion`}>Comparar</Link></span>}
         {error && <span role="alert" className="aula-barra-cert__error"> {error}</span>}
       </p>
-      <Btn variant="gradient" size="sm" onClick={pagar} loading={pagando} loadingLabel="Abriendo Mercado Pago…">
+      <Btn variant="gradient" size="sm" onClick={pagar} loading={pagando} loadingLabel="Abriendo el pago…">
         Estudiar con certificado
       </Btn>
     </div>

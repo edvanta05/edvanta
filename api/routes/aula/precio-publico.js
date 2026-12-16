@@ -11,6 +11,7 @@ import { one } from '../../lib/aula/db.js';
 import { id as idField, notFound, route } from '../../lib/aula/http.js';
 import { paisDeSolicitud, precioDelCertificado } from '../../lib/precio-certificado.js';
 import { equivalenteLocal, obtenerTasas } from '../../lib/tasas-de-cambio.js';
+import { payPalActivo, precioUsd } from '../../lib/paypal.js';
 
 // En las pruebas no se consulta la red: las tasas se inyectan o no hay equivalente.
 export function precioPublicoRouter({ db, tasas = process.env.VITEST ? async () => null : obtenerTasas }) {
@@ -37,7 +38,10 @@ export function precioPublicoRouter({ db, tasas = process.env.VITEST ? async () 
     const equivalente = oferta.pais && oferta.pais !== 'CO' ? equivalenteLocal(oferta.precio, oferta.pais, await tasas()) : null;
     // La portada, para que el carrito muestre el curso y no un ícono.
     const portada = curso.cover_file_id ? `/api/cursos-edvanta/${curso.id}/portada` : (curso.cover_url || null);
-    res.json({ cursoId: Number(curso.id), ...oferta, equivalente, portada, institucion: Boolean(matricula?.assignment_id) });
+    // PayPal cobra en dólares (lib/paypal.js): la ficha y el carrito ofrecen
+    // elegir el medio solo si está configurado, igual que la página del certificado.
+    const paypal = oferta.precio > 0 && payPalActivo() ? { activo: true, usd: precioUsd(oferta.precio) } : null;
+    res.json({ cursoId: Number(curso.id), ...oferta, equivalente, portada, institucion: Boolean(matricula?.assignment_id), ...(paypal ? { paypal } : {}) });
   }));
   return router;
 }

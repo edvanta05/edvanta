@@ -8,10 +8,13 @@
  *  art. 47, num. 1). El servidor exige `aceptaTerminos: true` y guarda la
  *  constancia en el pago y en la bitácora (api/lib/aula/checkout.js).
  *
- *  `pedirAceptacion()` abre un diálogo y responde true (aceptó y sigue al
- *  pago) o false (canceló). Lo usan todos los caminos de compra: la ficha
- *  del curso, la inscripción, el aula y el carrito. TEXTO_ACEPTACION es
- *  copia del servidor; una prueba revisa que digan lo mismo.
+ *  `pedirAceptacion({ paypal })` abre un diálogo y responde el medio con
+ *  que sigue al pago ('mercadopago' o 'paypal') o false si canceló. Con
+ *  `paypal` ({ activo, usd }, lo informa la API solo si PayPal está
+ *  configurado) el diálogo deja elegir el medio; sin él va a Mercado Pago.
+ *  Lo usan todos los caminos de compra: la ficha del curso, la
+ *  inscripción, el aula y el carrito. TEXTO_ACEPTACION es copia del
+ *  servidor; una prueba revisa que digan lo mismo.
  * ============================================================
  */
 
@@ -20,15 +23,41 @@ import { createRoot } from 'react-dom/client';
 
 export const TEXTO_ACEPTACION = 'Acepto los términos y condiciones y pido que el acceso al curso empiece de inmediato. Entiendo que, por eso, no aplica el derecho de retracto (Ley 1480 de 2011, art. 47, num. 1).';
 
-function DialogoAceptacion({ onResponder }) {
+const MEDIOS = [
+  { id: 'mercadopago', nombre: 'Mercado Pago', detalle: () => 'Tarjeta, PSE, Nequi o Efecty, en pesos colombianos' },
+  { id: 'paypal', nombre: 'PayPal', detalle: (usd) => `Tarjeta internacional o cuenta PayPal · USD ${usd}` },
+];
+
+function ElegirMedio({ medio, onElegir, usd }) {
+  return (
+    <fieldset className="mt-5">
+      <legend className="text-sm font-bold text-edvanta-deep">Medio de pago</legend>
+      <div className="mt-2 grid gap-2">
+        {MEDIOS.map((m) => (
+          <label key={m.id} className={`flex cursor-pointer items-start gap-3 rounded-[14px] border p-3.5 text-sm leading-5 ${medio === m.id ? 'border-edvanta-blue bg-edvanta-light/50' : 'border-edvanta-border bg-white'}`}>
+            <input type="radio" name="medio-de-pago" value={m.id} checked={medio === m.id} onChange={() => onElegir(m.id)} className="mt-0.5 h-4 w-4 shrink-0 accent-[#082E86]" />
+            <span>
+              <span className="block font-semibold text-edvanta-deep">{m.nombre}</span>
+              <span className="block text-edvanta-muted">{m.detalle(usd)}</span>
+            </span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
+  );
+}
+
+function DialogoAceptacion({ onResponder, paypal }) {
   const [acepto, setAcepto] = useState(false);
   const [aviso, setAviso] = useState(false);
+  const [medio, setMedio] = useState('mercadopago');
   const casilla = useRef(null);
+  const conPayPal = Boolean(paypal?.activo && Number(paypal.usd) > 0);
   // El botón queda siempre visible (un ed-btn desactivado pierde su fondo):
   // sin la casilla marcada, la señala en vez de seguir.
   const seguir = () => {
     if (!acepto) { setAviso(true); casilla.current?.focus(); return; }
-    onResponder(true);
+    onResponder(conPayPal ? medio : 'mercadopago');
   };
 
   useEffect(() => {
@@ -55,6 +84,7 @@ function DialogoAceptacion({ onResponder }) {
             <a href="/terminos" target="_blank" rel="noopener noreferrer" className="font-semibold text-edvanta-blue underline">Leer los términos</a>
           </span>
         </label>
+        {conPayPal && <ElegirMedio medio={medio} onElegir={setMedio} usd={paypal.usd} />}
         {aviso && !acepto && (
           <p id="aceptacion-aviso" role="alert" className="mt-2 text-sm font-semibold text-[#B42318]">Marca la casilla para continuar al pago.</p>
         )}
@@ -68,8 +98,11 @@ function DialogoAceptacion({ onResponder }) {
   );
 }
 
-/** Abre el diálogo y responde si la persona aceptó (true) o canceló (false). */
-export function pedirAceptacion() {
+/**
+ * Abre el diálogo. Responde el medio elegido ('mercadopago' | 'paypal')
+ * o false si la persona canceló. `paypal` ({ activo, usd }) ofrece PayPal.
+ */
+export function pedirAceptacion({ paypal = null } = {}) {
   if (typeof document === 'undefined') return Promise.resolve(false);
   return new Promise((resolver) => {
     const contenedor = document.createElement('div');
@@ -82,6 +115,6 @@ export function pedirAceptacion() {
       try { anterior?.focus?.(); } catch { /* sin foco previo */ }
       resolver(si);
     };
-    raiz.render(<DialogoAceptacion onResponder={responder} />);
+    raiz.render(<DialogoAceptacion onResponder={responder} paypal={paypal} />);
   });
 }

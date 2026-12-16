@@ -10,9 +10,12 @@
  *  Vive fuera de .edvanta-theme (StoreGlobals en App.jsx), así que el
  *  panel lleva esa clase para tener los tokens.
  *
- *  La lógica de pago no cambia: certificados por /api/aula/me/checkout
- *  (con la cuenta del aula) y productos por /api/create-preference. El
- *  precio de cada certificado lo dice el servidor (país y plazo).
+ *  Certificados por /api/aula/me/checkout (con la cuenta del aula) y
+ *  productos por /api/create-preference. El precio de cada certificado lo
+ *  dice el servidor (país y plazo). Si el carrito solo tiene cursos y la
+ *  API tiene PayPal, el diálogo de aceptación deja elegir PayPal (USD):
+ *  la orden sale de /api/aula/me/paypal/orden y vuelve a «Tu certificado»
+ *  del primer curso, que confirma el pago de toda la orden.
  * ============================================================
  */
 import { useEffect, useState } from 'react';
@@ -87,6 +90,12 @@ export default function CartDrawer() {
   const [ofertas, setOfertas] = useState({}); // id de certificado → precio del servidor
 
   const tieneCertificados = items.some((i) => i.category === 'certificado');
+  // PayPal cobra solo cursos (api/lib/aula/checkout.js) y en dólares: se
+  // ofrece si todo el carrito son cursos y el servidor lo tiene activo.
+  const soloCursos = items.length > 0 && items.every((i) => i.category === 'certificado');
+  const usdPayPal = soloCursos && items.every((i) => ofertas[i.id]?.paypal?.activo)
+    ? items.reduce((s, i) => s + Number(ofertas[i.id].paypal.usd) * i.qty, 0)
+    : 0;
 
   const idsCert = items.filter((i) => i.category === 'certificado').map((i) => i.id).join(',');
   useEffect(() => {
@@ -107,20 +116,27 @@ export default function CartDrawer() {
   }, 0);
   const vence = Object.values(ofertas).find((o) => o?.conDescuento && o.venceEl)?.venceEl;
 
-  const payWithMercadoPago = async () => {
+  const pagar = async () => {
     setPaying(true);
     setPayError('');
     setPideCuenta(false);
     // Un curso en el carrito pide la aceptación expresa de los términos (Ley 1480, art. 47).
-    if (tieneCertificados && !(await pedirAceptacion())) { setPaying(false); return; }
+    const medio = tieneCertificados
+      ? await pedirAceptacion({ paypal: usdPayPal > 0 ? { activo: true, usd: usdPayPal } : null })
+      : 'mercadopago';
+    if (!medio) { setPaying(false); return; }
+    const conPayPal = medio === 'paypal';
+    // Al volver de PayPal, «Tu certificado» captura la orden (CertificadoCurso).
+    const primerCurso = ID_CERTIFICADO.exec(items[0]?.id || '')?.[1];
+    const volverA = conPayPal && primerCurso ? `/aula/curso/${primerCurso}/certificado` : '/aula';
     try {
       const res = tieneCertificados
-        ? await fetch(apiUrl('/api/aula/me/checkout'), {
+        ? await fetch(apiUrl(conPayPal ? '/api/aula/me/paypal/orden' : '/api/aula/me/checkout'), {
           method: 'POST',
           credentials: 'include',
           // El aula solo acepta cambios que traen esta cabecera (protección CSRF).
           headers: { 'content-type': 'application/json', 'X-Aula-Request': '1' },
-          body: JSON.stringify({ items: items.map((i) => ({ id: i.id, qty: i.qty })), volverA: '/aula', aceptaTerminos: true }),
+          body: JSON.stringify({ items: items.map((i) => ({ id: i.id, qty: i.qty })), volverA, aceptaTerminos: true }),
         })
         : await fetch(apiUrl('/api/create-preference'), {
           method: 'POST',
@@ -128,9 +144,9 @@ export default function CartDrawer() {
           body: JSON.stringify({ items }),
         });
       const data = await res.json().catch(() => ({}));
-      const destino = data.init_point || data.initPoint;
+      const destino = conPayPal ? data.aprobarUrl : (data.init_point || data.initPoint);
       if (res.ok && destino) {
-        window.location.href = destino; // redirige a Mercado Pago
+        window.location.href = destino; // redirige a Mercado Pago o a PayPal
       } else if (res.status === 401) {
         setPideCuenta(true);
         setPaying(false);
@@ -241,14 +257,18 @@ export default function CartDrawer() {
 
               <button
                 type="button"
-                onClick={payWithMercadoPago}
+                onClick={pagar}
                 disabled={paying}
                 className="ed-btn ed-btn--gradient ed-btn--lg ed-btn--block"
               >
-                {paying ? 'Abriendo Mercado Pago…' : 'Ir a pagar'}
+                {paying ? 'Abriendo el pago…' : 'Ir a pagar'}
               </button>
 
-              <p className="carrito-medios">Pago seguro con Mercado Pago · tarjeta, PSE, Nequi o Efecty</p>
+              <p className="carrito-medios">
+                {usdPayPal > 0
+                  ? 'Pago seguro con Mercado Pago (tarjeta, PSE, Nequi o Efecty) o con PayPal en dólares'
+                  : 'Pago seguro con Mercado Pago · tarjeta, PSE, Nequi o Efecty'}
+              </p>
               <a href={waLink(checkoutMessage)} target="_blank" rel="noopener noreferrer" className="carrito-enlace carrito-ayuda">
                 ¿Prefieres pagar con ayuda? Escríbenos por WhatsApp
               </a>

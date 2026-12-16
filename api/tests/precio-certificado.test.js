@@ -115,6 +115,24 @@ describe('precio por país en la API y en el checkout', () => {
     expect((await anon.get('/precio-certificado/999999', CO)).status).toBe(404);
   });
 
+  it('informa PayPal en dólares solo si está configurado (16-dic)', async () => {
+    const anon = t.client();
+    const antes = { id: process.env.PAYPAL_CLIENT_ID, secreto: process.env.PAYPAL_CLIENT_SECRET };
+    const volver = (k, v) => { if (v === undefined) delete process.env[k]; else process.env[k] = v; };
+    try {
+      delete process.env.PAYPAL_CLIENT_ID;
+      delete process.env.PAYPAL_CLIENT_SECRET;
+      expect((await anon.get(`/precio-certificado/${cursoId}`, CO)).data.paypal).toBeUndefined();
+      process.env.PAYPAL_CLIENT_ID = 'cliente-de-prueba';
+      expect((await anon.get(`/precio-certificado/${cursoId}`, CO)).data.paypal).toBeUndefined();
+      process.env.PAYPAL_CLIENT_SECRET = 'secreto-de-prueba';
+      expect((await anon.get(`/precio-certificado/${cursoId}`, CO)).data.paypal).toEqual({ activo: true, usd: 15 });
+    } finally {
+      volver('PAYPAL_CLIENT_ID', antes.id);
+      volver('PAYPAL_CLIENT_SECRET', antes.secreto);
+    }
+  });
+
   it('el checkout cobra el precio del país, no el que manda el navegador', async () => {
     const u = await seedUser(t.db, { email: 'ana@correo.mx', firstName: 'Ana', lastName: 'Ruiz' });
     const c = t.client();

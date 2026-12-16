@@ -21,15 +21,28 @@ export function estadoDelCertificado(courseId) {
 /** ¿Estudia gratis un curso con certificado de pago? */
 export const estudiaGratis = (d) => Boolean(d && !d.certificado && d.pago?.requerido && d.pago.estado === 'sin_pagar');
 
-/** Abre Mercado Pago con el certificado del curso. */
+/**
+ * Abre el pago del certificado del curso: Mercado Pago o, si la API lo
+ * tiene configurado y la persona lo elige, PayPal. `volverA` es «Tu
+ * certificado», que confirma el pago de PayPal al volver.
+ */
 export async function pagarCertificado(courseId, volverA) {
+  const estado = await estadoDelCertificado(courseId);
   // Aceptación expresa de los términos y del acceso inmediato (Ley 1480, art. 47).
-  if (!(await pedirAceptacion())) {
+  const medio = await pedirAceptacion({ paypal: estado?.pago?.paypal });
+  if (!medio) {
     const cancelado = new Error('');
     cancelado.cancelado = true;
     throw cancelado;
   }
-  const res = await post('/me/checkout', { items: [{ id: `certificado-${courseId}` }], volverA, aceptaTerminos: true });
+  const cuerpo = { items: [{ id: `certificado-${courseId}` }], volverA, aceptaTerminos: true };
+  if (medio === 'paypal') {
+    const res = await post('/me/paypal/orden', cuerpo);
+    if (!res?.aprobarUrl) throw new Error('No se pudo abrir PayPal. Intenta de nuevo.');
+    window.location.href = res.aprobarUrl;
+    return;
+  }
+  const res = await post('/me/checkout', cuerpo);
   if (!res?.initPoint) throw new Error('No se pudo abrir Mercado Pago. Intenta de nuevo.');
   window.location.href = res.initPoint;
 }

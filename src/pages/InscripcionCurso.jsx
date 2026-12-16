@@ -130,7 +130,7 @@ export default function InscripcionCurso() {
       <div className="min-h-screen bg-white">
         <SiteHeader />
         <p className="py-24 text-center text-sm font-semibold text-edvanta-muted" role="status">
-          {preparandoPago ? 'Preparando tu pago seguro con Mercado Pago…' : abriendoUnidad ? 'Abriendo tu primera unidad…' : 'Cargando…'}
+          {preparandoPago ? 'Preparando tu pago seguro…' : abriendoUnidad ? 'Abriendo tu primera unidad…' : 'Cargando…'}
         </p>
       </div>
     );
@@ -233,7 +233,11 @@ export default function InscripcionCurso() {
               ))}
             </ul>
             {botonCertificado()}
-            <p className="ins-plan__seguro">Pago seguro con Mercado Pago · tarjeta, PSE, Nequi o Efecty</p>
+            <p className="ins-plan__seguro">
+              {oferta?.paypal?.activo
+                ? `Pago seguro con Mercado Pago (tarjeta, PSE, Nequi o Efecty) o con PayPal · USD ${oferta.paypal.usd}`
+                : 'Pago seguro con Mercado Pago · tarjeta, PSE, Nequi o Efecty'}
+            </p>
           </article>
 
           <article className="ins-plan">

@@ -147,13 +147,19 @@ export async function precioDelCertificado(courseId) {
 }
 
 /**
- * Inicia el pago del certificado con Mercado Pago y devuelve el enlace
- * de pago. `volverA` es la página del sitio a la que vuelve al pagar.
+ * Inicia el pago del certificado y devuelve `destino`, el enlace de pago
+ * (Mercado Pago o PayPal, según elija la persona). `volverA` es la página
+ * del sitio a la que vuelve al pagar: «Tu certificado», que confirma PayPal.
  */
 export async function pagarCertificado(courseId, volverA) {
+  // PayPal se ofrece solo si la API lo tiene configurado; si el precio no
+  // llega, el pago sigue con Mercado Pago.
+  const oferta = await precioDelCertificado(courseId);
   // Aceptación expresa de los términos y del acceso inmediato (Ley 1480, art. 47).
-  if (!(await pedirAceptacion())) return { ok: false, motivo: 'cancelado' };
-  const res = await conSesion('/me/checkout', {
+  const medio = await pedirAceptacion({ paypal: oferta?.paypal });
+  if (!medio) return { ok: false, motivo: 'cancelado' };
+  const conPayPal = medio === 'paypal';
+  const res = await conSesion(conPayPal ? '/me/paypal/orden' : '/me/checkout', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({ items: [{ id: `certificado-${Number(courseId)}` }], volverA, aceptaTerminos: true }),
@@ -161,7 +167,8 @@ export async function pagarCertificado(courseId, volverA) {
   if (!res) return { ok: false, motivo: 'sin_sesion' };
   let datos = null;
   try { datos = await res.json(); } catch { /* sin cuerpo */ }
-  if (res.ok && datos?.initPoint) return { ok: true, initPoint: datos.initPoint };
+  const destino = conPayPal ? datos?.aprobarUrl : datos?.initPoint;
+  if (res.ok && destino) return { ok: true, destino, medio };
   return {
     ok: false,
     motivo: datos?.error?.code || 'error',

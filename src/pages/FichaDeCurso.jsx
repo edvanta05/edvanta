@@ -120,7 +120,7 @@ function CompraCertificado({ ficha, nombre, oferta, onComprar, ocupado }) {
       <p className="curso-cert-label">Precio del certificado</p>
       <p className="curso-cert-precio">{formatPrice(precio)} <span>COP · pago único</span></p>
       <p className="curso-cert-conditions">
-        La primera unidad es abierta. Paga el curso completo con Mercado Pago: incluye el certificado, que emites desde tu aula al terminar.
+        La primera unidad es abierta. Paga el curso completo con Mercado Pago{oferta?.paypal?.activo ? ' o PayPal' : ''}: incluye el certificado, que emites desde tu aula al terminar.
       </p>
       <Btn variant="secondary" className="mt-4 w-full" onClick={agregar} icon={ShoppingCart}>
         {enCarrito ? 'Ver mi carrito' : 'Agregar certificado al carrito'}
@@ -492,7 +492,7 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
   }, [ficha, estado, navigate]);
 
   // «Estudiar con certificado»: crea la cuenta si hace falta, inscribe y
-  // lleva al pago con Mercado Pago. Al volver, cae en «Tu certificado».
+  // lleva al pago (Mercado Pago o PayPal). Al volver, cae en «Tu certificado».
   const estudiarConCertificado = useCallback(async () => {
     if (!ficha) return;
     setError('');
@@ -512,7 +512,7 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
       setEstado('dentro');
     }
     const p = await pagarCertificado(id, `${enAula}/certificado`);
-    if (p.ok) { window.location.href = p.initPoint; return; }
+    if (p.ok) { window.location.href = p.destino; return; }
     setCamino(null);
     if (p.motivo === 'sin_sesion') registro();
     else if (p.motivo === 'certificado_pagado' || p.motivo === 'certificado_emitido') navigate(`${enAula}/certificado`);
