@@ -48,7 +48,7 @@ function toError(status, data) {
 /** `keepalive` deja terminar el envío aunque la persona cierre la pestaña. */
 export async function api(path, { method = 'GET', body, signal, keepalive = false } = {}) {
   const headers = { 'X-Aula-Request': '1', Accept: 'application/json' };
-  const init = { method, headers, credentials: 'same-origin', signal, keepalive };
+  const init = { method, headers, credentials: 'include', signal, keepalive };
   if (body !== undefined) {
     headers['Content-Type'] = 'application/json';
     init.body = JSON.stringify(body);
@@ -83,7 +83,7 @@ export function fileUrl(fileId, { download = false } = {}) {
 export async function downloadFrom(path, fallbackName) {
   let res;
   try {
-    res = await fetch(url(path), { credentials: 'same-origin', headers: { 'X-Aula-Request': '1' } });
+    res = await fetch(url(path), { credentials: 'include', headers: { 'X-Aula-Request': '1' } });
   } catch {
     throw new ApiError(0, 'sin_conexion', 'No pudimos conectar con el aula. Revisa tu conexión.');
   }
@@ -126,7 +126,7 @@ export async function uploadFile(file, { purpose, context = {}, onProgress, onSt
     try {
       res = await fetch(url(`/uploads/${upload.id}/chunk`), {
         method: 'PUT',
-        credentials: 'same-origin',
+        credentials: 'include',
         signal,
         headers: {
           'X-Aula-Request': '1',

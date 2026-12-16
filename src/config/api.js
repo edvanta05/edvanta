@@ -32,7 +32,7 @@ export function apiUrl(path) {
  *  https://api.edvanta.co) las llamadas a '/api/...' ya no pueden ir al
  *  host de la página. Este adaptador las reescribe hacia la API y, para esas
  *  peticiones, envía las cookies de sesión (credentials: 'include') salvo que
- *  quien llama indique otra cosa. Sin base absoluta (dev, mismo origen) no
+ *  quien llama pida 'omit'. Sin base absoluta (dev, mismo origen) no
  *  hace nada: devuelve el fetch original.
  * ============================================================ */
 const ES_ABSOLUTA = /^https?:\/\//i;
@@ -56,18 +56,25 @@ export function crearFetchDeApi(fetchOriginal, base = API_BASE, origenActual = '
     return null;
   };
 
+  // La sesión del aula es una cookie de api.edvanta.co. Con la API en otro
+  // origen, 'same-origin' no la manda y la API contesta 401 (pasó el 16-dic:
+  // el aula pedía con 'same-origin', de cuando web y API compartían dominio).
+  // En este código 'same-origin' siempre quiso decir "con la sesión": se
+  // envía como 'include'. Solo 'omit' se respeta tal cual.
+  const credencialesPara = (pedidas) => (pedidas === 'omit' ? 'omit' : 'include');
+
   const adaptado = function fetchDeApi(entrada, init) {
     const url = urlDe(entrada);
     const destino = reescribir(url);
     if (destino === null) return fetchOriginal(entrada, init);
 
-    const opciones = init && init.credentials !== undefined ? init : { ...(init || {}), credentials: 'include' };
+    const opciones = { ...(init || {}), credentials: credencialesPara(init?.credentials) };
     if (typeof entrada === 'string' || (typeof URL !== 'undefined' && entrada instanceof URL)) {
       return fetchOriginal(destino, opciones);
     }
     // Request: se reconstruye con la nueva URL conservando método, headers, body y signal.
-    // Si no se pidió credentials de forma explícita, se usa 'include' (se pisa lo que traiga la Request).
-    const credentials = init && init.credentials !== undefined ? init.credentials : 'include';
+    // Lo que traiga la Request se pisa: vale init.credentials, con la misma regla.
+    const credentials = credencialesPara(init?.credentials);
     // (se copian los campos a mano: pasar la Request como init no conserva el método en todos los entornos)
     const sinCuerpo = entrada.method === 'GET' || entrada.method === 'HEAD';
     const peticion = new Request(destino, {
