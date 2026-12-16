@@ -11,6 +11,7 @@
 # Como lo que se pega no se ve, el script revisa la forma de las claves
 # conocidas y, si cambian las de PayPal, le pregunta a PayPal si las acepta
 # antes de guardar (16-dic: se guardó dos veces algo que no era el Client ID).
+# Lo mismo con la clave de la API de Brevo (correos): Brevo dice si la acepta.
 set -euo pipefail
 
 SECRETO=edvanta/api/produccion
@@ -45,12 +46,20 @@ revisar() {
       [[ $v == live || $v == sandbox ]] || echo "debe ser live o sandbox." ;;
     MP_ACCESS_TOKEN)
       [[ $v == APP_USR-* ]] || echo "no es un Access Token de Mercado Pago (empieza con APP_USR-)." ;;
+    BREVO_API_KEY)
+      # La clave SMTP (xsmtpsib-) es otra cosa: sirve para SMTP, no para la API.
+      if [[ $v == xsmtpsib-* ]]; then
+        echo "es la clave SMTP de Brevo, no la de la API. Creá una en «SMTP y API» → pestaña «Claves API» (empieza con xkeysib-)."
+      elif [[ ! $v =~ ^xkeysib-[A-Za-z0-9-]{40,}$ ]]; then
+        echo "no es una clave de la API de Brevo: tiene ${#v} caracteres y debe empezar con xkeysib-."
+      fi ;;
   esac
 }
 
 nuevo=$actual
 cambios=0
 tocoPayPal=0
+tocoBrevo=0
 for k in "${claves[@]}"; do
   while :; do
     printf '%s (Enter = sin cambio): ' "$k" >&2
@@ -67,7 +76,7 @@ for k in "${claves[@]}"; do
     fi
     nuevo=$(VALOR="$valor" jq --arg k "$k" '.[$k] = env.VALOR' <<<"$nuevo")
     cambios=$((cambios + 1))
-    case $k in PAYPAL_*) tocoPayPal=1 ;; esac
+    case $k in PAYPAL_*) tocoPayPal=1 ;; BREVO_API_KEY) tocoBrevo=1 ;; esac
     break
   done
 done
@@ -105,6 +114,28 @@ if [ "$tocoPayPal" -eq 1 ]; then
     fi
     unset pp_token
   fi
+fi
+
+# Brevo responde si la clave existe. Si la cuenta bloquea las IP que no
+# conoce, la clave puede estar bien y la IP no: se guarda y se avisa, porque
+# la IP de la API (54.167.145.64) también tiene que estar autorizada.
+if [ "$tocoBrevo" -eq 1 ]; then
+  bv_key=$(jq -r '.BREVO_API_KEY // ""' <<<"$nuevo")
+  bv_resp=$(printf 'header = "api-key: %s"\n' "$bv_key" |
+    curl -s -K - -w '\n%{http_code}' https://api.brevo.com/v3/account || true)
+  unset bv_key
+  bv_code=${bv_resp##*$'\n'}
+  bv_body=${bv_resp%$'\n'*}
+  if [ "$bv_code" = 200 ]; then
+    echo "✓ Brevo acepta la clave (cuenta: $(jq -r '.companyName // .email // "?"' <<<"$bv_body" 2>/dev/null))." >&2
+  elif grep -qi 'IP address' <<<"$bv_body"; then
+    echo "⚠ La clave puede estar bien, pero Brevo bloquea esta IP. Se guarda igual." >&2
+    echo "  En Brevo → Seguridad → IP autorizadas, autorizá esta IP y la de la API: 54.167.145.64." >&2
+  else
+    echo "✗ Brevo no acepta esa clave (HTTP $bv_code). No se guardó nada." >&2
+    exit 1
+  fi
+  unset bv_resp bv_body
 fi
 
 if [ "$cambios" -eq 0 ]; then
