@@ -28,6 +28,7 @@ import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(raiz, 'dist');
@@ -90,7 +91,7 @@ function conJsonLd(html, datos) {
   return html.replace('</head>', `    <script type="application/ld+json" data-prerender>${json}</script>\n  </head>`);
 }
 
-const conCuerpo = (html, cuerpo) => html.replace('<div id="root"></div>', `<div id="root">${cuerpo}</div>`);
+const conCuerpo = conContenidoEstatico;
 
 function markdownAHtml(md) {
   const id = (texto) => slugify(texto);

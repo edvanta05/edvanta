@@ -22,6 +22,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // DIST_DIR permite compilar en otra carpeta (pruebas sin tocar dist/).
@@ -93,7 +94,7 @@ function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edva
   }
   const scripts = jsonLd.map((j) => `    <script type="application/ld+json" data-prerender>${JSON.stringify(j).replaceAll('</', '<\\/')}</script>`).join('\n');
   if (scripts) html = html.replace('</head>', `${scripts}\n  </head>`);
-  if (cuerpo) html = html.replace('<div id="root"></div>', `<div id="root">${cuerpo}</div>`);
+  if (cuerpo) html = conContenidoEstatico(html, cuerpo);
   return html;
 }
 
@@ -740,5 +741,5 @@ try {
   console.warn(`Inicio: no se pudo leer la API de cursos (${e.message}); va sin la lista de cursos.`);
 }
 const cuerpoInicio = cuerpoDelInicio({ cursos: cursosDelInicio, comunidades: COMUNIDADES, articulosPacientes });
-writeFileSync(path.join(dist, 'inicio.html'), plantilla.replace('<div id="root"></div>', `<div id="root">${cuerpoInicio}</div>`));
+writeFileSync(path.join(dist, 'inicio.html'), conContenidoEstatico(plantilla, cuerpoInicio));
 console.log(`Inicio estático: ${cursosDelInicio.length} cursos, ${COMUNIDADES.length} grupos de apoyo y ${articulosPacientes.length} artículos enlazados`);

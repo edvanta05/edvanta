@@ -565,3 +565,93 @@
   body:has(.ed-barra-movil) .ed-cookies { bottom: calc(100px + env(safe-area-inset-bottom, 0px)); }
 }
 .ed-barra-movil { padding-bottom: max(12px, env(safe-area-inset-bottom, 0px)); }
+
+/* ── Contenido estático del build (main[data-estatico]) ──────────────────
+   Inicio, artículos y páginas fijas traen su texto en el HTML y la
+   aplicación se pide después de pintar (scripts/lib/js-despues-de-pintar.mjs).
+   Ese HTML no tiene clases: sin esto se veía como texto pelado hasta que
+   React lo reemplaza. Solo alcanza al <main> que marca el build
+   (scripts/lib/contenido-estatico.mjs); las páginas de la app no lo llevan.
+   :where() deja el contenedor sin especificidad: si el build le pone clases
+   (los artículos traen max-w-3xl), mandan las clases. */
+:where(main[data-estatico]) {
+  display: block;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+  color: #14233F;
+  line-height: 1.6;
+}
+main[data-estatico] > nav[aria-label="Ruta de navegación"] {
+  font-size: 0.875rem;
+  color: #64748b;
+  margin-bottom: 1rem;
+}
+main[data-estatico] h1 {
+  font-family: Manrope, Inter, system-ui, sans-serif;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #082E86;
+  max-width: 40ch;
+  margin: 0 0 0.75rem;
+}
+main[data-estatico] h2 {
+  font-family: Manrope, Inter, system-ui, sans-serif;
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: #14233F;
+  margin: 2.5rem 0 0.75rem;
+}
+main[data-estatico] h3 {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #0F7480;
+  margin: 1.5rem 0 0.5rem;
+}
+main[data-estatico] p {
+  color: #475569;
+  max-width: 70ch;
+  margin: 0.5rem 0 1rem;
+}
+main[data-estatico] a {
+  color: #082E86;
+  text-decoration: none;
+}
+main[data-estatico] a:hover { text-decoration: underline; }
+/* Listas de enlaces (secciones, cursos, grupos): fichas en fila. */
+main[data-estatico] ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 1rem;
+}
+main[data-estatico] li > a {
+  display: inline-block;
+  padding: 0.375rem 0.875rem;
+  border: 1px solid #E4EBFA;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+/* En el texto de un artículo, las listas son listas. */
+main[data-estatico] article ul,
+main[data-estatico] article ol {
+  display: block;
+  padding-left: 1.25rem;
+}
+main[data-estatico] article ul { list-style: disc; }
+main[data-estatico] article ol { list-style: decimal; }
+main[data-estatico] article li { margin: 0.25rem 0; }
+main[data-estatico] article li > a {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: inherit;
+}
