@@ -1,6 +1,7 @@
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { baseDeApi } from './lib/base-de-api.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(raiz, 'dist');
@@ -146,12 +147,32 @@ for (const [archivo, lista] of publicados) {
   writeFileSync(path.join(dist, archivo), urlset(lista));
 }
 
+// sitemap-cursos.xml y sitemap-profesional.xml los arma la API con la base
+// (fichas y páginas profesionales). La web estática (Amplify) no puede
+// pedírselos en cada visita como hacía nginx, así que el build los copia a
+// dist. Si la API no responde, quedan fuera del índice: mejor ausentes que
+// un 404 para Google.
+const desdeLaApi = [];
+for (const archivo of ['sitemap-cursos.xml', 'sitemap-profesional.xml']) {
+  try {
+    const r = await fetch(`${baseDeApi()}/api/${archivo}`, {
+      signal: AbortSignal.timeout(20000),
+      headers: { 'User-Agent': 'edvanta-prerender' },
+    });
+    const xml = r.ok ? await r.text() : '';
+    if (!xml.includes('<urlset')) throw new Error(`HTTP ${r.status}`);
+    writeFileSync(path.join(dist, archivo), xml);
+    desdeLaApi.push(archivo);
+  } catch (e) {
+    console.warn(`${archivo}: la API no respondió (${e.message}); queda fuera del índice.`);
+  }
+}
+
 const entradas = [
   ...publicados.map(([archivo, lista]) => ({ loc: `${SITIO}/${archivo}`, lastmod: maxFecha(lista) })),
-  // Los genera la API en cada petición: el build no sabe cuándo cambiaron,
-  // y la fecha del build no es un cambio real, así que van sin lastmod.
-  { loc: `${SITIO}/sitemap-cursos.xml`, lastmod: null },
-  { loc: `${SITIO}/sitemap-profesional.xml`, lastmod: null },
+  // El build no sabe cuándo cambiaron en la base, y la fecha del build no es
+  // un cambio real, así que van sin lastmod.
+  ...desdeLaApi.map((archivo) => ({ loc: `${SITIO}/${archivo}`, lastmod: null })),
 ];
 
 const indice = [

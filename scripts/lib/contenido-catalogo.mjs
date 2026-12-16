@@ -19,7 +19,8 @@ const esc = (t) => String(t ?? '')
 
 /** Lee las fichas del sitemap y les pone título y categoría. */
 export async function cargarCatalogoDeCursos(sitio, { timeoutMs = 8000, fetcher = globalThis.fetch, api = sitio } = {}) {
-  // El sitemap sale del sitio; lo que empieza por /api/ sale de la API (otro origen).
+  // Lo que empieza por /api/ sale de la API (otro origen); el resto, del sitio.
+  // El sitemap de fichas también lo arma la API: la web estática no lo tiene.
   const pedir = async (ruta, tipo = 'json') => {
     try {
       const r = await fetcher(`${ruta.startsWith('/api/') ? api : sitio}${ruta}`, { signal: AbortSignal.timeout(timeoutMs), headers: { 'User-Agent': 'edvanta-prerender' } });
@@ -29,7 +30,7 @@ export async function cargarCatalogoDeCursos(sitio, { timeoutMs = 8000, fetcher 
       return null;
     }
   };
-  const xml = await pedir('/sitemap-cursos.xml', 'text');
+  const xml = await pedir('/api/sitemap-cursos.xml', 'text');
   if (!xml) return [];
   const fichas = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)]
     .map((m) => m[1].replace(sitio, ''))
