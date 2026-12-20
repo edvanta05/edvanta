@@ -31,7 +31,11 @@ export const normalizar = (s) => String(s || '').normalize('NFD').replace(/[\u03
 
 /** Todo lo que se puede buscar desde el inicio. */
 export function indiceDeBusqueda(cursos) {
-  const deCursos = (cursos.length ? cursos : DESTACADOS_RESPALDO).map((c) => ({
+  // Los destacados siempre se pueden buscar, aunque la API no los traiga
+  // (la fila del inicio solo recibe cursos con portada).
+  const rutas = new Set(cursos.map((c) => c.to));
+  const todos = [...cursos, ...DESTACADOS_RESPALDO.filter((c) => !rutas.has(c.to))];
+  const deCursos = todos.map((c) => ({
     nombre: c.titulo, to: c.to, tipo: 'Curso', extra: AREA_VISIBLE[c.area] || '',
   }));
   return [
