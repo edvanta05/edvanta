@@ -29,10 +29,12 @@ const TIROIDES = /tiroid|levotirox|hashimoto|graves|yodoterap/;
 /** Pacientes con una condición tiroidea (Feliz Sin Tiroides y Contigo). */
 export const REGLAS_TIROIDES = [
   [/yodoterap|yodo radiactiv|i-131|cancer de tiroides/, 'guia-yodoterapia-i-131'],
+  // Sueño antes que levotiroxina: «Insomnio y tiroides: cuándo la tiroides o la
+  // levotiroxina influyen…» es un artículo de sueño, no de cómo tomar el medicamento.
+  [/insomnio|sueno|despertares|dormir/, 'insomnio-y-tiroides'],
   [/levotirox/, 'levotiroxina-sin-sorpresas'],
   [/hashimoto|selenio/, 'nutrir-tu-tiroides-hashimoto'],
   [/graves|hipertiroid/, 'guia-definitiva-hipertiroidismo'],
-  [/insomnio|sueno|despertares|dormir/, 'insomnio-y-tiroides'],
   [/cabello/, 'caida-del-cabello-y-tiroides'],
   [/emocion|animo/, 'diario-de-emociones-hipotiroidismo'],
   [/recien diagnostic|me diagnosticaron/, 'guia-recien-diagnosticados-hipotiroidismo'],
