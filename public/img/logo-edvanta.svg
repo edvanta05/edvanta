@@ -1,0 +1,11 @@
+<svg role="img" aria-label="Edvanta" viewBox="0 0 170 92" xmlns="http://www.w3.org/2000/svg">
+<path fill="#152d60" d="M53 44C44 17 63 1 84 1S124 17 115 44C119 18 103 5 84 5S49 18 53 44Z"/>
+<path fill="#9691bc" d="M68 38C63 12 105 12 100 38C98 17 70 17 68 38Z"/>
+<path fill="#459ea4" d="M51 49Q65 35 85 36Q73 40 70 49ZM91 36Q106 38 117 49H97Q86 49 86 43Q86 39 91 36Z"/>
+<g fill="none" stroke="#152d60" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M21.5 83A9.4 9.4 0 1 1 23 76.7H4.3"/>
+<circle cx="40.5" cy="77.5" r="9.6"/><path d="M50.1 77.5V60"/>
+<path stroke="#459ea4" d="M58.4 68L67.2 87 76 68"/>
+<circle cx="91.1" cy="77.5" r="9.6"/><path d="M100.7 77.5V87M110 87V76A8 8 0 0 1 126 76V87M135.5 62V81Q135.5 87 142.5 87M135.5 69H143"/>
+<circle cx="156.7" cy="77.5" r="9.6"/><path d="M166.3 77.5V87"/>
+</g></svg>

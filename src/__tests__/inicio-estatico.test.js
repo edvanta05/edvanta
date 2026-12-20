@@ -6,6 +6,7 @@ import {
 } from '../../scripts/lib/enlaces-del-inicio.mjs';
 import { COMUNIDADES } from '../data/comunidadesSalud.js';
 import { articulos } from '../data/articulos.js';
+import { ESCUELAS_INICIO, PREGUNTAS_INICIO } from '../data/edvanta/inicio.js';
 
 const RAIZ = join(__dirname, '..', '..');
 const enlaces = (html) => [...html.matchAll(/<a href="(\/[^"]*)"/g)].map((m) => m[1]);
@@ -20,7 +21,11 @@ describe('inicio con contenido y enlaces para los buscadores', () => {
   it('el inicio enlaza las secciones, los cursos, los grupos de apoyo y los artículos para pacientes', () => {
     const html = cuerpoDelInicio({ cursos, comunidades: COMUNIDADES, articulosPacientes: pacientes });
     const hrefs = enlaces(html);
-    expect(html).toMatch(/<h1>Estudia online y certifica tus conocimientos<\/h1>/);
+    expect(html).toMatch(/<h1>Impulsa tu carrera farmacéutica<\/h1>/);
+    // Las escuelas y las preguntas frecuentes, igual que en la página.
+    for (const e of ESCUELAS_INICIO) expect(hrefs).toContain(`/escuelas/${e.slug}`);
+    for (const q of PREGUNTAS_INICIO) expect(html).toContain(`<h3>${q.pregunta}</h3>`);
+    expect(hrefs).toContain('/certificados');
     for (const [, href] of SECCIONES) expect(hrefs).toContain(href);
     for (const c of cursos) expect(hrefs).toContain(c.to);
     for (const c of COMUNIDADES) expect(hrefs).toContain(c.ruta);

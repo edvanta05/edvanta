@@ -17,6 +17,8 @@
  * ============================================================
  */
 
+import { ESCUELAS_INICIO, PREGUNTAS_INICIO } from '../../src/data/edvanta/inicio.js';
+
 const esc = (t) => String(t ?? '')
   .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 
@@ -82,12 +84,14 @@ export function cuerpoDelInicio({ cursos = [], comunidades = [], articulosPacien
     .map(([area, cs]) => `<h3>Cursos de ${esc(area.toLowerCase())}</h3>${lista(cs.map((c) => [c.title, c.to]))}`)
     .join('');
   return `<main>
-<h1>Estudia online y certifica tus conocimientos</h1>
-<p>Formación online para químicos farmacéuticos, regentes y auxiliares de farmacia: cursos con certificado verificable, en los que la primera unidad es gratis. Además, artículos de salud revisados por una química farmacéutica, vademécum, casos clínicos tipo parcial, exámenes de práctica y grupos de apoyo gratuitos para pacientes y cuidadores.</p>
+<h1>Impulsa tu carrera farmacéutica</h1>
+<p>Cursos online para químicos farmacéuticos, regentes y auxiliares de farmacia: buenas prácticas de manufactura (BPM), registro sanitario ante el INVIMA, farmacoterapia y farmacología, con certificado verificable por código QR. Aprende a tu ritmo; la primera unidad es gratis. Además, artículos de salud revisados por una química farmacéutica, vademécum, casos clínicos tipo parcial, exámenes de práctica y grupos de apoyo gratuitos para pacientes y cuidadores.</p>
 <nav aria-label="Secciones de Edvanta">${lista(SECCIONES)}</nav>
 ${cursos.length ? `<section><h2>Cursos online con certificado</h2>${bloquesDeCursos}<p><a href="/cursos">Ver todos los cursos</a></p></section>` : ''}
 ${comunidades.length ? `<section><h2>Grupos de apoyo para pacientes y cuidadores</h2>${lista(comunidades.map((c) => [c.titulo, c.ruta]))}<p><a href="/comunidades">Ver todos los grupos de apoyo</a></p></section>` : ''}
 ${articulosPacientes.length ? `<section><h2>Artículos de salud para pacientes</h2>${lista(articulosPacientes.map((a) => [a.title, `/articulos/${a.slug}`]))}<p><a href="/articulos">Ver todos los artículos</a></p></section>` : ''}
+<section><h2>Escuelas de Edvanta</h2>${lista(ESCUELAS_INICIO.map((e) => [e.nombre, `/escuelas/${e.slug}`]))}</section>
+<section><h2>Preguntas frecuentes</h2>${PREGUNTAS_INICIO.map((q) => `<h3>${esc(q.pregunta)}</h3><p>${q.partes.map((p) => (Array.isArray(p) ? `<a href="${esc(p[1])}">${esc(p[0])}</a>` : esc(p))).join('')}</p>`).join('')}</section>
 <section><h2>Para estudiar y practicar</h2>${lista([['Casos clínicos tipo parcial', '/casos-clinicos'], ['Exámenes de práctica con respuestas', '/examenes'], ['Vademécum de medicamentos', '/vademecum'], ['Guías prácticas', '/guias']])}</section>
 </main>`;
 }
