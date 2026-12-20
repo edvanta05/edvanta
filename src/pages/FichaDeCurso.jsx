@@ -37,6 +37,7 @@ import { formatPrice } from '../utils/format';
 import { nombreDeCurso } from '../lib/slug';
 import { miAula, inscribirme, pagarCertificado, precioDelCertificado } from '../lib/misCursos';
 import { PrecioCertificado } from '../components/curso/DosCaminos';
+import MediosDePago from '../components/compra/MediosDePago';
 import { medirCta, rutaPrimeraUnidad } from '../components/curso/BotonesDeCompra';
 import { EMISOR, textoDeHoras } from '../lib/certificado/formato';
 import {
@@ -112,6 +113,12 @@ function CompraCertificado({ ficha, nombre, oferta, onComprar, ocupado }) {
         <Btn variant="primary" className="mt-4 w-full" onClick={onComprar} loading={ocupado} loadingLabel="Un momento…" iconRight={ArrowRight}>
           Estudiar con certificado
         </Btn>
+        {/* Los medios reales, a la vista antes de pagar (PayPal solo si la API lo informa). */}
+        <MediosDePago
+          paypalUsd={oferta?.paypal?.activo ? oferta.paypal.usd : 0}
+          titulo="Medios de pago"
+          className="compra-estilo ficha-medios"
+        />
       </div>
     );
   }
@@ -862,14 +869,27 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
       {hayBoton && !tarjetaVisible && (
         <div className="ed-barra-movil fixed inset-x-0 bottom-0 z-30 border-t border-edvanta-border bg-white/95 px-4 py-3 shadow-[0_-8px_24px_-12px_rgba(8,46,134,.25)] backdrop-blur lg:hidden">
           <div className="mx-auto flex max-w-xl items-center gap-3">
-            <p className="hidden min-w-0 flex-1 truncate text-sm font-bold text-edvanta-deep min-[420px]:block">
-              {nombre}
-            </p>
+            {conCaminos ? (
+              // Con precio: el monto a la vista, como en las tiendas de cursos conocidas.
+              <p className="min-w-0 flex-1 leading-tight">
+                <span className="block truncate text-xs font-semibold text-edvanta-muted">
+                  <span className="min-[420px]:hidden">Curso completo</span>
+                  <span className="hidden min-[420px]:inline">{nombre}</span>
+                </span>
+                <span className="block whitespace-nowrap font-display text-lg font-bold tracking-tight text-edvanta-deep">
+                  {formatPrice(precioVisible)} <span className="text-xs font-semibold text-edvanta-muted">COP</span>
+                </span>
+              </p>
+            ) : (
+              <p className="hidden min-w-0 flex-1 truncate text-sm font-bold text-edvanta-deep min-[420px]:block">
+                {nombre}
+              </p>
+            )}
             {conCaminos ? (
               <Btn
                 size="sm"
                 variant="primary"
-                className="w-full shrink-0 min-[420px]:w-auto"
+                className="shrink-0"
                 onClick={() => { medirCta('certificado', 'ficha_barra_movil', ficha.url); estudiarConCertificado(); }}
                 loading={camino === 'certificado'}
                 loadingLabel="Un momento…"
