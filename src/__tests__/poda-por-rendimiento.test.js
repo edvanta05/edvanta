@@ -17,8 +17,10 @@ describe('poda por rendimiento', () => {
 
   it('conserva lo que Google ya muestra', () => {
     expect(estaPodada('/salud/poleo')).toBe(false);
-    expect(robotsDeArticuloSalud('poleo')).toBe('index,follow');
-    expect(robotsDeFicha('aspirina')).toBe('index,follow');
+    // Las fichas de /salud y /medicamentos salen todas hasta reescribirse
+    // (21-dic-2026, salud-y-medicamentos-reescritas.test.js).
+    expect(robotsDeArticuloSalud('poleo')).toBe('noindex,follow');
+    expect(robotsDeFicha('aspirina')).toBe('noindex,follow');
     expect(estaPodada('/articulos/como-consultar-registro-sanitario-invima')).toBe(false);
   });
 

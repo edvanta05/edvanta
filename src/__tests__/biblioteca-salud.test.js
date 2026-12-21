@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { BIBLIOTECA_SALUD, CATEGORIAS_SALUD, META_BIBLIOTECA, articuloDeSalud, robotsDeArticuloSalud } from '../data/salud/biblioteca.js';
+import { BIBLIOTECA_SALUD, CATEGORIAS_SALUD, META_BIBLIOTECA, SALUD_REESCRITAS, articuloDeSalud, robotsDeArticuloSalud } from '../data/salud/biblioteca.js';
 import { estaPodada } from '../data/seo/podaPorRendimiento.js';
 
 describe('biblioteca de salud', () => {
@@ -20,8 +20,11 @@ describe('biblioteca de salud', () => {
     expect(META_BIBLIOTECA.descripcion.length).toBeLessThanOrEqual(155);
   });
 
-  // Revisados todos; se indexan los que no salieron por la poda del 12-dic.
-  it('los 200 artículos están revisados e indexables (salvo la poda por rendimiento)', () => {
-    for (const a of BIBLIOTECA_SALUD) expect(robotsDeArticuloSalud(a.slug)).toBe(estaPodada(`/salud/${a.slug}`) ? 'noindex,follow' : 'index,follow');
+  // 21-dic-2026: fuera del índice hasta reescribirse (SALUD_REESCRITAS).
+  it('solo se indexan los artículos reescritos a mano', () => {
+    for (const a of BIBLIOTECA_SALUD) {
+      const indexable = SALUD_REESCRITAS.has(a.slug) && !estaPodada(`/salud/${a.slug}`);
+      expect(robotsDeArticuloSalud(a.slug)).toBe(indexable ? 'index,follow' : 'noindex,follow');
+    }
   });
 });
