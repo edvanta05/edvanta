@@ -2,19 +2,18 @@
  * /examenes/:slug — Examen interactivo con respuestas explicadas.
  *
  * La página es indexable: incluye el temario, todas las preguntas y una
- * clave de respuestas visible para estudiar. El componente interactivo
- * corrige en el navegador y no guarda datos personales.
+ * clave de respuestas para estudiar. El examen se corrige en el navegador y
+ * el avance se guarda solo en el dispositivo, sin datos personales.
  */
 
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { cortoDeComunidad } from '../lib/comunidades/seo';
-import {
-  ArrowRight, BookOpen, BookOpenCheck, CheckCircle2, Clock3, GraduationCap, ShieldCheck, Users,
-} from 'lucide-react';
+import { BookOpen, ChevronRight, Timer, Users } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import { Breadcrumb } from '../components/edvanta/ui';
+import { ElegirModo, Encabezado } from '../components/estudio';
+import { leerAvance } from '../lib/estudio/intento.js';
 import ExamenInteractivo from '../components/examenes/ExamenInteractivo';
 import QuizGrupal from '../components/examenes/QuizGrupal';
 import { EXAMENES, examenPorSlug, examenRevisado, robotsDeExamen } from '../data/examenes';
@@ -27,11 +26,19 @@ const SITIO = 'https://edvanta.co';
 export default function ExamenDetalle() {
   const { slug } = useParams();
   const examen = examenPorSlug(slug);
-  const [modo, setModo] = useState('individual');
+  const [modo, setModo] = useState('estudio');
+  const [fase, setFase] = useState('inicio');
+  const [avance, setAvance] = useState(null);
 
   useEffect(() => {
-    setModo('individual');
+    setModo('estudio');
+    setFase('inicio');
   }, [slug]);
+
+  // Al volver al inicio se ofrece continuar lo que quedó a medias.
+  useEffect(() => {
+    if (examen && fase === 'inicio') setAvance(leerAvance(examen));
+  }, [examen, fase]);
 
   useEffect(() => {
     if (!examen) return undefined;
@@ -97,231 +104,126 @@ export default function ExamenDetalle() {
     .map((s) => getArticulo(s))
     .filter(Boolean);
   const avanzados = EXAMENES.filter((e) => e.nivel === 'Avanzado' && e.slug !== examen.slug).slice(0, 4);
+  const repaso = [
+    ...relacionados.map((a) => [a.title, `/articulos/${a.slug}`, 'Artículo']),
+    ...(examen.vademecum || []).map((v) => [v.nombre, v.ruta, 'Vademécum']),
+    [examen.guia.nombre, examen.guia.ruta, 'Guía para profesionales'],
+    ...(examen.comunidad ? [[`Grupo de apoyo de ${cortoDeComunidad(examen.comunidad)}`, `/comunidades/${examen.comunidad.slug}`, 'Comunidad gratuita para pacientes y cuidadores']] : []),
+  ];
+
+  const empezar = (continuar) => {
+    if (!continuar) setAvance(null);
+    setFase(!continuar && modo === 'grupo' ? 'grupo' : 'examen');
+    window.scrollTo(0, 0);
+  };
+  const salir = () => { setFase('inicio'); window.scrollTo(0, 0); };
+  const respondidas = avance ? Object.keys(avance.respuestas).length : 0;
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="es min-h-screen">
       <SiteHeader />
       <main>
-        <section className="relative overflow-hidden border-b border-edvanta-border bg-edvanta-bg">
-          <div className="mx-auto max-w-5xl px-4 pb-10 pt-10 sm:px-6 sm:pb-14 sm:pt-14 lg:px-8">
-            <Breadcrumb items={[
-              { label: 'Inicio', to: '/' },
-              { label: 'Exámenes', to: '/examenes' },
-              { label: examen.categoria },
-            ]} />
-            <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-edvanta-teal/30 bg-white px-3.5 py-1.5 text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">
-              <BookOpenCheck className="h-4 w-4" aria-hidden="true" />
-              {examen.categoria}
-            </p>
-            <h1 className="mt-4 max-w-3xl font-display text-[2.1rem] font-extrabold leading-[1.08] tracking-[-0.03em] text-edvanta-deep sm:text-[2.9rem]">
-              {examen.titulo}
-            </h1>
-            <p className="mt-4 max-w-3xl text-lg leading-8 text-edvanta-muted">{examen.descripcion}</p>
-            <div className="mt-5 flex flex-wrap gap-3 text-sm font-semibold text-edvanta-muted">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 ring-1 ring-edvanta-border"><CheckCircle2 className="h-4 w-4 text-edvanta-teal" aria-hidden="true" />{examen.preguntas.length} preguntas</span>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white px-3 py-1.5 ring-1 ring-edvanta-border"><Clock3 className="h-4 w-4 text-edvanta-teal" aria-hidden="true" />{examen.duracion}</span>
-              <span className="rounded-full bg-white px-3 py-1.5 ring-1 ring-edvanta-border">{examen.nivel}</span>
+        {fase === 'inicio' ? (
+          <Encabezado
+            migas={[['Inicio', '/'], ['Exámenes', '/examenes'], [examen.titulo]]}
+            etiqueta={examen.categoria}
+            titulo={examen.titulo}
+            texto={examen.descripcion}
+            datos={[`${examen.preguntas.length} preguntas`, examen.duracion, `Nivel ${examen.nivel.toLowerCase()}`]}
+            nota={revisado ? 'Práctica educativa: no genera certificado ni reemplaza la evaluación de un curso.' : 'Revisión clínica pendiente.'}
+          >
+            <div className="es-tarjeta es-inicio">
+              <ElegirModo
+                valor={modo}
+                onCambio={setModo}
+                modos={[
+                  { id: 'estudio', titulo: 'Estudio', texto: 'Ves la explicación después de cada respuesta.', Icono: BookOpen },
+                  { id: 'simulacro', titulo: 'Simulacro', texto: `${examen.duracion} y corrección al final.`, Icono: Timer },
+                  { id: 'grupo', titulo: 'En grupos', texto: 'Por turnos, con puntaje para cada equipo.', Icono: Users },
+                ]}
+              />
+              {avance && <button type="button" className="es-boton es-boton--ancho" onClick={() => empezar(true)}>Continuar ({respondidas} de {avance.ids.length} respondidas)</button>}
+              <button type="button" className={`es-boton es-boton--ancho ${avance ? 'es-boton--suave' : ''}`} onClick={() => empezar(false)}>{avance ? 'Empezar de nuevo' : 'Empezar examen'}</button>
             </div>
-          </div>
-        </section>
+          </Encabezado>
+        ) : (
+          <section className="es-lectura es-cuerpo">
+            <h1 className="font-display text-xl font-bold text-edvanta-deep">{examen.titulo}</h1>
+            {fase === 'examen'
+              ? <ExamenInteractivo key={examen.slug} examen={examen} modo={modo} avance={avance} onSalir={salir} />
+              : (
+                <>
+                  <button type="button" className="es-boton es-boton--texto my-2 -ml-2.5" onClick={salir}>Volver al inicio</button>
+                  <QuizGrupal examen={examen} />
+                </>
+              )}
+          </section>
+        )}
 
-        <section className="mx-auto max-w-5xl px-4 py-10 sm:px-6 sm:py-14 lg:px-8">
-          <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_300px]">
-            <div>
-              <div className="space-y-3 text-[15px] leading-7 text-edvanta-ink/80">
-                {examen.introduccion.map((p) => <p key={p}>{p}</p>)}
-              </div>
+        {fase === 'inicio' && (
+          <div className="es-lectura es-cuerpo">
+            <section className="es-seccion">
+              <h2>Qué evalúa</h2>
+              <div className="es-prosa">{examen.introduccion.map((p) => <p key={p}>{p}</p>)}</div>
+              <ul className="es-temas">{examen.temas.map((t) => <li key={t}>{t}</li>)}</ul>
+            </section>
 
-              <div className="mt-6 rounded-2xl border border-edvanta-border bg-white p-5">
-                <h2 className="font-display text-lg font-bold text-edvanta-deep">Qué evalúa</h2>
-                <ul className="mt-3 flex flex-wrap gap-2">
-                  {examen.temas.map((t) => (
-                    <li key={t} className="rounded-full bg-edvanta-bg px-3 py-1.5 text-sm font-semibold text-edvanta-deep">{t}</li>
-                  ))}
-                </ul>
-              </div>
+            <section className="es-seccion">
+              <h2>Para repasar</h2>
+              <ul className="es-enlaces">
+                {repaso.map(([t, u, tipo]) => (
+                  <li key={u}><Link to={u}><span>{t}<small>{tipo}</small></span><ChevronRight size={18} aria-hidden="true" /></Link></li>
+                ))}
+              </ul>
+            </section>
 
-              <div className="mt-8">
-                <p className="text-sm leading-6 text-edvanta-muted">
-                  Resuélvelo solo o juega en grupos: el modo grupal reparte turnos, lleva puntaje y muestra la
-                  explicación después de cada respuesta.
-                </p>
-                <div className="mt-3 inline-flex rounded-xl border border-edvanta-border bg-white p-1" role="tablist" aria-label="Modo de práctica">
-                  <button
-                    type="button"
-                    role="tab"
-                    aria-selected={modo === 'individual'}
-                    onClick={() => setModo('individual')}
-                    className={`inline-flex min-h-10 items-center gap-2 rounded-lg px-4 text-sm font-bold transition ${modo === 'individual' ? 'bg-edvanta-blue text-white' : 'text-edvanta-deep hover:bg-edvanta-bg'}`}
-                  >
-                    <BookOpenCheck className="h-4 w-4" aria-hidden="true" />
-                    Individual
-                  </button>
-                  <button
-                    type="button"
-                    role="tab"
-                    aria-selected={modo === 'grupo'}
-                    onClick={() => setModo('grupo')}
-                    className={`inline-flex min-h-10 items-center gap-2 rounded-lg px-4 text-sm font-bold transition ${modo === 'grupo' ? 'bg-edvanta-blue text-white' : 'text-edvanta-deep hover:bg-edvanta-bg'}`}
-                  >
-                    <Users className="h-4 w-4" aria-hidden="true" />
-                    En grupos
-                  </button>
-                </div>
+            <section className="es-seccion es-curso">
+              <h2><Link to={examen.curso.ruta} className="hover:underline">{examen.curso.nombre}</Link></h2>
+              <p>Estudia el tema completo y obtén tu certificado verificable.</p>
+              <BotonesDeCompra cursoUrl={examen.curso.ruta} origen="examen_resultado" extra={{ examen: examen.slug }} compacto className="mt-4" />
+            </section>
 
-                <div className="mt-5">
-                  {modo === 'individual' ? <ExamenInteractivo examen={examen} /> : <QuizGrupal examen={examen} />}
-                </div>
-              </div>
-
-              <details className="mt-10 rounded-2xl border border-edvanta-border bg-white p-5">
-                <summary className="cursor-pointer list-none font-display text-lg font-bold text-edvanta-blue">
-                  Ver la clave de respuestas y explicaciones
-                </summary>
-                <ol className="mt-4 space-y-4">
+            <section className="es-seccion">
+              <h2>Respuestas y dudas</h2>
+              <details className="es-plegable">
+                <summary>Ver la clave de respuestas y explicaciones</summary>
+                <ol className="grid gap-5">
                   {examen.preguntas.map((p, i) => (
-                    <li key={p.id} className="border-t border-edvanta-border pt-4 first:border-0 first:pt-0">
-                      <p className="text-sm font-bold text-edvanta-deep">{i + 1}. {p.enunciado}</p>
-                      <p className="mt-1 text-sm text-edvanta-tealdark"><strong>Respuesta:</strong> {p.opciones[p.correcta]}</p>
-                      <p className="mt-1 text-sm leading-6 text-edvanta-ink/80">{p.explicacion}</p>
-                      <p className="mt-1 text-xs text-edvanta-muted">Fuente: {p.fuente}</p>
+                    <li key={p.id}>
+                      <p className="font-semibold text-edvanta-deep">{i + 1}. {p.enunciado}</p>
+                      <p className="mt-1"><strong>Respuesta:</strong> {p.opciones[p.correcta]}</p>
+                      <p className="mt-1">{p.explicacion}</p>
+                      <p className="es-fuente mt-1">Fuente: {p.fuente}</p>
                     </li>
                   ))}
                 </ol>
               </details>
+              {(examen.faq || []).map(([q, a]) => (
+                <details key={q} className="es-plegable"><summary>{q}</summary><p>{a}</p></details>
+              ))}
+            </section>
 
-              <div className="mt-10 grid gap-4 sm:grid-cols-2">
-                <div className="rounded-2xl border border-edvanta-border bg-white p-5">
-                  <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark"><GraduationCap className="h-4 w-4" aria-hidden="true" />Curso con certificado</p>
-                  <p className="mt-2 font-display text-lg font-bold text-edvanta-deep"><Link to={examen.curso.ruta} className="hover:underline">{examen.curso.nombre}</Link></p>
-                  <BotonesDeCompra cursoUrl={examen.curso.ruta} origen="examen_resultado" extra={{ examen: examen.slug }} compacto className="mt-4" />
-                </div>
-                <Link to={examen.guia.ruta} className="rounded-2xl border border-edvanta-border bg-white p-5 transition hover:border-edvanta-teal/40">
-                  <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark"><BookOpen className="h-4 w-4" aria-hidden="true" />Guía para profesionales</p>
-                  <p className="mt-2 font-display text-lg font-bold text-edvanta-deep">{examen.guia.nombre}</p>
-                  <p className="mt-1 text-sm leading-6 text-edvanta-muted">Material de estudio y consulta para llevar el tema a la práctica.</p>
-                </Link>
-              </div>
+            {avanzados.length > 0 && (
+              <section className="es-seccion">
+                <h2>Más exámenes avanzados</h2>
+                <ul className="es-enlaces">
+                  {avanzados.map((e) => (
+                    <li key={e.slug}><Link to={e.ruta}><span>{e.titulo}<small>{e.categoria}</small></span><ChevronRight size={18} aria-hidden="true" /></Link></li>
+                  ))}
+                </ul>
+              </section>
+            )}
 
-              {examen.comunidad && (
-                <Link to={`/comunidades/${examen.comunidad.slug}`} className="mt-4 flex items-center justify-between gap-4 rounded-2xl border border-edvanta-teal/25 bg-edvanta-mint/35 p-5 transition hover:border-edvanta-teal/50">
-                  <div>
-                    <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark"><Users className="h-4 w-4" aria-hidden="true" />Comunidad</p>
-                    <p className="mt-1 font-display text-lg font-bold text-edvanta-deep">Grupo de apoyo de {cortoDeComunidad(examen.comunidad)}</p>
-                    <p className="mt-1 text-sm leading-6 text-edvanta-muted">Grupo gratis por WhatsApp para pacientes y cuidadores. Compártelo con quien lo necesite.</p>
-                  </div>
-                  <ArrowRight className="h-5 w-5 shrink-0 text-edvanta-blue" aria-hidden="true" />
-                </Link>
-              )}
-
-              {relacionados.length > 0 && (
-                <div className="mt-10">
-                  <h2 className="font-display text-2xl font-extrabold text-edvanta-deep">Para repasar</h2>
-                  <div className="mt-4 grid gap-4 sm:grid-cols-2">
-                    {relacionados.map((a) => (
-                      <Link key={a.slug} to={`/articulos/${a.slug}`} className="group rounded-xl border border-edvanta-border bg-white p-4 transition hover:border-edvanta-teal/40 hover:shadow-sm">
-                        <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">{a.category}</p>
-                        <p className="mt-1.5 font-display text-base font-bold leading-snug text-edvanta-deep group-hover:text-edvanta-blue">{a.title}</p>
-                        <p className="mt-2 line-clamp-2 text-sm leading-6 text-edvanta-muted">{a.description}</p>
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {examen.vademecum?.length > 0 && (
-                <div className="mt-8">
-                  <h2 className="font-display text-2xl font-extrabold text-edvanta-deep">En el vademécum</h2>
-                  <ul className="mt-3 space-y-2">
-                    {examen.vademecum.map((v) => (
-                      <li key={v.ruta}>
-                        <Link to={v.ruta} className="text-sm font-semibold text-edvanta-blue hover:underline">{v.nombre}</Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-
-              {avanzados.length > 0 && (
-                <div className="mt-8 rounded-2xl border border-edvanta-border bg-edvanta-bg/60 p-5">
-                  <h2 className="font-display text-xl font-extrabold text-edvanta-deep">Más exámenes avanzados</h2>
-                  <p className="mt-1 text-sm leading-6 text-edvanta-muted">Sigue con otro bloque de práctica del mismo nivel.</p>
-                  <div className="mt-4 grid gap-3 sm:grid-cols-2">
-                    {avanzados.map((e) => (
-                      <Link key={e.slug} to={e.ruta} className="group rounded-xl border border-edvanta-border bg-white p-4 transition hover:border-edvanta-teal/40 hover:shadow-sm">
-                        <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">{e.categoria}</p>
-                        <p className="mt-1.5 font-display text-base font-bold leading-snug text-edvanta-deep group-hover:text-edvanta-blue">{e.titulo}</p>
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {examen.faq?.length > 0 && (
-                <div className="mt-10">
-                  <h2 className="font-display text-2xl font-extrabold text-edvanta-deep">Preguntas frecuentes</h2>
-                  <div className="mt-4 space-y-3">
-                    {examen.faq.map(([q, a]) => (
-                      <details key={q} className="rounded-xl border border-edvanta-border bg-white p-4">
-                        <summary className="cursor-pointer list-none text-sm font-bold text-edvanta-deep">{q}</summary>
-                        <p className="mt-2 text-sm leading-6 text-edvanta-muted">{a}</p>
-                      </details>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {examen.fuentes?.length > 0 && (
-                <div className="mt-10">
-                  <h2 className="font-display text-2xl font-extrabold text-edvanta-deep">Fuentes</h2>
-                  <ul className="mt-3 space-y-2">
-                    {examen.fuentes.map((f) => (
-                      <li key={f.url} className="text-sm leading-6 text-edvanta-muted">
-                        {f.texto} <a href={f.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-edvanta-blue hover:underline">Ver fuente</a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-            </div>
-
-            <aside className="space-y-5">
-              <div className="rounded-2xl border border-edvanta-border bg-white p-5">
-                <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-muted">Cómo funciona</p>
-                <ol className="mt-3 space-y-3 text-sm leading-6 text-edvanta-ink/80">
-                  <li><span className="font-bold text-edvanta-deep">1.</span> Responde las {examen.preguntas.length} preguntas.</li>
-                  <li><span className="font-bold text-edvanta-deep">2.</span> Pulsa «Corregir examen».</li>
-                  <li><span className="font-bold text-edvanta-deep">3.</span> Lee la explicación de cada respuesta.</li>
-                  <li><span className="font-bold text-edvanta-deep">4.</span> Repite o sigue con el curso y la guía.</li>
+            {examen.fuentes?.length > 0 && (
+              <section className="es-seccion">
+                <h2>Referencias</h2>
+                <ol className="es-refs">
+                  {examen.fuentes.map((f) => <li key={f.url}><a href={f.url} target="_blank" rel="noopener noreferrer">{f.texto}</a></li>)}
                 </ol>
-              </div>
-              <div className="rounded-2xl border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-900">
-                <p className="flex items-center gap-2 font-bold"><ShieldCheck className="h-4 w-4" aria-hidden="true" />Práctica educativa</p>
-                <p className="mt-2">No genera certificado ni reemplaza una evaluación de curso. Si el tema es clínico, las decisiones se toman con el equipo de salud.</p>
-                {!revisado && <p className="mt-2 font-semibold">Revisión clínica pendiente: la página no se indexa hasta que Karla la apruebe.</p>}
-              </div>
-              <div className="rounded-2xl border border-edvanta-teal/25 bg-edvanta-mint/35 p-5">
-                <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">Para profesionales</p>
-                <p className="mt-2 font-display text-lg font-bold text-edvanta-deep">Sigue con el curso</p>
-                <p className="mt-1 text-sm leading-6 text-edvanta-muted">Sigue con el {examen.curso.nombre}.</p>
-                <BotonesDeCompra cursoUrl={examen.curso.ruta} origen="examen_lateral" extra={{ examen: examen.slug }} compacto className="mt-3" />
-              </div>
-            </aside>
+              </section>
+            )}
           </div>
-        </section>
-
-        <section className="border-t border-edvanta-border bg-edvanta-bg">
-          <div className="mx-auto max-w-4xl px-4 py-12 text-center sm:px-6 lg:px-8">
-            <h2 className="font-display text-2xl font-extrabold text-edvanta-deep sm:text-3xl">Repasa, practica y sigue aprendiendo</h2>
-            <p className="mx-auto mt-3 max-w-2xl leading-7 text-edvanta-muted">
-              Los exámenes son una herramienta de estudio. El aprendizaje profundo está en las clases, los artículos y la práctica acompañada.
-            </p>
-            <div className="mt-6 flex flex-wrap justify-center gap-3">
-              <Link to="/examenes" className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-edvanta-blue px-5 text-sm font-bold text-white transition hover:bg-edvanta-bluedark">Ver todos los exámenes</Link>
-              <Link to="/cursos" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-edvanta-border bg-white px-5 text-sm font-semibold text-edvanta-blue transition hover:bg-edvanta-light">Explorar cursos</Link>
-            </div>
-          </div>
-        </section>
+        )}
       </main>
       <SiteFooter />
     </div>

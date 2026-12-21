@@ -1,205 +1,187 @@
 /**
  * Examen interactivo público.
  *
- * Se responde en el navegador, sin registro. La corrección es local y
- * educativa; no genera certificado ni reemplaza una evaluación de curso.
- * Cada intento se mide con `exam_completed` para saber qué temas se
- * estudian y desde dónde llega la persona.
+ * Se responde en el navegador, sin registro: una pregunta a la vez, en modo
+ * estudio (explicación al responder) o simulacro (con tiempo y corrección al
+ * final). El avance se guarda solo en el dispositivo. La corrección es
+ * educativa: no genera certificado ni reemplaza una evaluación de curso.
+ *
+ * `exam_completed` se envía al terminar el examen completo, no al repasar
+ * solo las falladas, para no mezclar las dos medidas.
  */
-
-import { useMemo, useState } from 'react';
-import { Check, MessageCircle, RotateCcw, Send, X } from 'lucide-react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { ArrowLeft, ArrowRight, CheckCircle2, Flag, MessageCircle, RotateCcw, Timer, XCircle } from 'lucide-react';
 import { waLink } from '../../config/links';
 import { trackEvent } from '../../utils/analytics';
+import { Navegador, Opciones, Resultado, Retro } from '../estudio';
+import { borrarAvance, calificar, guardarAvance, minutosDe, nuevaSemilla, ordenDeOpciones } from '../../lib/estudio/intento.js';
 
-function progreso(answers, total) {
-  return total ? Math.round((Object.keys(answers).length / total) * 100) : 0;
-}
+const reloj = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+const preguntasEnTexto = (n) => `${n} ${n === 1 ? 'pregunta' : 'preguntas'}`;
 
-function Resultado({ examen, correctas, total, setRetry }) {
-  const pct = Math.round((correctas / total) * 100);
-  const mensaje = pct >= 80
-    ? 'Muy bien: dominas la mayoría de los conceptos. Revisa las explicaciones de las que fallaste y prueba el siguiente tema.'
-    : pct >= 60
-      ? 'Vas por buen camino. Repasa las preguntas falladas y vuelve a intentarlo; la explicación es la parte más importante.'
-      : 'Este tema necesita repaso. Lee las explicaciones, revisa los artículos enlazados y vuelve a intentarlo sin prisa.';
+const nuevoIntento = (examen, modo, ids = examen.preguntas.map((p) => p.id)) => ({
+  modo,
+  ids,
+  semilla: nuevaSemilla(),
+  i: 0,
+  respuestas: {},
+  comprobadas: [],
+  marcadas: [],
+  segundos: minutosDe(examen.duracion) * 60,
+  repaso: ids.length < examen.preguntas.length,
+});
 
-  const compartir = waLink(`Hice el ${examen.titulo} de Edvanta y saqué ${correctas}/${total} (${pct} %). Practica gratis: https://edvanta.co${examen.ruta}`);
+export default function ExamenInteractivo({ examen, modo = 'estudio', avance = null, onSalir }) {
+  const [t, setT] = useState(() => avance || nuevoIntento(examen, modo));
+  const [final, setFinal] = useState(null);
+  const [aviso, setAviso] = useState('');
+  const zona = useRef(null);
+  const mover = useRef(false);
 
-  return (
-    <div className="mt-6 rounded-2xl border border-edvanta-border bg-white p-5" aria-live="polite">
-      <div className="flex flex-wrap items-end justify-between gap-3">
-        <div>
-          <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-muted">Resultado</p>
-          <p className="mt-1 font-display text-4xl font-extrabold tabular-nums text-edvanta-deep">
-            {correctas}<span className="text-xl font-bold text-edvanta-muted">/{total}</span>
-          </p>
-          <p className="text-sm font-semibold text-edvanta-tealdark">{pct} % de aciertos</p>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          <button
-            type="button"
-            onClick={() => {
-              setRetry();
-            }}
-            className="inline-flex min-h-10 items-center gap-2 rounded-xl border border-edvanta-border bg-white px-4 text-sm font-semibold text-edvanta-blue transition hover:bg-edvanta-light"
-          >
-            <RotateCcw className="h-4 w-4" aria-hidden="true" />
-            Repetir
-          </button>
-          <a
-            href={compartir}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => trackEvent('exam_shared', { examen: examen.slug, score: pct })}
-            className="inline-flex min-h-10 items-center gap-2 rounded-xl bg-[#25D366] px-4 text-sm font-bold text-white transition hover:bg-[#1fb959]"
-          >
-            <MessageCircle className="h-4 w-4" aria-hidden="true" />
-            Compartir
-          </a>
-        </div>
-      </div>
-      <p className="mt-4 text-sm leading-6 text-edvanta-ink/80">{mensaje}</p>
-    </div>
-  );
-}
+  const preguntas = useMemo(() => t.ids.map((id) => examen.preguntas.find((p) => p.id === id)), [t.ids, examen]);
+  const p = preguntas[t.i];
+  const total = preguntas.length;
+  const estudio = t.modo === 'estudio';
+  const elegida = t.respuestas[p.id];
+  const revelar = estudio && t.comprobadas.includes(p.id);
+  const marcada = t.marcadas.includes(p.id);
+  const orden = useMemo(() => ordenDeOpciones(p.opciones.length, t.semilla, t.i), [p, t.semilla, t.i]);
+  const cambiar = (c) => setT((x) => ({ ...x, ...(typeof c === 'function' ? c(x) : c) }));
 
-export default function ExamenInteractivo({ examen, onReset }) {
-  const [answers, setAnswers] = useState({});
-  const [submitted, setSubmitted] = useState(false);
-  const [answerError, setAnswerError] = useState('');
-  const total = examen.preguntas.length;
-  const respondidas = Object.keys(answers).length;
-  const correctas = useMemo(
-    () => examen.preguntas.reduce((n, p) => (answers[p.id] === p.correcta ? n + 1 : n), 0),
-    [answers, examen.preguntas],
-  );
-  const completo = respondidas === total;
+  useEffect(() => { if (!final) guardarAvance(examen.slug, t); }, [t, final, examen.slug]);
 
-  const setRetry = () => {
-    setAnswers({});
-    setSubmitted(false);
-    setAnswerError('');
-    if (onReset) onReset();
-    trackEvent('exam_retried', { examen: examen.slug });
-    document.getElementById('examen')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  // Al cambiar de pregunta o terminar, el foco va al título nuevo.
+  useEffect(() => {
+    if (!mover.current) return;
+    mover.current = false;
+    zona.current?.scrollIntoView?.({ block: 'start', behavior: 'instant' });
+    zona.current?.querySelector('h2')?.focus({ preventScroll: true });
+  }, [t.i, t.semilla, final]);
+
+  useEffect(() => {
+    if (estudio || final) return undefined;
+    if (t.segundos <= 0) { terminar(); return undefined; }
+    const id = setTimeout(() => cambiar((x) => ({ segundos: x.segundos - 1 })), 1000);
+    return () => clearTimeout(id);
+  }, [estudio, final, t.segundos]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const ir = (i) => { mover.current = true; setAviso(''); cambiar({ i }); };
+  const elegir = (n) => { if (!revelar) { setAviso(''); cambiar((x) => ({ respuestas: { ...x.respuestas, [p.id]: n } })); } };
+  const comprobar = () => {
+    if (elegida === undefined) { setAviso('Elige una opción para ver la explicación.'); return; }
+    cambiar((x) => ({ comprobadas: [...x.comprobadas, p.id] }));
   };
+  const marcar = () => cambiar((x) => ({ marcadas: marcada ? x.marcadas.filter((id) => id !== p.id) : [...x.marcadas, p.id] }));
 
-  const responder = (preguntaId, opcion) => {
-    if (submitted) return;
-    setAnswerError('');
-    setAnswers((prev) => ({ ...prev, [preguntaId]: opcion }));
-  };
-
-  const enviar = () => {
-    if (!completo) {
-      setAnswerError(`Faltan ${total - respondidas} pregunta${total - respondidas === 1 ? '' : 's'} por responder.`);
+  function terminar() {
+    const r = calificar(preguntas, t.respuestas);
+    borrarAvance(examen.slug);
+    mover.current = true;
+    setAviso('');
+    setFinal(r);
+    if (!t.repaso) trackEvent('exam_completed', { examen: examen.slug, categoria: examen.categoria, aciertos: r.aciertos, total: r.total, score: r.pct, modo: t.modo });
+  }
+  const entregar = () => {
+    const faltan = preguntas.map((q, i) => (t.respuestas[q.id] === undefined ? i : -1)).filter((i) => i >= 0);
+    if (faltan.length && !aviso) {
+      setAviso(`Te falta${faltan.length === 1 ? '' : 'n'} ${preguntasEnTexto(faltan.length)}: ${faltan.map((i) => i + 1).join(', ')}. Puedes responder o entregar así; las vacías cuentan como incorrectas.`);
       return;
     }
-    setSubmitted(true);
-    setAnswerError('');
-    const pct = Math.round((correctas / total) * 100);
-    trackEvent('exam_completed', { examen: examen.slug, categoria: examen.categoria, aciertos: correctas, total, score: pct });
+    terminar();
+  };
+  const repetir = (ids) => {
+    mover.current = true;
+    setFinal(null);
+    setT(nuevoIntento(examen, t.modo, ids));
+    trackEvent('exam_retried', { examen: examen.slug, solo_falladas: Boolean(ids) });
   };
 
-  return (
-    <section id="examen" className="scroll-mt-24">
-      <div className="rounded-2xl border border-edvanta-border bg-edvanta-bg p-5 sm:p-6">
-        <div className="flex flex-wrap items-center justify-between gap-3">
-          <div>
-            <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">Examen interactivo</p>
-            <p className="mt-1 text-sm text-edvanta-muted">
-              {total} preguntas · {examen.duracion} · {examen.nivel}
-            </p>
-          </div>
-          <p className="text-sm font-semibold text-edvanta-deep" aria-live="polite">
-            {respondidas} de {total} respondidas
-          </p>
-        </div>
-        <div className="mt-3 h-2 overflow-hidden rounded-full bg-white" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={progreso(answers, total)}>
-          <div className="h-full rounded-full bg-edvanta-teal transition-[width] duration-300" style={{ width: `${progreso(answers, total)}%` }} />
-        </div>
-      </div>
+  // Atajos 1 a 4: solo con el foco dentro de la pregunta.
+  const tecla = (e) => {
+    const n = Number(e.key);
+    if (e.ctrlKey || e.metaKey || e.altKey || !(n >= 1 && n <= orden.length)) return;
+    e.preventDefault();
+    elegir(orden[n - 1]);
+  };
 
-      <ol className="mt-6 space-y-5">
-        {examen.preguntas.map((p, i) => {
-          const elegida = answers[p.id];
-          const respondida = elegida !== undefined;
-          const acierto = submitted && elegida === p.correcta;
-          return (
-            <li key={p.id} className="rounded-2xl border border-edvanta-border bg-white p-5">
-              <div className="flex items-start justify-between gap-3">
-                <p className="text-sm font-bold leading-6 text-edvanta-deep">
-                  <span className="mr-1 text-edvanta-blue">{i + 1}.</span> {p.enunciado}
-                </p>
-                {submitted && (
-                  <span className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1 text-xs font-bold ${acierto ? 'bg-edvanta-mint text-edvanta-tealdark' : 'bg-amber-50 text-amber-800'}`}>
-                    {acierto ? <Check className="h-3.5 w-3.5" aria-hidden="true" /> : <X className="h-3.5 w-3.5" aria-hidden="true" />}
-                    {acierto ? 'Correcta' : 'Revisar'}
-                  </span>
-                )}
-              </div>
-
-              <fieldset className="mt-3 grid gap-2 sm:grid-cols-2">
-                <legend className="sr-only">Opciones de la pregunta {i + 1}</legend>
-                {p.opciones.map((op, n) => {
-                  const esCorrecta = n === p.correcta;
-                  const esElegida = elegida === n;
-                  const estilo = !submitted
-                    ? esElegida
-                      ? 'border-edvanta-teal bg-edvanta-mint/50 text-edvanta-deep'
-                      : 'border-edvanta-border bg-white hover:border-edvanta-teal/50'
-                    : esCorrecta
-                      ? 'border-edvanta-teal bg-edvanta-mint/60 text-edvanta-deep'
-                      : esElegida
-                        ? 'border-amber-300 bg-amber-50 text-amber-900'
-                        : 'border-edvanta-border bg-white text-edvanta-muted';
-                  return (
-                    <label key={op} className={`flex cursor-pointer items-start gap-2.5 rounded-xl border p-3 text-sm leading-6 transition ${estilo}`}>
-                      <input
-                        type="radio"
-                        name={`pregunta-${p.id}`}
-                        value={n}
-                        checked={esElegida}
-                        onChange={() => responder(p.id, n)}
-                        disabled={submitted}
-                        className="mt-1 h-4 w-4 shrink-0 border-edvanta-border text-edvanta-teal focus:ring-edvanta-teal"
-                      />
-                      <span>{op}</span>
-                    </label>
-                  );
-                })}
-              </fieldset>
-
-              {submitted && (
-                <div className="mt-3 rounded-xl bg-edvanta-bg p-3 text-sm leading-6 text-edvanta-ink/80">
-                  <p><strong className="text-edvanta-deep">Respuesta correcta:</strong> {p.opciones[p.correcta]}</p>
-                  <p className="mt-1"><strong className="text-edvanta-deep">Por qué:</strong> {p.explicacion}</p>
-                  <p className="mt-1 text-xs text-edvanta-muted">Fuente: {p.fuente}</p>
+  if (final) {
+    const { pct, aciertos, falladas } = final;
+    const titulo = pct >= 80 ? 'Dominas la mayoría de los conceptos' : pct >= 60 ? 'Vas por buen camino' : 'Este tema necesita repaso';
+    const texto = falladas.length === 0
+      ? 'Respondiste todo correctamente. Puedes seguir con otro examen o profundizar en el curso.'
+      : `Lee por qué ${falladas.length === 1 ? 'fallaste una pregunta' : `fallaste ${falladas.length} preguntas`} y vuelve a intentar solo esas.`;
+    const compartir = waLink(`Hice el ${examen.titulo} de Edvanta y saqué ${aciertos}/${final.total} (${pct} %). Practica gratis: https://edvanta.co${examen.ruta}`);
+    return (
+      <div ref={zona} className="es-zona">
+        <Resultado pct={pct} cifra={`${aciertos}/${final.total}`} unidad={`${pct} % de aciertos`} titulo={titulo} texto={texto}>
+          {falladas.length > 0 && <button type="button" className="es-boton" onClick={() => repetir(falladas.map((q) => q.id))}>Practicar las falladas</button>}
+          <button type="button" className={`es-boton ${falladas.length ? 'es-boton--suave' : ''}`} onClick={() => repetir()}><RotateCcw size={18} aria-hidden="true" /> Repetir todo</button>
+          <a className="es-boton es-boton--texto" href={compartir} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('exam_shared', { examen: examen.slug, score: pct })}><MessageCircle size={18} aria-hidden="true" /> Compartir</a>
+        </Resultado>
+        <section className="es-repaso" aria-labelledby="repaso">
+          <h2 id="repaso">Revisa tus respuestas</h2>
+          {preguntas.map((q, k) => {
+            const bien = t.respuestas[q.id] === q.correcta;
+            return (
+              <details key={q.id} open={!bien} className={bien ? 'es-repaso--bien' : 'es-repaso--mal'}>
+                <summary>
+                  {bien ? <CheckCircle2 size={20} aria-label="Correcta" /> : <XCircle size={20} aria-label="Incorrecta" />}
+                  <span>{k + 1}. {q.enunciado}</span>
+                </summary>
+                <div>
+                  {!bien && <p><strong>Tu respuesta:</strong> {q.opciones[t.respuestas[q.id]] ?? 'Sin responder'}</p>}
+                  <p><strong>Respuesta correcta:</strong> {q.opciones[q.correcta]}</p>
+                  <p>{q.explicacion}</p>
+                  <p className="es-fuente">Fuente: {q.fuente}</p>
                 </div>
-              )}
-            </li>
-          );
-        })}
-      </ol>
+              </details>
+            );
+          })}
+        </section>
+      </div>
+    );
+  }
 
-      {answerError && <p role="alert" className="mt-4 rounded-xl bg-amber-50 p-3 text-sm font-semibold text-amber-900">{answerError}</p>}
+  const ultima = t.i === total - 1;
+  const estados = preguntas.map((q) => ({
+    marcada: t.marcadas.includes(q.id),
+    estado: estudio && t.comprobadas.includes(q.id)
+      ? (t.respuestas[q.id] === q.correcta ? 'bien' : 'mal')
+      : t.respuestas[q.id] !== undefined ? 'lista' : '',
+  }));
 
-      {!submitted ? (
-        <div className="mt-6 flex flex-wrap items-center gap-3">
-          <button
-            type="button"
-            onClick={enviar}
-            className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-edvanta-blue px-5 text-sm font-bold text-white transition hover:bg-edvanta-bluedark"
-          >
-            <Send className="h-4 w-4" aria-hidden="true" />
-            Corregir examen
-          </button>
-          <p className="text-xs text-edvanta-muted">Sin registro. La corrección es educativa y no genera certificado.</p>
+  return (
+    <div ref={zona} className="es-zona">
+      <div className="es-barra">
+        <p>{t.repaso ? 'Repaso de falladas' : estudio ? 'Modo estudio' : 'Simulacro'}</p>
+        {!estudio && <p className={`es-reloj ${t.segundos < 60 ? 'es-reloj--poco' : ''}`}><Timer size={18} aria-hidden="true" /> <span role="timer">{reloj(t.segundos)}</span></p>}
+        {onSalir && <button type="button" className="es-boton es-boton--texto" onClick={onSalir}>Guardar y salir</button>}
+      </div>
+      <Navegador estados={estados} actual={t.i} onIr={ir} />
+
+      <section className="es-tarjeta es-pregunta" onKeyDown={tecla} aria-label={`Pregunta ${t.i + 1} de ${total}`}>
+        <div className="es-pregunta__cabeza">
+          <p>Pregunta {t.i + 1} de {total}</p>
+          <button type="button" className="es-marcar" aria-pressed={marcada} onClick={marcar}><Flag size={16} aria-hidden="true" /> {marcada ? 'Marcada' : 'Marcar'}</button>
         </div>
-      ) : (
-        <Resultado examen={examen} correctas={correctas} total={total} setRetry={setRetry} />
-      )}
-    </section>
+        <h2 className="es-enunciado" tabIndex={-1}>{p.enunciado}</h2>
+        <Opciones opciones={p.opciones} orden={orden} elegida={elegida} correcta={p.correcta} revelar={revelar} onElegir={elegir} nombre={`pregunta-${p.id}`} etiqueta={`Opciones de la pregunta ${t.i + 1}`} />
+        {revelar && (
+          <Retro tono={elegida === p.correcta ? 'bien' : 'mal'} titulo={elegida === p.correcta ? 'Correcto' : 'No es correcto'}>
+            <p>{p.explicacion}</p>
+            <p className="es-fuente">Fuente: {p.fuente}</p>
+          </Retro>
+        )}
+        {aviso && <p role="alert" className="es-aviso">{aviso}</p>}
+      </section>
+
+      <div className="es-acciones">
+        <button type="button" className="es-boton es-boton--suave" disabled={t.i === 0} onClick={() => ir(t.i - 1)}><ArrowLeft size={18} aria-hidden="true" /> Anterior</button>
+        {estudio && !revelar && <button type="button" className="es-boton" onClick={comprobar}>Comprobar</button>}
+        {(!estudio || revelar) && (ultima
+          ? <button type="button" className="es-boton" onClick={entregar}>{aviso ? 'Entregar así' : estudio ? 'Ver resultado' : 'Entregar examen'}</button>
+          : <button type="button" className="es-boton" onClick={() => ir(t.i + 1)}>Siguiente <ArrowRight size={18} aria-hidden="true" /></button>)}
+      </div>
+    </div>
   );
 }

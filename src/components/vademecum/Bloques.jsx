@@ -2,6 +2,7 @@ import {
   Alerta, Barras, Ciclo, Claves, Cta, MapaRadial, Quiz, Triangulo,
 } from './Visuales';
 import { ConCitas } from './ConCitas';
+import { RE_CITA } from '../../lib/vademecum/html.js';
 
 export { ConCitas };
 
@@ -33,7 +34,7 @@ export default function Bloques({ bloques = [] }) {
                 <tbody>
                   {b.tabla.filas.map((f, j) => (
                     <tr key={j} className="border-t border-edvanta-border align-top">
-                      {f.map((c, k) => <td key={k} className="px-4 py-2"><ConCitas texto={c} /></td>)}
+                      {f.map((c, k) => <td key={k} data-col={String(b.tabla.columnas[k] ?? '').replace(RE_CITA, '')} className="px-4 py-2"><ConCitas texto={c} /></td>)}
                     </tr>
                   ))}
                 </tbody>

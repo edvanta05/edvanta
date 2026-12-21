@@ -19,6 +19,8 @@
  * ============================================================
  */
 
+import { partesDe } from './orden.js';
+
 export const SITIO = 'https://edvanta.co';
 
 /** Lo que toda monografía de medicamento debe traer, en este orden. */
@@ -144,11 +146,12 @@ export function htmlDeClases({ clases = [], cursos = [] } = {}) {
 /** Cuerpo HTML de una página del vademécum (sin el h1, que pone el prerender). */
 export function htmlDePagina(pagina, { hijos = [], enlaces = [], clases = null, casosHtml = '' } = {}) {
   const partes = [];
+  const secciones = partesDe(pagina).flatMap((x) => x.secciones);
   if (pagina.datosClave?.length) {
     partes.push(`<table><tbody>${pagina.datosClave.map(([k, v]) => `<tr><th>${conCitas(k)}</th><td>${conCitas(v)}</td></tr>`).join('')}</tbody></table>`);
   }
-  partes.push(`<nav aria-label="Contenido"><ol>${(pagina.secciones || []).map((s) => `<li><a href="#${esc(s.id)}">${esc(s.titulo)}</a></li>`).join('')}</ol></nav>`);
-  for (const s of pagina.secciones || []) {
+  partes.push(`<nav aria-label="Contenido"><ol>${secciones.map((s) => `<li><a href="#${esc(s.id)}">${esc(s.titulo)}</a></li>`).join('')}</ol></nav>`);
+  for (const s of secciones) {
     partes.push(`<section id="${esc(s.id)}"><h2>${esc(s.titulo)}</h2>${(s.bloques || []).map(htmlDeBloque).join('')}</section>`);
   }
   if (hijos.length) {
