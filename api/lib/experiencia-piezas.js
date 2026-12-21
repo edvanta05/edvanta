@@ -1,0 +1,248 @@
+/**
+ * Piezas pedagógicas y figuras de una clase (formato de diciembre de 2026).
+ * Validación y HTML del servidor; en pantalla las dibuja
+ * src/components/experiencia/. Todas son opcionales.
+ */
+import { opcionesEnOrden } from './orden-de-opciones.js';
+
+export const TIPOS_DE_FIGURA = ['tabla', 'flujo', 'linea_de_tiempo', 'grafico', 'esquema', 'clave'];
+/** Dibujos propios para los esquemas (src/components/experiencia/dibujos.jsx). */
+export const DIBUJOS = ['higado', 'intestino', 'musculo', 'rinon', 'pancreas', 'corazon', 'celula', 'comprimido', 'vaso', 'cerebro', 'pulmon', 'grasa'];
+export const TONOS_DE_FIGURA = ['normal', 'bien', 'alerta', 'alto'];
+const CLAVES = ['idea', 'alerta', 'dato'];
+
+/** Lee las piezas nuevas. `h` trae las ayudas de validación de experiencia.js. */
+export function leerPiezas(d, h) {
+  const { texto, obj, lista, icono, objetivoDe, ErrorDeExperiencia: Fallo, MAX } = h;
+  const largo = MAX.medio + 200;
+  const entre = (arr, min, max, campo, nombre) => {
+    if (arr.length < min) throw new Fallo(`${nombre}: se necesitan al menos ${min}.`, campo);
+    if (arr.length > max) throw new Fallo(`${nombre}: como máximo ${max}.`, campo);
+    return arr;
+  };
+  const trasSeccion = (v, campo) => {
+    if (!Number.isInteger(v) || v < 1 || v > h.secciones) throw new Fallo(`Indica después de qué sección va (de 1 a ${h.secciones}).`, campo);
+    return v;
+  };
+  const tono = (v) => (TONOS_DE_FIGURA.includes(v) ? v : 'normal');
+  const numero = (v, campo) => {
+    if (typeof v !== 'number' || !Number.isFinite(v)) throw new Fallo('El valor debe ser un número.', campo);
+    return v;
+  };
+  const opciones = (arr, campo) => {
+    const ops = entre(lista(arr), 2, 4, campo, 'Opciones').map((o, i) => {
+      const x = obj(o);
+      return {
+        texto: texto(x.texto, `${campo}.${i}.texto`, 'la opción', MAX.medio),
+        correcta: x.correcta === true,
+        retro: texto(x.retro, `${campo}.${i}.retro`, 'la retroalimentación', largo),
+      };
+    });
+    if (ops.filter((o) => o.correcta).length !== 1) throw new Fallo('Se necesita exactamente una opción correcta.', campo);
+    return ops;
+  };
+
+  const FIGURAS = {
+    tabla(x, c) {
+      const columnas = entre(lista(x.columnas), 2, 6, `${c}.columnas`, 'Columnas').map((t, i) => texto(t, `${c}.columnas.${i}`, 'la columna', MAX.corto));
+      const filas = entre(lista(x.filas), 1, 14, `${c}.filas`, 'Filas').map((f, i) => {
+        if (lista(f).length !== columnas.length) throw new Fallo(`La fila ${i + 1} no tiene ${columnas.length} celdas.`, `${c}.filas.${i}`);
+        return f.map((t, j) => texto(t, `${c}.filas.${i}.${j}`, 'la celda', MAX.medio));
+      });
+      return { columnas, filas };
+    },
+    flujo(x, c) {
+      return { preguntas: entre(lista(x.preguntas), 1, 6, `${c}.preguntas`, 'Preguntas del flujo').map((p, i) => ({
+        pregunta: texto(obj(p).pregunta, `${c}.preguntas.${i}.pregunta`, 'la pregunta', MAX.medio),
+        respuestas: entre(lista(obj(p).respuestas), 2, 4, `${c}.preguntas.${i}.respuestas`, 'Respuestas').map((r, j) => ({
+          cuando: texto(obj(r).cuando, `${c}.preguntas.${i}.respuestas.${j}.cuando`, 'la condición', MAX.corto),
+          hacer: texto(obj(r).hacer, `${c}.preguntas.${i}.respuestas.${j}.hacer`, 'la acción', MAX.medio),
+          tono: tono(obj(r).tono),
+          sigue: obj(r).sigue === true,
+        })),
+      })) };
+    },
+    linea_de_tiempo(x, c) {
+      return { hitos: entre(lista(x.hitos), 2, 10, `${c}.hitos`, 'Hitos').map((m, i) => ({
+        cuando: texto(obj(m).cuando, `${c}.hitos.${i}.cuando`, 'el momento', MAX.corto),
+        titulo: texto(obj(m).titulo, `${c}.hitos.${i}.titulo`, 'el hito', MAX.corto),
+        texto: texto(obj(m).texto, `${c}.hitos.${i}.texto`, 'el detalle', MAX.medio, true),
+        tono: tono(obj(m).tono),
+      })) };
+    },
+    grafico(x, c) {
+      const barras = entre(lista(x.barras), 2, 10, `${c}.barras`, 'Barras').map((b, i) => {
+        const y = obj(b);
+        const salida = {
+          etiqueta: texto(y.etiqueta, `${c}.barras.${i}.etiqueta`, 'la etiqueta', MAX.corto),
+          valor: numero(y.valor, `${c}.barras.${i}.valor`),
+          rotulo: texto(y.rotulo, `${c}.barras.${i}.rotulo`, 'el valor escrito', 60),
+          tono: tono(y.tono),
+        };
+        if (y.min !== undefined || y.max !== undefined) {
+          salida.min = numero(y.min, `${c}.barras.${i}.min`);
+          salida.max = numero(y.max, `${c}.barras.${i}.max`);
+          if (!(salida.min <= salida.valor && salida.valor <= salida.max)) throw new Fallo('El valor debe quedar dentro de su intervalo.', `${c}.barras.${i}`);
+        }
+        return salida;
+      });
+      const fuente = texto(x.fuente, `${c}.fuente`, 'la fuente del gráfico', MAX.medio);
+      return {
+        barras, fuente,
+        eje: texto(x.eje, `${c}.eje`, 'qué mide el gráfico', MAX.corto),
+        ...(x.referencia !== undefined ? { referencia: { valor: numero(obj(x.referencia).valor, `${c}.referencia.valor`), texto: texto(obj(x.referencia).texto, `${c}.referencia.texto`, 'el texto de la línea', MAX.corto) } } : {}),
+      };
+    },
+    esquema(x, c) {
+      return {
+        origen: texto(x.origen, `${c}.origen`, 'el origen del esquema', MAX.corto, true),
+        nodos: entre(lista(x.nodos), 2, 6, `${c}.nodos`, 'Elementos del esquema').map((n, i) => ({
+          dibujo: DIBUJOS.includes(obj(n).dibujo) ? n.dibujo : null,
+          icono: icono(obj(n).icono),
+          titulo: texto(obj(n).titulo, `${c}.nodos.${i}.titulo`, 'el elemento', MAX.corto),
+          efecto: texto(obj(n).efecto, `${c}.nodos.${i}.efecto`, 'el efecto', 80, true),
+          texto: texto(obj(n).texto, `${c}.nodos.${i}.texto`, 'el detalle', MAX.medio),
+          tono: tono(obj(n).tono),
+        })),
+        resultado: texto(x.resultado, `${c}.resultado`, 'el resultado', MAX.medio, true),
+      };
+    },
+    clave(x, c) {
+      return {
+        variante: CLAVES.includes(x.variante) ? x.variante : 'idea',
+        dato: texto(x.dato, `${c}.dato`, 'el dato', 60, true),
+        texto: texto(x.texto, `${c}.texto`, 'el texto', largo),
+      };
+    },
+  };
+
+  const salida = {};
+  if (d.activacion) {
+    salida.activacion = entre(lista(d.activacion), 1, 2, 'activacion', 'Preguntas iniciales').map((a, i) => ({
+      pregunta: texto(obj(a).pregunta, `activacion.${i}.pregunta`, 'la pregunta', MAX.medio),
+      respuesta: texto(obj(a).respuesta, `activacion.${i}.respuesta`, 'la respuesta', largo),
+    }));
+  }
+  if (d.figuras) {
+    salida.figuras = entre(lista(d.figuras), 1, 10, 'figuras', 'Figuras').map((f, i) => {
+      const x = obj(f);
+      const c = `figuras.${i}`;
+      if (!TIPOS_DE_FIGURA.includes(x.tipo)) throw new Fallo(`El tipo de figura debe ser uno de: ${TIPOS_DE_FIGURA.join(', ')}.`, `${c}.tipo`);
+      const figura = {
+        tipo: x.tipo,
+        despuesDe: trasSeccion(x.despuesDe, `${c}.despuesDe`),
+        titulo: texto(x.titulo, `${c}.titulo`, 'el título de la figura', MAX.corto),
+        alt: texto(x.alt, `${c}.alt`, 'el texto alternativo', MAX.medio, x.tipo === 'clave'),
+        nota: texto(x.nota, `${c}.nota`, 'la nota', MAX.medio, true),
+        fuente: texto(x.fuente, `${c}.fuente`, 'la fuente', MAX.medio, true),
+      };
+      return { ...figura, ...FIGURAS[x.tipo](x, c) };
+    });
+  }
+  if (d.pausas) {
+    salida.pausas = entre(lista(d.pausas), 1, 6, 'pausas', 'Pausas').map((p, i) => {
+      const x = obj(p);
+      return {
+        despuesDe: trasSeccion(x.despuesDe, `pausas.${i}.despuesDe`),
+        pregunta: texto(x.pregunta, `pausas.${i}.pregunta`, 'la pregunta', MAX.medio),
+        opciones: opciones(x.opciones, `pausas.${i}.opciones`),
+        ...objetivoDe(x, `pausas.${i}.objetivo`, h.objetivos),
+      };
+    });
+  }
+  if (d.ejemploResuelto) {
+    const e = obj(d.ejemploResuelto);
+    salida.ejemploResuelto = {
+      titulo: texto(e.titulo, 'ejemploResuelto.titulo', 'el título del ejemplo', MAX.corto),
+      enunciado: texto(e.enunciado, 'ejemploResuelto.enunciado', 'el enunciado', MAX.largo),
+      pasos: entre(lista(e.pasos), 2, 8, 'ejemploResuelto.pasos', 'Pasos del ejemplo').map((p, i) => ({
+        titulo: texto(obj(p).titulo, `ejemploResuelto.pasos.${i}.titulo`, 'el paso', MAX.corto),
+        accion: texto(obj(p).accion, `ejemploResuelto.pasos.${i}.accion`, 'qué se hace', largo),
+        porque: texto(obj(p).porque, `ejemploResuelto.pasos.${i}.porque`, 'la razón del paso', largo),
+      })),
+      conclusion: texto(e.conclusion, 'ejemploResuelto.conclusion', 'la conclusión', largo),
+    };
+  }
+  if (d.practica) {
+    const p = obj(d.practica);
+    salida.practica = {
+      titulo: texto(p.titulo, 'practica.titulo', 'el título de la práctica', MAX.corto),
+      enunciado: texto(p.enunciado, 'practica.enunciado', 'el enunciado', MAX.largo),
+      preguntas: entre(lista(p.preguntas), 1, 5, 'practica.preguntas', 'Preguntas').map((t, i) => texto(t, `practica.preguntas.${i}`, 'la pregunta', MAX.medio)),
+      pistas: entre(lista(p.pistas), 1, 4, 'practica.pistas', 'Pistas').map((t, i) => texto(t, `practica.pistas.${i}`, 'la pista', MAX.medio)),
+      solucion: entre(lista(p.solucion), 1, 6, 'practica.solucion', 'Solución').map((t, i) => texto(t, `practica.solucion.${i}`, 'la solución', largo)),
+      ...objetivoDe(p, 'practica.objetivo', h.objetivos),
+    };
+  }
+  return salida;
+}
+
+/** Todo el texto que se lee en las piezas nuevas. */
+export function textosDePiezas(d) {
+  return [
+    ...(d.activacion || []).flatMap((a) => [a.pregunta, a.respuesta]),
+    ...(d.figuras || []).flatMap((f) => [
+      f.titulo, ...(f.columnas || []), ...(f.filas || []).flat(),
+      ...(f.preguntas || []).flatMap((p) => [p.pregunta, ...p.respuestas.flatMap((r) => [r.cuando, r.hacer])]),
+      ...(f.hitos || []).flatMap((m) => [m.cuando, m.titulo, m.texto]),
+      ...(f.barras || []).flatMap((b) => [b.etiqueta, b.rotulo]),
+      ...(f.nodos || []).flatMap((n) => [n.titulo, n.efecto, n.texto]),
+      f.resultado, f.dato, f.texto, f.nota,
+    ]),
+    ...(d.pausas || []).flatMap((p) => [p.pregunta, ...p.opciones.flatMap((o) => [o.texto, o.retro])]),
+    ...(d.ejemploResuelto ? [d.ejemploResuelto.titulo, d.ejemploResuelto.enunciado, ...d.ejemploResuelto.pasos.flatMap((p) => [p.titulo, p.accion, p.porque]), d.ejemploResuelto.conclusion] : []),
+    ...(d.practica ? [d.practica.titulo, d.practica.enunciado, ...d.practica.preguntas, ...d.practica.pistas, ...d.practica.solucion] : []),
+  ].filter(Boolean);
+}
+
+// ── HTML del servidor ────────────────────────────────────────
+
+const ol = (items) => `<ol>${items.map((i) => `<li>${i}</li>`).join('')}</ol>`;
+
+function cuerpoDeFigura(f, enLinea) {
+  switch (f.tipo) {
+    case 'tabla':
+      return `<table><thead><tr>${f.columnas.map((c) => `<th scope="col">${enLinea(c)}</th>`).join('')}</tr></thead><tbody>${f.filas.map((fila) => `<tr>${fila.map((t, i) => (i ? `<td>${enLinea(t)}</td>` : `<th scope="row">${enLinea(t)}</th>`)).join('')}</tr>`).join('')}</tbody></table>`;
+    case 'flujo':
+      return ol(f.preguntas.map((p) => `<strong>${enLinea(p.pregunta)}</strong><ul>${p.respuestas.map((r) => `<li><strong>${enLinea(r.cuando)}:</strong> ${enLinea(r.hacer)}</li>`).join('')}</ul>`));
+    case 'linea_de_tiempo':
+      return ol(f.hitos.map((m) => `<strong>${enLinea(m.cuando)} · ${enLinea(m.titulo)}</strong>${m.texto ? ` ${enLinea(m.texto)}` : ''}`));
+    case 'grafico':
+      return `<p>${enLinea(f.eje)}</p><ul>${f.barras.map((b) => `<li>${enLinea(b.etiqueta)}: ${enLinea(b.rotulo)}</li>`).join('')}</ul>`;
+    case 'esquema':
+      return `<ul>${f.nodos.map((n) => `<li><strong>${enLinea(n.titulo)}</strong>${n.efecto ? ` (${enLinea(n.efecto)})` : ''}: ${enLinea(n.texto)}</li>`).join('')}</ul>${f.resultado ? `<p><strong>${enLinea(f.resultado)}</strong></p>` : ''}`;
+    default:
+      return `<p>${f.dato ? `<strong>${enLinea(f.dato)}</strong> ` : ''}${enLinea(f.texto)}</p>`;
+  }
+}
+
+export function htmlDeFiguras(d, seccion, enLinea) {
+  return (d.figuras || []).filter((f) => f.despuesDe === seccion).map((f) => {
+    const pie = [f.nota, f.fuente && `Fuente: ${f.fuente}`].filter(Boolean).map((t) => `<p>${enLinea(t)}</p>`).join('');
+    return `<figure><figcaption><strong>${enLinea(f.titulo)}</strong></figcaption>${cuerpoDeFigura(f, enLinea)}${pie}</figure>`;
+  }).join('');
+}
+
+export function htmlDePausas(d, seccion, enLinea) {
+  return (d.pausas || []).filter((p) => p.despuesDe === seccion).map((p) => {
+    const correcta = p.opciones.find((o) => o.correcta);
+    return `<aside><p><strong>Pausa: ${enLinea(p.pregunta)}</strong></p><ul>${opcionesEnOrden(p).map((o) => `<li>${enLinea(o.texto)}</li>`).join('')}</ul><details><summary>Ver la respuesta</summary><p>${enLinea(correcta.texto)} ${enLinea(correcta.retro)}</p></details></aside>`;
+  }).join('');
+}
+
+export function htmlDeActivacion(d, enLinea) {
+  if (!d.activacion) return '';
+  return `<section id="antes"><h2>Antes de empezar</h2>${d.activacion.map((a) => `<details><summary>${enLinea(a.pregunta)}</summary><p>${enLinea(a.respuesta)}</p></details>`).join('')}</section>`;
+}
+
+export function htmlDeEjemplo(d, enLinea) {
+  const e = d.ejemploResuelto;
+  if (!e) return '';
+  return `<section id="ejemplo"><h2>Ejemplo resuelto: ${enLinea(e.titulo)}</h2><p>${enLinea(e.enunciado)}</p>${ol(e.pasos.map((p) => `<h3>${enLinea(p.titulo)}</h3><p>${enLinea(p.accion)}</p><p><em>Por qué:</em> ${enLinea(p.porque)}</p>`))}<p><strong>${enLinea(e.conclusion)}</strong></p></section>`;
+}
+
+export function htmlDePractica(d, enLinea) {
+  const p = d.practica;
+  if (!p) return '';
+  return `<section id="practica"><h2>Ahora tú: ${enLinea(p.titulo)}</h2><p>${enLinea(p.enunciado)}</p>${ol(p.preguntas.map(enLinea))}<details><summary>Ver pistas</summary>${ol(p.pistas.map(enLinea))}</details><details><summary>Ver la solución</summary>${p.solucion.map((t) => `<p>${enLinea(t)}</p>`).join('')}</details></section>`;
+}

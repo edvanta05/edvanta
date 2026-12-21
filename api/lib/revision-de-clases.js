@@ -40,6 +40,7 @@ export const REESCRITOS_SIN_REVISAR = new Map([
   ['curso-de-asuntos-regulatorios-farmaceuticos-en-colombia', '2026-12-02'],
   ['curso-de-gestion-de-desviaciones-y-capa', '2026-12-02'],
   ['curso-de-buenas-practicas-de-laboratorio-bpl', '2026-12-03'],
+  ['curso-de-farmacoterapia-de-la-diabetes', '2026-12-21'], // clases en texto con citas Vancouver
 ]);
 
 /** Revisiones de Karla posteriores: slug del curso → fecha (AAAA-MM-DD). */

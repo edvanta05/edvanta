@@ -9,42 +9,28 @@
  *   · mapa de proceso: se recorre paso a paso y, después, se practica
  *     ordenándolo de memoria;
  *   · caso: se toma una decisión y se recibe retroalimentación;
+ *   · pausas, ejemplo resuelto y práctica con pistas (piezas.jsx);
  *   · repaso: tarjetas que se voltean.
+ *
+ * Las figuras están en Figura.jsx y las citas Vancouver en texto.jsx.
  *
  * Nada de esto califica ni se envía al servidor: es práctica.
  */
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft, ArrowRight, BookMarked, Check, CheckCircle2, ChevronDown, CircleHelp, Clock3, Compass,
-  FileCheck2, Flag, ImageIcon, Lightbulb, ListChecks, Map as MapIcon, Network, RotateCcw, Shuffle,
+  FileCheck2, Flag, GraduationCap, ImageIcon, Lightbulb, ListChecks, Map as MapIcon, Network, PencilLine, RotateCcw, Shuffle,
   Sparkles, Target, TriangleAlert, Workflow, XCircle,
 } from 'lucide-react';
-import { opcionesEnOrden } from '../../../api/lib/orden-de-opciones.js';
 import { iconoDe } from './iconos';
+import Figura from './Figura';
+import { Activacion, Decision, EjemploResuelto, Pausa, Practica } from './piezas';
+import { Citas, Encabezado, Rico, volverAlTexto } from './texto';
 import './experiencia.css';
+import './formato.css';
 
 const TONOS = ['azul', 'turquesa', 'lavanda'];
 const tono = (i) => TONOS[i % TONOS.length];
-
-/** **negrita** → <strong>, sin HTML. */
-function Rico({ children }) {
-  const partes = String(children || '').split(/(\*\*[^*]+\*\*)/g);
-  return partes.map((p, i) => (p.startsWith('**') && p.endsWith('**')
-    ? <strong key={i}>{p.slice(2, -2)}</strong>
-    : <span key={i}>{p}</span>));
-}
-
-function Encabezado({ icono: Icono, eyebrow, titulo, id }) {
-  return (
-    <header className="exp-encabezado">
-      <span className="exp-encabezado__icono" aria-hidden="true"><Icono size={18} strokeWidth={2.2} /></span>
-      <div>
-        {eyebrow && <p className="exp-eyebrow">{eyebrow}</p>}
-        <h2 id={id} className="exp-h2"><Rico>{titulo}</Rico></h2>
-      </div>
-    </header>
-  );
-}
 
 // ── Navegación por secciones ─────────────────────────────────
 
@@ -243,37 +229,11 @@ function MapaDeProceso({ proceso, onPracticado }) {
 // ── Caso con decisión ────────────────────────────────────────
 
 function Caso({ caso, onRespondido }) {
-  const [elegida, setElegida] = useState(null);
-  const opciones = useMemo(() => opcionesEnOrden(caso), [caso]);
-  const correcta = opciones.findIndex((o) => o.correcta);
-  const responder = (i) => { setElegida(i); onRespondido?.(); };
   return (
     <div className="exp-caso">
       <p className="exp-parrafo"><Rico>{caso.contexto}</Rico></p>
       <p className="exp-caso__pregunta"><CircleHelp size={18} aria-hidden="true" /><span><Rico>{caso.pregunta}</Rico></span></p>
-      <ul className="exp-caso__opciones">
-        {opciones.map((o, i) => {
-          const estado = elegida === null ? '' : i === correcta ? 'is-correcta' : i === elegida ? 'is-incorrecta' : 'is-atenuada';
-          return (
-            <li key={o.texto}>
-              <button type="button" className={`exp-opcion ${estado}`} disabled={elegida !== null} aria-pressed={elegida === i} onClick={() => responder(i)}>
-                <span className="exp-opcion__letra" aria-hidden="true">{String.fromCharCode(65 + i)}</span>
-                <span><Rico>{o.texto}</Rico></span>
-                {elegida !== null && i === correcta && <CheckCircle2 size={18} className="exp-opcion__estado" aria-label="respuesta correcta" />}
-                {elegida === i && i !== correcta && <XCircle size={18} className="exp-opcion__estado" aria-label="tu respuesta" />}
-              </button>
-            </li>
-          );
-        })}
-      </ul>
-      {elegida !== null && (
-        <div className={`exp-retro ${elegida === correcta ? 'is-bien' : 'is-mal'}`} role="status">
-          <p className="exp-retro__titulo">{elegida === correcta ? 'Buena decisión' : 'Revisemos esta decisión'}</p>
-          <p><Rico>{opciones[elegida].retro}</Rico></p>
-          {elegida !== correcta && <p><strong>La mejor opción es la {String.fromCharCode(65 + correcta)}:</strong> <Rico>{opciones[correcta].retro}</Rico></p>}
-          <button type="button" className="exp-boton exp-boton--suave" onClick={() => setElegida(null)}><RotateCcw size={16} aria-hidden="true" /> Volver a decidir</button>
-        </div>
-      )}
+      <Decision item={caso} onRespondido={onRespondido} bien="Buena decisión" mal="Revisemos esta decisión" />
     </div>
   );
 }
@@ -361,6 +321,7 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
   const marcar = useMemo(() => ({
     proceso: () => setLogros((l) => (l.proceso ? l : { ...l, proceso: true })),
     caso: () => setLogros((l) => (l.caso ? l : { ...l, caso: true })),
+    practica: () => setLogros((l) => (l.practica ? l : { ...l, practica: true })),
     repaso: () => setLogros((l) => (l.repaso ? l : { ...l, repaso: true })),
   }), []);
 
@@ -371,6 +332,8 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
     d.conceptos?.length && { id: 'conceptos', ancla: ancla('conceptos'), nombre: 'Conceptos', icono: Lightbulb },
     d.mapa && { id: 'mapa', ancla: ancla('mapa'), nombre: 'Mapa', icono: Network },
     { id: 'lectura', ancla: ancla('lectura'), nombre: 'Lectura', icono: BookMarked },
+    d.ejemploResuelto && { id: 'ejemplo', ancla: ancla('ejemplo'), nombre: 'Ejemplo', icono: GraduationCap },
+    d.practica && { id: 'practica', ancla: ancla('practica'), nombre: 'Práctica', icono: PencilLine },
     d.proceso && { id: 'proceso', ancla: ancla('proceso'), nombre: 'Proceso', icono: Workflow },
     d.caso && { id: 'caso', ancla: ancla('caso'), nombre: 'Caso', icono: Flag },
     d.errores?.length && { id: 'errores', ancla: ancla('errores'), nombre: 'Errores', icono: TriangleAlert },
@@ -390,10 +353,16 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
   }, [idBase]);
 
   if (!d.gancho) return null;
-  const interactivos = ['proceso', 'caso', 'repaso'].filter((k) => (k === 'proceso' ? d.proceso : k === 'caso' ? d.caso : d.comprueba?.length));
+  const interactivos = [d.practica && 'practica', d.proceso && 'proceso', d.caso && 'caso', d.comprueba?.length && 'repaso'].filter(Boolean);
   const hechos = interactivos.filter((k) => logros[k]).length;
 
+  const vancouver = d.estiloCitas === 'vancouver';
+  // Las figuras se numeran en el orden en que se leen; los recuadros clave no llevan número.
+  const figuras = d.secciones.flatMap((_, i) => (d.figuras || []).filter((f) => f.despuesDe === i + 1));
+  const numeradas = figuras.filter((f) => f.tipo !== 'clave');
+
   return (
+    <Citas.Provider value={{ idBase, vancouver }}>
     <div className="exp" ref={raiz} data-sin-revelado>
       <Recorrido secciones={secciones} activa={activa} logros={logros} />
 
@@ -422,6 +391,14 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
         </div>
         <IlustracionDePortada iconos={iconosDeLaClase(d)} />
       </section>
+
+      {/* Antes de empezar */}
+      {d.activacion?.length > 0 && (
+        <section className="exp-seccion" aria-labelledby={`${ancla('antes')}-t`}>
+          <Encabezado icono={CircleHelp} eyebrow="Antes de empezar" titulo="¿Qué responderías hoy?" id={`${ancla('antes')}-t`} />
+          <Activacion preguntas={d.activacion} />
+        </section>
+      )}
 
       {/* Objetivos */}
       <section id={ancla('objetivos')} data-exp-seccion className="exp-seccion" aria-labelledby={`${ancla('objetivos')}-t`}>
@@ -476,9 +453,27 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
           <article key={s.titulo} className="exp-articulo">
             <h2 className="exp-h2 exp-articulo__titulo"><span className="exp-articulo__num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><Rico>{s.titulo}</Rico></h2>
             {s.parrafos.map((p) => <p key={p.slice(0, 40)} className="exp-parrafo"><Rico>{p}</Rico></p>)}
+            {figuras.filter((f) => f.despuesDe === i + 1).map((f) => <Figura key={f.titulo} figura={f} numero={numeradas.indexOf(f) + 1} />)}
+            {(d.pausas || []).filter((p) => p.despuesDe === i + 1).map((p) => <Pausa key={p.pregunta} pausa={p} />)}
           </article>
         ))}
       </section>
+
+      {/* Ejemplo resuelto */}
+      {d.ejemploResuelto && (
+        <section id={ancla('ejemplo')} data-exp-seccion className="exp-seccion" aria-labelledby={`${ancla('ejemplo')}-t`}>
+          <Encabezado icono={GraduationCap} eyebrow="Ejemplo resuelto" titulo={d.ejemploResuelto.titulo} id={`${ancla('ejemplo')}-t`} />
+          <EjemploResuelto ejemplo={d.ejemploResuelto} />
+        </section>
+      )}
+
+      {/* Práctica */}
+      {d.practica && (
+        <section id={ancla('practica')} data-exp-seccion className="exp-seccion" aria-labelledby={`${ancla('practica')}-t`}>
+          <Encabezado icono={PencilLine} eyebrow="Ahora tú" titulo={d.practica.titulo} id={`${ancla('practica')}-t`} />
+          <Practica practica={d.practica} onResuelta={marcar.practica} />
+        </section>
+      )}
 
       {/* Proceso */}
       {d.proceso && (
@@ -499,7 +494,7 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
       {/* Errores frecuentes */}
       {d.errores?.length > 0 && (
         <section id={ancla('errores')} data-exp-seccion className="exp-seccion" aria-labelledby={`${ancla('errores')}-t`}>
-          <Encabezado icono={TriangleAlert} eyebrow="Lo que se ve en auditoría" titulo="Errores frecuentes y cómo evitarlos" id={`${ancla('errores')}-t`} />
+          <Encabezado icono={TriangleAlert} eyebrow="Lo que se repite en la práctica" titulo="Errores frecuentes y cómo evitarlos" id={`${ancla('errores')}-t`} />
           <ul className="exp-errores">
             {d.errores.map((e) => (
               <li key={e.error}>
@@ -533,16 +528,17 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
 
       {/* Referencias */}
       <section className="exp-seccion exp-referencias" aria-labelledby={`${ancla('referencias')}-t`}>
-        <details>
+        <details open={vancouver}>
           <summary>
-            <span id={`${ancla('referencias')}-t`} className="exp-h3">Referencias ({d.referencias.length})</span>
+            <h2 id={`${ancla('referencias')}-t`} className="exp-h3">Referencias ({d.referencias.length})</h2>
             <ChevronDown size={18} aria-hidden="true" />
           </summary>
           <ol>
-            {d.referencias.map((r) => (
-              <li key={r.cita}>
+            {d.referencias.map((r, i) => (
+              <li key={r.cita} id={`${idBase}-ref-${i + 1}`} tabIndex={-1}>
                 <span><Rico>{r.cita}</Rico></span>
                 {r.url && <a href={r.url} target="_blank" rel="noopener noreferrer">{new URL(r.url).hostname.replace(/^www\./, '')}</a>}
+                {vancouver && <button type="button" className="exp-referencias__volver" onClick={() => volverAlTexto(idBase, i + 1)} aria-label={`Volver al texto donde se cita la referencia ${i + 1}`}>Volver al texto</button>}
               </li>
             ))}
           </ol>
@@ -565,5 +561,6 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
         </section>
       )}
     </div>
+    </Citas.Provider>
   );
 }

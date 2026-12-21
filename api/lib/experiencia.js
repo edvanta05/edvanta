@@ -19,15 +19,31 @@
  *    imagenes     sugerencias de imagen (solo para autoría)
  *    keywords     búsquedas a las que responde la página pública
  *
+ *  Campos opcionales del formato de diciembre de 2026 (las clases
+ *  anteriores no los traen y se siguen viendo igual):
+ *
+ *    estiloCitas      'vancouver': el texto cita con [1], [2,3] o [4-6]
+ *    activacion       preguntas sobre lo que ya se sabe, antes de empezar
+ *    figuras          tabla, flujo, línea de tiempo, gráfico, esquema o clave
+ *    pausas           una pregunta corta entre dos secciones de la lectura
+ *    ejemploResuelto  un problema resuelto, con la razón de cada paso
+ *    practica         un problema parecido, con pistas y solución
+ *    objetivo         (en pausas, practica, caso y comprueba) los números
+ *                     de los objetivos que comprueba
+ *
  *  El mismo dato se dibuja en el aula (React, interactivo) y en la
  *  página pública de la clase (HTML del servidor, para buscadores).
  *  Todo es texto plano: se escapa al dibujar. Para resaltar se admite
  *  **negrita**, y nada más.
  *
- *  Sin dependencias externas: lo importan la API y el frontend.
+ *  Las citas, en citas-vancouver.js; las piezas nuevas, en
+ *  experiencia-piezas.js. Sin dependencias externas: lo importan la API
+ *  y el frontend.
  * ============================================================
  */
 
+import { conCitasEnlazadas, revisarCitas, sinCitas, usaVancouver } from './citas-vancouver.js';
+import { htmlDeActivacion, htmlDeEjemplo, htmlDeFiguras, htmlDePausas, htmlDePractica, leerPiezas, textosDePiezas } from './experiencia-piezas.js';
 import { opcionesEnOrden } from './orden-de-opciones.js';
 
 /** Iconos disponibles (nombres de lucide-react). */
@@ -52,7 +68,7 @@ const ICONO_POR_DEFECTO = 'Sparkles';
 const LIMITES = {
   objetivos: [1, 6], conceptos: [0, 8], ramas: [2, 6], nodos: [1, 6], secciones: [1, 8], parrafos: [1, 10],
   pasos: [3, 10], opciones: [2, 4], errores: [0, 6], comprueba: [0, 8], resumen: [1, 8],
-  referencias: [1, 12], imagenes: [0, 6], keywords: [0, 40],
+  referencias: [1, 20], imagenes: [0, 6], keywords: [0, 40],
 };
 
 const MAX = { corto: 160, medio: 400, largo: 1800 };
@@ -93,6 +109,16 @@ function url(valor, campo) {
   try { u = new URL(String(valor).trim()); } catch { throw new ErrorDeExperiencia('La referencia tiene un enlace que no es válido.', campo); }
   if (u.protocol !== 'https:' && u.protocol !== 'http:') throw new ErrorDeExperiencia('La referencia debe enlazar a http o https.', campo);
   return u.href;
+}
+
+/** `objetivo: 2` o `objetivo: [1, 3]` → { objetivo: [1, 3] }; vacío si no viene. */
+function objetivoDe(x, campo, total) {
+  if (x.objetivo === undefined || x.objetivo === null) return {};
+  const nums = [...new Set(Array.isArray(x.objetivo) ? x.objetivo : [x.objetivo])];
+  if (!nums.length || nums.some((n) => !Number.isInteger(n) || n < 1 || n > total)) {
+    throw new ErrorDeExperiencia(`El objetivo debe ser un número entre 1 y ${total}.`, campo);
+  }
+  return { objetivo: nums };
 }
 
 /**
@@ -139,13 +165,14 @@ export function leerExperiencia(entrada) {
       return {
         pregunta: texto(x.pregunta, `comprueba.${i}.pregunta`, 'la pregunta', MAX.medio),
         respuesta: texto(x.respuesta, `comprueba.${i}.respuesta`, 'la respuesta', MAX.medio + 200),
+        ...objetivoDe(x, `comprueba.${i}.objetivo`, lista(d.objetivos).length),
       };
     }),
     resumen: enLimite(lista(d.resumen), 'resumen', 'resumen', 'Resumen')
       .map((r, i) => texto(r, `resumen.${i}`, 'la idea del resumen', MAX.medio)),
     referencias: enLimite(lista(d.referencias), 'referencias', 'referencias', 'Referencias').map((r, i) => {
       const x = obj(r);
-      return { cita: texto(x.cita, `referencias.${i}.cita`, 'la cita', MAX.medio), url: url(x.url, `referencias.${i}.url`) };
+      return { cita: texto(x.cita, `referencias.${i}.cita`, 'la cita', MAX.medio + 200), url: url(x.url, `referencias.${i}.url`) };
     }),
     imagenes: enLimite(lista(d.imagenes), 'imagenes', 'imagenes', 'Sugerencias de imagen').map((m, i) => {
       const x = obj(m);
@@ -208,10 +235,24 @@ export function leerExperiencia(entrada) {
       contexto: texto(c.contexto, 'caso.contexto', 'el contexto del caso', MAX.largo),
       pregunta: texto(c.pregunta, 'caso.pregunta', 'la pregunta del caso', MAX.medio),
       opciones,
+      ...objetivoDe(c, 'caso.objetivo', salida.objetivos.length),
     };
+  }
+  Object.assign(salida, leerPiezas(d, {
+    texto, enLimite, obj, lista, icono, objetivoDe, ErrorDeExperiencia, MAX,
+    secciones: salida.secciones.length, objetivos: salida.objetivos.length,
+  }));
+  if (d.estiloCitas) {
+    if (d.estiloCitas !== 'vancouver') throw new ErrorDeExperiencia('El estilo de citas debe ser «vancouver».', 'estiloCitas');
+    salida.estiloCitas = 'vancouver';
+    const fallo = revisarCitas(salida);
+    if (fallo) throw new ErrorDeExperiencia(fallo.mensaje, fallo.campo);
   }
   return salida;
 }
+
+/** Texto sin marcas: sin **negrita** ni números de cita. */
+const limpio = (d, t) => (usaVancouver(d) ? sinCitas(t) : t).replaceAll('**', '');
 
 /**
  * Caracteres de lectura de la clase: lo que la persona lee como
@@ -228,13 +269,14 @@ export function caracteresDeExperiencia(d) {
     ...(d.errores || []).flatMap((e) => [e.error, e.correccion]),
     ...(d.comprueba || []).flatMap((c) => [c.pregunta, c.respuesta]),
     ...(d.resumen || []),
+    ...textosDePiezas(d),
   ];
-  return partes.filter(Boolean).join(' ').replaceAll('**', '').length;
+  return limpio(d, partes.filter(Boolean).join(' ')).length;
 }
 
 /** Texto plano de la clase, para resúmenes y búsquedas. */
 export function textoDeExperiencia(d) {
-  return [d.gancho?.texto, ...(d.secciones || []).flatMap((s) => s.parrafos)].filter(Boolean).join(' ').replaceAll('**', '');
+  return limpio(d, [d.gancho?.texto, ...(d.secciones || []).flatMap((s) => s.parrafos)].filter(Boolean).join(' '));
 }
 
 // ── HTML del servidor (página pública de la clase) ───────────
@@ -254,6 +296,7 @@ export function htmlDeExperiencia(d) {
   const ul = (items) => `<ul>${items.map((i) => `<li>${enLinea(i)}</li>`).join('')}</ul>`;
   const partes = [];
   partes.push(`<section id="situacion"><h2>${enLinea(d.gancho.titulo)}</h2><p>${enLinea(d.gancho.texto)}</p></section>`);
+  partes.push(htmlDeActivacion(d, enLinea));
   partes.push(`<section id="objetivos"><h2>Lo que vas a lograr</h2>${ul(d.objetivos)}</section>`);
   if (d.conceptos?.length) {
     partes.push(`<section id="conceptos"><h2>Conceptos clave</h2><dl>${d.conceptos.map((c) => `<dt>${enLinea(c.termino)}</dt><dd>${enLinea(c.definicion)}</dd>`).join('')}</dl></section>`);
@@ -262,8 +305,9 @@ export function htmlDeExperiencia(d) {
     partes.push(`<section id="mapa"><h2>Mapa conceptual: ${enLinea(d.mapa.centro)}</h2><ul>${d.mapa.ramas.map((r) => `<li><strong>${enLinea(r.titulo)}</strong>${ul(r.nodos)}</li>`).join('')}</ul></section>`);
   }
   for (const [i, s] of d.secciones.entries()) {
-    partes.push(`<section id="seccion-${i + 1}"><h2>${enLinea(s.titulo)}</h2>${s.parrafos.map((p) => `<p>${enLinea(p)}</p>`).join('')}</section>`);
+    partes.push(`<section id="seccion-${i + 1}"><h2>${enLinea(s.titulo)}</h2>${s.parrafos.map((p) => `<p>${enLinea(p)}</p>`).join('')}${htmlDeFiguras(d, i + 1, enLinea)}</section>${htmlDePausas(d, i + 1, enLinea)}`);
   }
+  partes.push(htmlDeEjemplo(d, enLinea), htmlDePractica(d, enLinea));
   if (d.proceso) {
     partes.push(`<section id="proceso"><h2>${enLinea(d.proceso.titulo)}</h2>${d.proceso.intro ? `<p>${enLinea(d.proceso.intro)}</p>` : ''}<ol>${d.proceso.pasos.map((p) => `<li><h3>${enLinea(p.titulo)}</h3><p>${enLinea(p.detalle)}</p>${p.evidencia ? `<p><em>Evidencia: ${enLinea(p.evidencia)}</em></p>` : ''}</li>`).join('')}</ol></section>`);
   }
@@ -278,8 +322,10 @@ export function htmlDeExperiencia(d) {
     partes.push(`<section id="comprueba"><h2>Comprueba lo que aprendiste</h2>${d.comprueba.map((c) => `<details><summary>${enLinea(c.pregunta)}</summary><p>${enLinea(c.respuesta)}</p></details>`).join('')}</section>`);
   }
   partes.push(`<section id="resumen"><h2>En resumen</h2>${ul(d.resumen)}</section>`);
-  partes.push(`<section id="referencias"><h2>Referencias</h2><ol>${d.referencias.map((r) => `<li>${enLinea(r.cita)}${r.url ? ` <a href="${esc(r.url)}" rel="noopener" target="_blank">${esc(new URL(r.url).hostname.replace(/^www\./, ''))}</a>` : ''}</li>`).join('')}</ol></section>`);
-  return partes.join('');
+  // Las citas se enlazan antes de agregar la lista: solo hay [n] en el texto.
+  const cuerpo = usaVancouver(d) ? conCitasEnlazadas(partes.join('')) : partes.join('');
+  const volver = (n) => (usaVancouver(d) ? ` <a href="#cita-${n}" aria-label="Volver al texto donde se cita la referencia ${n}">↩</a>` : '');
+  return `${cuerpo}<section id="referencias"><h2>Referencias</h2><ol>${d.referencias.map((r, i) => `<li id="ref-${i + 1}">${enLinea(r.cita)}${r.url ? ` <a href="${esc(r.url)}" rel="noopener" target="_blank">${esc(new URL(r.url).hostname.replace(/^www\./, ''))}</a>` : ''}${volver(i + 1)}</li>`).join('')}</ol></section>`;
 }
 
 /** Preguntas de repaso como FAQPage (solo si son visibles en la página). */
@@ -291,8 +337,8 @@ export function faqDeExperiencia(d, canonical) {
     '@id': `${canonical}#preguntas`,
     mainEntity: d.comprueba.map((c) => ({
       '@type': 'Question',
-      name: c.pregunta.replaceAll('**', ''),
-      acceptedAnswer: { '@type': 'Answer', text: c.respuesta.replaceAll('**', '') },
+      name: limpio(d, c.pregunta),
+      acceptedAnswer: { '@type': 'Answer', text: limpio(d, c.respuesta) },
     })),
   };
 }

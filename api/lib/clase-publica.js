@@ -254,7 +254,8 @@ function comoInfinitivo(objetivo) {
 
 /**
  * Descripción de 155 caracteres como máximo: el tema de la clase, lo que se
- * aprende (su primer objetivo), de qué curso es y quién la verificó. Se
+ * aprende (su primer objetivo), de qué curso es y quién la verificó (solo si
+ * el curso tiene revisión vigente). Se
  * prueban frases de la más completa a la más corta y se usa la primera que cabe.
  */
 export function descripcionDeClase(datos) {
@@ -265,8 +266,11 @@ export function descripcionDeClase(datos) {
   const aprende = verbo
     ? `${clase}${clase.includes(':') ? '. Aprende a' : ': aprende a'} ${verbo}.`
     : (objetivo ? `${clase}. ${conPunto(objetivo)}` : `${clase}.`);
-  const delCurso = `Clase del ${datos.curso.nombre}, verificada por una química farmacéutica.`;
-  const gratis = 'Clase verificada por una química farmacéutica.';
+  // Sin revisión vigente (api/lib/revision-de-clases.js) tampoco se dice aquí.
+  const revisada = (datos.revision === undefined ? REVISION_DE_CLASES : datos.revision) !== null;
+  const cierre = revisada ? 'verificada por una química farmacéutica' : 'con casos y referencias';
+  const delCurso = `Clase del ${datos.curso.nombre}, ${cierre}.`;
+  const gratis = revisada ? `Clase ${cierre}.` : 'Clase gratis, con casos y referencias.';
   const opciones = [
     `${aprende} ${delCurso}`,
     `${aprende} ${gratis}`,

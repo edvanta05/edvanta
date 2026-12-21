@@ -6,9 +6,9 @@ import { REESCRITOS_SIN_REVISAR, REVISION_DE_CLASES, fechaDelTexto, revisionDeCu
 // después de que Karla la revisó.
 describe('quién verificó cada curso', () => {
   it('los cursos sin cambios después de la revisión conservan la etiqueta', () => {
-    expect(revisionDeCurso('curso-de-farmacoterapia-de-la-diabetes')).toEqual(REVISION_DE_CLASES);
-    expect(htmlDeRevision(revisionDeCurso('curso-de-farmacoterapia-de-la-diabetes'))).toContain('Verificada por');
-    expect(fechaDelTexto('curso-de-farmacoterapia-de-la-diabetes')).toBe(REVISION_DE_CLASES.fecha);
+    expect(revisionDeCurso('curso-de-farmacologia-endocrina')).toEqual(REVISION_DE_CLASES);
+    expect(htmlDeRevision(revisionDeCurso('curso-de-farmacologia-endocrina'))).toContain('Verificada por');
+    expect(fechaDelTexto('curso-de-farmacologia-endocrina')).toBe(REVISION_DE_CLASES.fecha);
   });
 
   it('los cursos reescritos después no dicen que Karla los revisó', () => {
@@ -32,5 +32,7 @@ describe('quién verificó cada curso', () => {
     expect(pagina.reviewedBy).toBeUndefined();
     expect(pagina.lastReviewed).toBeUndefined();
     expect(pagina.dateModified).toBe('2026-12-02');
+    expect(pagina.description).not.toMatch(/verificada/i);
+    expect(pagina.description.length).toBeLessThanOrEqual(155);
   });
 });
