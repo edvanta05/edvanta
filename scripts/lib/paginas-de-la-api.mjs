@@ -85,6 +85,33 @@ export function problemaDeLaPagina(html, canonical) {
   return '';
 }
 
+/**
+ * Página de una dirección antigua (/curso/53, un slug anterior…). La API
+ * respondía 301; un sitio estático lo dice con un meta refresh inmediato,
+ * que Google trata como redirección permanente, y el canonical al destino.
+ */
+export function paginaDeRedireccion(destino) {
+  const url = escHtml(destino);
+  const js = JSON.stringify(String(destino)).replaceAll('<', '\\u003c');
+  return [
+    '<!doctype html>',
+    '<html lang="es">',
+    '<head>',
+    '<meta charset="utf-8">',
+    '<meta name="viewport" content="width=device-width, initial-scale=1">',
+    '<title>Esta página cambió de dirección | Edvanta</title>',
+    `<link rel="canonical" href="${url}">`,
+    `<meta http-equiv="refresh" content="0; url=${url}">`,
+    `<script>location.replace(${js} + location.search + location.hash)</script>`,
+    '</head>',
+    '<body>',
+    `<p>Esta página ahora está en <a href="${url}">${url}</a>.</p>`,
+    '</body>',
+    '</html>',
+    '',
+  ].join('\n');
+}
+
 /** Ejecuta las tareas de a `limite` a la vez, en orden de llegada. */
 export async function deAPocos(lista, limite, tarea) {
   let siguiente = 0;

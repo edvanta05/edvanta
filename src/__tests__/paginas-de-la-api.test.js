@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  conArchivosDelBuild, deAPocos, problemaDeLaPagina,
+  conArchivosDelBuild, deAPocos, paginaDeRedireccion, problemaDeLaPagina,
   rutaEnLaApi, rutaSegura, rutasDelSitemap,
 } from '../../scripts/lib/paginas-de-la-api.mjs';
 
@@ -65,6 +65,14 @@ describe('páginas de la API guardadas en el build', () => {
     expect(problemaDeLaPagina(fichaDeLaApi, `${SITIO}/curso-de-otra-cosa`)).toMatch(/^canonical/);
     expect(problemaDeLaPagina(fichaDeLaApi.slice(0, -20), `${SITIO}/curso-de-bpm`)).toBe('documento incompleto');
     expect(problemaDeLaPagina('{"ok":false}', `${SITIO}/curso-de-bpm`)).toBe('documento incompleto');
+  });
+
+  it('la página de una dirección antigua redirige al destino y lo declara canonical', () => {
+    const html = paginaDeRedireccion(`${SITIO}/curso-de-farmacoterapia-de-la-diabetes`);
+    expect(html).toContain('<meta http-equiv="refresh" content="0; url=https://edvanta.co/curso-de-farmacoterapia-de-la-diabetes">');
+    expect(html).toContain('<link rel="canonical" href="https://edvanta.co/curso-de-farmacoterapia-de-la-diabetes">');
+    expect(html).toContain('location.replace("https://edvanta.co/curso-de-farmacoterapia-de-la-diabetes" + location.search');
+    expect(html).not.toMatch(/noindex/);
   });
 
   it('procesa la lista completa sin pasar del límite a la vez', async () => {

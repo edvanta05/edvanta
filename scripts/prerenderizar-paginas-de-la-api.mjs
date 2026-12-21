@@ -6,9 +6,11 @@
  * proxy, así que sin este paso caen en index.html: título del inicio, sin
  * contenido y canonical a https://edvanta.co/ (auditoría del 21-dic-2026).
  *
- * Lee dist/sitemap-cursos.xml y dist/sitemap-profesional.xml (los copia
- * generar-sitemaps.mjs desde la API) y guarda cada página en
- * dist/<ruta>/index.html, con los archivos compilados de este build.
+ * 1. Lee dist/sitemap-cursos.xml y dist/sitemap-profesional.xml (los copia
+ *    generar-sitemaps.mjs desde la API) y guarda cada página en
+ *    dist/<ruta>/index.html, con los archivos compilados de este build.
+ * 2. Las direcciones antiguas (/api/direcciones: /curso/53, slugs
+ *    anteriores…) quedan como páginas de redirección al destino.
  *
  * Nunca rompe el build: si la API no responde, la dirección queda como antes
  * (index.html) y se avisa en el registro. No pisa archivos que ya existan.
@@ -20,7 +22,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { baseDeApi } from './lib/base-de-api.mjs';
 import {
-  conArchivosDelBuild, deAPocos, problemaDeLaPagina, rutaEnLaApi, rutasDelSitemap,
+  conArchivosDelBuild, deAPocos, paginaDeRedireccion, problemaDeLaPagina,
+  rutaEnLaApi, rutaSegura, rutasDelSitemap,
 } from './lib/paginas-de-la-api.mjs';
 
 const SITIO = 'https://edvanta.co';
@@ -82,6 +85,25 @@ async function principal() {
   });
   console.log(`Páginas de la API: ${guardadas} guardadas de ${rutas.size}${existentes ? `, ${existentes} ya existían` : ''}${fallas.length ? `, ${fallas.length} quedan como antes` : ''}.`);
   if (fallas.length) console.warn(`  ${fallas.slice(0, 10).join('\n  ')}${fallas.length > 10 ? `\n  … y ${fallas.length - 10} más` : ''}`);
+
+  // Direcciones antiguas → redirección al destino.
+  let redirecciones = 0;
+  try {
+    const { data = [] } = await pedir(`${api}/api/direcciones`, 'json');
+    for (const { antigua, nueva } of data) {
+      if (!rutaSegura(antigua) || !rutaSegura(nueva) || antigua === nueva) continue;
+      // Una dirección del sitemap nunca se vuelve redirección, aunque su
+      // página no se haya podido guardar.
+      if (rutas.has(antigua) || yaExiste(antigua)) continue;
+      const destino = archivoDe(antigua);
+      mkdirSync(path.dirname(destino), { recursive: true });
+      writeFileSync(destino, paginaDeRedireccion(`${SITIO}${nueva}`));
+      redirecciones++;
+    }
+    console.log(`Direcciones antiguas: ${redirecciones} páginas de redirección.`);
+  } catch (e) {
+    console.warn(`Direcciones antiguas: la API no respondió (${e.message}); quedan como antes.`);
+  }
 }
 
 try {
