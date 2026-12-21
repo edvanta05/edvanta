@@ -162,7 +162,8 @@ for (const archivo of ['sitemap-cursos.xml', 'sitemap-profesional.xml']) {
     const xml = r.ok ? await r.text() : '';
     if (!xml.includes('<urlset')) throw new Error(`HTTP ${r.status}`);
     writeFileSync(path.join(dist, archivo), xml);
-    desdeLaApi.push(archivo);
+    const fechas = [...xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m) => ({ lastmod: m[1] }));
+    desdeLaApi.push({ archivo, lastmod: maxFecha(fechas) });
   } catch (e) {
     console.warn(`${archivo}: la API no respondió (${e.message}); queda fuera del índice.`);
   }
@@ -170,9 +171,9 @@ for (const archivo of ['sitemap-cursos.xml', 'sitemap-profesional.xml']) {
 
 const entradas = [
   ...publicados.map(([archivo, lista]) => ({ loc: `${SITIO}/${archivo}`, lastmod: maxFecha(lista) })),
-  // El build no sabe cuándo cambiaron en la base, y la fecha del build no es
-  // un cambio real, así que van sin lastmod.
-  ...desdeLaApi.map((archivo) => ({ loc: `${SITIO}/${archivo}`, lastmod: null })),
+  // La fecha más reciente de sus URL, que la API toma de la base (nunca la
+  // fecha del build, que no es un cambio real). Sin fechas, va sin lastmod.
+  ...desdeLaApi.map(({ archivo, lastmod }) => ({ loc: `${SITIO}/${archivo}`, lastmod })),
 ];
 
 const indice = [
