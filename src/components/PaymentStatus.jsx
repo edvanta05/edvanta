@@ -1,16 +1,6 @@
-/**
- * Aviso al volver de Mercado Pago: aprobado, pendiente o rechazado.
- *
- * Con el estilo de la landing aprobada (dic-2026, src/styles/carrito.css):
- * ícono en círculo, título en Manrope y la línea de pasos de la compra en
- * su último paso cuando el pago de un curso quedó aprobado. La lógica de
- * estados no cambia.
- */
-import { useEffect, useRef, useState } from 'react';
-import { AlertCircle, CheckCircle2, Clock } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { useCart } from '../context/CartContext';
 import { waLink } from '../config/links';
-import PasosCompra, { PASO, pasosDeCompra } from './compra/PasosCompra';
 
 // Textos cuando la compra incluye certificados del aula.
 const CERTIFICADO = {
@@ -20,20 +10,20 @@ const CERTIFICADO = {
 
 const CONFIG = {
   exitoso: {
-    tono: 'exito',
-    icono: CheckCircle2,
+    color: 'bg-teal-600',
+    icon: 'OK',
     title: '¡Pago aprobado!',
     text: 'Gracias por tu compra. Te contactaremos por WhatsApp para enviarte el acceso a tus recursos.',
   },
   pendiente: {
-    tono: 'pendiente',
-    icono: Clock,
+    color: 'bg-amber-500',
+    icon: '...',
     title: 'Pago pendiente',
     text: 'Tu pago está en proceso de confirmación (puede tardar unos minutos según el medio de pago). Apenas se acredite, te enviamos tus recursos.',
   },
   fallido: {
-    tono: 'fallido',
-    icono: AlertCircle,
+    color: 'bg-red-500',
+    icon: '!',
     title: 'El pago fue rechazado',
     text: 'No se pudo procesar el pago. Puedes intentarlo de nuevo con otro medio de pago o escribirnos por WhatsApp.',
   },
@@ -49,11 +39,10 @@ function mapMpStatus(mp) {
 }
 
 export default function PaymentStatus() {
-  const { items, clearCart, openCart } = useCart();
+  const { clearCart } = useCart();
   const [status, setStatus] = useState(null);
   const [paymentId, setPaymentId] = useState(null);
   const [esCertificado, setEsCertificado] = useState(false);
-  const panel = useRef(null);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
@@ -76,63 +65,33 @@ export default function PaymentStatus() {
     }
   }, [clearCart]);
 
-  useEffect(() => {
-    if (!status) return undefined;
-    panel.current?.focus();
-    const alTeclado = (e) => { if (e.key === 'Escape') setStatus(null); };
-    window.addEventListener('keydown', alTeclado);
-    return () => window.removeEventListener('keydown', alTeclado);
-  }, [status]);
-
   if (!status) return null;
   const c = esCertificado && CERTIFICADO[status] ? { ...CONFIG[status], text: CERTIFICADO[status] } : CONFIG[status];
-  const Icono = c.icono;
-  const pasoActual = status === 'exitoso' ? PASO.acceso : PASO.pagar;
-  const pasos = pasosDeCompra({ conCursos: esCertificado, origen: 'carrito' });
-  const cerrar = () => setStatus(null);
 
   return (
-    <div className="edvanta-theme compra-estilo compra-velo pago-estado-velo" onClick={cerrar}>
-      <div
-        ref={panel}
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="pago-estado-titulo"
-        aria-describedby="pago-estado-texto"
-        tabIndex={-1}
-        className={`compra-dialogo pago-estado pago-estado--${c.tono}`}
-        onClick={(e) => e.stopPropagation()}
-      >
-        <div className="compra-dialogo__cuerpo pago-estado__cuerpo">
-          <PasosCompra pasos={pasos} actual={Math.min(pasoActual, pasos.length - 1)} />
-          <span className="pago-estado__icono" aria-hidden="true"><Icono strokeWidth={1.9} /></span>
-          <h2 id="pago-estado-titulo" className="compra-titulo">{c.title}</h2>
-          <p id="pago-estado-texto" className="compra-texto">{c.text}</p>
+    <div className="fixed inset-0 z-[95] flex items-center justify-center p-4 bg-navy-950/50 backdrop-blur-sm" onClick={() => setStatus(null)}>
+      <div className="bg-white rounded-2xl shadow-2xl w-full max-w-sm overflow-hidden animate-[slideUp_0.25s_ease-out]" onClick={e => e.stopPropagation()}>
+        <div className={`${c.color} px-6 py-8 text-center`}>
+          <div className="text-5xl mb-2">{c.icon}</div>
+          <h2 className="text-xl font-bold text-white">{c.title}</h2>
+        </div>
+        <div className="p-6 text-center space-y-4">
+          <p className="text-sm text-gray-600 leading-relaxed">{c.text}</p>
           {paymentId && (
-            <p className="pago-estado__numero">
-              N.º de pago: <span>{paymentId}</span>
+            <p className="text-xs text-gray-400">
+              N.º de pago: <span className="font-mono text-gray-600">{paymentId}</span>
             </p>
           )}
-        </div>
-        <div className="compra-dialogo__pie">
-          <div className="pago-estado__acciones">
-            {status === 'exitoso' && esCertificado && (
-              <a href="/aula" className="compra-btn compra-btn--primario compra-btn--bloque">Ir a mi aula</a>
-            )}
-            {status === 'fallido' && items.length > 0 && (
-              <button type="button" onClick={() => { cerrar(); openCart(); }} className="compra-btn compra-btn--primario compra-btn--bloque">
-                Intentar de nuevo
-              </button>
-            )}
+          <div className="flex flex-col gap-2">
             <a
               href={waLink(`Hola, equipo Edvanta. Acabo de realizar un pago${paymentId ? ` (N.º ${paymentId})` : ''}. Quiero confirmar mi pedido.`)}
               target="_blank"
               rel="noopener noreferrer"
-              className={`compra-btn compra-btn--bloque ${status === 'pendiente' || (status === 'exitoso' && !esCertificado) ? 'compra-btn--primario' : 'compra-btn--secundario'}`}
+              className="btn-teal w-full text-sm"
             >
               Confirmar por WhatsApp
             </a>
-            <button type="button" onClick={cerrar} className="compra-btn compra-btn--secundario compra-btn--bloque">
+            <button onClick={() => setStatus(null)} className="btn-secondary w-full text-sm">
               Cerrar
             </button>
           </div>

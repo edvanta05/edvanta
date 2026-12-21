@@ -2,17 +2,13 @@
  * ============================================================
  *  CartDrawer.jsx — El carrito de Edvanta
  *
- *  Con el estilo de la landing aprobada por Karla (dic-2026): azul noche
- *  #112955, tinta #102752, turquesa #087d80 para la acción principal,
- *  líneas #dce5ea, tarjetas blancas de 16 px de radio, íconos en un círculo
- *  turquesa claro, Manrope para títulos e Inter para leer. Los tokens están
- *  en src/styles/carrito.css (--compra-*).
- *
- *  Cada producto se ve con su portada real; si no la tiene, con un sello
- *  tipográfico (pedido de Karla, 18-nov).
+ *  Hecho con el sistema de diseño 2.0 (edvanta-ds.css): tokens --ds-*,
+ *  Manrope para títulos, botones .ed-btn y superficies suaves. Sin
+ *  íconos genéricos: cada producto se ve con su portada real; si no la
+ *  tiene, con un sello tipográfico (pedido de Karla, 18-nov).
  *
  *  Vive fuera de .edvanta-theme (StoreGlobals en App.jsx), así que el
- *  panel lleva esa clase para tener los tokens del sistema.
+ *  panel lleva esa clase para tener los tokens.
  *
  *  Certificados por /api/aula/me/checkout (con la cuenta del aula) y
  *  productos por /api/create-preference. El precio de cada certificado lo
@@ -20,56 +16,21 @@
  *  API tiene PayPal, el diálogo de aceptación deja elegir PayPal (USD):
  *  la orden sale de /api/aula/me/paypal/orden y vuelve a «Tu certificado»
  *  del primer curso, que confirma el pago de toda la orden.
- *
- *  Resumen de compra con lo que funciona en Coursera, Udemy o Platzi pero
- *  con la cara de Edvanta: línea de pasos, filas claras con lo que incluye
- *  cada producto, subtotal y total en COP, todos los medios de pago
- *  reales, garantías ciertas y el botón de pago siempre a la vista (el pie
- *  queda fijo; la lista es la que se desplaza).
  * ============================================================
  */
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, BadgeCheck, Lock, MessageCircle, Minus, Plus, Zap } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 import { formatPrice } from '../utils/format';
 import { waLink } from '../config/links';
 import { apiUrl } from '../config/api';
 import { pedirAceptacion } from '../lib/aceptacionCompra';
 import { precioDelCertificado } from '../lib/misCursos';
-import PasosCompra, { PASO, pasosDeCompra } from './compra/PasosCompra';
-import MediosDePago, { textoUsd } from './compra/MediosDePago';
 
 const ID_CERTIFICADO = /^certificado-(\d+)$/;
-const INCLUYE_CERTIFICADO = ['Todas las clases, evaluaciones y foros', 'Certificado verificable con código y QR', 'Revisión docente de tus actividades', 'Acompañamiento por WhatsApp'];
+const INCLUYE_CERTIFICADO = ['Certificado verificable con código y QR', 'Revisión docente de tus actividades', 'Acompañamiento por WhatsApp'];
 const ETIQUETA = { certificado: 'Certificado', guia: 'Guía', pack: 'Pack' };
 const ruta = (u) => (u && u.startsWith('/api') ? apiUrl(u) : u);
-
-/**
- * Las garantías que se muestran, solo las ciertas para este carrito.
- * Exportada para probarla: con cursos se habla del aula y del certificado.
- */
-export function garantiasDelCarrito({ conCursos, conPayPal }) {
-  const lista = [
-    {
-      id: 'seguro',
-      icono: Lock,
-      titulo: 'Pago seguro',
-      texto: conPayPal
-        ? 'Lo procesan Mercado Pago o PayPal. Edvanta no recibe los datos de tu tarjeta.'
-        : 'Lo procesa Mercado Pago. Edvanta no recibe los datos de tu tarjeta.',
-    },
-  ];
-  if (conCursos) {
-    lista.push(
-      { id: 'acceso', icono: Zap, titulo: 'Acceso inmediato', texto: 'El curso se abre en tu aula apenas se aprueba el pago.' },
-      { id: 'certificado', icono: BadgeCheck, titulo: 'Certificado verificable', texto: 'Cualquiera puede comprobarlo con su código.', enlace: { to: '/certificados', texto: 'Ver cómo se verifica' } },
-    );
-  } else {
-    lista.push({ id: 'entrega', icono: Zap, titulo: 'Entrega al aprobarse el pago', texto: 'Te enviamos el acceso a tus recursos cuando se confirme el pago.' });
-  }
-  return lista;
-}
 
 function Portada({ src, tipo }) {
   const [rota, setRota] = useState(false);
@@ -88,65 +49,36 @@ function Portada({ src, tipo }) {
 function Producto({ item, oferta, onMas, onMenos, onQuitar }) {
   const certificado = item.category === 'certificado';
   const precio = certificado && oferta?.precio ? oferta.precio : item.price;
-  const nombre = item.name.replace(/^(Curso completo con certificado|Certificado) · /, '');
+  const nombre = item.name.replace(/^Certificado · /, '');
   return (
     <li className="carrito-item">
       <Portada src={item.image || oferta?.portada} tipo={item.category} />
       <div className="carrito-item__cuerpo">
-        <p className="carrito-item__tipo">{certificado ? 'Curso completo con certificado' : (ETIQUETA[item.category] || 'Producto digital')}</p>
+        <p className="carrito-item__tipo">{certificado ? 'Estudiar con certificado' : (ETIQUETA[item.category] || 'Producto digital')}</p>
         <p className="carrito-item__nombre">{nombre}</p>
-        {certificado ? (
-          <ul className="carrito-item__incluye" aria-label="Incluye">
+        {certificado && (
+          <ul className="carrito-item__incluye">
             {INCLUYE_CERTIFICADO.map((t) => <li key={t}>{t}</li>)}
           </ul>
-        ) : (
-          <p className="carrito-item__nota">Te enviamos el acceso cuando se apruebe el pago.</p>
         )}
-      </div>
-      <div className="carrito-item__pie">
-        {certificado ? (
-          <button type="button" className="carrito-quitar" onClick={onQuitar} aria-label={`Quitar ${nombre}`}>Quitar</button>
-        ) : (
-          <div className="carrito-item__acciones">
+        <div className="carrito-item__pie">
+          {certificado ? (
+            <button type="button" className="carrito-enlace" onClick={onQuitar}>Quitar</button>
+          ) : (
             <div className="carrito-cantidad" role="group" aria-label={`Cantidad de ${nombre}`}>
-              <button type="button" onClick={onMenos} aria-label={item.qty > 1 ? 'Uno menos' : `Quitar ${nombre}`}>
-                <Minus aria-hidden="true" strokeWidth={2} />
-              </button>
+              <button type="button" onClick={onMenos} aria-label="Uno menos">−</button>
               <span aria-live="polite">{item.qty}</span>
-              <button type="button" onClick={onMas} aria-label="Uno más">
-                <Plus aria-hidden="true" strokeWidth={2} />
-              </button>
+              <button type="button" onClick={onMas} aria-label="Uno más">+</button>
+              <button type="button" className="carrito-enlace" onClick={onQuitar}>Quitar</button>
             </div>
-            <button type="button" className="carrito-quitar" onClick={onQuitar} aria-label={`Quitar ${nombre}`}>Quitar</button>
-          </div>
-        )}
-        <p className="carrito-item__precio">
-          {certificado && oferta?.conDescuento && oferta.lista && (
-            <s><span className="sr-only">Antes </span>{formatPrice(oferta.lista)}</s>
           )}
-          <b>{formatPrice(precio * item.qty)}</b>
-        </p>
+          <p className="carrito-item__precio">
+            {certificado && oferta?.conDescuento && oferta.lista && <s>{formatPrice(oferta.lista)}</s>}
+            <b>{formatPrice(precio * item.qty)}</b>
+          </p>
+        </div>
       </div>
     </li>
-  );
-}
-
-function Garantias({ lista, onIr }) {
-  return (
-    <ul className="carrito-garantias" aria-label="Por qué es seguro comprar">
-      {lista.map(({ id, icono: Icono, titulo, texto, enlace }) => (
-        <li key={id}>
-          <span className="compra-circulo" aria-hidden="true"><Icono strokeWidth={1.8} /></span>
-          <span>
-            <b>{titulo}</b>
-            <span className="carrito-garantias__texto">
-              {texto}
-              {enlace && <> <Link to={enlace.to} onClick={onIr}>{enlace.texto}</Link></>}
-            </span>
-          </span>
-        </li>
-      ))}
-    </ul>
   );
 }
 
@@ -156,8 +88,6 @@ export default function CartDrawer() {
   const [payError, setPayError] = useState('');
   const [pideCuenta, setPideCuenta] = useState(false);
   const [ofertas, setOfertas] = useState({}); // id de certificado → precio del servidor
-  const panel = useRef(null);
-  const enPago = useRef(false); // con el diálogo abierto, Escape es del diálogo
 
   const tieneCertificados = items.some((i) => i.category === 'certificado');
   // PayPal cobra solo cursos (api/lib/aula/checkout.js) y en dólares: se
@@ -184,20 +114,16 @@ export default function CartDrawer() {
     const o = i.category === 'certificado' ? ofertas[i.id] : null;
     return s + (o?.conDescuento && o.lista ? (o.lista - o.precio) * i.qty : 0);
   }, 0);
-  const subtotal = total + ahorro;
   const vence = Object.values(ofertas).find((o) => o?.conDescuento && o.venceEl)?.venceEl;
-  const pasos = pasosDeCompra({ conCursos: tieneCertificados, origen: 'carrito' });
 
   const pagar = async () => {
     setPaying(true);
     setPayError('');
     setPideCuenta(false);
     // Un curso en el carrito pide la aceptación expresa de los términos (Ley 1480, art. 47).
-    enPago.current = true;
     const medio = tieneCertificados
-      ? await pedirAceptacion({ paypal: usdPayPal > 0 ? { activo: true, usd: usdPayPal } : null, origen: 'carrito' })
+      ? await pedirAceptacion({ paypal: usdPayPal > 0 ? { activo: true, usd: usdPayPal } : null })
       : 'mercadopago';
-    enPago.current = false;
     if (!medio) { setPaying(false); return; }
     const conPayPal = medio === 'paypal';
     // Al volver de PayPal, «Tu certificado» captura la orden (CertificadoCurso).
@@ -236,17 +162,12 @@ export default function CartDrawer() {
 
   useEffect(() => {
     if (!isOpen) return undefined;
-    const anterior = document.activeElement;
     document.body.style.overflow = 'hidden';
-    // El foco entra al carrito para que el teclado y el lector empiecen aquí.
-    const t = setTimeout(() => panel.current?.focus(), 60);
-    const onKey = (e) => e.key === 'Escape' && !enPago.current && closeCart();
+    const onKey = (e) => e.key === 'Escape' && closeCart();
     window.addEventListener('keydown', onKey);
     return () => {
-      clearTimeout(t);
       document.body.style.overflow = '';
       window.removeEventListener('keydown', onKey);
-      try { anterior?.focus?.(); } catch { /* sin foco previo */ }
     };
   }, [isOpen, closeCart]);
 
@@ -260,47 +181,36 @@ export default function CartDrawer() {
       <div className={`carrito-velo ${isOpen ? 'is-abierto' : ''}`} onClick={closeCart} aria-hidden="true" />
 
       <aside
-        ref={panel}
-        tabIndex={-1}
-        className={`carrito compra-estilo ${isOpen ? 'is-abierto' : ''}`}
+        className={`carrito ${isOpen ? 'is-abierto' : ''}`}
         role="dialog"
         aria-modal="true"
         aria-labelledby="carrito-titulo"
         aria-hidden={!isOpen}
       >
         <header className="carrito-cabeza">
-          <div className="carrito-cabeza__fila">
-            <div>
-              <p className="compra-kicker">Tu compra en Edvanta</p>
-              <h2 id="carrito-titulo" className="carrito-titulo">
-                Tu carrito
-                {count > 0 && <span className="carrito-titulo__cuenta">{count} {count === 1 ? 'producto' : 'productos'}</span>}
-              </h2>
-            </div>
-            <button type="button" onClick={closeCart} className="compra-cerrar" aria-label="Cerrar carrito">
-              <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" /></svg>
-            </button>
+          <div>
+            <p className="carrito-ante">Tu compra en Edvanta</p>
+            <h2 id="carrito-titulo" className="carrito-titulo">Tu carrito</h2>
           </div>
-          {items.length > 0 && <PasosCompra pasos={pasos} actual={PASO.inicio} className="carrito-pasos" />}
+          <button type="button" onClick={closeCart} className="carrito-cerrar" aria-label="Cerrar carrito">
+            <span aria-hidden="true">×</span>
+          </button>
         </header>
 
         {items.length === 0 ? (
           <div className="carrito-vacio">
-            <p className="compra-kicker">Aún no hay nada aquí</p>
+            <p className="carrito-ante">Aún no hay nada aquí</p>
             <p className="carrito-vacio__titulo">Empieza por lo que quieres aprender</p>
             <p className="carrito-vacio__texto">Estudia un curso con certificado o lleva una guía escrita por una química farmacéutica.</p>
             <div className="carrito-vacio__acciones">
-              <Link to="/cursos" onClick={closeCart} className="compra-btn compra-btn--primario compra-btn--bloque">Explorar cursos</Link>
-              <Link to="/guias" onClick={closeCart} className="compra-btn compra-btn--secundario compra-btn--bloque">Ver guías</Link>
+              <Link to="/cursos" onClick={closeCart} className="ed-btn ed-btn--gradient ed-btn--block">Ver cursos</Link>
+              <Link to="/guias" onClick={closeCart} className="ed-btn ed-btn--outline ed-btn--block">Ver guías</Link>
             </div>
-            <p className="carrito-vacio__nota">
-              ¿Ya compraste un curso? <a href="/aula">Entra a tu aula</a>
-            </p>
           </div>
         ) : (
           <>
             <div className="carrito-zona">
-              <h3 className="sr-only">Productos</h3>
+              <p className="carrito-cuenta">{count} {count === 1 ? 'producto' : 'productos'}</p>
               <ul className="carrito-lista">
                 {items.map((item) => (
                   <Producto
@@ -314,32 +224,12 @@ export default function CartDrawer() {
                 ))}
               </ul>
               {items.length > 1 && (
-                <button type="button" onClick={clearCart} className="carrito-quitar carrito-vaciar">Vaciar carrito</button>
+                <button type="button" onClick={clearCart} className="carrito-enlace carrito-vaciar">Vaciar carrito</button>
               )}
-
-              <MediosDePago paypalUsd={usdPayPal} titulo="Medios de pago disponibles" className="carrito-bloque" />
-
-              <Garantias lista={garantiasDelCarrito({ conCursos: tieneCertificados, conPayPal: usdPayPal > 0 })} onIr={closeCart} />
-
-              <div className="carrito-asesoria">
-                <span className="compra-circulo" aria-hidden="true"><MessageCircle strokeWidth={1.8} /></span>
-                <div>
-                  <p className="carrito-asesoria__titulo">¿Prefieres pagar con asesoría?</p>
-                  <p className="carrito-asesoria__texto">Te ayudamos por WhatsApp a elegir el medio y cerrar la compra.</p>
-                  <a href={waLink(checkoutMessage)} target="_blank" rel="noopener noreferrer" className="compra-enlace">
-                    Escribir por WhatsApp
-                    <span className="sr-only"> (se abre en otra pestaña)</span>
-                  </a>
-                </div>
-              </div>
             </div>
 
             <footer className="carrito-pie">
               <dl className="carrito-resumen">
-                <div className="carrito-resumen__linea">
-                  <dt>Subtotal</dt>
-                  <dd>{formatPrice(subtotal)}</dd>
-                </div>
                 {ahorro > 0 && (
                   <div className="carrito-resumen__linea">
                     <dt>Descuento</dt>
@@ -350,12 +240,6 @@ export default function CartDrawer() {
                   <dt>Total</dt>
                   <dd>{formatPrice(total)} <span>COP</span></dd>
                 </div>
-                {usdPayPal > 0 && (
-                  <div className="carrito-resumen__linea carrito-resumen__linea--alterno">
-                    <dt>o con PayPal</dt>
-                    <dd>{textoUsd(usdPayPal)}</dd>
-                  </div>
-                )}
               </dl>
               {vence && (
                 <p className="carrito-nota">
@@ -364,8 +248,8 @@ export default function CartDrawer() {
               )}
 
               {pideCuenta && (
-                <div className="carrito-aviso" role="status">
-                  <p><b>Entra a tu aula para pagar el curso.</b> El pago queda a tu nombre y tu carrito se conserva.</p>
+                <div className="carrito-aviso">
+                  <p><b>Entra a tu aula para pagar el certificado.</b> El pago queda a tu nombre y tu carrito se conserva.</p>
                   <a href="/aula/entrar">Entrar o crear mi cuenta</a>
                 </div>
               )}
@@ -375,18 +259,19 @@ export default function CartDrawer() {
                 type="button"
                 onClick={pagar}
                 disabled={paying}
-                aria-busy={paying || undefined}
-                className="compra-btn compra-btn--primario compra-btn--bloque compra-btn--lg carrito-pagar"
+                className="ed-btn ed-btn--gradient ed-btn--lg ed-btn--block"
               >
-                {paying ? 'Abriendo el pago…' : (tieneCertificados ? 'Continuar con la compra' : 'Ir a pagar')}
-                {!paying && <ArrowRight aria-hidden="true" strokeWidth={2.2} />}
+                {paying ? 'Abriendo el pago…' : 'Ir a pagar'}
               </button>
-              <p className="carrito-siguiente">
-                <Lock aria-hidden="true" strokeWidth={2} />
-                {tieneCertificados
-                  ? `Siguiente: confirmas los términos y pagas en ${usdPayPal > 0 ? 'Mercado Pago o PayPal' : 'Mercado Pago'}.`
+
+              <p className="carrito-medios">
+                {usdPayPal > 0
+                  ? 'Pago seguro con Mercado Pago (tarjeta, PSE, Nequi o Efecty) o con PayPal en dólares'
                   : 'Pago seguro con Mercado Pago · tarjeta, PSE, Nequi o Efecty'}
               </p>
+              <a href={waLink(checkoutMessage)} target="_blank" rel="noopener noreferrer" className="carrito-enlace carrito-ayuda">
+                ¿Prefieres pagar con ayuda? Escríbenos por WhatsApp
+              </a>
             </footer>
           </>
         )}
