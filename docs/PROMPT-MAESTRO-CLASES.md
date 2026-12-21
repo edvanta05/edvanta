@@ -1,6 +1,6 @@
-# Prompt maestro: clases que enseñan, con citas Vancouver y voz
+# Prompt maestro: clases, exámenes, casos clínicos y vademécum
 
-**Uso:** revisa la tabla «Decisiones de Karla» (ya trae un valor recomendado en cada fila). Luego copia todo desde «Rol» hasta el final, junto con la tabla, y pégalo en una sesión nueva de Claude Code abierta en este repositorio. La primera orden es `Fase 1`. Después de aprobar la clase piloto, se pide un curso por sesión: `Curso: <título exacto>`.
+**Uso:** revisa la tabla «Decisiones de Karla» (ya trae un valor recomendado en cada fila). Luego copia todo desde «Rol» hasta el final, junto con la tabla, y pégalo en una sesión nueva de Claude Code abierta en este repositorio. La primera orden es `Fase 1`. Después de aprobar la clase piloto, se pide un curso por sesión: `Curso: <título exacto>`. El rediseño de exámenes, casos y vademécum es la Fase 5; no depende de las clases y se puede pedir en otra sesión: `Fase 5`.
 
 ## Decisiones de Karla
 
@@ -12,6 +12,7 @@
 | D4 | Voz | Laura (colombiana), de ElevenLabs | Otra voz de su cuenta |
 | D5 | Qué se escucha | Situación, objetivos, lectura y resumen | Solo la lectura |
 | D6 | Publicación | Mostrar capturas y audio, y esperar el sí de Karla antes de pasar a `main` | Publicar cada curso al pasar los controles |
+| D7 | Orden de la Fase 5 | Exámenes, casos clínicos, vademécum y evaluaciones del Aula | Otro orden |
 
 ---
 
@@ -28,6 +29,8 @@ Que **cada clase de cada curso** del Aula quede así:
 3. Con citas numeradas en normas Vancouver dentro del texto y la lista de referencias al final de la clase.
 4. Con un **nivel pedagógico alto**: cada objetivo se enseña, se practica y se comprueba. Aplica también a las clases ya escritas a mano, que se mejoran, no solo se citan.
 5. Con un botón **«Escuchar la clase»** que la reproduce con voz de ElevenLabs.
+
+Además, los exámenes, los casos clínicos, el vademécum y las evaluaciones del Aula se rediseñan para que se vean y se sientan como un solo producto: limpio, ordenado, moderno y fácil de usar.
 
 Trabajas curso por curso y clase por clase. No pasas al siguiente curso hasta que el actual cumple todos los criterios de aceptación.
 
@@ -256,9 +259,90 @@ Ningún texto garantiza que alguien aprenda: se demuestra con resultados y se co
 
 ---
 
+## Fase 5. Exámenes, casos clínicos, vademécum y evaluaciones
+
+### Diagnóstico de partida (medido el 21-dic-2026 a 390 y 1366 px)
+
+Los tres usan estilos distintos: el examen usa Tailwind; los casos, `casos-clinicos.css`; el vademécum, `vademecum-visual.css`. Cambian el ancho, el peso de los títulos, las tarjetas y la forma de responder.
+
+| Superficie | Contenido | Qué falla hoy |
+|---|---|---|
+| `/examenes` | 23 exámenes, 230 preguntas | Sin buscador ni filtros. Más de la mitad de los textos miden menos de 13 px. El botón principal dice «Ver cursos gratis», aunque los cursos son pagos |
+| `/examenes/:slug` | 10 preguntas por examen | Todas las preguntas en una página de 12.400 px en celular. No guarda el avance. En celular hay que bajar mucho para llegar a la primera pregunta |
+| `/casos-clinicos` | 66 casos, 660 preguntas | 21.800 px de alto en celular. Los filtros ocupan seis filas. Los datos de las tarjetas se parten en dos líneas |
+| `/casos-clinicos/:slug` | Modo estudio y modo parcial | Es la mejor base. La promoción del curso aparece antes de practicar |
+| `/vademecum` | 152 medicamentos en 15 grupos | **No tiene buscador.** 30.300 px de alto en celular |
+| `/vademecum/:slug` | Monografía con índice y citas | 19.800 px en celular, donde el índice no acompaña la lectura. Lo urgente para la consulta está repartido |
+| Aula: quiz, evaluación y actividad | `src/aula/pages/curso/` | Otra forma de preguntar y de dar retroalimentación |
+
+**Las preguntas se pueden adivinar.** La correcta es la opción más larga, o empata, en 195 de las 230 preguntas de examen (85 %) y en 364 de las 413 de selección en los casos (88 %). En los exámenes, además, la correcta es A o B en 217 de 230 y las opciones no se barajan. Un diseño bonito no arregla esto: hay que reescribir las opciones.
+
+### 5.1 Base común
+
+Antes de rediseñar pantallas, crea en `src/components/estudio/` las piezas que comparten todas: encabezado de página, buscador con filtros, tarjeta de catálogo, pregunta, opción, retroalimentación, barra de avance, resultado, tabla, ficha de datos, alerta clínica y lista de referencias. Usa las variables de `src/styles/edvanta-ds.css` y sigue `docs/PROMPT-MAESTRO-DISENO.md`.
+
+- **Texto:** 16 o 17 px para leer y nunca menos de 13. Peso 400 para leer; la negrilla solo jerarquiza. Líneas de 60 a 75 caracteres.
+- **Orden:** una acción principal por pantalla. Espacios en múltiplos de 8 px. Pocos bordes y sombras.
+- **Color:** con significado estable. El estado nunca depende solo del color: lleva icono y texto.
+- **Celular primero:** áreas táctiles de 44 px, acción principal al alcance del pulgar y filtros en una fila deslizable o un panel.
+- **Estados completos:** cargando, vacío, sin resultados, error y sin conexión, cada uno con un texto que diga qué hacer.
+- **Movimiento:** breve y con propósito; se apaga con `prefers-reduced-motion`.
+- **Estilos aislados:** las reglas de una sección no pueden cambiar el encabezado ni el pie del sitio.
+
+### 5.2 Exámenes
+
+- **Catálogo:** buscador, filtros por tema y nivel, y «Continuar» si quedó un intento a medias.
+- **Inicio:** en la primera pantalla, qué evalúa, cuánto dura y el botón para empezar. La introducción larga va plegada o al final.
+- **Modos:** estudio (explicación al responder), simulacro (con tiempo y corrección al final) y el modo en grupos que ya existe.
+- **Durante:** una pregunta a la vez, navegador de preguntas, marcar para revisar, atajos de teclado y avance guardado en el dispositivo. Antes de entregar, avisa cuáles faltan.
+- **Resultado:** nota, aciertos por tema, qué repasar con enlaces a la clase o la monografía, y repetir solo las falladas. La promoción del curso va después.
+- **Preguntas:** baraja las opciones de forma estable por intento.
+
+### 5.3 Casos clínicos
+
+- Conserva la mecánica de `src/lib/casosClinicos/motor.js`, el progreso guardado y los dos modos.
+- El caso se lee como una historia clínica breve: motivo, antecedentes, medicamentos, signos vitales y laboratorio con unidad y valor de referencia **citado**. Lo alterado se señala con icono y texto.
+- En celular, el caso queda disponible en un panel mientras se responde. En escritorio, va fijo al lado.
+- La retroalimentación explica el razonamiento: qué dato del caso decide, por qué las otras opciones no sirven y qué haría el químico farmacéutico.
+- Cierra con el plan de atención farmacéutica y las perlas del caso. La promoción va al final.
+
+### 5.4 Vademécum
+
+- **Portada:** el buscador es lo principal. Encuentra por nombre, marca, clase, ATC e indicación, tolera tildes y errores de escritura y se maneja con teclado. Debajo, índice alfabético y grupos; las listas largas se pliegan.
+- **Monografía:** arriba, una ficha de consulta rápida con indicación, dosis habitual, ajuste renal y hepático, contraindicaciones, interacciones graves, embarazo y lactancia, y qué vigilar. Todo sale de la monografía, con su cita; si falta un dato, dice «Sin dato en la fuente».
+- El orden sigue la consulta real: primero uso y seguridad, después farmacología y evidencia. No cambies los `id` de las secciones, porque hay enlaces a ellas.
+- Índice fijo en escritorio y botón «Ir a…» en celular, con la sección actual marcada.
+- Las interacciones y las reacciones adversas se muestran en tablas por gravedad o frecuencia, solo si la fuente las clasifica así.
+- Citas que se abren sin perder el lugar, impresión limpia y enlaces al examen, al caso y a la clase del tema.
+
+### 5.5 Evaluaciones del Aula
+
+Lleva las mismas piezas a `QuizCurso.jsx`, `EvaluacionCurso.jsx` y `ActividadCurso.jsx`. No cambies notas, intentos, entregas ni certificados. El navegador nunca recibe las respuestas correctas antes de enviar.
+
+### 5.6 Redacción
+
+- Revisa todas las preguntas, explicaciones, casos y monografías con las reglas de «Cómo se escribe» y las de fuentes.
+- **Enunciados:** una sola idea, con los datos necesarios y sin dobles negaciones. Que pidan decidir o interpretar, no solo recordar una definición.
+- **Opciones:** de largo y estructura parecidos, todas creíbles para quien no domina el tema. Fuera las absurdas y los «todas las anteriores».
+- Meta medible: la correcta es la más larga en 35 % o menos de las preguntas, y ninguna posición concentra más de 35 % en los exámenes. Agrega una prueba que lo controle.
+- Cada explicación cita una fuente concreta en Vancouver. Diez preguntas con la misma referencia general no bastan.
+- Todo cambio clínico requiere que Karla lo revise. Entrégale una tabla de antes y después, y no mantengas la fecha de una revisión anterior sobre un texto que ella no ha leído.
+
+### 5.7 Cómo se trabaja
+
+1. Diseña una pantalla de cada tipo y muestra a Karla capturas de antes y después a 390 y 1366 px. Espera su aprobación.
+2. Aplica el diseño a una superficie completa antes de pasar a la siguiente, en el orden de D7.
+3. Prueba con teclado, lector de pantalla y zoom del 200 %. Recorre cada flujo de principio a fin, incluidos los errores.
+4. Conserva direcciones, datos estructurados, HTML prerenderizado, eventos de analítica y reglas de indexación. Si agregas secciones a la página, inclúyelas también en el prerender.
+5. Corre las pruebas de exámenes, casos y vademécum, y el build.
+
+**Criterios de salida:** las piezas son las mismas en las cuatro superficies; ningún texto de lectura baja de 13 px; no hay desborde a 390, 768 ni 1366 px; contraste AA; se encuentra un medicamento en dos pasos; se empieza un examen desde la primera pantalla, y se cumplen las metas de 5.6.
+
+---
+
 ## Criterios de aceptación
 
-Un curso está terminado cuando **todas** sus clases cumplen esto:
+Para las clases. Un curso está terminado cuando **todas** sus clases cumplen esto:
 
 - [ ] La lectura es propia, completa y pasa el control automático.
 - [ ] Obtiene 14 de 16 o más en la rúbrica pedagógica, sin ceros, y cada objetivo tiene su comprobación.
@@ -273,4 +357,4 @@ Un curso está terminado cuando **todas** sus clases cumplen esto:
 
 ## Al terminar cada sesión
 
-Responde en pocas líneas: qué clases quedaron terminadas, qué falló o falta verificar, cuántos caracteres de voz se gastaron, qué debe decidir Karla y cuál es el siguiente paso. Si algo no se hizo o no se probó, dilo.
+Responde en pocas líneas: qué clases o pantallas quedaron terminadas, qué falló o falta verificar, cuántos caracteres de voz se gastaron, qué debe decidir Karla y cuál es el siguiente paso. Si algo no se hizo o no se probó, dilo.

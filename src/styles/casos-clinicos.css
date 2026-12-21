@@ -28,8 +28,8 @@
   font-family: 'Inter', system-ui, sans-serif;
 }
 .cc * { box-sizing: border-box; }
-.cc a { color: var(--cc-azul); }
-.cc h1, .cc h2, .cc h3 { font-family: 'Manrope', 'Inter', sans-serif; color: var(--cc-azul-hondo); }
+:where(.cc) a { color: var(--cc-azul); }
+:where(.cc) :is(h1, h2, h3) { font-family: 'Manrope', 'Inter', sans-serif; color: var(--cc-azul-hondo); }
 .cc-contenedor { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
 
 /* ── Héroe ── */
