@@ -1,0 +1,10 @@
+/herramientas
+/herramientas/analizador-ats-de-hoja-de-vida
+/herramientas/banco-de-vacantes-farmaceuticas
+/herramientas/creador-de-hoja-de-vida
+/herramientas/emprendimiento-farmaceutico
+/herramientas/guia-para-mejorar-linkedin
+/herramientas/orientacion-vocacional
+/herramientas/perfil-profesional-para-empresas
+/herramientas/plantillas-de-correo-para-recursos-humanos
+/herramientas/practicas-farmaceuticas

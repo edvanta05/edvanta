@@ -686,6 +686,11 @@ export function crearRutasPublicas({ db, sitio = '', obtenerPlantilla = async ()
            FROM courses c JOIN public_slugs s ON s.entity = 'curado' AND s.entity_id = c.id AND s.is_current
           WHERE c.active = TRUE
          UNION ALL
+         -- /cursos-gratis/<código del proveedor> (los enlaces viejos de Edutin)
+         SELECT 'curado', c.id, c.title, '/cursos-gratis/' || lower(c.provider_course_id), '/' || s.slug
+           FROM courses c JOIN public_slugs s ON s.entity = 'curado' AND s.entity_id = c.id AND s.is_current
+          WHERE c.active = TRUE AND c.provider_course_id ~* '^[a-z0-9_-]+$'
+         UNION ALL
          SELECT h.entity, h.entity_id, NULL, '/' || h.slug, '/' || v.slug
            FROM public_slugs h JOIN public_slugs v ON v.entity = h.entity AND v.entity_id = h.entity_id AND v.is_current
           WHERE NOT h.is_current

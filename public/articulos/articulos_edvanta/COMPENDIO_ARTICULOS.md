@@ -11,7 +11,7 @@ Este archivo reúne los nueve artículos preparados para publicación en Edvanta
 <!-- ARTÍCULO 1: como-tomar-levotiroxina-correctamente.md -->
 
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Feliz Sin Tiroides](/articulos/feliz-sin-tiroides) > Cómo tomar levotiroxina correctamente
+**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Feliz Sin Tiroides](/articulos/categoria/feliz-sin-tiroides) > Cómo tomar levotiroxina correctamente
 
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
@@ -297,7 +297,7 @@ Guarda esta lista antes de tu próxima consulta:
 <!-- ARTÍCULO 2: vivir-sin-tiroides.md -->
 
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Feliz Sin Tiroides](/articulos/feliz-sin-tiroides) > Vivir sin tiroides
+**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Feliz Sin Tiroides](/articulos/categoria/feliz-sin-tiroides) > Vivir sin tiroides
 
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
@@ -588,7 +588,7 @@ El autocuidado más útil no es perseguir cada síntoma con cambios de dosis. Es
 <!-- ARTÍCULO 3: alimentos-suplementos-levotiroxina.md -->
 
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Feliz Sin Tiroides](/articulos/feliz-sin-tiroides) > Alimentos y suplementos que interfieren con levotiroxina
+**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Feliz Sin Tiroides](/articulos/categoria/feliz-sin-tiroides) > Alimentos y suplementos que interfieren con levotiroxina
 
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  

@@ -8,8 +8,8 @@ category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-07"
-date_modified: "2026-10-28"
-reading_time: "11 minutos"
+date_modified: "2026-12-13"
+reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/alimentos-suplementos-levotiroxina.webp"
 image_alt: "Levotiroxina separada de café, suplemento de calcio, hierro y alimentos ricos en fibra"
 og_title: "Alimentos y suplementos que interfieren con levotiroxina"
@@ -19,13 +19,13 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Feliz Sin Tiroides](/articulos/feliz-sin-tiroides) > Alimentos y suplementos que interfieren con levotiroxina
+**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Feliz Sin Tiroides](/articulos/categoria/feliz-sin-tiroides) > Alimentos y suplementos que interfieren con levotiroxina
 
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
 **Publicación:** 7 de julio de 2026  
-**Última actualización:** 7 de julio de 2026  
-**Tiempo de lectura:** 11 minutos
+**Última actualización:** 13 de diciembre de 2026  
+**Tiempo de lectura:** 12 minutos
 
 ![Levotiroxina separada de café, suplemento de calcio, hierro y alimentos ricos en fibra](/images/articulos/alimentos-suplementos-levotiroxina.webp)
 
@@ -34,6 +34,15 @@ robots: "index, follow"
 Calcio, hierro, café, soya, fibra y algunos productos gastrointestinales pueden reducir o volver más variable la absorción de levotiroxina. Esto no significa que deban eliminarse de la alimentación. La estrategia habitual consiste en **separarlos de la dosis, mantener hábitos estables y controlar la función tiroidea cuando se introducen cambios importantes**.
 
 > **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración médica o farmacéutica. No modifiques la dosis ni suspendas tus medicamentos sin indicación profesional.
+
+## En resumen
+
+- **Toma la levotiroxina solo con agua:** la ficha técnica indica tomarla en ayunas, media hora antes del desayuno [11].
+- **Calcio, hierro, fibra y multivitamínicos:** la ATA aconseja no tomarlos dentro de las 4 horas cercanas a la hormona tiroidea [3]. La ficha técnica de Eutirox pide, como mínimo, tomar la levotiroxina 2 horas antes del hierro, el calcio o los antiácidos con aluminio [11].
+- **Café:** reduce la absorción si se toma junto con la pastilla [5][6]. La ATA aconseja no comer ni beber nada, ni siquiera café negro, durante una hora [3].
+- **Soya, omeprazol y orlistat** también pueden disminuir la absorción; la ficha técnica pide vigilar la función tiroidea [11].
+- **Biotina:** no bloquea la absorción, pero puede alterar los resultados de TSH y T4 [10].
+- **La clave es la constancia:** mismo horario y mismas condiciones todos los días.
 
 ## Tabla de contenido
 
@@ -88,7 +97,7 @@ Se encuentra en:
 - suplementos prenatales;
 - productos combinados con vitamina D.
 
-La ATA aconseja evitar calcio dentro de las cuatro horas cercanas a la hormona tiroidea en su orientación posoperatoria [3]. La ficha técnica o el equipo de salud puede establecer una separación concreta diferente.
+En su guía posoperatoria, la ATA (American Thyroid Association) aconseja no tomar calcio, hierro, fibra ni multivitamínicos dentro de las 4 horas cercanas a la hormona tiroidea [3]. La ficha técnica de Eutirox establece un mínimo: tomar la levotiroxina al menos 2 horas antes de los medicamentos con hierro, sales de calcio o aluminio [11]. Tu médico te dirá qué intervalo seguir.
 
 ### ¿La leche también cuenta?
 
@@ -190,11 +199,11 @@ No cuentan con el mismo grado de evidencia de interferencia directa que calcio o
 
 ### Inhibidores de la bomba de protones
 
-Omeprazol y otros medicamentos que reducen la acidez gástrica pueden afectar la disolución o la necesidad de dosis en algunas personas, especialmente con determinadas formulaciones. No deben suspenderse por cuenta propia. Si se inician o retiran, puede ser apropiado vigilar la función tiroidea [4].
+Omeprazol y los demás inhibidores de la bomba de protones pueden reducir la absorción de la levotiroxina, porque aumentan el pH del estómago. La ficha técnica recomienda vigilar la función tiroidea durante el tratamiento conjunto y también al suspenderlos; puede ser necesario aumentar la dosis [11]. No los suspendas por tu cuenta.
 
 ### Orlistat
 
-La EMA ha incorporado advertencias sobre la posible interacción entre orlistat y levotiroxina. Puede requerirse separación y vigilancia de TSH [9].
+Según las fichas técnicas de Eutirox y de Xenical, tomar orlistat con levotiroxina puede producir hipotiroidismo o un peor control del hipotiroidismo, quizá por menor absorción de la levotiroxina [9][11]. Si empiezas orlistat, avisa a tu médico para controlar la TSH. Lee más en [orlistat para bajar de peso](/articulos/orlistat-para-bajar-de-peso).
 
 ## Biotina y pruebas de laboratorio
 
@@ -258,11 +267,20 @@ Antes de iniciar un producto, responde:
 - ¿Cuándo se repetirá la TSH si el cambio es relevante?
 - ¿Puede duplicar otro suplemento?
 
+## Cuándo consultar
+
+Habla con tu médico o químico farmacéutico si:
+
+- Tu TSH cambió sin que se haya modificado tu dosis.
+- Vas a empezar o suspender calcio, hierro, omeprazol, orlistat o un suplemento de fibra o de soya.
+- Tomas biotina y tienes un análisis de tiroides próximo.
+- Notas cansancio, frío o estreñimiento nuevos, o palpitaciones y nerviosismo.
+
 ## Preguntas frecuentes
 
 ### ¿Cuántas horas debo separar el calcio?
 
-La ATA menciona cuatro horas en su material posoperatorio, pero debe respetarse la ficha técnica y la indicación individual [3].
+La ATA aconseja 4 horas en su guía posoperatoria [3]. La ficha técnica de Eutirox fija un mínimo de 2 horas entre la levotiroxina y el calcio [11]. Sigue el intervalo que te indique tu médico y mantenlo igual todos los días.
 
 ### ¿Puedo tomar vitamina D junto con la levotiroxina?
 
@@ -290,7 +308,7 @@ Las interacciones con levotiroxina se manejan mejor con organización que con pr
 
 Antes de aumentar la dosis ante una TSH elevada, conviene revisar cómo se toma el medicamento, qué suplementos se usan y si hubo cambios de dieta o formulación. Esta revisión puede evitar ajustes innecesarios y mejorar la seguridad.
 
-**CTA:** Amplía tu educación terapéutica con la colección <a href="https://go.hotmart.com/C99303085S?dp=1" target="_blank" rel="noopener noreferrer">Sana tu Tiroides desde 0</a> y utiliza la lista de verificación de este artículo para organizar tus productos antes de la consulta.
+Si quieres profundizar, la colección [Sana tu Tiroides desde 0](https://go.hotmart.com/C99303085S?dp=1) amplía esta educación terapéutica. Usa también la lista de verificación de este artículo para organizar tus productos antes de la consulta. Encuentra más guías en la [página de Feliz Sin Tiroides](/feliz-sin-tiroides).
 
 ## Artículos relacionados
 
@@ -298,15 +316,16 @@ Antes de aumentar la dosis ante una TSH elevada, conviene revisar cómo se toma 
 - [Vivir sin tiroides después de una tiroidectomía](/articulos/vivir-sin-tiroides)
 - [Todos los artículos](/articulos)
 
-## Referencias
+## Fuentes
 
-1. Liu H, et al. Medications and Food Interfering with the Bioavailability of Levothyroxine: A Systematic Review. 2023. <a href="https://pubmed.ncbi.nlm.nih.gov/37384019/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/37384019/</a>
-2. American Thyroid Association. Effects of calcium supplements on levothyroxine absorption. <a href="https://www.thyroid.org/patient-thyroid-information/ct-for-patients/vol-6-issue-11/vol-6-issue-11-p-4/" target="_blank" rel="noopener noreferrer">Artículo ATA</a>
-3. American Thyroid Association. Post Operative Expectations. <a href="https://www.thyroid.org/post-operative-expectations/" target="_blank" rel="noopener noreferrer">https://www.thyroid.org/post-operative-expectations/</a>
-4. Liwanpo L, Hershman JM. Conditions and drugs interfering with thyroxine absorption. *Best Pract Res Clin Endocrinol Metab*. 2009. <a href="https://pubmed.ncbi.nlm.nih.gov/19942153/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/19942153/</a>
-5. American Thyroid Association. Coffee interferes with intestinal absorption of levothyroxine. <a href="https://www.thyroid.org/patient-thyroid-information/ct-for-patients/vol-1-issue-1/vol-1-issue-1-p-21/" target="_blank" rel="noopener noreferrer">Artículo ATA</a>
-6. Wiesner A, et al. Levothyroxine Interactions with Food and Dietary Supplements: A Systematic Review. *Pharmaceuticals*. 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/33801406/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/33801406/</a>
-7. Bell DS, Ovalle F. Use of soy protein supplement and resultant need for increased dose of levothyroxine. 2001. <a href="https://pubmed.ncbi.nlm.nih.gov/11421567/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/11421567/</a>
-8. Liel Y, et al. Evidence for a clinically important adverse effect of fiber-enriched diet on the bioavailability of levothyroxine. 1996. <a href="https://pubmed.ncbi.nlm.nih.gov/8636317/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/8636317/</a>
-9. European Medicines Agency. Levothyroxine and orlistat: amendments to product information. 2022. <a href="https://www.ema.europa.eu/en/documents/psusa/levothyroxine-cmdh-scientific-conclusions-and-grounds-variation-amendments-product-information-and-timetable-implementation-psusa00001860202201_en.pdf" target="_blank" rel="noopener noreferrer">Documento EMA</a>
-10. Samarasinghe S, et al. Biotin Interference with Routine Clinical Immunoassays. 2017. <a href="https://pubmed.ncbi.nlm.nih.gov/28534685/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/28534685/</a>
+1. Liu H, et al. Medications and Food Interfering with the Bioavailability of Levothyroxine: A Systematic Review. *Ther Clin Risk Manag*. 2023. [PubMed 37384019](https://pubmed.ncbi.nlm.nih.gov/37384019/)
+2. American Thyroid Association. Effects of calcium supplements on levothyroxine absorption. *Clinical Thyroidology for the Public*, vol. 6, n.º 11. [thyroid.org](https://www.thyroid.org/patient-thyroid-information/ct-for-patients/vol-6-issue-11/vol-6-issue-11-p-4/)
+3. American Thyroid Association. Post Operative Expectations. Consultado el 13 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/post-operative-expectations/)
+4. Liwanpo L, Hershman JM. Conditions and drugs interfering with thyroxine absorption. *Best Pract Res Clin Endocrinol Metab*. 2009. [PubMed 19942153](https://pubmed.ncbi.nlm.nih.gov/19942153/)
+5. American Thyroid Association. Coffee interferes with intestinal absorption of levothyroxine. *Clinical Thyroidology for the Public*, vol. 1, n.º 1. [thyroid.org](https://www.thyroid.org/patient-thyroid-information/ct-for-patients/vol-1-issue-1/vol-1-issue-1-p-21/)
+6. Wiesner A, et al. Levothyroxine Interactions with Food and Dietary Supplements: A Systematic Review. *Pharmaceuticals (Basel)*. 2021. [PubMed 33801406](https://pubmed.ncbi.nlm.nih.gov/33801406/)
+7. Bell DS, Ovalle F. Use of soy protein supplement and resultant need for increased dose of levothyroxine. *Endocr Pract*. 2001. [PubMed 11421567](https://pubmed.ncbi.nlm.nih.gov/11421567/)
+8. Liel Y, et al. Evidence for a clinically important adverse effect of fiber-enriched diet on the bioavailability of levothyroxine in adult hypothyroid patients. *J Clin Endocrinol Metab*. 1996. [PubMed 8636317](https://pubmed.ncbi.nlm.nih.gov/8636317/)
+9. AEMPS (CIMA). Ficha técnica de Xenical 120 mg cápsulas duras, secciones 4.4 y 4.5. Consultada el 13 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/98071003/FT_98071003.html)
+10. Samarasinghe S, et al. Biotin interference with routine clinical immunoassays: understand the causes and mitigate the risks. *Endocr Pract*. 2017. [PubMed 28534685](https://pubmed.ncbi.nlm.nih.gov/28534685/)
+11. AEMPS (CIMA). Ficha técnica de Eutirox 100 microgramos comprimidos, secciones 4.2 y 4.5. Consultada el 13 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)

@@ -675,6 +675,57 @@ const LIMPIADOS_POR_KARLA_2026_12_08 = [
   'trimetoprim-sulfametoxazol-para-que-sirve',
 ];
 
+/**
+ * 12 de diciembre de 2026: Karla aprobó por escrito («Revisado y aprobado»)
+ * los lotes 1 y 2 de artículos redactados a fondo, después de ver las
+ * afirmaciones con su fuente: ficha técnica y prospecto de Eutirox (AEMPS,
+ * CIMA), MedlinePlus en español (levotiroxina), American Thyroid Association
+ * (Thyroid Hormone Treatment y Thyroid Function Tests) y Punto Azul.
+ * Reemplaza la fecha de su revisión anterior (9-nov).
+ */
+const KARLA_2026_12_12 = { ...KARLA_2026_11_09, reviewedAt: '2026-12-12' };
+
+const REVISADOS_POR_KARLA_2026_12_12 = [
+  'levotiroxina-hierro-calcio',
+  'olvide-tomar-levotiroxina',
+  'levotiroxina-y-antiacidos',
+  'como-guardar-levotiroxina',
+  'tsh-y-t4-libre',
+  // Lote 2, aprobado el mismo día («Sí, apruebo») con sus fuentes: NIDDK
+  // (gastritis, dispepsia y estreñimiento) y ATA (Hypothyroidism, CAM,
+  // Thyroid Surgery y Post Operative Expectations).
+  'dieta-para-la-gastritis',
+  'alimentacion-e-hipotiroidismo',
+  'fibra-y-estrenimiento-hipotiroidismo',
+  'cansancio-despues-de-tiroidectomia',
+  // Lote 3, aprobado el mismo día («Sí, apruebo») con sus fuentes: EMA y CUM
+  // (Deanxit), INVIMA e ICH (CTD), FDA e INVIMA (Rx7), NIDDK, ATA y CIMA
+  // (estreñimiento), Mayo Clinic y NIAMS (ácido úrico), ATA, CIMA y NHLBI
+  // (insomnio). También aprobó las 3 noticias del lote (Deanxit, CTD y Rx7),
+  // que no van en este registro porque no son artículos de salud.
+  'estrenimiento-e-hipotiroidismo',
+  'dieta-para-el-acido-urico',
+  'insomnio-y-tiroides',
+];
+
+/**
+ * 13 de diciembre de 2026: Karla aprobó por escrito («Sí, apruebo») el lote 4
+ * y los cambios en té verde y alimentos con levotiroxina, después de ver las
+ * afirmaciones con su fuente: AAD, ATA y CIMA (caída del cabello); ficha de
+ * Xenical en CIMA y CUM (orlistat); NCCIH, FDA, ficha de Eutirox y PubMed (té
+ * verde); ATA y fichas de Eutirox y Xenical (alimentos y suplementos).
+ * También aprobó las 3 noticias del lote (Foundayo, pritelivir y Dialux), que
+ * no van en este registro porque no son artículos de salud.
+ */
+const KARLA_2026_12_13 = { ...KARLA_2026_11_09, reviewedAt: '2026-12-13' };
+
+const REVISADOS_POR_KARLA_2026_12_13 = [
+  'caida-del-cabello-despues-de-tiroidectomia',
+  'orlistat-para-bajar-de-peso',
+  'te-verde-tiroides-beneficios-precauciones',
+  'alimentos-suplementos-levotiroxina',
+];
+
 export const REVISION_CLINICA = Object.fromEntries([
   ...REVISADOS_POR_KARLA_2026_11_09.map((slug) => [slug, KARLA_2026_11_09]),
   ...REVISADOS_POR_KARLA_2026_11_12.map((slug) => [slug, KARLA_2026_11_12]),
@@ -690,6 +741,8 @@ export const REVISION_CLINICA = Object.fromEntries([
   ...REVISADOS_POR_KARLA_2026_12_06.map((slug) => [slug, KARLA_2026_12_06]),
   ...REVISADOS_POR_KARLA_2026_12_07.map((slug) => [slug, KARLA_2026_12_07]),
   ...LIMPIADOS_POR_KARLA_2026_12_08.map((slug) => [slug, KARLA_2026_12_08]),
+  ...REVISADOS_POR_KARLA_2026_12_12.map((slug) => [slug, KARLA_2026_12_12]),
+  ...REVISADOS_POR_KARLA_2026_12_13.map((slug) => [slug, KARLA_2026_12_13]),
 ]);
 
 /**

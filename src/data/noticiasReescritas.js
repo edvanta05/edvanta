@@ -81,11 +81,11 @@ export const NOTICIAS_REESCRITAS = {
   'invima-advierte-que-dialux-se-comercializa-ilegalmente-como-suplemento': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-invima/invima-advierte-que-dialux-se-comercializa-ilegalmente-como-suplemento.md',
-    updated: '2026-11-09',
-    readingTime: '2 min',
+    updated: '2026-12-12',
+    readingTime: '8 min',
     seoTitle: 'Dialux para el azúcar no tiene registro: alerta del INVIMA',
-    seoDescription: 'Alerta 357-2026: Dialux se vende como suplemento para controlar el azúcar sin registro sanitario. Por qué es un riesgo para las personas con diabetes.',
-    description: 'Alerta 357-2026: Dialux se vende como suplemento para controlar el azúcar sin registro sanitario. Por qué es un riesgo para las personas con diabetes.',
+    seoDescription: 'Alerta 357-2026: Dialux se vende como suplemento para controlar el azúcar sin registro sanitario. Qué dice la norma, riesgos y qué hacer si lo usas.',
+    description: 'Alerta 357-2026: Dialux se vende como suplemento para controlar el azúcar sin registro sanitario. Qué dice la norma, riesgos y qué hacer si lo usas.',
     autor: 'Equipo editorial de Edvanta'
   },
   'invima-alerta-sobre-flexacil-ultra-6-ch-en-capsulas': {
@@ -163,11 +163,11 @@ export const NOTICIAS_REESCRITAS = {
   'invima-precisa-la-implementacion-del-ctd-para-medicamentos-quimicos-y-biologicos': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-invima/invima-precisa-la-implementacion-del-ctd-para-medicamentos-quimicos-y-biologicos.md',
-    updated: '2026-11-09',
-    readingTime: '2 min',
+    updated: '2026-12-12',
+    readingTime: '8 min',
     seoTitle: 'Formato CTD en el INVIMA: ruta para químicos y biológicos',
-    seoDescription: 'El INVIMA implementará el CTD de forma gradual (Circular 1000-017-2026), con mesas por módulo antes de hacerlo obligatorio. Qué hacer desde ya.',
-    description: 'El INVIMA implementará el CTD de forma gradual (Circular 1000-017-2026), con mesas por módulo antes de hacerlo obligatorio. Qué hacer desde ya.',
+    seoDescription: 'El INVIMA implementará el CTD de forma gradual (Circular 1000-017-2026): qué cambió en la Oficina Virtual, los 5 módulos del ICH y cómo prepararse.',
+    description: 'El INVIMA implementará el CTD de forma gradual (Circular 1000-017-2026): qué cambió en la Oficina Virtual, los 5 módulos del ICH y cómo prepararse.',
     autor: 'Equipo editorial de Edvanta'
   },
   'invima-abre-consulta-para-actualizar-su-comision-revisora': {
@@ -215,11 +215,11 @@ export const NOTICIAS_REESCRITAS = {
   'chmp-recomienda-foundayo-orforglipron-oral-para-obesidad-y-diabetes-tipo-2': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/chmp-recomienda-foundayo-orforglipron-oral-para-obesidad-y-diabetes-tipo-2.md',
-    updated: '2026-11-09',
-    readingTime: '2 min',
+    updated: '2026-12-12',
+    readingTime: '8 min',
     seoTitle: 'Foundayo (orforglipron): la EMA recomienda el GLP-1 oral',
-    seoDescription: 'La EMA recomendó autorizar Foundayo, un GLP-1 en tableta diaria para el control del peso y la diabetes tipo 2. Resultados de los estudios y precauciones.',
-    description: 'La EMA recomendó autorizar Foundayo, un GLP-1 en tableta diaria para el control del peso y la diabetes tipo 2. Resultados de los estudios y precauciones.',
+    seoDescription: 'La EMA recomendó Foundayo (orforglipron), un GLP-1 en tableta diaria para peso y diabetes tipo 2. Resultados, efectos adversos y su estado en Colombia.',
+    description: 'La EMA recomendó Foundayo (orforglipron), un GLP-1 en tableta diaria para peso y diabetes tipo 2. Resultados, efectos adversos y su estado en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-incauta-plumas-falsificadas-para-perdida-de-peso-valoradas-en-dos-millones-de-libras': {
@@ -296,11 +296,11 @@ export const NOTICIAS_REESCRITAS = {
   'fda-detecta-diclofenaco-y-dexametasona-no-declarados-en-rx7-articulaciones': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/fda-detecta-diclofenaco-y-dexametasona-no-declarados-en-rx7-articulaciones.md',
-    updated: '2026-11-09',
-    readingTime: '2 min',
+    updated: '2026-12-12',
+    readingTime: '8 min',
     seoTitle: 'RX7 Articulaciones tiene diclofenaco y dexametasona ocultos',
-    seoDescription: 'La FDA encontró diclofenaco y dexametasona no declarados en RX7 Articulaciones, vendido para el dolor articular. Riesgos y cómo suspenderlo.',
-    description: 'La FDA encontró diclofenaco y dexametasona no declarados en RX7 Articulaciones, vendido para el dolor articular. Riesgos y cómo suspenderlo.',
+    seoDescription: 'La FDA halló diclofenaco y dexametasona ocultos en RX7 Articulaciones. Riesgos, cómo suspenderlo y las 19 alertas de 2026 sobre productos para el dolor.',
+    description: 'La FDA halló diclofenaco y dexametasona ocultos en RX7 Articulaciones. Riesgos, cómo suspenderlo y las 19 alertas de 2026 sobre productos para el dolor.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-desmiente-que-la-ivermectina-cure-el-cancer': {
@@ -326,11 +326,11 @@ export const NOTICIAS_REESCRITAS = {
   'prac-inicia-revision-de-deanxit-por-efectos-neurologicos-y-psiquiatricos': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/prac-inicia-revision-de-deanxit-por-efectos-neurologicos-y-psiquiatricos.md',
-    updated: '2026-11-09',
-    readingTime: '2 min',
+    updated: '2026-12-12',
+    readingTime: '8 min',
     seoTitle: 'Deanxit en revisión en Europa por efectos neurológicos',
-    seoDescription: 'El PRAC revisa Deanxit (flupentixol y melitraceno) por reportes de temblores, rigidez y problemas de memoria. Qué hacer si lo toma.',
-    description: 'El PRAC revisa Deanxit (flupentixol y melitraceno) por reportes de temblores, rigidez y problemas de memoria. Qué hacer si lo toma.',
+    seoDescription: 'El PRAC revisa Deanxit (flupentixol y melitraceno) por temblores, rigidez y problemas de memoria. Estado al 12-dic, qué pasa en Colombia y qué hacer.',
+    description: 'El PRAC revisa Deanxit (flupentixol y melitraceno) por temblores, rigidez y problemas de memoria. Estado al 12-dic, qué pasa en Colombia y qué hacer.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-publica-plan-para-implementar-ich-e8-r1-e-ich-e6-r3': {
@@ -393,11 +393,11 @@ export const NOTICIAS_REESCRITAS = {
   'fda-aprueba-pritelivir-para-lesiones-por-herpes-simple-resistente': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/fda-aprueba-pritelivir-para-lesiones-por-herpes-simple-resistente.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
+    updated: '2026-12-12',
+    readingTime: '8 min',
     seoTitle: 'Pritelivir (Hovilpri): para qué sirve y aprobación FDA',
-    seoDescription: 'La FDA aprobó el pritelivir para herpes simple que no responde al aciclovir en adultos inmunocomprometidos. Para qué sirve, evidencia y Colombia.',
-    description: 'La FDA aprobó el pritelivir para herpes simple que no responde al aciclovir en adultos inmunocomprometidos. Para qué sirve, evidencia y Colombia.',
+    seoDescription: 'La FDA aprobó el pritelivir (Hovilpri) para herpes simple que no responde al aciclovir en inmunocomprometidos. Evidencia, dosis, interacciones y Colombia.',
+    description: 'La FDA aprobó el pritelivir (Hovilpri) para herpes simple que no responde al aciclovir en inmunocomprometidos. Evidencia, dosis, interacciones y Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-detecta-tres-farmacos-no-declarados-en-ort-flx': {

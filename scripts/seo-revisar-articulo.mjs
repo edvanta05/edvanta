@@ -74,12 +74,19 @@ function tejas(texto, n = 5) {
   for (let i = 0; i + n <= t.length; i++) s.add(t.slice(i, i + n).join(' '));
   return s;
 }
+// noticias-farmaceuticas es el paquete original del 31-oct: cuando una noticia
+// tiene versión reescrita (noticiasReescritas.js) en otra carpeta, la web sirve
+// esa, así que el control de calidad también debe revisar esa.
+const CARPETAS_SUSTITUIDAS = new Set(['noticias-farmaceuticas']);
 function buscarArticulo(slug) {
+  let sustituida = null;
   for (const carpeta of readdirSync(DIR_ART)) {
     const ruta = path.join(DIR_ART, carpeta, `${slug}.md`);
-    if (existsSync(ruta)) return { carpeta, ruta };
+    if (!existsSync(ruta)) continue;
+    if (CARPETAS_SUSTITUIDAS.has(carpeta)) { sustituida ??= { carpeta, ruta }; continue; }
+    return { carpeta, ruta };
   }
-  return null;
+  return sustituida;
 }
 const existeArticulo = (slug) => Boolean(buscarArticulo(slug));
 

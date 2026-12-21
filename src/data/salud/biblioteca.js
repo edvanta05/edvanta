@@ -5,6 +5,7 @@
  * Son resúmenes educativos, sin dosis ni promesas de cura. Se indexan
  * solo después de la revisión clínica (REVISION_BIBLIOTECA).
  */
+import { estaPodada } from '../seo/podaPorRendimiento.js';
 
 const raw = `
 manzanilla|Manzanilla|planta|Se usa tradicionalmente para molestias digestivas leves, nerviosismo y como ayuda para dormir.|Alergia a la familia de las margaritas; puede interactuar con anticoagulantes.|Evidencia limitada y de baja calidad para la mayoría de usos.
@@ -229,7 +230,22 @@ export const REVISION_BIBLIOTECA = Object.fromEntries(
   }]),
 );
 export const articuloRevisado = (slug) => Boolean(REVISION_BIBLIOTECA[slug]);
-export const robotsDeArticuloSalud = (slug) => (articuloRevisado(slug) ? 'index,follow' : 'noindex,follow');
+/**
+ * Fichas de la biblioteca reescritas a mano con contenido propio: las únicas
+ * que se indexan.
+ *
+ * 21-dic-2026 (Search Console, aprobado por Karla): las 200 fichas son de
+ * plantilla, con unas 60 palabras propias («Qué dice la evidencia: Evidencia
+ * sólida.»). Google ya las dejaba en «Rastreada, sin indexar». Siguen
+ * respondiendo y enlazando (noindex,follow) y salen del sitemap. Para
+ * devolver una al índice: reescríbela, pásala por la revisión clínica y
+ * agrega su slug aquí.
+ */
+export const SALUD_REESCRITAS = new Set([]);
+// Poda por rendimiento (12-dic-2026): cero impresiones y ficha delgada → fuera del índice.
+export const robotsDeArticuloSalud = (slug) => (
+  SALUD_REESCRITAS.has(slug) && articuloRevisado(slug) && !estaPodada(`/salud/${slug}`) ? 'index,follow' : 'noindex,follow'
+);
 
 export const CATEGORIAS_SALUD = {
   planta: 'Plantas medicinales',

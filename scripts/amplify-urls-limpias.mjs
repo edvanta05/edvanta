@@ -16,7 +16,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const dist = path.resolve(process.argv[2] || 'dist');
-const especialesRaiz = new Set(['index.html', '404.html', 'inicio.html']);
+const especialesRaiz = new Set(['index.html', '404.html', 'inicio.html', '__aplicacion__.html']);
 const carpetasIgnoradas = new Set(['assets', 'pdfjs']);
 
 let copiadas = 0;

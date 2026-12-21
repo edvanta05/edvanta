@@ -19,7 +19,7 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Feliz Sin Tiroides](/articulos/feliz-sin-tiroides) > Cenas ligeras para hipotiroidismo
+**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Feliz Sin Tiroides](/articulos/categoria/feliz-sin-tiroides) > Cenas ligeras para hipotiroidismo
 
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  

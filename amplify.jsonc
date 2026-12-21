@@ -3,8 +3,14 @@
 // (inicio.html) y los 301 son los "location = ..." de nginx (máximo 100 rutas;
 // Amplify no conserva la query string en una redirección).
 // /api/*: sin la API (sigue en Coolify) responde 404 en vez del index.html.
-// deploy.build: amplify-urls-limpias copia x.html a x/index.html (Amplify no sirve /x desde x.html).
-// spa_fallback: las secciones de la app (aula, fst-app, cuenta…) cargan index.html.
+// deploy.build: prerenderizar-desde-api guarda las fichas de curso y los perfiles
+// (carreras, rutas, competencias) que antes armaba nginx con la API;
+// redirecciones-antiguas escribe un HTML de redirección por cada dirección antigua (/api/direcciones);
+// amplify-urls-limpias copia x.html a x/index.html (Amplify no sirve /x desde x.html).
+// spa_fallback: las secciones de la app (aula, fst-app, cuenta…) cargan __aplicacion__.html,
+// copia de index.html con noindex y sin canonical: una dirección que no existe ya no se
+// presenta como copia indexable del inicio. index.html queda intacto: la API lo usa
+// como plantilla de las fichas.
 {
   "name": "edvanta",
   "env": {
@@ -13,10 +19,10 @@
   },
   "deploy": {
     "install": "npm ci",
-    "build": "npm run build && node scripts/amplify-urls-limpias.mjs dist",
+    "build": "npm run build && node scripts/prerenderizar-desde-api.mjs dist && node scripts/redirecciones-antiguas.mjs dist && node scripts/plantilla-de-respaldo.mjs dist && node scripts/amplify-urls-limpias.mjs dist",
     "output_directory": "dist"
   },
-  "spa_fallback": "/index.html",
+  "spa_fallback": "/__aplicacion__.html",
   "routes": {
     "/api/*": {
       "to": "/__api-no-disponible__.json"
