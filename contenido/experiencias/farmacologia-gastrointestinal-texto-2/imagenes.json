@@ -1,0 +1,170 @@
+{
+  "/img/clases/aire-libre-bajo-el-diafragma.webp": {
+    "alto": 655,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000037635-i01.jpg",
+    "credito": {
+      "fuente": "Mlawa G, Khan Z, Azhar S, et al. Cureus. 2023;15(4):e37635, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.37635"
+    },
+    "pmcid": "PMC10187087",
+    "recorte": null
+  },
+  "/img/clases/esofagitis-leve-grado-a.webp": {
+    "alto": 478,
+    "ancho": 650,
+    "archivo": "12876_2020_1511_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Takeda T, Asaoka D, Abe D, et al. BMC Gastroenterol. 2020;20:356, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12876-020-01511-9"
+    },
+    "pmcid": "PMC7590454",
+    "recorte": "5,48,655,526"
+  },
+  "/img/clases/esofagitis-por-capsula-de-doxiciclina.webp": {
+    "alto": 817,
+    "ancho": 896,
+    "archivo": "12876_2021_2063_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Roro GM, Folvik G, Louis L, et al. BMC Gastroenterol. 2021;21:486, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12876-021-02063-2"
+    },
+    "pmcid": "PMC8686213",
+    "recorte": null
+  },
+  "/img/clases/helicobacter-en-microscopio-electronico.webp": {
+    "alto": 285,
+    "ancho": 800,
+    "archivo": "ijms-27-06295-g004.webp",
+    "credito": {
+      "fuente": "Parra-Sepúlveda C, Sánchez-Alonzo K, Becerra J, et al. Int J Mol Sci. 2026;27(14):6295, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijms27146295"
+    },
+    "pmcid": "PMC13411828",
+    "recorte": "0,0,800,285"
+  },
+  "/img/clases/helicobacter-tenido-sobre-el-estomago.webp": {
+    "alto": 422,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000042172-i04.jpg",
+    "credito": {
+      "fuente": "Kiran N, Kashi M, Khan S. Cureus. 2023;15(7):e42172, figura 4",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.42172"
+    },
+    "pmcid": "PMC10439448",
+    "recorte": null
+  },
+  "/img/clases/helicobacter-tira-de-mutaciones.webp": {
+    "alto": 376,
+    "ancho": 711,
+    "archivo": "antibiotics-12-01672-g001.jpg",
+    "credito": {
+      "fuente": "Costache C, Colosi HA, Grad S, et al. Antibiotics (Basel). 2023;12(12):1672, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/antibiotics12121672"
+    },
+    "pmcid": "PMC10740699",
+    "recorte": null
+  },
+  "/img/clases/helicobacter-tiras-de-sensibilidad.webp": {
+    "alto": 668,
+    "ancho": 711,
+    "archivo": "antibiotics-12-01672-g002.jpg",
+    "credito": {
+      "fuente": "Costache C, Colosi HA, Grad S, et al. Antibiotics (Basel). 2023;12(12):1672, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/antibiotics12121672"
+    },
+    "pmcid": "PMC10740699",
+    "recorte": null
+  },
+  "/img/clases/helicobacter-tres-antibioticos-en-placa.webp": {
+    "alto": 234,
+    "ancho": 763,
+    "archivo": "fmicb-11-621791-g001.jpg",
+    "credito": {
+      "fuente": "Li J, Deng J, Wang Z, et al. Front Microbiol. 2021;11:621791, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fmicb.2020.621791"
+    },
+    "pmcid": "PMC7870467",
+    "recorte": "25,82,788,316"
+  },
+  "/img/clases/lengua-negra-por-antibiotico.webp": {
+    "alto": 650,
+    "ancho": 450,
+    "archivo": "cureus-0016-00000058657-i01.jpg",
+    "credito": {
+      "fuente": "Fahdawi A, Aung ZY, Iqbal MS. Cureus. 2024;16(4):e58657, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.58657"
+    },
+    "pmcid": "PMC11105807",
+    "recorte": "150,250,600,900"
+  },
+  "/img/clases/linfoma-gastrico-antes-de-erradicar.webp": {
+    "alto": 315,
+    "ancho": 735,
+    "archivo": "CRIGM2018-8054284.001.jpg",
+    "credito": {
+      "fuente": "Iwamuro M, Tanaka T, Nishida K, et al. Case Rep Gastrointest Med. 2018;2018:8054284, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2018/8054284"
+    },
+    "pmcid": "PMC5832122",
+    "recorte": "5,5,740,320"
+  },
+  "/img/clases/linfoma-gastrico-despues-de-erradicar.webp": {
+    "alto": 325,
+    "ancho": 735,
+    "archivo": "CRIGM2018-8054284.005.jpg",
+    "credito": {
+      "fuente": "Iwamuro M, Tanaka T, Nishida K, et al. Case Rep Gastrointest Med. 2018;2018:8054284, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2018/8054284"
+    },
+    "pmcid": "PMC5832122",
+    "recorte": "5,5,740,330"
+  },
+  "/img/clases/surcos-en-esofago-de-un-nino.webp": {
+    "alto": 510,
+    "ancho": 600,
+    "archivo": "GRP2012-328253.001.jpg",
+    "credito": {
+      "fuente": "Saadah OI, Aburiziza AJ, Abu Shakra RI. Gastroenterol Res Pract. 2012;2012:328253, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.1155/2012/328253"
+    },
+    "pmcid": "PMC3529483",
+    "recorte": "0,0,600,510"
+  },
+  "/img/clases/ulcera-de-duodeno-antes-y-despues.webp": {
+    "alto": 356,
+    "ancho": 400,
+    "archivo": "DEO2-6-e70269-g003.jpg",
+    "credito": {
+      "fuente": "Nakatani S, Mizuno S, Fuji T, et al. DEN Open. 2026;6(1):e70269, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1002/deo2.70269"
+    },
+    "pmcid": "PMC12820514",
+    "recorte": null
+  },
+  "/img/clases/ulcera-de-esofago-con-reflujo.webp": {
+    "alto": 272,
+    "ancho": 740,
+    "archivo": "CRIM2021-9925224.001.jpg",
+    "credito": {
+      "fuente": "Quach DT, Le LH, Ho QDD. Case Rep Med. 2021;2021:9925224, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2021/9925224"
+    },
+    "pmcid": "PMC8315862",
+    "recorte": "0,0,740,272"
+  }
+}

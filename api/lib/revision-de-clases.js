@@ -41,6 +41,9 @@ export const REESCRITOS_SIN_REVISAR = new Map([
   ['curso-de-gestion-de-desviaciones-y-capa', '2026-12-02'],
   ['curso-de-buenas-practicas-de-laboratorio-bpl', '2026-12-03'],
   ['curso-de-farmacoterapia-de-la-diabetes', '2026-12-21'], // clases en texto con citas Vancouver
+  // Se reescriben por unidades desde el 22-dic-2026: ninguna clase nueva la ha leído Karla.
+  ['curso-de-farmacologia-gastrointestinal', '2026-12-22'],
+  ['curso-de-farmacoterapia-de-la-insuficiencia-cardiaca', '2026-12-22'],
 ]);
 
 /** Revisiones de Karla posteriores: slug del curso → fecha (AAAA-MM-DD). */

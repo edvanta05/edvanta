@@ -41,4 +41,8 @@ describe('cursos reescritos a mano', () => {
     expect(claseIndexable('/curso-de-buenas-practicas-de-laboratorio-bpl/clase/calificacion-de-equipos-dq-iq-oq-y-pq')).toBe(true);
     expect(claseIndexable('/curso-de-buenas-practicas-de-laboratorio-bpl/clase/clasificacion-de-no-conformidades-basada-en-riesgo')).toBe(true);
   });
+  it('un curso a medio reescribir indexa solo sus clases reescritas', () => {
+    expect(claseIndexable('/curso-de-farmacologia-gastrointestinal/clase/tiopurinas-y-tpmt-metotrexato')).toBe(true);
+    expect(claseIndexable('/curso-de-farmacologia-gastrointestinal/clase/una-clase-de-plantilla')).toBe(false);
+  });
 });

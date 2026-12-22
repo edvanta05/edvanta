@@ -99,8 +99,33 @@ export const CLASES_CON_IMPRESIONES = new Set([
   '/curso-de-terapias-dirigidas-en-oncologia/clase/pbs-mipres-presupuestos-maximos-y-cuenta-de-alto-costo',
 ]);
 
+/**
+ * Clases reescritas a mano en cursos que todavía tienen clases de plantilla.
+ * Entran unidad por unidad, con la migración que las publica. Cuando el curso
+ * queda completo, pasa a CURSOS_ESCRITOS_A_MANO y sus líneas salen de aquí.
+ */
+export const CLASES_REESCRITAS = new Set([
+  // Gastrointestinal, unidad 2 (migración 214)
+  '/curso-de-farmacologia-gastrointestinal/clase/introduccion-enfermedad-acido-peptica-y-h-pylori-en-colombia',
+  '/curso-de-farmacologia-gastrointestinal/clase/erge-escalonamiento-terapeutico-ibp-a-dosis-estandar-o-doble',
+  '/curso-de-farmacologia-gastrointestinal/clase/poblaciones-especiales-erge-en-embarazo-pediatria-y-adulto',
+  '/curso-de-farmacologia-gastrointestinal/clase/ulcera-peptica-h-pylori-aine-y-gastroproteccion',
+  '/curso-de-farmacologia-gastrointestinal/clase/maastricht-vi-florencia-esquemas-actuales-de-erradicacion',
+  '/curso-de-farmacologia-gastrointestinal/clase/resistencia-antimicrobiana-de-h-pylori-en-colombia',
+  '/curso-de-farmacologia-gastrointestinal/clase/caso-clinico-fracaso-de-la-triple-terapia-y-rescate',
+  // Gastrointestinal, unidad 4 (migración 216)
+  '/curso-de-farmacologia-gastrointestinal/clase/introduccion-colitis-ulcerosa-y-enfermedad-de-crohn',
+  '/curso-de-farmacologia-gastrointestinal/clase/aminosalicilatos-y-corticoides-budesonida-prednisona',
+  '/curso-de-farmacologia-gastrointestinal/clase/tiopurinas-y-tpmt-metotrexato',
+  '/curso-de-farmacologia-gastrointestinal/clase/anti-tnf-infliximab-adalimumab-y-biosimilares',
+  '/curso-de-farmacologia-gastrointestinal/clase/vedolizumab-y-ustekinumab-selectividad-intestinal-y-via-il',
+  '/curso-de-farmacologia-gastrointestinal/clase/inhibidores-jak-tofacitinib-upadacitinib-y-restricciones',
+  '/curso-de-farmacologia-gastrointestinal/clase/monitorizacion-vacunacion-y-embarazo-en-pacientes-con-eii',
+  '/curso-de-farmacologia-gastrointestinal/clase/caso-clinico-inicio-de-infliximab-con-azatioprina',
+]);
+
 /** ¿Se indexa esta clase? Recibe la ruta «/curso-de-x/clase/y». */
 export function claseIndexable(ruta) {
   const curso = String(ruta).split('/')[1];
-  return CURSOS_ESCRITOS_A_MANO.has(curso) || CLASES_CON_IMPRESIONES.has(ruta);
+  return CURSOS_ESCRITOS_A_MANO.has(curso) || CLASES_REESCRITAS.has(ruta) || CLASES_CON_IMPRESIONES.has(ruta);
 }
