@@ -29,7 +29,7 @@ let anterior = null;
 for (const c of readdirSync(contenido)) {
   const indice = path.join(contenido, c, 'index.mjs');
   if (c === paquete || !existsSync(indice)) continue;
-  anterior = (await import(pathToFileURL(indice).href)).CLASES.find((x) => x.titulo === titulo) || anterior;
+  try { anterior = (await import(pathToFileURL(indice).href)).CLASES.find((x) => x.titulo === titulo) || anterior; } catch { /* otra unidad a medio escribir */ }
 }
 if (!anterior) console.warn('Aviso: ninguna clase existente tiene ese título exacto. Revísalo antes de generar la migración.');
 

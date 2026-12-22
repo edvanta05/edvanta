@@ -1,0 +1,158 @@
+{
+  "/img/clases/acantosis-nigricans-cuello-y-axila.webp": {
+    "alto": 300,
+    "ancho": 800,
+    "archivo": "cureus-0011-00000003956-i02.jpg",
+    "credito": {
+      "fuente": "Basu P, Cohen PR. Cureus. 2019;11(1):e3956, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.3956"
+    },
+    "pmcid": "PMC6436673",
+    "recorte": null
+  },
+  "/img/clases/arterias-del-corazon-con-obstrucciones.webp": {
+    "alto": 1320,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000117717-i02.webp",
+    "credito": {
+      "fuente": "Khan A, Elmobark M, Chen X, et al. Cureus. 2026;18(10):e117717, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.117717"
+    },
+    "pmcid": "PMC13746131",
+    "recorte": null
+  },
+  "/img/clases/cadera-fracturada-tras-una-caida.webp": {
+    "alto": 562,
+    "ancho": 600,
+    "archivo": "1752-1947-7-65-1.jpg",
+    "credito": {
+      "fuente": "Huang Y, Kim S, Dharia A, et al. J Med Case Rep. 2013;7:65, figura 1",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.1186/1752-1947-7-65"
+    },
+    "pmcid": "PMC3601021",
+    "recorte": null
+  },
+  "/img/clases/globulos-rojos-con-forma-de-hoz.webp": {
+    "alto": 748,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000092353-i01.jpg",
+    "credito": {
+      "fuente": "Chuquimarca B, Carrión C, Matosas V, et al. Cureus. 2025;17(9):e92353, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.92353"
+    },
+    "pmcid": "PMC12522166",
+    "recorte": null
+  },
+  "/img/clases/higado-graso-antes-y-despues.webp": {
+    "alto": 434,
+    "ancho": 684,
+    "archivo": "fendo-16-1501984-g001.jpg",
+    "credito": {
+      "fuente": "Oe Y, Omori T, Aimono E, et al. Front Endocrinol (Lausanne). 2025;16:1501984, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fendo.2025.1501984"
+    },
+    "pmcid": "PMC12146166",
+    "recorte": null
+  },
+  "/img/clases/islote-inflamado-en-diabetes-tipo-1.webp": {
+    "alto": 598,
+    "ancho": 794,
+    "archivo": "125_2018_4731_Fig4_HTML.jpg",
+    "credito": {
+      "fuente": "Morgan NG, Richardson SJ. Diabetologia. 2018;61(12):2499–506, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00125-018-4731-y"
+    },
+    "pmcid": "PMC6223849",
+    "recorte": null
+  },
+  "/img/clases/islote-sano-con-tres-hormonas.webp": {
+    "alto": 595,
+    "ancho": 794,
+    "archivo": "125_2018_4731_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Morgan NG, Richardson SJ. Diabetologia. 2018;61(12):2499–506, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00125-018-4731-y"
+    },
+    "pmcid": "PMC6223849",
+    "recorte": null
+  },
+  "/img/clases/nodulos-de-diabetes-en-glomerulo.webp": {
+    "alto": 1044,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000116188-i03.webp",
+    "credito": {
+      "fuente": "Patel R, Patel Y, Sakhamuri S, et al. Cureus. 2026;18(9):e116188, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.116188"
+    },
+    "pmcid": "PMC13661139",
+    "recorte": null
+  },
+  "/img/clases/pancreas-calcificado-en-tomografia.webp": {
+    "alto": 652,
+    "ancho": 750,
+    "archivo": "cureus-0016-00000074960-i01.jpg",
+    "credito": {
+      "fuente": "Sivasubramanian D, Prasaanth S, Mani A. Cureus. 2024;16(12):e74960, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.74960"
+    },
+    "pmcid": "PMC11688928",
+    "recorte": null
+  },
+  "/img/clases/placa-en-arteria-del-cuello.webp": {
+    "alto": 672,
+    "ancho": 892,
+    "archivo": "12933_2021_1304_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Biscetti F, Tinelli G, Rando MM, et al. Cardiovasc Diabetol. 2021;20:114, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12933-021-01304-8"
+    },
+    "pmcid": "PMC8161555",
+    "recorte": "0,0,892,672"
+  },
+  "/img/clases/retina-con-cuatro-lesiones.webp": {
+    "alto": 459,
+    "ancho": 693,
+    "archivo": "DM2021-6482665.001.jpg",
+    "credito": {
+      "fuente": "Wan C, Chen Y, Li H, et al. Dis Markers. 2021;2021:6482665, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2021/6482665"
+    },
+    "pmcid": "PMC8429028",
+    "recorte": null
+  },
+  "/img/clases/talon-con-ulcera-abierta.webp": {
+    "alto": 427,
+    "ancho": 596,
+    "archivo": "40842_2019_89_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Jarocki C, Schmidt BM, Holmes CM. Clin Diabetes Endocrinol. 2019;5:14, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s40842-019-0089-4"
+    },
+    "pmcid": "PMC6839194",
+    "recorte": null
+  },
+  "/img/clases/talon-con-ulcera-cerrada.webp": {
+    "alto": 401,
+    "ancho": 596,
+    "archivo": "40842_2019_89_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Jarocki C, Schmidt BM, Holmes CM. Clin Diabetes Endocrinol. 2019;5:14, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s40842-019-0089-4"
+    },
+    "pmcid": "PMC6839194",
+    "recorte": null
+  }
+}

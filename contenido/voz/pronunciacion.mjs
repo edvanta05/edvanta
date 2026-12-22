@@ -69,7 +69,20 @@ export const REGLAS = [
   [/\bINVIMA\b/g, 'Invima'],
   [/\bPPAR(?:-?gamma|-?γ|γ)\b/gi, 'pe par gamma'],
   [/\bCAROLINA\b/g, 'Carolina'],
-  // Signos que no se leen.
+  [/\bMODY\b/g, 'modi'],
+  [/\bGAD\b/g, 'gad'],
+  [/\bFINDRISC\b/g, 'findrisc'],
+  [/\bLDL\b/g, 'ele de ele'],
+  [/\bACCORD\b/g, 'acord'],
+  [/\bBPROAD\b/g, 'bi pro ad'],
+  [/\bTITR\b/g, 'te i te erre'],
+  [/\bTIR\b/g, 'te i erre'],
+  [/\bA1C\b/g, 'a uno ce'],
+  [/\bA2\b/g, 'a dos'],
+  [/\bMA\b/g, 'eme a'],
+  [/\bHE\b/g, 'hache e'],
+  // Signos que no se leen. Tras una cita que ya cierra con «?» o «!» sobra el punto.
+  [/([?!…])»\./g, '$1'],
   [/[«»“”"]/g, ''],
   [/\s\/\s/g, ' o '],
 ];

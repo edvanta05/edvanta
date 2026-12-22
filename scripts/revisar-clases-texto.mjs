@@ -8,7 +8,7 @@
  * dirección: 404 es un error; 403 o sin respuesta se lista para mirarlo a mano.
  */
 import path from 'node:path';
-import { readdirSync, existsSync } from 'node:fs';
+import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { sinCitas, partirCitas } from '../api/lib/citas-vancouver.js';
 import { leerExperiencia, textoDeExperiencia } from '../api/lib/experiencia.js';
@@ -38,7 +38,10 @@ const RELLENO = /\b(es importante destacar|cabe destacar|cabe resaltar|en este s
 
 const otras = [];
 for (const c of readdirSync(contenido).filter((x) => existsSync(path.join(contenido, x, 'index.mjs')))) {
-  for (const x of (await abrir(c)).CLASES) {
+  let vecino;
+  // Otra unidad a medio escribir no detiene el control de esta.
+  try { vecino = await abrir(c); } catch (e) { if (c === clave) throw e; console.warn(`Aviso: no se pudo leer ${c} (${e.message}).`); continue; }
+  for (const x of vecino.CLASES) {
     // La versión anterior de la misma clase no cuenta como copia de otra.
     otras.push({ clave: c, titulo: x.titulo, s: secuencias((x.secciones || []).flatMap((s) => s.parrafos).join(' ')) });
   }
@@ -49,6 +52,9 @@ const PAGINAS = { vademecum: new Set(lista(MONOGRAFIAS)), 'casos-clinicos': new 
 /** ¿La página a la que lleva un llamado existe en el sitio? null si no se puede saber aquí. */
 const existe = (ruta) => { const [, seccion, slug] = ruta.split('/'); return PAGINAS[seccion] && slug ? PAGINAS[seccion].has(slug) : null; };
 const usadas = new Map();
+/** Créditos leídos del XML de cada artículo (scripts/imagenes-revista.py). */
+const registro = path.join(contenido, clave, 'imagenes.json');
+const IMAGENES = existsSync(registro) ? JSON.parse(readFileSync(registro, 'utf8')) : null;
 
 let fallos = 0;
 for (const { titulo, unidad: _u, ...exp } of CLASES) {
@@ -64,6 +70,15 @@ for (const { titulo, unidad: _u, ...exp } of CLASES) {
     if (!existsSync(path.join(raiz, 'public', m.src))) errores.push(`no existe la imagen ${m.src}`);
     if (m.tipo === 'lamina' && !m.src.endsWith('.svg')) errores.push(`la lámina va en SVG: ${m.src}`);
     if (m.tipo === 'revista' && m.src.endsWith('.svg')) errores.push(`la imagen de revista no es un dibujo: ${m.src}`);
+    if (m.tipo === 'revista' && IMAGENES) {
+      const r = IMAGENES[m.src];
+      if (!r) errores.push(`${m.src} no está en imagenes.json: guárdala con scripts/imagenes-revista.py`);
+      else {
+        for (const k of ['fuente', 'url', 'licencia']) if (m.credito[k] !== r.credito[k]) errores.push(`el crédito de ${m.src} no coincide con el artículo: «${r.credito[k]}»`);
+        if (m.ancho !== r.ancho || m.alto !== r.alto) errores.push(`${m.src} mide ${r.ancho} × ${r.alto}`);
+        if (r.recorte && !m.credito.cambios) errores.push(`${m.src} se recortó: dilo en «cambios»`);
+      }
+    }
     if (usadas.has(m.src)) errores.push(`la imagen ${m.src} ya la usa «${usadas.get(m.src)}»`);
     usadas.set(m.src, titulo);
   }

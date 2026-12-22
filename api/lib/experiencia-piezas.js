@@ -18,6 +18,7 @@ export const TIPOS_DE_ILUSTRACION = ['foto', 'revista', 'lamina'];
 /** Licencias que permiten publicar la imagen en un curso de pago. Las NC y ND, no. */
 export const LICENCIAS = {
   'CC0 1.0': 'https://creativecommons.org/publicdomain/zero/1.0/',
+  'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/',
   'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/',
   'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/',
   'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
