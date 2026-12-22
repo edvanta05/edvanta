@@ -1,0 +1,194 @@
+{
+  "/img/clases/aire-atrapado-al-soltar-en-epoc.webp": {
+    "alto": 606,
+    "ancho": 796,
+    "archivo": "330_2024_10610_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Nauck S, Pohl M, Jobst BJ, et al. Eur Radiol. 2024;34(9):5597–609, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00330-024-10610-0"
+    },
+    "pmcid": "PMC11364611",
+    "recorte": null
+  },
+  "/img/clases/aire-fuera-del-pulmon-en-crisis-de-asma.webp": {
+    "alto": 661,
+    "ancho": 662,
+    "archivo": "RCR2-13-e70156-g001.jpg",
+    "credito": {
+      "fuente": "Derry J, Bandara H. Respirol Case Rep. 2025;13(3):e70156, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1002/rcr2.70156"
+    },
+    "pmcid": "PMC11926253",
+    "recorte": null
+  },
+  "/img/clases/bicicleta-estatica-despues-de-exacerbacion.webp": {
+    "alto": 1005,
+    "ancho": 750,
+    "archivo": "cureus-0016-00000055537-i03.jpg",
+    "credito": {
+      "fuente": "Waghe VR, Lalwani L, Chilhate PK. Cureus. 2024;16(3):e55537, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.55537"
+    },
+    "pmcid": "PMC10993079",
+    "recorte": "0,225,750,1230"
+  },
+  "/img/clases/bronquio-pequeno-sin-humo-y-con-epoc.webp": {
+    "alto": 258,
+    "ancho": 639,
+    "archivo": "12931_2020_1311_Fig6_HTML.jpg",
+    "credito": {
+      "fuente": "Tam A, Tanabe N, Churg A, et al. Respir Res. 2020;21:46, figura 6",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12931-020-1311-8"
+    },
+    "pmcid": "PMC7006095",
+    "recorte": "44,712,683,970"
+  },
+  "/img/clases/bula-gigante-que-parecia-colapso.webp": {
+    "alto": 877,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000036313-i01.jpg",
+    "credito": {
+      "fuente": "Piao X, Alyass F, Yousuf A. Cureus. 2023;15(3):e36313, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.36313"
+    },
+    "pmcid": "PMC10106343",
+    "recorte": null
+  },
+  "/img/clases/defensas-del-bronquio-en-epoc.webp": {
+    "alto": 1135,
+    "ancho": 1400,
+    "archivo": "12931_2022_2125_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Di Stefano A, Dossena F, Gnemmi I, et al. Respir Res. 2022;23:200, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12931-022-02125-3"
+    },
+    "pmcid": "PMC9351175",
+    "recorte": null
+  },
+  "/img/clases/electrocardiograma-antes-de-azitromicina.webp": {
+    "alto": 435,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000037653-i02.jpg",
+    "credito": {
+      "fuente": "Foster A, Cancarevic I, Haseeb ul Rasool M, et al. Cureus. 2023;15(4):e37653, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.37653"
+    },
+    "pmcid": "PMC10188217",
+    "recorte": "0,93,750,528"
+  },
+  "/img/clases/electrocardiograma-despues-de-azitromicina.webp": {
+    "alto": 401,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000037653-i03.jpg",
+    "credito": {
+      "fuente": "Foster A, Cancarevic I, Haseeb ul Rasool M, et al. Cureus. 2023;15(4):e37653, figura 3",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.37653"
+    },
+    "pmcid": "PMC10188217",
+    "recorte": "0,112,750,513"
+  },
+  "/img/clases/electrocardiograma-por-veinte-tabletas-de-salbutamol.webp": {
+    "alto": 413,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000095282-i01.jpg",
+    "credito": {
+      "fuente": "Aslam SM, Shyllesh H A, Siddarth TS V, et al. Cureus. 2025;17(10):e95282, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.95282"
+    },
+    "pmcid": "PMC12640462",
+    "recorte": null
+  },
+  "/img/clases/enfisema-en-cuatro-cortes-de-tomografia.webp": {
+    "alto": 1282,
+    "ancho": 1400,
+    "archivo": "13019_2022_1756_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Marchese R, Lo Nigro C, Scaduto F. J Cardiothorac Surg. 2022;17:16, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s13019-022-01756-3"
+    },
+    "pmcid": "PMC8822822",
+    "recorte": null
+  },
+  "/img/clases/musculo-del-pecho-en-epoc.webp": {
+    "alto": 264,
+    "ancho": 792,
+    "archivo": "diagnostics-16-01645-g002.jpg",
+    "credito": {
+      "fuente": "Lee KR, Baek K, Kim JY, et al. Diagnostics (Basel). 2026;16(11):1645, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diagnostics16111645"
+    },
+    "pmcid": "PMC13257103",
+    "recorte": null
+  },
+  "/img/clases/neumonia-por-hongo-en-mujer-con-epoc.webp": {
+    "alto": 821,
+    "ancho": 800,
+    "archivo": "cureus-0012-00000010238-i01.jpg",
+    "credito": {
+      "fuente": "Teixeira da Silva F, Romano M, Esteves A, et al. Cureus. 2020;12(9):e10238, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.10238"
+    },
+    "pmcid": "PMC7535949",
+    "recorte": null
+  },
+  "/img/clases/pared-de-bronquio-gruesa-en-epoc.webp": {
+    "alto": 814,
+    "ancho": 796,
+    "archivo": "330_2024_10610_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Nauck S, Pohl M, Jobst BJ, et al. Eur Radiol. 2024;34(9):5597–609, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00330-024-10610-0"
+    },
+    "pmcid": "PMC11364611",
+    "recorte": null
+  },
+  "/img/clases/pulmon-colapsado-en-crisis-de-asma.webp": {
+    "alto": 750,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000095725-i01.jpg",
+    "credito": {
+      "fuente": "Kent M, Prajapati B, Isles C. Cureus. 2025;17(10):e95725, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.95725"
+    },
+    "pmcid": "PMC12663753",
+    "recorte": null
+  },
+  "/img/clases/pulmon-colapsado-en-exacerbacion-de-epoc.webp": {
+    "alto": 600,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000085525-i02.jpg",
+    "credito": {
+      "fuente": "Beste R, Bonner M, Bragg K, et al. Cureus. 2025;17(6):e85525, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.85525"
+    },
+    "pmcid": "PMC12233991",
+    "recorte": null
+  },
+  "/img/clases/torax-inflado-y-diafragma-plano-en-epoc.webp": {
+    "alto": 1001,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000091178-i01.jpg",
+    "credito": {
+      "fuente": "Suyama K, Toyama S, Nawata Y, et al. Cureus. 2025;17(8):e91178, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.91178"
+    },
+    "pmcid": "PMC12477075",
+    "recorte": null
+  }
+}
