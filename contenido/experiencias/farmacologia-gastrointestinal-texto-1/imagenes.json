@@ -1,0 +1,326 @@
+{
+  "/img/clases/alginato-que-flota-en-un-vaso.webp": {
+    "alto": 256,
+    "ancho": 750,
+    "archivo": "IDRD_A_2616887_F0003_C.jpg",
+    "credito": {
+      "fuente": "Takbirgou H, Salami M, Askari G, et al. Drug Deliv. 2026;33(1):2616887, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1080/10717544.2026.2616887"
+    },
+    "pmcid": "PMC12829413",
+    "recorte": null
+  },
+  "/img/clases/balsa-de-alginato-en-resonancia.webp": {
+    "alto": 721,
+    "ancho": 709,
+    "archivo": "NBM-38-e70090-g005.jpg",
+    "credito": {
+      "fuente": "Hoad C, Knarr M, Aliyu A, et al. NMR Biomed. 2025;38(8):e70090, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1002/nbm.70090"
+    },
+    "pmcid": "PMC12242899",
+    "recorte": null
+  },
+  "/img/clases/bomba-de-protones-con-un-pcab-unido.webp": {
+    "alto": 443,
+    "ancho": 675,
+    "archivo": "41598_2017_6698_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Abe K, Shimokawa J, Naito M, et al. Sci Rep. 2017;7:6632, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-017-06698-8"
+    },
+    "pmcid": "PMC5529566",
+    "recorte": null
+  },
+  "/img/clases/bomba-de-protones-en-el-canaliculo.webp": {
+    "alto": 845,
+    "ancho": 679,
+    "archivo": "ijms-20-05469-g001.jpg",
+    "credito": {
+      "fuente": "Helgadottir H, Bjornsson ES. Int J Mol Sci. 2019;20(21):5469, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijms20215469"
+    },
+    "pmcid": "PMC6862638",
+    "recorte": null
+  },
+  "/img/clases/bomba-de-protones-tenida-en-celulas-parietales.webp": {
+    "alto": 222,
+    "ancho": 709,
+    "archivo": "HEL-24-na-g003.jpg",
+    "credito": {
+      "fuente": "Ogawa T, Wada Y, Takemura K, et al. Helicobacter. 2019;24(4):e12598, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1111/hel.12598"
+    },
+    "pmcid": "PMC6618068",
+    "recorte": "0,0,709,222"
+  },
+  "/img/clases/cambios-del-estomago-con-antisecretores.webp": {
+    "alto": 321,
+    "ancho": 560,
+    "archivo": "DEO2-5-e400-g001.jpg",
+    "credito": {
+      "fuente": "Shinozaki S, Osawa H, Miura Y, et al. DEN Open. 2024;5(1):e400, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1002/deo2.400"
+    },
+    "pmcid": "PMC11196240",
+    "recorte": null
+  },
+  "/img/clases/cancer-con-ranitidina-y-otros-antih2.webp": {
+    "alto": 370,
+    "ancho": 1400,
+    "archivo": "jamanetwopen-e2333495-g003.jpg",
+    "credito": {
+      "fuente": "You SC, Seo SI, Falconer T, et al. JAMA Netw Open. 2023;6(9):e2333495, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2023.33495"
+    },
+    "pmcid": "PMC10509724",
+    "recorte": "0,0,3560,940"
+  },
+  "/img/clases/capsula-que-se-abre-en-el-duodeno.webp": {
+    "alto": 515,
+    "ancho": 1015,
+    "archivo": "gr2.webp",
+    "credito": {
+      "fuente": "Grimm M, Lau R, Mankertz F, et al. Int J Pharm X. 2026;12:100666, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.ijpx.2026.100666"
+    },
+    "pmcid": "PMC13599660",
+    "recorte": "0,0,1015,515"
+  },
+  "/img/clases/capsulas-gastrorresistentes-en-el-estomago.webp": {
+    "alto": 595,
+    "ancho": 538,
+    "archivo": "gr1.webp",
+    "credito": {
+      "fuente": "Grimm M, Lau R, Mankertz F, et al. Int J Pharm X. 2026;12:100666, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.ijpx.2026.100666"
+    },
+    "pmcid": "PMC13599660",
+    "recorte": "0,0,538,595"
+  },
+  "/img/clases/celulas-de-gastrina-antes-y-despues.webp": {
+    "alto": 282,
+    "ancho": 708,
+    "archivo": "12876_2023_2772_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Haruma K, Kinoshita Y, Yao T, et al. BMC Gastroenterol. 2023;23:139, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12876-023-02772-w"
+    },
+    "pmcid": "PMC10152792",
+    "recorte": null
+  },
+  "/img/clases/celulas-de-histamina-antes-y-despues.webp": {
+    "alto": 278,
+    "ancho": 708,
+    "archivo": "12876_2023_2772_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Haruma K, Kinoshita Y, Yao T, et al. BMC Gastroenterol. 2023;23:139, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12876-023-02772-w"
+    },
+    "pmcid": "PMC10152792",
+    "recorte": null
+  },
+  "/img/clases/electrocardiograma-con-magnesio-bajo.webp": {
+    "alto": 410,
+    "ancho": 800,
+    "archivo": "cureus-0012-00000008191-i01.jpg",
+    "credito": {
+      "fuente": "Pawlukiewicz AJ, Geringer M, Dado D, et al. Cureus. 2020;12(5):e8191, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.8191"
+    },
+    "pmcid": "PMC7302721",
+    "recorte": null
+  },
+  "/img/clases/esofagitis-grave-en-endoscopia.webp": {
+    "alto": 482,
+    "ancho": 642,
+    "archivo": "12876_2020_1511_Fig4_HTML.jpg",
+    "credito": {
+      "fuente": "Takeda T, Asaoka D, Abe D, et al. BMC Gastroenterol. 2020;20:356, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12876-020-01511-9"
+    },
+    "pmcid": "PMC7590454",
+    "recorte": "8,46,650,528"
+  },
+  "/img/clases/esofagitis-leve-en-endoscopia.webp": {
+    "alto": 482,
+    "ancho": 637,
+    "archivo": "12876_2020_1511_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Takeda T, Asaoka D, Abe D, et al. BMC Gastroenterol. 2020;20:356, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12876-020-01511-9"
+    },
+    "pmcid": "PMC7590454",
+    "recorte": "8,46,645,528"
+  },
+  "/img/clases/esofago-de-barrett-en-endoscopia.webp": {
+    "alto": 393,
+    "ancho": 506,
+    "archivo": "10-1055-a-2710-6551_27311986.webp",
+    "credito": {
+      "fuente": "Frederiks CN, Overwater A, Beyna T, et al. Endoscopy. 2025;58(4):323–33, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1055/a-2710-6551"
+    },
+    "pmcid": "PMC13494755",
+    "recorte": "37,37,543,430"
+  },
+  "/img/clases/gastrina-con-vonoprazan-y-lansoprazol.webp": {
+    "alto": 454,
+    "ancho": 708,
+    "archivo": "12876_2023_2772_Fig4_HTML.jpg",
+    "credito": {
+      "fuente": "Haruma K, Kinoshita Y, Yao T, et al. BMC Gastroenterol. 2023;23:139, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12876-023-02772-w"
+    },
+    "pmcid": "PMC10152792",
+    "recorte": null
+  },
+  "/img/clases/gastritis-autoinmune-en-endoscopia.webp": {
+    "alto": 256,
+    "ancho": 730,
+    "archivo": "10354_2016_515_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Kulnigg-Dabsch S. Wien Med Wochenschr. 2016;166(13):424–30, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s10354-016-0515-5"
+    },
+    "pmcid": "PMC5065578",
+    "recorte": null
+  },
+  "/img/clases/higado-de-rata-con-ndma.webp": {
+    "alto": 478,
+    "ancho": 657,
+    "archivo": "41598_2018_37516_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "George J, Tsutsumi M, Tsuchishima M. Sci Rep. 2019;9:708, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-018-37516-4"
+    },
+    "pmcid": "PMC6346110",
+    "recorte": null
+  },
+  "/img/clases/ndma-de-ranitidina-segun-ph.webp": {
+    "alto": 357,
+    "ancho": 780,
+    "archivo": "jamanetwopen-e2118253-g002.jpg",
+    "credito": {
+      "fuente": "Gao Z, Karfunkle M, Ye W, et al. JAMA Netw Open. 2021;4(6):e2118253, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2021.18253"
+    },
+    "pmcid": "PMC8239951",
+    "recorte": null
+  },
+  "/img/clases/omeprazol-que-no-se-libera-en-acido.webp": {
+    "alto": 650,
+    "ancho": 759,
+    "archivo": "pharmaceutics-17-00594-g001.jpg",
+    "credito": {
+      "fuente": "Adamiak-Giera U, Gackowski M, Malinowski D, et al. Pharmaceutics. 2025;17(5):594, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmaceutics17050594"
+    },
+    "pmcid": "PMC12115015",
+    "recorte": "0,0,759,650"
+  },
+  "/img/clases/polipos-de-estomago-con-ibp-prolongado.webp": {
+    "alto": 649,
+    "ancho": 750,
+    "archivo": "12328_2017_756_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Takeda T, Asaoka D, Tajima Y, et al. Clin J Gastroenterol. 2017;10(5):478–84, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s12328-017-0756-x"
+    },
+    "pmcid": "PMC5606985",
+    "recorte": null
+  },
+  "/img/clases/rebote-de-acido-al-suspender.webp": {
+    "alto": 567,
+    "ancho": 725,
+    "archivo": "ijms-20-05469-g004.jpg",
+    "credito": {
+      "fuente": "Helgadottir H, Bjornsson ES. Int J Mol Sci. 2019;20(21):5469, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijms20215469"
+    },
+    "pmcid": "PMC6862638",
+    "recorte": null
+  },
+  "/img/clases/rinon-con-nefritis-por-omeprazol.webp": {
+    "alto": 565,
+    "ancho": 750,
+    "archivo": "cureus-0016-00000055035-i01.jpg",
+    "credito": {
+      "fuente": "Nypaver J, Nair D, Deshpande S, et al. Cureus. 2024;16(2):e55035, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.55035"
+    },
+    "pmcid": "PMC10974950",
+    "recorte": null
+  },
+  "/img/clases/senales-de-la-celula-parietal.webp": {
+    "alto": 308,
+    "ancho": 773,
+    "archivo": "fphys-08-00737-g0001.jpg",
+    "credito": {
+      "fuente": "Arin RM, Gorostidi A, Navarro-Imaz H, et al. Front Physiol. 2017;8:737, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fphys.2017.00737"
+    },
+    "pmcid": "PMC5614973",
+    "recorte": null
+  },
+  "/img/clases/ulcera-de-duodeno-que-sangra.webp": {
+    "alto": 553,
+    "ancho": 700,
+    "archivo": "toj-18-0167-figure1.jpg",
+    "credito": {
+      "fuente": "Harris PS, Romano J, Russ KB, et al. Ochsner J. 2020;20(2):236–8, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.31486/toj.18.0167"
+    },
+    "pmcid": "PMC7310177",
+    "recorte": null
+  },
+  "/img/clases/ulcera-de-estomago-con-base-amarilla.webp": {
+    "alto": 1252,
+    "ancho": 1400,
+    "archivo": "medi-105-e50817-g001.webp",
+    "credito": {
+      "fuente": "Wu D, Wei H, Sun DY, et al. Medicine (Baltimore). 2026;105(40):e50817, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1097/MD.0000000000050817"
+    },
+    "pmcid": "PMC13633034",
+    "recorte": null
+  },
+  "/img/clases/vertebra-aplastada-por-osteoporosis.webp": {
+    "alto": 681,
+    "ancho": 800,
+    "archivo": "medi-98-e16831-g001.jpg",
+    "credito": {
+      "fuente": "Huang A, Fang S, Wang L, et al. Medicine (Baltimore). 2019;98(34):e16831, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1097/MD.0000000000016831"
+    },
+    "pmcid": "PMC6716731",
+    "recorte": null
+  }
+}

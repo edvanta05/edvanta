@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { claseIndexable, CLASES_CON_IMPRESIONES } from '../lib/clases-indexables.js';
+import { claseIndexable, CLASES_CON_IMPRESIONES, CLASES_REESCRITAS } from '../lib/clases-indexables.js';
 
 describe('clases que se indexan (fase 1 del plan de recuperación)', () => {
   it('las escritas a mano se indexan todas', () => {
@@ -41,8 +41,12 @@ describe('cursos reescritos a mano', () => {
     expect(claseIndexable('/curso-de-buenas-practicas-de-laboratorio-bpl/clase/calificacion-de-equipos-dq-iq-oq-y-pq')).toBe(true);
     expect(claseIndexable('/curso-de-buenas-practicas-de-laboratorio-bpl/clase/clasificacion-de-no-conformidades-basada-en-riesgo')).toBe(true);
   });
-  it('un curso a medio reescribir indexa solo sus clases reescritas', () => {
+  it('Farmacología Gastrointestinal se indexa completo (migraciones 213 a 217)', () => {
     expect(claseIndexable('/curso-de-farmacologia-gastrointestinal/clase/tiopurinas-y-tpmt-metotrexato')).toBe(true);
-    expect(claseIndexable('/curso-de-farmacologia-gastrointestinal/clase/una-clase-de-plantilla')).toBe(false);
+    expect(claseIndexable('/curso-de-farmacologia-gastrointestinal/clase/terapia-de-reemplazo-con-enzimas-pancreaticas')).toBe(true);
+  });
+  it('un curso a medio reescribir indexa solo las rutas de CLASES_REESCRITAS', () => {
+    for (const ruta of CLASES_REESCRITAS) expect(claseIndexable(ruta)).toBe(true);
+    expect(claseIndexable('/curso-de-psicofarmacologia/clase/una-clase-de-plantilla')).toBe(false);
   });
 });
