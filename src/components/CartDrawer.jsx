@@ -22,6 +22,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 import { formatPrice } from '../utils/format';
+import { useDialogoModal } from '../hooks/useDialogoModal';
 import { waLink } from '../config/links';
 import { apiUrl } from '../config/api';
 import { pedirAceptacion } from '../lib/aceptacionCompra';
@@ -176,16 +177,21 @@ export default function CartDrawer() {
     items.map((i) => `- ${i.name} (x${i.qty}) - ${formatPrice(precioDe(i) * i.qty)}`).join('\n') +
     `\n\n*Total: ${formatPrice(total)}*\n\n¿Cómo continúo con el pago?`;
 
+  // Cerrado: inert y sin foco. Abierto: el foco entra y no sale con Tab.
+  const panel = useDialogoModal(isOpen);
+
   return (
     <div className="edvanta-theme">
       <div className={`carrito-velo ${isOpen ? 'is-abierto' : ''}`} onClick={closeCart} aria-hidden="true" />
 
-      <aside
+      {/* <div> y no <aside>: aside no admite role="dialog". */}
+      <div
+        ref={panel}
         className={`carrito ${isOpen ? 'is-abierto' : ''}`}
         role="dialog"
         aria-modal="true"
         aria-labelledby="carrito-titulo"
-        aria-hidden={!isOpen}
+        tabIndex={-1}
       >
         <header className="carrito-cabeza">
           <div>
@@ -275,7 +281,7 @@ export default function CartDrawer() {
             </footer>
           </>
         )}
-      </aside>
+      </div>
     </div>
   );
 }
