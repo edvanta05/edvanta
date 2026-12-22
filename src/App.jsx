@@ -36,6 +36,7 @@ const PaginaPublica = lazy(() => import('./pages/PaginaPublica'));
 const ClasePublica = lazy(() => import('./pages/ClasePublica'));
 const InscripcionCurso = lazy(() => import('./pages/InscripcionCurso'));
 const VerificarCertificado = lazy(() => import('./pages/VerificarCertificado'));
+const Carrito = lazy(() => import('./pages/Carrito'));
 const Publicacion = lazy(() => import('./pages/Publicaciones'));
 const ListaDePublicaciones = lazy(() => import('./pages/Publicaciones').then((m) => ({ default: m.ListaDePublicaciones })));
 const Diagnostico = lazy(() => import('./pages/Diagnostico'));
@@ -150,7 +151,6 @@ function RouteFallback() {
 
 import { AuthProvider } from './context/AuthContext';
 import { ProfessionalProvider } from './context/ProfessionalContext';
-import CartDrawer    from './components/CartDrawer';
 import CartToast     from './components/CartToast';
 import PaymentStatus from './components/PaymentStatus';
 import AnalyticsConsent from './components/AnalyticsConsent';
@@ -170,9 +170,10 @@ function RedirigeA({ to }) {
 function StoreGlobals() {
   const { pathname } = useLocation();
   if (pathname === '/aula' || pathname.startsWith('/aula/') || pathname === '/br' || pathname.startsWith('/br/')) return null;
+  // El carrito es una página (/carrito) y muestra sus propios resultados.
+  if (pathname === '/carrito' || pathname.startsWith('/carrito/')) return null;
   return (
     <>
-      <CartDrawer />
       <CartToast />
       <PaymentStatus />
     </>
@@ -564,6 +565,11 @@ export default function App() {
         {/* Verificación pública de certificados (lo que abre su QR) */}
         <Route path="/certificados" element={<VerificarCertificado />} />
         <Route path="/certificados/:codigo" element={<VerificarCertificado />} />
+
+        {/* Carrito, pago y resultado del pago */}
+        <Route path="/carrito" element={<Carrito />} />
+        <Route path="/carrito/pago" element={<Carrito paso="pago" />} />
+        <Route path="/carrito/resultado" element={<Carrito paso="resultado" />} />
 
         {/* Lo que publican los equipos de las salas de proyectos */}
         <Route path="/publicaciones" element={<ListaDePublicaciones />} />

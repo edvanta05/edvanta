@@ -91,15 +91,16 @@ export function fichaDelHtml(ref, doc) {
  * da el curso completo con el certificado incluido (acceso-pago.js).
  */
 function CompraCertificado({ ficha, nombre, oferta, onComprar, ocupado }) {
-  const { items, addItem, openCart } = useCart();
+  const { items, addItem } = useCart();
+  const navegar = useNavigate();
   const precio = Number(oferta?.precio ?? ficha.certificado?.precio) || 0;
   const cursoId = /^edvanta-(\d+)$/.exec(ficha.id || '')?.[1];
   if (!precio || !cursoId) return null;
   const id = `certificado-${cursoId}`;
   const enCarrito = items.some((i) => i.id === id);
   const agregar = () => {
-    if (!enCarrito) addItem({ id, name: `Curso completo con certificado · ${nombre}`, price: precio, category: 'certificado', image: imagen(ficha.portada) });
-    openCart();
+    if (!enCarrito) addItem({ id, name: `Curso completo con certificado · ${nombre}`, price: precio, category: 'certificado', image: ficha.portada, url: window.location.pathname });
+    navegar('/carrito');
   };
   if (onComprar) {
     return (

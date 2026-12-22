@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { useCart } from '../context/CartContext';
 import ProductCard from '../components/ProductCard';
 import ProductModal from '../components/ProductModal';
 import HotmartCard from '../components/fst/HotmartCard';
@@ -45,7 +44,6 @@ const CURSOS_EDUTIN = [
 ];
 
 export default function AtenFarmaClinic() {
-  const { count, openCart } = useCart();
   const [selected, setSelected] = useState(null);
   const [selectedMethodology, setSelectedMethodology] = useState(null);
 

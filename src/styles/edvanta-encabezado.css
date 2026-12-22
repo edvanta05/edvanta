@@ -13,7 +13,7 @@
 @media(min-width:901px){.pg.encabezado{position:sticky;top:-42px}}
 /* En el celular, los botones de la franja y del buscador miden 44 px. */
 @media(max-width:900px){.pg.encabezado .util a{height:44px}.pg.encabezado .fld .go{width:44px;height:44px}}
-.pg button.ctn{position:relative;border:1px solid #cecbe0}
+.pg .ctn{position:relative;border:1px solid #cecbe0}
 :where(.pg) .num-carrito{position:absolute;right:-5px;top:-5px;min-width:21px;height:21px;padding:0 5px;border-radius:11px;background:#27747b;color:#fff;border:2px solid #fff;font-size:12px;font-weight:700;line-height:17px;text-align:center}
 .encabezado .fld input::-webkit-search-cancel-button{display:none}
 .encabezado .logo:focus-visible{border-radius:8px}

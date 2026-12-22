@@ -14,9 +14,10 @@ import { audit } from './audit.js';
 import { many, one } from './db.js';
 import { AulaError, badRequest, notFound, normalizeEmail } from './http.js';
 import { getServerProduct } from '../catalog.js';
+import { SIN_ENTREGA, tieneEntrega } from '../descargas.js';
 import { precioDelCertificado } from '../precio-certificado.js';
 import {
-  CATEGORIA_CURSO, CATEGORIA_DIGITAL, DESCRIPTOR, impuestosMP, itemMP, pagadorMP,
+  CATEGORIA_CURSO, CATEGORIA_DIGITAL, crearConMedio, DESCRIPTOR, impuestosMP, itemMP, pagadorMP,
 } from '../mp-preferencia.js';
 import { cuerpoDeOrden, payPalActivo, precioUsd } from '../paypal.js';
 
@@ -113,12 +114,15 @@ export async function resolverCarrito(db, user, rawItems, ctx = {}) {
     }
     const producto = getServerProduct(id);
     if (!producto) throw badRequest(`Producto no disponible: ${id || '(sin id)'}`, { field: 'items' });
-    const qty = Math.min(10, Math.max(1, parseInt(raw?.qty, 10) || 1));
+    // Sin archivo que entregar no se cobra; y un archivo se compra una vez.
+    if (!tieneEntrega(producto.id)) throw new AulaError(409, 'sin_entrega', SIN_ENTREGA(producto.name));
+    if (vistos.has(producto.id)) continue;
+    vistos.add(producto.id);
     items.push(itemMP({
       id: producto.id, title: producto.name, description: producto.description, categoria: CATEGORIA_DIGITAL,
-      quantity: qty, unit_price: producto.price, currency_id: producto.currency_id,
+      quantity: 1, unit_price: producto.price, currency_id: producto.currency_id,
     }));
-    for (let i = 0; i < qty; i += 1) productos.push(producto.id);
+    productos.push(producto.id);
   }
   return { items, certificados, productos };
 }
@@ -145,7 +149,7 @@ export const TEXTO_ACEPTACION = 'Acepto los términos y condiciones y pido que e
  * retracto de 5 días hábiles). Queda en la nota del pago y en la
  * bitácora, que no admite cambios: así es verificable.
  */
-export async function iniciarPago(db, user, rawItems, { crearPreferencia, siteUrl, apiUrl, volverA, pais = null, aceptaTerminos = false, ip = null } = {}) {
+export async function iniciarPago(db, user, rawItems, { crearPreferencia, siteUrl, apiUrl, volverA, pais = null, aceptaTerminos = false, ip = null, medio = null } = {}) {
   if (!crearPreferencia) {
     throw new AulaError(503, 'pagos_inactivos', 'El pago en línea aún no está activo. Escríbenos por WhatsApp y te ayudamos a completar la compra.');
   }
@@ -156,7 +160,7 @@ export async function iniciarPago(db, user, rawItems, { crearPreferencia, siteUr
   const externalReference = randomUUID();
   const volver = rutaSegura(volverA);
   const url = (estado) => `${siteUrl}${volver}${volver.includes('?') ? '&' : '?'}pago=${estado}`;
-  const preferencia = await crearPreferencia({
+  const preferencia = await crearConMedio(crearPreferencia, {
     items,
     back_urls: { success: url('exitoso'), failure: url('fallido'), pending: url('pendiente') },
     auto_return: 'approved',
@@ -170,9 +174,10 @@ export async function iniciarPago(db, user, rawItems, { crearPreferencia, siteUr
       certificados: certificados.map((c) => c.courseId),
       aula_user_id: Number(user.id),
       external_reference: externalReference,
+      ...(user.email ? { correo_de_entrega: user.email } : {}),
     },
     notification_url: `${apiUrl}/api/mp-webhook`,
-  });
+  }, medio);
   const total = items.reduce((s, i) => s + i.unit_price * i.quantity, 0);
 
   const aceptacion = `Términos ${VERSION_TERMINOS} aceptados el ${new Date().toISOString()}: ${TEXTO_ACEPTACION}`;

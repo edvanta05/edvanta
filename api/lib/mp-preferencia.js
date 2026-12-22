@@ -54,6 +54,36 @@ export function pagadorMP({ email, nombre, apellido } = {}) {
 }
 
 /**
+ * El medio que la persona eligió en /carrito/pago. Mercado Pago muestra
+ * todos los medios de la cuenta; aquí se quitan los que no corresponden
+ * para que llegue directo al suyo. «billetera» (Nequi, saldo, Efecty) no
+ * excluye nada. Con un valor desconocido tampoco se excluye nada.
+ */
+const EXCLUIDOS = {
+  tarjeta: ['ticket', 'bank_transfer'],
+  pse: ['credit_card', 'debit_card', 'prepaid_card', 'ticket'],
+};
+export function mediosMP(medio) {
+  const fuera = EXCLUIDOS[medio];
+  return fuera ? { excluded_payment_types: fuera.map((id) => ({ id })) } : undefined;
+}
+
+/**
+ * Crea la preferencia con el medio elegido. Si Mercado Pago la rechaza por
+ * esa restricción, se crea sin ella: nadie se queda sin pagar por un filtro.
+ */
+export async function crearConMedio(crear, cuerpo, medio) {
+  const medios = mediosMP(medio);
+  if (!medios) return crear(cuerpo);
+  try {
+    return await crear({ ...cuerpo, payment_methods: medios });
+  } catch (e) {
+    console.error('[mercado-pago] La preferencia con el medio elegido falló; se crea sin él:', e?.message || e);
+    return crear(cuerpo);
+  }
+}
+
+/**
  * El IVA que viaja en la preferencia. Sin MP_IVA_CERO no se manda nada
  * (Mercado Pago asume el 19 % incluido); con MP_IVA_CERO=si va IVA 0.
  */

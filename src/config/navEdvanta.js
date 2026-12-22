@@ -76,7 +76,9 @@ const FST = /^\/(feliz-sin-tiroides|academia|recetas|nutrifst|recurso|enfermedad
 
 export const contextoDe = (pathname) => {
   if (/^\/(pacientes|contigo|mi-cuidado|comunidades|medicamentos|salud)(\/|$)/.test(pathname) || FST.test(pathname)) return 'pacientes';
-  if (/^\/(instituciones|empresas)(\/|$)/.test(pathname)) return 'instituciones';
+  if (/^\/(instituciones|empresas|alianzas)(\/|$)/.test(pathname)) return 'instituciones';
+  // Páginas de la empresa: ninguna pestaña de público queda marcada.
+  if (/^\/(sobre-edvanta|contacto|prensa)(\/|$)/.test(pathname)) return 'edvanta';
   return 'profesionales';
 };
 
@@ -177,6 +179,8 @@ export const FOOTER_COLUMNS = [
       { label: 'Comunidad de químicos farmacéuticos', to: '/comunidad' },
       { label: 'Webinars y sesiones en vivo', to: '/webinars' },
       { label: 'Temas de la comunidad', to: '/comunidad/temas' },
+      { label: 'Salas de estudio', to: '/aula/salas' },
+      { label: 'Publicaciones de proyectos', to: '/publicaciones' },
       { label: 'Vademécum', to: '/vademecum' },
       { label: 'Casos clínicos para practicar', to: '/casos-clinicos' },
       { label: 'Biblioteca de referencias', to: '/recursos' },

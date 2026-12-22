@@ -9,19 +9,15 @@ function cartReducer(state, action) {
   switch (action.type) {
     case 'ADD': {
       const existing = state.find(i => i.id === action.product.id);
-      // Un certificado es uno por persona: no se suma dos veces.
-      if (existing && existing.category === 'certificado') return state;
-      if (existing) {
-        return state.map(i =>
-          i.id === action.product.id ? { ...i, qty: i.qty + 1 } : i
-        );
-      }
+      // Un curso o un archivo se compran una vez: no se suman.
+      if (existing) return state;
       return [...state, {
         id: action.product.id,
         name: action.product.name,
         price: action.product.price,
         category: action.product.category,
         image: action.product.image || null,
+        url: action.product.url || null,
         qty: 1,
       }];
     }
@@ -45,7 +41,9 @@ function cartReducer(state, action) {
 function loadInitial() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    return raw ? JSON.parse(raw) : [];
+    const guardado = raw ? JSON.parse(raw) : [];
+    // Los carritos anteriores podían guardar varias unidades de un mismo archivo.
+    return Array.isArray(guardado) ? guardado.filter((i) => i?.id && i?.name).map((i) => ({ ...i, qty: 1 })) : [];
   } catch {
     return [];
   }

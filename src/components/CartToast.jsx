@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 
 export default function CartToast() {
-  const { lastAdded, openCart } = useCart();
+  const { lastAdded } = useCart();
+  const navegar = useNavigate();
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -31,7 +33,7 @@ export default function CartToast() {
           <p className="text-xs text-white/75 truncate mt-0.5 max-w-[180px]">{lastAdded.name}</p>
         </div>
         <button
-          onClick={() => { setVisible(false); openCart(); }}
+          onClick={() => { setVisible(false); navegar('/carrito'); }}
           className="ml-1 px-3 py-1.5 bg-teal-500 hover:bg-teal-400 text-white text-xs font-semibold rounded-xl transition-colors shrink-0"
         >
           Ver carrito

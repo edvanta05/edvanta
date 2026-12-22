@@ -141,7 +141,7 @@ const desdeOtroPais = (precio) => (Number(OFERTA_CERTIFICADO.resto) > 0 && Numbe
 /**
  * El Kit de Atención Farmacéutica del diseño 3, solo en cursos de tema
  * clínico. Está APAGADO: su enlace de descarga (DOWNLOADS, en
- * routes/create-preference.js) aún no está puesto y quien lo compre no
+ * lib/descargas.js) aún no está puesto y quien lo compre no
  * recibiría el archivo. Al poner el enlace, cambiar a true; una prueba
  * impide encenderlo antes.
  */

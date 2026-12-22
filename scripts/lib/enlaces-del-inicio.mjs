@@ -116,7 +116,7 @@ export function encabezadoDelInicio() {
     + `<form class="sb" role="search" action="/buscar"><div class="fld">${icono('Search')}`
     + '<input type="search" name="q" autocomplete="off" aria-label="Buscar en Edvanta" placeholder="Busca cursos, rutas o temas">'
     + `<button class="go" type="submit" aria-label="Buscar">${icono('ArrowRight')}</button></div></form>`
-    + `<button class="ctn" type="button" aria-label="Abrir carrito">${icono('ShoppingBag')}</button>`
+    + `<a class="ctn" href="/carrito" aria-label="Ver carrito">${icono('ShoppingBag')}</a>`
     + '<a class="log" href="/cuenta">Iniciar sesión</a>'
     + `<a class="btn v" href="/aula">${icono('GraduationCap')}Aula virtual</a>`
     + '</div></header></div>';

@@ -62,7 +62,7 @@ async function abrirSesionDeAula() {
  * Llama al aula con la sesión de quien mira, canjeando la de Edvanta si
  * hace falta. Devuelve la respuesta, o null si no hay forma de entrar.
  */
-async function conSesion(path, init = {}) {
+export async function conSesion(path, init = {}) {
   const pedir = () => fetch(apiUrl(`/api/aula${path}`), {
     ...init,
     credentials: 'include',

@@ -20,7 +20,7 @@ import { audienciaDeInstituciones, correoDeInstituciones, correrCampanaInstituci
 import { PORTADAS_DE_CORREO, portadaDeCorreo } from '../lib/aula/correo-portadas.js';
 import { enlaceDeBaja, registrarBaja } from '../lib/aula/bajas.js';
 import { CATALOG } from '../lib/catalog.js';
-import { getDownload } from '../routes/create-preference.js';
+import { getDownload } from '../lib/descargas.js';
 
 const PUBLICO = fileURLToPath(new URL('../../public', import.meta.url));
 const SITIO = 'https://edvanta.co';

@@ -11,7 +11,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { act, cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 
-const sesion = vi.hoisted(() => ({ user: null, openCart: vi.fn(), count: 0 }));
+const sesion = vi.hoisted(() => ({ user: null, count: 0 }));
 vi.mock('../context/AuthContext', () => ({ useAuth: () => ({ user: sesion.user, profile: null }) }));
 vi.mock('../context/CartContext', () => ({ useCart: () => ({ count: sesion.count, openCart: sesion.openCart }) }));
 
@@ -36,7 +36,7 @@ import { carruselDelInicio, encabezadoDelInicio } from '../../scripts/lib/enlace
 const raiz = path.resolve(__dirname, '../..');
 const enPublico = (ruta) => existsSync(path.join(raiz, 'public', ruta));
 
-beforeEach(() => { sesion.user = null; sesion.count = 0; sesion.openCart.mockClear(); });
+beforeEach(() => { sesion.user = null; sesion.count = 0; });
 afterEach(() => { cleanup(); vi.useRealTimers(); });
 
 const montar = (que, ruta = '/') => render(<MemoryRouter initialEntries={[ruta]}>{que}</MemoryRouter>);
@@ -96,11 +96,10 @@ describe('encabezado', () => {
     expect(container.querySelector('.mas b').textContent).toBe('Para pacientes');
   });
 
-  it('el carrito abre el panel y muestra cuántos productos hay', () => {
+  it('el carrito lleva a su página y muestra cuántos productos hay', () => {
     sesion.count = 2;
     montar(<SiteHeader />);
-    fireEvent.click(screen.getByRole('button', { name: 'Abrir carrito, 2 artículos' }));
-    expect(sesion.openCart).toHaveBeenCalledTimes(1);
+    expect(screen.getByRole('link', { name: 'Ver carrito, 2 artículos' }).getAttribute('href')).toBe('/carrito');
   });
 
   it('con sesión cambia «Iniciar sesión» por la cuenta y el aula', () => {

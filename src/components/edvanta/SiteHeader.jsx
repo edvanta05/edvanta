@@ -78,7 +78,7 @@ function MenuExplorar({ contexto, conSesion, pathname }) {
 
 export default function SiteHeader() {
   const { user } = useAuth();
-  const { count, openCart } = useCart();
+  const { count } = useCart();
   const { pathname, search } = useLocation();
   // Solo hay un panel abierto a la vez: el menú o el buscador.
   const [panel, setPanel] = useState(null);
@@ -138,10 +138,10 @@ export default function SiteHeader() {
               <LayoutGrid className="i" aria-hidden="true" /><span>Explorar</span><ChevronDown className="i" aria-hidden="true" />
             </button>
             <GlobalSearch abierto={panel === 'buscar'} onCambiar={alBuscar} />
-            <button className="ctn" type="button" onClick={openCart} aria-label={count > 0 ? `Abrir carrito, ${count} ${count === 1 ? 'artículo' : 'artículos'}` : 'Abrir carrito'}>
+            <Link className="ctn" to="/carrito" onClick={medir('carrito')} aria-label={count > 0 ? `Ver carrito, ${count} ${count === 1 ? 'artículo' : 'artículos'}` : 'Ver carrito'}>
               <ShoppingBag className="i" aria-hidden="true" />
               {count > 0 && <span className="num-carrito">{count}</span>}
-            </button>
+            </Link>
             <Link className="log" to="/cuenta" onClick={medir(user ? 'mi_cuenta' : 'acceder')}>{user ? 'Mi cuenta' : 'Iniciar sesión'}</Link>
             <Link className="btn v" to="/aula" onClick={medir('aula_virtual')}><GraduationCap className="i" aria-hidden="true" />{user ? 'Mi aula' : 'Aula virtual'}</Link>
             {menu && <MenuExplorar contexto={contexto} conSesion={Boolean(user)} pathname={pathname} />}

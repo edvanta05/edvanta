@@ -12,7 +12,7 @@ import { aprobarPagosDeCertificados } from '../lib/aula/checkout.js';
 import { fromWithName, sendEmail } from '../lib/correo.js';
 import { avisarCertificadosPagados } from '../lib/aula/aviso-pago.js';
 import { cartaCorreo, esc, filas, nota, titular } from '../lib/aula/correo-diseno.js';
-import { getDownload } from './create-preference.js';
+import { getDownload } from '../lib/descargas.js';
 import { firmaDelAviso } from '../lib/mp-preferencia.js';
 
 export async function mpWebhookRoute(req, res) {
@@ -62,7 +62,9 @@ export async function mpWebhookRoute(req, res) {
     const payment = await payRes.json();
     if (payment?.status !== 'approved') return res.status(200).send('ok');
 
-    const email = payment?.payer?.email || null;
+    // La entrega va al correo escrito en /carrito/pago; el de la cuenta de
+    // Mercado Pago puede ser otro.
+    const email = payment?.metadata?.correo_de_entrega || payment?.payer?.email || null;
     const ids = payment?.metadata?.product_ids || [];
     const externalReference =
       payment?.external_reference ||

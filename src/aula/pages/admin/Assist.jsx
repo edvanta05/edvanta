@@ -50,6 +50,8 @@ const PLANTILLAS = {
   'pago-pendiente': 'Pago sin terminar',
   'curso-completado': 'Curso terminado: certificado',
   'reactivacion-curso': 'Reactivación',
+  'clase-semana': 'La clase de la semana',
+  'campana-instituciones': 'Campaña a instituciones',
   novedades: 'Novedades del mes',
 };
 const nombrePlantilla = (p) => PLANTILLAS[p] || (p?.startsWith('registro-') ? `Registro (${p.slice(9)})` : p);

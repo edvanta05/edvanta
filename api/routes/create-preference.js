@@ -12,32 +12,8 @@ import { MercadoPagoConfig, Preference } from 'mercadopago';
 import { randomUUID } from 'node:crypto';
 import { query } from '../db.js';
 import { getServerProduct } from '../lib/catalog.js';
-import { CATEGORIA_DIGITAL, DESCRIPTOR, impuestosMP, itemMP, pagadorMP } from '../lib/mp-preferencia.js';
-
-const DOWNLOADS_PLACEHOLDER = 'PEGA_AQUI_EL_LINK';
-
-const DOWNLOADS = {
-  'atencion-farmaceutica':   { name: 'Pack Atención Farmacéutica Pro',                 url: DOWNLOADS_PLACEHOLDER },
-  'calidad-farmaceutica':    { name: 'Pack Calidad Farmacéutica 360',                  url: DOWNLOADS_PLACEHOLDER },
-  'calidad-auditoria':       { name: 'Pack Calidad, Auditoría y Mejora Continua Pro',  url: DOWNLOADS_PLACEHOLDER },
-  'calidad-clinica':         { name: 'Pack Calidad Clínica y Seguridad del Paciente',  url: DOWNLOADS_PLACEHOLDER },
-  'indicadores-dashboards':  { name: 'Pack Indicadores, Dashboards y Gestión Pro',     url: DOWNLOADS_PLACEHOLDER },
-  'empleabilidad-farmasalud':{ name: 'Kit Empleabilidad FarmaSalud',                   url: DOWNLOADS_PLACEHOLDER },
-  'linkedin-marca-personal':  { name: 'Guía: cómo generar ingresos con LinkedIn y tu marca personal', url: DOWNLOADS_PLACEHOLDER },
-  'fst-coleccion-sana':        { name: 'Colección SANA TU TIROIDES desde 0',           url: DOWNLOADS_PLACEHOLDER },
-  'fst-comer-hipotiroidismo':  { name: 'Aprende a Comer con Hipotiroidismo',           url: DOWNLOADS_PLACEHOLDER },
-  'fst-dieta-antiinflamatoria':{ name: 'Dieta Antiinflamatoria y Sana tu Tiroides',    url: DOWNLOADS_PLACEHOLDER },
-  'fst-comer-hipertiroidismo': { name: 'Aprende a Comer para el Hipertiroidismo',      url: DOWNLOADS_PLACEHOLDER },
-  'fst-guia-ayunos':           { name: 'Guía completa de Ayunos',                      url: DOWNLOADS_PLACEHOLDER },
-  'fst-yodoterapia':           { name: 'Guía práctica para la Yodoterapia I-131',      url: DOWNLOADS_PLACEHOLDER },
-  'fst-diario-hipotiroidismo': { name: 'Diario de las Emociones para el Hipotiroidismo', url: DOWNLOADS_PLACEHOLDER },
-  'fst-diario-hipertiroidismo':{ name: 'Diario de Manejo de Emociones en Hipertiroidismo', url: DOWNLOADS_PLACEHOLDER },
-  'fst-producto-pendiente':    { name: 'Nuevo recurso para tu tiroides',               url: DOWNLOADS_PLACEHOLDER },
-};
-
-export function getDownload(id) {
-  return DOWNLOADS[id] || null;
-}
+import { CATEGORIA_DIGITAL, crearConMedio, DESCRIPTOR, impuestosMP, itemMP, pagadorMP } from '../lib/mp-preferencia.js';
+import { SIN_ENTREGA, tieneEntrega } from '../lib/descargas.js';
 
 export async function createPreferenceRoute(req, res) {
   if (req.method !== 'POST') {
@@ -67,17 +43,21 @@ export async function createPreferenceRoute(req, res) {
         error: `Producto no disponible: ${id || '(sin id)'}`,
       });
     }
-    const qty = Math.max(1, parseInt(raw?.qty, 10) || 1);
+    // Sin archivo que entregar no se cobra (lib/descargas.js).
+    if (!tieneEntrega(serverProduct.id)) {
+      return res.status(409).json({ code: 'sin_entrega', error: SIN_ENTREGA(serverProduct.name) });
+    }
+    if (productIds.includes(serverProduct.id)) continue; // un archivo se compra una vez
     items.push(itemMP({
       id: serverProduct.id,
       title: serverProduct.name,
       description: serverProduct.description,
       categoria: CATEGORIA_DIGITAL,
-      quantity: qty,
+      quantity: 1,
       unit_price: serverProduct.price,
       currency_id: serverProduct.currency_id,
     }));
-    for (let i = 0; i < qty; i++) productIds.push(serverProduct.id);
+    productIds.push(serverProduct.id);
   }
 
   // URL del sitio. Coolify la inyecta automáticamente; fallback al dominio.
@@ -86,6 +66,8 @@ export async function createPreferenceRoute(req, res) {
   // Si API_URL no está definido, usamos SITE_URL para que el webhook apunte a:
   // https://edvanta.co/api/mp-webhook
   const apiUrl = process.env.API_URL || siteUrl;
+  // El correo que la persona escribió en /carrito/pago: ahí llega la descarga.
+  const pagador = pagadorMP({ email: req.body?.payer?.email || req.body?.email, nombre: req.body?.payer?.name });
 
   try {
     const client = new MercadoPagoConfig({ accessToken });
@@ -94,31 +76,29 @@ export async function createPreferenceRoute(req, res) {
     const total = items.reduce((s, i) => s + i.unit_price * i.quantity, 0);
     const currencyId = items[0]?.currency_id || 'COP';
 
-    const result = await preference.create({
-      body: {
-        items,
-        back_urls: {
-          success: `${siteUrl}/?pago=exitoso`,
-          failure: `${siteUrl}/?pago=fallido`,
-          pending: `${siteUrl}/?pago=pendiente`,
-        },
-        auto_return: 'approved',
-        external_reference: externalReference,
-        statement_descriptor: DESCRIPTOR,
-        // Datos del comprador (si el carrito los manda) e IVA (mp-preferencia.js).
-        ...(pagadorMP({ email: req.body?.payer?.email || req.body?.email, nombre: req.body?.payer?.name }) ? { payer: pagadorMP({ email: req.body?.payer?.email || req.body?.email, nombre: req.body?.payer?.name }) } : {}),
-        ...(impuestosMP() ? { taxes: impuestosMP() } : {}),
-        metadata: { product_ids: productIds, external_reference: externalReference },
-        notification_url: `${apiUrl}/api/mp-webhook`,
+    const result = await crearConMedio((body) => preference.create({ body }), {
+      items,
+      back_urls: {
+        success: `${siteUrl}/carrito/resultado?pago=exitoso`,
+        failure: `${siteUrl}/carrito/resultado?pago=fallido`,
+        pending: `${siteUrl}/carrito/resultado?pago=pendiente`,
       },
-    });
+      auto_return: 'approved',
+      external_reference: externalReference,
+      statement_descriptor: DESCRIPTOR,
+      // Datos del comprador (si el carrito los manda) e IVA (mp-preferencia.js).
+      ...(pagador ? { payer: pagador } : {}),
+      ...(impuestosMP() ? { taxes: impuestosMP() } : {}),
+      metadata: { product_ids: productIds, external_reference: externalReference, ...(pagador ? { correo_de_entrega: pagador.email } : {}) },
+      notification_url: `${apiUrl}/api/mp-webhook`,
+    }, req.body?.medio);
 
     try {
       await query(`
         INSERT INTO orders (
           preference_id, external_reference, status, status_detail,
-          items, transaction_amount, currency_id, date_created, logged_at
-        ) VALUES ($1,$2,$3,$4,$5::jsonb,$6,$7,NOW(),NOW())
+          items, transaction_amount, currency_id, email, date_created, logged_at
+        ) VALUES ($1,$2,$3,$4,$5::jsonb,$6,$7,$8,NOW(),NOW())
         ON CONFLICT (external_reference) DO UPDATE SET
           preference_id       = COALESCE(EXCLUDED.preference_id, orders.preference_id),
           status              = EXCLUDED.status,
@@ -126,6 +106,7 @@ export async function createPreferenceRoute(req, res) {
           items               = EXCLUDED.items,
           transaction_amount  = EXCLUDED.transaction_amount,
           currency_id         = EXCLUDED.currency_id,
+          email               = COALESCE(EXCLUDED.email, orders.email),
           updated_at          = NOW()
       `, [
         result.id || null,
@@ -135,6 +116,7 @@ export async function createPreferenceRoute(req, res) {
         JSON.stringify(items),
         total,
         currencyId,
+        pagador?.email || null,
       ]);
     } catch (e) {
       console.error('[create-preference] Error guardando intento:', e.message);

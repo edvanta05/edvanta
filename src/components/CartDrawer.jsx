@@ -1,6 +1,9 @@
 /**
  * ============================================================
- *  CartDrawer.jsx — El carrito de Edvanta
+ *  CartDrawer.jsx — El panel lateral del carrito (sin uso)
+ *
+ *  Desde diciembre de 2026 el carrito es la página /carrito
+ *  (src/pages/Carrito.jsx). Este panel no se monta en el sitio.
  *
  *  Hecho con el sistema de diseño 2.0 (edvanta-ds.css): tokens --ds-*,
  *  Manrope para títulos, botones .ed-btn y superficies suaves. Sin
@@ -20,6 +23,7 @@
  */
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import '../styles/carrito.css';
 import { useCart } from '../context/CartContext';
 import { formatPrice } from '../utils/format';
 import { useDialogoModal } from '../hooks/useDialogoModal';

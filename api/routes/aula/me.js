@@ -51,7 +51,7 @@ export function meRouter(deps = {}) {
     // inicio inmediato del acceso (checkout.js, Ley 1480 arts. 47 y 50).
     const pago = await iniciarPago(req.aula.db, req.aula.user, req.body?.items, {
       crearPreferencia, siteUrl, apiUrl, volverA: req.body?.volverA, pais: paisDeSolicitud(req),
-      aceptaTerminos: req.body?.aceptaTerminos === true, ip: req.ip || null,
+      aceptaTerminos: req.body?.aceptaTerminos === true, ip: req.ip || null, medio: req.body?.medio,
     });
     res.status(201).json(pago);
   }));

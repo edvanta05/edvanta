@@ -140,7 +140,8 @@ Windows note: use `npm.cmd` if PowerShell blocks `npm.ps1`.
 | `api/lib/catalog.js` | Server-side product prices; source of truth for checkout |
 | `api/lib/free-guides.js` | Free guide URLs |
 | `api/lib/correo.js` | Email helper (Brevo; Resend fallback) |
-| `api/routes/create-preference.js` | Mercado Pago preference creation and download map |
+| `api/routes/create-preference.js` | Mercado Pago preference creation (refuses products without a download) |
+| `api/lib/descargas.js` | Paid download map; keep `src/data/entregaInmediata.js` in sync |
 | `api/routes/mp-webhook.js` | Payment confirmation, order log, download email |
 | `api/routes/lead-capture.js` | Lead capture endpoint |
 | `api/routes/list-orders.js` | Admin order listing with `ADMIN_TOKEN` |
@@ -275,7 +276,7 @@ Backend:
 ## Payment Flow
 
 1. User adds products to cart.
-2. `CartDrawer` posts to `apiUrl('/api/create-preference')`.
+2. `/carrito/pago` (`src/pages/Carrito.jsx`, `src/lib/compra.js`) posts to `apiUrl('/api/create-preference')`.
 3. Backend validates each `id` against `api/lib/catalog.js`.
 4. Browser-submitted prices are ignored.
 5. Backend creates Mercado Pago preference.
@@ -291,7 +292,7 @@ Product IDs are cross-system keys. Do not change a product `id` unless you also 
 
 - `src/data/products.js` or `src/data/fst.js`
 - `api/lib/catalog.js`
-- `api/routes/create-preference.js` download map
+- `api/lib/descargas.js` download map
 - Any external delivery/link process
 
 ## Environment Variables
@@ -318,6 +319,7 @@ Backend runtime:
 - `NOTIFY_EMAIL`
 - `ADMIN_TOKEN`
 - `CAMPANA_GESTION_CALIDAD` (empty = off, `simular` = only logs counts per segment, `enviar` = sends in batches), with `CAMPANA_GESTION_CALIDAD_POR_HORA` (50), `CAMPANA_GESTION_CALIDAD_POR_DIA` (80, Bogotá day) and `CAMPANA_GESTION_CALIDAD_TOPE` (500). Marketing email for the quality management course, only to people who opted in (`acepta_novedades`): `api/lib/aula/campana-gestion-calidad.js`, `docs/email-marketing/campana-gestion-calidad/PLAN-Y-TEXTOS.md`.
+- `CORREO_CLASE_SEMANAL` and `CAMPANA_INSTITUCIONES` (empty = off, `simular` = only counts, `enviar` = sends): weekly class email (`api/lib/aula/correo-clases.js`) and one email to institutions that asked for information and opted in (`api/lib/aula/campana-instituciones.js`).
 - `BAJAS_SECRET` (optional): signs the one-click unsubscribe links (`/api/correos/baja`, table `correos_bajas`). Falls back to `JWT_SECRET`, which is only read.
 - `RESEND_WEBHOOK_SECRET` (optional): Resend webhook signing secret (`whsec_…`). Enables `POST /api/correos/eventos` (delivered, opened, clicked, bounced, complained), which feeds the contacts CRM and suppresses hard bounces and complaints. Without it the endpoint answers 503. Karla pastes it with `set`.
 - `CRM_SINCRONIZACION` (optional): `apagado` stops the hourly CRM sync. Contacts CRM: `api/lib/aula/crm-contactos.js`, migration `203_aula_crm_contactos.sql`, admin page `/aula/admin/contactos`, controlled document `docs/crm/CRM-CONTACTOS-Y-CORREOS.md` (EDV-CRM-001). The CRM stores no health data: patient/caregiver is an audience, never a condition.
@@ -370,7 +372,7 @@ Rules:
 
 ## Known Production Gaps
 
-- `api/routes/create-preference.js` still has `PEGA_AQUI_EL_LINK` placeholders unless the owner has replaced them.
+- `api/lib/descargas.js` still has `PEGA_AQUI_EL_LINK` placeholders unless the owner has replaced them.
 - `api/lib/free-guides.js` may have empty URLs.
 - `src/config/links.js` may contain placeholder Hotmart/form/social links.
 - Mercado Pago webhook signature validation is implemented (`api/lib/mp-preferencia.js`, SDK `WebhookSignatureValidator`), but it only works once `MP_WEBHOOK_SECRET` is set in production.
