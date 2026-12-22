@@ -105,7 +105,7 @@ function VisualFicha() {
   return (
     <div className="marketing-example__surface marketing-example__surface--ficha">
       <span className="marketing-example__kicker">Ficha científica · ejemplo</span>
-      <h4>Qué se puede afirmar</h4>
+      <p className="marketing-example__titulo">Qué se puede afirmar</p>
       <div className="marketing-example__line marketing-example__line--long" />
       <div className="marketing-example__line" />
       <div className="marketing-example__mini">
@@ -160,7 +160,7 @@ function VisualLanding() {
         <span className="marketing-example__browser-dot" />
         <span className="marketing-example__browser-dot" />
       </div>
-      <h4>Una idea que se entiende antes de bajar.</h4>
+      <p className="marketing-example__titulo">Una idea que se entiende antes de bajar.</p>
       <div className="marketing-example__line marketing-example__line--long" />
       <div className="marketing-example__line" />
       <span className="marketing-example__cta">Solicitar información</span>
