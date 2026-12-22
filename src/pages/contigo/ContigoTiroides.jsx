@@ -7,23 +7,20 @@
  *  como en preparación.
  */
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight, BookOpen, Download, HeartPulse, MessageCircle, ShieldCheck, Stethoscope,
+  ArrowRight, BookOpen, Download, HeartPulse, MessageCircle, ShieldCheck,
 } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import CourseCarousel from '../../components/CourseCarousel';
-import { Breadcrumb, Btn, Card } from '../../components/edvanta/ui';
 import {
-  ContigoEyebrow, ContigoHeroVisual, ContigoSection, HerramientaContigoCard,
-  RutaContigoCard,
-} from '../../components/contigo/ContigoPieces';
-import { ProductoCard, useCursosPropios } from '../../components/edvanta/oferta';
-import { PROGRAMAS } from '../../data/edvanta/programas';
+  Antetitulo, Aviso, Boton, HERRAMIENTAS, HeroFoto, Icono, Migas, Pg, RutasPorCondicion,
+} from '../../components/contigo/PacientesPg';
+import { useCursosPropios } from '../../components/edvanta/oferta';
 import { PRODUCTOS } from '../../data/edvanta/productos';
-import { CONTIGO_HERRAMIENTAS, CONTIGO_RUTAS } from '../../data/edvanta/contigo';
+import { portadaChica, portadaDe } from '../../data/portadas';
 import { FST_COMMUNITY_URL } from '../../config/links';
 import { updatePageSeo } from '../../utils/seo';
 
@@ -40,11 +37,54 @@ const CONDICIONES = [
   { nombre: 'Recetas para la tiroides', to: '/recetas' },
 ];
 
+/** Las cuatro herramientas privadas y, al lado, qué se anota en cada una. */
+function Herramientas() {
+  const [elegida, setElegida] = useState(0);
+  const h = HERRAMIENTAS[elegida];
+  return (
+    <section className="s2 tl2" id="espacio">
+      <div className="wrap">
+        <div>
+          <div className="s2h">
+            <h2>Herramientas privadas que ya puedes usar</h2>
+            <p>Se abren en Feliz Sin Tiroides con tu cuenta. Puedes usarlas sin entrar a la comunidad.</p>
+          </div>
+          <ol>
+            {HERRAMIENTAS.map((x, i) => (
+              <li key={x.id}>
+                <button type="button" className={i === elegida ? 'on' : ''} aria-pressed={i === elegida} onClick={() => setElegida(i)}>
+                  <span className="ci"><Icono de={x.icono} /></span>
+                  <b>{x.titulo}</b>
+                  <span className="tds">{x.texto}</span>
+                </button>
+              </li>
+            ))}
+          </ol>
+          <div className="act">
+            <Boton to="/fst-app">Abrir mis herramientas</Boton>
+            <Boton to={h.to} tono="s">{`Ir a ${h.titulo}`}</Boton>
+          </div>
+        </div>
+        <div className="ph2" role="group" aria-label={`Vista de ejemplo de la herramienta ${h.titulo}`}>
+          {HERRAMIENTAS.map((x, i) => (
+            <div key={x.id} className={i === elegida ? 'on' : ''}>
+              <span className="ci"><Icono de={x.icono} /></span>
+              <h3>{x.titulo}</h3>
+              {x.filas.map(([campo, pista]) => <p key={campo}><small>{campo}</small><span>{pista}</span></p>)}
+            </div>
+          ))}
+          <em className="ej">Vista de ejemplo</em>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+const PORTADA_DE = { 'coleccion-sana-tu-tiroides': portadaDe('coleccion-bienestar-tiroideo') };
+
 export default function ContigoTiroides() {
-  const fst = PROGRAMAS['feliz-sin-tiroides'];
-  const guias = PRODUCTOS.filter((p) => p.programa === 'feliz-sin-tiroides');
+  const guias = PRODUCTOS.filter((p) => p.programa === 'feliz-sin-tiroides').slice(0, 2);
   const { cursos } = useCursosPropios({ publico: 'pacientes' });
-  const ruta = CONTIGO_RUTAS.find((r) => r.slug === 'tiroides');
 
   useEffect(() => {
     updatePageSeo({
@@ -80,135 +120,120 @@ export default function ContigoTiroides() {
     <div className="contigo-page min-h-screen bg-white">
       <SiteHeader />
       <main>
-        <header className="border-b border-[var(--contigo-border)] bg-white">
-          <div className="mx-auto w-full max-w-[1200px] px-5 pb-12 pt-8 sm:px-6 lg:px-8 lg:pb-16 lg:pt-12">
-            <Breadcrumb items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo', to: '/contigo' }, { label: 'Salud tiroidea' }]} className="mb-8" />
-            <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1.03fr)_minmax(0,0.97fr)] lg:gap-14">
-              <div>
-                <ContigoEyebrow>Edvanta Contigo × Feliz Sin Tiroides</ContigoEyebrow>
-                <h1 className="mt-4 font-display text-[2.2rem] font-extrabold leading-[1.08] tracking-[-0.035em] text-edvanta-blue sm:text-[2.8rem] lg:text-[3.1rem]">
-                  Tu tiroides, explicada con claridad
-                </h1>
-                <p className="mt-5 max-w-xl text-[17px] leading-8 text-[var(--contigo-muted)]">
-                  {fst.nombre} reúne guías, contenido educativo y herramientas para personas con hipotiroidismo, Hashimoto o que viven sin tiroides. Lo creó Karla Hernández, química farmacéutica que también vive sin tiroides.
-                </p>
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                  <Btn to="/mi-cuidado" size="lg" icon={HeartPulse} iconRight={ArrowRight} className="!bg-[var(--contigo-primary)] hover:!bg-[var(--contigo-primary-strong)]">
-                    Abrir Mi cuidado
-                  </Btn>
-                  <Btn to="/recurso/levotiroxina" variant="secondary" size="lg" icon={Download}>
-                    Descargar la guía gratuita
-                  </Btn>
+        <Pg>
+          <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo', to: '/contigo' }, { label: 'Salud tiroidea' }]} />
+          <HeroFoto
+            foto="tiroides-mujer-junto-a-la-ventana"
+            alt="Mujer junto a una ventana que da a un jardín florecido, con la mano cerca del cuello"
+          >
+            <Antetitulo icono={HeartPulse}>Edvanta Contigo × Feliz Sin Tiroides</Antetitulo>
+            <h1 className="h1">Tu tiroides, explicada <em>con claridad</em></h1>
+            <p className="ld">
+              Guías, contenido educativo y herramientas para personas con hipotiroidismo, Hashimoto o que viven sin tiroides. Lo creó Karla Hernández, química farmacéutica que también vive sin tiroides.
+            </p>
+            <div className="act">
+              <Boton to="/mi-cuidado">Abrir Mi cuidado</Boton>
+              <Boton to="/recurso/levotiroxina" tono="s" icono={Download}>Guía gratuita</Boton>
+            </div>
+            <Aviso icono={ShieldCheck}>Educación para pacientes. No reemplaza la consulta ni cambia tu tratamiento.</Aviso>
+          </HeroFoto>
+
+          <Herramientas />
+
+          <section className="s2 kt" id="guias">
+            <div className="wrap">
+              <div className="pc-cab">
+                <div className="s2h">
+                  <h2>Recursos para llevar a la consulta</h2>
+                  <p>Guías para leer en casa, con calma.</p>
                 </div>
-                <p className="mt-5 flex items-start gap-2 text-xs leading-5 text-[var(--contigo-muted)]">
-                  <ShieldCheck className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--contigo-primary)]" aria-hidden="true" />
-                  Educación para pacientes. No reemplaza la consulta ni cambia tu tratamiento.
-                </p>
+                <Link to="/contigo/tiroides/guias" className="lk">Ver todas las guías <Icono de={ArrowRight} /></Link>
               </div>
-              <ContigoHeroVisual />
+              <ul>
+                {guias.map((g) => {
+                  const portada = g.portada || PORTADA_DE[g.slug];
+                  return (
+                    <li key={g.slug}>
+                      <span className="bk3">
+                        {portada && <img src={portadaChica(portada)} alt={`Portada de «${g.nombre}»`} width="400" height="600" loading="lazy" decoding="async" />}
+                      </span>
+                      <div>
+                        <small>{g.tipoTexto}</small>
+                        <h3>{g.nombre}</h3>
+                        <p>{g.objetivo}</p>
+                        <p><strong>Para:</strong> {g.dirigidoA}</p>
+                        <div className="act">
+                          <Boton
+                            to={g.accion.to}
+                            href={g.accion.href}
+                            externo={Boolean(g.accion.href)}
+                            tono={g.accion.to ? 'p' : 's'}
+                            icono={g.accion.to ? Download : ArrowRight}
+                          >
+                            {g.accion.etiqueta}
+                          </Boton>
+                        </div>
+                        {g.accion.nota && <p>{g.accion.nota}</p>}
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
             </div>
-          </div>
-        </header>
-
-        <ContigoSection id="espacio" tone="white">
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-            <div>
-              <ContigoEyebrow>Tu espacio de cuidado</ContigoEyebrow>
-              <h2 className="mt-3 font-display text-3xl font-extrabold tracking-[-0.025em] text-edvanta-deep sm:text-4xl">
-                Herramientas privadas que ya puedes usar
-              </h2>
-              <p className="mt-4 max-w-2xl text-base leading-7 text-[var(--contigo-muted)]">
-                Se abren en Feliz Sin Tiroides con tu cuenta. Puedes usarlas sin entrar a la comunidad.
-              </p>
-            </div>
-            <Btn to="/mi-cuidado" variant="secondary" size="sm" iconRight={ArrowRight}>Entrar a Mi cuidado</Btn>
-          </div>
-          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {CONTIGO_HERRAMIENTAS.slice(0, 4).map((h) => <HerramientaContigoCard key={h.id} herramienta={h} />)}
-          </div>
-        </ContigoSection>
-
-        <ContigoSection tone="sage">
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-            <div>
-              <ContigoEyebrow>Guías para leer en casa</ContigoEyebrow>
-              <h2 className="mt-3 font-display text-3xl font-extrabold tracking-[-0.025em] text-edvanta-deep sm:text-4xl">
-                Recursos para llevar a la consulta
-              </h2>
-            </div>
-            <Btn to="/contigo/tiroides/guias" variant="secondary" size="sm" iconRight={ArrowRight}>Ver todas las guías</Btn>
-          </div>
-          <div className="mt-8 grid gap-5 md:grid-cols-2">
-            {guias.slice(0, 2).map((p) => <ProductoCard key={p.slug} producto={p} />)}
-          </div>
-        </ContigoSection>
+          </section>
+        </Pg>
 
         {cursos.length > 0 && (
-          <section className="border-y border-[var(--contigo-border)] bg-white">
-            <CourseCarousel title="Curso para pacientes" courses={cursos} sectionKey="contigo_tiroides" />
-          </section>
+          <CourseCarousel title="Curso para pacientes" courses={cursos} sectionKey="contigo_tiroides" />
         )}
 
-        <ContigoSection tone="white">
-          <ContigoEyebrow>Comprende tu condición</ContigoEyebrow>
-          <h2 className="mt-3 font-display text-3xl font-extrabold tracking-[-0.025em] text-edvanta-deep sm:text-4xl">
-            Información por tema
-          </h2>
-          <p className="mt-4 max-w-2xl text-base leading-7 text-[var(--contigo-muted)]">
-            Páginas en lenguaje claro para leer con calma y conversar con tu equipo de salud.
-          </p>
-          <ul className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {CONDICIONES.map((c) => (
-              <li key={c.to}>
-                <Link to={c.to} className="contigo-card contigo-card--interactive group flex items-center gap-3 px-5 py-4 text-[15px] font-semibold text-edvanta-deep hover:text-[var(--contigo-primary)]">
-                  <span className="contigo-icon !h-9 !w-9 !rounded-[10px]"><BookOpen className="h-4 w-4" aria-hidden="true" /></span>
-                  <span className="flex-1">{c.nombre}</span>
-                  <ArrowRight className="h-4 w-4 shrink-0 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </ContigoSection>
-
-        <ContigoSection tone="lavender">
-          <div className="grid gap-8 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center">
-            <div>
-              <ContigoEyebrow>Comunidad y acompañamiento</ContigoEyebrow>
-              <h2 className="mt-3 font-display text-3xl font-extrabold tracking-[-0.025em] text-edvanta-deep sm:text-4xl">
-                No estás sola ni solo
-              </h2>
-              <p className="mt-4 max-w-xl text-base leading-7 text-[var(--contigo-muted)]">
-                La comunidad de Feliz Sin Tiroides reúne a personas que viven con una condición tiroidea. Es un espacio para compartir experiencias, no para consultas clínicas.
-              </p>
-              <div className="mt-6 flex flex-wrap gap-3">
-                <Btn href={FST_COMMUNITY_URL} external icon={MessageCircle} variant="teal">Unirme a la comunidad</Btn>
-                <Btn to="/contigo/profesionales" variant="secondary" icon={Stethoscope}>Ver acompañamiento</Btn>
+        <Pg>
+          <section className="s2 te dr2">
+            <div className="wrap">
+              <div className="s2h">
+                <h2>Información por tema</h2>
+                <p>Páginas en lenguaje claro para leer con calma y conversar con tu equipo de salud.</p>
               </div>
+              <ul className="pc-temas">
+                {CONDICIONES.map((c) => (
+                  <li key={c.to}>
+                    <Link to={c.to}><b>{c.nombre}</b><Icono de={c.to === '/recetas' ? ArrowRight : BookOpen} /></Link>
+                  </li>
+                ))}
+              </ul>
             </div>
-            <Card className="bg-white">
-              <h3 className="font-display text-lg font-extrabold text-edvanta-deep">Acompañamiento profesional</h3>
-              <p className="mt-2 text-sm leading-7 text-[var(--contigo-muted)]">
-                La consulta farmacéutica individual está en preparación. No hay profesionales verificados ni agenda activa todavía. Puedes conocer la propuesta y dejar tu interés.
-              </p>
-              <Btn to="/contigo/planes" variant="secondary" size="sm" className="mt-4" iconRight={ArrowRight}>Conocer los planes</Btn>
-            </Card>
-          </div>
-        </ContigoSection>
+          </section>
 
-        <ContigoSection tone="white">
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <ContigoEyebrow>Otras rutas</ContigoEyebrow>
-              <h2 className="mt-2 font-display text-2xl font-extrabold text-edvanta-deep">Si tu cuidado incluye otra condición</h2>
+          <section className="s2 mn pc-dos">
+            <div className="wrap">
+              <div className="s2h"><h2>Comunidad y acompañamiento</h2></div>
+              <ul>
+                <li>
+                  <h3>No estás sola ni solo</h3>
+                  <p>La comunidad de Feliz Sin Tiroides reúne a personas que viven con una condición tiroidea. Es un espacio para compartir experiencias, no para consultas clínicas.</p>
+                  <div className="act">
+                    <Boton href={FST_COMMUNITY_URL} externo icono={MessageCircle}>Unirme a la comunidad</Boton>
+                  </div>
+                </li>
+                <li>
+                  <h3>Acompañamiento profesional</h3>
+                  <p>La consulta farmacéutica individual está en preparación. No hay profesionales verificados ni agenda activa todavía. Puedes conocer la propuesta y dejar tu interés.</p>
+                  <div className="act">
+                    <Boton to="/contigo/profesionales" tono="s">Ver acompañamiento</Boton>
+                    <Boton to="/contigo/planes" tono="s">Conocer los planes</Boton>
+                  </div>
+                </li>
+              </ul>
             </div>
-            <Btn to="/contigo/rutas" variant="secondary" size="sm" iconRight={ArrowRight}>Ver las seis rutas</Btn>
-          </div>
-          <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {CONTIGO_RUTAS.filter((r) => r.slug !== 'tiroides').slice(0, 3).map((r) => (
-              <RutaContigoCard key={r.slug} ruta={r} />
-            ))}
-          </div>
-        </ContigoSection>
+          </section>
+
+          <RutasPorCondicion
+            id="otras-rutas"
+            titulo="Si tu cuidado incluye otra condición"
+            texto="Estas rutas se están preparando. Déjanos tu correo y te avisamos."
+            conAbierta={false}
+          />
+        </Pg>
       </main>
       <SiteFooter />
     </div>

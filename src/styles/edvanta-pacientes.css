@@ -1,0 +1,144 @@
+/* ============================================================
+   Páginas de pacientes: lo que el diseño no trae
+   Migas, preguntas, formularios, el quinto plan y los listados
+   completos. Usa la hoja del sitio (edvanta-sitio.css) y solo
+   añade; todo queda dentro de .pg.pc.
+   Lo único fuera es .pc-form: los formularios compartidos tienen
+   sus propios estilos y no pueden vivir dentro de .pg.
+   ============================================================ */
+.pg.pc [hidden]{display:none!important}
+:where(.pg.pc) picture{display:contents}
+:where(.pg.pc) .pc-fuera{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* Migas de pan */
+:where(.pg.pc) .pc-migas{border-bottom:1px solid #e9e9f3;font-size:14px}
+:where(.pg.pc) .pc-migas ol{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px}
+:where(.pg.pc) .pc-migas li{display:flex;align-items:center;gap:8px;color:#152d60}
+:where(.pg.pc) .pc-migas a{display:flex;align-items:center;min-height:44px;color:#4a5a73;font-weight:500}
+:where(.pg.pc) .pc-migas a:hover{color:#1f666c;text-decoration:underline}
+:where(.pg.pc) .pc-migas .i{width:14px;height:14px;color:#8a93a8}
+
+/* Las anclas quedan debajo del encabezado fijo */
+:where(.pg.pc) section[id],:where(.pg.pc) .s2{scroll-margin-top:110px}
+.pc-form[id]{scroll-margin-top:110px}
+
+/* Encabezado de sección con enlace a la derecha */
+:where(.pg.pc) .pc-cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 40px}
+:where(.pg.pc) .pc-cab>.lk{min-height:44px;white-space:normal}
+:where(.pg.pc) .pc-nota{display:flex;gap:12px;align-items:flex-start;margin-top:34px!important;font-size:16px;max-width:60em}
+:where(.pg.pc) .pc-nota .i{color:#27747b;margin-top:2px}
+:where(.pg.pc) .pc-sub{font-size:clamp(25px,2.7vw,40px)}
+
+/* Lista con visto bueno */
+:where(.pg.pc) .pc-si{display:grid;gap:14px;margin-top:30px!important}
+:where(.pg.pc) .pc-si li{display:flex;gap:13px;align-items:flex-start;color:#33455f;font-size:17px}
+:where(.pg.pc) .pc-si .i{width:26px;height:26px;padding:5.5px;border-radius:50%;background:#c7e8e9;color:#215f64;stroke-width:2.6}
+
+:where(.pg.pc) .pc-si li:not(:last-child):before{display:none}
+:where(.pg.pc) .pc-si li{padding:0}
+:where(.pg.pc) .plv .bt{width:100%}
+
+/* Datos en pares: valoración y planes */
+:where(.pg.pc) .pc-dl{margin:18px 0 26px}
+:where(.pg.pc) .pc-dl div{display:flex;justify-content:space-between;gap:18px;padding:15px 0;border-bottom:1px solid #dddeeb}
+:where(.pg.pc) .pc-dl dt{color:#44566e}
+:where(.pg.pc) .pc-dl dd{margin:0;font-weight:600;text-align:right}
+
+/* Preguntas frecuentes */
+:where(.pg.pc) .pc-faq{border-top:1.5px solid #152d60;margin-top:40px}
+:where(.pg.pc) .pc-faq details{border-bottom:1px solid #d9d7e6}
+:where(.pg.pc) .pc-faq summary{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:44px;padding:22px 0;cursor:pointer;list-style:none}
+:where(.pg.pc) .pc-faq summary::-webkit-details-marker{display:none}
+:where(.pg.pc) .pc-faq h3{font-size:clamp(19px,1.6vw,23px);line-height:1.28}
+:where(.pg.pc) .pc-faq summary:hover h3{color:#215f64}
+:where(.pg.pc) .pc-faq summary>.i{width:36px;height:36px;padding:8.5px;border-radius:50%;border:1px solid #b3aed0;transition:transform .3s,background .3s,color .3s}
+:where(.pg.pc) .pc-faq details[open] summary>.i{transform:rotate(180deg);background:#152d60;border-color:#152d60;color:#fff}
+:where(.pg.pc) .pc-faq details>p{max-width:46em;padding-bottom:26px;font-size:17px}
+
+/* Ebooks: la misma estantería, con todo el catálogo */
+:where(.pg.pc) .shg p{font-size:15px;line-height:1.5;margin-bottom:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+:where(.pg.pc) .shg>a{display:flex;flex-direction:column;align-items:flex-start}
+:where(.pg.pc) .shg .bk3{width:100%;position:relative}
+:where(.pg.pc) .shg .ul{margin-top:auto}
+:where(.pg.pc) .shg+.act{margin-top:52px}
+
+/* Grupos de apoyo: el enlace grande y, debajo, inscribirse o entrar */
+:where(.pg.pc) .dr7 li{border-top:1px solid #bcd0d6;padding-bottom:18px}
+:where(.pg.pc) .dr7 li>a{border-top:0;height:auto;padding:24px 0 6px}
+:where(.pg.pc) .dr7 li b{font-size:25px}
+:where(.pg.pc) .dr7 em strong{display:block;color:#33455f;font-weight:600;margin-bottom:3px}
+:where(.pg.pc) .pc-acc{display:flex;flex-wrap:wrap;gap:0 26px;padding-left:76px}
+.pg.pc .pc-acc a{border:0;padding:0;height:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:15.5px;color:#215f64}
+.pg.pc .pc-acc a:hover{color:#152d60;text-decoration:underline}
+:where(.pg.pc) .pc-acc .i{width:18px;height:18px}
+:where(.pg.pc) .pc-cta{margin-top:24px!important}
+:where(.pg.pc) .no0 p{margin:6px 0 18px}
+
+/* Mapa del programa: cuatro columnas */
+:where(.pg.pc) .dr4.pc-cuatro .pc-lis{grid-template-columns:repeat(4,1fr)}
+:where(.pg.pc) .dr4.pc-cuatro li em{-webkit-line-clamp:3}
+
+/* Dos bloques de texto con acción */
+:where(.pg.pc) .mn li .act{margin-top:26px}
+@media(min-width:761px){:where(.pg.pc) .mn.pc-dos li{padding-bottom:0}}
+
+/* Planes: el quinto va como franja al pie de la tabla */
+:where(.pg.pc) .pl2 .num small{display:block;font:600 15px/1.3 Inter,sans-serif;letter-spacing:0;margin-top:6px}
+:where(.pg.pc) .pl2 .num{line-height:1.2}
+:where(.pg.pc) .pl2 li p+p{margin-top:-16px;font-size:14.5px}
+:where(.pg.pc) .pl2 .pc-franja{grid-column:1/-1;border-left:0!important;border-top:1px solid #dddeeb;display:grid;grid-template-columns:54px 1.1fr 1fr 1.4fr auto;gap:28px;align-items:center;padding:26px 28px}
+:where(.pg.pc) .pc-franja .ci{margin:0}
+:where(.pg.pc) .pc-franja h3{margin:4px 0 0;min-height:0}
+:where(.pg.pc) .pc-franja p{margin:0}
+:where(.pg.pc) .pc-franja .num{font-size:22px}
+:where(.pg.pc) .pc-franja .bt{margin:0;width:max-content!important}
+:where(.pg.pc) .pc-inc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:44px 60px;margin-top:48px}
+:where(.pg.pc) .pc-inc h3{font-size:22px;line-height:1.25}
+:where(.pg.pc) .pc-inc .pc-si{margin-top:16px!important;gap:10px}
+:where(.pg.pc) .pc-inc .pc-si li{font-size:16px}
+:where(.pg.pc) .pc-inc>div>p{margin-top:6px;font-size:16px}
+
+@media(min-width:1081px){:where(.pg.pc) .pl2 .on{margin-bottom:0}}
+
+/* Listas de temas en dos columnas, con flecha */
+:where(.pg.pc) .dr2 .pc-temas{margin-top:36px!important}
+:where(.pg.pc) .dr2 .pc-temas li a{align-items:center;padding:18px 0;grid-template-columns:1fr auto}
+:where(.pg.pc) .dr2 .pc-temas .i{color:#27747b;width:20px;height:20px}
+
+/* Formularios compartidos */
+.pc-form{background:linear-gradient(115deg,#e2f3f2,#f3f9f9 60%)}
+.pc-form.lila{background:linear-gradient(115deg,#efecf9,#f9f8fd 62%)}
+.pc-form>div{width:min(90%,1300px);margin:0 auto;padding:104px 0 112px;display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:start}
+.pc-form .pg{background:none}
+.pc-form__caja{background:#fff;border:1px solid #dddeeb;border-radius:32px;padding:36px;box-shadow:0 40px 80px -40px #152d6057;min-width:0}
+
+@media(max-width:1080px){
+  .pc-form>div{grid-template-columns:minmax(0,1fr);gap:40px;padding:72px 0 78px}
+  :where(.pg.pc) .dr4.pc-cuatro .pc-lis{grid-template-columns:1fr 1fr}
+  :where(.pg.pc) .pl2 .pc-franja{grid-template-columns:54px 1fr 1fr;gap:18px 24px}
+  :where(.pg.pc) .pc-franja p{grid-column:2/4}
+  :where(.pg.pc) .pc-franja .bt{grid-column:2/4}
+}
+@media(max-width:900px){
+  /* La foto de celular ya viene recortada en la persona */
+  :where(.pg.pc) .ha .ph{height:auto;aspect-ratio:1.25;max-height:420px;object-position:center 20%}
+}
+@media(max-width:760px){
+  .pc-form>div{padding:56px 0 60px}
+  .pc-form__caja{padding:22px 18px;border-radius:24px}
+  :where(.pg.pc) .bt{white-space:normal;line-height:1.25;text-align:left}
+  :where(.pg.pc) .dr4.pc-cuatro .pc-lis{grid-template-columns:minmax(0,1fr)}
+  :where(.pg.pc) .pc-acc{padding-left:70px;gap:0 14px}
+  .pg.pc .pc-acc a{font-size:15px}
+  :where(.pg.pc) .kt li{grid-template-columns:104px minmax(0,1fr);align-items:start}
+  :where(.pg.pc) .kt .bt{gap:10px;padding-left:20px}
+  :where(.pg.pc) .pl2 .pc-franja{display:flex;align-items:flex-start;gap:0;padding:38px 28px 32px}
+  :where(.pg.pc) .pc-franja .ci{margin-bottom:20px}
+  :where(.pg.pc) .pc-franja h3{margin:8px 0 22px}
+  :where(.pg.pc) .pc-franja .num{font-size:29px}
+  :where(.pg.pc) .pc-franja p{margin:12px 0 28px}
+  :where(.pg.pc) .pc-franja .bt{width:100%!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .pg.pc .bk3 img{transform:none}
+}

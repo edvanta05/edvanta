@@ -5,29 +5,26 @@
  *  Feliz Sin Tiroides es el programa de Edvanta para pacientes
  *  tiroideos: comunidad, ebooks, la guía gratis de levotiroxina y la
  *  atención farmacéutica. Lleva el encabezado y el pie de Edvanta con la
- *  barra del programa, y las piezas del sistema de diseño: la misma
- *  letra, los mismos botones y los mismos colores que el resto del sitio.
+ *  barra del programa, y las piezas del rediseño (clases .pg).
  *
- *  El orden es el de una visita: quién es la comunidad, qué se puede
- *  leer (ebooks), qué se lleva gratis (la guía), con quién hablar (la
- *  atención) y qué más hay en el programa.
+ *  El orden es el de una visita: quién es la comunidad y qué se puede
+ *  leer (ebooks), cómo unirse, qué se lleva gratis (la guía), con quién
+ *  hablar (la atención) y qué más hay en el programa.
  *
  *  Regla FST: venta solo por Hotmart (sin precio, sin carrito).
  * ============================================================
  */
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useState } from 'react';
 import {
-  ArrowLeft, ArrowRight, BookOpen, Check, ChartLine, GraduationCap, Leaf, MessageCircle, Pill, Sparkles,
-  UserRound, Users,
+  BookOpen, ChartLine, GraduationCap, Leaf, MessageCircle, Pill, Sparkles, UserRound, Users,
 } from 'lucide-react';
 import FstHeader from '../components/fst/FstHeader';
 import FstFooter from '../components/fst/FstFooter';
 import FstLeadForm from '../components/fst/FstLeadForm';
-import { HeroPaciente } from '../components/edvanta/heroes';
 import {
-  ArrowLink, Breadcrumb, Btn, IconButton, NavCard, Section, SectionHeading,
-} from '../components/edvanta/ui';
+  Antetitulo, Aviso, Boton, BotonMas, Enlace, HeroFoto, Icono, ListaSi, Migas, Pg, SeccionFormulario,
+} from '../components/contigo/PacientesPg';
 import { ebooks } from '../data/fst';
 import { rutaDeGuia } from '../data/guiasVenta';
 import { InsigniaDescuento } from '../components/edvanta/promo';
@@ -36,7 +33,7 @@ import { updatePageSeo } from '../utils/seo';
 import { trackEvent } from '../utils/analytics';
 import { trackLeadEvent } from '../lib/leadEvents';
 import { trackFstClick } from '../lib/fstClicks';
-import { esPortadaFinal, portadaChica } from '../data/portadas';
+import { portadaChica } from '../data/portadas';
 
 const WA_ATENCION = 'Hola Karla, quiero conocer la atención farmacéutica personalizada.';
 
@@ -70,33 +67,46 @@ const VALORACION = [
 
 const enHotmart = { target: '_blank', rel: 'noopener noreferrer sponsored' };
 
-function EbookCard({ e, onComprar }) {
+/** Las cuatro del diseño, con su tema; después, el resto del catálogo. */
+const DESTACADOS = {
+  'fst-recien-diagnosticados-hipotiroidismo': 'Hipotiroidismo',
+  'fst-levotiroxina-sin-sorpresas': 'Tratamiento',
+  'fst-nutrir-hashimoto': 'Alimentación',
+  'fst-insomnio-tiroides': 'Descanso',
+};
+const A_LA_VENTA = ebooks.filter((e) => e.featured || e.checkoutUrl || e.hotmartUrl);
+const CATALOGO = [
+  ...Object.keys(DESTACADOS).map((id) => A_LA_VENTA.find((e) => e.id === id)).filter(Boolean),
+  ...A_LA_VENTA.filter((e) => !DESTACADOS[e.id]).sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured))),
+];
+const VISTA_INICIAL = 4;
+
+function Ebook({ e, oculto, onComprar }) {
+  const guia = rutaDeGuia(e.id);
+  const destino = guia ? { to: guia } : { href: buyUrl(e), ...enHotmart };
   return (
-    <article className="ebook ds-card ds-card--interactive flex w-[80%] shrink-0 snap-start flex-col overflow-hidden sm:w-[calc(50%-10px)] lg:w-[calc(33.333%-14px)] xl:w-[calc(25%-15px)]">
-      <div className={`relative aspect-[16/11] overflow-hidden bg-edvanta-lilac ${esPortadaFinal(e.cover?.image) ? 'p-3' : ''}`}>
-        {rutaDeGuia(e.id) && <InsigniaDescuento className="absolute left-3 top-3 z-10" />}
-        {/* La portada final es vertical (2:3): se muestra entera, no recortada. */}
-        {esPortadaFinal(e.cover?.image)
-          ? <img src={portadaChica(e.cover.image)} alt={`Portada de ${e.name}`} width="400" height="600" loading="lazy" decoding="async" className="mx-auto h-full w-auto max-w-full rounded-[8px] object-contain shadow-[0_14px_26px_-18px_rgba(3,29,92,.6)]" />
-          : e.cover?.image && <img src={e.cover.image} alt={e.name} width="800" height="550" loading="lazy" decoding="async" className="h-full w-full object-cover" />}
-      </div>
-      <div className="flex flex-1 flex-col p-5">
-        {e.tag && <span className="ds-chip ds-chip--violet mb-3 self-start">{e.tag}</span>}
-        <h3 className="font-display text-lg font-extrabold leading-snug text-edvanta-deep">{e.name}</h3>
-        <p className="mt-2 flex-1 text-sm leading-6 text-edvanta-muted">{e.description}</p>
-        <div className="mt-5 flex items-center justify-between gap-3">
-          <span className="text-xs font-semibold text-edvanta-subtle">PDF · Hotmart</span>
-          {rutaDeGuia(e.id)
-            ? <Btn to={rutaDeGuia(e.id)} size="sm" iconRight={ArrowRight} onClick={() => onComprar(e)}>Ver la guía</Btn>
-            : <Btn href={buyUrl(e)} {...enHotmart} size="sm" onClick={() => onComprar(e)}>Ver más</Btn>}
-        </div>
-      </div>
-    </article>
+    <Enlace {...destino} className="ebook" hidden={oculto} onClick={() => onComprar(e)}>
+      <span className="bk3">
+        {guia && <InsigniaDescuento className="absolute right-3 top-3 z-10" />}
+        <img
+          src={portadaChica(e.cover?.image)}
+          alt={`Portada de ${e.name}`}
+          width="400"
+          height="600"
+          loading="lazy"
+          decoding="async"
+        />
+      </span>
+      <small>{DESTACADOS[e.id] || e.tag}</small>
+      <h3>{e.name}</h3>
+      <p>{e.description}</p>
+      <span className="ul">Ver el ebook</span>
+    </Enlace>
   );
 }
 
 export default function FelizSinTiroides() {
-  const carruselRef = useRef(null);
+  const [todos, setTodos] = useState(false);
 
   useEffect(() => {
     updatePageSeo({
@@ -107,18 +117,6 @@ export default function FelizSinTiroides() {
       jsonLd: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Feliz Sin Tiroides', url: 'https://edvanta.co/feliz-sin-tiroides' },
     });
   }, []);
-
-  const scrollCarrusel = (dir) => {
-    const el = carruselRef.current;
-    if (!el) return;
-    const card = el.querySelector('.ebook');
-    const step = card ? card.getBoundingClientRect().width + 20 : 300;
-    el.scrollBy({ left: dir * step, behavior: 'smooth' });
-  };
-
-  const coleccion = ebooks.find((e) => e.featured);
-  const restantes = ebooks.filter((e) => e !== coleccion && (e.checkoutUrl || e.hotmartUrl));
-  const catalogo = [coleccion, ...restantes].filter(Boolean);
 
   const onComprar = (e) => {
     trackEvent('fst_ebook_click', { id: e.id });
@@ -136,174 +134,143 @@ export default function FelizSinTiroides() {
     <div className="min-h-screen bg-white">
       <FstHeader />
       <main>
-        <HeroPaciente
-          breadcrumb={<Breadcrumb items={[{ label: 'Inicio', to: '/' }, { label: 'Para pacientes', to: '/contigo' }, { label: 'Feliz Sin Tiroides' }]} className="mb-8" />}
-          eyebrow="Feliz Sin Tiroides"
-          title="Únete a la comunidad de pacientes tiroideos más grande de habla hispana"
-          highlight="pacientes tiroideos"
-          lead="Información clara, ebooks prácticos y acompañamiento profesional para que entiendas tu tiroides y tomes decisiones con seguridad."
-          image="/img/fst-hero-profesional.jpg"
-          imageAlt="Atención farmacéutica profesional — Feliz Sin Tiroides"
-          note={{ title: 'Hecho por una química farmacéutica', text: 'que también vive sin tiroides.' }}
-          actions={(
-            <>
-              <Btn href={FST_COMMUNITY_URL} target="_blank" rel="noopener noreferrer" variant="teal" size="lg" icon={Users} onClick={alUnirse('hero')}>
-                Unirme a la comunidad
-              </Btn>
-              <Btn href="#ebooks" variant="secondary" size="lg">Explorar contenido</Btn>
-            </>
-          )}
-        />
-
-        {/* La comunidad */}
-        <Section id="comunidad" tone="white" bordered compact>
-          <p className="mx-auto max-w-3xl text-center font-display text-xl font-bold leading-snug text-edvanta-deep sm:text-2xl">
-            Más de <span className="text-edvanta-tealdark">10.000 pacientes</span> cuidan su salud tiroidea con FST Tiroides Care
-          </p>
-        </Section>
-
-        {/* Ebooks */}
-        <Section id="ebooks" tone="ice">
-          <div className="flex flex-wrap items-end justify-between gap-5">
-            <SectionHeading
-              eyebrow="Productos digitales"
-              title="Ebooks para cuidar tu tiroides"
-              desc="Descarga inmediata en PDF, escritos en lenguaje de paciente y con enfoque responsable."
-            />
-            <div className="hidden gap-2 sm:flex">
-              <IconButton icon={ArrowLeft} label="Ver ebooks anteriores" variant="secondary" onClick={() => scrollCarrusel(-1)} />
-              <IconButton icon={ArrowRight} label="Ver más ebooks" variant="secondary" onClick={() => scrollCarrusel(1)} />
-            </div>
-          </div>
-
-          <div
-            ref={carruselRef}
-            className="-mx-4 mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-6 pt-1 [scrollbar-width:none] sm:-mx-6 sm:px-6 lg:mx-0 lg:px-0 [&::-webkit-scrollbar]:hidden"
+        <Pg>
+          <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Para pacientes', to: '/contigo' }, { label: 'Feliz Sin Tiroides' }]} />
+          <HeroFoto
+            estrecho
+            foto="comunidad-tiroidea-en-el-jardin"
+            alt="Tres mujeres conversan y ríen mientras toman té en una mesa de jardín"
           >
-            {catalogo.map((e) => <EbookCard key={e.id} e={e} onComprar={onComprar} />)}
-          </div>
+            <Antetitulo icono={Users}>Feliz Sin Tiroides</Antetitulo>
+            <h1 className="h1 sm">Únete a la comunidad de pacientes tiroideos <em>más grande de habla hispana</em></h1>
+            <p className="ld">Información clara, ebooks prácticos y acompañamiento profesional para que entiendas tu tiroides y tomes decisiones con seguridad.</p>
+            <div className="act">
+              <Boton href={FST_COMMUNITY_URL} externo icono={MessageCircle} onClick={alUnirse('hero')}>Unirme a la comunidad</Boton>
+              <Boton href="#ebooks" tono="s">Explorar contenido</Boton>
+            </div>
+            <Aviso icono={Users}>Más de 10.000 pacientes con FST Tiroides Care</Aviso>
+          </HeroFoto>
 
-          <div className="mt-6 text-center">
-            <Btn
-              href={FST_COLECCION_HOTMART}
-              {...enHotmart}
-              variant="secondary"
-              iconRight={ArrowRight}
-              onClick={() => {
-                trackEvent('fst_ebook_click', { id: 'coleccion' });
-                trackLeadEvent('hotmart_clicked', { productId: 'fst-coleccion-sana', resourceName: 'Colección Sana tu Tiroides' });
-                trackFstClick({ section: 'coleccion', element: 'cta_coleccion_completa', label: 'Ver la Colección completa', destination: FST_COLECCION_HOTMART });
-              }}
-            >
-              Ver la Colección completa
-            </Btn>
-          </div>
-        </Section>
+          {/* Ebooks */}
+          <section id="ebooks" className="s2 sh">
+            <div className="wrap">
+              <div className="s2h">
+                <h2>Ebooks para cuidar tu tiroides</h2>
+                <p>Descarga inmediata en PDF, escritos en lenguaje de paciente y con enfoque responsable. La compra se hace en Hotmart.</p>
+              </div>
+              <div className="shg">
+                {CATALOGO.map((x, i) => (
+                  <Ebook key={x.id} e={x} oculto={!todos && i >= VISTA_INICIAL} onComprar={onComprar} />
+                ))}
+              </div>
+              <div className="act">
+                {!todos && CATALOGO.length > VISTA_INICIAL && (
+                  <BotonMas onClick={() => setTodos(true)}>{`Ver todo el catálogo (${CATALOGO.length})`}</BotonMas>
+                )}
+                <Boton
+                  href={FST_COLECCION_HOTMART}
+                  {...enHotmart}
+                  tono="s"
+                  onClick={() => {
+                    trackEvent('fst_ebook_click', { id: 'coleccion' });
+                    trackLeadEvent('hotmart_clicked', { productId: 'fst-coleccion-sana', resourceName: 'Colección Sana tu Tiroides' });
+                    trackFstClick({ section: 'coleccion', element: 'cta_coleccion_completa', label: 'Ver la Colección completa', destination: FST_COLECCION_HOTMART });
+                  }}
+                >
+                  Ver la Colección completa
+                </Boton>
+              </div>
+            </div>
+          </section>
+
+          {/* La comunidad */}
+          <section id="comunidad" className="s2 dk">
+            <div className="wrap">
+              <div className="s2h">
+                <h2>Más de 10.000 pacientes cuidan su salud tiroidea con FST Tiroides Care</h2>
+                <p>La comunidad se reúne por WhatsApp. Es un espacio para compartir experiencias, no para consultas clínicas.</p>
+                <Boton href={FST_COMMUNITY_URL} externo tono="w" icono={MessageCircle} onClick={alUnirse('comunidad')}>Unirme a la comunidad</Boton>
+              </div>
+            </div>
+          </section>
+        </Pg>
 
         {/* Guía gratis (captación) */}
-        <Section id="guia-gratis" tone="aqua">
-          <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-14">
-            <div className="lg:pt-4">
-              <SectionHeading
-                eyebrow="Recurso gratuito"
-                tone="teal"
-                title="Tu guía de levotiroxina, sin costo"
-                desc="Horarios, alimentos e interacciones en lenguaje claro, para que tu tratamiento por fin funcione. Escrita por una Química Farmacéutica que también vive sin tiroides."
-              />
-              <ul className="mt-6 flex flex-wrap gap-2">
-                {['Horarios', 'Alimentos', 'Interacciones', 'PDF gratis'].map((t) => (
-                  <li key={t} className="ds-chip ds-chip--teal">{t}</li>
-                ))}
-              </ul>
-              <ArrowLink to="/recurso/levotiroxina" className="mt-6">Conoce la guía por dentro</ArrowLink>
-            </div>
-            <div className="ds-card p-5 sm:p-7">
-              <FstLeadForm compact />
-            </div>
-          </div>
-        </Section>
-
-        {/* Atención farmacéutica */}
-        <Section id="atencion" tone="lavender">
-          <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-16">
-            <div>
-              <SectionHeading
-                eyebrow="Servicio uno a uno"
-                tone="violet"
-                title="Atención farmacéutica personalizada"
-                desc="Medicación, alimentación y bienestar emocional, en una sola conversación."
-              />
-              <div className="mt-5 flex flex-wrap gap-2">
-                <span className="ds-chip ds-chip--violet">Enfoque biopsicosocial</span>
-                <span className="ds-chip ds-chip--violet">100 % virtual</span>
+        <SeccionFormulario
+          id="guia-gratis"
+          texto={(
+            <>
+              <div className="s2h">
+                <h2>Tu guía de levotiroxina, sin costo</h2>
+                <p>Horarios, alimentos e interacciones en lenguaje claro, para que tu tratamiento por fin funcione. Escrita por una Química Farmacéutica que también vive sin tiroides.</p>
               </div>
-              <ul className="mt-8 grid gap-5">
-                {BENEFICIOS.map((b) => (
-                  <li key={b} className="flex items-start gap-3.5">
-                    <span className="ds-icon-tile ds-icon-tile--teal h-8 w-8 shrink-0 rounded-full"><Check className="h-4 w-4" aria-hidden="true" /></span>
-                    <p className="text-[15px] leading-7 text-edvanta-deep">{b}</p>
+              <ListaSi items={['Horarios', 'Alimentos', 'Interacciones', 'PDF gratis']} />
+              <div className="act">
+                <Boton to="/recurso/levotiroxina" tono="s">Conoce la guía por dentro</Boton>
+              </div>
+            </>
+          )}
+        >
+          <FstLeadForm compact />
+        </SeccionFormulario>
+
+        <Pg>
+          {/* Atención farmacéutica */}
+          <section id="atencion" className="s2 sv">
+            <div className="wrap">
+              <div>
+                <div className="s2h">
+                  <h2>Atención farmacéutica personalizada</h2>
+                  <p>Medicación, alimentación y bienestar emocional, en una sola conversación. Enfoque biopsicosocial y 100 % virtual.</p>
+                </div>
+                <ListaSi items={BENEFICIOS} />
+              </div>
+              <div className="svv">
+                <div className="plv">
+                  <b>Valoración inicial</b>
+                  <p>Una videollamada conmigo para revisar tu caso completo.</p>
+                  <dl className="pc-dl">
+                    {VALORACION.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
+                  </dl>
+                  <Boton
+                    href={waLink(WA_ATENCION)}
+                    externo
+                    icono={MessageCircle}
+                    onClick={() => {
+                      trackEvent('fst_atencion_click');
+                      trackLeadEvent('pharmaceutical_service_clicked', { source: 'landing' });
+                      trackFstClick({ section: 'servicios', element: 'cta_atencion', label: 'Conocer atención farmacéutica', destination: waLink(WA_ATENCION) });
+                    }}
+                  >
+                    Conocer la atención
+                  </Boton>
+                  <p className="pc-nota">No sustituye la consulta con tu médico tratante.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          {/* Todo el programa */}
+          <section className="s2 dr4 pc-cuatro">
+            <div className="wrap">
+              <div className="s2h">
+                <h2>Explora Feliz Sin Tiroides</h2>
+                <p>Guías, herramientas, comunidad y tu espacio personal para acompañar tu proceso.</p>
+              </div>
+              <ul className="pc-lis">
+                {EXPLORA.map((item) => (
+                  <li key={item.label}>
+                    <Enlace to={item.to} href={item.href} externo={item.external} onClick={item.external ? alUnirse('explora') : undefined}>
+                      <span className="ci"><Icono de={item.icon} /></span>
+                      <b>{item.label}</b>
+                      <em>{item.desc}</em>
+                    </Enlace>
                   </li>
                 ))}
               </ul>
             </div>
-
-            <aside className="ds-card relative overflow-hidden p-6 sm:p-8">
-              <div className="absolute inset-x-0 top-0 h-1.5" style={{ background: 'var(--ds-grad-brand)' }} aria-hidden="true" />
-              <h3 className="font-display text-xl font-extrabold text-edvanta-deep">Valoración inicial</h3>
-              <p className="mt-1 text-sm leading-6 text-edvanta-muted">Una videollamada conmigo para revisar tu caso completo.</p>
-              <dl className="mt-5 divide-y divide-edvanta-border">
-                {VALORACION.map(([k, v]) => (
-                  <div key={k} className="flex justify-between gap-4 py-3.5 text-[15px]">
-                    <dt className="text-edvanta-muted">{k}</dt>
-                    <dd className="text-right font-semibold text-edvanta-deep">{v}</dd>
-                  </div>
-                ))}
-              </dl>
-              <Btn
-                href={waLink(WA_ATENCION)}
-                target="_blank"
-                rel="noopener noreferrer"
-                variant="teal"
-                block
-                icon={MessageCircle}
-                className="mt-6"
-                onClick={() => {
-                  trackEvent('fst_atencion_click');
-                  trackLeadEvent('pharmaceutical_service_clicked', { source: 'landing' });
-                  trackFstClick({ section: 'servicios', element: 'cta_atencion', label: 'Conocer atención farmacéutica', destination: waLink(WA_ATENCION) });
-                }}
-              >
-                Conocer la atención farmacéutica
-              </Btn>
-              <p className="mt-3 text-center text-xs text-edvanta-subtle">No sustituye la consulta con tu médico tratante.</p>
-            </aside>
-          </div>
-        </Section>
-
-        {/* Todo el programa */}
-        <Section tone="white">
-          <SectionHeading
-            eyebrow="Todo en un lugar"
-            title="Explora Feliz Sin Tiroides"
-            desc="Guías, herramientas, comunidad y tu espacio personal para acompañar tu proceso."
-          />
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {EXPLORA.map((item, i) => (
-              <NavCard
-                key={item.label}
-                to={item.to}
-                href={item.href}
-                external={item.external}
-                icon={item.icon}
-                tone={i % 2 ? 'violet' : 'teal'}
-                title={item.label}
-                desc={item.desc}
-                cta={item.external ? 'Unirme' : 'Entrar'}
-                onClick={item.external ? alUnirse('explora') : undefined}
-              />
-            ))}
-          </div>
-        </Section>
+          </section>
+        </Pg>
       </main>
       <FstFooter />
     </div>

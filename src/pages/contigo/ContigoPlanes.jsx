@@ -6,13 +6,14 @@
  */
 
 import { useEffect } from 'react';
-import { ArrowRight, CheckCircle2, Info } from 'lucide-react';
+import {
+  Building2, HeartHandshake, Layers, ShieldCheck, Sparkles, UserCheck, Users,
+} from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
-import { Breadcrumb, Btn, Card, Faq } from '../../components/edvanta/ui';
 import {
-  ContigoEyebrow, ContigoSection, PlanContigoCard,
-} from '../../components/contigo/ContigoPieces';
+  Antetitulo, Aviso, Boton, HeroFoto, Icono, ListaSi, Migas, Pg, Preguntas, SeccionFormulario,
+} from '../../components/contigo/PacientesPg';
 import FormularioSolicitud from '../../components/formularios/FormularioSolicitud';
 import { CONTIGO_PLANES } from '../../data/edvanta/contigo';
 import { updatePageSeo } from '../../utils/seo';
@@ -35,6 +36,26 @@ const FAQ = [
     a: 'No. Los valores de esta página son de prueba para discutir el piloto. Deben validarse con costos, impuestos y condiciones reales antes de cualquier cobro.',
   },
 ];
+
+const ICONOS = {
+  comunidad: Users, plus: Sparkles, consulta: UserCheck, 'nutricion-psicologia': HeartHandshake, instituciones: Building2,
+};
+const ESTADO = { disponible: 'Disponible' };
+
+// La tabla del diseño tiene cuatro columnas; la quinta propuesta (otra
+// disciplina) va como franja al pie. Todo sale de CONTIGO_PLANES.
+const EN_FRANJA = 'nutricion-psicologia';
+const PLANES = [
+  ...CONTIGO_PLANES.filter((p) => p.id !== EN_FRANJA),
+  ...CONTIGO_PLANES.filter((p) => p.id === EN_FRANJA),
+];
+
+/** «$39.000 COP/mes» → la cifra grande y, debajo, su unidad. */
+function Precio({ children }) {
+  const [, cifra, unidad] = /^(\$[\d.]+ COP)\s*\/?\s*(.*)$/.exec(children) || [null, children, ''];
+  const texto = /^por /.test(unidad) ? unidad : `al ${unidad}`;
+  return <b className="num">{cifra}{unidad && <small>{texto}</small>}</b>;
+}
 
 export default function ContigoPlanes() {
   useEffect(() => {
@@ -59,79 +80,105 @@ export default function ContigoPlanes() {
     <div className="contigo-page min-h-screen bg-white">
       <SiteHeader />
       <main>
-        <header className="border-b border-[var(--contigo-border)] bg-white">
-          <div className="mx-auto w-full max-w-[1200px] px-5 pb-10 pt-8 sm:px-6 lg:px-8 lg:pb-14 lg:pt-12">
-            <Breadcrumb items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo', to: '/contigo' }, { label: 'Planes' }]} className="mb-8" />
-            <ContigoEyebrow>Planes y servicios</ContigoEyebrow>
-            <h1 className="mt-4 max-w-3xl font-display text-[2.1rem] font-extrabold leading-[1.1] tracking-[-0.035em] text-edvanta-blue sm:text-[2.65rem] lg:text-[3rem]">
-              Educación, herramientas y acompañamiento por separado
-            </h1>
-            <p className="mt-5 max-w-2xl text-[17px] leading-8 text-[var(--contigo-muted)]">
-              La comunidad es gratuita. La membresía y la consulta son propuestas de piloto con precios de prueba. Esta versión no procesa pagos.
-            </p>
-            <div className="mt-6 flex items-start gap-2 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm leading-6 text-amber-900">
-              <Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
-              <span>Los valores son hipótesis de trabajo. No se cobran en esta versión y no deben tratarse como tarifas definitivas.</span>
+        <Pg>
+          <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo', to: '/contigo' }, { label: 'Planes' }]} />
+          <HeroFoto
+            foto="planes-conversacion-con-profesional"
+            alt="Profesional de la salud con bata escucha a una paciente al otro lado de una mesa"
+          >
+            <Antetitulo icono={Layers}>Planes y servicios</Antetitulo>
+            <h1 className="h1 sm">Educación, herramientas y acompañamiento <em>por separado</em></h1>
+            <p className="ld">La comunidad es gratuita. La membresía y la consulta son propuestas de piloto con precios de prueba. Esta versión no procesa pagos.</p>
+            <div className="act">
+              <Boton to="/feliz-sin-tiroides#comunidad">Ir a la comunidad</Boton>
+              <Boton href="#interes" tono="s">Recibir novedades</Boton>
             </div>
-          </div>
-        </header>
+          </HeroFoto>
 
-        <ContigoSection tone="white">
-          <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {CONTIGO_PLANES.map((p) => (
-              <PlanContigoCard key={p.id} plan={p} destacado={p.id === 'plus'} />
-            ))}
-          </div>
-        </ContigoSection>
+          <section className="s2 pl2" id="planes">
+            <div className="wrap">
+              <div className="s2h">
+                <h2>Elige cómo quieres empezar</h2>
+                <p>Los valores son hipótesis de trabajo. No se cobran en esta versión y no deben tratarse como tarifas definitivas.</p>
+              </div>
+              <ul>
+                {PLANES.map((p) => {
+                  const abierto = p.estado === 'disponible';
+                  const franja = p.id === EN_FRANJA;
+                  const titulo = <><small>{ESTADO[p.estado] || 'En preparación'}</small><h3>{p.nombre}</h3></>;
+                  return (
+                    <li key={p.id} className={franja ? 'pc-franja' : abierto ? 'on' : ''}>
+                      <span className="ci"><Icono de={ICONOS[p.id] || Layers} /></span>
+                      {franja ? <div>{titulo}</div> : titulo}
+                      <Precio>{p.precio}</Precio>
+                      {franja
+                        ? <p>{p.lema}. {p.nota}</p>
+                        : <><p>{p.lema}.</p><p>{p.nota}</p></>}
+                      <Boton to={p.cta.to} tono={abierto ? 'w' : 's'}>{p.cta.label}</Boton>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          </section>
 
-        <ContigoSection id="interes" tone="sage">
-          <div className="grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:items-start">
-            <div>
-              <ContigoEyebrow>Lista de interés</ContigoEyebrow>
-              <h2 className="mt-3 font-display text-3xl font-extrabold tracking-[-0.025em] text-edvanta-deep sm:text-4xl">
-                Avísame cuando los planes estén disponibles
-              </h2>
-              <p className="mt-4 text-base leading-7 text-[var(--contigo-muted)]">
-                Déjanos tu correo si quieres conocer el avance del piloto. No se te cobrará nada y no se activará una membresía por este formulario.
-              </p>
-              <ul className="mt-6 space-y-3">
-                {[
+          <section className="s2 pl">
+            <div className="wrap">
+              <div className="s2h"><h2>Qué incluye cada propuesta</h2></div>
+              <div className="pc-inc">
+                {PLANES.map((p) => (
+                  <div key={p.id}>
+                    <h3>{p.nombre}</h3>
+                    <ListaSi items={p.incluye} />
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        </Pg>
+
+        <SeccionFormulario
+          id="interes"
+          texto={(
+            <>
+              <div className="s2h">
+                <h2>Avísame cuando los planes estén disponibles</h2>
+                <p>Déjanos tu correo si quieres conocer el avance del piloto. No se te cobrará nada y no se activará una membresía por este formulario.</p>
+              </div>
+              <ListaSi
+                items={[
                   'La comunidad gratuita sigue abierta en Feliz Sin Tiroides.',
                   'La consulta individual se activará cuando exista un profesional verificado y agenda.',
                   'Los precios se confirmarán antes de habilitar cualquier pago.',
-                ].map((x) => (
-                  <li key={x} className="flex items-start gap-2.5 text-sm leading-6 text-edvanta-deep">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[var(--contigo-primary)]" aria-hidden="true" />
-                    {x}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <Card className="bg-white">
-              <FormularioSolicitud
-                tipo="interes"
-                referencia="contigo-planes"
-                roles={['paciente', 'cuidador', 'otro']}
-                pacientes
-                boton="Quiero recibir novedades"
-                exito="Te escribiremos cuando los planes tengan condiciones revisadas. No se activó ningún cobro."
-                resumenWa="Quiero recibir novedades de los planes de Edvanta Contigo."
+                ]}
               />
-            </Card>
-          </div>
-        </ContigoSection>
+            </>
+          )}
+        >
+          <FormularioSolicitud
+            tipo="interes"
+            referencia="contigo-planes"
+            roles={['paciente', 'cuidador', 'otro']}
+            pacientes
+            boton="Quiero recibir novedades"
+            exito="Te escribiremos cuando los planes tengan condiciones revisadas. No se activó ningún cobro."
+            resumenWa="Quiero recibir novedades de los planes de Edvanta Contigo."
+          />
+        </SeccionFormulario>
 
-        <ContigoSection tone="white">
-          <ContigoEyebrow>Preguntas frecuentes</ContigoEyebrow>
-          <h2 className="mt-3 font-display text-3xl font-extrabold tracking-[-0.025em] text-edvanta-deep sm:text-4xl">
-            Antes de decidir
-          </h2>
-          <Faq items={FAQ} className="mt-6 max-w-4xl" />
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Btn to="/contigo/tiroides" variant="secondary" iconRight={ArrowRight}>Volver a salud tiroidea</Btn>
-            <Btn to="/contigo/red-profesional" variant="ghost" iconRight={ArrowRight}>Soy profesional</Btn>
-          </div>
-        </ContigoSection>
+        <Pg>
+          <section className="s2" id="preguntas">
+            <div className="wrap">
+              <div className="s2h"><h2>Antes de decidir</h2></div>
+              <Preguntas items={FAQ} />
+              <Aviso icono={ShieldCheck}>Educación y herramientas. No diagnostica ni modifica tu tratamiento. Si tienes una urgencia, acude a un servicio de salud.</Aviso>
+              <div className="act">
+                <Boton to="/contigo/tiroides" tono="s">Volver a salud tiroidea</Boton>
+                <Boton to="/contigo/red-profesional" tono="s">Soy profesional</Boton>
+              </div>
+            </div>
+          </section>
+        </Pg>
       </main>
       <SiteFooter />
     </div>

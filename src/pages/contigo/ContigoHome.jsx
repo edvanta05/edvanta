@@ -2,9 +2,9 @@
  * ============================================================
  *  ContigoHome.jsx — /contigo (inicio de pacientes)
  *
- *  Un catálogo de guías: el héroe de Edvanta Contigo y enseguida lo que
- *  se ofrece. Primero lo más nuevo y lo gratis; después las guías de
- *  Feliz Sin Tiroides por tema, las rutas por condición y artículos.
+ *  El héroe de Edvanta Contigo y las rutas por condición (diseño nuevo,
+ *  .pg); enseguida el catálogo de guías: lo más nuevo, lo gratis, las
+ *  guías de Feliz Sin Tiroides por tema y artículos.
  *  Mi cuidado, la atención farmacéutica, la red profesional, los
  *  planes y las preguntas quedan en botones que abren su contenido. Al
  *  final, una encuesta corta.
@@ -17,19 +17,22 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight, Building2, HeartPulse, HelpCircle, Layers, MessageCircle, Pill, ShieldCheck, Stethoscope, Users,
+  ArrowRight, Building2, Download, Heart, HeartPulse, HelpCircle, Layers, MessageCircle, Pill, ShieldCheck, Stethoscope, Users,
 } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
-import { Breadcrumb, Btn, Faq } from '../../components/edvanta/ui';
+import { Btn, Faq } from '../../components/edvanta/ui';
 import {
-  ContigoEyebrow, ContigoHeroVisual, HerramientaContigoCard, IconoContigo, PlanContigoCard,
+  HerramientaContigoCard, IconoContigo, PlanContigoCard,
 } from '../../components/contigo/ContigoPieces';
 import {
-  EncuestaRapida, FilaDeCatalogo, ServiciosPlegados, TarjetaArticulo, TarjetaLibro, TarjetaRuta, useArticulosRecientes,
+  Antetitulo, Aviso, Boton, Flotante, HeroFoto, Migas, Pg, RutasPorCondicion,
+} from '../../components/contigo/PacientesPg';
+import {
+  EncuestaRapida, FilaDeCatalogo, ServiciosPlegados, TarjetaArticulo, TarjetaLibro, useArticulosRecientes,
 } from '../../components/edvanta/catalogo';
 import {
-  CONTIGO_FAQ, CONTIGO_HERRAMIENTAS, CONTIGO_PASOS, CONTIGO_PLANES, CONTIGO_RUTAS, RED_PROFESIONAL,
+  CONTIGO_FAQ, CONTIGO_HERRAMIENTAS, CONTIGO_PASOS, CONTIGO_PLANES, RED_PROFESIONAL,
 } from '../../data/edvanta/contigo';
 import { GRUPOS_FST, ROLES_PACIENTES, tienePortadaPrestada } from '../../data/edvanta/catalogoInicio';
 import { ebooks, servicios as SERVICIOS_FST } from '../../data/fst';
@@ -112,15 +115,6 @@ export default function ContigoHome() {
   const grupos = GRUPOS_FST
     .map((g) => ({ ...g, libros: g.ids.map(porId).filter(Boolean).map(libroFST) }))
     .filter((g) => g.libros.length);
-  const rutas = CONTIGO_RUTAS.map((r) => ({
-    id: r.slug,
-    nombre: r.nombre,
-    to: r.to,
-    portada: r.imagen,
-    insignia: r.estado === 'disponible' ? 'Disponible' : 'Próximamente',
-    antetitulo: 'Ruta por condición',
-    accion: r.estado === 'disponible' ? 'Entrar a la ruta' : 'Avísame cuando abra',
-  }));
 
   const servicios = [
     {
@@ -241,37 +235,31 @@ export default function ContigoHome() {
     <div className="contigo-page min-h-screen bg-white">
       <SiteHeader />
       <main>
-        <header className="border-b border-[var(--contigo-border)] bg-white">
-          <div className="mx-auto w-full max-w-[1200px] px-5 pb-12 pt-8 sm:px-6 lg:px-8 lg:pb-16 lg:pt-12">
-            <Breadcrumb items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo' }]} className="mb-8" />
-            <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1.03fr)_minmax(0,0.97fr)] lg:gap-14">
-              <div>
-                <ContigoEyebrow>Edvanta Contigo</ContigoEyebrow>
-                <h1 className="mt-4 font-display text-[2.2rem] font-extrabold leading-[1.08] tracking-[-0.035em] text-edvanta-blue sm:text-[2.8rem] lg:text-[3.1rem]">
-                  Tu salud merece un espacio que te acompañe
-                </h1>
-                <p className="mt-5 max-w-xl text-[17px] leading-8 text-[var(--contigo-muted)]">
-                  Guías, cursos y herramientas para comprender tu tratamiento y organizar tu cuidado.
-                </p>
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                  <Btn href="#guias" size="lg" iconRight={ArrowRight} className="!bg-[var(--contigo-primary)] hover:!bg-[var(--contigo-primary-strong)]">
-                    Ver las guías
-                  </Btn>
-                  <Btn to="/contigo/rutas" variant="secondary" size="lg" icon={HeartPulse}>
-                    Encuentra tu ruta
-                  </Btn>
-                </div>
-                <p className="mt-5 flex items-start gap-2 text-xs leading-5 text-[var(--contigo-muted)]">
-                  <ShieldCheck className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[var(--contigo-primary)]" aria-hidden="true" />
-                  Educación y herramientas. No diagnostica ni modifica tu tratamiento.
-                </p>
-              </div>
-              <ContigoHeroVisual />
+        <Pg>
+          <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo' }]} />
+          <HeroFoto
+            tono="m"
+            foto="contigo-acompanamiento"
+            alt="Una química farmacéutica con bata conversa con una paciente en una sala luminosa y le toma la mano"
+            flotante={<Flotante icono={Download} arriba="Descarga gratuita" texto="Cómo tomar la levotiroxina" to="/recurso/levotiroxina" />}
+          >
+            <Antetitulo icono={Heart}>Edvanta Contigo</Antetitulo>
+            <h1 className="h1 md">Tu salud merece un espacio <em>que te acompañe</em></h1>
+            <p className="ld">Guías, cursos y herramientas para comprender tu tratamiento y organizar tu cuidado.</p>
+            <div className="act">
+              <Boton href="#guias">Ver las guías</Boton>
+              <Boton href="#rutas" tono="s">Encuentra tu ruta</Boton>
             </div>
-          </div>
-        </header>
+            <Aviso icono={ShieldCheck}>Educación y herramientas. No diagnostica ni modifica tu tratamiento.</Aviso>
+          </HeroFoto>
+          <RutasPorCondicion
+            id="rutas"
+            titulo="Rutas por condición"
+            texto="Hoy está abierta la salud tiroidea; las demás se preparan."
+          />
+        </Pg>
 
-        {/* Las guías, primero */}
+        {/* Las guías */}
         <div id="guias" className="scroll-mt-28 bg-white pt-4">
           <FilaDeCatalogo
             id="lo-mas-nuevo"
@@ -308,19 +296,8 @@ export default function ContigoHome() {
           ))}
         </div>
 
-        {/* Rutas y artículos */}
+        {/* Artículos */}
         <div className="border-t border-edvanta-border bg-edvanta-bg pt-4">
-          <FilaDeCatalogo
-            id="rutas"
-            titulo="Rutas por condición"
-            subtitulo="Hoy está abierta la salud tiroidea; las demás se preparan"
-            icono="Route"
-            tono="teal"
-            ancho="ruta"
-            items={rutas}
-            render={(r) => <TarjetaRuta ruta={r} />}
-            verTodo={{ to: '/contigo/rutas', label: 'Ver las rutas' }}
-          />
           <FilaDeCatalogo
             id="articulos"
             titulo="Artículos de salud"
