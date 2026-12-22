@@ -12,7 +12,7 @@
  * Romano 2025 no fue aleatorizado y Tandun 2019 comparó hogares: se dice.
  */
 import {
-  ACG, BEERS, MACHADO13, MACHADO14, ROMANO, ROSTOM, SPERBER, TAKEDA20, TANDUN,
+  ACG, BEERS, CASTRO, MACHADO13, MACHADO14, ROMANO, ROSTOM, SPERBER, TAKEDA20, TANDUN,
   WU,
 } from './fuentes.mjs';
 
@@ -62,7 +62,7 @@ export default {
       ancho: 1400,
       alto: 1252,
       alt: 'Endoscopia del estómago: una herida ovalada con el fondo blanco amarillento, rodeada de mucosa roja e hinchada.',
-      pie: 'Una úlcera de casi un centímetro en el estómago de un hombre de 61 años. Llegó a urgencias después de tres días de vómito con sangre y heces negras, con la hemoglobina en 6,8 [7]. No es doña Dora, pero es lo que su palidez obliga a pensar.',
+      pie: 'Una úlcera de casi un centímetro en el estómago de un hombre de 61 años. Llegó a urgencias después de tres días de vómito con sangre y heces negras, con la hemoglobina en 6,8 [8]. No es doña Dora, pero es lo que su palidez obliga a pensar.',
       credito: {
         fuente: 'Wu D, Wei H, Sun DY, et al. Medicine (Baltimore). 2026;105(40):e50817, figura 1',
         url: 'https://doi.org/10.1097/MD.0000000000050817',
@@ -116,7 +116,8 @@ export default {
       parrafos: [
         'Hay un medicamento que se volvió paisaje. En octubre de 2010, un grupo de la Universidad Tecnológica de Pereira miró lo que se despachó en un solo mes a afiliados del sistema de salud colombiano. Encontró 113.560 fórmulas de la familia del omeprazol [1].',
         'Después revisaron para qué era cada una. En casi una de cada cuatro no apareció ninguna razón que la justificara. Y al sumar los costos, lo injustificado pesaba más que lo justificado: unos 2,2 millones de dólares al año contra 1,6 [1]. Son datos viejos y salieron de registros, no de conversaciones con la gente. Aun así, son los que tenemos de casa.',
-        'En el hospital pasó algo parecido. En una institución de tercer nivel siguieron a 778 personas hospitalizadas que recibían un antiulceroso. En casi la mitad, la fórmula no tenía justificación [5].',
+        'Hay un dato más reciente que apunta al mismo lado. En 2017 buscaron a las personas que tomaban quince medicamentos o más. Casi nueve de cada diez llevaban en la lista uno para el estómago [5].',
+        'En el hospital pasó algo parecido. En una institución de tercer nivel siguieron a 778 personas hospitalizadas que recibían un antiulceroso. En casi la mitad, la fórmula no tenía justificación [6].',
         '¿Cómo se llega ahí? Sin mala intención. Alguien lo formula por dos semanas para acompañar un antiinflamatorio. El dolor se va, el antiinflamatorio se suspende y la cápsula de la mañana se queda. Pasan los años y ya nadie recuerda quién la puso. A ese olvido le vamos a dedicar varias clases.',
         'También existe el olvido contrario, y es más peligroso. La persona que sí necesita protección y no la tiene. Quédate con esa idea, porque nos devuelve al mostrador de Duitama.',
       ],
@@ -125,7 +126,7 @@ export default {
       titulo: 'Tres preguntas antes de la caja',
       parrafos: [
         'La primera es **desde cuándo**. Una agriera de tres días después de un matrimonio no es lo mismo que una de dos años. Para la molestia típica y sin señales de alarma, la guía del Colegio Americano de Gastroenterología propone un ciclo de ocho semanas y después intentar suspender [2]. Dos años de cajas compradas por cuenta propia ya son una conversación pendiente.',
-        'La segunda es **qué más se toma**. Aquí hay que preguntar con nombres y con partes del cuerpo, porque mucha gente no cuenta como medicamento lo que compra sin fórmula. «¿Qué se toma para el dolor?». «¿Y para las rodillas?». «¿Algo para el corazón?». Los antiinflamatorios como el naproxeno pueden abrir úlceras que sangran. El riesgo crece después de los 75 años, y también si se mezclan con anticoagulantes, antiplaquetarios o corticoides [6].',
+        'La segunda es **qué más se toma**. Aquí hay que preguntar con nombres y con partes del cuerpo, porque mucha gente no cuenta como medicamento lo que compra sin fórmula. «¿Qué se toma para el dolor?». «¿Y para las rodillas?». «¿Algo para el corazón?». Los antiinflamatorios como el naproxeno pueden abrir úlceras que sangran. El riesgo crece después de los 75 años, y también si se mezclan con anticoagulantes, antiplaquetarios o corticoides [7].',
         'La tercera es la que más pena da: **¿ha notado algo raro al ir al baño?**. Heces negras y pegajosas, como alquitrán, o vómito con sangre, son sangrado hasta que se demuestre lo contrario. La guía incluye el sangrado, la anemia, la pérdida de peso, el vómito y la dificultad para tragar entre los motivos para hacer una endoscopia pronto [2].',
         'Fíjate en que ninguna de las tres suena a interrogatorio. Caben en el tiempo que tarda el datáfono. Y si alguna respuesta enciende la luz roja, ya no estás vendiendo: estás remitiendo.',
       ],
@@ -134,9 +135,9 @@ export default {
       titulo: '¿De verdad cambia algo que estés tú?',
       parrafos: [
         'Es una pregunta justa. Tal vez la persona va a comprar la caja de todos modos, en la esquina siguiente.',
-        'En Portugal lo pusieron a prueba. Farmacias de barrio y médicos de familia trabajaron juntos con 166 personas de unos 74 años, que llevaban en promedio más de diez años con un antisecretor. En un grupo, el farmacéutico revisaba la razón, conversaba y le proponía un plan al médico. En el otro, todo siguió como siempre. A los tres meses, **la mitad del primer grupo había bajado o suspendido el medicamento**. En el otro lo hizo una de cada veinte [8].',
-        'No fue un sorteo, así que los grupos podían ser distintos desde el principio. Pero la diferencia es difícil de ignorar. En un hogar de personas mayores en Canadá ocurrió algo parecido con una orden liderada por el farmacéutico: 83 % contra 42 % [9].',
-        'Y al revés también funciona. Cuando alguien necesita un antiinflamatorio por mucho tiempo, sumar un protector baja el riesgo de úlcera. Una revisión Cochrane calculó una reducción del 60 % con la familia del omeprazol [10]. A veces tu mejor aporte es pedir que se quite una pastilla. Otras veces es pedir que se ponga.',
+        'En Portugal lo pusieron a prueba. Farmacias de barrio y médicos de familia trabajaron juntos con 166 personas de unos 74 años, que llevaban en promedio más de diez años con un antisecretor. En un grupo, el farmacéutico revisaba la razón, conversaba y le proponía un plan al médico. En el otro, todo siguió como siempre. A los tres meses, **la mitad del primer grupo había bajado o suspendido el medicamento**. En el otro lo hizo una de cada veinte [9].',
+        'No fue un sorteo, así que los grupos podían ser distintos desde el principio. Pero la diferencia es difícil de ignorar. En un hogar de personas mayores en Canadá ocurrió algo parecido con una orden liderada por el farmacéutico: 83 % contra 42 % [10].',
+        'Y al revés también funciona. Cuando alguien necesita un antiinflamatorio por mucho tiempo, sumar un protector baja el riesgo de úlcera. Una revisión Cochrane calculó una reducción del 60 % con la familia del omeprazol [11]. A veces tu mejor aporte es pedir que se quite una pastilla. Otras veces es pedir que se ponga.',
       ],
     },
     {
@@ -147,7 +148,7 @@ export default {
         'En cada clase va a haber alguien con nombre, un problema y una decisión. Puedes escucharla en el bus. Lo que se ve en una imagen también se cuenta con palabras.',
         '**Y ahora, doña Dora.** A la pregunta por las manos contestó que se tomaba un naproxeno por la mañana y otro por la noche, desde que empezó el dolor en los dedos. Que se lo recomendó una vecina. Que eso no lo había dicho porque «eso es para la artritis, no para el estómago». Y a la tercera pregunta se quedó callada. Llevaba cuatro días con las heces negras. Pensó que era por la mora.',
         'La caja se quedó en el mostrador. El químico farmacéutico la sentó, llamó a la hija y le explicó, sin asustarla, que eso se veía hoy mismo en urgencias. Le escribió en un papel lo que tomaba y desde cuándo, para que nadie tuviera que adivinarlo. El omeprazol no era el error. El error era que nadie había juntado las dos cajas.',
-        'No todo naproxeno termina así, y tampoco se trata de asustar. En un año de uso continuo, entre dos y cuatro de cada cien personas tienen una úlcera, un sangrado o una perforación por los antiinflamatorios [6]. Parece poco hasta que piensas en cuántas cajas salen de tu farmacia cada semana. Doña Dora era una de esas cuatro. Y alguien le hizo la pregunta a tiempo.',
+        'No todo naproxeno termina así, y tampoco se trata de asustar. En un año de uso continuo, entre dos y cuatro de cada cien personas tienen una úlcera, un sangrado o una perforación por los antiinflamatorios [7]. Parece poco hasta que piensas en cuántas cajas salen de tu farmacia cada semana. Doña Dora era una de esas cuatro. Y alguien le hizo la pregunta a tiempo.',
       ],
     },
   ],
@@ -178,7 +179,7 @@ export default {
           { cuando: 'Ninguna', hacer: 'Sigue con la otra pregunta.', tono: 'bien', sigue: true },
         ] },
         { pregunta: '¿Toma antiinflamatorios, aspirina, anticoagulantes o corticoides?', respuestas: [
-          { cuando: 'Sí', hacer: 'No lo trates como una agriera cualquiera. Revisa si necesita el antiinflamatorio y si necesita protección [6].', tono: 'alerta' },
+          { cuando: 'Sí', hacer: 'No lo trates como una agriera cualquiera. Revisa si necesita el antiinflamatorio y si necesita protección [7].', tono: 'alerta' },
           { cuando: 'No', hacer: 'Sigue con la última pregunta.', tono: 'bien', sigue: true },
         ] },
         { pregunta: '¿Desde cuándo le pasa?', respuestas: [
@@ -280,7 +281,7 @@ export default {
   errores: [
     { error: 'Preguntar «¿toma algún medicamento?» y quedarse con el no.', correccion: 'Pregunta por dolores y partes del cuerpo. Los antiinflamatorios comprados sin fórmula aparecen ahí.' },
     { error: 'Creer que toda molestia del estómago se trata con un antisecretor.', correccion: 'Mucha gente tiene trastornos funcionales [3]. Tratar antes de escuchar esconde lo importante.' },
-    { error: 'Pensar que revisar es siempre quitar.', correccion: 'A veces falta un protector. Con un antiinflamatorio por largo tiempo, baja el riesgo de úlcera [10].' },
+    { error: 'Pensar que revisar es siempre quitar.', correccion: 'A veces falta un protector. Con un antiinflamatorio por largo tiempo, baja el riesgo de úlcera [11].' },
     { error: 'Asustarse ante las heces negras y decirle a la persona solo «vaya al médico».', correccion: 'Dile adónde, cuándo y por qué. Entrégale por escrito lo que toma y asegúrate de que vaya acompañada.' },
   ],
 
@@ -296,11 +297,11 @@ export default {
     'La misma queja puede ser una molestia pasajera, una enfermedad o un sangrado. La palabra que usa la persona no alcanza para saberlo.',
     'Tres preguntas: **desde cuándo, qué más toma y si hay señales de alarma**.',
     'En Colombia, casi una de cada cuatro fórmulas de antisecretores de un mes de 2010 no tenía una razón registrada [1].',
-    'Cuando el farmacéutico revisa con el médico, más personas dejan lo que ya no necesitan [8]. Y algunas reciben la protección que les faltaba.',
+    'Cuando el farmacéutico revisa con el médico, más personas dejan lo que ya no necesitan [9]. Y algunas reciben la protección que les faltaba.',
   ],
 
   referencias: [
-    MACHADO13, ACG, SPERBER, TAKEDA20, MACHADO14, BEERS, WU, ROMANO, TANDUN,
+    MACHADO13, ACG, SPERBER, TAKEDA20, CASTRO, MACHADO14, BEERS, WU, ROMANO, TANDUN,
     ROSTOM,
   ],
 

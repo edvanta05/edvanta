@@ -4,10 +4,11 @@
  *
  * Leídas en texto completo: AASLD, RUCAM, RECAM, GARCIA, ZHAO, BJORNSSON,
  * DELEMOS, MEDELLIN, PHILIPS, MCINTYRE, WEERSINK (con sus tablas anexas),
- * KLETZL (tabla de Child-Pugh), DENG, IMANI, GODOY, GHALLAB y PEI. En parte:
- * JARVINEN, JAESCHKE, SUNG y THURING. Solo el resumen: ZANGER, VERBEECK,
- * PENTIKAINEN, CHALASANI, STEELANDT, FRANZ, KHATEEB, CIRICILLO, CATEGORIAS,
- * THORAT y FITZSIMMONS. De estas últimas se cita solo lo que dice el resumen.
+ * KLETZL (tabla de Child-Pugh), DENG, IMANI, GODOY, GHALLAB, PEI, AHMAD y
+ * FUJITA. En parte: JARVINEN, JAESCHKE y THURING. Solo el resumen: ZANGER,
+ * VERBEECK, PENTIKAINEN, CHALASANI, STEELANDT, FRANZ, KHATEEB, CIRICILLO,
+ * DELCO, SOMOGYI, THORAT y FITZSIMMONS. De esas se cita solo lo que dice el
+ * resumen.
  *
  * No se pudieron abrir las fichas técnicas oficiales (FDA, EMA, INVIMA): los
  * ajustes de dosis vienen de WEERSINK y se dice en la clase.
@@ -31,14 +32,12 @@ export const FRANZ = r('Franz CC, Hildbrand C, Born C, Egger S, Rätz Bravo AE, 
 export const KLETZL = r('Kletzl H, Ajmi H, Antys I, Heinig K, Jaber B, Marbury TC, et al. Effect of mild or moderate hepatic impairment on the pharmacokinetics of risdiplam. Br J Clin Pharmacol. 2022;88(8):3749-59.', '10.1111/bcp.15319');
 export const THURING = r('Thüring J, Rippel O, Haarburger C, Merhof D, Schad P, Bruners P, et al. Multiphase CT-based prediction of Child-Pugh classification: a machine learning approach. Eur Radiol Exp. 2020;4:20.', '10.1186/s41747-020-00148-3');
 export const KHATEEB = r('El-Khateeb E, Darwich AS, Achour B, Athwal V, Rostami-Hodjegan A. Review article: time to revisit Child-Pugh score as the basis for predicting drug clearance in hepatic impairment. Aliment Pharmacol Ther. 2021;54(4):388-401.', '10.1111/apt.16489');
-export const SUNG = r('Sung S, Al-Karaghouli M, Kalainy S, Cabrera Garcia L, Abraldes JG. A systematic review on pharmacokinetics, cardiovascular outcomes and safety profiles of statins in cirrhosis. BMC Gastroenterol. 2021;21:120.', '10.1186/s12876-021-01704-w');
 export const RUCAM = r('Danan G, Teschke R. RUCAM in drug and herb induced liver injury: the update. Int J Mol Sci. 2015;17(1):14.', '10.3390/ijms17010014');
 export const RECAM = r('Hayashi PH, Lucena MI, Fontana RJ, Bjornsson ES, Aithal GP, Barnhart H, et al. A revised electronic version of RUCAM for the diagnosis of DILI. Hepatology. 2022;76(1):18-31.', '10.1002/hep.32327');
 export const GARCIA = r('García-Cortés M, Matilla-Cabello G, Lucena MI. Methods for causality assessment of idiosyncratic drug-induced liver injury. Liver Int. 2025;45(3):e16083.', '10.1111/liv.16083');
 export const ZHAO = r('Zhao X, Wang Y, Lai R, Wang X, Yu Y, Li M, et al. Validation of the revised electronic version of RUCAM for diagnosis of DILI in Chinese patients. Hepatol Commun. 2024;8(4):e0235.', '10.1097/HC9.0000000000000235');
 export const BJORNSSON = r('Björnsson ES. Common causes of drug-induced liver injury in 2025. Turk J Gastroenterol. 2026;37(9):924-35.', '10.5152/tjg.2026.26361');
 export const DELEMOS = r('deLemos AS, Ghabril M, Rockey DC, Gu J, Barnhart HX, Fontana RJ, et al. Amoxicillin-clavulanate-induced liver injury. Dig Dis Sci. 2016;61(8):2406-16.', '10.1007/s10620-016-4121-6');
-export const CATEGORIAS = r('Björnsson ES, Hoofnagle JH. Categorization of drugs implicated in causing liver injury: critical assessment based on published case reports. Hepatology. 2016;63(2):590-603.', '10.1002/hep.28323');
 export const MEDELLIN = r('Pérez Pérez S, Zumaqué-Valverde E, Saavedra Chacón MF, Arteta Cueto AA. Ashwagandha-induced herb-induced liver injury assessed with the updated 2016 RUCAM. Case Reports Hepatol. 2026;2026:8417352.', '10.1155/crhe/8417352');
 export const PHILIPS = r('Philips CA, Valsan A, Theruvath AH, Ravindran R, Oommen TT, Rajesh S, et al. Ashwagandha-induced liver injury—A case series from India and literature review. Hepatol Commun. 2023;7(10):e0270.', '10.1097/HC9.0000000000000270');
 export const MCINTYRE = r('McIntyre D, Nguyen P, Kim Y, Meyer B, Salloum M. Ashwagandha (Withania somnifera)-associated liver injury: a scoping review of clinical characteristics and safety considerations. Cureus. 2026;18(5):e109764.', '10.7759/cureus.109764');
@@ -48,3 +47,5 @@ export const FITZSIMMONS = r('FitzSimmons SC, Burkhart GA, Borowitz D, Grand RJ,
 export const CIRICILLO = r('Ciricillo J, Myer A, Yeboah-Korang A, Osman A, Rahim F, Goldfarb DG, et al. Improving the diagnostic accuracy of RECAM in North American patients with suspected idiosyncratic drug-induced liver injury. Am J Gastroenterol. 2025;120(6):1325-33.', '10.14309/ajg.0000000000003147');
 export const DELCO = r('Delcò F, Tchambaz L, Schlienger R, Drewe J, Krähenbühl S. Dose adjustment in patients with liver disease. Drug Saf. 2005;28(6):529-45.', '10.2165/00002018-200528060-00005');
 export const SOMOGYI = r('Somogyi A, Albrecht M, Kliems G, Schäfer K, Eichelbaum M. Pharmacokinetics, bioavailability and ECG response of verapamil in patients with liver cirrhosis. Br J Clin Pharmacol. 1981;12(1):51-60.', '10.1111/j.1365-2125.1981.tb01854.x');
+export const AHMAD = r('Ahmad W, Waqar M, Hadi MH, Muhammad AS, Iqbal N. Acute cholestatic liver injury due to ciprofloxacin in a young healthy adult. Cureus. 2021;13(2):e13340.', '10.7759/cureus.13340');
+export const FUJITA = r('Fujita N, Hashimoto K, Sekizawa A, Takazaki H, Ono Y, Obuchi Y, et al. Severe pancreatic exocrine insufficiency presenting with hypoalbuminemia, anasarca, and pulmonary edema in a patient with prior gastrectomy and suspected immunoglobulin G4-related pancreatobiliary disease. Clin J Gastroenterol. 2026;19(5):1264-72.', '10.1007/s12328-026-02404-2');

@@ -27,7 +27,7 @@ export default {
   objetivo: 'El objetivo de esta clase es que escojas la primera medida para cada tipo de vómito, sepas cuál medicamento va de primero y reconozcas a quién hay que mandar a urgencias.',
   gancho: {
     titulo: 'Ocho y diez de la noche, primera llamada',
-    texto: 'La voz es bajita, como de quien no quiere moverse. Se llama Keila, tiene veintisiete años y es guía turística en Riohacha. Está en la semana diez de su primer embarazo y vomita unas ocho veces al día desde hace dos semanas. «Dicen que eso es normal», te cuenta. Pesaba cincuenta y ocho kilos y ya va en cincuenta y cuatro. En la mesa de noche tiene unas tabletas de ondansetrón que le sobraron a su hermana de la quimioterapia. «Dígame nada más si me puedo tomar una, y ya no lo molesto». ¿Le respondes solo eso?',
+    texto: 'La voz es bajita, como de quien no quiere moverse. Se llama Yulieth, tiene veintisiete años y es guía turística en Riohacha. Está en la semana diez de su primer embarazo y vomita unas ocho veces al día desde hace dos semanas. «Dicen que eso es normal», te cuenta. Pesaba cincuenta y ocho kilos y ya va en cincuenta y cuatro. En la mesa de noche tiene unas tabletas de ondansetrón que le sobraron a su hermana de la quimioterapia. «Dígame nada más si me puedo tomar una, y ya no lo molesto». ¿Le respondes solo eso?',
   },
   ilustraciones: [
     {
@@ -83,15 +83,15 @@ export default {
     {
       titulo: 'Antes de hablar de la tableta',
       parrafos: [
-        'Keila pregunta por una tableta y tú necesitas saber otra cosa: cómo está ella. Le pides que te cuente cuántas veces orinó hoy. Una, y oscura. ¿Le para el agua en el estómago? Ni el agua. ¿Se marea al levantarse? Sí. Haces la cuenta del peso: cuatro kilos de cincuenta y ocho son casi el siete por ciento.',
-        'Es cierto que las náuseas del embarazo son muy comunes. También es cierto que hay un punto en el que dejan de serlo, y Keila lo pasó. Para medirlo existen cuestionarios cortos, como el PUQE. **La guía británica de 2024 los recomienda, y advierte que las cetonas en la orina no sirven para decidir qué tan grave está alguien** [1]. Durante años fue el examen que mandaba. Una mujer puede estar muy mal con una prueba de cetonas tranquila.',
-        'Por eso tu primera respuesta no nombra ningún fármaco. «Keila, usted no me está molestando. Lo que me cuenta ya no es una náusea normal. Esta noche necesita que la vean». Del otro lado hay un silencio y, después, un llanto corto. Nadie le había creído.',
+        'Yulieth pregunta por una tableta y tú necesitas saber otra cosa: cómo está ella. Le pides que te cuente cuántas veces orinó hoy. Una, y oscura. ¿Le para el agua en el estómago? Ni el agua. ¿Se marea al levantarse? Sí. Haces la cuenta del peso: cuatro kilos de cincuenta y ocho son casi el siete por ciento.',
+        'Es cierto que las náuseas del embarazo son muy comunes. También es cierto que hay un punto en el que dejan de serlo, y Yulieth lo pasó. Para medirlo existen cuestionarios cortos, como el PUQE. **La guía británica de 2024 los recomienda, y advierte que las cetonas en la orina no sirven para decidir qué tan grave está alguien** [1]. Durante años fue el examen que mandaba. Una mujer puede estar muy mal con una prueba de cetonas tranquila.',
+        'Por eso tu primera respuesta no nombra ningún fármaco. «Yulieth, usted no me está molestando. Lo que me cuenta ya no es una náusea normal. Esta noche necesita que la vean». Del otro lado hay un silencio y, después, un llanto corto. Nadie le había creído.',
       ],
     },
     {
       titulo: 'Qué va primero en el embarazo',
       parrafos: [
-        'Mientras la hermana de Keila busca las llaves del carro, resuelves la pregunta que te hizo. Se merece una respuesta completa.',
+        'Mientras la hermana de Yulieth busca las llaves del carro, resuelves la pregunta que te hizo. Se merece una respuesta completa.',
         'En el embarazo se empieza por los fármacos con más años de uso y más datos. **La primera línea son los antihistamínicos H1, las fenotiazinas y la combinación de doxilamina con piridoxina** [1]. Con los dos primeros hay que contar con el sueño, sobre todo si la persona maneja o cuida a otros niños.',
         'El ondansetrón queda de segundo. La guía dice que es eficaz y que no hay que tenerle miedo si lo primero falló [1]. Lo que se discute es el labio y el paladar hendidos. Un estudio con más de un millón ochocientos mil embarazos encontró catorce casos por cada diez mil entre quienes lo tomaron en el primer trimestre. Entre las demás fueron once. No hubo diferencia en los defectos del corazón [2].',
         'Al ajustar los datos quedan casi tres bebés más por cada diez mil: **uno por cada tres mil setecientos embarazos expuestos**. Es muy poco, y no es cero. Se conversa con la persona, no se decide por ella. Vas a encontrar textos que no coinciden: la ficha técnica europea, la que resume nuestro vademécum, lo desaconseja en el primer trimestre. La guía británica lo acepta como segunda opción. Si se usa, que sea con fórmula, a sabiendas y no de la mesa de noche de la hermana.',
@@ -101,7 +101,7 @@ export default {
     {
       titulo: 'La vitamina que va antes que el azúcar',
       parrafos: [
-        'Hay algo que quieres decirle a Keila para que ella lo repita en urgencias. Quien pasa semanas sin comer se queda sin **tiamina**, la vitamina B1. El cuerpo guarda poca, y la gasta cada vez que quema azúcar.',
+        'Hay algo que quieres decirle a Yulieth para que ella lo repita en urgencias. Quien pasa semanas sin comer se queda sin **tiamina**, la vitamina B1. El cuerpo guarda poca, y la gasta cada vez que quema azúcar.',
         'Ahora imagina lo que ocurre si a esa persona, con el tanque vacío, le ponen un suero con dextrosa. Le llega azúcar de golpe y consume la última tiamina que tenía. El cerebro se queda sin ella, y puede aparecer una encefalopatía de Wernicke. Un suero bien intencionado termina en confusión y visión doble.',
         'La guía lo resuelve con una orden sencilla. **A toda mujer hospitalizada por vómito se le da tiamina, y sobre todo antes de la dextrosa o de la nutrición por la vena** [1]. Por boca son cien miligramos tres veces al día, si la tolera. El líquido que se prefiere es la solución salina con potasio, guiada por exámenes diarios [1].',
         'Si trabajas en un hospital, este es un punto donde tu revisión de la orden cambia una vida. Una línea que dice «dextrosa», un vómito de semanas y ninguna tiamina escrita: eso se llama de inmediato.',
@@ -110,7 +110,7 @@ export default {
     {
       titulo: 'Nueve y media: un papá en una bomba de gasolina',
       parrafos: [
-        'La segunda llamada trae ruido de carretera. Edinson viaja con Samuel, su hijo de tres años, que vomitó seis veces desde el mediodía y hace deposiciones líquidas. El niño está despierto, llora con lágrimas y orinó hace una hora. Lo han invitado a ponerle una inyección «para cortarle el vómito» en una droguería del pueblo.',
+        'La segunda llamada trae ruido de carretera. Edinson viaja con Thiago, su hijo de tres años, que vomitó seis veces desde el mediodía y hace deposiciones líquidas. El niño está despierto, llora con lágrimas y orinó hace una hora. Lo han invitado a ponerle una inyección «para cortarle el vómito» en una droguería del pueblo.',
         'Le pides que no se la ponga. Lo primero es **suero oral de baja osmolaridad, lo más pronto posible**, y seguir con la comida de siempre. Si fuera un bebé de pecho, el pecho no se suspende [4]. Le explicas la técnica, que es donde casi todos fallan: una cucharadita cada par de minutos, con paciencia y con reloj. Un vaso entero vuelve a salir. Una cucharadita se queda.',
         '¿Y el antiemético? De todos los que se han estudiado en niños con gastroenteritis, el único que se considera eficaz y seguro es el ondansetrón, según una revisión del grupo de Medellín [5]. No lo es la metoclopramida, y tampoco la domperidona. La guía europea advierte que el ondansetrón puede afectar el ritmo del corazón, así que pide indicación médica [4].',
         'En 2025 se publicó la prueba más clara. A mil treinta niños que salían de urgencias les dieron ondansetrón o un placebo para la casa, por si volvían a vomitar. Pasaron mal los días siguientes **cinco de cada cien con el ondansetrón y más de doce de cada cien sin él** [6]. Lo que no cambió fue la necesidad de suero en la vena. Ayuda, y no reemplaza la cucharadita.',
@@ -129,8 +129,8 @@ export default {
     {
       titulo: 'Una y veinte de la mañana',
       parrafos: [
-        'El teléfono suena cuando ya estabas guardando los audífonos. Es la hermana de Keila, desde el hospital. Llegaron a las nueve. Tenía el potasio bajo.',
-        '«Le iban a poner un suero con dextrosa», cuenta, «y yo les dije lo que usted me hizo apuntar: que primero la vitamina, que llevaba dos semanas sin comer». El médico la miró, revisó la orden y pidió la tiamina. Después empezaron la solución salina con potasio y un antihistamínico. El ondansetrón lo dejaron anotado como segunda opción, y le explicaron el dato del paladar con números [2]. Keila dijo que prefería esperar a ver si lo primero le funcionaba. Está dormida.',
+        'El teléfono suena cuando ya estabas guardando los audífonos. Es la hermana de Yulieth, desde el hospital. Llegaron a las nueve. Tenía el potasio bajo.',
+        '«Le iban a poner un suero con dextrosa», cuenta, «y yo les dije lo que usted me hizo apuntar: que primero la vitamina, que llevaba dos semanas sin comer». El médico la miró, revisó la orden y pidió la tiamina. Después empezaron la solución salina con potasio y un antihistamínico. El ondansetrón lo dejaron anotado como segunda opción, y le explicaron el dato del paladar con números [2]. Yulieth dijo que prefería esperar a ver si lo primero le funcionaba. Está dormida.',
         '¿Le respondiste lo que preguntó? Al final, sí. **Pero la pregunta sobre la tableta era la menos importante de la llamada.** Quien llama por un vómito casi nunca sabe qué dato te está dando. Tu trabajo es oírlo: ocho veces, dos semanas, cuatro kilos.',
       ],
     },
@@ -271,7 +271,7 @@ export default {
     { error: 'Repetir ondansetrón en recuperación cuando ya se puso para prevenir.', correccion: 'Si falló, se cambia de familia. El receptor de serotonina ya está bloqueado.' },
   ],
   comprueba: [
-    { objetivo: 1, pregunta: '¿Qué tres datos del relato de Keila obligaban a mandarla al hospital?', respuesta: 'No retenía ni el agua, orinaba una vez al día y había perdido casi el siete por ciento de su peso.' },
+    { objetivo: 1, pregunta: '¿Qué tres datos del relato de Yulieth obligaban a mandarla al hospital?', respuesta: 'No retenía ni el agua, orinaba una vez al día y había perdido casi el siete por ciento de su peso.' },
     { objetivo: 1, pregunta: '¿Por qué la tiamina va antes que la dextrosa?', respuesta: 'Porque quemar azúcar gasta tiamina. En alguien que lleva semanas sin comer, la dextrosa puede agotar la que queda y causar una encefalopatía de Wernicke.' },
     { objetivo: 2, pregunta: '¿Cómo le explicas a una embarazada el riesgo del ondansetrón en el primer trimestre?', respuesta: 'Con números: cerca de un caso más de labio o paladar hendido por cada 3.700 embarazos expuestos, y ningún aumento de defectos del corazón. Es muy poco, y se decide con ella.' },
     { objetivo: 3, pregunta: '¿Qué logra el ondansetrón en un niño con gastroenteritis y qué no?', respuesta: 'Reduce los episodios de vómito y que el cuadro se complique en los días siguientes. No reemplaza el suero oral ni redujo la necesidad de suero en la vena.' },

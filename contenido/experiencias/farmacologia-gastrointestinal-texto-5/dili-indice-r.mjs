@@ -128,7 +128,7 @@ export default {
       titulo: 'La combinación que no puede esperar',
       parrafos: [
         'Hyman Zimmerman, un médico que dedicó su vida a este tema, notó algo inquietante. Una ALT alta sola suele terminar bien. Una ALT alta **con ictericia** es otra cosa. Ya no hay solo células rotas: al hígado que queda no le alcanza para sacar la bilirrubina.',
-        'Esa observación se conoce como **ley de Hy**. Se cumple cuando la ALT pasa de tres veces el límite, la bilirrubina pasa de 2,5 mg/dL y la fosfatasa está por debajo de dos veces. Entre 8 y 20 de cada 100 personas que la cumplen terminan mal [1].',
+        'Esa observación se conoce como **ley de Hy**. Se cumple cuando la ALT pasa de tres veces el límite, la bilirrubina pasa de 2,5 mg/dL y la fosfatasa está por debajo de dos veces. De cada 100 personas que la cumplen, entre 8 y 20 mueren o necesitan un trasplante [1].',
         'Revísala con Nicanor. ALT: dieciséis veces, cumple. Bilirrubina: 3,4, cumple. Fosfatasa: 1,25 veces, cumple. Las tres. Él camina, conversa y bromea, y aun así está en el grupo que puede necesitar un trasplante.',
         'La ley tiene un límite que se olvida mucho: **no se aplica a los patrones mixto ni colestásico** [1]. En ellos la bilirrubina sube porque la salida está tapada, no porque el hígado se esté apagando. Eso no los vuelve leves. Toda ictericia por un medicamento se remite; lo que cambia es la lectura del riesgo.',
       ],

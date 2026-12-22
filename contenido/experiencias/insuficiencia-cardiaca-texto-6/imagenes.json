@@ -1,0 +1,134 @@
+{
+  "/img/clases/campanilla-hinchada-en-tomografia.webp": {
+    "alto": 285,
+    "ancho": 400,
+    "archivo": "gr2.jpg",
+    "credito": {
+      "fuente": "Nazzal MA, Iter A, Dawabsheh AQ, et al. Heliyon. 2024;10(21):e39423, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.heliyon.2024.e39423"
+    },
+    "pmcid": "PMC11546446",
+    "recorte": "0,130,400,415"
+  },
+  "/img/clases/electrocardiograma-con-potasio-muy-bajo-por-furosemida.webp": {
+    "alto": 489,
+    "ancho": 600,
+    "archivo": "1472-6874-13-30-1.jpg",
+    "credito": {
+      "fuente": "Ruisz W, Stöllberger C, Finsterer J, et al. BMC Womens Health. 2013;13:30, figura 1",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.1186/1472-6874-13-30"
+    },
+    "pmcid": "PMC3710286",
+    "recorte": "0,0,600,489"
+  },
+  "/img/clases/espalda-con-papulas-por-furosemida.webp": {
+    "alto": 581,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000076856-i01.jpg",
+    "credito": {
+      "fuente": "Johnsen N, Goldgar S. Cureus. 2025;17(1):e76856, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.76856"
+    },
+    "pmcid": "PMC11787808",
+    "recorte": "0,0,750,581"
+  },
+  "/img/clases/manos-con-ampollas-por-espironolactona.webp": {
+    "alto": 831,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000040690-i02.jpg",
+    "credito": {
+      "fuente": "Philip V, Ogunleye OO, Chukwu N, et al. Cureus. 2023;15(6):e40690, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.40690"
+    },
+    "pmcid": "PMC10358603",
+    "recorte": "0,0,750,831"
+  },
+  "/img/clases/nodulos-en-el-brazo-por-dapagliflozina.webp": {
+    "alto": 750,
+    "ancho": 460,
+    "archivo": "cureus-0018-00000110647-i01.jpg",
+    "credito": {
+      "fuente": "Alazemi N, Ahmad A, Mosbeh A, et al. Cureus. 2026;18(6):e110647, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.110647"
+    },
+    "pmcid": "PMC13355275",
+    "recorte": "180,250,640,1000"
+  },
+  "/img/clases/piernas-con-ampollas-por-espironolactona.webp": {
+    "alto": 992,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000040690-i01.jpg",
+    "credito": {
+      "fuente": "Philip V, Ogunleye OO, Chukwu N, et al. Cureus. 2023;15(6):e40690, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.40690"
+    },
+    "pmcid": "PMC10358603",
+    "recorte": "0,0,750,992"
+  },
+  "/img/clases/pulmones-encharcados-con-pulso-lento.webp": {
+    "alto": 727,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000090898-i02.jpg",
+    "credito": {
+      "fuente": "Okan T, Arastu A, Zarghami M, et al. Cureus. 2025;17(8):e90898, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.90898"
+    },
+    "pmcid": "PMC12456856",
+    "recorte": "0,0,750,727"
+  },
+  "/img/clases/pulso-lento-con-carvedilol-y-verapamilo.webp": {
+    "alto": 398,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000040176-i01.jpg",
+    "credito": {
+      "fuente": "Patel K, Singh V, Bissonette A. Cureus. 2023;15(6):e40176, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.40176"
+    },
+    "pmcid": "PMC10277163",
+    "recorte": "0,0,750,398"
+  },
+  "/img/clases/rinon-hinchado-con-calculo-en-tomografia.webp": {
+    "alto": 410,
+    "ancho": 630,
+    "archivo": "cureus-0014-00000030552-i01.jpg",
+    "credito": {
+      "fuente": "Suetani Y, Arita Y, Iida Y, et al. Cureus. 2022;14(10):e30552, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.30552"
+    },
+    "pmcid": "PMC9674186",
+    "recorte": "60,60,690,470"
+  },
+  "/img/clases/rinones-con-calcio-por-furosemida-oculta.webp": {
+    "alto": 256,
+    "ancho": 692,
+    "archivo": "cjim-15-184-g001.jpg",
+    "credito": {
+      "fuente": "Sablón-González N, Morán-Calcedo L, Alonso-Ortiz MB, et al. Caspian J Intern Med. 2024;15(1):184–7, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.22088/cjim.15.1.22"
+    },
+    "pmcid": "PMC10921103",
+    "recorte": "0,0,692,256"
+  },
+  "/img/clases/torax-al-ingreso-y-al-alta-con-fevi-baja.webp": {
+    "alto": 390,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000022762-i01.jpg",
+    "credito": {
+      "fuente": "Kashiwagi Y, Nagoshi T, Ogawa K, et al. Cureus. 2022;14(3):e22762, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.22762"
+    },
+    "pmcid": "PMC8971101",
+    "recorte": "0,0,750,390"
+  }
+}

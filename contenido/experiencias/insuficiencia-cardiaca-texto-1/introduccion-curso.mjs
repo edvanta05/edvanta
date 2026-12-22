@@ -30,9 +30,9 @@ export default {
   },
   ilustraciones: [
     {
-      tipo: 'foto', despuesDe: 0, src: '/img/fotos/farmacia-clinica-quimica-farmaceutica.webp', ancho: 1440, alto: 811,
-      alt: 'Una profesional de bata blanca señala un organizador de medicamentos mientras un hombre mayor de gafas la escucha con atención.',
-      pie: 'Una revisión de la fórmula empieza con lo que la persona toma de verdad, no con lo que dice el papel.',
+      tipo: 'foto', despuesDe: 0, src: '/img/publicos/profesionales.webp', ancho: 1000, alto: 667,
+      alt: 'Cinco profesionales de la salud, de pie, miran juntos la pantalla de una tableta.',
+      pie: 'La insuficiencia cardíaca se atiende en equipo. Un hallazgo que se queda en la farmacia, y no llega a quien formula, no le sirve a nadie.',
     },
     {
       tipo: 'revista', despuesDe: 2, src: '/img/clases/corazon-dilatado-por-chagas-en-ecocardiografia.webp', ancho: 657, alto: 364,
@@ -246,7 +246,7 @@ export default {
   },
   practica: {
     titulo: 'La revisión de doña Obdulia', objetivo: [2, 4, 5],
-    enunciado: 'Doña Obdulia tiene 70 años y vive en Duitama. Trae un ecocardiograma de hace cinco meses con FEVI de 34 %. Toma metoprolol succinato, espironolactona y furosemida. No sabe por qué le falló el corazón. Camina dos cuadras y descansa. Su próxima cita es en cuatro meses.',
+    enunciado: 'Doña Obdulia tiene 70 años y vive en Sogamoso. Trae un ecocardiograma de hace cinco meses con FEVI de 34 %. Toma metoprolol succinato, espironolactona y furosemida. No sabe por qué le falló el corazón. Camina dos cuadras y descansa. Su próxima cita es en cuatro meses.',
     preguntas: [
       '¿Qué familias de la terapia fundamental están y cuáles faltan?',
       '¿Qué más falta en los datos que trae?',

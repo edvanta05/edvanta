@@ -40,6 +40,7 @@ export const CURSOS_ESCRITOS_A_MANO = new Set([
   'curso-de-asuntos-regulatorios-farmaceuticos-en-colombia', // migración 198; 33 clases verificadas
   'curso-de-gestion-de-desviaciones-y-capa', // migración 199; 35 clases verificadas
   'curso-de-buenas-practicas-de-laboratorio-bpl', // migración 201; 35 clases verificadas
+  'curso-de-farmacologia-gastrointestinal', // migraciones 213 a 217; sus 40 clases reescritas
 ]);
 
 /** Clases de plantilla que Google ya mostraba (GSC, 3 meses al 2-dic-2026). */
@@ -99,8 +100,16 @@ export const CLASES_CON_IMPRESIONES = new Set([
   '/curso-de-terapias-dirigidas-en-oncologia/clase/pbs-mipres-presupuestos-maximos-y-cuenta-de-alto-costo',
 ]);
 
+/**
+ * Clases reescritas a mano en cursos que todavía tienen clases de plantilla.
+ * Entran unidad por unidad, con la migración que las publica. Cuando el curso
+ * queda completo, pasa a CURSOS_ESCRITOS_A_MANO y sus líneas salen de aquí.
+ */
+export const CLASES_REESCRITAS = new Set([
+]);
+
 /** ¿Se indexa esta clase? Recibe la ruta «/curso-de-x/clase/y». */
 export function claseIndexable(ruta) {
   const curso = String(ruta).split('/')[1];
-  return CURSOS_ESCRITOS_A_MANO.has(curso) || CLASES_CON_IMPRESIONES.has(ruta);
+  return CURSOS_ESCRITOS_A_MANO.has(curso) || CLASES_REESCRITAS.has(ruta) || CLASES_CON_IMPRESIONES.has(ruta);
 }
