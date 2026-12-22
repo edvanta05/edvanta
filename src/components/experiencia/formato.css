@@ -71,6 +71,9 @@
 .fig-esquema ul { position: relative; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 14px; margin: 0; padding: 30px 0 0; list-style: none; }
 .fig-esquema ul::before { content: ''; position: absolute; top: 0; left: 50%; height: 15px; border-left: 2px solid var(--exp-borde-fuerte); }
 .fig-esquema ul::after { content: ''; position: absolute; top: 15px; right: calc((100% - (var(--n) - 1) * 14px) / var(--n) / 2 - 1px); left: calc((100% - (var(--n) - 1) * 14px) / var(--n) / 2); border-top: 2px solid var(--exp-borde-fuerte); }
+/* Sin origen no hay de dónde bajar: las tarjetas van sueltas. */
+.fig-esquema ul:first-child { padding-top: 0; }
+.fig-esquema ul:first-child::before, .fig-esquema ul:first-child::after, .fig-esquema ul:first-child li::before { display: none; }
 .fig-esquema li { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 18px 14px; border: 1px solid var(--exp-borde); border-radius: 14px; background: #fff; font-size: 0.9375rem; line-height: 1.5; text-align: center; }
 .fig-esquema li::before { content: ''; position: absolute; top: -16px; left: 50%; height: 15px; border-left: 2px solid var(--exp-borde-fuerte); }
 .fig-esquema li > strong { font-family: var(--exp-display); font-size: 1.0625rem; }
