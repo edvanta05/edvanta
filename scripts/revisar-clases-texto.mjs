@@ -94,6 +94,8 @@ for (const { titulo, unidad: _u, ...exp } of CLASES) {
     const resto = q.opciones.filter((o) => !o.correcta).map((o) => o.texto.length);
     if (ok > Math.max(...resto) * 1.25) avisos.push(`la opción correcta se delata por larga: «${q.pregunta.slice(0, 50)}…»`);
   }
+  // Karla lo pidió así: toda clase abre dándole la bienvenida al curso, por su nombre.
+  if (d.bienvenida && !(/bienvenid/i.test(d.bienvenida.texto) && d.bienvenida.texto.includes(CURSO))) errores.push(`la bienvenida no saluda al «${CURSO}»`);
   if (/\bESCRIBIR\b/.test(JSON.stringify(d))) errores.push('quedan textos por escribir («ESCRIBIR»)');
   const relleno = JSON.stringify(d).match(RELLENO);
   if (relleno) avisos.push(`frase de relleno: «${relleno[0]}»`);

@@ -1,0 +1,146 @@
+{
+  "/img/clases/candida-en-muestra-vaginal.webp": {
+    "alto": 291,
+    "ancho": 768,
+    "archivo": "fmicb-10-02669-g002.jpg",
+    "credito": {
+      "fuente": "Roselletti E, Monari C, Sabbatini S, et al. Front Microbiol. 2019;10:2669, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fmicb.2019.02669"
+    },
+    "pmcid": "PMC6873873",
+    "recorte": "0,16,512,210"
+  },
+  "/img/clases/estomago-con-comida-despues-del-ayuno.webp": {
+    "alto": 590,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000042153-i01.jpg",
+    "credito": {
+      "fuente": "Fujino E, Cobb KW, Schoenherr J, et al. Cureus. 2023;15(7):e42153, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.42153"
+    },
+    "pmcid": "PMC10438952",
+    "recorte": null
+  },
+  "/img/clases/estomago-dilatado-en-tomografia.webp": {
+    "alto": 406,
+    "ancho": 800,
+    "archivo": "cureus-0010-00000003791-i01.jpg",
+    "credito": {
+      "fuente": "Rai P, Madi MY, Dickstein A. Cureus. 2018;10(12):e3791, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.3791"
+    },
+    "pmcid": "PMC6402745",
+    "recorte": null
+  },
+  "/img/clases/estomago-vacio-tras-dieta-liquida.webp": {
+    "alto": 588,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000042153-i02.jpg",
+    "credito": {
+      "fuente": "Fujino E, Cobb KW, Schoenherr J, et al. Cureus. 2023;15(7):e42153, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.42153"
+    },
+    "pmcid": "PMC10438952",
+    "recorte": null
+  },
+  "/img/clases/gas-en-el-perine-en-tomografia.webp": {
+    "alto": 361,
+    "ancho": 750,
+    "archivo": "cureus-0016-00000063168-i02.jpg",
+    "credito": {
+      "fuente": "Shaykh N, Agrawal A, O'Brien MC, et al. Cureus. 2024;16(6):e63168, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.63168"
+    },
+    "pmcid": "PMC11272975",
+    "recorte": null
+  },
+  "/img/clases/nervio-optico-hinchado-y-palido.webp": {
+    "alto": 250,
+    "ancho": 621,
+    "archivo": "reports-08-00149-g001.jpg",
+    "credito": {
+      "fuente": "Lešin Gaćina D, Vidović T, Vlajić Oreb N, et al. Reports (MDPI). 2025;8(3):149, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/reports8030149"
+    },
+    "pmcid": "PMC12372079",
+    "recorte": "125,5,746,255"
+  },
+  "/img/clases/pancreas-inflamado-en-tomografia.webp": {
+    "alto": 750,
+    "ancho": 750,
+    "archivo": "cureus-0016-00000076007-i01.jpg",
+    "credito": {
+      "fuente": "Mando N, Thomson E, Fowler M, et al. Cureus. 2024;16(12):e76007, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.76007"
+    },
+    "pmcid": "PMC11743417",
+    "recorte": null
+  },
+  "/img/clases/piel-roja-donde-se-inyecto.webp": {
+    "alto": 340,
+    "ancho": 580,
+    "archivo": "cureus-0015-00000045181-i01.jpg",
+    "credito": {
+      "fuente": "Mizumoto J. Cureus. 2023;15(9):e45181, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.45181"
+    },
+    "pmcid": "PMC10575762",
+    "recorte": "100,110,680,450"
+  },
+  "/img/clases/ronchas-en-el-antebrazo.webp": {
+    "alto": 757,
+    "ancho": 750,
+    "archivo": "cureus-0016-00000051460-i03.jpg",
+    "credito": {
+      "fuente": "Le TTB, Minh LHN, Devi P, et al. Cureus. 2024;16(1):e51460, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.51460"
+    },
+    "pmcid": "PMC10829695",
+    "recorte": "0,430,750,1187"
+  },
+  "/img/clases/sangre-con-falta-de-b12.webp": {
+    "alto": 595,
+    "ancho": 792,
+    "archivo": "fnut-13-1898533-g002.webp",
+    "credito": {
+      "fuente": "Parakh N, Dewan P. Front Nutr. 2026;13:1898533, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fnut.2026.1898533"
+    },
+    "pmcid": "PMC13508813",
+    "recorte": "0,0,792,595"
+  },
+  "/img/clases/tableta-de-metformina-seca-y-mojada.webp": {
+    "alto": 515,
+    "ancho": 716,
+    "archivo": "ijpr-15-053-g007.jpg",
+    "credito": {
+      "fuente": "Senjoti FG, Mahmood S, Jaffri JM, et al. Iran J Pharm Res. 2016;15(1):53–70, figura 7",
+      "licencia": "CC BY 3.0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4986121/"
+    },
+    "pmcid": "PMC4986121",
+    "recorte": "0,40,716,555"
+  },
+  "/img/clases/vesicula-normal-en-ecografia.webp": {
+    "alto": 390,
+    "ancho": 630,
+    "archivo": "cureus-0014-00000021616-i01.jpg",
+    "credito": {
+      "fuente": "AlSaadoun AR, AlSaadoun TR, Al Ghumlas AK. Cureus. 2022;14(1):e21616, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.21616"
+    },
+    "pmcid": "PMC8874232",
+    "recorte": "100,50,730,440"
+  }
+}
