@@ -38,6 +38,7 @@ import { trackEvent } from '../../utils/analytics';
 import { BotonWhatsApp, enlaceWhatsApp, irAWhatsApp, prepararVentana } from './embudo';
 import { InsigniaDescuento } from './promo';
 import { esPortadaFinal, portadaChica } from '../../data/portadas';
+import { SIZES_DE_FILA, srcsetDe } from '../../data/imagenesResponsivas';
 
 /* ── Datos ─────────────────────────────────────────────────── */
 
@@ -225,7 +226,7 @@ export function FilaDeCatalogo({
 
 /* ── Tarjetas ──────────────────────────────────────────────── */
 
-export function TarjetaCurso({ curso, nuevo = false, fila }) {
+export function TarjetaCurso({ curso, nuevo = false, fila, sizes = SIZES_DE_FILA.curso }) {
   const area = areaPorId(curso.area);
   const etiqueta = curso.etiqueta || area?.corto;
   return (
@@ -237,6 +238,8 @@ export function TarjetaCurso({ curso, nuevo = false, fila }) {
       <div className="relative aspect-[16/9] overflow-hidden bg-edvanta-soft">
         <img
           src={curso.portada}
+          srcSet={srcsetDe(curso.portada)}
+          sizes={srcsetDe(curso.portada) ? sizes : undefined}
           alt=""
           width="640"
           height="360"
@@ -377,7 +380,7 @@ export function TarjetaRuta({ ruta }) {
       onClick={() => trackEvent('catalogo_click', { fila: 'rutas', ruta: ruta.id })}
       className="group relative block aspect-[4/3] overflow-hidden rounded-[var(--ds-r-lg)] bg-edvanta-blue shadow-[var(--ds-sh-sm)] outline-none transition duration-300 hover:-translate-y-1 hover:shadow-[var(--ds-sh-md)] focus-visible:ring-2 focus-visible:ring-edvanta-teal"
     >
-      {ruta.portada && <img src={ruta.portada} alt="" width="800" height="600" loading="lazy" decoding="async" onError={ocultarSiFalla} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-[1.06]" />}
+      {ruta.portada && <img src={ruta.portada} srcSet={srcsetDe(ruta.portada)} sizes={srcsetDe(ruta.portada) ? SIZES_DE_FILA.ruta : undefined} alt="" width="800" height="600" loading="lazy" decoding="async" onError={ocultarSiFalla} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-[1.06]" />}
       <div className="absolute inset-0 bg-gradient-to-t from-[#031D5C]/92 via-[#031D5C]/35 to-transparent" aria-hidden="true" />
       <div className="absolute inset-x-0 bottom-0 p-5 text-white">
         {ruta.antetitulo && <p className="text-xs font-bold uppercase tracking-[.14em] text-edvanta-mint">{ruta.antetitulo}</p>}
