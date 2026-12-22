@@ -149,13 +149,26 @@ export function FilaDeCatalogo({
   const medir = useCallback(() => {
     const el = pista.current;
     if (!el) return;
-    setPuede({ atras: el.scrollLeft > 4, adelante: el.scrollLeft < el.scrollWidth - el.clientWidth - 4 });
+    const atras = el.scrollLeft > 4;
+    const adelante = el.scrollLeft < el.scrollWidth - el.clientWidth - 4;
+    setPuede((p) => (p.atras === atras && p.adelante === adelante ? p : { atras, adelante }));
   }, []);
 
+  // Se mide cuando el navegador ya calculó el diseño (ResizeObserver), no
+  // justo después de pintar las tarjetas: leer scrollWidth ahí forzaba un
+  // recálculo de diseño de unos 50 ms en el celular (PageSpeed, 21-dic-2026).
   useEffect(() => {
-    medir();
+    const el = pista.current;
+    if (!el) return undefined;
+    if (typeof ResizeObserver === 'function') {
+      const ro = new ResizeObserver(() => medir());
+      ro.observe(el);
+      if (el.firstElementChild) ro.observe(el.firstElementChild);
+      return () => ro.disconnect();
+    }
+    const id = requestAnimationFrame(medir);
     window.addEventListener('resize', medir);
-    return () => window.removeEventListener('resize', medir);
+    return () => { cancelAnimationFrame(id); window.removeEventListener('resize', medir); };
   }, [medir, items?.length]);
 
   if (!items?.length) return null;

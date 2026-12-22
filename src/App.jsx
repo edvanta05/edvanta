@@ -236,6 +236,22 @@ function useRevelado(activo, pathname) {
       }
     }, { rootMargin: '0px 0px -6% 0px' });
 
+    // Si una sección está debajo de la pantalla lo dice un
+    // IntersectionObserver (se calcula con el diseño ya hecho), no
+    // getBoundingClientRect: leerlo justo después de montar forzaba un
+    // recálculo del diseño de unos 50 ms en el celular (PageSpeed, 21-dic-2026).
+    const ubicar = new IntersectionObserver((entradas) => {
+      for (const e of entradas) {
+        ubicar.unobserve(e.target);
+        const alto = e.rootBounds?.height ?? window.innerHeight;
+        if (!e.isIntersecting && e.boundingClientRect.top > alto) {
+          e.target.classList.add('ed-reveal');
+          esperando.add(e.target);
+          io.observe(e.target);
+        }
+      }
+    });
+
     let pendiente = 0;
     const preparar = () => {
       pendiente = 0;
@@ -243,11 +259,7 @@ function useRevelado(activo, pathname) {
         if (el.dataset.edReveal || el.closest('header, footer, [data-sin-revelado]')) continue;
         el.dataset.edReveal = '1';
         if (el.parentElement?.closest('[data-ed-reveal]')) continue;
-        if (el.getBoundingClientRect().top > window.innerHeight) {
-          el.classList.add('ed-reveal');
-          esperando.add(el);
-          io.observe(el);
-        }
+        ubicar.observe(el);
       }
     };
     const mo = new MutationObserver(() => { if (!pendiente) pendiente = requestAnimationFrame(preparar); });
@@ -255,6 +267,7 @@ function useRevelado(activo, pathname) {
     mo.observe(raiz, { childList: true, subtree: true });
     return () => {
       mo.disconnect();
+      ubicar.disconnect();
       io.disconnect();
       if (pendiente) cancelAnimationFrame(pendiente);
       esperando.forEach(mostrar);
