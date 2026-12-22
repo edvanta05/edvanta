@@ -1,0 +1,192 @@
+/**
+ * Marco del aula de quien estudia: menú lateral, buscador, avisos y menú de
+ * la persona. En el celular el menú pasa a la barra de abajo.
+ */
+import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
+import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
+import {
+  Bell, ClipboardCheck, GraduationCap, KeyRound, LayoutDashboard, LifeBuoy, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
+} from 'lucide-react';
+import GlobalSearch from '../../components/edvanta/GlobalSearch';
+import { EDVANTA_WHATSAPP_URL } from '../../config/links';
+import { get, post } from '../api';
+import { Avatar, Carga, cx, haceCuanto, inicialesDe } from '../comunidad/piezas';
+import { homeFor, useAulaSession } from '../session';
+import '../aula-nueva.css';
+import '../aula-extras.css';
+
+const MENU = [
+  { to: '/aula', texto: 'Mi aula', Icono: LayoutDashboard, exacto: true },
+  { to: '/aula/muro', texto: 'Muro', Icono: MessageCircle },
+  { to: '/aula/salas', texto: 'Salas', Icono: MessagesSquare, tambien: '/aula/proyectos' },
+  { to: '/aula/perfil', texto: 'Mi perfil', Icono: UserRound },
+];
+const APRENDER = [
+  { to: '/cursos', texto: 'Cursos', Icono: GraduationCap },
+  { to: '/rutas', texto: 'Rutas', Icono: RouteIcon },
+  { to: '/examenes', texto: 'Exámenes', Icono: ClipboardCheck },
+  { to: '/guias', texto: 'Guías y kits', Icono: NotebookText },
+];
+
+/** Cierra un panel al hacer clic fuera o con Escape. */
+function useCierre(abierto, cerrar) {
+  const ref = useRef(null);
+  useEffect(() => {
+    if (!abierto) return undefined;
+    const clic = (e) => { if (!ref.current?.contains(e.target)) cerrar(); };
+    const tecla = (e) => {
+      if (e.key !== 'Escape') return;
+      cerrar();
+      ref.current?.querySelector('button')?.focus();
+    };
+    document.addEventListener('mousedown', clic);
+    document.addEventListener('keydown', tecla);
+    return () => { document.removeEventListener('mousedown', clic); document.removeEventListener('keydown', tecla); };
+  }, [abierto, cerrar]);
+  return ref;
+}
+
+const CADA = 90_000;
+
+function Avisos() {
+  const [avisos, setAvisos] = useState({ data: undefined, error: null });
+  const [abierto, setAbierto] = useState(false);
+  const cerrar = useCallback(() => setAbierto(false), []);
+  const ref = useCierre(abierto, cerrar);
+  const navigate = useNavigate();
+  const { pathname } = useLocation();
+
+  const cargar = useCallback(() => get('/avisos')
+    .then((data) => setAvisos({ data, error: null }))
+    .catch((error) => setAvisos((a) => ({ ...a, error }))), []);
+
+  // Al cambiar de página y cada minuto y medio, solo con la pestaña a la vista.
+  useEffect(() => { cargar(); }, [cargar, pathname]);
+  useEffect(() => {
+    const id = setInterval(() => { if (!document.hidden) cargar(); }, CADA);
+    return () => clearInterval(id);
+  }, [cargar]);
+
+  const sinLeer = avisos.data?.sinLeer || 0;
+  const leer = async (id) => { await post('/avisos/leidos', id ? { id } : {}).catch(() => {}); cargar(); };
+  const abrir = (a) => {
+    setAbierto(false);
+    if (!a.leido) leer(a.id);
+    if (a.enlace) navigate(a.enlace);
+  };
+
+  return (
+    <div className="nt" ref={ref}>
+      <button className="bl" type="button" aria-label={sinLeer ? `Notificaciones, ${sinLeer} sin leer` : 'Notificaciones'} aria-expanded={abierto} onClick={() => setAbierto((v) => !v)}>
+        <Bell className="i" aria-hidden="true" />{sinLeer > 0 && <i />}
+      </button>
+      {abierto && (
+        <div className="sug np">
+          <b>Notificaciones</b>
+          <Carga estado={{ ...avisos, reload: cargar }} etiqueta="Cargando tus notificaciones">
+            {({ items }) => (items.length ? (
+              <>
+                <ul>
+                  {items.map((a) => (
+                    <li key={a.id}>
+                      <button type="button" className={cx('av1', !a.leido && 'nuevo')} onClick={() => abrir(a)}>
+                        <span><b>{a.titulo}</b>{a.detalle && <em>{a.detalle}</em>}</span><small>{haceCuanto(a.creadoEl)}</small>
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+                {sinLeer > 0 && <button type="button" className="lkb" onClick={() => leer()}>Marcar todas como leídas</button>}
+              </>
+            ) : <p>No tienes notificaciones. Aquí te contamos cuando alguien te responda o tu sala agende una sesión.</p>)}
+          </Carga>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function MenuDePersona() {
+  const { user, logout } = useAulaSession();
+  const [abierto, setAbierto] = useState(false);
+  const [saliendo, setSaliendo] = useState(false);
+  const cerrar = useCallback(() => setAbierto(false), []);
+  const ref = useCierre(abierto, cerrar);
+  // Al salir se va al inicio de Edvanta y se recarga entero, para que no
+  // quede nada de la sesión en memoria.
+  const salir = async () => { setSaliendo(true); await logout(); window.location.replace('/'); };
+
+  return (
+    <div className="nt per" ref={ref}>
+      <button type="button" className="me" aria-expanded={abierto} aria-label={`Menú de ${user.firstName}`} onClick={() => setAbierto((v) => !v)}>
+        <Avatar iniciales={inicialesDe(user)} tam={46} />
+        <span><b>{user.firstName}</b><small>Ver mi perfil</small></span>
+      </button>
+      {abierto && (
+        <div className="sug np menu-per">
+          <b>{user.fullName}</b>
+          <Link to="/aula/perfil" onClick={cerrar}><UserRound className="i" aria-hidden="true" />Mi perfil</Link>
+          <Link to="/aula/cuenta" onClick={cerrar}><KeyRound className="i" aria-hidden="true" />Mi cuenta y contraseña</Link>
+          {user.role !== 'participant' && (
+            <Link to={homeFor(user)} onClick={cerrar}><LayoutDashboard className="i" aria-hidden="true" />{user.role === 'admin' ? 'Administración' : 'Mis cursos como docente'}</Link>
+          )}
+          <button type="button" onClick={salir} disabled={saliendo}><LogOut className="i" aria-hidden="true" />{saliendo ? 'Cerrando sesión…' : 'Cerrar sesión'}</button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+export default function MarcoAula({ children }) {
+  const { pathname } = useLocation();
+  const { user } = useAulaSession();
+  const principal = useRef(null);
+  const primera = useRef(true);
+
+  // Al pasar de página el foco va al contenido, como al cargar una nueva.
+  useEffect(() => {
+    if (primera.current) { primera.current = false; return; }
+    window.scrollTo(0, 0);
+    principal.current?.focus({ preventScroll: true });
+  }, [pathname]);
+
+  const inicio = homeFor(user);
+  const activo = (m) => (m.exacto ? pathname === m.to : [m.to, m.tambien].some((r) => r && (pathname === r || pathname.startsWith(`${r}/`))));
+  const enlaces = MENU.map((m) => (
+    <Link key={m.to} to={m.exacto ? inicio : m.to} className={activo(m) ? 'on' : undefined} aria-current={activo(m) ? 'page' : undefined}>
+      <m.Icono className="i" aria-hidden="true" /><span>{m.texto}</span>
+    </Link>
+  ));
+
+  return (
+    <div className="aula-root pa aula-nueva">
+      <a className="saltar" href="#contenido-aula">Ir al contenido</a>
+      <div className="ap">
+        <aside className="sd">
+          <Link className="logo" to={inicio} aria-label="Edvanta, mi aula"><img src="/img/logo-edvanta.png" width="124" height="68" alt="Edvanta" /></Link>
+          <nav className="nv" aria-label="Aula">{enlaces}</nav>
+          <nav className="n2" aria-label="Aprender">
+            <b>Aprender</b>
+            {APRENDER.map((m) => <NavLink key={m.to} to={m.to}><m.Icono className="i" aria-hidden="true" />{m.texto}</NavLink>)}
+          </nav>
+          <a className="ay" href={EDVANTA_WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+            <LifeBuoy className="i" aria-hidden="true" /><span><b>¿Necesitas ayuda?</b>Escríbenos</span>
+          </a>
+        </aside>
+        <div className="mn">
+          <header className="tb">
+            <Link className="logo lm" to={inicio} aria-label="Edvanta, mi aula"><img src="/img/logo-edvanta.png" width="84" height="46" alt="Edvanta" /></Link>
+            <GlobalSearch />
+            <Avisos />
+            <MenuDePersona />
+          </header>
+          <div id="contenido-aula" ref={principal} tabIndex={-1} className="cont">
+            <Suspense fallback={<main className="bd"><div className="espera" role="status"><span className="sr-only">Cargando la página</span><span /><span /><span /></div></main>}>
+              {children || <Outlet />}
+            </Suspense>
+          </div>
+        </div>
+      </div>
+      <nav className="bt" aria-label="Aula, móvil">{enlaces}</nav>
+    </div>
+  );
+}

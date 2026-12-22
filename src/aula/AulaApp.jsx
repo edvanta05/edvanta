@@ -3,10 +3,11 @@
  * Participantes en /aula, administración en /aula/admin.
  */
 import { lazy, Suspense, useEffect } from 'react';
-import { Navigate, Route, Routes, useLocation, useSearchParams } from 'react-router-dom';
+import { Navigate, Outlet, Route, Routes, useLocation, useSearchParams } from 'react-router-dom';
 import { setMeta } from '../utils/seo';
 import './aula.css';
-import { AdminShell, DocenteShell, ParticipantShell } from './layout/Shells';
+import MarcoAula from './layout/MarcoAula';
+import { AdminShell, DocenteShell } from './layout/Shells';
 import { Acceso, Entrar, Recuperar } from './pages/Acceso';
 import Cuenta from './pages/Cuenta';
 import MiAula from './pages/MiAula';
@@ -63,6 +64,16 @@ const DocenteEntrega = lazy(() => import('./pages/docente/DocenteEntrega'));
 const DocenteForo = lazy(() => import('./pages/docente/DocenteForo'));
 const DocenteGestion = lazy(() => import('./pages/docente/DocenteGestion'));
 
+// La comunidad: perfil, muro, salas de estudio y salas de proyectos.
+const Perfil = lazy(() => import('./pages/Perfil'));
+const PerfilDeColega = lazy(() => import('./pages/Perfil').then((m) => ({ default: m.PerfilDeColega })));
+const Muro = lazy(() => import('./pages/Muro'));
+const Salas = lazy(() => import('./pages/Salas'));
+const Sala = lazy(() => import('./pages/Sala'));
+const Proyectos = lazy(() => import('./pages/Proyectos'));
+const Proyecto = lazy(() => import('./pages/Proyecto'));
+const AdminComunidad = lazy(() => import('./pages/admin/Comunidad'));
+
 const fullPage = (element) => <Suspense fallback={<PageLoader />}>{element}</Suspense>;
 
 // Las páginas de un curso del participante, iguales por su nombre o por id.
@@ -84,6 +95,13 @@ const TITLES = [
   [/^\/aula\/recuperar/, 'Crear o restablecer contraseña'],
   [/^\/aula\/acceso/, 'Crear contraseña'],
   [/^\/aula\/cuenta/, 'Mi cuenta'],
+  [/^\/aula\/perfil/, 'Mi perfil'],
+  [/^\/aula\/muro/, 'Muro'],
+  [/^\/aula\/salas\/\d+/, 'Sala de estudio'],
+  [/^\/aula\/salas/, 'Salas de estudio'],
+  [/^\/aula\/proyectos\/\d+/, 'Sala de proyecto'],
+  [/^\/aula\/proyectos/, 'Salas de proyectos'],
+  [/^\/aula\/admin\/comunidad$/, 'Muro, salas y proyectos'],
   [/^\/aula\/admin\/assist\/ventas/, 'Ventas · Edvanta Assist'],
   [/^\/aula\/admin\/assist/, 'Edvanta Assist'],
   [/^\/aula\/admin\/auditoria/, 'Bitácora'],
@@ -131,14 +149,14 @@ function RoleShell() {
   const { user } = useAulaSession();
   if (user.role === 'admin') return <AdminShell />;
   if (user.role === 'docente') return <DocenteShell />;
-  return <ParticipantShell />;
+  return <MarcoAula><main className="bd"><Outlet /></main></MarcoAula>;
 }
 
 function Home() {
   const { user } = useAulaSession();
   if (user.role === 'admin') return <Navigate to="/aula/admin" replace />;
   if (user.role === 'docente') return <Navigate to="/aula/docente" replace />;
-  return <MiAula />;
+  return <MarcoAula><MiAula /></MarcoAula>;
 }
 
 function NotFoundInAula() {
@@ -206,6 +224,7 @@ export default function AulaApp() {
               <Route path="versiones" element={<Versiones />} />
               <Route path="*" element={<NotFoundInAula />} />
             </Route>
+            <Route path="comunidad" element={<AdminComunidad />} />
             <Route path="comentarios" element={<Moderacion />} />
             <Route path="solicitudes" element={<Solicitudes />} />
             <Route path="comunidades" element={<Comunidades />} />
@@ -235,8 +254,20 @@ export default function AulaApp() {
             {paginasDelCurso}
           </Route>
 
+          <Route index element={<RequireAula><Home /></RequireAula>} />
+
+          {/* La comunidad es la misma para todos los roles. */}
+          <Route element={<RequireAula><MarcoAula /></RequireAula>}>
+            <Route path="perfil" element={<Perfil />} />
+            <Route path="perfil/:id" element={<PerfilDeColega />} />
+            <Route path="muro" element={<Muro />} />
+            <Route path="salas" element={<Salas />} />
+            <Route path="salas/:id" element={<Sala />} />
+            <Route path="proyectos" element={<Proyectos />} />
+            <Route path="proyectos/:id" element={<Proyecto />} />
+          </Route>
+
           <Route element={<RequireAula><RoleShell /></RequireAula>}>
-            <Route index element={<Home />} />
             <Route path="cuenta" element={<Cuenta />} />
             <Route path="*" element={<NotFoundInAula />} />
           </Route>

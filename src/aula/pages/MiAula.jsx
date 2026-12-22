@@ -1,318 +1,303 @@
 /**
- * ============================================================
- *  MiAula.jsx — La página de inicio de quien estudia
- *
- *  Tres franjas, en este orden:
- *
- *   1. Continuar aprendiendo — lo que ya empezó, con su avance.
- *      Va primero porque es a lo que viene la mayoría.
- *   2. Cursos de Edvanta — los propios, los que vivimos aquí.
- *   3. Catálogo — los curados de otras plataformas.
- *
- *  Las tres se deslizan en horizontal: con muchos cursos, una
- *  cuadrícula obliga a bajar y a bajar para ver qué hay.
- * ============================================================
+ * Mi aula: el inicio de quien estudia. En orden: seguir donde quedó, sus
+ * cursos, su ruta; y al lado la semana, el repaso, la próxima sesión de
+ * estudio y lo último del muro.
  */
-
-import { useEffect, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
 import {
-  BookOpen, CalendarClock, ChevronLeft, ChevronRight, ExternalLink, Lock, Sparkles,
+  ArrowRight, Award, Bookmark, BookOpen, Check, ClipboardList, Lock, Play, Plus, Target, X,
 } from 'lucide-react';
-import { apiUrl } from '../../config/api';
-import { fileUrl, get, post } from '../api';
+import { del, fileUrl, get, patch, post, put } from '../api';
+import {
+  Anillo, Avatar, Barra, Carga, carreraDe, cx, diaCorto, Falla, fechaCorta, hora, Pestanas, useAccion, Vacio,
+} from '../comunidad/piezas';
+import Repaso from '../comunidad/Repaso';
 import { useAsync } from '../hooks';
-import { fmtDate, fmtMinutes } from '../labels';
+import { fmtDate, fmtMinutes, plural } from '../labels';
 import { rutaEnAula } from '../rutas';
 import { useAulaSession } from '../session';
-import { StatusBadge } from '../ui/Badge';
-import { Button } from '../ui/Button';
-import { PageHeader, ProgressBar } from '../ui/Page';
-import { EmptyState, ErrorState, LoadingBlock } from '../ui/States';
-import { rutaDeCurso } from '../../lib/slug';
 
-/* ── Franja deslizable ────────────────────────────────────── */
+const PORTADA = '/img/fotos/profesionales-estudiando-con-laptop-800.webp';
+const portadaDe = (c) => (c.coverFileId ? fileUrl(c.coverFileId) : c.coverUrl) || PORTADA;
+const aLaPortada = (e) => { if (!e.currentTarget.src.endsWith(PORTADA)) e.currentTarget.src = PORTADA; };
+const clases = (c) => (c.lessons.required ? `${c.lessons.done} de ${plural(c.lessons.required, 'clase')}` : `${Math.round(c.progressPct || 0)} % de avance`);
 
-/**
- * Una fila de tarjetas que se desliza en horizontal.
- *
- * Las flechas se ocultan cuando no hay a dónde ir: una flecha que no
- * hace nada se pulsa igual y deja a la persona sin saber si falló ella
- * o la página.
- */
-function Franja({ titulo, descripcion, icono: Icono, children, total }) {
-  const pista = useRef(null);
-  const [puede, setPuede] = useState({ antes: false, despues: false });
+/** El curso que sigue: el último que abrió y todavía puede abrir. */
+export function cursoActual(cursos) {
+  const abiertos = cursos.filter((c) => c.open && c.status !== 'completado');
+  return abiertos.sort((a, b) => new Date(b.lastAccessAt || 0) - new Date(a.lastAccessAt || 0))[0] || null;
+}
 
-  const medir = () => {
-    const el = pista.current;
-    if (!el) return;
-    setPuede({
-      antes: el.scrollLeft > 8,
-      despues: el.scrollLeft + el.clientWidth < el.scrollWidth - 8,
-    });
-  };
-
-  useEffect(() => {
-    medir();
-    const el = pista.current;
-    if (!el) return undefined;
-    el.addEventListener('scroll', medir, { passive: true });
-    window.addEventListener('resize', medir);
-    return () => {
-      el.removeEventListener('scroll', medir);
-      window.removeEventListener('resize', medir);
-    };
-  }, [total]);
-
-  const mover = (signo) => {
-    const el = pista.current;
-    if (!el) return;
-    // Un poco menos de una pantalla, para que la última tarjeta vista
-    // siga asomando y se entienda que la fila continúa.
-    el.scrollBy({ left: signo * (el.clientWidth * 0.85), behavior: 'smooth' });
-  };
-
-  const flecha = 'inline-flex h-10 w-10 items-center justify-center rounded-full border border-[var(--aula-border)] bg-white transition disabled:opacity-0 disabled:pointer-events-none hover:border-[var(--aula-secondary)]';
-
+function Continuar({ curso }) {
+  // La clase donde va la calcula el servidor (la última abierta o la siguiente).
+  const detalle = useAsync(({ signal }) => get(`/me/courses/${curso.courseId}`, { signal }), [curso.courseId]);
+  const lista = (detalle.data?.snapshot?.modules || []).flatMap((m) => m.lessons || []);
+  const n = lista.findIndex((l) => l.id === detalle.data?.resumeLessonId);
+  const empezo = curso.lessons.done > 0 || curso.lastAccessAt;
   return (
-    <section className="mt-10 first:mt-0">
-      <div className="flex items-end justify-between gap-4">
-        <div>
-          <h2 className="flex items-center gap-2 text-lg font-bold">
-            {Icono && <Icono className="h-5 w-5 text-[var(--aula-secondary)]" aria-hidden="true" />}
-            {titulo}
-          </h2>
-          {descripcion && <p className="mt-1 text-sm text-[var(--aula-muted)]">{descripcion}</p>}
-        </div>
-        <div className="hidden shrink-0 gap-2 sm:flex">
-          <button type="button" className={flecha} onClick={() => mover(-1)} disabled={!puede.antes} aria-label={`Ver anteriores de ${titulo}`}>
-            <ChevronLeft className="h-5 w-5" aria-hidden="true" />
-          </button>
-          <button type="button" className={flecha} onClick={() => mover(1)} disabled={!puede.despues} aria-label={`Ver más de ${titulo}`}>
-            <ChevronRight className="h-5 w-5" aria-hidden="true" />
+    <Link className="cn" to={rutaEnAula(curso)}>
+      <img src={portadaDe(curso)} onError={aLaPortada} width="640" height="360" alt="" />
+      <div>
+        {(curso.companyName || curso.category) && <span className="lb">{curso.companyName || curso.category}</span>}
+        <h2>{curso.title}</h2>
+        <p>{n >= 0 ? `${empezo ? 'Sigue en' : 'Empieza por'} la clase ${n + 1}: ${lista[n].title}` : 'Entra y sigue donde quedaste.'}</p>
+        <Barra valor={curso.progressPct} etiqueta={`Avance en ${curso.title}`} />
+        <small>{clases(curso)}</small>
+        <span className="btn w"><Play className="i" aria-hidden="true" />{empezo ? 'Continuar la clase' : 'Empezar el curso'}</span>
+      </div>
+    </Link>
+  );
+}
+
+function MiCurso({ curso }) {
+  const cuerpo = (
+    <>
+      <img src={portadaDe(curso)} onError={aLaPortada} width="640" height="360" loading="lazy" alt="" />
+      <div>
+        <h3>{curso.title}</h3>
+        <span className="pr"><Barra valor={curso.progressPct} etiqueta={`Avance en ${curso.title}`} />
+          <small>{clases(curso)}{curso.dueAt && curso.status !== 'completado' ? ` · hasta el ${fmtDate(curso.dueAt)}` : ''}</small>
+        </span>
+        {curso.open
+          ? <span className="lk">{curso.status === 'completado' ? 'Repasar' : curso.lessons.done ? 'Continuar' : 'Empezar'}<ArrowRight className="i" aria-hidden="true" /></span>
+          : <span className="cerrado"><Lock className="i" aria-hidden="true" />{curso.closedMessage}</span>}
+      </div>
+    </>
+  );
+  return curso.open ? <Link className="cd tl" to={rutaEnAula(curso)}>{cuerpo}</Link> : <article className="cd tl">{cuerpo}</article>;
+}
+
+function CursoNuevo({ curso, guardado, alGuardar, alEmpezar, ocupado }) {
+  return (
+    <article className="cd tl">
+      <img src={portadaDe(curso)} onError={aLaPortada} width="640" height="360" loading="lazy" alt="" />
+      <div>
+        {curso.category && <span className="lb">{curso.category}</span>}
+        <h3>{curso.title}</h3>
+        <small className="pjg">{[plural(curso.lessons, 'clase'), curso.durationMinutes ? fmtMinutes(curso.durationMinutes) : ''].filter(Boolean).join(' · ')}</small>
+        <div className="rf">
+          <button type="button" className="btn o" disabled={ocupado} onClick={() => alEmpezar(curso)}>{ocupado ? 'Abriendo…' : 'Empezar'}</button>
+          <button type="button" className={cx('bk', guardado && 'on')} aria-pressed={guardado} aria-label={`${guardado ? 'Quitar de guardados' : 'Guardar'}: ${curso.title}`} onClick={() => alGuardar(curso, !guardado)}>
+            <Bookmark className="i" aria-hidden="true" />
           </button>
         </div>
       </div>
-      <div
-        ref={pista}
-        className="-mx-4 mt-5 flex snap-x snap-mandatory gap-5 overflow-x-auto px-4 pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:mx-0 sm:px-0"
-      >
-        {children}
-      </div>
+    </article>
+  );
+}
+
+const RUTA = [
+  ['Competencias', Target], ['Formación', BookOpen], ['Práctica', ClipboardList], ['Evidencia', Award],
+];
+
+function MiRuta({ carrera, cursos, respondidas, certificados }) {
+  const c = carreraDe(carrera);
+  const hechos = [Boolean(c), cursos.some((x) => x.status === 'completado'), respondidas > 0, certificados > 0];
+  const textos = [
+    c ? 'Definidas' : 'Elige tu carrera',
+    hechos[1] ? 'Curso terminado' : cursos.length ? 'En curso' : 'Empieza un curso',
+    'Exámenes y casos',
+    hechos[3] ? 'Certificado y perfil' : 'Tu primer certificado',
+  ];
+  const actual = hechos.indexOf(false);
+  return (
+    <section className="cd rt">
+      <div className="h0"><h2>Mi ruta activa</h2><Link className="lk" to="/aula/perfil">{c ? 'Cambiar de ruta' : 'Elegir mi ruta'}<ArrowRight className="i" aria-hidden="true" /></Link></div>
+      <p>{c ? <>Carrera objetivo: <Link className="enlace" to={c[2]}>{c[1].toLowerCase()}</Link></> : 'Elige una carrera objetivo y ordenamos los pasos.'}</p>
+      <ol>
+        {RUTA.map(([titulo, Icono], i) => {
+          const Cual = hechos[i] ? Check : Icono;
+          return <li key={titulo} className={cx(hechos[i] ? 'ok' : i === actual && 'ac')}><Cual className="i" aria-hidden="true" /><b>{titulo}</b><span>{textos[i]}</span></li>;
+        })}
+      </ol>
     </section>
   );
 }
 
-const TARJETA = 'flex w-[17rem] shrink-0 snap-start flex-col overflow-hidden rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white shadow-[0_1px_2px_rgba(20,35,63,.04)] transition duration-200 hover:-translate-y-1 hover:shadow-[var(--aula-shadow-lg)] sm:w-[19rem]';
-
-function Portada({ src, children }) {
+function MiSemana({ semana, alCambiar }) {
+  const [texto, setTexto] = useState('');
+  const [abierto, setAbierto] = useState(false);
+  const { ocupado, error, correr } = useAccion();
+  const cambiar = (fn) => correr(async () => { alCambiar(await fn()); });
+  const agregar = (e) => {
+    e.preventDefault();
+    if (!texto.trim()) return;
+    cambiar(async () => { const s = await post('/perfil/metas', { texto: texto.trim() }); setTexto(''); setAbierto(false); return s; });
+  };
   return (
-    <div className="relative aspect-[16/9] shrink-0" style={{ background: 'var(--aula-gradient-hero)' }}>
-      {src && (
-        <img
-          src={src}
-          alt=""
-          loading="lazy"
-          className="absolute inset-0 h-full w-full object-cover"
-          onError={(e) => { e.currentTarget.remove(); }}
-        />
-      )}
-      {children}
-    </div>
-  );
-}
-
-/* ── Un curso que ya está cursando ────────────────────────── */
-
-function CursoEnMarcha({ course }) {
-  const empezado = course.progressPct > 0 || ['en_progreso', 'pendiente_revision'].includes(course.status);
-  const cta = course.status === 'completado' ? 'Repasar' : empezado ? 'Continuar curso' : 'Empezar curso';
-  return (
-    <article className={TARJETA}>
-      <Portada src={course.coverFileId ? fileUrl(course.coverFileId) : course.coverUrl}>
-        <div className="absolute left-3 top-3"><StatusBadge status={course.status} /></div>
-      </Portada>
-      <div className="flex flex-1 flex-col gap-3 p-4">
-        <div>
-          {course.companyName && <p className="text-xs font-semibold uppercase tracking-wide text-[var(--aula-secondary)]">{course.companyName}</p>}
-          <h3 className="mt-0.5 line-clamp-2 text-base font-bold leading-snug">{course.title}</h3>
-        </div>
-        <div className="mt-auto flex flex-col gap-2">
-          <div className="flex items-center justify-between text-xs text-[var(--aula-muted)]">
-            <span>{course.lessons.done} de {course.lessons.required} clases</span>
-            <span className="font-semibold text-[var(--aula-text)]">{Math.round(course.progressPct)} %</span>
-          </div>
-          <ProgressBar value={course.progressPct} label={`Avance en ${course.title}`} />
-          {course.dueAt && (
-            <span className="inline-flex items-center gap-1 text-xs text-[var(--aula-muted)]">
-              <CalendarClock className="h-3.5 w-3.5" aria-hidden="true" /> Hasta {fmtDate(course.dueAt)}
-            </span>
-          )}
-        </div>
-        {course.open ? (
-          <Button to={rutaEnAula(course)} className="w-full">{cta}</Button>
-        ) : (
-          <p className="flex items-start gap-2 rounded-[var(--aula-radius)] bg-[var(--aula-neutral-soft)] px-3 py-2 text-xs text-[var(--aula-muted)]">
-            <Lock className="mt-0.5 h-3.5 w-3.5 shrink-0" aria-hidden="true" /> {course.closedMessage}
-          </p>
-        )}
+    <section className="cd">
+      <div className="rg">
+        <Anillo hechas={semana.hechas} total={semana.total} />
+        <div><h2>Mi semana</h2><p>{semana.hechas} de {semana.total} metas cumplidas</p></div>
       </div>
-    </article>
+      <ul className="tk">
+        {semana.items.map((m) => (
+          <li key={m.id}>
+            {m.automatica ? (
+              // Las de Edvanta se cumplen solas al hacer la actividad.
+              m.enlace && !m.hecha
+                ? (m.enlace.startsWith('#')
+                  ? <a className="meta" href={m.enlace}><i /><span>{m.texto}</span></a>
+                  : <Link className="meta" to={m.enlace}><i /><span>{m.texto}</span></Link>)
+                : <span className={cx('meta', m.hecha && 'on')}><i>{m.hecha && <Check className="i" aria-hidden="true" />}</i><span>{m.texto}</span>{m.hecha && <span className="sr-only"> (cumplida)</span>}</span>
+            ) : (
+              <>
+                <button type="button" role="checkbox" aria-checked={m.hecha} className={m.hecha ? 'on' : undefined} disabled={ocupado} onClick={() => cambiar(() => patch(`/perfil/metas/${m.id}`, { hecha: !m.hecha }))}>
+                  <i><Check className="i" aria-hidden="true" /></i><span>{m.texto}</span>
+                </button>
+                <button type="button" className="quitar" aria-label={`Quitar la meta: ${m.texto}`} disabled={ocupado} onClick={() => cambiar(() => del(`/perfil/metas/${m.id}`))}><X className="i" aria-hidden="true" /></button>
+              </>
+            )}
+          </li>
+        ))}
+      </ul>
+      {semana.puedeAgregar && (abierto ? (
+        <form className="fld corto" onSubmit={agregar}>
+          <input autoFocus aria-label="Nueva meta de esta semana" placeholder="Por ejemplo, leer un artículo" maxLength={120} value={texto} onChange={(e) => setTexto(e.target.value)} />
+          <button className="go" type="submit" aria-label="Agregar meta" disabled={ocupado}><Plus className="i" aria-hidden="true" /></button>
+        </form>
+      ) : <button type="button" className="lkb" onClick={() => setAbierto(true)}><Plus className="i" aria-hidden="true" />Agregar una meta</button>)}
+      <Falla>{error}</Falla>
+    </section>
   );
 }
 
-/* ── Un curso propio en el que todavía no está ────────────── */
-
-function CursoDeEdvanta({ course, onEnroll, enrolling }) {
+function EnElMuro() {
+  const muro = useAsync(({ signal }) => get('/muro', { signal }), []);
   return (
-    <article className={TARJETA}>
-      <Portada src={course.coverFileId ? fileUrl(course.coverFileId) : course.coverUrl} />
-      <div className="flex flex-1 flex-col gap-3 p-4">
-        <div>
-          {course.category && (
-            <p className="text-xs font-semibold uppercase tracking-wide text-[var(--aula-secondary)]">{course.category}</p>
-          )}
-          <h3 className="mt-0.5 line-clamp-2 text-base font-bold leading-snug">{course.title}</h3>
-          {course.shortDescription && (
-            <p className="mt-1 line-clamp-2 text-sm text-[var(--aula-muted)]">{course.shortDescription}</p>
-          )}
-        </div>
-        <div className="mt-auto flex flex-wrap gap-x-3 text-xs text-[var(--aula-muted)]">
-          <span>{course.lessons} {course.lessons === 1 ? 'clase' : 'clases'}</span>
-          {course.durationMinutes ? <span>{fmtMinutes(course.durationMinutes)}</span> : null}
-        </div>
-        <Button onClick={() => onEnroll(course.courseId)} disabled={enrolling} className="w-full">
-          {enrolling ? 'Inscribiendo…' : 'Empezar curso'}
-        </Button>
-      </div>
-    </article>
+    <section className="cd">
+      <h2>En el muro</h2>
+      <Carga estado={muro} etiqueta="Cargando el muro" filas={2}>
+        {({ items }) => (items.length ? (
+          <ul className="mm">
+            {items.slice(0, 2).map((p) => (
+              <li key={p.id}><Avatar iniciales={p.autor.iniciales} tam={44} />
+                <Link to={`/aula/muro?p=${p.id}`}><b>{p.autor.nombre}</b><span className="dos">{p.cuerpo}</span></Link>
+              </li>
+            ))}
+          </ul>
+        ) : <p>Todavía no hay publicaciones. Haz la primera pregunta a tus colegas.</p>)}
+      </Carga>
+      <Link className="lk" to="/aula/muro">Abrir el muro<ArrowRight className="i" aria-hidden="true" /></Link>
+    </section>
   );
 }
 
-/* ── Un curso curado de otra plataforma ───────────────────── */
-
-function CursoCurado({ curso }) {
+function ProximaSesion({ sesion }) {
+  if (!sesion) {
+    return (
+      <section className="cd">
+        <h2>Estudia en compañía</h2>
+        <p>Entra a una sala: cada una tiene su chat, sus archivos y sus sesiones de estudio.</p>
+        <Link className="lk" to="/aula/salas">Ver las salas<ArrowRight className="i" aria-hidden="true" /></Link>
+      </section>
+    );
+  }
+  const falta = new Date(sesion.iniciaEl) - Date.now();
   return (
-    <article className={TARJETA}>
-      <Portada src={curso.image_url} />
-      <div className="flex flex-1 flex-col gap-3 p-4">
-        <div>
-          <p className="text-xs font-semibold uppercase tracking-wide text-[var(--aula-muted)]">{curso.provider}</p>
-          <h3 className="mt-0.5 line-clamp-2 text-base font-bold leading-snug">{curso.title}</h3>
-          {curso.short_description && (
-            <p className="mt-1 line-clamp-2 text-sm text-[var(--aula-muted)]">{curso.short_description}</p>
-          )}
-        </div>
-        <a
-          href={rutaDeCurso(curso)}
-          className="mt-auto inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-[var(--aula-radius)] border border-[var(--aula-border)] bg-white text-sm font-semibold transition hover:border-[var(--aula-secondary)]"
-        >
-          Ver el curso <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-        </a>
-      </div>
-    </article>
+    <section className="cd nx">
+      <span className="fe"><b>{falta < 6 * 86_400_000 ? diaCorto(sesion.iniciaEl) : fechaCorta(sesion.iniciaEl)}</b>{hora(sesion.iniciaEl)}</span>
+      <div><small>Próxima sesión de estudio · {sesion.sala}</small><h3>{sesion.titulo}</h3><Link className="lk" to={`/aula/salas/${sesion.salaId}`}>Ir a la sala<ArrowRight className="i" aria-hidden="true" /></Link></div>
+    </section>
   );
 }
 
-/* ── La página ────────────────────────────────────────────── */
+const VISTAS = [['curso', 'En curso'], ['guardados', 'Guardados'], ['terminados', 'Terminados']];
 
 export default function MiAula() {
   const { user } = useAulaSession();
   const navigate = useNavigate();
-  const courses = useAsync(({ signal }) => get('/me/courses', { signal }), []);
-  const catalog = useAsync(({ signal }) => get('/me/catalog', { signal }), []);
-  // El catálogo curado es público: no pasa por la sesión del aula.
-  const curados = useAsync(async ({ signal }) => {
-    const res = await fetch(apiUrl('/api/courses?limit=24'), { signal });
-    if (!res.ok) throw new Error('No fue posible cargar el catálogo.');
-    return (await res.json()).data || [];
-  }, []);
+  const cursos = useAsync(({ signal }) => get('/me/courses', { signal }), []);
+  const catalogo = useAsync(({ signal }) => get('/me/catalog', { signal }), []);
+  const semana = useAsync(({ signal }) => get('/perfil/semana', { signal }), []);
+  const perfil = useAsync(({ signal }) => get('/perfil', { signal }), []);
+  const [vista, setVista] = useState('curso');
+  const [todos, setTodos] = useState(false);
+  const [abriendo, setAbriendo] = useState(null);
+  const { error, setError } = useAccion();
 
-  const [enrolling, setEnrolling] = useState(null);
-  const [enrollError, setEnrollError] = useState('');
+  const mios = cursos.data || [];
+  const nuevos = catalogo.data || [];
+  const guardados = semana.data?.guardados || [];
+  const actual = cursoActual(mios);
+  const enCurso = mios.filter((c) => c.status !== 'completado');
+  const terminados = mios.filter((c) => c.status === 'completado');
+  const carrera = perfil.data?.perfil.carreraObjetivo || null;
 
-  const inscribirse = async (courseId) => {
-    setEnrolling(courseId);
-    setEnrollError('');
+  const empezar = async (c) => {
+    setAbriendo(c.courseId); setError('');
     try {
-      const res = await post(`/me/catalog/${courseId}/enroll`);
-      navigate(rutaEnAula({ slug: res?.slug, courseId }));
+      const r = await post(`/me/catalog/${c.courseId}/enroll`);
+      navigate(rutaEnAula({ slug: r?.slug, courseId: c.courseId }));
     } catch (e) {
-      setEnrollError(e.message || 'No fue posible inscribirte.');
-      catalog.reload();
-      setEnrolling(null);
+      setError(e.message || 'No fue posible inscribirte.');
+      catalogo.reload(); setAbriendo(null);
     }
   };
+  const guardar = async (c, guardado) => {
+    const poner = (si) => semana.setData((s) => s && ({ ...s, guardados: si ? [c.courseId, ...s.guardados] : s.guardados.filter((x) => x !== c.courseId) }));
+    poner(guardado); setError('');
+    try { await put(`/perfil/guardados/${c.courseId}`, { guardado }); } catch (e) { poner(!guardado); setError(e.message); }
+  };
+  const tarjetaNueva = (c) => <CursoNuevo key={c.courseId} curso={c} guardado={guardados.includes(c.courseId)} alGuardar={guardar} alEmpezar={empezar} ocupado={abriendo === c.courseId} />;
+  const deGuardados = guardados.map((id) => mios.find((c) => c.courseId === id) || nuevos.find((c) => c.courseId === id)).filter(Boolean);
 
-  const enMarcha = courses.data || [];
-  const propios = catalog.data || [];
-  const externos = curados.data || [];
-  const pendientes = enMarcha.filter((c) => c.status !== 'completado');
-  const avance = enMarcha.length
-    ? Math.round(enMarcha.reduce((s, c) => s + Number(c.progressPct || 0), 0) / enMarcha.length)
-    : 0;
-  const vacio = !enMarcha.length && !propios.length && !externos.length;
+  const saludo = mios.length
+    ? 'Continúa con tu plan: tus cursos, tu ruta y tus colegas están aquí.'
+    : 'Empieza por un curso. Tu avance se guarda solo y lo retomas cuando quieras.';
 
   return (
-    <div>
-      <PageHeader
-        eyebrow="Mi aula"
-        title={`Hola, ${user.firstName}`}
-        description={enMarcha.length
-          ? `Tienes ${pendientes.length} ${pendientes.length === 1 ? 'curso pendiente' : 'cursos pendientes'} y un avance promedio de ${avance} %.`
-          : 'Estos son todos los cursos de Edvanta. Empieza por el que quieras.'}
-      />
-
-      {courses.loading && !courses.data && <LoadingBlock rows={3} label="Cargando tus cursos" />}
-      {courses.error && <ErrorState error={courses.error} onRetry={courses.reload} />}
-
-      {courses.data && vacio && (
-        <EmptyState
-          icon={BookOpen}
-          title="Todavía no hay cursos publicados"
-          description="En cuanto Edvanta publique uno aparecerá aquí."
-        />
-      )}
-
-      {enMarcha.length > 0 && (
-        <Franja
-          titulo="Continuar aprendiendo"
-          descripcion="Donde lo dejaste."
-          total={enMarcha.length}
-        >
-          {enMarcha.map((c) => <CursoEnMarcha key={c.enrollmentId} course={c} />)}
-        </Franja>
-      )}
-
-      {propios.length > 0 && (
-        <Franja
-          titulo="Cursos de Edvanta"
-          descripcion="Nuestros cursos, con video y material propio. Al empezar uno se suma a los tuyos y se guarda tu avance."
-          icono={Sparkles}
-          total={propios.length}
-        >
-          {propios.map((c) => (
-            <CursoDeEdvanta key={c.courseId} course={c} onEnroll={inscribirse} enrolling={enrolling === c.courseId} />
-          ))}
-        </Franja>
-      )}
-
-      {enrollError && (
-        <p className="mt-4 rounded-[var(--aula-radius)] bg-[var(--aula-danger-soft,#fef2f2)] px-3 py-2 text-sm font-semibold text-[var(--aula-danger,#b91c1c)]">
-          {enrollError}
-        </p>
-      )}
-
-      {externos.length > 0 && (
-        <Franja
-          titulo="Catálogo"
-          descripcion="Cursos seleccionados de otras plataformas, revisados uno a uno."
-          total={externos.length}
-        >
-          {externos.map((c) => <CursoCurado key={c.id} curso={c} />)}
-        </Franja>
-      )}
-    </div>
+    <main className="bd">
+      <section className="hi"><div><h1>Hola, <em>{user.firstName}</em></h1><p>{saludo}</p></div></section>
+      <div className="c2">
+        <div className="cl">
+          <Falla>{error}</Falla>
+          <Carga estado={cursos} etiqueta="Cargando tus cursos">
+            {() => (
+              <>
+                {actual && <Continuar curso={actual} />}
+                {mios.length > 0 && (
+                  <section>
+                    <div className="h0"><h2>Mis cursos</h2><Pestanas etiqueta="Estado de mis cursos" items={VISTAS} activa={vista} alCambiar={setVista} /></div>
+                    {vista === 'curso' && (enCurso.length
+                      ? <div className="g3">{enCurso.map((c) => <MiCurso key={c.enrollmentId} curso={c} />)}</div>
+                      : <Vacio icono={BookOpen} titulo="Terminaste todo lo que empezaste">Elige abajo tu próximo curso.</Vacio>)}
+                    {vista === 'guardados' && (deGuardados.length
+                      ? <div className="g3">{deGuardados.map((c) => (c.enrollmentId ? <MiCurso key={c.courseId} curso={c} /> : tarjetaNueva(c)))}</div>
+                      : <Vacio icono={Bookmark} titulo="No has guardado cursos">Toca el marcador de un curso para dejarlo aquí y empezarlo después.</Vacio>)}
+                    {vista === 'terminados' && (terminados.length
+                      ? <div className="g3">{terminados.map((c) => <MiCurso key={c.enrollmentId} curso={c} />)}</div>
+                      : <Vacio icono={Award} titulo="Aún no terminas un curso">Cuando completes uno queda aquí, con su certificado.</Vacio>)}
+                  </section>
+                )}
+              </>
+            )}
+          </Carga>
+          {perfil.data && cursos.data && (
+            <MiRuta carrera={carrera} cursos={mios} respondidas={semana.data?.repaso.vistas.length || 0} certificados={perfil.data.certificados.length} />
+          )}
+          {nuevos.length > 0 && (
+            <section>
+              <div className="h0"><h2>{mios.length ? 'Más cursos para ti' : 'Cursos para empezar'}</h2><Link className="lk" to="/cursos">Ver el catálogo completo<ArrowRight className="i" aria-hidden="true" /></Link></div>
+              <div className="g3">{(todos ? nuevos : nuevos.slice(0, 6)).map(tarjetaNueva)}</div>
+              {nuevos.length > 6 && !todos && <button type="button" className="btn o mas" onClick={() => setTodos(true)}>Ver los {nuevos.length} cursos</button>}
+            </section>
+          )}
+        </div>
+        <aside className="rl" aria-label="Tu semana y tu comunidad">
+          <Carga estado={semana} etiqueta="Cargando tu semana">
+            {(s) => (
+              <>
+                <MiSemana semana={s.semana} alCambiar={(n) => semana.setData((x) => ({ ...x, semana: n }))} />
+                {(perfil.data || perfil.error) && <Repaso repaso={s.repaso} carrera={carrera} />}
+                <ProximaSesion sesion={s.proximaSesion} />
+              </>
+            )}
+          </Carga>
+          <EnElMuro />
+        </aside>
+      </div>
+    </main>
   );
 }
