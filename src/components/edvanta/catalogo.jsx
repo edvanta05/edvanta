@@ -39,6 +39,7 @@ import { BotonWhatsApp, enlaceWhatsApp, irAWhatsApp, prepararVentana } from './e
 import { InsigniaDescuento } from './promo';
 import { esPortadaFinal, portadaChica } from '../../data/portadas';
 import { SIZES_DE_FILA, srcsetDe } from '../../data/imagenesResponsivas';
+import { cargarRecientes } from '../../lib/articulosRecientes';
 
 /* ── Datos ─────────────────────────────────────────────────── */
 
@@ -92,26 +93,11 @@ export function useArticulosRecientes(publico = 'profesionales', cantidad = 12) 
   const [lista, setLista] = useState([]);
   useEffect(() => {
     let vivo = true;
-    import('../../data/articulos')
-      .then(({ articulos }) => {
-        if (!vivo) return;
-        const deSalud = (a) => a.publico === 'pacientes' || a.marca === 'contigo' || a.marca === 'fst';
-        const delPublico = articulos.filter((a) => (publico === 'pacientes' ? deSalud(a) : !deSalud(a)));
-        // Por fecha de publicación: la de actualización la tienen casi
-        // todos el mismo día. Y a lo sumo dos con la misma portada, para
-        // que la fila no repita la misma imagen.
-        const recientes = [...delPublico].sort((x, y) => String(y.date || '').localeCompare(String(x.date || '')));
-        const usos = {};
-        const elegidos = [];
-        for (const a of recientes) {
-          const portada = portadaDeArticulo(a);
-          if ((usos[portada] || 0) >= 2) continue;
-          usos[portada] = (usos[portada] || 0) + 1;
-          elegidos.push(a);
-          if (elegidos.length >= cantidad) break;
-        }
-        setLista(elegidos);
-      })
+    // Las 12 tarjetas vienen de un JSON del build, no del índice completo
+    // de artículos (1,6 MB de JS). Regla de selección y respaldo en
+    // src/lib/articulosRecientes.js.
+    cargarRecientes(publico, cantidad)
+      .then((elegidos) => { if (vivo) setLista(elegidos); })
       .catch(() => {});
     return () => { vivo = false; };
   }, [publico, cantidad]);
