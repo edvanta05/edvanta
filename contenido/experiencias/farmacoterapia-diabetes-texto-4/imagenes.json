@@ -1,0 +1,194 @@
+{
+  "/img/clases/cristal-de-insulina-en-su-granulo.webp": {
+    "alto": 383,
+    "ancho": 793,
+    "archivo": "rsob220322f04.jpg",
+    "credito": {
+      "fuente": "Asai S, Moravcová J, Žáková L, et al. Open Biol. 2022;12(12):220322, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1098/rsob.220322"
+    },
+    "pmcid": "PMC9768635",
+    "recorte": "0,0,793,383"
+  },
+  "/img/clases/dermatitis-por-adhesivo-de-sensor.webp": {
+    "alto": 332,
+    "ancho": 767,
+    "archivo": "fendo-13-846137-g001.jpg",
+    "credito": {
+      "fuente": "Passanisi S, Salzano G, Galletta F, et al. Front Endocrinol (Lausanne). 2022;13:846137, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fendo.2022.846137"
+    },
+    "pmcid": "PMC8965381",
+    "recorte": "0,0,767,332"
+  },
+  "/img/clases/edema-por-insulina-glargina.webp": {
+    "alto": 319,
+    "ancho": 700,
+    "archivo": "luad158f1.jpg",
+    "credito": {
+      "fuente": "Wood J, Samji V, Celi FS, et al. JCEM Case Rep. 2023;2(1):luad158, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1210/jcemcr/luad158"
+    },
+    "pmcid": "PMC10729853",
+    "recorte": "0,0,700,319"
+  },
+  "/img/clases/electrocardiograma-tras-hipoglucemia.webp": {
+    "alto": 821,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000032527-i01.jpg",
+    "credito": {
+      "fuente": "Itagaki H, Abe Y, Endo T. Cureus. 2022;14(12):e32527, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.32527"
+    },
+    "pmcid": "PMC9840430",
+    "recorte": "0,0,750,821"
+  },
+  "/img/clases/ganglios-basales-en-hiperglucemia.webp": {
+    "alto": 865,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000094931-i01.jpg",
+    "credito": {
+      "fuente": "Dasgupta H, Shahjada S, James J, et al. Cureus. 2025;17(10):e94931, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.94931"
+    },
+    "pmcid": "PMC12543440",
+    "recorte": "0,0,750,865"
+  },
+  "/img/clases/insulina-en-la-grasa-tres-horas.webp": {
+    "alto": 422,
+    "ancho": 705,
+    "archivo": "41598_2023_46993_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Jacquemier P, Retory Y, Virbel-Fleischman C, et al. Sci Rep. 2023;13:20052, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-023-46993-1"
+    },
+    "pmcid": "PMC10654403",
+    "recorte": "0,155,705,577"
+  },
+  "/img/clases/insulina-segun-profundidad-de-la-canula.webp": {
+    "alto": 207,
+    "ancho": 628,
+    "archivo": "41598_2023_46993_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Jacquemier P, Retory Y, Virbel-Fleischman C, et al. Sci Rep. 2023;13:20052, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-023-46993-1"
+    },
+    "pmcid": "PMC10654403",
+    "recorte": "64,0,692,207"
+  },
+  "/img/clases/islotes-camino-a-diabetes-tipo-1.webp": {
+    "alto": 202,
+    "ancho": 666,
+    "archivo": "125_2023_5888_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Apaolaza PS, Balcacean D, Zapardiel-Gonzalo J, et al. Diabetologia. 2023;66(6):1129–41, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00125-023-05888-6"
+    },
+    "pmcid": "PMC10163126",
+    "recorte": "39,2,705,204"
+  },
+  "/img/clases/lipohipertrofia-gigante-en-abdomen.webp": {
+    "alto": 586,
+    "ancho": 750,
+    "archivo": "cureus-0016-00000073835-i01.jpg",
+    "credito": {
+      "fuente": "Jemai C, Mehrez A, Dhieb N, et al. Cureus. 2024;16(11):e73835, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.73835"
+    },
+    "pmcid": "PMC11650328",
+    "recorte": "0,0,750,586"
+  },
+  "/img/clases/lipohipertrofia-que-se-borra-en-ecografia.webp": {
+    "alto": 234,
+    "ancho": 731,
+    "archivo": "diagnostics-13-01515-g003.jpg",
+    "credito": {
+      "fuente": "Yu J, Wang H, Zhou M, et al. Diagnostics (Basel). 2023;13(9):1515, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diagnostics13091515"
+    },
+    "pmcid": "PMC10177501",
+    "recorte": "0,0,731,234"
+  },
+  "/img/clases/nervios-y-celulas-alfa-del-islote.webp": {
+    "alto": 344,
+    "ancho": 646,
+    "archivo": "41598_2021_85659_Fig4_HTML.jpg",
+    "credito": {
+      "fuente": "Campbell-Thompson M, Butterworth EA, Boatwright JL, et al. Sci Rep. 2021;11:6562, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-021-85659-8"
+    },
+    "pmcid": "PMC7985489",
+    "recorte": "22,54,668,398"
+  },
+  "/img/clases/pancreas-tipo-1-en-resonancia.webp": {
+    "alto": 442,
+    "ancho": 472,
+    "archivo": "12880_2021_729_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Roger R, Hilmes MA, Williams JM, et al. BMC Med Imaging. 2022;22:5, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12880-021-00729-7"
+    },
+    "pmcid": "PMC8734282",
+    "recorte": "84,36,556,478"
+  },
+  "/img/clases/reaccion-a-insulina-detemir-en-abdomen.webp": {
+    "alto": 243,
+    "ancho": 752,
+    "archivo": "fendo-13-844040-g002.jpg",
+    "credito": {
+      "fuente": "Teo CB, Tan PY, Lee SX, et al. Front Endocrinol (Lausanne). 2022;13:844040, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fendo.2022.844040"
+    },
+    "pmcid": "PMC8958006",
+    "recorte": "12,3,764,246"
+  },
+  "/img/clases/reaccion-en-el-sitio-de-la-bomba.webp": {
+    "alto": 280,
+    "ancho": 750,
+    "archivo": "fendo-13-844040-g002.jpg",
+    "credito": {
+      "fuente": "Teo CB, Tan PY, Lee SX, et al. Front Endocrinol (Lausanne). 2022;13:844040, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fendo.2022.844040"
+    },
+    "pmcid": "PMC8958006",
+    "recorte": "14,250,764,530"
+  },
+  "/img/clases/retinopatia-inicial-en-fondo-de-ojo.webp": {
+    "alto": 795,
+    "ancho": 798,
+    "archivo": "diagnostics-16-03662-g001.webp",
+    "credito": {
+      "fuente": "Alghamdi W, Alsolami F, Saleh M. Diagnostics (Basel). 2026;16(21):3662, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diagnostics16213662"
+    },
+    "pmcid": "PMC13762395",
+    "recorte": "412,8,1210,803"
+  },
+  "/img/clases/tumor-en-la-cabeza-del-pancreas.webp": {
+    "alto": 533,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000025118-i01.jpg",
+    "credito": {
+      "fuente": "Ashfaq A, Thalambedu N, Atiq MU. Cureus. 2022;14(5):e25118, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.25118"
+    },
+    "pmcid": "PMC9205718",
+    "recorte": "0,0,750,533"
+  }
+}

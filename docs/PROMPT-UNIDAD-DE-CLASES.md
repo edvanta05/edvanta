@@ -22,6 +22,7 @@ Encargo para quien escribe una unidad completa (una persona o un agente). Se sum
 
 - Alguien la escucha en un bus y la entiende. Se le habla de «tú», con frases cortas que se conectan entre sí: no un telegrama ni una lista leída.
 - Cada clase abre distinto y tiene su propio caso, sus propias comparaciones y su propio hilo. No repitas fórmulas entre clases («una tijera», «vamos con el segundo», «¿los viste?») ni el mismo personaje, salvo que el caso continúe a propósito.
+- La bienvenida saluda siempre con el nombre completo del curso («Te damos la bienvenida al Curso de …») y sigue con algo propio de esa clase. El control lo exige.
 - Cada sección deja una idea y enlaza con la siguiente. El caso de «Empecemos» vuelve y se resuelve al final.
 - Español de Colombia, correcto: tildes, concordancia, puntuación, «insuficiencia cardíaca». Nada de calcos del inglés, rellenos, exageraciones, emojis ni frases hechas de folleto.
 - Explica el porqué antes que el dato. Di también lo que no se sabe.
@@ -30,7 +31,7 @@ Encargo para quien escribe una unidad completa (una persona o un agente). Se sum
 
 ## Imágenes, tablas y diagramas
 
-- De dos a cuatro imágenes reales de revistas por clase, cada una para algo que el texto explica: lesión, radiografía, microscopía, dispositivo, técnica. No sirven gráficos ni diagramas en inglés tomados de un artículo: esos datos se redibujan como tabla, gráfico o esquema propio, con su fuente.
+- De dos a cuatro imágenes reales de revistas por clase, cada una para algo que el texto explica: lesión, radiografía, microscopía, dispositivo, técnica. Se entienden solas: letras legibles en el celular. No sirven gráficos ni diagramas en inglés tomados de un artículo: esos datos se redibujan como tabla, gráfico o esquema propio, con su fuente.
 - Buscar: PubMed con `<dos o tres palabras> "pubmed pmc open access"[filter]`. Luego:
 
 ```bash
