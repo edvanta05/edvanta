@@ -169,7 +169,7 @@ describe('precio por país en la API y en el checkout', () => {
     // A los 6 días (queda 1): sí, una sola vez.
     const seis = new Date(Date.now() + 6 * dia);
     expect((await correrEmbudoProgramado(t.db, mailer, { now: seis })).porVencer).toBe(1);
-    const correo = enviados.find((m) => /vence pronto/.test(m.subject));
+    const correo = enviados.find((m) => /^Tu precio de \$60\.000 termina el/.test(m.subject));
     expect(correo.html).toContain('COP 60.000');
     expect(correo.html).toContain('COP 199.000');
     expect((await correrEmbudoProgramado(t.db, mailer, { now: seis })).porVencer).toBe(0);

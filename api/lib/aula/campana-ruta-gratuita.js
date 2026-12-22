@@ -168,7 +168,8 @@ export function correoDeRuta(persona, {
   const r = RUTAS[clave];
   const colombia = persona.colombia === true || persona.colombia === false ? persona.colombia : null;
   const nombre = primerNombre(persona.nombre);
-  const quien = nombre || 'colega';
+  // Sin nombre no hay saludo ni presentación: no se inventa uno.
+  const hola = nombre ? `Hola, soy ${nombre}.` : 'Hola.';
   const slug = curso?.slug || CAMPANA_CALIDAD.slugCurso;
   const u = (url, que) => conUtm(url, CAMPANA_RUTA.id, `${clave}-${que}`);
   const gratis = `${sitio}/${slug}/inscripcion?camino=gratis`;
@@ -183,7 +184,7 @@ export function correoDeRuta(persona, {
     : `${cuando} registraste para recibir rutas profesionales gratuitas. Esta es la tuya: ${unidad}.`;
 
   const cuerpo = [
-    saludo(quien),
+    saludo(nombre),
     parrafo(registro),
     ...r.gancho(colombia).map((t) => parrafo(t)),
     lista(QUE_INCLUYE),
@@ -232,7 +233,7 @@ export function correoDeRuta(persona, {
       whatsapp: {
         titulo: '¿Dudas o prefieres pagar por WhatsApp?',
         texto: 'Te ayudamos con la inscripción y el pago, en horario hábil.',
-        url: wa(`Hola, soy ${quien}. Recibí la ruta gratuita de Gestión de Calidad Farmacéutica y tengo una pregunta.`),
+        url: wa(`${hola} Recibí la ruta gratuita de Gestión de Calidad Farmacéutica y tengo una pregunta.`),
       },
     },
   });

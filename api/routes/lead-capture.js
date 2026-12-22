@@ -2,7 +2,7 @@ import { sendEmail, fromWithName } from '../lib/correo.js';
 import { FREE_GUIDES } from '../lib/free-guides.js';
 import { pool } from '../db.js';
 import {
-  boton, cartaCorreo, divisor, etiqueta, lista, nota, parrafo, portada, recuadro, saludo, subtitulo,
+  boton, cartaCorreo, divisor, enlace, etiqueta, lista, nota, parrafo, portada, saludo, titular,
 } from '../lib/aula/correo-diseno.js';
 
 const CHECKOUT_COLECCION = 'https://pay.hotmart.com/C99303085S';
@@ -24,45 +24,47 @@ function escapeHtml(value) {
 }
 
 /**
- * Correo que entrega la guía gratis y muestra la Colección "Sana tu
- * Tiroides" para una compra posterior. Usa el diseño corporativo común
- * (lib/aula/correo-diseno.js, 19-nov-2026), con la franja de opciones:
- * estudiar con certificado y escribir por WhatsApp.
+ * Correo que entrega la guía gratis y muestra la Colección «Sana tu
+ * Tiroides» para una compra posterior. Usa el diseño común de los correos
+ * (lib/aula/correo-diseno.js), con la portada de la guía y la franja de
+ * opciones: estudiar con certificado y escribir por WhatsApp.
  */
 function resourceEmailHtml({ name, guideUrl }) {
   const sitio = 'https://edvanta.co';
   const guide = guideUrl || `${sitio}/recurso/levotiroxina`;
-  const primer = clean(name, 80).split(/\s+/)[0];
   const cuerpo = [
-    primer ? saludo(primer) : parrafo('Hola:'),
-    parrafo('Gracias por confiar en Feliz Sin Tiroides. Tu guía ya está lista: dentro tienes, en lenguaje claro, todo lo que importa para que tu levotiroxina funcione de verdad.'),
-    recuadro([
-      etiqueta('Guía PDF · gratis'),
-      subtitulo('Cómo tomar la levotiroxina correctamente'),
-      lista(['El mejor momento del día para tomarla.', 'Cuánto esperar antes del café, el calcio y el hierro.', 'Qué hacer si olvidas una dosis.']),
-      boton('Descargar mi guía gratis', guide),
-    ].join('')),
+    saludo(clean(name, 80).split(/\s+/)[0]),
+    parrafo('Gracias por confiar en Feliz Sin Tiroides. Tu guía ya está lista: dentro tienes, en lenguaje claro, lo que importa para que tu levotiroxina funcione.'),
+    titular('Lo que vas a encontrar'),
+    lista(['El mejor momento del día para tomarla.', 'Cuánto esperar antes del café, el calcio y el hierro.', 'Qué hacer si olvidas una dosis.']),
+    enlace('Descargar mi guía gratis', guide),
     nota('Úsala para preparar tus preguntas y conversarlas con tu médico o farmacéutico. No modifiques tu medicación sin indicación profesional.'),
     divisor(),
     etiqueta('El siguiente paso'),
-    subtitulo('Colección «Sana tu Tiroides»'),
+    titular('Colección «Sana tu Tiroides»'),
     parrafo('Todo para tomar el control de tu tiroides, reunido en un solo lugar.'),
     portada(`${sitio}/img/port-coleccion.jpg`, CHECKOUT_COLECCION, 'Colección Sana tu Tiroides'),
     lista(['Planes de alimentación antiinflamatoria.', 'Manejo de síntomas del día a día.', 'Cómo interpretar tus laboratorios (TSH, T4 y T3).', 'Guías de bienestar y organización.']),
     boton('Ver la colección completa', CHECKOUT_COLECCION),
-    nota('Pago seguro en Hotmart · acceso inmediato.'),
+    nota('Pago seguro en Hotmart, con acceso inmediato.'),
   ].join('');
   return cartaCorreo({
     siteUrl: sitio,
     asunto: 'Tu guía de levotiroxina ya está lista',
     pre: 'Tu guía «Cómo tomar la levotiroxina correctamente» ya está lista para descargar.',
-    encabezado: ['Tu guía gratuita · Feliz Sin Tiroides', 'Cómo tomar la levotiroxina correctamente'],
+    hero: {
+      tono: 'menta', antes: 'Feliz Sin Tiroides', titulo: 'Tu guía gratuita ya está lista',
+      texto: 'Cómo tomar la levotiroxina correctamente, en lenguaje claro.',
+      accion: { texto: 'Descargar mi guía', url: guide },
+      lateral: { src: `${sitio}/img/correos/guia-levotiroxina.jpg`, alt: 'Portada de la guía gratuita Cómo tomar la levotiroxina correctamente', url: guide },
+    },
     cuerpo,
     campana: 'fst',
     contenido: 'guia-levotiroxina',
     despedida: 'Con cariño,',
+    motivo: 'Recibes este correo porque pediste la guía de levotiroxina en edvanta.co.',
     opciones: {
-      certificado: { titulo: 'Aprende con certificado', texto: 'Cursos gratis en el aula, con certificado verificable si lo deseas, para cuidadores y profesionales.', accion: 'Ver los cursos', url: `${sitio}/cursos` },
+      certificado: { titulo: 'Aprende con certificado', texto: 'Cursos en el aula, con la primera unidad abierta y certificado verificable, para cuidadores y profesionales.', accion: 'Ver los cursos', url: `${sitio}/cursos` },
       whatsapp: { titulo: '¿Tienes una pregunta?', texto: 'Escríbenos por WhatsApp: te orientamos sobre los recursos para pacientes.', url: `https://wa.me/573006332244?text=${encodeURIComponent('Hola, descargué la guía de levotiroxina y tengo una pregunta.')}` },
     },
   });

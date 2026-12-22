@@ -112,7 +112,7 @@ describe('el correo', () => {
     expect(m.html).toContain('Mercado Pago');
     expect(m.html).toContain(`${SITIO}/curso-de-auditoria-de-calidad-farmaceutica`);
     expect(m.html).toContain(amp(baja));
-    expect(m.html).toContain('Dejar de recibirlos');
+    expect(m.html).toContain('Dejar de recibir estos correos');
     expect(m.html).not.toMatch(/EDVANTA20|cupón|últimos cupos/i);
     expect(m.headers).toEqual({ 'List-Unsubscribe': `<${baja}>`, 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' });
   });
@@ -127,10 +127,11 @@ describe('el correo', () => {
     expect(m.html).not.toMatch(/solo hoy|termina hoy|vence hoy|últimas horas|últimos cupos/i);
   });
 
-  it('sin nombre, el asunto empieza con mayúscula y el saludo no queda vacío', () => {
+  it('sin nombre, el asunto empieza con mayúscula y no se inventa un saludo', () => {
     const m = correoDeCampana({ correo: 'x@x.co', nombre: '', segmento: 'inscrito', inscritoEl: '2026-10-01T12:00:00Z' }, { siteUrl: SITIO, curso, bajaUrl: baja, ahora: AHORA });
     expect(m.subject).toBe('Tu Curso de Gestión de Calidad te espera');
-    expect(m.html).toContain('Hola, colega:');
+    // Sin nombre no se inventa un saludo.
+    expect(m.html).not.toMatch(/colega|Hola, *:|Hola:/i);
   });
 
   it('a quien ya está inscrito le dice su precio real: el de lista si su plazo venció', () => {

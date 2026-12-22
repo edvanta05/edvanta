@@ -11,7 +11,7 @@
  *  Variables (se reemplazan en la herramienta de envío):
  *   {{nombre}}         primer nombre de la persona
  *   {{area}}           tema que eligió en la encuesta
- *   {{curso_titulo}} {{curso_url}}   curso gratis recomendado
+ *   {{curso_titulo}} {{curso_url}}   curso recomendado
  *   {{guia_titulo}} {{guia_url}} {{guia_portada}}  guía recomendada
  *   {{baja_url}}       enlace para dejar de recibir correos
  *
@@ -25,6 +25,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PROMOCION, promoActiva } from '../api/lib/aula/promocion.js';
+import { OFERTA_CERTIFICADO, precioDelCertificado } from '../api/lib/precio-certificado.js';
 import {
   beneficio, boton, cartaCorreo, cita, conUtm, destacado, divisor, enlace, etiqueta, lista, nota, parrafo,
   portada, posdata, recuadro, saludo, subtitulo,
@@ -39,8 +40,11 @@ const u = (url, correo) => conUtm(url, CAMPANA, correo);
 // Enlace de WhatsApp que conserva las variables {{…}} sin codificar: así la
 // herramienta de envío las reemplaza (codificadas, llegaban como «{{nombre}}»).
 const waVar = (texto) => `${WA}${texto.split(/({{\w+}})/).map((p) => (/^{{\w+}}$/.test(p) ? p : encodeURIComponent(p))).join('')}`;
-// Precio real del certificado (api/lib/precio-certificado.js, decisión del 18-nov-2026).
-const CERTIFICADO = 'cuesta COP 60.000 en Colombia si lo tomas en tus primeros 7 días (precio de lista COP 199.000), en un solo pago';
+// Precio real del curso completo con certificado (api/lib/precio-certificado.js).
+const o = precioDelCertificado({ certificate_price: OFERTA_CERTIFICADO.porPais.CO }, { pais: 'CO' });
+const cop = (n) => `COP ${Number(n).toLocaleString('es-CO')}`;
+const DIAS = OFERTA_CERTIFICADO.diasDeLaOferta;
+const CERTIFICADO = `cuesta ${cop(o.precio)} en Colombia si lo compras en tus primeros ${DIAS} días (precio de lista ${cop(o.lista)}), en un solo pago`;
 const oferta = promoActiva();
 
 const CORREOS = [
@@ -48,13 +52,13 @@ const CORREOS = [
     archivo: '01-bienvenida-tu-ruta.html',
     dia: 'Día 0 · al enviar la encuesta o el formulario',
     asunto: '{{nombre}}, tu ruta para empezar está lista',
-    preencabezado: 'Un curso gratis para hoy, elegido según lo que nos contaste.',
+    preencabezado: 'Un curso para empezar hoy, elegido según lo que nos contaste.',
     encabezado: ['Tu ruta de aprendizaje', 'Lista para {{area}}'],
     cuerpo: (c) => [
       saludo('{{nombre}}'),
       parrafo('Gracias por contarnos qué quieres aprender. Con tus respuestas elegimos el mejor punto de partida para ti:'),
-      recuadro([etiqueta('Tu curso para empezar'), subtitulo('{{curso_titulo}}'), parrafo(`Lo estudias gratis en el aula, a tu ritmo, con casos reales y quices. Si deseas el certificado verificable, ${CERTIFICADO}.`, 'margin:0;')].join('')),
-      boton('Comenzar el curso gratis', u('{{curso_url}}', c)),
+      recuadro([etiqueta('Tu curso para empezar'), subtitulo('{{curso_titulo}}'), parrafo(`La primera unidad es abierta: la estudias en el aula, a tu ritmo, con casos reales y quices. El curso completo con certificado verificable ${CERTIFICADO}.`, 'margin:0;')].join('')),
+      boton('Empezar la primera unidad', u('{{curso_url}}', c)),
     ].join(''),
     opciones: {
       certificado: { url: '{{curso_url}}' },
@@ -84,20 +88,20 @@ const CORREOS = [
   {
     archivo: '03-oferta-curso-y-certificado.html',
     dia: 'Día 4 · el curso y el certificado',
-    asunto: 'Estudia sin costo. Certifícate cuando lo necesites.',
-    preencabezado: 'El contenido es gratis. El certificado verificable, desde COP 60.000 en tus primeros 7 días.',
-    encabezado: ['Así funciona Edvanta', 'Estudia gratis. Certifícate si lo deseas.'],
+    asunto: 'Prueba la primera unidad. Sigue si te sirve.',
+    preencabezado: `La primera unidad es abierta. El curso completo con certificado, ${cop(o.precio)} en Colombia en tus primeros ${DIAS} días.`,
+    encabezado: ['Así funciona Edvanta', 'Prueba primero. Decide después.'],
     cuerpo: (c) => [
       saludo('{{nombre}}'),
-      parrafo('En Edvanta los cursos propios se estudian sin costo. Cuando quieras demostrar lo que aprendiste, pides tu certificado:'),
+      parrafo('Cada curso propio de Edvanta tiene su primera unidad abierta. Si te sirve, compras el curso completo, que incluye el certificado:'),
       lista([
-        `${destacado('Contenido gratis')} en todos los cursos propios.`,
+        `${destacado('Primera unidad abierta')} en todos los cursos propios.`,
         `${destacado('Casos reales y quices')} para practicar en el aula.`,
-        `${destacado('Certificado verificable:')} ${CERTIFICADO}.`,
+        `${destacado('Curso completo con certificado:')} ${CERTIFICADO}.`,
         `${destacado('Verificación pública:')} quien revise tu hoja de vida puede comprobarlo con su código y QR.`,
       ]),
       boton('Continuar con {{curso_titulo}}', u('{{curso_url}}', c)),
-      enlace('Ver todos los cursos gratis', u(`${SITIO}/cursos`, c), { centro: true }),
+      enlace('Ver todos los cursos', u(`${SITIO}/cursos`, c), { centro: true }),
       divisor(),
       beneficio(SITIO, CAMPANA, c, { titulo: 'Y para tu trabajo diario, guías' }),
     ].join(''),
@@ -141,7 +145,7 @@ const CORREOS = [
       parrafo('Estas son las tres preguntas que más nos hacen antes de comprar una guía:'),
       recuadro([subtitulo('¿Cómo recibo la guía?'), parrafo('Pagas en Hotmart y recibes el acceso en el correo con el que compraste. También queda en tu cuenta de Hotmart.', 'margin:0;')].join('')),
       recuadro([subtitulo('¿Y si no es lo que esperaba?'), parrafo('La compra está protegida por la garantía de Hotmart: puedes pedir el reembolso dentro del plazo que indica la página de pago.', 'margin:0;')].join('')),
-      recuadro([subtitulo('¿Es para mí?'), parrafo('Escríbenos con tu cargo y lo que quieres resolver. Te diremos con honestidad si la guía te sirve o si te conviene empezar por un curso gratis.', 'margin:0;')].join('')),
+      recuadro([subtitulo('¿Es para mí?'), parrafo('Escríbenos con tu cargo y lo que quieres resolver. Te diremos con honestidad si la guía te sirve o si te conviene empezar por un curso.', 'margin:0;')].join('')),
       boton('Resolver mis dudas por WhatsApp', waVar('Hola, equipo Edvanta. Soy {{nombre}} y tengo dudas sobre {{guia_titulo}}.'), { variante: 'whatsapp' }),
       enlace('Volver a la guía', u('{{guia_url}}', c), { centro: true }),
       beneficio(SITIO, CAMPANA, c, { titulo: 'Tu cupón sigue activo' }),
@@ -180,6 +184,6 @@ for (const [i, c] of CORREOS.entries()) {
   indice.push(`<section><p class="dia">${i + 1} · ${c.dia}</p><h2>${llenar(c.asunto)}</h2><p class="pre">${c.preencabezado}</p><iframe src="muestras/${c.archivo}" title="${c.asunto}" loading="lazy"></iframe></section>`);
 }
 writeFileSync(join(SALIDA, 'index.html'), `<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Correos de venta · Edvanta</title>
-<style>body{margin:0;background:#F5F7FC;font-family:Inter,Segoe UI,Arial,sans-serif;color:#14233F}main{max-width:1360px;margin:0 auto;padding:28px 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:24px}h1{max-width:1360px;margin:32px auto 0;padding:0 16px;font-size:30px}section{background:#fff;border:1px solid #EAEEF6;border-radius:24px;padding:18px}.dia{margin:0;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#5B53C9}h2{margin:8px 0 4px;font-size:19px}.pre{margin:0 0 12px;font-size:14px;color:#4A5A73}iframe{width:100%;height:900px;border:0;border-radius:16px;background:#F5F7FC}</style></head>
+<style>body{margin:0;background:#EDE8F7;font-family:Inter,Segoe UI,Arial,sans-serif;color:#152D60}main{max-width:1360px;margin:0 auto;padding:28px 16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:24px}h1{max-width:1360px;margin:32px auto 0;padding:0 16px;font-size:30px}section{background:#fff;border:1px solid #EAEEF6;border-radius:24px;padding:18px}.dia{margin:0;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#1F666C}h2{margin:8px 0 4px;font-size:19px}.pre{margin:0 0 12px;font-size:14px;color:#4A5A73}iframe{width:100%;height:900px;border:0;border-radius:16px;background:#EDE8F7}</style></head>
 <body><h1>Correos de venta · 5 correos</h1><main>${indice.join('')}</main></body></html>`);
 console.log(`Correos generados: ${CORREOS.length} en docs/email-marketing/`);

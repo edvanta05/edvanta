@@ -38,8 +38,11 @@ describe('algoritmo de clasificación', () => {
   });
 });
 
+// La «clase de la semana» solo existe con el contenido de una clase real.
+const CLASE = { id: 1, titulo: 'Desviaciones', url: 'https://edvanta.co/aula/x', asunto: 'Una desviación', titular: 'Una desviación', texto: 'Lote detenido.' };
+
 describe('correos del ciclo de vida', () => {
-  const datos = { nombre: 'Laura Gómez', area: 'Calidad y BPM', curso: 'Gestión de calidad', cursoUrl: 'https://edvanta.co/aula/curso-de-gestion-de-calidad', precio: 60000, institucion: 'Clínica Norte', siteUrl: 'https://edvanta.co' };
+  const datos = { nombre: 'Laura Gómez', area: 'Calidad y BPM', curso: 'Gestión de calidad', cursoUrl: 'https://edvanta.co/aula/curso-de-gestion-de-calidad', precio: 60000, institucion: 'Clínica Norte', siteUrl: 'https://edvanta.co', clase: CLASE };
 
   it('todas las plantillas se arman sin huecos', () => {
     for (const nombre of Object.keys(PLANTILLAS)) {
@@ -57,7 +60,7 @@ describe('correos del ciclo de vida', () => {
   });
 
   it('las novedades llevan el enlace para darse de baja', () => {
-    expect(armarCorreo('novedades', datos).html).toMatch(/Dejar de recibirlos/);
+    expect(armarCorreo('novedades', datos).html).toMatch(/Dejar de recibir estos correos/);
   });
 
   it('cada página de registro tiene su correo', () => {
@@ -139,16 +142,21 @@ describe('registro desde una página /unete', () => {
   });
 });
 
-describe('estilo corporativo de los correos (19-nov-2026)', () => {
-  const datos = { nombre: 'Laura', area: 'Calidad y BPM', curso: 'Gestión de calidad', cursoUrl: 'https://edvanta.co/aula', precio: 60000, siteUrl: 'https://edvanta.co' };
+describe('diseño de los correos (rediseño de dic-2026)', () => {
+  const datos = { nombre: 'Laura', area: 'Calidad y BPM', curso: 'Gestión de calidad', cursoUrl: 'https://edvanta.co/aula', precio: 60000, siteUrl: 'https://edvanta.co', clase: CLASE };
 
-  it('todos los correos usan el mismo diseño sobrio: banda azul marino, sin degradados, y firma', () => {
+  it('todos los correos usan el mismo diseño: azul marino, logotipo en PNG, sin degradados', () => {
     for (const nombre of Object.keys(PLANTILLAS)) {
       const { html } = armarCorreo(nombre, datos);
-      expect(html, nombre).toContain('#0F2557');
+      expect(html, nombre).toContain('#152D60');
       expect(html, nombre).not.toMatch(/linear-gradient|radial-gradient|box-shadow/);
-      expect(html, nombre).toContain('Karla Hernández');
-      expect(html, nombre).toContain('logo-edvanta-wordmark.png');
+      expect(html, nombre).toMatch(/https:\/\/edvanta\.co\/img\/correos\/logo-edvanta-(color|claro)\.png/);
+    }
+  });
+
+  it('las cartas llevan la firma de Karla', () => {
+    for (const nombre of ['registro-profesional', 'registro-guia', 'registro-asesoria', 'bienvenida-comunidad', 'bienvenida-curso', 'novedades']) {
+      expect(armarCorreo(nombre, datos).html, nombre).toContain('Karla Hernández');
     }
   });
 

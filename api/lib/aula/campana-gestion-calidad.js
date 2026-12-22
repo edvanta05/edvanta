@@ -45,7 +45,7 @@
 import { publicoDe } from './clasificacion.js';
 import { OFERTA_CERTIFICADO, precioDelCertificado } from '../precio-certificado.js';
 import {
-  boton, cartaCorreo, cita, conUtm, destacado, divisor, enlace, esc, etiqueta, lista, nota, parrafo, recuadro, saludo, subtitulo,
+  boton, cartaCorreo, cita, conUtm, destacado, divisor, enlace, enlaceEnTexto, esc, etiqueta, lista, nota, parrafo, recuadro, saludo, subtitulo,
 } from './correo-diseno.js';
 import { enlaceDeBaja } from './bajas.js';
 
@@ -353,11 +353,12 @@ export function correoDeCampana(persona, { siteUrl = 'https://edvanta.co', curso
     parrafo(esc(extra.razon), 'margin:0;'),
     enlace('Ver el curso', u(`${sitio}/${extra.slug}`, 'extra')),
   ].join('')) : '';
-  const quien = nombre || 'colega';
+  // Sin nombre no hay saludo ni presentación: no se inventa uno.
+  const hola = nombre ? `Hola, soy ${nombre}.` : 'Hola.';
   const whatsapp = {
     titulo: '¿Prefieres pagar por WhatsApp?',
     texto: 'Te enviamos el enlace de pago de Mercado Pago y resolvemos tus dudas, en horario hábil.',
-    url: wa(`Hola, soy ${quien}. Quiero el Curso de Gestión de Calidad Farmacéutica y prefiero pagar por WhatsApp.`),
+    url: wa(`${hola} Quiero el Curso de Gestión de Calidad Farmacéutica y prefiero pagar por WhatsApp.`),
   };
 
   let pre;
@@ -375,7 +376,7 @@ export function correoDeCampana(persona, { siteUrl = 'https://edvanta.co', curso
     if (descuento) asuntoPropio = `${prefijo}tu descuento en Gestión de Calidad vence el ${precio.vence}`;
     encabezado = ['Tu curso', 'Curso de Gestión de Calidad Farmacéutica'];
     cuerpo = [
-      saludo(quien),
+      saludo(nombre),
       parrafo(`Te inscribiste en el ${CURSO()}${avance ? ` y llevas ${destacado(`${avance} %`)}` : ''}. Lo actualizamos a ISO 9001:2026, publicada en septiembre: es buen momento para terminarlo.`),
       parrafo('Con el curso completo estudias todas las clases y te llevas el certificado verificable, con revisión docente de tus actividades y acompañamiento por WhatsApp.'),
       descuento ? cita(precio.oferta) : '',
@@ -386,30 +387,30 @@ export function correoDeCampana(persona, { siteUrl = 'https://edvanta.co', curso
       recuadroExtra,
     ].join('');
     certificado = { titulo: 'Tu certificado', texto: precio?.corto || 'Certificado verificable con código y QR.', accion: descuento ? 'Certificarme hoy' : 'Obtener mi certificado', url: `${aula}/certificado` };
-    whatsapp.url = wa(`Hola, soy ${quien}. Estoy en el Curso de Gestión de Calidad Farmacéutica y tengo una pregunta sobre el certificado.`);
+    whatsapp.url = wa(`${hola} Estoy en el Curso de Gestión de Calidad Farmacéutica y tengo una pregunta sobre el certificado.`);
   } else if (seg === 'institucion') {
     pre = s.pre;
     cuerpo = [
-      saludo(quien),
+      saludo(nombre),
       ...s.gancho.map((t) => parrafo(t)),
       lista(QUE_TE_LLEVAS.slice(0, 3)),
       parrafo('Cuéntanos cuántas personas son y qué perfiles tienen, y te enviamos una propuesta a la medida de tu operación.'),
-      boton('Pedir una propuesta por WhatsApp', wa(`Hola, soy ${quien}. Quiero una propuesta del Curso de Gestión de Calidad Farmacéutica para mi equipo.`), { variante: 'whatsapp' }),
+      boton('Pedir una propuesta por WhatsApp', wa(`${hola} Quiero una propuesta del Curso de Gestión de Calidad Farmacéutica para mi equipo.`), { variante: 'whatsapp' }),
       enlace('Conocer la oferta para instituciones', u(`${sitio}/instituciones`, 'instituciones'), { centro: true }),
       divisor(),
-      parrafo(`¿El curso es para ti? También puedes inscribirte y pagar con Mercado Pago: ${precioParaNuevos(curso, ahora)?.corto || ''} <a href="${esc(u(comprar, 'boton'))}" style="color:#1F4FB0;">Inscribirme</a>.`),
+      parrafo(`¿El curso es para ti? También puedes inscribirte y pagar con Mercado Pago: ${precioParaNuevos(curso, ahora)?.corto || ''} ${enlaceEnTexto('Inscribirme', u(comprar, 'boton'))}.`),
     ].join('');
     certificado = { titulo: 'Certifica a tu equipo', texto: 'Cada colaborador recibe su certificado de aprobación, verificable con código y QR.', accion: 'Ver la oferta', url: `${sitio}/instituciones` };
     whatsapp.titulo = 'Adelanta la conversación';
     whatsapp.texto = 'Cuéntanos por WhatsApp las áreas y el número de personas.';
-    whatsapp.url = wa(`Hola, soy ${quien}. Quiero una propuesta del Curso de Gestión de Calidad Farmacéutica para mi equipo.`);
+    whatsapp.url = wa(`${hola} Quiero una propuesta del Curso de Gestión de Calidad Farmacéutica para mi equipo.`);
   } else {
     const precio = precioParaNuevos(curso, ahora);
     const descuento = precio?.conDescuento === true;
     // La urgencia va primero en el preencabezado: es lo que se lee junto al asunto.
     pre = descuento ? `${precio.pre} ${s.pre}` : s.pre;
     cuerpo = [
-      saludo(quien),
+      saludo(nombre),
       ...s.gancho.map((t) => parrafo(t)),
       lista(QUE_TE_LLEVAS),
       descuento ? cita(precio.oferta) : '',

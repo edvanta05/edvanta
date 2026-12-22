@@ -11,7 +11,7 @@ import { fromPgPool } from '../lib/aula/db.js';
 import { aprobarPagosDeCertificados } from '../lib/aula/checkout.js';
 import { fromWithName, sendEmail } from '../lib/correo.js';
 import { avisarCertificadosPagados } from '../lib/aula/aviso-pago.js';
-import { cartaCorreo, enlace, esc, nota, parrafo, recuadro } from '../lib/aula/correo-diseno.js';
+import { cartaCorreo, esc, filas, nota, titular } from '../lib/aula/correo-diseno.js';
 import { getDownload } from './create-preference.js';
 import { firmaDelAviso } from '../lib/mp-preferencia.js';
 
@@ -203,21 +203,26 @@ export async function mpWebhookRoute(req, res) {
 
     if (email && downloadableIds.length > 0) {
       try {
-        // Diseño corporativo común (lib/aula/correo-diseno.js, 19-nov-2026).
+        // Diseño común de los correos (lib/aula/correo-diseno.js).
         const descargas = downloadableIds.map((id) => getDownload(id)).filter(Boolean);
         const sitio = String(process.env.SITE_URL || 'https://edvanta.co').replace(/\/+$/, '');
         const html = cartaCorreo({
           siteUrl: sitio,
           asunto: 'Tus descargas están listas',
           pre: 'Tu pago fue confirmado. Aquí tienes el acceso a tus recursos.',
-          encabezado: ['Pago confirmado', 'Gracias por tu compra'],
+          hero: {
+            tono: 'menta', antes: 'Pago confirmado', titulo: 'Gracias por tu compra',
+            texto: 'Aquí tienes el acceso a tus recursos. Guarda este correo para volver a ellos.',
+          },
           cuerpo: [
-            parrafo('Tu pago fue confirmado. Aquí tienes el acceso a tus recursos:'),
-            recuadro(descargas.map((d) => enlace(esc(d.name), d.url)).join('')),
+            titular('Tus descargas'),
+            filas(descargas.map((d) => ({ titulo: esc(d.name), enlace: { texto: 'Descargar', para: `Descargar ${d.name}`, url: d.url } }))),
             nota(`Pago n.º ${esc(pid)}. Si algún enlace no abre, responde este correo o escríbenos por WhatsApp.`),
           ].join(''),
           campana: 'compra',
           contenido: 'descargas',
+          firmado: false,
+          motivo: 'Recibes este correo porque compraste en edvanta.co.',
           opciones: {
             whatsapp: { titulo: '¿Algún enlace no abre?', texto: 'Escríbenos por WhatsApp con tu número de pago y te ayudamos.', url: `https://wa.me/573006332244?text=${encodeURIComponent(`Hola, pagué el pedido ${pid} y necesito ayuda con mis descargas.`)}` },
           },

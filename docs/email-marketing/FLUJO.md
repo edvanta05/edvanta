@@ -20,16 +20,16 @@ Todas guardan nombre, correo y WhatsApp en el panel de solicitudes del aula **an
 El mensaje llega escrito con lo que la persona respondió (tema, cargo, modalidad o guía). Responde en este orden:
 
 1. **Saludo y diagnóstico.** «Hola, {nombre}. Vi que te interesa {tema}. ¿Qué es lo que más te cuesta hoy?»
-2. **Recomendación.** El curso gratis del tema y, si su necesidad lo pide, la guía. Una sola recomendación, no un catálogo.
+2. **Recomendación.** El curso del tema, que tiene la primera unidad abierta, y, si su necesidad lo pide, la guía. Una sola recomendación, no un catálogo.
 3. **Cierre.** El enlace de la página de venta (`edvanta.co/guia/...`), no el de Hotmart: la página responde objeciones y mide.
 
 ## 3. Correos: cinco en diez días
 
 | Día | Correo | Objetivo | Archivo |
 |---|---|---|---|
-| 0 | Tu ruta para empezar | Primer curso gratis | `01-bienvenida-tu-ruta.html` |
+| 0 | Tu ruta para empezar | Primera unidad abierta | `01-bienvenida-tu-ruta.html` |
 | 2 | Lo que cambia con un método | Valor: enseñar algo útil | `02-valor-caso-practico.html` |
-| 4 | Estudia gratis, certifícate | Oferta real: certificado COP 60.000 | `03-oferta-curso-y-certificado.html` |
+| 4 | Prueba la primera unidad | Oferta real: curso completo con certificado, al precio de `api/lib/precio-certificado.js` | `03-oferta-curso-y-certificado.html` |
 | 7 | La guía de tu área | Venta en Hotmart | `04-guia-recomendada.html` |
 | 10 | Tus dudas, resueltas | Objeciones y WhatsApp | `05-preguntas-y-ultimo-paso.html` |
 
@@ -122,20 +122,47 @@ En el panel se filtra por temperatura, público e interés, y el CRM completo se
 
 ### Correos automáticos del ciclo de vida
 
-Salen solos del servidor (Resend), una sola vez por persona. La vista previa está en `docs/email-marketing/ciclo/index.html`.
+Salen solos del servidor, una sola vez por persona. La vista previa está en `docs/email-marketing/ciclo/index.html` y se regenera con `node scripts/generar-correos-ciclo.mjs`.
 
-| Momento | Correo |
-|---|---|
-| Se registra en una página `/unete` | El registro de su público, con su enlace gratis |
-| Se inscribe en un curso | «Ya estás dentro» |
-| Al día siguiente | Bienvenida al curso, con dos opciones: WhatsApp o estudiar con certificado |
-| Lleva 5 días sin empezar | Recordatorio |
-| Paga el certificado | «Tu certificado ya está pagado», con los pasos para emitirlo, verificarlo y agregarlo a LinkedIn |
-| Cada 30 días | Novedades, solo para quien aceptó recibirlas |
+| Momento | Plantilla | Diseño (dic-2026) |
+|---|---|---|
+| Se registra en una página `/unete` como paciente | `registro-paciente` | 7 · Pacientes |
+| Se registra como institución | `registro-institucion` | 8 · Instituciones, como respuesta a su solicitud |
+| Se registra por cursos, guías o asesorías | `registro-profesional`, `registro-guia`, `registro-asesoria` | Mismo estilo |
+| Se inscribe en un grupo de apoyo | `bienvenida-comunidad` | Mismo estilo que el 7 |
+| Se inscribe en un curso | `inscripcion-curso` | 1 · Bienvenida |
+| Al día siguiente | `bienvenida-curso` | Mismo estilo |
+| Lleva 5 días sin empezar | `recordatorio-curso` | Mismo estilo que el 5 |
+| Faltan 48 horas o menos para que venza su precio | `certificado-por-vencer` | 4 · Precio |
+| Dos horas después de un pago que no se completó | `pago-pendiente` | 3 · Carrito |
+| Lleva 10 días sin entrar, a mitad del curso | `reactivacion-curso` | 5 · Retomar |
+| Termina el curso y se emite su certificado | `certificado-emitido` | 6 · Certificado |
+| Termina el curso sin certificado | `curso-completado` | 6 · Certificado, con su precio |
+| Se aprueba el pago | `certificado-pagado` | Mismo estilo |
+| Cada 30 días, si aceptó novedades | `novedades` | Mismo estilo |
+
+### Correos escritos y apagados
+
+Estos dos son envíos nuevos. No sale ninguno mientras su variable de entorno no exista en el servidor.
+
+| Variable | Valores | Qué hace | A quién |
+|---|---|---|---|
+| `CORREO_CLASE_SEMANAL` | `simular` cuenta, `enviar` envía. Sin valor: apagado | Diseño 2, «Clase de la semana»: la clase que le sigue en su curso, una por semana como máximo | Inscritos por su cuenta en un curso, desde una semana después, que entraron en los últimos 60 días y no lo han terminado. Nunca a quien se dio de baja ni a matrículas de empresas |
+| `CAMPANA_INSTITUCIONES` | `simular` cuenta, `enviar` envía. Sin valor: apagado | Diseño 8, un solo correo, una semana después de la solicitud | Instituciones que marcaron «Quiero recibir novedades» y cuya solicitud sigue en estado «nueva». Al marcarla como respondida en el panel, sale de la lista |
+
+Los dos salen entre las 8:00 y las 20:00 de Bogotá, con enlace de baja de un clic. Empieza siempre por `simular`: el registro del servidor muestra cuántas personas lo recibirían.
+
+### El diseño
+
+- `api/lib/aula/correo-diseno.js` arma todos los correos: tablas y estilos en línea, 640 px, versión móvil y modo oscuro.
+- `api/lib/aula/correo-datos.js` busca en la base las clases, las duraciones, la portada, el avance y el precio de cada persona. Si un dato falta, ese bloque no sale.
+- El Kit de Atención Farmacéutica del diseño 3 está apagado (`KIT_CON_ENTREGA`, en `api/lib/aula/correos-embudo.js`) hasta poner su enlace de descarga.
+- `api/lib/aula/correo-clases.js` guarda los textos editados de «Clase de la semana». Si la clase publicada cambia y deja de tener esas cifras, se usa el contenido de la clase.
+- Las imágenes están en `public/img/correos/`, en JPG y PNG: Outlook no muestra WebP. Las portadas de los cursos se regeneran con `node scripts/generar-correos-imagenes.mjs`.
 
 **Cuidados**
 
 - Solo cuenta lo ocurrido desde el 11-nov-2026, así que las personas antiguas no reciben una avalancha de correos.
 - Las matrículas institucionales no reciben la venta del certificado.
 - Cada vuelta tiene un tope de envíos.
-- Para apagar los correos programados, configura `EMBUDO_PROGRAMADO=apagado` en el servidor. Los envíos dependen de `RESEND_API_KEY` y `FROM_EMAIL`, que ya existen.
+- Para apagar los correos programados, configura `EMBUDO_PROGRAMADO=apagado` en el servidor. Eso también apaga los dos correos de la tabla anterior. El servicio de envío es Brevo (`api/lib/correo.js`).

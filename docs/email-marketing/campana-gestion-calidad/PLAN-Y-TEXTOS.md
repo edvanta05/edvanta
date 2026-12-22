@@ -31,7 +31,7 @@ Vistas previas: abre `index.html` en esta carpeta. Muestra un correo por segment
 
 A cada persona le toca **el primer segmento que coincide**, en este orden: inscrito, compró otro curso, institución, estudiante, servicio farmacéutico, control de calidad, regulatorio, producción, calidad, farmacia clínica y otros. La tabla va en orden de envío.
 
-Cada correo recomienda **un solo** curso adicional, nunca un catálogo. Todos los asuntos empiezan con el primer nombre. Si no hay nombre, el asunto empieza con mayúscula y el saludo dice «Hola, colega:».
+Cada correo recomienda **un solo** curso adicional, nunca un catálogo. Todos los asuntos empiezan con el primer nombre. Si no hay nombre, el asunto empieza con mayúscula y el correo no lleva saludo: nunca se inventa uno.
 
 | Segmento | Cómo se detecta | Asunto | Curso adicional |
 |---|---|---|---|

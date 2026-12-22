@@ -23,6 +23,12 @@
  *   7. reactivacion-curso a quien va entre el 1 % y el 99 % y lleva de 10 a
  *                         30 días sin entrar.
  *
+ *  Escritos y APAGADOS. Solo corren si su variable de entorno vale
+ *  «simular» (cuenta, no envía) o «enviar»; sin ella no hacen nada:
+ *
+ *   8. clase-semana            CORREO_CLASE_SEMANAL   (correo-clases.js)
+ *   9. campana-instituciones   CAMPANA_INSTITUCIONES  (campana-instituciones.js)
+ *
  *  Cuidados:
  *   · Solo cuenta lo que pasó desde INICIO_DEL_EMBUDO: las matrículas y
  *     registros anteriores no reciben una avalancha de correos.
@@ -34,6 +40,10 @@
  * ============================================================
  */
 import { enviarCorreoEmbudo } from './correos-embudo.js';
+import { correrClaseSemanal, modoClaseSemanal } from './correo-clases.js';
+import { correrCampanaInstituciones } from './campana-instituciones.js';
+import { modoDeCampana } from './campana-gestion-calidad.js';
+import { secretoDeBajas } from './bajas.js';
 import { precioDelCertificado } from '../precio-certificado.js';
 
 export const INICIO_DEL_EMBUDO = '2026-11-11T00:00:00Z';
@@ -48,7 +58,7 @@ const urlDelCurso = (siteUrl, f) => `${siteUrl}/aula/${f.slug || `curso/${f.cour
 export const urlDelCertificado = (siteUrl, f) => `${urlDelCurso(siteUrl, f)}/certificado`;
 const SLUG = `(SELECT ps.slug FROM public_slugs ps WHERE ps.entity = 'aula' AND ps.entity_id = c.id AND ps.is_current LIMIT 1)`;
 
-export async function correrEmbudoProgramado(db, mailer, { now = new Date(), siteUrl = 'https://edvanta.co', tope = 60 } = {}) {
+export async function correrEmbudoProgramado(db, mailer, { now = new Date(), siteUrl = 'https://edvanta.co', tope = 60, env = process.env } = {}) {
   const vacio = { bienvenidas: 0, recordatorios: 0, novedades: 0, porVencer: 0, pagosPendientes: 0, completados: 0, reactivaciones: 0 };
   if (!mailer) return vacio;
   const sitio = String(siteUrl).replace(/\/+$/, '');
@@ -72,7 +82,7 @@ export async function correrEmbudoProgramado(db, mailer, { now = new Date(), sit
     // El precio de Colombia y hasta cuándo rige para esta inscripción.
     const oferta = precioDelCertificado(f, { pais: 'CO', inscritoEl: f.assigned_at, ahora: now });
     const ok = await enviarCorreoEmbudo(db, mailer, {
-      correo: f.email, plantilla: 'bienvenida-curso', clave: String(f.course_id),
+      correo: f.email, plantilla: 'bienvenida-curso', clave: String(f.course_id), now,
       datos: { nombre: f.first_name, curso: f.title, cursoUrl: urlDelCurso(sitio, f), precio: oferta.precio, precioLista: oferta.lista, venceEl: oferta.venceEl, siteUrl: sitio },
     });
     if (ok) hecho.bienvenidas += 1;
@@ -93,7 +103,7 @@ export async function correrEmbudoProgramado(db, mailer, { now = new Date(), sit
   );
   for (const f of quietos) {
     const ok = await enviarCorreoEmbudo(db, mailer, {
-      correo: f.email, plantilla: 'recordatorio-curso', clave: String(f.course_id),
+      correo: f.email, plantilla: 'recordatorio-curso', clave: String(f.course_id), now,
       datos: { nombre: f.first_name, curso: f.title, cursoUrl: urlDelCurso(sitio, f), siteUrl: sitio },
     });
     if (ok) hecho.recordatorios += 1;
@@ -119,7 +129,7 @@ export async function correrEmbudoProgramado(db, mailer, { now = new Date(), sit
     const quedan = oferta.venceEl ? new Date(oferta.venceEl) - now : -1;
     if (!oferta.conDescuento || quedan <= 0 || quedan > 2 * DIA) continue;
     const ok = await enviarCorreoEmbudo(db, mailer, {
-      correo: f.email, plantilla: 'certificado-por-vencer', clave: String(f.course_id),
+      correo: f.email, plantilla: 'certificado-por-vencer', clave: String(f.course_id), now,
       datos: { nombre: f.first_name, curso: f.title, cursoUrl: urlDelCurso(sitio, f), precio: oferta.precio, precioLista: oferta.lista, venceEl: oferta.venceEl, siteUrl: sitio },
     });
     if (ok) hecho.porVencer += 1;
@@ -140,13 +150,14 @@ export async function correrEmbudoProgramado(db, mailer, { now = new Date(), sit
   );
   for (const s of suscritos) {
     const ok = await enviarCorreoEmbudo(db, mailer, {
-      correo: s.correo, plantilla: 'novedades', clave: mes,
+      correo: s.correo, plantilla: 'novedades', clave: mes, now,
       datos: { nombre: s.nombre, area: (s.areas || [])[0] || null, siteUrl: sitio },
     });
     if (ok) hecho.novedades += 1;
   }
 
   await ventaAutomatica(db, mailer, { now, sitio, tope, hecho, yaEnviado });
+  await enviosApagados(db, mailer, { now, sitio, env, hecho });
   return hecho;
 }
 
@@ -176,8 +187,8 @@ async function ventaAutomatica(db, mailer, { now, sitio, tope, hecho, yaEnviado 
   for (const f of pendientes) {
     const oferta = precioDelCertificado(f, { pais: 'CO', inscritoEl: f.assigned_at, ahora: now });
     const ok = await enviarCorreoEmbudo(db, mailer, {
-      correo: f.email, plantilla: 'pago-pendiente', clave: String(f.course_id),
-      datos: { nombre: f.first_name, curso: f.title, pagarUrl: urlDelCertificado(sitio, f), precio: oferta.precio || null, siteUrl: sitio },
+      correo: f.email, plantilla: 'pago-pendiente', clave: String(f.course_id), now,
+      datos: { nombre: f.first_name, curso: f.title, pagarUrl: urlDelCertificado(sitio, f), precio: oferta.precio || null, precioLista: oferta.conDescuento ? oferta.lista : null, venceEl: oferta.conDescuento ? oferta.venceEl : null, siteUrl: sitio },
     });
     if (ok) hecho.pagosPendientes += 1;
   }
@@ -200,7 +211,7 @@ async function ventaAutomatica(db, mailer, { now, sitio, tope, hecho, yaEnviado 
   for (const f of completos) {
     const oferta = precioDelCertificado(f, { pais: 'CO', inscritoEl: f.assigned_at, ahora: now });
     const ok = await enviarCorreoEmbudo(db, mailer, {
-      correo: f.email, plantilla: 'curso-completado', clave: String(f.course_id),
+      correo: f.email, plantilla: 'curso-completado', clave: String(f.course_id), now,
       datos: {
         nombre: f.first_name, curso: f.title, certificadoUrl: urlDelCertificado(sitio, f),
         precio: oferta.precio || null, precioLista: oferta.conDescuento ? oferta.lista : null,
@@ -226,9 +237,29 @@ async function ventaAutomatica(db, mailer, { now, sitio, tope, hecho, yaEnviado 
   );
   for (const f of quietos) {
     const ok = await enviarCorreoEmbudo(db, mailer, {
-      correo: f.email, plantilla: 'reactivacion-curso', clave: String(f.course_id),
+      correo: f.email, plantilla: 'reactivacion-curso', clave: String(f.course_id), now,
       datos: { nombre: f.first_name, curso: f.title, cursoUrl: urlDelCurso(sitio, f), avance: Math.round(Number(f.progress_pct)), siteUrl: sitio },
     });
     if (ok) hecho.reactivaciones += 1;
+  }
+}
+
+/**
+ * 8 · 9: envíos nuevos, apagados mientras su variable no diga otra cosa.
+ * Si uno falla, los correos de siempre ya salieron.
+ */
+async function enviosApagados(db, mailer, { now, sitio, env, hecho }) {
+  const tareas = [
+    ['claseSemanal', modoClaseSemanal(env.CORREO_CLASE_SEMANAL), correrClaseSemanal],
+    ['instituciones', modoDeCampana(env.CAMPANA_INSTITUCIONES), correrCampanaInstituciones],
+  ];
+  for (const [nombre, modo, correr] of tareas) {
+    if (!modo) continue;
+    try {
+      const r = await correr(db, mailer, { modo, now, siteUrl: sitio, secreto: secretoDeBajas(env) });
+      hecho[nombre] = modo === 'simular' ? r.personas : r.enviados;
+    } catch (e) {
+      console.error(JSON.stringify({ level: 'error', msg: 'Falló un envío opcional del embudo', envio: nombre, error: e.message }));
+    }
   }
 }
