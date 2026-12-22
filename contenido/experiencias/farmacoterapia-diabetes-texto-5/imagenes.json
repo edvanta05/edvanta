@@ -1,0 +1,170 @@
+{
+  "/img/clases/arterias-del-corazon-con-placa.webp": {
+    "alto": 382,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000101364-i06.jpg",
+    "credito": {
+      "fuente": "Davies A. Cureus. 2026;18(1):e101364, figura 6",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.101364"
+    },
+    "pmcid": "PMC12893235",
+    "recorte": null
+  },
+  "/img/clases/calculo-de-vesicula-en-ecografia.webp": {
+    "alto": 640,
+    "ancho": 750,
+    "archivo": "cureus-0016-00000071719-i01.jpg",
+    "credito": {
+      "fuente": "Mateja HL, Rowe DA, Tsai A, et al. Cureus. 2024;16(10):e71719, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.71719"
+    },
+    "pmcid": "PMC11568845",
+    "recorte": null
+  },
+  "/img/clases/estrias-por-corticoide-oculto.webp": {
+    "alto": 869,
+    "ancho": 650,
+    "archivo": "luad154f2.jpg",
+    "credito": {
+      "fuente": "Berg EA, Dao L, Yu R, et al. JCEM Case Rep. 2023;2(1):luad154, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1210/jcemcr/luad154"
+    },
+    "pmcid": "PMC10729854",
+    "recorte": null
+  },
+  "/img/clases/filtro-del-rinon-conservado.webp": {
+    "alto": 531,
+    "ancho": 660,
+    "archivo": "41598_2018_23244_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Conti S, Perico N, Novelli R, et al. Sci Rep. 2018;8:4909, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-018-23244-2"
+    },
+    "pmcid": "PMC5861033",
+    "recorte": "0,305,660,836"
+  },
+  "/img/clases/filtro-del-rinon-danado.webp": {
+    "alto": 478,
+    "ancho": 660,
+    "archivo": "41598_2018_23244_Fig8_HTML.jpg",
+    "credito": {
+      "fuente": "Conti S, Perico N, Novelli R, et al. Sci Rep. 2018;8:4909, figura 8",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-018-23244-2"
+    },
+    "pmcid": "PMC5861033",
+    "recorte": "0,300,660,778"
+  },
+  "/img/clases/frascos-de-semaglutida-ilegal.webp": {
+    "alto": 375,
+    "ancho": 800,
+    "archivo": "jmir_v26i1e65440_fig4.jpg",
+    "credito": {
+      "fuente": "Ashraf AR, Mackey TK, Vida RG, et al. J Med Internet Res. 2024;26:e65440, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/65440"
+    },
+    "pmcid": "PMC11582493",
+    "recorte": null
+  },
+  "/img/clases/gas-bajo-la-piel-en-tomografia.webp": {
+    "alto": 665,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000029264-i01.jpg",
+    "credito": {
+      "fuente": "Jahir T, Hossain S, Bagum M, et al. Cureus. 2022;14(9):e29264, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.29264"
+    },
+    "pmcid": "PMC9576122",
+    "recorte": null
+  },
+  "/img/clases/musculo-del-abdomen-escaso-y-conservado.webp": {
+    "alto": 265,
+    "ancho": 669,
+    "archivo": "41598_2024_73602_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Hartmann V, Engelmann SU, Pickl C, et al. Sci Rep. 2024;14:25422, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-024-73602-6"
+    },
+    "pmcid": "PMC11512017",
+    "recorte": null
+  },
+  "/img/clases/pie-de-charcot-en-radiografia.webp": {
+    "alto": 425,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000080526-i01.jpg",
+    "credito": {
+      "fuente": "Slosarski M, Amidon RF, Ordookhanian C, et al. Cureus. 2025;17(3):e80526, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.80526"
+    },
+    "pmcid": "PMC11993310",
+    "recorte": "0,650,750,1075"
+  },
+  "/img/clases/pulmones-con-liquido-en-radiografia.webp": {
+    "alto": 730,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000029096-i01.jpg",
+    "credito": {
+      "fuente": "Khan Z, Besis G, Tomson J. Cureus. 2022;14(9):e29096, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.29096"
+    },
+    "pmcid": "PMC9572945",
+    "recorte": null
+  },
+  "/img/clases/retina-con-lesiones-de-diabetes.webp": {
+    "alto": 711,
+    "ancho": 1400,
+    "archivo": "diagnostics-16-03662-g001.webp",
+    "credito": {
+      "fuente": "Alghamdi W, Alsolami F, Saleh M. Diagnostics (Basel). 2026;16(21):3662, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diagnostics16213662"
+    },
+    "pmcid": "PMC13762395",
+    "recorte": null
+  },
+  "/img/clases/rodilla-con-artrosis-en-radiografia.webp": {
+    "alto": 367,
+    "ancho": 705,
+    "archivo": "diagnostics-10-00932-g001.jpg",
+    "credito": {
+      "fuente": "Tiulpin A, Saarakkala S. Diagnostics (Basel). 2020;10(11):932, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diagnostics10110932"
+    },
+    "pmcid": "PMC7697270",
+    "recorte": null
+  },
+  "/img/clases/ulcera-en-la-planta-del-pie.webp": {
+    "alto": 444,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000081484-i01.jpg",
+    "credito": {
+      "fuente": "Elhaddad M, Carrillo-Kashani A, Tavakalyan K, et al. Cureus. 2025;17(3):e81484, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.81484"
+    },
+    "pmcid": "PMC12041829",
+    "recorte": null
+  },
+  "/img/clases/ulceras-de-estomago-por-antiinflamatorio.webp": {
+    "alto": 281,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000027490-i01.jpg",
+    "credito": {
+      "fuente": "Vemulakonda SHP, Dutta S, Jain A, et al. Cureus. 2022;14(7):e27490, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.27490"
+    },
+    "pmcid": "PMC9423786",
+    "recorte": null
+  }
+}

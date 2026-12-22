@@ -12,8 +12,44 @@ El mismo día se rehicieron las seis por pedido de Karla: abren con Bienvenida, 
 | Farmacoterapia de la Diabetes | Inhibidores de la DPP-4 | Pasa | Pendiente | Pendiente |
 | Farmacoterapia de la Diabetes | Sulfonilureas y pioglitazona | Pasa | Pendiente | Pendiente |
 | Farmacoterapia de la Diabetes | Caso: adulto mayor con ERC en tratamiento con metformina y glibenclamida | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Introducción al curso: la farmacoterapia de la diabetes en Colombia y el papel del QF | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Fisiopatología y clasificación de la diabetes: tipo 1, tipo 2 y otros tipos | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Criterios diagnósticos de diabetes y prediabetes, y tamizaje | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Metas glucémicas individualizadas: HbA1c, tiempo en rango y metas de riesgo cardiovascular | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Algoritmo de tratamiento de la DM2 según ADA 2026: selección por comorbilidad | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Caso: evaluación inicial de una persona con DM2 recién diagnosticada y albuminuria | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Introducción a la unidad: iSGLT2, agonistas GLP-1 y tirzepatida, más allá de la glucosa | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | iSGLT2: mecanismo, indicaciones y beneficios en insuficiencia cardiaca y enfermedad renal | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Seguridad de los iSGLT2: cetoacidosis euglucémica, depleción de volumen, infecciones y reglas de días de enfermedad | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Liraglutida: mecanismo, esquemas de titulación y evidencia en diabetes tipo 2 y obesidad | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Semaglutida subcutánea y oral: dosificación, evidencia cardiorrenal y seguridad | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Tirzepatida: agonista dual GIP/GLP-1, titulación, seguridad y alertas | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Cómo elegir entre iSGLT2, agonista GLP-1 y tirzepatida según el perfil del paciente | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Caso: inicio de iSGLT2 y agonista GLP-1 en una persona con insuficiencia cardiaca, ERC e insulina | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Introducción a la unidad: la insulina en la diabetes tipo 1 y tipo 2 | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Tipos de insulina y perfiles de acción: rápidas, regular, NPH, basales y premezcladas | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Inicio y titulación de insulina basal en DM2 y combinación con agonistas GLP-1 | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Diabetes tipo 1: esquema basal-bolo, conteo de carbohidratos, bombas y sistemas automatizados | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Técnica de inyección con pluma, rotación de sitios, lipohipertrofia y conservación | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Monitoreo continuo de glucosa y glucometría: interpretación del reporte AGP | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Hipoglucemia: clasificación, regla de los 15, glucagón y prevención | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Caso: inicio de insulina basal en una persona con DM2 e hiperglucemia grave | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Introducción a la unidad: la persona con diabetes y múltiples comorbilidades | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Diabetes, enfermedad cardiovascular e insuficiencia cardiaca: manejo farmacológico integral | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Enfermedad renal crónica y diabetes: tamizaje, nefroprotección y ajuste de antidiabéticos | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Obesidad y diabetes tipo 2: tratamiento farmacológico del peso y uso responsable | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Seguimiento farmacoterapéutico de la persona con diabetes en el servicio farmacéutico colombiano | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Farmacovigilancia de antidiabéticos: alertas recientes, productos falsificados y reporte al INVIMA | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Caso integrador: DM2 con enfermedad cardiorrenal, obesidad, polifarmacia y uso de un producto fraudulento | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Ficha: Metformina (clorhidrato) | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Ficha: Semaglutida | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Ficha: Tirzepatida | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Ficha: Dapagliflozina | Pasa | Pendiente | Pendiente |
+| Farmacoterapia de la Diabetes | Ficha: Liraglutida | Pasa | Pendiente | Pendiente |
 
-Catálogo: 1.714 clases en 63 cursos. Con el formato nuevo: 6. En este curso faltan 34 de 40.
+Catálogo: 1.714 clases en 62 cursos. Con el formato nuevo: 40. Farmacoterapia de la Diabetes quedó completo (40 de 40; migraciones 205 y 207 a 212).
+
+El 22-dic-2026 Karla aprobó esta plantilla para todas las clases de todos los cursos, empezando por los más completos.
 
 ## Para decidir en la lectura clínica
 
@@ -25,7 +61,12 @@ Catálogo: 1.714 clases en 63 cursos. Con el formato nuevo: 6. En este curso fal
 - **Introducción.** La clasificación de costos es internacional; falta contrastarla con Colombia.
 - **Inhibidores de la DPP-4.** Los cortes de TFG de sitagliptina y saxagliptina (45) salen de sus fichas europeas, leídas solo en extractos del buscador; vildagliptina y alogliptina, de una revisión. Contrastar la tabla completa con las fichas del INVIMA antes de darla por revisada.
 - Las fichas técnicas (AEMPS, EMA, FDA, INVIMA) no se pudieron abrir completas desde el entorno para las cuatro clases nuevas.
-
+- **Unidad 1.** La clase 5 sigue el consenso ADA-EASD 2026: los Standards of Care 2026 no se pudieron leer completos. Prevalencia en Colombia: 3,11 por 100 en el registro de alto costo frente a 7 a 9 % en estimaciones. Varían entre fuentes la frecuencia de MODY, los cortes de FINDRISC, las metas de presión y LDL, y cuándo iniciar iSGLT2, GLP-1 y finerenona. Sin comprobar y fuera de la clase: Resolución 3280, precios y cobertura en Colombia.
+- **Unidad 3.** Aumento de creatinina aceptado con iSGLT2: hasta 30 % (opinión de nefrología). Reglas de días de enfermedad: consenso discutido. Cirugía: 3 días (4 con ertugliflozina); las guías no coinciden. NOIAN con semaglutida: un caso más por cada 7.000 al año es cálculo propio; la unidad 5 dice «del orden de una por cada 10.000», según el consenso. NNT de 23 en FLOW: cálculo propio. Tirzepatida y eventos cardiovasculares: no inferior a dulaglutida, no superior. Las dosis de insulina del caso son inventadas.
+- **Unidad 4.** Límite para resuspender insulina turbia (12 a 15 giros frente a más de 20). Retirar la sulfonilurea de una vez o de a poco. Sobrebasalización desde 0,5 o entre 0,5 y 1,0 U/kg. Orden ante falla de bomba. Frecuencia de lipohipertrofia (29 a 76 %). Dosis de glucagón según ISPAD. Disponibilidad en Colombia de icodec, combinaciones fijas, glucagón, bombas y sensores: sin comprobar.
+- **Unidad 5.** Meta de LDL menor de 55: europea. Presión sistólica menor de 120: solo en alto riesgo y si se tolera. Potasio máximo para iniciar finerenona: 4,8 en los estudios y 5,0 en la ficha de Estados Unidos. Los calendarios, las cuatro preguntas y la nota de cuatro renglones son propuestas de las clases. No se pudieron leer las normas colombianas (Resolución 1403 de 2007, Decreto 780 de 2016, Resolución 3100 de 2019) ni las alertas del INVIMA, la OMS y la FDA: las clases 5 y 6 no citan números de norma, plazos ni lotes.
+- **Fichas de medicamento.** Metformina: dosis máxima y uso con TFG de 30 a 44 difieren entre Europa, Estados Unidos y KDIGO. Semaglutida: reinicio tras olvidos por opinión de expertos; pluma abierta, 56 o 28 días. Tirzepatida: reinicio con 5 o 2,5 mg; suspensión antes de un embarazo, 2 meses o menos. Dapagliflozina: iniciar desde TFG 20 (guías) o 25 (ficha de Estados Unidos). Liraglutida: suspensión antes de un embarazo, de 3 a 14 días.
+- **Monografías del vademécum que contradicen las clases (sin tocar).** `metformina.js` (lactancia), `semaglutida.js` (riñón, hígado, tiroides y tabletas nuevas), `tirzepatida.js` (no avisa de los anticonceptivos orales; suspende 1 mes antes del embarazo), `dapagliflozina.js` (25 frente a 20), `liraglutida.js` (regla de 12 horas) y `gliclazida.js`.
 - **Imágenes de revistas.** Dos muestran un estado parecido, no un efecto del medicamento, y su pie lo dice: la radiografía con corazón agrandado (no por pioglitazona) y la resonancia tras hipoglucemia (por alcohol). La médula con falta de B12 tampoco se debió a la metformina.
 
 ## Cómo seguir
@@ -33,10 +74,10 @@ Catálogo: 1.714 clases en 63 cursos. Con el formato nuevo: 6. En este curso fal
 1. `node scripts/nueva-clase.mjs <paquete> <archivo> "<título exacto>"` y escribir.
 2. `node scripts/revisar-clases-texto.mjs <paquete> [enlaces]`
 3. `node scripts/generar-audio-clases.mjs <paquete> --guion` (leer cómo suena) y luego sin opciones (gasta caracteres de ElevenLabs).
-4. `node scripts/generar-migracion-experiencias.mjs <paquete>`: agrega el audio que siga vigente. Una migración aplicada no se edita; la siguiente es ≥ 208.
+4. `node scripts/generar-migracion-experiencias.mjs <paquete>`: agrega el audio que siga vigente. Una migración aplicada no se edita; la siguiente es ≥ 218 (213 a 217 están reservadas para Farmacología Gastrointestinal).
 5. `node scripts/vista-previa-clase.mjs <paquete> <número> <salida.html>`
 6. Publicar: el sitio guarda cada clase al compilar y suele adelantarse a la migración de la API. Cuando `api.edvanta.co/api/clase-publica/…` ya entregue la clase nueva, relanzar «Desplegar en Amplify» (Actions → Run workflow) y revisar la página.
 
 Los MP3 de esta tanda van en `public/audio/clases/` (unos 4 MB por clase). El catálogo completo no cabe en el repositorio: antes de seguir hay que llevarlos al almacenamiento del aula.
 
-Siguiente: unidad 1 y paquete 2 (iSGLT2, agonistas de GLP-1 y tirzepatida).
+Siguiente: Farmacología Gastrointestinal (40 clases, en escritura), y después Insuficiencia Cardíaca, Asma y EPOC, e Hipertensión.

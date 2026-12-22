@@ -1,0 +1,194 @@
+{
+  "/img/clases/arteria-coronaria-con-placa.webp": {
+    "alto": 559,
+    "ancho": 750,
+    "archivo": "pone.0207943.g001.jpg",
+    "credito": {
+      "fuente": "Lindeman JH, Hulsbos L, van den Bogaerdt AJ, et al. PLoS One. 2018;13(11):e0207943, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0207943"
+    },
+    "pmcid": "PMC6258539",
+    "recorte": null
+  },
+  "/img/clases/candida-con-hifas.webp": {
+    "alto": 257,
+    "ancho": 729,
+    "archivo": "microorganisms-09-02577-g005.jpg",
+    "credito": {
+      "fuente": "Sabbatini S, Visconti S, Gentili M, et al. Microorganisms. 2021;9(12):2577, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/microorganisms9122577"
+    },
+    "pmcid": "PMC8706969",
+    "recorte": "60,33,789,290"
+  },
+  "/img/clases/celulas-c-de-tiroides.webp": {
+    "alto": 275,
+    "ancho": 785,
+    "archivo": "diseases-06-00025-g002.jpg",
+    "credito": {
+      "fuente": "Minuto M, Varaldo E, Marcocci G, et al. Diseases. 2018;6(2):25, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diseases6020025"
+    },
+    "pmcid": "PMC6023302",
+    "recorte": null
+  },
+  "/img/clases/corazon-dilatado-en-ecocardiografia.webp": {
+    "alto": 364,
+    "ancho": 657,
+    "archivo": "gr3.jpg",
+    "credito": {
+      "fuente": "de Souza ACDAH, Elaskandrany M, Rendell S, et al. JACC Case Rep. 2025;30(37):105747, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.jaccas.2025.105747"
+    },
+    "pmcid": "PMC12790181",
+    "recorte": null
+  },
+  "/img/clases/edema-del-disco-optico.webp": {
+    "alto": 440,
+    "ancho": 791,
+    "archivo": "medicina-57-00567-g003.jpg",
+    "credito": {
+      "fuente": "Yoon K, Chae SY, Kim K. Medicina (Kaunas). 2021;57(6):567, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/medicina57060567"
+    },
+    "pmcid": "PMC8226887",
+    "recorte": "0,0,791,440"
+  },
+  "/img/clases/edema-pulmonar-en-radiografia.webp": {
+    "alto": 293,
+    "ancho": 783,
+    "archivo": "arm-91-00034-g003.jpg",
+    "credito": {
+      "fuente": "Zanza C, Saglietti F, Tesauro M, et al. Adv Respir Med. 2023;91(5):445–63, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/arm91050034"
+    },
+    "pmcid": "PMC10604083",
+    "recorte": null
+  },
+  "/img/clases/estomago-con-restos-en-endoscopia.webp": {
+    "alto": 648,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000099731-i02.jpg",
+    "credito": {
+      "fuente": "Lookabaugh M, Strupp KM, Webb L. Cureus. 2025;17(12):e99731, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.99731"
+    },
+    "pmcid": "PMC12822851",
+    "recorte": null
+  },
+  "/img/clases/estomago-lleno-en-ecografia.webp": {
+    "alto": 697,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000099731-i01.jpg",
+    "credito": {
+      "fuente": "Lookabaugh M, Strupp KM, Webb L. Cureus. 2025;17(12):e99731, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.99731"
+    },
+    "pmcid": "PMC12822851",
+    "recorte": null
+  },
+  "/img/clases/gangrena-de-fournier-en-tomografia.webp": {
+    "alto": 961,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000115275-i02.webp",
+    "credito": {
+      "fuente": "Sakamoto GF, Howard A, Tsai R, et al. Cureus. 2026;18(8):e115275, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.115275"
+    },
+    "pmcid": "PMC13615475",
+    "recorte": null
+  },
+  "/img/clases/higado-con-grasa-e-inflamacion.webp": {
+    "alto": 429,
+    "ancho": 669,
+    "archivo": "medi-104-e42108-g002.jpg",
+    "credito": {
+      "fuente": "Büyük M, Berker N, Bağbudar S, et al. Medicine (Baltimore). 2025;104(15):e42108, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1097/MD.0000000000042108"
+    },
+    "pmcid": "PMC11999437",
+    "recorte": "0,14,669,443"
+  },
+  "/img/clases/masa-muscular-en-tomografia.webp": {
+    "alto": 300,
+    "ancho": 721,
+    "archivo": "jcm-12-03360-g001.jpg",
+    "credito": {
+      "fuente": "Ono S, Furuhashi H, Kisaki S, et al. J Clin Med. 2023;12(10):3360, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/jcm12103360"
+    },
+    "pmcid": "PMC10218806",
+    "recorte": "0,0,721,300"
+  },
+  "/img/clases/masas-de-insulina-en-tomografia.webp": {
+    "alto": 563,
+    "ancho": 752,
+    "archivo": "CRIE2017-3985214.002.jpg",
+    "credito": {
+      "fuente": "Hagiwara S, Taneda S, Fukumoto T, et al. Case Rep Endocrinol. 2017;2017:3985214, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2017/3985214"
+    },
+    "pmcid": "PMC5748320",
+    "recorte": null
+  },
+  "/img/clases/masas-en-sitios-de-insulina.webp": {
+    "alto": 550,
+    "ancho": 752,
+    "archivo": "CRIE2017-3985214.001.jpg",
+    "credito": {
+      "fuente": "Hagiwara S, Taneda S, Fukumoto T, et al. Case Rep Endocrinol. 2017;2017:3985214, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2017/3985214"
+    },
+    "pmcid": "PMC5748320",
+    "recorte": null
+  },
+  "/img/clases/retinopatia-diabetica-proliferativa.webp": {
+    "alto": 735,
+    "ancho": 800,
+    "archivo": "cureus-0012-00000011239-i02.jpg",
+    "credito": {
+      "fuente": "Abdelaal AM, Alqahtani AS. Cureus. 2020;12(10):e11239, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.11239"
+    },
+    "pmcid": "PMC7704266",
+    "recorte": "0,0,800,735"
+  },
+  "/img/clases/sglt2-en-tubulo-proximal.webp": {
+    "alto": 355,
+    "ancho": 794,
+    "archivo": "12917_2025_5173_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Anger-Håål C, Fjordbakk CT, Ekstrand C, et al. BMC Vet Res. 2025;22:36, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12917-025-05173-1"
+    },
+    "pmcid": "PMC12822031",
+    "recorte": "0,0,794,355"
+  },
+  "/img/clases/vesicula-con-calculos-en-ecografia.webp": {
+    "alto": 245,
+    "ancho": 535,
+    "archivo": "JMedLife-18-979-g001.jpg",
+    "credito": {
+      "fuente": "Saggaf AM, Nagi AM, Al Atat RM, et al. J Med Life. 2025;18(10):979–83, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.25122/jml-2025-0095"
+    },
+    "pmcid": "PMC12646193",
+    "recorte": null
+  }
+}
