@@ -1,25 +1,17 @@
 /**
  * ============================================================
- *  EmprendimientosPage.jsx — Workspace de emprendimiento QF
+ *  EmprendimientosPage.jsx — /emprendimiento-farmaceutico
  *
- *  Herramienta funcional real (sin IA externa, sin costo):
- *  un Lean Canvas farmacéutico por bloques con preguntas
- *  guiadas, autoguardado local, progreso, generador de pitch
- *  determinista y exportación (copiar / descargar / imprimir).
- *  Conserva las secciones de comunidad, pruebas y colaboración.
+ *  Un Lean Canvas por bloques con preguntas guiadas. Se guarda en
+ *  el navegador, arma un pitch con lo escrito y se puede copiar,
+ *  descargar o imprimir. No usa IA ni envía nada al servidor.
  * ============================================================
  */
 
 import { useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
-import {
-  ArrowLeft, ArrowRight, AlertTriangle, Beaker, CheckCircle2, ClipboardCopy, Coins,
-  Download, FlaskConical, GraduationCap, Handshake, Lightbulb, Microscope, Printer,
-  Quote, RotateCcw, Share2, Sparkles, Target, Users,
-} from 'lucide-react';
-import SiteHeader from '../components/edvanta/SiteHeader';
-import SiteFooter from '../components/edvanta/SiteFooter';
-import { ImageSlot } from '../components/edvanta/ui';
+import { Check, Copy, Download, Lightbulb, MonitorSmartphone, Printer, RotateCcw, SquareStack } from 'lucide-react';
+import { Boton, CajaFormulario, Titulo } from '../components/edvanta/instituciones';
+import { Dos, Encabezado, HeroeSimple, Lista, Numerada, Pagina, Pg } from '../components/edvanta/carrera';
 import { waLink, EDVANTA_COMMUNITY_URL } from '../config/links';
 import { updatePageSeo } from '../utils/seo';
 import { guiaEmprendimiento, ideasEmprendimiento, plantillasEmprendimiento, pruebasProducto } from '../data/careerHub';
@@ -27,17 +19,20 @@ import { guiaEmprendimiento, ideasEmprendimiento, plantillasEmprendimiento, prue
 const STORAGE = 'edvanta_emprende_canvas_v1';
 
 const BLOCKS = [
-  { id: 'idea', titulo: 'Idea', icon: Lightbulb, pregunta: 'En una frase: ¿qué resuelves y para quién?', ph: 'Ej. Aseguramiento de calidad (BPM) como servicio para droguerías independientes.' },
-  { id: 'problema', titulo: 'Problema', icon: AlertTriangle, pregunta: '¿Qué problema real resuelves? ¿Qué hace hoy esa persona sin ti?', ph: 'Ej. Las droguerías pequeñas no cumplen BPM y arriesgan sanciones; hoy improvisan sin asesoría.' },
-  { id: 'cliente', titulo: 'Cliente', icon: Users, pregunta: '¿Quién paga? (droguerías, laboratorios pequeños, regentes, pacientes…)', ph: 'Ej. Propietarios de droguerías independientes en ciudades intermedias.' },
-  { id: 'valor', titulo: 'Propuesta de valor', icon: Sparkles, pregunta: '¿Qué aporta tu perfil de químico farmacéutico que otros no?', ph: 'Ej. Criterio técnico regulatorio real + plantillas listas, no teoría.' },
-  { id: 'mvp', titulo: 'Producto mínimo (MVP)', icon: FlaskConical, pregunta: '¿Qué versión pequeña puedes lanzar en 30 días? (una plantilla, un servicio, un taller)', ph: 'Ej. Auditoría exprés + kit de documentos BPM para 3 droguerías piloto.' },
-  { id: 'validacion', titulo: 'Validación', icon: Target, pregunta: '¿Cómo mides que pagarían antes de invertir? (5 entrevistas, preventa, lista de espera)', ph: 'Ej. 5 entrevistas + 2 preventas con anticipo del 30%.' },
-  { id: 'canales', titulo: 'Canales', icon: Share2, pregunta: '¿Cómo llegas a tu cliente? (comunidad, LinkedIn, referidos, gremios)', ph: 'Ej. Grupos de droguistas, referidos de colegas, LinkedIn.' },
-  { id: 'ingresos', titulo: 'Ingresos', icon: Coins, pregunta: '¿Cómo cobras y cuánto pagaría? (por servicio, mensual, por proyecto)', ph: 'Ej. Plan mensual de acompañamiento + auditoría por proyecto.' },
+  { id: 'idea', titulo: 'Idea', pregunta: 'En una frase: ¿qué resuelves y para quién?', ph: 'Ej. Aseguramiento de calidad (BPM) como servicio para droguerías independientes.' },
+  { id: 'problema', titulo: 'Problema', pregunta: '¿Qué problema real resuelves? ¿Qué hace hoy esa persona sin ti?', ph: 'Ej. Las droguerías pequeñas no cumplen BPM y arriesgan sanciones; hoy improvisan sin asesoría.' },
+  { id: 'cliente', titulo: 'Cliente', pregunta: '¿Quién paga? (droguerías, laboratorios pequeños, regentes, pacientes…)', ph: 'Ej. Propietarios de droguerías independientes en ciudades intermedias.' },
+  { id: 'valor', titulo: 'Propuesta de valor', pregunta: '¿Qué aporta tu perfil de químico farmacéutico que otros no?', ph: 'Ej. Criterio técnico regulatorio real + plantillas listas, no teoría.' },
+  { id: 'mvp', titulo: 'Producto mínimo (MVP)', pregunta: '¿Qué versión pequeña puedes lanzar en 30 días? (una plantilla, un servicio, un taller)', ph: 'Ej. Auditoría exprés + kit de documentos BPM para 3 droguerías piloto.' },
+  { id: 'validacion', titulo: 'Validación', pregunta: '¿Cómo mides que pagarían antes de invertir? (5 entrevistas, preventa, lista de espera)', ph: 'Ej. 5 entrevistas + 2 preventas con anticipo del 30%.' },
+  { id: 'canales', titulo: 'Canales', pregunta: '¿Cómo llegas a tu cliente? (comunidad, LinkedIn, referidos, gremios)', ph: 'Ej. Grupos de droguistas, referidos de colegas, LinkedIn.' },
+  { id: 'ingresos', titulo: 'Ingresos', pregunta: '¿Cómo cobras y cuánto pagaría? (por servicio, mensual, por proyecto)', ph: 'Ej. Plan mensual de acompañamiento + auditoría por proyecto.' },
 ];
 
 const EMPTY = Object.fromEntries(BLOCKS.map(b => [b.id, '']));
+
+const PROFESOR = ['Arma el temario en 5 sesiones', 'Publica tu convocatoria en la comunidad', 'Guía un grupo de estudio semanal', 'Recibe retroalimentación de tus estudiantes'];
+const INVESTIGADOR = ['Publica tu línea de investigación', 'Forma un grupo de coautoría', 'Comparte datos y metodologías', 'Prepara el envío a revistas indexadas'];
 
 export default function EmprendimientosPage() {
   const [canvas, setCanvas] = useState(() => {
@@ -57,7 +52,6 @@ export default function EmprendimientosPage() {
 
   const setBlock = (id, v) => setCanvas(prev => ({ ...prev, [id]: v }));
   const llenos = useMemo(() => BLOCKS.filter(b => canvas[b.id].trim()).length, [canvas]);
-  const progreso = Math.round((llenos / BLOCKS.length) * 100);
 
   // Pitch de 30 segundos — plantilla determinista rellenada con el canvas.
   const pitch = useMemo(() => {
@@ -109,165 +103,138 @@ export default function EmprendimientosPage() {
   const registrarProducto = () => window.open(waLink('Hola, quiero registrar mi emprendimiento en el escaparate "Descubre, prueba y valida" para que la comunidad lo pruebe.'), '_blank', 'noopener');
 
   return (
-    <>
-      <SiteHeader />
-      <main className="min-h-screen bg-edvanta-bg">
-        {/* Hero Edvanta */}
-        <section className="relative overflow-hidden bg-gradient-to-br from-edvanta-deep to-edvanta-blue py-14 lg:py-16">
-          <div className="bg-dots pointer-events-none absolute inset-0 opacity-20" aria-hidden="true" />
-          <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <Link to="/carreras" className="inline-flex items-center gap-2 text-sm font-bold text-white/80 transition hover:text-white"><ArrowLeft className="h-4 w-4" aria-hidden="true" /> Volver a Carreras</Link>
-            <div className="mt-6 flex max-w-3xl items-start gap-4">
-              <span className="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white/15 text-white backdrop-blur"><Lightbulb className="h-7 w-7" aria-hidden="true" /></span>
-              <div>
-                <p className="text-xs font-bold uppercase tracking-widest text-edvanta-light">Emprende</p>
-                <h1 className="mt-2 font-display text-4xl font-extrabold leading-tight text-white sm:text-5xl">Convierte tu conocimiento farmacéutico en un proyecto real</h1>
-                <p className="mt-4 max-w-2xl text-lg leading-8 text-edvanta-light">Arma tu idea con un Lean Canvas guiado, genera tu pitch de 30 segundos y valídala con la comunidad. Todo se guarda en tu navegador.</p>
-              </div>
+    <Pagina>
+      <Pg>
+        <HeroeSimple
+          migas={[{ label: 'Carreras', to: '/carreras' }, { label: 'Emprendimiento farmacéutico' }]}
+          src="/img/carrera/equipo-emprendimiento-farmaceutico.webp"
+          ancho={1440}
+          alto={810}
+          alt="Tres profesionales farmacéuticos revisando un producto frente a un tablero con los pasos del proyecto: idea, desarrollo, validación e impacto en salud"
+          icono={Lightbulb}
+          etiqueta="Emprendimiento"
+          talla="sm"
+          titulo={<Dos a="Lleva tu conocimiento farmacéutico" b="a un proyecto" />}
+          lead="Ordena tu idea con un Lean Canvas guiado, arma tu pitch de 30 segundos y muéstrala en la comunidad."
+          acciones={(
+            <>
+              <Boton href="#canvas">Armar mi canvas</Boton>
+              <Boton tono="s" href="#probar">Probar con la comunidad</Boton>
+            </>
+          )}
+          puntos={[
+            { icono: SquareStack, texto: `${BLOCKS.length} bloques guiados` },
+            { icono: MonitorSmartphone, texto: 'Se guarda en tu navegador' },
+          ]}
+        />
+
+        <section className="s2 ca-corta">
+          <div className="wrap ca-dos">
+            <div>
+              <h2>De la idea a la primera prueba</h2>
+              <p>Cuatro pasos para avanzar sin gastar de más.</p>
             </div>
+            <Numerada items={guiaEmprendimiento.map((g) => ({ titulo: g.titulo.replace(/^\d+\.\s*/, ''), desc: g.texto }))} />
           </div>
         </section>
+      </Pg>
 
-        {/* Espacio reservado para la imagen de esta landing */}
-        <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
-          <ImageSlot
-            ratio="wide"
-            src="/img/carrera/equipo-emprendimiento-farmaceutico.webp"
-            alt="Tres profesionales farmacéuticos revisando un producto frente a un tablero con los pasos del proyecto: idea, desarrollo, validación e impacto en salud"
-          />
-        </div>
-
-        {/* Método (4 pasos) */}
-        <section className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
-          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-            {guiaEmprendimiento.map((paso, i) => (
-              <div key={paso.titulo} className="card-edvanta p-5">
-                <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-edvanta-deep text-sm font-bold text-white" aria-hidden="true">{i + 1}</span>
-                <h3 className="mt-3 text-base font-bold text-edvanta-deep">{paso.titulo.replace(/^\d+\.\s*/, '')}</h3>
-                <p className="mt-2 text-sm leading-6 text-edvanta-muted">{paso.texto}</p>
-              </div>
+      <section id="canvas" className="in-sec in-sec--teal">
+        <div className="in-wrap ca-lienzo">
+          <Titulo desc="Escribe lo que ya tienes claro. Puedes salir y volver: lo que escribes se queda en este navegador.">Tu Lean Canvas farmacéutico</Titulo>
+          <div className="ca-ideas" role="group" aria-label="Ideas para empezar">
+            <p>¿Sin idea? Elige una para empezar</p>
+            {ideasEmprendimiento.map((idea) => (
+              <button key={idea} type="button" aria-pressed={canvas.idea === idea} onClick={() => setBlock('idea', idea)}>{idea}</button>
             ))}
           </div>
-        </section>
-
-        {/* ══ LEAN CANVAS (herramienta) ══ */}
-        <section className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <p className="eyebrow-edvanta mb-1">Herramienta Edvanta</p>
-              <h2 className="font-display text-2xl font-extrabold text-edvanta-deep md:text-3xl">Tu Lean Canvas farmacéutico</h2>
-              <p className="mt-1 text-sm text-edvanta-subtle">{llenos}/{BLOCKS.length} bloques · se guarda solo en tu navegador</p>
-            </div>
-            <div className="flex flex-wrap items-center gap-2">
-              <button type="button" onClick={() => copiar(canvasTexto, 'canvas')} className="btn-edvanta-outline min-h-10 px-4 py-0"><ClipboardCopy className="h-4 w-4" /> {copiado === 'canvas' ? 'Copiado' : 'Copiar'}</button>
-              <button type="button" onClick={descargar} className="btn-edvanta-outline min-h-10 px-4 py-0"><Download className="h-4 w-4" /> .txt</button>
-              <button type="button" onClick={imprimir} className="btn-edvanta min-h-10 px-4 py-0"><Printer className="h-4 w-4" /> Imprimir / PDF</button>
-              <button type="button" onClick={reiniciar} aria-label="Reiniciar canvas" className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-edvanta-border text-edvanta-subtle transition hover:border-rose-300 hover:text-rose-500"><RotateCcw className="h-4 w-4" /></button>
-            </div>
-          </div>
-
-          {/* Progreso */}
-          <div className="mt-4 h-1.5 w-full overflow-hidden rounded-full bg-slate-200">
-            <div className="h-1.5 rounded-full bg-edvanta-blue transition-all" style={{ width: `${progreso}%` }} />
-          </div>
-
-          {/* Ideas para inspirarse */}
-          <div className="mt-5 rounded-xl border border-edvanta-border bg-white p-4">
-            <p className="text-xs font-bold uppercase tracking-wide text-edvanta-subtle">¿Sin idea? Toca una para empezar</p>
-            <div className="mt-2 flex flex-wrap gap-2">
-              {ideasEmprendimiento.map(idea => (
-                <button key={idea} type="button" onClick={() => setBlock('idea', idea)} className="rounded-full border border-edvanta-border bg-edvanta-bg px-3 py-1.5 text-xs font-medium text-edvanta-muted transition hover:border-edvanta-blue/40 hover:bg-edvanta-light hover:text-edvanta-blue">{idea}</button>
+          <CajaFormulario titulo="Los ocho bloques">
+            <p className="ca-avance" role="status">{llenos} de {BLOCKS.length} bloques escritos</p>
+            <progress className="ca-barra" value={llenos} max={BLOCKS.length} aria-label="Bloques escritos" />
+            <div className="ca-campos">
+              {BLOCKS.map((b) => (
+                <label key={b.id}>
+                  {b.titulo}
+                  <small>{b.pregunta}</small>
+                  <textarea value={canvas[b.id]} onChange={(e) => setBlock(b.id, e.target.value)} rows={3} placeholder={b.ph} />
+                </label>
               ))}
             </div>
-          </div>
-
-          {/* Bloques del canvas */}
-          <div className="mt-5 grid gap-4 md:grid-cols-2">
-            {BLOCKS.map(b => (
-              <div key={b.id} className={`rounded-xl border bg-white p-5 shadow-sm transition ${canvas[b.id].trim() ? 'border-edvanta-blue/30' : 'border-edvanta-border'}`}>
-                <div className="flex items-center gap-2">
-                  <span className={`inline-flex h-8 w-8 items-center justify-center rounded-lg ${canvas[b.id].trim() ? 'bg-edvanta-blue text-white' : 'bg-edvanta-light text-edvanta-blue'}`}><b.icon className="h-4 w-4" aria-hidden="true" /></span>
-                  <h3 className="text-base font-bold text-edvanta-deep">{b.titulo}</h3>
-                  {canvas[b.id].trim() && <CheckCircle2 className="ml-auto h-4 w-4 text-teal-600" aria-hidden="true" />}
-                </div>
-                <label className="mt-3 block">
-                  <span className="mb-1.5 block text-xs font-semibold leading-5 text-edvanta-subtle">{b.pregunta}</span>
-                  <textarea value={canvas[b.id]} onChange={e => setBlock(b.id, e.target.value)} rows={3} placeholder={b.ph} className="w-full rounded-lg border border-edvanta-border p-3 text-sm leading-6 outline-none transition focus:border-edvanta-blue focus:ring-2 focus:ring-edvanta-blue/15" />
-                </label>
-              </div>
-            ))}
-          </div>
-
-          {/* Pitch generado */}
-          <div className="mt-5 rounded-2xl border border-edvanta-blue/20 bg-edvanta-light/50 p-6">
-            <div className="flex flex-wrap items-center justify-between gap-3">
-              <h3 className="flex items-center gap-2 text-base font-black text-edvanta-deep"><Quote className="h-5 w-5 text-edvanta-blue" /> Tu pitch de 30 segundos</h3>
-              <button type="button" onClick={() => copiar(pitch, 'pitch')} className="btn-edvanta-outline min-h-9 px-3 py-0 text-xs"><ClipboardCopy className="h-3.5 w-3.5" /> {copiado === 'pitch' ? 'Copiado' : 'Copiar pitch'}</button>
+            <div className="ca-pitch">
+              <h3>Tu pitch de 30 segundos</h3>
+              <p>{pitch}</p>
+              <button type="button" className="ca-copiar" onClick={() => copiar(pitch, 'pitch')}>
+                {copiado === 'pitch' ? <><Check aria-hidden="true" />Copiado</> : <><Copy aria-hidden="true" />Copiar pitch</>}
+              </button>
             </div>
-            <p className="mt-3 rounded-lg bg-white p-4 text-sm leading-7 text-edvanta-muted">{pitch}</p>
-            <p className="mt-2 text-xs text-edvanta-subtle">Se arma con lo que escribes en el canvas: problema → solución → diferencial → validación → llamada.</p>
-          </div>
+            <div className="ca-botones">
+              <button type="button" className="ca-copiar" onClick={() => copiar(canvasTexto, 'canvas')}>
+                {copiado === 'canvas' ? <><Check aria-hidden="true" />Copiado</> : <><Copy aria-hidden="true" />Copiar todo</>}
+              </button>
+              <button type="button" className="ca-copiar" onClick={descargar}><Download aria-hidden="true" />Descargar .txt</button>
+              <button type="button" className="ca-copiar" onClick={imprimir}><Printer aria-hidden="true" />Imprimir o guardar PDF</button>
+              <button type="button" className="ca-copiar" onClick={reiniciar}><RotateCcw aria-hidden="true" />Empezar de nuevo</button>
+            </div>
+          </CajaFormulario>
+        </div>
+      </section>
 
-          {/* Plantillas de apoyo */}
-          <div className="mt-5 grid gap-3 sm:grid-cols-3">
-            {plantillasEmprendimiento.map(pl => (
-              <div key={pl.nombre} className="rounded-xl border border-edvanta-border bg-white p-4">
-                <p className="text-sm font-bold text-edvanta-deep">{pl.nombre}</p>
-                <p className="mt-1 text-xs leading-5 text-edvanta-subtle">{pl.archivo}</p>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-5">
-            <button type="button" onClick={proponerIdea} className="btn-edvanta"><Users className="h-4 w-4" /> Proponer mi idea en la comunidad</button>
+      <Pg>
+        <section className="s2 ca-corta">
+          <div className="wrap ca-dos">
+            <div>
+              <h2>Para trabajar fuera del canvas</h2>
+              <dl className="ca-dat">
+                {plantillasEmprendimiento.map((pl) => <div key={pl.nombre}><dt>{pl.nombre}</dt><dd>{pl.archivo}</dd></div>)}
+              </dl>
+            </div>
+            <div className="ca-caja">
+              <h2>¿Quieres una opinión?</h2>
+              <p>Envíanos tu idea y tu pitch por WhatsApp para compartirlos en la comunidad.</p>
+              <div className="act"><Boton onClick={proponerIdea}>Proponer mi idea</Boton></div>
+            </div>
           </div>
         </section>
 
-        {/* Pruebas de producto */}
-        <section id="probar" className="scroll-mt-24 border-t border-edvanta-border bg-white">
-          <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-            <div className="flex items-center gap-2"><Beaker className="h-5 w-5 text-edvanta-blue" aria-hidden="true" /><h2 className="text-2xl font-bold text-edvanta-deep sm:text-3xl">Descubre, prueba y valida emprendimientos colombianos</h2></div>
-            <p className="mt-2 max-w-3xl text-base leading-7 text-edvanta-muted">{pruebasProducto.slogan}. Aquí conviven dos roles: quien quiere que prueben su producto y quien entra a revisar novedades.</p>
-            <div className="mt-6 grid gap-6 lg:grid-cols-2">
-              <div className="card-edvanta p-6">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-edvanta-light text-edvanta-blue"><FlaskConical className="h-5 w-5" aria-hidden="true" /></span>
-                <h3 className="mt-4 text-xl font-bold text-edvanta-deep">¿Tienes un producto o herramienta?</h3>
-                <p className="mt-2 text-sm leading-6 text-edvanta-muted">Registra tu producto para que la comunidad lo pruebe y te dé retroalimentación real de usuarios.</p>
-                <ul className="mt-4 space-y-2">{pruebasProducto.comoFunciona.slice(0, 2).map(step => <li key={step} className="flex items-start gap-2 text-sm leading-6 text-edvanta-muted"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-teal-600" aria-hidden="true" />{step}</li>)}</ul>
-                <button type="button" onClick={registrarProducto} className="btn-edvanta mt-5"><FlaskConical className="h-4 w-4" /> Quiero que prueben mi producto</button>
+        <section id="probar" className="s2 ca-corta pl">
+          <div className="wrap">
+            <Encabezado titulo="Descubre, prueba y valida emprendimientos colombianos" desc="Puedes registrar un producto para que otros lo prueben, o entrar a revisar novedades." />
+            <div className="ca-dos">
+              <div>
+                <h3 className="ca-h3">¿Tienes un producto o herramienta?</h3>
+                <p>Regístralo para que la comunidad lo pruebe y te cuente qué le pareció.</p>
+                <Lista items={pruebasProducto.comoFunciona.slice(0, 2)} />
+                <div className="act"><Boton onClick={registrarProducto}>Quiero que prueben mi producto</Boton></div>
               </div>
-              <div className="card-edvanta p-6">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-edvanta-mint text-edvanta-tealdark"><Handshake className="h-5 w-5" aria-hidden="true" /></span>
-                <h3 className="mt-4 text-xl font-bold text-edvanta-deep">¿Solo quieres ver novedades?</h3>
-                <p className="mt-2 text-sm leading-6 text-edvanta-muted">Revisa los nuevos emprendimientos de la comunidad, pruébalos y deja tu reseña honesta. Tu opinión valida ideas reales.</p>
-                <ul className="mt-4 space-y-2">{pruebasProducto.comoFunciona.slice(2).map(step => <li key={step} className="flex items-start gap-2 text-sm leading-6 text-edvanta-muted"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-teal-600" aria-hidden="true" />{step}</li>)}</ul>
-                <a href={EDVANTA_COMMUNITY_URL} target="_blank" rel="noopener noreferrer" className="btn-edvanta-outline mt-5"><Users className="h-4 w-4" /> Ver novedades en la comunidad</a>
+              <div>
+                <h3 className="ca-h3">¿Solo quieres ver novedades?</h3>
+                <p>Revisa los emprendimientos de la comunidad, pruébalos y deja tu opinión.</p>
+                <Lista items={pruebasProducto.comoFunciona.slice(2)} />
+                <div className="act"><Boton tono="s" externo href={EDVANTA_COMMUNITY_URL}>Ver novedades en la comunidad</Boton></div>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Profesor e investigador */}
-        <section id="profesor" className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-          <div className="grid gap-6 lg:grid-cols-2">
-            <div className="rounded-2xl border border-edvanta-border bg-white p-7 shadow-sm">
-              <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-edvanta-deep text-white"><GraduationCap className="h-6 w-6" aria-hidden="true" /></span>
-              <h3 className="mt-4 text-xl font-bold text-edvanta-deep">¿Tienes habilidades como profesor?</h3>
-              <p className="mt-2 text-sm leading-6 text-edvanta-muted">Crea tu propio curso y grupo de estudio. Usa la comunidad para convocar a tus primeros estudiantes.</p>
-              <ul className="mt-4 space-y-2">{['Arma el temario en 5 sesiones', 'Publica tu convocatoria en la comunidad', 'Guía un grupo de estudio semanal', 'Recibe retroalimentación de tus estudiantes'].map(item => <li key={item} className="flex items-start gap-2 text-sm leading-6 text-edvanta-muted"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-teal-600" aria-hidden="true" />{item}</li>)}</ul>
-              <a href={EDVANTA_COMMUNITY_URL} target="_blank" rel="noopener noreferrer" className="btn-edvanta mt-5"><Users className="h-4 w-4" /> Crear mi curso o grupo</a>
+        <section className="s2 ca-corta">
+          <div className="wrap ca-dos">
+            <div id="profesor">
+              <h2>¿Te gusta enseñar?</h2>
+              <p>Crea tu propio curso o grupo de estudio. Usa la comunidad para convocar a tus primeros estudiantes.</p>
+              <Lista items={PROFESOR} />
+              <div className="act"><Boton externo href={EDVANTA_COMMUNITY_URL}>Crear mi curso o grupo</Boton></div>
             </div>
-            <div id="investigador" className="scroll-mt-24 rounded-2xl border border-edvanta-border bg-white p-7 shadow-sm">
-              <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-edvanta-blue text-white"><Microscope className="h-6 w-6" aria-hidden="true" /></span>
-              <h3 className="mt-4 text-xl font-black text-edvanta-deep">¿Eres investigador y quieres crear más papers?</h3>
-              <p className="mt-2 text-sm leading-6 text-edvanta-muted">Encuentra profesionales con intereses similares y crea artículos de valor en equipo. Más manos, más rigor.</p>
-              <ul className="mt-4 space-y-2">{['Publica tu línea de investigación', 'Forma un grupo de coautoría', 'Comparte datos y metodologías', 'Publica en revistas indexadas con respaldo'].map(item => <li key={item} className="flex items-start gap-2 text-sm leading-6 text-edvanta-muted"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-teal-600" aria-hidden="true" />{item}</li>)}</ul>
-              <button type="button" onClick={() => window.open(waLink('Hola, soy investigador y quiero crear artículos en equipo. Mi línea es: '), '_blank', 'noopener')} className="btn-edvanta mt-5"><Quote className="h-4 w-4" /> Buscar coautores</button>
+            <div id="investigador">
+              <h2>¿Investigas y buscas coautores?</h2>
+              <p>Encuentra profesionales con intereses similares y escriban artículos en equipo.</p>
+              <Lista items={INVESTIGADOR} />
+              <div className="act">
+                <Boton onClick={() => window.open(waLink('Hola, soy investigador y quiero crear artículos en equipo. Mi línea es: '), '_blank', 'noopener')}>Buscar coautores</Boton>
+              </div>
             </div>
           </div>
         </section>
-      </main>
-      <SiteFooter />
-    </>
+      </Pg>
+    </Pagina>
   );
 }

@@ -2,38 +2,13 @@
  * Piezas comunes de exámenes, casos clínicos y vademécum. Una sola forma de
  * presentar, preguntar, corregir y mostrar el resultado.
  */
-import { Fragment } from 'react';
-import { Link } from 'react-router-dom';
-import { Check, ChevronRight, Flag, X } from 'lucide-react';
+import { Check, Flag, X } from 'lucide-react';
 import '../../styles/estudio.css';
 
 const LETRAS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
 /** Encabezado de página: qué es, para qué sirve y, a la derecha, la acción. */
-export function Encabezado({ migas = [], etiqueta, titulo, texto, datos = [], nota, children }) {
-  return (
-    <header className="es-cab">
-      <div className={`es-ancho es-cab__rejilla ${children ? '' : 'es-cab__rejilla--sola'}`}>
-        <div className="es-cab__texto">
-          <nav className="es-migas" aria-label="Ruta de navegación">
-            {migas.map(([t, a], i) => (
-              <Fragment key={t}>
-                {i > 0 && <ChevronRight size={14} aria-hidden="true" />}
-                {a ? <Link to={a}>{t}</Link> : <span aria-current="page">{t}</span>}
-              </Fragment>
-            ))}
-          </nav>
-          {etiqueta && <p className="es-etiqueta">{etiqueta}</p>}
-          <h1 className="es-h1">{titulo}</h1>
-          {texto && <p className="es-entrada">{texto}</p>}
-          {datos.length > 0 && <ul className="es-meta">{datos.map((d) => <li key={d}>{d}</li>)}</ul>}
-          {nota && <p className="es-nota">{nota}</p>}
-        </div>
-        {children && <div className="es-cab__accion">{children}</div>}
-      </div>
-    </header>
-  );
-}
+export { HeroeCorto as Encabezado } from './piezas';
 
 /** Elegir cómo practicar. `modos`: [{ id, titulo, texto, Icono }]. */
 export function ElegirModo({ modos, valor, onCambio, nombre = 'modo' }) {

@@ -104,7 +104,7 @@ export async function clasesPublicas(db, courseId, snapshot) {
       const slug = slugs.get(Number(l.id));
       if (exp && slug) {
         salida.push({
-          id: l.id, titulo: l.title, slug, unidad: m.title, unidadNumero: mi + 1, experiencia: exp,
+          id: l.id, titulo: l.title, slug, unidad: m.title, unidadNumero: mi + 1, minutos: Number(l.durationMinutes) || null, experiencia: exp,
           videos: videosDeClase(l.blocks),
           apoyo: apoyoDeClase(l.blocks),
         });
@@ -166,6 +166,7 @@ export async function clasePublica(db, slugCurso, slugClase) {
       clases: totalDelCurso || null,
       unidades: modulos.length || null,
       precioCertificado: curso.certificate_price == null ? null : Number(curso.certificate_price),
+      minutos: Number(curso.duration_minutes) || null,
     },
     clase: clases[i],
     numero: i + 1,
@@ -174,7 +175,9 @@ export async function clasePublica(db, slugCurso, slugClase) {
     modificada: fechaDelTexto(vigente),
     anterior: clases[i - 1] ? { titulo: clases[i - 1].titulo, ruta: rutaDeClase(vigente, clases[i - 1].slug) } : null,
     siguiente: clases[i + 1] ? { titulo: clases[i + 1].titulo, ruta: rutaDeClase(vigente, clases[i + 1].slug) } : null,
-    indice: clases.map((c) => ({ titulo: c.titulo, unidad: c.unidad, ruta: rutaDeClase(vigente, c.slug) })),
+    indice: clases.map((c) => ({
+      titulo: c.titulo, unidad: c.unidad, unidadNumero: c.unidadNumero, minutos: c.minutos, ruta: rutaDeClase(vigente, c.slug),
+    })),
     lecturas: lecturasDeClase(rutaDeClase(vigente, clases[i].slug)),
   };
 }

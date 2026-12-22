@@ -6,22 +6,19 @@
  *  enlazar desde su sección de recursos o de egresados: los cursos
  *  gratuitos de Edvanta por área, las guías de carrera, las alertas
  *  sanitarias, las herramientas para el primer empleo y un bloque listo
- *  para pegar en el sitio de la institución.
+ *  para pegar en el sitio de la institución. Cuatro áreas en portada y las
+ *  listas completas en desplegables (diseño de diciembre de 2026).
  *
  *  Los textos viven en data/edvanta/recursosEstudiantes.js; el HTML para
  *  buscadores (scripts/seo-rutas-fijas.mjs) dice lo mismo.
  * ============================================================
  */
 
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import {
-  ArrowRight, BookOpen, Briefcase, Check, Copy, GraduationCap, Link2, Mail, Newspaper,
-} from 'lucide-react';
-import SiteHeader from '../../components/edvanta/SiteHeader';
-import SiteFooter from '../../components/edvanta/SiteFooter';
-import { Breadcrumb, Btn, Section, SectionHeading } from '../../components/edvanta/ui';
-import { HeroCientifico } from '../../components/edvanta/heroes';
+import { ArrowRight, Bell, BookOpen, Check, Compass, Copy, GraduationCap } from 'lucide-react';
+import { Boton, Foto, HeroeFoto } from '../../components/edvanta/instituciones';
+import { Dos, FOTOS_RECURSOS, Pagina, Pg, Plegables } from '../../components/edvanta/biblioteca';
 import { EDVANTA_EMAIL } from '../../config/links';
 import { updatePageSeo } from '../../utils/seo';
 import { INDUSTRIA_CURSOS_50 } from '../../data/industriaCursos50';
@@ -35,6 +32,26 @@ const GUIAS = INDUSTRIA_CURSOS_50.filter((a) => a.contenidoPropio);
 const GUIAS_POR_AREA = GUIAS.filter((a) => a.esArea);
 const GUIAS_POR_TEMA = GUIAS.filter((a) => !a.esArea);
 
+const AREAS = [
+  { to: '/escuelas/calidad-y-produccion-farmaceutica', foto: 'area-calidad', titulo: 'Calidad farmacéutica', texto: 'Para prácticas y primeros empleos en laboratorios fabricantes y de control de calidad.' },
+  { to: '/escuelas/asuntos-regulatorios', foto: 'regulacion', titulo: 'Asuntos regulatorios', texto: 'Registros, expedientes y productos especiales ante el INVIMA.' },
+  { to: '/escuelas/salud-y-farmacia-clinica', foto: 'area-farmacologia', titulo: 'Farmacología y farmacoterapia', texto: 'Mecanismos, uso seguro y casos.' },
+  { to: '/escuelas/habilidades-blandas', foto: 'area-habilidades', titulo: 'Habilidades para el trabajo', texto: 'Comunicación, liderazgo y servicio al paciente.' },
+];
+
+const cuantas = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
+
+/** Las materias, por área de la carrera, de la que más tiene a la que menos. */
+function materiasPorArea() {
+  const grupos = new Map();
+  for (const m of MATERIAS_QF) grupos.set(m.area, [...(grupos.get(m.area) || []), m]);
+  return [...grupos].sort((x, y) => y[1].length - x[1].length);
+}
+
+function Enlaces({ items }) {
+  return <ul className="bp-enls">{items.map(([to, nombre]) => <li key={to}><Link to={to}>{nombre}</Link></li>)}</ul>;
+}
+
 function Copiar({ texto, etiqueta }) {
   const [hecho, setHecho] = useState(false);
   const copiar = async () => {
@@ -47,13 +64,9 @@ function Copiar({ texto, etiqueta }) {
     }
   };
   return (
-    <button
-      type="button"
-      onClick={copiar}
-      className="inline-flex items-center gap-2 rounded-full border border-edvanta-blue px-4 py-2 text-sm font-bold text-edvanta-blue transition hover:bg-edvanta-blue hover:text-white"
-    >
-      {hecho ? <Check className="h-4 w-4" aria-hidden="true" /> : <Copy className="h-4 w-4" aria-hidden="true" />}
-      {hecho ? 'Copiado' : etiqueta}
+    <button type="button" className="bt s" onClick={copiar}>
+      <span aria-live="polite">{hecho ? 'Copiado' : etiqueta}</span>
+      <i aria-hidden="true">{hecho ? <Check className="i" /> : <Copy className="i" />}</i>
     </button>
   );
 }
@@ -83,159 +96,156 @@ export default function RecursosEstudiantes() {
     ],
   }), []);
 
+  const materias = useMemo(materiasPorArea, []);
+
   return (
-    <div className="min-h-screen bg-white">
-      <SiteHeader />
-      <main>
-        <HeroCientifico
-          breadcrumb={<Breadcrumb items={[{ label: 'Inicio', to: '/' }, { label: 'Cursos', to: '/cursos' }, { label: 'Recursos para estudiantes' }]} className="mb-8" />}
-          eyebrow="Para estudiantes y egresados"
-          title={`${RECURSOS_ESTUDIANTES.titulo} ${RECURSOS_ESTUDIANTES.resaltado}`}
-          highlight={RECURSOS_ESTUDIANTES.resaltado}
-          lead={RECURSOS_ESTUDIANTES.lead}
-          image="/img/escuelas/calidad.webp"
-          imageAlt="Estudiantes de Química Farmacéutica trabajando en un laboratorio"
-          badges={[
-            { icon: GraduationCap, label: `${TOTAL_CURSOS_GRATIS} cursos con certificado` },
-            { icon: BookOpen, label: `${GUIAS.length} guías de carrera` },
-            { icon: Newspaper, label: 'Alertas del INVIMA' },
-          ]}
-          actions={(
+    <Pagina>
+      <Pg>
+        <HeroeFoto
+          angosto
+          carpeta={FOTOS_RECURSOS}
+          foto="estudiantes"
+          alt="Tres estudiantes con bata miran una tableta en el patio de la facultad"
+          migas={[{ label: 'Inicio', to: '/' }, { label: 'Cursos', to: '/cursos' }, { label: 'Recursos para estudiantes' }]}
+          icono={GraduationCap}
+          etiqueta="Para estudiantes y egresados"
+          titulo={<>{RECURSOS_ESTUDIANTES.titulo} <em>{RECURSOS_ESTUDIANTES.resaltado}</em></>}
+          talla="sm"
+          lead="Cursos con casos de Colombia y la primera unidad abierta, guías para elegir tu área, alertas sanitarias con fuente oficial y herramientas para tu primer empleo."
+          acciones={(
             <>
-              <Btn href="#cursos" size="lg" icon={GraduationCap}>Ver los cursos</Btn>
-              <Btn href="#enlazar" variant="secondary" size="lg" icon={Link2}>Enlazar desde mi programa</Btn>
+              <Boton href="#cursos">Ver los cursos</Boton>
+              <Boton href="#enlazar" tono="s">Enlazar desde mi programa</Boton>
             </>
           )}
+          puntos={[
+            { icono: BookOpen, texto: `${TOTAL_CURSOS_GRATIS} cursos con certificado` },
+            { icono: Compass, texto: `${GUIAS.length} guías de carrera` },
+            { icono: Bell, texto: 'Alertas del INVIMA' },
+          ]}
         />
 
-        <Section tone="white" id="cursos">
-          <SectionHeading
-            eyebrow="Cursos gratuitos"
-            title={`${TOTAL_CURSOS_GRATIS} cursos con casos de Colombia, por área`}
-            desc={RECURSOS_ESTUDIANTES.certificado}
-          />
-          <div className="mt-10 grid gap-6 lg:grid-cols-2">
-            {CURSOS_POR_AREA.map((a) => (
-              <article key={a.area} className="ds-card bg-white p-6">
-                <h2 className="text-lg font-bold text-edvanta-deep">{a.area}</h2>
-                <p className="mt-1 text-sm leading-6 text-edvanta-muted">{a.para}</p>
-                <ul className="mt-4 space-y-2">
-                  {a.cursos.map(([to, nombre]) => (
-                    <li key={to}>
-                      <Link to={to} className="group inline-flex items-start gap-2 text-[15px] leading-6 text-edvanta-deep hover:text-edvanta-blue">
-                        <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-edvanta-teal transition group-hover:translate-x-0.5" aria-hidden="true" />
-                        <span>{nombre}</span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
-          </div>
-        </Section>
-
-        <Section tone="white" id="materias">
-          <SectionHeading
-            eyebrow="Materias"
-            title="50 materias de Química Farmacéutica, con guía de estudio y recursos"
-            desc="Temas clave, preguntas frecuentes, exámenes y cursos para cada materia. El programa oficial lo define tu universidad."
-          />
-          <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {MATERIAS_QF.map((m) => (
-              <article key={m.slug} className="ds-card bg-white p-5">
-                <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-teal">{m.area}</p>
-                <h3 className="mt-1 font-display text-lg font-bold text-edvanta-deep">{m.nombre}</h3>
-                <p className="mt-2 text-sm leading-6 text-edvanta-muted">{m.descripcion}</p>
-                <div className="mt-4 flex flex-wrap gap-3 text-sm font-bold">
-                  <Link to={m.rutaQueEs} className="text-edvanta-blue hover:underline">Guía de estudio</Link>
-                  <Link to={m.rutaRecursos} className="text-edvanta-teal hover:underline">Recursos</Link>
-                </div>
-              </article>
-            ))}
-          </div>
-        </Section>
-        <Section tone="lavender" bordered id="guias">
-          <SectionHeading
-            eyebrow="Guías de carrera"
-            title="Qué estudiar según el área en la que quieres trabajar"
-            desc="Funciones reales del cargo, normas que se piden en Colombia, cursos del área y una ruta para empezar."
-          />
-          <h3 className="mt-10 text-sm font-bold uppercase tracking-wide text-edvanta-muted">Por área</h3>
-          <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {GUIAS_POR_AREA.map((g) => (
-              <Link key={g.slug} to={`/articulos/${g.slug}`} className="group ds-card ds-card--interactive bg-white p-4">
-                <span className="block text-[15px] font-bold leading-6 text-edvanta-deep group-hover:text-edvanta-blue">{g.tema}</span>
-              </Link>
-            ))}
-          </div>
-          <h3 className="mt-10 text-sm font-bold uppercase tracking-wide text-edvanta-muted">Por tema</h3>
-          <ul className="mt-4 flex flex-wrap gap-2">
-            {GUIAS_POR_TEMA.map((g) => (
-              <li key={g.slug}>
-                <Link to={`/articulos/${g.slug}`} className="inline-flex rounded-full border border-edvanta-border bg-white px-4 py-2 text-sm font-semibold text-edvanta-deep transition hover:border-edvanta-blue hover:text-edvanta-blue">
-                  {g.tema}
+        <section className="s2 sp" id="lista">
+          <div className="wrap">
+            <div className="s2h">
+              <h2>Empieza por tu área</h2>
+              <p>Cursos con casos de Colombia.</p>
+            </div>
+            <div className="spg">
+              {AREAS.map((a) => (
+                <Link key={a.to} to={a.to}>
+                  <Foto carpeta={FOTOS_RECURSOS} foto={a.foto} sizes="(max-width: 760px) 90vw, 480px" />
+                  <div>
+                    <h3>{a.titulo}</h3>
+                    <p>{a.texto}</p>
+                    <span className="bt w">Ver cursos<i aria-hidden="true"><ArrowRight className="i" /></i></span>
+                  </div>
                 </Link>
-              </li>
-            ))}
-          </ul>
-        </Section>
-
-        <Section tone="white">
-          <SectionHeading eyebrow="Para tu carrera" title="Del primer semestre al primer empleo" />
-          <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {HERRAMIENTAS_CARRERA.map((h) => (
-              <Link key={h.to} to={h.to} className="group ds-card ds-card--interactive bg-white p-5">
-                <span className="flex items-center gap-2 font-bold text-edvanta-deep group-hover:text-edvanta-blue">
-                  <Briefcase className="h-4 w-4 text-edvanta-teal" aria-hidden="true" />{h.titulo}
-                </span>
-                <span className="mt-1 block text-sm leading-6 text-edvanta-muted">{h.desc}</span>
-              </Link>
-            ))}
-          </div>
-        </Section>
-
-        <Section tone="base" bordered id="enlazar">
-          <SectionHeading
-            eyebrow="Para docentes y oficinas de egresados"
-            title="Compártala con sus estudiantes"
-            desc="Pegue este bloque en la sección de recursos o de egresados de su programa, en el aula virtual o en el boletín. Es gratuito y no requiere convenio."
-          />
-          <div className="mt-8 grid gap-6 lg:grid-cols-2">
-            <div className="ds-card bg-white p-5">
-              <p className="text-sm font-bold text-edvanta-deep">Texto con enlace</p>
-              <p className="mt-2 text-[15px] leading-7 text-edvanta-muted">{TEXTO_PARA_ENLAZAR}</p>
-              <p className="mt-2 break-all text-sm font-semibold text-edvanta-blue">{URL_RECURSOS_ESTUDIANTES}</p>
-              <div className="mt-4"><Copiar texto={`${TEXTO_PARA_ENLAZAR} ${URL_RECURSOS_ESTUDIANTES}`} etiqueta="Copiar texto" /></div>
-            </div>
-            <div className="ds-card bg-white p-5">
-              <p className="text-sm font-bold text-edvanta-deep">Código HTML para su sitio web</p>
-              <pre className="mt-2 whitespace-pre-wrap break-all rounded-[10px] border border-edvanta-border bg-edvanta-bg p-3 text-xs leading-5 text-edvanta-deep">{HTML_PARA_ENLAZAR}</pre>
-              <div className="mt-4"><Copiar texto={HTML_PARA_ENLAZAR} etiqueta="Copiar código" /></div>
+              ))}
             </div>
           </div>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Btn to="/alianzas" variant="secondary" iconRight={ArrowRight}>Charlas para semilleros y alianzas</Btn>
-            <Btn href={`mailto:${EDVANTA_EMAIL}?subject=${encodeURIComponent('Recursos para estudiantes de Química Farmacéutica')}`} variant="ghost" icon={Mail}>{EDVANTA_EMAIL}</Btn>
-          </div>
-        </Section>
+        </section>
 
-        <Section tone="white">
-          <SectionHeading eyebrow="Preguntas frecuentes" title="Antes de empezar" />
-          <div className="mt-8 max-w-3xl divide-y divide-edvanta-border">
-            {PREGUNTAS_RECURSOS.map(([q, a]) => (
-              <details key={q} className="group py-4">
-                <summary className="cursor-pointer list-none text-base font-bold text-edvanta-deep marker:hidden">{q}</summary>
-                <p className="mt-2 text-[15px] leading-7 text-edvanta-muted">{a}</p>
-              </details>
-            ))}
-          </div>
-          <p className="mt-8 max-w-3xl text-sm leading-6 text-edvanta-muted">
-            Revisión editorial: <Link to="/autores/karla-hernandez" className="font-semibold text-edvanta-blue">Karla Hernández</Link>, química farmacéutica clínica.
-            {' '}¿Cómo citar a Edvanta? <Link to="/prensa" className="font-semibold text-edvanta-blue">Prensa y citas</Link>.
-          </p>
-        </Section>
-      </main>
-      <SiteFooter />
-    </div>
+        <section className="s2 pl" id="cursos">
+          <Dos titulo={`Los ${TOTAL_CURSOS_GRATIS} cursos, por área`} desc={RECURSOS_ESTUDIANTES.certificado}>
+            <Plegables
+              items={CURSOS_POR_AREA.map((a) => ({
+                titulo: a.area,
+                nota: cuantas(a.cursos.length, 'curso', 'cursos'),
+                cuerpo: <><p>{a.para}</p><Enlaces items={a.cursos} /></>,
+              }))}
+            />
+          </Dos>
+        </section>
+
+        <section className="s2" id="materias">
+          <Dos
+            titulo={`${MATERIAS_QF.length} materias, con guía de estudio`}
+            desc="Temas clave, preguntas frecuentes, exámenes y cursos para cada materia. El programa oficial lo define tu universidad."
+          >
+            <Plegables
+              items={materias.map(([area, lista]) => ({
+                titulo: area,
+                nota: cuantas(lista.length, 'materia', 'materias'),
+                cuerpo: (
+                  <ul className="bp-mat">
+                    {lista.map((m) => (
+                      <li key={m.slug}>
+                        <h4>{m.nombre}</h4>
+                        <p>{m.descripcion}</p>
+                        <p className="bp-txt">
+                          <Link to={m.rutaQueEs} aria-label={`Guía de estudio de ${m.nombre}`}>Guía de estudio</Link>
+                          <Link to={m.rutaRecursos} aria-label={`Recursos de ${m.nombre}`}>Recursos</Link>
+                        </p>
+                      </li>
+                    ))}
+                  </ul>
+                ),
+              }))}
+            />
+          </Dos>
+        </section>
+
+        <section className="s2 te" id="guias">
+          <Dos titulo="Guías para elegir tu área y tu primer empleo" desc="Funciones reales del cargo, normas que se piden en Colombia, cursos del área y una ruta para empezar.">
+            <Plegables
+              items={[
+                { titulo: 'Guías por área', nota: cuantas(GUIAS_POR_AREA.length, 'guía', 'guías'), cuerpo: <Enlaces items={GUIAS_POR_AREA.map((g) => [`/articulos/${g.slug}`, g.tema])} /> },
+                { titulo: 'Guías por tema', nota: cuantas(GUIAS_POR_TEMA.length, 'guía', 'guías'), cuerpo: <Enlaces items={GUIAS_POR_TEMA.map((g) => [`/articulos/${g.slug}`, g.tema])} /> },
+                {
+                  titulo: 'Del primer semestre al primer empleo',
+                  nota: cuantas(HERRAMIENTAS_CARRERA.length, 'herramienta', 'herramientas'),
+                  cuerpo: (
+                    <ul className="bp-mat">
+                      {HERRAMIENTAS_CARRERA.map((h) => (
+                        <li key={h.to}><h4><Link className="bp-enl" to={h.to}>{h.titulo}</Link></h4><p>{h.desc}</p></li>
+                      ))}
+                    </ul>
+                  ),
+                },
+              ]}
+            />
+          </Dos>
+        </section>
+
+        <section className="s2" id="enlazar">
+          <Dos
+            titulo="Compártela con tus estudiantes"
+            desc="Para docentes y oficinas de egresados: pega este bloque en la sección de recursos de tu programa, en el aula virtual o en el boletín. Es gratuito y no requiere convenio."
+            extra={(
+              <div className="act">
+                <Boton to="/alianzas" tono="s">Charlas para semilleros y alianzas</Boton>
+              </div>
+            )}
+          >
+            <div className="bp-caja">
+              <h3>Texto con enlace</h3>
+              <p>{TEXTO_PARA_ENLAZAR} <strong>{URL_RECURSOS_ESTUDIANTES}</strong></p>
+              <Copiar texto={`${TEXTO_PARA_ENLAZAR} ${URL_RECURSOS_ESTUDIANTES}`} etiqueta="Copiar texto" />
+            </div>
+            <div className="bp-caja">
+              <h3>Código HTML para tu sitio web</h3>
+              <pre>{HTML_PARA_ENLAZAR}</pre>
+              <Copiar texto={HTML_PARA_ENLAZAR} etiqueta="Copiar código" />
+            </div>
+            <p className="bp-txt">¿Dudas? Escríbenos a <a href={`mailto:${EDVANTA_EMAIL}?subject=${encodeURIComponent('Recursos para estudiantes de Química Farmacéutica')}`}>{EDVANTA_EMAIL}</a>.</p>
+          </Dos>
+        </section>
+
+        <section className="s2 pl" id="preguntas">
+          <Dos
+            titulo="Antes de empezar"
+            extra={(
+              <p className="bp-nota bp-txt">
+                Revisión editorial: <Link to="/autores/karla-hernandez">Karla Hernández</Link>, química farmacéutica clínica.
+                {' '}¿Cómo citar a Edvanta? <Link to="/prensa">Prensa y citas</Link>.
+              </p>
+            )}
+          >
+            <Plegables items={PREGUNTAS_RECURSOS.map(([q, r]) => ({ titulo: q, cuerpo: <p>{r}</p> }))} />
+          </Dos>
+        </section>
+      </Pg>
+    </Pagina>
   );
 }

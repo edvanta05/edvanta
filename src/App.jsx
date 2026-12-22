@@ -214,74 +214,9 @@ function IrAlAncla() {
   return null;
 }
 
-/**
- * Las secciones de Edvanta aparecen con un desplazamiento suave al llegar
- * a ellas. Solo se marcan las que todavía están por debajo de la pantalla:
- * lo que ya se ve nunca se oculta. Sin IntersectionObserver o con
- * «reducir movimiento» activado, no se hace nada.
- */
-function useRevelado(activo, pathname) {
-  useEffect(() => {
-    if (!activo || typeof IntersectionObserver === 'undefined') return undefined;
-    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return undefined;
-    const raiz = document.querySelector('.edvanta-theme');
-    if (!raiz) return undefined;
-
-    // Las que esperan aparecer. Si este efecto se desmonta antes (cambio de
-    // ruta, o el doble montaje de React en desarrollo), se muestran: una
-    // sección nunca puede quedarse oculta sin nadie que la vaya a revelar.
-    const esperando = new Set();
-    const mostrar = (el) => { el.classList.add('is-visible'); esperando.delete(el); };
-
-    const io = new IntersectionObserver((entradas) => {
-      for (const e of entradas) {
-        if (e.isIntersecting) { mostrar(e.target); io.unobserve(e.target); }
-      }
-    }, { rootMargin: '0px 0px -6% 0px' });
-
-    // Si una sección está debajo de la pantalla lo dice un
-    // IntersectionObserver (se calcula con el diseño ya hecho), no
-    // getBoundingClientRect: leerlo justo después de montar forzaba un
-    // recálculo del diseño de unos 50 ms en el celular (PageSpeed, 21-dic-2026).
-    const ubicar = new IntersectionObserver((entradas) => {
-      for (const e of entradas) {
-        ubicar.unobserve(e.target);
-        const alto = e.rootBounds?.height ?? window.innerHeight;
-        if (!e.isIntersecting && e.boundingClientRect.top > alto) {
-          e.target.classList.add('ed-reveal');
-          esperando.add(e.target);
-          io.observe(e.target);
-        }
-      }
-    });
-
-    let pendiente = 0;
-    const preparar = () => {
-      pendiente = 0;
-      for (const el of raiz.querySelectorAll('section')) {
-        if (el.dataset.edReveal || el.closest('header, footer, [data-sin-revelado]')) continue;
-        el.dataset.edReveal = '1';
-        if (el.parentElement?.closest('[data-ed-reveal]')) continue;
-        ubicar.observe(el);
-      }
-    };
-    const mo = new MutationObserver(() => { if (!pendiente) pendiente = requestAnimationFrame(preparar); });
-    preparar();
-    mo.observe(raiz, { childList: true, subtree: true });
-    return () => {
-      mo.disconnect();
-      ubicar.disconnect();
-      io.disconnect();
-      if (pendiente) cancelAnimationFrame(pendiente);
-      esperando.forEach(mostrar);
-    };
-  }, [activo, pathname]);
-}
-
 function EdvantaTheme({ children }) {
   const { pathname } = useLocation();
   const esAplicacion = APLICACIONES.some((p) => pathname === p || pathname.startsWith(`${p}/`));
-  useRevelado(!esAplicacion, pathname);
   return <div className={esAplicacion ? undefined : 'edvanta-theme'}>{children}</div>;
 }
 

@@ -22,10 +22,11 @@
  */
 
 import { useCallback, useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { CheckCircle2, XCircle, AlertCircle, RefreshCw } from 'lucide-react';
+import { CheckCircle2, XCircle, AlertCircle, ArrowRight, RefreshCw } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
+import { Boton } from '../components/edvanta/instituciones';
+import { HeroeTexto } from '../components/edvanta/piezasCatalogo';
 import { supabase, supabaseConfigured } from '../lib/supabase';
 import { apiUrl } from '../config/api';
 
@@ -56,17 +57,16 @@ function resumirError(error) {
 
 function Fila({ titulo, estado, detalle, error }) {
   const Icono = estado === 'bien' ? CheckCircle2 : estado === 'aviso' ? AlertCircle : XCircle;
-  const color = estado === 'bien' ? 'text-emerald-600' : estado === 'aviso' ? 'text-amber-600' : 'text-red-600';
   return (
-    <li className="flex items-start gap-3 border-b border-edvanta-border px-4 py-3 last:border-0">
-      <Icono className={`mt-0.5 h-5 w-5 shrink-0 ${color}`} aria-hidden="true" />
-      <div className="min-w-0 flex-1">
-        <p className="text-sm font-bold text-edvanta-deep">{titulo}</p>
-        {detalle && <p className="mt-0.5 break-words text-sm text-edvanta-muted">{detalle}</p>}
+    <li className={`cat-rev--${estado}`}>
+      <Icono aria-hidden="true" />
+      <div>
+        <h3>{titulo}<span className="cat-oculto">: {estado === 'bien' ? 'bien' : estado === 'aviso' ? 'aviso' : 'falla'}</span></h3>
+        {detalle && <p>{detalle}</p>}
         {error && (
-          <p className="mt-1 break-words rounded-lg bg-red-50 px-3 py-2 font-mono text-xs text-red-800">
-            {error.codigo} · {error.mensaje}
-            {error.pista && <span className="mt-1 block font-sans font-semibold">{error.pista}</span>}
+          <p className="cat-rev-err">
+            <code>{error.codigo} · {error.mensaje}</code>
+            {error.pista && <strong>{error.pista}</strong>}
           </p>
         )}
       </div>
@@ -141,90 +141,91 @@ export default function Diagnostico() {
   useEffect(() => { revisar(); }, [revisar]);
 
   return (
-    <div className="min-h-screen bg-edvanta-bg">
+    <div className="min-h-screen bg-white">
       <SiteHeader />
-      <main className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
-        <p className="text-xs font-bold uppercase tracking-[.14em] text-edvanta-blue">Revisión técnica</p>
-        <h1 className="mt-2 font-display text-3xl font-extrabold text-edvanta-deep">
-          Qué ve la plataforma de tu cuenta
-        </h1>
-        <p className="mt-3 text-base leading-7 text-edvanta-muted">
-          Si algo falla al entrar, esta página dice en qué punto. Hazle una captura entera
-          y mándala: con eso se sabe exactamente qué arreglar. No se muestra ninguna contraseña.
-        </p>
-
-        <button
-          type="button"
-          onClick={revisar}
-          disabled={revisando}
-          className="ed-btn ed-btn--primary mt-6"
-        >
-          <RefreshCw className={`h-4 w-4 ${revisando ? 'animate-spin' : ''}`} aria-hidden="true" />
-          {revisando ? 'Revisando…' : 'Volver a revisar'}
-        </button>
-
-        {r && (
-          <ul className="mt-8 overflow-hidden rounded-2xl border border-edvanta-border bg-white">
-            <Fila
-              titulo="Conexión con el sistema de cuentas"
-              estado={r.configurado ? 'bien' : 'mal'}
-              detalle={r.configurado ? 'Configurada.' : 'NO configurada: faltan las claves en el servidor. Nadie puede entrar.'}
-            />
-            <Fila
-              titulo="¿Has entrado?"
-              estado={r.sesion ? 'bien' : 'mal'}
-              detalle={r.sesion
-                ? `Sí: ${r.sesion.correo} · entraste con ${r.sesion.entroCon} · cuenta creada el ${r.sesion.creada}`
-                : 'No hay sesión en este navegador. Si acabas de entrar con Google, es aquí donde se pierde.'}
-              error={r.errorSesion}
-            />
-            {r.traeToken && (
-              <Fila
-                titulo="La dirección traía un token de Google"
-                estado={r.sesion ? 'bien' : 'mal'}
-                detalle={r.sesion
-                  ? 'Y se usó correctamente.'
-                  : 'Llegó el token pero no se convirtió en sesión. El fallo está justo aquí.'}
-              />
+      <main>
+        <div className="pg">
+          <HeroeTexto
+            icono={RefreshCw}
+            etiqueta="Revisión técnica"
+            titulo={<>Qué ve la plataforma <em>de tu cuenta</em></>}
+            lead="Si algo falla al entrar, esta página dice en qué punto. Hazle una captura completa y mándala: con eso se sabe exactamente qué arreglar. No se muestra ninguna contraseña."
+            acciones={(
+              <>
+                <button type="button" onClick={revisar} disabled={revisando} className="bt p">
+                  {revisando ? 'Revisando…' : 'Volver a revisar'}
+                  <i aria-hidden="true">{revisando ? <RefreshCw className="i animate-spin" /> : <ArrowRight className="i" />}</i>
+                </button>
+                <Boton to="/cuenta" tono="s">Volver a intentar entrar</Boton>
+              </>
             )}
-            {r.tablas.map(({ tabla, error }) => {
-              // Sin sesión, las tablas del espacio profesional TIENEN que
-              // negarse: a los visitantes se les quitó el permiso a
-              // propósito. Pintarlo de rojo mandaría a perseguir un fallo
-              // que no existe, así que solo cuenta cuando hay sesión.
-              const delEspacio = TABLAS_DEL_ESPACIO.includes(tabla);
-              const esperado = delEspacio && !r.sesion && error?.codigo === '42501';
-              return (
-                <Fila
-                  key={tabla}
-                  titulo={tabla === 'profiles' ? 'Tu perfil de cuenta' : `Espacio profesional · ${tabla}`}
-                  estado={!error ? 'bien' : (esperado || error.codigo === 'PGRST116') ? 'aviso' : 'mal'}
-                  detalle={!error
-                    ? 'Se lee correctamente.'
-                    : esperado
-                      ? 'Sin sesión no se puede leer, y así debe ser. Entra y vuelve a revisar.'
-                      : 'No se pudo leer.'}
-                  error={esperado ? null : error}
-                />
-              );
-            })}
-            <Fila
-              titulo="Aula virtual"
-              estado={r.puente?.estado === 200 ? 'bien' : r.sesion ? 'mal' : 'aviso'}
-              detalle={r.puente?.estado === 200
-                ? 'El aula te reconoce.'
-                : r.puente?.estado === 0
-                  ? 'No se pudo contactar con el servidor del aula.'
-                  : `El aula respondió ${r.puente?.estado}. Sin sesión esto es normal; con sesión, es el fallo.`}
-            />
-          </ul>
-        )}
+          />
+        </div>
 
-        <p className="mt-8 text-sm text-edvanta-muted">
-          <Link to="/cuenta" className="font-bold text-edvanta-blue underline underline-offset-2">
-            Volver a intentar entrar
-          </Link>
-        </p>
+        <div className="in-sec">
+          <div className="in-wrap">
+            <h2 className="cat-oculto">Resultado de la revisión</h2>
+            <p className="cat-oculto" role="status">{revisando ? 'Revisando' : 'Revisión terminada'}</p>
+            {r && (
+              <ul className="cat-rev">
+                <Fila
+                  titulo="Conexión con el sistema de cuentas"
+                  estado={r.configurado ? 'bien' : 'mal'}
+                  detalle={r.configurado ? 'Configurada.' : 'NO configurada: faltan las claves en el servidor. Nadie puede entrar.'}
+                />
+                <Fila
+                  titulo="¿Has entrado?"
+                  estado={r.sesion ? 'bien' : 'mal'}
+                  detalle={r.sesion
+                    ? `Sí: ${r.sesion.correo} · entraste con ${r.sesion.entroCon} · cuenta creada el ${r.sesion.creada}`
+                    : 'No hay sesión en este navegador. Si acabas de entrar con Google, es aquí donde se pierde.'}
+                  error={r.errorSesion}
+                />
+                {r.traeToken && (
+                  <Fila
+                    titulo="La dirección traía un token de Google"
+                    estado={r.sesion ? 'bien' : 'mal'}
+                    detalle={r.sesion
+                      ? 'Y se usó correctamente.'
+                      : 'Llegó el token pero no se convirtió en sesión. El fallo está justo aquí.'}
+                  />
+                )}
+                {r.tablas.map(({ tabla, error }) => {
+                  // Sin sesión, las tablas del espacio profesional TIENEN que
+                  // negarse: a los visitantes se les quitó el permiso a
+                  // propósito. Pintarlo de rojo mandaría a perseguir un fallo
+                  // que no existe, así que solo cuenta cuando hay sesión.
+                  const delEspacio = TABLAS_DEL_ESPACIO.includes(tabla);
+                  const esperado = delEspacio && !r.sesion && error?.codigo === '42501';
+                  return (
+                    <Fila
+                      key={tabla}
+                      titulo={tabla === 'profiles' ? 'Tu perfil de cuenta' : `Espacio profesional · ${tabla}`}
+                      estado={!error ? 'bien' : (esperado || error.codigo === 'PGRST116') ? 'aviso' : 'mal'}
+                      detalle={!error
+                        ? 'Se lee correctamente.'
+                        : esperado
+                          ? 'Sin sesión no se puede leer, y así debe ser. Entra y vuelve a revisar.'
+                          : 'No se pudo leer.'}
+                      error={esperado ? null : error}
+                    />
+                  );
+                })}
+                <Fila
+                  titulo="Aula virtual"
+                  estado={r.puente?.estado === 200 ? 'bien' : r.sesion ? 'mal' : 'aviso'}
+                  detalle={r.puente?.estado === 200
+                    ? 'El aula te reconoce.'
+                    : !r.puente
+                      ? 'No se revisó, porque falta la conexión con el sistema de cuentas.'
+                      : r.puente.estado === 0
+                        ? 'No se pudo contactar con el servidor del aula.'
+                        : `El aula respondió ${r.puente.estado}. Sin sesión esto es normal; con sesión, es el fallo.`}
+                />
+              </ul>
+            )}
+          </div>
+        </div>
       </main>
       <SiteFooter />
     </div>

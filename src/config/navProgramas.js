@@ -5,7 +5,7 @@
  *  Feliz Sin Tiroides (pacientes) y AtenFarmaClinic (químicos
  *  farmacéuticos clínicos) llevan el encabezado y el pie de Edvanta,
  *  y entre el encabezado y la página, una barra con su nombre y sus
- *  secciones (components/edvanta/BarraDePrograma.jsx). Aquí están esas
+ *  secciones (components/edvanta/programa.jsx). Aquí están esas
  *  secciones, los contactos y los avisos de cada programa.
  * ============================================================
  */
@@ -61,22 +61,20 @@ export const PROGRAMA_V360PRO = {
   inicio: '/vida-360-pro',
   enlaces: [
     { label: 'Inicio', to: '/vida-360-pro' },
-    { label: 'Plataforma', to: '/vida-360-pro#v360p-plataforma' },
-    { label: 'Disciplinas', to: '/vida-360-pro#v360p-disciplinas' },
     { label: 'Herramientas', to: '/vida-360-pro#v360p-herramientas' },
+    { label: 'Cómo funciona', to: '/vida-360-pro#v360p-plataforma' },
     { label: 'Casos', to: '/vida-360-pro#v360p-casos' },
     { label: 'Planes', to: '/vida-360-pro#v360p-planes' },
   ],
-  accion: { label: 'Entrar al workspace', to: '/vida-360-pro/workspace' },
+  accion: { label: 'Entrar al espacio', to: '/vida-360-pro/workspace' },
   pie: {
-    texto: 'Plataforma profesional multidisciplinaria para la atención integral de la salud tiroidea. Parte del ecosistema Feliz Sin Tiroides y Edvanta.',
+    texto: 'Espacio de práctica para equipos de salud que acompañan a personas con condiciones tiroideas. Parte de Feliz Sin Tiroides y Edvanta.',
     whatsapp: 'Hola, tengo una consulta sobre Vida 360 Pro.',
     correo: EMAIL,
     linkedin: LINKEDIN_URL,
     enlaces: [
-      { label: 'Plataforma', to: '/vida-360-pro#v360p-plataforma' },
-      { label: 'Disciplinas', to: '/vida-360-pro#v360p-disciplinas' },
       { label: 'Herramientas', to: '/vida-360-pro#v360p-herramientas' },
+      { label: 'Cómo funciona', to: '/vida-360-pro#v360p-plataforma' },
       { label: 'Casos', to: '/vida-360-pro#v360p-casos' },
       { label: 'Planes', to: '/vida-360-pro#v360p-planes' },
       { label: 'Workspace', to: '/vida-360-pro/workspace' },
@@ -98,10 +96,10 @@ export const PROGRAMA_AFC = {
     { label: 'Inicio', to: '/atenfarmaclinic' },
     { label: 'Herramientas', to: '/atenfarmaclinic#herramientas' },
     { label: 'Casos clínicos', to: '/atenfarmaclinic#casos' },
-    { label: 'Biblioteca', to: '/atenfarmaclinic#biblioteca' },
-    { label: 'Formación', to: '/atenfarmaclinic#formacion' },
-    { label: 'Instituciones', to: '/atenfarmaclinic#instituciones' },
     { label: 'Metodología', to: '/atenfarmaclinic#metodologia' },
+    { label: 'Formación', to: '/atenfarmaclinic#formacion' },
+    { label: 'Kits', to: '/atenfarmaclinic#biblioteca' },
+    { label: 'Instituciones', to: '/atenfarmaclinic#instituciones' },
   ],
   accion: { label: 'Probar las herramientas', to: '/atenfarmaclinic/workspace' },
   pie: {
@@ -112,7 +110,7 @@ export const PROGRAMA_AFC = {
     enlaces: [
       { label: 'Herramientas', to: '/atenfarmaclinic#herramientas' },
       { label: 'Casos clínicos', to: '/atenfarmaclinic#casos' },
-      { label: 'Biblioteca', to: '/atenfarmaclinic#biblioteca' },
+      { label: 'Kits', to: '/atenfarmaclinic#biblioteca' },
       { label: 'Formación', to: '/atenfarmaclinic#formacion' },
       { label: 'Instituciones', to: '/atenfarmaclinic#instituciones' },
       { label: 'Metodología', to: '/atenfarmaclinic#metodologia' },

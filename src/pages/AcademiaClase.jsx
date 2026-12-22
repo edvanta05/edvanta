@@ -206,7 +206,7 @@ export default function AcademiaClase() {
             </nav>
             <section className="grid grid-cols-1 overflow-hidden rounded-lg border border-edvanta-border bg-white lg:grid-cols-[1.15fr_0.85fr]" aria-labelledby="access-title">
               <div className="p-7 sm:p-10">
-                <p className="text-xs font-bold uppercase text-edvanta-tealdark">Aula privada</p>
+                <p className="text-xs font-semibold text-edvanta-tealdark">Aula privada</p>
                 <h1 id="access-title" className="mt-3 text-3xl font-semibold leading-tight text-edvanta-deep sm:text-4xl">Crea tu cuenta para entrar a esta clase</h1>
                 <p className="mt-4 max-w-xl text-base leading-7 text-edvanta-muted">
                   El acceso es gratuito. Tu cuenta guarda el avance, las actividades y la conversación de cada clase en un solo lugar.
@@ -226,7 +226,7 @@ export default function AcademiaClase() {
                 <button
                   type="button"
                   onClick={() => setLoginOpen(true)}
-                  className="mt-8 inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-edvanta-blue px-6 text-sm font-semibold text-white hover:bg-edvanta-bluedark"
+                  className="mt-8 inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-edvanta-tealdark px-6 text-sm font-semibold text-white hover:bg-edvanta-deep"
                 >
                   <Icon name="lock" className="h-5 w-5" /> Registrarme o iniciar sesión
                 </button>
@@ -235,7 +235,7 @@ export default function AcademiaClase() {
               <div className="flex min-h-72 items-center justify-center bg-[#F0FAF9] p-7 sm:p-10">
                 <div className="w-full max-w-sm">
                   <span className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-white text-edvanta-tealdark shadow-sm"><Icon name="book" className="h-6 w-6" /></span>
-                  <p className="mt-5 text-xs font-bold uppercase text-edvanta-tealdark">Clase seleccionada</p>
+                  <p className="mt-5 text-xs font-semibold text-edvanta-tealdark">Clase seleccionada</p>
                   <h2 className="mt-2 text-2xl font-semibold leading-tight text-edvanta-deep">{lesson.title}</h2>
                   <p className="mt-4 text-sm leading-6 text-edvanta-muted">Tu aprendizaje queda asociado a tu perfil y puedes continuar desde cualquier dispositivo.</p>
                 </div>
@@ -298,14 +298,14 @@ export default function AcademiaClase() {
               <section className="rounded-lg border border-edvanta-border bg-white p-5 sm:p-6" aria-labelledby="lesson-title">
                 <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-start">
                   <div className="min-w-0">
-                    <p className="mb-2 text-xs font-bold uppercase tracking-[0.12em] text-edvanta-tealdark">Clase {currentIndex + 1} de {lessons.length}</p>
+                    <p className="mb-2 text-xs font-semibold text-edvanta-tealdark">Clase {currentIndex + 1} de {lessons.length}</p>
                     <h1 id="lesson-title" className="text-2xl font-semibold leading-tight text-edvanta-deep">{lesson.title}</h1>
                     {lesson.description && <p className="mt-3 max-w-3xl text-sm leading-6 text-edvanta-muted">{lesson.description}</p>}
                   </div>
                   <button
                     type="button"
                     onClick={toggleLessonLike}
-                    className={`inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-md border px-4 text-sm font-semibold ${engagement.viewer_liked ? 'border-edvanta-blue bg-edvanta-lilac text-edvanta-blue' : 'border-edvanta-border bg-white text-edvanta-muted hover:border-edvanta-violet'}`}
+                    className={`inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-full border px-4 text-sm font-semibold ${engagement.viewer_liked ? 'border-edvanta-blue bg-edvanta-lilac text-edvanta-blue' : 'border-edvanta-border bg-white text-edvanta-muted hover:border-edvanta-violet'}`}
                     aria-pressed={engagement.viewer_liked}
                   >
                     <Icon name="thumbsUp" className="h-5 w-5" /> Me gusta {engagement.like_count || 0}
@@ -330,16 +330,16 @@ export default function AcademiaClase() {
                   type="button"
                   onClick={markComplete}
                   disabled={isCompleted}
-                  className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-5 text-sm font-semibold ${isCompleted ? 'border border-emerald-200 bg-emerald-50 text-emerald-700' : 'bg-edvanta-tealdark text-white hover:bg-[#0B6670]'}`}
+                  className={`inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-5 text-sm font-semibold ${isCompleted ? 'border border-emerald-200 bg-emerald-50 text-emerald-700' : 'bg-edvanta-tealdark text-white hover:bg-[#0B6670]'}`}
                 >
                   <Icon name={isCompleted ? 'checkCircle' : 'check'} className="h-5 w-5" /> {isCompleted ? 'Clase completada' : 'Marcar como completada'}
                 </button>
                 <div className="grid grid-cols-2 gap-2">
                   {previousLesson ? (
-                    <Link to={`/academia/curso/${slug}/clase/${previousLesson.id}`} className="inline-flex min-h-11 items-center justify-center rounded-md border border-edvanta-border bg-white px-4 text-sm font-semibold text-edvanta-muted hover:border-edvanta-violet">Anterior</Link>
+                    <Link to={`/academia/curso/${slug}/clase/${previousLesson.id}`} className="inline-flex min-h-11 items-center justify-center rounded-full border border-edvanta-border bg-white px-4 text-sm font-semibold text-edvanta-muted hover:border-edvanta-violet">Anterior</Link>
                   ) : <span />}
                   {nextLesson && (
-                    <Link to={`/academia/curso/${slug}/clase/${nextLesson.id}`} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-edvanta-blue px-4 text-sm font-semibold text-white hover:bg-edvanta-bluedark">Siguiente <Icon name="arrowRight" className="h-4 w-4" /></Link>
+                    <Link to={`/academia/curso/${slug}/clase/${nextLesson.id}`} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-edvanta-tealdark px-4 text-sm font-semibold text-white hover:bg-edvanta-deep">Siguiente <Icon name="arrowRight" className="h-4 w-4" /></Link>
                   )}
                 </div>
               </div>
@@ -372,13 +372,13 @@ export default function AcademiaClase() {
                     />
                     <div className="mt-2 flex items-center justify-between gap-3">
                       <span className="text-xs text-edvanta-subtle">{commentText.length}/1500</span>
-                      <button type="submit" disabled={submitting || !commentText.trim()} className="inline-flex min-h-11 items-center gap-2 rounded-md bg-edvanta-blue px-5 text-sm font-semibold text-white disabled:cursor-not-allowed disabled:opacity-50">
+                      <button type="submit" disabled={submitting || !commentText.trim()} className="inline-flex min-h-11 items-center gap-2 rounded-full bg-edvanta-tealdark px-5 text-sm font-semibold text-white hover:bg-edvanta-deep disabled:cursor-not-allowed disabled:opacity-50">
                         <Icon name="message" className="h-4 w-4" /> {submitting ? 'Publicando...' : replyTo ? 'Publicar respuesta' : 'Publicar comentario'}
                       </button>
                     </div>
                   </form>
                 ) : (
-                  <button type="button" onClick={() => setLoginOpen(true)} className="mb-6 flex min-h-11 w-full items-center justify-center gap-2 rounded-md border border-edvanta-border bg-edvanta-bg px-4 text-sm font-semibold text-edvanta-blue">
+                  <button type="button" onClick={() => setLoginOpen(true)} className="mb-6 flex min-h-11 w-full items-center justify-center gap-2 rounded-full border border-edvanta-border bg-edvanta-bg px-4 text-sm font-semibold text-edvanta-blue">
                     <Icon name="lock" className="h-4 w-4" /> Inicia sesión para participar
                   </button>
                 )}
@@ -444,7 +444,7 @@ export default function AcademiaClase() {
                     if (!moduleLessons.length) return null;
                     return (
                       <div key={module.id} className="border-b border-edvanta-border last:border-0">
-                        <p className="bg-edvanta-bg px-4 py-2 text-xs font-bold uppercase tracking-[0.08em] text-edvanta-muted">{module.title}</p>
+                        <p className="bg-edvanta-bg px-4 py-2 text-xs font-semibold text-edvanta-muted">{module.title}</p>
                         {moduleLessons.map((item) => {
                           const active = String(item.id) === lessonKey;
                           return (

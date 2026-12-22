@@ -285,7 +285,7 @@
 .ed-wa-flotante {
   position: fixed; right: 1rem; bottom: 1rem; z-index: 55;
   display: inline-flex; align-items: center; gap: .55rem;
-  height: 56px; padding: 0 1.1rem 0 1rem; border-radius: 999px;
+  justify-content: center; width: 56px; height: 56px; padding: 0; border-radius: 999px;
   background: #25D366; color: #052E28; font-weight: 600; font-size: .95rem;
   box-shadow: 0 16px 34px -14px rgba(18, 140, 126, 0.85);
   animation: edWaEntra .45s cubic-bezier(.2, .8, .2, 1) both;
@@ -296,10 +296,8 @@
   content: ''; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
   box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.55); animation: edWaPulso 2.6s ease-out 1.2s 3;
 }
-@media (max-width: 639px) {
-  .ed-wa-flotante { width: 56px; padding: 0; justify-content: center; }
-  .ed-wa-flotante__texto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-}
+/* Solo el ícono: con texto tapaba botones de la página. */
+.ed-wa-flotante__texto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 /* Sobre las barras fijas del celular (ficha de curso, editor de hoja de vida). */
 body:has(.ed-barra-movil) .ed-wa-flotante { bottom: 5.5rem; }
 @media (min-width: 1024px) { body:has(.ed-barra-movil) .ed-wa-flotante { bottom: 1rem; } }
@@ -633,10 +631,8 @@ body:has(.ed-barra-movil) .ed-wa-flotante { bottom: 5.5rem; }
 @keyframes edBrillo { 0%, 60% { transform: translateX(-130%); } 100% { transform: translateX(130%); } }
 
 .ed-franja-promo {
-  background: linear-gradient(90deg, #B42318, #D93A22, #5E51A8, #3A2F8A, #D93A22, #B42318);
-  background-size: 300% 100%; animation: edFluir 14s linear infinite;
+  background: linear-gradient(100deg, #1f666c, #443e6e);
 }
-@keyframes edFluir { from { background-position: 0% 50%; } to { background-position: 300% 50%; } }
 
 .ed-reloj {
   display: inline-flex; flex-direction: column; align-items: center; min-width: 54px; padding: 6px 8px 5px;
@@ -708,7 +704,7 @@ body:has(.ed-barra-movil) .ed-wa-flotante { bottom: 5.5rem; }
 .ed-dolor:nth-child(3) { background: linear-gradient(180deg, #FFFFFF, #FFE8E2); }
 
 @media (prefers-reduced-motion: reduce) {
-  .ed-btn--promo::after, .ed-franja-promo, .ed-insignia-promo, .ed-sello, .ed-vivo::before, .ed-vivo::after, .ed-marquesina__pista { animation: none; }
+  .ed-btn--promo::after, .ed-insignia-promo, .ed-sello, .ed-vivo::before, .ed-vivo::after, .ed-marquesina__pista { animation: none; }
   .js-revelar [data-revelar] { opacity: 1; transform: none; transition: none; }
 }
 

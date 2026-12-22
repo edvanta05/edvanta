@@ -1,5 +1,6 @@
 const academyImage = name => `/images/academia/${name}?v=20260804`;
-const ebookLink = id => `/feliz-sin-tiroides#fst-product-${id}`;
+// Los ebooks se muestran todos en una sola sección de la portada del programa.
+const ebookLink = () => '/feliz-sin-tiroides#ebooks';
 
 export const academyEbooks = {
   'fst-coleccion-sana': {

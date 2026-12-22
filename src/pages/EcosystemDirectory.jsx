@@ -1,8 +1,17 @@
-import { useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight, Award, Building2, CalendarDays, ExternalLink, FlaskConical, MapPin, RefreshCw, SearchCheck, Wifi } from 'lucide-react';
-import SiteHeader from '../components/edvanta/SiteHeader';
-import SiteFooter from '../components/edvanta/SiteFooter';
+/**
+ * ============================================================
+ *  EcosystemDirectory.jsx — /oportunidades, /proyectos,
+ *  /certificaciones y /empresas
+ *
+ *  Listas que vienen de la API y que solo muestran lo publicado y
+ *  verificado. Cada una carga, falla o queda vacía con una salida.
+ * ============================================================
+ */
+
+import { useEffect, useState } from 'react';
+import { Award, Building2, FlaskConical, SearchCheck } from 'lucide-react';
+import { HeroeFoto } from '../components/edvanta/instituciones';
+import { FOTOS_RECURSOS, Lista, Pagina, Pestanas, Pg, SinResultados } from '../components/edvanta/biblioteca';
 import { apiUrl } from '../config/api';
 import { updatePageSeo } from '../utils/seo';
 
@@ -14,6 +23,9 @@ const configs = {
     title: 'Encuentra oportunidades con contexto y fuente verificable',
     description: 'Empleo, prácticas, investigación, becas, eventos y retos conectados con carreras y competencias farmacéuticas.',
     icon: SearchCheck,
+    resalta: 'contexto y fuente verificable',
+    foto: ['empleo', 'Una mujer sostiene una carpeta junto a un portátil'],
+    lista: 'Convocatorias publicadas',
     emptyTitle: 'Aún no hay oportunidades verificadas publicadas',
     emptyText: 'Solo mostraremos convocatorias con fuente, enlace de aplicación y fecha de verificación. Mientras tanto, fortalece tu perfil y define tu carrera objetivo.',
     action: ['Explorar carreras', '/carreras'],
@@ -25,6 +37,9 @@ const configs = {
     title: 'Conoce organizaciones relacionadas con el sector farmacéutico',
     description: 'Perfiles empresariales verificados para comprender sectores, presencia regional y oportunidades publicadas.',
     icon: Building2,
+    resalta: 'sector farmacéutico',
+    foto: ['comunidad-colegas', 'Tres colegas miran un teléfono'],
+    lista: 'Organizaciones',
     emptyTitle: 'Estamos preparando el directorio verificado',
     emptyText: 'Las empresas aparecerán cuando su identidad, sitio oficial y sector hayan sido revisados. No publicamos perfiles empresariales simulados.',
     action: ['Ver oportunidades', '/oportunidades'],
@@ -36,6 +51,9 @@ const configs = {
     title: 'Construye evidencia con proyectos claramente identificados',
     description: 'Proyectos educativos, de investigación, innovación y retos que declaran su alcance y las competencias que permiten practicar.',
     icon: FlaskConical,
+    resalta: 'proyectos claramente identificados',
+    foto: ['comunidad', 'Cuatro colegas conversan en una sala'],
+    lista: 'Proyectos abiertos',
     emptyTitle: 'Aún no hay proyectos verificados abiertos',
     emptyText: 'Los proyectos deberán indicar si son ejercicios educativos o experiencia real. Esa diferencia nunca quedará implícita.',
     action: ['Explorar rutas', '/rutas'],
@@ -47,6 +65,9 @@ const configs = {
     title: 'Evalúa certificaciones antes de invertir tiempo y dinero',
     description: 'Información editorial sobre proveedor, alcance, nivel y relación con carreras o competencias específicas.',
     icon: Award,
+    resalta: 'invertir tiempo y dinero',
+    foto: ['webinars', 'Una mujer con micrófono habla frente a su portátil'],
+    lista: 'Certificaciones',
     emptyTitle: 'No hay certificaciones verificadas publicadas',
     emptyText: 'Antes de recomendar una credencial revisaremos el emisor, el enlace oficial y su utilidad profesional. Los cursos disponibles siguen en el catálogo.',
     action: ['Comparar cursos', '/cursos'],
@@ -59,17 +80,38 @@ const typeLabels = {
   practice: 'Práctica educativa', startup: 'Emprendimiento', industry: 'Industria', innovation: 'Innovación',
 };
 
-function DirectoryCard({ kind, item }) {
+const FILTROS = {
+  opportunities: [['all', 'Todas'], ['job', 'Empleo'], ['internship', 'Prácticas'], ['research', 'Investigación'], ['scholarship', 'Becas'], ['event', 'Eventos']],
+  projects: [['all', 'Todos'], ['practice', 'Práctica'], ['research', 'Investigación'], ['innovation', 'Innovación'], ['challenge', 'Retos']],
+};
+
+const tipoDe = (item) => item.opportunity_type || item.project_type;
+const junta = (...datos) => datos.filter(Boolean).join(' · ');
+
+/** Cada tipo de ficha, llevado a la misma fila. */
+function aFila(kind, item) {
+  const clave = item.id || item.slug;
   if (kind === 'companies') {
-    return <article className="flex min-h-56 flex-col ds-card p-5 shadow-sm"><div className="flex items-start justify-between gap-3"><span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-edvanta-mint text-edvanta-tealdark"><Building2 className="h-5 w-5" /></span><span className="text-xs font-bold text-edvanta-tealdark">Verificada</span></div><h2 className="mt-5 text-xl font-bold text-edvanta-deep">{item.name}</h2><p className="mt-2 flex-1 text-sm leading-6 text-edvanta-muted">{item.description}</p><div className="mt-4 flex flex-wrap gap-3 text-xs font-semibold text-edvanta-subtle">{item.industry?.name && <span>{item.industry.name}</span>}{item.country?.name && <span>{item.country.name}</span>}</div>{item.website_url && <a href={item.website_url} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-edvanta-tealdark">Sitio oficial <ExternalLink className="h-4 w-4" /></a>}</article>;
+    return { clave, href: item.website_url, titulo: item.name, dato: junta(item.industry?.name, item.country?.name, item.website_url && 'Sitio oficial'), desc: item.description };
   }
-
   if (kind === 'certifications') {
-    return <article className="flex min-h-56 flex-col ds-card p-5 shadow-sm"><Award className="h-6 w-6 text-indigo-700" /><p className="mt-4 text-xs font-bold uppercase text-edvanta-tealdark">{item.provider_name || 'Entidad certificadora'}</p><h2 className="mt-2 text-xl font-bold text-edvanta-deep">{item.name}</h2><p className="mt-2 flex-1 text-sm leading-6 text-edvanta-muted">{item.summary}</p>{item.editorial_note && <p className="mt-4 border-l-2 border-indigo-400 pl-3 text-xs leading-5 text-edvanta-muted">{item.editorial_note}</p>}{item.official_url && <a href={item.official_url} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-edvanta-tealdark">Fuente oficial <ExternalLink className="h-4 w-4" /></a>}</article>;
+    return { clave, href: item.official_url, titulo: item.name, dato: junta(item.provider_name || 'Entidad certificadora', item.official_url && 'Fuente oficial'), desc: item.summary, nota: item.editorial_note };
   }
-
-  const organization = item.company?.name || item.organization_name || item.company_name;
-  return <article className="flex min-h-64 flex-col ds-card p-5 shadow-sm"><div className="flex flex-wrap items-center justify-between gap-3"><span className="text-xs font-bold uppercase text-edvanta-tealdark">{typeLabels[item.opportunity_type || item.project_type] || item.opportunity_type || item.project_type}</span>{item.verified_at && <span className="text-xs font-semibold text-edvanta-subtle">Verificada</span>}</div><h2 className="mt-3 text-xl font-bold text-edvanta-deep">{item.title}</h2>{organization && <p className="mt-2 text-sm font-bold text-edvanta-muted">{organization}</p>}<p className="mt-3 flex-1 text-sm leading-6 text-edvanta-muted">{item.description}</p><div className="mt-4 flex flex-wrap gap-3 text-xs font-semibold text-edvanta-subtle">{item.country?.name && <span className="inline-flex items-center gap-1"><MapPin className="h-3.5 w-3.5" />{item.city ? `${item.city}, ` : ''}{item.country.name}</span>}{(item.remote_type === 'remote' || item.remote) && <span className="inline-flex items-center gap-1"><Wifi className="h-3.5 w-3.5" />Remoto</span>}{item.deadline && <span className="inline-flex items-center gap-1"><CalendarDays className="h-3.5 w-3.5" />Hasta {new Date(item.deadline).toLocaleDateString('es-CO')}</span>}</div>{item.educational_disclosure && <p className="mt-4 rounded-lg bg-indigo-50 p-3 text-xs font-semibold text-indigo-900">Proyecto educativo o práctico. No equivale a experiencia laboral.</p>}{(item.application_url) && <a href={item.application_url} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-edvanta-tealdark">Ver convocatoria <ExternalLink className="h-4 w-4" /></a>}</article>;
+  const lugar = item.country?.name && `${item.city ? `${item.city}, ` : ''}${item.country.name}`;
+  return {
+    clave,
+    href: item.application_url,
+    titulo: item.title,
+    dato: junta(
+      typeLabels[tipoDe(item)] || tipoDe(item),
+      item.company?.name || item.organization_name || item.company_name,
+      lugar,
+      (item.remote_type === 'remote' || item.remote) && 'Remoto',
+      item.deadline && `Hasta el ${new Date(item.deadline).toLocaleDateString('es-CO')}`,
+    ),
+    desc: item.description,
+    nota: item.educational_disclosure && 'Proyecto educativo o práctico. No equivale a experiencia laboral.',
+  };
 }
 
 export default function EcosystemDirectory({ kind }) {
@@ -100,8 +142,55 @@ export default function EcosystemDirectory({ kind }) {
     return () => controller.abort();
   }, [config.endpoint, reload]);
 
-  const visibleItems = useMemo(() => filter === 'all' ? items : items.filter(item => (item.opportunity_type || item.project_type) === filter), [items, filter]);
-  const filters = kind === 'opportunities' ? [['all', 'Todas'], ['job', 'Empleo'], ['internship', 'Prácticas'], ['research', 'Investigación'], ['scholarship', 'Becas'], ['event', 'Eventos']] : kind === 'projects' ? [['all', 'Todos'], ['practice', 'Práctica'], ['research', 'Investigación'], ['innovation', 'Innovación'], ['challenge', 'Retos']] : [];
 
-  return <><SiteHeader /><main className="min-h-screen bg-edvanta-bg"><section className="relative overflow-hidden border-b border-edvanta-border"><div className="ed-backdrop" aria-hidden="true" /><div className="ed-grid" aria-hidden="true" /><div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16"><div className="flex max-w-4xl items-start gap-4"><span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-edvanta-mint text-edvanta-tealdark"><Icon className="h-6 w-6" /></span><div><p className="ed-eyebrow">{config.eyebrow}</p><h1 className="mt-3 text-4xl font-extrabold leading-[1.08] tracking-[-0.03em] text-edvanta-blue sm:text-5xl">{config.title}</h1><p className="mt-5 max-w-3xl text-lg leading-8 text-edvanta-muted">{config.description}</p></div></div></div></section>{filters.length > 0 && <div className="border-b border-edvanta-border bg-edvanta-bg"><div className="mx-auto flex max-w-7xl gap-2 overflow-x-auto px-4 py-4 sm:px-6 lg:px-8">{filters.map(([value,label]) => <button key={value} type="button" onClick={() => setFilter(value)} className={`min-h-10 shrink-0 rounded-full border px-4 text-sm font-bold ${filter === value ? 'border-edvanta-teal bg-white text-edvanta-tealdark' : 'border-transparent text-edvanta-muted'}`}>{label}</button>)}</div></div>}<section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">{loading ? <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">{Array.from({length:6}).map((_,i)=><div key={i} className="h-64 animate-pulse ds-card" />)}</div> : error ? <div className="ds-card px-6 py-16 text-center"><RefreshCw className="mx-auto h-9 w-9 text-edvanta-tealdark" /><h2 className="mt-4 text-xl font-bold text-edvanta-deep">No pudimos cargar el directorio</h2><p className="mt-2 text-sm text-edvanta-muted">{error}</p><button type="button" onClick={() => setReload(value => value + 1)} className="ed-btn ed-btn--primary mt-5">Reintentar</button></div> : visibleItems.length ? <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">{visibleItems.map(item => <DirectoryCard key={item.id || item.slug} kind={kind} item={item} />)}</div> : <div className="ds-card px-6 py-16 text-center"><Icon className="mx-auto h-10 w-10 text-edvanta-tealdark" /><h2 className="mt-5 text-2xl font-bold text-edvanta-deep">{config.emptyTitle}</h2><p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-edvanta-muted">{config.emptyText}</p><Link to={config.action[1]} className="ed-btn ed-btn--primary mt-6">{config.action[0]} <ArrowRight className="h-4 w-4" /></Link></div>}</section></main><SiteFooter /></>;
+  const filtros = (FILTROS[kind] || [])
+    .map(([id, label]) => ({ id, label, total: id === 'all' ? items.length : items.filter((x) => tipoDe(x) === id).length }))
+    .filter((f) => f.id === 'all' || f.total > 0);
+  const visibles = filter === 'all' ? items : items.filter((x) => tipoDe(x) === filter);
+  const [foto, alt] = config.foto;
+
+  return (
+    <Pagina>
+      <Pg>
+        <div className="bp-corto">
+          <HeroeFoto
+            angosto
+            carpeta={FOTOS_RECURSOS}
+            foto={foto}
+            alt={alt}
+            migas={[{ label: 'Inicio', to: '/' }, { label: config.eyebrow }]}
+            icono={Icon}
+            etiqueta={config.eyebrow}
+            titulo={<>{config.title.replace(config.resalta, '')}<em>{config.resalta}</em></>}
+            talla="sm"
+            lead={config.description}
+          />
+        </div>
+
+        <section className="s2 dr3 bp-entero" id="lista">
+          <div className="wrap">
+            <div className="s2h"><h2>{config.lista}</h2></div>
+            {loading && (
+              <div className="bp-carga" role="status">
+                <span className="bp-fuera">Cargando…</span>
+                {[0, 1, 2, 3].map((i) => <span key={i} aria-hidden="true" />)}
+              </div>
+            )}
+            {!loading && error && (
+              <SinResultados titulo="No pudimos cargar el directorio" texto={error} cta="Reintentar" onClick={() => setReload((v) => v + 1)} />
+            )}
+            {!loading && !error && items.length === 0 && (
+              <SinResultados titulo={config.emptyTitle} texto={config.emptyText} cta={config.action[0]} to={config.action[1]} />
+            )}
+            {!loading && !error && items.length > 0 && (
+              <>
+                {filtros.length > 2 && <Pestanas etiqueta="Filtrar por tipo" activa={filter} onCambio={setFilter} items={filtros} />}
+                <Lista items={visibles.map((x) => aFila(kind, x))} />
+              </>
+            )}
+          </div>
+        </section>
+      </Pg>
+    </Pagina>
+  );
 }

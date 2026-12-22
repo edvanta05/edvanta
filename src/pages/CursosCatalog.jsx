@@ -1,33 +1,36 @@
-import { useEffect, useMemo, useState, useCallback } from 'react';
+/**
+ * /cursos y /cursos/{coursera|udemy|edutin} — El catálogo.
+ *
+ * Primero los cursos que dicta Edvanta, con buscador y filtro por
+ * escuela. Después, en su propia sección y con el aviso de afiliados,
+ * los de otras plataformas: esos filtros se guardan en la dirección
+ * porque las rutas y las competencias enlazan aquí ya filtradas.
+ */
+
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
+import { Award, BookOpenCheck, ChevronDown, ExternalLink, GraduationCap, PlayCircle, Radio } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import CourseCarousel from '../components/CourseCarousel';
 import ExternalCourseCard from '../components/ExternalCourseCard';
+import { Boton, Flecha, HeroeFoto, Titulo } from '../components/edvanta/instituciones';
+import {
+  BotonMas, CargandoTarjetas, HeroeInicio, Lista, NoCargo, Pestanas, SinResultados, TarjetaCurso, contiene, cuantos, useCursos,
+} from '../components/edvanta/piezasCatalogo';
 import { apiUrl } from '../config/api';
 import { updatePageSeo } from '../utils/seo';
 import { META_CURSOS, metaDeCursosDe } from '../lib/seo/titulos';
-import { ArrowRight, BookOpenCheck, CalendarClock, Compass, Lightbulb, TrendingUp } from 'lucide-react';
-import { Btn } from '../components/edvanta/ui';
-import { HeroRuta } from '../components/edvanta/heroes';
-import { escuelaDelArea } from '../data/edvanta/escuelas';
+import { ESCUELAS, cursoEnEscuela, escuelaDelArea } from '../data/edvanta/escuelas';
 import { PRODUCTO_DESTACADO, productoPorSlug } from '../data/edvanta/productos';
 
-// Las áreas con las que se agrupan los cursos propios, en el orden en
-// que se muestran. Cada una se titula con el nombre de su escuela.
-const CATEGORIAS = ['Farmacología', 'Calidad', 'Asuntos Regulatorios'];
-
 const PROVIDER_LABELS = {
-  edutin: 'Edutin',
   coursera: 'Coursera',
   udemy: 'Udemy',
+  edutin: 'Edutin',
 };
 
-const PROVIDER_STYLES = {
-  edutin: 'bg-teal-100 text-teal-800 border-teal-200',
-  coursera: 'bg-blue-100 text-blue-800 border-blue-200',
-  udemy: 'bg-purple-100 text-purple-800 border-purple-200',
-};
+const VISTA_INICIAL = 12;
+const POR_PAGINA = 12;
 
 const PRICE_TYPE_LABELS = {
   free: 'Gratis',
@@ -45,11 +48,28 @@ const LEVEL_LABELS = {
   mixed: 'Mixto',
 };
 
+/**
+ * Reparte los cursos entre escuelas, uno de cada una, para que la primera
+ * vista no sea de un solo tema. Los que no tienen portada van al final.
+ */
+function repartir(cursos) {
+  const grupos = [...new Set(cursos.map((c) => c.area))].map((a) => {
+    const deEsta = cursos.filter((c) => c.area === a);
+    return [...deEsta.filter((c) => c.coverUrl), ...deEsta.filter((c) => !c.coverUrl)];
+  });
+  const largo = Math.max(0, ...grupos.map((g) => g.length));
+  return Array.from({ length: largo }, (_, i) => grupos.map((g) => g[i]).filter(Boolean)).flat();
+}
+
+const IDIOMAS = { Spanish: 'Español', English: 'Inglés' };
+
 export default function CursosCatalog({ defaultProvider = '' }) {
   const [searchParams, setSearchParams] = useSearchParams();
 
   const [courses, setCourses] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [fallo, setFallo] = useState(false);
+  const [intento, setIntento] = useState(0);
   const [pagination, setPagination] = useState({ page: 1, totalPages: 1, total: 0 });
   const [filterOptions, setFilterOptions] = useState({
     providers: [],
@@ -72,36 +92,37 @@ export default function CursosCatalog({ defaultProvider = '' }) {
   const [level, setLevel] = useState(searchParams.get('level') || '');
   const [priceType, setPriceType] = useState(searchParams.get('price_type') || '');
   const [certificate, setCertificate] = useState(searchParams.get('certificate') || '');
+  const buscando = useRef(false);
   const [page, setPage] = useState(parseInt(searchParams.get('page'), 10) || 1);
 
-  useEffect(() => { window.scrollTo(0, 0); }, []);
-
-  // Los cursos que dicta Edvanta encabezan el catálogo general. Antes
-  // esta página solo listaba cursos de otras plataformas, así que la ruta
-  // «Inicio › Cursos › este curso» llevaba a un sitio donde ese curso no
-  // estaba. En las páginas de un proveedor concreto no pintan nada.
-  const [propios, setPropios] = useState([]);
+  // Quien llega desde una ruta o una competencia trae el filtro puesto:
+  // esos filtros son de los cursos de otras plataformas.
+  const llegaFiltrado = useRef(!defaultProvider && ['career', 'skill', 'category', 'area', 'provider', 'page'].some((k) => searchParams.get(k)));
   useEffect(() => {
-    if (defaultProvider) return undefined;
-    let vivo = true;
-    // Solo los profesionales: el curso para pacientes vive en /pacientes.
-    fetch(apiUrl('/api/cursos-edvanta?limit=60&publico=profesionales'))
-      .then((r) => (r.ok ? r.json() : null))
-      .then((j) => {
-        if (!vivo || !j?.data?.length) return;
-        setPropios(j.data.map((c) => ({
-          id: `propio-${c.id}`,
-          title: c.title,
-          description: c.shortDescription,
-          image: c.coverUrl,
-          to: c.to,
-          area: c.area,
-          ctaLabel: 'Ver el curso',
-        })));
-      })
-      .catch(() => {});
-    return () => { vivo = false; };
-  }, [defaultProvider]);
+    if (llegaFiltrado.current) document.getElementById('otras-plataformas')?.scrollIntoView();
+    else window.scrollTo(0, 0);
+  }, []);
+
+  // Los cursos que dicta Edvanta encabezan el catálogo general. En las
+  // páginas de un proveedor concreto no pintan nada.
+  const { cursos: publicados, cargando: cargandoPropios, error: falloPropios, recargar } = useCursos({ activo: !defaultProvider });
+  const propios = useMemo(() => repartir(publicados), [publicados]);
+  const [escuela, setEscuela] = useState('');
+  const [todos, setTodos] = useState(false);
+  const buscados = useMemo(
+    () => propios.filter((c) => contiene([c.title, c.shortDescription, c.category, c.area].join(' '), search)),
+    [propios, search],
+  );
+  const pestanas = useMemo(() => [
+    { id: '', nombre: 'Todas las escuelas', n: buscados.length },
+    ...ESCUELAS.map((e) => ({ id: e.slug, nombre: e.corto, n: buscados.filter((c) => cursoEnEscuela(c, e)).length, hay: propios.some((c) => cursoEnEscuela(c, e)) }))
+      .filter((o) => o.hay),
+  ], [buscados, propios]);
+  const visibles = useMemo(() => {
+    const e = ESCUELAS.find((x) => x.slug === escuela);
+    const pasan = buscados.filter((c) => !e || cursoEnEscuela(c, e));
+    return { total: pasan.length, ids: new Set(pasan.slice(0, todos || search.trim() ? undefined : VISTA_INICIAL).map((c) => c.id)) };
+  }, [buscados, escuela, todos, search]);
 
   const enVivo = productoPorSlug(PRODUCTO_DESTACADO);
 
@@ -145,7 +166,9 @@ export default function CursosCatalog({ defaultProvider = '' }) {
 
   // Fetch courses
   useEffect(() => {
+    let vivo = true;
     setLoading(true);
+    setFallo(false);
     const params = new URLSearchParams();
     if (search) params.set('q', search);
     if (provider) params.set('provider', provider);
@@ -158,19 +181,22 @@ export default function CursosCatalog({ defaultProvider = '' }) {
     if (priceType) params.set('price_type', priceType);
     if (certificate === 'true') params.set('certificate_available', 'true');
     params.set('page', String(page));
-    params.set('limit', '20');
+    params.set('limit', String(POR_PAGINA));
 
-    fetch(apiUrl(`/api/courses?${params.toString()}`))
-      .then(r => r.json())
-      .then(d => {
-        if (d.ok) {
+    // Se espera a que la persona termine de escribir antes de preguntar.
+    const t = setTimeout(() => {
+      fetch(apiUrl(`/api/courses?${params.toString()}`))
+        .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+        .then((d) => {
+          if (!vivo || !d.ok) return;
           setCourses(d.data);
           setPagination(d.pagination);
-        }
-      })
-      .catch(() => {})
-      .finally(() => setLoading(false));
-  }, [search, provider, category, professionalArea, career, skill, language, level, priceType, certificate, page]);
+        })
+        .catch(() => { if (vivo) setFallo(true); })
+        .finally(() => { if (vivo) setLoading(false); });
+    }, buscando.current ? 350 : 0);
+    return () => { vivo = false; clearTimeout(t); };
+  }, [search, provider, category, professionalArea, career, skill, language, level, priceType, certificate, page, intento]);
 
   const handleFilterChange = (setter, key) => (value) => {
     setter(value);
@@ -178,10 +204,17 @@ export default function CursosCatalog({ defaultProvider = '' }) {
     syncUrl({ [key]: value, page: null });
   };
 
-  const handleSearchSubmit = (e) => {
-    e.preventDefault();
+  const buscar = (texto) => {
+    buscando.current = true;
+    setSearch(texto);
     setPage(1);
-    syncUrl({ q: search, page: null });
+    syncUrl({ q: texto, page: null });
+  };
+
+  const irAPagina = (n) => {
+    setPage(n);
+    syncUrl({ page: n > 1 ? String(n) : null });
+    document.getElementById('resultados')?.scrollIntoView();
   };
 
   const clearFilters = () => {
@@ -201,256 +234,176 @@ export default function CursosCatalog({ defaultProvider = '' }) {
 
   const hasFilters = search || (provider && !defaultProvider) || category || professionalArea || career || skill || language || level || priceType || certificate;
 
+  const nombrePlataforma = PROVIDER_LABELS[defaultProvider];
+  const limpiar = <button type="button" onClick={clearFilters}>Quitar los filtros</button>;
+  const masFiltros = Boolean(career || skill || language || certificate);
+  const buscador = {
+    valor: search,
+    onCambio: buscar,
+    nombre: 'q',
+  };
+
+  const otras = (
+    <>
+      <nav aria-label="Cursos por plataforma">
+        <ul className="cat-plat">
+          {!defaultProvider && <li><Link to="/cursos#otras-plataformas" aria-current="true" onClick={clearFilters}>Todas</Link></li>}
+          {defaultProvider && <li><Link to="/cursos">Todos los cursos</Link></li>}
+          {Object.entries(PROVIDER_LABELS).map(([id, nombre]) => (
+            <li key={id}><Link to={`/cursos/${id}`} aria-current={defaultProvider === id ? 'page' : undefined}>{nombre}</Link></li>
+          ))}
+        </ul>
+      </nav>
+      <div className="cat-filtros" role="group" aria-label="Filtrar los cursos de otras plataformas">
+        <Lista etiqueta="Tema" valor={category} onCambio={handleFilterChange(setCategory, 'category')} todas="Todos los temas" opciones={filterOptions.categories.map((c) => [c, c])} />
+        <Lista etiqueta="Nivel" valor={level} onCambio={handleFilterChange(setLevel, 'level')} todas="Todos los niveles" opciones={filterOptions.levels.map((l) => [l, LEVEL_LABELS[l] || l])} />
+        <Lista etiqueta="Acceso" valor={priceType} onCambio={handleFilterChange(setPriceType, 'price_type')} todas="Todos" opciones={filterOptions.price_types.map((p) => [p, PRICE_TYPE_LABELS[p] || p])} />
+        <Lista etiqueta="Idioma" valor={language} onCambio={handleFilterChange(setLanguage, 'language')} todas="Todos los idiomas" opciones={filterOptions.languages.map((l) => [l, IDIOMAS[l] || l])} />
+      </div>
+      <details className="cat-mas-f" open={masFiltros || undefined}>
+        <summary>Más filtros<ChevronDown aria-hidden="true" /></summary>
+        <div className="cat-filtros">
+          <Lista etiqueta="Carrera" valor={career} onCambio={handleFilterChange(setCareer, 'career')} todas="Todas las carreras" opciones={(filterOptions.careers || []).map((i) => [i.slug, i.name])} />
+          <Lista etiqueta="Competencia" valor={skill} onCambio={handleFilterChange(setSkill, 'skill')} todas="Todas las competencias" opciones={(filterOptions.skills || []).map((i) => [i.slug, i.name])} />
+          <Lista etiqueta="Certificado" valor={certificate} onCambio={handleFilterChange(setCertificate, 'certificate')} todas="Con y sin certificado" opciones={[['true', 'Con certificado']]} />
+        </div>
+      </details>
+
+      <div className="cat-linea" id="resultados" style={{ scrollMarginTop: 110 }}>
+        <p role="status">{loading ? 'Buscando cursos' : fallo ? '' : `${cuantos(pagination.total, 'curso', 'cursos')}${search.trim() ? ` con «${search.trim()}»` : ''}`}</p>
+        {hasFilters && limpiar}
+      </div>
+
+      {fallo ? (
+        <div className="cat-caja0" role="alert">
+          <h3>No pudimos cargar los cursos</h3>
+          <p>Revisa tu conexión e inténtalo de nuevo.</p>
+          <button type="button" className="cat-bt" onClick={() => setIntento((n) => n + 1)}>Reintentar</button>
+        </div>
+      ) : loading && !courses.length ? <CargandoTarjetas n={6} /> : courses.length === 0 && !loading ? (
+        <div className="cat-caja0">
+          <h3>No encontramos cursos con esos filtros</h3>
+          <p>Prueba con otra palabra o quita algún filtro.</p>
+          {hasFilters && <button type="button" className="cat-bt" onClick={clearFilters}>Ver todos los cursos</button>}
+        </div>
+      ) : (
+        <div className="cat-ext" aria-busy={loading || undefined}>
+          {courses.map((course) => <ExternalCourseCard key={course.id} course={course} hideProvider={Boolean(defaultProvider)} />)}
+        </div>
+      )}
+
+      {!fallo && pagination.totalPages > 1 && (
+        <nav className="cat-pag" aria-label="Páginas de resultados">
+          <button type="button" onClick={() => irAPagina(Math.max(1, page - 1))} disabled={page === 1}>Anterior</button>
+          <span>Página {pagination.page} de {pagination.totalPages}</span>
+          <button type="button" onClick={() => irAPagina(Math.min(pagination.totalPages, page + 1))} disabled={page >= pagination.totalPages}>Siguiente</button>
+        </nav>
+      )}
+
+      <div className="in-nota">
+        <p><strong>Transparencia de afiliados:</strong> Algunos enlaces de esta página son enlaces de afiliado. Edvanta puede recibir una comisión si realizas una compra, sin costo adicional para ti.</p>
+        <p style={{ marginTop: 8 }}>El curso, el acceso, el precio, el certificado y las condiciones dependen de la plataforma correspondiente (Coursera, Udemy, Edutin). Edvanta no emite certificados de estas plataformas. Los precios en Udemy pueden variar según promociones vigentes.</p>
+      </div>
+    </>
+  );
+
+  if (defaultProvider) {
+    return (
+      <div className="min-h-screen bg-white">
+        <SiteHeader />
+        <main>
+          <div className="pg">
+            <HeroeFoto
+              angosto
+              carpeta="/img/recursos"
+              foto="estudiantes"
+              alt="Tres estudiantes con bata blanca miran juntas una tableta en un corredor con plantas"
+              icono={ExternalLink}
+              etiqueta="Curso de otra plataforma"
+              titulo={<>Cursos de <em>{nombrePlataforma}</em></>}
+              lead={`Explora nuestra selección de cursos de ${nombrePlataforma} en farmacia, calidad, datos, IA, gestión de proyectos y más.`}
+              buscador={{ ...buscador, etiqueta: `Buscar en los cursos de ${nombrePlataforma}`, ejemplo: 'Busca por tema o título', destino: 'lista' }}
+              migas={[{ label: 'Inicio', to: '/' }, { label: 'Cursos', to: '/cursos' }, { label: nombrePlataforma }]}
+            />
+          </div>
+          <section id="lista" className="in-sec">
+            <div className="in-wrap">
+              <Titulo desc={`Los dicta ${nombrePlataforma}, no Edvanta. El acceso, el precio y el certificado dependen de esa plataforma.`}>Elige tu curso</Titulo>
+              {otras}
+            </div>
+          </section>
+        </main>
+        <SiteFooter />
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen bg-white">
       <SiteHeader />
-
       <main>
-        {/* Héroe D: el catálogo como recorrido de aprendizaje. */}
-        <HeroRuta
-          eyebrow={defaultProvider ? PROVIDER_LABELS[defaultProvider] : 'Catálogo de cursos'}
-          title={defaultProvider ? `Cursos de ${PROVIDER_LABELS[defaultProvider]}` : 'Cursos de Edvanta y recomendados'}
-          highlight={defaultProvider ? undefined : 'Cursos de Edvanta'}
-          lead={defaultProvider
-            ? `Explora nuestra selección de cursos de ${PROVIDER_LABELS[defaultProvider]} en farmacia, calidad, datos, IA, gestión de proyectos y más.`
-            : 'Primero, los cursos de Edvanta, ordenados por escuela. Después, cursos de otras plataformas que recomendamos, señalados como tales.'}
-          actions={!defaultProvider && (
-            <>
-              <Btn href="#cursos-edvanta" size="lg" iconRight={ArrowRight}>Ver cursos de Edvanta</Btn>
-              <Btn to="/escuelas" variant="secondary" size="lg">Explorar por escuela</Btn>
-            </>
-          )}
-          steps={[
-            { icon: Compass, title: 'Explora', desc: 'Elige escuela y área' },
-            { icon: BookOpenCheck, title: 'Aprende', desc: 'Video y texto, a tu ritmo' },
-            { icon: Lightbulb, title: 'Aplica', desc: 'Casos de la práctica' },
-            { icon: TrendingUp, title: 'Avanza', desc: 'Rutas y competencias' },
-          ]}
-        />
+        <div className="pg">
+          <HeroeInicio
+            foto="aprende-a-tu-ritmo"
+            alt="Química farmacéutica con bata estudia en su portátil junto a una biblioteca"
+            icono={GraduationCap}
+            etiqueta="Catálogo de cursos"
+            titulo={<>Cursos de Edvanta <em>y recomendados</em></>}
+            lead="Encuentra tu próximo curso de farmacia: primero los de Edvanta, por escuela; después, los de otras plataformas que recomendamos."
+            buscador={{ ...buscador, etiqueta: 'Buscar cursos', ejemplo: 'Busca por tema: diabetes, BPM, INVIMA', destino: 'cursos-edvanta', sugerencias: ['Farmacovigilancia', 'Validación', 'Oratoria'] }}
+            puntos={[{ icono: PlayCircle, texto: 'Primera unidad gratis' }, { icono: Award, texto: 'Certificado verificable' }]}
+            migas={[{ label: 'Inicio', to: '/' }, { label: 'Cursos' }]}
+          />
 
-        {/* El curso en vivo va antes que todo: es lo que abre primero. */}
-        {!defaultProvider && enVivo && (
-          <section className="border-b border-edvanta-border bg-white">
-            <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-6 sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
-              <div>
-                <p className="text-xs font-bold uppercase tracking-[.14em] text-[#B54708]">Curso en vivo · Próxima apertura</p>
-                <p className="mt-1 text-lg font-bold text-edvanta-deep">{enVivo.nombre}</p>
-                <p className="mt-1 flex items-center gap-1.5 text-sm text-edvanta-muted"><CalendarClock className="h-4 w-4" aria-hidden="true" />Para auxiliares y regentes · fecha y valor por confirmar</p>
+          <section className="s2" id="cursos-edvanta">
+            <div className="wrap">
+              <div className="s2h">
+                <h2>Cursos de Edvanta</h2>
+                <Boton to="/escuelas" tono="s">Conocer las escuelas</Boton>
               </div>
-              <Btn to={enVivo.to} iconRight={ArrowRight} className="shrink-0">Ver el curso</Btn>
+              {enVivo && (
+                <Link to={enVivo.to} className="cat-vivo">
+                  <span className="ci"><Radio className="i" aria-hidden="true" /></span>
+                  <span>
+                    <small>Curso en vivo, próxima apertura</small>
+                    <b>{enVivo.nombre}</b>
+                    <em>Para auxiliares y regentes. Fecha y valor por confirmar.</em>
+                  </span>
+                  <Flecha />
+                </Link>
+              )}
+              {cargandoPropios ? <div style={{ marginTop: 40 }}><CargandoTarjetas /></div> : falloPropios ? (
+                <div style={{ marginTop: 40 }}><NoCargo que="los cursos de Edvanta" onReintentar={recargar} /></div>
+              ) : (
+                <>
+                  <Pestanas etiqueta="Filtrar por escuela" opciones={pestanas} activa={escuela} onCambio={(id) => { setEscuela(id); setTodos(false); }} />
+                  <p className={search.trim() || escuela ? 'cat-cta' : 'cat-cta cat-oculto'} role="status">{cuantos(visibles.total, 'curso', 'cursos')}{search.trim() && ` con «${search.trim()}»`}</p>
+                  {visibles.total === 0 && (
+                    <SinResultados que="cursos de Edvanta" busqueda={search.trim()} todo="Ver todos los cursos" onTodo={() => { buscar(''); setEscuela(''); }}>
+                      {!loading && pagination.total > 0 && <a className="cat-bt" href="#otras-plataformas">Ver {cuantos(pagination.total, 'curso', 'cursos')} de otras plataformas</a>}
+                    </SinResultados>
+                  )}
+                  <ul className="cat-gr">
+                    {propios.map((c) => (
+                      <TarjetaCurso key={c.id} curso={c} hidden={!visibles.ids.has(c.id)} etiqueta={escuelaDelArea(c.area)?.corto || c.category} />
+                    ))}
+                  </ul>
+                  {visibles.ids.size < visibles.total && <BotonMas onClick={() => setTodos(true)}>Mostrar los {visibles.total} cursos</BotonMas>}
+                </>
+              )}
             </div>
           </section>
-        )}
+        </div>
 
-        {/* Un carrusel por categoría. Con más de cuarenta cursos propios,
-            una sola fila larguísima no deja orientarse: lo que la persona
-            quiere saber primero es si hay algo de lo suyo. Lo que todavía
-            no tiene categoría va al final, bajo su propio título, en vez
-            de desaparecer. */}
-        {propios.length > 0 && (
-          <section id="cursos-edvanta" className="ds-surface-ice scroll-mt-28 border-b border-edvanta-border">
-            {CATEGORIAS.map((area) => {
-              const deLaCategoria = propios.filter((c) => c.area === area);
-              if (!deLaCategoria.length) return null;
-              return (
-                <CourseCarousel
-                  key={area}
-                  title={escuelaDelArea(area)?.nombre || area}
-                  courses={deLaCategoria}
-                  sectionKey={`catalogo_${area.toLowerCase().replace(/\s+/g, '_')}`}
-                />
-              );
-            })}
-            {propios.some((c) => !CATEGORIAS.includes(c.area)) && (
-              <CourseCarousel
-                title="Otros cursos de Edvanta"
-                courses={propios.filter((c) => !CATEGORIAS.includes(c.area))}
-                sectionKey="catalogo_otros"
-              />
-            )}
-          </section>
-        )}
-
-        {!defaultProvider && (
-          <section id="otras-plataformas" className="scroll-mt-32 bg-white">
-            <div className="mx-auto max-w-7xl px-4 pt-12 sm:px-6 lg:px-8">
-              <p className="text-xs font-bold uppercase tracking-[.14em] text-edvanta-subtle">No son de Edvanta</p>
-              <h2 className="mt-1 text-2xl font-bold text-edvanta-deep md:text-3xl">Cursos recomendados de otras plataformas</h2>
-              <p className="mt-2 max-w-3xl text-sm leading-6 text-edvanta-muted">
-                Coursera, Udemy y Edutin. El acceso, el precio y el certificado dependen de cada plataforma. Algunos enlaces son de afiliado:
-                Edvanta puede recibir una comisión sin costo adicional para ti.
-              </p>
-            </div>
-          </section>
-        )}
-
-        {/* Filters */}
-        <section className="border-b border-edvanta-border bg-white sticky top-16 z-30">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-3">
-            <div className="flex flex-col gap-3">
-              {/* Search bar */}
-              <div className="flex gap-2">
-                <input
-                  type="text"
-                  value={search}
-                  onChange={e => setSearch(e.target.value)}
-                  onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); setPage(1); syncUrl({ q: search, page: null }); } }}
-                  placeholder="Buscar curso por título, categoría, instructor..."
-                  className="flex-1 min-w-0 rounded-xl border border-edvanta-border bg-white px-4 py-2.5 text-sm outline-none focus:border-teal-500 focus:ring-2 focus:ring-teal-100"
-                />
-                <button type="button" onClick={() => { setPage(1); syncUrl({ q: search, page: null }); }}
-                  className="ed-btn ed-btn--teal shrink-0">
-                  Buscar
-                </button>
-              </div>
-
-              {/* Filter grid */}
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2">
-                <select aria-label="Filtrar por categoría" value={category} onChange={e => handleFilterChange(setCategory, 'category')(e.target.value)}
-                  className="text-xs border border-edvanta-border rounded-lg px-3 py-2 bg-white text-edvanta-deep focus:outline-none focus:ring-2 focus:ring-teal-400">
-                  <option value="">Todas las categorías</option>
-                  {filterOptions.categories.map(c => (
-                    <option key={c} value={c}>{c}</option>
-                  ))}
-                </select>
-
-                <select aria-label="Filtrar por carrera" value={career} onChange={e => handleFilterChange(setCareer, 'career')(e.target.value)}
-                  className="text-xs border border-edvanta-border rounded-lg px-3 py-2 bg-white text-edvanta-deep focus:outline-none focus:ring-2 focus:ring-teal-400">
-                  <option value="">Todas las carreras</option>
-                  {(filterOptions.careers || []).map(item => (
-                    <option key={item.slug} value={item.slug}>{item.name}</option>
-                  ))}
-                </select>
-
-                <select aria-label="Filtrar por competencia" value={skill} onChange={e => handleFilterChange(setSkill, 'skill')(e.target.value)}
-                  className="text-xs border border-edvanta-border rounded-lg px-3 py-2 bg-white text-edvanta-deep focus:outline-none focus:ring-2 focus:ring-teal-400">
-                  <option value="">Todas las competencias</option>
-                  {(filterOptions.skills || []).map(item => (
-                    <option key={item.slug} value={item.slug}>{item.name}</option>
-                  ))}
-                </select>
-
-                <select aria-label="Filtrar por idioma" value={language} onChange={e => handleFilterChange(setLanguage, 'language')(e.target.value)}
-                  className="text-xs border border-edvanta-border rounded-lg px-3 py-2 bg-white text-edvanta-deep focus:outline-none focus:ring-2 focus:ring-teal-400">
-                  <option value="">Todos los idiomas</option>
-                  {filterOptions.languages.map(l => (
-                    <option key={l} value={l}>{l}</option>
-                  ))}
-                </select>
-
-                <select aria-label="Filtrar por nivel" value={level} onChange={e => handleFilterChange(setLevel, 'level')(e.target.value)}
-                  className="text-xs border border-edvanta-border rounded-lg px-3 py-2 bg-white text-edvanta-deep focus:outline-none focus:ring-2 focus:ring-teal-400">
-                  <option value="">Todos los niveles</option>
-                  {filterOptions.levels.map(l => (
-                    <option key={l} value={l}>{LEVEL_LABELS[l] || l}</option>
-                  ))}
-                </select>
-
-                <select aria-label="Filtrar por tipo de acceso" value={priceType} onChange={e => handleFilterChange(setPriceType, 'price_type')(e.target.value)}
-                  className="text-xs border border-edvanta-border rounded-lg px-3 py-2 bg-white text-edvanta-deep focus:outline-none focus:ring-2 focus:ring-teal-400">
-                  <option value="">Todos los tipos de acceso</option>
-                  {filterOptions.price_types.map(p => (
-                    <option key={p} value={p}>{PRICE_TYPE_LABELS[p] || p}</option>
-                  ))}
-                </select>
-
-                <select aria-label="Filtrar por certificado" value={certificate} onChange={e => handleFilterChange(setCertificate, 'certificate')(e.target.value)}
-                  className="text-xs border border-edvanta-border rounded-lg px-3 py-2 bg-white text-edvanta-deep focus:outline-none focus:ring-2 focus:ring-teal-400">
-                  <option value="">Certificado: todos</option>
-                  <option value="true">Con certificado</option>
-                </select>
-
-                {hasFilters && (
-                  <button type="button" onClick={clearFilters}
-                    className="text-xs text-teal-600 hover:text-edvanta-tealdark font-medium px-3 py-2 rounded-lg hover:bg-edvanta-mint transition-colors">
-                    Limpiar filtros
-                  </button>
-                )}
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Results */}
-        <section className="py-10 md:py-14">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            {/* Count */}
-            <div className="flex items-center justify-between mb-6">
-              <p className="text-sm text-edvanta-muted">
-                {loading ? 'Cargando...' : `${pagination.total} curso${pagination.total !== 1 ? 's' : ''} encontrado${pagination.total !== 1 ? 's' : ''}`}
-              </p>
-            </div>
-
-            {loading ? (
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-                {Array.from({ length: 8 }).map((_, i) => (
-                  <div key={i} className="animate-pulse overflow-hidden rounded-lg border border-edvanta-border bg-white">
-                    <div className="aspect-[16/9] bg-edvanta-bg" />
-                    <div className="p-4 space-y-3">
-                      <div className="h-3 bg-edvanta-bg rounded w-1/3" />
-                      <div className="h-4 bg-edvanta-bg rounded w-3/4" />
-                      <div className="h-3 bg-edvanta-bg rounded w-1/2" />
-                    </div>
-                  </div>
-                ))}
-              </div>
-            ) : courses.length === 0 ? (
-              <div className="rounded-lg border border-edvanta-border bg-edvanta-bg py-16 text-center">
-                <BookOpenCheck className="mx-auto mb-3 h-9 w-9 text-edvanta-tealdark" aria-hidden="true" />
-                <p className="font-semibold text-navy-950">No encontramos cursos con esos filtros.</p>
-                <p className="mt-1 text-sm text-edvanta-muted">Prueba con otros filtros o una búsqueda más amplia.</p>
-                {hasFilters && (
-                  <button onClick={clearFilters} className="mt-4 text-sm font-semibold text-teal-600 hover:text-edvanta-tealdark">
-                    Limpiar todos los filtros
-                  </button>
-                )}
-              </div>
-            ) : (
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-                {courses.map(course => (
-                  <ExternalCourseCard key={course.id} course={course} hideProvider={!defaultProvider} />
-                ))}
-              </div>
-            )}
-
-            {/* Pagination */}
-            {pagination.totalPages > 1 && (
-              <div className="mt-10 flex items-center justify-center gap-3">
-                <button
-                  onClick={() => { setPage(p => Math.max(1, p - 1)); syncUrl({ page: String(Math.max(1, page - 1)) }); }}
-                  disabled={page === 1}
-                  className="rounded-xl border border-edvanta-border px-5 py-2.5 text-sm font-semibold text-navy-900 disabled:opacity-40 hover:bg-edvanta-bg"
-                >
-                  Anterior
-                </button>
-                <span className="text-sm text-edvanta-muted">Página {pagination.page} de {pagination.totalPages}</span>
-                <button
-                  onClick={() => { setPage(p => Math.min(pagination.totalPages, p + 1)); syncUrl({ page: String(Math.min(pagination.totalPages, page + 1)) }); }}
-                  disabled={page === pagination.totalPages}
-                  className="rounded-xl border border-edvanta-border px-5 py-2.5 text-sm font-semibold text-navy-900 disabled:opacity-40 hover:bg-edvanta-bg"
-                >
-                  Siguiente
-                </button>
-              </div>
-            )}
-          </div>
-        </section>
-
-        {/* Disclaimer */}
-        <section className="pb-16">
-          <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-            <div className="p-4 bg-[#FFFAEB] border border-amber-200 rounded-xl space-y-2">
-              <p className="text-xs text-edvanta-blue leading-relaxed">
-                <strong>Transparencia de afiliados:</strong> Algunos enlaces de esta página son enlaces de afiliado. Edvanta puede recibir una comisión si realizas una compra, sin costo adicional para ti.
-              </p>
-              <p className="text-xs text-edvanta-blue leading-relaxed">
-                El curso, el acceso, el precio, el certificado y las condiciones dependen de la plataforma correspondiente (Coursera, Udemy, Edutin). Edvanta no emite certificados de estas plataformas. Los precios en Udemy pueden variar según promociones vigentes.
-              </p>
-            </div>
+        <section id="otras-plataformas" className="in-sec in-sec--lila">
+          <div className="in-wrap">
+            <Titulo desc="No son de Edvanta: los dictan Coursera, Udemy y Edutin. El acceso, el precio y el certificado dependen de cada plataforma. Algunos enlaces son de afiliado: Edvanta puede recibir una comisión sin costo adicional para ti.">
+              Cursos recomendados de otras plataformas
+            </Titulo>
+            {otras}
           </div>
         </section>
       </main>
-
       <SiteFooter />
     </div>
   );

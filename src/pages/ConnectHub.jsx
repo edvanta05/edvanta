@@ -1,21 +1,41 @@
-import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight, Beaker, BriefcaseBusiness, CalendarDays, Lightbulb, Network, RefreshCw, TestTube2, UsersRound } from 'lucide-react';
-import SiteHeader from '../components/edvanta/SiteHeader';
-import SiteFooter from '../components/edvanta/SiteFooter';
+/**
+ * ============================================================
+ *  /conecta — Grupos y proyectos profesionales verificados
+ *
+ *  Los datos vienen de /api/groups y /api/projects. El objetivo se
+ *  guarda en la dirección: /conecta?tipo=study.
+ * ============================================================
+ */
+
+import { useEffect, useMemo, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
+import { UsersRound } from 'lucide-react';
+import { Boton } from '../components/edvanta/instituciones';
+import { Cargando, Chips, Cierre, Dos, Encabezado, Filas, HeroeSimple, Pagina, Pg, Vacio } from '../components/edvanta/carrera';
 import { apiUrl } from '../config/api';
 import { updatePageSeo } from '../utils/seo';
 
-const connectionGoals = [
-  { title: 'Grupos de estudio', description: 'Aprende con un objetivo y una carrera compartidos.', icon: UsersRound, type: 'study' },
-  { title: 'Proyectos', description: 'Practica habilidades y construye evidencia con alcance claro.', icon: BriefcaseBusiness, to: '/proyectos' },
-  { title: 'Investigación', description: 'Descubre colaboraciones que declaren metodología y responsables.', icon: Beaker, type: 'research' },
-  { title: 'Emprendimiento', description: 'Conecta ideas con perfiles técnicos y de negocio.', icon: Lightbulb, type: 'entrepreneurship' },
-  { title: 'Mentoría', description: 'Accede a espacios profesionales con expectativas transparentes.', icon: Network, type: 'mentoring' },
-  { title: 'Pruebas de producto', description: 'Participa solo en validaciones apropiadas y no clínicas.', icon: TestTube2, type: 'product_testing' },
+/** Objetivos del filtro. `proyectos`: los tipos de proyecto que entran en cada uno. */
+const OBJETIVOS = [
+  { id: 'todos', label: 'Todos', desc: 'Grupos y proyectos con responsables, alcance y reglas de participación.' },
+  { id: 'study', label: 'Grupos de estudio', desc: 'Aprende con un objetivo y una carrera compartidos.' },
+  { id: 'career', label: 'Gremios y asociaciones', desc: 'Organizaciones profesionales del sector farmacéutico.' },
+  { id: 'project', label: 'Proyectos', desc: 'Practica habilidades con un alcance claro.', proyectos: ['practice', 'industry', 'challenge', 'innovation', 'research', 'startup'] },
+  { id: 'research', label: 'Investigación', desc: 'Colaboraciones que declaran metodología y responsables.', proyectos: ['research'] },
+  { id: 'entrepreneurship', label: 'Emprendimiento', desc: 'Ideas que buscan perfiles técnicos y de negocio.', proyectos: ['startup'] },
+  { id: 'mentoring', label: 'Mentoría', desc: 'Espacios de acompañamiento profesional.' },
+  { id: 'product_testing', label: 'Pruebas de producto', desc: 'Validaciones no clínicas de productos y herramientas.' },
 ];
+const NOMBRES = Object.fromEntries(OBJETIVOS.map((o) => [o.id, o.label]));
+const PROYECTOS = {
+  practice: 'Proyecto de práctica', research: 'Proyecto de investigación', startup: 'Emprendimiento',
+  industry: 'Proyecto con la industria', challenge: 'Reto', innovation: 'Proyecto de innovación',
+};
 
 export default function ConnectHub() {
+  const [params, setParams] = useSearchParams();
+  const pedido = params.get('tipo');
+  const objetivo = OBJETIVOS.find((o) => o.id === pedido) || OBJETIVOS[0];
   const [groups, setGroups] = useState([]);
   const [projects, setProjects] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -41,10 +61,76 @@ export default function ConnectHub() {
       const [groupPayload, projectPayload] = await Promise.all([groupResponse.json(), projectResponse.json()]);
       setGroups(Array.isArray(groupPayload.data) ? groupPayload.data : []);
       setProjects(Array.isArray(projectPayload.data) ? projectPayload.data : []);
-    }).catch(requestError => { if (requestError.name !== 'AbortError') setError(requestError.message); })
+    }).catch(requestError => { if (requestError.name !== 'AbortError') setError(requestError instanceof TypeError ? 'No pudimos consultar los espacios. Revisa tu conexión e intenta de nuevo.' : requestError.message); })
       .finally(() => { if (!controller.signal.aborted) setLoading(false); });
     return () => controller.abort();
   }, [reload]);
 
-  return <><SiteHeader /><main className="min-h-screen bg-edvanta-bg"><section className="relative overflow-hidden border-b border-edvanta-border"><div className="ed-backdrop" aria-hidden="true" /><div className="ed-grid" aria-hidden="true" /><div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16"><p className="ed-eyebrow">Conecta en Edvanta</p><h1 className="mt-3 max-w-4xl text-4xl font-extrabold leading-[1.08] tracking-[-0.03em] text-edvanta-blue sm:text-5xl">Conecta alrededor de una meta, no de un feed infinito</h1><p className="mt-5 max-w-3xl text-lg leading-8 text-edvanta-muted">Encuentra personas y espacios para estudiar, practicar, investigar o construir proyectos con un propósito profesional concreto.</p></div></section><section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8"><h2 className="text-2xl font-bold text-edvanta-deep">¿Qué quieres construir con otras personas?</h2><div className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{connectionGoals.map(goal => { const Icon=goal.icon; const to=goal.to || `/conecta?tipo=${goal.type}`; return <Link key={goal.title} to={to} className="group min-h-44 ds-card p-5 shadow-sm transition hover:border-edvanta-teal hover:shadow-md"><Icon className="h-6 w-6 text-edvanta-tealdark" /><h3 className="mt-4 text-lg font-bold text-edvanta-deep">{goal.title}</h3><p className="mt-2 text-sm leading-6 text-edvanta-muted">{goal.description}</p><span className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-edvanta-tealdark">Explorar <ArrowRight className="h-4 w-4" /></span></Link>; })}</div></section><section className="border-y border-edvanta-border bg-white"><div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8"><div className="flex flex-wrap items-end justify-between gap-4"><div><p className="text-sm font-bold text-edvanta-tealdark">Actividad verificada</p><h2 className="mt-1 text-2xl font-bold text-edvanta-deep">Grupos y proyectos abiertos</h2></div><Link to="/proyectos" className="text-sm font-bold text-edvanta-tealdark">Ver proyectos</Link></div>{loading ? <div className="mt-6 grid gap-4 md:grid-cols-2"><div className="h-44 animate-pulse rounded-lg bg-edvanta-soft"/><div className="h-44 animate-pulse rounded-lg bg-edvanta-soft"/></div> : error ? <div className="mt-6 rounded-lg border border-edvanta-border bg-edvanta-bg p-8 text-center"><RefreshCw className="mx-auto h-8 w-8 text-edvanta-tealdark"/><p className="mt-3 text-sm text-edvanta-muted">{error}</p><button type="button" onClick={() => setReload(value=>value+1)} className="ed-btn ed-btn--primary ed-btn--sm mt-4">Reintentar</button></div> : (groups.length || projects.length) ? <div className="mt-6 grid gap-4 md:grid-cols-2">{groups.slice(0,3).map(group=><article key={group.id} className="rounded-lg border border-edvanta-border p-5"><p className="text-xs font-bold uppercase text-edvanta-tealdark">{group.group_type}</p><h3 className="mt-2 text-lg font-bold text-edvanta-deep">{group.name}</h3><p className="mt-2 text-sm leading-6 text-edvanta-muted">{group.description}</p>{group.join_url&&<a href={group.join_url} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex text-sm font-bold text-edvanta-tealdark">Solicitar acceso</a>}</article>)}{projects.slice(0,3).map(project=><article key={project.id} className="rounded-lg border border-edvanta-border p-5"><p className="text-xs font-bold uppercase text-indigo-700">Proyecto {project.project_type}</p><h3 className="mt-2 text-lg font-bold text-edvanta-deep">{project.title}</h3><p className="mt-2 text-sm leading-6 text-edvanta-muted">{project.description}</p><p className="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-edvanta-subtle"><CalendarDays className="h-4 w-4"/>Alcance verificado</p></article>)}</div> : <div className="mt-6 rounded-lg border border-edvanta-border bg-edvanta-bg px-6 py-14 text-center"><UsersRound className="mx-auto h-9 w-9 text-edvanta-tealdark"/><h3 className="mt-4 text-xl font-bold text-edvanta-deep">Aún no hay espacios verificados abiertos</h3><p className="mx-auto mt-2 max-w-2xl text-sm leading-6 text-edvanta-muted">Publicaremos grupos y proyectos cuando tengan responsables, alcance y reglas de participación claras. Puedes preparar tu perfil mientras tanto.</p><Link to="/cuenta?modo=registro" className="ed-btn ed-btn--primary mt-5">Crear mi perfil</Link></div>}</div></section></main><SiteFooter /></>;
+  const elegir = (id) => setParams(id === 'todos' ? {} : { tipo: id }, { replace: true, preventScrollReset: true });
+
+  const espacios = useMemo(() => {
+    const todos = objetivo.id === 'todos';
+    return [
+      ...groups.filter((g) => todos || g.group_type === objetivo.id).map((g) => ({
+        id: `grupo-${g.id}`,
+        href: g.join_url || undefined,
+        titulo: g.name,
+        desc: g.description,
+        meta: [NOMBRES[g.group_type] || 'Grupo', g.country?.name].filter(Boolean).join(' · '),
+      })),
+      ...projects.filter((p) => todos || objetivo.proyectos?.includes(p.project_type)).map((p) => ({
+        id: `proyecto-${p.id}`,
+        to: '/proyectos',
+        titulo: p.title,
+        desc: p.description,
+        meta: [PROYECTOS[p.project_type] || 'Proyecto', p.company_name].filter(Boolean).join(' · '),
+      })),
+    ];
+  }, [groups, projects, objetivo]);
+
+  const hayAlgo = groups.length + projects.length > 0;
+
+  return (
+    <Pagina>
+      <Pg>
+        <HeroeSimple
+          src="/img/fotos/profesionales-estudiando-con-laptop.webp"
+          ancho={1440}
+          alto={811}
+          foco="82% center"
+          alt="Dos profesionales estudian juntos frente a un portátil en una biblioteca"
+          icono={UsersRound}
+          etiqueta="Conecta en Edvanta"
+          talla="sm"
+          titulo={<Dos a="Conecta con colegas" b="alrededor de una meta" />}
+          lead="Encuentra grupos y proyectos para estudiar, practicar o investigar con otras personas del sector."
+          acciones={(
+            <>
+              <Boton href="#espacios">Ver los espacios</Boton>
+              <Boton tono="s" to="/comunidad">Ir a la comunidad</Boton>
+            </>
+          )}
+        />
+
+        <section id="espacios" className="s2 ca-corta">
+          <div className="wrap">
+            <Encabezado titulo="Grupos y proyectos abiertos" desc={objetivo.desc}>
+              <Boton tono="s" to="/proyectos">Ver proyectos</Boton>
+            </Encabezado>
+            <Chips etiqueta="Filtrar por objetivo" opciones={OBJETIVOS} valor={objetivo.id} onCambio={elegir} />
+            {loading && <Cargando texto="Cargando grupos y proyectos" />}
+            {!loading && error && <Vacio accion="Reintentar" onAccion={() => setReload((v) => v + 1)}>{error}</Vacio>}
+            {!loading && !error && espacios.length > 0 && <Filas items={espacios} />}
+            {!loading && !error && !espacios.length && (hayAlgo
+              ? <Vacio accion="Ver todos los espacios" onAccion={() => elegir('todos')}>Todavía no hay espacios abiertos con ese objetivo.</Vacio>
+              : <Vacio accion="Crear mi perfil" to="/cuenta?modo=registro">Todavía no hay espacios abiertos. Puedes preparar tu perfil mientras tanto.</Vacio>)}
+          </div>
+        </section>
+
+        <Cierre titulo="¿Prefieres conversar por WhatsApp?" desc="En la comunidad de químicos farmacéuticos compartes dudas, vacantes y experiencias.">
+          <Boton to="/comunidad">Conocer la comunidad</Boton>
+        </Cierre>
+      </Pg>
+    </Pagina>
+  );
 }

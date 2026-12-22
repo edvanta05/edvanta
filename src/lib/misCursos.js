@@ -24,7 +24,7 @@ import { pedirAceptacion } from './aceptacionCompra';
  * Mirar la clave antes de cargar la librería evita traer 200 kB a quien
  * solo está mirando una página pública sin haber entrado nunca.
  */
-function pareceHaberEntrado() {
+export function pareceHaberEntrado() {
   try {
     for (let i = 0; i < window.localStorage.length; i += 1) {
       const clave = window.localStorage.key(i);

@@ -114,8 +114,8 @@ export function Triangulo({ triangulo }) {
         <svg viewBox="0 0 300 260" aria-hidden="true" className="vd-tri__svg">
           <defs>
             <linearGradient id="vdTriGrad" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#25A7B0" />
-              <stop offset="100%" stopColor="#6A61B8" />
+              <stop offset="0%" stopColor="#27747b" />
+              <stop offset="100%" stopColor="#6e6698" />
             </linearGradient>
           </defs>
           <polygon points="150,22 278,238 22,238" className="vd-tri__forma" />
@@ -132,7 +132,7 @@ export function Triangulo({ triangulo }) {
       <ol className="vd-tri__textos">
         {v.map((x, i) => (
           <li key={x.titulo} className={TONOS[i]}>
-            <p className="font-semibold text-edvanta-deep">{x.titulo}</p>
+            <p className="font-semibold">{x.titulo}</p>
             <p><ConCitas texto={x.texto} /></p>
           </li>
         ))}

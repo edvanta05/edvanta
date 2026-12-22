@@ -17,8 +17,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import {
-  ArrowLeft, ArrowRight, BookOpen, Check, CheckCircle2, ChevronRight, ClipboardList, GraduationCap,
-  Lightbulb, RotateCcw, Share2, Target, Timer, XCircle,
+  ArrowLeft, ArrowRight, BarChart3, BookOpen, Check, CheckCircle2, ChevronRight, ClipboardList, Clock, GraduationCap,
+  Lightbulb, ListChecks, RotateCcw, Share2, Target, Timer, XCircle,
 } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
@@ -34,7 +34,8 @@ import '../styles/casos-clinicos.css';
 import { ElegirModo, Encabezado, Navegador, Opciones, Resultado, Retro } from '../components/estudio';
 import BotonesDeCompra from '../components/curso/BotonesDeCompra';
 
-const COLORES_PAR = ['#7c5cd6', '#1f9bd1', '#f08a24', '#16a37a', '#e14b5a', '#c7a008'];
+// Claros, porque van sobre la tarjeta azul de la pregunta.
+const COLORES_PAR = ['#a9dbde', '#cbc5ef', '#f2cf9b', '#9fc3f0', '#f0b9cf', '#c5e3a9'];
 
 const fecha = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', year: 'numeric' });
 const reloj = (s) => `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
@@ -368,10 +369,12 @@ export default function CasoClinicoPagina() {
           <>
             <Encabezado
               migas={[['Inicio', '/'], ['Casos clínicos', RUTA_BASE], [caso.enfermedad]]}
+              fondo="m"
+              icono={ClipboardList}
               etiqueta={area?.nombre}
               titulo={caso.titulo}
               texto={`Lee la historia, responde ${total} preguntas y recibe tu nota de 0 a 5 con la explicación de cada respuesta.`}
-              datos={[`${total} preguntas`, `${caso.minutos} min`, `Nivel ${caso.nivel.toLowerCase()}`]}
+              datos={[[ListChecks, `${total} preguntas`], [Clock, `${caso.minutos} min`], [BarChart3, `Nivel ${caso.nivel.toLowerCase()}`]]}
               nota={<>Actualizado el {fecha(caso.actualizado)}{caso.revisor ? <> · Revisado por {caso.revisor} el {fecha(caso.reviewedAt)}</> : ' · En revisión clínica'}</>}
             >
               <div className="es-tarjeta es-inicio">
@@ -387,12 +390,12 @@ export default function CasoClinicoPagina() {
                 {mejor && <p className="es-nota">Tu mejor nota: <strong>{notaEscrita(mejor.nota)}</strong> en {mejor.intentos} {mejor.intentos === 1 ? 'intento' : 'intentos'}.</p>}
               </div>
             </Encabezado>
-            <div className="es-ancho pt-8">
+            <div className="es-ancho pt-14">
               <section className="es-tarjeta es-caso"><HistoriaClinica caso={caso} ancho /></section>
               {caso.objetivos?.length > 0 && (
                 <section className="es-seccion">
                   <h2>Qué vas a practicar</h2>
-                  <ul className="es-objetivos">{caso.objetivos.map((o) => <li key={o}><Target size={20} aria-hidden="true" /> {o}</li>)}</ul>
+                  <ul className="es-objetivos es-objetivos--dos">{caso.objetivos.map((o) => <li key={o}><Target size={20} aria-hidden="true" /> {o}</li>)}</ul>
                 </section>
               )}
             </div>
@@ -401,7 +404,7 @@ export default function CasoClinicoPagina() {
 
         {fase === 'jugando' && (
           <div className="es-ancho pt-8">
-            <h1 className="mb-4 font-display text-xl font-bold text-edvanta-deep">{caso.titulo}</h1>
+            <h1 className="es-h1">{caso.titulo}</h1>
             <div className="es-jugar">
               <aside className="es-tarjeta es-caso" aria-label="Historia clínica"><HistoriaClinica caso={caso} /></aside>
               <div ref={tarjeta} className="es-zona">
@@ -472,7 +475,7 @@ export default function CasoClinicoPagina() {
 
         {fase === 'final' && final && (
           <div className="es-lectura pt-8">
-            <h1 className="mb-4 font-display text-xl font-bold text-edvanta-deep">{caso.titulo}</h1>
+            <h1 className="es-h1">{caso.titulo}</h1>
             <div ref={tarjeta} className="es-zona">
               <Resultado
                 pct={final.porcentaje}
@@ -522,12 +525,12 @@ export default function CasoClinicoPagina() {
           </div>
         )}
 
-        <div className={`${fase === 'final' ? 'es-lectura' : 'es-ancho'} pb-16`}>
+        <div className={`${fase === 'final' ? 'es-lectura' : 'es-ancho'} pb-24`}>
           {fase === 'final' && <CertificadoCta curso={curso} final={final} />}
           {fase !== 'jugando' && caso.enlaces?.length > 0 && (
             <section className="es-seccion">
               <h2>Para profundizar</h2>
-              <ul className="es-enlaces">
+              <ul className={`es-enlaces ${fase === 'inicio' ? 'es-enlaces--dos' : ''}`}>
                 {caso.enlaces.map(([t, u, tipo]) => <li key={u}><Link to={u}><span>{t}<small>{tipo}</small></span><ChevronRight size={18} aria-hidden="true" /></Link></li>)}
                 <li><Link to={RUTA_BASE}><span>Todos los casos clínicos</span><ChevronRight size={18} aria-hidden="true" /></Link></li>
               </ul>

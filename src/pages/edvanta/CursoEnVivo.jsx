@@ -14,21 +14,21 @@
  */
 
 import { useEffect } from 'react';
-import { Navigate, useLocation, useParams } from 'react-router-dom';
-import {
-  Building2, CalendarClock, CheckCircle2, Clock, Info, MonitorPlay, UserRound, Wallet,
-} from 'lucide-react';
+import { Link, Navigate, useLocation, useParams } from 'react-router-dom';
+import { Check, ChevronRight } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
-import { Breadcrumb, Btn, Card, Section, SectionHeading, Steps } from '../../components/edvanta/ui';
-import { HeroCurso } from '../../components/edvanta/heroes';
-import { EstadoBadge, PublicoBadge } from '../../components/edvanta/oferta';
+import { FotoDeCurso } from '../../components/curso/ficha/SeccionesDeCurso';
+import { Boton, CajaFormulario } from '../../components/edvanta/instituciones';
 import FormularioSolicitud from '../../components/formularios/FormularioSolicitud';
 import { escuelaPorSlug } from '../../data/edvanta/escuelas';
+import { ESTADOS } from '../../data/edvanta/estados';
 import { formatoPrecio, productoPorSlug } from '../../data/edvanta/productos';
 import { updatePageSeo } from '../../utils/seo';
 import { nombreDeCurso } from '../../lib/slug';
+import { partirTitulo } from '../../lib/textosDeFicha';
 import NotFound from '../NotFound';
+import '../../styles/edvanta-curso.css';
 
 export default function CursoEnVivo({ slug: slugProducto = '' }) {
   const { slug: slugRuta } = useParams();
@@ -78,122 +78,113 @@ export default function CursoEnVivo({ slug: slugProducto = '' }) {
   if (p.to && location.pathname !== p.to) return <Navigate to={`${p.to}${location.search}${location.hash}`} replace />;
 
   const escuela = escuelaPorSlug(p.escuela);
+  const [antes, despues] = partirTitulo(p.nombre);
+  const sinDefinir = !p.fechaInicio || p.precio === null;
   const datos = [
-    { icono: MonitorPlay, k: 'Modalidad', v: p.modalidad },
-    { icono: Clock, k: 'Duración', v: `${p.formato.duracion} · ${p.formato.encuentros.toLowerCase()}` },
-    { icono: CalendarClock, k: 'Inicio', v: p.fechaInicio || 'Por confirmar' },
-    { icono: Wallet, k: 'Valor', v: formatoPrecio(p.precio) },
-    { icono: UserRound, k: 'Docente', v: `${p.docente.nombre}, ${p.docente.profesion}` },
+    [p.formato.duracion, p.formato.encuentros],
+    ['En vivo', 'por videollamada'],
+    [p.fechaInicio || 'Por confirmar', 'fecha de inicio'],
+    [p.precio === null ? 'Por confirmar' : formatoPrecio(p.precio), 'valor del curso'],
   ];
 
   return (
     <div className="min-h-screen bg-white">
       <SiteHeader />
       <main>
-        <HeroCurso
-          breadcrumb={<Breadcrumb className="mb-8" items={[
-            { label: 'Inicio', to: '/' },
-            { label: 'Cursos', to: '/cursos' },
-            { label: 'Curso en vivo' },
-          ]} />}
-          badges={<><EstadoBadge estado={p.estado} /><PublicoBadge publico={p.publico} /></>}
-          eyebrow={`${p.tipoTexto}${escuela ? ` · ${escuela.corto}` : ''}`}
-          title={p.nombre}
-          lead={<><span className="font-semibold text-edvanta-deep">Para: </span>{p.dirigidoA}</>}
-          meta={datos.map(({ icono, k, v }) => ({ icon: icono, label: k === 'Docente' ? v : `${k}: ${v}` }))}
-          image={p.imagen}
-          imageAlt={p.imagenAlt}
-          aside={{ title: 'Incluye', items: p.formato.incluye.slice(0, 4).map((i) => ({ icon: CheckCircle2, label: i })) }}
-          actions={(
-            <>
-              <Btn href="#registro" variant="gradient" size="lg">{p.accion.etiqueta}</Btn>
-              <Btn href="#temario" variant="secondary" size="lg">Ver el temario</Btn>
-            </>
-          )}
-        >
-          {(!p.fechaInicio || p.precio === null) && (
-            <p className="mt-6 flex max-w-xl items-start gap-2.5 rounded-[var(--ds-r)] border border-amber-200 bg-amber-50/90 px-4 py-3 text-sm leading-6 text-amber-900">
-              <Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
-              La fecha de inicio y el valor aún no están definidos. Registra tu interés y te escribimos cuando lo estén.
-            </p>
-          )}
-        </HeroCurso>
-
-        <Section tone="white">
-          <div className="grid gap-10 lg:grid-cols-2">
-            <div>
-              <SectionHeading eyebrow="Por qué este curso" title="Cada paso del medicamento, en orden" />
-              <p className="mt-4 text-base leading-7 text-edvanta-muted">{p.necesidad}</p>
-              <h3 className="mt-6 text-base font-bold text-edvanta-deep">Objetivo</h3>
-              <p className="mt-2 text-base leading-7 text-edvanta-muted">{p.objetivo}</p>
+        <div className="pg cu">
+          <section className="ha l u-h u-fe">
+            <FotoDeCurso foto={{ src: p.imagen, chica: p.imagen, ancho: 1200, alt: p.imagenAlt }} />
+            <div className="wrap">
+              <div className="tx">
+                <nav className="u-mg" aria-label="Ruta de navegación">
+                  <Link to="/cursos">Cursos</Link>
+                  {escuela && <><ChevronRight className="i" aria-hidden="true" /><Link to={`/escuelas/${escuela.slug}`}>{escuela.corto}</Link></>}
+                </nav>
+                <h1 className="h1 md u-lg">{antes} <em>{despues}</em></h1>
+                <p className="u-by">{p.tipoTexto}. {ESTADOS[p.estado].etiqueta}.</p>
+                <p className="ld">{p.dirigidoA}</p>
+                <div className="act">
+                  <Boton href="#registro">{p.accion.etiqueta}</Boton>
+                  <Boton href="#temario" tono="s">Ver el temario</Boton>
+                </div>
+                {sinDefinir && (
+                  <p className="u-nt">La fecha de inicio y el valor aún no están definidos. Registra tu interés y te escribimos cuando lo estén.</p>
+                )}
+              </div>
             </div>
-            <div>
-              <h3 className="text-base font-bold text-edvanta-deep">Qué incluye</h3>
-              <ul className="mt-3 space-y-2.5">
-                {p.formato.incluye.map((i) => (
-                  <li key={i} className="flex items-start gap-2.5 text-[15px] leading-6 text-edvanta-deep">
-                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-edvanta-teal" aria-hidden="true" />
-                    {i}
-                  </li>
-                ))}
-              </ul>
-              <div className="ds-surface-lavender mt-6 rounded-[var(--ds-r-lg)] border border-edvanta-violet/20 p-5">
-                <p className="flex items-center gap-2 text-sm font-bold text-edvanta-deep">
-                  <Info className="h-4 w-4 text-edvanta-blue" aria-hidden="true" />
-                  Para que no haya confusiones
-                </p>
-                <ul className="mt-2 list-disc space-y-1.5 pl-5 text-sm leading-6 text-edvanta-muted">
-                  {p.aclaraciones.map((a) => <li key={a}>{a}</li>)}
+          </section>
+          <div className="wrap u-dw">
+            <ul className="u-d u-d4" aria-label="Datos del curso">
+              {datos.map(([b, t]) => <li key={t}><b>{b}</b><span>{t}</span></li>)}
+            </ul>
+          </div>
+
+          <section className="u-s u-a">
+            <div className="wrap">
+              <div className="u-ah">
+                <h2>Cada paso del medicamento, en orden</h2>
+                <p>{p.necesidad}</p>
+              </div>
+              <div>
+                <h3 className="u-h3">Objetivo</h3>
+                <p className="u-ob">{p.objetivo}</p>
+                <h3 className="u-h3 u-h3b">Qué incluye</h3>
+                <ul className="u-in">
+                  {p.formato.incluye.map((i) => <li key={i}><Check className="i" aria-hidden="true" />{i}</li>)}
                 </ul>
               </div>
             </div>
-          </div>
-        </Section>
+          </section>
 
-        <Section id="temario" tone="diagonal" bordered>
-          <SectionHeading eyebrow="Temario" title="Temas del curso" desc={`${p.formato.encuentros}, en ${p.formato.duracion.toLowerCase()}.`} />
-          {/* Cronograma: un tema tras otro, como se recorren en el curso. */}
-          <Steps className="mt-10" items={p.temario.map((t) => ({ title: t }))} />
-        </Section>
-
-        <Section tone="white">
-          <div className="grid gap-10 lg:grid-cols-[280px_minmax(0,1fr)] lg:items-center">
-            <div className="ds-photo mx-auto aspect-[4/5] w-56 lg:w-full">
-              <img src="/img/karla-real.jpg" alt={`${p.docente.nombre}, docente del curso`} width="800" height="1000" loading="lazy" className="object-top" />
+          {/* Los temas en el orden en que se recorren. */}
+          <section className="u-s u-p u-te" id="temario">
+            <div className="wrap">
+              <h2>Temas del curso</h2>
+              <p>{p.formato.encuentros}, en {p.formato.duracion.toLowerCase()}.</p>
+              <ol>{p.temario.map((t, i) => <li key={t}><b>{i + 1}</b>{t}</li>)}</ol>
             </div>
-            <div>
-              <SectionHeading eyebrow="Docente" title={p.docente.nombre} desc={`${p.docente.profesion}. ${p.docente.ciudad}.`} />
-              <p className="mt-4 max-w-2xl text-base leading-7 text-edvanta-muted">
-                Dicta el curso en vivo: cada encuentro es una clase por videollamada con espacio para preguntas y casos.
-              </p>
-            </div>
-          </div>
-        </Section>
+          </section>
 
-        <Section id="registro" tone="glow" bordered>
-          <div className="grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]">
-            <div>
-              <SectionHeading
-                eyebrow="Registro de interés"
-                title="Avísame cuando abra"
-                desc="Déjanos tus datos y te escribimos cuando estén confirmados la fecha de inicio y el valor."
-              />
-              <ul className="mt-6 space-y-2 text-sm leading-6 text-edvanta-muted">
-                <li>· Registrarte no te compromete a pagar.</li>
-                <li>· Tampoco reserva un cupo: cuando abra, te contamos cómo inscribirte.</li>
-              </ul>
-              <div className="mt-8 rounded-2xl border border-edvanta-border bg-white p-5">
-                <p className="flex items-center gap-2 text-sm font-bold text-edvanta-deep">
-                  <Building2 className="h-4 w-4 text-edvanta-blue" aria-hidden="true" />
-                  ¿Lo quieres para el equipo de tu institución?
+          <section className="u-s u-q">
+            <div className="wrap">
+              <div className="u-fi">
+                <h2>Quién lo dicta</h2>
+                <div className="u-do">
+                  <img src="/img/karla-real.jpg" alt={`${p.docente.nombre}, docente del curso`} width="800" height="1000" loading="lazy" decoding="async" />
+                  <div>
+                    <h3>{p.docente.nombre}</h3>
+                    <p>{p.docente.profesion}. {p.docente.ciudad}.</p>
+                    <p>Dicta el curso en vivo: cada encuentro es una clase por videollamada con espacio para preguntas y casos.</p>
+                  </div>
+                </div>
+              </div>
+              <div className="u-pa">
+                <h2>Ten en cuenta</h2>
+                <ul>{p.aclaraciones.map((a) => <li key={a}>{a}</li>)}</ul>
+                <h3>Para el equipo de tu institución</h3>
+                <p>
+                  Se puede abrir como cohorte cerrada para tu droguería, clínica u hospital.{' '}
+                  <Link to="/instituciones/paquetes/equipo-que-cuida">Ver formación para equipos</Link>
                 </p>
-                <p className="mt-1.5 text-sm leading-6 text-edvanta-muted">
-                  Se puede abrir como cohorte cerrada para tu droguería, clínica u hospital.
-                </p>
-                <Btn to="/instituciones/paquetes/equipo-que-cuida" variant="secondary" size="sm" className="mt-3">Ver formación para equipos</Btn>
               </div>
             </div>
-            <Card>
+          </section>
+        </div>
+
+        {/* Fuera de .pg: su reinicio les quita el borde a los campos. */}
+        <section id="registro" className="in-sec in-sec--lila">
+          <div className="in-wrap in-dcol">
+            <div>
+              <div className="in-tit in-tit--sin">
+                <h2>Avísame cuando abra</h2>
+                <p>Déjanos tus datos y te escribimos cuando estén confirmados la fecha de inicio y el valor.</p>
+              </div>
+              <ul className="in-lista">
+                <li><Check aria-hidden="true" />Registrarte no te compromete a pagar.</li>
+                <li><Check aria-hidden="true" />Tampoco reserva un cupo: cuando abra, te contamos cómo inscribirte.</li>
+              </ul>
+            </div>
+            <CajaFormulario>
               <FormularioSolicitud
                 tipo="interes"
                 referencia={p.slug}
@@ -202,9 +193,9 @@ export default function CursoEnVivo({ slug: slugProducto = '' }) {
                 exito="Te escribiremos cuando la fecha de inicio y el valor estén confirmados."
                 resumenWa={`Me interesa el curso en vivo «${p.nombre}».`}
               />
-            </Card>
+            </CajaFormulario>
           </div>
-        </Section>
+        </section>
       </main>
       <SiteFooter />
     </div>

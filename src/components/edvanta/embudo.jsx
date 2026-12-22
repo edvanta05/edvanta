@@ -13,9 +13,11 @@
  *   irAWhatsApp            bloquee después de guardar los datos.
  *   BotonWhatsApp          el botón verde, igual en todo el sitio.
  *   BotonWhatsAppFlotante  siempre a mano, con el mensaje de la página.
- *   CierreDeVenta          el cierre de cada página: oferta real,
- *                          beneficios, botón principal, WhatsApp y un
- *                          formulario corto que guarda y abre el chat.
+ *   CierreDeVenta          el cierre de artículos y fichas, que no traen
+ *                          una acción propia: oferta real, botón
+ *                          principal y un formulario corto que guarda y
+ *                          abre el chat. Las portadas no lo llevan: en el
+ *                          diseño de dic-2026 su acción está en el héroe.
  *
  *  Las ofertas dicen solo lo que es cierto hoy: los cursos propios se
  *  estudian gratis y el certificado cuesta COP 60.000 por curso.
@@ -24,11 +26,12 @@
 
 import { useEffect, useId, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowRight, Check } from 'lucide-react';
+import { Check } from 'lucide-react';
 import { waLink } from '../../config/links';
 import { enviarSolicitud } from '../../lib/solicitudes';
 import { trackEvent } from '../../utils/analytics';
 import { PROMOCION, promoActiva } from '../../data/promocion';
+import { Boton, CajaFormulario } from './instituciones';
 
 /* ── A quién le habla cada página ──────────────────────────── */
 
@@ -45,10 +48,17 @@ const SIN_EMBUDO = [
 export function seccionDeRuta(pathname = '/') {
   if (SIN_EMBUDO.some((r) => r.test(pathname))) return null;
   if (/^\/(instituciones|empresas|alianzas|afiliados)/.test(pathname)) return 'instituciones';
-  if (/^\/(contigo|recurso|recetas|enfermedades|nutricion-tiroidea)/.test(pathname)) return 'contigo';
+  if (/^\/(contigo|recurso|recetas|enfermedades|nutricion-tiroidea|medicamentos|salud|comunidades)(\/|$)/.test(pathname)) return 'contigo';
   if (/^\/(empleo|hoja-de-vida|practicas|linkedin|carreras|oportunidades|vitrina-de-talento|emprendimiento|orientacion-vocacional)/.test(pathname)) return 'carrera';
   return 'profesionales';
 }
+
+/** Páginas de lectura: se llega por el buscador y terminan sin otra acción. */
+const CON_CIERRE = [
+  /^\/(articulos|salud|medicamentos|vademecum|casos-clinicos|examenes|enfermedades|competencias)\/(?!categoria\/)[^/]+\/?$/,
+  /^\/comunidad\/temas\/[^/]+\/[^/]+\/?$/,
+];
+export const llevaCierre = (pathname = '/') => seccionDeRuta(pathname) !== null && CON_CIERRE.some((r) => r.test(pathname));
 
 export const OFERTAS = {
   profesionales: {
@@ -268,7 +278,7 @@ function FormularioCorto({ seccion, oferta }) {
 }
 
 /**
- * El cierre de cada página pública. Va justo antes del pie de página.
+ * El cierre de las páginas de lectura. Va justo antes del pie de página.
  * Si la página ya tiene su propio formulario (la encuesta o la solicitud
  * de propuesta), el cierre muestra solo las acciones, sin repetirlo.
  */
@@ -281,44 +291,43 @@ export function CierreDeVenta() {
     setConFormulario(!FORMULARIOS_DE_PAGINA.some((id) => document.getElementById(id)));
   }, [pathname, hash]);
 
-  if (!seccion) return null;
+  if (!llevaCierre(pathname)) return null;
   const oferta = OFERTAS[seccion];
   const principalEnLaPagina = oferta.principal.to.split('#')[0] === pathname && oferta.principal.to.includes('#');
   const destino = principalEnLaPagina ? `#${oferta.principal.to.split('#')[1]}` : oferta.principal.to;
 
   return (
-    <section aria-labelledby="cierre-de-venta" className="bg-edvanta-bg px-4 pb-14 pt-4 sm:px-6 lg:px-8">
-      <div className="ed-cierre mx-auto grid max-w-7xl gap-8 p-6 sm:p-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-center lg:gap-12 lg:p-12">
+    <section aria-labelledby="cierre-de-venta" className="in-sec in-sec--claro cierre">
+      <div className="in-wrap in-dcol in-dcol--par in-dcol--centro">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-[.16em] text-[#DDF3F2]">{oferta.antetitulo}</p>
-          <h2 id="cierre-de-venta" className="mt-3 font-display text-2xl font-bold leading-tight text-white sm:text-4xl">{oferta.titulo}</h2>
-          {promoActiva() && seccion !== 'instituciones' && (
-            <Link to="/ofertas" onClick={() => trackEvent('cierre_promo_click', { seccion })} className="mt-4 inline-flex flex-wrap items-center gap-2 rounded-full bg-white/10 py-1 pl-1 pr-3 text-[14px] font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/15">
-              <span className="ed-insignia-promo">−{PROMOCION.porcentaje}%</span> Guías con el cupón <b className="tracking-wide">{PROMOCION.codigo}</b> hasta el {PROMOCION.fechaTexto}
-            </Link>
-          )}
-          <p className="mt-4 max-w-xl text-base leading-7 text-[#E8EEFB]">{oferta.texto}</p>
-          <ul className="mt-6 grid gap-2.5 sm:grid-cols-1">
-            {oferta.puntos.map((p) => (
-              <li key={p} className="flex items-start gap-2.5 text-[15px] leading-6 text-white">
-                <span className="mt-0.5 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#25A7B0]">
-                  <Check className="h-3.5 w-3.5 text-white" aria-hidden="true" />
-                </span>
-                {p}
-              </li>
-            ))}
-          </ul>
-          <div className="mt-8 flex flex-wrap gap-3">
-            {destino.startsWith('#')
-              ? <a href={destino} className="ed-btn ed-btn--white ed-btn--lg">{oferta.principal.texto}<ArrowRight className="ed-btn__arrow" aria-hidden="true" /></a>
-              : <Link to={destino} onClick={() => trackEvent('cierre_click', { seccion, destino })} className="ed-btn ed-btn--white ed-btn--lg">{oferta.principal.texto}<ArrowRight className="ed-btn__arrow" aria-hidden="true" /></Link>}
-            {!conFormulario && <BotonWhatsApp mensaje={oferta.whatsapp} origen={`cierre-${seccion}`} tamano="ed-btn--lg" />}
+          <div className="in-tit in-tit--sin">
+            <h2 id="cierre-de-venta">{oferta.titulo}</h2>
+            <p>{oferta.texto}</p>
           </div>
+          <ul className="in-lista">
+            {oferta.puntos.map((p) => <li key={p}><Check aria-hidden="true" />{p}</li>)}
+          </ul>
+          {promoActiva() && seccion !== 'instituciones' && (
+            <p className="in-nota">
+              <Link to="/ofertas" onClick={() => trackEvent('cierre_promo_click', { seccion })}>
+                −{PROMOCION.porcentaje} % en guías con el cupón <strong>{PROMOCION.codigo}</strong> hasta el {PROMOCION.fechaTexto}
+              </Link>
+            </p>
+          )}
+          <div className="pg in-pg cierre-acc">
+            <Boton
+              {...(destino.startsWith('#') ? { href: destino } : { to: destino })}
+              onClick={() => trackEvent('cierre_click', { seccion, destino })}
+            >
+              {oferta.principal.texto}
+            </Boton>
+          </div>
+          {!conFormulario && <BotonWhatsApp mensaje={oferta.whatsapp} origen={`cierre-${seccion}`} tamano="ed-btn--lg" />}
         </div>
         {conFormulario && (
-          <div className="rounded-[var(--ds-r-xl)] bg-white p-5 shadow-[0_24px_60px_-20px_rgba(3,29,92,.55)] sm:p-7">
+          <CajaFormulario>
             <FormularioCorto seccion={seccion} oferta={oferta} />
-          </div>
+          </CajaFormulario>
         )}
       </div>
     </section>

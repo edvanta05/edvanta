@@ -109,6 +109,8 @@ export const PRODUCTOS = [
   {
     slug: 'coleccion-sana-tu-tiroides',
     nombre: 'Colección «Sana tu Tiroides»',
+    // Es el mismo producto de Hotmart que /guia/coleccion-bienestar-tiroideo.
+    portada: '/img/portadas/coleccion-bienestar-tiroideo.webp',
     tipo: 'guia',
     tipoTexto: 'Colección de guías digitales',
     escuela: 'salud-y-farmacia-clinica',

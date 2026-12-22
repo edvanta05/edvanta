@@ -1,41 +1,40 @@
 /**
- * /examenes — Hub de exámenes interactivos públicos.
+ * /examenes — Los exámenes interactivos públicos.
  *
- * Cada tarjeta lleva a una página con preguntas, corrección inmediata,
- * explicaciones y enlaces al curso, la guía y los artículos del tema.
+ * Diseño de diciembre de 2026: héroe con buscador, filtro por área y la
+ * lista. Cada fila lleva a la página del examen; el anillo muestra lo que
+ * quedó a medias, guardado solo en el navegador.
  */
 
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ClipboardCheck, FlaskConical, HeartPulse, ShieldPlus } from 'lucide-react';
+import { ClipboardCheck, Zap } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import { Encabezado } from '../components/estudio';
-import { BuscarEnLista, Filtros, SinResultados, Tarjeta, TituloDeGrupo } from '../components/estudio/portada';
+import { HeroeFoto } from '../components/edvanta/instituciones';
+import { Aviso, BotonMas, Vacio } from '../components/estudio/piezas';
 import { EXAMENES, META_EXAMENES } from '../data/examenes';
 import { leerAvance } from '../lib/estudio/intento.js';
 import { simplificar } from '../lib/vademecum/buscar.js';
 import { updatePageSeo } from '../utils/seo';
 
 const SITIO = 'https://edvanta.co';
-const TOTAL = EXAMENES.reduce((s, e) => s + e.preguntas.length, 0);
+const VISTA_INICIAL = 9;
 
-/** Los temas en el orden en que se estudian; lo que no encaja va al final. */
-const GRUPOS = [
-  ['Farmacoterapia', 'Elegir, ajustar y vigilar el tratamiento de cada enfermedad.', HeartPulse],
-  ['Farmacología', 'Mecanismos, efectos e interacciones de los medicamentos.', FlaskConical],
-  ['Antimicrobianos', 'Espectro, resistencia y uso racional de los antibióticos.', ShieldPlus],
-  ['Ejercicio profesional', 'Atención farmacéutica, calidad, vigilancia y regulación.', ClipboardCheck],
-];
-const grupoDe = (e) => (GRUPOS.some(([g]) => g === e.categoria) ? e.categoria : 'Ejercicio profesional');
-const mayuscula = (t) => t.charAt(0).toUpperCase() + t.slice(1);
-/** «Examen avanzado de diabetes» → ['Examen avanzado de', 'Diabetes']. */
-function partirTitulo(titulo) {
-  const [, antes, tema] = titulo.match(/^(Examen(?: avanzado)? de) (.+)$/) || [null, '', titulo];
-  return [antes, mayuscula(tema)];
+/** Las áreas que hay en los datos, de la que tiene más exámenes a la que menos. */
+const AREAS = [...EXAMENES.reduce((m, e) => m.set(e.categoria, (m.get(e.categoria) || 0) + 1), new Map())]
+  .sort((a, b) => b[1] - a[1]);
+
+const hechasDe = (a) => (a ? Object.keys(a.respuestas || {}).length || a.i : 0);
+
+function Anillo({ pct }) {
+  return (
+    <svg viewBox="0 0 36 36" aria-hidden="true">
+      <circle cx="18" cy="18" r="14" />
+      {pct > 0 && <circle cx="18" cy="18" r="14" pathLength="100" strokeDasharray={`${pct} 100`} />}
+    </svg>
+  );
 }
-/** Solo los temas: el número de preguntas ya está en el pie de la tarjeta. */
-const temasDe = (e) => mayuscula(e.descripcion.replace(/^10 preguntas [^:]*: /, ''));
 
 export default function ExamenesIndex() {
   useEffect(() => updatePageSeo({
@@ -70,7 +69,8 @@ export default function ExamenesIndex() {
   }), []);
 
   const [texto, setTexto] = useState('');
-  const [nivel, setNivel] = useState('');
+  const [area, setArea] = useState('');
+  const [todos, setTodos] = useState(false);
   const [avances, setAvances] = useState({});
   useEffect(() => {
     setAvances(Object.fromEntries(EXAMENES.map((e) => [e.slug, leerAvance(e)]).filter(([, a]) => a)));
@@ -78,78 +78,69 @@ export default function ExamenesIndex() {
 
   const lista = useMemo(() => {
     const q = simplificar(texto);
-    return EXAMENES.filter((e) => (!nivel || e.nivel === nivel)
-      && (!q || simplificar(`${e.titulo} ${e.descripcion} ${e.temas.join(' ')} ${e.categoria}`).includes(q)));
-  }, [texto, nivel]);
-  const cuantos = (n) => EXAMENES.filter((e) => e.nivel === n).length;
-  const limpiar = () => { setTexto(''); setNivel(''); };
+    return EXAMENES.filter((e) => (!area || e.categoria === area)
+      && (!q || simplificar(`${e.titulo} ${e.descripcion} ${e.temas.join(' ')} ${e.categoria} ${e.nivel}`).includes(q)));
+  }, [texto, area]);
+  const seVen = new Set((todos || texto.trim() ? lista : lista.slice(0, VISTA_INICIAL)).map((e) => e.slug));
+  const buscar = (t) => { setTexto(t); setArea(''); };
 
   return (
-    <div className="es min-h-screen">
+    <div className="min-h-screen bg-white">
       <SiteHeader />
       <main>
-        <Encabezado
-          migas={[['Inicio', '/'], ['Exámenes']]}
-          titulo={META_EXAMENES.h1}
-          texto="Elige un tema, responde y lee la explicación de cada respuesta. Al final sabrás qué repasar."
-          datos={[`${EXAMENES.length} exámenes`, `${TOTAL} preguntas, 10 en cada uno`, 'Gratis y sin registro']}
-          nota="Práctica educativa. No genera certificado ni reemplaza la evaluación de un curso."
-        >
-          <div className="es-herramientas">
-            <BuscarEnLista etiqueta="Buscar un tema" ejemplo="Insulina, antibióticos, asma…" valor={texto} onCambio={setTexto} />
-            <Filtros
-              etiqueta="Filtrar por nivel"
-              valor={nivel}
-              onCambio={setNivel}
-              opciones={[['', 'Todos', EXAMENES.length], ['Intermedio', 'Intermedio', cuantos('Intermedio')], ['Avanzado', 'Avanzado', cuantos('Avanzado')]]}
-            />
-            <p className="es-oculto" role="status">{lista.length === 1 ? '1 examen' : `${lista.length} exámenes`}</p>
-          </div>
-        </Encabezado>
-        <div className="es-ancho es-cuerpo">
+        <div className="pg practi">
+          <HeroeFoto
+            fondo="l"
+            carpeta="/img/recursos"
+            foto="examenes"
+            alt="Química farmacéutica responde un examen en una biblioteca luminosa"
+            migas={[{ label: 'Inicio', to: '/' }, { label: 'Exámenes' }]}
+            icono={ClipboardCheck}
+            etiqueta="Práctica abierta"
+            titulo={<>Exámenes interactivos <em>para estudiar y repasar</em></>}
+            talla="md"
+            lead="Preguntas de farmacia y salud con corrección inmediata, explicaciones y enlaces a los contenidos que necesitas para repasar. Sin registro y sin costo."
+            buscador={{ etiqueta: 'Busca un examen', valor: texto, onCambio: buscar, sugerencias: ['Diabetes', 'Hipertensión', 'Calidad'] }}
+            ficha={{ icono: Zap, linea: 'Corrección inmediata', destacado: 'Sin registro y sin costo' }}
+          />
 
-          {GRUPOS.map(([grupo, para, Icono]) => {
-            const suyos = lista.filter((e) => grupoDe(e) === grupo);
-            return suyos.length > 0 && (
-              <section key={grupo} className="es-grupo">
-                <TituloDeGrupo Icono={Icono} titulo={grupo} texto={para} />
-                <ul className="es-cartas">
-                  {suyos.map((e) => {
-                    const [antes, tema] = partirTitulo(e.titulo);
+          <section className="s2 dr1" id="lista">
+            <div className="wrap">
+              <aside>
+                <div className="s2h"><h2>Elige tu examen</h2></div>
+                <div role="group" aria-label="Filtrar por área">
+                  {[['', EXAMENES.length], ...AREAS].map(([a, n]) => (
+                    <button key={a} type="button" className={area === a ? 'on' : ''} aria-pressed={area === a} onClick={() => { setArea(a); setTodos(false); }}>
+                      <span>{a || 'Todos'}</span>{' '}<em>{n}</em>
+                    </button>
+                  ))}
+                </div>
+              </aside>
+              <div>
+                <p className="practi-fuera" role="status">{lista.length === 1 ? '1 examen' : `${lista.length} exámenes`}</p>
+                {lista.length > 0
+                  ? <div className="rw1 hh" aria-hidden="true"><span>Examen</span><span>Duración</span></div>
+                  : <Vacio titulo="No encontramos ese examen" onVerTodo={() => buscar('')}>Prueba con una enfermedad o un grupo de medicamentos.</Vacio>}
+                <ul>
+                  {EXAMENES.map((e) => {
                     const a = avances[e.slug];
                     return (
-                      <Tarjeta
-                        key={e.slug}
-                        ruta={e.ruta}
-                        antes={antes}
-                        titulo={tema}
-                        texto={temasDe(e)}
-                        datos={[e.nivel, e.duracion]}
-                        estado={a && `Vas en la ${a.i + 1} de ${a.ids.length}`}
-                      />
+                      <li key={e.slug} hidden={!seVen.has(e.slug)}>
+                        <Link className="rw1" to={e.ruta}>
+                          <span><b>{e.titulo}</b><em>{e.categoria} · {e.nivel}</em></span>
+                          <small className="ck">
+                            <Anillo pct={a ? Math.round((hechasDe(a) / a.ids.length) * 100) : 0} />
+                            {a ? `Vas en la ${a.i + 1} de ${a.ids.length}` : `${e.preguntas.length} preguntas · ${e.duracion}`}
+                          </small>
+                          <span className="go3">{a ? 'Continuar' : 'Empezar'}</span>
+                        </Link>
+                      </li>
                     );
                   })}
                 </ul>
-              </section>
-            );
-          })}
-          {lista.length === 0 && <SinResultados onLimpiar={limpiar}>No hay exámenes con esa búsqueda. Prueba con una enfermedad o un grupo de medicamentos.</SinResultados>}
-
-          <section className="es-seccion">
-            <h2>Cómo aprovecharlos</h2>
-            <ol className="es-pasos">
-              <li><strong>Responde sin buscar</strong>Equivocarte aquí no cuesta nada y te muestra qué falta por repasar.</li>
-              <li><strong>Lee la explicación</strong>Cada respuesta trae el porqué y su fuente, también cuando aciertas.</li>
-              <li><strong>Vuelve en unos días</strong>Repetir el examen después de un tiempo ayuda a recordar mejor que releer.</li>
-            </ol>
-          </section>
-
-          <section className="es-seccion es-curso">
-            <h2>¿Quieres estudiar el tema desde el comienzo?</h2>
-            <p>Los cursos explican paso a paso lo que aquí se pregunta, y el vademécum reúne la información de cada medicamento.</p>
-            <div className="es-botones">
-              <Link to="/cursos" className="es-boton">Ver los cursos</Link>
-              <Link to="/vademecum" className="es-boton es-boton--suave">Abrir el vademécum</Link>
+                {seVen.size < lista.length && <BotonMas onClick={() => setTodos(true)} />}
+                <Aviso>Práctica educativa. No genera certificado ni reemplaza la evaluación de un curso.</Aviso>
+              </div>
             </div>
           </section>
         </div>

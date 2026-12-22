@@ -35,7 +35,10 @@ export default function ArticleComments({ slug }) {
         setMsg('Comentario enviado.');
         setTimeout(() => setMsg(''), 4000);
       }
-    } catch (e) { /* ignore */ }
+      else setMsg('No pudimos enviar tu comentario. Inténtalo de nuevo en un momento.');
+    } catch {
+      setMsg('No pudimos enviar tu comentario. Revisa tu conexión e inténtalo de nuevo.');
+    }
     setSubmitting(false);
   };
 
@@ -43,54 +46,53 @@ export default function ArticleComments({ slug }) {
   const replies = comments.filter(c => c.parent_id);
 
   return (
-    <div className="mt-12 border-t border-gray-200 pt-10">
-      <h2 className="text-xl font-bold text-navy-950 mb-6">💬 Comentarios y preguntas</h2>
-      {msg && <div className="mb-4 p-3 bg-edvanta-mint border border-teal-200 rounded-xl text-sm text-edvanta-tealdark">{msg}</div>}
-      <form onSubmit={submit} className="mb-8 space-y-3">
+    <section className="bp-com">
+      <h2>Comentarios y preguntas</h2>
+      <p role="status" className={msg ? 'mb-5 rounded-2xl bg-[#e2f3f2] px-5 py-3 text-[15px] text-[#1c5257]' : 'sr-only'}>{msg}</p>
+      <form onSubmit={submit}>
         {replyTo && (
-          <div className="flex items-center gap-2 text-xs text-gray-500">
-            <span>Respondiendo</span>
-            <button type="button" onClick={() => setReplyTo(null)} className="text-teal-600 hover:underline">Cancelar</button>
-          </div>
+          <p className="flex items-center gap-3 text-[15px] text-edvanta-muted">
+            Respondiendo a {comments.find((c) => c.id === replyTo)?.user_name || 'un comentario'}
+            <button type="button" onClick={() => setReplyTo(null)} className="bp-lk min-h-11">Cancelar</button>
+          </p>
         )}
-        <input type="text" value={name} onChange={e => setName(e.target.value)} placeholder="Tu nombre" required
-          className="w-full rounded-xl border border-gray-200 px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal-200" />
-        <textarea value={body} onChange={e => setBody(e.target.value)} placeholder="Escribe tu comentario..." rows={3} required
-          className="w-full rounded-xl border border-gray-200 p-3 text-sm focus:outline-none focus:ring-2 focus:ring-teal-200 resize-none" />
-        <button type="submit" disabled={submitting || !name.trim() || !body.trim()}
-          className="px-5 py-2.5 bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold rounded-full transition-colors disabled:opacity-50">
-          {submitting ? 'Enviando...' : 'Comentar'}
+        <label htmlFor="com-nombre">Tu nombre</label>
+        <input id="com-nombre" type="text" autoComplete="given-name" value={name} onChange={e => setName(e.target.value)} required />
+        <label htmlFor="com-texto">Tu comentario o pregunta</label>
+        <textarea id="com-texto" value={body} onChange={e => setBody(e.target.value)} rows={3} required />
+        <button type="submit" disabled={submitting || !name.trim() || !body.trim()} className="bp-bot bp-bot--p">
+          {submitting ? 'Enviando…' : 'Comentar'}
         </button>
       </form>
       {topComments.length === 0 ? (
-        <p className="text-sm text-gray-400 text-center py-6">No hay comentarios todavía. Sé el primero en comentar.</p>
+        <p className="mt-8 text-[15px] text-edvanta-muted">Todavía no hay comentarios. Deja el primero.</p>
       ) : (
-        <div className="space-y-5">
+        <div className="mt-10 space-y-6">
           {topComments.map(comment => {
             const commentReplies = replies.filter(r => r.parent_id === comment.id);
             return (
-              <div key={comment.id} className="border-b border-gray-100 pb-4 last:border-0">
+              <div key={comment.id} className="border-b border-edvanta-border pb-5 last:border-0">
                 <div className="flex items-center gap-2 mb-1.5">
-                  <div className="w-8 h-8 rounded-full bg-teal-100 flex items-center justify-center text-xs font-bold text-edvanta-tealdark">
+                  <div className="w-8 h-8 rounded-full bg-[#e2f3f2] flex items-center justify-center text-xs font-bold text-edvanta-tealdark">
                     {comment.user_name?.charAt(0)?.toUpperCase() || '?'}
                   </div>
                   <div>
-                    <span className="text-sm font-semibold text-navy-900">{comment.user_name}</span>
-                    <span className="text-xs text-gray-400 ml-2">{new Date(comment.created_at).toLocaleDateString('es-CO')}</span>
+                    <span className="text-sm font-semibold text-edvanta-deep">{comment.user_name}</span>
+                    <span className="text-xs text-edvanta-muted ml-2">{new Date(comment.created_at).toLocaleDateString('es-CO')}</span>
                   </div>
                 </div>
-                <p className="text-sm text-gray-600 ml-10">{comment.body}</p>
-                <button onClick={() => setReplyTo(comment.id)} className="ml-10 mt-1.5 text-xs text-teal-600 hover:underline">Responder</button>
+                <p className="text-[15px] leading-7 text-edvanta-ink ml-10">{comment.body}</p>
+                <button type="button" onClick={() => { setReplyTo(comment.id); document.getElementById('com-texto')?.focus(); }} className="bp-lk ml-10 min-h-11 text-sm">Responder</button>
                 {commentReplies.map(reply => (
-                  <div key={reply.id} className="ml-10 mt-3 pl-4 border-l-2 border-teal-100">
+                  <div key={reply.id} className="ml-10 mt-3 pl-4 border-l-2 border-[#bcd6d8]">
                     <div className="flex items-center gap-2 mb-1">
-                      <div className="w-6 h-6 rounded-full bg-sand-100 flex items-center justify-center text-xs font-bold text-deepblue-600">
+                      <div className="w-6 h-6 rounded-full bg-[#f1effa] flex items-center justify-center text-xs font-bold text-edvanta-deep">
                         {reply.user_name?.charAt(0)?.toUpperCase() || '?'}
                       </div>
-                      <span className="text-sm font-semibold text-navy-900">{reply.user_name}</span>
-                      <span className="text-xs text-gray-400">{new Date(reply.created_at).toLocaleDateString('es-CO')}</span>
+                      <span className="text-sm font-semibold text-edvanta-deep">{reply.user_name}</span>
+                      <span className="text-xs text-edvanta-muted">{new Date(reply.created_at).toLocaleDateString('es-CO')}</span>
                     </div>
-                    <p className="text-sm text-gray-600 ml-8">{reply.body}</p>
+                    <p className="text-[15px] leading-7 text-edvanta-ink ml-8">{reply.body}</p>
                   </div>
                 ))}
               </div>
@@ -98,6 +100,6 @@ export default function ArticleComments({ slug }) {
           })}
         </div>
       )}
-    </div>
+    </section>
   );
 }

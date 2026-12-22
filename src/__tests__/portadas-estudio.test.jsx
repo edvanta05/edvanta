@@ -4,9 +4,11 @@ import { MemoryRouter } from 'react-router-dom';
 import ExamenesIndex from '../pages/ExamenesIndex';
 import CasosClinicosIndex, { casoRecomendado } from '../pages/CasosClinicosIndex';
 import VademecumIndex from '../pages/VademecumIndex';
+import MedicamentosIndex from '../pages/MedicamentosIndex';
 import { EXAMENES } from '../data/examenes';
 import { CASOS } from '../data/casosClinicos';
 import { GRUPOS_VADEMECUM, MONOGRAFIAS } from '../data/vademecum';
+import { FICHAS } from '../data/medicamentos/fichas.js';
 import { guardarAvance } from '../lib/estudio/intento.js';
 import { guardarIntento } from '../lib/casosClinicos/progreso.js';
 
@@ -15,8 +17,9 @@ vi.mock('../components/edvanta/SiteFooter', () => ({ default: () => null }));
 
 const abrir = (Pagina) => render(<MemoryRouter><Pagina /></MemoryRouter>);
 const rutas = () => new Set([...document.querySelectorAll('main a')].map((a) => a.getAttribute('href')));
-const tarjetas = () => document.querySelectorAll('.es-carta').length;
-const buscar = (t) => fireEvent.change(screen.getByRole('textbox'), { target: { value: t } });
+// Las filas ocultas siguen en la página (para los buscadores); aquí se cuentan las que se ven.
+const visibles = (zona = '#lista') => [...document.querySelectorAll(`${zona} li`)].filter((li) => !li.closest('[hidden]')).length;
+const buscar = (t) => fireEvent.change(screen.getByRole('searchbox'), { target: { value: t } });
 
 beforeEach(() => { window.localStorage.clear(); window.scrollTo = () => {}; });
 afterEach(cleanup);
@@ -26,20 +29,24 @@ describe('portada de exámenes', () => {
     abrir(ExamenesIndex);
     const r = rutas();
     EXAMENES.forEach((e) => expect(r.has(e.ruta), e.ruta).toBe(true));
-    expect(tarjetas()).toBe(EXAMENES.length);
-    expect(screen.getByRole('link', { name: /^Examen de Hipertensión arterial$/ })).toBeTruthy();
+    expect(screen.getByRole('link', { name: /^Examen de hipertensión arterial/i })).toBeTruthy();
+    expect(visibles()).toBeLessThan(EXAMENES.length);
+    fireEvent.click(screen.getByRole('button', { name: 'Mostrar más' }));
+    expect(visibles()).toBe(EXAMENES.length);
   });
 
-  it('busca sin tildes, filtra por nivel y ofrece salida si no hay nada', () => {
+  it('busca sin tildes, filtra por área y ofrece salida si no hay nada', () => {
     abrir(ExamenesIndex);
     buscar('anticoagulacion');
-    expect(tarjetas()).toBeGreaterThan(0);
-    expect(tarjetas()).toBeLessThan(EXAMENES.length);
+    expect(visibles()).toBeGreaterThan(0);
+    expect(visibles()).toBeLessThan(EXAMENES.length);
     buscar('zzzz');
-    expect(tarjetas()).toBe(0);
-    fireEvent.click(screen.getByRole('button', { name: 'Ver todos' }));
-    fireEvent.click(screen.getByRole('button', { name: /^Avanzado/ }));
-    expect(tarjetas()).toBe(EXAMENES.filter((e) => e.nivel === 'Avanzado').length);
+    expect(visibles()).toBe(0);
+    fireEvent.click(screen.getByRole('button', { name: /^Ver todo/ }));
+    expect(visibles()).toBeGreaterThan(0);
+    const antimicrobianos = EXAMENES.filter((e) => e.categoria === 'Antimicrobianos').length;
+    fireEvent.click(screen.getByRole('button', { name: `Antimicrobianos ${antimicrobianos}` }));
+    expect(visibles()).toBe(antimicrobianos);
   });
 
   it('muestra por dónde va un examen sin terminar', () => {
@@ -56,7 +63,19 @@ describe('portada de casos clínicos', () => {
     const r = rutas();
     CASOS.forEach((c) => expect(r.has(`/casos-clinicos/${c.slug}`), c.slug).toBe(true));
     fireEvent.click(screen.getByRole('button', { name: /^Digestivo/ }));
-    expect(tarjetas()).toBe(CASOS.filter((c) => c.area === 'digestivo').length);
+    expect(visibles()).toBe(CASOS.filter((c) => c.area === 'digestivo').length);
+  });
+
+  it('deja probar una pregunta real y explica la respuesta', () => {
+    abrir(CasosClinicosIndex);
+    const caso = CASOS.find((c) => c.slug === 'hipertension-arterial');
+    const [p] = caso.preguntas;
+    const opciones = within(screen.getByRole('group', { name: 'Opciones de respuesta' }));
+    fireEvent.click(opciones.getByText(p.opciones[(p.correcta + 1) % p.opciones.length]).closest('button'));
+    expect(screen.getByText(/^No es correcto/)).toBeTruthy();
+    fireEvent.click(opciones.getByText(p.opciones[p.correcta]).closest('button'));
+    expect(screen.getByText(/^Correcto/)).toBeTruthy();
+    expect(screen.getByRole('link', { name: /Resolver el caso completo/ }).getAttribute('href')).toBe('/casos-clinicos/hipertension-arterial');
   });
 
   it('recomienda el siguiente caso sin hacer y muestra el avance', () => {
@@ -80,6 +99,40 @@ describe('portada del vademécum', () => {
     abrir(VademecumIndex);
     const r = rutas();
     [...GRUPOS_VADEMECUM, ...MONOGRAFIAS].forEach((m) => expect(r.has(`/vademecum/${m.slug}`), m.slug).toBe(true));
-    expect(screen.getByRole('combobox', { name: 'Buscar un medicamento' })).toBeTruthy();
+  });
+
+  it('cambia la monografía al tocar un lomo', () => {
+    abrir(VademecumIndex);
+    const g = GRUPOS_VADEMECUM[1];
+    const lomo = screen.getByRole('button', { name: 'Hipertensión arterial' });
+    fireEvent.click(lomo);
+    expect(lomo.getAttribute('aria-pressed')).toBe('true');
+    expect(screen.getByRole('link', { name: /^Abrir la monografía/ }).getAttribute('href')).toBe(`/vademecum/${g.slug}`);
+  });
+
+  it('el buscador encuentra grupos y medicamentos, y tiene salida', () => {
+    abrir(VademecumIndex);
+    buscar('semaglutida');
+    expect(screen.getByRole('link', { name: /^Semaglutida/ })).toBeTruthy();
+    const repisa = within(screen.getByRole('group', { name: 'Elegir una monografía' }));
+    expect(repisa.getByRole('button', { name: 'Obesidad' }).className).not.toMatch(/off/);
+    expect(repisa.getByRole('button', { name: 'Tiroides' }).className).toMatch(/off/);
+    buscar('zzzzzz');
+    fireEvent.click(screen.getByRole('button', { name: /^Ver todo/ }));
+    expect(visibles('#medicamentos')).toBeGreaterThan(0);
+  });
+});
+
+describe('fichas de medicamentos', () => {
+  it('enlaza todas las fichas, cambia de letra y busca en todas', () => {
+    abrir(MedicamentosIndex);
+    const r = rutas();
+    FICHAS.forEach((f) => expect(r.has(`/medicamentos/${f.slug}`), f.slug).toBe(true));
+    const conB = FICHAS.filter((f) => f.nombre.startsWith('B')).length;
+    fireEvent.click(screen.getByRole('button', { name: 'Letra B' }));
+    expect(visibles()).toBe(conB);
+    buscar('aspirina');
+    expect(screen.getByRole('link', { name: /^Aspirina/ })).toBeTruthy();
+    expect(visibles()).toBeLessThan(FICHAS.length);
   });
 });

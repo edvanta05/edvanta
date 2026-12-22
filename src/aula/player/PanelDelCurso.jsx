@@ -1,206 +1,94 @@
 /**
- * ============================================================
- *  PanelDelCurso.jsx — La columna derecha de la clase
+ * El panel de estudio de la clase: el contenido del curso, lo que hay por
+ * hacer en la clase y los apuntes de quien estudia. Queda junto al video y,
+ * en el teléfono, justo debajo.
  *
- *  Dos pestañas: el contenido del curso y los apuntes de quien
- *  estudia. No hay una tercera de actividades porque todavía no
- *  existen: una pestaña que se abre y no tiene nada dentro gasta
- *  un clic y enseña a desconfiar del resto.
- *
- *  Los apuntes se guardan solos, pero no en cada tecla: eso serían
- *  decenas de peticiones por párrafo. Se espera a que la persona
- *  deje de escribir.
- * ============================================================
+ * Las piezas son las de la página de clase (components/clase); aquí solo
+ * se traducen los datos del aula.
  */
+import { Link } from 'react-router-dom';
+import { ClipboardCheck, FileText, MessageSquare } from 'lucide-react';
+import { Actividades, PanelDeEstudio, Temario } from '../../components/clase/piezas';
+import ApuntesDelAula from '../../components/clase/ApuntesDelAula';
+import { actividadesDeExperiencia } from '../../components/experiencia/indice';
 
-import { useCallback, useEffect, useRef, useState } from 'react';
-import { NotebookPen, ListTree, Check, Loader2 } from 'lucide-react';
-import { get, put } from '../api';
-import { ProgressBar } from '../ui/Page';
+const ICONO = { quiz: ClipboardCheck, activity: FileText, forum: MessageSquare };
+const TIPO = { quiz: 'Quiz', activity: 'Actividad', forum: 'Foro' };
+const ESTADO = {
+  pendiente: 'Pendiente',
+  en_curso: 'En curso',
+  aprobado: 'Aprobado',
+  finalizado: 'Finalizado',
+  borrador: 'Borrador',
+  pendiente_revision: 'Pendiente de revisión',
+  calificado: 'Calificado',
+  sin_entregar: 'Sin entregar',
+};
+const HECHO = new Set(['aprobado', 'calificado', 'finalizado']);
 
-const PAUSA_ANTES_DE_GUARDAR = 1200;
+const detalle = (r) => [
+  TIPO[r.type] || 'Foro',
+  r.weight ? `${r.weight} %` : 'formativo',
+  ESTADO[r.state] || ESTADO.pendiente,
+].join(', ');
 
-function Pestana({ activa, onClick, icono: Icono, children, id, panelId }) {
+/** Quizzes, actividades y foros de una unidad, debajo de sus clases. */
+function Recursos({ items = [], resourceHref }) {
+  if (!items.length) return null;
   return (
-    <button
-      type="button"
-      role="tab"
-      id={id}
-      aria-selected={activa}
-      aria-controls={panelId}
-      onClick={onClick}
-      className="aula-player-tab"
-    >
-      <Icono className="h-4 w-4" aria-hidden="true" />
-      {children}
-    </button>
+    <ul className="er">
+      {items.map((r) => {
+        const Icono = ICONO[r.type] || FileText;
+        const href = resourceHref?.(r.type, r.id);
+        const dentro = <><i aria-hidden="true"><Icono className="i" /></i><span>{r.title}<small>{detalle(r)}</small></span></>;
+        return <li key={`${r.type}-${r.id}`}>{href ? <Link to={href}>{dentro}</Link> : <span>{dentro}</span>}</li>;
+      })}
+    </ul>
   );
 }
 
-function Apuntes({ courseId, lessonId }) {
-  const [texto, setTexto] = useState('');
-  const [estado, setEstado] = useState('cargando');
-  const temporizador = useRef(null);
-  const ultimoGuardado = useRef('');
-  // Lo que hay escrito ahora mismo, para poder guardarlo al desmontar
-  // sin que el efecto dependa del estado.
-  const pendiente = useRef('');
-  const guardarRef = useRef(null);
+export default function PanelDelCurso({ snapshot, lesson, lessonHref, lessonState, courseId, resourceHref = null, avance }) {
+  let n = 0;
+  const unidades = snapshot.modules.map((m, i) => ({
+    clave: m.id,
+    numero: i + 1,
+    titulo: m.title,
+    etiqueta: m.requierePago ? 'Curso completo' : null,
+    actual: m.lessons.some((l) => l.id === lesson.id),
+    clases: m.lessons.map((l) => {
+      n += 1;
+      const s = lessonState(l.id);
+      return {
+        clave: l.id,
+        ruta: lessonHref(l.id),
+        numero: n,
+        titulo: l.title,
+        minutos: l.durationMinutes,
+        estado: s.status,
+        motivo: s.reason,
+        actual: l.id === lesson.id,
+        nota: [s.status === 'en_progreso' && l.id !== lesson.id && 'En progreso', !l.isRequired && 'Opcional'].filter(Boolean).join(', '),
+      };
+    }),
+    extra: <Recursos items={m.resources} resourceHref={resourceHref} />,
+  }));
 
-  useEffect(() => {
-    let vivo = true;
-    setEstado('cargando');
-    get(`/me/courses/${courseId}/lessons/${lessonId}/note`)
-      .then((n) => {
-        if (!vivo) return;
-        setTexto(n.body || '');
-        ultimoGuardado.current = n.body || '';
-        pendiente.current = n.body || '';
-        setEstado('listo');
-      })
-      .catch(() => { if (vivo) setEstado('error'); });
-    return () => {
-      vivo = false;
-      window.clearTimeout(temporizador.current);
-    };
-  }, [courseId, lessonId]);
-
-  const guardar = useCallback(async (valor) => {
-    if (valor === ultimoGuardado.current) return;
-    setEstado('guardando');
-    try {
-      await put(`/me/courses/${courseId}/lessons/${lessonId}/note`, { body: valor });
-      ultimoGuardado.current = valor;
-      setEstado('guardado');
-    } catch {
-      setEstado('error');
-    }
-  }, [courseId, lessonId]);
-
-  guardarRef.current = guardar;
-
-  const alEscribir = (valor) => {
-    setTexto(valor);
-    pendiente.current = valor;
-    setEstado('escribiendo');
-    window.clearTimeout(temporizador.current);
-    temporizador.current = window.setTimeout(() => guardar(valor), PAUSA_ANTES_DE_GUARDAR);
-  };
-
-  // Si cierra la pestaña a media escritura, se guarda antes de salir.
-  //
-  // El efecto NO lleva dependencias a propósito. Con [texto] dentro, su
-  // limpieza se ejecutaba en cada tecla: cancelaba el temporizador que
-  // acababa de ponerse y guardaba el texto anterior, así que lo último
-  // escrito no llegaba nunca. Por eso lo pendiente viaja en una
-  // referencia, que siempre tiene el valor de ahora.
-  useEffect(() => () => {
-    window.clearTimeout(temporizador.current);
-    if (pendiente.current !== ultimoGuardado.current) guardarRef.current(pendiente.current);
-  }, []);
-
-  const aviso = {
-    cargando: 'Abriendo tus apuntes…',
-    escribiendo: 'Se guarda solo…',
-    guardando: 'Guardando…',
-    guardado: 'Guardado',
-    error: 'No se pudo guardar. Revisa tu conexión.',
-    listo: '',
-  }[estado];
+  const recursos = (snapshot.modules[lesson.moduleIndex]?.resources || [])
+    .map((r) => ({ clave: `${r.type}-${r.id}`, titulo: r.title, ruta: resourceHref?.(r.type, r.id), estado: detalle(r), hecha: HECHO.has(r.state) }))
+    .filter((r) => r.ruta);
+  const items = lesson.blocks
+    .filter((b) => b.type === 'experiencia')
+    .flatMap((b) => actividadesDeExperiencia(b.data, `clase-${b.id}`, avance));
 
   return (
-    <div className="flex h-full flex-col gap-2">
-      <label htmlFor="apunte" className="text-sm font-bold text-[var(--aula-text)]">
-        Tus apuntes de esta clase
-      </label>
-      <p className="text-xs leading-5 text-[var(--aula-muted)]">
-        Solo los ves tú. Se guardan solos y siguen aquí cuando vuelvas.
-      </p>
-      <textarea
-        id="apunte"
-        value={texto}
-        onChange={(e) => alEscribir(e.target.value)}
-        disabled={estado === 'cargando'}
-        placeholder="Lo que no quieres olvidar de esta clase…"
-        className="min-h-[14rem] flex-1 resize-none rounded-[var(--aula-radius)] border border-[var(--aula-border)] bg-white p-3 text-sm leading-6 outline-none transition focus:border-[var(--aula-secondary)] focus:ring-2 focus:ring-[var(--aula-secondary-soft)] disabled:opacity-60"
-      />
-      <p
-        role="status"
-        className={`flex min-h-5 items-center gap-1.5 text-xs font-semibold ${
-          estado === 'error' ? 'text-[var(--aula-danger)]' : 'text-[var(--aula-muted)]'
-        }`}
-      >
-        {estado === 'guardando' && <Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden="true" />}
-        {estado === 'guardado' && <Check className="h-3.5 w-3.5 text-[var(--aula-secondary)]" aria-hidden="true" />}
-        {aviso}
-      </p>
-    </div>
-  );
-}
-
-export default function PanelDelCurso({
-  snapshot, lesson, lessonHref, lessonState, progress, Outline, courseId, onNavigate, resourceHref = null,
-}) {
-  const [pestana, setPestana] = useState('contenido');
-
-  return (
-    <div className="flex h-full flex-col">
-      <div role="tablist" aria-label="Panel del curso" className="aula-player-tabs">
-        <Pestana
-          id="pestana-contenido" panelId="panel-contenido"
-          activa={pestana === 'contenido'} onClick={() => setPestana('contenido')} icono={ListTree}
-        >
-          Contenido
-        </Pestana>
-        <Pestana
-          id="pestana-apuntes" panelId="panel-apuntes"
-          activa={pestana === 'apuntes'} onClick={() => setPestana('apuntes')} icono={NotebookPen}
-        >
-          Apuntes
-        </Pestana>
-      </div>
-
-      {progress && (
-        <div className="aula-player-progress">
-          <div className="aula-player-progress__top">
-            <span>Tu avance</span>
-            <strong>{Math.round(progress.pct)} %</strong>
-          </div>
-          <ProgressBar value={progress.pct} label="Avance del curso" size="sm" />
-          <p className="aula-player-progress__hint">
-            Este progreso representa la cantidad de contenido del curso que has completado.
-          </p>
-        </div>
-      )}
-
-      <div className="min-h-0 flex-1">
-        <div id="panel-contenido" role="tabpanel" aria-labelledby="pestana-contenido" hidden={pestana !== 'contenido'}>
-          <Outline
-            snapshot={snapshot}
-            currentId={lesson.id}
-            lessonHref={lessonHref}
-            lessonState={lessonState}
-            onNavigate={onNavigate}
-            resourceHref={resourceHref}
-          />
-        </div>
-        <div
-          id="panel-apuntes"
-          role="tabpanel"
-          aria-labelledby="pestana-apuntes"
-          hidden={pestana !== 'apuntes'}
-          className="h-full pt-3"
-        >
-          {/* Se monta solo al abrir la pestaña: así no se piden los apuntes
-              de cada clase que alguien simplemente hojea. */}
-          {pestana === 'apuntes' && courseId && <Apuntes courseId={courseId} lessonId={lesson.id} />}
-          {pestana === 'apuntes' && !courseId && (
-            <p className="text-sm text-[var(--aula-muted)]">
-              Los apuntes están disponibles cuando cursas, no en la vista previa.
-            </p>
-          )}
-        </div>
-      </div>
-    </div>
+    <PanelDeEstudio
+      clave={lesson.id}
+      contenido={<Temario unidades={unidades} />}
+      actividades={<Actividades items={items} titulo="De esta unidad" recursos={recursos} />}
+      apuntes={courseId
+        // Con key: cada clase guarda lo suyo antes de abrir la siguiente.
+        ? <ApuntesDelAula key={lesson.id} courseId={courseId} lessonId={lesson.id} />
+        : <p className="va">Los apuntes están disponibles cuando cursas, no en la vista previa.</p>}
+    />
   );
 }

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { GraduationCap, Lock } from 'lucide-react';
 import FstHeader from '../components/fst/FstHeader';
 import FstFooter from '../components/fst/FstFooter';
 import FstSectionTitle from '../components/fst/FstSectionTitle';
@@ -34,11 +35,11 @@ export default function MisCursos() {
         <div className="py-20 text-center">
           <div className="max-w-md mx-auto px-4">
             <div className="w-16 h-16 rounded-2xl bg-teal-50 flex items-center justify-center mx-auto mb-5">
-              <span className="text-3xl">🔒</span>
+              <Lock className="h-7 w-7 text-edvanta-tealdark" aria-hidden="true" />
             </div>
             <h1 className="font-display text-2xl font-extrabold text-edvanta-deep mb-3">Inicia sesión para ver tus cursos</h1>
             <p className="text-edvanta-muted mb-6">Regístrate o inicia sesión para acceder a tus cursos inscritos y guardar tu progreso.</p>
-            <Link to="/academia?login=1" className="inline-flex items-center gap-2 px-7 py-3 bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold rounded-full transition-colors shadow-sm">
+            <Link to="/academia?login=1" className="inline-flex items-center gap-2 px-7 py-3 bg-edvanta-tealdark hover:bg-edvanta-deep text-white text-sm font-semibold rounded-full transition-colors shadow-sm">
               Iniciar sesión
             </Link>
           </div>
@@ -68,7 +69,7 @@ export default function MisCursos() {
                 <span className="text-3xl">📚</span>
               </div>
               <p className="text-edvanta-muted mb-4">No estás inscrita en ningún curso todavía.</p>
-              <Link to="/academia" className="inline-flex items-center gap-2 px-6 py-2.5 bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold rounded-full transition-colors">
+              <Link to="/academia" className="inline-flex items-center gap-2 px-6 py-2.5 bg-edvanta-tealdark hover:bg-edvanta-deep text-white text-sm font-semibold rounded-full transition-colors">
                 Explorar cursos
               </Link>
             </div>
@@ -82,11 +83,11 @@ export default function MisCursos() {
                     to={`/academia/curso/${course.slug}`}
                     className="group flex flex-col bg-white rounded-2xl border border-edvanta-border shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 overflow-hidden"
                   >
-                    <div className="aspect-[16/9] bg-gradient-to-br from-teal-500 to-edvanta-violet flex items-center justify-center relative">
+                    <div className="aspect-[16/9] bg-gradient-to-br from-[#efecf9] to-[#d5eeee] flex items-center justify-center relative">
                       {course.cover_image ? (
                         <img src={course.cover_image} alt={course.title} loading="lazy" decoding="async" className="w-full h-full object-cover" />
                       ) : (
-                        <span className="text-5xl">🎓</span>
+                        <GraduationCap className="h-12 w-12 text-edvanta-tealdark" aria-hidden="true" />
                       )}
                       <span className="absolute top-3 left-3 chip bg-white/90 text-edvanta-deep text-xs font-semibold px-2.5 py-0.5 rounded-full">
                         {course.category}

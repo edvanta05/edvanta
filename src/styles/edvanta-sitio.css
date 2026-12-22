@@ -215,7 +215,7 @@
   :where(.pg) .logo img{width:104px}
   :where(.pg) .sb{order:5;flex:1 0 100%}
   :where(.pg) .fld{height:54px}
-  :where(.pg) .fld .go{width:42px;height:42px}
+  :where(.pg) .fld .go{width:44px;height:44px}
   .pg .exp{margin-left:auto}
   :where(.pg) .menu{grid-template-columns:1fr;gap:6px;max-height:70vh;overflow:auto}
   :where(.pg) .ph{position:relative;display:block;inset:auto;height:400px;object-position:88% 18%}

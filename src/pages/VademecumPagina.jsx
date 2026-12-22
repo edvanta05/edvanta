@@ -6,7 +6,7 @@ import Bloques, { ConCitas } from '../components/vademecum/Bloques';
 import { Icono } from '../components/vademecum/Visuales';
 import BuscadorVademecum from '../components/vademecum/BuscadorVademecum';
 import { Encabezado } from '../components/estudio';
-import { ChevronDown, ChevronRight, List } from 'lucide-react';
+import { BookOpenText, ChevronDown, ChevronRight, List, Pill } from 'lucide-react';
 import '../styles/vademecum-visual.css';
 import { grupoDe, monografiasDelGrupo, paginaDelVademecum } from '../data/vademecum';
 import { jsonLdDePagina, SITIO, TEXTO_CLASES_VADEMECUM } from '../lib/vademecum/html.js';
@@ -176,6 +176,7 @@ export default function VademecumPagina() {
       <main>
         <Encabezado
           migas={[['Inicio', '/'], ['Vademécum', '/vademecum'], ...(grupo ? [[grupo.nombre, `/vademecum/${grupo.slug}`]] : []), [p.nombre]]}
+          icono={p.tipo === 'grupo' ? BookOpenText : Pill}
           etiqueta={p.tipo === 'grupo' ? 'Grupo terapéutico' : p.clase}
           titulo={conBajada ? <>{nombre}<span className="es-oculto">: {resto.join(': ')}</span></> : p.titulo}
           texto={p.resumen}
@@ -216,7 +217,7 @@ export default function VademecumPagina() {
             ))}
 
             {hijos.length > 0 && (
-              <section id="monografias" className="es-seccion scroll-mt-24">
+              <section id="monografias" className="es-seccion">
                 <h2>Monografías del grupo</h2>
                 <ul className="es-enlaces">
                   {hijos.map((h) => <li key={h.slug}><Link to={`/vademecum/${h.slug}`}><span>{h.nombre}<small>{h.resumenCorto}</small></span><ChevronRight size={18} aria-hidden="true" /></Link></li>)}
@@ -225,9 +226,9 @@ export default function VademecumPagina() {
             )}
 
             {(clases.clases.length > 0 || clases.cursos.length > 0) && (
-              <section id="clases" className="es-seccion scroll-mt-24">
+              <section id="clases" className="es-seccion">
                 <h2>Apréndelo en clase</h2>
-                <p className="mb-4 text-base leading-7 text-edvanta-muted">{TEXTO_CLASES_VADEMECUM}</p>
+                <p className="es-prosa mb-4">{TEXTO_CLASES_VADEMECUM}</p>
                 {seguir.length > 0 && (
                   <ul className="es-enlaces">
                     {seguir.map(([t, u, d]) => <li key={u}><Link to={u}><span>{t}<small>{d}</small></span><ChevronRight size={18} aria-hidden="true" /></Link></li>)}
@@ -243,9 +244,9 @@ export default function VademecumPagina() {
             )}
 
             {casosPractica.length > 0 && (
-              <section id="casos-clinicos" className="es-seccion scroll-mt-24">
+              <section id="casos-clinicos" className="es-seccion">
                 <h2>{TITULO_CASOS}</h2>
-                <p className="mb-4 text-base leading-7 text-edvanta-muted">{TEXTO_CASOS}</p>
+                <p className="es-prosa mb-4">{TEXTO_CASOS}</p>
                 <ul className="es-enlaces">
                   {casosPractica.map((c) => <li key={c.ruta}><Link to={c.ruta}><span>{c.titulo}</span><ChevronRight size={18} aria-hidden="true" /></Link></li>)}
                   <li><Link to="/casos-clinicos"><span>Todos los casos clínicos</span><ChevronRight size={18} aria-hidden="true" /></Link></li>
@@ -260,7 +261,7 @@ export default function VademecumPagina() {
               </section>
             )}
 
-            <section id="referencias" className="es-seccion scroll-mt-24">
+            <section id="referencias" className="es-seccion">
               <h2>Referencias</h2>
               <ol className="es-refs">
                 {p.referencias.map((r, i) => (

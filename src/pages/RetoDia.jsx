@@ -158,7 +158,7 @@ export default function RetoDia() {
                 {dayCover && (
                   <img src={dayCover} alt={`Día ${day.day_number} · ${day.title}`} loading="lazy" className="mb-4 aspect-[16/9] w-full rounded-lg object-cover" />
                 )}
-                <p className="text-xs font-bold uppercase tracking-[0.15em] text-teal-600">Día {day.day_number} de 7</p>
+                <p className="text-xs font-semibold text-edvanta-tealdark">Día {day.day_number} de 7</p>
                 <h1 id="day-title" className="mt-2 text-2xl font-semibold leading-tight text-edvanta-deep">{day.title}</h1>
                 {day.description && <p className="mt-3 text-sm leading-6 text-edvanta-muted">{day.description}</p>}
                 <dl className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-xs text-edvanta-muted">
@@ -212,7 +212,7 @@ export default function RetoDia() {
                   <button
                     type="button"
                     onClick={() => setLoginOpen(true)}
-                    className="mt-4 inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-edvanta-blue px-6 text-sm font-semibold text-white hover:bg-edvanta-bluedark"
+                    className="mt-4 inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-edvanta-tealdark px-6 text-sm font-semibold text-white hover:bg-edvanta-deep"
                   >
                     <Icon name="lock" className="h-4 w-4" /> Registrarme o iniciar sesión
                   </button>
@@ -250,12 +250,12 @@ export default function RetoDia() {
               {/* Navegación entre días */}
               <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                 {previousDay ? (
-                  <Link to={`/academia/retos/${challenge.slug}/dia/${previousDay.day_number}`} className="inline-flex min-h-11 items-center justify-center rounded-md border border-edvanta-border bg-white px-4 text-sm font-semibold text-edvanta-muted hover:border-teal-200">
+                  <Link to={`/academia/retos/${challenge.slug}/dia/${previousDay.day_number}`} className="inline-flex min-h-11 items-center justify-center rounded-full border border-edvanta-border bg-white px-4 text-sm font-semibold text-edvanta-muted hover:border-teal-200">
                     Día {previousDay.day_number}
                   </Link>
                 ) : <span />}
                 {nextDay && (
-                  <Link to={`/academia/retos/${challenge.slug}/dia/${nextDay.day_number}`} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-edvanta-blue px-4 text-sm font-semibold text-white hover:bg-edvanta-bluedark">
+                  <Link to={`/academia/retos/${challenge.slug}/dia/${nextDay.day_number}`} className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-edvanta-tealdark px-4 text-sm font-semibold text-white hover:bg-edvanta-deep">
                     Día {nextDay.day_number} <Icon name="arrowRight" className="h-4 w-4" />
                   </Link>
                 )}
@@ -313,7 +313,7 @@ export default function RetoDia() {
                 <button
                   type="button"
                   onClick={shareProgress}
-                  className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md border border-edvanta-border bg-white px-4 text-sm font-semibold text-edvanta-blue hover:bg-edvanta-bg"
+                  className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-full border border-edvanta-border bg-white px-4 text-sm font-semibold text-edvanta-blue hover:bg-edvanta-bg"
                 >
                   <Icon name="message" className="h-4 w-4" /> Compartir mi avance
                 </button>

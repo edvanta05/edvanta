@@ -8,11 +8,11 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { ArrowRight, MessageCircleQuestion, ShieldCheck } from 'lucide-react';
 import FstHeader from '../components/fst/FstHeader';
 import FstFooter from '../components/fst/FstFooter';
-import BrandSwitch from '../components/BrandSwitch';
-import { SafetyNote, AnswerCard, EvidenceButton, LevelBadge } from '../components/fstApp/ui';
-import Icon from '../components/Icon';
+import { LevelBadge } from '../components/fstApp/ui';
+import { AvisoSalud, Boton, Heroe, Pg } from '../components/programas/Piezas';
 import { analyzeQuestion, uid } from '../lib/fstApp/nutrifst';
 import { updatePageSeo } from '../utils/seo';
 import { trackEvent } from '../utils/analytics';
@@ -34,6 +34,23 @@ const greeting = {
   evidence: [],
 };
 
+/** Las referencias que trae la respuesta (el motor ya las entrega completas). */
+function Referencias({ items = [] }) {
+  if (!items.length) return null;
+  return (
+    <details>
+      <summary>{items.length === 1 ? 'Ver la referencia' : `Ver las ${items.length} referencias`}</summary>
+      <ul>
+        {items.map(r => (
+          <li key={r.pmid || r.doi || r.title}>
+            <strong>{r.title}</strong> {r.authors} {r.source}, {r.year}.{r.doi && ` DOI: ${r.doi}.`}{r.pmid && ` PMID: ${r.pmid}.`}
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
 export default function NutriFstPublic() {
   const [messages, setMessages] = useState([
     { id: uid('msg'), role: 'assistant', content: greeting.brief, level: 'verde', evidence: [] },
@@ -54,6 +71,12 @@ export default function NutriFstPublic() {
     });
   }, []);
 
+  // La última respuesta queda a la vista sin mover la página.
+  useEffect(() => {
+    const lista = listRef.current;
+    if (lista && messages.length > 1) lista.scrollTop = lista.scrollHeight;
+  }, [messages, typing]);
+
   const send = text => {
     const question = (text ?? input).trim();
     if (!question || typing) return;
@@ -66,160 +89,104 @@ export default function NutriFstPublic() {
         id: uid('msg'), role: 'assistant', content: answer.brief, level: answer.level, evidence: answer.evidence,
       }]);
       setTyping(false);
-      window.setTimeout(() => listRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
     }, 700);
   };
 
   return (
-    <div className="min-h-screen bg-edvanta-bg font-sans">
+    <div className="min-h-screen bg-white">
       <FstHeader />
-      <main className="pb-16 pt-8">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          {/* Hero */}
-          <section className="text-center">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-edvanta-lilac px-3 py-1 text-xs font-semibold text-edvanta-blue">
-              <Icon name="sparkles" className="h-3.5 w-3.5" /> NutriFST IA · Feliz Sin Tiroides
-            </span>
-            <h1 className="mt-4 font-display text-3xl font-extrabold leading-tight text-edvanta-deep md:text-4xl">
-              Pregúntale a NutriFST
-            </h1>
-            <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-edvanta-muted">
-              Alimentos, interacciones con levotiroxina, menús, suplementos y más.
-              Respuestas educativas con evidencia verificable. Sin necesidad de cuenta.
-            </p>
-          </section>
+      <main>
+        <Pg>
+          <Heroe
+            imagen={{
+              src: '/img/feliz-sin-tiroides-hero-v2.webp', ancho: 1440, alto: 960, encuadre: '70% center',
+              alt: 'Una mujer escribe en su cuaderno junto a un plato de fruta y un vaso de agua',
+            }}
+            ficha={{ icono: ShieldCheck, linea: 'Sin crear cuenta', destacado: 'Pregunta y lee la respuesta' }}
+            migas={[{ to: '/', label: 'Inicio' }, { to: '/feliz-sin-tiroides', label: 'Feliz Sin Tiroides' }, { label: 'NutriFST' }]}
+            icono={MessageCircleQuestion}
+            etiqueta="NutriFST"
+            titulo={<>Resuelve tus dudas de alimentación <em>y levotiroxina</em></>}
+            lead="Pregúntale a NutriFST por alimentos, interacciones, menús y suplementos. Son respuestas educativas ya preparadas, con sus referencias cuando las hay."
+            acciones={<Boton href="#preguntar">Hacer una pregunta</Boton>}
+          />
+        </Pg>
 
-          {/* Safety */}
-          <div className="mt-6">
-            <SafetyNote>
-              NutriFST no diagnostica, no modifica dosis ni reemplaza a tu profesional de salud. Ante una emergencia, busca atención médica inmediata.
-            </SafetyNote>
-          </div>
-
-          {/* Chat */}
-          <section className="mt-6 overflow-hidden rounded-2xl border border-edvanta-border bg-white shadow-sm" aria-label="Chat con NutriFST">
-            <div className="border-b border-edvanta-border bg-edvanta-bg px-4 py-3">
-              <div className="flex items-center gap-2">
-                <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-edvanta-lilac text-[#5E51A8]">
-                  <Icon name="sparkles" className="h-4 w-4" />
-                </span>
-                <div>
-                  <p className="text-sm font-bold text-edvanta-deep">NutriFST IA</p>
-                  <p className="text-xs text-edvanta-muted">Asistente nutricional · respuestas deterministas</p>
-                </div>
+        <section id="preguntar" className="prf-preg">
+          <div>
+            <Pg className="in-pg">
+              <div className="s2h"><h2>¿Qué quieres saber?</h2></div>
+              <p className="pr-prueba">Prueba con una de estas:</p>
+              <div className="pr-fil">
+                {suggestionChips.map(chip => <button key={chip} type="button" onClick={() => send(chip)}>{chip}</button>)}
               </div>
-            </div>
+              <p className="pr-cuidado"><strong>NutriFST no diagnostica, no modifica dosis ni reemplaza a tu profesional de salud.</strong> Ante una emergencia, busca atención médica inmediata.</p>
+            </Pg>
 
-            <div ref={listRef} className="max-h-[28rem] space-y-4 overflow-y-auto p-4" aria-live="polite">
-              {messages.map(message => (
-                <div key={message.id} className={message.role === 'user' ? 'flex justify-end' : 'flex justify-start'}>
-                  <div className={`max-w-[88%] rounded-2xl px-3.5 py-2.5 text-sm leading-6 ${
-                    message.role === 'user'
-                      ? 'rounded-br-md bg-[#031D5C] text-white'
-                      : 'rounded-bl-md border border-edvanta-border bg-edvanta-bg text-edvanta-deep'
-                  }`}>
-                    {message.role === 'assistant' && (
-                      <p className="text-xs font-bold uppercase tracking-widest text-[#5E51A8]">NutriFST</p>
-                    )}
-                    <p className="mt-0.5 whitespace-pre-line">{message.content}</p>
-                    {message.role === 'assistant' && (
-                      <div className="mt-2">
+            <div className="prf-chat" role="region" aria-label="Chat con NutriFST">
+              <div ref={listRef} className="prf-chat__l" role="log" aria-live="polite" tabIndex={0}>
+                {messages.map(message => (
+                  <div key={message.id} className={message.role === 'user' ? 'yo' : 'ella'}>
+                    <p>{message.content}</p>
+                    {message.role === 'assistant' && message.evidence !== undefined && message.id !== messages[0].id && (
+                      <>
                         <LevelBadge level={message.level} />
-                        <EvidenceButton evidenceIds={message.evidence} compact />
-                      </div>
+                        <Referencias items={message.evidence} />
+                      </>
                     )}
                   </div>
-                </div>
-              ))}
-              {typing && (
-                <div className="flex justify-start">
-                  <div className="rounded-2xl rounded-bl-md border border-edvanta-border bg-edvanta-bg px-4 py-3 text-xs text-edvanta-subtle">
-                    Escribiendo…
-                  </div>
-                </div>
-              )}
-            </div>
-
-            <div className="border-t border-edvanta-border p-3">
-              <div className="mb-3 flex gap-2 overflow-x-auto pb-1" aria-label="Preguntas sugeridas">
-                {suggestionChips.map(chip => (
-                  <button
-                    key={chip}
-                    type="button"
-                    onClick={() => send(chip)}
-                    className="shrink-0 rounded-full border border-edvanta-border bg-white px-3 py-1.5 text-xs font-semibold text-[#5E51A8] hover:bg-edvanta-bg"
-                  >
-                    {chip}
-                  </button>
                 ))}
+                {typing && <div className="ella"><p>Escribiendo…</p></div>}
               </div>
-              <form
-                onSubmit={event => { event.preventDefault(); send(); }}
-                className="flex items-center gap-2"
-              >
+              <form onSubmit={event => { event.preventDefault(); send(); }}>
                 <input
                   type="text"
                   value={input}
                   onChange={event => setInput(event.target.value)}
-                  placeholder="Escribe tu pregunta sobre alimentación o levotiroxina…"
-                  className="min-h-11 flex-1 rounded-xl border border-edvanta-border bg-white px-4 text-sm text-edvanta-deep focus:outline-none focus:ring-2 focus:ring-edvanta-teal/30"
-                  aria-label="Tu pregunta"
+                  placeholder="Escribe tu pregunta"
+                  aria-label="Tu pregunta sobre alimentación o levotiroxina"
                 />
-                <button
-                  type="submit"
-                  disabled={typing || !input.trim()}
-                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#031D5C] text-white hover:bg-[#031D5C] disabled:opacity-50"
-                  aria-label="Enviar pregunta"
-                >
-                  <Icon name="arrowRight" className="h-4 w-4" />
-                </button>
+                <button type="submit" disabled={typing || !input.trim()} aria-label="Enviar pregunta"><ArrowRight aria-hidden="true" /></button>
               </form>
             </div>
-          </section>
+          </div>
+        </section>
 
-          {/* CTA cuenta */}
-          <section className="mt-8 rounded-2xl border border-edvanta-mint bg-gradient-to-br from-edvanta-mint to-edvanta-lilac p-6 text-center sm:p-8">
-            <h2 className="font-display text-2xl font-extrabold text-edvanta-deep">
-              Tu espacio completo te espera
-            </h2>
-            <p className="mx-auto mt-2 max-w-xl text-sm leading-6 text-edvanta-muted">
-              Con tu cuenta de Feliz Sin Tiroides puedes guardar tus preguntas, registrar tu medicación,
-              tus síntomas y generar tu reporte de consulta. NutriFST aprende de tus datos.
-            </p>
-            <div className="mt-5 flex flex-col justify-center gap-3 sm:flex-row">
-              <Link
-                to="/fst-app?modo=registro"
-                onClick={() => {
-                  trackEvent('hero_cta_click', { cta: 'crear_cuenta', location: 'nutrifst_public' });
-                  trackFstClick({ section: 'nutrifst', element: 'cta_crear_cuenta', label: 'Crear mi cuenta', destination: '/fst-app?modo=registro' });
-                }}
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-teal-600 px-6 text-sm font-semibold text-white hover:bg-teal-700"
-              >
-                Crear mi cuenta gratis
-              </Link>
-              <a
-                href={waLink('Hola, tengo una duda sobre NutriFST de Feliz Sin Tiroides.')}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={() => trackFstClick({ section: 'nutrifst', element: 'cta_whatsapp', label: 'Hablar con Karla' })}
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-edvanta-border bg-white px-6 text-sm font-semibold text-edvanta-muted hover:bg-edvanta-bg"
-              >
-                <Icon name="message" className="h-4 w-4" /> Hablar con Karla
-              </a>
+        <Pg>
+          <section className="s2 dk pr-sigue">
+            <div className="wrap">
+              <div>
+                <h2>Guarda tus preguntas y tus registros</h2>
+                <p>Con tu cuenta de Feliz Sin Tiroides anotas tu medicación y tus síntomas, y preparas un reporte para tu consulta.</p>
+              </div>
+              <div className="act">
+                <Boton
+                  to="/fst-app?modo=registro"
+                  tono="w"
+                  onClick={() => {
+                    trackEvent('hero_cta_click', { cta: 'crear_cuenta', location: 'nutrifst_public' });
+                    trackFstClick({ section: 'nutrifst', element: 'cta_crear_cuenta', label: 'Crear mi cuenta', destination: '/fst-app?modo=registro' });
+                  }}
+                >
+                  Crear mi cuenta gratis
+                </Boton>
+                <Boton
+                  href={waLink('Hola, tengo una duda sobre NutriFST de Feliz Sin Tiroides.')}
+                  externo
+                  tono="s"
+                  onClick={() => trackFstClick({ section: 'nutrifst', element: 'cta_whatsapp', label: 'Hablar con Karla' })}
+                >
+                  Hablar con Karla
+                </Boton>
+              </div>
             </div>
           </section>
-
-          {/* Aviso */}
-          <section className="mt-8 rounded-xl border border-amber-200 bg-amber-50 p-4">
-            <p className="text-xs leading-6 text-amber-900">
-              <strong>Aviso:</strong> NutriFST IA es una herramienta educativa. No sustituye valoración, diagnóstico,
-              tratamiento ni seguimiento por profesionales de salud.{' '}
-              <Link to="/descargo-medico" className="font-semibold underline">Ver descargo médico</Link>
-            </p>
-          </section>
-        </div>
+          <AvisoSalud>
+            NutriFST IA es una herramienta educativa. No sustituye valoración, diagnóstico, tratamiento ni seguimiento por profesionales de salud.{' '}
+            <Link to="/descargo-medico">Ver descargo médico</Link>
+          </AvisoSalud>
+        </Pg>
       </main>
-      <BrandSwitch current="fst" />
       <FstFooter />
     </div>
   );

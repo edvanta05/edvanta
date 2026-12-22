@@ -1,6 +1,6 @@
 /**
  * ============================================================
- *  /empleo/correos — Plantillas de correo para recursos humanos
+ *  /empleo/plantillas-de-correo-para-recursos-humanos
  *
  *  Herramienta: la persona llena sus datos una vez y las cinco
  *  plantillas quedan listas para copiar o abrir en su correo.
@@ -8,14 +8,18 @@
  */
 
 import { useEffect, useMemo, useState } from 'react';
-import { Check, Copy, Mail, Send } from 'lucide-react';
-import SiteHeader from '../../components/edvanta/SiteHeader';
-import SiteFooter from '../../components/edvanta/SiteFooter';
-import {
-  ArrowLink, Breadcrumb, Btn, Card, CtaBanner, ImageSlot, LandingHero, Section, SectionHeading,
-} from '../../components/edvanta/ui';
+import { Check, Copy, Mail, MonitorSmartphone, Send } from 'lucide-react';
+import { Boton, CajaFormulario, Titulo } from '../../components/edvanta/instituciones';
+import { Cierre, Dos, Encabezado, HeroeSimple, Lista, Pagina, Pg } from '../../components/edvanta/carrera';
 import { CAMPOS_CORREO, PLANTILLAS_CORREO } from '../../data/empleo/correos';
 import { updatePageSeo } from '../../utils/seo';
+
+const REGLAS = [
+  'Escribe el nombre del cargo exactamente como está en la publicación.',
+  'Adjunta la hoja de vida en PDF, nombrada Nombre-Apellido-Cargo.pdf.',
+  'Envía en horario laboral, de martes a jueves si puedes elegir.',
+  'Haz un solo seguimiento por vacante.',
+];
 
 const GUARDADO = 'edvanta_datos_correo';
 
@@ -39,38 +43,18 @@ function Plantilla({ plantilla, datos }) {
   const mailto = `mailto:?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
 
   return (
-    <Card>
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div>
-          <h3 className="text-lg font-bold text-edvanta-deep">{plantilla.titulo}</h3>
-          <p className="mt-1 text-sm text-edvanta-muted">{plantilla.cuando}</p>
-        </div>
-        <div className="flex flex-wrap gap-2">
-          <button
-            type="button"
-            onClick={copiar}
-            className="ed-btn ed-btn--secondary ed-btn--sm"
-          >
-            {copiado
-              ? <><Check className="h-3.5 w-3.5 text-edvanta-teal" aria-hidden="true" />Copiado</>
-              : <><Copy className="h-3.5 w-3.5" aria-hidden="true" />Copiar</>}
-          </button>
-          <a
-            href={mailto}
-            className="ed-btn ed-btn--primary ed-btn--sm"
-          >
-            <Send className="h-3.5 w-3.5" aria-hidden="true" />
-            Abrir en mi correo
-          </a>
-        </div>
+    <article className="ca-cop">
+      <h3>{plantilla.titulo}</h3>
+      <p>{plantilla.cuando}</p>
+      <p className="ca-asunto"><b>Asunto:</b> {asunto}</p>
+      <pre>{cuerpo}</pre>
+      <div className="ca-bcs">
+        <button type="button" className="ca-bc" onClick={copiar} aria-label={`Copiar: ${plantilla.titulo}`}>
+          {copiado ? <><Check className="i" aria-hidden="true" />Copiado</> : <><Copy className="i" aria-hidden="true" />Copiar</>}
+        </button>
+        <a className="ca-bc" href={mailto} aria-label={`Abrir en mi correo: ${plantilla.titulo}`}><Send className="i" aria-hidden="true" />Abrir en mi correo</a>
       </div>
-
-      <p className="mt-5 text-xs font-bold uppercase tracking-[.12em] text-edvanta-muted">Asunto</p>
-      <p className="mt-1 rounded-xl border border-edvanta-border bg-edvanta-bg px-4 py-2.5 text-sm font-semibold text-edvanta-deep">{asunto}</p>
-
-      <p className="mt-4 text-xs font-bold uppercase tracking-[.12em] text-edvanta-muted">Mensaje</p>
-      <pre className="mt-1 whitespace-pre-wrap rounded-xl border border-edvanta-border bg-edvanta-bg p-4 font-sans text-sm leading-6 text-edvanta-deep">{cuerpo}</pre>
-    </Card>
+    </article>
   );
 }
 
@@ -108,117 +92,82 @@ export default function CorreosRRHH() {
   const completos = CAMPOS_CORREO.filter((c) => datos[c.key]?.trim()).length;
 
   return (
-    <>
-      <SiteHeader />
-      <main className="min-h-screen bg-edvanta-bg">
-        <LandingHero
-          breadcrumb={<Breadcrumb className="mb-6" items={[{ label: 'Empleo', to: '/empleo' }, { label: 'Correos a RR. HH.' }]} />}
-          eyebrow="Plantillas de correo"
-          title="El correo que acompaña tu hoja de vida"
+    <Pagina>
+      <Pg>
+        <HeroeSimple
+          migas={[{ label: 'Empleo', to: '/empleo' }, { label: 'Plantillas de correo' }]}
+          src="/img/empleo/escribiendo-correo-postulacion.webp"
+          ancho={1440}
+          alto={1080}
+          alt="Química farmacéutica escribe en su portátil un correo de postulación"
+          icono={Mail}
+          etiqueta="Plantillas de correo"
+          talla="sm"
+          titulo={<Dos a="El correo que acompaña" b="tu hoja de vida" />}
           lead="Llena tus datos una vez y las cinco plantillas quedan listas: postulación, postulación espontánea, seguimiento, agradecimiento y referido."
-          actions={(
+          acciones={(
             <>
-              <Btn href="#datos" icon={Mail}>Completar mis datos</Btn>
-              <Btn to="/hoja-de-vida" variant="secondary">Crear mi hoja de vida</Btn>
+              <Boton href="#datos">Completar mis datos</Boton>
+              <Boton tono="s" href="#plantillas">Ver las plantillas</Boton>
             </>
           )}
-          media={(
-            <ImageSlot
-              ratio="photo"
-              priority
-              src="/img/empleo/escribiendo-correo-postulacion.webp"
-              alt="Química farmacéutica escribiendo en su computador el correo de postulación, con la hoja de vida en PDF ya adjunta"
-            />
-          )}
+          puntos={[
+            { icono: Copy, texto: `${PLANTILLAS_CORREO.length} correos para copiar` },
+            { icono: MonitorSmartphone, texto: 'Tus datos se quedan en este navegador' },
+          ]}
         />
+      </Pg>
 
-        {/* Datos */}
-        <Section id="datos" tone="surface" bordered>
-          <SectionHeading
-            eyebrow="Tus datos"
-            title="Escríbelos una vez"
-            desc="Se guardan solo en este navegador y se aplican a todas las plantillas de abajo."
-          />
-          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {CAMPOS_CORREO.map((c) => (
-              <label key={c.key} className="block">
-                <span className="mb-1 block text-sm font-bold text-edvanta-deep">{c.label}</span>
-                <input
-                  value={datos[c.key] || ''}
-                  onChange={set(c.key)}
-                  placeholder={c.placeholder}
-                  className="min-h-11 w-full rounded-xl border border-edvanta-border px-3.5 text-sm outline-none transition focus:border-edvanta-blue focus:ring-2 focus:ring-edvanta-blue/15"
-                />
-              </label>
-            ))}
+      <section id="datos" className="in-sec in-sec--teal">
+        <div className="in-wrap in-dcol">
+          <div>
+            <Titulo desc="Se guardan solo en este navegador y se aplican a todas las plantillas de abajo.">Escríbelos una vez</Titulo>
+            <p className="in-nota" role="status">{completos} de {CAMPOS_CORREO.length} campos completos.</p>
           </div>
-          <div className="mt-5 flex flex-wrap items-center gap-4">
-            <p className="text-sm text-edvanta-muted" role="status">
-              {completos} de {CAMPOS_CORREO.length} campos completos
-            </p>
-            {completos > 0 && (
-              <button
-                type="button"
-                onClick={() => setDatos({})}
-                className="text-sm font-bold text-edvanta-blue hover:underline"
-              >
-                Borrar mis datos
-              </button>
-            )}
-          </div>
-        </Section>
+          <CajaFormulario titulo="Tus datos">
+            <div className="ca-campos">
+              {CAMPOS_CORREO.map((c) => (
+                <label key={c.key}>
+                  {c.label}
+                  <input value={datos[c.key] || ''} onChange={set(c.key)} placeholder={c.placeholder} />
+                </label>
+              ))}
+            </div>
+            {completos > 0 && <button type="button" className="ca-borrar" onClick={() => setDatos({})}>Borrar mis datos</button>}
+          </CajaFormulario>
+        </div>
+      </section>
 
-        {/* Plantillas */}
-        <Section>
-          <SectionHeading
-            eyebrow="Plantillas"
-            title="Cinco correos para todo el proceso"
-            desc="Revisa el texto antes de enviar: el correo tiene que sonar a ti, no a plantilla."
-          />
-          <div className="mt-8 grid gap-6">
-            {PLANTILLAS_CORREO.map((p) => <Plantilla key={p.id} plantilla={p} datos={datos} />)}
+      <Pg>
+        <section id="plantillas" className="s2 ca-corta">
+          <div className="wrap">
+            <Encabezado titulo="Cinco correos para todo el proceso" desc="Revisa el texto antes de enviarlo y ajústalo a tu forma de hablar." />
+            <div className="ca-copg">
+              {PLANTILLAS_CORREO.map((p) => <Plantilla key={p.id} plantilla={p} datos={datos} />)}
+            </div>
           </div>
-        </Section>
-
-        {/* Consejos */}
-        <Section tone="surface" bordered>
-          <div className="gap-10 lg:grid lg:grid-cols-2 lg:items-start">
+        </section>
+        <section className="s2 ca-corta pl">
+          <div className="wrap ca-dos ca-dos--centro">
             <div>
-              <SectionHeading eyebrow="Antes de enviar" title="Cuatro reglas que sí importan" />
-              <ul className="mt-6 space-y-3 text-[15px] leading-7 text-edvanta-deep">
-                <li>· Escribe el nombre del cargo exactamente como está en la publicación.</li>
-                <li>· Adjunta la hoja de vida en PDF, nombrada <span className="font-semibold">Nombre-Apellido-Cargo.pdf</span>.</li>
-                <li>· Envía en horario laboral, de martes a jueves si puedes elegir.</li>
-                <li>· Un solo seguimiento por vacante: más que eso resta.</li>
-              </ul>
-              <div className="mt-7 flex flex-wrap gap-3">
-                <Btn to="/empleo/ofertas-para-quimicos-farmaceuticos" variant="secondary">Ver vacantes abiertas</Btn>
-                <ArrowLink to="/linkedin-farmaceutico">Mejorar mi LinkedIn</ArrowLink>
-              </div>
+              <h2>Antes de enviar</h2>
+              <Lista items={REGLAS} />
             </div>
-            <div className="mt-8 lg:mt-0">
-              <ImageSlot
-                ratio="wide"
-                src="/img/empleo/ejemplo-correo-postulacion.webp"
-                alt="Correo de postulación en pantalla: asunto con el cargo y el nombre, mensaje breve de tres párrafos y la hoja de vida adjunta en PDF"
-              />
-            </div>
+            <img
+              className="ca-foto-sup"
+              src="/img/empleo/ejemplo-correo-postulacion.webp"
+              width="1440"
+              height="810"
+              loading="lazy"
+              alt="Correo de postulación en pantalla: asunto con el cargo, mensaje breve y la hoja de vida adjunta en PDF"
+            />
           </div>
-        </Section>
-
-        <CtaBanner
-          eyebrow="Siguiente paso"
-          title="Ya tienes el correo. ¿Y la hoja de vida?"
-          desc="Ármala con formato ATS, mira tu puntaje y descárgala en PDF legible por los filtros automáticos."
-          actions={(
-            <>
-              <Btn to="/hoja-de-vida" variant="white">Crear mi hoja de vida</Btn>
-              <Btn to="/empleo" variant="outlineWhite">Volver al centro de empleo</Btn>
-            </>
-          )}
-        />
-      </main>
-      <SiteFooter />
-    </>
+        </section>
+        <Cierre titulo="¿Ya tienes la hoja de vida?" desc="Ármala con formato ATS, mira tu puntaje y descárgala en PDF.">
+          <Boton to="/hoja-de-vida">Crear mi hoja de vida</Boton>
+          <Boton tono="s" to="/empleo/ofertas-para-quimicos-farmaceuticos">Ver vacantes</Boton>
+        </Cierre>
+      </Pg>
+    </Pagina>
   );
 }

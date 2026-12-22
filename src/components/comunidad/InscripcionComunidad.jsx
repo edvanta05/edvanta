@@ -39,9 +39,9 @@ function Chip({ activo, onClick, children, deshabilitado = false, tipo = 'checkb
       aria-checked={activo}
       disabled={deshabilitado && !activo}
       onClick={onClick}
-      className={`inline-flex min-h-10 items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-left text-sm font-semibold transition ${
+      className={`inline-flex min-h-11 items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-left text-sm font-semibold transition ${
         activo
-          ? 'border-edvanta-blue bg-edvanta-blue text-white shadow-[0_8px_18px_-12px_rgba(8,46,134,.9)]'
+          ? 'border-[#152d60] bg-[#152d60] text-white'
           : 'border-edvanta-border bg-white text-edvanta-deep hover:border-edvanta-teal/60 hover:bg-edvanta-mint/40 disabled:cursor-not-allowed disabled:opacity-45'
       }`}
     >
@@ -73,16 +73,16 @@ function EspacioGrupo({ comunidad, nombre, intereses = [], relacionados = [], on
   const guia = comunidad.guia?.publico === 'pacientes' ? comunidad.guia : null;
 
   return (
-    <div className="overflow-hidden rounded-[28px] border border-edvanta-teal/30 bg-white shadow-[0_30px_70px_-40px_rgba(3,29,92,.55)]">
-      <div className="bg-gradient-to-br from-edvanta-mint/70 via-white to-white p-6 sm:p-8">
-        <p className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark ring-1 ring-edvanta-teal/25">
+    <div className="in-form in-pieza ca-ins__e">
+      <div className="ca-ins__t">
+        <p className="ca-ins__ok">
           <CheckCircle2 className="h-4 w-4" aria-hidden="true" />
           Inscripción lista
         </p>
-        <h2 className="mt-3 font-display text-2xl font-extrabold leading-tight text-edvanta-deep sm:text-3xl">
+        <h2>
           {primer ? `${primer}, este es tu espacio en el grupo de apoyo de ${corto}` : `Tu espacio en el grupo de apoyo de ${corto}`}
         </h2>
-        <p className="mt-2 max-w-2xl text-[15px] leading-7 text-edvanta-ink/80">
+        <p>
           {comunidad.grupoWhatsapp
             ? 'Falta un paso: entrar al grupo de WhatsApp. Con tus respuestas preparamos los temas, los artículos y las charlas. También te enviamos el enlace a tu correo.'
             : 'Falta un paso: escribir por WhatsApp para entrar al grupo. Con tus respuestas preparamos los temas, los artículos y las charlas.'}
@@ -116,15 +116,15 @@ function EspacioGrupo({ comunidad, nombre, intereses = [], relacionados = [], on
         </div>
       </div>
 
-      <div className="grid gap-4 border-t border-edvanta-border p-6 sm:grid-cols-2 sm:p-8">
+      <div className="mt-8 grid gap-4 sm:grid-cols-2">
         <a href="#reglas" className="group rounded-2xl border border-edvanta-border p-4 transition hover:border-edvanta-teal/50">
-          <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">Antes de entrar</p>
+          <p className="text-sm font-semibold text-edvanta-tealdark">Antes de entrar</p>
           <p className="mt-1 font-display text-base font-bold text-edvanta-deep group-hover:text-edvanta-blue">Lee las reglas del grupo</p>
           <p className="mt-1 text-sm leading-6 text-edvanta-muted">Sin dosis por chat, con privacidad y sin reemplazar la consulta.</p>
         </a>
         {relacionados.length > 0 && (
           <div className="rounded-2xl border border-edvanta-border p-4">
-            <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">Para empezar hoy</p>
+            <p className="text-sm font-semibold text-edvanta-tealdark">Para empezar hoy</p>
             <ul className="mt-2 space-y-1.5">
               {relacionados.slice(0, 3).map((a) => (
                 <li key={a.slug}>
@@ -139,7 +139,7 @@ function EspacioGrupo({ comunidad, nombre, intereses = [], relacionados = [], on
         )}
         {(quiereAprender || guia) && (guia || comunidad.curso) && (
           <div className="rounded-2xl border border-edvanta-blue/15 bg-edvanta-light/60 p-4 sm:col-span-2">
-            <p className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[.12em] text-edvanta-blue">
+            <p className="inline-flex items-center gap-1.5 text-sm font-semibold text-edvanta-blue">
               <Sparkles className="h-4 w-4" aria-hidden="true" />
               Para aprender a fondo
             </p>
@@ -159,7 +159,7 @@ function EspacioGrupo({ comunidad, nombre, intereses = [], relacionados = [], on
           </div>
         )}
       </div>
-      <p className="border-t border-edvanta-border px-6 py-3 text-xs text-edvanta-muted sm:px-8">
+      <p className="mt-6 text-sm text-edvanta-muted">
         ¿Quieres inscribir a otra persona?{' '}
         <button type="button" onClick={onOtra} className="font-semibold text-edvanta-blue underline underline-offset-2">Abrir el formulario de nuevo</button>
       </p>
@@ -238,8 +238,8 @@ export default function InscripcionComunidad({ comunidad, relacionados = [] }) {
   };
 
   return (
-    <section id="inscripcion" className="scroll-mt-24 border-b border-edvanta-border bg-gradient-to-b from-white to-edvanta-bg/60">
-      <div className="mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+    <section id="inscripcion" className="in-sec in-sec--teal ca-ins">
+      <div className="in-wrap">
         {hecho || recordada ? (
           <EspacioGrupo
             comunidad={comunidad}
@@ -249,16 +249,15 @@ export default function InscripcionComunidad({ comunidad, relacionados = [] }) {
             onOtra={otra}
           />
         ) : (
-          <div className="overflow-hidden rounded-[28px] border border-edvanta-border bg-white shadow-[0_30px_70px_-44px_rgba(3,29,92,.5)]">
-            <div className="bg-[linear-gradient(135deg,#031D5C_0%,#082E86_62%,#0A3AA6_100%)] p-6 text-white sm:p-8">
-              <p className="text-xs font-bold uppercase tracking-[.14em] text-[#AFC0E3]">Inscripción gratis · 1 minuto</p>
-              <h2 className="mt-2 font-display text-2xl font-extrabold leading-tight sm:text-3xl">Inscríbete al grupo de apoyo de {corto}</h2>
-              <p className="mt-2 max-w-2xl text-[15px] leading-7 text-white/85">
-                Cuéntanos quién eres y qué quieres encontrar. Con tus respuestas preparamos los temas del grupo y te damos el acceso por WhatsApp.
+          <div className="in-form in-pieza">
+            <div className="ca-ins__t">
+              <h2>Inscríbete al grupo de apoyo de {corto}</h2>
+              <p>
+                Es gratis y toma un minuto. Cuéntanos quién eres y qué quieres encontrar: con tus respuestas preparamos los temas del grupo y te damos el acceso por WhatsApp.
               </p>
             </div>
 
-            <form onSubmit={enviar} noValidate className="space-y-6 p-6 sm:p-8">
+            <form onSubmit={enviar} noValidate className="space-y-7">
               <div className="space-y-5">
                 <Pregunta n="1" titulo="¿Quién eres?">
                   {ROLES_COMUNIDAD.map(([id, t]) => (

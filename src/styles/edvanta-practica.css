@@ -1,0 +1,182 @@
+/* ============================================================
+   Práctica y consulta: exámenes, casos clínicos, vademécum y
+   fichas de salud (diciembre de 2026)
+
+   Complemento de edvanta-sitio.css. Lo que el diseño no trae:
+   · .pg.practi   ajustes dentro del contenedor del diseño
+   · .practi-*    bloques propios, que no dependen de .pg
+   El reproductor (es-*), los casos (cc-*) y las visuales del
+   vademécum (vd-*) tienen sus propias hojas.
+   ============================================================ */
+.pg.practi [hidden]{display:none!important}
+.pg .practi-fuera{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pg.practi .s2,.pg.practi #casos{scroll-margin-top:110px}
+
+/* ── Notas ── */
+.pg.practi .practi-nota{display:flex;gap:12px;align-items:flex-start;margin-top:44px;font-size:15.5px;max-width:60em}
+.pg.practi .practi-nota .i{color:#27747b;margin-top:1px}
+.pg.practi .practi-nota a{color:#215f64;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.pg.practi .no0 p{margin:8px 0 20px}
+
+/* ── Exámenes ── */
+.pg.practi .rw1.hh{border-width:0 0 1.5px}
+.pg.practi .rw1 .ck{font-variant-numeric:tabular-nums}
+
+/* ── Casos: probar uno, avance y preguntas ── */
+.pg.practi .practi-preg{display:block;margin-top:12px;color:#fff;font-weight:600}
+.pg.practi .trr strong{color:#fff}
+.pg.practi .trq em{font-style:normal}
+.pg.practi .trq .bt{margin-top:22px}
+.pg.practi .dr2 .practi-nota-mia{color:#215f64;font-weight:600}
+.pg.practi .practi-avance{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 56px;align-items:center;margin:-40px 0 84px;padding:30px 36px;border-radius:34px;background:linear-gradient(115deg,#e6f4f4,#efecf9)}
+.pg.practi .practi-avance dl{display:flex;gap:34px;margin:0}
+.pg.practi .practi-avance dl div{display:flex;flex-direction:column-reverse}
+.pg.practi .practi-avance dt{font-size:14.5px;color:#44566e}
+.pg.practi .practi-avance dd{margin:0;font:700 32px/1.15 Manrope,sans-serif;letter-spacing:-.04em}
+.pg.practi .practi-avance p{font-size:14.5px;font-weight:600;color:#215f64}
+.pg.practi .practi-avance h2{font-size:clamp(22px,2vw,28px)}
+.pg .practi-faq{border-top:1.5px solid #152d60;margin-top:40px}
+.pg .practi-faq details{border-bottom:1px solid #d3cfe3}
+.pg .practi-faq summary{display:flex;justify-content:space-between;align-items:center;gap:24px;min-height:44px;padding:21px 0;cursor:pointer;list-style:none}
+.pg .practi-faq summary::-webkit-details-marker{display:none}
+.pg .practi-faq h3{font-size:clamp(18.5px,1.6vw,23px);line-height:1.28}
+.pg .practi-faq summary:hover h3{color:#215f64}
+.pg .practi-faq summary>.i{width:36px;height:36px;padding:8.5px;border-radius:50%;border:1px solid #b3aed0;transition:transform .3s,background .3s,color .3s}
+.pg .practi-faq details[open] summary>.i{transform:rotate(180deg);background:#152d60;border-color:#152d60;color:#fff}
+.pg .practi-faq details>p{max-width:46em;padding-bottom:26px;font-size:17px}
+
+/* ── Vademécum y fichas por letra ── */
+.pg.practi .vdd .vdd{min-height:0}
+.pg.practi .azl .practi-cifra{font-size:150px}
+.pg.practi .practi-blanco{background:#fff}
+
+/* ── Héroe corto de las páginas de detalle ── */
+.practi-ancho{width:min(90%,1300px);margin-inline:auto}
+.practi-h{position:relative;overflow:hidden}
+.practi-h--l{background:radial-gradient(ellipse at 100% 0,#e0f1f1 0,transparent 52%),linear-gradient(112deg,#f4f1fb 40%,#ebe7f8)}
+.practi-h--m{background:radial-gradient(ellipse at 100% 0,#e6e1f6 0,transparent 52%),linear-gradient(112deg,#e9f6f5 40%,#dff0f0)}
+.practi-h__caja{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,430px);gap:72px;align-items:center;padding:14px 0 64px}
+.practi-h__caja--sola{grid-template-columns:minmax(0,860px)}
+.practi-h__accion{min-width:0;padding-top:44px}
+.pg.practi-suelto{background:transparent;min-width:0}
+.practi-suelto .in-mig{position:static;padding:0;margin-bottom:30px}
+.practi-suelto .tx{width:auto;max-width:800px}
+.practi-suelto .pf li{font-variant-numeric:tabular-nums}
+.practi-suelto .practi-pie{margin-top:22px;font-size:14.5px;line-height:1.5}
+.practi-noesta{min-height:56vh;display:grid;align-items:center}
+.practi-noesta h1{font-size:clamp(31px,3.7vw,51px)}
+
+/* ── Páginas de detalle para leer (fichas y enfermedades) ── */
+.pg .practi-hoja{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:84px;align-items:start}
+.pg .practi-lee>section{padding:40px 0;border-top:1px solid #d9d7e6;scroll-margin-top:120px}
+.pg .practi-lee>section:first-child{padding-top:0;border-top:0}
+.pg .practi-lee h2{font-size:clamp(26px,2.5vw,36px)}
+.pg .practi-lee h2+*{margin-top:18px}
+.pg .practi-lee h3{font-size:clamp(20px,1.7vw,24px);margin-bottom:12px}
+.pg .practi-lee p{font-size:18px;line-height:1.65;max-width:40em}
+.pg .practi-lee .practi-chica{font-size:15.5px;margin-top:16px}
+/* Avisos de salud: color propio, icono y título, siempre a la vista. */
+.pg .practi-caja{border-radius:30px;padding:32px 36px 34px}
+.pg .practi-lee>.practi-caja{padding:32px 36px 34px;border:0;margin:0 0 20px}
+.pg .practi-lee>.practi-caja+section:not(.practi-caja){border-top:0;padding-top:24px}
+.pg .practi-lee>section:not(.practi-caja)+.practi-caja{margin-top:8px}
+.pg .practi-caja h2,.pg .practi-caja h3{display:flex;align-items:center;gap:14px;font-size:clamp(23px,2vw,29px)}
+.pg .practi-caja h2 .i,.pg .practi-caja h3 .i{width:42px;height:42px;padding:10px;border-radius:50%;background:#fff}
+.pg .practi-caja--ojo{background:#fdf1dc}
+.pg .practi-caja--ojo :is(p,li){color:#4f3a12}
+.pg .practi-caja--ojo h2 .i{color:#8a5a00}
+.pg .practi-caja--menta{background:#dff0f0}
+.pg .practi-caja--menta :is(p,li){color:#22474b}
+.pg .practi-caja--menta h2 .i{color:#1f666c}
+.pg .practi-caja--lila{background:#efecf9}
+.pg .practi-puntos{display:grid;gap:12px;font-size:18px;line-height:1.5}
+.pg .practi-puntos li{position:relative;padding-left:26px;color:#33455f}
+.pg .practi-puntos li:before{content:"";position:absolute;left:4px;top:.56em;width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.65}
+.pg .practi-puntos--dos{grid-template-columns:1fr 1fr;gap:12px 40px}
+.pg .practi-lado{position:sticky;top:120px;display:grid;gap:34px}
+.pg .practi-lado h2{font-size:21px;margin-bottom:6px}
+.pg .practi-lado p{font-size:15.5px;line-height:1.55;margin:8px 0 4px}
+.pg .practi-filas li{border-bottom:1px solid #d9d7e6}
+.pg .practi-filas a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;padding:12px 0;font-weight:600;line-height:1.35}
+.pg .practi-filas a:hover{color:#215f64}
+.pg .practi-filas .i{width:18px;height:18px;color:#6e6698;transition:transform .3s}
+.pg .practi-filas a:hover .i{transform:translateX(3px)}
+.pg .practi-otras{display:grid;grid-template-columns:repeat(3,1fr);gap:0 46px;margin-top:26px!important}
+.pg .practi-otras li{border-bottom:1px solid #cfccdf}
+
+/* ── Enfermedades ── */
+.pg .practi-ruta{margin-top:40px!important;border-top:1.5px solid #152d60}
+.pg .practi-ruta li{border-bottom:1px solid #d3cfe3}
+.pg .practi-ruta a{display:grid;grid-template-columns:74px minmax(0,1fr) minmax(0,1.3fr) 46px;gap:28px;align-items:center;padding:24px 0}
+.pg .practi-ruta .num{font-size:44px;color:#8b84b6}
+.pg .practi-ruta h3{font-size:clamp(20px,1.7vw,24px)}
+.pg .practi-ruta a:hover h3{color:#215f64}
+.pg .practi-arts{display:grid;grid-template-columns:1fr 1fr;gap:0 70px;margin-top:36px!important;border-top:1.5px solid #152d60}
+.pg .practi-arts li{border-bottom:1px solid #d9d7e6}
+.pg .practi-arts a{display:block;height:100%;padding:24px 0}
+.pg .practi-arts h3{font-size:22px;line-height:1.25;margin-top:4px}
+.pg .practi-arts p{font-size:15.5px;line-height:1.5;margin-top:6px}
+.pg .practi-arts a:hover h3{color:#215f64}
+.pg .practi-gratis{display:grid;grid-template-columns:1fr 1fr;gap:18px 40px;margin-top:36px!important}
+.pg .practi-gratis li{display:flex;align-items:center;gap:18px;font-weight:600}
+.practi-libros{padding:88px 0 96px;scroll-margin-top:110px}
+.practi-libros__lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:24px;margin-top:40px}
+.practi-mas{margin-top:32px}
+/* La tarjeta de la guía es compartida: aquí solo toma la forma del diseño. */
+.practi-libros article{border-color:#d9d7e6;border-radius:28px;box-shadow:none}
+.practi-libros article a{min-height:50px;border-radius:60px}
+.practi-libros article a[class*="bg-edvanta-blue"]{background:#1f666c}
+.practi-libros article a[class*="bg-edvanta-blue"]:hover{background:#152d60}
+.practi-registro{background:linear-gradient(115deg,#e2f3f2,#f3f9f9 60%);padding:96px 0}
+.practi-registro__caja{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:80px;align-items:center}
+.practi-registro__caja>form{width:100%;max-width:none;padding:30px;border:0;border-radius:34px;box-shadow:0 30px 70px -30px #1f2b5e40}
+.practi-registro__caja>form input{min-height:54px;padding-inline:20px;border-color:#b3aed0;border-radius:40px;font-size:16px;color:#152d60}
+.practi-registro__caja>form button{min-height:54px;font-size:16px;background:#1f666c}
+.practi-registro__caja>form button:hover{background:#152d60}
+.practi-registro__caja>form p{font-size:14px;color:#44566e}
+.practi-foto{width:100%;height:auto;border-radius:34px;object-fit:cover}
+.pg .practi-lee--sub>h2{margin-bottom:8px}
+.pg .practi-lee--sub>h2+section{border-top:0;margin-top:0;padding-top:22px}
+.pg .practi-lee--sub>section{padding:30px 0}
+.pg .practi-lado .practi-caja{padding:28px 28px 30px}
+.pg .practi-lado .practi-caja h3{font-size:21px;line-height:1.25}
+.pg.practi .practi-articulos{padding-top:0}
+
+@media(max-width:1080px){
+  .practi-h__caja{grid-template-columns:minmax(0,1fr) 380px;gap:44px}
+  .practi-h__caja--sola{grid-template-columns:minmax(0,1fr)}
+  .pg .practi-hoja{grid-template-columns:minmax(0,1fr);gap:54px}
+  .practi-registro__caja{grid-template-columns:minmax(0,1fr)}
+  .pg .practi-lado{position:static;grid-template-columns:1fr 1fr;gap:44px}
+  .pg .practi-otras{grid-template-columns:1fr 1fr}
+  .pg.practi .practi-avance{grid-template-columns:auto 1fr}
+  .pg.practi .practi-avance .bt{justify-self:start}
+}
+@media(max-width:900px){
+  .practi-h__caja{grid-template-columns:minmax(0,1fr);gap:34px;padding-bottom:52px}
+  .practi-h__accion{padding-top:0;max-width:620px}
+  .practi-h__accion:has(.practi-foto){max-width:none}
+  .practi-foto{aspect-ratio:16/10}
+}
+@media(max-width:760px){
+  .practi-h__caja{padding:12px 0 40px}
+  .practi-suelto .in-mig{margin-bottom:18px}
+  .pg .practi-lee p,.pg .practi-puntos{font-size:17px}
+  .pg .practi-lee>section{padding:32px 0}
+  .pg .practi-caja,.pg .practi-lee>.practi-caja{padding:26px 22px 28px;border-radius:26px}
+  .pg .practi-puntos--dos,.pg .practi-lado,.pg .practi-otras,.pg .practi-arts,.pg .practi-gratis{grid-template-columns:minmax(0,1fr)}
+  .pg .practi-ruta a{grid-template-columns:44px minmax(0,1fr);gap:4px 16px;align-items:start;padding:20px 0}
+  .pg .practi-ruta .num{font-size:32px;grid-row:1/3}
+  .pg .practi-ruta .ra{display:none}
+  .pg.practi .practi-avance{grid-template-columns:minmax(0,1fr);margin:-24px 0 56px;padding:26px 22px;border-radius:28px}
+  .pg.practi .practi-avance dl{gap:22px;justify-content:space-between}
+  .pg.practi .practi-nota{margin-top:34px}
+  .practi-libros{padding:56px 0 60px}
+  .practi-registro{padding:56px 0}
+  .practi-registro__caja{gap:36px}
+  .practi-registro__caja>form{padding:24px 20px;border-radius:28px}
+  .practi-h__accion .practi-foto{border-radius:28px}
+}
+@media(prefers-reduced-motion:reduce){
+  .practi-h *,.practi-libros *,.practi-registro *{transition:none!important;animation:none!important}
+}

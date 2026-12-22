@@ -5,12 +5,12 @@
  *  La landing de inscripción de cada curso propio con certificado de
  *  pago (pedido de Karla, 18-nov): la persona compara los dos caminos y
  *  elige. Está pensada para vender el certificado sin inventar nada:
- *   1. Qué elige y su precio real para su país, con la fecha en que
- *      vence SU descuento (7 días desde la inscripción).
- *   2. Los dos planes lado a lado, con chulos verdes.
- *   3. Lo que cambia con el certificado (revisión docente, acompañamiento,
- *      certificado verificable) y el diploma tal como sale.
- *   4. La comparativa completa, preguntas frecuentes y un cierre.
+ *   1. Qué elige, con los datos del curso.
+ *   2. Los dos caminos lado a lado con la comparativa completa y su precio
+ *      real para su país, con la fecha en que vence SU descuento (7 días
+ *      desde la inscripción).
+ *   3. El certificado tal como sale y las preguntas frecuentes.
+ *  Mismo lenguaje visual que la ficha del curso (diciembre de 2026).
  *
  *  No se indexa: el contenido del curso vive en su ficha.
  * ============================================================
@@ -18,51 +18,45 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, Navigate, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { medirCta } from '../components/curso/BotonesDeCompra';
-import { ArrowRight, Check, Minus } from 'lucide-react';
+import { Check, ChevronRight, Minus } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import Diploma from '../components/edvanta/Diploma';
-import { Btn, Faq } from '../components/edvanta/ui';
+import {
+  CertificadoDelCurso, DatosDelCurso, FotoDeCurso, PreguntasFrecuentes,
+} from '../components/curso/ficha/SeccionesDeCurso';
+import { Boton } from '../components/edvanta/instituciones';
+import { BotonAccion } from '../components/curso/ficha/piezas';
+import { fotoDeCurso } from '../data/edvanta/presentacionDeCurso';
 import { apiUrl } from '../config/api';
-import { EDVANTA_WHATSAPP_URL } from '../config/links';
 import { formatPrice } from '../utils/format';
 import { updatePageSeo } from '../utils/seo';
 import { nombreDeCurso } from '../lib/slug';
 import { precioDelCertificado } from '../lib/misCursos';
 import { useInscripcion } from '../lib/useInscripcion';
 import { textoDeHoras } from '../lib/certificado/formato';
+import { partirTitulo } from '../lib/textosDeFicha';
 import { COMPARATIVA_CAMINOS } from '../data/beneficiosCertificado';
 // Solo esta página usa estos estilos: salen del CSS que bloquea el primer
 // pintado de todo el sitio (rendimiento, 21-dic-2026).
+import '../styles/edvanta-curso.css';
 import '../styles/inscripcion.css';
 
-const imagen = (url) => (url && url.startsWith('/api') ? apiUrl(url) : url);
 const fecha = (iso) => new Date(iso).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', timeZone: 'America/Bogota' });
 
-function Chulo({ si = true }) {
-  return si
-    ? <span className="ins-chulo" aria-label="Incluido" role="img"><Check strokeWidth={3} aria-hidden="true" /></span>
-    : <span className="ins-chulo ins-chulo--no" aria-label="No incluido" role="img"><Minus strokeWidth={2.5} aria-hidden="true" /></span>;
+/** Una fila de la comparativa: qué trae y si ese camino lo incluye. */
+function Fila({ fila, incluido, detalle = false }) {
+  const Icono = incluido ? Check : Minus;
+  return (
+    <li className={incluido ? undefined : 'no'}>
+      <Icono className="i" aria-hidden="true" />
+      <span>
+        {!incluido && <span className="sr-only">No incluye: </span>}
+        <b>{fila.titulo}</b>
+        {detalle && fila.detalle && <small>{fila.detalle}</small>}
+      </span>
+    </li>
+  );
 }
-
-const RAZONES = [
-  {
-    titulo: 'Demuestra lo que sabes',
-    texto: 'Tu certificado lleva tu nombre, el curso, sus horas y un código con QR. Cualquier empleador lo verifica en edvanta.co/certificados en segundos.',
-  },
-  {
-    titulo: 'Aprende con retroalimentación real',
-    texto: 'Un docente revisa tus actividades y te dice qué mejorar. Sin certificado, el curso queda en quices automáticos.',
-  },
-  {
-    titulo: 'No estudies solo',
-    texto: 'Cuando te atasques, escribe por WhatsApp: Karla o un docente te responde en 48 horas hábiles.',
-  },
-  {
-    titulo: 'Súmalo a tu hoja de vida',
-    texto: 'Lo descargas en PDF y lo agregas a tu perfil de LinkedIn en «Licencias y certificaciones» con un clic.',
-  },
-];
 
 export default function InscripcionCurso() {
   const { slugPublico } = useParams();
@@ -132,7 +126,7 @@ export default function InscripcionCurso() {
     return (
       <div className="min-h-screen bg-white">
         <SiteHeader />
-        <p className="py-24 text-center text-sm font-semibold text-edvanta-muted" role="status">
+        <p className="ins-espera" role="status">
           {preparandoPago ? 'Preparando tu pago seguro…' : abriendoUnidad ? 'Abriendo tu primera unidad…' : 'Cargando…'}
         </p>
       </div>
@@ -142,232 +136,120 @@ export default function InscripcionCurso() {
   const precio = Number(oferta?.precio ?? ficha.certificado.precio) || 0;
   const conDescuento = Boolean(oferta?.conDescuento && oferta.lista);
   const ahorro = conDescuento ? oferta.lista - precio : 0;
-  const datos = [
-    ficha.unidades && ficha.clases ? `${ficha.unidades} unidades · ${ficha.clases} clases` : null,
-    horas,
-    ficha.nivel ? `Nivel ${ficha.nivel.toLowerCase()}` : null,
-    'Virtual, a tu ritmo',
-  ].filter(Boolean);
+  const [antes, despues] = partirTitulo(nombre);
+  const foto = fotoDeCurso(ficha);
+  const ocupado = Boolean(ins.trabajando);
+  const conCertificado = (origen) => { medirCta('certificado', origen, ficha.url); ins.conCertificado(); };
+  const gratis = (origen) => { medirCta('primera_unidad', origen, ficha.url); ins.gratis(); };
 
-  const botonCertificado = (extra = '') => (
-    <Btn
-      variant="gradient"
-      size="lg"
-      block
-      className={extra}
-      onClick={() => { medirCta('certificado', 'inscripcion', ficha.url); ins.conCertificado(); }}
-      loading={ins.trabajando === 'certificado'}
-      loadingLabel="Un momento…"
-      disabled={Boolean(ins.trabajando)}
-      iconRight={ArrowRight}
-    >
+  const botonCertificado = (origen = 'inscripcion') => (
+    <BotonAccion cargando={ins.trabajando === 'certificado'} disabled={ocupado} onClick={() => conCertificado(origen)}>
       Estudiar con certificado
-    </Btn>
+    </BotonAccion>
   );
-  const botonGratis = (extra = '') => (
-    <Btn
-      variant="outline"
-      size="lg"
-      block
-      className={extra}
-      onClick={() => { medirCta('primera_unidad', 'inscripcion', ficha.url); ins.gratis(); }}
-      loading={ins.trabajando === 'gratis'}
-      loadingLabel="Un momento…"
-      disabled={Boolean(ins.trabajando)}
-    >
+  const botonGratis = (origen = 'inscripcion') => (
+    <BotonAccion tono="s" cargando={ins.trabajando === 'gratis'} disabled={ocupado} onClick={() => gratis(origen)}>
       {ins.estado === 'dentro' ? 'Seguir sin certificado' : 'Empezar la primera unidad gratis'}
-    </Btn>
+    </BotonAccion>
   );
 
   return (
-    <div className="ins min-h-screen bg-white pb-24 lg:pb-0">
+    <div className="ins min-h-screen bg-white">
       <SiteHeader />
 
-      <main>
+      <main className="pg cu">
         {/* 1 · Qué elige */}
-        <section className="ins-hero">
-          <div className="ins-contenedor ins-hero__grid">
-            <div>
-              <nav className="ins-migas" aria-label="Ruta de navegación">
-                <Link to="/cursos">Cursos</Link> <span aria-hidden="true">›</span> <Link to={ficha.url}>{nombre}</Link> <span aria-hidden="true">›</span> <span>Inscripción</span>
+        <section className={`ha l u-h${foto.ancha ? '' : ' u-fe'}`}>
+          <FotoDeCurso foto={foto} />
+          <div className="wrap">
+            <div className="tx">
+              <nav className="u-mg" aria-label="Ruta de navegación">
+                <Link to="/cursos">Cursos</Link>
+                <ChevronRight className="i" aria-hidden="true" />
+                <Link to={ficha.url}>Volver al curso</Link>
               </nav>
-              <p className="ins-ante">Inscripción</p>
-              <h1 className="ins-titulo">Inscríbete en el {nombre.replace(/^Curso de /i, 'curso de ')}</h1>
-              <p className="ins-lead">
-                Con el curso completo estudias todas las clases y te llevas un certificado que cualquier empleador
-                verifica, la revisión de un docente y acompañamiento cuando lo necesites. Antes de pagar, prueba la primera unidad.
+              <h1 className={`h1 md${nombre.length > 70 ? ' u-xl' : ' u-lg'}`}>
+                Inscríbete en el {antes.replace(/^Curso/, 'curso')} <em>{despues}</em>
+              </h1>
+              <p className="ld ins-ld">
+                El curso completo trae todas las clases, la revisión de un docente, acompañamiento y un certificado
+                verificable. Si prefieres conocerlo antes, la primera unidad es gratis.
               </p>
-              <ul className="ins-datos">
-                {datos.map((d) => <li key={d}><Chulo />{d}</li>)}
-              </ul>
+              <div className="act"><Boton href="#planes">Comparar las opciones</Boton></div>
             </div>
-            {ficha.portada && (
-              <img className="ins-hero__portada" src={imagen(ficha.portada)} alt={`Portada del ${nombre}`} width="800" height="500" />
-            )}
           </div>
         </section>
+        <DatosDelCurso ficha={ficha} horas={horas} />
 
-        {conDescuento && oferta.venceEl && (
-          <div className="ins-contenedor">
-            <p className="ins-plazo">
-              <b>Tu precio con descuento: {formatPrice(precio)}</b> hasta el {fecha(oferta.venceEl)}
-              <span> · Después, el curso completo cuesta {formatPrice(oferta.lista)}.</span>
-            </p>
-          </div>
-        )}
-
-        {/* 2 · Los dos planes */}
-        <section className="ins-contenedor ins-planes" aria-label="Elige tu plan">
-          <article className="ins-plan ins-plan--certificado">
-            <p className="ins-plan__etiqueta">Recomendado</p>
-            <h2 className="ins-plan__nombre">Curso completo con certificado</h2>
-            <p className="ins-plan__precio">{formatPrice(precio)} <span>COP · pago único</span></p>
-            {conDescuento && (
-              <p className="ins-plan__lista">
-                <s>{formatPrice(oferta.lista)}</s> <b>Ahorras {formatPrice(ahorro)} ({oferta.descuentoPct} %)</b>
+        {/* 2 · Los dos caminos */}
+        <section className="u-s ins-pl" id="planes">
+          <div className="wrap">
+            <h2>Elige cómo quieres estudiar</h2>
+            {conDescuento && oferta.venceEl && (
+              <p className="ins-plazo">
+                <b>Tu precio con descuento es {formatPrice(precio)}</b> hasta el {fecha(oferta.venceEl)}. Después, el curso
+                completo cuesta {formatPrice(oferta.lista)}.
               </p>
             )}
-            {oferta?.equivalente && (
-              <p className="ins-plan__nota">≈ {oferta.equivalente.moneda} {Number(oferta.equivalente.valor).toLocaleString('es-CO')} aproximado. Se cobra en pesos colombianos.</p>
-            )}
-            <ul className="ins-plan__lista-beneficios">
-              {COMPARATIVA_CAMINOS.map((f) => (
-                <li key={f.id}><Chulo /><span><b>{f.titulo}</b>{f.detalle ? ` · ${f.detalle}` : ''}</span></li>
-              ))}
-            </ul>
-            {botonCertificado()}
-            <p className="ins-plan__seguro">
-              {oferta?.paypal?.activo
-                ? `Pago seguro con Mercado Pago (tarjeta, PSE, Nequi o Efecty) o con PayPal · USD ${oferta.paypal.usd}`
-                : 'Pago seguro con Mercado Pago · tarjeta, PSE, Nequi o Efecty'}
-            </p>
-          </article>
-
-          <article className="ins-plan">
-            <p className="ins-plan__etiqueta ins-plan__etiqueta--suave">Para conocer el curso</p>
-            <h2 className="ins-plan__nombre">Primera unidad</h2>
-            <p className="ins-plan__precio">$ 0 <span>COP</span></p>
-            <p className="ins-plan__nota">Sin certificado. Puedes comprar el curso completo desde tu aula; el descuento rige 7 días desde tu inscripción.</p>
-            <ul className="ins-plan__lista-beneficios">
-              {COMPARATIVA_CAMINOS.map((f) => (
-                <li key={f.id} className={f.gratis ? '' : 'is-no'}><Chulo si={f.gratis} /><span><b>{f.titulo}</b></span></li>
-              ))}
-            </ul>
-            {botonGratis()}
-          </article>
-          {ins.error && <p role="alert" className="ins-error">{ins.error}</p>}
-        </section>
-
-        {/* 3 · Lo que cambia con el certificado */}
-        <section className="ins-seccion ins-seccion--suave">
-          <div className="ins-contenedor">
-            <p className="ins-ante">Por qué vale la pena</p>
-            <h2 className="ins-h2">Lo que te llevas con el curso completo</h2>
-            <div className="ins-razones">
-              {RAZONES.map((r) => (
-                <div key={r.titulo} className="ins-razon">
-                  <Chulo />
-                  <h3>{r.titulo}</h3>
-                  <p>{r.texto}</p>
-                </div>
-              ))}
+            <div className="ins-dos">
+              <article className="ins-uno">
+                <h3>Curso completo con certificado</h3>
+                <p className="ins-precio">{formatPrice(precio)} <span>COP, pago único</span></p>
+                {conDescuento && (
+                  <p className="ins-ahorro"><s>{formatPrice(oferta.lista)}</s> Ahorras {formatPrice(ahorro)} ({oferta.descuentoPct} %)</p>
+                )}
+                {oferta?.equivalente && (
+                  <p>Cerca de {oferta.equivalente.moneda} {Number(oferta.equivalente.valor).toLocaleString('es-CO')}. Se cobra en pesos colombianos.</p>
+                )}
+                <ul>{COMPARATIVA_CAMINOS.map((f) => <Fila key={f.id} fila={f} incluido={f.certificado} detalle />)}</ul>
+                {botonCertificado()}
+                <p className="ins-seguro">
+                  {oferta?.paypal?.activo
+                    ? `Pago seguro con Mercado Pago (tarjeta, PSE, Nequi o Efecty) o con PayPal (USD ${oferta.paypal.usd}).`
+                    : 'Pago seguro con Mercado Pago: tarjeta, PSE, Nequi o Efecty.'}
+                </p>
+              </article>
+              <article>
+                <h3>Primera unidad</h3>
+                <p className="ins-precio">Gratis</p>
+                <p>Sin certificado. Puedes comprar el curso completo desde tu aula; el descuento rige 7 días desde tu inscripción.</p>
+                <ul>{COMPARATIVA_CAMINOS.map((f) => <Fila key={f.id} fila={f} incluido={f.gratis} />)}</ul>
+                {botonGratis()}
+              </article>
             </div>
+            {ins.error && <p role="alert" className="u-er ins-error">{ins.error}</p>}
           </div>
         </section>
 
-        <section className="ins-seccion">
-          <div className="ins-contenedor ins-diploma">
-            <div>
-              <p className="ins-ante">Tu certificado</p>
-              <h2 className="ins-h2">Así se verá con tu nombre</h2>
-              <ul className="ins-lista">
-                <li><Chulo />Lo expide EDVANTA S.A.S., con la firma de la dirección académica.</li>
-                <li><Chulo />{horas ? `Certifica ${horas} de formación` : 'Certifica las horas del curso'} en modalidad virtual.</li>
-                <li><Chulo />Código único y QR: se verifica en edvanta.co/certificados.</li>
-                <li><Chulo />Lo emites desde tu aula al completar el curso.</li>
-              </ul>
-              <div className="ins-diploma__boton">{botonCertificado()}</div>
-            </div>
-            <div className="ins-diploma__muestra" data-auditoria-ignorar="">
-              <Diploma muestra curso={nombre} horas={ficha.certificado.horas} />
-            </div>
-          </div>
-        </section>
+        {/* 3 · El certificado y las preguntas */}
+        <CertificadoDelCurso ficha={ficha} nombre={nombre} oferta={oferta || { precio }} accion={botonCertificado()} />
 
-        {/* 4 · Comparativa, preguntas y cierre */}
-        <section className="ins-seccion ins-seccion--suave">
-          <div className="ins-contenedor">
-            <h2 className="ins-h2">Qué incluye cada opción</h2>
-            <div className="ins-tabla-marco">
-              <table className="ins-tabla">
-                <thead>
-                  <tr><th scope="col">Qué incluye</th><th scope="col">Curso completo</th><th scope="col">Primera unidad</th></tr>
-                </thead>
-                <tbody>
-                  {COMPARATIVA_CAMINOS.map((f) => (
-                    <tr key={f.id}>
-                      <th scope="row"><b>{f.titulo}</b>{f.detalle && <span>{f.detalle}</span>}</th>
-                      <td><Chulo si={f.certificado} /></td>
-                      <td><Chulo si={f.gratis} /></td>
-                    </tr>
-                  ))}
-                  <tr className="ins-tabla__precio">
-                    <th scope="row"><b>Precio</b></th>
-                    <td>{formatPrice(precio)}</td>
-                    <td>$ 0</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </section>
+        <PreguntasFrecuentes
+          propias={false}
+          items={[
+            { q: '¿Puedo probar el curso antes de pagar?', a: `Sí. Al inscribirte ves la primera unidad completa y, en las demás clases, el video y el inicio. Puedes comprar el curso completo desde tu aula; el precio con descuento rige 7 días desde tu inscripción${conDescuento ? `; después, el curso completo cuesta ${formatPrice(oferta.lista)}` : ''}.` },
+            { q: '¿Cuándo recibo el certificado?', a: 'Al completar todas las clases obligatorias del curso. Lo emites tú mismo desde el aula y lo descargas en PDF.' },
+            { q: '¿Cómo funciona el acompañamiento?', a: 'Escribes por WhatsApp con tus dudas del curso y Karla o un docente te responde en 48 horas hábiles.' },
+            { q: '¿Cómo pago?', a: 'Con Mercado Pago: tarjeta débito o crédito, PSE, Nequi o Efecty. Es un pago único, sin suscripción.' },
+            { q: '¿El certificado es verificable?', a: 'Sí. Lleva un código único y un QR que lleva a edvanta.co/certificados, donde cualquiera confirma que es auténtico.' },
+          ]}
+        >
+          {botonGratis('inscripcion_cierre')}
+        </PreguntasFrecuentes>
 
-        <section className="ins-seccion">
-          <div className="ins-contenedor ins-faq">
-            <h2 className="ins-h2">Preguntas frecuentes</h2>
-            <Faq items={[
-              { q: '¿Puedo probar el curso antes de pagar?', a: `Sí. Al inscribirte ves la primera unidad completa y, en las demás clases, el video y el inicio. Puedes comprar el curso completo desde tu aula; el precio con descuento rige 7 días desde tu inscripción${conDescuento ? `; después, el curso completo cuesta ${formatPrice(oferta.lista)}` : ''}.` },
-              { q: '¿Cuándo recibo el certificado?', a: 'Al completar todas las clases obligatorias del curso. Lo emites tú mismo desde el aula y lo descargas en PDF.' },
-              { q: '¿Cómo funciona el acompañamiento?', a: 'Escribes por WhatsApp con tus dudas del curso y Karla o un docente te responde en 48 horas hábiles.' },
-              { q: '¿Cómo pago?', a: 'Con Mercado Pago: tarjeta débito o crédito, PSE, Nequi o Efecty. Es un pago único, sin suscripción.' },
-              { q: '¿El certificado es verificable?', a: 'Sí. Lleva un código único y un QR que lleva a edvanta.co/certificados, donde cualquiera confirma que es auténtico.' },
-            ]} />
-            <p className="ins-ayuda">¿Otra pregunta? <a href={EDVANTA_WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a>.</p>
-          </div>
-        </section>
-
-        <section className="ins-cierre">
-          <div className="ins-contenedor ins-cierre__grid">
-            <div>
-              <h2>Tu esfuerzo merece quedar certificado</h2>
-              <p>
-                {conDescuento && oferta.venceEl
-                  ? `${formatPrice(precio)} hasta el ${fecha(oferta.venceEl)}. Después, ${formatPrice(oferta.lista)}.`
-                  : `${formatPrice(precio)}, pago único.`}
-              </p>
-            </div>
-            <div className="ins-cierre__botones">
-              {botonCertificado()}
-              <button type="button" className="ins-cierre__gratis" onClick={() => { medirCta('primera_unidad', 'inscripcion_cierre', ficha.url); ins.gratis(); }} disabled={Boolean(ins.trabajando)}>
-                Prefiero empezar la primera unidad gratis
-              </button>
-            </div>
-          </div>
-        </section>
+        {/* En el teléfono: el botón siempre a mano. */}
+        <div className="ins-barra ed-barra-movil">
+          <p>
+            <b>{formatPrice(precio)}{conDescuento && <s>{formatPrice(oferta.lista)}</s>}</b>
+            <span>Pago único</span>
+          </p>
+          <button type="button" className="bt p" disabled={ocupado} onClick={() => conCertificado('inscripcion_barra_movil')}>
+            {ins.trabajando === 'certificado' ? 'Un momento…' : 'Estudiar con certificado'}
+          </button>
+        </div>
       </main>
 
       <SiteFooter />
-
-      {/* En el teléfono: el botón siempre a mano. */}
-      <div className="ins-barra ed-barra-movil lg:hidden">
-        <div>
-          <p className="ins-barra__precio">{formatPrice(precio)}{conDescuento && <s>{formatPrice(oferta.lista)}</s>}</p>
-          <p className="ins-barra__nota">Curso completo con certificado</p>
-        </div>
-        <Btn variant="gradient" size="sm" onClick={() => { medirCta('certificado', 'inscripcion_barra_movil', ficha.url); ins.conCertificado(); }} loading={ins.trabajando === 'certificado'} loadingLabel="Un momento…">
-          Estudiar con certificado
-        </Btn>
-      </div>
     </div>
   );
 }

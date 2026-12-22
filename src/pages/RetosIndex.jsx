@@ -1,36 +1,47 @@
 /**
  * ============================================================
  *  RetosIndex.jsx — /academia/retos
- *  Hero → Reto de esta semana → Elige tu objetivo →
- *  Explorar por vibe → Continúa tu reto → Todos los retos.
+ *  Héroe → continúa tu reto (con sesión) → reto de la semana →
+ *  todos los retos, con objetivo y filtros.
  * ============================================================
  */
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { CalendarCheck, Clock, Dumbbell, Footprints, Gauge } from 'lucide-react';
 import FstHeader from '../components/fst/FstHeader';
 import FstFooter from '../components/fst/FstFooter';
 import ChallengeCard from '../components/retos/ChallengeCard';
 import ChallengeFilters from '../components/retos/ChallengeFilters';
-import GoalSelector, { getStoredGoal } from '../components/retos/GoalSelector';
-import Icon from '../components/Icon';
+import GoalSelector, { getStoredGoal, storeGoal } from '../components/retos/GoalSelector';
+import { AvisoSalud, Boton, Cabeza, EstadoLista, Heroe, Icono, Pg, SinResultados } from '../components/programas/Piezas';
 import { useAuth } from '../context/AuthContext';
 import { updatePageSeo } from '../utils/seo';
 import { trackEvent } from '../utils/analytics';
-import {
-  enrichChallenge, filterChallenges, levelLabel,
-} from '../lib/retos';
+import { enrichChallenge, filterChallenges, levelLabel } from '../lib/retos';
+
+const SIN_FILTROS = { goal: '', bodyArea: '', type: '', duration: '', equipment: '', level: '' };
+
+const FOTOS = [
+  { src: '/img/comunidades/osteoporosis-y-menopausia.webp', alt: 'Una mujer estira la espalda con una banda elástica en su sala' },
+  { src: '/img/comunidades/obesidad.webp', alt: 'Una mujer camina por un sendero de su barrio' },
+  { src: '/img/comunidades/artrosis-y-dolor-cronico.webp', alt: 'Una mujer mayor hace estiramientos sobre una colchoneta' },
+].map((f) => ({ ...f, ancho: 440, alto: 440 }));
+
+const leer = (url) => fetch(url).then((r) => {
+  if (!r.ok) throw new Error(String(r.status));
+  return r.json();
+});
 
 export default function RetosIndex() {
   const { user, academiaApi: api } = useAuth();
   const [challenges, setChallenges] = useState([]);
   const [weekly, setWeekly] = useState(null);
   const [mine, setMine] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [goal, setGoal] = useState(() => getStoredGoal());
-  const [filters, setFilters] = useState({ goal: '', bodyArea: '', type: '', duration: '', equipment: '', level: '' });
+  const [estado, setEstado] = useState('cargando');
+  const [filters, setFilters] = useState(() => ({ ...SIN_FILTROS, goal: getStoredGoal() }));
 
-  useEffect(() => { window.scrollTo(0, 0); }, []);
+  useEffect(() => { if (!window.location.hash) window.scrollTo(0, 0); }, []);
 
   useEffect(() => {
     updatePageSeo({
@@ -40,21 +51,21 @@ export default function RetosIndex() {
     });
   }, []);
 
-  useEffect(() => {
-    let cancelled = false;
+  const cargar = useCallback(() => {
+    setEstado('cargando');
+    // El reto de la semana puede faltar sin que falle la lista.
     Promise.all([
-      fetch('/api/academia/retos').then(r => r.json()),
-      fetch('/api/academia/retos/weekly').then(r => r.json()),
+      leer('/api/academia/retos'),
+      leer('/api/academia/retos/weekly').catch(() => ({})),
     ])
-      .then(([listData, weeklyData]) => {
-        if (cancelled) return;
-        setChallenges((listData.challenges || []).map(enrichChallenge));
-        setWeekly(weeklyData.challenge ? enrichChallenge(weeklyData.challenge) : null);
-        setLoading(false);
+      .then(([lista, semana]) => {
+        setChallenges((lista.challenges || []).map(enrichChallenge));
+        setWeekly(semana.challenge ? enrichChallenge(semana.challenge) : null);
+        setEstado('listo');
       })
-      .catch(() => { if (!cancelled) setLoading(false); });
-    return () => { cancelled = true; };
+      .catch(() => setEstado('error'));
   }, []);
+  useEffect(cargar, [cargar]);
 
   useEffect(() => {
     if (!user) { setMine([]); return; }
@@ -65,11 +76,13 @@ export default function RetosIndex() {
     return () => { cancelled = true; };
   }, [user, api]);
 
-  const handleGoalSelect = useCallback(selectedGoal => {
-    setGoal(selectedGoal);
-    setFilters(current => ({ ...current, goal: selectedGoal }));
-    trackEvent('challenge_filter_used', { filter: 'goal', value: selectedGoal });
-  }, []);
+  const cambiar = (nuevos, dato) => {
+    setFilters(nuevos);
+    trackEvent('challenge_filter_used', dato);
+  };
+  const elegirObjetivo = (goal) => cambiar({ ...filters, goal }, { filter: 'goal', value: goal });
+  const limpiar = () => { storeGoal(''); setFilters(SIN_FILTROS); };
+  const conFiltros = Object.values(filters).some(Boolean);
 
   const filtered = useMemo(() => filterChallenges(challenges, filters), [challenges, filters]);
 
@@ -87,199 +100,100 @@ export default function RetosIndex() {
     return { total, completed, percent, nextDay: Math.min(completed + 1, total) };
   }, [activeChallenge]);
 
-  const scrollToAll = () => {
-    document.getElementById('todos-los-retos')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  };
-
   return (
-    <div className="min-h-screen bg-edvanta-bg font-sans">
+    <div className="min-h-screen bg-white">
       <FstHeader />
+      <main>
+        <Pg>
+          <Heroe
+            tipo="trio"
+            imagenes={FOTOS}
+            ficha={{ icono: CalendarCheck, linea: 'Empiezas cualquier día', destacado: 'Una semana por reto' }}
+            migas={[{ to: '/feliz-sin-tiroides', label: 'Feliz Sin Tiroides' }, { to: '/academia', label: 'Academia' }, { label: 'Retos' }]}
+            icono={Footprints}
+            etiqueta="Retos FST"
+            titulo={<>Siete días de movimiento, <em>a tu medida</em></>}
+            lead="Elige tu objetivo y sigue un video por día: Pilates, caminata, fuerza o movilidad. Guardas tu avance con tu cuenta."
+            acciones={(
+              <>
+                <Boton href="#elige-tu-objetivo">Encontrar mi reto</Boton>
+                <Boton href="#todos-los-retos" tono="s">Ver todos</Boton>
+              </>
+            )}
+          />
 
-      {/* A. Hero */}
-      <section className="border-b border-edvanta-border bg-white pb-12 pt-10 md:pb-16 md:pt-14">
-        <div className="mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-          <div className="mb-6 inline-flex items-center gap-2 rounded-md border border-edvanta-border bg-edvanta-bg px-4 py-2">
-            <Icon name="sparkles" className="h-4 w-4 text-edvanta-blue" />
-            <span className="text-xs font-semibold text-edvanta-blue">Retos FST · Feliz Sin Tiroides</span>
-          </div>
-          <h1 className="mb-5 font-display text-3xl font-extrabold leading-[1.15] text-edvanta-deep md:text-5xl">
-            Tu semana. Tu objetivo. Tu reto.
-          </h1>
-          <p className="mx-auto mb-7 max-w-2xl text-base leading-relaxed text-edvanta-muted md:text-lg">
-            Elige cómo quieres moverte esta semana y encuentra una experiencia de 7 días que se adapte a ti.
-          </p>
-          <div className="flex flex-col justify-center gap-3 sm:flex-row">
-            <a href="#elige-tu-objetivo" onClick={event => { event.preventDefault(); document.getElementById('elige-tu-objetivo')?.scrollIntoView({ behavior: 'smooth' }); }} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-teal-600 px-6 text-sm font-semibold text-white hover:bg-teal-700">
-              Encontrar mi reto
-            </a>
-            <button type="button" onClick={scrollToAll} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md border border-edvanta-border bg-white px-6 text-sm font-semibold text-edvanta-blue hover:bg-edvanta-bg">
-              Ver todos los retos
-            </button>
-          </div>
-        </div>
-      </section>
-
-      {/* B. Reto de esta semana */}
-      <section className="py-10 md:py-14">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-6 flex items-center justify-between gap-3">
-            <h2 className="font-display text-2xl font-extrabold text-edvanta-deep">Reto de esta semana</h2>
-            <button type="button" onClick={scrollToAll} className="text-sm font-semibold text-teal-700 hover:underline">Ver todos</button>
-          </div>
-          {loading ? (
-            <p className="py-10 text-center text-sm text-edvanta-subtle">Cargando retos...</p>
-          ) : weekly ? (
-            <div className="grid overflow-hidden rounded-lg border border-edvanta-border bg-white shadow-sm md:grid-cols-2">
-              <div className="flex aspect-[16/9] items-center justify-center bg-gradient-to-br from-edvanta-mint to-edvanta-lilac md:aspect-auto">
-                {weekly.cover_image ? (
-                  <img src={weekly.cover_image} alt={weekly.title} loading="lazy" className="h-full w-full object-cover" />
-                ) : (
-                  <div className="text-center">
-                    <Icon name="sparkles" className="mx-auto h-12 w-12 text-edvanta-blue" />
-                    <p className="mt-2 font-display text-xl font-extrabold text-edvanta-deep">{weekly.title}</p>
-                  </div>
-                )}
-              </div>
-              <div className="flex flex-col justify-center gap-3 p-6 sm:p-8">
-                <span className="text-xs font-bold uppercase tracking-[0.15em] text-teal-600">Reto destacado</span>
-                <h3 className="font-display text-2xl font-extrabold text-edvanta-deep">{weekly.title}</h3>
-                {weekly.tagline && <p className="text-sm italic text-edvanta-blue">{weekly.tagline}</p>}
-                <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-edvanta-muted">
-                  <span>7 días</span>
-                  {weekly.average_duration && <span>· {weekly.average_duration}</span>}
-                  <span>· {levelLabel(weekly.level)}</span>
-                  {weekly.equipment && <span>· {weekly.equipment}</span>}
-                  {weekly.instructor && <span>· {weekly.instructor}</span>}
-                </div>
-                <Link to={`/academia/retos/${weekly.slug}`} className="mt-2 inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-teal-600 px-6 text-sm font-semibold text-white hover:bg-teal-700">
-                  Unirme al reto <Icon name="arrowRight" className="h-4 w-4" />
-                </Link>
-              </div>
-            </div>
-          ) : (
-            <div className="rounded-lg border border-edvanta-border bg-white p-8 text-center">
-              <p className="text-sm text-edvanta-muted">Estamos preparando el próximo reto ✨</p>
-              <p className="mt-1 text-xs text-edvanta-subtle">Mientras tanto, explora la biblioteca de retos evergreen.</p>
-            </div>
-          )}
-        </div>
-      </section>
-
-      {/* C. Elige tu objetivo */}
-      <section id="elige-tu-objetivo" className="scroll-mt-24 py-10 md:py-14">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-8 text-center">
-            <p className="mb-2 text-xs font-bold uppercase tracking-[0.2em] text-teal-600">Primer paso</p>
-            <h2 className="font-display text-3xl font-extrabold text-edvanta-deep">Elige tu objetivo</h2>
-          </div>
-          <GoalSelector onSelect={handleGoalSelect} />
-        </div>
-      </section>
-
-      {/* D. Explorar por vibe */}
-      <section className="py-10 md:py-14">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-8 text-center">
-            <p className="mb-2 text-xs font-bold uppercase tracking-[0.2em] text-teal-600">Biblioteca</p>
-            <h2 className="font-display text-3xl font-extrabold text-edvanta-deep">Explora por vibe</h2>
-            <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-edvanta-muted">
-              Doce colecciones de 7 días para moverte a tu manera. Todas pueden iniciarse cualquier día.
-            </p>
-          </div>
-          {loading ? (
-            <p className="py-10 text-center text-sm text-edvanta-subtle">Cargando retos...</p>
-          ) : (
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-              {challenges.map(challenge => (
-                <ChallengeCard key={challenge.id} challenge={challenge} />
-              ))}
-            </div>
-          )}
-        </div>
-      </section>
-
-      {/* E. Continúa tu reto */}
-      {user && activeChallenge && activeProgress && (
-        <section className="py-10 md:py-14">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="rounded-lg border border-teal-100 bg-teal-50/60 p-6 sm:p-8">
-              <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+          {user && activeChallenge && activeProgress && (
+            <section className="s2 dk pr-sigue" aria-labelledby="sigue-tu-reto">
+              <div className="wrap">
                 <div>
-                  <p className="text-xs font-bold uppercase tracking-[0.15em] text-teal-700">Continúa tu reto</p>
-                  <h2 className="mt-1 font-display text-2xl font-extrabold text-edvanta-deep">{activeChallenge.title}</h2>
-                  <p className="mt-1 text-sm text-edvanta-muted">
-                    Día {activeProgress.nextDay} de {activeProgress.total} · {activeProgress.percent}%
-                  </p>
-                  <div className="mt-3 h-2 w-full max-w-xs overflow-hidden rounded-full bg-white" role="progressbar" aria-valuenow={activeProgress.completed} aria-valuemin={0} aria-valuemax={activeProgress.total} aria-label={`Progreso de ${activeChallenge.title}`}>
-                    <div className="h-full rounded-full bg-teal-500" style={{ width: `${activeProgress.percent}%` }} />
+                  <h2 id="sigue-tu-reto">Continúa tu reto: {activeChallenge.title}</h2>
+                  <p>Día {activeProgress.nextDay} de {activeProgress.total}</p>
+                  <div className="pr-av" role="progressbar" aria-valuenow={activeProgress.completed} aria-valuemin={0} aria-valuemax={activeProgress.total} aria-label={`Progreso de ${activeChallenge.title}`}>
+                    <i style={{ width: `${activeProgress.percent}%` }} />
                   </div>
                 </div>
-                <Link to={`/academia/retos/${activeChallenge.slug}/dia/${activeProgress.nextDay}`} className="inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-md bg-teal-600 px-6 text-sm font-semibold text-white hover:bg-teal-700">
-                  Continuar Día {activeProgress.nextDay} <Icon name="arrowRight" className="h-4 w-4" />
-                </Link>
+                <Boton to={`/academia/retos/${activeChallenge.slug}/dia/${activeProgress.nextDay}`} tono="w">Continuar el día {activeProgress.nextDay}</Boton>
               </div>
-            </div>
-          </div>
-        </section>
-      )}
+            </section>
+          )}
 
-      {/* F. Todos los retos (grid filtrable) */}
-      <section id="todos-los-retos" className="scroll-mt-24 py-10 md:py-14">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-8 text-center">
-            <h2 className="font-display text-3xl font-extrabold text-edvanta-deep">Todos los retos</h2>
-            <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-edvanta-muted">
-              Filtra por objetivo, zona corporal, tipo, duración, equipamiento y nivel.
-            </p>
-          </div>
-
-          <div className="grid items-start gap-6 lg:grid-cols-[280px_minmax(0,1fr)]">
-            <ChallengeFilters
-              filters={filters}
-              onChange={newFilters => { setFilters(newFilters); trackEvent('challenge_filter_used', { filters: newFilters }); }}
-              onClear={() => setFilters({ goal: '', bodyArea: '', type: '', duration: '', equipment: '', level: '' })}
-              resultCount={filtered.length}
-            />
-
-            <div>
-              {loading ? (
-                <p className="py-10 text-center text-sm text-edvanta-subtle">Cargando retos...</p>
-              ) : filtered.length === 0 ? (
-                <div className="rounded-lg border border-edvanta-border bg-white p-10 text-center">
-                  <p className="text-sm font-semibold text-edvanta-deep">Tu próxima semana puede empezar aquí.</p>
-                  <p className="mt-1 text-xs text-edvanta-subtle">Prueba con otros filtros o explora la biblioteca completa.</p>
-                  <button
-                    type="button"
-                    onClick={() => setFilters({ goal: '', bodyArea: '', type: '', duration: '', equipment: '', level: '' })}
-                    className="mt-4 inline-flex min-h-10 items-center gap-2 rounded-md border border-teal-200 bg-white px-4 text-xs font-semibold text-teal-700 hover:bg-teal-50"
-                  >
-                    <Icon name="close" className="h-3.5 w-3.5" /> Limpiar filtros
-                  </button>
+          {weekly && (
+            <section className="s2 pl">
+              <div className="wrap pr-reto">
+                {weekly.cover_image && <img src={weekly.cover_image} alt="" width="800" height="450" loading="lazy" decoding="async" />}
+                <div>
+                  <Cabeza titulo={`Reto de la semana: ${weekly.title}`}>{weekly.description || weekly.tagline}</Cabeza>
+                  <ul className="pf">
+                    {weekly.average_duration && <li><Icono de={Clock} />{weekly.average_duration} al día</li>}
+                    <li><Icono de={Gauge} />{levelLabel(weekly.level)}</li>
+                    <li><Icono de={Dumbbell} />{weekly.equipment || 'Sin equipo'}</li>
+                  </ul>
+                  {weekly.instructor && <p className="pr-pie">Videos de {weekly.instructor}</p>}
+                  <div className="act"><Boton to={`/academia/retos/${weekly.slug}`}>Ver el reto</Boton></div>
                 </div>
-              ) : (
-                <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
-                  {filtered.map(challenge => (
-                    <ChallengeCard key={challenge.id} challenge={challenge} />
-                  ))}
+              </div>
+            </section>
+          )}
+
+          <section id="todos-los-retos" className="s2">
+            <div className="wrap">
+              <div id="elige-tu-objetivo" className="pr-ancla">
+                <Cabeza titulo="¿Qué quieres lograr esta semana?">Elige un objetivo y te mostramos los retos que encajan.</Cabeza>
+                <GoalSelector valor={filters.goal} onSelect={elegirObjetivo} />
+              </div>
+              <EstadoLista cargando={estado === 'cargando'} error={estado === 'error'} onReintentar={cargar} que="los retos" />
+              {estado === 'listo' && (
+                <div className="pr-lado">
+                  <aside aria-label="Filtros de retos">
+                    <ChallengeFilters filters={filters} onChange={(n) => cambiar(n, { filters: n })} />
+                  </aside>
+                  <div>
+                    <div className="pr-cuenta">
+                      <p role="status">{filtered.length} {filtered.length === 1 ? 'reto' : 'retos'}{conFiltros && ` de ${challenges.length}`}</p>
+                      {conFiltros && filtered.length > 0 && <button type="button" className="ul pr-enl" onClick={limpiar}>Quitar filtros</button>}
+                    </div>
+                    {filtered.length === 0 ? (
+                      <SinResultados
+                        texto={challenges.length ? 'No encontramos retos con esos filtros.' : 'Estamos preparando los próximos retos.'}
+                        onLimpiar={challenges.length ? limpiar : undefined}
+                      />
+                    ) : (
+                      <ul className="pr-gr pr-gr--lado">
+                        {filtered.map((c) => <li key={c.id}><ChallengeCard challenge={c} /></li>)}
+                      </ul>
+                    )}
+                  </div>
                 </div>
               )}
             </div>
-          </div>
-        </div>
-      </section>
+          </section>
 
-      {/* Descargo */}
-      <section className="pb-16">
-        <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <div className="rounded-xl border border-amber-200 bg-amber-50 p-4">
-            <p className="text-xs leading-relaxed text-amber-800">
-              <strong>Descargo:</strong> los Retos FST tienen fines educativos y de bienestar general. No sustituyen valoración, diagnóstico ni tratamiento individual por profesionales de salud.{' '}
-              <Link to="/descargo-medico" className="font-semibold underline">Ver descargo médico</Link>
-            </p>
-          </div>
-        </div>
-      </section>
-
+          <AvisoSalud titulo="Descargo">
+            los Retos FST tienen fines educativos y de bienestar general. No sustituyen valoración, diagnóstico ni tratamiento individual por profesionales de salud.{' '}
+            <Link to="/descargo-medico">Ver descargo médico</Link>
+          </AvisoSalud>
+        </Pg>
+      </main>
       <FstFooter />
     </div>
   );

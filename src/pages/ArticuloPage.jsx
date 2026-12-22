@@ -23,12 +23,13 @@ import BotonesDeCompra from '../components/curso/BotonesDeCompra';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import {
-  ArrowRight, BookOpen, BookOpenCheck, CalendarDays, Check, Clock, HeartPulse, Link2, ListOrdered, MessageCircle, ShieldCheck,
+  BookOpen, CalendarDays, Check, ChevronDown, Clock, Link2, ListOrdered, MessageCircle, ShieldCheck,
 } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import { TEXTO_CASOS, TITULO_CASOS, casosDeArticulo } from '../lib/casosClinicos/enlacesInversos.js';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import { Breadcrumb } from '../components/edvanta/ui';
+import { Boton, Migas } from '../components/edvanta/instituciones';
+import { ListaArticulos } from '../components/edvanta/biblioteca';
 import StudyTools from '../components/articulos/HerramientasDeEstudio';
 import ArticleComments from '../components/articulos/ComentariosDeArticulo';
 import HerramientaArticulo from '../components/articulos/HerramientaArticulo';
@@ -118,7 +119,7 @@ function crearComponentes(imagenes = []) {
           <h2 id={id}>{children}</h2>
           {img && (
             <figure className="my-6">
-              <img src={img.src} alt={img.alt} loading="lazy" decoding="async" className="w-full rounded-[14px] object-cover" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
+              <img src={img.src} alt={img.alt} loading="lazy" decoding="async" className="w-full rounded-[20px] object-cover" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
             </figure>
           )}
         </>
@@ -182,15 +183,10 @@ function useSeccionActiva(ids) {
 
 function Indice({ items, activa }) {
   return (
-    <ol className="space-y-0.5 border-l border-edvanta-border">
+    <ol className="bp-indice">
       {items.map((s) => (
         <li key={s.id}>
-          <a
-            href={`#${s.id}`}
-            className={`-ml-px block border-l-2 py-1.5 pl-4 text-[13.5px] leading-snug transition-colors ${activa === s.id ? 'border-edvanta-teal font-semibold text-edvanta-blue' : 'border-transparent text-edvanta-muted hover:text-edvanta-blue'}`}
-          >
-            {s.texto}
-          </a>
+          <a href={`#${s.id}`} aria-current={activa === s.id ? 'location' : undefined}>{s.texto}</a>
         </li>
       ))}
     </ol>
@@ -207,12 +203,12 @@ function Compartir({ titulo, url }) {
     } catch { /* el navegador no dejó copiar */ }
   };
   return (
-    <div className="flex flex-wrap gap-2">
+    <div className="flex flex-wrap gap-2.5">
       <a
         href={`https://wa.me/?text=${encodeURIComponent(`${titulo} ${url}`)}`}
         target="_blank"
         rel="noopener noreferrer"
-        className="ed-btn ed-btn--secondary ed-btn--sm"
+        className="bp-bot"
       >
         <MessageCircle className="h-4 w-4 text-[#25D366]" aria-hidden="true" />
         Compartir
@@ -220,9 +216,9 @@ function Compartir({ titulo, url }) {
       <button
         type="button"
         onClick={copiar}
-        className="ed-btn ed-btn--secondary ed-btn--sm"
+        className="bp-bot"
       >
-        {copiado ? <Check className="h-4 w-4 text-edvanta-teal" aria-hidden="true" /> : <Link2 className="h-4 w-4 text-edvanta-blue" aria-hidden="true" />}
+        {copiado ? <Check className="h-4 w-4 text-edvanta-teal" aria-hidden="true" /> : <Link2 className="h-4 w-4 text-edvanta-violet" aria-hidden="true" />}
         {copiado ? 'Enlace copiado' : 'Copiar enlace'}
       </button>
     </div>
@@ -245,40 +241,24 @@ function CitarArticulo({ art }) {
     ['apa', 'APA 7', 'Otras disciplinas'],
   ];
   return (
-    <details className="mt-8 rounded-[14px] border border-edvanta-border bg-white p-5">
-      <summary className="cursor-pointer list-none text-sm font-bold text-edvanta-blue">Cómo citar este artículo</summary>
-      <div className="mt-4 space-y-4">
+    <details className="bp-abre">
+      <summary>Cómo citar este artículo<ChevronDown aria-hidden="true" /></summary>
+      <div className="space-y-6">
         {estilos.map(([clave, nombre, uso]) => (
           <div key={clave}>
-            <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-muted">{nombre} · {uso}</p>
-            <p className="mt-1 select-all break-words text-sm leading-6 text-edvanta-deep">{citas[clave]}</p>
-            <button type="button" onClick={() => copiar(clave)} className="ed-btn ed-btn--secondary ed-btn--sm mt-2">
+            <p className="font-bold text-edvanta-deep">{nombre} <span className="font-normal text-edvanta-muted">· {uso}</span></p>
+            <p className="mt-1 select-all break-words text-[15px] leading-7 text-edvanta-muted">{citas[clave]}</p>
+            <button type="button" onClick={() => copiar(clave)} className="bp-bot mt-3">
               {copiada === clave ? <Check className="h-4 w-4 text-edvanta-teal" aria-hidden="true" /> : <Link2 className="h-4 w-4 text-edvanta-blue" aria-hidden="true" />}
               {copiada === clave ? 'Cita copiada' : `Copiar cita ${nombre}`}
             </button>
           </div>
         ))}
-        <p className="text-xs leading-5 text-edvanta-muted">
+        <p className="text-[15px] leading-6 text-edvanta-muted">
           Si citas este artículo en un trabajo, una tesis o una página web, enlázalo con su dirección: así tus lectores llegan a la versión actualizada.
         </p>
       </div>
     </details>
-  );
-}
-
-function TarjetaRelacionada({ a }) {
-  return (
-    <Link
-      to={`/articulos/${a.slug}`}
-      className="group flex h-full flex-col rounded-[14px] border border-edvanta-border bg-white p-5 shadow-[0_1px_2px_rgba(23,34,59,.04)] transition duration-200 hover:-translate-y-0.5 hover:border-edvanta-blue/30 hover:shadow-[0_12px_36px_rgba(23,34,59,.12)]"
-    >
-      <span className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">{a.category}</span>
-      <span className="mt-2 font-display text-[1.05rem] font-bold leading-snug text-edvanta-deep group-hover:text-edvanta-blue">{a.title}</span>
-      <span className="mt-auto inline-flex items-center gap-1.5 pt-4 text-sm font-bold text-edvanta-blue">
-        Leer
-        <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-      </span>
-    </Link>
   );
 }
 
@@ -289,14 +269,12 @@ function pasoPaciente(art) {
     const receta = RECETA_FST.test(art.title);
     return receta
       ? {
-        eyebrow: 'Recetas y alimentación',
         title: 'Come bien sin perder de vista tu tratamiento',
         desc: 'Recetas y guías para organizar comidas compatibles con tu medicación tiroidea.',
         primary: { to: '/recetas', label: 'Buscar recetas' },
         secondary: { to: '/fst-app', label: 'Abrir la app FST' },
       }
       : {
-        eyebrow: 'Feliz Sin Tiroides',
         title: 'Entiende tu tiroides y tu tratamiento',
         desc: 'Información clara sobre levotiroxina, controles y vida con una condición tiroidea.',
         primary: { to: '/contigo/tiroides', label: 'Explorar salud tiroidea' },
@@ -305,7 +283,6 @@ function pasoPaciente(art) {
   }
   if (art.category === 'Nutrición y recetas' || art.category === 'Bajar de peso') {
     return {
-      eyebrow: 'Edvanta Contigo',
       title: 'Lleva lo que aprendiste a tu mesa',
       desc: 'Recetas, menús y herramientas para organizar una alimentación más clara y sostenible.',
       primary: { to: '/recetas', label: 'Explorar recetas' },
@@ -314,7 +291,6 @@ function pasoPaciente(art) {
   }
   if (['Medicamentos', 'Enfermedades y síntomas', 'Plantas medicinales', 'Homeopatía'].includes(art.category)) {
     return {
-      eyebrow: 'Edvanta Contigo',
       title: 'Comprende tu salud. Participa en tu cuidado.',
       desc: 'Guías en lenguaje claro para leer en casa y llevar a tu próxima consulta.',
       primary: { to: '/contigo', label: 'Ir a Edvanta Contigo' },
@@ -322,7 +298,6 @@ function pasoPaciente(art) {
     };
   }
   return {
-    eyebrow: 'Edvanta Contigo',
     title: 'Comprende tu salud. Participa en tu cuidado.',
     desc: 'Guías en lenguaje claro para leer en casa y llevar a tu próxima consulta.',
     primary: { to: '/contigo', label: 'Ir a Edvanta Contigo' },
@@ -332,105 +307,90 @@ function pasoPaciente(art) {
 
 const PASO_PRO = {
   'Atención Farmacéutica': {
-    eyebrow: 'Escuela de Salud y Farmacia Clínica',
     title: 'Formación para la práctica clínica',
     desc: 'Cursos y rutas para fortalecer la entrevista, la valoración y el seguimiento farmacoterapéutico.',
     primary: { to: '/escuelas/salud-y-farmacia-clinica', label: 'Explorar la escuela' },
     secondary: { to: '/curso-de-operacion-segura-del-servicio-farmaceutico', label: 'Ver curso en vivo' },
   },
   Farmacoterapia: {
-    eyebrow: 'Escuela de Salud y Farmacia Clínica',
     title: 'Formación para la práctica clínica',
     desc: 'Cursos y rutas para fortalecer la entrevista, la valoración y el seguimiento farmacoterapéutico.',
     primary: { to: '/escuelas/salud-y-farmacia-clinica', label: 'Explorar la escuela' },
     secondary: { to: '/curso-de-operacion-segura-del-servicio-farmaceutico', label: 'Ver curso en vivo' },
   },
   'Calidad farmacéutica': {
-    eyebrow: 'Escuela de Calidad y Producción',
     title: 'Formación para calidad, producción y BPM',
     desc: 'Cursos y rutas para sostener sistemas de calidad, validaciones y operaciones farmacéuticas.',
     primary: { to: '/escuelas/calidad-y-produccion-farmaceutica', label: 'Explorar la escuela' },
     secondary: { to: '/instituciones', label: 'Formación para instituciones' },
   },
   'Gestión de Calidad': {
-    eyebrow: 'Escuela de Calidad y Producción',
     title: 'Formación para calidad y mejora continua',
     desc: 'Cursos y rutas para sostener sistemas de calidad, auditorías y mejora de procesos.',
     primary: { to: '/escuelas/calidad-y-produccion-farmaceutica', label: 'Explorar la escuela' },
     secondary: { to: '/instituciones', label: 'Formación para instituciones' },
   },
   'Gestión de calidad': {
-    eyebrow: 'Escuela de Calidad y Producción',
     title: 'Formación para calidad y mejora continua',
     desc: 'Cursos y rutas para sostener sistemas de calidad, auditorías y mejora de procesos.',
     primary: { to: '/escuelas/calidad-y-produccion-farmaceutica', label: 'Explorar la escuela' },
     secondary: { to: '/instituciones', label: 'Formación para instituciones' },
   },
   Auditoría: {
-    eyebrow: 'Escuela de Calidad y Producción',
     title: 'Formación para auditar y mejorar procesos',
     desc: 'Cursos y rutas para preparar auditorías, leer hallazgos y sostener acciones de mejora.',
     primary: { to: '/escuelas/calidad-y-produccion-farmaceutica', label: 'Explorar la escuela' },
     secondary: { to: '/instituciones', label: 'Formación para instituciones' },
   },
   Lean: {
-    eyebrow: 'Escuela de Calidad y Producción',
     title: 'Formación para mejorar procesos',
     desc: 'Cursos y rutas sobre Lean, Six Sigma y mejora continua aplicada a operaciones farmacéuticas.',
     primary: { to: '/escuelas/calidad-y-produccion-farmaceutica', label: 'Explorar la escuela' },
     secondary: { to: '/cursos', label: 'Ver cursos' },
   },
   'Lean Six Sigma': {
-    eyebrow: 'Escuela de Calidad y Producción',
     title: 'Formación para mejorar procesos',
     desc: 'Cursos y rutas sobre Lean, Six Sigma y mejora continua aplicada a operaciones farmacéuticas.',
     primary: { to: '/escuelas/calidad-y-produccion-farmaceutica', label: 'Explorar la escuela' },
     secondary: { to: '/cursos', label: 'Ver cursos' },
   },
   'Asuntos regulatorios': {
-    eyebrow: 'Escuela de Asuntos Regulatorios',
     title: 'Formación regulatoria aplicada',
     desc: 'Cursos y rutas para gestionar registros, expedientes y cambios regulatorios con criterio.',
     primary: { to: '/escuelas/asuntos-regulatorios', label: 'Explorar la escuela' },
     secondary: { to: '/instituciones', label: 'Formación para instituciones' },
   },
   'Noticias farmacéuticas': {
-    eyebrow: 'Escuela de Asuntos Regulatorios',
     title: 'Formación regulatoria aplicada',
     desc: 'Cursos y rutas para entender el entorno normativo y su impacto en la operación.',
     primary: { to: '/escuelas/asuntos-regulatorios', label: 'Explorar la escuela' },
     secondary: { to: '/instituciones', label: 'Formación para instituciones' },
   },
   'Farmacia y profesión': {
-    eyebrow: 'Escuela de Salud y Farmacia Clínica',
     title: 'Formación para el servicio farmacéutico',
     desc: 'Cursos y rutas para ordenar la operación, la dispensación y la atención en farmacia.',
     primary: { to: '/curso-de-operacion-segura-del-servicio-farmaceutico', label: 'Ver curso en vivo' },
     secondary: { to: '/escuelas/salud-y-farmacia-clinica', label: 'Explorar la escuela' },
   },
   Profesiones: {
-    eyebrow: 'Edvanta para tu carrera',
     title: 'Herramientas para avanzar en tu perfil',
     desc: 'Ofertas, hoja de vida, rutas y recursos para conectar tu formación con oportunidades reales.',
     primary: { to: '/empleo', label: 'Ir al centro de empleo' },
     secondary: { to: '/herramientas', label: 'Ver herramientas' },
   },
   'Técnicas de estudio': {
-    eyebrow: 'Edvanta para estudiar mejor',
     title: 'Herramientas para aprender con método',
     desc: 'Recursos y técnicas para organizar el estudio y sostener el aprendizaje en el tiempo.',
     primary: { to: '/herramientas', label: 'Ver herramientas' },
     secondary: { to: '/cursos', label: 'Explorar cursos' },
   },
   'Power BI': {
-    eyebrow: 'Ruta de datos e indicadores',
     title: 'Aprende a convertir datos en decisiones',
     desc: 'Ruta y cursos para modelar datos, construir tableros y comunicar resultados con claridad.',
     primary: { to: '/rutas/datos-indicadores', label: 'Ver la ruta' },
     secondary: { to: '/cursos', label: 'Explorar cursos' },
   },
   Emprendimiento: {
-    eyebrow: 'Edvanta para emprender',
     title: 'Convierte tu formación en un proyecto',
     desc: 'Ideas, casos y recursos para explorar modelos de negocio en el sector farmacéutico.',
     primary: { to: '/emprendimiento-farmaceutico', label: 'Ver emprendimientos' },
@@ -439,7 +399,6 @@ const PASO_PRO = {
 };
 
 const PASO_PRO_DEFAULT = {
-  eyebrow: 'Escuelas de Edvanta',
   title: 'Sigue formándote en el tema que te importa',
   desc: 'Cursos, rutas y recursos para profundizar con criterio profesional.',
   primary: { to: '/escuelas', label: 'Explorar las escuelas' },
@@ -451,21 +410,14 @@ function SiguientePaso({ art }) {
   const pacientes = art.publico === 'pacientes' || art.marca === 'fst' || art.marca === 'contigo';
   const paso = pacientes ? pasoPaciente(art) : (PASO_PRO[art.category] || PASO_PRO_DEFAULT);
   return (
-    <div className="ed-edge relative overflow-hidden rounded-2xl bg-edvanta-blue p-6 text-white sm:p-8">
-      <div className={`pointer-events-none absolute -right-16 -top-20 h-64 w-64 rounded-full blur-3xl ${pacientes ? 'bg-edvanta-teal/35' : 'bg-edvanta-violet/40'}`} aria-hidden="true" />
-      <div className="relative">
-        <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[.14em] text-white/80">
-          {pacientes ? <HeartPulse className="h-4 w-4" aria-hidden="true" /> : <BookOpen className="h-4 w-4" aria-hidden="true" />}
-          {paso.eyebrow}
-        </p>
-        <p className="mt-2 font-display text-2xl font-extrabold leading-tight">{paso.title}</p>
-        <p className="mt-2 max-w-xl text-[15px] leading-7 text-white/85">{paso.desc}</p>
-        <div className="mt-5 flex flex-wrap gap-3">
-          <Link to={paso.primary.to} className="inline-flex min-h-11 items-center rounded-xl bg-white px-5 text-sm font-semibold text-edvanta-blue transition hover:bg-edvanta-light">{paso.primary.label}</Link>
-          <Link to={paso.secondary.to} className="inline-flex min-h-11 items-center rounded-xl border border-white/40 px-5 text-sm font-semibold text-white transition hover:bg-white/10">{paso.secondary.label}</Link>
-        </div>
+    <section className="pg bp bp-cuadro bp-cuadro--teal">
+      <h2>{paso.title}</h2>
+      <p>{paso.desc}</p>
+      <div className="act">
+        <Boton to={paso.primary.to}>{paso.primary.label}</Boton>
+        <Boton to={paso.secondary.to} tono="s">{paso.secondary.label}</Boton>
       </div>
-    </div>
+    </section>
   );
 }
 
@@ -578,16 +530,18 @@ export default function ArticuloPage() {
     return (
       <div className="min-h-screen bg-white">
         <SiteHeader />
-        <div className="flex min-h-[60vh] items-center justify-center px-4">
-          <div className="max-w-md text-center">
-            <h1 className="font-display text-2xl font-extrabold text-edvanta-blue">No encontramos este artículo</h1>
-            <p className="mt-3 text-sm leading-6 text-edvanta-muted">Puede que haya cambiado de dirección o que ya no esté publicado.</p>
-            <div className="mt-6 flex flex-wrap justify-center gap-3">
-              <Link to="/articulos" className="ed-btn ed-btn--primary">Ver todos los artículos</Link>
-              <Link to="/buscar" className="ed-btn ed-btn--secondary">Buscar en Edvanta</Link>
+        <main className="pg bp">
+          <section className="s2 pl">
+            <div className="wrap bp-vacio">
+              <h1>No encontramos este artículo</h1>
+              <p>Puede que haya cambiado de dirección o que ya no esté publicado.</p>
+              <div className="act">
+                <Boton to="/articulos">Ver todos los artículos</Boton>
+                <Boton to="/buscar" tono="s">Buscar en Edvanta</Boton>
+              </div>
             </div>
-          </div>
-        </div>
+          </section>
+        </main>
         <SiteFooter />
       </div>
     );
@@ -607,82 +561,70 @@ export default function ArticuloPage() {
       <div className="ed-progress w-full" style={{ transform: `scaleX(${progreso})` }} aria-hidden="true" />
       <SiteHeader />
 
-      <header className="relative overflow-hidden">
-        <div className="ed-backdrop" aria-hidden="true" />
-        <div className="ed-grid" aria-hidden="true" />
-        <div className="relative mx-auto max-w-4xl px-4 pb-12 pt-10 sm:px-6 sm:pb-16 sm:pt-14 lg:px-8">
-          <Breadcrumb items={[
-            { label: 'Inicio', to: '/' },
-            { label: 'Artículos', to: '/articulos' },
-            { label: art.category },
-          ]} />
-          <div className="hx-fade mt-6 flex flex-wrap items-center gap-2">
-            <Link to={rutaDeCategoria(art.category)} className="rounded-full bg-white/80 px-3 py-1 text-xs font-bold text-edvanta-blue ring-1 ring-edvanta-border transition hover:ring-edvanta-blue/40">
-              {art.category}
-            </Link>
-            {art.marca !== 'edvanta' && art.marca !== 'biblioteca' && (
-              <Link to={marca.to} className="rounded-full bg-edvanta-mint px-3 py-1 text-xs font-bold text-edvanta-tealdark transition hover:bg-white">
-                {marca.name}
-              </Link>
-            )}
-          </div>
-          <h1 className="hx-fade mt-4 font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.03em] text-edvanta-blue sm:text-[2.8rem]">
-            {art.title}
-          </h1>
-          <p className="hx-fade mt-4 max-w-3xl text-lg leading-8 text-edvanta-muted">{art.description}</p>
-          <div className="hx-fade mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-edvanta-muted">
-            <span className="inline-flex items-center gap-2 font-semibold text-edvanta-deep">
-              <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-edvanta-blue text-xs font-bold text-white">
-                {autor.startsWith('Karla') ? 'KH' : 'ED'}
-              </span>
-              <Link to={esAutoraKarla(art) ? '/autores/karla-hernandez' : '/equipo-editorial'} className="underline decoration-edvanta-border underline-offset-4 hover:text-edvanta-blue">
-                {autor}
-              </Link>
-            </span>
-            {art.revisor && (
-              <span className="inline-flex items-center gap-1.5"><ShieldCheck className="h-4 w-4 shrink-0 text-edvanta-teal" aria-hidden="true" />
-                {/* Un solo bloque de texto: en el celular se lee de corrido, sin columnas. */}
+      <header className="pg bp">
+        <div className="hb in-h bp-hart">
+          <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Artículos', to: '/articulos' }, { label: art.category }]} />
+          <div className="wrap">
+            <div className="tx">
+              <div className="bp-eti">
+                <Link className="ey" to={rutaDeCategoria(art.category)}><BookOpen className="i" aria-hidden="true" />{art.category}</Link>
+                {art.marca !== 'edvanta' && art.marca !== 'biblioteca' && marca.name !== art.category && (
+                  <Link className="ey" to={marca.to}>{marca.name}</Link>
+                )}
+              </div>
+              <h1 className={art.title.length > 72 ? 'largo' : undefined}>{art.title}</h1>
+              <p className="ld">{art.description}</p>
+              <div className="bp-firma bp-txt">
                 <span>
-                  Revisado por{' '}
-                  {art.revisorUrl
-                    ? <a href={art.revisorUrl} target="_blank" rel="noopener noreferrer" className="underline decoration-edvanta-border underline-offset-4 hover:text-edvanta-blue">{art.revisor}</a>
-                    : art.revisor}
-                  {tieneRevisionClinica(art) ? ` el ${fechaLarga(art.reviewedAt || art.reviewed_at || art.fechaRevision)}` : ' · fecha de revisión pendiente'}
+                  {'Por '}
+                  <Link to={esAutoraKarla(art) ? '/autores/karla-hernandez' : '/equipo-editorial'}>{autor}</Link>
                 </span>
-              </span>
+                {art.revisor && (
+                  <span><ShieldCheck className="i" aria-hidden="true" />
+                    {/* Un solo bloque de texto: en el celular se lee de corrido, sin columnas. */}
+                    <span>
+                      Revisado por{' '}
+                      {art.revisorUrl
+                        ? <a href={art.revisorUrl} target="_blank" rel="noopener noreferrer">{art.revisor}</a>
+                        : art.revisor}
+                      {tieneRevisionClinica(art) ? ` el ${fechaLarga(art.reviewedAt || art.reviewed_at || art.fechaRevision)}` : ' · fecha de revisión pendiente'}
+                    </span>
+                  </span>
+                )}
+                <span><CalendarDays className="i" aria-hidden="true" />Actualizado el {fechaLarga(art.updated || art.date)}</span>
+                {minutos && <span><Clock className="i" aria-hidden="true" />{minutos} de lectura</span>}
+              </div>
+            </div>
+            {art.image && (
+              <div className="bx">
+                <img src={art.image} alt={art.imageAlt || art.title} width="1200" height="600" loading="eager" fetchpriority="high" decoding="async" onError={(e) => { e.currentTarget.parentElement.style.display = 'none'; }} />
+              </div>
             )}
-            <span className="inline-flex items-center gap-1.5"><CalendarDays className="h-4 w-4" aria-hidden="true" />Actualizado el {fechaLarga(art.updated || art.date)}</span>
-            {minutos && <span className="inline-flex items-center gap-1.5"><Clock className="h-4 w-4" aria-hidden="true" />{minutos} de lectura</span>}
           </div>
         </div>
       </header>
 
-      {art.image && (
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <img src={art.image} alt={art.imageAlt || art.title} width="1200" height="600" loading="eager" fetchpriority="high" decoding="async" className="aspect-[16/8] w-full rounded-2xl object-cover shadow-[0_18px_44px_rgba(23,34,59,.12)]" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
-        </div>
-      )}
-
-      <div className="mx-auto max-w-6xl px-4 pb-16 pt-10 sm:px-6 lg:px-8">
-        <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-12">
+      <div className="bp-lee">
+        <div className="bp-lee__col">
           <article className="mx-auto w-full max-w-[46rem]">
             {indice.length > 2 && (
-              <details className="mb-8 rounded-[14px] border border-edvanta-border bg-edvanta-bg p-4 lg:hidden">
-                <summary className="flex cursor-pointer list-none items-center gap-2 text-sm font-bold text-edvanta-blue">
-                  <ListOrdered className="h-4 w-4" aria-hidden="true" />
+              <details className="bp-abre bp-abre--indice">
+                <summary>
+                  <ListOrdered aria-hidden="true" />
                   En este artículo
+                  <ChevronDown aria-hidden="true" />
                 </summary>
-                <div className="mt-3"><Indice items={indice} activa={activa} /></div>
+                <div><Indice items={indice} activa={activa} /></div>
               </details>
             )}
 
             {estado === 'cargando' && (
-              <div className="space-y-3" aria-label="Cargando artículo">
+              <div className="space-y-3" role="status" aria-label="Cargando artículo">
                 {[90, 100, 84, 96, 70].map((w) => <div key={w} className="h-4 animate-pulse rounded bg-edvanta-bg" style={{ width: `${w}%` }} />)}
               </div>
             )}
             {estado === 'error' && (
-              <p className="rounded-[14px] bg-red-50 p-5 text-sm font-semibold text-red-700">No pudimos cargar el artículo. Recarga la página en un momento.</p>
+              <p role="alert" className="rounded-[20px] bg-red-50 p-5 font-semibold text-red-700">No pudimos cargar el artículo. Recarga la página en un momento.</p>
             )}
             {estado === 'ok' && (
               <>
@@ -705,7 +647,7 @@ export default function ArticuloPage() {
             )}
 
             {esSalud && (
-              <div className="mt-10 flex gap-3 rounded-[14px] border border-amber-200 bg-amber-50 p-5 text-sm leading-6 text-amber-900">
+              <div className="mt-12 flex gap-3 rounded-[20px] bg-[#FFF6E0] p-6 text-[15px] leading-7 text-[#5B4212]">
                 <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
                 <p>
                   Este contenido es educativo y no reemplaza la consulta, el diagnóstico ni el tratamiento de un profesional de la salud.
@@ -722,82 +664,64 @@ export default function ArticuloPage() {
             )}
 
             {examen && (
-              <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-edvanta-border bg-white p-5">
-                <div>
-                  <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">
-                    <BookOpenCheck className="h-4 w-4" aria-hidden="true" />
-                    Practica lo que acabas de leer
-                  </p>
-                  <p className="mt-2 font-display text-lg font-bold text-edvanta-deep">{examen.titulo}</p>
-                  <p className="mt-1 text-sm leading-6 text-edvanta-muted">{examen.preguntas.length} preguntas con corrección y explicación. Sin registro.</p>
+              <section className="pg bp bp-cuadro">
+                <h2>{examen.titulo}</h2>
+                <p>Practica lo que acabas de leer: {examen.preguntas.length} preguntas con corrección y explicación. Sin registro.</p>
+                <div className="act">
+                  <Boton to={examen.ruta} onClick={() => trackEvent('exam_clicked', { origen: 'articulo', articulo: art.slug, examen: examen.slug })}>Hacer el examen</Boton>
                 </div>
-                <Link
-                  to={examen.ruta}
-                  onClick={() => trackEvent('exam_clicked', { origen: 'articulo', articulo: art.slug, examen: examen.slug })}
-                  className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-edvanta-blue px-5 text-sm font-bold text-white transition hover:bg-edvanta-bluedark"
-                >
-                  Hacer el examen
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-              </div>
+              </section>
             )}
 
-            <div className="mt-8 rounded-[14px] border border-edvanta-border bg-white p-5 text-sm leading-6 text-edvanta-muted">
-              <p className="font-semibold text-edvanta-deep">Transparencia editorial</p>
-              <p className="mt-2">
+            <div className="mt-12 text-[15px] leading-7 text-edvanta-muted">
+              <p>
+                <strong className="text-edvanta-deep">Transparencia editorial.</strong>{' '}
                 {esSalud && !tieneRevisionClinica(art)
                   ? 'Este artículo está pendiente de revisión clínica. Mientras se completa, no se indexa en buscadores.'
                   : 'Este contenido sigue nuestra política editorial y de revisión clínica.'}{' '}
-                <Link to="/politica-de-revision-clinica" className="font-semibold text-edvanta-blue underline">Cómo se revisa</Link>
+                <Link to="/politica-de-revision-clinica" className="bp-lk">Cómo se revisa</Link>
                 {' · '}
-                <Link to="/fuentes" className="font-semibold text-edvanta-blue underline">Fuentes</Link>
+                <Link to="/fuentes" className="bp-lk">Fuentes</Link>
                 {' · '}
-                <Link to="/politica-editorial" className="font-semibold text-edvanta-blue underline">Política editorial</Link>
+                <Link to="/politica-editorial" className="bp-lk">Política editorial</Link>
               </p>
             </div>
 
             <CitarArticulo art={art} />
 
-            <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-edvanta-border pt-6">
-              <p className="text-sm font-semibold text-edvanta-deep">¿Le sirve a alguien que conoces?</p>
+            <div className="mt-8 flex flex-wrap items-center justify-between gap-4">
+              <p className="font-semibold text-edvanta-deep">¿Le sirve a alguien que conoces?</p>
               <Compartir titulo={art.title} url={url} />
             </div>
 
-
             {casosPractica.length > 0 && (
-              <section id="casos-clinicos" className="mt-10 rounded-[14px] border border-edvanta-border bg-edvanta-lilac/40 p-5">
-                <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-violet">Examen interactivo · Gratis</p>
-                <h2 className="mt-2 font-display text-xl font-bold text-edvanta-deep">{TITULO_CASOS}</h2>
-                <p className="mt-2 text-sm leading-6 text-edvanta-muted">{TEXTO_CASOS}</p>
-                <ul className="mt-4 space-y-2">
+              <section id="casos-clinicos" className="bp-cuadro">
+                <h2>{TITULO_CASOS}</h2>
+                <p>{TEXTO_CASOS}</p>
+                <ul className="bp-enl2">
                   {casosPractica.map((c) => (
-                    <li key={c.ruta}><Link to={c.ruta} className="font-semibold text-edvanta-blue hover:underline">{c.titulo}</Link></li>
+                    <li key={c.ruta}><Link to={c.ruta}>{c.titulo}</Link></li>
                   ))}
                 </ul>
-                <p className="mt-3 text-sm"><Link to="/casos-clinicos" className="font-semibold text-edvanta-blue underline">Ver todos los casos clínicos</Link></p>
+                <p><Link to="/casos-clinicos" className="bp-lk">Ver todos los casos clínicos</Link></p>
               </section>
             )}
 
             {clasesPro.clases.length > 0 && (
-              <section id="clases-para-profesionales" className="mt-10 rounded-[14px] border border-edvanta-border bg-edvanta-bg p-5">
-                <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">Clases abiertas · Edvanta</p>
-                <h2 className="mt-2 font-display text-xl font-bold text-edvanta-deep">{TITULO_CLASES_DEL_ARTICULO}</h2>
-                <p className="mt-2 text-sm leading-6 text-edvanta-muted">{TEXTO_CLASES_DEL_ARTICULO}</p>
-                <ul className="mt-4 space-y-3">
+              <section id="clases-para-profesionales" className="bp-cuadro">
+                <h2>{TITULO_CLASES_DEL_ARTICULO}</h2>
+                <p>{TEXTO_CLASES_DEL_ARTICULO}</p>
+                <ul className="bp-enl2">
                   {clasesPro.clases.map((c) => (
                     <li key={c.ruta}>
-                      <Link to={c.ruta} className="inline-flex items-start gap-2 font-semibold text-edvanta-blue hover:underline">
-                        <BookOpen className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
-                        <span>{c.titulo}</span>
-                      </Link>
-                      {c.curso && <span className="block pl-6 text-xs text-edvanta-muted">{c.curso.nombre}</span>}
+                      <Link to={c.ruta}>{c.titulo}{c.curso && <small>{c.curso.nombre}</small>}</Link>
                     </li>
                   ))}
                 </ul>
                 {clasesPro.cursos.map((c, i) => (
-                  <div key={c.ruta} className="mt-5 border-t border-edvanta-border pt-4">
-                    <p className="text-sm leading-6 text-edvanta-ink">
-                      Curso completo: <Link to={c.ruta} className="font-semibold text-edvanta-blue underline">{c.nombre}</Link>
+                  <div key={c.ruta} className="mt-6">
+                    <p>
+                      Curso completo: <Link to={c.ruta} className="bp-lk">{c.nombre}</Link>
                     </p>
                     <BotonesDeCompra cursoUrl={c.ruta} origen="articulo" extra={{ articulo: art.slug }} compacto conPrecio={i === clasesPro.cursos.length - 1} className="mt-3" />
                   </div>
@@ -806,37 +730,35 @@ export default function ArticuloPage() {
             )}
 
             {relatedCourse && (
-              <div className="mt-10 rounded-[14px] border border-edvanta-border bg-edvanta-bg p-5">
-                <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">Curso recomendado de otra plataforma</p>
-                <p className="mt-2 font-display text-xl font-bold text-edvanta-deep">{relatedCourse.title}</p>
-                <p className="mt-2 text-sm leading-6 text-edvanta-muted">{relatedCourse.shortDescription}</p>
-                <div className="mt-4 flex flex-col gap-2 sm:flex-row">
-                  <Link to={rutaDeCurso(relatedCourse)} className="ed-btn ed-btn--secondary">Ver la ficha del curso</Link>
+              <section className="bp-cuadro">
+                <h2>{relatedCourse.title}</h2>
+                <p>Curso recomendado de otra plataforma. {relatedCourse.shortDescription}</p>
+                <div className="mt-5 flex flex-col gap-2 sm:flex-row">
+                  <Link to={rutaDeCurso(relatedCourse)} className="bp-bot">Ver la ficha del curso</Link>
                   <AffiliateCourseButton course={relatedCourse} sourceSection="article_page" articleSlug={art.slug} className="text-sm">Ir al curso</AffiliateCourseButton>
                 </div>
-              </div>
+              </section>
             )}
 
-            <div className="mt-10"><SiguientePaso art={art} /></div>
+            <SiguientePaso art={art} />
 
-            <details className="mt-10 rounded-[14px] border border-edvanta-border p-4">
-              <summary className="cursor-pointer list-none text-sm font-bold text-edvanta-blue">Subrayar y tomar notas de este artículo</summary>
+            <details className="bp-abre">
+              <summary>Subrayar y tomar notas de este artículo<ChevronDown aria-hidden="true" /></summary>
               <StudyTools slug={art.slug} />
             </details>
 
             <ArticleComments slug={art.slug} />
           </article>
 
-          <aside className="hidden lg:block">
-            <div className="sticky top-36 space-y-6">
+          <aside className="bp-lee__lado">
+            <div>
               {indice.length > 2 && (
                 <nav aria-label="En este artículo">
-                  <p className="mb-3 text-xs font-bold uppercase tracking-[.14em] text-edvanta-muted">En este artículo</p>
+                  <p className="bp-lado-t">En este artículo</p>
                   <Indice items={indice} activa={activa} />
                 </nav>
               )}
-              <div>
-                <p className="mb-3 text-xs font-bold uppercase tracking-[.14em] text-edvanta-muted">Compartir</p>
+              <div className="mt-9">
                 <Compartir titulo={art.title} url={url} />
               </div>
             </div>
@@ -844,54 +766,40 @@ export default function ArticuloPage() {
         </div>
       </div>
 
-      {serie && (
-        <section id="serie" className="border-t border-edvanta-border bg-white">
-          <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
-            <p className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[.14em] text-edvanta-blue">
-              <span className="h-[3px] w-6 rounded-full" style={{ background: 'var(--ed-gradient-brand)' }} aria-hidden="true" />
-              Serie
-            </p>
-            <h2 className="mt-2 font-display text-2xl font-extrabold text-edvanta-deep sm:text-3xl">{serie.titulo}</h2>
-            <Link to={serie.pilar.ruta} className="mt-3 inline-flex items-center gap-1.5 text-sm font-bold text-edvanta-blue hover:underline">
-              {serie.pilar.nombre}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-            <ol className="mt-6 grid gap-2 sm:grid-cols-2">
-              {serie.articulos.map((a, i) => (
-                <li key={a.slug}>
-                  {a.slug === serie.actual ? (
-                    <span className="flex gap-3 rounded-xl border border-edvanta-teal/40 bg-edvanta-mint/30 px-4 py-3 text-sm font-semibold leading-6 text-edvanta-deep" aria-current="page"><span className="text-edvanta-muted">{i + 1}.</span> {a.titulo}</span>
-                  ) : (
-                    <Link to={`/articulos/${a.slug}`} className="flex gap-3 rounded-xl border border-edvanta-border bg-white px-4 py-3 text-sm font-semibold leading-6 text-edvanta-deep transition hover:border-edvanta-teal/40 hover:text-edvanta-blue"><span className="text-edvanta-muted">{i + 1}.</span> {a.titulo}</Link>
-                  )}
-                </li>
-              ))}
-            </ol>
-          </div>
-        </section>
-      )}
-
-      {relacionados.length > 0 && (
-        <section className="border-t border-edvanta-border bg-edvanta-bg">
-          <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
-            <div className="flex flex-wrap items-end justify-between gap-4">
-              <div>
-                <p className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[.14em] text-edvanta-blue">
-                  <span className="h-[3px] w-6 rounded-full" style={{ background: 'var(--ed-gradient-brand)' }} aria-hidden="true" />
-                  Sigue leyendo
-                </p>
-                <h2 className="mt-2 font-display text-2xl font-extrabold text-edvanta-deep sm:text-3xl">Más sobre {art.category.toLowerCase()}</h2>
+      {(serie || relacionados.length > 0) && (
+        <div className="pg bp">
+          {serie && (
+            <section id="serie" className="s2 bp-serie">
+              <div className="wrap">
+                <div className="s2h">
+                  <h2>{serie.titulo}</h2>
+                  <p className="bp-txt">Este artículo es parte de una serie. <Link to={serie.pilar.ruta}>{serie.pilar.nombre}</Link></p>
+                </div>
+                <ol>
+                  {serie.articulos.map((a, i) => (
+                    <li key={a.slug}>
+                      <span aria-hidden="true">{i + 1}</span>
+                      {a.slug === serie.actual
+                        ? <strong aria-current="page">{a.titulo}</strong>
+                        : <Link to={`/articulos/${a.slug}`}>{a.titulo}</Link>}
+                    </li>
+                  ))}
+                </ol>
               </div>
-              <Link to="/articulos" className="inline-flex items-center gap-1.5 text-sm font-bold text-edvanta-blue hover:underline">
-                Todos los artículos
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-            </div>
-            <div className="mt-8 grid gap-5 md:grid-cols-3">
-              {relacionados.map((a) => <TarjetaRelacionada key={a.slug} a={a} />)}
-            </div>
-          </div>
-        </section>
+            </section>
+          )}
+          {relacionados.length > 0 && (
+            <section className="s2 dr3 pl bp-tres">
+              <div className="wrap">
+                <div className="s2h">
+                  <h2>Más sobre {art.category.toLowerCase()}</h2>
+                </div>
+                <ListaArticulos items={relacionados} visibles={3} conCategoria={false} />
+                <div className="act"><Boton to="/articulos" tono="s">Todos los artículos</Boton></div>
+              </div>
+            </section>
+          )}
+        </div>
       )}
 
       <SiteFooter />

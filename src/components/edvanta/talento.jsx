@@ -56,13 +56,13 @@ export function TalentCard({ t, preview = false }) {
       )}
       {(t.proyectos || []).length > 0 && (
         <div className="mt-3 border-t border-edvanta-border pt-3">
-          <p className="text-xs font-bold uppercase text-edvanta-muted">Proyectos y páginas</p>
+          <p className="text-xs font-bold text-edvanta-muted">Proyectos y páginas</p>
           <ul className="mt-1 space-y-1">{t.proyectos.map((p) => <li key={p} className="text-xs leading-5 text-edvanta-muted">· {p}</li>)}</ul>
         </div>
       )}
       {(t.articulos || []).length > 0 && (
         <div className="mt-2 border-t border-edvanta-border pt-2">
-          <p className="text-xs font-bold uppercase text-edvanta-muted">Artículos científicos</p>
+          <p className="text-xs font-bold text-edvanta-muted">Artículos científicos</p>
           <ul className="mt-1 space-y-1">{t.articulos.map((a) => <li key={a} className="text-xs leading-5 text-edvanta-muted">· {a}</li>)}</ul>
         </div>
       )}
@@ -368,7 +368,7 @@ export function TalentPublishForm({ titulo = 'Publica tu perfil profesional', de
       </form>
 
       <div className="mt-6 lg:sticky lg:top-28 lg:mt-0">
-        <p className="mb-2 flex items-center gap-1.5 text-xs font-bold uppercase tracking-wide text-edvanta-muted">
+        <p className="mb-3 flex items-center gap-1.5 text-sm font-semibold text-edvanta-muted">
           <Eye className="h-3.5 w-3.5" aria-hidden="true" /> Así te verán las empresas
         </p>
         <TalentCard t={preview} preview />

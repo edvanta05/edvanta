@@ -322,10 +322,9 @@ export async function getFilterOptionsRoute(_req, res) {
  */
 export async function listOwnCoursesRoute(req, res) {
   try {
-    // El tope sube a 60: con tres líneas de cursos montadas, 24 dejaba
-    // fuera a los demás sin que se notara. El inicio sigue pidiendo 24,
-    // que ya son muchas tarjetas para un carrusel; /cursos los pide todos.
-    const limite = Math.min(60, Math.max(1, parseInt(req.query.limit, 10) || 12));
+    // El tope es 400: con 60 el catálogo dejaba fuera a los demás cursos sin
+    // que se notara. Cada página pide los que muestra; /cursos, todos.
+    const limite = Math.min(400, Math.max(1, parseInt(req.query.limit, 10) || 12));
     // Profesionales y pacientes no se listan juntos: cada página pide el
     // suyo. Sin el parámetro salen todos, como antes.
     const publico = ['profesionales', 'pacientes'].includes(req.query.publico) ? req.query.publico : null;

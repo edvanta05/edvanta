@@ -2,36 +2,45 @@
  * ============================================================
  *  ClasePublica — /curso-de-…/clase/…
  *
- *  Una clase abierta de un curso propio: la experiencia completa
- *  (ExperienciaDeClase), el índice de clases abiertas del curso y la
- *  invitación a inscribirse para seguir el avance, presentar
- *  evaluaciones y obtener el certificado.
+ *  Una clase abierta de un curso propio (diseño «Curso y clase»,
+ *  diciembre de 2026): el video o la portada con el panel de estudio, la
+ *  clase completa (ExperienciaDeClase), su índice, las preguntas y el
+ *  paso a la clase siguiente. Quien está inscrito marca la clase y ve su
+ *  avance aquí mismo; quien no tiene cuenta puede leerlo todo.
+ *
+ *  Las piezas son las mismas del aula (components/clase).
  *
  *  La API escribe esta misma clase en el HTML (api/lib/clase-publica.js)
  *  para los buscadores; aquí se reemplaza al cargar.
  * ============================================================
  */
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import {
-  ArrowLeft, ArrowRight, Award, BadgeCheck, BookOpen, BookOpenCheck, ChevronDown, GraduationCap, HeartPulse, ListOrdered, Pill, Play, Sparkles,
-} from 'lucide-react';
-import SiteHeader from '../components/edvanta/SiteHeader';
+import { ArrowRight, ChevronDown } from 'lucide-react';
 import SiteFooter from '../components/edvanta/SiteFooter';
+import MuestraCertificado from '../components/edvanta/MuestraCertificado';
 import ExperienciaDeClase from '../components/experiencia/ExperienciaDeClase';
+import { actividadesDeExperiencia, indiceDeExperiencia } from '../components/experiencia/indice';
+import {
+  Actividades, ApuntesLocales, BarraDeClase, EnEstaClase, Escenario, PanelDeEstudio, PasoDeClase, PortadaDeClase,
+  PosterDeVideo, Temario, TituloDeClase, Ventana, useTamanoDelTexto,
+} from '../components/clase/piezas';
+import ApuntesDelAula from '../components/clase/ApuntesDelAula';
+import { PreguntaSinCuenta } from '../components/clase/ForoDeClase';
+import ParticipacionDeClase from '../aula/player/ParticipacionDeClase';
+import { useClaseConSesion } from '../components/clase/useClaseConSesion';
 import { apiUrl } from '../config/api';
+import { horasDelCurso } from '../aula/labels';
 import { datosDelHtml } from '../lib/datosIniciales';
 import { updatePageSeo } from '../utils/seo';
 import { faqDeExperiencia, textoDeExperiencia } from '../../api/lib/experiencia.js';
 import { REVISION_DE_CLASES, fechaLarga } from '../../api/lib/revision-de-clases.js';
 import { TITULOS_DE_LECTURAS } from '../../api/lib/enlaces-de-salud.js';
-import '../styles/clase-publica.css';
 import { PRECIO_CURSO_TEXTO, medirCta, rutaPrimeraUnidad } from '../components/curso/BotonesDeCompra';
 
-/**
- * Lo que enlaza a esta clase (api/lib/enlaces-de-salud.js): la monografía
- * del vademécum y la lectura para explicarle al paciente.
- */
+const SITIO = 'https://edvanta.co';
+const Flecha = () => <i aria-hidden="true"><ArrowRight className="i" /></i>;
+
 /**
  * La parte en texto de la clase: «En esta clase», «La clase en texto»,
  * ejemplo aplicado, puntos clave y referencias (el mismo formato en todos
@@ -40,50 +49,40 @@ import { PRECIO_CURSO_TEXTO, medirCta, rutaPrimeraUnidad } from '../components/c
 function ClaseEnTexto({ apoyo }) {
   if (!apoyo?.length) return null;
   return (
-    <section className="cp-texto" id="clase-en-texto" aria-label="La clase en texto">
+    <section className="c-tx" id="clase-en-texto" aria-label="La clase en texto">
       {apoyo.map((p, i) => {
-        if (p.tipo === 'encabezado') return <h2 key={i} className="cp-texto__titulo">{p.titulo}</h2>;
+        if (p.tipo === 'encabezado') return <h2 key={i}>{p.titulo}</h2>;
         if (p.tipo === 'destacado') {
           return (
-            <div key={i} className="cp-texto__destacado">
+            <div key={i} className="c-de2">
               {p.titulo && <h2>{p.titulo}</h2>}
-              <div className="cp-texto__html" dangerouslySetInnerHTML={{ __html: p.html }} />
+              <div className="aula-prose" dangerouslySetInnerHTML={{ __html: p.html }} />
             </div>
           );
         }
-        return <div key={i} className="cp-texto__html" dangerouslySetInnerHTML={{ __html: p.html }} />;
+        return <div key={i} className="aula-prose" dangerouslySetInnerHTML={{ __html: p.html }} />;
       })}
     </section>
   );
 }
 
-function Lecturas({ lecturas }) {
+/**
+ * Lo que enlaza a esta clase (api/lib/enlaces-de-salud.js): la monografía
+ * del vademécum y la lectura para explicarle al paciente.
+ */
+function gruposDeLecturas(lecturas) {
   const vademecum = lecturas?.vademecum || [];
   const articulos = lecturas?.articulos || [];
-  if (!vademecum.length && !articulos.length) return null;
-  const grupos = [
-    { titulo: TITULOS_DE_LECTURAS.vademecum, Icono: Pill, items: vademecum.map((x) => ({ ruta: x.ruta, texto: x.nombre })) },
-    { titulo: TITULOS_DE_LECTURAS.pacientes, Icono: HeartPulse, items: articulos.filter((a) => a.paciente).map((x) => ({ ruta: x.ruta, texto: x.titulo })) },
-    { titulo: TITULOS_DE_LECTURAS.otras, Icono: BookOpen, items: articulos.filter((a) => !a.paciente).map((x) => ({ ruta: x.ruta, texto: x.titulo })) },
+  return [
+    { titulo: TITULOS_DE_LECTURAS.vademecum, items: vademecum.map((x) => ({ ruta: x.ruta, texto: x.nombre })) },
+    { titulo: TITULOS_DE_LECTURAS.pacientes, items: articulos.filter((a) => a.paciente).map((x) => ({ ruta: x.ruta, texto: x.titulo })) },
+    { titulo: TITULOS_DE_LECTURAS.otras, items: articulos.filter((a) => !a.paciente).map((x) => ({ ruta: x.ruta, texto: x.titulo })) },
   ].filter((g) => g.items.length);
-  return (
-    <section className="cp-lecturas" id="para-profundizar" aria-labelledby="cp-lecturas-titulo">
-      <h2 id="cp-lecturas-titulo">{TITULOS_DE_LECTURAS.seccion}</h2>
-      <div className="cp-lecturas__grupos">
-        {grupos.map(({ titulo, Icono, items }) => (
-          <div key={titulo} className="cp-lecturas__grupo">
-            <h3><Icono size={16} aria-hidden="true" /> {titulo}</h3>
-            <ul>
-              {items.map((x) => <li key={x.ruta}><Link to={x.ruta}>{x.texto}</Link></li>)}
-            </ul>
-          </div>
-        ))}
-      </div>
-    </section>
-  );
 }
 
-const SITIO = 'https://edvanta.co';
+const Enlaces = ({ items }) => (
+  <ul>{items.map((x) => <li key={x.ruta}><Link to={x.ruta}>{x.texto}</Link></li>)}</ul>
+);
 
 function descripcion(exp) {
   const t = textoDeExperiencia(exp);
@@ -92,28 +91,17 @@ function descripcion(exp) {
   return `${c.slice(0, c.lastIndexOf(' '))}…`;
 }
 
-/** Quién verificó la clase (Karla Hernández, química farmacéutica) y cuándo. */
-function Revision({ revision = REVISION_DE_CLASES }) {
-  return (
-    <p className="cp-revision">
-      <BadgeCheck size={17} aria-hidden="true" />
-      <span>Verificada por <Link to={revision.perfil}>{revision.nombre}</Link>, {revision.profesion.toLowerCase()}</span>
-      <span className="cp-revision__fecha">· Revisada el <time dateTime={revision.fecha}>{fechaLarga(revision.fecha)}</time></span>
-    </p>
-  );
-}
-
 /**
- * El video de la clase. Primero la miniatura (no carga el reproductor de
+ * El video de la clase. Primero su imagen (no carga el reproductor de
  * YouTube hasta que la persona lo pide: la página abre más rápido) y debajo
  * el crédito: el canal, YouTube y la licencia estándar de YouTube.
  */
 function VideoDeClase({ video }) {
   const [activo, setActivo] = useState(false);
   return (
-    <figure className="cp-video">
-      {activo ? (
-        <div className="cp-video__marco">
+    <div>
+      <figure className="c-vd">
+        {activo ? (
           <iframe
             src={`https://www.youtube-nocookie.com/embed/${video.videoId}?rel=0&autoplay=1`}
             title={video.titulo}
@@ -121,45 +109,46 @@ function VideoDeClase({ video }) {
             allowFullScreen
             referrerPolicy="strict-origin-when-cross-origin"
           />
-        </div>
-      ) : (
-        <button type="button" className="cp-video__marco" onClick={() => setActivo(true)} aria-label={`Reproducir el video: ${video.titulo}`}>
-          <img src={video.miniatura} alt="" width="480" height="360" loading="lazy" decoding="async" />
-          <span className="cp-video__play"><Play size={30} aria-hidden="true" /></span>
-        </button>
-      )}
-      <figcaption className="cp-video__credito">
-        Video: <strong>«{video.titulo}»</strong>, de{' '}
+        ) : <PosterDeVideo videoId={video.videoId} titulo={video.titulo} canal={video.canal} onReproducir={() => setActivo(true)} />}
+      </figure>
+      <p className="c-cr">
+        Video de{' '}
         {video.canal
           ? (video.canalUrl ? <a href={video.canalUrl} target="_blank" rel="nofollow noopener noreferrer">{video.canal}</a> : video.canal)
           : 'su autor'}{' '}
         en YouTube. <a href={video.licenciaUrl} target="_blank" rel="nofollow noopener noreferrer">{video.licencia}</a>.
         {' '}Se reproduce con el reproductor oficial de YouTube; los derechos del video son de su autor.{' '}
         <a href={video.verEnYoutube} target="_blank" rel="nofollow noopener noreferrer">Ver en YouTube</a>
-      </figcaption>
-    </figure>
+      </p>
+    </div>
   );
 }
 
-function Indice({ indice, actual }) {
-  let unidad = null;
-  return (
-    <ol className="cp-indice__lista">
-      {indice.map((c) => {
-        const cabecera = c.unidad !== unidad ? c.unidad : null;
-        unidad = c.unidad;
-        const es = c.ruta === actual;
-        return (
-          <li key={c.ruta}>
-            {cabecera && <p className="cp-indice__unidad">{cabecera}</p>}
-            <Link to={c.ruta} className={`cp-indice__clase${es ? ' is-actual' : ''}`} aria-current={es ? 'page' : undefined}>
-              {c.titulo}
-            </Link>
-          </li>
-        );
-      })}
-    </ol>
-  );
+/** El número de la unidad, si la API o el propio título lo dicen. */
+const numeroDeUnidad = (c) => c.unidadNumero || Number(/^\s*unidad\s+(\d+)/i.exec(c.unidad || '')?.[1]) || null;
+
+/** Las clases abiertas, agrupadas por unidad para el panel. */
+function unidadesDelIndice(indice, actual, hechas) {
+  const unidades = [];
+  indice.forEach((c, i) => {
+    let u = unidades[unidades.length - 1];
+    if (!u || u.titulo !== c.unidad) {
+      u = { clave: `${c.unidad}-${i}`, numero: numeroDeUnidad(c), titulo: c.unidad, actual: false, clases: [] };
+      unidades.push(u);
+    }
+    const es = c.ruta === actual;
+    if (es) u.actual = true;
+    u.clases.push({
+      clave: c.ruta,
+      ruta: c.ruta,
+      numero: i + 1,
+      titulo: c.titulo,
+      minutos: c.minutos,
+      actual: es,
+      estado: hechas?.has(c.ruta.split('/').pop()) ? 'completado' : 'pendiente',
+    });
+  });
+  return unidades;
 }
 
 export default function ClasePublica() {
@@ -172,9 +161,6 @@ export default function ClasePublica() {
     const delHtml = datosDelHtml('clase', refClase);
     return delHtml ? { cargando: false, datos: delHtml.data, error: null } : { cargando: true, datos: null, error: null };
   });
-  const contenedor = useRef(null);
-  // En el teléfono el índice empieza cerrado: primero la clase.
-  const [indiceAbierto] = useState(() => typeof window === 'undefined' || !window.matchMedia || window.matchMedia('(min-width: 1100px)').matches);
 
   useEffect(() => {
     let vivo = true;
@@ -201,11 +187,6 @@ export default function ClasePublica() {
 
   const d = estado.datos;
   const ruta = d ? `/${d.curso.slug}/clase/${d.clase.slug}` : '';
-  // Si el curso cobra el certificado, el botón principal lleva directo a la
-  // compra: la inscripción con «?camino=certificado» crea la cuenta si hace
-  // falta, inscribe y abre Mercado Pago (pedido de Karla, 20-nov).
-  const conCertificado = Number(d?.curso?.precioCertificado) > 0;
-  const compraDirecta = d ? `/${d.curso.slug}/inscripcion?camino=certificado` : '';
 
   useEffect(() => {
     if (!d) return;
@@ -261,146 +242,257 @@ export default function ClasePublica() {
         faqDeExperiencia(exp, canonical),
       ].filter(Boolean),
     });
-    // El menú de la clase queda fijo justo debajo del encabezado del sitio.
-    const cabecera = document.querySelector('header.sticky');
-    const ajustar = () => contenedor.current?.style.setProperty('--exp-sticky-top', `${cabecera?.offsetHeight || 72}px`);
-    ajustar();
-    const obs = typeof ResizeObserver !== 'undefined' && cabecera ? new ResizeObserver(ajustar) : null;
-    obs?.observe(cabecera);
-    return () => obs?.disconnect();
   }, [d, ruta]);
 
   return (
-    <div className="min-h-screen bg-[#f7f9fc]">
-      <SiteHeader />
-      <main id="contenido" className="clase-publica" ref={contenedor}>
-        {estado.cargando && (
-          <div className="cp-cargando" role="status"><span className="cp-cargando__punto" /> Preparando la clase…</div>
-        )}
-        {!estado.cargando && estado.error && (
-          <div className="cp-error">
-            <h1>Esta clase no está disponible</h1>
-            <p>{estado.error}</p>
-            <Link to="/cursos" className="cp-boton">Ver los cursos</Link>
-          </div>
-        )}
-        {d && (
-          <>
-            <header className="cp-hero">
-              <div className="cp-ancho">
-                <nav aria-label="Ruta de navegación" className="cp-migas">
-                  <Link to="/">Inicio</Link><span aria-hidden="true">›</span>
-                  <Link to="/cursos">Cursos</Link><span aria-hidden="true">›</span>
-                  <Link to={`/${d.curso.slug}`}>{d.curso.nombre}</Link>
-                </nav>
-                <p className="cp-eyebrow"><BookOpenCheck size={15} aria-hidden="true" /> Clase abierta · {d.clase.unidad}</p>
-                <h1 className="cp-titulo">{d.clase.titulo}</h1>
-                <p className="cp-sub">Clase {d.numero} de {d.total} clases abiertas del <Link to={`/${d.curso.slug}`}>{d.curso.nombre}</Link>.</p>
-                {(d.revision === undefined ? REVISION_DE_CLASES : d.revision) && <Revision revision={d.revision || REVISION_DE_CLASES} />}
-                <div className="cp-acciones">
-                  {conCertificado ? (
-                    <>
-                      <Link to={compraDirecta} onClick={() => medirCta('certificado', 'clase_encabezado', d.curso.slug, { clase: ruta })} className="cp-boton"><Award size={18} aria-hidden="true" /> Estudiar con certificado</Link>
-                      <Link to={rutaPrimeraUnidad(d.curso.slug)} onClick={() => medirCta('primera_unidad', 'clase_encabezado', d.curso.slug, { clase: ruta })} className="cp-boton cp-boton--suave"><GraduationCap size={18} aria-hidden="true" /> Empezar la primera unidad gratis</Link>
-                    </>
-                  ) : (
-                    <>
-                      <Link to={`/${d.curso.slug}`} className="cp-boton"><GraduationCap size={18} aria-hidden="true" /> Inscríbete al curso</Link>
-                      <a href="#indice-de-clases" className="cp-boton cp-boton--suave"><ListOrdered size={18} aria-hidden="true" /> Ver todas las clases</a>
-                    </>
-                  )}
+    <div className="c-raiz" data-sin-revelado="">
+      {d ? <Clase key={ruta} d={d} ruta={ruta} /> : (
+        <div className="pg">
+          <BarraDeClase volver={{ to: slugPublico ? `/${slugPublico}` : '/cursos', label: estado.cargando ? 'Ir al curso' : 'Ver el curso' }} />
+          <main id="contenido">
+            {estado.cargando
+              ? <div className="c-ca" role="status">Preparando la clase…</div>
+              : (
+                <div className="c-es">
+                  <h1>Esta clase no está disponible</h1>
+                  <p>{estado.error}</p>
+                  <Link to="/cursos" className="bt p">Ver los cursos<Flecha /></Link>
                 </div>
-              </div>
-            </header>
-
-            <div className="cp-ancho cp-cuerpo">
-              <aside className="cp-indice" id="indice-de-clases" aria-label="Clases abiertas del curso">
-                <details open={indiceAbierto}>
-                  <summary><span>Clases del curso ({d.indice.length})</span><ChevronDown size={16} aria-hidden="true" /></summary>
-                  <Indice indice={d.indice} actual={ruta} />
-                </details>
-                <div className="cp-certificado">
-                  <Award size={22} aria-hidden="true" />
-                  <p><strong>Certifica lo que aprendes.</strong> Con el certificado, un docente revisa tus actividades, tienes acompañamiento por WhatsApp y al terminar emites tu certificado verificable.</p>
-                  <Link to={conCertificado ? compraDirecta : `/${d.curso.slug}`} onClick={() => conCertificado && medirCta('certificado', 'clase_lateral', d.curso.slug, { clase: ruta })} className="cp-enlace">{conCertificado ? 'Estudiar con certificado' : 'Ir al curso'} <ArrowRight size={14} aria-hidden="true" /></Link>
-                </div>
-              </aside>
-
-              <article className="cp-clase">
-                {(d.clase.videos || []).map((v) => <VideoDeClase key={v.videoId} video={v} />)}
-                <ExperienciaDeClase key={d.clase.id} data={d.clase.experiencia} idBase={`clase-${d.clase.id}`} />
-                <ClaseEnTexto apoyo={d.clase.apoyo} />
-
-                <nav className="cp-pasos" aria-label="Otras clases">
-                  {d.anterior ? (
-                    <Link to={d.anterior.ruta} rel="prev" className="cp-paso">
-                      <span className="cp-paso__dir"><ArrowLeft size={16} aria-hidden="true" /> Clase anterior</span>
-                      <span className="cp-paso__titulo">{d.anterior.titulo}</span>
-                    </Link>
-                  ) : <span />}
-                  {d.siguiente && (
-                    <Link to={d.siguiente.ruta} rel="next" className="cp-paso cp-paso--siguiente">
-                      <span className="cp-paso__dir">Clase siguiente <ArrowRight size={16} aria-hidden="true" /></span>
-                      <span className="cp-paso__titulo">{d.siguiente.titulo}</span>
-                    </Link>
-                  )}
-                </nav>
-
-                <Lecturas lecturas={d.lecturas} />
-
-                {d.sigue && (
-                  <section className="cp-sigue" aria-labelledby="cp-sigue-titulo">
-                    <h2 id="cp-sigue-titulo">Lo que sigue en el {d.curso.nombre}</h2>
-                    <p>{d.sigue.intro}</p>
-                    {d.sigue.enUnidad.length > 0 && (
-                      <>
-                        <h3>Más clases de esta unidad</h3>
-                        <ul>{d.sigue.enUnidad.slice(0, 6).map((c) => <li key={c.ruta}><Link to={c.ruta}>{c.titulo}</Link></li>)}</ul>
-                      </>
-                    )}
-                    {d.sigue.despues.length > 0 && (
-                      <>
-                        <h3>Unidades que siguen</h3>
-                        <ul>{d.sigue.despues.map((u) => <li key={u.ruta}><Link to={u.ruta}>{u.nombre}</Link> ({u.clases} {u.clases === 1 ? 'clase abierta' : 'clases abiertas'})</li>)}</ul>
-                      </>
-                    )}
-                    <h3>Preguntas sobre el curso</h3>
-                    {d.sigue.preguntas.map(([q, a]) => (
-                      <details key={q}>
-                        <summary>{q}</summary>
-                        <p>{a}</p>
-                      </details>
-                    ))}
-                  </section>
-                )}
-
-                <section className="cp-cta" aria-labelledby="cp-cta-titulo">
-                  <Sparkles size={22} aria-hidden="true" />
-                  <div>
-                    <h2 id="cp-cta-titulo">{conCertificado ? 'Sigue el curso completo y certifícate' : 'Sigue el curso completo'}</h2>
-                    <p>
-                      {d.curso.clases ? `El ${d.curso.nombre} tiene ${d.curso.clases} clases${d.curso.unidades ? ` en ${d.curso.unidades} unidades` : ''}. ` : ''}
-                      En el aula guardas tu avance, tomas apuntes, presentas quizzes, actividades y foros, y al terminar emites tu certificado del {d.curso.nombre}.
-                    </p>
-                  </div>
-                  {conCertificado ? (
-                    <div>
-                      <div className="cp-acciones">
-                        <Link to={compraDirecta} onClick={() => medirCta('certificado', 'clase_final', d.curso.slug, { clase: ruta })} className="cp-boton">Estudiar con certificado</Link>
-                        <Link to={rutaPrimeraUnidad(d.curso.slug)} onClick={() => medirCta('primera_unidad', 'clase_final', d.curso.slug, { clase: ruta })} className="cp-boton cp-boton--suave">Empezar la primera unidad gratis</Link>
-                      </div>
-                      <p className="cp-precio">{PRECIO_CURSO_TEXTO}</p>
-                    </div>
-                  ) : (
-                    <Link to={`/${d.curso.slug}`} className="cp-boton">Inscribirme al curso</Link>
-                  )}
-                </section>
-              </article>
-            </div>
-          </>
-        )}
-      </main>
+              )}
+          </main>
+        </div>
+      )}
       <SiteFooter />
     </div>
+  );
+}
+
+function Clase({ d, ruta }) {
+  const { curso, clase } = d;
+  const idBase = `clase-${clase.id}`;
+  const [avance, setAvance] = useState(null);
+  const [grande, setGrande] = useTamanoDelTexto();
+  const [ventana, setVentana] = useState(null); // 'marcar' | 'preguntar' | 'cuenta'
+  const [aviso, setAviso] = useState(null);
+  const [ocupado, setOcupado] = useState(false);
+  const estudio = useClaseConSesion(curso, clase);
+
+  // Si el curso cobra el certificado, el botón principal lleva directo a la
+  // compra: la inscripción con «?camino=certificado» crea la cuenta si hace
+  // falta, inscribe y abre Mercado Pago (pedido de Karla, 20-nov).
+  const conCertificado = Number(curso.precioCertificado) > 0;
+  const compraDirecta = `/${curso.slug}/inscripcion?camino=certificado`;
+  const medir = (camino, origen) => () => medirCta(camino, origen, curso.slug, { clase: ruta });
+  const revision = d.revision === undefined ? REVISION_DE_CLASES : d.revision;
+
+  const videos = clase.videos || [];
+  const lecturas = useMemo(() => gruposDeLecturas(d.lecturas), [d.lecturas]);
+  const unidades = useMemo(() => unidadesDelIndice(d.indice, ruta, estudio.avance?.slugs), [d.indice, ruta, estudio.avance]);
+  const secciones = useMemo(() => [
+    ...indiceDeExperiencia(clase.experiencia, idBase),
+    clase.apoyo?.length > 0 && { id: 'clase-en-texto', nombre: 'La clase en texto' },
+    lecturas.length > 0 && { id: 'para-profundizar', nombre: TITULOS_DE_LECTURAS.seccion },
+    { id: 'preguntas', nombre: 'Preguntas' },
+  ].filter(Boolean), [clase, idBase, lecturas]);
+  const minutosDe = (r) => d.indice.find((c) => c.ruta === r)?.minutos;
+  const minutos = clase.experiencia.duracion || clase.minutos;
+  const parcial = curso.clases && d.total < curso.clases;
+
+  const completar = async () => {
+    setOcupado(true);
+    setAviso(null);
+    const r = await estudio.completar();
+    setOcupado(false);
+    if (!r.ok) setAviso(r.mensaje);
+  };
+  const inscribirse = async () => {
+    setOcupado(true);
+    setAviso(null);
+    const r = await estudio.entrarAlCurso();
+    setOcupado(false);
+    if (r.ok) setVentana(null); else setAviso(r.mensaje || r.error || 'No pudimos inscribirte. Intenta de nuevo en un momento.');
+  };
+
+  const hecha = Boolean(estudio.avance?.estaHecha);
+  const cuenta = `/cuenta?modo=registro&next=${encodeURIComponent(ruta)}`;
+
+  return (
+    <>
+      <div className="pg">
+        <BarraDeClase
+          volver={{ to: `/${curso.slug}`, label: curso.nombre }}
+          avance={estudio.avance}
+        >
+          {estudio.sesion ? (
+            conCertificado
+              ? <Link className="bt w" to={compraDirecta} onClick={medir('certificado', 'clase_encabezado')}>Estudiar con certificado<Flecha /></Link>
+              : estudio.inscrito
+                ? <Link className="bt w" to={`/aula/${curso.slug}`}>Ir a mi aula<Flecha /></Link>
+                : <button type="button" className="bt w" onClick={() => setVentana('marcar')}>Inscribirme gratis<Flecha /></button>
+          ) : (
+            <button type="button" className="bt w" onClick={() => setVentana('cuenta')}>Crear cuenta gratis<Flecha /></button>
+          )}
+        </BarraDeClase>
+      </div>
+
+      <main id="contenido">
+        <div className="pg" id="clase">
+          <Escenario
+            panel={(
+              <PanelDeEstudio
+                clave={ruta}
+                visitante={!estudio.inscrito}
+                contenido={<Temario unidades={unidades} />}
+                actividades={<Actividades items={actividadesDeExperiencia(clase.experiencia, idBase, avance)} />}
+                apuntes={estudio.inscrito
+                  ? <ApuntesDelAula courseId={curso.id} lessonId={clase.id} />
+                  : (
+                    <ApuntesLocales clave={`${curso.id}-${clase.id}`}>
+                      Se guardan solo en este navegador. Con una cuenta gratis y tu inscripción quedan en tu aula y los ves en cualquier dispositivo.
+                    </ApuntesLocales>
+                  )}
+              />
+            )}
+          >
+            {videos.length ? <VideoDeClase video={videos[0]} /> : <PortadaDeClase portada={curso.portada} curso={curso.nombre} />}
+          </Escenario>
+
+          <TituloDeClase
+            sobre={`${clase.unidadNumero ? `Unidad ${clase.unidadNumero}, clase` : 'Clase'} ${d.numero} de ${d.total}${parcial ? ' clases abiertas' : ''}`}
+            titulo={clase.titulo}
+            datos={[
+              minutos ? `${minutos} minutos de estudio` : null,
+              revision && <>Verificada por <Link to={revision.perfil}>{revision.nombre}</Link>, {revision.profesion.toLowerCase()}</>,
+              revision && <>Revisada el <time dateTime={revision.fecha}>{fechaLarga(revision.fecha)}</time></>,
+            ]}
+            marca={{
+              hecha,
+              ocupada: ocupado || !estudio.listo,
+              inactiva: hecha,
+              onClick: () => (estudio.inscrito ? completar() : setVentana('marcar')),
+            }}
+            aviso={aviso && !ventana ? <>{aviso} <Link to={`/aula/${curso.slug}/clase/${clase.slug}`}>Ver la clase en mi aula</Link></> : null}
+            avisoMal
+            siguiente={d.siguiente}
+          />
+        </div>
+
+        <div className="c-w c-gr">
+          <EnEstaClase secciones={secciones} grande={grande} onTamano={setGrande} />
+
+          <article className={`c-ar${grande ? ' xl' : ''}`}>
+            {videos.length > 1 && (
+              <section className="pg" aria-label="Más videos de la clase">
+                <div className="c-ov">{videos.slice(1).map((v) => <VideoDeClase key={v.videoId} video={v} />)}</div>
+              </section>
+            )}
+            <ExperienciaDeClase data={clase.experiencia} idBase={idBase} onAvance={setAvance} />
+            <ClaseEnTexto apoyo={clase.apoyo} />
+            {lecturas.length > 0 && (
+              <section className="pg c-ex" id="para-profundizar" aria-labelledby="titulo-lecturas">
+                <h2 id="titulo-lecturas">{TITULOS_DE_LECTURAS.seccion}</h2>
+                <div className="c-gs">{lecturas.map((g) => <div key={g.titulo}><h3>{g.titulo}</h3><Enlaces items={g.items} /></div>)}</div>
+              </section>
+            )}
+            {estudio.inscrito
+              ? <ParticipacionDeClase cursoId={curso.id} claseId={clase.id} />
+              : <div className="pg"><PreguntaSinCuenta cursoId={curso.id} claseId={clase.id} onPublicar={() => setVentana('preguntar')} /></div>}
+          </article>
+
+          <aside className="pg c-ce" aria-label="Certificado del curso">
+            <div>
+              <MuestraCertificado curso={curso.titulo || curso.nombre} horas={horasDelCurso(curso.minutos)} />
+              <h2>Certifica lo que aprendes</h2>
+              <p>Con el certificado, un docente revisa tus actividades, tienes acompañamiento por WhatsApp y al terminar emites tu certificado verificable.</p>
+              <Link className="bt p" to={conCertificado ? compraDirecta : `/${curso.slug}`} onClick={conCertificado ? medir('certificado', 'clase_lateral') : undefined}>
+                {conCertificado ? 'Estudiar con certificado' : 'Ir al curso'}<Flecha />
+              </Link>
+            </div>
+          </aside>
+        </div>
+
+        <div className="pg">
+          <PasoDeClase
+            anterior={d.anterior}
+            siguiente={d.siguiente && { ...d.siguiente, minutos: minutosDe(d.siguiente.ruta) }}
+          />
+
+          <div className="c-w c-mas">
+            {d.sigue && (
+              <section aria-labelledby="titulo-sigue">
+                <h2 id="titulo-sigue">Lo que sigue en el {curso.nombre}</h2>
+                <p>{d.sigue.intro}</p>
+                <div className="c-gs">
+                  {d.sigue.enUnidad.length > 0 && (
+                    <div>
+                      <h3>Más clases de esta unidad</h3>
+                      <Enlaces items={d.sigue.enUnidad.slice(0, 6).map((c) => ({ ruta: c.ruta, texto: c.titulo }))} />
+                    </div>
+                  )}
+                  {d.sigue.despues.length > 0 && (
+                    <div>
+                      <h3>Unidades que siguen</h3>
+                      <ul>{d.sigue.despues.map((u) => <li key={u.ruta}><Link to={u.ruta}>{u.nombre} ({u.clases} {u.clases === 1 ? 'clase abierta' : 'clases abiertas'})</Link></li>)}</ul>
+                    </div>
+                  )}
+                </div>
+                <div className="c-de" style={{ marginTop: 34 }}>
+                  <h3>Preguntas sobre el curso</h3>
+                  {d.sigue.preguntas.map(([q, a]) => (
+                    <details key={q}>
+                      <summary><span>{q}</span><ChevronDown className="i" aria-hidden="true" /></summary>
+                      <p>{a}</p>
+                    </details>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            <section className="c-cc" aria-labelledby="titulo-final">
+              <div>
+                <h2 id="titulo-final">{conCertificado ? 'Sigue el curso completo y certifícate' : 'Sigue el curso completo'}</h2>
+                <p>
+                  {curso.clases ? `El ${curso.nombre} tiene ${curso.clases} clases${curso.unidades ? ` en ${curso.unidades} unidades` : ''}. ` : ''}
+                  En el aula guardas tu avance, tomas apuntes, presentas quizzes, actividades y foros, y al terminar emites tu certificado del {curso.nombre}.
+                </p>
+              </div>
+              <div>
+                {conCertificado ? (
+                  <>
+                    <Link to={compraDirecta} onClick={medir('certificado', 'clase_final')} className="bt p">Estudiar con certificado<Flecha /></Link>
+                    <Link to={rutaPrimeraUnidad(curso.slug)} onClick={medir('primera_unidad', 'clase_final')} className="bt s">Empezar la primera unidad gratis<Flecha /></Link>
+                  </>
+                ) : <Link to={`/${curso.slug}`} className="bt p">Inscribirme al curso<Flecha /></Link>}
+              </div>
+              {conCertificado && <p className="pr">{PRECIO_CURSO_TEXTO}</p>}
+            </section>
+          </div>
+        </div>
+      </main>
+
+      {ventana && (estudio.sesion ? (
+        <Ventana titulo="Inscríbete para guardar tu avance" onCerrar={() => { setVentana(null); setAviso(null); }}>
+          <p>
+            {ventana === 'preguntar' ? 'Para publicar tu pregunta necesitas estar en el curso. La guardamos en este navegador para que la publiques al entrar.' : 'Así marcas tus clases, guardas tus apuntes y preguntas en el foro. Inscribirte es gratis.'}
+          </p>
+          {aviso && <p className="dl-e" role="alert">{aviso}</p>}
+          <button type="button" className="bt p" onClick={inscribirse} disabled={ocupado}>{ocupado ? 'Inscribiéndote…' : 'Inscribirme gratis'}<Flecha /></button>
+          <button type="button" className="dl-y" onClick={() => { setVentana(null); setAviso(null); }}>Seguir leyendo</button>
+        </Ventana>
+      ) : (
+        <Ventana
+          titulo={{ marcar: 'Guarda tu avance', preguntar: 'Publica tu pregunta', cuenta: 'Crea tu cuenta gratis' }[ventana]}
+          onCerrar={() => setVentana(null)}
+        >
+          <p>
+            {ventana === 'preguntar'
+              ? 'Crea tu cuenta gratis e inscríbete en el curso para publicarla. Lo que escribiste queda guardado en este navegador.'
+              : 'Con tu cuenta marcas las clases que completas, guardas apuntes y preguntas en el foro. La clase la sigues leyendo sin cuenta.'}
+          </p>
+          <Link className="bt p" to={cuenta}>Crear cuenta gratis<Flecha /></Link>
+          <Link className="dl-y" to={`/cuenta?next=${encodeURIComponent(ruta)}`}>Ya tengo cuenta</Link>
+        </Ventana>
+      ))}
+    </>
   );
 }

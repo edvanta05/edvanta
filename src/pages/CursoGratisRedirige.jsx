@@ -19,6 +19,7 @@
 import { useEffect, useState } from 'react';
 import { Navigate, useParams } from 'react-router-dom';
 import { apiUrl } from '../config/api';
+import '../styles/edvanta-programas.css';
 
 export default function CursoGratisRedirige() {
   const { courseId } = useParams();
@@ -40,9 +41,9 @@ export default function CursoGratisRedirige() {
 
   if (!destino) {
     return (
-      <div className="flex min-h-screen items-center justify-center bg-edvanta-bg px-4">
-        <p className="text-sm font-semibold text-edvanta-muted">Llevándote al curso…</p>
-      </div>
+      <main className="prf-espera">
+        <p role="status">Llevándote al curso…</p>
+      </main>
     );
   }
   return <Navigate to={destino} replace />;

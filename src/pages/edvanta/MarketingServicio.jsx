@@ -10,13 +10,14 @@
 
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowRight, Building2, CheckCircle2, MessagesSquare } from 'lucide-react';
+import { ClipboardList, Megaphone } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
-import { Breadcrumb, Btn, Card, Faq } from '../../components/edvanta/ui';
+import { Boton, HeroeMarco } from '../../components/edvanta/instituciones';
+import { EjemploEntregable } from '../../components/edvanta/marketing';
 import {
-  EjemploEntregable, MarketingEyebrow, MarketingSection, ProcesoMarketing,
-} from '../../components/edvanta/marketing';
+  EnDosTonos, Enlaces, Pasos, Preguntas, Puntos, Solicitud,
+} from '../../components/edvanta/piezasCatalogo';
 import FormularioSolicitud from '../../components/formularios/FormularioSolicitud';
 import { SERVICIOS_MARKETING, servicioMarketingPorSlug } from '../../data/edvanta/marketing';
 import { paquetePorSlug, paqueteTo } from '../../data/edvanta/servicios';
@@ -68,195 +69,100 @@ export default function MarketingServicio() {
     <div className="min-h-screen bg-white">
       <SiteHeader />
       <main>
-        <header className="border-b border-edvanta-border bg-white">
-          <div className="mx-auto w-full max-w-[1200px] px-4 pb-12 pt-8 sm:px-6 lg:px-8 lg:pb-16 lg:pt-12">
-            <Breadcrumb
-              items={[
-                { label: 'Inicio', to: '/' },
-                { label: 'Instituciones', to: '/instituciones' },
-                { label: 'Marketing y comunicación', to: '/empresas/marketing' },
-                { label: servicio.nombre },
-              ]}
-              className="mb-8"
+        <div className="pg">
+          <HeroeMarco
+            foto="equipo-revisando-materiales"
+            ancho={910}
+            alto={815}
+            alt="Dos profesionales de la salud revisan un material en una tableta"
+            ficha={{ icono: ClipboardList, linea: 'Bajo propuesta', destacado: 'Alcance según necesidades' }}
+            icono={Megaphone}
+            etiqueta="Servicio para empresas"
+            titulo={<EnDosTonos>{servicio.nombre}</EnDosTonos>}
+            talla="md"
+            lead={servicio.necesidad}
+            acciones={(
+              <>
+                <Boton href="#solicitar-propuesta">Solicitar propuesta</Boton>
+                <Boton to="/empresas/marketing" tono="s">Ver todos los servicios</Boton>
+              </>
+            )}
+            migas={[{ label: 'Inicio', to: '/' }, { label: 'Instituciones', to: '/instituciones' }, { label: 'Marketing y comunicación', to: '/empresas/marketing' }, { label: servicio.nombre }]}
+          />
+        </div>
+
+        <section className="in-sec">
+          <div className="in-wrap in-dcol in-dcol--par in-dcol--centro">
+            <div className="pg">
+              <div className="s2h">
+                <h2>Entregables que se pueden incluir</h2>
+                <p>El alcance se confirma en la propuesta. No todos los entregables aplican a todos los proyectos.</p>
+              </div>
+              <Puntos items={servicio.entregables} />
+            </div>
+            <EjemploEntregable
+              ejemplo={{
+                titulo: servicio.entregables[0],
+                desc: 'Una muestra de estructura. El contenido y el alcance se definen con tu organización.',
+                variante: servicio.ejemplo,
+              }}
             />
-            <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-14">
-              <div>
-                <MarketingEyebrow>Servicio para empresas · bajo propuesta</MarketingEyebrow>
-                <h1 className="mt-4 font-display text-[2.05rem] font-extrabold leading-[1.1] tracking-[-0.035em] text-edvanta-blue sm:text-[2.6rem] lg:text-[3rem]">
-                  {servicio.nombre}
-                </h1>
-                <p className="mt-5 max-w-xl text-[17px] leading-8 text-edvanta-muted">{servicio.necesidad}</p>
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                  <Btn href="#solicitar-propuesta" size="lg" iconRight={ArrowRight}>Solicitar propuesta</Btn>
-                  <Btn to="/empresas/marketing" variant="secondary" size="lg" icon={Building2}>
-                    Ver todos los servicios
-                  </Btn>
-                </div>
-                <p className="mt-5 flex items-start gap-2 text-xs leading-5 text-edvanta-subtle">
-                  <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-edvanta-tealdark" aria-hidden="true" />
-                  Alcance y propuesta según necesidades.
-                </p>
-              </div>
-              <EjemploEntregable
-                ejemplo={{
-                  titulo: servicio.entregables[0],
-                  desc: 'Una muestra de estructura. El contenido y el alcance se definen con tu organización.',
-                  variante: servicio.ejemplo,
-                }}
-              />
-            </div>
-          </div>
-        </header>
-
-        <MarketingSection tone="white">
-          <div className="grid gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-start">
-            <div>
-              <MarketingEyebrow>Por qué importa</MarketingEyebrow>
-              <h2 className="mt-3 font-display text-3xl font-extrabold tracking-[-0.025em] text-edvanta-deep">
-                La necesidad que atiende
-              </h2>
-              <p className="mt-4 text-base leading-8 text-edvanta-muted">{servicio.necesidad}</p>
-              <div className="mt-6 rounded-2xl border border-edvanta-border bg-[#F8FAFD] p-5">
-                <p className="text-xs font-extrabold uppercase tracking-[.14em] text-edvanta-tealdark">Cómo se trabaja</p>
-                <p className="mt-2 text-sm leading-7 text-edvanta-deep">
-                  No empezamos por una plantilla. Primero entendemos el objetivo, el público y las fuentes disponibles; después proponemos el alcance y las piezas.
-                </p>
-              </div>
-            </div>
-            <Card>
-              <h2 className="font-display text-xl font-extrabold text-edvanta-deep">A quién está dirigido</h2>
-              <p className="mt-3 text-sm leading-7 text-edvanta-muted">{servicio.publico}</p>
-              <h3 className="mt-6 text-sm font-bold text-edvanta-deep">Qué información ayuda a definir el alcance</h3>
-              <ul className="mt-3 space-y-2.5">
-                {servicio.informacion.slice(0, 3).map((x) => (
-                  <li key={x} className="flex items-start gap-2.5 text-sm leading-6 text-edvanta-deep">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-edvanta-teal" aria-hidden="true" />
-                    {x}
-                  </li>
-                ))}
-              </ul>
-            </Card>
-          </div>
-        </MarketingSection>
-
-        <MarketingSection tone="lavender">
-          <div className="grid gap-10 lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] lg:items-start">
-            <div>
-              <MarketingEyebrow>Alcance</MarketingEyebrow>
-              <h2 className="mt-3 font-display text-3xl font-extrabold tracking-[-0.025em] text-edvanta-deep">
-                Entregables que se pueden incluir
-              </h2>
-              <p className="mt-4 max-w-2xl text-base leading-7 text-edvanta-muted">
-                El alcance se confirma en la propuesta. No todos los entregables aplican a todos los proyectos.
-              </p>
-              <ul className="mt-6 grid gap-3 sm:grid-cols-2">
-                {servicio.entregables.map((x) => (
-                  <li key={x} className="flex items-start gap-2.5 rounded-xl bg-white/80 px-4 py-3.5 text-sm leading-6 text-edvanta-deep">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-edvanta-tealdark" aria-hidden="true" />
-                    {x}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <Card className="bg-white">
-              <h2 className="font-display text-xl font-extrabold text-edvanta-deep">Qué necesitamos de tu equipo</h2>
-              <p className="mt-2 text-sm leading-6 text-edvanta-muted">
-                Con esta información podemos preparar una propuesta útil y evitar suposiciones.
-              </p>
-              <ul className="mt-4 space-y-2.5">
-                {servicio.informacion.map((x) => (
-                  <li key={x} className="flex items-start gap-2.5 text-sm leading-6 text-edvanta-deep">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-edvanta-violet" aria-hidden="true" />
-                    {x}
-                  </li>
-                ))}
-              </ul>
-              {paquete && (
-                <Btn to={paqueteTo(paquete.slug)} variant="secondary" size="sm" className="mt-5" iconRight={ArrowRight}>
-                  Ver {paquete.nombre}
-                </Btn>
-              )}
-            </Card>
-          </div>
-        </MarketingSection>
-
-        <MarketingSection tone="white">
-          <MarketingEyebrow>Cómo trabajamos este servicio</MarketingEyebrow>
-          <h2 className="mt-3 max-w-3xl font-display text-3xl font-extrabold tracking-[-0.025em] text-edvanta-deep">
-            Una ruta adaptada al servicio
-          </h2>
-          <p className="mt-4 max-w-2xl text-base leading-7 text-edvanta-muted">
-            Estas etapas orientan el trabajo. La revisión científica y de marca se integra cuando corresponde.
-          </p>
-          <ProcesoMarketing pasos={servicio.proceso} />
-        </MarketingSection>
-
-        <MarketingSection tone="mint">
-          <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.95fr)] lg:items-start">
-            <div>
-              <MarketingEyebrow>Preguntas frecuentes</MarketingEyebrow>
-              <h2 className="mt-3 font-display text-3xl font-extrabold tracking-[-0.025em] text-edvanta-deep">
-                Dudas sobre {servicio.nombre.toLowerCase()}
-              </h2>
-              <Faq items={servicio.faq} className="mt-6" />
-              <div className="mt-6 flex flex-wrap gap-3">
-                <Link to="/empresas/marketing" className="inline-flex items-center gap-1.5 text-sm font-bold text-edvanta-blue hover:underline">
-                  Ver todos los servicios <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-                <Link to="/instituciones" className="inline-flex items-center gap-1.5 text-sm font-bold text-edvanta-tealdark hover:underline">
-                  Capacitación para instituciones <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-              </div>
-            </div>
-            <div className="grid gap-4">
-              {relacionados.map((s) => (
-                <Link
-                  key={s.slug}
-                  to={`/empresas/marketing/${s.slug}`}
-                  className="group rounded-2xl border border-edvanta-border bg-white p-5 transition hover:border-edvanta-teal/50"
-                >
-                  <p className="text-sm font-bold text-edvanta-deep">{s.nombre}</p>
-                  <p className="mt-1 text-sm leading-6 text-edvanta-muted">{s.resumen}</p>
-                  <span className="mt-3 inline-flex items-center gap-1 text-xs font-bold text-edvanta-blue">
-                    Conocer el servicio <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-                  </span>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </MarketingSection>
-
-        <section id="solicitar-propuesta" className="scroll-mt-28 border-t border-edvanta-border bg-white">
-          <div className="mx-auto grid w-full max-w-[1200px] gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[minmax(0,0.78fr)_minmax(0,1.22fr)] lg:items-start lg:px-8 lg:py-16">
-            <div>
-              <MarketingEyebrow>Solicitar propuesta</MarketingEyebrow>
-              <h2 className="mt-3 font-display text-3xl font-extrabold tracking-[-0.025em] text-edvanta-deep">
-                Hablemos de {servicio.nombre.toLowerCase()}
-              </h2>
-              <p className="mt-4 text-base leading-7 text-edvanta-muted">
-                El servicio ya está seleccionado en el formulario. Puedes cambiarlo si tu necesidad es otra.
-              </p>
-              <p className="mt-6 rounded-2xl bg-[#F4F0FB] px-5 py-4 text-sm leading-6 text-edvanta-deep">
-                Servicio de origen: <strong>{servicio.nombre}</strong>. La solicitud no compromete una compra.
-              </p>
-              <p className="mt-5 flex items-start gap-2 text-xs leading-5 text-edvanta-muted">
-                <MessagesSquare className="mt-0.5 h-4 w-4 shrink-0 text-edvanta-tealdark" aria-hidden="true" />
-                Si prefieres, también podemos conversar por WhatsApp después de recibir tu solicitud.
-              </p>
-            </div>
-            <Card>
-              <FormularioSolicitud
-                key={servicio.slug}
-                tipo="propuesta"
-                referencia={servicio.slug}
-                paquetes={SERVICIOS_MARKETING.map((s) => ({ slug: s.slug, nombre: s.nombre }))}
-                boton="Solicitar propuesta"
-                exito="Revisaremos la información y te escribiremos para coordinar la primera conversación."
-                resumenWa={`Quiero conversar sobre ${servicio.nombre} para mi organización.`}
-              />
-            </Card>
           </div>
         </section>
+
+        <div className="pg">
+          <section className="s2 te">
+            <div className="wrap cat-dosrec">
+              <div>
+                <div className="s2h">
+                  <h2>A quién está dirigido</h2>
+                  <p>{servicio.publico}</p>
+                </div>
+                <p className="in-nota"><strong>Cómo se trabaja.</strong> No empezamos por una plantilla. Primero entendemos el objetivo, el público y las fuentes disponibles; después proponemos el alcance y las piezas.</p>
+              </div>
+              <div>
+                <h2 className="cat-h3">Qué necesitamos de tu equipo</h2>
+                <Puntos items={servicio.informacion} />
+                {paquete && <div className="act"><Boton to={paqueteTo(paquete.slug)} tono="s">Ver {paquete.nombre}</Boton></div>}
+              </div>
+            </div>
+          </section>
+
+          <Pasos
+            titulo="Cómo trabajamos este servicio"
+            desc="Estas etapas orientan el trabajo. La revisión científica y de marca se integra cuando corresponde."
+            pasos={servicio.proceso.map((p) => ({ titulo: p.titulo, texto: p.desc }))}
+          />
+        </div>
+
+        <Preguntas titulo={`Dudas sobre ${servicio.nombre.toLowerCase()}`} items={servicio.faq}>
+          <p><Link to="/instituciones" className="in-enl">Capacitación para instituciones</Link></p>
+        </Preguntas>
+
+        <Solicitud
+          titulo={`Hablemos de ${servicio.nombre.toLowerCase()}`}
+          desc="El servicio ya está seleccionado en el formulario. Puedes cambiarlo si tu necesidad es otra."
+          nota={<>Servicio de origen: <strong>{servicio.nombre}</strong>. La solicitud no compromete una compra. Si prefieres, también podemos conversar por WhatsApp después de recibirla.</>}
+          caja="Solicitar propuesta"
+          formulario={(
+            <FormularioSolicitud
+              key={servicio.slug}
+              tipo="propuesta"
+              referencia={servicio.slug}
+              paquetes={SERVICIOS_MARKETING.map((s) => ({ slug: s.slug, nombre: s.nombre }))}
+              boton="Solicitar propuesta"
+              exito="Revisaremos la información y te escribiremos para coordinar la primera conversación."
+              resumenWa={`Quiero conversar sobre ${servicio.nombre} para mi organización.`}
+            />
+          )}
+        />
+
+        <div className="pg">
+          <Enlaces
+            titulo="Otros servicios"
+            items={relacionados.map((s) => ({ to: `/empresas/marketing/${s.slug}`, icono: Megaphone, titulo: s.nombre, desc: s.resumen }))}
+          />
+        </div>
       </main>
       <SiteFooter />
     </div>

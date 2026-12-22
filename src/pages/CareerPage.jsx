@@ -1,9 +1,16 @@
+/**
+ * ============================================================
+ *  /carreras/:slug — Ficha de una carrera (datos de /api/careers)
+ * ============================================================
+ */
+
 import { useEffect, useMemo, useState } from 'react';
-import { Link, Navigate, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, BookOpenCheck, Building2, CheckCircle2, Compass, RefreshCw, Target } from 'lucide-react';
-import SiteHeader from '../components/edvanta/SiteHeader';
-import SiteFooter from '../components/edvanta/SiteFooter';
-import TextoDePerfil from '../components/edvanta/TextoDePerfil';
+import { Navigate, useParams } from 'react-router-dom';
+import { Compass, GraduationCap } from 'lucide-react';
+import { Boton, HeroeMarco } from '../components/edvanta/instituciones';
+import {
+  Cargando, Cierre, Encabezado, Filas, Lista, Numerada, Pagina, Pg, Preguntas, Vacio,
+} from '../components/edvanta/carrera';
 import { apiUrl } from '../config/api';
 import { updatePageSeo } from '../utils/seo';
 import { metaDeCarrera } from '../../api/lib/meta-seo.js';
@@ -23,6 +30,41 @@ const levelLabels = {
   working: 'Aplicación práctica',
   advanced: 'Dominio avanzado',
 };
+
+const MIGAS = [{ label: 'Inicio', to: '/' }, { label: 'Carreras', to: '/carreras' }];
+
+function descripcionDeCurso({ provider, matching_skills }) {
+  const n = Number(matching_skills);
+  const plataforma = provider ? provider.charAt(0).toUpperCase() + provider.slice(1) : '';
+  const habilidades = n > 0 ? `${n} ${n === 1 ? 'habilidad relacionada' : 'habilidades relacionadas'}` : '';
+  return [plataforma, habilidades].filter(Boolean).join(' · ');
+}
+
+/** El texto editorial de la carrera, el mismo que la API escribe en el HTML. */
+function TextoEditorial({ texto }) {
+  if (!texto) return null;
+  return (
+    <section className="s2 ca-corta">
+      <div className="wrap ca-texto ca-angosta">
+        {texto.secciones.map((s) => (
+          <section key={s.titulo}>
+            <h2>{s.titulo}</h2>
+            {s.parrafo && <p>{s.parrafo}</p>}
+            {s.lista?.length > 0 && <Lista items={s.lista} />}
+            {s.pasos?.length > 0 && <Numerada items={s.pasos} />}
+            {s.enlaces?.length > 0 && <Filas items={s.enlaces.map(([titulo, to]) => ({ to, titulo }))} />}
+          </section>
+        ))}
+        {texto.preguntas?.length > 0 && (
+          <section>
+            <h2>Preguntas frecuentes</h2>
+            <Preguntas items={texto.preguntas} />
+          </section>
+        )}
+      </div>
+    </section>
+  );
+}
 
 export default function CareerPage() {
   const { slug } = useParams();
@@ -51,7 +93,7 @@ export default function CareerPage() {
         setCourses(Array.isArray(payload.recommended_courses) ? payload.recommended_courses : []);
         setPaths(Array.isArray(payload.learning_paths) ? payload.learning_paths : []);
       } catch (requestError) {
-        if (requestError.name !== 'AbortError') setError(requestError.message);
+        if (requestError.name !== 'AbortError') setError(requestError instanceof TypeError ? 'No pudimos cargar la ficha. Revisa tu conexión e intenta de nuevo.' : requestError.message);
       } finally {
         if (!controller.signal.aborted) setLoading(false);
       }
@@ -94,41 +136,30 @@ export default function CareerPage() {
 
   if (loading) {
     return (
-      <>
-        <SiteHeader />
-        <main className="min-h-screen bg-edvanta-bg">
-          <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-            <div className="h-5 w-52 animate-pulse rounded bg-slate-200" />
-            <div className="mt-8 h-14 max-w-3xl animate-pulse rounded bg-slate-200" />
-            <div className="mt-5 h-24 max-w-3xl animate-pulse rounded bg-edvanta-soft" />
-          </div>
-        </main>
-        <SiteFooter />
-      </>
+      <Pagina>
+        <Pg><section className="s2"><div className="wrap"><Cargando filas={5} texto="Cargando la ficha de la carrera" /></div></section></Pg>
+      </Pagina>
     );
   }
 
   if (error || !career) {
     return (
-      <>
-        <SiteHeader />
-        <main className="min-h-[70vh] bg-edvanta-bg">
-          <div className="mx-auto max-w-3xl px-4 py-20 text-center sm:px-6">
-            <Compass className="mx-auto h-10 w-10 text-edvanta-tealdark" aria-hidden="true" />
-            <h1 className="mt-5 text-3xl font-bold text-edvanta-deep">No pudimos abrir esta carrera</h1>
-            <p className="mt-3 text-edvanta-muted">{error || 'La ficha solicitada no está disponible.'}</p>
-            <div className="mt-7 flex flex-wrap justify-center gap-3">
-              <button type="button" onClick={() => setReloadKey(value => value + 1)} className="ed-btn ed-btn--primary">
-                <RefreshCw className="h-4 w-4" aria-hidden="true" /> Reintentar
-              </button>
-              <Link to="/carreras" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-edvanta-border bg-white px-5 text-sm font-bold text-edvanta-muted">
-                <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Ver todas
-              </Link>
+      <Pagina>
+        <Pg>
+          <section className="s2">
+            <div className="wrap">
+              <div className="s2h">
+                <h1 className="ca-h1">No pudimos abrir esta carrera</h1>
+                <p>{error || 'La ficha solicitada no está disponible.'}</p>
+              </div>
+              <div className="act">
+                <Boton onClick={() => setReloadKey((v) => v + 1)}>Reintentar</Boton>
+                <Boton tono="s" to="/carreras">Ir a Carreras</Boton>
+              </div>
             </div>
-          </div>
-        </main>
-        <SiteFooter />
-      </>
+          </section>
+        </Pg>
+      </Pagina>
     );
   }
 
@@ -136,157 +167,119 @@ export default function CareerPage() {
   if (career.slug && career.slug !== slug) return <Navigate to={`/carreras/${career.slug}`} replace />;
 
   return (
-    <>
-      <SiteHeader />
-      <main className="bg-edvanta-bg">
-        <section className="relative overflow-hidden border-b border-edvanta-border"><div className="ed-backdrop" aria-hidden="true" /><div className="ed-grid" aria-hidden="true" />
-          <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-            <nav className="flex flex-wrap items-center gap-2 text-sm text-edvanta-subtle" aria-label="Migas de pan">
-              <Link to="/" className="hover:text-edvanta-tealdark">Inicio</Link><span>/</span>
-              <Link to="/carreras" className="hover:text-edvanta-tealdark">Carreras</Link><span>/</span>
-              <span className="font-semibold text-edvanta-muted">{career.name}</span>
-            </nav>
+    <Pagina>
+      <Pg>
+        <HeroeMarco
+          migas={[...MIGAS, { label: career.name }]}
+          carpeta="/img/recursos"
+          foto="carreras"
+          ancho={960}
+          alto={768}
+          alt="Profesional con bata blanca y brazos cruzados, sonriente, frente a un edificio de vidrio"
+          icono={Compass}
+          etiqueta={career.family?.name || 'Carrera farmacéutica'}
+          talla="sm"
+          titulo={career.name}
+          lead={career.headline}
+          acciones={(
+            <>
+              <Boton href="#habilidades">Ver habilidades</Boton>
+              <Boton tono="s" href="#preparate">Cómo prepararme</Boton>
+            </>
+          )}
+          ficha={paths.length ? { icono: GraduationCap, linea: 'Para prepararte', destacado: paths.length === 1 ? '1 ruta profesional' : `${paths.length} rutas profesionales` } : undefined}
+        />
 
-            <div className="mt-9 grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:items-end">
-              <div>
-                <p className="ed-eyebrow">{career.family?.name}</p>
-                <h1 className="mt-3 max-w-4xl text-4xl font-extrabold leading-[1.08] tracking-[-0.03em] text-edvanta-blue sm:text-5xl">{career.name}</h1>
-                <p className="mt-5 max-w-3xl text-xl font-semibold leading-8 text-edvanta-muted">{career.headline}</p>
-                <p className="mt-4 max-w-3xl text-base leading-7 text-edvanta-muted">{career.summary}</p>
-              </div>
-              <div className="border-l-4 border-teal-500 pl-5">
-                <p className="text-sm font-bold text-edvanta-deep">Empieza con una visión completa</p>
-                <p className="mt-2 text-sm leading-6 text-edvanta-muted">Revisa las funciones, habilidades y contextos de trabajo antes de elegir cursos.</p>
-                <a href="#habilidades" className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-edvanta-tealdark hover:text-teal-900">
-                  Ver habilidades <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section className="mx-auto grid max-w-7xl gap-12 px-4 py-12 sm:px-6 lg:grid-cols-2 lg:px-8">
-          <div>
-            <div className="flex items-center gap-3">
-              <Target className="h-6 w-6 text-edvanta-tealdark" aria-hidden="true" />
-              <h2 className="text-2xl font-bold text-edvanta-deep">Qué es esta carrera</h2>
-            </div>
-            <p className="mt-4 text-base leading-8 text-edvanta-muted">{career.what_it_is}</p>
-          </div>
-          <div>
-            <div className="flex items-center gap-3">
-              <BookOpenCheck className="h-6 w-6 text-indigo-600" aria-hidden="true" />
-              <h2 className="text-2xl font-bold text-edvanta-deep">Perfil recomendado</h2>
-            </div>
-            <p className="mt-4 text-base leading-8 text-edvanta-muted">{career.recommended_profile}</p>
-          </div>
-        </section>
-
-        <section className="border-y border-edvanta-border bg-white">
-          <div className="mx-auto grid max-w-7xl gap-12 px-4 py-12 sm:px-6 lg:grid-cols-2 lg:px-8">
+        <section className="s2 ca-corta">
+          <div className="wrap ca-dos">
             <div>
-              <h2 className="text-2xl font-bold text-edvanta-deep">Qué podrías hacer</h2>
-              <ul className="mt-5 space-y-3">
-                {(career.responsibilities || []).map(item => (
-                  <li key={item} className="flex gap-3 text-sm leading-6 text-edvanta-muted">
-                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-teal-600" aria-hidden="true" /> {item}
-                  </li>
-                ))}
-              </ul>
+              <h2>Qué es esta carrera</h2>
+              {career.summary && <p>{career.summary}</p>}
+              <p className="ca-parr">{career.what_it_is}</p>
+            </div>
+            <div className="ca-caja">
+              <h2>Perfil recomendado</h2>
+              <p>{career.recommended_profile}</p>
+            </div>
+          </div>
+        </section>
+
+        <section className="s2 ca-corta pl">
+          <div className="wrap ca-dos">
+            <div>
+              <h2>Qué podrías hacer</h2>
+              <Lista items={career.responsibilities || []} />
             </div>
             <div>
-              <div className="flex items-center gap-3">
-                <Building2 className="h-6 w-6 text-indigo-600" aria-hidden="true" />
-                <h2 className="text-2xl font-bold text-edvanta-deep">Dónde se desarrolla</h2>
-              </div>
-              <ul className="mt-5 grid gap-3 sm:grid-cols-2">
-                {(career.workplaces || []).map(item => <li key={item} className="border-l-2 border-indigo-200 pl-3 text-sm font-semibold leading-6 text-edvanta-muted">{item}</li>)}
-              </ul>
+              <h2>Dónde se desarrolla</h2>
+              <Lista items={career.workplaces || []} />
             </div>
           </div>
         </section>
 
-        <section id="habilidades" className="mx-auto max-w-7xl scroll-mt-24 px-4 py-14 sm:px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <p className="ed-eyebrow">Mapa de competencias</p>
-            <h2 className="mt-2 text-3xl font-bold text-edvanta-deep">Habilidades que conviene desarrollar</h2>
-            <p className="mt-3 text-base leading-7 text-edvanta-muted">El nivel indica hasta dónde conviene avanzar para desempeñarte con autonomía creciente. No es un requisito de contratación ni una promesa de empleo.</p>
-          </div>
-          <div className="mt-8 grid gap-5 md:grid-cols-2">
-            {Object.entries(skillGroups).map(([type, skills]) => (
-              <section key={type} className="ds-card p-5">
-                <h3 className="text-lg font-bold text-edvanta-deep">{skillTypeLabels[type] || 'Otras habilidades'}</h3>
-                <div className="mt-4 divide-y divide-edvanta-border">
-                  {skills.map(skill => (
-                    <div key={skill.slug} className="py-3 first:pt-0 last:pb-0">
-                      <div className="flex items-start justify-between gap-3">
-                        <p className="font-bold text-edvanta-deep">{skill.name}</p>
-                        <span className="shrink-0 rounded-full bg-edvanta-mint px-2 py-1 text-xs font-bold text-edvanta-tealdark">{levelLabels[skill.required_level] || skill.required_level}</span>
+        <section id="habilidades" className="s2 ca-corta">
+          <div className="wrap">
+            <Encabezado
+              titulo="Habilidades que conviene desarrollar"
+              desc="El nivel indica hasta dónde conviene avanzar para desempeñarte con autonomía creciente. No es un requisito de contratación ni una promesa de empleo."
+            />
+            <div className="ca-habs">
+              {Object.entries(skillGroups).map(([type, skills]) => (
+                <section key={type}>
+                  <h3>{skillTypeLabels[type] || 'Otras habilidades'}</h3>
+                  <dl>
+                    {skills.map((skill) => (
+                      <div key={skill.slug}>
+                        <dt>{skill.name}<span>{levelLabels[skill.required_level] || skill.required_level}</span></dt>
+                        {skill.description && <dd>{skill.description}</dd>}
                       </div>
-                      {skill.description && <p className="mt-1 text-sm leading-6 text-edvanta-muted">{skill.description}</p>}
-                    </div>
-                  ))}
-                </div>
-              </section>
-            ))}
+                    ))}
+                  </dl>
+                </section>
+              ))}
+            </div>
           </div>
         </section>
 
-        <section className="border-y border-edvanta-border bg-white">
-          <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-            <h2 className="text-2xl font-bold text-edvanta-deep">Cómo empezar a prepararte</h2>
-            <p className="mt-4 max-w-4xl text-base leading-8 text-edvanta-muted">{career.entry_guidance}</p>
-
+        <section id="preparate" className="s2 ca-corta te">
+          <div className="wrap">
+            <Encabezado titulo="Cómo empezar a prepararte" desc={career.entry_guidance} />
             {paths.length > 0 && (
-              <div className="mt-8 grid gap-4 md:grid-cols-2">
-                {paths.map(path => (
-                  <Link key={path.id} to={`/rutas/${path.slug}`} className="rounded-lg border border-edvanta-border p-5 hover:border-edvanta-teal">
-                    <p className="text-xs font-bold uppercase text-edvanta-tealdark">Ruta profesional</p>
-                    <h3 className="mt-2 text-lg font-bold text-edvanta-deep">{path.name}</h3>
-                    <p className="mt-2 text-sm leading-6 text-edvanta-muted">{path.summary}</p>
-                  </Link>
-                ))}
-              </div>
+              <Filas items={paths.map((path) => ({ id: path.id, to: `/rutas/${path.slug}`, titulo: path.name, desc: path.summary, meta: 'Ruta profesional' }))} />
             )}
-
             {courses.length > 0 ? (
-              <div className="mt-10">
-                <h3 className="text-xl font-bold text-edvanta-deep">Cursos relacionados verificados</h3>
-                <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-                  {courses.map(course => (
-                    <Link key={course.id} to={rutaDeCurso(course)} className="rounded-lg border border-edvanta-border p-5 hover:border-edvanta-teal">
-                      <p className="text-xs font-bold uppercase text-edvanta-tealdark">{course.provider}</p>
-                      <h4 className="mt-2 font-bold text-edvanta-deep">{course.title}</h4>
-                      <p className="mt-2 text-xs text-edvanta-subtle">{course.matching_skills} habilidades relacionadas</p>
-                    </Link>
-                  ))}
-                </div>
+              <div className="ca-sub">
+                <h3>Cursos relacionados</h3>
+                <Filas
+                  nivel="h4"
+                  items={courses.map((course) => ({
+                    id: course.id,
+                    to: rutaDeCurso(course),
+                    titulo: course.title,
+                    meta: descripcionDeCurso(course),
+                  }))}
+                />
               </div>
             ) : (
-              <div className="mt-8 border-l-4 border-amber-400 bg-amber-50 px-5 py-4">
-                <p className="font-bold text-amber-950">Selección editorial de cursos en preparación</p>
-                <p className="mt-1 text-sm leading-6 text-amber-900">Solo mostraremos cursos cuando su relación con estas habilidades haya sido revisada. Mientras tanto, puedes explorar el catálogo completo.</p>
-              </div>
+              <Vacio accion="Explorar el catálogo de cursos" to="/cursos">
+                Todavía no tenemos cursos seleccionados para esta carrera. Los mostramos cuando se revisa su relación con estas habilidades.
+              </Vacio>
             )}
-
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link to="/cursos" className="ed-btn ed-btn--primary">
-                Explorar cursos <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-              <Link to="/carreras" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-edvanta-border px-5 text-sm font-bold text-edvanta-muted hover:bg-edvanta-bg">
-                <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Comparar otras carreras
-              </Link>
-            </div>
           </div>
         </section>
 
-        <TextoDePerfil tipo="carrera" slug={career.slug} />
+        <TextoEditorial texto={textoDePerfil('carrera', career.slug)} />
 
-        <section className="mx-auto max-w-7xl px-4 py-9 text-xs leading-5 text-edvanta-subtle sm:px-6 lg:px-8">
-          <p>Contenido de orientación educativa. Las funciones y requisitos concretos pueden variar según país, empresa, producto y nivel de responsabilidad. Edvanta no garantiza contratación, salario ni resultados profesionales.</p>
+        <Cierre titulo="Compara esta carrera con otras" desc="La orientación vocacional te toma tres preguntas y te sugiere áreas según lo que te gusta.">
+          <Boton to="/orientacion-vocacional">Hacer la orientación</Boton>
+          <Boton tono="s" to="/carreras">Ver Carreras</Boton>
+        </Cierre>
+        <section className="ca-aviso">
+          <div className="wrap">
+            <p>Contenido de orientación educativa. Las funciones y requisitos concretos pueden variar según país, empresa, producto y nivel de responsabilidad. Edvanta no garantiza contratación, salario ni resultados profesionales.</p>
+          </div>
         </section>
-      </main>
-      <SiteFooter />
-    </>
+      </Pg>
+    </Pagina>
   );
 }

@@ -23,7 +23,7 @@ export default function SiteFooter() {
 
   return (
     <>
-      {/* Toda página pública termina en una acción: oferta, botón principal y WhatsApp. */}
+      {/* Solo en artículos y fichas: las portadas ya traen su acción en el héroe. */}
       <CierreDeVenta />
       <BotonWhatsAppFlotante />
       <div className="pg pie">

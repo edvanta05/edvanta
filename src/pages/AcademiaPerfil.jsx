@@ -59,7 +59,7 @@ export default function AcademiaPerfil() {
             <Icon name="lock" className="mx-auto h-10 w-10 text-edvanta-blue" />
             <h1 className="mt-5 text-2xl font-semibold">Tu perfil de aprendizaje</h1>
             <p className="mt-3 text-sm leading-6 text-edvanta-muted">Inicia sesión para ver tus cursos, progreso, comentarios y reacciones.</p>
-            <button type="button" onClick={() => setLoginOpen(true)} className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-md bg-edvanta-blue px-5 text-sm font-semibold text-white">
+            <button type="button" onClick={() => setLoginOpen(true)} className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-full bg-edvanta-tealdark px-5 text-sm font-semibold text-white hover:bg-edvanta-deep">
               <Icon name="user" className="h-4 w-4" /> Iniciar sesión
             </button>
           </div>
@@ -87,14 +87,14 @@ export default function AcademiaPerfil() {
                 <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-edvanta-mint text-2xl font-bold text-edvanta-tealdark">{profile?.name?.charAt(0)?.toUpperCase() || '?'}</div>
               )}
               <div>
-                <p className="text-xs font-bold uppercase tracking-[0.12em] text-edvanta-blue">Mi perfil</p>
+                <p className="text-xs font-semibold text-edvanta-blue">Mi perfil</p>
                 <h1 className="mt-1 text-3xl font-semibold">{profile?.name}</h1>
                 <p className="mt-1 text-sm text-edvanta-muted">{profile?.email}</p>
               </div>
             </div>
             <div className="flex gap-2">
-              <Link to="/academia" className="inline-flex min-h-11 items-center rounded-md border border-edvanta-strong bg-white px-4 text-sm font-semibold text-edvanta-deep">Explorar cursos</Link>
-              <button type="button" onClick={logout} className="inline-flex min-h-11 items-center rounded-md border border-red-200 bg-white px-4 text-sm font-semibold text-red-700">Cerrar sesión</button>
+              <Link to="/academia" className="inline-flex min-h-11 items-center rounded-full border border-edvanta-strong bg-white px-4 text-sm font-semibold text-edvanta-deep">Explorar cursos</Link>
+              <button type="button" onClick={logout} className="inline-flex min-h-11 items-center rounded-full border border-red-200 bg-white px-4 text-sm font-semibold text-red-700">Cerrar sesión</button>
             </div>
           </section>
 
@@ -124,7 +124,7 @@ export default function AcademiaPerfil() {
                   <div className="rounded-lg border border-dashed border-edvanta-strong bg-white p-8 text-center">
                     <Icon name="book" className="mx-auto h-8 w-8 text-edvanta-subtle" />
                     <p className="mt-3 text-sm text-edvanta-muted">Aún no tienes cursos inscritos.</p>
-                    <Link to="/academia" className="mt-4 inline-flex min-h-11 items-center rounded-md bg-edvanta-tealdark px-4 text-sm font-semibold text-white">Ver academia</Link>
+                    <Link to="/academia" className="mt-4 inline-flex min-h-11 items-center rounded-full bg-edvanta-tealdark px-4 text-sm font-semibold text-white">Ver academia</Link>
                   </div>
                 ) : (
                   <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
@@ -137,7 +137,7 @@ export default function AcademiaPerfil() {
                             <h3 className="text-base font-semibold leading-6">{course.title}</h3>
                             <div className="mt-4 h-2 overflow-hidden rounded-full bg-edvanta-soft"><div className="h-full bg-edvanta-tealdark" style={{ width: `${percent}%` }} /></div>
                             <div className="mt-2 flex items-center justify-between text-xs text-edvanta-muted"><span>{course.completed_lessons} de {course.class_count} clases</span><span className="font-semibold text-edvanta-tealdark">{percent}%</span></div>
-                            <Link to={`/academia/curso/${course.slug}`} className="mt-4 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md bg-edvanta-blue px-4 text-sm font-semibold text-white">{percent ? 'Continuar curso' : 'Empezar curso'} <Icon name="arrowRight" className="h-4 w-4" /></Link>
+                            <Link to={`/academia/curso/${course.slug}`} className="mt-4 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-full bg-edvanta-tealdark px-4 text-sm font-semibold text-white hover:bg-edvanta-deep">{percent ? 'Continuar curso' : 'Empezar curso'} <Icon name="arrowRight" className="h-4 w-4" /></Link>
                           </div>
                         </article>
                       );

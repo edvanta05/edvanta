@@ -1,15 +1,15 @@
 /** Piezas para aprender: activación, pausa, ejemplo resuelto y práctica con pistas. No califican ni se envían. */
 import { useMemo, useState } from 'react';
-import { CheckCircle2, ChevronDown, CirclePause, Lightbulb, PencilLine, RotateCcw, XCircle } from 'lucide-react';
+import { ArrowRight, ChevronDown, RotateCcw } from 'lucide-react';
 import { opcionesEnOrden } from '../../../api/lib/orden-de-opciones.js';
 import { Rico } from './texto';
 
 export function Activacion({ preguntas }) {
   return (
-    <div className="exp-activacion">
+    <div className="c-de">
       {preguntas.map((p) => (
         <details key={p.pregunta}>
-          <summary><span><Rico>{p.pregunta}</Rico></span><span className="exp-activacion__ver">Ver respuesta <ChevronDown size={16} aria-hidden="true" /></span></summary>
+          <summary><span><Rico>{p.pregunta}</Rico></span><small>Ver respuesta</small><ChevronDown className="i" aria-hidden="true" /></summary>
           <p><Rico>{p.respuesta}</Rico></p>
         </details>
       ))}
@@ -18,33 +18,36 @@ export function Activacion({ preguntas }) {
 }
 
 /** Opciones con retroalimentación: la usan el caso y las pausas. */
-export function Decision({ item, onRespondido, bien = 'Correcto', mal = 'Todavía no' }) {
+export function Decision({ item, onRespondido }) {
   const [elegida, setElegida] = useState(null);
   const opciones = useMemo(() => opcionesEnOrden(item), [item]);
   const correcta = opciones.findIndex((o) => o.correcta);
+  const respondida = elegida !== null;
+  const elegir = (i) => { if (!respondida) { setElegida(i); onRespondido?.(); } };
   return (
     <>
-      <ul className="exp-caso__opciones">
-        {opciones.map((o, i) => {
-          const estado = elegida === null ? '' : i === correcta ? 'is-correcta' : i === elegida ? 'is-incorrecta' : 'is-atenuada';
-          return (
-            <li key={o.texto}>
-              <button type="button" className={`exp-opcion ${estado}`} disabled={elegida !== null} aria-pressed={elegida === i} onClick={() => { setElegida(i); onRespondido?.(); }}>
-                <span className="exp-opcion__letra" aria-hidden="true">{String.fromCharCode(65 + i)}</span>
-                <span><Rico>{o.texto}</Rico></span>
-                {elegida !== null && i === correcta && <CheckCircle2 size={18} className="exp-opcion__estado" aria-label="respuesta correcta" />}
-                {elegida === i && i !== correcta && <XCircle size={18} className="exp-opcion__estado" aria-label="tu respuesta" />}
-              </button>
-            </li>
-          );
-        })}
-      </ul>
-      {elegida !== null && (
-        <div className={`exp-retro ${elegida === correcta ? 'is-bien' : 'is-mal'}`} role="status">
-          <p className="exp-retro__titulo">{elegida === correcta ? bien : mal}</p>
-          <p><Rico>{opciones[elegida].retro}</Rico></p>
-          {elegida !== correcta && <p><strong>La mejor opción es la {String.fromCharCode(65 + correcta)}:</strong> <Rico>{opciones[correcta].retro}</Rico></p>}
-          <button type="button" className="exp-boton exp-boton--suave" onClick={() => setElegida(null)}><RotateCcw size={16} aria-hidden="true" /> Volver a responder</button>
+      <div className="c-op" role="group" aria-label="Opciones">
+        {opciones.map((o, i) => (
+          <button
+            key={o.texto}
+            type="button"
+            className={!respondida ? undefined : i === correcta ? 'ok' : i === elegida ? 'no' : 'at'}
+            aria-pressed={elegida === i}
+            aria-disabled={respondida || undefined}
+            onClick={() => elegir(i)}
+          >
+            <b aria-hidden="true">{String.fromCharCode(65 + i)}</b>
+            <em><Rico>{o.texto}</Rico></em>
+            {respondida && i === correcta && <span className="sr-only">Respuesta correcta.</span>}
+            {respondida && i === elegida && i !== correcta && <span className="sr-only">Tu respuesta.</span>}
+          </button>
+        ))}
+      </div>
+      {respondida && (
+        <div className="rt" role="status">
+          <p><b>{elegida === correcta ? 'Correcto.' : 'Todavía no.'}</b> <Rico>{opciones[elegida].retro}</Rico></p>
+          {elegida !== correcta && correcta >= 0 && <p><b>La mejor opción es la {String.fromCharCode(65 + correcta)}.</b> <Rico>{opciones[correcta].retro}</Rico></p>}
+          <button type="button" className="c-lk" onClick={() => setElegida(null)}><RotateCcw className="i" aria-hidden="true" />Volver a responder</button>
         </div>
       )}
     </>
@@ -53,9 +56,9 @@ export function Decision({ item, onRespondido, bien = 'Correcto', mal = 'Todaví
 
 export function Pausa({ pausa }) {
   return (
-    <aside className="exp-pausa" aria-label="Pausa para comprobar">
-      <p className="exp-eyebrow"><CirclePause size={15} aria-hidden="true" /> Pausa</p>
-      <p className="exp-pausa__pregunta"><Rico>{pausa.pregunta}</Rico></p>
+    <aside className="c-pa" aria-label="Pausa para comprobar">
+      <small>Pausa para comprobar</small>
+      <p><b><Rico>{pausa.pregunta}</Rico></b></p>
       <Decision item={pausa} />
     </aside>
   );
@@ -63,18 +66,19 @@ export function Pausa({ pausa }) {
 
 export function EjemploResuelto({ ejemplo }) {
   return (
-    <div className="exp-ejemplo">
-      <p className="exp-ejemplo__enunciado"><Rico>{ejemplo.enunciado}</Rico></p>
+    <div className="c-ej">
+      <p><Rico>{ejemplo.enunciado}</Rico></p>
       <ol>
-        {ejemplo.pasos.map((p) => (
+        {ejemplo.pasos.map((p, i) => (
           <li key={p.titulo}>
-            <h3 className="exp-h3"><Rico>{p.titulo}</Rico></h3>
+            <b aria-hidden="true">{i + 1}</b>
+            <h3><Rico>{p.titulo}</Rico></h3>
             <p><Rico>{p.accion}</Rico></p>
-            <p className="exp-ejemplo__porque"><strong>Por qué:</strong> <Rico>{p.porque}</Rico></p>
+            <p className="c-nt"><strong>Por qué:</strong> <Rico>{p.porque}</Rico></p>
           </li>
         ))}
       </ol>
-      <p className="exp-ejemplo__conclusion"><CheckCircle2 size={20} aria-hidden="true" /><span><Rico>{ejemplo.conclusion}</Rico></span></p>
+      <p className="c-rt"><Rico>{ejemplo.conclusion}</Rico></p>
     </div>
   );
 }
@@ -83,25 +87,25 @@ export function Practica({ practica, onResuelta }) {
   const [pistas, setPistas] = useState(0);
   const [solucion, setSolucion] = useState(false);
   return (
-    <div className="exp-tarea">
-      <p className="exp-parrafo"><Rico>{practica.enunciado}</Rico></p>
-      <ol className="exp-tarea__preguntas">{practica.preguntas.map((p) => <li key={p}><Rico>{p}</Rico></li>)}</ol>
-      <p className="exp-ayuda"><PencilLine size={15} aria-hidden="true" /> Escríbelo en papel antes de ver la solución. Si te atascas, abre una pista.</p>
+    <div className="c-pc">
+      <p><Rico>{practica.enunciado}</Rico></p>
+      <ol>{practica.preguntas.map((p) => <li key={p}><Rico>{p}</Rico></li>)}</ol>
+      <p className="c-nt">Escríbelo en papel antes de ver la solución. Si te atascas, abre una pista.</p>
       {pistas > 0 && (
-        <ol className="exp-tarea__pistas" aria-live="polite">
-          {practica.pistas.slice(0, pistas).map((p) => <li key={p}><Lightbulb size={16} aria-hidden="true" /><span><Rico>{p}</Rico></span></li>)}
-        </ol>
+        <ul aria-label="Pistas" aria-live="polite">
+          {practica.pistas.slice(0, pistas).map((p) => <li key={p}><Rico>{p}</Rico></li>)}
+        </ul>
       )}
-      <div className="exp-tarea__acciones">
+      <div className="c-ln">
+        <button type="button" className="bt s" aria-expanded={solucion} onClick={() => { setSolucion((s) => !s); onResuelta?.(); }}>{solucion ? 'Ocultar la solución' : 'Ver la solución'}<i aria-hidden="true"><ArrowRight className="i" /></i></button>
         {pistas < practica.pistas.length && !solucion && (
-          <button type="button" className="exp-boton exp-boton--suave" onClick={() => setPistas((n) => n + 1)}><Lightbulb size={16} aria-hidden="true" /> {pistas ? 'Otra pista' : 'Ver una pista'}</button>
+          <button type="button" className="c-lk" onClick={() => setPistas((n) => n + 1)}>{pistas ? 'Otra pista' : 'Ver una pista'}</button>
         )}
-        <button type="button" className="exp-boton" aria-expanded={solucion} onClick={() => { setSolucion((s) => !s); onResuelta?.(); }}>{solucion ? 'Ocultar la solución' : 'Ver la solución'}</button>
       </div>
       {solucion && (
-        <div className="exp-retro is-bien" role="status">
-          <p className="exp-retro__titulo">Solución explicada</p>
-          {practica.solucion.map((p) => <p key={p.slice(0, 40)}><Rico>{p}</Rico></p>)}
+        <div className="c-rt" role="status">
+          <h3>Solución explicada</h3>
+          {practica.solucion.map((p, i) => <p key={i}><Rico>{p}</Rico></p>)}
         </div>
       )}
     </div>

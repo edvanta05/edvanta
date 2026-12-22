@@ -63,7 +63,6 @@ import {
   contenidoTema as contenidoTemaEdvanta, contenidoTemas as contenidoTemasEdvanta,
   contenidoWebinar as contenidoWebinarEdvanta, contenidoWebinars as contenidoWebinarsEdvanta,
   jsonLdTema, jsonLdWebinar, preguntasDeComunidad as preguntasComunidadQF,
-  preguntasDeWebinars as preguntasWebinarsEdvanta,
 } from './lib/contenido-comunidad-webinars.mjs';
 
 const AREAS_POR_SLUG = new Map(AREAS_CAPACITACION.map((a) => [a.slug, a]));
@@ -162,7 +161,7 @@ const jsonLdExamen = (e) => ({
 });
 
 const contenidoExamenes = () => `<section><h2>Exámenes disponibles</h2><ul>${EXAMENES.map((e) => `<li><a href="${e.ruta}">${e.titulo}</a>: ${e.descripcion}</li>`).join('')}</ul></section>
-<section><h2>Cómo funciona</h2><ol><li>Respondes las preguntas sin registro.</li><li>Pulsas corregir y ves tu puntaje.</li><li>Lees la explicación de cada respuesta y sigues con el curso o la guía.</li></ol><p>Práctica educativa: no genera certificado ni reemplaza una evaluación de curso.</p></section>
+<p>Preguntas de farmacia y salud con corrección inmediata, explicaciones y enlaces a los contenidos que necesitas para repasar. Sin registro y sin costo.</p><p>Práctica educativa. No genera certificado ni reemplaza la evaluación de un curso.</p>
 <section><h2>Quiz en grupos</h2><p>Cada examen tiene un modo para 2 a 4 equipos: turnos, temporizador opcional, marcador y explicación después de cada respuesta. Sirve para repasar en clase, con compañeros o en un grupo de estudio.</p></section>`;
 
 const contenidoFicha = (f) => `<section><h2>Para qué sirve</h2><p>${f.nombre} pertenece al grupo de ${f.clase.toLowerCase()}. ${f.para}</p></section>
@@ -252,15 +251,15 @@ add('/alianzas', ALIANZAS.seoTitle, ALIANZAS.seoDescription, { tipo: 'WebPage', 
 
 add('/feliz-sin-tiroides', 'Feliz Sin Tiroides | Comunidad, ebooks y atención farmacéutica para pacientes tiroideos', 'La comunidad de pacientes tiroideos de habla hispana. Ebooks prácticos y atención farmacéutica personalizada con enfoque biopsicosocial.', { tipo: 'CollectionPage', seccion: 'Feliz Sin Tiroides', enlaces: [['Contigo', '/contigo'], ['Enfermedades tiroideas', '/enfermedades/hipotiroidismo'], ['Academia', '/academia']] });
 
-add('/atenfarmaclinic', 'AtenFarmaClinic | Herramientas de farmacia clínica y atención farmacéutica', 'Herramientas, casos y recursos para que químicos farmacéuticos evalúen la farmacoterapia, documenten intervenciones y construyan planes de cuidado.', { tipo: 'CollectionPage', seccion: 'AtenFarmaClinic', enlaces: [['Escuela de Salud y Farmacia Clínica', '/escuelas/salud-y-farmacia-clinica'], ['Cursos profesionales', '/cursos']] });
+add('/atenfarmaclinic', 'AtenFarmaClinic | Herramientas de farmacia clínica y atención farmacéutica', 'Herramientas, casos y recursos para que químicos farmacéuticos evalúen la farmacoterapia, documenten intervenciones y construyan planes de cuidado.', { tipo: 'CollectionPage', seccion: 'AtenFarmaClinic', enlaces: [['Escuela de Salud y Farmacia Clínica', '/escuelas/salud-y-farmacia-clinica'], ['Cursos profesionales', '/cursos']], h1: 'Herramientas para tu seguimiento farmacoterapéutico' });
 
-add('/academia', 'Academia Feliz Sin Tiroides | Cursos gratuitos de salud', 'Cursos gratuitos curados sobre tiroides, farmacología, nutrición, salud mental, enfermería y autocuidado. Aprende a tu ritmo con contenido basado en evidencia.', { tipo: 'CollectionPage', seccion: 'Academia', enlaces: [['Curso de autocuidado de la tiroides', '/academia/curso/autocuidado-de-la-tiroides'], ['Retos FST', '/academia/retos'], ['Feliz Sin Tiroides', '/feliz-sin-tiroides']] });
+add('/academia', 'Academia Feliz Sin Tiroides | Cursos gratuitos de salud', 'Cursos gratuitos curados sobre tiroides, farmacología, nutrición, salud mental, enfermería y autocuidado. Aprende a tu ritmo con contenido basado en evidencia.', { tipo: 'CollectionPage', seccion: 'Academia', enlaces: [['Curso de autocuidado de la tiroides', '/academia/curso/autocuidado-de-la-tiroides'], ['Retos FST', '/academia/retos'], ['Feliz Sin Tiroides', '/feliz-sin-tiroides']], h1: 'Aprende a cuidar tu tiroides con una ruta clara' });
 
 if (cursoAutocuidado) {
   add('/academia/curso/autocuidado-de-la-tiroides', `${cursoAutocuidado.name} | Academia Feliz Sin Tiroides`, cursoAutocuidado.description, { tipo: 'Course', seccion: 'Academia', enlaces: [['Academia', '/academia'], ['Retos FST', '/academia/retos'], ['Feliz Sin Tiroides', '/feliz-sin-tiroides']] });
 }
 
-add('/academia/retos', 'Retos FST | Retos semanales de movimiento | Feliz Sin Tiroides', 'Retos de 7 días de movimiento, fuerza, Pilates, caminatas y hábitos de alimentación para tu rutina. Elige tu objetivo y encuentra tu vibe.', { tipo: 'CollectionPage', seccion: 'Academia', enlaces: [['Academia', '/academia'], ['NutriFST', '/fst-app/nutrifst'], ['Feliz Sin Tiroides', '/feliz-sin-tiroides']] });
+add('/academia/retos', 'Retos FST | Retos semanales de movimiento | Feliz Sin Tiroides', 'Retos de 7 días de movimiento, fuerza, Pilates, caminatas y hábitos de alimentación para tu rutina. Elige tu objetivo y encuentra tu vibe.', { tipo: 'CollectionPage', seccion: 'Academia', enlaces: [['Academia', '/academia'], ['NutriFST', '/fst-app/nutrifst'], ['Feliz Sin Tiroides', '/feliz-sin-tiroides']], h1: 'Siete días de movimiento, a tu medida' });
 
 const retos = [
   ['pilates-princess', 'Pilates Princess', '7 días para moverte bonito. Una semana de Pilates, core, movilidad y movimiento full body para conectar con tu cuerpo y construir una rutina suave pero constante.'],
@@ -311,15 +310,15 @@ add('/orientacion-vocacional', 'Orientación vocacional para químicos farmacéu
 
 // El hub enlaza cada herramienta (antes solo 3 enlaces: las 9 páginas
 // /herramientas/* no tenían ningún enlace en el HTML estático).
-add('/herramientas', 'Herramientas profesionales farmacéuticas | Edvanta', 'Guías, plantillas y herramientas clasificadas por tema: carrera, empleo, marca personal, emprendimiento y talento. Cada una con su propia página.', { tipo: 'CollectionPage', seccion: 'Recursos', contenido: htmlDeEnlaces('Todas las herramientas', HERRAMIENTAS.map((h) => [h.nav || h.seo?.title || h.slug, `/herramientas/${h.slug}`])), enlaces: [['Hoja de vida', '/hoja-de-vida'], ['Correos a recursos humanos', '/empleo/plantillas-de-correo-para-recursos-humanos'], ['Recursos', '/recursos']] });
+add('/herramientas', 'Herramientas profesionales farmacéuticas | Edvanta', 'Guías, plantillas y herramientas clasificadas por tema: carrera, empleo, marca personal, emprendimiento y talento. Cada una con su propia página.', { tipo: 'CollectionPage', h1: 'Herramientas para tu carrera farmacéutica', seccion: 'Recursos', contenido: htmlDeEnlaces('Todas las herramientas', HERRAMIENTAS.map((h) => [h.nav || h.seo?.title || h.slug, `/herramientas/${h.slug}`])), enlaces: [['Hoja de vida', '/hoja-de-vida'], ['Correos a recursos humanos', '/empleo/plantillas-de-correo-para-recursos-humanos'], ['Recursos', '/recursos']] });
 
-add('/linkedin-farmaceutico', 'Mejora tu LinkedIn farmacéutico | Edvanta', 'Guía práctica con imágenes, banco de prompts de IA y guía para generar ingresos con LinkedIn y tu marca personal.', { tipo: 'WebPage', seccion: 'Empleo', enlaces: [['Empleo', '/empleo'], ['Hoja de vida', '/hoja-de-vida'], ['Herramientas', '/herramientas']] });
+add('/linkedin-farmaceutico', 'Mejora tu LinkedIn farmacéutico | Edvanta', 'Guía paso a paso, banco de prompts de IA y guía para generar ingresos con LinkedIn y tu marca personal.', { tipo: 'WebPage', seccion: 'Empleo', enlaces: [['Empleo', '/empleo'], ['Hoja de vida', '/hoja-de-vida'], ['Herramientas', '/herramientas']] });
 
 add('/practicas-profesionales-farmaceuticas', 'Prácticas profesionales farmacéuticas | Edvanta', 'Guía para prepararte, elegir el perfil y aplicar a prácticas profesionales con hoja de vida adaptada y correos listos.', { tipo: 'WebPage', seccion: 'Empleo', enlaces: [['Empleo', '/empleo'], ['Hoja de vida', '/hoja-de-vida'], ['Ofertas', '/empleo/ofertas-para-quimicos-farmaceuticos']] });
 
 add('/emprendimiento-farmaceutico', 'Emprendimiento farmacéutico: Lean Canvas | Edvanta', 'Construye tu emprendimiento farmacéutico con un Lean Canvas guiado, genera tu pitch de 30 segundos y valida tu idea con la comunidad. Herramienta gratuita.', { tipo: 'WebPage', seccion: 'Empleo', enlaces: [['Empleo', '/empleo'], ['Herramientas', '/herramientas'], ['Comunidad', '/comunidad']] });
 
-add('/noticias', META_NOTICIAS.titulo, META_NOTICIAS.descripcion, { tipo: 'CollectionPage', seccion: 'Actualidad', enlaces: [['Artículos', '/articulos'], ['Recursos', '/recursos'], ['Carreras', '/carreras']], contenido: contenidoNoticias(NOTICIAS, fuentesNoticias) });
+add('/noticias', META_NOTICIAS.titulo, META_NOTICIAS.descripcion, { tipo: 'CollectionPage', h1: 'Mantente al día con el sector farmacéutico', seccion: 'Actualidad', enlaces: [['Artículos', '/articulos'], ['Recursos', '/recursos'], ['Carreras', '/carreras']], contenido: contenidoNoticias(NOTICIAS, fuentesNoticias) });
 
 add('/vitrina-de-talento-farmaceutico', 'Vitrina de talento farmacéutico | Publica tus logros | Edvanta', 'Publica tus logros profesionales y espera a que un cazatalento te contacte. Perfil básico gratuito y perfil destacado para llegar antes a las empresas.', { tipo: 'WebPage', seccion: 'Empleo', enlaces: [['Empleo', '/empleo'], ['Perfil profesional', '/empresas/recluta-talento-farmaceutico'], ['Hoja de vida', '/hoja-de-vida']] });
 
@@ -329,15 +328,15 @@ add('/carreras', 'Carreras farmacéuticas en Colombia | Edvanta', 'Carreras, mae
 
 add('/rutas', 'Rutas profesionales para químicos farmacéuticos | Edvanta', 'Explora rutas de aprendizaje conectadas con carreras, competencias, cursos y proyectos para construir tu perfil profesional farmacéutico.', { tipo: 'CollectionPage', seccion: 'Carreras', enlaces: [['Carreras', '/carreras'], ['Competencias', '/competencias'], ['Cursos', '/cursos']] });
 
-add('/recursos', 'Recursos profesionales farmacéuticos | Edvanta', 'Artículos, guías, plantillas, regulación, casos y lecturas conectados con carreras y competencias farmacéuticas.', { tipo: 'CollectionPage', seccion: 'Recursos', enlaces: [['Artículos', '/articulos'], ['Guías', '/guias'], ['Herramientas', '/herramientas']] });
+add('/recursos', 'Recursos profesionales farmacéuticos | Edvanta', 'Artículos, guías, plantillas, regulación, casos y lecturas conectados con carreras y competencias farmacéuticas.', { tipo: 'CollectionPage', h1: 'Encuentra contexto para aprender, aplicar y decidir mejor', seccion: 'Recursos', enlaces: [['Artículos', '/articulos'], ['Guías', '/guias'], ['Herramientas', '/herramientas']] });
 
-add('/certificaciones', 'Certificaciones profesionales | Edvanta', 'Información editorial sobre proveedor, alcance, nivel y relación con carreras o competencias específicas.', { tipo: 'CollectionPage', seccion: 'Carreras', enlaces: [['Cursos', '/cursos'], ['Carreras', '/carreras'], ['Competencias', '/competencias']] });
+add('/certificaciones', 'Certificaciones profesionales | Edvanta', 'Información editorial sobre proveedor, alcance, nivel y relación con carreras o competencias específicas.', { tipo: 'CollectionPage', h1: 'Evalúa certificaciones antes de invertir tiempo y dinero', seccion: 'Carreras', enlaces: [['Cursos', '/cursos'], ['Carreras', '/carreras'], ['Competencias', '/competencias']] });
 
-add('/oportunidades', 'Oportunidades profesionales | Edvanta', 'Empleo, prácticas, investigación, becas, eventos y retos conectados con carreras y competencias farmacéuticas.', { tipo: 'CollectionPage', seccion: 'Carreras', enlaces: [['Carreras', '/carreras'], ['Rutas', '/rutas'], ['Empleo', '/empleo']] });
+add('/oportunidades', 'Oportunidades profesionales | Edvanta', 'Empleo, prácticas, investigación, becas, eventos y retos conectados con carreras y competencias farmacéuticas.', { tipo: 'CollectionPage', h1: 'Encuentra oportunidades con contexto y fuente verificable', seccion: 'Carreras', enlaces: [['Carreras', '/carreras'], ['Rutas', '/rutas'], ['Empleo', '/empleo']] });
 
 add('/conecta', 'Conecta con objetivos profesionales | Edvanta', 'Explora grupos, proyectos, investigación, mentoría y retos organizados alrededor de metas profesionales farmacéuticas.', { tipo: 'CollectionPage', seccion: 'Comunidad', enlaces: [['Proyectos', '/proyectos'], ['Oportunidades', '/oportunidades'], ['Comunidad', '/comunidad']] });
 
-add('/proyectos', 'Proyectos para construir evidencia | Edvanta', 'Proyectos educativos, de investigación, innovación y retos que declaran su alcance y las competencias que permiten practicar.', { tipo: 'CollectionPage', seccion: 'Carreras', enlaces: [['Rutas', '/rutas'], ['Competencias', '/competencias'], ['Conecta', '/conecta']] });
+add('/proyectos', 'Proyectos para construir evidencia | Edvanta', 'Proyectos educativos, de investigación, innovación y retos que declaran su alcance y las competencias que permiten practicar.', { tipo: 'CollectionPage', h1: 'Construye evidencia con proyectos claramente identificados', seccion: 'Carreras', enlaces: [['Rutas', '/rutas'], ['Competencias', '/competencias'], ['Conecta', '/conecta']] });
 
 const legales = [
   ['privacidad', 'Política de privacidad', 'Cómo Edvanta recopila, usa y protege los datos personales de quienes usan sus cursos, recursos y herramientas.'],
@@ -378,7 +377,7 @@ for (const enfermedad of enfermedades) {
 }
 
 
-add('/buscar', 'Buscar en Edvanta | Edvanta', 'Busca artículos, cursos, herramientas y recursos de Edvanta.', { tipo: 'SearchResultsPage', seccion: 'Edvanta', robots: 'noindex,follow', enlaces: [['Artículos', '/articulos'], ['Cursos', '/cursos'], ['Herramientas', '/herramientas']] });
+add('/buscar', 'Buscar en Edvanta | Edvanta', 'Busca artículos, cursos, herramientas y recursos de Edvanta.', { tipo: 'SearchResultsPage', h1: 'Busca en todo Edvanta', seccion: 'Edvanta', robots: 'noindex,follow', enlaces: [['Artículos', '/articulos'], ['Cursos', '/cursos'], ['Herramientas', '/herramientas']] });
 
 add('/comunidad', 'Comunidad de químicos farmacéuticos | Edvanta', 'Un espacio para conectar con otros profesionales farmacéuticos, compartir experiencias y encontrar oportunidades.', { tipo: 'WebPage', seccion: 'Comunidad', robots: 'noindex,follow', enlaces: [['Conecta', '/conecta'], ['Empleo', '/empleo'], ['Recursos', '/recursos']] });
 
@@ -476,13 +475,13 @@ for (const a of BIBLIOTECA_SALUD) {
   });
 }
 
-add('/nutrifst', 'NutriFST | Feliz Sin Tiroides', 'Conoce NutriFST, el asistente educativo de nutrición tiroidea de Feliz Sin Tiroides.', { tipo: 'WebPage', seccion: 'Feliz Sin Tiroides', robots: 'noindex,follow', enlaces: [['FST App', '/fst-app'], ['Feliz Sin Tiroides', '/feliz-sin-tiroides'], ['Recetas', '/recetas']] });
+add('/nutrifst', 'NutriFST | Feliz Sin Tiroides', 'Conoce NutriFST, el asistente educativo de nutrición tiroidea de Feliz Sin Tiroides.', { tipo: 'WebPage', seccion: 'Feliz Sin Tiroides', robots: 'noindex,follow', enlaces: [['FST App', '/fst-app'], ['Feliz Sin Tiroides', '/feliz-sin-tiroides'], ['Recetas', '/recetas']], h1: 'Resuelve tus dudas de alimentación y levotiroxina' });
 
-add('/recurso/levotiroxina', 'Guía de levotiroxina | Feliz Sin Tiroides', 'Recurso gratuito para organizar la toma de levotiroxina y preparar tus consultas.', { tipo: 'WebPage', seccion: 'Feliz Sin Tiroides', robots: 'noindex,follow', enlaces: [['Feliz Sin Tiroides', '/feliz-sin-tiroides'], ['Artículos', '/articulos'], ['FST App', '/fst-app']] });
+add('/recurso/levotiroxina', 'Guía de levotiroxina | Feliz Sin Tiroides', 'Recurso gratuito para organizar la toma de levotiroxina y preparar tus consultas.', { tipo: 'WebPage', seccion: 'Feliz Sin Tiroides', robots: 'noindex,follow', enlaces: [['Feliz Sin Tiroides', '/feliz-sin-tiroides'], ['Artículos', '/articulos'], ['FST App', '/fst-app']], h1: 'Cómo tomar la levotiroxina correctamente' });
 
-add('/recetas', 'Recetas para la tiroides | Feliz Sin Tiroides', 'Buscador de recetas y menús para acompañar tu alimentación con salud tiroidea.', { tipo: 'WebPage', seccion: 'Feliz Sin Tiroides', robots: 'noindex,follow', enlaces: [['Feliz Sin Tiroides', '/feliz-sin-tiroides'], ['Artículos', '/articulos'], ['FST App', '/fst-app']] });
+add('/recetas', 'Recetas para la tiroides | Feliz Sin Tiroides', 'Buscador de recetas y menús para acompañar tu alimentación con salud tiroidea.', { tipo: 'WebPage', seccion: 'Feliz Sin Tiroides', robots: 'noindex,follow', enlaces: [['Feliz Sin Tiroides', '/feliz-sin-tiroides'], ['Artículos', '/articulos'], ['FST App', '/fst-app']], h1: 'Encuentra recetas según tu tiroides' });
 
-add('/vida-360-pro', 'Vida 360 Pro | Edvanta', 'Espacio profesional multidisciplinario para el seguimiento de pacientes y la coordinación de cuidados.', { tipo: 'WebPage', seccion: 'Edvanta', robots: 'noindex,follow', enlaces: [['AtenFarmaClinic', '/atenfarmaclinic'], ['Contigo', '/contigo']] });
+add('/vida-360-pro', 'Vida 360 Pro | Edvanta', 'Espacio profesional multidisciplinario para el seguimiento de pacientes y la coordinación de cuidados.', { tipo: 'WebPage', seccion: 'Edvanta', robots: 'noindex,follow', enlaces: [['AtenFarmaClinic', '/atenfarmaclinic'], ['Contigo', '/contigo']], h1: 'Practica la atención tiroidea en equipo' });
 
 add('/hoja-de-vida/crear', 'Crear hoja de vida | Edvanta', 'Crea tu hoja de vida con formato ATS, puntaje y descarga en PDF.', { tipo: 'WebPage', seccion: 'Empleo', robots: 'noindex,follow', enlaces: [['Hoja de vida', '/hoja-de-vida'], ['Empleo', '/empleo']] });
 
@@ -618,7 +617,7 @@ add('/comunidad', 'Comunidad de químicos farmacéuticos | Edvanta', 'Comunidad 
   tipo: 'CollectionPage',
   seccion: 'Comunidad',
   h1: 'La comunidad de químicos farmacéuticos para crecer con criterio',
-  contenido: `${contenidoComunidadQF()}${htmlDeArticulos(TITULO_ARTICULOS_COMUNIDAD_QF, ARTICULOS_COMUNIDAD_WEBINARS.map((a) => ({ slug: a.slug, titulo: a.title })))}`,
+  contenido: contenidoComunidadQF(),
   enlaces: [['Temas de la comunidad', '/comunidad/temas'], ['Webinars', '/webinars'], ['Cursos', '/cursos'], ['Instituciones', '/instituciones'], ['Edvanta Contigo', '/contigo']],
   extraJsonLd: [{
     '@type': 'FAQPage',
@@ -631,7 +630,7 @@ add('/comunidad/temas', 'Temas de la comunidad farmacéutica | Edvanta', 'Guías
   seccion: 'Comunidad',
   seccionUrl: '/comunidad',
   h1: 'Temas de la comunidad farmacéutica',
-  contenido: contenidoTemasEdvanta(),
+  contenido: `${contenidoTemasEdvanta()}${htmlDeArticulos(TITULO_ARTICULOS_COMUNIDAD_QF, ARTICULOS_COMUNIDAD_WEBINARS.map((a) => ({ slug: a.slug, titulo: a.title })))}`,
   enlaces: [['Comunidad', '/comunidad'], ['Webinars', '/webinars'], ['Cursos', '/cursos']],
 });
 
@@ -670,10 +669,6 @@ add('/webinars', 'Webinars de Edvanta: ciclo y próximas sesiones | Edvanta', 'C
   h1: 'Webinars para químicos farmacéuticos y equipos de salud',
   contenido: contenidoWebinarsEdvanta(),
   enlaces: [['Comunidad', '/comunidad'], ['Temas de la comunidad', '/comunidad/temas'], ['Cursos', '/cursos'], ['Instituciones', '/instituciones']],
-  extraJsonLd: [{
-    '@type': 'FAQPage',
-    mainEntity: preguntasWebinarsEdvanta().map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
-  }],
 });
 
 for (const webinar of WEBINARS) {

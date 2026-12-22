@@ -13,6 +13,7 @@ import { buscarClase } from '../../rutas';
 import { useCourseData } from './CursoParticipante';
 import RecordatorioCertificado from '../../components/RecordatorioCertificado';
 import BarraCertificado from '../../components/BarraCertificado';
+import { BotonCertificado, TarjetaCertificado, useCertificado } from '../../components/CertificadoDeLaClase';
 
 const clock = (seconds) => {
   const s = Math.max(0, Math.ceil(seconds));
@@ -99,6 +100,7 @@ export default function ClaseParticipante() {
   const [completeError, setCompleteError] = useState(null);
   const [announce, setAnnounce] = useState('');
   const mediaPlaying = useRef(false);
+  const certificado = useCertificado(courseId, rutas.certificado);
 
   // Abrir la clase (registra el inicio). Si está bloqueada, vuelve a la portada.
   useEffect(() => {
@@ -202,6 +204,19 @@ export default function ClaseParticipante() {
     }
   };
 
+  // El botón de arriba y el panel del final siguen las mismas reglas.
+  const porVideo = lesson.completionRule === 'video';
+  const espera = Math.max(0, lesson.minSeconds - activeSeconds);
+  const hecha = state.status === 'completado';
+  const marca = lesson.requierePago && !hecha ? null : {
+    hecha, onClick: complete, ocupada: busy, inactiva: hecha || porVideo || espera > 0,
+  };
+  let aviso = completeError;
+  if (!aviso && marca && !hecha) {
+    if (porVideo) aviso = `Se completa al ver el ${data.snapshot.rules.videoCompletionPct} % ${videos.length > 1 ? 'de cada video' : 'del video'}. Llevas el ${Math.floor(watchedPct)} %.`;
+    else if (espera > 0) aviso = `Podrás marcarla en ${clock(espera)}.`;
+  }
+
   return (
     <>
       <CoursePlayer
@@ -209,29 +224,29 @@ export default function ClaseParticipante() {
         lessonId={lessonId}
         lessonHref={rutas.clase}
         courseId={courseId}
-        backTo={{ to: '/aula', label: 'Mi aula' }}
+        backTo={{ to: rutas.base, label: data.snapshot.course.title }}
         lessonState={(id) => data.lessonStates[id] || { status: 'pendiente' }}
-        progress={{ pct: data.enrollment.progressPct }}
+        marca={marca}
+        aviso={aviso}
+        avisoMal={Boolean(completeError)}
         videoPositions={positions}
         onMedia={onMedia}
         resourceHref={(type, id) => (type === 'quiz'
           ? rutas.evaluacionQuiz(id)
           : type === 'activity' ? rutas.evaluacionActividad(id) : rutas.evaluacionForo(id))}
-        headerActions={(
-          <>
-            <Button size="sm" variant="ghost" icon={ClipboardCheck} to={rutas.evaluacion} aria-label="Evaluación del curso">
-              <span className="hidden sm:inline">Evaluación</span>
-            </Button>
-            {data.resourcesEnabled && (
-              <Button size="sm" variant="ghost" icon={Library} to={rutas.recursos} aria-label="Recursos del curso">
-                <span className="hidden sm:inline">Recursos</span>
-              </Button>
-            )}
-          </>
-        )}
-        banner={<BarraCertificado courseId={courseId} cursoSlug={data.courseSlug} volverA={rutas.certificado} muestra={Boolean(data.acceso && !data.acceso.completo)} />}
+        enlaces={[
+          { to: rutas.evaluacion, texto: 'Evaluación' },
+          data.resourcesEnabled && { to: rutas.recursos, texto: 'Recursos' },
+        ].filter(Boolean)}
+        accion={<BotonCertificado certificado={certificado} ruta={rutas.certificado} />}
+        certificado={<TarjetaCertificado certificado={certificado} ruta={rutas.certificado} cursoSlug={data.courseSlug} />}
+        // En pantallas grandes el precio y el botón ya están en la barra y en
+        // la tarjeta del certificado; en el teléfono va esta franja.
+        banner={<div className="c-bn"><BarraCertificado courseId={courseId} cursoSlug={data.courseSlug} volverA={rutas.certificado} muestra={Boolean(data.acceso && !data.acceso.completo)} /></div>}
         footerActions={(
           <>
+            <Button size="sm" variant="secondary" icon={ClipboardCheck} to={rutas.evaluacion}>Evaluación</Button>
+            {data.resourcesEnabled && <Button size="sm" variant="secondary" icon={Library} to={rutas.recursos}>Recursos</Button>}
             <Button
               size="sm"
               variant="secondary"

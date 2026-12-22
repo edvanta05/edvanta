@@ -151,7 +151,8 @@
   .in-foto--alta{aspect-ratio:1.5}
 }
 @media(max-width:900px){
-  :where(.pg) .in-mig{position:static;padding:12px 5% 0}
+  :where(.pg) .in-mig{position:static;padding:4px 5% 0}
+  :where(.pg) .in-mig a{display:inline-flex;align-items:center;min-height:44px}
   /* La foto va debajo del texto; las migas, siempre arriba. */
   :where(.pg) .ha .in-mig{order:3;width:100%}
 }
@@ -168,7 +169,6 @@
   .in-tit{margin-bottom:28px}
 }
 @media(max-width:560px){
-  .pg .act .bt{width:100%}
   :where(.pg) .in-ej header{margin-top:16px}
 }
 @media(prefers-reduced-motion:reduce){
@@ -180,4 +180,14 @@
 @media(max-width:1080px){
   .in-dcol--autora{grid-template-columns:minmax(0,1fr)}
   .in-dcol--autora .in-foto{max-width:300px}
+}
+
+/* ── Cierre de artículos y fichas ─────────────────────────── */
+.cierre-acc{margin-top:30px}
+
+/* Entre 901 y 1240 px el texto alcanza la foto de fondo: un velo lo separa. */
+@media(min-width:901px) and (max-width:1240px){
+  .pg .ha:not(.u-h)>picture:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#f6f4fc 30%,#f6f4fcd9 46%,#f6f4fc00 66%)}
+  .pg .ha.m:not(.u-h)>picture:after{background:linear-gradient(90deg,#e9f6f5 30%,#e9f6f5d9 46%,#e9f6f500 66%)}
+  .pg .ha:not(.u-h)>.wrap{position:relative;z-index:1}
 }

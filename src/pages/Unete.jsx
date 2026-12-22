@@ -16,9 +16,10 @@
 import { useEffect, useId, useMemo, useState } from 'react';
 import { Link, Navigate, useLocation, useParams } from 'react-router-dom';
 import { ArrowRight, Check, Lock, Mail } from 'lucide-react';
+import { Icono, Pg } from '../components/programas/Piezas';
 import { BotonWhatsApp, enlaceWhatsApp, irAWhatsApp, prepararVentana } from '../components/edvanta/embudo';
 import { CuentaRegresiva, CuponCopiable } from '../components/edvanta/promo';
-import { PROMOCION, promoActiva } from '../data/promocion';
+import { promoActiva } from '../data/promocion';
 import { AREAS_PROFESIONALES, PAISES, PROFESIONES, QUIEN_ERES, UNETE, areasDelEnlace } from '../data/embudoLinkedin';
 import { GUIAS_VENTA } from '../data/guiasVenta';
 import { enviarSolicitud } from '../lib/solicitudes';
@@ -39,20 +40,11 @@ const paisProbable = () => {
 };
 
 const GUIA = Object.fromEntries(GUIAS_VENTA.map((g) => [g.slug, g]));
-const campo = 'mt-1.5 h-12 w-full rounded-[14px] border border-edvanta-border bg-white px-3.5 text-[15px] font-normal text-edvanta-deep outline-none transition placeholder:text-edvanta-subtle focus:border-edvanta-teal focus:ring-4 focus:ring-edvanta-teal/15';
-const etiqueta = 'block text-[13px] font-semibold text-edvanta-deep';
 
 function Chip({ activo, onClick, children }) {
   return (
-    <button
-      type="button"
-      onClick={onClick}
-      aria-pressed={activo}
-      className={`inline-flex min-h-10 items-center gap-1.5 rounded-full border px-3.5 text-[14px] font-medium transition duration-200 active:scale-95 ${activo
-        ? 'border-edvanta-teal bg-edvanta-mint text-edvanta-tealdark'
-        : 'border-edvanta-border bg-white text-edvanta-deep hover:border-edvanta-teal/60'}`}
-    >
-      {activo && <Check className="h-3.5 w-3.5" aria-hidden="true" />}
+    <button type="button" onClick={onClick} aria-pressed={activo} className="pru-chip">
+      {activo && <Check aria-hidden="true" />}
       {children}
     </button>
   );
@@ -66,10 +58,10 @@ function Resultado({ publico, conf, datos }) {
   const msgWa = `Hola, equipo Edvanta. Soy ${nombre}. Me registré en ${conf.antetitulo.split('·')[0].trim().toLowerCase()}${datos.areas.length ? ` (${datos.areas.join(', ')})` : ''}.`;
 
   const tarjetaGuia = (g) => (
-    <Link key={g.slug} to={`/guia/${g.slug}`} onClick={() => trackEvent('unete_resultado_click', { publico, destino: g.slug })} className="group flex items-center gap-3 rounded-[14px] border border-edvanta-border bg-white p-3 transition hover:border-edvanta-teal/60 hover:shadow-[var(--ds-sh-sm)]">
-      {g.portada && <img src={portadaChica(g.portada)} alt="" width="48" height="72" loading="lazy" decoding="async" className="h-[72px] w-12 shrink-0 rounded-[8px] object-cover object-top" />}
-      <span className="min-w-0 flex-1 text-[14px] font-semibold leading-snug text-edvanta-deep group-hover:text-edvanta-blue">{g.titulo}</span>
-      <ArrowRight className="h-4 w-4 shrink-0 text-edvanta-tealdark" aria-hidden="true" />
+    <Link key={g.slug} to={`/guia/${g.slug}`} onClick={() => trackEvent('unete_resultado_click', { publico, destino: g.slug })} className="pru-guia">
+      {g.portada && <img src={portadaChica(g.portada)} alt="" width="56" height="84" loading="lazy" decoding="async" />}
+      <span>{g.titulo}</span>
+      <ArrowRight aria-hidden="true" />
     </Link>
   );
 
@@ -77,33 +69,33 @@ function Resultado({ publico, conf, datos }) {
   let extra = null;
   if (publico === 'guias') {
     principal = guias.length
-      ? <div className="space-y-2.5">{promoActiva() && <CuponCopiable origen="unete-guias-listo" />}{guias.map(tarjetaGuia)}</div>
-      : <Link to="/" className="ed-btn ed-btn--gradient ed-btn--lg ed-btn--block">Ver las guías <ArrowRight className="ed-btn__arrow" aria-hidden="true" /></Link>;
+      ? <>{promoActiva() && <CuponCopiable origen="unete-guias-listo" />}{guias.map(tarjetaGuia)}</>
+      : <Link to="/guias" className="prf-bt">Ver las guías <ArrowRight aria-hidden="true" /></Link>;
   } else if (publico === 'pacientes') {
-    principal = <Link to="/contigo#gratis" className="ed-btn ed-btn--gradient ed-btn--lg ed-btn--block">Ver mis recursos gratis <ArrowRight className="ed-btn__arrow" aria-hidden="true" /></Link>;
-    extra = <Link to="/recurso/levotiroxina" className="ed-btn ed-btn--secondary ed-btn--block">Guía gratis de levotiroxina</Link>;
+    principal = <Link to="/contigo#gratis" className="prf-bt">Ver mis recursos gratis <ArrowRight aria-hidden="true" /></Link>;
+    extra = <Link to="/recurso/levotiroxina" className="prf-bt prf-bt--s">Guía gratis de levotiroxina</Link>;
   } else if (publico === 'instituciones' || publico === 'asesorias') {
     principal = <BotonWhatsApp mensaje={msgWa} origen={`unete-${publico}-listo`} tamano="ed-btn--lg ed-btn--block">{publico === 'asesorias' ? 'Agendar por WhatsApp' : 'Avanzar por WhatsApp'}</BotonWhatsApp>;
   } else {
     const destino = area?.escuela ? `/escuelas/${area.escuela}` : '/cursos';
-    principal = <Link to={destino} onClick={() => trackEvent('unete_resultado_click', { publico, destino })} className="ed-btn ed-btn--gradient ed-btn--lg ed-btn--block">{area ? `Ver los cursos de ${area.nombre}` : 'Ver los cursos'} <ArrowRight className="ed-btn__arrow" aria-hidden="true" /></Link>;
-    if (publico === 'profesionales' && guias.length) extra = <div className="space-y-2.5"><p className="text-[13px] font-semibold text-edvanta-muted">Y la guía para tu área</p>{tarjetaGuia(guias[0])}</div>;
+    principal = <Link to={destino} onClick={() => trackEvent('unete_resultado_click', { publico, destino })} className="prf-bt">{area ? `Ver los cursos de ${area.nombre}` : 'Ver los cursos'} <ArrowRight aria-hidden="true" /></Link>;
+    if (publico === 'profesionales' && guias.length) extra = <><p>Y la guía para tu área</p>{tarjetaGuia(guias[0])}</>;
   }
 
   return (
-    <div className="ds-desplegado">
-      <span className="inline-flex h-12 w-12 items-center justify-center rounded-full bg-edvanta-mint"><Check className="h-6 w-6 text-edvanta-tealdark" aria-hidden="true" /></span>
-      <h2 className="mt-4 font-display text-2xl font-bold leading-tight text-edvanta-deep">¡Listo, {nombre}!</h2>
-      <p className="mt-2 text-[15px] leading-6 text-edvanta-muted">
+    <div className="pru-listo" role="status">
+      <span className="pru-ok"><Check aria-hidden="true" /></span>
+      <h2>¡Listo, {nombre}!</h2>
+      <p>
         {publico === 'instituciones' ? 'Recibimos tu solicitud. Te contactaremos para armar la propuesta.'
           : publico === 'asesorias' ? 'Abrimos WhatsApp para agendar tu asesoría. Si no se abrió, toca el botón.'
             : 'Aquí tienes tu enlace. También te lo enviamos al correo.'}
       </p>
-      <div className="mt-6 space-y-3">{principal}{extra}</div>
+      <div className="pru-pasos">{principal}{extra}</div>
       {publico !== 'instituciones' && publico !== 'asesorias' && (
         <BotonWhatsApp mensaje={msgWa} origen={`unete-${publico}-listo`} className="mt-3" tamano="ed-btn--block">¿Dudas? Escríbenos</BotonWhatsApp>
       )}
-      <p className="mt-5 inline-flex items-center gap-1.5 text-[13px] text-edvanta-muted"><Mail className="h-3.5 w-3.5" aria-hidden="true" /> Revisa también tu correo, incluida la carpeta de promociones.</p>
+      <p className="pru-nota"><Mail aria-hidden="true" />Revisa también tu correo, incluida la carpeta de promociones.</p>
     </div>
   );
 }
@@ -184,131 +176,122 @@ export default function Unete() {
   const pide = (c) => conf.campos.includes(c);
 
   return (
-    <div className="ed-vivo min-h-screen bg-[#F8FAFD]">
-      <header className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
-        <Link to="/" aria-label="Edvanta, inicio"><img src="/img/logo-edvanta.png?v=20260716-edvanta-logo" alt="Edvanta" width="931" height="512" className="h-11 w-auto" /></Link>
-        <a href={enlaceWhatsApp(`Hola, equipo Edvanta. Tengo una pregunta sobre ${conf.antetitulo.toLowerCase()}.`)} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('whatsapp_click', { origen: `unete-${publico}-cabecera` })} className="text-[14px] font-semibold text-edvanta-tealdark hover:underline">¿Dudas? WhatsApp</a>
+    <div className="min-h-screen bg-white">
+      <header className="prb-cab">
+        <div className="prb-cab__in pru-cab">
+          <Link to="/" className="prb-marca" aria-label="Edvanta, inicio"><img src="/img/logo-edvanta.png" alt="" width="931" height="512" /></Link>
+          <a className="prb-es" href={enlaceWhatsApp(`Hola, equipo Edvanta. Tengo una pregunta sobre ${conf.antetitulo.toLowerCase()}.`)} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('whatsapp_click', { origen: `unete-${publico}-cabecera` })}>¿Dudas? WhatsApp</a>
+        </div>
       </header>
 
-      <main className="mx-auto grid max-w-6xl gap-6 px-4 pb-14 sm:px-6 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:items-stretch lg:gap-10">
-        {/* La persona: transmite a quién le habla la página. */}
-        <div className="ed-unete-foto relative overflow-hidden rounded-[28px] bg-edvanta-bg">
-          <img src={conf.imagen} alt="" width="640" height="800" fetchpriority="high" decoding="async" className="h-56 w-full object-cover object-[50%_22%] sm:h-72 lg:h-full" />
-          <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#031D5C]/80 via-[#031D5C]/10 to-transparent" aria-hidden="true" />
-          <div className="absolute left-3 top-3 flex flex-wrap gap-2">
-            {conf.conOferta && promoActiva() && <span className="ed-insignia-promo">−{PROMOCION.porcentaje}% · {PROMOCION.codigo}</span>}
-            {(conf.sellos || []).map((t, i) => (
-              <span key={t} className="ed-unete-chip inline-flex items-center gap-1.5 rounded-full bg-white/90 px-3 py-1.5 text-[13px] font-bold text-edvanta-deep shadow-[0_10px_24px_-14px_rgba(3,29,92,.7)] backdrop-blur" style={{ animationDelay: `${150 + i * 120}ms` }}>
-                <span className="h-2 w-2 rounded-full bg-[#25A7B0]" aria-hidden="true" />{t}
-              </span>
-            ))}
+      <main className="pru">
+        <div>
+          <Pg className="pru-tx">
+            <span className="hp">{conf.antetitulo}</span>
+            <h1 className="h1">{conf.titulo}</h1>
+            <p>{conf.bajada}</p>
+            <ul className="pr-si">
+              {conf.beneficios.map((b) => <li key={b}><Icono de={Check} />{b}</li>)}
+            </ul>
+          </Pg>
+          <div className="pru-foto">
+            <img src={conf.imagen} alt="" width="640" height="800" fetchpriority="high" decoding="async" />
           </div>
-          <ul className="absolute inset-x-4 bottom-4 hidden gap-2 lg:grid">
-            {conf.beneficios.map((b, i) => (
-              <li key={b} className="ed-unete-chip flex items-center gap-2.5 rounded-[14px] bg-white/90 px-3.5 py-2.5 text-[14px] font-semibold text-edvanta-deep backdrop-blur" style={{ animationDelay: `${300 + i * 120}ms` }}>
-                <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-edvanta-teal"><Check className="h-3.5 w-3.5 text-white" aria-hidden="true" /></span>{b}
-              </li>
-            ))}
-          </ul>
         </div>
 
-        <div className="flex flex-col justify-center">
-          <p className="text-xs font-semibold uppercase tracking-[.16em] text-edvanta-tealdark">{conf.antetitulo}</p>
-          <h1 className="mt-2 font-display text-[1.9rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-edvanta-deep [text-wrap:balance] sm:text-[2.6rem]">{conf.titulo}</h1>
-          <p className="mt-3 max-w-lg text-[16px] leading-7 text-edvanta-muted">{conf.bajada}</p>
-          {conf.conOferta && promoActiva() && (
-            <div className="mt-5 flex flex-wrap items-end gap-3">
-              <CuponCopiable origen={`unete-${publico}`} className="min-w-[15rem] flex-1" />
-              <div><p className="mb-1 text-[12px] font-semibold uppercase tracking-[.12em] text-[#B42318]">Termina en</p><CuentaRegresiva /></div>
-            </div>
-          )}
-          <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-1.5 lg:hidden">
-            {conf.beneficios.map((b) => <li key={b} className="inline-flex items-center gap-1.5 text-[14px] text-edvanta-deep"><Check className="h-4 w-4 text-edvanta-teal" aria-hidden="true" />{b}</li>)}
-          </ul>
-
-          <div className="ed-tarjeta-brillo mt-6 rounded-[20px] bg-white p-5 shadow-[0_28px_70px_-34px_rgba(3,29,92,.45)] sm:p-7">
+        <div className="in-form prf-form pru-form">
+            {conf.conOferta && promoActiva() && estado !== 'listo' && (
+              <div className="pru-oferta">
+                <CuponCopiable origen={`unete-${publico}`} />
+                <div><p>Termina en</p><CuentaRegresiva /></div>
+              </div>
+            )}
             {estado === 'listo' ? <Resultado publico={publico} conf={conf} datos={datos} /> : (
-              <form onSubmit={enviar} className="space-y-4">
-                <div className="grid gap-4 sm:grid-cols-2">
-                  <label className={etiqueta} htmlFor={`${base}-n`}>Nombre
-                    <input id={`${base}-n`} required maxLength={120} autoComplete="name" value={datos.nombre} onChange={(e) => poner('nombre', e.target.value)} className={campo} placeholder="Tu nombre" />
+              <form onSubmit={enviar}>
+                <h2>Tus datos</h2>
+                <div className="pru-campos">
+                  <label htmlFor={`${base}-n`}>Nombre
+                    <input id={`${base}-n`} required maxLength={120} autoComplete="name" value={datos.nombre} onChange={(e) => poner('nombre', e.target.value)} placeholder="Tu nombre" />
                   </label>
-                  <label className={etiqueta} htmlFor={`${base}-c`}>Correo
-                    <input id={`${base}-c`} type="email" required maxLength={160} autoComplete="email" value={datos.correo} onChange={(e) => poner('correo', e.target.value)} className={campo} placeholder="tu@correo.com" />
+                  <label htmlFor={`${base}-c`}>Correo
+                    <input id={`${base}-c`} type="email" required maxLength={160} autoComplete="email" value={datos.correo} onChange={(e) => poner('correo', e.target.value)} placeholder="tu@correo.com" />
                   </label>
-                  <label className={etiqueta} htmlFor={`${base}-p`}>País
-                    <select id={`${base}-p`} required value={datos.pais} onChange={(e) => poner('pais', e.target.value)} className={campo}>
+                  <label htmlFor={`${base}-p`}>País
+                    <select id={`${base}-p`} required value={datos.pais} onChange={(e) => poner('pais', e.target.value)}>
                       <option value="" disabled>Elige tu país</option>
                       {PAISES.map((p) => <option key={p}>{p}</option>)}
                     </select>
                   </label>
                   {pide('profesion') && (
-                    <label className={etiqueta} htmlFor={`${base}-pr`}>Profesión
-                      <select id={`${base}-pr`} required value={datos.profesion} onChange={(e) => { const p = PROFESIONES.find(([t]) => t === e.target.value); setDatos((d) => ({ ...d, profesion: p[0], rol: p[1] })); }} className={campo}>
+                    <label htmlFor={`${base}-pr`}>Profesión
+                      <select id={`${base}-pr`} required value={datos.profesion} onChange={(e) => { const p = PROFESIONES.find(([t]) => t === e.target.value); setDatos((d) => ({ ...d, profesion: p[0], rol: p[1] })); }}>
                         <option value="" disabled>Elige tu profesión</option>
                         {PROFESIONES.map(([t]) => <option key={t}>{t}</option>)}
                       </select>
                     </label>
                   )}
                   {(pide('quienEres') || pide('profesionOPaciente')) && (
-                    <label className={etiqueta} htmlFor={`${base}-q`}>{pide('quienEres') ? 'Soy' : 'Profesión'}
-                      <select id={`${base}-q`} required value={datos.profesion} onChange={(e) => { const p = [...(pide('quienEres') ? [] : PROFESIONES), ...QUIEN_ERES].find(([t]) => t === e.target.value); setDatos((d) => ({ ...d, profesion: p[0], rol: p[1] })); }} className={campo}>
+                    <label htmlFor={`${base}-q`}>{pide('quienEres') ? 'Soy' : 'Profesión'}
+                      <select id={`${base}-q`} required value={datos.profesion} onChange={(e) => { const p = [...(pide('quienEres') ? [] : PROFESIONES), ...QUIEN_ERES].find(([t]) => t === e.target.value); setDatos((d) => ({ ...d, profesion: p[0], rol: p[1] })); }}>
                         <option value="" disabled>Elige una opción</option>
                         {(pide('quienEres') ? QUIEN_ERES : [...PROFESIONES, ...QUIEN_ERES.slice(0, 2)]).map(([t]) => <option key={t}>{t}</option>)}
                       </select>
                     </label>
                   )}
                   {pide('institucion') && (
-                    <label className={etiqueta} htmlFor={`${base}-i`}>Institución
-                      <input id={`${base}-i`} required maxLength={160} autoComplete="organization" value={datos.institucion} onChange={(e) => poner('institucion', e.target.value)} className={campo} placeholder="Nombre de la institución" />
+                    <label htmlFor={`${base}-i`}>Institución
+                      <input id={`${base}-i`} required maxLength={160} autoComplete="organization" value={datos.institucion} onChange={(e) => poner('institucion', e.target.value)} placeholder="Nombre de la institución" />
                     </label>
                   )}
                   {pide('cargo') && (
-                    <label className={etiqueta} htmlFor={`${base}-g`}>Cargo
-                      <input id={`${base}-g`} maxLength={120} autoComplete="organization-title" value={datos.cargo} onChange={(e) => poner('cargo', e.target.value)} className={campo} placeholder="Tu cargo" />
+                    <label htmlFor={`${base}-g`}>Cargo
+                      <input id={`${base}-g`} maxLength={120} autoComplete="organization-title" value={datos.cargo} onChange={(e) => poner('cargo', e.target.value)} placeholder="Tu cargo" />
                     </label>
                   )}
                   {(pide('whatsapp') || pide('whatsappOpcional')) && (
-                    <label className={`${etiqueta} ${pide('institucion') ? '' : 'sm:col-span-2'}`} htmlFor={`${base}-w`}>
-                      WhatsApp {pide('whatsappOpcional') && <span className="font-normal text-edvanta-subtle">(opcional)</span>}
-                      <input id={`${base}-w`} type="tel" required={pide('whatsapp')} inputMode="tel" pattern="[+\d\s().-]{7,40}" maxLength={40} autoComplete="tel" value={datos.whatsapp} onChange={(e) => poner('whatsapp', e.target.value)} className={campo} placeholder="+57 300 123 4567" />
+                    <label className={pide('institucion') ? undefined : 'pru-ancho'} htmlFor={`${base}-w`}>
+                      WhatsApp {pide('whatsappOpcional') && <span className="pru-opc">(opcional)</span>}
+                      <input id={`${base}-w`} type="tel" required={pide('whatsapp')} inputMode="tel" pattern="[+\d\s().-]{7,40}" maxLength={40} autoComplete="tel" value={datos.whatsapp} onChange={(e) => poner('whatsapp', e.target.value)} placeholder="+57 300 123 4567" />
                     </label>
                   )}
                 </div>
 
                 <fieldset>
-                  <legend className={etiqueta}>{conf.pregunta || '¿Qué área te interesa?'} {!conf.unaSola && <span className="font-normal text-edvanta-subtle">· elige las que quieras</span>}</legend>
-                  <div className="mt-2 flex flex-wrap gap-2">
+                  <legend>{conf.pregunta || '¿Qué área te interesa?'} {!conf.unaSola && <span className="pru-opc">· elige las que quieras</span>}</legend>
+                  <div className="pru-chips">
                     {conf.areas.map((a) => <Chip key={a.clave} activo={datos.areas.includes(a.nombre)} onClick={() => alternarArea(a.nombre)}>{a.nombre}</Chip>)}
                   </div>
                 </fieldset>
 
                 <input type="text" tabIndex={-1} autoComplete="off" aria-hidden="true" value={datos.sitioWeb} onChange={(e) => poner('sitioWeb', e.target.value)} className="hidden" />
-                <div className="space-y-2">
-                  <label className="flex items-start gap-2.5 text-[13px] leading-5 text-edvanta-muted">
-                    <input type="checkbox" required checked={datos.aceptaTratamiento} onChange={(e) => poner('aceptaTratamiento', e.target.checked)} className="mt-0.5 h-4 w-4 shrink-0 accent-[#0F7480]" />
-                    <span>Autorizo a Edvanta a usar mis datos para enviarme lo que pedí, según la <Link to="/tratamiento-de-datos" className="font-semibold text-edvanta-blue underline">política de tratamiento de datos</Link>.</span>
+                <div>
+                  <label className="prf-acepto">
+                    <input type="checkbox" required checked={datos.aceptaTratamiento} onChange={(e) => poner('aceptaTratamiento', e.target.checked)} />
+                    <span>Autorizo a Edvanta a usar mis datos para enviarme lo que pedí, según la <Link to="/tratamiento-de-datos">política de tratamiento de datos</Link>.</span>
                   </label>
-                  <label className="flex items-start gap-2.5 text-[13px] leading-5 text-edvanta-muted">
-                    <input type="checkbox" checked={datos.aceptaNovedades} onChange={(e) => poner('aceptaNovedades', e.target.checked)} className="mt-0.5 h-4 w-4 shrink-0 accent-[#0F7480]" />
+                  <label className="prf-acepto">
+                    <input type="checkbox" checked={datos.aceptaNovedades} onChange={(e) => poner('aceptaNovedades', e.target.checked)} />
                     <span>Quiero recibir cursos, guías y novedades por correo.</span>
                   </label>
                 </div>
-                {error && <p role="alert" className="rounded-[10px] bg-[#FEF3F2] px-3 py-2 text-sm font-semibold text-[#B42318]">{error}</p>}
-                <button type="submit" disabled={estado === 'enviando'} aria-busy={estado === 'enviando' || undefined} className={`ed-btn ${conf.conOferta && promoActiva() ? 'ed-btn--promo' : 'ed-btn--gradient'} ed-btn--lg ed-btn--block`}>
-                  {estado === 'enviando' ? 'Enviando…' : conf.boton} <ArrowRight className="ed-btn__arrow" aria-hidden="true" />
+                {error && <p role="alert" className="prf-error">{error}</p>}
+                <button type="submit" disabled={estado === 'enviando'} aria-busy={estado === 'enviando' || undefined} className="prf-bt">
+                  {estado === 'enviando' ? 'Enviando…' : conf.boton} <ArrowRight aria-hidden="true" />
                 </button>
-                <p className="flex items-center justify-center gap-1.5 text-[12px] text-edvanta-subtle"><Lock className="h-3 w-3" aria-hidden="true" /> Tus datos están protegidos. Sin spam: te das de baja cuando quieras.</p>
+                <p className="pru-nota"><Lock aria-hidden="true" />Tus datos están protegidos. Sin spam: te das de baja cuando quieras.</p>
               </form>
             )}
-          </div>
         </div>
       </main>
 
-      <footer className="border-t border-edvanta-border bg-white">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-5 text-[13px] text-edvanta-muted sm:px-6">
+      <footer className="prb-pie">
+        <div className="pru-pie">
           <span>© {new Date().getFullYear()} Edvanta · Educación farmacéutica</span>
-          <nav className="flex gap-4"><Link to="/privacidad" className="hover:text-edvanta-blue">Privacidad</Link><Link to="/tratamiento-de-datos" className="hover:text-edvanta-blue">Tratamiento de datos</Link><Link to="/" className="hover:text-edvanta-blue">edvanta.co</Link></nav>
+          <ul>
+            <li><Link to="/privacidad">Privacidad</Link></li>
+            <li><Link to="/tratamiento-de-datos">Tratamiento de datos</Link></li>
+            <li><Link to="/">edvanta.co</Link></li>
+          </ul>
         </div>
       </footer>
     </div>

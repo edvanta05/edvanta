@@ -277,7 +277,7 @@ export function contenidoRecursosEstudiantes(r, { cursosPorArea = [], herramient
     ].join('')),
     seccion('Del primer semestre al primer empleo', enlacesConTexto(herramientas)),
     seccion('Para docentes y oficinas de egresados', [
-      parrafo('Pegue este bloque en la sección de recursos o de egresados de su programa, en el aula virtual o en el boletín. Es gratuito y no requiere convenio.'),
+      parrafo('Pega este bloque en la sección de recursos de tu programa, en el aula virtual o en el boletín. Es gratuito y no requiere convenio.'),
       `<p>${esc(textoEnlace)} <a href="${esc(url)}">${esc(url)}</a></p>`,
       `<pre>${esc(htmlEnlace)}</pre>`,
       '<p><a href="/alianzas">Charlas para semilleros y alianzas</a></p>',
@@ -287,7 +287,7 @@ export function contenidoRecursosEstudiantes(r, { cursosPorArea = [], herramient
   ].join('');
 }
 
-/** /guias: kits, guías para pacientes, lecturas y herramientas. */
+/** /guias: kits, guías para pacientes y el aviso de otras plataformas. */
 export function contenidoGuias(guias, kits = [], paraPacientes = [], precio = (p) => String(p)) {
   const kit = (k) => `<li><strong>${esc(k.nombre)}</strong>${k.tipoTexto ? ` (${esc(k.tipoTexto.toLowerCase())})` : ''}: ${esc(k.objetivo || '')}${k.dirigidoA ? ` Para: ${esc(k.dirigidoA)}` : ''}${typeof k.precio === 'number' ? ` Valor: ${esc(precio(k.precio))}.` : ''}</li>`;
   const guia = (g) => {
@@ -299,8 +299,6 @@ export function contenidoGuias(guias, kits = [], paraPacientes = [], precio = (p
     parrafo(guias.lead),
     kits.length ? seccion(guias.kits.titulo, `${parrafo(guias.kits.desc)}<ul>${kits.map(kit).join('')}</ul>`) : '',
     paraPacientes.length ? seccion(guias.pacientes.titulo, `${parrafo(guias.pacientes.desc)}<ul>${paraPacientes.map(guia).join('')}</ul>`) : '',
-    seccion('Para leer y consultar', enlacesConTexto(guias.lecturas)),
-    seccion(guias.carrera.titulo, `${parrafo(guias.carrera.desc)}${enlacesConTexto(guias.carrera.herramientas)}<p>También: ${guias.carrera.tambien.map(([t, to]) => `<a href="${esc(to)}">${esc(t)}</a>`).join(' · ')}</p>`),
     seccion('Cursos de otras plataformas', parrafo(guias.otrasPlataformas)),
   ].join('');
 }

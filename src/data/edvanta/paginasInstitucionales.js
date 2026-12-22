@@ -68,7 +68,7 @@ export const GUIAS = {
   kits: {
     eyebrow: 'Para profesionales',
     titulo: 'Kits de plantillas de Edvanta',
-    desc: 'Formatos editables en Word, Excel y PDF. Se pagan en línea con Mercado Pago y, después del pago, te enviamos el kit por WhatsApp.',
+    desc: 'Formatos editables en Word, Excel y PDF. Los pides por WhatsApp y por ahí mismo coordinamos el pago y la entrega.',
   },
   pacientes: {
     eyebrow: 'Guías Contigo · Para pacientes y cuidadores',

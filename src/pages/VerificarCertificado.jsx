@@ -11,12 +11,13 @@
  * ============================================================
  */
 import { useEffect, useState } from 'react';
-import { useNavigate, useParams } from 'react-router-dom';
-import { BadgeCheck, CircleAlert, Search, ShieldCheck, ShieldX } from 'lucide-react';
+import { Link, useNavigate, useParams } from 'react-router-dom';
+import { ArrowRight, BadgeCheck, CircleAlert, CircleHelp, Search, ShieldCheck, ShieldX } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import Diploma from '../components/edvanta/Diploma';
-import { Breadcrumb, Btn, Card, Eyebrow, Section, SectionHeading } from '../components/edvanta/ui';
+import { Boton, Migas } from '../components/edvanta/instituciones';
+import { HeroeInicio, HeroeTexto } from '../components/edvanta/piezasCatalogo';
 import { apiUrl } from '../config/api';
 import { EMISOR, fechaLarga, textoDeHoras } from '../lib/certificado/formato';
 import { updatePageSeo } from '../utils/seo';
@@ -44,60 +45,52 @@ function Buscador({ inicial = '' }) {
     navigate(`/certificados/${c}`);
   };
   return (
-    <form onSubmit={enviar} className="flex w-full max-w-xl flex-col gap-3 sm:flex-row" noValidate>
-      <label className="sr-only" htmlFor="codigo-certificado">Código del certificado</label>
-      <input
-        id="codigo-certificado"
-        value={codigo}
-        onChange={(e) => setCodigo(e.target.value)}
-        placeholder="EDV-XXXX-XXXX"
-        autoComplete="off"
-        spellCheck={false}
-        aria-invalid={Boolean(error)}
-        aria-describedby={error ? 'codigo-error' : undefined}
-        className="min-h-12 flex-1 rounded-[var(--ds-r-md)] border border-edvanta-border bg-white px-4 font-display text-base font-semibold uppercase tracking-[0.08em] text-edvanta-deep outline-none placeholder:normal-case placeholder:tracking-normal placeholder:text-edvanta-muted/70 focus:border-edvanta-teal focus:ring-2 focus:ring-edvanta-teal/25"
-      />
-      <Btn type="submit" icon={Search}>Verificar</Btn>
-      {error && <p id="codigo-error" role="alert" className="text-sm font-semibold text-red-700 sm:basis-full">{error}</p>}
-    </form>
+    <div className="cat-codigo">
+      <form onSubmit={enviar} className="fld" noValidate>
+        <Search className="i" aria-hidden="true" />
+        <input
+          id="codigo-certificado"
+          aria-label="Código del certificado"
+          value={codigo}
+          onChange={(e) => setCodigo(e.target.value)}
+          placeholder="EDV-XXXX-XXXX"
+          autoComplete="off"
+          autoCapitalize="characters"
+          spellCheck={false}
+          aria-invalid={Boolean(error)}
+          aria-describedby={error ? 'codigo-error' : undefined}
+        />
+        <button type="submit" className="go" aria-label="Verificar"><ArrowRight className="i" /></button>
+      </form>
+      {error && <p id="codigo-error" role="alert">{error}</p>}
+    </div>
   );
 }
 
 const APORTE = { autoria: 'Autoría', revision: 'Revisión', participacion: 'Participación' };
 
-function DatosDeConstancia({ c }) {
-  return (
-    <Card className="p-6 sm:p-8">
-      <p className="inline-flex items-center gap-2 rounded-full bg-emerald-50 px-3 py-1 text-sm font-bold text-emerald-800">
-        <ShieldCheck className="h-4 w-4" aria-hidden="true" />Constancia auténtica
-      </p>
-      <dl className="mt-5">
-        <Dato etiqueta="Titular">{c.titular}</Dato>
-        <Dato etiqueta="Aporte">{APORTE[c.tipo] || 'Participación'}</Dato>
-        <Dato etiqueta="Proyecto">{c.proyecto}</Dato>
-        <Dato etiqueta="Expedida">{fechaLarga(c.emitidaEl)}</Dato>
-        <Dato etiqueta="Código">{c.codigo}</Dato>
-      </dl>
-      <Btn className="mt-6" to={`/publicaciones/${c.slug}`} variant="secondary">Leer la publicación</Btn>
-    </Card>
-  );
-}
-
 function Dato({ etiqueta, children }) {
   if (!children) return null;
-  return (
-    <div className="flex flex-col gap-0.5 border-b border-edvanta-border/80 py-3 last:border-0 sm:flex-row sm:gap-6">
-      <dt className="w-44 shrink-0 text-sm font-semibold text-edvanta-muted">{etiqueta}</dt>
-      <dd className="text-sm font-semibold text-edvanta-deep">{children}</dd>
-    </div>
-  );
+  return <div><dt>{etiqueta}</dt><dd>{children}</dd></div>;
 }
+
+// Lo que se lee de un vistazo cuando ya hay respuesta.
+const RESULTADOS = {
+  vigente: { Icono: ShieldCheck, pastilla: 'Vigente', titulo: <>Este certificado <em>es auténtico</em></> },
+  constancia: { Icono: ShieldCheck, pastilla: 'Constancia auténtica', titulo: <>Esta constancia <em>es auténtica</em></> },
+  revocado: { Icono: ShieldX, pastilla: 'Revocado', titulo: <>Este certificado <em>fue revocado</em></> },
+};
 
 export default function VerificarCertificado() {
   const { codigo: pedido } = useParams();
   const codigo = pedido ? normalizar(pedido) : null;
   const [estado, setEstado] = useState(codigo ? 'cargando' : 'inicio');
   const [c, setC] = useState(null);
+  const [vez, setVez] = useState(0);
+  const resultado = RESULTADOS[estado];
+  const migas = codigo
+    ? [{ label: 'Inicio', to: '/' }, { label: 'Certificados', to: '/certificados' }, { label: codigo }]
+    : [{ label: 'Inicio', to: '/' }, { label: 'Certificados' }];
 
   useEffect(() => {
     updatePageSeo({
@@ -123,80 +116,139 @@ export default function VerificarCertificado() {
       })
       .catch(() => { if (vivo) setEstado('error'); });
     return () => { vivo = false; };
-  }, [codigo]);
+  }, [codigo, vez]);
 
   return (
-    <div className="min-h-screen bg-edvanta-bg">
+    <div className="min-h-screen bg-white">
       <SiteHeader />
-      <Section tone="diagonal">
-        <Breadcrumb className="mb-8" items={[{ label: 'Inicio', to: '/' }, { label: 'Certificados', to: '/certificados' }, ...(codigo ? [{ label: codigo }] : [])]} />
-        <div className="gap-12 lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:items-center">
-          <div>
-            <Eyebrow>Verificación de certificados</Eyebrow>
-            <h1 className="mt-3 font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-edvanta-blue sm:text-[2.6rem]">
-              {estado === 'vigente' && 'Este certificado es auténtico'}
-              {estado === 'constancia' && 'Esta constancia es auténtica'}
-              {estado === 'revocado' && 'Este certificado fue revocado'}
-              {estado === 'no-existe' && 'No encontramos ese certificado'}
-              {(estado === 'inicio' || estado === 'cargando' || estado === 'error') && 'Verifica un certificado de Edvanta'}
-            </h1>
-            <p className="mt-4 max-w-xl text-lg leading-8 text-edvanta-muted">
-              {estado === 'vigente' && `Lo expidió ${EMISOR.nombre} y sigue vigente. Estos son los datos que guardamos al emitirlo.`}
-              {estado === 'constancia' && 'La expidió Edvanta al publicar un proyecto escrito y revisado en equipo.'}
-              {estado === 'revocado' && `${EMISOR.nombre} lo revocó${c?.revocadoEl ? ` el ${fechaLarga(c.revocadoEl)}` : ''}: ya no acredita la aprobación del curso.`}
-              {estado === 'no-existe' && `Revisa que el código ${codigo} esté bien escrito. Está abajo a la izquierda del certificado, y el QR lleva directo aquí.`}
-              {estado === 'error' && 'No pudimos consultar el certificado en este momento. Intenta de nuevo en unos minutos.'}
-              {(estado === 'inicio' || estado === 'cargando') && 'Cada certificado de aprobación lleva un código único y un QR. Escríbelo para comprobar que es auténtico y que sigue vigente.'}
-            </p>
-            <div className="mt-7"><Buscador inicial={codigo || ''} /></div>
+      <main>
+        {estado === 'inicio' && (
+          <div className="pg">
+            <HeroeInicio
+              fondo="m"
+              foto="certificado-verificable"
+              alt="Una profesional sonríe con una carpeta de certificado en las manos"
+              icono={ShieldCheck}
+              etiqueta="Verificación de certificados"
+              titulo={<>Verifica un certificado <em>de Edvanta</em></>}
+              talla="md"
+              lead="Escribe el código o escanea el QR del certificado. Te decimos si es auténtico y si sigue vigente."
+              migas={migas}
+            >
+              <Buscador />
+            </HeroeInicio>
           </div>
-          <div className="mt-10 lg:mt-0">
-            {c && estado === 'constancia' ? <DatosDeConstancia c={c} /> : c && (estado === 'vigente' || estado === 'revocado') ? (
-              <div className="relative">
-                <Diploma titular={c.titular} documento={c.documento} curso={c.curso} horas={c.horas} modalidad={c.modalidad} fecha={c.emitidoEl} codigo={c.codigo} />
-                {estado === 'revocado' && (
-                  <span className="absolute inset-0 flex items-center justify-center rounded-[var(--ds-r-lg)] bg-white/70">
-                    <span className="-rotate-12 rounded-xl border-4 border-red-700 px-6 py-2 font-display text-3xl font-extrabold uppercase tracking-[0.2em] text-red-700">Revocado</span>
-                  </span>
-                )}
-              </div>
-            ) : (
-              <Diploma muestra curso="Curso de Farmacoterapia de la Diabetes" horas={20} />
-            )}
-          </div>
-        </div>
-      </Section>
+        )}
 
-      {c && (estado === 'vigente' || estado === 'revocado') && (
-        <Section tone="white" compact>
-          <div className="grid gap-8 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)]">
-            <Card className="p-6 sm:p-8">
-              <p className={`inline-flex items-center gap-2 rounded-full px-3 py-1 text-sm font-bold ${estado === 'vigente' ? 'bg-emerald-50 text-emerald-800' : 'bg-red-50 text-red-800'}`}>
-                {estado === 'vigente' ? <ShieldCheck className="h-4 w-4" aria-hidden="true" /> : <ShieldX className="h-4 w-4" aria-hidden="true" />}
-                {estado === 'vigente' ? 'Vigente' : 'Revocado'}
+        {(estado === 'cargando' || estado === 'no-existe' || estado === 'error') && (
+          <div className="pg">
+            <HeroeTexto
+              icono={estado === 'cargando' ? Search : estado === 'error' ? CircleAlert : CircleHelp}
+              etiqueta={estado === 'cargando' ? 'Consultando' : estado === 'error' ? 'Sin respuesta' : 'Código no encontrado'}
+              titulo={estado === 'no-existe' ? <>No encontramos <em>ese certificado</em></> : <>Verifica un certificado <em>de Edvanta</em></>}
+              migas={migas}
+            >
+              <p className="ld" role={estado === 'cargando' ? 'status' : 'alert'}>
+                {estado === 'cargando' && `Estamos consultando el código ${codigo}.`}
+                {estado === 'no-existe' && `Revisa que el código ${codigo} esté bien escrito. Está abajo a la izquierda del certificado, y el QR lleva directo aquí.`}
+                {estado === 'error' && 'No pudimos consultar el certificado en este momento. Intenta de nuevo en unos minutos.'}
               </p>
-              <dl className="mt-5">
-                <Dato etiqueta="Titular">{c.titular}</Dato>
-                <Dato etiqueta="Documento">{c.documento}</Dato>
-                <Dato etiqueta="Curso aprobado">{c.curso}</Dato>
-                <Dato etiqueta="Intensidad">{[textoDeHoras(c.horas), c.modalidad ? `modalidad ${c.modalidad.toLowerCase()}` : null].filter(Boolean).join(' · ')}</Dato>
-                <Dato etiqueta="Expedido">{`${c.ciudad}, ${fechaLarga(c.emitidoEl)}`}</Dato>
-                <Dato etiqueta="Código">{c.codigo}</Dato>
-                <Dato etiqueta="Lo expide">{`${c.emisor.nombre} · NIT ${c.emisor.nit}`}</Dato>
-              </dl>
-            </Card>
-            <div>
-              <SectionHeading eyebrow="Cómo se verifica" title="Lo que prueba esta página" />
-              <ul className="mt-5 flex flex-col gap-3 text-sm leading-7 text-edvanta-muted">
-                <li className="flex gap-3"><BadgeCheck className="mt-1 h-5 w-5 shrink-0 text-edvanta-teal" aria-hidden="true" />El código existe y lo emitió Edvanta al completarse el curso.</li>
-                <li className="flex gap-3"><BadgeCheck className="mt-1 h-5 w-5 shrink-0 text-edvanta-teal" aria-hidden="true" />Los datos son los que se guardaron ese día: no cambian aunque después cambie el nombre del curso.</li>
-                <li className="flex gap-3"><CircleAlert className="mt-1 h-5 w-5 shrink-0 text-edvanta-teal" aria-hidden="true" />Para proteger a su titular, del documento de identidad solo se muestran los últimos cuatro caracteres.</li>
-              </ul>
-              <Btn className="mt-6" to="/cursos" variant="secondary">Ver los cursos de Edvanta</Btn>
-            </div>
+              <Buscador key={codigo} inicial={codigo} />
+              {estado !== 'cargando' && (
+                <div className="act">
+                  {estado === 'error' && <button type="button" className="bt p" onClick={() => setVez((v) => v + 1)}>Reintentar<i aria-hidden="true"><ArrowRight className="i" /></i></button>}
+                  <Boton to="/contacto" tono="s">Preguntar a Edvanta</Boton>
+                </div>
+              )}
+            </HeroeTexto>
           </div>
-        </Section>
-      )}
+        )}
+
+        {resultado && c && (
+          <section className={`cat-ver cat-ver--${estado}`}>
+            <div className="pg"><Migas items={migas} /></div>
+            <div className="in-wrap">
+              <div className="pg" role="status">
+                <span className="cat-sello"><resultado.Icono aria-hidden="true" />{resultado.pastilla}</span>
+                <h1 className="h1 md">{resultado.titulo}</h1>
+                <p className="ld">
+                  {estado === 'vigente' && `Lo expidió ${EMISOR.nombre} y sigue vigente. Estos son los datos que guardamos al emitirlo.`}
+                  {estado === 'constancia' && 'La expidió Edvanta al publicar un proyecto escrito y revisado en equipo.'}
+                  {estado === 'revocado' && `${EMISOR.nombre} lo revocó${c.revocadoEl ? ` el ${fechaLarga(c.revocadoEl)}` : ''}: ya no acredita la aprobación del curso.`}
+                </p>
+              </div>
+              {estado === 'constancia' ? (
+                <dl className="cat-datos">
+                  <Dato etiqueta="Titular">{c.titular}</Dato>
+                  <Dato etiqueta="Aporte">{APORTE[c.tipo] || 'Participación'}</Dato>
+                  <Dato etiqueta="Proyecto">{c.proyecto}</Dato>
+                  <Dato etiqueta="Expedida">{fechaLarga(c.emitidaEl)}</Dato>
+                  <Dato etiqueta="Código">{c.codigo}</Dato>
+                </dl>
+              ) : (
+                <dl className="cat-datos">
+                  <Dato etiqueta="Titular">{c.titular}</Dato>
+                  <Dato etiqueta="Documento">{c.documento}</Dato>
+                  <Dato etiqueta="Curso aprobado">{c.curso}</Dato>
+                  <Dato etiqueta="Intensidad">{[textoDeHoras(c.horas), c.modalidad ? `modalidad ${c.modalidad.toLowerCase()}` : null].filter(Boolean).join(', ')}</Dato>
+                  <Dato etiqueta="Expedido">{`${c.ciudad}, ${fechaLarga(c.emitidoEl)}`}</Dato>
+                  <Dato etiqueta="Código">{c.codigo}</Dato>
+                  <Dato etiqueta="Lo expide">{`${c.emisor.nombre}, NIT ${c.emisor.nit}`}</Dato>
+                </dl>
+              )}
+            </div>
+          </section>
+        )}
+
+        {estado === 'constancia' && c && (
+          <div className="pg"><section className="s2"><div className="wrap">
+            <div className="s2h"><h2>Lee el proyecto publicado</h2><Boton to={`/publicaciones/${c.slug}`} tono="s">Leer la publicación</Boton></div>
+          </div></section></div>
+        )}
+
+        {(estado === 'vigente' || estado === 'revocado') && c && (
+          <section className="in-sec">
+            <div className="in-wrap in-dcol cat-dip">
+              <div className="cat-dip-img">
+                <Diploma titular={c.titular} documento={c.documento} curso={c.curso} horas={c.horas} modalidad={c.modalidad} fecha={c.emitidoEl} codigo={c.codigo} />
+                {estado === 'revocado' && <span className="cat-tachado"><b>Revocado</b></span>}
+              </div>
+              <div>
+                <div className="in-tit"><h2>Lo que prueba esta página</h2></div>
+                <ul className="in-lista">
+                  <li><BadgeCheck aria-hidden="true" />El código existe y lo emitió Edvanta al completarse el curso.</li>
+                  <li><BadgeCheck aria-hidden="true" />Los datos son los que se guardaron ese día: no cambian aunque después cambie el nombre del curso.</li>
+                  <li><CircleAlert aria-hidden="true" />Para proteger a su titular, del documento de identidad solo se muestran los últimos cuatro caracteres.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        )}
+
+        {resultado && c && (
+          <div className="pg"><section className="s2 te"><div className="wrap">
+            <div className="s2h"><h2>Verificar otro código</h2></div>
+            <Buscador />
+          </div></section></div>
+        )}
+
+        {estado === 'inicio' && (
+          <section className="in-sec">
+            <div className="in-wrap in-dcol cat-dip">
+              <Diploma muestra curso="Curso de Farmacoterapia de la Diabetes" horas={20} />
+              <div>
+                <div className="in-tit"><h2>Dónde está el código</h2></div>
+                <ul className="in-lista">
+                  <li><BadgeCheck aria-hidden="true" />Cada certificado de aprobación lleva un código único, abajo a la izquierda, con la forma EDV-XXXX-XXXX.</li>
+                  <li><BadgeCheck aria-hidden="true" />Las constancias de proyectos empiezan por EDP.</li>
+                  <li><CircleAlert aria-hidden="true" />Para proteger a su titular, del documento de identidad solo se muestran los últimos cuatro caracteres.</li>
+                </ul>
+                <p className="in-nota">¿Todavía no tienes uno? <Link to="/cursos" className="in-enl">Ver los cursos de Edvanta</Link></p>
+              </div>
+            </div>
+          </section>
+        )}
+      </main>
       <SiteFooter />
     </div>
   );

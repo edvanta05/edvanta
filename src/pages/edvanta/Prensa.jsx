@@ -15,15 +15,17 @@
 
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Download, Mail, MessageCircle, Newspaper, Quote, ShieldCheck } from 'lucide-react';
+import { BookOpen, FlaskConical, GraduationCap, Newspaper } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
-import { Breadcrumb, Btn, Section, SectionHeading } from '../../components/edvanta/ui';
-import { HeroCientifico } from '../../components/edvanta/heroes';
+import { Boton, Flecha, HeroeFoto } from '../../components/edvanta/instituciones';
+import { DosTonos, Puntos } from '../../components/edvanta/piezasCatalogo';
 import { AUTORA_PERFIL } from '../../data/edvanta/eeat';
 import { EDVANTA_EMAIL, EDVANTA_WHATSAPP_URL } from '../../config/links';
 import { updatePageSeo } from '../../utils/seo';
 import { PRENSA } from '../../data/edvanta/paginasInstitucionales';
+
+const ICONOS = { '/noticias': Newspaper, '/articulos': BookOpen, '/herramientas': FlaskConical, '/cursos': GraduationCap };
 
 export default function Prensa() {
   useEffect(() => updatePageSeo({
@@ -35,105 +37,97 @@ export default function Prensa() {
   return (
     <div className="min-h-screen bg-white">
       <SiteHeader />
-      <main>
-        <HeroCientifico
-          breadcrumb={<Breadcrumb items={[{ label: 'Inicio', to: '/' }, { label: 'Sobre Edvanta', to: '/sobre-edvanta' }, { label: 'Prensa y citas' }]} className="mb-8" />}
-          eyebrow="Prensa"
-          title={PRENSA.titulo}
-          highlight="citas"
+      <main className="pg">
+        <HeroeFoto
+          angosto
+          carpeta="/img/recursos"
+          foto="webinars"
+          alt="Profesional con bata blanca habla ante un micrófono, con un portátil al frente"
+          icono={Newspaper}
+          etiqueta="Prensa"
+          titulo={<DosTonos texto={PRENSA.titulo} violeta="citas" />}
+          talla="md"
           lead={PRENSA.lead}
-          image="/img/comunidad/encuentro-comunidad-farmaceutica.webp"
-          imageAlt="Grupo de químicos farmacéuticos reunidos alrededor de una mesa, conversando sobre una tableta"
-          imagePosition="center"
-          badges={[
-            { icon: Newspaper, label: 'Noticias con fuente oficial' },
-            { icon: ShieldCheck, label: 'Revisión clínica' },
-            { icon: Quote, label: 'Citas listas' },
-          ]}
-          actions={(
+          acciones={(
             <>
-              <Btn href={`mailto:${EDVANTA_EMAIL}`} size="lg" icon={Mail}>Escribir a prensa</Btn>
-              <Btn href="#como-citar" variant="secondary" size="lg">Cómo citarnos</Btn>
+              <Boton href={`mailto:${EDVANTA_EMAIL}`}>Escribir a prensa</Boton>
+              <Boton href="#como-citar" tono="s">Cómo citarnos</Boton>
             </>
           )}
+          migas={[{ label: 'Inicio', to: '/' }, { label: 'Sobre Edvanta', to: '/sobre-edvanta' }, { label: 'Prensa y citas' }]}
         />
 
-        <Section tone="white">
-          <SectionHeading eyebrow="En pocas palabras" title="Qué es Edvanta" />
-          <p className="mt-6 max-w-3xl text-base leading-7 text-edvanta-muted">{PRENSA.descripcionCorta}</p>
-          <div className="mt-10 grid gap-4 md:grid-cols-2">
-            {PRENSA.recursos.map((r) => (
-              <Link key={r.to} to={r.to} className="group ds-card ds-card--interactive p-5">
-                <span className="block font-bold text-edvanta-deep group-hover:text-edvanta-blue">{r.titulo}</span>
-                <span className="mt-1 block text-sm leading-6 text-edvanta-muted">{r.desc}</span>
-              </Link>
-            ))}
-          </div>
-        </Section>
-
-        <Section tone="lavender" bordered>
-          <div className="grid gap-10 lg:grid-cols-[300px_minmax(0,1fr)] lg:items-start">
-            <div className="ds-photo mx-auto aspect-[4/5] w-60 lg:w-full">
-              <img src="/img/karla-real.jpg" alt={AUTORA_PERFIL.nombre} width="800" height="1000" loading="lazy" className="object-top" />
+        <section className="s2 dr7 cat-enl">
+          <div className="wrap">
+            <div className="s2h">
+              <h2>Qué es Edvanta</h2>
+              <p>{PRENSA.descripcionCorta}</p>
             </div>
-            <div>
-              <SectionHeading eyebrow="Vocera y autora" title={AUTORA_PERFIL.nombre} desc={`${AUTORA_PERFIL.profesion}, ${AUTORA_PERFIL.universidad}. ${AUTORA_PERFIL.ciudad}.`} />
-              <p className="mt-4 max-w-2xl text-base leading-7 text-edvanta-muted">{PRENSA.vocera}</p>
-              <p className="mt-6 text-sm font-bold text-edvanta-deep">Temas en los que podemos aportar contexto</p>
-              <ul className="mt-3 grid gap-2 sm:grid-cols-2">
-                {AUTORA_PERFIL.areas.map((a) => (
-                  <li key={a} className="flex gap-2 text-sm leading-6 text-edvanta-muted">
-                    <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-edvanta-teal" aria-hidden="true" />{a}
+            <ul>
+              {PRENSA.recursos.map((r) => {
+                const Icono = ICONOS[r.to] || BookOpen;
+                return (
+                  <li key={r.to}>
+                    <Link to={r.to}>
+                      <span className="ci"><Icono className="i" aria-hidden="true" /></span>
+                      <b>{r.titulo}</b>
+                      <em>{r.desc}</em>
+                      <Flecha />
+                    </Link>
                   </li>
-                ))}
-              </ul>
-              <div className="mt-6 flex flex-wrap gap-3">
-                <Btn to="/autores/karla-hernandez" iconRight={ArrowRight}>Ver perfil y criterios de revisión</Btn>
+                );
+              })}
+            </ul>
+          </div>
+        </section>
+
+        <section className="s2 cat-citar" id="como-citar">
+          <div className="wrap">
+            <div className="s2h"><h2>Cómo citarnos</h2></div>
+            <ol className="cat-pasos cat-pasos--dos">
+              {PRENSA.comoCitar.map((t, i) => <li key={t}><i aria-hidden="true">{i + 1}</i><p>{t}</p></li>)}
+            </ol>
+            <h3 className="cat-h3">Logos</h3>
+            <p className="cat-parrafo">{PRENSA.usoLogo}</p>
+            <ul className="cat-logos">
+              {PRENSA.logos.map((l) => (
+                <li key={l.src}>
+                  <div><img src={l.src} alt={l.titulo} loading="lazy" /></div>
+                  <span><b>{l.titulo}</b><small>{l.medidas}</small></span>
+                  <a href={l.src} download className="bt s" aria-label={`Descargar ${l.titulo}`}>Descargar</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        <section className="s2 pl">
+          <div className="wrap in-dcol in-dcol--autora in-dcol--centro">
+            <img src="/img/karla-real.jpg" alt={`Retrato de ${AUTORA_PERFIL.nombre}`} width="800" height="1000" loading="lazy" decoding="async" className="in-foto in-foto--alta cat-vocera" />
+            <div>
+              <div className="s2h">
+                <h2>{AUTORA_PERFIL.nombre}</h2>
+                <p>Vocera y autora. {AUTORA_PERFIL.profesion}, {AUTORA_PERFIL.universidad}. {AUTORA_PERFIL.ciudad}.</p>
               </div>
+              <p className="cat-parrafo">{PRENSA.vocera}</p>
+              <h3 className="cat-h3">Temas en los que podemos aportar contexto</h3>
+              <Puntos items={AUTORA_PERFIL.areas} dos />
+              <div className="act"><Boton to="/autores/karla-hernandez" tono="s">Ver perfil y criterios de revisión</Boton></div>
             </div>
           </div>
-        </Section>
+        </section>
 
-        <Section tone="white" id="como-citar">
-          <SectionHeading eyebrow="Para citar y enlazar" title="Cómo citarnos" />
-          <ol className="mt-8 grid max-w-3xl gap-4">
-            {PRENSA.comoCitar.map((t, i) => (
-              <li key={t} className="flex gap-4 border-t border-edvanta-border pt-4 text-[15px] leading-7 text-edvanta-muted">
-                <span className="ed-grad-text font-display text-2xl font-extrabold leading-none">{i + 1}</span>
-                <span>{t}</span>
-              </li>
-            ))}
-          </ol>
-
-          <h3 className="mt-12 text-lg font-bold text-edvanta-deep">Logos</h3>
-          <p className="mt-2 max-w-2xl text-sm leading-6 text-edvanta-muted">{PRENSA.usoLogo}</p>
-          <div className="mt-6 grid gap-4 sm:grid-cols-2">
-            {PRENSA.logos.map((l) => (
-              <div key={l.src} className="ds-card flex flex-col gap-4 p-5">
-                <div className="flex h-28 items-center justify-center rounded-xl bg-edvanta-bg p-4">
-                  <img src={l.src} alt={l.titulo} className="max-h-20 w-auto" loading="lazy" />
-                </div>
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  <span>
-                    <span className="block text-sm font-bold text-edvanta-deep">{l.titulo}</span>
-                    <span className="block text-xs text-edvanta-muted">{l.medidas}</span>
-                  </span>
-                  <Btn href={l.src} download variant="secondary" size="sm" icon={Download}>Descargar</Btn>
-                </div>
-              </div>
-            ))}
+        <section className="s2">
+          <div className="wrap">
+            <div className="s2h"><h2>Entrevistas, datos y correcciones</h2></div>
+            <p className="cat-parrafo">{PRENSA.consultas}</p>
+            <div className="act">
+              <Boton href={`mailto:${EDVANTA_EMAIL}`}>{EDVANTA_EMAIL}</Boton>
+              <Boton href={EDVANTA_WHATSAPP_URL} externo tono="s">WhatsApp</Boton>
+              <Boton to="/alianzas" tono="s">Alianzas académicas y gremiales</Boton>
+            </div>
           </div>
-        </Section>
-
-        <Section tone="base" bordered>
-          <SectionHeading eyebrow="Contacto" title="Entrevistas, datos y correcciones" />
-          <p className="mt-6 max-w-3xl text-base leading-7 text-edvanta-muted">{PRENSA.consultas}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Btn href={`mailto:${EDVANTA_EMAIL}`} icon={Mail}>{EDVANTA_EMAIL}</Btn>
-            <Btn href={EDVANTA_WHATSAPP_URL} external variant="secondary" icon={MessageCircle}>WhatsApp</Btn>
-            <Btn to="/alianzas" variant="ghost" iconRight={ArrowRight}>Alianzas académicas y gremiales</Btn>
-          </div>
-        </Section>
+        </section>
       </main>
       <SiteFooter />
     </div>

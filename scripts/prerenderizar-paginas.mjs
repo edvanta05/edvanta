@@ -259,7 +259,7 @@ for (const [publico, u] of Object.entries(UNETE)) {
     canonical: `${SITIO}/ofertas`,
     imagen: `${SITIO}/img/unete/og-guias.jpg`,
     // Cada guía con su respuesta corta, por marca: la vitrina reparte enlaces y contexto.
-    cuerpo: `<main><h1>Guías para químicos farmacéuticos y pacientes</h1><p>Guías y cursos digitales escritos por una química farmacéutica clínica. Se compran en Hotmart y el acceso llega al correo.</p>${Object.entries(MARCAS).map(([clave, m]) => `<h2>${esc(m.sello)}</h2><ul>${GUIAS_VENTA.filter((g) => g.marca === clave).map((g) => `<li><a href="/guia/${g.slug}">${esc(g.titulo)}</a>: ${esc(seoDeGuia(g.slug)?.respuesta || g.bajada)}</li>`).join('')}</ul>`).join('')}</main>`,
+    cuerpo: `<main><h1>Guías que te ahorran horas</h1><p>Para químicos farmacéuticos y para pacientes. Guías y cursos digitales escritos por una química farmacéutica clínica. Se compran en Hotmart y el acceso llega al correo.</p>${Object.entries(MARCAS).map(([clave, m]) => `<h2>${esc(m.sello)}</h2><ul>${GUIAS_VENTA.filter((g) => g.marca === clave).map((g) => `<li><a href="/guia/${g.slug}">${esc(g.titulo)}</a>: ${esc(seoDeGuia(g.slug)?.respuesta || g.bajada)}</li>`).join('')}</ul>`).join('')}</main>`,
   }));
   enSitemap.push({ ruta: '/ofertas', prioridad: '0.8' });
 }

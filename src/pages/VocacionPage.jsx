@@ -1,48 +1,42 @@
-import { useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, Compass, Heart, RefreshCw, Sparkles, Target } from 'lucide-react';
-import SiteHeader from '../components/edvanta/SiteHeader';
-import SiteFooter from '../components/edvanta/SiteFooter';
-import { Btn } from '../components/edvanta/ui';
-import { HeroRuta } from '../components/edvanta/heroes';
+/**
+ * ============================================================
+ *  /orientacion-vocacional — Test de tres preguntas
+ *
+ *  Interés, fortaleza y área. El resultado sale de resultadoVocacion
+ *  (src/data/careerHub.js) y no se guarda.
+ * ============================================================
+ */
+
+import { useEffect, useRef, useState } from 'react';
+import { ArrowRight, Compass, ListChecks, Target, UserX } from 'lucide-react';
+import { Boton } from '../components/edvanta/instituciones';
+import { Dos, Filas, HeroeSimple, Lista, Pagina, Pg } from '../components/edvanta/carrera';
 import { updatePageSeo } from '../utils/seo';
 import { interesesVocacion, fortalezasVocacion, areasLaboralesVocacion, resultadoVocacion } from '../data/careerHub';
 
-const PASOS = ['interes', 'fortaleza', 'area', 'resultado'];
-const intereses = interesesVocacion;
-const fortalezas = fortalezasVocacion;
-const areas = areasLaboralesVocacion;
+const PREGUNTAS = [
+  { id: 'interes', corto: 'Interés', titulo: '¿Qué te gusta hacer?', desc: 'Elige la actividad que más disfrutas en el día a día.', opciones: interesesVocacion },
+  { id: 'fortaleza', corto: 'Fortaleza', titulo: '¿Cuál es tu mayor fortaleza?', desc: 'Piensa en lo que otros te reconocen.', opciones: fortalezasVocacion },
+  { id: 'area', corto: 'Área', titulo: '¿En qué entorno prefieres trabajar?', desc: 'De esto depende el tipo de equipo y de resultados con los que convivirás.', opciones: areasLaboralesVocacion },
+];
 
-function Progreso({ paso }) {
-  const index = PASOS.indexOf(paso);
-  return (
-    <div className="mx-auto mb-10 flex max-w-md items-center gap-2">
-      {PASOS.slice(0, 3).map((p, i) => (
-        <div key={p} className={`h-1.5 flex-1 rounded-full transition ${i <= index ? 'bg-teal-500' : 'bg-slate-200'}`} />
-      ))}
-    </div>
-  );
-}
-
-function OpcionCandidato({ activo, onClick, titulo, descripcion }) {
-  return (
-    <button
-      type="button"
-      onClick={onClick}
-      aria-pressed={activo}
-      className={`flex flex-col items-start gap-1 rounded-xl border p-4 text-left transition ${activo ? 'border-edvanta-teal bg-edvanta-mint shadow-sm' : 'border-edvanta-border bg-white hover:border-edvanta-teal hover:bg-edvanta-mint/40'}`}
-    >
-      <span className={`text-sm font-bold ${activo ? 'text-edvanta-tealdark' : 'text-edvanta-deep'}`}>{titulo}</span>
-      {descripcion && <span className="text-xs leading-5 text-edvanta-subtle">{descripcion}</span>}
-    </button>
-  );
-}
+const CARRERAS = {
+  'aseguramiento-de-calidad': 'Aseguramiento de calidad',
+  'asuntos-regulatorios': 'Asuntos regulatorios',
+  'control-de-calidad': 'Control de calidad',
+  'datos-para-la-industria-farmaceutica': 'Datos para la industria farmacéutica',
+  farmacovigilancia: 'Farmacovigilancia',
+  'investigacion-y-desarrollo': 'Investigación y desarrollo',
+  'medical-affairs': 'Medical Affairs',
+  'produccion-farmaceutica': 'Producción farmacéutica',
+  validaciones: 'Validaciones',
+};
 
 export default function Vocacion() {
-  const [paso, setPaso] = useState('interes');
-  const [interes, setInteres] = useState('');
-  const [fortaleza, setFortaleza] = useState('');
-  const [area, setArea] = useState('');
+  const [paso, setPaso] = useState(0);
+  const [respuestas, setRespuestas] = useState({});
+  const titulo = useRef(null);
+  const movido = useRef(false);
 
   useEffect(() => updatePageSeo({
     title: 'Orientación vocacional para químicos farmacéuticos | Edvanta',
@@ -57,178 +51,100 @@ export default function Vocacion() {
     },
   }), []);
 
-  const resultado = useMemo(() => resultadoVocacion[area], [area]);
+  // Al cambiar de paso, el foco va al título nuevo.
+  useEffect(() => {
+    if (movido.current) titulo.current?.focus({ preventScroll: true });
+  }, [paso]);
 
-  const avanzar = () => {
-    if (paso === 'interes' && interes) setPaso('fortaleza');
-    else if (paso === 'fortaleza' && fortaleza) setPaso('area');
-    else if (paso === 'area' && area) setPaso('resultado');
+  const ir = (n) => { movido.current = true; setPaso(n); };
+  const elegir = (slug) => {
+    setRespuestas((prev) => ({ ...prev, [PREGUNTAS[paso].id]: slug }));
   };
+  const reiniciar = () => { setRespuestas({}); ir(0); };
 
-  const reiniciar = () => { setPaso('interes'); setInteres(''); setFortaleza(''); setArea(''); };
+  const pregunta = PREGUNTAS[paso];
+  const resultado = paso === PREGUNTAS.length ? resultadoVocacion[respuestas.area] : null;
+  const nombreDe = (p) => p.opciones.find((o) => o.slug === respuestas[p.id])?.nombre;
 
   return (
-    <>
-      <SiteHeader />
-      <main className="min-h-screen bg-edvanta-bg">
-        {/* Héroe D: el propio test dibujado como recorrido. */}
-        <HeroRuta
-          breadcrumb={(
-            <Link to="/carreras" className="mb-8 inline-flex items-center gap-2 text-sm font-bold text-edvanta-muted transition hover:text-edvanta-blue">
-              <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Volver a Carreras
-            </Link>
-          )}
-          eyebrow="Orientación vocacional"
-          title="Descubre tu mejor encaje en la industria farmacéutica"
-          highlight="tu mejor encaje"
-          lead="Responde 3 preguntas cortas y obtén una recomendación personalizada con carreras, formación y primer paso."
-          actions={<Btn href="#test" size="lg" iconRight={ArrowRight}>Empezar el test</Btn>}
-          steps={[
-            { icon: Heart, title: 'Interés', desc: 'Lo que te gusta hacer' },
-            { icon: Sparkles, title: 'Fortaleza', desc: 'En qué eres bueno' },
-            { icon: Compass, title: 'Área', desc: 'Dónde quieres trabajar' },
-            { icon: Target, title: 'Resultado', desc: 'Carreras y primer paso' },
-          ]}
+    <Pagina>
+      <Pg>
+        <HeroeSimple
+          migas={[{ label: 'Carreras', to: '/carreras' }, { label: 'Orientación vocacional' }]}
+          src="/img/empleo/areas-quimico-farmaceutico.webp"
+          ancho={1440}
+          alto={810}
+          foco="22% center"
+          alt="Química farmacéutica con una tableta en la mano, pensativa, junto a imágenes de una planta, un laboratorio y una farmacia"
+          icono={Compass}
+          etiqueta="Orientación vocacional"
+          talla="sm"
+          titulo={<Dos a="Descubre tu mejor encaje" b="en la industria farmacéutica" />}
+          lead="Responde tres preguntas cortas. Al final ves carreras, formación y un primer paso para empezar."
+          acciones={<Boton href="#test">Empezar el test</Boton>}
+          puntos={[{ icono: ListChecks, texto: '3 preguntas' }, { icono: UserX, texto: 'Sin crear cuenta' }]}
         />
 
-        <section id="test" className="mx-auto max-w-5xl scroll-mt-28 px-4 py-12 sm:px-6 lg:px-8">
-          <Progreso paso={paso} />
+        <section id="test" className="s2 ca-corta">
+          <div className="wrap ca-test">
+            <ol className="ca-prog" aria-label="Avance del test">
+              {[...PREGUNTAS.map((p) => p.corto), 'Resultado'].map((t, i) => (
+                <li key={t} className={i < paso ? 'ya' : undefined} aria-current={i === paso ? 'step' : undefined}>{t}</li>
+              ))}
+            </ol>
 
-          {paso === 'interes' && (
-            <div className="rounded-2xl border border-edvanta-border bg-white p-6 shadow-sm sm:p-8">
-              <h2 className="text-2xl font-bold text-edvanta-deep">1. ¿Qué te gusta hacer?</h2>
-              <p className="mt-2 text-sm text-edvanta-muted">Elige la actividad que más te conecta con tu trabajo del día a día.</p>
-              <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {intereses.map(item => (
-                  <OpcionCandidato
-                    key={item.slug}
-                    activo={interes === item.slug}
-                    onClick={() => setInteres(item.slug)}
-                    titulo={item.nombre}
-                    descripcion={item.descripcion}
-                  />
-                ))}
+            {pregunta && (
+              <div>
+                <div className="ca-tit">
+                  <h2 ref={titulo} tabIndex={-1}>{pregunta.titulo}</h2>
+                  <p>{pregunta.desc}</p>
+                </div>
+                <div className="ca-ops" role="group" aria-label={pregunta.titulo}>
+                  {pregunta.opciones.map((o) => (
+                    <button key={o.slug} type="button" aria-pressed={respuestas[pregunta.id] === o.slug} onClick={() => elegir(o.slug)}>
+                      <span className="ca-op"><b>{o.nombre}</b><span>{o.descripcion}</span></span>
+                    </button>
+                  ))}
+                </div>
+                <div className="act">
+                  <Boton disabled={!respuestas[pregunta.id]} onClick={() => ir(paso + 1)}>
+                    {paso === PREGUNTAS.length - 1 ? 'Ver mi resultado' : 'Continuar'}
+                  </Boton>
+                  {paso > 0 && <button type="button" className="ca-bc" onClick={() => ir(paso - 1)}>Atrás</button>}
+                </div>
               </div>
-              <button
-                type="button"
-                onClick={avanzar}
-                disabled={!interes}
-                className="ed-btn ed-btn--primary mt-7"
-              >
-                Continuar <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </button>
-            </div>
-          )}
+            )}
 
-          {paso === 'fortaleza' && (
-            <div className="animate-fade-in rounded-2xl border border-edvanta-border bg-white p-6 shadow-sm sm:p-8">
-              <h2 className="text-2xl font-bold text-edvanta-deep">¿Cuál es tu mayor fortaleza?</h2>
-              <p className="mt-2 text-sm text-edvanta-muted">Reconocerla te ayuda a elegir un rol donde brilles.</p>
-              <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {fortalezas.map(item => (
-                  <OpcionCandidato
-                    key={item.slug}
-                    activo={fortaleza === item.slug}
-                    onClick={() => setFortaleza(item.slug)}
-                    titulo={item.nombre}
-                    descripcion={item.descripcion}
-                  />
-                ))}
-              </div>
-              <div className="mt-7 flex gap-3">
-                <button type="button" onClick={() => setPaso('interes')} className="inline-flex min-h-12 items-center gap-2 rounded-lg border border-edvanta-border bg-white px-5 text-sm font-bold text-edvanta-muted hover:bg-edvanta-bg">
-                  <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Atrás
-                </button>
-                <button
-                  type="button"
-                  onClick={avanzar}
-                  disabled={!fortaleza}
-                  className="ed-btn ed-btn--primary flex-1"
-                >
-                  Continuar
-                </button>
-              </div>
-            </div>
-          )}
-
-          {paso === 'area' && (
-            <div className="animate-fade-in rounded-2xl border border-edvanta-border bg-white p-6 shadow-sm sm:p-8">
-              <h2 className="text-2xl font-bold text-edvanta-deep">¿En qué entorno prefieres trabajar?</h2>
-              <p className="mt-2 text-sm text-edvanta-muted">Esto define el tipo de equipo y de resultados con los que convivirás.</p>
-              <div className="mt-6 grid gap-3 sm:grid-cols-2">
-                {areas.map(item => (
-                  <OpcionCandidato
-                    key={item.slug}
-                    activo={area === item.slug}
-                    onClick={() => setArea(item.slug)}
-                    titulo={item.nombre}
-                    descripcion={item.descripcion}
-                  />
-                ))}
-              </div>
-              <div className="mt-7 flex gap-3">
-                <button type="button" onClick={() => setPaso('fortaleza')} className="inline-flex min-h-12 items-center gap-2 rounded-lg border border-edvanta-border bg-white px-5 text-sm font-bold text-edvanta-muted hover:bg-edvanta-bg">
-                  <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Atrás
-                </button>
-                <button
-                  type="button"
-                  onClick={avanzar}
-                  disabled={!area}
-                  className="ed-btn ed-btn--primary flex-1"
-                >
-                  Ver mi resultado
-                </button>
-              </div>
-            </div>
-          )}
-
-          {paso === 'resultado' && resultado && (
-            <div className="animate-fade-in overflow-hidden rounded-2xl border border-teal-200 bg-white shadow-lg">
-              <div className="bg-gradient-to-br from-edvanta-teal to-edvanta-tealdark p-6 text-white sm:p-8">
-                <Sparkles className="h-8 w-8" aria-hidden="true" />
-                <h2 className="mt-3 text-2xl font-bold sm:text-3xl">{resultado.titulo}</h2>
-                <p className="mt-2 text-sm text-teal-100">{resultado.texto}</p>
-              </div>
-              <div className="p-6 sm:p-8">
-                <div>
-                  <p className="text-xs font-bold uppercase tracking-wide text-edvanta-tealdark">Carreras recomendadas</p>
-                  <div className="mt-3 flex flex-wrap gap-2">
-                    {resultado.carreras.map(slug => (
-                      <Link key={slug} to={`/carreras/${slug}`} className="rounded-full border border-teal-200 bg-edvanta-mint px-4 py-1.5 text-sm font-bold text-edvanta-tealdark transition hover:bg-teal-100">
-                        Ver carrera
-                      </Link>
-                    ))}
+            {resultado && (
+              <div>
+                <div className="ca-tit">
+                  <h2 ref={titulo} tabIndex={-1}>{resultado.titulo}</h2>
+                  <p>{resultado.texto}</p>
+                </div>
+                <p className="ca-pie">Elegiste: {PREGUNTAS.map(nombreDe).filter(Boolean).join(' · ')}.</p>
+                <div className="ca-sub">
+                  <h3>Carreras que conviene mirar</h3>
+                  <Filas nivel="h4" items={resultado.carreras.map((slug) => ({ to: `/carreras/${slug}`, titulo: CARRERAS[slug] || slug }))} />
+                </div>
+                <div className="ca-dos ca-sub">
+                  <div>
+                    <h3>Formación que te sirve</h3>
+                    <Lista items={resultado.formacion} />
+                  </div>
+                  <div className="ca-caja ca-caja--teal">
+                    <h3><Target className="i" aria-hidden="true" />Tu primer paso</h3>
+                    <p>{resultado.primerPaso}</p>
                   </div>
                 </div>
-                <div className="mt-6">
-                  <p className="text-xs font-bold uppercase tracking-wide text-edvanta-tealdark">Formación recomendada</p>
-                  <ul className="mt-3 space-y-2">
-                    {resultado.formacion.map(item => (
-                      <li key={item} className="flex items-start gap-2 text-sm text-edvanta-muted">
-                        <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-500" aria-hidden="true" />{item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="mt-6 rounded-xl border border-amber-200 bg-amber-50 p-4">
-                  <p className="text-xs font-bold uppercase text-edvanta-blue">Tu primer paso</p>
-                  <p className="mt-1 text-sm leading-6 text-amber-900">{resultado.primerPaso}</p>
-                </div>
-                <div className="mt-8 flex flex-wrap gap-3">
-                  <button type="button" onClick={reiniciar} className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-edvanta-border bg-white px-5 text-sm font-bold text-edvanta-muted hover:bg-edvanta-bg">
-                    <RefreshCw className="h-4 w-4" aria-hidden="true" /> Volver a empezar
-                  </button>
-                  <Link to="/carreras" className="ed-btn ed-btn--primary">
-                    Explorar el centro profesional <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
+                <div className="act">
+                  <Boton to="/carreras#formacion">Ver programas de formación</Boton>
+                  <button type="button" className="ca-bc" onClick={reiniciar}>Volver a empezar<ArrowRight className="i" aria-hidden="true" /></button>
                 </div>
               </div>
-            </div>
-          )}
+            )}
+          </div>
         </section>
-      </main>
-      <SiteFooter />
-    </>
+      </Pg>
+    </Pagina>
   );
 }
-

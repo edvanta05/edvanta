@@ -66,8 +66,8 @@ const ENFERMEDADES_BASE = [
       { step: 1, title: 'Comprende tu diagnóstico', desc: 'Aprende qué es el hipotiroidismo, por qué ocurre y cómo afecta tu cuerpo.', link: '/enfermedades/hipotiroidismo#introduccion' },
       { step: 2, title: 'Aprende a usar correctamente tus medicamentos', desc: 'Domina la forma correcta de tomar levotiroxina: horarios, ayuno e interacciones.', link: '/articulos/como-tomar-levotiroxina-correctamente' },
       { step: 3, title: 'Revisa alimentación, suplementos e interacciones', desc: 'Identifica qué alimentos, bebidas y suplementos debes separar de tu medicamento.', link: '/articulos/alimentos-suplementos-levotiroxina' },
-      { step: 4, title: 'Lleva un seguimiento de síntomas y resultados', desc: 'Aprende a leer tus exámenes de laboratorio y a registrar tus síntomas.', link: '/feliz-sin-tiroides#fst-ebooks' },
-      { step: 5, title: 'Utiliza una guía práctica para organizar tu autocuidado', desc: 'Descarga herramientas que te ayuden a aplicar todo lo aprendido en tu día a día.', link: '/feliz-sin-tiroides#fst-ebooks' },
+      { step: 4, title: 'Lleva un seguimiento de síntomas y resultados', desc: 'Aprende a leer tus exámenes de laboratorio y a registrar tus síntomas.', link: '/feliz-sin-tiroides#ebooks' },
+      { step: 5, title: 'Utiliza una guía práctica para organizar tu autocuidado', desc: 'Descarga herramientas que te ayuden a aplicar todo lo aprendido en tu día a día.', link: '/feliz-sin-tiroides#ebooks' },
     ],
     faqs: [
       { q: '¿El hipotiroidismo tiene cura?', a: 'En la mayoría de los casos, el hipotiroidismo es una condición crónica que requiere tratamiento de por vida. La excepción son algunos casos de hipotiroidismo transitorio (postparto, por medicamentos). El tratamiento con levotiroxina no cura la condición, pero reemplaza la hormona que tu cuerpo no produce, permitiéndote llevar una vida normal.' },
@@ -137,9 +137,9 @@ const ENFERMEDADES_BASE = [
     learningPath: [
       { step: 1, title: 'Comprende tu diagnóstico', desc: 'Aprende qué es el hipertiroidismo, sus causas y cómo afecta tu cuerpo.', link: '/enfermedades/hipertiroidismo#introduccion' },
       { step: 2, title: 'Conoce tus opciones de tratamiento', desc: 'Entiende los medicamentos antitiroideos, el yodo radiactivo y la cirugía.', link: '/articulos' },
-      { step: 3, title: 'Aprende a cuidar tu alimentación', desc: 'Descubre qué alimentos pueden ayudar a tu bienestar durante el tratamiento.', link: '/feliz-sin-tiroides#fst-ebooks' },
-      { step: 4, title: 'Maneja tus emociones', desc: 'El hipertiroidismo afecta el ánimo. Aprende estrategias para manejarlo.', link: '/feliz-sin-tiroides#fst-ebooks' },
-      { step: 5, title: 'Prepárate para la vida después del tratamiento', desc: 'Si recibes yodo o cirugía, aprende cómo será tu vida con levotiroxina.', link: '/feliz-sin-tiroides#fst-ebooks' },
+      { step: 3, title: 'Aprende a cuidar tu alimentación', desc: 'Descubre qué alimentos pueden ayudar a tu bienestar durante el tratamiento.', link: '/feliz-sin-tiroides#ebooks' },
+      { step: 4, title: 'Maneja tus emociones', desc: 'El hipertiroidismo afecta el ánimo. Aprende estrategias para manejarlo.', link: '/feliz-sin-tiroides#ebooks' },
+      { step: 5, title: 'Prepárate para la vida después del tratamiento', desc: 'Si recibes yodo o cirugía, aprende cómo será tu vida con levotiroxina.', link: '/feliz-sin-tiroides#ebooks' },
     ],
     faqs: [
       { q: '¿El hipertiroidismo se cura?', a: 'Depende de la causa. Algunas tiroiditis son transitorias. La enfermedad de Graves puede entrar en remisión con antitiroideos, pero muchas personas requieren tratamiento definitivo (yodo o cirugía). Después del tratamiento definitivo, la mayoría desarrolla hipotiroidismo controlable con levotiroxina.' },
@@ -198,10 +198,10 @@ const ENFERMEDADES_BASE = [
     },
     learningPath: [
       { step: 1, title: 'Comprende qué es la autoinmunidad tiroidea', desc: 'Aprende por qué tu sistema inmune ataca tu tiroides y qué significa realmente.', link: '/enfermedades/hashimoto#introduccion' },
-      { step: 2, title: 'Aprende a leer tus análisis', desc: 'TSH, T4 libre, anti-TPO, anti-Tg: qué significa cada valor.', link: '/feliz-sin-tiroides#fst-ebooks' },
-      { step: 3, title: 'Adopta una alimentación que te apoye', desc: 'Conoce los alimentos que favorecen un ambiente antiinflamatorio.', link: '/feliz-sin-tiroides#fst-ebooks' },
-      { step: 4, title: 'Maneja el estrés y las emociones', desc: 'El estrés crónico puede influir en la autoinmunidad. Aprende a gestionarlo.', link: '/feliz-sin-tiroides#fst-ebooks' },
-      { step: 5, title: 'Organiza tu tratamiento y seguimiento', desc: 'Herramientas prácticas para no olvidar tu medicación ni tus controles.', link: '/feliz-sin-tiroides#fst-ebooks' },
+      { step: 2, title: 'Aprende a leer tus análisis', desc: 'TSH, T4 libre, anti-TPO, anti-Tg: qué significa cada valor.', link: '/feliz-sin-tiroides#ebooks' },
+      { step: 3, title: 'Adopta una alimentación que te apoye', desc: 'Conoce los alimentos que favorecen un ambiente antiinflamatorio.', link: '/feliz-sin-tiroides#ebooks' },
+      { step: 4, title: 'Maneja el estrés y las emociones', desc: 'El estrés crónico puede influir en la autoinmunidad. Aprende a gestionarlo.', link: '/feliz-sin-tiroides#ebooks' },
+      { step: 5, title: 'Organiza tu tratamiento y seguimiento', desc: 'Herramientas prácticas para no olvidar tu medicación ni tus controles.', link: '/feliz-sin-tiroides#ebooks' },
     ],
     faqs: [
       { q: '¿Se puede revertir la tiroiditis de Hashimoto?', a: 'Actualmente no existe un tratamiento médico aprobado que revierta el proceso autoinmune. El objetivo del tratamiento es corregir el hipotiroidismo resultante con levotiroxina. La investigación sobre terapias inmunomoduladoras continúa, pero ninguna ha demostrado eficacia y seguridad suficientes para su uso clínico rutinario.' },
@@ -265,8 +265,8 @@ const ENFERMEDADES_BASE = [
       { step: 1, title: 'Entiende qué es un nódulo tiroideo', desc: 'Aprende por qué se forman y qué tipos existen.', link: '/enfermedades/nodulos-tiroideos#introduccion' },
       { step: 2, title: 'Aprende a leer tu ecografía', desc: 'Comprende el sistema TI-RADS y qué significa cada puntaje.', link: '/articulos' },
       { step: 3, title: 'Conoce el proceso de la biopsia', desc: 'Qué esperar de una punción con aguja fina (PAAF) y cómo interpretar el resultado.', link: '/articulos' },
-      { step: 4, title: 'Organiza tu seguimiento', desc: 'Cada cuánto controlarte y qué signos vigilar.', link: '/feliz-sin-tiroides#fst-ebooks' },
-      { step: 5, title: 'Toma decisiones informadas', desc: 'Si necesitas cirugía, aprende qué esperar y cómo prepararte.', link: '/feliz-sin-tiroides#fst-ebooks' },
+      { step: 4, title: 'Organiza tu seguimiento', desc: 'Cada cuánto controlarte y qué signos vigilar.', link: '/feliz-sin-tiroides#ebooks' },
+      { step: 5, title: 'Toma decisiones informadas', desc: 'Si necesitas cirugía, aprende qué esperar y cómo prepararte.', link: '/feliz-sin-tiroides#ebooks' },
     ],
     faqs: [
       { q: '¿Un nódulo significa cáncer?', a: 'No. Más del 90% de los nódulos tiroideos son benignos. La ecografía y, si es necesaria, la biopsia permiten determinar la naturaleza del nódulo con alta precisión.' },
@@ -326,10 +326,10 @@ const ENFERMEDADES_BASE = [
     },
     learningPath: [
       { step: 1, title: 'Comprende tu diagnóstico', desc: 'Aprende sobre el tipo de cáncer que tienes y qué significa.', link: '/enfermedades/cancer-de-tiroides#introduccion' },
-      { step: 2, title: 'Prepárate para la cirugía', desc: 'Qué esperar de una tiroidectomía y cómo prepararte física y emocionalmente.', link: '/feliz-sin-tiroides#fst-ebooks' },
-      { step: 3, title: 'Entiende la yodoterapia', desc: 'Si necesitas I-131, aprende el proceso, los cuidados y las precauciones.', link: '/feliz-sin-tiroides#fst-ebooks' },
-      { step: 4, title: 'Aprende a vivir sin tiroides', desc: 'Todo sobre la levotiroxina, el seguimiento y la calidad de vida después del tratamiento.', link: '/feliz-sin-tiroides#fst-ebooks' },
-      { step: 5, title: 'Cuida tu bienestar integral', desc: 'Alimentación, ejercicio, manejo emocional y retorno a la vida cotidiana.', link: '/feliz-sin-tiroides#fst-ebooks' },
+      { step: 2, title: 'Prepárate para la cirugía', desc: 'Qué esperar de una tiroidectomía y cómo prepararte física y emocionalmente.', link: '/feliz-sin-tiroides#ebooks' },
+      { step: 3, title: 'Entiende la yodoterapia', desc: 'Si necesitas I-131, aprende el proceso, los cuidados y las precauciones.', link: '/feliz-sin-tiroides#ebooks' },
+      { step: 4, title: 'Aprende a vivir sin tiroides', desc: 'Todo sobre la levotiroxina, el seguimiento y la calidad de vida después del tratamiento.', link: '/feliz-sin-tiroides#ebooks' },
+      { step: 5, title: 'Cuida tu bienestar integral', desc: 'Alimentación, ejercicio, manejo emocional y retorno a la vida cotidiana.', link: '/feliz-sin-tiroides#ebooks' },
     ],
     faqs: [
       { q: '¿El cáncer de tiroides es curable?', a: 'Los tipos más frecuentes (papilar y folicular) tienen tasas de curación superiores al 95% cuando se detectan temprano y se tratan adecuadamente. El seguimiento de por vida es necesario para detectar recurrencias, que pueden ocurrir años después.' },
@@ -391,8 +391,8 @@ const ENFERMEDADES_BASE = [
       { step: 1, title: 'Comprende tu nueva realidad', desc: 'Qué significa vivir sin tiroides y qué esperar en las primeras semanas.', link: '/enfermedades/vivir-sin-tiroides#introduccion' },
       { step: 2, title: 'Domina tu medicación', desc: 'Aprende a tomar la levotiroxina de forma óptima y a reconocer señales de dosis inadecuada.', link: '/articulos/como-tomar-levotiroxina-correctamente' },
       { step: 3, title: 'Organiza tu alimentación', desc: 'Qué comer, qué evitar y cómo separar alimentos y suplementos de tu medicamento.', link: '/articulos/alimentos-suplementos-levotiroxina' },
-      { step: 4, title: 'Aprende a leer tus análisis', desc: 'TSH, T4 libre, tiroglobulina: qué significan y cuándo preocuparte.', link: '/feliz-sin-tiroides#fst-ebooks' },
-      { step: 5, title: 'Recupera tu energía y bienestar', desc: 'Estrategias para manejar la fatiga, el peso y las emociones.', link: '/feliz-sin-tiroides#fst-ebooks' },
+      { step: 4, title: 'Aprende a leer tus análisis', desc: 'TSH, T4 libre, tiroglobulina: qué significan y cuándo preocuparte.', link: '/feliz-sin-tiroides#ebooks' },
+      { step: 5, title: 'Recupera tu energía y bienestar', desc: 'Estrategias para manejar la fatiga, el peso y las emociones.', link: '/feliz-sin-tiroides#ebooks' },
     ],
     faqs: [
       { q: '¿Podré hacer ejercicio sin tiroides?', a: 'Sí. Una vez que tu dosis de levotiroxina esté estable y te sientas bien, puedes retomar el ejercicio progresivamente. El ejercicio regular ayuda a mantener un peso saludable, mejorar el ánimo y reducir la fatiga.' },
@@ -457,10 +457,10 @@ const ENFERMEDADES_BASE = [
     },
     learningPath: [
       { step: 1, title: 'Comprende tu metabolismo', desc: 'Aprende cómo se relacionan tu tiroides, tu insulina y tu energía.', link: '/enfermedades/salud-metabolica#introduccion' },
-      { step: 2, title: 'Aprende a leer tus análisis metabólicos', desc: 'Glucemia, insulina, HOMA-IR, HbA1c, perfil lipídico: qué significan.', link: '/feliz-sin-tiroides#fst-ebooks' },
-      { step: 3, title: 'Adopta una alimentación que apoye tu metabolismo', desc: 'Alimentos que mejoran la sensibilidad a la insulina y reducen la inflamación.', link: '/feliz-sin-tiroides#fst-ebooks' },
+      { step: 2, title: 'Aprende a leer tus análisis metabólicos', desc: 'Glucemia, insulina, HOMA-IR, HbA1c, perfil lipídico: qué significan.', link: '/feliz-sin-tiroides#ebooks' },
+      { step: 3, title: 'Adopta una alimentación que apoye tu metabolismo', desc: 'Alimentos que mejoran la sensibilidad a la insulina y reducen la inflamación.', link: '/feliz-sin-tiroides#ebooks' },
       { step: 4, title: 'Incorpora movimiento a tu ritmo', desc: 'Ejercicio de fuerza, caminatas y actividad diaria: qué funciona y por qué.', link: '/articulos' },
-      { step: 5, title: 'Organiza tu plan integral', desc: 'Herramientas para integrar alimentación, movimiento, sueño y manejo del estrés.', link: '/feliz-sin-tiroides#fst-ebooks' },
+      { step: 5, title: 'Organiza tu plan integral', desc: 'Herramientas para integrar alimentación, movimiento, sueño y manejo del estrés.', link: '/feliz-sin-tiroides#ebooks' },
     ],
     faqs: [
       { q: '¿Tener hipotiroidismo significa que tendré resistencia a la insulina?', a: 'No necesariamente, pero el hipotiroidismo no controlado aumenta el riesgo. La buena noticia es que al optimizar tu TSH, tu sensibilidad a la insulina suele mejorar.' },
@@ -525,7 +525,7 @@ const ENFERMEDADES_BASE = [
       { step: 2, title: 'Identifica alimentos y bebidas que interfieren', desc: 'Café, leche, soya, fibra: qué separar y cuánto tiempo.', link: '/articulos/alimentos-suplementos-levotiroxina' },
       { step: 3, title: 'Conoce las presentaciones disponibles', desc: 'Tabletas, cápsulas blandas, solución oral: diferencias y cuándo considerar un cambio.', link: '/articulos' },
       { step: 4, title: 'Organiza tus suplementos', desc: 'Calcio, hierro, magnesio, zinc: cómo separarlos de tu levotiroxina.', link: '/articulos' },
-      { step: 5, title: 'Lleva un control de tu tratamiento', desc: 'Registra tu dosis, tus síntomas y tus resultados de laboratorio.', link: '/feliz-sin-tiroides#fst-ebooks' },
+      { step: 5, title: 'Lleva un control de tu tratamiento', desc: 'Registra tu dosis, tus síntomas y tus resultados de laboratorio.', link: '/feliz-sin-tiroides#ebooks' },
     ],
     faqs: [
       { q: '¿Por qué debo tomar la levotiroxina en ayunas?', a: 'Los alimentos, especialmente la fibra, el calcio y el hierro, reducen la absorción de levotiroxina. En ayunas, con agua, la absorción es máxima y más predecible. Si la tomas con el desayuno, puedes estar absorbiendo solo el 60-70% de la dosis.' },
@@ -587,10 +587,10 @@ const ENFERMEDADES_BASE = [
     },
     learningPath: [
       { step: 1, title: 'Separa los mitos de la evidencia', desc: 'Qué dice realmente la ciencia sobre la alimentación y la tiroides.', link: '/enfermedades/nutricion-tiroidea#introduccion' },
-      { step: 2, title: 'Aprende a comer con hipotiroidismo', desc: 'Guía práctica de alimentación cuando tu tiroides funciona de menos.', link: '/feliz-sin-tiroides#fst-ebooks' },
-      { step: 3, title: 'Adopta un patrón antiinflamatorio', desc: 'Alimentos que ayudan a reducir la inflamación y apoyan tu bienestar.', link: '/feliz-sin-tiroides#fst-ebooks' },
+      { step: 2, title: 'Aprende a comer con hipotiroidismo', desc: 'Guía práctica de alimentación cuando tu tiroides funciona de menos.', link: '/feliz-sin-tiroides#ebooks' },
+      { step: 3, title: 'Adopta un patrón antiinflamatorio', desc: 'Alimentos que ayudan a reducir la inflamación y apoyan tu bienestar.', link: '/feliz-sin-tiroides#ebooks' },
       { step: 4, title: 'Organiza tus comidas con tu medicación', desc: 'Cómo separar alimentos, suplementos y levotiroxina en tu rutina diaria.', link: '/articulos/alimentos-suplementos-levotiroxina' },
-      { step: 5, title: 'Explora recetas compatibles', desc: 'Desayunos, jugos funcionales y recetas pensadas para ti.', link: '/feliz-sin-tiroides#fst-ebooks' },
+      { step: 5, title: 'Explora recetas compatibles', desc: 'Desayunos, jugos funcionales y recetas pensadas para ti.', link: '/feliz-sin-tiroides#ebooks' },
     ],
     faqs: [
       { q: '¿Debo eliminar el gluten si tengo enfermedad tiroidea?', a: 'No, a menos que tengas enfermedad celíaca o sensibilidad al gluten no celíaca diagnosticada. Existe una asociación entre enfermedad tiroidea autoinmune y celiaquía, por lo que si tienes síntomas digestivos, consulta a tu médico. Pero eliminar el gluten "por si acaso" no tiene respaldo científico para la mayoría de las personas.' },

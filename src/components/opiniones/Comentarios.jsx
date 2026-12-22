@@ -38,7 +38,7 @@ function Avatar({ iniciales }) {
 }
 
 /** El cuadro de escribir. Guarda borrador por si el envío falla. */
-function Escribir({ sitio, placeholder, onEnviar, onCancelar, autoFoco = false, etiqueta }) {
+function Escribir({ sitio, placeholder, onEnviar, onCancelar, autoFoco = false, etiqueta, BotonEnviar = null }) {
   const [texto, setTexto] = useState(() => leerBorrador(sitio));
   const [enviando, setEnviando] = useState(false);
   const [error, setError] = useState('');
@@ -83,9 +83,11 @@ function Escribir({ sitio, placeholder, onEnviar, onCancelar, autoFoco = false, 
         className="w-full resize-y rounded-xl border border-edvanta-border bg-white p-3 text-sm leading-6 outline-none transition focus:border-edvanta-blue focus:ring-2 focus:ring-edvanta-blue/20"
       />
       <div className="flex flex-wrap items-center gap-2">
-        <Btn type="submit" size="sm" disabled={!texto.trim() || enviando}>
-          {enviando ? 'Publicando…' : 'Publicar'}
-        </Btn>
+        {BotonEnviar ? <BotonEnviar disabled={!texto.trim() || enviando} enviando={enviando} /> : (
+          <Btn type="submit" size="sm" disabled={!texto.trim() || enviando}>
+            {enviando ? 'Publicando…' : 'Publicar'}
+          </Btn>
+        )}
         {onCancelar && (
           <Btn type="button" size="sm" variant="ghost" onClick={onCancelar}>Cancelar</Btn>
         )}
@@ -222,6 +224,9 @@ function Comentario({ c, donde, puedo, onResponder, onEditar, onBorrar, onReport
 export default function Comentarios({
   donde, titulo, descripcion, sitio, puedo, invitacion,
   cargar, publicar, editar, borrar, reportar,
+  // La clase (diseño de diciembre de 2026) usa un h2 y su propio botón.
+  Titulo = null, placeholder = 'Escribe tu pregunta o comentario…', BotonEnviar = null,
+  vacio = 'Todavía no hay preguntas. Si algo no te queda claro, pregúntalo: a quien venga detrás probablemente le sirva la respuesta.',
 }) {
   const [datos, setDatos] = useState(null);
   const [cargando, setCargando] = useState(true);
@@ -247,15 +252,20 @@ export default function Comentarios({
 
   return (
     <div>
-      <h3 className="font-display text-xl font-extrabold text-edvanta-deep">{titulo}</h3>
-      {descripcion && <p className="mt-1 text-sm leading-6 text-edvanta-muted">{descripcion}</p>}
+      {Titulo ? <Titulo /> : (
+        <>
+          <h3 className="font-display text-xl font-extrabold text-edvanta-deep">{titulo}</h3>
+          {descripcion && <p className="mt-1 text-sm leading-6 text-edvanta-muted">{descripcion}</p>}
+        </>
+      )}
 
       {puedo.comentar ? (
         <div className="mt-5">
           <Escribir
             sitio={sitio}
             etiqueta={titulo}
-            placeholder="Escribe tu pregunta o comentario…"
+            placeholder={placeholder}
+            BotonEnviar={BotonEnviar}
             onEnviar={(t) => tras(() => publicar(t, null))}
           />
         </div>
@@ -275,8 +285,7 @@ export default function Comentarios({
 
       {datos && !datos.comentarios.length && !fallo && (
         <p className="mt-6 text-sm text-edvanta-muted">
-          Todavía no hay preguntas. Si algo no te queda claro, pregúntalo: a quien venga detrás
-          probablemente le sirva la respuesta.
+          {vacio}
         </p>
       )}
 

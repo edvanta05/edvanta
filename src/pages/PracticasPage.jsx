@@ -1,11 +1,24 @@
+/**
+ * ============================================================
+ *  /practicas-profesionales-farmaceuticas — Guía de prácticas
+ * ============================================================
+ */
+
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, BadgeCheck, CheckCircle2, ClipboardList, FileText, FlaskConical } from 'lucide-react';
-import SiteHeader from '../components/edvanta/SiteHeader';
-import SiteFooter from '../components/edvanta/SiteFooter';
-import { ImageSlot } from '../components/edvanta/ui';
+import { Check, Copy, FileText, FlaskConical, Mail } from 'lucide-react';
+import { Boton, CajaFormulario, Titulo } from '../components/edvanta/instituciones';
+import { Cierre, Dos, Encabezado, Filas, HeroeSimple, Lista, Numerada, Pagina, Pg } from '../components/edvanta/carrera';
 import { updatePageSeo } from '../utils/seo';
 import { guiaPracticas, pasantiasOficiales } from '../data/careerHub';
+
+const HOJA_DE_PRACTICA = [
+  'Resumen de 2 líneas: programa, semestre y área de interés',
+  'Laboratorios, talleres y proyectos de la universidad',
+  'Habilidades de herramientas (Excel, Power BI, paquete Office)',
+  'Disponibilidad: horario, días y duración de la práctica',
+  'Idiomas y certificaciones vigentes',
+];
 
 const CORREO_PRACTICAS = `Asunto: Solicitud de práctica profesional — {NOMBRE}
 
@@ -69,127 +82,112 @@ export default function PracticasPage() {
   };
 
   return (
-    <>
-      <SiteHeader />
-      <main className="min-h-screen bg-edvanta-bg">
-        <section className="bg-edvanta-deep py-14 lg:py-16">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <Link to="/carreras" className="inline-flex items-center gap-2 text-sm font-bold text-white/80 transition hover:text-white">
-              <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Volver a Carreras
-            </Link>
-            <div className="mt-6 flex max-w-3xl items-start gap-4">
-              <span className="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white/15 text-white backdrop-blur">
-                <FlaskConical className="h-7 w-7" aria-hidden="true" />
-              </span>
-              <div>
-                <p className="text-sm font-bold uppercase tracking-wide text-edvanta-light">Prácticas profesionales</p>
-                <h1 className="mt-2 text-4xl font-bold leading-tight text-white sm:text-5xl">¿Cómo prepararte para tus prácticas?</h1>
-                <p className="mt-4 max-w-2xl text-lg leading-8 text-edvanta-light">
-                  Una guía completa: qué perfil elegir, cómo armar tu hoja de vida de práctica y cómo escribir un correo que te abra la puerta.
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
+    <Pagina>
+      <Pg>
+        <HeroeSimple
+          migas={[{ label: 'Carreras', to: '/carreras' }, { label: 'Prácticas profesionales' }]}
+          src="/img/carrera/practicas-laboratorio-acompanamiento.webp"
+          ancho={1440}
+          alto={810}
+          alt="Practicante tomando notas en el laboratorio mientras una química farmacéutica la acompaña con una tableta"
+          icono={FlaskConical}
+          etiqueta="Prácticas profesionales"
+          talla="sm"
+          titulo={<Dos a="¿Cómo prepararte" b="para tus prácticas?" />}
+          lead="Elige el perfil que va contigo, arma tu hoja de vida de práctica y escribe el correo para pedirla."
+          acciones={(
+            <>
+              <Boton href="#guia">Ver la guía</Boton>
+              <Boton tono="s" href="#correo">Escribir mi correo</Boton>
+            </>
+          )}
+          puntos={[
+            { icono: FileText, texto: `${guiaPracticas.length} pasos` },
+            { icono: Mail, texto: 'Correo listo para copiar' },
+          ]}
+        />
 
-        {/* Espacio reservado para la imagen de esta landing */}
-        <div className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 lg:px-8">
-          <ImageSlot
-            ratio="wide"
-            src="/img/carrera/practicas-laboratorio-acompanamiento.webp"
-            alt="Practicante tomando notas en el laboratorio mientras una química farmacéutica la acompaña con una tableta"
-          />
-        </div>
-
-        <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-          <h2 className="text-2xl font-bold text-edvanta-deep sm:text-3xl">Guía paso a paso</h2>
-          <div className="mt-7 grid gap-4 md:grid-cols-3">
-            {guiaPracticas.map(g => (
-              <div key={g.titulo} className="rounded-xl border border-edvanta-border bg-white p-6 shadow-sm">
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-edvanta-light text-edvanta-blue"><ClipboardList className="h-5 w-5" aria-hidden="true" /></span>
-                <h3 className="mt-4 text-lg font-bold text-edvanta-deep">{g.titulo}</h3>
-                <ol className="mt-3 space-y-2">
-                  {g.pasos.map(p => <li key={p} className="flex items-start gap-2 text-sm leading-6 text-edvanta-muted"><span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-edvanta-blue" aria-hidden="true" />{p}</li>)}
-                </ol>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <section className="border-y border-edvanta-border bg-white">
-          <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-            <p className="text-sm font-bold uppercase tracking-wide text-edvanta-blue">Elige tu perfil</p>
-            <h2 className="mt-1 text-2xl font-bold text-edvanta-deep sm:text-3xl">Qué perfiles elegir para desarrollar tu carrera farmacéutica</h2>
-            <div className="mt-7 grid gap-4 md:grid-cols-2">
-              {PERFILES_PRACTICAS.map(p => (
-                <div key={p.titulo} className="rounded-xl border border-edvanta-border bg-edvanta-bg p-5 transition hover:border-edvanta-border">
-                  <h3 className="text-lg font-bold text-edvanta-deep">{p.titulo}</h3>
-                  <p className="mt-1 text-sm font-semibold text-edvanta-blue">{p.ideal}</p>
-                  <p className="mt-3 text-sm text-edvanta-muted"><span className="font-bold text-edvanta-muted">En qué trabajarás:</span> {p.areas}</p>
-                  <p className="mt-1 text-sm text-edvanta-muted"><span className="font-bold text-edvanta-muted">Dónde:</span> {p.empresas}</p>
+        <section id="guia" className="s2 ca-corta">
+          <div className="wrap">
+            <Encabezado titulo="Guía paso a paso" />
+            <div className="ca-tres">
+              {guiaPracticas.map((g) => (
+                <div key={g.titulo}>
+                  <h3>{g.titulo}</h3>
+                  <Lista items={g.pasos} />
                 </div>
               ))}
             </div>
           </div>
         </section>
 
-        <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-          <div className="grid gap-8 lg:grid-cols-2">
-            <div>
-              <p className="text-xs font-bold uppercase tracking-wide text-edvanta-blue">Hoja de vida para prácticas</p>
-              <h2 className="mt-1 text-2xl font-bold text-edvanta-deep sm:text-3xl">HV de vida para aplicar a prácticas profesionales</h2>
-              <p className="mt-3 text-sm leading-6 text-edvanta-muted">Tu HV de práctica es distinta a la laboral: debe mostrar potencial, no solo experiencia. Incluye:</p>
-              <ul className="mt-5 space-y-3">
-                {[
-                  'Resumen de 2 líneas: programa, semestre y área de interés',
-                  'Laboratorios, talleres y proyectos de la universidad',
-                  'Habilidades de herramientas (Excel, Power BI, paquete Office)',
-                  'Disponibilidad: horario, días y duración de la práctica',
-                  'Idiomas y certificaciones vigentes',
-                ].map(item => <li key={item} className="flex items-start gap-2 text-sm leading-6 text-edvanta-muted"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-edvanta-blue" aria-hidden="true" />{item}</li>)}
-              </ul>
-              <div className="mt-6 flex flex-wrap gap-3">
-                <Link to="/hoja-de-vida" className="ed-btn ed-btn--primary">
-                  <FileText className="h-4 w-4" aria-hidden="true" /> Crear mi hoja de vida
-                </Link>
-                <Link to="/empleo" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-edvanta-border bg-white px-5 text-sm font-bold text-edvanta-muted transition hover:bg-edvanta-bg">
-                  Ver plantillas de correo <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-              </div>
-            </div>
-
-            <div className="rounded-xl border border-edvanta-border bg-white p-6 shadow-sm">
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                <p className="text-sm font-bold text-edvanta-deep">Correo para solicitar práctica</p>
-                <button type="button" onClick={copiar} className="inline-flex items-center gap-1.5 rounded-lg border border-edvanta-border bg-white px-3 py-1.5 text-xs font-bold text-edvanta-muted transition hover:border-edvanta-blue/40 hover:text-edvanta-bluedark">
-                  {copiado ? 'Copiado' : 'Copiar correo'}
-                </button>
-              </div>
-              <textarea value={correo} onChange={e => setCorreo(e.target.value)} rows={16} className="mt-4 w-full rounded-lg border border-edvanta-border bg-edvanta-bg p-4 text-sm leading-6 text-edvanta-deep outline-none" aria-label="Correo de solicitud de práctica" />
-              <p className="mt-3 text-xs text-edvanta-subtle">Reemplaza los campos entre llaves y agrega una línea sobre el laboratorio o proyecto que más te gustó.</p>
-            </div>
-          </div>
-        </section>
-
-        <section className="border-t border-edvanta-border bg-white">
-          <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-            <p className="text-xs font-bold uppercase tracking-wide text-edvanta-blue">Oportunidades oficiales</p>
-            <h2 className="mt-1 text-2xl font-bold text-edvanta-deep sm:text-3xl">Pasantías y becas verificadas</h2>
-            <div className="mt-7 grid gap-4 md:grid-cols-3">
-              {pasantiasOficiales.map(p => (
-                <a key={p.nombre} href={p.url} target="_blank" rel="noopener noreferrer" className="group rounded-xl border border-edvanta-border bg-edvanta-bg p-5 transition hover:border-edvanta-border hover:bg-edvanta-light/40">
-                  <BadgeCheck className="h-6 w-6 text-edvanta-blue" aria-hidden="true" />
-                  <p className="mt-3 text-sm font-bold text-edvanta-blue">{p.tipo}</p>
-                  <h3 className="mt-1 text-base font-bold text-edvanta-deep group-hover:text-edvanta-blue">{p.nombre}</h3>
-                  <p className="mt-2 text-sm leading-6 text-edvanta-muted">{p.resumen}</p>
-                  <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-bold text-edvanta-blue">Abrir convocatoria <ArrowRight className="h-4 w-4" aria-hidden="true" /></span>
-                </a>
+        <section className="s2 ca-corta pl">
+          <div className="wrap">
+            <Encabezado titulo="Qué perfiles elegir para desarrollar tu carrera farmacéutica" />
+            <div className="ca-perf">
+              {PERFILES_PRACTICAS.map((p) => (
+                <article key={p.titulo}>
+                  <h3>{p.titulo}</h3>
+                  <p>{p.ideal}</p>
+                  <dl>
+                    <div><dt>En qué trabajarás</dt><dd>{p.areas}</dd></div>
+                    <div><dt>Dónde</dt><dd>{p.empresas}</dd></div>
+                  </dl>
+                </article>
               ))}
             </div>
           </div>
         </section>
-      </main>
-      <SiteFooter />
-    </>
+
+        <section className="s2 ca-corta">
+          <div className="wrap ca-dos">
+            <div>
+              <h2>La hoja de vida para aplicar a prácticas</h2>
+              <p>Una hoja de vida de práctica se centra en lo que estudiaste y en lo que puedes aprender. Incluye:</p>
+              <div className="act">
+                <Boton to="/hoja-de-vida">Crear mi hoja de vida</Boton>
+              </div>
+            </div>
+            <Numerada items={HOJA_DE_PRACTICA} />
+          </div>
+        </section>
+      </Pg>
+
+      <section id="correo" className="in-sec in-sec--teal">
+        <div className="in-wrap in-dcol">
+          <div>
+            <Titulo desc="Reemplaza los campos entre llaves y agrega una línea sobre el laboratorio o proyecto que más te gustó.">El correo para solicitar tu práctica</Titulo>
+            <p className="in-nota">
+              Para vacantes, seguimiento y entrevistas hay más textos en{' '}
+              <Link className="ca-enl" to="/empleo/plantillas-de-correo-para-recursos-humanos">plantillas de correo</Link>.
+            </p>
+          </div>
+          <CajaFormulario titulo="Tu correo">
+            <div className="ca-campos">
+              <label className="ca-ancho">
+                Texto del correo
+                <textarea value={correo} onChange={(e) => setCorreo(e.target.value)} rows={16} />
+              </label>
+            </div>
+            <button type="button" onClick={copiar} className="ca-copiar" aria-live="polite">
+              {copiado ? <><Check aria-hidden="true" />Copiado</> : <><Copy aria-hidden="true" />Copiar correo</>}
+            </button>
+          </CajaFormulario>
+        </div>
+      </section>
+
+      <Pg>
+        <section className="s2 ca-corta">
+          <div className="wrap">
+            <Encabezado titulo="Pasantías y becas oficiales" desc="Cada una abre la página de la entidad, con sus fechas y requisitos." />
+            <Filas items={pasantiasOficiales.map((p) => ({ id: p.nombre, href: p.url, titulo: p.nombre, desc: p.resumen, meta: p.tipo }))} />
+          </div>
+        </section>
+        <Cierre titulo="¿Aún no sabes qué área elegir?" desc="Responde tres preguntas y mira qué carreras se parecen a lo que te gusta.">
+          <Boton to="/orientacion-vocacional">Hacer la orientación</Boton>
+          <Boton tono="s" to="/empleo">Ir al centro de empleo</Boton>
+        </Cierre>
+      </Pg>
+    </Pagina>
   );
 }

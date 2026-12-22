@@ -12,6 +12,7 @@ import { useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import EditorHojaDeVida from '../components/empleo/EditorHojaDeVida';
 import { updatePageSeo } from '../utils/seo';
+import '../styles/edvanta-carrera.css';
 
 export default function HojaDeVidaCrear() {
   const [params] = useSearchParams();
@@ -25,7 +26,7 @@ export default function HojaDeVidaCrear() {
   }, []);
 
   return (
-    <main>
+    <main className="ca-creador">
       <EditorHojaDeVida disenoInicial={params.get('diseno') || ''} />
     </main>
   );

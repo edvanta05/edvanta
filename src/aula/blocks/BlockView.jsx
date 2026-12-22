@@ -17,6 +17,7 @@ import { Button, IconButton } from '../ui/Button';
 import { Modal } from '../ui/Dialog';
 import { RichText } from '../ui/RichText';
 import { Spinner } from '../ui/States';
+import { PosterDeVideo } from '../../components/clase/piezas';
 import { videosPrimero } from './orden';
 
 const PdfViewer = lazy(() => import('./PdfViewer'));
@@ -94,7 +95,7 @@ const VIMEO_ORIGIN = 'https://player.vimeo.com';
  * YouTube y Vimeo, con su protocolo de mensajes (sin cargar scripts de
  * terceros): así se sabe cuánto del video se reproduce.
  */
-function EmbeddedVideo({ block, onMedia, startAt = 0 }) {
+function EmbeddedVideo({ block, onMedia, startAt = 0, autoplay = false }) {
   const { data } = block;
   const ref = useRef(null);
   const frameId = useId();
@@ -107,7 +108,7 @@ function EmbeddedVideo({ block, onMedia, startAt = 0 }) {
   blockRef.current = block;
   const tracked = Boolean(onMedia);
   const src = youtube
-    ? `https://www.youtube-nocookie.com/embed/${data.videoId}?rel=0&modestbranding=1&enablejsapi=1&origin=${encodeURIComponent(window.location.origin)}${start ? `&start=${start}` : ''}`
+    ? `https://www.youtube-nocookie.com/embed/${data.videoId}?rel=0&modestbranding=1&enablejsapi=1&origin=${encodeURIComponent(window.location.origin)}${start ? `&start=${start}` : ''}${autoplay ? '&autoplay=1' : ''}`
     : `https://player.vimeo.com/video/${data.videoId}?dnt=1${data.hash ? `&h=${data.hash}` : ''}${start ? `#t=${start}s` : ''}`;
 
   useEffect(() => {
@@ -180,7 +181,7 @@ function EmbeddedVideo({ block, onMedia, startAt = 0 }) {
         title={data.title || (youtube ? 'Video de YouTube' : 'Video de Vimeo')}
         className="h-full w-full"
         loading="lazy"
-        allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+        allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"
         allowFullScreen
         referrerPolicy="strict-origin-when-cross-origin"
         data-provider={data.provider}
@@ -229,6 +230,53 @@ function VideoBlock({ block, files, onMedia, startAt }) {
       {data.provider === 'youtube' && data.credito && <CreditoYoutube data={data} />}
       <Transcript html={data.transcriptHtml} />
     </figure>
+  );
+}
+
+/**
+ * Un video de la clase en el reproductor del curso (diseño «Curso y
+ * clase»): el de YouTube muestra su imagen y se carga al tocarlo, con el
+ * mismo registro de avance de siempre. Los de Vimeo y los archivos traen
+ * su propio reproductor. Va dentro de .c-raiz.
+ */
+export function VideoDeClase({ block, files, onMedia, startAt }) {
+  const { data } = block;
+  const [activo, setActivo] = useState(false);
+  const file = fileOf(files, data.fileId);
+  const youtube = data.source !== 'archivo' && data.provider === 'youtube';
+  const c = data.credito || {};
+  const titulo = data.title || 'Video de la clase';
+  return (
+    <div>
+      <figure className="c-vd">
+        {data.source === 'archivo'
+          ? <MediaFile kind="video" block={block} fileId={data.fileId} file={file} onMedia={onMedia} startAt={startAt} />
+          : youtube && !activo
+            ? <PosterDeVideo videoId={data.videoId} titulo={titulo} canal={c.canal} onReproducir={() => setActivo(true)} />
+            : <EmbeddedVideo block={block} onMedia={onMedia} startAt={startAt} autoplay={youtube} />}
+      </figure>
+      {youtube ? (
+        <p className="c-cr">
+          {data.disponible === false && <strong>Este video no está disponible en YouTube. </strong>}
+          Video de{' '}
+          {c.canal
+            ? (c.canalUrl ? <a href={c.canalUrl} target="_blank" rel="nofollow noopener noreferrer">{c.canal}</a> : c.canal)
+            : 'su autor'}{' '}
+          en YouTube. <a href={c.licenciaUrl || 'https://www.youtube.com/t/terms'} target="_blank" rel="nofollow noopener noreferrer">{c.licencia || 'Licencia estándar de YouTube'}</a>.
+          {' '}Los derechos del video son de su autor.
+        </p>
+      ) : (data.title || (block.allowDownload && data.source === 'archivo')) && (
+        <p className="c-cr">
+          {data.title}
+          {block.allowDownload && data.source === 'archivo' && (
+            <>{data.title && '. '}<a href={fileUrl(data.fileId, { download: true })}>Descargar el video{file?.size ? ` (${fmtBytes(file.size)})` : ''}</a></>
+          )}
+        </p>
+      )}
+      {data.transcriptHtml && (
+        <details className="c-tr"><summary>Transcripción</summary><div><RichText html={data.transcriptHtml} /></div></details>
+      )}
+    </div>
   );
 }
 
@@ -482,7 +530,7 @@ function CalloutBlock({ block }) {
   );
 }
 
-export function BlockView({ block, files, onMedia, startAt, modoAutoria }) {
+export function BlockView({ block, files, onMedia, startAt, modoAutoria, onAvance }) {
   const { data } = block;
   switch (block.type) {
     case 'encabezado':
@@ -503,7 +551,7 @@ export function BlockView({ block, files, onMedia, startAt, modoAutoria }) {
     case 'experiencia':
       return (
         <Suspense fallback={<div className="flex justify-center py-10"><Spinner /></div>}>
-          <ExperienciaDeClase data={data} idBase={`clase-${block.id}`} modoAutoria={Boolean(modoAutoria)} />
+          <ExperienciaDeClase data={data} idBase={`clase-${block.id}`} modoAutoria={Boolean(modoAutoria)} onAvance={onAvance} />
         </Suspense>
       );
     default:
@@ -515,13 +563,21 @@ export function BlockView({ block, files, onMedia, startAt, modoAutoria }) {
   }
 }
 
-/** Todos los bloques de una clase, con el espaciado de lectura. */
-export function BlockList({ blocks, files, onMedia, positions }) {
+/**
+ * Todos los bloques de una clase, con el espaciado de lectura. Los videos
+ * van primero; si `videoEnEscenario` trae el id del que ya se ve arriba,
+ * aquí no se repite.
+ */
+export function BlockList({ blocks, files, onMedia, positions, videoEnEscenario = null, onAvance }) {
+  const orden = videosPrimero(blocks).filter((b) => b.id !== videoEnEscenario);
+  if (!orden.length) return null;
   return (
-    <div className="flex flex-col gap-6">
-      {videosPrimero(blocks).map((b) => (
-        <div key={b.id} id={`bloque-${b.id}`}>
-          <BlockView block={b} files={files} onMedia={onMedia} startAt={positions?.[b.id]} />
+    <div className="c-bl">
+      {orden.map((b) => (
+        <div key={b.id} id={`bloque-${b.id}`} className={b.type === 'video' ? 'pg c-ov' : undefined}>
+          {b.type === 'video'
+            ? <VideoDeClase block={b} files={files} onMedia={onMedia} startAt={positions?.[b.id]} />
+            : <BlockView block={b} files={files} onMedia={onMedia} startAt={positions?.[b.id]} onAvance={onAvance} />}
         </div>
       ))}
     </div>

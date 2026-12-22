@@ -390,7 +390,7 @@ function SeccionArticulos() {
         </div>
         <div className="g3 fila">
           {articulos.map((a) => (
-            <Link key={a.id} className="cd tl" to={`/articulos/${a.slug}`} onClick={medir('articulos', { articulo: a.slug })}>
+            <Link key={a.slug} className="cd tl" to={`/articulos/${a.slug}`} onClick={medir('articulos', { articulo: a.slug })}>
               <img src={portadaDeArticulo(a)} width="640" height="360" loading="lazy" decoding="async" alt="" />
               <div>
                 <h3>{a.title}</h3>

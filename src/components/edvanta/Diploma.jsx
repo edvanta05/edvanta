@@ -31,7 +31,7 @@ function Puntos({ className = '' }) {
 }
 
 /** El marco, la luz de las esquinas y las líneas onduladas del diseño. */
-function Fondo() {
+export function Fondo() {
   const ondas = Array.from({ length: 7 }, (_, i) => i);
   return (
     <svg className="absolute inset-0 h-full w-full" viewBox="0 0 1492 1054" preserveAspectRatio="none" aria-hidden="true">
@@ -74,7 +74,7 @@ function Fondo() {
  * El diploma es lo único que usa Fraunces (serif). Se carga aquí, cuando hay
  * un diploma en pantalla, y no en todas las páginas (auditoría 11-nov-2026).
  */
-function useFuenteDelDiploma() {
+export function useFuenteDelDiploma() {
   useEffect(() => {
     const id = 'fuente-diploma-fraunces';
     if (document.getElementById(id)) return;

@@ -90,3 +90,9 @@ export const fmtMinutes = (minutes) => {
 export function tituloDeUnidad(titulo = '') {
   return String(titulo).replace(/^\s*unidad\s+\d+\s*[.:·\-–—]\s*/i, '').trim() || String(titulo);
 }
+
+/** Horas de un curso, redondeadas a media hora como en el certificado. */
+export const horasDelCurso = (minutos) => {
+  const m = Number(minutos) || 0;
+  return m > 0 ? Math.max(0.5, Math.round((m / 60) * 2) / 2) : null;
+};

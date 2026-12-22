@@ -38,7 +38,7 @@ export const HOTMART_URL = 'https://hotmart.com/es/marketplace/productos/salud-y
 export const FST_COLECCION_HOTMART = 'https://go.hotmart.com/C99303085S?dp=1';
 
 // ─── Formulario de captación de leads ────────────────────────
-export const LEAD_FORM_URL = 'https://edvanta.co/feliz-sin-tiroides#fst-recursos';
+export const LEAD_FORM_URL = 'https://edvanta.co/feliz-sin-tiroides#guia-gratis';
 
 // ─── Correo electrónico ───────────────────────────────────────
 export const EMAIL = 'felizsintiroides@gmail.com';

@@ -13,7 +13,7 @@
  */
 
 import { useEffect, useMemo, useState } from 'react';
-import { Check, ChevronRight, MessageCircle, RotateCcw } from 'lucide-react';
+import { Check, MessageCircle, RotateCcw } from 'lucide-react';
 import { waLink } from '../../config/links';
 import { trackEvent } from '../../utils/analytics';
 
@@ -44,7 +44,7 @@ function BotonWhatsApp({ mensaje, comunidad, articuloSlug, etiqueta = 'Enviar re
       target="_blank"
       rel="noopener noreferrer"
       onClick={abrir}
-      className="inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-[#25D366] px-5 text-sm font-bold text-white transition hover:bg-[#1fb959]"
+      className="bp-bot bp-bot--p"
     >
       <MessageCircle className="h-4 w-4" aria-hidden="true" />
       {etiqueta}
@@ -90,7 +90,7 @@ function Checklist({ herramienta, comunidad, articuloSlug }) {
                   type="checkbox"
                   checked={marcados.includes(i)}
                   onChange={() => alternar(i)}
-                  className="mt-1 h-4 w-4 rounded border-edvanta-border text-edvanta-teal focus:ring-edvanta-teal"
+                  className="mt-1 h-4 w-4 shrink-0 rounded border-edvanta-border text-edvanta-teal focus:ring-edvanta-teal"
                 />
                 <span className="text-edvanta-ink">{item}</span>
               </label>
@@ -104,15 +104,15 @@ function Checklist({ herramienta, comunidad, articuloSlug }) {
           ? `Marcaste ${marcados.length} ${marcados.length === 1 ? 'punto' : 'puntos'}. Coméntalo hoy con tu equipo de salud. Si el síntoma es intenso, nuevo o empeora rápido, busca urgencias.`
           : 'No marcaste ninguno de estos puntos. Si algo cambia, vuelve a la lista o consulta a tu equipo de salud.'}
       </div>
-      <p className="mt-2 text-xs leading-5 text-edvanta-muted">{herramienta.nota}</p>
+      <p className="mt-2 text-sm leading-6 text-edvanta-muted">{herramienta.nota}</p>
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <BotonWhatsApp mensaje={resumen} comunidad={comunidad} articuloSlug={articuloSlug} />
-        <button type="button" onClick={() => setMarcados([])} className="inline-flex items-center gap-1.5 text-sm font-semibold text-edvanta-muted hover:text-edvanta-blue">
+        <button type="button" onClick={() => setMarcados([])} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-edvanta-muted hover:text-edvanta-blue">
           <RotateCcw className="h-4 w-4" aria-hidden="true" />
           Limpiar
         </button>
       </div>
-      <p className="mt-2 text-xs leading-5 text-edvanta-muted">Se abre WhatsApp con el resumen. Comparte solo lo que quieras.</p>
+      <p className="mt-2 text-sm leading-6 text-edvanta-muted">Se abre WhatsApp con el resumen. Comparte solo lo que quieras.</p>
     </div>
   );
 }
@@ -153,7 +153,7 @@ function Preparar({ herramienta, comunidad, articuloSlug }) {
                   type="checkbox"
                   checked={marcados.includes(i)}
                   onChange={() => alternar(i)}
-                  className="mt-1 h-4 w-4 rounded border-edvanta-border text-edvanta-teal focus:ring-edvanta-teal"
+                  className="mt-1 h-4 w-4 shrink-0 rounded border-edvanta-border text-edvanta-teal focus:ring-edvanta-teal"
                 />
                 <span className="text-edvanta-ink">{item}</span>
               </label>
@@ -167,15 +167,15 @@ function Preparar({ herramienta, comunidad, articuloSlug }) {
           ? 'Tienes la lista completa. Llévala a la consulta y comparte solo lo que quieras.'
           : 'Marca lo que ya tengas. No necesitas completar todo para pedir ayuda.'}
       </p>
-      <p className="mt-2 text-xs leading-5 text-edvanta-muted">{herramienta.nota}</p>
+      <p className="mt-2 text-sm leading-6 text-edvanta-muted">{herramienta.nota}</p>
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <BotonWhatsApp mensaje={resumen} comunidad={comunidad} articuloSlug={articuloSlug} etiqueta="Enviar mi lista por WhatsApp" />
-        <button type="button" onClick={() => setMarcados([])} className="inline-flex items-center gap-1.5 text-sm font-semibold text-edvanta-muted hover:text-edvanta-blue">
+        <button type="button" onClick={() => setMarcados([])} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-edvanta-muted hover:text-edvanta-blue">
           <RotateCcw className="h-4 w-4" aria-hidden="true" />
           Limpiar
         </button>
       </div>
-      <p className="mt-2 text-xs leading-5 text-edvanta-muted">Se abre WhatsApp con la lista que marques. Comparte solo lo que quieras.</p>
+      <p className="mt-2 text-sm leading-6 text-edvanta-muted">Se abre WhatsApp con la lista que marques. Comparte solo lo que quieras.</p>
     </div>
   );
 }
@@ -230,7 +230,7 @@ function Quiz({ herramienta, comunidad, articuloSlug }) {
                       onClick={() => responder(i, n)}
                       disabled={respondida}
                       aria-pressed={esElegida}
-                      className={`flex min-h-10 items-center justify-between gap-2 rounded-lg border px-3 text-left text-sm font-semibold transition ${estilo}`}
+                      className={`flex min-h-12 items-center justify-between gap-2 rounded-xl py-2 border px-3 text-left text-sm font-semibold transition ${estilo}`}
                     >
                       {op}
                       {respondida && esCorrecta && <Check className="h-4 w-4 shrink-0" aria-hidden="true" />}
@@ -254,7 +254,7 @@ function Quiz({ herramienta, comunidad, articuloSlug }) {
           <p className="mt-1 text-edvanta-muted">El objetivo no es la nota: es reconocer las ideas que conviene revisar con tu equipo.</p>
         </div>
       )}
-      <p className="mt-2 text-xs leading-5 text-edvanta-muted">{herramienta.nota}</p>
+      <p className="mt-2 text-sm leading-6 text-edvanta-muted">{herramienta.nota}</p>
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <BotonWhatsApp
           mensaje={`Hola Karla, vengo del artículo sobre ${comunidad?.nombre || 'salud'} en edvanta.co. Acabo de hacer el quiz de mitos y quiero entrar a la comunidad de ${comunidad?.nombre || ''}.`}
@@ -262,7 +262,7 @@ function Quiz({ herramienta, comunidad, articuloSlug }) {
           articuloSlug={articuloSlug}
           etiqueta="Hablar con la comunidad"
         />
-        <button type="button" onClick={() => setRespuestas({})} className="inline-flex items-center gap-1.5 text-sm font-semibold text-edvanta-muted hover:text-edvanta-blue">
+        <button type="button" onClick={() => setRespuestas({})} className="inline-flex min-h-11 items-center gap-1.5 text-sm font-semibold text-edvanta-muted hover:text-edvanta-blue">
           <RotateCcw className="h-4 w-4" aria-hidden="true" />
           Repetir
         </button>
@@ -274,13 +274,9 @@ function Quiz({ herramienta, comunidad, articuloSlug }) {
 export default function HerramientaArticulo({ herramienta, comunidad, articuloSlug = '' }) {
   if (!herramienta) return null;
   return (
-    <section id="herramienta" className="my-10 scroll-mt-24 rounded-2xl border border-edvanta-border bg-edvanta-bg p-5 sm:p-6">
-      <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[.14em] text-edvanta-tealdark">
-        <ChevronRight className="h-4 w-4" aria-hidden="true" />
-        Herramienta interactiva
-      </p>
-      <h2 className="mt-2 font-display text-2xl font-extrabold leading-tight text-edvanta-deep">{herramienta.titulo}</h2>
-      <p className="mt-2 text-sm leading-6 text-edvanta-ink/80">{herramienta.intro}</p>
+    <section id="herramienta" className="bp-cuadro bp-cuadro--teal bp-her">
+      <h2>{herramienta.titulo}</h2>
+      <p>{herramienta.intro}</p>
       {herramienta.tipo === 'checklist' && <Checklist herramienta={herramienta} comunidad={comunidad} articuloSlug={articuloSlug} />}
       {herramienta.tipo === 'preparar' && <Preparar herramienta={herramienta} comunidad={comunidad} articuloSlug={articuloSlug} />}
       {herramienta.tipo === 'quiz' && <Quiz herramienta={herramienta} comunidad={comunidad} articuloSlug={articuloSlug} />}

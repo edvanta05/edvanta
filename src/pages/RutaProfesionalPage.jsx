@@ -1,14 +1,20 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, BookOpenCheck, BriefcaseBusiness, CheckCircle2, Clock3, Compass, ExternalLink, FolderKanban, RefreshCw, Route } from 'lucide-react';
+import {
+  BookOpenCheck, BriefcaseBusiness, CheckCircle2, Compass, FolderKanban, ListOrdered, Route,
+} from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
+import { Boton } from '../components/edvanta/instituciones';
+import {
+  CargandoPagina, EnDosTonos, FilaCurso, HeroeImagen, HeroeTexto, NoAbre, Puntos, cuantos,
+} from '../components/edvanta/piezasCatalogo';
+import { srcsetDe } from '../data/imagenesResponsivas';
 import { apiUrl } from '../config/api';
 import { getFeaturedCourse, getLearningRoute } from '../data/featuredCourses';
 import { portadaDeRuta } from '../data/edvanta/imagenes';
 import { updatePageSeo } from '../utils/seo';
 import { metaDeRuta } from '../../api/lib/meta-seo.js';
-import { rutaDeCurso } from '../lib/slug';
 
 const STEP_LABELS = {
   orientation: 'Orientación',
@@ -60,25 +66,6 @@ function buildFallbackPath(slug) {
       }],
     })),
   };
-}
-
-function CourseLink({ course }) {
-  return (
-    <Link to={rutaDeCurso(course)} className="mt-4 flex items-center gap-3 ds-card p-3 transition hover:border-edvanta-teal hover:bg-edvanta-mint/30">
-      {course.image_url ? (
-        <img src={course.image_url} alt="" className="h-14 w-20 rounded-md object-cover" loading="lazy" />
-      ) : (
-        <span className="inline-flex h-14 w-20 items-center justify-center rounded-md bg-edvanta-soft text-edvanta-subtle">
-          <BookOpenCheck className="h-5 w-5" aria-hidden="true" />
-        </span>
-      )}
-      <span className="min-w-0 flex-1">
-        <span className="block text-xs font-bold uppercase text-edvanta-tealdark">{course.provider}</span>
-        <span className="mt-1 block text-sm font-bold leading-5 text-edvanta-deep">{course.title}</span>
-      </span>
-      <ArrowRight className="h-4 w-4 shrink-0 text-edvanta-subtle" aria-hidden="true" />
-    </Link>
-  );
 }
 
 export default function RutaProfesionalPage() {
@@ -148,164 +135,108 @@ export default function RutaProfesionalPage() {
     });
   }, [path]);
 
-  const groupedSteps = useMemo(() => {
-    const groups = [];
-    for (const step of path?.steps || []) {
-      const last = groups[groups.length - 1];
-      if (last?.type === step.step_type) last.items.push(step);
-      else groups.push({ type: step.step_type, items: [step] });
-    }
-    return groups;
-  }, [path]);
-
-  if (loading) {
+  if (loading || error || !path) {
     return (
-      <>
+      <div className="min-h-screen bg-white">
         <SiteHeader />
-        <main className="min-h-screen bg-edvanta-bg">
-          <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
-            <div className="h-5 w-48 animate-pulse rounded bg-slate-200" />
-            <div className="mt-8 h-14 max-w-3xl animate-pulse rounded bg-slate-200" />
-            <div className="mt-5 h-24 max-w-3xl animate-pulse rounded bg-edvanta-soft" />
-          </div>
+        <main className="min-h-[70vh]">
+          {loading ? <CargandoPagina texto="Cargando la ruta" /> : (
+            <NoAbre
+              titulo="No pudimos abrir esta ruta"
+              detalle={error || 'La ruta solicitada no está disponible.'}
+              onReintentar={() => setReloadKey((v) => v + 1)}
+              volver="/rutas"
+              volverTexto="Ver todas las rutas"
+            />
+          )}
         </main>
         <SiteFooter />
-      </>
-    );
-  }
-
-  if (error || !path) {
-    return (
-      <>
-        <SiteHeader />
-        <main className="min-h-[70vh] bg-edvanta-bg">
-          <div className="mx-auto max-w-3xl px-4 py-20 text-center sm:px-6">
-            <Route className="mx-auto h-10 w-10 text-edvanta-tealdark" aria-hidden="true" />
-            <h1 className="mt-5 text-3xl font-bold text-edvanta-deep">No pudimos abrir esta ruta</h1>
-            <p className="mt-3 text-edvanta-muted">{error || 'La ruta solicitada no está disponible.'}</p>
-            <div className="mt-7 flex flex-wrap justify-center gap-3">
-              <button type="button" onClick={() => setReloadKey(value => value + 1)} className="ed-btn ed-btn--primary">
-                <RefreshCw className="h-4 w-4" aria-hidden="true" /> Reintentar
-              </button>
-              <Link to="/rutas" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-edvanta-border bg-white px-5 text-sm font-bold text-edvanta-muted">
-                <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Ver todas
-              </Link>
-            </div>
-          </div>
-        </main>
-        <SiteFooter />
-      </>
+      </div>
     );
   }
 
   // Llegó por un nombre anterior de la ruta: a su dirección vigente.
   if (path.slug && path.slug !== slug) return <Navigate to={`/rutas/${path.slug}`} replace />;
 
-  return (
-    <>
-      <SiteHeader />
-      <main className="bg-edvanta-bg">
-        <section className="relative overflow-hidden border-b border-edvanta-border"><div className="ed-backdrop" aria-hidden="true" /><div className="ed-grid" aria-hidden="true" />
-          <div className="relative mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
-            <nav className="flex flex-wrap items-center gap-2 text-sm text-edvanta-subtle" aria-label="Migas de pan">
-              <Link to="/" className="hover:text-edvanta-tealdark">Inicio</Link><span>/</span>
-              <Link to="/rutas" className="hover:text-edvanta-tealdark">Rutas</Link><span>/</span>
-              <span className="font-semibold text-edvanta-muted">{path.name}</span>
-            </nav>
+  const portada = portadaDeRuta(path.slug);
+  const heroe = {
+    icono: Route,
+    etiqueta: path.career?.name ? `Ruta para ${path.career.name}` : 'Ruta profesional',
+    titulo: <EnDosTonos>{path.name}</EnDosTonos>,
+    talla: 'md',
+    lead: path.summary,
+    acciones: (
+      <>
+        <Boton href="#pasos">Ver los pasos</Boton>
+        {path.career?.slug && <Boton to={`/carreras/${path.career.slug}`} tono="s">Ver la carrera</Boton>}
+      </>
+    ),
+    migas: [{ label: 'Inicio', to: '/' }, { label: 'Rutas', to: '/rutas' }, { label: path.name }],
+  };
 
-            <div className="mt-9 grid gap-10 lg:grid-cols-[minmax(0,1fr)_340px] lg:items-end">
-              <div>
-                <p className="ed-eyebrow">Ruta para {path.career?.name}</p>
-                <h1 className="mt-3 max-w-4xl text-4xl font-extrabold leading-[1.08] tracking-[-0.03em] text-edvanta-blue sm:text-5xl">{path.name}</h1>
-                <p className="mt-5 max-w-3xl text-lg leading-8 text-edvanta-muted">{path.summary}</p>
-                <div className="mt-6 flex flex-wrap gap-4 text-sm font-semibold text-edvanta-muted">
-                  <span className="inline-flex items-center gap-2"><BookOpenCheck className="h-4 w-4 text-edvanta-tealdark" aria-hidden="true" /> {path.steps?.length || 0} pasos</span>
-                  <span className="inline-flex items-center gap-2"><Clock3 className="h-4 w-4 text-indigo-600" aria-hidden="true" /> {path.estimated_duration}</span>
-                </div>
-              </div>
-              <div>
-                {portadaDeRuta(path.slug) && (
-                  <img src={portadaDeRuta(path.slug)} alt={`Ruta de aprendizaje: ${path.name}`} width="1200" height="800" loading="eager" decoding="async" className="mb-6 aspect-[3/2] w-full rounded-[1.25rem] object-cover shadow-[0_24px_60px_rgba(23,34,59,.16)] ring-1 ring-[#082E86]/5" />
-                )}
-              <div className="border-l-4 border-indigo-500 pl-5">
-                <p className="text-sm font-bold text-edvanta-deep">Pensada para</p>
-                <p className="mt-2 text-sm leading-6 text-edvanta-muted">{path.audience}</p>
-                {path.career?.slug && (
-                  <Link to={`/carreras/${path.career.slug}`} className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-edvanta-tealdark hover:text-teal-900">
-                    Ver carrera completa <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
-                )}
-              </div>
-              </div>
+  return (
+    <div className="min-h-screen bg-white">
+      <SiteHeader />
+      <main className="pg">
+        {portada ? (
+          <HeroeImagen
+            {...heroe}
+            forma="portada"
+            imagen={portada}
+            srcSet={srcsetDe(portada)}
+            alt={`Ruta de aprendizaje: ${path.name}`}
+            ficha={{ icono: ListOrdered, linea: path.estimated_duration, destacado: cuantos(path.steps?.length || 0, 'paso', 'pasos') }}
+          />
+        ) : <HeroeTexto {...heroe} />}
+
+        <section className="s2" id="pasos">
+          <div className="wrap cat-ruta">
+            <div className="s2h">
+              <h2>Los pasos, en orden</h2>
+              <p>Puedes adaptar el ritmo, pero conviene conservar la lógica de fundamentos, aplicación y evidencia profesional.</p>
             </div>
+            <ol className="cat-pasos">
+              {(path.steps || []).map((step) => {
+                const Icono = STEP_ICONS[step.step_type] || BookOpenCheck;
+                return (
+                  <li key={step.id}>
+                    <i aria-hidden="true">{step.step_order}</i>
+                    <div>
+                      <small><Icono className="i" aria-hidden="true" />{STEP_LABELS[step.step_type] || 'Desarrollo'}{step.is_optional && ', opcional'}</small>
+                      <h3>{step.title}</h3>
+                      <p>{step.description}</p>
+                      {step.skill && (
+                        <p className="cat-comp">
+                          Competencia: {step.skill.slug ? <Link to={`/competencias/${step.skill.slug}`}>{step.skill.name}</Link> : step.skill.name}
+                        </p>
+                      )}
+                      {(step.courses || []).map((course) => <FilaCurso key={course.id || course.slug} curso={course} />)}
+                    </div>
+                  </li>
+                );
+              })}
+            </ol>
           </div>
         </section>
 
-        <section className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,1fr)_300px] lg:px-8">
-          <div>
-            <div className="mb-8">
-              <p className="text-sm font-bold text-edvanta-tealdark">Secuencia recomendada</p>
-              <h2 className="mt-1 text-2xl font-bold text-edvanta-deep">Del contexto a la oportunidad</h2>
-              <p className="mt-3 max-w-2xl text-sm leading-6 text-edvanta-muted">Puedes adaptar el ritmo, pero conviene conservar la lógica de fundamentos, aplicación y evidencia profesional.</p>
+        <section className="s2 te">
+          <div className="wrap cat-dosrec">
+            <div>
+              <div className="s2h"><h2>Lo que deberías demostrar</h2></div>
+              <Puntos items={path.outcomes || []} />
             </div>
-
-            <div className="space-y-9">
-              {groupedSteps.map((group) => {
-                const GroupIcon = STEP_ICONS[group.type] || BookOpenCheck;
-                return (
-                  <section key={`${group.type}-${group.items[0].step_order}`} aria-labelledby={`group-${group.items[0].step_order}`}>
-                    <div className="mb-3 flex items-center gap-2 text-sm font-bold text-indigo-700">
-                      <GroupIcon className="h-4 w-4" aria-hidden="true" />
-                      <h3 id={`group-${group.items[0].step_order}`}>{STEP_LABELS[group.type] || 'Desarrollo'}</h3>
-                    </div>
-                    <ol className="space-y-3">
-                      {group.items.map((step) => (
-                        <li key={step.id} className="grid gap-4 ds-card p-5 shadow-sm sm:grid-cols-[48px_minmax(0,1fr)]">
-                          <span className="inline-flex h-12 w-12 items-center justify-center rounded-lg bg-edvanta-blue text-sm font-bold text-white">
-                            {String(step.step_order).padStart(2, '0')}
-                          </span>
-                          <div>
-                            <div className="flex flex-wrap items-center gap-2">
-                              <h4 className="text-lg font-bold text-edvanta-deep">{step.title}</h4>
-                              {step.is_optional && <span className="text-xs font-bold text-edvanta-subtle">Opcional</span>}
-                            </div>
-                            <p className="mt-2 text-sm leading-6 text-edvanta-muted">{step.description}</p>
-                            {step.skill && <p className="mt-3 text-xs font-bold text-edvanta-tealdark">Competencia: {step.skill.name}</p>}
-                            {(step.courses || []).map(course => <CourseLink key={course.id || course.slug} course={course} />)}
-                            {!step.courses?.length && ['portfolio', 'career', 'opportunity'].includes(step.step_type) && (
-                              <p className="mt-4 border-l-2 border-edvanta-border pl-3 text-xs leading-5 text-edvanta-subtle">Este paso queda preparado para herramientas y oportunidades verificadas. No muestra datos de demostracion como si fueran reales.</p>
-                            )}
-                          </div>
-                        </li>
-                      ))}
-                    </ol>
-                  </section>
-                );
-              })}
+            <div>
+              <h2 className="cat-h3">Pensada para</h2>
+              <p style={{ fontSize: 18, marginTop: 12 }}>{path.audience}</p>
+              <div className="act">
+                <Boton to={`/cursos${path.career?.slug ? `?career=${path.career.slug}` : ''}`}>Ver cursos relacionados</Boton>
+                <Boton to="/rutas" tono="s">Comparar otras rutas</Boton>
+              </div>
             </div>
           </div>
-
-          <aside className="lg:sticky lg:top-24 lg:self-start">
-            <div className="ds-card p-5">
-              <h2 className="text-lg font-bold text-edvanta-deep">Lo que deberías demostrar</h2>
-              <ul className="mt-4 space-y-3">
-                {(path.outcomes || []).map(outcome => (
-                  <li key={outcome} className="flex gap-2 text-sm leading-6 text-edvanta-muted">
-                    <CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-edvanta-tealdark" aria-hidden="true" /> {outcome}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <Link to={`/cursos?career=${path.career?.slug || ''}`} className="ed-btn ed-btn--primary mt-4 w-full">
-              Explorar cursos relacionados <ExternalLink className="h-4 w-4" aria-hidden="true" />
-            </Link>
-            <Link to="/rutas" className="mt-2 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-edvanta-border bg-white px-4 text-sm font-bold text-edvanta-muted hover:border-edvanta-teal hover:text-edvanta-tealdark">
-              Comparar otras rutas
-            </Link>
-          </aside>
         </section>
       </main>
       <SiteFooter />
-    </>
+    </div>
   );
 }

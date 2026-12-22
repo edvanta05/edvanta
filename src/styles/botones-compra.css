@@ -8,6 +8,9 @@
 .botones-compra a.ed-btn.ed-btn--gradient:visited,
 .botones-compra a.ed-btn.ed-btn--gradient:hover { color: #fff; }
 .botones-compra a.botones-compra__secundario {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--ds-navy);
   font-family: var(--ds-font-body);
   font-size: var(--ds-fs-sm);
@@ -28,5 +31,5 @@
 @media (max-width: 520px) {
   .botones-compra__fila { flex-direction: column; align-items: stretch; }
   .botones-compra .ed-btn { justify-content: center; }
-  .botones-compra__secundario { text-align: center; }
+  .botones-compra a.botones-compra__secundario { justify-content: center; text-align: center; }
 }

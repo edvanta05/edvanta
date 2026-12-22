@@ -1,76 +1,54 @@
 /**
  * ============================================================
  *  FichaDeCurso.jsx — Una sola página para todos los cursos
+ *  (diseño «Curso y clase», diciembre de 2026)
  *
- *  Antes había tres plantillas (propios, cursos gratis y externos)
- *  que decían cosas distintas sobre lo mismo. Esta es una, y lo que
- *  cambia de un curso a otro no es la página: son las capacidades que
- *  el servidor declara y los datos que existan.
+ *  Sirve a los cursos de Edvanta y a los de otras plataformas. Lo que
+ *  cambia de uno a otro no es la página: son las capacidades que el
+ *  servidor declara y los datos que existan.
  *
- *  La composición sigue una ficha de curso editorial: fondo blanco,
- *  contenido a la izquierda y una tarjeta de acceso compacta a la
- *  derecha. En móvil la tarjeta sube para que la acción aparezca pronto.
+ *  Aquí está la lógica (cargar, inscribir, pagar, SEO). Las secciones
+ *  están en components/curso/ficha y su hoja es styles/edvanta-curso.css.
  *
  *  La regla que gobierna cada sección: si el dato no está, se dice, o
- *  no se pinta la sección. Nunca se rellena. Una ficha que promete un
- *  certificado que nadie confirmó o enseña un botón que no lleva a
- *  ninguna parte hace más daño que una ficha escueta.
+ *  no se pinta la sección. Nunca se rellena.
  * ============================================================
  */
 
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
-import {
-  ArrowRight, Award, BadgeCheck, BookOpen, Check, Clock, ExternalLink, FileText,
-  GraduationCap, Layers, MessageCircle, MonitorSmartphone, QrCode, Share2, ShoppingCart, UserRound,
-} from 'lucide-react';
+import { Suspense, lazy, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useLocation, useNavigate, useParams } from 'react-router-dom';
 
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import Diploma from '../components/edvanta/Diploma';
-import { Btn, Card, Faq } from '../components/edvanta/ui';
-import { cleanHtml } from '../aula/ui/RichText';
+import { Boton } from '../components/edvanta/instituciones';
 import { apiUrl } from '../config/api';
 import { datosDelHtml } from '../lib/datosIniciales';
-import { useCart } from '../context/CartContext';
 import { formatPrice } from '../utils/format';
 import { nombreDeCurso } from '../lib/slug';
 import { miAula, inscribirme, pagarCertificado, precioDelCertificado } from '../lib/misCursos';
-import { PrecioCertificado } from '../components/curso/DosCaminos';
 import { medirCta, rutaPrimeraUnidad } from '../components/curso/BotonesDeCompra';
 import { EMISOR, textoDeHoras } from '../lib/certificado/formato';
-import {
-  borrarComentario, comentarEnCurso, comentariosDeCurso, editarComentario,
-  opinionesDeCurso, reportar,
-} from '../lib/opiniones';
-import ValoracionesDeCurso from '../components/opiniones/ValoracionesDeCurso';
-import Comentarios from '../components/opiniones/Comentarios';
+import { opinionesDeCurso } from '../lib/opiniones';
+import { claseDeMuestra, duracion, nombreCorto, resumenCorto } from '../lib/textosDeFicha';
 import { updatePageSeo } from '../utils/seo';
 // Los mismos títulos, descripción y datos estructurados que escribe la API
 // en el HTML (api/routes/paginas-publicas.js): un solo origen.
 import { descripcionDeCurso, tituloDeCurso } from '../../api/lib/meta-seo.js';
 import { datosDeCurso, faqDeCurso, preguntasDeCurso } from '../../api/lib/html-de-ficha.js';
-import { EDVANTA_WHATSAPP_URL } from '../config/links';
-import FichaCursoHero from '../components/curso/FichaCursoHero';
-import ContenidoCurso from '../components/curso/ContenidoCurso';
-import GuiaRecomendada from '../components/curso/GuiaRecomendada';
-import { guiasParaCurso } from '../data/guiaParaCurso';
+import { destacadoDeCurso, escuelaDeCurso, fotoDeCurso } from '../data/edvanta/presentacionDeCurso';
+import { BotonAccion } from '../components/curso/ficha/piezas';
 import {
-  BeneficioCurso, CursoHeading, CursoSection, DatoCurso, ResultadosCurso,
-} from '../components/curso/PiezasCurso';
+  AcercaDelCurso, BarraDeSecciones, CertificadoDelCurso, CursosRelacionados, DatosDelCurso,
+  GuiaEditorial, GuiaPractica, HeroeDeCurso, PreguntasFrecuentes, QueAprenderas, QuienYParaQuien,
+} from '../components/curso/ficha/SeccionesDeCurso';
+import ProgramaDelCurso from '../components/curso/ficha/ProgramaDelCurso';
+import ClasePorDentro from '../components/curso/ficha/ClasePorDentro';
+import OpinionesDelCurso from '../components/curso/ficha/OpinionesDelCurso';
+import PreguntasDelCurso from '../components/curso/ficha/PreguntasDelCurso';
+import '../styles/edvanta-curso.css';
 
-/* ── Utilidades ───────────────────────────────────────────── */
-
-function duracion(minutos) {
-  const m = Number(minutos) || 0;
-  if (!m) return null;
-  if (m < 60) return `${m} min`;
-  const h = Math.floor(m / 60);
-  const resto = m % 60;
-  return resto ? `${h} h ${resto} min` : `${h} h`;
-}
-
-const imagen = (url) => (url && url.startsWith('/api') ? apiUrl(url) : url);
+// Necesita la sesión (AuthContext): se carga solo cuando alguien la abre.
+const VentanaCuenta = lazy(() => import('../components/curso/ficha/VentanaCuenta'));
 
 /**
  * La ficha que el servidor dejó en el HTML (api/routes/paginas-publicas.js,
@@ -81,237 +59,6 @@ const imagen = (url) => (url && url.startsWith('/api') ? apiUrl(url) : url);
  */
 export function fichaDelHtml(ref, doc) {
   return datosDelHtml('ficha', ref, doc);
-}
-
-/* ── Certificado ──────────────────────────────────────────── */
-
-/**
- * Desde el 20-nov-2026 los cursos propios con precio se venden completos:
- * la primera unidad es abierta y el pago (aula_courses.certificate_price)
- * da el curso completo con el certificado incluido (acceso-pago.js).
- */
-function CompraCertificado({ ficha, nombre, oferta, onComprar, ocupado }) {
-  const { items, addItem } = useCart();
-  const navegar = useNavigate();
-  const precio = Number(oferta?.precio ?? ficha.certificado?.precio) || 0;
-  const cursoId = /^edvanta-(\d+)$/.exec(ficha.id || '')?.[1];
-  if (!precio || !cursoId) return null;
-  const id = `certificado-${cursoId}`;
-  const enCarrito = items.some((i) => i.id === id);
-  const agregar = () => {
-    if (!enCarrito) addItem({ id, name: `Curso completo con certificado · ${nombre}`, price: precio, category: 'certificado', image: ficha.portada, url: window.location.pathname });
-    navegar('/carrito');
-  };
-  if (onComprar) {
-    return (
-      <div className="curso-cert-compra">
-        <p className="curso-cert-label">Curso completo con certificado</p>
-        <PrecioCertificado oferta={oferta || { precio }} compacto />
-        <p className="curso-cert-conditions">
-          Todas las clases, evaluaciones, revisión docente y el certificado. La primera unidad la puedes probar antes de pagar.
-        </p>
-        <Btn variant="primary" className="mt-4 w-full" onClick={onComprar} loading={ocupado} loadingLabel="Un momento…" iconRight={ArrowRight}>
-          Estudiar con certificado
-        </Btn>
-      </div>
-    );
-  }
-  return (
-    <div className="curso-cert-compra">
-      <p className="curso-cert-label">Precio del certificado</p>
-      <p className="curso-cert-precio">{formatPrice(precio)} <span>COP · pago único</span></p>
-      <p className="curso-cert-conditions">
-        La primera unidad es abierta. Paga el curso completo con Mercado Pago{oferta?.paypal?.activo ? ' o PayPal' : ''}: incluye el certificado, que emites desde tu aula al terminar.
-      </p>
-      <Btn variant="secondary" className="mt-4 w-full" onClick={agregar} icon={ShoppingCart}>
-        {enCarrito ? 'Ver mi carrito' : 'Agregar certificado al carrito'}
-      </Btn>
-    </div>
-  );
-}
-
-/**
- * El certificado va en TODAS las fichas: es la primera duda de
- * cualquiera que mira un curso. En los de Edvanta, con el diploma tal
- * como sale al aprobar; en los de otras plataformas, con lo que se sabe
- * del certificado del proveedor (el diploma de Edvanta no aplica ahí).
- */
-function Certificado({ ficha, nombre, accion, boton, compra = {} }) {
-  const c = ficha.certificado;
-
-  if (c.estado === 'available') {
-    return (
-      <CursoSection id="certificado">
-        <CursoHeading title="Certificado de aprobación" desc={c.nota} />
-        <div className="curso-cert-grid">
-          <div className="curso-cert-diploma" data-auditoria-ignorar="">
-            <Diploma muestra curso={nombre} horas={c.horas} />
-          </div>
-          <div>
-            <ul className="curso-cert-list">
-              {[
-                { icon: BadgeCheck, t: `Lo expide ${EMISOR.nombre} · NIT ${EMISOR.nit}` },
-                { icon: QrCode, t: 'Lleva un código único y un QR: cualquiera lo verifica en edvanta.co/certificados' },
-                { icon: FileText, t: 'Lo descargas en PDF desde tu aula' },
-                { icon: Share2, t: 'Lo agregas a tu perfil de LinkedIn con un clic' },
-              ].map(({ icon: I, t }) => (
-                <li key={t}>
-                  <I className="h-5 w-5" aria-hidden="true" />
-                  <span>{t}</span>
-                </li>
-              ))}
-            </ul>
-
-            <div className="curso-cert-title">
-              <p className="curso-cert-label">Título a certificar</p>
-              <p className="curso-cert-name">{nombre}</p>
-              <p className="curso-cert-meta">
-                {[textoDeHoras(c.horas) ? `${textoDeHoras(c.horas)} certificadas` : null, 'Modalidad virtual']
-                  .filter(Boolean)
-                  .join(' · ')}
-              </p>
-              <p className="curso-cert-conditions">{c.condiciones}</p>
-            </div>
-
-            <CompraCertificado ficha={ficha} nombre={nombre} {...compra} />
-
-            {boton && <div className="curso-cert-cta">{boton}</div>}
-          </div>
-        </div>
-      </CursoSection>
-    );
-  }
-
-  const titulo = {
-    pending_confirmation: `Certificado de ${ficha.proveedor.nombre}`,
-    not_offered: 'Este curso no incluye certificado',
-  }[c.estado] || 'Certificado';
-
-  return (
-    <CursoSection id="certificado">
-      <CursoHeading title={titulo} desc={c.nota} />
-      <ul className="curso-cert-list curso-pending-list">
-        <DatoCurso icon={Award}>{c.emisor ? `Lo emite ${c.emisor}, no Edvanta` : null}</DatoCurso>
-        <DatoCurso icon={Check}>{c.condiciones}</DatoCurso>
-      </ul>
-      {c.estado === 'pending_confirmation' && ficha.proveedor?.enlace && (
-        <Btn className="mt-6" variant="secondary" onClick={accion} iconRight={ExternalLink}>
-          Ver condiciones en {ficha.proveedor.nombre}
-        </Btn>
-      )}
-    </CursoSection>
-  );
-}
-
-/* ── Guía editorial de un curso curado ─────────────────────── */
-
-/**
- * Para qué sirve el tema en el trabajo farmacéutico, cómo se aplica, para
- * quién es y con qué cursos gratis de Edvanta se complementa. La escribe
- * Edvanta (api/lib/guias-de-cursos-curados.js); no describe el temario del
- * proveedor.
- */
-function GuiaDelCurso({ guia }) {
-  return (
-    <CursoSection id="para-tu-trabajo">
-      <CursoHeading title="Para qué te sirve en el trabajo farmacéutico" />
-      <div className="mt-5 max-w-4xl">
-        <p className="text-[17px] leading-8 text-edvanta-deep">{guia.porQue}</p>
-        <ol className="mt-7 grid gap-4 md:grid-cols-3">
-          {guia.aplicaciones.map((t, i) => (
-            <li key={t} className="ed-aplicacion">
-              <span className="ed-aplicacion__n" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-              <p className="mt-2 text-[15px] leading-6 text-edvanta-deep">{t}</p>
-            </li>
-          ))}
-        </ol>
-        <div className="mt-7 grid gap-5 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-          <div>
-            <h3 className="text-[13px] font-semibold uppercase tracking-[.12em] text-edvanta-tealdark">Para quién es</h3>
-            <ul className="mt-3 flex flex-wrap gap-2">
-              {guia.paraQuien.map((p) => <li key={p} className="rounded-full bg-edvanta-mint px-3 py-1.5 text-[13px] font-medium text-edvanta-tealdark">{p}</li>)}
-            </ul>
-          </div>
-          <div>
-            <h3 className="text-[13px] font-semibold uppercase tracking-[.12em] text-edvanta-tealdark">Compleméntalo en Edvanta</h3>
-            <ul className="mt-3 space-y-2">
-              {guia.complementa.map(([t, u]) => (
-                <li key={u}>
-                  <Link to={u} className="ed-complemento group">
-                    <span>{t}</span>
-                    <ArrowRight className="h-4 w-4 shrink-0 text-edvanta-tealdark transition-transform group-hover:translate-x-1" aria-hidden="true" />
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </div>
-    </CursoSection>
-  );
-}
-
-/* ── Valoraciones y preguntas ───────────────────────────────── */
-
-function GuiaDelTema({ curso }) {
-  if (!guiasParaCurso(curso, 1).length) return null;
-  return (
-    <CursoSection id="guia-recomendada">
-      <CursoHeading title="Complementa el curso con una guía práctica" desc="Material de Edvanta para aplicar lo que aprendes en tu trabajo, desde el primer día." />
-      <GuiaRecomendada curso={curso} origen="ficha-curso" className="mt-6 max-w-4xl" />
-    </CursoSection>
-  );
-}
-
-function Participacion({ ficha, refCurso, datos }) {
-  const puedo = datos?.puedo || { opinar: false, comentar: false, moderar: false };
-
-  return (
-    <>
-      <CursoSection id="valoraciones">
-        <CursoHeading title="Valoraciones de estudiantes" />
-        <div className="mt-8 lg:max-w-4xl">
-          {datos ? (
-            <ValoracionesDeCurso
-              refCurso={refCurso}
-              urlVolver={ficha.url}
-              inicial={datos}
-              exigeMatricula={datos.exigeMatricula}
-              puedo={puedo}
-            />
-          ) : (
-            <p className="text-sm text-edvanta-muted">Cargando valoraciones…</p>
-          )}
-          {/* Si algún día se muestran las del proveedor, irán aparte y
-              con su fecha. Nunca sumadas a las de Edvanta. */}
-          {ficha.valoracionesDelProveedor && (
-            <p className="mt-6 text-sm text-edvanta-muted">
-              Las valoraciones que {ficha.proveedor.nombre} publica en su sitio son suyas y
-              no se mezclan con las de Edvanta.
-            </p>
-          )}
-        </div>
-      </CursoSection>
-
-      <CursoSection id="preguntas">
-        <div className="lg:max-w-4xl">
-          <Comentarios
-            donde="curso"
-            sitio={`curso-${refCurso}`}
-            titulo="Preguntas y comentarios sobre este curso"
-            descripcion="No hace falta haber hecho el curso para preguntar. Esto se lee en público, así que no pongas aquí datos personales."
-            puedo={puedo}
-            invitacion="Entra con tu cuenta para preguntar. Cualquiera puede leer las respuestas."
-            cargar={(p) => comentariosDeCurso(refCurso, { pagina: p })}
-            publicar={(cuerpo, padreId) => comentarEnCurso(refCurso, { cuerpo, padreId })}
-            editar={(id, cuerpo) => editarComentario('curso', id, cuerpo)}
-            borrar={(id) => borrarComentario('curso', id)}
-            reportar={(id) => reportar('comentario_curso', id)}
-          />
-        </div>
-      </CursoSection>
-    </>
-  );
 }
 
 /* ── Página ───────────────────────────────────────────────── */
@@ -342,16 +89,18 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
   const [estado, setEstado] = useState('visitante'); // visitante | fuera | dentro
   const [estadoListo, setEstadoListo] = useState(false);
   const [oferta, setOferta] = useState(null);
-  const [camino, setCamino] = useState(null); // certificado | gratis mientras trabaja
-  // Los dos botones llevan a la landing de inscripción del curso.
+  const [camino, setCamino] = useState(null); // certificado mientras trabaja
   const caminoAuto = useRef(false);
-  const [trabajando, setTrabajando] = useState(false);
   const [error, setError] = useState('');
   const [opiniones, setOpiniones] = useState(null);
-  const [tarjetaVisible, setTarjetaVisible] = useState(true);
-  const tarjetaRef = useRef(null);
+  const [resumenNuevo, setResumenNuevo] = useState(null); // tras calificar
+  const [falloOpiniones, setFalloOpiniones] = useState(false);
+  const [unidad, setUnidad] = useState(0);
+  const [hayClase, setHayClase] = useState(false);
+  const [ventana, setVentana] = useState(false);
+  const cerrarVentana = useCallback(() => setVentana(false), []);
 
-  useEffect(() => { window.scrollTo(0, 0); }, [ref]);
+  useEffect(() => { window.scrollTo(0, 0); setUnidad(0); setVentana(false); setError(''); }, [ref]);
 
   useEffect(() => {
     let vivo = true;
@@ -413,23 +162,30 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
 
   // Las opiniones: el resumen va en el encabezado y el detalle más abajo.
   const refCurso = ficha ? (ficha.dondeSeEstudia === 'edvanta' ? ficha.id : (ficha.referencia || ref)) : null;
-  useEffect(() => {
-    if (!refCurso) return undefined;
+  const traerOpiniones = useCallback(() => {
     let vivo = true;
     setOpiniones(null);
-    opinionesDeCurso(refCurso).then((r) => { if (vivo && r.ok) setOpiniones(r.datos); });
+    setResumenNuevo(null);
+    setFalloOpiniones(false);
+    if (refCurso) {
+      opinionesDeCurso(refCurso).then((r) => {
+        if (!vivo) return;
+        if (r.ok) setOpiniones(r.datos); else setFalloOpiniones(true);
+      });
+    }
     return () => { vivo = false; };
   }, [refCurso]);
+  useEffect(() => traerOpiniones(), [traerOpiniones]);
 
-  // En el teléfono, cuando la tarjeta de acceso sale de la pantalla,
-  // aparece una barra fija con el mismo botón.
+  // Quien llega con «#opiniones» o «#preguntas» (por ejemplo, al volver de
+  // la cuenta) cae en esa sección cuando ya está pintada.
+  const listo = Boolean(ficha && (opiniones || falloOpiniones));
+  const irA = useRef(location.hash);
   useEffect(() => {
-    const el = tarjetaRef.current;
-    if (!el) return undefined;
-    const obs = new IntersectionObserver(([e]) => setTarjetaVisible(e.isIntersecting), { threshold: 0 });
-    obs.observe(el);
-    return () => obs.disconnect();
-  }, [ficha]);
+    if (!listo || irA.current.length < 2) return;
+    document.getElementById(decodeURIComponent(irA.current.slice(1)))?.scrollIntoView?.();
+    irA.current = '';
+  }, [listo]);
 
   useEffect(() => {
     if (!ficha) return;
@@ -463,34 +219,6 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
       ],
     });
   }, [ficha]);
-
-  const accion = useCallback(async () => {
-    if (!ficha) return;
-    setError('');
-    if (!ficha.capacidades.inscribirse) {
-      if (ficha.proveedor.enlace) window.open(ficha.proveedor.enlace, '_blank', 'noopener,noreferrer');
-      return;
-    }
-    // En el aula, el curso vive en la misma dirección: /aula/curso-de-…
-    const enAula = ficha.url?.startsWith('/curso-')
-      ? `/aula${ficha.url}`
-      : `/aula/curso/${String(ficha.id).replace('edvanta-', '')}`;
-    if (estado === 'dentro') { navigate(enAula); return; }
-    if (estado === 'visitante') {
-      // Vuelve directo al aula: allí se inscribe y entra a la clase que le toca.
-      navigate(`/cuenta?modo=registro&next=${encodeURIComponent(enAula)}`);
-      return;
-    }
-    setTrabajando(true);
-    const res = await inscribirme(Number(String(ficha.id).replace('edvanta-', '')));
-    setTrabajando(false);
-    if (res.ok) { navigate(enAula); return; }
-    if (res.motivo === 'sin_sesion') {
-      navigate(`/cuenta?modo=registro&next=${encodeURIComponent(enAula)}`);
-      return;
-    }
-    setError(res.mensaje || 'No pudimos inscribirte. Intenta de nuevo en un momento.');
-  }, [ficha, estado, navigate]);
 
   // «Estudiar con certificado»: crea la cuenta si hace falta, inscribe y
   // lleva al pago (Mercado Pago o PayPal). Al volver, cae en «Tu certificado».
@@ -530,23 +258,24 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
     estudiarConCertificado();
   }, [ficha, estado, estadoListo, location.search, location.pathname, location.hash, navigate, estudiarConCertificado]);
 
-  const estudiarGratis = useCallback(async () => {
-    setCamino('gratis');
-    try { await accion(); } finally { setCamino(null); }
-  }, [accion]);
-
-  const descripcion = useMemo(() => cleanHtml(ficha?.descripcionHtml), [ficha?.descripcionHtml]);
+  const seo = useMemo(() => (ficha ? preguntasDeCurso(ficha, EMISOR.nombre) : []), [ficha]);
+  const claseAbierta = useMemo(
+    () => (ficha ? claseDeMuestra(ficha.temario, destacadoDeCurso(ficha)?.clase?.slug) : null),
+    [ficha],
+  );
 
   if (fallo) {
     return (
-      <div className="curso-ficha min-h-screen bg-white">
+      <div className="min-h-screen bg-white">
         <SiteHeader />
-        <main className="curso-container py-20">
-          <CursoHeading as="h1" title={fallo}
-            desc="Puede que lo hayamos retirado o que el enlace esté mal copiado. Estos son los cursos abiertos." />
-          <div className="mt-7 flex flex-wrap gap-3">
-            <Btn to="/cursos">Ver todos los cursos</Btn>
-            <Btn to="/" variant="secondary">Volver al inicio</Btn>
+        <main className="pg u-no">
+          <div className="wrap">
+            <h1 className="h1 md">{fallo}</h1>
+            <p>Puede que lo hayamos retirado o que el enlace esté mal copiado. Estos son los cursos abiertos.</p>
+            <div className="act">
+              <Boton to="/cursos">Ver todos los cursos</Boton>
+              <Boton to="/" tono="s">Volver al inicio</Boton>
+            </div>
           </div>
         </main>
         <SiteFooter />
@@ -556,11 +285,9 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
 
   if (!ficha) {
     return (
-      <div className="curso-ficha min-h-screen bg-white">
+      <div className="min-h-screen bg-white">
         <SiteHeader />
-        <div className="curso-container py-24 text-center text-sm font-semibold text-edvanta-muted">
-          Cargando el curso…
-        </div>
+        <main className="pg u-no"><div className="wrap"><p role="status">Cargando el curso…</p></div></main>
       </div>
     );
   }
@@ -568,332 +295,136 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
   const propio = ficha.capacidades.inscribirse;
   const nombre = nombreDeCurso(ficha.titulo);
   const horas = textoDeHoras(ficha.certificado.horas) || duracion(ficha.duracionMinutos) || ficha.duracionTexto;
-  const resumenOpiniones = opiniones?.resumen;
+  const resumenOpiniones = resumenNuevo || opiniones?.resumen;
   const precioVisible = Number(oferta?.precio ?? ficha.certificado.precio) || 0;
-  // «Gratis» solo en los cursos sin precio: los demás se venden (20-nov).
-  const textoBoton = propio
-    ? (precioVisible > 0
-      ? { visitante: 'Crear mi cuenta', fuera: 'Inscribirme', dentro: 'Continuar aprendiendo' }
-      : { visitante: 'Crear cuenta gratis', fuera: 'Inscribirme gratis', dentro: 'Continuar aprendiendo' })[estado]
-    : ficha.proveedor.accion;
-  // Dos caminos: solo en los propios con certificado de pago y para quien aún no está dentro.
-  const conCaminos = propio && precioVisible > 0 && estado !== 'dentro';
-  const caminos = conCaminos
-    // «Con certificado» va directo a la compra (cuenta → inscripción → Mercado
-    // Pago); «Empezar la primera unidad gratis» entra directo al aula (22-nov).
-    ? {
-      onAbrir: (c) => {
-        medirCta(c === 'certificado' ? 'certificado' : 'primera_unidad', 'ficha', ficha.url);
-        if (c === 'certificado') estudiarConCertificado();
-        else navigate(rutaPrimeraUnidad(ficha.url));
-      },
-      trabajando: camino,
-    }
-    : null;
+  const destacado = destacadoDeCurso(ficha);
+  const conTemario = ficha.capacidades.verTemario && ficha.temario?.length > 0;
+  // El certificado se compra en los propios con precio, antes o después de
+  // entrar. Quien ya lo pagó cae en su certificado (lo dice el servidor).
+  const conCertificado = propio && precioVisible > 0;
+  const enAula = ficha.url?.startsWith('/curso-') ? `/aula${ficha.url}` : `/aula/curso/${String(ficha.id).replace('edvanta-', '')}`;
+
   const precioNota = precioVisible > 0
     ? (oferta?.conDescuento && oferta?.lista
-      ? `Oferta de lanzamiento: ${formatPrice(precioVisible)} COP; después, ${formatPrice(oferta.lista)} COP.`
+      ? `Curso completo con certificado: ${formatPrice(precioVisible)} COP, oferta de lanzamiento; después, ${formatPrice(oferta.lista)} COP.`
       : `Curso completo con certificado: ${formatPrice(precioVisible)} COP.`)
     : '';
-  const notaCertificado = {
-    available: precioVisible > 0
-      ? `Primera unidad abierta. ${precioNota}`
-      : 'Acceso gratis al contenido. El certificado se emite desde tu aula al completar el curso.',
-    pending_confirmation: 'Acceso gratis al contenido. Las condiciones del certificado están por confirmar.',
-    not_offered: 'Acceso gratis al contenido. Este curso no incluye certificado.',
-  }[ficha.certificado.estado] || 'Acceso gratis al contenido.';
-  const notaAcceso = propio
-    ? (estado === 'dentro'
+  const nota = !propio
+    ? `Se estudia en ${ficha.proveedor.nombre}. Edvanta lo seleccionó; no lo imparte.`
+    : estado === 'dentro'
       ? 'Ya estás inscrito. Puedes retomar el curso donde lo dejaste.'
-      : notaCertificado)
-    : `Se estudia en ${ficha.proveedor.nombre}. Edvanta lo seleccionó; no lo imparte.`;
-  const hayBoton = ficha.capacidades.irAlProveedor || propio;
+      : precioVisible > 0
+        ? `La primera unidad completa es gratis. ${precioNota}`
+        : ficha.certificado.estado === 'available'
+          ? 'Acceso gratis al contenido. El certificado se emite desde tu aula al completar el curso.'
+          : 'Acceso gratis al contenido. Este curso no incluye certificado.';
 
-  const boton = (extra = '', variante = 'primary') => (hayBoton ? (
-    <Btn size="lg" variant={variante} className={extra} onClick={accion}
-      loading={trabajando} loadingLabel="Un momento…" iconRight={propio ? ArrowRight : ExternalLink}>
-      {trabajando ? 'Un momento…' : textoBoton}
-    </Btn>
+  /**
+   * El botón principal, según quién mira: crear la cuenta (en una ventana),
+   * empezar la primera unidad, seguir el curso o ir a la otra plataforma.
+   */
+  const principal = (origen) => {
+    if (!propio) {
+      return ficha.capacidades.irAlProveedor && ficha.proveedor.enlace
+        ? <Boton href={ficha.proveedor.enlace} externo onClick={() => medirCta('proveedor', origen, ficha.url)}>{ficha.proveedor.accion}</Boton>
+        : null;
+    }
+    if (estado === 'dentro') return <Boton to={enAula}>Continuar el curso</Boton>;
+    if (estado === 'fuera') return <Boton to={rutaPrimeraUnidad(ficha.url)} onClick={() => medirCta('primera_unidad', origen, ficha.url)}>Estudiar gratis</Boton>;
+    return <Boton aria-haspopup="dialog" onClick={() => { medirCta('primera_unidad', origen, ficha.url); setVentana(true); }}>Crear cuenta gratis</Boton>;
+  };
+  const conCert = (origen, tono) => (conCertificado ? (
+    <BotonAccion tono={tono} cargando={camino === 'certificado'} onClick={() => { medirCta('certificado', origen, ficha.url); estudiarConCertificado(); }}>
+      Estudiar con certificado
+    </BotonAccion>
   ) : null);
 
   const incluye = [
     ficha.unidades && ficha.clases
-      ? `${ficha.unidades} unidades · ${ficha.clases} clases`
+      ? `${ficha.unidades} unidades y ${ficha.clases} clases`
       : ficha.clases ? `${ficha.clases} clases` : ficha.unidades ? `${ficha.unidades} unidades` : null,
     horas,
     ficha.nivel ? `Nivel ${ficha.nivel.toLowerCase()}` : null,
-    ficha.idioma ? `Idioma: ${ficha.idioma}` : null,
+    ficha.idioma ? `Idioma: ${ficha.idioma.toLowerCase()}` : null,
     ficha.modalidad || null,
-    propio ? 'Acceso desde el celular y el computador' : null,
+    propio ? 'Acceso las 24 horas desde el celular y el computador, con tu avance guardado clase a clase' : null,
     ficha.certificado.estado === 'available'
       ? (precioVisible > 0
         ? `Certificado de aprobación de Edvanta (incluido en el curso completo, ${formatPrice(precioVisible)} COP)`
         : 'Certificado de aprobación de Edvanta')
-      : ficha.certificado.estado === 'pending_confirmation'
-        ? `Certificado según ${ficha.proveedor.nombre}`
-        : null,
+      : ficha.certificado.estado === 'pending_confirmation' ? `Certificado según ${ficha.proveedor.nombre}` : null,
   ].filter(Boolean);
 
-  const tituloBeneficioCertificado = ficha.certificado.estado === 'available'
-    ? 'Certificado de aprobación'
-    : ficha.certificado.estado === 'not_offered'
-      ? 'Este curso no incluye certificado'
-      : `Certificado de ${ficha.proveedor.nombre}`;
-  const textoBeneficioCertificado = ficha.certificado.estado === 'available'
-    ? 'Al completar el curso, Edvanta te expide tu certificado con tu nombre, las horas del curso y un código para verificarlo.'
-    : ficha.certificado.estado === 'not_offered'
-      ? 'Al terminar el curso no se expide certificado.'
-      : `Las condiciones las define ${ficha.proveedor.nombre}. Consúltalas en su sitio antes de inscribirte.`;
-
-  const descripcionTemario = [
-    ficha.unidades ? `${ficha.unidades} unidades` : null,
-    ficha.clases ? `${ficha.clases} clases` : null,
-  ].filter(Boolean).join(' · ');
-
-  const tieneAside = Boolean(ficha.publico || ficha.requisitos);
-  const esEquipoEdvanta = propio && (!ficha.autoria || /edvanta/i.test(ficha.autoria));
+  const secciones = [
+    (destacado || ficha.queAprenderas.length > 0 || ficha.objetivo) && ['aprenderas', 'Qué aprenderás'],
+    ficha.guia && ['para-tu-trabajo', 'Para tu trabajo'],
+    conTemario && ['programa', 'Programa'],
+    claseAbierta && hayClase && ['porclase', 'La clase'],
+    ['certificado', 'Certificado'],
+    ['opiniones', 'Opiniones'],
+    ['preguntas', 'Preguntas'],
+  ].filter(Boolean);
+  const escuela = escuelaDeCurso(ficha);
+  const puedo = opiniones?.puedo || { opinar: false, comentar: false, moderar: false };
 
   return (
-    <div className="curso-ficha min-h-screen bg-white pb-20 lg:pb-0">
+    <div className="min-h-screen bg-white">
       <SiteHeader />
-
-      <FichaCursoHero
-        ficha={ficha}
-        nombre={nombre}
-        propio={propio}
-        horas={horas}
-        resumenOpiniones={resumenOpiniones}
-        textoBoton={textoBoton}
-        notaAcceso={notaAcceso}
-        hayBoton={hayBoton}
-        onAccion={accion}
-        trabajando={trabajando}
-        error={error}
-        tarjetaRef={tarjetaRef}
-        caminos={caminos}
-      />
-
-      <main>
-        {/* Cómo se estudia y qué certifica, de un vistazo. */}
-        <CursoSection first>
-          <div className="curso-benefits">
-            <BeneficioCurso
-              icon={MonitorSmartphone}
-              titulo={propio ? 'Modalidad 100 % virtual' : `Se estudia en ${ficha.proveedor.nombre}`}
-            >
-              {propio
-                ? 'El contenido está disponible las 24 horas para que estudies a tu ritmo, desde el celular o el computador. Tu avance queda guardado clase a clase.'
-                : `La inscripción y las clases ocurren en ${ficha.proveedor.nombre}. Edvanta lo seleccionó para su catálogo y te lleva hasta allí.`}
-            </BeneficioCurso>
-            <BeneficioCurso icon={Award} titulo={tituloBeneficioCertificado}>
-              {textoBeneficioCertificado}
-            </BeneficioCurso>
-          </div>
-
-          {incluye.length > 0 && (
-            <div className="curso-includes">
-              <h3 className="curso-includes-title">Este curso incluye</h3>
-              <ul className="curso-includes-list">
-                {incluye.map((t) => (
-                  <li key={t}>
-                    <Check className="h-4 w-4" strokeWidth={2.2} aria-hidden="true" />
-                    <span>{t}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-        </CursoSection>
-
-        {ficha.queAprenderas.length > 0 && (
-          <CursoSection id="aprenderas">
-            <CursoHeading title="Qué aprenderás" />
-            <ResultadosCurso
-              items={ficha.queAprenderas}
-              intro={propio
-                ? 'Al terminar el curso vas a poder:'
-                : `Según ${ficha.proveedor.nombre}, en este curso aprenderás a:`}
-            />
-          </CursoSection>
-        )}
-
-        {ficha.guia && <GuiaDelCurso guia={ficha.guia} />}
-
-        {ficha.capacidades.verTemario && (
-          <CursoSection id="contenido">
-            <CursoHeading
-              title="Contenido del curso"
-              desc={descripcionTemario
-                ? `${descripcionTemario}. Puedes revisar cada unidad antes de inscribirte.`
-                : 'Puedes revisar cada unidad antes de inscribirte.'}
-            />
-            <ContenidoCurso modulos={ficha.temario} />
-          </CursoSection>
-        )}
-
-        {(descripcion || ficha.resumen || ficha.publico || ficha.requisitos) && (
-          <CursoSection id="acerca">
-            <CursoHeading title="Acerca del curso" />
-            <div className={`curso-about-grid ${tieneAside ? '' : 'curso-about-grid--wide'}`.trim()}>
-              <div>
-                {descripcion ? (
-                  // eslint-disable-next-line react/no-danger
-                  <div className="ed-prose curso-prose" dangerouslySetInnerHTML={{ __html: descripcion }} />
-                ) : (
-                  <p className="max-w-[70ch] text-base leading-7 text-edvanta-muted">{ficha.resumen}</p>
-                )}
-                {!propio && (
-                  <p className="mt-4 max-w-[70ch] text-sm leading-7 text-edvanta-muted">
-                    Este curso se estudia en {ficha.proveedor.nombre}. Edvanta lo seleccionó para su
-                    catálogo; la inscripción y las clases ocurren en su plataforma.
-                  </p>
-                )}
-              </div>
-
-              {tieneAside && (
-                <aside className="curso-about-aside">
-                  {ficha.publico && (
-                    <div className="curso-info-card">
-                      <h3>¿A quién está dirigido?</h3>
-                      <p>{ficha.publico}</p>
-                    </div>
-                  )}
-                  {ficha.requisitos && (
-                    <div className="curso-info-card">
-                      <h3>Qué necesitas antes</h3>
-                      <p>{ficha.requisitos}</p>
-                    </div>
-                  )}
-                </aside>
-              )}
-            </div>
-          </CursoSection>
-        )}
-
-        <CursoSection id="quien">
-          <CursoHeading title={propio ? 'Quién lo prepara' : 'Quién lo imparte'} />
-          <div className="curso-teacher">
-            <span className="curso-teacher-icon">
-              <UserRound className="h-5 w-5" strokeWidth={1.8} aria-hidden="true" />
-            </span>
-            <div>
-              <h3>
-                {propio
-                  ? (esEquipoEdvanta ? 'Equipo académico de Edvanta' : ficha.autoria)
-                  : ficha.proveedor.imparte}
-              </h3>
-              <p>
-                {propio
-                  ? (esEquipoEdvanta
-                    ? 'Edvanta organiza este curso como una ruta de aprendizaje con recursos seleccionados: videos, documentos oficiales de las entidades que los publican y textos de apoyo escritos para el curso. Cada recurso mantiene a su autor; Edvanta hace la selección y el orden.'
-                    : 'Autoría de los contenidos de este curso para Edvanta.')
-                  : `Este curso lo imparte ${ficha.proveedor.imparte}. Edvanta lo seleccionó para su catálogo: la selección es nuestra, el contenido y la enseñanza son del proveedor.`}
-              </p>
-            </div>
-          </div>
-        </CursoSection>
-
-        <Certificado
+      <main className="pg cu">
+        <HeroeDeCurso
           ficha={ficha}
           nombre={nombre}
-          accion={accion}
-          boton={propio && !conCaminos ? boton() : null}
-          compra={conCaminos ? { oferta: oferta || { precio: precioVisible }, onComprar: () => { medirCta('certificado', 'ficha_precio', ficha.url); estudiarConCertificado(); }, ocupado: camino === 'certificado' } : {}}
+          escuela={escuela}
+          foto={fotoDeCurso(ficha)}
+          lead={destacado?.lead || resumenCorto(ficha.resumen)}
+          opiniones={resumenOpiniones}
+          acciones={<>{principal('ficha')}{conCert('ficha', 's')}</>}
+          nota={nota}
+          error={error}
+          claseAbierta={claseAbierta}
         />
+        <DatosDelCurso ficha={ficha} horas={horas} />
+        <BarraDeSecciones nombre={destacado?.corto || nombreCorto(nombre)} opiniones={resumenOpiniones} secciones={secciones} accion={principal('ficha_barra')} />
 
-        {/* La guía que lleva el curso a la práctica (Hotmart). Solo si hay una de verdad relacionada. */}
-        <GuiaDelTema curso={ficha} />
-
-        <CursoSection id="preguntas-frecuentes">
-          <CursoHeading title="Preguntas frecuentes" />
-          <div className="mt-6 max-w-4xl">
-            {/* Las mismas preguntas que el HTML del servidor (api/lib/html-de-ficha.js). */}
-            <Faq items={preguntasDeCurso(ficha, EMISOR.nombre)} />
-          </div>
-          {/* El canal que ya usa el resto del sitio. No se inventa otro. */}
-          <Card className="mt-8 max-w-4xl">
-            <h3 className="font-display text-lg font-bold text-edvanta-deep">¿Tienes más preguntas?</h3>
-            <p className="mt-1.5 text-sm leading-7 text-edvanta-muted">
-              Escríbenos y te respondemos sobre este curso en concreto.
-            </p>
-            <Btn href={EDVANTA_WHATSAPP_URL} external variant="secondary" size="sm" className="mt-4" iconRight={MessageCircle}>
-              Preguntar por WhatsApp
-            </Btn>
-          </Card>
-        </CursoSection>
-
-        <Participacion ficha={ficha} refCurso={refCurso} datos={opiniones} />
-
-        {relacionados.length > 0 && (
-          <CursoSection>
-            <CursoHeading title="Cursos relacionados" />
-            <div className="curso-related-grid">
-              {relacionados.map((r) => (
-                <a key={r.url} href={r.url} className="curso-related-card">
-                  <div className="curso-related-media">
-                    {r.portada ? (
-                      <img
-                        src={imagen(r.portada)}
-                        alt=""
-                        loading="lazy"
-                        decoding="async"
-                        onError={(e) => { e.currentTarget.style.visibility = 'hidden'; }}
-                      />
-                    ) : (
-                      <div className="flex h-full items-center justify-center">
-                        <GraduationCap className="h-8 w-8 text-edvanta-blue/30" aria-hidden="true" />
-                      </div>
-                    )}
-                  </div>
-                  <div className="curso-related-body">
-                    <p className="curso-related-source">{r.procedencia}</p>
-                    <p className="curso-related-title">{r.titulo}</p>
-                  </div>
-                </a>
-              ))}
-            </div>
-          </CursoSection>
+        <QueAprenderas ficha={ficha} destacado={destacado} onUnidad={setUnidad} />
+        {ficha.guia && <GuiaEditorial guia={ficha.guia} />}
+        {conTemario && (
+          <ProgramaDelCurso
+            temario={ficha.temario}
+            unidad={unidad}
+            onUnidad={setUnidad}
+            claseAbierta={claseAbierta}
+            clinico={escuela?.slug === 'salud-y-farmacia-clinica'}
+            notaPrimera={conCertificado ? 'Gratis con tu cuenta' : null}
+          />
+        )}
+        {claseAbierta && <ClasePorDentro clase={claseAbierta} destacada={destacado?.clase} onHay={setHayClase} />}
+        <QuienYParaQuien ficha={ficha} destacado={destacado} />
+        <CertificadoDelCurso ficha={ficha} nombre={nombre} oferta={oferta || { precio: precioVisible }} accion={conCert('ficha_precio', 'p') || principal('ficha_precio')} />
+        <OpinionesDelCurso
+          refCurso={refCurso}
+          urlVolver={ficha.url}
+          datos={opiniones}
+          fallo={falloOpiniones}
+          onReintentar={traerOpiniones}
+          onResumen={setResumenNuevo}
+        />
+        <GuiaPractica ficha={ficha} />
+        <PreguntasFrecuentes items={seo}>
+          <PreguntasDelCurso refCurso={refCurso} urlVolver={ficha.url} puedo={puedo} />
+        </PreguntasFrecuentes>
+        <AcercaDelCurso ficha={ficha} incluye={incluye} />
+        <CursosRelacionados
+          cursos={relacionados}
+          titulo={/^farmacoterapia/i.test(ficha.categoria || '') ? 'Sigue con otra farmacoterapia' : 'Sigue con otro curso del tema'}
+        />
+        {ventana && (
+          <Suspense fallback={null}>
+            <VentanaCuenta destino={rutaPrimeraUnidad(ficha.url)} onCerrar={cerrarVentana} />
+          </Suspense>
         )}
       </main>
-
       <SiteFooter />
-
-
-      {/* En el teléfono: el botón siempre a mano cuando la tarjeta ya no se ve. */}
-      {hayBoton && !tarjetaVisible && (
-        <div className="ed-barra-movil fixed inset-x-0 bottom-0 z-30 border-t border-edvanta-border bg-white/95 px-4 py-3 shadow-[0_-8px_24px_-12px_rgba(8,46,134,.25)] backdrop-blur lg:hidden">
-          <div className="mx-auto flex max-w-xl items-center gap-3">
-            <p className="hidden min-w-0 flex-1 truncate text-sm font-bold text-edvanta-deep min-[420px]:block">
-              {nombre}
-            </p>
-            {conCaminos ? (
-              <Btn
-                size="sm"
-                variant="primary"
-                className="w-full shrink-0 min-[420px]:w-auto"
-                onClick={() => { medirCta('certificado', 'ficha_barra_movil', ficha.url); estudiarConCertificado(); }}
-                loading={camino === 'certificado'}
-                loadingLabel="Un momento…"
-                iconRight={ArrowRight}
-              >
-                Estudiar con certificado
-              </Btn>
-            ) : (
-              <Btn
-                size="sm"
-                variant="primary"
-                className="w-full shrink-0 min-[420px]:w-auto"
-                onClick={accion}
-                loading={trabajando}
-                loadingLabel="Un momento…"
-                iconRight={propio ? ArrowRight : ExternalLink}
-              >
-                {trabajando ? 'Un momento…' : textoBoton}
-              </Btn>
-            )}
-          </div>
-        </div>
-      )}
     </div>
   );
 }

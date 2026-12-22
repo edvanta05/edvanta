@@ -4,6 +4,7 @@ import path from 'node:path';
 import {
   CLUSTERS, TEMAS, WEBINARS, rutaCluster, rutaTema, rutaWebinar,
 } from '../data/edvanta/comunidadWebinars';
+import { fechaDeSesion } from '../lib/agendaWebinars';
 import { ARTICULOS_COMUNIDAD_WEBINARS } from '../data/articulosComunidadWebinars';
 
 const RAIZ = path.resolve(__dirname, '../..');
@@ -51,5 +52,17 @@ describe('Comunidad y webinars', () => {
       expect(articulo.seoTitle.length).toBeLessThanOrEqual(65);
       expect(articulo.seoDescription.length).toBeLessThanOrEqual(161);
     }
+  });
+});
+
+describe('fecha de las sesiones', () => {
+  const hoy = new Date('2026-12-22T12:00:00-05:00');
+  it('sin fecha, o con una que no se entiende, queda por confirmar', () => {
+    expect(fechaDeSesion(undefined, hoy)).toEqual({ texto: 'Fecha por confirmar', pasada: false });
+    expect(fechaDeSesion('pronto', hoy)).toEqual({ texto: 'Fecha por confirmar', pasada: false });
+  });
+  it('la fecha vale hasta que termina ese día en Colombia', () => {
+    expect(fechaDeSesion('2026-12-22', hoy).pasada).toBe(false);
+    expect(fechaDeSesion('2026-12-21', hoy)).toEqual({ texto: '21 de diciembre de 2026', pasada: true });
   });
 });

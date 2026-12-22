@@ -29,6 +29,7 @@ const { output } = (await build({
     name: 'vista-previa',
     resolveId: (id) => (id === ENTRADA ? `\0${ENTRADA}.jsx` : null),
     load: (id) => (id === `\0${ENTRADA}.jsx` ? `import { createRoot } from 'react-dom/client';
+      import '/src/styles/edvanta-sitio.css';
       import ExperienciaDeClase from '/src/components/experiencia/ExperienciaDeClase.jsx';
       createRoot(document.getElementById('clase')).render(<ExperienciaDeClase data={window.CLASE} idBase="clase" />);` : null),
   }],
