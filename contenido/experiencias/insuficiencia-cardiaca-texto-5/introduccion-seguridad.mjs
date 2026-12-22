@@ -21,7 +21,7 @@ export default {
   objetivo: 'El objetivo de esta clase es que distingas tres trabajos que suelen mezclarse, seguridad, seguimiento y educación, y que sepas qué pregunta responde cada uno, qué ha demostrado y hasta dónde llega el tuyo.',
   gancho: {
     titulo: 'La del corazón y la de las manos',
-    texto: 'Pastora teje sombreros en Aguadas desde los nueve años. Tiene sesenta y seis. Hace tres semanas salió del hospital con insuficiencia cardíaca, y hoy viene por la segunda entrega. Se agarra del mostrador antes de hablar. «Es que me levanto y se me va la luz», dice. Pone encima un tarro azul. «Aquí están las del corazón, todas, no me falla ni una». Las revisas: están completas. Ya vas a felicitarla cuando ella saca del bolsillo del delantal un frasco pequeño. «Y esta es la de las manos, para que no me tiemblen al tejer. Esa no la cuento, porque no es del corazón».',
+    texto: 'Pastora cose carrieles de cuero en Jericó desde los quince años. Tiene sesenta y seis. Hace tres semanas salió del hospital con insuficiencia cardíaca, y hoy viene por la segunda entrega. Se agarra del mostrador antes de hablar. «Es que me levanto y se me va la luz», dice. Pone encima un tarro azul. «Aquí están las del corazón, todas, no me falla ni una». Las revisas: están completas. Ya vas a felicitarla cuando ella saca del bolsillo del delantal un frasco pequeño. «Y esta es la de las manos, para que no me tiemblen con la aguja. Esa no la cuento, porque no es del corazón».',
   },
   ilustraciones: [
     {
@@ -124,7 +124,7 @@ export default {
         'Vuelves con Pastora. Mareo al pararse, cuarenta y cuatro latidos y dos betabloqueadores no esperan al próximo control. Llamas a su médica mientras ella sigue sentada, con un vaso de agua. Le cuentas en tres frases qué toma, desde cuándo y cuánto tiene de pulso.',
         'La médica pide un electrocardiograma esa misma tarde y le indica no tomar la siguiente dosis de ninguno de los dos hasta que la vea. Hay medicamentos con los que esa orden sería peligrosa si se alargara. **Suspender de golpe y dejarlo así también hace daño**, y por eso quien la da es quien va a decidir cómo se vuelve a empezar [5].',
         'A los tres días Pastora trae la fórmula nueva. Se queda el carvedilol, que es el que protege su corazón, en una dosis más baja por ahora. El propranolol se fue. Su pulso está en sesenta y dos. «Pero mire», dice, y estira los dedos. Le tiemblan un poco. Ese problema también es de verdad, y ya tiene cita para revisarlo.',
-        'Antes de irse destapa el tarro azul y mete adentro un papelito doblado. Es la lista completa: la que escribieron juntas, con todo, hasta las gotas de los ojos. «Ahora sí cuento la de las manos», dice. «Aunque ya no la tome».',
+        'Antes de irse destapa el tarro azul y mete adentro un papelito doblado. Es la lista completa: la que hicieron ese día en el mostrador, con todo, hasta las gotas de los ojos. «Ahora sí cuento la de las manos», dice. «Aunque ya no la tome».',
       ],
     },
   ],
