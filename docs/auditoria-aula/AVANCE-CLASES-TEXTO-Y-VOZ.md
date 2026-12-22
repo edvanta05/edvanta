@@ -74,7 +74,7 @@ El 22-dic-2026 Karla aprobó esta plantilla para todas las clases de todos los c
 1. `node scripts/nueva-clase.mjs <paquete> <archivo> "<título exacto>"` y escribir.
 2. `node scripts/revisar-clases-texto.mjs <paquete> [enlaces]`
 3. `node scripts/generar-audio-clases.mjs <paquete> --guion` (leer cómo suena) y luego sin opciones (gasta caracteres de ElevenLabs).
-4. `node scripts/generar-migracion-experiencias.mjs <paquete>`: agrega el audio que siga vigente. Una migración aplicada no se edita; la siguiente es ≥ 218 (213 a 217 están reservadas para Farmacología Gastrointestinal).
+4. `node scripts/generar-migracion-experiencias.mjs <paquete>`: agrega el audio que siga vigente. Una migración aplicada no se edita; la siguiente es ≥ 224 (213 a 217 están reservadas para Farmacología Gastrointestinal y 218 a 223 para Insuficiencia Cardíaca).
 5. `node scripts/vista-previa-clase.mjs <paquete> <número> <salida.html>`
 6. Publicar: el sitio guarda cada clase al compilar y suele adelantarse a la migración de la API. Cuando `api.edvanta.co/api/clase-publica/…` ya entregue la clase nueva, relanzar «Desplegar en Amplify» (Actions → Run workflow) y revisar la página.
 
