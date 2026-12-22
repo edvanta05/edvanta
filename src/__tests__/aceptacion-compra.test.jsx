@@ -67,15 +67,10 @@ describe('aceptación expresa antes de pagar un curso (Ley 1480, art. 47)', () =
   });
 
   it('todos los caminos que compran un curso envían la aceptación', () => {
-    const archivos = [
-      'src/lib/misCursos.js',
-      'src/aula/certificadoEstado.js',
-      'src/aula/pages/curso/CertificadoCurso.jsx',
-      'src/components/CartDrawer.jsx',
-    ];
+    // La casilla del carrito se prueba en carrito-pagina.test.jsx.
+    const archivos = ['src/lib/compra.js', 'src/components/CartDrawer.jsx'];
     for (const f of archivos) {
       const s = readFileSync(join(RAIZ, f), 'utf8');
-      expect(s, f).toMatch(/pedirAceptacion\(/);
       expect(s, f).toContain('aceptaTerminos: true');
     }
   });

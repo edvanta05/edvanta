@@ -6,9 +6,9 @@
  *  correctos para que vendan mucho». En la ficha, las clases abiertas,
  *  los artículos, los casos clínicos, los exámenes y el vademécum:
  *
- *   · Principal: «Estudiar con certificado» → compra directa
- *     (/curso-de-…/inscripcion?camino=certificado: cuenta si hace falta,
- *     inscripción y Mercado Pago, sin mostrar la landing).
+ *   · Principal: «Estudiar con certificado» → /carrito con el curso
+ *     (/curso-de-…/inscripcion?camino=certificado lo agrega y lo abre, sin
+ *     mostrar la landing).
  *   · Secundario: «Empezar la primera unidad gratis» → entra directo al
  *     aula (/curso-de-…/inscripcion?camino=gratis).
  *   · El precio real, con su condición (Ley 1480: la publicidad obliga).

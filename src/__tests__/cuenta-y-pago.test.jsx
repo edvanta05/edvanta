@@ -19,7 +19,7 @@ vi.mock('../utils/analytics', () => ({ trackEvent: vi.fn() }));
 
 const { default: ProfessionalAccount, friendlyAuthError } = await import('../pages/ProfessionalAccount.jsx');
 
-const NEXT = encodeURIComponent('/curso-de-farmacologia-renal/inscripcion?camino=certificado');
+const NEXT = encodeURIComponent('/carrito/pago?curso=7');
 const abrir = () => render(
   <MemoryRouter initialEntries={[`/cuenta?modo=registro&next=${NEXT}`]}><ProfessionalAccount /></MemoryRouter>,
 );

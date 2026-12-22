@@ -3,47 +3,37 @@
  * arriba y la tarjeta junto al texto.
  *
  * Quien estudia gratis un curso que cobra el certificado ve su precio real
- * (con el plazo de su descuento) y abre el pago de una vez: ya tiene cuenta
- * y está inscrito. Para los demás, lleva a «Tu certificado».
+ * (con el plazo de su descuento) y lo lleva al carrito. Para los demás, lleva a «Tu certificado».
  */
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import { estadoDelCertificado, estudiaGratis, pagarCertificado } from '../certificadoEstado';
+import { cursoDelCertificado, estadoDelCertificado, estudiaGratis } from '../certificadoEstado';
+import { useComprarCurso } from '../../lib/useComprarCurso';
 
 const pesos = (n) => `$${Number(n).toLocaleString('es-CO')}`;
 const fecha = (iso) => new Date(iso).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', timeZone: 'America/Bogota' });
 const Flecha = () => <i aria-hidden="true"><ArrowRight className="i" /></i>;
 
-export function useCertificado(courseId, volverA) {
+export function useCertificado(courseId, cursoSlug) {
   // undefined: todavía no se sabe; null: la consulta falló.
   const [d, setD] = useState(undefined);
-  const [pagando, setPagando] = useState(false);
-  const [error, setError] = useState('');
+  const comprar = useComprarCurso();
   useEffect(() => {
     let vivo = true;
     estadoDelCertificado(courseId).then((r) => { if (vivo) setD(r); });
     return () => { vivo = false; };
   }, [courseId]);
-  const pagar = async () => {
-    setPagando(true);
-    setError('');
-    try {
-      await pagarCertificado(courseId, volverA);
-    } catch (e) {
-      if (!e?.cancelado) setError(e.message);
-      setPagando(false);
-    }
-  };
-  return { listo: d !== undefined, gratis: estudiaGratis(d), pago: d?.pago || null, emitido: Boolean(d?.certificado), pagando, error, pagar };
+  const pagar = () => comprar(cursoDelCertificado(courseId, d, cursoSlug));
+  return { listo: d !== undefined, gratis: estudiaGratis(d), pago: d?.pago || null, emitido: Boolean(d?.certificado), pagar };
 }
 
 export function BotonCertificado({ certificado: c, ruta, className = 'bt w' }) {
   if (!c.listo) return null;
   if (!c.gratis) return <Link className={className} to={ruta}>{c.emitido ? 'Ver mi certificado' : 'Tu certificado'}<Flecha /></Link>;
   return (
-    <button type="button" className={className} onClick={c.pagar} disabled={c.pagando}>
-      {c.pagando ? 'Abriendo el pago…' : 'Estudiar con certificado'}<Flecha />
+    <button type="button" className={className} onClick={c.pagar}>
+      Estudiar con certificado<Flecha />
     </button>
   );
 }
@@ -66,7 +56,6 @@ export function TarjetaCertificado({ certificado: c, ruta, cursoSlug }) {
         <p>{c.emitido ? 'Descárgalo o compártelo cuando lo necesites.' : 'Al completar el curso emites tu certificado verificable.'}</p>
       )}
       <BotonCertificado certificado={c} ruta={ruta} className="bt p" />
-      {c.error && <p role="alert" className="er">{c.error}</p>}
     </>
   );
 }

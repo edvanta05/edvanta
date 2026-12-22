@@ -45,7 +45,7 @@ export function FotoDeCurso({ foto }) {
   );
 }
 
-export function HeroeDeCurso({ ficha, nombre, escuela, foto, lead, opiniones, acciones, nota, error, claseAbierta }) {
+export function HeroeDeCurso({ ficha, nombre, escuela, foto, lead, opiniones, acciones, nota, claseAbierta }) {
   const propio = ficha.capacidades.inscribirse;
   const [antes, despues] = partirTitulo(nombre);
   const largo = nombre.length > 90 ? ' u-xl' : nombre.length > 58 ? ' u-lg' : '';
@@ -76,7 +76,6 @@ export function HeroeDeCurso({ ficha, nombre, escuela, foto, lead, opiniones, ac
             </div>
           )}
           <div className="act">{acciones}</div>
-          {error && <p className="u-er" role="alert">{error}</p>}
           <p className="u-nt">{nota}</p>
           <div className="u-lk">
             {claseAbierta && <Link to={claseAbierta.ruta}><Play className="i" aria-hidden="true" />Ver una clase abierta</Link>}

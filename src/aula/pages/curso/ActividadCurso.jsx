@@ -213,7 +213,6 @@ export default function ActividadCurso() {
           {editable && detail.data?.revisionIncluida === false ? (
             <RecordatorioCertificado
               courseId={courseId}
-              volverA={rutas.certificado}
               fijo
               titulo="Para enviar esta actividad, estudia con certificado"
             />

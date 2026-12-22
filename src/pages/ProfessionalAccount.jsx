@@ -88,9 +88,9 @@ export default function ProfessionalAccount() {
     () => safeNextPath(searchParams.get('next'), '/app'),
     [searchParams],
   );
-  // Viene a comprar el certificado de un curso: la página habla de eso y
-  // de nada más, y al terminar vuelve directo al pago (pedido de Karla, 20-nov).
-  const compra = /[?&]camino=certificado\b/.test(nextPath);
+  // Viene del carrito a comprar un curso: la página habla de eso y de nada
+  // más, y al terminar vuelve directo al pago (pedido de Karla, 20-nov).
+  const compra = /^\/carrito\/pago\b|[?&]camino=certificado\b/.test(nextPath);
   // Al confirmar el correo, el enlace también vuelve a donde iba la persona.
   const regreso = nextPath !== '/app' ? `/app?next=${encodeURIComponent(nextPath)}` : '/app';
 
@@ -311,12 +311,12 @@ export default function ProfessionalAccount() {
               <p className="ed-eyebrow">{compra ? 'Tu certificado' : 'Tu espacio profesional'}</p>
               <h1 className="mt-3 text-4xl font-extrabold leading-[1.08] tracking-[-0.03em] text-edvanta-blue sm:text-5xl">{compra ? 'Un paso y pasas al pago' : 'Convierte tus intereses en un plan que puedas seguir'}</h1>
               <p className="mt-5 text-lg leading-8 text-edvanta-muted">{compra
-                ? 'Crea tu cuenta o entra para que el certificado quede a tu nombre. Después vas directo al pago seguro con Mercado Pago: tarjeta, PSE, Nequi o Efecty.'
+                ? 'Crea tu cuenta o entra para que el certificado quede a tu nombre. Después vuelves a tu pedido para elegir el medio de pago.'
                 : 'Guarda cursos, organiza rutas y concentra en un solo lugar las decisiones que fortalecen tu perfil.'}</p>
               <div className="mt-8 grid gap-4 sm:grid-cols-3">
                 {(compra ? [
                   [CheckCircle2, 'Certificado a tu nombre'],
-                  [CheckCircle2, 'Pago seguro con Mercado Pago'],
+                  [CheckCircle2, 'Tu carrito se conserva'],
                   [CheckCircle2, 'Acompañamiento por WhatsApp'],
                 ] : [
                   [BriefcaseBusiness, 'Define una carrera objetivo'],
@@ -337,7 +337,7 @@ export default function ProfessionalAccount() {
                 <h2 className="mt-4 text-2xl font-bold text-edvanta-deep">{compra ? 'Falta un toque: confirma tu correo' : 'Confirma tu correo'}</h2>
                 <p className="mt-2 text-sm leading-6 text-edvanta-muted">
                   Te enviamos un enlace a <strong className="break-all text-edvanta-deep">{porConfirmar}</strong>. Ábrelo desde este mismo celular
-                  {compra ? ' y pasas directo al pago con Mercado Pago.' : ' y entras a tu cuenta.'}
+                  {compra ? ' y vuelves a tu pedido para pagar.' : ' y entras a tu cuenta.'}
                 </p>
                 <ol className="mt-4 list-decimal space-y-1.5 pl-5 text-sm leading-6 text-edvanta-muted">
                   <li>Abre tu correo y busca el mensaje de Edvanta.</li>
@@ -372,7 +372,7 @@ export default function ProfessionalAccount() {
               </div>
 
               <h2 className="mt-6 text-2xl font-bold text-edvanta-deep">{compra ? (mode === 'login' ? 'Entra para pagar tu certificado' : 'Crea tu cuenta para pagar') : (mode === 'login' ? 'Continúa con tu plan' : 'Crea tu perfil profesional')}</h2>
-              <p className="mt-2 text-sm leading-6 text-edvanta-muted">{compra ? 'Toma menos de un minuto. Luego vas directo a Mercado Pago.' : (mode === 'login' ? 'Accede a tus cursos guardados y rutas activas.' : 'La configuración inicial toma menos de tres minutos.')}</p>
+              <p className="mt-2 text-sm leading-6 text-edvanta-muted">{compra ? 'Toma menos de un minuto. Luego vuelves a tu pedido para pagar.' : (mode === 'login' ? 'Accede a tus cursos guardados y rutas activas.' : 'La configuración inicial toma menos de tres minutos.')}</p>
 
               {!supabaseConfigured && (
                 <div className="mt-5 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm leading-6 text-amber-900">El registro todavía no está configurado en este entorno.</div>

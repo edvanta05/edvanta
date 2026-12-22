@@ -62,7 +62,7 @@ describe('la página del carrito', () => {
     respuestas['/me/courses'] = 401;
     abrir('/carrito/pago', [CURSO]);
     const entrar = await screen.findByRole('link', { name: 'Entrar o crear mi cuenta' });
-    expect(entrar.getAttribute('href')).toBe('/cuenta?next=%2Fcarrito%2Fpago');
+    expect(entrar.getAttribute('href')).toBe('/cuenta?modo=registro&next=%2Fcarrito%2Fpago%3Fcurso%3D7');
     fireEvent.click(screen.getByRole('button', { name: /^Pagar/ }));
     expect(screen.getByText('Marca la casilla para continuar al pago.')).toBeTruthy();
     expect(pedidos.some(([u]) => u.includes('checkout'))).toBe(false);

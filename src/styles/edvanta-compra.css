@@ -15,6 +15,7 @@
 :where(.pg) .q-l .q-in{max-width:720px;padding-top:34px}
 :where(.pg) .q h1{font-size:clamp(38px,4.5vw,66px);line-height:1.02}
 .pg .q-ld{font-size:18px;margin-top:14px}
+.pg .q-carga{display:grid;place-items:center;min-height:60vh;padding:24px;text-align:center}
 :where(.pg) .q section{margin-top:46px}
 :where(.pg) .q section h2{font-size:25px;margin-bottom:18px}
 :where(.pg) .q-f{display:block;border:1px solid #c5c0dc;padding:13px 22px 0;height:82px;background:#fff;transition:border-color .25s,box-shadow .25s;position:relative}

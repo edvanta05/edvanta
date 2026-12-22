@@ -25,7 +25,9 @@ import { apiUrl } from '../config/api';
 import { datosDelHtml } from '../lib/datosIniciales';
 import { formatPrice } from '../utils/format';
 import { nombreDeCurso } from '../lib/slug';
-import { miAula, inscribirme, pagarCertificado, precioDelCertificado } from '../lib/misCursos';
+import { miAula, precioDelCertificado } from '../lib/misCursos';
+import { cursoPagado, cursoParaCarrito } from '../lib/compra';
+import { useComprarCurso } from '../lib/useComprarCurso';
 import { medirCta, rutaPrimeraUnidad } from '../components/curso/BotonesDeCompra';
 import { EMISOR, textoDeHoras } from '../lib/certificado/formato';
 import { opinionesDeCurso } from '../lib/opiniones';
@@ -91,7 +93,7 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
   const [oferta, setOferta] = useState(null);
   const [camino, setCamino] = useState(null); // certificado mientras trabaja
   const caminoAuto = useRef(false);
-  const [error, setError] = useState('');
+  const comprar = useComprarCurso();
   const [opiniones, setOpiniones] = useState(null);
   const [resumenNuevo, setResumenNuevo] = useState(null); // tras calificar
   const [falloOpiniones, setFalloOpiniones] = useState(false);
@@ -100,7 +102,7 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
   const [ventana, setVentana] = useState(false);
   const cerrarVentana = useCallback(() => setVentana(false), []);
 
-  useEffect(() => { window.scrollTo(0, 0); setUnidad(0); setVentana(false); setError(''); }, [ref]);
+  useEffect(() => { window.scrollTo(0, 0); setUnidad(0); setVentana(false); }, [ref]);
 
   useEffect(() => {
     let vivo = true;
@@ -220,43 +222,28 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
     });
   }, [ficha]);
 
-  // «Estudiar con certificado»: crea la cuenta si hace falta, inscribe y
-  // lleva al pago (Mercado Pago o PayPal). Al volver, cae en «Tu certificado».
-  const estudiarConCertificado = useCallback(async () => {
+  // «Estudiar con certificado»: deja el curso en el carrito y lo abre. Quien
+  // ya lo pagó va a su certificado.
+  const estudiarConCertificado = useCallback(async (opciones) => {
     if (!ficha) return;
-    setError('');
     const id = Number(String(ficha.id).replace('edvanta-', ''));
-    const enAula = ficha.url?.startsWith('/curso-') ? `/aula${ficha.url}` : `/aula/curso/${id}`;
-    const registro = () => navigate(`/cuenta?modo=registro&next=${encodeURIComponent(`${ficha.url}?camino=certificado`)}`);
-    if (estado === 'visitante') { registro(); return; }
-    setCamino('certificado');
-    if (estado === 'fuera') {
-      const r = await inscribirme(id);
-      if (!r.ok) {
-        setCamino(null);
-        if (r.motivo === 'sin_sesion') registro();
-        else setError(r.mensaje || 'No pudimos inscribirte. Intenta de nuevo en un momento.');
-        return;
-      }
-      setEstado('dentro');
+    if (estado === 'dentro') {
+      setCamino('certificado');
+      const pagado = await cursoPagado(id);
+      setCamino(null);
+      if (pagado) { navigate(`${ficha.url?.startsWith('/curso-') ? `/aula${ficha.url}` : `/aula/curso/${id}`}/certificado`, opciones); return; }
     }
-    const p = await pagarCertificado(id, `${enAula}/certificado`);
-    if (p.ok) { window.location.href = p.destino; return; }
-    setCamino(null);
-    if (p.motivo === 'sin_sesion') registro();
-    else if (p.motivo === 'certificado_pagado' || p.motivo === 'certificado_emitido') navigate(`${enAula}/certificado`);
-    else setError(p.mensaje);
-  }, [ficha, estado, navigate]);
+    comprar(cursoParaCarrito({ ...ficha, precio: oferta?.precio ?? ficha.certificado.precio }), opciones);
+  }, [ficha, estado, oferta, navigate, comprar]);
 
-  // Volvió de crear la cuenta con «?camino=certificado»: sigue al pago.
+  // Un enlace con «?camino=certificado» abre el carrito de una vez.
   useEffect(() => {
     if (!ficha || !estadoListo || caminoAuto.current) return;
     if (new URLSearchParams(location.search).get('camino') !== 'certificado') return;
-    if (estado === 'visitante') return;
+    if (!ficha.capacidades.inscribirse || !(Number(ficha.certificado?.precio) > 0)) return;
     caminoAuto.current = true;
-    navigate(`${location.pathname}${location.hash}`, { replace: true });
-    estudiarConCertificado();
-  }, [ficha, estado, estadoListo, location.search, location.pathname, location.hash, navigate, estudiarConCertificado]);
+    estudiarConCertificado({ replace: true });
+  }, [ficha, estadoListo, location.search, estudiarConCertificado]);
 
   const seo = useMemo(() => (ficha ? preguntasDeCurso(ficha, EMISOR.nombre) : []), [ficha]);
   const claseAbierta = useMemo(
@@ -380,7 +367,6 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
           opiniones={resumenOpiniones}
           acciones={<>{principal('ficha')}{conCert('ficha', 's')}</>}
           nota={nota}
-          error={error}
           claseAbierta={claseAbierta}
         />
         <DatosDelCurso ficha={ficha} horas={horas} />

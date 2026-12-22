@@ -3,17 +3,19 @@
  * página que la ofrezca (la landing /curso-de-…/inscripcion).
  *
  *  · estado: visitante | fuera | dentro (y `listo` cuando ya se sabe).
- *  · conCertificado(): crea la cuenta si hace falta (vuelve con
- *    ?camino=certificado), inscribe y abre el pago (Mercado Pago o PayPal); al pagar vuelve
- *    a «Tu certificado» en el aula.
+ *  · conCertificado(): deja el curso en el carrito y lo abre; la cuenta se
+ *    pide al pagar. Quien ya lo pagó va a «Tu certificado» en el aula.
  *  · gratis(): crea la cuenta si hace falta, inscribe y entra al aula.
  */
 import { useCallback, useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { inscribirme, miAula, pagarCertificado } from './misCursos';
+import { cursoPagado, cursoParaCarrito } from './compra';
+import { inscribirme, miAula } from './misCursos';
+import { useComprarCurso } from './useComprarCurso';
 
 export function useInscripcion(ficha, { volverTras = '' } = {}) {
   const navigate = useNavigate();
+  const comprar = useComprarCurso();
   const [estado, setEstado] = useState('visitante');
   const [listo, setListo] = useState(false);
   const [trabajando, setTrabajando] = useState(null); // certificado | gratis
@@ -48,19 +50,17 @@ export function useInscripcion(ficha, { volverTras = '' } = {}) {
     return false;
   }, [estado, id, registro]);
 
-  const conCertificado = useCallback(async () => {
+  const conCertificado = useCallback(async ({ precio, ...opciones } = {}) => {
     if (!id) return;
     setError('');
-    if (estado === 'visitante') { registro('certificado'); return; }
-    setTrabajando('certificado');
-    if (!(await asegurarInscripcion('certificado'))) { setTrabajando(null); return; }
-    const p = await pagarCertificado(id, `${enAula}/certificado`);
-    if (p.ok) { window.location.href = p.destino; return; }
-    setTrabajando(null);
-    if (p.motivo === 'sin_sesion') registro('certificado');
-    else if (p.motivo === 'certificado_pagado' || p.motivo === 'certificado_emitido') navigate(`${enAula}/certificado`);
-    else setError(p.mensaje);
-  }, [id, estado, registro, asegurarInscripcion, enAula, navigate]);
+    if (estado === 'dentro') {
+      setTrabajando('certificado');
+      const pagado = await cursoPagado(id);
+      setTrabajando(null);
+      if (pagado) { navigate(`${enAula}/certificado`, opciones); return; }
+    }
+    comprar(cursoParaCarrito({ ...ficha, precio: precio ?? ficha.certificado?.precio }), opciones);
+  }, [id, estado, ficha, enAula, navigate, comprar]);
 
   const gratis = useCallback(async () => {
     if (!id) return;

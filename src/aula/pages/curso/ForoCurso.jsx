@@ -136,7 +136,7 @@ export default function ForoCurso() {
       {detail.loading && !detail.data && <LoadingBlock rows={5} label="Cargando el foro" />}
       {detail.error && !detail.data && <ErrorState error={detail.error} onRetry={detail.reload} />}
       {error && (error.code === 'curso_de_pago'
-        ? <RecordatorioCertificado fijo courseId={courseId} volverA={rutas.certificado} titulo="Participar en este foro es parte del curso completo" />
+        ? <RecordatorioCertificado fijo courseId={courseId} titulo="Participar en este foro es parte del curso completo" />
         : <Alert tone="danger" className="mb-4">{error.message}</Alert>)}
       {detail.data && (
         <div className="flex flex-col gap-5">

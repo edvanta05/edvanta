@@ -15,7 +15,6 @@
  */
 
 import { apiUrl } from '../config/api';
-import { pedirAceptacion } from './aceptacionCompra';
 
 /**
  * ¿Hay rastro de una sesión de Edvanta en este navegador?
@@ -144,34 +143,4 @@ export async function precioDelCertificado(courseId) {
   } catch {
     return null;
   }
-}
-
-/**
- * Inicia el pago del certificado y devuelve `destino`, el enlace de pago
- * (Mercado Pago o PayPal, según elija la persona). `volverA` es la página
- * del sitio a la que vuelve al pagar: «Tu certificado», que confirma PayPal.
- */
-export async function pagarCertificado(courseId, volverA) {
-  // PayPal se ofrece solo si la API lo tiene configurado; si el precio no
-  // llega, el pago sigue con Mercado Pago.
-  const oferta = await precioDelCertificado(courseId);
-  // Aceptación expresa de los términos y del acceso inmediato (Ley 1480, art. 47).
-  const medio = await pedirAceptacion({ paypal: oferta?.paypal });
-  if (!medio) return { ok: false, motivo: 'cancelado' };
-  const conPayPal = medio === 'paypal';
-  const res = await conSesion(conPayPal ? '/me/paypal/orden' : '/me/checkout', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ items: [{ id: `certificado-${Number(courseId)}` }], volverA, aceptaTerminos: true }),
-  });
-  if (!res) return { ok: false, motivo: 'sin_sesion' };
-  let datos = null;
-  try { datos = await res.json(); } catch { /* sin cuerpo */ }
-  const destino = conPayPal ? datos?.aprobarUrl : datos?.initPoint;
-  if (res.ok && destino) return { ok: true, destino, medio };
-  return {
-    ok: false,
-    motivo: datos?.error?.code || 'error',
-    mensaje: datos?.error?.message || 'No pudimos iniciar el pago. Intenta de nuevo en un momento.',
-  };
 }

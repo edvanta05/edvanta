@@ -277,9 +277,9 @@ function Clase({ d, ruta }) {
   const [ocupado, setOcupado] = useState(false);
   const estudio = useClaseConSesion(curso, clase);
 
-  // Si el curso cobra el certificado, el botón principal lleva directo a la
-  // compra: la inscripción con «?camino=certificado» crea la cuenta si hace
-  // falta, inscribe y abre Mercado Pago (pedido de Karla, 20-nov).
+  // Si el curso cobra el certificado, el botón principal lleva a la
+  // compra: la inscripción con «?camino=certificado» deja el curso en el
+  // carrito y lo abre (pedido de Karla, 22-dic).
   const conCertificado = Number(curso.precioCertificado) > 0;
   const compraDirecta = `/${curso.slug}/inscripcion?camino=certificado`;
   const medir = (camino, origen) => () => medirCta(camino, origen, curso.slug, { clase: ruta });

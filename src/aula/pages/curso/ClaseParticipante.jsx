@@ -100,7 +100,7 @@ export default function ClaseParticipante() {
   const [completeError, setCompleteError] = useState(null);
   const [announce, setAnnounce] = useState('');
   const mediaPlaying = useRef(false);
-  const certificado = useCertificado(courseId, rutas.certificado);
+  const certificado = useCertificado(courseId, data.courseSlug);
 
   // Abrir la clase (registra el inicio). Si está bloqueada, vuelve a la portada.
   useEffect(() => {
@@ -242,7 +242,7 @@ export default function ClaseParticipante() {
         certificado={<TarjetaCertificado certificado={certificado} ruta={rutas.certificado} cursoSlug={data.courseSlug} />}
         // En pantallas grandes el precio y el botón ya están en la barra y en
         // la tarjeta del certificado; en el teléfono va esta franja.
-        banner={<div className="c-bn"><BarraCertificado courseId={courseId} cursoSlug={data.courseSlug} volverA={rutas.certificado} muestra={Boolean(data.acceso && !data.acceso.completo)} /></div>}
+        banner={<div className="c-bn"><BarraCertificado courseId={courseId} cursoSlug={data.courseSlug} muestra={Boolean(data.acceso && !data.acceso.completo)} /></div>}
         footerActions={(
           <>
             <Button size="sm" variant="secondary" icon={ClipboardCheck} to={rutas.evaluacion}>Evaluación</Button>
@@ -265,7 +265,6 @@ export default function ClaseParticipante() {
             <RecordatorioCertificado
               fijo
               courseId={courseId}
-              volverA={rutas.certificado}
               curso={data.snapshot.course.title}
               titulo="Esta clase es parte del curso completo"
             />
@@ -287,7 +286,6 @@ export default function ClaseParticipante() {
             {/* Quien estudia gratis ve, en cada clase, cómo pasarse al certificado. */}
             <RecordatorioCertificado
               courseId={courseId}
-              volverA={rutas.certificado}
               curso={data.snapshot.course.title}
               claseCompletada={(data.lessonStates[current.id] || {}).status === 'completado'}
               avance={data.enrollment.progressPct}

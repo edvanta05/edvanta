@@ -24,9 +24,9 @@
  *  aula y Mercado Pago. Sin cupones ni urgencias inventadas: el único
  *  plazo es el real, los 7 días desde la inscripción.
  *
- *  COMPRA EN UN CLIC. /<curso>/inscripcion?camino=certificado crea la
- *  cuenta si hace falta, pide la aceptación de los términos y abre
- *  Mercado Pago (tarjeta, PSE, Nequi o Efecty). Cuando el pago se
+ *  COMPRA. /<curso>/inscripcion?camino=certificado deja el curso en el
+ *  carrito y lo abre; en /carrito/pago se pide la cuenta, los términos y
+ *  el medio (Mercado Pago o PayPal). Cuando el pago se
  *  aprueba, el curso completo se abre solo.
  *
  *  ENVÍO. Variable CAMPANA_GESTION_CALIDAD en el servidor:

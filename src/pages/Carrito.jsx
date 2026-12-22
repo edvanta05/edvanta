@@ -20,7 +20,7 @@ import { portadaDe } from '../data/portadas';
 import { TEXTO_ACEPTACION } from '../lib/aceptacionCompra';
 import { precioDelCertificado } from '../lib/misCursos';
 import {
-  capturarPayPal, correoValido, cursoDe, cursoPagado, guardarCompra, iniciarCompra, leerCompra, leerRetorno, miCuenta, olvidarCompra,
+  buscarCursoParaCarrito, capturarPayPal, correoValido, cursoDe, cursoPagado, guardarCompra, iniciarCompra, leerCompra, leerRetorno, miCuenta, olvidarCompra,
 } from '../lib/compra';
 import { updatePageSeo } from '../utils/seo';
 
@@ -330,7 +330,7 @@ function PasoPago() {
                 {cuenta === null && (
                   <>
                     <p>Entra con tu cuenta y el curso queda a tu nombre. Tu carrito se conserva.</p>
-                    <Link ref={entrar} className="btn v" to={`/cuenta?next=${encodeURIComponent('/carrito/pago')}`} aria-describedby={fallas.cuenta ? 'falla-cuenta' : undefined}>Entrar o crear mi cuenta</Link>
+                    <Link ref={entrar} className="btn v" to={`/cuenta?modo=registro&next=${encodeURIComponent(`/carrito/pago?curso=${cursos.map((p) => p.curso).join(',')}`)}`} aria-describedby={fallas.cuenta ? 'falla-cuenta' : undefined}>Entrar o crear mi cuenta</Link>
                   </>
                 )}
               </div>
@@ -500,6 +500,31 @@ function PasoResultado() {
   );
 }
 
+/**
+ * «?curso=7,12»: los cursos del pedido, por si el carrito llega vacío. Pasa
+ * al confirmar el correo desde otra aplicación u otro equipo: el carrito
+ * vive en el navegador donde empezó la compra. Devuelve si ya está listo.
+ */
+function useCursosDelEnlace() {
+  const { search, pathname, state } = useLocation();
+  const navegar = useNavigate();
+  const { items, addItem } = useCart();
+  const pedidos = new URLSearchParams(search).get('curso') || '';
+  useEffect(() => {
+    if (!pedidos) return undefined;
+    let vivo = true;
+    const faltan = [...new Set(pedidos.split(',').map(Number))]
+      .filter((id) => id > 0 && !items.some((i) => cursoDe(i.id) === id)).slice(0, 10);
+    Promise.all(faltan.map((id) => buscarCursoParaCarrito(id).catch(() => null))).then((cursos) => {
+      if (!vivo) return;
+      cursos.filter(Boolean).forEach(addItem);
+      navegar(pathname, { replace: true, state });
+    });
+    return () => { vivo = false; };
+  }, [pedidos]); // eslint-disable-line react-hooks/exhaustive-deps
+  return !pedidos;
+}
+
 const PASOS = {
   carrito: { Paso: PasoCarrito, titulo: 'Tu carrito | Edvanta', ruta: '/carrito' },
   pago: { Paso: PasoPago, titulo: 'Finaliza tu compra | Edvanta', ruta: '/carrito/pago' },
@@ -508,11 +533,12 @@ const PASOS = {
 
 export default function Carrito({ paso = 'carrito' }) {
   const { Paso, titulo, ruta } = PASOS[paso];
+  const listo = useCursosDelEnlace();
   useEffect(() => {
     window.scrollTo(0, 0);
     updatePageSeo({
       title: titulo, description: 'Revisa tu selección y paga tus cursos y guías de Edvanta.', canonical: `https://edvanta.co${ruta}`, robots: 'noindex,nofollow',
     });
   }, [titulo, ruta]);
-  return <div className="pg"><Paso /></div>;
+  return <div className="pg">{listo ? <Paso /> : <p className="q-carga" role="status">Abriendo tu pedido…</p>}</div>;
 }

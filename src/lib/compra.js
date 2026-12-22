@@ -12,6 +12,7 @@
  */
 import { apiUrl } from '../config/api';
 import { conSesion, inscribirme } from './misCursos';
+import { nombreDeCurso } from './slug';
 
 const ID_CURSO = /^certificado-(\d+)$/;
 const CLAVE = 'edv_compra_v1';
@@ -19,6 +20,24 @@ export const RESULTADO = '/carrito/resultado';
 
 /** El número del curso de un producto del carrito, o null si no es un curso. */
 export const cursoDe = (id) => Number(ID_CURSO.exec(String(id || ''))?.[1]) || null;
+
+/** Un curso propio como producto del carrito. El precio final lo pone el servidor. */
+export const cursoParaCarrito = ({ id, titulo, precio, portada = null, url = null }) => ({
+  id: `certificado-${Number(String(id).replace('edvanta-', ''))}`,
+  name: `Curso completo con certificado · ${nombreDeCurso(titulo)}`,
+  price: Number(precio) || 0,
+  category: 'certificado',
+  image: portada,
+  url,
+});
+
+/** Lee un curso propio por su número, para un carrito que llega vacío. null si no se vende. */
+export async function buscarCursoParaCarrito(courseId) {
+  const res = await fetch(apiUrl(`/api/ficha/edvanta-${Number(courseId)}`));
+  const d = (await res.json().catch(() => null))?.data;
+  if (!res.ok || !d?.capacidades?.inscribirse || !(Number(d.certificado?.precio) > 0)) return null;
+  return cursoParaCarrito({ ...d, precio: d.certificado.precio });
+}
 
 /** El correo es válido para recibir la compra. */
 export const correoValido = (c) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(c || '').trim());

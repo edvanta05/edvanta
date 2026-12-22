@@ -3,8 +3,7 @@
  * gratis un curso con certificado de pago. Siempre a la vista, sin tapar
  * el contenido: dice el precio real y hasta cuándo rige el descuento de
  * esa persona. Quien la ve ya tiene cuenta y está inscrito, así que el
- * botón abre Mercado Pago de una vez (pedido de Karla, 20-nov: «que vaya
- * directamente a la compra»). «Comparar» lleva a la landing del curso.
+ * botón deja el curso en el carrito y lo abre (pedido de Karla, 22-dic). «Comparar» lleva a la landing del curso.
  *
  * Sistema de diseño 2.0 (styles/caminos.css). Sin íconos.
  * No aparece si el certificado está pagado, en proceso, emitido o si el
@@ -13,15 +12,15 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Btn } from '../../components/edvanta/ui';
-import { estadoDelCertificado, estudiaGratis, pagarCertificado } from '../certificadoEstado';
+import { cursoDelCertificado, estadoDelCertificado, estudiaGratis } from '../certificadoEstado';
+import { useComprarCurso } from '../../lib/useComprarCurso';
 
 const pesos = (n) => `$${Number(n).toLocaleString('es-CO')}`;
 const fecha = (iso) => new Date(iso).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', timeZone: 'America/Bogota' });
 
-export default function BarraCertificado({ courseId, cursoSlug, volverA, muestra = false }) {
+export default function BarraCertificado({ courseId, cursoSlug, muestra = false }) {
   const [d, setD] = useState(null);
-  const [pagando, setPagando] = useState(false);
-  const [error, setError] = useState('');
+  const comprar = useComprarCurso();
 
   useEffect(() => {
     let vivo = true;
@@ -31,17 +30,6 @@ export default function BarraCertificado({ courseId, cursoSlug, volverA, muestra
 
   if (!estudiaGratis(d)) return null;
   const p = d.pago;
-
-  const pagar = async () => {
-    setPagando(true);
-    setError('');
-    try {
-      await pagarCertificado(courseId, volverA);
-    } catch (e) {
-      if (!e?.cancelado) setError(e.message);
-      setPagando(false);
-    }
-  };
 
   return (
     <div className="aula-barra-cert" role="region" aria-label="Estudia con certificado">
@@ -65,9 +53,8 @@ export default function BarraCertificado({ courseId, cursoSlug, volverA, muestra
           </>
         )}
         {cursoSlug && <span className="aula-barra-cert__detalle"> · <Link to={`/${cursoSlug}/inscripcion`}>Comparar</Link></span>}
-        {error && <span role="alert" className="aula-barra-cert__error"> {error}</span>}
       </p>
-      <Btn variant="gradient" size="sm" onClick={pagar} loading={pagando} loadingLabel="Abriendo el pago…">
+      <Btn variant="gradient" size="sm" onClick={() => comprar(cursoDelCertificado(courseId, d, cursoSlug))}>
         Estudiar con certificado
       </Btn>
     </div>

@@ -202,10 +202,10 @@ export default function QuizCurso() {
     >
       {detail.loading && !detail.data && <LoadingBlock rows={5} label="Cargando el quiz" />}
       {detail.error && !detail.data && (detail.error.code === 'curso_de_pago'
-        ? <RecordatorioCertificado fijo courseId={courseId} volverA={rutas.certificado} curso={data?.snapshot?.course?.title || ''} titulo="Esta evaluación es parte del curso completo" />
+        ? <RecordatorioCertificado fijo courseId={courseId} curso={data?.snapshot?.course?.title || ''} titulo="Esta evaluación es parte del curso completo" />
         : <ErrorState error={detail.error} onRetry={detail.reload} />)}
       {error && (error.code === 'curso_de_pago'
-        ? <RecordatorioCertificado fijo courseId={courseId} volverA={rutas.certificado} curso={data?.snapshot?.course?.title || ''} titulo="Esta evaluación es parte del curso completo" />
+        ? <RecordatorioCertificado fijo courseId={courseId} curso={data?.snapshot?.course?.title || ''} titulo="Esta evaluación es parte del curso completo" />
         : <Alert tone="danger" className="mb-4">{error.message}</Alert>)}
 
       {detail.data && (

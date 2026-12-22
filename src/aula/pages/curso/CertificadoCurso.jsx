@@ -5,17 +5,18 @@
  *  - Completado: la vista previa con su nombre, el documento (opcional) y
  *    el botón para emitirlo. Se emite una vez y no cambia después.
  *  - Emitido: el diploma, el PDF, el enlace de verificación y LinkedIn.
- *  - Si el curso cobra el certificado, se paga aquí (Mercado Pago) en
+ *  - Si el curso cobra el certificado, se compra por el carrito en
  *    cualquier momento; sin el pago aprobado no se emite.
  */
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import {
-  ArrowLeft, Award, Check, Copy, CreditCard, Download, ExternalLink, Share2, ShieldCheck, Star,
+  ArrowLeft, Award, Check, Copy, Download, ExternalLink, Share2, ShieldCheck, ShoppingCart, Star,
 } from 'lucide-react';
 import GuiaRecomendada from '../../../components/curso/GuiaRecomendada';
 import { get, post } from '../../api';
-import { pedirAceptacion } from '../../../lib/aceptacionCompra';
+import { cursoDelCertificado } from '../../certificadoEstado';
+import { useComprarCurso } from '../../../lib/useComprarCurso';
 import { useAsync } from '../../hooks';
 import { Button } from '../../ui/Button';
 import { Alert, ErrorState, LoadingBlock } from '../../ui/States';
@@ -88,41 +89,11 @@ function SiguientePaso({ titulo, slug }) {
 
 const pesos = (n) => new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(n);
 
-/** Pago del certificado: precio, estado y botón a Mercado Pago. */
-function PagoDelCertificado({ pago, courseId }) {
-  const { pathname } = useLocation();
-  const [pagando, setPagando] = useState(false);
-  const [pagandoPayPal, setPagandoPayPal] = useState(false);
-  const [error, setError] = useState(null);
+/** Pago del certificado: precio, estado y botón al carrito. */
+function PagoDelCertificado({ datos, courseId, cursoSlug }) {
+  const comprar = useComprarCurso();
+  const { pago } = datos;
   if (!pago?.requerido || pago.estado === 'pagado') return null;
-  // PayPal cobra en dólares (api/lib/paypal.js): solo si está configurado.
-  const pagarPayPal = async () => {
-    setPagandoPayPal(true);
-    setError(null);
-    try {
-      if (!(await pedirAceptacion())) { setPagandoPayPal(false); return; }
-      const res = await post('/me/paypal/orden', { items: [{ id: `certificado-${courseId}` }], volverA: pathname, aceptaTerminos: true });
-      if (res.aprobarUrl) window.location.href = res.aprobarUrl;
-      else throw new Error('No se pudo abrir PayPal. Intenta de nuevo.');
-    } catch (err) {
-      setError(err);
-      setPagandoPayPal(false);
-    }
-  };
-  const pagar = async () => {
-    setPagando(true);
-    setError(null);
-    try {
-      // Aceptación expresa de los términos y del acceso inmediato (Ley 1480, art. 47).
-      if (!(await pedirAceptacion())) { setPagando(false); return; }
-      const res = await post('/me/checkout', { items: [{ id: `certificado-${courseId}` }], volverA: pathname, aceptaTerminos: true });
-      if (res.initPoint) window.location.href = res.initPoint;
-      else throw new Error('No se pudo abrir Mercado Pago. Intenta de nuevo.');
-    } catch (err) {
-      setError(err);
-      setPagando(false);
-    }
-  };
   return (
     <div className="flex flex-col gap-3 rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white p-5">
       <p className="text-sm font-bold">Precio del certificado</p>
@@ -144,16 +115,7 @@ function PagoDelCertificado({ pago, courseId }) {
           Si ya pagaste, Mercado Pago puede tardar unos minutos en confirmarlo: recarga esta página más tarde. Si no terminaste el pago, puedes intentarlo de nuevo.
         </Alert>
       )}
-      {error && <p role="alert" className="text-sm font-semibold text-[var(--aula-danger)]">{error.message}</p>}
-      <Button icon={CreditCard} onClick={pagar} loading={pagando} loadingLabel="Abriendo Mercado Pago…">Pagar mi certificado</Button>
-      {pago.paypal?.activo && (
-        <>
-          <Button variant="secondary" onClick={pagarPayPal} loading={pagandoPayPal} loadingLabel="Abriendo PayPal…">
-            Pagar con PayPal · USD {pago.paypal.usd}
-          </Button>
-          <p className="text-xs text-[var(--aula-muted)]">Fuera de Colombia puedes pagar con PayPal, en dólares.</p>
-        </>
-      )}
+      <Button icon={ShoppingCart} onClick={() => comprar(cursoDelCertificado(courseId, datos, cursoSlug))}>Estudiar con certificado</Button>
     </div>
   );
 }
@@ -264,7 +226,7 @@ export default function CertificadoCurso() {
                 Llevas {e.lessons.done} de {e.lessons.required} clases obligatorias. Cuando las completes, aquí mismo emites tu certificado.
               </Alert>
               <Diploma muestra curso={d.borrador.curso} horas={d.borrador.horas} modalidad={d.borrador.modalidad} />
-              <PagoDelCertificado pago={d.pago} courseId={courseId} />
+              <PagoDelCertificado datos={d} courseId={courseId} cursoSlug={data.courseSlug} />
               <div><Button to={rutas.base} variant="secondary">Volver al curso</Button></div>
             </div>
           )}
@@ -305,7 +267,7 @@ export default function CertificadoCurso() {
                   Emitir mi certificado
                 </Button>
               </form>
-              {debePago && <div className="lg:col-start-2"><PagoDelCertificado pago={d.pago} courseId={courseId} /></div>}
+              {debePago && <div className="lg:col-start-2"><PagoDelCertificado datos={d} courseId={courseId} cursoSlug={data.courseSlug} /></div>}
             </div>
           )}
         </div>

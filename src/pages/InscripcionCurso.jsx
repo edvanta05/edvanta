@@ -98,18 +98,19 @@ export default function InscripcionCurso() {
     });
   }, [ficha, nombre]);
 
-  // Llega con «?camino=certificado» (botón de compra de una clase abierta o
-  // de la ficha) o vuelve de crear la cuenta: sigue directo con ese camino.
-  // Un visitante que quiere el certificado va de una vez a crear su cuenta.
+  // Llega con «?camino=certificado» (botón de compra de una clase, un
+  // artículo o un correo): el curso queda en el carrito y se abre. Con
+  // «?camino=gratis» (o al volver de crear la cuenta) entra al aula.
   const camino = new URLSearchParams(search).get('camino');
   const [hecho, setHecho] = useState(false);
   useEffect(() => {
     if (!ficha || !ins.listo || hecho || !camino) return;
     if (camino !== 'certificado' && camino !== 'gratis') return;
     setHecho(true);
+    // `replace`: «Atrás» desde el carrito no vuelve a caer en esta redirección.
+    if (camino === 'certificado') { ins.conCertificado({ replace: true }); return; }
     if (ins.estado !== 'visitante') navigate(`/${slug}/inscripcion`, { replace: true });
-    if (camino === 'certificado') ins.conCertificado();
-    else if (camino === 'gratis') ins.gratis();
+    ins.gratis();
   }, [ficha, ins.listo, ins.estado, hecho, camino, navigate, slug, ins]);
 
   const horas = useMemo(() => textoDeHoras(ficha?.certificado?.horas), [ficha]);
@@ -118,16 +119,15 @@ export default function InscripcionCurso() {
   if (ficha && (!ficha.capacidades?.inscribirse || !(Number(ficha.certificado?.precio) > 0))) {
     return <Navigate to={ficha.url || `/${slug}`} replace />;
   }
-  // Camino directo a la compra: sin mostrar la landing mientras se crea la
-  // cuenta o se abre Mercado Pago.
-  const preparandoPago = !ins.error && (camino === 'certificado' || ins.trabajando === 'certificado');
+  // Camino directo a la compra: sin mostrar la landing mientras se abre el carrito.
+  const abriendoCarrito = !ins.error && (camino === 'certificado' || ins.trabajando === 'certificado');
   const abriendoUnidad = !ins.error && (camino === 'gratis' || ins.trabajando === 'gratis');
-  if (!ficha || preparandoPago || abriendoUnidad) {
+  if (!ficha || abriendoCarrito || abriendoUnidad) {
     return (
       <div className="min-h-screen bg-white">
         <SiteHeader />
         <p className="ins-espera" role="status">
-          {preparandoPago ? 'Preparando tu pago seguro…' : abriendoUnidad ? 'Abriendo tu primera unidad…' : 'Cargando…'}
+          {abriendoCarrito ? 'Abriendo tu carrito…' : abriendoUnidad ? 'Abriendo tu primera unidad…' : 'Cargando…'}
         </p>
       </div>
     );
@@ -139,7 +139,7 @@ export default function InscripcionCurso() {
   const [antes, despues] = partirTitulo(nombre);
   const foto = fotoDeCurso(ficha);
   const ocupado = Boolean(ins.trabajando);
-  const conCertificado = (origen) => { medirCta('certificado', origen, ficha.url); ins.conCertificado(); };
+  const conCertificado = (origen) => { medirCta('certificado', origen, ficha.url); ins.conCertificado({ precio }); };
   const gratis = (origen) => { medirCta('primera_unidad', origen, ficha.url); ins.gratis(); };
 
   const botonCertificado = (origen = 'inscripcion') => (
