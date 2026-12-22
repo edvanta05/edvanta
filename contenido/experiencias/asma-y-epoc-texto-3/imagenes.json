@@ -1,0 +1,182 @@
+{
+  "/img/clases/aire-desigual-en-asma-por-resonancia.webp": {
+    "alto": 244,
+    "ancho": 866,
+    "archivo": "fphys-17-1835158-g006.webp",
+    "credito": {
+      "fuente": "Du K, Mummy D, Tighe R, et al. Front Physiol. 2026;17:1835158, figura 6",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fphys.2026.1835158"
+    },
+    "pmcid": "PMC13518135",
+    "recorte": "212,38,1078,282"
+  },
+  "/img/clases/aspergilosis-broncopulmonar-alergica-tac.webp": {
+    "alto": 777,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000108457-i03.jpg",
+    "credito": {
+      "fuente": "Al-Sergani AH, Zaini RH, Alsergani AH, et al. Cureus. 2026;18(5):e108457, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.108457"
+    },
+    "pmcid": "PMC13242558",
+    "recorte": null
+  },
+  "/img/clases/candidiasis-esofagica-placas.webp": {
+    "alto": 222,
+    "ancho": 709,
+    "archivo": "CJGH2019-3585136.001.jpg",
+    "credito": {
+      "fuente": "Mohamed AA, Lu XL, Mounmin FA. Can J Gastroenterol Hepatol. 2019;2019:3585136, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2019/3585136"
+    },
+    "pmcid": "PMC6854261",
+    "recorte": null
+  },
+  "/img/clases/cara-redonda-por-corticoide-oral-en-asma.webp": {
+    "alto": 377,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000112250-i02.jpg",
+    "credito": {
+      "fuente": "Kurudagi N, Sajjan B, Morabad S, et al. Cureus. 2026;18(7):e112250, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.112250"
+    },
+    "pmcid": "PMC13450868",
+    "recorte": null
+  },
+  "/img/clases/espaciador-con-valvulas-paso-a-paso.webp": {
+    "alto": 349,
+    "ancho": 744,
+    "archivo": "bioengineering-11-00552-g002.jpg",
+    "credito": {
+      "fuente": "Au CY, Koh KJX, Lim HF, et al. Bioengineering (Basel). 2024;11(6):552, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/bioengineering11060552"
+    },
+    "pmcid": "PMC11200977",
+    "recorte": "0,362,744,711"
+  },
+  "/img/clases/esputo-eosinofilos-y-cristales.webp": {
+    "alto": 483,
+    "ancho": 668,
+    "archivo": "pone.0042549.g003.jpg",
+    "credito": {
+      "fuente": "Chua JC, Douglass JA, Gillman A, et al. PLoS One. 2012;7(8):e42549, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0042549"
+    },
+    "pmcid": "PMC3412795",
+    "recorte": "0,566,668,1049"
+  },
+  "/img/clases/inhaladores-deposito-boca-y-pulmon.webp": {
+    "alto": 946,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000116954-i03.webp",
+    "credito": {
+      "fuente": "Jain GK, Mishra A, Chandra N, et al. Cureus. 2026;18(9):e116954, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.116954"
+    },
+    "pmcid": "PMC13697060",
+    "recorte": null
+  },
+  "/img/clases/inhaladores-particulas-microscopio.webp": {
+    "alto": 776,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000116954-i01.webp",
+    "credito": {
+      "fuente": "Jain GK, Mishra A, Chandra N, et al. Cureus. 2026;18(9):e116954, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.116954"
+    },
+    "pmcid": "PMC13697060",
+    "recorte": null
+  },
+  "/img/clases/obstruccion-laringea-inducible.webp": {
+    "alto": 554,
+    "ancho": 754,
+    "archivo": "falgy-03-1054791-g002.jpg",
+    "credito": {
+      "fuente": "Crawford AL, Blakey JD, Baumwol K. Front Allergy. 2022;3:1054791, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/falgy.2022.1054791"
+    },
+    "pmcid": "PMC9712793",
+    "recorte": null
+  },
+  "/img/clases/polipos-nasales-tres-momentos.webp": {
+    "alto": 434,
+    "ancho": 709,
+    "archivo": "RCR2-14-e70715-g002.jpg",
+    "credito": {
+      "fuente": "Tajiri T, Takemoto N, Minakata T, et al. Respirol Case Rep. 2026;14(8):e70715, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1002/rcr2.70715"
+    },
+    "pmcid": "PMC13446142",
+    "recorte": null
+  },
+  "/img/clases/prueba-cutanea-de-alergia.webp": {
+    "alto": 700,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000021818-i02.jpg",
+    "credito": {
+      "fuente": "Lote S, Gupta SB, Poulose D, et al. Cureus. 2022;14(2):e21818, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.21818"
+    },
+    "pmcid": "PMC8894145",
+    "recorte": "0,100,750,800"
+  },
+  "/img/clases/radiografia-de-nino-en-crisis-de-asma.webp": {
+    "alto": 802,
+    "ancho": 756,
+    "archivo": "medicines-09-00011-g002.jpg",
+    "credito": {
+      "fuente": "De Rose C, Miceli Sopo S, Valentini P, et al. Medicines (Basel). 2022;9(2):11, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/medicines9020011"
+    },
+    "pmcid": "PMC8877587",
+    "recorte": null
+  },
+  "/img/clases/tapon-de-moco-antes-y-despues-de-anti-il5r.webp": {
+    "alto": 938,
+    "ancho": 1400,
+    "archivo": "aamag309f4.webp",
+    "credito": {
+      "fuente": "Bosma CB, Aaron SD, Celli BR, et al. Am J Respir Crit Care Med. 2026;212(9):1947–61, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1093/ajrccm/aamag309"
+    },
+    "pmcid": "PMC13519308",
+    "recorte": "0,0,1500,1005"
+  },
+  "/img/clases/tapones-de-moco-con-dupilumab-y-control.webp": {
+    "alto": 429,
+    "ancho": 1400,
+    "archivo": "gr3.webp",
+    "credito": {
+      "fuente": "Sandhu E, Ragunayakam N, Mappanasingam AA, et al. Chest. 2026;170(3):675–88, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.chest.2026.03.041"
+    },
+    "pmcid": "PMC13797002",
+    "recorte": "0,0,1600,490"
+  },
+  "/img/clases/tapones-de-moco-tac.webp": {
+    "alto": 1246,
+    "ancho": 1300,
+    "archivo": "aamag309f2.webp",
+    "credito": {
+      "fuente": "Bosma CB, Aaron SD, Celli BR, et al. Am J Respir Crit Care Med. 2026;212(9):1947–61, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1093/ajrccm/aamag309"
+    },
+    "pmcid": "PMC13519308",
+    "recorte": null
+  }
+}
