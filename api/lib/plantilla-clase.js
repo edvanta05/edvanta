@@ -1,0 +1,63 @@
+/**
+ * ============================================================
+ *  plantilla-clase.js — La plantilla fija de la clase en texto
+ *
+ *  Toda clase nueva se arma con las mismas piezas y en el mismo orden
+ *  (decisión de Karla, 22-dic-2026: «debe llevar imágenes, diagramas,
+ *  figuras, cta»). Aquí se dice qué lleva y cuánto; lo usan:
+ *
+ *    scripts/nueva-clase.mjs          crea la clase con las piezas vacías
+ *    scripts/revisar-clases-texto.mjs no la deja pasar si falta alguna
+ *    docs/PLANTILLA-CLASE.md          la explica
+ *
+ *  Lo que se automatiza es la forma. El contenido de cada clase se
+ *  escribe con sus propias fuentes.
+ * ============================================================
+ */
+import { sinCitas } from './citas-vancouver.js';
+
+export const DIAGRAMAS = ['esquema', 'flujo', 'linea_de_tiempo'];
+export const FIGURAS_DE_DATOS = ['tabla', 'grafico'];
+
+const palabras = (t) => sinCitas(String(t || '')).replaceAll('**', '').split(/\s+/).filter(Boolean).length;
+export const palabrasDeLectura = (d) => palabras((d.secciones || []).flatMap((s) => s.parrafos).join(' '));
+const tipoDe = (d, tipos) => (d.figuras || []).filter((f) => tipos.includes(f.tipo)).length;
+const imagenes = (d, tipo) => (d.ilustraciones || []).filter((m) => m.tipo === tipo).length;
+
+/**
+ * Las piezas, en el orden en que se leen. `cuenta` dice cuántas trae la
+ * clase; van de `min` a `max`.
+ */
+export const PLANTILLA_CLASE = [
+  { clave: 'gancho', nombre: 'Situación inicial', para: 'Un caso verosímil que plantea el problema', min: 1, max: 1, cuenta: (d) => (d.gancho?.texto ? 1 : 0) },
+  { clave: 'foto', nombre: 'Imagen de contexto', para: 'La escena de la situación', min: 1, max: 2, cuenta: (d) => imagenes(d, 'foto') },
+  { clave: 'activacion', nombre: 'Preguntas para empezar', para: 'Conectan con lo que ya se sabe', min: 1, max: 2, cuenta: (d) => (d.activacion || []).length },
+  { clave: 'objetivos', nombre: 'Objetivos', para: 'Lo que la persona podrá hacer', min: 3, max: 5, cuenta: (d) => (d.objetivos || []).length },
+  { clave: 'conceptos', nombre: 'Conceptos clave', para: 'Definiciones con su cita', min: 3, max: 6, cuenta: (d) => (d.conceptos || []).length },
+  { clave: 'mapa', nombre: 'Mapa de ideas', para: 'Cómo se relacionan', min: 1, max: 1, cuenta: (d) => (d.mapa ? 1 : 0) },
+  { clave: 'lectura', nombre: 'Palabras de lectura', para: 'De cuatro a seis secciones citadas', min: 900, max: 1500, cuenta: palabrasDeLectura },
+  { clave: 'secciones', nombre: 'Secciones de la lectura', para: 'Una idea por sección', min: 4, max: 6, cuenta: (d) => (d.secciones || []).length },
+  { clave: 'lamina', nombre: 'Lámina científica', para: 'Una ilustración dibujada para esta clase', min: 1, max: 2, cuenta: (d) => imagenes(d, 'lamina') },
+  { clave: 'diagramas', nombre: 'Diagramas', para: 'Esquema, flujo de decisión o línea de tiempo', min: 1, max: 4, cuenta: (d) => tipoDe(d, DIAGRAMAS) },
+  { clave: 'figuras', nombre: 'Tablas o gráficos', para: 'Datos con su fuente', min: 1, max: 4, cuenta: (d) => tipoDe(d, FIGURAS_DE_DATOS) },
+  { clave: 'claves', nombre: 'Recuadro clave', para: 'La alerta o el dato que hay que recordar', min: 1, max: 2, cuenta: (d) => tipoDe(d, ['clave']) },
+  { clave: 'pausas', nombre: 'Pausas para comprobar', para: 'Una pregunta cada dos secciones', min: 2, max: 3, cuenta: (d) => (d.pausas || []).length },
+  { clave: 'accionEnClase', nombre: 'Llamado dentro de la clase', para: 'Consultar o practicar lo que se acaba de leer', min: 1, max: 2, cuenta: (d) => (d.acciones || []).filter((a) => a.despuesDe !== null).length },
+  { clave: 'ejemploResuelto', nombre: 'Ejemplo resuelto', para: 'El razonamiento paso a paso', min: 1, max: 1, cuenta: (d) => (d.ejemploResuelto ? 1 : 0) },
+  { clave: 'practica', nombre: 'Práctica con pistas', para: 'Un problema parecido con menos ayuda', min: 1, max: 1, cuenta: (d) => (d.practica ? 1 : 0) },
+  { clave: 'caso', nombre: 'Caso para decidir', para: 'Una decisión con retroalimentación', min: 1, max: 1, cuenta: (d) => (d.caso ? 1 : 0) },
+  { clave: 'errores', nombre: 'Errores frecuentes', para: 'El error y su corrección', min: 3, max: 5, cuenta: (d) => (d.errores || []).length },
+  { clave: 'comprueba', nombre: 'Tarjetas de repaso', para: 'Recordar y aplicar', min: 4, max: 8, cuenta: (d) => (d.comprueba || []).length },
+  { clave: 'resumen', nombre: 'Resumen', para: 'Lo que hay que llevarse', min: 3, max: 5, cuenta: (d) => (d.resumen || []).length },
+  { clave: 'accionFinal', nombre: 'Llamado al final', para: 'El siguiente paso para practicar', min: 1, max: 2, cuenta: (d) => (d.acciones || []).filter((a) => a.despuesDe === null).length },
+  { clave: 'referencias', nombre: 'Referencias Vancouver', para: 'Con enlace que funciona', min: 4, max: 25, cuenta: (d) => (d.referencias || []).length },
+];
+
+/** Lo que le falta (o le sobra) a una clase. Vacío: cumple la plantilla. */
+export function revisarPlantilla(d) {
+  return PLANTILLA_CLASE.flatMap((p) => {
+    const n = p.cuenta(d);
+    if (n >= p.min && n <= p.max) return [];
+    return [`${p.nombre}: tiene ${n}; ${p.min === p.max ? `va ${p.min}` : `van de ${p.min} a ${p.max}`}`];
+  });
+}

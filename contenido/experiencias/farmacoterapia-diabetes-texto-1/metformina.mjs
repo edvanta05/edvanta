@@ -16,6 +16,18 @@ export default {
     titulo: 'La misma creatinina, dos decisiones distintas',
     texto: 'Un hombre y una mujer, ambos de 70 años, llegan a la farmacia con la misma fórmula: metformina de 850 mg, tres veces al día. Los dos traen la misma creatinina: 1,4 mg/dL. Uno puede seguir con metformina a una dosis algo menor. La otra está tomando más del doble de lo que su riñón permite. Mirando solo la creatinina, nadie notaría la diferencia. Al final de esta clase sabrás encontrarla en dos minutos.',
   },
+  ilustraciones: [
+    {
+      tipo: 'foto', despuesDe: 0, src: '/img/fotos/farmacia-clinica-quimica-farmaceutica.webp', ancho: 1440, alto: 811,
+      alt: 'Consulta en un servicio farmacéutico: una profesional explica cómo tomar un medicamento a un hombre mayor.',
+      pie: 'La primera entrega de metformina es el mejor momento para explicar qué va a sentir la persona y cuándo consultar.',
+    },
+    {
+      tipo: 'lamina', despuesDe: 1, src: '/img/clases/metformina.svg', ancho: 600, alto: 640,
+      alt: 'Tronco humano con cuatro paradas numeradas: el comprimido se traga, se absorbe en el intestino, actúa en el hígado y sale por el riñón igual a como entró.',
+      pie: 'El recorrido de la metformina. Como sale por el riñón sin transformarse, la función renal decide la dosis.',
+    },
+  ],
   activacion: [
     {
       pregunta: 'Una persona toma solo metformina y se salta el almuerzo. ¿Esperas una hipoglucemia?',
@@ -210,6 +222,10 @@ export default {
         { texto: 'Suspenderla y anotar en su historia que no tolera la metformina.', correcta: false, retro: 'Es pronto para hablar de intolerancia: todavía no ha probado un inicio gradual.' },
       ],
     },
+  ],
+  acciones: [
+    { despuesDe: 5, titulo: 'Ten la dosis a la mano', texto: 'La monografía reúne presentaciones, ajuste renal, contraindicaciones e interacciones para consultarlas en el mostrador.', boton: 'Ver la monografía', ruta: '/vademecum/metformina' },
+    { titulo: 'Úsalo con una persona completa', texto: 'Resuelve el caso clínico de diabetes tipo 2, pregunta por pregunta, y recibe la explicación de cada decisión.', boton: 'Resolver el caso', ruta: '/casos-clinicos/diabetes-tipo-2' },
   ],
   ejemploResuelto: {
     titulo: 'La misma creatinina en un hombre y una mujer',

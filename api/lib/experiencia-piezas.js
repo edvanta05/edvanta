@@ -10,6 +10,12 @@ export const TIPOS_DE_FIGURA = ['tabla', 'flujo', 'linea_de_tiempo', 'grafico', 
 export const DIBUJOS = ['higado', 'intestino', 'musculo', 'rinon', 'pancreas', 'corazon', 'celula', 'comprimido', 'vaso', 'cerebro', 'pulmon', 'grasa'];
 export const TONOS_DE_FIGURA = ['normal', 'bien', 'alerta', 'alto'];
 const CLAVES = ['idea', 'alerta', 'dato'];
+/** Imágenes de la clase: foto de contexto o lámina científica dibujada para ella. */
+export const TIPOS_DE_ILUSTRACION = ['foto', 'lamina'];
+/** Adónde puede llevar un llamado dentro de la clase: práctica y consulta del propio sitio. */
+const RUTA_DE_ACCION = /^\/(?:vademecum|casos-clinicos|examenes|articulos|recursos|curso-de-[a-z0-9-]+)(?:\/[a-z0-9-]+)*$/;
+const RUTA_DE_IMAGEN = /^\/img\/[a-z0-9/_-]+\.(?:webp|jpg|png|svg)$/;
+const RUTA_DE_AUDIO = /^(?:\/audio\/clases\/|https:\/\/)[A-Za-z0-9/._-]+\.mp3$/;
 
 /** Lee las piezas nuevas. `h` trae las ayudas de validación de experiencia.js. */
 export function leerPiezas(d, h) {
@@ -174,6 +180,54 @@ export function leerPiezas(d, h) {
       ...objetivoDe(p, 'practica.objetivo', h.objetivos),
     };
   }
+  if (d.ilustraciones) {
+    salida.ilustraciones = entre(lista(d.ilustraciones), 1, 6, 'ilustraciones', 'Imágenes').map((m, i) => {
+      const x = obj(m);
+      const c = `ilustraciones.${i}`;
+      if (!TIPOS_DE_ILUSTRACION.includes(x.tipo)) throw new Fallo('La imagen es «foto» o «lamina».', `${c}.tipo`);
+      if (!RUTA_DE_IMAGEN.test(String(x.src || ''))) throw new Fallo('La imagen debe estar en /img/ y ser webp, jpg, png o svg.', `${c}.src`);
+      const lado = (v, campo) => {
+        if (!Number.isInteger(v) || v < 200 || v > 4000) throw new Fallo('Indica el ancho y el alto de la imagen en píxeles.', campo);
+        return v;
+      };
+      return {
+        tipo: x.tipo,
+        // 0: debajo de la situación inicial.
+        despuesDe: x.despuesDe === 0 ? 0 : trasSeccion(x.despuesDe, `${c}.despuesDe`),
+        src: x.src,
+        ancho: lado(x.ancho, `${c}.ancho`),
+        alto: lado(x.alto, `${c}.alto`),
+        alt: texto(x.alt, `${c}.alt`, 'el texto alternativo de la imagen', MAX.medio),
+        pie: texto(x.pie, `${c}.pie`, 'el pie de la imagen', MAX.medio),
+      };
+    });
+  }
+  if (d.acciones) {
+    salida.acciones = entre(lista(d.acciones), 1, 4, 'acciones', 'Llamados').map((a, i) => {
+      const x = obj(a);
+      const c = `acciones.${i}`;
+      if (!RUTA_DE_ACCION.test(String(x.ruta || ''))) throw new Fallo('El llamado debe llevar a una página de práctica o consulta del sitio.', `${c}.ruta`);
+      return {
+        // Sin sección: al final de la clase.
+        despuesDe: x.despuesDe === undefined || x.despuesDe === null ? null : trasSeccion(x.despuesDe, `${c}.despuesDe`),
+        titulo: texto(x.titulo, `${c}.titulo`, 'el título del llamado', MAX.corto),
+        texto: texto(x.texto, `${c}.texto`, 'el texto del llamado', MAX.medio),
+        boton: texto(x.boton, `${c}.boton`, 'el botón del llamado', 40),
+        ruta: x.ruta,
+      };
+    });
+  }
+  if (d.audio) {
+    const x = obj(d.audio);
+    if (!RUTA_DE_AUDIO.test(String(x.url || ''))) throw new Fallo('El audio debe ser un archivo mp3.', 'audio.url');
+    salida.audio = {
+      url: x.url,
+      segundos: numero(x.segundos, 'audio.segundos'),
+      voz: texto(x.voz, 'audio.voz', 'la voz', 60),
+      // [segundo en que empieza, parte de la clase que suena]
+      marcas: entre(lista(x.marcas), 1, 200, 'audio.marcas', 'Marcas del audio').map((m, i) => [numero(lista(m)[0], `audio.marcas.${i}`), texto(lista(m)[1], `audio.marcas.${i}`, 'la parte que suena', 40)]),
+    };
+  }
   return salida;
 }
 
@@ -192,6 +246,7 @@ export function textosDePiezas(d) {
     ...(d.pausas || []).flatMap((p) => [p.pregunta, ...p.opciones.flatMap((o) => [o.texto, o.retro])]),
     ...(d.ejemploResuelto ? [d.ejemploResuelto.titulo, d.ejemploResuelto.enunciado, ...d.ejemploResuelto.pasos.flatMap((p) => [p.titulo, p.accion, p.porque]), d.ejemploResuelto.conclusion] : []),
     ...(d.practica ? [d.practica.titulo, d.practica.enunciado, ...d.practica.preguntas, ...d.practica.pistas, ...d.practica.solucion] : []),
+    ...(d.ilustraciones || []).map((m) => m.pie),
   ].filter(Boolean);
 }
 
@@ -221,6 +276,17 @@ export function htmlDeFiguras(d, seccion, enLinea) {
     const pie = [f.nota, f.fuente && `Fuente: ${f.fuente}`].filter(Boolean).map((t) => `<p>${enLinea(t)}</p>`).join('');
     return `<figure><figcaption><strong>${enLinea(f.titulo)}</strong></figcaption>${cuerpoDeFigura(f, enLinea)}${pie}</figure>`;
   }).join('');
+}
+
+/** Imágenes de la clase; la primera carga de una vez y las demás al acercarse. */
+export function htmlDeIlustraciones(d, seccion, enLinea) {
+  const attr = (t) => String(t).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
+  return (d.ilustraciones || []).filter((m) => m.despuesDe === seccion).map((m) => `<figure><img src="${attr(m.src)}" alt="${attr(m.alt)}" width="${m.ancho}" height="${m.alto}"${seccion ? ' loading="lazy"' : ''}><figcaption>${enLinea(m.pie)}</figcaption></figure>`).join('');
+}
+
+/** Llamados a practicar o consultar; `seccion` null son los del final. */
+export function htmlDeAcciones(d, seccion, enLinea) {
+  return (d.acciones || []).filter((a) => a.despuesDe === seccion).map((a) => `<aside><p><strong>${enLinea(a.titulo)}</strong> ${enLinea(a.texto)} <a href="${a.ruta}">${enLinea(a.boton)}</a></p></aside>`).join('');
 }
 
 export function htmlDePausas(d, seccion, enLinea) {

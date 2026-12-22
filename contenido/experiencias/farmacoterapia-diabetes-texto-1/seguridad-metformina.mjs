@@ -11,6 +11,18 @@ export default {
     titulo: 'Tres llamadas en una mañana',
     texto: 'Contestas el teléfono de la farmacia. Rosa tiene vómito desde anoche y pregunta si toma su metformina con agua. Julio tiene mañana una tomografía con contraste y su vecino le dijo que debía suspenderla desde hace dos días. Marta la toma hace ocho años, siente hormigueo en los pies y ya le dijeron que «es el azúcar». Las tres preguntas son sobre el mismo medicamento y cada una tiene una respuesta distinta. En esta clase vas a responderlas.',
   },
+  ilustraciones: [
+    {
+      tipo: 'foto', despuesDe: 0, src: '/img/fotos/servicio-farmaceutico-recepcion.webp', ancho: 1200, alto: 800,
+      alt: 'Equipo de un servicio farmacéutico revisa pedidos y fórmulas en el mostrador.',
+      pie: 'En el servicio farmacéutico se decide muchas veces al día: ¿sigue, se pausa o va a urgencias?',
+    },
+    {
+      tipo: 'lamina', despuesDe: 3, src: '/img/clases/seguridad-metformina.svg', ancho: 600, alto: 600,
+      alt: 'Figura humana con las señales de alarma: respiración rápida y profunda, dolor abdominal, calambres y debilidad, y orina muy poco.',
+      pie: 'Señales de alarma en quien toma metformina. La respiración rápida y profunda es la que obliga a ir de inmediato a urgencias [1].',
+    },
+  ],
   activacion: [
     {
       pregunta: '¿A cuál de las tres personas le responderías primero?',
@@ -170,6 +182,10 @@ export default {
         { texto: 'No la debe dejar, porque la enfermedad sube el azúcar.', correcta: false, retro: 'La glucosa puede subir y hay que medirla, pero continuar la metformina con deshidratación es el riesgo mayor.' },
       ],
     },
+  ],
+  acciones: [
+    { despuesDe: 3, titulo: 'Practica con el riñón en juego', texto: 'En el caso de enfermedad renal crónica decides qué medicamentos se ajustan, cuáles se suspenden y qué se vigila.', boton: 'Resolver el caso', ruta: '/casos-clinicos/enfermedad-renal-cronica' },
+    { titulo: 'Comprueba cuánto recuerdas', texto: 'Diez preguntas de diabetes tipo 2 con la explicación de cada respuesta. No necesitas cuenta.', boton: 'Hacer el examen', ruta: '/examenes/examen-de-diabetes-tipo-2' },
   ],
   ejemploResuelto: {
     titulo: 'La tomografía de Julio',

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" width="600" height="640" role="img" aria-labelledby="t" font-family="Manrope, Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">Dónde actúa cada familia: la metformina en el hígado, la sulfonilurea en el páncreas, el inhibidor de DPP-4 en las señales que van del intestino al páncreas y la pioglitazona en la grasa y el músculo. Al centro, la sangre con glucosa</title>
+  <defs>
+    <linearGradient id="hig" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c77d72"/><stop offset="1" stop-color="#9c4b45"/></linearGradient>
+    <linearGradient id="int" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b8a6"/><stop offset="1" stop-color="#d98f7c"/></linearGradient>
+    <linearGradient id="pan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d58f"/><stop offset="1" stop-color="#dcaa4e"/></linearGradient>
+    <linearGradient id="mus" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d98a86"/><stop offset="1" stop-color="#b0504f"/></linearGradient>
+    <radialGradient id="gra" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff3cf"/><stop offset="1" stop-color="#efca6d"/></radialGradient>
+    <radialGradient id="san" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff5f5"/><stop offset="1" stop-color="#f8dcdf"/></radialGradient>
+    <marker id="f" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.4" markerHeight="4.4" orient="auto"><path d="M1 1 8 5 1 9" fill="none" stroke="#1f666c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="v" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.4" markerHeight="4.4" orient="auto"><path d="M1 1 8 5 1 9" fill="none" stroke="#6b5aa3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <path id="glu" d="M0-11 9.5-5.5V5.5L0 11-9.5 5.5V-5.5Z" fill="#fff" stroke="#a1283b" stroke-width="3" stroke-linejoin="round"/>
+    <path id="gota" d="M0-13C6-5 10 0 10 6a10 10 0 0 1-20 0c0-6 4-11 10-19Z" fill="#152d60"/>
+  </defs>
+  <!-- Zonas -->
+  <rect x="8" y="30" width="280" height="194" rx="36" fill="#ece8f9"/>
+  <rect x="312" y="30" width="280" height="194" rx="36" fill="#d9efee"/>
+  <rect x="8" y="416" width="280" height="194" rx="36" fill="#d9efee"/>
+  <rect x="312" y="416" width="280" height="194" rx="36" fill="#ece8f9"/>
+  <!-- Hígado -->
+  <g transform="translate(58 72) scale(.62)"><path d="M0 66C0 24 40 4 92 8c60 4 160 10 158 40-2 26-54 34-90 50-32 15-62 44-96 42C24 138 0 106 0 66Z" fill="url(#hig)" stroke="#7f3a36" stroke-width="4.4" stroke-linejoin="round"/><path d="M140 14c0 28-10 52-26 74M24 60c8-18 24-28 44-31" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="6" stroke-linecap="round"/></g>
+  <!-- Páncreas -->
+  <g transform="translate(362 74)"><path d="M6 40C0 18 20 2 42 8c12 3 18 10 30 8 16-3 26-12 44-8 14 3 20 8 34 4 16-5 34-4 40 8 5 12-8 20-24 22-14 2-20 10-36 12-16 3-26-3-40 2-14 6-18 20-36 22C28 80 10 62 6 40Z" fill="url(#pan)" stroke="#a87a22" stroke-width="2.8" stroke-linejoin="round"/><path d="M26 44c26-14 60-10 92-16 22-4 38-6 54-8" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/></g>
+  <!-- Intestino -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M402 480h100a14 14 0 0 1 0 28H402a14 14 0 0 0 0 28h100" stroke="#b96f5d" stroke-width="25"/><path d="M402 480h100a14 14 0 0 1 0 28H402a14 14 0 0 0 0 28h100" stroke="url(#int)" stroke-width="19.5"/></g>
+  <!-- Músculo -->
+  <g transform="translate(88 514) rotate(-14)"><path d="M-64 0h20M44 0h20" stroke="#cdbfa6" stroke-width="13" stroke-linecap="round"/><path d="M-54 0C-34-34 34-34 54 0 34 34-34 34-54 0Z" fill="url(#mus)" stroke="#843635" stroke-width="2.8" stroke-linejoin="round"/><path d="M-38-5C-18-20 18-20 38-5M-42 3C-16-4 16-4 42 3M-34 12C-14 17 14 17 34 12" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3.4" stroke-linecap="round"/></g>
+  <!-- Grasa -->
+  <g fill="url(#gra)" stroke="#b9922f" stroke-width="2.6"><circle cx="196" cy="494" r="23"/><circle cx="238" cy="488" r="20"/><circle cx="222" cy="529" r="24"/><circle cx="181" cy="536" r="17"/><circle cx="257" cy="521" r="15"/></g>
+  <g fill="#b9922f"><circle cx="211" cy="482" r="3.4"/><circle cx="251" cy="478" r="3.2"/><circle cx="237" cy="544" r="3.4"/><circle cx="170" cy="546" r="3"/><circle cx="266" cy="529" r="2.8"/></g>
+  <!-- Sangre -->
+  <circle cx="300" cy="320" r="76" fill="#eec3c8" stroke="#cf8f97" stroke-width="3"/><circle cx="300" cy="320" r="60" fill="url(#san)" stroke="#cf8f97" stroke-width="2"/>
+  <use href="#glu" x="282" y="292"/><use href="#glu" x="322" y="300"/><use href="#glu" x="270" y="326"/><use href="#glu" x="304" y="332"/><use href="#glu" x="336" y="336"/><use href="#glu" x="290" y="360"/>
+  <!-- Hígado a sangre -->
+  <path d="M150 232c4 38 28 62 62 72" fill="none" stroke="#1f666c" stroke-width="5.5" stroke-linecap="round" marker-end="url(#f)"/><use href="#glu" x="128" y="262"/><use href="#glu" x="146" y="296"/>
+  <!-- Sangre a músculo y grasa -->
+  <path d="M212 338c-34 8-58 30-62 66" fill="none" stroke="#1f666c" stroke-width="5.5" stroke-linecap="round" marker-end="url(#f)"/><use href="#glu" x="146" y="346"/><use href="#glu" x="126" y="380"/>
+  <!-- Páncreas a sangre: insulina -->
+  <path d="M424 232c-4 34-18 56-40 70" fill="none" stroke="#1f666c" stroke-width="5.5" stroke-linecap="round" marker-end="url(#f)"/><use href="#gota" x="392" y="252"/><use href="#gota" x="440" y="264"/><use href="#gota" x="424" y="298"/>
+  <!-- Intestino a páncreas: incretinas -->
+  <path d="M520 408V236" fill="none" stroke="#6b5aa3" stroke-width="5.5" stroke-linecap="round" marker-end="url(#v)"/>
+  <g fill="#6b5aa3"><circle cx="496" cy="290" r="7"/><circle cx="544" cy="312" r="7"/><circle cx="496" cy="340" r="7"/><circle cx="544" cy="364" r="7"/><circle cx="496" cy="388" r="7"/></g>
+  <!-- Rótulos -->
+  <g font-weight="700" font-size="25" text-anchor="middle">
+    <g fill="#152d60"><text x="148" y="206">Hígado</text><text x="452" y="206">Páncreas</text><text x="148" y="449">Músculo y grasa</text><text x="452" y="449">Intestino</text></g>
+    <g fill="#fff"><rect x="48" y="6" width="200" height="50" rx="25" fill="#152d60"/><text x="148" y="40">Metformina</text>
+    <rect x="352" y="6" width="200" height="50" rx="25" fill="#a1283b"/><text x="452" y="40">Sulfonilurea</text>
+    <rect x="48" y="584" width="200" height="50" rx="25" fill="#1f666c"/><text x="148" y="618">Pioglitazona</text>
+    <rect x="322" y="584" width="260" height="50" rx="25" fill="#6b5aa3"/><text x="452" y="618">Inhibidor de DPP-4</text></g>
+  </g>
+</svg>

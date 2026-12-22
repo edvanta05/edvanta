@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="t" font-family="Manrope, Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">Señales de alarma en una persona que toma metformina: respiración rápida y profunda, dolor abdominal, calambres y debilidad, y poca orina</title>
+  <defs>
+    <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ece8f9"/><stop offset="1" stop-color="#d9efee"/></linearGradient>
+  </defs>
+  <!-- Persona -->
+  <circle cx="300" cy="76" r="48" fill="url(#c)" stroke="#8b84b4" stroke-width="3"/>
+  <path d="M284 78h.1M318 78h.1" stroke="#152d60" stroke-width="7" stroke-linecap="round"/><path d="M288 102c8-7 18-7 26 0" stroke="#152d60" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M276 128h48c4 16 14 22 34 27 34 8 46 32 50 74l10 112c2 20-24 25-29 5l-21-94v130l-10 194h-46l-10-164h-4l-10 164h-46l-10-194V252l-21 94c-5 20-31 15-29-5l10-112c4-42 16-66 50-74 20-5 30-11 34-27Z" fill="url(#c)" stroke="#8b84b4" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Pulmones -->
+  <g fill="#c9d8f8" stroke="#152d60" stroke-width="3" stroke-linejoin="round"><path d="M292 190c-4-22-24-24-34-4-12 24-16 46-12 58 4 11 20 8 34 1 10-5 12-13 12-24Z"/><path d="M308 190c4-22 24-24 34-4 12 24 16 46 12 58-4 11-20 8-34 1-10-5-12-13-12-24Z"/><path d="M300 164v34" stroke-width="6" stroke-linecap="round"/></g>
+  <g fill="none" stroke="#a1283b" stroke-width="5" stroke-linecap="round"><path d="M352 60c10 6 10 24 0 32M368 48c20 14 20 44 0 58"/></g>
+  <!-- Abdomen -->
+  <circle cx="300" cy="296" r="27" fill="#f6e3e7" stroke="#a1283b" stroke-width="3"/><path d="m304 278-12 19h15l-11 19" fill="none" stroke="#a1283b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Vejiga -->
+  <path d="M276 366c0-15 12-19 24-19s24 4 24 19-11 23-24 23-24-8-24-23Z" fill="#fbf3dc" stroke="#b9922f" stroke-width="3"/><path d="M281 378c10 4 28 4 38 0-4 8-11 11-19 11s-15-3-19-11Z" fill="#e6c25e"/>
+  <!-- Calambre -->
+  <path d="m266 452 9 11-9 11 9 11M334 452l-9 11 9 11-9 11" fill="none" stroke="#a1283b" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Rótulos -->
+  <g font-size="24" font-weight="700" fill="#152d60">
+    <g><rect x="394" y="118" width="196" height="106" rx="24" fill="#a1283b"/><text x="492" y="151" text-anchor="middle" fill="#fff">Respiración</text><text x="492" y="180" text-anchor="middle" fill="#fff">rápida y</text><text x="492" y="209" text-anchor="middle" fill="#fff">profunda</text></g>
+    <g><rect x="10" y="232" width="166" height="78" rx="24" fill="#fff" stroke="#a1283b" stroke-width="2.5"/><text x="93" y="265" text-anchor="middle">Dolor</text><text x="93" y="294" text-anchor="middle">abdominal</text></g>
+    <g><rect x="432" y="330" width="158" height="78" rx="24" fill="#fff" stroke="#b9922f" stroke-width="2.5"/><text x="511" y="363" text-anchor="middle">Orina muy</text><text x="511" y="392" text-anchor="middle">poco</text></g>
+    <g><rect x="10" y="424" width="186" height="78" rx="24" fill="#fff" stroke="#a1283b" stroke-width="2.5"/><text x="103" y="457" text-anchor="middle">Calambres,</text><text x="103" y="486" text-anchor="middle">debilidad</text></g>
+  </g>
+  <g stroke="#8b84b4" stroke-width="2.5" stroke-dasharray="2 6" stroke-linecap="round" fill="none"><path d="M394 190l-36 22M176 276l94 18M432 368H328M196 462l64 4"/></g>
+</svg>

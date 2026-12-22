@@ -1,6 +1,8 @@
 import { act, renderHook } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
+const voz = vi.hoisted(() => ({ suena: false }));
+vi.mock('../components/clase/modos/voz', () => ({ vozSonando: () => voz.suena }));
 vi.mock('../aula/api', () => ({ post: vi.fn(async () => ({ activeSeconds: 0 })) }));
 
 // eslint-disable-next-line import/first
@@ -84,5 +86,18 @@ describe('aula · medición del aprendizaje en el navegador', () => {
     const last = post.mock.calls.at(-1);
     expect(last[1]).toEqual({ seconds: 3 });
     expect(last[2]).toEqual({ keepalive: true });
+  });
+
+  it('escuchar la clase con la pantalla bloqueada también cuenta', async () => {
+    const onTick = vi.fn();
+    const { unmount } = renderHook(() => useActiveTime({ courseId: 1, lessonId: 2, enabled: true, onTick }));
+    setVisibility('hidden');
+    act(() => { vi.advanceTimersByTime(5000); });
+    expect(onTick).not.toHaveBeenCalled();
+    voz.suena = true;
+    act(() => { vi.advanceTimersByTime(5000); });
+    expect(onTick).toHaveBeenCalledTimes(5);
+    voz.suena = false;
+    unmount();
   });
 });

@@ -12,8 +12,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { BlockList, VideoDeClase } from '../blocks/BlockView';
 import { videosPrimero } from '../blocks/orden';
 import {
-  BarraDeClase, EnEstaClase, Escenario, PasoDeClase, PortadaDeClase, TituloDeClase, useTamanoDelTexto,
+  BarraDeClase, EnEstaClase, Escenario, PasoDeClase, PortadaDeClase, irAlVideo, TituloDeClase, useTamanoDelTexto,
 } from '../../components/clase/piezas';
+import ModosDeClase from '../../components/clase/modos/ModosDeClase';
 import { indiceDeExperiencia } from '../../components/experiencia/indice';
 import { fechaLarga } from '../../../api/lib/revision-de-clases.js';
 import MuestraCertificado from '../../components/edvanta/MuestraCertificado';
@@ -91,6 +92,8 @@ export function CoursePlayer({
     motivo: cerrada ? nextState.reason || 'Completa esta clase para continuar.' : null,
   };
   const revision = course.revision;
+  // Sin acceso al curso, de la clase solo llega el inicio: no hay qué escuchar.
+  const experiencia = lesson.requierePago ? null : lesson.blocks.find((b) => b.type === 'experiencia' && b.data?.secciones?.length);
 
   return (
     <div className="aula-root c-raiz" data-sin-revelado="">
@@ -143,6 +146,18 @@ export function CoursePlayer({
             siguiente={cerrada ? null : siguiente}
           />
         </div>
+        {experiencia && (
+          <ModosDeClase
+            key={lesson.id}
+            d={experiencia.data}
+            clave={`aula-${lesson.id}`}
+            titulo={lesson.title}
+            curso={course.title}
+            marca={marca}
+            siguiente={siguiente}
+            onVideo={video ? irAlVideo : null}
+          />
+        )}
 
         <div className="c-w c-gr">
           <EnEstaClase secciones={secciones} grande={grande} onTamano={setGrande} />

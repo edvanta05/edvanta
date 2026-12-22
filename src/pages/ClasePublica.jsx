@@ -22,12 +22,13 @@ import MuestraCertificado from '../components/edvanta/MuestraCertificado';
 import ExperienciaDeClase from '../components/experiencia/ExperienciaDeClase';
 import { actividadesDeExperiencia, indiceDeExperiencia } from '../components/experiencia/indice';
 import {
-  Actividades, ApuntesLocales, BarraDeClase, EnEstaClase, Escenario, PanelDeEstudio, PasoDeClase, PortadaDeClase,
+  Actividades, ApuntesLocales, BarraDeClase, EnEstaClase, Escenario, PanelDeEstudio, PasoDeClase, PortadaDeClase, irAlVideo,
   PosterDeVideo, Temario, TituloDeClase, Ventana, useTamanoDelTexto,
 } from '../components/clase/piezas';
 import ApuntesDelAula from '../components/clase/ApuntesDelAula';
 import { PreguntaSinCuenta } from '../components/clase/ForoDeClase';
 import ParticipacionDeClase from '../aula/player/ParticipacionDeClase';
+import ModosDeClase from '../components/clase/modos/ModosDeClase';
 import { useClaseConSesion } from '../components/clase/useClaseConSesion';
 import { apiUrl } from '../config/api';
 import { horasDelCurso } from '../aula/labels';
@@ -103,7 +104,7 @@ function VideoDeClase({ video }) {
       <figure className="c-vd">
         {activo ? (
           <iframe
-            src={`https://www.youtube-nocookie.com/embed/${video.videoId}?rel=0&autoplay=1`}
+            src={`https://www.youtube-nocookie.com/embed/${video.videoId}?rel=0&autoplay=1&enablejsapi=1`}
             title={video.titulo}
             allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"
             allowFullScreen
@@ -314,6 +315,14 @@ function Clase({ d, ruta }) {
   };
 
   const hecha = Boolean(estudio.avance?.estaHecha);
+  const marca = {
+    hecha,
+    ocupada: ocupado || !estudio.listo,
+    inactiva: hecha,
+    onClick: () => (estudio.inscrito ? completar() : setVentana('marcar')),
+    abreVentana: !estudio.inscrito,
+    error: aviso,
+  };
   const cuenta = `/cuenta?modo=registro&next=${encodeURIComponent(ruta)}`;
 
   return (
@@ -365,17 +374,21 @@ function Clase({ d, ruta }) {
               revision && <>Verificada por <Link to={revision.perfil}>{revision.nombre}</Link>, {revision.profesion.toLowerCase()}</>,
               revision && <>Revisada el <time dateTime={revision.fecha}>{fechaLarga(revision.fecha)}</time></>,
             ]}
-            marca={{
-              hecha,
-              ocupada: ocupado || !estudio.listo,
-              inactiva: hecha,
-              onClick: () => (estudio.inscrito ? completar() : setVentana('marcar')),
-            }}
+            marca={marca}
             aviso={aviso && !ventana ? <>{aviso} <Link to={`/aula/${curso.slug}/clase/${clase.slug}`}>Ver la clase en mi aula</Link></> : null}
             avisoMal
             siguiente={d.siguiente}
           />
         </div>
+        <ModosDeClase
+          d={clase.experiencia}
+          clave={ruta}
+          titulo={clase.titulo}
+          curso={curso.nombre}
+          marca={marca}
+          siguiente={d.siguiente}
+          onVideo={videos.length ? irAlVideo : null}
+        />
 
         <div className="c-w c-gr">
           <EnEstaClase secciones={secciones} grande={grande} onTamano={setGrande} />

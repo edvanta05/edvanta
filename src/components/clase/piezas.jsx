@@ -59,7 +59,7 @@ export function PosterDeVideo({ videoId, titulo, canal, onReproducir }) {
   const [calidad, setCalidad] = useState('hq720');
   useEffect(() => { setCalidad('hq720'); }, [videoId]);
   return (
-    <button type="button" className="c-po" onClick={onReproducir} aria-label={`Reproducir el video: ${titulo}`}>
+    <button type="button" className="c-po" onClick={() => { window.dispatchEvent(new Event('edvanta:video')); onReproducir(); }} aria-label={`Reproducir el video: ${titulo}`}>
       {calidad
         ? <img src={`https://i.ytimg.com/vi/${videoId}/${calidad}.jpg`} alt="" width="1280" height="720" decoding="async" onError={() => setCalidad((c) => (c === 'hq720' ? 'hqdefault' : null))} />
         : <span className="c-si" />}
@@ -70,6 +70,12 @@ export function PosterDeVideo({ videoId, titulo, canal, onReproducir }) {
 }
 
 /** Sin video: la portada del curso, sin botón de reproducir. Sin portada, su nombre. */
+/** Lleva al video de la clase y lo empieza: solo se llama desde un botón. */
+export function irAlVideo() {
+  window.scrollTo({ top: 0, behavior: 'instant' });
+  requestAnimationFrame(() => document.querySelector('.c-st .c-po')?.click());
+}
+
 export function PortadaDeClase({ portada, curso }) {
   const [falla, setFalla] = useState(false);
   useEffect(() => { setFalla(false); }, [portada]);

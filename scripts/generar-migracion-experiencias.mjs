@@ -24,10 +24,11 @@
  * Al final deja aprobada una versión nueva (077) si el curso ya estaba
  * publicado. Nunca detiene el arranque del servidor.
  */
-import { readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { caracteresDeExperiencia, leerExperiencia } from '../api/lib/experiencia.js';
+import { guionDeClase, huellaDeGuion } from './generar-audio-clases.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const [clave, accion = 'migracion'] = process.argv.slice(2);
@@ -40,6 +41,18 @@ const carpeta = path.join(raiz, 'contenido', 'experiencias', clave);
 const { CURSO, MIGRACION, CLASES } = await import(pathToFileURL(path.join(carpeta, 'index.mjs')).href);
 const MINIMO = 3000;
 
+// Audio grabado (generar-audio-clases.mjs). Solo se publica si dice lo mismo
+// que la clase: si el texto cambió, la clase sale sin «Escuchar».
+const archivoAudio = path.join(carpeta, 'audio.json');
+const AUDIO = existsSync(archivoAudio) ? JSON.parse(readFileSync(archivoAudio, 'utf8')) : {};
+function conAudio(titulo, exp) {
+  const a = AUDIO[titulo];
+  if (!a) return exp;
+  const vigente = a.huella === huellaDeGuion(guionDeClase(titulo, leerExperiencia(exp))) && existsSync(path.join(raiz, 'public', a.url));
+  if (!vigente) { console.warn(`  Aviso: el audio de «${titulo}» no corresponde al texto actual; sale sin audio.`); return exp; }
+  return { ...exp, audio: { url: a.url, segundos: a.segundos, voz: a.voz, marcas: a.marcas } };
+}
+
 const errores = [];
 const titulos = new Set();
 const repetidos = new Set(CLASES.map((c) => c.titulo).filter((t, i, a) => a.indexOf(t) !== i));
@@ -51,7 +64,7 @@ const filas = CLASES.map(({ titulo, unidad, ...exp }, i) => {
   titulos.add(clave);
   let datos = null;
   try {
-    datos = leerExperiencia(exp);
+    datos = leerExperiencia(conAudio(titulo, exp));
   } catch (e) {
     errores.push(`«${titulo}»: ${e.message} (${e.field})`);
     return null;

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 660" width="600" height="660" role="img" aria-labelledby="t" font-family="Manrope, Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">El intestino libera GLP-1. Sin inhibidor, la enzima DPP-4 lo corta en minutos y llega poco al páncreas. Con el inhibidor, la enzima queda bloqueada, llega más GLP-1 entero y el páncreas libera más insulina</title>
+  <defs>
+    <linearGradient id="int" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0b8a6"/><stop offset="1" stop-color="#d98f7c"/></linearGradient>
+    <linearGradient id="vas" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#eec3c8"/><stop offset=".25" stop-color="#fbe9eb"/><stop offset=".75" stop-color="#fbe9eb"/><stop offset="1" stop-color="#eec3c8"/></linearGradient>
+    <linearGradient id="enz" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a87c9"/><stop offset="1" stop-color="#6b5aa3"/></linearGradient>
+    <linearGradient id="pan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6d58f"/><stop offset="1" stop-color="#dcaa4e"/></linearGradient>
+    <marker id="f" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.6" markerHeight="4.6" orient="auto"><path d="M1 1 8 5 1 9" fill="none" stroke="#1f666c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <!-- GLP-1 entero: los dos primeros aminoácidos, en ámbar, son los que corta la enzima -->
+    <g id="glp"><path d="M-34 0H36" stroke="#1f666c" stroke-width="4"/><g fill="#e6b93f" stroke="#8a6a14" stroke-width="2"><circle cx="-35" r="7.5"/><circle cx="-21" r="7.5"/></g><g fill="#2f8f96" stroke="#17494d" stroke-width="2"><circle cx="-7" r="7.5"/><circle cx="7" r="7.5"/><circle cx="21" r="7.5"/><circle cx="35" r="7.5"/></g></g>
+    <!-- GLP-1 cortado -->
+    <g id="roto"><path d="M-12 0H36" stroke="#9aa0ab" stroke-width="4"/><g fill="#d5d9df" stroke="#868d99" stroke-width="2"><circle cx="-7" r="7.5"/><circle cx="7" r="7.5"/><circle cx="21" r="7.5"/><circle cx="35" r="7.5"/></g><g transform="translate(-8 -7) rotate(-24 -28 0)" fill="#f0dca6" stroke="#b39a55" stroke-width="2"><path d="M-35 0h14" stroke-width="4"/><circle cx="-35" r="7.5"/><circle cx="-21" r="7.5"/></g></g>
+    <g id="vaso"><rect x="0" y="0" width="122" height="236" rx="26" fill="url(#vas)" stroke="#cf8f97" stroke-width="3"/></g>
+    <path id="pancreas" d="M6 40C0 18 20 2 42 8c12 3 18 10 30 8 16-3 26-12 44-8 14 3 20 8 34 4 16-5 34-4 40 8 5 12-8 20-24 22-14 2-20 10-36 12-16 3-26-3-40 2-14 6-18 20-36 22C28 80 10 62 6 40Z" fill="url(#pan)" stroke="#a87a22" stroke-width="2.8" stroke-linejoin="round"/>
+    <path id="gota" d="M0-13C6-5 10 0 10 6a10 10 0 0 1-20 0c0-6 4-11 10-19Z" fill="#152d60"/>
+  </defs>
+  <!-- Intestino -->
+  <path d="M232 34h96a17 17 0 0 1 0 34h-88a17 17 0 0 0 0 34h96" fill="none" stroke="#b96f5d" stroke-width="31" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M232 34h96a17 17 0 0 1 0 34h-88a17 17 0 0 0 0 34h96" fill="none" stroke="url(#int)" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tarjetas -->
+  <rect x="8" y="182" width="286" height="470" rx="28" fill="#f3f1f7" stroke="#cfc8e2" stroke-width="2"/>
+  <rect x="306" y="182" width="286" height="470" rx="28" fill="#d9efee" stroke="#8cc3c4" stroke-width="2"/>
+  <!-- Del intestino a la sangre -->
+  <g fill="none" stroke="#1f666c" stroke-width="5" stroke-linecap="round" marker-end="url(#f)"><path d="M222 128c-14 22-46 24-62 44"/><path d="M350 128c14 22 46 24 62 44"/></g>
+  <!-- Vasos -->
+  <use href="#vaso" x="28" y="240"/><use href="#vaso" x="326" y="240"/>
+  <use href="#glp" x="89" y="268"/><use href="#glp" x="89" y="294"/>
+  <use href="#glp" x="387" y="268"/><use href="#glp" x="387" y="294"/>
+  <!-- Enzima que corta -->
+  <path d="M64 358 95 329A40 40 0 1 0 95 387Z" fill="url(#enz)" stroke="#4a3d78" stroke-width="3" stroke-linejoin="round"/>
+  <use href="#glp" x="102" y="358"/>
+  <path d="M88 334v48" stroke="#a1283b" stroke-width="4.5" stroke-dasharray="7 6" stroke-linecap="round"/>
+  <use href="#roto" x="89" y="424"/><use href="#roto" x="89" y="454"/>
+  <!-- Enzima bloqueada -->
+  <path d="M362 358 393 329A40 40 0 1 0 393 387Z" fill="url(#enz)" stroke="#4a3d78" stroke-width="3" stroke-linejoin="round"/>
+  <g transform="translate(394 358)"><rect x="-26" y="-14" width="56" height="28" rx="14" fill="#fff" stroke="#152d60" stroke-width="3"/><path d="M2-14v28" stroke="#152d60" stroke-width="2.4"/></g>
+  <use href="#glp" x="387" y="424"/><use href="#glp" x="387" y="450"/>
+  <!-- Al páncreas -->
+  <g fill="none" stroke="#1f666c" stroke-linecap="round" marker-end="url(#f)"><path d="M89 484v20" stroke-width="4"/><path d="M387 484v20" stroke-width="5"/></g>
+  <use href="#pancreas" x="34" y="516"/><use href="#pancreas" x="332" y="516"/>
+  <use href="#gota" x="250" y="560"/>
+  <use href="#gota" x="540" y="526"/><use href="#gota" x="562" y="556"/><use href="#gota" x="534" y="566"/><use href="#gota" x="556" y="590"/>
+  <!-- Rótulos -->
+  <g font-size="25" font-weight="700" fill="#152d60">
+    <text x="196" y="76" text-anchor="end">Intestino</text>
+    <g transform="translate(436 58)"><use href="#glp"/></g><text x="436" y="100" text-anchor="middle">GLP-1</text>
+    <text x="151" y="222" text-anchor="middle">Sin inhibidor</text>
+    <text x="449" y="222" text-anchor="middle" fill="#1f666c">Con inhibidor</text>
+    <g fill="#a1283b"><text x="168" y="334">DPP-4 lo</text><text x="168" y="364">corta en</text><text x="168" y="394">minutos</text></g>
+    <g><text x="456" y="349">DPP-4</text><text x="456" y="379" font-size="24">bloqueada</text></g>
+    <text x="151" y="634" text-anchor="middle">Menos insulina</text>
+    <text x="449" y="634" text-anchor="middle" fill="#1f666c">Más insulina</text>
+  </g>
+</svg>

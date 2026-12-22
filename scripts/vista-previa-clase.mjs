@@ -7,7 +7,7 @@
  */
 import react from '@vitejs/plugin-react';
 import { build } from 'vite';
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { leerExperiencia } from '../api/lib/experiencia.js';
@@ -20,7 +20,11 @@ if (!clave || !numero || !salida) {
 }
 const { CURSO, CLASES } = await import(pathToFileURL(path.join(raiz, 'contenido', 'experiencias', clave, 'index.mjs')).href);
 const { titulo, unidad: _u, ...exp } = CLASES[Number(numero) - 1];
-const datos = JSON.stringify(leerExperiencia(exp)).replaceAll('<', '\\u003c');
+const datosDeLaClase = leerExperiencia(exp);
+// El archivo se abre solo: las imágenes van dentro.
+const MIME = { svg: 'image/svg+xml', webp: 'image/webp', jpg: 'image/jpeg', png: 'image/png' };
+for (const m of datosDeLaClase.ilustraciones || []) m.src = `data:${MIME[m.src.split('.').pop()]};base64,${readFileSync(path.join(raiz, 'public', m.src)).toString('base64')}`;
+const datos = JSON.stringify(datosDeLaClase).replaceAll('<', '\\u003c');
 
 const ENTRADA = 'virtual:vista-previa';
 const { output } = (await build({
@@ -29,9 +33,10 @@ const { output } = (await build({
     name: 'vista-previa',
     resolveId: (id) => (id === ENTRADA ? `\0${ENTRADA}.jsx` : null),
     load: (id) => (id === `\0${ENTRADA}.jsx` ? `import { createRoot } from 'react-dom/client';
+      import { MemoryRouter } from 'react-router-dom';
       import '/src/styles/edvanta-sitio.css';
       import ExperienciaDeClase from '/src/components/experiencia/ExperienciaDeClase.jsx';
-      createRoot(document.getElementById('clase')).render(<ExperienciaDeClase data={window.CLASE} idBase="clase" />);` : null),
+      createRoot(document.getElementById('clase')).render(<MemoryRouter><ExperienciaDeClase data={window.CLASE} idBase="clase" /></MemoryRouter>);` : null),
   }],
   build: { write: false, rollupOptions: { input: ENTRADA, output: { format: 'iife' } } },
 }));

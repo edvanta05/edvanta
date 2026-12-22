@@ -69,11 +69,14 @@ const textosDeFigura = (f) => [
 
 /** Textos siempre visibles que pueden citar, en el orden en que se leen. */
 function visibles(d) {
+  const pies = (n) => (d.ilustraciones || []).filter((m) => m.despuesDe === n).map((m) => m.pie);
   return [
     d.gancho.texto,
+    ...pies(0),
     ...d.conceptos.map((c) => c.definicion),
     ...d.secciones.flatMap((s, i) => [
       ...s.parrafos,
+      ...pies(i + 1),
       ...(d.figuras || []).filter((f) => f.despuesDe === i + 1).flatMap(textosDeFigura),
     ]),
     d.ejemploResuelto?.enunciado,
@@ -110,6 +113,7 @@ function sinEnlace(d) {
     ...(d.activacion || []).map((a, i) => [`activacion.${i}.pregunta`, a.pregunta]),
     ...(d.pausas || []).flatMap((p, i) => [p.pregunta, ...p.opciones.map((o) => o.texto)].map((t) => [`pausas.${i}`, t])),
     ...(d.caso ? [d.caso.titulo, d.caso.pregunta, ...d.caso.opciones.map((o) => o.texto)].map((t) => ['caso', t]) : []),
+    ...(d.acciones || []).flatMap((a, i) => [a.titulo, a.texto, a.boton].map((t) => [`acciones.${i}`, t])),
     ...d.comprueba.flatMap((c, i) => [c.pregunta, c.respuesta].map((t) => [`comprueba.${i}`, t])),
   ];
 }

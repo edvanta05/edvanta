@@ -55,3 +55,6 @@ contenido/aula/catalogo/
 api/migrations/*_evaluacion_*.sql
 api/tests/catalogo-evaluacion.test.js
 docs/auditoria-aula/evaluacion-*-vista-previa.html
+
+# Tomas de voz ya pagadas, para no volver a grabarlas en este equipo
+contenido/voz/.cache/

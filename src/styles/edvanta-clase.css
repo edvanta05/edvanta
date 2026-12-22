@@ -125,7 +125,7 @@
 :where(.pg,.c-raiz) .c-ob .on i{background:#27747b;border-color:#27747b;color:#fff}
 .c-ex em{font-style:normal}
 :where(.pg,.c-raiz) .c-dl{margin:0}
-:where(.pg,.c-raiz) .c-dl>div{display:grid;grid-template-columns:170px 1fr;gap:24px;padding:18px 0;border-top:1px solid #dddbe9}
+:where(.pg,.c-raiz) .c-dl>div{display:grid;grid-template-columns:minmax(170px,max-content) minmax(0,1fr);gap:24px;padding:18px 0;border-top:1px solid #dddbe9}
 :where(.pg,.c-raiz) .c-dl>div:last-child{border-bottom:1px solid #dddbe9}
 :where(.pg,.c-raiz) .c-dl dt{font:700 22px/1.35 Manrope,sans-serif;letter-spacing:-.035em;color:#5d5587}
 :where(.pg,.c-raiz) .c-dl dd{margin:0;font-size:18px;line-height:1.55;color:#2c3d58}
@@ -593,3 +593,20 @@ p.c-cr:is(.c-ov *){color:#4a5a73;font-size:13.5px;line-height:1.5}
   .c-raiz .aula-prose table{display:block;overflow-x:auto}
   :where(.pg,.c-raiz) .c-pq ul ul{margin-left:12px}
 }
+/* ── Imágenes y llamados de la plantilla (22-dic-2026) ─────── */
+.pg.c-ex .c-il{margin:34px 0 0;border-radius:28px;overflow:hidden;background:#f3f1fa}
+.pg.c-ex .c-il img{display:block;width:100%;height:auto}
+.pg.c-ex .c-il-foto img{aspect-ratio:16/9;object-fit:cover}
+.pg.c-ex .c-il-lamina{background:#fff;border:1px solid #dddbe9}
+.pg.c-ex .c-il figcaption{padding:16px 22px 18px;font-size:15.5px;line-height:1.5;color:#44566e}
+.pg.c-ex .c-lla{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:18px 28px;margin:40px 0 0;padding:26px 28px;border-radius:28px;background:linear-gradient(118deg,#e6e1f6,#d9efee)}
+.pg.c-ex .c-lla p{margin:0;font-size:16.5px;line-height:1.5;color:#2c3d58}
+.pg.c-ex .c-lla .c-lla-t{font:700 20px/1.3 Manrope,sans-serif;letter-spacing:-.03em;color:#152d60;margin-bottom:4px}
+@media(max-width:700px){
+  .pg.c-ex .c-il{border-radius:22px;margin-top:26px}
+  .pg.c-ex .c-lla{grid-template-columns:minmax(0,1fr);padding:22px 20px;border-radius:24px}
+  .pg.c-ex .c-lla .bt{width:100%;justify-content:space-between}
+}
+.pg.c-ex .c-il-lamina img{max-width:540px;margin:0 auto}
+/* La página del curso pinta «.rt b» en blanco; aquí el fondo es claro. */
+.pg.c-ex .c-pa .rt b{color:#152d60}

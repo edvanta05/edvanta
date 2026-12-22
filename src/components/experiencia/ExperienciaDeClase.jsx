@@ -22,7 +22,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, Check, RotateCcw, X } from 'lucide-react';
 import Figura from './Figura';
-import { Activacion, Decision, EjemploResuelto, Pausa, Practica } from './piezas';
+import { Accion, Activacion, Decision, EjemploResuelto, Ilustracion, Pausa, Practica } from './piezas';
 import { Citas, Rico, volverAlTexto } from './texto';
 import { anclaDeLectura } from './indice';
 import '../../styles/edvanta-clase.css';
@@ -258,13 +258,16 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
   // Las figuras se numeran en el orden en que se leen; los recuadros clave no llevan número.
   const figuras = d.secciones.flatMap((_, i) => (d.figuras || []).filter((f) => f.despuesDe === i + 1));
   const numeradas = figuras.filter((f) => f.tipo !== 'clave');
+  const imagenesDe = (n) => (d.ilustraciones || []).filter((m) => m.despuesDe === n).map((m) => <div key={m.src} data-voz={n ? `i${d.ilustraciones.indexOf(m)}` : undefined}><Ilustracion imagen={m} /></div>);
+  const accionesDe = (n) => (d.acciones || []).filter((a) => a.despuesDe === n).map((a) => <Accion key={a.ruta + a.titulo} accion={a} />);
 
   return (
     <Citas.Provider value={citas}>
       <div className="pg c-ex" data-sin-revelado>
         <section id={ancla('situacion')} aria-labelledby={titulo('situacion')}>
           <h2 id={titulo('situacion')}><Rico>{d.gancho.titulo}</Rico></h2>
-          <p className="lead"><Rico>{d.gancho.texto}</Rico></p>
+          <p className="lead" data-voz="situacion"><Rico>{d.gancho.texto}</Rico></p>
+          {imagenesDe(0)}
         </section>
 
         {d.activacion?.length > 0 && (
@@ -275,7 +278,7 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
         )}
 
         {d.objetivos?.length > 0 && (
-          <section id={ancla('objetivos')} aria-labelledby={titulo('objetivos')}>
+          <section id={ancla('objetivos')} data-voz="objetivos" aria-labelledby={titulo('objetivos')}>
             <h2 id={titulo('objetivos')}>Al terminar podrás</h2>
             <Objetivos items={d.objetivos} onCambio={marcar.objetivos} />
           </section>
@@ -305,9 +308,11 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
         {d.secciones.map((s, i) => (
           <section key={s.titulo} id={anclaDeLectura(idBase, i)} aria-labelledby={`${anclaDeLectura(idBase, i)}-t`}>
             <h2 id={`${anclaDeLectura(idBase, i)}-t`}><Rico>{s.titulo}</Rico></h2>
-            {s.parrafos.map((p, j) => <p key={j}><Rico>{p}</Rico></p>)}
-            {figuras.filter((f) => f.despuesDe === i + 1).map((f) => <Figura key={f.titulo} figura={f} numero={numeradas.indexOf(f) + 1} />)}
+            {s.parrafos.map((p, j) => <p key={j} data-voz={`s${i + 1}.${j}`}><Rico>{p}</Rico></p>)}
+            {imagenesDe(i + 1)}
+            {figuras.filter((f) => f.despuesDe === i + 1).map((f) => <div key={f.titulo} data-voz={`f${d.figuras.indexOf(f)}`}><Figura figura={f} numero={numeradas.indexOf(f) + 1} /></div>)}
             {(d.pausas || []).filter((p) => p.despuesDe === i + 1).map((p) => <Pausa key={p.pregunta} pausa={p} />)}
+            {accionesDe(i + 1)}
           </section>
         ))}
 
@@ -371,9 +376,10 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
           {d.resumen?.length > 0 && (
             <>
               <h2 id={titulo('resumen')}>En resumen</h2>
-              <ul className="c-rs">{d.resumen.map((r, i) => <li key={i} className={largo(r, 62)}><Rico>{r}</Rico></li>)}</ul>
+              <ul className="c-rs" data-voz="resumen">{d.resumen.map((r, i) => <li key={i} className={largo(r, 62)}><Rico>{r}</Rico></li>)}</ul>
             </>
           )}
+          {accionesDe(null)}
           {d.referencias?.length > 0 && (
             <div className="exp-referencias">
               <details open>

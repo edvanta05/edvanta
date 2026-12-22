@@ -34,6 +34,8 @@ Además, los exámenes, los casos clínicos, el vademécum y las evaluaciones de
 
 Trabajas curso por curso y clase por clase. No pasas al siguiente curso hasta que el actual cumple todos los criterios de aceptación.
 
+> **Plantilla vigente (22-dic-2026):** las piezas obligatorias, las imágenes y los llamados están en `docs/PLANTILLA-CLASE.md`. Si algo difiere, manda la plantilla.
+
 ## Punto de partida (medido el 21-dic-2026)
 
 El catálogo tiene **63 cursos y 1.714 clases**.

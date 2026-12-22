@@ -140,7 +140,7 @@ export default function Figura({ figura: f, numero }) {
   if (!Cuerpo) return null;
   return (
     <figure className="fig">
-      <figcaption><span>Figura {numero}</span><strong><Rico>{f.titulo}</Rico></strong></figcaption>
+      <figcaption>{numero ? <span>Figura {numero}</span> : null}<strong><Rico>{f.titulo}</Rico></strong></figcaption>
       {f.alt && <p className="sr-only">{f.alt}</p>}
       <Cuerpo f={f} />
       {f.nota && <p className="fig__nota"><Rico>{f.nota}</Rico></p>}

@@ -12,6 +12,10 @@ import { readdirSync, existsSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { sinCitas, partirCitas } from '../api/lib/citas-vancouver.js';
 import { leerExperiencia, textoDeExperiencia } from '../api/lib/experiencia.js';
+import { palabrasDeLectura, revisarPlantilla } from '../api/lib/plantilla-clase.js';
+import { CASOS } from '../src/data/casosClinicos/index.js';
+import { EXAMENES } from '../src/data/examenes/index.js';
+import { MONOGRAFIAS } from '../src/data/vademecum/index.js';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const contenido = path.join(raiz, 'contenido', 'experiencias');
@@ -40,24 +44,33 @@ for (const c of readdirSync(contenido).filter((x) => existsSync(path.join(conten
   }
 }
 
+const lista = (x) => (Array.isArray(x) ? x : Object.values(x)).map((y) => y.slug);
+const PAGINAS = { vademecum: new Set(lista(MONOGRAFIAS)), 'casos-clinicos': new Set(lista(CASOS)), examenes: new Set(lista(EXAMENES)) };
+/** ¿La página a la que lleva un llamado existe en el sitio? null si no se puede saber aquí. */
+const existe = (ruta) => { const [, seccion, slug] = ruta.split('/'); return PAGINAS[seccion] && slug ? PAGINAS[seccion].has(slug) : null; };
+const usadas = new Map();
+
 let fallos = 0;
 for (const { titulo, unidad: _u, ...exp } of CLASES) {
   const errores = [];
   const avisos = [];
   let d;
   try { d = leerExperiencia(exp); } catch (e) { console.error(`✗ ${titulo}\n    ${e.message} (${e.field})`); fallos += 1; continue; }
-  const n = palabras(lectura(d)).length;
+  const n = palabrasDeLectura(d);
+  errores.push(...revisarPlantilla(d));
   if (d.estiloCitas !== 'vancouver') errores.push('no usa citas Vancouver');
-  if (n < 900 || n > 1500) errores.push(`la lectura tiene ${n} palabras; van de 900 a 1.500`);
   const figuras = (d.figuras || []).filter((f) => f.tipo !== 'clave');
-  if (figuras.length < 2) errores.push(`${figuras.length} figuras; van 2 o más`);
-  if (d.referencias.length < 4) errores.push(`${d.referencias.length} referencias; van 4 o más`);
+  for (const m of d.ilustraciones || []) {
+    if (!existsSync(path.join(raiz, 'public', m.src))) errores.push(`no existe la imagen ${m.src}`);
+    if (m.tipo === 'lamina' && !m.src.endsWith('.svg')) errores.push(`la lámina va en SVG: ${m.src}`);
+    if (usadas.has(m.src)) errores.push(`la imagen ${m.src} ya la usa «${usadas.get(m.src)}»`);
+    usadas.set(m.src, titulo);
+  }
+  for (const a of d.acciones || []) {
+    if (existe(a.ruta) === false) errores.push(`el llamado «${a.boton}» lleva a una página que no existe: ${a.ruta}`);
+    else if (existe(a.ruta) === null) avisos.push(`revisar a mano el llamado «${a.boton}»: ${a.ruta}`);
+  }
   d.secciones.forEach((s, i) => { if (!s.parrafos.some((p) => partirCitas(p).some((x) => x.numeros))) errores.push(`la sección ${i + 1} no cita ninguna fuente`); });
-  if (!d.activacion) errores.push('falta la activación');
-  if (!d.ejemploResuelto) errores.push('falta el ejemplo resuelto');
-  if (!d.practica) errores.push('falta la práctica');
-  if (!d.caso) errores.push('falta el caso');
-  if ((d.pausas || []).length < Math.floor(d.secciones.length / 2) - 1) errores.push('faltan pausas: una cada dos secciones');
   const evaluados = new Set([...(d.pausas || []), d.practica, d.caso, ...d.comprueba].flatMap((x) => x?.objetivo || []));
   d.objetivos.forEach((_, i) => { if (!evaluados.has(i + 1)) errores.push(`ninguna pregunta comprueba el objetivo ${i + 1}`); });
   for (const q of [...(d.pausas || []), d.caso].filter(Boolean)) {
@@ -65,6 +78,7 @@ for (const { titulo, unidad: _u, ...exp } of CLASES) {
     const resto = q.opciones.filter((o) => !o.correcta).map((o) => o.texto.length);
     if (ok > Math.max(...resto) * 1.25) avisos.push(`la opción correcta se delata por larga: «${q.pregunta.slice(0, 50)}…»`);
   }
+  if (/\bESCRIBIR\b/.test(JSON.stringify(d))) errores.push('quedan textos por escribir («ESCRIBIR»)');
   const relleno = JSON.stringify(d).match(RELLENO);
   if (relleno) avisos.push(`frase de relleno: «${relleno[0]}»`);
   const largas = lectura(d).split(/(?<=[.!?])\s+/).filter((f) => palabras(f).length > 40);
@@ -85,7 +99,7 @@ for (const { titulo, unidad: _u, ...exp } of CLASES) {
       else if (s < 200 || s >= 400) avisos.push(`revisar a mano (${s || 'sin respuesta'}): ${u}`);
     }
   }
-  console.log(`${errores.length ? '✗' : '✓'} ${titulo}\n    ${n} palabras de lectura · ${figuras.length} figuras · ${d.referencias.length} referencias · ${(d.pausas || []).length} pausas`);
+  console.log(`${errores.length ? '✗' : '✓'} ${titulo}\n    ${n} palabras de lectura · ${(d.ilustraciones || []).length} imágenes · ${figuras.length} figuras · ${(d.acciones || []).length} llamados · ${d.referencias.length} referencias · ${(d.pausas || []).length} pausas`);
   errores.forEach((e) => console.log(`    ERROR  ${e}`));
   avisos.forEach((e) => console.log(`    aviso  ${e}`));
   if (errores.length) fallos += 1;

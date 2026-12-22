@@ -1,5 +1,6 @@
 /** Piezas para aprender: activación, pausa, ejemplo resuelto y práctica con pistas. No califican ni se envían. */
 import { useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { ArrowRight, ChevronDown, RotateCcw } from 'lucide-react';
 import { opcionesEnOrden } from '../../../api/lib/orden-de-opciones.js';
 import { Rico } from './texto';
@@ -109,5 +110,28 @@ export function Practica({ practica, onResuelta }) {
         </div>
       )}
     </div>
+  );
+}
+
+/** Imagen de la clase: foto de contexto o lámina científica. */
+export function Ilustracion({ imagen: m }) {
+  return (
+    <figure className={`c-il c-il-${m.tipo}`}>
+      <img src={m.src} alt={m.alt} width={m.ancho} height={m.alto} loading={m.despuesDe ? 'lazy' : undefined} decoding="async" />
+      <figcaption><Rico>{m.pie}</Rico></figcaption>
+    </figure>
+  );
+}
+
+/** Llamado a consultar o practicar lo que se acaba de leer. */
+export function Accion({ accion: a }) {
+  return (
+    <aside className="c-lla">
+      <div>
+        <p className="c-lla-t">{a.titulo}</p>
+        <p>{a.texto}</p>
+      </div>
+      <Link className="bt p" to={a.ruta}>{a.boton}<i aria-hidden="true"><ArrowRight className="i" /></i></Link>
+    </aside>
   );
 }

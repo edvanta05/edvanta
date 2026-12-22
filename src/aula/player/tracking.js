@@ -1,10 +1,13 @@
 /**
  * Medición del aprendizaje en el navegador. El servidor valida y acota
  * todo lo que se envía; aquí solo se evita contar tiempo que no fue real:
- * la pestaña debe estar visible y la persona activa (o un video en curso).
+ * la pestaña debe estar visible y la persona activa (o un video en curso),
+ * o la clase debe estar sonando: quien escucha con la pantalla bloqueada
+ * también estudia.
  */
 import { useCallback, useEffect, useRef } from 'react';
 import { post } from '../api';
+import { vozSonando } from '../../components/clase/modos/voz';
 
 const IDLE_MS = 90 * 1000;
 const TIME_FLUSH_MS = 30 * 1000;
@@ -39,9 +42,11 @@ export function useActiveTime({ courseId, lessonId, enabled, mediaPlaying, onTic
     const events = ['pointermove', 'pointerdown', 'keydown', 'wheel', 'touchstart', 'scroll'];
     events.forEach((e) => window.addEventListener(e, mark, { passive: true }));
     const tick = setInterval(() => {
-      if (document.visibilityState !== 'visible') return;
-      const idle = Date.now() - lastActivity.current > IDLE_MS;
-      if (idle && !mediaPlaying?.current) return;
+      if (!vozSonando()) {
+        if (document.visibilityState !== 'visible') return;
+        const idle = Date.now() - lastActivity.current > IDLE_MS;
+        if (idle && !mediaPlaying?.current) return;
+      }
       pending.current += 1;
       handlers.current.onTick?.(1);
     }, 1000);

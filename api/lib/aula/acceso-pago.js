@@ -79,8 +79,17 @@ export async function accesoAlCurso(db, userId, courseId, { reglas = CURSOS_PAGO
  */
 export function vistaPreviaDeExperiencia(exp) {
   if (!exp) return exp;
+  // Solo pasa lo que se nombra aquí: un campo nuevo de la clase (la práctica
+  // resuelta, el audio…) no se regala por olvido.
   return {
-    ...exp,
+    v: exp.v,
+    duracion: exp.duracion,
+    gancho: exp.gancho,
+    objetivos: exp.objetivos,
+    mapa: exp.mapa,
+    referencias: exp.referencias,
+    keywords: exp.keywords,
+    ilustraciones: exp.ilustraciones?.filter((m) => m.despuesDe === 0),
     conceptos: [],
     secciones: [],
     proceso: undefined,

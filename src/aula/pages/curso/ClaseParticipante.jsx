@@ -60,8 +60,8 @@ function CompletionPanel({ lesson, state, rules, activeSeconds, watchedPct, onCo
     <div className="flex flex-col gap-3 rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white p-4">
       <p className="text-sm">
         {waiting
-          ? 'Lee con calma: podrás marcar la clase como completada cuando cumplas el tiempo mínimo.'
-          : '¿Terminaste de leer? Marca la clase como completada para registrar tu avance.'}
+          ? 'Estudia con calma: podrás marcar la clase como completada cuando cumplas el tiempo mínimo.'
+          : '¿Terminaste? Marca la clase como completada para registrar tu avance.'}
       </p>
       {error && <Alert tone="warning">{error}</Alert>}
       <div className="flex flex-wrap items-center gap-3">
@@ -76,7 +76,7 @@ function CompletionPanel({ lesson, state, rules, activeSeconds, watchedPct, onCo
         )}
       </div>
       {lesson.minSeconds > 0 && (
-        <p className="text-xs text-[var(--aula-muted)]">Solo cuenta el tiempo con la pestaña abierta y activa.</p>
+        <p className="text-xs text-[var(--aula-muted)]">Cuenta el tiempo con la clase abierta y activa, y también el que la escuchas.</p>
       )}
       {!lesson.isRequired && <p className="text-xs text-[var(--aula-muted)]">Es opcional: no cuenta para completar el curso.</p>}
     </div>
@@ -209,7 +209,7 @@ export default function ClaseParticipante() {
   const espera = Math.max(0, lesson.minSeconds - activeSeconds);
   const hecha = state.status === 'completado';
   const marca = lesson.requierePago && !hecha ? null : {
-    hecha, onClick: complete, ocupada: busy, inactiva: hecha || porVideo || espera > 0,
+    hecha, onClick: complete, ocupada: busy, inactiva: hecha || porVideo || espera > 0, error: completeError,
   };
   let aviso = completeError;
   if (!aviso && marca && !hecha) {

@@ -28,6 +28,9 @@
  *    pausas           una pregunta corta entre dos secciones de la lectura
  *    ejemploResuelto  un problema resuelto, con la razón de cada paso
  *    practica         un problema parecido, con pistas y solución
+ *    ilustraciones    foto de contexto y lámina científica
+ *    acciones         llamados a practicar o consultar en el sitio
+ *    audio            la clase leída en voz alta y qué suena en cada segundo
  *    objetivo         (en pausas, practica, caso y comprueba) los números
  *                     de los objetivos que comprueba
  *
@@ -36,6 +39,7 @@
  *  Todo es texto plano: se escapa al dibujar. Para resaltar se admite
  *  **negrita**, y nada más.
  *
+ *  Qué piezas son obligatorias en una clase nueva lo dice plantilla-clase.js.
  *  Las citas, en citas-vancouver.js; las piezas nuevas, en
  *  experiencia-piezas.js. Sin dependencias externas: lo importan la API
  *  y el frontend.
@@ -43,7 +47,7 @@
  */
 
 import { conCitasEnlazadas, revisarCitas, sinCitas, usaVancouver } from './citas-vancouver.js';
-import { htmlDeActivacion, htmlDeEjemplo, htmlDeFiguras, htmlDePausas, htmlDePractica, leerPiezas, textosDePiezas } from './experiencia-piezas.js';
+import { htmlDeAcciones, htmlDeActivacion, htmlDeEjemplo, htmlDeFiguras, htmlDeIlustraciones, htmlDePausas, htmlDePractica, leerPiezas, textosDePiezas } from './experiencia-piezas.js';
 import { opcionesEnOrden } from './orden-de-opciones.js';
 
 /** Iconos disponibles (nombres de lucide-react). */
@@ -68,7 +72,7 @@ const ICONO_POR_DEFECTO = 'Sparkles';
 const LIMITES = {
   objetivos: [1, 6], conceptos: [0, 8], ramas: [2, 6], nodos: [1, 6], secciones: [1, 8], parrafos: [1, 10],
   pasos: [3, 10], opciones: [2, 4], errores: [0, 6], comprueba: [0, 8], resumen: [1, 8],
-  referencias: [1, 20], imagenes: [0, 6], keywords: [0, 40],
+  referencias: [1, 25], imagenes: [0, 6], keywords: [0, 40],
 };
 
 const MAX = { corto: 160, medio: 400, largo: 1800 };
@@ -295,7 +299,7 @@ export const enLinea = (t) => esc(t).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</st
 export function htmlDeExperiencia(d) {
   const ul = (items) => `<ul>${items.map((i) => `<li>${enLinea(i)}</li>`).join('')}</ul>`;
   const partes = [];
-  partes.push(`<section id="situacion"><h2>${enLinea(d.gancho.titulo)}</h2><p>${enLinea(d.gancho.texto)}</p></section>`);
+  partes.push(`<section id="situacion"><h2>${enLinea(d.gancho.titulo)}</h2><p>${enLinea(d.gancho.texto)}</p>${htmlDeIlustraciones(d, 0, enLinea)}</section>`);
   partes.push(htmlDeActivacion(d, enLinea));
   partes.push(`<section id="objetivos"><h2>Lo que vas a lograr</h2>${ul(d.objetivos)}</section>`);
   if (d.conceptos?.length) {
@@ -305,7 +309,7 @@ export function htmlDeExperiencia(d) {
     partes.push(`<section id="mapa"><h2>Mapa conceptual: ${enLinea(d.mapa.centro)}</h2><ul>${d.mapa.ramas.map((r) => `<li><strong>${enLinea(r.titulo)}</strong>${ul(r.nodos)}</li>`).join('')}</ul></section>`);
   }
   for (const [i, s] of d.secciones.entries()) {
-    partes.push(`<section id="seccion-${i + 1}"><h2>${enLinea(s.titulo)}</h2>${s.parrafos.map((p) => `<p>${enLinea(p)}</p>`).join('')}${htmlDeFiguras(d, i + 1, enLinea)}</section>${htmlDePausas(d, i + 1, enLinea)}`);
+    partes.push(`<section id="seccion-${i + 1}"><h2>${enLinea(s.titulo)}</h2>${s.parrafos.map((p) => `<p>${enLinea(p)}</p>`).join('')}${htmlDeIlustraciones(d, i + 1, enLinea)}${htmlDeFiguras(d, i + 1, enLinea)}</section>${htmlDePausas(d, i + 1, enLinea)}${htmlDeAcciones(d, i + 1, enLinea)}`);
   }
   partes.push(htmlDeEjemplo(d, enLinea), htmlDePractica(d, enLinea));
   if (d.proceso) {
@@ -321,7 +325,7 @@ export function htmlDeExperiencia(d) {
   if (d.comprueba?.length) {
     partes.push(`<section id="comprueba"><h2>Comprueba lo que aprendiste</h2>${d.comprueba.map((c) => `<details><summary>${enLinea(c.pregunta)}</summary><p>${enLinea(c.respuesta)}</p></details>`).join('')}</section>`);
   }
-  partes.push(`<section id="resumen"><h2>En resumen</h2>${ul(d.resumen)}</section>`);
+  partes.push(`<section id="resumen"><h2>En resumen</h2>${ul(d.resumen)}</section>${htmlDeAcciones(d, null, enLinea)}`);
   // Las citas se enlazan antes de agregar la lista: solo hay [n] en el texto.
   const cuerpo = usaVancouver(d) ? conCitasEnlazadas(partes.join('')) : partes.join('');
   const volver = (n) => (usaVancouver(d) ? ` <a href="#cita-${n}" aria-label="Volver al texto donde se cita la referencia ${n}">↩</a>` : '');
