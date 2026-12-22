@@ -55,6 +55,7 @@ export const UPLOAD_PURPOSES = {
   recurso: { extensions: ALL, maxMb: null },
   entrega: { extensions: ['pdf', 'docx', 'doc', 'xlsx', 'xls', 'pptx', 'ppt', 'png', 'jpg', 'jpeg', 'zip', 'txt', 'csv'], maxMb: 512 },
   foro: { extensions: ['pdf', 'png', 'jpg', 'jpeg', 'docx', 'xlsx', 'pptx'], maxMb: 25 },
+  sala: { extensions: ['pdf', 'png', 'jpg', 'jpeg', 'docx', 'xlsx', 'pptx'], maxMb: 25 },
   logo: { extensions: IMAGES, maxMb: 10 },
   portada: { extensions: IMAGES, maxMb: 20 },
 };

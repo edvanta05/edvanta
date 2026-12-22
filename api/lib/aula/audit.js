@@ -56,6 +56,7 @@ export const AUDIT_ACTIONS = {
   'crm.contacto_suprimir': 'Contacto dado de baja por solicitud (CRM)',
   'crm.exportar': 'Contactos del CRM exportados',
   'crm.importar': 'Lista de contactos importada al CRM',
+  'comunidad.moderar': 'Moderación de la comunidad',
   'crm.campana_prueba': 'Correo de prueba de una campaña',
 };
 

@@ -223,6 +223,17 @@ export async function fileAccess(db, user, fileId) {
       }
       return { file, canView: Boolean(row), canDownload: Boolean(row) };
 
+    case 'sala':
+      row = await one(
+        db,
+        `SELECT 1 FROM aula_sala_archivos a
+           JOIN aula_salas s ON s.id = a.sala_id AND s.archivada_at IS NULL
+           JOIN aula_sala_miembros m ON m.sala_id = a.sala_id AND m.user_id = $2
+          WHERE a.file_id = $1 AND a.retirado_at IS NULL LIMIT 1`,
+        [fileId, user.id],
+      );
+      return { file, canView: Boolean(row), canDownload: Boolean(row) };
+
     case 'entrega':
       row = await one(
         db,

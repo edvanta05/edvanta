@@ -27,6 +27,10 @@ import { adminComunidadesRouter, comunidadesRouter } from './comunidades.js';
 import { adminContactosRouter } from './admin-contactos.js';
 import { attachSession, requireAdmin, requireDocente, requireUser } from './middleware.js';
 import { precioPublicoRouter } from './precio-publico.js';
+import { adminComunidadRouter } from './admin-comunidad.js';
+import {
+  avisosRouter, muroRouter, perfilRouter, proyectosRouter, publicacionesRouter, salasRouter,
+} from './comunidad.js';
 
 export function createAulaRouter({
   db,
@@ -58,6 +62,14 @@ export function createAulaRouter({
   router.use('/files', requireUser, filesRouter(deps));
   router.use('/me', requireUser, pedagogiaRouter(deps));
   router.use('/me', requireUser, meRouter(deps));
+  // Perfil, muro, salas de estudio y salas de proyectos.
+  router.use('/perfil', requireUser, perfilRouter());
+  router.use('/avisos', requireUser, avisosRouter());
+  router.use('/muro', requireUser, muroRouter());
+  router.use('/salas', requireUser, salasRouter());
+  router.use('/proyectos', requireUser, proyectosRouter());
+  // Lo que un proyecto ya publicó se lee sin cuenta.
+  router.use('/publicaciones', publicacionesRouter(deps));
   router.use('/docente', requireUser, requireDocente, docenteRouter(deps));
   // Leer opiniones y preguntas es público; escribir se comprueba dentro.
   router.use('/opiniones', opinionesRouter(deps));
@@ -81,6 +93,7 @@ export function createAulaRouter({
   admin.use('/', adminComunidadesRouter(deps));
   // CRM de contactos y correos (docs/crm/CRM-CONTACTOS-Y-CORREOS.md).
   admin.use('/', adminContactosRouter(deps));
+  admin.use('/', adminComunidadRouter());
   router.use('/admin', requireAdmin, admin);
 
   router.use((_req, _res, next) => next(notFound('Esta ruta del aula no existe.')));

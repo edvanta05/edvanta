@@ -1,6 +1,7 @@
 import express from 'express';
 import { fileAccess, requireCourseTeacher, requireOpenEnrollment } from '../../lib/aula/access.js';
 import { one } from '../../lib/aula/db.js';
+import { miembro } from '../../lib/aula/salas.js';
 import {
   AulaError, badRequest, conflict, forbidden, id as idField, notFound, oneOf, route, str,
 } from '../../lib/aula/http.js';
@@ -8,9 +9,9 @@ import {
   CHUNK_SIZE, FILE_TYPES, checkUpload, matchesSignature, newStorageKey, parseRange, safeOriginalName, uploadRules,
 } from '../../lib/aula/storage.js';
 
-const ADMIN_PURPOSES = ['contenido', 'recurso', 'logo', 'portada', 'foro'];
-const DOCENTE_PURPOSES = ['recurso'];
-const PARTICIPANT_PURPOSES = ['entrega', 'foro'];
+const ADMIN_PURPOSES = ['contenido', 'recurso', 'logo', 'portada', 'foro', 'sala'];
+const DOCENTE_PURPOSES = ['recurso', 'sala'];
+const PARTICIPANT_PURPOSES = ['entrega', 'foro', 'sala'];
 const STALE_UPLOAD_MS = 24 * 60 * 60 * 1000;
 const purposesFor = (user) => (user.role === 'admin'
   ? ADMIN_PURPOSES
@@ -68,6 +69,10 @@ async function contextLimits(req, purpose) {
       const muted = await one(db, 'SELECT 1 FROM aula_forum_mutes WHERE course_id = $1 AND user_id = $2', [forum.course_id, user.id]);
       if (muted) throw forbidden('Un administrador limitó tu participación en los foros de este curso.');
     }
+    return {};
+  }
+  if (purpose === 'sala') {
+    await miembro(db, user, idField(req.body?.salaId, 'salaId', 'La sala'));
     return {};
   }
   // Un bloque puede pedir solo ciertos formatos (p. ej. imágenes).
