@@ -122,7 +122,7 @@ export default function OfertasQFPage() {
             va en el contenedor y no en la barra: una barra pegajosa se mueve con la
             página y saltar hacia ella deja el destino a medio camino. */}
         <div id="ofertas" className="relative scroll-mt-32">
-          <div className="sticky top-[7.5rem] z-20 border-b border-edvanta-border bg-white/95 backdrop-blur">
+          <div className="sticky top-0 min-[901px]:top-[105px] z-20 border-b border-edvanta-border bg-white/95 backdrop-blur">
             <div className="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8">
               <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
                 <div className="relative lg:w-72 lg:shrink-0">

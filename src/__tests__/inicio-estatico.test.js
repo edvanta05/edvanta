@@ -8,7 +8,7 @@ import { COMUNIDADES } from '../data/comunidadesSalud.js';
 import { articulos } from '../data/articulos.js';
 
 const RAIZ = join(__dirname, '..', '..');
-const enlaces = (html) => [...html.matchAll(/<a href="(\/[^"]*)"/g)].map((m) => m[1]);
+const enlaces = (html) => [...html.matchAll(/<a\b[^>]*? href="(\/[^"]*)"/g)].map((m) => m[1]);
 
 describe('inicio con contenido y enlaces para los buscadores', () => {
   const cursos = [
@@ -20,7 +20,9 @@ describe('inicio con contenido y enlaces para los buscadores', () => {
   it('el inicio enlaza las secciones, los cursos, los grupos de apoyo y los artículos para pacientes', () => {
     const html = cuerpoDelInicio({ cursos, comunidades: COMUNIDADES, articulosPacientes: pacientes });
     const hrefs = enlaces(html);
-    expect(html).toMatch(/<h1>Estudia online y certifica tus conocimientos<\/h1>/);
+    // Un solo h1: el de la primera lámina del carrusel.
+    const h1 = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map((m) => m[1].replace(/<[^>]+>/g, ''));
+    expect(h1).toEqual(['Estudia online y certifica tus conocimientos.']);
     for (const [, href] of SECCIONES) expect(hrefs).toContain(href);
     for (const c of cursos) expect(hrefs).toContain(c.to);
     for (const c of COMUNIDADES) expect(hrefs).toContain(c.ruta);

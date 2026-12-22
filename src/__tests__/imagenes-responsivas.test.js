@@ -6,9 +6,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { ANCHOS_RESPONSIVOS, CARPETAS_RESPONSIVAS, copiaDe, srcsetDe } from '../data/imagenesResponsivas.js';
-import { HERO_INICIO } from '../data/edvanta/heroInicio.js';
+import { HERO_INICIO, LAMINAS } from '../data/edvanta/heroInicio.js';
 import { PUBLICOS_NAV } from '../config/navEdvanta.js';
-import { PUBLICOS_DE_LA_CABECERA, cabeceraYHeroDelInicio, cuerpoDelInicio } from '../../scripts/lib/enlaces-del-inicio.mjs';
+import { PUBLICOS_DE_LA_CABECERA, cuerpoDelInicio, encabezadoDelInicio } from '../../scripts/lib/enlaces-del-inicio.mjs';
 import { marcarEstatico } from '../../scripts/lib/contenido-estatico.mjs';
 
 const publico = path.resolve(__dirname, '../../public');
@@ -46,25 +46,36 @@ describe('portadas con copias para srcset', () => {
 describe('imagen principal del inicio en el HTML estático', () => {
   it('el srcset declara el ancho real de cada archivo', async () => {
     const sharp = (await import('sharp')).default;
-    for (const parte of HERO_INICIO.srcSet.split(', ')) {
-      const [ruta, w] = parte.split(' ');
-      const meta = await sharp(path.join(publico, ruta)).metadata();
-      expect(`${meta.width}w`).toBe(w);
-      // Misma proporción que width/height: sin saltos al cargar.
-      expect(Math.abs(meta.width / meta.height - HERO_INICIO.ancho / HERO_INICIO.alto)).toBeLessThan(0.01);
+    for (const { imagen } of LAMINAS) {
+      for (const parte of imagen.srcSet.split(', ')) {
+        const [ruta, w] = parte.split(' ');
+        const meta = await sharp(path.join(publico, ruta)).metadata();
+        expect(`${meta.width}w`).toBe(w);
+        // Misma proporción que width/height: sin saltos al cargar.
+        expect(Math.abs(meta.width / meta.height - imagen.ancho / imagen.alto)).toBeLessThan(0.01);
+      }
+      // El recorte del celular mide lo que declara <source>.
+      const movil = await sharp(path.join(publico, imagen.movil)).metadata();
+      expect([movil.width, movil.height]).toEqual([1000, 815]);
     }
   });
 
   it('el inicio estático trae la cabecera y la misma imagen, con prioridad alta y sin carga diferida', () => {
     const html = marcarEstatico(cuerpoDelInicio({}));
-    const img = html.match(/<section class="hero-portada[^>]*>.*?<img ([^>]+)>/)?.[1] || '';
+    const img = html.match(/<section id="inicio" class="hs"[^>]*>.*?<img ([^>]+)>/)?.[1] || '';
     expect(img).toContain(`srcset="${HERO_INICIO.srcSet}"`);
     expect(img).toContain(`sizes="${HERO_INICIO.sizes}"`);
     expect(img).toContain('fetchpriority="high"');
     expect(img).not.toMatch(/loading=/);
-    expect(html.indexOf('<header')).toBe(0);
-    expect(html).toMatch(/<main data-estatico>\n<h1>Estudia online y certifica tus conocimientos<\/h1>/);
-    expect(cabeceraYHeroDelInicio()).not.toMatch(/<main/);
+    // El recorte del celular va antes, en <source>.
+    expect(html).toContain(`<source media="(max-width: 560px)" srcset="${HERO_INICIO.movil}"`);
+    // Una sola imagen de lámina: las otras cinco llegan con la aplicación.
+    expect(html.match(/class="ph" src=/g)).toHaveLength(1);
+    // Primero el encabezado y después <main>, que lleva las clases del diseño
+    // y no los estilos del contenido estático.
+    expect(html.indexOf('class="pg encabezado"')).toBeLessThan(html.indexOf('<main data-inicio>'));
+    expect(html).not.toContain('data-estatico');
+    expect(encabezadoDelInicio()).not.toMatch(/<main/);
   });
 
   it('la franja de la cabecera estática enlaza los mismos públicos que SiteHeader', () => {

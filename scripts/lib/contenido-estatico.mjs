@@ -7,11 +7,12 @@
  * ve tal cual, y sin clases quedaba como texto pelado. El <main> lleva
  * data-estatico y src/index.css le da estilo solo a ese <main>, que React
  * reemplaza al montar. Así el CSS nunca alcanza a las páginas de la app.
+ * El inicio marca su <main> con data-inicio: ya trae las clases del diseño.
  */
 
 /** Pone data-estatico en el primer <main> del cuerpo. */
 export function marcarEstatico(cuerpo) {
-  return String(cuerpo ?? '').replace(/<main\b(?![^>]*\bdata-estatico\b)/, '<main data-estatico');
+  return String(cuerpo ?? '').replace(/<main\b(?![^>]*\bdata-(?:estatico|inicio)\b)/, '<main data-estatico');
 }
 
 /** Mete el cuerpo, ya marcado, en el <div id="root"></div> vacío de la plantilla. */

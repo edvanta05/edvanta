@@ -8,6 +8,10 @@ import './styles/carrito.css'
 import './styles/caminos.css'
 import './styles/marketing.css'
 import './styles/contigo.css'
+// Sitio público (diseño de dic-2026): encabezado, pie, héroes y bloques. Todo
+// vive dentro de .pg; va de último para ganarle al resto con igual peso.
+import './styles/edvanta-sitio.css'
+import './styles/edvanta-encabezado.css'
 import App from './App.jsx'
 import { CartProvider } from './context/CartContext.jsx'
 import ErrorBoundary from './components/ErrorBoundary.jsx'

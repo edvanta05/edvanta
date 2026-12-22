@@ -1,13 +1,13 @@
-import { useState, useEffect, useRef, useMemo, useCallback } from 'react';
-import { useNavigate } from 'react-router-dom';
-import { Search, X, ArrowUpRight, CornerDownLeft, Compass, GraduationCap, Route as RouteIcon, Wrench, FileText } from 'lucide-react';
+import { useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { ArrowRight, Compass, FileText, GraduationCap, MonitorPlay, Route as RouteIcon, Search, Wrench, X } from 'lucide-react';
+import { CURSOS_PARA_EMPEZAR } from '../../config/navEdvanta';
 
 /*
  * El índice de búsqueda (lib/edvanta/search → contentGraph) trae el catálogo
  * completo de artículos: unos 1,6 MB de JavaScript (212 KiB comprimidos).
  * Antes se cargaba en todas las páginas con la cabecera, aunque nadie
- * buscara (PageSpeed, 21-dic-2026). Ahora se pide al abrir el buscador, o
- * antes, cuando el puntero pasa por la lupa o esta recibe el foco.
+ * buscara (PageSpeed, 21-dic-2026). Ahora se pide al entrar al campo.
  */
 let motorPedido = null;
 const pedirMotor = () => {
@@ -16,7 +16,8 @@ const pedirMotor = () => {
 };
 
 const TYPE_ICON = { careerArea: Compass, course: GraduationCap, learningRoute: RouteIcon, tool: Wrench, article: FileText };
-const SUGGESTED = ['Validaciones', 'Aseguramiento de Calidad', 'Farmacovigilancia', 'Power BI', 'Asuntos Regulatorios', 'Hoja de vida'];
+const SUGERENCIAS = CURSOS_PARA_EMPEZAR.map((c) => ({ id: c.to, title: c.label, route: c.to, typeLabel: 'Curso', Icono: MonitorPlay }));
+const CUANTOS = 7;
 
 function useDebounced(value, delay = 160) {
   const [v, setV] = useState(value);
@@ -28,241 +29,156 @@ function useDebounced(value, delay = 160) {
 }
 
 /**
- * Buscador global de Edvanta.
- * - Botón (icono) que abre un panel tipo command-palette.
- * - Atajos: "/" o Ctrl/Cmd+K para abrir; Escape para cerrar.
- * - Búsqueda mientras escribe (debounce) sobre TODO el ecosistema.
+ * Buscador global de Edvanta: el campo del encabezado, con sugerencias.
+ * - Atajos: "/" o Ctrl/Cmd+K para ir al campo; Escape para cerrar.
+ * - Flechas y Enter recorren las sugerencias; Enter sin elegir abre /buscar.
+ * - Sin JavaScript es un formulario normal que lleva a /buscar.
+ *
+ * El encabezado decide qué panel está abierto (`abierto`, `onCambiar`). Si no
+ * se le pasan, el buscador lleva su propio estado.
  */
-export default function GlobalSearch({ className = '' }) {
-  const [open, setOpen] = useState(false);
+export default function GlobalSearch({ abierto, onCambiar }) {
+  const [propio, setPropio] = useState(false);
+  const open = abierto ?? propio;
+  const setOpen = onCambiar ?? setPropio;
   const [q, setQ] = useState('');
-  const [active, setActive] = useState(0);
-  const inputRef = useRef(null);
+  const [activa, setActiva] = useState(-1);
+  const campo = useRef(null);
   const navigate = useNavigate();
-  const debounced = useDebounced(q, 160);
+  const { pathname, search } = useLocation();
+  const buscado = useDebounced(q, 160).trim();
   const [motor, setMotor] = useState(null);
   const [errorMotor, setErrorMotor] = useState(false);
+  const base = useId();
 
-  useEffect(() => {
-    if (!open || motor) return undefined;
-    let vivo = true;
+  const cargar = useCallback(() => {
     setErrorMotor(false);
-    pedirMotor()
-      .then((m) => { if (vivo) setMotor(m); })
-      .catch(() => { if (vivo) setErrorMotor(true); });
-    return () => { vivo = false; };
-  }, [open, motor]);
-
-  const { groups, flat } = useMemo(() => {
-    if (!debounced.trim() || !motor) return { groups: [], flat: [] };
-    const res = motor.searchContent(debounced, { limit: 24 });
-    const grouped = motor.orderedTypeGroups(res.byType).map((g) => ({ ...g, items: g.items.slice(0, 5) }));
-    const flatList = grouped.flatMap((g) => g.items.map((x) => x.node));
-    return { groups: grouped, flat: flatList, total: res.total };
-  }, [debounced, motor]);
-
-  // Índice de navegación: [ ...resultados, verTodos ]
-  const seeAllIndex = flat.length;
-  const hasQuery = debounced.trim().length > 0;
-
-  useEffect(() => setActive(0), [debounced]);
-
-  const close = useCallback(() => {
-    setOpen(false);
-    setQ('');
-    setActive(0);
+    pedirMotor().then((m) => setMotor(m)).catch(() => setErrorMotor(true));
   }, []);
 
-  const goToNode = useCallback(
-    (node) => {
-      if (!node) return;
-      const external = Boolean(node.externalUrl);
-      close();
-      if (external) window.open(node.externalUrl, '_blank', 'noopener,noreferrer');
-      else navigate(node.route || '/');
-    },
-    [close, navigate],
-  );
+  useEffect(() => {
+    if (open && !motor) cargar();
+  }, [open, motor, cargar]);
 
-  const seeAll = useCallback(() => {
-    const term = debounced.trim();
-    close();
-    navigate(`/buscar?q=${encodeURIComponent(term)}`);
-  }, [debounced, close, navigate]);
+  // Al cambiar de página queda limpio.
+  useEffect(() => { setQ(''); setActiva(-1); }, [pathname, search]);
+  useEffect(() => setActiva(-1), [buscado, open]);
+
+  const opciones = useMemo(() => {
+    if (!buscado) return SUGERENCIAS;
+    if (!motor) return [];
+    const nodos = motor.searchContent(buscado, { limit: CUANTOS }).flat.map((x) => x.node);
+    if (!nodos.length) return [];
+    return [
+      ...nodos.map((n) => ({ ...n, Icono: TYPE_ICON[n.type] || FileText })),
+      { id: 'todos', title: `Ver todos los resultados de “${buscado}”`, route: `/buscar?q=${encodeURIComponent(buscado)}`, Icono: Search, todos: true },
+    ];
+  }, [buscado, motor]);
 
   // Abrir con "/" o Cmd/Ctrl+K
   useEffect(() => {
     const onKey = (e) => {
       const tag = (e.target?.tagName || '').toLowerCase();
-      const typing = tag === 'input' || tag === 'textarea' || e.target?.isContentEditable;
+      const typing = tag === 'input' || tag === 'textarea' || tag === 'select' || e.target?.isContentEditable;
       if ((e.key === '/' && !typing) || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k')) {
         e.preventDefault();
+        campo.current?.focus();
         setOpen(true);
       }
     };
     document.addEventListener('keydown', onKey);
     return () => document.removeEventListener('keydown', onKey);
-  }, []);
+  }, [setOpen]);
 
-  // Al abrir: foco al input y bloquear scroll del body
-  useEffect(() => {
-    if (open) {
-      const id = setTimeout(() => inputRef.current?.focus(), 20);
-      document.body.style.overflow = 'hidden';
-      return () => {
-        clearTimeout(id);
-        document.body.style.overflow = '';
-      };
-    }
-  }, [open]);
+  const irA = (o) => {
+    setOpen(false);
+    campo.current?.blur();
+    if (o.externalUrl) window.open(o.externalUrl, '_blank', 'noopener,noreferrer');
+    else navigate(o.route || '/');
+  };
 
-  const onInputKeyDown = (e) => {
-    if (e.key === 'Escape') { close(); return; }
-    const max = seeAllIndex; // último índice válido = "ver todos"
-    if (e.key === 'ArrowDown') { e.preventDefault(); setActive((i) => Math.min(i + 1, max)); }
-    else if (e.key === 'ArrowUp') { e.preventDefault(); setActive((i) => Math.max(i - 1, 0)); }
-    else if (e.key === 'Enter') {
+  const enviar = (e) => {
+    e.preventDefault();
+    const termino = q.trim();
+    if (!termino) { campo.current?.focus(); setOpen(true); return; }
+    irA({ route: `/buscar?q=${encodeURIComponent(termino)}` });
+  };
+
+  const conTeclas = (e) => {
+    if (e.key === 'Escape') {
+      if (open) { e.preventDefault(); setOpen(false); }
+    } else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
       e.preventDefault();
-      if (!hasQuery) return;
-      if (!motor || active === seeAllIndex || flat.length === 0) seeAll();
-      else goToNode(flat[active]);
+      if (!open) { setOpen(true); return; }
+      const paso = e.key === 'ArrowDown' ? 1 : -1;
+      setActiva((i) => (opciones.length ? (i + paso + opciones.length + (i < 0 && paso < 0 ? 1 : 0)) % opciones.length : -1));
+    } else if (e.key === 'Enter' && open && opciones[activa]) {
+      e.preventDefault();
+      irA(opciones[activa]);
     }
   };
 
+  const idOpcion = (i) => `${base}-o${i}`;
+  const cargando = Boolean(buscado) && !motor;
+
   return (
-    <>
-      {/* Trigger */}
-      <button
-        type="button"
-        onClick={() => setOpen(true)}
-        onPointerEnter={() => { pedirMotor().catch(() => {}); }}
-        onFocus={() => { pedirMotor().catch(() => {}); }}
-        className={`inline-flex items-center gap-2 rounded-xl border border-edvanta-border bg-white px-3 text-sm text-edvanta-subtle transition hover:border-edvanta-blue/40 hover:text-edvanta-deep focus:outline-none focus-visible:ring-2 focus-visible:ring-edvanta-blue ${className}`}
-        aria-label="Buscar en Edvanta"
-      >
-        <Search className="h-4 w-4" aria-hidden="true" />
-        {/* Entre 1280 y 1535 px el menú principal ocupa la barra: solo la lupa, para no desbordar. */}
-        <span className="hidden lg:inline xl:hidden 2xl:inline">Buscar…</span>
-        <kbd className="ml-1 hidden rounded border border-edvanta-border bg-edvanta-bg px-1.5 py-0.5 text-xs font-semibold text-edvanta-subtle lg:inline xl:hidden 2xl:inline">/</kbd>
-      </button>
-
-      {!open ? null : (
-        <div
-          className="fixed inset-0 z-[70] flex items-start justify-center bg-slate-900/50 px-4 pt-[10vh] backdrop-blur-sm"
-          role="dialog"
-          aria-modal="true"
+    <form
+      className="sb"
+      role="search"
+      action="/buscar"
+      onSubmit={enviar}
+      onBlur={(e) => { if (open && e.relatedTarget && !e.currentTarget.contains(e.relatedTarget)) setOpen(false); }}
+    >
+      <div className="fld">
+        <Search className="i" aria-hidden="true" />
+        <input
+          ref={campo}
+          type="search"
+          name="q"
+          autoComplete="off"
+          role="combobox"
           aria-label="Buscar en Edvanta"
-          onMouseDown={(e) => { if (e.target === e.currentTarget) close(); }}
-        >
-          <div className="w-full max-w-2xl overflow-hidden rounded-2xl bg-white shadow-2xl ring-1 ring-black/5">
-            {/* Input */}
-            <div className="flex items-center gap-3 border-b border-edvanta-border px-4">
-              <Search className="h-5 w-5 shrink-0 text-edvanta-subtle" aria-hidden="true" />
-              <input
-                ref={inputRef}
-                value={q}
-                onChange={(e) => setQ(e.target.value)}
-                onKeyDown={onInputKeyDown}
-                type="search"
-                placeholder="Busca cursos, áreas, rutas, herramientas o artículos…"
-                className="h-14 w-full border-0 bg-transparent text-base text-edvanta-deep placeholder:text-edvanta-subtle focus:outline-none focus:ring-0"
-                aria-label="Término de búsqueda"
-                aria-controls="edvanta-search-results"
-              />
-              <button type="button" onClick={close} className="rounded-lg p-1 text-edvanta-subtle hover:bg-edvanta-soft hover:text-edvanta-muted" aria-label="Cerrar buscador">
-                <X className="h-5 w-5" aria-hidden="true" />
-              </button>
-            </div>
-
-            {/* Resultados */}
-            <div id="edvanta-search-results" className="edvanta-scrollbar-thin max-h-[55vh] overflow-y-auto p-2">
-              {!hasQuery ? (
-                <div className="px-3 py-4">
-                  <p className="mb-2 text-xs font-bold uppercase tracking-wide text-edvanta-subtle">Búsquedas sugeridas</p>
-                  <div className="flex flex-wrap gap-2">
-                    {SUGGESTED.map((s) => (
-                      <button
-                        key={s}
-                        type="button"
-                        onClick={() => setQ(s)}
-                        className="rounded-full border border-edvanta-border bg-edvanta-bg px-3 py-1.5 text-sm font-medium text-edvanta-muted transition hover:border-edvanta-blue/40 hover:bg-edvanta-light hover:text-edvanta-blue"
-                      >
-                        {s}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              ) : !motor ? (
-                <div className="px-4 py-10 text-center" role="status">
-                  <p className="text-sm font-semibold text-edvanta-muted">
-                    {errorMotor ? 'No se pudo cargar el buscador. Revisa tu conexión e inténtalo de nuevo.' : 'Cargando el buscador…'}
-                  </p>
-                  {errorMotor && (
-                    <button type="button" onClick={() => { setErrorMotor(false); pedirMotor().then(setMotor).catch(() => setErrorMotor(true)); }} className="mt-3 text-sm font-bold text-edvanta-blue hover:underline">
-                      Reintentar
-                    </button>
-                  )}
-                </div>
-              ) : flat.length === 0 ? (
-                <div className="px-4 py-10 text-center">
-                  <p className="text-sm font-semibold text-edvanta-muted">No encontramos resultados para “{debounced}”.</p>
-                  <p className="mt-1 text-sm text-edvanta-subtle">Intenta con un área (Calidad, Validaciones) o una competencia (GMP, CAPA, HPLC).</p>
-                </div>
-              ) : (
-                <>
-                  {groups.map((g) => {
-                    const Icon = TYPE_ICON[g.type] || FileText;
-                    return (
-                      <div key={g.type} className="mb-1">
-                        <p className="flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold uppercase tracking-wide text-edvanta-subtle">
-                          <Icon className="h-3 w-3" aria-hidden="true" /> {g.items[0].node.typeLabel}
-                        </p>
-                        {g.items.map(({ node }) => {
-                          const idx = flat.indexOf(node);
-                          const isActive = idx === active;
-                          const external = Boolean(node.externalUrl);
-                          return (
-                            <button
-                              key={node.id}
-                              type="button"
-                              onMouseEnter={() => setActive(idx)}
-                              onClick={() => goToNode(node)}
-                              className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left transition ${isActive ? 'bg-edvanta-light' : 'hover:bg-edvanta-bg'}`}
-                            >
-                              <span className="min-w-0 flex-1">
-                                <span className="flex items-center gap-1.5">
-                                  <span className="truncate text-sm font-bold text-edvanta-deep">{node.title}</span>
-                                  {external && <ArrowUpRight className="h-3.5 w-3.5 shrink-0 text-edvanta-subtle" aria-hidden="true" />}
-                                </span>
-                                {(node.areaLabels?.[0] || node.description) && (
-                                  <span className="mt-0.5 line-clamp-1 block text-xs text-edvanta-subtle">
-                                    {node.areaLabels?.[0] ? `${node.areaLabels[0]} · ` : ''}{node.description}
-                                  </span>
-                                )}
-                              </span>
-                              {isActive && <CornerDownLeft className="h-4 w-4 shrink-0 text-edvanta-blue" aria-hidden="true" />}
-                            </button>
-                          );
-                        })}
-                      </div>
-                    );
-                  })}
-
-                  <button
-                    type="button"
-                    onMouseEnter={() => setActive(seeAllIndex)}
-                    onClick={seeAll}
-                    className={`mt-1 flex w-full items-center justify-between rounded-xl px-3 py-3 text-sm font-bold transition ${active === seeAllIndex ? 'bg-edvanta-blue text-white' : 'bg-edvanta-bg text-edvanta-blue hover:bg-edvanta-light'}`}
-                  >
-                    Ver todos los resultados de “{debounced}”
-                    <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-                  </button>
-                </>
-              )}
-            </div>
+          aria-expanded={open}
+          aria-controls={`${base}-lista`}
+          aria-autocomplete="list"
+          aria-activedescendant={open && activa >= 0 ? idOpcion(activa) : undefined}
+          placeholder="Busca cursos, rutas o temas"
+          value={q}
+          onChange={(e) => { setQ(e.target.value); setOpen(true); }}
+          onFocus={() => setOpen(true)}
+          onClick={() => setOpen(true)}
+          onKeyDown={conTeclas}
+        />
+        {q && <button className="clr" type="button" aria-label="Borrar la búsqueda" onClick={() => { setQ(''); campo.current?.focus(); }}><X className="i" aria-hidden="true" /></button>}
+        <button className="go" type="submit" aria-label="Buscar"><ArrowRight className="i" aria-hidden="true" /></button>
+      </div>
+      {open && (
+        <div className="sug">
+          <b id={`${base}-t`}>{buscado ? 'Resultados' : 'Cursos para empezar'}</b>
+          <div id={`${base}-lista`} role="listbox" aria-labelledby={`${base}-t`}>
+            {opciones.map((o, i) => {
+              const contenido = <><o.Icono className="i" aria-hidden="true" /><span>{o.title}</span>{o.typeLabel && <small>{o.typeLabel}</small>}</>;
+              const comunes = {
+                id: idOpcion(i),
+                role: 'option',
+                'aria-selected': i === activa,
+                className: [i === activa && 'act-op', o.todos && 'todos'].filter(Boolean).join(' ') || undefined,
+                onClick: () => setOpen(false),
+              };
+              return o.externalUrl
+                ? <a key={o.id} href={o.externalUrl} target="_blank" rel="noopener noreferrer" {...comunes}>{contenido}</a>
+                : <Link key={o.id} to={o.route || '/'} {...comunes}>{contenido}</Link>;
+            })}
+          </div>
+          <div role="status">
+            {cargando && !errorMotor && <p>Cargando el buscador…</p>}
+            {cargando && errorMotor && (
+              <p>No se pudo cargar el buscador. Revisa tu conexión. <button type="button" className="lk" onClick={cargar}>Reintentar</button></p>
+            )}
+            {buscado && motor && !opciones.length && <p>No encontramos resultados para “{buscado}”. Prueba con un área (calidad, regulatorios) o un tema (BPM, farmacovigilancia).</p>}
           </div>
         </div>
       )}
-    </>
+    </form>
   );
 }

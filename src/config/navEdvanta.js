@@ -2,85 +2,69 @@
  * ============================================================
  *  navEdvanta.js — Mapa de navegación de edvanta.co
  *
- *  Una sola fuente para el encabezado y el pie de página. El sitio se
- *  ordena por lo que la persona viene a buscar:
- *
- *    Escuelas · Cursos · Guías y recursos · Para pacientes ·
- *    Para instituciones
- *
- *  y arriba, más discretos: Sobre Edvanta, Contacto y el Aula.
- *
- *  Las herramientas de carrera (hoja de vida, empleo, vitrina de
- *  talento) siguen funcionando, pero ya no ocupan dos menús enteros:
- *  viven dentro de «Guías y recursos» y en el pie. Edvanta es educación,
- *  recursos y servicios; el empleo es un complemento.
+ *  Una sola fuente para el encabezado y el pie de página (diseño de
+ *  dic-2026): la franja azul elige el público, y el botón «Explorar» abre
+ *  un menú con las escuelas, los recursos y la carrera. Ese menú es el
+ *  mismo en todo el sitio; los enlaces de pacientes, instituciones y
+ *  Edvanta van debajo, con los del público de la página primero.
  *
  *  Feliz Sin Tiroides y AtenFarmaClinic usan este mismo encabezado y,
- *  debajo, la barra de su programa (config/navProgramas.js). Las páginas
- *  de Feliz Sin Tiroides son de pacientes: la barra principal muestra
- *  la de «Para pacientes».
+ *  debajo, la barra de su programa (config/navProgramas.js).
  * ============================================================
  */
 
 import {
-  BookOpen, BookOpenCheck, Briefcase, Compass, FileCheck2, FileText, GraduationCap,
-  HeartPulse, Library, Megaphone, MessagesSquare, MonitorPlay, Newspaper, Route, ShieldCheck, Sparkles,
+  BookMarked, BookOpenCheck, Briefcase, CalendarDays, ClipboardList, Compass, FileBadge, FileText, FlaskConical,
+  GraduationCap, Library, Megaphone, MessagesSquare, MonitorPlay, Newspaper, Pill, Route,
+  Stethoscope, UserRoundSearch, Users, Wrench,
 } from 'lucide-react';
 import { ESCUELAS } from '../data/edvanta/escuelas';
 
-const ICONOS_ESCUELA = { HeartPulse, ShieldCheck, FileCheck2, Megaphone, MessagesSquare };
+const ICONOS_ESCUELA = {
+  HeartPulse: Stethoscope, ShieldCheck: FlaskConical, FileCheck2: FileBadge, Megaphone, MessagesSquare,
+};
 
-/* ── Menú «Escuelas» ──────────────────────────────────────── */
-export const ESCUELAS_GROUPS = [
+/* ── Menú «Explorar» (diseño de dic-2026) ─────────────────────
+   Es el mismo en todo el sitio: tres columnas y, debajo, los enlaces de
+   cada público y de Edvanta (EXPLORAR_MAS). */
+export const EXPLORAR = [
   {
-    title: 'Las cinco escuelas',
-    items: ESCUELAS.map((e) => ({
-      label: e.corto,
-      desc: e.menu,
-      to: `/escuelas/${e.slug}`,
-      icon: ICONOS_ESCUELA[e.icono] || GraduationCap,
-    })),
-  },
-];
-
-/* ── Menú «Guías y recursos» ──────────────────────────────── */
-export const RECURSOS_GROUPS = [
-  {
-    title: 'Para estudiar y trabajar',
+    title: 'Escuelas',
     items: [
-      { label: 'Guías y kits', desc: 'Guías, e-books y plantillas de Edvanta', to: '/guias', icon: BookOpen },
-      { label: 'Exámenes interactivos', desc: 'Practica con preguntas y respuestas explicadas', to: '/examenes', icon: BookOpenCheck },
-      { label: 'Fichas de medicamentos', desc: 'Para qué sirve cada medicamento, en lenguaje claro', to: '/medicamentos', icon: BookOpenCheck },
-      { label: 'Biblioteca de salud', desc: 'Plantas, vitaminas, suplementos y cuidados', to: '/salud', icon: BookOpenCheck },
-      { label: 'Artículos', desc: 'Lecturas del sector farmacéutico', to: '/articulos', icon: Newspaper },
-      { label: 'Comunidad y webinars', desc: 'Temas, sesiones en vivo y colegas', to: '/comunidad', icon: MessagesSquare },
-      { label: 'Webinars en vivo', desc: 'Ciclo de sesiones con inscripción', to: '/webinars', icon: MonitorPlay },
-      { label: 'Biblioteca de referencias', desc: 'Normativa, lecturas y fuentes', to: '/recursos', icon: Library },
-      { label: 'Rutas y competencias', desc: 'Qué aprender, en qué orden', to: '/rutas', icon: Route },
+      ...ESCUELAS.map((e) => ({ label: e.corto, to: `/escuelas/${e.slug}`, icon: ICONOS_ESCUELA[e.icono] || GraduationCap })),
+      { label: 'Ver las cinco escuelas', to: '/escuelas', icon: GraduationCap },
+      { label: 'Todos los cursos', to: '/cursos', icon: MonitorPlay },
     ],
   },
   {
-    title: 'Para tu carrera',
+    title: 'Recursos',
     items: [
-      { label: 'Hoja de vida ATS', desc: 'Créala, mide su puntaje y descárgala', to: '/hoja-de-vida', icon: FileText },
-      { label: 'Centro de empleo', desc: 'Ofertas y postulación paso a paso', to: '/empleo', icon: Briefcase },
-      { label: 'Vitrina de talento', desc: 'Que las empresas te encuentren', to: '/vitrina-de-talento-farmaceutico', icon: Sparkles },
-      { label: 'Carreras farmacéuticas', desc: 'Áreas, cargos y formación', to: '/carreras', icon: Compass },
+      { label: 'Exámenes', to: '/examenes', icon: BookOpenCheck },
+      { label: 'Casos clínicos', to: '/casos-clinicos', icon: ClipboardList },
+      { label: 'Vademécum', to: '/vademecum', icon: Pill },
+      { label: 'Guías y kits', to: '/guias', icon: BookMarked },
+      { label: 'Artículos', to: '/articulos', icon: Newspaper },
+      { label: 'Biblioteca profesional', to: '/recursos', icon: Library },
+      { label: 'Herramientas', to: '/herramientas', icon: Wrench },
     ],
   },
-];
-
-/* ── Enlaces directos de la barra principal (profesionales) ── */
-export const MAIN_LINKS = [
-  { label: 'Cursos', to: '/cursos' },
-  { label: 'Exámenes', to: '/examenes' },
-  { label: 'Artículos', to: '/articulos' },
+  {
+    title: 'Carrera',
+    items: [
+      { label: 'Rutas de aprendizaje', to: '/rutas', icon: Route },
+      { label: 'Centro de empleo', to: '/empleo', icon: Briefcase },
+      { label: 'Hoja de vida ATS', to: '/hoja-de-vida', icon: FileText },
+      { label: 'Vitrina de talento', to: '/vitrina-de-talento-farmaceutico', icon: UserRoundSearch },
+      { label: 'Carreras farmacéuticas', to: '/carreras', icon: Compass },
+      { label: 'Comunidad', to: '/comunidad', icon: Users },
+      { label: 'Webinars en vivo', to: '/webinars', icon: CalendarDays },
+    ],
+  },
 ];
 
 /* ── Franja de públicos ───────────────────────────────────────
    Es la misma idea de la antigua franja Personal / Empresas, que la
-   usuaria pidió conservar: elige a quién le habla el sitio, y la barra
-   principal cambia con esa elección. */
+   usuaria pidió conservar: elige a quién le habla el sitio. */
 export const PUBLICOS_NAV = [
   { id: 'profesionales', label: 'Profesionales', to: '/escuelas' },
   { id: 'pacientes', label: 'Pacientes', to: '/contigo' },
@@ -115,13 +99,64 @@ export const NAV_INSTITUCIONES = [
   { label: 'Propuesta', to: '/instituciones#solicitar-propuesta' },
 ];
 
-/* ── Franja superior ──────────────────────────────────────── */
-export const TOP_LINKS = [
+export const NAV_EDVANTA = [
   { label: 'Sobre Edvanta', to: '/sobre-edvanta' },
   { label: 'Contacto', to: '/contacto' },
+  { label: 'Verificar certificado', to: '/certificados' },
+  { label: 'Edvanta Brasil', to: '/br' },
+  { label: 'Buscar en Edvanta', to: '/buscar' },
+];
+
+/** Debajo de las tres columnas del menú Explorar. */
+export const EXPLORAR_MAS = [
+  { id: 'pacientes', title: 'Para pacientes', items: NAV_PACIENTES },
+  { id: 'instituciones', title: 'Para instituciones', items: NAV_INSTITUCIONES },
+  { id: 'edvanta', title: 'Edvanta', items: NAV_EDVANTA },
+];
+
+/** Lo que propone el buscador antes de escribir: cursos con página propia. */
+export const CURSOS_PARA_EMPEZAR = [
+  { label: 'Farmacoterapia de la Hipertensión Arterial', to: '/curso-de-farmacoterapia-de-la-hipertension-arterial' },
+  { label: 'Farmacoterapia de la Diabetes', to: '/curso-de-farmacoterapia-de-la-diabetes' },
+  { label: 'Buenas Prácticas de Manufactura, BPM', to: '/curso-de-buenas-practicas-de-manufactura-bpm' },
+  { label: 'Farmacología Oncológica', to: '/curso-de-farmacologia-oncologica' },
+  { label: 'Registro Sanitario de Medicamentos Biológicos', to: '/curso-de-registro-sanitario-de-medicamentos-biologicos' },
+  { label: 'Presentaciones Efectivas y Storytelling', to: '/curso-de-presentaciones-efectivas-y-storytelling' },
 ];
 
 /* ── Pie de página ────────────────────────────────────────── */
+/** Las tres columnas de arriba (diseño de dic-2026). */
+export const FOOTER_PRINCIPAL = [
+  {
+    title: 'Aprende',
+    links: [
+      { label: 'Cursos', to: '/cursos' },
+      { label: 'Escuelas', to: '/escuelas' },
+      { label: 'Rutas de aprendizaje', to: '/rutas' },
+      { label: 'Guías y kits', to: '/guias' },
+    ],
+  },
+  {
+    title: 'Edvanta',
+    links: [
+      { label: 'Pacientes y cuidadores', to: '/contigo' },
+      { label: 'Instituciones', to: '/instituciones' },
+      { label: 'Alianzas', to: '/alianzas' },
+      { label: 'Sobre Edvanta', to: '/sobre-edvanta' },
+    ],
+  },
+  {
+    title: 'Ayuda',
+    links: [
+      { label: 'Contacto', to: '/contacto' },
+      { label: 'Verificar certificado', to: '/certificados' },
+      { label: 'Privacidad', to: '/privacidad' },
+      { label: 'Términos de uso', to: '/terminos' },
+    ],
+  },
+];
+
+/** El mapa completo, debajo de las tres columnas. */
 export const FOOTER_COLUMNS = [
   {
     title: 'Escuelas',

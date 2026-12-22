@@ -1,93 +1,166 @@
-import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
-import { trackEvent } from '../utils/analytics';
-import { HERO_INICIO } from '../data/edvanta/heroInicio';
-
-/*
- * Héroe del inicio: la pieza elegida por la dirección de Edvanta el 13-nov-2026
- * (reemplaza el arco del aula y deja sin efecto el hallazgo H9 de la auditoría de
- * diseño; ver H21 en REGISTRO.md).
+/**
+ * ============================================================
+ *  Hero.jsx — El carrusel del inicio: seis láminas
  *
- * - Desde el 20-nov-2026 los cursos propios se venden completos (primera unidad
- *   gratis). Karla aprobó el 22-nov el titular «Estudia online y certifica tus
- *   conocimientos»: en la pieza solo se cambió «gratis» por «online», con la
- *   misma fuente (Manrope ExtraBold, 85 px) y el mismo turquesa. Archivo nuevo
- *   para no servir la versión vieja desde la caché.
- * - La pieza original trae dibujado un menú; se recortó, porque el encabezado
- *   real del sitio va encima y sus botones no cambian.
- * - El titular y el botón vienen dentro de la imagen. Para buscadores y lectores
- *   de pantalla el mismo texto va en un h1 oculto, y el botón dibujado tiene
- *   encima un enlace transparente a /cursos, con foco visible.
- * - En el celular el subtítulo de la imagen queda muy pequeño: debajo va el
- *   texto y un botón de verdad.
+ *  Textos, enlaces e imágenes: src/data/edvanta/heroInicio.js. El build
+ *  escribe este mismo HTML en inicio.html (scripts/lib/enlaces-del-inicio.mjs)
+ *  y una prueba compara los dos: si cambias la estructura aquí, cámbiala allá.
+ *
+ *  - Avanza cada 7 segundos. Se detiene al pasar de lámina a mano, con el
+ *    botón «Pausar», con el puntero o el foco en el texto, con la pestaña oculta,
+ *    con el menú o el buscador abiertos y con «reducir movimiento».
+ *  - Las láminas 2 a 6 traen su texto desde el comienzo; sus imágenes se
+ *    piden después de cargar la página, para no competir con la primera.
+ * ============================================================
  */
 
-// Imagen, srcset y clases: src/data/edvanta/heroInicio.js. El inicio estático
-// del build trae la misma imagen en el HTML (elemento LCP, 21-dic-2026).
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
+import {
+  ArrowRight, Award, BadgeCheck, BookMarked, Briefcase, ChevronLeft, ChevronRight, GraduationCap, Heart,
+  MessagesSquare, MonitorPlay, Pause, Play, Route, Users, Zap,
+} from 'lucide-react';
+import { LAMINAS, MEDIA_MOVIL, TRAZO } from '../data/edvanta/heroInicio';
+import { trackEvent } from '../utils/analytics';
 
-/* Dónde está el botón «Explorar cursos» dentro de la imagen (píxeles 671–999
- * en x y 400–470 en y), en porcentajes y con margen para tocarlo fácil. */
-const BOTON = { left: '39.6%', top: '47.4%', width: '20.6%', height: '10.2%' };
+const ICONOS = {
+  Award, BadgeCheck, BookMarked, Briefcase, GraduationCap, Heart, MessagesSquare, MonitorPlay, Route, Users, Zap,
+};
+const CADA_MS = 7000;
 
-const RASGOS = [
-  { label: 'Primera unidad gratis', desc: 'En cada curso propio de Edvanta' },
-  { label: 'Quiz en cada unidad', desc: 'Con retroalimentación por respuesta' },
-  { label: 'Casos y foros', desc: 'Un proyecto que crece con el curso' },
-  { label: 'Certificado verificable', desc: 'Incluido en el curso completo, con código y verificación en línea' },
-];
+const alPulsar = (lamina, destino) => () => trackEvent('hero_cta_clicked', { cta: destino, origen: `lamina-${lamina.id}` });
 
-const alExplorar = (origen) => () => trackEvent('hero_cta_clicked', { cta: 'cursos', origen });
+function Lamina({ lamina, activa, primera, conImagen }) {
+  const { imagen: im } = lamina;
+  const Titulo = primera ? 'h1' : 'h2';
+  const IconoAnte = ICONOS[lamina.antetitulo[0]];
+  const IconoFicha = ICONOS[lamina.ficha[0]];
+  const [antes, lavanda, subrayada] = lamina.titulo;
+  return (
+    <div className={activa ? 'sl on' : 'sl'} aria-hidden={activa ? undefined : 'true'}>
+      <div className={`ha ${lamina.fondo}`}>
+        {conImagen ? (
+          <picture>
+            <source media={MEDIA_MOVIL} srcSet={im.movil} width="1000" height="815" />
+            <img
+              className="ph"
+              src={im.src}
+              srcSet={im.srcSet}
+              sizes={im.sizes}
+              width={im.ancho}
+              height={im.alto}
+              alt={im.alt}
+              fetchpriority={primera ? 'high' : undefined}
+              decoding={primera ? undefined : 'async'}
+            />
+          </picture>
+        ) : <picture><span className="ph" /></picture>}
+        <div className="wrap">
+          <div className="tx">
+            <span className="ey"><IconoAnte className="i" aria-hidden="true" />{lamina.antetitulo[1]}</span>
+            <Titulo className="h1">
+              {antes}
+              <em>
+                {lavanda}
+                <span className="sw">
+                  {subrayada}
+                  <svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d={TRAZO} /></svg>
+                </span>
+              </em>
+            </Titulo>
+            <p className="ld">{lamina.texto}</p>
+            <div className="act">
+              {lamina.botones.map(([texto, to], i) => (
+                <Link key={to} className={`bt ${i ? 's' : 'p'}`} to={to} tabIndex={activa ? undefined : -1} onClick={alPulsar(lamina, to)}>
+                  {texto}<i><ArrowRight className="i" aria-hidden="true" /></i>
+                </Link>
+              ))}
+            </div>
+          </div>
+          <Link className="fl" to={lamina.ficha[3]} tabIndex={activa ? undefined : -1} onClick={alPulsar(lamina, lamina.ficha[3])}>
+            <IconoFicha className="i" aria-hidden="true" />
+            <span><small>{lamina.ficha[1]}</small><strong>{lamina.ficha[2]}</strong></span>
+            <ArrowRight className="i go2" aria-hidden="true" />
+          </Link>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+const total = LAMINAS.length;
 
 export default function Hero() {
+  const [actual, setActual] = useState(0);
+  const [andando, setAndando] = useState(true);
+  const [imagenes, setImagenes] = useState(false);
+  const raiz = useRef(null);
+  const encima = useRef(false);
+
+  // Con «reducir movimiento» no avanza solo.
+  useEffect(() => {
+    const mq = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+    if (!mq) return undefined;
+    const revisar = () => { if (mq.matches) setAndando(false); };
+    revisar();
+    mq.addEventListener?.('change', revisar);
+    return () => mq.removeEventListener?.('change', revisar);
+  }, []);
+
+  // Las otras cinco imágenes, cuando la página ya cargó.
+  useEffect(() => {
+    let espera;
+    const pedir = () => { espera = setTimeout(() => setImagenes(true), 2500); };
+    if (document.readyState === 'complete') pedir();
+    else window.addEventListener('load', pedir, { once: true });
+    return () => { clearTimeout(espera); window.removeEventListener('load', pedir); };
+  }, []);
+
+  useEffect(() => {
+    if (!andando) return undefined;
+    const t = setInterval(() => {
+      if (document.hidden || encima.current || raiz.current?.querySelector('.sl.on')?.contains(document.activeElement)) return;
+      // El menú Explorar y el buscador dejan este velo mientras están abiertos.
+      if (document.querySelector('.encabezado .veil')) return;
+      setActual((n) => (n + 1) % total);
+    }, CADA_MS);
+    return () => clearInterval(t);
+  }, [andando]);
+
+  const ir = useCallback((n) => {
+    setImagenes(true);
+    setAndando(false);
+    setActual((n + total) % total);
+  }, []);
+
+  const conTeclas = (e) => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); ir(actual - 1); }
+    if (e.key === 'ArrowRight') { e.preventDefault(); ir(actual + 1); }
+  };
+
   return (
-    <section id="inicio" className="hero-portada relative overflow-hidden bg-white pb-10 md:pb-14">
-      <h1 className="sr-only">Estudia online y certifica tus conocimientos. Formación online para químicos farmacéuticos.</h1>
-
-      <div className={HERO_INICIO.claseContenedor}>
-        <img
-          src={HERO_INICIO.src}
-          srcSet={HERO_INICIO.srcSet}
-          sizes={HERO_INICIO.sizes}
-          width={HERO_INICIO.ancho}
-          height={HERO_INICIO.alto}
-          alt={HERO_INICIO.alt}
-          fetchpriority="high"
-          className={HERO_INICIO.claseImagen}
-          draggable="false"
-        />
-        <Link
-          to="/cursos"
-          aria-label="Explorar cursos"
-          onClick={alExplorar('imagen')}
-          className="absolute rounded-full outline-none transition focus-visible:ring-4 focus-visible:ring-[#25A7B0] focus-visible:ring-offset-2 hover:bg-white/10"
-          style={BOTON}
-        />
-      </div>
-
-      {/* En el celular: el subtítulo legible y un botón de verdad. */}
-      <div className="px-4 pt-5 sm:hidden">
-        <p className="text-[15px] leading-relaxed text-edvanta-muted">
-          Formación online para químicos farmacéuticos. Empieza la primera unidad gratis; el curso completo incluye certificado verificable.
-        </p>
-        <Link
-          to="/cursos"
-          onClick={alExplorar('boton-movil')}
-          className="ed-btn ed-btn--gradient ed-btn--lg mt-4 w-full"
-        >
-          Explorar cursos
-          <ArrowRight className="ed-btn__arrow" aria-hidden="true" />
-        </Link>
-      </div>
-
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <ul className="mt-8 grid grid-cols-1 gap-x-6 gap-y-5 sm:grid-cols-2 md:mt-10 lg:grid-cols-4">
-          {RASGOS.map(({ label, desc }) => (
-            <li key={label} className="border-l-2 border-edvanta-teal pl-4">
-              <span className="block text-[15px] font-semibold text-edvanta-deep">{label}</span>
-              <span className="block text-[13px] leading-5 text-edvanta-muted">{desc}</span>
-            </li>
-          ))}
-        </ul>
+    <section
+      ref={raiz}
+      id="inicio"
+      className="hs"
+      aria-roledescription="carrusel"
+      aria-label="Portadas de Edvanta"
+      data-sin-revelado=""
+      onMouseOver={(e) => { encima.current = Boolean(e.target.closest('.tx, .fl')); }}
+      onMouseLeave={() => { encima.current = false; }}
+    >
+      {LAMINAS.map((l, i) => (
+        <Lamina key={l.id} lamina={l} activa={i === actual} primera={i === 0} conImagen={i === 0 || imagenes} />
+      ))}
+      <div className="ctl" role="group" aria-label="Controles de las portadas" onKeyDown={conTeclas}>
+        <button className="ar" type="button" aria-label="Portada anterior" onClick={() => ir(actual - 1)}><ChevronLeft className="i" aria-hidden="true" /></button>
+        {LAMINAS.map((l, i) => (
+          <button key={l.id} className={i === actual ? 'dt on' : 'dt'} type="button" aria-label={`Portada ${i + 1} de ${total}`} aria-current={i === actual ? 'true' : undefined} onClick={() => ir(i)} />
+        ))}
+        <button className="ar" type="button" aria-label="Portada siguiente" onClick={() => ir(actual + 1)}><ChevronRight className="i" aria-hidden="true" /></button>
+        <button className="ar" type="button" aria-label={andando ? 'Pausar las portadas' : 'Reproducir las portadas'} onClick={() => { setImagenes(true); setAndando((v) => !v); }}>
+          {andando ? <Pause className="i" aria-hidden="true" /> : <Play className="i" aria-hidden="true" />}
+        </button>
       </div>
     </section>
   );

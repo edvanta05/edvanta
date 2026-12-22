@@ -1,0 +1,166 @@
+/* ============================================================
+   Encabezado, pie y carrusel del inicio: lo que edvanta-sitio.css
+   no trae. El diseño es ese archivo; aquí va lo que el sitio real
+   necesita además: encabezado fijo, todos los enlaces actuales,
+   contador del carrito y láminas de igual alto en el celular.
+   Va después de edvanta-sitio.css (src/main.jsx).
+   ============================================================ */
+
+/* ── Encabezado ─────────────────────────────────────────────── */
+.pg.encabezado{z-index:50}
+/* Fijo en el computador: al bajar se esconde la franja azul (42 px) y
+   queda la barra (105 px). En el celular mide unos 180 px: no se fija. */
+@media(min-width:901px){.pg.encabezado{position:sticky;top:-42px}}
+/* En el celular, los botones de la franja y del buscador miden 44 px. */
+@media(max-width:900px){.pg.encabezado .util a{height:44px}.pg.encabezado .fld .go{width:44px;height:44px}}
+.pg button.ctn{position:relative;border:1px solid #cecbe0}
+:where(.pg) .num-carrito{position:absolute;right:-5px;top:-5px;min-width:21px;height:21px;padding:0 5px;border-radius:11px;background:#27747b;color:#fff;border:2px solid #fff;font-size:12px;font-weight:700;line-height:17px;text-align:center}
+.encabezado .fld input::-webkit-search-cancel-button{display:none}
+.encabezado .logo:focus-visible{border-radius:8px}
+@media(max-width:680px){.pg.encabezado .log{display:none}}
+@media(min-width:681px){.encabezado .log{display:inline-flex;align-items:center;min-height:44px}}
+/* El campo ya marca el foco con su borde y su halo. */
+.pg.encabezado .fld input:focus-visible{outline:0}
+.encabezado .sug a span{min-width:0}
+.encabezado .sug a.act-op{background:#f1effa}
+.encabezado .sug a.todos{border-top:1px solid #e6e8f1;border-radius:0 0 12px 12px;margin-top:6px;color:#27747b}
+.encabezado .sug{max-height:min(70vh,560px);overflow:auto}
+.encabezado .util .cur::after{pointer-events:none}
+
+/* Menú Explorar */
+.encabezado .menu{max-height:calc(100vh - 120px);overflow:auto}
+.encabezado .menu a[aria-current]{background:#eceaf6}
+.encabezado .menu .mas{grid-column:1/-1;border-top:1px solid #e6e8f1;padding-top:16px;display:grid;gap:4px}
+.encabezado .menu .mas>div{display:flex;flex-wrap:wrap;align-items:center}
+.encabezado .menu .mas b{flex:0 0 158px;padding:6px 12px}
+.encabezado .menu .mas a{padding:7px 12px;font-weight:500;font-size:14.5px;color:#44566e}
+.encabezado .menu .mas a:hover{color:#27747b}
+.encabezado .menu .cuenta{display:none}
+@media(max-width:900px){
+  .encabezado .menu .mas b{flex-basis:100%}
+  .encabezado .menu .mas a{min-height:44px}
+  .encabezado .menu a{min-height:44px}
+  .encabezado .menu .cuenta{display:block;order:-1}
+  .encabezado .menu .cuenta a{min-height:44px}
+}
+@media(min-width:681px) and (max-width:900px){.encabezado .menu .cuenta{display:none}}
+
+/* ── Pie ────────────────────────────────────────────────────── */
+:where(.pie) .ft .con{display:flex;align-items:center;gap:8px}
+:where(.pie) .ft .con .i{width:18px;height:18px;color:#6e6698}
+:where(.pie) .mapa{width:min(90%,1300px);margin:0 auto;border-top:1px solid #e3e4ef;padding:30px 0 26px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:26px 22px;font-size:13.5px;line-height:1.45}
+:where(.pie) .mapa b{font-size:13px;color:#534d7b}
+:where(.pie) .legal{width:min(90%,1300px);margin:0 auto;border-top:1px solid #e3e4ef;padding:20px 0 34px;font-size:13px}
+:where(.pie) .legal nav{display:flex;flex-wrap:wrap;gap:2px 22px;margin-bottom:8px}
+.pg.pie .legal p{max-width:100ch;color:#55667c}
+@media(max-width:1180px){:where(.pie) .mapa{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:900px){
+  :where(.pie) .mapa{grid-template-columns:1fr 1fr}
+  .pg.pie .ft a{padding:8px 0}
+}
+
+/* ── Carrusel del inicio ────────────────────────────────────── */
+:where(.pg) .hs picture{display:contents}
+.pg .hs .ph{pointer-events:none}
+@media(max-width:900px){
+  /* Todas las láminas ocupan la misma celda: miden igual y la página no
+     salta cuando cambian (CLS 0). */
+  .pg .hs{display:grid}
+  .pg .hs .sl{display:flex!important;grid-area:1/1;min-width:0}
+  .pg .hs .ha{width:100%;height:auto;justify-content:flex-end}
+  .pg .hs .ha .wrap{flex:1;justify-content:flex-start}
+  .pg .hs .ph{flex:none}
+}
+@media(max-width:640px){
+  .pg .hs .ctl .dt{width:24px}
+  .pg .hs .ctl .dt.on{width:36px}
+  .pg .hs .ctl .dt.on:before{width:26px}
+}
+/* Computadores angostos: el texto alcanza la foto. Un velo del color de la
+   lámina lo mantiene legible. */
+@media(min-width:901px) and (max-width:1280px){
+  .pg .hs .ha::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#f4f1fb 34%,#f4f1fbd9 44%,#f4f1fb00 58%)}
+  .pg .hs .ha.m::after{background:linear-gradient(90deg,#e9f6f5 34%,#e9f6f5d9 44%,#e9f6f500 58%)}
+  .pg .hs .tx{width:44%;isolation:isolate}
+}
+/* En pantallas muy angostas los puntos ceden el espacio a los botones. */
+@media(max-width:384px){.pg .hs .ctl .dt{width:20px}}
+
+/* ── El inicio que trae el HTML, antes de la aplicación ─────── */
+.pg .enlaces-del-inicio h2{font-size:clamp(24px,2.2vw,32px);margin:34px 0 10px}
+.pg .enlaces-del-inicio h3{font-size:16px;margin:20px 0 8px;letter-spacing:-.02em}
+.pg .enlaces-del-inicio ul{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.pg .enlaces-del-inicio li a{display:inline-block;padding:7px 15px;border:1px solid #dddeeb;border-radius:30px;background:#fff;font-size:14.5px}
+.pg .enlaces-del-inicio p{max-width:80ch;margin:8px 0}
+.pg .enlaces-del-inicio p a{color:#27747b;font-weight:700}
+
+/* El cierre de cada página, con el degradado del diseño. */
+.ed-cierre{background:radial-gradient(ellipse at 100% 110%,#1f6a78 0%,transparent 55%),linear-gradient(112deg,#152d60 50%,#4b4577)}
+.ed-cierre::before{content:none}
+
+/* ── Inicio: lo que edvanta-inicio.css no trae ──────────────── */
+:where(.pg) .act.centro{justify-content:center}
+/* Tarjetas mientras llegan los cursos: el mismo alto, sin saltos. */
+.pg .cd.cargando{pointer-events:none;border-color:#e6e8f1}
+.pg .cd.cargando>i{display:block;width:100%;aspect-ratio:1.77;background:#eceaf6}
+.pg .cd.cargando>div{min-height:182px}
+:where(.pg) .bks .precio{font-weight:700;font-size:15px;color:#33455f;margin-bottom:6px}
+/* Artículos y rutas: en el celular van en una fila que se desliza, como las
+   guías, para no alargar más la página. */
+@media(max-width:640px){
+  .pg .g3.fila{display:flex;overflow-x:auto;gap:16px;margin:0 -5%;padding:4px 5% 18px;scroll-snap-type:x proximity}
+  .pg .g3.fila>a{flex:0 0 270px;scroll-snap-align:center}
+}
+/* Las portadas de las rutas son más altas (3:2) y llevan texto arriba. */
+.pg #rutas .cd img{aspect-ratio:3/2}
+/* El certificado: la banda «.cta» del diseño, con el diploma fuera de «.pg».
+   Diploma.jsx trae medidas y colores en cada línea, y «.cta p» se los
+   cambiaba. */
+.ed-certificado{background:radial-gradient(ellipse at 100% 110%,#1f6a78 0%,transparent 55%),linear-gradient(112deg,#152d60 50%,#4b4577);color:#fff}
+.ed-certificado>div{width:min(90%,1300px);margin:0 auto;display:grid;grid-template-columns:1fr minmax(0,620px);gap:7%;align-items:center;padding:74px 0}
+.ed-certificado .pg{background:none;color:#fff}
+.ed-certificado .pg h2{font-size:clamp(30px,3.4vw,49px);color:#fff}
+.ed-certificado .pg p{color:#e2e6f5;font-size:18px;margin-top:18px}
+.ed-certificado .muestra{aspect-ratio:1492/1054;transform:rotate(1.6deg)}
+@media(max-width:1020px){.ed-certificado>div{grid-template-columns:minmax(0,1fr);gap:46px;padding:52px 0 70px}}
+@media(max-width:640px){.ed-certificado .muestra{transform:none}}
+
+/* ── Fuentes de respaldo ────────────────────────────────────────
+   Mientras llegan Inter y Manrope, el texto sale con Arial ajustada a sus
+   medidas (index.css): así los títulos no cambian de renglón ni mueven la
+   página al llegar la fuente (CLS). Son los mismos selectores de
+   edvanta-sitio.css. */
+.pg{font-family:Inter,'Inter Fallback',Arial,sans-serif}
+.pg h1,.pg h2,.pg h3,.pg .num,:where(.pg) .tx h1,:where(.pg) .tx .h1,
+:where(.pg) .fl strong,
+:where(.pg) .cd .no,
+:where(.pg) .ix li b,
+:where(.pg) .ftl b,
+:where(.pg) .gn li b,
+:where(.pg) .ds dt,
+:where(.pg) .ag li b,
+:where(.pg) .pt i,
+:where(.pg) .sv li>i,
+:where(.pg) .cv header b,
+:where(.pg) .cv h4,
+:where(.pg) .ats b,
+:where(.pg) .pfv header b,
+:where(.pg) .ini,
+:where(.pg) .pfr>i,
+:where(.pg) .plv>b,
+:where(.pg) .ctb b,
+:where(.pg) .ct2 li b,
+:where(.pg) .tl2 li b,
+:where(.pg) .ofg li b,
+:where(.pg) .dr1 li b,
+:where(.pg) .dr2 li b,
+.pg .az button,
+:where(.pg) .azl b,
+:where(.pg) .dr3 li b,
+.pg .sl4 button,
+:where(.pg) .dr4 li b,
+:where(.pg) .shl button b,
+:where(.pg) .trq button b,
+:where(.pg) .dr6 li b,
+:where(.pg) .dr6 strong,
+:where(.pg) .dr7 li b{font-family:Manrope,'Manrope Fallback',Inter,'Inter Fallback',sans-serif}

@@ -259,7 +259,7 @@ export default function ArticulosIndex() {
           </div>
         </section>
 
-        <div className="sticky top-[7.5rem] z-30 border-y border-edvanta-border bg-white/90 backdrop-blur">
+        <div className="sticky top-0 min-[901px]:top-[105px] z-30 border-y border-edvanta-border bg-white/90 backdrop-blur">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="flex gap-2 overflow-x-auto py-3 edvanta-scrollbar-thin">
               {PUBLICOS.map(({ id, label, icon: Icono }) => (
