@@ -1,0 +1,170 @@
+{
+  "/img/clases/ampolla-de-edema-por-quedarse-sin-medicamentos.webp": {
+    "alto": 1021,
+    "ancho": 770,
+    "archivo": "jetem-11-1-v6f1.jpg",
+    "credito": {
+      "fuente": "Morris J, Sommer M, Braun F, et al. J Educ Teach Emerg Med. 2026;11(1):V6–8, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.5070/M5.52206"
+    },
+    "pmcid": "PMC12880884",
+    "recorte": null
+  },
+  "/img/clases/bascula-de-piso-y-pesas-conocidas.webp": {
+    "alto": 250,
+    "ancho": 724,
+    "archivo": "sensors-23-07418-g002b.jpg",
+    "credito": {
+      "fuente": "Sanghavi F, Jinadu O, Oludare V, et al. Sensors (Basel). 2023;23(17):7418, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/s23177418"
+    },
+    "pmcid": "PMC10490636",
+    "recorte": "0,0,724,250"
+  },
+  "/img/clases/congestion-pulmonar-tras-trastuzumab.webp": {
+    "alto": 445,
+    "ancho": 404,
+    "archivo": "cureus-0016-00000059172-i01.jpg",
+    "credito": {
+      "fuente": "Pan Q, Zhao R, Graham-Hill S. Cureus. 2024;16(4):e59172, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.59172"
+    },
+    "pmcid": "PMC11065541",
+    "recorte": "190,20,594,465"
+  },
+  "/img/clases/derrame-pleural-con-falla-renal.webp": {
+    "alto": 713,
+    "ancho": 782,
+    "archivo": "cureus-0018-00000116978-i02.webp",
+    "credito": {
+      "fuente": "Elnour A, Sohail W, Khan S, et al. Cureus. 2026;18(9):e116978, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.116978"
+    },
+    "pmcid": "PMC13708270",
+    "recorte": "0,0,782,713"
+  },
+  "/img/clases/fibrilacion-rapida-al-retirar-los-frenos.webp": {
+    "alto": 367,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000033544-i02.jpg",
+    "credito": {
+      "fuente": "Martinez A, Shah N, Kim A, et al. Cureus. 2023;15(1):e33544, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.33544"
+    },
+    "pmcid": "PMC9907465",
+    "recorte": null
+  },
+  "/img/clases/ondas-t-altas-con-digoxina-en-rango.webp": {
+    "alto": 786,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000116978-i01.webp",
+    "credito": {
+      "fuente": "Elnour A, Sohail W, Khan S, et al. Cureus. 2026;18(9):e116978, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.116978"
+    },
+    "pmcid": "PMC13708270",
+    "recorte": null
+  },
+  "/img/clases/ondas-t-aplanadas-por-regaliz.webp": {
+    "alto": 397,
+    "ancho": 750,
+    "archivo": "cureus-0013-00000016454-i01.jpg",
+    "credito": {
+      "fuente": "Patel P, Aknouk M, Dawson A, et al. Cureus. 2021;13(7):e16454, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.16454"
+    },
+    "pmcid": "PMC8369979",
+    "recorte": null
+  },
+  "/img/clases/pastillero-electronico-con-aviso-de-luz.webp": {
+    "alto": 532,
+    "ancho": 671,
+    "archivo": "sensors-22-05818-g002.jpg",
+    "credito": {
+      "fuente": "Karagiannis D, Mitsis K, Nikita KS. Sensors (Basel). 2022;22(15):5818, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/s22155818"
+    },
+    "pmcid": "PMC9370836",
+    "recorte": "0,0,671,532"
+  },
+  "/img/clases/pulmones-con-liquido-por-dos-frenos-del-pulso.webp": {
+    "alto": 562,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000033544-i01.jpg",
+    "credito": {
+      "fuente": "Martinez A, Shah N, Kim A, et al. Cureus. 2023;15(1):e33544, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.33544"
+    },
+    "pmcid": "PMC9907465",
+    "recorte": null
+  },
+  "/img/clases/pulso-de-treinta-por-digoxina-y-rinon.webp": {
+    "alto": 399,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000096841-i03.jpg",
+    "credito": {
+      "fuente": "Williams JM, Reddy P. Cureus. 2025;17(11):e96841, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.96841"
+    },
+    "pmcid": "PMC12702486",
+    "recorte": null
+  },
+  "/img/clases/rinon-inflamado-por-ibuprofeno.webp": {
+    "alto": 285,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000046461-i04.jpg",
+    "credito": {
+      "fuente": "Medford S, Jalal Eldin A, Brgdar A, et al. Cureus. 2023;15(10):e46461, figura 4",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.46461"
+    },
+    "pmcid": "PMC10623888",
+    "recorte": "0,555,750,840"
+  },
+  "/img/clases/ritmo-normal-tras-tratar-la-digoxina.webp": {
+    "alto": 398,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000096841-i04.jpg",
+    "credito": {
+      "fuente": "Williams JM, Reddy P. Cureus. 2025;17(11):e96841, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.96841"
+    },
+    "pmcid": "PMC12702486",
+    "recorte": null
+  },
+  "/img/clases/ventriculo-con-fevi-de-cinco-tras-trastuzumab.webp": {
+    "alto": 435,
+    "ancho": 583,
+    "archivo": "cureus-0016-00000059172-i02.jpg",
+    "credito": {
+      "fuente": "Pan Q, Zhao R, Graham-Hill S. Cureus. 2024;16(4):e59172, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.59172"
+    },
+    "pmcid": "PMC11065541",
+    "recorte": "165,0,748,435"
+  },
+  "/img/clases/virus-de-la-influenza-en-filamentos.webp": {
+    "alto": 690,
+    "ancho": 790,
+    "archivo": "ppat.1003413.g007.jpg",
+    "credito": {
+      "fuente": "Vijayakrishnan S, Loney C, Jackson D, et al. PLoS Pathog. 2013;9(6):e1003413, figura 7",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.ppat.1003413"
+    },
+    "pmcid": "PMC3675018",
+    "recorte": "0,0,790,690"
+  }
+}
