@@ -5,16 +5,37 @@
  * explicaciones y enlaces al curso, la guía y los artículos del tema.
  */
 
-import { useEffect } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, BookOpenCheck, Clock3, GraduationCap, ListChecks, Users } from 'lucide-react';
+import { ClipboardCheck, FlaskConical, HeartPulse, ShieldPlus } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import { Breadcrumb } from '../components/edvanta/ui';
+import { Encabezado } from '../components/estudio';
+import { BuscarEnLista, Filtros, SinResultados, Tarjeta, TituloDeGrupo } from '../components/estudio/portada';
 import { EXAMENES, META_EXAMENES } from '../data/examenes';
+import { leerAvance } from '../lib/estudio/intento.js';
+import { simplificar } from '../lib/vademecum/buscar.js';
 import { updatePageSeo } from '../utils/seo';
 
 const SITIO = 'https://edvanta.co';
+const TOTAL = EXAMENES.reduce((s, e) => s + e.preguntas.length, 0);
+
+/** Los temas en el orden en que se estudian; lo que no encaja va al final. */
+const GRUPOS = [
+  ['Farmacoterapia', 'Elegir, ajustar y vigilar el tratamiento de cada enfermedad.', HeartPulse],
+  ['Farmacología', 'Mecanismos, efectos e interacciones de los medicamentos.', FlaskConical],
+  ['Antimicrobianos', 'Espectro, resistencia y uso racional de los antibióticos.', ShieldPlus],
+  ['Ejercicio profesional', 'Atención farmacéutica, calidad, vigilancia y regulación.', ClipboardCheck],
+];
+const grupoDe = (e) => (GRUPOS.some(([g]) => g === e.categoria) ? e.categoria : 'Ejercicio profesional');
+const mayuscula = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+/** «Examen avanzado de diabetes» → ['Examen avanzado de', 'Diabetes']. */
+function partirTitulo(titulo) {
+  const [, antes, tema] = titulo.match(/^(Examen(?: avanzado)? de) (.+)$/) || [null, '', titulo];
+  return [antes, mayuscula(tema)];
+}
+/** Solo los temas: el número de preguntas ya está en el pie de la tarjeta. */
+const temasDe = (e) => mayuscula(e.descripcion.replace(/^10 preguntas [^:]*: /, ''));
 
 export default function ExamenesIndex() {
   useEffect(() => updatePageSeo({
@@ -48,83 +69,90 @@ export default function ExamenesIndex() {
     },
   }), []);
 
+  const [texto, setTexto] = useState('');
+  const [nivel, setNivel] = useState('');
+  const [avances, setAvances] = useState({});
+  useEffect(() => {
+    setAvances(Object.fromEntries(EXAMENES.map((e) => [e.slug, leerAvance(e)]).filter(([, a]) => a)));
+  }, []);
+
+  const lista = useMemo(() => {
+    const q = simplificar(texto);
+    return EXAMENES.filter((e) => (!nivel || e.nivel === nivel)
+      && (!q || simplificar(`${e.titulo} ${e.descripcion} ${e.temas.join(' ')} ${e.categoria}`).includes(q)));
+  }, [texto, nivel]);
+  const cuantos = (n) => EXAMENES.filter((e) => e.nivel === n).length;
+  const limpiar = () => { setTexto(''); setNivel(''); };
+
   return (
-    <div className="min-h-screen bg-white">
+    <div className="es min-h-screen">
       <SiteHeader />
       <main>
-        <section className="relative overflow-hidden border-b border-edvanta-border bg-edvanta-bg">
-          <div className="mx-auto max-w-6xl px-4 pb-12 pt-10 sm:px-6 sm:pb-16 sm:pt-14 lg:px-8">
-            <Breadcrumb items={[{ label: 'Inicio', to: '/' }, { label: 'Exámenes' }]} />
-            <p className="mt-6 inline-flex items-center gap-2 rounded-full border border-edvanta-teal/30 bg-white px-3.5 py-1.5 text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">
-              <BookOpenCheck className="h-4 w-4" aria-hidden="true" />
-              Práctica abierta
-            </p>
-            <h1 className="mt-4 max-w-3xl font-display text-[2.1rem] font-extrabold leading-[1.08] tracking-[-0.03em] text-edvanta-deep sm:text-[3rem]">
-              {META_EXAMENES.h1}
-            </h1>
-            <p className="mt-4 max-w-2xl text-lg leading-8 text-edvanta-muted">
-              Preguntas de farmacia y salud con corrección inmediata, explicaciones y enlaces a los contenidos
-              que necesitas para repasar. Sin registro y sin costo.
-            </p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <Link to="/cursos" className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-edvanta-blue px-5 text-sm font-bold text-white transition hover:bg-edvanta-bluedark">
-                <GraduationCap className="h-4 w-4" aria-hidden="true" />
-                Ver cursos gratis
-              </Link>
-              <Link to="/vademecum" className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-edvanta-border bg-white px-5 text-sm font-semibold text-edvanta-blue transition hover:bg-edvanta-light">
-                Consultar el vademécum
-              </Link>
-            </div>
-            <p className="mt-4 flex items-center gap-2 text-xs text-edvanta-muted">
-              <ListChecks className="h-4 w-4 text-edvanta-teal" aria-hidden="true" />
-              Práctica educativa. No genera certificado ni reemplaza una evaluación de curso.
-            </p>
+        <Encabezado
+          migas={[['Inicio', '/'], ['Exámenes']]}
+          titulo={META_EXAMENES.h1}
+          texto="Elige un tema, responde y lee la explicación de cada respuesta. Al final sabrás qué repasar."
+          datos={[`${EXAMENES.length} exámenes`, `${TOTAL} preguntas, 10 en cada uno`, 'Gratis y sin registro']}
+          nota="Práctica educativa. No genera certificado ni reemplaza la evaluación de un curso."
+        >
+          <div className="es-herramientas">
+            <BuscarEnLista etiqueta="Buscar un tema" ejemplo="Insulina, antibióticos, asma…" valor={texto} onCambio={setTexto} />
+            <Filtros
+              etiqueta="Filtrar por nivel"
+              valor={nivel}
+              onCambio={setNivel}
+              opciones={[['', 'Todos', EXAMENES.length], ['Intermedio', 'Intermedio', cuantos('Intermedio')], ['Avanzado', 'Avanzado', cuantos('Avanzado')]]}
+            />
+            <p className="es-oculto" role="status">{lista.length === 1 ? '1 examen' : `${lista.length} exámenes`}</p>
           </div>
-        </section>
+        </Encabezado>
+        <div className="es-ancho es-cuerpo">
 
-        <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {EXAMENES.map((e) => (
-              <article key={e.slug} className="flex h-full flex-col rounded-2xl border border-edvanta-border bg-white p-5 shadow-[0_1px_2px_rgba(23,34,59,.04)] transition hover:-translate-y-0.5 hover:border-edvanta-teal/40 hover:shadow-[0_12px_36px_rgba(23,34,59,.10)]">
-                <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">{e.categoria}</p>
-                <h2 className="mt-2 font-display text-xl font-bold leading-snug text-edvanta-deep">
-                  <Link to={e.ruta} className="hover:text-edvanta-blue">{e.titulo}</Link>
-                </h2>
-                <p className="mt-2 text-sm leading-6 text-edvanta-muted">{e.descripcion}</p>
-                <div className="mt-4 flex flex-wrap gap-3 text-xs font-semibold text-edvanta-muted">
-                  <span className="inline-flex items-center gap-1.5"><ListChecks className="h-4 w-4" aria-hidden="true" />{e.preguntas.length} preguntas</span>
-                  <span className="inline-flex items-center gap-1.5"><Clock3 className="h-4 w-4" aria-hidden="true" />{e.duracion}</span>
-                  <span>{e.nivel}</span>
-                  <span className="inline-flex items-center gap-1.5"><Users className="h-4 w-4" aria-hidden="true" />Individual o en grupos</span>
-                </div>
-                <div className="mt-auto pt-5">
-                  <Link to={e.ruta} className="inline-flex items-center gap-1.5 text-sm font-bold text-edvanta-blue hover:underline">
-                    Empezar el examen
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
+          {GRUPOS.map(([grupo, para, Icono]) => {
+            const suyos = lista.filter((e) => grupoDe(e) === grupo);
+            return suyos.length > 0 && (
+              <section key={grupo} className="es-grupo">
+                <TituloDeGrupo Icono={Icono} titulo={grupo} texto={para} />
+                <ul className="es-cartas">
+                  {suyos.map((e) => {
+                    const [antes, tema] = partirTitulo(e.titulo);
+                    const a = avances[e.slug];
+                    return (
+                      <Tarjeta
+                        key={e.slug}
+                        ruta={e.ruta}
+                        antes={antes}
+                        titulo={tema}
+                        texto={temasDe(e)}
+                        datos={[e.nivel, e.duracion]}
+                        estado={a && `Vas en la ${a.i + 1} de ${a.ids.length}`}
+                      />
+                    );
+                  })}
+                </ul>
+              </section>
+            );
+          })}
+          {lista.length === 0 && <SinResultados onLimpiar={limpiar}>No hay exámenes con esa búsqueda. Prueba con una enfermedad o un grupo de medicamentos.</SinResultados>}
 
-        <section className="border-y border-edvanta-border bg-edvanta-bg">
-          <div className="mx-auto max-w-5xl px-4 py-12 sm:px-6 lg:px-8">
-            <h2 className="font-display text-2xl font-extrabold text-edvanta-deep sm:text-3xl">Cómo aprovecharlo</h2>
-            <div className="mt-6 grid gap-4 sm:grid-cols-3">
-              {[
-                ['1. Responde sin buscar', 'Marca tu mejor respuesta. El examen está pensado para detectar lo que necesitas repasar, no para castigar errores.'],
-                ['2. Lee la explicación', 'Cada respuesta trae el porqué y la fuente. Ahí está el aprendizaje que no aparece en una lista de respuestas.'],
-                ['3. Sigue con el tema', 'Cada examen enlaza el curso gratis, la guía y los artículos del mismo tema. Así el repaso tiene continuidad.'],
-              ].map(([t, d]) => (
-                <div key={t} className="rounded-2xl border border-edvanta-border bg-white p-5">
-                  <p className="font-display text-base font-bold text-edvanta-deep">{t}</p>
-                  <p className="mt-2 text-sm leading-6 text-edvanta-muted">{d}</p>
-                </div>
-              ))}
+          <section className="es-seccion">
+            <h2>Cómo aprovecharlos</h2>
+            <ol className="es-pasos">
+              <li><strong>Responde sin buscar</strong>Equivocarte aquí no cuesta nada y te muestra qué falta por repasar.</li>
+              <li><strong>Lee la explicación</strong>Cada respuesta trae el porqué y su fuente, también cuando aciertas.</li>
+              <li><strong>Vuelve en unos días</strong>Repetir el examen después de un tiempo ayuda a recordar mejor que releer.</li>
+            </ol>
+          </section>
+
+          <section className="es-seccion es-curso">
+            <h2>¿Quieres estudiar el tema desde el comienzo?</h2>
+            <p>Los cursos explican paso a paso lo que aquí se pregunta, y el vademécum reúne la información de cada medicamento.</p>
+            <div className="es-botones">
+              <Link to="/cursos" className="es-boton">Ver los cursos</Link>
+              <Link to="/vademecum" className="es-boton es-boton--suave">Abrir el vademécum</Link>
             </div>
-          </div>
-        </section>
+          </section>
+        </div>
       </main>
       <SiteFooter />
     </div>

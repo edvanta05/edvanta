@@ -10,19 +10,26 @@
  */
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import {
-  ArrowRight, Award, BookOpen, Clock, Flame, ListChecks, Search, Sparkles, Star, Target, Trophy,
-} from 'lucide-react';
+import { Bean, Brain, Bug, Droplet, HeartPulse, Soup, Wind } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import { AREAS, CASOS, META_CASOS, areaDe } from '../data/casosClinicos';
+import { Encabezado } from '../components/estudio';
+import { BuscarEnLista, Filtros, SinResultados, Tarjeta, TituloDeGrupo } from '../components/estudio/portada';
+import { AREAS, CASOS, META_CASOS } from '../data/casosClinicos';
 import { PREGUNTAS_CASOS, robotsDelCatalogo } from '../lib/casosClinicos/catalogo.js';
-import { RUTA_BASE, SITIO, estrellasDe, notaEscrita } from '../lib/casosClinicos/motor.js';
+import { RUTA_BASE, SITIO, notaEscrita } from '../lib/casosClinicos/motor.js';
 import { leerProgreso, rachaDeDias } from '../lib/casosClinicos/progreso.js';
+import { simplificar } from '../lib/vademecum/buscar.js';
 import { updatePageSeo } from '../utils/seo';
-import '../styles/casos-clinicos.css';
 
-const normal = (t) => String(t).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const ICONOS = { cardiovascular: HeartPulse, endocrino: Droplet, respiratorio: Wind, infecciosas: Bug, neurologia: Brain, digestivo: Soup, 'renal-y-otros': Bean };
+const NIVELES = ['Básico', 'Intermedio', 'Avanzado'];
+const TOTAL = CASOS.reduce((s, c) => s + c.preguntas.length, 0);
+
+/** El caso que conviene hacer ahora: el primero sin hacer, del nivel más fácil al más difícil. */
+export const casoRecomendado = (hechos) => NIVELES
+  .flatMap((n) => CASOS.filter((c) => c.nivel === n))
+  .find((c) => !hechos[c.slug]) || CASOS[0];
 
 export default function CasosClinicosIndex() {
   const [area, setArea] = useState('');
@@ -59,96 +66,92 @@ export default function CasosClinicosIndex() {
   }), []);
 
   const lista = useMemo(() => {
-    const q = normal(texto.trim());
+    const q = simplificar(texto);
     return CASOS.filter((c) => (!area || c.area === area)
-      && (!q || normal(`${c.titulo} ${c.enfermedad} ${(c.seo.palabrasClave || []).join(' ')}`).includes(q)));
+      && (!q || simplificar(`${c.titulo} ${c.enfermedad} ${c.nivel} ${c.seo.descripcion} ${(c.seo.palabrasClave || []).join(' ')}`).includes(q)));
   }, [area, texto]);
 
-  const hechos = Object.keys(progreso.casos).filter((s) => CASOS.some((c) => c.slug === s)).length;
+  const areas = AREAS.filter((a) => CASOS.some((c) => c.area === a.slug));
+  const hechos = CASOS.filter((c) => progreso.casos[c.slug]).length;
   const racha = rachaDeDias(progreso.dias);
-  const totalPreguntas = CASOS.reduce((s, c) => s + c.preguntas.length, 0);
+  const proximo = casoRecomendado(progreso.casos);
+  const limpiar = () => { setTexto(''); setArea(''); };
 
   return (
-    <div className="cc min-h-screen">
+    <div className="es min-h-screen">
       <SiteHeader />
       <main>
-        <section className="cc-heroe">
-          <div className="cc-contenedor">
-            <nav className="cc-migas" aria-label="Ruta de navegación"><Link to="/">Inicio</Link> › <span>Casos clínicos</span></nav>
-            <span className="cc-chip"><Sparkles size={14} aria-hidden="true" /> Gratis · Para estudiantes de la salud</span>
-            <h1 className="cc-titulo">{META_CASOS.h1}</h1>
-            <p className="cc-sub">
-              {CASOS.length} casos clínicos con {totalPreguntas} preguntas tipo parcial de farmacología y farmacoterapia: selección múltiple, completar y relacionar.
-              Suma puntos, sostén la racha y conoce tu nota de 0 a 5 con la explicación citada de cada respuesta.
-            </p>
-            <div className="cc-tablero" aria-label="Tu progreso">
-              <div><strong><Trophy size={20} aria-hidden="true" style={{ color: '#f5a623' }} /> {hechos}/{CASOS.length}</strong><span>Casos hechos</span></div>
-              <div><strong><Sparkles size={20} aria-hidden="true" style={{ color: '#7c5cd6' }} /> {progreso.xp}</strong><span>Puntos</span></div>
-              <div><strong><Flame size={20} aria-hidden="true" style={{ color: '#e14b5a' }} /> {racha}</strong><span>{racha === 1 ? 'Día seguido' : 'Días seguidos'}</span></div>
-            </div>
-          </div>
-        </section>
+        <Encabezado
+          migas={[['Inicio', '/'], ['Casos clínicos']]}
+          titulo={META_CASOS.h1}
+          texto="Lee la historia de un paciente, toma decisiones sobre su tratamiento y recibe tu nota de 0 a 5 con la explicación de cada respuesta."
+          datos={[`${CASOS.length} casos`, `${TOTAL} preguntas, 10 en cada uno`, 'Gratis y sin registro']}
+        >
+          <section className="es-tarjeta es-panel" aria-label={hechos ? 'Tu avance' : 'Por dónde empezar'}>
+            {hechos > 0 && (
+              <dl className="es-avance">
+                <div><dt>{hechos === 1 ? 'Caso hecho' : 'Casos hechos'}</dt><dd>{hechos}</dd></div>
+                <div><dt>Puntos</dt><dd>{new Intl.NumberFormat('es-CO').format(progreso.xp)}</dd></div>
+                <div><dt>{racha === 1 ? 'Día seguido' : 'Días seguidos'}</dt><dd>{racha}</dd></div>
+              </dl>
+            )}
+            <p className="es-panel__etiqueta">{hechos ? 'Tu próximo caso' : 'Empieza por aquí'}</p>
+            <h2>{proximo.enfermedad}</h2>
+            <p>Nivel {proximo.nivel.toLowerCase()} · {proximo.preguntas.length} preguntas · {proximo.minutos} minutos</p>
+            <Link to={`${RUTA_BASE}/${proximo.slug}`} className="es-boton es-boton--ancho">Abrir el caso</Link>
+          </section>
+        </Encabezado>
 
-        <div className="cc-contenedor" style={{ paddingTop: 8 }}>
-          <div className="cc-filtros" role="group" aria-label="Filtrar por área">
-            <button type="button" className={`cc-filtro ${area === '' ? 'is-activo' : ''}`} onClick={() => setArea('')}>Todos</button>
-            {AREAS.filter((a) => CASOS.some((c) => c.area === a.slug)).map((a) => (
-              <button
-                key={a.slug}
-                type="button"
-                className={`cc-filtro ${area === a.slug ? 'is-activo' : ''}`}
-                style={{ '--cc-c': a.color, '--cc-s': a.suave }}
-                onClick={() => setArea(area === a.slug ? '' : a.slug)}
-                aria-pressed={area === a.slug}
-              >
-                <i aria-hidden="true" /> {a.nombre}
-              </button>
-            ))}
-          </div>
-          <label style={{ position: 'relative', display: 'block', maxWidth: 420 }}>
-            <span className="sr-only">Buscar un caso</span>
-            <input className="cc-buscar" type="search" value={texto} onChange={(e) => setTexto(e.target.value)} placeholder="Busca una enfermedad o un medicamento" style={{ paddingLeft: 42 }} />
-            <Search size={18} aria-hidden="true" style={{ position: 'absolute', left: 14, top: 15, color: '#66738a' }} />
-          </label>
-
-          <ul className="cc-rejilla">
-            {lista.map((c) => {
-              const a = areaDe(c);
-              const mio = progreso.casos[c.slug];
-              return (
-                <li key={c.slug}>
-                  <Link to={`${RUTA_BASE}/${c.slug}`} className="cc-tarjeta" style={{ '--cc-c': a?.color }}>
-                    <span className="cc-tarjeta__area">{a?.nombre}</span>
-                    <h3>{c.titulo}</h3>
-                    <p>{c.seo.descripcion}</p>
-                    <span className="cc-tarjeta__pie">
-                      <span style={{ display: 'inline-flex', gap: 10 }}>
-                        <span><ListChecks size={14} aria-hidden="true" style={{ verticalAlign: '-2px' }} /> {c.preguntas.length}</span>
-                        <span><Clock size={14} aria-hidden="true" style={{ verticalAlign: '-2px' }} /> {c.minutos} min</span>
-                        <span><Target size={14} aria-hidden="true" style={{ verticalAlign: '-2px' }} /> {c.nivel}</span>
-                      </span>
-                      {mio
-                        ? <span className="cc-tarjeta__nota">{[0, 1, 2].map((k) => <Star key={k} size={12} fill={k < estrellasDe(mio.mejor) ? 'currentColor' : 'none'} aria-hidden="true" />)} {notaEscrita(mio.nota)}</span>
-                        : <span className="cc-tarjeta__ir">Practicar <ArrowRight size={14} aria-hidden="true" /></span>}
-                    </span>
-                  </Link>
-                </li>
-              );
-            })}
-          </ul>
-          {lista.length === 0 && <p className="cc-sub" style={{ marginBottom: 40 }}>No hay casos con esa búsqueda. Prueba con otra enfermedad o un medicamento.</p>}
-
-          <h2 style={{ fontSize: '1.5rem', margin: '10px 0 14px' }}>Cómo funciona</h2>
-          <div className="cc-como">
-            <div><strong><BookOpen size={20} aria-hidden="true" style={{ color: '#12996f' }} /> 1. Lee el caso</strong><p>La historia de un paciente con sus datos, sus paraclínicos y sus medicamentos, como en el parcial.</p></div>
-            <div><strong><Target size={20} aria-hidden="true" style={{ color: '#7c5cd6' }} /> 2. Responde y suma</strong><p>Diez preguntas de tres tipos. En modo estudio ves la explicación al instante; en modo parcial, corre el reloj.</p></div>
-            <div><strong><Award size={20} aria-hidden="true" style={{ color: '#f5a623' }} /> 3. Conoce tu nota</strong><p>Nota de 0 a 5, estrellas y repaso de cada respuesta con su fuente. Repite hasta llegar al 5,0.</p></div>
+        <div className="es-ancho es-cuerpo">
+          <div className="es-herramientas es-filtros--deslizar">
+            <BuscarEnLista etiqueta="Buscar un caso" ejemplo="Una enfermedad o un medicamento" valor={texto} onCambio={setTexto} />
+            <Filtros
+              etiqueta="Filtrar por área"
+              valor={area}
+              onCambio={setArea}
+              opciones={[['', 'Todos', CASOS.length], ...areas.map((a) => [a.slug, a.nombre, CASOS.filter((c) => c.area === a.slug).length])]}
+            />
+            <p className="es-oculto" role="status">{lista.length === 1 ? '1 caso' : `${lista.length} casos`}</p>
           </div>
 
-          <h2 style={{ fontSize: '1.5rem', margin: '10px 0 14px' }}>Preguntas frecuentes</h2>
-          <div className="cc-faq" style={{ marginBottom: 48 }}>
-            {PREGUNTAS_CASOS.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
-          </div>
+          {areas.map((a) => {
+            const suyos = lista.filter((c) => c.area === a.slug);
+            return suyos.length > 0 && (
+              <section key={a.slug} className="es-grupo">
+                <TituloDeGrupo Icono={ICONOS[a.slug] || HeartPulse} titulo={a.nombre} />
+                <ul className="es-cartas">
+                  {suyos.map((c) => {
+                    const mio = progreso.casos[c.slug];
+                    return (
+                      <Tarjeta
+                        key={c.slug}
+                        ruta={`${RUTA_BASE}/${c.slug}`}
+                        antes="Caso clínico de"
+                        titulo={c.enfermedad}
+                        datos={[c.nivel, `${c.minutos} min`]}
+                        estado={mio && `Tu nota: ${notaEscrita(mio.nota)}`}
+                      />
+                    );
+                  })}
+                </ul>
+              </section>
+            );
+          })}
+          {lista.length === 0 && <SinResultados onLimpiar={limpiar}>No hay casos con esa búsqueda. Prueba con otra enfermedad o un medicamento.</SinResultados>}
+
+          <section className="es-seccion">
+            <h2>Cómo funciona</h2>
+            <ol className="es-pasos">
+              <li><strong>Lee la historia</strong>Datos del paciente, exámenes y medicamentos, como en un parcial.</li>
+              <li><strong>Toma decisiones</strong>En modo estudio ves la explicación al instante. En modo parcial corre el reloj.</li>
+              <li><strong>Revisa tu nota</strong>De 0 a 5, con el repaso de cada respuesta y su fuente. Puedes repetir.</li>
+            </ol>
+          </section>
+
+          <section className="es-seccion">
+            <h2>Preguntas frecuentes</h2>
+            {PREGUNTAS_CASOS.map(([q, r]) => <details key={q} className="es-plegable"><summary>{q}</summary><p>{r}</p></details>)}
+          </section>
         </div>
       </main>
       <SiteFooter />
