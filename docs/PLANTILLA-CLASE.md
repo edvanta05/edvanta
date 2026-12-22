@@ -29,6 +29,8 @@ Toda clase nueva lleva las mismas piezas, en el mismo orden. La regla vive en `a
 | 21 | Llamado al final | El siguiente paso para practicar | 1 a 2 |
 | 22 | Referencias Vancouver | Con enlace que funciona | 4 a 25 |
 
+La clase termina en sus referencias. El resumen de la versión anterior («En esta clase», «Ejemplo aplicado», «Puntos clave») deja de mostrarse, pero no se borra.
+
 El bloque `proceso` (pasos con su evidencia) es opcional: solo cuando el tema tiene un procedimiento real.
 
 ## Qué es automático y qué no

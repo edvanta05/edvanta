@@ -15,6 +15,7 @@ import {
   BarraDeClase, EnEstaClase, Escenario, PasoDeClase, PortadaDeClase, irAlVideo, TituloDeClase, useTamanoDelTexto,
 } from '../../components/clase/piezas';
 import ModosDeClase from '../../components/clase/modos/ModosDeClase';
+import { bloquesVisibles } from '../../../api/lib/plantilla-clase.js';
 import { indiceDeExperiencia } from '../../components/experiencia/indice';
 import { fechaLarga } from '../../../api/lib/revision-de-clases.js';
 import MuestraCertificado from '../../components/edvanta/MuestraCertificado';
@@ -66,7 +67,7 @@ export function CoursePlayer({
   const conForo = Boolean(courseId && mode !== 'preview');
   const secciones = useMemo(() => {
     if (!lesson) return [];
-    const s = seccionesDe(lesson.blocks);
+    const s = seccionesDe(bloquesVisibles(lesson.blocks));
     return conForo ? [...s, { id: 'preguntas', nombre: 'Preguntas' }] : s;
   }, [lesson, conForo]);
 
@@ -164,7 +165,7 @@ export function CoursePlayer({
 
           <article className={`c-ar${grande ? ' xl' : ''}`} key={lesson.id}>
             <BlockList
-              blocks={lesson.blocks}
+              blocks={bloquesVisibles(lesson.blocks)}
               files={snapshot.files}
               positions={videoPositions?.[lesson.id]}
               onMedia={alReproducir}

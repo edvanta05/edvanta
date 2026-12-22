@@ -61,3 +61,18 @@ export function revisarPlantilla(d) {
     return [`${p.nombre}: tiene ${n}; ${p.min === p.max ? `va ${p.min}` : `van de ${p.min} a ${p.max}`}`];
   });
 }
+
+/** ¿La clase ya está escrita con la plantilla? (citas, imágenes y llamados) */
+export const conPlantilla = (d) => Boolean(d?.estiloCitas === 'vancouver' && d.ilustraciones?.length && d.acciones?.length);
+
+const RESUMEN_ANTERIOR = new Set(['En esta clase', 'Ejemplo aplicado', 'Puntos clave']);
+
+/**
+ * Los bloques que se muestran. Una clase con plantilla ya trae objetivos,
+ * ejemplo, resumen y referencias: el resumen de la versión anterior no se
+ * repite debajo. No se borra: sigue guardado y se ve si se retira la nueva.
+ */
+export function bloquesVisibles(blocks = []) {
+  if (!blocks.some((b) => b.type === 'experiencia' && conPlantilla(b.data))) return blocks;
+  return blocks.filter((b) => !(b.type === 'destacado' && RESUMEN_ANTERIOR.has(String(b.data?.title || '').trim())));
+}

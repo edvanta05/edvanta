@@ -25,6 +25,7 @@
  * ============================================================
  */
 import { nombreDeCurso, resolverSlug } from './slugs-publicos.js';
+import { bloquesVisibles } from './plantilla-clase.js';
 import { caracteresDeExperiencia, faqDeExperiencia, htmlDeExperiencia, textoDeExperiencia } from './experiencia.js';
 import { videosDeClase } from './videos-youtube.js';
 import { REVISION_DE_CLASES, fechaDelTexto, fechaLarga, personaRevisora, revisionDeCurso } from './revision-de-clases.js';
@@ -106,7 +107,7 @@ export async function clasesPublicas(db, courseId, snapshot) {
         salida.push({
           id: l.id, titulo: l.title, slug, unidad: m.title, unidadNumero: mi + 1, minutos: Number(l.durationMinutes) || null, experiencia: exp,
           videos: videosDeClase(l.blocks),
-          apoyo: apoyoDeClase(l.blocks),
+          apoyo: apoyoDeClase(bloquesVisibles(l.blocks)),
         });
       }
     });

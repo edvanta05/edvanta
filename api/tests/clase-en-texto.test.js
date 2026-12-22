@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { bloquesVisibles } from '../lib/plantilla-clase.js';
 import { apoyoDeClase, htmlDeApoyo } from '../lib/clase-publica.js';
 
 const bloques = [
@@ -35,5 +36,24 @@ describe('la clase en texto de la página pública', () => {
 
   it('sin bloques de texto no escribe nada', () => {
     expect(htmlDeApoyo(apoyoDeClase(bloques.slice(0, 2)))).toBe('');
+  });
+});
+
+describe('una clase con la plantilla nueva', () => {
+  const nueva = { type: 'experiencia', data: { estiloCitas: 'vancouver', ilustraciones: [{}], acciones: [{}] } };
+  const conNueva = bloques.map((b) => (b.type === 'experiencia' ? nueva : b));
+
+  it('termina en sus referencias: no repite el resumen anterior', () => {
+    const titulos = apoyoDeClase(bloquesVisibles(conNueva)).map((p) => p.titulo);
+    expect(titulos).not.toContain('En esta clase');
+    expect(titulos).not.toContain('Puntos clave');
+  });
+
+  it('conserva videos, actividades y enlaces, y no toca las clases sin plantilla', () => {
+    const quedan = bloquesVisibles(conNueva);
+    expect(quedan.some((b) => b.type === 'video')).toBe(true);
+    expect(quedan.some((b) => b.data.title === 'Actividad')).toBe(true);
+    expect(quedan.some((b) => b.type === 'enlace')).toBe(true);
+    expect(bloquesVisibles(bloques)).toEqual(bloques);
   });
 });

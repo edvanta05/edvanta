@@ -11,7 +11,7 @@ Qué está escrito con la plantilla fija (`docs/PLANTILLA-CLASE.md`, 22-dic-2026
 | Farmacoterapia de la Diabetes | Sulfonilureas y pioglitazona | Pasa | Pendiente | Pendiente |
 | Farmacoterapia de la Diabetes | Caso: adulto mayor con ERC en tratamiento con metformina y glibenclamida | Pasa | Pendiente | Pendiente |
 
-Catálogo: 1.714 clases en 63 cursos. Con el formato nuevo: 6. En este curso faltan 35 de 41.
+Catálogo: 1.714 clases en 63 cursos. Con el formato nuevo: 6. En este curso faltan 34 de 40.
 
 ## Para decidir en la lectura clínica
 
