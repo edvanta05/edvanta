@@ -213,9 +213,10 @@ describe('migraciones de experiencias y clases abiertas', () => {
       const l = publicadas.find((x) => x.title === c.titulo && (!c.unidad || x.unidad === c.unidad));
       expect(l, `publicada: ${c.unidad || ''} ${c.titulo}`).toBeTruthy();
     }
-    const delCurso = PAQUETES.filter((p) => p.CURSO === paquete.CURSO).reduce((n, p) => n + p.CLASES.length, 0);
+    // Mientras un curso se reescribe por unidades, las demás clases conservan la
+    // experiencia que ya tenían: no puede haber más publicadas que guardadas.
     expect(publicadas.length).toBeGreaterThanOrEqual(paquete.CLASES.length);
-    expect(publicadas.length).toBeLessThanOrEqual(delCurso);
+    expect(publicadas.length).toBeLessThanOrEqual(filas.filter((f) => f.n === 1).length);
   });
 
   it('volver a aplicar la migración actualiza sin duplicar', async () => {

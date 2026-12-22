@@ -47,7 +47,7 @@ El mismo día se rehicieron las seis por pedido de Karla: abren con Bienvenida, 
 | Farmacoterapia de la Diabetes | Ficha: Dapagliflozina | Pasa | Pendiente | Pendiente |
 | Farmacoterapia de la Diabetes | Ficha: Liraglutida | Pasa | Pendiente | Pendiente |
 
-Catálogo: 1.714 clases en 62 cursos. Con el formato nuevo: 40. Farmacoterapia de la Diabetes quedó completo (40 de 40; migraciones 205 y 207 a 212).
+Catálogo: 1.714 clases en 62 cursos. Con el formato nuevo: 55. Farmacoterapia de la Diabetes completo (40 de 40; migraciones 205 y 207 a 212). El 22-dic-2026 Karla pidió ver publicadas las unidades terminadas: Farmacología Gastrointestinal, unidad 4 (8 clases, migración 216) e Insuficiencia Cardíaca, unidad 2 (7 clases, migración 219).
 
 El 22-dic-2026 Karla aprobó esta plantilla para todas las clases de todos los cursos, empezando por los más completos.
 
