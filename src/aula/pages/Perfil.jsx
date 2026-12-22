@@ -99,7 +99,7 @@ function Certificados({ datos, alCambiar }) {
         <section className="cd"><h2>Constancias de proyectos</h2>
           <ul className="pjq">
             {datos.constancias.map((c) => (
-              <li key={c.codigo}><div><b>{TIPO_CONSTANCIA[c.tipo] || 'Constancia'}: {c.proyecto}</b><a href={`/publicaciones/${c.slug}`}>{c.codigo}</a></div>
+              <li key={c.codigo}><div><b>{TIPO_CONSTANCIA[c.tipo] || 'Constancia'}: {c.proyecto}</b><a href={`/certificados/${c.codigo}`}>{c.codigo}</a></div>
                 <button type="button" className={cx('ch', c.enPerfil && 'on')} aria-pressed={c.enPerfil} disabled={ocupado} onClick={() => correr(async () => { await patch(`/perfil/constancias/${c.codigo}`, { enPerfil: !c.enPerfil }); alCambiar({ ...c, enPerfil: !c.enPerfil }); })}>{c.enPerfil ? 'En mi perfil' : 'Mostrar en mi perfil'}</button>
               </li>
             ))}

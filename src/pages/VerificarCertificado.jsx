@@ -21,13 +21,15 @@ import { apiUrl } from '../config/api';
 import { EMISOR, fechaLarga, textoDeHoras } from '../lib/certificado/formato';
 import { updatePageSeo } from '../utils/seo';
 
-const FORMATO = /^EDV-[2-9A-HJKMNP-Z]{4}-[2-9A-HJKMNP-Z]{4}$/;
+// EDV: certificado de un curso. EDP: constancia de una sala de proyectos.
+const FORMATO = /^ED[VP]-[2-9A-HJKMNP-Z]{4}-[2-9A-HJKMNP-Z]{4}$/;
 
 /** Acepta el código con o sin guiones, en minúsculas o con espacios. */
 function normalizar(texto) {
   const t = String(texto || '').toUpperCase().replace(/[^0-9A-Z]/g, '');
-  const cuerpo = t.startsWith('EDV') ? t.slice(3) : t;
-  return cuerpo.length === 8 ? `EDV-${cuerpo.slice(0, 4)}-${cuerpo.slice(4)}` : String(texto || '').trim().toUpperCase();
+  const letra = t.startsWith('EDP') ? 'EDP' : 'EDV';
+  const cuerpo = /^ED[VP]/.test(t) ? t.slice(3) : t;
+  return cuerpo.length === 8 ? `${letra}-${cuerpo.slice(0, 4)}-${cuerpo.slice(4)}` : String(texto || '').trim().toUpperCase();
 }
 
 function Buscador({ inicial = '' }) {
@@ -61,6 +63,26 @@ function Buscador({ inicial = '' }) {
   );
 }
 
+const APORTE = { autoria: 'Autoría', revision: 'Revisión', participacion: 'Participación' };
+
+function DatosDeConstancia({ c }) {
+  return (
+    <Card className="p-6 sm:p-8">
+      <p className="inline-flex items-center gap-2 rounded-full bg-emerald-50 px-3 py-1 text-sm font-bold text-emerald-800">
+        <ShieldCheck className="h-4 w-4" aria-hidden="true" />Constancia auténtica
+      </p>
+      <dl className="mt-5">
+        <Dato etiqueta="Titular">{c.titular}</Dato>
+        <Dato etiqueta="Aporte">{APORTE[c.tipo] || 'Participación'}</Dato>
+        <Dato etiqueta="Proyecto">{c.proyecto}</Dato>
+        <Dato etiqueta="Expedida">{fechaLarga(c.emitidaEl)}</Dato>
+        <Dato etiqueta="Código">{c.codigo}</Dato>
+      </dl>
+      <Btn className="mt-6" to={`/publicaciones/${c.slug}`} variant="secondary">Leer la publicación</Btn>
+    </Card>
+  );
+}
+
 function Dato({ etiqueta, children }) {
   if (!children) return null;
   return (
@@ -91,11 +113,13 @@ export default function VerificarCertificado() {
     if (!codigo) { setEstado('inicio'); return undefined; }
     let vivo = true;
     setEstado('cargando');
-    fetch(apiUrl(`/api/certificados/${encodeURIComponent(codigo)}`))
+    const esConstancia = codigo.startsWith('EDP-');
+    setC(null);
+    fetch(apiUrl(`/api/${esConstancia ? 'aula/publicaciones/constancias' : 'certificados'}/${encodeURIComponent(codigo)}`))
       .then(async (r) => {
         const j = await r.json().catch(() => null);
         if (!vivo) return;
-        if (r.ok && j?.ok) { setC(j.data); setEstado(j.data.estado === 'revocado' ? 'revocado' : 'vigente'); } else setEstado(r.status === 404 ? 'no-existe' : 'error');
+        if (r.ok && j && esConstancia) { setC(j); setEstado('constancia'); } else if (r.ok && j?.ok) { setC(j.data); setEstado(j.data.estado === 'revocado' ? 'revocado' : 'vigente'); } else setEstado(r.status === 404 ? 'no-existe' : 'error');
       })
       .catch(() => { if (vivo) setEstado('error'); });
     return () => { vivo = false; };
@@ -111,12 +135,14 @@ export default function VerificarCertificado() {
             <Eyebrow>Verificación de certificados</Eyebrow>
             <h1 className="mt-3 font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.02em] text-edvanta-blue sm:text-[2.6rem]">
               {estado === 'vigente' && 'Este certificado es auténtico'}
+              {estado === 'constancia' && 'Esta constancia es auténtica'}
               {estado === 'revocado' && 'Este certificado fue revocado'}
               {estado === 'no-existe' && 'No encontramos ese certificado'}
               {(estado === 'inicio' || estado === 'cargando' || estado === 'error') && 'Verifica un certificado de Edvanta'}
             </h1>
             <p className="mt-4 max-w-xl text-lg leading-8 text-edvanta-muted">
               {estado === 'vigente' && `Lo expidió ${EMISOR.nombre} y sigue vigente. Estos son los datos que guardamos al emitirlo.`}
+              {estado === 'constancia' && 'La expidió Edvanta al publicar un proyecto escrito y revisado en equipo.'}
               {estado === 'revocado' && `${EMISOR.nombre} lo revocó${c?.revocadoEl ? ` el ${fechaLarga(c.revocadoEl)}` : ''}: ya no acredita la aprobación del curso.`}
               {estado === 'no-existe' && `Revisa que el código ${codigo} esté bien escrito. Está abajo a la izquierda del certificado, y el QR lleva directo aquí.`}
               {estado === 'error' && 'No pudimos consultar el certificado en este momento. Intenta de nuevo en unos minutos.'}
@@ -125,7 +151,7 @@ export default function VerificarCertificado() {
             <div className="mt-7"><Buscador inicial={codigo || ''} /></div>
           </div>
           <div className="mt-10 lg:mt-0">
-            {c && (estado === 'vigente' || estado === 'revocado') ? (
+            {c && estado === 'constancia' ? <DatosDeConstancia c={c} /> : c && (estado === 'vigente' || estado === 'revocado') ? (
               <div className="relative">
                 <Diploma titular={c.titular} documento={c.documento} curso={c.curso} horas={c.horas} modalidad={c.modalidad} fecha={c.emitidoEl} codigo={c.codigo} />
                 {estado === 'revocado' && (

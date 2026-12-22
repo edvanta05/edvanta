@@ -18,12 +18,16 @@
  *                           → la página con su título ya escrito, o 301
  *                             si el nombre es anterior (slugs_anteriores)
  *
+ *    /publicaciones, /publicaciones/<slug>
+ *                           → los proyectos que publicó un equipo del aula
+ *
  *  Una sola redirección, nunca una cadena. Lo que no existe responde
  *  404 con la misma aplicación (que muestra «no encontramos»).
  *
  *  Además:
  *    GET /api/sitemap-cursos.xml       todos los cursos públicos
  *    GET /api/sitemap-profesional.xml  carreras, rutas y competencias
+ *    GET /api/sitemap-publicaciones.xml  proyectos publicados
  *    GET /api/direcciones              tabla de direcciones antiguas → nuevas
  * ============================================================
  */
@@ -40,6 +44,10 @@ import {
 import { claseIndexable } from '../lib/clases-indexables.js';
 import { REVISION_DE_CLASES } from '../lib/revision-de-clases.js';
 import { EMISOR, verificarCertificado } from '../lib/aula/certificados.js';
+import { proyectoPublicado, proyectosPublicados } from '../lib/aula/proyectos.js';
+import {
+  META_PUBLICACIONES, cuerpoDePublicacion, cuerpoDePublicaciones, datosDePublicacion, descripcionDePublicacion, tituloDePublicacion,
+} from '../lib/html-de-publicacion.js';
 import { cuerpoDeCurso, datosDeCurso, faqDeCurso } from '../lib/html-de-ficha.js';
 import { articulosDelCurso } from '../lib/articulos-de-cursos.js';
 import { cuerpoDeCatalogo, cursosDelCatalogo, listaDeCursos } from '../lib/html-de-catalogo.js';
@@ -553,6 +561,77 @@ export function crearRutasPublicas({ db, sitio = '', obtenerPlantilla = async ()
       return res.type('application/xml').send(xml);
     } catch (e) {
       console.error(JSON.stringify({ level: 'error', msg: 'sitemap profesional', error: e.message }));
+      return res.status(503).type('text/plain').send('Sitemap no disponible');
+    }
+  });
+
+  // Lo que publican los equipos de las salas de proyectos.
+  router.get('/paginas/publicaciones', async (_req, res) => {
+    try {
+      const [plantilla, items] = await Promise.all([obtenerPlantilla(), proyectosPublicados(db)]);
+      if (!plantilla) return aplicacion(res, 200, null);
+      const canonical = absoluta('/publicaciones');
+      return aplicacion(res, 200, conMetadatos(plantilla, {
+        ...META_PUBLICACIONES,
+        canonical,
+        // Sin nada publicado es una página vacía: no se ofrece a Google.
+        indexar: items.length > 0,
+        jsonLd: items.length ? [{
+          '@context': 'https://schema.org',
+          '@type': 'CollectionPage',
+          name: 'Publicaciones de la comunidad',
+          description: META_PUBLICACIONES.descripcion,
+          url: canonical,
+          mainEntity: {
+            '@type': 'ItemList',
+            itemListElement: items.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.titulo, url: absoluta(`/publicaciones/${p.slug}`) })),
+          },
+        }] : [],
+        cuerpo: cuerpoDePublicaciones(items),
+      }));
+    } catch (e) {
+      console.error(JSON.stringify({ level: 'error', msg: 'publicaciones', error: e.message }));
+      return aplicacion(res, 200, null);
+    }
+  });
+
+  router.get('/paginas/publicaciones/:slug', async (req, res) => {
+    try {
+      const pedido = String(req.params.slug || '');
+      const p = await proyectoPublicado(db, pedido.toLowerCase());
+      if (!p) return noEncontrado(res, { canonical: absoluta('/publicaciones'), descripcion: 'Esta publicación no existe o ya no está disponible.' });
+      if (p.slug !== pedido || req.path.endsWith('/')) return redirigir(req, res, `/publicaciones/${p.slug}`);
+      const plantilla = await obtenerPlantilla();
+      if (!plantilla) return aplicacion(res, 200, null);
+      const canonical = absoluta(`/publicaciones/${p.slug}`);
+      return aplicacion(res, 200, conMetadatos(plantilla, {
+        titulo: tituloDePublicacion(p),
+        descripcion: descripcionDePublicacion(p),
+        canonical,
+        imagen: absoluta(p.imagen),
+        tipo: 'article',
+        jsonLd: datosDePublicacion(p, { sitio, canonical }),
+        cuerpo: cuerpoDePublicacion(p),
+        datosIniciales: { tipo: 'publicacion', ref: p.slug, data: p },
+      }));
+    } catch (e) {
+      console.error(JSON.stringify({ level: 'error', msg: 'publicación', error: e.message }));
+      return aplicacion(res, 200, null);
+    }
+  });
+
+  router.get('/sitemap-publicaciones.xml', async (_req, res) => {
+    try {
+      const items = await proyectosPublicados(db);
+      const dia = (f) => new Date(f).toISOString().slice(0, 10);
+      const urls = items.length ? [
+        `  <url><loc>${esc(absoluta('/publicaciones'))}</loc><lastmod>${dia(items[0].publicadoEl)}</lastmod></url>`,
+        ...items.map((p) => `  <url><loc>${esc(absoluta(`/publicaciones/${p.slug}`))}</loc><lastmod>${dia(p.publicadoEl)}</lastmod></url>`),
+      ] : [];
+      res.set('Cache-Control', 'public, max-age=3600');
+      return res.type('application/xml').send(['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', ...urls, '</urlset>'].join('\n'));
+    } catch (e) {
+      console.error(JSON.stringify({ level: 'error', msg: 'sitemap de publicaciones', error: e.message }));
       return res.status(503).type('text/plain').send('Sitemap no disponible');
     }
   });

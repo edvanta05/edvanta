@@ -153,7 +153,7 @@ for (const [archivo, lista] of publicados) {
 // dist. Si la API no responde, quedan fuera del índice: mejor ausentes que
 // un 404 para Google.
 const desdeLaApi = [];
-for (const archivo of ['sitemap-cursos.xml', 'sitemap-profesional.xml']) {
+for (const archivo of ['sitemap-cursos.xml', 'sitemap-profesional.xml', 'sitemap-publicaciones.xml']) {
   try {
     const r = await fetch(`${baseDeApi()}/api/${archivo}`, {
       signal: AbortSignal.timeout(20000),
@@ -161,6 +161,7 @@ for (const archivo of ['sitemap-cursos.xml', 'sitemap-profesional.xml']) {
     });
     const xml = r.ok ? await r.text() : '';
     if (!xml.includes('<urlset')) throw new Error(`HTTP ${r.status}`);
+    if (!xml.includes('<loc>')) continue; // Todavía no hay nada publicado.
     writeFileSync(path.join(dist, archivo), xml);
     const fechas = [...xml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m) => ({ lastmod: m[1] }));
     desdeLaApi.push({ archivo, lastmod: maxFecha(fechas) });

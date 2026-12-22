@@ -36,6 +36,8 @@ const PaginaPublica = lazy(() => import('./pages/PaginaPublica'));
 const ClasePublica = lazy(() => import('./pages/ClasePublica'));
 const InscripcionCurso = lazy(() => import('./pages/InscripcionCurso'));
 const VerificarCertificado = lazy(() => import('./pages/VerificarCertificado'));
+const Publicacion = lazy(() => import('./pages/Publicaciones'));
+const ListaDePublicaciones = lazy(() => import('./pages/Publicaciones').then((m) => ({ default: m.ListaDePublicaciones })));
 const Diagnostico = lazy(() => import('./pages/Diagnostico'));
 const CursoGratisRedirige = lazy(() => import('./pages/CursoGratisRedirige'));
 const CursosCatalog = lazy(() => import('./pages/CursosCatalog'));
@@ -562,6 +564,10 @@ export default function App() {
         {/* Verificación pública de certificados (lo que abre su QR) */}
         <Route path="/certificados" element={<VerificarCertificado />} />
         <Route path="/certificados/:codigo" element={<VerificarCertificado />} />
+
+        {/* Lo que publican los equipos de las salas de proyectos */}
+        <Route path="/publicaciones" element={<ListaDePublicaciones />} />
+        <Route path="/publicaciones/:slug" element={<Publicacion />} />
 
         {/* Escuelas y páginas que cambiaron de nombre: la vieja lleva a la
             nueva también al navegar dentro del sitio (nginx responde el 301). */}

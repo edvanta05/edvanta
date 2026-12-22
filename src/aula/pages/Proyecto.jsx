@@ -257,6 +257,7 @@ function Revisar({ p, hacer, ocupado, ir }) {
           <button type="button" className="lkb" onClick={() => ir('documento')}>Leer el documento<ArrowRight className="i" aria-hidden="true" /></button>
           <div className="rub">{p.listaDeRevision.map((t, i) => <Casilla key={t} marcada={marcas.includes(i)} alCambiar={(v) => setMarcas(v ? [...marcas, i] : marcas.filter((x) => x !== i))}>{t}</Casilla>)}</div>
           <Campo etiqueta="Comentarios para el equipo" multilinea placeholder="Qué cambiarías y por qué" maxLength={3000} value={comentarios} onChange={(e) => setComentarios(e.target.value)} />
+          <p>Tu nombre aparece en la publicación como quien hizo esta revisión.</p>
           <div className="act"><button type="button" className="btn g" disabled={ocupado || marcas.length < p.listaDeRevision.length} onClick={() => decidir('aprobar')}><Check className="i" aria-hidden="true" />{clinica ? 'Firmar y publicar' : 'Aprobar'}</button><button type="button" className="btn o" disabled={ocupado || !comentarios.trim()} onClick={() => decidir('cambios')}>Pedir cambios</button></div>
           <small className="nota">Para aprobar, marca los cinco puntos. Para pedir cambios, escribe qué falta.</small>
         </>

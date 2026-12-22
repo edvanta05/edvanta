@@ -40,7 +40,8 @@ const ARCHIVO_DE_ASSET = /\/assets\/([A-Za-z0-9_.-]+?)-([A-Za-z0-9_-]{6,})\.(js|
 /** Endpoint de la API que arma cada tipo de dirección, o null si no le toca. */
 export function endpointDe(ruta) {
   if (/^\/curso-[a-z0-9-]+(\/clase\/[a-z0-9-]+)?$/i.test(ruta)) return `/api/paginas/slug${ruta}`;
-  if (/^\/(carreras|rutas|competencias)\/[^/]+$/.test(ruta)) return `/api/paginas${ruta}`;
+  if (/^\/(carreras|rutas|competencias|publicaciones)\/[^/]+$/.test(ruta)) return `/api/paginas${ruta}`;
+  if (ruta === '/publicaciones') return '/api/paginas/publicaciones';
   const catalogo = ruta.match(/^\/cursos\/(coursera|udemy|edutin)$/);
   if (catalogo) return `/api/paginas/catalogo/${catalogo[1]}`;
   return null;
@@ -114,6 +115,7 @@ async function main() {
   const rutas = [...new Set([
     ...rutasDe(await leerSitemap('sitemap-cursos.xml')),
     ...rutasDe(await leerSitemap('sitemap-profesional.xml')),
+    ...rutasDe(await leerSitemap('sitemap-publicaciones.xml')),
     '/cursos/coursera', '/cursos/udemy', '/cursos/edutin',
   ])];
 

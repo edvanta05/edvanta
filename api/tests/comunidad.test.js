@@ -1,4 +1,6 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import express from 'express';
+import { crearRutasPublicas } from '../routes/paginas-publicas.js';
 import { diasDeRepaso } from '../lib/aula/perfil.js';
 import { sinDatosPersonales } from '../lib/aula/comunidad.js';
 import { pdfBytes, seedUser, startTestApp, uploadFile } from './helpers.js';
@@ -327,6 +329,35 @@ describe('salas de proyectos, de la idea a la publicación', () => {
     bien(await c('ana').patch(`/perfil/constancias/${mia.codigo}`, { enPerfil: true }));
     expect((await c('beto').patch(`/perfil/constancias/${mia.codigo}`, { enPerfil: true })).status).toBe(404);
     expect(bien(await c('beto').get(`/perfil/${gente.ana.id}`)).constancias).toHaveLength(1);
+  });
+
+  it('la publicación tiene su página para buscadores y su sitemap', async () => {
+    const plantilla = `<!DOCTYPE html><html><head><title>Edvanta</title><meta name="description" content="x" /><meta name="robots" content="index, follow" /><link rel="canonical" href="https://edvanta.test/" /><meta property="og:type" content="website" /></head><body><div id="root"></div></body></html>`;
+    const app = express();
+    app.use('/api', crearRutasPublicas({ db: t.db, sitio: 'https://edvanta.test', obtenerPlantilla: async () => plantilla }));
+    const server = await new Promise((r) => { const s = app.listen(0, '127.0.0.1', () => r(s)); });
+    const pide = async (ruta) => { const r = await fetch(`http://127.0.0.1:${server.address().port}/api${ruta}`, { redirect: 'manual' }); return { status: r.status, lugar: r.headers.get('location'), texto: await r.text() }; };
+    try {
+      const mapa = await pide('/sitemap-publicaciones.xml');
+      const rutas = [...mapa.texto.matchAll(/<loc>https:\/\/edvanta\.test([^<]+)</g)].map((m) => m[1]);
+      expect(rutas).toHaveLength(2);
+      expect(rutas[0]).toBe('/publicaciones');
+      const lista = await pide('/paginas/publicaciones');
+      expect(lista.texto).toContain(`href="${rutas[1]}"`);
+      const pag = await pide(`/paginas${rutas[1]}`);
+      expect(pag.status).toBe(200);
+      expect(pag.texto).toContain(`<link rel="canonical" href="https://edvanta.test${rutas[1]}"`);
+      expect(pag.texto).toContain('og:type" content="article"');
+      expect(pag.texto).toContain('Texto de Pregunta y objetivo');
+      expect(pag.texto).toContain('Revisión clínica: Docente Zapata');
+      expect(pag.texto).not.toContain('noindex');
+      const datos = [...pag.texto.matchAll(/ld\+json" data-prerender>(.+?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+      expect(datos[0]).toMatchObject({ '@type': 'Article', author: [{ name: 'Ana Zapata' }, { name: 'Beto Zapata' }] });
+      expect((await pide(`/paginas${rutas[1].toUpperCase().replace('/PUBLICACIONES', '/publicaciones')}`)).lugar).toBe(`https://edvanta.test${rutas[1]}`);
+      const nada = await pide('/paginas/publicaciones/no-existe');
+      expect(nada.status).toBe(404);
+      expect(nada.texto).toContain('noindex');
+    } finally { await new Promise((r) => server.close(r)); }
   });
 
   it('un proyecto sin publicar no se ve desde fuera', async () => {

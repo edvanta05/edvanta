@@ -27,7 +27,7 @@ import { fileURLToPath } from 'node:url';
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITIO = 'https://edvanta.co';
 const NS = 'http://www.sitemaps.org/schemas/sitemap/0.9';
-const SITEMAPS_DE_LA_API = new Set(['sitemap-cursos.xml', 'sitemap-profesional.xml']);
+const SITEMAPS_DE_LA_API = new Set(['sitemap-cursos.xml', 'sitemap-profesional.xml', 'sitemap-publicaciones.xml']);
 const UA = 'Mozilla/5.0 (compatible; edvanta-verificar-sitemaps/1.0; +https://edvanta.co)';
 
 const args = Object.fromEntries(process.argv.slice(2).map((a) => {

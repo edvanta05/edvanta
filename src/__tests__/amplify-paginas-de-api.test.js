@@ -23,6 +23,8 @@ describe('páginas de la API en el build de Amplify', () => {
     expect(endpointDe('/rutas/x')).toBe('/api/paginas/rutas/x');
     expect(endpointDe('/competencias/x')).toBe('/api/paginas/competencias/x');
     expect(endpointDe('/cursos/udemy')).toBe('/api/paginas/catalogo/udemy');
+    expect(endpointDe('/publicaciones')).toBe('/api/paginas/publicaciones');
+    expect(endpointDe('/publicaciones/x')).toBe('/api/paginas/publicaciones/x');
     expect(endpointDe('/articulos/x')).toBeNull();
     expect(endpointDe('/curso-de-bpm/inscripcion')).toBeNull();
   });
