@@ -93,9 +93,9 @@ export default {
         '3xl': '28px',
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        sans: ['Inter', 'Inter Fallback', 'system-ui', '-apple-system', 'sans-serif'],
         serif: ['Fraunces', 'Georgia', 'Cambria', 'serif'],
-        display: ['Manrope', 'Inter', 'system-ui', 'sans-serif'],
+        display: ['Manrope', 'Manrope Fallback', 'Inter', 'Inter Fallback', 'system-ui', 'sans-serif'],
       },
     },
   },

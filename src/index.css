@@ -2,6 +2,21 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ── Respaldo de Inter y Manrope con sus medidas (21-dic-2026) ─────────────
+   Las fuentes de Google llegan después del primer pintado (display=swap):
+   mientras tanto el texto sale con Arial. Arial es más angosta, y al llegar
+   Inter el texto se reacomodaba. En escritorio eso movía el inicio estático
+   (CLS de 0,48 en Lighthouse, «Web font loaded»). Estas caras ajustan Arial
+   a las medidas de Inter y de Manrope, medidas en Chrome con las fuentes que
+   sirve edvanta.co: ancho de una frase de 120 caracteres y ascenso/descenso.
+   Inter 400 = Arial × 1,072; Inter 700 = Arial Bold × 1,032;
+   Manrope 800 = Arial Bold × 1,027. Ascenso y descenso de cada fuente
+   (Inter 0,969/0,242; Manrope 1,066/0,300) divididos por ese factor. */
+@font-face { font-family: 'Inter Fallback'; src: local('Arial'), local('ArialMT'); font-weight: 100 550; size-adjust: 107.2%; ascent-override: 90.4%; descent-override: 22.6%; line-gap-override: 0%; }
+@font-face { font-family: 'Inter Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'); font-weight: 551 900; size-adjust: 103.2%; ascent-override: 93.9%; descent-override: 23.5%; line-gap-override: 0%; }
+@font-face { font-family: 'Manrope Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'); font-weight: 100 900; size-adjust: 102.7%; ascent-override: 103.8%; descent-override: 29.2%; line-gap-override: 0%; }
+
+
 /* ============================================================
  * Identidad Edvanta — una sola paleta para todo edvanta.co
  *
@@ -92,7 +107,7 @@
 .edvanta-theme h1,
 .edvanta-theme h2,
 .edvanta-theme h3 {
-  font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+  font-family: 'Manrope', 'Manrope Fallback', 'Inter', 'Inter Fallback', system-ui, sans-serif;
   letter-spacing: -0.02em;
 }
 
@@ -218,7 +233,7 @@
     background: linear-gradient(90deg, #8179C9 0%, #65A7C1 50%, #28A8AF 100%);
   }
   .edvanta h1, .edvanta h2, .edvanta h3 {
-    font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+    font-family: 'Manrope', 'Manrope Fallback', 'Inter', 'Inter Fallback', system-ui, sans-serif;
   }
 
   /* Texto largo escrito por nosotros (descripciones de curso, fichas).
@@ -311,7 +326,7 @@
 
 /* ─── App Feliz Sin Tiroides (HealthTech) ─────────────────── */
 .fst-app h1, .fst-app h2, .fst-app h3, .fst-app h4 {
-  font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+  font-family: 'Manrope', 'Manrope Fallback', 'Inter', 'Inter Fallback', system-ui, sans-serif;
 }
 
 .fst-field input:not([type='checkbox']):not([type='radio']):not([type='range']),
@@ -499,11 +514,11 @@
 .ed-prose > * + * { margin-top: 1.15em; }
 .ed-prose > :first-child, .ed-prose > :first-child > :first-child { margin-top: 0; }
 .ed-prose h2 {
-  font-family: Manrope, Inter, system-ui, sans-serif; font-weight: 800; letter-spacing: -0.022em;
+  font-family: Manrope, 'Manrope Fallback', Inter, 'Inter Fallback', system-ui, sans-serif; font-weight: 800; letter-spacing: -0.022em;
   color: #082E86; font-size: 1.6rem; line-height: 1.25; margin-top: 2.2em; padding-top: 0.2em; scroll-margin-top: 8.5rem;
 }
 .ed-prose h2::after { content: ''; display: block; width: 44px; height: 3px; margin-top: 0.55rem; border-radius: 3px; background: var(--ed-gradient-brand); }
-.ed-prose h3 { font-family: Manrope, Inter, system-ui, sans-serif; font-weight: 700; letter-spacing: -0.015em; color: #14233F; font-size: 1.2rem; margin-top: 1.8em; scroll-margin-top: 8.5rem; }
+.ed-prose h3 { font-family: Manrope, 'Manrope Fallback', Inter, 'Inter Fallback', system-ui, sans-serif; font-weight: 700; letter-spacing: -0.015em; color: #14233F; font-size: 1.2rem; margin-top: 1.8em; scroll-margin-top: 8.5rem; }
 .ed-prose a { color: #0F7480; font-weight: 600; text-decoration: underline; text-decoration-color: rgba(37, 167, 176, 0.4); text-underline-offset: 3px; }
 .ed-prose a:hover { color: #082E86; text-decoration-color: #082E86; }
 .ed-prose strong { color: #14233F; font-weight: 700; }
@@ -588,7 +603,7 @@ main[data-estatico] > nav[aria-label="Ruta de navegación"] {
   margin-bottom: 1rem;
 }
 main[data-estatico] h1 {
-  font-family: Manrope, Inter, system-ui, sans-serif;
+  font-family: Manrope, 'Manrope Fallback', Inter, 'Inter Fallback', system-ui, sans-serif;
   font-size: clamp(1.75rem, 4vw, 2.5rem);
   font-weight: 800;
   line-height: 1.15;
@@ -597,7 +612,7 @@ main[data-estatico] h1 {
   margin: 0 0 0.75rem;
 }
 main[data-estatico] h2 {
-  font-family: Manrope, Inter, system-ui, sans-serif;
+  font-family: Manrope, 'Manrope Fallback', Inter, 'Inter Fallback', system-ui, sans-serif;
   font-size: 1.375rem;
   font-weight: 700;
   color: #14233F;
