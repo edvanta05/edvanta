@@ -38,6 +38,8 @@ import { trackEvent } from '../../utils/analytics';
 import { BotonWhatsApp, enlaceWhatsApp, irAWhatsApp, prepararVentana } from './embudo';
 import { InsigniaDescuento } from './promo';
 import { esPortadaFinal, portadaChica } from '../../data/portadas';
+import { SIZES_DE_FILA, srcsetDe } from '../../data/imagenesResponsivas';
+import { cargarRecientes } from '../../lib/articulosRecientes';
 
 /* ── Datos ─────────────────────────────────────────────────── */
 
@@ -91,26 +93,11 @@ export function useArticulosRecientes(publico = 'profesionales', cantidad = 12) 
   const [lista, setLista] = useState([]);
   useEffect(() => {
     let vivo = true;
-    import('../../data/articulos')
-      .then(({ articulos }) => {
-        if (!vivo) return;
-        const deSalud = (a) => a.publico === 'pacientes' || a.marca === 'contigo' || a.marca === 'fst';
-        const delPublico = articulos.filter((a) => (publico === 'pacientes' ? deSalud(a) : !deSalud(a)));
-        // Por fecha de publicación: la de actualización la tienen casi
-        // todos el mismo día. Y a lo sumo dos con la misma portada, para
-        // que la fila no repita la misma imagen.
-        const recientes = [...delPublico].sort((x, y) => String(y.date || '').localeCompare(String(x.date || '')));
-        const usos = {};
-        const elegidos = [];
-        for (const a of recientes) {
-          const portada = portadaDeArticulo(a);
-          if ((usos[portada] || 0) >= 2) continue;
-          usos[portada] = (usos[portada] || 0) + 1;
-          elegidos.push(a);
-          if (elegidos.length >= cantidad) break;
-        }
-        setLista(elegidos);
-      })
+    // Las 12 tarjetas vienen de un JSON del build, no del índice completo
+    // de artículos (1,6 MB de JS). Regla de selección y respaldo en
+    // src/lib/articulosRecientes.js.
+    cargarRecientes(publico, cantidad)
+      .then((elegidos) => { if (vivo) setLista(elegidos); })
       .catch(() => {});
     return () => { vivo = false; };
   }, [publico, cantidad]);
@@ -162,13 +149,26 @@ export function FilaDeCatalogo({
   const medir = useCallback(() => {
     const el = pista.current;
     if (!el) return;
-    setPuede({ atras: el.scrollLeft > 4, adelante: el.scrollLeft < el.scrollWidth - el.clientWidth - 4 });
+    const atras = el.scrollLeft > 4;
+    const adelante = el.scrollLeft < el.scrollWidth - el.clientWidth - 4;
+    setPuede((p) => (p.atras === atras && p.adelante === adelante ? p : { atras, adelante }));
   }, []);
 
+  // Se mide cuando el navegador ya calculó el diseño (ResizeObserver), no
+  // justo después de pintar las tarjetas: leer scrollWidth ahí forzaba un
+  // recálculo de diseño de unos 50 ms en el celular (PageSpeed, 21-dic-2026).
   useEffect(() => {
-    medir();
+    const el = pista.current;
+    if (!el) return undefined;
+    if (typeof ResizeObserver === 'function') {
+      const ro = new ResizeObserver(() => medir());
+      ro.observe(el);
+      if (el.firstElementChild) ro.observe(el.firstElementChild);
+      return () => ro.disconnect();
+    }
+    const id = requestAnimationFrame(medir);
     window.addEventListener('resize', medir);
-    return () => window.removeEventListener('resize', medir);
+    return () => { cancelAnimationFrame(id); window.removeEventListener('resize', medir); };
   }, [medir, items?.length]);
 
   if (!items?.length) return null;
@@ -225,7 +225,7 @@ export function FilaDeCatalogo({
 
 /* ── Tarjetas ──────────────────────────────────────────────── */
 
-export function TarjetaCurso({ curso, nuevo = false, fila }) {
+export function TarjetaCurso({ curso, nuevo = false, fila, sizes = SIZES_DE_FILA.curso }) {
   const area = areaPorId(curso.area);
   const etiqueta = curso.etiqueta || area?.corto;
   return (
@@ -237,6 +237,8 @@ export function TarjetaCurso({ curso, nuevo = false, fila }) {
       <div className="relative aspect-[16/9] overflow-hidden bg-edvanta-soft">
         <img
           src={curso.portada}
+          srcSet={srcsetDe(curso.portada)}
+          sizes={srcsetDe(curso.portada) ? sizes : undefined}
           alt=""
           width="640"
           height="360"
@@ -377,7 +379,7 @@ export function TarjetaRuta({ ruta }) {
       onClick={() => trackEvent('catalogo_click', { fila: 'rutas', ruta: ruta.id })}
       className="group relative block aspect-[4/3] overflow-hidden rounded-[var(--ds-r-lg)] bg-edvanta-blue shadow-[var(--ds-sh-sm)] outline-none transition duration-300 hover:-translate-y-1 hover:shadow-[var(--ds-sh-md)] focus-visible:ring-2 focus-visible:ring-edvanta-teal"
     >
-      {ruta.portada && <img src={ruta.portada} alt="" width="800" height="600" loading="lazy" decoding="async" onError={ocultarSiFalla} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-[1.06]" />}
+      {ruta.portada && <img src={ruta.portada} srcSet={srcsetDe(ruta.portada)} sizes={srcsetDe(ruta.portada) ? SIZES_DE_FILA.ruta : undefined} alt="" width="800" height="600" loading="lazy" decoding="async" onError={ocultarSiFalla} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-[1.06]" />}
       <div className="absolute inset-0 bg-gradient-to-t from-[#031D5C]/92 via-[#031D5C]/35 to-transparent" aria-hidden="true" />
       <div className="absolute inset-x-0 bottom-0 p-5 text-white">
         {ruta.antetitulo && <p className="text-xs font-bold uppercase tracking-[.14em] text-edvanta-mint">{ruta.antetitulo}</p>}

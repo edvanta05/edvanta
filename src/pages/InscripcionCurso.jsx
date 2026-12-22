@@ -32,6 +32,9 @@ import { precioDelCertificado } from '../lib/misCursos';
 import { useInscripcion } from '../lib/useInscripcion';
 import { textoDeHoras } from '../lib/certificado/formato';
 import { COMPARATIVA_CAMINOS } from '../data/beneficiosCertificado';
+// Solo esta página usa estos estilos: salen del CSS que bloquea el primer
+// pintado de todo el sitio (rendimiento, 21-dic-2026).
+import '../styles/inscripcion.css';
 
 const imagen = (url) => (url && url.startsWith('/api') ? apiUrl(url) : url);
 const fecha = (iso) => new Date(iso).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', timeZone: 'America/Bogota' });

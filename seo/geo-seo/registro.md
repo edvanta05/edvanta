@@ -43,6 +43,11 @@ Lo usa el workflow `/edvanta-geo-seo`. Cada cambio se anota con su fecha, el hal
 | 2026-12-12 | Enlaces: 2 destinos rotos (`/contigo/ruta-oncologica/interes` en 61 artículos, `/guias/guia-ayunos`) y 21 enlaces que pasaban por una 301 | `0d4e000` | 119 archivos, 360 enlaces | Auditoría estática sobre 4.793 HTML: 0 rotos, 0 con redirección, 0 mal escritos. 6 redirecciones 301 nuevas en nginx |
 | 2026-12-12 | Botones: enlaces de la franja superior con 20 px de alto (bajo el mínimo de 24 px); botones de estudio con emojis y sin `type` | `e6a25b6` | todas las páginas (cabecera) y artículos | 0 botones o enlaces sin nombre en 10 plantillas revisadas en vivo |
 | 2026-12-12 | Enlazado: el HTML de `/cursos` no enlazaba ninguna ficha; 33 fichas sin ningún enlace interno | `142176f` | `/cursos` → 239 fichas → sus clases | En producción, `/cursos` enlaza las 239 fichas del sitemap |
+| 2026-12-21 | Amplify: 935 fichas de curso y perfiles salían con el título y el canonical del inicio (132 «alternativa», 15 «duplicada» en Search Console) | `adb0479` | `/curso-de-…`, `/curso-…/clase/…`, `/carreras/…`, `/rutas/…`, `/competencias/…` | 20 fichas al azar del sitemap con canonical propio en producción |
+| 2026-12-21 | Amplify: direcciones inexistentes respondían como copia indexable del inicio | `adb0479` | todas las rutas sin archivo | `/articulos/no-existe-xyz` con `noindex, follow` |
+| 2026-12-21 | Amplify: 273 direcciones antiguas y códigos de Edutin sin redirección | `8ab8cb3` | `/curso/<n>`, `/cursos/<slug>`, `/cursos-gratis/<código>`, perfiles renombrados | Las 15 URL de «Duplicada» y «Con redirección» de Search Console redirigen a la vigente |
+| 2026-12-21 | Sitemap índice sin fecha en cursos y profesional | `cb6813d` | 2 sitemaps | `sitemap-cursos` 2026-12-03 y `sitemap-profesional` 2026-11-10 en el índice |
+| 2026-12-21 | 300 fichas de `/salud` y `/medicamentos` de plantilla (60–110 palabras propias), en «Rastreada, sin indexar»; salen las 61 que la poda del 12-dic dejó (aprobado por Karla) | `e1937ce` | `/salud/*`, `/medicamentos/*` | `noindex,follow` en producción y 0 URL de esas carpetas en `sitemap-salud.xml`; IndexNow: 1.999 direcciones, HTTP 200 |
 
 ### Pendiente tras el 11-dic
 

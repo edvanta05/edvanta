@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { trackEvent } from '../utils/analytics';
+import { HERO_INICIO } from '../data/edvanta/heroInicio';
 
 /*
  * Héroe del inicio: la pieza elegida por la dirección de Edvanta el 13-nov-2026
@@ -21,10 +22,8 @@ import { trackEvent } from '../utils/analytics';
  *   texto y un botón de verdad.
  */
 
-const IMAGEN = '/img/hero/estudia-online-certifica.webp';
-const IMAGEN_900 = '/img/hero/estudia-online-certifica-900.webp';
-const ANCHO = 1672;
-const ALTO = 829;
+// Imagen, srcset y clases: src/data/edvanta/heroInicio.js. El inicio estático
+// del build trae la misma imagen en el HTML (elemento LCP, 21-dic-2026).
 
 /* Dónde está el botón «Explorar cursos» dentro de la imagen (píxeles 671–999
  * en x y 400–470 en y), en porcentajes y con margen para tocarlo fácil. */
@@ -44,17 +43,16 @@ export default function Hero() {
     <section id="inicio" className="hero-portada relative overflow-hidden bg-white pb-10 md:pb-14">
       <h1 className="sr-only">Estudia online y certifica tus conocimientos. Formación online para químicos farmacéuticos.</h1>
 
-      <div className="relative mx-auto max-w-[1672px] overflow-hidden min-[1700px]:rounded-b-[32px]">
+      <div className={HERO_INICIO.claseContenedor}>
         <img
-          src={IMAGEN}
-          srcSet={`${IMAGEN_900} 900w, ${IMAGEN} ${ANCHO}w`}
-          sizes="(max-width: 1672px) 100vw, 1672px"
-          width={ANCHO}
-          height={ALTO}
-          alt="Una química farmacéutica estudia en su portátil y un colega toma apuntes en una biblioteca luminosa."
+          src={HERO_INICIO.src}
+          srcSet={HERO_INICIO.srcSet}
+          sizes={HERO_INICIO.sizes}
+          width={HERO_INICIO.ancho}
+          height={HERO_INICIO.alto}
+          alt={HERO_INICIO.alt}
           fetchpriority="high"
-          decoding="async"
-          className="block h-auto w-full select-none"
+          className={HERO_INICIO.claseImagen}
           draggable="false"
         />
         <Link

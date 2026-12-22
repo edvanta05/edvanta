@@ -31,10 +31,15 @@
   font-family: var(--ds-font-body);
   box-shadow: var(--ds-sh-lg);
   transform: translateX(100%);
-  transition: transform var(--ds-dur-3) var(--ds-ease);
+  /* Cerrado: fuera del foco y del lector de pantalla en todos los
+     navegadores. visibility cambia cuando termina de salir, así que la
+     animación se conserva (accesibilidad, 21-dic-2026). */
+  visibility: hidden;
+  transition: transform var(--ds-dur-3) var(--ds-ease), visibility 0s linear var(--ds-dur-3);
 }
 
-.carrito.is-abierto { transform: translateX(0); }
+.carrito.is-abierto { transform: translateX(0); visibility: visible; transition: transform var(--ds-dur-3) var(--ds-ease), visibility 0s; }
+.carrito:focus { outline: none; }
 
 @media (min-width: 480px) {
   .carrito { top: 12px; right: 12px; height: calc(100% - 24px); border: 1px solid var(--ds-line); border-radius: var(--ds-r-xl); overflow: hidden; }

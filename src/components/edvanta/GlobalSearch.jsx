@@ -1,7 +1,19 @@
 import { useState, useEffect, useRef, useMemo, useCallback } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Search, X, ArrowUpRight, CornerDownLeft, Compass, GraduationCap, Route as RouteIcon, Wrench, FileText } from 'lucide-react';
-import { searchContent, orderedTypeGroups } from '../../lib/edvanta/search';
+
+/*
+ * El índice de búsqueda (lib/edvanta/search → contentGraph) trae el catálogo
+ * completo de artículos: unos 1,6 MB de JavaScript (212 KiB comprimidos).
+ * Antes se cargaba en todas las páginas con la cabecera, aunque nadie
+ * buscara (PageSpeed, 21-dic-2026). Ahora se pide al abrir el buscador, o
+ * antes, cuando el puntero pasa por la lupa o esta recibe el foco.
+ */
+let motorPedido = null;
+const pedirMotor = () => {
+  motorPedido ??= import('../../lib/edvanta/search').catch((e) => { motorPedido = null; throw e; });
+  return motorPedido;
+};
 
 const TYPE_ICON = { careerArea: Compass, course: GraduationCap, learningRoute: RouteIcon, tool: Wrench, article: FileText };
 const SUGGESTED = ['Validaciones', 'Aseguramiento de Calidad', 'Farmacovigilancia', 'Power BI', 'Asuntos Regulatorios', 'Hoja de vida'];
@@ -28,14 +40,26 @@ export default function GlobalSearch({ className = '' }) {
   const inputRef = useRef(null);
   const navigate = useNavigate();
   const debounced = useDebounced(q, 160);
+  const [motor, setMotor] = useState(null);
+  const [errorMotor, setErrorMotor] = useState(false);
+
+  useEffect(() => {
+    if (!open || motor) return undefined;
+    let vivo = true;
+    setErrorMotor(false);
+    pedirMotor()
+      .then((m) => { if (vivo) setMotor(m); })
+      .catch(() => { if (vivo) setErrorMotor(true); });
+    return () => { vivo = false; };
+  }, [open, motor]);
 
   const { groups, flat } = useMemo(() => {
-    if (!debounced.trim()) return { groups: [], flat: [] };
-    const res = searchContent(debounced, { limit: 24 });
-    const grouped = orderedTypeGroups(res.byType).map((g) => ({ ...g, items: g.items.slice(0, 5) }));
+    if (!debounced.trim() || !motor) return { groups: [], flat: [] };
+    const res = motor.searchContent(debounced, { limit: 24 });
+    const grouped = motor.orderedTypeGroups(res.byType).map((g) => ({ ...g, items: g.items.slice(0, 5) }));
     const flatList = grouped.flatMap((g) => g.items.map((x) => x.node));
     return { groups: grouped, flat: flatList, total: res.total };
-  }, [debounced]);
+  }, [debounced, motor]);
 
   // Índice de navegación: [ ...resultados, verTodos ]
   const seeAllIndex = flat.length;
@@ -100,7 +124,7 @@ export default function GlobalSearch({ className = '' }) {
     else if (e.key === 'Enter') {
       e.preventDefault();
       if (!hasQuery) return;
-      if (active === seeAllIndex || flat.length === 0) seeAll();
+      if (!motor || active === seeAllIndex || flat.length === 0) seeAll();
       else goToNode(flat[active]);
     }
   };
@@ -111,6 +135,8 @@ export default function GlobalSearch({ className = '' }) {
       <button
         type="button"
         onClick={() => setOpen(true)}
+        onPointerEnter={() => { pedirMotor().catch(() => {}); }}
+        onFocus={() => { pedirMotor().catch(() => {}); }}
         className={`inline-flex items-center gap-2 rounded-xl border border-edvanta-border bg-white px-3 text-sm text-edvanta-subtle transition hover:border-edvanta-blue/40 hover:text-edvanta-deep focus:outline-none focus-visible:ring-2 focus-visible:ring-edvanta-blue ${className}`}
         aria-label="Buscar en Edvanta"
       >
@@ -165,6 +191,17 @@ export default function GlobalSearch({ className = '' }) {
                       </button>
                     ))}
                   </div>
+                </div>
+              ) : !motor ? (
+                <div className="px-4 py-10 text-center" role="status">
+                  <p className="text-sm font-semibold text-edvanta-muted">
+                    {errorMotor ? 'No se pudo cargar el buscador. Revisa tu conexión e inténtalo de nuevo.' : 'Cargando el buscador…'}
+                  </p>
+                  {errorMotor && (
+                    <button type="button" onClick={() => { setErrorMotor(false); pedirMotor().then(setMotor).catch(() => setErrorMotor(true)); }} className="mt-3 text-sm font-bold text-edvanta-blue hover:underline">
+                      Reintentar
+                    </button>
+                  )}
                 </div>
               ) : flat.length === 0 ? (
                 <div className="px-4 py-10 text-center">
