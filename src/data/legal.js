@@ -18,6 +18,7 @@ export const legalDocs = {
       { h: '4. Pagos', p: 'Los pagos se procesan a través de Mercado Pago. Nosotros no almacenamos los datos de tu tarjeta; estos son gestionados directamente por la pasarela de pago bajo sus propias políticas de seguridad.' },
       { h: '5. Tus derechos', p: `Puedes solicitar acceso, corrección o eliminación de tus datos en cualquier momento escribiendo a ${EMAIL}.` },
       { h: '6. Conservación', p: 'Conservamos tus datos mientras exista una relación contigo o hasta que solicites su eliminación.' },
+      { h: '7. Medición y publicidad', p: 'Solo con tu permiso usamos Google Analytics para medir las visitas. En la página de la colección de guías que anunciamos en TikTok, y también solo con tu permiso, usamos el píxel de TikTok para saber si el anuncio funciona: TikTok recibe datos de la visita, como la dirección de la página, el tipo de dispositivo y el clic en comprar. No le enviamos tu nombre, tu correo ni información sobre tu salud. Si eliges «Solo necesarias», no se activa ninguno de los dos.' },
     ],
   },
   'tratamiento-de-datos': {

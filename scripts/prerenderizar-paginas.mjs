@@ -247,6 +247,20 @@ for (const [publico, u] of Object.entries(UNETE)) {
 }
 
 
+// Landing de TikTok Ads (/coleccion): sin índice ni sitemap. Lleva el texto
+// escrito para que la revisión del anuncio la lea sin ejecutar JavaScript.
+{
+  const { COLECCION, GRUPOS, GUIAS, INCLUYE, LIMITE, META_COLECCION, PREGUNTAS } = await importar('src/data/coleccion.js');
+  escribir('coleccion.html', pagina({
+    titulo: META_COLECCION.titulo,
+    descripcion: META_COLECCION.descripcion,
+    canonical: `${SITIO}/coleccion`,
+    imagen: `${SITIO}${META_COLECCION.imagen}`,
+    robots: 'noindex,follow',
+    cuerpo: `<main><h1>Tu tiroides, explicada por una química farmacéutica que vive sin la suya</h1><p>${esc(COLECCION.nombre)}: 11 guías digitales. Precio: ${esc(COLECCION.precio)} ${esc(COLECCION.moneda)}, un solo pago. ${COLECCION.garantiaDias} días de garantía.</p><p><a href="${esc(COLECCION.pago)}">Comprar en Hotmart</a></p>${GRUPOS.map((g) => `<h2>${esc(g.titulo)}</h2><ul>${g.guias.map((k) => `<li>${esc(GUIAS[k].titulo)}: ${esc(GUIAS[k].texto)}</li>`).join('')}</ul>`).join('')}<h2>Qué incluye</h2><ul>${INCLUYE.map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p>${esc(LIMITE)}</p><h2>Antes de comprar</h2>${PREGUNTAS.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}<p>Edvanta S.A.S., NIT 902.120.527-6, Medellín, Colombia. <a href="/privacidad">Privacidad</a> · <a href="/terminos">Términos</a> · <a href="/reembolsos">Reembolsos</a></p></main>`,
+  }));
+}
+
 // La vitrina de guías (/ofertas): con la oferta vigente en el título mientras dure.
 {
   const { PROMOCION, promoActiva } = await importar('src/data/promocion.js');

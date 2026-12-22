@@ -135,6 +135,8 @@ Windows note: use `npm.cmd` if PowerShell blocks `npm.ps1`.
 | `src/pages/contigo/*` | Contigo public pages, Mi cuidado, interest, plans, network and placeholders |
 | `src/components/contigo/ContigoPieces.jsx` | Contigo cards, status chips and illustrative Mi cuidado visual |
 | `src/styles/contigo.css` | Contigo visual tokens and route-card image crops |
+| `src/pages/ColeccionLanding.jsx` + `src/data/coleccion.js` | `/coleccion`: TikTok Ads landing for the thyroid collection (Hotmart, noindex) |
+| `src/lib/tiktokPixel.js` + `src/config/anuncios.js` | TikTok pixel: only on `/coleccion`, only with consent. Setup in `docs/anuncios/tiktok-coleccion.md` |
 | `src/data/atenfarma.js` | AtenFarmaClinic content |
 | `api/server.js` | Express app and health endpoints |
 | `api/lib/catalog.js` | Server-side product prices; source of truth for checkout |
@@ -299,6 +301,7 @@ Product IDs are cross-system keys. Do not change a product `id` unless you also 
 Frontend build-time:
 
 - `VITE_API_URL`: optional. Prefer empty in Coolify so frontend uses `/api` relative.
+- `VITE_TIKTOK_PIXEL_ID`: optional. TikTok pixel ID for `/coleccion`; empty = no TikTok code loads.
 - `VITE_FST_APP_REAL_DATA_ENABLED`: `true` enables real-data mode for the FST App (default `false`).
 
 Backend runtime:

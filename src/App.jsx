@@ -19,6 +19,7 @@ const AdminEdvantaContent = lazy(() => import('./pages/AdminEdvantaContent'));
 const AdminDesign = lazy(() => import('./pages/AdminDesign'));
 const AdminAuditoriaDiseno = lazy(() => import('./pages/AdminAuditoriaDiseno'));
 const GuiaVenta = lazy(() => import('./pages/GuiaVenta'));
+const ColeccionLanding = lazy(() => import('./pages/ColeccionLanding'));
 const EncuestaArea = lazy(() => import('./pages/EncuestaArea'));
 const Unete = lazy(() => import('./pages/Unete'));
 const Ofertas = lazy(() => import('./pages/Ofertas'));
@@ -154,6 +155,7 @@ import PaymentStatus from './components/PaymentStatus';
 import AnalyticsConsent from './components/AnalyticsConsent';
 import AcademiaLinkModal from './components/AcademiaLinkModal';
 import { DIRECCIONES_ANTIGUAS } from './data/edvanta/direcciones';
+import { esLandingDeAnuncio } from './config/anuncios';
 
 /** Lleva a la dirección nueva conservando la consulta (?utm_source=…). */
 function RedirigeA({ to }) {
@@ -168,6 +170,8 @@ function RedirigeA({ to }) {
 function StoreGlobals() {
   const { pathname } = useLocation();
   if (pathname === '/aula' || pathname.startsWith('/aula/') || pathname === '/br' || pathname.startsWith('/br/')) return null;
+  // La landing de anuncios vende en Hotmart: el carrito sobra y distrae.
+  if (esLandingDeAnuncio(pathname)) return null;
   return (
     <>
       <CartDrawer />
@@ -455,6 +459,8 @@ export default function App() {
             dentro del sitio. */}
         <Route path="/curso/:id" element={<FichaDeCurso modo="propio" />} />
         <Route path="/guia/:slug" element={<GuiaVenta />} />
+        {/* Landing de TikTok Ads para la colección de tiroides. */}
+        <Route path="/coleccion" element={<ColeccionLanding />} />
         <Route path="/encuesta/:area" element={<EncuestaArea />} />
         <Route path="/unete/:publico" element={<Unete />} />
         <Route path="/ofertas" element={<Ofertas />} />

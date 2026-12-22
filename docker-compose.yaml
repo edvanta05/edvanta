@@ -9,6 +9,7 @@ services:
         VITE_FST_APP_REAL_DATA_ENABLED: "${VITE_FST_APP_REAL_DATA_ENABLED:-false}"
         VITE_SUPABASE_URL: "${VITE_SUPABASE_URL:-}"
         VITE_SUPABASE_ANON_KEY: "${VITE_SUPABASE_ANON_KEY:-}"
+        VITE_TIKTOK_PIXEL_ID: "${VITE_TIKTOK_PIXEL_ID:-}"
     restart: unless-stopped
     expose:
       - "80"
