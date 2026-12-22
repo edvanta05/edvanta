@@ -257,7 +257,7 @@ export default {
     conclusion: 'La segunda solicitud cabe en una página y contesta antes de que pregunten. El requisito exacto lo define cada asegurador y la norma vigente; se verifica antes de enviar.',
   },
   practica: {
-    titulo: 'Ahora, sin ayuda: Deisy',
+    titulo: 'la carpeta de Deisy',
     objetivo: [1, 2, 3, 4],
     enunciado: 'Deisy tiene 35 años, 58 kilos y Crohn moderado que recae con cada reducción de prednisona. Le formulan infliximab de 5 mg/kg y azatioprina de 100 mg. Trae: IGRA negativa de esta semana, radiografía normal, antígeno de superficie negativo, anticuerpo contra el centro del virus B positivo, TPMT normal y hemograma normal. No toma alopurinol. Trabaja cuidando a su mamá, que tose desde hace un mes. La autorización cubre una dosis.',
     preguntas: [
