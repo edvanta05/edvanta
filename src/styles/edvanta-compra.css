@@ -178,3 +178,4 @@
   .pg .q-mp{display:grid;grid-template-columns:auto 1fr;gap:0 12px;justify-items:start}
   .pg .q-mp .mk{grid-row:1/3}
 }
+.pg .q-un1 .q-sello{margin:24px 0}
