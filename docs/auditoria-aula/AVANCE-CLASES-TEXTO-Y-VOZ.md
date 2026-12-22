@@ -35,6 +35,7 @@ Catálogo: 1.714 clases en 63 cursos. Con el formato nuevo: 6. En este curso fal
 3. `node scripts/generar-audio-clases.mjs <paquete> --guion` (leer cómo suena) y luego sin opciones (gasta caracteres de ElevenLabs).
 4. `node scripts/generar-migracion-experiencias.mjs <paquete>`: agrega el audio que siga vigente. Una migración aplicada no se edita; la siguiente es ≥ 208.
 5. `node scripts/vista-previa-clase.mjs <paquete> <número> <salida.html>`
+6. Publicar: el sitio guarda cada clase al compilar y suele adelantarse a la migración de la API. Cuando `api.edvanta.co/api/clase-publica/…` ya entregue la clase nueva, relanzar «Desplegar en Amplify» (Actions → Run workflow) y revisar la página.
 
 Los MP3 de esta tanda van en `public/audio/clases/` (unos 4 MB por clase). El catálogo completo no cabe en el repositorio: antes de seguir hay que llevarlos al almacenamiento del aula.
 
