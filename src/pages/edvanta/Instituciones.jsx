@@ -2,8 +2,9 @@
  * ============================================================
  *  Instituciones.jsx — /instituciones
  *
- *  Un catálogo para equipos: el héroe, y enseguida lo que se ofrece
- *  (paquetes y cursos por área, para cohortes en el aula). Los
+ *  Un catálogo para equipos (diseño de diciembre de 2026): el héroe,
+ *  los paquetes en un selector con foto, los sectores y los cursos por
+ *  área, para cohortes en el aula. Los
  *  servicios —áreas de capacitación, a quién acompañamos, modalidades,
  *  cómo se solicita, marketing y preguntas— quedan en botones que
  *  abren su contenido. Al final, la solicitud de propuesta, que hace
@@ -12,18 +13,20 @@
  */
 
 import { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import {
-  ArrowRight, BarChart3, BookOpen, Building2, CheckCircle2, ClipboardList, Factory, FileSignature,
+  ArrowRight, BarChart3, BookOpen, Building, Building2, CheckCircle2, ClipboardList, Factory, FileSignature,
   FlaskConical, HeartPulse, HelpCircle, Hospital, Layers, Megaphone, MessagesSquare, MonitorPlay, Pill,
-  Rocket, ShieldCheck, Sparkles, Truck, Users,
+  Rocket, ShieldCheck, Sparkles, Store, Truck, Users,
 } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
-  Breadcrumb, Btn, Card, Faq, SectionHeading, Steps,
+  Btn, Card, Faq, SectionHeading, Steps,
 } from '../../components/edvanta/ui';
-import { HeroCorporativo } from '../../components/edvanta/heroes';
+import {
+  Boton, CajaFormulario, Foto, HeroeFoto, Titulo,
+} from '../../components/edvanta/instituciones';
 import {
   FilaCargando, FilaDeCatalogo, ServiciosPlegados, TarjetaCurso, useCursosConPortada,
 } from '../../components/edvanta/catalogo';
@@ -61,33 +64,91 @@ const ICONOS_PROCESO = [MessagesSquare, ClipboardList, FileSignature, Rocket];
 
 const WHATSAPP = waLink('Hola, equipo Edvanta. Quiero conversar sobre una propuesta de capacitación para mi organización.');
 
-/** Un paquete en la fila: la foto con su nombre, para qué sirve y dos acciones. */
-function TarjetaPaquete({ paquete, onCotizar }) {
-  return (
-    <article id={paquete.slug} className="group ds-card ds-card--interactive flex h-full scroll-mt-28 flex-col overflow-hidden">
-      <Link to={paqueteTo(paquete.slug)} className="relative block aspect-[16/10] overflow-hidden bg-edvanta-bg outline-none focus-visible:ring-2 focus-visible:ring-edvanta-teal">
-        <img
-          src={paquete.imagen}
-          alt={paquete.imagenAlt}
-          width="1000"
-          height="625"
-          loading="lazy"
-          decoding="async"
-          className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.05]"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#031D5C]/80 via-[#031D5C]/10 to-transparent" aria-hidden="true" />
+/**
+ * Cómo se presenta cada paquete en el selector: rótulo, frase corta y
+ * foto. El detalle completo vive en /instituciones/paquetes/:slug.
+ */
+const VITRINA = {
+  'equipo-que-cuida': {
+    para: 'Talento humano',
+    frase: 'Actualiza a un equipo en servicio farmacéutico, calidad, regulatorio o farmacoterapia.',
+    foto: { foto: 'equipo-que-cuida', ancho: 935, alto: 815, alt: 'Tres profesionales de farmacia conversan en el vestíbulo de una institución de salud' },
+  },
+  'ruta-contigo': {
+    para: 'Pacientes',
+    frase: 'Acompaña con educación a los pacientes de una condición sin recargar al equipo asistencial.',
+    foto: { foto: 'ruta-contigo', ancho: 935, alto: 815, alt: 'Una profesional de la salud conversa con una paciente en un sofá' },
+  },
+  'biblioteca-contigo': {
+    para: 'Acceso institucional',
+    frase: 'Acceso ordenado a cursos y guías de Edvanta, sin comprar uno por uno.',
+    foto: { foto: 'biblioteca-institucional', alt: 'Un hombre toma un libro de una biblioteca' },
+  },
+  'comunicacion-con-evidencia': {
+    para: 'Comunicación',
+    frase: 'Materiales educativos y comerciales apoyados en referencias verificables.',
+    foto: { foto: 'comunicacion-y-estrategia', alt: 'Una consultora y un médico revisan materiales de comunicación en una mesa' },
+  },
+};
 
-        <h3 className="absolute inset-x-4 bottom-3 font-display text-xl font-extrabold leading-tight text-white">{paquete.nombre}</h3>
-      </Link>
-      <div className="flex flex-1 flex-col p-4">
-        {paquete.lema && <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">{paquete.lema}</p>}
-        <p className="mt-1 line-clamp-3 text-sm leading-6 text-edvanta-muted">{paquete.necesidad}</p>
-        <div className="mt-auto flex flex-wrap gap-2 pt-4">
-          <Btn to={paqueteTo(paquete.slug)} variant="secondary" size="sm" aria-label={`Conocer el paquete ${paquete.nombre}`}>Conocer</Btn>
-          <Btn onClick={() => onCotizar(paquete.slug)} size="sm" iconRight={ArrowRight} aria-label={`Cotizar ${paquete.nombre}`}>Cotizar</Btn>
+const SECTORES = [
+  { icono: Factory, nombre: 'Laboratorios y fabricantes', desc: 'Desarrollo, producción, calidad y regulatorio' },
+  { icono: Truck, nombre: 'Distribución y operación', desc: 'Almacenamiento, cadena de frío y trazabilidad' },
+  { icono: Pill, nombre: 'Farmacias y droguerías', desc: 'Regentes, auxiliares y servicio farmacéutico' },
+  { icono: Hospital, nombre: 'Hospitales, clínicas e IPS', desc: 'Farmacia hospitalaria, clínica y seguridad' },
+];
+
+/**
+ * Los paquetes: la lista a un lado y la foto del elegido al otro. En el
+ * celular la foto se abre debajo de su nombre. Un enlace como
+ * /instituciones#ruta-contigo llega con ese paquete ya abierto.
+ */
+function SelectorDePaquetes({ paquetes, onCotizar }) {
+  const { hash } = useLocation();
+  const [abierto, setAbierto] = useState(paquetes[0].slug);
+  useEffect(() => {
+    const pedido = decodeURIComponent(hash.replace(/^#/, ''));
+    if (VITRINA[pedido]) setAbierto(pedido);
+  }, [hash]);
+  return (
+    <section className="s2 ix dk in-paq" id="oferta">
+      <div className="wrap">
+        <div className="s2h">
+          <span id="paquetes" className="in-anc" aria-hidden="true" />
+          <h2>Paquetes para tu institución</h2>
+          <p>Formación de equipos y servicios complementarios.</p>
         </div>
+        <ol>
+          {paquetes.map((p) => {
+            const { para, frase, foto } = VITRINA[p.slug];
+            const activo = p.slug === abierto;
+            return (
+              <li key={p.slug} id={p.slug} className="in-anc">
+                <button
+                  type="button"
+                  className={activo ? 'on' : undefined}
+                  aria-expanded={activo}
+                  aria-controls={`paquete-${p.slug}`}
+                  onClick={() => setAbierto(p.slug)}
+                >
+                  <b>{p.nombre}</b><small>{para}</small>
+                </button>
+                <article id={`paquete-${p.slug}`} aria-label={p.nombre} className={activo ? 'on' : undefined}>
+                  <Foto {...foto} sizes="(max-width: 760px) 90vw, 610px" />
+                  <div>
+                    <p>{frase}</p>
+                    <div className="in-dos">
+                      <Boton to={paqueteTo(p.slug)} tono="w" aria-label={`Conocer el paquete ${p.nombre}`}>Conocer el paquete</Boton>
+                      <button type="button" className="in-cot" onClick={() => onCotizar(p.slug)} aria-label={`Cotizar ${p.nombre}`}>Cotizar</button>
+                    </div>
+                  </div>
+                </article>
+              </li>
+            );
+          })}
+        </ol>
       </div>
-    </article>
+    </section>
   );
 }
 
@@ -283,44 +344,43 @@ export default function Instituciones() {
     <div className="min-h-screen bg-white">
       <SiteHeader />
       <main>
-        <HeroCorporativo
-          breadcrumb={<Breadcrumb items={[{ label: 'Inicio', to: '/' }, { label: 'Capacitación para empresas e instituciones' }]} className="mb-8" />}
-          eyebrow="Edvanta para organizaciones"
-          title="Capacitación farmacéutica para empresas e instituciones"
-          highlight="empresas e instituciones"
-          lead="Diseñamos propuestas de formación para fortalecer las competencias de tus equipos, desde la atención y el uso seguro de medicamentos hasta el desarrollo, la producción y la calidad farmacéutica."
-          image="/img/publicos/instituciones.webp"
-          imageAlt="Presentación de resultados de formación ante el equipo directivo de una institución"
-          services={PAQUETES.map((p) => ({
-            icon: p.destacado ? Users : Building2,
-            label: p.nombre,
-            to: paqueteTo(p.slug),
-          }))}
-          sectors={[
-            { icon: Factory, label: 'Laboratorios y fabricantes', desc: 'Desarrollo, producción, calidad y regulatorio' },
-            { icon: Truck, label: 'Distribución y operación', desc: 'Almacenamiento, cadena de frío y trazabilidad' },
-            { icon: Pill, label: 'Farmacias y droguerías', desc: 'Regentes, auxiliares y servicio farmacéutico' },
-            { icon: Hospital, label: 'Hospitales, clínicas e IPS', desc: 'Farmacia hospitalaria, clínica y seguridad' },
-          ]}
-          actions={(
-            <>
-              <Btn href="#solicitar-propuesta" size="lg" iconRight={ArrowRight}>Solicitar propuesta</Btn>
-              <Btn href="#oferta" variant="secondary" size="lg" icon={Layers}>Ver la oferta</Btn>
-            </>
-          )}
-        />
-
-        {/* Lo que se ofrece, primero */}
-        <div id="oferta" className="scroll-mt-28 border-t border-edvanta-border bg-white pt-4">
-          <FilaDeCatalogo
-            id="paquetes"
-            titulo="Paquetes para tu institución"
-            subtitulo="Formación de equipos y servicios complementarios"
-            icono="LibraryBig"
-            tono="teal"
-            items={paquetes}
-            render={(p) => <TarjetaPaquete paquete={p} onCotizar={solicitar} />}
+        <div className="pg">
+          <HeroeFoto
+            migas={[{ label: 'Inicio', to: '/' }, { label: 'Instituciones' }]}
+            foto="acuerdo-de-capacitacion"
+            alt="Dos mujeres y un hombre cierran un acuerdo en la sala de reuniones de una institución"
+            icono={Building}
+            etiqueta="Edvanta para organizaciones"
+            titulo={<>Capacitación farmacéutica para <em>empresas e instituciones</em></>}
+            talla="md"
+            lead="Diseñamos propuestas de formación para fortalecer las competencias de tus equipos, desde la atención y el uso seguro de medicamentos hasta la producción y la calidad."
+            acciones={(
+              <>
+                <Boton href="#solicitar-propuesta">Solicitar propuesta</Boton>
+                <Boton href="#oferta" tono="s">Ver la oferta</Boton>
+              </>
+            )}
+            puntos={[
+              { icono: Factory, texto: 'Laboratorios' },
+              { icono: Truck, texto: 'Distribución' },
+              { icono: Store, texto: 'Droguerías' },
+              { icono: Hospital, texto: 'Clínicas e IPS' },
+            ]}
           />
+          <SelectorDePaquetes paquetes={paquetes} onCotizar={solicitar} />
+          <section className="bn" aria-label="Sectores que acompañamos">
+            <div className="wrap">
+              <ul>
+                {SECTORES.map(({ icono: Icono, nombre, desc }) => (
+                  <li key={nombre}><Icono className="i" aria-hidden="true" /><div><b>{nombre}</b><span>{desc}</span></div></li>
+                ))}
+              </ul>
+            </div>
+          </section>
+        </div>
+
+        {/* Los cursos que ya están en el aula, para cohortes */}
+        <div className="in-cat bg-white pt-6">
           {cargando ? <FilaCargando /> : (
             <>
               <FilaDeCatalogo
@@ -348,50 +408,46 @@ export default function Instituciones() {
           )}
         </div>
 
+        <div className="in-cat in-pieza">
         <ServiciosPlegados
           id="servicios"
           eyebrow="Servicios"
           titulo="Todo lo que hacemos por tu institución"
           desc="Ábrelos cuando los necesites."
           servicios={servicios}
-          anclas={{ catalogo: 'areas' }}
+          anclas={{ catalogo: 'areas', areas: 'areas' }}
           listo={!cargando}
         />
+        </div>
 
-        <section id="solicitar-propuesta" ref={formulario} className="ds-surface-glow scroll-mt-28">
-          <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
-            <div className="grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,0.78fr)_minmax(0,1.22fr)]">
-              <div>
-                <SectionHeading
-                  eyebrow="Encuesta para tu institución"
-                  title="Cuéntanos qué necesita tu equipo"
-                  desc="Áreas, perfiles y modalidad. Con esto preparamos la primera conversación y una propuesta escrita. No necesitamos información de pacientes."
-                />
-                {elegido && (
-                  <p className="mt-6 rounded-2xl bg-edvanta-light/60 px-5 py-4 text-sm leading-6 text-edvanta-deep">
-                    Elegiste <strong>{elegido.nombre}</strong>: {elegido.lema.toLowerCase()}. Puedes cambiarlo o agregar áreas en el formulario.
-                  </p>
-                )}
-                <ul className="mt-6 space-y-3 text-sm leading-6 text-edvanta-muted">
-                  <li className="flex gap-2.5"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-edvanta-tealdark" aria-hidden="true" />Puedes solicitar varias áreas y perfiles en una sola propuesta.</li>
-                  <li className="flex gap-2.5"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-edvanta-tealdark" aria-hidden="true" />No publicamos precios ni duración hasta conocer el alcance.</li>
-                  <li className="flex gap-2.5"><CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-edvanta-tealdark" aria-hidden="true" />Si falta algún dato, lo resolvemos en la conversación.</li>
-                </ul>
-                <p className="mt-6 text-sm leading-6 text-edvanta-muted">
-                  ¿Prefieres conversar primero?{' '}
-                  <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="font-semibold text-edvanta-blue underline">
-                    Escríbenos por WhatsApp
-                  </a>.
+        <section id="solicitar-propuesta" ref={formulario} className="in-sec in-sec--teal">
+          <div className="in-wrap in-dcol">
+            <div>
+              <Titulo desc="Áreas, perfiles y modalidad. Con esto preparamos la primera conversación y una propuesta escrita. No necesitamos información de pacientes.">
+                Cuéntanos qué necesita tu equipo
+              </Titulo>
+              {elegido && (
+                <p className="in-nota" role="status">
+                  Elegiste <strong>{elegido.nombre}</strong>: {elegido.lema.toLowerCase()}. Puedes cambiarlo o agregar áreas en el formulario.
                 </p>
-              </div>
-              <Card>
-                <FormularioCapacitacion
-                  key={paquete || 'sin-paquete'}
-                  paqueteInicial={paquete || null}
-                  boton="Solicitar propuesta"
-                />
-              </Card>
+              )}
+              <ul className="in-lista">
+                <li><CheckCircle2 aria-hidden="true" />Puedes solicitar varias áreas y perfiles en una sola propuesta.</li>
+                <li><CheckCircle2 aria-hidden="true" />No publicamos precios ni duración hasta conocer el alcance.</li>
+                <li><CheckCircle2 aria-hidden="true" />Si falta algún dato, lo resolvemos en la conversación.</li>
+              </ul>
+              <p className="in-nota">
+                ¿Prefieres conversar primero?{' '}
+                <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="in-enl">Escríbenos por WhatsApp</a>.
+              </p>
             </div>
+            <CajaFormulario>
+              <FormularioCapacitacion
+                key={paquete || 'sin-paquete'}
+                paqueteInicial={paquete || null}
+                boton="Solicitar propuesta"
+              />
+            </CajaFormulario>
           </div>
         </section>
       </main>

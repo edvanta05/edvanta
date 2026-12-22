@@ -52,11 +52,13 @@ export const SOBRE_EDVANTA = {
 export const CONTACTO = {
   titulo: 'Hablemos',
   intro: 'Escríbenos por el canal que prefieras. Si tu pregunta es sobre tu salud o tu tratamiento, consúltala con tu médico o farmacéutico tratante: por aquí no damos indicaciones clínicas.',
+  // `t` es la frase completa: la leen los buscadores y los lectores de
+  // pantalla. `rotulo`, `corto` y `d` son lo que se ve en la página.
   atajos: [
-    { t: 'Quiero una propuesta para mi institución', to: '/instituciones#solicitar-propuesta' },
-    { t: 'Me interesa el curso en vivo para auxiliares y regentes', to: '/curso-de-operacion-segura-del-servicio-farmaceutico#registro' },
-    { t: 'No puedo entrar al aula virtual', to: '/diagnostico' },
-    { t: 'Política de reembolsos de los kits', to: '/reembolsos' },
+    { t: 'Quiero una propuesta para mi institución', to: '/instituciones#solicitar-propuesta', rotulo: 'Instituciones', d: 'Cuéntanos qué necesita tu equipo.' },
+    { t: 'Me interesa el curso en vivo para auxiliares y regentes', to: '/curso-de-operacion-segura-del-servicio-farmaceutico#registro', rotulo: 'Auxiliares y regentes', corto: 'Me interesa el curso en vivo', d: 'Operación segura del servicio farmacéutico.' },
+    { t: 'No puedo entrar al aula virtual', to: '/diagnostico', rotulo: 'Aula virtual', corto: 'No puedo entrar al aula', d: 'Revisa tu acceso y mira qué está fallando.' },
+    { t: 'Política de reembolsos de los kits', to: '/reembolsos', rotulo: 'Compras', d: 'Condiciones y cómo pedirlo.' },
   ],
 };
 

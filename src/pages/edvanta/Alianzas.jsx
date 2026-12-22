@@ -1,6 +1,6 @@
 /**
  * ============================================================
- *  Alianzas.jsx — /alianzas
+ *  Alianzas.jsx — /alianzas (diseño de diciembre de 2026)
  *
  *  Para facultades, semilleros, oficinas de egresados, colegios
  *  profesionales y fundaciones de pacientes: qué ofrece Edvanta hoy y
@@ -15,14 +15,20 @@
 
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, BookOpen, GraduationCap, Mail, MessageCircle, Users } from 'lucide-react';
+import {
+  BookOpen, BriefcaseBusiness, Check, GraduationCap, Handshake, Newspaper, NotebookText, Users,
+} from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
-import { Breadcrumb, Btn, Section, SectionHeading } from '../../components/edvanta/ui';
-import { HeroCientifico } from '../../components/edvanta/heroes';
+import {
+  Boton, Flecha, HeroeFoto, Tarjetas, Titulo,
+} from '../../components/edvanta/instituciones';
 import { EDVANTA_EMAIL, EDVANTA_WHATSAPP_URL, waLink } from '../../config/links';
 import { updatePageSeo } from '../../utils/seo';
 import { ALIANZAS } from '../../data/edvanta/paginasInstitucionales';
+
+const PROPONER = `mailto:${EDVANTA_EMAIL}?subject=${encodeURIComponent('Alianza con Edvanta')}`;
+const ICONOS_DISPONIBLE = [GraduationCap, BookOpen, Newspaper, NotebookText, BriefcaseBusiness];
 
 export default function Alianzas() {
   useEffect(() => updatePageSeo({
@@ -31,82 +37,93 @@ export default function Alianzas() {
     canonical: 'https://edvanta.co/alianzas',
   }), []);
 
-  const asunto = encodeURIComponent('Alianza con Edvanta');
-
   return (
     <div className="min-h-screen bg-white">
       <SiteHeader />
       <main>
-        <HeroCientifico
-          breadcrumb={<Breadcrumb items={[{ label: 'Inicio', to: '/' }, { label: 'Sobre Edvanta', to: '/sobre-edvanta' }, { label: 'Alianzas' }]} className="mb-8" />}
-          eyebrow="Alianzas"
-          title={ALIANZAS.titulo}
-          highlight="académicas y gremiales"
-          lead={ALIANZAS.lead}
-          image="/img/publicos/profesionales.webp"
-          imageAlt="Equipo de salud revisando juntos un caso en una tableta"
-          badges={[
-            { icon: GraduationCap, label: 'Facultades' },
-            { icon: Users, label: 'Gremios' },
-            { icon: BookOpen, label: 'Cursos gratuitos' },
-          ]}
-          actions={(
-            <>
-              <Btn href={`mailto:${EDVANTA_EMAIL}?subject=${asunto}`} size="lg" icon={Mail}>Proponer una alianza</Btn>
-              <Btn href="#disponible" variant="secondary" size="lg">Ver qué ofrecemos</Btn>
-            </>
-          )}
-        />
+        <div className="pg">
+          <HeroeFoto
+            migas={[{ label: 'Inicio', to: '/' }, { label: 'Sobre Edvanta', to: '/sobre-edvanta' }, { label: 'Alianzas' }]}
+            angosto
+            foto="alianza-academica"
+            alt="Un directivo y una profesional de la salud conversan en el claustro de una universidad"
+            icono={Handshake}
+            etiqueta="Alianzas"
+            titulo={<>Alianzas académicas <em>y gremiales</em></>}
+            lead={ALIANZAS.lead}
+            acciones={(
+              <>
+                <Boton href={PROPONER}>Proponer una alianza</Boton>
+                <Boton href="#formas" tono="s">Ver qué ofrecemos</Boton>
+              </>
+            )}
+            puntos={[
+              { icono: GraduationCap, texto: 'Facultades' },
+              { icono: Users, texto: 'Gremios' },
+              { icono: BookOpen, texto: 'Cursos gratuitos' },
+            ]}
+          />
 
-        <Section tone="white">
-          <SectionHeading eyebrow="Para quién" title="Organizaciones que forman o acompañan" />
-          <ul className="mt-8 grid max-w-4xl gap-3 sm:grid-cols-2">
-            {ALIANZAS.paraQuien.map((p) => (
-              <li key={p} className="flex gap-3 text-[15px] leading-7 text-edvanta-muted">
-                <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-edvanta-teal" aria-hidden="true" />{p}
-              </li>
-            ))}
-          </ul>
-        </Section>
-
-        <Section tone="lavender" bordered id="disponible">
-          <SectionHeading eyebrow="Disponible hoy" title="Lo que su comunidad puede usar desde ya" />
-          <div className="mt-10 grid gap-4 md:grid-cols-2">
-            {ALIANZAS.disponible.map((r) => (
-              <Link key={r.to} to={r.to} className="group ds-card ds-card--interactive bg-white p-5">
-                <span className="block font-bold text-edvanta-deep group-hover:text-edvanta-blue">{r.titulo}</span>
-                <span className="mt-1 block text-sm leading-6 text-edvanta-muted">{r.desc}</span>
-              </Link>
-            ))}
-          </div>
-        </Section>
-
-        <Section tone="white">
-          <SectionHeading eyebrow="Formas de colaborar" title="Lo que podemos construir juntos" />
-          <ol className="mt-10 grid gap-x-12 gap-y-8 md:grid-cols-2">
-            {ALIANZAS.formas.map((f, i) => (
-              <li key={f.t} className="flex gap-5 border-t border-edvanta-border pt-6">
-                <span className="ed-grad-text font-display text-4xl font-extrabold leading-none">{String(i + 1).padStart(2, '0')}</span>
-                <div>
-                  <h3 className="text-lg font-bold text-edvanta-deep">{f.t}</h3>
-                  <p className="mt-2 text-[15px] leading-7 text-edvanta-muted">{f.d}</p>
-                  {f.to && <Link to={f.to} className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-edvanta-blue">Ver más<ArrowRight className="h-4 w-4" aria-hidden="true" /></Link>}
+          <section className="s2 ed te" id="formas">
+            <div className="wrap">
+              <div className="edh">
+                <div className="s2h">
+                  <h2>Lo que podemos construir juntos</h2>
+                  <Boton href={PROPONER}>Proponer una alianza</Boton>
                 </div>
-              </li>
-            ))}
-          </ol>
-          <p className="mt-10 max-w-3xl rounded-[14px] border border-edvanta-border bg-edvanta-bg p-5 text-sm leading-6 text-edvanta-muted">{ALIANZAS.condiciones}</p>
-        </Section>
+              </div>
+              <ul>
+                {ALIANZAS.formas.map((f) => {
+                  const Fila = f.to ? Link : 'div';
+                  return (
+                    <li key={f.t}>
+                      <Fila {...(f.to ? { to: f.to } : {})}>
+                        <h3>{f.t}</h3>
+                        <p>{f.d}</p>
+                        {f.to && <Flecha />}
+                      </Fila>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          </section>
+        </div>
 
-        <Section tone="base" bordered>
-          <SectionHeading eyebrow="Cómo empezar" title="Escríbenos" />
-          <p className="mt-6 max-w-3xl text-base leading-7 text-edvanta-muted">{ALIANZAS.comoEmpezar}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Btn href={`mailto:${EDVANTA_EMAIL}?subject=${asunto}`} icon={Mail}>{EDVANTA_EMAIL}</Btn>
-            <Btn href={waLink('Hola, equipo Edvanta. Quiero conversar sobre una alianza para mi institución.') || EDVANTA_WHATSAPP_URL} external variant="secondary" icon={MessageCircle}>WhatsApp</Btn>
-            <Btn to="/prensa" variant="ghost" iconRight={ArrowRight}>Prensa y citas</Btn>
+        <section className="in-sec" id="disponible">
+          <div className="in-wrap">
+            <Titulo>Lo que su comunidad puede usar desde ya</Titulo>
+            <Tarjetas items={ALIANZAS.disponible.map((r, i) => ({ ...r, icono: ICONOS_DISPONIBLE[i], cta: 'Abrir' }))} />
           </div>
-        </Section>
+        </section>
+
+        <section className="in-sec in-sec--lila">
+          <div className="in-wrap in-dcol">
+            <Titulo>Organizaciones que forman o acompañan</Titulo>
+            <div>
+              <ul className="in-lista" style={{ marginTop: 0 }}>
+                {ALIANZAS.paraQuien.map((p) => <li key={p}><Check aria-hidden="true" />{p}</li>)}
+              </ul>
+              <p className="in-nota">{ALIANZAS.condiciones}</p>
+            </div>
+          </div>
+        </section>
+
+        <div className="pg">
+          <section className="s2 te in-cie">
+            <div className="wrap">
+              <div className="s2h">
+                <h2>Escríbenos</h2>
+                <p>{ALIANZAS.comoEmpezar}</p>
+              </div>
+              <div className="act">
+                <Boton href={PROPONER}>{EDVANTA_EMAIL}</Boton>
+                <Boton href={waLink('Hola, equipo Edvanta. Quiero conversar sobre una alianza para mi institución.') || EDVANTA_WHATSAPP_URL} externo tono="s">WhatsApp</Boton>
+                <Boton to="/prensa" tono="s">Prensa y citas</Boton>
+              </div>
+            </div>
+          </section>
+        </div>
       </main>
       <SiteFooter />
     </div>
