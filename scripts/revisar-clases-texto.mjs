@@ -63,6 +63,7 @@ for (const { titulo, unidad: _u, ...exp } of CLASES) {
   for (const m of d.ilustraciones || []) {
     if (!existsSync(path.join(raiz, 'public', m.src))) errores.push(`no existe la imagen ${m.src}`);
     if (m.tipo === 'lamina' && !m.src.endsWith('.svg')) errores.push(`la lámina va en SVG: ${m.src}`);
+    if (m.tipo === 'revista' && m.src.endsWith('.svg')) errores.push(`la imagen de revista no es un dibujo: ${m.src}`);
     if (usadas.has(m.src)) errores.push(`la imagen ${m.src} ya la usa «${usadas.get(m.src)}»`);
     usadas.set(m.src, titulo);
   }
@@ -83,6 +84,17 @@ for (const { titulo, unidad: _u, ...exp } of CLASES) {
   if (relleno) avisos.push(`frase de relleno: «${relleno[0]}»`);
   const largas = lectura(d).split(/(?<=[.!?])\s+/).filter((f) => palabras(f).length > 40);
   if (largas.length) avisos.push(`${largas.length} frase(s) de más de 40 palabras: «${largas[0].slice(0, 60)}…»`);
+  // La clase se entiende sin mirarla (docs/PLANTILLA-CLASE.md, «Tono de podcast»).
+  const oido = [d.bienvenida?.texto, d.objetivo, d.gancho.texto, lectura(d)].filter(Boolean).join(' ');
+  const frases = sinCitas(oido).replaceAll('**', '').split(/(?<=[.!?])\s+/).map((f) => palabras(f).length);
+  const media = frases.reduce((s, x) => s + x, 0) / frases.length;
+  if (media > 16) errores.push(`para escuchar: las frases tienen ${media.toFixed(1)} palabras en promedio; máximo 16`);
+  const parentesis = sinCitas(oido).match(/\([^)]*\)/g) || [];
+  if (parentesis.length) errores.push(`para escuchar: ${parentesis.length} paréntesis en la lectura, por ejemplo ${parentesis[0]}`);
+  const signos = sinCitas(oido).replaceAll('mg/dL', '').match(/[≥≤→×<>]|\S\/\S/g);
+  if (signos) errores.push(`para escuchar: hay signos en la lectura («${signos[0]}»); escríbelos en palabras`);
+  const ubicacion = oido.match(/\b(?:abajo|arriba|siguiente tabla|tabla siguiente|la figura \d)\b/i);
+  if (ubicacion) avisos.push(`para escuchar: «${ubicacion[0]}» obliga a mirar`);
   const mia = secuencias(lectura(d));
   for (const o of otras) {
     if (o.titulo === titulo) continue;

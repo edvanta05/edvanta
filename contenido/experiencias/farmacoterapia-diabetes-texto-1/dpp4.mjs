@@ -24,9 +24,11 @@ export default {
   titulo: 'Inhibidores de la DPP-4: mecanismo, perfil de seguridad y uso en poblaciones especiales',
   estiloCitas: 'vancouver',
   duracion: 25,
+  bienvenida: { texto: 'Te damos la bienvenida al Curso de Farmacoterapia de la Diabetes. Hoy vamos a conocer a los inhibidores de la DPP-4. Quizá los conozcas como gliptinas: sitagliptina, linagliptina, vildagliptina, saxagliptina, alogliptina. Tienen fama de tranquilas, y en buena parte es merecida. Pero hay tres cosas que conviene saber antes de entregar la caja. Vamos a verlas una por una.' },
+  objetivo: 'El objetivo de esta clase es que sepas qué puede hacer una gliptina y qué no, cómo se ajusta en el riñón y en el hígado, y qué compañía la vuelve peligrosa.',
   gancho: {
     titulo: 'Una caja nueva y un sudor frío',
-    texto: 'Hernán tiene 69 años y diabetes tipo 2. Toma glimepirida desde hace tiempo y hace dos meses le agregaron sitagliptina. Hoy trae una fórmula nueva: semaglutida semanal, «para reforzar». Mientras buscas la caja, comenta que dos tardes de esta semana sudó frío y le temblaron las manos. Su esposa pregunta si la sitagliptina le protege el corazón, como la pastilla que toma su vecina. En un solo mostrador hay tres problemas, y todos pasan por el mismo grupo de medicamentos.',
+    texto: 'Hernán tiene 69 años y diabetes tipo 2. Toma glimepirida desde hace tiempo, y hace dos meses le agregaron sitagliptina. Hoy trae una fórmula nueva: semaglutida semanal, «para reforzar». Mientras buscas la caja, comenta algo de pasada. Dos tardes de esta semana sudó frío y le temblaron las manos. Su esposa pregunta si la sitagliptina le protege el corazón, como la pastilla que toma su vecina. En un solo mostrador hay tres problemas, y los tres pasan por el mismo grupo de medicamentos. ¿Los viste?',
   },
   ilustraciones: [
     {
@@ -35,9 +37,22 @@ export default {
       pie: 'Antes de entregar una gliptina, pregunta qué más toma para la diabetes. Ahí suele estar el riesgo.',
     },
     {
-      tipo: 'lamina', despuesDe: 1, src: '/img/clases/dpp4.svg', ancho: 600, alto: 660,
-      alt: 'Sin inhibidor, la enzima DPP-4 corta el GLP-1 en minutos y hay menos insulina. Con la enzima bloqueada, el GLP-1 sigue entero y hay más insulina.',
-      pie: 'El fármaco no reemplaza al GLP-1: impide que la enzima lo corte. La insulina aumenta solo cuando la glucosa está alta [1,2].',
+      tipo: 'revista', despuesDe: 1, src: '/img/clases/celula-que-produce-glp1.webp', ancho: 447, alto: 332,
+      alt: 'Intestino humano al microscopio de fluorescencia, sobre fondo negro. Dos flechas señalan células que brillan en rojo porque contienen GLP-1.',
+      pie: 'Un pedazo de intestino delgado humano, visto al microscopio. Casi todo está oscuro. Las dos flechas señalan unas pocas células que brillan en rojo: son las que producen GLP-1, la hormona de la que habla esta parte. Son escasas, y aun así le avisan al páncreas que comiste.',
+      credito: { fuente: 'Miskelly MG, Lindqvist A, Piccinin E, et al. Diabetologia. 2024;67(2):356-70, figura 1', url: 'https://doi.org/10.1007/s00125-023-06046-8', licencia: 'CC BY 4.0', cambios: 'Recorte: panel H.' },
+    },
+    {
+      tipo: 'revista', despuesDe: 5, src: '/img/clases/penfigoide-ampolloso.webp', ancho: 1400, alto: 1261,
+      alt: 'Antebrazo y muñeca con muchas ampollas tensas llenas de líquido claro y algunas costras donde ya se rompieron.',
+      pie: 'El antebrazo de una mujer de 94 años con penfigoide ampolloso. Son ampollas tensas, llenas de líquido claro, y costras donde ya se rompieron. Le picaba mucho. Todo empezó poco después de iniciar linagliptina, y por eso se la suspendieron.',
+      credito: { fuente: 'Almutairi S, Alajmi FM, Albthali SM, et al. Cureus. 2025;17(11):e98011, figura 1', url: 'https://doi.org/10.7759/cureus.98011', licencia: 'CC BY 4.0', cambios: '' },
+    },
+    {
+      tipo: 'revista', despuesDe: 5, src: '/img/clases/pancreatitis-en-tomografia.webp', ancho: 1400, alto: 1115,
+      alt: 'Tomografía del abdomen en corte transversal. Una flecha roja señala el páncreas agrandado, con la grasa de alrededor de aspecto borroso.',
+      pie: 'Una tomografía del abdomen, como si miraras el cuerpo cortado en una rebanada. La flecha roja señala el páncreas, hinchado y con la grasa de alrededor borrosa: es una pancreatitis. Es de un hombre de 81 años que tomaba sitagliptina. Los autores la señalaron como la causa probable después de descartar cálculos y alcohol.',
+      credito: { fuente: 'Alkayali T, Ricardo J, Busari K, et al. Cureus. 2020;12(3):e7389, figura 1', url: 'https://doi.org/10.7759/cureus.7389', licencia: 'CC BY 3.0', cambios: 'Recorte de los bordes.' },
     },
   ],
   activacion: [
@@ -77,49 +92,56 @@ export default {
     {
       titulo: 'Una hormona que dura dos minutos',
       parrafos: [
-        'Cuando comes, el intestino libera GLP-1 y GIP. Las dos hormonas le piden insulina al páncreas, y el GLP-1 además frena el glucagón, la señal que hace que el hígado suelte glucosa [2]. El problema es la enzima DPP-4, que corta el GLP-1 casi de inmediato.',
-        'Los inhibidores de la DPP-4, o gliptinas, bloquean más del 80 % de esa enzima y duplican el GLP-1 activo [1]. No agregan una hormona nueva: **conservan la propia**. Como la señal depende de la glucosa, cuando esta se normaliza la insulina deja de subir. Por eso, solos, casi no causan hipoglucemia, y tampoco cambian el peso [1].',
+        'Todo empieza en la mesa. Cuando comes, el intestino libera dos hormonas: GLP-1 y GIP. Las dos le piden insulina al páncreas. El GLP-1 hace algo más: frena el glucagón, la señal que le dice al hígado que suelte glucosa [2].',
+        'Suena perfecto, pero hay un problema. En la sangre las espera una enzima llamada **DPP-4**, que funciona como una tijera. Corta el GLP-1 casi de inmediato.',
+        'Ahí entran las gliptinas: traban la tijera. Bloquean más del 80 % de esa enzima y duplican el GLP-1 activo [1]. Fíjate en el detalle: no agregan una hormona nueva, **conservan la propia**.',
+        'Y ese detalle explica su mejor virtud. La señal depende de la glucosa. Cuando el azúcar se normaliza, la insulina deja de subir. Por eso, solas, casi no causan hipoglucemia. Tampoco cambian el peso [1].',
       ],
     },
     {
       titulo: 'Qué aportan y qué no',
       parrafos: [
-        'En monoterapia bajan la HbA1c entre **0,5 y 1 punto**, según el fármaco y el valor inicial [2]. En un ensayo de un año, todos con metformina, la sitagliptina la bajó 0,88 puntos. La liraglutida la bajó entre 1,29 y 1,51, con más pérdida de peso [5].',
-        'La diferencia mayor está en el corazón. Los estudios de sitagliptina, linagliptina, saxagliptina y alogliptina mostraron que son seguras frente al placebo, **no que protejan** [6]. Una revisión Cochrane en personas con enfermedad cardiovascular lo resume bien. Los agonistas del GLP-1 y los iSGLT2 redujeron la muerte cardiovascular; las gliptinas no. Los iSGLT2 además bajaron cerca de un tercio las hospitalizaciones por insuficiencia cardíaca, y con las gliptinas no hubo cambio [7].',
-        'De ahí su lugar. Si hay enfermedad cardiovascular se prefiere un agonista del GLP-1 o un iSGLT2, y si hay insuficiencia cardíaca o enfermedad renal, un iSGLT2 [1]. La gliptina sirve cuando esos no se pueden usar o cuando pesa más evitar la hipoglucemia.',
-        '¿Y sumarla a un agonista del GLP-1? No. El agonista ya lleva la señal muy por encima de lo que logra la gliptina. En una serie pequeña, la pareja rindió como cualquiera de los dos por separado [8]. La guía KDIGO, según el comentario de KDOQI, pide **no usarlos juntos** [9].',
+        '¿Cuánto bajan? Tomadas solas, entre **medio punto y un punto** de hemoglobina glicosilada, según el fármaco y el valor inicial [2]. Comparémoslas con un agonista del GLP-1. En un ensayo de un año, con todos tomando metformina, la sitagliptina bajó cerca de 0,9 puntos. La liraglutida bajó entre 1,3 y 1,5, con más pérdida de peso [5].',
+        'La diferencia mayor está en el corazón. Los estudios grandes con sitagliptina, linagliptina, saxagliptina y alogliptina mostraron que son seguras frente al placebo. Seguras, **no protectoras** [6]. Son dos cosas distintas, y ahí está la respuesta para la esposa de Hernán.',
+        'Una revisión Cochrane lo resume bien en personas con enfermedad cardiovascular. Los agonistas del GLP-1 y los inhibidores de SGLT2 redujeron la muerte cardiovascular. Las gliptinas, no. Los inhibidores de SGLT2 además bajaron cerca de un tercio las hospitalizaciones por insuficiencia cardíaca. Con las gliptinas no hubo cambio [7].',
+        'De ahí su lugar. Si hay enfermedad cardiovascular, se prefiere un agonista del GLP-1 o un inhibidor de SGLT2. Si hay insuficiencia cardíaca o enfermedad renal, un inhibidor de SGLT2 [1]. La gliptina sirve cuando esos no se pueden usar, o cuando pesa más evitar la hipoglucemia.',
+        '¿Y sumarla a un agonista del GLP-1, como en la fórmula nueva de Hernán? No. El agonista ya lleva la señal muy por encima de lo que logra la gliptina. En una serie pequeña, la pareja rindió igual que cualquiera de los dos por separado [8]. La guía del riñón KDIGO, según el comentario de sus colegas estadounidenses, pide **no usarlos juntos** [9].',
       ],
     },
     {
       titulo: 'La dosis se decide con el riñón y el hígado',
       parrafos: [
-        'Las gliptinas no se suben poco a poco y se toman con o sin comida [1]. Todas van una vez al día, menos la vildagliptina: dura tan poco en la sangre que se da cada 12 horas. La pregunta que cambia la dosis es la TFG.',
-        '**La linagliptina no se ajusta**, porque sale por la bilis y las heces. La sitagliptina y la alogliptina salen por la orina y se reducen a la mitad, y luego a la cuarta parte [1]. La saxagliptina además se transforma por el CYP3A4: con inhibidores potentes, como ketoconazol o ritonavir, también se baja la dosis [1,2].',
-        'Con la **vildagliptina** revisa el hígado. Se piden transaminasas antes de empezar, cada tres meses durante el primer año y después de forma periódica [2]. No se recomienda si hay enfermedad hepática o si la ALT o la AST superan tres veces el límite normal [1]. En enfermedad hepática grave hay poca experiencia con todo el grupo, y la decisión es del especialista [2].',
+        'Buena noticia: las gliptinas son fáciles de tomar. No se suben poco a poco, y van con o sin comida [1]. Todas se toman una vez al día, menos una. La vildagliptina dura tan poco en la sangre que se da cada 12 horas.',
+        'La pregunta que cambia la dosis es cómo está el riñón. Recuerda un nombre: **la linagliptina no se ajusta**, porque sale por la bilis y las heces. La sitagliptina y la alogliptina salen por la orina. Con el riñón reducido se bajan a la mitad, y después a la cuarta parte [1].',
+        'La saxagliptina tiene un paso más: el hígado la transforma. Por eso, si la persona toma ketoconazol, ritonavir u otros medicamentos que frenan esa vía, también se baja la dosis [1,2].',
+        'Con la **vildagliptina**, mira el hígado. Se piden transaminasas antes de empezar, cada tres meses durante el primer año, y después de forma periódica [2]. No se recomienda si hay enfermedad del hígado o si las transaminasas superan tres veces el límite normal [1]. Y si la enfermedad del hígado es grave, hay poca experiencia con todo el grupo: decide el especialista [2].',
       ],
     },
     {
       titulo: 'La compañía cambia el riesgo',
       parrafos: [
-        'Una gliptina casi no causa hipoglucemia, pero una sulfonilurea sí, y juntas más. En diez estudios, agregar la gliptina aumentó el riesgo un 52 %. En los primeros seis meses hubo **una persona más con hipoglucemia por cada 17 tratadas** [12]. Los autores proponen bajar la dosis de la sulfonilurea al empezar. Con insulina también se vigila [2].',
-        'El segundo acompañante es el corazón. En SAVOR-TIMI 53, la saxagliptina no cambió los infartos ni las muertes, pero **3,5 %** de las personas se hospitalizó por insuficiencia cardíaca, frente a 2,8 % con placebo [13]. El riesgo se concentró en quienes ya la tenían, en quienes tenían una TFG de 60 o menos y en quienes tenían el NT-proBNP alto [14].',
-        'Con alogliptina la diferencia no fue concluyente [15] y con sitagliptina no la hubo [16]. Aun así, las agencias agregaron la advertencia a **saxagliptina y alogliptina** [1]. Si la persona tiene insuficiencia cardíaca, no propongas ninguna de esas dos.',
+        'Aquí está el sudor frío de Hernán. Una gliptina sola casi no causa hipoglucemia. Una sulfonilurea sí. Y juntas, más. En diez estudios, agregar la gliptina a la sulfonilurea aumentó el riesgo un 52 %. Dicho de otra forma: en los primeros seis meses hubo **una persona más con hipoglucemia por cada 17 tratadas** [12]. Los autores proponen bajar la dosis de la sulfonilurea al empezar. Con insulina también se vigila [2].',
+        'La segunda compañía que importa es un corazón enfermo. En un estudio grande, el SAVOR, la saxagliptina no cambió los infartos ni las muertes. Pero el **3,5 %** de las personas se hospitalizó por insuficiencia cardíaca, frente al 2,8 % con placebo [13]. ¿En quién se concentró el riesgo? En quienes ya la tenían, en quienes filtraban 60 o menos, y en quienes tenían alto el NT-proBNP, una señal de sobrecarga del corazón [14].',
+        'Con alogliptina la diferencia no fue concluyente [15]. Con sitagliptina no la hubo [16]. Aun así, las agencias agregaron la advertencia a **saxagliptina y alogliptina** [1]. Regla para el mostrador: si la persona tiene insuficiencia cardíaca, no propongas ninguna de esas dos.',
       ],
     },
     {
       titulo: 'Raras, pero hay que reconocerlas',
       parrafos: [
-        '**Pancreatitis.** Los datos no coinciden: Cochrane encontró más casos [7] y un metanálisis de 81.737 personas no [17]. En SAVOR fueron 0,3 % con saxagliptina y 0,2 % con placebo [13]. La conducta sí es clara. Ante un dolor abdominal intenso que no cede se suspende y se estudia. Si se confirma, no se reinicia, y tampoco se empieza en quien ya la tuvo [2].',
-        '**Penfigoide ampolloso.** En los ensayos hubo 17 casos entre 61.514 personas con gliptina y 1 entre 59.661 sin ella [18]. La asociación más fuerte es con la vildagliptina. Suele aparecer meses después de empezar, a veces más de un año, y hasta un 30 % de las personas no tiene ampollas al consultar [3]. Una picazón terca en alguien mayor merece que mires la fórmula.',
-        '**Dolor articular intenso.** Puede empezar entre dos días y cinco meses después de iniciar. En la mayoría cede en el mes siguiente a suspender, y puede volver con otra gliptina [2].',
-        '**Angioedema.** La enzima convertidora (ECA) y la DPP-4 degradan la bradicinina. Si bloqueas las dos, se acumula. Con vildagliptina más un inhibidor de la ECA, como enalapril, la probabilidad fue más de cuatro veces mayor, aunque el riesgo absoluto es pequeño [4]. También se han descrito anafilaxia y síndrome de Stevens-Johnson, sobre todo en los primeros tres meses [2].',
+        'Vienen cuatro reacciones poco frecuentes. No son para asustar a nadie. Son para que tú las reconozcas cuando alguien las mencione de pasada.',
+        '**La primera, la pancreatitis.** Los datos no coinciden. Cochrane encontró más casos [7], y otro análisis, con más de 80.000 personas, no [17]. En el estudio SAVOR fueron 0,3 % con saxagliptina y 0,2 % con placebo [13]. La conducta sí es clara. Ante un dolor de estómago intenso que no cede, se suspende y se estudia. Si se confirma, no se reinicia. Y no se empieza en quien ya la tuvo [2].',
+        '**La segunda, el penfigoide ampolloso**, una enfermedad de la piel que forma ampollas. En los ensayos hubo 17 casos entre unas 61.500 personas con gliptina, y 1 entre casi 60.000 sin ella [18]. La asociación más fuerte es con la vildagliptina. Suele aparecer meses después de empezar, a veces más de un año. Y hasta un 30 % de las personas consulta sin ampollas, solo con picazón [3]. Una picazón terca en alguien mayor merece que mires la fórmula.',
+        '**La tercera, un dolor articular intenso.** Puede empezar entre dos días y cinco meses después de iniciar. En la mayoría cede en el mes siguiente a suspender, y puede volver con otra gliptina [2].',
+        '**La cuarta, el angioedema**, una hinchazón de labios, lengua o cara. Aparece sobre todo en pareja con enalapril y sus parientes, porque los dos frenan la eliminación de una misma sustancia, la bradicinina. Con vildagliptina más uno de esos medicamentos, la probabilidad fue más de cuatro veces mayor, aunque el riesgo absoluto es pequeño [4]. También se han descrito reacciones alérgicas graves, sobre todo en los primeros tres meses [2].',
       ],
     },
     {
       titulo: 'Persona mayor y enfermedad renal: donde más se usan',
       parrafos: [
-        'En una persona frágil, una hipoglucemia puede terminar en caída. Por eso el consenso ADA-EASD prefiere fármacos sin ese riesgo [6]. En hogares de cuidado, la linagliptina controló la glucosa igual que la insulina glargina. Tuvo una glucosa menor de 70 mg/dl el **3 %**, frente al **37 %** con glargina [19]. Frente a la glimepirida, durante seis años, fue 10,6 % contra 37,7 % [20].',
-        'En enfermedad renal son útiles, no protectoras. El consenso ADA-KDIGO pone primero el iSGLT2, con TFG de 20 o más, y luego el agonista del GLP-1. Acepta algunas gliptinas con TFG menor de 30 y en diálisis si la persona no usa un agonista del GLP-1 [21]. Según Cochrane, probablemente cambian poco o nada el paso a falla renal [22].',
+        'Terminemos con el lugar donde las gliptinas más brillan. En una persona frágil, una hipoglucemia puede terminar en caída. Por eso el consenso de las asociaciones americana y europea prefiere en ella fármacos sin ese riesgo [6].',
+        'Un ejemplo muy claro viene de los hogares de cuidado. Allí, la linagliptina controló la glucosa igual que la insulina glargina. ¿La diferencia? Tuvo una glucosa menor de 70 el **3 %** con linagliptina, y el **37 %** con insulina [19]. Frente a la glimepirida, durante seis años, fue parecido: cerca de 11 % contra 38 % [20].',
+        'En la enfermedad renal son útiles, pero no protectoras. El consenso pone primero el inhibidor de SGLT2, con una filtración de 20 o más. Después, el agonista del GLP-1. Acepta algunas gliptinas con filtración menor de 30, y también en diálisis, si la persona no usa un agonista del GLP-1 [21]. Según Cochrane, probablemente cambian poco o nada el paso a la falla del riñón [22].',
+        'Volvamos a Hernán para cerrar. La sulfonilurea explica el sudor frío. La gliptina sobra si empieza la semaglutida. Y su corazón no lo protege la sitagliptina. Tres problemas, una sola llamada al médico.',
       ],
     },
   ],

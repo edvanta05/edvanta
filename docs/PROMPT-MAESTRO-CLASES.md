@@ -10,7 +10,7 @@
 | D2 | Orden de los cursos | Primero los 18 ya escritos a mano (ampliar y citar), luego los de plantilla y al final los que no tienen experiencia | Un orden propio |
 | D3 | Extensión de la lectura | De 900 a 1.500 palabras por clase | Más corta: baja el costo de la voz |
 | D4 | Voz | Laura (colombiana), de ElevenLabs | Otra voz de su cuenta |
-| D5 | Qué se escucha | Situación, objetivos, lectura y resumen | Solo la lectura |
+| D5 | Qué se escucha | Bienvenida, objetivo, situación, lectura y resumen | Solo la lectura |
 | D6 | Publicación | Mostrar capturas y audio, y esperar el sí de Karla antes de pasar a `main` | Publicar cada curso al pasar los controles |
 | D7 | Orden de la Fase 5 | Exámenes, casos clínicos, vademécum y evaluaciones del Aula | Otro orden |
 
@@ -201,11 +201,15 @@ Lleva el avance en `docs/auditoria-aula/AVANCE-CLASES-TEXTO-Y-VOZ.md`: por curso
 
 ### Estructura de cada clase
 
+La plantilla vigente, el tono de podcast y las reglas de imágenes de revistas están en `docs/PLANTILLA-CLASE.md`. Si algo no coincide, manda ese documento.
+
 | Parte | Qué lleva |
 |---|---|
-| Situación | Un caso concreto y verosímil de una farmacia, planta, laboratorio o consulta en Colombia, presentado como ejemplo |
+| Bienvenida | «Te damos la bienvenida al Curso de…», de qué va la clase y qué se necesita |
+| Objetivo | Una o dos frases habladas, y la lista «Al terminar podrás» |
+| Empecemos | Un caso concreto y verosímil de una farmacia, planta, laboratorio o consulta en Colombia, presentado como ejemplo |
 | Activación | Una o dos preguntas que conectan con lo que ya se sabe |
-| Objetivos | De tres a cinco, medibles: «calcular», «clasificar», «decidir». No sirven «conocer» ni «entender» |
+| Al terminar podrás | De tres a cinco, medibles: «calcular», «clasificar», «decidir». No sirven «conocer» ni «entender» |
 | Conceptos | De tres a seis definiciones, con su cita |
 | Mapa conceptual | Las relaciones reales del tema, no el índice de la clase |
 | Lectura | De cuatro a seis secciones con títulos informativos: qué es, fundamento, evidencia o norma, aplicación, límites y controversias |

@@ -52,7 +52,7 @@ export default function HojaDeAudio({ d, partes, capitulos, titulo, imagen, marc
         <div className="m-tx" ref={cuerpo}>
           {fase === 'fin' ? <FinDeClase d={d} modo="escuchar" marca={marca} siguiente={siguiente} onSalir={onCerrar} /> : (
             <>
-              {imagen && p.id === 'situacion' && <img src={imagen.src} alt="" width={imagen.ancho} height={imagen.alto} />}
+              {imagen && p.id === partes[0].id && <img src={imagen.src} alt="" width={imagen.ancho} height={imagen.alto} />}
               {p.imagen !== undefined && <img className="m-lam" src={d.ilustraciones[p.imagen].src} alt={d.ilustraciones[p.imagen].alt} width={d.ilustraciones[p.imagen].ancho} height={d.ilustraciones[p.imagen].alto} />}
               {p.items ? <ul>{p.items.map((x) => <li key={x}>{x}</li>)}</ul> : <p className="m-voz">{p.texto}</p>}
             </>

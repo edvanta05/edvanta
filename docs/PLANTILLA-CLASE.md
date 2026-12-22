@@ -6,15 +6,15 @@ Toda clase nueva lleva las mismas piezas, en el mismo orden. La regla vive en `a
 
 | # | Pieza | Para qué | Cuántas |
 |---|---|---|---|
-| 1 | Situación inicial | Un caso verosímil que plantea el problema | 1 |
-| 2 | Imagen de contexto | La escena de la situación | 1 a 2 |
-| 3 | Preguntas para empezar | Conectan con lo que ya se sabe | 1 a 2 |
-| 4 | Objetivos | Lo que la persona podrá hacer | 3 a 5 |
-| 5 | Conceptos clave | Definiciones con su cita | 3 a 6 |
-| 6 | Mapa de ideas | Cómo se relacionan | 1 |
-| 7 | Palabras de lectura | De cuatro a seis secciones citadas | 900 a 1500 |
-| 8 | Secciones de la lectura | Una idea por sección | 4 a 6 |
-| 9 | Lámina científica | Una ilustración dibujada para esta clase | 1 a 2 |
+| 1 | Bienvenida al curso | Recibe, dice de qué va la clase y qué se necesita | 1 |
+| 2 | Imagen de contexto | La escena de la bienvenida | 1 a 2 |
+| 3 | Objetivo | Para qué sirve la clase, en una o dos frases habladas | 1 |
+| 4 | Al terminar podrás | Lo que la persona podrá hacer | 3 a 5 |
+| 5 | Empecemos | Un caso verosímil que plantea el problema | 1 |
+| 6 | Preguntas para empezar | Conectan con lo que ya se sabe | 1 a 2 |
+| 7 | Conceptos clave | Definiciones con su cita | 3 a 6 |
+| 8 | Lectura | De cuatro a seis secciones citadas, una idea por sección | 1.100 a 1.900 palabras |
+| 9 | Imágenes de revistas científicas | Fotos, radiografías o microscopías reales del tema, con su crédito | 2 a 4 |
 | 10 | Diagramas | Esquema, flujo de decisión o línea de tiempo | 1 a 4 |
 | 11 | Tablas o gráficos | Datos con su fuente | 1 a 4 |
 | 12 | Recuadro clave | La alerta o el dato que hay que recordar | 1 a 2 |
@@ -25,9 +25,10 @@ Toda clase nueva lleva las mismas piezas, en el mismo orden. La regla vive en `a
 | 17 | Caso para decidir | Una decisión con retroalimentación | 1 |
 | 18 | Errores frecuentes | El error y su corrección | 3 a 5 |
 | 19 | Tarjetas de repaso | Recordar y aplicar | 4 a 8 |
-| 20 | Resumen | Lo que hay que llevarse | 3 a 5 |
-| 21 | Llamado al final | El siguiente paso para practicar | 1 a 2 |
-| 22 | Referencias Vancouver | Con enlace que funciona | 4 a 25 |
+| 20 | Mapa de ideas | Recoge lo visto y cómo se relaciona | 1 |
+| 21 | Resumen | Lo que hay que llevarse | 3 a 5 |
+| 22 | Llamado al final | El siguiente paso para practicar | 1 a 2 |
+| 23 | Referencias Vancouver | Con enlace que funciona | 4 a 25 |
 
 La clase termina en sus referencias. El resumen de la versión anterior («En esta clase», «Ejemplo aplicado», «Puntos clave») deja de mostrarse, pero no se borra.
 
@@ -39,9 +40,9 @@ El bloque `proceso` (pasos con su evidencia) es opcional: solo cuando el tema ti
 |---|---|
 | El esqueleto con todas las piezas | El caso, la lectura y las preguntas |
 | Diseño, celular, impresión y HTML para Google | La búsqueda y la lectura de las fuentes |
-| Numeración de citas y figuras | La lámina científica |
+| Numeración de citas y figuras | La elección de las imágenes de revista y la lectura de su artículo |
 | Revisión de piezas, citas, enlaces, imágenes y parecido con otras clases | La comprobación de cada cifra contra su fuente |
-| Guion, audio y vista en diapositivas | La lectura clínica de Karla |
+| Guion, audio, vista en diapositivas y control del tono (largo de frases, paréntesis, signos) | La lectura clínica de Karla |
 
 Una clase nunca se rellena con frases genéricas para pasar el control.
 
@@ -58,12 +59,14 @@ node scripts/generar-migracion-experiencias.mjs <paquete>
 ## Imágenes
 
 - **Foto de contexto** (`tipo: 'foto'`, `despuesDe: 0`): de `public/img/fotos`, `publicos` o `recursos`, de 1.000 px o más de ancho. No se repite dentro de un paquete. El pie dice algo útil del tema; no describe la foto ni le inventa una historia a quien aparece.
-- **Lámina científica** (`tipo: 'lamina'`): un SVG propio en `public/img/clases/<archivo>.svg`. Modelos: `metformina.svg` y `seguridad-metformina.svg`.
-  - `viewBox="0 0 600 H"` (H de 420 a 660). Letra de 23 o más: en el celular se reduce a la mitad.
-  - Ocho rótulos o menos, de una a cuatro palabras, que no tapen el dibujo ni se salgan.
-  - Colores: azul `#152d60`, verde `#1f666c`, violeta `#6b5aa3`, fondos `#ece8f9` y `#d9efee`, alarma `#a1283b`, ámbar `#b9922f`.
-  - Enseña algo que el párrafo no logra: un mecanismo, un recorrido, una localización. No repite el esquema.
-  - `<title>` con lo que muestra y texto alternativo en la clase.
+- **Imagen de revista** (`tipo: 'revista'`): de dos a cuatro por clase. Una foto clínica, radiografía, resonancia, microscopía o estructura publicada en una revista científica, que muestre de verdad el tema de esa sección.
+  - Solo licencias CC0, CC BY o CC BY-SA. Las NC y ND no sirven: el curso se vende. La licencia se lee en el propio artículo, no en el buscador.
+  - `credito: { fuente, url, licencia, cambios }`: autores, revista, año y número de figura; enlace al artículo; licencia; y qué se le cambió («Recorte»).
+  - El pie se escucha: dice qué es, dónde mirar y qué significa. También dice a quién corresponde y lo que no se puede concluir. Si el caso no tiene que ver con el medicamento, se aclara.
+  - Sin rostros que permitan reconocer a alguien. Las palabras en inglés se explican en el pie.
+  - Dónde buscar: PubMed con `"pubmed pmc open access"[filter]`; los archivos están en `https://pmc-oa-opendata.s3.amazonaws.com/<PMCID>.1/`.
+  - Se guarda en `public/img/clases/` en webp, de 1.400 px como máximo y sin ampliarla.
+- **Lámina dibujada** (`tipo: 'lamina'`): ya no es obligatoria ni reemplaza a una imagen real.
 - Nada de texto dentro de fotos ni imágenes generadas que parezcan datos.
 
 ## Llamados (CTA)
@@ -74,10 +77,22 @@ node scripts/generar-migracion-experiencias.mjs <paquete>
 - La inscripción, el certificado y la clase siguiente los pone la página: no se escriben en la clase.
 - Sin urgencias falsas, contadores ni culpa.
 
+## Tono de podcast
+
+La prueba es sencilla: alguien que va en un bus, sin mirar la pantalla, entiende la clase completa.
+
+- Se le habla a una persona: «mira», «piensa en», «¿y si no pasa?». Preguntas que se responden enseguida.
+- Una idea por frase. El promedio de la lectura no pasa de 16 palabras por frase, y ninguna pasa de 40.
+- Se anuncia lo que viene y se recoge lo dicho: «Vamos con el segundo», «Repasemos».
+- Cada término técnico se explica en la misma frase, la primera vez.
+- Sin paréntesis, barras ni signos de comparación en la lectura: se escriben en palabras.
+- Pocas cifras, redondeadas cuando no cambia la decisión, y comparadas: «casi 38 de cada 100, frente a casi 11».
+- Nunca «como ves en la tabla de abajo». La idea se dice y la figura la muestra.
+- El caso de «Empecemos» vuelve durante la lectura y se resuelve al final.
+
 ## Audio y vista en diapositivas
 
 Salen de estos mismos datos. Para que suenen bien:
 
 - el texto alternativo de cada figura se lee en voz alta: que resuma la conclusión en una frase;
-- frases de menos de 40 palabras;
 - siglas nuevas: agregarlas a `contenido/voz/pronunciacion.mjs`.

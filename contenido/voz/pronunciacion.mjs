@@ -41,6 +41,8 @@ export const REGLAS = [
   [/\bEASD\b/g, 'e a ese de'],
   [/\bADOPT\b/g, 'adopt'],
   [/\bK-?ATP\b/g, 'ka a te pe'],
+  [/\bATP\b/g, 'a te pe'],
+  [/\bPET\b/g, 'pet'],
   [/\bGRADE\b/g, 'greid'],
   [/\b(los|Los|unos|algunos|estos|dos) iSGLT2\b/g, '$1 inhibidores de ese ge ele te dos'],
   [/\biSGLT2\b/g, 'inhibidor de ese ge ele te dos'],

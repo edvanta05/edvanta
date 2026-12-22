@@ -40,10 +40,12 @@ const clase = {
   titulo,
   estiloCitas: 'vancouver',
   duracion: anterior?.duracion || 20,
+  bienvenida: { texto: X },
+  objetivo: X,
   gancho: { titulo: X, texto: X },
   ilustraciones: [
     { tipo: 'foto', despuesDe: 0, src: '/img/fotos/ESCRIBIR.webp', ancho: 1440, alto: 811, alt: X, pie: X },
-    { tipo: 'lamina', despuesDe: 1, src: `/img/clases/${archivo}.svg`, ancho: 960, alto: 600, alt: X, pie: X },
+    ...[1, 3].map((n) => ({ tipo: 'revista', despuesDe: n, src: '/img/clases/ESCRIBIR.webp', ancho: 1200, alto: 800, alt: X, pie: X, credito: { fuente: X, url: 'https://doi.org/ESCRIBIR', licencia: 'CC BY 4.0', cambios: X } })),
   ],
   activacion: veces(2, () => ({ pregunta: X, respuesta: X })),
   objetivos: veces(4, () => X),
@@ -82,4 +84,4 @@ const js = (v, n = 0) => {
   return `${Array.isArray(v) ? '[' : '{'}\n${partes.map((p) => `${s}  ${p},`).join('\n')}\n${s}${Array.isArray(v) ? ']' : '}'}`;
 };
 writeFileSync(destino, `/**\n * Fuentes abiertas y leídas: ESCRIBIR (cuáles y en qué fecha).\n */\nexport default ${js(clase)};\n`);
-console.log(`Creada ${path.relative(raiz, destino)}. Falta: escribirla, dibujar public/img/clases/${archivo}.svg y sumarla a index.mjs.`);
+console.log(`Creada ${path.relative(raiz, destino)}. Falta: escribirla, elegir sus imágenes de revista (docs/PLANTILLA-CLASE.md) y sumarla a index.mjs.`);

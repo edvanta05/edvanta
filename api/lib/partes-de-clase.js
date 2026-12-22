@@ -6,7 +6,7 @@
  * párrafo que suena (atributo data-voz de ExperienciaDeClase) y las pantallas
  * de «Ver». Así una parte se llama igual en todas:
  *
- *   situacion · objetivos · s1.0 (sección 1, párrafo 0) · i1 (imagen 1) ·
+ *   bienvenida · objetivo · objetivos · situacion · s1.0 (sección 1, párrafo 0) · i1 (imagen 1) ·
  *   f0 (figura 0) · resumen
  *
  * Las tablas y figuras se cuentan con su texto alternativo, que resume la
@@ -18,10 +18,15 @@ export const textoLimpio = (t) => sinCitas(String(t || '')).replaceAll('**', '')
 
 export function partesDeClase(d) {
   if (!d?.gancho) return [];
-  const partes = [{ id: 'situacion', capitulo: 'La situación', titulo: textoLimpio(d.gancho.titulo), texto: textoLimpio(d.gancho.texto) }];
-  if (d.objetivos?.length) {
-    partes.push({ id: 'objetivos', capitulo: 'Al terminar podrás', titulo: 'Al terminar podrás', items: d.objetivos.map(textoLimpio) });
-  }
+  const situacion = { id: 'situacion', capitulo: d.bienvenida ? 'Empecemos' : 'La situación', titulo: textoLimpio(d.gancho.titulo), texto: textoLimpio(d.gancho.texto) };
+  const objetivos = d.objetivos?.length ? [{ id: 'objetivos', capitulo: d.bienvenida ? 'Objetivo' : 'Al terminar podrás', titulo: 'Al terminar podrás', items: d.objetivos.map(textoLimpio) }] : [];
+  // Bienvenida → Objetivo → Empecemos. Las clases anteriores abren con la situación.
+  const partes = d.bienvenida ? [
+    { id: 'bienvenida', capitulo: 'Bienvenida', titulo: 'Bienvenida al curso', texto: textoLimpio(d.bienvenida.texto) },
+    ...(d.objetivo ? [{ id: 'objetivo', capitulo: 'Objetivo', titulo: 'Objetivo', texto: textoLimpio(d.objetivo), primera: true }] : []),
+    ...objetivos,
+    situacion,
+  ] : [situacion, ...objetivos];
   (d.secciones || []).forEach((s, i) => {
     const titulo = textoLimpio(s.titulo);
     const comun = { capitulo: titulo, titulo, seccion: i + 1 };
@@ -32,6 +37,9 @@ export function partesDeClase(d) {
   if (d.resumen?.length) partes.push({ id: 'resumen', capitulo: 'En resumen', titulo: 'En resumen', items: d.resumen.map(textoLimpio) });
   return partes;
 }
+
+/** ¿Es la apertura de la clase? Ahí no hay lectura que retomar. */
+export const esApertura = (id) => ['bienvenida', 'objetivo', 'objetivos', 'situacion'].includes(id);
 
 /** Capítulos para saltar: el primero de cada tema. */
 export function capitulosDeClase(partes) {

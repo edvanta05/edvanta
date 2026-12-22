@@ -2,6 +2,8 @@
 
 Qué está escrito con la plantilla fija (`docs/PLANTILLA-CLASE.md`, 22-dic-2026). Karla autorizó publicar esta tanda el 22-dic-2026. Publicada no quiere decir revisada: la lectura clínica sigue pendiente y el curso no dice «Verificada por Karla».
 
+El mismo día se rehicieron las seis por pedido de Karla: abren con Bienvenida, Objetivo y Empecemos, la lectura está escrita para escucharse como un podcast y las láminas dibujadas se cambiaron por 13 imágenes reales de revistas científicas (migración 207). Las cifras y las referencias numeradas son las mismas; los artículos de las imágenes van en el crédito de cada una.
+
 | Curso | Clase | Control automático | Lectura clínica de Karla | Audio |
 |---|---|---|---|---|
 | Farmacoterapia de la Diabetes | Introducción a la unidad: antidiabéticos orales clásicos y su lugar en 2026 | Pasa | Pendiente | Pendiente |
@@ -24,12 +26,14 @@ Catálogo: 1.714 clases en 63 cursos. Con el formato nuevo: 6. En este curso fal
 - **Inhibidores de la DPP-4.** Los cortes de TFG de sitagliptina y saxagliptina (45) salen de sus fichas europeas, leídas solo en extractos del buscador; vildagliptina y alogliptina, de una revisión. Contrastar la tabla completa con las fichas del INVIMA antes de darla por revisada.
 - Las fichas técnicas (AEMPS, EMA, FDA, INVIMA) no se pudieron abrir completas desde el entorno para las cuatro clases nuevas.
 
+- **Imágenes de revistas.** Dos muestran un estado parecido, no un efecto del medicamento, y su pie lo dice: la radiografía con corazón agrandado (no por pioglitazona) y la resonancia tras hipoglucemia (por alcohol). La médula con falta de B12 tampoco se debió a la metformina.
+
 ## Cómo seguir
 
 1. `node scripts/nueva-clase.mjs <paquete> <archivo> "<título exacto>"` y escribir.
 2. `node scripts/revisar-clases-texto.mjs <paquete> [enlaces]`
 3. `node scripts/generar-audio-clases.mjs <paquete> --guion` (leer cómo suena) y luego sin opciones (gasta caracteres de ElevenLabs).
-4. `node scripts/generar-migracion-experiencias.mjs <paquete>`: agrega el audio que siga vigente. Una migración aplicada no se edita; la siguiente es ≥ 207.
+4. `node scripts/generar-migracion-experiencias.mjs <paquete>`: agrega el audio que siga vigente. Una migración aplicada no se edita; la siguiente es ≥ 208.
 5. `node scripts/vista-previa-clase.mjs <paquete> <número> <salida.html>`
 
 Los MP3 de esta tanda van en `public/audio/clases/` (unos 4 MB por clase). El catálogo completo no cabe en el repositorio: antes de seguir hay que llevarlos al almacenamiento del aula.

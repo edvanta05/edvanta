@@ -19,9 +19,11 @@ export default {
   titulo: 'Introducción a la unidad: antidiabéticos orales clásicos y su lugar en 2026',
   estiloCitas: 'vancouver',
   duracion: 20,
+  bienvenida: { texto: 'Te damos la bienvenida al Curso de Farmacoterapia de la Diabetes. Con esta clase abrimos la unidad de los medicamentos orales clásicos: la metformina, las sulfonilureas, los inhibidores de DPP-4 y la pioglitazona. Son nombres que ya has visto en muchas cajas. Hoy los vas a poner en orden. No hace falta memorizar nada: quédate con el lugar del cuerpo donde trabaja cada uno, y el resto va a tener sentido.' },
+  objetivo: 'El objetivo de hoy es que tengas un mapa. Que al leer una fórmula sepas a qué familia pertenece el medicamento, qué puede salir mal y qué pregunta tienes que hacer antes de entregarlo.',
   gancho: {
     titulo: 'Tres fórmulas en una mañana',
-    texto: 'Nelson maneja taxi y viene por su glimepirida. A Amparo, que tiene insuficiencia cardíaca, le acaban de formular pioglitazona. Rodrigo tuvo un infarto el año pasado y recoge su metformina de siempre. Los tres medicamentos son conocidos, vienen en tabletas y bajan la glucosa. Sin embargo, una de esas fórmulas no debería salir de la farmacia sin una llamada, otra pide una pregunta y a la tercera le falta algo. Al terminar esta clase sabrás cuál es cuál.',
+    texto: 'Son las nueve de la mañana y ya hay tres personas esperando. Nelson maneja un taxi y viene por su glimepirida. A Amparo, que tiene insuficiencia cardíaca, le acaban de formular pioglitazona. Y Rodrigo tuvo un infarto el año pasado; recoge su metformina de siempre. Los tres medicamentos son conocidos, vienen en tabletas y bajan la glucosa. Pero una de esas fórmulas no debería salir de la farmacia sin una llamada. Otra pide una pregunta. Y a la tercera le falta algo. ¿Cuál es cuál? Al terminar esta clase lo vas a saber.',
   },
   ilustraciones: [
     {
@@ -30,9 +32,16 @@ export default {
       pie: 'Conocer las familias permite que todo el equipo haga las mismas preguntas ante una fórmula.',
     },
     {
-      tipo: 'lamina', despuesDe: 1, src: '/img/clases/introduccion-orales.svg', ancho: 600, alto: 640,
-      alt: 'La metformina actúa en el hígado, la sulfonilurea en el páncreas, la pioglitazona en la grasa y el músculo, y el inhibidor de DPP-4 en las señales que van del intestino al páncreas.',
-      pie: 'Al centro, la sangre con glucosa (hexágonos). El hígado la aporta y el músculo la retira. Las gotas son insulina y los puntos morados, las señales del intestino.',
+      tipo: 'revista', despuesDe: 1, src: '/img/clases/islote-pancreatico-humano.webp', ancho: 540, alto: 433,
+      alt: 'Islote de un páncreas humano al microscopio de fluorescencia: un grupo redondeado de células verdes, con algunas rojas alrededor y núcleos azules.',
+      pie: 'Un islote de páncreas humano, visto al microscopio y teñido con colores. En verde están las células beta, las que fabrican la insulina. En rojo, las células alfa, que fabrican glucagón. Los puntos azules son los núcleos. Aquí, en las células verdes, trabajan las sulfonilureas.',
+      credito: { fuente: 'Miki A, Ricordi C, Sakuma Y, et al. PLoS One. 2018;13(5):e0196570, figura 2', url: 'https://doi.org/10.1371/journal.pone.0196570', licencia: 'CC0 1.0', cambios: 'Recorte de un panel.' },
+    },
+    {
+      tipo: 'revista', despuesDe: 4, src: '/img/clases/corazon-en-resonancia.webp', ancho: 608, alto: 573,
+      alt: 'Resonancia magnética del corazón. Un anillo marcado con puntos amarillos señala la pared del ventrículo izquierdo.',
+      pie: 'El corazón de una persona con diabetes tipo 2, visto por resonancia magnética. El anillo marcado con puntos amarillos es la pared del ventrículo izquierdo, la cámara que bombea la sangre a todo el cuerpo. Viene de un ensayo con dapagliflozina, un inhibidor de SGLT2. Estudiar así el corazón muestra cuánto cambió la conversación: ya no se mira solo el azúcar.',
+      credito: { fuente: 'Wang DD, Naumova AV, Isquith D, et al. Cardiovasc Diabetol. 2024;23:197, figura 2', url: 'https://doi.org/10.1186/s12933-024-02294-z', licencia: 'CC BY 4.0', cambios: 'Recorte: panel B.' },
     },
   ],
   activacion: [
@@ -71,54 +80,56 @@ export default {
     {
       titulo: 'Cuatro familias, cuatro lugares del cuerpo',
       parrafos: [
-        'En la diabetes tipo 2 la insulina no alcanza para vencer la resistencia del cuerpo [2]. Cada familia ataca ese problema por un lugar distinto. Si recuerdas el lugar, puedes deducir buena parte de sus efectos.',
-        'La **metformina** trabaja sobre todo en el **hígado**: mejora allí la respuesta a la insulina y apenas cambia la de los demás tejidos [2]. No obliga al páncreas a trabajar más.',
-        'Las **sulfonilureas** trabajan en el **páncreas**. Se unen a la célula beta y la hacen soltar insulina, **esté como esté la glucosa** [3]. Por eso necesitan un páncreas que todavía produzca insulina, y por eso pueden bajar la glucosa de más.',
-        'Los **inhibidores de DPP-4** alargan la vida de las **incretinas**. El páncreas responde con más insulina y menos glucagón, pero solo cuando la glucosa está alta [1]. Es un empujón con freno incorporado.',
-        'La **pioglitazona** empieza en la **grasa**. Guarda allí los lípidos que estorbaban en el hígado y en el músculo, y así la insulina propia vuelve a funcionar mejor [2].',
+        'Empecemos por una idea que ordena todo lo demás. En la diabetes tipo 2, el cuerpo responde mal a la insulina, y la que hay no alcanza para vencer esa resistencia [2]. Cada familia ataca ese problema por un lugar distinto. Si recuerdas el lugar, puedes deducir buena parte de lo que hace.',
+        'Primer lugar: el **hígado**. Ahí trabaja la **metformina**. Mejora la respuesta del hígado a la insulina y apenas cambia la de los demás tejidos [2]. No obliga al páncreas a trabajar más.',
+        'Segundo lugar: el **páncreas**. Ahí trabajan las **sulfonilureas**. Se unen a la célula beta, la que fabrica la insulina, y la hacen soltarla **esté como esté la glucosa** [3]. De esa frase salen dos consecuencias. Necesitan un páncreas que todavía produzca. Y pueden bajar el azúcar de más.',
+        'Tercer lugar: las señales entre el intestino y el páncreas. Ahí trabajan los **inhibidores de DPP-4**. Alargan la vida de las **incretinas**, unas hormonas que avisan que comiste. El páncreas responde con más insulina, pero solo cuando la glucosa está alta [1]. Es un empujón con freno incorporado.',
+        'Y cuarto lugar: la **grasa**. Ahí empieza la **pioglitazona**. Guarda en el tejido graso los lípidos que estorbaban en el hígado y en el músculo. Así, la insulina propia vuelve a funcionar mejor [2].',
+        'Repasemos: metformina, hígado. Sulfonilureas, páncreas. Inhibidores de DPP-4, señales del intestino. Pioglitazona, grasa.',
       ],
     },
     {
-      titulo: 'Cuánto bajan la HbA1c y cuánto dura',
+      titulo: 'Cuánto bajan la glicosilada y cuánto dura',
       parrafos: [
-        'Una revisión de 61 ensayos comparó cada familia con placebo. La mayoría bajó la HbA1c entre **0,5 y 1,25 puntos**, y casi todo el efecto se vio en los primeros 3 a 6 meses [4]. Si a los tres meses la HbA1c no se movió, revisa la adherencia antes de culpar al fármaco.',
-        'Las diferencias entre familias son menores de lo que se cree. Agregadas a metformina, todas bajaron entre 0,6 y 1,0 puntos, sin una ganadora clara [5]. También importa el punto de partida: quien empieza con la HbA1c más alta suele bajar más [4].',
-        'El efecto tampoco es eterno. En el ensayo ADOPT, el control con un solo fármaco se perdió antes con glibenclamida que con metformina [6]. En GRADE, con más de 5.000 personas que ya tomaban metformina, **el 71 % no pudo mantener la HbA1c por debajo de 7 %** en cinco años, aunque recibió un segundo fármaco [7].',
-        'Explícaselo así a la persona: necesitar otro medicamento con los años no significa que haya fallado. Es la evolución esperada de la enfermedad.',
+        'Vamos a los números, que son pocos. Los medimos con la hemoglobina glicosilada, el examen que resume el azúcar de los últimos meses. Una revisión de 61 ensayos comparó cada familia con placebo. La mayoría la bajó entre **medio punto y un punto y cuarto**. Y casi todo el efecto se vio en los primeros tres a seis meses [4]. Si a los tres meses no se movió, pregunta primero si la persona lo está tomando.',
+        '¿Hay una familia ganadora? Menos de lo que se cree. Agregadas a la metformina, todas bajaron entre 0,6 y 1 punto, sin una vencedora clara [5]. También cuenta el punto de partida: quien empieza más alto suele bajar más [4].',
+        'Ahora, una verdad incómoda: el efecto no es eterno. En un ensayo llamado ADOPT, el control con un solo fármaco se perdió antes con glibenclamida que con metformina [6]. Y en otro, llamado GRADE, participaron más de 5.000 personas que ya tomaban metformina. Todas recibieron un segundo fármaco. Aun así, en cinco años, **7 de cada 10 no pudieron mantenerse por debajo de 7 %** [7].',
+        'Cuéntaselo así a la persona: «Necesitar otro medicamento con los años no quiere decir que usted falló. Es lo que suele pasar con esta enfermedad». Esa frase quita mucha culpa.',
       ],
     },
     {
       titulo: 'Hipoglucemia y peso: lo que la persona nota',
       parrafos: [
-        'Aquí las familias sí se separan. Entre las clásicas, **las sulfonilureas son las que causan hipoglucemia** por sí solas [1]. En el ensayo CAROLINA la tuvo el 37,7 % de quienes tomaron glimepirida y el 10,6 % de quienes tomaron linagliptina, en unos seis años [8].',
-        'Las hipoglucemias graves son mucho menos frecuentes, pero siguen el mismo patrón. En GRADE las tuvo el 2,2 % con glimepirida y el 0,7 % con sitagliptina [7]. El peligro crece en personas frágiles o mayores que viven solas [1]. También merece atención quien maneja o trabaja en alturas.',
-        'Con el peso pasa algo parecido. Frente al tratamiento habitual, las personas con pioglitazona o rosiglitazona pesaron en promedio 2,8 kg más, y con sulfonilureas, 1,8 kg más [9]. La metformina y los inhibidores de DPP-4 son casi neutros [1]. Con pioglitazona, parte de ese aumento es líquido retenido [2].',
+        'Aquí las familias sí se separan. Entre las clásicas, **las que causan hipoglucemia por sí solas son las sulfonilureas** [1]. Mira la diferencia en un ensayo que duró unos seis años, el CAROLINA. La tuvieron casi 38 de cada 100 personas con glimepirida. Con linagliptina, casi 11 de cada 100 [8].',
+        'Las hipoglucemias graves son mucho menos frecuentes, pero siguen el mismo patrón. En GRADE las tuvo el 2,2 % con glimepirida y el 0,7 % con sitagliptina [7]. ¿En quién preocupan más? En personas frágiles o mayores que viven solas [1]. Y también en quien maneja o trabaja en alturas. ¿Te acuerdas de Nelson, el del taxi? Ve pensando qué le preguntarías antes de entregarle.',
+        'Con el peso pasa algo parecido. Frente al tratamiento habitual, las personas con pioglitazona o su pariente rosiglitazona pesaron casi 3 kilos más. Con sulfonilureas, casi 2 kilos más [9]. La metformina y los inhibidores de DPP-4 casi no lo mueven [1]. Un detalle importante: con pioglitazona, parte de ese aumento no es grasa, es líquido retenido [2].',
       ],
     },
     {
       titulo: 'Corazón y riñón: lo que cambió la elección',
       parrafos: [
-        'Durante años la metformina fue el primer paso para casi todos: es eficaz, barata y rara vez causa hipoglucemia [1]. El consenso de 2026 de las asociaciones americana y europea de diabetes (**ADA y EASD**) cambió la primera pregunta. Ya no es «¿cuánto está la HbA1c?», sino «**¿qué órganos hay que proteger?**».',
-        'Si la persona tiene **enfermedad cardiovascular, insuficiencia cardíaca o enfermedad renal crónica (ERC)**, van primero un **iSGLT2**, un **agonista de GLP-1** o los dos, elegidos entre los que demostraron beneficio. Se indican **tome o no metformina**, y aunque no necesite bajar más la glucosa [1]. En la insuficiencia cardíaca la prioridad es el iSGLT2 [1].',
-        'La razón está en los resultados. En un análisis de 816 ensayos, las dos familias redujeron la mortalidad, y los iSGLT2 disminuyeron las hospitalizaciones por insuficiencia cardíaca y la falla renal [9]. Ninguna familia clásica reúne esos beneficios [1]. La pioglitazona, además, **aumentó** las hospitalizaciones por insuficiencia cardíaca [9].',
-        'Queda una duda honesta. Que el beneficio no dependa de la metformina se dedujo de subgrupos, no de ensayos hechos para probarlo. Por eso el consenso acepta que algunos médicos prefieran conservarla [1]. **«Con o sin metformina» no quiere decir «hay que quitarla».**',
+        'Durante años, la respuesta fue la misma para casi todos: metformina primero. Es eficaz, barata y rara vez causa hipoglucemia [1]. Pero en 2026, las asociaciones americana y europea de diabetes cambiaron la primera pregunta. Antes era: ¿cuánto está el azúcar? Ahora es: **¿qué órganos hay que proteger?**',
+        'Si la persona tiene **enfermedad cardiovascular, insuficiencia cardíaca o enfermedad renal crónica**, van primero otras dos familias. Una, los inhibidores de SGLT2. La otra, los agonistas de GLP-1. Puede ser una o las dos, escogidas entre las que demostraron beneficio. Se indican **tome o no metformina**, y aunque no necesite bajar más la glucosa [1]. Y si hay insuficiencia cardíaca, la prioridad es el inhibidor de SGLT2 [1].',
+        '¿Por qué? Por los resultados. En un análisis de 816 ensayos, las dos familias redujeron la mortalidad. Los inhibidores de SGLT2 además disminuyeron las hospitalizaciones por insuficiencia cardíaca y la falla del riñón [9]. Ninguna familia clásica reúne esos beneficios [1]. Y la pioglitazona hizo lo contrario: **aumentó** las hospitalizaciones por insuficiencia cardíaca [9]. Piensa en Amparo. ¿Le entregarías esa caja sin llamar antes?',
+        'Queda una duda honesta. Que el beneficio no dependa de la metformina se dedujo de grupos dentro de los estudios, no de ensayos hechos para probarlo. Por eso el consenso acepta que algunos médicos prefieran conservarla [1]. Quédate con esto: **«con o sin metformina» no quiere decir «hay que quitarla»**. Piensa en Rodrigo, el del infarto: la metformina no le sobra. ¿Qué le falta? Lo resolvemos juntos más adelante.',
       ],
     },
     {
       titulo: 'Cuándo un clásico sigue siendo buena opción',
       parrafos: [
-        'El consenso propone para la mayoría un iSGLT2 o un agonista de GLP-1 desde temprano. También reconoce que los clásicos, en especial la metformina, conservan su valor [1]. Hay tres situaciones frecuentes.',
-        '**Riesgo bajo.** Con glucosa apenas elevada, poco exceso de peso y ningún órgano afectado, se puede avanzar paso a paso [1]. En personas con riesgo cardiovascular bajo, una comparación de cientos de ensayos no encontró diferencias entre fármacos en los desenlaces vasculares [10].',
-        '**Los nuevos no se toleran o están contraindicados.** Entonces se elige entre los clásicos según eficacia y efectos adversos. Un inhibidor de DPP-4, por ejemplo, encaja en una persona mayor con glucosa levemente alta o con mucho riesgo de hipoglucemia [1].',
-        '**No hay acceso.** Un fármaco excelente que no se consigue no protege a nadie. El consenso clasifica como de bajo costo la metformina, las sulfonilureas y la pioglitazona, y pide reservar los más caros, si no alcanzan para todos, a quienes tienen mayor riesgo [1]. Es una clasificación internacional: en Colombia confirma cobertura, disponibilidad y precio **antes** de proponer un cambio.',
+        'Entonces, ¿los clásicos ya no sirven? Claro que sirven. El consenso propone las familias nuevas desde temprano para la mayoría, y a la vez reconoce que los clásicos conservan su valor, en especial la metformina [1]. Vamos a ver tres situaciones frecuentes.',
+        '**La primera: riesgo bajo.** La glucosa está apenas elevada, hay poco exceso de peso y ningún órgano afectado. Ahí se puede avanzar paso a paso [1]. En personas con riesgo cardiovascular bajo, una comparación de cientos de ensayos no encontró diferencias entre fármacos en infartos, ictus ni muerte cardiovascular [10].',
+        '**La segunda: los nuevos no se toleran o están contraindicados.** Entonces se elige entre los clásicos, según lo que bajan y lo que molestan. Un inhibidor de DPP-4, por ejemplo, encaja en una persona mayor con la glucosa levemente alta, o con mucho riesgo de hipoglucemia [1].',
+        '**La tercera: no hay acceso.** Un fármaco excelente que no se consigue no protege a nadie. El consenso clasifica como de bajo costo la metformina, las sulfonilureas y la pioglitazona. Y si los más caros no alcanzan para todos, pide reservarlos a quienes tienen mayor riesgo [1]. Es una clasificación internacional. En Colombia, confirma cobertura, disponibilidad y precio **antes** de proponer un cambio.',
       ],
     },
     {
       titulo: 'Cinco preguntas ante cualquier fórmula',
       parrafos: [
-        'No necesitas memorizar todas las guías para detectar un problema. Necesitas hacer siempre las mismas preguntas, en el mismo orden. La primera busca lo que **falta** en la fórmula. Las tres siguientes, lo que **sobra** o hace daño. La última, lo que impide que funcione en la vida real.',
-        'Tu papel es preguntar, registrar y contactar al médico con una propuesta concreta. No cambias la fórmula por tu cuenta, y nadie debería dejar un antidiabético sin tener claro qué lo reemplaza.',
-        'En las próximas clases verás a fondo la dosis y la seguridad de la metformina, los inhibidores de DPP-4, y las sulfonilureas con la pioglitazona. La unidad cierra con un caso para aplicar las cinco preguntas. En todas ellas volverás a la tabla comparativa de esta clase [1].',
+        'Cerremos con una herramienta que te puedes llevar hoy al trabajo. No necesitas memorizar todas las guías. Necesitas hacer siempre las mismas cinco preguntas, en el mismo orden.',
+        'Una: ¿hay enfermedad del corazón o del riñón que pida un fármaco protector? Dos: ¿cuánto filtra el riñón, y la dosis le corresponde? Tres: ¿qué riesgo de hipoglucemia tiene esta persona? Cuatro: ¿hay retención de líquidos o huesos frágiles? Y cinco: ¿puede conseguirlo y pagarlo? La primera busca lo que **falta**. Las tres siguientes, lo que **sobra** o hace daño. La última, lo que impide que funcione en la vida real.',
+        'Tu papel es preguntar, registrar y contactar al médico con una propuesta concreta. No cambias la fórmula por tu cuenta. Y nadie debería dejar un medicamento para la diabetes sin tener claro qué lo reemplaza.',
+        'En las próximas clases veremos cada familia a fondo, y la unidad cierra con un caso para aplicar las cinco preguntas. Cuando dudes, vuelve a la tabla comparativa de esta clase [1].',
       ],
     },
   ],
@@ -126,7 +137,7 @@ export default {
     {
       tipo: 'grafico', despuesDe: 2,
       titulo: 'Cuánto baja la HbA1c cada familia frente a placebo',
-      alt: 'Todas bajan cerca de un punto de HbA1c: las sulfonilureas 1,25, la metformina y la pioglitazona 1, y los inhibidores de DPP-4 0,75.',
+      alt: 'Las cuatro familias bajan cerca de un punto de HbA1c. Las sulfonilureas, un poco más; los inhibidores de DPP-4, un poco menos.',
       eje: 'Puntos porcentuales de HbA1c que baja frente a placebo. Valores aproximados.',
       barras: [
         { etiqueta: 'Sulfonilureas', valor: 1.25, rotulo: 'cerca de 1,25', tono: 'normal' },
@@ -140,7 +151,7 @@ export default {
     {
       tipo: 'grafico', despuesDe: 2,
       titulo: 'A cuántas personas les dejó de alcanzar un solo fármaco',
-      alt: 'A los cinco años, el tratamiento con un solo fármaco falló en el 34 % con glibenclamida, el 21 % con metformina y el 15 % con rosiglitazona.',
+      alt: 'A los cinco años, un solo fármaco dejó de alcanzar en una de cada tres personas con glibenclamida, una de cada cinco con metformina y casi una de cada siete con rosiglitazona.',
       eje: 'Porcentaje acumulado de personas en quienes falló el tratamiento a los 5 años.',
       barras: [
         { etiqueta: 'Glibenclamida', valor: 34, rotulo: '34 %', tono: 'alerta' },
@@ -174,7 +185,7 @@ export default {
     {
       tipo: 'clave', despuesDe: 4, variante: 'alerta',
       titulo: 'Pioglitazona e insuficiencia cardíaca no van juntas',
-      texto: 'Las hospitalizaciones por insuficiencia cardíaca fueron más frecuentes con su familia que con el tratamiento habitual: razón de probabilidades de 1,54, con intervalo de 1,27 a 1,88 [9]. Si ves esa combinación, **llama antes de entregar**.',
+      texto: 'Las hospitalizaciones por insuficiencia cardíaca fueron más frecuentes con su familia que con el tratamiento habitual [9]. Si ves esa combinación, **llama antes de entregar**.',
     },
     {
       tipo: 'flujo', despuesDe: 6,

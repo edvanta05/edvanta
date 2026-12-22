@@ -41,8 +41,13 @@ export function guionDeClase(titulo, d) {
     capitulo = p.capitulo;
     const cuerpo = p.items
       ? p.items.map(punto).join(' ')
-      : p.figura !== undefined && d.figuras[p.figura].tipo !== 'clave' ? `En la figura: ${punto(p.texto)}` : punto(p.texto);
-    const entrada = p.id === 'situacion' ? `${punto(titulo)} ${punto(p.titulo)}` : nuevo ? punto(p.titulo) : '';
+      : p.imagen !== undefined ? `En la imagen: ${punto(p.texto)}`
+        : p.figura !== undefined && d.figuras[p.figura].tipo !== 'clave' ? `En la figura: ${punto(p.texto)}` : punto(p.texto);
+    // La bienvenida y el objetivo ya se presentan solos; «Empecemos» da paso a la situación.
+    const entrada = p.id === 'bienvenida' || p.id === 'objetivo' ? ''
+      : p.id === 'situacion' ? `${d.bienvenida ? 'Empecemos.' : punto(titulo)} ${punto(p.titulo)}`
+        : p.id === 'objetivos' ? punto(p.titulo)
+          : nuevo ? punto(p.titulo) : '';
     return { id: p.id, tema: capitulo, texto: pronunciar(`${entrada} ${cuerpo}`.trim()) };
   });
 }

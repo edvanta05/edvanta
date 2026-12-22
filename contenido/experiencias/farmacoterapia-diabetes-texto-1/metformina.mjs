@@ -12,9 +12,11 @@ export default {
   titulo: 'Metformina: mecanismo, indicaciones, dosificación y ajuste por función renal',
   estiloCitas: 'vancouver',
   duracion: 25,
+  bienvenida: { texto: 'Te damos la bienvenida al Curso de Farmacoterapia de la Diabetes. La clase de hoy es sobre la metformina, uno de los medicamentos que más vas a entregar en tu vida profesional. Vamos a recorrerla con calma: qué hace en el cuerpo, a quién le sirve, cómo se empieza y cuánta permite cada riñón. Está escrita para que la entiendas igual si la lees o si la escuchas. Cuando aparezca un término nuevo, lo explicamos ahí mismo.' },
+  objetivo: 'El objetivo es sencillo de decir y muy útil en el mostrador: que al ver una fórmula de metformina sepas si la dosis es segura para esa persona, y que puedas explicarle cómo tomarla sin que la abandone.',
   gancho: {
     titulo: 'La misma creatinina, dos decisiones distintas',
-    texto: 'Un hombre y una mujer, ambos de 70 años, llegan a la farmacia con la misma fórmula: metformina de 850 mg, tres veces al día. Los dos traen la misma creatinina: 1,4 mg/dL. Uno puede seguir con metformina a una dosis algo menor. La otra está tomando más del doble de lo que su riñón permite. Mirando solo la creatinina, nadie notaría la diferencia. Al final de esta clase sabrás encontrarla en dos minutos.',
+    texto: 'Imagina esta escena. Un hombre y una mujer llegan a la farmacia. Los dos tienen 70 años. Los dos traen la misma fórmula: metformina de 850 mg, tres veces al día. Y los dos tienen la misma creatinina: 1,4 mg/dL. Parecen el mismo caso, pero no lo son. Él puede seguir con metformina, a una dosis algo menor. Ella está tomando más del doble de lo que su riñón permite. ¿Cómo lo supimos? Guarda la pregunta: al final de la clase vas a poder responderla en dos minutos.',
   },
   ilustraciones: [
     {
@@ -23,9 +25,16 @@ export default {
       pie: 'La primera entrega de metformina es el mejor momento para explicar qué va a sentir la persona y cuándo consultar.',
     },
     {
-      tipo: 'lamina', despuesDe: 1, src: '/img/clases/metformina.svg', ancho: 600, alto: 640,
-      alt: 'Tronco humano con cuatro paradas numeradas: el comprimido se traga, se absorbe en el intestino, actúa en el hígado y sale por el riñón igual a como entró.',
-      pie: 'El recorrido de la metformina. Como sale por el riñón sin transformarse, la función renal decide la dosis.',
+      tipo: 'revista', despuesDe: 1, src: '/img/clases/colon-antes-y-despues-de-metformina.webp', ancho: 1058, alto: 490,
+      alt: 'Dos imágenes de PET del abdomen de una persona. Antes de la metformina el colon casi no se ve; después aparece oscuro, sobre todo a los lados.',
+      pie: 'La misma persona, sin diabetes, antes y después de tomar metformina. Es un PET, un examen que muestra en oscuro los tejidos que captan más glucosa. A la izquierda, antes, el intestino casi no se nota. A la derecha, después, el colon aparece dibujado en negro. La vejiga se ve oscura en las dos porque por ahí sale la sustancia del examen.',
+      credito: { fuente: 'Bahler L, Holleman F, Chan MW, et al. PLoS One. 2017;12(5):e0176242, figura 2', url: 'https://doi.org/10.1371/journal.pone.0176242', licencia: 'CC BY 4.0', cambios: 'Recorte: uno de los cinco casos publicados.' },
+    },
+    {
+      tipo: 'revista', despuesDe: 5, src: '/img/clases/glomerulo-de-control.webp', ancho: 588, alto: 438,
+      alt: 'Corte de riñón visto al microscopio. En el centro, un glomérulo: un ovillo redondo de vasos diminutos rodeado por un espacio blanco.',
+      pie: 'Un corte de riñón visto al microscopio, de una persona sin diabetes. El ovillo redondo rodeado por un espacio blanco es un glomérulo, uno de los muchos filtros que tiene cada riñón. La tasa de filtración estima cuánto trabajan todos juntos.',
+      credito: { fuente: "D'Marco L, Puchades MJ, Escudero-Saiz V, et al. J Diabetes Res. 2022;2022:3893853, figura 1", url: 'https://doi.org/10.1155/2022/3893853', licencia: 'CC BY 4.0', cambios: 'Recorte: panel D, del grupo de control.' },
     },
   ],
   activacion: [
@@ -63,50 +72,57 @@ export default {
     {
       titulo: 'Dónde actúa: primero el hígado',
       parrafos: [
-        'En la diabetes tipo 2, el hígado sigue fabricando glucosa aunque ya haya suficiente en la sangre. La metformina frena esa fábrica: su efecto principal es **reducir la gluconeogénesis hepática** [2]. El músculo también capta más glucosa, aunque parte de esa mejoría parece una consecuencia de tener la glucemia más baja [2].',
-        'El intestino también participa. En un ensayo, una formulación que casi no pasaba a la sangre conservó buena parte del efecto sobre la glucosa, y sus autores propusieron el intestino como sitio principal de acción [3]. Otros investigadores mantienen que lo principal ocurre en el hígado [2]. **Los expertos aún no se ponen de acuerdo** en el detalle molecular, y conviene decirlo así.',
-        'Hay algo que sí está claro y que usarás a diario: la metformina no estimula la secreción de insulina. Por eso, sola, no produce hipoglucemia [1].',
+        'Empecemos por el hígado. Piensa en él como una fábrica de glucosa. En una persona sin diabetes, esa fábrica baja el ritmo cuando ya hay suficiente azúcar en la sangre. En la diabetes tipo 2 no baja: sigue produciendo, incluso de noche. La metformina frena esa fábrica, y ese es su efecto principal [2]. El nombre técnico es **gluconeogénesis hepática**, que quiere decir fabricar glucosa nueva en el hígado.',
+        'El músculo también ayuda, porque capta algo más de glucosa. Parte de esa mejoría parece una consecuencia de tener el azúcar más bajo [2].',
+        'Y falta un tercer lugar: el intestino. En un ensayo probaron una metformina que casi no pasaba a la sangre. Aun así, conservó buena parte del efecto. Sus autores propusieron que el sitio principal era el intestino [3]. Otros investigadores siguen pensando que es el hígado [2]. **El detalle molecular todavía se discute**, y está bien decirlo así.',
+        'Lo que no se discute es la idea que vas a usar todos los días: la metformina no le pide más insulina al páncreas. Por eso, cuando se toma sola, no produce hipoglucemia, es decir, no baja el azúcar más de la cuenta [1].',
       ],
     },
     {
       titulo: 'Para quién es y cuánto se puede esperar',
       parrafos: [
-        'La ficha técnica la indica en la diabetes tipo 2 cuando la dieta y el ejercicio no bastan, sola o combinada, en adultos y desde los 10 años [1]. Las guías la siguen usando, con un cambio importante. Si la persona tiene enfermedad cardiovascular, insuficiencia cardíaca o enfermedad renal crónica, recomiendan un fármaco con beneficio demostrado en esos órganos: un inhibidor de SGLT2, un agonista de GLP-1 o ambos. Y lo recomiendan **con metformina o sin ella** [4].',
-        'Un metanálisis encontró que baja la hemoglobina glicosilada (HbA1c) **1,1 puntos porcentuales** en monoterapia, algo menos cuando se agrega a otros tratamientos, y más con dosis altas [5]. En un ensayo de búsqueda de dosis, la diferencia frente a placebo fue de 0,6 puntos con 500 mg al día y de 2,0 puntos con 2.000 mg [6].',
-        'También hay datos a largo plazo. En el UKPDS 34, las personas con sobrepeso y diabetes reciente que recibieron metformina tuvieron un 32 % menos de complicaciones de la diabetes que las tratadas con dieta [7]. Es un estudio de 1998 con un grupo pequeño, así que apoya su uso, pero no reemplaza a los fármacos con beneficio cardiovascular probado hoy.',
+        '¿A quién le sirve? La ficha técnica la indica en la diabetes tipo 2 cuando la alimentación y el ejercicio no alcanzan. Se usa sola o combinada, en adultos y en niños desde los 10 años [1].',
+        'Las guías la siguen recomendando, con un cambio importante. Si la persona tiene enfermedad del corazón, insuficiencia cardíaca o enfermedad renal crónica, necesita además un fármaco que haya demostrado proteger esos órganos. Son dos familias: los inhibidores de SGLT2 y los agonistas de GLP-1. Y se recomiendan **con metformina o sin ella** [4].',
+        'Ahora, ¿cuánto baja? Lo medimos con la hemoglobina glicosilada, el examen que resume el azúcar de los últimos tres meses. En promedio, la metformina sola la baja cerca de **un punto**. Baja algo menos cuando se suma a otros tratamientos, y más cuando la dosis es alta [5]. En un ensayo, 500 mg al día la bajaron 0,6 puntos, y 2.000 mg, dos puntos completos [6].',
+        '¿Y a largo plazo? Hay un estudio famoso, el UKPDS. Allí, las personas con sobrepeso y diabetes reciente que tomaron metformina tuvieron un 32 % menos de complicaciones que quienes solo hicieron dieta [7]. Es de 1998 y el grupo era pequeño. Apoya su uso, pero no reemplaza a los fármacos que hoy tienen beneficio probado en el corazón.',
       ],
     },
     {
       titulo: 'Empezar bajo y subir despacio',
       parrafos: [
-        'El intestino marca el ritmo. La ficha técnica europea parte de 500 u 850 mg, dos o tres veces al día, con las comidas o después de ellas, y revisa la dosis a los 10 o 15 días [1]. La guía KDIGO propone un inicio más suave: 500 u 850 mg **una vez al día**, con aumentos de esa misma cantidad cada 7 días [8]. Si a la persona le preocupan las molestias digestivas, la segunda opción es razonable.',
-        'El máximo europeo es de **3.000 mg al día**, repartidos en tres tomas [1]. En Estados Unidos es de 2.000 o 2.550 mg, según la presentación [4]. En Colombia, confírmalo en la ficha autorizada por el INVIMA para el producto que dispensas.',
-        'Antes de subir, haz dos preguntas: ¿la glucosa todavía lo necesita? ¿el estómago lo tolera? Si la segunda respuesta es no, espera una semana más en el mismo escalón. Una dosis media que la persona sí toma sirve más que una dosis alta que abandona.',
+        'Si te quedas con una sola frase de esta parte, que sea esta: **el intestino marca el ritmo**.',
+        'La ficha técnica europea empieza con 500 u 850 mg, dos o tres veces al día, con las comidas o después de ellas. A los diez o quince días se revisa la dosis [1]. La guía KDIGO, que es la de los especialistas en riñón, propone algo más suave. Una sola toma al día, y cada semana se agrega otra igual [8]. Si a la persona le preocupa el estómago, este camino es razonable.',
+        '¿Hasta dónde se sube? En Europa, el máximo es de **3.000 mg al día**, repartidos en tres tomas [1]. En Estados Unidos es de 2.000 o 2.550 mg, según la presentación [4]. En Colombia, confírmalo en la ficha que autorizó el INVIMA para el producto que entregas.',
+        'Antes de cada aumento, haz dos preguntas. Primera: ¿la glucosa todavía lo necesita? Segunda: ¿el estómago lo tolera? Si la segunda respuesta es no, espera una semana más en el mismo escalón. Una dosis media que la persona sí toma vale más que una dosis alta que deja en el cajón.',
       ],
     },
     {
       titulo: 'Lo que la persona va a sentir, y lo que no',
       parrafos: [
-        'Las náuseas, la diarrea y el dolor abdominal son **muy frecuentes al comienzo** y casi siempre desaparecen solos. Ayuda repartir la dosis, tomarla con comida y subirla despacio [1]. Díselo antes de que ocurra: quien sabe que la molestia suele pasar tiene menos motivos para dejar el tratamiento.',
-        'Si las molestias siguen, la ADA sugiere probar la liberación prolongada [4]. Es razonable, con expectativas realistas: en un metanálisis redujo la dispepsia, pero no cambió de forma clara la diarrea ni las náuseas [9].',
-        'La falta de **vitamina B12** no se siente al principio. El uso prolongado reduce su absorción y puede causar deficiencia [10]. KDIGO aconseja medirla cuando el tratamiento supera los cuatro años [8]. Hazlo antes si hay anemia, hormigueo o una dieta sin alimentos de origen animal: una neuropatía por falta de B12 puede confundirse con la de la diabetes.',
+        'Hablemos de lo que la persona te va a contar. Náuseas, diarrea y dolor de estómago son **muy frecuentes al comienzo**. Casi siempre desaparecen solos. Ayuda repartir la dosis, tomarla con comida y subirla despacio [1].',
+        'El truco está en decirlo antes. Puedes usar palabras como estas: «Los primeros días puede sentir el estómago revuelto. Suele pasar. Si no pasa, me llama y lo ajustamos». Quien sabe que la molestia es pasajera tiene menos razones para dejar el tratamiento.',
+        '¿Y si no pasa? La Asociación Americana de Diabetes, la ADA, sugiere probar la tableta de liberación prolongada, que suelta el medicamento poco a poco [4]. Vale la pena intentarlo, con expectativas realistas. Cuando se reunieron los estudios, redujo la mala digestión, pero no cambió de forma clara la diarrea ni las náuseas [9].',
+        'Ahora, lo que la persona no va a sentir: la falta de **vitamina B12**. El uso prolongado de metformina reduce su absorción [10]. Al principio no da señales. KDIGO aconseja medirla cuando el tratamiento pasa de cuatro años [8]. Hazlo antes si hay anemia, hormigueo o una dieta sin alimentos de origen animal. ¿Por qué importa tanto? Porque un hormigueo por falta de B12 se puede confundir con el de la diabetes, y este sí se corrige.',
       ],
     },
     {
       titulo: 'La dosis la decide la TFG',
       parrafos: [
-        'La metformina sale del cuerpo por el riñón sin transformarse, con una semivida cercana a 5 horas [8]. Si el riñón filtra menos, se acumula. Por eso la TFG se calcula **antes de empezar** y luego al menos una vez al año; cada 3 a 6 meses si hay riesgo de que empeore o si la persona es mayor [1].',
-        'Usa la ecuación CKD-EPI 2021, que combina creatinina, edad y sexo y ya no incluye la raza [11]. La creatinina sola engaña, sobre todo en personas mayores o con poco músculo.',
-        'Durante años, muchas personas dejaron la metformina en cuanto la creatinina subía. En 2016 la Agencia Europea de Medicamentos revisó los datos y permitió usarla con TFG entre 30 y 59, con la dosis ajustada. **Por debajo de 30 sigue contraindicada** [12].',
-        'Entre 30 y 44 hay que distinguir dos situaciones. Si la persona **ya la toma**, las guías coinciden en reducir la dosis. Si se trata de **empezar**, no coinciden: la ADA no lo recomienda [4] y KDIGO lo acepta con la mitad de la dosis [8]. Es una decisión del médico tratante, con los factores de riesgo sobre la mesa.',
+        'Llegamos al centro de la clase: el riñón. La metformina entra al cuerpo y sale por la orina igual a como entró. Si el riñón filtra menos, el medicamento se acumula. Así de simple.',
+        'Por eso necesitas un número: la tasa de filtración glomerular, o TFG. Te dice cuánta sangre limpian los riñones por minuto. Se calcula **antes de empezar** y luego al menos una vez al año. Si la persona es mayor, o su riñón está en riesgo, cada tres a seis meses [1].',
+        '¿Y la creatinina? Sola, engaña, sobre todo en personas mayores o con poco músculo. La TFG se obtiene con una calculadora que combina creatinina, edad y sexo. Hoy se usa la ecuación CKD-EPI del año 2021, que ya no incluye la raza [11].',
+        'Durante años, muchas personas dejaron la metformina apenas subía su creatinina. En 2016, la Agencia Europea de Medicamentos revisó los datos. Permitió usarla con una TFG de 30 a 59, ajustando la dosis. **Por debajo de 30 sigue contraindicada** [12].',
+        'Queda una zona gris: de 30 a 44. Ahí hay dos situaciones. Si la persona **ya la toma**, las guías coinciden en reducir la dosis. Si se trata de **empezar**, no coinciden. La ADA no lo recomienda [4]. KDIGO lo acepta, con la mitad de la dosis [8]. Es una decisión del médico tratante, con los riesgos sobre la mesa.',
+        'Y un truco para recordar los máximos: baja un escalón de mil en mil. Tres mil con una TFG de 60 o más. Dos mil, de 45 a 59. Mil, de 30 a 44. Y cero por debajo de 30.',
       ],
     },
     {
       titulo: 'Cuándo se detiene',
       parrafos: [
-        'El riesgo que se quiere evitar es la **acidosis láctica**: muy rara, pero grave. Una revisión estimó entre 3 y 10 casos por cada 100.000 personas tratadas al año, una cifra parecida a la de quienes tienen diabetes y no toman metformina [13]. En una cohorte grande, el riesgo de acidosis solo aumentó con claridad cuando la TFG bajó de 30 [14].',
-        'La TFG de hace tres meses no sirve si hoy la persona está deshidratada. Con vómito o diarrea intensos, fiebre o poca ingesta de líquidos, la metformina **se interrumpe de forma temporal** y se consulta. También está contraindicada en infección grave, choque, insuficiencia cardíaca descompensada, insuficiencia hepática y alcoholismo [1].',
-        'Hay dos pausas programadas: el contraste yodado intravascular y la cirugía con anestesia general, espinal o epidural. Se reinicia después de 48 horas, y solo si la función renal se revisó y está estable [1]. Las estudiarás a fondo en la próxima clase.',
+        '¿Qué es lo que queremos evitar con tanto cuidado? Se llama **acidosis láctica**: el ácido láctico se acumula en la sangre. Es muy rara, pero grave. Una revisión calculó entre 3 y 10 casos al año por cada cien mil personas tratadas. Es una cifra parecida a la de quienes tienen diabetes y no toman metformina [13]. En un estudio con muchas personas, el riesgo solo aumentó con claridad cuando la TFG bajó de 30 [14].',
+        'Aquí hay una trampa. La TFG de hace tres meses no sirve si hoy la persona está deshidratada. Piensa en alguien con vómito, diarrea intensa o fiebre, que casi no ha bebido. Su riñón de hoy no es el del último examen. En ese caso, la metformina **se interrumpe de forma temporal** y se consulta.',
+        'También está contraindicada en infección grave, choque, insuficiencia cardíaca descompensada, insuficiencia hepática y alcoholismo [1].',
+        'Y hay dos pausas que se programan. Una, cuando van a aplicar contraste yodado en la vena o en la arteria. La otra, cuando hay cirugía con anestesia general, espinal o epidural. Se reinicia después de 48 horas, solo si la función del riñón se revisó y está estable [1]. Las veremos a fondo en la próxima clase.',
       ],
     },
   ],
@@ -126,7 +142,7 @@ export default {
     {
       tipo: 'grafico', despuesDe: 2,
       titulo: 'Cuánto baja la HbA1c según con qué se use',
-      alt: 'Reducción media de la HbA1c: 1,12 puntos en monoterapia, 0,95 al agregarla a otro fármaco oral y 0,60 al agregarla a insulina, con sus intervalos de confianza.',
+      alt: 'La metformina baja más la HbA1c cuando se usa sola: algo más de un punto. Al sumarla a insulina, algo más de medio punto.',
       eje: 'Puntos porcentuales de HbA1c que baja frente al control. El punto es la media y la línea, el intervalo de confianza del 95 %.',
       barras: [
         { etiqueta: 'Metformina sola', valor: 1.12, min: 0.92, max: 1.32, rotulo: '1,12 (0,92–1,32)', tono: 'normal' },
@@ -152,7 +168,7 @@ export default {
     {
       tipo: 'tabla', despuesDe: 5,
       titulo: 'Metformina según la TFG: lo que dicen tres fuentes',
-      alt: 'Tabla con la dosis máxima diaria de la ficha técnica europea y las recomendaciones de ADA y KDIGO para cada rango de TFG.',
+      alt: 'A medida que baja la TFG baja la dosis máxima, y con menos de 30 la metformina no se usa. Entre 30 y 44, las guías no coinciden sobre si se puede empezar.',
       columnas: ['TFG (ml/min/1,73 m²)', 'Dosis máxima al día (ficha europea) [1]', 'ADA 2026 [4]', 'KDIGO 2022 [8]'],
       filas: [
         ['60 a 89', '3.000 mg. Considerar reducirla si la TFG va bajando.', 'Usar.', 'Usar. Control al menos anual.'],
@@ -165,7 +181,7 @@ export default {
     {
       tipo: 'grafico', despuesDe: 6,
       titulo: 'Riesgo de acidosis con metformina según la TFG',
-      alt: 'Razón de riesgo ajustada de acidosis con metformina frente a no usarla: 1,16 con TFG de 45 a 59, 1,09 con TFG de 30 a 44 y 2,07 con TFG menor de 30.',
+      alt: 'El riesgo de acidosis con metformina casi no cambia mientras la TFG sea de 30 o más. Por debajo de 30, se duplica.',
       eje: 'Riesgo de hospitalización por acidosis frente a personas que no usaban metformina (razón de riesgo ajustada, intervalo de confianza del 95 %).',
       barras: [
         { etiqueta: 'TFG 45 a 59', valor: 1.16, min: 0.95, max: 1.41, rotulo: '1,16 (0,95–1,41)', tono: 'normal' },

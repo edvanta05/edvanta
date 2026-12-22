@@ -12,5 +12,5 @@ import sulfonilureasPioglitazona from './sulfonilureas-pioglitazona.mjs';
 import casoErc from './caso-erc-glibenclamida.mjs';
 
 export const CURSO = 'Curso de Farmacoterapia de la Diabetes';
-export const MIGRACION = '205_clases_texto_farmacoterapia_diabetes_1.sql';
+export const MIGRACION = '207_clases_texto_farmacoterapia_diabetes_1b.sql';
 export const CLASES = [introduccionOrales, metformina, seguridadMetformina, dpp4, sulfonilureasPioglitazona, casoErc];

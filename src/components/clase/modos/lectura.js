@@ -1,5 +1,6 @@
 /** Dónde va la persona en la lectura: lo recuerda este dispositivo. */
 import { useEffect } from 'react';
+import { esApertura } from '../../../../api/lib/partes-de-clase.js';
 
 const llave = (clave) => `edv-lectura:${clave}`;
 
@@ -32,7 +33,7 @@ export function useRecordarLectura(clave, activa) {
     const anotar = () => {
       espera = null;
       const id = parteALaVista();
-      if (!id || id === 'situacion') return;
+      if (!id || esApertura(id)) return;
       try {
         if (id === 'resumen') localStorage.removeItem(llave(clave)); else localStorage.setItem(llave(clave), id);
       } catch { /* sin almacenamiento: no se recuerda */ }

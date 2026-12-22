@@ -7,9 +7,11 @@ export default {
   titulo: 'Seguridad de la metformina: efectos digestivos, vitamina B12, acidosis láctica, contraste y cirugía',
   estiloCitas: 'vancouver',
   duracion: 25,
+  bienvenida: { texto: 'Te damos la bienvenida al Curso de Farmacoterapia de la Diabetes. En la clase anterior vimos cómo se usa la metformina. Hoy vamos a hablar de lo que puede salir mal: el estómago, la vitamina B12, la acidosis láctica, el contraste y la cirugía. Suena a lista larga, pero no lo es. Casi todo se resuelve con una pregunta: ¿sigue, se pausa o va a urgencias? Vamos por partes.' },
+  objetivo: 'El objetivo de esta clase es que puedas responder con seguridad una llamada sobre la metformina: qué molestia se espera, qué señal obliga a ir a urgencias, y cuándo se pausa y cuándo se vuelve a tomar.',
   gancho: {
     titulo: 'Tres llamadas en una mañana',
-    texto: 'Contestas el teléfono de la farmacia. Rosa tiene vómito desde anoche y pregunta si toma su metformina con agua. Julio tiene mañana una tomografía con contraste y su vecino le dijo que debía suspenderla desde hace dos días. Marta la toma hace ocho años, siente hormigueo en los pies y ya le dijeron que «es el azúcar». Las tres preguntas son sobre el mismo medicamento y cada una tiene una respuesta distinta. En esta clase vas a responderlas.',
+    texto: 'Suena el teléfono de la farmacia. Es Rosa: tiene vómito desde anoche y pregunta si se toma su metformina con agua. Cuelgas y vuelve a sonar. Es Julio: mañana le hacen una tomografía con contraste, y su vecino le dijo que debía suspenderla desde hace dos días. La tercera llamada es de Marta. La toma hace ocho años, siente hormigueo en los pies y ya le dijeron que «es el azúcar». Tres preguntas sobre el mismo medicamento, y cada una tiene una respuesta distinta. En esta clase vas a responderlas.',
   },
   ilustraciones: [
     {
@@ -18,9 +20,16 @@ export default {
       pie: 'En el servicio farmacéutico se decide muchas veces al día: ¿sigue, se pausa o va a urgencias?',
     },
     {
-      tipo: 'lamina', despuesDe: 3, src: '/img/clases/seguridad-metformina.svg', ancho: 600, alto: 600,
-      alt: 'Figura humana con las señales de alarma: respiración rápida y profunda, dolor abdominal, calambres y debilidad, y orina muy poco.',
-      pie: 'Señales de alarma en quien toma metformina. La respiración rápida y profunda es la que obliga a ir de inmediato a urgencias [1].',
+      tipo: 'revista', despuesDe: 2, src: '/img/clases/lengua-por-falta-de-b12.webp', ancho: 640, alto: 426,
+      alt: 'Lengua con la punta y los bordes rojos y lisos, sin las papilas normales; la parte de atrás conserva su aspecto.',
+      pie: 'La lengua de una mujer de 65 años que tomaba metformina hacía 15 años. La punta y los bordes están rojos y lisos, porque perdieron las papilas. Llevaba dos años con ardor, y ni antibióticos ni antifúngicos la mejoraron. Tenía muy baja la vitamina B12, y también el hierro. Al corregirlos, la lengua sanó.',
+      credito: { fuente: 'Attiya N. Pan Afr Med J. 2020;37:280, figura 1', url: 'https://doi.org/10.11604/pamj.2020.37.280.19776', licencia: 'CC BY 4.0', cambios: '' },
+    },
+    {
+      tipo: 'revista', despuesDe: 2, src: '/img/clases/medula-por-falta-de-b12.webp', ancho: 1181, alto: 526,
+      alt: 'Resonancia del cuello en dos vistas. Flechas blancas señalan una zona más clara en la parte de atrás de la médula espinal.',
+      pie: 'Hasta dónde puede llegar una falta de B12 que nadie buscó. Es una resonancia del cuello de otra paciente, de 37 años, que no llegó ahí por la metformina. A la izquierda, de perfil. A la derecha, un corte transversal. Las flechas señalan la zona dañada de la médula, por donde viaja la sensibilidad. Había comenzado con adormecimiento en las piernas.',
+      credito: { fuente: 'Zhang Y, Luo H, Wang X, et al. BMC Psychiatry. 2023;23:129, figura 1', url: 'https://doi.org/10.1186/s12888-023-04631-0', licencia: 'CC BY 4.0', cambios: '' },
     },
   ],
   activacion: [
@@ -58,49 +67,55 @@ export default {
     {
       titulo: 'El intestino protesta al comienzo',
       parrafos: [
-        'Náuseas, diarrea, dolor abdominal y pérdida de apetito aparecen sobre todo al iniciar, y en la mayoría de los casos se resuelven solos [1]. En un ensayo, tuvo efectos adversos relacionados con el tratamiento el **28 %** de quienes tomaron metformina y el **15 %** de quienes tomaron placebo; el más común fue la diarrea [2]. Visto al revés, la mayoría no tuvo problemas.',
-        'Tienes tres herramientas, en este orden: tomarla con comida, volver al escalón anterior y subir más despacio. La liberación prolongada es la cuarta. En un ensayo citado por KDIGO, los eventos digestivos fueron casi iguales con las dos presentaciones: 23,8 % con la inmediata y 22,3 % con la prolongada [3]. Un metanálisis solo encontró menos dispepsia [4].',
-        'El momento también informa. Si la diarrea aparece **después de meses o años de buena tolerancia** y con la misma dosis, no la atribuyas a la metformina sin más. Pregunta por otros medicamentos nuevos, infecciones, pérdida de peso o sangre en las heces, y remite.',
+        'Empecemos por lo más frecuente. Náuseas, diarrea, dolor de estómago y poco apetito aparecen sobre todo al iniciar. En la mayoría de los casos se resuelven solos [1]. ¿Qué tan frecuente es? En un ensayo, tuvo molestias relacionadas con el tratamiento el **28 %** de quienes tomaron metformina. Con placebo fue el **15 %**. La más común fue la diarrea [2]. Míralo al revés: la mayoría no tuvo problemas.',
+        'Para ayudar tienes tres herramientas, en este orden. Primera, tomarla con comida. Segunda, volver al escalón anterior de la dosis. Tercera, subir más despacio.',
+        'Hay una cuarta, la tableta de liberación prolongada, y conviene no prometer demasiado. En un ensayo que cita la guía KDIGO, las molestias digestivas fueron casi iguales con las dos: cerca de 24 de cada 100 personas con la inmediata y 22 con la prolongada [3]. Cuando se reunieron varios estudios, solo bajó la mala digestión [4].',
+        'Y pon atención al calendario, porque el momento también informa. Si la diarrea aparece **después de meses o años de tolerarla bien**, y con la misma dosis, no culpes a la metformina sin más. Pregunta por medicamentos nuevos, infecciones, pérdida de peso o sangre en las heces. Y remite.',
       ],
     },
     {
       titulo: 'La vitamina B12 baja en silencio',
       parrafos: [
-        'En 2022 la agencia reguladora británica (MHRA) reclasificó la deficiencia de B12 como un **efecto adverso frecuente**: puede afectar hasta a 1 de cada 10 personas. El riesgo sube con la dosis, con los años de uso y con otros factores que ya reducen la B12, como una dieta sin alimentos de origen animal o el uso de omeprazol y similares [5].',
-        'La evidencia más sólida viene de un ensayo con placebo: después de 4,3 años con 850 mg tres veces al día, la B12 fue un 19 % más baja y hubo 7 casos más de deficiencia por cada 100 personas [6]. El dato clínico que importa es este: el hormigueo por falta de B12 se parece mucho a la neuropatía diabética, pero **tiene tratamiento**, y si se demora puede dejar secuelas [5].',
-        'La MHRA aconseja medirla cuando hay síntomas, como anemia o neuropatía nueva, y considerar controles periódicos si hay factores de riesgo [5]. KDIGO sugiere vigilarla después de cuatro años de tratamiento [3]. Si está baja, se corrige la B12 y **la metformina continúa** mientras se tolere y no haya contraindicación [5].',
+        'Volvamos a Marta: ocho años con metformina y hormigueo en los pies. ¿Es el azúcar? Puede ser. Pero hay otra causa que nadie le ha buscado.',
+        'En 2022, la agencia reguladora británica cambió su advertencia. Ahora considera la falta de B12 un **efecto adverso frecuente** de la metformina: puede afectar hasta a 1 de cada 10 personas. El riesgo sube con la dosis y con los años. También sube si la dieta no tiene alimentos de origen animal, o si la persona toma omeprazol y medicamentos parecidos [5].',
+        'La evidencia más sólida viene de un ensayo con placebo que duró algo más de cuatro años. Con metformina, la B12 quedó un 19 % más baja. Y por cada 100 personas tratadas hubo 7 casos más de deficiencia [6].',
+        'Ahora, lo que de verdad importa en el mostrador. El hormigueo por falta de B12 se parece mucho al de la neuropatía diabética. La diferencia es que **tiene tratamiento**. Y si se demora, puede dejar secuelas [5].',
+        '¿Qué propones entonces? Medirla cuando hay síntomas, como anemia o una neuropatía nueva. Considerar controles periódicos si hay factores de riesgo [5]. Y vigilarla después de cuatro años de tratamiento, como sugiere KDIGO [3]. Si está baja, se corrige la B12 y **la metformina continúa**, mientras se tolere y no haya contraindicación [5].',
       ],
     },
     {
       titulo: 'Acidosis láctica: rara, grave y casi siempre con un detonante',
       parrafos: [
-        'La metformina no se transforma: sale por el riñón tal como entró [3]. Si el riñón falla de golpe, se acumula. Y si además el cuerpo produce más lactato, como ocurre cuando falta oxígeno en los tejidos, o el hígado no logra eliminarlo, aparece el problema.',
-        'Por eso los casos se concentran en situaciones reconocibles: empeoramiento agudo del riñón, enfermedad cardiorrespiratoria, sepsis, insuficiencia hepática y **consumo excesivo de alcohol** [1]. Con la función renal conservada o moderadamente reducida, la frecuencia es de unos 3 a 10 casos por cada 100.000 personas al año, difícil de distinguir de la que tienen las personas con diabetes en general [8].',
-        'Los primeros síntomas son poco específicos: dolor abdominal, calambres y mucha debilidad. El signo que debe preocuparte es la **respiración rápida y profunda**. Ante la sospecha, la persona deja la metformina y va a urgencias de inmediato [1]. No se espera a ver si mejora.',
-        'Mira también la fórmula completa. Los antiinflamatorios (AINE), los inhibidores de la ECA, los ARA II y los diuréticos pueden reducir la función del riñón, sobre todo juntos y con deshidratación [1]. Un ibuprofeno de venta libre puede ser la pieza que faltaba.',
+        'Este es el efecto que más asusta, así que vamos a entenderlo bien. La metformina no se transforma en el cuerpo: sale por el riñón tal como entró [3]. Si el riñón falla de golpe, se acumula. Ese es el primer fallo.',
+        'Faltan otros dos. El cuerpo produce más lactato cuando a los tejidos les falta oxígeno. Y el hígado, que normalmente lo limpia, puede no lograrlo. Cuando esos fallos se juntan, aparece el problema.',
+        'Por eso los casos se concentran en situaciones que puedes reconocer: el riñón que empeora de pronto, una enfermedad del corazón o del pulmón, una infección generalizada, una falla del hígado y el **consumo excesivo de alcohol** [1]. Con el riñón conservado, o moderadamente reducido, es muy rara. Son de 3 a 10 casos al año por cada cien mil personas. Cuesta distinguirlo de lo que ocurre en la diabetes en general [8].',
+        '¿Cómo se ve? Al principio, como cualquier malestar: dolor de estómago, calambres, mucha debilidad. El signo que debe preocuparte es la **respiración rápida y profunda**, como si a la persona le faltara el aire sin haber corrido. Ante la sospecha, deja la metformina y va a urgencias de inmediato [1]. No se espera a ver si mejora.',
+        'Mira también el resto de la fórmula. Los antiinflamatorios, los diuréticos y varios medicamentos para la presión pueden reducir la función del riñón, sobre todo juntos y con deshidratación [1]. A veces la pieza que faltaba es un ibuprofeno de venta libre.',
       ],
     },
     {
       titulo: 'Enfermedad aguda: pausar hoy, reiniciar con condiciones',
       parrafos: [
-        'Con vómito o diarrea intensos, fiebre o poca ingesta de líquidos, la ficha técnica indica **interrumpir la metformina de forma temporal** y contactar a un profesional [1]. No hay que esperar el resultado de la creatinina para hacer la pausa.',
-        'Una buena indicación tiene dos partes: cuándo parar y cuándo volver. Una regla práctica es reiniciar cuando la persona come y bebe normal desde hace uno o dos días. Si la enfermedad fue intensa, si ya tenía enfermedad renal o si toma diuréticos, primero se repite la creatinina.',
-        'Pausar no significa quedarse sin plan. Durante esos días se mide la glucosa con más frecuencia y se acuerda a quién llamar si sube. Si usa insulina, **no debe suspenderla por su cuenta**.',
+        '¿Qué le dices a Rosa, la del vómito? Que hoy no la tome. Con vómito o diarrea intensos, fiebre o muy poco líquido, la ficha técnica indica **interrumpir la metformina de forma temporal** y contactar a un profesional [1]. No hay que esperar el resultado de la creatinina para hacer la pausa.',
+        'Pero una buena indicación tiene dos partes: cuándo parar y cuándo volver. Esta es una regla práctica. Se reinicia cuando la persona lleva uno o dos días comiendo y bebiendo normal. Si la enfermedad fue intensa, si ya tenía enfermedad renal o si toma diuréticos, primero se repite la creatinina.',
+        'Y pausar no es quedarse sin plan. Esos días se mide la glucosa con más frecuencia y se acuerda a quién llamar si sube. Si usa insulina, **no debe suspenderla por su cuenta**.',
       ],
     },
     {
       titulo: 'Contraste yodado: dos fuentes serias que no coinciden',
       parrafos: [
-        'El contraste no reacciona con la metformina. La preocupación es indirecta: si el contraste daña el riñón, la metformina se acumula. La ficha europea resuelve el riesgo con una regla única para el contraste intravascular: suspender antes o en el momento de la prueba y reiniciar **después de 48 horas**, con función renal revisada y estable [1].',
-        'El Colegio Americano de Radiología (ACR) es menos estricto. Si la TFG es de **30 o más**, no hay lesión renal aguda y el contraste es intravenoso, considera que no hace falta suspenderla ni repetir la creatinina. Reserva la pausa de 48 horas para la TFG menor de 30, la lesión renal aguda y los cateterismos que pueden enviar émbolos al riñón [9]. Un metanálisis de seis estudios no encontró más daño renal al continuarla, aunque sus autores advierten que la calidad de los estudios es limitada [10].',
-        '¿Qué haces en la farmacia? **Sigues el protocolo de la institución** que hará el examen, porque responde por esa persona. Lo que no tiene respaldo en ninguna de las dos fuentes es suspenderla dos días antes por rutina.',
+        'Ahora Julio, el de la tomografía. Aclaremos algo primero: el contraste no reacciona con la metformina. La preocupación es indirecta. Si el contraste daña el riñón, la metformina se acumula.',
+        'La ficha europea lo resuelve con una sola regla para el contraste que va a la sangre. Se suspende antes o en el momento de la prueba. Y se reinicia **después de 48 horas**, con la función del riñón revisada y estable [1].',
+        'El Colegio Americano de Radiología es menos estricto. Si la tasa de filtración es de **30 o más**, no hay una lesión reciente del riñón y el contraste es intravenoso, no pide suspenderla. Tampoco pide repetir la creatinina. Reserva la pausa de 48 horas para tres situaciones: filtración menor de 30, lesión renal aguda y ciertos cateterismos que pueden enviar émbolos al riñón [9]. Un análisis de seis estudios no encontró más daño al continuarla. Sus propios autores advierten que la calidad de esos estudios es limitada [10].',
+        '¿Y tú qué haces en la farmacia? **Sigues el protocolo de la institución** que hará el examen, porque ella responde por esa persona. Lo que no respalda ninguna de las dos fuentes es lo que dijo el vecino de Julio: suspenderla dos días antes, por rutina.',
       ],
     },
     {
       titulo: 'Cirugía: el día de la operación no se toma',
       parrafos: [
-        'La ADA recomienda **omitir la metformina el día de la cirugía** o del procedimiento [11]. La ficha técnica coincide para la anestesia general, espinal o epidural, y permite reiniciarla pasadas 48 horas o cuando la persona vuelve a comer, siempre con función renal estable [1].',
-        'Aprovecha la conversación para revisar los demás medicamentos para la diabetes. Los inhibidores de SGLT2 se suspenden 3 o 4 días antes, no el mismo día [11], y esa diferencia se pasa por alto con facilidad. La estudiarás en su propia clase.',
+        'Con la cirugía hay más acuerdo. La Asociación Americana de Diabetes recomienda **omitir la metformina el día de la operación** o del procedimiento [11]. La ficha técnica coincide para la anestesia general, espinal o epidural. Se reinicia pasadas 48 horas o cuando la persona vuelve a comer, siempre con el riñón estable [1].',
+        'Aprovecha esa conversación para revisar los demás medicamentos para la diabetes. Hay uno que se pasa por alto con facilidad: los inhibidores de SGLT2. Esos no se suspenden el mismo día, sino tres o cuatro días antes [11]. Tendrán su propia clase.',
+        'Recojamos las tres llamadas. Rosa pausa hoy y sabe cuándo volver. Julio sigue lo que le indique el centro donde le harán el examen. Y Marta necesita que le midan la vitamina B12.',
       ],
     },
   ],
@@ -108,7 +123,7 @@ export default {
     {
       tipo: 'grafico', despuesDe: 2,
       titulo: 'Personas con vitamina B12 baja o en el límite',
-      alt: 'A los 5 años, 19,1 % con metformina y 9,5 % con placebo. A los 13 años, 20,3 % con metformina y 15,6 % en el grupo de placebo.',
+      alt: 'A los cinco años, la vitamina B12 estaba baja o en el límite en el doble de personas con metformina que con placebo. A los trece, la diferencia era menor.',
       eje: 'Porcentaje de participantes con B12 de 298 pg/mL o menos.',
       barras: [
         { etiqueta: '5 años, metformina', valor: 19.1, rotulo: '19,1 %', tono: 'alerta' },
@@ -146,7 +161,7 @@ export default {
     {
       tipo: 'tabla', despuesDe: 6,
       titulo: 'Pausas de la metformina en una sola tabla',
-      alt: 'Tabla con el momento de suspender y la condición para reiniciar la metformina en enfermedad aguda, contraste según dos fuentes y cirugía.',
+      alt: 'Cada pausa tiene su momento de suspender y su condición para volver: comer y beber normal, o 48 horas con la función del riñón estable.',
       columnas: ['Situación', 'Cuándo se suspende', 'Cuándo se reinicia'],
       filas: [
         ['Vómito, diarrea intensa, fiebre', 'Con el primer síntoma [1]', 'Al comer y beber normal; con creatinina si hubo riesgo'],

@@ -10,8 +10,18 @@ export const TIPOS_DE_FIGURA = ['tabla', 'flujo', 'linea_de_tiempo', 'grafico', 
 export const DIBUJOS = ['higado', 'intestino', 'musculo', 'rinon', 'pancreas', 'corazon', 'celula', 'comprimido', 'vaso', 'cerebro', 'pulmon', 'grasa'];
 export const TONOS_DE_FIGURA = ['normal', 'bien', 'alerta', 'alto'];
 const CLAVES = ['idea', 'alerta', 'dato'];
-/** Imágenes de la clase: foto de contexto o lámina científica dibujada para ella. */
-export const TIPOS_DE_ILUSTRACION = ['foto', 'lamina'];
+/**
+ * Imágenes de la clase: foto de contexto, imagen publicada en una revista
+ * científica (con su crédito) o lámina dibujada para ella.
+ */
+export const TIPOS_DE_ILUSTRACION = ['foto', 'revista', 'lamina'];
+/** Licencias que permiten publicar la imagen en un curso de pago. Las NC y ND, no. */
+export const LICENCIAS = {
+  'CC0 1.0': 'https://creativecommons.org/publicdomain/zero/1.0/',
+  'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/',
+  'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/',
+  'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/',
+};
 /** Adónde puede llevar un llamado dentro de la clase: práctica y consulta del propio sitio. */
 const RUTA_DE_ACCION = /^\/(?:vademecum|casos-clinicos|examenes|articulos|recursos|curso-de-[a-z0-9-]+)(?:\/[a-z0-9-]+)*$/;
 const RUTA_DE_IMAGEN = /^\/img\/[a-z0-9/_-]+\.(?:webp|jpg|png|svg)$/;
@@ -180,16 +190,25 @@ export function leerPiezas(d, h) {
       ...objetivoDe(p, 'practica.objetivo', h.objetivos),
     };
   }
+  if (d.bienvenida) {
+    salida.bienvenida = { texto: texto(obj(d.bienvenida).texto, 'bienvenida.texto', 'la bienvenida', MAX.largo) };
+  }
+  if (d.objetivo) salida.objetivo = texto(d.objetivo, 'objetivo', 'el objetivo de la clase', largo);
   if (d.ilustraciones) {
     salida.ilustraciones = entre(lista(d.ilustraciones), 1, 6, 'ilustraciones', 'Imágenes').map((m, i) => {
       const x = obj(m);
       const c = `ilustraciones.${i}`;
-      if (!TIPOS_DE_ILUSTRACION.includes(x.tipo)) throw new Fallo('La imagen es «foto» o «lamina».', `${c}.tipo`);
+      if (!TIPOS_DE_ILUSTRACION.includes(x.tipo)) throw new Fallo('La imagen es «foto», «revista» o «lamina».', `${c}.tipo`);
       if (!RUTA_DE_IMAGEN.test(String(x.src || ''))) throw new Fallo('La imagen debe estar en /img/ y ser webp, jpg, png o svg.', `${c}.src`);
       const lado = (v, campo) => {
         if (!Number.isInteger(v) || v < 200 || v > 4000) throw new Fallo('Indica el ancho y el alto de la imagen en píxeles.', campo);
         return v;
       };
+      const credito = obj(x.credito);
+      if (x.tipo === 'revista') {
+        if (!LICENCIAS[credito.licencia]) throw new Fallo(`La licencia de la imagen debe ser una de estas: ${Object.keys(LICENCIAS).join(', ')}.`, `${c}.credito.licencia`);
+        if (!/^https:\/\/(?:doi\.org|pmc\.ncbi\.nlm\.nih\.gov)\/\S+$/.test(String(credito.url || ''))) throw new Fallo('El crédito de la imagen enlaza al artículo (doi.org o PMC).', `${c}.credito.url`);
+      }
       return {
         tipo: x.tipo,
         // 0: debajo de la situación inicial.
@@ -198,7 +217,15 @@ export function leerPiezas(d, h) {
         ancho: lado(x.ancho, `${c}.ancho`),
         alto: lado(x.alto, `${c}.alto`),
         alt: texto(x.alt, `${c}.alt`, 'el texto alternativo de la imagen', MAX.medio),
-        pie: texto(x.pie, `${c}.pie`, 'el pie de la imagen', MAX.medio),
+        pie: texto(x.pie, `${c}.pie`, 'el pie de la imagen', largo),
+        ...(x.tipo === 'revista' ? {
+          credito: {
+            fuente: texto(credito.fuente, `${c}.credito.fuente`, 'los autores y la revista', MAX.medio),
+            url: credito.url,
+            licencia: credito.licencia,
+            cambios: texto(credito.cambios, `${c}.credito.cambios`, 'qué se cambió de la imagen', MAX.corto, true),
+          },
+        } : {}),
       };
     });
   }
@@ -234,6 +261,7 @@ export function leerPiezas(d, h) {
 /** Todo el texto que se lee en las piezas nuevas. */
 export function textosDePiezas(d) {
   return [
+    d.bienvenida?.texto, d.objetivo,
     ...(d.activacion || []).flatMap((a) => [a.pregunta, a.respuesta]),
     ...(d.figuras || []).flatMap((f) => [
       f.titulo, ...(f.columnas || []), ...(f.filas || []).flat(),
@@ -278,10 +306,16 @@ export function htmlDeFiguras(d, seccion, enLinea) {
   }).join('');
 }
 
+/** «Imagen: autores, revista. Licencia. Qué se cambió.», con sus dos enlaces. */
+function creditoEnHtml(c, attr, enLinea) {
+  if (!c) return '';
+  return ` <small>Imagen: <a href="${attr(c.url)}" rel="noopener" target="_blank">${enLinea(c.fuente)}</a>. Licencia <a href="${LICENCIAS[c.licencia]}" rel="license noopener" target="_blank">${enLinea(c.licencia)}</a>.${c.cambios ? ` ${enLinea(c.cambios)}` : ''}</small>`;
+}
+
 /** Imágenes de la clase; la primera carga de una vez y las demás al acercarse. */
 export function htmlDeIlustraciones(d, seccion, enLinea) {
   const attr = (t) => String(t).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
-  return (d.ilustraciones || []).filter((m) => m.despuesDe === seccion).map((m) => `<figure><img src="${attr(m.src)}" alt="${attr(m.alt)}" width="${m.ancho}" height="${m.alto}"${seccion ? ' loading="lazy"' : ''}><figcaption>${enLinea(m.pie)}</figcaption></figure>`).join('');
+  return (d.ilustraciones || []).filter((m) => m.despuesDe === seccion).map((m) => `<figure><img src="${attr(m.src)}" alt="${attr(m.alt)}" width="${m.ancho}" height="${m.alto}"${seccion ? ' loading="lazy"' : ''}><figcaption>${enLinea(m.pie)}${creditoEnHtml(m.credito, attr, enLinea)}</figcaption></figure>`).join('');
 }
 
 /** Llamados a practicar o consultar; `seccion` null son los del final. */

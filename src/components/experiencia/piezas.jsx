@@ -2,6 +2,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ChevronDown, RotateCcw } from 'lucide-react';
+import { LICENCIAS } from '../../../api/lib/experiencia-piezas.js';
 import { opcionesEnOrden } from '../../../api/lib/orden-de-opciones.js';
 import { Rico } from './texto';
 
@@ -114,11 +115,21 @@ export function Practica({ practica, onResuelta }) {
 }
 
 /** Imagen de la clase: foto de contexto o lámina científica. */
+/** De qué artículo viene una imagen de revista y con qué licencia. */
+export function Credito({ credito: c }) {
+  if (!c) return null;
+  return (
+    <small className="c-cred">
+      Imagen: <a href={c.url} target="_blank" rel="noopener noreferrer">{c.fuente}</a>. Licencia <a href={LICENCIAS[c.licencia]} target="_blank" rel="license noopener noreferrer">{c.licencia}</a>.{c.cambios ? ` ${c.cambios}` : ''}
+    </small>
+  );
+}
+
 export function Ilustracion({ imagen: m }) {
   return (
     <figure className={`c-il c-il-${m.tipo}`}>
-      <img src={m.src} alt={m.alt} width={m.ancho} height={m.alto} loading={m.despuesDe ? 'lazy' : undefined} decoding="async" />
-      <figcaption><Rico>{m.pie}</Rico></figcaption>
+      <img src={m.src} alt={m.alt} width={m.ancho} height={m.alto} loading={m.despuesDe ? 'lazy' : undefined} decoding="async" style={m.tipo === 'revista' ? { maxWidth: `min(100%, ${m.ancho}px)` } : undefined} />
+      <figcaption><Rico>{m.pie}</Rico><Credito credito={m.credito} /></figcaption>
     </figure>
   );
 }

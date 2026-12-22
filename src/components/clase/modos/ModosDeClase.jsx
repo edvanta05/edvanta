@@ -118,7 +118,7 @@ export default function ModosDeClase({ d, clave, titulo, curso, marca = null, si
     // Un cuadro después: la ventana ya se cerró y la página vuelve a moverse.
     requestAnimationFrame(() => requestAnimationFrame(() => irALaLectura(id)));
   }, []);
-  const cerrarVer = useCallback((id) => { if (id && id !== 'situacion') leer(id); else setAbierto(null); }, [leer]);
+  const cerrarVer = useCallback((id) => { if (id && id !== partes[0].id) leer(id); else setAbierto(null); }, [leer, partes]);
 
   if (partes.length < 4) return null;
   const minutosAudio = audio ? Math.max(1, Math.round(audio.segundos / 60)) : 0;

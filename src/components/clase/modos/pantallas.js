@@ -17,7 +17,7 @@ export function pantallasDeClase(d) {
   const portada = d.ilustraciones?.find((m) => m.despuesDe === 0) || null;
   const pantallas = partes.flatMap((p, i) => {
     const base = { clave: p.id, voz: p.id, capitulo: p.capitulo };
-    const propia = p.id === 'situacion' ? { ...base, tipo: 'portada', titulo: p.titulo, texto: p.texto, imagen: portada }
+    const propia = i === 0 ? { ...base, tipo: 'portada', titulo: p.titulo, texto: p.texto, imagen: portada }
       : p.items ? { ...base, tipo: 'lista', titulo: p.titulo, items: p.items }
         : p.imagen !== undefined ? { ...base, tipo: 'imagen', titulo: p.titulo, imagen: limpiar(d.ilustraciones[p.imagen]) }
           : p.figura !== undefined ? { ...base, tipo: 'figura', titulo: p.titulo, figura: limpiar(d.figuras[p.figura]) }

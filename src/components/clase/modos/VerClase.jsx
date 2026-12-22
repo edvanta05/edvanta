@@ -7,7 +7,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, FileText, Play, Volume2, VolumeX, X } from 'lucide-react';
 import { useDialogoModal } from '../../../hooks/useDialogoModal';
 import Figura from '../../experiencia/Figura';
-import { Pausa } from '../../experiencia/piezas';
+import { Credito, Pausa } from '../../experiencia/piezas';
 import { Citas } from '../../experiencia/texto';
 import '../../../styles/edvanta-clase.css';
 import '../../experiencia/formato.css';
@@ -29,7 +29,7 @@ function Pantalla({ p, d, marca, siguiente, onSalir, onVideo }) {
     );
   }
   if (p.tipo === 'lista') return <><h2>{p.titulo}</h2><ul className="m-li">{p.items.map((x) => <li key={x}><Check className="i" aria-hidden="true" /><span>{x}</span></li>)}</ul></>;
-  if (p.tipo === 'imagen') return <figure className="m-img"><img src={p.imagen.src} alt={p.imagen.alt} width={p.imagen.ancho} height={p.imagen.alto} /><figcaption>{p.imagen.pie}</figcaption></figure>;
+  if (p.tipo === 'imagen') return <figure className="m-img"><img src={p.imagen.src} alt={p.imagen.alt} width={p.imagen.ancho} height={p.imagen.alto} /><figcaption>{p.imagen.pie}<Credito credito={p.imagen.credito} /></figcaption></figure>;
   if (p.tipo === 'figura') return <div className="pg c-ex m-fig"><Citas.Provider value={SIN_CITAS}><Figura figura={p.figura} numero={0} /></Citas.Provider></div>;
   if (p.tipo === 'pausa') return <div className="pg c-ex m-fig"><Citas.Provider value={SIN_CITAS}><Pausa pausa={p.pausa} /></Citas.Provider></div>;
   if (p.tipo === 'fin') return <><h2>{p.titulo}</h2><FinDeClase d={d} modo="ver" marca={marca} siguiente={siguiente} onSalir={onSalir} /></>;
@@ -133,7 +133,7 @@ export default function VerClase({ d, titulo, desde = null, conAudio, marca, sig
       <footer>
         <button type="button" className="m-ic" onClick={() => ir(i - 1)} disabled={i === 0} aria-label="Pantalla anterior"><ArrowLeft className="i" aria-hidden="true" /></button>
         {p.tipo === 'fin'
-          ? <button type="button" className="m-b1" onClick={() => onLeer('situacion')}><FileText className="i" aria-hidden="true" />Leer la clase con sus fuentes</button>
+          ? <button type="button" className="m-b1" onClick={() => onLeer(pantallas[0].voz)}><FileText className="i" aria-hidden="true" />Leer la clase con sus fuentes</button>
           : <button type="button" className="m-b1" onClick={() => ir(i + 1)}>Siguiente<ArrowRight className="i" aria-hidden="true" /></button>}
       </footer>
     </div>

@@ -17,12 +17,14 @@ export function indiceDeExperiencia(d, idBase) {
   if (!d?.gancho) return [];
   const a = (id, nombre) => ({ id: `${idBase}-${id}`, nombre });
   const pasos = d.proceso?.pasos?.length;
+  const nueva = Boolean(d.bienvenida);
+  const antes = d.activacion?.length > 0 && a('antes', nueva ? 'Lo que ya sabes' : 'Antes de empezar');
   return [
-    a('situacion', 'La situación'),
-    d.activacion?.length > 0 && a('antes', 'Antes de empezar'),
-    d.objetivos?.length > 0 && a('objetivos', 'Al terminar podrás'),
+    ...(nueva
+      ? [a('bienvenida', 'Bienvenida'), a('objetivos', 'Objetivo'), a('situacion', 'Empecemos'), antes]
+      : [a('situacion', 'La situación'), antes, d.objetivos?.length > 0 && a('objetivos', 'Al terminar podrás')]),
     d.conceptos?.length > 0 && a('conceptos', 'Conceptos clave'),
-    d.mapa && a('mapa', 'Mapa de ideas'),
+    !nueva && d.mapa && a('mapa', 'Mapa de ideas'),
     ...(d.secciones || []).map((s, i) => ({ id: anclaDeLectura(idBase, i), nombre: limpio(s.titulo) })),
     d.ejemploResuelto && a('ejemplo', 'Ejemplo resuelto'),
     d.practica && a('practica', 'Práctica'),
@@ -30,6 +32,7 @@ export function indiceDeExperiencia(d, idBase) {
     d.caso && a('caso', 'Caso para decidir'),
     d.errores?.length > 0 && a('errores', 'Errores frecuentes'),
     d.comprueba?.length > 0 && a('repaso', 'Repaso'),
+    nueva && d.mapa && a('mapa', 'Mapa de ideas'),
     d.resumen?.length > 0 && a('resumen', 'Resumen'),
   ].filter(Boolean);
 }

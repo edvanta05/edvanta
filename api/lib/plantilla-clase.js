@@ -4,7 +4,9 @@
  *
  *  Toda clase nueva se arma con las mismas piezas y en el mismo orden
  *  (decisión de Karla, 22-dic-2026: «debe llevar imágenes, diagramas,
- *  figuras, cta»). Aquí se dice qué lleva y cuánto; lo usan:
+ *  figuras, cta»; y después: imágenes realistas de revistas científicas, un
+ *  texto que se entienda al escucharlo como un podcast y abrir con
+ *  Bienvenida, Objetivo y Empecemos). Aquí se dice qué lleva y cuánto; lo usan:
  *
  *    scripts/nueva-clase.mjs          crea la clase con las piezas vacías
  *    scripts/revisar-clases-texto.mjs no la deja pasar si falta alguna
@@ -29,15 +31,16 @@ const imagenes = (d, tipo) => (d.ilustraciones || []).filter((m) => m.tipo === t
  * clase; van de `min` a `max`.
  */
 export const PLANTILLA_CLASE = [
-  { clave: 'gancho', nombre: 'Situación inicial', para: 'Un caso verosímil que plantea el problema', min: 1, max: 1, cuenta: (d) => (d.gancho?.texto ? 1 : 0) },
-  { clave: 'foto', nombre: 'Imagen de contexto', para: 'La escena de la situación', min: 1, max: 2, cuenta: (d) => imagenes(d, 'foto') },
+  { clave: 'bienvenida', nombre: 'Bienvenida al curso', para: 'Recibe, dice de qué va la clase y qué se necesita', min: 1, max: 1, cuenta: (d) => (d.bienvenida?.texto ? 1 : 0) },
+  { clave: 'foto', nombre: 'Imagen de contexto', para: 'La escena de la bienvenida', min: 1, max: 2, cuenta: (d) => imagenes(d, 'foto') },
+  { clave: 'objetivo', nombre: 'Objetivo', para: 'Para qué sirve la clase, en una o dos frases habladas', min: 1, max: 1, cuenta: (d) => (d.objetivo ? 1 : 0) },
+  { clave: 'objetivos', nombre: 'Al terminar podrás', para: 'Lo que la persona podrá hacer', min: 3, max: 5, cuenta: (d) => (d.objetivos || []).length },
+  { clave: 'gancho', nombre: 'Empecemos', para: 'Un caso verosímil que plantea el problema', min: 1, max: 1, cuenta: (d) => (d.gancho?.texto ? 1 : 0) },
   { clave: 'activacion', nombre: 'Preguntas para empezar', para: 'Conectan con lo que ya se sabe', min: 1, max: 2, cuenta: (d) => (d.activacion || []).length },
-  { clave: 'objetivos', nombre: 'Objetivos', para: 'Lo que la persona podrá hacer', min: 3, max: 5, cuenta: (d) => (d.objetivos || []).length },
   { clave: 'conceptos', nombre: 'Conceptos clave', para: 'Definiciones con su cita', min: 3, max: 6, cuenta: (d) => (d.conceptos || []).length },
-  { clave: 'mapa', nombre: 'Mapa de ideas', para: 'Cómo se relacionan', min: 1, max: 1, cuenta: (d) => (d.mapa ? 1 : 0) },
-  { clave: 'lectura', nombre: 'Palabras de lectura', para: 'De cuatro a seis secciones citadas', min: 900, max: 1500, cuenta: palabrasDeLectura },
+  { clave: 'lectura', nombre: 'Palabras de lectura', para: 'De cuatro a seis secciones citadas', min: 1100, max: 1900, cuenta: palabrasDeLectura },
   { clave: 'secciones', nombre: 'Secciones de la lectura', para: 'Una idea por sección', min: 4, max: 6, cuenta: (d) => (d.secciones || []).length },
-  { clave: 'lamina', nombre: 'Lámina científica', para: 'Una ilustración dibujada para esta clase', min: 1, max: 2, cuenta: (d) => imagenes(d, 'lamina') },
+  { clave: 'revista', nombre: 'Imágenes de revistas científicas', para: 'Fotos, radiografías o microscopías reales del tema, con su crédito', min: 2, max: 4, cuenta: (d) => imagenes(d, 'revista') },
   { clave: 'diagramas', nombre: 'Diagramas', para: 'Esquema, flujo de decisión o línea de tiempo', min: 1, max: 4, cuenta: (d) => tipoDe(d, DIAGRAMAS) },
   { clave: 'figuras', nombre: 'Tablas o gráficos', para: 'Datos con su fuente', min: 1, max: 4, cuenta: (d) => tipoDe(d, FIGURAS_DE_DATOS) },
   { clave: 'claves', nombre: 'Recuadro clave', para: 'La alerta o el dato que hay que recordar', min: 1, max: 2, cuenta: (d) => tipoDe(d, ['clave']) },
@@ -48,6 +51,7 @@ export const PLANTILLA_CLASE = [
   { clave: 'caso', nombre: 'Caso para decidir', para: 'Una decisión con retroalimentación', min: 1, max: 1, cuenta: (d) => (d.caso ? 1 : 0) },
   { clave: 'errores', nombre: 'Errores frecuentes', para: 'El error y su corrección', min: 3, max: 5, cuenta: (d) => (d.errores || []).length },
   { clave: 'comprueba', nombre: 'Tarjetas de repaso', para: 'Recordar y aplicar', min: 4, max: 8, cuenta: (d) => (d.comprueba || []).length },
+  { clave: 'mapa', nombre: 'Mapa de ideas', para: 'Recoge lo visto y cómo se relaciona', min: 1, max: 1, cuenta: (d) => (d.mapa ? 1 : 0) },
   { clave: 'resumen', nombre: 'Resumen', para: 'Lo que hay que llevarse', min: 3, max: 5, cuenta: (d) => (d.resumen || []).length },
   { clave: 'accionFinal', nombre: 'Llamado al final', para: 'El siguiente paso para practicar', min: 1, max: 2, cuenta: (d) => (d.acciones || []).filter((a) => a.despuesDe === null).length },
   { clave: 'referencias', nombre: 'Referencias Vancouver', para: 'Con enlace que funciona', min: 4, max: 25, cuenta: (d) => (d.referencias || []).length },

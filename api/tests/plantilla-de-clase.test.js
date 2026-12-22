@@ -46,11 +46,35 @@ describe('las partes de la clase y su guion', () => {
   const partes = partesDeClase(d);
   const guion = guionDeClase(metformina.titulo, d);
 
-  it('cada parte tiene un nombre único y empieza por la situación', () => {
+  it('abre con bienvenida, objetivo y empecemos, y termina en el resumen', () => {
     expect(new Set(partes.map((p) => p.id)).size).toBe(partes.length);
-    expect(partes[0].id).toBe('situacion');
+    expect(partes.slice(0, 4).map((p) => p.id)).toEqual(['bienvenida', 'objetivo', 'objetivos', 'situacion']);
+    expect(guion.find((g) => g.id === 'situacion').texto).toMatch(/^Empecemos\. /);
     expect(partes.at(-1).id).toBe('resumen');
-    expect(capitulosDeClase(partes)).toHaveLength(d.secciones.length + 3);
+    // Bienvenida, Objetivo, Empecemos, las secciones y el resumen.
+    expect(capitulosDeClase(partes)).toHaveLength(d.secciones.length + 4);
+  });
+
+  it('una clase sin bienvenida sigue abriendo con su situación', () => {
+    const antigua = partesDeClase({ ...d, bienvenida: undefined, objetivo: undefined });
+    expect(antigua.slice(0, 2).map((p) => p.capitulo)).toEqual(['La situación', 'Al terminar podrás']);
+  });
+
+  it('la imagen de revista se describe en voz alta, sin leer su crédito', () => {
+    const revista = d.ilustraciones.find((m) => m.tipo === 'revista');
+    const todo = guion.map((g) => g.texto).join(' ');
+    expect(todo).toContain('En la imagen: ');
+    expect(todo).not.toContain('Licencia');
+    expect(todo).not.toContain(revista.credito.fuente.slice(0, 12));
+  });
+
+  it.each([
+    ['sin crédito', { credito: undefined }],
+    ['con una licencia que no permite vender el curso', { credito: { fuente: 'X', url: 'https://doi.org/10.1/x', licencia: 'CC BY-NC 4.0' } }],
+    ['sin enlace al artículo', { credito: { fuente: 'X', url: 'https://ejemplo.com/x', licencia: 'CC BY 4.0' } }],
+  ])('no acepta una imagen de revista %s', (_, cambio) => {
+    const ilustraciones = metformina.ilustraciones.map((m) => (m.tipo === 'revista' ? { ...m, ...cambio } : m));
+    expect(() => datos({ ...metformina, ilustraciones })).toThrow(/crédito|licencia/);
   });
 
   it.each(CLASES.map((c) => [c.titulo, c]))('el guion no dice citas, negritas, signos ni siglas sin regla: %s', (t, c) => {

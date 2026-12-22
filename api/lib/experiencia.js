@@ -22,13 +22,15 @@
  *  Campos opcionales del formato de diciembre de 2026 (las clases
  *  anteriores no los traen y se siguen viendo igual):
  *
+ *    bienvenida       cómo empieza la clase: a quién acompaña y qué recorre
+ *    objetivo         el objetivo de la clase, en una o dos frases habladas
  *    estiloCitas      'vancouver': el texto cita con [1], [2,3] o [4-6]
  *    activacion       preguntas sobre lo que ya se sabe, antes de empezar
  *    figuras          tabla, flujo, línea de tiempo, gráfico, esquema o clave
  *    pausas           una pregunta corta entre dos secciones de la lectura
  *    ejemploResuelto  un problema resuelto, con la razón de cada paso
  *    practica         un problema parecido, con pistas y solución
- *    ilustraciones    foto de contexto y lámina científica
+ *    ilustraciones    foto de contexto e imágenes de revistas científicas
  *    acciones         llamados a practicar o consultar en el sitio
  *    audio            la clase leída en voz alta y qué suena en cada segundo
  *    objetivo         (en pausas, practica, caso y comprueba) los números
@@ -299,15 +301,22 @@ export const enLinea = (t) => esc(t).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</st
 export function htmlDeExperiencia(d) {
   const ul = (items) => `<ul>${items.map((i) => `<li>${enLinea(i)}</li>`).join('')}</ul>`;
   const partes = [];
-  partes.push(`<section id="situacion"><h2>${enLinea(d.gancho.titulo)}</h2><p>${enLinea(d.gancho.texto)}</p>${htmlDeIlustraciones(d, 0, enLinea)}</section>`);
-  partes.push(htmlDeActivacion(d, enLinea));
-  partes.push(`<section id="objetivos"><h2>Lo que vas a lograr</h2>${ul(d.objetivos)}</section>`);
+  const portada = htmlDeIlustraciones(d, 0, enLinea);
+  const situacion = `<section id="situacion"><h2>${d.bienvenida ? 'Empecemos: ' : ''}${enLinea(d.gancho.titulo)}</h2><p>${enLinea(d.gancho.texto)}</p>${d.bienvenida ? '' : portada}</section>`;
+  if (d.bienvenida) {
+    partes.push(`<section id="bienvenida"><h2>Bienvenida al curso</h2><p>${enLinea(d.bienvenida.texto)}</p>${portada}</section>`);
+    partes.push(`<section id="objetivos"><h2>Objetivo</h2>${d.objetivo ? `<p>${enLinea(d.objetivo)}</p>` : ''}<h3>Al terminar podrás</h3>${ul(d.objetivos)}</section>`);
+    partes.push(situacion, htmlDeActivacion(d, enLinea));
+  } else {
+    partes.push(situacion, htmlDeActivacion(d, enLinea));
+    partes.push(`<section id="objetivos"><h2>Lo que vas a lograr</h2>${ul(d.objetivos)}</section>`);
+  }
   if (d.conceptos?.length) {
     partes.push(`<section id="conceptos"><h2>Conceptos clave</h2><dl>${d.conceptos.map((c) => `<dt>${enLinea(c.termino)}</dt><dd>${enLinea(c.definicion)}</dd>`).join('')}</dl></section>`);
   }
-  if (d.mapa) {
-    partes.push(`<section id="mapa"><h2>Mapa conceptual: ${enLinea(d.mapa.centro)}</h2><ul>${d.mapa.ramas.map((r) => `<li><strong>${enLinea(r.titulo)}</strong>${ul(r.nodos)}</li>`).join('')}</ul></section>`);
-  }
+  const mapa = d.mapa ? `<section id="mapa"><h2>Mapa conceptual: ${enLinea(d.mapa.centro)}</h2><ul>${d.mapa.ramas.map((r) => `<li><strong>${enLinea(r.titulo)}</strong>${ul(r.nodos)}</li>`).join('')}</ul></section>` : '';
+  // Con bienvenida, el mapa recoge lo visto al final; antes, lo anunciaba.
+  if (!d.bienvenida) partes.push(mapa);
   for (const [i, s] of d.secciones.entries()) {
     partes.push(`<section id="seccion-${i + 1}"><h2>${enLinea(s.titulo)}</h2>${s.parrafos.map((p) => `<p>${enLinea(p)}</p>`).join('')}${htmlDeIlustraciones(d, i + 1, enLinea)}${htmlDeFiguras(d, i + 1, enLinea)}</section>${htmlDePausas(d, i + 1, enLinea)}${htmlDeAcciones(d, i + 1, enLinea)}`);
   }
@@ -325,6 +334,7 @@ export function htmlDeExperiencia(d) {
   if (d.comprueba?.length) {
     partes.push(`<section id="comprueba"><h2>Comprueba lo que aprendiste</h2>${d.comprueba.map((c) => `<details><summary>${enLinea(c.pregunta)}</summary><p>${enLinea(c.respuesta)}</p></details>`).join('')}</section>`);
   }
+  if (d.bienvenida) partes.push(mapa);
   partes.push(`<section id="resumen"><h2>En resumen</h2>${ul(d.resumen)}</section>${htmlDeAcciones(d, null, enLinea)}`);
   // Las citas se enlazan antes de agregar la lista: solo hay [n] en el texto.
   const cuerpo = usaVancouver(d) ? conCitasEnlazadas(partes.join('')) : partes.join('');

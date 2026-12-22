@@ -261,27 +261,60 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
   const imagenesDe = (n) => (d.ilustraciones || []).filter((m) => m.despuesDe === n).map((m) => <div key={m.src} data-voz={n ? `i${d.ilustraciones.indexOf(m)}` : undefined}><Ilustracion imagen={m} /></div>);
   const accionesDe = (n) => (d.acciones || []).filter((a) => a.despuesDe === n).map((a) => <Accion key={a.ruta + a.titulo} accion={a} />);
 
+  const situacion = (
+    <section id={ancla('situacion')} aria-labelledby={titulo('situacion')}>
+      {d.bienvenida && <p className="c-abre">Empecemos</p>}
+      <h2 id={titulo('situacion')}><Rico>{d.gancho.titulo}</Rico></h2>
+      <p className="lead" data-voz="situacion"><Rico>{d.gancho.texto}</Rico></p>
+      {!d.bienvenida && imagenesDe(0)}
+    </section>
+  );
+  const antes = d.activacion?.length > 0 && (
+    <section id={ancla('antes')} aria-labelledby={titulo('antes')}>
+      <h2 id={titulo('antes')}>Antes de {d.bienvenida ? 'seguir' : 'empezar'}, ¿qué responderías hoy?</h2>
+      <Activacion preguntas={d.activacion} />
+    </section>
+  );
+  const mapa = d.mapa && (
+    <section id={ancla('mapa')} aria-labelledby={titulo('mapa')}>
+      <h2 id={titulo('mapa')}>Cómo se conectan las ideas</h2>
+      <MapaDeIdeas mapa={d.mapa} idBase={idBase} />
+    </section>
+  );
+
   return (
     <Citas.Provider value={citas}>
       <div className="pg c-ex" data-sin-revelado>
-        <section id={ancla('situacion')} aria-labelledby={titulo('situacion')}>
-          <h2 id={titulo('situacion')}><Rico>{d.gancho.titulo}</Rico></h2>
-          <p className="lead" data-voz="situacion"><Rico>{d.gancho.texto}</Rico></p>
-          {imagenesDe(0)}
-        </section>
-
-        {d.activacion?.length > 0 && (
-          <section id={ancla('antes')} aria-labelledby={titulo('antes')}>
-            <h2 id={titulo('antes')}>Antes de empezar, ¿qué responderías hoy?</h2>
-            <Activacion preguntas={d.activacion} />
-          </section>
-        )}
-
-        {d.objetivos?.length > 0 && (
-          <section id={ancla('objetivos')} data-voz="objetivos" aria-labelledby={titulo('objetivos')}>
-            <h2 id={titulo('objetivos')}>Al terminar podrás</h2>
-            <Objetivos items={d.objetivos} onCambio={marcar.objetivos} />
-          </section>
+        {/* Bienvenida → Objetivo → Empecemos. Las clases anteriores abren con la situación. */}
+        {d.bienvenida ? (
+          <>
+            <section id={ancla('bienvenida')} aria-labelledby={titulo('bienvenida')}>
+              <h2 id={titulo('bienvenida')}>Bienvenida al curso</h2>
+              <p className="lead" data-voz="bienvenida"><Rico>{d.bienvenida.texto}</Rico></p>
+              {imagenesDe(0)}
+            </section>
+            <section id={ancla('objetivos')} aria-labelledby={titulo('objetivos')}>
+              <h2 id={titulo('objetivos')}>Objetivo</h2>
+              {d.objetivo && <p className="lead" data-voz="objetivo"><Rico>{d.objetivo}</Rico></p>}
+              <div data-voz="objetivos">
+                <h3 className="c-sub">Al terminar podrás</h3>
+                <Objetivos items={d.objetivos} onCambio={marcar.objetivos} />
+              </div>
+            </section>
+            {situacion}
+            {antes}
+          </>
+        ) : (
+          <>
+            {situacion}
+            {antes}
+            {d.objetivos?.length > 0 && (
+              <section id={ancla('objetivos')} data-voz="objetivos" aria-labelledby={titulo('objetivos')}>
+                <h2 id={titulo('objetivos')}>Al terminar podrás</h2>
+                <Objetivos items={d.objetivos} onCambio={marcar.objetivos} />
+              </section>
+            )}
+          </>
         )}
 
         {d.conceptos?.length > 0 && (
@@ -298,12 +331,7 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
           </section>
         )}
 
-        {d.mapa && (
-          <section id={ancla('mapa')} aria-labelledby={titulo('mapa')}>
-            <h2 id={titulo('mapa')}>Cómo se conectan las ideas</h2>
-            <MapaDeIdeas mapa={d.mapa} idBase={idBase} />
-          </section>
-        )}
+        {!d.bienvenida && mapa}
 
         {d.secciones.map((s, i) => (
           <section key={s.titulo} id={anclaDeLectura(idBase, i)} aria-labelledby={`${anclaDeLectura(idBase, i)}-t`}>
@@ -371,6 +399,8 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
             <Tarjetas items={d.comprueba} onCambio={marcar.tarjetas} />
           </section>
         )}
+
+        {d.bienvenida && mapa}
 
         <section id={ancla('resumen')} aria-labelledby={titulo('resumen')}>
           {d.resumen?.length > 0 && (

@@ -71,8 +71,7 @@ const textosDeFigura = (f) => [
 function visibles(d) {
   const pies = (n) => (d.ilustraciones || []).filter((m) => m.despuesDe === n).map((m) => m.pie);
   return [
-    d.gancho.texto,
-    ...pies(0),
+    ...(d.bienvenida ? [...pies(0), d.gancho.texto] : [d.gancho.texto, ...pies(0)]),
     ...d.conceptos.map((c) => c.definicion),
     ...d.secciones.flatMap((s, i) => [
       ...s.parrafos,
@@ -105,6 +104,8 @@ function ocultos(d) {
 function sinEnlace(d) {
   return [
     ['gancho.titulo', d.gancho.titulo],
+    ...(d.bienvenida ? [['bienvenida.texto', d.bienvenida.texto]] : []),
+    ...(d.objetivo ? [['objetivo', d.objetivo]] : []),
     ...d.objetivos.map((t, i) => [`objetivos.${i}`, t]),
     ...d.conceptos.map((c, i) => [`conceptos.${i}.termino`, c.termino]),
     ...(d.mapa ? [['mapa.centro', d.mapa.centro], ...d.mapa.ramas.flatMap((r, i) => [r.titulo, ...r.nodos].map((t) => [`mapa.ramas.${i}`, t]))] : []),

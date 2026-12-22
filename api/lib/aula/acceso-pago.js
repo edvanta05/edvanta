@@ -84,6 +84,8 @@ export function vistaPreviaDeExperiencia(exp) {
   return {
     v: exp.v,
     duracion: exp.duracion,
+    bienvenida: exp.bienvenida,
+    objetivo: exp.objetivo,
     gancho: exp.gancho,
     objetivos: exp.objetivos,
     mapa: exp.mapa,
