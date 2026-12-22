@@ -123,6 +123,7 @@ export const REGLAS = [
   [/\bNYHA\b/g, 'niha'],
   [/\bRECOLFACA\b/g, 'recolfaca'],
   [/\bHEATCO\b/g, 'hitco'],
+  [/\bHEART-FID\b/g, 'jart fid'],
   [/\bLV\b/g, 'ele uve'],
   // Farmacología gastrointestinal.
   [/\bCYP2C19\b/g, 'cip dos ce diecinueve'],
