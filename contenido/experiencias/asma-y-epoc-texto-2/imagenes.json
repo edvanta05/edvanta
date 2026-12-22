@@ -1,0 +1,158 @@
+{
+  "/img/clases/bronquio-normal-y-asma-fatal.webp": {
+    "alto": 353,
+    "ancho": 642,
+    "archivo": "fphys-14-1113100-g001.jpg",
+    "credito": {
+      "fuente": "Hsieh A, Assadinia N, Hackett TL. Front Physiol. 2023;14:1113100, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fphys.2023.1113100"
+    },
+    "pmcid": "PMC9892557",
+    "recorte": null
+  },
+  "/img/clases/bronquios-engrosados-por-antiinflamatorio.webp": {
+    "alto": 420,
+    "ancho": 750,
+    "archivo": "cureus-0016-00000074384-i01.jpg",
+    "credito": {
+      "fuente": "Kakehi E, Kotani K. Cureus. 2024;16(11):e74384, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.74384"
+    },
+    "pmcid": "PMC11586787",
+    "recorte": "0,432,750,852"
+  },
+  "/img/clases/deposito-pulmonar-y-ventilacion.webp": {
+    "alto": 572,
+    "ancho": 788,
+    "archivo": "jamp.2021.0046_figure1.jpg",
+    "credito": {
+      "fuente": "Usmani OS, Baldi S, Warren S, et al. J Aerosol Med Pulm Drug Deliv. 2022;35(4):179–85, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1089/jamp.2021.0046"
+    },
+    "pmcid": "PMC9416540",
+    "recorte": "0,0,788,572"
+  },
+  "/img/clases/electrocardiograma-salbutamol-taquicardia.webp": {
+    "alto": 336,
+    "ancho": 706,
+    "archivo": "cureus-0014-00000021904-i01.jpg",
+    "credito": {
+      "fuente": "Elgassim M, Abdelrahman A, Saied ASS, et al. Cureus. 2022;14(2):e21904, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.21904"
+    },
+    "pmcid": "PMC8901152",
+    "recorte": "0,42,706,378"
+  },
+  "/img/clases/fractura-vertebral-fluticasona-ritonavir.webp": {
+    "alto": 621,
+    "ancho": 600,
+    "archivo": "cureus-0009-00000001484-i02.jpg",
+    "credito": {
+      "fuente": "Tiruneh F, Awan A, Didana A, et al. Cureus. 2017;9(7):e1484, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.1484"
+    },
+    "pmcid": "PMC5602273",
+    "recorte": null
+  },
+  "/img/clases/gammagrafia-deposito-en-epoc.webp": {
+    "alto": 712,
+    "ancho": 1400,
+    "archivo": "12931_2021_1813_Fig4_HTML.jpg",
+    "credito": {
+      "fuente": "Usmani O, Roche N, Wahab E, et al. Respir Res. 2021;22:261, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12931-021-01813-w"
+    },
+    "pmcid": "PMC8496011",
+    "recorte": "0,0,1770,900"
+  },
+  "/img/clases/laringe-con-candida-antes.webp": {
+    "alto": 599,
+    "ancho": 706,
+    "archivo": "cjim-6-248-g001.jpg",
+    "credito": {
+      "fuente": "Kiakojuri K, Dehghan M, Hasanjani Roushan MR, et al. Caspian J Intern Med. 2015;6(4):248–50, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4649277/"
+    },
+    "pmcid": "PMC4649277",
+    "recorte": null
+  },
+  "/img/clases/laringe-con-candida-despues.webp": {
+    "alto": 553,
+    "ancho": 781,
+    "archivo": "cjim-6-248-g003.jpg",
+    "credito": {
+      "fuente": "Kiakojuri K, Dehghan M, Hasanjani Roushan MR, et al. Caspian J Intern Med. 2015;6(4):248–50, figura 3",
+      "licencia": "CC BY 3.0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4649277/"
+    },
+    "pmcid": "PMC4649277",
+    "recorte": null
+  },
+  "/img/clases/particulas-de-salbutamol-en-pulmon.webp": {
+    "alto": 293,
+    "ancho": 567,
+    "archivo": "12931_2018_732_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Usmani OS, Biddiscombe MF, Yang S, et al. Respir Res. 2018;19:25, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12931-018-0732-0"
+    },
+    "pmcid": "PMC5801831",
+    "recorte": null
+  },
+  "/img/clases/pupila-dilatada-por-ipratropio.webp": {
+    "alto": 567,
+    "ancho": 710,
+    "archivo": "nci-8-623-g003.jpg",
+    "credito": {
+      "fuente": "Ekici A, Caglar B, Kara O, et al. North Clin Istanb. 2021;8(6):623–5, figura 3",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.14744/nci.2020.26428"
+    },
+    "pmcid": "PMC8848498",
+    "recorte": null
+  },
+  "/img/clases/tapon-de-moco-en-asma.webp": {
+    "alto": 360,
+    "ancho": 436,
+    "archivo": "jci-135-186889-g162.jpg",
+    "credito": {
+      "fuente": "Liegeois MA, Hsieh A, Al-Fouadi M, et al. J Clin Invest. 2025;135(6):e186889, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1172/JCI186889"
+    },
+    "pmcid": "PMC11910225",
+    "recorte": "0,0,436,360"
+  },
+  "/img/clases/tomografia-epoc-tabaco-y-humo.webp": {
+    "alto": 266,
+    "ancho": 616,
+    "archivo": "12931_2020_1310_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Salvi SS, Brashier BB, Londhe J, et al. Respir Res. 2020;21:50, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12931-020-1310-9"
+    },
+    "pmcid": "PMC7017521",
+    "recorte": "86,725,702,991"
+  },
+  "/img/clases/vasculitis-eosinofilica-pulmon.webp": {
+    "alto": 311,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000108457-i04.jpg",
+    "credito": {
+      "fuente": "Al-Sergani AH, Zaini RH, Alsergani AH, et al. Cureus. 2026;18(5):e108457, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.108457"
+    },
+    "pmcid": "PMC13242558",
+    "recorte": "0,0,750,311"
+  }
+}
