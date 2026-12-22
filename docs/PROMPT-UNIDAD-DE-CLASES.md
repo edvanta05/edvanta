@@ -5,7 +5,7 @@ Encargo para quien escribe una unidad completa (una persona o un agente). Se sum
 ## Antes de escribir
 
 1. Lee `docs/PLANTILLA-CLASE.md` y **una clase modelo completa**: `contenido/experiencias/farmacoterapia-diabetes-texto-1/dpp4.mjs` (para un caso, `caso-erc-glibenclamida.mjs`; para la introducción de una unidad, `introduccion-orales.mjs`). Karla aprobó esa redacción: ese es el nivel, no un punto de partida.
-2. Lee la versión anterior de tus clases en los demás paquetes del curso. Sirve para saber qué cubre el tema. **No es fuente**: sus datos se comprueban.
+2. Lee la versión anterior de tus clases en los demás paquetes del curso o, si no está allí, en la API pública (la ruta de cada una está en `docs/temarios/`). Sirve para saber qué cubre el tema. **No es fuente**: sus datos se comprueban.
 3. Si el curso ya tiene clases en este formato, no te contradigas con ellas. Si una fuente mejor las contradice, repórtalo.
 
 ## Fuentes

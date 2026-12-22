@@ -56,6 +56,10 @@ const usadas = new Map();
 const registro = path.join(contenido, clave, 'imagenes.json');
 const IMAGENES = existsSync(registro) ? JSON.parse(readFileSync(registro, 'utf8')) : null;
 
+/** Títulos de la plataforma, si el curso ya tiene su temario en docs/temarios. */
+const temarios = path.join(raiz, 'docs', 'temarios');
+const temario = (existsSync(temarios) ? readdirSync(temarios) : []).map((f) => readFileSync(path.join(temarios, f), 'utf8')).find((t) => t.startsWith(`# Temario: ${CURSO}\n`));
+
 let fallos = 0;
 for (const { titulo, unidad: _u, ...exp } of CLASES) {
   const errores = [];
@@ -94,6 +98,7 @@ for (const { titulo, unidad: _u, ...exp } of CLASES) {
     const resto = q.opciones.filter((o) => !o.correcta).map((o) => o.texto.length);
     if (ok > Math.max(...resto) * 1.25) avisos.push(`la opción correcta se delata por larga: «${q.pregunta.slice(0, 50)}…»`);
   }
+  if (temario && !temario.includes(`. ${titulo} — \``)) errores.push('el título no es el de la plataforma (docs/temarios)');
   // Karla lo pidió así: toda clase abre dándole la bienvenida al curso, por su nombre.
   if (d.bienvenida && !(/bienvenid/i.test(d.bienvenida.texto) && d.bienvenida.texto.includes(CURSO))) errores.push(`la bienvenida no saluda al «${CURSO}»`);
   if (/\bESCRIBIR\b/.test(JSON.stringify(d))) errores.push('quedan textos por escribir («ESCRIBIR»)');
