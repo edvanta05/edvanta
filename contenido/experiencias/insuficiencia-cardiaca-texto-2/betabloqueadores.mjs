@@ -33,7 +33,7 @@ export default {
   ilustraciones: [
     {
       tipo: 'foto', despuesDe: 0, src: '/img/fotos/servicio-farmaceutico-recepcion.webp', ancho: 1200, alto: 800,
-      alt: 'Tres personas del servicio farmacéutico revisan cajas de medicamentos junto a los estantes, una con lector de código de barras.',
+      alt: 'Un equipo del servicio farmacéutico revisa cajas de medicamentos junto a los estantes, con un lector de código de barras.',
       pie: 'Cuando falta un medicamento, el reemplazo se decide aquí. La sal y la forma de liberación también hacen parte del nombre.',
     },
     {
@@ -113,7 +113,7 @@ export default {
         'También se miran dos números. Una revisión de 2022 propone empezar con pulso mayor de sesenta y presión sistólica mayor de cien [8]. No son una muralla, son el terreno donde es más seguro.',
         'La dosis inicial es muy pequeña a propósito. El bisoprolol arranca en 1,25 miligramos y busca diez. El carvedilol, en 3,125 dos veces al día, y busca veinticinco. Es decir, **la meta es ocho veces la primera dosis**. El metoprolol succinato empieza con doce y medio o veinticinco, y busca doscientos [2].',
         'Subir toma semanas y pide paciencia. Se detiene si el pulso baja de cincuenta o si hay mareo [8]. La unidad tres se ocupa de ese camino. Hay un error que sí te toca prevenir desde hoy: dejar las otras tres familias en espera mientras este sube.',
-        'Y hay algo que puedes enseñar en dos minutos: contar el pulso. Dos dedos en la muñeca, del lado del pulgar, después de cinco minutos sentado, durante un minuto completo. Que lo anote con la fecha. Un cuaderno con diez pulsos le sirve más al médico que un «me siento raro».',
+        'Y hay algo que puedes enseñar en dos minutos: contar el pulso. Dos dedos en la muñeca, del lado del pulgar, después de cinco minutos de reposo, durante un minuto completo. Que lo anote con la fecha. Un cuaderno con diez pulsos le sirve más al médico que un «me siento raro».',
       ],
     },
     {
@@ -129,7 +129,7 @@ export default {
       titulo: 'La caja correcta',
       parrafos: [
         'Le mides el pulso a Deyanira: noventa y dos. La última vez, con la caja vacía, tenía sesenta y ocho. No se ha hinchado ni se ahoga. Todavía está a tiempo.',
-        'Tú no conviertes una dosis en otra por tu cuenta ni le mandas tomar dos tabletas. Tampoco le dices que la bote y espere. Quedarse sin nada tampoco sirve, porque la suspensión brusca puede empeorar la insuficiencia cardíaca [2]. Ni siquiera en medio de una descompensación suele convenir: en un ensayo, quienes siguieron con él mejoraron igual, y a los tres meses eran más los que aún lo tomaban [13].',
+        'Tú no conviertes una dosis en otra por tu cuenta ni le mandas tomar dos tabletas. Ni le dices que la bote y espere. Quedarse sin nada tampoco sirve, porque la suspensión brusca puede empeorar la insuficiencia cardíaca [2]. Ni siquiera en medio de una descompensación suele convenir: en un ensayo, quienes siguieron con él mejoraron igual, y a los tres meses eran más los que aún lo tomaban [13].',
         'Llamas al médico con tres frases. Recibió tartrato en lugar de succinato, una vez al día, hace cuatro días. El pulso pasó de sesenta y ocho a noventa y dos. En tu farmacia hay succinato de cincuenta. Él confirma, y ella sale con su caja de siempre.',
         'Antes de irse, le pide prestado el esfero y encierra en un círculo la palabra succinato. Luego dobla la caja vacía y la guarda en el bolsillo del delantal. «La próxima vez muestro esta», dice. «El apellido completo».',
       ],
@@ -216,7 +216,7 @@ export default {
     },
   ],
   acciones: [
-    { despuesDe: 4, titulo: 'Busca el apellido en la ficha', texto: 'Abre el metoprolol y revisa qué sales y qué formas de liberación existen, y para qué se usa cada una.', boton: 'Ver metoprolol', ruta: '/vademecum/metoprolol' },
+    { despuesDe: 4, titulo: 'Busca el apellido en la ficha', texto: 'Abre el metoprolol y busca qué sal y qué forma de liberación describe la ficha. Después piensa si es la que necesita Deyanira.', boton: 'Ver metoprolol', ruta: '/vademecum/metoprolol' },
     { titulo: 'Cuando el ritmo complica la fórmula', texto: 'Resuelve casos de fibrilación auricular y encuentra los frenos repetidos.', boton: 'Resolver casos', ruta: '/casos-clinicos/fibrilacion-auricular' },
   ],
   ejemploResuelto: {
@@ -251,9 +251,9 @@ export default {
     pregunta: '¿Qué respuesta das?',
     opciones: [
       { texto: 'Que lo deje hoy, porque los betabloqueadores están prohibidos en enfermedades del pulmón.', correcta: false, retro: 'Sin broncoespasmo activo, esta enfermedad no lo prohíbe por sí sola [2]. Y dejarlo hoy sería una suspensión brusca.' },
-      { texto: 'Que no lo suspenda, y contactas al médico tratante para aclarar esa nota.', correcta: true, retro: 'Correcto. Está estable, usa uno cardioselectivo y respira sin silbidos. El médico que lo formuló debe conocer la nota y dejar por escrito la decisión.' },
       { texto: 'Que lo cambie por carvedilol, que es el que mejor se lleva con los pulmones.', correcta: false, retro: 'Es al revés. El carvedilol también bloquea los receptores de los bronquios [1].' },
       { texto: 'Que lo tome un día sí y otro no, para que los pulmones tengan descanso.', correcta: false, retro: 'Eso deja el corazón entrando y saliendo de la protección. No tiene respaldo y puede ser peligroso.' },
+      { texto: 'Que no lo suspenda, y contactas al médico tratante para aclarar esa nota.', correcta: true, retro: 'Correcto. Está estable, usa uno cardioselectivo y respira sin silbidos. El médico que lo formuló debe conocer la nota y dejar por escrito la decisión.' },
     ],
   },
   errores: [

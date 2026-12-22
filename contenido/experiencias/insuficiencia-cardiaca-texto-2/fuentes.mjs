@@ -4,9 +4,9 @@
  * DOI de MERIT-HF y CIBIS-II, que PubMed no trae y se tomaron de la lista de
  * referencias de CRACIUN.
  *
- * Texto completo o las partes que se citan: CRACIUN, SHARMA, RIVERA, TITRATION,
- * CRUZ, SUFFRITTI, HU, CURTIS, BEAVERS, VANSPALL, MICHOS, BOGIN, BISO_INDIA, YAU
- * y los casos clínicos LEI, PALMQUIST y LEPORE.
+ * Texto completo o las partes que se citan: CRACIUN, SHARMA, TITRATION,
+ * CRUZ, SUFFRITTI, HU, BEAVERS, VANSPALL, MICHOS, BOGIN, BISO_INDIA, YAU
+ * y los casos clínicos LEI, PALMQUIST, LEPORE y BUSTEA.
  * Solo el resumen: todas las demás.
  *
  * NO se pudieron abrir y por eso no se citan: la guía ESC de 2026 y su corrección
@@ -21,7 +21,6 @@ export const CRACIUN = r('Craciun ML, Rada M, Pah AM, Crisan S, Vacarescu C, Sur
 
 // Terapia fundamental y registros
 export const SHARMA = r('Sharma A, Verma S, Bhatt DL, Connelly KA, Swiggum E, Vaduganathan M, et al. Optimizing foundational therapies in patients with HFrEF: how do we translate these findings into clinical care? JACC Basic Transl Sci. 2022;7(5):504-17.', '10.1016/j.jacbts.2021.10.018');
-export const RIVERA = r('Rivera-Toquica A, Echeverría LE, Arias-Barrera CA, Mendoza-Beltrán F, Hoyos-Ballesteros DH, Plata-Mosquera CA, et al. Adherence to treatment guidelines in ambulatory heart failure patients with reduced ejection fraction in a Latin-American country: observational study of the Colombian Heart Failure Registry (RECOLFACA). Cardiology. 2024;149(3):228-36.', '10.1159/000535916');
 export const VADUGANATHAN_LIFE = r('Vaduganathan M, Claggett BL, Jhund PS, Cunningham JW, Pedro Ferreira J, Zannad F, et al. Estimating lifetime benefits of comprehensive disease-modifying pharmacological therapies in patients with heart failure with reduced ejection fraction: a comparative analysis of three randomised controlled trials. Lancet. 2020;396(10244):121-8.', '10.1016/S0140-6736(20)30748-0');
 export const TROMP = r('Tromp J, Ouwerkerk W, van Veldhuisen DJ, Hillege HL, Richards AM, van der Meer P, et al. A systematic review and network meta-analysis of pharmacological treatment of heart failure with reduced ejection fraction. JACC Heart Fail. 2022;10(2):73-84.', '10.1016/j.jchf.2021.09.004');
 export const STRONG = r('Mebazaa A, Davison B, Chioncel O, Cohen-Solal A, Diaz R, Filippatos G, et al. Safety, tolerability and efficacy of up-titration of guideline-directed medical therapies for acute heart failure (STRONG-HF): a multinational, open-label, randomised, trial. Lancet. 2022;400(10367):1938-52.', '10.1016/S0140-6736(22)02076-1');
@@ -49,7 +48,6 @@ export const VALHEFT = r('Cohn JN, Tognoni G, Valsartan Heart Failure Trial Inve
 export const HEAAL = r('Konstam MA, Neaton JD, Dickstein K, Drexler H, Komajda M, Martinez FA, et al. Effects of high-dose versus low-dose losartan on clinical outcomes in patients with heart failure (HEAAL study): a randomised, double-blind trial. Lancet. 2009;374(9704):1840-8.', '10.1016/S0140-6736(09)61913-9');
 export const HU = r('Hu Y, Liang L, Liu S, Kung JY, Banh HL. Angiotensin-converting enzyme inhibitor induced cough compared with placebo, and other antihypertensives: a systematic review, and network meta-analysis. J Clin Hypertens (Greenwich). 2023;25(8):661-88.', '10.1111/jch.14695');
 export const BANGALORE = r('Bangalore S, Kumar S, Messerli FH. Angiotensin-converting enzyme inhibitor associated cough: deceptive information from the Physicians\' Desk Reference. Am J Med. 2010;123(11):1016-30.', '10.1016/j.amjmed.2010.06.014');
-export const CURTIS = r('Curtis RM, Felder S, Borici-Mazi R, Ball I. ACE-I angioedema: accurate clinical diagnosis may prevent epinephrine-induced harm. West J Emerg Med. 2016;17(3):283-9.', '10.5811/westjem.2016.2.29224');
 
 // Betabloqueadores
 export const MERIT = r('Effect of metoprolol CR/XL in chronic heart failure: Metoprolol CR/XL Randomised Intervention Trial in Congestive Heart Failure (MERIT-HF). Lancet. 1999;353(9169):2001-7.', '10.1016/S0140-6736(99)04440-2');
@@ -59,14 +57,12 @@ export const SENIORS = r('Flather MD, Shibata MC, Coats AJ, Van Veldhuisen DJ, P
 export const COMET = r('Poole-Wilson PA, Swedberg K, Cleland JG, Di Lenarda A, Hanrath P, Komajda M, et al. Comparison of carvedilol and metoprolol on clinical outcomes in patients with chronic heart failure in the Carvedilol Or Metoprolol European Trial (COMET): randomised controlled trial. Lancet. 2003;362(9377):7-13.', '10.1016/S0140-6736(03)13800-7');
 export const BCONVINCED = r('Jondeau G, Neuder Y, Eicher JC, Jourdain P, Fauveau E, Galinier M, et al. B-CONVINCED: Beta-blocker CONtinuation Vs. INterruption in patients with Congestive heart failure hospitalizED for a decompensation episode. Eur Heart J. 2009;30(18):2186-92.', '10.1093/eurheartj/ehp323');
 export const KOTECHA = r('Kotecha D, Holmes J, Krum H, Altman DG, Manzano L, Cleland JG, et al. Efficacy of β blockers in patients with heart failure plus atrial fibrillation: an individual-patient data meta-analysis. Lancet. 2014;384(9961):2235-43.', '10.1016/S0140-6736(14)61373-8');
-export const SESSA = r('Sessa M, Mascolo A, Rasmussen DB, Kragholm K, Jensen MT, Sportiello L, et al. Beta-blocker choice and exchangeability in patients with heart failure and chronic obstructive pulmonary disease: an Italian register-based cohort study. Sci Rep. 2019;9(1):11465.', '10.1038/s41598-019-47967-y');
 export const BISO_INDIA = r('Sharma K, Sathe S, Desai B, Manchanda S, Mohan J, Bansal M, et al. Optimizing cardiovascular outcomes with bisoprolol: an evidence-based perspective. Cureus. 2025;17(8):e89579.', '10.7759/cureus.89579');
 export const BICS = r('Devereux G, Cotton S, Nath M, McMeekin N, Campbell K, Chaudhuri R, et al. Bisoprolol in patients with chronic obstructive pulmonary disease at high risk of exacerbation: the BICS randomized clinical trial. JAMA. 2024;332(6):462-70.', '10.1001/jama.2024.8771');
 
 // Antagonistas del receptor mineralocorticoide
 export const RALES = r('Pitt B, Zannad F, Remme WJ, Cody R, Castaigne A, Perez A, et al. The effect of spironolactone on morbidity and mortality in patients with severe heart failure. Randomized Aldactone Evaluation Study Investigators. N Engl J Med. 1999;341(10):709-17.', '10.1056/NEJM199909023411001');
 export const EMPHASIS = r('Zannad F, McMurray JJ, Krum H, van Veldhuisen DJ, Swedberg K, Shi H, et al. Eplerenone in patients with systolic heart failure and mild symptoms. N Engl J Med. 2011;364(1):11-21.', '10.1056/NEJMoa1009492');
-export const EPHESUS = r('Pitt B, Remme W, Zannad F, Neaton J, Martinez F, Roniker B, et al. Eplerenone, a selective aldosterone blocker, in patients with left ventricular dysfunction after myocardial infarction. N Engl J Med. 2003;348(14):1309-21.', '10.1056/NEJMoa030207');
 export const FINEARTS = r('Solomon SD, McMurray JJV, Vaduganathan M, Claggett B, Jhund PS, Desai AS, et al. Finerenone in heart failure with mildly reduced or preserved ejection fraction. N Engl J Med. 2024;391(16):1475-85.', '10.1056/NEJMoa2407107');
 export const JUURLINK = r('Juurlink DN, Mamdani MM, Lee DS, Kopp A, Austin PC, Laupacis A, et al. Rates of hyperkalemia after publication of the Randomized Aldactone Evaluation Study. N Engl J Med. 2004;351(6):543-51.', '10.1056/NEJMoa040135');
 export const BEAVERS = r('Beavers CJ, Greene SJ. Hyperkalemia in heart failure with reduced ejection fraction: implications and management. Heart Fail Rev. 2025;30(6):1291-305.', '10.1007/s10741-025-10549-4');
@@ -82,7 +78,6 @@ export const EMPEROR_P = r('Anker SD, Butler J, Filippatos G, Ferreira JP, Bocch
 export const META5 = r('Vaduganathan M, Docherty KF, Claggett BL, Jhund PS, de Boer RA, Hernandez AF, et al. SGLT-2 inhibitors in patients with heart failure: a comprehensive meta-analysis of five randomised controlled trials. Lancet. 2022;400(10354):757-67.', '10.1016/S0140-6736(22)01429-5');
 export const EMPULSE = r('Voors AA, Angermann CE, Teerlink JR, Collins SP, Kosiborod M, Biegus J, et al. The SGLT2 inhibitor empagliflozin in patients hospitalized for acute heart failure: a multinational randomized trial. Nat Med. 2022;28(3):568-74.', '10.1038/s41591-021-01659-1');
 export const BERG = r('Berg DD, Jhund PS, Docherty KF, Murphy SA, Verma S, Inzucchi SE, et al. Time to clinical benefit of dapagliflozin and significance of prior heart failure hospitalization in patients with heart failure with reduced ejection fraction. JAMA Cardiol. 2021;6(5):499-507.', '10.1001/jamacardio.2020.7585');
-export const JHUND = r('Jhund PS, Kondo T, Butt JH, Docherty KF, Claggett BL, Desai AS, et al. Dapagliflozin across the range of ejection fraction in patients with heart failure: a patient-level, pooled meta-analysis of DAPA-HF and DELIVER. Nat Med. 2022;28(9):1956-64.', '10.1038/s41591-022-01971-4');
 export const YAU = r('Yau K, Dharia A, Alrowiyti I, Cherney DZI. Prescribing SGLT2 inhibitors in patients with CKD: expanding indications and practical considerations. Kidney Int Rep. 2022;7(7):1463-76.', '10.1016/j.ekir.2022.04.094');
 
 // Casos clínicos

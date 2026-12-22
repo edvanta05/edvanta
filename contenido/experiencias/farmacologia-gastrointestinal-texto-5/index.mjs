@@ -4,7 +4,9 @@
  */
 import introduccion from './introduccion-higado.mjs';
 import cirrosis from './cirrosis-farmacocinetica.mjs';
+import childPugh from './ajuste-child-pugh.mjs';
+import dili from './dili-indice-r.mjs';
 
 export const CURSO = 'Curso de Farmacología Gastrointestinal';
 export const MIGRACION = '217_clases_texto_farmacologia_gastrointestinal_5.sql';
-export const CLASES = [introduccion, cirrosis];
+export const CLASES = [introduccion, cirrosis, childPugh, dili];

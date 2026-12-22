@@ -2,7 +2,10 @@
  * Fuentes abiertas entre el 21 y el 22-dic-2026, en PubMed / PubMed Central:
  *   texto completo: CPIC 2021 (CYP2C19), Strand 2017, Wedemeyer 2014
  *     (interacciones), guía ACG 2022 (hora de toma, potencia relativa),
- *     Adamiak-Giera 2025 (gránulos triturados) y Helgadottir 2019 (imagen);
+ *     Adamiak-Giera 2025 (gránulos triturados), Grimm 2026 (imágenes de
+ *     cápsulas con cubierta) y Arévalo-Galvis 2021 (CYP2C19 en Bogotá). En
+ *     este último los metabolizadores intermedios no suman igual en el
+ *     resumen y en el texto; solo se usan las cifras que coinciden;
  *   resumen: Santucci 2010 (metotrexato en dosis altas) y Bhatt 2010
  *     (clopidogrel con omeprazol).
  *
@@ -18,7 +21,7 @@
  * 40 mg de pantoprazol por 0,23 son unos 9 mg de omeprazol.
  */
 import {
-  ACG, ADAMIAK, BHATT, CPIC, HELGADOTTIR, SANTUCCI, STRAND,
+  ACG, ADAMIAK, AREVALO, BHATT, CPIC, GRIMM, SANTUCCI, STRAND,
   WEDEMEYER,
 } from './fuentes.mjs';
 
@@ -49,31 +52,31 @@ export default {
     {
       tipo: 'revista',
       despuesDe: 1,
-      src: '/img/clases/omeprazol-que-no-se-libera-en-acido.webp',
-      ancho: 759,
-      alto: 650,
-      alt: 'Gráfica de laboratorio con la cantidad de omeprazol liberada en dos horas: las líneas de los medios ácidos se quedan en cero y las de los medios menos ácidos suben.',
-      pie: 'La prueba de que la cubierta funciona. En medios ácidos, como el estómago, los gránulos no soltaron nada en dos horas. Cuando el medio se parece al intestino, a un pH de 6,8, soltaron el 64 % [3]. La gráfica está en inglés.',
+      src: '/img/clases/capsulas-gastrorresistentes-en-el-estomago.webp',
+      ancho: 538,
+      alto: 595,
+      alt: 'Resonancia del abdomen de una persona vista de frente; dos flechas señalan dos manchas negras juntas en el estómago.',
+      pie: 'Quince minutos después de tragarlas en ayunas, dos cápsulas con cubierta resistente al ácido siguen enteras en el estómago de una persona sana. Son las dos manchas negras. No traían omeprazol: era un estudio sobre la cubierta [4].',
       credito: {
-        fuente: 'Adamiak-Giera U, Gackowski M, Malinowski D, et al. Pharmaceutics. 2025;17(5):594, figura 1',
-        url: 'https://doi.org/10.3390/pharmaceutics17050594',
+        fuente: 'Grimm M, Lau R, Mankertz F, et al. Int J Pharm X. 2026;12:100666, figura 1',
+        url: 'https://doi.org/10.1016/j.ijpx.2026.100666',
         licencia: 'CC BY 4.0',
-        cambios: 'Recorte: se muestra solo la parte a de la figura.',
+        cambios: 'Recorte: se muestra solo la primera de las tres imágenes.',
       },
     },
     {
       tipo: 'revista',
-      despuesDe: 2,
-      src: '/img/clases/bomba-de-protones-en-el-canaliculo.webp',
-      ancho: 679,
-      alto: 845,
-      alt: 'Dibujo en inglés de una célula parietal con sus receptores, la bomba en el borde del canal y el punto donde se une el inhibidor.',
-      pie: 'El final del viaje. El medicamento llega por la sangre, atraviesa la célula y queda atrapado en el canal ácido, justo donde está la bomba. Ahí se une y no la suelta [4]. El dibujo está en inglés.',
+      despuesDe: 1,
+      src: '/img/clases/capsula-que-se-abre-en-el-duodeno.webp',
+      ancho: 1015,
+      alto: 515,
+      alt: 'Dos resonancias del abdomen de la misma persona con quince minutos de diferencia; en la segunda aparece una nube blanca brillante en el comienzo del intestino.',
+      pie: 'El momento en que la cubierta cede. A las dos horas no se ve nada. Quince minutos después, una nube blanca: la cápsula se abrió al comienzo del intestino y soltó lo que llevaba [4]. En otras personas se abrió más adelante.',
       credito: {
-        fuente: 'Helgadottir H, Bjornsson ES. Int J Mol Sci. 2019;20(21):5469, figura 1',
-        url: 'https://doi.org/10.3390/ijms20215469',
+        fuente: 'Grimm M, Lau R, Mankertz F, et al. Int J Pharm X. 2026;12:100666, figura 2',
+        url: 'https://doi.org/10.1016/j.ijpx.2026.100666',
         licencia: 'CC BY 4.0',
-        cambios: 'Sin cambios en la figura; se convirtió a formato web.',
+        cambios: 'Recorte: se muestra solo la parte a de la figura.',
       },
     },
   ],
@@ -142,6 +145,7 @@ export default {
       parrafos: [
         '¿Y si la hora está bien y no funciona? Entonces vale la pena pensar en el hígado. Una enzima llamada CYP2C19 elimina cerca del 80 % del omeprazol, del lansoprazol y del pantoprazol. No todos la heredamos igual [2].',
         'Hay personas que la tienen acelerada y se deshacen del medicamento antes de que alcance a trabajar. Hay otras que casi no la tienen, y en ellas la misma cápsula deja entre tres y catorce veces más medicamento en la sangre [2]. No es virtud ni defecto. Es como el que se quita el frío con una ruana y el que necesita tres.',
+        'En Bogotá miraron los genes de 239 personas con molestias digestivas. Trece de cada cien la tenían ultrarrápida. Muy lenta, menos de una de cada cien [6]. Es una sola ciudad y no representa a todo el país. Pero deja una pista: aquí, el que falla por metabolismo suele ser el rápido.',
         'Un consorcio internacional que traduce genes en dosis, el CPIC, lo aterriza así. En quien metaboliza ultrarrápido, propone empezar con el doble. En quien metaboliza lento, propone la dosis normal y, si el tratamiento pasa de doce semanas y va bien, considerar la mitad [2]. El esomeprazol y el rabeprazol dependen menos de esa enzima, y para ellos no hay recomendación.',
         'Antes de que corras a pedir pruebas genéticas, un matiz. La guía americana de reflujo dice que esa prueba todavía no tiene un lugar establecido en la práctica diaria [5]. En un mostrador colombiano casi nunca la vas a ver. Sirve saber que existe, para no culpar a la persona cuando hace todo bien y aun así no mejora.',
         'Tampoco todos los IBP pesan lo mismo por miligramo. Cuarenta de pantoprazol no equivalen a cuarenta de omeprazol. Si alguien cambia de marca y también de molécula, esa puede ser la explicación de que «este no me hace igual».',
@@ -151,10 +155,10 @@ export default {
       titulo: 'Las mezclas que sí importan',
       parrafos: [
         'La lista completa de interacciones de un IBP asusta. En la práctica se ordena con dos preguntas.',
-        'La primera: **¿el otro medicamento necesita ácido?**. El ketoconazol y el itraconazol en cápsulas se disuelven mal sin él. El atazanavir, un antiviral para el VIH, es el caso extremo: con dosis altas de lansoprazol su exposición cayó más del 90 %. También baja la del micofenolato mofetilo, que cuida trasplantes [6]. Ahí no se improvisa con horarios. Se llama a quien formula.',
-        'La segunda: **¿el otro medicamento usa la misma enzima?**. El ejemplo famoso es el clopidogrel. Es otro profármaco, y necesita la CYP2C19 para activarse. El omeprazol y el esomeprazol la ocupan. Llega menos clopidogrel activo a las plaquetas, y separar las tomas doce horas no lo arregla [6].',
-        '¿Eso causa infartos? Aquí hay que ser honestos. En un ensayo con 3.761 personas, sumar omeprazol al clopidogrel no aumentó los eventos del corazón, y bajó los sangrados digestivos de 2,9 a 1,1 %. Pero el estudio se detuvo antes de tiempo y no alcanza para descartar una diferencia [7]. La agencia de Estados Unidos sigue recomendando evitar esa pareja [5]. La salida sensata es sencilla: si la persona necesita las dos protecciones, se propone otro IBP que estorbe menos, como el pantoprazol. No se deja el estómago sin protección por miedo.',
-        'Y una más, para quien trabaja en hospital. Con **metotrexato en dosis altas**, de las que se usan en cáncer, un estudio encontró que el IBP se asociaba con una eliminación más lenta del medicamento [8]. Fue un estudio pequeño, hacia atrás en el tiempo. Suficiente para preguntar antes de cada ciclo si el IBP puede esperar unos días.',
+        'La primera: **¿el otro medicamento necesita ácido?**. El ketoconazol y el itraconazol en cápsulas se disuelven mal sin él. El atazanavir, un antiviral para el VIH, es el caso extremo: con dosis altas de lansoprazol su exposición cayó más del 90 %. También baja la del micofenolato mofetilo, que cuida trasplantes [7]. Ahí no se improvisa con horarios. Se llama a quien formula.',
+        'La segunda: **¿el otro medicamento usa la misma enzima?**. El ejemplo famoso es el clopidogrel. Es otro profármaco, y necesita la CYP2C19 para activarse. El omeprazol y el esomeprazol la ocupan. Llega menos clopidogrel activo a las plaquetas, y separar las tomas doce horas no lo arregla [7].',
+        '¿Eso causa infartos? Aquí hay que ser honestos. En un ensayo con 3.761 personas, sumar omeprazol al clopidogrel no aumentó los eventos del corazón, y bajó los sangrados digestivos de 2,9 a 1,1 %. Pero el estudio se detuvo antes de tiempo y no alcanza para descartar una diferencia [8]. La agencia de Estados Unidos sigue recomendando evitar esa pareja [5]. La salida sensata es sencilla: si la persona necesita las dos protecciones, se propone otro IBP que estorbe menos, como el pantoprazol. No se deja el estómago sin protección por miedo.',
+        'Y una más, para quien trabaja en hospital. Con **metotrexato en dosis altas**, de las que se usan en cáncer, un estudio encontró que el IBP se asociaba con una eliminación más lenta del medicamento [9]. Fue un estudio pequeño, hacia atrás en el tiempo. Suficiente para preguntar antes de cada ciclo si el IBP puede esperar unos días.',
       ],
     },
   ],
@@ -197,11 +201,11 @@ export default {
       alt: 'Tabla con seis medicamentos o grupos, qué ocurre al combinarlos con un inhibidor de la bomba de protones y la acción recomendada.',
       columnas: ['Se combina con', 'Qué pasa', 'Qué haces'],
       filas: [
-        ['Clopidogrel', 'Con omeprazol y esomeprazol se activa menos [6]', 'Propón otro IBP, como pantoprazol. No suspendas ninguno por tu cuenta'],
-        ['Atazanavir', 'Su absorción se desploma [6]', 'Llama hoy a quien formula. No sirve separar horas'],
-        ['Ketoconazol o itraconazol en cápsulas', 'Se disuelven mal sin ácido [6]', 'Consulta otra presentación u otro antifúngico'],
-        ['Micofenolato mofetilo', 'Baja su exposición; con la forma entérica no se vio [6]', 'Avisa al equipo de trasplante'],
-        ['Metotrexato en dosis altas', 'Puede eliminarse más lento [8]', 'Pregunta si el IBP se suspende antes del ciclo'],
+        ['Clopidogrel', 'Con omeprazol y esomeprazol se activa menos [7]', 'Propón otro IBP, como pantoprazol. No suspendas ninguno por tu cuenta'],
+        ['Atazanavir', 'Su absorción se desploma [7]', 'Llama hoy a quien formula. No sirve separar horas'],
+        ['Ketoconazol o itraconazol en cápsulas', 'Se disuelven mal sin ácido [7]', 'Consulta otra presentación u otro antifúngico'],
+        ['Micofenolato mofetilo', 'Baja su exposición; con la forma entérica no se vio [7]', 'Avisa al equipo de trasplante'],
+        ['Metotrexato en dosis altas', 'Puede eliminarse más lento [9]', 'Pregunta si el IBP se suspende antes del ciclo'],
         ['Rifampicina', 'Acelera el metabolismo del IBP [2]', 'Espera menos efecto y avisa'],
       ],
       nota: 'La advertencia de metotrexato viene de dosis de cáncer. Con las dosis semanales de artritis el dato es mucho más débil: se avisa y se vigila.',
@@ -293,7 +297,7 @@ export default {
   errores: [
     { error: 'Escribir «en ayunas» y nada más.', correccion: 'Escribe la hora según el primer bocado: entre media hora y una hora antes [5].' },
     { error: 'Doblar la dosis sin preguntar cómo se toma.', correccion: 'Primero la hora, después los días que lleva y después la molécula. La dosis va de última.' },
-    { error: 'Quitar el protector a quien toma clopidogrel.', correccion: 'Se cambia por uno que interfiera menos. Sin protección hay más sangrados [7].' },
+    { error: 'Quitar el protector a quien toma clopidogrel.', correccion: 'Se cambia por uno que interfiera menos. Sin protección hay más sangrados [8].' },
     { error: 'Moler los gránulos o masticar la cápsula.', correccion: 'Se abren algunas cápsulas, pero los gránulos se tragan enteros [3].' },
     { error: 'Pensar que 40 mg de un IBP equivalen a 40 mg de otro.', correccion: 'La potencia por miligramo cambia hasta casi ocho veces entre ellos. Confirma la equivalencia antes de cambiar.' },
   ],
@@ -314,7 +318,7 @@ export default {
   ],
 
   referencias: [
-    STRAND, CPIC, ADAMIAK, HELGADOTTIR, ACG, WEDEMEYER, BHATT,
+    STRAND, CPIC, ADAMIAK, GRIMM, ACG, AREVALO, WEDEMEYER, BHATT,
     SANTUCCI,
   ],
 

@@ -40,7 +40,7 @@ export default {
     {
       tipo: 'revista', despuesDe: 1, src: '/img/clases/torsades-tras-ondansetron.webp', ancho: 627, alto: 326,
       alt: 'Electrocardiograma con seis trazos: latidos lentos y separados al comienzo y, luego, ondas rápidas que crecen y se encogen.',
-      pie: 'Este trazo no es de domperidona, sino de ondansetrón, otro antiemético que alarga el QT. La persona tenía el corazón lento y el magnesio en 1,7. Dos horas después de una tableta de 4 mg apareció esta arritmia, que gira sobre sí misma y se llama torsades de pointes. Se detuvo con magnesio en la vena. Un caso así es raro; sirve para saber qué se quiere evitar [2].',
+      pie: 'Este trazo no es de domperidona, sino de ondansetrón, otro antiemético que alarga el QT. La mujer, de 60 años, tenía el corazón lento. Dos horas después de una tableta de 4 mg apareció esta arritmia, que gira sobre sí misma y se llama torsades de pointes. Se detuvo con magnesio en la vena. Un caso así es raro; sirve para saber qué se quiere evitar [2].',
       credito: { fuente: 'Patel E, Rosemond D, Afzal A. Clin Case Rep. 2019;7(8):1557–8, figura 1', url: 'https://doi.org/10.1002/ccr3.2251', licencia: 'CC BY 4.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
     },
     {
@@ -89,7 +89,7 @@ export default {
       parrafos: [
         'Un obturador de cámara antigua no puede disparar dos veces seguidas. Primero hay que correr el rollo. Al corazón le pasa algo así: después de cada latido, sus células tienen que recargarse antes de responder al siguiente.',
         'El electrocardiograma muestra ese tiempo. **Se llama intervalo QT**, y va desde que el ventrículo empieza a contraerse hasta que termina de recargarse. Como cambia con la velocidad del pulso, se corrige, y entonces se escribe QTc.',
-        'Si el QT se alarga, el corazón queda más rato a medio cargar. Una chispa que cae en ese momento puede desordenarlo todo. La arritmia que resulta tiene nombre de ballet, *torsades de pointes*, y puede terminar en desmayo o en muerte. Con un QTc de 500 milisegundos o más, el fármaco sospechoso se suspende y la persona queda vigilada [1].',
+        'Si el QT se alarga, el corazón queda más rato a medio cargar. Una chispa que cae en ese momento puede desordenarlo todo. La arritmia que resulta tiene nombre de ballet, torsades de pointes, y puede terminar en desmayo o en muerte. Con un QTc de 500 milisegundos o más, el fármaco sospechoso se suspende y la persona queda vigilada [1].',
         'La domperidona puede frenar esa recarga. Con dosis normales y en gente sana, el efecto es tan pequeño que cuesta medirlo. El asunto es que a la farmacia no llegan voluntarios sanos: llegan Elvia, su presión alta y su bolsa.',
       ],
     },

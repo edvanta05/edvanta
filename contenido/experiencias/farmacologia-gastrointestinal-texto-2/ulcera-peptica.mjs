@@ -4,7 +4,7 @@
  *     (2025) y criterios de Beers (2023).
  *   Solo resumen: Huang (2002), Chan (2001 y 2007), CONCERN (2017), HEAT (2022),
  *     proyecto SOS (2012), Anglin (2014), revisión Cochrane de IBP (2025),
- *     Vergara (2005), guía del ACG de sangrado (2021) y Kavitt (2019).
+ * Vergara (2005) y Kavitt (2019).
  *   De esos artículos solo se cita lo que dice el resumen.
  *
  * Los ensayos de Chan y CONCERN se hicieron en Hong Kong con personas que ya
@@ -35,10 +35,10 @@ export default {
       pie: 'Ninguna caja es peligrosa o segura por sí sola. Depende de con qué otras cajas viaja en la misma bolsa.',
     },
     {
-      tipo: 'revista', despuesDe: 1, src: '/img/clases/ulcera-de-duodeno-antes-y-despues.webp', ancho: 400, alto: 178,
-      alt: 'Dos vistas de endoscopia del duodeno. A la izquierda, una herida con fondo blanquecino; a la derecha, la misma zona cerrada, con una cicatriz.',
-      pie: 'El mismo duodeno en dos momentos. A la izquierda, la úlcera abierta, con el fondo blanquecino. A la derecha, la cicatriz, después de eliminar la bacteria y de dos meses con un IBP. Cerrar no es lo mismo que quedar a salvo: si la causa regresa, la herida también. Es una sola persona.',
-      credito: { fuente: 'Nakatani S, Mizuno S, Fuji T, et al. DEN Open. 2026;6(1):e70269, figura 1', url: 'https://doi.org/10.1002/deo2.70269', licencia: 'CC BY 4.0', cambios: 'Recorte: paneles 1a y 1b.' },
+      tipo: 'revista', despuesDe: 1, src: '/img/clases/ulcera-de-duodeno-antes-y-despues.webp', ancho: 400, alto: 356,
+      alt: 'Cuatro vistas de endoscopia. En la primera fila, el duodeno con una herida de fondo blanquecino y luego la misma zona ya cerrada; en la segunda fila, dos vistas del esófago.',
+      pie: 'Mira las dos fotos marcadas 1a y 1b: son el mismo duodeno en dos momentos. En la primera, las flechas rodean la úlcera abierta, con el fondo blanquecino. En la segunda ya cerró, después de eliminar la bacteria y de dos meses con un IBP. Las otras dos fotos son del esófago de la misma persona, por un problema distinto. Es un solo caso.',
+      credito: { fuente: 'Nakatani S, Mizuno S, Fuji T, et al. DEN Open. 2026;6(1):e70269, figura 1', url: 'https://doi.org/10.1002/deo2.70269', licencia: 'CC BY 4.0', cambios: '' },
     },
     {
       tipo: 'revista', despuesDe: 5, src: '/img/clases/aire-libre-bajo-el-diafragma.webp', ancho: 750, alto: 655,
@@ -94,7 +94,7 @@ export default {
       parrafos: [
         'Eneida tenía la bacteria y tomaba naproxeno. ¿Cuál de los dos fue? La pregunta es natural, pero está mal hecha. Cuando están juntos, se suman.',
         'Un análisis de veinticinco estudios lo midió. Frente a quien no tiene ninguno de los dos, la bacteria casi duplica el riesgo de que una úlcera sangre. Los AINE lo multiplican por casi cinco. **Los dos juntos, por seis** [4].',
-        'A ese par hay que agregarle los que empujan. Haber sangrado antes es el que más pesa. La **aspirina**, incluso en la dosis pequeña del corazón, también es un AINE. Y la **sertralina** de Eneida, que nadie sospecharía, pertenece a un grupo de antidepresivos, los ISRS. Estos dificultan un poco que la sangre coagule. Solos aumentan algo el riesgo. Al lado de un AINE, lo llevan a cuatro veces el habitual [5].',
+        'A ese par hay que agregarle los que empujan. Haber sangrado antes es de los que más pesan. La **aspirina**, incluso en la dosis pequeña del corazón, también es un AINE. Y la **sertralina** de Eneida, que nadie sospecharía, pertenece a un grupo de antidepresivos, los ISRS. Estos dificultan un poco que la sangre coagule. Solos aumentan algo el riesgo. Al lado de un AINE, lo llevan a cuatro veces el habitual [5].',
         'Mira otra vez la bolsa. Ella pide una cajita de naproxeno. Lo que en realidad está pidiendo es la cuarta pieza de un rompecabezas que ya la tumbó una vez.',
       ],
     },

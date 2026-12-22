@@ -246,7 +246,7 @@ export default {
     contexto: 'Una mujer de setenta y un años con fracción de eyección de 34 % toma enalapril, carvedilol y espironolactona 25 mg. Su último potasio, hace un mes, fue 4,9. Hoy trae una fórmula de urgencias para una infección urinaria: trimetoprim con sulfametoxazol durante cinco días.',
     pregunta: '¿Qué haces?',
     opciones: [
-      { texto: 'La entregas tranquilo, porque el potasio de hace un mes estaba en el rango normal.', correcta: false, retro: 'Ese número es de antes del antibiótico. El trimetoprim hace que el riñón guarde potasio, y se suma al enalapril y a la espironolactona [8].' },
+      { texto: 'La entregas sin más, porque el potasio de hace un mes estaba en el rango normal.', correcta: false, retro: 'Ese número es de antes del antibiótico. El trimetoprim hace que el riñón guarde potasio, y se suma al enalapril y a la espironolactona [8].' },
       { texto: 'Le dices que suspenda la espironolactona los cinco días y la retome al terminar.', correcta: false, retro: 'Puede que el médico lo decida así, pero no te corresponde ordenarlo. Además, existe la opción de cambiar el antibiótico.' },
       { texto: 'La entregas y le recomiendas comer menos banano mientras termina el tratamiento.', correcta: false, retro: 'El banano no es el problema aquí. Lo que sube el potasio es la suma de tres medicamentos.' },
       { texto: 'Llamas a quien formuló para proponer otro antibiótico o, si no se puede, control de potasio.', correcta: true, retro: 'Correcto. Es una interacción que en una persona mayor puede actuar en pocos días. Cambiar el antibiótico es lo más sencillo, y la terapia del corazón queda intacta.' },

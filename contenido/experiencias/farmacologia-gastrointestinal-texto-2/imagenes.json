@@ -144,7 +144,7 @@
     "recorte": "0,0,600,510"
   },
   "/img/clases/ulcera-de-duodeno-antes-y-despues.webp": {
-    "alto": 178,
+    "alto": 356,
     "ancho": 400,
     "archivo": "DEO2-6-e70269-g003.jpg",
     "credito": {
@@ -153,7 +153,7 @@
       "url": "https://doi.org/10.1002/deo2.70269"
     },
     "pmcid": "PMC12820514",
-    "recorte": "0,0,400,178"
+    "recorte": null
   },
   "/img/clases/ulcera-de-esofago-con-reflujo.webp": {
     "alto": 272,

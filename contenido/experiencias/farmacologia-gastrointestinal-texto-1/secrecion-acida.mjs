@@ -58,21 +58,6 @@ export default {
     },
     {
       tipo: 'revista',
-      despuesDe: 3,
-      src: '/img/clases/senales-de-la-celula-parietal.webp',
-      ancho: 773,
-      alto: 308,
-      alt: 'Esquema en inglés del estómago con las neuronas, la célula que libera histamina, la célula que libera gastrina, la que libera somatostatina y la célula parietal que recibe todas las órdenes.',
-      pie: 'El mapa de los mensajeros, en inglés. Busca a la célula parietal y sigue las flechas que le llegan: acetilcolina desde el nervio, histamina desde la vecina y gastrina desde la salida del estómago. La somatostatina es la que frena [2].',
-      credito: {
-        fuente: 'Arin RM, Gorostidi A, Navarro-Imaz H, et al. Front Physiol. 2017;8:737, figura 1',
-        url: 'https://doi.org/10.3389/fphys.2017.00737',
-        licencia: 'CC BY 4.0',
-        cambios: 'Sin cambios en la figura; se convirtió a formato web.',
-      },
-    },
-    {
-      tipo: 'revista',
       despuesDe: 4,
       src: '/img/clases/celulas-de-gastrina-antes-y-despues.webp',
       ancho: 708,

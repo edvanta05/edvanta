@@ -115,6 +115,10 @@ export const REGLAS = [
   [/\bA2\b/g, 'a dos'],
   [/\bMA\b/g, 'eme a'],
   [/\bHE\b/g, 'hache e'],
+  // Insuficiencia cardíaca.
+  [/\bARNI\b/g, 'arni'],
+  [/\bEPOC\b/g, 'epoc'],
+  [/\bBNP\b/g, 'be ene pe'],
   // Farmacología gastrointestinal.
   [/\bTPMT\b/g, 'te pe eme te'],
   [/\bNUDT15\b/g, 'nudt quince'],
