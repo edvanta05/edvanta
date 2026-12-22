@@ -115,6 +115,18 @@ export const REGLAS = [
   [/\bA2\b/g, 'a dos'],
   [/\bMA\b/g, 'eme a'],
   [/\bHE\b/g, 'hache e'],
+  // Farmacología gastrointestinal.
+  [/\bTPMT\b/g, 'te pe eme te'],
+  [/\bNUDT15\b/g, 'nudt quince'],
+  [/\bTNF\b/g, 'te ene efe'],
+  [/\bJAK1\b/g, 'yak uno'],
+  [/\bJAK\b/g, 'yak'],
+  [/\bBCG\b/g, 'be ce ge'],
+  [/\bIGRA\b/g, 'igra'],
+  [/\bMIPRES\b/g, 'mipres'],
+  [/\bCOVID-19\b/g, 'covid diecinueve'],
+  [/\bADN\b/g, 'a de ene'],
+  [/\bEII\b/g, 'enfermedad inflamatoria intestinal'],
   // Signos que no se leen. Tras una cita que ya cierra con «?» o «!» sobra el punto.
   [/([?!…])»\./g, '$1'],
   [/[«»“”"]/g, ''],
