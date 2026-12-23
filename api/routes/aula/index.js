@@ -27,6 +27,7 @@ import { adminModeracionRouter } from './admin-moderacion.js';
 import { adminSolicitudesRouter, solicitudesRouter } from './solicitudes.js';
 import { adminComunidadesRouter, comunidadesRouter } from './comunidades.js';
 import { adminContactosRouter } from './admin-contactos.js';
+import { adminCorreosRouter } from './admin-correos.js';
 import { attachSession, requireAdmin, requireDocente, requireUser } from './middleware.js';
 import { precioPublicoRouter } from './precio-publico.js';
 import { adminComunidadRouter } from './admin-comunidad.js';
@@ -99,6 +100,8 @@ export function createAulaRouter({
   admin.use('/', adminComunidadesRouter(deps));
   // CRM de contactos y correos (docs/crm/CRM-CONTACTOS-Y-CORREOS.md).
   admin.use('/', adminContactosRouter(deps));
+  // Correos automáticos y campañas escritas en el panel.
+  admin.use('/correos', adminCorreosRouter(deps));
   admin.use('/', adminComunidadRouter());
   router.use('/admin', requireAdmin, admin);
 

@@ -64,6 +64,12 @@ export const AUDIT_ACTIONS = {
   'crm.exportar': 'Contactos del CRM exportados',
   'crm.importar': 'Lista de contactos importada al CRM',
   'comunidad.moderar': 'Moderación de la comunidad',
+  'correos.automatico': 'Correo automático encendido o apagado',
+  'correos.campana_guardar': 'Borrador de campaña guardado',
+  'correos.campana_borrar': 'Borrador de campaña borrado',
+  'correos.campana_enviar': 'Campaña de correo confirmada para envío',
+  'correos.campana_pausar': 'Campaña de correo pausada',
+  'correos.prueba': 'Correo de prueba enviado',
   'crm.campana_prueba': 'Correo de prueba de una campaña',
 };
 

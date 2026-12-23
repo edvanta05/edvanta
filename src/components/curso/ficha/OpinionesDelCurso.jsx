@@ -45,6 +45,12 @@ function Formulario({ refCurso, exigeMatricula, mia, urlEntrar, onGuardado, onCe
 
   useEffect(() => { if (onCerrar) grupo.current?.querySelector('[tabindex="0"]')?.focus(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // Llega desde el correo «¿Cómo te fue?» con su estrella elegida.
+  useEffect(() => {
+    const n = Number(new URLSearchParams(window.location.search).get('estrellas'));
+    if (Number.isInteger(n) && n >= 1 && n <= 5) setNota((actual) => actual || n);
+  }, []);
+
   const elegir = (n) => { setNota(n); setError(''); };
   // Flechas para moverse entre estrellas, como en cualquier grupo de opciones.
   const teclas = (e) => {

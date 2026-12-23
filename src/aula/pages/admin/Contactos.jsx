@@ -61,6 +61,9 @@ const ORIGENES_DEL_PERMISO = {
 const PLANTILLAS = {
   'campana-gestion-calidad': 'Campaña · Gestión de Calidad',
   'campana-instituciones': 'Campaña · instituciones',
+  'campana-panel': 'Campaña del panel',
+  'prueba-de-campana': 'Correo de prueba',
+  'opinion-curso': 'Pedir la calificación',
   'clase-semana': 'La clase de la semana',
   'registro-profesional': 'Bienvenida · profesional',
   'registro-guia': 'Guía solicitada',

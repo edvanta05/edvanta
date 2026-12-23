@@ -23,11 +23,14 @@
  *   7. reactivacion-curso a quien va entre el 1 % y el 99 % y lleva de 10 a
  *                         30 días sin entrar.
  *
- *  Escritos y APAGADOS. Solo corren si su variable de entorno vale
- *  «simular» (cuenta, no envía) o «enviar»; sin ella no hacen nada:
+ *  Escritos y APAGADOS hasta que administración los enciende en el panel
+ *  (Correos › Automáticos y campañas; correos-panel.js). Una variable de
+ *  entorno con «simular» (cuenta, no envía), «enviar» o «apagado» manda
+ *  sobre el panel:
  *
  *   8. clase-semana            CORREO_CLASE_SEMANAL   (correo-clases.js)
  *   9. campana-instituciones   CAMPANA_INSTITUCIONES  (campana-instituciones.js)
+ *  10. opinion-curso           CORREO_OPINION_CURSO   (correo-opiniones.js)
  *
  *  Cuidados:
  *   · Solo cuenta lo que pasó desde INICIO_DEL_EMBUDO: las matrículas y
@@ -40,9 +43,7 @@
  * ============================================================
  */
 import { enviarCorreoEmbudo } from './correos-embudo.js';
-import { correrClaseSemanal, modoClaseSemanal } from './correo-clases.js';
-import { correrCampanaInstituciones } from './campana-instituciones.js';
-import { modoDeCampana } from './campana-gestion-calidad.js';
+import { AUTOMATICOS, modosDeAutomaticos } from './correos-panel.js';
 import { secretoDeBajas } from './bajas.js';
 import { precioDelCertificado } from '../precio-certificado.js';
 
@@ -249,17 +250,18 @@ async function ventaAutomatica(db, mailer, { now, sitio, tope, hecho, yaEnviado 
  * Si uno falla, los correos de siempre ya salieron.
  */
 async function enviosApagados(db, mailer, { now, sitio, env, hecho }) {
-  const tareas = [
-    ['claseSemanal', modoClaseSemanal(env.CORREO_CLASE_SEMANAL), correrClaseSemanal],
-    ['instituciones', modoDeCampana(env.CAMPANA_INSTITUCIONES), correrCampanaInstituciones],
-  ];
-  for (const [nombre, modo, correr] of tareas) {
+  let modos = {};
+  try { modos = await modosDeAutomaticos(db, env); } catch (e) {
+    console.error(JSON.stringify({ level: 'error', msg: 'No se leyeron los correos automáticos', error: e.message }));
+  }
+  for (const [clave, { cuenta, correr }] of Object.entries(AUTOMATICOS)) {
+    const modo = modos[clave]?.modo;
     if (!modo) continue;
     try {
       const r = await correr(db, mailer, { modo, now, siteUrl: sitio, secreto: secretoDeBajas(env) });
-      hecho[nombre] = modo === 'simular' ? r.personas : r.enviados;
+      hecho[cuenta] = modo === 'simular' ? r.personas : r.enviados;
     } catch (e) {
-      console.error(JSON.stringify({ level: 'error', msg: 'Falló un envío opcional del embudo', envio: nombre, error: e.message }));
+      console.error(JSON.stringify({ level: 'error', msg: 'Falló un envío opcional del embudo', envio: clave, error: e.message }));
     }
   }
 }
