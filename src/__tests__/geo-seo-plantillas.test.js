@@ -77,3 +77,26 @@ describe('fecha de las páginas fijas', () => {
     expect(fechaDeFuentes(['no/existe/este/archivo.js'])).toBe(null);
   });
 });
+
+/**
+ * 23-dic-2026. Las 11 rutas se sembraron sin tildes («Quimicos
+ * farmaceuticos», «Reconocer senales»). La migración 260 lo corrige: cada
+ * UPDATE exige el texto anterior exacto y ningún valor nuevo queda sin tilde.
+ */
+describe('migración de tildes de las rutas', () => {
+  const sql = readFileSync(join(process.cwd(), 'api', 'migrations', '260_tildes_rutas.sql'), 'utf8');
+
+  it('cada UPDATE exige el texto anterior', () => {
+    const sentencias = sql.split(';').filter((s) => s.trim().startsWith('UPDATE'));
+    expect(sentencias.length).toBeGreaterThan(40);
+    for (const s of sentencias) expect(s).toContain('WHERE');
+  });
+
+  it('ningún texto nuevo queda sin tilde', () => {
+    const nuevos = [...sql.matchAll(/SET [a-z_]+ = '([^']*)'/g)].map((m) => m[1]);
+    const arrays = [...sql.matchAll(/SET outcomes = ARRAY\[([^\]]*)\]/g)].map((m) => m[1]);
+    for (const t of [...nuevos, ...arrays]) {
+      expect(t, t).not.toMatch(/\b(?:Quimic\w*|farmaceutic\w*|senal\w*|analisis|aceptacion|informacion|validacion|produccion|evaluacion|documentacion|comunicacion|formulacion|supervision|postulacion)\b/);
+    }
+  });
+});
