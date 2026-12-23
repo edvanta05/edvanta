@@ -2,9 +2,9 @@
 import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import {
-  ArrowRight, Award, Check, FileText, Newspaper, PencilLine, ShieldCheck, Stethoscope, Target, UserRound,
+  ArrowRight, Award, BarChart3, Check, FileText, Newspaper, PencilLine, ShieldCheck, Stethoscope, Target, UserCheck, UserPlus, UserRound,
 } from 'lucide-react';
-import { fileUrl, get, patch, put } from '../api';
+import { del, fileUrl, get, patch, put } from '../api';
 import {
   Avatar, Barra, Campo, Carga, CARRERAS, carreraDe, cx, Falla, fechaLarga, haceCuanto, inicialesDe, Interruptor, Opciones, Pestanas, Puntos, useAccion, Vacio,
 } from '../comunidad/piezas';
@@ -12,6 +12,11 @@ import { useAsync } from '../hooks';
 import { plural } from '../labels';
 import { rutaEnAula } from '../rutas';
 import { useAulaSession } from '../session';
+import { ConfirmDialog } from '../ui/Dialog';
+import { useToast } from '../ui/Toast';
+import Publicacion from '../comunidad/Publicacion';
+import { Reportar } from './Muro';
+import '../aula-red.css';
 
 const TIPO_CONSTANCIA = { autoria: 'Constancia de autoría', revision: 'Constancia de revisión', participacion: 'Constancia de participación' };
 const PORTADA = '/img/fotos/profesionales-estudiando-con-laptop-800.webp';
@@ -113,14 +118,20 @@ function Certificados({ datos, alCambiar }) {
 
 function Publicaciones() {
   const muro = useAsync(({ signal }) => get('/muro?autor=yo', { signal }), []);
+  const resumen = (p) => p.cuerpo || (p.adjuntos?.some((a) => a.clase === 'pdf') ? 'Documento PDF' : p.adjuntos?.length ? plural(p.adjuntos.length, 'foto') : 'Publicación compartida');
   return (
     <Carga estado={muro} etiqueta="Cargando tus publicaciones">
-      {({ items }) => (items.length ? items.map((p) => (
-        <Link key={p.id} className="cd po" to={`/aula/muro?p=${p.id}`}>
-          <small>{p.areaNombre} · {haceCuanto(p.creadaEl)}</small><p className="px">{p.cuerpo}</p>
-          <small>{plural(p.sirve, 'persona dice', 'personas dicen')} que le sirve · {plural(p.respuestas, 'respuesta')}</small>
-        </Link>
-      )) : <Vacio icono={Newspaper} titulo="Todavía no has publicado" accion={<Link className="btn o" to="/aula/muro">Ir al muro</Link>}>Una pregunta de tu práctica o un recurso útil es un buen comienzo.</Vacio>)}
+      {({ items }) => (items.length ? (
+        <>
+          <Link className="rs-sem" to="/aula/muro/estadisticas"><BarChart3 className="i" aria-hidden="true" /><span>Mira cuántos colegas te leen, cómo reaccionan y qué formato les sirve más.</span><ArrowRight className="i" aria-hidden="true" /></Link>
+          {items.map((p) => (
+            <Link key={p.id} className="cd po" to={`/aula/muro?p=${p.id}`}>
+              <small>{[p.area !== 'general' && p.areaNombre, haceCuanto(p.creadaEl)].filter(Boolean).join(' · ')}</small><p className="px rs-px">{resumen(p).slice(0, 400)}</p>
+              <small>{[plural(p.reacciones?.total ?? p.sirve, 'reacción', 'reacciones'), plural(p.respuestas, 'respuesta'), p.alcance !== null && p.alcance !== undefined && plural(p.alcance, 'colega la vio', 'colegas la vieron')].filter(Boolean).join(' · ')}</small>
+            </Link>
+          ))}
+        </>
+      ) : <Vacio icono={Newspaper} titulo="Todavía no has publicado" accion={<Link className="btn o" to="/aula/muro">Ir al muro</Link>}>Una pregunta de tu práctica o una foto de tus apuntes es un buen comienzo.</Vacio>)}
     </Carga>
   );
 }
@@ -210,23 +221,74 @@ export function PerfilDeColega() {
   return (
     <main className="bd">
       <Carga estado={colega} etiqueta="Cargando el perfil">
-        {(d) => (
-          <>
-            <section className="pfh"><div className="bgp" aria-hidden="true" />
-              <div className="pfi"><Avatar iniciales={d.nombre.split(' ').map((x) => x[0]).slice(0, 2).join('').toUpperCase()} tam={132} /><div className="pfn"><h1>{d.nombre}</h1><p>{[d.titular, d.ciudad].filter(Boolean).join(', ') || 'Colega de Edvanta'}</p></div></div>
-              {d.sobreMi && <p className="sobre">{d.sobreMi}</p>}
-            </section>
-            <section className="cd"><h2>Formación en Edvanta</h2>
-              {d.certificados.length + d.constancias.length ? (
-                <ul className="pjl">
-                  {d.certificados.map((c) => <li key={c.curso}>Certificado: {c.curso}, {fechaLarga(c.emitidoEl)}</li>)}
-                  {d.constancias.map((c) => <li key={`${c.slug}${c.tipo}`}>{TIPO_CONSTANCIA[c.tipo] || 'Constancia'}: <a className="enlace" href={`/publicaciones/${c.slug}`}>{c.proyecto}</a></li>)}
-                </ul>
-              ) : <p>Todavía no hay certificados ni constancias en este perfil.</p>}
-            </section>
-          </>
-        )}
+        {(d) => <Colega d={d} alCambiar={colega.setData} />}
       </Carga>
     </main>
+  );
+}
+
+/** El perfil visible de un colega: seguirle, sus cifras de la red, su formación y lo que publica. */
+function Colega({ d, alCambiar }) {
+  const toast = useToast();
+  const { ocupado, correr } = useAccion();
+  const red = d.red || { seguidores: 0, siguiendo: 0, publicaciones: 0, loSigo: false, meSigue: false };
+  const actividad = useAsync(({ signal }) => get(`/muro?autor=${d.id}`, { signal }), [d.id]);
+  const [reporte, setReporte] = useState(null);
+  const [quitar, setQuitar] = useState(null);
+  const seguir = () => correr(async () => {
+    const activo = !red.loSigo;
+    await put(`/red/seguir/${d.id}`, { activo });
+    alCambiar((x) => ({ ...x, red: { ...red, loSigo: activo, seguidores: red.seguidores + (activo ? 1 : -1) } }));
+    actividad.setData((a) => (a ? { ...a, items: a.items.map((p) => ({ ...p, sigoAutor: activo })) } : a));
+    if (activo) toast.success(`Ahora sigues a ${d.nombre}. Verás primero lo que publique.`);
+  });
+  const cambiar = (p) => actividad.setData((a) => ({ ...a, items: a.items.map((x) => (x.id === p.id ? p : x)) }));
+  return (
+    <>
+      <section className="pfh"><div className="bgp" aria-hidden="true" />
+        <div className="pfi"><Avatar iniciales={d.nombre.split(' ').map((x) => x[0]).slice(0, 2).join('').toUpperCase()} tam={132} />
+          <div className="pfn"><h1>{d.nombre}</h1><p>{[d.titular, d.ciudad].filter(Boolean).join(', ') || 'Colega de Edvanta'}</p>
+            <dl className="rs-red">
+              <div><dt>Seguidores</dt><dd>{red.seguidores}</dd></div>
+              <div><dt>Siguiendo</dt><dd>{red.siguiendo}</dd></div>
+              <div><dt>Publicaciones</dt><dd>{red.publicaciones}</dd></div>
+            </dl>
+          </div>
+          <div className="act">
+            <button type="button" className={cx('btn', red.loSigo ? 'o' : 'g')} onClick={seguir} disabled={ocupado} aria-pressed={red.loSigo}>
+              {red.loSigo ? <><UserCheck className="i" aria-hidden="true" />Siguiendo</> : <><UserPlus className="i" aria-hidden="true" />Seguir</>}
+            </button>
+            {red.meSigue && <small className="rs-te-sigue">Te sigue</small>}
+          </div>
+        </div>
+        {d.sobreMi && <p className="sobre">{d.sobreMi}</p>}
+      </section>
+      <div className="c2">
+        <div className="cl">
+          <div className="h0"><h2>Actividad</h2></div>
+          <Carga estado={actividad} etiqueta="Cargando lo que ha publicado" filas={2}>
+            {({ items }) => (items.length
+              ? items.map((p) => <Publicacion key={p.id} pub={p} alCambiar={cambiar} alQuitar={setQuitar} alReportar={setReporte} />)
+              : <Vacio icono={Newspaper} titulo="Todavía no ha publicado">Cuando comparta algo en el muro, aparecerá aquí.</Vacio>)}
+          </Carga>
+        </div>
+        <aside className="rl">
+          <section className="cd"><h2>Formación en Edvanta</h2>
+            {d.certificados.length + d.constancias.length ? (
+              <ul className="pjl">
+                {d.certificados.map((c) => <li key={c.curso}>Certificado: {c.curso}, {fechaLarga(c.emitidoEl)}</li>)}
+                {d.constancias.map((c) => <li key={`${c.slug}${c.tipo}`}>{TIPO_CONSTANCIA[c.tipo] || 'Constancia'}: <a className="enlace" href={`/publicaciones/${c.slug}`}>{c.proyecto}</a></li>)}
+              </ul>
+            ) : <p>Todavía no hay certificados ni constancias en este perfil.</p>}
+          </section>
+        </aside>
+      </div>
+      <Reportar ruta={reporte} alCerrar={() => setReporte(null)} />
+      <ConfirmDialog
+        open={Boolean(quitar)} onClose={() => setQuitar(null)} tone="danger" title="Borrar la publicación" confirmLabel="Borrar"
+        description="También dejan de verse sus respuestas. No se puede deshacer."
+        onConfirm={async () => { await del(`/muro/${quitar.id}`); actividad.setData((a) => ({ ...a, items: a.items.filter((x) => x.id !== quitar.id) })); toast.success('Publicación borrada.'); }}
+      />
+    </>
   );
 }

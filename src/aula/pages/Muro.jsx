@@ -1,287 +1,266 @@
-/** Muro: preguntas, casos, recursos y encuestas entre colegas. */
+/**
+ * El muro: la red profesional de la comunidad.
+ *
+ * «Para ti» lo ordena el algoritmo del servidor (lib/aula/feed.js) y cada
+ * publicación dice por qué aparece; «Siguiendo» y «Recientes» van en
+ * orden de llegada. Al lado, lo que invita a participar: tus cifras de la
+ * semana, la idea de la semana, preguntas que esperan respuesta, colegas
+ * para seguir y salas.
+ */
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
-  ArrowRight, BarChart3, Bookmark, Check, CircleHelp, ClipboardList, Flag, Link2, MessageCircle, MoreHorizontal, Plus, Send, ShieldCheck, ThumbsUp, Trash2, X,
+  ArrowRight, ArrowUp, BarChart3, Bookmark, CircleHelp, Compass, Flame, MessageCircle, ShieldCheck, Sparkles, UserPlus, Users,
 } from 'lucide-react';
-import { del, fileUrl, get, post, put } from '../api';
-import {
-  AREAS, Avatar, Carga, ConEnlaces, cx, Falla, haceCuanto, inicialesDe, Opciones, useAccion, Vacio,
-} from '../comunidad/piezas';
+import { del, get, post, put } from '../api';
+import Compositor from '../comunidad/Compositor';
+import PublicacionBase from '../comunidad/Publicacion';
+import { Avatar, Carga, cx, haceCuanto, Opciones, Pestanas, Vacio } from '../comunidad/piezas';
+import { AREAS_MURO, compacto, useVistas } from '../comunidad/red';
 import Repaso from '../comunidad/Repaso';
 import { useAsync } from '../hooks';
 import { plural } from '../labels';
-import { useAulaSession } from '../session';
 import { ConfirmDialog } from '../ui/Dialog';
 import { useToast } from '../ui/Toast';
+import '../aula-red.css';
 
-const TIPOS = [
-  ['pregunta', 'Pregunta', CircleHelp, '¿Qué estás estudiando o resolviendo hoy?'],
-  ['caso', 'Caso', ClipboardList, 'Cuenta el caso sin nombres, documentos ni datos que identifiquen a la persona.'],
-  ['recurso', 'Recurso', Link2, '¿Qué te sirvió y para qué?'],
-  ['encuesta', 'Encuesta', BarChart3, '¿Qué quieres preguntarles a tus colegas?'],
-];
-const NOMBRE_TIPO = Object.fromEntries(TIPOS.map(([c, n]) => [c, n]));
+export const Publicacion = PublicacionBase;
 
-const Persona = ({ autor, children }) => (autor.id && !autor.yo ? <Link to={`/aula/perfil/${autor.id}`}>{children}</Link> : children);
+const ORDENES = [['para-ti', 'Para ti'], ['siguiendo', 'Siguiendo'], ['recientes', 'Recientes']];
+const FILTROS = [['', 'Todas las áreas'], ...AREAS_MURO];
+const CADA = 60_000;
 
-/* ── Publicar ─────────────────────────────────────────────── */
+/* ── Columna lateral ──────────────────────────────────────── */
 
-function Publicar({ alPublicar, areaInicial }) {
-  const { user } = useAulaSession();
-  const toast = useToast();
-  const [tipo, setTipo] = useState('pregunta');
-  const [texto, setTexto] = useState('');
-  const [area, setArea] = useState(areaInicial || '');
-  const [enlace, setEnlace] = useState('');
-  const [curso, setCurso] = useState('');
-  const [opciones, setOpciones] = useState(['', '']);
-  const [cursos, setCursos] = useState(null);
-  const { ocupado, error, setError, correr } = useAccion();
-  const abierto = texto.trim().length > 0 || tipo !== 'pregunta';
-
-  // Los cursos solo hacen falta para enlazar uno.
-  useEffect(() => {
-    if (tipo !== 'recurso' || cursos) return;
-    get('/me/courses').then((c) => setCursos(c.filter((x) => x.kind === 'edvanta'))).catch(() => setCursos([]));
-  }, [tipo, cursos]);
-
-  const publicar = (e) => {
-    e.preventDefault();
-    if (texto.trim().length < 3) { setError('Escribe algo antes de publicar.'); return; }
-    if (!area) { setError('Elige el área, para que la vean las personas indicadas.'); return; }
-    const limpias = opciones.map((o) => o.trim()).filter(Boolean);
-    if (tipo === 'encuesta' && limpias.length < 2) { setError('Una encuesta necesita al menos dos opciones.'); return; }
-    correr(async () => {
-      const nueva = await post('/muro', {
-        tipo, area, cuerpo: texto.trim(),
-        ...(tipo === 'recurso' && enlace.trim() ? { enlace: enlace.trim() } : {}),
-        ...(tipo === 'recurso' && curso ? { courseId: Number(curso) } : {}),
-        ...(tipo === 'encuesta' ? { opciones: limpias } : {}),
-      });
-      setTexto(''); setEnlace(''); setCurso(''); setOpciones(['', '']); setTipo('pregunta');
-      toast.success('Publicado en el muro.');
-      alPublicar(nueva);
-    });
-  };
-
+function TarjetaYo({ yo, racha }) {
   return (
-    <form className="cd co" onSubmit={publicar}>
-      <div className="cr"><Avatar iniciales={inicialesDe(user)} />
-        <textarea rows={abierto ? 4 : 2} aria-label="Escribe una publicación" placeholder={TIPOS.find(([c]) => c === tipo)[3]} maxLength={2000} value={texto} onChange={(e) => { setTexto(e.target.value); if (error) setError(''); }} />
+    <section className="cd rs-yo" aria-label="Tu actividad">
+      <div className="rs-yoh">
+        <Avatar iniciales={yo.iniciales} tam={56} />
+        <div><b>{yo.nombre}</b><small>{yo.titular || 'Agrega tu titular en tu perfil'}</small></div>
       </div>
-      {tipo === 'recurso' && (
-        <div className="extra">
-          <div className="fld corto"><Link2 className="i" aria-hidden="true" /><input type="url" aria-label="Enlace del recurso" placeholder="https:// (opcional)" value={enlace} onChange={(e) => setEnlace(e.target.value)} /></div>
-          {cursos?.length > 0 && (
-            <label>Enlazar uno de mis cursos
-              <select className="pji" value={curso} onChange={(e) => setCurso(e.target.value)}><option value="">Ninguno</option>{cursos.map((c) => <option key={c.courseId} value={c.courseId}>{c.title}</option>)}</select>
-            </label>
-          )}
-        </div>
+      <dl className="rs-yod">
+        <div><dt>Seguidores</dt><dd>{compacto(yo.seguidores)}</dd></div>
+        <div><dt>Siguiendo</dt><dd>{compacto(yo.siguiendo)}</dd></div>
+        <div><dt>Publicaciones</dt><dd>{compacto(yo.publicaciones)}</dd></div>
+      </dl>
+      <Link className="rs-sem" to="/aula/muro/estadisticas">
+        <BarChart3 className="i" aria-hidden="true" />
+        <span><b>{plural(yo.alcance7, 'colega')}</b> vieron tus publicaciones esta semana{yo.interacciones7 ? `, con ${plural(yo.interacciones7, 'interacción', 'interacciones')}` : ''}.</span>
+        <ArrowRight className="i" aria-hidden="true" />
+      </Link>
+      {racha.semanas > 0 && (
+        <p className={cx('rs-racha', !racha.estaSemana && 'riesgo')}>
+          <Flame className="i" aria-hidden="true" />
+          {racha.estaSemana && racha.semanas === 1
+            ? 'Publicaste esta semana. Vuelve la próxima y empiezas una racha.'
+            : racha.estaSemana
+              ? `Racha de ${racha.semanas} semanas publicando.`
+              : `Tu racha de ${plural(racha.semanas, 'semana')} sigue si publicas esta semana.`}
+        </p>
       )}
-      {tipo === 'encuesta' && (
-        <div className="extra">
-          {opciones.map((o, i) => (
-            <div key={i} className="fld corto"><input aria-label={`Opción ${i + 1}`} placeholder={`Opción ${i + 1}`} maxLength={80} value={o} onChange={(e) => setOpciones(opciones.map((x, j) => (j === i ? e.target.value : x)))} />
-              {opciones.length > 2 && <button type="button" className="clr" aria-label={`Quitar la opción ${i + 1}`} onClick={() => setOpciones(opciones.filter((_, j) => j !== i))}><X className="i" aria-hidden="true" /></button>}
-            </div>
-          ))}
-          {opciones.length < 5 && <button type="button" className="lkb" onClick={() => setOpciones([...opciones, ''])}><Plus className="i" aria-hidden="true" />Agregar opción</button>}
-        </div>
-      )}
-      {abierto && <div className="extra"><Opciones etiqueta="Área de la publicación" items={AREAS} valor={area} alCambiar={(a) => { setArea(a); setError(''); }} /></div>}
-      <div className="cb">
-        <div className="kn" role="group" aria-label="Tipo de publicación">
-          {TIPOS.map(([clave, nombre, Icono]) => <button key={clave} type="button" className={tipo === clave ? 'on' : undefined} aria-pressed={tipo === clave} onClick={() => { setTipo(clave); setError(''); }}><Icono className="i" aria-hidden="true" />{nombre}</button>)}
-        </div>
-        <button className="btn g" disabled={ocupado}>{ocupado ? 'Publicando…' : 'Publicar'}</button>
-      </div>
-      <Falla>{error}</Falla>
-    </form>
+      {!yo.perfilVisible && <Link className="lk" to="/aula/perfil">Activa tu perfil para que te encuentren<ArrowRight className="i" aria-hidden="true" /></Link>}
+    </section>
   );
 }
 
-/* ── Respuestas ───────────────────────────────────────────── */
-
-function Respuestas({ pub, alContar, alReportar }) {
-  const { user } = useAulaSession();
-  const lista = useAsync(({ signal }) => get(`/muro/${pub.id}/respuestas`, { signal }), [pub.id]);
-  const [texto, setTexto] = useState('');
-  const { ocupado, error, correr } = useAccion();
-  const responder = (e) => {
-    e.preventDefault();
-    if (!texto.trim()) return;
-    correr(async () => { const r = await post(`/muro/${pub.id}/respuestas`, { cuerpo: texto.trim() }); setTexto(''); lista.setData(r); alContar(r.items.length); });
-  };
-  const quitar = (id) => correr(async () => {
-    await del(`/muro/respuestas/${id}`);
-    const items = lista.data.items.filter((r) => r.id !== id);
-    lista.setData({ items }); alContar(items.length);
-  });
+function IdeaDeLaSemana({ tema, alUsar }) {
   return (
-    <div className="cs">
-      <Carga estado={lista} etiqueta="Cargando las respuestas" filas={1}>
-        {({ items }) => items.map((r) => (
-          <div key={r.id} className="c1"><Avatar iniciales={r.autor.iniciales} tam={38} />
-            <div className="gl"><p><b><Persona autor={r.autor}>{r.autor.nombre}</Persona></b><ConEnlaces texto={r.cuerpo} /></p>
-              <small>{haceCuanto(r.creadaEl || r.creadoEl)} · {r.autor.yo || user.role === 'admin'
-                ? <button type="button" onClick={() => quitar(r.id)} disabled={ocupado}>Borrar</button>
-                : <button type="button" onClick={() => alReportar(`/muro/respuestas/${r.id}/reporte`)}>Reportar</button>}</small>
-            </div>
-          </div>
+    <section className="cd rs-idea-c">
+      <span className="lb"><Sparkles className="i" aria-hidden="true" />Idea de la semana · {tema.areaNombre}</span>
+      <p>{tema.texto}</p>
+      <button type="button" className="btn o" onClick={alUsar}>Publicar sobre esto</button>
+    </section>
+  );
+}
+
+function PreguntasAbiertas({ preguntas }) {
+  if (!preguntas.length) return null;
+  return (
+    <section className="cd">
+      <h2>Ayuda a un colega</h2>
+      <ul className="rs-pq">
+        {preguntas.map((q) => (
+          <li key={q.id}>
+            <Link to={`/aula/muro?p=${q.id}`}><CircleHelp className="i" aria-hidden="true" /><span><b>{q.cuerpo}</b>
+              <small>{[q.area !== 'general' && q.areaNombre, q.respuestas ? plural(q.respuestas, 'respuesta') : 'Sin respuestas', haceCuanto(q.creadaEl)].filter(Boolean).join(' · ')}</small></span></Link>
+          </li>
         ))}
-      </Carga>
-      <form className="c1" onSubmit={responder}><Avatar iniciales={inicialesDe(user)} tam={38} />
-        <div className="fld"><input aria-label="Escribe una respuesta" placeholder="Escribe una respuesta" maxLength={1000} value={texto} onChange={(e) => setTexto(e.target.value)} /><button className="go" type="submit" aria-label="Enviar respuesta" disabled={ocupado}><Send className="i" aria-hidden="true" /></button></div>
-      </form>
-      <Falla>{error}</Falla>
-    </div>
+      </ul>
+    </section>
   );
 }
 
-/* ── Una publicación ──────────────────────────────────────── */
-
-export function Publicacion({ pub, abierta = false, alCambiar, alQuitar, alReportar }) {
-  const { user } = useAulaSession();
-  const [respondiendo, setRespondiendo] = useState(abierta);
-  const [menu, setMenu] = useState(false);
-  const { error, setError } = useAccion();
-  const poner = (cambios) => alCambiar({ ...pub, ...cambios });
-
-  // Se ve al instante; si el servidor no lo acepta, vuelve como estaba.
-  const alternar = async (ruta, cambios) => {
-    const antes = pub; setError(''); poner(cambios);
-    try { await put(`/muro/${pub.id}/${ruta}`, { activo: ruta === 'sirve' ? !antes.meSirve : !antes.guardado }); } catch (e) { alCambiar(antes); setError(e.message); }
-  };
-  const votar = async (opcion) => {
-    setError('');
-    try { alCambiar(await put(`/muro/${pub.id}/voto`, { opcion })); } catch (e) { setError(e.message); }
-  };
-  const e = pub.encuesta;
-  const c = pub.curso;
-
+function Sugerencias({ personas, alSeguir }) {
+  if (!personas.length) return null;
   return (
-    <article className="cd po">
-      <header><Avatar iniciales={pub.autor.iniciales} tam={50} />
-        <div><b><Persona autor={pub.autor}>{pub.autor.nombre}</Persona></b><small>{[pub.autor.detalle, pub.areaNombre, haceCuanto(pub.creadaEl)].filter(Boolean).join(' · ')}</small></div>
-        <span className="lb">{c && pub.tipo === 'recurso' ? 'Curso' : NOMBRE_TIPO[pub.tipo]}</span>
-        <div className="nt mas-op"><button type="button" className="re" aria-label="Más opciones" aria-expanded={menu} onClick={() => setMenu((v) => !v)} onBlur={(ev) => { if (!ev.currentTarget.parentNode.contains(ev.relatedTarget)) setMenu(false); }}><MoreHorizontal className="i" aria-hidden="true" /></button>
-          {menu && (
-            <div className="sug np menu-per">
-              {(pub.autor.yo || user.role === 'admin') && <button type="button" onClick={() => { setMenu(false); alQuitar(pub); }}><Trash2 className="i" aria-hidden="true" />Borrar la publicación</button>}
-              {!pub.autor.yo && <button type="button" onClick={() => { setMenu(false); alReportar(`/muro/${pub.id}/reporte`); }}><Flag className="i" aria-hidden="true" />Reportar</button>}
-            </div>
-          )}
-        </div>
-      </header>
-      <p className="px"><ConEnlaces texto={pub.cuerpo} /></p>
-      {pub.enlace && <p className="recurso"><Link2 className="i" aria-hidden="true" /><a className="enlace" href={pub.enlace} target="_blank" rel="noopener noreferrer nofollow">{pub.enlace.replace(/^https:\/\/(www\.)?/, '').slice(0, 90)}</a></p>}
-      {c && (
-        <Link className="pc" to={c.slug ? `/${c.slug}` : '/cursos'}>
-          <img src={(c.archivo ? fileUrl(c.archivo) : c.portada) || '/img/fotos/profesionales-estudiando-con-laptop-800.webp'} width="640" height="360" loading="lazy" alt="" />
-          <span><b>{c.titulo}</b><span className="lk">Ver el curso<ArrowRight className="i" aria-hidden="true" /></span></span>
-        </Link>
-      )}
-      {e && (
-        <div className="pl" role="group" aria-label="Opciones de la encuesta">
-          {e.opciones.map((o, i) => (
-            <button key={o.texto} type="button" className={e.miVoto === i ? 'on' : undefined} aria-pressed={e.miVoto === i} onClick={() => votar(i)}>
-              <i><Check className="i" aria-hidden="true" /></i><span>{o.texto}</span>{o.votos !== null && <em>{e.total ? Math.round((o.votos / e.total) * 100) : 0} %</em>}
-            </button>
-          ))}
-          <small>{e.miVoto === null ? 'Elige una opción para ver los resultados' : plural(e.total, 'respuesta')}</small>
-        </div>
-      )}
-      <footer>
-        <button type="button" className={cx('re', pub.meSirve && 'on')} aria-pressed={pub.meSirve} onClick={() => alternar('sirve', { meSirve: !pub.meSirve, sirve: pub.sirve + (pub.meSirve ? -1 : 1) })}><ThumbsUp className="i" aria-hidden="true" />Me sirve <b>{pub.sirve}</b></button>
-        <button type="button" className="re" aria-expanded={respondiendo} onClick={() => setRespondiendo((v) => !v)}><MessageCircle className="i" aria-hidden="true" />Responder <b>{pub.respuestas}</b></button>
-        <button type="button" className={cx('re', pub.guardado && 'on')} aria-pressed={pub.guardado} onClick={() => alternar('guardar', { guardado: !pub.guardado })}><Bookmark className="i" aria-hidden="true" />{pub.guardado ? 'Guardado' : 'Guardar'}</button>
-      </footer>
-      <Falla>{error}</Falla>
-      {respondiendo && <Respuestas pub={pub} alContar={(respuestas) => poner({ respuestas })} alReportar={alReportar} />}
-    </article>
+    <section className="cd">
+      <h2>Colegas que podrías seguir</h2>
+      <ul className="rs-sug">
+        {personas.map((p) => (
+          <li key={p.id}>
+            <Avatar iniciales={p.iniciales} tam={44} />
+            <Link to={`/aula/perfil/${p.id}`}><b>{p.nombre}</b><small>{p.titular || p.motivo}</small>{p.titular && <small className="rs-mot">{p.motivo}</small>}</Link>
+            <button type="button" className="rs-seguir b" onClick={() => alSeguir(p)} aria-label={`Seguir a ${p.nombre}`}><UserPlus className="i" aria-hidden="true" />Seguir</button>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function SalasParaTi({ salas }) {
+  if (!salas.length) return null;
+  return (
+    <section className="cd"><h2>Salas para ti</h2>
+      <ul className="mm sl2">{salas.map((s) => (
+        <li key={s.id}><img src={s.imagen || '/img/aula/salas-de-estudio.webp'} width="640" height="360" loading="lazy" alt="" />
+          <Link to={s.soyMiembro ? `/aula/salas/${s.id}` : '/aula/salas'}><b>{s.nombre}</b><span>{[s.areaNombre, s.mensajes7 ? plural(s.mensajes7, 'mensaje') + ' esta semana' : null].filter(Boolean).join(' · ')}</span></Link></li>
+      ))}</ul>
+      <Link className="lk" to="/aula/salas">Ver todas las salas<ArrowRight className="i" aria-hidden="true" /></Link>
+    </section>
   );
 }
 
 /* ── La página ────────────────────────────────────────────── */
 
-const FILTROS = [['', 'Todo'], ...AREAS, ['guardados', 'Guardados']];
-
 export default function Muro() {
   const toast = useToast();
   const [params, setParams] = useSearchParams();
   const una = /^\d+$/.test(params.get('p') || '') ? params.get('p') : null;
-  const pedido = params.get('area') || '';
-  const filtro = FILTROS.some(([c]) => c === pedido) ? pedido : '';
+  const pedidoArea = params.get('area') || '';
+  const guardados = params.get('ver') === 'guardados' || pedidoArea === 'guardados';
+  const area = AREAS_MURO.some(([c]) => c === pedidoArea) ? pedidoArea : '';
+  const orden = ORDENES.some(([c]) => c === params.get('orden')) ? params.get('orden') : 'para-ti';
   const [muro, setMuro] = useState({ data: undefined, error: null });
   const [cargandoMas, setCargandoMas] = useState(false);
   const [quitar, setQuitar] = useState(null);
   const [reporte, setReporte] = useState(null);
+  const [nuevas, setNuevas] = useState(0);
+  const [abrirCon, setAbrirCon] = useState(null);
+  const inicio = useAsync(({ signal }) => get('/red/inicio', { signal }), []);
   const semana = useAsync(({ signal }) => get('/perfil/semana', { signal }), []);
   const perfil = useAsync(({ signal }) => get('/perfil', { signal }), []);
-  const salas = useAsync(({ signal }) => get('/salas', { signal }), []);
   const turno = useRef(0);
+  const arriba = useRef(null);
+  const refVista = useVistas(una ? 'enlace' : orden);
 
-  const pedir = useCallback(async (antes) => {
+  const cambiarParams = (cambios) => {
+    const q = new URLSearchParams(params);
+    q.delete('p');
+    Object.entries(cambios).forEach(([k, v]) => (v ? q.set(k, v) : q.delete(k)));
+    if (q.get('area') === 'guardados') q.delete('area');
+    setParams(q);
+  };
+
+  const pedir = useCallback(async (cursor) => {
     const mio = ++turno.current;
     const q = new URLSearchParams();
-    if (filtro === 'guardados') q.set('filtro', 'guardados'); else if (filtro) q.set('area', filtro);
-    if (antes) q.set('antes', antes);
-    if (!antes) setMuro({ data: undefined, error: null });
+    if (guardados) q.set('filtro', 'guardados');
+    else { q.set('orden', orden); if (area) q.set('area', area); }
+    if (cursor) q.set('cursor', cursor);
+    if (!cursor) { setMuro({ data: undefined, error: null }); setNuevas(0); }
     try {
-      const r = una && !antes ? { items: [await get(`/muro/${una}`)], siguiente: null } : await get(`/muro?${q}`);
+      const r = una && !cursor ? { items: [await get(`/muro/${una}`)], siguiente: null } : await get(`/muro?${q}`);
       if (mio !== turno.current) return;
-      setMuro((m) => ({ data: antes ? { items: [...m.data.items, ...r.items], siguiente: r.siguiente } : r, error: null }));
+      setMuro((m) => {
+        if (!cursor) return { data: r, error: null };
+        // «Para ti» puede repetir alguna al cambiar el orden entre páginas: se descarta.
+        const ya = new Set(m.data.items.map((x) => x.id));
+        return { data: { items: [...m.data.items, ...r.items.filter((x) => !ya.has(x.id))], siguiente: r.siguiente }, error: null };
+      });
     } catch (error) {
       if (mio !== turno.current) return;
-      if (antes) toast.error(error.message); else setMuro({ data: undefined, error });
+      if (cursor) toast.error(error.message); else setMuro({ data: undefined, error });
     }
     setCargandoMas(false);
-  }, [filtro, una, toast]);
+  }, [area, guardados, orden, una, toast]);
   useEffect(() => { pedir(); }, [pedir]);
+
+  // Publicaciones nuevas mientras lees: se avisa, no se mueve la pantalla.
+  const masNueva = muro.data?.items.reduce((max, x) => Math.max(max, x.id), 0) || 0;
+  useEffect(() => {
+    if (una || guardados || !masNueva) return undefined;
+    const id = setInterval(() => {
+      if (document.hidden) return;
+      get(`/muro/nuevas?despues=${masNueva}`).then((r) => setNuevas(r.nuevas)).catch(() => {});
+    }, CADA);
+    return () => clearInterval(id);
+  }, [masNueva, una, guardados]);
 
   const conItems = (fn) => setMuro((m) => (m.data ? { ...m, data: { ...m.data, items: fn(m.data.items) } } : m));
   const cambiar = (p) => conItems((items) => items.map((x) => (x.id === p.id ? p : x)));
   const publicada = (nueva) => {
-    if (una || (filtro && filtro !== nueva.area)) setParams({}); else conItems((items) => [nueva, ...items]);
+    if (una || guardados || (area && area !== nueva.area) || orden === 'siguiendo') { cambiarParams({ orden: 'recientes', area: '', ver: '' }); return; }
+    conItems((items) => [nueva, ...items]);
+    inicio.reload();
   };
-  const paraTi = (salas.data?.items || []).slice().sort((a, b) => b.soyMiembro - a.soyMiembro).slice(0, 3);
+  const seguir = async (autor) => {
+    try {
+      await put(`/red/seguir/${autor.id}`, { activo: true });
+      conItems((items) => items.map((x) => (x.autor.id === autor.id ? { ...x, sigoAutor: true } : x)));
+      inicio.setData((d) => (d ? { ...d, sugerencias: d.sugerencias.filter((s) => s.id !== autor.id), yo: { ...d.yo, siguiendo: d.yo.siguiendo + 1 } } : d));
+      toast.success(`Ahora sigues a ${autor.nombre}. Verás primero lo que publique.`);
+    } catch (e) { toast.error(e.message); }
+  };
+  const ocultada = (pub) => {
+    conItems((items) => items.filter((x) => x.id !== pub.id));
+    toast.success('Listo. Verás menos publicaciones como esta.');
+  };
+  const verNuevas = () => { arriba.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }); pedir(); };
+  const usarIdea = () => {
+    setAbrirCon({ tipo: 'publicacion', texto: `${datos.tema.texto}\n\n`, vez: Date.now() });
+    arriba.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+  const datos = inicio.data;
 
   return (
-    <main className="bd">
-      <section className="hi"><div><h1>Muro</h1><p>Colegas que entienden tu trabajo. Pregunta, comparte y responde.</p></div></section>
+    <main className="bd rs-muro">
+      <section className="hi" ref={arriba}><div><h1>Muro</h1><p>Tu red profesional: comparte lo que aprendes, pregunta y ayuda a tus colegas.</p></div></section>
       <div className="c2">
         <div className="cl">
           {una ? <Link className="lk" to="/aula/muro">Ver todo el muro<ArrowRight className="i" aria-hidden="true" /></Link> : (
             <>
-              <Publicar alPublicar={publicada} areaInicial={AREAS.some(([a]) => a === filtro) ? filtro : ''} />
-              <Opciones etiqueta="Filtrar por área" items={FILTROS} valor={filtro} alCambiar={(a) => setParams(a ? { area: a } : {})} />
+              <Compositor alPublicar={publicada} areaInicial={area} idea={datos?.tema.texto || ''} abrirCon={abrirCon} />
+              <div className="rs-orden">
+                <Pestanas etiqueta="Orden del muro" items={ORDENES} activa={orden} alCambiar={(o) => cambiarParams({ orden: o === 'para-ti' ? '' : o, ver: '' })} />
+                <button type="button" className={cx('rs-guard', guardados && 'on')} aria-pressed={guardados} onClick={() => cambiarParams({ ver: guardados ? '' : 'guardados', area: '' })}><Bookmark className="i" aria-hidden="true" />Guardados</button>
+              </div>
+              {!guardados && <Opciones etiqueta="Filtrar por área" items={FILTROS} valor={area} alCambiar={(a) => cambiarParams({ area: a })} />}
+              {orden === 'para-ti' && !guardados && <p className="rs-expl"><Compass className="i" aria-hidden="true" />Ordenado por lo que te sirve: a quién sigues, tus áreas, preguntas que esperan respuesta y lo que más ayuda a tus colegas. Cada publicación dice por qué la ves.</p>}
             </>
           )}
+          {nuevas > 0 && <button type="button" className="rs-nuevas" onClick={verNuevas}><ArrowUp className="i" aria-hidden="true" />{nuevas === 1 ? 'Hay 1 publicación nueva' : `Hay ${nuevas} publicaciones nuevas`}</button>}
           <Carga estado={{ ...muro, reload: () => pedir() }} etiqueta="Cargando el muro" filas={4}>
             {({ items, siguiente }) => (
               <>
-                {items.map((p) => <Publicacion key={p.id} pub={p} abierta={Boolean(una)} alCambiar={cambiar} alQuitar={setQuitar} alReportar={setReporte} />)}
-                {!items.length && (filtro === 'guardados'
+                {items.map((p) => (
+                  <Publicacion
+                    key={p.id} pub={p} abierta={Boolean(una)} refVista={refVista}
+                    alCambiar={cambiar} alQuitar={setQuitar} alReportar={setReporte} alOcultar={ocultada}
+                    alCompartir={(n) => conItems((l) => [n, ...l])} alSeguir={seguir}
+                  />
+                ))}
+                {!items.length && (guardados
                   ? <Vacio icono={Bookmark} titulo="No has guardado publicaciones">Toca «Guardar» en una publicación para encontrarla aquí.</Vacio>
-                  : <Vacio icono={MessageCircle} titulo="Aquí empieza la conversación">Todavía nadie ha publicado{filtro ? ' en esta área' : ''}. Haz la primera pregunta: casi siempre alguien más tiene la misma duda.</Vacio>)}
-                {siguiente && <button type="button" className="btn o" disabled={cargandoMas} onClick={() => { setCargandoMas(true); pedir(siguiente); }}>{cargandoMas ? 'Cargando…' : 'Ver publicaciones anteriores'}</button>}
+                  : orden === 'siguiendo'
+                    ? <Vacio icono={Users} titulo="Todavía no sigues a nadie" accion={<button type="button" className="btn o" onClick={() => cambiarParams({ orden: '' })}>Ver «Para ti»</button>}>Sigue a colegas desde sus publicaciones o desde la columna de la derecha, y aquí verás lo que compartan.</Vacio>
+                    : <Vacio icono={MessageCircle} titulo="Aquí empieza la conversación">Todavía nadie ha publicado{area ? ' en esta área' : ''}. Haz la primera pregunta o comparte una foto de lo que estás estudiando.</Vacio>)}
+                {siguiente && <button type="button" className="btn o" disabled={cargandoMas} onClick={() => { setCargandoMas(true); pedir(siguiente); }}>{cargandoMas ? 'Cargando…' : 'Ver más publicaciones'}</button>}
               </>
             )}
           </Carga>
         </div>
-        <aside className="rl" aria-label="Para participar">
+        <aside className="rl" aria-label="Tu red">
+          {datos && <TarjetaYo yo={datos.yo} racha={datos.racha} />}
+          {datos && !una && <IdeaDeLaSemana tema={datos.tema} alUsar={usarIdea} />}
+          {datos && <PreguntasAbiertas preguntas={datos.preguntas} />}
+          {datos && <Sugerencias personas={datos.sugerencias} alSeguir={seguir} />}
           {semana.data && (perfil.data || perfil.error) && <Repaso repaso={semana.data.repaso} carrera={perfil.data?.perfil.carreraObjetivo} />}
+          {datos && <SalasParaTi salas={datos.salas} />}
           <section className="cd rg2"><h2>Reglas claras</h2>
-            <ul className="ck">{['Sin datos de pacientes', 'Sin ventas agresivas', 'Sin consejos que reemplacen al equipo de salud'].map((t) => <li key={t} className="ok"><ShieldCheck className="i" aria-hidden="true" />{t}</li>)}</ul>
+            <ul className="ck">{['Sin datos ni fotos de pacientes', 'Sin ventas agresivas', 'Sin consejos que reemplacen al equipo de salud'].map((t) => <li key={t} className="ok"><ShieldCheck className="i" aria-hidden="true" />{t}</li>)}</ul>
           </section>
-          {paraTi.length > 0 && (
-            <section className="cd"><h2>Salas para ti</h2>
-              <ul className="mm sl2">{paraTi.map((s) => <li key={s.id}><img src={s.imagen} width="640" height="360" loading="lazy" alt="" /><Link to={s.soyMiembro ? `/aula/salas/${s.id}` : '/aula/salas'}><b>{s.nombre}</b><span>{s.areaNombre}</span></Link></li>)}</ul>
-              <Link className="lk" to="/aula/salas">Ver todas las salas<ArrowRight className="i" aria-hidden="true" /></Link>
-            </section>
-          )}
         </aside>
       </div>
       <ConfirmDialog

@@ -273,6 +273,14 @@ Backend:
 - Control reproducible: `src/__tests__/estudiantes-1000-articulos.test.jsx` (1.000, 50 materias, cobertura, enlaces, mínimo 3.000 caracteres, sin unidades de dosis y similitud).
 - Son borradores editoriales generados: revisar antes de una campaña pagada.
 
+## Red social del Aula (muro, salas, estadísticas)
+
+- Migración `api/migrations/255_aula_red_social.sql`: publicaciones con fotos (hasta 6) o un PDF (`aula_muro_adjuntos`, propósito de archivo `muro`), fondo de color para texto corto, compartir, editar, cinco reacciones, respuestas en hilo, respuesta que resolvió, seguir (`aula_seguimientos`), vistas (`aula_muro_vistas`), "No me interesa" y actividad diaria. Idempotente y sin datos de ejemplo.
+- `api/lib/aula/feed.js`: el orden «Para ti» (frescura, calidad con previo bayesiano, velocidad, afinidad, interés por área, ayuda a preguntas sin respuesta, arranque para quien empieza, penalización de lo visto y diversificación). Funciones puras probadas en `api/tests/red-social.test.js`.
+- `api/lib/aula/red.js`: seguir, sugerencias (solo perfiles visibles), idea de la semana, racha, estadísticas de quien publica (`/api/aula/muro/estadisticas`, por publicación `/muro/:id/estadisticas`, audiencia solo en grupos de 3 o más) y retención para administración (`/api/aula/admin/comunidad/metricas`).
+- Frontend: `src/aula/pages/Muro.jsx`, `src/aula/comunidad/{Compositor,Publicacion,red}.jsx`, `src/aula/pages/Estadisticas.jsx` (`/aula/muro/estadisticas`), perfil de colega en `Perfil.jsx`, estilos en `src/aula/aula-red.css`.
+- Las fotos se recodifican en el navegador (sin EXIF ni GPS). La moderación de fotos depende de los reportes: no hay revisión automática de imágenes.
+
 ## Payment Flow
 
 1. User adds products to cart.

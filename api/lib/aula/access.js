@@ -104,7 +104,7 @@ export async function fileAccess(db, user, fileId) {
 
   if (user.role === 'admin') return { file, canView: true, canDownload: true };
 
-  if (file.uploaded_by === user.id && (file.purpose === 'entrega' || file.purpose === 'foro')) {
+  if (file.uploaded_by === user.id && (file.purpose === 'entrega' || file.purpose === 'foro' || file.purpose === 'muro')) {
     return { file, canView: true, canDownload: true };
   }
 
@@ -231,6 +231,17 @@ export async function fileAccess(db, user, fileId) {
            JOIN aula_sala_miembros m ON m.sala_id = a.sala_id AND m.user_id = $2
           WHERE a.file_id = $1 AND a.retirado_at IS NULL LIMIT 1`,
         [fileId, user.id],
+      );
+      return { file, canView: Boolean(row), canDownload: Boolean(row) };
+
+    case 'muro':
+      // Lo publicado en el muro lo ve cualquiera con sesión, mientras la
+      // publicación siga en pie. Antes de publicar, solo quien lo subió.
+      row = await one(
+        db,
+        `SELECT 1 FROM aula_muro_adjuntos a JOIN aula_muro m ON m.id = a.muro_id AND m.retirada_at IS NULL
+          WHERE a.file_id = $1 LIMIT 1`,
+        [fileId],
       );
       return { file, canView: Boolean(row), canDownload: Boolean(row) };
 

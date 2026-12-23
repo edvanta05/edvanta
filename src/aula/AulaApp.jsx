@@ -73,6 +73,7 @@ const DocenteGestion = lazy(() => import('./pages/docente/DocenteGestion'));
 const Perfil = lazy(() => import('./pages/Perfil'));
 const PerfilDeColega = lazy(() => import('./pages/Perfil').then((m) => ({ default: m.PerfilDeColega })));
 const Muro = lazy(() => import('./pages/Muro'));
+const Estadisticas = lazy(() => import('./pages/Estadisticas'));
 const Salas = lazy(() => import('./pages/Salas'));
 const Sala = lazy(() => import('./pages/Sala'));
 const Proyectos = lazy(() => import('./pages/Proyectos'));
@@ -101,6 +102,7 @@ const TITLES = [
   [/^\/aula\/acceso/, 'Crear contraseña'],
   [/^\/aula\/cuenta/, 'Mi cuenta'],
   [/^\/aula\/perfil/, 'Mi perfil'],
+  [/^\/aula\/muro\/estadisticas/, 'Mis estadísticas'],
   [/^\/aula\/muro/, 'Muro'],
   [/^\/aula\/salas\/\d+/, 'Sala de estudio'],
   [/^\/aula\/salas/, 'Salas de estudio'],
@@ -275,6 +277,7 @@ export default function AulaApp() {
           <Route element={<RequireAula><MarcoAula /></RequireAula>}>
             <Route path="perfil" element={<Perfil />} />
             <Route path="perfil/:id" element={<PerfilDeColega />} />
+            <Route path="muro/estadisticas" element={<Estadisticas />} />
             <Route path="muro" element={<Muro />} />
             <Route path="salas" element={<Salas />} />
             <Route path="salas/:id" element={<Sala />} />

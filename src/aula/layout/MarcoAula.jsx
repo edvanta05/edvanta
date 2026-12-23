@@ -13,6 +13,7 @@ import { get, post } from '../api';
 import { Avatar, Carga, cx, haceCuanto, inicialesDe } from '../comunidad/piezas';
 import { homeFor, useAulaSession } from '../session';
 import '../aula-nueva.css';
+import '../aula-red.css';
 import '../aula-extras.css';
 
 const MENU = [

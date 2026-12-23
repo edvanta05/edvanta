@@ -11,11 +11,14 @@ import * as muro from '../../lib/aula/muro.js';
 import { listNotifications } from '../../lib/aula/notify.js';
 import * as perfil from '../../lib/aula/perfil.js';
 import * as proyectos from '../../lib/aula/proyectos.js';
+import * as red from '../../lib/aula/red.js';
 import * as salas from '../../lib/aula/salas.js';
 
 const ok = { ok: true };
 const num = (req, clave = 'id', etiqueta = 'El identificador') => idField(req.params[clave], clave, etiqueta);
 const motivoDe = (req) => str(req.body?.motivo, 'motivo', 'El motivo', { max: 300, optional: true });
+// Cada visita a la comunidad deja el día anotado: con eso se mide si la gente vuelve.
+const actividad = (req, _res, next) => { red.anotarActividad(req.aula.db, req.aula.user.id, req.aula.now).finally(next); };
 
 export function perfilRouter() {
   const r = express.Router();
@@ -53,7 +56,11 @@ export function perfilRouter() {
   r.patch('/constancias/:codigo', route(async (req, res) => {
     res.json(await perfil.ponerConstanciaEnPerfil(req.aula.db, req.aula.user.id, req.params.codigo, bool(req.body?.enPerfil, 'enPerfil', 'El estado')));
   }));
-  r.get('/:id', route(async (req, res) => res.json(await perfil.perfilDeColega(req.aula.db, num(req)))));
+  r.get('/:id', route(async (req, res) => {
+    const { db, user } = req.aula;
+    const colega = await perfil.perfilDeColega(db, num(req));
+    res.json({ ...colega, red: await red.relacion(db, user, colega.id) });
+  }));
   return r;
 }
 
@@ -82,19 +89,27 @@ export function avisosRouter() {
 
 export function muroRouter() {
   const r = express.Router();
-  r.get('/', route(async (req, res) => res.json(await muro.listarMuro(req.aula.db, req.aula.user, req.query))));
+  r.use(actividad);
+  r.get('/', route(async (req, res) => res.json(await muro.listarMuro(req.aula.db, req.aula.user, req.query, req.aula.now))));
+  r.get('/nuevas', route(async (req, res) => res.json(await muro.nuevasDesde(req.aula.db, req.aula.user, req.query.despues))));
+  r.get('/estadisticas', route(async (req, res) => res.json(await red.estadisticasDeCreador(req.aula.db, req.aula.user, req.query, req.aula.now))));
   r.post('/', route(async (req, res) => res.status(201).json(await muro.publicar(req.aula.db, req.aula.user, req.body, req.aula.now))));
+  r.post('/vistas', route(async (req, res) => res.json(await muro.anotarVistas(req.aula.db, req.aula.user, req.body, req.aula.now))));
   r.post('/respuestas/:id/reporte', route(async (req, res) => {
     const { db, user } = req.aula;
     if (!(await one(db, 'SELECT 1 FROM aula_muro_respuestas WHERE id = $1 AND retirada_at IS NULL', [num(req)]))) throw notFound('Esa respuesta ya no está.');
     await reportar(db, user.id, 'muro_respuesta', num(req), motivoDe(req));
     res.json(ok);
   }));
+  r.put('/respuestas/:id/sirve', route(async (req, res) => {
+    res.json({ items: await muro.sirveRespuesta(req.aula.db, req.aula.user, num(req), bool(req.body?.activo, 'activo', 'El estado'), req.aula.now) });
+  }));
   r.delete('/respuestas/:id', route(async (req, res) => {
     await retirar(req.aula.db, 'muro_respuesta', num(req), req.aula.user, req.aula.now);
     res.json(ok);
   }));
   r.get('/:id', route(async (req, res) => res.json(await muro.verPublicacion(req.aula.db, req.aula.user, num(req)))));
+  r.patch('/:id', route(async (req, res) => res.json(await muro.editar(req.aula.db, req.aula.user, num(req), req.body, req.aula.now))));
   r.delete('/:id', route(async (req, res) => {
     await retirar(req.aula.db, 'muro', num(req), req.aula.user, req.aula.now);
     res.json(ok);
@@ -104,10 +119,19 @@ export function muroRouter() {
       res.json(await muro.reaccionar(req.aula.db, req.aula.user, num(req), tipo, bool(req.body?.activo, 'activo', 'El estado'), req.aula.now));
     }));
   }
+  r.put('/:id/reaccion', route(async (req, res) => {
+    res.json(await muro.reaccionar(req.aula.db, req.aula.user, num(req), req.body?.tipo, bool(req.body?.activo, 'activo', 'El estado'), req.aula.now));
+  }));
   r.put('/:id/voto', route(async (req, res) => res.json(await muro.votar(req.aula.db, req.aula.user, num(req), req.body?.opcion, req.aula.now))));
+  r.put('/:id/ocultar', route(async (req, res) => {
+    res.json(await muro.ocultar(req.aula.db, req.aula.user, num(req), bool(req.body?.activo, 'activo', 'El estado'), req.aula.now));
+  }));
+  r.put('/:id/resuelta', route(async (req, res) => res.json(await muro.marcarResuelta(req.aula.db, req.aula.user, num(req), req.body?.respuestaId ?? null, req.aula.now))));
+  r.post('/:id/apertura', route(async (req, res) => res.json(await muro.anotarApertura(req.aula.db, req.aula.user, num(req), req.aula.now))));
+  r.get('/:id/estadisticas', route(async (req, res) => res.json(await red.estadisticasDePublicacion(req.aula.db, req.aula.user, num(req)))));
   r.get('/:id/respuestas', route(async (req, res) => res.json({ items: await muro.respuestasDe(req.aula.db, req.aula.user, num(req)) })));
   r.post('/:id/respuestas', route(async (req, res) => {
-    res.status(201).json({ items: await muro.responder(req.aula.db, req.aula.user, num(req), req.body?.cuerpo, req.aula.now) });
+    res.status(201).json({ items: await muro.responder(req.aula.db, req.aula.user, num(req), req.body?.cuerpo, req.aula.now, req.body?.respuestaA || null) });
   }));
   r.post('/:id/reporte', route(async (req, res) => {
     const { db, user } = req.aula;
@@ -118,8 +142,22 @@ export function muroRouter() {
   return r;
 }
 
+/** La red: seguir, a quién seguir y lo que acompaña al muro. */
+export function redRouter() {
+  const r = express.Router();
+  r.use(actividad);
+  r.get('/inicio', route(async (req, res) => res.json(await red.inicio(req.aula.db, req.aula.user, req.aula.now))));
+  r.get('/sugerencias', route(async (req, res) => res.json({ items: await red.sugerencias(req.aula.db, req.aula.user, req.aula.now, { limite: 12 }) })));
+  r.put('/seguir/:id', route(async (req, res) => {
+    res.json(await red.seguir(req.aula.db, req.aula.user, num(req), bool(req.body?.activo, 'activo', 'El estado'), req.aula.now));
+  }));
+  r.get('/personas/:id', route(async (req, res) => res.json(await red.relacion(req.aula.db, req.aula.user, num(req)))));
+  return r;
+}
+
 export function salasRouter() {
   const r = express.Router();
+  r.use(actividad);
   // Los cambios devuelven la sala completa: la pantalla queda al día sin otra consulta.
   const cambia = (fn, estado = 200) => route(async (req, res) => {
     const { db, user, now } = req.aula;
