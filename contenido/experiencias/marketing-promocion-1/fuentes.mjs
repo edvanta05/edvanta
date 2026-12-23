@@ -6,7 +6,7 @@
  * normas que ya cita el Curso de Fundamentos se reutilizan con la misma cita.
  * Cada clase importa las que cita y las numera según su propio orden.
  */
-export { LEY9, DEC334, RES886, RES1896, RES2881, AGUDELO } from '../marketing-fundamentos-1/fuentes.mjs';
+export { LEY9, DEC334, DEC2200, RES886, RES1896, RES2881, AGUDELO } from '../marketing-fundamentos-1/fuentes.mjs';
 
 const r = (cita, doi) => ({ cita, url: `https://doi.org/${doi}` });
 
