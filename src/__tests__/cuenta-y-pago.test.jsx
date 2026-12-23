@@ -24,6 +24,7 @@ const abrir = () => render(
   <MemoryRouter initialEntries={[`/cuenta?modo=registro&next=${NEXT}`]}><ProfessionalAccount /></MemoryRouter>,
 );
 const llenar = ({ acepta = true, clave = 'una-clave-larga' } = {}) => {
+  fireEvent.click(screen.getByRole('button', { name: /prefiero usar mi correo/i }));
   fireEvent.change(document.querySelector('input[name="name"]'), { target: { value: 'Diana Lizarazo' } });
   fireEvent.change(document.querySelector('input[name="email"]'), { target: { value: ' diana@example.com ' } });
   fireEvent.change(document.querySelector('input[name="password"]'), { target: { value: clave } });

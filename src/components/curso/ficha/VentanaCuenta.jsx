@@ -7,8 +7,8 @@
  *  terminar lleva a `destino`. Si la cuenta pide confirmar el correo, la
  *  ventana se queda en ese paso y sigue sola cuando la persona confirma.
  *
- *  Google va primero y es el botón principal (Karla, 22-dic-2026); el
- *  correo queda debajo como segunda opción.
+ *  Google es lo que se ve al abrir (Karla, 22-dic-2026): un botón grande.
+ *  El formulario del correo sale solo si la persona lo pide.
  *
  *  Se monta solo al abrirla: la ficha no depende de que haya sesión.
  * ============================================================
@@ -40,22 +40,25 @@ export default function VentanaCuenta({ destino, onCerrar }) {
   const [aviso, setAviso] = useState('');
   const [ocupado, setOcupado] = useState(false);
   const [yendo, setYendo] = useState(false); // camino a Google
+  const [conCorreo, setConCorreo] = useState(false); // pidió el formulario
   const [porConfirmar, setPorConfirmar] = useState('');
   const [reenvioEn, setReenvioEn] = useState(0);
   const caja = useRef(null);
+  const campoNombre = useRef(null);
   const ultimo = useRef(0);
 
   const regreso = `/app?next=${encodeURIComponent(destino)}`;
   const entrar = `/cuenta?next=${encodeURIComponent(destino)}`;
 
   useEffect(() => { if (user) navigate(destino); }, [user, destino, navigate]);
+  useEffect(() => { if (conCorreo) campoNombre.current?.focus(); }, [conCorreo]);
 
   // El foco entra a la ventana, no sale de ella y vuelve a donde estaba.
   useEffect(() => {
     const antes = document.activeElement;
     const desborde = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-    caja.current?.querySelector('.dl-g:not([disabled]),input')?.focus();
+    caja.current?.querySelector('.dl-g:not([disabled]),.dl-m')?.focus();
     return () => { document.body.style.overflow = desborde; antes?.focus?.(); };
   }, []);
   const teclas = (e) => {
@@ -188,12 +191,17 @@ export default function VentanaCuenta({ destino, onCerrar }) {
             <h2 id="dl-t">Crea tu cuenta gratis</h2>
             <p>Abres la primera unidad completa y guardas tu avance. No te pedimos datos de pago.</p>
             <button className="bt p dl-g" type="button" onClick={conGoogle} disabled={ocupado || !supabaseConfigured} aria-busy={yendo || undefined}>
-              {yendo ? 'Abriendo Google…' : 'Continuar con Google'}
               <i aria-hidden="true"><IconoGoogle className="i" /></i>
+              <span>{yendo ? 'Abriendo Google…' : 'Inscribirme con Google'}</span>
             </button>
-            <small className="dl-n">Con Google, al continuar aceptas los <Link to="/terminos" target="_blank">términos de uso</Link> y la <Link to="/privacidad" target="_blank">política de privacidad</Link>.</small>
+            <p className="dl-r">Un solo toque: sin contraseña y sin confirmar el correo.</p>
+            <small className="dl-n">Al continuar aceptas los <Link to="/terminos" target="_blank">términos de uso</Link> y la <Link to="/privacidad" target="_blank">política de privacidad</Link>.</small>
+            {!conCorreo && error && <p className="dl-e" role="alert">{error}</p>}
+            {!conCorreo && <button className="dl-m" type="button" onClick={() => { setConCorreo(true); setError(''); }}>Prefiero usar mi correo</button>}
+            {conCorreo && (
+            <>
             <div className="dl-o"><span>o con tu correo</span></div>
-            <label>Nombre<input type="text" name="name" autoComplete="name" value={nombre} onChange={(e) => { setNombre(e.target.value); setError(''); }} /></label>
+            <label>Nombre<input ref={campoNombre} type="text" name="name" autoComplete="name" value={nombre} onChange={(e) => { setNombre(e.target.value); setError(''); }} /></label>
             <label>Correo<input type="email" name="email" inputMode="email" autoComplete="email" autoCapitalize="none" placeholder="tunombre@correo.com" value={correo} onChange={(e) => { setCorreo(e.target.value); setError(''); }} /></label>
             <label>Contraseña<input type="password" name="password" autoComplete="new-password" placeholder="Mínimo 8 caracteres" value={clave} onChange={(e) => { setClave(e.target.value); setError(''); }} /></label>
             <div className="dl-k">
@@ -203,8 +211,10 @@ export default function VentanaCuenta({ destino, onCerrar }) {
               <span>Acepto los <Link to="/terminos" target="_blank">términos de uso</Link> y la <Link to="/privacidad" target="_blank">política de privacidad</Link></span>
             </div>
             {error && <p className="dl-e" role="alert">{error}</p>}
-            {!supabaseConfigured && <p className="dl-e" role="alert">El registro no está disponible en este momento. Escríbenos por WhatsApp.</p>}
             <BotonAccion type="submit" tono="s" cargando={ocupado && !yendo} disabled={ocupado} espera="Creando tu cuenta…">Crear cuenta con mi correo</BotonAccion>
+            </>
+            )}
+            {!supabaseConfigured && <p className="dl-e" role="alert">El registro no está disponible en este momento. Escríbenos por WhatsApp.</p>}
             <Link className="dl-y" to={entrar}>Ya tengo cuenta</Link>
           </form>
         )}

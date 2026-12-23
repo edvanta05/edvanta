@@ -45,6 +45,8 @@ export const REESCRITOS_SIN_REVISAR = new Map([
   ['curso-de-farmacologia-gastrointestinal', '2026-12-22'],
   ['curso-de-farmacoterapia-de-la-insuficiencia-cardiaca', '2026-12-22'],
   ['curso-de-farmacoterapia-del-asma-y-la-epoc', '2026-12-22'],
+  ['curso-de-farmacoterapia-de-la-hipertension-arterial', '2026-12-22'],
+  ['curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica', '2026-12-22'],
 ]);
 
 /** Revisiones de Karla posteriores: slug del curso → fecha (AAAA-MM-DD). */
