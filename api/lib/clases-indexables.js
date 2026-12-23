@@ -113,6 +113,13 @@ export const CLASES_REESCRITAS = new Set([
   '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/la-gestion-de-riesgos-en-la-normativa-colombiana-invima',
   '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/novedades-de-ich-q9-r1-subjetividad-formalidad-decisiones',
   '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/integracion-de-la-qrm-con-ich-q8-desarrollo-e-ich-q10',
+  // Gestión de Riesgos, unidad 2 (migración 247)
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/introduccion-a-la-unidad-el-ciclo-de-la-qrm',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/inicio-del-proceso-definir-la-pregunta-de-riesgo-el-alcance',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/evaluacion-del-riesgo-identificacion-de-peligros-analisis',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/control-del-riesgo-reduccion-y-aceptacion',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/comunicacion-y-revision-del-riesgo',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/gestion-de-la-subjetividad-y-eleccion-del-nivel',
 ]);
 
 /** ¿Se indexa esta clase? Recibe la ruta «/curso-de-x/clase/y». */
