@@ -155,17 +155,18 @@ describe('la foto del curso se anuncia en el encabezado', () => {
 });
 
 describe('las fotos que React pinta tarde', () => {
-  it('solo se precargan en las páginas donde se midió que mandan', () => {
+  it('cada una lleva una sola precarga y su foto existe', () => {
     // Precargar donde el LCP es texto hace daño: la foto le quita red al
     // texto y encima se vuelve ella misma el elemento más grande. El
     // 23-dic-2026, /guias pasó de 0,4 s a 4,9 s al precargar su portada.
-    const rutas = Object.keys(FOTOS_QUE_LLEGAN_TARDE);
-    expect(rutas).toEqual(['/contigo']);
-    for (const ruta of rutas) {
+    // Hoy la lista está vacía: /contigo, su único caso, pasó a traer su
+    // héroe entero en el HTML, que resultó mejor (2.728 ms a 672 ms).
+    for (const [ruta, foto] of Object.entries(FOTOS_QUE_LLEGAN_TARDE)) {
       const html = precargaDeFotoTardia(ruta);
-      expect(html.match(/rel="preload"/g)).toHaveLength(1);
-      expect(html).toContain('fetchpriority="high"');
-      expect(html).toContain(FOTOS_QUE_LLEGAN_TARDE[ruta].src);
+      expect(html.match(/rel="preload"/g), ruta).toHaveLength(1);
+      expect(html, ruta).toContain('fetchpriority="high"');
+      expect(html, ruta).toContain(foto.src);
+      expect(existsSync(join(RAIZ, 'public', foto.src.replace(/^\//, ''))), foto.src).toBe(true);
     }
   });
 

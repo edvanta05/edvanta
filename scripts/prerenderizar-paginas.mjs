@@ -50,7 +50,8 @@ const { metaDeCategoria } = await importar('src/lib/seo/titulos.js');
 
 const { COMUNIDADES } = await importar('src/data/comunidadesSalud.js');
 const {
-  articulosParaPacientes, cuerpoDelInicio, cursosPropios, extraDeContigo, precargaDeFotoTardia, precargasDelInicio,
+  articulosParaPacientes, cuerpoDelInicio, cursosPropios, extraDeContigo, heroeDeContigo,
+  precargaDeFotoTardia, precargasDeContigo, precargasDelInicio,
 } = await importar('scripts/lib/enlaces-del-inicio.mjs');
 const {
   cargarGrafoProfesional, contenidoCarreras, contenidoCompetencias, contenidoRutas,
@@ -71,7 +72,7 @@ const esc = (t) => String(t ?? '')
  * alternos { hreflang: ruta } de las versiones en otros idiomas; la propia
  *          página se agrega sola con su idioma.
  */
-function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edvanta.png`, jsonLd = [], cuerpo = '', robots = null, idioma = null, alternos = null }) {
+function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edvanta.png`, jsonLd = [], cuerpo = '', robots = null, idioma = null, alternos = null, precargas = '' }) {
   // Nada sale de aquí pasado de largo: 60 y 155 caracteres (23-dic-2026).
   const t = esc(tituloCorto(titulo));
   const d = esc(recortarDescripcion(descripcion));
@@ -107,7 +108,7 @@ function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edva
   const ruta = canonical.replace(SITIO, '') || '/';
   // La foto que manda en la pantalla, cuando React la pinta tarde: se
   // pide desde el HTML para que no espere a que monte la aplicación.
-  const precarga = precargaDeFotoTardia(ruta);
+  const precarga = precargas || precargaDeFotoTardia(ruta);
   if (precarga) html = html.replace('</head>', `${precarga}</head>`);
   const texto = textoDePortada(ruta);
   const faq = faqDeTextoDePortada(texto);
@@ -408,7 +409,7 @@ for (const s of SERVICIOS_MARKETING) {
 
 /* ── Edvanta Contigo ─────────────────────────────────────── */
 
-const { CONTIGO, CONTIGO_RUTAS, CONTIGO_RIESGO } = await importar('src/data/edvanta/contigo.js');
+const { CONTIGO, CONTIGO_HEROE, CONTIGO_RUTAS, CONTIGO_RIESGO } = await importar('src/data/edvanta/contigo.js');
 const rutaTiroidesContigo = '/contigo/tiroides';
 const canonicalTiroidesContigo = `${SITIO}${rutaTiroidesContigo}`;
 const avisoContigo = `<p>${CONTIGO_RIESGO.map((r) => esc(r)).join(' ')}</p>`;
@@ -430,7 +431,14 @@ const htmlContigoHome = pagina({
     },
     migas([['Inicio', `${SITIO}/`], ['Edvanta Contigo', `${SITIO}/contigo`]]),
   ],
-  cuerpo: `<main><h1>${esc(CONTIGO.titulo)}</h1><p>${esc(CONTIGO.lead)}</p><ul>${CONTIGO_RUTAS.map((r) => `<li><a href="${esc(r.to)}">${esc(r.nombre)}</a> — ${esc(r.texto)}</li>`).join('')}</ul><p><a href="/contigo/tiroides">Salud tiroidea</a> · <a href="/mi-cuidado">Mi cuidado</a> · <a href="/contigo/planes">Planes</a></p>${extraDeContigo({ comunidades: COMUNIDADES, articulosPacientes })}${avisoContigo}</main>`,
+  // El héroe va escrito en el HTML, con las clases del diseño: su foto
+  // era lo que Google cronometraba y la pintaba React. Debajo, los
+  // enlaces de siempre para los buscadores. El <h1> lo pone el héroe.
+  cuerpo: heroeDeContigo(
+    CONTIGO_HEROE,
+    `<p>${esc(CONTIGO.lead)}</p><ul>${CONTIGO_RUTAS.map((r) => `<li><a href="${esc(r.to)}">${esc(r.nombre)}</a> — ${esc(r.texto)}</li>`).join('')}</ul><p><a href="/contigo/tiroides">Salud tiroidea</a> · <a href="/mi-cuidado">Mi cuidado</a> · <a href="/contigo/planes">Planes</a></p>${extraDeContigo({ comunidades: COMUNIDADES, articulosPacientes })}${avisoContigo}`,
+  ),
+  precargas: precargasDeContigo(CONTIGO_HEROE),
 });
 escribir('contigo.html', htmlContigoHome);
 escribir('contigo/index.html', htmlContigoHome);
