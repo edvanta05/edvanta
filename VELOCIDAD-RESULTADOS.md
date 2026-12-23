@@ -93,3 +93,37 @@ ignorara. Se verifica con la primera visita después del despliegue.
 El archivo de artículos pesa 1,2 MB porque trae el texto de los 603
 artículos en cada página de artículo, y el del vademécum pesa 1,5 MB.
 Partirlos es el siguiente paso grande; no entró en esta tanda.
+
+## Segunda ronda: medido sobre el sitio ya publicado (23-dic-2026)
+
+Publicado lo anterior, medí edvanta.co de verdad, no la copia local, y
+aparecieron ocho páginas por encima de 2,7 segundos en el celular. La
+causa era siempre la misma: lo que Google cronometra es la foto o el
+titular del encabezado de la página, y el HTML no los traía.
+
+| Página | Antes | Ahora |
+|---|---:|---:|
+| Vademécum | 5.344 ms | **564 ms** |
+| Catálogo de cursos | 3.668 ms | **596 ms** |
+
+El CLS (el salto de la página) se queda en 0 en las dos.
+
+Ahora el encabezado de esas páginas va escrito en el HTML, pintado con
+su propio componente durante la compilación: no se copia el diseño a
+mano, se le pide al componente de verdad. Los textos viven en un solo
+archivo que leen tanto la página como la compilación, y una prueba
+compara lo que escribe cada uno.
+
+### Lo que queda pendiente
+
+· **Herramientas, Escuelas, Noticias, Comunidades y Feliz Sin Tiroides**
+  siguen entre 2,7 y 3,7 segundos, por el mismo motivo. Herramientas se
+  probó y se dejó fuera: baja a 0,58 s, pero el texto que va debajo cae
+  dentro de la primera pantalla y la mueve. Hay que pintar también su
+  primera sección.
+· **La caché del navegador sigue en 3 segundos.** No se puede cambiar
+  desde el código: edvanta.co corre en el Amplify nuevo, que no deja a
+  un sitio estático fijar sus cabeceras. Lo que sí está en un año es la
+  caché del CDN, que es la que cuenta para quien entra por primera vez.
+· **El archivo con el texto de los 603 artículos** pesa 1,2 MB y se baja
+  entero en cada artículo. Es el próximo trabajo grande.
