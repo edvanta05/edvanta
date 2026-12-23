@@ -1,0 +1,194 @@
+{
+  "/img/clases/caja-para-fotografiar-placas-bajo-luz-ultravioleta.webp": {
+    "alto": 234,
+    "ancho": 676,
+    "archivo": "41598_2022_17527_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Hauk C, Boss M, Gabel J, et al. Sci Rep. 2022;12:13433, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-022-17527-y"
+    },
+    "pmcid": "PMC9352711",
+    "recorte": null
+  },
+  "/img/clases/camara-instalada-para-contar-colonias.webp": {
+    "alto": 545,
+    "ancho": 750,
+    "archivo": "pone.0232869.g003.jpg",
+    "credito": {
+      "fuente": "Hogekamp L, Hogekamp SH, Stahl MR. PLoS One. 2020;15(6):e0232869, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0232869"
+    },
+    "pmcid": "PMC7313745",
+    "recorte": null
+  },
+  "/img/clases/colonias-de-ocho-especies-en-placas.webp": {
+    "alto": 402,
+    "ancho": 722,
+    "archivo": "microorganisms-12-00201-g003.jpg",
+    "credito": {
+      "fuente": "Cao L, Zeng L, Wang Y, et al. Microorganisms. 2024;12(1):201, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/microorganisms12010201"
+    },
+    "pmcid": "PMC10820204",
+    "recorte": null
+  },
+  "/img/clases/conteo-manual-y-conteo-automatico.webp": {
+    "alto": 773,
+    "ancho": 750,
+    "archivo": "pone.0232869.g005.jpg",
+    "credito": {
+      "fuente": "Hogekamp L, Hogekamp SH, Stahl MR. PLoS One. 2020;15(6):e0232869, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0232869"
+    },
+    "pmcid": "PMC7313745",
+    "recorte": null
+  },
+  "/img/clases/del-dato-crudo-al-resultado.webp": {
+    "alto": 553,
+    "ancho": 781,
+    "archivo": "microorganisms-12-00201-g005.jpg",
+    "credito": {
+      "fuente": "Cao L, Zeng L, Wang Y, et al. Microorganisms. 2024;12(1):201, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/microorganisms12010201"
+    },
+    "pmcid": "PMC10820204",
+    "recorte": null
+  },
+  "/img/clases/esporas-adheridas-a-cuatro-materiales.webp": {
+    "alto": 985,
+    "ancho": 350,
+    "archivo": "aem.00944-25.f006.jpg",
+    "credito": {
+      "fuente": "Albertsdottir Jonsmoen UL, Allred JA, Malyshev D, et al. Appl Environ Microbiol. 2025;91(11):e00944-25, figura 6",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1128/aem.00944-25"
+    },
+    "pmcid": "PMC12628813",
+    "recorte": "0,0,350,985"
+  },
+  "/img/clases/hongo-ambiental-en-cultivo-y-sus-conidios.webp": {
+    "alto": 212,
+    "ancho": 463,
+    "archivo": "jof-09-00177-g001.jpg",
+    "credito": {
+      "fuente": "He K, Zhao C, Zhang M, et al. J Fungi (Basel). 2023;9(2):177, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/jof9020177"
+    },
+    "pmcid": "PMC9961003",
+    "recorte": "310,0,773,212"
+  },
+  "/img/clases/materiales-de-una-sala-vistos-en-relieve.webp": {
+    "alto": 520,
+    "ancho": 647,
+    "archivo": "spectrum.02276-25.f001.jpg",
+    "credito": {
+      "fuente": "Petersen C, Urbano J, Hinzer A, et al. Microbiol Spectr. 2025;13(12):e02276-25, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1128/spectrum.02276-25"
+    },
+    "pmcid": "PMC12671110",
+    "recorte": "0,0,647,520"
+  },
+  "/img/clases/placas-sin-el-principio-activo-declarado.webp": {
+    "alto": 240,
+    "ancho": 750,
+    "archivo": "JPPP_A_2432471_F0001_OC.jpg",
+    "credito": {
+      "fuente": "Lächele M, Gabel J, Sunny-Abarikwu N, et al. J Pharm Policy Pract. 2024;17(1):2432471, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1080/20523211.2024.2432471"
+    },
+    "pmcid": "PMC11632929",
+    "recorte": "0,272,750,512"
+  },
+  "/img/clases/poros-de-una-pelicula-de-recubrimiento.webp": {
+    "alto": 241,
+    "ancho": 553,
+    "archivo": "JMI-281-76-g007.jpg",
+    "credito": {
+      "fuente": "RÖDING M, FAGER C, OLSSON A, et al. J Microsc. 2020;281(1):76–86, figura 7",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1111/jmi.12950"
+    },
+    "pmcid": "PMC7754501",
+    "recorte": null
+  },
+  "/img/clases/raices-nerviosas-tras-una-inyeccion-contaminada.webp": {
+    "alto": 419,
+    "ancho": 750,
+    "archivo": "16-1334-F.jpg",
+    "credito": {
+      "fuente": "Renfrow JJ, Frenkel MB, Hsu W. Emerg Infect Dis. 2017;23(3):552–3, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3201/eid2303.161334"
+    },
+    "pmcid": "PMC5382764",
+    "recorte": null
+  },
+  "/img/clases/rutas-de-transporte-de-vacunas-en-nepal.webp": {
+    "alto": 760,
+    "ancho": 1400,
+    "archivo": "vaccines-14-00837-g001.webp",
+    "credito": {
+      "fuente": "Gautam A, Rayamajhi PJ, Lal BK, et al. Vaccines (Basel). 2026;14(10):837, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/vaccines14100837"
+    },
+    "pmcid": "PMC13709947",
+    "recorte": null
+  },
+  "/img/clases/sector-de-placa-con-colonias-contadas.webp": {
+    "alto": 480,
+    "ancho": 761,
+    "archivo": "pone.0232869.g006.jpg",
+    "credito": {
+      "fuente": "Hogekamp L, Hogekamp SH, Stahl MR. PLoS One. 2020;15(6):e0232869, figura 6",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0232869"
+    },
+    "pmcid": "PMC7313745",
+    "recorte": null
+  },
+  "/img/clases/superficies-de-equipo-vistas-al-microscopio.webp": {
+    "alto": 519,
+    "ancho": 677,
+    "archivo": "13197_2023_5778_Fig4_HTML.jpg",
+    "credito": {
+      "fuente": "Waldhans C, Hebel M, Herbert U, et al. J Food Sci Technol. 2023;60(10):2581–90, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s13197-023-05778-0"
+    },
+    "pmcid": "PMC10439085",
+    "recorte": null
+  },
+  "/img/clases/tabletas-vistas-por-dentro-al-microscopio.webp": {
+    "alto": 224,
+    "ancho": 788,
+    "archivo": "pharmaceutics-14-01567-g005.jpg",
+    "credito": {
+      "fuente": "Martín-Illana A, Cazorla-Luna R, Notario-Pérez F, et al. Pharmaceutics. 2022;14(8):1567, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmaceutics14081567"
+    },
+    "pmcid": "PMC9416175",
+    "recorte": null
+  },
+  "/img/clases/temperatura-registrada-en-un-traslado.webp": {
+    "alto": 836,
+    "ancho": 1400,
+    "archivo": "vaccines-14-00837-g004.webp",
+    "credito": {
+      "fuente": "Gautam A, Rayamajhi PJ, Lal BK, et al. Vaccines (Basel). 2026;14(10):837, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/vaccines14100837"
+    },
+    "pmcid": "PMC13709947",
+    "recorte": null
+  }
+}
