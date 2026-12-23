@@ -26,6 +26,17 @@ export default function TextoDePortada() {
             {texto.lista.map((t) => <li key={t}>{t}</li>)}
           </ul>
         )}
+        {texto.preguntas?.length > 0 && (
+          <div className="mt-8 space-y-5">
+            <h3 className="text-lg font-semibold text-edvanta-deep">Preguntas frecuentes</h3>
+            {texto.preguntas.map(({ p: pregunta, r }) => (
+              <div key={pregunta}>
+                <h4 className="text-[16px] font-semibold text-edvanta-deep">{pregunta}</h4>
+                <p className="mt-1 text-[16px] leading-7 text-edvanta-ink">{r}</p>
+              </div>
+            ))}
+          </div>
+        )}
         {texto.enlaces?.length > 0 && (
           <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
             {texto.enlaces.map(([t, u]) => (
