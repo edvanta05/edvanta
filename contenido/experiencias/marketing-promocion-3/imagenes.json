@@ -1,0 +1,74 @@
+{
+  "/img/clases/comidas-pagadas-y-prescripcion-de-insulina.webp": {
+    "alto": 921,
+    "ancho": 695,
+    "archivo": "pmed.1003645.g001.jpg",
+    "credito": {
+      "fuente": "Inoue K, Tsugawa Y, Mangione CM, et al. PLoS Med. 2021;18(6):e1003645, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pmed.1003645"
+    },
+    "pmcid": "PMC8205129",
+    "recorte": null
+  },
+  "/img/clases/imagenes-en-folletos-promocionales.webp": {
+    "alto": 514,
+    "ancho": 747,
+    "archivo": "IJPharm-42-267-g003.jpg",
+    "credito": {
+      "fuente": "Mali SN, Dudhgaonkar S, Bachewar NP. Indian J Pharmacol. 2010;42(5):267–72, figura 3",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.4103/0253-7613.70020"
+    },
+    "pmcid": "PMC2959206",
+    "recorte": null
+  },
+  "/img/clases/influencia-de-herramientas-promocionales-en-la-prescripcion.webp": {
+    "alto": 500,
+    "ancho": 780,
+    "archivo": "12913_2022_7525_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Ali KE, Naser AY, Al-Rousan R, et al. BMC Health Serv Res. 2022;22:105, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12913-022-07525-1"
+    },
+    "pmcid": "PMC8790844",
+    "recorte": null
+  },
+  "/img/clases/pagos-a-autores-de-guias-oncologicas.webp": {
+    "alto": 351,
+    "ancho": 780,
+    "archivo": "jamanetwopen-2-e192834-g001.jpg",
+    "credito": {
+      "fuente": "Saito H, Ozaki A, Sawano T, et al. JAMA Netw Open. 2019;2(4):e192834, figura",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2019.2834"
+    },
+    "pmcid": "PMC6487566",
+    "recorte": null
+  },
+  "/img/clases/referencias-citadas-en-folletos-promocionales.webp": {
+    "alto": 800,
+    "ancho": 636,
+    "archivo": "IJPharm-42-267-g002.jpg",
+    "credito": {
+      "fuente": "Mali SN, Dudhgaonkar S, Bachewar NP. Indian J Pharmacol. 2010;42(5):267–72, figura 2",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.4103/0253-7613.70020"
+    },
+    "pmcid": "PMC2959206",
+    "recorte": null
+  },
+  "/img/clases/reglas-practicas-y-datos-de-divulgacion-de-pagos.webp": {
+    "alto": 539,
+    "ancho": 709,
+    "archivo": "12992_2022_902_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Ozieranski P, Saito H, Rickard E, et al. Global Health. 2023;19:14, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12992-022-00902-9"
+    },
+    "pmcid": "PMC9985252",
+    "recorte": null
+  }
+}
