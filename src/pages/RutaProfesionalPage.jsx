@@ -15,6 +15,8 @@ import { getFeaturedCourse, getLearningRoute } from '../data/featuredCourses';
 import { portadaDeRuta } from '../data/edvanta/imagenes';
 import { updatePageSeo } from '../utils/seo';
 import { metaDeRuta } from '../../api/lib/meta-seo.js';
+import { faqDeTextoDePerfil, textoDePerfil } from '../../api/lib/textos-de-perfiles.js';
+import TextoDePerfil from '../components/edvanta/TextoDePerfil';
 
 const STEP_LABELS = {
   orientation: 'Orientación',
@@ -130,7 +132,8 @@ export default function RutaProfesionalPage() {
               name: step.title,
             })),
           },
-        ],
+          faqDeTextoDePerfil(textoDePerfil('ruta', path.slug)),
+        ].filter(Boolean),
       },
     });
   }, [path]);
@@ -235,6 +238,7 @@ export default function RutaProfesionalPage() {
             </div>
           </div>
         </section>
+        <TextoDePerfil tipo="ruta" slug={path.slug} />
       </main>
       <SiteFooter />
     </div>

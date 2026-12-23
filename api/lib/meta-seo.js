@@ -25,10 +25,45 @@ export const MAX_DESCRIPCION = 155;
 
 const limpio = (t) => String(t ?? '').replace(/\s+/g, ' ').trim();
 
-/** El primer título de la lista que cabe; si ninguno cabe, el último. */
+/**
+ * Un título largo recortado sin «…», conservando el ángulo: primero se
+ * quita el sufijo de marca, luego se corta en los dos puntos (dejando la
+ * primera cláusula si cabe) y, si no, en una coma o en una palabra. Google
+ * corta en unos 60 caracteres y lo que queda fuera no se lee.
+ */
+export function tituloCorto(base, max = MAX_TITULO) {
+  const t = limpio(base);
+  if (t.length <= max) return t;
+  // Un título no termina en conjunción ni en preposición colgante.
+  const COLGANTES = new Set(['y', 'e', 'o', 'u', 'de', 'del', 'la', 'el', 'los', 'las', 'un', 'una', 'con', 'sin', 'para', 'por', 'en', 'al', 'a', 'que', 'su', 'sus', 'and', 'or', 'of', 'the', 'in', 'for']);
+  const limpiarFinal = (s) => {
+    let r = s.replace(/[\s,;:|(–—-]+$/, '');
+    while (COLGANTES.has(r.slice(r.lastIndexOf(' ') + 1).toLowerCase())) {
+      r = r.slice(0, r.lastIndexOf(' ')).replace(/[\s,;:|(–—-]+$/, '');
+    }
+    return r;
+  };
+
+  // Primero se quita el sufijo de marca: Google ya muestra el nombre del sitio.
+  const sinMarca = limpio(t.replace(/\s*\|\s*Edvanta.*$/i, ''));
+  if (sinMarca && sinMarca.length <= max) return sinMarca;
+  const texto = sinMarca || t;
+
+  // Luego se corta en el último límite de cláusula que deje un título con
+  // sentido; si no hay ninguno, en la última palabra entera.
+  const corte = texto.slice(0, max);
+  let mejor = -1;
+  for (const sep of [', ', '; ', ' y ', ' e ', ' o ']) mejor = Math.max(mejor, corte.lastIndexOf(sep));
+  if (mejor >= max * 0.6) return limpiarFinal(corte.slice(0, mejor));
+  const espacio = corte.lastIndexOf(' ');
+  return limpiarFinal(corte.slice(0, espacio > 0 ? espacio : max));
+}
+
+/** El primer título de la lista que cabe; si ninguno cabe, el último recortado. */
 export function tituloQueCabe(opciones, max = MAX_TITULO) {
   const v = opciones.map(limpio).filter(Boolean);
-  return v.find((t) => t.length <= max) || v[v.length - 1] || '';
+  if (!v.length) return '';
+  return v.find((t) => t.length <= max) || tituloCorto(v[v.length - 1], max);
 }
 
 /** «Base | Edvanta» si cabe; si no, la base sola. */

@@ -106,17 +106,33 @@ export function AuthLayout({ children }) {
   );
 }
 
+const CERRADOS = 'edvanta.panel.cerrados';
+function leerCerrados() {
+  try { return JSON.parse(localStorage.getItem(CERRADOS)) || []; } catch { return []; }
+}
+
 export function AdminShell() {
   const [drawer, setDrawer] = useState(false);
+  // Los grupos del menú se pueden plegar y el panel lo recuerda.
+  const [cerrados, setCerrados] = useState(leerCerrados);
   const location = useLocation();
+  const plegar = (titulo) => setCerrados((xs) => {
+    const nuevos = xs.includes(titulo) ? xs.filter((x) => x !== titulo) : [...xs, titulo];
+    try { localStorage.setItem(CERRADOS, JSON.stringify(nuevos)); } catch { /* sin almacenamiento: solo esta visita */ }
+    return nuevos;
+  });
   useEffect(() => { setDrawer(false); }, [location.pathname]);
 
   const nav = (
-    <nav aria-label="Administración del aula" className="flex flex-col gap-5">
+    <nav aria-label="Administración del aula" className="flex flex-col gap-3">
       {ADMIN_NAV.map((section) => (
         <div key={section.title}>
-          <p className="px-3 pb-1.5 text-xs font-bold uppercase tracking-[0.12em] text-[var(--aula-subtle)]">{section.title}</p>
-          <div className="flex flex-col gap-0.5">
+          <button type="button" onClick={() => plegar(section.title)} aria-expanded={!cerrados.includes(section.title)}
+            className="flex w-full items-center justify-between rounded-[var(--aula-radius-sm)] px-3 py-1.5 text-xs font-bold uppercase tracking-[0.12em] text-[var(--aula-subtle)] hover:text-[var(--aula-text)]">
+            {section.title}
+            <ChevronDown className={`h-3.5 w-3.5 transition-transform ${cerrados.includes(section.title) ? '-rotate-90' : ''}`} aria-hidden="true" />
+          </button>
+          <div className={cerrados.includes(section.title) ? 'hidden' : 'flex flex-col gap-0.5'}>
             {section.items.map((item) => (
               <NavLink
                 key={item.to}

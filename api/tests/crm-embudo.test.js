@@ -42,7 +42,7 @@ describe('algoritmo de clasificación', () => {
 const CLASE = { id: 1, titulo: 'Desviaciones', url: 'https://edvanta.co/aula/x', asunto: 'Una desviación', titular: 'Una desviación', texto: 'Lote detenido.' };
 
 describe('correos del ciclo de vida', () => {
-  const datos = { nombre: 'Laura Gómez', area: 'Calidad y BPM', curso: 'Gestión de calidad', cursoUrl: 'https://edvanta.co/aula/curso-de-gestion-de-calidad', precio: 60000, institucion: 'Clínica Norte', siteUrl: 'https://edvanta.co', clase: CLASE };
+  const datos = { nombre: 'Laura Gómez', area: 'Calidad y BPM', curso: 'Gestión de calidad', fichaUrl: 'https://edvanta.co/curso-de-gestion-de-calidad', cursoUrl: 'https://edvanta.co/aula/curso-de-gestion-de-calidad', precio: 60000, institucion: 'Clínica Norte', siteUrl: 'https://edvanta.co', clase: CLASE };
 
   it('todas las plantillas se arman sin huecos', () => {
     for (const nombre of Object.keys(PLANTILLAS)) {
@@ -143,7 +143,7 @@ describe('registro desde una página /unete', () => {
 });
 
 describe('diseño de los correos (rediseño de dic-2026)', () => {
-  const datos = { nombre: 'Laura', area: 'Calidad y BPM', curso: 'Gestión de calidad', cursoUrl: 'https://edvanta.co/aula', precio: 60000, siteUrl: 'https://edvanta.co', clase: CLASE };
+  const datos = { nombre: 'Laura', area: 'Calidad y BPM', curso: 'Gestión de calidad', fichaUrl: 'https://edvanta.co/curso-de-gestion-de-calidad', cursoUrl: 'https://edvanta.co/aula', precio: 60000, siteUrl: 'https://edvanta.co', clase: CLASE };
 
   it('todos los correos usan el mismo diseño: azul marino, logotipo en PNG, sin degradados', () => {
     for (const nombre of Object.keys(PLANTILLAS)) {

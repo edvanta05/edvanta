@@ -20,6 +20,7 @@ export const CURSOS_ESCRITOS_A_MANO = new Set([
   'curso-de-buenas-practicas-de-manufactura-bpm',
   'curso-de-control-de-calidad-de-medicamentos',
   'curso-de-validaciones-y-calificaciones',
+  'curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica',
   // Farmacología
   'curso-de-farmacologia-cardiovascular',
   'curso-de-farmacologia-endocrina',
@@ -106,6 +107,7 @@ export const CLASES_CON_IMPRESIONES = new Set([
  * queda completo, pasa a CURSOS_ESCRITOS_A_MANO y sus líneas salen de aquí.
  */
 export const CLASES_REESCRITAS = new Set([
+  // Ninguna por ahora: los cursos reescritos están completos en CURSOS_ESCRITOS_A_MANO.
 ]);
 
 /** ¿Se indexa esta clase? Recibe la ruta «/curso-de-x/clase/y». */

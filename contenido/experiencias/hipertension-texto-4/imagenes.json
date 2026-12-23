@@ -1,0 +1,206 @@
+{
+  "/img/clases/aorta-con-la-pared-rasgada-en-tomografia.webp": {
+    "alto": 455,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000097346-i01.jpg",
+    "credito": {
+      "fuente": "Bissell CT, Rankin K. Cureus. 2025;17(11):e97346, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.97346"
+    },
+    "pmcid": "PMC12718653",
+    "recorte": null
+  },
+  "/img/clases/arteria-pequena-sana-y-engrosada.webp": {
+    "alto": 316,
+    "ancho": 800,
+    "archivo": "hyp-81-075-g002.jpg",
+    "credito": {
+      "fuente": "Hainsworth AH, Markus HS, Schneider JA. Hypertension. 2023;81(1):75–86, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1161/HYPERTENSIONAHA.123.19943"
+    },
+    "pmcid": "PMC10734789",
+    "recorte": "0,0,800,316"
+  },
+  "/img/clases/arterias-del-pie-con-calcio-en-radiografia.webp": {
+    "alto": 968,
+    "ancho": 1400,
+    "archivo": "diagnostics-16-03064-g001.webp",
+    "credito": {
+      "fuente": "Nigris L, Pattis P, Lombardi A, et al. Diagnostics (Basel). 2026;16(18):3064, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diagnostics16183064"
+    },
+    "pmcid": "PMC13605604",
+    "recorte": "45,28,1540,1062"
+  },
+  "/img/clases/arterias-renales-en-collar-de-cuentas.webp": {
+    "alto": 453,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000099860-i05.jpg",
+    "credito": {
+      "fuente": "Governa J, Marquês B, Agostinho P, et al. Cureus. 2025;17(12):e99860, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.99860"
+    },
+    "pmcid": "PMC12823010",
+    "recorte": null
+  },
+  "/img/clases/arteriola-del-rinon-con-pared-gruesa.webp": {
+    "alto": 1266,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000116188-i04.webp",
+    "credito": {
+      "fuente": "Patel R, Patel Y, Sakhamuri S, et al. Cureus. 2026;18(9):e116188, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.116188"
+    },
+    "pmcid": "PMC13661139",
+    "recorte": null
+  },
+  "/img/clases/cateter-de-denervacion-en-arteria-renal.webp": {
+    "alto": 430,
+    "ancho": 578,
+    "archivo": "12872_2021_2199_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Wang P, Wan J, Hou J, et al. BMC Cardiovasc Disord. 2021;21:388, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12872-021-02199-9"
+    },
+    "pmcid": "PMC8353827",
+    "recorte": "596,590,1174,1020"
+  },
+  "/img/clases/cerebro-inflamado-en-eclampsia-resonancia.webp": {
+    "alto": 873,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000023659-i01.jpg",
+    "credito": {
+      "fuente": "Trent AR, Parry JW, Yokley JE, et al. Cureus. 2022;14(3):e23659, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.23659"
+    },
+    "pmcid": "PMC9054029",
+    "recorte": null
+  },
+  "/img/clases/dos-cerebros-mayores-en-resonancia.webp": {
+    "alto": 830,
+    "ancho": 800,
+    "archivo": "hyp-81-075-g001.jpg",
+    "credito": {
+      "fuente": "Hainsworth AH, Markus HS, Schneider JA. Hypertension. 2023;81(1):75–86, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1161/HYPERTENSIONAHA.123.19943"
+    },
+    "pmcid": "PMC10734789",
+    "recorte": "0,0,800,830"
+  },
+  "/img/clases/glomerulo-con-dos-nodulos-de-diabetes.webp": {
+    "alto": 1044,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000116188-i03.webp",
+    "credito": {
+      "fuente": "Patel R, Patel Y, Sakhamuri S, et al. Cureus. 2026;18(9):e116188, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.116188"
+    },
+    "pmcid": "PMC13661139",
+    "recorte": null
+  },
+  "/img/clases/infarto-en-la-protuberancia-en-resonancia.webp": {
+    "alto": 1003,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000099860-i03.jpg",
+    "credito": {
+      "fuente": "Governa J, Marquês B, Agostinho P, et al. Cureus. 2025;17(12):e99860, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.99860"
+    },
+    "pmcid": "PMC12823010",
+    "recorte": null
+  },
+  "/img/clases/musculo-del-muslo-en-tomografia.webp": {
+    "alto": 390,
+    "ancho": 732,
+    "archivo": "fendo-14-1259350-g001.jpg",
+    "credito": {
+      "fuente": "Mizuno T, Matsui Y, Tomida M, et al. Front Endocrinol (Lausanne). 2023;14:1259350, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fendo.2023.1259350"
+    },
+    "pmcid": "PMC10693452",
+    "recorte": null
+  },
+  "/img/clases/nodulos-en-dos-filtros-de-un-rinon-diabetico.webp": {
+    "alto": 591,
+    "ancho": 787,
+    "archivo": "12882_2019_1203_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Lim CTS, Nordin NZ, Fadhlina NZ, et al. BMC Nephrol. 2019;20:22, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12882-019-1203-7"
+    },
+    "pmcid": "PMC6335779",
+    "recorte": null
+  },
+  "/img/clases/placenta-en-tajadas-con-zonas-palidas.webp": {
+    "alto": 467,
+    "ancho": 742,
+    "archivo": "TurkPatolojiDerg-39-11396-g004.jpg",
+    "credito": {
+      "fuente": "Bargunam P, Jigalur P, Reddy P. Turk Patoloji Derg. 2023;39(1):1–8, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.5146/tjpath.2021.01563"
+    },
+    "pmcid": "PMC10518212",
+    "recorte": "0,64,742,531"
+  },
+  "/img/clases/retina-inflamada-por-presion-muy-alta.webp": {
+    "alto": 312,
+    "ancho": 794,
+    "archivo": "12886_2026_4791_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Gabison S, Khellaf R, Arndt C, et al. BMC Ophthalmol. 2026;26:236, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12886-026-04791-z"
+    },
+    "pmcid": "PMC13151313",
+    "recorte": "0,0,794,312"
+  },
+  "/img/clases/suprarrenal-extirpada-con-nodulo.webp": {
+    "alto": 1019,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000088168-i02.jpg",
+    "credito": {
+      "fuente": "Kecaj I, Nelaj E, Gjermeni I, et al. Cureus. 2025;17(7):e88168, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.88168"
+    },
+    "pmcid": "PMC12357646",
+    "recorte": null
+  },
+  "/img/clases/tableta-experimental-de-dos-compartimentos.webp": {
+    "alto": 770,
+    "ancho": 688,
+    "archivo": "polymers-10-01372-g008.jpg",
+    "credito": {
+      "fuente": "Acosta-Vélez GF, Linsley CS, Zhu TZ, et al. Polymers (Basel). 2018;10(12):1372, figura 8",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/polym10121372"
+    },
+    "pmcid": "PMC6401852",
+    "recorte": "40,0,728,770"
+  },
+  "/img/clases/tabletas-de-dos-capas-blancas.webp": {
+    "alto": 320,
+    "ancho": 793,
+    "archivo": "pharmaceutics-13-01797-g002.jpg",
+    "credito": {
+      "fuente": "Tuyen NTL, Nghiem LQ, Tuan ND, et al. Pharmaceutics. 2021;13(11):1797, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmaceutics13111797"
+    },
+    "pmcid": "PMC8618854",
+    "recorte": null
+  }
+}

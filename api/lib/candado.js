@@ -26,6 +26,7 @@ export const CANDADOS = Object.freeze({
   CAMPANA: 7_420_004,        // campañas de correo por tandas (lib/aula/campana-gestion-calidad.js)
   CRM: 7_420_005,            // sincronización del CRM de contactos (lib/aula/crm-contactos.js)
   CAMPANA_RUTA: 7_420_006,   // campaña de la ruta gratuita a listas importadas (lib/aula/campana-ruta-gratuita.js)
+  CAMPANAS_PANEL: 7_420_007, // campañas escritas en el panel (lib/aula/correos-panel.js)
 });
 
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));

@@ -10,6 +10,8 @@ import { publicarAprobados, republicarAprobadas } from '../../lib/aula/publicaci
 import { errorHandler, notFound } from '../../lib/aula/http.js';
 import { requireAulaHeader } from '../../lib/aula/security.js';
 import { adminAssistRouter } from './admin-assist.js';
+import { adminFinanzasRouter } from './admin-finanzas.js';
+import { adminOportunidadesRouter } from './admin-oportunidades.js';
 import { adminAuditRouter } from './admin-audit.js';
 import { adminCoursesRouter } from './admin-courses.js';
 import { adminPeopleRouter } from './admin-people.js';
@@ -25,6 +27,7 @@ import { adminModeracionRouter } from './admin-moderacion.js';
 import { adminSolicitudesRouter, solicitudesRouter } from './solicitudes.js';
 import { adminComunidadesRouter, comunidadesRouter } from './comunidades.js';
 import { adminContactosRouter } from './admin-contactos.js';
+import { adminCorreosRouter } from './admin-correos.js';
 import { attachSession, requireAdmin, requireDocente, requireUser } from './middleware.js';
 import { precioPublicoRouter } from './precio-publico.js';
 import { adminComunidadRouter } from './admin-comunidad.js';
@@ -84,6 +87,10 @@ export function createAulaRouter({
   admin.use('/summary', adminSummaryRouter(deps));
   // Edvanta Assist: atención de personas, bandeja de trabajo y ventas.
   admin.use('/assist', adminAssistRouter(deps));
+  // Finanzas: ingresos (leídos de las ventas), gastos, metas, estadística y Excel.
+  admin.use('/finanzas', adminFinanzasRouter());
+  // Embudo de ventas: de la primera conversación a la venta cerrada.
+  admin.use('/oportunidades', adminOportunidadesRouter());
   admin.use('/audit', adminAuditRouter(deps));
   admin.use('/', adminPeopleRouter(deps));
   admin.use('/', adminCoursesRouter(deps));
@@ -93,6 +100,8 @@ export function createAulaRouter({
   admin.use('/', adminComunidadesRouter(deps));
   // CRM de contactos y correos (docs/crm/CRM-CONTACTOS-Y-CORREOS.md).
   admin.use('/', adminContactosRouter(deps));
+  // Correos automáticos y campañas escritas en el panel.
+  admin.use('/correos', adminCorreosRouter(deps));
   admin.use('/', adminComunidadRouter());
   router.use('/admin', requireAdmin, admin);
 

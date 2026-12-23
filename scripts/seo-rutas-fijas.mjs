@@ -600,6 +600,11 @@ for (const p of [...GRUPOS_VADEMECUM, ...MONOGRAFIAS]) {
     tipo: 'MedicalWebPage',
     seccion: 'Vademécum',
     h1: p.titulo,
+    // El cuerpo ya abre con el resumen de la monografía, que es la
+    // respuesta citable; repetir aquí la descripción para buscadores
+    // («farmacoquímica, mecanismo, farmacocinética…») dejaba como primer
+    // párrafo una lista de temas de 17 palabras.
+    sinBajada: true,
     robots: robotsDePaginaDelVademecum(p),
     fecha: p.actualizado,
     mainEntity: entidad,

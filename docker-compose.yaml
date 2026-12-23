@@ -78,6 +78,11 @@ services:
       CORREO_CLASE_SEMANAL: "${CORREO_CLASE_SEMANAL:-}"
       # Correo a instituciones que pidieron información (campana-instituciones.js).
       CAMPANA_INSTITUCIONES: "${CAMPANA_INSTITUCIONES:-}"
+      # Pedir la calificación del curso (correo-opiniones.js). Estos tres se
+      # encienden en el panel; una variable aquí manda sobre el panel.
+      CORREO_OPINION_CURSO: "${CORREO_OPINION_CURSO:-}"
+      # Campañas escritas en el panel: «apagado» las detiene todas.
+      CAMPANAS_PANEL: "${CAMPANAS_PANEL:-}"
       # Firma de los enlaces de baja de un clic (/api/correos/baja).
       # Opcional: sin ella se firma con JWT_SECRET.
       BAJAS_SECRET: "${BAJAS_SECRET:-}"

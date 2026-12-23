@@ -75,6 +75,7 @@ import { secretoDeBajas } from './lib/aula/bajas.js';
 import { crearRutasDeBajas } from './routes/correos-baja.js';
 import { crearRutasDeNovedades } from './routes/correos-novedades.js';
 import { configDeRuta, correrRuta } from './lib/aula/campana-ruta-gratuita.js';
+import { correrCampanasDelPanel } from './lib/aula/correos-panel.js';
 import { crearWebhookHotmart } from './routes/hotmart-webhook.js';
 import { noIndexarApiDeLectura } from './lib/api-de-lectura.js';
 
@@ -634,6 +635,22 @@ async function start() {
     };
     setTimeout(vueltaRuta, 7 * 60 * 1000);
     setInterval(vueltaRuta, 60 * 60 * 1000);
+  }
+
+  // Campañas escritas y confirmadas en el panel (lib/aula/correos-panel.js).
+  // Sin campañas confirmadas no hace nada. CAMPANAS_PANEL=apagado las detiene.
+  if (process.env.DATABASE_URL && process.env.CAMPANAS_PANEL !== 'apagado') {
+    const vueltaPanel = async () => {
+      try {
+        const { corrio, resultado } = await conCandado(pool, CANDADOS.CAMPANAS_PANEL,
+          () => correrCampanasDelPanel(aulaDb, aulaMailer, { siteUrl: SITIO_PUBLICO, secreto: secretoDeBajas() }));
+        if (corrio && resultado) console.log(JSON.stringify({ level: 'info', msg: 'Campañas del panel', enviados: resultado }));
+      } catch (e) {
+        console.error(JSON.stringify({ level: 'error', msg: 'Fallaron las campañas del panel', error: e.message }));
+      }
+    };
+    setTimeout(vueltaPanel, 9 * 60 * 1000);
+    setInterval(vueltaPanel, 60 * 60 * 1000);
   }
 
   // CRM de contactos (lib/aula/crm-contactos.js): cada hora consolida las

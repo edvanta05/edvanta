@@ -1,0 +1,182 @@
+{
+  "/img/clases/alarmas-de-congelacion-antes-y-despues.webp": {
+    "alto": 440,
+    "ancho": 356,
+    "archivo": "gr2.jpg",
+    "credito": {
+      "fuente": "Lloyd J, Lydon P, Ouhichi R, et al. Vaccine. 2015;33(7):902–7, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.1016/j.vaccine.2014.10.080"
+    },
+    "pmcid": "PMC4319682",
+    "recorte": "0,0,356,440"
+  },
+  "/img/clases/camara-sobre-una-linea-de-envase.webp": {
+    "alto": 625,
+    "ancho": 695,
+    "archivo": "sensors-16-00527-g001.jpg",
+    "credito": {
+      "fuente": "Rodríguez-Rodríguez JC, Quesada-Arencibia A, Moreno-Díaz RJ, et al. Sensors (Basel). 2016;16(4):527, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/s16040527"
+    },
+    "pmcid": "PMC4851041",
+    "recorte": null
+  },
+  "/img/clases/carta-de-control-de-treinta-lotes.webp": {
+    "alto": 339,
+    "ancho": 749,
+    "archivo": "12249_2021_2107_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Jameel F, Alexeenko A, Bhambhani A, et al. AAPS PharmSciTech. 2021;22(8):266, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1208/s12249-021-02107-6"
+    },
+    "pmcid": "PMC8575750",
+    "recorte": null
+  },
+  "/img/clases/codigo-de-vencimiento-con-poco-contraste.webp": {
+    "alto": 566,
+    "ancho": 735,
+    "archivo": "sensors-16-00527-g011.jpg",
+    "credito": {
+      "fuente": "Rodríguez-Rodríguez JC, Quesada-Arencibia A, Moreno-Díaz RJ, et al. Sensors (Basel). 2016;16(4):527, figura 11",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/s16040527"
+    },
+    "pmcid": "PMC4851041",
+    "recorte": null
+  },
+  "/img/clases/cromatogramas-de-oxitocina-del-mismo-lote.webp": {
+    "alto": 802,
+    "ancho": 684,
+    "archivo": "pone.0245054.g004.jpg",
+    "credito": {
+      "fuente": "Bizimana T, Hagen N, Gnegel G, et al. PLoS One. 2021;16(1):e0245054, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0245054"
+    },
+    "pmcid": "PMC7793248",
+    "recorte": null
+  },
+  "/img/clases/diagrama-de-causa-y-efecto.webp": {
+    "alto": 310,
+    "ancho": 788,
+    "archivo": "PHCFM-17-4742-g001.jpg",
+    "credito": {
+      "fuente": "Mahmoud HD, Kent SC, Ibrahim FE, et al. Afr J Prim Health Care Fam Med. 2025;17(1):4742, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.4102/phcfm.v17i1.4742"
+    },
+    "pmcid": "PMC12067503",
+    "recorte": "0,0,788,310"
+  },
+  "/img/clases/etiquetas-de-mezclas-de-infusion.webp": {
+    "alto": 280,
+    "ancho": 444,
+    "archivo": "228_2020_2916_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Larmené-Beld KHM, Keers RN, Taxis K. Eur J Clin Pharmacol. 2020;76(11):1567–71, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00228-020-02916-x"
+    },
+    "pmcid": "PMC7560909",
+    "recorte": "paneles reordenados en dos filas"
+  },
+  "/img/clases/ibuprofeno-pegado-al-punzon.webp": {
+    "alto": 334,
+    "ancho": 406,
+    "archivo": "11095_2026_4052_Fig15_HTML.jpg",
+    "credito": {
+      "fuente": "Tsosie H, Thomas J, Strong J, et al. Pharm Res. 2026;43(4):1319–35, figura 15",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s11095-026-04052-0"
+    },
+    "pmcid": "PMC13179268",
+    "recorte": "paneles reordenados en dos filas"
+  },
+  "/img/clases/informe-de-desempeno-con-cinco-medidas.webp": {
+    "alto": 391,
+    "ancho": 674,
+    "archivo": "resprot_v11i5e34990_fig2.jpg",
+    "credito": {
+      "fuente": "Landis-Lewis Z, Flynn A, Janda A, et al. JMIR Res Protoc. 2022;11(5):e34990, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/34990"
+    },
+    "pmcid": "PMC9131150",
+    "recorte": "60,298,734,689"
+  },
+  "/img/clases/particulas-en-cuatro-jeringas.webp": {
+    "alto": 312,
+    "ancho": 397,
+    "archivo": "40942_2026_832_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Felfeli T, Lane NM, Mandelcorn ED. Int J Retina Vitreous. 2026;12:63, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s40942-026-00832-3"
+    },
+    "pmcid": "PMC13147785",
+    "recorte": "397,362,794,674"
+  },
+  "/img/clases/precipitado-en-una-linea-de-infusion.webp": {
+    "alto": 425,
+    "ancho": 566,
+    "archivo": "41598_2018_25602_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Perez M, Décaudin B, Abou Chahla W, et al. Sci Rep. 2018;8:7714, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-018-25602-6"
+    },
+    "pmcid": "PMC5955886",
+    "recorte": null
+  },
+  "/img/clases/puntaje-de-un-laboratorio-en-tres-evaluaciones.webp": {
+    "alto": 242,
+    "ancho": 236,
+    "archivo": "AJLM-6-2-491-g003.jpg",
+    "credito": {
+      "fuente": "Viegas SO, Azam K, Madeira C, et al. Afr J Lab Med. 2017;6(2):491, figura 3",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.4102/ajlm.v6i2.491"
+    },
+    "pmcid": "PMC5523919",
+    "recorte": "549,4,785,246"
+  },
+  "/img/clases/residuos-en-una-superficie-metalica.webp": {
+    "alto": 315,
+    "ancho": 750,
+    "archivo": "11095_2026_4052_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Tsosie H, Thomas J, Strong J, et al. Pharm Res. 2026;43(4):1319–35, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s11095-026-04052-0"
+    },
+    "pmcid": "PMC13179268",
+    "recorte": null
+  },
+  "/img/clases/torta-liofilizada-colapsada.webp": {
+    "alto": 938,
+    "ancho": 645,
+    "archivo": "12249_2021_2107_Fig6_HTML.jpg",
+    "credito": {
+      "fuente": "Jameel F, Alexeenko A, Bhambhani A, et al. AAPS PharmSciTech. 2021;22(8):266, figura 6",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1208/s12249-021-02107-6"
+    },
+    "pmcid": "PMC8575750",
+    "recorte": null
+  },
+  "/img/clases/vigilancia-de-frio-en-tres-niveles.webp": {
+    "alto": 1060,
+    "ancho": 656,
+    "archivo": "gr1.jpg",
+    "credito": {
+      "fuente": "Lloyd J, Lydon P, Ouhichi R, et al. Vaccine. 2015;33(7):902–7, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.1016/j.vaccine.2014.10.080"
+    },
+    "pmcid": "PMC4319682",
+    "recorte": "4,4,660,1064"
+  }
+}
