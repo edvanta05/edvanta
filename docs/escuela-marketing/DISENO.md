@@ -93,7 +93,32 @@ de revista con licencia CC BY leída en el artículo.
 | Droguerías | 5 | Surtido, rotación e inventario | Resolución 1403 de 2007; Jelić 2026; Karlsson 2021; Hayden 2024 |
 | Droguerías | 6 | Precio, promociones y percepción de valor | Ley Estatutaria 1751 de 2015; Ley 1438 de 2011; Resolución 1896 de 2023; Pisani 2023; Groß 2025; Díaz-Lago 2023; Heikkilä 2011; Håkonsen 2020 |
 
-Unidades 3 y 4: temario en `docs/temarios/`, todavía sin escribir.
+## Matriz pedagógica de la unidad 3
+
+Escrita el 23-dic-2026, migraciones 261 a 265. Mismas reglas que las unidades
+1 y 2: la columna de fuentes es lo que cada clase cita, y cada imagen es una
+figura de revista con licencia CC BY leída en el artículo. Una figura se
+recortó para quitar una errata del eje; el crédito lo dice en `cambios`.
+
+| Curso | Clase | Concepto central | Fuentes que cita |
+|---|---|---|---|
+| Fundamentos | 7 | Ciclo de vida y pérdida de exclusividad | Decreto 2085 de 2002; van der Gronde 2017; Song 2016; Dickson 2021; Binder 2024; Wouters 2017 |
+| Fundamentos | 8 | Genéricos, biosimilares y marcas sin sembrar desconfianza | Decreto 1782 de 2014; Resoluciones 1124 de 2016 y 1896 de 2023; Binder 2024; Boone 2018; Dunne 2013 |
+| Fundamentos | 9 | Regulación de precios y decisión de compra | Ley Estatutaria 1751 de 2015; Circular 03 de 2013 de la Comisión de Precios; abecé de la Comisión de Precios; Leon 2025; Ramirez-Agudelo 2023; Prada 2018 |
+| Promoción ética | 7 | Exactitud de las referencias en el material para profesionales | Resolución 1896 de 2023; OMS 1988; Mali 2010; Fadoul 2022; Al-Tuhaifi 2019; Cardarelli 2006 |
+| Promoción ética | 8 | Muestras, obsequios, eventos y patrocinio | Decreto 677 de 1995; Ley 1438 de 2011; Resoluciones 2881 de 2018 y 1896 de 2023; OMS 1988; Ali 2022; Grundy 2024; Inoue 2021 |
+| Promoción ética | 9 | Transferencias de valor y conflictos de interés | Ley 1438 de 2011; Resolución 2881 de 2018; Ozieranski 2021 y 2023; Brems 2021; Fabbri 2018; Saito 2019 |
+| Visita médica | 7 | Preparar la visita con objetivo, perfil y mensaje | Bruyndonckx 2018; Domlyn 2025; Langaas 2024; Rome 2025; Anthierens 2017 |
+| Visita médica | 8 | Preguntar, escuchar y responder objeciones con evidencia | Hermes-DeSantis 2021; Weiner 2024; Domlyn 2025; Heck 2022; Brassil 2017; Anthierens 2017; Tijdink 2019; Buffel 2014 |
+| Visita médica | 9 | Material visual que apoya la conversación | Resolución 1896 de 2023; Brick 2020; Garcia-Retamero 2012; Vilhelmsson 2016; Anthierens 2017; Langaas 2024; Iordatii 2015 |
+| Digital | 7 | Redes sociales en salud: qué funciona y qué riesgos trae | Decreto 334 de 2022; Resolución 1896 de 2023; Gabarron 2020; Andrade 2023; DePaula 2022; Golder 2024 |
+| Digital | 8 | Influenciadores: límites y transparencia | Decreto 334 de 2022; Resolución 1896 de 2023; Winzer 2022; Willis 2022 y 2023; Dupuis 2025; van Reijmersdal 2020; Nunez 2026; Orom 2026 |
+| Digital | 9 | Comunidades de pacientes y programas de apoyo | Ley Estatutaria 1581 de 2012; Resoluciones 2881 de 2018 y 1896 de 2023; Katsarava 2015; Bujanda-Sainz 2024; Khabsa 2020; Mulinari 2020; Pashley 2022 |
+| Droguerías | 7 | Exhibición: visibilidad, seguridad y facilidad de elección | Resolución 1403 de 2007; Decreto 2200 de 2005; Resolución 1896 de 2023; Shaw 2020; Jacobsen 2020; Vogel 2021; Ejlerskov 2018; Huitink 2020; Piernas 2022 |
+| Droguerías | 8 | Empaques y marcas paraguas que llevan a errores | Decreto 677 de 1995, artículos 72 y 78; Decreto 2200 de 2005; Resolución 1896 de 2023; Mäkinen 2024; McCoul 2020; Larmené-Beld 2018; Napaporn 2022; Harben 2021 |
+| Droguerías | 9 | Servicios que fidelizan y aportan valor sanitario | Resolución 1403 de 2007; Decreto 2200 de 2005; Resolución 1896 de 2023; Ley Estatutaria 1581 de 2012; Policarpo 2019; Nguyen 2026; Druică 2021; Luque del Moral 2023; Gnavi 2020; Elliott 2020; Varas-Doval 2021 |
+
+Unidad 4: temario en `docs/temarios/`, todavía sin escribir.
 
 ## Reglas de la escuela
 
