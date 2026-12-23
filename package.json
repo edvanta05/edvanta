@@ -11,6 +11,8 @@
     "test": "vitest run && vitest run --config vitest.api.config.js",
     "test:watch": "vitest",
     "test:api": "vitest run --config vitest.api.config.js",
+    "css:critico": "node scripts/css-critico.mjs --generar",
+    "fuentes:subconjunto": "node scripts/fuentes-subconjunto.mjs",
     "seo:keywords30k": "node scripts/generar-30000-keywords-comunidad-webinars.mjs",
     "seo:blogs-cursos": "node scripts/generar-blogs-cursos.mjs",
     "seo:keywords-cursos": "node scripts/generar-30000-keywords-cursos.mjs",
@@ -20,7 +22,7 @@
     "translate:br": "node scripts/traducir-edvanta-brasil.mjs",
     "predev": "node scripts/preparar-pdfjs.cjs",
     "prebuild": "node scripts/preparar-pdfjs.cjs",
-    "postbuild": "node scripts/prerenderizar-articulos.mjs && node scripts/prerenderizar-paginas.mjs && node scripts/generar-sitemaps.mjs && node scripts/generar-feed.mjs && node scripts/articulos-recientes.mjs"
+    "postbuild": "node scripts/prerenderizar-articulos.mjs && node scripts/prerenderizar-paginas.mjs && node scripts/generar-sitemaps.mjs && node scripts/generar-feed.mjs && node scripts/articulos-recientes.mjs && node scripts/css-critico.mjs"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",

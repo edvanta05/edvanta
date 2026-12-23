@@ -66,15 +66,27 @@
     <!-- Fuentes -->
     <!-- Logo del encabezado (SVG de menos de 1 KB): se pide antes que la aplicación. -->
     <link rel="preload" as="image" href="/img/logo-edvanta.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Las fuentes no frenan el primer pintado: el texto sale con la del
-         sistema y cambia a Inter/Manrope al llegar (display=swap). Antes esta
-         hoja de otro dominio bloqueaba la página en el móvil (LCP 2,9 s,
-         Search Console 11-dic-2026). Sin JavaScript, <noscript> la carga. -->
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" /></noscript>
+    <!-- Inter y Manrope viven en el propio dominio (23-dic-2026). Antes se
+         pedían a fonts.googleapis.com, que obligaba a abrir dos conexiones
+         más (DNS, TLS) y a esperar dos saltos: primero la hoja de estilos
+         y solo después el archivo de la fuente. Ahora el navegador pide el
+         archivo desde el primer byte del HTML. Son fuentes variables: un
+         solo archivo por familia cubre todos los grosores. Licencia SIL
+         Open Font License 1.1; el aviso está en /fuentes/LICENCIAS.txt.
+
+         Los archivos están recortados a los 622 caracteres que el sitio
+         escribe de verdad (scripts/fuentes-subconjunto.mjs): Inter pasa
+         de 47 a 34 KB. Sin «preload»: le ganaban la carrera a la imagen
+         de portada y el LCP del inicio subía. Con font-display:swap el
+         texto sale con la del sistema y cambia al llegar.
+
+         Sin «unicode-range»: hay un solo archivo por familia y ya trae
+         todo lo que el sitio escribe, subíndices y flechas incluidos.
+         Un rango recortado dejaría «C13H21NO3» o «→» con otra letra. -->
+    <style>
+      @font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url(/fuentes/inter-es.woff2) format('woff2')}
+      @font-face{font-family:'Manrope';font-style:normal;font-weight:200 800;font-display:swap;src:url(/fuentes/manrope-es.woff2) format('woff2')}
+    </style>
   </head>
   <body>
     <div id="root"></div>

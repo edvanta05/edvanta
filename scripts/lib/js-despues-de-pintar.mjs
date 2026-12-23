@@ -13,6 +13,12 @@
  *  disparadores, el que llegue primero: dos cuadros después de pintar,
  *  el evento «load» y, por si acaso, 4 segundos.
  *
+ *  Desde el 23-dic-2026 también pide la hoja de estilos completa, que
+ *  scripts/css-critico.mjs deja anunciada en window.hojaEdvanta: la
+ *  primera pantalla se pinta con el estilo que ya viene dentro del HTML,
+ *  y la hoja entera llega cuando hace falta, sin quitarle ancho de banda
+ *  a la imagen principal.
+ *
  *  La CSP del sitio permite este guion en línea (script-src 'self'
  *  'unsafe-inline', nginx.conf).
  * ============================================================
@@ -28,6 +34,7 @@ export function cargarDespuesDePintar(html) {
   // Solo rutas propias («/assets/…»); «//otro.sitio» o comillas no se tocan.
   if (!/^\/(?!\/)[A-Za-z0-9._/-]+\.js$/.test(src)) return html;
   const guion = '<script>(function(){var h=0;function c(){if(h)return;h=1;'
+    + 'if(window.hojaEdvanta){var l=document.createElement("link");l.rel="stylesheet";l.href=window.hojaEdvanta;document.head.appendChild(l)}'
     + `var s=document.createElement("script");s.type="module";s.crossOrigin="";s.src="${src}";document.head.appendChild(s)}`
     + 'requestAnimationFrame(function(){requestAnimationFrame(function(){setTimeout(c,0)})});'
     + 'addEventListener("load",c);setTimeout(c,4000)})()</script>';

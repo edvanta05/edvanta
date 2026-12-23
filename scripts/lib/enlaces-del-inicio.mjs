@@ -103,6 +103,22 @@ const icono = (nombre, clase = 'i') => {
  * compara src/__tests__/inicio-nuevo.test.jsx. El buscador ya funciona
  * como formulario; el menú, las sugerencias y el carrito llegan con React.
  */
+/**
+ * Las precargas del inicio: la imagen de la primera lámina (23-dic-2026).
+ *
+ * Es el elemento LCP del inicio. Aunque el HTML ya la trae con
+ * fetchpriority="high", el navegador no la descubre hasta llegar al
+ * cuerpo; anunciada en el encabezado, su descarga empieza unos 70 ms
+ * antes. Son dos avisos con el mismo «media» que el <picture>, para que
+ * el celular no se baje además la versión de escritorio.
+ */
+export function precargasDelInicio() {
+  const im = LAMINAS[0].imagen;
+  return `<link rel="preload" as="image" href="${esc(im.movil)}" media="${MEDIA_MOVIL}" fetchpriority="high">`
+    + `<link rel="preload" as="image" href="${esc(im.src)}" imagesrcset="${esc(im.srcSet)}" imagesizes="${esc(im.sizes)}"`
+    + ` media="not all and ${MEDIA_MOVIL}" fetchpriority="high">`;
+}
+
 export function encabezadoDelInicio() {
   const publicos = PUBLICOS_DE_LA_CABECERA
     .map(([texto, href], i) => `<a${i ? '' : ' class="cur" aria-current="true"'} href="${esc(href)}">${esc(texto)}</a>`).join('');

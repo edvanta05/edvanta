@@ -1,0 +1,176 @@
+/**
+ * La velocidad de la primera pantalla (Core Web Vitals, 23-dic-2026).
+ *
+ * Search Console medía un LCP de 2,88 s en el celular. Lo que frenaba
+ * la página era la hoja de estilos: 292 KB bloqueando el primer pintado
+ * para usar menos del 10 %. Estas pruebas vigilan que las tres piezas
+ * del arreglo sigan en su sitio y que nadie las deshaga sin darse
+ * cuenta: el estilo crítico dentro del HTML, las fuentes en el propio
+ * dominio y la imagen de portada anunciada en el encabezado.
+ */
+import { describe, expect, it } from 'vitest';
+import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+import { conCriticoEnLinea } from '../../scripts/css-critico.mjs';
+import { cargarDespuesDePintar } from '../../scripts/lib/js-despues-de-pintar.mjs';
+import { puntosDelMargen } from '../../scripts/fuentes-subconjunto.mjs';
+
+const RAIZ = join(import.meta.dirname, '..', '..');
+const leer = (...p) => readFileSync(join(RAIZ, ...p), 'utf8');
+
+describe('estilo crítico', () => {
+  const plantillas = ['inicio', 'plantilla', 'vademecum', 'articulos', 'general'];
+
+  it('hay un archivo por plantilla y ninguno pesa más que la hoja completa', () => {
+    for (const id of plantillas) {
+      const ruta = join(RAIZ, 'src', 'styles', 'critico', `${id}.css`);
+      expect(existsSync(ruta), `falta ${id}.css: corre «npm run css:critico»`).toBe(true);
+      const css = readFileSync(ruta, 'utf8');
+      // Suficiente para pintar, y muy por debajo de los 292 KB de la hoja.
+      expect(css.length, `${id} parece vacío`).toBeGreaterThan(15000);
+      expect(css.length, `${id} ya no es un extracto`).toBeLessThan(120000);
+      expect(css).toContain('Generado por scripts/css-critico.mjs');
+    }
+  });
+
+  it('el crítico trae lo que necesita la primera pantalla', () => {
+    const inicio = leer('src', 'styles', 'critico', 'inicio.css');
+    for (const pieza of ['.encabezado', '.h1', '.bt', ':root']) {
+      expect(inicio, `el inicio sin ${pieza}`).toContain(pieza);
+    }
+    const vademecum = leer('src', 'styles', 'critico', 'vademecum.css');
+    expect(vademecum).toContain(':root');
+  });
+
+  it('cambia la hoja por el estilo en línea y deja la completa para después', () => {
+    const html = '<html><head><link rel="stylesheet" crossorigin href="/assets/index-abc.css"></head><body>x</body></html>';
+    const salida = conCriticoEnLinea(html, '.a{color:red}');
+    expect(salida).toContain('<style id="critico">.a{color:red}</style>');
+    expect(salida).toContain('window.hojaEdvanta="/assets/index-abc.css"');
+    // Sin JavaScript la hoja completa sigue llegando: la página no se queda a medias.
+    expect(salida).toContain('<noscript><link rel="stylesheet" href="/assets/index-abc.css"></noscript>');
+    // Y ya no hay ninguna hoja que frene el pintado.
+    expect(salida).not.toMatch(/<link rel="stylesheet"[^>]*>(?![\s\S]*<\/noscript>)/);
+  });
+
+  it('sin estilo crítico el HTML no se toca', () => {
+    const html = '<html><head><link rel="stylesheet" crossorigin href="/assets/index-abc.css"></head></html>';
+    expect(conCriticoEnLinea(html, '')).toBe(html);
+    expect(conCriticoEnLinea('<html></html>', '.a{}')).toBe('<html></html>');
+  });
+
+  it('la aplicación pide la hoja completa cuando ya se pintó', () => {
+    const html = '<html><head></head><body><script type="module" src="/assets/index-x.js"></script></body></html>';
+    const salida = cargarDespuesDePintar(html);
+    expect(salida).toContain('window.hojaEdvanta');
+    expect(salida).toContain('l.rel="stylesheet"');
+    expect(salida).not.toContain('<script type="module" src=');
+  });
+});
+
+describe('fuentes', () => {
+  const html = leer('index.html');
+
+  it('Inter y Manrope salen del propio dominio', () => {
+    expect(html).not.toMatch(/<link[^>]+fonts\.googleapis\.com/);
+    expect(html).not.toMatch(/<link[^>]+fonts\.gstatic\.com/);
+    expect(html).toContain('src:url(/fuentes/inter-es.woff2)');
+    expect(html).toContain('src:url(/fuentes/manrope-es.woff2)');
+  });
+
+  it('el texto se ve antes de que llegue la fuente', () => {
+    const caras = html.match(/@font-face\{[^}]*\}/g) || [];
+    expect(caras.length).toBe(2);
+    for (const cara of caras) expect(cara).toContain('font-display:swap');
+  });
+
+  it('la fuente no le quita la red a la imagen de portada', () => {
+    expect(html, 'precargar la fuente retrasa el LCP del inicio').not.toMatch(/rel="preload"[^>]*as="font"/);
+  });
+
+  it('los archivos están y pesan lo que deben', () => {
+    for (const [archivo, maximo] of [['inter-es.woff2', 40000], ['manrope-es.woff2', 28000]]) {
+      const ruta = join(RAIZ, 'public', 'fuentes', archivo);
+      expect(existsSync(ruta), `falta ${archivo}`).toBe(true);
+      expect(statSync(ruta).size, `${archivo} creció: vuelve a correr «npm run fuentes:subconjunto»`).toBeLessThan(maximo);
+    }
+    expect(existsSync(join(RAIZ, 'public', 'fuentes', 'LICENCIAS.txt'))).toBe(true);
+  });
+
+  it('el recorte cubre los signos que el sitio escribe', () => {
+    const margen = puntosDelMargen();
+    // Subíndices de las fórmulas, flechas de los diagramas, comillas y guiones.
+    for (const c of '₁₃áéíóúñüÁÉÍÓÚÑ«»—–…·→←≥≤±µ°€') {
+      expect(margen.has(c.codePointAt(0)), `el recorte deja fuera «${c}»`).toBe(true);
+    }
+  });
+});
+
+describe('imagen de portada del inicio', () => {
+  it('se anuncia en el encabezado, sin bajar las dos versiones', async () => {
+    const { precargasDelInicio } = await import('../../scripts/lib/enlaces-del-inicio.mjs');
+    const html = precargasDelInicio();
+    expect(html).toContain('rel="preload" as="image"');
+    expect(html).toContain('fetchpriority="high"');
+    expect(html).toContain('estudia-online-movil.webp');
+    expect(html).toContain('imagesrcset=');
+    // Un aviso para el celular y otro para lo demás: nunca los dos a la vez.
+    expect(html).toContain('media="(max-width: 560px)"');
+    expect(html).toContain('media="not all and (max-width: 560px)"');
+  });
+});
+
+describe('la foto del curso se anuncia en el encabezado', () => {
+  it('el srcset de la precarga es el mismo que pinta la ficha', async () => {
+    const { precargaDeFotoDeCurso, fotoDeCurso } = await import('../data/edvanta/presentacionDeCurso.js');
+    // Un curso de la escuela de calidad: el que PageSpeed marcó con
+    // «descubrimiento tardío» de /img/recursos/area-calidad.webp.
+    const bpm = { categoria: 'Calidad y producción farmacéutica' };
+    const foto = fotoDeCurso(bpm);
+    const html = precargaDeFotoDeCurso(bpm);
+    expect(foto.src).toBe('/img/recursos/area-calidad.webp');
+    expect(html).toContain('rel="preload"');
+    expect(html).toContain('as="image"');
+    expect(html).toContain('fetchpriority="high"');
+    // El mismo srcset y el mismo sizes que FotoDeCurso, para que el
+    // navegador no se baje dos archivos distintos.
+    const marca = leer('src', 'components', 'curso', 'ficha', 'SeccionesDeCurso.jsx');
+    expect(marca).toContain('sizes="(max-width: 900px) 100vw, 60vw"');
+    expect(html).toContain('imagesizes="(max-width: 900px) 100vw, 60vw"');
+    expect(html).toContain(`imagesrcset="${foto.chica} 640w, ${foto.src} ${foto.ancho}w"`);
+  });
+
+  it('solo se anuncia para escritorio, que es donde la foto decide el LCP', async () => {
+    const { precargaDeFotoDeCurso } = await import('../data/edvanta/presentacionDeCurso.js');
+    // En celular el LCP de la ficha es el título, que ya llega escrito.
+    // Anunciar ahí la foto le quita ancho de banda al resto: medido el
+    // 23-dic-2026 en /guias, el LCP subió de 0,4 s a 4,9 s.
+    for (const ficha of [{ categoria: 'Calidad' }, { url: '/curso-de-farmacoterapia-de-la-hipertension-arterial' }]) {
+      const html = precargaDeFotoDeCurso(ficha);
+      expect(html.match(/rel="preload"/g)).toHaveLength(1);
+      expect(html).toContain('media="not all and (max-width: 900px)"');
+    }
+  });
+});
+
+describe('las cabeceras de caché del sitio', () => {
+  const cabeceras = leer('customHttp.yml');
+
+  it('los archivos con hash se guardan un año y el HTML no', () => {
+    // PageSpeed medía «duración de la caché 3 segundos» en CSS, JS e
+    // imágenes: era la cabecera por defecto de Amplify.
+    expect(cabeceras).toMatch(/pattern: '\/assets\/\*\*'/);
+    expect(cabeceras).toContain('max-age=31536000, immutable');
+    expect(cabeceras).toMatch(/pattern: '\/fuentes\/\*\*'/);
+    // El HTML se revalida: una página antigua no puede quedarse fija.
+    expect(cabeceras).toMatch(/\*\*\/\*\.html'[\s\S]{0,120}max-age=60/);
+  });
+
+  it('nada de lo que es de la persona conectada se guarda', () => {
+    for (const ruta of ['/api/**', '/carrito/**', '/cuenta/**', '/aula/**']) {
+      const i = cabeceras.indexOf(`pattern: '${ruta}'`);
+      expect(i, ruta).toBeGreaterThan(0);
+      expect(cabeceras.slice(i, i + 160), ruta).toContain('no-store');
+    }
+  });
+});

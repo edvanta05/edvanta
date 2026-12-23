@@ -50,7 +50,7 @@ const { metaDeCategoria } = await importar('src/lib/seo/titulos.js');
 
 const { COMUNIDADES } = await importar('src/data/comunidadesSalud.js');
 const {
-  articulosParaPacientes, cuerpoDelInicio, cursosPropios, extraDeContigo,
+  articulosParaPacientes, cuerpoDelInicio, cursosPropios, extraDeContigo, precargasDelInicio,
 } = await importar('scripts/lib/enlaces-del-inicio.mjs');
 const {
   cargarGrafoProfesional, contenidoCarreras, contenidoCompetencias, contenidoRutas,
@@ -790,5 +790,9 @@ try {
   console.warn(`Inicio: no se pudo leer la API de cursos (${e.message}); va sin la lista de cursos.`);
 }
 const cuerpoInicio = cuerpoDelInicio({ cursos: cursosDelInicio, comunidades: COMUNIDADES, articulosPacientes });
-writeFileSync(path.join(dist, 'inicio.html'), conContenidoEstatico(plantilla, cuerpoInicio));
+// La imagen de la primera lámina se anuncia en el encabezado: es el
+// elemento que Google cronometra y así su descarga arranca antes.
+const inicioHtml = conContenidoEstatico(plantilla, cuerpoInicio)
+  .replace('</head>', `${precargasDelInicio()}</head>`);
+writeFileSync(path.join(dist, 'inicio.html'), inicioHtml);
 console.log(`Inicio estático: ${cursosDelInicio.length} cursos, ${COMUNIDADES.length} grupos de apoyo y ${articulosPacientes.length} artículos enlazados`);
