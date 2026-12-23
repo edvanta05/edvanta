@@ -51,6 +51,30 @@ Catálogo: 1.714 clases en 62 cursos. Con el formato nuevo: 145. Farmacoterapia 
 
 El 22-dic-2026 Karla aprobó esta plantilla para todas las clases de todos los cursos, empezando por los más completos.
 
+## Escuela de Marketing y Comunicación Farmacéutica (23-dic-2026)
+
+Cinco cursos nuevos creados en borrador (migración 250), con 12 clases cada uno en cuatro unidades. Temarios en `docs/temarios/` y diseño en `docs/escuela-marketing/DISENO.md`. Está escrita la unidad 1 de cada curso: 15 clases con la plantilla fija, cada una con foto del banco de Edvanta y dos imágenes de revistas científicas con licencia CC BY verificada en el artículo (migraciones 251 a 255). Los cursos siguen en borrador: no hay versión publicada ni audio. Los cinco están en `REESCRITOS_SIN_REVISAR`.
+
+| Curso | Clase | Control automático | Lectura de Karla | Audio |
+|---|---|---|---|---|
+| Fundamentos del Marketing Farmacéutico | Introducción al curso: qué hace distinto al marketing de medicamentos | Pasa | Pendiente | Pendiente |
+| Fundamentos del Marketing Farmacéutico | El mapa de actores: quién prescribe, quién dispensa, quién paga y quién usa | Pasa | Pendiente | Pendiente |
+| Fundamentos del Marketing Farmacéutico | Tres mercados con reglas propias: prescripción, venta libre y genéricos | Pasa | Pendiente | Pendiente |
+| Publicidad y Promoción Ética de Medicamentos | Introducción al curso: por qué se regula la promoción de medicamentos | Pasa | Pendiente | Pendiente |
+| Publicidad y Promoción Ética de Medicamentos | Los criterios éticos de la OMS y los códigos de la industria | Pasa | Pendiente | Pendiente |
+| Publicidad y Promoción Ética de Medicamentos | Qué medicamentos se pueden anunciar al público en Colombia | Pasa | Pendiente | Pendiente |
+| Visita Médica y Comunicación Basada en Evidencia | Introducción al curso: qué es la visita médica y cómo ha cambiado | Pasa | Pendiente | Pendiente |
+| Visita Médica y Comunicación Basada en Evidencia | Cómo influye la visita médica en la prescripción: lo que muestra la investigación | Pasa | Pendiente | Pendiente |
+| Visita Médica y Comunicación Basada en Evidencia | Qué valora el médico de una visita: información, tiempo y confianza | Pasa | Pendiente | Pendiente |
+| Marketing Digital Farmacéutico | Introducción al curso: cómo buscan información de salud pacientes y profesionales | Pasa | Pendiente | Pendiente |
+| Marketing Digital Farmacéutico | Calidad de la información de salud en internet y desinformación | Pasa | Pendiente | Pendiente |
+| Marketing Digital Farmacéutico | Datos de salud y privacidad: lo que exige la ley colombiana | Pasa | Pendiente | Pendiente |
+| Marketing en Droguerías y Farmacias | Introducción al curso: la droguería, el consejo y la venta en Colombia | Pasa | Pendiente | Pendiente |
+| Marketing en Droguerías y Farmacias | Cómo decide el comprador en la farmacia | Pasa | Pendiente | Pendiente |
+| Marketing en Droguerías y Farmacias | Automedicación responsable: el papel del consejo farmacéutico | Pasa | Pendiente | Pendiente |
+
+Falta escribir las unidades 2 a 4 de cada curso: 45 clases. La siguiente migración libre de esta escuela es la 256.
+
 ## Para decidir en la lectura clínica
 
 - **Todas.** Los Standards of Care 2027 de la ADA ya se publicaron. Las clases citan los de 2026 y el consenso ADA/EASD 2026: comparar metas y dosis.

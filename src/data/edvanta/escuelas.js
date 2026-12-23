@@ -156,7 +156,7 @@ export const ESCUELAS = [
     tono: 'amber',
     resumen:
       'Marketing farmacéutico, visita médica, comunicación de evidencia y contenidos educativos; formación para profesionales y servicios para empresas del sector.',
-    catalogo: null,
+    catalogo: { area: 'Marketing Farmacéutico', categorias: [] },
     programas: [],
     recorridos: [
       {
@@ -164,8 +164,8 @@ export const ESCUELAS = [
         titulo: 'Formación y servicios',
         publico: 'profesionales',
         areas: [
-          { nombre: 'Marketing farmacéutico', estado: 'en_desarrollo', to: '/escuelas/marketing-y-comunicacion-farmaceutica#formacion' },
-          { nombre: 'Visita médica', estado: 'en_desarrollo', to: '/escuelas/marketing-y-comunicacion-farmaceutica#formacion' },
+          { nombre: 'Marketing farmacéutico', estado: 'en_desarrollo', nota: 'Fundamentos, publicidad y promoción ética, marketing digital y droguerías: cursos en preparación en el aula.', to: '/escuelas/marketing-y-comunicacion-farmaceutica#formacion' },
+          { nombre: 'Visita médica', estado: 'en_desarrollo', nota: 'Visita médica y comunicación basada en evidencia: curso en preparación en el aula.', to: '/escuelas/marketing-y-comunicacion-farmaceutica#formacion' },
           { nombre: 'Comunicación de evidencia', estado: 'en_desarrollo', to: '/escuelas/marketing-y-comunicacion-farmaceutica#formacion' },
           { nombre: 'Contenidos educativos', estado: 'en_desarrollo', to: '/escuelas/marketing-y-comunicacion-farmaceutica#formacion' },
           { nombre: 'Estrategia y comunicación para empresas', estado: 'a_solicitud', to: '/empresas/marketing' },

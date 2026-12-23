@@ -22,6 +22,8 @@ import {
 import { updatePageSeo } from '../../utils/seo';
 
 const ICONOS_PROGRAMA = {
+  'visita-medica-y-comunicacion-basada-en-evidencia': Stethoscope,
+  'marketing-digital-farmaceutico': ChartLine,
   'visita-medica-y-comunicacion-de-valor': Stethoscope,
   'comunicacion-cientifica-y-evidencia': FileText,
   'contenidos-educativos-en-salud': NotebookPen,
@@ -90,8 +92,8 @@ export default function MarketingEscuela() {
 
           <Enlaces
             id="formacion"
-            titulo="Programas en desarrollo"
-            desc="Todavía no están abiertos: no hay fechas, precios ni certificados anunciados. Puedes conocer cada propuesta y dejar tu interés."
+            titulo="Cursos en preparación y programas en desarrollo"
+            desc="Los cinco primeros cursos de la escuela se están escribiendo en el aula; los demás son propuestas. Ninguno está abierto todavía: no hay fechas, precios ni certificados anunciados."
             boton={<Boton to="/cursos" tono="s">Ver cursos disponibles</Boton>}
             items={PROGRAMAS_MARKETING.map((p) => ({
               to: rutaPrograma(p.slug), icono: ICONOS_PROGRAMA[p.slug] || Megaphone, titulo: p.nombre, desc: p.resumen,

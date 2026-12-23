@@ -216,6 +216,7 @@ const ESCUELA_POR_AREA = {
   'Asuntos Regulatorios': ['Escuela de Asuntos Regulatorios', '/escuelas/asuntos-regulatorios'],
   Farmacología: ['Escuela de Salud y Farmacia Clínica', '/escuelas/salud-y-farmacia-clinica'],
   'Habilidades Blandas': ['Escuela de Habilidades Blandas', '/escuelas/habilidades-blandas'],
+  'Marketing Farmacéutico': ['Escuela de Marketing y Comunicación Farmacéutica', '/escuelas/marketing-y-comunicacion-farmaceutica'],
 };
 
 /**

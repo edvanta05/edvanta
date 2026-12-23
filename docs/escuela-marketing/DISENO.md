@@ -43,23 +43,30 @@ y 4 son intermedios y suponen el primero.
 
 ## Matriz pedagógica de la unidad 1
 
-| Curso | Clase | Concepto central | Evidencia o norma que la sostiene |
+Escrita el 23-dic-2026. La columna de fuentes dice lo que cada clase cita de
+verdad, no lo que se había planeado. Las imágenes de revista son CC BY con la
+licencia leída en el artículo; su crédito va en cada clase y en
+`imagenes.json` de cada paquete.
+
+| Curso | Clase | Concepto central | Fuentes que cita |
 |---|---|---|---|
-| Fundamentos | 1 | Asimetría de información, riesgo y regulación | Arrow 1963 en su reedición de 2004; Spurling 2010; Schwartz y Woloshin 2019 |
-| Fundamentos | 2 | Prescriptor, dispensador, pagador y usuario | Ley 100 de 1993 y estudios colombianos de prescripción y dispensación |
-| Fundamentos | 3 | Condición de venta: fórmula, venta libre y genéricos | Resolución 886 de 2004, Decreto 334 de 2022, Resolución 1896 de 2023 |
-| Promoción ética | 1 | Daños documentados de la promoción engañosa | Historia de la publicidad de medicamentos en Colombia; talidomida; opioides |
-| Promoción ética | 2 | Criterios éticos de la OMS y códigos de la industria | OMS 1988; códigos IFPMA |
-| Promoción ética | 3 | Qué se anuncia al público en Colombia | Decreto 334 de 2022 y Resolución 1896 de 2023 |
-| Visita médica | 1 | Qué es la visita y cómo cambió | Estudios sobre visita presencial y remota |
-| Visita médica | 2 | Influencia en la prescripción | Spurling 2010; revisión Cochrane de 2026 |
-| Visita médica | 3 | Lo que el médico valora | Encuestas a médicos sobre la visita |
-| Digital | 1 | Cómo se busca información de salud | Estudios de comportamiento de búsqueda |
-| Digital | 2 | Calidad y desinformación | Revisiones sobre desinformación en salud |
-| Digital | 3 | Datos de salud y privacidad | Ley 1581 de 2012 |
-| Droguerías | 1 | La droguería como establecimiento de salud y negocio | Norma colombiana del servicio farmacéutico |
-| Droguerías | 2 | Cómo decide el comprador | Estudios de comportamiento en el punto de venta |
-| Droguerías | 3 | Automedicación responsable | OMS y estudios de automedicación |
+| Fundamentos | 1 | Por qué un medicamento no se comunica como otro producto | Ley 9 de 1979; Ley 100 de 1993; Decreto 334 de 2022; Resoluciones 4320 de 2004 y 1896 de 2023; Spurling 2010; Mintzes, Cochrane 2026; Schwartz y Woloshin 2019; Lee 2024; Harben; Agudelo-González |
+| Fundamentos | 2 | Quién prescribe, quién dispensa, quién paga y quién usa | Ley 100 de 1993; Decreto 2200 de 2005; Resolución 2881 de 2018; Decreto 334 de 2022; Resolución 1896 de 2023; Vacca 2011; Lee 2024; Tsuji; Londoño Agudelo; Tulloch-Reid |
+| Fundamentos | 3 | Condición de venta: fórmula, venta libre y genéricos | Decreto 677 de 1995; Resolución 886 de 2004; Decreto 2200 de 2005; Decreto 334 de 2022; Resolución 1896 de 2023; Kaplan, Wirtz y Stephens; Vacca 2011; Maia y Liborio |
+| Promoción ética | 1 | Por qué se regula la promoción | Ley 9 de 1979, artículos 458 y 577; Decreto 334 de 2022; Resolución 1896 de 2023; OMS 1988; O'Hagan y Runefelt; Vargesson; Othman, Vitry y Roughead; Francer |
+| Promoción ética | 2 | Criterios éticos de la OMS y códigos de la industria | OMS 1988; Francer; Zetterqvist, Merlo y Mulinari; Resoluciones 2881 de 2018 y 1896 de 2023; Agudelo-González; O'Hagan y Runefelt; Leonardo Alves |
+| Promoción ética | 3 | Qué se anuncia al público en Colombia | Resolución 1896 de 2023; Decreto 2200 de 2005; Decreto 334 de 2022; OMS 1988; Francer; Agudelo-González; Philipp y Seifert |
+| Visita médica | 1 | Qué es la visita y cómo cambió | Resoluciones 1896 de 2023 y 2881 de 2018; OMS 1988; R B y Mangalasserri; Mintzes, Cochrane 2026; Lee 2024; O'Brien, revisión Cochrane de visitas educativas; Larkin |
+| Visita médica | 2 | Cómo influye en la prescripción | Spurling 2010; Brax; Mintzes, Cochrane 2026; R B y Mangalasserri; Fickweiler; Lee 2024; Larkin |
+| Visita médica | 3 | Qué valora el médico | Hailu, Workneh y Kahissay; OMS 1988; R B y Mangalasserri; Gameiro; Saito; Fickweiler |
+| Digital | 1 | Cómo buscan información pacientes y profesionales | Resolución 1896 de 2023; Arruda; Tan y Goonawardene; Lu y Schulz; Kritz; Lee, Tang, Smith y Tudor Car |
+| Digital | 2 | Calidad de la información y desinformación | Resolución 1896 de 2023; Decreto 334 de 2022; OMS, infodemia; Suarez-Lledo y Alvarez-Galvez; DISCERN de Charnock; Osman; Arruda; Mackey y Liang; Walter |
+| Digital | 3 | Datos de salud y privacidad | Ley Estatutaria 1581 de 2012; Abdelhamid, Gaia y Sanders; Tangari; Grundy 2019; Ni, Wang y Qian |
+| Droguerías | 1 | La droguería como establecimiento de salud y negocio | Decreto 2200 de 2005; Resolución 1896 de 2023; OMS 1998, el farmacéutico en el autocuidado; Vacca 2011; Aziz; Hindi, Schafheutle y Jacobs |
+| Droguerías | 2 | Cómo decide el comprador | Decreto 2200 de 2005; Resolución 1896 de 2023; OMS 1998; Pietrusiewicz; Heikkilä, Mäntyselkä y Ahonen; Aziz; Hindi |
+| Droguerías | 3 | Automedicación responsable y consejo farmacéutico | OMS 1998; OMS 2000, evaluación regulatoria de la automedicación; Resolución 886 de 2004; Decreto 2200 de 2005; Resolución 1896 de 2023; Langer; Kuang |
+
+Unidades 2 a 4: temario en `docs/temarios/`, todavía sin escribir.
 
 ## Reglas de la escuela
 
