@@ -128,6 +128,11 @@ Las clases heredadas (`btn-edvanta`, `btn-primary`, `btn-secondary`, `btn-teal`,
   - clase actual marcada en el índice.
 - `Button` del aula con la misma forma, sombra y foco del sitio. `PageHeader` lleva el filo de marca.
 - **Sin cambios de lógica:** finalización, seguimiento de video, evaluaciones e inscripción quedan como estaban.
+- **Entregas del participante (dic-2026)**: quizzes, actividades y foros usan el diseño de la clase (barra de la clase, banda lavanda y aqua, botones en píldora). Piezas en `src/aula/entregas/piezas.jsx` y estilos en `src/aula/entregas/entregas.css`, todo bajo `.ent`:
+  - «Tus entregas» (`/evaluacion`): nota o avance en un anillo, «Lo siguiente» en una tarjeta azul, filtros Por hacer / En revisión / Terminadas y cada tarjeta con su estado, su plazo y el paso que sigue;
+  - actividad: consigna a la izquierda y panel «Tu entrega» fijo a la derecha (texto, enlace o archivo en pestañas), autoguardado del borrador, confirmación antes de enviar, pasos Prepara → Envía → En revisión → Nota y, al volver con ajustes, la versión nueva con la retroalimentación a la vista. En el celular, un botón flotante lleva al panel y, ya enviada, el resultado va primero;
+  - foro: pregunta central en tarjeta azul, intervención con borrador local, respuestas en el hilo y «Tu participación» como lista;
+  - quiz: una pregunta a la vez, respuestas que se guardan solas, repaso antes de enviar y resultado pregunta por pregunta.
 
 ## Accesibilidad y movimiento
 

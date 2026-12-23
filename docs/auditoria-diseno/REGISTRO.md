@@ -139,3 +139,16 @@ En el servidor local los colores no se pueden medir con exactitud: la caché de 
 | C6 | Diseño único nuevo (`api/lib/aula/correo-diseno.js`) para los 15 correos: fondo muy claro con luces lavanda y aqua; tarjeta blanca de 28 px; panel principal con degradado violeta → azul → turquesa; tipografía Inter; botones en píldora con degradado; cupón con borde degradado coral → violeta; posdata en tarjeta clara; firma con foto | Prueba: todos los correos usan el mismo diseño | Hecho |
 | C7 | Contraste: el texto blanco va sobre la parte oscura de cada degradado (#5B53C9, #2F62D3 y #0E8691, 4,3:1 o más en textos grandes). Cada degradado tiene un color sólido de respaldo para Outlook | Revisión | Hecho |
 | C8 | Se retiró `correo-academico.js`; el estilo sigue siendo propio, sin imitar a ninguna institución | Prueba | Hecho |
+
+### Entregas del aula · 23-dic-2026
+
+**Pedido de la dueña:** llevar el diseño nuevo a las actividades, los foros y los quizzes, y que entregar sea más fácil, moderno y claro para el estudiante.
+
+| Id | Acción | Control | Estado |
+|---|---|---|---|
+| E1 | «Tus entregas», actividad, foro y quiz con el diseño de la clase (`src/aula/entregas/`) | Capturas a 390, 768 y 1280 px sin desborde | Hecho |
+| E2 | Entrega de actividades: pestañas texto / enlace / archivo, autoguardado, resumen de lo que se envía y confirmación | Revisión con datos de prueba | Hecho |
+| E3 | Una actividad devuelta con ajustes ya se puede corregir y reenviar (antes el formulario no se abría) | Revisión | Hecho |
+| E4 | Mismos servicios del API: no cambian inscripción, pagos ni cálculo de notas | Pruebas del sitio y del API | Hecho |
+| E5 | Foco visible, pestañas con flechas, `prefers-reduced-motion` y textos de estado con `role="status"` | Revisión | Hecho |
+

@@ -1,211 +1,377 @@
-import { useMemo, useState } from 'react';
+/**
+ * Un foro del curso.
+ *
+ * Arriba, la pregunta central y las de profundización en la tarjeta azul
+ * de la clase. Después, «Escribe tu intervención» (plegado hasta que se
+ * abre) y la conversación: cada intervención con sus respuestas y su
+ * botón para responder ahí mismo. Al lado, tu participación y los
+ * criterios con que se valora.
+ *
+ * Lo que se escribe se guarda en este navegador hasta publicarlo. El
+ * texto se envía como párrafos; el servidor lo limpia igual que siempre.
+ */
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { useParams } from 'react-router-dom';
-import { CornerDownRight, FileDown, MessageSquare, Send } from 'lucide-react';
+import {
+  Check, CheckCircle2, CornerDownRight, Download, Lock, MessageSquareQuote, MessagesSquare, Pin, Plus, Send,
+} from 'lucide-react';
 import { fileUrl, get, post } from '../../api';
 import { useAsync } from '../../hooks';
-import { fmtDate } from '../../labels';
-import { Badge } from '../../ui/Badge';
-import { Button } from '../../ui/Button';
 import { FileUploader } from '../../ui/FileUploader';
-import { TextArea, TextInput } from '../../ui/Form';
-import { RichText } from '../../ui/RichText';
-import { Alert, ErrorState, LoadingBlock } from '../../ui/States';
 import { useToast } from '../../ui/Toast';
-import { useCourseData } from './CursoParticipante';
-import { CursoPage } from './CursoPage';
 import RecordatorioCertificado from '../../components/RecordatorioCertificado';
+import { useCourseData } from './CursoParticipante';
+import {
+  Acciones, Aviso, Boton, Cargando, Fallo, MarcoDeEntregas, Pildora, Rubrica, Texto,
+  contar, fechaCorta, fechaYHora, iniciales, nota, plazoDe, useLateral,
+} from '../../entregas/piezas';
 
-function Rubric({ rubric }) {
-  if (!rubric?.criteria?.length) return null;
+const escapar = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+/** Texto plano a párrafos: una línea en blanco separa párrafos. */
+export const aParrafos = (texto) => texto
+  .trim()
+  .split(/\n\s*\n/)
+  .map((p) => `<p>${escapar(p.trim()).replace(/\n/g, '<br>')}</p>`)
+  .join('');
+
+/** Borrador en este navegador, para no perder lo escrito si se cierra la página. */
+function useBorrador(llave) {
+  const leer = () => {
+    try { return JSON.parse(window.localStorage.getItem(llave) || 'null') || { titulo: '', cuerpo: '' }; } catch { return { titulo: '', cuerpo: '' }; }
+  };
+  const [valor, setValor] = useState(leer);
+  useEffect(() => { setValor(leer()); }, [llave]); // eslint-disable-line react-hooks/exhaustive-deps
+  const cambiar = (v) => {
+    setValor(v);
+    try {
+      if (v.titulo || v.cuerpo) window.localStorage.setItem(llave, JSON.stringify(v));
+      else window.localStorage.removeItem(llave);
+    } catch { /* sin almacenamiento */ }
+  };
+  return [valor, cambiar];
+}
+
+function Autor({ nombre, fecha, mio }) {
   return (
-    <div className="overflow-x-auto">
-      <table className="w-full text-left text-sm">
-        <caption className="sr-only">Rúbrica del foro</caption>
-        <thead><tr className="bg-[var(--aula-surface-muted)] text-xs uppercase tracking-wide text-[var(--aula-muted)]"><th className="p-2">Criterio</th><th className="p-2">Peso</th><th className="p-2">Nivel destacado</th></tr></thead>
-        <tbody>
-          {rubric.criteria.map((c) => (
-            <tr key={c.id} className="border-t border-[var(--aula-border)]">
-              <td className="p-2 font-semibold">{c.name}</td>
-              <td className="p-2 tabular-nums">{c.weight} %</td>
-              <td className="p-2 text-[var(--aula-muted)]">{c.levels?.find((l) => l.level === 4)?.description || '—'}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
+    <>
+      <span className="e-ini" aria-hidden="true">{iniciales(nombre)}</span>
+      <span>
+        <b>{mio ? `${nombre} (tú)` : nombre}</b>
+        <small>{fechaYHora(fecha)}</small>
+      </span>
+    </>
   );
 }
 
-function Post({ post, replies, onReply, canPost }) {
+function Adjunto({ fileId }) {
+  if (!fileId) return null;
+  return <a className="e-lk" href={fileUrl(fileId, { download: true })}><Download className="i" aria-hidden="true" />Descargar el adjunto</a>;
+}
+
+function Responder({ forum, enviando, onPublicar, onCancelar, autor }) {
+  const [cuerpo, setCuerpo] = useState('');
+  const [archivo, setArchivo] = useState(null);
+  const campo = useRef(null);
+  useEffect(() => { campo.current?.focus(); }, []);
   return (
-    <article className="rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white p-4">
-      <div className="flex flex-wrap items-start justify-between gap-2">
-        <div>
-          <h3 className="font-bold">{post.title}</h3>
-          <p className="text-xs text-[var(--aula-muted)]">{post.author} · {fmtDate(post.createdAt)}{post.isMine ? ' · tu intervención' : ''}</p>
-        </div>
-        {post.isMine && <Badge tone="accent">Tuya</Badge>}
+    <form className="e-rd" onSubmit={(e) => { e.preventDefault(); if (cuerpo.trim()) onPublicar(cuerpo, archivo); }}>
+      <div className="e-cp">
+        <label htmlFor={`resp-${autor.id}`}>Tu respuesta a {autor.nombre}</label>
+        <textarea id={`resp-${autor.id}`} ref={campo} value={cuerpo} onChange={(e) => setCuerpo(e.target.value)} rows={4} maxLength={20000} placeholder="Compara, pregunta o aporta una evidencia." />
       </div>
-      <RichText html={post.bodyHtml} className="mt-2" />
-      {post.fileId && <a href={fileUrl(post.fileId, { download: true })} className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-[var(--aula-primary)] underline"><FileDown className="h-4 w-4" aria-hidden="true" /> Descargar adjunto</a>}
-      {replies.length > 0 && (
-        <div className="mt-3 flex flex-col gap-2 border-l-2 border-[var(--aula-secondary-soft)] pl-3">
-          {replies.map((r) => (
-            <div key={r.id} className="rounded-[var(--aula-radius)] bg-[var(--aula-surface-muted)] p-3">
-              <p className="text-xs text-[var(--aula-muted)]"><CornerDownRight className="mr-1 inline h-3.5 w-3.5" aria-hidden="true" />{r.author} · {fmtDate(r.createdAt)}</p>
-              <RichText html={r.bodyHtml} className="mt-1 text-sm" />
-              {r.fileId && <a href={fileUrl(r.fileId, { download: true })} className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-[var(--aula-primary)] underline"><FileDown className="h-3.5 w-3.5" aria-hidden="true" /> Adjunto</a>}
+      {forum.allowAttachments && <div className="e-fo-up"><FileUploader purpose="foro" context={{ forumId: forum.id }} value={archivo} onChange={setArchivo} label="Adjunto (opcional)" /></div>}
+      <Acciones>
+        <Boton type="submit" icono={Send} disabled={!cuerpo.trim() || enviando}>{enviando ? 'Publicando…' : 'Publicar respuesta'}</Boton>
+        <button type="button" className="e-lk" onClick={onCancelar}>Cancelar</button>
+      </Acciones>
+    </form>
+  );
+}
+
+function Hilo({ post: p, respuestas, forum, puedePublicar, abierto, onAbrir, onCerrar, onResponder, enviando }) {
+  return (
+    <article className={`e-po e-ap${p.isMine ? ' mio' : ''}`} aria-labelledby={`hilo-${p.id}`}>
+      <header>
+        <Autor nombre={p.author} fecha={p.createdAt} mio={p.isMine} />
+        <span style={{ display: 'flex', gap: 6 }}>
+          {p.isPinned && <Pildora icono={Pin}>Fijada</Pildora>}
+          {p.isLocked && <Pildora icono={Lock}>Cerrada</Pildora>}
+        </span>
+      </header>
+      <h3 id={`hilo-${p.id}`}>{p.title}</h3>
+      <Texto html={p.bodyHtml} />
+      {p.fileId && <p style={{ marginTop: 8 }}><Adjunto fileId={p.fileId} /></p>}
+
+      {respuestas.length > 0 && (
+        <div className="e-rp" aria-label={`Respuestas a ${p.author}`}>
+          {respuestas.map((r) => (
+            <div key={r.id} className={r.isMine ? 'mio' : undefined}>
+              <header><Autor nombre={r.author} fecha={r.createdAt} mio={r.isMine} /></header>
+              <Texto html={r.bodyHtml} />
+              {r.fileId && <p style={{ marginTop: 6 }}><Adjunto fileId={r.fileId} /></p>}
             </div>
           ))}
         </div>
       )}
-      {canPost && <Button size="sm" variant="ghost" className="mt-3" icon={CornerDownRight} onClick={() => onReply(post.id)}>Responder</Button>}
+
+      {abierto ? (
+        <Responder forum={forum} enviando={enviando} autor={{ id: p.id, nombre: p.isMine ? 'tu intervención' : p.author }} onPublicar={onResponder} onCancelar={onCerrar} />
+      ) : (
+        <footer>
+          <span className="e-mu">{respuestas.length ? contar(respuestas.length, 'respuesta', 'respuestas') : 'Sin respuestas todavía'}</span>
+          {puedePublicar && !p.isLocked && (
+            <button type="button" className="e-lk" onClick={onAbrir}><CornerDownRight className="i" aria-hidden="true" />Responder</button>
+          )}
+        </footer>
+      )}
     </article>
+  );
+}
+
+function TuParticipacion({ forum, state, mias, respuestasMias }) {
+  const evaluado = forum.weight && forum.gradingMethod !== 'formativa';
+  const pasos = [
+    { hecho: mias > 0, texto: 'Publica tu intervención', detalle: mias ? contar(mias, 'intervención publicada', 'intervenciones publicadas') : 'Responde la pregunta central con tu postura y un argumento.' },
+    { hecho: respuestasMias > 0, texto: 'Responde a tus compañeros', detalle: respuestasMias ? `Llevas ${contar(respuestasMias, 'respuesta', 'respuestas')}.` : 'Compara, pregunta o aporta una evidencia.' },
+    evaluado && { hecho: state.graded, texto: 'Valoración del docente', detalle: state.graded ? `Nota ${nota(state.score)}/100` : 'Llega después de que participes.' },
+  ].filter(Boolean);
+  return (
+    <section className="e-cd e-tu" aria-labelledby="t-tu">
+      <div className="e-ca">
+        <h2 id="t-tu" style={{ fontSize: 21 }}>Tu participación</h2>
+        <Pildora tono={state.graded ? 'ok' : state.participated ? 'rv' : ''}>{state.graded ? 'Valorada' : state.participated ? (evaluado ? 'Por valorar' : 'Participaste') : 'Sin participar'}</Pildora>
+      </div>
+      <ul>
+        {pasos.map((p) => (
+          <li key={p.texto} className={p.hecho ? 'ok' : undefined}>
+            <i aria-hidden="true"><Check className="i" /></i>
+            <span>{p.texto}<small>{p.detalle}</small>{p.hecho && <span className="e-sr"> (hecho)</span>}</span>
+          </li>
+        ))}
+      </ul>
+      {state.feedback && (
+        <Aviso tono="ok" icono={MessageSquareQuote} titulo="Lo que dice tu docente"><p style={{ whiteSpace: 'pre-wrap' }}>{state.feedback}</p></Aviso>
+      )}
+    </section>
   );
 }
 
 export default function ForoCurso() {
   const { forumId } = useParams();
-  const { courseId, rutas, reload } = useCourseData();
+  const { data, courseId, rutas, reload } = useCourseData();
   const toast = useToast();
   const detail = useAsync(({ signal }) => get(`/me/courses/${courseId}/forums/${forumId}`, { signal }), [courseId, forumId]);
-  const [title, setTitle] = useState('');
-  const [body, setBody] = useState('');
-  const [file, setFile] = useState(null);
-  const [replyTo, setReplyTo] = useState(null);
-  const [replyBody, setReplyBody] = useState('');
-  const [replyFile, setReplyFile] = useState(null);
-  const [busy, setBusy] = useState(false);
+  const [borrador, setBorrador] = useBorrador(`edvanta-foro-${courseId}-${forumId}`);
+  const [archivo, setArchivo] = useState(null);
+  const [escribiendo, setEscribiendo] = useState(false);
+  const [respondiendoA, setRespondiendoA] = useState(null);
+  const [enviando, setEnviando] = useState(false);
   const [error, setError] = useState(null);
+  const titulo = useRef(null);
+
   const forum = detail.data?.forum;
+  const lateral = useLateral(Boolean(forum));
+  const state = detail.data?.state;
+  const posts = useMemo(() => detail.data?.posts || [], [detail.data]);
+  const raices = useMemo(() => posts.filter((p) => !p.threadId), [posts]);
+  const respuestasDe = (id) => posts.filter((p) => p.threadId === id);
+  const mias = raices.filter((p) => p.isMine).length;
+  const respuestasMias = posts.filter((p) => p.threadId && p.isMine).length;
+  const puedePublicar = Boolean(detail.data?.canPost);
+  const unidad = useMemo(() => {
+    const i = (data.snapshot?.modules || []).findIndex((m) => (m.resources || []).some((r) => r.type === 'forum' && String(r.id) === String(forumId)));
+    return i >= 0 ? i + 1 : null;
+  }, [data.snapshot, forumId]);
 
-  const roots = useMemo(() => (detail.data?.posts || []).filter((p) => !p.threadId), [detail.data]);
-  const repliesOf = (id) => (detail.data?.posts || []).filter((p) => p.threadId === id);
+  // Si había algo escrito, el redactor se abre con eso.
+  useEffect(() => { if (borrador.titulo || borrador.cuerpo) setEscribiendo(true); }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (escribiendo) titulo.current?.focus({ preventScroll: true }); }, [escribiendo]);
 
-  const publish = async (e) => {
+  const publicar = async (e) => {
     e.preventDefault();
-    setBusy(true);
+    if (!borrador.titulo.trim() || !borrador.cuerpo.trim()) return;
+    setEnviando(true);
     setError(null);
     try {
       await post(`/me/courses/${courseId}/forums/${forumId}/posts`, {
-        title, bodyHtml: body, fileId: file?.id || null,
+        title: borrador.titulo.trim(), bodyHtml: aParrafos(borrador.cuerpo), fileId: archivo?.id || null,
       });
-      setTitle('');
-      setBody('');
-      setFile(null);
+      setBorrador({ titulo: '', cuerpo: '' });
+      setArchivo(null);
+      setEscribiendo(false);
       await detail.reload();
-      await reload();
-      toast.success('Intervención publicada.');
+      reload();
+      toast.success('Tu intervención quedó publicada.');
     } catch (err) {
       setError(err);
     } finally {
-      setBusy(false);
+      setEnviando(false);
     }
   };
 
-  const reply = async (e) => {
-    e.preventDefault();
-    if (!replyTo) return;
-    setBusy(true);
+  const responder = async (cuerpo, adjunto) => {
+    if (!respondiendoA) return;
+    setEnviando(true);
     setError(null);
     try {
-      await post(`/me/courses/${courseId}/forums/${forumId}/posts/${replyTo}/replies`, {
-        bodyHtml: replyBody, fileId: replyFile?.id || null,
+      await post(`/me/courses/${courseId}/forums/${forumId}/posts/${respondiendoA}/replies`, {
+        bodyHtml: aParrafos(cuerpo), fileId: adjunto?.id || null,
       });
-      setReplyTo(null);
-      setReplyBody('');
-      setReplyFile(null);
+      setRespondiendoA(null);
       await detail.reload();
-      await reload();
-      toast.success('Respuesta publicada.');
+      reload();
+      toast.success('Tu respuesta quedó publicada.');
     } catch (err) {
       setError(err);
     } finally {
-      setBusy(false);
+      setEnviando(false);
     }
   };
 
+  const cierre = forum ? plazoDe(forum.isOpen ? forum.closesAt : null) : null;
+  const evaluado = forum && forum.weight && forum.gradingMethod !== 'formativa';
+
   return (
-    <CursoPage
-      title={forum?.title || 'Foro'}
-      subtitle={forum ? `Peso ${forum.weight ?? '—'} % · ${forum.isClosed ? 'Foro cerrado' : 'Participación abierta'}` : 'Cargando el foro…'}
-      backTo={rutas.evaluacion}
-      backLabel="Volver a la evaluación"
-      actions={<Button variant="secondary" to={rutas.base}>Volver al curso</Button>}
+    <MarcoDeEntregas
+      data={data}
+      rutas={rutas}
+      courseId={courseId}
+      volver={{ to: rutas.evaluacion, label: 'Tus entregas' }}
+      sobre={`Foro${unidad ? `, unidad ${unidad}` : ''}`}
+      iconoSobre={MessagesSquare}
+      titulo={forum?.title || 'Foro'}
+      bajada={forum?.purpose || null}
+      datos={forum ? [
+        evaluado ? `${nota(forum.weight)} % de la nota` : 'Formativo',
+        contar(posts.length, 'mensaje', 'mensajes'),
+        forum.isOpen ? (cierre ? `Cierra: ${cierre.corto.replace(/^Vence /, '')}` : 'Abierto') : 'Cerrado a respuestas',
+      ] : []}
+      lado={state && <Pildora tono={state.graded || state.participated ? 'ok' : 'bl'} icono={state.graded || state.participated ? CheckCircle2 : undefined}>{state.graded ? `Valorado, ${nota(state.score)}/100` : state.participated ? 'Ya participaste' : 'Sin participar'}</Pildora>}
     >
-      {detail.loading && !detail.data && <LoadingBlock rows={5} label="Cargando el foro" />}
-      {detail.error && !detail.data && <ErrorState error={detail.error} onRetry={detail.reload} />}
-      {error && (error.code === 'curso_de_pago'
-        ? <RecordatorioCertificado fijo courseId={courseId} titulo="Participar en este foro es parte del curso completo" />
-        : <Alert tone="danger" className="mb-4">{error.message}</Alert>)}
-      {detail.data && (
-        <div className="flex flex-col gap-5">
-          <section className="rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white p-5">
-            <div className="flex flex-wrap items-center gap-2">
-              <Badge tone={detail.data.state.graded ? 'success' : detail.data.state.participated ? 'warning' : 'neutral'}>
-                {detail.data.state.graded ? `Nota ${Number(detail.data.state.score).toFixed(1)}/100` : detail.data.state.participated ? 'Participaste · pendiente de valoración' : 'Sin participación'}
-              </Badge>
-              {!forum.isOpen && <Badge tone="neutral">Cerrado a respuestas</Badge>}
-              {forum.gradingMethod !== 'formativa' && forum.weight !== null && <span className="text-xs text-[var(--aula-muted)]">Peso {forum.weight} %</span>}
-            </div>
-            {forum.purpose && <p className="mt-3 text-sm font-semibold">{forum.purpose}</p>}
-            <RichText html={forum.description} className="mt-3" />
-            {forum.centralQuestion && (
-              <p className="mt-4 rounded-[var(--aula-radius)] bg-[var(--aula-surface-muted)] px-3 py-2 text-sm"><strong>Pregunta central:</strong> {forum.centralQuestion}</p>
-            )}
-            {forum.guidingQuestions?.length > 0 && (
-              <div className="mt-4">
-                <h2 className="text-sm font-bold">Preguntas de profundización</h2>
-                <ul className="mt-2 list-disc space-y-1 pl-5 text-sm">{forum.guidingQuestions.map((q, index) => <li key={index}>{q}</li>)}</ul>
-              </div>
-            )}
-            {forum.participationHtml && <RichText html={forum.participationHtml} className="mt-4" />}
-            {forum.rulesHtml && <RichText html={forum.rulesHtml} className="mt-4" />}
-            {forum.noParticipantsAlternative && <Alert tone="info" className="mt-4" title="Alternativa pedagógica">{forum.noParticipantsAlternative}</Alert>}
-            {forum.opensAt && <p className="mt-3 text-xs text-[var(--aula-muted)]">Abre: {fmtDate(forum.opensAt)}{forum.closesAt ? ` · Cierra: ${fmtDate(forum.closesAt)}` : ''}</p>}
-            {detail.data.state.feedback && <p className="mt-3 rounded-[var(--aula-radius)] bg-[var(--aula-surface-muted)] px-3 py-2 text-sm"><strong>Retroalimentación docente:</strong> {detail.data.state.feedback}</p>}
-          </section>
+      {detail.loading && !detail.data && <Cargando texto="Cargando el foro…" />}
+      {detail.error && !detail.data && <Fallo error={detail.error} onReintentar={detail.reload} />}
 
-          <section className="rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white p-5">
-            <h2 className="text-lg font-bold">Criterios de valoración</h2>
-            <div className="mt-2"><Rubric rubric={forum.rubric} /></div>
-          </section>
+      {forum && state && (
+        <div className="e-g2">
+          <div className="e-st">
+            {(forum.centralQuestion || forum.guidingQuestions?.length > 0) && (
+              <section className="e-pc" aria-label="Preguntas del foro">
+                {forum.centralQuestion && <><small>La pregunta central</small><p>{forum.centralQuestion}</p></>}
+                {forum.guidingQuestions?.length > 0 && (
+                  <>
+                    {forum.centralQuestion && <small style={{ display: 'block', marginTop: 22 }}>Para profundizar</small>}
+                    <ul>{forum.guidingQuestions.map((q, i) => <li key={i}><b aria-hidden="true">{i + 1}</b><span>{q}</span></li>)}</ul>
+                  </>
+                )}
+              </section>
+            )}
 
-          <section aria-labelledby="foro-intervenciones">
-            <h2 id="foro-intervenciones" className="mb-3 flex items-center gap-2 text-lg font-bold"><MessageSquare className="h-5 w-5 text-[var(--aula-secondary)]" aria-hidden="true" />Intervenciones ({detail.data.posts.length})</h2>
-            {roots.length === 0 ? (
-              <p className="rounded-[var(--aula-radius-lg)] border border-dashed border-[var(--aula-border-strong)] p-5 text-sm text-[var(--aula-muted)]">Todavía no hay intervenciones. Si el foro está abierto, puedes iniciar la conversación.</p>
+            {(forum.description || forum.participationHtml || forum.rulesHtml) && (
+              <section className="e-cd" aria-labelledby="t-sobre">
+                <h2 id="t-sobre">Sobre este foro</h2>
+                <Texto html={forum.description} className="e-mt" />
+                {(forum.participationHtml || forum.rulesHtml) && (
+                  <details style={{ marginTop: 16 }}>
+                    <summary className="e-lk" style={{ cursor: 'pointer' }}>Cómo participar y normas</summary>
+                    <Texto html={forum.participationHtml} className="e-mt" />
+                    <Texto html={forum.rulesHtml} className="e-mt" />
+                  </details>
+                )}
+              </section>
+            )}
+
+            {forum.noParticipantsAlternative && raices.filter((p) => !p.isMine).length === 0 && (
+              <Aviso titulo="Si todavía no hay compañeros"><p>{forum.noParticipantsAlternative}</p></Aviso>
+            )}
+
+            {error && (error.code === 'curso_de_pago'
+              ? <RecordatorioCertificado fijo courseId={courseId} titulo="Participar en este foro es parte del curso completo" />
+              : <Aviso tono="ml" titulo="No se pudo publicar" rol="alert"><p>{error.message}</p></Aviso>)}
+
+            {puedePublicar ? (
+              <section className={`e-cm${escribiendo ? ' ab' : ''}`} aria-labelledby="t-escribe">
+                {!escribiendo ? (
+                  <button type="button" className="e-ab" onClick={() => setEscribiendo(true)} aria-expanded="false">
+                    <i aria-hidden="true"><Plus className="i" /></i>
+                    <span>
+                      <b id="t-escribe">{mias ? 'Escribe otra intervención' : 'Escribe tu intervención'}</b>
+                      <small>Tu postura, un argumento y cómo se aplica al caso.</small>
+                    </span>
+                  </button>
+                ) : (
+                  <form onSubmit={publicar}>
+                    <h2 id="t-escribe" style={{ fontSize: 21, marginBottom: 16 }}>Tu intervención</h2>
+                    <div className="e-cp">
+                      <label htmlFor="foro-titulo">Título</label>
+                      <input id="foro-titulo" ref={titulo} type="text" value={borrador.titulo} onChange={(e) => setBorrador({ ...borrador, titulo: e.target.value })} maxLength={200} required placeholder="Una frase con tu idea principal" />
+                    </div>
+                    <div className="e-cp">
+                      <label htmlFor="foro-cuerpo">Lo que quieres decir</label>
+                      <textarea id="foro-cuerpo" value={borrador.cuerpo} onChange={(e) => setBorrador({ ...borrador, cuerpo: e.target.value })} rows={8} maxLength={20000} required placeholder="Da tu postura, sostenla con un argumento o una evidencia y llévala al caso. Deja una línea en blanco entre párrafos." />
+                      <div className="e-cn2"><span>Se guarda en este navegador mientras escribes.</span><span>{borrador.cuerpo.trim() ? contar(borrador.cuerpo.trim().split(/\s+/).length, 'palabra', 'palabras') : ''}</span></div>
+                    </div>
+                    {forum.allowAttachments && <div className="e-fo-up"><FileUploader purpose="foro" context={{ forumId: forum.id }} value={archivo} onChange={setArchivo} label="Adjunto (opcional)" /></div>}
+                    <Acciones className="e-fo-up">
+                      <Boton type="submit" icono={Send} disabled={!borrador.titulo.trim() || !borrador.cuerpo.trim() || enviando}>{enviando && !respondiendoA ? 'Publicando…' : 'Publicar'}</Boton>
+                      <button type="button" className="e-lk" onClick={() => setEscribiendo(false)}>Dejarlo para después</button>
+                    </Acciones>
+                  </form>
+                )}
+              </section>
             ) : (
-              <div className="flex flex-col gap-3">
-                {roots.map((p) => <Post key={p.id} post={p} replies={repliesOf(p.id)} canPost={detail.data.canPost} onReply={setReplyTo} />)}
-              </div>
+              <Aviso icono={Lock} titulo="No puedes publicar ahora">
+                <p>{detail.data.isMuted ? 'Un administrador limitó tu participación en este foro.' : forum.closedMessage || 'Este foro está cerrado. Puedes leer la conversación.'}</p>
+              </Aviso>
             )}
-          </section>
 
-          {detail.data.canPost ? (
-            <>
-              {replyTo && (
-                <form onSubmit={reply} className="rounded-[var(--aula-radius-lg)] border border-[var(--aula-secondary)] bg-white p-5">
-                  <h2 className="text-lg font-bold">Responder</h2>
-                  <TextArea label="Tu respuesta" value={replyBody} onChange={(e) => setReplyBody(e.target.value)} rows={5} className="mt-3" required />
-                  {forum.allowAttachments && <div className="mt-3"><FileUploader purpose="foro" context={{ forumId: forum.id }} value={replyFile} onChange={setReplyFile} label="Adjunto (opcional)" /></div>}
-                  <div className="mt-3 flex gap-2"><Button type="submit" icon={Send} loading={busy} disabled={!replyBody.trim()}>Publicar respuesta</Button><Button variant="ghost" onClick={() => setReplyTo(null)}>Cancelar</Button></div>
-                </form>
+            <section aria-labelledby="t-conversacion">
+              <h2 id="t-conversacion" style={{ fontSize: 23, marginBottom: 14 }}>
+                La conversación <span className="e-mu" style={{ fontFamily: 'Inter, sans-serif', fontWeight: 500, letterSpacing: 0 }}>{contar(raices.length, 'intervención', 'intervenciones')}</span>
+              </h2>
+              {raices.length === 0 ? (
+                <div className="e-vc">
+                  <b>Todavía no hay intervenciones</b>
+                  <p>{puedePublicar ? 'Abre la conversación: tu intervención será la primera.' : 'Cuando alguien participe, aparece aquí.'}</p>
+                </div>
+              ) : (
+                <div className="e-hl">
+                  {raices.map((p) => (
+                    <Hilo
+                      key={p.id}
+                      post={p}
+                      respuestas={respuestasDe(p.id)}
+                      forum={forum}
+                      puedePublicar={puedePublicar}
+                      abierto={respondiendoA === p.id}
+                      onAbrir={() => setRespondiendoA(p.id)}
+                      onCerrar={() => setRespondiendoA(null)}
+                      onResponder={responder}
+                      enviando={enviando}
+                    />
+                  ))}
+                </div>
               )}
-              <form onSubmit={publish} className="rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white p-5">
-                <h2 className="text-lg font-bold">Publicar una intervención</h2>
-                <p className="mt-1 text-sm text-[var(--aula-muted)]">Incluye una postura, un argumento y una aplicación al caso. Después responde a dos compañeros con una comparación, una pregunta o una evidencia.</p>
-                <TextInput label="Título" value={title} onChange={(e) => setTitle(e.target.value)} className="mt-3" required maxLength={200} />
-                <TextArea label="Tu intervención" value={body} onChange={(e) => setBody(e.target.value)} rows={7} className="mt-3" required />
-                {forum.allowAttachments && <div className="mt-3"><FileUploader purpose="foro" context={{ forumId: forum.id }} value={file} onChange={setFile} label="Adjunto (opcional)" /></div>}
-                <div className="mt-3"><Button type="submit" icon={Send} loading={busy} disabled={!title.trim() || !body.trim()}>Publicar intervención</Button></div>
-              </form>
-            </>
-          ) : (
-            <Alert tone="info" title="No puedes publicar ahora">{detail.data.isMuted ? 'Un administrador limitó tu participación en este foro.' : forum.closedMessage || 'Este foro está cerrado. Puedes leer las intervenciones existentes.'}</Alert>
-          )}
+            </section>
+          </div>
+
+          <div className="e-lt" ref={lateral}>
+            <div className="e-st">
+              <TuParticipacion forum={forum} state={state} mias={mias} respuestasMias={respuestasMias} />
+              {forum.rubric?.criteria?.length > 0 && (
+                <section className="e-cd" aria-labelledby="t-criterios">
+                  <h2 id="t-criterios" style={{ fontSize: 21 }}>Cómo se valora</h2>
+                  <p>Tu docente valora tu participación con estos criterios.</p>
+                  <Rubrica rubrica={forum.rubric} />
+                </section>
+              )}
+              {forum.opensAt && (
+                <p className="e-mu" style={{ fontSize: 14 }}>Abrió el {fechaCorta(forum.opensAt)}.{forum.closesAt ? ` Cierra el ${fechaYHora(forum.closesAt)}` : ''}</p>
+              )}
+            </div>
+          </div>
         </div>
       )}
-    </CursoPage>
+    </MarcoDeEntregas>
   );
 }

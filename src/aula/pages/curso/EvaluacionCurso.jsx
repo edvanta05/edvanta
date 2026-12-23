@@ -1,228 +1,307 @@
-import { useMemo } from 'react';
+/**
+ * «Tus entregas»: los quizzes, las actividades y los foros del curso en un
+ * solo lugar, ordenados por lo que hay que hacer. Cada tarjeta dice en qué
+ * va y cuál es el siguiente paso; arriba, la nota y el avance.
+ *
+ * La lógica es la de siempre (GET /me/courses/:id/pedagogy); aquí solo se
+ * ordena y se dice en palabras.
+ */
+import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight, BookOpenCheck, CheckCircle2, ClipboardCheck, Clock3, FileText, MessageSquare, Target,
+  CalendarClock, CheckCircle2, ChevronDown, ClipboardCheck, FileText, Layers, MessagesSquare, PartyPopper, Scale,
 } from 'lucide-react';
 import { get } from '../../api';
 import { useAsync } from '../../hooks';
-import { Badge } from '../../ui/Badge';
-import { Button } from '../../ui/Button';
-import { Card, ProgressBar } from '../../ui/Page';
-import { Alert, EmptyState, ErrorState, LoadingBlock } from '../../ui/States';
 import { useCourseData } from './CursoParticipante';
-import { CursoPage } from './CursoPage';
+import {
+  Acciones, Anillo, Aviso, Barra, Boton, Cargando, Fallo, MarcoDeEntregas, Pildora, contar, fechaCorta, nota, plazoDe,
+} from '../../entregas/piezas';
 
-const STATE = {
-  pendiente: { label: 'Pendiente', tone: 'neutral' },
-  en_curso: { label: 'En curso', tone: 'info' },
-  aprobado: { label: 'Aprobado', tone: 'success' },
-  finalizado: { label: 'Finalizado', tone: 'warning' },
-  borrador: { label: 'Borrador', tone: 'neutral' },
-  pendiente_revision: { label: 'Pendiente de revisión', tone: 'warning' },
-  calificado: { label: 'Calificado', tone: 'success' },
-  sin_entregar: { label: 'Sin entregar', tone: 'neutral' },
+const ICONO = { quiz: ClipboardCheck, actividad: FileText, foro: MessagesSquare };
+const TIPO = { quiz: 'Quiz', actividad: 'Actividad', foro: 'Foro' };
+const GRUPOS = [
+  ['hacer', 'Por hacer'],
+  ['revision', 'En revisión'],
+  ['listo', 'Terminadas'],
+];
+const ESTADO_COMPONENTE = {
+  pendiente: 'Pendiente', en_curso: 'En curso', aprobado: 'Aprobado', finalizado: 'Finalizado',
+  borrador: 'Borrador', pendiente_revision: 'En revisión', calificado: 'Calificado', sin_entregar: 'Sin entregar',
 };
 
-function Estado({ status }) {
-  const s = STATE[status] || { label: status, tone: 'neutral' };
-  return <Badge tone={s.tone}>{s.label}</Badge>;
+const pesoDe = (w) => (w ? `${nota(w)} % de la nota` : 'Formativo, no suma a la nota');
+
+function delQuiz(a) {
+  const base = { tipo: 'quiz', id: a.id, titulo: a.title, peso: a.weight, prioridad: 2 };
+  if (a.openAttemptId) {
+    return { ...base, grupo: 'hacer', prioridad: 0, tono: 'nv', estado: 'Intento en curso', siguiente: 'Tus respuestas están guardadas. Retómalo donde lo dejaste.', accion: 'Continuar el quiz' };
+  }
+  if (a.passed) {
+    return { ...base, grupo: 'listo', tono: 'ok', estado: `Aprobado, ${nota(a.bestScore)}/100`, siguiente: a.canStart ? `Puedes subir tu nota: te ${a.remaining === 1 ? 'queda 1 intento' : `quedan ${a.remaining} intentos`}.` : null, accion: 'Ver resultado' };
+  }
+  if (a.used && a.canStart) {
+    return { ...base, grupo: 'hacer', prioridad: 1, tono: 'rv', estado: `Mejor nota ${nota(a.bestScore)}/100`, siguiente: `Apruebas con ${a.passingScore}. Te ${a.remaining === 1 ? 'queda 1 intento' : `quedan ${a.remaining} intentos`}.`, accion: 'Intentar de nuevo' };
+  }
+  if (a.used) {
+    return { ...base, grupo: 'listo', tono: 'ml', estado: 'No aprobado', siguiente: `Usaste ${contar(a.maxAttempts, 'intento', 'intentos')}. Si necesitas otro, escríbele a tu docente.`, accion: 'Ver resultado' };
+  }
+  return { ...base, grupo: 'hacer', tono: '', estado: 'Sin empezar', siguiente: `${contar(a.maxAttempts, 'intento', 'intentos')}. Apruebas con ${a.passingScore}/100.`, accion: 'Empezar el quiz' };
 }
 
-function Peso({ value }) {
-  if (value === null || value === undefined) return null;
-  return <span className="text-xs font-semibold text-[var(--aula-muted)]">{value} % del curso</span>;
+function deLaActividad({ activity: a, state: s, submission }) {
+  const base = { tipo: 'actividad', id: a.id, titulo: a.title, peso: a.weight, prioridad: 2, vence: a.dueAt };
+  if (s.rawStatus === 'requiere_ajustes') {
+    return { ...base, grupo: 'hacer', prioridad: 0, tono: 'rv', estado: 'Devuelta con ajustes', siguiente: 'Tu docente te pidió ajustes. Corrige y envía una nueva versión.', accion: 'Corregir y reenviar' };
+  }
+  if (s.graded) {
+    const aprobada = s.rawStatus === 'aprobada';
+    return { ...base, grupo: 'listo', vence: null, tono: aprobada ? 'ok' : 'ml', estado: `${aprobada ? 'Aprobada' : 'No aprobada'}, ${nota(s.score100)}/100`, siguiente: submission?.feedback ? 'Tu docente dejó una retroalimentación.' : null, accion: 'Ver la revisión' };
+  }
+  if (s.submitted) {
+    const enviada = submission?.lastRevision?.submitted_at;
+    return { ...base, grupo: 'revision', vence: null, tono: 'rv', estado: 'En revisión', siguiente: `${enviada ? `Enviada el ${fechaCorta(enviada)}. ` : ''}La nota aparece aquí cuando tu docente la publique.`, accion: 'Ver mi entrega' };
+  }
+  if (s.draft) {
+    return { ...base, grupo: 'hacer', prioridad: 1, tono: '', estado: 'Borrador guardado', siguiente: 'Retoma tu entrega donde la dejaste.', accion: 'Seguir con mi entrega' };
+  }
+  return { ...base, grupo: 'hacer', tono: '', estado: 'Sin entregar', siguiente: null, accion: 'Preparar mi entrega' };
 }
 
-function GradeCard({ grade, enrollment }) {
-  if (!grade) return null;
-  const components = grade.components || [];
-  const pending = grade.pending || [];
-  const final = grade.finalScore === null || grade.finalScore === undefined ? null : Number(grade.finalScore);
+function delForo(f) {
+  const base = { tipo: 'foro', id: f.id, titulo: f.title, peso: f.weight, prioridad: 2 };
+  const formativo = !f.weight || f.gradingMethod === 'formativa';
+  if (f.graded) {
+    return { ...base, grupo: 'listo', tono: 'ok', estado: `Valorado, ${nota(f.score)}/100`, siguiente: f.feedback ? 'Tu docente dejó una retroalimentación.' : null, accion: 'Abrir el foro' };
+  }
+  if (f.participated) {
+    const mas = f.isOpen ? ' Puedes seguir respondiendo a tus compañeros.' : '';
+    return formativo
+      ? { ...base, grupo: 'listo', tono: 'ok', estado: contar(f.posts, 'intervención', 'intervenciones'), siguiente: mas.trim() || null, accion: 'Abrir el foro' }
+      : { ...base, grupo: 'revision', tono: 'rv', estado: 'Por valorar', siguiente: `${contar(f.posts, 'intervención', 'intervenciones')}.${mas}`, accion: 'Abrir el foro' };
+  }
+  if (!f.isOpen) {
+    return { ...base, grupo: 'listo', tono: '', estado: 'Cerrado', siguiente: f.closedMessage || 'Puedes leer las intervenciones.', accion: 'Leer el foro' };
+  }
+  return { ...base, grupo: 'hacer', tono: '', estado: 'Sin participar', siguiente: f.centralQuestion || null, accion: 'Participar', vence: f.closesAt };
+}
+
+const RUTA = { quiz: 'evaluacionQuiz', actividad: 'evaluacionActividad', foro: 'evaluacionForo' };
+const TIPO_EN_UNIDAD = { quiz: 'quiz', actividad: 'activity', foro: 'forum' };
+
+function Tarjeta({ item, ruta, unidad }) {
+  const Icono = ICONO[item.tipo];
+  const plazo = item.grupo === 'hacer' ? plazoDe(item.vence) : null;
   return (
-    <Card title="Tu nota" description={
-      grade.configured
-        ? `Aprobación con ${grade.passingScore}/100. ${grade.provisional ? 'La nota es provisional mientras haya componentes pendientes.' : 'Todos los componentes están calificados.'}`
-        : 'Este curso todavía no tiene una política de nota nueva; se conserva el avance por clases.'
-    }>
-      <div className="grid gap-5 sm:grid-cols-[180px_1fr] sm:items-center">
-        <div className="rounded-[var(--aula-radius-lg)] bg-[var(--aula-surface-muted)] p-5 text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.12em] text-[var(--aula-muted)]">{grade.provisional ? 'Nota provisional' : 'Nota final'}</p>
-          <p className={`mt-1 text-4xl font-extrabold tabular-nums ${grade.approved ? 'text-[var(--aula-success)]' : 'text-[var(--aula-primary)]'}`}>
-            {final === null ? '—' : final.toFixed(1)}
-          </p>
-          <p className="mt-1 text-xs text-[var(--aula-muted)]">sobre 100</p>
-          {final === null && grade.accumulatedScore !== null && grade.accumulatedScore !== undefined && (
-            <p className="mt-1 text-xs text-[var(--aula-muted)]">Acumulado parcial: {Number(grade.accumulatedScore).toFixed(1)}</p>
-          )}
-          {grade.configured && !grade.provisional && (
-            <p className={`mt-2 text-sm font-bold ${grade.approved ? 'text-[var(--aula-success)]' : 'text-[var(--aula-danger)]'}`}>
-              {grade.approved ? 'Aprobado' : 'No aprobado'}
-            </p>
-          )}
+    <li className="e-it e-ap">
+      <span className={`e-ic ${item.tipo}`} aria-hidden="true"><Icono className="i" /></span>
+      <div>
+        <h3><Link to={ruta}>{item.titulo}</Link></h3>
+        <div className="e-mt2">
+          <Pildora tono={item.tono}>{item.estado}</Pildora>
+          <span>{TIPO[item.tipo]}{unidad ? `, unidad ${unidad}` : ''}</span>
+          <span><Scale className="i" aria-hidden="true" />{pesoDe(item.peso)}</span>
+          {plazo && <span style={plazo.tono === 'ml' ? { color: 'var(--e-ml)', fontWeight: 600 } : undefined}><CalendarClock className="i" aria-hidden="true" />{plazo.corto}</span>}
         </div>
-        <div className="flex flex-col gap-3">
-          <div className="grid gap-3 sm:grid-cols-3">
-            <div>
-              <p className="text-xs font-semibold text-[var(--aula-muted)]">Clases</p>
-              <p className="font-bold">{enrollment.lessons.done}/{enrollment.lessons.required}</p>
-              <ProgressBar value={enrollment.lessons.pct || 0} label="Avance de clases" size="sm" />
-            </div>
-            <div>
-              <p className="text-xs font-semibold text-[var(--aula-muted)]">Quizzes enviados</p>
-              <p className="font-bold">{enrollment.assessments.submitted}/{enrollment.assessments.required}</p>
-              <ProgressBar value={enrollment.assessments.pct || 0} label="Avance de quizzes" size="sm" />
-            </div>
-            <div>
-              <p className="text-xs font-semibold text-[var(--aula-muted)]">Actividades enviadas</p>
-              <p className="font-bold">{enrollment.activities.submitted}/{enrollment.activities.required}</p>
-              <ProgressBar value={enrollment.activities.pct || 0} label="Avance de actividades" size="sm" />
-            </div>
-          </div>
-          {components.length > 0 && (
-            <div className="overflow-x-auto">
-              <table className="w-full text-left text-sm">
-                <caption className="sr-only">Componentes de la nota</caption>
-                <thead><tr className="text-xs uppercase tracking-wide text-[var(--aula-muted)]"><th className="py-1 pr-3">Componente</th><th className="py-1 pr-3">Peso</th><th className="py-1 pr-3">Nota</th><th className="py-1">Estado</th></tr></thead>
-                <tbody>
-                  {components.map((c) => (
-                    <tr key={`${c.type}-${c.id}`} className="border-t border-[var(--aula-border)]">
-                      <td className="py-1.5 pr-3">{c.title}</td>
-                      <td className="py-1.5 pr-3 tabular-nums">{c.weight} %</td>
-                      <td className="py-1.5 pr-3 tabular-nums">{c.score === null ? '—' : Number(c.score).toFixed(1)}</td>
-                      <td className="py-1.5"><Estado status={c.status} /></td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          )}
-          {pending.length > 0 && (
-            <p className="text-xs leading-relaxed text-[var(--aula-warning)]">
-              Falta calificar: {pending.map((p) => p.title).join(', ')}. La nota no se renormaliza: los pesos pendientes siguen contando.
-            </p>
-          )}
+        {item.siguiente && <p className="e-nx">{item.siguiente}</p>}
+      </div>
+      <Acciones><Boton to={ruta} tipo={item.grupo === 'hacer' ? 'p' : 's'} aria-label={`${item.accion}: ${item.titulo}`}>{item.accion}</Boton></Acciones>
+    </li>
+  );
+}
+
+function Resumen({ grade, enrollment, siguiente, rutaDe, enRevision }) {
+  const final = grade?.finalScore ?? null;
+  const parcial = grade?.accumulatedScore ?? null;
+  const conNota = Boolean(grade?.configured);
+  const valor = conNota ? (final ?? parcial) : enrollment.progressPct;
+  const filas = [
+    { nombre: 'Clases', hechas: enrollment.lessons?.done || 0, total: enrollment.lessons?.required || 0, pct: enrollment.lessons?.pct },
+    { nombre: 'Quizzes enviados', hechas: enrollment.assessments?.submitted || 0, total: enrollment.assessments?.required || 0, pct: enrollment.assessments?.pct },
+    { nombre: 'Actividades enviadas', hechas: enrollment.activities?.submitted || 0, total: enrollment.activities?.required || 0, pct: enrollment.activities?.pct },
+  ].filter((f) => f.total > 0);
+
+  return (
+    <section className="e-cd e-rs" aria-label="Tu nota y tu avance">
+      <div className="e-rs-n">
+        <Anillo
+          valor={valor}
+          tono={conNota && grade.approved ? '' : 'nv'}
+          etiqueta={conNota ? `Nota ${valor === null ? 'sin calcular' : `${nota(valor)} de 100`}` : `Avance ${nota(valor)} %`}
+        >
+          <b>{valor === null || valor === undefined ? '—' : nota(valor)}</b>
+          <small>{conNota ? 'de 100' : '% de avance'}</small>
+        </Anillo>
+        <div>
+          <h2>{!conNota ? 'Tu avance' : grade.provisional ? 'Nota provisional' : grade.approved ? 'Aprobaste el curso' : 'Nota final'}</h2>
+          <p>
+            {!conNota
+              ? 'Este curso se aprueba por el avance en las clases.'
+              : `Apruebas con ${grade.passingScore}/100.${grade.provisional && grade.pending?.length ? ` Falta calificar ${contar(grade.pending.length, 'componente', 'componentes')}.` : ''}`}
+          </p>
         </div>
       </div>
-    </Card>
+
+      <ul className="e-rs-a">
+        {filas.map((f) => (
+          <li key={f.nombre}>
+            <span>{f.nombre}<em>{f.hechas} de {f.total}</em></span>
+            <Barra valor={f.pct ?? (f.total ? (f.hechas / f.total) * 100 : 0)} etiqueta={`${f.nombre}: ${f.hechas} de ${f.total}`} />
+          </li>
+        ))}
+      </ul>
+
+      {siguiente ? (
+        <div className="e-sg">
+          <small>Lo siguiente</small>
+          <b>{siguiente.titulo}</b>
+          <p>{siguiente.siguiente || `${TIPO[siguiente.tipo]}. ${pesoDe(siguiente.peso)}.`}</p>
+          <Acciones><Boton to={rutaDe(siguiente)} tipo="w">{siguiente.accion}</Boton></Acciones>
+        </div>
+      ) : (
+        <div className="e-sg hecho">
+          <small>{enRevision ? 'Todo enviado' : 'Al día'}</small>
+          <b>{enRevision ? `Tienes ${contar(enRevision, 'entrega', 'entregas')} en revisión` : 'No tienes entregas pendientes'}</b>
+          <p>{enRevision ? 'La nota aparece aquí cuando tu docente la publique.' : 'Puedes repasar tus resultados cuando quieras.'}</p>
+        </div>
+      )}
+    </section>
+  );
+}
+
+function ComoSeCalcula({ grade }) {
+  const componentes = grade?.components || [];
+  if (!grade?.configured || !componentes.length) return null;
+  return (
+    <details className="e-cd e-pg">
+      <summary>
+        <span><span className="e-kk">Tu nota</span><h2 style={{ fontSize: 21 }}>Cómo se calcula</h2></span>
+        <ChevronDown className="i" aria-hidden="true" />
+      </summary>
+      <p className="e-mu" style={{ marginTop: 8 }}>
+        Cada componente pesa lo que dice su porcentaje. Los que faltan por calificar siguen contando: la nota no se reparte entre los que ya tienen nota.
+      </p>
+      <div style={{ overflowX: 'auto' }}>
+        <table className="e-tb">
+          <caption className="e-sr">Componentes de la nota</caption>
+          <thead><tr><th scope="col">Componente</th><th scope="col">Peso</th><th scope="col">Nota</th><th scope="col">Estado</th></tr></thead>
+          <tbody>
+            {componentes.map((c) => (
+              <tr key={`${c.type}-${c.id}`}>
+                <td>{c.title}</td>
+                <td className="n">{nota(c.weight)} %</td>
+                <td className="n">{c.score === null || c.score === undefined ? '—' : nota(c.score)}</td>
+                <td>{ESTADO_COMPONENTE[c.status] || c.status}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </details>
   );
 }
 
 export default function EvaluacionCurso() {
   const { data, courseId, rutas } = useCourseData();
-  const overview = useAsync(({ signal }) => get(`/me/courses/${courseId}/pedagogy`, { signal }), [courseId]);
-  const p = overview.data;
+  const vista = useAsync(({ signal }) => get(`/me/courses/${courseId}/pedagogy`, { signal }), [courseId]);
+  const [filtro, setFiltro] = useState('todo');
+  const p = vista.data;
   const grade = p?.grade || data.grade;
-  const enrollment = data.enrollment;
-  const pendingCount = useMemo(() => (grade?.pending || []).length, [grade]);
-  const total = (p?.assessments?.length || 0) + (p?.activities?.length || 0) + (p?.forums?.length || 0);
+
+  // La unidad de cada entrega sale del temario: el panel de la clase ya la trae.
+  const unidadDe = useMemo(() => {
+    const mapa = new Map();
+    (data.snapshot?.modules || []).forEach((m, i) => (m.resources || []).forEach((r) => mapa.set(`${r.type}-${r.id}`, { numero: i + 1 })));
+    return (item) => mapa.get(`${TIPO_EN_UNIDAD[item.tipo]}-${item.id}`) || null;
+  }, [data.snapshot]);
+
+  const items = useMemo(() => {
+    if (!p) return [];
+    const todos = [
+      ...(p.assessments || []).map(delQuiz),
+      ...(p.activities || []).map(deLaActividad),
+      ...(p.forums || []).map(delForo),
+    ];
+    const orden = (it) => unidadDe(it)?.numero ?? 99;
+    const vence = (it) => (it.grupo === 'hacer' && it.vence ? new Date(it.vence).getTime() : Infinity);
+    return todos.sort((a, b) => a.prioridad - b.prioridad || vence(a) - vence(b) || orden(a) - orden(b));
+  }, [p, unidadDe]);
+
+  const porGrupo = useMemo(() => Object.fromEntries(GRUPOS.map(([k]) => [k, items.filter((i) => i.grupo === k)])), [items]);
+  const rutaDe = (item) => rutas[RUTA[item.tipo]](item.id);
+  const grupos = filtro === 'todo' ? GRUPOS : GRUPOS.filter(([k]) => k === filtro);
 
   return (
-    <CursoPage
-      title="Evaluación del curso"
-      subtitle={`${data.snapshot.course.title}. Aquí encuentras los quizzes, las actividades y los foros, con su peso, su estado y la nota.`}
-      backTo={rutas.base}
-      backLabel="Volver al curso"
-      actions={<Button variant="secondary" to={rutas.evaluacion} onClick={overview.reload}>Actualizar</Button>}
+    <MarcoDeEntregas
+      data={data}
+      rutas={rutas}
+      courseId={courseId}
+      volver={{ to: rutas.base, label: data.snapshot.course.title }}
+      sobre={data.snapshot.course.title}
+      iconoSobre={Layers}
+      titulo="Tus entregas"
+      bajada="Los quizzes, las actividades y los foros del curso en un solo lugar: lo que te falta, lo que está en revisión y tu nota."
     >
-      {overview.loading && !p && <LoadingBlock rows={4} label="Cargando la evaluación" />}
-      {overview.error && !p && <ErrorState error={overview.error} onRetry={overview.reload} />}
+      {vista.loading && !p && <Cargando texto="Cargando tus entregas…" />}
+      {vista.error && !p && <Fallo error={vista.error} onReintentar={vista.reload} />}
       {p && (
-        <div className="flex flex-col gap-6">
-          <GradeCard grade={grade} enrollment={enrollment} />
+        <div className="e-st">
+          <Resumen
+            grade={grade}
+            enrollment={data.enrollment}
+            siguiente={porGrupo.hacer[0] || null}
+            rutaDe={rutaDe}
+            enRevision={porGrupo.revision.length}
+          />
+
           {grade?.configured && !grade.configOk && (
-            <Alert tone="warning" title="Configuración de nota incompleta">
-              <p>{grade.configError || 'Los pesos de este curso no suman 100 %. La nota se muestra como provisional hasta que el docente corrija la configuración.'}</p>
-            </Alert>
-          )}
-          {pendingCount > 0 && (
-            <p className="rounded-[var(--aula-radius)] bg-[var(--aula-warning-soft)] px-4 py-3 text-sm text-[var(--aula-warning)]">
-              Tienes {pendingCount} {pendingCount === 1 ? 'componente pendiente' : 'componentes pendientes'} de calificación. La nota se actualizará cuando el docente publique la revisión.
-            </p>
-          )}
-          {total === 0 && (
-            <EmptyState
-              icon={BookOpenCheck}
-              title="Este curso no tiene evaluación nueva"
-              description="Se conserva el avance por clases. Cuando se incorporen quizzes, actividades o foros, aparecerán aquí."
-            />
+            <Aviso tono="rv" titulo="La nota se muestra como provisional">
+              <p>{grade.configError || 'Los pesos de este curso todavía no suman 100 %. Tu docente debe corregir la configuración.'}</p>
+            </Aviso>
           )}
 
-          {p.assessments?.length > 0 && (
-            <section aria-labelledby="eval-quizzes">
-              <h2 id="eval-quizzes" className="mb-3 flex items-center gap-2 text-lg font-bold"><ClipboardCheck className="h-5 w-5 text-[var(--aula-secondary)]" aria-hidden="true" />Quizzes</h2>
-              <div className="grid gap-4">
-                {p.assessments.map((a) => (
-                  <article key={a.id} className="flex flex-col gap-3 rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white p-5 sm:flex-row sm:items-center sm:justify-between">
-                    <div className="min-w-0">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <h3 className="font-bold">{a.title}</h3>
-                        <Estado status={a.status} />
-                        <Peso value={a.weight} />
-                      </div>
-                      <p className="mt-1 text-sm text-[var(--aula-muted)]">
-                        {a.used}/{a.maxAttempts} intentos usados · mejor nota: {a.bestScore === null ? '—' : `${Number(a.bestScore).toFixed(1)}/100`} · aprueba con {a.passingScore}/100
-                      </p>
-                    </div>
-                    <Button to={rutas.evaluacionQuiz(a.id)} variant="secondary" iconRight={ArrowRight} className="shrink-0">
-                      {a.openAttemptId ? 'Continuar intento' : a.canStart ? (a.used ? 'Intentar de nuevo' : 'Iniciar intento') : 'Ver resultado'}
-                    </Button>
-                  </article>
+          {items.length === 0 ? (
+            <div className="e-vc">
+              <b>Este curso no tiene entregas</b>
+              <p>Se aprueba con el avance en las clases. Si se agregan quizzes, actividades o foros, aparecen aquí.</p>
+            </div>
+          ) : (
+            <>
+              <div className="e-ft" role="group" aria-label="Mostrar entregas">
+                {[['todo', 'Todas', items.length], ...GRUPOS.map(([k, n]) => [k, n, porGrupo[k].length])].map(([k, n, cuantos]) => (
+                  <button key={k} type="button" aria-pressed={filtro === k} onClick={() => setFiltro(k)}>
+                    {n}<em>{cuantos}</em>
+                  </button>
                 ))}
               </div>
-            </section>
+
+              {grupos.map(([k, nombre]) => (
+                <section key={k} className="e-gp" aria-labelledby={`grupo-${k}`}>
+                  <h2 id={`grupo-${k}`}>{nombre}<em>{porGrupo[k].length}</em></h2>
+                  {porGrupo[k].length ? (
+                    <ul className="e-ls">
+                      {porGrupo[k].map((it) => <Tarjeta key={`${it.tipo}-${it.id}`} item={it} ruta={rutaDe(it)} unidad={unidadDe(it)?.numero} />)}
+                    </ul>
+                  ) : (
+                    <p className="e-mu" style={{ marginTop: 12 }}>
+                      {k === 'hacer' ? <><PartyPopper className="i" style={{ display: 'inline', verticalAlign: '-4px', marginRight: 6 }} aria-hidden="true" />No te falta nada por hacer.</>
+                        : k === 'revision' ? 'Nada en revisión por ahora.'
+                          : 'Cuando tengas resultados, aparecen aquí.'}
+                    </p>
+                  )}
+                </section>
+              ))}
+            </>
           )}
 
-          {p.activities?.length > 0 && (
-            <section aria-labelledby="eval-actividades">
-              <h2 id="eval-actividades" className="mb-3 flex items-center gap-2 text-lg font-bold"><FileText className="h-5 w-5 text-[var(--aula-secondary)]" aria-hidden="true" />Actividades</h2>
-              <div className="grid gap-4">
-                {p.activities.map((a) => (
-                  <article key={a.id} className="flex flex-col gap-3 rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white p-5 sm:flex-row sm:items-center sm:justify-between">
-                    <div className="min-w-0">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <h3 className="font-bold">{a.activity.title}</h3>
-                        <Estado status={a.state.status} />
-                        <Peso value={a.activity.weight} />
-                      </div>
-                      <p className="mt-1 text-sm text-[var(--aula-muted)]">
-                        {a.state.graded ? `Nota: ${Number(a.state.score100).toFixed(1)}/100` : a.state.submitted ? 'Enviada; pendiente de revisión docente.' : a.state.draft ? 'Tienes un borrador guardado.' : 'Aún no has entregado.'}
-                      </p>
-                    </div>
-                    <Button to={rutas.evaluacionActividad(a.id)} variant="secondary" iconRight={ArrowRight} className="shrink-0">
-                      {a.state.graded ? 'Ver entrega' : a.state.submitted ? 'Ver estado' : 'Abrir actividad'}
-                    </Button>
-                  </article>
-                ))}
-              </div>
-            </section>
-          )}
+          <ComoSeCalcula grade={grade} />
 
-          {p.forums?.length > 0 && (
-            <section aria-labelledby="eval-foros">
-              <h2 id="eval-foros" className="mb-3 flex items-center gap-2 text-lg font-bold"><MessageSquare className="h-5 w-5 text-[var(--aula-secondary)]" aria-hidden="true" />Foros</h2>
-              <div className="grid gap-4">
-                {p.forums.map((f) => (
-                  <article key={f.id} className="flex flex-col gap-3 rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white p-5 sm:flex-row sm:items-center sm:justify-between">
-                    <div className="min-w-0">
-                      <div className="flex flex-wrap items-center gap-2">
-                        <h3 className="font-bold">{f.title}</h3>
-                        <Estado status={f.status} />
-                        <Peso value={f.weight} />
-                      </div>
-                      <p className="mt-1 text-sm text-[var(--aula-muted)]">
-                        {f.graded ? `Nota: ${Number(f.score).toFixed(1)}/100` : f.participated ? `${f.posts} ${f.posts === 1 ? 'intervención' : 'intervenciones'}; pendiente de valoración.` : 'Aún no has participado.'}
-                      </p>
-                    </div>
-                    <Button to={rutas.evaluacionForo(f.id)} variant="secondary" iconRight={ArrowRight} className="shrink-0">Abrir foro</Button>
-                  </article>
-                ))}
-              </div>
-            </section>
-          )}
-
-          <p className="flex items-center gap-2 text-xs text-[var(--aula-muted)]"><Target className="h-4 w-4" aria-hidden="true" /> El avance de aprendizaje y la nota son cosas distintas: una entrega enviada cuenta como avance, aunque todavía no esté calificada.</p>
+          <p className="e-mu" style={{ display: 'flex', gap: 8, alignItems: 'flex-start' }}>
+            <CheckCircle2 className="i" style={{ width: 17, height: 17, marginTop: 2 }} aria-hidden="true" />
+            Una entrega enviada ya cuenta para tu avance, aunque todavía no tenga nota.
+          </p>
         </div>
       )}
-    </CursoPage>
+    </MarcoDeEntregas>
   );
 }
