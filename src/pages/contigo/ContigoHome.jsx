@@ -21,18 +21,14 @@ import {
 } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
-import { Btn, Faq } from '../../components/edvanta/ui';
 import {
-  HerramientaContigoCard, IconoContigo, PlanContigoCard,
-} from '../../components/contigo/ContigoPieces';
-import {
-  Antetitulo, Aviso, Boton, Flotante, HeroFoto, Migas, Pg, RutasPorCondicion,
+  Antetitulo, Aviso, Boton, Flotante, HERRAMIENTAS, HeroFoto, Icono, ListaSi, Migas, Pasos, Pg, Preguntas, RutasPorCondicion,
 } from '../../components/contigo/PacientesPg';
 import {
   EncuestaRapida, FilaDeCatalogo, ServiciosPlegados, TarjetaArticulo, TarjetaLibro, useArticulosRecientes,
 } from '../../components/edvanta/catalogo';
 import {
-  CONTIGO_FAQ, CONTIGO_HERRAMIENTAS, CONTIGO_PASOS, CONTIGO_PLANES, RED_PROFESIONAL,
+  CONTIGO_FAQ, CONTIGO_PASOS, CONTIGO_PLANES, RED_PROFESIONAL,
 } from '../../data/edvanta/contigo';
 import { GRUPOS_FST, ROLES_PACIENTES, tienePortadaPrestada } from '../../data/edvanta/catalogoInicio';
 import { ebooks, servicios as SERVICIOS_FST } from '../../data/fst';
@@ -116,29 +112,33 @@ export default function ContigoHome() {
     .map((g) => ({ ...g, libros: g.ids.map(porId).filter(Boolean).map(libroFST) }))
     .filter((g) => g.libros.length);
 
+  // Los paneles de «Atención, herramientas y planes»: el diseño nuevo
+  // dentro de cada panel (un .pg propio), con los mismos datos y enlaces.
   const servicios = [
     {
       id: 'atencion',
       etiqueta: 'Atención farmacéutica',
       icono: Pill,
       contenido: (
-        <>
-          <p className="max-w-3xl text-sm leading-6 text-edvanta-muted">
+        <Pg className="pc-panel">
+          <p className="pc-intro">
             Acompañamiento de Feliz Sin Tiroides con una química farmacéutica: medicación, exámenes, alimentación y hábitos. No reemplaza la consulta con tu médico.
           </p>
-          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="pc-inc dos">
             {SERVICIOS_FST.map((s) => (
-              <article key={s.id} className="flex flex-col rounded-2xl border border-edvanta-border bg-white p-5">
-                <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">{s.duration}</p>
-                <h3 className="mt-1 font-display text-base font-extrabold text-edvanta-deep">{s.name}</h3>
-                <p className="mt-2 flex-1 text-sm leading-6 text-edvanta-muted">{s.description}</p>
-                <Btn href={waLink(`Hola, quiero información sobre «${s.name}» de Feliz Sin Tiroides.`)} external variant="secondary" size="sm" icon={MessageCircle} className="mt-4 self-start">
-                  Pedir información
-                </Btn>
-              </article>
+              <div key={s.id}>
+                <small>{s.duration}</small>
+                <h3>{s.name}</h3>
+                <p>{s.description}</p>
+                <div className="act">
+                  <Boton href={waLink(`Hola, quiero información sobre «${s.name}» de Feliz Sin Tiroides.`)} externo tono="s" icono={MessageCircle}>
+                    Pedir información
+                  </Boton>
+                </div>
+              </div>
             ))}
           </div>
-        </>
+        </Pg>
       ),
     },
     {
@@ -146,17 +146,31 @@ export default function ContigoHome() {
       etiqueta: 'Mi cuidado',
       icono: HeartPulse,
       contenido: (
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:items-start">
-          <div>
-            <p className="text-sm leading-6 text-edvanta-muted">
-              Medicamentos, documentos, citas y preguntas para la consulta, en un espacio privado. Mi cuidado abre el portal de Feliz Sin Tiroides: no creamos un segundo historial ni duplicamos tu cuenta.
-            </p>
-            <Btn to="/mi-cuidado" icon={HeartPulse} iconRight={ArrowRight} className="mt-5">Abrir Mi cuidado</Btn>
+        <Pg className="pc-panel">
+          <div className="pc-par">
+            <div>
+              <p className="pc-intro">
+                Medicamentos, documentos, citas y preguntas para la consulta, en un espacio privado. Mi cuidado abre el portal de Feliz Sin Tiroides: no creamos un segundo historial ni duplicamos tu cuenta.
+              </p>
+              <div className="act">
+                <Boton to="/mi-cuidado" icono={HeartPulse}>Abrir Mi cuidado</Boton>
+              </div>
+            </div>
+            <div className="ed">
+              <ul>
+                {HERRAMIENTAS.slice(0, 4).map((h) => (
+                  <li key={h.id}>
+                    <Link to={h.to}>
+                      <h3>{h.titulo}</h3>
+                      <p>{h.texto}</p>
+                      <span className="ra"><Icono de={ArrowRight} /></span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
-          <div className="grid gap-4 sm:grid-cols-2">
-            {CONTIGO_HERRAMIENTAS.slice(0, 4).map((h) => <HerramientaContigoCard key={h.id} herramienta={h} />)}
-          </div>
-        </div>
+        </Pg>
       ),
     },
     {
@@ -164,18 +178,9 @@ export default function ContigoHome() {
       etiqueta: 'Cómo funciona',
       icono: Layers,
       contenido: (
-        <ol className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {CONTIGO_PASOS.map((p, i) => (
-            <li key={p.titulo} className="rounded-2xl border border-edvanta-border bg-white p-5">
-              <div className="flex items-center gap-2">
-                <span className="contigo-icon !h-9 !w-9 !rounded-[10px]"><IconoContigo name={p.icono} className="h-4 w-4" /></span>
-                <span className="text-xs font-extrabold uppercase tracking-[.12em] text-edvanta-tealdark">Paso {i + 1}</span>
-              </div>
-              <h3 className="mt-3 font-display text-base font-extrabold text-edvanta-deep">{p.titulo}</h3>
-              <p className="mt-1 text-xs leading-5 text-edvanta-muted">{p.desc}</p>
-            </li>
-          ))}
-        </ol>
+        <Pg className="pc-panel">
+          <Pasos items={CONTIGO_PASOS.map((p) => ({ titulo: p.titulo, texto: p.desc }))} fila />
+        </Pg>
       ),
     },
     {
@@ -183,15 +188,17 @@ export default function ContigoHome() {
       etiqueta: 'Acompañamiento profesional',
       icono: Stethoscope,
       contenido: (
-        <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
-          <p className="max-w-2xl text-sm leading-6 text-edvanta-muted">
-            {RED_PROFESIONAL.lead} Todavía no hay profesionales verificados: cuando los haya, aparecerán con su alcance, precio y disponibilidad. No mostramos perfiles ni agendas que no existan.
-          </p>
-          <div className="flex shrink-0 flex-wrap gap-3">
-            <Btn to="/contigo/profesionales" variant="secondary" iconRight={ArrowRight}>Conocer la red</Btn>
-            <Btn to="/contigo/red-profesional/postulacion" variant="secondary" icon={Stethoscope}>Soy profesional</Btn>
+        <Pg className="pc-panel">
+          <div className="pc-fila">
+            <p className="pc-intro">
+              {RED_PROFESIONAL.lead} Todavía no hay profesionales verificados: cuando los haya, aparecerán con su alcance, precio y disponibilidad. No mostramos perfiles ni agendas que no existan.
+            </p>
+            <div className="act">
+              <Boton to="/contigo/profesionales" tono="s">Conocer la red</Boton>
+              <Boton to="/contigo/red-profesional/postulacion" tono="s" icono={Stethoscope}>Soy profesional</Boton>
+            </div>
           </div>
-        </div>
+        </Pg>
       ),
     },
     {
@@ -199,15 +206,28 @@ export default function ContigoHome() {
       etiqueta: 'Planes',
       icono: Users,
       contenido: (
-        <>
-          <p className="max-w-3xl text-sm leading-6 text-edvanta-muted">
+        <Pg className="pc-panel">
+          <p className="pc-intro">
             La comunidad es gratuita. Contigo Plus y la consulta son propuestas con precios de prueba; esta versión no cobra.
           </p>
-          <div className="mt-5 grid gap-5 md:grid-cols-3">
-            {CONTIGO_PLANES.slice(0, 3).map((p) => <PlanContigoCard key={p.id} plan={p} destacado={p.id === 'plus'} />)}
+          <div className="pc-inc">
+            {CONTIGO_PLANES.slice(0, 3).map((p) => (
+              <div key={p.id}>
+                <small>{p.estado === 'disponible' ? 'Disponible' : 'En preparación'}</small>
+                <h3>{p.nombre}</h3>
+                <p className="pc-precio">{p.precio}</p>
+                <p>{p.lema}. {p.nota}</p>
+                <ListaSi items={p.incluye} />
+                <div className="act">
+                  <Boton to={p.cta.to} tono={p.estado === 'disponible' ? 'p' : 's'}>{p.cta.label}</Boton>
+                </div>
+              </div>
+            ))}
           </div>
-          <Btn to="/contigo/planes" variant="link" iconRight={ArrowRight} className="mt-4">Comparar planes</Btn>
-        </>
+          <div className="act">
+            <Link to="/contigo/planes" className="lk">Comparar planes <Icono de={ArrowRight} /></Link>
+          </div>
+        </Pg>
       ),
     },
     {
@@ -215,19 +235,25 @@ export default function ContigoHome() {
       etiqueta: '¿Eres una institución?',
       icono: Building2,
       contenido: (
-        <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
-          <p className="max-w-2xl text-sm leading-6 text-edvanta-muted">
-            Ruta Contigo lleva educación para pacientes a clínicas, IPS y programas de pacientes de tu organización.
-          </p>
-          <Btn to="/instituciones/paquetes/ruta-contigo" variant="secondary" icon={Building2} iconRight={ArrowRight}>Conocer Ruta Contigo</Btn>
-        </div>
+        <Pg className="pc-panel">
+          <div className="pc-fila">
+            <p className="pc-intro">
+              Ruta Contigo lleva educación para pacientes a clínicas, IPS y programas de pacientes de tu organización.
+            </p>
+            <Boton to="/instituciones/paquetes/ruta-contigo" tono="s" icono={Building2}>Conocer Ruta Contigo</Boton>
+          </div>
+        </Pg>
       ),
     },
     {
       id: 'preguntas',
       etiqueta: 'Preguntas frecuentes',
       icono: HelpCircle,
-      contenido: <Faq items={CONTIGO_FAQ} />,
+      contenido: (
+        <Pg className="pc-panel">
+          <Preguntas items={CONTIGO_FAQ} />
+        </Pg>
+      ),
     },
   ];
 
@@ -259,6 +285,7 @@ export default function ContigoHome() {
           />
         </Pg>
 
+        <div className="pc-cat">
         {/* Las guías */}
         <div id="guias" className="scroll-mt-28 bg-white pt-4">
           <FilaDeCatalogo
@@ -317,6 +344,7 @@ export default function ContigoHome() {
           servicios={servicios}
           anclas={{ 'mi-cuidado': 'mi-cuidado' }}
         />
+        </div>
 
         <EncuestaRapida
           referencia="encuesta-inicio-pacientes"

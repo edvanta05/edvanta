@@ -134,6 +134,23 @@ Las clases heredadas (`btn-edvanta`, `btn-primary`, `btn-secondary`, `btn-teal`,
   - foro: pregunta central en tarjeta azul, intervención con borrador local, respuestas en el hilo y «Tu participación» como lista;
   - quiz: una pregunta a la vez, respuestas que se guardan solas, repaso antes de enviar y resultado pregunta por pregunta.
 
+## Landings de Contigo (dic-2026)
+
+Todas las páginas de Edvanta Contigo usan el diseño del sitio (`.pg`). Las piezas están en `src/components/contigo/PacientesPg.jsx` y los estilos en `src/styles/edvanta-pacientes.css`:
+
+- `HeroTexto`: héroe sin foto (antetítulo, `h1`, entrada y botones). Acepta `lado` para una caja a la derecha. Es el héroe por defecto de las subpáginas: no pide imágenes y deja el `h1` como primer pintado.
+- `Nota` (tonos `bien` y `mal`, opción `caja`), `Pasos` (columna o `fila`), `EnPreparacion` (bloque lila para lo que aún no abre).
+- Clases: `pc-caja` (caja blanca), `pc-par` (texto y caja en dos columnas), `pc-fila`, `pc-inc` (`dos`, `cuatro`), `pc-chips`, `pc-no`, `pc-pre`, `pc-corta`.
+- Los paneles de servicios de `/contigo` van en `<Pg className="pc-panel">`, con las mismas piezas en tamaño compacto.
+- Los formularios van siempre fuera de `.pg`, dentro de `SeccionFormulario`, porque `.pg` reinicia botones y campos.
+
+Reglas de velocidad:
+
+- `contigo.css` ya no se carga en todo el sitio; solo lo importa `ContigoPieces.jsx`, que ninguna página usa hoy.
+- Una foto de héroe lleva `srcSet` con una versión de 600 px para el celular (por ejemplo `pacientes-taller-600.webp`, 27 KB frente a 73 KB).
+- Las listas largas que van al final (guías y fichas de Alto Costo) se cargan con `import()` cuando la sección se acerca a la pantalla, y reservan su alto mientras tanto (`.pc-reserva[aria-busy]`) para no mover la página.
+- Las imágenes de rutas usan la versión pequeña y `loading="lazy"`.
+
 ## Accesibilidad y movimiento
 
 - Contraste:
@@ -179,7 +196,8 @@ Las clases heredadas (`btn-edvanta`, `btn-primary`, `btn-secondary`, `btn-teal`,
 | `/pacientes` | Pacientes | B | F | 9 imágenes de Contigo, «es / no es» | 390/768/1280 | Navegador | Completa |
 | `/pacientes/tiroides` | Pacientes | B | B | Guías, temas | 390/1280 | Navegador | Completa |
 | `/instituciones` | Instituciones | C | E | Catálogo: paquetes, lo más nuevo y cursos por área; servicios en botones; propuesta como encuesta | 390/1280 | Navegador | Completa |
-| `/contigo` | Pacientes | B | Contigo | Catálogo de guías: lo más nuevo, gratis, guías FST por tema, rutas, artículos; servicios en botones; encuesta | 390/1280 | Navegador | Completa |
+| `/contigo` | Pacientes | B | Contigo | Catálogo de guías: lo más nuevo, gratis, guías FST por tema, rutas, artículos; servicios en botones con paneles del diseño nuevo (dic-2026); encuesta | 390/768/1280 | Navegador + pruebas | Completa |
+| `/contigo/rutas`, `/contigo/alto-costo`, `/contigo/alto-costo/mis-datos`, `/contigo/tiroides/guias`, `/contigo/:ruta/interes`, `/contigo/profesionales`, `/contigo/profesionales/:slug`, `/contigo/servicios/:slug/reservar`, `/contigo/red-profesional`, `/contigo/red-profesional/postulacion`, `/operacion/contigo`, `/profesional/agenda`, `/profesional/pacientes` | Pacientes | B | Héroe de texto (`HeroTexto`); Alto Costo con foto | Cajas, pasos, notas, formularios en `SeccionFormulario` (dic-2026) | 390/768/1280 | Navegador + pruebas + medición de velocidad | Completa |
 | `/sobre-edvanta` | Todas | C | C | Principios numerados | 390/1280 | Navegador | Completa |
 | `/contacto` | Todas | C | Formulario en el primer pantallazo | Canales, atajos | 390/1280 | Navegador | Completa |
 | `/articulos`, `/articulos/:slug` | Todas | A/B | Editorial existente | Botones y colores | 390 | Navegador + prerender | Sistema aplicado |

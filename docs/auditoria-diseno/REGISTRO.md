@@ -152,3 +152,15 @@ En el servidor local los colores no se pueden medir con exactitud: la caché de 
 | E4 | Mismos servicios del API: no cambian inscripción, pagos ni cálculo de notas | Pruebas del sitio y del API | Hecho |
 | E5 | Foco visible, pestañas con flechas, `prefers-reduced-motion` y textos de estado con `role="status"` | Revisión | Hecho |
 
+### Landings de Contigo · 23-dic-2026
+
+**Pedido de la dueña:** llevar el diseño nuevo a todas las landings y optimizar para no afectar la velocidad. Lo único que seguía con el diseño anterior eran las subpáginas de Edvanta Contigo y los paneles de servicios de `/contigo`.
+
+| Id | Acción | Control | Estado |
+|---|---|---|---|
+| L1 | Doce subpáginas de Contigo con el diseño del sitio: héroe de texto, cajas, pasos, notas; formularios en `SeccionFormulario` | Capturas a 390, 768 y 1280 px sin desborde; `src/__tests__/paginas-contigo.test.jsx` | Hecho |
+| L2 | Paneles de servicios de `/contigo` (atención, Mi cuidado, cómo funciona, red, planes, instituciones, preguntas) con el diseño nuevo | Prueba y capturas de cada panel | Hecho |
+| L3 | `/operacion/contigo`, `/profesional/agenda` y `/profesional/pacientes` se caían («description is not defined»); corregido | Prueba | Hecho |
+| L4 | Mismos textos, enlaces, formularios y lógica de registro y autorizaciones; sin cifras ni testimonios nuevos | Pruebas del sitio y del API | Hecho |
+| L5 | Velocidad: `contigo.css` fuera de la carga de todo el sitio (CSS principal de 51,3 a 50,3 KB comprimido en todas las páginas); foto de Alto Costo de 600 px en celular (imágenes de 73 a 27 KB); guías y fichas de Alto Costo cargadas al acercarse (DOM inicial de 746 a 566 nodos); rutas con imágenes pequeñas y diferidas (`/contigo/rutas` de 62 a 1 KB de imágenes) | Medición en celular con CPU 4x y red lenta, mediana de 5 vueltas, antes y después: JS igual o menor (salvo +2 KB en interés y reserva), CLS 0 | Hecho |
+
