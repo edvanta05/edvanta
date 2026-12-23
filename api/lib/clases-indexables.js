@@ -106,6 +106,13 @@ export const CLASES_CON_IMPRESIONES = new Set([
  * queda completo, pasa a CURSOS_ESCRITOS_A_MANO y sus líneas salen de aquí.
  */
 export const CLASES_REESCRITAS = new Set([
+  // Gestión de Riesgos, unidad 1 (migración 246)
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/introduccion-al-curso-por-que-gestionar-el-riesgo',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/vocabulario-esencial-peligro-dano-riesgo-severidad',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/marco-internacional-ich-q9-r1-oms-trs-981-anexo-2-e-iso',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/la-gestion-de-riesgos-en-la-normativa-colombiana-invima',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/novedades-de-ich-q9-r1-subjetividad-formalidad-decisiones',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/integracion-de-la-qrm-con-ich-q8-desarrollo-e-ich-q10',
 ]);
 
 /** ¿Se indexa esta clase? Recibe la ruta «/curso-de-x/clase/y». */

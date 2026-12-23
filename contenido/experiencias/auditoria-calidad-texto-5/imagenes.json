@@ -1,0 +1,170 @@
+{
+  "/img/clases/ampolletas-con-cambio-de-color.webp": {
+    "alto": 384,
+    "ancho": 750,
+    "archivo": "pone.0165785.g001.jpg",
+    "credito": {
+      "fuente": "Kaale E, Manyanga V, Chambuso M, et al. PLoS One. 2016;11(11):e0165785, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0165785"
+    },
+    "pmcid": "PMC5112905",
+    "recorte": null
+  },
+  "/img/clases/auditoria-inicial-y-final-de-laboratorios.webp": {
+    "alto": 635,
+    "ancho": 788,
+    "archivo": "AJLM-3-219-g002.jpg",
+    "credito": {
+      "fuente": "Nguyen TT, McKinney B, Pierson A, et al. Afr J Lab Med. 2014;3(2):219, figura 2",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.4102/ajlm.v3i2.219"
+    },
+    "pmcid": "PMC5637789",
+    "recorte": "0,270,788,905"
+  },
+  "/img/clases/blister-falso-junto-al-autentico.webp": {
+    "alto": 752,
+    "ancho": 725,
+    "archivo": "tropmed-92-105-g002.jpg",
+    "credito": {
+      "fuente": "Yong YL, Plançon A, Lau YH, et al. Am J Trop Med Hyg. 2015;92(Suppl 6):105–12, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.4269/ajtmh.14-0574"
+    },
+    "pmcid": "PMC4455084",
+    "recorte": null
+  },
+  "/img/clases/caja-y-blister-con-lotes-distintos.webp": {
+    "alto": 232,
+    "ancho": 767,
+    "archivo": "pharmacy-07-00111-g001.jpg",
+    "credito": {
+      "fuente": "Yoshida N, Yuasa M, Sovannarith T, et al. Pharmacy (Basel). 2019;7(3):111, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmacy7030111"
+    },
+    "pmcid": "PMC6789723",
+    "recorte": null
+  },
+  "/img/clases/cajon-del-carro-de-paro-antes-y-despues.webp": {
+    "alto": 247,
+    "ancho": 800,
+    "archivo": "pqs-8-e676-g001.jpg",
+    "credito": {
+      "fuente": "Frazier M, Webster K, Dewan M, et al. Pediatr Qual Saf. 2023;8(4):e676, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1097/pq9.0000000000000676"
+    },
+    "pmcid": "PMC10402944",
+    "recorte": "0,86,800,333"
+  },
+  "/img/clases/cajones-del-carro-antes-y-despues.webp": {
+    "alto": 263,
+    "ancho": 800,
+    "archivo": "pqs-8-e676-g002.jpg",
+    "credito": {
+      "fuente": "Frazier M, Webster K, Dewan M, et al. Pediatr Qual Saf. 2023;8(4):e676, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1097/pq9.0000000000000676"
+    },
+    "pmcid": "PMC10402944",
+    "recorte": null
+  },
+  "/img/clases/cromatograma-con-archivo-y-hora.webp": {
+    "alto": 395,
+    "ancho": 472,
+    "archivo": "12936_2015_637_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Chikowe I, Osei-Safo D, Harrison JJEK, et al. Malar J. 2015;14:127, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12936-015-0637-z"
+    },
+    "pmcid": "PMC4377194",
+    "recorte": null
+  },
+  "/img/clases/cuarto-de-fabricacion-dentro-de-un-hospital.webp": {
+    "alto": 301,
+    "ancho": 681,
+    "archivo": "13346_2025_1868_Fig5_HTML.jpg",
+    "credito": {
+      "fuente": "Parramon-Teixido CJ, Rodríguez-Pombo L, Basit AW, et al. Drug Deliv Transl Res. 2025;15(9):3078–97, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s13346-025-01868-y"
+    },
+    "pmcid": "PMC12350472",
+    "recorte": null
+  },
+  "/img/clases/etiquetas-sometidas-a-frio-alcohol-y-roce.webp": {
+    "alto": 554,
+    "ancho": 797,
+    "archivo": "13287_2023_3536_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Seet WT, Mat Afandi MA, Ishak MF, et al. Stem Cell Res Ther. 2023;14:298, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s13287-023-03536-9"
+    },
+    "pmcid": "PMC10588160",
+    "recorte": null
+  },
+  "/img/clases/numero-de-lote-y-vencimiento-ampliados.webp": {
+    "alto": 915,
+    "ancho": 725,
+    "archivo": "tropmed-92-105-g003.jpg",
+    "credito": {
+      "fuente": "Yong YL, Plançon A, Lau YH, et al. Am J Trop Med Hyg. 2015;92(Suppl 6):105–12, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.4269/ajtmh.14-0574"
+    },
+    "pmcid": "PMC4455084",
+    "recorte": null
+  },
+  "/img/clases/preparacion-de-una-suspension-en-farmacia.webp": {
+    "alto": 497,
+    "ancho": 657,
+    "archivo": "i1815-7920-27-2-106-f01.jpg",
+    "credito": {
+      "fuente": "Taneja R, Nahata MC, Scarim J, et al. Int J Tuberc Lung Dis. 2023;27(2):106–12, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.5588/ijtld.22.0331"
+    },
+    "pmcid": "PMC9904399",
+    "recorte": null
+  },
+  "/img/clases/recorrido-por-las-areas-de-una-planta.webp": {
+    "alto": 296,
+    "ancho": 497,
+    "archivo": "pharmacy-14-00062-g003.jpg",
+    "credito": {
+      "fuente": "Ali Adib S, Younes HM. Pharmacy (Basel). 2026;14(2):62, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmacy14020062"
+    },
+    "pmcid": "PMC13119139",
+    "recorte": "0,0,497,296"
+  },
+  "/img/clases/sobre-de-dosis-unitaria-con-rotulo.webp": {
+    "alto": 316,
+    "ancho": 417,
+    "archivo": "pharmaceutics-11-00334-g003.jpg",
+    "credito": {
+      "fuente": "Öblom H, Sjöholm E, Rautamo M, et al. Pharmaceutics. 2019;11(7):334, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmaceutics11070334"
+    },
+    "pmcid": "PMC6680667",
+    "recorte": "334,686,751,1002"
+  },
+  "/img/clases/temperatura-de-una-semana-con-registrador.webp": {
+    "alto": 355,
+    "ancho": 665,
+    "archivo": "pone.0245372.g001.jpg",
+    "credito": {
+      "fuente": "Kaufmann B, Boulle P, Berthou F, et al. PLoS One. 2021;16(2):e0245372, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0245372"
+    },
+    "pmcid": "PMC7857579",
+    "recorte": null
+  }
+}
