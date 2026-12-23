@@ -120,6 +120,15 @@ export const CLASES_REESCRITAS = new Set([
   '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/control-del-riesgo-reduccion-y-aceptacion',
   '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/comunicacion-y-revision-del-riesgo',
   '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/gestion-de-la-subjetividad-y-eleccion-del-nivel',
+  // Gestión de Riesgos, unidad 3 (migración 248)
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/introduccion-a-la-unidad-panorama-de-las-herramientas-de-qrm',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/diagrama-de-ishikawa-y-diagramas-de-flujo-para-identificar',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/analisis-preliminar-de-peligros-pha',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/matrices-de-riesgo-y-ranking-y-filtrado-de-riesgos',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/amef-fmea-paso-a-paso-severidad-ocurrencia-deteccion-y-npr',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/fmeca-y-analisis-por-arbol-de-fallos-fta',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/haccp-appcc-aplicado-a-la-industria-farmaceutica',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/como-seleccionar-y-combinar-herramientas-de-riesgo',
 ]);
 
 /** ¿Se indexa esta clase? Recibe la ruta «/curso-de-x/clase/y». */
