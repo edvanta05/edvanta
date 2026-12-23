@@ -6,11 +6,19 @@
  */
 import { describe, expect, it } from 'vitest';
 import { RUTAS_FIJAS } from '../../scripts/seo-rutas-fijas.mjs';
-import { TEXTOS_DE_PORTADA, htmlDeTextoDePortada, textoDePortada } from '../data/edvanta/textosDePortada.js';
+import { HERRAMIENTAS } from '../data/edvanta/herramientas.js';
+import { TEXTOS_DE_PORTADA, faqDeTextoDePortada, htmlDeTextoDePortada, textoDePortada } from '../data/edvanta/textosDePortada.js';
 
 // Estas dos las arma prerenderizar-paginas.mjs, no seo-rutas-fijas.mjs.
 // Las dos están publicadas y responden 200 (comprobado el 23-dic-2026).
-const FUERA_DE_RUTAS_FIJAS = ['/empresas/marketing', '/escuelas/marketing-y-comunicacion-farmaceutica'];
+// Las arma prerenderizar-paginas.mjs fuera de RUTAS_FIJAS: las dos primeras
+// a mano, las de herramientas recorriendo HERRAMIENTAS.
+const FUERA_DE_RUTAS_FIJAS = [
+  '/empresas/marketing',
+  '/escuelas/marketing-y-comunicacion-farmaceutica',
+  '/herramientas',
+  ...HERRAMIENTAS.map((h) => `/herramientas/${h.slug}`),
+];
 const rutasDelSitio = new Set([...RUTAS_FIJAS.map((r) => r.ruta), ...FUERA_DE_RUTAS_FIJAS]);
 
 describe('texto editorial de las portadas', () => {
@@ -49,5 +57,54 @@ describe('texto editorial de las portadas', () => {
     expect(textoDePortada('/recursos/')).toBe(TEXTOS_DE_PORTADA['/recursos']);
     expect(textoDePortada('/una-pagina-que-no-tiene-texto')).toBe(null);
     expect(textoDePortada('')).toBe(null);
+  });
+});
+
+/**
+ * 23-dic-2026, segunda vuelta. Karla pidió textos más amplios: cada
+ * portada suma un párrafo y sus preguntas frecuentes, que también van
+ * al JSON-LD como FAQPage para que los asistentes de IA las extraigan.
+ */
+describe('las portadas responden preguntas', () => {
+  const palabras = (t) => t.trim().split(/\s+/).filter(Boolean).length;
+  const normal = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, '').trim();
+
+  it('cada portada pasa de 180 palabras', () => {
+    for (const [ruta, t] of Object.entries(TEXTOS_DE_PORTADA)) {
+      const todo = [t.titulo, ...(t.parrafos || []), ...(t.lista || []), ...(t.preguntas || []).flatMap((q) => [q.p, q.r])].join(' ');
+      expect(palabras(todo), `${ruta}: ${palabras(todo)} palabras`).toBeGreaterThan(180);
+    }
+  });
+
+  it('cada portada trae al menos dos preguntas, con pregunta y respuesta', () => {
+    for (const [ruta, t] of Object.entries(TEXTOS_DE_PORTADA)) {
+      expect(t.preguntas?.length || 0, ruta).toBeGreaterThanOrEqual(2);
+      for (const q of t.preguntas) {
+        expect(q.p.endsWith('?'), `${ruta}: ${q.p}`).toBe(true);
+        expect(palabras(q.r), `${ruta}: ${q.p}`).toBeGreaterThanOrEqual(15);
+      }
+    }
+  });
+
+  it('ninguna pregunta se repite entre portadas', () => {
+    const vistas = new Map();
+    for (const [ruta, t] of Object.entries(TEXTOS_DE_PORTADA)) {
+      for (const q of t.preguntas || []) {
+        expect(vistas.has(normal(q.p)), `${q.p} está en ${vistas.get(normal(q.p))} y en ${ruta}`).toBe(false);
+        vistas.set(normal(q.p), ruta);
+      }
+    }
+  });
+
+  it('el HTML y el FAQPage llevan las mismas preguntas', () => {
+    for (const [ruta, t] of Object.entries(TEXTOS_DE_PORTADA)) {
+      const html = htmlDeTextoDePortada(t);
+      const faq = faqDeTextoDePortada(t);
+      expect(faq.mainEntity.length, ruta).toBe(t.preguntas.length);
+      for (const q of t.preguntas) {
+        expect(html.includes(q.p.replaceAll('¿', '¿')), `${ruta}: ${q.p}`).toBe(true);
+        expect(faq.mainEntity.some((x) => x.name === q.p && x.acceptedAnswer.text === q.r), `${ruta}: ${q.p}`).toBe(true);
+      }
+    }
   });
 });

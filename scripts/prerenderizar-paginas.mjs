@@ -23,7 +23,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
-import { htmlDeTextoDePortada, textoDePortada } from '../src/data/edvanta/textosDePortada.js';
+import { faqDeTextoDePortada, htmlDeTextoDePortada, textoDePortada } from '../src/data/edvanta/textosDePortada.js';
 import { GRUPOS, fechaDeFuentes } from './lib/fecha-de-fuentes.mjs';
 import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
 
@@ -101,11 +101,15 @@ function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edva
       .map(([lang, href]) => `    <link rel="alternate" hreflang="${esc(lang)}" href="${esc(href.startsWith('http') ? href : `${SITIO}${href}`)}" />`);
     html = html.replace('</head>', `${enlaces.join('\n')}\n  </head>`);
   }
-  const scripts = jsonLd.map((j) => `    <script type="application/ld+json" data-prerender>${JSON.stringify(j).replaceAll('</', '<\\/')}</script>`).join('\n');
-  if (scripts) html = html.replace('</head>', `${scripts}\n  </head>`);
   // 23-dic-2026: las portadas que llegaban a Google con menos de cincuenta
-  // palabras llevan su texto editorial, el mismo que pinta <TextoDePortada />.
-  const portada = htmlDeTextoDePortada(textoDePortada(canonical.replace(SITIO, '') || '/'));
+  // palabras llevan su texto editorial, el mismo que pinta <TextoDePortada />,
+  // con sus preguntas frecuentes también en los datos estructurados.
+  const texto = textoDePortada(canonical.replace(SITIO, '') || '/');
+  const faq = faqDeTextoDePortada(texto);
+  const todos = faq ? [...jsonLd, faq] : jsonLd;
+  const scripts = todos.map((j) => `    <script type="application/ld+json" data-prerender>${JSON.stringify(j).replaceAll('</', '<\\/')}</script>`).join('\n');
+  if (scripts) html = html.replace('</head>', `${scripts}\n  </head>`);
+  const portada = htmlDeTextoDePortada(texto);
   if (cuerpo || portada) html = conContenidoEstatico(html, `${cuerpo}${portada}`);
   return html;
 }
