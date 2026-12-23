@@ -1,0 +1,74 @@
+{
+  "/img/clases/adherencia-en-un-programa-de-apoyo-a-pacientes.webp": {
+    "alto": 371,
+    "ancho": 556,
+    "archivo": "12883_2015_426_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Katsarava Z, Ehlken B, Limmroth V, et al. BMC Neurol. 2015;15:170, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12883-015-0426-x"
+    },
+    "pmcid": "PMC4580346",
+    "recorte": "10,0,566,371"
+  },
+  "/img/clases/alcance-de-influenciadores-en-una-campana-contra-el-estigma.webp": {
+    "alto": 816,
+    "ancho": 1178,
+    "archivo": "jmir-v28-e93260-g001.webp",
+    "credito": {
+      "fuente": "Nunez A, Wong M, Curtis M, et al. J Med Internet Res. 2026;28:e93260, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/93260"
+    },
+    "pmcid": "PMC13626192",
+    "recorte": null
+  },
+  "/img/clases/anuncios-declarados-por-influenciadores-por-plataforma.webp": {
+    "alto": 855,
+    "ancho": 686,
+    "archivo": "ijerph-19-10911-g002.jpg",
+    "credito": {
+      "fuente": "Winzer E, Naderer B, Klein S, et al. Int J Environ Res Public Health. 2022;19(17):10911, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijerph191710911"
+    },
+    "pmcid": "PMC9518047",
+    "recorte": null
+  },
+  "/img/clases/elementos-del-mensaje-y-respuesta-en-redes.webp": {
+    "alto": 512,
+    "ancho": 704,
+    "archivo": "infodemiology_v2i2e40198_fig3.jpg",
+    "credito": {
+      "fuente": "DePaula N, Hagen L, Roytman S, et al. JMIR Infodemiology. 2022;2(2):e40198, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/40198"
+    },
+    "pmcid": "PMC9773105",
+    "recorte": null
+  },
+  "/img/clases/palabras-en-descripciones-de-pagos-a-organizaciones-de-pacientes.webp": {
+    "alto": 364,
+    "ancho": 740,
+    "archivo": "10.1177_00207314221083871-fig1.jpg",
+    "credito": {
+      "fuente": "Pashley D, Ozieranski P, Mulinari S. Int J Health Serv. 2022;52(3):347–62, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1177/00207314221083871"
+    },
+    "pmcid": "PMC9203660",
+    "recorte": null
+  },
+  "/img/clases/publicaciones-de-una-asociacion-de-diabetes-por-red.webp": {
+    "alto": 477,
+    "ancho": 800,
+    "archivo": "jmir_v22i9e21204_fig1.jpg",
+    "credito": {
+      "fuente": "Gabarron E, Larbi D, Dorronzoro E, et al. J Med Internet Res. 2020;22(9):e21204, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/21204"
+    },
+    "pmcid": "PMC7556374",
+    "recorte": null
+  }
+}
