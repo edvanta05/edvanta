@@ -12,7 +12,7 @@ export default {
   marcas: ['Renitec'],
   vias: ['Oral'],
   mecanismo: 'Inhibe la enzima convertidora de angiotensina, reduce la formación de angiotensina II y la secreción de aldosterona, y aumenta la bradicinina.',
-  actualizado: '2026-11-12',
+  actualizado: '2026-12-23',
   resumenCorto: 'IECA de referencia; reduce la mortalidad en insuficiencia cardíaca y es una opción de primera línea en hipertensión.',
   resumen: 'El enalapril es un profármaco que se transforma en enalaprilat, un inhibidor potente de la enzima convertidora de angiotensina. Reduce la formación de angiotensina II y la secreción de aldosterona, y aumenta la bradicinina, lo que explica su eficacia y también su efecto adverso más característico: la tos seca. Se usa en hipertensión, en insuficiencia cardíaca sintomática y en la prevención de la insuficiencia cardíaca en pacientes con disfunción ventricular asintomática.',
   datosClave: [
@@ -21,6 +21,7 @@ export default {
     ['Dosis habitual en hipertensión', '20 mg una vez al día; máximo 40 mg al día [1]'],
     ['Dosis en insuficiencia cardíaca', 'Inicio 2,5 mg; mantenimiento 20 mg; máximo 40 mg al día en dos tomas [1]'],
     ['Semivida efectiva', 'Unas 11 horas para el enalaprilato [1]'],
+    ['Embarazo', 'No se usa en ningún momento, tampoco si se está buscando [7]'],
     ['Colombia', 'Múltiples registros vigentes, solo y en combinación con hidroclorotiazida [4]'],
   ],
   secciones: [
@@ -102,7 +103,7 @@ export default {
           'Hipersensibilidad al enalapril, a otros IECA o a los excipientes.',
           'Antecedentes de angioedema asociado con un IECA.',
           'Angioedema hereditario o idiopático.',
-          'Segundo y tercer trimestre del embarazo.',
+          'Embarazo, en cualquier momento. La ficha técnica lo contraindica en el segundo y tercer trimestre y no lo recomienda en el primero; la guía AHA/ACC 2025 no lo acepta durante el embarazo ni cuando se está buscando [7].',
           'Uso concomitante con aliskirén en diabetes o insuficiencia renal (filtrado glomerular menor de 60 ml/min/1,73 m²).',
           'Uso con sacubitrilo/valsartán, o dentro de las 36 horas siguientes a su suspensión, por el riesgo de angioedema.',
         ] },
@@ -158,9 +159,10 @@ export default {
       titulo: 'Embarazo y lactancia',
       bloques: [
         { lista: [
-          'Embarazo: no se recomienda en el primer trimestre y está contraindicado en el segundo y tercero. La exposición fetal puede causar disminución de la función renal, oligohidramnios, retraso de la osificación del cráneo e hipotensión, insuficiencia renal e hiperpotasemia en el recién nacido [1].',
+          'Embarazo: no se usa en ningún momento. La guía AHA/ACC 2025 no lo acepta durante el embarazo ni cuando se está buscando [7]. La ficha técnica lo contraindica en el segundo y tercer trimestre y no lo recomienda en el primero [1]. La exposición fetal puede causar disminución de la función renal, oligohidramnios, retraso de la osificación del cráneo e hipotensión, insuficiencia renal e hiperpotasemia en el recién nacido [1].',
           'Lactancia: pasa en concentraciones muy bajas a la leche. No se recomienda en prematuros ni en las primeras semanas posparto; en lactantes mayores puede considerarse si el tratamiento es necesario para la madre, con observación del niño [1].',
         ] },
+        'Quien planea un embarazo debe cambiar antes a un antihipertensivo adecuado para esa etapa; la guía AHA/ACC 2025 prefiere labetalol y nifedipino de liberación prolongada [7]. Si el embarazo ya ocurrió, no se deja a la persona sin tratamiento: se comunica ese mismo día con su médico para cambiarlo.',
       ],
     },
     {
@@ -247,7 +249,7 @@ export default {
       ],
     },
   ],
-  referencias: [F.ftEnalapril, F.solvdTratamiento, F.solvdPrevencion, F.invimaCum, F.cipolle2012, F.ramalho2012],
+  referencias: [F.ftEnalapril, F.solvdTratamiento, F.solvdPrevencion, F.invimaCum, F.cipolle2012, F.ramalho2012, F.ahaCasos2025],
   enlaces: [
     ['Enalapril: para qué sirve y por qué produce tos', '/articulos/enalapril-para-que-sirve'],
     ['Medicamentos para la presión alta', '/articulos/medicamentos-para-la-presion-alta'],
