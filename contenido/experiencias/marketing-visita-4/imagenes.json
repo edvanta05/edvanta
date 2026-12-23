@@ -1,0 +1,74 @@
+{
+  "/img/clases/concentracion-de-la-prescripcion-entre-medicos.webp": {
+    "alto": 528,
+    "ancho": 709,
+    "archivo": "DAR-42-1472-g001.jpg",
+    "credito": {
+      "fuente": "Schaffer AL, Gisev N, Blyth FM, et al. Drug Alcohol Rev. 2023;42(6):1472–81, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1111/dar.13675"
+    },
+    "pmcid": "PMC10946566",
+    "recorte": null
+  },
+  "/img/clases/credibilidad-de-las-fuentes-de-informacion-de-medicos.webp": {
+    "alto": 571,
+    "ancho": 700,
+    "archivo": "fphar-12-801845-g002.jpg",
+    "credito": {
+      "fuente": "Zielińska M, Hermanowski T. Front Pharmacol. 2022;12:801845, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fphar.2021.801845"
+    },
+    "pmcid": "PMC8770910",
+    "recorte": null
+  },
+  "/img/clases/escala-de-autoevaluacion-de-habilidades-de-consulta.webp": {
+    "alto": 505,
+    "ancho": 781,
+    "archivo": "formative-v9-e71667-g001.jpg",
+    "credito": {
+      "fuente": "Tyrrell EG, Sandhu SK, Berry K, et al. JMIR Form Res. 2025;9:e71667, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/71667"
+    },
+    "pmcid": "PMC12634008",
+    "recorte": "0,0,781,505"
+  },
+  "/img/clases/grupos-de-medicos-segun-su-patron-de-prescripcion.webp": {
+    "alto": 1049,
+    "ancho": 709,
+    "archivo": "DAR-42-1472-g002.jpg",
+    "credito": {
+      "fuente": "Schaffer AL, Gisev N, Blyth FM, et al. Drug Alcohol Rev. 2023;42(6):1472–81, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1111/dar.13675"
+    },
+    "pmcid": "PMC10946566",
+    "recorte": null
+  },
+  "/img/clases/influencia-de-las-fuentes-en-la-prescripcion.webp": {
+    "alto": 561,
+    "ancho": 700,
+    "archivo": "fphar-12-801845-g003.jpg",
+    "credito": {
+      "fuente": "Zielińska M, Hermanowski T. Front Pharmacol. 2022;12:801845, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fphar.2021.801845"
+    },
+    "pmcid": "PMC8770910",
+    "recorte": null
+  },
+  "/img/clases/practica-simulada-con-rubrica-y-video.webp": {
+    "alto": 557,
+    "ancho": 737,
+    "archivo": "pharmacy-11-00005-g001.jpg",
+    "credito": {
+      "fuente": "Bartlett A, Pace J, Arora A, et al. Pharmacy (Basel). 2022;11(1):5, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmacy11010005"
+    },
+    "pmcid": "PMC9844287",
+    "recorte": null
+  }
+}
