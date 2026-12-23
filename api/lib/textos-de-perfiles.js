@@ -16,10 +16,11 @@
  */
 import { TEXTOS_CARRERAS } from './textos-perfiles/carreras.js';
 import { TEXTOS_COMPETENCIAS } from './textos-perfiles/competencias.js';
+import { TEXTOS_RUTAS } from './textos-perfiles/rutas.js';
 
 export const TEXTOS_DE_PERFILES = {
   carrera: TEXTOS_CARRERAS,
-  ruta: {},
+  ruta: TEXTOS_RUTAS,
   competencia: TEXTOS_COMPETENCIAS,
 };
 

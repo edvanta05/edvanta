@@ -33,6 +33,15 @@ describe('textos de carreras, rutas y competencias', () => {
     }
   });
 
+  // Las 11 rutas llegaban a Google con unas 130 palabras.
+  it('las 11 rutas tienen texto y cada una pasa de 180 palabras', () => {
+    expect(Object.keys(TEXTOS_DE_PERFILES.ruta).length).toBe(11);
+    for (const [slug, t] of Object.entries(TEXTOS_DE_PERFILES.ruta)) {
+      const palabras = htmlDeTextoDePerfil(t).replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+      expect(palabras, slug).toBeGreaterThan(180);
+    }
+  });
+
   it('cada texto está completo y sus enlaces existen', () => {
     for (const [tipo, textos] of Object.entries(TEXTOS_DE_PERFILES)) {
       for (const [slug, t] of Object.entries(textos)) {

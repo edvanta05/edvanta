@@ -23,6 +23,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
+import { htmlDeTextoDePortada, textoDePortada } from '../src/data/edvanta/textosDePortada.js';
 import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -99,7 +100,10 @@ function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edva
   }
   const scripts = jsonLd.map((j) => `    <script type="application/ld+json" data-prerender>${JSON.stringify(j).replaceAll('</', '<\\/')}</script>`).join('\n');
   if (scripts) html = html.replace('</head>', `${scripts}\n  </head>`);
-  if (cuerpo) html = conContenidoEstatico(html, cuerpo);
+  // 23-dic-2026: las portadas que llegaban a Google con menos de cincuenta
+  // palabras llevan su texto editorial, el mismo que pinta <TextoDePortada />.
+  const portada = htmlDeTextoDePortada(textoDePortada(canonical.replace(SITIO, '') || '/'));
+  if (cuerpo || portada) html = conContenidoEstatico(html, `${cuerpo}${portada}`);
   return html;
 }
 
