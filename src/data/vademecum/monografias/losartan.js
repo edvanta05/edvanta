@@ -12,7 +12,7 @@ export default {
   marcas: ['Cozaar'],
   vias: ['Oral'],
   mecanismo: 'Bloquea de forma selectiva el receptor AT1 de la angiotensina II, reduce la vasoconstricción y la secreción de aldosterona, sin inhibir la enzima convertidora de angiotensina.',
-  actualizado: '2026-11-12',
+  actualizado: '2026-12-23',
   resumenCorto: 'antagonista AT1; base del tratamiento de la hipertensión y de la nefropatía diabética, con evidencia en LIFE y RENAAL.',
   resumen: 'El losartán fue el primer antagonista oral del receptor AT1 de la angiotensina II disponible en clínica. Bloquea la acción de la angiotensina II sin inhibir la ECA, por lo que produce menos tos que los IECA. Se usa en hipertensión, en la nefropatía diabética con proteinuria, en la insuficiencia cardíaca cuando un IECA no es adecuado y para reducir el riesgo de accidente cerebrovascular en hipertensos con hipertrofia ventricular izquierda.',
   datosClave: [
@@ -21,6 +21,7 @@ export default {
     ['Dosis habitual en hipertensión', '50 mg una vez al día; máximo 100 mg al día [1]'],
     ['Semivida', 'Unas 2 horas el losartán y 6 a 9 horas su metabolito activo [1]'],
     ['Eliminación', 'Renal y biliar; no requiere ajuste inicial en insuficiencia renal [1]'],
+    ['Embarazo', 'No se usa en ningún momento, tampoco si se está buscando [7]'],
     ['Colombia', 'Múltiples registros vigentes, solo y en combinación con hidroclorotiazida [4]'],
   ],
   secciones: [
@@ -103,7 +104,7 @@ export default {
         'Contraindicaciones de la ficha técnica [1]:',
         { lista: [
           'Hipersensibilidad al losartán o a los excipientes.',
-          'Segundo y tercer trimestre del embarazo.',
+          'Embarazo, en cualquier momento. La ficha técnica lo contraindica en el segundo y tercer trimestre y no lo recomienda en el primero; la guía AHA/ACC 2025 no lo acepta durante el embarazo ni cuando se está buscando [7].',
           'Insuficiencia hepática grave.',
           'Uso concomitante con aliskirén en pacientes con diabetes o insuficiencia renal (filtrado glomerular menor de 60 ml/min/1,73 m²).',
         ] },
@@ -155,10 +156,10 @@ export default {
       titulo: 'Embarazo y lactancia',
       bloques: [
         { lista: [
-          'Embarazo: no se recomienda en el primer trimestre y está contraindicado en el segundo y tercero. La exposición fetal a los ARA-II en el segundo y tercer trimestre puede causar disminución de la función renal, oligohidramnios, retraso de la osificación del cráneo e hipotensión, insuficiencia renal e hiperpotasemia en el recién nacido [1].',
+          'Embarazo: no se usa en ningún momento. La guía AHA/ACC 2025 no lo acepta durante el embarazo ni cuando se está buscando [7]. La ficha técnica lo contraindica en el segundo y tercer trimestre y no lo recomienda en el primero [1]. La exposición fetal a los ARA-II en el segundo y tercer trimestre puede causar disminución de la función renal, oligohidramnios, retraso de la osificación del cráneo e hipotensión, insuficiencia renal e hiperpotasemia en el recién nacido [1].',
           'Lactancia: no hay información suficiente; no se recomienda y se prefieren alternativas con mejor perfil de seguridad, sobre todo en recién nacidos o prematuros [1].',
         ] },
-        'Las pacientes que planean un embarazo deben cambiar a un antihipertensivo con perfil de seguridad establecido para el embarazo antes de la concepción, no cuando el embarazo ya está confirmado [1].',
+        'Las pacientes que planean un embarazo deben cambiar a un antihipertensivo con perfil de seguridad establecido para el embarazo antes de la concepción, no cuando el embarazo ya está confirmado [1]. Si el embarazo ya ocurrió, no se deja a la persona sin tratamiento: se comunica ese mismo día con su médico para cambiarlo.',
       ],
     },
     {
@@ -247,7 +248,7 @@ export default {
       ],
     },
   ],
-  referencias: [F.ftLosartan, F.life, F.renaal, F.invimaCum, F.cipolle2012, F.ramalho2012],
+  referencias: [F.ftLosartan, F.life, F.renaal, F.invimaCum, F.cipolle2012, F.ramalho2012, F.ahaCasos2025],
   enlaces: [
     ['Losartán: para qué sirve, cómo se toma y efectos secundarios', '/articulos/losartan-para-que-sirve'],
     ['Medicamentos para la presión alta', '/articulos/medicamentos-para-la-presion-alta'],

@@ -1,0 +1,738 @@
+{
+ "fecha": "2026-12-23",
+ "base": "https://edvanta.co",
+ "robots": {
+  "estado": 200,
+  "senales": [],
+  "sitemaps": [
+   "https://edvanta.co/sitemap-index.xml"
+  ]
+ },
+ "bots": [
+  {
+   "nombre": "Googlebot",
+   "uso": "Google y AI Overviews",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "Bingbot",
+   "uso": "Bing, Copilot y la búsqueda de ChatGPT",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "OAI-SearchBot",
+   "uso": "búsqueda de ChatGPT",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "ChatGPT-User",
+   "uso": "ChatGPT abre una página que pidió alguien",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "Claude-SearchBot",
+   "uso": "búsqueda de Claude",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "Claude-User",
+   "uso": "Claude abre una página que pidió alguien",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "PerplexityBot",
+   "uso": "índice de búsqueda de Perplexity",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "Perplexity-User",
+   "uso": "Perplexity abre una página que pidió alguien",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "Applebot",
+   "uso": "Siri, Spotlight y Apple Intelligence",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "DuckAssistBot",
+   "uso": "respuestas de DuckDuckGo",
+   "tipo": "busqueda",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "GPTBot",
+   "uso": "entrenamiento de OpenAI",
+   "tipo": "entrenamiento",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "ClaudeBot",
+   "uso": "entrenamiento de Anthropic",
+   "tipo": "entrenamiento",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "CCBot",
+   "uso": "Common Crawl (entrenamiento)",
+   "tipo": "entrenamiento",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "Bytespider",
+   "uso": "entrenamiento de ByteDance",
+   "tipo": "entrenamiento",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "meta-externalagent",
+   "uso": "entrenamiento de Meta",
+   "tipo": "entrenamiento",
+   "regla": "permitido",
+   "estado": 200,
+   "bloqueado": false
+  },
+  {
+   "nombre": "Google-Extended",
+   "uso": "Gemini y Vertex (solo token de robots.txt)",
+   "tipo": "entrenamiento",
+   "regla": "permitido",
+   "estado": "—",
+   "bloqueado": false
+  },
+  {
+   "nombre": "Applebot-Extended",
+   "uso": "entrenamiento de Apple (solo token de robots.txt)",
+   "tipo": "entrenamiento",
+   "regla": "permitido",
+   "estado": "—",
+   "bloqueado": false
+  }
+ ],
+ "llms": {
+  "estado": 200,
+  "kb": 6,
+  "enlaces": 39,
+  "titulo": "Edvanta"
+ },
+ "sitemaps": [
+  {
+   "url": "/sitemap-paginas.xml",
+   "estado": 200,
+   "urls": 142,
+   "fechaComun": "2026-12-23",
+   "pctFechaComun": 73
+  },
+  {
+   "url": "/sitemap-salud.xml",
+   "estado": 200,
+   "urls": 298,
+   "fechaComun": "2026-11-16",
+   "pctFechaComun": 23
+  },
+  {
+   "url": "/sitemap-brasil.xml",
+   "estado": 200,
+   "urls": 1,
+   "fechaComun": "2026-12-23",
+   "pctFechaComun": 100
+  },
+  {
+   "url": "/sitemap-herramientas.xml",
+   "estado": 200,
+   "urls": 10,
+   "fechaComun": "2026-12-23",
+   "pctFechaComun": 100
+  },
+  {
+   "url": "/sitemap-articulos.xml",
+   "estado": 200,
+   "urls": 603,
+   "fechaComun": "2026-11-21",
+   "pctFechaComun": 17
+  },
+  {
+   "url": "/sitemap-articulos-comunidades.xml",
+   "estado": 200,
+   "urls": 10,
+   "fechaComun": "2026-11-25",
+   "pctFechaComun": 100
+  },
+  {
+   "url": "/sitemap-cursos.xml",
+   "estado": 200,
+   "urls": 935,
+   "fechaComun": "2026-12-23",
+   "pctFechaComun": 23
+  },
+  {
+   "url": "/sitemap-profesional.xml",
+   "estado": 200,
+   "urls": 72,
+   "fechaComun": "2026-10-29",
+   "pctFechaComun": 36
+  }
+ ],
+ "paginas": [
+  {
+   "plantilla": "Inicio",
+   "url": "https://edvanta.co/",
+   "estado": 200,
+   "ms": 18,
+   "cache": "",
+   "titulo": "Edvanta | Cursos de farmacia online con certificado",
+   "descripcion": "Cursos online de farmacia clínica, farmacología, calidad y regulación con certificado. Primera unidad gratis, guías, vademécum y grupos de apoyo.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/og-edvanta.png",
+   "lang": "es-CO",
+   "h1": [
+    "Estudia online y certifica tus conocimientos."
+   ],
+   "jsonLd": 1,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": false,
+   "fechaMod": false,
+   "revisor": false,
+   "palabras": 1109,
+   "internos": 168,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 16,
+   "faq": false,
+   "preguntas": 0,
+   "tablas": 0,
+   "fechaVisible": false
+  },
+  {
+   "plantilla": "Artículo de salud",
+   "url": "https://edvanta.co/articulos/cefalexina-para-que-sirve",
+   "estado": 200,
+   "ms": 157,
+   "cache": "",
+   "titulo": "Cefalexina: para qué sirve, garganta y cada cuánto se toma",
+   "descripcion": "Para qué sirve la cefalexina, si sirve para la garganta o la gripe, cada cuánto se toma, alergia a la penicilina y efectos secundarios.",
+   "robots": "index,follow",
+   "canonical": "https://edvanta.co/articulos/cefalexina-para-que-sirve",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/temas/antibioticos.webp",
+   "lang": "es-CO",
+   "h1": [
+    "Cefalexina: para qué sirve, cómo se toma y efectos secundarios"
+   ],
+   "jsonLd": 2,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "MedicalWebPage",
+    "ImageObject",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": true,
+   "fechaMod": true,
+   "revisor": true,
+   "palabras": 2146,
+   "internos": 20,
+   "externos": 4,
+   "autoridad": 3,
+   "primerParrafo": 24,
+   "faq": true,
+   "preguntas": 12,
+   "tablas": 3,
+   "fechaVisible": true
+  },
+  {
+   "plantilla": "Artículo regulatorio",
+   "url": "https://edvanta.co/articulos/como-consultar-registro-sanitario-invima",
+   "estado": 200,
+   "ms": 80,
+   "cache": "",
+   "titulo": "Registro sanitario INVIMA: cómo consultarlo paso a paso",
+   "descripcion": "Consulta gratis el registro sanitario INVIMA de un medicamento, alimento o suplemento: paso a paso con capturas, qué revisar y qué hacer si no aparece.",
+   "robots": "index,follow",
+   "canonical": "https://edvanta.co/articulos/como-consultar-registro-sanitario-invima",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/temas/registro-sanitario-invima.webp",
+   "lang": "es-CO",
+   "h1": [
+    "Cómo consultar el registro sanitario INVIMA de un medicamento, alimento o suplemento"
+   ],
+   "jsonLd": 2,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "MedicalWebPage",
+    "ImageObject",
+    "Person",
+    "WebPage",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": true,
+   "fechaMod": true,
+   "revisor": true,
+   "palabras": 2027,
+   "internos": 15,
+   "externos": 14,
+   "autoridad": 13,
+   "primerParrafo": 30,
+   "faq": true,
+   "preguntas": 10,
+   "tablas": 3,
+   "fechaVisible": true
+  },
+  {
+   "plantilla": "Artículo de lote masivo (noindex)",
+   "url": "https://edvanta.co/articulos/aplicar-aseguramiento-de-la-calidad-farmaceutica-en-el-trabajo",
+   "estado": 200,
+   "ms": 143,
+   "cache": "",
+   "titulo": "aseguramiento de la calidad en el trabajo: ejemplos",
+   "descripcion": "Aseguramiento de la Calidad Farmacéutica en el trabajo: tareas por rol, evidencia para documentar y un proyecto pequeño de tres semanas.",
+   "robots": "noindex,follow",
+   "canonical": "https://edvanta.co/articulos/aplicar-aseguramiento-de-la-calidad-farmaceutica-en-el-trabajo",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/temas/aseguramiento-de-calidad-y-auditoria.webp",
+   "lang": "es-CO",
+   "h1": [
+    "Aseguramiento de la Calidad Farmacéutica en el trabajo: ejemplos por rol"
+   ],
+   "jsonLd": 2,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "Article",
+    "ImageObject",
+    "WebPage",
+    "CreativeWorkSeries",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": true,
+   "fechaMod": true,
+   "revisor": false,
+   "palabras": 1800,
+   "internos": 40,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 21,
+   "faq": true,
+   "preguntas": 3,
+   "tablas": 3,
+   "fechaVisible": true
+  },
+  {
+   "plantilla": "Monografía del vademécum",
+   "url": "https://edvanta.co/vademecum/orlistat",
+   "estado": 200,
+   "ms": 120,
+   "cache": "",
+   "titulo": "Orlistat: farmacología, interacciones y atención al paciente",
+   "descripcion": "Orlistat 120 mg: farmacoquímica de la β-lactona, mecanismo, farmacocinética, interacciones, reacciones adversas, ensayo XENDOS y atención farmacéutica.",
+   "robots": "index,follow",
+   "canonical": "https://edvanta.co/vademecum/orlistat",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/og-edvanta.png",
+   "lang": "es-CO",
+   "h1": [
+    "Orlistat: farmacología, farmacocinética y atención farmacéutica en obesidad"
+   ],
+   "jsonLd": 3,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "MedicalWebPage",
+    "Substance",
+    "MedicalCode",
+    "Person",
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": true,
+   "fechaMod": true,
+   "revisor": true,
+   "palabras": 2002,
+   "internos": 95,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 17,
+   "faq": false,
+   "preguntas": 0,
+   "tablas": 7,
+   "fechaVisible": true
+  },
+  {
+   "plantilla": "Ficha de curso propio",
+   "url": "https://edvanta.co/curso-de-registro-sanitario-de-medicamentos-ante-el-invima",
+   "estado": 200,
+   "ms": 187,
+   "cache": "",
+   "titulo": "Curso de registro sanitario INVIMA online con certificado",
+   "descripcion": "Curso de registro sanitario INVIMA online para obtener el registro sanitario nuevo de medicamentos en Colombia: concepto, vigencia. Con certificado.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/curso-de-registro-sanitario-de-medicamentos-ante-el-invima",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/og-edvanta.png",
+   "lang": "es-CO",
+   "h1": [
+    "Curso de Registro Sanitario de Medicamentos ante el INVIMA"
+   ],
+   "jsonLd": 4,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "Course",
+    "Person",
+    "Offer",
+    "CourseInstance",
+    "Syllabus",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": true,
+   "fechaMod": true,
+   "revisor": false,
+   "palabras": 1287,
+   "internos": 67,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 24,
+   "faq": true,
+   "preguntas": 9,
+   "tablas": 0,
+   "fechaVisible": false
+  },
+  {
+   "plantilla": "Clase abierta",
+   "url": "https://edvanta.co/curso-de-buenas-practicas-de-laboratorio-bpl/clase/introduccion-al-curso-que-son-las-bpl-y-por-que-importan",
+   "estado": 200,
+   "ms": 142,
+   "cache": "",
+   "titulo": "Introducción al curso: ¿qué son las BPL y por qué importan",
+   "descripcion": "Introducción al curso: ¿qué son las BPL y por qué importan al QF en Colombia?. Clase gratis, con casos y referencias.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/curso-de-buenas-practicas-de-laboratorio-bpl/clase/introduccion-al-curso-que-son-las-bpl-y-por-que-importan",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/cursos/portadas-2026/buenas-practicas-laboratorio.webp",
+   "lang": "es-CO",
+   "h1": [
+    "Introducción al curso: ¿qué son las BPL y por qué importan al QF en Colombia?"
+   ],
+   "jsonLd": 5,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "WebPage",
+    "ImageObject",
+    "LearningResource",
+    "Course",
+    "CreativeWork",
+    "BreadcrumbList",
+    "ListItem",
+    "FAQPage",
+    "Question",
+    "Answer"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": true,
+   "fechaMod": true,
+   "revisor": false,
+   "palabras": 1590,
+   "internos": 49,
+   "externos": 5,
+   "autoridad": 2,
+   "primerParrafo": 32,
+   "faq": true,
+   "preguntas": 0,
+   "tablas": 0,
+   "fechaVisible": false
+  },
+  {
+   "plantilla": "Catálogo de cursos",
+   "url": "https://edvanta.co/cursos",
+   "estado": 200,
+   "ms": 177,
+   "cache": "",
+   "titulo": "Cursos online de farmacia, calidad y regulatorios | Edvanta",
+   "descripcion": "Cursos online para químicos farmacéuticos, regentes y equipos de salud: calidad, BPM, asuntos regulatorios, farmacología y más. Propios y seleccionados.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/cursos",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/og-edvanta.png",
+   "lang": "es-CO",
+   "h1": [
+    "Cursos online de farmacia, calidad y regulatorios"
+   ],
+   "jsonLd": 3,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "CollectionPage",
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": true,
+   "fechaMod": true,
+   "revisor": false,
+   "palabras": 963,
+   "internos": 244,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 20,
+   "faq": false,
+   "preguntas": 0,
+   "tablas": 0,
+   "fechaVisible": false
+  },
+  {
+   "plantilla": "Hub de carreras",
+   "url": "https://edvanta.co/carreras",
+   "estado": 200,
+   "ms": 79,
+   "cache": "",
+   "titulo": "Carreras farmacéuticas en Colombia | Edvanta",
+   "descripcion": "Carreras, maestrías, especializaciones, diplomados, empleo, prácticas y herramientas para el profesional farmacéutico en Colombia.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/carreras",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/og-edvanta.png",
+   "lang": "es-CO",
+   "h1": [
+    "Carreras farmacéuticas en Colombia"
+   ],
+   "jsonLd": 3,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "CollectionPage",
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": true,
+   "fechaMod": true,
+   "revisor": false,
+   "palabras": 143,
+   "internos": 16,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 0,
+   "faq": false,
+   "preguntas": 0,
+   "tablas": 0,
+   "fechaVisible": false
+  },
+  {
+   "plantilla": "Contigo (pacientes)",
+   "url": "https://edvanta.co/contigo",
+   "estado": 200,
+   "ms": 84,
+   "cache": "",
+   "titulo": "Edvanta Contigo | Acompañamiento educativo en salud",
+   "descripcion": "Comprende tu tratamiento, organiza tu cuidado y encuentra profesionales que puedan ayudarte.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/contigo",
+   "hreflang": [],
+   "ogImage": "https://edvanta.co/img/fotos/pacientes-taller.webp",
+   "lang": "es-CO",
+   "h1": [
+    "Tu salud merece un espacio que te acompañe"
+   ],
+   "jsonLd": 3,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "CollectionPage",
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": false,
+   "fechaMod": true,
+   "revisor": false,
+   "palabras": 542,
+   "internos": 62,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 36,
+   "faq": false,
+   "preguntas": 0,
+   "tablas": 0,
+   "fechaVisible": false
+  },
+  {
+   "plantilla": "Edvanta Brasil",
+   "url": "https://edvanta.co/br",
+   "estado": 200,
+   "ms": 103,
+   "cache": "",
+   "titulo": "Edvanta Brasil | Educação farmacêutica em português",
+   "descripcion": "Artigos, cursos e guias em português para farmacêuticos, estudantes, pacientes e instituições no Brasil.",
+   "robots": "index, follow, max-image-preview:large",
+   "canonical": "https://edvanta.co/br",
+   "hreflang": [
+    "pt-BR",
+    "es-CO"
+   ],
+   "ogImage": "https://edvanta.co/img/og-edvanta.png",
+   "lang": "pt-BR",
+   "h1": [
+    "Educação farmacêutica para aprender, aplicar e avançar."
+   ],
+   "jsonLd": 3,
+   "tipos": [
+    "Organization",
+    "PostalAddress",
+    "Place",
+    "WebSite",
+    "CollectionPage",
+    "BreadcrumbList",
+    "ListItem"
+   ],
+   "sinContexto": 0,
+   "invalidos": 0,
+   "autor": true,
+   "fechaMod": true,
+   "revisor": false,
+   "palabras": 146,
+   "internos": 22,
+   "externos": 0,
+   "autoridad": 0,
+   "primerParrafo": 20,
+   "faq": false,
+   "preguntas": 0,
+   "tablas": 0,
+   "fechaVisible": false
+  }
+ ],
+ "hallazgos": [
+  {
+   "nivel": "ojo",
+   "donde": "Artículo de lote masivo (noindex) (/articulos/aplicar-aseguramiento-de-la-calidad-farmaceutica-en-el-trabajo)",
+   "texto": "robots «noindex,follow» (¿es intencional?)"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Artículo de lote masivo (noindex) (/articulos/aplicar-aseguramiento-de-la-calidad-farmaceutica-en-el-trabajo)",
+   "texto": "sin enlaces a fuentes oficiales o académicas"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Monografía del vademécum (/vademecum/orlistat)",
+   "texto": "primer párrafo de 17 palabras (la respuesta citable va en 25-80)"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Monografía del vademécum (/vademecum/orlistat)",
+   "texto": "sin enlaces a fuentes oficiales o académicas"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Clase abierta (/curso-de-buenas-practicas-de-laboratorio-bpl/clase/introduccion-al-curso-que-son-las-bpl-y-por-que-importan)",
+   "texto": "sin fecha visible de actualización o revisión"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Hub de carreras (/carreras)",
+   "texto": "solo 143 palabras sin JavaScript"
+  },
+  {
+   "nivel": "ojo",
+   "donde": "Edvanta Brasil (/br)",
+   "texto": "solo 146 palabras sin JavaScript"
+  }
+ ]
+}

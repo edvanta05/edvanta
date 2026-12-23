@@ -88,6 +88,14 @@ SEO para estudiantes y materias de Química Farmacéutica (1.000 artículos):
 npm.cmd run seo:estudiantes1000
 ```
 
+Fecha de las páginas fijas en el mapa del sitio (ejecutar tras cambiar el
+texto de las páginas fijas, las herramientas o las guías, antes de publicar;
+el build de producción no tiene historia de git y lee el sello):
+
+```bash
+node scripts/sellar-fechas.mjs
+```
+
 Windows note: use `npm.cmd` if PowerShell blocks `npm.ps1`.
 
 ## Key Files

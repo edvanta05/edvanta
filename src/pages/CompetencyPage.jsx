@@ -8,6 +8,8 @@ import { CargandoPagina, EnDosTonos, FilaCurso, NoAbre } from '../components/edv
 import { apiUrl } from '../config/api';
 import { updatePageSeo } from '../utils/seo';
 import { metaDeCompetencia } from '../../api/lib/meta-seo.js';
+import { faqDeTextoDePerfil, textoDePerfil } from '../../api/lib/textos-de-perfiles.js';
+import TextoDePerfil from '../components/edvanta/TextoDePerfil';
 import { trackEvent } from '../utils/analytics';
 
 const TYPE_LABELS = {
@@ -76,14 +78,14 @@ export default function CompetencyPage() {
       description: metaDeCompetencia(skill).descripcion,
       canonical: `https://edvanta.co/competencias/${skill.slug}`,
       jsonLdId: 'skill-detail',
-      jsonLd: {
+      jsonLd: [{
         '@context': 'https://schema.org',
         '@type': 'DefinedTerm',
         name: skill.name,
         description: skill.description,
         inDefinedTermSet: 'Competencias profesionales Edvanta',
         url: `https://edvanta.co/competencias/${skill.slug}`,
-      },
+      }, faqDeTextoDePerfil(textoDePerfil('competencia', skill.slug))].filter(Boolean),
     });
   }, [skill]);
 
@@ -197,6 +199,7 @@ export default function CompetencyPage() {
             </div>
           </section>
         </div>
+        <TextoDePerfil tipo="competencia" slug={skill.slug} />
       </main>
       <SiteFooter />
     </div>

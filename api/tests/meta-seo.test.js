@@ -10,7 +10,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   descripcionConCierre, descripcionDeCurso, limpiarDescripcion, metaDeCarrera, metaDeCompetencia, metaDeRuta,
-  recortarDescripcion, tituloConMarca, tituloDeCurso, tituloQueCabe,
+  recortarDescripcion, tituloConMarca, tituloCorto, tituloDeCurso, tituloQueCabe,
 } from '../lib/meta-seo.js';
 import { META_DE_PROPIOS, PALABRA_CLAVE_DE_PROPIOS } from '../lib/seo-cursos-propios.js';
 
@@ -38,8 +38,19 @@ describe('reglas generales', () => {
   it('elige el primer título que cabe y pone la marca solo si cabe', () => {
     expect(tituloQueCabe(['a'.repeat(70), 'b'.repeat(50)])).toBe('b'.repeat(50));
     expect(tituloConMarca('Cursos de calidad')).toBe('Cursos de calidad | Edvanta');
+  });
+
+  // Desde el 23-dic-2026 ningún título pasa de 60: Google corta ahí y lo que
+  // queda fuera no se lee. El recorte respeta el límite de cláusula.
+  it('recorta el título que no cabe, sin «…» y sin repetirse', () => {
     const largo = 'Adherencia terapéutica: intervenciones farmacéuticas efectivas';
-    expect(tituloConMarca(largo)).toBe(largo);
+    expect(tituloConMarca(largo)).toBe('Adherencia terapéutica: intervenciones farmacéuticas');
+    expect(tituloCorto('Salud tiroidea: hipotiroidismo, Hashimoto y levotiroxina | Edvanta Contigo'))
+      .toBe('Salud tiroidea: hipotiroidismo, Hashimoto y levotiroxina');
+    expect(tituloCorto('Caldo de huesos para la tiroides: receta, nutrientes y beneficios'))
+      .toBe('Caldo de huesos para la tiroides: receta, nutrientes');
+    expect(tituloCorto('Corto')).toBe('Corto');
+    expect(tituloCorto('x'.repeat(80)).length).toBeLessThanOrEqual(60);
   });
 
   it('recorta en una frase o una coma, sin «…»', () => {
@@ -94,9 +105,11 @@ describe('cursos', () => {
     expect(`${tituloDeCurso(f, 'Curso de X')} ${d}`).not.toMatch(/gratis/i);
   });
 
-  it('un nombre que no cabe queda sin adornos', () => {
+  it('un nombre que no cabe queda sin adornos y recortado a 60', () => {
     const n = 'Curso de Advanced Certification in Pharmacovigilance and Drug Safety';
-    expect(tituloDeCurso(curado({ proveedor: { nombre: 'Udemy' } }), n)).toBe(n);
+    const t = tituloDeCurso(curado({ proveedor: { nombre: 'Udemy' } }), n);
+    expect(t).toBe('Curso de Advanced Certification in Pharmacovigilance');
+    expect(t.length).toBeLessThanOrEqual(60);
   });
 
   it('un nombre largo con subtítulo se queda con lo de antes de los dos puntos', () => {

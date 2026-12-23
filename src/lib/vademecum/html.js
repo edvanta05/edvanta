@@ -144,9 +144,51 @@ export function htmlDeClases({ clases = [], cursos = [] } = {}) {
 }
 
 /** Cuerpo HTML de una página del vademécum (sin el h1, que pone el prerender). */
+/**
+ * El resumen de la página, partido en párrafos.
+ *
+ * 23-dic-2026. El HTML del prerender abría con la tabla de datos clave:
+ * la primera frase que leían Google y los asistentes era «Clase:
+ * Biguanida». El resumen ya estaba escrito y verificado en cada
+ * monografía, y la aplicación lo muestra bajo el título, pero no
+ * llegaba al HTML. Aquí se imprime tal cual, sin cambiar una palabra;
+ * si pasa de unas 70 palabras se corta entre oraciones, para que la
+ * respuesta citable quede en el primer párrafo y el resto siga abajo.
+ */
+export function parrafosDeResumen(resumen, maximo = 70) {
+  const texto = String(resumen || '').trim();
+  if (!texto) return [];
+  const palabras = (s) => s.trim().split(/\s+/).filter(Boolean).length;
+  if (palabras(texto) <= maximo) return [texto];
+  const oraciones = texto.match(/[^.]+\.(?:\s|$)|[^.]+$/g) || [texto];
+  const primero = [];
+  let n = 0;
+  let i = 0;
+  for (; i < oraciones.length; i++) {
+    const siguiente = n + palabras(oraciones[i]);
+    if (primero.length && siguiente > maximo) break;
+    primero.push(oraciones[i]);
+    n = siguiente;
+  }
+  const resto = oraciones.slice(i).join('').trim();
+  return resto ? [primero.join('').trim(), resto] : [primero.join('').trim()];
+}
+
+const DIA = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+/** «2026-11-12» → «12 de noviembre de 2026». */
+export function fechaLarga(iso) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ''));
+  if (!m) return '';
+  return `${Number(m[3])} de ${DIA[Number(m[2]) - 1]} de ${m[1]}`;
+}
+
 export function htmlDePagina(pagina, { hijos = [], enlaces = [], clases = null, casosHtml = '' } = {}) {
   const partes = [];
   const secciones = partesDe(pagina).flatMap((x) => x.secciones);
+  for (const parrafo of parrafosDeResumen(pagina.resumen)) partes.push(`<p>${conCitas(parrafo)}</p>`);
+  if (pagina.actualizado) {
+    partes.push(`<p>Información para profesionales de la salud · Actualizado el <time datetime="${esc(pagina.actualizado)}">${esc(fechaLarga(pagina.actualizado))}</time></p>`);
+  }
   if (pagina.datosClave?.length) {
     partes.push(`<table><tbody>${pagina.datosClave.map(([k, v]) => `<tr><th>${conCitas(k)}</th><td>${conCitas(v)}</td></tr>`).join('')}</tbody></table>`);
   }
@@ -162,7 +204,19 @@ export function htmlDePagina(pagina, { hijos = [], enlaces = [], clases = null, 
   if (enlaces.length) {
     partes.push(`<section><h2>Para seguir leyendo</h2><ul>${enlaces.map(([t, u]) => `<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('')}</ul></section>`);
   }
-  partes.push(`<section id="referencias"><h2>Referencias</h2><ol>${(pagina.referencias || []).map((r, i) => `<li id="ref-${i + 1}">${esc(r.texto)}</li>`).join('')}</ol></section>`);
+  // La aplicación enlaza cada referencia a su fuente (CIMA, DailyMed,
+  // PubMed, INVIMA); el HTML las escribía como texto plano, así que
+  // ninguna de las 167 páginas enlazaba una fuente oficial.
+  partes.push(`<section id="referencias"><h2>Referencias</h2><ol>${(pagina.referencias || []).map((r, i) => {
+    const texto = esc(r.texto);
+    const url = esc(r.url || '');
+    // La cita Vancouver ya termina en «Disponible en: <url>»: se enlaza
+    // esa misma dirección en lugar de repetirla.
+    const cuerpo = !url ? texto
+      : texto.includes(url) ? texto.replace(url, `<a href="${url}" rel="noopener" target="_blank">${url}</a>`)
+      : `${texto} <a href="${url}" rel="noopener" target="_blank">${url}</a>`;
+    return `<li id="ref-${i + 1}">${cuerpo}</li>`;
+  }).join('')}</ol></section>`);
   partes.push('<p>Información para profesionales de la salud, basada en las fichas técnicas y la literatura citada. No reemplaza la ficha técnica vigente ni el criterio clínico.</p>');
   return partes.join('');
 }

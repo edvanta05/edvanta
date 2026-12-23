@@ -373,6 +373,7 @@ function Clase({ d, ruta }) {
               minutos ? `${minutos} minutos de estudio` : null,
               revision && <>Verificada por <Link to={revision.perfil}>{revision.nombre}</Link>, {revision.profesion.toLowerCase()}</>,
               revision && <>Revisada el <time dateTime={revision.fecha}>{fechaLarga(revision.fecha)}</time></>,
+              !revision && d.modificada && <>Actualizada el <time dateTime={d.modificada}>{fechaLarga(d.modificada)}</time></>,
             ]}
             marca={marca}
             aviso={aviso && !ventana ? <>{aviso} <Link to={`/aula/${curso.slug}/clase/${clase.slug}`}>Ver la clase en mi aula</Link></> : null}

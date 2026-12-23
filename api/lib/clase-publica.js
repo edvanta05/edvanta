@@ -430,9 +430,17 @@ export function htmlDeQueSigue(sigue, curso) {
 
 // ── HTML del servidor ───────────────────────────────────────
 
-/** Verificación: quién revisó la clase y cuándo. */
-export function htmlDeRevision(revision = REVISION_DE_CLASES) {
-  if (!revision) return '';
+/**
+ * Verificación: quién revisó la clase y cuándo. Sin revisión vigente se muestra
+ * igual la fecha de actualización, que el chequeo GEO/SEO pide ver en la página
+ * (el JSON-LD ya la lleva en `dateModified`).
+ */
+export function htmlDeRevision(revision = REVISION_DE_CLASES, modificada = null) {
+  if (!revision) {
+    const fecha = modificada || null;
+    if (!fecha) return '';
+    return `<p class="revision">Publicada por Edvanta · Actualizada el <time datetime="${esc(fecha)}">${esc(fechaLarga(fecha))}</time></p>`;
+  }
   return `<p class="revision">Verificada por <a href="${esc(revision.perfil)}">${esc(revision.nombre)}</a>, ${esc(revision.profesion.toLowerCase())} · Revisada el <time datetime="${esc(revision.fecha)}">${esc(fechaLarga(revision.fecha))}</time></p>`;
 }
 
@@ -454,7 +462,7 @@ export function cuerpoDeClase(datos) {
     `<nav aria-label="Ruta de navegación"><a href="/">Inicio</a> › <a href="/cursos">Cursos</a> › <a href="${esc(cursoRuta)}">${esc(curso.nombre)}</a> › <span>${esc(clase.titulo)}</span></nav>`,
     `<p>${esc(clase.unidad)} · Clase ${datos.numero} de ${datos.total}</p>`,
     `<h1>${esc(clase.titulo)}</h1>`,
-    htmlDeRevision(datos.revision),
+    htmlDeRevision(datos.revision, datos.modificada),
     `<p>Clase del <a href="${esc(cursoRuta)}">${esc(curso.nombre)}</a> de Edvanta. Inscríbete para seguir tu avance, presentar las evaluaciones y obtener tu certificado verificable; la primera unidad del curso es gratis.</p>`,
     (clase.videos || []).length ? `<section id="video"><h2>Video de la clase</h2>${clase.videos.map(htmlDeVideo).join('')}</section>` : '',
     htmlDeExperiencia(clase.experiencia),
@@ -479,6 +487,7 @@ export function resumenDeClase(datos, urls = null) {
     numero: datos.numero,
     total: datos.total,
     revision: datos.revision,
+    modificada: datos.modificada || null,
     anterior: datos.anterior,
     siguiente: datos.siguiente,
     indice: datos.indice,
