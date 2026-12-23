@@ -1,3 +1,5 @@
+import { recortarDescripcion, tituloCorto } from '../../api/lib/meta-seo.js';
+
 export function setMeta(attr, key, content) {
   let element = document.head.querySelector(`meta[${attr}="${key}"]`);
   if (!element) {
@@ -37,7 +39,14 @@ export function setJsonLd(id, data) {
   };
 }
 
+/**
+ * Último filtro antes de escribir el <head> (23-dic-2026): ningún título
+ * pasa de 60 caracteres ni ninguna descripción de 155, venga de donde venga.
+ * El HTML del servidor aplica el mismo recorte, así los dos coinciden.
+ */
 export function updatePageSeo({ title, description, canonical, image, imageAlt, type = 'website', keywords, jsonLd, jsonLdId = 'page', robots = 'index,follow' }) {
+  title = tituloCorto(title);
+  description = recortarDescripcion(description);
   document.title = title;
   setMeta('name', 'description', description);
   setMeta('name', 'robots', robots);

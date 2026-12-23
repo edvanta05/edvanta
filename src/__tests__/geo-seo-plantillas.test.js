@@ -37,6 +37,12 @@ describe('hallazgos GEO/SEO de las plantillas', () => {
     expect(htmlDeRevision()).toMatch(/Revisada el <time datetime="\d{4}-\d{2}-\d{2}">/);
   });
 
+  it('una clase sin revisión vigente muestra igual su fecha de actualización', () => {
+    expect(htmlDeRevision(null, '2026-12-23')).toMatch(/Actualizada el <time datetime="2026-12-23">/);
+    expect(htmlDeRevision(null, '2026-12-23')).not.toContain('Verificada por');
+    expect(htmlDeRevision(null, null)).toBe('');
+  });
+
   it('el inicio cabe en Google: título ≤ 60 y descripción ≤ 155', () => {
     const html = leer('index.html');
     const titulo = /<title>([^<]+)<\/title>/.exec(html)[1];

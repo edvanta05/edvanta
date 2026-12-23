@@ -15,11 +15,12 @@
  * ============================================================
  */
 import { TEXTOS_CARRERAS } from './textos-perfiles/carreras.js';
+import { TEXTOS_COMPETENCIAS } from './textos-perfiles/competencias.js';
 
 export const TEXTOS_DE_PERFILES = {
   carrera: TEXTOS_CARRERAS,
   ruta: {},
-  competencia: {},
+  competencia: TEXTOS_COMPETENCIAS,
 };
 
 /** El texto editorial de un perfil, o null. tipo: carrera | ruta | competencia. */

@@ -28,6 +28,7 @@ import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
 import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -65,8 +66,9 @@ const esc = (t) => String(t ?? '')
 
 /** Cambia el contenido de una etiqueta <meta> o <link> de la plantilla. */
 function conMeta(html, { title, description, canonical, image, imageAlt = '', type = 'article', robots = 'index,follow' }) {
-  const t = esc(title);
-  const d = esc(description);
+  // Nada sale de aquí pasado de largo: 60 y 155 caracteres (23-dic-2026).
+  const t = esc(tituloCorto(title));
+  const d = esc(recortarDescripcion(description));
   const alt = esc(imageAlt);
   return html
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${t}</title>`)

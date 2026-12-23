@@ -15,10 +15,22 @@ const CARRERAS = [
 ];
 const slugsDeArticulos = new Set(articulos.map((a) => a.slug));
 const cursosPropios = new Set(readFileSync(join(__dirname, '..', 'data', 'edvanta', 'recursosEstudiantes.js'), 'utf8').match(/\/curso-(de|para)-[a-z0-9-]+/g));
+// Rutas fijas del sitio que los textos usan como cierre (comprobadas en producción).
+const RUTAS_FIJAS = new Set(['/cursos', '/competencias', '/carreras', '/rutas']);
 
 describe('textos de carreras, rutas y competencias', () => {
   it('las 11 carreras tienen texto', () => {
     expect(Object.keys(TEXTOS_DE_PERFILES.carrera).sort()).toEqual([...CARRERAS].sort());
+  });
+
+  // 23-dic-2026: las 50 páginas de /competencias llegaban a Google con unas
+  // 40 palabras. Con su texto editorial pasan de 180, y la mitad de 215.
+  it('las competencias tienen texto y cada una pasa de 180 palabras', () => {
+    expect(Object.keys(TEXTOS_DE_PERFILES.competencia).length).toBe(50);
+    for (const [slug, t] of Object.entries(TEXTOS_DE_PERFILES.competencia)) {
+      const palabras = htmlDeTextoDePerfil(t).replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+      expect(palabras, slug).toBeGreaterThan(180);
+    }
   });
 
   it('cada texto está completo y sus enlaces existen', () => {
@@ -31,6 +43,7 @@ describe('textos de carreras, rutas y competencias', () => {
           expect(s.titulo, ctx).toBeTruthy();
           for (const [, url] of s.enlaces || []) {
             if (url.startsWith('/articulos/')) expect(slugsDeArticulos.has(url.slice('/articulos/'.length)), `${ctx} → ${url}`).toBe(true);
+            else if (RUTAS_FIJAS.has(url)) expect(RUTAS_FIJAS.has(url), ctx).toBe(true);
             else expect(cursosPropios.has(url), `${ctx} → ${url}`).toBe(true);
           }
         }

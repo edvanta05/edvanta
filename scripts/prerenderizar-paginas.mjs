@@ -23,6 +23,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
+import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // DIST_DIR permite compilar en otra carpeta (pruebas sin tocar dist/).
@@ -67,8 +68,9 @@ const esc = (t) => String(t ?? '')
  *          página se agrega sola con su idioma.
  */
 function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edvanta.png`, jsonLd = [], cuerpo = '', robots = null, idioma = null, alternos = null }) {
-  const t = esc(titulo);
-  const d = esc(descripcion);
+  // Nada sale de aquí pasado de largo: 60 y 155 caracteres (23-dic-2026).
+  const t = esc(tituloCorto(titulo));
+  const d = esc(recortarDescripcion(descripcion));
   let html = plantilla
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${t}</title>`)
     .replace(/(<meta name="description" content=")[^"]*(")/, `$1${d}$2`)
