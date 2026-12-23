@@ -1,0 +1,74 @@
+{
+  "/img/clases/autoridad-de-los-articulos-que-leen-los-medicos.webp": {
+    "alto": 410,
+    "ancho": 760,
+    "archivo": "jmla-105-4f2.jpg",
+    "credito": {
+      "fuente": "Brassil E, Gunn B, Shenoy AM, et al. J Med Libr Assoc. 2017;105(1):4–11, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.5195/jmla.2017.101"
+    },
+    "pmcid": "PMC5234458",
+    "recorte": null
+  },
+  "/img/clases/caja-de-datos-de-beneficios-y-danos.webp": {
+    "alto": 916,
+    "ancho": 731,
+    "archivo": "rsos190876-g1.jpg",
+    "credito": {
+      "fuente": "Brick C, McDowell M, Freeman ALJ. R Soc Open Sci. 2020;7(3):190876, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1098/rsos.190876"
+    },
+    "pmcid": "PMC7137953",
+    "recorte": null
+  },
+  "/img/clases/mensajes-clave-y-resultados-de-una-visita-academica.webp": {
+    "alto": 347,
+    "ancho": 473,
+    "archivo": "13012_2017_703_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Bruyndonckx R, Verhoeven V, Anthierens S, et al. Implement Sci. 2018;13:6, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s13012-017-0703-8"
+    },
+    "pmcid": "PMC5761112",
+    "recorte": null
+  },
+  "/img/clases/metformina-tras-visita-individual-o-en-grupo.webp": {
+    "alto": 547,
+    "ancho": 749,
+    "archivo": "11606_2024_9014_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Langaas HC, Salvesen Ø, Dyrkorn R, et al. J Gen Intern Med. 2024;39(16):3243–52, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s11606-024-09014-z"
+    },
+    "pmcid": "PMC11618564",
+    "recorte": null
+  },
+  "/img/clases/preguntas-de-los-profesionales-sobre-medicamentos.webp": {
+    "alto": 332,
+    "ancho": 678,
+    "archivo": "jmir_v23i6e25868_fig2.jpg",
+    "credito": {
+      "fuente": "Hermes-DeSantis ER, Hunter RT, Welch J, et al. J Med Internet Res. 2021;23(6):e25868, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/25868"
+    },
+    "pmcid": "PMC8386376",
+    "recorte": null
+  },
+  "/img/clases/presentacion-objetiva-de-un-medicamento-nuevo.webp": {
+    "alto": 552,
+    "ancho": 567,
+    "archivo": "12911_2015_158_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Iordatii M, Venot A, Duclos C. BMC Med Inform Decis Mak. 2015;15:42, figura 2",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.1186/s12911-015-0158-2"
+    },
+    "pmcid": "PMC4460682",
+    "recorte": null
+  }
+}
