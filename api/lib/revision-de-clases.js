@@ -45,7 +45,7 @@ export const REESCRITOS_SIN_REVISAR = new Map([
   ['curso-de-farmacologia-gastrointestinal', '2026-12-22'],
   ['curso-de-farmacoterapia-de-la-insuficiencia-cardiaca', '2026-12-22'],
   ['curso-de-farmacoterapia-del-asma-y-la-epoc', '2026-12-22'],
-  // Escuela de Marketing y Comunicación Farmacéutica: unidades 1 a 3 de cada curso, 23-dic-2026.
+  // Escuela de Marketing y Comunicación Farmacéutica: unidades 1 a 4 de cada curso, 23-dic-2026.
   ['curso-de-fundamentos-del-marketing-farmaceutico', '2026-12-23'],
   ['curso-de-publicidad-y-promocion-etica-de-medicamentos', '2026-12-23'],
   ['curso-de-visita-medica-y-comunicacion-basada-en-evidencia', '2026-12-23'],

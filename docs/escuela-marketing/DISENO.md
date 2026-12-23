@@ -118,7 +118,32 @@ recortó para quitar una errata del eje; el crédito lo dice en `cambios`.
 | Droguerías | 8 | Empaques y marcas paraguas que llevan a errores | Decreto 677 de 1995, artículos 72 y 78; Decreto 2200 de 2005; Resolución 1896 de 2023; Mäkinen 2024; McCoul 2020; Larmené-Beld 2018; Napaporn 2022; Harben 2021 |
 | Droguerías | 9 | Servicios que fidelizan y aportan valor sanitario | Resolución 1403 de 2007; Decreto 2200 de 2005; Resolución 1896 de 2023; Ley Estatutaria 1581 de 2012; Policarpo 2019; Nguyen 2026; Druică 2021; Luque del Moral 2023; Gnavi 2020; Elliott 2020; Varas-Doval 2021 |
 
-Unidad 4: temario en `docs/temarios/`, todavía sin escribir.
+## Matriz pedagógica de la unidad 4
+
+Escrita el 23-dic-2026, migraciones 266 a 270. Cierra los cinco cursos: la
+última clase de cada uno es el proyecto final que reúne las cuatro unidades.
+Mismas reglas que las unidades anteriores: la columna de fuentes es lo que
+cada clase cita, y cada imagen es una figura de revista con licencia CC BY
+leída en el artículo. Cuatro figuras se recortaron a un solo panel; el crédito
+lo dice en `cambios`.
+
+| Curso | Clase | Concepto central | Fuentes que cita |
+|---|---|---|---|
+| Fundamentos | 10 | Plan de marketing por etapas, del análisis a la evaluación | Resolución 1896 de 2023; Decreto 334 de 2022; Kite 2024; Michie 2011; Sommariva 2025 |
+| Fundamentos | 11 | Indicadores que miden resultados y no solo actividad | Ley Estatutaria 1581 de 2012; Sabuncu 2009; Glasgow 2019; Kite 2024; Bernier 2014 |
+| Fundamentos | 12 | Proyecto final: plan de marketing para un producto de venta libre | Resoluciones 886 de 2004 y 1896 de 2023; Decreto 334 de 2022; Lourenço 2020; Tan 2017; Michie 2011; Smith 2020; Kite 2024; Glasgow 2019 |
+| Promoción ética | 10 | Redes sociales, influenciadores y publicidad digital de medicamentos | Decreto 334 de 2022; Resolución 1896 de 2023; Resolución Invima 2024015321 de 2024; Ley Estatutaria 1581 de 2012; Amoozegar 2025; Bloom 2025; Yeung 2025; DeAndrea 2016 |
+| Promoción ética | 11 | Vigilancia, quejas y sanciones de la autoridad | Ley 9 de 1979; Decreto 334 de 2022; Resolución 1896 de 2023; Zetterqvist 2015; Vilhelmsson 2016; Nguyen 2013 |
+| Promoción ética | 12 | Proyecto final: auditoría de cumplimiento de una campaña | Resolución 1896 de 2023; Decreto 334 de 2022; Ley Estatutaria 1581 de 2012; Barlage 2025; Chimukuche 2024; Amoozegar 2025 |
+| Visita médica | 10 | Planificación del territorio y frecuencia de visita | Ley Estatutaria 1581 de 2012; Schaffer 2023; Lee 2024; Worthington 2017; Larkin 2017; Lieb 2014; Rome 2025 |
+| Visita médica | 11 | Visita remota y omnicanalidad | Resolución 1896 de 2023; Ley Estatutaria 1581 de 2012; Zielińska 2021; Nazari 2024; Bounthavong 2022; Schjøtt 2024; McDougal 2026; Jawaid 2018; Lieb 2014 |
+| Visita médica | 12 | Proyecto final: preparar y simular una visita completa | Resolución Invima 2024015321 de 2024; Ley Estatutaria 1581 de 2012; OMS 1988; Bartlett 2022; Najström 2025; Domlyn 2025; Mintzes 2013; Tyrrell 2025 |
+| Digital | 10 | Inteligencia artificial en contenidos de salud: usos, riesgos y verificación | OMS 2024, guía sobre modelos multimodales grandes; Resolución 1896 de 2023; Ley Estatutaria 1581 de 2012; Herrera-Peco 2026; Seifi 2026; Andrikyan 2025; Sametinger 2026; van Nuland 2024; Pornwattanakavee 2025 |
+| Digital | 11 | Analítica digital y canales propios: métricas que importan | Ley Estatutaria 1581 de 2012; Baldwin 2023; Fundingsland 2022; Chan 2020; Rayward 2019; Arshanapally 2022 |
+| Digital | 12 | Proyecto final: plan digital para un programa de educación en salud | Resolución 1896 de 2023; Decreto 334 de 2022; Ley Estatutaria 1581 de 2012; Pang 2023; Belete 2023; Cheung 2023; Seifi 2026; Chan 2020 |
+| Droguerías | 10 | Domicilios, venta en línea y droguerías digitales | Resolución 1896 de 2023, artículos 23 a 26; Decreto 2200 de 2005; Ley Estatutaria 1581 de 2012; Long 2022; Satheesh 2025 y 2026; Zhang 2026 |
+| Droguerías | 11 | Alianzas con laboratorios y cadenas: negociación y transparencia | Resoluciones 1896 de 2023 y 2881 de 2018; Decreto 2200 de 2005; Ley 1438 de 2011, artículos 106 y 132; Ley Estatutaria 1581 de 2012; Hajjar 2017; Ben Said 2019; Miller 2022; Mattingly 2025 |
+| Droguerías | 12 | Proyecto final: plan de categoría para una droguería de barrio | Resolución 1896 de 2023; Decreto 2200 de 2005; Sharma 2026; Horvat 2012; Mohammadi 2026; Håkonsen 2020; Jacobsen 2020 |
 
 ## Reglas de la escuela
 

@@ -91,7 +91,7 @@ export const AREAS_MARKETING = [
  */
 /*
  * Los cinco cursos de la escuela, en preparación en el aula (migraciones 250
- * a 255). Sus títulos y temarios salen de scripts/datos/escuela-marketing.mjs,
+ * a 270). Sus títulos y temarios salen de scripts/datos/escuela-marketing.mjs,
  * la misma fuente que crea los cursos: aquí no se escriben a mano.
  */
 const AREA_DE_CURSO = {
@@ -119,7 +119,7 @@ const cursoComoPrograma = (c) => ({
   temario: c.unidades.map((u) => ({ titulo: u.titulo, desc: u.clases.map((k) => k.titulo).join(' · ') })),
   metodologia: 'Doce clases en texto de unos 30 minutos, en cuatro unidades. Cada clase tiene lectura con fuentes citadas, figuras de revistas científicas con licencia abierta, ejemplo resuelto, práctica, caso y preguntas de comprobación.',
   faq: [
-    { q: '¿El curso ya está disponible?', a: 'No. Está en preparación en el aula: la primera unidad está escrita y pendiente de revisión editorial, y las demás se están escribiendo. Todavía no tiene fecha de apertura ni matrícula publicada.' },
+    { q: '¿El curso ya está disponible?', a: 'No. Está en preparación en el aula: sus doce clases están escritas y pendientes de revisión editorial. Todavía no tiene fecha de apertura ni matrícula publicada.' },
     { q: '¿Incluye certificado?', a: 'No lo anunciamos todavía. Las condiciones del certificado se publicarán cuando el curso abra.' },
     { q: '¿Puedo dejar mis datos?', a: 'Sí. El formulario de esta página registra tu interés para avisarte cuando el curso abra.' },
   ],

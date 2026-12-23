@@ -96,7 +96,7 @@ export default function MarketingPrograma() {
                 <h2 className="cat-h3">A quién se dirige</h2>
                 <p className="cat-parrafo">{programa.publico}</p>
                 {programa.enPreparacion ? (
-                  <p className="in-nota in-nota--lila"><strong>Curso en preparación.</strong> La primera unidad está escrita y pendiente de revisión editorial; las demás se están escribiendo. Todavía no tiene fecha de apertura, matrícula publicada ni certificado confirmado.</p>
+                  <p className="in-nota in-nota--lila"><strong>Curso en preparación.</strong> Sus doce clases están escritas y pendientes de revisión editorial. Todavía no tiene fecha de apertura, matrícula publicada ni certificado confirmado.</p>
                 ) : (
                   <>
                     <p className="cat-parrafo">No hay requisitos publicados. Si el programa avanza, se confirmarán los conocimientos previos recomendados.</p>
