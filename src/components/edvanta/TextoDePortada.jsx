@@ -28,7 +28,7 @@ export default function TextoDePortada() {
         )}
         {texto.preguntas?.length > 0 && (
           <div className="mt-8 space-y-5">
-            <h3 className="text-lg font-semibold text-edvanta-deep">Preguntas frecuentes</h3>
+            <h3 className="text-lg font-semibold text-edvanta-deep">{texto.tituloPreguntas || 'Preguntas frecuentes'}</h3>
             {texto.preguntas.map(({ p: pregunta, r }) => (
               <div key={pregunta}>
                 <h4 className="text-[16px] font-semibold text-edvanta-deep">{pregunta}</h4>
