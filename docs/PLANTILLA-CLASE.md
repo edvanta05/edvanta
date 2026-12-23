@@ -58,8 +58,10 @@ node scripts/generar-migracion-experiencias.mjs <paquete>
 
 ## Imágenes
 
-- **Foto de contexto** (`tipo: 'foto'`, `despuesDe: 0`): de `public/img/fotos`, `publicos` o `recursos`, de 1.000 px o más de ancho. No se repite dentro de un paquete. El pie dice algo útil del tema; no describe la foto ni le inventa una historia a quien aparece.
+- **Regla de Karla (23-dic-2026): las imágenes de las clases son siempre científicas y muy profesionales.** Cada imagen es una figura, fotografía o esquema publicado en una revista científica: nítida, legible y del tema de la sección. Nada de fotos de banco ni escenas genéricas en clases nuevas.
+- **Portada** (`despuesDe: 0`): la primera imagen de revista de la clase, debajo de la bienvenida. Es la que ve quien todavía no compró el curso, así que debe ser de las mejores. Las clases escritas antes de esta regla conservan su foto de contexto (`tipo: 'foto'`, de `public/img/fotos`, `publicos` o `recursos`) hasta que se rehagan.
 - **Imagen de revista** (`tipo: 'revista'`): de dos a cuatro por clase. Una foto clínica, radiografía, resonancia, microscopía o estructura publicada en una revista científica, que muestre de verdad el tema de esa sección.
+  - Profesional quiere decir: 600 px de ancho o más, sin pixelado, con texto legible al tamaño de la clase y con un diseño cuidado. Se prefieren fotografías reales, esquemas y modelos bien dibujados; se descartan gráficos de hoja de cálculo sin editar, capturas de pantalla borrosas y figuras aplastadas.
   - Solo licencias CC0, CC BY o CC BY-SA. Las NC y ND no sirven: el curso se vende. La licencia se lee en el propio artículo, no en el buscador.
   - `credito: { fuente, url, licencia, cambios }`: autores, revista, año y número de figura; enlace al artículo; licencia; y qué se le cambió («Recorte»).
   - El pie se escucha: dice qué es, dónde mirar y qué significa. También dice a quién corresponde y lo que no se puede concluir. Si el caso no tiene que ver con el medicamento, se aclara.

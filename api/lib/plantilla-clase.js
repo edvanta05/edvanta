@@ -32,7 +32,10 @@ const imagenes = (d, tipo) => (d.ilustraciones || []).filter((m) => m.tipo === t
  */
 export const PLANTILLA_CLASE = [
   { clave: 'bienvenida', nombre: 'Bienvenida al curso', para: 'Recibe, dice de qué va la clase y qué se necesita', min: 1, max: 1, cuenta: (d) => (d.bienvenida?.texto ? 1 : 0) },
-  { clave: 'foto', nombre: 'Imagen de contexto', para: 'La escena de la bienvenida', min: 1, max: 2, cuenta: (d) => imagenes(d, 'foto') },
+  // La portada es la imagen debajo de la bienvenida (despuesDe 0). Desde el
+  // 23-dic-2026 toda imagen de clase es científica: la portada puede ser una
+  // figura de revista; las clases ya escritas conservan su foto de contexto.
+  { clave: 'foto', nombre: 'Imagen de portada', para: 'La imagen científica que abre la clase', min: 1, max: 2, cuenta: (d) => (d.ilustraciones || []).filter((m) => m.despuesDe === 0).length },
   { clave: 'objetivo', nombre: 'Objetivo', para: 'Para qué sirve la clase, en una o dos frases habladas', min: 1, max: 1, cuenta: (d) => (d.objetivo ? 1 : 0) },
   { clave: 'objetivos', nombre: 'Al terminar podrás', para: 'Lo que la persona podrá hacer', min: 3, max: 5, cuenta: (d) => (d.objetivos || []).length },
   { clave: 'gancho', nombre: 'Empecemos', para: 'Un caso verosímil que plantea el problema', min: 1, max: 1, cuenta: (d) => (d.gancho?.texto ? 1 : 0) },
