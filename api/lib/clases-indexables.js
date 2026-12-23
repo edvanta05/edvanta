@@ -20,6 +20,7 @@ export const CURSOS_ESCRITOS_A_MANO = new Set([
   'curso-de-buenas-practicas-de-manufactura-bpm',
   'curso-de-control-de-calidad-de-medicamentos',
   'curso-de-validaciones-y-calificaciones',
+  'curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica',
   // Farmacología
   'curso-de-farmacologia-cardiovascular',
   'curso-de-farmacologia-endocrina',
@@ -106,35 +107,7 @@ export const CLASES_CON_IMPRESIONES = new Set([
  * queda completo, pasa a CURSOS_ESCRITOS_A_MANO y sus líneas salen de aquí.
  */
 export const CLASES_REESCRITAS = new Set([
-  // Gestión de Riesgos, unidad 1 (migración 246)
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/introduccion-al-curso-por-que-gestionar-el-riesgo',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/vocabulario-esencial-peligro-dano-riesgo-severidad',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/marco-internacional-ich-q9-r1-oms-trs-981-anexo-2-e-iso',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/la-gestion-de-riesgos-en-la-normativa-colombiana-invima',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/novedades-de-ich-q9-r1-subjetividad-formalidad-decisiones',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/integracion-de-la-qrm-con-ich-q8-desarrollo-e-ich-q10',
-  // Gestión de Riesgos, unidad 2 (migración 247)
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/introduccion-a-la-unidad-el-ciclo-de-la-qrm',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/inicio-del-proceso-definir-la-pregunta-de-riesgo-el-alcance',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/evaluacion-del-riesgo-identificacion-de-peligros-analisis',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/control-del-riesgo-reduccion-y-aceptacion',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/comunicacion-y-revision-del-riesgo',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/gestion-de-la-subjetividad-y-eleccion-del-nivel',
-  // Gestión de Riesgos, unidad 3 (migración 248)
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/introduccion-a-la-unidad-panorama-de-las-herramientas-de-qrm',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/diagrama-de-ishikawa-y-diagramas-de-flujo-para-identificar',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/analisis-preliminar-de-peligros-pha',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/matrices-de-riesgo-y-ranking-y-filtrado-de-riesgos',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/amef-fmea-paso-a-paso-severidad-ocurrencia-deteccion-y-npr',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/fmeca-y-analisis-por-arbol-de-fallos-fta',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/haccp-appcc-aplicado-a-la-industria-farmaceutica',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/como-seleccionar-y-combinar-herramientas-de-riesgo',
-  // Gestión de Riesgos, unidad 5 (migración 250)
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/introduccion-a-la-unidad-de-la-teoria-a-la-practica',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/el-enfoque-de-riesgo-en-la-inspeccion-y-vigilancia',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/riesgos-para-la-disponibilidad-del-producto-y-prevencion',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/caso-integrador-introduccion-de-un-nuevo-producto-en-una',
-  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/diseno-del-programa-de-qrm-de-la-empresa-e-informe',
+  // Ninguna por ahora: los cursos reescritos están completos en CURSOS_ESCRITOS_A_MANO.
 ]);
 
 /** ¿Se indexa esta clase? Recibe la ruta «/curso-de-x/clase/y». */
