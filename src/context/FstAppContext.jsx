@@ -75,7 +75,7 @@ export function FstAppProvider({ children }) {
       setData(emptyState);
       return;
     }
-    const client = requireSupabase();
+    const client = await requireSupabase();
     setLoading(true);
     setError('');
     try {
@@ -124,7 +124,7 @@ export function FstAppProvider({ children }) {
   const logActivity = useCallback(async (action, resourceType, metadata = null) => {
     if (!user) return;
     try {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       await client.rpc('log_activity', { p_action: action, p_resource: resourceType, p_metadata: metadata });
     } catch {
       // No bloquea la operación principal
@@ -133,7 +133,7 @@ export function FstAppProvider({ children }) {
 
   const insert = useCallback(async (table, values) => {
     if (!user) return { error: 'Sin sesión' };
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { data: row, error } = await client
       .from(table)
       .insert({ ...values, user_id: user.id })
@@ -147,7 +147,7 @@ export function FstAppProvider({ children }) {
 
   const update = useCallback(async (table, id, values) => {
     if (!user) return { error: 'Sin sesión' };
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { data: row, error } = await client
       .from(table)
       .update({ ...values, updated_at: new Date().toISOString() })
@@ -165,7 +165,7 @@ export function FstAppProvider({ children }) {
 
   const remove = useCallback(async (table, id) => {
     if (!user) return { error: 'Sin sesión' };
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { error } = await client.from(table).delete().eq('id', id);
     if (error) return { error: error.message };
     setData(current => ({
@@ -177,7 +177,7 @@ export function FstAppProvider({ children }) {
 
   const upsertPreferences = useCallback(async values => {
     if (!user) return { error: 'Sin sesión' };
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { data: row, error } = await client
       .from('user_preferences')
       .upsert({ ...values, user_id: user.id }, { onConflict: 'user_id' })
@@ -191,7 +191,7 @@ export function FstAppProvider({ children }) {
 
   const upsertThyroidProfile = useCallback(async values => {
     if (!user) return { error: 'Sin sesión' };
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { data: row, error } = await client
       .from('thyroid_profile')
       .upsert({ ...values, user_id: user.id }, { onConflict: 'user_id' })
@@ -205,14 +205,14 @@ export function FstAppProvider({ children }) {
 
   const completeOnboarding = useCallback(async () => {
     if (!user) return;
-    const client = requireSupabase();
+    const client = await requireSupabase();
     await client.from('profiles').update({ onboarding_completed: true }).eq('id', user.id);
     await logActivity('onboarding_completed', 'profile');
   }, [user, logActivity]);
 
   const addChatMessage = useCallback(async (role, content, level = null, evidence = null) => {
     if (!user) return null;
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { data: row, error } = await client
       .from('chat_history')
       .insert({ user_id: user.id, role, content, level, evidence })

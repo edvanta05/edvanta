@@ -50,7 +50,7 @@ const { metaDeCategoria } = await importar('src/lib/seo/titulos.js');
 
 const { COMUNIDADES } = await importar('src/data/comunidadesSalud.js');
 const {
-  articulosParaPacientes, cuerpoDelInicio, cursosPropios, extraDeContigo, precargasDelInicio,
+  articulosParaPacientes, cuerpoDelInicio, cursosPropios, extraDeContigo, precargaDeFotoTardia, precargasDelInicio,
 } = await importar('scripts/lib/enlaces-del-inicio.mjs');
 const {
   cargarGrafoProfesional, contenidoCarreras, contenidoCompetencias, contenidoRutas,
@@ -104,7 +104,12 @@ function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edva
   // 23-dic-2026: las portadas que llegaban a Google con menos de cincuenta
   // palabras llevan su texto editorial, el mismo que pinta <TextoDePortada />,
   // con sus preguntas frecuentes también en los datos estructurados.
-  const texto = textoDePortada(canonical.replace(SITIO, '') || '/');
+  const ruta = canonical.replace(SITIO, '') || '/';
+  // La foto que manda en la pantalla, cuando React la pinta tarde: se
+  // pide desde el HTML para que no espere a que monte la aplicación.
+  const precarga = precargaDeFotoTardia(ruta);
+  if (precarga) html = html.replace('</head>', `${precarga}</head>`);
+  const texto = textoDePortada(ruta);
   const faq = faqDeTextoDePortada(texto);
   const todos = faq ? [...jsonLd, faq] : jsonLd;
   const scripts = todos.map((j) => `    <script type="application/ld+json" data-prerender>${JSON.stringify(j).replaceAll('</', '<\\/')}</script>`).join('\n');

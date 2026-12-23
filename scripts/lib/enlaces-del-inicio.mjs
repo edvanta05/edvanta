@@ -200,3 +200,33 @@ ${articulosPacientes.length ? `<section><h2>Artículos de salud para pacientes</
 export function extraDeContigo({ comunidades = [], articulosPacientes = [] }) {
   return `${comunidades.length ? `<h2>Grupos de apoyo gratuitos</h2>${lista(comunidades.map((c) => [c.titulo, c.ruta]))}` : ''}${articulosPacientes.length ? `<h2>Artículos para pacientes</h2>${lista(articulosPacientes.map((a) => [a.title, `/articulos/${a.slug}`]))}` : ''}`;
 }
+
+/**
+ * Fotos que mandan en la pantalla de algunas páginas y que React pinta
+ * cuando ya montó: el navegador no sabe de ellas hasta ese momento, así
+ * que llegan tarde y marcan el LCP.
+ *
+ * La lista es corta a propósito. Solo entra una página cuando se midió
+ * que su LCP ES esa foto; precargar donde el LCP es texto hace daño: en
+ * /guias y /sobre-edvanta la prueba del 23-dic-2026 pasó de 390 ms a
+ * 4.880 ms, porque la foto le quitaba red al texto y encima se volvía
+ * ella misma el elemento más grande.
+ *
+ * Medición del 23-dic-2026 (celular, red 4G y procesador a un cuarto):
+ * /contigo pasó de 2.988 ms a 2.688 ms, con el mismo CLS de 0.
+ */
+export const FOTOS_QUE_LLEGAN_TARDE = {
+  '/contigo': {
+    src: '/img/pacientes/contigo-acompanamiento-movil.webp',
+    media: '(max-width: 900px)',
+  },
+};
+
+/** El <link rel=preload> de una ruta, o cadena vacía si no está en la lista. */
+export function precargaDeFotoTardia(ruta) {
+  const foto = FOTOS_QUE_LLEGAN_TARDE[ruta];
+  if (!foto) return '';
+  const esc = (t) => String(t ?? '').replaceAll('&', '&amp;').replaceAll('"', '&quot;');
+  const media = foto.media ? ` media="${esc(foto.media)}"` : '';
+  return `<link rel="preload" as="image" href="${esc(foto.src)}"${media} fetchpriority="high">`;
+}

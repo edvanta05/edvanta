@@ -115,7 +115,7 @@ function AdminDashboard() {
     setLoading(true);
     setError('');
     try {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       const [metricsResult, usersResult] = await Promise.all([
         client.rpc('admin_metrics'),
         client.rpc('admin_list_users'),
@@ -169,7 +169,7 @@ function AdminDashboard() {
 
   const auditAccess = async targetUser => {
     try {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       await client.rpc('log_admin_audit', {
         p_target: targetUser.id,
         p_action: 'user_detail_viewed',
@@ -331,7 +331,7 @@ function AdminUserDetail() {
       setLoading(true);
       setError('');
       try {
-        const client = requireSupabase();
+        const client = await requireSupabase();
         const { data, error: queryError } = await client.rpc('admin_get_user', { p_user_id: id });
         if (queryError) throw new Error(queryError.message);
         if (!data) throw new Error('Usuario no encontrado');

@@ -14,7 +14,11 @@ const SessionContext = createContext(null);
  */
 async function entrarConSesionDeEdvanta() {
   try {
-    const { supabase } = await import('../lib/supabase');
+    const { obtenerSupabase, haySesionGuardada } = await import('../lib/supabase');
+    // Sin sesión guardada no hay nada que puentear, y así no se carga
+    // el paquete de Supabase para nada (23-dic-2026).
+    if (!haySesionGuardada()) return null;
+    const supabase = await obtenerSupabase();
     if (!supabase) return null;
     const { data } = await supabase.auth.getSession();
     const accessToken = data?.session?.access_token;
@@ -79,7 +83,8 @@ export function AulaSessionProvider({ children }) {
     async logout() {
       try { await post('/auth/logout'); } finally {
         try {
-          const { supabase } = await import('../lib/supabase');
+          const { obtenerSupabase } = await import('../lib/supabase');
+          const supabase = await obtenerSupabase();
           if (supabase) await supabase.auth.signOut();
         } catch { /* sin Supabase configurado o sin red: ya salió del aula */ }
         setState({ status: 'anonymous', user: null, error: null });

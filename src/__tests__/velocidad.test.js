@@ -14,6 +14,7 @@ import { join } from 'node:path';
 import { conCriticoEnLinea } from '../../scripts/css-critico.mjs';
 import { cargarDespuesDePintar } from '../../scripts/lib/js-despues-de-pintar.mjs';
 import { puntosDelMargen } from '../../scripts/fuentes-subconjunto.mjs';
+import { FOTOS_QUE_LLEGAN_TARDE, precargaDeFotoTardia } from '../../scripts/lib/enlaces-del-inicio.mjs';
 
 const RAIZ = join(import.meta.dirname, '..', '..');
 const leer = (...p) => readFileSync(join(RAIZ, ...p), 'utf8');
@@ -149,6 +150,34 @@ describe('la foto del curso se anuncia en el encabezado', () => {
       const html = precargaDeFotoDeCurso(ficha);
       expect(html.match(/rel="preload"/g)).toHaveLength(1);
       expect(html).toContain('media="not all and (max-width: 900px)"');
+    }
+  });
+});
+
+describe('las fotos que React pinta tarde', () => {
+  it('solo se precargan en las páginas donde se midió que mandan', () => {
+    // Precargar donde el LCP es texto hace daño: la foto le quita red al
+    // texto y encima se vuelve ella misma el elemento más grande. El
+    // 23-dic-2026, /guias pasó de 0,4 s a 4,9 s al precargar su portada.
+    const rutas = Object.keys(FOTOS_QUE_LLEGAN_TARDE);
+    expect(rutas).toEqual(['/contigo']);
+    for (const ruta of rutas) {
+      const html = precargaDeFotoTardia(ruta);
+      expect(html.match(/rel="preload"/g)).toHaveLength(1);
+      expect(html).toContain('fetchpriority="high"');
+      expect(html).toContain(FOTOS_QUE_LLEGAN_TARDE[ruta].src);
+    }
+  });
+
+  it('una página que no está en la lista no precarga nada', () => {
+    for (const ruta of ['/guias', '/sobre-edvanta', '/cursos', '/']) {
+      expect(precargaDeFotoTardia(ruta), ruta).toBe('');
+    }
+  });
+
+  it('la foto existe de verdad en public/', () => {
+    for (const { src } of Object.values(FOTOS_QUE_LLEGAN_TARDE)) {
+      expect(existsSync(join(RAIZ, 'public', src.replace(/^\//, ''))), src).toBe(true);
     }
   });
 });
