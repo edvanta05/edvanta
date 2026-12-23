@@ -326,6 +326,226 @@ export const TEXTOS_DE_PORTADA = {
     ],
     enlaces: [['Ver el banco de vacantes', '/herramientas/banco-de-vacantes-farmaceuticas'], ['Crear la hoja de vida', '/hoja-de-vida'], ['Ver empleo', '/empleo']],
   },
+
+  /* ── Hubs del grafo profesional ───────────────────────────── */
+
+  '/carreras': {
+    titulo: 'Qué es una carrera farmacéutica en Edvanta',
+    parrafos: [
+      'Una carrera aquí no es un cargo ni un título: es un área de trabajo con sus propias tareas, sus responsabilidades y las competencias que piden quienes contratan. Aseguramiento de calidad, farmacovigilancia, asuntos regulatorios, producción, investigación y desarrollo, farmacia clínica, datos y medical affairs son caminos distintos, aunque muchos empiecen con el mismo pregrado.',
+      'Cada página de carrera explica qué hace esa persona en el día a día, con qué equipo trabaja, qué se le exige al entrar y qué competencias conviene demostrar. Está pensada para quien está decidiendo, para quien quiere cambiar de área y para quien necesita explicarle a alguien más en qué consiste su trabajo.',
+    ],
+    lista: [
+      'Si estás empezando, mira primero las tareas del día a día, no los requisitos.',
+      'Si vas a cambiar de área, revisa qué competencias ya tienes y cuáles no.',
+      'Cada carrera enlaza sus rutas de estudio y los cursos que las desarrollan.',
+    ],
+    enlaces: [['Ver las rutas', '/rutas'], ['Ver las competencias', '/competencias'], ['Hacer la orientación vocacional', '/herramientas/orientacion-vocacional']],
+  },
+
+  '/rutas': {
+    titulo: 'Para qué sirve una ruta',
+    parrafos: [
+      'Una ruta es un orden de estudio: qué conviene aprender primero y qué solo tiene sentido después. Sin ese orden es fácil empezar por un curso avanzado, entenderlo a medias y concluir que el tema es imposible, cuando lo que faltaba era la base.',
+      'Cada ruta dice a quién está dirigida, con qué conviene llegar, qué vas a poder hacer al terminar y hacia dónde seguir. Puedes recorrerla completa o tomar solo el paso que te falta: nadie empieza desde el mismo punto.',
+    ],
+    lista: [
+      'Los pasos están ordenados: el primero no supone conocimiento previo.',
+      'Cada paso enlaza el curso que lo desarrolla.',
+      'Las rutas se cruzan: varias comparten los fundamentos de calidad y documentación.',
+    ],
+    enlaces: [['Ver las carreras', '/carreras'], ['Ver las competencias', '/competencias'], ['Ver los cursos', '/cursos']],
+  },
+
+  '/competencias': {
+    titulo: 'Qué es una competencia y por qué importa',
+    parrafos: [
+      'Una competencia es algo que sabes hacer y puedes demostrar: investigar una desviación, redactar un procedimiento, evaluar la causalidad de un evento adverso, sostener la integridad de un dato. No es un curso ni un certificado, aunque se aprenda en uno.',
+      'Las ofertas de empleo del sector están escritas en este lenguaje. Por eso cada competencia explica en qué consiste, cómo se ve cuando alguien la tiene, con qué errores se confunde y qué cursos la desarrollan. Sirve tanto para prepararse como para escribir una hoja de vida que diga lo que realmente sabes hacer.',
+    ],
+    lista: [
+      'Técnicas: calidad, validaciones, laboratorio, regulatorio, producción.',
+      'Digitales: datos, herramientas de análisis, uso responsable de la inteligencia artificial.',
+      'Humanas y de negocio: comunicación, pensamiento crítico, trabajo en equipo, gestión.',
+    ],
+    enlaces: [['Ver las carreras', '/carreras'], ['Ver las rutas', '/rutas'], ['Analizar mi hoja de vida', '/herramientas/analizador-ats-de-hoja-de-vida']],
+  },
+
+  '/cursos': {
+    titulo: 'Cómo elegir un curso',
+    parrafos: [
+      'Los cursos de Edvanta son educación informal según el Decreto 1075 de 2015: certifican lo que estudiaste y no otorgan títulos profesionales ni certificados de aptitud ocupacional. Dicho eso, están escritos con la norma colombiana en la mano y con el trabajo real como referencia.',
+      'Cada curso muestra su temario completo antes de inscribirte, y la primera unidad se puede estudiar sin pagar. Si no sabes por cuál empezar, conviene mirar primero la ruta del área que te interesa: el orden pesa más que el curso aislado.',
+    ],
+    lista: [
+      'El temario y las clases abiertas se consultan sin cuenta.',
+      'La primera unidad es gratis al inscribirte.',
+      'El certificado del curso completo es verificable con código y QR.',
+    ],
+    enlaces: [['Ver las rutas', '/rutas'], ['Ver las escuelas', '/escuelas'], ['Verificar un certificado', '/certificados']],
+  },
+
+  '/escuelas': {
+    titulo: 'Qué es una escuela de Edvanta',
+    parrafos: [
+      'Una escuela agrupa los cursos de un mismo campo para que se note el hilo entre ellos: calidad e industria, salud y farmacia clínica, datos e inteligencia artificial, marketing y comunicación farmacéutica, carrera y empleo.',
+      'Sirve cuando sabes el campo pero no el curso. Dentro de cada escuela los cursos están ordenados de los fundamentos a lo específico, y cada uno indica qué conviene haber visto antes.',
+    ],
+    lista: [
+      'Si ya sabes qué cargo quieres, empieza por la carrera y su ruta.',
+      'Si quieres explorar un campo entero, empieza por la escuela.',
+      'Las clases abiertas de cada curso se leen sin inscribirse.',
+    ],
+    enlaces: [['Ver los cursos', '/cursos'], ['Ver las rutas', '/rutas'], ['Ver las carreras', '/carreras']],
+  },
+
+  /* ── Herramientas ─────────────────────────────────────────── */
+
+  '/herramientas': {
+    titulo: 'Para qué sirven estas herramientas',
+    parrafos: [
+      'Son utilidades gratuitas para la parte de la carrera que no se estudia en un curso: armar la hoja de vida, entender por qué no te llaman, escribir el correo a recursos humanos, decidir el área, preparar las prácticas o mostrarle a una empresa lo que sabes hacer.',
+      'Todas funcionan en el navegador y ninguna pide pago. Las que guardan tu información piden cuenta para que puedas volver a tu trabajo después; el resto se usan de una sola vez.',
+    ],
+    lista: [
+      'Para buscar empleo: creador de hoja de vida, analizador ATS, plantillas de correo y banco de vacantes.',
+      'Para decidir: orientación vocacional y guía de prácticas.',
+      'Para hacerte visible: guía de LinkedIn y perfil profesional para empresas.',
+    ],
+    enlaces: [['Crear la hoja de vida', '/herramientas/creador-de-hoja-de-vida'], ['Analizar mi hoja de vida', '/herramientas/analizador-ats-de-hoja-de-vida'], ['Ver las vacantes', '/herramientas/banco-de-vacantes-farmaceuticas']],
+  },
+
+  '/herramientas/creador-de-hoja-de-vida': {
+    titulo: 'Antes de empezar tu hoja de vida',
+    parrafos: [
+      'La mayoría de las empresas del sector reciben las postulaciones en un sistema que lee el archivo antes que una persona. Ese lector se pierde con las columnas, los iconos, las fotos y las tablas: lo que en pantalla se ve ordenado, en el sistema llega desordenado o vacío.',
+      'Por eso este creador escribe por secciones y entrega un PDF con texto seleccionable, no una imagen. El contenido lo pones tú; el formato lo resuelve la herramienta.',
+    ],
+    lista: [
+      'Describe logros, no funciones: qué cambió por tu trabajo.',
+      'Usa las mismas palabras de la oferta cuando describan lo que de verdad hiciste.',
+      'Una hoja de vida por cargo: la genérica rinde menos.',
+      'Revisa el archivo final abriéndolo y copiando el texto: si no se puede copiar, es una imagen.',
+    ],
+    enlaces: [['Empezar la hoja de vida', '/hoja-de-vida'], ['Analizar la que ya tengo', '/herramientas/analizador-ats-de-hoja-de-vida'], ['Ver las plantillas de correo', '/herramientas/plantillas-de-correo-para-recursos-humanos']],
+  },
+
+  '/herramientas/analizador-ats-de-hoja-de-vida': {
+    titulo: 'Cómo leer el resultado',
+    parrafos: [
+      'El puntaje compara tu hoja de vida con el cargo que pegaste: qué términos del aviso aparecen en tu texto y en qué secciones. No es una calificación de tu experiencia ni una predicción de si te van a llamar; es una medida de qué tan bien se entiende tu perfil para esa vacante en particular.',
+      'Un puntaje bajo casi nunca significa que falte experiencia. Suele significar que lo que hiciste está contado con otras palabras, o que está en un lugar donde el sistema no lo busca.',
+    ],
+    lista: [
+      'Añade solo las palabras que correspondan a algo que sí hiciste.',
+      'Vuelve a analizar después de cada cambio: el puntaje se mueve.',
+      'Repite el análisis con cada oferta: el mismo documento da resultados distintos.',
+    ],
+    enlaces: [['Abrir el analizador', '/hoja-de-vida'], ['Crear la hoja de vida', '/herramientas/creador-de-hoja-de-vida'], ['Ver las vacantes', '/herramientas/banco-de-vacantes-farmaceuticas']],
+  },
+
+  '/herramientas/plantillas-de-correo-para-recursos-humanos': {
+    titulo: 'Cómo usar las plantillas',
+    parrafos: [
+      'Una plantilla ahorra el peor momento, que es la página en blanco, pero el correo que funciona nunca se envía tal cual. Cambia el asunto, el nombre de la vacante y una frase que demuestre que leíste la oferta: eso es lo que distingue tu correo de los demás.',
+      'Hay plantillas para postular, para hacer seguimiento cuando no hay respuesta, para agradecer después de una entrevista y para contactar a una empresa sin que haya una vacante abierta.',
+    ],
+    lista: [
+      'El asunto dice el cargo y tu nombre, nada más.',
+      'Tres párrafos cortos bastan; el detalle va en la hoja de vida adjunta.',
+      'Para el seguimiento, espera una semana y escribe en el mismo hilo.',
+      'Revisa el nombre de quien recibe: un nombre mal escrito pesa más que un párrafo largo.',
+    ],
+    enlaces: [['Ver las plantillas', '/empleo/plantillas-de-correo-para-recursos-humanos'], ['Crear la hoja de vida', '/herramientas/creador-de-hoja-de-vida'], ['Ver empleo', '/empleo']],
+  },
+
+  '/herramientas/banco-de-vacantes-farmaceuticas': {
+    titulo: 'Cómo funciona el banco',
+    parrafos: [
+      'Las vacantes del sector circulan sobre todo por grupos de mensajería y por contactos, y se pierden en la conversación. Aquí se publican con la misma plantilla (cargo, empresa, ciudad, modalidad y contacto) para poder compararlas y encontrarlas después.',
+      'Edvanta no intermedia la contratación, no cobra por postularte y no responde por los procesos de selección: cada oferta se postula directamente con quien la publicó. Si alguna te pide dinero para participar, desconfía.',
+    ],
+    lista: [
+      'Mira la fecha antes de escribir: una oferta vieja sigue circulando mucho tiempo.',
+      'Puedes compartir una vacante que conozcas, aunque no sea de tu empresa.',
+      'Prepara la hoja de vida para ese cargo antes de postularte.',
+    ],
+    enlaces: [['Ver las ofertas', '/empleo/ofertas-para-quimicos-farmaceuticos'], ['Crear la hoja de vida', '/herramientas/creador-de-hoja-de-vida'], ['Ver empleo', '/empleo']],
+  },
+
+  '/herramientas/orientacion-vocacional': {
+    titulo: 'Qué hace y qué no hace',
+    parrafos: [
+      'El recorrido te pregunta por tus intereses y por la forma de trabajo que te resulta cómoda, y sugiere las áreas farmacéuticas donde eso encaja mejor: laboratorio, procesos, regulación, pacientes o datos. Es un punto de partida para explorar, no un diagnóstico ni una prueba psicológica.',
+      'Conviene tomarlo cuando ya sabes algo del sector y aún no sabes por dónde entrar. Después vale más leer la carrera sugerida y hablar con alguien que trabaje en ella que repetir el cuestionario.',
+    ],
+    lista: [
+      'Responde por lo que te gusta hacer, no por lo que crees que paga mejor.',
+      'Más de un área puede encajar: es normal y no es un error.',
+      'Lee la carrera sugerida completa antes de decidir.',
+    ],
+    enlaces: [['Empezar la orientación', '/orientacion-vocacional'], ['Ver las carreras', '/carreras'], ['Ver las rutas', '/rutas']],
+  },
+
+  '/herramientas/guia-para-mejorar-linkedin': {
+    titulo: 'Qué cambia en un perfil farmacéutico',
+    parrafos: [
+      'En LinkedIn, quien busca perfiles del sector escribe el nombre del área y de la competencia, no el del cargo que tu empresa usa internamente. Si tu titular dice solo «Químico Farmacéutico», tu perfil compite con todos; si dice el área y lo que haces, aparece ante quien busca eso.',
+      'La guía trae prompts por sección (titular, «Acerca de», experiencia, publicaciones) para escribir con tus propias palabras sin quedarte en blanco, y seis pasos para ordenar el perfil.',
+    ],
+    lista: [
+      'El titular es la línea que más se lee: área, competencia y a quién ayudas.',
+      '«Acerca de» en primera persona y en frases cortas.',
+      'La experiencia se cuenta con resultados, no con el organigrama.',
+      'Revisa lo que escribe la inteligencia artificial: tiene que sonar a ti y ser cierto.',
+    ],
+    enlaces: [['Abrir la guía', '/linkedin-farmaceutico'], ['Ver las competencias', '/competencias'], ['Publicar mi perfil', '/herramientas/perfil-profesional-para-empresas']],
+  },
+
+  '/herramientas/practicas-farmaceuticas': {
+    titulo: 'Cómo prepararte para las prácticas',
+    parrafos: [
+      'Las prácticas se consiguen con meses de anticipación y casi nunca con un solo correo. La guía ordena los pasos: elegir el área, revisar qué pide la universidad, preparar el perfil y la hoja de vida, escribir a las empresas y hacer seguimiento.',
+      'El área que elijas pesa más de lo que parece, porque suele marcar la primera experiencia que aparece en tu hoja de vida. Vale la pena mirar las carreras antes de postularte a la primera que se abra.',
+    ],
+    lista: [
+      'Empieza al menos un semestre antes.',
+      'Escribe a varias empresas, no a una: la mayoría no responde.',
+      'Pregunta qué harías en el día a día, no solo si hay cupo.',
+      'Guarda lo que haces durante la práctica: es tu primera evidencia profesional.',
+    ],
+    enlaces: [['Abrir la guía de prácticas', '/practicas-profesionales-farmaceuticas'], ['Ver las carreras', '/carreras'], ['Crear la hoja de vida', '/herramientas/creador-de-hoja-de-vida']],
+  },
+
+  '/herramientas/emprendimiento-farmaceutico': {
+    titulo: 'Antes de montar el proyecto',
+    parrafos: [
+      'La mayoría de las ideas del sector fallan por el mismo motivo: se construye el producto antes de confirmar que alguien tiene el problema y está dispuesto a pagar por resolverlo. El canvas y las preguntas de validación de esta herramienta sirven para ordenar eso primero.',
+      'Si tu idea toca medicamentos, servicios farmacéuticos o productos de salud, revisa desde el principio qué autorización exige en Colombia: esa respuesta cambia el proyecto entero y es más barata de averiguar al comienzo.',
+    ],
+    lista: [
+      'Escribe el problema antes que la solución.',
+      'Habla con cinco personas que lo tengan antes de construir nada.',
+      'Averigua el marco regulatorio antes de invertir.',
+      'Define qué sería una señal de que la idea no funciona.',
+    ],
+    enlaces: [['Abrir el recorrido', '/emprendimiento-farmaceutico'], ['Ver asuntos regulatorios', '/rutas/asuntos-regulatorios'], ['Ver los proyectos', '/proyectos']],
+  },
+
+  '/herramientas/perfil-profesional-para-empresas': {
+    titulo: 'Qué ve una empresa en tu perfil',
+    parrafos: [
+      'El perfil es público y se clasifica por área, de modo que una empresa puede filtrar por lo que busca y escribirte. Lo que más pesa no es la lista de cursos, sino la evidencia: proyectos, artículos, certificados verificables y lo que hiciste en cada uno.',
+      'Publicas solo lo que decidas publicar, y puedes cambiarlo o retirarlo cuando quieras. No se publican datos de contacto que no hayas puesto tú.',
+    ],
+    lista: [
+      'Elige bien el área: es el filtro por el que te encuentran.',
+      'Un proyecto bien explicado vale más que cinco mencionados.',
+      'Enlaza los certificados verificables que tengas.',
+      'Revisa el perfil cada tanto: lo viejo también se nota.',
+    ],
+    enlaces: [['Publicar mi perfil', '/vitrina-de-talento-farmaceutico'], ['Ver las competencias', '/competencias'], ['Mejorar mi LinkedIn', '/herramientas/guia-para-mejorar-linkedin']],
+  },
 };
 
 /** El texto de una ruta, o null si esa portada no tiene. */

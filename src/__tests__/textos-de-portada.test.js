@@ -6,11 +6,19 @@
  */
 import { describe, expect, it } from 'vitest';
 import { RUTAS_FIJAS } from '../../scripts/seo-rutas-fijas.mjs';
+import { HERRAMIENTAS } from '../data/edvanta/herramientas.js';
 import { TEXTOS_DE_PORTADA, htmlDeTextoDePortada, textoDePortada } from '../data/edvanta/textosDePortada.js';
 
 // Estas dos las arma prerenderizar-paginas.mjs, no seo-rutas-fijas.mjs.
 // Las dos están publicadas y responden 200 (comprobado el 23-dic-2026).
-const FUERA_DE_RUTAS_FIJAS = ['/empresas/marketing', '/escuelas/marketing-y-comunicacion-farmaceutica'];
+// Las arma prerenderizar-paginas.mjs fuera de RUTAS_FIJAS: las dos primeras
+// a mano, las de herramientas recorriendo HERRAMIENTAS.
+const FUERA_DE_RUTAS_FIJAS = [
+  '/empresas/marketing',
+  '/escuelas/marketing-y-comunicacion-farmaceutica',
+  '/herramientas',
+  ...HERRAMIENTAS.map((h) => `/herramientas/${h.slug}`),
+];
 const rutasDelSitio = new Set([...RUTAS_FIJAS.map((r) => r.ruta), ...FUERA_DE_RUTAS_FIJAS]);
 
 describe('texto editorial de las portadas', () => {
