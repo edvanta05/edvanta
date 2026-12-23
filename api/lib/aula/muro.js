@@ -11,7 +11,7 @@
  */
 import { many, one } from './db.js';
 import {
-  badRequest, conflict, forbidden, id as idField, int, notFound, oneOf, str, strList,
+  badRequest, bogotaYmd, conflict, forbidden, id as idField, int, notFound, oneOf, str, strList,
 } from './http.js';
 import { AREAS, AUTOR, autorDe, enlaceSeguro, limite, sinDatosPersonales } from './comunidad.js';
 import { ordenarParaTi } from './feed.js';
@@ -42,7 +42,8 @@ const SELECT = `
          (SELECT count(*)::int FROM aula_muro x WHERE x.compartida_de = m.id AND x.retirada_at IS NULL) AS compartidos,
          EXISTS (SELECT 1 FROM aula_muro_reacciones r WHERE r.muro_id = m.id AND r.tipo = 'guardado' AND r.user_id = $1) AS guardado,
          EXISTS (SELECT 1 FROM aula_seguimientos s WHERE s.seguidor_id = $1 AND s.seguido_id = m.user_id) AS sigo_autor,
-         CASE WHEN m.user_id = $1 THEN (SELECT count(*)::int FROM aula_muro_vistas v WHERE v.muro_id = m.id) END AS mi_alcance
+         CASE WHEN m.user_id = $1 THEN (SELECT count(*)::int FROM aula_muro_vistas v WHERE v.muro_id = m.id) END AS mi_alcance,
+         CASE WHEN m.user_id = $1 THEN (SELECT COALESCE(sum(v.veces), 0)::int FROM aula_muro_vistas v WHERE v.muro_id = m.id) END AS mis_impresiones
     FROM aula_muro m
     JOIN aula_users u ON u.id = m.user_id
     LEFT JOIN aula_perfiles p ON p.user_id = u.id
@@ -137,6 +138,7 @@ function vista(row, userId, extra) {
     resuelta: Boolean(row.resuelta_por),
     resueltaPor: row.resuelta_por,
     alcance: row.mi_alcance ?? null,
+    impresiones: row.mis_impresiones ?? null,
     motivo: extra.motivos?.get(row.id) || null,
   };
 }
@@ -573,17 +575,26 @@ export async function anotarVistas(db, user, datos = {}, now = new Date()) {
   const ids = Array.isArray(datos.ids) ? [...new Set(datos.ids.map(Number).filter((n) => Number.isSafeInteger(n) && n > 0))].slice(0, 40) : [];
   if (!ids.length) return { anotadas: 0 };
   const origen = datos.origen && ORIGENES.includes(datos.origen) ? datos.origen : null;
+  // `previa` ve la tabla como estaba antes del INSERT: así se sabe qué
+  // filas sumaron una impresión (nueva o repetida tras media hora).
   const filas = await many(
     db,
-    `INSERT INTO aula_muro_vistas (muro_id, user_id, primera_at, ultima_at, veces, origen)
-     SELECT m.id, $2, $3, $3, 1, $4 FROM aula_muro m
-      WHERE m.id = ANY($1::bigint[]) AND m.retirada_at IS NULL AND m.user_id <> $2
-     ON CONFLICT (muro_id, user_id) DO UPDATE
-       SET veces = aula_muro_vistas.veces + CASE WHEN aula_muro_vistas.ultima_at < $5 THEN 1 ELSE 0 END,
-           ultima_at = CASE WHEN aula_muro_vistas.ultima_at < $5 THEN EXCLUDED.ultima_at ELSE aula_muro_vistas.ultima_at END
-     RETURNING muro_id, (xmax = 0) AS nueva`,
+    `WITH previa AS (
+       SELECT muro_id, veces FROM aula_muro_vistas WHERE user_id = $2 AND muro_id = ANY($1::bigint[])
+     ), anotadas AS (
+       INSERT INTO aula_muro_vistas (muro_id, user_id, primera_at, ultima_at, veces, origen)
+       SELECT m.id, $2, $3, $3, 1, $4 FROM aula_muro m
+        WHERE m.id = ANY($1::bigint[]) AND m.retirada_at IS NULL AND m.user_id <> $2
+       ON CONFLICT (muro_id, user_id) DO UPDATE
+         SET veces = aula_muro_vistas.veces + CASE WHEN aula_muro_vistas.ultima_at < $5 THEN 1 ELSE 0 END,
+             ultima_at = CASE WHEN aula_muro_vistas.ultima_at < $5 THEN EXCLUDED.ultima_at ELSE aula_muro_vistas.ultima_at END
+       RETURNING muro_id, veces, (xmax = 0) AS nueva
+     )
+     SELECT a.muro_id, a.nueva, a.veces > COALESCE(p.veces, 0) AS cuenta FROM anotadas a LEFT JOIN previa p ON p.muro_id = a.muro_id`,
     [ids, user.id, now, origen, new Date(now.getTime() - NUEVA_IMPRESION_MIN * 60_000)],
   );
+  const contadas = filas.filter((f) => f.cuenta).map((f) => f.muro_id);
+  if (contadas.length) await sumarImpresiones(db, contadas, now);
   const nuevas = filas.filter((f) => f.nueva).map((f) => f.muro_id);
   if (nuevas.length) {
     const cuentas = await many(
@@ -607,11 +618,25 @@ export async function anotarVistas(db, user, datos = {}, now = new Date()) {
 export async function anotarApertura(db, user, muroId, now = new Date()) {
   const m = await abierta(db, muroId);
   if (m.user_id === user.id) return { ok: true };
-  await db.query(
+  const fila = await one(
+    db,
     `INSERT INTO aula_muro_vistas (muro_id, user_id, primera_at, ultima_at, veces, aperturas)
      VALUES ($1, $2, $3, $3, 1, 1)
-     ON CONFLICT (muro_id, user_id) DO UPDATE SET aperturas = aula_muro_vistas.aperturas + 1`,
+     ON CONFLICT (muro_id, user_id) DO UPDATE SET aperturas = aula_muro_vistas.aperturas + 1
+     RETURNING (xmax = 0) AS nueva`,
     [muroId, user.id, now],
   );
+  // Si la abrió sin que antes contara como vista (un enlace directo), es su primera impresión.
+  if (fila?.nueva) await sumarImpresiones(db, [muroId], now);
   return { ok: true };
+}
+
+/** Suma una impresión del día (hora de Colombia) a cada publicación. */
+async function sumarImpresiones(db, muroIds, now) {
+  await db.query(
+    `INSERT INTO aula_muro_impresiones_dia (muro_id, dia, n)
+     SELECT id, $2::date, 1 FROM unnest($1::bigint[]) AS id
+     ON CONFLICT (muro_id, dia) DO UPDATE SET n = aula_muro_impresiones_dia.n + 1`,
+    [muroIds, bogotaYmd(now)],
+  );
 }

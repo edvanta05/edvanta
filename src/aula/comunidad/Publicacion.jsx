@@ -6,7 +6,7 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight, BarChart3, Bookmark, Check, ChevronDown, ChevronLeft, ChevronRight, CircleCheck, Copy, Download, Eye, EyeOff,
+  ArrowRight, BarChart3, Bookmark, Check, ChevronDown, ChevronLeft, ChevronRight, CircleCheck, Copy, Download, EyeOff,
   FileText, Flag, Link2, MessageCircle, MoreHorizontal, Pencil, Repeat2, Send, Trash2, UserCheck, UserPlus,
 } from 'lucide-react';
 import { del, fileUrl, get, patch, post, put } from '../api';
@@ -22,7 +22,10 @@ const PdfViewer = lazy(() => import('../blocks/PdfViewer'));
 const NOMBRE_TIPO = { publicacion: null, pregunta: 'Pregunta', caso: 'Caso', recurso: 'Recurso', encuesta: 'Encuesta' };
 const LARGO = 420;
 
-const Persona = ({ autor, children }) => (autor.id && !autor.yo ? <Link to={`/aula/perfil/${autor.id}`}>{children}</Link> : children);
+/** Enlace al perfil. `desde` es la publicación que llevó a él: así quien publicó ve cuántas visitas le trajo. */
+const Persona = ({ autor, desde, children }) => (autor.id && !autor.yo
+  ? <Link to={`/aula/perfil/${autor.id}?${desde ? `desde=${desde}` : 'origen=muro'}`}>{children}</Link>
+  : children);
 
 /* ── Texto con «ver más» ──────────────────────────────────── */
 
@@ -131,7 +134,7 @@ function Compartida({ pub }) {
     <div className="rs-comp-orig">
       <header>
         <Avatar iniciales={pub.autor.iniciales} tam={36} />
-        <div><b><Persona autor={pub.autor}>{pub.autor.nombre}</Persona></b><small>{[pub.autor.detalle, haceCuanto(pub.creadaEl)].filter(Boolean).join(' · ')}</small></div>
+        <div><b><Persona autor={pub.autor} desde={pub.id}>{pub.autor.nombre}</Persona></b><small>{[pub.autor.detalle, haceCuanto(pub.creadaEl)].filter(Boolean).join(' · ')}</small></div>
       </header>
       <Texto pub={pub} />
       {pub.adjuntos.length > 0 && <Adjuntos pub={pub} />}
@@ -286,35 +289,6 @@ function useRespuestas(id) {
   return { ...estado, reload: () => setVuelta((v) => v + 1), setData: (data) => setEstado({ data, error: null }) };
 }
 
-/* ── Cifras para quien publicó ────────────────────────────── */
-
-function Cifras({ pub }) {
-  const [datos, setDatos] = useState({ data: undefined, error: null });
-  useEffect(() => {
-    get(`/muro/${pub.id}/estadisticas`).then((data) => setDatos({ data, error: null })).catch((error) => setDatos({ data: undefined, error }));
-  }, [pub.id, pub.reacciones.total, pub.respuestas]);
-  return (
-    <div className="rs-cifr">
-      <Carga estado={{ ...datos, reload: () => {} }} etiqueta="Cargando las cifras" filas={1}>
-        {(s) => (
-          <>
-            <dl>
-              <div><dt>Personas alcanzadas</dt><dd>{compacto(s.alcance)}</dd></div>
-              <div><dt>Impresiones</dt><dd>{compacto(s.impresiones)}</dd></div>
-              <div><dt>Interacciones</dt><dd>{compacto(s.interacciones)}</dd></div>
-              <div><dt>Tasa de interacción</dt><dd>{s.tasa === null ? '—' : `${String(s.tasa).replace('.', ',')} %`}</dd></div>
-              <div><dt>Abrieron fotos o PDF</dt><dd>{compacto(s.abrieron)}</dd></div>
-              <div><dt>Seguidores ganados</dt><dd>{compacto(s.seguidoresGanados)}</dd></div>
-            </dl>
-            {s.audiencia && <p className="rs-aud"><b>Quién la vio:</b> {s.audiencia.map((g) => `${g.nombre} ${String(g.pct).replace('.', ',')} %`).join(' · ')}</p>}
-            <Link className="lk" to={`/aula/muro/estadisticas?p=${pub.id}`}>Ver todas mis estadísticas<ArrowRight className="i" aria-hidden="true" /></Link>
-          </>
-        )}
-      </Carga>
-    </div>
-  );
-}
-
 /* ── Compartir ────────────────────────────────────────────── */
 
 function Compartir({ pub, alCerrar, alCompartir }) {
@@ -357,7 +331,6 @@ export default function Publicacion({
   const toast = useToast();
   const [respondiendo, setRespondiendo] = useState(abierta);
   const [menu, setMenu] = useState(false);
-  const [cifras, setCifras] = useState(false);
   const [compartiendo, setCompartiendo] = useState(false);
   const [editando, setEditando] = useState(null);
   const { error, setError, correr, ocupado } = useAccion();
@@ -401,7 +374,7 @@ export default function Publicacion({
       <header>
         <Avatar iniciales={pub.autor.iniciales} tam={50} />
         <div>
-          <b id={`pub-${pub.id}`}><Persona autor={pub.autor}>{pub.autor.nombre}</Persona>
+          <b id={`pub-${pub.id}`}><Persona autor={pub.autor} desde={pub.id}>{pub.autor.nombre}</Persona>
             {puedeSeguir && <button type="button" className="rs-seguir" onClick={() => alSeguir(pub.autor, true)}><UserPlus className="i" aria-hidden="true" />Seguir</button>}
             {pub.sigoAutor && !pub.autor.yo && <span className="rs-sigo"><UserCheck className="i" aria-hidden="true" />Siguiendo</span>}
           </b>
@@ -412,7 +385,7 @@ export default function Publicacion({
         <div className="nt mas-op"><button type="button" className="re" aria-label="Más opciones" aria-expanded={menu} onClick={() => setMenu((v) => !v)} onBlur={(ev) => { if (!ev.currentTarget.parentNode.contains(ev.relatedTarget)) setMenu(false); }}><MoreHorizontal className="i" aria-hidden="true" /></button>
           {menu && (
             <div className="sug np menu-per">
-              {pub.autor.yo && <button type="button" onClick={() => { setMenu(false); setCifras(true); }}><BarChart3 className="i" aria-hidden="true" />Ver las cifras</button>}
+              {pub.autor.yo && <Link to={`/aula/muro/estadisticas?p=${pub.id}`} onClick={() => setMenu(false)}><BarChart3 className="i" aria-hidden="true" />Ver estadísticas</Link>}
               {pub.autor.yo && pub.tipo !== 'encuesta' && <button type="button" onClick={() => { setMenu(false); setEditando(pub.cuerpo); }}><Pencil className="i" aria-hidden="true" />Editar el texto</button>}
               <button type="button" onClick={copiar}><Link2 className="i" aria-hidden="true" />Copiar el enlace</button>
               {!pub.autor.yo && alOcultar && <button type="button" onClick={() => { setMenu(false); ocultar(); }}><EyeOff className="i" aria-hidden="true" />No me interesa</button>}
@@ -452,11 +425,12 @@ export default function Publicacion({
 
       <ResumenReacciones pub={pub} />
       {pub.autor.yo && pub.alcance !== null && (
-        <button type="button" className="rs-alcance" aria-expanded={cifras} onClick={() => setCifras((v) => !v)}>
-          <Eye className="i" aria-hidden="true" />{pub.alcance ? `${plural(pub.alcance, 'colega')} la vieron` : 'Todavía nadie la ha visto'} · {cifras ? 'Ocultar cifras' : 'Ver cifras'}
-        </button>
+        <Link className="rs-alcance" to={`/aula/muro/estadisticas?p=${pub.id}`}>
+          <BarChart3 className="i" aria-hidden="true" />
+          <span>{pub.impresiones ? plural(pub.impresiones, 'impresión', 'impresiones') : 'Todavía sin impresiones'}</span>
+          <b>Ver estadísticas</b>
+        </Link>
       )}
-      {cifras && <Cifras pub={pub} />}
 
       <footer className="rs-pie">
         <Reaccionar pub={pub} alReaccionar={reaccionar} />

@@ -44,11 +44,11 @@ function TarjetaYo({ yo, racha }) {
         <div><dt>Siguiendo</dt><dd>{compacto(yo.siguiendo)}</dd></div>
         <div><dt>Publicaciones</dt><dd>{compacto(yo.publicaciones)}</dd></div>
       </dl>
-      <Link className="rs-sem" to="/aula/muro/estadisticas">
-        <BarChart3 className="i" aria-hidden="true" />
-        <span><b>{plural(yo.alcance7, 'colega')}</b> vieron tus publicaciones esta semana{yo.interacciones7 ? `, con ${plural(yo.interacciones7, 'interacción', 'interacciones')}` : ''}.</span>
-        <ArrowRight className="i" aria-hidden="true" />
-      </Link>
+      <ul className="rs-yon" aria-label="Tus estadísticas de los últimos 7 días">
+        <li><Link to="/aula/muro/estadisticas?ver=visitas&dias=7"><span>Visitas a tu perfil</span><b>{compacto(yo.visitas7)}</b></Link></li>
+        <li><Link to="/aula/muro/estadisticas?dias=7"><span>Impresiones de tus publicaciones</span><b>{compacto(yo.impresiones7)}</b></Link></li>
+      </ul>
+      <Link className="rs-yoa" to="/aula/muro/estadisticas"><BarChart3 className="i" aria-hidden="true" />Ver todas tus estadísticas<ArrowRight className="i" aria-hidden="true" /></Link>
       {racha.semanas > 0 && (
         <p className={cx('rs-racha', !racha.estaSemana && 'riesgo')}>
           <Flame className="i" aria-hidden="true" />
@@ -100,7 +100,7 @@ function Sugerencias({ personas, alSeguir }) {
         {personas.map((p) => (
           <li key={p.id}>
             <Avatar iniciales={p.iniciales} tam={44} />
-            <Link to={`/aula/perfil/${p.id}`}><b>{p.nombre}</b><small>{p.titular || p.motivo}</small>{p.titular && <small className="rs-mot">{p.motivo}</small>}</Link>
+            <Link to={`/aula/perfil/${p.id}?origen=sugerencias`}><b>{p.nombre}</b><small>{p.titular || p.motivo}</small>{p.titular && <small className="rs-mot">{p.motivo}</small>}</Link>
             <button type="button" className="rs-seguir b" onClick={() => alSeguir(p)} aria-label={`Seguir a ${p.nombre}`}><UserPlus className="i" aria-hidden="true" />Seguir</button>
           </li>
         ))}

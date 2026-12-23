@@ -102,7 +102,7 @@ const TITLES = [
   [/^\/aula\/acceso/, 'Crear contraseña'],
   [/^\/aula\/cuenta/, 'Mi cuenta'],
   [/^\/aula\/perfil/, 'Mi perfil'],
-  [/^\/aula\/muro\/estadisticas/, 'Mis estadísticas'],
+  [/^\/aula\/muro\/estadisticas/, 'Estadísticas'],
   [/^\/aula\/muro/, 'Muro'],
   [/^\/aula\/salas\/\d+/, 'Sala de estudio'],
   [/^\/aula\/salas/, 'Salas de estudio'],

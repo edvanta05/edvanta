@@ -330,6 +330,123 @@ describe('vistas, «Para ti» y estadísticas', () => {
   });
 });
 
+describe('la analítica de quien publica', () => {
+  const suma = (serie, clave) => serie.reduce((t, d) => t + d[clave], 0);
+  let deCata;
+
+  it('las impresiones se cuentan por día y abrir por enlace directo cuenta como la primera', async () => {
+    const [mia] = bien(await c('eli').get('/muro?autor=yo')).items.filter((x) => x.tipo === 'pregunta');
+    let s = bien(await c('eli').get(`/muro/${mia.id}/estadisticas`));
+    expect(suma(s.serie, 'impresiones')).toBe(s.impresiones);
+    expect(s.serie.at(-1).dia).toBe(new Date(ahora.getTime() - 5 * 3_600_000).toISOString().slice(0, 10));
+    const antes = s.impresiones;
+    bien(await c('dani').post(`/muro/${mia.id}/apertura`));
+    bien(await c('dani').post('/muro/vistas', { ids: [mia.id] }));
+    s = bien(await c('eli').get(`/muro/${mia.id}/estadisticas`));
+    expect(s.impresiones).toBe(antes + 1);
+    expect(suma(s.serie, 'impresiones')).toBe(antes + 1);
+    expect(s.publicadaEl).toBeTruthy();
+  });
+
+  it('las visitas al perfil: una por persona y día, sin la propia ni la de administración, y con su origen', async () => {
+    [deCata] = bien(await c('cata').get('/muro?autor=yo')).items;
+    const deAna = bien(await c('ana').get('/muro?autor=yo')).items[0];
+    bien(await c('ana').get(`/perfil/${gente.cata.id}?origen=sugerencias`));
+    bien(await c('ana').get(`/perfil/${gente.cata.id}?origen=sugerencias`));
+    bien(await c('cata').get(`/perfil/${gente.cata.id}`));
+    bien(await c('jefa').get(`/perfil/${gente.cata.id}`));
+    bien(await c('dani').get(`/perfil/${gente.cata.id}?desde=${deCata.id}`));
+    // Una publicación de otra persona no vale como origen.
+    bien(await c('beto').get(`/perfil/${gente.cata.id}?origen=raro&desde=${deAna.id}`));
+    expect((await c('ana').get(`/perfil/${gente.beto.id}`)).status).toBe(404);
+
+    const v = bien(await c('cata').get('/red/estadisticas/visitas?dias=7'));
+    // eli ya la había visitado al revisar su red.
+    expect(v).toMatchObject({ visitas: 4, personas: 4, perfilVisible: true });
+    expect(v.serie).toHaveLength(7);
+    expect(suma(v.serie, 'visitas')).toBe(4);
+    const origen = Object.fromEntries(v.origenes.map((o) => [o.origen, o.n]));
+    expect(origen).toEqual({ enlace: 2, sugerencias: 1, publicacion: 1 });
+    expect(v.publicaciones).toEqual([expect.objectContaining({ id: deCata.id, visitas: 1 })]);
+    expect(v.audiencia.carreras).toBeNull();
+    // Nunca quién: ni nombres ni correos.
+    expect(JSON.stringify(v)).not.toMatch(/Rojas|@/);
+    expect(bien(await c('beto').get('/red/estadisticas/visitas')).visitas).toBe(0);
+    expect(bien(await c('cata').get(`/muro/${deCata.id}/estadisticas`)).visitasPerfil).toBe(1);
+    expect(bien(await c('cata').get('/red/inicio')).yo.visitas7).toBe(4);
+    expect(bien(await c('cata').get('/red/estadisticas/resumen'))).toMatchObject({ dias: 7, visitasPerfil: 4, perfilVisible: true });
+
+    pasa(24);
+    bien(await c('ana').get(`/perfil/${gente.cata.id}`));
+    const otroDia = bien(await c('cata').get('/red/estadisticas/visitas?dias=7'));
+    expect(otroDia).toMatchObject({ visitas: 5, personas: 4 });
+    expect(bien(await c('cata').get('/red/estadisticas/visitas?dias=7')).anterior).toMatchObject({ visitas: 0 });
+  });
+
+  it('seguidores: total, nuevos del periodo, quién llegó hace poco y si ya le sigues', async () => {
+    let s = bien(await c('cata').get('/red/estadisticas/seguidores?dias=7'));
+    expect(s.total).toBeGreaterThanOrEqual(1);
+    expect(s.nuevos).toBe(suma(s.serie, 'nuevos'));
+    expect(s.serie).toHaveLength(7);
+    const eli = s.recientes.find((x) => x.id === gente.eli.id);
+    expect(eli).toMatchObject({ nombre: 'Eli R.', perfilVisible: false, loSigo: false });
+    expect(JSON.stringify(s)).not.toContain('@');
+    bien(await c('cata').put(`/red/seguir/${gente.eli.id}`, { activo: true }));
+    s = bien(await c('cata').get('/red/estadisticas/seguidores?dias=7'));
+    expect(s.recientes.find((x) => x.id === gente.eli.id).loSigo).toBe(true);
+    expect(s.audiencia.carreras).toBeNull();
+  });
+
+  it('la audiencia se agrupa: nada con menos de seis personas ni grupos de menos de tres', async () => {
+    await entra('fran');
+    await entra('gabi');
+    const perfil = async (k, datos) => bien(await c(k).put('/perfil', { titular: '', sobreMi: '', ...datos }));
+    await perfil('cata', { visible: true, titular: 'QF en planta', carreraObjetivo: 'calidad', ciudad: 'Bogotá' });
+    await perfil('dani', { visible: true, carreraObjetivo: 'calidad', ciudad: 'Bogotá' });
+    await perfil('beto', { visible: false, carreraObjetivo: 'calidad', ciudad: 'Bogotá' });
+    await perfil('fran', { visible: true, carreraObjetivo: 'asuntos-regulatorios', ciudad: 'bogota ' });
+    await perfil('gabi', { visible: true, carreraObjetivo: 'asuntos-regulatorios', ciudad: 'Cali' });
+    const post = bien(await c('ana').post('/muro', { tipo: 'publicacion', area: 'calidad', cuerpo: 'Así organizamos la revisión de registros de lote.' }), 201);
+    const ven = async (quienes) => { for (const k of quienes) bien(await c(k).post('/muro/vistas', { ids: [post.id] })); };
+    await ven(['beto', 'cata', 'dani', 'eli', 'fran']);
+    expect(bien(await c('ana').get(`/muro/${post.id}/estadisticas`)).demografia).toMatchObject({ total: 5, carreras: null, ciudades: null });
+
+    await ven(['gabi']);
+    const s = bien(await c('ana').get(`/muro/${post.id}/estadisticas`));
+    expect(s.demografia.carreras).toEqual([
+      { clave: 'calidad', nombre: 'Calidad', n: 3, pct: 50 },
+      { clave: 'otras', nombre: 'Otras o sin definir', n: 3, pct: 50 },
+    ]);
+    // La ciudad solo cuenta con perfil visible: Beto no suma, y «bogota» es Bogotá.
+    expect(s.demografia.ciudades).toEqual([
+      { clave: 'bogota', nombre: 'Bogotá', n: 3, pct: 50 },
+      { clave: 'otras', nombre: 'Otras o sin ciudad', n: 3, pct: 50 },
+    ]);
+    expect(s.audiencia).toEqual(s.demografia.carreras);
+    const tablero = bien(await c('ana').get('/muro/estadisticas?dias=7'));
+    expect(tablero.audiencia.total).toBeGreaterThanOrEqual(6);
+    expect(tablero.audiencia.carreras[0].clave).toBe('calidad');
+  });
+
+  it('el tablero trae impresiones por día, el desglose de interacciones y los periodos de siempre', async () => {
+    const s = bien(await c('ana').get('/muro/estadisticas?dias=365'));
+    expect(s.periodo.dias).toBe(365);
+    expect(s.serie).toHaveLength(365);
+    expect(suma(s.serie, 'impresiones')).toBe(s.resumen.impresiones);
+    expect(s.resumen.impresiones).toBeGreaterThanOrEqual(s.resumen.alcance);
+    const r = s.resumen;
+    expect(r.interacciones).toBe(r.reacciones + r.comentarios + r.compartidos);
+    expect(r).toHaveProperty('visitasPerfil');
+    expect(s.mejores.length).toBeGreaterThan(0);
+    for (let i = 1; i < s.mejores.length; i += 1) expect(s.mejores[i - 1].impresiones).toBeGreaterThanOrEqual(s.mejores[i].impresiones);
+    expect(s.mejores[0]).toHaveProperty('miniatura');
+    expect(bien(await c('ana').get('/muro/estadisticas?dias=14')).serie).toHaveLength(14);
+    expect((await c('ana').get('/muro/estadisticas?dias=30')).status).toBe(400);
+    expect((await c('ana').get('/red/estadisticas/seguidores?dias=400')).status).toBe(400);
+    expect(bien(await c('ana').get('/red/inicio')).yo.impresiones7).toBeGreaterThanOrEqual(6);
+  });
+});
+
 describe('retención para administración', () => {
   it('cuenta activos, creadores y cohortes; solo para administración', async () => {
     expect((await c('ana').get('/admin/comunidad/metricas')).status).toBe(403);

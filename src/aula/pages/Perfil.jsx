@@ -1,13 +1,14 @@
 /** El perfil de quien estudia y, aparte, lo que ve un colega. */
 import { useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
 import {
-  ArrowRight, Award, BarChart3, Check, FileText, Newspaper, PencilLine, ShieldCheck, Stethoscope, Target, UserCheck, UserPlus, UserRound,
+  ArrowRight, Award, BarChart3, Check, Eye, FileText, Lock, Newspaper, PencilLine, ShieldCheck, Stethoscope, Target, UserCheck, UserPlus, UserRound, Users,
 } from 'lucide-react';
 import { del, fileUrl, get, patch, put } from '../api';
 import {
   Avatar, Barra, Campo, Carga, CARRERAS, carreraDe, cx, Falla, fechaLarga, haceCuanto, inicialesDe, Interruptor, Opciones, Pestanas, Puntos, useAccion, Vacio,
 } from '../comunidad/piezas';
+import { compacto } from '../comunidad/red';
 import { useAsync } from '../hooks';
 import { plural } from '../labels';
 import { rutaEnAula } from '../rutas';
@@ -123,16 +124,48 @@ function Publicaciones() {
     <Carga estado={muro} etiqueta="Cargando tus publicaciones">
       {({ items }) => (items.length ? (
         <>
-          <Link className="rs-sem" to="/aula/muro/estadisticas"><BarChart3 className="i" aria-hidden="true" /><span>Mira cuántos colegas te leen, cómo reaccionan y qué formato les sirve más.</span><ArrowRight className="i" aria-hidden="true" /></Link>
+          <Link className="rs-sem" to="/aula/muro/estadisticas"><BarChart3 className="i" aria-hidden="true" /><span>Mira tus impresiones, cómo reaccionan tus colegas y qué formato les sirve más.</span><ArrowRight className="i" aria-hidden="true" /></Link>
           {items.map((p) => (
             <Link key={p.id} className="cd po" to={`/aula/muro?p=${p.id}`}>
               <small>{[p.area !== 'general' && p.areaNombre, haceCuanto(p.creadaEl)].filter(Boolean).join(' · ')}</small><p className="px rs-px">{resumen(p).slice(0, 400)}</p>
-              <small>{[plural(p.reacciones?.total ?? p.sirve, 'reacción', 'reacciones'), plural(p.respuestas, 'respuesta'), p.alcance !== null && p.alcance !== undefined && plural(p.alcance, 'colega la vio', 'colegas la vieron')].filter(Boolean).join(' · ')}</small>
+              <small>{[plural(p.reacciones?.total ?? p.sirve, 'reacción', 'reacciones'), plural(p.respuestas, 'respuesta'), p.impresiones !== null && p.impresiones !== undefined && plural(p.impresiones, 'impresión', 'impresiones')].filter(Boolean).join(' · ')}</small>
             </Link>
           ))}
         </>
       ) : <Vacio icono={Newspaper} titulo="Todavía no has publicado" accion={<Link className="btn o" to="/aula/muro">Ir al muro</Link>}>Una pregunta de tu práctica o una foto de tus apuntes es un buen comienzo.</Vacio>)}
     </Carga>
+  );
+}
+
+/** Las cifras de la semana, como en cualquier red profesional: solo las ve la persona dueña del perfil. */
+function MisEstadisticas() {
+  const datos = useAsync(({ signal }) => get('/red/estadisticas/resumen', { signal }), []);
+  if (!datos.data) return null;
+  const d = datos.data;
+  const filas = [
+    {
+      to: '/aula/muro/estadisticas?ver=visitas&dias=7', Icono: Eye, cifra: plural(d.visitasPerfil, 'visita a tu perfil', 'visitas a tu perfil'),
+      texto: d.perfilVisible ? 'Cuántos colegas llegaron a tu perfil y desde dónde.' : 'Tu perfil está oculto: actívalo para que te encuentren.',
+    },
+    { to: '/aula/muro/estadisticas?dias=7', Icono: BarChart3, cifra: plural(d.impresiones, 'impresión', 'impresiones'), texto: 'Cuántas veces se vio lo que publicaste.' },
+    {
+      to: '/aula/muro/estadisticas?ver=seguidores&dias=7', Icono: Users, cifra: plural(d.seguidores, 'seguidor', 'seguidores'),
+      texto: d.seguidoresNuevos ? `${plural(d.seguidoresNuevos, 'nuevo', 'nuevos')} esta semana.` : 'Quién ve primero lo que publicas.',
+    },
+  ];
+  return (
+    <section className="cd rs-pst" aria-labelledby="rs-pst-t">
+      <div className="rs-psth">
+        <h2 id="rs-pst-t">Estadísticas</h2>
+        <span className="rs-solo"><Lock className="i" aria-hidden="true" />Solo tú lo ves</span>
+      </div>
+      <ul>
+        {filas.map(({ to, Icono, cifra, texto }) => (
+          <li key={to}><Link to={to}><Icono className="i" aria-hidden="true" /><span><b>{cifra}</b><small>{texto}</small></span></Link></li>
+        ))}
+      </ul>
+      <p className="rs-pstp">Últimos 7 días · <Link to="/aula/muro/estadisticas">Ver todas las estadísticas<ArrowRight className="i" aria-hidden="true" /></Link></p>
+    </section>
   );
 }
 
@@ -174,6 +207,7 @@ export default function Perfil() {
                 {d.perfil.sobreMi && !editando && <p className="sobre">{d.perfil.sobreMi}</p>}
               </section>
               {editando && <Editar perfil={d.perfil} alGuardar={guardar} alCerrar={() => setEditando(false)} />}
+              <MisEstadisticas />
               <div className="c2">
                 <div className="cl">
                   <div className="h0"><Pestanas etiqueta="Secciones del perfil" items={PARTES} activa={parte} alCambiar={setParte} /></div>
@@ -214,7 +248,10 @@ export default function Perfil() {
 /** El perfil de otra persona, solo si lo activó. */
 export function PerfilDeColega() {
   const { id } = useParams();
-  const colega = useAsync(({ signal }) => get(`/perfil/${id}`, { signal }), [id]);
+  const [q] = useSearchParams();
+  // De dónde llegó la visita (una publicación, sugerencias, una sala): cuenta en las estadísticas de la otra persona, nunca con nombre.
+  const deDonde = new URLSearchParams([['origen', q.get('origen')], ['desde', q.get('desde')]].filter(([, v]) => v)).toString();
+  const colega = useAsync(({ signal }) => get(`/perfil/${id}${deDonde ? `?${deDonde}` : ''}`, { signal }), [id]);
   if (colega.error?.status === 404) {
     return <main className="bd"><Vacio icono={UserRound} titulo="Este perfil no está disponible" accion={<Link className="btn o" to="/aula/muro">Volver al muro</Link>}>La persona lo tiene privado o ya no está en el aula.</Vacio></main>;
   }

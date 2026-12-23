@@ -59,6 +59,8 @@ export function perfilRouter() {
   r.get('/:id', route(async (req, res) => {
     const { db, user } = req.aula;
     const colega = await perfil.perfilDeColega(db, num(req));
+    // Solo cuenta si el perfil se pudo ver: uno oculto ya respondió 404.
+    await red.anotarVisitaPerfil(db, user, colega.id, req.query, req.aula.now);
     res.json({ ...colega, red: await red.relacion(db, user, colega.id) });
   }));
   return r;
@@ -128,7 +130,7 @@ export function muroRouter() {
   }));
   r.put('/:id/resuelta', route(async (req, res) => res.json(await muro.marcarResuelta(req.aula.db, req.aula.user, num(req), req.body?.respuestaId ?? null, req.aula.now))));
   r.post('/:id/apertura', route(async (req, res) => res.json(await muro.anotarApertura(req.aula.db, req.aula.user, num(req), req.aula.now))));
-  r.get('/:id/estadisticas', route(async (req, res) => res.json(await red.estadisticasDePublicacion(req.aula.db, req.aula.user, num(req)))));
+  r.get('/:id/estadisticas', route(async (req, res) => res.json(await red.estadisticasDePublicacion(req.aula.db, req.aula.user, num(req), req.aula.now))));
   r.get('/:id/respuestas', route(async (req, res) => res.json({ items: await muro.respuestasDe(req.aula.db, req.aula.user, num(req)) })));
   r.post('/:id/respuestas', route(async (req, res) => {
     res.status(201).json({ items: await muro.responder(req.aula.db, req.aula.user, num(req), req.body?.cuerpo, req.aula.now, req.body?.respuestaA || null) });
@@ -152,6 +154,10 @@ export function redRouter() {
     res.json(await red.seguir(req.aula.db, req.aula.user, num(req), bool(req.body?.activo, 'activo', 'El estado'), req.aula.now));
   }));
   r.get('/personas/:id', route(async (req, res) => res.json(await red.relacion(req.aula.db, req.aula.user, num(req)))));
+  // Las estadísticas de cada quien: solo las ve esa persona.
+  r.get('/estadisticas/resumen', route(async (req, res) => res.json(await red.resumenDeEstadisticas(req.aula.db, req.aula.user, req.aula.now))));
+  r.get('/estadisticas/seguidores', route(async (req, res) => res.json(await red.estadisticasDeSeguidores(req.aula.db, req.aula.user, req.query, req.aula.now))));
+  r.get('/estadisticas/visitas', route(async (req, res) => res.json(await red.visitasAlPerfil(req.aula.db, req.aula.user, req.query, req.aula.now))));
   return r;
 }
 

@@ -313,9 +313,12 @@ export async function inicio(db, user, now = new Date()) {
                  WHERE m.user_id = u.id AND r.user_id <> u.id AND r.created_at >= $2)
                + (SELECT count(*) FROM aula_muro_respuestas r JOIN aula_muro m ON m.id = r.muro_id
                  WHERE m.user_id = u.id AND r.user_id <> u.id AND r.retirada_at IS NULL AND r.created_at >= $2))::int AS interacciones7,
-              (SELECT max(created_at) FROM aula_muro WHERE user_id = u.id AND retirada_at IS NULL) AS ultima
+              (SELECT max(created_at) FROM aula_muro WHERE user_id = u.id AND retirada_at IS NULL) AS ultima,
+              (SELECT count(*)::int FROM aula_perfil_vistas WHERE perfil_id = u.id AND dia >= $3::date) AS visitas7,
+              (SELECT COALESCE(sum(d.n), 0)::int FROM aula_muro_impresiones_dia d JOIN aula_muro m ON m.id = d.muro_id
+                WHERE m.user_id = u.id AND d.dia >= $3::date) AS impresiones7
          FROM aula_users u LEFT JOIN aula_perfiles p ON p.user_id = u.id WHERE u.id = $1`,
-      [user.id, desde7],
+      [user.id, desde7, sumarDias(bogotaYmd(now), -6)],
     ),
     areasDe(db, user.id),
     rachaDe(db, user.id, now),
@@ -338,6 +341,8 @@ export async function inicio(db, user, now = new Date()) {
       publicaciones: yo.publicaciones,
       alcance7: yo.alcance7,
       interacciones7: yo.interacciones7,
+      impresiones7: yo.impresiones7,
+      visitas7: yo.visitas7,
       diasSinPublicar: yo.ultima ? Math.floor((now.getTime() - new Date(yo.ultima).getTime()) / DIA) : null,
     },
     racha,
@@ -345,6 +350,72 @@ export async function inicio(db, user, now = new Date()) {
     sugerencias: sugeridas,
     preguntas,
     salas,
+  };
+}
+
+// ─── Periodos y audiencia ───────────────────────────────────
+
+/** Los periodos que se pueden elegir, como en cualquier tablero de una red profesional. */
+export const PERIODOS = [7, 14, 28, 90, 365];
+
+/** Un periodo que termina hoy (hora de Colombia) y el mismo tramo justo antes. */
+export function periodoDe(consulta = {}, now = new Date()) {
+  const dias = consulta.dias === undefined || consulta.dias === '' ? 28 : int(consulta.dias, 'dias', 'El periodo', { min: 1, max: 365 });
+  if (!PERIODOS.includes(dias)) throw badRequest('El periodo debe ser de 7, 14, 28, 90 o 365 días.');
+  const hoy = bogotaYmd(now);
+  const primerDia = sumarDias(hoy, -(dias - 1));
+  const antesPrimerDia = sumarDias(primerDia, -dias);
+  return {
+    dias,
+    hoy,
+    primerDia,
+    antesPrimerDia,
+    antesUltimoDia: sumarDias(primerDia, -1),
+    desde: bogotaDayStart(primerDia),
+    antes: bogotaDayStart(antesPrimerDia),
+    hasta: new Date(now.getTime() + 1),
+  };
+}
+
+const MINIMO_AUDIENCIA = MINIMO_GRUPO * 2;
+const sinTildes = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+
+/** Grupos de al menos tres personas; el resto va junto en «otras». */
+function agrupar(valores, total, otras) {
+  const cuenta = new Map();
+  for (const v of valores) {
+    if (!v) continue;
+    const g = cuenta.get(v.clave) || { clave: v.clave, nombre: v.nombre, n: 0 };
+    g.n += 1;
+    cuenta.set(v.clave, g);
+  }
+  const grupos = [...cuenta.values()].filter((g) => g.n >= MINIMO_GRUPO)
+    .sort((a, b) => b.n - a.n || a.nombre.localeCompare(b.nombre, 'es')).slice(0, 6);
+  const resto = total - grupos.reduce((t, g) => t + g.n, 0);
+  if (resto > 0) grupos.push({ clave: 'otras', nombre: otras, n: resto });
+  return grupos.map((g) => ({ ...g, pct: pct(g.n, total) }));
+}
+
+/**
+ * Quiénes son, sin decir quién es nadie: carrera de todas las personas y
+ * ciudad solo de quien tiene el perfil visible. Nada con menos de seis
+ * personas y ningún grupo con menos de tres.
+ * `sqlPersonas` devuelve una columna `user_id`, sin repetidos.
+ */
+export async function demografia(db, sqlPersonas, params) {
+  const filas = await many(
+    db,
+    `SELECT p.carrera_objetivo AS carrera, CASE WHEN p.visible THEN NULLIF(trim(p.ciudad), '') END AS ciudad
+       FROM (${sqlPersonas}) x LEFT JOIN aula_perfiles p ON p.user_id = x.user_id`,
+    params,
+  );
+  const total = filas.length;
+  if (total < MINIMO_AUDIENCIA) return { total, minimo: MINIMO_AUDIENCIA, carreras: null, ciudades: null };
+  return {
+    total,
+    minimo: MINIMO_AUDIENCIA,
+    carreras: agrupar(filas.map((f) => (CARRERAS[f.carrera] ? { clave: f.carrera, nombre: CARRERAS[f.carrera] } : null)), total, 'Otras o sin definir'),
+    ciudades: agrupar(filas.map((f) => (f.ciudad ? { clave: sinTildes(f.ciudad), nombre: f.ciudad } : null)), total, 'Otras o sin ciudad'),
   };
 }
 
@@ -376,28 +447,42 @@ const INTERACCIONES = `
    WHERE m.user_id = $1 AND x.user_id <> $1 AND x.retirada_at IS NULL AND x.created_at >= $2 AND x.created_at < $3`;
 
 async function resumenEntre(db, userId, desde, hasta) {
+  const primerDia = bogotaYmd(desde);
+  const ultimoDia = bogotaYmd(new Date(hasta.getTime() - 1));
   const r = await one(
     db,
     `SELECT
        (SELECT count(*)::int FROM aula_muro WHERE user_id = $1 AND retirada_at IS NULL AND created_at >= $2 AND created_at < $3) AS publicaciones,
        (SELECT count(DISTINCT v.user_id)::int FROM aula_muro_vistas v JOIN aula_muro m ON m.id = v.muro_id
-         WHERE m.user_id = $1 AND v.primera_at >= $2 AND v.primera_at < $3) AS alcance,
-       (SELECT COALESCE(sum(v.veces), 0)::int FROM aula_muro_vistas v JOIN aula_muro m ON m.id = v.muro_id
-         WHERE m.user_id = $1 AND v.primera_at >= $2 AND v.primera_at < $3) AS impresiones,
+         WHERE m.user_id = $1 AND ((v.primera_at >= $2 AND v.primera_at < $3) OR (v.ultima_at >= $2 AND v.ultima_at < $3))) AS alcance,
+       (SELECT COALESCE(sum(d.n), 0)::int FROM aula_muro_impresiones_dia d JOIN aula_muro m ON m.id = d.muro_id
+         WHERE m.user_id = $1 AND d.dia BETWEEN $4::date AND $5::date) AS impresiones,
        (SELECT COALESCE(sum(v.aperturas), 0)::int FROM aula_muro_vistas v JOIN aula_muro m ON m.id = v.muro_id
          WHERE m.user_id = $1 AND v.primera_at >= $2 AND v.primera_at < $3) AS aperturas,
-       (SELECT count(*)::int FROM (${INTERACCIONES}) i WHERE i.que <> 'reaccion' OR i.tipo <> 'guardado') AS interacciones,
-       (SELECT count(*)::int FROM aula_seguimientos WHERE seguido_id = $1 AND created_at >= $2 AND created_at < $3) AS seguidores_nuevos`,
-    [userId, desde, hasta],
+       i.reacciones, i.comentarios, i.compartidos, i.guardados,
+       (SELECT count(*)::int FROM aula_seguimientos WHERE seguido_id = $1 AND created_at >= $2 AND created_at < $3) AS seguidores_nuevos,
+       (SELECT count(*)::int FROM aula_perfil_vistas WHERE perfil_id = $1 AND dia BETWEEN $4::date AND $5::date) AS visitas_perfil
+     FROM (SELECT count(*) FILTER (WHERE que = 'reaccion' AND tipo <> 'guardado')::int AS reacciones,
+                  count(*) FILTER (WHERE que = 'respuesta')::int AS comentarios,
+                  count(*) FILTER (WHERE que = 'compartida')::int AS compartidos,
+                  count(*) FILTER (WHERE que = 'reaccion' AND tipo = 'guardado')::int AS guardados
+             FROM (${INTERACCIONES}) x) i`,
+    [userId, desde, hasta, primerDia, ultimoDia],
   );
+  const interacciones = r.reacciones + r.comentarios + r.compartidos;
   return {
     publicaciones: r.publicaciones,
     alcance: r.alcance,
     impresiones: r.impresiones,
     aperturas: r.aperturas,
-    interacciones: r.interacciones,
-    tasa: pct(r.interacciones, r.alcance),
+    interacciones,
+    reacciones: r.reacciones,
+    comentarios: r.comentarios,
+    compartidos: r.compartidos,
+    guardados: r.guardados,
+    tasa: pct(interacciones, r.alcance),
     seguidoresNuevos: r.seguidores_nuevos,
+    visitasPerfil: r.visitas_perfil,
   };
 }
 
@@ -453,16 +538,12 @@ export function consejosDe({ formatos, horas, dias, racha, diasSinPublicar, resu
 }
 
 export async function estadisticasDeCreador(db, user, consulta = {}, now = new Date()) {
-  const dias = consulta.dias ? int(consulta.dias, 'dias', 'El periodo', { min: 7, max: 90 }) : 28;
-  const hoy = bogotaYmd(now);
-  const primerDia = sumarDias(hoy, -(dias - 1));
-  const desde = bogotaDayStart(primerDia);
-  const antes = bogotaDayStart(sumarDias(primerDia, -dias));
-  const hasta = new Date(now.getTime() + 1);
+  const p = periodoDe(consulta, now);
+  const { dias, hoy, primerDia, desde, antes, hasta } = p;
   const hace90 = new Date(now.getTime() - 90 * DIA);
   const hace180 = new Date(now.getTime() - 180 * DIA);
 
-  const [actual, anterior, total, serieVistas, serieInter, tipos, mejores, horas, dias7, formatos, racha, ultima, resueltas] = await Promise.all([
+  const [actual, anterior, total, serieVistas, serieImpresiones, serieInter, tipos, mejores, horas, dias7, formatos, racha, ultima, resueltas, audiencia] = await Promise.all([
     resumenEntre(db, user.id, desde, hasta),
     resumenEntre(db, user.id, antes, desde),
     one(
@@ -480,6 +561,12 @@ export async function estadisticasDeCreador(db, user, consulta = {}, now = new D
     ),
     many(
       db,
+      `SELECT d.dia, sum(d.n)::int AS n FROM aula_muro_impresiones_dia d JOIN aula_muro m ON m.id = d.muro_id
+        WHERE m.user_id = $1 AND d.dia BETWEEN $2::date AND $3::date GROUP BY 1`,
+      [user.id, primerDia, hoy],
+    ),
+    many(
+      db,
       `SELECT (i.en AT TIME ZONE 'America/Bogota')::date AS dia, count(*)::int AS n
          FROM (${INTERACCIONES}) i WHERE i.que <> 'reaccion' OR i.tipo <> 'guardado' GROUP BY 1`,
       [user.id, desde, hasta],
@@ -488,11 +575,15 @@ export async function estadisticasDeCreador(db, user, consulta = {}, now = new D
     many(
       db,
       `SELECT m.id, m.tipo, m.area, m.cuerpo, m.created_at, ${FORMATO_SQL} AS formato,
-              (SELECT count(*)::int FROM aula_muro_vistas v WHERE v.muro_id = m.id) AS alcance,
-              (SELECT count(*)::int FROM (${INTERACCIONES}) i WHERE i.muro_id = m.id AND (i.que <> 'reaccion' OR i.tipo <> 'guardado')) AS interacciones
+              (SELECT COALESCE(sum(d.n), 0)::int FROM aula_muro_impresiones_dia d WHERE d.muro_id = m.id AND d.dia BETWEEN $4::date AND $5::date) AS impresiones,
+              (SELECT count(*)::int FROM aula_muro_vistas v WHERE v.muro_id = m.id AND ((v.primera_at >= $2 AND v.primera_at < $3) OR (v.ultima_at >= $2 AND v.ultima_at < $3))) AS alcance,
+              (SELECT count(*)::int FROM (${INTERACCIONES}) i WHERE i.muro_id = m.id AND (i.que <> 'reaccion' OR i.tipo <> 'guardado')) AS interacciones,
+              (SELECT count(*)::int FROM (${INTERACCIONES}) i WHERE i.muro_id = m.id AND i.que = 'reaccion' AND i.tipo <> 'guardado') AS reacciones,
+              (SELECT count(*)::int FROM (${INTERACCIONES}) i WHERE i.muro_id = m.id AND i.que = 'respuesta') AS comentarios,
+              (SELECT a.file_id FROM aula_muro_adjuntos a WHERE a.muro_id = m.id AND a.clase = 'imagen' ORDER BY a.orden LIMIT 1) AS miniatura
          FROM aula_muro m WHERE m.user_id = $1 AND m.retirada_at IS NULL
-        ORDER BY interacciones DESC, alcance DESC, m.id DESC LIMIT 5`,
-      [user.id, desde, hasta],
+        ORDER BY impresiones DESC, interacciones DESC, m.id DESC LIMIT 5`,
+      [user.id, desde, hasta, primerDia, hoy],
     ),
     many(
       db,
@@ -531,14 +622,21 @@ export async function estadisticasDeCreador(db, user, consulta = {}, now = new D
         WHERE r.user_id = $1 AND m.retirada_at IS NULL`,
       [user.id],
     ),
+    demografia(
+      db,
+      `SELECT DISTINCT v.user_id FROM aula_muro_vistas v JOIN aula_muro m ON m.id = v.muro_id
+        WHERE m.user_id = $1 AND ((v.primera_at >= $2 AND v.primera_at < $3) OR (v.ultima_at >= $2 AND v.ultima_at < $3))`,
+      [user.id, desde, hasta],
+    ),
   ]);
 
   const porDia = (filas) => new Map(filas.map((f) => [String(f.dia).slice(0, 10), f.n]));
   const vistasDia = porDia(serieVistas);
+  const impresionesDia = porDia(serieImpresiones);
   const interDia = porDia(serieInter);
   const serie = Array.from({ length: dias }, (_, i) => {
     const dia = sumarDias(primerDia, i);
-    return { dia, alcance: vistasDia.get(dia) || 0, interacciones: interDia.get(dia) || 0 };
+    return { dia, impresiones: impresionesDia.get(dia) || 0, alcance: vistasDia.get(dia) || 0, interacciones: interDia.get(dia) || 0 };
   });
   const horas24 = Array.from({ length: 24 }, (_, h) => ({ hora: h, vistas: horas.find((x) => x.h === h)?.n || 0 }));
   const dias7v = Array.from({ length: 7 }, (_, d) => ({ dia: d, vistas: dias7.find((x) => x.d === d)?.n || 0 }));
@@ -555,11 +653,13 @@ export async function estadisticasDeCreador(db, user, consulta = {}, now = new D
     anterior,
     serie,
     reacciones,
-    guardados: tipos.find((x) => x.tipo === 'guardado')?.n || 0,
-    mejores: mejores.filter((m) => m.alcance || m.interacciones).map((m) => ({
+    guardados: actual.guardados,
+    mejores: mejores.filter((m) => m.impresiones || m.interacciones).map((m) => ({
       id: m.id, tipo: m.tipo, area: m.area, areaNombre: NOMBRE_AREA[m.area], formato: FORMATOS[m.formato] || m.formato,
-      cuerpo: (m.cuerpo || '').slice(0, 140), creadaEl: m.created_at, alcance: m.alcance, interacciones: m.interacciones,
+      cuerpo: (m.cuerpo || '').slice(0, 160), creadaEl: m.created_at, miniatura: m.miniatura,
+      impresiones: m.impresiones, alcance: m.alcance, interacciones: m.interacciones, reacciones: m.reacciones, comentarios: m.comentarios,
     })),
+    audiencia,
     horas: horas24,
     dias: dias7v,
     formatos: listaFormatos,
@@ -571,13 +671,149 @@ export async function estadisticasDeCreador(db, user, consulta = {}, now = new D
   };
 }
 
+/** Las tres cifras de la semana que se ven en el perfil propio y en el muro. */
+export async function resumenDeEstadisticas(db, user, now = new Date()) {
+  const desde = sumarDias(bogotaYmd(now), -6);
+  const r = await one(
+    db,
+    `SELECT (SELECT count(*)::int FROM aula_perfil_vistas WHERE perfil_id = $1 AND dia >= $2::date) AS visitas,
+            (SELECT COALESCE(sum(d.n), 0)::int FROM aula_muro_impresiones_dia d JOIN aula_muro m ON m.id = d.muro_id
+              WHERE m.user_id = $1 AND d.dia >= $2::date) AS impresiones,
+            (SELECT count(*)::int FROM aula_seguimientos WHERE seguido_id = $1) AS seguidores,
+            (SELECT count(*)::int FROM aula_seguimientos WHERE seguido_id = $1 AND created_at >= $3) AS seguidores_nuevos,
+            (SELECT COALESCE(visible, FALSE) FROM aula_perfiles WHERE user_id = $1) AS visible`,
+    [user.id, desde, bogotaDayStart(desde)],
+  );
+  return {
+    dias: 7,
+    visitasPerfil: r.visitas,
+    impresiones: r.impresiones,
+    seguidores: r.seguidores,
+    seguidoresNuevos: r.seguidores_nuevos,
+    perfilVisible: Boolean(r.visible),
+  };
+}
+
+/** Seguidores: cuántos, cuántos nuevos, quiénes llegaron hace poco y de qué carreras son. */
+export async function estadisticasDeSeguidores(db, user, consulta = {}, now = new Date()) {
+  const p = periodoDe(consulta, now);
+  const [total, nuevos, anteriores, porDia, recientes, audiencia] = await Promise.all([
+    one(db, 'SELECT count(*)::int AS n FROM aula_seguimientos WHERE seguido_id = $1', [user.id]),
+    one(db, 'SELECT count(*)::int AS n FROM aula_seguimientos WHERE seguido_id = $1 AND created_at >= $2 AND created_at < $3', [user.id, p.desde, p.hasta]),
+    one(db, 'SELECT count(*)::int AS n FROM aula_seguimientos WHERE seguido_id = $1 AND created_at >= $2 AND created_at < $3', [user.id, p.antes, p.desde]),
+    many(
+      db,
+      `SELECT (created_at AT TIME ZONE 'America/Bogota')::date AS dia, count(*)::int AS n FROM aula_seguimientos
+        WHERE seguido_id = $1 AND created_at >= $2 AND created_at < $3 GROUP BY 1`,
+      [user.id, p.desde, p.hasta],
+    ),
+    // Quien te sigue ya lo supiste por el aviso: aquí está para seguirle también.
+    many(
+      db,
+      `SELECT u.id, u.first_name, u.last_name, u.role, COALESCE(pf.visible, FALSE) AS visible, pf.titular, s.created_at,
+              EXISTS (SELECT 1 FROM aula_seguimientos y WHERE y.seguidor_id = $1 AND y.seguido_id = u.id) AS lo_sigo
+         FROM aula_seguimientos s JOIN aula_users u ON u.id = s.seguidor_id LEFT JOIN aula_perfiles pf ON pf.user_id = u.id
+        WHERE s.seguido_id = $1 AND u.deleted_at IS NULL ORDER BY s.created_at DESC LIMIT 20`,
+      [user.id],
+    ),
+    demografia(db, 'SELECT seguidor_id AS user_id FROM aula_seguimientos WHERE seguido_id = $1', [user.id]),
+  ]);
+  const dias = new Map(porDia.map((f) => [String(f.dia).slice(0, 10), f.n]));
+  return {
+    periodo: { dias: p.dias, desde: p.primerDia, hasta: p.hoy },
+    total: total.n,
+    nuevos: nuevos.n,
+    anterior: { nuevos: anteriores.n },
+    serie: Array.from({ length: p.dias }, (_, i) => {
+      const dia = sumarDias(p.primerDia, i);
+      return { dia, nuevos: dias.get(dia) || 0 };
+    }),
+    recientes: recientes.map((f) => ({
+      id: f.id,
+      nombre: nombrePublico({ nombre: f.first_name, apellido: f.last_name, visible: f.visible }),
+      iniciales: iniciales(f.first_name, f.last_name),
+      titular: f.role === 'docente' ? 'Docente de Edvanta' : f.role === 'admin' ? 'Equipo Edvanta' : (f.visible && f.titular) || '',
+      perfilVisible: f.visible,
+      desde: f.created_at,
+      loSigo: f.lo_sigo,
+    })),
+    audiencia,
+  };
+}
+
+const ORIGENES_PERFIL = ['muro', 'publicacion', 'sugerencias', 'seguidores', 'sala', 'enlace'];
+
+/**
+ * Anota una visita al perfil: una por persona y por día, con de dónde
+ * llegó. No cuenta la propia ni la de administración (moderar no es
+ * visitar). Nunca rompe la petición.
+ */
+export async function anotarVisitaPerfil(db, user, perfilId, consulta = {}, now = new Date()) {
+  if (!perfilId || perfilId === user.id || user.role === 'admin') return;
+  try {
+    let origen = ORIGENES_PERFIL.includes(consulta.origen) ? consulta.origen : 'enlace';
+    let muroId = null;
+    if (/^\d{1,15}$/.test(String(consulta.desde || ''))) {
+      const m = await one(db, 'SELECT id FROM aula_muro WHERE id = $1 AND user_id = $2 AND retirada_at IS NULL', [Number(consulta.desde), perfilId]);
+      if (m) { muroId = m.id; origen = 'publicacion'; }
+    }
+    await db.query(
+      `INSERT INTO aula_perfil_vistas (perfil_id, visitante_id, dia, origen, muro_id, primera_at) VALUES ($1, $2, $3, $4, $5, $6)
+       ON CONFLICT (perfil_id, visitante_id, dia) DO UPDATE SET veces = aula_perfil_vistas.veces + 1`,
+      [perfilId, user.id, bogotaYmd(now), origen, muroId, now],
+    );
+  } catch { /* una métrica no puede tumbar el perfil */ }
+}
+
+/** Visitas al perfil: cuántas, de cuántas personas, de dónde llegaron y quiénes son (en grupos). Nunca nombres. */
+export async function visitasAlPerfil(db, user, consulta = {}, now = new Date()) {
+  const p = periodoDe(consulta, now);
+  const rango = [user.id, p.primerDia, p.hoy];
+  const [actual, anterior, porDia, origenes, publicaciones, perfil, audiencia] = await Promise.all([
+    one(db, 'SELECT count(*)::int AS visitas, count(DISTINCT visitante_id)::int AS personas FROM aula_perfil_vistas WHERE perfil_id = $1 AND dia BETWEEN $2::date AND $3::date', rango),
+    one(db, 'SELECT count(*)::int AS visitas, count(DISTINCT visitante_id)::int AS personas FROM aula_perfil_vistas WHERE perfil_id = $1 AND dia BETWEEN $2::date AND $3::date', [user.id, p.antesPrimerDia, p.antesUltimoDia]),
+    many(db, 'SELECT dia, count(*)::int AS n FROM aula_perfil_vistas WHERE perfil_id = $1 AND dia BETWEEN $2::date AND $3::date GROUP BY 1', rango),
+    many(db, 'SELECT origen, count(*)::int AS n FROM aula_perfil_vistas WHERE perfil_id = $1 AND dia BETWEEN $2::date AND $3::date GROUP BY 1 ORDER BY 2 DESC', rango),
+    many(
+      db,
+      `SELECT m.id, m.cuerpo, ${FORMATO_SQL} AS formato, count(*)::int AS n
+         FROM aula_perfil_vistas v JOIN aula_muro m ON m.id = v.muro_id
+        WHERE v.perfil_id = $1 AND v.dia BETWEEN $2::date AND $3::date AND m.retirada_at IS NULL
+        GROUP BY m.id ORDER BY n DESC, m.id DESC LIMIT 3`,
+      rango,
+    ),
+    one(db, 'SELECT COALESCE(visible, FALSE) AS visible FROM aula_perfiles WHERE user_id = $1', [user.id]),
+    demografia(db, 'SELECT DISTINCT visitante_id AS user_id FROM aula_perfil_vistas WHERE perfil_id = $1 AND dia BETWEEN $2::date AND $3::date', rango),
+  ]);
+  const dias = new Map(porDia.map((f) => [String(f.dia).slice(0, 10), f.n]));
+  return {
+    periodo: { dias: p.dias, desde: p.primerDia, hasta: p.hoy },
+    perfilVisible: Boolean(perfil?.visible),
+    visitas: actual.visitas,
+    personas: actual.personas,
+    anterior,
+    serie: Array.from({ length: p.dias }, (_, i) => {
+      const dia = sumarDias(p.primerDia, i);
+      return { dia, visitas: dias.get(dia) || 0 };
+    }),
+    origenes: origenes.map((o) => ({ origen: o.origen, n: o.n })),
+    publicaciones: publicaciones.map((m) => ({ id: m.id, cuerpo: (m.cuerpo || '').slice(0, 120), formato: FORMATOS[m.formato] || m.formato, visitas: m.n })),
+    audiencia,
+  };
+}
+
 /** Las cifras de una publicación: solo las ve quien la escribió (y administración). */
-export async function estadisticasDePublicacion(db, user, muroId) {
+export async function estadisticasDePublicacion(db, user, muroId, now = new Date()) {
   const m = await one(db, 'SELECT id, user_id, created_at FROM aula_muro WHERE id = $1 AND retirada_at IS NULL', [muroId]);
   if (!m) throw notFound('Esta publicación ya no está disponible.');
   if (m.user_id !== user.id && user.role !== 'admin') throw forbidden('Las estadísticas de una publicación solo las ve quien la escribió.');
   const autor = m.user_id;
-  const [cifras, tipos, origen, carreras, primeras] = await Promise.all([
+  const hoy = bogotaYmd(now);
+  const publicada = bogotaYmd(m.created_at);
+  // Desde el día en que se publicó, hasta 90 días o hasta hoy.
+  const diasSerie = Math.max(1, Math.min(90, Math.round((bogotaDayStart(hoy) - bogotaDayStart(publicada)) / DIA) + 1));
+  const primerDia = sumarDias(hoy, -(diasSerie - 1));
+  const [cifras, tipos, origen, primeras, porDia, audiencia] = await Promise.all([
     one(
       db,
       `SELECT (SELECT count(*)::int FROM aula_muro_vistas WHERE muro_id = $1) AS alcance,
@@ -587,33 +823,24 @@ export async function estadisticasDePublicacion(db, user, muroId) {
               (SELECT count(*)::int FROM aula_muro_respuestas WHERE muro_id = $1 AND retirada_at IS NULL AND user_id <> $2) AS comentarios,
               (SELECT count(*)::int FROM aula_muro WHERE compartida_de = $1 AND retirada_at IS NULL) AS compartidos,
               (SELECT count(*)::int FROM aula_muro_reacciones WHERE muro_id = $1 AND tipo = 'guardado') AS guardados,
+              (SELECT count(*)::int FROM aula_perfil_vistas WHERE muro_id = $1) AS visitas_perfil,
               (SELECT count(*)::int FROM aula_seguimientos s JOIN aula_muro_vistas v ON v.user_id = s.seguidor_id AND v.muro_id = $1
                 WHERE s.seguido_id = $2 AND s.created_at >= v.primera_at AND s.created_at < v.primera_at + interval '7 days') AS seguidores`,
       [muroId, autor],
     ),
     many(db, `SELECT tipo, count(*)::int AS n FROM aula_muro_reacciones WHERE muro_id = $1 AND tipo <> 'guardado' GROUP BY tipo`, [muroId]),
     many(db, 'SELECT COALESCE(origen, \'enlace\') AS origen, count(*)::int AS n FROM aula_muro_vistas WHERE muro_id = $1 GROUP BY 1', [muroId]),
-    many(
-      db,
-      `SELECT p.carrera_objetivo AS clave, count(*)::int AS n FROM aula_muro_vistas v
-         LEFT JOIN aula_perfiles p ON p.user_id = v.user_id WHERE v.muro_id = $1 GROUP BY 1`,
-      [muroId],
-    ),
     one(db, `SELECT count(*)::int AS n FROM aula_muro_vistas WHERE muro_id = $1 AND primera_at < $2`, [muroId, new Date(new Date(m.created_at).getTime() + DIA)]),
+    many(db, 'SELECT dia, n FROM aula_muro_impresiones_dia WHERE muro_id = $1 AND dia >= $2::date', [muroId, primerDia]),
+    demografia(db, 'SELECT user_id FROM aula_muro_vistas WHERE muro_id = $1', [muroId]),
   ]);
   const reacciones = Object.fromEntries(REACCIONES.map((t) => [t, tipos.find((x) => x.tipo === t)?.n || 0]));
   const totalReacciones = Object.values(reacciones).reduce((s, n) => s + n, 0);
   const interacciones = totalReacciones + cifras.comentarios + cifras.compartidos;
-  // La audiencia por carrera se muestra solo en grupos de al menos tres personas.
-  let audiencia = null;
-  if (cifras.alcance >= MINIMO_GRUPO * 2) {
-    const grupos = carreras.filter((c) => c.clave && c.n >= MINIMO_GRUPO).map((c) => ({ clave: c.clave, nombre: CARRERAS[c.clave], n: c.n }));
-    const resto = cifras.alcance - grupos.reduce((s, g) => s + g.n, 0);
-    if (resto > 0) grupos.push({ clave: 'otras', nombre: 'Otras o sin definir', n: resto });
-    audiencia = grupos.sort((a, b) => b.n - a.n).map((g) => ({ ...g, pct: pct(g.n, cifras.alcance) }));
-  }
+  const dias = new Map(porDia.map((f) => [String(f.dia).slice(0, 10), f.n]));
   return {
     id: muroId,
+    publicadaEl: m.created_at,
     alcance: cifras.alcance,
     impresiones: cifras.impresiones,
     aperturas: cifras.aperturas,
@@ -625,9 +852,16 @@ export async function estadisticasDePublicacion(db, user, muroId) {
     guardados: cifras.guardados,
     interacciones,
     tasa: pct(interacciones, cifras.alcance),
+    visitasPerfil: cifras.visitas_perfil,
     seguidoresGanados: cifras.seguidores,
     origen: Object.fromEntries(origen.map((o) => [o.origen, o.n])),
-    audiencia,
+    serie: Array.from({ length: diasSerie }, (_, i) => {
+      const dia = sumarDias(primerDia, i);
+      return { dia, impresiones: dias.get(dia) || 0 };
+    }),
+    // Compatibilidad: la lista de carreras que ya leía la pantalla.
+    audiencia: audiencia.carreras,
+    demografia: audiencia,
   };
 }
 

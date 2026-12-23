@@ -6,6 +6,7 @@ import { ConEnlaces, inicialesDe, Pestanas } from '../aula/comunidad/piezas';
 import { queSigue } from '../aula/pages/Proyecto';
 import { compacto, FONDOS, REACCIONES, textoDelMotivo } from '../aula/comunidad/red';
 import { prepararFoto } from '../aula/comunidad/Compositor';
+import { cambioPct, ORIGEN_PERFIL, PERIODOS, porSemana, textoDeRacha } from '../aula/pages/Estadisticas';
 
 const p = (cambios) => ({ estado: 'borrador', etapa: 0, puedo: {}, tareas: [], equipo: [{ yo: true, rol: 'autor', acepto: true }], requisitos: [], ...cambios });
 
@@ -68,5 +69,32 @@ describe('red del muro', () => {
   it('sin lienzo disponible la foto sube tal cual', async () => {
     const f = { name: 'a.jpg', type: 'image/jpeg', size: 10 };
     expect(await prepararFoto(f)).toBe(f);
+  });
+});
+
+describe('estadísticas de quien publica', () => {
+  it('los periodos y los orígenes son los mismos que acepta el servidor', () => {
+    expect(PERIODOS.map(([k]) => Number(k))).toEqual([7, 14, 28, 90, 365]);
+    expect(Object.keys(ORIGEN_PERFIL).sort()).toEqual(['enlace', 'muro', 'publicacion', 'sala', 'seguidores', 'sugerencias']);
+  });
+  it('un año se resume por semanas que empiezan el lunes', () => {
+    const serie = ['2027-03-06', '2027-03-07', '2027-03-08', '2027-03-09', '2027-03-14', '2027-03-15']
+      .map((dia, i) => ({ dia, impresiones: i + 1, otra: 1 }));
+    expect(porSemana(serie, ['impresiones'])).toEqual([
+      { dia: '2027-03-01', semana: true, impresiones: 3 },
+      { dia: '2027-03-08', semana: true, impresiones: 3 + 4 + 5 },
+      { dia: '2027-03-15', semana: true, impresiones: 6 },
+    ]);
+  });
+  it('el cambio frente al periodo anterior no inventa porcentajes sin base', () => {
+    expect(cambioPct(15, 10)).toBe(50);
+    expect(cambioPct(5, 10)).toBe(-50);
+    expect(cambioPct(4, 0)).toBeNull();
+    expect(cambioPct(4, undefined)).toBeNull();
+  });
+  it('una semana sola todavía no es racha', () => {
+    expect(textoDeRacha({ semanas: 1, estaSemana: true })).toMatch(/empiezas una racha/);
+    expect(textoDeRacha({ semanas: 3, estaSemana: true })).toBe('Llevas 3 semanas seguidas publicando.');
+    expect(textoDeRacha({ semanas: 1, estaSemana: false })).toBe('Tu racha de 1 semana sigue si publicas esta semana.');
   });
 });
