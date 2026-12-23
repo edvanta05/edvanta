@@ -57,6 +57,7 @@ import { cortoDeComunidad, descripcionDeComunidad, faqJsonLd, paraDeComunidad, p
 import { EXAMENES, META_EXAMENES, robotsDeExamen } from '../src/data/examenes/index.js';
 import { FICHAS, META_FICHAS, robotsDeFicha } from '../src/data/medicamentos/fichas.js';
 import { BIBLIOTECA_SALUD, CATEGORIAS_SALUD, META_BIBLIOTECA, robotsDeArticuloSalud } from '../src/data/salud/biblioteca.js';
+import { fichaInteractiva } from '../src/data/vademecum/interactivas/index.js';
 import { CLUSTERS, TEMAS, WEBINARS, rutaCluster, rutaTema, rutaWebinar } from '../src/data/edvanta/comunidadWebinars.js';
 import {
   contenidoCluster as contenidoClusterEdvanta, contenidoComunidad as contenidoComunidadQF,
@@ -612,7 +613,7 @@ for (const p of [...GRUPOS_VADEMECUM, ...MONOGRAFIAS]) {
     enlaces: [['Vademécum', '/vademecum'], ...(grupo ? [[grupo.nombre, `/vademecum/${grupo.slug}`]] : [])],
     relatedLink: urlsAbsolutas([...clases.clases, ...clases.cursos]),
     // + los artículos de estudio de la monografía (src/lib/articulosRelacionados.js).
-    contenido: `${htmlDePagina(p, { hijos, enlaces: p.enlaces || [], clases, casosHtml: htmlDeCasos(casosDeVademecum(p.slug)) })}${htmlDeArticulos(tituloArticulosMonografia(p.nombre), articulosDeMonografia(p.slug, ARTICULOS))}`,
+    contenido: `${htmlDePagina(p, { hijos, enlaces: p.enlaces || [], clases, casosHtml: htmlDeCasos(casosDeVademecum(p.slug)), interactiva: fichaInteractiva(p.slug) })}${htmlDeArticulos(tituloArticulosMonografia(p.nombre), articulosDeMonografia(p.slug, ARTICULOS))}`,
   });
 }
 

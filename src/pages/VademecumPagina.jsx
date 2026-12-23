@@ -17,6 +17,9 @@ import { tituloDeVademecum } from '../lib/vademecum/indexable.js';
 import { partesDe } from '../lib/vademecum/orden.js';
 import { updatePageSeo } from '../utils/seo';
 import BotonesDeCompra from '../components/curso/BotonesDeCompra';
+import FichaInteractiva from '../components/vademecum/FichaInteractiva';
+import EstructuraSalbutamol from '../components/vademecum/EstructuraSalbutamol';
+import { fichaInteractiva } from '../data/vademecum/interactivas';
 
 /** Lo que más se consulta con el paciente al frente. */
 const ATAJOS = [
@@ -24,6 +27,9 @@ const ATAJOS = [
   ['interacciones', 'Interacciones', 'Network'], ['reacciones-adversas', 'Reacciones adversas', 'AlertTriangle'],
   ['embarazo-y-lactancia', 'Embarazo y lactancia', 'Baby'], ['atencion-farmaceutica', 'Atención farmacéutica', 'HeartPulse'],
 ];
+
+/** Las estructuras químicas dibujadas, por monografía. */
+const ESTRUCTURAS = { salbutamol: EstructuraSalbutamol };
 
 const esCelular = () => typeof window !== 'undefined' && Boolean(window.matchMedia?.('(max-width: 959px)').matches);
 
@@ -154,6 +160,10 @@ export default function VademecumPagina() {
 
   if (!p) return <Navigate to="/vademecum" replace />;
 
+  // Las monografías con ficha interactiva la muestran encima de la
+  // monografía completa, que sigue abajo tal cual (23-dic-2026).
+  const interactiva = fichaInteractiva(p.slug);
+
   const verIndice = (onIr) => indice.map(([titulo, lista]) => (
     <div key={titulo}>
       <p>{titulo}</p>
@@ -174,6 +184,9 @@ export default function VademecumPagina() {
       <ProgresoDeLectura />
       <SiteHeader />
       <main>
+        {interactiva ? (
+          <FichaInteractiva mono={p} datos={interactiva} Estructura={ESTRUCTURAS[p.slug] || null} />
+        ) : null}
         <Encabezado
           migas={[['Inicio', '/'], ['Vademécum', '/vademecum'], ...(grupo ? [[grupo.nombre, `/vademecum/${grupo.slug}`]] : []), [p.nombre]]}
           icono={p.tipo === 'grupo' ? BookOpenText : Pill}

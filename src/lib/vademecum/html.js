@@ -182,7 +182,90 @@ export function fechaLarga(iso) {
   return `${Number(m[3])} de ${DIA[Number(m[2]) - 1]} de ${m[1]}`;
 }
 
-export function htmlDePagina(pagina, { hijos = [], enlaces = [], clases = null, casosHtml = '' } = {}) {
+/**
+ * El texto de la ficha interactiva, en HTML plano (23-dic-2026).
+ *
+ * La ficha de la aplicación responde a lo que el profesional elige;
+ * Google y los asistentes de IA no eligen nada, así que aquí va todo
+ * su contenido escrito, con sus citas. Sin esto, el rediseño sumaría
+ * más de mil palabras que el buscador nunca vería.
+ */
+export function htmlDeFichaInteractiva(datos) {
+  if (!datos) return '';
+  const p = [];
+  const lista = (titulo, filas) => filas.length
+    ? `<h3>${esc(titulo)}</h3><ul>${filas.map((x) => `<li>${x}</li>`).join('')}</ul>` : '';
+
+  if (datos.reloj?.tramos?.length) {
+    p.push(`<h3>Qué ocurre, hora a hora</h3>${datos.reloj.tramos
+      .map((x) => `<p><strong>${esc(x.titulo)}:</strong> ${conCitas(x.texto)}</p>`).join('')}`);
+  }
+  if (datos.umbral?.tramos?.length) {
+    p.push(`<h3>${esc(datos.umbral.pregunta)}</h3><p>${conCitas(datos.umbral.nota)}</p>${datos.umbral.tramos
+      .map((x) => `<p><strong>${esc(x.titulo)}:</strong> ${conCitas(x.texto)}</p>`).join('')}`);
+  }
+  if (datos.dosis?.situaciones?.length) {
+    p.push(`<h3>${esc(datos.dosis.titulo)}</h3><p>${conCitas(datos.dosis.subtitulo)}</p>`);
+    p.push(`<table><tbody>${datos.dosis.situaciones.flatMap((s) => s.campos
+      .map((c) => `<tr><th>${esc(s.t)}</th><td>${esc(c.l)}</td><td>${conCitas(`${c.v} ${c.u}`)}</td></tr>`)).join('')}</tbody></table>`);
+    p.push(`<ul>${(datos.dosis.avisos || []).map((a) => `<li>${conCitas(a)}</li>`).join('')}</ul>`);
+  }
+  if (datos.tecnica?.pasos?.length) {
+    p.push(`<h3>${esc(datos.tecnica.titulo)}</h3><ol>${datos.tecnica.pasos
+      .map((x) => `<li><strong>${esc(x.t)}.</strong> ${conCitas(x.d)}</li>`).join('')}</ol>`);
+  }
+  if (datos.cuerpo?.puntos?.length) {
+    p.push(lista(datos.cuerpo.titulo, datos.cuerpo.puntos
+      .map((x) => `<strong>${esc(x.t)}</strong> (${esc(x.k)}): ${conCitas(x.d)}`)));
+    p.push(`<p><strong>Embarazo:</strong> ${conCitas(datos.cuerpo.embarazo)}</p>`);
+    p.push(`<p><strong>Lactancia:</strong> ${conCitas(datos.cuerpo.lactancia)}</p>`);
+  }
+  if (datos.interacciones?.lista?.length) {
+    p.push(lista(datos.interacciones.titulo, datos.interacciones.lista
+      .map((x) => `<strong>${esc(x.t)}</strong> (${esc(x.s)}): ${esc(x.e)}. ${conCitas(x.q)}`)));
+  }
+  if (datos.mostrador) {
+    p.push(`<h3>${esc(datos.mostrador.titulo)}</h3><p>${conCitas(datos.mostrador.subtitulo)}</p>`);
+    p.push(`<ul>${(datos.mostrador.minnesota || []).map((m) => `<li><strong>${esc(m.t)}:</strong> ${conCitas(m.d)}</li>`).join('')}</ul>`);
+    p.push(`<h4>Situaciones de práctica</h4>${(datos.mostrador.casos || []).map((c) => {
+      const buena = c.opciones.find((o) => o.ok);
+      return `<p><strong>${esc(c.q)}</strong> ${esc(buena ? `${buena.t}.` : '')} ${conCitas(c.explica)}</p>`;
+    }).join('')}`);
+    if (datos.mostrador.entrevista) {
+      p.push(lista(datos.mostrador.entrevista.titulo, (datos.mostrador.entrevista.puntos || []).map(esc)));
+    }
+  }
+  if (datos.ciencia) {
+    const c = datos.ciencia;
+    p.push(`<h3>${esc(c.titulo)}</h3>`);
+    if (c.estructura?.partes?.length) {
+      p.push(`<h4>Estructura (${esc(c.estructura.formula)})</h4><ul>${c.estructura.partes
+        .map((x) => `<li><strong>${esc(x.t)}:</strong> ${conCitas(x.d)}</li>`).join('')}</ul>`);
+    }
+    if (c.mecanismo) {
+      p.push(`<h4>Mecanismo</h4><p>${esc((c.mecanismo.pasos || []).join(' → '))}</p><p>${conCitas(c.mecanismo.texto)}</p>`);
+    }
+    if (c.cinetica?.length) {
+      p.push(`<h4>Farmacocinética</h4><table><tbody>${c.cinetica
+        .map(([k, v]) => `<tr><th>${esc(k)}</th><td>${conCitas(v)}</td></tr>`).join('')}</tbody></table>`);
+    }
+    if (c.evidencia) {
+      p.push(`<h4>${esc(c.evidencia.titulo)}</h4><p>${conCitas(c.evidencia.texto)}</p><ul>${(c.evidencia.barras || [])
+        .map((b) => `<li>${esc(b.t)}: ${esc(b.v)}</li>`).join('')}</ul>`);
+    }
+    if (c.regulatorio?.length) {
+      p.push(`<h4>Situación regulatoria</h4><table><tbody>${c.regulatorio
+        .map(([k, v]) => `<tr><th>${esc(k)}</th><td>${conCitas(v)}</td></tr>`).join('')}</tbody></table>`);
+    }
+  }
+  if (datos.prueba) {
+    const buena = datos.prueba.opciones.find((o) => o.ok);
+    p.push(`<h3>${esc(datos.prueba.titulo)}</h3><p><strong>${esc(datos.prueba.pregunta)}</strong> ${esc(buena ? buena.t : '')}. ${conCitas(datos.prueba.acierto)}</p>`);
+  }
+  return `<section id="ficha-interactiva"><h2>La ficha en uso</h2>${p.join('')}</section>`;
+}
+
+export function htmlDePagina(pagina, { hijos = [], enlaces = [], clases = null, casosHtml = '', interactiva = null } = {}) {
   const partes = [];
   const secciones = partesDe(pagina).flatMap((x) => x.secciones);
   for (const parrafo of parrafosDeResumen(pagina.resumen)) partes.push(`<p>${conCitas(parrafo)}</p>`);
@@ -193,6 +276,9 @@ export function htmlDePagina(pagina, { hijos = [], enlaces = [], clases = null, 
     partes.push(`<table><tbody>${pagina.datosClave.map(([k, v]) => `<tr><th>${conCitas(k)}</th><td>${conCitas(v)}</td></tr>`).join('')}</tbody></table>`);
   }
   partes.push(`<nav aria-label="Contenido"><ol>${secciones.map((s) => `<li><a href="#${esc(s.id)}">${esc(s.titulo)}</a></li>`).join('')}</ol></nav>`);
+  // Las monografías con ficha interactiva traen su texto aquí, para
+  // que Google y los asistentes de IA lean lo que la página muestra.
+  if (interactiva) partes.push(htmlDeFichaInteractiva(interactiva));
   for (const s of secciones) {
     partes.push(`<section id="${esc(s.id)}"><h2>${esc(s.titulo)}</h2>${(s.bloques || []).map(htmlDeBloque).join('')}</section>`);
   }
