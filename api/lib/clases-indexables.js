@@ -129,6 +129,12 @@ export const CLASES_REESCRITAS = new Set([
   '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/fmeca-y-analisis-por-arbol-de-fallos-fta',
   '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/haccp-appcc-aplicado-a-la-industria-farmaceutica',
   '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/como-seleccionar-y-combinar-herramientas-de-riesgo',
+  // Gestión de Riesgos, unidad 5 (migración 250)
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/introduccion-a-la-unidad-de-la-teoria-a-la-practica',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/el-enfoque-de-riesgo-en-la-inspeccion-y-vigilancia',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/riesgos-para-la-disponibilidad-del-producto-y-prevencion',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/caso-integrador-introduccion-de-un-nuevo-producto-en-una',
+  '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica/clase/diseno-del-programa-de-qrm-de-la-empresa-e-informe',
 ]);
 
 /** ¿Se indexa esta clase? Recibe la ruta «/curso-de-x/clase/y». */
