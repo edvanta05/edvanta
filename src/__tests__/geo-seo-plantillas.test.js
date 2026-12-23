@@ -76,6 +76,18 @@ describe('fecha de las páginas fijas', () => {
     const { fechaDeFuentes } = await import('../../scripts/lib/fecha-de-fuentes.mjs');
     expect(fechaDeFuentes(['no/existe/este/archivo.js'])).toBe(null);
   });
+
+  // El build de producción trabaja sobre un checkout sin historia de git:
+  // allí la fecha sale del sello guardado (node scripts/sellar-fechas.mjs).
+  it('cada grupo tiene su fecha sellada, con formato de día y no futura', async () => {
+    const { GRUPOS } = await import('../../scripts/lib/fecha-de-fuentes.mjs');
+    const selladas = JSON.parse(readFileSync(join(process.cwd(), 'src', 'data', 'fechasDeFuentes.json'), 'utf8'));
+    const hoy = new Date().toISOString().slice(0, 10);
+    for (const grupo of Object.keys(GRUPOS)) {
+      expect(selladas[grupo], grupo).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      expect(selladas[grupo] <= hoy, grupo).toBe(true);
+    }
+  });
 });
 
 /**
