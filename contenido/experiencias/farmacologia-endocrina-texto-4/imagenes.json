@@ -1,0 +1,194 @@
+{
+  "/img/clases/cinco-vertebras-nuevas-en-cuatro-meses.webp": {
+    "alto": 471,
+    "ancho": 660,
+    "archivo": "gr2.jpg",
+    "credito": {
+      "fuente": "Kashii M, Ebina K, Kitaguchi K, et al. Bone Rep. 2020;13:100288, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.bonr.2020.100288"
+    },
+    "pmcid": "PMC7284126",
+    "recorte": null
+  },
+  "/img/clases/columna-en-tres-momentos-tras-suspender-denosumab.webp": {
+    "alto": 430,
+    "ancho": 758,
+    "archivo": "gr1.jpg",
+    "credito": {
+      "fuente": "Dupont J, Appermans W, Dejaeger M, et al. Bone Rep. 2022;16:101582, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.bonr.2022.101582"
+    },
+    "pmcid": "PMC9109183",
+    "recorte": null
+  },
+  "/img/clases/edad-osea-de-la-mano-en-un-joven-de-dieciocho.webp": {
+    "alto": 1120,
+    "ancho": 800,
+    "archivo": "cureus-0012-00000010518-i01.jpg",
+    "credito": {
+      "fuente": "Fatima T, Hussain Chandio S, Muzaffar K, et al. Cureus. 2020;12(9):e10518, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.10518"
+    },
+    "pmcid": "PMC7571781",
+    "recorte": null
+  },
+  "/img/clases/epifisis-de-la-cadera-desplazada-en-radiografia.webp": {
+    "alto": 359,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000102773-i02.jpg",
+    "credito": {
+      "fuente": "Jovanovic Z, Jeremic D, Miceta L, et al. Cureus. 2026;18(2):e102773, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.102773"
+    },
+    "pmcid": "PMC12955325",
+    "recorte": null
+  },
+  "/img/clases/hipofisis-pequena-y-neurohipofisis-fuera-de-sitio.webp": {
+    "alto": 750,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000035700-i02.jpg",
+    "credito": {
+      "fuente": "Mniai EM, Bourial A, Salam S, et al. Cureus. 2023;15(3):e35700, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.35700"
+    },
+    "pmcid": "PMC10066793",
+    "recorte": null
+  },
+  "/img/clases/linea-negra-en-el-femur-antes-de-la-fractura.webp": {
+    "alto": 589,
+    "ancho": 550,
+    "archivo": "CRIOR2020-8824756.002.jpg",
+    "credito": {
+      "fuente": "Hamahashi K, Noguchi T, Uchiyama Y, et al. Case Rep Orthop. 2020;2020:8824756, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2020/8824756"
+    },
+    "pmcid": "PMC7395992",
+    "recorte": null
+  },
+  "/img/clases/microgrietas-en-el-hueso-cortical.webp": {
+    "alto": 220,
+    "ancho": 523,
+    "archivo": "CRIOR2021-6624414.004.jpg",
+    "credito": {
+      "fuente": "Watanabe Y, Kondo N, Fukuhara T, et al. Case Rep Orthop. 2021;2021:6624414, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2021/6624414"
+    },
+    "pmcid": "PMC8007382",
+    "recorte": null
+  },
+  "/img/clases/mielinolisis-del-puente-en-resonancia.webp": {
+    "alto": 368,
+    "ancho": 750,
+    "archivo": "cureus-0013-00000019644-i01.jpg",
+    "credito": {
+      "fuente": "Maturu MVS, Datla AV, Selvadasan V, et al. Cureus. 2021;13(11):e19644, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.19644"
+    },
+    "pmcid": "PMC8675595",
+    "recorte": "0,0,750,368"
+  },
+  "/img/clases/munecas-con-raquitismo-en-radiografia.webp": {
+    "alto": 422,
+    "ancho": 616,
+    "archivo": "fped-13-1627190-g002.jpg",
+    "credito": {
+      "fuente": "Francioni A, Simone V, Laschi E, et al. Front Pediatr. 2025;13:1627190, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fped.2025.1627190"
+    },
+    "pmcid": "PMC12350262",
+    "recorte": null
+  },
+  "/img/clases/neurohipofisis-sin-punto-brillante.webp": {
+    "alto": 358,
+    "ancho": 700,
+    "archivo": "toj-24-0089-figure1.jpg",
+    "credito": {
+      "fuente": "Malik A, Goyal A, Gupta R, et al. Ochsner J. 2025;25(1):67–72, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.31486/toj.24.0089"
+    },
+    "pmcid": "PMC11924977",
+    "recorte": null
+  },
+  "/img/clases/ocho-vertebras-rotas-tras-retrasar-la-inyeccion.webp": {
+    "alto": 417,
+    "ancho": 725,
+    "archivo": "gr1.jpg",
+    "credito": {
+      "fuente": "Drejer LA, El-Masri BM, Ejersted C, et al. Bone Rep. 2023;19:101703, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.bonr.2023.101703"
+    },
+    "pmcid": "PMC10412862",
+    "recorte": "0,268,725,685"
+  },
+  "/img/clases/osteoclasto-y-osteoide-en-biopsia-de-cresta-iliaca.webp": {
+    "alto": 192,
+    "ancho": 685,
+    "archivo": "CRIOR2021-6624414.003.jpg",
+    "credito": {
+      "fuente": "Watanabe Y, Kondo N, Fukuhara T, et al. Case Rep Orthop. 2021;2021:6624414, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2021/6624414"
+    },
+    "pmcid": "PMC8007382",
+    "recorte": null
+  },
+  "/img/clases/osteonecrosis-de-los-maxilares-en-panoramica.webp": {
+    "alto": 426,
+    "ancho": 778,
+    "archivo": "IPRS-10-03-g-002.jpg",
+    "credito": {
+      "fuente": "Sakkas A, Heil S, Kargus S, et al. GMS Interdiscip Plast Reconstr Surg DGPW. 2021;10:Doc03, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3205/iprs000153"
+    },
+    "pmcid": "PMC8054499",
+    "recorte": null
+  },
+  "/img/clases/qt-largo-por-hipocalcemia-y-su-correccion.webp": {
+    "alto": 617,
+    "ancho": 710,
+    "archivo": "fped-13-1627190-g001.jpg",
+    "credito": {
+      "fuente": "Francioni A, Simone V, Laschi E, et al. Front Pediatr. 2025;13:1627190, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fped.2025.1627190"
+    },
+    "pmcid": "PMC12350262",
+    "recorte": null
+  },
+  "/img/clases/red-trabecular-en-microtomografia-y-corte-tenido.webp": {
+    "alto": 482,
+    "ancho": 736,
+    "archivo": "gr2.jpg",
+    "credito": {
+      "fuente": "Drejer LA, El-Masri BM, Ejersted C, et al. Bone Rep. 2023;19:101703, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.bonr.2023.101703"
+    },
+    "pmcid": "PMC10412862",
+    "recorte": "0,0,736,482"
+  },
+  "/img/clases/tallo-hipofisario-engrosado-en-resonancia.webp": {
+    "alto": 455,
+    "ancho": 760,
+    "archivo": "luad020f1.jpg",
+    "credito": {
+      "fuente": "Hasebe M, Shibue K, Honjo S, et al. JCEM Case Rep. 2023;1(2):luad020, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1210/jcemcr/luad020"
+    },
+    "pmcid": "PMC10580413",
+    "recorte": "0,0,760,455"
+  }
+}
