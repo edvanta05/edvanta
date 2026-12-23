@@ -334,8 +334,8 @@ for (const p of PROGRAMAS_MARKETING) {
   const ruta = `/escuelas/${ESCUELA_MARKETING.slug}/programas/${p.slug}`;
   const canonical = `${SITIO}${ruta}`;
   escribir(`${ruta.slice(1)}.html`, pagina({
-    titulo: `${p.nombre} | Programa en desarrollo | Edvanta`,
-    descripcion: `${p.resultado} Programa propuesto de la Escuela de Marketing y Comunicación Farmacéutica.`,
+    titulo: `${p.nombre} | ${p.enPreparacion ? 'Curso en preparación' : 'Programa en desarrollo'} | Edvanta`,
+    descripcion: `${p.resultado} ${p.enPreparacion ? 'Curso en preparación' : 'Programa propuesto'} de la Escuela de Marketing y Comunicación Farmacéutica.`,
     canonical,
     robots: 'noindex,follow',
     cuerpo: `<main><h1>${esc(p.nombre)}</h1><p>${esc(p.resumen)}</p><p><strong>Programa en desarrollo:</strong> sin fecha, matrícula ni certificado confirmados.</p></main>`,

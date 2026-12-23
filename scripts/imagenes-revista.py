@@ -76,7 +76,9 @@ def credito(j, x, figura):
         ini = (dado.get('initials') if dado is not None else '') or ''.join(p[0] for p in re.split(r'[\s.-]+', limpio(dado)) if p)
         autores.append(f"{limpio(n.find('surname'))} {ini}".strip())
     quien = ', '.join(autores[:3]) + (', et al' if len(autores) > 3 else '')
-    revista, cuando = (j['citation'].split('. doi')[0].split('. ', 1) + [''])[:2]
+    # Sin notas entre corchetes («[Article in Spanish]»), que también cortan el «. doi».
+    cita = re.sub(r'\s*\[[^\]]*\]', '', j['citation'])
+    revista, cuando = (re.split(r'\.?\s+doi:', cita)[0].split('. ', 1) + [''])[:2]
     m = re.match(r'(\d{4})[^;]*;(.*?)\.?$', cuando)
     lugar = f'{m[1]};{m[2]}' if m else cuando
     if not autores: raise SystemExit('El XML no trae autores: revisa el artículo antes de usar la imagen.')

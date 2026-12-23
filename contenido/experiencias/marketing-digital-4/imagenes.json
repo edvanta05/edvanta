@@ -1,0 +1,74 @@
+{
+  "/img/clases/abandono-de-usuarios-captados-por-una-campana.webp": {
+    "alto": 570,
+    "ancho": 754,
+    "archivo": "ijerph-16-05076-g002.jpg",
+    "credito": {
+      "fuente": "Rayward AT, Vandelanotte C, Corry K, et al. Int J Environ Res Public Health. 2019;16(24):5076, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijerph16245076"
+    },
+    "pmcid": "PMC6950002",
+    "recorte": "0,0,754,570"
+  },
+  "/img/clases/flujo-de-navegacion-de-un-sitio-redisenado-con-usuarios.webp": {
+    "alto": 411,
+    "ancho": 800,
+    "archivo": "jmir_v25i1e44733_fig4.jpg",
+    "credito": {
+      "fuente": "Pang PCI, Munsie M, Chang S, et al. J Med Internet Res. 2023;25:e44733, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/44733"
+    },
+    "pmcid": "PMC10401697",
+    "recorte": null
+  },
+  "/img/clases/marco-para-evaluar-respuestas-de-inteligencia-artificial.webp": {
+    "alto": 731,
+    "ancho": 1400,
+    "archivo": "fdgth-08-1929741-g001.webp",
+    "credito": {
+      "fuente": "Herrera-Peco I, García-Rico E, Arantzazu Sánchez-Calabuig M, et al. Front Digit Health. 2026;8:1929741, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fdgth.2026.1929741"
+    },
+    "pmcid": "PMC13817096",
+    "recorte": null
+  },
+  "/img/clases/recordatorios-por-mensaje-de-texto-y-adherencia.webp": {
+    "alto": 562,
+    "ancho": 777,
+    "archivo": "12902_2023_1268_Fig4_HTML.jpg",
+    "credito": {
+      "fuente": "Belete AM, Gemeda BN, Akalu TY, et al. BMC Endocr Disord. 2023;23:18, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12902-023-01268-8"
+    },
+    "pmcid": "PMC9850787",
+    "recorte": null
+  },
+  "/img/clases/referencias-inventadas-por-modelos-de-lenguaje.webp": {
+    "alto": 873,
+    "ancho": 1400,
+    "archivo": "cc9-8-e1474-g002.webp",
+    "credito": {
+      "fuente": "Seifi A, Seyfi A. Crit Care Explor. 2026;8(9):e1474, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1097/CCE.0000000000001474"
+    },
+    "pmcid": "PMC13506236",
+    "recorte": "0,990,1600,1988"
+  },
+  "/img/clases/usuarios-diarios-de-un-sitio-de-salud-y-casos.webp": {
+    "alto": 453,
+    "ancho": 800,
+    "archivo": "formative_v7i1e37811_fig2.jpg",
+    "credito": {
+      "fuente": "Baldwin MM, Daynes E, Chaplin E, et al. JMIR Form Res. 2023;7:e37811, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/37811"
+    },
+    "pmcid": "PMC9872975",
+    "recorte": null
+  }
+}

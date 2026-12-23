@@ -1,0 +1,98 @@
+{
+  "/img/clases/anuncio-de-aspirina-1919-lo-bonito.webp": {
+    "alto": 864,
+    "ancho": 600,
+    "archivo": "0104-5970-hcsm-33-e2026004-gf05.jpg",
+    "credito": {
+      "fuente": "Maia ACN, Liborio DDS. Hist Cienc Saude Manguinhos. 2026;33:e2026004, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1590/S0104-59702026000100004"
+    },
+    "pmcid": "PMC13043177",
+    "recorte": null
+  },
+  "/img/clases/anuncio-de-aspirina-1919-lo-feo.webp": {
+    "alto": 876,
+    "ancho": 600,
+    "archivo": "0104-5970-hcsm-33-e2026004-gf04.jpg",
+    "credito": {
+      "fuente": "Maia ACN, Liborio DDS. Hist Cienc Saude Manguinhos. 2026;33:e2026004, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1590/S0104-59702026000100004"
+    },
+    "pmcid": "PMC13043177",
+    "recorte": null
+  },
+  "/img/clases/anuncio-de-pildoras-con-testimonio-1919.webp": {
+    "alto": 1368,
+    "ancho": 750,
+    "archivo": "0104-5970-hcsm-31-e2024011-gf01.jpg",
+    "credito": {
+      "fuente": "Agudelo-González ÁL. Hist Cienc Saude Manguinhos. 2024;31:e2024011, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1590/S0104-59702024000100011"
+    },
+    "pmcid": "PMC11018309",
+    "recorte": null
+  },
+  "/img/clases/cuota-de-mercado-de-genericos-por-region.webp": {
+    "alto": 504,
+    "ancho": 769,
+    "archivo": "pone.0074399.g001.jpg",
+    "credito": {
+      "fuente": "Kaplan WA, Wirtz VJ, Stephens P. PLoS One. 2013;8(9):e74399, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0074399"
+    },
+    "pmcid": "PMC3787029",
+    "recorte": null
+  },
+  "/img/clases/estante-de-dispensacion-con-medicamentos-parecidos.webp": {
+    "alto": 520,
+    "ancho": 780,
+    "archivo": "40780_2022_254_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Tsuji T, Nagata K, Sasaki K, et al. J Pharm Health Care Sci. 2022;8:23, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s40780-022-00254-x"
+    },
+    "pmcid": "PMC9434836",
+    "recorte": null
+  },
+  "/img/clases/etiqueta-de-venta-libre-con-datos-del-medicamento.webp": {
+    "alto": 446,
+    "ancho": 786,
+    "archivo": "41235_2021_307_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Harben AL, Kashy DA, Esfahanian S, et al. Cogn Res Princ Implic. 2021;6:40, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s41235-021-00307-z"
+    },
+    "pmcid": "PMC8153101",
+    "recorte": null
+  },
+  "/img/clases/perfil-de-medico-en-documento-de-ventas-de-opioides.webp": {
+    "alto": 501,
+    "ancho": 669,
+    "archivo": "12889_2024_19642_Figd_HTML.jpg",
+    "credito": {
+      "fuente": "Lee C, Tsui A, Xu S, et al. BMC Public Health. 2024;24:2153, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12889-024-19642-z"
+    },
+    "pmcid": "PMC11308442",
+    "recorte": null
+  },
+  "/img/clases/plan-de-ventas-por-tipo-de-institucion.webp": {
+    "alto": 495,
+    "ancho": 669,
+    "archivo": "12889_2024_19642_Figa_HTML.jpg",
+    "credito": {
+      "fuente": "Lee C, Tsui A, Xu S, et al. BMC Public Health. 2024;24:2153, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12889-024-19642-z"
+    },
+    "pmcid": "PMC11308442",
+    "recorte": null
+  }
+}

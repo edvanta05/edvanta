@@ -1,0 +1,74 @@
+{
+  "/img/clases/analisis-abc-del-inventario-de-una-farmacia.webp": {
+    "alto": 807,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000114820-i01.webp",
+    "credito": {
+      "fuente": "Sharma N, Singh K, Madaan N, et al. Cureus. 2026;18(8):e114820, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.114820"
+    },
+    "pmcid": "PMC13589173",
+    "recorte": null
+  },
+  "/img/clases/aperturas-y-cierres-de-farmacias-de-cadena-e-independientes.webp": {
+    "alto": 972,
+    "ancho": 1400,
+    "archivo": "jamahealthforum-e251988-g001.jpg",
+    "credito": {
+      "fuente": "Mattingly TJ, Sahu M, Anderson KE. JAMA Health Forum. 2025;6(8):e251988, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamahealthforum.2025.1988"
+    },
+    "pmcid": "PMC12317352",
+    "recorte": null
+  },
+  "/img/clases/cobertura-de-la-regulacion-de-farmacias-en-linea.webp": {
+    "alto": 737,
+    "ancho": 851,
+    "archivo": "bmjph-4-3-g002.webp",
+    "credito": {
+      "fuente": "Satheesh G, Nandakumar K, Palafox B, et al. BMJ Public Health. 2026;4(3):e004309, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1136/bmjph-2025-004309"
+    },
+    "pmcid": "PMC13599940",
+    "recorte": null
+  },
+  "/img/clases/flujo-de-entrega-de-medicamentos-en-cadena-de-frio.webp": {
+    "alto": 785,
+    "ancho": 1400,
+    "archivo": "fmed-13-1999126-g001.webp",
+    "credito": {
+      "fuente": "Zhang L, Zhang Y, He L, et al. Front Med (Lausanne). 2026;13:1999126, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fmed.2026.1999126"
+    },
+    "pmcid": "PMC13796449",
+    "recorte": null
+  },
+  "/img/clases/interaccion-entre-laboratorio-farmaceuticos-y-medicos.webp": {
+    "alto": 953,
+    "ancho": 789,
+    "archivo": "pone.0184662.g001.jpg",
+    "credito": {
+      "fuente": "Hajjar R, Bassatne A, Cheaito MA, et al. PLoS One. 2017;12(9):e0184662, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0184662"
+    },
+    "pmcid": "PMC5595332",
+    "recorte": null
+  },
+  "/img/clases/recomendaciones-de-farmaceuticos-ante-un-dolor-de-cabeza.webp": {
+    "alto": 327,
+    "ancho": 798,
+    "archivo": "gr1.jpg",
+    "credito": {
+      "fuente": "Mohammadi M, Torshizi A, Heidari M, et al. Explor Res Clin Soc Pharm. 2026;22:100724, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.rcsop.2026.100724"
+    },
+    "pmcid": "PMC12969350",
+    "recorte": "0,0,798,327"
+  }
+}
