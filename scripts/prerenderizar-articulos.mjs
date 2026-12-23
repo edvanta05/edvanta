@@ -227,6 +227,23 @@ let htmlIndice = conMeta(plantilla, {
   image: `${SITIO}/img/og-edvanta.png`,
   type: 'website',
 });
+// El índice se actualiza cuando lo hace su artículo más reciente: con esa
+// fecha el mapa del sitio puede llevar un lastmod verdadero (23-dic-2026).
+const fechaDelIndice = articulos
+  .map((a) => String(a.updated || a.date || '').slice(0, 10))
+  .filter((f) => /^\d{4}-\d{2}-\d{2}$/.test(f))
+  .sort()
+  .at(-1);
+if (fechaDelIndice) {
+  htmlIndice = conJsonLd(htmlIndice, {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Artículos de Edvanta',
+    url: `${SITIO}/articulos`,
+    publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+    dateModified: fechaDelIndice,
+  });
+}
 htmlIndice = conCuerpo(htmlIndice, indice);
 writeFileSync(path.join(dist, 'articulos.html'), htmlIndice);
 

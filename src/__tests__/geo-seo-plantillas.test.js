@@ -59,3 +59,21 @@ describe('hallazgos GEO/SEO de las plantillas', () => {
     }
   });
 });
+
+/**
+ * 23-dic-2026. En el mapa del sitio iban 241 direcciones sin lastmod: las
+ * páginas fijas, las herramientas, las guías y Edvanta Brasil no declaraban
+ * dateModified. Ahora lo toman del último commit que tocó sus fuentes.
+ */
+describe('fecha de las páginas fijas', () => {
+  it('devuelve una fecha con formato de día, o null si no hay git', async () => {
+    const { fechaDeFuentes } = await import('../../scripts/lib/fecha-de-fuentes.mjs');
+    const fecha = fechaDeFuentes();
+    if (fecha !== null) expect(fecha).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  });
+
+  it('una lista de archivos que no existe no inventa fecha', async () => {
+    const { fechaDeFuentes } = await import('../../scripts/lib/fecha-de-fuentes.mjs');
+    expect(fechaDeFuentes(['no/existe/este/archivo.js'])).toBe(null);
+  });
+});
