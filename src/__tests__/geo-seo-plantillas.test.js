@@ -37,6 +37,12 @@ describe('hallazgos GEO/SEO de las plantillas', () => {
     expect(htmlDeRevision()).toMatch(/Revisada el <time datetime="\d{4}-\d{2}-\d{2}">/);
   });
 
+  it('una clase sin revisión vigente muestra igual su fecha de actualización', () => {
+    expect(htmlDeRevision(null, '2026-12-23')).toMatch(/Actualizada el <time datetime="2026-12-23">/);
+    expect(htmlDeRevision(null, '2026-12-23')).not.toContain('Verificada por');
+    expect(htmlDeRevision(null, null)).toBe('');
+  });
+
   it('el inicio cabe en Google: título ≤ 60 y descripción ≤ 155', () => {
     const html = leer('index.html');
     const titulo = /<title>([^<]+)<\/title>/.exec(html)[1];
@@ -50,6 +56,47 @@ describe('hallazgos GEO/SEO de las plantillas', () => {
     expect(leer('public', 'llms.txt')).toContain('https://edvanta.co/llms-full.txt');
     for (const f of ['llms-cursos.mjs', 'llms-salud.mjs', 'generar-fichas-alto-costo.mjs', 'generar-guias-condiciones.mjs']) {
       expect(leer('scripts', f), f).toMatch(/public\/llms-full\.txt/);
+    }
+  });
+});
+
+/**
+ * 23-dic-2026. En el mapa del sitio iban 241 direcciones sin lastmod: las
+ * páginas fijas, las herramientas, las guías y Edvanta Brasil no declaraban
+ * dateModified. Ahora lo toman del último commit que tocó sus fuentes.
+ */
+describe('fecha de las páginas fijas', () => {
+  it('devuelve una fecha con formato de día, o null si no hay git', async () => {
+    const { fechaDeFuentes } = await import('../../scripts/lib/fecha-de-fuentes.mjs');
+    const fecha = fechaDeFuentes();
+    if (fecha !== null) expect(fecha).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  });
+
+  it('una lista de archivos que no existe no inventa fecha', async () => {
+    const { fechaDeFuentes } = await import('../../scripts/lib/fecha-de-fuentes.mjs');
+    expect(fechaDeFuentes(['no/existe/este/archivo.js'])).toBe(null);
+  });
+});
+
+/**
+ * 23-dic-2026. Las 11 rutas se sembraron sin tildes («Quimicos
+ * farmaceuticos», «Reconocer senales»). La migración 260 lo corrige: cada
+ * UPDATE exige el texto anterior exacto y ningún valor nuevo queda sin tilde.
+ */
+describe('migración de tildes de las rutas', () => {
+  const sql = readFileSync(join(process.cwd(), 'api', 'migrations', '260_tildes_rutas.sql'), 'utf8');
+
+  it('cada UPDATE exige el texto anterior', () => {
+    const sentencias = sql.split(';').filter((s) => s.trim().startsWith('UPDATE'));
+    expect(sentencias.length).toBeGreaterThan(40);
+    for (const s of sentencias) expect(s).toContain('WHERE');
+  });
+
+  it('ningún texto nuevo queda sin tilde', () => {
+    const nuevos = [...sql.matchAll(/SET [a-z_]+ = '([^']*)'/g)].map((m) => m[1]);
+    const arrays = [...sql.matchAll(/SET outcomes = ARRAY\[([^\]]*)\]/g)].map((m) => m[1]);
+    for (const t of [...nuevos, ...arrays]) {
+      expect(t, t).not.toMatch(/\b(?:Quimic\w*|farmaceutic\w*|senal\w*|analisis|aceptacion|informacion|validacion|produccion|evaluacion|documentacion|comunicacion|formulacion|supervision|postulacion)\b/);
     }
   });
 });

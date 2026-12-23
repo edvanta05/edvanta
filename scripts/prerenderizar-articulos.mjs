@@ -28,6 +28,7 @@ import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
+import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
 import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -65,8 +66,9 @@ const esc = (t) => String(t ?? '')
 
 /** Cambia el contenido de una etiqueta <meta> o <link> de la plantilla. */
 function conMeta(html, { title, description, canonical, image, imageAlt = '', type = 'article', robots = 'index,follow' }) {
-  const t = esc(title);
-  const d = esc(description);
+  // Nada sale de aquí pasado de largo: 60 y 155 caracteres (23-dic-2026).
+  const t = esc(tituloCorto(title));
+  const d = esc(recortarDescripcion(description));
   const alt = esc(imageAlt);
   return html
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${t}</title>`)
@@ -225,6 +227,23 @@ let htmlIndice = conMeta(plantilla, {
   image: `${SITIO}/img/og-edvanta.png`,
   type: 'website',
 });
+// El índice se actualiza cuando lo hace su artículo más reciente: con esa
+// fecha el mapa del sitio puede llevar un lastmod verdadero (23-dic-2026).
+const fechaDelIndice = articulos
+  .map((a) => String(a.updated || a.date || '').slice(0, 10))
+  .filter((f) => /^\d{4}-\d{2}-\d{2}$/.test(f))
+  .sort()
+  .at(-1);
+if (fechaDelIndice) {
+  htmlIndice = conJsonLd(htmlIndice, {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: 'Artículos de Edvanta',
+    url: `${SITIO}/articulos`,
+    publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+    dateModified: fechaDelIndice,
+  });
+}
 htmlIndice = conCuerpo(htmlIndice, indice);
 writeFileSync(path.join(dist, 'articulos.html'), htmlIndice);
 
