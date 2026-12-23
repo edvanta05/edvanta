@@ -359,7 +359,7 @@ export function TarjetaArticulo({ articulo }) {
       className="group ds-card ds-card--interactive flex h-full flex-col overflow-hidden outline-none focus-visible:ring-2 focus-visible:ring-edvanta-teal"
     >
       <div className="relative aspect-[16/9] overflow-hidden bg-edvanta-soft">
-        <img src={portadaDeArticulo(articulo)} alt="" width="640" height="360" loading="lazy" decoding="async" onError={ocultarSiFalla} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.05]" />
+        <img src={portadaDeArticulo(articulo)} srcSet={srcsetDe(portadaDeArticulo(articulo))} sizes={srcsetDe(portadaDeArticulo(articulo)) ? SIZES_DE_FILA.curso : undefined} alt="" width="640" height="360" loading="lazy" decoding="async" onError={ocultarSiFalla} className="h-full w-full object-cover transition duration-500 group-hover:scale-[1.05]" />
       </div>
       <div className="flex flex-1 flex-col p-4">
         <h3 className="line-clamp-3 font-display text-base font-bold leading-snug text-edvanta-deep transition-colors group-hover:text-edvanta-blue">{articulo.title}</h3>

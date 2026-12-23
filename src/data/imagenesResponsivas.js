@@ -17,6 +17,13 @@ export const CARPETAS_RESPONSIVAS = [
   { carpeta: '/img/cursos/portadas-2026/', original: 1440 },
   // Portadas de las rutas profesionales (imagenes.js): 1200×800.
   { carpeta: '/img/rutas/', original: 1200 },
+  // Portadas de los cursos curados (23-dic-2026): 960×540. PageSpeed las
+  // medía a 250–392 px en la tarjeta, con el archivo de 960 descargado.
+  { carpeta: '/img/cursos/', original: 960 },
+  // Portadas de los cursos propios de la escuela de calidad: 1200×675.
+  { carpeta: '/img/cursos/edvanta/', original: 1200 },
+  // Fotos de los temas del catálogo: 1200×600.
+  { carpeta: '/img/temas/', original: 1200 },
 ];
 
 export const ANCHOS_RESPONSIVOS = [480, 640, 960];

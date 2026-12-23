@@ -67,3 +67,39 @@ export const destacadoDeCurso = (ficha) => DESTACADOS[ficha?.url] || null;
 export function fotoDeCurso(ficha) {
   return destacadoDeCurso(ficha)?.foto || FOTO_POR_ESCUELA[escuelaDeCurso(ficha)?.slug] || FOTO_GENERAL;
 }
+
+/**
+ * La precarga de la foto del héroe, para el encabezado (23-dic-2026).
+ *
+ * PageSpeed marcaba «descubrimiento tardío» de la imagen del curso de
+ * BPM en escritorio: la ficha llega escrita en el HTML, pero la foto la
+ * pinta React, así que el navegador no sabía de ella hasta que la
+ * aplicación arrancaba. Anunciada aquí, su descarga empieza con el
+ * primer byte.
+ *
+ * Solo para escritorio, y es a propósito (medido el 23-dic-2026). En
+ * escritorio el LCP de la ficha ES esa foto (2,3 s en producción), así
+ * que adelantar su descarga adelanta su pintado. En celular el LCP es
+ * el título, que ya llega escrito en el HTML: anunciar ahí una foto
+ * grande solo le quitaría ancho de banda al resto y retrasaría el
+ * pintado. Lo comprobamos en las portadas de /guias y /sobre-edvanta,
+ * donde precargar la foto subió el LCP de 0,4 s a 4,9 s.
+ *
+ * El srcset y el sizes son exactamente los de FotoDeCurso
+ * (src/components/curso/ficha/SeccionesDeCurso.jsx): si no coincidieran,
+ * el navegador se bajaría dos archivos distintos. Lo compara
+ * src/__tests__/velocidad.test.js.
+ */
+export function precargaDeFotoDeCurso(ficha) {
+  const foto = fotoDeCurso(ficha);
+  const esc = (t) => String(t ?? '').replaceAll('&', '&amp;').replaceAll('"', '&quot;');
+  const soloEscritorio = 'media="not all and (max-width: 900px)"';
+  if (foto.ancha) {
+    return `<link rel="preload" as="image" href="${esc(foto.src)}.webp"`
+      + ` imagesrcset="${esc(foto.src)}-1280.webp 1280w, ${esc(foto.src)}.webp 1920w" imagesizes="100vw"`
+      + ` ${soloEscritorio} fetchpriority="high">`;
+  }
+  return `<link rel="preload" as="image" href="${esc(foto.src)}"`
+    + ` imagesrcset="${esc(foto.chica)} 640w, ${esc(foto.src)} ${foto.ancho}w"`
+    + ` imagesizes="(max-width: 900px) 100vw, 60vw" ${soloEscritorio} fetchpriority="high">`;
+}
