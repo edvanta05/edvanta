@@ -26,7 +26,7 @@ Escritorio: 1366 px y red de 10 Mbps. La tabla trae la mediana.
 | Inicio | 1.028 ms | 640 ms | 528 ms | 1.112 ms |
 | Catálogo de cursos | 848 ms | 256 ms | 1.732 ms | 1.304 ms |
 | Artículo | 1.072 ms | 260 ms | 504 ms | 1.048 ms |
-| Edvanta Contigo | 4.676 ms | 2.728 ms | 1.836 ms | 1.328 ms |
+| Edvanta Contigo | 4.676 ms | **792 ms** | 1.836 ms | 1.068 ms |
 | Guías | 844 ms | 256 ms | 480 ms | 80 ms |
 | Sobre Edvanta | 836 ms | 256 ms | 1.632 ms | 1.188 ms |
 
@@ -80,8 +80,13 @@ ignorara. Se verifica con la primera visita después del despliegue.
 5. **Un solo archivo de iconos** en vez de uno por icono.
 6. **Supabase solo cuando hace falta:** 203 KB que ya no se descargan
    para quien llega de Google a leer y nunca entra.
-7. **Precarga de la foto de Edvanta Contigo**, la única página medida
-   donde el elemento más grande es una foto que pinta la aplicación.
+7. **El héroe de Edvanta Contigo va escrito en el HTML**, como el del
+   inicio: su foto era lo que Google cronometraba y la pintaba la
+   aplicación. De 4,68 s a 0,79 s en el celular. Los textos y la foto
+   salen de un solo sitio, que usan el componente y el prerenderizado,
+   y una prueba compara lo que escribe cada uno para que nada salte.
+8. **Los trozos compartidos de JavaScript** (arranque, iconos, API) se
+   piden a la vez que el archivo principal, no en una segunda tanda.
 
 ## Qué sigue sin tocarse
 
