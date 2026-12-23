@@ -11,7 +11,7 @@
  *
  * Ruiz y su droguería son ficticias.
  */
-import { OMSAUTO, OMSOTC, RES886, DEC2200SF, RES1896, LANGER, KUANG } from './fuentes.mjs';
+import { LANGER, OMSAUTO, OMSOTC, RES886, DEC2200SF, RES1896, KUANG } from './fuentes.mjs';
 
 export default {
   titulo: 'Automedicación responsable: el papel del consejo farmacéutico',
@@ -27,15 +27,10 @@ export default {
   },
   ilustraciones: [
     {
-      tipo: 'foto', despuesDe: 0, src: '/img/fotos/farmacia-clinica-quimica-farmaceutica.webp', ancho: 1440, alto: 811,
-      alt: 'Una farmacéutica con bata le explica a un hombre mayor cómo usar un pastillero mientras él escucha con atención.',
-      pie: 'El consejo farmacéutico empieza con preguntas y termina con información sobre el uso adecuado. Entre ambos está la decisión de remitir.',
-    },
-    {
-      tipo: 'revista', despuesDe: 4, src: '/img/clases/preguntas-y-consejos-al-pedir-un-descongestionante-nasal.webp', ancho: 781, alto: 388,
+      tipo: 'revista', despuesDe: 0, src: '/img/clases/preguntas-y-consejos-al-pedir-un-descongestionante-nasal.webp', ancho: 781, alto: 388,
       credito: { fuente: 'Langer B, Kunow C, Dethloff T, et al. Adv Respir Med. 2025;93(3):18, figura 1', url: 'https://doi.org/10.3390/arm93030018', licencia: 'CC BY 4.0' },
       alt: 'Barras con el porcentaje de visitas en que se hizo cada pregunta o se dio cada información. Para quién es el medicamento 57 %; síntomas 15,1 %; duración de los síntomas 2,3 %; otras enfermedades 2,3 %; medicamentos habituales 0 %; dosis 37,2 %; duración del uso 68,6 %; efectos adversos 11,6 %.',
-      pie: 'Preguntas e información en 86 visitas de compradores simulados que pidieron un descongestionante nasal en farmacias alemanas. Nadie preguntó qué otros medicamentos tomaban [6].',
+      pie: 'Preguntas e información en 86 visitas de compradores simulados que pidieron un descongestionante nasal en farmacias alemanas. Nadie preguntó qué otros medicamentos tomaban [1].',
     },
     {
       tipo: 'revista', despuesDe: 5, src: '/img/clases/consejos-del-personal-de-farmacia-al-vender-sin-formula.webp', ancho: 800, alto: 747,
@@ -55,10 +50,10 @@ export default {
     'Atender una consulta de automedicación dentro de lo que permite la norma colombiana.',
   ],
   conceptos: [
-    { icono: 'Pill', termino: 'Automedicación', definicion: 'Selección y uso de medicamentos por una persona para tratar enfermedades o síntomas que ella misma reconoce [1].' },
-    { icono: 'ShieldCheck', termino: 'Automedicación responsable', definicion: 'Tratamiento de dolencias con medicamentos aprobados para venta sin fórmula, seguros y eficaces si se usan como se indica [1].' },
-    { icono: 'Package', termino: 'Medicamento de venta libre', definicion: 'El que no requiere fórmula y se fabrica, distribuye y vende para que el consumidor lo use por iniciativa propia [2].' },
-    { icono: 'Route', termino: 'Remisión', definicion: 'Orientar a la persona hacia una consulta médica cuando su caso supera lo que puede resolverse con automedicación [1].' },
+    { icono: 'Pill', termino: 'Automedicación', definicion: 'Selección y uso de medicamentos por una persona para tratar enfermedades o síntomas que ella misma reconoce [2].' },
+    { icono: 'ShieldCheck', termino: 'Automedicación responsable', definicion: 'Tratamiento de dolencias con medicamentos aprobados para venta sin fórmula, seguros y eficaces si se usan como se indica [2].' },
+    { icono: 'Package', termino: 'Medicamento de venta libre', definicion: 'El que no requiere fórmula y se fabrica, distribuye y vende para que el consumidor lo use por iniciativa propia [3].' },
+    { icono: 'Route', termino: 'Remisión', definicion: 'Orientar a la persona hacia una consulta médica cuando su caso supera lo que puede resolverse con automedicación [2].' },
   ],
   mapa: {
     centro: 'La consulta de automedicación',
@@ -74,41 +69,41 @@ export default {
     {
       titulo: 'Qué es automedicarse de forma responsable',
       parrafos: [
-        'Para la Organización Mundial de la Salud, automedicarse es elegir y usar medicamentos para tratar enfermedades o síntomas que uno mismo reconoce [1]. Incluye los productos herbales y tradicionales, y es una parte del autocuidado [1]. Hay razones para que crezca. Más educación y acceso a la información aumentan el deseo de participar en las decisiones de salud [1]. Y muchos consumidores prefieren un medicamento disponible a las largas esperas en los servicios de salud [1]. Para el farmacéutico, más autocuidado significa más responsabilidad con sus clientes [1].',
-        'La automedicación responsable va más allá. Es tratar dolencias con medicamentos aprobados para venta sin fórmula, que son seguros y eficaces cuando se usan como se indica [1]. Exige medicamentos de seguridad, calidad y eficacia probadas, indicados para condiciones que la persona puede reconocer [1]. En algunas enfermedades crónicas o recurrentes, solo después de un diagnóstico médico inicial [1].',
-        'Estos productos deben ir acompañados de información. Cómo tomarlos, qué efectos y efectos adversos esperar, cómo vigilar su efecto, qué interacciones tienen, qué precauciones exigen, cuánto tiempo usarlos y cuándo buscar consejo profesional [1]. Esa lista es, en la práctica, el guion de un buen consejo.',
+        'Para la Organización Mundial de la Salud, automedicarse es elegir y usar medicamentos para tratar enfermedades o síntomas que uno mismo reconoce [2]. Incluye los productos herbales y tradicionales, y es una parte del autocuidado [2]. Hay razones para que crezca. Más educación y acceso a la información aumentan el deseo de participar en las decisiones de salud [2]. Y muchos consumidores prefieren un medicamento disponible a las largas esperas en los servicios de salud [2]. Para el farmacéutico, más autocuidado significa más responsabilidad con sus clientes [2].',
+        'La automedicación responsable va más allá. Es tratar dolencias con medicamentos aprobados para venta sin fórmula, que son seguros y eficaces cuando se usan como se indica [2]. Exige medicamentos de seguridad, calidad y eficacia probadas, indicados para condiciones que la persona puede reconocer [2]. En algunas enfermedades crónicas o recurrentes, solo después de un diagnóstico médico inicial [2].',
+        'Estos productos deben ir acompañados de información. Cómo tomarlos, qué efectos y efectos adversos esperar, cómo vigilar su efecto, qué interacciones tienen, qué precauciones exigen, cuánto tiempo usarlos y cuándo buscar consejo profesional [2]. Esa lista es, en la práctica, el guion de un buen consejo.',
       ],
     },
     {
       titulo: 'Qué hace que un medicamento sea de venta libre',
       parrafos: [
-        'La OMS define los medicamentos para automedicación como los que no requieren fórmula y se venden para que el consumidor los use por iniciativa propia, cuando lo considere apropiado [2]. Su empaque, tamaño, etiqueta e inserto se diseñan para asegurar una automedicación adecuada [2].',
-        'Según la misma guía, deben cumplir tres criterios básicos [2]. El principio activo debe tener baja toxicidad a la dosis prevista. El uso no debe retrasar el diagnóstico y el tratamiento de una condición que requiera atención médica. Y el producto no debe exigir supervisión médica ni tener un riesgo importante de dependencia o abuso [2].',
-        'La frontera no es fija. El ibuprofeno, por ejemplo, se vende con fórmula a dosis altas para la artritis y sin fórmula a dosis bajas para el dolor de cabeza [2]. Además, algunos productos han vuelto de la venta libre a la fórmula cuando aparecieron nuevos problemas de seguridad [2]. Por eso la guía insiste en vigilar su uso y sus efectos adversos después de la comercialización [2].',
-        'En Colombia, los criterios están en la Resolución 886 de 2004. El medicamento debe tener efectividad probada, un margen de seguridad amplio y al menos cinco años en el mercado [3]. Debe servir para síntomas o enfermedades leves que los usuarios reconocen bien [3]. No debe producir dependencia, no debe enmascarar síntomas de enfermedades serias y no debe acumularse en el organismo [3]. Debe tener un índice terapéutico amplio, una dosis adaptable a la edad y el peso, y presentaciones pediátricas diferentes [3]. Y quien lo solicita debe presentar estudios de seguridad y eficacia para que los evalúe la Comisión Revisora del INVIMA [3].',
+        'La OMS define los medicamentos para automedicación como los que no requieren fórmula y se venden para que el consumidor los use por iniciativa propia, cuando lo considere apropiado [3]. Su empaque, tamaño, etiqueta e inserto se diseñan para asegurar una automedicación adecuada [3].',
+        'Según la misma guía, deben cumplir tres criterios básicos [3]. El principio activo debe tener baja toxicidad a la dosis prevista. El uso no debe retrasar el diagnóstico y el tratamiento de una condición que requiera atención médica. Y el producto no debe exigir supervisión médica ni tener un riesgo importante de dependencia o abuso [3].',
+        'La frontera no es fija. El ibuprofeno, por ejemplo, se vende con fórmula a dosis altas para la artritis y sin fórmula a dosis bajas para el dolor de cabeza [3]. Además, algunos productos han vuelto de la venta libre a la fórmula cuando aparecieron nuevos problemas de seguridad [3]. Por eso la guía insiste en vigilar su uso y sus efectos adversos después de la comercialización [3].',
+        'En Colombia, los criterios están en la Resolución 886 de 2004. El medicamento debe tener efectividad probada, un margen de seguridad amplio y al menos cinco años en el mercado [4]. Debe servir para síntomas o enfermedades leves que los usuarios reconocen bien [4]. No debe producir dependencia, no debe enmascarar síntomas de enfermedades serias y no debe acumularse en el organismo [4]. Debe tener un índice terapéutico amplio, una dosis adaptable a la edad y el peso, y presentaciones pediátricas diferentes [4]. Y quien lo solicita debe presentar estudios de seguridad y eficacia para que los evalúe la Comisión Revisora del INVIMA [4].',
       ],
     },
     {
       titulo: 'Lo que pide la norma colombiana en el mostrador',
       parrafos: [
-        'El dispensador tiene la obligación de dar pautas sobre el uso adecuado de los medicamentos de venta libre [4]. También debe informar lo indispensable para que el medicamento funcione: cómo medir la dosis, las interacciones, los efectos adversos y las contraindicaciones, entre otros [4].',
-        'Al mismo tiempo, la norma le prohíbe recomendar a los usuarios la utilización de medicamentos [4]. En la práctica, el consejo en el mostrador no consiste en escoger el medicamento por la persona. Consiste en preguntar, orientar el uso adecuado y remitir cuando el caso lo pide.',
-        'La publicidad de la venta libre refuerza ese mensaje. Debe incluir leyendas como «No exceder su consumo», «Leer indicaciones y contraindicaciones en la etiqueta» y «Si los síntomas persisten, consultar al médico» [5]. El mostrador puede decir en voz alta lo que el anuncio dice en letra pequeña.',
+        'El dispensador tiene la obligación de dar pautas sobre el uso adecuado de los medicamentos de venta libre [5]. También debe informar lo indispensable para que el medicamento funcione: cómo medir la dosis, las interacciones, los efectos adversos y las contraindicaciones, entre otros [5].',
+        'Al mismo tiempo, la norma le prohíbe recomendar a los usuarios la utilización de medicamentos [5]. En la práctica, el consejo en el mostrador no consiste en escoger el medicamento por la persona. Consiste en preguntar, orientar el uso adecuado y remitir cuando el caso lo pide.',
+        'La publicidad de la venta libre refuerza ese mensaje. Debe incluir leyendas como «No exceder su consumo», «Leer indicaciones y contraindicaciones en la etiqueta» y «Si los síntomas persisten, consultar al médico» [6]. El mostrador puede decir en voz alta lo que el anuncio dice en letra pequeña.',
       ],
     },
     {
       titulo: 'Las preguntas que casi nadie hace',
       parrafos: [
-        'Un estudio en Alemania envió compradores simulados a todas las farmacias de dos ciudades medianas. En 86 visitas pidieron un descongestionante nasal y, si les preguntaban, decían tener congestión desde hacía tres días [6].',
-        'La pregunta más frecuente fue para quién era el medicamento, en el 57 % de las visitas [6]. Solo en el 15,1 % preguntaron por los síntomas y en el 2,3 %, por su duración [6]. En el 2,3 % preguntaron por otras enfermedades. Nadie preguntó qué medicamentos tomaba la persona con regularidad [6].',
-        'En el 16,3 % de las visitas no hubo ninguna pregunta ni ninguna información [6]. La mediana del puntaje de consejo fue de 2 sobre 8 puntos [6]. Solo en dos visitas se llegó a 6 puntos [6]. Y la compradora simulada obtuvo un puntaje más alto que el comprador [6]. El consejo no debería depender de quién lo pide.',
+        'Un estudio en Alemania envió compradores simulados a todas las farmacias de dos ciudades medianas. En 86 visitas pidieron un descongestionante nasal y, si les preguntaban, decían tener congestión desde hacía tres días [1].',
+        'La pregunta más frecuente fue para quién era el medicamento, en el 57 % de las visitas [1]. Solo en el 15,1 % preguntaron por los síntomas y en el 2,3 %, por su duración [1]. En el 2,3 % preguntaron por otras enfermedades. Nadie preguntó qué medicamentos tomaba la persona con regularidad [1].',
+        'En el 16,3 % de las visitas no hubo ninguna pregunta ni ninguna información [1]. La mediana del puntaje de consejo fue de 2 sobre 8 puntos [1]. Solo en dos visitas se llegó a 6 puntos [1]. Y la compradora simulada obtuvo un puntaje más alto que el comprador [1]. El consejo no debería depender de quién lo pide.',
       ],
     },
     {
       titulo: 'El consejo que se queda corto',
       parrafos: [
-        'La información tampoco fue suficiente. Se habló de la duración del uso en el 68,6 % de las visitas, de la dosis en el 37,2 % y de los efectos adversos solo en el 11,6 % [6]. Ninguna farmacia mencionó el máximo de cinco días que recomendaba la guía alemana para estos productos [6].',
-        'El detalle importa. El uso prolongado de descongestionantes nasales tópicos puede causar rinitis medicamentosa [6]. La clienta de Ruiz, con tres semanas de uso, es exactamente el caso que esa información busca evitar. Hubo otros detalles. Solo el 54,7 % de los aerosoles recomendados no tenía conservantes, aunque las guías prefieren los que no los tienen [6]. Y el precio del mismo tipo de producto varió entre 1,95 y 6,22 euros [6].',
+        'La información tampoco fue suficiente. Se habló de la duración del uso en el 68,6 % de las visitas, de la dosis en el 37,2 % y de los efectos adversos solo en el 11,6 % [1]. Ninguna farmacia mencionó el máximo de cinco días que recomendaba la guía alemana para estos productos [1].',
+        'El detalle importa. El uso prolongado de descongestionantes nasales tópicos puede causar rinitis medicamentosa [1]. La clienta de Ruiz, con tres semanas de uso, es exactamente el caso que esa información busca evitar. Hubo otros detalles. Solo el 54,7 % de los aerosoles recomendados no tenía conservantes, aunque las guías prefieren los que no los tienen [1]. Y el precio del mismo tipo de producto varió entre 1,95 y 6,22 euros [1].',
         'En China, un estudio con compradores simulados visitó 595 farmacias de Guangzhou. El 63,1 % vendió antibióticos sin fórmula, y en los distritos periféricos la cifra subió al 69,3 % [7]. Cuando hubo venta, el personal dio algún consejo en menos de la mitad de las interacciones [7]. Preguntó si la persona tomaba otros medicamentos en el 4,1 % de las visitas a farmacias independientes y en el 7,1 % de las visitas a cadenas [7]. Y sugirió ir al médico en apenas el 3 % [7].',
         'Las farmacias de cadena preguntaron más por alergias: el 50,8 %, frente al 36,4 % de las independientes [7]. Los autores concluyen que las cadenas ofrecieron mejor calidad de servicio [7]. Aun así, en ambos tipos de farmacia el consejo fue escaso.',
       ],
@@ -116,9 +111,9 @@ export default {
     {
       titulo: 'Un método para atender la consulta',
       parrafos: [
-        'Las piezas que faltaban en esos estudios forman un método sencillo. Primero, preguntar: para quién es, qué síntomas tiene, desde cuándo, si tiene otras enfermedades y qué medicamentos toma [6]. La OMS pide al farmacéutico iniciar el diálogo y hacer las preguntas clave para conocer la historia de medicamentos [1].',
-        'Segundo, decidir si el caso es para automedicación. Los medicamentos de venta libre son para síntomas leves que la persona reconoce, y su uso no debe retrasar un diagnóstico necesario [2,3]. Si los síntomas persisten, la leyenda obligatoria ya da la respuesta: consultar al médico [5].',
-        'Tercero, informar. Cómo tomar el producto, cuánto tiempo, qué efectos adversos vigilar y cuándo buscar consejo profesional [1]. Y cuarto, remitir cuando haga falta, sin vender por vender. Para la OMS, ayudar a la persona a automedicarse de forma responsable o remitirla al médico son dos caras del mismo trabajo [1].',
+        'Las piezas que faltaban en esos estudios forman un método sencillo. Primero, preguntar: para quién es, qué síntomas tiene, desde cuándo, si tiene otras enfermedades y qué medicamentos toma [1]. La OMS pide al farmacéutico iniciar el diálogo y hacer las preguntas clave para conocer la historia de medicamentos [2].',
+        'Segundo, decidir si el caso es para automedicación. Los medicamentos de venta libre son para síntomas leves que la persona reconoce, y su uso no debe retrasar un diagnóstico necesario [3,4]. Si los síntomas persisten, la leyenda obligatoria ya da la respuesta: consultar al médico [6].',
+        'Tercero, informar. Cómo tomar el producto, cuánto tiempo, qué efectos adversos vigilar y cuándo buscar consejo profesional [2]. Y cuarto, remitir cuando haga falta, sin vender por vender. Para la OMS, ayudar a la persona a automedicarse de forma responsable o remitirla al médico son dos caras del mismo trabajo [2].',
       ],
     },
   ],
@@ -128,12 +123,12 @@ export default {
       alt: 'Tabla con seis criterios de la Resolución 886 de 2004 y lo que significan para el consejo en el mostrador.',
       columnas: ['Criterio', 'Qué significa en el mostrador'],
       filas: [
-        ['Síntomas o enfermedades leves que el usuario reconoce', 'Si el cuadro no es leve o no es claro, no es un caso para automedicación [3]'],
-        ['Margen de seguridad amplio', 'Una dosis alta voluntaria no debe ser un peligro grave [3]'],
-        ['Efectos adversos poco frecuentes y leves', 'Aun así, hay que mencionarlos [3]'],
-        ['No produce dependencia ni taquifilaxia', 'El uso prolongado es una señal de alerta [3]'],
-        ['No enmascara enfermedades serias', 'Si el síntoma persiste, hay que remitir [3]'],
-        ['Rango limitado de indicaciones', 'No se usa para cualquier síntoma [3]'],
+        ['Síntomas o enfermedades leves que el usuario reconoce', 'Si el cuadro no es leve o no es claro, no es un caso para automedicación [4]'],
+        ['Margen de seguridad amplio', 'Una dosis alta voluntaria no debe ser un peligro grave [4]'],
+        ['Efectos adversos poco frecuentes y leves', 'Aun así, hay que mencionarlos [4]'],
+        ['No produce dependencia ni taquifilaxia', 'El uso prolongado es una señal de alerta [4]'],
+        ['No enmascara enfermedades serias', 'Si el síntoma persiste, hay que remitir [4]'],
+        ['Rango limitado de indicaciones', 'No se usa para cualquier síntoma [4]'],
       ],
       fuente: 'Resolución 886 de 2004, artículo 1.',
     },
@@ -164,22 +159,22 @@ export default {
         {
           pregunta: '¿El síntoma es leve y la persona lo reconoce bien?',
           respuestas: [
-            { cuando: 'No, o no está claro', hacer: 'Remitir al médico [3].', tono: 'alto' },
+            { cuando: 'No, o no está claro', hacer: 'Remitir al médico [4].', tono: 'alto' },
             { cuando: 'Sí', hacer: 'Sigue a la siguiente pregunta.', tono: 'normal', sigue: true },
           ],
         },
         {
           pregunta: '¿El síntoma persiste o ya lleva mucho tiempo de tratamiento?',
           respuestas: [
-            { cuando: 'Sí', hacer: 'Remitir: si los síntomas persisten, hay que consultar [5].', tono: 'alto' },
+            { cuando: 'Sí', hacer: 'Remitir: si los síntomas persisten, hay que consultar [6].', tono: 'alto' },
             { cuando: 'No', hacer: 'Sigue a la siguiente pregunta.', tono: 'normal', sigue: true },
           ],
         },
         {
           pregunta: '¿Toma otros medicamentos o tiene otras enfermedades?',
           respuestas: [
-            { cuando: 'Sí', hacer: 'Revisar interacciones y precauciones antes de entregar; remitir si hay dudas [1].', tono: 'alerta' },
-            { cuando: 'No', hacer: 'Entregar lo que la persona elige con pautas de dosis, duración y efectos adversos [4].', tono: 'bien' },
+            { cuando: 'Sí', hacer: 'Revisar interacciones y precauciones antes de entregar; remitir si hay dudas [2].', tono: 'alerta' },
+            { cuando: 'No', hacer: 'Entregar lo que la persona elige con pautas de dosis, duración y efectos adversos [5].', tono: 'bien' },
           ],
         },
       ],
@@ -222,10 +217,10 @@ export default {
     titulo: 'Ruiz atiende a la clienta de las gotas',
     enunciado: 'Ruiz decide no entregar el producto sin antes conversar con la clienta que lleva tres semanas usando gotas nasales.',
     pasos: [
-      { titulo: 'Preguntar', accion: 'Pregunta desde cuándo tiene la congestión, si tiene otras enfermedades y qué medicamentos toma.', porque: 'Son las preguntas que casi nunca se hacen y que permiten valorar el caso [6].' },
-      { titulo: 'Valorar la duración', accion: 'Nota que el uso ya pasó de tres semanas.', porque: 'El uso prolongado de descongestionantes nasales tópicos puede causar rinitis medicamentosa [6].' },
-      { titulo: 'Remitir', accion: 'Le explica que no conviene seguir usándolas y le sugiere una consulta médica.', porque: 'La venta libre es para síntomas leves y su uso no debe retrasar un diagnóstico necesario [2,3].' },
-      { titulo: 'Informar', accion: 'Le explica por qué el uso prolongado es un problema y qué decirle al médico.', porque: 'El dispensador debe dar pautas de uso adecuado de la venta libre [4].' },
+      { titulo: 'Preguntar', accion: 'Pregunta desde cuándo tiene la congestión, si tiene otras enfermedades y qué medicamentos toma.', porque: 'Son las preguntas que casi nunca se hacen y que permiten valorar el caso [1].' },
+      { titulo: 'Valorar la duración', accion: 'Nota que el uso ya pasó de tres semanas.', porque: 'El uso prolongado de descongestionantes nasales tópicos puede causar rinitis medicamentosa [1].' },
+      { titulo: 'Remitir', accion: 'Le explica que no conviene seguir usándolas y le sugiere una consulta médica.', porque: 'La venta libre es para síntomas leves y su uso no debe retrasar un diagnóstico necesario [3,4].' },
+      { titulo: 'Informar', accion: 'Le explica por qué el uso prolongado es un problema y qué decirle al médico.', porque: 'El dispensador debe dar pautas de uso adecuado de la venta libre [5].' },
     ],
     conclusion: 'Ruiz pierde una venta de diez segundos y gana una clienta que volverá porque la atendieron de verdad.',
   },
@@ -244,9 +239,9 @@ export default {
       'Revisa las prohibiciones del dispensador.',
     ],
     solucion: [
-      'Para quién es, desde cuándo tiene la tos y qué otros medicamentos toma [6].',
-      'Cómo tomarlo, cuánto tiempo, qué efectos adversos vigilar y cuándo consultar [1].',
-      'Recomendarle el uso de un medicamento distinto por iniciativa propia [4].',
+      'Para quién es, desde cuándo tiene la tos y qué otros medicamentos toma [1].',
+      'Cómo tomarlo, cuánto tiempo, qué efectos adversos vigilar y cuándo consultar [2].',
+      'Recomendarle el uso de un medicamento distinto por iniciativa propia [5].',
     ],
   },
   caso: {
@@ -261,11 +256,11 @@ export default {
     ],
   },
   errores: [
-    { error: 'Pensar que la venta libre no necesita consejo.', correccion: 'La OMS exige que estos productos vayan con información de uso, duración y cuándo consultar [1].' },
-    { error: 'Preguntar solo para quién es el medicamento.', correccion: 'También hay que preguntar síntomas, duración, otras enfermedades y otros medicamentos [6].' },
-    { error: 'Omitir los efectos adversos al entregar el producto.', correccion: 'Fue lo menos mencionado en los estudios, y es parte de la información obligatoria [4,6].' },
-    { error: 'Entregar una y otra vez el mismo producto sin preguntar.', correccion: 'El uso prolongado puede causar daño y es señal de remitir [5,6].' },
-    { error: 'Escoger el medicamento por el cliente.', correccion: 'En Colombia, el dispensador no puede recomendar el uso de medicamentos [4].' },
+    { error: 'Pensar que la venta libre no necesita consejo.', correccion: 'La OMS exige que estos productos vayan con información de uso, duración y cuándo consultar [2].' },
+    { error: 'Preguntar solo para quién es el medicamento.', correccion: 'También hay que preguntar síntomas, duración, otras enfermedades y otros medicamentos [1].' },
+    { error: 'Omitir los efectos adversos al entregar el producto.', correccion: 'Fue lo menos mencionado en los estudios, y es parte de la información obligatoria [1,5].' },
+    { error: 'Entregar una y otra vez el mismo producto sin preguntar.', correccion: 'El uso prolongado puede causar daño y es señal de remitir [1,6].' },
+    { error: 'Escoger el medicamento por el cliente.', correccion: 'En Colombia, el dispensador no puede recomendar el uso de medicamentos [5].' },
   ],
   comprueba: [
     { objetivo: 1, pregunta: '¿Qué es la automedicación responsable según la OMS?', respuesta: 'Tratar dolencias con medicamentos aprobados para venta sin fórmula, seguros y eficaces si se usan como se indica.' },
@@ -276,11 +271,11 @@ export default {
     { objetivo: 3, pregunta: '¿Qué riesgo tiene el uso prolongado de descongestionantes nasales tópicos?', respuesta: 'La rinitis medicamentosa.' },
   ],
   resumen: [
-    'La automedicación responsable usa medicamentos aprobados para venta sin fórmula, con información sobre uso, duración y cuándo consultar [1].',
-    'En Colombia, la venta libre es para síntomas leves que la persona reconoce, sin dependencia y sin enmascarar enfermedades serias [3].',
-    'Los estudios con compradores simulados muestran pocas preguntas y poca información, sobre todo de efectos adversos y otros medicamentos [6,7].',
-    'El consejo en el mostrador es preguntar, informar y remitir; no escoger el medicamento por la persona [1,4].',
+    'La automedicación responsable usa medicamentos aprobados para venta sin fórmula, con información sobre uso, duración y cuándo consultar [2].',
+    'En Colombia, la venta libre es para síntomas leves que la persona reconoce, sin dependencia y sin enmascarar enfermedades serias [4].',
+    'Los estudios con compradores simulados muestran pocas preguntas y poca información, sobre todo de efectos adversos y otros medicamentos [1,7].',
+    'El consejo en el mostrador es preguntar, informar y remitir; no escoger el medicamento por la persona [2,5].',
   ],
-  referencias: [OMSAUTO, OMSOTC, RES886, DEC2200SF, RES1896, LANGER, KUANG],
+  referencias: [LANGER, OMSAUTO, OMSOTC, RES886, DEC2200SF, RES1896, KUANG],
   keywords: ['automedicación responsable', 'consejo farmacéutico', 'medicamentos de venta libre', 'Resolución 886 de 2004', 'criterios de remisión', 'paciente simulado en farmacia'],
 };

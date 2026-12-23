@@ -46,7 +46,10 @@ y 4 son intermedios y suponen el primero.
 Escrita el 23-dic-2026. La columna de fuentes dice lo que cada clase cita de
 verdad, no lo que se había planeado. Las imágenes de revista son CC BY con la
 licencia leída en el artículo; su crédito va en cada clase y en
-`imagenes.json` de cada paquete.
+`imagenes.json` de cada paquete. La portada de cada clase era una foto del
+banco de Edvanta; se sustituyó por una figura de revista: una de las que la
+clase ya tenía o, en tres clases, una nueva de Kaplan, Francer y Osman, que la
+clase ya citaba. La figura circular de Suarez-Lledo salió por ilegible.
 
 | Curso | Clase | Concepto central | Fuentes que cita |
 |---|---|---|---|
@@ -66,7 +69,31 @@ licencia leída en el artículo; su crédito va en cada clase y en
 | Droguerías | 2 | Cómo decide el comprador | Decreto 2200 de 2005; Resolución 1896 de 2023; OMS 1998; Pietrusiewicz; Heikkilä, Mäntyselkä y Ahonen; Aziz; Hindi |
 | Droguerías | 3 | Automedicación responsable y consejo farmacéutico | OMS 1998; OMS 2000, evaluación regulatoria de la automedicación; Resolución 886 de 2004; Decreto 2200 de 2005; Resolución 1896 de 2023; Langer; Kuang |
 
-Unidades 2 a 4: temario en `docs/temarios/`, todavía sin escribir.
+## Matriz pedagógica de la unidad 2
+
+Escrita el 23-dic-2026, migraciones 256 a 260. Mismas reglas que la unidad 1:
+la columna de fuentes es lo que cada clase cita, y cada imagen es una figura
+de revista con licencia CC BY leída en el artículo.
+
+| Curso | Clase | Concepto central | Fuentes que cita |
+|---|---|---|---|
+| Fundamentos | 4 | Investigar antes de comunicar: el insight | Ley Estatutaria 1581 de 2012; Resolución 8430 de 1993; Gries 2020; Busetto 2020; Golder 2021 |
+| Fundamentos | 5 | Segmentación y público objetivo | Resolución 2881 de 2018; Szczesniak 2020; Chong 2019; Horne 2013; Lublóy 2014; Lee 2024 |
+| Fundamentos | 6 | Posicionamiento sostenido en evidencia | Resolución 1896 de 2023; OMS 1988; Osipenko 2024; Kranz 2024; Haag 2021; Hakariya 2025; Vokinger 2022 |
+| Promoción ética | 4 | Qué dice y qué no dice un anuncio de venta libre | Resolución 1896 de 2023; OMS 1988; Martinez-De la Torre 2020; Gell 2026; Catlin 2018 |
+| Promoción ética | 5 | Revisión de piezas: afirmaciones y evidencia | Resolución 1896 de 2023; OMS 1988; Santiago 2008; Zetterqvist 2013; Mena 2022 |
+| Promoción ética | 6 | Productos frontera | Decreto 3249 de 2006; Decreto 1156 de 2018; Decisión Andina 833 de 2018; Resolución 1896 de 2023; Tucker 2018; Crawford 2022; Nicolussi 2020 |
+| Visita médica | 4 | Leer un ensayo clínico para explicarlo | Resolución 1896 de 2023; Hopewell 2025; Bero 2007; Ito 2021 |
+| Visita médica | 5 | Riesgo relativo, absoluto y número necesario a tratar | Resolución 1896 de 2023; Behrouzi 2022; Hopewell 2025; Carling 2009 y 2010; Othman 2010 |
+| Visita médica | 6 | Seguridad y farmacovigilancia en la visita | Resolución INVIMA 2024015321 de 2024; Resolución 1896 de 2023; Mooghali 2026; Mintzes 2013; Onakpoya 2016; Strobel 2026 |
+| Digital | 4 | Estrategia de contenidos educativos | Resolución 1896 de 2023; Decreto 334 de 2022; Sørensen 2015; Leonardo Alves 2014 y 2018; Osman 2022 |
+| Digital | 5 | SEO para salud | Resolución 1896 de 2023; Kamiński 2019; Nguyen 2021; Allam 2014; Wardle 2025 |
+| Digital | 6 | Lenguaje claro y accesibilidad | Resolución 1896 de 2023; Pearson 2022; Millar 2025; Giummarra 2025; Lee 2022 |
+| Droguerías | 4 | Gestión por categorías | Resoluciones 1403 de 2007 y 1896 de 2023; Barlage 2025; Armstrong-Moore 2026; Liu 2026 |
+| Droguerías | 5 | Surtido, rotación e inventario | Resolución 1403 de 2007; Jelić 2026; Karlsson 2021; Hayden 2024 |
+| Droguerías | 6 | Precio, promociones y percepción de valor | Ley Estatutaria 1751 de 2015; Ley 1438 de 2011; Resolución 1896 de 2023; Pisani 2023; Groß 2025; Díaz-Lago 2023; Heikkilä 2011; Håkonsen 2020 |
+
+Unidades 3 y 4: temario en `docs/temarios/`, todavía sin escribir.
 
 ## Reglas de la escuela
 
@@ -80,3 +107,8 @@ Unidades 2 a 4: temario en `docs/temarios/`, todavía sin escribir.
    revistas con licencia abierta. No se reproducen anuncios actuales de marcas
    vigentes.
 4. Los casos de las clases son ficticios y se dice en el comentario del archivo.
+5. Las imágenes de las clases son siempre científicas y profesionales: figuras
+   de artículos de revista con licencia CC0, CC BY o CC BY-SA, nítidas y
+   legibles, de al menos 600 píxeles de ancho salvo que el texto se lea bien,
+   sin caras reconocibles. No se usan fotos de banco ni ilustraciones
+   decorativas, tampoco en la portada.

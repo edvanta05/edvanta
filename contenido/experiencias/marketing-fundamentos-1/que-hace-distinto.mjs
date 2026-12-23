@@ -28,12 +28,7 @@ export default {
   },
   ilustraciones: [
     {
-      tipo: 'foto', despuesDe: 0, src: '/img/publicos/instituciones.webp', ancho: 1000, alto: 667,
-      alt: 'Una mujer presenta unas gráficas a varias personas sentadas alrededor de una mesa de reuniones.',
-      pie: 'Una idea de campaña se discute antes de producirse. En medicamentos, esa reunión incluye una pregunta que en otros mercados casi no existe: ¿esto se puede decir?',
-    },
-    {
-      tipo: 'revista', despuesDe: 1, src: '/img/clases/etiqueta-de-venta-libre-con-datos-del-medicamento.webp', ancho: 786, alto: 446,
+      tipo: 'revista', despuesDe: 0, src: '/img/clases/etiqueta-de-venta-libre-con-datos-del-medicamento.webp', ancho: 786, alto: 446,
       credito: { fuente: 'Harben AL, Kashy DA, Esfahanian S, et al. Cogn Res Princ Implic. 2021;6:40, figura 1', url: 'https://doi.org/10.1186/s41235-021-00307-z', licencia: 'CC BY 4.0' },
       alt: 'Caja de una marca inventada de descongestionante con el principio activo y una advertencia en la cara principal, y al lado la etiqueta completa con usos, advertencias e instrucciones.',
       pie: 'La caja de una marca inventada para un experimento en Estados Unidos. Las flechas azules señalan el principio activo y una advertencia puesta en el frente. Los investigadores probaron si así las personas mayores de sesenta y cinco años notaban mejor la información crítica. La notaron mejor que con las etiquetas comunes.',

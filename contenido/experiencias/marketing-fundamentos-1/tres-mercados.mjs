@@ -14,7 +14,7 @@
  *
  * Bastidas y los tres visitadores son ficticios.
  */
-import { RES1896, DEC334, RES886, MAIA, VACCA, DEC2200, DEC677, KAPLAN } from './fuentes.mjs';
+import { KAPLAN, RES1896, DEC2200, DEC334, RES886, MAIA, VACCA, DEC677 } from './fuentes.mjs';
 
 export default {
   titulo: 'Tres mercados con reglas propias: prescripción, venta libre y genéricos',
@@ -30,9 +30,10 @@ export default {
   },
   ilustraciones: [
     {
-      tipo: 'foto', despuesDe: 0, src: '/img/fotos/capacitacion-de-equipo-de-farmacia.webp', ancho: 1440, alto: 811,
-      alt: 'Un farmacéutico de bata blanca muestra un frasco a un grupo de auxiliares de farmacia sentados alrededor de una mesa, frente a estantes con medicamentos.',
-      pie: 'El equipo de una droguería atiende los tres mercados en el mismo mostrador. Saber cuál regla aplica a cada producto es parte de su trabajo diario.',
+      tipo: 'revista', despuesDe: 0, src: '/img/clases/cuota-de-mercado-de-genericos-por-region.webp', ancho: 769, alto: 504,
+      credito: { fuente: 'Kaplan WA, Wirtz VJ, Stephens P. PLoS One. 2013;8(9):e74399, figura 1', url: 'https://doi.org/10.1371/journal.pone.0074399', licencia: 'CC BY 4.0' },
+      alt: 'Gráfico de líneas en inglés con la participación de los genéricos en el volumen de ventas de 2001 a 2011 en América Latina y el Caribe, Asia, Oriente Medio con Sudáfrica y Estados Unidos.',
+      pie: 'Participación de los genéricos, con y sin marca, en las unidades de medicamentos orales vendidas en el sector privado, o market share. LAC es América Latina y el Caribe: diez países, entre ellos Colombia. Entre 2001 y 2011, la región ganó cerca de un punto por año, y Estados Unidos, el comparador, creció más rápido [1].',
     },
     {
       tipo: 'revista', despuesDe: 3, src: '/img/clases/anuncio-de-aspirina-1919-lo-feo.webp', ancho: 600, alto: 876,
@@ -58,11 +59,11 @@ export default {
     'Describir cómo compiten genéricos y marcas, y qué cambió en su peso en Colombia.',
   ],
   conceptos: [
-    { icono: 'FileText', termino: 'Venta bajo fórmula facultativa', definicion: 'Condición de los medicamentos que solo se entregan con prescripción. Su publicidad se restringe a quienes pueden prescribir [1].' },
-    { icono: 'Package', termino: 'Venta libre', definicion: 'Condición de los medicamentos que el consumidor puede comprar sin prescriptor, para síntomas leves que reconoce bien. Se pueden anunciar al público con requisitos [1].' },
-    { icono: 'Tag', termino: 'Nombre genérico', definicion: 'La Denominación Común Internacional del principio activo. Toda prescripción se escribe con ella [2].' },
-    { icono: 'BadgeCheck', termino: 'Medicamento innovador', definicion: 'El primero que se comercializó con un principio activo, casi siempre con marca propia [3].' },
-    { icono: 'Boxes', termino: 'Genérico con marca y sin marca', definicion: 'Copias del principio activo de otro medicamento. Unas se venden con un nombre comercial; otras, solo con el nombre genérico [3].' },
+    { icono: 'FileText', termino: 'Venta bajo fórmula facultativa', definicion: 'Condición de los medicamentos que solo se entregan con prescripción. Su publicidad se restringe a quienes pueden prescribir [2].' },
+    { icono: 'Package', termino: 'Venta libre', definicion: 'Condición de los medicamentos que el consumidor puede comprar sin prescriptor, para síntomas leves que reconoce bien. Se pueden anunciar al público con requisitos [2].' },
+    { icono: 'Tag', termino: 'Nombre genérico', definicion: 'La Denominación Común Internacional del principio activo. Toda prescripción se escribe con ella [3].' },
+    { icono: 'BadgeCheck', termino: 'Medicamento innovador', definicion: 'El primero que se comercializó con un principio activo, casi siempre con marca propia [1].' },
+    { icono: 'Boxes', termino: 'Genérico con marca y sin marca', definicion: 'Copias del principio activo de otro medicamento. Unas se venden con un nombre comercial; otras, solo con el nombre genérico [1].' },
   ],
   mapa: {
     centro: 'Tres mercados farmacéuticos',
@@ -78,11 +79,11 @@ export default {
     {
       titulo: 'La condición de venta lo decide casi todo',
       parrafos: [
-        'Antes de pensar en el mensaje, un profesional del marketing farmacéutico busca un dato en el registro sanitario: la condición de venta. El INVIMA la asigna, y de ella dependen la publicidad, la promoción y hasta la venta por internet [1].',
+        'Antes de pensar en el mensaje, un profesional del marketing farmacéutico busca un dato en el registro sanitario: la condición de venta. El INVIMA la asigna, y de ella dependen la publicidad, la promoción y hasta la venta por internet [2].',
         'Hay dos condiciones. La primera es la venta bajo fórmula facultativa. Su publicidad solo puede circular en publicaciones restringidas a profesionales de la medicina y la odontología [4]. Está prohibida en medios masivos, plataformas digitales, mensajería instantánea y redes sociales [4].',
-        'La segunda es la venta libre. Estos medicamentos sí pueden anunciarse al público, en cualquier medio masivo, si cumplen los principios de la resolución [1]. Cada pieza se informa antes al INVIMA, que la vigila después de publicada [1].',
-        'La diferencia alcanza también a las promociones. Solo los productos de venta libre pueden tenerlas, y solo de ciertos tipos: más contenido en el empaque, cupones de descuento impresos en él, elementos para administrar el producto o recordatorios de marca [1]. Las promociones para incentivar la compra de medicamentos con fórmula no están permitidas [1].',
-        'La condición de venta fija incluso cómo se ofrece el producto en internet. El sitio web de una droguería puede mostrar solo la foto de la cara principal, el registro sanitario y el precio en pesos [1]. No puede aludir a las indicaciones ni hacer publicidad de su consumo [1]. Y si el producto se vende con fórmula, solo aparece cuando el usuario lo busca [1].',
+        'La segunda es la venta libre. Estos medicamentos sí pueden anunciarse al público, en cualquier medio masivo, si cumplen los principios de la resolución [2]. Cada pieza se informa antes al INVIMA, que la vigila después de publicada [2].',
+        'La diferencia alcanza también a las promociones. Solo los productos de venta libre pueden tenerlas, y solo de ciertos tipos: más contenido en el empaque, cupones de descuento impresos en él, elementos para administrar el producto o recordatorios de marca [2]. Las promociones para incentivar la compra de medicamentos con fórmula no están permitidas [2].',
+        'La condición de venta fija incluso cómo se ofrece el producto en internet. El sitio web de una droguería puede mostrar solo la foto de la cara principal, el registro sanitario y el precio en pesos [2]. No puede aludir a las indicaciones ni hacer publicidad de su consumo [2]. Y si el producto se vende con fórmula, solo aparece cuando el usuario lo busca [2].',
       ],
     },
     {
@@ -91,24 +92,24 @@ export default {
         'La venta libre no es una etiqueta comercial. Es un permiso que se gana con seguridad. En Colombia, los criterios están en una resolución de 2004 [5].',
         'El medicamento debe tener eficacia probada y un margen de seguridad amplio: que una dosis alta tomada por cuenta propia no represente un peligro grave [5]. Debe llevar por lo menos cinco años en el mercado [5]. Tiene que servir para síntomas o enfermedades leves que los usuarios reconocen bien [5].',
         'Hay más exigencias. Sus efectos adversos deben ser poco frecuentes y leves. No debe producir dependencia ni perder efecto con el uso repetido. No debe ocultar los síntomas de una enfermedad seria ni acumularse en el cuerpo [5]. Y no puede ser inyectable [5].',
-        'Ese origen explica las reglas de su publicidad. Si el producto es de venta libre porque el usuario lo puede manejar solo, la publicidad no debe empujarlo a usarlo de más. Por eso la norma exige que no induzca a su uso indiscriminado, innecesario o inadecuado [1]. El marketing de venta libre vende un producto seguro en condiciones normales. Exagerar rompe esas condiciones.',
+        'Ese origen explica las reglas de su publicidad. Si el producto es de venta libre porque el usuario lo puede manejar solo, la publicidad no debe empujarlo a usarlo de más. Por eso la norma exige que no induzca a su uso indiscriminado, innecesario o inadecuado [2]. El marketing de venta libre vende un producto seguro en condiciones normales. Exagerar rompe esas condiciones.',
       ],
     },
     {
       titulo: 'Venta libre: hablarle al público con reglas',
       parrafos: [
-        'La publicidad de venta libre tiene una lista de requisitos. Debe ser objetiva y veraz, sin exagerar las propiedades del producto [1]. Las indicaciones van en castellano y en lenguaje claro [1]. No puede usar elementos que atraigan a los menores de edad para que consuman el producto [1].',
-        'Debe llevar leyendas visibles y legibles. En los medicamentos son cinco: «Es un medicamento», «No exceder su consumo», el número del registro sanitario, «Leer indicaciones y contraindicaciones en la etiqueta» y «Si los síntomas persisten, consultar al médico» [1]. En la radio se dicen todas, de forma pausada [1].',
-        'Hay una prohibición que choca con una vieja costumbre. No se pueden usar expresiones que generen miedo o angustia, ni sugerir que algo malo pasará si no se usa el producto [1]. Los dos anuncios de esta sección muestran esa costumbre. En 1919, una marca de aspirina comparó las enfermedades con criaturas prehistóricas que causan horror. En la página siguiente prometió destruir los primeros síntomas con sus comprimidos [6].',
-        'Si un producto tiene varias indicaciones, la publicidad puede centrarse en una sola. Pero no puede presentarla como exclusiva, y debe hacerlo con moderación científica [1]. Y quien la difunda, sea un medio, un tercero o un influenciador, responde por ella [1]. En redes sociales y mensajería solo se puede publicitar desde los canales oficiales del titular, del fabricante o de los establecimientos autorizados [1].',
+        'La publicidad de venta libre tiene una lista de requisitos. Debe ser objetiva y veraz, sin exagerar las propiedades del producto [2]. Las indicaciones van en castellano y en lenguaje claro [2]. No puede usar elementos que atraigan a los menores de edad para que consuman el producto [2].',
+        'Debe llevar leyendas visibles y legibles. En los medicamentos son cinco: «Es un medicamento», «No exceder su consumo», el número del registro sanitario, «Leer indicaciones y contraindicaciones en la etiqueta» y «Si los síntomas persisten, consultar al médico» [2]. En la radio se dicen todas, de forma pausada [2].',
+        'Hay una prohibición que choca con una vieja costumbre. No se pueden usar expresiones que generen miedo o angustia, ni sugerir que algo malo pasará si no se usa el producto [2]. Los dos anuncios de esta sección muestran esa costumbre. En 1919, una marca de aspirina comparó las enfermedades con criaturas prehistóricas que causan horror. En la página siguiente prometió destruir los primeros síntomas con sus comprimidos [6].',
+        'Si un producto tiene varias indicaciones, la publicidad puede centrarse en una sola. Pero no puede presentarla como exclusiva, y debe hacerlo con moderación científica [2]. Y quien la difunda, sea un medio, un tercero o un influenciador, responde por ella [2]. En redes sociales y mensajería solo se puede publicitar desde los canales oficiales del titular, del fabricante o de los establecimientos autorizados [2].',
       ],
     },
     {
       titulo: 'Prescripción: el público es otro',
       parrafos: [
-        'En un medicamento con fórmula, el público de la publicidad es quien prescribe. La norma exige que esa publicidad diga las acciones, indicaciones, contraindicaciones, efectos colaterales, riesgos de administración y de farmacodependencia, y las demás advertencias aprobadas [1]. Siempre debe citar la bibliografía y nombrar el principio activo por su nombre genérico [1].',
-        'Los canales son tres: el envío individual por correo o mensaje, las plataformas con clave que identifican al profesional y el impreso que solo llega a quienes prescriben [1]. El titular informa antes al INVIMA qué medios usará [1]. Hay productos que no admiten publicidad alguna, como los medicamentos vitales no disponibles y las preparaciones magistrales [1].',
-        'Al paciente no se le hace publicidad de un medicamento con fórmula. Sí se le puede dar información no publicitaria, por sitios oficiales o impresos, sobre la importancia de la prescripción, la adherencia y el uso seguro [1].',
+        'En un medicamento con fórmula, el público de la publicidad es quien prescribe. La norma exige que esa publicidad diga las acciones, indicaciones, contraindicaciones, efectos colaterales, riesgos de administración y de farmacodependencia, y las demás advertencias aprobadas [2]. Siempre debe citar la bibliografía y nombrar el principio activo por su nombre genérico [2].',
+        'Los canales son tres: el envío individual por correo o mensaje, las plataformas con clave que identifican al profesional y el impreso que solo llega a quienes prescriben [2]. El titular informa antes al INVIMA qué medios usará [2]. Hay productos que no admiten publicidad alguna, como los medicamentos vitales no disponibles y las preparaciones magistrales [2].',
+        'Al paciente no se le hace publicidad de un medicamento con fórmula. Sí se le puede dar información no publicitaria, por sitios oficiales o impresos, sobre la importancia de la prescripción, la adherencia y el uso seguro [2].',
         'En la práctica, la frontera se cruza. En 2011, en el 80,3 % de 263 droguerías de Bogotá se vendió antibiótico sin fórmula [7]. Un medicamento con fórmula también se juega en el mostrador. Por eso el marketing de prescripción no puede desentenderse de lo que pasa en la droguería.',
         'La diferencia se ve hasta en la caja. Las etiquetas de los medicamentos con fórmula no deben mostrar las indicaciones, aunque sí la posología, las advertencias y las contraindicaciones [8]. Quien quiera saber para qué sirve debe preguntarle a quien lo formuló.',
       ],
@@ -116,11 +117,11 @@ export default {
     {
       titulo: 'Genéricos: cuando el nombre compite con la marca',
       parrafos: [
-        'El tercer mercado no depende de la condición de venta. Depende de quién llegó primero. El medicamento innovador fue el primero con un principio activo. Después llegan las copias: algunas con marca propia y otras vendidas solo con el nombre genérico [3].',
-        'La norma colombiana pone al nombre genérico en el centro. Toda fórmula se escribe con él [2]. El dispensador no puede inducir al paciente a comprar un producto que reemplace al formulado [2]. Toda etiqueta de un medicamento de marca debe mostrar su nombre genérico. Si es un medicamento esencial, el genérico debe ir del mismo tamaño que la marca [8]. Además, un medicamento esencial puede venderse con su nombre genérico usando el mismo registro sanitario del producto de marca, si tiene los mismos principios activos y presentaciones [8].',
-        'Las ventas cuentan una historia. Un estudio midió el volumen de medicamentos orales vendidos en las droguerías privadas de diecinueve países. En Colombia, los genéricos sin marca pasaron del 38 % del volumen en 2001 al 57,7 % en 2011 [3]. Los innovadores bajaron del 23,5 % al 10,3 % [3]. Son datos viejos, pero muestran hacia dónde se movió el mercado. En Colombia, la amoxicilina y el diclofenaco fueron dos ejemplos de ese cambio: lo que perdía el innovador lo ganaba su genérico [3].',
-        '¿Cómo se compite entonces? El genérico compite por precio, disponibilidad y confianza. La marca, por su respaldo y sus servicios. Ninguno puede hacer una comparación peyorativa con otras marcas [1]. Y si alude a un componente de otro medicamento, no puede insinuar que el otro es menos seguro [1].',
-        'Vuelve Bastidas. El bono por vender antigripales es un incentivo al personal, y la norma lo prohíbe [1]. Recomendar una marca cuando la fórmula trae el genérico es inducir un cambio que el dispensador no puede hacer [2]. El mejor precio para la droguería es negociación comercial entre empresas. Es la única de las tres que puede aceptar, siempre que nadie le pida cambiar lo formulado.',
+        'El tercer mercado no depende de la condición de venta. Depende de quién llegó primero. El medicamento innovador fue el primero con un principio activo. Después llegan las copias: algunas con marca propia y otras vendidas solo con el nombre genérico [1].',
+        'La norma colombiana pone al nombre genérico en el centro. Toda fórmula se escribe con él [3]. El dispensador no puede inducir al paciente a comprar un producto que reemplace al formulado [3]. Toda etiqueta de un medicamento de marca debe mostrar su nombre genérico. Si es un medicamento esencial, el genérico debe ir del mismo tamaño que la marca [8]. Además, un medicamento esencial puede venderse con su nombre genérico usando el mismo registro sanitario del producto de marca, si tiene los mismos principios activos y presentaciones [8].',
+        'Las ventas cuentan una historia. Un estudio midió el volumen de medicamentos orales vendidos en las droguerías privadas de diecinueve países. En Colombia, los genéricos sin marca pasaron del 38 % del volumen en 2001 al 57,7 % en 2011 [1]. Los innovadores bajaron del 23,5 % al 10,3 % [1]. Son datos viejos, pero muestran hacia dónde se movió el mercado. En Colombia, la amoxicilina y el diclofenaco fueron dos ejemplos de ese cambio: lo que perdía el innovador lo ganaba su genérico [1].',
+        '¿Cómo se compite entonces? El genérico compite por precio, disponibilidad y confianza. La marca, por su respaldo y sus servicios. Ninguno puede hacer una comparación peyorativa con otras marcas [2]. Y si alude a un componente de otro medicamento, no puede insinuar que el otro es menos seguro [2].',
+        'Vuelve Bastidas. El bono por vender antigripales es un incentivo al personal, y la norma lo prohíbe [2]. Recomendar una marca cuando la fórmula trae el genérico es inducir un cambio que el dispensador no puede hacer [3]. El mejor precio para la droguería es negociación comercial entre empresas. Es la única de las tres que puede aceptar, siempre que nadie le pida cambiar lo formulado.',
       ],
     },
   ],
@@ -144,7 +145,7 @@ export default {
           ],
         },
       ],
-      fuente: 'Decreto 334 de 2022 y Resolución 1896 de 2023 [4,1].',
+      fuente: 'Decreto 334 de 2022 y Resolución 1896 de 2023 [2,4].',
     },
     {
       tipo: 'tabla', despuesDe: 2, titulo: 'Criterios para que un medicamento sea de venta libre en Colombia',
@@ -175,7 +176,7 @@ export default {
         { etiqueta: 'Innovadores, 2011', valor: 10.3, rotulo: '10,3 %', tono: 'alto' },
       ],
       nota: 'Volumen en unidades, no en dinero. No incluye las compras de las entidades de salud ni los hospitales.',
-      fuente: 'Kaplan y otros, 2013, tabla 2 [3].',
+      fuente: 'Kaplan y otros, 2013, tabla 2 [1].',
     },
     {
       tipo: 'clave', despuesDe: 3, variante: 'alerta',
@@ -211,11 +212,11 @@ export default {
     titulo: 'Tres productos, tres planes',
     enunciado: 'Una distribuidora lanza tres productos el mismo mes: un antigripal de venta libre, un anticoagulante innovador con fórmula y un genérico sin marca de metformina. El gerente pide decir qué comunicación corresponde a cada uno.',
     pasos: [
-      { titulo: 'El antigripal de venta libre', accion: 'Anuncio al público en televisión y redes oficiales, con las cinco leyendas, sin miedo y sin superlativos. Se informa antes al INVIMA.', porque: 'La venta libre permite hablarle al público, con requisitos [1].' },
-      { titulo: 'Su promoción', accion: 'Un empaque con contenido adicional del mismo producto. Nada de bonos para quien lo vende.', porque: 'Es uno de los tipos de promoción permitidos, y los incentivos al personal están prohibidos [1].' },
-      { titulo: 'El anticoagulante con fórmula', accion: 'Material para médicos, por envío individual o plataforma con clave, con indicaciones, contraindicaciones, riesgos y bibliografía.', porque: 'La publicidad de prescripción se restringe a quienes prescriben y debe ser completa [1,4].' },
-      { titulo: 'Sus pacientes', accion: 'Información no publicitaria en un sitio oficial sobre adherencia y uso seguro, sin marca ni mensajes de venta.', porque: 'Al paciente no se le hace publicidad de un medicamento con fórmula [1].' },
-      { titulo: 'El genérico de metformina', accion: 'Oferta comercial a entidades y droguerías: precio, disponibilidad y calidad documentada. Sin desprestigiar a la marca.', porque: 'Compite como genérico, y la comparación peyorativa está prohibida [1].' },
+      { titulo: 'El antigripal de venta libre', accion: 'Anuncio al público en televisión y redes oficiales, con las cinco leyendas, sin miedo y sin superlativos. Se informa antes al INVIMA.', porque: 'La venta libre permite hablarle al público, con requisitos [2].' },
+      { titulo: 'Su promoción', accion: 'Un empaque con contenido adicional del mismo producto. Nada de bonos para quien lo vende.', porque: 'Es uno de los tipos de promoción permitidos, y los incentivos al personal están prohibidos [2].' },
+      { titulo: 'El anticoagulante con fórmula', accion: 'Material para médicos, por envío individual o plataforma con clave, con indicaciones, contraindicaciones, riesgos y bibliografía.', porque: 'La publicidad de prescripción se restringe a quienes prescriben y debe ser completa [2,4].' },
+      { titulo: 'Sus pacientes', accion: 'Información no publicitaria en un sitio oficial sobre adherencia y uso seguro, sin marca ni mensajes de venta.', porque: 'Al paciente no se le hace publicidad de un medicamento con fórmula [2].' },
+      { titulo: 'El genérico de metformina', accion: 'Oferta comercial a entidades y droguerías: precio, disponibilidad y calidad documentada. Sin desprestigiar a la marca.', porque: 'Compite como genérico, y la comparación peyorativa está prohibida [2].' },
     ],
     conclusion: 'El mismo mes, la misma empresa, tres planes distintos. Lo que los separa no es la creatividad: es la condición de venta y el tipo de producto.',
   },
@@ -235,8 +236,8 @@ export default {
     ],
     solucion: [
       'El ibuprofeno y el jarabe son de venta libre, según el enunciado. La amoxicilina y el losartán se venden con fórmula.',
-      'Solo el ibuprofeno y el jarabe, con promociones de los tipos permitidos, como más contenido o cupones impresos en el empaque [1].',
-      'Que no pueden ir en el volante. Las promociones para incentivar la compra de medicamentos con fórmula no están permitidas, y su publicidad no puede dirigirse al público [1,4].',
+      'Solo el ibuprofeno y el jarabe, con promociones de los tipos permitidos, como más contenido o cupones impresos en el empaque [2].',
+      'Que no pueden ir en el volante. Las promociones para incentivar la compra de medicamentos con fórmula no están permitidas, y su publicidad no puede dirigirse al público [2,4].',
     ],
   },
   caso: {
@@ -251,10 +252,10 @@ export default {
     ],
   },
   errores: [
-    { error: 'Planear una campaña sin mirar la condición de venta.', correccion: 'Es el primer dato. Decide si se le puede hablar al público, qué canales sirven y si caben promociones [1,4].' },
-    { error: 'Usar el miedo para vender un producto de venta libre.', correccion: 'La norma prohíbe expresiones que generen miedo o angustia o que sugieran un daño si no se usa el producto [1].' },
-    { error: 'Hacer promociones de medicamentos con fórmula.', correccion: 'No están permitidas. Solo los productos de venta libre admiten promociones, y de ciertos tipos [1].' },
-    { error: 'Sugerir que un genérico es inseguro por ser más barato.', correccion: 'La comparación peyorativa está prohibida. Si hay una diferencia real, se demuestra con datos y se comunica con exactitud [1].' },
+    { error: 'Planear una campaña sin mirar la condición de venta.', correccion: 'Es el primer dato. Decide si se le puede hablar al público, qué canales sirven y si caben promociones [2,4].' },
+    { error: 'Usar el miedo para vender un producto de venta libre.', correccion: 'La norma prohíbe expresiones que generen miedo o angustia o que sugieran un daño si no se usa el producto [2].' },
+    { error: 'Hacer promociones de medicamentos con fórmula.', correccion: 'No están permitidas. Solo los productos de venta libre admiten promociones, y de ciertos tipos [2].' },
+    { error: 'Sugerir que un genérico es inseguro por ser más barato.', correccion: 'La comparación peyorativa está prohibida. Si hay una diferencia real, se demuestra con datos y se comunica con exactitud [2].' },
   ],
   comprueba: [
     { objetivo: 1, pregunta: '¿Quién asigna la condición de venta de un medicamento y dónde queda escrita?', respuesta: 'El INVIMA, en el registro sanitario del producto.' },
@@ -270,6 +271,6 @@ export default {
     'Al público, solo venta libre: sin miedo, sin exagerar y con cinco leyendas. A prescriptores, información completa y con bibliografía.',
     'La fórmula va con nombre genérico. Genéricos y marcas compiten sin desprestigiarse.',
   ],
-  referencias: [RES1896, DEC2200, KAPLAN, DEC334, RES886, MAIA, VACCA, DEC677],
+  referencias: [KAPLAN, RES1896, DEC2200, DEC334, RES886, MAIA, VACCA, DEC677],
   keywords: ['condición de venta', 'medicamentos de venta libre', 'venta bajo fórmula médica', 'medicamentos genéricos', 'Resolución 886 de 2004', 'publicidad de venta libre'],
 };

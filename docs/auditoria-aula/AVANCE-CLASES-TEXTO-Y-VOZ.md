@@ -53,27 +53,42 @@ El 22-dic-2026 Karla aprobó esta plantilla para todas las clases de todos los c
 
 ## Escuela de Marketing y Comunicación Farmacéutica (23-dic-2026)
 
-Cinco cursos nuevos creados en borrador (migración 250), con 12 clases cada uno en cuatro unidades. Temarios en `docs/temarios/` y diseño en `docs/escuela-marketing/DISENO.md`. Está escrita la unidad 1 de cada curso: 15 clases con la plantilla fija, cada una con foto del banco de Edvanta y dos imágenes de revistas científicas con licencia CC BY verificada en el artículo (migraciones 251 a 255). Los cursos siguen en borrador: no hay versión publicada ni audio. Los cinco están en `REESCRITOS_SIN_REVISAR`.
+Cinco cursos nuevos creados en borrador (migración 250), con 12 clases cada uno en cuatro unidades. Temarios en `docs/temarios/` y diseño en `docs/escuela-marketing/DISENO.md`. Están escritas las unidades 1 y 2 de cada curso: 30 clases con la plantilla fija (migraciones 251 a 260). Todas las imágenes son figuras de revistas científicas con licencia CC BY verificada en el artículo; las fotos del banco de Edvanta que abrían la unidad 1 se sustituyeron por figuras de revista. Los cursos siguen en borrador: no hay versión publicada ni audio. Los cinco están en `REESCRITOS_SIN_REVISAR`.
 
 | Curso | Clase | Control automático | Lectura de Karla | Audio |
 |---|---|---|---|---|
 | Fundamentos del Marketing Farmacéutico | Introducción al curso: qué hace distinto al marketing de medicamentos | Pasa | Pendiente | Pendiente |
 | Fundamentos del Marketing Farmacéutico | El mapa de actores: quién prescribe, quién dispensa, quién paga y quién usa | Pasa | Pendiente | Pendiente |
 | Fundamentos del Marketing Farmacéutico | Tres mercados con reglas propias: prescripción, venta libre y genéricos | Pasa | Pendiente | Pendiente |
+| Fundamentos del Marketing Farmacéutico | Insight del paciente y del profesional: investigar antes de comunicar | Pasa | Pendiente | Pendiente |
+| Fundamentos del Marketing Farmacéutico | Segmentación y público objetivo en salud | Pasa | Pendiente | Pendiente |
+| Fundamentos del Marketing Farmacéutico | Posicionamiento y propuesta de valor sostenida en evidencia | Pasa | Pendiente | Pendiente |
 | Publicidad y Promoción Ética de Medicamentos | Introducción al curso: por qué se regula la promoción de medicamentos | Pasa | Pendiente | Pendiente |
 | Publicidad y Promoción Ética de Medicamentos | Los criterios éticos de la OMS y los códigos de la industria | Pasa | Pendiente | Pendiente |
 | Publicidad y Promoción Ética de Medicamentos | Qué medicamentos se pueden anunciar al público en Colombia | Pasa | Pendiente | Pendiente |
+| Publicidad y Promoción Ética de Medicamentos | Qué debe decir y qué no puede decir un anuncio de venta libre | Pasa | Pendiente | Pendiente |
+| Publicidad y Promoción Ética de Medicamentos | Revisión de piezas: afirmaciones, advertencias y evidencia | Pasa | Pendiente | Pendiente |
+| Publicidad y Promoción Ética de Medicamentos | Productos frontera: suplementos, fitoterapéuticos y cosméticos | Pasa | Pendiente | Pendiente |
 | Visita Médica y Comunicación Basada en Evidencia | Introducción al curso: qué es la visita médica y cómo ha cambiado | Pasa | Pendiente | Pendiente |
 | Visita Médica y Comunicación Basada en Evidencia | Cómo influye la visita médica en la prescripción: lo que muestra la investigación | Pasa | Pendiente | Pendiente |
 | Visita Médica y Comunicación Basada en Evidencia | Qué valora el médico de una visita: información, tiempo y confianza | Pasa | Pendiente | Pendiente |
+| Visita Médica y Comunicación Basada en Evidencia | Leer un ensayo clínico para explicarlo: población, comparador y resultado | Pasa | Pendiente | Pendiente |
+| Visita Médica y Comunicación Basada en Evidencia | Riesgo relativo, riesgo absoluto y número necesario a tratar | Pasa | Pendiente | Pendiente |
+| Visita Médica y Comunicación Basada en Evidencia | Seguridad y farmacovigilancia en la conversación con el médico | Pasa | Pendiente | Pendiente |
 | Marketing Digital Farmacéutico | Introducción al curso: cómo buscan información de salud pacientes y profesionales | Pasa | Pendiente | Pendiente |
 | Marketing Digital Farmacéutico | Calidad de la información de salud en internet y desinformación | Pasa | Pendiente | Pendiente |
 | Marketing Digital Farmacéutico | Datos de salud y privacidad: lo que exige la ley colombiana | Pasa | Pendiente | Pendiente |
+| Marketing Digital Farmacéutico | Estrategia de contenidos educativos en salud | Pasa | Pendiente | Pendiente |
+| Marketing Digital Farmacéutico | SEO para salud: responder bien lo que la gente pregunta | Pasa | Pendiente | Pendiente |
+| Marketing Digital Farmacéutico | Lenguaje claro y accesibilidad en contenidos de salud | Pasa | Pendiente | Pendiente |
 | Marketing en Droguerías y Farmacias | Introducción al curso: la droguería, el consejo y la venta en Colombia | Pasa | Pendiente | Pendiente |
 | Marketing en Droguerías y Farmacias | Cómo decide el comprador en la farmacia | Pasa | Pendiente | Pendiente |
 | Marketing en Droguerías y Farmacias | Automedicación responsable: el papel del consejo farmacéutico | Pasa | Pendiente | Pendiente |
+| Marketing en Droguerías y Farmacias | Gestión por categorías en la droguería | Pasa | Pendiente | Pendiente |
+| Marketing en Droguerías y Farmacias | Surtido, rotación e inventario | Pasa | Pendiente | Pendiente |
+| Marketing en Droguerías y Farmacias | Precio, promociones y percepción de valor | Pasa | Pendiente | Pendiente |
 
-Falta escribir las unidades 2 a 4 de cada curso: 45 clases. La siguiente migración libre de esta escuela es la 256.
+Falta escribir las unidades 3 y 4 de cada curso: 30 clases. La siguiente migración libre de esta escuela es la 261. En main se usaron entretanto los números 251 a 254 para otras migraciones con otro nombre; el registro `_migrations` guarda el nombre del archivo, así que no chocan, pero conviene revisar la numeración antes de unir la rama.
 
 ## Para decidir en la lectura clínica
 

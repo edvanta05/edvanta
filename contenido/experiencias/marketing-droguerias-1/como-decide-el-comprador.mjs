@@ -8,7 +8,7 @@
  *
  * Pardo y su cadena son ficticios.
  */
-import { DEC2200SF, PIETRUSIEWICZ, RES1896, HEIKKILA, AZIZ, HINDI, OMSAUTO } from './fuentes.mjs';
+import { PIETRUSIEWICZ, DEC2200SF, RES1896, HEIKKILA, AZIZ, HINDI, OMSAUTO } from './fuentes.mjs';
 
 export default {
   titulo: 'Cómo decide el comprador en la farmacia',
@@ -24,21 +24,16 @@ export default {
   },
   ilustraciones: [
     {
-      tipo: 'foto', despuesDe: 0, src: '/img/recursos/medicamentos.webp', ancho: 1920, alto: 815,
-      alt: 'Un farmacéutico con bata revisa una caja de medicamento frente a estanterías llenas de productos.',
-      pie: 'Frente a la estantería, el comprador decide entre muchas opciones parecidas. Quien atiende puede inclinar esa decisión.',
+      tipo: 'revista', despuesDe: 0, src: '/img/clases/razones-del-farmaceutico-para-recomendar-un-producto.webp', ancho: 777, alto: 365,
+      credito: { fuente: 'Pietrusiewicz M, Kopa-Stojak PN, Pawliczak R. BMC Fam Pract. 2021;22:216, figura 3', url: 'https://doi.org/10.1186/s12875-021-01561-2', licencia: 'CC BY 4.0' },
+      alt: 'Barras horizontales con las razones de los farmacéuticos para recomendar un producto: análisis de las necesidades del paciente 240, precio 108, creencia en la eficacia 80 y enfoque de marketing de la farmacia 75.',
+      pie: 'Por qué recomendaron lo que recomendaron. En 75 de 502 consultas, la razón principal fue el marketing, incluidas recompensas económicas [1].',
     },
     {
       tipo: 'revista', despuesDe: 2, src: '/img/clases/productos-recomendados-para-el-resfriado-comun.webp', ancho: 708, alto: 1107,
       credito: { fuente: 'Pietrusiewicz M, Kopa-Stojak PN, Pawliczak R. BMC Fam Pract. 2021;22:216, figura 2', url: 'https://doi.org/10.1186/s12875-021-01561-2', licencia: 'CC BY 4.0' },
       alt: 'Tres gráficos de barras con los principios activos recomendados por farmacéuticos para el resfriado común. En tabletas, la inosina pranobex lidera con 182 pacientes; entre los complementos, la xilometazolina nasal con 158.',
-      pie: 'Productos para el resfriado que recomendaron farmacéuticos de Polonia en 502 consultas. El más recomendado en tabletas fue la inosina pranobex, en 182 consultas [2].',
-    },
-    {
-      tipo: 'revista', despuesDe: 3, src: '/img/clases/razones-del-farmaceutico-para-recomendar-un-producto.webp', ancho: 777, alto: 365,
-      credito: { fuente: 'Pietrusiewicz M, Kopa-Stojak PN, Pawliczak R. BMC Fam Pract. 2021;22:216, figura 3', url: 'https://doi.org/10.1186/s12875-021-01561-2', licencia: 'CC BY 4.0' },
-      alt: 'Barras horizontales con las razones de los farmacéuticos para recomendar un producto: análisis de las necesidades del paciente 240, precio 108, creencia en la eficacia 80 y enfoque de marketing de la farmacia 75.',
-      pie: 'Por qué recomendaron lo que recomendaron. En 75 de 502 consultas, la razón principal fue el marketing, incluidas recompensas económicas [2].',
+      pie: 'Productos para el resfriado que recomendaron farmacéuticos de Polonia en 502 consultas. El más recomendado en tabletas fue la inosina pranobex, en 182 consultas [1].',
     },
   ],
   activacion: [
@@ -52,8 +47,8 @@ export default {
     'Proponer una forma de atender al comprador que respete la norma y su decisión.',
   ],
   conceptos: [
-    { icono: 'Users', termino: 'Recomendación en el mostrador', definicion: 'Consejo de quien atiende sobre qué producto llevar; en Colombia, el dispensador no puede recomendar el uso de medicamentos [1].' },
-    { icono: 'Target', termino: 'Enfoque de escopeta', definicion: 'Recomendar varios productos para cubrir todos los síntomas, aunque algunos tengan poca evidencia o sean innecesarios [2].' },
+    { icono: 'Users', termino: 'Recomendación en el mostrador', definicion: 'Consejo de quien atiende sobre qué producto llevar; en Colombia, el dispensador no puede recomendar el uso de medicamentos [2].' },
+    { icono: 'Target', termino: 'Enfoque de escopeta', definicion: 'Recomendar varios productos para cubrir todos los síntomas, aunque algunos tengan poca evidencia o sean innecesarios [1].' },
     { icono: 'Percent', termino: 'Promoción', definicion: 'Beneficio comercial ofrecido al consumidor, que en venta libre solo puede tomar las formas que la norma permite [3].' },
     { icono: 'Tag', termino: 'Incentivo', definicion: 'Ofrecimiento de bonificaciones, dinero o bienes para provocar una acción; prohibido en venta libre para consumidores y vendedores [3].' },
   ],
@@ -71,27 +66,27 @@ export default {
     {
       titulo: 'Quién decide en el mostrador',
       parrafos: [
-        'Muchas personas con un resfriado van a la farmacia en lugar de ir al médico para recibir consejo y tratamiento [2]. En ese momento, la decisión de compra se reparte entre lo que la persona trae en mente y lo que le dicen al otro lado del mostrador.',
-        'Un estudio en Polonia lo midió de cerca. Veintisiete farmacéuticos de cuatro farmacias de una gran red en Lodz registraron cada consulta por resfriado en la que el paciente pidió consejo y compró un producto [2]. Reunieron 502 consultas entre diciembre de 2019 y febrero de 2020 [2].',
-        'Casi dos de cada tres pacientes tenían entre 18 y 40 años, y la mayoría reportó dos de los cinco síntomas de la lista [2]. Es decir, eran casos comunes, de los que llegan todos los días a cualquier droguería. Y en todos hubo venta, porque el estudio solo registró las consultas que terminaron en una compra [2].',
+        'Muchas personas con un resfriado van a la farmacia en lugar de ir al médico para recibir consejo y tratamiento [1]. En ese momento, la decisión de compra se reparte entre lo que la persona trae en mente y lo que le dicen al otro lado del mostrador.',
+        'Un estudio en Polonia lo midió de cerca. Veintisiete farmacéuticos de cuatro farmacias de una gran red en Lodz registraron cada consulta por resfriado en la que el paciente pidió consejo y compró un producto [1]. Reunieron 502 consultas entre diciembre de 2019 y febrero de 2020 [1].',
+        'Casi dos de cada tres pacientes tenían entre 18 y 40 años, y la mayoría reportó dos de los cinco síntomas de la lista [1]. Es decir, eran casos comunes, de los que llegan todos los días a cualquier droguería. Y en todos hubo venta, porque el estudio solo registró las consultas que terminaron en una compra [1].',
       ],
     },
     {
       titulo: 'Lo que recomienda quien atiende',
       parrafos: [
-        'En cuatro de cada cinco consultas, los farmacéuticos recomendaron un producto con paracetamol [2]. En una de cada tres, sumaron un descongestionante nasal, una inosina o un mucolítico [2]. Cada síntoma empujaba hacia ciertos productos. La fiebre se asoció con más analgésicos, inosinas, mucolíticos y productos para la garganta [2]. La secreción nasal, con más paracetamol, inosinas, antihistamínicos y descongestionantes [2].',
-        'El producto en tabletas más recomendado fue la inosina pranobex, en el 36,3 % de las consultas [2]. En un tercio de las consultas se recomendó un producto antiviral, aunque los autores recuerdan que ningún antiviral está autorizado para tratar el resfriado [2]. Además, en el 69,7 % de las consultas se recomendó un tratamiento complementario [2].',
-        'Los autores describen la estrategia como un enfoque de escopeta: recomendar productos según cada síntoma, aunque algunos tengan poca evidencia o sean innecesarios [2]. En muchos casos, las recomendaciones no coincidían con las mejores prácticas vigentes [2].',
-        'Las combinaciones eran frecuentes. En el 22,3 % de las consultas, el paciente recibió tres productos: uno soluble, una tableta y un complemento [2]. La combinación más común unía paracetamol, un antiviral y un mucolítico [2]. Y uno de cada tres pacientes recibió un mucolítico para la tos en lugar de un antitusivo [2]. Más productos por cliente suben la venta. No siempre mejoran la salud.',
+        'En cuatro de cada cinco consultas, los farmacéuticos recomendaron un producto con paracetamol [1]. En una de cada tres, sumaron un descongestionante nasal, una inosina o un mucolítico [1]. Cada síntoma empujaba hacia ciertos productos. La fiebre se asoció con más analgésicos, inosinas, mucolíticos y productos para la garganta [1]. La secreción nasal, con más paracetamol, inosinas, antihistamínicos y descongestionantes [1].',
+        'El producto en tabletas más recomendado fue la inosina pranobex, en el 36,3 % de las consultas [1]. En un tercio de las consultas se recomendó un producto antiviral, aunque los autores recuerdan que ningún antiviral está autorizado para tratar el resfriado [1]. Además, en el 69,7 % de las consultas se recomendó un tratamiento complementario [1].',
+        'Los autores describen la estrategia como un enfoque de escopeta: recomendar productos según cada síntoma, aunque algunos tengan poca evidencia o sean innecesarios [1]. En muchos casos, las recomendaciones no coincidían con las mejores prácticas vigentes [1].',
+        'Las combinaciones eran frecuentes. En el 22,3 % de las consultas, el paciente recibió tres productos: uno soluble, una tableta y un complemento [1]. La combinación más común unía paracetamol, un antiviral y un mucolítico [1]. Y uno de cada tres pacientes recibió un mucolítico para la tos en lugar de un antitusivo [1]. Más productos por cliente suben la venta. No siempre mejoran la salud.',
       ],
     },
     {
       titulo: 'Por qué se recomienda lo que se recomienda',
       parrafos: [
-        'Los farmacéuticos también registraron la razón de cada recomendación. En el 47 % de las consultas dijeron basarse solo en las quejas, la historia y las necesidades del paciente [2]. En el 21,5 %, el precio fue el factor principal, y en el 15,9 %, su creencia en la eficacia del producto [2]. Dicho de otro modo, en más de la mitad de las consultas la razón principal no fue la necesidad del paciente [2].',
-        'En el 14,9 % de las consultas, la razón principal fue un enfoque de marketing de la propia farmacia o externo [2]. Incluía recompensas económicas u otros beneficios pagados por la industria o sus representantes [2].',
-        'Los autores señalan cuatro causas del consejo desviado. Falta de formación, falta de tiempo para evaluar al paciente, desconocimiento de la evidencia, y el marketing con sus incentivos, como cumplir metas de venta o ganar bonos [2]. Es lo que vivió el equipo de Pardo con el premio al punto que más vendiera.',
-        'En Colombia, la norma corta ese camino. El dispensador no puede recomendar el uso de medicamentos ni inducir la compra de uno que reemplace al prescrito o al solicitado [1]. Y las promociones de venta libre no pueden incluir incentivos en dinero o en especie para quien vende [3].',
+        'Los farmacéuticos también registraron la razón de cada recomendación. En el 47 % de las consultas dijeron basarse solo en las quejas, la historia y las necesidades del paciente [1]. En el 21,5 %, el precio fue el factor principal, y en el 15,9 %, su creencia en la eficacia del producto [1]. Dicho de otro modo, en más de la mitad de las consultas la razón principal no fue la necesidad del paciente [1].',
+        'En el 14,9 % de las consultas, la razón principal fue un enfoque de marketing de la propia farmacia o externo [1]. Incluía recompensas económicas u otros beneficios pagados por la industria o sus representantes [1].',
+        'Los autores señalan cuatro causas del consejo desviado. Falta de formación, falta de tiempo para evaluar al paciente, desconocimiento de la evidencia, y el marketing con sus incentivos, como cumplir metas de venta o ganar bonos [1]. Es lo que vivió el equipo de Pardo con el premio al punto que más vendiera.',
+        'En Colombia, la norma corta ese camino. El dispensador no puede recomendar el uso de medicamentos ni inducir la compra de uno que reemplace al prescrito o al solicitado [2]. Y las promociones de venta libre no pueden incluir incentivos en dinero o en especie para quien vende [3].',
       ],
     },
     {
@@ -219,8 +214,8 @@ export default {
     enunciado: 'Pardo decide que el próximo diciembre sus droguerías venderán más sin comprar la recomendación de sus auxiliares.',
     pasos: [
       { titulo: 'Rechazar el premio', accion: 'Le comunica al laboratorio que no participará en concursos de ventas para el personal.', porque: 'La norma prohíbe incentivos en dinero o en especie al personal que vende productos de venta libre [3].' },
-      { titulo: 'Formar al equipo', accion: 'Capacita a los auxiliares para preguntar síntomas, duración y otros medicamentos antes de entregar un producto.', porque: 'La falta de formación y de tiempo explica buena parte del consejo desviado [2].' },
-      { titulo: 'Respetar lo pedido', accion: 'Instruye al equipo para no cambiar lo que el cliente pide y dar pautas de uso adecuado.', porque: 'El dispensador no puede inducir la compra de un producto que sustituya al solicitado [1].' },
+      { titulo: 'Formar al equipo', accion: 'Capacita a los auxiliares para preguntar síntomas, duración y otros medicamentos antes de entregar un producto.', porque: 'La falta de formación y de tiempo explica buena parte del consejo desviado [1].' },
+      { titulo: 'Respetar lo pedido', accion: 'Instruye al equipo para no cambiar lo que el cliente pide y dar pautas de uso adecuado.', porque: 'El dispensador no puede inducir la compra de un producto que sustituya al solicitado [2].' },
       { titulo: 'Competir con promociones permitidas', accion: 'Negocia con los laboratorios empaques con contenido adicional y descuentos impresos en el empaque.', porque: 'Son dos de los cuatro tipos de promoción que permite la norma para venta libre [3].' },
     ],
     conclusion: 'Las ventas ya no dependen de quién gana el premio, y los clientes reciben consejo sin un interés escondido.',
@@ -258,8 +253,8 @@ export default {
   },
   errores: [
     { error: 'Pensar que el cliente siempre elige por la marca.', correccion: 'En la encuesta finlandesa pesaron mucho más el precio, la familiaridad y la disponibilidad [4].' },
-    { error: 'Premiar al personal por vender una marca.', correccion: 'Está prohibido y desvía el consejo hacia el incentivo [2,3].' },
-    { error: 'Recomendar un producto para cada síntoma.', correccion: 'Es el enfoque de escopeta, que suma productos con poca evidencia o innecesarios [2].' },
+    { error: 'Premiar al personal por vender una marca.', correccion: 'Está prohibido y desvía el consejo hacia el incentivo [1,3].' },
+    { error: 'Recomendar un producto para cada síntoma.', correccion: 'Es el enfoque de escopeta, que suma productos con poca evidencia o innecesarios [1].' },
     { error: 'Promocionar un medicamento de venta con fórmula en la droguería.', correccion: 'La norma no permite promociones que incentiven su compra [3].' },
   ],
   comprueba: [
@@ -271,11 +266,11 @@ export default {
     { objetivo: 3, pregunta: '¿Se puede premiar al personal por vender un producto de venta libre?', respuesta: 'No. La norma prohíbe incentivos en dinero o en especie al personal que vende.' },
   ],
   resumen: [
-    'Cuando el comprador pide consejo, quien atiende inclina la compra, y no siempre por la necesidad del paciente [2].',
+    'Cuando el comprador pide consejo, quien atiende inclina la compra, y no siempre por la necesidad del paciente [1].',
     'Precio, familiaridad y disponibilidad pesaron mucho más que la marca o el empaque en la elección de medicamentos [4].',
     'En venta libre solo se permiten cuatro tipos de promoción y ningún incentivo a consumidores o vendedores [3].',
-    'El dispensador no puede recomendar medicamentos ni inducir sustituciones; su valor está en un consejo sin intereses escondidos [1,6].',
+    'El dispensador no puede recomendar medicamentos ni inducir sustituciones; su valor está en un consejo sin intereses escondidos [2,6].',
   ],
-  referencias: [DEC2200SF, PIETRUSIEWICZ, RES1896, HEIKKILA, AZIZ, HINDI, OMSAUTO],
+  referencias: [PIETRUSIEWICZ, DEC2200SF, RES1896, HEIKKILA, AZIZ, HINDI, OMSAUTO],
   keywords: ['decisión de compra en farmacia', 'recomendación del farmacéutico', 'promociones de venta libre', 'Resolución 1896 de 2023', 'incentivos en droguerías', 'consumidor de medicamentos'],
 };

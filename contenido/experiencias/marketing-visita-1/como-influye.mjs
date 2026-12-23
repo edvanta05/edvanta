@@ -9,7 +9,7 @@
  *
  * Guzmán y la internista son ficticios.
  */
-import { SPURLING, BRAX, MINTZES, RB, FICKWEILER, LEE, LARKIN } from './fuentes.mjs';
+import { BRAX, SPURLING, MINTZES, RB, FICKWEILER, LEE, LARKIN } from './fuentes.mjs';
 
 export default {
   titulo: 'Cómo influye la visita médica en la prescripción: lo que muestra la investigación',
@@ -25,15 +25,10 @@ export default {
   },
   ilustraciones: [
     {
-      tipo: 'foto', despuesDe: 0, src: '/img/recursos/comunidad-colegas.webp', ancho: 1920, alto: 815,
-      alt: 'Tres profesionales con bata blanca miran juntos un teléfono móvil frente a un edificio de vidrio.',
-      pie: 'Los médicos conversan, comparan y leen. La pregunta de esta clase es cuánto pesa la visita en esa conversación.',
-    },
-    {
-      tipo: 'revista', despuesDe: 3, src: '/img/clases/metaanalisis-de-interacciones-con-la-industria-y-prescripcion.webp', ancho: 745, alto: 518,
+      tipo: 'revista', despuesDe: 0, src: '/img/clases/metaanalisis-de-interacciones-con-la-industria-y-prescripcion.webp', ancho: 745, alto: 518,
       credito: { fuente: 'Brax H, Fadlallah R, Al-Khaled L, et al. PLoS One. 2017;12(4):e0175493, figura 3', url: 'https://doi.org/10.1371/journal.pone.0175493', licencia: 'CC BY 4.0' },
       alt: 'Diagrama de bosque con tres subgrupos: regalos, visita médica y educación continua. Cada estudio aparece como un cuadro con su línea de intervalo y cada subgrupo como un rombo. El rombo total queda a la derecha de la línea vertical de 1.',
-      pie: 'El metaanálisis de Brax agrupa seis estudios por tipo de exposición. El rombo de abajo es el resultado combinado: una razón de odds de 2,52 [2].',
+      pie: 'El metaanálisis de Brax agrupa seis estudios por tipo de exposición. El rombo de abajo es el resultado combinado: una razón de odds de 2,52 [1].',
     },
     {
       tipo: 'revista', despuesDe: 5, src: '/img/clases/marco-de-influencia-de-la-visita-medica.webp', ancho: 750, alto: 384,
@@ -53,9 +48,9 @@ export default {
     'Explicar la reciprocidad y el punto ciego del propio sesgo.',
   ],
   conceptos: [
-    { icono: 'Layers', termino: 'Revisión sistemática', definicion: 'Estudio que busca, evalúa y resume todos los estudios que responden una misma pregunta con un método explícito [1].' },
-    { icono: 'BarChart3', termino: 'Metaanálisis', definicion: 'Combinación estadística de los resultados de varios estudios en una sola estimación [2].' },
-    { icono: 'Percent', termino: 'Razón de odds', definicion: 'Cociente entre las odds de un resultado en el grupo expuesto y en el no expuesto. Si vale 1, no hay diferencia [2].' },
+    { icono: 'Layers', termino: 'Revisión sistemática', definicion: 'Estudio que busca, evalúa y resume todos los estudios que responden una misma pregunta con un método explícito [2].' },
+    { icono: 'BarChart3', termino: 'Metaanálisis', definicion: 'Combinación estadística de los resultados de varios estudios en una sola estimación [1].' },
+    { icono: 'Percent', termino: 'Razón de odds', definicion: 'Cociente entre las odds de un resultado en el grupo expuesto y en el no expuesto. Si vale 1, no hay diferencia [1].' },
     { icono: 'Search', termino: 'Factor de confusión', definicion: 'Variable que se relaciona con la exposición y con el resultado y puede crear una asociación aparente [3].' },
     { icono: 'Hand', termino: 'Reciprocidad', definicion: 'Sensación de deuda que nace al recibir algo y que empuja a devolver el favor, también al formular [4].' },
   ],
@@ -73,27 +68,27 @@ export default {
     {
       titulo: 'Una pregunta difícil de responder',
       parrafos: [
-        'En 2004, las empresas farmacéuticas gastaron 57.500 millones de dólares en promoción solo en Estados Unidos [1]. La industria sostiene que esa promoción entrega información científica y educativa a los médicos. Los médicos, por su parte, opinan de formas muy distintas sobre ella [1].',
+        'En 2004, las empresas farmacéuticas gastaron 57.500 millones de dólares en promoción solo en Estados Unidos [2]. La industria sostiene que esa promoción entrega información científica y educativa a los médicos. Los médicos, por su parte, opinan de formas muy distintas sobre ella [2].',
         'En 2012, la industria gastó 89.500 millones de dólares en interacciones entre médicos y representantes. Eso fue el 60 % de todo su gasto en ventas y mercadeo [5]. Una inversión así no se sostiene si no mueve la prescripción. Pero eso es intuición, no prueba.',
-        'Responder con rigor es difícil. No se puede sortear a miles de médicos para que reciban visitas o no durante años. Por eso casi toda la evidencia viene de estudios observacionales: se compara a los más expuestos con los menos expuestos [1]. Los autores de la primera gran revisión reconocen que esa es su principal limitación [1].',
+        'Responder con rigor es difícil. No se puede sortear a miles de médicos para que reciban visitas o no durante años. Por eso casi toda la evidencia viene de estudios observacionales: se compara a los más expuestos con los menos expuestos [2]. Los autores de la primera gran revisión reconocen que esa es su principal limitación [2].',
       ],
     },
     {
       titulo: 'Lo que encontraron tres grandes revisiones',
       parrafos: [
-        'La revisión de Spurling, de 2010, reunió 58 estudios con 87 análisis distintos. Incluyó visitas de representantes, anuncios en revistas, reuniones patrocinadas y otras fuentes [1]. En frecuencia de prescripción, 38 estudios encontraron una asociación con formular más. Trece no encontraron asociación [1].',
-        'En calidad, cinco estudios hallaron peor prescripción, cuatro no hallaron relación y uno encontró ambas cosas [1]. En costos, cinco hallaron costos más altos, cuatro ninguna relación y uno costos más bajos [1]. La conclusión fue prudente: no hubo evidencia de una mejora neta, aunque no se descarta que a veces la información mejore la prescripción [1].',
-        'La revisión de Brax, de 2017, incluyó 19 estudios, todos de países de ingresos altos. En 15 hubo una asociación constante entre la promoción y formular más, formular peor o gastar más [2]. Ninguno de los 19 estudios midió resultados clínicos en los pacientes [2].',
+        'La revisión de Spurling, de 2010, reunió 58 estudios con 87 análisis distintos. Incluyó visitas de representantes, anuncios en revistas, reuniones patrocinadas y otras fuentes [2]. En frecuencia de prescripción, 38 estudios encontraron una asociación con formular más. Trece no encontraron asociación [2].',
+        'En calidad, cinco estudios hallaron peor prescripción, cuatro no hallaron relación y uno encontró ambas cosas [2]. En costos, cinco hallaron costos más altos, cuatro ninguna relación y uno costos más bajos [2]. La conclusión fue prudente: no hubo evidencia de una mejora neta, aunque no se descarta que a veces la información mejore la prescripción [2].',
+        'La revisión de Brax, de 2017, incluyó 19 estudios, todos de países de ingresos altos. En 15 hubo una asociación constante entre la promoción y formular más, formular peor o gastar más [1]. Ninguno de los 19 estudios midió resultados clínicos en los pacientes [1].',
         'La revisión Cochrane de 2026 es la más grande: 93 estudios, el 88 % de Estados Unidos [3]. Dieciséis estudiaron la publicidad y la educación de la industria, casi siempre entregadas en visitas de representantes. Esa exposición probablemente se asocia con más prescripciones y quizá con menos adecuación y más costos [3]. Sobre las muestras gratuitas, la evidencia es muy incierta [3]. Los regalos y pagos tienen una señal más clara. Se asociaron con menos adecuación en 10 estudios con casi tres millones de prescriptores. Y con más prescripciones en 39 estudios [3].',
       ],
     },
     {
       titulo: 'Cómo leer un metaanálisis',
       parrafos: [
-        'Brax combinó seis estudios en un metaanálisis. El resultado fue una razón de odds de 2,52, con un intervalo de confianza del 95 % entre 1,82 y 3,50 [2]. Dicho de forma simple: entre los médicos expuestos, las odds de la conducta de prescripción estudiada fueron unas dos veces y media las de los no expuestos.',
+        'Brax combinó seis estudios en un metaanálisis. El resultado fue una razón de odds de 2,52, con un intervalo de confianza del 95 % entre 1,82 y 3,50 [1]. Dicho de forma simple: entre los médicos expuestos, las odds de la conducta de prescripción estudiada fueron unas dos veces y media las de los no expuestos.',
         'El diagrama de bosque muestra cada estudio como un cuadro con una línea horizontal. El cuadro es la estimación y la línea es su intervalo. La línea vertical marca el 1, donde no hay diferencia. Si la línea de un estudio cruza el 1, ese estudio por sí solo no es concluyente.',
-        'Mira los subgrupos de la figura. En visita médica, dos estudios dan una razón de 2,57, entre 1,91 y 3,45, con heterogeneidad del 0 % [2]. En educación médica continua, el intervalo va de 0,73 a 10,46: cruza el 1 y no es concluyente [2]. La prueba de diferencias entre subgrupos no fue significativa [2].',
-        'Fíjate también en la heterogeneidad total, del 64 %. Indica que los estudios difieren bastante entre sí [2]. Por eso la calidad de la evidencia se bajó a moderada, por riesgo de sesgo e inconsistencia. Al excluir los estudios con alto riesgo de sesgo, el resultado no cambió mucho [2].',
+        'Mira los subgrupos de la figura. En visita médica, dos estudios dan una razón de 2,57, entre 1,91 y 3,45, con heterogeneidad del 0 % [1]. En educación médica continua, el intervalo va de 0,73 a 10,46: cruza el 1 y no es concluyente [1]. La prueba de diferencias entre subgrupos no fue significativa [1].',
+        'Fíjate también en la heterogeneidad total, del 64 %. Indica que los estudios difieren bastante entre sí [1]. Por eso la calidad de la evidencia se bajó a moderada, por riesgo de sesgo e inconsistencia. Al excluir los estudios con alto riesgo de sesgo, el resultado no cambió mucho [1].',
       ],
     },
     {
@@ -118,7 +113,7 @@ export default {
       titulo: 'Qué significa para quien visita',
       parrafos: [
         'Vuelve la internista de Medellín. Puede creer que no la influyen y aun así formular más la marca de Guzmán. La evidencia muestra que ese punto ciego es común [5]. Pero Guzmán tampoco puede concluir que su visita la convenció solo por ver sus ventas.',
-        'Para quien visita, la lección no es dejar de visitar. Es entender que su influencia es real y que por eso debe ganársela con información. Spurling recomendó a los médicos aplicar el principio de precaución frente a la información de las empresas [1]. Un visitador que entrega datos completos y verificables le da al médico razones para no tener que desconfiar.',
+        'Para quien visita, la lección no es dejar de visitar. Es entender que su influencia es real y que por eso debe ganársela con información. Spurling recomendó a los médicos aplicar el principio de precaución frente a la información de las empresas [2]. Un visitador que entrega datos completos y verificables le da al médico razones para no tener que desconfiar.',
         'Las políticas que restringen los incentivos se asocian con una prescripción más apropiada [3]. Si la visita sobrevive sin regalos, es porque aporta algo. Ese algo es lo que vas a construir en el resto de este curso.',
       ],
     },
@@ -129,8 +124,8 @@ export default {
       alt: 'Tabla que resume las revisiones de Spurling 2010, Brax 2017 y Cochrane 2026: número de estudios, alcance y hallazgo principal.',
       columnas: ['Revisión', 'Estudios', 'Hallazgo principal'],
       filas: [
-        ['Spurling, 2010', '58 estudios', 'La mayoría asocia la información de la industria con formular más [1]'],
-        ['Brax, 2017', '19 estudios', '15 con asociación constante y razón de odds combinada de 2,52 [2]'],
+        ['Spurling, 2010', '58 estudios', 'La mayoría asocia la información de la industria con formular más [2]'],
+        ['Brax, 2017', '19 estudios', '15 con asociación constante y razón de odds combinada de 2,52 [1]'],
         ['Cochrane, 2026', '93 estudios', 'Las interacciones promocionales probablemente se asocian con resultados dañinos [3]'],
       ],
       fuente: 'Spurling y otros, 2010; Brax y otros, 2017; Mintzes y otros, 2026.',
@@ -144,7 +139,7 @@ export default {
         { etiqueta: 'Sin asociación', valor: 13, rotulo: '13', tono: 'normal' },
       ],
       nota: 'Ningún estudio de este grupo encontró que la información de la industria redujera la frecuencia de prescripción.',
-      fuente: 'Spurling y otros, 2010 [1].',
+      fuente: 'Spurling y otros, 2010 [2].',
     },
     {
       tipo: 'flujo', despuesDe: 3, titulo: 'Cómo leer un diagrama de bosque en tres preguntas',
@@ -160,15 +155,15 @@ export default {
         {
           pregunta: '¿Dónde queda el rombo del total?',
           respuestas: [
-            { cuando: 'Todo a un lado del 1', hacer: 'El resultado combinado es significativo, como el 2,52 de Brax [2].', tono: 'bien', sigue: true },
+            { cuando: 'Todo a un lado del 1', hacer: 'El resultado combinado es significativo, como el 2,52 de Brax [1].', tono: 'bien', sigue: true },
             { cuando: 'Toca el 1', hacer: 'El conjunto no demuestra una diferencia.', tono: 'alerta', sigue: true },
           ],
         },
         {
           pregunta: '¿Cuánta heterogeneidad hay?',
           respuestas: [
-            { cuando: 'Alta, como el 64 % del total de Brax', hacer: 'Los estudios difieren entre sí: lee el resultado con más cautela [2].', tono: 'alerta' },
-            { cuando: 'Baja, como el 0 % del subgrupo de visita', hacer: 'Los estudios coinciden y el resultado combinado es más fiable [2].', tono: 'bien' },
+            { cuando: 'Alta, como el 64 % del total de Brax', hacer: 'Los estudios difieren entre sí: lee el resultado con más cautela [1].', tono: 'alerta' },
+            { cuando: 'Baja, como el 0 % del subgrupo de visita', hacer: 'Los estudios coinciden y el resultado combinado es más fiable [1].', tono: 'bien' },
           ],
         },
       ],
@@ -216,9 +211,9 @@ export default {
     titulo: 'Guzmán lee el metaanálisis de Brax',
     enunciado: 'Guzmán quiere entender la evidencia antes de su próxima visita. Abre el diagrama de bosque de Brax y lo lee paso a paso.',
     pasos: [
-      { titulo: 'Ubicar la línea de 1', accion: 'Busca la línea vertical donde la razón de odds vale 1.', porque: 'Los resultados a la derecha indican más prescripción en los expuestos [2].' },
-      { titulo: 'Leer el subgrupo de visita', accion: 'Encuentra la estimación de 2,57 con intervalo entre 1,91 y 3,45.', porque: 'El intervalo no cruza el 1, así que la asociación es significativa [2].' },
-      { titulo: 'Revisar la heterogeneidad', accion: 'Nota que el total tiene una heterogeneidad del 64 %.', porque: 'Los estudios difieren, por eso la calidad se bajó a moderada [2].' },
+      { titulo: 'Ubicar la línea de 1', accion: 'Busca la línea vertical donde la razón de odds vale 1.', porque: 'Los resultados a la derecha indican más prescripción en los expuestos [1].' },
+      { titulo: 'Leer el subgrupo de visita', accion: 'Encuentra la estimación de 2,57 con intervalo entre 1,91 y 3,45.', porque: 'El intervalo no cruza el 1, así que la asociación es significativa [1].' },
+      { titulo: 'Revisar la heterogeneidad', accion: 'Nota que el total tiene una heterogeneidad del 64 %.', porque: 'Los estudios difieren, por eso la calidad se bajó a moderada [1].' },
       { titulo: 'Preguntar por el diseño', accion: 'Busca un estudio con grupo control y medición antes y después.', porque: 'El estudio de Larkin usó diferencias en diferencias y encontró menos prescripción tras restringir la visita [7].' },
     ],
     conclusion: 'Guzmán concluye que su influencia es real, aunque la internista no la perciba. Decide que su ventaja tiene que ser la calidad de lo que lleva.',
@@ -257,7 +252,7 @@ export default {
   errores: [
     { error: 'Decir que la visita no influye porque los médicos no lo perciben.', correccion: 'La mayoría no se siente influida, pero la evidencia muestra el punto ciego [5].' },
     { error: 'Concluir causa a partir de comparar médicos más y menos visitados.', correccion: 'Es una asociación expuesta a confusión y a causalidad inversa [3,6].' },
-    { error: 'Leer un intervalo que cruza el 1 como un efecto grande.', correccion: 'Si cruza el 1, el resultado no es concluyente [2].' },
+    { error: 'Leer un intervalo que cruza el 1 como un efecto grande.', correccion: 'Si cruza el 1, el resultado no es concluyente [1].' },
     { error: 'Pensar que los regalos pequeños no cuentan.', correccion: 'Los incentivos de bajo valor también activan la reciprocidad [4].' },
   ],
   comprueba: [
@@ -270,10 +265,10 @@ export default {
   ],
   resumen: [
     'Tres grandes revisiones asocian la promoción de la industria con formular más, y a veces peor o más caro [1,2,3].',
-    'El metaanálisis de Brax da una razón de odds de 2,52, con evidencia de calidad moderada [2].',
+    'El metaanálisis de Brax da una razón de odds de 2,52, con evidencia de calidad moderada [1].',
     'La evidencia es casi toda observacional, pero la dosis y respuesta y los mejores diseños la refuerzan [3,7].',
     'La visita actúa en la primera receta y por reciprocidad, y casi nadie se siente influido [4,5].',
   ],
-  referencias: [SPURLING, BRAX, MINTZES, RB, FICKWEILER, LEE, LARKIN],
+  referencias: [BRAX, SPURLING, MINTZES, RB, FICKWEILER, LEE, LARKIN],
   keywords: ['influencia de la visita médica', 'prescripción', 'metaanálisis', 'diagrama de bosque', 'razón de odds', 'reciprocidad', 'conflicto de interés'],
 };

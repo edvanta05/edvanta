@@ -26,12 +26,7 @@ export default {
   },
   ilustraciones: [
     {
-      tipo: 'foto', despuesDe: 0, src: '/img/fotos/contigo-madre-e-hija-con-tableta.webp', ancho: 1440, alto: 811,
-      alt: 'Una mujer mayor y su hija miran juntas una tableta en la mesa de un comedor, junto a un pastillero semanal y una libreta.',
-      pie: 'Muchas decisiones de salud empiezan en una pantalla, en familia y antes de la consulta.',
-    },
-    {
-      tipo: 'revista', despuesDe: 1, src: '/img/clases/fuentes-digitales-de-informacion-de-salud-de-pacientes.webp', ancho: 669, alto: 268,
+      tipo: 'revista', despuesDe: 0, src: '/img/clases/fuentes-digitales-de-informacion-de-salud-de-pacientes.webp', ancho: 669, alto: 268,
       credito: { fuente: 'de Arruda RM, Ayoub IA, Nunes R, et al. Cad Saude Publica. 2025;41(7):e00153623, figura 1', url: 'https://doi.org/10.1590/0102-311XEN153623', licencia: 'CC BY 4.0' },
       alt: 'Gráfico de barras con las fuentes digitales que usan los pacientes. Google supera el 90 %, las redes sociales rondan el 64 %, WhatsApp el 27 %, foros y blogs el 23 % y otras el 11 %.',
       pie: 'En un hospital de São Paulo, casi todos los pacientes que buscaban información de salud usaban Google. Dos de cada tres usaban también redes sociales [1].',

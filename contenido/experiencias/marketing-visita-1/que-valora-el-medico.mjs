@@ -25,12 +25,7 @@ export default {
   },
   ilustraciones: [
     {
-      tipo: 'foto', despuesDe: 0, src: '/img/recursos/empleo.webp', ancho: 1920, alto: 815,
-      alt: 'Una profesional sentada junto a un escritorio con un computador portátil sostiene una carpeta de cuero.',
-      pie: 'Una buena visita se gana antes de entrar al consultorio: en la preparación de lo que el médico necesita saber.',
-    },
-    {
-      tipo: 'revista', despuesDe: 2, src: '/img/clases/influencia-percibida-de-la-mezcla-de-mercadeo.webp', ancho: 709, alto: 442,
+      tipo: 'revista', despuesDe: 0, src: '/img/clases/influencia-percibida-de-la-mezcla-de-mercadeo.webp', ancho: 709, alto: 442,
       credito: { fuente: 'Hailu AD, Workneh BD, Kahissay MH. BMC Public Health. 2021;21:65, figura 1', url: 'https://doi.org/10.1186/s12889-020-10063-2', licencia: 'CC BY 4.0' },
       alt: 'Gráfico de barras con cuatro pares de barras: promoción, producto, distribución y precio. En todos, la barra de médicos influidos supera a la de no influidos.',
       pie: 'En Dessie, Etiopía, el 61 % de los médicos dijo que la promoción influía en su prescripción. El precio, el producto y la disponibilidad también pesaron en más de la mitad [1].',

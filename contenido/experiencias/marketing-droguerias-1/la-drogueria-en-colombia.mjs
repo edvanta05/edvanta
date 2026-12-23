@@ -11,7 +11,7 @@
  *
  * Gómez y su droguería son ficticios.
  */
-import { DEC2200SF, RES1896, OMSAUTO, VACCA, AZIZ, HINDI } from './fuentes.mjs';
+import { HINDI, DEC2200SF, RES1896, OMSAUTO, VACCA, AZIZ } from './fuentes.mjs';
 
 export default {
   titulo: 'Introducción al curso: la droguería, el consejo y la venta en Colombia',
@@ -27,21 +27,16 @@ export default {
   },
   ilustraciones: [
     {
-      tipo: 'foto', despuesDe: 0, src: '/img/fotos/taller-educativo-con-pacientes.webp', ancho: 1440, alto: 811,
-      alt: 'Una farmacéutica con bata explica un pastillero a un grupo de adultos mayores sentados alrededor de una mesa.',
-      pie: 'Promover estilos de vida saludables y el uso adecuado de los medicamentos es uno de los objetivos que la norma le asigna al servicio farmacéutico [1].',
+      tipo: 'revista', despuesDe: 0, src: '/img/clases/como-ven-pacientes-y-publico-la-farmacia-comunitaria.webp', ancho: 709, alto: 301,
+      credito: { fuente: 'Hindi AMK, Schafheutle EI, Jacobs S. Health Expect. 2017;21(2):409–28, figura 2', url: 'https://doi.org/10.1111/hex.12639', licencia: 'CC BY 4.0' },
+      alt: 'Mapa de temas con dos ejes: lo que el público sabe de la farmacia, con la percepción del farmacéutico y la supremacía del médico, y sus actitudes hacia los servicios, con facilitadores y barreras.',
+      pie: 'Lo que pacientes y público del Reino Unido piensan de la farmacia comunitaria se agrupó en dos grandes temas: lo que saben de ella y su actitud hacia sus servicios [1].',
     },
     {
       tipo: 'revista', despuesDe: 5, src: '/img/clases/medicamentos-vendidos-sin-formula-en-farmacias-de-punjab.webp', ancho: 684, alto: 384,
       credito: { fuente: 'Aziz MM, Masood I, Yousaf M, et al. PLoS One. 2018;13(3):e0194240, figura 2', url: 'https://doi.org/10.1371/journal.pone.0194240', licencia: 'CC BY 4.0' },
       alt: 'Gráfico circular de los medicamentos vendidos sin fórmula en farmacias de Punjab. Analgésicos 39,3 %, antibióticos 15,2 %, antiinflamatorios 10,9 % y antidiarreicos 9,2 % son las porciones más grandes.',
-      pie: 'Medicamentos comprados sin fórmula para automedicarse en farmacias de Punjab, Pakistán. El 15,2 % de lo vendido eran antibióticos [5].',
-    },
-    {
-      tipo: 'revista', despuesDe: 6, src: '/img/clases/como-ven-pacientes-y-publico-la-farmacia-comunitaria.webp', ancho: 709, alto: 301,
-      credito: { fuente: 'Hindi AMK, Schafheutle EI, Jacobs S. Health Expect. 2017;21(2):409–28, figura 2', url: 'https://doi.org/10.1111/hex.12639', licencia: 'CC BY 4.0' },
-      alt: 'Mapa de temas con dos ejes: lo que el público sabe de la farmacia, con la percepción del farmacéutico y la supremacía del médico, y sus actitudes hacia los servicios, con facilitadores y barreras.',
-      pie: 'Lo que pacientes y público del Reino Unido piensan de la farmacia comunitaria se agrupó en dos grandes temas: lo que saben de ella y su actitud hacia sus servicios [6].',
+      pie: 'Medicamentos comprados sin fórmula para automedicarse en farmacias de Punjab, Pakistán. El 15,2 % de lo vendido eran antibióticos [6].',
     },
   ],
   activacion: [
@@ -55,10 +50,10 @@ export default {
     'Proponer prácticas comerciales que respeten el papel sanitario de la droguería.',
   ],
   conceptos: [
-    { icono: 'Building2', termino: 'Establecimiento farmacéutico minorista', definicion: 'Categoría que la norma colombiana reserva para las farmacias-droguerías y las droguerías [1].' },
-    { icono: 'ShieldCheck', termino: 'Servicio farmacéutico', definicion: 'Servicio de atención en salud responsable de las actividades técnicas, científicas y administrativas relacionadas con medicamentos y dispositivos médicos [1].' },
-    { icono: 'Hand', termino: 'Dispensación', definicion: 'Entrega de medicamentos a un paciente junto con la información sobre su uso adecuado [1].' },
-    { icono: 'Tag', termino: 'Venta bajo fórmula médica', definicion: 'Leyenda de la etiqueta que obliga al dispensador a exigir la prescripción [1].' },
+    { icono: 'Building2', termino: 'Establecimiento farmacéutico minorista', definicion: 'Categoría que la norma colombiana reserva para las farmacias-droguerías y las droguerías [2].' },
+    { icono: 'ShieldCheck', termino: 'Servicio farmacéutico', definicion: 'Servicio de atención en salud responsable de las actividades técnicas, científicas y administrativas relacionadas con medicamentos y dispositivos médicos [2].' },
+    { icono: 'Hand', termino: 'Dispensación', definicion: 'Entrega de medicamentos a un paciente junto con la información sobre su uso adecuado [2].' },
+    { icono: 'Tag', termino: 'Venta bajo fórmula médica', definicion: 'Leyenda de la etiqueta que obliga al dispensador a exigir la prescripción [2].' },
   ],
   mapa: {
     centro: 'La droguería en Colombia',
@@ -74,53 +69,53 @@ export default {
     {
       titulo: 'La droguería es un establecimiento de salud',
       parrafos: [
-        'Para la norma colombiana, el servicio farmacéutico es un servicio de atención en salud [1]. Se ocupa de los medicamentos y los dispositivos médicos que se usan para promover la salud, prevenir, diagnosticar, tratar y rehabilitar [1].',
-        'Cuando ese servicio se presta a través de un establecimiento farmacéutico, se llama independiente [1]. Las farmacias-droguerías y las droguerías son los establecimientos minoristas [1]. Los laboratorios, las agencias de especialidades farmacéuticas y los depósitos de drogas son los mayoristas [1].',
-        'La norma también fija objetivos. El servicio debe promover estilos de vida saludables y prevenir los riesgos del uso inadecuado de medicamentos [1]. Debe suministrar los medicamentos e informar a los pacientes sobre su uso adecuado [1]. Vender es parte del trabajo, pero no es el único objetivo que la ley le asigna.',
+        'Para la norma colombiana, el servicio farmacéutico es un servicio de atención en salud [2]. Se ocupa de los medicamentos y los dispositivos médicos que se usan para promover la salud, prevenir, diagnosticar, tratar y rehabilitar [2].',
+        'Cuando ese servicio se presta a través de un establecimiento farmacéutico, se llama independiente [2]. Las farmacias-droguerías y las droguerías son los establecimientos minoristas [2]. Los laboratorios, las agencias de especialidades farmacéuticas y los depósitos de drogas son los mayoristas [2].',
+        'La norma también fija objetivos. El servicio debe promover estilos de vida saludables y prevenir los riesgos del uso inadecuado de medicamentos [2]. Debe suministrar los medicamentos e informar a los pacientes sobre su uso adecuado [2]. Vender es parte del trabajo, pero no es el único objetivo que la ley le asigna.',
       ],
     },
     {
       titulo: 'Quién dirige y qué procesos hace',
       parrafos: [
-        'La droguería hace dos procesos: recepción y almacenamiento, y dispensación [1]. Su dirección puede estar a cargo de un químico farmacéutico, un tecnólogo en regencia de farmacia, un director de droguería, un farmacéutico licenciado o un expendedor de drogas [1].',
-        'La farmacia-droguería suma un tercer proceso: las preparaciones magistrales [1]. Por eso su dirección técnica está a cargo del químico farmacéutico. El tecnólogo en regencia puede dirigirla cuando solo se preparan productos no estériles de uso tópico, como cremas o pomadas [1].',
-        'La formación de quien dirige cambia lo que puede decir. Si la dirección de la droguería no está a cargo de un químico farmacéutico ni de un tecnólogo en regencia, la información al paciente se limita a cinco temas [1]. Son el almacenamiento, la reconstitución de medicamentos orales, la medición de la dosis, los cuidados al administrarlos y la importancia de la adherencia [1].',
-        'Hay un servicio más que la norma reserva al químico farmacéutico: la atención farmacéutica. Es el seguimiento del tratamiento de un paciente para ayudar al médico a lograr los resultados esperados [1]. Exige contacto directo con el paciente, una entrevista y un perfil farmacoterapéutico [1]. Una droguería que la ofrece tiene algo que vender distinto de un producto.',
+        'La droguería hace dos procesos: recepción y almacenamiento, y dispensación [2]. Su dirección puede estar a cargo de un químico farmacéutico, un tecnólogo en regencia de farmacia, un director de droguería, un farmacéutico licenciado o un expendedor de drogas [2].',
+        'La farmacia-droguería suma un tercer proceso: las preparaciones magistrales [2]. Por eso su dirección técnica está a cargo del químico farmacéutico. El tecnólogo en regencia puede dirigirla cuando solo se preparan productos no estériles de uso tópico, como cremas o pomadas [2].',
+        'La formación de quien dirige cambia lo que puede decir. Si la dirección de la droguería no está a cargo de un químico farmacéutico ni de un tecnólogo en regencia, la información al paciente se limita a cinco temas [2]. Son el almacenamiento, la reconstitución de medicamentos orales, la medición de la dosis, los cuidados al administrarlos y la importancia de la adherencia [2].',
+        'Hay un servicio más que la norma reserva al químico farmacéutico: la atención farmacéutica. Es el seguimiento del tratamiento de un paciente para ayudar al médico a lograr los resultados esperados [2]. Exige contacto directo con el paciente, una entrevista y un perfil farmacoterapéutico [2]. Una droguería que la ofrece tiene algo que vender distinto de un producto.',
       ],
     },
     {
       titulo: 'Lo que la ley le pide al dispensador',
       parrafos: [
-        'Dispensar no es solo entregar. La norma define la dispensación como la entrega de medicamentos y la información sobre su uso adecuado [1].',
-        'El dispensador debe exigir la prescripción cuando la etiqueta dice «Venta bajo fórmula médica» [1]. Debe verificar que lo que entrega corresponda a lo prescrito y, si ve posibles errores en la fórmula, no dispensar y consultar al prescriptor [1].',
-        'También debe informar lo indispensable para que el medicamento funcione. Eso incluye cómo almacenarlo, cómo medir la dosis, las interacciones, los efectos adversos, las contraindicaciones y la importancia de la adherencia [1]. Y debe dar pautas sobre el uso adecuado de los medicamentos de venta libre [1].',
-        'Por último, debe recibir la capacitación que ofrecen las entidades oficiales y otros actores del sector, y formarse de manera continua para aumentar sus competencias [1]. Para el dueño de una droguería, formar al equipo no es un gasto opcional. Es una obligación de quien dispensa y es la base del consejo que el público valora.',
+        'Dispensar no es solo entregar. La norma define la dispensación como la entrega de medicamentos y la información sobre su uso adecuado [2].',
+        'El dispensador debe exigir la prescripción cuando la etiqueta dice «Venta bajo fórmula médica» [2]. Debe verificar que lo que entrega corresponda a lo prescrito y, si ve posibles errores en la fórmula, no dispensar y consultar al prescriptor [2].',
+        'También debe informar lo indispensable para que el medicamento funcione. Eso incluye cómo almacenarlo, cómo medir la dosis, las interacciones, los efectos adversos, las contraindicaciones y la importancia de la adherencia [2]. Y debe dar pautas sobre el uso adecuado de los medicamentos de venta libre [2].',
+        'Por último, debe recibir la capacitación que ofrecen las entidades oficiales y otros actores del sector, y formarse de manera continua para aumentar sus competencias [2]. Para el dueño de una droguería, formar al equipo no es un gasto opcional. Es una obligación de quien dispensa y es la base del consejo que el público valora.',
       ],
     },
     {
       titulo: 'Lo que la ley le prohíbe',
       parrafos: [
-        'La lista de prohibiciones es corta y decisiva para el marketing. El dispensador no puede recomendar a los usuarios la utilización de medicamentos [1]. Tampoco puede tener muestras médicas [1].',
-        'No puede inducir al paciente a comprar un medicamento que reemplace o sustituya al prescrito o al solicitado [1]. Y no puede cambiar el principio activo, la concentración, la forma farmacéutica, la frecuencia ni la dosis prescrita [1]. Tampoco puede adulterar la fórmula, dispensar medicamentos alterados o fraudulentos ni violar la reserva que le impone su función [1].',
-        'La norma de publicidad agrega un límite. Las promociones de productos de venta libre no pueden consistir en incentivos en dinero o en especie para el consumidor ni para el personal que vende el producto [2]. La bonificación por caja que le ofrecieron a Gómez cae justo ahí.',
+        'La lista de prohibiciones es corta y decisiva para el marketing. El dispensador no puede recomendar a los usuarios la utilización de medicamentos [2]. Tampoco puede tener muestras médicas [2].',
+        'No puede inducir al paciente a comprar un medicamento que reemplace o sustituya al prescrito o al solicitado [2]. Y no puede cambiar el principio activo, la concentración, la forma farmacéutica, la frecuencia ni la dosis prescrita [2]. Tampoco puede adulterar la fórmula, dispensar medicamentos alterados o fraudulentos ni violar la reserva que le impone su función [2].',
+        'La norma de publicidad agrega un límite. Las promociones de productos de venta libre no pueden consistir en incentivos en dinero o en especie para el consumidor ni para el personal que vende el producto [3]. La bonificación por caja que le ofrecieron a Gómez cae justo ahí.',
       ],
     },
     {
       titulo: 'Vender y aconsejar: la tensión de fondo',
       parrafos: [
-        'La Organización Mundial de la Salud lo dijo sin rodeos en 1998. Los farmacéuticos sobreviven comercialmente gracias a la venta de productos, pero esa venta nunca debería ser su foco principal [3]. La selección del producto debe responder a la necesidad del paciente y, cuando haga falta, hay que remitirlo al médico [3].',
-        'El mismo documento describe lo que se espera de quien atiende. Debe iniciar el diálogo con el paciente para conocer qué medicamentos usa y hacerle las preguntas clave [3]. Debe dar información objetiva, ayudarle a automedicarse de forma responsable o remitirlo, y guardar la confidencialidad [3]. También debe comprar a proveedores confiables, almacenar bien los productos y supervisar al personal no farmacéutico [3].',
-        'En la práctica, la tensión se nota. En Bogotá, un estudio con compradores simulados visitó 263 droguerías. El 80,3 % no cumplió la norma que prohíbe vender antibióticos sin fórmula [4]. Solo el 20,1 % preguntó la edad o los síntomas, y lo hizo para ofrecer otros medicamentos o cambiar el antibiótico [4]. Nadie preguntó por alergias a antibióticos [4]. El incumplimiento fue mayor en las zonas con más necesidades básicas insatisfechas [4]. Cuando había intención de vender, lo más ofrecido fue el genérico, y algunos dispensadores hicieron recomendaciones inadecuadas [4]. Cinco años después de expedida la norma, el cumplimiento seguía siendo mínimo [4].',
-        'El fenómeno no es solo colombiano. En Punjab, Pakistán, un estudio observó las ventas de 272 farmacias seleccionadas al azar, y participó el 65,3 % [5]. Cada farmacia vendía en promedio 7,9 medicamentos al día sin fórmula [5]. Los analgésicos y antipiréticos fueron el 39,4 % y los antibióticos, el 15,2 % [5]. Casi la mitad de los compradores pensaba que su enfermedad era demasiado leve para ir al médico, y su fuente de información más común era la publicidad [5].',
+        'La Organización Mundial de la Salud lo dijo sin rodeos en 1998. Los farmacéuticos sobreviven comercialmente gracias a la venta de productos, pero esa venta nunca debería ser su foco principal [4]. La selección del producto debe responder a la necesidad del paciente y, cuando haga falta, hay que remitirlo al médico [4].',
+        'El mismo documento describe lo que se espera de quien atiende. Debe iniciar el diálogo con el paciente para conocer qué medicamentos usa y hacerle las preguntas clave [4]. Debe dar información objetiva, ayudarle a automedicarse de forma responsable o remitirlo, y guardar la confidencialidad [4]. También debe comprar a proveedores confiables, almacenar bien los productos y supervisar al personal no farmacéutico [4].',
+        'En la práctica, la tensión se nota. En Bogotá, un estudio con compradores simulados visitó 263 droguerías. El 80,3 % no cumplió la norma que prohíbe vender antibióticos sin fórmula [5]. Solo el 20,1 % preguntó la edad o los síntomas, y lo hizo para ofrecer otros medicamentos o cambiar el antibiótico [5]. Nadie preguntó por alergias a antibióticos [5]. El incumplimiento fue mayor en las zonas con más necesidades básicas insatisfechas [5]. Cuando había intención de vender, lo más ofrecido fue el genérico, y algunos dispensadores hicieron recomendaciones inadecuadas [5]. Cinco años después de expedida la norma, el cumplimiento seguía siendo mínimo [5].',
+        'El fenómeno no es solo colombiano. En Punjab, Pakistán, un estudio observó las ventas de 272 farmacias seleccionadas al azar, y participó el 65,3 % [6]. Cada farmacia vendía en promedio 7,9 medicamentos al día sin fórmula [6]. Los analgésicos y antipiréticos fueron el 39,4 % y los antibióticos, el 15,2 % [6]. Casi la mitad de los compradores pensaba que su enfermedad era demasiado leve para ir al médico, y su fuente de información más común era la publicidad [6].',
       ],
     },
     {
       titulo: 'Cómo ve el público a la farmacia',
       parrafos: [
-        'Una revisión sistemática reunió 34 estudios del Reino Unido sobre lo que piensan pacientes y público de la farmacia comunitaria [6]. La farmacia aparecía sobre todo como el lugar donde se entregan y se compran medicamentos [6]. Muchos desconocían los servicios que ofrecía. En una encuesta, solo el 18,2 % conocía la revisión de medicamentos con el farmacéutico y el 8,6 %, el servicio para medicamentos nuevos [6].',
-        'La comparación con el médico también pesaba. En la mayoría de las encuestas, el público prefería al médico sin importar el servicio [6]. Pero en una de ellas, el 69 % prefería al farmacéutico para recibir consejo sobre medicamentos, frente al 25 % que prefería al médico [6]. El terreno donde el público reconoce a la farmacia es el consejo sobre el uso de los medicamentos.',
-        'En uno de esos estudios, el 48,3 % dijo que su principal motivo para ir era reclamar medicamentos formulados. El 22 % iba a comprar medicamentos y el 17,7 %, otros productos [6]. Solo el 1 % eligió la confianza en el farmacéutico como motivo [6].',
-        'Tres estudios mostraron desconfianza hacia los vínculos comerciales y los motivos financieros del farmacéutico [6]. Y el ambiente de tienda no se consideraba ideal para una consulta privada de salud [6]. Esa es la oportunidad del curso: una droguería que aconseja bien se diferencia de la que solo vende.',
+        'Una revisión sistemática reunió 34 estudios del Reino Unido sobre lo que piensan pacientes y público de la farmacia comunitaria [1]. La farmacia aparecía sobre todo como el lugar donde se entregan y se compran medicamentos [1]. Muchos desconocían los servicios que ofrecía. En una encuesta, solo el 18,2 % conocía la revisión de medicamentos con el farmacéutico y el 8,6 %, el servicio para medicamentos nuevos [1].',
+        'La comparación con el médico también pesaba. En la mayoría de las encuestas, el público prefería al médico sin importar el servicio [1]. Pero en una de ellas, el 69 % prefería al farmacéutico para recibir consejo sobre medicamentos, frente al 25 % que prefería al médico [1]. El terreno donde el público reconoce a la farmacia es el consejo sobre el uso de los medicamentos.',
+        'En uno de esos estudios, el 48,3 % dijo que su principal motivo para ir era reclamar medicamentos formulados. El 22 % iba a comprar medicamentos y el 17,7 %, otros productos [1]. Solo el 1 % eligió la confianza en el farmacéutico como motivo [1].',
+        'Tres estudios mostraron desconfianza hacia los vínculos comerciales y los motivos financieros del farmacéutico [1]. Y el ambiente de tienda no se consideraba ideal para una consulta privada de salud [1]. Esa es la oportunidad del curso: una droguería que aconseja bien se diferencia de la que solo vende.',
       ],
     },
   ],
@@ -134,16 +129,16 @@ export default {
         ['Procesos', 'Recepción y almacenamiento, dispensación y preparaciones magistrales', 'Recepción y almacenamiento, y dispensación'],
         ['Información al paciente', 'Completa, a cargo de profesionales', 'Limitada a cinco temas si quien dirige no es químico farmacéutico ni tecnólogo en regencia'],
       ],
-      fuente: 'Decreto 2200 de 2005, artículos 3 y 11 [1].',
+      fuente: 'Decreto 2200 de 2005, artículos 3 y 11 [2].',
     },
     {
       tipo: 'esquema', despuesDe: 4, titulo: 'Los dos papeles de la droguería',
       alt: 'Esquema con cuatro bloques: establecimiento de salud, negocio, la tensión entre ambos y el límite que fija la ley.',
       nodos: [
-        { icono: 'ShieldCheck', titulo: 'Establecimiento de salud', efecto: 'Dispensa e informa', texto: 'Entrega con información sobre el uso adecuado [1].', tono: 'bien' },
-        { icono: 'Percent', titulo: 'Negocio', efecto: 'Necesita vender', texto: 'Vive de la venta de productos [3].', tono: 'normal' },
-        { icono: 'AlertTriangle', titulo: 'Tensión', efecto: 'Vender más o aconsejar mejor', texto: 'Aparece cuando la venta se vuelve el foco [3].', tono: 'alerta' },
-        { icono: 'Gavel', titulo: 'Límite legal', efecto: 'Prohibiciones claras', texto: 'No recomendar, no inducir sustituciones, sin incentivos [1,2].', tono: 'alto' },
+        { icono: 'ShieldCheck', titulo: 'Establecimiento de salud', efecto: 'Dispensa e informa', texto: 'Entrega con información sobre el uso adecuado [2].', tono: 'bien' },
+        { icono: 'Percent', titulo: 'Negocio', efecto: 'Necesita vender', texto: 'Vive de la venta de productos [4].', tono: 'normal' },
+        { icono: 'AlertTriangle', titulo: 'Tensión', efecto: 'Vender más o aconsejar mejor', texto: 'Aparece cuando la venta se vuelve el foco [4].', tono: 'alerta' },
+        { icono: 'Gavel', titulo: 'Límite legal', efecto: 'Prohibiciones claras', texto: 'No recomendar, no inducir sustituciones, sin incentivos [2,3].', tono: 'alto' },
       ],
       resultado: 'La droguería que crece de forma sostenible es la que vende lo que la persona necesita.',
     },
@@ -162,7 +157,7 @@ export default {
         { etiqueta: 'Comprar otros productos', valor: 17.7, rotulo: '17,7 %', tono: 'normal' },
       ],
       nota: 'Datos de uno de los estudios incluidos en la revisión. Solo el 1 % eligió la confianza en el farmacéutico como motivo.',
-      fuente: 'Hindi y otros, 2018 [6].',
+      fuente: 'Hindi y otros, 2018 [1].',
     },
   ],
   pausas: [
@@ -202,10 +197,10 @@ export default {
     titulo: 'Gómez resuelve su primera semana',
     enunciado: 'Gómez revisa los tres casos con la norma en la mano y decide cómo actuar en cada uno.',
     pasos: [
-      { titulo: 'La amoxicilina sin fórmula', accion: 'No la vende. Le explica al cliente que es un medicamento de venta bajo fórmula médica y le sugiere consultar.', porque: 'El dispensador debe exigir la prescripción cuando la etiqueta lo indica [1].' },
-      { titulo: 'La bonificación por caja', accion: 'La rechaza y le pide al visitador solo información técnica del producto.', porque: 'La norma prohíbe incentivos en dinero o en especie al personal que vende productos de venta libre [2].' },
-      { titulo: 'El dolor de rodilla', accion: 'No recomienda un medicamento. Pregunta desde cuándo duele, si hubo golpe y qué toma el esposo, y le sugiere una valoración médica.', porque: 'El dispensador no puede recomendar el uso de medicamentos, y la OMS pide remitir al médico cuando haga falta [1,3].' },
-      { titulo: 'Lo que sí puede ofrecer', accion: 'Ofrece información de uso adecuado de los productos de venta libre que el cliente ya eligió.', porque: 'Dar pautas sobre el uso adecuado de la venta libre es una obligación del dispensador [1].' },
+      { titulo: 'La amoxicilina sin fórmula', accion: 'No la vende. Le explica al cliente que es un medicamento de venta bajo fórmula médica y le sugiere consultar.', porque: 'El dispensador debe exigir la prescripción cuando la etiqueta lo indica [2].' },
+      { titulo: 'La bonificación por caja', accion: 'La rechaza y le pide al visitador solo información técnica del producto.', porque: 'La norma prohíbe incentivos en dinero o en especie al personal que vende productos de venta libre [3].' },
+      { titulo: 'El dolor de rodilla', accion: 'No recomienda un medicamento. Pregunta desde cuándo duele, si hubo golpe y qué toma el esposo, y le sugiere una valoración médica.', porque: 'El dispensador no puede recomendar el uso de medicamentos, y la OMS pide remitir al médico cuando haga falta [2,4].' },
+      { titulo: 'Lo que sí puede ofrecer', accion: 'Ofrece información de uso adecuado de los productos de venta libre que el cliente ya eligió.', porque: 'Dar pautas sobre el uso adecuado de la venta libre es una obligación del dispensador [2].' },
     ],
     conclusion: 'Gómez vende menos esa semana, pero construye la confianza que la mayoría del público no siente hacia las farmacias.',
   },
@@ -224,9 +219,9 @@ export default {
       'Repasa la lista de prohibiciones del dispensador.',
     ],
     solucion: [
-      'La capacitación, porque ayuda a cumplir la obligación de dar pautas sobre el uso adecuado de la venta libre [1].',
-      'Porque la norma prohíbe incentivos en dinero o en especie para el personal que vende productos de venta libre [2].',
-      'El decreto del servicio farmacéutico, que prohíbe al dispensador tener muestras médicas [1].',
+      'La capacitación, porque ayuda a cumplir la obligación de dar pautas sobre el uso adecuado de la venta libre [2].',
+      'Porque la norma prohíbe incentivos en dinero o en especie para el personal que vende productos de venta libre [3].',
+      'El decreto del servicio farmacéutico, que prohíbe al dispensador tener muestras médicas [2].',
     ],
   },
   caso: {
@@ -241,10 +236,10 @@ export default {
     ],
   },
   errores: [
-    { error: 'Pensar que la droguería es solo un comercio.', correccion: 'La norma la trata como un establecimiento que presta un servicio de atención en salud [1].' },
-    { error: 'Creer que recomendar productos es parte normal de la atención.', correccion: 'El dispensador no puede recomendar el uso de medicamentos; sí debe dar pautas de uso adecuado [1].' },
-    { error: 'Aceptar bonificaciones por unidad vendida.', correccion: 'La norma prohíbe incentivos en dinero o en especie al personal que vende productos de venta libre [2].' },
-    { error: 'Vender un antibiótico sin fórmula para no perder al cliente.', correccion: 'Es una práctica frecuente, pero la norma obliga a exigir la prescripción [1,4].' },
+    { error: 'Pensar que la droguería es solo un comercio.', correccion: 'La norma la trata como un establecimiento que presta un servicio de atención en salud [2].' },
+    { error: 'Creer que recomendar productos es parte normal de la atención.', correccion: 'El dispensador no puede recomendar el uso de medicamentos; sí debe dar pautas de uso adecuado [2].' },
+    { error: 'Aceptar bonificaciones por unidad vendida.', correccion: 'La norma prohíbe incentivos en dinero o en especie al personal que vende productos de venta libre [3].' },
+    { error: 'Vender un antibiótico sin fórmula para no perder al cliente.', correccion: 'Es una práctica frecuente, pero la norma obliga a exigir la prescripción [2,5].' },
   ],
   comprueba: [
     { objetivo: 1, pregunta: '¿Cuáles son los dos establecimientos farmacéuticos minoristas?', respuesta: 'La farmacia-droguería y la droguería.' },
@@ -255,11 +250,11 @@ export default {
     { objetivo: 3, pregunta: '¿Qué porcentaje del público británico eligió la confianza en el farmacéutico como motivo para ir a la farmacia?', respuesta: 'Solo el 1 %, en uno de los estudios de la revisión.' },
   ],
   resumen: [
-    'La droguería es un establecimiento farmacéutico minorista que presta un servicio de atención en salud [1].',
-    'El dispensador debe exigir la fórmula, informar el uso adecuado y dar pautas en la venta libre; no puede recomendar medicamentos ni inducir sustituciones [1].',
-    'La venta sostiene el negocio, pero no debe ser el foco: la selección del producto responde a la necesidad del paciente [3].',
-    'La venta sin fórmula es frecuente y el público desconfía de los motivos comerciales de la farmacia [4,6].',
+    'La droguería es un establecimiento farmacéutico minorista que presta un servicio de atención en salud [2].',
+    'El dispensador debe exigir la fórmula, informar el uso adecuado y dar pautas en la venta libre; no puede recomendar medicamentos ni inducir sustituciones [2].',
+    'La venta sostiene el negocio, pero no debe ser el foco: la selección del producto responde a la necesidad del paciente [4].',
+    'La venta sin fórmula es frecuente y el público desconfía de los motivos comerciales de la farmacia [1,5].',
   ],
-  referencias: [DEC2200SF, RES1896, OMSAUTO, VACCA, AZIZ, HINDI],
+  referencias: [HINDI, DEC2200SF, RES1896, OMSAUTO, VACCA, AZIZ],
   keywords: ['droguería en Colombia', 'servicio farmacéutico', 'Decreto 2200 de 2005', 'dispensación', 'prohibiciones del dispensador', 'marketing en droguerías'],
 };

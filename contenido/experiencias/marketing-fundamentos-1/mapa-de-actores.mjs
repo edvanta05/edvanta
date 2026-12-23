@@ -27,12 +27,7 @@ export default {
   },
   ilustraciones: [
     {
-      tipo: 'foto', despuesDe: 0, src: '/img/fotos/servicio-farmaceutico-recepcion.webp', ancho: 1200, alto: 800,
-      alt: 'Personal de un servicio farmacéutico revisa medicamentos en una tableta y en un lector de códigos, entre estantes con cajas.',
-      pie: 'Entre la fórmula y el paciente hay un servicio farmacéutico. Ahí se verifica, se entrega y se explica. También ahí se decide, muchas veces, qué marca sale del estante.',
-    },
-    {
-      tipo: 'revista', despuesDe: 2, src: '/img/clases/plan-de-ventas-por-tipo-de-institucion.webp', ancho: 669, alto: 495,
+      tipo: 'revista', despuesDe: 0, src: '/img/clases/plan-de-ventas-por-tipo-de-institucion.webp', ancho: 669, alto: 495,
       credito: { fuente: 'Lee C, Tsui A, Xu S, et al. BMC Public Health. 2024;24:2153, figura 1', url: 'https://doi.org/10.1186/s12889-024-19642-z', licencia: 'CC BY 4.0' },
       alt: 'Diapositiva en inglés de una empresa farmacéutica con dos bloques, práctica comunitaria y centros académicos, cada uno con sus objetivos y estrategias de venta.',
       pie: 'Diapositiva interna de 2014 de una empresa que vendía un aerosol de fentanilo, revelada en un juicio en Estados Unidos. Divide el mercado entre consultorios comunitarios y centros académicos. En los académicos pide identificar «campeones» y a los miembros del comité que decide qué medicamentos entran. Es un mapa de actores usado para mal.',

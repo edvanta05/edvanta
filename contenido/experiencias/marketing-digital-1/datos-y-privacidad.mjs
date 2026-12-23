@@ -10,7 +10,7 @@
  *
  * Rojas y la agencia son ficticias.
  */
-import { LEY1581, ABDELHAMID, TANGARI, GRUNDY, NI } from './fuentes.mjs';
+import { ABDELHAMID, LEY1581, TANGARI, GRUNDY, NI } from './fuentes.mjs';
 
 export default {
   titulo: 'Datos de salud y privacidad: lo que exige la ley colombiana',
@@ -26,15 +26,10 @@ export default {
   },
   ilustraciones: [
     {
-      tipo: 'foto', despuesDe: 0, src: '/img/fotos/presion-arterial-en-casa.webp', ancho: 1440, alto: 811,
-      alt: 'Un hombre mayor se toma la presión arterial en casa con un tensiómetro de brazo mientras una mujer a su lado anota los resultados en una libreta.',
-      pie: 'Una cifra de presión anotada en casa es un dato de salud. Si pasa a una aplicación, la ley la protege como dato sensible.',
-    },
-    {
-      tipo: 'revista', despuesDe: 1, src: '/img/clases/factores-que-influyen-en-compartir-datos-de-salud.webp', ancho: 759, alto: 380,
+      tipo: 'revista', despuesDe: 0, src: '/img/clases/factores-que-influyen-en-compartir-datos-de-salud.webp', ancho: 759, alto: 380,
       credito: { fuente: 'Abdelhamid M, Gaia J, Sanders GL. J Med Internet Res. 2017;19(9):e169, figura 2', url: 'https://doi.org/10.2196/jmir.6877', licencia: 'CC BY 4.0' },
       alt: 'Modelo con cinco factores que apuntan a la intención de compartir información de salud por medios electrónicos. La preocupación por la privacidad tiene un coeficiente negativo de 0,160 y la confianza en los proveedores no es significativa.',
-      pie: 'En una encuesta nacional de Estados Unidos, la preocupación por la privacidad fue el factor que más pesó en la intención de compartir datos de salud. Lo hizo en contra [2].',
+      pie: 'En una encuesta nacional de Estados Unidos, la preocupación por la privacidad fue el factor que más pesó en la intención de compartir datos de salud. Lo hizo en contra [1].',
     },
     {
       tipo: 'revista', despuesDe: 6, src: '/img/clases/derechos-del-titular-en-politicas-de-privacidad-de-apps.webp', ancho: 607, alto: 637,
@@ -54,11 +49,11 @@ export default {
     'Diseñar una autorización y un uso de datos que cumplan la ley.',
   ],
   conceptos: [
-    { icono: 'Database', termino: 'Dato personal', definicion: 'Cualquier información vinculada o que pueda asociarse a una o varias personas naturales determinadas o determinables [1].' },
-    { icono: 'Lock', termino: 'Dato sensible', definicion: 'Dato que afecta la intimidad del titular o cuyo uso indebido puede discriminarlo, como los relativos a la salud, a la vida sexual y los biométricos [1].' },
-    { icono: 'Signature', termino: 'Autorización', definicion: 'Consentimiento previo, expreso e informado del titular para el tratamiento de sus datos personales [1].' },
-    { icono: 'Building2', termino: 'Responsable del tratamiento', definicion: 'Persona natural o jurídica que decide sobre la base de datos o sobre el tratamiento de los datos [1].' },
-    { icono: 'Users', termino: 'Encargado del tratamiento', definicion: 'Persona natural o jurídica que trata datos personales por cuenta del responsable [1].' },
+    { icono: 'Database', termino: 'Dato personal', definicion: 'Cualquier información vinculada o que pueda asociarse a una o varias personas naturales determinadas o determinables [2].' },
+    { icono: 'Lock', termino: 'Dato sensible', definicion: 'Dato que afecta la intimidad del titular o cuyo uso indebido puede discriminarlo, como los relativos a la salud, a la vida sexual y los biométricos [2].' },
+    { icono: 'Signature', termino: 'Autorización', definicion: 'Consentimiento previo, expreso e informado del titular para el tratamiento de sus datos personales [2].' },
+    { icono: 'Building2', termino: 'Responsable del tratamiento', definicion: 'Persona natural o jurídica que decide sobre la base de datos o sobre el tratamiento de los datos [2].' },
+    { icono: 'Users', termino: 'Encargado del tratamiento', definicion: 'Persona natural o jurídica que trata datos personales por cuenta del responsable [2].' },
   ],
   mapa: {
     centro: 'Datos de salud en proyectos digitales',
@@ -74,47 +69,47 @@ export default {
     {
       titulo: 'Por qué la privacidad decide si el paciente comparte',
       parrafos: [
-        'Un estudio con más de 1600 participantes de una encuesta nacional de Estados Unidos analizó qué influye en la intención de compartir información de salud por medios electrónicos [2]. El factor con más peso fue la preocupación por la privacidad, y pesó en contra [2].',
-        'También ayudaron a compartir la activación del paciente, su interés en el tema y la relación con su médico [2]. La conclusión de los autores fue que los pacientes están abiertos a compartir, pero siguen preocupados por su privacidad [2].',
+        'Un estudio con más de 1600 participantes de una encuesta nacional de Estados Unidos analizó qué influye en la intención de compartir información de salud por medios electrónicos [1]. El factor con más peso fue la preocupación por la privacidad, y pesó en contra [1].',
+        'También ayudaron a compartir la activación del paciente, su interés en el tema y la relación con su médico [1]. La conclusión de los autores fue que los pacientes están abiertos a compartir, pero siguen preocupados por su privacidad [1].',
         'Para un programa de apoyo a pacientes, esto no es un asunto legal aparte. Es la condición para que el programa funcione. Si el paciente no confía en lo que harás con sus datos, no los compartirá o los dará incompletos.',
       ],
     },
     {
       titulo: 'Los datos de salud son sensibles',
       parrafos: [
-        'La Ley Estatutaria 1581 de 2012 desarrolla el derecho de toda persona a conocer, actualizar y rectificar la información que se recoja sobre ella [1]. Se aplica a los datos personales registrados en cualquier base de datos que pueda ser tratada por entidades públicas o privadas [1].',
-        'La ley define el tratamiento como cualquier operación sobre datos personales: recolectar, almacenar, usar, circular o suprimir [1]. Una aplicación que registra glucometrías hace tratamiento desde el primer dato.',
-        'Los datos relativos a la salud son datos sensibles [1]. Y su tratamiento está prohibido, salvo excepciones. La principal es que el titular haya dado su autorización explícita [1]. Otras son salvaguardar su interés vital cuando está incapacitado, defender un derecho en un proceso judicial o una finalidad histórica, estadística o científica con supresión de la identidad [1].',
-        'La ley protege además de forma especial a niños, niñas y adolescentes. En el tratamiento de sus datos se asegura el respeto de sus derechos prevalentes [1].',
+        'La Ley Estatutaria 1581 de 2012 desarrolla el derecho de toda persona a conocer, actualizar y rectificar la información que se recoja sobre ella [2]. Se aplica a los datos personales registrados en cualquier base de datos que pueda ser tratada por entidades públicas o privadas [2].',
+        'La ley define el tratamiento como cualquier operación sobre datos personales: recolectar, almacenar, usar, circular o suprimir [2]. Una aplicación que registra glucometrías hace tratamiento desde el primer dato.',
+        'Los datos relativos a la salud son datos sensibles [2]. Y su tratamiento está prohibido, salvo excepciones. La principal es que el titular haya dado su autorización explícita [2]. Otras son salvaguardar su interés vital cuando está incapacitado, defender un derecho en un proceso judicial o una finalidad histórica, estadística o científica con supresión de la identidad [2].',
+        'La ley protege además de forma especial a niños, niñas y adolescentes. En el tratamiento de sus datos se asegura el respeto de sus derechos prevalentes [2].',
       ],
     },
     {
       titulo: 'Los principios que guían cada decisión',
       parrafos: [
-        'La ley fija principios que se aplican juntos. Por el de finalidad, el tratamiento debe tener un propósito legítimo que se informa al titular [1]. Por el de libertad, solo puede hacerse con su consentimiento previo, expreso e informado [1].',
-        'El principio de veracidad prohíbe tratar datos parciales, incompletos o que induzcan a error [1]. El de transparencia garantiza al titular saber en cualquier momento qué datos suyos existen [1].',
-        'El principio de acceso restringido tiene una regla clave para lo digital. Los datos personales no públicos no pueden estar disponibles en internet, salvo que el acceso sea técnicamente controlable y limitado a los titulares o a terceros autorizados [1].',
-        'El de seguridad exige medidas técnicas, humanas y administrativas para evitar adulteración, pérdida o acceso no autorizado [1]. Y el de confidencialidad obliga a guardar reserva, incluso después de terminar la relación con el tratamiento [1].',
+        'La ley fija principios que se aplican juntos. Por el de finalidad, el tratamiento debe tener un propósito legítimo que se informa al titular [2]. Por el de libertad, solo puede hacerse con su consentimiento previo, expreso e informado [2].',
+        'El principio de veracidad prohíbe tratar datos parciales, incompletos o que induzcan a error [2]. El de transparencia garantiza al titular saber en cualquier momento qué datos suyos existen [2].',
+        'El principio de acceso restringido tiene una regla clave para lo digital. Los datos personales no públicos no pueden estar disponibles en internet, salvo que el acceso sea técnicamente controlable y limitado a los titulares o a terceros autorizados [2].',
+        'El de seguridad exige medidas técnicas, humanas y administrativas para evitar adulteración, pérdida o acceso no autorizado [2]. Y el de confidencialidad obliga a guardar reserva, incluso después de terminar la relación con el tratamiento [2].',
       ],
     },
     {
       titulo: 'Autorización, información y deberes del responsable',
       parrafos: [
-        'La autorización debe ser previa e informada y obtenerse por un medio que pueda consultarse después [1]. Una casilla escondida que dice aceptar todo no cumple esa exigencia si la persona no supo para qué daba sus datos.',
-        'Al pedir la autorización, el responsable debe informar de forma clara y expresa cuatro cosas [1]. El tratamiento y su finalidad. Que responder preguntas sobre datos sensibles es facultativo. Los derechos del titular. Y quién es el responsable, con su dirección y teléfono [1]. Además, debe conservar prueba de haberlo hecho [1].',
-        'Hay casos en que no se necesita autorización, como las urgencias médicas o sanitarias o la información que pide una entidad pública en ejercicio de sus funciones [1]. Pero quien accede a los datos sin autorización igual debe cumplir el resto de la ley [1]. Un programa comercial de apoyo a pacientes no encaja en esas excepciones.',
-        'La ley le asigna al responsable una lista de deberes. Debe solicitar y conservar copia de la autorización e informar la finalidad de la recolección [1]. Debe conservar la información con la seguridad necesaria para impedir su pérdida o su uso no autorizado [1].',
-        'Con sus encargados, el responsable debe entregar solo datos cuyo tratamiento esté autorizado y exigirles siempre condiciones de seguridad y privacidad [1]. Si la agencia de Rojas recibe datos, el laboratorio sigue respondiendo por ellos.',
-        'También debe adoptar un manual interno de políticas y procedimientos, en especial para atender consultas y reclamos [1]. Y debe informar a la autoridad de protección de datos cuando se violen los códigos de seguridad y haya riesgos para la información de los titulares [1]. El Registro Nacional de Bases de Datos es el directorio público de las bases que operan en el país. Lo administra la Superintendencia y cualquier ciudadano puede consultarlo [1].',
+        'La autorización debe ser previa e informada y obtenerse por un medio que pueda consultarse después [2]. Una casilla escondida que dice aceptar todo no cumple esa exigencia si la persona no supo para qué daba sus datos.',
+        'Al pedir la autorización, el responsable debe informar de forma clara y expresa cuatro cosas [2]. El tratamiento y su finalidad. Que responder preguntas sobre datos sensibles es facultativo. Los derechos del titular. Y quién es el responsable, con su dirección y teléfono [2]. Además, debe conservar prueba de haberlo hecho [2].',
+        'Hay casos en que no se necesita autorización, como las urgencias médicas o sanitarias o la información que pide una entidad pública en ejercicio de sus funciones [2]. Pero quien accede a los datos sin autorización igual debe cumplir el resto de la ley [2]. Un programa comercial de apoyo a pacientes no encaja en esas excepciones.',
+        'La ley le asigna al responsable una lista de deberes. Debe solicitar y conservar copia de la autorización e informar la finalidad de la recolección [2]. Debe conservar la información con la seguridad necesaria para impedir su pérdida o su uso no autorizado [2].',
+        'Con sus encargados, el responsable debe entregar solo datos cuyo tratamiento esté autorizado y exigirles siempre condiciones de seguridad y privacidad [2]. Si la agencia de Rojas recibe datos, el laboratorio sigue respondiendo por ellos.',
+        'También debe adoptar un manual interno de políticas y procedimientos, en especial para atender consultas y reclamos [2]. Y debe informar a la autoridad de protección de datos cuando se violen los códigos de seguridad y haya riesgos para la información de los titulares [2]. El Registro Nacional de Bases de Datos es el directorio público de las bases que operan en el país. Lo administra la Superintendencia y cualquier ciudadano puede consultarlo [2].',
       ],
     },
     {
       titulo: 'Derechos del titular, plazos y sanciones',
       parrafos: [
-        'El titular puede conocer, actualizar y rectificar sus datos. Puede pedir prueba de su autorización, saber qué uso se les ha dado y acceder a ellos gratis [1]. También puede revocar la autorización o pedir que se supriman cuando no se respetan sus derechos [1].',
-        'La ley fija plazos. Una consulta debe atenderse en máximo diez días hábiles, prorrogables cinco más [1]. Un reclamo, en máximo quince días hábiles, prorrogables ocho más [1]. Agotada la consulta o el reclamo, el titular puede acudir a la Superintendencia de Industria y Comercio, que es la autoridad de protección de datos [1].',
-        'Las sanciones son serias. La Superintendencia puede imponer multas de hasta dos mil salarios mínimos mensuales, sucesivas mientras siga el incumplimiento [1]. Puede suspender el tratamiento hasta seis meses y ordenar el cierre inmediato y definitivo de la operación que trate datos sensibles [1].',
-        'Cuidado con la nube. La ley prohíbe transferir datos personales a países sin un nivel adecuado de protección. Las excepciones incluyen la autorización expresa e inequívoca del titular y el intercambio de datos médicos que exija su tratamiento [1].',
+        'El titular puede conocer, actualizar y rectificar sus datos. Puede pedir prueba de su autorización, saber qué uso se les ha dado y acceder a ellos gratis [2]. También puede revocar la autorización o pedir que se supriman cuando no se respetan sus derechos [2].',
+        'La ley fija plazos. Una consulta debe atenderse en máximo diez días hábiles, prorrogables cinco más [2]. Un reclamo, en máximo quince días hábiles, prorrogables ocho más [2]. Agotada la consulta o el reclamo, el titular puede acudir a la Superintendencia de Industria y Comercio, que es la autoridad de protección de datos [2].',
+        'Las sanciones son serias. La Superintendencia puede imponer multas de hasta dos mil salarios mínimos mensuales, sucesivas mientras siga el incumplimiento [2]. Puede suspender el tratamiento hasta seis meses y ordenar el cierre inmediato y definitivo de la operación que trate datos sensibles [2].',
+        'Cuidado con la nube. La ley prohíbe transferir datos personales a países sin un nivel adecuado de protección. Las excepciones incluyen la autorización expresa e inequívoca del titular y el intercambio de datos médicos que exija su tratamiento [2].',
       ],
     },
     {
@@ -133,10 +128,10 @@ export default {
       tipo: 'esquema', despuesDe: 2, titulo: 'Quién es quién en el tratamiento de datos',
       alt: 'Esquema con cuatro actores de la Ley 1581: titular, responsable, encargado y Superintendencia de Industria y Comercio, y el resultado común.',
       nodos: [
-        { icono: 'UserCheck', titulo: 'Titular', efecto: 'Dueño de sus datos', texto: 'Persona natural cuyos datos se tratan [1].', tono: 'bien' },
-        { icono: 'Building2', titulo: 'Responsable', efecto: 'Decide y responde', texto: 'Decide sobre la base de datos y el tratamiento [1].', tono: 'alto' },
-        { icono: 'Users', titulo: 'Encargado', efecto: 'Trata por cuenta de otro', texto: 'Como una agencia o un proveedor de nube [1].', tono: 'alerta' },
-        { icono: 'Landmark', titulo: 'Superintendencia de Industria y Comercio', efecto: 'Vigila y sanciona', texto: 'Es la autoridad de protección de datos [1].', tono: 'normal' },
+        { icono: 'UserCheck', titulo: 'Titular', efecto: 'Dueño de sus datos', texto: 'Persona natural cuyos datos se tratan [2].', tono: 'bien' },
+        { icono: 'Building2', titulo: 'Responsable', efecto: 'Decide y responde', texto: 'Decide sobre la base de datos y el tratamiento [2].', tono: 'alto' },
+        { icono: 'Users', titulo: 'Encargado', efecto: 'Trata por cuenta de otro', texto: 'Como una agencia o un proveedor de nube [2].', tono: 'alerta' },
+        { icono: 'Landmark', titulo: 'Superintendencia de Industria y Comercio', efecto: 'Vigila y sanciona', texto: 'Es la autoridad de protección de datos [2].', tono: 'normal' },
       ],
       resultado: 'El laboratorio que decide el programa es el responsable, aunque la agencia maneje la aplicación.',
     },
@@ -150,10 +145,10 @@ export default {
       alt: 'Tabla con cuatro trámites del titular, su plazo máximo y la posibilidad de prórroga.',
       columnas: ['Trámite', 'Plazo máximo', 'Prórroga'],
       filas: [
-        ['Consulta de los propios datos', '10 días hábiles', 'Hasta 5 días hábiles más [1]'],
-        ['Reclamo por corrección o supresión', '15 días hábiles', 'Hasta 8 días hábiles más [1]'],
-        ['Marcar «reclamo en trámite»', '2 días hábiles', 'Se mantiene hasta decidir [1]'],
-        ['Queja ante la Superintendencia', 'Tras agotar consulta o reclamo', 'Requisito previo [1]'],
+        ['Consulta de los propios datos', '10 días hábiles', 'Hasta 5 días hábiles más [2]'],
+        ['Reclamo por corrección o supresión', '15 días hábiles', 'Hasta 8 días hábiles más [2]'],
+        ['Marcar «reclamo en trámite»', '2 días hábiles', 'Se mantiene hasta decidir [2]'],
+        ['Queja ante la Superintendencia', 'Tras agotar consulta o reclamo', 'Requisito previo [2]'],
       ],
       fuente: 'Ley 1581 de 2012, artículos 14 a 16.',
     },
@@ -208,10 +203,10 @@ export default {
     titulo: 'Rojas rediseña la aplicación',
     enunciado: 'Rojas rechaza la propuesta de la agencia y rediseña el flujo de datos de la aplicación del programa.',
     pasos: [
-      { titulo: 'Definir finalidades', accion: 'Separa dos finalidades: apoyar la adherencia del paciente y enviarle recordatorios. Elimina la publicidad de terceros.', porque: 'El tratamiento debe obedecer a una finalidad legítima que se informa al titular [1].' },
-      { titulo: 'Pedir autorización explícita', accion: 'Cambia la casilla única por una autorización explícita para los datos de salud, con la finalidad explicada.', porque: 'Los datos de salud son sensibles y su tratamiento requiere autorización explícita [1].' },
-      { titulo: 'Informar lo que exige la ley', accion: 'Incluye en el registro los derechos del paciente, que responder sobre su salud es facultativo y los datos de contacto del laboratorio.', porque: 'Es lo que el responsable debe informar al pedir la autorización [1].' },
-      { titulo: 'Controlar a los encargados', accion: 'Exige a la agencia y al proveedor de nube medidas de seguridad y verifica dónde quedan los servidores.', porque: 'La ley exige seguridad y prohíbe transferir datos a países sin protección adecuada, salvo excepciones [1].' },
+      { titulo: 'Definir finalidades', accion: 'Separa dos finalidades: apoyar la adherencia del paciente y enviarle recordatorios. Elimina la publicidad de terceros.', porque: 'El tratamiento debe obedecer a una finalidad legítima que se informa al titular [2].' },
+      { titulo: 'Pedir autorización explícita', accion: 'Cambia la casilla única por una autorización explícita para los datos de salud, con la finalidad explicada.', porque: 'Los datos de salud son sensibles y su tratamiento requiere autorización explícita [2].' },
+      { titulo: 'Informar lo que exige la ley', accion: 'Incluye en el registro los derechos del paciente, que responder sobre su salud es facultativo y los datos de contacto del laboratorio.', porque: 'Es lo que el responsable debe informar al pedir la autorización [2].' },
+      { titulo: 'Controlar a los encargados', accion: 'Exige a la agencia y al proveedor de nube medidas de seguridad y verifica dónde quedan los servidores.', porque: 'La ley exige seguridad y prohíbe transferir datos a países sin protección adecuada, salvo excepciones [2].' },
     ],
     conclusion: 'La aplicación pide menos datos y explica para qué los usa. Es más probable que los pacientes la usen y digan la verdad sobre su salud.',
   },
@@ -230,9 +225,9 @@ export default {
       'Piensa en el principio de finalidad.',
     ],
     solucion: [
-      'El diagnóstico y los medicamentos que toma, porque son datos relativos a la salud [1].',
-      'Una autorización explícita para los datos de salud y la información sobre finalidad, derechos, carácter facultativo y responsable [1].',
-      'El de finalidad: si enviar la guía solo requiere el correo, no hay razón legítima para pedir el diagnóstico o la cédula [1].',
+      'El diagnóstico y los medicamentos que toma, porque son datos relativos a la salud [2].',
+      'Una autorización explícita para los datos de salud y la información sobre finalidad, derechos, carácter facultativo y responsable [2].',
+      'El de finalidad: si enviar la guía solo requiere el correo, no hay razón legítima para pedir el diagnóstico o la cédula [2].',
     ],
   },
   caso: {
@@ -247,11 +242,11 @@ export default {
     ],
   },
   errores: [
-    { error: 'Pedir una sola casilla de aceptación para todo.', correccion: 'Los datos de salud requieren autorización explícita, previa e informada [1].' },
-    { error: 'Pensar que la agencia responde por los datos y el laboratorio no.', correccion: 'Quien decide el tratamiento es el responsable. La agencia es encargada [1].' },
+    { error: 'Pedir una sola casilla de aceptación para todo.', correccion: 'Los datos de salud requieren autorización explícita, previa e informada [2].' },
+    { error: 'Pensar que la agencia responde por los datos y el laboratorio no.', correccion: 'Quien decide el tratamiento es el responsable. La agencia es encargada [2].' },
     { error: 'Creer que tener una política de privacidad basta.', correccion: 'Muchas políticas no explican los derechos y muchas transmisiones no coinciden con ellas [3,5].' },
-    { error: 'Recolectar datos por si algún día sirven.', correccion: 'El tratamiento debe tener una finalidad legítima e informada [1].' },
-    { error: 'Compartir datos con proveedores de publicidad sin decirlo.', correccion: 'Es una práctica frecuente en las aplicaciones y la ley exige informar cada finalidad [1,4].' },
+    { error: 'Recolectar datos por si algún día sirven.', correccion: 'El tratamiento debe tener una finalidad legítima e informada [2].' },
+    { error: 'Compartir datos con proveedores de publicidad sin decirlo.', correccion: 'Es una práctica frecuente en las aplicaciones y la ley exige informar cada finalidad [2,4].' },
   ],
   comprueba: [
     { objetivo: 1, pregunta: '¿Qué tipo de dato es una glucometría según la Ley 1581?', respuesta: 'Un dato sensible, porque es relativo a la salud.' },
@@ -262,11 +257,11 @@ export default {
     { objetivo: 3, pregunta: '¿Qué porcentaje de las aplicaciones de medicamentos compartía datos en el estudio de Grundy?', respuesta: 'El 79 %.' },
   ],
   resumen: [
-    'La preocupación por la privacidad es lo que más frena la decisión de compartir datos de salud [2].',
-    'Los datos de salud son sensibles: su tratamiento está prohibido salvo excepciones como la autorización explícita [1].',
-    'Al pedir la autorización debes informar finalidad, derechos, carácter facultativo y responsable, y responder consultas y reclamos en plazo [1].',
+    'La preocupación por la privacidad es lo que más frena la decisión de compartir datos de salud [1].',
+    'Los datos de salud son sensibles: su tratamiento está prohibido salvo excepciones como la autorización explícita [2].',
+    'Al pedir la autorización debes informar finalidad, derechos, carácter facultativo y responsable, y responder consultas y reclamos en plazo [2].',
     'Muchas aplicaciones de salud comparten datos con terceros y explican mal los derechos de sus usuarios [3,4,5].',
   ],
-  referencias: [LEY1581, ABDELHAMID, TANGARI, GRUNDY, NI],
+  referencias: [ABDELHAMID, LEY1581, TANGARI, GRUNDY, NI],
   keywords: ['datos de salud', 'Ley 1581 de 2012', 'datos sensibles', 'autorización de datos personales', 'privacidad en aplicaciones de salud', 'habeas data'],
 };
