@@ -410,3 +410,24 @@ describe('publicación aprobada al arrancar', () => {
     expect(n).toBe(4);
   });
 });
+
+describe('Auditoría de Calidad cita la edición vigente de ISO 19011', () => {
+  it('ni las preguntas ni las actividades nombran la de 2018', async () => {
+    const { rows } = await db.query(`
+      SELECT q.config->>'source' AS texto, 'pregunta' AS donde
+        FROM aula_questions q JOIN aula_question_banks b ON b.id = q.bank_id
+        JOIN aula_courses c ON c.id = b.course_id
+       WHERE c.title = 'Curso de Auditoría de Calidad Farmacéutica' AND q.config->>'source' LIKE '%19011%'
+      UNION ALL
+      SELECT a.support_html, 'actividad' FROM aula_activities a JOIN aula_courses c ON c.id = a.course_id
+       WHERE c.title = 'Curso de Auditoría de Calidad Farmacéutica' AND a.support_html LIKE '%19011%'`);
+    const preguntas = rows.filter((f) => f.donde === 'pregunta').map((f) => f.texto);
+    expect(preguntas).toHaveLength(16);
+    expect(rows.length).toBeGreaterThan(preguntas.length);
+    expect(rows.filter((f) => /19011:2018/.test(f.texto))).toEqual([]);
+    // Los numerales eran de la edición retirada: no se arrastran a la nueva.
+    expect(preguntas.filter((t) => /19011:2026,? (cláusula|capítulo|anexo)/.test(t))).toEqual([]);
+    expect(preguntas).toContain('ISO 19011:2026 (muestreo).');
+    expect(preguntas).toContain('ISO 19011:2026.');
+  });
+});

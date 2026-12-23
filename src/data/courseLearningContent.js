@@ -254,9 +254,9 @@ export const courseLearningContent = {
     ],
     complementaryReadings: [
       {
-        title: 'ISO 19011:2018 - Guidelines for auditing management systems',
+        title: 'ISO 19011:2026 - Guidelines for auditing management systems',
         source: 'International Organization for Standardization',
-        url: 'https://www.iso.org/standard/70017.html',
+        url: 'https://www.iso.org/standard/19011',
         description: 'Página oficial de la norma de referencia para auditorías de sistemas de gestión.',
       },
       {
