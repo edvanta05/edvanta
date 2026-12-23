@@ -8,11 +8,14 @@
  * data-estatico y src/index.css le da estilo solo a ese <main>, que React
  * reemplaza al montar. Así el CSS nunca alcanza a las páginas de la app.
  * El inicio marca su <main> con data-inicio: ya trae las clases del diseño.
+ * Las páginas con héroe propio lo marcan con data-heroe, por lo mismo:
+ * su HTML ya trae el diseño de verdad y el ancho máximo de este <main>
+ * lo estrecharía, con el salto que eso produce al montar React.
  */
 
 /** Pone data-estatico en el primer <main> del cuerpo. */
 export function marcarEstatico(cuerpo) {
-  return String(cuerpo ?? '').replace(/<main\b(?![^>]*\bdata-(?:estatico|inicio)\b)/, '<main data-estatico');
+  return String(cuerpo ?? '').replace(/<main\b(?![^>]*\bdata-(?:estatico|inicio|heroe)\b)/, '<main data-estatico');
 }
 
 /** Mete el cuerpo, ya marcado, en el <div id="root"></div> vacío de la plantilla. */

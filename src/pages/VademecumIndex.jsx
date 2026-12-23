@@ -14,6 +14,10 @@ import { GRUPOS_VADEMECUM, META_VADEMECUM, MONOGRAFIAS, grupoDe } from '../data/
 import { robotsDelVademecum } from '../lib/vademecum/indexable.js';
 import { buscarMedicamento, simplificar } from '../lib/vademecum/buscar.js';
 import { updatePageSeo } from '../utils/seo';
+// Los textos y la foto del héroe salen de un solo sitio: de aquí y del
+// prerenderizado, que escribe este mismo héroe en el HTML para que la
+// foto no espere a React (src/data/edvanta/heroesDePagina.js).
+import { textosDelHeroe } from '../data/edvanta/heroesDePagina';
 
 /** El nombre que cabe en el lomo. Si falta uno, se usa el nombre completo. */
 const LOMO = {
@@ -61,6 +65,7 @@ export default function VademecumIndex() {
     });
   }, []);
 
+  const heroe = textosDelHeroe('/vademecum');
   const [texto, setTexto] = useState('');
   const [elegido, setElegido] = useState(GRUPOS_VADEMECUM[0].slug);
 
@@ -88,23 +93,16 @@ export default function VademecumIndex() {
       <main>
         <div className="pg practi">
           <HeroeFoto
-            fondo="l"
-            carpeta="/img/recursos"
-            foto="vademecum"
-            alt="Química farmacéutica consulta un libro de farmacología"
-            migas={[{ label: 'Inicio', to: '/' }, { label: 'Vademécum' }]}
-            icono={BookOpenText}
-            etiqueta="Para profesionales de la salud"
+            {...heroe}
             titulo={<>Vademécum <em>de Edvanta</em></>}
-            lead="Monografías con farmacoquímica, farmacodinamia, farmacocinética, evidencia clínica y situación regulatoria en Colombia, con referencias Vancouver y atención farmacéutica con el modelo de Minnesota."
+            icono={BookOpenText}
             buscador={{
-              etiqueta: 'Busca un grupo o un medicamento',
+              ...heroe.buscador,
               valor: texto,
               onCambio: buscar,
-              sugerencias: ['Obesidad', 'Diabetes', 'Anticoagulantes'],
               destino: sinGrupos && !sinMedicamentos ? 'medicamentos' : 'lista',
             }}
-            ficha={{ icono: Quote, linea: 'Formato Vancouver', destacado: 'Con referencias' }}
+            ficha={{ ...heroe.ficha, icono: Quote }}
           />
 
           {sinGrupos && sinMedicamentos && (

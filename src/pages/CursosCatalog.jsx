@@ -22,6 +22,7 @@ import { updatePageSeo } from '../utils/seo';
 import { META_CURSOS, metaDeCursosDe } from '../lib/seo/titulos';
 import { ESCUELAS, cursoEnEscuela, escuelaDelArea } from '../data/edvanta/escuelas';
 import { PRODUCTO_DESTACADO, productoPorSlug } from '../data/edvanta/productos';
+import { textosDelHeroe } from '../data/edvanta/heroesDePagina';
 
 const PROVIDER_LABELS = {
   coursera: 'Coursera',
@@ -125,6 +126,8 @@ export default function CursosCatalog({ defaultProvider = '' }) {
   }, [buscados, escuela, todos, search]);
 
   const enVivo = productoPorSlug(PRODUCTO_DESTACADO);
+  // Mismos textos que escribe el prerenderizado en el HTML.
+  const heroeDeCursos = textosDelHeroe('/cursos');
 
   const metaCursos = defaultProvider ? metaDeCursosDe(PROVIDER_LABELS[defaultProvider] || defaultProvider) : META_CURSOS;
   const pageTitle = metaCursos.titulo;
@@ -344,15 +347,11 @@ export default function CursosCatalog({ defaultProvider = '' }) {
       <main>
         <div className="pg">
           <HeroeInicio
-            foto="aprende-a-tu-ritmo"
-            alt="Química farmacéutica con bata estudia en su portátil junto a una biblioteca"
+            {...heroeDeCursos}
             icono={GraduationCap}
-            etiqueta="Catálogo de cursos"
             titulo={<>Cursos de Edvanta <em>y recomendados</em></>}
-            lead="Encuentra tu próximo curso de farmacia: primero los de Edvanta, por escuela; después, los de otras plataformas que recomendamos."
-            buscador={{ ...buscador, etiqueta: 'Buscar cursos', ejemplo: 'Busca por tema: diabetes, BPM, INVIMA', destino: 'cursos-edvanta', sugerencias: ['Farmacovigilancia', 'Validación', 'Oratoria'] }}
+            buscador={{ ...buscador, ...heroeDeCursos.buscador }}
             puntos={[{ icono: PlayCircle, texto: 'Primera unidad gratis' }, { icono: Award, texto: 'Certificado verificable' }]}
-            migas={[{ label: 'Inicio', to: '/' }, { label: 'Cursos' }]}
           />
 
           <section className="s2" id="cursos-edvanta">

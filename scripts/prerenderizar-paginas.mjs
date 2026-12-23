@@ -40,6 +40,42 @@ const { ESCUELA_MARKETING, PROGRAMAS_MARKETING, SERVICIOS_MARKETING } = await im
 const { DIRECCIONES_ANTIGUAS } = await importar('src/data/edvanta/direcciones.js');
 const { nombreDeCurso, slugify } = await importar('src/lib/slug.js');
 const { RUTAS_FIJAS } = await importar('scripts/seo-rutas-fijas.mjs');
+const { HEROES_DE_PAGINA } = await importar('src/data/edvanta/heroesDePagina.js');
+const { abrirHeroes } = await importar('scripts/lib/heroe-ssr.mjs');
+// El héroe de las páginas de consulta, pintado con su propio componente:
+// es lo que Google cronometra en el celular (src/data/edvanta/heroesDePagina.js).
+/**
+ * Las hojas del diseño que el héroe escrito en el HTML necesita.
+ *
+ * Esas reglas (el héroe, las migas, los botones) no están en la hoja
+ * principal: Vite las reparte en archivos que React pide al montar. Si
+ * el navegador pinta el héroe sin ellas, lo pone en otro sitio y la
+ * página salta cuando React llega. Enlazarlas aquí cuesta unos pocos
+ * kilobytes comprimidos y las dos pinturas coinciden.
+ */
+const HOJAS_DEL_DISENO = ['_instituciones-', '_piezas-', '_piezasCatalogo-'];
+function hojasDelHeroe() {
+  try {
+    const manifiesto = JSON.parse(readFileSync(path.join(dist, '.vite', 'manifest.json'), 'utf8'));
+    const hojas = new Set();
+    for (const [nombre, dato] of Object.entries(manifiesto)) {
+      if (!HOJAS_DEL_DISENO.some((x) => nombre.startsWith(x))) continue;
+      for (const css of dato.css || []) hojas.add(`/${css}`);
+    }
+    return [...hojas].sort();
+  } catch {
+    return [];
+  }
+}
+const hojasDeHeroe = hojasDelHeroe();
+const enlacesDeHojas = hojasDeHeroe.map((h) => `<link rel="stylesheet" href="${h}">`).join('');
+
+let heroes = null;
+try {
+  heroes = await abrirHeroes();
+} catch (e) {
+  console.warn(`Héroes: no se pudieron preparar (${e.message.split('\n')[0]}); las páginas quedan con su texto de siempre.`);
+}
 /** Cuándo cambió por última vez el contenido de las páginas fijas. */
 const FECHA_DE_PAGINAS_FIJAS = fechaDeFuentes();
 const {
@@ -694,6 +730,7 @@ if (catalogo.length) {
 }
 console.log(`Grafo profesional: ${grafoProfesional.carreras.length} carreras, ${grafoProfesional.rutas.length} rutas y ${grafoProfesional.competencias.length} competencias en sus hubs`);
 
+const heroesPintados = [];
 for (const r of RUTAS_FIJAS) {
   const canonical = `${SITIO}${r.ruta}`;
   const h1 = r.h1 || String(r.titulo).split(' | ')[0];
@@ -701,7 +738,26 @@ for (const r of RUTAS_FIJAS) {
   const enlaces = (r.enlaces || []).map(([nombre, to]) => `<li><a href="${esc(to)}">${esc(nombre)}</a></li>`).join('');
   // Las páginas en otro idioma (Edvanta Brasil) traen su propio inicio y textos.
   const [inicio, inicioUrl] = r.inicio || ['Inicio', '/'];
-  const cuerpo = `<main><nav aria-label="Ruta de navegación"><a href="${esc(inicioUrl)}">${esc(inicio)}</a> › ${esc(seccion)}</nav><h1>${esc(h1)}</h1>${r.sinBajada ? '' : `<p>${esc(r.descripcion)}</p>`}${r.contenido || ''}${enlaces ? `<ul>${enlaces}</ul>` : ''}<p><a href="${esc(inicioUrl)}">${esc(r.volver || 'Volver al inicio')}</a></p></main>`;
+  const resto = `${r.contenido || ''}${enlaces ? `<ul>${enlaces}</ul>` : ''}<p><a href="${esc(inicioUrl)}">${esc(r.volver || 'Volver al inicio')}</a></p>`;
+  // Con héroe propio: va el de verdad, el mismo que pinta React, para que
+  // la foto y el titular no esperen a que monte la aplicación. Sin él, el
+  // texto de siempre, que Google y los asistentes de IA ya leían.
+  const suHeroe = heroes && HEROES_DE_PAGINA[r.ruta];
+  let cuerpo;
+  let precargasDeHeroe = '';
+  if (suHeroe) {
+    try {
+      const dentro = `<div class="sec t"><div class="wrap">${resto}</div></div>`;
+      cuerpo = `<main data-heroe><div class="pg">${heroes.pintar(suHeroe.componente, suHeroe.props)}${dentro}</div></main>`;
+      precargasDeHeroe = enlacesDeHojas;
+      heroesPintados.push(r.ruta);
+    } catch (e) {
+      console.warn(`Héroe de ${r.ruta}: ${e.message.split('\n')[0]}`);
+    }
+  }
+  if (!cuerpo) {
+    cuerpo = `<main><nav aria-label="Ruta de navegación"><a href="${esc(inicioUrl)}">${esc(inicio)}</a> › ${esc(seccion)}</nav><h1>${esc(h1)}</h1>${r.sinBajada ? '' : `<p>${esc(r.descripcion)}</p>`}${resto}</main>`;
+  }
   const grafo = [
     {
       '@context': 'https://schema.org',
@@ -743,6 +799,7 @@ for (const r of RUTAS_FIJAS) {
     jsonLd: grafo,
     robots: r.robots || null,
     cuerpo,
+    precargas: precargasDeHeroe,
     idioma: r.idioma || null,
     alternos: r.alternos || null,
   });
@@ -809,3 +866,8 @@ const inicioHtml = conContenidoEstatico(plantilla, cuerpoInicio)
   .replace('</head>', `${precargasDelInicio()}</head>`);
 writeFileSync(path.join(dist, 'inicio.html'), inicioHtml);
 console.log(`Inicio estático: ${cursosDelInicio.length} cursos, ${COMUNIDADES.length} grupos de apoyo y ${articulosPacientes.length} artículos enlazados`);
+
+if (heroes) {
+  console.log(`Héroes escritos en el HTML: ${heroesPintados.length}${heroesPintados.length ? ` (${heroesPintados.join(', ')})` : ''}`);
+  await heroes.cerrar();
+}

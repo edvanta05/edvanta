@@ -7,6 +7,12 @@ import { jsDespuesDePintar } from './scripts/lib/js-despues-de-pintar.mjs'
 export default defineConfig({
   plugins: [react(), jsDespuesDePintar()],
   build: {
+    // El manifiesto dice qué hoja de estilos corresponde a cada
+    // componente. Lo usa el prerenderizado para enlazar, junto al héroe
+    // que escribe en el HTML, las hojas que ese héroe necesita: sin
+    // ellas el navegador lo pinta sin su diseño y la página salta de
+    // sitio cuando React monta (scripts/lib/heroe-ssr.mjs).
+    manifest: true,
     rolldownOptions: {
       output: {
         // Un archivo por icono costaba un viaje de red cada uno: en
