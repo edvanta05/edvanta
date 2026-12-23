@@ -24,7 +24,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
 import { htmlDeTextoDePortada, textoDePortada } from '../src/data/edvanta/textosDePortada.js';
-import { fechaDeFuentes } from './lib/fecha-de-fuentes.mjs';
+import { GRUPOS, fechaDeFuentes } from './lib/fecha-de-fuentes.mjs';
 import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -218,7 +218,7 @@ for (const p of PRODUCTOS.filter((x) => x.tipo === 'curso_en_vivo' && x.to?.star
 
 const { GUIAS_VENTA, MARCAS, datosDeGuia, esCurso, faqDeGuia, guiasRelacionadas, metaDeGuia, preguntasDeGuia } = await importar('src/data/guiasVenta.js');
 /** Cuándo cambió por última vez el contenido de las guías de venta. */
-const FECHA_DE_GUIAS = fechaDeFuentes(['src/data/guiasVenta.js', 'src/data/preciosGuias.js', 'src/data/seoGuias.js']);
+const FECHA_DE_GUIAS = fechaDeFuentes(GRUPOS.guias);
 const { seoDeGuia } = await importar('src/data/seoGuias.js');
 const { articulosDeGuia } = await importar('src/data/articulosDeGuia.js');
 // El precio del JSON-LD también se ve en la página.
