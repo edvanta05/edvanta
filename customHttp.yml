@@ -1,0 +1,65 @@
+# Cabeceras HTTP de edvanta.co (AWS Amplify Hosting).
+#
+# PageSpeed, 23-dic-2026: «duración de la caché 3 segundos» en CSS,
+# JavaScript e imágenes. Es la cabecera que Amplify pone por defecto
+# (public, max-age=3, s-maxage=31536000): el CDN sí guarda los archivos
+# un año, pero el navegador los da por vencidos a los tres segundos, así
+# que en cada página vuelve a preguntar por todos.
+#
+# Reglas:
+#  · /assets/* son los archivos compilados, con el hash del contenido en
+#    el nombre: cambiar el archivo cambia la dirección, así que se pueden
+#    guardar un año sin volver a preguntar («immutable»).
+#  · /fuentes/* y /favicon.svg no cambian salvo rediseño.
+#  · /img/* conserva el nombre al cambiar la foto: 30 días, y mientras se
+#    revalida se sigue mostrando la que haya («stale-while-revalidate»).
+#  · El HTML se revalida siempre que haga falta: un minuto en el
+#    navegador y el año de CloudFront, que Amplify limpia al desplegar.
+#    Sin esto, una página antigua podría quedarse fija en el navegador.
+#  · /api/*, el carrito, los pagos, la cuenta y el aula no se guardan
+#    nunca: devuelven datos de la persona que está conectada.
+customHeaders:
+  - pattern: '/assets/**'
+    headers:
+      - key: Cache-Control
+        value: 'public, max-age=31536000, immutable'
+  - pattern: '/fuentes/**'
+    headers:
+      - key: Cache-Control
+        value: 'public, max-age=31536000, immutable'
+  - pattern: '/favicon.svg'
+    headers:
+      - key: Cache-Control
+        value: 'public, max-age=2592000'
+  - pattern: '/img/**'
+    headers:
+      - key: Cache-Control
+        value: 'public, max-age=2592000, stale-while-revalidate=86400'
+  - pattern: '**/*.html'
+    headers:
+      - key: Cache-Control
+        value: 'public, max-age=60, s-maxage=31536000, stale-while-revalidate=86400'
+  - pattern: '/'
+    headers:
+      - key: Cache-Control
+        value: 'public, max-age=60, s-maxage=31536000, stale-while-revalidate=86400'
+  - pattern: '/api/**'
+    headers:
+      - key: Cache-Control
+        value: 'no-store'
+  - pattern: '/carrito/**'
+    headers:
+      - key: Cache-Control
+        value: 'no-store'
+  - pattern: '/cuenta/**'
+    headers:
+      - key: Cache-Control
+        value: 'no-store'
+  - pattern: '/aula/**'
+    headers:
+      - key: Cache-Control
+        value: 'no-store'
+  - pattern: '/sitemap*.xml'
+    headers:
+      - key: Cache-Control
+        value: 'public, max-age=3600'
