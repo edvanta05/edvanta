@@ -17,7 +17,7 @@ import { RES1896, HARBEN, AGUDELO, LEY9, LEY100, LEE, SPURLING, MINTZES, SCHWART
 export default {
   titulo: 'Introducción al curso: qué hace distinto al marketing de medicamentos',
   estiloCitas: 'vancouver',
-  duracion: '30 minutos',
+  duracion: 30,
   bienvenida: {
     texto: 'Te damos la bienvenida al Curso de Fundamentos del Marketing Farmacéutico. Este curso es la puerta de entrada a la escuela. Hoy vas a responder una pregunta que parece sencilla: ¿por qué un medicamento no se vende como una gaseosa? La respuesta tiene tres partes, y las tres vuelven en cada clase. No necesitas experiencia en mercadeo. Solo trae una campaña que hayas visto y te haya llamado la atención.',
   },
