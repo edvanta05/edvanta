@@ -1,8 +1,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { ArrowRight, BriefcaseBusiness, CheckCircle2, Eye, EyeOff, Globe2, LockKeyhole, Mail, MailCheck, MessageCircle, UserRound } from 'lucide-react';
+import { ArrowRight, BriefcaseBusiness, CheckCircle2, Eye, EyeOff, LockKeyhole, Mail, MailCheck, MessageCircle, UserRound } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
+import IconoGoogle from '../components/IconoGoogle';
 import { useAuth } from '../context/AuthContext';
 import { useProfessional } from '../context/ProfessionalContext';
 import { safeNextPath } from '../lib/authRedirect';
@@ -378,8 +379,8 @@ export default function ProfessionalAccount() {
                 <div className="mt-5 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm leading-6 text-amber-900">El registro todavía no está configurado en este entorno.</div>
               )}
 
-              <button type="button" onClick={handleGoogle} disabled={!supabaseConfigured || submitting} className="mt-6 inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-lg border border-edvanta-border bg-white px-4 text-sm font-bold text-edvanta-deep hover:bg-edvanta-bg disabled:cursor-not-allowed disabled:opacity-50">
-                <Globe2 className="h-5 w-5" aria-hidden="true" /> Continuar con Google
+              <button type="button" onClick={handleGoogle} disabled={!supabaseConfigured || submitting} className="ed-btn ed-btn--primary mt-6 w-full">
+                <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-white" aria-hidden="true"><IconoGoogle /></span> Continuar con Google
               </button>
               <p className="mt-2 text-center text-xs leading-4 text-edvanta-subtle">
                 Solo pedimos tu nombre y correo. Al continuar aceptas los{' '}
@@ -412,7 +413,7 @@ export default function ProfessionalAccount() {
                   </label>
                 )}
                 {aviso}
-                <button type="submit" disabled={!supabaseConfigured || submitting} aria-busy={submitting} className="ed-btn ed-btn--primary w-full">
+                <button type="submit" disabled={!supabaseConfigured || submitting} aria-busy={submitting} className="ed-btn ed-btn--secondary w-full">
                   {submitting ? 'Procesando...' : compra ? (mode === 'login' ? 'Entrar y pagar' : 'Crear cuenta y pagar') : mode === 'login' ? 'Ingresar a mi panel' : 'Crear mi perfil'} <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </button>
                 {compra && (

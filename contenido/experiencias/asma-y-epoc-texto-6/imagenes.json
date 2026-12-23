@@ -1,0 +1,98 @@
+{
+  "/img/clases/electrocardiograma-antes-y-despues-de-salbutamol.webp": {
+    "alto": 684,
+    "ancho": 537,
+    "archivo": "cpcem-05-89-g001.jpg",
+    "credito": {
+      "fuente": "Leslie E, Medenbach A, Pittman E. Clin Pract Cases Emerg Med. 2020;5(1):89–92, imagen",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.5811/cpcem.2020.10.48716"
+    },
+    "pmcid": "PMC7872596",
+    "recorte": null
+  },
+  "/img/clases/eosinofilos-en-moco-nasal-de-rinitis.webp": {
+    "alto": 290,
+    "ancho": 485,
+    "archivo": "cureus-0015-00000040913-i02.jpg",
+    "credito": {
+      "fuente": "Sidam S, P. AM, Khurana U, et al. Cureus. 2023;15(6):e40913, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.40913"
+    },
+    "pmcid": "PMC10366557",
+    "recorte": "265,0,750,290"
+  },
+  "/img/clases/etiqueta-de-pasos-en-el-inhalador-de-polvo.webp": {
+    "alto": 570,
+    "ancho": 633,
+    "archivo": "41533_2017_11_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Basheti IA, Obeidat NM, Reddel HK. NPJ Prim Care Respir Med. 2017;27:9, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41533-017-0011-4"
+    },
+    "pmcid": "PMC5434787",
+    "recorte": null
+  },
+  "/img/clases/manchas-moradas-en-la-pierna-por-vasculitis.webp": {
+    "alto": 455,
+    "ancho": 605,
+    "archivo": "fimmu-17-1926608-g002.webp",
+    "credito": {
+      "fuente": "Landau B, Kettner M, Fousse M, et al. Front Immunol. 2026;17:1926608, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fimmu.2026.1926608"
+    },
+    "pmcid": "PMC13724510",
+    "recorte": "0,0,605,455"
+  },
+  "/img/clases/placas-blancas-de-candidiasis-en-la-mejilla.webp": {
+    "alto": 334,
+    "ancho": 750,
+    "archivo": "cureus-0016-00000054916-i01.jpg",
+    "credito": {
+      "fuente": "Tiwari AV, Dangore-Khasbage S. Cureus. 2024;16(2):e54916, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.54916"
+    },
+    "pmcid": "PMC10966667",
+    "recorte": null
+  },
+  "/img/clases/pupila-abierta-por-planta-pariente-del-borrachero.webp": {
+    "alto": 459,
+    "ancho": 709,
+    "archivo": "nci-8-623-g001.jpg",
+    "credito": {
+      "fuente": "Ekici A, Caglar B, Kara O, et al. North Clin Istanb. 2021;8(6):623–5, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.14744/nci.2020.26428"
+    },
+    "pmcid": "PMC8848498",
+    "recorte": null
+  },
+  "/img/clases/quemadura-por-inhalador-pegado-a-la-piel.webp": {
+    "alto": 343,
+    "ancho": 510,
+    "archivo": "CRIM2010-201809.001.jpg",
+    "credito": {
+      "fuente": "Kale A, Shackley F. Case Rep Med. 2010;2010:201809, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.1155/2010/201809"
+    },
+    "pmcid": "PMC3014811",
+    "recorte": null
+  },
+  "/img/clases/vejiga-enorme-por-retencion-de-orina.webp": {
+    "alto": 413,
+    "ancho": 473,
+    "archivo": "13256_2018_1605_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Kawada T, Yoshioka T, Araki M, et al. J Med Case Rep. 2018;12:78, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s13256-018-1605-3"
+    },
+    "pmcid": "PMC5865341",
+    "recorte": null
+  }
+}

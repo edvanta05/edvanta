@@ -7,6 +7,9 @@
  *  terminar lleva a `destino`. Si la cuenta pide confirmar el correo, la
  *  ventana se queda en ese paso y sigue sola cuando la persona confirma.
  *
+ *  Google va primero y es el botón principal (Karla, 22-dic-2026); el
+ *  correo queda debajo como segunda opción.
+ *
  *  Se monta solo al abrirla: la ficha no depende de que haya sesión.
  * ============================================================
  */
@@ -16,6 +19,7 @@ import { Check, X } from 'lucide-react';
 import { useAuth } from '../../../context/AuthContext';
 import { trackEvent } from '../../../utils/analytics';
 import { friendlyAuthError } from '../../../pages/ProfessionalAccount';
+import IconoGoogle from '../../IconoGoogle';
 import { BotonAccion } from './piezas';
 
 const ESPERA_MS = 25000;
@@ -35,6 +39,7 @@ export default function VentanaCuenta({ destino, onCerrar }) {
   const [error, setError] = useState('');
   const [aviso, setAviso] = useState('');
   const [ocupado, setOcupado] = useState(false);
+  const [yendo, setYendo] = useState(false); // camino a Google
   const [porConfirmar, setPorConfirmar] = useState('');
   const [reenvioEn, setReenvioEn] = useState(0);
   const caja = useRef(null);
@@ -50,7 +55,7 @@ export default function VentanaCuenta({ destino, onCerrar }) {
     const antes = document.activeElement;
     const desborde = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-    caja.current?.querySelector('input')?.focus();
+    caja.current?.querySelector('.dl-g:not([disabled]),input')?.focus();
     return () => { document.body.style.overflow = desborde; antes?.focus?.(); };
   }, []);
   const teclas = (e) => {
@@ -107,6 +112,7 @@ export default function VentanaCuenta({ destino, onCerrar }) {
 
   const conGoogle = async () => {
     setError('');
+    setYendo(true);
     setOcupado(true);
     try {
       const r = await conLimite(loginWithGoogle({ redirectPath: '/app', next: destino }));
@@ -114,6 +120,7 @@ export default function VentanaCuenta({ destino, onCerrar }) {
     } catch (err) {
       setError(friendlyAuthError(err.message));
     } finally {
+      setYendo(false);
       setOcupado(false);
     }
   };
@@ -180,6 +187,12 @@ export default function VentanaCuenta({ destino, onCerrar }) {
           <form onSubmit={crear} noValidate>
             <h2 id="dl-t">Crea tu cuenta gratis</h2>
             <p>Abres la primera unidad completa y guardas tu avance. No te pedimos datos de pago.</p>
+            <button className="bt p dl-g" type="button" onClick={conGoogle} disabled={ocupado || !supabaseConfigured} aria-busy={yendo || undefined}>
+              {yendo ? 'Abriendo Google…' : 'Continuar con Google'}
+              <i aria-hidden="true"><IconoGoogle className="i" /></i>
+            </button>
+            <small className="dl-n">Con Google, al continuar aceptas los <Link to="/terminos" target="_blank">términos de uso</Link> y la <Link to="/privacidad" target="_blank">política de privacidad</Link>.</small>
+            <div className="dl-o"><span>o con tu correo</span></div>
             <label>Nombre<input type="text" name="name" autoComplete="name" value={nombre} onChange={(e) => { setNombre(e.target.value); setError(''); }} /></label>
             <label>Correo<input type="email" name="email" inputMode="email" autoComplete="email" autoCapitalize="none" placeholder="tunombre@correo.com" value={correo} onChange={(e) => { setCorreo(e.target.value); setError(''); }} /></label>
             <label>Contraseña<input type="password" name="password" autoComplete="new-password" placeholder="Mínimo 8 caracteres" value={clave} onChange={(e) => { setClave(e.target.value); setError(''); }} /></label>
@@ -191,9 +204,7 @@ export default function VentanaCuenta({ destino, onCerrar }) {
             </div>
             {error && <p className="dl-e" role="alert">{error}</p>}
             {!supabaseConfigured && <p className="dl-e" role="alert">El registro no está disponible en este momento. Escríbenos por WhatsApp.</p>}
-            <BotonAccion type="submit" cargando={ocupado} espera="Creando tu cuenta…">Crear cuenta gratis</BotonAccion>
-            <button className="dl-y" type="button" onClick={conGoogle} disabled={ocupado || !supabaseConfigured}>Continuar con Google</button>
-            <small className="dl-n">Con Google, al continuar aceptas los términos y la política de privacidad.</small>
+            <BotonAccion type="submit" tono="s" cargando={ocupado && !yendo} disabled={ocupado} espera="Creando tu cuenta…">Crear cuenta con mi correo</BotonAccion>
             <Link className="dl-y" to={entrar}>Ya tengo cuenta</Link>
           </form>
         )}
