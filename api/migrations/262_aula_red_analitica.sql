@@ -1,7 +1,7 @@
 -- ============================================================
---  256_aula_red_analitica.sql — La analítica de quien publica
+--  262_aula_red_analitica.sql — La analítica de quien publica
 --
---  Lo que suma a 255_aula_red_social.sql:
+--  Lo que suma a 261_aula_red_social.sql:
 --    · Impresiones por día de cada publicación, para la gráfica de
 --      impresiones (antes solo se sabía el total y el día de la
 --      primera vista).

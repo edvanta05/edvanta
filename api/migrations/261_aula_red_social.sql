@@ -1,5 +1,5 @@
 -- ============================================================
---  255_aula_red_social.sql — El muro como red social profesional
+--  261_aula_red_social.sql — El muro como red social profesional
 --
 --  Lo que suma a 206_aula_comunidad.sql:
 --    · Publicaciones con texto, fotos (hasta seis) o un PDF, y texto
