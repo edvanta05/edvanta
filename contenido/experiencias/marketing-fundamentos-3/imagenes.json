@@ -1,0 +1,74 @@
+{
+  "/img/clases/componentes-del-precio-final-por-pais.webp": {
+    "alto": 725,
+    "ancho": 676,
+    "archivo": "10198_2024_1706_Fig4_HTML.jpg",
+    "credito": {
+      "fuente": "Leon G, Carbonel C, Rampuria A, et al. Eur J Health Econ. 2024;26(3):513–36, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s10198-024-01706-x"
+    },
+    "pmcid": "PMC11937219",
+    "recorte": null
+  },
+  "/img/clases/curva-de-ciclo-de-vida-de-un-medicamento.webp": {
+    "alto": 478,
+    "ancho": 763,
+    "archivo": "pone.0182613.g002.jpg",
+    "credito": {
+      "fuente": "van der Gronde T, Uyl-de Groot CA, Pieters T. PLoS One. 2017;12(8):e0182613, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0182613"
+    },
+    "pmcid": "PMC5559086",
+    "recorte": null
+  },
+  "/img/clases/disposicion-a-prescribir-genericos-y-biosimilares.webp": {
+    "alto": 387,
+    "ancho": 727,
+    "archivo": "228_2023_3603_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Binder L, Zeitlinger M. Eur J Clin Pharmacol. 2023;80(3):355–66, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00228-023-03603-3"
+    },
+    "pmcid": "PMC10873459",
+    "recorte": null
+  },
+  "/img/clases/gasto-de-bolsillo-en-salud-por-departamento.webp": {
+    "alto": 425,
+    "ancho": 730,
+    "archivo": "pone.0288973.g001.jpg",
+    "credito": {
+      "fuente": "Ramirez-Agudelo JL, Pinilla-Roncancio M. PLoS One. 2023;18(7):e0288973, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0288973"
+    },
+    "pmcid": "PMC10374149",
+    "recorte": null
+  },
+  "/img/clases/precio-de-la-marca-segun-competidores-genericos.webp": {
+    "alto": 391,
+    "ancho": 780,
+    "archivo": "jamanetwopen-e2133451-g001.jpg",
+    "credito": {
+      "fuente": "Dickson SR, Kent T. JAMA Netw Open. 2021;4(11):e2133451, figura",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2021.33451"
+    },
+    "pmcid": "PMC8593762",
+    "recorte": null
+  },
+  "/img/clases/requisitos-de-aprobacion-de-innovador-y-generico.webp": {
+    "alto": 610,
+    "ancho": 600,
+    "archivo": "2050-6511-14-1-1.jpg",
+    "credito": {
+      "fuente": "Dunne S, Shannon B, Dunne C, et al. BMC Pharmacol Toxicol. 2013;14:1, figura 1",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.1186/2050-6511-14-1"
+    },
+    "pmcid": "PMC3579676",
+    "recorte": null
+  }
+}
