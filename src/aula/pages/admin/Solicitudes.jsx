@@ -13,10 +13,13 @@
  */
 
 import { useCallback, useEffect, useState } from 'react';
-import { ArrowRight, Download, Flame, Mail, MessageCircle } from 'lucide-react';
+import { ArrowRight, Download, Flame, Handshake, Mail, MessageCircle } from 'lucide-react';
 import { downloadFrom, get, post } from '../../api';
 import { PageHeader } from '../../ui/Page';
 import { Button } from '../../ui/Button';
+import { Modal } from '../../ui/Dialog';
+import { TextInput } from '../../ui/Form';
+import { useToast } from '../../ui/Toast';
 import { useAsync } from '../../hooks';
 
 const FILTROS = [
@@ -57,7 +60,38 @@ const TEMPERATURAS = {
 const PUBLICOS = { '': 'Todo público', profesional: 'Profesionales', institucion: 'Instituciones', paciente: 'Pacientes' };
 const INTERESES = { '': 'Todo interés', curso: 'Cursos', guia: 'Guías', asesoria: 'Asesorías', propuesta: 'Propuestas', general: 'General' };
 
+/** Convierte la solicitud en una venta en seguimiento. */
+function AlEmbudo({ s, onClose, onCambio }) {
+  const [servicio, setServicio] = useState((s.referencia || TIPOS[s.tipo] || '').slice(0, 160));
+  const [valor, setValor] = useState('');
+  const [error, setError] = useState('');
+  const [guardando, setGuardando] = useState(false);
+  const toast = useToast();
+  const guardar = async (e) => {
+    e.preventDefault();
+    setGuardando(true);
+    setError('');
+    try {
+      await post(`/admin/oportunidades/desde-solicitud/${s.id}`, { servicio, valor: valor === '' ? null : Number(valor) });
+      toast.success('Quedó en el embudo de ventas.');
+      onClose();
+      onCambio();
+    } catch (err) { setError(err.message); setGuardando(false); }
+  };
+  return (
+    <Modal open onClose={onClose} title={`Pasar a ventas: ${s.nombre}`} description="Se copian sus datos y su mensaje. La solicitud queda «en conversación»." size="sm"
+      footer={<><Button variant="ghost" onClick={onClose}>Cancelar</Button><Button type="submit" form={`embudo-${s.id}`} loading={guardando}>Pasar al embudo</Button></>}>
+      <form id={`embudo-${s.id}`} onSubmit={guardar} className="space-y-4">
+        <TextInput label="Qué se le va a vender" required minLength={2} maxLength={160} value={servicio} onChange={(e) => setServicio(e.target.value)} />
+        <TextInput label="Valor aproximado (COP)" type="number" min={0} hint="Si aún no lo sabes, déjalo vacío." value={valor} onChange={(e) => setValor(e.target.value)} />
+        {error && <p role="alert" className="text-sm text-[var(--aula-danger)]">{error}</p>}
+      </form>
+    </Modal>
+  );
+}
+
 function Fila({ s, onCambio }) {
+  const [alEmbudo, setAlEmbudo] = useState(false);
   const [nota, setNota] = useState(s.notaInterna || '');
   const [ocupado, setOcupado] = useState(false);
   const [error, setError] = useState('');
@@ -160,7 +194,11 @@ function Fila({ s, onCambio }) {
         className="mt-1 w-full resize-y rounded-[var(--aula-radius)] border border-[var(--aula-border)] p-2.5 text-sm outline-none focus:border-[var(--aula-secondary)]"
       />
 
+      {alEmbudo && <AlEmbudo s={s} onClose={() => setAlEmbudo(false)} onCambio={onCambio} />}
       <div className="mt-3 flex flex-wrap items-center gap-2">
+        {s.estado !== 'cerrada' && (
+          <Button size="sm" icon={Handshake} disabled={ocupado} onClick={() => setAlEmbudo(true)}>Pasar al embudo</Button>
+        )}
         {s.estado !== 'en_conversacion' && (
           <Button size="sm" variant="secondary" disabled={ocupado} onClick={() => guardar({ estado: 'en_conversacion', notaInterna: nota })}>
             En conversación
@@ -215,7 +253,7 @@ export default function Solicitudes() {
   return (
     <>
       <PageHeader
-        title="Solicitudes · CRM"
+        title="Solicitudes de la web"
         description="Cada registro llega clasificado: público, interés, temperatura y la siguiente acción. Atiende primero lo caliente."
         actions={<Button variant="secondary" icon={Download} disabled={descargando} onClick={descargar}>Descargar CRM (CSV)</Button>}
       />

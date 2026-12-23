@@ -19,7 +19,6 @@ import Empresas, { EmpresaDetalle } from './pages/admin/Empresas';
 import Grupos, { GrupoDetalle } from './pages/admin/Grupos';
 import Importar from './pages/admin/Importar';
 import Participantes, { ParticipanteDetalle } from './pages/admin/Participantes';
-import Resumen from './pages/admin/Resumen';
 import { AulaSessionProvider, homeFor, RequireAula, useAulaSession } from './session';
 import { Button } from './ui/Button';
 import { EmptyState, PageLoader } from './ui/States';
@@ -27,6 +26,11 @@ import { ToastProvider } from './ui/Toast';
 
 // El editor de cursos (texto enriquecido, arrastrar y soltar, visor PDF)
 // se descarga solo cuando un administrador lo abre.
+const Resumen = lazy(() => import('./pages/admin/Resumen'));
+const Finanzas = lazy(() => import('./pages/admin/Finanzas'));
+const Estadistica = lazy(() => import('./pages/admin/Estadistica'));
+const Embudo = lazy(() => import('./pages/admin/Embudo'));
+const ImportarLista = lazy(() => import('./pages/admin/ImportarLista'));
 const Cursos = lazy(() => import('./pages/admin/Cursos'));
 const Seguimiento = lazy(() => import('./pages/admin/Seguimiento'));
 const Contactos = lazy(() => import('./pages/admin/Contactos'));
@@ -102,8 +106,8 @@ const TITLES = [
   [/^\/aula\/proyectos\/\d+/, 'Sala de proyecto'],
   [/^\/aula\/proyectos/, 'Salas de proyectos'],
   [/^\/aula\/admin\/comunidad$/, 'Muro, salas y proyectos'],
-  [/^\/aula\/admin\/assist\/ventas/, 'Ventas · Edvanta Assist'],
-  [/^\/aula\/admin\/assist/, 'Edvanta Assist'],
+  [/^\/aula\/admin\/assist\/ventas/, 'Ventas'],
+  [/^\/aula\/admin\/assist/, 'Atención y ventas'],
   [/^\/aula\/admin\/auditoria/, 'Bitácora'],
   [/^\/aula\/admin\/solicitudes/, 'Solicitudes'],
   [/^\/aula\/admin\/comunidades/, 'Grupos de apoyo'],
@@ -113,8 +117,12 @@ const TITLES = [
   [/^\/aula\/admin\/cursos/, 'Cursos'],
   [/^\/aula\/admin\/empresas/, 'Empresas'],
   [/^\/aula\/admin\/grupos/, 'Grupos'],
-  [/^\/aula\/admin\/seguimiento/, 'Seguimiento CRM'],
+  [/^\/aula\/admin\/seguimiento/, 'Seguimiento de estudiantes'],
+  [/^\/aula\/admin\/contactos\/importar/, 'Cargar una lista de correos'],
   [/^\/aula\/admin\/contactos/, 'Contactos y correos'],
+  [/^\/aula\/admin\/embudo/, 'Embudo de ventas'],
+  [/^\/aula\/admin\/finanzas/, 'Finanzas'],
+  [/^\/aula\/admin\/estadistica/, 'Estadística'],
   [/^\/aula\/admin\/participantes\/importar/, 'Importar participantes'],
   [/^\/aula\/admin\/participantes/, 'Participantes'],
   [/^\/aula\/admin/, 'Administración'],
@@ -209,6 +217,10 @@ export default function AulaApp() {
             <Route path="participantes/:id" element={<ParticipanteDetalle />} />
             <Route path="seguimiento" element={fullPage(<Seguimiento />)} />
             <Route path="contactos" element={fullPage(<Contactos />)} />
+            <Route path="contactos/importar" element={<ImportarLista />} />
+            <Route path="embudo" element={<Embudo />} />
+            <Route path="finanzas" element={<Finanzas />} />
+            <Route path="estadistica" element={<Estadistica />} />
             <Route path="cursos" element={<Cursos />} />
             <Route path="cursos/:id" element={<CursoLayout />}>
               <Route index element={<Contenido />} />

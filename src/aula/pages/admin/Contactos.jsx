@@ -14,7 +14,7 @@
  */
 
 import { Fragment, useEffect, useMemo, useState } from 'react';
-import { ChevronDown, ChevronUp, Download, MailCheck, MailX, RefreshCw, Search, ShieldOff, Users } from 'lucide-react';
+import { ChevronDown, ChevronUp, Download, MailCheck, MailPlus, MailX, RefreshCw, Search, ShieldOff, Users } from 'lucide-react';
 import { downloadFrom, get, post } from '../../api';
 import { Card, PageHeader, StatCard } from '../../ui/Page';
 import { Button } from '../../ui/Button';
@@ -44,7 +44,7 @@ const hace = (iso) => {
 
 const EVENTOS = {
   enviado: 'Enviado', entregado: 'Entregado', demorado: 'Demorado', abierto: 'Abierto', clic: 'Clic',
-  rebote: 'Rebote', queja: 'Queja (spam)', fallido: 'Falló', suprimido: 'Suprimido por Resend',
+  rebote: 'Rebote', queja: 'Queja (spam)', fallido: 'Falló', suprimido: 'Suprimido por el proveedor',
 };
 
 const ORIGENES_DEL_PERMISO = {
@@ -148,7 +148,7 @@ function Segmentos({ resumen, e, onFiltro }) {
 function Campanas({ filas }) {
   return (
     <Card title="Correos y campañas · últimos 180 días"
-      description="Las tasas se calculan sobre los envíos con id de Resend (los que salieron desde que existe el CRM). Bajas: personas que se dieron de baja después de ese correo.">
+      description="Las tasas se calculan sobre los envíos con aviso de entrega (los que salieron desde que existe esta base). Bajas: personas que se dieron de baja después de ese correo.">
       {!filas.length ? (
         <p className="text-sm text-[var(--aula-muted)]">Aún no hay envíos registrados.</p>
       ) : (
@@ -404,7 +404,7 @@ function Ficha({ id, e, onCambio }) {
         </section>
         <section className="rounded-[var(--aula-radius)] bg-white p-4">
           <h4 className="text-sm font-bold text-[var(--aula-text)]">Lo que pasó con sus correos</h4>
-          {!eventos.length ? <p className="mt-2 text-sm text-[var(--aula-muted)]">Sin avisos de Resend todavía.</p> : (
+          {!eventos.length ? <p className="mt-2 text-sm text-[var(--aula-muted)]">Sin avisos de entrega todavía.</p> : (
             <ul className="mt-2 space-y-1.5 text-sm">
               {eventos.map((x, i) => (
                 <li key={`${x.el}-${i}`} className="flex flex-wrap items-baseline justify-between gap-2">
@@ -514,6 +514,7 @@ export default function Contactos() {
         description="Una ficha por persona con todo lo que sabemos de ella: a quién se le puede escribir y por qué, su público y su profesión, y qué pasó con cada correo."
         actions={(
           <>
+            <Button icon={MailPlus} to="/aula/admin/contactos/importar">Cargar una lista</Button>
             <Button variant="secondary" icon={RefreshCw} disabled={sincronizando} onClick={sincronizar}>
               {sincronizando ? 'Sincronizando…' : 'Sincronizar ahora'}
             </Button>
@@ -553,7 +554,7 @@ export default function Contactos() {
                 : 'todavía no hay; usa «Sincronizar ahora» o espera la vuelta de cada hora'}
             </span>
             <span>
-              Avisos de Resend:{' '}
+              Avisos de entrega (Brevo):{' '}
               {r.webhookConfigurado
                 ? (r.ultimoEventoEl ? `conectado · último aviso ${hace(r.ultimoEventoEl)}` : 'configurado, sin avisos todavía')
                 : 'sin conectar (falta BREVO_WEBHOOK_TOKEN): no se ven entregas, aperturas ni rebotes'}

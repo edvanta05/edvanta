@@ -1,48 +1,66 @@
-﻿/**
+/**
  * Navegación del aula. Cada módulo agrega aquí sus secciones cuando su
  * funcionalidad está completa: no se enlaza nada que no funcione.
  */
-import { HeartHandshake, BookOpen, Building2, GraduationCap, History, Inbox, LayoutDashboard, LifeBuoy, MailCheck, MessageSquare, MessagesSquare, Target, Users, UsersRound } from 'lucide-react';
+import { BookOpen, Building2, ChartColumn, GraduationCap, Handshake, HeartHandshake, History, Inbox, LayoutDashboard, LifeBuoy, MailCheck, MailPlus, MessageSquare, MessagesSquare, PanelsTopLeft, Target, Users, UsersRound, Wallet } from 'lucide-react';
 
 export const DOCENTE_NAV = [
   { to: '/aula/docente', label: 'Mis cursos', icon: BookOpen, end: true },
   { to: '/aula/muro', label: 'Comunidad', icon: MessagesSquare },
 ];
 
+// Un solo menú, en el orden en que se trabaja: vender, cobrar, escribir, enseñar.
 export const ADMIN_NAV = [
   {
-    title: 'General',
+    title: 'Inicio',
+    items: [{ to: '/aula/admin', label: 'Resumen', icon: LayoutDashboard, end: true }],
+  },
+  {
+    title: 'Ventas',
     items: [
-      { to: '/aula/admin', label: 'Resumen', icon: LayoutDashboard, end: true },
-      { to: '/aula/admin/assist', label: 'Edvanta Assist', icon: LifeBuoy },
+      { to: '/aula/admin/embudo', label: 'Embudo de ventas', icon: Handshake },
+      { to: '/aula/admin/solicitudes', label: 'Solicitudes de la web', icon: Inbox },
+      { to: '/aula/admin/assist', label: 'Atención y ventas', icon: LifeBuoy },
+      { to: '/aula/admin/seguimiento', label: 'Seguimiento', icon: Target },
+    ],
+  },
+  {
+    title: 'Finanzas',
+    items: [
+      { to: '/aula/admin/finanzas', label: 'Ingresos y gastos', icon: Wallet },
+      { to: '/aula/admin/estadistica', label: 'Estadística', icon: ChartColumn },
+    ],
+  },
+  {
+    title: 'Correos',
+    items: [
+      { to: '/aula/admin/contactos', label: 'Contactos y correos', icon: MailCheck, end: true },
+      { to: '/aula/admin/contactos/importar', label: 'Cargar una lista', icon: MailPlus },
     ],
   },
   {
     title: 'Formación',
     items: [
       { to: '/aula/admin/cursos', label: 'Cursos', icon: GraduationCap },
+      { to: '/aula/admin/participantes', label: 'Participantes', icon: Users },
+      { to: '/aula/admin/grupos', label: 'Grupos', icon: UsersRound },
+      { to: '/aula/admin/empresas', label: 'Empresas', icon: Building2 },
       { to: '/aula/docente', label: 'Docencia', icon: BookOpen },
     ],
   },
   {
-    title: 'Organización',
+    title: 'Comunidad',
     items: [
-      { to: '/aula/admin/empresas', label: 'Empresas', icon: Building2 },
-      { to: '/aula/admin/grupos', label: 'Grupos', icon: UsersRound },
-      { to: '/aula/admin/participantes', label: 'Participantes', icon: Users },
-      { to: '/aula/admin/seguimiento', label: 'Seguimiento CRM', icon: Target },
-      { to: '/aula/admin/contactos', label: 'Contactos y correos', icon: MailCheck },
+      { to: '/aula/admin/comunidad', label: 'Muro, salas y proyectos', icon: MessagesSquare },
+      { to: '/aula/admin/comunidades', label: 'Grupos de apoyo', icon: HeartHandshake },
+      { to: '/aula/admin/comentarios', label: 'Comentarios', icon: MessageSquare },
     ],
   },
   {
     title: 'Control',
     items: [
-      { to: '/aula/admin/solicitudes', label: 'Solicitudes', icon: Inbox },
-      { to: '/aula/admin/comunidad', label: 'Muro, salas y proyectos', icon: MessagesSquare },
-      { to: '/aula/admin/comunidades', label: 'Grupos de apoyo', icon: HeartHandshake },
-      { to: '/aula/admin/comentarios', label: 'Comentarios', icon: MessageSquare },
       { to: '/aula/admin/auditoria', label: 'Bitácora', icon: History },
+      { to: '/admin-paneles', label: 'Otros paneles', icon: PanelsTopLeft },
     ],
   },
 ];
-

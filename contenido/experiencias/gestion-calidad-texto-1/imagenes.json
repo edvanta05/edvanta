@@ -1,0 +1,158 @@
+{
+  "/img/clases/banda-con-camara-para-revisar-blisteres.webp": {
+    "alto": 292,
+    "ancho": 706,
+    "archivo": "41598_2024_69701_Fig8_HTML.jpg",
+    "credito": {
+      "fuente": "Vijayakumar A, Vairavasundaram S, Koilraj JAS, et al. Sci Rep. 2024;14:18811, figura 8",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-024-69701-z"
+    },
+    "pmcid": "PMC11322668",
+    "recorte": null
+  },
+  "/img/clases/blister-ordenado-por-dias.webp": {
+    "alto": 917,
+    "ancho": 752,
+    "archivo": "pone.0134275.g001.jpg",
+    "credito": {
+      "fuente": "Bruxvoort K, Festo C, Cairns M, et al. PLoS One. 2015;10(7):e0134275, figura 1",
+      "licencia": "CC0 1.0",
+      "url": "https://doi.org/10.1371/journal.pone.0134275"
+    },
+    "pmcid": "PMC4516331",
+    "recorte": null
+  },
+  "/img/clases/blisteres-con-tabletas-defectuosas.webp": {
+    "alto": 351,
+    "ancho": 709,
+    "archivo": "41598_2024_69701_Fig9_HTML.jpg",
+    "credito": {
+      "fuente": "Vijayakumar A, Vairavasundaram S, Koilraj JAS, et al. Sci Rep. 2024;14:18811, figura 9",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-024-69701-z"
+    },
+    "pmcid": "PMC11322668",
+    "recorte": null
+  },
+  "/img/clases/blisteres-que-una-maquina-confundio.webp": {
+    "alto": 327,
+    "ancho": 778,
+    "archivo": "12913_2020_5166_Fig4_HTML.jpg",
+    "credito": {
+      "fuente": "Ting HW, Chung SL, Chen CF, et al. BMC Health Serv Res. 2020;20:312, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12913-020-05166-w"
+    },
+    "pmcid": "PMC7158008",
+    "recorte": null
+  },
+  "/img/clases/cristales-de-oxalato-en-un-rinon.webp": {
+    "alto": 600,
+    "ancho": 800,
+    "archivo": "cureus-0012-00000006950-i03.jpg",
+    "credito": {
+      "fuente": "Ajmal MS, Awosika-Olumo A, Raghavan R. Cureus. 2020;12(2):e6950, figura 3",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.6950"
+    },
+    "pmcid": "PMC7067357",
+    "recorte": null
+  },
+  "/img/clases/cuatro-versiones-de-un-mismo-blister.webp": {
+    "alto": 1022,
+    "ancho": 597,
+    "archivo": "12936_2024_4977_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Faye SLB, Lugand MM, Offianan AT, et al. Malar J. 2024;23:157, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12936-024-04977-0"
+    },
+    "pmcid": "PMC11106929",
+    "recorte": null
+  },
+  "/img/clases/empaque-ingles-de-talidomida.webp": {
+    "alto": 200,
+    "ancho": 513,
+    "archivo": "BDRC-105-140-g001.jpg",
+    "credito": {
+      "fuente": "Vargesson N. Birth Defects Res C Embryo Today. 2015;105(2):140–56, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1002/bdrc.21096"
+    },
+    "pmcid": "PMC4737249",
+    "recorte": "20,186,533,386"
+  },
+  "/img/clases/metformina-mal-calificada-en-placa.webp": {
+    "alto": 311,
+    "ancho": 750,
+    "archivo": "JPPP_A_2432471_F0004_OC.jpg",
+    "credito": {
+      "fuente": "Lächele M, Gabel J, Sunny-Abarikwu N, et al. J Pharm Policy Pract. 2024;17(1):2432471, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1080/20523211.2024.2432471"
+    },
+    "pmcid": "PMC11632929",
+    "recorte": null
+  },
+  "/img/clases/pedazos-de-blister-de-pvc-y-aluminio.webp": {
+    "alto": 325,
+    "ancho": 520,
+    "archivo": "materials-15-08699-g001.jpg",
+    "credito": {
+      "fuente": "Buryakovskaya OA, Vlaskin MS. Materials (Basel). 2022;15(23):8699, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ma15238699"
+    },
+    "pmcid": "PMC9736470",
+    "recorte": "60,110,580,435"
+  },
+  "/img/clases/placas-que-revelan-otro-principio-activo.webp": {
+    "alto": 268,
+    "ancho": 710,
+    "archivo": "12936_2016_1259_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Khuluza F, Kigera S, Jähnke RWO, et al. Malar J. 2016;15:215, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12936-016-1259-9"
+    },
+    "pmcid": "PMC4831186",
+    "recorte": "0,0,710,268"
+  },
+  "/img/clases/punzones-con-tableta-pegada.webp": {
+    "alto": 1042,
+    "ancho": 654,
+    "archivo": "pharmaceutics-14-00570-g002.jpg",
+    "credito": {
+      "fuente": "Elezaj V, Lura A, Canha L, et al. Pharmaceutics. 2022;14(3):570, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmaceutics14030570"
+    },
+    "pmcid": "PMC8955998",
+    "recorte": "0,0,654,1042"
+  },
+  "/img/clases/tabletas-dosificadas-junto-a-una-regla.webp": {
+    "alto": 335,
+    "ancho": 790,
+    "archivo": "pharmaceutics-16-00678-g005.jpg",
+    "credito": {
+      "fuente": "Sandler Topelius N, Shokraneh F, Bahman M, et al. Pharmaceutics. 2024;16(5):678, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmaceutics16050678"
+    },
+    "pmcid": "PMC11125381",
+    "recorte": null
+  },
+  "/img/clases/tabletas-falsificadas-junto-a-las-originales.webp": {
+    "alto": 425,
+    "ancho": 710,
+    "archivo": "12936_2016_1259_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Khuluza F, Kigera S, Jähnke RWO, et al. Malar J. 2016;15:215, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12936-016-1259-9"
+    },
+    "pmcid": "PMC4831186",
+    "recorte": null
+  }
+}
