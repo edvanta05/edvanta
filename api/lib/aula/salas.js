@@ -36,13 +36,19 @@ const vistaSala = (s) => ({
   soyAnfitrion: s.mi_rol === 'anfitrion',
   misAportes: s.mis_aportes || 0,
   reto: RETO_SEMANAL,
+  // Movimiento de la sala: lo que ayuda a elegir una que esté viva.
+  mensajes7: s.mensajes7 || 0,
+  ultimoMensaje: s.ultimo_mensaje || null,
 });
 
 const SELECT_SALA = `
   SELECT s.*, mi.rol AS mi_rol,
          (SELECT count(*)::int FROM aula_sala_miembros m WHERE m.sala_id = s.id) AS integrantes,
          (SELECT count(*)::int FROM aula_sala_mensajes x
-           WHERE x.sala_id = s.id AND x.user_id = $1 AND x.retirado_at IS NULL AND x.created_at >= $2) AS mis_aportes
+           WHERE x.sala_id = s.id AND x.user_id = $1 AND x.retirado_at IS NULL AND x.created_at >= $2) AS mis_aportes,
+         (SELECT count(*)::int FROM aula_sala_mensajes x
+           WHERE x.sala_id = s.id AND x.retirado_at IS NULL AND x.created_at >= now() - interval '7 days') AS mensajes7,
+         (SELECT max(x.created_at) FROM aula_sala_mensajes x WHERE x.sala_id = s.id AND x.retirado_at IS NULL) AS ultimo_mensaje
     FROM aula_salas s
     LEFT JOIN aula_sala_miembros mi ON mi.sala_id = s.id AND mi.user_id = $1`;
 
