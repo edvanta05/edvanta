@@ -433,6 +433,29 @@ export const TEXTOS_DE_PORTADA = {
     enlaces: [['Ver el banco de vacantes', '/herramientas/banco-de-vacantes-farmaceuticas'], ['Crear la hoja de vida', '/hoja-de-vida'], ['Ver empleo', '/empleo']],
   },
 
+
+  '/vademecum': {
+    titulo: 'Cómo está hecho este vademécum',
+    parrafos: [
+      'Cada monografía reúne lo que un profesional necesita tener a mano sobre un medicamento: cómo actúa, qué le pasa en el cuerpo, para qué está indicado, con qué dosis, qué lo contraindica, con qué interactúa, qué reacciones adversas da y qué conviene hablar con la persona que lo toma. Lo último es la parte que casi nunca aparece en una ficha técnica y es la que más cambia la adherencia.',
+      'Todo lo que afirma una cifra lleva su cita numerada y, al final, la lista de referencias en formato Vancouver con el enlace a la fuente: la ficha técnica de CIMA o de DailyMed, el estudio en PubMed, el registro del INVIMA. Nada se escribe de memoria, y por eso cada página dice en qué fecha se actualizó.',
+      'Es material para profesionales de la salud y para estudiantes avanzados. No reemplaza la ficha técnica vigente del producto que se va a usar ni el criterio clínico de quien atiende a la persona.',
+    ],
+    lista: [
+      'Los grupos terapéuticos reúnen medicamentos que se comparan entre sí.',
+      'Cada monografía enlaza las clases abiertas y los cursos donde se estudia a fondo.',
+      'La sección de atención farmacéutica sigue el modelo de Minnesota.',
+      'El buscador encuentra por nombre genérico, por marca o por clase.',
+    ],
+    preguntas: [
+      { p: "¿Puedo usar el vademécum para decidir un tratamiento?", r: "No. Es material de consulta y de estudio: la decisión terapéutica corresponde a quien atiende a la persona, con la ficha técnica vigente del producto y la historia clínica delante. Lo que sí hace es ayudar a preparar esa conversación." },
+      { p: "¿De dónde salen los datos de cada medicamento?", r: "De las fichas técnicas de la AEMPS en CIMA y de las etiquetas de DailyMed, de los ensayos citados en PubMed y, para el registro en Colombia, de las bases del INVIMA. Cada referencia aparece al final de la página con su enlace y la fecha en que se consultó." },
+      { p: "¿Cada cuánto se actualiza una monografía?", r: "Cada página muestra su fecha de actualización. Se revisan cuando cambia una ficha técnica, cuando aparece evidencia relevante o cuando una alerta sanitaria lo exige; si la fecha es antigua, conviene contrastar con la ficha técnica vigente." },
+      { p: "¿Incluye precios o dónde comprar?", r: "No. Edvanta no vende medicamentos ni publica precios: es material educativo y de consulta profesional, y la publicidad de medicamentos está regulada en Colombia." },
+    ],
+    enlaces: [['Ver los medicamentos', '/medicamentos'], ['Ver los cursos', '/cursos'], ['Ver los artículos', '/articulos']],
+  },
+
   /* ── Hubs del grafo profesional ───────────────────────────── */
 
   '/carreras': {
