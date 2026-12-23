@@ -1,0 +1,206 @@
+{
+  "/img/clases/arbol-bronquial-reconstruido-en-computador.webp": {
+    "alto": 900,
+    "ancho": 775,
+    "archivo": "PHFLE6-000033-081911_1-g001.jpg",
+    "credito": {
+      "fuente": "Islam MS, Larpruenrudee P, Saha SC, et al. Phys Fluids (1994). 2021;33(8):081911, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1063/5.0061627"
+    },
+    "pmcid": "PMC8450910",
+    "recorte": "0,0,775,900"
+  },
+  "/img/clases/camara-espaciadora-de-carton.webp": {
+    "alto": 400,
+    "ancho": 610,
+    "archivo": "PM2015-176194.003.jpg",
+    "credito": {
+      "fuente": "Sanders M, Bruin R. Pulm Med. 2015;2015:176194, figura 3",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.1155/2015/176194"
+    },
+    "pmcid": "PMC4600499",
+    "recorte": "70,40,680,440"
+  },
+  "/img/clases/estrechez-de-traquea-tratada-como-asma.webp": {
+    "alto": 372,
+    "ancho": 705,
+    "archivo": "PAMJ-44-9-g001.jpg",
+    "credito": {
+      "fuente": "Maazoui S, Znegui T, Touil A, et al. Pan Afr Med J. 2023;44:9, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.11604/pamj.2023.44.9.36078"
+    },
+    "pmcid": "PMC9935658",
+    "recorte": null
+  },
+  "/img/clases/estrias-por-fluticasona-con-ritonavir.webp": {
+    "alto": 458,
+    "ancho": 600,
+    "archivo": "cureus-0009-00000001484-i01.jpg",
+    "credito": {
+      "fuente": "Tiruneh F, Awan A, Didana A, et al. Cureus. 2017;9(7):e1484, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.1484"
+    },
+    "pmcid": "PMC5602273",
+    "recorte": null
+  },
+  "/img/clases/infeccion-por-parasito-en-asma-con-epoc.webp": {
+    "alto": 356,
+    "ancho": 503,
+    "archivo": "CRIPU2025-3204304.001.jpg",
+    "credito": {
+      "fuente": "Miret R, Acosta-Rullan JM, Toll A, et al. Case Rep Pulmonol. 2025;2025:3204304, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/crpu/3204304"
+    },
+    "pmcid": "PMC11944777",
+    "recorte": null
+  },
+  "/img/clases/inhalador-con-modulo-electronico.webp": {
+    "alto": 776,
+    "ancho": 675,
+    "archivo": "41533_2024_382_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Levy ML, Kocks JWH, Bosnic-Anticevich S, et al. NPJ Prim Care Respir Med. 2024;34:23, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41533-024-00382-x"
+    },
+    "pmcid": "PMC11336086",
+    "recorte": null
+  },
+  "/img/clases/inhalador-de-polvo-seco-abierto.webp": {
+    "alto": 815,
+    "ancho": 500,
+    "archivo": "jamp.2019.1584_figure1.jpg",
+    "credito": {
+      "fuente": "Cooper A, Parker J, Berry M, et al. J Aerosol Med Pulm Drug Deliv. 2020;33(6):323–41, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1089/jamp.2019.1584"
+    },
+    "pmcid": "PMC7757596",
+    "recorte": "60,790,560,1605"
+  },
+  "/img/clases/medidor-de-flujo-inspiratorio.webp": {
+    "alto": 286,
+    "ancho": 644,
+    "archivo": "PM2017-1495867.001.jpg",
+    "credito": {
+      "fuente": "Sanders MJ. Pulm Med. 2017;2017:1495867, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/2017/1495867"
+    },
+    "pmcid": "PMC5733915",
+    "recorte": "6,10,650,296"
+  },
+  "/img/clases/necrosis-de-caderas-por-fluticasona-con-ritonavir.webp": {
+    "alto": 605,
+    "ancho": 800,
+    "archivo": "cureus-0012-00000009644-i03.jpg",
+    "credito": {
+      "fuente": "Kant R, Cromer MD, Chandra R, et al. Cureus. 2020;12(8):e9644, figura 3",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.9644"
+    },
+    "pmcid": "PMC7480892",
+    "recorte": null
+  },
+  "/img/clases/neumococo-en-microscopio-electronico.webp": {
+    "alto": 307,
+    "ancho": 819,
+    "archivo": "fcimb-08-00138-g0003.jpg",
+    "credito": {
+      "fuente": "Yadav MK, Vidal JE, Go YY, et al. Front Cell Infect Microbiol. 2018;8:138, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fcimb.2018.00138"
+    },
+    "pmcid": "PMC5945837",
+    "recorte": "258,4,512,192"
+  },
+  "/img/clases/perro-con-camara-espaciadora-y-mascarilla.webp": {
+    "alto": 560,
+    "ancho": 742,
+    "archivo": "vetsci-10-00548-g001.jpg",
+    "credito": {
+      "fuente": "Talavera-López J, Sáez-Mengual O, Fernández-del-Palacio MJ. Vet Sci. 2023;10(9):548, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/vetsci10090548"
+    },
+    "pmcid": "PMC10535501",
+    "recorte": null
+  },
+  "/img/clases/pulmon-lesionado-por-vapear.webp": {
+    "alto": 507,
+    "ancho": 800,
+    "archivo": "cureus-0011-00000006216-i01.jpg",
+    "credito": {
+      "fuente": "Aftab G, Ahmad M, Frenia D. Cureus. 2019;11(11):e6216, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.6216"
+    },
+    "pmcid": "PMC6929261",
+    "recorte": null
+  },
+  "/img/clases/sensor-electronico-para-inhalador.webp": {
+    "alto": 825,
+    "ancho": 664,
+    "archivo": "10.1177_20552076251378435-fig1.jpg",
+    "credito": {
+      "fuente": "Qureshi I, Gogoi M, Pareek M, et al. Digit Health. 2025;11:20552076251378435, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1177/20552076251378435"
+    },
+    "pmcid": "PMC12559665",
+    "recorte": null
+  },
+  "/img/clases/tapa-de-esfero-dentro-del-bronquio.webp": {
+    "alto": 335,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000104568-i02.jpg",
+    "credito": {
+      "fuente": "Henry N, Benzon HA, Boyne KL, et al. Cureus. 2026;18(3):e104568, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.104568"
+    },
+    "pmcid": "PMC13043721",
+    "recorte": "0,0,750,335"
+  },
+  "/img/clases/tapa-de-esfero-retirada-del-bronquio.webp": {
+    "alto": 335,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000104568-i02.jpg",
+    "credito": {
+      "fuente": "Henry N, Benzon HA, Boyne KL, et al. Cureus. 2026;18(3):e104568, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.104568"
+    },
+    "pmcid": "PMC13043721",
+    "recorte": "0,336,750,671"
+  },
+  "/img/clases/tomografias-de-epoc-asma-y-pulmon-sano.webp": {
+    "alto": 404,
+    "ancho": 699,
+    "archivo": "fx1.jpg",
+    "credito": {
+      "fuente": "Hartley RA, Barker BL, Newby C, et al. J Allergy Clin Immunol. 2016;137(5):1413–1422.e12, figura E1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.jaci.2016.02.001"
+    },
+    "pmcid": "PMC4852952",
+    "recorte": "68,46,767,450"
+  },
+  "/img/clases/virus-sincitial-respiratorio-en-filamentos.webp": {
+    "alto": 489,
+    "ancho": 730,
+    "archivo": "viruses-10-00446-g003.jpg",
+    "credito": {
+      "fuente": "Ke Z, Dillard RS, Chirkova T, et al. Viruses. 2018;10(8):446, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/v10080446"
+    },
+    "pmcid": "PMC6116276",
+    "recorte": null
+  }
+}

@@ -8,25 +8,42 @@
  *  Una opinión por persona: calificar otra vez cambia la que tenía. En
  *  los cursos de Edvanta hay que estar inscrito; en los de otras
  *  plataformas la persona declara que lo hizo. Lo decide el servidor.
+ *
+ *  El formulario está siempre a la vista (Karla, 22-dic-2026). Quien no ha
+ *  entrado también puede escribir: al enviar se guarda el borrador en su
+ *  navegador, entra a su cuenta y lo encuentra como lo dejó.
  * ============================================================
  */
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { ArrowDown, Check, Star } from 'lucide-react';
-import { borrarMiOpinion, guardarMiOpinion, listaDeOpiniones } from '../../../lib/opiniones';
-import { Boton } from '../../edvanta/instituciones';
+import { borrarMiOpinion, guardarBorrador, guardarMiOpinion, leerBorrador, listaDeOpiniones, olvidarBorrador } from '../../../lib/opiniones';
 import { BotonAccion, Estrella, Estrellas, conComa, fechaLarga, plural } from './piezas';
 
 const PALABRAS = ['Muy malo', 'Malo', 'Regular', 'Bueno', 'Excelente'];
 
-function Formulario({ refCurso, exigeMatricula, mia, onGuardado, onCerrar }) {
-  const [nota, setNota] = useState(mia?.puntuacion || 0);
-  const [texto, setTexto] = useState(mia?.texto || '');
-  const [declaro, setDeclaro] = useState(false);
+const sitioDelBorrador = (refCurso) => `opinion-${refCurso}`;
+
+/** Lo que escribió antes de entrar a su cuenta, o null. */
+function borradorDeOpinion(refCurso) {
+  try {
+    const b = JSON.parse(leerBorrador(sitioDelBorrador(refCurso)) || 'null');
+    return b && typeof b === 'object' ? b : null;
+  } catch { return null; }
+}
+
+/** Sin `onCerrar`, el formulario está fijo en la página: ni roba el foco ni se cancela. */
+function Formulario({ refCurso, exigeMatricula, mia, urlEntrar, onGuardado, onCerrar }) {
+  const navigate = useNavigate();
+  const [borrador] = useState(() => (mia ? null : borradorDeOpinion(refCurso)));
+  const [nota, setNota] = useState(mia?.puntuacion || Number(borrador?.nota) || 0);
+  const [texto, setTexto] = useState(mia?.texto || borrador?.texto || '');
+  const [declaro, setDeclaro] = useState(Boolean(borrador?.declaro));
   const [error, setError] = useState('');
   const [guardando, setGuardando] = useState(false);
   const grupo = useRef(null);
 
-  useEffect(() => { grupo.current?.querySelector('[tabindex="0"]')?.focus(); }, []);
+  useEffect(() => { if (onCerrar) grupo.current?.querySelector('[tabindex="0"]')?.focus(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const elegir = (n) => { setNota(n); setError(''); };
   // Flechas para moverse entre estrellas, como en cualquier grupo de opciones.
@@ -43,6 +60,11 @@ function Formulario({ refCurso, exigeMatricula, mia, onGuardado, onCerrar }) {
     e.preventDefault();
     if (!nota) { setError('Elige de una a cinco estrellas.'); return; }
     if (!exigeMatricula && !declaro) { setError('Confirma que hiciste el curso antes de calificarlo.'); return; }
+    if (urlEntrar) {
+      guardarBorrador(sitioDelBorrador(refCurso), JSON.stringify({ nota, texto: texto.trim(), declaro }));
+      navigate(urlEntrar);
+      return;
+    }
     setGuardando(true);
     const r = await guardarMiOpinion(refCurso, { puntuacion: nota, texto: texto.trim(), declaro });
     setGuardando(false);
@@ -50,6 +72,7 @@ function Formulario({ refCurso, exigeMatricula, mia, onGuardado, onCerrar }) {
       setError(r.codigo === 'sin_permiso' ? 'Para calificar este curso tienes que estar inscrito en él.' : r.error);
       return;
     }
+    olvidarBorrador(sitioDelBorrador(refCurso));
     onGuardado(r.datos, 'Gracias. Tu opinión quedó publicada.');
   };
 
@@ -76,7 +99,8 @@ function Formulario({ refCurso, exigeMatricula, mia, onGuardado, onCerrar }) {
       {error && <small className="er" role="alert">{error}</small>}
       <div>
         <BotonAccion type="submit" cargando={guardando} espera="Guardando…">{mia ? 'Guardar cambios' : 'Enviar opinión'}</BotonAccion>
-        <button className="u-x" type="button" onClick={onCerrar}>Cancelar</button>
+        {onCerrar && <button className="u-x" type="button" onClick={onCerrar}>Cancelar</button>}
+        {urlEntrar && <span className="u-ent">Al enviar entras con tu cuenta. Lo que escribas queda guardado.</span>}
       </div>
     </form>
   );
@@ -172,14 +196,22 @@ export default function OpinionesDelCurso({ refCurso, urlVolver, datos, fallo, o
             <p className="u-nv" role="alert">No pudimos cargar las opiniones. <button type="button" className="u-x" onClick={onReintentar}>Reintentar</button></p>
           )}
 
-          {datos && !puede && <Boton to={`/cuenta?next=${encodeURIComponent(`${urlVolver}#opiniones`)}`} tono="s">Calificar el curso</Boton>}
-          {puede && !abierto && (
+          {datos && !mia && (
+            <Formulario
+              key={puede ? 'con-cuenta' : 'sin-cuenta'}
+              refCurso={refCurso}
+              exigeMatricula={datos.exigeMatricula}
+              urlEntrar={puede ? null : `/cuenta?next=${encodeURIComponent(`${urlVolver}#opiniones`)}`}
+              onGuardado={trasCambio}
+            />
+          )}
+          {puede && mia && !abierto && (
             <>
-              <BotonAccion tono="s" icono={Star} onClick={() => { setAviso(''); setAbierto(true); }}>{mia ? 'Cambiar mi opinión' : 'Calificar el curso'}</BotonAccion>
-              {mia && <button type="button" className="u-x u-qt" onClick={quitar} disabled={cargando}>Quitar mi opinión</button>}
+              <BotonAccion tono="s" icono={Star} onClick={() => { setAviso(''); setAbierto(true); }}>Cambiar mi opinión</BotonAccion>
+              <button type="button" className="u-x u-qt" onClick={quitar} disabled={cargando}>Quitar mi opinión</button>
             </>
           )}
-          {puede && abierto && <Formulario refCurso={refCurso} exigeMatricula={datos.exigeMatricula} mia={mia} onGuardado={trasCambio} onCerrar={() => setAbierto(false)} />}
+          {puede && mia && abierto && <Formulario refCurso={refCurso} exigeMatricula={datos.exigeMatricula} mia={mia} onGuardado={trasCambio} onCerrar={() => setAbierto(false)} />}
           {aviso && <p className="u-av" role="status">{aviso}</p>}
           {error && <p className="u-av er" role="alert">{error}</p>}
         </div>

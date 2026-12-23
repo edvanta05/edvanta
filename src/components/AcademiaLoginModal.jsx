@@ -130,12 +130,10 @@ export default function AcademiaLoginModal({ isOpen, onClose }) {
     return () => { cancelled = true; };
   }, [googleConfig, academiaGoogleLogin, isOpen, mode, onClose, privacyAccepted, supabaseConfigured]);
 
+  // Directo: el texto bajo el botón dice que al continuar se aceptan los
+  // términos y la política, igual que en /cuenta. No se pide otra casilla.
   const handleGoogleRedirect = async () => {
     setError('');
-    if (mode === 'register' && !privacyAccepted) {
-      setError('Marca la aceptación de privacidad para activar el registro con Google.');
-      return;
-    }
     const result = await loginWithGoogle({ redirectPath: '/app', next: returnPath() });
     if (result?.error) setError(result.error);
   };
@@ -199,20 +197,16 @@ export default function AcademiaLoginModal({ isOpen, onClose }) {
               <button
                 type="button"
                 onClick={handleGoogleRedirect}
-                disabled={loading || (mode === 'register' && !privacyAccepted)}
-                className="inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-md border border-edvanta-strong bg-white px-4 text-sm font-semibold text-edvanta-deep transition-colors hover:bg-edvanta-bg disabled:cursor-not-allowed disabled:opacity-50"
+                disabled={loading}
+                className="ed-btn ed-btn--primary w-full"
               >
-                <GoogleIcon /> Continuar con Google
+                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-white" aria-hidden="true"><GoogleIcon /></span> Continuar con Google
               </button>
               <p className="text-center text-xs leading-4 text-edvanta-muted">
-                Solo pedimos tu nombre y correo. Al continuar aceptas la{' '}
+                Solo pedimos tu nombre y correo. Al continuar aceptas los{' '}
+                <Link to="/terminos" target="_blank" className="font-semibold text-teal-700 hover:underline">términos</Link> y la{' '}
                 <Link to="/privacidad" target="_blank" className="font-semibold text-teal-700 hover:underline">política de privacidad</Link>.
               </p>
-              {mode === 'register' && !privacyAccepted && (
-                <p className="rounded-md border border-edvanta-border bg-edvanta-bg px-3 py-2 text-center text-xs text-edvanta-muted">
-                  Marca la aceptación de privacidad para activar el registro con Google.
-                </p>
-              )}
               <div className="flex items-center gap-3 text-xs uppercase text-edvanta-subtle">
                 <span className="h-px flex-1 bg-edvanta-border" />
                 <span>o continúa con correo</span>

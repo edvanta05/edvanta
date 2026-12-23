@@ -115,10 +115,8 @@ export default function AuthScreen({ onSuccess }) {
   const handleGoogle = async () => {
     setFormError('');
     setAuthError('');
-    if (mode === 'register' && !privacyAccepted) {
-      setFormError('Debes aceptar los términos y la política de privacidad antes de crear la cuenta con Google.');
-      return;
-    }
+    // Directo: el texto bajo el botón dice que al continuar se aceptan los
+    // términos y la política. No se pide otra casilla.
     try {
       // Se vuelve exactamente a la pantalla que la persona estaba usando
       // (NutriFST, menús, síntomas...), no siempre al panel.
@@ -254,9 +252,9 @@ export default function AuthScreen({ onSuccess }) {
                 type="button"
                 onClick={handleGoogle}
                 disabled={!supabaseConfigured || submitting || googleEnabled === false}
-                className="mt-6 flex min-h-12 w-full items-center justify-center gap-3 rounded-xl border border-[#e5dceb] bg-white text-sm font-bold text-[#0A2540] hover:bg-[#faf8fd] disabled:cursor-not-allowed disabled:opacity-50"
+                className="mt-6 flex min-h-12 w-full items-center justify-center gap-3 rounded-xl bg-[#0A2540] text-sm font-bold text-white hover:bg-[#14365c] disabled:cursor-not-allowed disabled:opacity-50"
               >
-                <GoogleIcon /> Continuar con Google
+                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-white" aria-hidden="true"><GoogleIcon /></span> Continuar con Google
               </button>
               <p className="mt-2 text-center text-[11px] leading-4 text-slate-500">
                 Solo pedimos tu nombre y correo. Al continuar aceptas los{' '}
@@ -316,7 +314,7 @@ export default function AuthScreen({ onSuccess }) {
             <button
               type="submit"
               disabled={!supabaseConfigured || submitting}
-              className="min-h-12 w-full rounded-xl bg-[#0A2540] text-sm font-bold text-white hover:bg-[#123b5f] disabled:opacity-50"
+              className={`min-h-12 w-full rounded-xl text-sm font-bold disabled:opacity-50 ${mode === 'reset' ? 'bg-[#0A2540] text-white hover:bg-[#123b5f]' : 'border border-[#0A2540] bg-white text-[#0A2540] hover:bg-[#faf8fd]'}`}
             >
               {submitting ? 'Cargando...' : mode === 'login' ? 'Iniciar sesión' : mode === 'register' ? 'Crear mi cuenta' : 'Enviar enlace'}
             </button>

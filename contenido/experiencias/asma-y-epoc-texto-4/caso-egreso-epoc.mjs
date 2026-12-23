@@ -129,7 +129,7 @@ export default {
     {
       titulo: 'Alguien le cogió la mano',
       parrafos: [
-        'Llamas al hospital con todo en una hoja. El losartán se había quedado por fuera: lo reinician. El ipratropio por horario se retira y queda el salbutamol para el ahogo. El omeprazol era para esos días de hospital: se suspende con la prednisona. Y cambian el inhalador de polvo por uno presurizado, con budesonida, formoterol y glicopirronio. Ese lo puede usar con cámara.',
+        'Llamas al hospital con todo en una hoja. El losartán se había quedado por fuera: lo reinician. El ipratropio por horario se retira y queda el salbutamol para el ahogo. El omeprazol era para esos días de hospital: se suspende. Y cambian el inhalador de polvo por uno presurizado, con budesonida, formoterol y glicopirronio. Ese lo puede usar con cámara.',
         'La bolsa pasó de seis medicamentos a cuatro, y en dos días serán tres. La hija los escribe en un cuaderno, con la hora al lado.',
         'La llamas al tercer día. La seño contesta: durmió mejor, el nuevo inhalador no la cansa y le mide la presión un nieto. La cita con el médico es en dos semanas y la rehabilitación empieza en tres [4,12].',
         'Mes y medio después vuelve caminando sola. Cuenta que en la casa ya compraron estufa de gas. Y trae una queja: en la rehabilitación la ponen a pedalear. «A mis años», dice, y se le nota el orgullo. Le recuerdas que antes de cuatro meses hay que revisar todo de nuevo: cómo está, qué usa y si los tres medicamentos se quedan.',

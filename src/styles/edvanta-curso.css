@@ -380,7 +380,12 @@
 :where(.pg) .dl{z-index:60}
 :where(.pg) .dl-c{margin:auto}
 :where(.pg) .dl .dl-a{color:#1f666c;font-weight:600;font-size:15.5px;margin:0 0 14px}
-:where(.pg) .dl-n{display:block;text-align:center;font-size:13.5px;line-height:1.4;color:#4a5a73}
+:where(.pg) .dl-n{display:block;text-align:center;font-size:13.5px;line-height:1.4;color:#4a5a73;margin-top:10px}
+:where(.pg) .dl-n a{color:#1f666c;text-decoration:underline}
+.pg .dl-g i{background:#fff}
+.pg .dl-g .i{width:20px;height:20px}
+:where(.pg) .dl-o{display:flex;align-items:center;gap:14px;margin:20px 0 4px;font-size:14.5px;color:#4a5a73}
+:where(.pg) .dl-o::before,:where(.pg) .dl-o::after{content:"";flex:1;height:1px;background:#d9d7e6}
 .pg a.dl-y{display:grid;place-items:center;color:#152d60}
 :where(.pg) .dl-y:disabled{opacity:.6;cursor:default}
 .pg .bt[aria-busy]{opacity:.75;cursor:progress}
@@ -454,6 +459,7 @@
 :where(.pg) .u-dc .i{width:26px;height:26px;padding:4px;border-radius:9px;border:1.5px solid #8d87ab;background:#fff;color:transparent;stroke-width:3}
 :where(.pg) .u-dc .on .i{background:#27747b;border-color:#27747b;color:#fff}
 .pg .u-cf .er{margin:14px 0 0}
+:where(.pg) .u-ent{flex:1 1 220px;font-size:15px;line-height:1.45;color:#4a436f}
 .pg p.u-av{font-size:16px;font-weight:600;color:#1f666c;margin-top:14px}
 .pg p.u-av.er{color:#a1283b}
 :where(.pg) .u-fo{display:flex;align-items:center;justify-content:space-between;gap:8px 20px;flex-wrap:wrap;font-weight:600;border-bottom:1px solid #d9d7e6;padding-bottom:14px}
