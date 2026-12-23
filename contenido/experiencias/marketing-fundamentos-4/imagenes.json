@@ -1,0 +1,74 @@
+{
+  "/img/clases/mapa-de-factores-de-exito-de-campanas-de-salud.webp": {
+    "alto": 427,
+    "ancho": 750,
+    "archivo": "pone.0294372.g002.jpg",
+    "credito": {
+      "fuente": "Kite J, Thomas M, Bellew B, et al. PLoS One. 2024;19(4):e0294372, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0294372"
+    },
+    "pmcid": "PMC11020842",
+    "recorte": null
+  },
+  "/img/clases/mezcla-de-marketing-en-campanas-de-reduccion-de-sal.webp": {
+    "alto": 630,
+    "ancho": 800,
+    "archivo": "gh-20-1-1478-g3.jpg",
+    "credito": {
+      "fuente": "Sommariva S, Wimbish D, Mayes S, et al. Glob Heart. 2025;20(1):100, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.5334/gh.1478"
+    },
+    "pmcid": "PMC12551645",
+    "recorte": null
+  },
+  "/img/clases/modelo-re-aim-de-planeacion-y-evaluacion.webp": {
+    "alto": 561,
+    "ancho": 669,
+    "archivo": "fpubh-07-00064-g0001.jpg",
+    "credito": {
+      "fuente": "Glasgow RE, Harden SM, Gaglio B, et al. Front Public Health. 2019;7:64, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fpubh.2019.00064"
+    },
+    "pmcid": "PMC6450067",
+    "recorte": null
+  },
+  "/img/clases/productos-comprados-para-sintomas-nasales-en-farmacia.webp": {
+    "alto": 246,
+    "ancho": 567,
+    "archivo": "40733_2017_36_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Tan R, Cvetkovski B, Kritikos V, et al. Asthma Res Pract. 2017;3:8, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s40733-017-0036-z"
+    },
+    "pmcid": "PMC5696909",
+    "recorte": null
+  },
+  "/img/clases/recetas-de-antibioticos-por-edad-tras-una-campana.webp": {
+    "alto": 378,
+    "ancho": 661,
+    "archivo": "pmed.1000084.g003.jpg",
+    "credito": {
+      "fuente": "Sabuncu E, David J, Bernède-Bauduin C, et al. PLoS Med. 2009;6(6):e1000084, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pmed.1000084"
+    },
+    "pmcid": "PMC2683932",
+    "recorte": null
+  },
+  "/img/clases/reconocer-la-rinitis-alergica-en-la-farmacia.webp": {
+    "alto": 538,
+    "ancho": 746,
+    "archivo": "pharmacy-08-00085-g001.jpg",
+    "credito": {
+      "fuente": "Lourenço O, Bosnic-Anticevich S, Costa E, et al. Pharmacy (Basel). 2020;8(2):85, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmacy8020085"
+    },
+    "pmcid": "PMC7355936",
+    "recorte": null
+  }
+}
