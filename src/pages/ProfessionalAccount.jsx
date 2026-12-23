@@ -73,6 +73,8 @@ export default function ProfessionalAccount() {
   const [success, setSuccess] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [verClave, setVerClave] = useState(false);
+  // Al crear la cuenta, el formulario del correo sale solo si se pide.
+  const [conCorreo, setConCorreo] = useState(false);
   // Cuenta creada, falta confirmar el correo: se guarda a quién se le envió.
   const [porConfirmar, setPorConfirmar] = useState('');
   const [reenvioEn, setReenvioEn] = useState(0);
@@ -379,14 +381,22 @@ export default function ProfessionalAccount() {
                 <div className="mt-5 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm leading-6 text-amber-900">El registro todavía no está configurado en este entorno.</div>
               )}
 
-              <button type="button" onClick={handleGoogle} disabled={!supabaseConfigured || submitting} className="ed-btn ed-btn--primary mt-6 w-full">
-                <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-white" aria-hidden="true"><IconoGoogle /></span> Continuar con Google
+              <button type="button" onClick={handleGoogle} disabled={!supabaseConfigured || submitting} data-google="principal" className="ed-btn ed-btn--primary mt-6 w-full" style={{ minHeight: 72, fontSize: 'clamp(.94rem, 4.5vw, 1.2rem)', gap: 10, paddingInline: 8, whiteSpace: 'nowrap' }}>
+                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-white" aria-hidden="true"><IconoGoogle className="h-7 w-7" /></span> {mode === 'register' ? 'Inscribirme con Google' : 'Entrar con Google'}
               </button>
+              <p className="mt-3 text-center text-sm font-bold text-edvanta-deep">Un solo toque: sin contraseña{mode === 'register' ? ' y sin confirmar el correo' : ''}.</p>
               <p className="mt-2 text-center text-xs leading-4 text-edvanta-subtle">
                 Solo pedimos tu nombre y correo. Al continuar aceptas los{' '}
                 <Link to="/terminos" target="_blank" className="font-semibold text-edvanta-tealdark">términos</Link> y la{' '}
                 <Link to="/privacidad" target="_blank" className="font-semibold text-edvanta-tealdark">política de privacidad</Link>.
               </p>
+              {mode === 'register' && !conCorreo ? (
+                <div className="mt-4 space-y-3">
+                  {aviso}
+                  <button type="button" onClick={() => { setConCorreo(true); setFormError(''); }} className="min-h-12 w-full text-sm font-semibold text-edvanta-muted underline underline-offset-2">Prefiero usar mi correo</button>
+                </div>
+              ) : (
+              <>
               <div className="my-5 flex items-center gap-3 text-xs text-edvanta-subtle"><span className="h-px flex-1 bg-slate-200" /><span>o usa tu correo</span><span className="h-px flex-1 bg-slate-200" /></div>
 
               <form onSubmit={handleSubmit} className="space-y-4" noValidate>
@@ -420,6 +430,8 @@ export default function ProfessionalAccount() {
                   <a href={ayuda} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('signup_help_whatsapp', { compra, paso: 'formulario' })} className="flex min-h-11 items-center justify-center gap-1.5 text-sm font-bold text-edvanta-tealdark"><MessageCircle className="h-4 w-4" aria-hidden="true" /> ¿Algo no funciona? Te ayudamos por WhatsApp</a>
                 )}
               </form>
+              </>
+              )}
             </div>
             )}
           </div>
