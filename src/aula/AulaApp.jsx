@@ -30,6 +30,7 @@ const Resumen = lazy(() => import('./pages/admin/Resumen'));
 const Finanzas = lazy(() => import('./pages/admin/Finanzas'));
 const Estadistica = lazy(() => import('./pages/admin/Estadistica'));
 const Embudo = lazy(() => import('./pages/admin/Embudo'));
+const Correos = lazy(() => import('./pages/admin/Correos'));
 const ImportarLista = lazy(() => import('./pages/admin/ImportarLista'));
 const Cursos = lazy(() => import('./pages/admin/Cursos'));
 const Seguimiento = lazy(() => import('./pages/admin/Seguimiento'));
@@ -118,6 +119,7 @@ const TITLES = [
   [/^\/aula\/admin\/empresas/, 'Empresas'],
   [/^\/aula\/admin\/grupos/, 'Grupos'],
   [/^\/aula\/admin\/seguimiento/, 'Seguimiento de estudiantes'],
+  [/^\/aula\/admin\/correos/, 'Correos automáticos y campañas'],
   [/^\/aula\/admin\/contactos\/importar/, 'Cargar una lista de correos'],
   [/^\/aula\/admin\/contactos/, 'Contactos y correos'],
   [/^\/aula\/admin\/embudo/, 'Embudo de ventas'],
@@ -217,6 +219,7 @@ export default function AulaApp() {
             <Route path="participantes/:id" element={<ParticipanteDetalle />} />
             <Route path="seguimiento" element={fullPage(<Seguimiento />)} />
             <Route path="contactos" element={fullPage(<Contactos />)} />
+            <Route path="correos" element={<Correos />} />
             <Route path="contactos/importar" element={<ImportarLista />} />
             <Route path="embudo" element={<Embudo />} />
             <Route path="finanzas" element={<Finanzas />} />

@@ -704,6 +704,37 @@ export const PLANTILLAS = {
     };
   },
 
+  // Pedir la calificación. Apagado hasta que administración lo encienda en el
+  // panel (correo-opiniones.js). La estrella abre la ficha con esa nota
+  // marcada; la opinión se guarda cuando la persona la envía allí.
+  'opinion-curso': ({ nombre, curso, termino, fichaUrl }) => {
+    const n = primerNombre(nombre);
+    const opinar = (nota) => conUtm(`${fichaUrl}${nota ? `?estrellas=${nota}` : ''}#opiniones`, 'ciclo', 'opinion-curso');
+    const estrella = (i) => `<td align="center" style="padding:0 5px;"><a href="${esc(opinar(i))}" target="_blank" aria-label="${i === 1 ? '1 estrella' : `${i} estrellas`}" style="display:block;font-family:Arial,sans-serif;font-size:40px;line-height:48px;color:#B7791F;text-decoration:none;">&#9733;</a><span class="e-g" style="font-family:Arial,sans-serif;font-size:14px;line-height:20px;color:#55667C;">${i}</span></td>`;
+    return {
+      asunto: conNombre(nombre, `¿cómo te fue con ${temaDelCurso(curso)}?`),
+      pre: 'Califícalo con una a cinco estrellas. Toma un minuto.',
+      hero: {
+        tono: 'lila', centro: true, titulo: '¿Cómo te fue con el curso?',
+        texto: `${n ? `${esc(n)}, ${termino ? 'terminaste' : 'ya hiciste más de la mitad de'}` : termino ? 'Terminaste' : 'Ya hiciste más de la mitad de'} ${esc(temaDelCurso(curso))}. Tu opinión le ayuda a otra persona a decidir si es para ella.`,
+      },
+      cuerpo: [
+        titular('Elige tus estrellas', { centro: true }),
+        `<table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin:0 auto 22px;"><tr>${[1, 2, 3, 4, 5].map(estrella).join('')}</tr></table>`,
+        parrafo('Se abre la página del curso con tu nota marcada. Allí escribes, si quieres, qué aprendiste y qué mejorarías, y la envías con tu cuenta.'),
+        parrafo('Publicamos las buenas y las malas. Las críticas nos dicen qué clase hay que arreglar.', 'margin:0 0 20px;'),
+        boton('Escribir mi opinión', opinar()),
+      ].join(''),
+      firmado: true,
+      marketing: true,
+      motivo: 'Recibes este correo porque estudias un curso en Edvanta.',
+      opciones: {
+        certificado: null,
+        whatsapp: { titulo: '¿Algo no funcionó?', texto: 'Cuéntanos por WhatsApp y lo revisamos.', url: wa(`${soy(nombre)} Tengo un comentario sobre el curso ${curso}.`) },
+      },
+    };
+  },
+
   novedades: ({ nombre, area, siteUrl }) => {
     const r = recomendacionDeArea(area);
     const u = (x) => conUtm(x, 'ciclo', 'novedades');
