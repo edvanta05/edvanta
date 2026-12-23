@@ -1,0 +1,74 @@
+{
+  "/img/clases/afirmaciones-de-anuncios-contrastadas-con-sus-estudios.webp": {
+    "alto": 756,
+    "ancho": 600,
+    "archivo": "1472-6947-8-61-1.jpg",
+    "credito": {
+      "fuente": "Santiago MG, Bucher HC, Nordmann AJ. BMC Med Inform Decis Mak. 2008;8:61, figura 1",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.1186/1472-6947-8-61"
+    },
+    "pmcid": "PMC2631602",
+    "recorte": null
+  },
+  "/img/clases/demora-en-sancionar-anuncios-enganosos-en-suecia.webp": {
+    "alto": 601,
+    "ancho": 782,
+    "archivo": "pone.0062609.g003.jpg",
+    "credito": {
+      "fuente": "Zetterqvist AV, Mulinari S. PLoS One. 2013;8(5):e62609, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0062609"
+    },
+    "pmcid": "PMC3641086",
+    "recorte": null
+  },
+  "/img/clases/llamadas-por-intoxicacion-con-acetaminofen-en-suiza.webp": {
+    "alto": 803,
+    "ancho": 1400,
+    "archivo": "jamanetwopen-e2022897-g002.jpg",
+    "credito": {
+      "fuente": "Martinez-De la Torre A, Weiler S, Bräm DS, et al. JAMA Netw Open. 2020;3(10):e2022897, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2020.22897"
+    },
+    "pmcid": "PMC7593813",
+    "recorte": null
+  },
+  "/img/clases/mecanismo-de-interacciones-del-hiperico.webp": {
+    "alto": 614,
+    "ancho": 709,
+    "archivo": "BPH-177-1212-g003.jpg",
+    "credito": {
+      "fuente": "Nicolussi S, Drewe J, Butterweck V, et al. Br J Pharmacol. 2020;177(6):1212–26, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1111/bph.14936"
+    },
+    "pmcid": "PMC7056460",
+    "recorte": null
+  },
+  "/img/clases/revision-sobre-influenciadores-que-promocionan-medicamentos.webp": {
+    "alto": 836,
+    "ancho": 780,
+    "archivo": "jamanetwopen-e262738-g001.jpg",
+    "credito": {
+      "fuente": "Gell S, Dave S, Willis E, et al. JAMA Netw Open. 2026;9(3):e262738, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2026.2738"
+    },
+    "pmcid": "PMC13010202",
+    "recorte": null
+  },
+  "/img/clases/suplementos-adulterados-segun-advertencias-de-la-fda.webp": {
+    "alto": 351,
+    "ancho": 780,
+    "archivo": "jamanetwopen-1-e183337-g001.jpg",
+    "credito": {
+      "fuente": "Tucker J, Fischer T, Upjohn L, et al. JAMA Netw Open. 2018;1(6):e183337, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2018.3337"
+    },
+    "pmcid": "PMC6324457",
+    "recorte": null
+  }
+}

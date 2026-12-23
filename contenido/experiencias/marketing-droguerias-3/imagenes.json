@@ -1,0 +1,74 @@
+{
+  "/img/clases/compras-en-cajas-con-productos-saludables.webp": {
+    "alto": 494,
+    "ancho": 796,
+    "archivo": "ijerph-17-08611-g001.jpg",
+    "credito": {
+      "fuente": "Huitink M, Poelman MP, Seidell JC, et al. Int J Environ Res Public Health. 2020;17(22):8611, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijerph17228611"
+    },
+    "pmcid": "PMC7699573",
+    "recorte": null
+  },
+  "/img/clases/efecto-de-la-ubicacion-de-productos-en-tiendas.webp": {
+    "alto": 676,
+    "ancho": 755,
+    "archivo": "nuaa024f2.jpg",
+    "credito": {
+      "fuente": "Shaw SC, Ntani G, Baird J, et al. Nutr Rev. 2020;78(12):1030–45, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1093/nutrit/nuaa024"
+    },
+    "pmcid": "PMC7666915",
+    "recorte": null
+  },
+  "/img/clases/etiquetas-de-venta-libre-con-advertencia-frontal.webp": {
+    "alto": 443,
+    "ancho": 784,
+    "archivo": "41235_2021_307_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Harben AL, Kashy DA, Esfahanian S, et al. Cogn Res Princ Implic. 2021;6:40, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s41235-021-00307-z"
+    },
+    "pmcid": "PMC8153101",
+    "recorte": null
+  },
+  "/img/clases/factores-de-errores-de-dispensacion-en-farmacias.webp": {
+    "alto": 522,
+    "ancho": 778,
+    "archivo": "12875_2024_2428_Fig4_HTML.jpg",
+    "credito": {
+      "fuente": "Mäkinen E, Holmström AR, Airaksinen M, et al. BMC Prim Care. 2024;25:183, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12875-024-02428-y"
+    },
+    "pmcid": "PMC11118726",
+    "recorte": null
+  },
+  "/img/clases/importancia-de-los-servicios-de-farmacia-para-el-publico.webp": {
+    "alto": 490,
+    "ancho": 709,
+    "archivo": "12913_2019_3987_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Policarpo V, Romano S, António JHC, et al. BMC Health Serv Res. 2019;19:186, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12913-019-3987-3"
+    },
+    "pmcid": "PMC6429700",
+    "recorte": null
+  },
+  "/img/clases/modelo-de-calidad-de-servicio-y-lealtad-en-farmacias.webp": {
+    "alto": 348,
+    "ancho": 1400,
+    "archivo": "12913_2026_15546_Fig1_HTML.webp",
+    "credito": {
+      "fuente": "Nguyen TTX, Ho TM, Doan DA, et al. BMC Health Serv Res. 2026;26:1744, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12913-026-15546-3"
+    },
+    "pmcid": "PMC13818194",
+    "recorte": null
+  }
+}

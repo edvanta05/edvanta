@@ -12,6 +12,8 @@
  * ============================================================
  */
 
+import { CURSOS as CURSOS_DE_LA_ESCUELA } from '../../../scripts/datos/escuela-marketing.mjs';
+
 export const ESCUELA_MARKETING = {
   slug: 'marketing-y-comunicacion-farmaceutica',
   nombre: 'Escuela de Marketing y Comunicación Farmacéutica',
@@ -35,7 +37,7 @@ export const AREAS_MARKETING = [
       'Construir una propuesta de valor con límites claros.',
       'Planear contenidos para un ciclo o lanzamiento.',
     ],
-    programas: ['marketing-farmaceutico'],
+    programas: ['fundamentos-del-marketing-farmaceutico', 'publicidad-y-promocion-etica-de-medicamentos', 'marketing-en-droguerias-y-farmacias', 'marketing-farmaceutico'],
     servicios: ['estrategia-y-posicionamiento'],
     tono: 'lavanda',
   },
@@ -49,7 +51,7 @@ export const AREAS_MARKETING = [
       'Explicar información de producto con claridad.',
       'Dar seguimiento a compromisos y objeciones.',
     ],
-    programas: ['visita-medica-y-comunicacion-de-valor'],
+    programas: ['visita-medica-y-comunicacion-basada-en-evidencia', 'visita-medica-y-comunicacion-de-valor'],
     servicios: ['materiales-comerciales'],
     tono: 'menta',
   },
@@ -77,7 +79,7 @@ export const AREAS_MARKETING = [
       'Adaptar un tema a distintos niveles de conocimiento.',
       'Revisar claridad, tono y llamadas a la acción.',
     ],
-    programas: ['contenidos-educativos-en-salud'],
+    programas: ['marketing-digital-farmaceutico', 'contenidos-educativos-en-salud'],
     servicios: ['contenido-digital-y-video'],
     tono: 'lavanda',
   },
@@ -87,7 +89,46 @@ export const AREAS_MARKETING = [
  * Programas propuestos. Estado `en_desarrollo`: no se venden, no
  * tienen fecha ni certificado anunciado y no entran en el sitemap.
  */
+/*
+ * Los cinco cursos de la escuela, en preparación en el aula (migraciones 250
+ * a 270). Sus títulos y temarios salen de scripts/datos/escuela-marketing.mjs,
+ * la misma fuente que crea los cursos: aquí no se escriben a mano.
+ */
+const AREA_DE_CURSO = {
+  fundamentos: 'marketing-farmaceutico',
+  promocion: 'marketing-farmaceutico',
+  visita: 'visita-medica',
+  digital: 'contenido-educativo',
+  droguerias: 'marketing-farmaceutico',
+};
+
+const slugDeCurso = (titulo) => titulo
+  .toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  .replace(/^curso de /, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+const cursoComoPrograma = (c) => ({
+  slug: slugDeCurso(c.title),
+  area: AREA_DE_CURSO[c.clave],
+  nombre: c.title.replace(/^Curso de /, ''),
+  linea: 'Curso de la escuela',
+  enPreparacion: true,
+  resumen: c.short,
+  publico: c.audience,
+  resultado: `${c.objective}`,
+  resultados: c.outcomes,
+  temario: c.unidades.map((u) => ({ titulo: u.titulo, desc: u.clases.map((k) => k.titulo).join(' · ') })),
+  metodologia: 'Doce clases en texto de unos 30 minutos, en cuatro unidades. Cada clase tiene lectura con fuentes citadas, figuras de revistas científicas con licencia abierta, ejemplo resuelto, práctica, caso y preguntas de comprobación.',
+  faq: [
+    { q: '¿El curso ya está disponible?', a: 'No. Está en preparación en el aula: sus doce clases están escritas y pendientes de revisión editorial. Todavía no tiene fecha de apertura ni matrícula publicada.' },
+    { q: '¿Incluye certificado?', a: 'No lo anunciamos todavía. Las condiciones del certificado se publicarán cuando el curso abra.' },
+    { q: '¿Puedo dejar mis datos?', a: 'Sí. El formulario de esta página registra tu interés para avisarte cuando el curso abra.' },
+  ],
+});
+
+export const CURSOS_EN_PREPARACION = CURSOS_DE_LA_ESCUELA.map(cursoComoPrograma);
+
 export const PROGRAMAS_MARKETING = [
+  ...CURSOS_EN_PREPARACION,
   {
     slug: 'marketing-farmaceutico',
     area: 'marketing-farmaceutico',
@@ -522,7 +563,7 @@ export const FAQ_MARKETING = [
   },
   {
     q: '¿Qué programas están abiertos hoy?',
-    a: 'Ningún programa nuevo de esta escuela tiene fecha de apertura ni matrícula publicada. Los cursos que ya existen en el catálogo se consultan en /cursos.',
+    a: 'Ninguno todavía. Los cinco primeros cursos de la escuela están en preparación en el aula y ningún programa tiene fecha de apertura ni matrícula publicada. Los cursos que ya existen en el catálogo se consultan en /cursos.',
   },
   {
     q: '¿Cómo se personaliza una propuesta para una empresa?',

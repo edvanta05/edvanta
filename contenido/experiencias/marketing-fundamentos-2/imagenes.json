@@ -1,0 +1,74 @@
+{
+  "/img/clases/beneficio-clinico-anadido-de-632-medicamentos-en-francia.webp": {
+    "alto": 482,
+    "ancho": 798,
+    "archivo": "jamainternmed-e236249-g001.jpg",
+    "credito": {
+      "fuente": "Osipenko L, Potey P, Perez B, et al. JAMA Intern Med. 2023;184(1):46–52, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamainternmed.2023.6249"
+    },
+    "pmcid": "PMC10660249",
+    "recorte": null
+  },
+  "/img/clases/creencias-de-necesidad-y-adherencia-metaanalisis.webp": {
+    "alto": 1362,
+    "ancho": 702,
+    "archivo": "pone.0080633.g002.jpg",
+    "credito": {
+      "fuente": "Horne R, Chapman SCE, Parham R, et al. PLoS One. 2013;8(12):e80633, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0080633"
+    },
+    "pmcid": "PMC3846635",
+    "recorte": null
+  },
+  "/img/clases/desenlaces-reportados-por-pacientes-en-fichas-tecnicas.webp": {
+    "alto": 652,
+    "ancho": 783,
+    "archivo": "41687_2021_402_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Haag S, Junge L, Lotz F, et al. J Patient Rep Outcomes. 2021;5:127, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s41687-021-00402-1"
+    },
+    "pmcid": "PMC8651888",
+    "recorte": null
+  },
+  "/img/clases/factores-que-separan-patrones-de-adherencia-en-fibrosis-quistica.webp": {
+    "alto": 649,
+    "ancho": 787,
+    "archivo": "12890_2020_1202_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Szczesniak RD, Pestian T, Duan LL, et al. BMC Pulm Med. 2020;20:174, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12890-020-01202-x"
+    },
+    "pmcid": "PMC7301999",
+    "recorte": null
+  },
+  "/img/clases/modelo-conceptual-de-lo-que-importa-al-paciente-con-mieloma.webp": {
+    "alto": 728,
+    "ancho": 709,
+    "archivo": "41687_2020_242_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Gries KS, Fastenau J. J Patient Rep Outcomes. 2020;4:74, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s41687-020-00242-5"
+    },
+    "pmcid": "PMC7462947",
+    "recorte": null
+  },
+  "/img/clases/seleccion-de-tuits-sobre-antidiabeticos.webp": {
+    "alto": 467,
+    "ancho": 776,
+    "archivo": "diabetes_v6i1e24681_fig1.jpg",
+    "credito": {
+      "fuente": "Golder S, Bach M, O'Connor K, et al. JMIR Diabetes. 2021;6(1):e24681, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/24681"
+    },
+    "pmcid": "PMC7872831",
+    "recorte": null
+  }
+}

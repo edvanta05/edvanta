@@ -1,9 +1,9 @@
 /** Salas de estudio: encontrar una, unirse o abrir la propia. */
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { MessagesSquare, Plus } from 'lucide-react';
+import { Activity, MessagesSquare, Plus } from 'lucide-react';
 import { get, post } from '../api';
-import { AREAS, Campo, Carga, Falla, Opciones, Puntos, useAccion, Vacio } from '../comunidad/piezas';
+import { AREAS, Campo, Carga, Falla, haceCuanto, Opciones, Puntos, useAccion, Vacio } from '../comunidad/piezas';
 import { useAsync } from '../hooks';
 import { plural } from '../labels';
 import { ConfirmDialog } from '../ui/Dialog';
@@ -49,6 +49,9 @@ function TarjetaDeSala({ sala, alUnirme, alSalir, ocupado }) {
       <img src={sala.imagen} width="640" height="360" loading="lazy" alt="" />
       <div>
         <span className="lb">{sala.areaNombre}</span><h3>{sala.nombre}</h3><p>{sala.descripcion || 'Sala abierta por la comunidad.'}</p>
+        {(sala.mensajes7 > 0 || sala.ultimoMensaje) && (
+          <small className="rs-act"><Activity className="i" aria-hidden="true" />{sala.mensajes7 > 0 ? `${plural(sala.mensajes7, 'mensaje')} esta semana` : `Último mensaje ${haceCuanto(sala.ultimoMensaje)}`}</small>
+        )}
         {sala.soyMiembro
           ? <div className="rto"><Puntos hechos={Math.min(sala.reto, sala.misAportes)} total={sala.reto} />Reto: {Math.min(sala.reto, sala.misAportes)} de {sala.reto} aportes esta semana</div>
           : <small className="pjg">{sala.integrantes ? plural(sala.integrantes, 'integrante') : 'Puedes ser la primera persona en entrar'}</small>}

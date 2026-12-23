@@ -7,7 +7,10 @@ import { get, patch, post, del, put } from '../../api';
 import { useAsync } from '../../hooks';
 import { Button } from '../../ui/Button';
 import { ConfirmDialog } from '../../ui/Dialog';
-import { PageHeader } from '../../ui/Page';
+import { Card, PageHeader, StatCard } from '../../ui/Page';
+import { COLOR, ComoTabla, Lineas } from '../../ui/Graficas';
+import { entero } from '../../formato';
+import { PenLine, Repeat, Timer, Users } from 'lucide-react';
 import { useToast } from '../../ui/Toast';
 
 const ESTADO = {
@@ -109,7 +112,58 @@ function Proyecto({ p, hacer, ocupado }) {
   );
 }
 
-const PARTES = [['proyectos', 'Proyectos'], ['reportes', 'Reportes']];
+const PARTES = [['proyectos', 'Proyectos'], ['reportes', 'Reportes'], ['actividad', 'Actividad y retención']];
+const MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+const semanaCorta = (ymd) => `${Number(ymd.slice(8, 10))} ${MES[Number(ymd.slice(5, 7)) - 1]}`;
+const porc = (x) => (x === null || x === undefined ? '—' : `${String(x).replace('.', ',')} %`);
+const minutos = (m) => (m === null ? '—' : m < 60 ? `${m} min` : m < 1440 ? `${Math.round(m / 60)} h` : `${Math.round(m / 1440)} d`);
+
+/** Si la comunidad vuelve: activos, quién crea, cuánto tardan en responder y cohortes por semana. */
+function Actividad() {
+  const m = useAsync(({ signal }) => get('/admin/comunidad/metricas', { signal }), []);
+  if (m.error) return <p role="alert" className={TARJETA}>{m.error.message} <button type="button" className="underline" onClick={m.reload}>Volver a intentar</button></p>;
+  if (!m.data) return <p role="status" className={TARJETA}>Calculando…</p>;
+  const { resumen: r, semanas, retencion } = m.data;
+  const filas = semanas.map((x) => ({ ...x, corto: semanaCorta(x.semana) }));
+  const titulo = (x) => `Semana del ${semanaCorta(x.semana)}`;
+  return (
+    <div className="space-y-6">
+      <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+        <StatCard label="Activos en 7 días" value={entero(r.activos7)} icon={Users} tone="primary" hint={`${entero(r.activosHoy)} hoy · ${entero(r.activos28)} en 28 días`} />
+        <StatCard label="Frecuencia de regreso" value={porc(r.pegajosidad)} icon={Repeat} hint="Activos promedio por día sobre los activos del mes" />
+        <StatCard label="Crean contenido" value={porc(r.participacion)} icon={PenLine} hint={`${entero(r.creadores28)} personas publicaron en 28 días`} />
+        <StatCard label="Primera respuesta" value={minutos(r.minutosPrimeraRespuesta)} icon={Timer} tone={r.preguntasSinRespuesta ? 'warning' : 'neutral'} hint={r.preguntasSinRespuesta ? `Mediana. ${r.preguntasSinRespuesta} ${r.preguntasSinRespuesta === 1 ? 'pregunta espera' : 'preguntas esperan'} respuesta hace más de un día` : 'Mediana en preguntas de 28 días'} />
+      </div>
+      <div className="grid gap-6 xl:grid-cols-2">
+        <Card title="Personas activas por semana" description="Entraron al muro, a una sala o a un proyecto al menos una vez.">
+          <Lineas alto={240} datos={filas} series={[{ clave: 'activos', nombre: 'Personas activas', color: COLOR.certificados }]} formato={entero}
+            formatoEje={(v) => (Number.isInteger(v) ? entero(v) : '')} etiqueta="corto" titulo={titulo} descripcion="Personas activas por semana, últimas 8 semanas" />
+          <ComoTabla columnas={['Semana', 'Activas', 'Crearon']} filas={semanas.map((x) => [semanaCorta(x.semana), entero(x.activos), entero(x.creadores)])} />
+        </Card>
+        <Card title="Lo que se crea cada semana" description="Publicaciones, respuestas y reacciones en el muro.">
+          <Lineas alto={240} datos={filas} formato={entero} formatoEje={(v) => (Number.isInteger(v) ? entero(v) : '')} etiqueta="corto" titulo={titulo} descripcion="Publicaciones, respuestas y reacciones por semana"
+            series={[{ clave: 'publicaciones', nombre: 'Publicaciones', color: COLOR.certificados }, { clave: 'respuestas', nombre: 'Respuestas', color: COLOR.guias }, { clave: 'reacciones', nombre: 'Reacciones', color: COLOR.servicios }]} />
+          <ComoTabla columnas={['Semana', 'Publicaciones', 'Respuestas', 'Reacciones']} filas={semanas.map((x) => [semanaCorta(x.semana), entero(x.publicaciones), entero(x.respuestas), entero(x.reacciones)])} />
+        </Card>
+      </div>
+      <Card title="¿Vuelven?" description="Personas que llegaron a la comunidad cada semana y qué parte volvió 1, 2, 3 y 4 semanas después. Una semana que no ha terminado sale con raya.">
+        <div className="overflow-x-auto">
+          <table className="w-full text-sm">
+            <thead className="text-left text-xs uppercase tracking-wide text-[var(--aula-muted)]">
+              <tr><th className="px-3 py-2">Llegaron la semana del</th><th className="px-3 py-2 text-right">Personas</th>{[1, 2, 3, 4].map((k) => <th key={k} className="px-3 py-2 text-right">+{k} {k === 1 ? 'semana' : 'semanas'}</th>)}</tr>
+            </thead>
+            <tbody className="divide-y divide-[var(--aula-border)]">
+              {retencion.map((c) => (
+                <tr key={c.semana}><td className="px-3 py-2">{semanaCorta(c.semana)}</td><td className="px-3 py-2 text-right tabular-nums">{entero(c.personas)}</td>
+                  {c.vuelven.map((v, k) => <td key={k} className="px-3 py-2 text-right tabular-nums">{c.personas ? porc(v) : '—'}</td>)}</tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </Card>
+    </div>
+  );
+}
 
 export default function Comunidad() {
   const toast = useToast();
@@ -130,8 +184,9 @@ export default function Comunidad() {
       <div className="mb-5 flex flex-wrap gap-2" role="group" aria-label="Qué quieres ver">
         {PARTES.map(([c, n]) => <Button key={c} variant={parte === c ? 'primary' : 'secondary'} aria-pressed={parte === c} onClick={() => setParte(c)}>{n}{c === 'reportes' && cola.length > 0 && ` (${cola.length})`}</Button>)}
       </div>
-      {actual.error && <p role="alert" className={TARJETA}>{actual.error.message} <button type="button" className="underline" onClick={actual.reload}>Volver a intentar</button></p>}
-      {!actual.data && !actual.error && <p role="status" className={TARJETA}>Cargando…</p>}
+      {parte === 'actividad' && <Actividad />}
+      {parte !== 'actividad' && actual.error && <p role="alert" className={TARJETA}>{actual.error.message} <button type="button" className="underline" onClick={actual.reload}>Volver a intentar</button></p>}
+      {parte !== 'actividad' && !actual.data && !actual.error && <p role="status" className={TARJETA}>Cargando…</p>}
       {parte === 'proyectos' && proyectos.data && <ul className="grid gap-3">{proyectos.data.proyectos.map((p) => <Proyecto key={p.id} p={p} ocupado={ocupado} hacer={con(proyectos)} />)}</ul>}
       {parte === 'reportes' && reportes.data && (cola.length ? (
         <ul className="grid gap-3">{cola.map((r) => (
