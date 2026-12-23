@@ -1,0 +1,230 @@
+{
+  "/img/clases/adipocitos-segun-peso-y-glucemia.webp": {
+    "alto": 236,
+    "ancho": 658,
+    "archivo": "41598_2019_47719_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Belligoli A, Compagnin C, Sanna M, et al. Sci Rep. 2019;9:11333, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-019-47719-y"
+    },
+    "pmcid": "PMC6683173",
+    "recorte": "0,0,658,236"
+  },
+  "/img/clases/ampollas-tensas-con-linagliptina.webp": {
+    "alto": 677,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000098011-i01.jpg",
+    "credito": {
+      "fuente": "Almutairi S, Alajmi FM, Albthali SM, et al. Cureus. 2025;17(11):e98011, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.98011"
+    },
+    "pmcid": "PMC12744684",
+    "recorte": null
+  },
+  "/img/clases/cadenas-de-glp1-gip-y-tirzepatida.webp": {
+    "alto": 575,
+    "ancho": 784,
+    "archivo": "12933_2022_1604_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Nauck MA, D‘Alessio DA. Cardiovasc Diabetol. 2022;21:169, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12933-022-01604-7"
+    },
+    "pmcid": "PMC9438179",
+    "recorte": null
+  },
+  "/img/clases/colon-con-metformina-cuatro-grados.webp": {
+    "alto": 327,
+    "ancho": 708,
+    "archivo": "12149_2020_1509_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Schreuder N, Klarenbeek H, Vendel BN, et al. Ann Nucl Med. 2020;34(11):833–9, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s12149-020-01509-z"
+    },
+    "pmcid": "PMC7584522",
+    "recorte": null
+  },
+  "/img/clases/consenso-2026-columnas-por-comorbilidad.webp": {
+    "alto": 382,
+    "ancho": 799,
+    "archivo": "125_2026_6855_Fig4_HTML.webp",
+    "credito": {
+      "fuente": "Davies MJ, Aroda VR, Bajaj M, et al. Diabetologia. 2026;70(1):60–116, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00125-026-06855-7"
+    },
+    "pmcid": "PMC13830398",
+    "recorte": "800,308,1599,690"
+  },
+  "/img/clases/contenido-gastrico-retenido-en-endoscopia.webp": {
+    "alto": 440,
+    "ancho": 750,
+    "archivo": "dgae719f4.jpg",
+    "credito": {
+      "fuente": "Jalleh RJ, Plummer MP, Marathe CS, et al. J Clin Endocrinol Metab. 2024;110(1):1–15, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1210/clinem/dgae719"
+    },
+    "pmcid": "PMC11651700",
+    "recorte": "0,0,750,440"
+  },
+  "/img/clases/coronaria-antes-y-despues-del-stent.webp": {
+    "alto": 375,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000032768-i01.jpg",
+    "credito": {
+      "fuente": "Yamaguchi S, Shimabukuro M. Cureus. 2022;14(12):e32768, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.32768"
+    },
+    "pmcid": "PMC9775000",
+    "recorte": null
+  },
+  "/img/clases/cristales-de-oxalato-en-rinon-con-orlistat.webp": {
+    "alto": 600,
+    "ancho": 600,
+    "archivo": "CRIM.NEPHROLOGY2013-124604.001.jpg",
+    "credito": {
+      "fuente": "Chaudhari D, Crisostomo C, Ganote C, et al. Case Rep Nephrol. 2013;2013:124604, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.1155/2013/124604"
+    },
+    "pmcid": "PMC3914170",
+    "recorte": null
+  },
+  "/img/clases/glibenclamida-dentro-del-receptor-sur1.webp": {
+    "alto": 405,
+    "ancho": 689,
+    "archivo": "elife-31054-fig6.jpg",
+    "credito": {
+      "fuente": "Martin GM, Kandasamy B, DiMaio F, et al. eLife. 2017;6:e31054, figura 6",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7554/eLife.31054"
+    },
+    "pmcid": "PMC5655142",
+    "recorte": "0,0,689,405"
+  },
+  "/img/clases/higado-y-rinon-en-la-misma-ecografia.webp": {
+    "alto": 207,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000100180-i01.jpg",
+    "credito": {
+      "fuente": "Yamaji T, Mizobuchi A, Goto C, et al. Cureus. 2025;17(12):e100180, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.100180"
+    },
+    "pmcid": "PMC12743502",
+    "recorte": "0,0,750,207"
+  },
+  "/img/clases/islotes-con-insulina-y-glucagon-tenidos.webp": {
+    "alto": 362,
+    "ancho": 673,
+    "archivo": "pone.0098932.g001.jpg",
+    "credito": {
+      "fuente": "Rechsteiner MP, Floros X, Boehm BO, et al. PLoS One. 2014;9(6):e98932, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0098932"
+    },
+    "pmcid": "PMC4048234",
+    "recorte": "0,0,673,362"
+  },
+  "/img/clases/lisosomas-con-dosis-baja-de-metformina.webp": {
+    "alto": 240,
+    "ancho": 478,
+    "archivo": "41586_2022_4431_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Ma T, Tian X, Zhang B, et al. Nature. 2022;603(7899):159–65, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41586-022-04431-8"
+    },
+    "pmcid": "PMC8891018",
+    "recorte": "0,18,478,258"
+  },
+  "/img/clases/nodulos-de-la-enfermedad-renal-por-diabetes.webp": {
+    "alto": 334,
+    "ancho": 800,
+    "archivo": "medi-100-e27077-g001.jpg",
+    "credito": {
+      "fuente": "Liu L, Murray B, Tomaszewski JE. Medicine (Baltimore). 2021;100(37):e27077, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1097/MD.0000000000027077"
+    },
+    "pmcid": "PMC8448049",
+    "recorte": "0,0,800,334"
+  },
+  "/img/clases/penfigoide-al-microscopio-y-con-fluorescencia.webp": {
+    "alto": 260,
+    "ancho": 649,
+    "archivo": "fimmu-09-00542-g001.jpg",
+    "credito": {
+      "fuente": "Mai Y, Nishie W, Sato K, et al. Front Immunol. 2018;9:542, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fimmu.2018.00542"
+    },
+    "pmcid": "PMC5906537",
+    "recorte": "0,216,649,476"
+  },
+  "/img/clases/peso-al-usar-y-al-suspender-semaglutida.webp": {
+    "alto": 275,
+    "ancho": 352,
+    "archivo": "DOM-24-1553-g002.jpg",
+    "credito": {
+      "fuente": "Wilding JPH, Batterham RL, Davies M, et al. Diabetes Obes Metab. 2022;24(8):1553–64, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1111/dom.14725"
+    },
+    "pmcid": "PMC9542252",
+    "recorte": "0,0,352,275"
+  },
+  "/img/clases/placas-coronarias-vistas-con-luz.webp": {
+    "alto": 998,
+    "ancho": 673,
+    "archivo": "pone.0167645.g002.jpg",
+    "credito": {
+      "fuente": "Suzuki K, Takano H, Kubota Y, et al. PLoS One. 2016;11(12):e0167645, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0167645"
+    },
+    "pmcid": "PMC5147949",
+    "recorte": "0,0,673,998"
+  },
+  "/img/clases/sglt2-tenido-en-rinon-humano.webp": {
+    "alto": 376,
+    "ancho": 722,
+    "archivo": "gr3.jpg",
+    "credito": {
+      "fuente": "Barkas G, Makridakis M, Gakiopoulou H, et al. Data Brief. 2022;40:107805, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.dib.2022.107805"
+    },
+    "pmcid": "PMC8762064",
+    "recorte": "0,0,722,376"
+  },
+  "/img/clases/tira-de-orina-y-carta-de-colores.webp": {
+    "alto": 304,
+    "ancho": 505,
+    "archivo": "formative-v9-e62772-g001.jpg",
+    "credito": {
+      "fuente": "Inagaki K, Tsuriya D, Hashimoto T, et al. JMIR Form Res. 2025;9:e62772, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/62772"
+    },
+    "pmcid": "PMC11750113",
+    "recorte": "0,43,505,347"
+  },
+  "/img/clases/torax-con-corazon-grande-y-congestion.webp": {
+    "alto": 707,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000039854-i01.jpg",
+    "credito": {
+      "fuente": "Mohan N, Bahniwal RK, Shah MS. Cureus. 2023;15(6):e39854, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.39854"
+    },
+    "pmcid": "PMC10314988",
+    "recorte": null
+  }
+}

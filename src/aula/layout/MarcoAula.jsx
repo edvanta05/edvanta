@@ -5,7 +5,7 @@
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import {
-  Bell, ClipboardCheck, GraduationCap, KeyRound, LayoutDashboard, LifeBuoy, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
+  BarChart3, Bell, ClipboardCheck, GraduationCap, KeyRound, LayoutDashboard, LifeBuoy, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
 } from 'lucide-react';
 import GlobalSearch from '../../components/edvanta/GlobalSearch';
 import { EDVANTA_WHATSAPP_URL } from '../../config/links';
@@ -13,13 +13,16 @@ import { get, post } from '../api';
 import { Avatar, Carga, cx, haceCuanto, inicialesDe } from '../comunidad/piezas';
 import { homeFor, useAulaSession } from '../session';
 import '../aula-nueva.css';
+import '../aula-red.css';
 import '../aula-extras.css';
 
 const MENU = [
   { to: '/aula', texto: 'Mi aula', Icono: LayoutDashboard, exacto: true },
-  { to: '/aula/muro', texto: 'Muro', Icono: MessageCircle },
+  { to: '/aula/muro', texto: 'Muro', Icono: MessageCircle, salvo: '/aula/muro/estadisticas' },
   { to: '/aula/salas', texto: 'Salas', Icono: MessagesSquare, tambien: '/aula/proyectos' },
   { to: '/aula/perfil', texto: 'Mi perfil', Icono: UserRound },
+  // En el celular la barra de abajo tiene cuatro lugares: se llega desde el perfil, el muro y cada publicación.
+  { to: '/aula/muro/estadisticas', texto: 'Estadísticas', Icono: BarChart3, soloLateral: true },
 ];
 const APRENDER = [
   { to: '/cursos', texto: 'Cursos', Icono: GraduationCap },
@@ -150,8 +153,9 @@ export default function MarcoAula({ children }) {
   }, [pathname]);
 
   const inicio = homeFor(user);
-  const activo = (m) => (m.exacto ? pathname === m.to : [m.to, m.tambien].some((r) => r && (pathname === r || pathname.startsWith(`${r}/`))));
-  const enlaces = MENU.map((m) => (
+  const dentro = (r) => r && (pathname === r || pathname.startsWith(`${r}/`));
+  const activo = (m) => (m.exacto ? pathname === m.to : [m.to, m.tambien].some(dentro) && !dentro(m.salvo));
+  const enlaces = (lista) => lista.map((m) => (
     <Link key={m.to} to={m.exacto ? inicio : m.to} className={activo(m) ? 'on' : undefined} aria-current={activo(m) ? 'page' : undefined}>
       <m.Icono className="i" aria-hidden="true" /><span>{m.texto}</span>
     </Link>
@@ -163,7 +167,7 @@ export default function MarcoAula({ children }) {
       <div className="ap">
         <aside className="sd">
           <Link className="logo" to={inicio} aria-label="Edvanta, mi aula"><img src="/img/logo-edvanta.png" width="124" height="68" alt="Edvanta" /></Link>
-          <nav className="nv" aria-label="Aula">{enlaces}</nav>
+          <nav className="nv" aria-label="Aula">{enlaces(MENU)}</nav>
           <nav className="n2" aria-label="Aprender">
             <b>Aprender</b>
             {APRENDER.map((m) => <NavLink key={m.to} to={m.to}><m.Icono className="i" aria-hidden="true" />{m.texto}</NavLink>)}
@@ -186,7 +190,7 @@ export default function MarcoAula({ children }) {
           </div>
         </div>
       </div>
-      <nav className="bt" aria-label="Aula, móvil">{enlaces}</nav>
+      <nav className="bt" aria-label="Aula, móvil">{enlaces(MENU.filter((m) => !m.soloLateral))}</nav>
     </div>
   );
 }

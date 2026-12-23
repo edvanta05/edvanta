@@ -88,6 +88,14 @@ SEO para estudiantes y materias de Química Farmacéutica (1.000 artículos):
 npm.cmd run seo:estudiantes1000
 ```
 
+Fecha de las páginas fijas en el mapa del sitio (ejecutar tras cambiar el
+texto de las páginas fijas, las herramientas o las guías, antes de publicar;
+el build de producción no tiene historia de git y lee el sello):
+
+```bash
+node scripts/sellar-fechas.mjs
+```
+
 Windows note: use `npm.cmd` if PowerShell blocks `npm.ps1`.
 
 ## Key Files
@@ -272,6 +280,17 @@ Backend:
 - `api/data/articulos-de-cursos.json` incluye los 500 artículos de cursos para que cada ficha `/curso-de-…` los enlace de vuelta. Regenerar con `node scripts/generar-articulos-de-cursos.mjs`.
 - Control reproducible: `src/__tests__/estudiantes-1000-articulos.test.jsx` (1.000, 50 materias, cobertura, enlaces, mínimo 3.000 caracteres, sin unidades de dosis y similitud).
 - Son borradores editoriales generados: revisar antes de una campaña pagada.
+
+## Red social del Aula (muro, salas, estadísticas)
+
+- Migración `api/migrations/261_aula_red_social.sql`: publicaciones con fotos (hasta 6) o un PDF (`aula_muro_adjuntos`, propósito de archivo `muro`), fondo de color para texto corto, compartir, editar, cinco reacciones, respuestas en hilo, respuesta que resolvió, seguir (`aula_seguimientos`), vistas (`aula_muro_vistas`), "No me interesa" y actividad diaria. Idempotente y sin datos de ejemplo.
+- `api/lib/aula/feed.js`: el orden «Para ti» (frescura, calidad con previo bayesiano, velocidad, afinidad, interés por área, ayuda a preguntas sin respuesta, arranque para quien empieza, penalización de lo visto y diversificación). Funciones puras probadas en `api/tests/red-social.test.js`.
+- `api/lib/aula/red.js`: seguir, sugerencias (solo perfiles visibles), idea de la semana, racha, estadísticas de quien publica (`/api/aula/muro/estadisticas`, por publicación `/muro/:id/estadisticas`, audiencia solo en grupos de 3 o más) y retención para administración (`/api/aula/admin/comunidad/metricas`).
+- Migración `api/migrations/262_aula_red_analitica.sql`: impresiones por día (`aula_muro_impresiones_dia`, con relleno desde `aula_muro_vistas`) y visitas al perfil (`aula_perfil_vistas`: una por persona y día, con origen y publicación que llevó al perfil). Idempotente.
+- Analítica (como la de una red profesional, con la identidad de Edvanta): `/aula/muro/estadisticas` con pestañas Contenido, Seguidores y Visitas al perfil (`?ver=`), periodos de 7, 14, 28, 90 o 365 días (`?dias=`) y una página por publicación (`?p=ID`). API: `/api/aula/muro/estadisticas`, `/api/aula/muro/:id/estadisticas`, `/api/aula/red/estadisticas/{resumen,seguidores,visitas}`. Entradas: menú lateral «Estadísticas» (no va en la barra de abajo del celular), tarjeta del muro, sección «Estadísticas · Solo tú lo ves» del perfil propio y «N impresiones · Ver estadísticas» bajo cada publicación propia.
+- Privacidad de la analítica: nunca se muestra quién visitó un perfil; la audiencia (carrera, y ciudad solo de perfiles visibles) aparece desde 6 personas y en grupos de 3 o más. No cuentan las visitas propias ni las de administración. Los enlaces a un perfil llevan `?origen=` o `?desde=<publicación>` para saber de dónde llegó la visita.
+- Frontend: `src/aula/pages/Muro.jsx`, `src/aula/comunidad/{Compositor,Publicacion,red}.jsx`, `src/aula/pages/Estadisticas.jsx`, perfil de colega en `Perfil.jsx`, estilos en `src/aula/aula-red.css`.
+- Las fotos se recodifican en el navegador (sin EXIF ni GPS). La moderación de fotos depende de los reportes: no hay revisión automática de imágenes.
 
 ## Payment Flow
 

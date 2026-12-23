@@ -144,6 +144,8 @@ export const F = {
     texto: `Cuenta de Alto Costo. Día mundial de la hipertensión 2026 [Internet]. Bogotá: CAC; 2026 [${CITADO}]. Disponible en: https://cuentadealtocosto.org/noticias/dia-mundial-de-la-hipertension-2026/`,
     url: 'https://cuentadealtocosto.org/noticias/dia-mundial-de-la-hipertension-2026/',
   },
+  // Resume la recomendación de la guía AHA/ACC 2025 sobre IECA y ARA-II en el embarazo (texto completo leído el 23-dic-2026).
+  ahaCasos2025: pubmed('Cameron NA, Jones DW, Khan SS, Lloyd-Jones DM. Case-Based Applications of the 2025 AHA/ACC/Multispecialty High Blood Pressure Guideline. Hypertension. 2025;82(12):2055-2063. doi:10.1161/HYPERTENSIONAHA.125.25913', 41204807),
   escHipertension2024: pubmed('McEvoy JW, McCarthy CP, Bruno RM, Brouwers S, Canavan MD, Ceconi C, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912-4018. doi:10.1093/eurheartj/ehae178', 39210715),
   life: pubmed('Dahlöf B, Devereux RB, Kjeldsen SE, Julius S, Beevers G, de Faire U, et al. Cardiovascular morbidity and mortality in the Losartan Intervention For Endpoint reduction in hypertension study (LIFE): a randomised trial against atenolol. Lancet. 2002;359(9311):995-1003. doi:10.1016/S0140-6736(02)08089-3', 11937178),
   renaal: pubmed('Brenner BM, Cooper ME, de Zeeuw D, Keane WF, Mitch WE, Parving HH, et al. Effects of losartan on renal and cardiovascular outcomes in patients with type 2 diabetes and nephropathy. N Engl J Med. 2001;345(12):861-9. doi:10.1056/NEJMoa011161', 11565518),

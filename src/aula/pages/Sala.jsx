@@ -298,7 +298,7 @@ export default function Sala() {
                 <Meta sala={s} recargar={sala.reload} />
                 <Archivos sala={s} recargar={sala.reload} />
                 <section className="cd"><h2>Integrantes</h2>
-                  <ul className="mm gente">{s.miembros.map((m, i) => <li key={m.id || i}><Avatar iniciales={m.iniciales} tam={40} /><span><b>{m.yo ? 'Tú' : m.id ? <Link to={`/aula/perfil/${m.id}`}>{m.nombre}</Link> : m.nombre}</b>{(m.anfitrion || m.detalle) && <small>{m.anfitrion ? 'Abrió la sala' : m.detalle}</small>}</span></li>)}</ul>
+                  <ul className="mm gente">{s.miembros.map((m, i) => <li key={m.id || i}><Avatar iniciales={m.iniciales} tam={40} /><span><b>{m.yo ? 'Tú' : m.id ? <Link to={`/aula/perfil/${m.id}?origen=sala`}>{m.nombre}</Link> : m.nombre}</b>{(m.anfitrion || m.detalle) && <small>{m.anfitrion ? 'Abrió la sala' : m.detalle}</small>}</span></li>)}</ul>
                 </section>
               </aside>
             </div>

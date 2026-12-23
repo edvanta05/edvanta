@@ -56,6 +56,8 @@ export const UPLOAD_PURPOSES = {
   entrega: { extensions: ['pdf', 'docx', 'doc', 'xlsx', 'xls', 'pptx', 'ppt', 'png', 'jpg', 'jpeg', 'zip', 'txt', 'csv'], maxMb: 512 },
   foro: { extensions: ['pdf', 'png', 'jpg', 'jpeg', 'docx', 'xlsx', 'pptx'], maxMb: 25 },
   sala: { extensions: ['pdf', 'png', 'jpg', 'jpeg', 'docx', 'xlsx', 'pptx'], maxMb: 25 },
+  // Fotos y documentos del muro: lo que se ve dentro de la publicación.
+  muro: { extensions: ['png', 'jpg', 'jpeg', 'webp', 'pdf'], maxMb: 25 },
   logo: { extensions: IMAGES, maxMb: 10 },
   portada: { extensions: IMAGES, maxMb: 20 },
 };

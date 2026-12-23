@@ -23,6 +23,9 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
+import { faqDeTextoDePortada, htmlDeTextoDePortada, textoDePortada } from '../src/data/edvanta/textosDePortada.js';
+import { GRUPOS, fechaDeFuentes } from './lib/fecha-de-fuentes.mjs';
+import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // DIST_DIR permite compilar en otra carpeta (pruebas sin tocar dist/).
@@ -37,6 +40,8 @@ const { ESCUELA_MARKETING, PROGRAMAS_MARKETING, SERVICIOS_MARKETING } = await im
 const { DIRECCIONES_ANTIGUAS } = await importar('src/data/edvanta/direcciones.js');
 const { nombreDeCurso, slugify } = await importar('src/lib/slug.js');
 const { RUTAS_FIJAS } = await importar('scripts/seo-rutas-fijas.mjs');
+/** Cuándo cambió por última vez el contenido de las páginas fijas. */
+const FECHA_DE_PAGINAS_FIJAS = fechaDeFuentes();
 const {
   contenidoCategoria, contenidoHerramienta, contenidoReto, contenidoRetos, contenidoServicioMarketing,
 } = await importar('scripts/lib/contenido-paginas-fijas.mjs');
@@ -67,8 +72,9 @@ const esc = (t) => String(t ?? '')
  *          página se agrega sola con su idioma.
  */
 function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edvanta.png`, jsonLd = [], cuerpo = '', robots = null, idioma = null, alternos = null }) {
-  const t = esc(titulo);
-  const d = esc(descripcion);
+  // Nada sale de aquí pasado de largo: 60 y 155 caracteres (23-dic-2026).
+  const t = esc(tituloCorto(titulo));
+  const d = esc(recortarDescripcion(descripcion));
   let html = plantilla
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${t}</title>`)
     .replace(/(<meta name="description" content=")[^"]*(")/, `$1${d}$2`)
@@ -95,9 +101,16 @@ function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edva
       .map(([lang, href]) => `    <link rel="alternate" hreflang="${esc(lang)}" href="${esc(href.startsWith('http') ? href : `${SITIO}${href}`)}" />`);
     html = html.replace('</head>', `${enlaces.join('\n')}\n  </head>`);
   }
-  const scripts = jsonLd.map((j) => `    <script type="application/ld+json" data-prerender>${JSON.stringify(j).replaceAll('</', '<\\/')}</script>`).join('\n');
+  // 23-dic-2026: las portadas que llegaban a Google con menos de cincuenta
+  // palabras llevan su texto editorial, el mismo que pinta <TextoDePortada />,
+  // con sus preguntas frecuentes también en los datos estructurados.
+  const texto = textoDePortada(canonical.replace(SITIO, '') || '/');
+  const faq = faqDeTextoDePortada(texto);
+  const todos = faq ? [...jsonLd, faq] : jsonLd;
+  const scripts = todos.map((j) => `    <script type="application/ld+json" data-prerender>${JSON.stringify(j).replaceAll('</', '<\\/')}</script>`).join('\n');
   if (scripts) html = html.replace('</head>', `${scripts}\n  </head>`);
-  if (cuerpo) html = conContenidoEstatico(html, cuerpo);
+  const portada = htmlDeTextoDePortada(texto);
+  if (cuerpo || portada) html = conContenidoEstatico(html, `${cuerpo}${portada}`);
   return html;
 }
 
@@ -133,6 +146,7 @@ for (const h of HERRAMIENTAS) {
         applicationCategory: 'BusinessApplication',
         offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
         url: canonical,
+        ...(FECHA_DE_PAGINAS_FIJAS ? { dateModified: FECHA_DE_PAGINAS_FIJAS } : {}),
       },
       migas([['Inicio', `${SITIO}/`], ['Herramientas', `${SITIO}/herramientas`], [h.nav, canonical]]),
     ],
@@ -167,7 +181,9 @@ for (const c of categorias.values()) {
     canonical,
     robots: delgada ? 'noindex,follow' : null,
     jsonLd: [
-      { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `Artículos de ${nombre}`, url: canonical, publisher: { '@type': 'Organization', name: 'Edvanta' } },
+      // La fecha de la categoría es la de su artículo más reciente: así el mapa
+      // del sitio puede llevar un lastmod verdadero (23-dic-2026).
+      { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `Artículos de ${nombre}`, url: canonical, publisher: { '@type': 'Organization', name: 'Edvanta' }, ...(c.fecha ? { dateModified: String(c.fecha).slice(0, 10) } : {}) },
       migas([['Inicio', `${SITIO}/`], ['Artículos', `${SITIO}/articulos`], [nombre, canonical]]),
     ],
     cuerpo: `<main><h1>Artículos de ${esc(nombre.toLowerCase())}</h1>${contenidoCategoria(nombre, c.lista)}</main>`,
@@ -193,6 +209,7 @@ for (const p of PRODUCTOS.filter((x) => x.tipo === 'curso_en_vivo' && x.to?.star
         inLanguage: 'es',
         url: canonical,
         provider: { '@type': 'Organization', name: 'Edvanta', sameAs: SITIO },
+        ...(FECHA_DE_PAGINAS_FIJAS ? { dateModified: FECHA_DE_PAGINAS_FIJAS } : {}),
       },
       migas([['Inicio', `${SITIO}/`], ['Cursos', `${SITIO}/cursos`], [nombre, canonical]]),
     ],
@@ -204,6 +221,8 @@ for (const p of PRODUCTOS.filter((x) => x.tipo === 'curso_en_vivo' && x.to?.star
 /* ── Páginas de venta de guías y registro para LinkedIn ──── */
 
 const { GUIAS_VENTA, MARCAS, datosDeGuia, esCurso, faqDeGuia, guiasRelacionadas, metaDeGuia, preguntasDeGuia } = await importar('src/data/guiasVenta.js');
+/** Cuándo cambió por última vez el contenido de las guías de venta. */
+const FECHA_DE_GUIAS = fechaDeFuentes(GRUPOS.guias);
 const { seoDeGuia } = await importar('src/data/seoGuias.js');
 const { articulosDeGuia } = await importar('src/data/articulosDeGuia.js');
 // El precio del JSON-LD también se ve en la página.
@@ -222,7 +241,9 @@ for (const g of GUIAS_VENTA) {
     imagen: g.portada ? `${SITIO}${g.portada}` : `${SITIO}/img/og-edvanta.png`,
     jsonLd: [
       // Con el precio verificado de Hotmart (preciosGuias.js), igual que la página.
-      datosDeGuia(g, { canonical, sitio: SITIO }),
+      // dateModified = último cambio de los datos de las guías: antes iban al
+      // mapa del sitio sin lastmod (23-dic-2026).
+      { ...datosDeGuia(g, { canonical, sitio: SITIO }), ...(FECHA_DE_GUIAS ? { dateModified: FECHA_DE_GUIAS } : {}) },
       faqDeGuia(g),
       migas([['Inicio', `${SITIO}/`], [marca.nombre, `${SITIO}${marca.inicio}`], [g.titulo, canonical]]),
     ],
@@ -258,6 +279,18 @@ for (const [publico, u] of Object.entries(UNETE)) {
       : 'Guías de IA con Claude, calidad, farmacia clínica y salud tiroidea, escritas por una química farmacéutica clínica.',
     canonical: `${SITIO}/ofertas`,
     imagen: `${SITIO}/img/unete/og-guias.jpg`,
+    jsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'CollectionPage',
+        name: 'Guías y cursos digitales de Edvanta',
+        description: 'Guías y cursos digitales para químicos farmacéuticos y para pacientes.',
+        url: `${SITIO}/ofertas`,
+        publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+        ...(FECHA_DE_GUIAS ? { dateModified: FECHA_DE_GUIAS } : {}),
+      },
+      migas([['Inicio', `${SITIO}/`], ['Guías', `${SITIO}/guias`], ['Ofertas', `${SITIO}/ofertas`]]),
+    ],
     // Cada guía con su respuesta corta, por marca: la vitrina reparte enlaces y contexto.
     cuerpo: `<main><h1>Guías que te ahorran horas</h1><p>Para químicos farmacéuticos y para pacientes. Guías y cursos digitales escritos por una química farmacéutica clínica. Se compran en Hotmart y el acceso llega al correo.</p>${Object.entries(MARCAS).map(([clave, m]) => `<h2>${esc(m.sello)}</h2><ul>${GUIAS_VENTA.filter((g) => g.marca === clave).map((g) => `<li><a href="/guia/${g.slug}">${esc(g.titulo)}</a>: ${esc(seoDeGuia(g.slug)?.respuesta || g.bajada)}</li>`).join('')}</ul>`).join('')}</main>`,
   }));
@@ -283,6 +316,7 @@ const htmlEscuelaMarketing = pagina({
       description: 'Formación y servicios de marketing y comunicación para profesionales y empresas del sector farmacéutico y de la salud.',
       url: canonicalEscuelaMarketing,
       publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+      ...(FECHA_DE_PAGINAS_FIJAS ? { dateModified: FECHA_DE_PAGINAS_FIJAS } : {}),
     },
     migas([['Inicio', `${SITIO}/`], ['Escuelas', `${SITIO}/escuelas`], ['Marketing y Comunicación', canonicalEscuelaMarketing]]),
   ],
@@ -329,6 +363,7 @@ const htmlHubMarketing = pagina({
       description: 'Servicios de estrategia, comunicación científica, materiales, contenidos y formación para empresas del sector salud.',
       url: canonicalHubMarketing,
       publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+      ...(FECHA_DE_PAGINAS_FIJAS ? { dateModified: FECHA_DE_PAGINAS_FIJAS } : {}),
     },
     migas([['Inicio', `${SITIO}/`], ['Instituciones', `${SITIO}/instituciones`], ['Marketing y comunicación', canonicalHubMarketing]]),
   ],
@@ -357,6 +392,7 @@ for (const s of SERVICIOS_MARKETING) {
         serviceType: s.nombre,
         url: canonical,
         provider: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+        ...(FECHA_DE_PAGINAS_FIJAS ? { dateModified: FECHA_DE_PAGINAS_FIJAS } : {}),
       },
       migas([['Inicio', `${SITIO}/`], ['Instituciones', `${SITIO}/instituciones`], ['Marketing y comunicación', canonicalHubMarketing], [s.nombre, canonical]]),
     ],
@@ -385,6 +421,7 @@ const htmlContigoHome = pagina({
       description: CONTIGO.lead,
       url: `${SITIO}/contigo`,
       publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+      ...(FECHA_DE_PAGINAS_FIJAS ? { dateModified: FECHA_DE_PAGINAS_FIJAS } : {}),
     },
     migas([['Inicio', `${SITIO}/`], ['Edvanta Contigo', `${SITIO}/contigo`]]),
   ],
@@ -405,6 +442,7 @@ const htmlRutasContigo = pagina({
       name: 'Rutas de salud de Edvanta Contigo',
       url: `${SITIO}/contigo/rutas`,
       publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+      ...(FECHA_DE_PAGINAS_FIJAS ? { dateModified: FECHA_DE_PAGINAS_FIJAS } : {}),
     },
     migas([['Inicio', `${SITIO}/`], ['Edvanta Contigo', `${SITIO}/contigo`], ['Rutas', `${SITIO}/contigo/rutas`]]),
   ],
@@ -441,6 +479,7 @@ const htmlTiroidesContigo = pagina({
       description: 'Ruta educativa sobre hipotiroidismo, Hashimoto, vivir sin tiroides y levotiroxina.',
       url: canonicalTiroidesContigo,
       publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+      ...(FECHA_DE_PAGINAS_FIJAS ? { dateModified: FECHA_DE_PAGINAS_FIJAS } : {}),
     },
     migas([['Inicio', `${SITIO}/`], ['Edvanta Contigo', `${SITIO}/contigo`], ['Salud tiroidea', canonicalTiroidesContigo]]),
   ],
@@ -461,6 +500,7 @@ const htmlGuiasContigo = pagina({
       name: 'Guías de salud tiroidea',
       url: `${SITIO}/contigo/tiroides/guias`,
       publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+      ...(FECHA_DE_PAGINAS_FIJAS ? { dateModified: FECHA_DE_PAGINAS_FIJAS } : {}),
     },
     migas([['Inicio', `${SITIO}/`], ['Edvanta Contigo', `${SITIO}/contigo`], ['Salud tiroidea', canonicalTiroidesContigo], ['Guías', `${SITIO}/contigo/tiroides/guias`]]),
   ],
@@ -648,7 +688,7 @@ for (const r of RUTAS_FIJAS) {
   const enlaces = (r.enlaces || []).map(([nombre, to]) => `<li><a href="${esc(to)}">${esc(nombre)}</a></li>`).join('');
   // Las páginas en otro idioma (Edvanta Brasil) traen su propio inicio y textos.
   const [inicio, inicioUrl] = r.inicio || ['Inicio', '/'];
-  const cuerpo = `<main><nav aria-label="Ruta de navegación"><a href="${esc(inicioUrl)}">${esc(inicio)}</a> › ${esc(seccion)}</nav><h1>${esc(h1)}</h1><p>${esc(r.descripcion)}</p>${r.contenido || ''}${enlaces ? `<ul>${enlaces}</ul>` : ''}<p><a href="${esc(inicioUrl)}">${esc(r.volver || 'Volver al inicio')}</a></p></main>`;
+  const cuerpo = `<main><nav aria-label="Ruta de navegación"><a href="${esc(inicioUrl)}">${esc(inicio)}</a> › ${esc(seccion)}</nav><h1>${esc(h1)}</h1>${r.sinBajada ? '' : `<p>${esc(r.descripcion)}</p>`}${r.contenido || ''}${enlaces ? `<ul>${enlaces}</ul>` : ''}<p><a href="${esc(inicioUrl)}">${esc(r.volver || 'Volver al inicio')}</a></p></main>`;
   const grafo = [
     {
       '@context': 'https://schema.org',
@@ -668,6 +708,12 @@ for (const r of RUTAS_FIJAS) {
       ...(r.fecha ? {
         dateModified: String(r.fecha).slice(0, 10),
         author: r.autor || { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+      } : FECHA_DE_PAGINAS_FIJAS ? {
+        // Sin fecha propia: la del último commit que tocó los datos y los
+        // scripts de los que sale esta página (scripts/lib/fecha-de-fuentes.mjs).
+        // Antes 241 direcciones iban al sitemap sin lastmod (23-dic-2026).
+        dateModified: FECHA_DE_PAGINAS_FIJAS,
+        author: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
       } : {}),
     },
     migas([[inicio, `${SITIO}${inicioUrl}`], [seccion, `${SITIO}${r.seccionUrl || '/'}`], [h1, canonical]]),

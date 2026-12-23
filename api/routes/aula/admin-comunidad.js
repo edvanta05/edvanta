@@ -4,6 +4,7 @@ import { audit } from '../../lib/aula/audit.js';
 import { cerrarReportes, colaDeReportes, restaurar, retirar, tipoReportable } from '../../lib/aula/comunidad.js';
 import { id as idField, oneOf, route } from '../../lib/aula/http.js';
 import * as proyectos from '../../lib/aula/proyectos.js';
+import { metricasDeComunidad } from '../../lib/aula/red.js';
 import { actorOf } from './middleware.js';
 
 export function adminComunidadRouter() {
@@ -38,6 +39,7 @@ export function adminComunidadRouter() {
     return { inscripcion: num(req, 'iid') };
   }));
 
+  r.get('/comunidad/metricas', route(async (req, res) => res.json(await metricasDeComunidad(req.aula.db, req.aula.now))));
   r.get('/comunidad/reportes', route(async (req, res) => res.json({ reportes: await colaDeReportes(req.aula.db) })));
   r.post('/comunidad/reportes/:tipo/:id', route(async (req, res) => {
     const { db, user, now } = req.aula;

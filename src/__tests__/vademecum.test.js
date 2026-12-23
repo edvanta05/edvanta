@@ -8,7 +8,7 @@ import { describe, expect, it } from 'vitest';
 import { GRUPOS_VADEMECUM, MONOGRAFIAS, PAGINAS_VADEMECUM, grupoDe } from '../data/vademecum';
 import { REVISION_VADEMECUM } from '../data/revisionClinica';
 import { articulos } from '../data/articulos';
-import { SECCIONES_DE_MONOGRAFIA, citasDe, htmlDePagina, jsonLdDePagina } from '../lib/vademecum/html.js';
+import { SECCIONES_DE_MONOGRAFIA, citasDe, htmlDePagina, jsonLdDePagina, parrafosDeResumen } from '../lib/vademecum/html.js';
 import { robotsDePaginaDelVademecum, robotsDelVademecum, tituloDeVademecum } from '../lib/vademecum/indexable.js';
 
 const slugsDeArticulos = new Set(articulos.map((a) => a.slug));
@@ -147,5 +147,68 @@ describe('vademécum', () => {
       expect(robotsDePaginaDelVademecum(p), p.slug).toBe(revisada ? 'index,follow' : 'noindex,follow');
     }
     if (Object.keys(REVISION_VADEMECUM).length < 3) expect(robotsDelVademecum()).toBe('noindex,follow');
+  });
+});
+
+/**
+ * 23-dic-2026. El HTML del prerender es lo que leen Google y los
+ * asistentes de IA: abría con la tabla de datos clave («Clase:
+ * Biguanida») y escribía las referencias como texto plano, de modo que
+ * ninguna de las 167 páginas enlazaba una fuente oficial, aunque la
+ * aplicación sí mostraba ambas cosas.
+ */
+describe('el HTML del vademécum responde y cita', () => {
+  const AUTORIDAD = /(who|paho)\.int|invima\.gov\.co|minsalud\.gov\.co|pubmed\.ncbi|dailymed\.nlm|cima\.aemps\.es|pubchem\.ncbi|nih\.gov|fda\.gov|ema\.europa\.eu/;
+  const palabras = (t) => t.trim().split(/\s+/).filter(Boolean).length;
+
+  it('cada página abre con una respuesta de 25 a 80 palabras', () => {
+    for (const p of PAGINAS_VADEMECUM) {
+      const html = htmlDePagina(p, {});
+      const parrafos = [...html.matchAll(/<p>(.*?)<\/p>/gs)].map((m) => m[1].replace(/<[^>]+>/g, ' '));
+      const primero = parrafos.find((t) => palabras(t) >= 15) || '';
+      expect(palabras(primero), `${p.slug}: ${palabras(primero)} palabras`).toBeGreaterThanOrEqual(25);
+      expect(palabras(primero), `${p.slug}: ${palabras(primero)} palabras`).toBeLessThanOrEqual(80);
+    }
+  });
+
+  it('el primer párrafo es el resumen de la página, sin cambiarlo', () => {
+    for (const p of PAGINAS_VADEMECUM) {
+      const html = htmlDePagina(p, {});
+      const sinEtiquetas = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+      const resumen = p.resumen.replace(/\s+/g, ' ').trim();
+      // Si el resumen pasa de unas 70 palabras se parte entre oraciones:
+      // cada trozo sigue estando, palabra por palabra.
+      for (const trozo of parrafosDeResumen(p.resumen)) {
+        expect(sinEtiquetas.includes(trozo.replace(/\s+/g, ' ').trim()), `${p.slug}: ${trozo.slice(0, 40)}…`).toBe(true);
+      }
+      expect(palabras(resumen) > 0, p.slug).toBe(true);
+    }
+  });
+
+  it('cada página enlaza al menos una fuente oficial o académica', () => {
+    for (const p of PAGINAS_VADEMECUM) {
+      const urls = [...htmlDePagina(p, {}).matchAll(/href="(https?:[^"]+)"/g)].map((m) => m[1]);
+      expect(urls.some((u) => AUTORIDAD.test(u)), p.slug).toBe(true);
+    }
+  });
+
+  it('cada referencia con dirección queda enlazada una sola vez', () => {
+    for (const p of PAGINAS_VADEMECUM) {
+      const html = htmlDePagina(p, {});
+      // Alguna página cita dos veces la misma fuente (el CUM del
+      // INVIMA): cada entrada de la lista lleva su enlace, ni uno más.
+      for (const url of new Set(p.referencias.filter((x) => x.url).map((x) => x.url))) {
+        const veces = p.referencias.filter((x) => x.url === url).length;
+        expect(html.split(`href="${url}"`).length - 1, `${p.slug} → ${url}`).toBe(veces);
+      }
+    }
+  });
+
+  it('muestra la fecha de actualización, sin atribuir revisión a nadie', () => {
+    for (const p of PAGINAS_VADEMECUM) {
+      const html = htmlDePagina(p, {});
+      expect(html, p.slug).toContain(`<time datetime="${p.actualizado}">`);
+      expect(html.includes('Revisado por'), p.slug).toBe(false);
+    }
   });
 });
