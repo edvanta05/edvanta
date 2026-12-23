@@ -1,0 +1,158 @@
+{
+  "/img/clases/caja-autentica-con-holograma.webp": {
+    "alto": 721,
+    "ancho": 600,
+    "archivo": "1475-2875-10-352-14.jpg",
+    "credito": {
+      "fuente": "Newton PN, Green MD, Mildenhall DC, et al. Malar J. 2011;10:352, figura 14",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.1186/1475-2875-10-352"
+    },
+    "pmcid": "PMC3262771",
+    "recorte": null
+  },
+  "/img/clases/caja-falsificada-sin-holograma.webp": {
+    "alto": 694,
+    "ancho": 600,
+    "archivo": "1475-2875-10-352-15.jpg",
+    "credito": {
+      "fuente": "Newton PN, Green MD, Mildenhall DC, et al. Malar J. 2011;10:352, figura 15",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.1186/1475-2875-10-352"
+    },
+    "pmcid": "PMC3262771",
+    "recorte": null
+  },
+  "/img/clases/colonias-de-burkholderia-en-medio-selectivo.webp": {
+    "alto": 224,
+    "ancho": 477,
+    "archivo": "fmicb-16-1631983-g001.jpg",
+    "credito": {
+      "fuente": "Yu M, Wang S, Zhong Y, et al. Front Microbiol. 2025;16:1631983, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fmicb.2025.1631983"
+    },
+    "pmcid": "PMC12425935",
+    "recorte": "15,0,492,224"
+  },
+  "/img/clases/curva-de-un-brote-por-gel-contaminado.webp": {
+    "alto": 487,
+    "ancho": 796,
+    "archivo": "13756_2020_855_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Du M, Song L, Wang Y, et al. Antimicrob Resist Infect Control. 2021;10:1, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s13756-020-00855-x"
+    },
+    "pmcid": "PMC7789005",
+    "recorte": null
+  },
+  "/img/clases/equipos-de-inspeccion-visual-de-viales.webp": {
+    "alto": 330,
+    "ancho": 787,
+    "archivo": "ejhpharm-32-6-g001.jpg",
+    "credito": {
+      "fuente": "Jambon A, Forat M, Marchand C, et al. Eur J Hosp Pharm. 2024;32(6):e004143, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1136/ejhpharm-2024-004143"
+    },
+    "pmcid": "PMC12573397",
+    "recorte": "0,0,787,330"
+  },
+  "/img/clases/gabinete-con-varios-medicamentos-juntos.webp": {
+    "alto": 430,
+    "ancho": 800,
+    "archivo": "formative_v5i9e24542_fig1.jpg",
+    "credito": {
+      "fuente": "Wang YC, Tsan CY, Chen MC. JMIR Form Res. 2021;5(9):e24542, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/24542"
+    },
+    "pmcid": "PMC8486989",
+    "recorte": null
+  },
+  "/img/clases/mismo-lote-con-informacion-distinta.webp": {
+    "alto": 370,
+    "ancho": 762,
+    "archivo": "pone.0257625.g004.jpg",
+    "credito": {
+      "fuente": "Irungu BN, Koech LC, Ondicho JM, et al. PLoS One. 2021;16(9):e0257625, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0257625"
+    },
+    "pmcid": "PMC8457504",
+    "recorte": null
+  },
+  "/img/clases/mismo-lote-en-tinta-y-en-relieve.webp": {
+    "alto": 252,
+    "ancho": 750,
+    "archivo": "pone.0257625.g003.jpg",
+    "credito": {
+      "fuente": "Irungu BN, Koech LC, Ondicho JM, et al. PLoS One. 2021;16(9):e0257625, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0257625"
+    },
+    "pmcid": "PMC8457504",
+    "recorte": null
+  },
+  "/img/clases/particulas-de-vidrio-con-dos-luces.webp": {
+    "alto": 233,
+    "ancho": 708,
+    "archivo": "42649_2024_101_Fig5_HTML.jpg",
+    "credito": {
+      "fuente": "Sanni AM, Opalade AA, Shamirian A, et al. Appl Microsc. 2024;54:9, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s42649-024-00101-3"
+    },
+    "pmcid": "PMC11499564",
+    "recorte": "0,490,708,723"
+  },
+  "/img/clases/particulas-visibles-en-viales.webp": {
+    "alto": 443,
+    "ancho": 779,
+    "archivo": "ejhpharm-32-6-g002.jpg",
+    "credito": {
+      "fuente": "Jambon A, Forat M, Marchand C, et al. Eur J Hosp Pharm. 2024;32(6):e004143, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1136/ejhpharm-2024-004143"
+    },
+    "pmcid": "PMC12573397",
+    "recorte": null
+  },
+  "/img/clases/placa-de-identificacion-de-efavirenz.webp": {
+    "alto": 454,
+    "ancho": 709,
+    "archivo": "12981_2017_147_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Djobet MPN, Singhe D, Lohoue J, et al. AIDS Res Ther. 2017;14:19, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12981-017-0147-x"
+    },
+    "pmcid": "PMC5379736",
+    "recorte": null
+  },
+  "/img/clases/temperatura-de-cajas-frias-en-transporte.webp": {
+    "alto": 288,
+    "ancho": 742,
+    "archivo": "jiw59103.jpg",
+    "credito": {
+      "fuente": "Billah MM, Zaman K, Estivariz CF, et al. J Infect Dis. 2017;216(Suppl 1):S114–21, figura 3",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.1093/infdis/jiw591"
+    },
+    "pmcid": "PMC5853344",
+    "recorte": "0,280,742,568"
+  },
+  "/img/clases/temperatura-de-neveras-fuera-de-rango.webp": {
+    "alto": 285,
+    "ancho": 755,
+    "archivo": "jiw59102.jpg",
+    "credito": {
+      "fuente": "Billah MM, Zaman K, Estivariz CF, et al. J Infect Dis. 2017;216(Suppl 1):S114–21, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.1093/infdis/jiw591"
+    },
+    "pmcid": "PMC5853344",
+    "recorte": "0,297,755,582"
+  }
+}

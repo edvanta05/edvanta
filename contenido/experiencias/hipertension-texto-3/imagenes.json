@@ -1,0 +1,146 @@
+{
+  "/img/clases/carcinoma-escamocelular-en-antebrazo.webp": {
+    "alto": 464,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000103826-i01.jpg",
+    "credito": {
+      "fuente": "Yamamura Y, Fujii K, Nishimura K, et al. Cureus. 2026;18(2):e103826, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.103826"
+    },
+    "pmcid": "PMC13003699",
+    "recorte": null
+  },
+  "/img/clases/coronaria-casi-cerrada.webp": {
+    "alto": 526,
+    "ancho": 547,
+    "archivo": "10.1177_2324709620918552-fig3.jpg",
+    "credito": {
+      "fuente": "Pallangyo P, Bhalia S, Longopa G, et al. J Investig Med High Impact Case Rep. 2020;8:2324709620918552, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1177/2324709620918552"
+    },
+    "pmcid": "PMC7218459",
+    "recorte": "0,22,547,548"
+  },
+  "/img/clases/dedos-palidos-y-morados-por-frio.webp": {
+    "alto": 563,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000032906-i01.jpg",
+    "credito": {
+      "fuente": "Sony S, Shekhar S, Walikar BN, et al. Cureus. 2022;14(12):e32906, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.32906"
+    },
+    "pmcid": "PMC9870185",
+    "recorte": null
+  },
+  "/img/clases/derrame-pericardico-con-minoxidil.webp": {
+    "alto": 527,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000046416-i03.jpg",
+    "credito": {
+      "fuente": "Akinleye A, Jamil Y, Dogbey P. Cureus. 2023;15(10):e46416, figura 3",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.46416"
+    },
+    "pmcid": "PMC10621627",
+    "recorte": null
+  },
+  "/img/clases/electro-con-potasio-muy-bajo-por-tiazida.webp": {
+    "alto": 269,
+    "ancho": 534,
+    "archivo": "cpcem-3-211-g001.jpg",
+    "credito": {
+      "fuente": "Schell E, Pathman J, Pescatore R, et al. Clin Pract Cases Emerg Med. 2019;3(3):211–4, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.5811/cpcem.2019.3.42062"
+    },
+    "pmcid": "PMC6682237",
+    "recorte": null
+  },
+  "/img/clases/electro-con-pulso-de-31.webp": {
+    "alto": 435,
+    "ancho": 709,
+    "archivo": "CCR3-14-e72833-g002.jpg",
+    "credito": {
+      "fuente": "Iyow SN, Adam AM, Adan HAA, et al. Clin Case Rep. 2026;14(6):e72833, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1002/ccr3.72833"
+    },
+    "pmcid": "PMC13239596",
+    "recorte": "0,95,709,530"
+  },
+  "/img/clases/electro-con-trimetoprim-y-eplerenona.webp": {
+    "alto": 344,
+    "ancho": 797,
+    "archivo": "cpcem-3-282-g001.jpg",
+    "credito": {
+      "fuente": "Diribe N, Le J. Clin Pract Cases Emerg Med. 2019;3(3):282–5, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.5811/cpcem.2019.5.43118"
+    },
+    "pmcid": "PMC6682249",
+    "recorte": null
+  },
+  "/img/clases/electro-de-esfuerzo-con-isquemia.webp": {
+    "alto": 244,
+    "ancho": 750,
+    "archivo": "ytae701f3.jpg",
+    "credito": {
+      "fuente": "Kang H, Takemoto M, Watanabe T, et al. Eur Heart J Case Rep. 2024;9(1):ytae701, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1093/ehjcr/ytae701"
+    },
+    "pmcid": "PMC11718516",
+    "recorte": "0,334,750,578"
+  },
+  "/img/clases/enzima-que-fabrica-aldosterona.webp": {
+    "alto": 449,
+    "ancho": 709,
+    "archivo": "fendo-10-00597-g0002.jpg",
+    "credito": {
+      "fuente": "Chatzitomaris A, Eisenhofer G, Williams TA, et al. Front Endocrinol (Lausanne). 2019;10:597, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fendo.2019.00597"
+    },
+    "pmcid": "PMC6722175",
+    "recorte": null
+  },
+  "/img/clases/nodulo-suprarrenal-en-tomografia.webp": {
+    "alto": 564,
+    "ancho": 800,
+    "archivo": "cureus-0012-00000009599-i01.jpg",
+    "credito": {
+      "fuente": "Chand R, Tandukar S, Asmil S, et al. Cureus. 2020;12(8):e9599, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.9599"
+    },
+    "pmcid": "PMC7478770",
+    "recorte": null
+  },
+  "/img/clases/raiz-de-regaliz-seca.webp": {
+    "alto": 474,
+    "ancho": 800,
+    "archivo": "medi-99-e21094-g001.jpg",
+    "credito": {
+      "fuente": "Kwon YE, Oh DJ, Choi HM. Medicine (Baltimore). 2020;99(30):e21094, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1097/MD.0000000000021094"
+    },
+    "pmcid": "PMC7386964",
+    "recorte": null
+  },
+  "/img/clases/tofos-de-gota-en-las-manos.webp": {
+    "alto": 882,
+    "ancho": 661,
+    "archivo": "CCR3-12-e9033-g001.jpg",
+    "credito": {
+      "fuente": "Neupane D, Lageju N, Jaiswal LS, et al. Clin Case Rep. 2024;12(6):e9033, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1002/ccr3.9033"
+    },
+    "pmcid": "PMC11166553",
+    "recorte": null
+  }
+}
