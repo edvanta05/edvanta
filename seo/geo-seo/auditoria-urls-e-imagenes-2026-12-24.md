@@ -32,10 +32,10 @@ Las 244 están bien escritas para buscadores:
 Observaciones, de mayor a menor peso:
 
 1. **Unas 45 de cursos externos en inglés** (Udemy, Coursera): `/curso-de-antibiotic-stewardship`,
-   `/curso-de-drug-discovery`, `/curso-de-certificate-course-in-pharmacovigilance`. La dirección
-   repite el nombre original del curso. Lo que está mal es el **título** («Curso de Certificate
-   Course in Pharmacovigilance», «Curso de Basic Course in Drug Regulatory Affairs»): dice «curso»
-   dos veces y mezcla idiomas.
+   `/curso-de-drug-discovery`. La dirección repite el nombre original del curso, y su título de
+   página ya está en español («Curso de optimización de antibióticos (stewardship)»). Solo **8
+   H1** estaban mal: decían «curso» dos veces («Curso de Certificate Course in Pharmacovigilance»,
+   «Curso de Basic Course in…», «Curso de Claude Code Bootcamp»). **Corregido** (`b42e4f3`).
 2. **Cinco con un error real en la dirección:**
    - `/curso-de-ai-coding-mastery-2026-claude-code-and-multi-model-stack` tiene el año y 70 caracteres;
    - `/curso-de-escuela-de-salud` no dice de qué trata;
@@ -49,11 +49,19 @@ Observaciones, de mayor a menor peso:
 direcciones casi no arriesga tráfico, pero tampoco lo trae: Google le da poco peso a la URL.
 Pesan más el título, el H1 y el contenido.
 
-**Recomendación:**
+**Decisión (24-dic, Karla delegó la decisión):** las cinco direcciones con error cambiaron con
+la migración 273 (`0f3be64`), sin renombrar en bloque:
 
-- corregir los títulos de los cursos externos en inglés, que no cambia ninguna dirección;
-- cambiar solo las cinco direcciones con error, con su 301;
-- no renombrar en bloque.
+| Antes | Ahora |
+|---|---|
+| `/curso-de-basic-course-in-drug-regulatory-affairs` | `/curso-de-drug-regulatory-affairs-basico` |
+| `/curso-de-certificate-course-in-pharmacovigilance` | `/curso-de-pharmacovigilance` |
+| `/curso-de-certificate-course-in-pharmacovigilance-practical-icsr` | `/curso-de-pharmacovigilance-practical-icsr` |
+| `/curso-de-ai-coding-mastery-2026-claude-code-and-multi-model-stack` | `/curso-de-ai-coding-mastery-claude-code-multi-model-stack` |
+| `/curso-de-escuela-de-salud` | `/curso-de-fundamentos-de-salud-en-edutin` |
+
+La anterior queda en el historial: la API responde 301 y Amplify redirige (meta refresh con
+canonical, `scripts/redirecciones-antiguas.mjs`). Los tres enlaces internos ya van a la nueva.
 
 ### Clases abiertas (696)
 
@@ -74,6 +82,7 @@ Si Karla quiere corregir las 19 cortadas a mitad de frase, se hace con 301, una 
 
 | Problema | Páginas | Corrección | Commit |
 |---|---|---|---|
+| La portada de la guía nutricional («antinflamatoria», «para curar problemas de la tiroides») era la cabecera y la imagen para compartir de artículos de salud | 11 | Llevan la foto de la marca; la guía conserva su portada en su página | `7789671` |
 | Seis portadas de cursos propios daban 404: el archivo subido no llegó tras la mudanza del 14-dic | 23 | Migración 272. Cinco recuperan la portada editorial de la migración 118; la de «BPM en la Industria Farmacéutica» queda con la imagen general hasta que tenga la suya | `1f83ad2`, `6b09992` |
 | Los cinco cursos de marketing mostraban la foto general del sitio | 5 | La foto de la escuela de marketing (con versión de 640 px) | `ffba836` |
 | El texto alternativo describía otra foto en 70 artículos de Feliz Sin Tiroides; en uno decía que la mujer de la foto era Karla | 70 | El alt describe la imagen que se ve | `9933305` |
@@ -96,10 +105,11 @@ Solo se usaron títulos y textos que ya estaban en los datos del sitio.
 | # | Qué | Páginas | Quién |
 |---|---|---|---|
 | 1 | Portadas de los siete cursos propios que no tienen una (prompt en `prompts-portadas-y-landing-pages.md`) | 7 fichas y sus clases | Karla crea las imágenes; Claude las publica |
+| 1b | Corregir la portada de la guía nutricional en Hotmart («antinflamatoria», «curar»): ya no sale en los artículos, pero sí en la guía | 1 | Karla |
 | 2 | 182 fichas de cursos externos sin imagen propia: usan la imagen general del sitio para compartir | 182 | Karla decide; propuesta: una portada por escuela |
-| 3 | Títulos de los cursos externos en inglés («Curso de Certificate Course in…») | unos 45 | código, con el sí de Karla |
-| 4 | Las cinco direcciones con error, con su 301 | 5 | código, con el sí de Karla |
-| 5 | La misma molécula en dos páginas: `/articulos/<x>-para-que-sirve` y `/vademecum/<x>` (102 pares en el mapa del sitio) | 204 | criterio de Karla (P3 del 21-dic) |
+| 3 | ~~Títulos de los cursos externos que repetían «curso»~~ | 8 | Hecho (`b42e4f3`) |
+| 4 | ~~Las cinco direcciones con error~~ | 5 | Hecho (`0f3be64`) |
+| 5 | ~~La misma molécula en dos páginas (102 pares)~~ | 204 | Resuelto sin fusionar: ver P3 abajo (`8dcd3fc`) |
 | 6 | Otras páginas cortas: `/atenfarmaclinic` (43 palabras), `/contacto` (101), 6 categorías de artículos con menos de 150 | 8 | contenido |
 | 7 | Validar en Search Console: 404, alternativa, duplicada, redirección y Core Web Vitals | — | Karla, después del despliegue |
 
@@ -109,9 +119,9 @@ Solo se usaron títulos y textos que ya estaban en los datos del sitio.
 |---|---|
 | P1. Fichas, clases y URL antiguas como copia del inicio | Resuelto el 21-dic (0 casos en el barrido). Falta «Validar corrección» |
 | P2. 300 fichas de salud delgadas | Fuera del índice desde el 21-dic, mientras se reescriben |
-| P3. Canibalización artículo/vademécum | Abierto: 102 pares |
+| P3. Canibalización artículo/vademécum | **Decidido el 24-dic: se conservan las dos.** No son copias: el artículo «para qué sirve» es para pacientes y la monografía para profesionales, con títulos distintos y las dos revisadas. Fusionarlas quitaba una de las dos audiencias y eran 102 redirecciones, contra la regla de no borrar en bloque. Ahora la monografía enlaza arriba su artículo para pacientes (alopurinol no lo hacía), y el JSON-LD declara el público de cada una (`8dcd3fc`). Si en 3 meses una sigue sin impresiones propias, se revisa par por par |
 | P4. 1.075 «Descubierta» | Baja con P2 y P3. Hoy se añadieron enlaces internos a 70 artículos de Feliz Sin Tiroides |
-| P5. Portadas 404 | Corregido en código hoy (migración 272); falta desplegar |
+| P5. Portadas 404 | Corregido: la migración 272 ya corrió en la API (24-dic, 16:51 UTC) |
 | P6. LCP del inicio | La imagen principal ya se precarga en el HTML. La caché de `/assets` sigue pendiente de Diego |
 | P7. CTR de las 4 páginas del top 10 | Títulos nuevos en producción |
 | P9. `?v=` en direcciones | Resuelto: la recarga lo pone para pedir HTML fresco y `src/main.jsx` lo quita de la barra al cargar |
