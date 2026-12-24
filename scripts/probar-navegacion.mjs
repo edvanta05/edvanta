@@ -5,10 +5,15 @@
  *   npm run build && npx vite preview --port 4173
  *   node scripts/probar-navegacion.mjs [http://localhost:4173] [computador|tablet|celular]
  *
+ * Con TODAS=1 parte de todas las páginas del sitemap (dist/) y no solo de
+ * las principales: tarda varios minutos.
+ *
  * Reglas: un enlace a otra página llega arriba; uno con ancla llega a su
- * sección; «Atrás» devuelve a la altura donde se estaba. Termina con
- * error si algo falla. No llama a la API ni a otros sitios.
+ * sección; «Atrás» devuelve a la altura donde se estaba; el logo del
+ * encabezado y el del pie llevan siempre al inicio. Termina con error si
+ * algo falla. No llama a la API ni a otros sitios.
  */
+import { readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
@@ -18,15 +23,20 @@ const TAMANOS = {
   tablet: { viewport: { width: 820, height: 1180 }, isMobile: true, hasTouch: true },
   celular: { viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
 };
-const PAGINAS = [
+const TODAS = Boolean(process.env.TODAS);
+const PRINCIPALES = [
   '/', '/contigo', '/escuelas', '/cursos', '/guias', '/instituciones', '/feliz-sin-tiroides', '/atenfarmaclinic',
   '/vida-360-pro', '/articulos', '/carreras', '/comunidad', '/vademecum', '/enfermedades/hipotiroidismo', '/empleo',
   '/recursos', '/emprendimiento-farmaceutico', '/contigo/alto-costo', '/escuelas/marketing-y-comunicacion-farmaceutica',
   '/retos', '/linkedin-farmaceutico', '/sobre-edvanta', '/casos-clinicos', '/competencias',
 ];
+const PAGINAS = TODAS
+  ? ['paginas', 'herramientas', 'brasil'].flatMap((n) => [...readFileSync(`dist/sitemap-${n}.xml`, 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)]
+    .map((m) => new URL(m[1]).pathname)).filter((r) => !/\.\w+$/.test(r))
+  : PRINCIPALES;
 const ATRAS = ['/', '/contigo', '/cursos', '/articulos', '/feliz-sin-tiroides', '/atenfarmaclinic', '/instituciones', '/carreras', '/vademecum'];
 const EN_PARALELO = 6;
-const POR_FAMILIA = 3; // de /articulos/…, /vademecum/… basta una muestra
+const POR_FAMILIA = TODAS ? 8 : 3; // de /articulos/…, /vademecum/… basta una muestra
 
 async function repartir(lista, tarea) {
   const cola = [...lista];
@@ -130,6 +140,24 @@ async function probar(navegador, nombre) {
     } catch (e) { fallos.push(`${de} → ${href}: ${String(e).split('\n')[0]}`); } finally { await p.close(); }
   });
 
+  let logos = 0; let logosBien = 0;
+  await repartir(PAGINAS, async (de) => {
+    const p = await contexto.newPage();
+    try {
+      for (const lugar of ['encabezado', 'pie']) {
+        await abrir(p, de);
+        const logo = p.locator(`${lugar === 'pie' ? 'footer' : 'header'} a:has(img[src*="logo-edvanta"])`).first();
+        logos += 1;
+        await marcar(p);
+        // Clic de verdad: también falla si algo tapa el logo.
+        await logo.click({ timeout: 4000 });
+        await llegar(p, de, '/');
+        const m = await p.evaluate(() => ({ en: window.location.pathname, y: window.scrollY }));
+        if (m.en === '/' && m.y < 5) logosBien += 1; else fallos.push(`Logo del ${lugar} en ${de}: llevó a ${m.en}, y=${Math.round(m.y)}`);
+      }
+    } catch (e) { fallos.push(`Logo en ${de}: ${String(e).split('\n')[0]}`); } finally { await p.close(); }
+  });
+
   let atras = 0;
   await repartir(ATRAS, async (de) => {
     const p = await contexto.newPage();
@@ -152,7 +180,7 @@ async function probar(navegador, nombre) {
     } catch (e) { fallos.push(`Atrás a ${de}: ${String(e).split('\n')[0]}`); } finally { await p.close(); }
   });
   await contexto.close();
-  console.log(`${nombre}: ${bien} de ${enlaces.length - ausentes} enlaces bien · Atrás ${atras} de ${ATRAS.length}${ausentes ? ` · ${ausentes} sin medir (el enlace cambió al recargar)` : ''}`);
+  console.log(`${nombre}: ${bien} de ${enlaces.length - ausentes} enlaces bien · logo ${logosBien} de ${logos} · Atrás ${atras} de ${ATRAS.length}${ausentes ? ` · ${ausentes} sin medir (el enlace cambió al recargar)` : ''}`);
   fallos.forEach((f) => console.log(`  MAL ${f}`));
   return fallos.length;
 }

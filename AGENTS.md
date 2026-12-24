@@ -225,7 +225,7 @@ Backend:
 
 ### Posición al navegar
 
-`src/components/PosicionAlNavegar.jsx` es el único que decide la altura al cambiar de página: arriba, en la sección del ancla, o donde estaba la persona al volver «Atrás». No agregues `window.scrollTo(0, 0)` al montar una página. Comprobación: `node scripts/probar-navegacion.mjs` (ver `docs/PROMPT-NAVEGACION.md`).
+`src/components/PosicionAlNavegar.jsx` es el único que decide la altura al cambiar de página: arriba, en la sección del ancla, o donde estaba la persona al volver «Atrás». No agregues `window.scrollTo(0, 0)` al montar una página. El logo de Edvanta enlaza siempre a `/`. Comprobación: `node scripts/probar-navegacion.mjs` (ver `docs/PROMPT-NAVEGACION.md`).
 
 ## Retos FST
 

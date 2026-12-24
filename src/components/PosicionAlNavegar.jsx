@@ -3,6 +3,8 @@ import { useLocation, useNavigationType } from 'react-router-dom';
 
 const CADA_MS = 50;
 const HASTA_MS = 5000;
+// Un enlace «#seccion» nativo baja animado: en ese rato la página se mueve sola.
+const ANIMACION_MS = 1000;
 const GESTOS = ['pointerdown', 'touchstart', 'wheel', 'keydown'];
 
 /** «instant»: index.css anima el desplazamiento y una animación se corta a mitad de camino. */
@@ -22,6 +24,7 @@ function seccionDe(hash) {
 function irASeccion(id) {
   const inicio = Date.now();
   let ultimo = null;
+  let alto = 0;
   let reloj = 0;
   const soltar = () => {
     clearInterval(reloj);
@@ -31,6 +34,11 @@ function irASeccion(id) {
     if (Date.now() - inicio > HASTA_MS) { soltar(); return; }
     const el = document.getElementById(id);
     if (!el || el.getBoundingClientRect().top === ultimo) return;
+    // Se movió sin que cambiara el alto de la página: la movió la persona
+    // (barra de desplazamiento, lector de pantalla), no una carga.
+    const altoAhora = document.documentElement.scrollHeight;
+    if (Date.now() - inicio > ANIMACION_MS && altoAhora === alto) { soltar(); return; }
+    alto = altoAhora;
     el.scrollIntoView?.({ block: 'start', behavior: 'instant' });
     ultimo = el.getBoundingClientRect().top;
   };

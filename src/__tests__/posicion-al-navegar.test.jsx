@@ -83,7 +83,9 @@ describe('posición al navegar', () => {
   it('sigue a la sección si lo de arriba termina de cargar, y la suelta al primer gesto', () => {
     montar('/dos#planes');
     const seccion = document.getElementById('planes');
-    const mover = (top) => { seccion.getBoundingClientRect = () => ({ top }); act(() => { vi.advanceTimersByTime(60); }); };
+    let alto = 1000;
+    Object.defineProperty(document.documentElement, 'scrollHeight', { configurable: true, get: () => alto });
+    const mover = (top) => { alto += 500; seccion.getBoundingClientRect = () => ({ top }); act(() => { vi.advanceTimersByTime(60); }); };
     const veces = () => Element.prototype.scrollIntoView.mock.calls.length;
     const antes = veces();
     mover(900);
@@ -91,6 +93,16 @@ describe('posición al navegar', () => {
     fireEvent.wheel(window);
     mover(1800);
     expect(veces()).toBe(antes + 1);
+  });
+
+  it('suelta la sección si la persona se desplaza sin rueda ni teclado', () => {
+    montar('/dos#planes');
+    const seccion = document.getElementById('planes');
+    act(() => { vi.advanceTimersByTime(1100); });
+    const antes = Element.prototype.scrollIntoView.mock.calls.length;
+    seccion.getBoundingClientRect = () => ({ top: -700 });
+    act(() => { vi.advanceTimersByTime(300); });
+    expect(Element.prototype.scrollIntoView.mock.calls.length).toBe(antes);
   });
 
   it('los hash de acceso (#access_token=…) no son secciones', () => {
