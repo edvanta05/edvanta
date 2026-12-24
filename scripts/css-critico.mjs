@@ -37,6 +37,7 @@
 import { createServer } from 'node:http';
 import { readFile, readdir, writeFile, mkdir, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { extname, join, relative } from 'node:path';
 
 const RAIZ = new URL('..', import.meta.url).pathname;
@@ -182,12 +183,29 @@ async function conLaHoja(pagina, url) {
   return res;
 }
 
+/**
+ * Playwright no es dependencia del proyecto: se usa el que tenga la
+ * máquina. Se pide con require y no con import('playwright') por dos
+ * razones. Vite resuelve los import al cargar este archivo en las
+ * pruebas (velocidad.test.js usa conCriticoEnLinea), y donde playwright
+ * no estaba instalado la prueba entera dejaba de cargar. Y require
+ * también lo encuentra cuando está instalado para toda la máquina
+ * (NODE_PATH), cosa que import no hace.
+ */
+function cargarPlaywright() {
+  try {
+    return createRequire(import.meta.url)('playwright');
+  } catch {
+    throw new Error('css-critico --generar necesita playwright: instálalo con «npm i -D playwright»');
+  }
+}
+
 /** Mide con el navegador y guarda un archivo por plantilla. */
 async function generar() {
   if (!existsSync(join(DIST, 'assets'))) throw new Error('falta dist: corre antes «npm run build»');
   const hoja = (await readdir(join(DIST, 'assets'))).find((f) => /^index-.*\.css$/.test(f));
   if (!hoja) throw new Error('no encuentro dist/assets/index-*.css');
-  const { chromium } = (await import('playwright')).default ?? (await import('playwright'));
+  const { chromium } = cargarPlaywright();
 
   const servidor = await servir();
   const navegador = await chromium.launch({ args: ['--no-sandbox'] });
