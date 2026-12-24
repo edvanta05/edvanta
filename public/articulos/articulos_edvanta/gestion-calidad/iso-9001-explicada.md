@@ -39,15 +39,15 @@ ISO 9001 es una norma internacional que establece requisitos para un sistema de 
 
 ## Tabla de contenido
 
-1. [Qué es ISO 9001](#qué-es-iso-9001)
-2. [Qué no es](#qué-no-es-iso-9001)
-3. [Principios de calidad](#principios-de-gestión-de-la-calidad)
+1. [Qué es ISO 9001](#que-es-iso-9001)
+2. [Qué no es](#que-no-es-iso-9001)
+3. [Principios de calidad](#principios-de-gestion-de-la-calidad)
 4. [Estructura](#estructura-de-iso-9001)
 5. [Enfoque por procesos](#enfoque-por-procesos-phva-y-riesgos)
-6. [Documentación](#información-documentada)
-7. [Aplicación práctica](#cómo-implementar-un-sistema-de-gestión)
-8. [Certificación](#implementación-y-certificación-no-son-lo-mismo)
-9. [Ejemplo](#ejemplo-aplicado-a-un-servicio-de-formación)
+6. [Documentación](#informacion-documentada)
+7. [Aplicación práctica](#como-implementar-un-sistema-de-gestion)
+8. [Certificación](#implementacion-y-certificacion-no-son-lo-mismo)
+9. [Ejemplo](#ejemplo-aplicado-a-un-servicio-de-formacion)
 10. [Preguntas frecuentes](#preguntas-frecuentes)
 
 ## Qué es ISO 9001
@@ -400,7 +400,7 @@ Evalúa cada pregunta con evidencia:
 - ¿La dirección toma decisiones con resultados del SGC?
 - ¿Se evaluó si el cambio climático es relevante?
 
-**CTA:** [Utiliza este autodiagnóstico](#herramienta-de-autodiagnóstico) antes de diseñar tu plan de implementación o auditoría interna.
+**CTA:** [Utiliza este autodiagnóstico](#herramienta-de-autodiagnostico) antes de diseñar tu plan de implementación o auditoría interna.
 
 ## Artículos relacionados
 

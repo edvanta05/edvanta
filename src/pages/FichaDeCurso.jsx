@@ -102,7 +102,7 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
   const [ventana, setVentana] = useState(false);
   const cerrarVentana = useCallback(() => setVentana(false), []);
 
-  useEffect(() => { window.scrollTo(0, 0); setUnidad(0); setVentana(false); }, [ref]);
+  useEffect(() => { setUnidad(0); setVentana(false); }, [ref]);
 
   useEffect(() => {
     let vivo = true;

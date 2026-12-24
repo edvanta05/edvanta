@@ -39,16 +39,16 @@ La conciliación medicamentosa es un proceso formal para obtener una lista confi
 
 ## Tabla de contenido
 
-1. [Definición](#qué-es-la-conciliación-medicamentosa)
-2. [Por qué es necesaria](#por-qué-las-transiciones-son-de-alto-riesgo)
-3. [Mejor historia posible](#paso-1-obtener-la-mejor-historia-posible-de-medicación)
-4. [Comparación](#paso-2-comparar-con-las-órdenes-activas)
+1. [Definición](#que-es-la-conciliacion-medicamentosa)
+2. [Por qué es necesaria](#por-que-las-transiciones-son-de-alto-riesgo)
+3. [Mejor historia posible](#paso-1-obtener-la-mejor-historia-posible-de-medicacion)
+4. [Comparación](#paso-2-comparar-con-las-ordenes-activas)
 5. [Discrepancias](#paso-3-clasificar-y-aclarar-discrepancias)
-6. [Ingreso](#conciliación-al-ingreso)
-7. [Traslado](#conciliación-durante-traslados-internos)
-8. [Egreso](#conciliación-al-egreso)
+6. [Ingreso](#conciliacion-al-ingreso)
+7. [Traslado](#conciliacion-durante-traslados-internos)
+8. [Egreso](#conciliacion-al-egreso)
 9. [Indicadores](#indicadores-de-calidad)
-10. [Caso aplicado](#caso-clínico-integrado)
+10. [Caso aplicado](#caso-clinico-integrado)
 11. [Preguntas frecuentes](#preguntas-frecuentes)
 
 ## Qué es la conciliación medicamentosa
@@ -458,7 +458,7 @@ La lista final debe contar la historia del tratamiento: qué se usaba, qué camb
 - [ ] Lista final comunicada.
 - [ ] Paciente o cuidador verificó comprensión.
 
-**CTA:** [Adapta esta lista de verificación](#lista-de-verificación-institucional) a tu protocolo y conviértela en una herramienta de auditoría para ingreso, traslado y egreso.
+**CTA:** [Adapta esta lista de verificación](#lista-de-verificacion-institucional) a tu protocolo y conviértela en una herramienta de auditoría para ingreso, traslado y egreso.
 
 ## Artículos relacionados
 

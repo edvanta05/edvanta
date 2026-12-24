@@ -535,7 +535,6 @@ export default function Carrito({ paso = 'carrito' }) {
   const { Paso, titulo, ruta } = PASOS[paso];
   const listo = useCursosDelEnlace();
   useEffect(() => {
-    window.scrollTo(0, 0);
     updatePageSeo({
       title: titulo, description: 'Revisa tu selección y paga tus cursos y guías de Edvanta.', canonical: `https://edvanta.co${ruta}`, robots: 'noindex,nofollow',
     });

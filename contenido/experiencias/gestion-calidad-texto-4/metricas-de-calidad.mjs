@@ -213,7 +213,7 @@ export default {
     },
   ],
   acciones: [
-    { despuesDe: 5, titulo: 'Antes de medir desviaciones', texto: 'Para que la métrica diga algo, primero hay que registrarlas y clasificarlas bien. Este artículo explica cómo.', boton: 'Leer sobre desviaciones', ruta: '/articulos/manejo-de-desviaciones' },
+    { despuesDe: 5, titulo: 'Antes de medir desviaciones', texto: 'Para que la métrica diga algo, primero hay que registrarlas y clasificarlas bien. Este artículo explica cómo.', boton: 'Leer sobre desviaciones', ruta: '/articulos/gestionar-no-conformidad' },
     { titulo: 'Lleva esto a tus casos', texto: 'Rechazos, quejas y CAPA aparecen en el examen de calidad farmacéutica. Resuélvelo mientras lo tienes fresco.', boton: 'Hacer el examen', ruta: '/examenes/examen-de-calidad-farmaceutica' },
   ],
   ejemploResuelto: {

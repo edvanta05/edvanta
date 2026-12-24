@@ -37,15 +37,15 @@ ALCOA+ reúne atributos utilizados para evaluar si un dato es confiable durante 
 
 ## Tabla de contenido
 
-1. [Qué es la integridad de datos](#qué-es-la-integridad-de-datos)
-2. [Qué significa ALCOA+](#qué-significa-alcoa)
-3. [Aplicación en papel y sistemas electrónicos](#cómo-se-aplica-en-registros-en-papel-y-electrónicos)
+1. [Qué es la integridad de datos](#que-es-la-integridad-de-datos)
+2. [Qué significa ALCOA+](#que-significa-alcoa)
+3. [Aplicación en papel y sistemas electrónicos](#como-se-aplica-en-registros-en-papel-y-electronicos)
 4. [Ciclo de vida y gobernanza](#ciclo-de-vida-y-gobernanza-de-datos)
-5. [Audit trails y metadatos](#audit-trails-metadatos-y-revisión)
+5. [Audit trails y metadatos](#audit-trails-metadatos-y-revision)
 6. [Riesgos frecuentes](#riesgos-frecuentes-de-integridad-de-datos)
 7. [Controles](#controles-para-proteger-la-integridad)
 8. [Ejemplos aplicados](#ejemplos-aplicados)
-9. [Investigación y remediación](#cómo-investigar-y-remediar-una-brecha)
+9. [Investigación y remediación](#como-investigar-y-remediar-una-brecha)
 10. [Preguntas frecuentes](#preguntas-frecuentes)
 
 ## Qué es la integridad de datos
@@ -471,7 +471,7 @@ Antes de aprobar un registro crítico, pregunta:
 - [ ] ¿Los accesos y cambios están controlados?
 - [ ] ¿La revisión es proporcional al riesgo del dato?
 
-**CTA:** [Aplica esta lista de verificación](#lista-de-verificación-alcoa) en auditorías de registros, laboratorios y sistemas computarizados.
+**CTA:** [Aplica esta lista de verificación](#lista-de-verificacion-alcoa) en auditorías de registros, laboratorios y sistemas computarizados.
 
 ## Artículos relacionados
 

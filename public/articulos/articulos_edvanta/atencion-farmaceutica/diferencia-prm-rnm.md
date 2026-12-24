@@ -41,12 +41,12 @@ Un problema relacionado con medicamentos —PRM— describe una situación del p
 
 1. [Definiciones](#definiciones-fundamentales)
 2. [Diferencia central](#la-diferencia-central-entre-prm-y-rnm)
-3. [Clasificación de RNM](#clasificación-de-los-rnm)
-4. [Listado de PRM](#qué-situaciones-pueden-considerarse-prm)
-5. [Relación con PCNE](#cómo-se-relaciona-con-la-clasificación-pcne)
-6. [Ejemplos clínicos](#ejemplos-clínicos-paso-a-paso)
-7. [Cómo documentarlos](#cómo-documentar-prm-y-rnm)
-8. [Errores frecuentes](#errores-frecuentes-de-clasificación)
+3. [Clasificación de RNM](#clasificacion-de-los-rnm)
+4. [Listado de PRM](#que-situaciones-pueden-considerarse-prm)
+5. [Relación con PCNE](#como-se-relaciona-con-la-clasificacion-pcne)
+6. [Ejemplos clínicos](#ejemplos-clinicos-paso-a-paso)
+7. [Cómo documentarlos](#como-documentar-prm-y-rnm)
+8. [Errores frecuentes](#errores-frecuentes-de-clasificacion)
 9. [Preguntas frecuentes](#preguntas-frecuentes)
 
 ## Definiciones fundamentales
@@ -380,7 +380,7 @@ Para cada caso, completa:
 - Fecha de seguimiento:
 - Indicador de resolución:
 
-**CTA:** [Utiliza esta plantilla de clasificación](#herramienta-de-práctica) en sesiones clínicas y compárala con la taxonomía oficial adoptada por tu institución.
+**CTA:** [Utiliza esta plantilla de clasificación](#herramienta-de-practica) en sesiones clínicas y compárala con la taxonomía oficial adoptada por tu institución.
 
 ## Artículos relacionados
 

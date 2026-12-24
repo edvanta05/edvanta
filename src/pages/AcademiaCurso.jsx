@@ -48,8 +48,6 @@ export default function AcademiaCurso() {
   const [enrolled, setEnrolled] = useState(false);
   const [error, setError] = useState('');
 
-  useEffect(() => { window.scrollTo(0, 0); }, [slug]);
-
   useEffect(() => {
     fetch(`/api/academia/courses/${slug}`)
       .then(r => r.json())

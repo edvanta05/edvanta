@@ -101,7 +101,7 @@ export default function CasosClinicosIndex() {
   const [todos, setTodos] = useState(false);
   const [progreso, setProgreso] = useState({ casos: {}, xp: 0, dias: [] });
 
-  useEffect(() => { window.scrollTo(0, 0); setProgreso(leerProgreso()); }, []);
+  useEffect(() => { setProgreso(leerProgreso()); }, []);
 
   useEffect(() => updatePageSeo({
     title: META_CASOS.titulo,

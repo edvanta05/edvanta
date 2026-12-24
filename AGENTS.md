@@ -223,6 +223,10 @@ Backend:
 - `POST /api/academia/retos/:slug/join`, `/:slug/checkin`
 - `GET/POST/PUT/DELETE /api/admin/academia/retos...` (admin, `ADMIN_TOKEN`)
 
+### Posición al navegar
+
+`src/components/PosicionAlNavegar.jsx` es el único que decide la altura al cambiar de página: arriba, en la sección del ancla, o donde estaba la persona al volver «Atrás». No agregues `window.scrollTo(0, 0)` al montar una página. El logo de Edvanta enlaza siempre a `/`. Comprobación: `node scripts/probar-navegacion.mjs` (ver `docs/PROMPT-NAVEGACION.md`).
+
 ## Retos FST
 
 - Weekly 7-day movement challenges inside Academia (brand: Feliz Sin Tiroides).
