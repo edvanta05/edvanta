@@ -17,7 +17,7 @@ import SiteFooter from '../../components/edvanta/SiteFooter';
 import { Boton, Flecha, Foto } from '../../components/edvanta/instituciones';
 import { Enlaces, HeroeImagen, Pasos, Preguntas, Puntos } from '../../components/edvanta/piezasCatalogo';
 import {
-  AREAS_MARKETING, ESCUELA_MARKETING, FAQ_MARKETING, PROCESO_MARKETING, PROGRAMAS_MARKETING, SERVICIOS_MARKETING,
+  AREAS_MARKETING, ESCUELA_MARKETING, FAQ_MARKETING, PROCESO_MARKETING, PROGRAMAS_MARKETING, SERVICIOS_MARKETING, rutaDePrograma,
 } from '../../data/edvanta/marketing';
 import { updatePageSeo } from '../../utils/seo';
 
@@ -66,8 +66,6 @@ export default function MarketingEscuela() {
     });
   }, []);
 
-  const rutaPrograma = (slug) => `/escuelas/${e.slug}/programas/${slug}`;
-
   return (
     <div className="min-h-screen bg-white">
       <SiteHeader />
@@ -92,11 +90,11 @@ export default function MarketingEscuela() {
 
           <Enlaces
             id="formacion"
-            titulo="Cursos en preparación y programas en desarrollo"
-            desc="Los cinco primeros cursos de la escuela se están escribiendo en el aula; los demás son propuestas. Ninguno está abierto todavía: no hay fechas, precios ni certificados anunciados."
+            titulo="Cursos abiertos y programas en desarrollo"
+            desc="Los cinco primeros cursos de la escuela ya están abiertos en el aula, con doce clases cada uno. Los demás son propuestas: no tienen fecha, precio ni certificado anunciados."
             boton={<Boton to="/cursos" tono="s">Ver cursos disponibles</Boton>}
             items={PROGRAMAS_MARKETING.map((p) => ({
-              to: rutaPrograma(p.slug), icono: ICONOS_PROGRAMA[p.slug] || Megaphone, titulo: p.nombre, desc: p.resumen,
+              to: rutaDePrograma(p), icono: ICONOS_PROGRAMA[p.slug] || Megaphone, titulo: p.nombre, desc: p.resumen,
             }))}
           />
 
@@ -110,7 +108,7 @@ export default function MarketingEscuela() {
                     <p>{a.aprende}</p>
                     <Puntos items={a.aplicaciones} />
                     <div className="cat-ligas">
-                      {a.programas.map((slug) => <Link key={slug} to={rutaPrograma(slug)} className="ul">Programa: {programaDe(slug)?.nombre}</Link>)}
+                      {a.programas.map((slug) => <Link key={slug} to={rutaDePrograma(programaDe(slug))} className="ul">{programaDe(slug)?.abierto ? 'Curso' : 'Programa'}: {programaDe(slug)?.nombre}</Link>)}
                       {a.servicios.map((slug) => <Link key={slug} to={`/empresas/marketing/${slug}`} className="ul">Servicio: {servicioDe(slug)?.nombre}</Link>)}
                     </div>
                   </li>
