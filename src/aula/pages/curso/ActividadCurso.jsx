@@ -14,13 +14,14 @@
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useParams } from 'react-router-dom';
-import { Check, ChevronDown, Download, ExternalLink, FileText, Link2, PenLine } from 'lucide-react';
+import { Check, ChevronDown, Download, ExternalLink, FileText, Link2, Send, Upload, Users } from 'lucide-react';
 import { fileUrl, get, post, put } from '../../api';
 import { useAsync } from '../../hooks';
 import { FileUploader } from '../../ui/FileUploader';
 import { useToast } from '../../ui/Toast';
 import { Ventana } from '../../../components/clase/piezas';
 import GrupoDeActividad, { Archivo, rutaDelGrupo } from '../../entregas/GrupoDeActividad';
+import { DibujoArchivo, DibujoEnlace, DibujoEscribir, MiniaturaPdf } from '../../entregas/dibujos';
 import { ordenarConsigna, tituloDeActividad } from '../../entregas/consigna';
 import RecordatorioCertificado from '../../components/RecordatorioCertificado';
 import { useCourseData } from './CursoParticipante';
@@ -334,6 +335,7 @@ export default function ActividadCurso() {
     setAbiertos((a) => ({ ...a, [cual]: true }));
     requestAnimationFrame(() => document.getElementById(`entrega-${cual}`)?.focus());
   };
+  const aceptaPdf = !activity?.acceptedExtensions?.length || activity.acceptedExtensions.includes('pdf');
   const puedeCompartir = Boolean(grupo.data?.puedo.compartir);
   const pregunta = (
     <div className="ac-f">
@@ -391,7 +393,10 @@ export default function ActividadCurso() {
                       context={{ activityId: activity.id }}
                       value={archivo}
                       onChange={setArchivo}
-                      invitacion="Sube tu PDF"
+                      invitacion={aceptaPdf ? 'Subir mi PDF' : 'Subir mi archivo'}
+                      dibujo={<DibujoArchivo extension={aceptaPdf ? 'pdf' : activity.acceptedExtensions[0]} />}
+                      boton={<><Upload className="i" aria-hidden="true" />Elegir archivo</>}
+                      preview={(a) => <MiniaturaPdf archivo={a} />}
                       accept={(activity.acceptedExtensions || []).map((e) => `.${e}`).join(',') || undefined}
                     />
                   </div>
@@ -411,10 +416,12 @@ export default function ActividadCurso() {
                   </div>
                 )}
               </div>
-              <div className="ac-o">
-                {activity.allowText && !abiertos.texto && <button type="button" className="ac-x" onClick={() => alternar('texto')}><PenLine className="i" aria-hidden="true" />Escribir la respuesta</button>}
-                {activity.allowLink && !abiertos.enlace && <button type="button" className="ac-x" onClick={() => alternar('enlace')}><Link2 className="i" aria-hidden="true" />Pegar un enlace</button>}
-              </div>
+              {((activity.allowText && !abiertos.texto) || (activity.allowLink && !abiertos.enlace)) && (
+                <div className={`ac-op${conContenido ? ' ch' : ''}`}>
+                  {activity.allowText && !abiertos.texto && <button type="button" onClick={() => alternar('texto')}><DibujoEscribir /><span><b>Escribir</b><small>Redáctalo aquí mismo</small></span></button>}
+                  {activity.allowLink && !abiertos.enlace && <button type="button" onClick={() => alternar('enlace')}><DibujoEnlace /><span><b>Pegar un enlace</b><small>Drive, OneDrive o video</small></span></button>}
+                </div>
+              )}
 
               {conContenido && puedeCompartir && (
                 <div className="ac-ca">
@@ -426,14 +433,15 @@ export default function ActividadCurso() {
               )}
 
               {error && <p className="ac-nt" role="alert" style={{ color: '#a1283b' }}>{error.message}</p>}
-              <div className="ac-ir">
+              <div className="ac-ir ac-fin">
                 {!sinRevision ? (
-                  <button type="button" className="ac-b" onClick={() => setConfirmar(true)} disabled={!conContenido || enlaceMal || enviando}>{ajustes ? 'Enviar la corrección' : 'Enviar al docente'}</button>
+                  <button type="button" className="ac-b" onClick={() => setConfirmar(true)} disabled={!conContenido || enlaceMal || enviando}><Send className="i" aria-hidden="true" />{ajustes ? 'Enviar la corrección' : 'Enviar al docente'}</button>
                 ) : yaCompartida ? (
                   <p className="ac-ok" role="status"><Check className="i" aria-hidden="true" />Compartido con tu grupo</p>
                 ) : puedeCompartir && (
-                  <button type="button" className="ac-b" onClick={compartir} disabled={!conContenido || enlaceMal || enviando}>{enviando ? 'Compartiendo…' : miEntrega ? 'Actualizar en el grupo' : 'Compartir con mi grupo'}</button>
+                  <button type="button" className="ac-b" onClick={compartir} disabled={!conContenido || enlaceMal || enviando}><Users className="i" aria-hidden="true" />{enviando ? 'Compartiendo…' : miEntrega ? 'Actualizar en el grupo' : 'Compartir con mi grupo'}</button>
                 )}
+                {!conContenido && (!sinRevision || puedeCompartir) && <span>El botón se activa cuando agregues tu trabajo.</span>}
                 {guardado.estado === 'mal'
                   ? <span className="ml" role="alert">{guardado.error || 'No se pudo guardar.'} <button type="button" className="ac-x" onClick={guardar}>Reintentar</button></span>
                   : conContenido && !yaCompartida && <span role="status">{guardado.estado === 'ok' ? `Guardado a las ${hora(guardado.cuando)}` : ['guardando', 'pendiente'].includes(guardado.estado) ? 'Guardando…' : 'Borrador guardado'}</span>}
@@ -450,7 +458,7 @@ export default function ActividadCurso() {
 
           {editable && !bloqueada && !panelVisible && !yaCompartida && (
             <div className="ac-fl">
-              <a className="ac-b" href="#mi-entrega">{ajustes ? 'Corregir mi entrega' : conContenido ? 'Seguir con mi trabajo' : activity.allowFile ? 'Subir mi trabajo' : 'Hacer mi entrega'}</a>
+              <a className="ac-b" href="#mi-entrega"><Upload className="i" aria-hidden="true" />{ajustes ? 'Corregir mi entrega' : conContenido ? 'Seguir con mi trabajo' : activity.allowFile ? 'Subir mi trabajo' : 'Hacer mi entrega'}</a>
             </div>
           )}
         </>
@@ -465,7 +473,7 @@ export default function ActividadCurso() {
           <p>{[payload.fileId && (archivo?.name || 'Tu archivo'), payload.text && contar(palabras(texto), 'palabra', 'palabras'), payload.link && dominio(payload.link)].filter(Boolean).join(' · ')}</p>
           {plazo?.tono === 'ml' && <p className="dl-e">El plazo ya venció: quedará como entrega tardía.</p>}
           <p>No podrás cambiarla mientras tu docente la revisa.</p>
-          <button type="button" className="ac-b" onClick={enviar} disabled={enviando} aria-busy={enviando || undefined}>{enviando ? 'Enviando…' : 'Enviar'}</button>
+          <button type="button" className="ac-b" onClick={enviar} disabled={enviando} aria-busy={enviando || undefined}><Send className="i" aria-hidden="true" />{enviando ? 'Enviando…' : 'Enviar'}</button>
           <button type="button" className="dl-y" onClick={() => setConfirmar(false)} disabled={enviando}>Seguir editando</button>
         </Ventana>
       )}

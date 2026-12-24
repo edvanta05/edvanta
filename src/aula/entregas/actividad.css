@@ -52,11 +52,34 @@
 .ac .ac-tu h2+p{margin-top:8px;font-size:17px;line-height:1.55;color:var(--a-ink)}
 .ac .ac-ca{display:grid;gap:18px;margin-top:22px}
 .ac .ac-ca:empty{display:none}
-.ac .ac-up [role=button]{min-height:190px;justify-content:center;gap:10px;border:2px dashed #7fb0b3;border-radius:20px;background:#fff}
+.ac .ac-dj{flex:none;width:92px;height:auto}
+.ac .ac-up [role=button]{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:2px 24px;padding:24px 28px;text-align:left;border:2.5px dashed #5f9da1;border-radius:22px;background:#fff}
 .ac .ac-up [role=button]:hover{border-color:var(--a-tl);background:#fbfefe}
-.ac .ac-up [role=button] svg{width:34px;height:34px;color:var(--a-tl)}
-.ac .ac-up [role=button] span{font-size:15px;color:var(--a-2)}
-.ac .ac-up [role=button] svg+span{font-size:19px;color:var(--a-nv)}
+.ac .ac-up [role=button]:hover strong{background:var(--a-nv)}
+.ac .ac-up [role=button] .ac-dj{grid-row:1/3}
+.ac .ac-up [role=button] span{align-self:start;font-size:15.5px;line-height:1.4;color:var(--a-2)}
+.ac .ac-up [role=button] svg+span{align-self:end;font:700 25px/1.2 Manrope,sans-serif;letter-spacing:-.03em;color:var(--a-nv)}
+.ac .ac-up [role=button] strong{grid-column:3;grid-row:1/3;display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:0 24px;border-radius:16px;background:var(--a-tl);color:#fff;font-size:17px;font-weight:600;transition:background .15s}
+.ac .ac-up strong .i,.ac .ac-b .i{width:21px;height:21px;color:#fff}
+.ac .ac-b:disabled .i{color:inherit}
+/* Las otras dos formas de entregar */
+.ac .ac-op{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
+.ac .ac-op button{display:flex;align-items:center;gap:18px;min-height:104px;padding:14px 20px;border:1.5px solid #b9cfd1;border-radius:20px;background:#fff;text-align:left;cursor:pointer;transition:border-color .15s,background .15s}
+.ac .ac-op button:hover{border-color:var(--a-tl);background:#fbfefe}
+.ac .ac-op .ac-dj{width:62px}
+.ac .ac-op b{display:block;font:700 19px/1.25 Manrope,sans-serif;letter-spacing:-.02em;color:var(--a-nv)}
+.ac .ac-op small{display:block;margin-top:3px;font-size:15px;line-height:1.35;color:var(--a-2)}
+/* El archivo ya subido, con su primera página */
+.ac .ac-mi{position:relative;flex:none;display:block;width:84px;margin:6px 8px 6px 0}
+.ac .ac-op.ch button{min-height:60px;padding:8px 16px;gap:12px;background:none}
+.ac .ac-op.ch .ac-dj{width:32px}
+.ac .ac-op.ch b{font-size:16.5px}
+.ac .ac-op.ch small{display:none}
+.ac .ac-mi>i{position:absolute;right:-9px;top:-9px;z-index:1;display:grid;place-items:center;width:30px;height:30px;border:3px solid #fff;border-radius:50%;background:#1d7a4c;color:#fff}
+.ac .ac-mi>i svg{width:16px;height:16px;stroke-width:3.5}
+.ac .ac-mi canvas{width:100%;height:auto;max-height:120px;object-fit:cover;object-position:top;border:1px solid #c6ced8;border-radius:4px;box-shadow:0 6px 14px -6px #152d6055}
+.ac .ac-mi canvas[hidden]{display:none}
+.ac .ac-fin .ac-b{min-width:min(100%,320px);min-height:64px;font-size:19px}
 .ac .ac-up>div>div:not([role]){border:0;border-radius:18px;background:#fff;padding:16px 18px}
 .ac .ac-up p{font-size:16px}
 .ac .ac-up [role=alert]{font-size:15px;background:#f6e3e7}
@@ -66,7 +89,6 @@
 .ac :is(textarea,input)::placeholder{color:#5c6466;opacity:1}
 .ac .ac-f small{display:block;margin-top:7px;font-size:15px;line-height:1.45;color:var(--a-2)}
 .ac .ac-f small.ml{color:#a1283b}
-.ac .ac-o{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:10px}
 .ac .ac-ck{display:flex;align-items:flex-start;gap:12px;font-size:16.5px;line-height:1.5;cursor:pointer}
 .ac .ac-ck input{width:22px;height:22px;margin-top:1px;flex:none;accent-color:var(--a-tl)}
 .ac .ac-ir{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:24px}
@@ -92,6 +114,11 @@
 /* Archivo: una línea */
 .ac .ac-ar{display:flex;align-items:center;gap:14px;margin-top:16px;padding:14px 18px;border-radius:16px;background:#f3f6f8;text-decoration:none}
 .ac .ac-tu .ac-ar{background:#fff}
+.ac .ac-ar>.ac-dj{width:40px}
+.ac .ac-ab{display:flex;gap:10px;flex:none}
+.ac .ac-ab a{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 16px;border:1.5px solid #9fc0c2;border-radius:13px;background:#fff;font:600 15.5px/1 Inter,sans-serif;color:var(--a-tl);text-decoration:none}
+.ac .ac-ab a:hover{border-color:var(--a-tl);background:#f2f9f9}
+.ac .ac-ab .i{width:18px;height:18px}
 .ac .ac-ar>.i{color:var(--a-tl);width:24px;height:24px}
 .ac .ac-ar>span{flex:1;min-width:0;font-size:16.5px;font-weight:600;line-height:1.35;overflow-wrap:anywhere;color:var(--a-ink)}
 .ac .ac-ar small{display:block;font-weight:400;font-size:14.5px;color:var(--a-2)}
@@ -136,7 +163,16 @@
   .ac .c-tp .c-w>:is(a,button):not(.logo,.c-bk){display:none}
   .ac .ac-l,.ac .ac-l .e-tx{font-size:17.5px}
   .ac .ac-tu{margin-inline:-12px;padding:26px 18px;border-radius:24px}
-  .ac .ac-up [role=button]{min-height:160px}
+  .ac .ac-up [role=button]{grid-template-columns:auto minmax(0,1fr);gap:2px 18px;padding:20px 18px}
+  .ac .ac-up [role=button] .ac-dj{width:76px}
+  .ac .ac-up [role=button] strong{grid-column:1/-1;grid-row:3;justify-content:center;margin-top:16px}
+  .ac .ac-up>div>div:not([role]){flex-wrap:wrap}
+  .ac .ac-up>div>div:not([role])>.ac-mi+div{flex-basis:50%}
+  .ac .ac-up .truncate{white-space:normal;overflow-wrap:anywhere}
+  .ac .ac-ar{flex-wrap:wrap}
+  .ac .ac-ar>span{flex-basis:60%}
+  .ac .ac-ab{width:100%}
+  .ac .ac-ab a{flex:1;justify-content:center}
   .ac .ac-tu .ac-ir .ac-b{width:100%}
   .ac .ac-tb{gap:22px}
 }

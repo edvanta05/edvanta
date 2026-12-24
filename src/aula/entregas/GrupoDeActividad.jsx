@@ -7,12 +7,13 @@
  */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import { Download, ExternalLink, FileText, MessageSquare, ThumbsUp } from 'lucide-react';
+import { Download, ExternalLink, Eye, MessageSquare, ThumbsUp } from 'lucide-react';
 import { del, fileUrl, get, patch, post, put } from '../api';
 import { useToast } from '../ui/Toast';
 import { fmtBytes } from '../labels';
 import Comentarios from '../../components/opiniones/Comentarios';
 import { contar, fechaYHora } from './piezas';
+import { DibujoArchivo } from './dibujos';
 import './actividad.css';
 
 export const rutaDelGrupo = (courseId, activityId) => `/me/courses/${courseId}/activities/${activityId}/grupo`;
@@ -63,10 +64,12 @@ export function Archivo({ archivo }) {
   const seVe = ['pdf', 'png', 'jpg', 'jpeg'].includes(archivo.extension);
   return (
     <div className="ac-ar">
-      <FileText className="i" aria-hidden="true" />
+      <DibujoArchivo extension={archivo.extension || /\.([a-z0-9]+)$/i.exec(archivo.nombre)?.[1]?.toLowerCase()} />
       <span>{archivo.nombre}{archivo.peso ? <small>{fmtBytes(archivo.peso)}</small> : null}</span>
-      {seVe && <a className="ac-x" href={fileUrl(archivo.id)} target="_blank" rel="noopener noreferrer">Ver</a>}
-      <a className="ac-x" href={fileUrl(archivo.id, { download: true })} aria-label={`Descargar ${archivo.nombre}`}><Download className="i" aria-hidden="true" /></a>
+      <div className="ac-ab">
+        {seVe && <a href={fileUrl(archivo.id)} target="_blank" rel="noopener noreferrer"><Eye className="i" aria-hidden="true" />Ver</a>}
+        <a href={fileUrl(archivo.id, { download: true })}><Download className="i" aria-hidden="true" />Descargar</a>
+      </div>
     </div>
   );
 }
