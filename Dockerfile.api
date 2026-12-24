@@ -18,6 +18,10 @@ COPY api/ ./
 # Fuentes editoriales del catalogo Edvanta. Se importan desde la misma data
 # que usa el frontend para evitar duplicar o alterar enlaces existentes.
 COPY src/data/courses.js src/data/featuredCourses.js ./source-data/
+# routes/paginas-publicas.js importa ../../src/data/edvanta/presentacionDeCurso.js
+# (y este, escuelas.js). Desde /app/routes esa ruta es /src/...: sin estos
+# archivos la API no arranca (ERR_MODULE_NOT_FOUND, 23-dic-2026).
+COPY src/data/edvanta/presentacionDeCurso.js src/data/edvanta/escuelas.js /src/data/edvanta/
 
 ENV NODE_ENV=production
 ENV PORT=3000
