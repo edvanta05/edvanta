@@ -1,6 +1,6 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { consejosDe } from '../lib/aula/red.js';
-import { diversificar, interesesDe, puntuar } from '../lib/aula/feed.js';
+import { diversificar, esAnzuelo, interesesDe, puntuar } from '../lib/aula/feed.js';
 import { pdfBytes, pngBytes, seedUser, startTestApp, uploadFile } from './helpers.js';
 
 let t;
@@ -81,6 +81,63 @@ describe('el algoritmo «Para ti»', () => {
   it('lo propio recién publicado va arriba un rato', () => {
     expect(p({ user_id: 99, created_at: '2027-03-09T14:55:00Z' }).motivo).toBe('propia');
     expect(p({ user_id: 99 }).partes.mio).toBe(0.5);
+  });
+
+  it('un comentario con una idea vale más que una reacción, y un «gracias» menos que un comentario', () => {
+    const reacciones = p({ reacciones: 6, vistas: 60 });
+    const comentarios = p({ comentarios: 3, vistas: 60 });
+    const ideas = p({ comentarios: 3, comentarios_largos: 3, vistas: 60 });
+    const gracias = p({ comentarios: 3, comentarios_cortos: 3, vistas: 60 });
+    expect(comentarios.partes.calidad).toBeCloseTo(reacciones.partes.calidad, 6);
+    expect(ideas.partes.calidad).toBeGreaterThan(comentarios.partes.calidad);
+    expect(gracias.partes.calidad).toBeLessThan(comentarios.partes.calidad);
+    // Contestar en el propio hilo suma poco, con tope.
+    expect(p({ respuestas_autor: 50, vistas: 60 }).partes.calidad).toBeCloseTo(p({ respuestas_autor: 5, vistas: 60 }).partes.calidad, 6);
+  });
+
+  it('lo que la gente se detiene a leer sube; lo que pasa de largo baja', () => {
+    expect(p({}).partes.lectura).toBeCloseTo(1, 6);
+    expect(p({ medidas: 40, lecturas: 30 }).partes.lectura).toBeCloseTo(1.44, 6);
+    expect(p({ medidas: 40, lecturas: 0 }).partes.lectura).toBeCloseTo(0.84, 6);
+    expect(p({ medidas: 40, lecturas: 0 }).partes.lectura).toBeLessThan(p({}).partes.lectura);
+    // Pocas medidas no bastan para saltar.
+    expect(p({ medidas: 1, lecturas: 1 }).partes.lectura).toBeLessThan(1.1);
+  });
+
+  it('la hora dorada: primero la red cercana, y si funciona, para todos', () => {
+    const recien = { created_at: '2027-03-09T14:30:00Z' };
+    expect(p({ ...recien, sigo: true }).partes.prueba).toBe(1.35);
+    expect(p(recien, ctx({ afinidad: new Map([[2, 0.4]]) })).partes.prueba).toBe(1.35);
+    expect(p(recien).partes.prueba).toBe(0.85);
+    expect(p({ ...recien, tempranas: 3 }).partes.prueba).toBe(1.3);
+    expect(p({ ...recien, tempranas: 3 }).motivo).toBe('activa');
+    // Pasada la hora dorada: algo de conversación temprana ayuda un poco el primer día.
+    expect(p({ created_at: '2027-03-09T10:00:00Z', tempranas: 1 }).partes.prueba).toBe(1.1);
+    expect(p({ created_at: '2027-03-09T10:00:00Z' }).partes.prueba).toBe(1);
+    expect(p({ created_at: '2027-03-07T10:00:00Z', tempranas: 9 }).partes.prueba).toBe(1);
+    // Lo propio no entra en la prueba.
+    expect(p({ ...recien, user_id: 99 }).partes.prueba).toBe(1);
+  });
+
+  it('los anzuelos bajan; las preguntas de verdad no', () => {
+    for (const t of ['Comenta SÍ si te sirvió', 'comenta "si" y te lo mando', 'Dale me gusta si estás de acuerdo', 'Etiqueta a alguien que necesite esto', 'Escribe yo y te envío la guía']) {
+      expect(esAnzuelo(t), t).toBe(true);
+    }
+    for (const t of ['Comenta si te ha pasado en urgencias', '¿Alguien lo ha hecho en urgencias?', 'Pon 1 gota cada 8 horas', 'responde: sí, es posible', '']) {
+      expect(esAnzuelo(t), t).toBe(false);
+    }
+    expect(p({ texto: 'Dale me gusta si te sirvió' }).partes.anzuelo).toBe(0.6);
+    expect(p({ texto: 'Así documentamos la limpieza' }).partes.anzuelo).toBe(1);
+  });
+
+  it('quien publica en el área de su carrera, o con experiencia en su perfil, sube un poco', () => {
+    expect(p({ autor_carrera: 'calidad' }).partes.autoridad).toBeCloseTo(1.1, 6);
+    expect(p({ autor_carrera: 'calidad', autor_experiencia: true }).partes.autoridad).toBeCloseTo(1.155, 6);
+    expect(p({ autor_carrera: 'asuntos-regulatorios' }).partes.autoridad).toBe(1);
+  });
+
+  it('a quien sueles leer o con quien conversas aparece con su motivo', () => {
+    expect(p({ created_at: '2027-03-09T08:00:00Z' }, ctx({ afinidad: new Map([[2, 2]]) })).motivo).toBe('red');
   });
 
   it('nadie acapara la pantalla', () => {
@@ -272,6 +329,21 @@ describe('vistas, «Para ti» y estadísticas', () => {
     expect(s.audiencia).toBeNull();
     expect((await c('ana').get(`/muro/${nueva.id}/estadisticas`)).status).toBe(403);
     expect((await c('jefa').get(`/muro/${nueva.id}/estadisticas`)).status).toBe(200);
+  });
+
+  it('el tiempo en pantalla se suma a la vista, con tope, y solo a lo que ya fue una vista', async () => {
+    const leida = bien(await c('eli').post('/muro', { area: 'calidad', cuerpo: 'Cómo armé mi lista de verificación de limpieza.' }), 201);
+    const r = bien(await c('ana').post('/muro/vistas', { ids: [leida.id], origen: 'para-ti', lecturas: [{ id: leida.id, ms: 3000 }] }));
+    expect(r).toMatchObject({ anotadas: 1, lecturas: 1 });
+    bien(await c('ana').post('/muro/vistas', { lecturas: [{ id: leida.id, ms: 4000 }, { id: 'x', ms: 10 }, { id: leida.id, ms: -5 }] }));
+    // Sin vista no hay lectura que sumar: beto no la había visto.
+    expect(bien(await c('beto').post('/muro/vistas', { lecturas: [{ id: leida.id, ms: 9000 }] })).lecturas).toBe(0);
+    // Un lote no suma más de dos minutos, ni el total más de diez.
+    for (let i = 0; i < 8; i += 1) bien(await c('ana').post('/muro/vistas', { lecturas: [{ id: leida.id, ms: 9_999_999 }] }));
+    const filas = (await t.db.query('SELECT user_id, lectura_ms FROM aula_muro_vistas WHERE muro_id = $1', [leida.id])).rows;
+    expect(filas).toEqual([{ user_id: gente.ana.id, lectura_ms: 600_000 }]);
+    // Lo propio no cuenta.
+    expect(bien(await c('eli').post('/muro/vistas', { lecturas: [{ id: leida.id, ms: 9000 }] })).lecturas).toBe(0);
   });
 
   it('«Para ti» explica el motivo, sube la pregunta sin respuesta, respeta lo oculto y pagina sin repetir', async () => {

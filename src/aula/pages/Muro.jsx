@@ -12,7 +12,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import {
   ArrowRight, ArrowUp, BarChart3, Bookmark, CircleHelp, Compass, Flame, MessageCircle, ShieldCheck, Sparkles, UserPlus, Users,
 } from 'lucide-react';
-import { del, get, post, put } from '../api';
+import { del, fileUrl, get, post, put } from '../api';
 import Compositor from '../comunidad/Compositor';
 import PublicacionBase from '../comunidad/Publicacion';
 import { Avatar, Carga, cx, haceCuanto, Opciones, Pestanas, Vacio } from '../comunidad/piezas';
@@ -35,10 +35,11 @@ const CADA = 60_000;
 function TarjetaYo({ yo, racha }) {
   return (
     <section className="cd rs-yo" aria-label="Tu actividad">
-      <div className="rs-yoh">
-        <Avatar iniciales={yo.iniciales} tam={56} />
+      <div className={cx('rs-yoc', !yo.portada && 'v')} aria-hidden="true">{yo.portada && <img src={fileUrl(yo.portada)} alt="" width="1584" height="396" />}</div>
+      <Link className="rs-yoh" to="/aula/perfil">
+        <Avatar iniciales={yo.iniciales} foto={yo.foto} tam={72} />
         <div><b>{yo.nombre}</b><small>{yo.titular || 'Agrega tu titular en tu perfil'}</small></div>
-      </div>
+      </Link>
       <dl className="rs-yod">
         <div><dt>Seguidores</dt><dd>{compacto(yo.seguidores)}</dd></div>
         <div><dt>Siguiendo</dt><dd>{compacto(yo.siguiendo)}</dd></div>
@@ -99,7 +100,7 @@ function Sugerencias({ personas, alSeguir }) {
       <ul className="rs-sug">
         {personas.map((p) => (
           <li key={p.id}>
-            <Avatar iniciales={p.iniciales} tam={44} />
+            <Avatar iniciales={p.iniciales} foto={p.foto} tam={44} />
             <Link to={`/aula/perfil/${p.id}?origen=sugerencias`}><b>{p.nombre}</b><small>{p.titular || p.motivo}</small>{p.titular && <small className="rs-mot">{p.motivo}</small>}</Link>
             <button type="button" className="rs-seguir b" onClick={() => alSeguir(p)} aria-label={`Seguir a ${p.nombre}`}><UserPlus className="i" aria-hidden="true" />Seguir</button>
           </li>
@@ -137,7 +138,8 @@ export default function Muro() {
   const [quitar, setQuitar] = useState(null);
   const [reporte, setReporte] = useState(null);
   const [nuevas, setNuevas] = useState(0);
-  const [abrirCon, setAbrirCon] = useState(null);
+  // «Crear una publicación» desde el perfil llega con ?publicar=1 y abre el compositor.
+  const [abrirCon, setAbrirCon] = useState(() => (params.get('publicar') === '1' ? { tipo: 'publicacion' } : null));
   const inicio = useAsync(({ signal }) => get('/red/inicio', { signal }), []);
   const semana = useAsync(({ signal }) => get('/perfil/semana', { signal }), []);
   const perfil = useAsync(({ signal }) => get('/perfil', { signal }), []);

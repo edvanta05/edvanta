@@ -58,6 +58,8 @@ export const UPLOAD_PURPOSES = {
   sala: { extensions: ['pdf', 'png', 'jpg', 'jpeg', 'docx', 'xlsx', 'pptx'], maxMb: 25 },
   // Fotos y documentos del muro: lo que se ve dentro de la publicación.
   muro: { extensions: ['png', 'jpg', 'jpeg', 'webp', 'pdf'], maxMb: 25 },
+  // Foto de perfil y portada: llegan ya recortadas desde el navegador.
+  perfil: { extensions: IMAGES, maxMb: 10 },
   logo: { extensions: IMAGES, maxMb: 10 },
   portada: { extensions: IMAGES, maxMb: 20 },
 };

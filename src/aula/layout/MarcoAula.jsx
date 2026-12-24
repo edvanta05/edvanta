@@ -121,7 +121,7 @@ function MenuDePersona() {
   return (
     <div className="nt per" ref={ref}>
       <button type="button" className="me" aria-expanded={abierto} aria-label={`Menú de ${user.firstName}`} onClick={() => setAbierto((v) => !v)}>
-        <Avatar iniciales={inicialesDe(user)} tam={46} />
+        <Avatar iniciales={inicialesDe(user)} foto={user.fotoId} tam={46} />
         <span><b>{user.firstName}</b><small>Ver mi perfil</small></span>
       </button>
       {abierto && (

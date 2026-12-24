@@ -20,7 +20,7 @@ export const AREAS = {
 export const AUTOR = (u = 'u', p = 'p') => `
   ${u}.id AS autor_id, ${u}.first_name AS autor_nombre, ${u}.last_name AS autor_apellido,
   ${u}.role AS autor_rol, ${u}.deleted_at AS autor_baja,
-  COALESCE(${p}.visible, FALSE) AS autor_visible, ${p}.titular AS autor_titular`;
+  COALESCE(${p}.visible, FALSE) AS autor_visible, ${p}.titular AS autor_titular, ${p}.foto_id AS autor_foto`;
 
 export function nombrePublico({ nombre, apellido, visible }) {
   const n = String(nombre || '').trim();
@@ -39,6 +39,8 @@ export function autorDe(row, yoId) {
     detalle: row.autor_rol === 'admin' ? 'Equipo Edvanta'
       : row.autor_rol === 'docente' ? 'Docente de Edvanta'
         : (row.autor_visible && row.autor_titular) || '',
+    // La foto, como el nombre completo, solo si la persona se deja ver (o si es la propia).
+    foto: (row.autor_visible || row.autor_id === yoId) ? (row.autor_foto ?? null) : null,
     yo: row.autor_id === yoId,
   };
 }

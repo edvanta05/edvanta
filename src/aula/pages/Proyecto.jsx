@@ -303,7 +303,7 @@ function Equipo({ p, hacer, ocupado }) {
             const escribe = ['lider', 'autor'].includes(e.rol);
             const n = (e.aportes || []).filter(Boolean).length;
             const firma = n === 4 && e.acepto;
-            return <li key={e.id}><Avatar iniciales={e.iniciales} tam={52} /><div><b>{nombreDe(e)}</b><em>{ROL[e.rol]}</em></div>{escribe && <strong className={firma ? 'si' : undefined}>{firma ? 'Firma como autor' : `${n} de 4 criterios${e.acepto ? '' : ', sin aceptar el acuerdo'}`}</strong>}</li>;
+            return <li key={e.id}><Avatar iniciales={e.iniciales} foto={e.foto} tam={52} /><div><b>{nombreDe(e)}</b><em>{ROL[e.rol]}</em></div>{escribe && <strong className={firma ? 'si' : undefined}>{firma ? 'Firma como autor' : `${n} de 4 criterios${e.acepto ? '' : ', sin aceptar el acuerdo'}`}</strong>}</li>;
           })}
         </ul>
         {!p.equipo.length && <p>Edvanta está armando el equipo.</p>}

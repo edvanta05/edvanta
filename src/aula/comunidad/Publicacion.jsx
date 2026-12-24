@@ -133,7 +133,7 @@ function Compartida({ pub }) {
   return (
     <div className="rs-comp-orig">
       <header>
-        <Avatar iniciales={pub.autor.iniciales} tam={36} />
+        <Avatar iniciales={pub.autor.iniciales} foto={pub.autor.foto} tam={36} />
         <div><b><Persona autor={pub.autor} desde={pub.id}>{pub.autor.nombre}</Persona></b><small>{[pub.autor.detalle, haceCuanto(pub.creadaEl)].filter(Boolean).join(' · ')}</small></div>
       </header>
       <Texto pub={pub} />
@@ -204,7 +204,7 @@ function Respuesta({ r, pub, hijas = [], alSirve, alResponder, alQuitar, alRepor
   const puedeResolver = pub.autor.yo && (pub.tipo === 'pregunta' || pub.tipo === 'caso') && !r.autor.yo && !r.respuestaA;
   return (
     <div className={cx('rs-r', r.laQueResolvio && 'resolvio')}>
-      <div className="c1"><Avatar iniciales={r.autor.iniciales} tam={r.respuestaA ? 32 : 38} />
+      <div className="c1"><Avatar iniciales={r.autor.iniciales} foto={r.autor.foto} tam={r.respuestaA ? 32 : 38} />
         <div className="gl">
           {r.laQueResolvio && <span className="rs-sello"><CircleCheck className="i" aria-hidden="true" />Resolvió la pregunta</span>}
           <p><b><Persona autor={r.autor}>{r.autor.nombre}</Persona>{r.autor.detalle && <small> · {r.autor.detalle}</small>}</b><ConEnlaces texto={r.cuerpo} /></p>
@@ -265,7 +265,7 @@ function Respuestas({ pub, alContar, alReportar, alCambiar }) {
           ));
         }}
       </Carga>
-      <form className="c1" onSubmit={responder}><Avatar iniciales={inicialesDe(user)} tam={38} />
+      <form className="c1" onSubmit={responder}><Avatar iniciales={inicialesDe(user)} foto={user.fotoId} tam={38} />
         <div className="rs-escribe">
           {a && <small className="rs-a">Respondes a {a.autor.nombre} <button type="button" onClick={() => setA(null)}>Cancelar</button></small>}
           <div className="fld"><input ref={caja} aria-label={a ? `Responder a ${a.autor.nombre}` : 'Escribe una respuesta'} placeholder={a ? `Responder a ${a.autor.nombre}` : 'Escribe una respuesta'} maxLength={1000} value={texto} onChange={(e) => setTexto(e.target.value)} /><button className="go" type="submit" aria-label="Enviar respuesta" disabled={ocupado}><Send className="i" aria-hidden="true" /></button></div>
@@ -372,7 +372,7 @@ export default function Publicacion({
     <article className="cd po rs-po" data-pub={pub.id} ref={refVista} aria-labelledby={`pub-${pub.id}`}>
       {motivo && <p className="rs-motivo">{motivo}</p>}
       <header>
-        <Avatar iniciales={pub.autor.iniciales} tam={50} />
+        <Avatar iniciales={pub.autor.iniciales} foto={pub.autor.foto} tam={50} />
         <div>
           <b id={`pub-${pub.id}`}><Persona autor={pub.autor} desde={pub.id}>{pub.autor.nombre}</Persona>
             {puedeSeguir && <button type="button" className="rs-seguir" onClick={() => alSeguir(pub.autor, true)}><UserPlus className="i" aria-hidden="true" />Seguir</button>}

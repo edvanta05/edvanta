@@ -370,7 +370,7 @@ function Seguidor({ p }) {
   const nombre = p.perfilVisible ? <Link to={`/aula/perfil/${p.id}?origen=seguidores`}>{p.nombre}</Link> : p.nombre;
   return (
     <li>
-      <Avatar iniciales={p.iniciales} tam={48} />
+      <Avatar iniciales={p.iniciales} foto={p.foto} tam={48} />
       <span className="rs-segt"><b>{nombre}</b><small>{[p.titular, desdeCuando(p.desde)].filter(Boolean).join(' · ')}</small><Falla>{error}</Falla></span>
       <button type="button" className={sigo ? 'btn o rs-segb' : 'btn g rs-segb'} aria-pressed={sigo} disabled={ocupado} onClick={cambiar}>
         {sigo ? <UserCheck className="i" aria-hidden="true" /> : <UserPlus className="i" aria-hidden="true" />}{sigo ? 'Siguiendo' : 'Seguir también'}
