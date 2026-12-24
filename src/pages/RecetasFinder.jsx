@@ -163,7 +163,6 @@ export default function RecetasFinder() {
   const [selected, setSelected] = useState(null);
 
   useEffect(() => {
-    window.scrollTo(0, 0);
     return updatePageSeo({
       title: 'Buscador de recetas para la tiroides | Feliz Sin Tiroides',
       description: 'Buscador de recetas y menús para acompañar tu alimentación con salud tiroidea.',

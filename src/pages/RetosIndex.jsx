@@ -41,8 +41,6 @@ export default function RetosIndex() {
   const [estado, setEstado] = useState('cargando');
   const [filters, setFilters] = useState(() => ({ ...SIN_FILTROS, goal: getStoredGoal() }));
 
-  useEffect(() => { if (!window.location.hash) window.scrollTo(0, 0); }, []);
-
   useEffect(() => {
     updatePageSeo({
       title: 'Retos FST | Retos semanales de movimiento | Feliz Sin Tiroides',

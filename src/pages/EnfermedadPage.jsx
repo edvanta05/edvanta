@@ -38,7 +38,7 @@ export default function EnfermedadPage({ slug: propSlug }) {
   const enf = getEnfermedad(slug);
 
   const [todasLasGuias, setTodasLasGuias] = useState(false);
-  useEffect(() => { window.scrollTo(0, 0); setTodasLasGuias(false); }, [slug]);
+  useEffect(() => { setTodasLasGuias(false); }, [slug]);
 
   useEffect(() => {
     if (!enf) return;

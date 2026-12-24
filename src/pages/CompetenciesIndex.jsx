@@ -30,7 +30,6 @@ export default function CompetenciesIndex() {
   const [reloadKey, setReloadKey] = useState(0);
 
   useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
     return updatePageSeo({
       title: 'Competencias para la industria farmacéutica | Edvanta',
       description: 'Explora competencias técnicas, digitales, de negocio y humanas conectadas con carreras, rutas y cursos profesionales.',

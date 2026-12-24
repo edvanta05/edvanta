@@ -16,8 +16,6 @@ import { updatePageSeo } from '../utils/seo';
 export default function LegalPage({ doc }) {
   const data = legalDocs[doc];
 
-  useEffect(() => { window.scrollTo(0, 0); }, [doc]);
-
   useEffect(() => {
     if (!data) return;
     updatePageSeo({

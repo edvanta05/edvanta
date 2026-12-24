@@ -216,7 +216,6 @@ function StandardPage({ section, data }) {
 
 export default function FstSectionLanding() {
   const { section } = useParams();
-  useEffect(() => { window.scrollTo(0, 0); }, [section]);
   if (section === 'guias') return <GuidesPage />;
   if (section === 'atencion-farmaceutica') return <PharmaceuticalPage />;
   const data = sectionContent[section];

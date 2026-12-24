@@ -256,7 +256,6 @@ export default function CasoClinicoPagina() {
   const [mejor, setMejor] = useState(null);
   const tarjeta = useRef(null);
 
-  useEffect(() => { window.scrollTo(0, 0); }, [slug]);
   useEffect(() => {
     setFase('inicio'); setFinal(null); setI(0); setRespuestas([]); setPistas([]); setComprobadas([]);
     setMejor(caso ? leerProgreso().casos[caso.slug] || null : null);

@@ -64,7 +64,6 @@ export default function RecursoLevotiroxina() {
   const [rError, setRError] = useState('');
 
   useEffect(() => {
-    window.scrollTo(0, 0);
     return updatePageSeo({
       title: 'Descarga gratis: Cómo tomar la levotiroxina correctamente',
       description: 'Recurso gratuito para organizar la toma de levotiroxina y preparar tus consultas.',

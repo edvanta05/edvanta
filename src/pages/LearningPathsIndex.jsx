@@ -45,7 +45,6 @@ export default function LearningPathsIndex() {
   const [reloadKey, setReloadKey] = useState(0);
 
   useEffect(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
     return updatePageSeo({
       title: 'Rutas profesionales para quimicos farmaceuticos | Edvanta',
       description: 'Explora rutas de aprendizaje conectadas con carreras, competencias, cursos y proyectos para construir tu perfil profesional farmacéutico.',

@@ -43,7 +43,6 @@ const FICHAS = MONOGRAFIAS.map((m) => {
 
 export default function VademecumIndex() {
   useEffect(() => {
-    window.scrollTo(0, 0);
     return updatePageSeo({
       title: META_VADEMECUM.titulo,
       description: META_VADEMECUM.descripcion,
