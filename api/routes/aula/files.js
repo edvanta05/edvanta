@@ -9,8 +9,9 @@ import {
   CHUNK_SIZE, FILE_TYPES, checkUpload, matchesSignature, newStorageKey, parseRange, safeOriginalName, uploadRules,
 } from '../../lib/aula/storage.js';
 
-const ADMIN_PURPOSES = ['contenido', 'recurso', 'logo', 'portada', 'foro', 'sala', 'muro'];
-const DOCENTE_PURPOSES = ['recurso', 'sala', 'muro'];
+const ADMIN_PURPOSES = ['contenido', 'recurso', 'logo', 'portada', 'entrega', 'foro', 'sala', 'muro'];
+// Un docente o administrador también puede cursar: «entrega» exige matrícula abierta (contextLimits).
+const DOCENTE_PURPOSES = ['recurso', 'entrega', 'sala', 'muro'];
 const PARTICIPANT_PURPOSES = ['entrega', 'foro', 'sala', 'muro'];
 const STALE_UPLOAD_MS = 24 * 60 * 60 * 1000;
 const purposesFor = (user) => (user.role === 'admin'

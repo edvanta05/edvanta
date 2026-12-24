@@ -22,6 +22,10 @@ import { PageHeader } from '../../ui/Page';
 import { Button } from '../../ui/Button';
 import { useAsync } from '../../hooks';
 
+const LUGAR = {
+  curso: 'Ficha del curso', clase: 'Dentro de una clase', actividad: 'En una actividad', entrega: 'Entrega compartida',
+};
+
 const FILTROS = [
   { id: 'reportados', label: 'Reportados' },
   { id: 'publicados', label: 'Publicados' },
@@ -51,7 +55,9 @@ function Responder({ c, onHecho }) {
     try {
       const ruta = c.donde === 'curso'
         ? `/admin/moderacion/curso/${c.refCurso}/responder`
-        : `/admin/moderacion/clase/${c.courseId}/${c.lessonId}/responder`;
+        : c.donde === 'clase'
+          ? `/admin/moderacion/clase/${c.courseId}/${c.lessonId}/responder`
+          : `/admin/moderacion/${c.donde}/${c.id}/responder`;
       await post(ruta, { cuerpo: texto.trim(), padreId: c.id });
       setTexto('');
       onHecho();
@@ -115,7 +121,7 @@ function Fila({ c, onCambio }) {
     <li className="rounded-[var(--aula-radius)] border border-[var(--aula-border)] bg-white p-4">
       <div className="flex flex-wrap items-center gap-2 text-xs">
         <span className="inline-flex items-center gap-1 rounded-full bg-[var(--aula-neutral-soft)] px-2.5 py-1 font-bold text-[var(--aula-muted)]">
-          {c.donde === 'curso' ? 'Ficha del curso' : 'Dentro de una clase'}
+          {LUGAR[c.donde]}
         </span>
         {c.reportes > 0 && (
           <button type="button" onClick={verMotivos}

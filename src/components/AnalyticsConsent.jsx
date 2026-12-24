@@ -38,12 +38,12 @@ export default function AnalyticsConsent() {
 
   return (
     <aside className="ed-cookies fixed bottom-3 right-3 z-[70] w-[calc(100%-1.5rem)] max-w-xs rounded-2xl border border-edvanta-border bg-white p-3 shadow-[0_18px_44px_rgba(23,34,59,.18)] sm:bottom-4 sm:right-4 sm:p-4" aria-label="Preferencias de analítica">
-      <p className="text-xs leading-5 text-edvanta-muted">
+      <p className="text-sm leading-6 text-edvanta-muted">
         Usamos cookies necesarias. La analítica opcional solo se activa con tu permiso. Ver <Link to="/privacidad" className="font-semibold text-[#215f64] underline">privacidad</Link>.
       </p>
       <div className="mt-2 flex gap-2 sm:mt-3">
-        <button type="button" onClick={() => choose('denied')} className="min-h-11 flex-1 rounded-full border border-[#c5c0dc] px-3 text-xs font-semibold text-[#152d60] hover:bg-[#f5f4fb]">Solo necesarias</button>
-        <button type="button" onClick={() => choose('granted')} className="min-h-11 flex-1 rounded-full bg-[#1f666c] px-3 text-xs font-semibold text-white hover:bg-[#152d60]">Aceptar</button>
+        <button type="button" onClick={() => choose('denied')} className="min-h-11 flex-1 rounded-full border border-[#c5c0dc] px-3 text-sm font-semibold text-[#152d60] hover:bg-[#f5f4fb]">Solo necesarias</button>
+        <button type="button" onClick={() => choose('granted')} className="min-h-11 flex-1 rounded-full bg-[#1f666c] px-3 text-sm font-semibold text-white hover:bg-[#152d60]">Aceptar</button>
       </div>
     </aside>
   );

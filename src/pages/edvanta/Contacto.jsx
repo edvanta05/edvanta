@@ -66,7 +66,6 @@ export default function Contacto() {
               <div>
                 <div className="s2h">
                   <h2>¿Qué necesitas?</h2>
-                  <p>Atajos para llegar más rápido.</p>
                 </div>
                 <ul>
                   {CONTACTO.atajos.map((a) => (

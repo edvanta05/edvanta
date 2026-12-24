@@ -60,7 +60,7 @@ Reglas:
 | `--ds-teal` / `--ds-teal-strong` | `#25A7B0` / `#0F7480` | Turquesa de marca / turquesa para texto (AA) |
 | `--ds-aqua` | `#DDF3F2` | Superficie aqua |
 | `--ds-violet` / `--ds-lavender` | `#8981CE` / `#EEE8FC` | Lavanda |
-| `--ds-text` / `--ds-text-2` / `--ds-text-3` | `#14233F` / `#4A5A73` / `#66738A` | Texto principal, secundario (7:1) y metadatos (4,7:1) |
+| `--ds-text` / `--ds-text-2` / `--ds-text-3` | `#111111` / `#1A1A1A` / `#3A3A3A` | Texto principal, de apoyo y metadatos: negro legible (24-dic-2026). Los títulos siguen en azul `#152D60` |
 | `--ds-line` / `--ds-line-strong` | `#E3E9F2` / `#C9D4E6` | Bordes |
 | Radios | 8 · 10 · 14 · 20 · 28 px | `--ds-r-xs` … `--ds-r-xl` |
 | Sombras | `--ds-sh-xs`, `-sm`, `-md`, `-lg`, `-btn` | Elevación progresiva |

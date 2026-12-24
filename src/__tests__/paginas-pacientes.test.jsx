@@ -127,7 +127,7 @@ describe('/contigo/planes', () => {
       expect(fila.querySelector('small').textContent).toBe(p.estado === 'disponible' ? 'Disponible' : 'En preparación');
       for (const x of p.incluye) expect(main.textContent).toContain(x);
     }
-    expect(tabla.textContent).toMatch(/hipótesis de trabajo\. No se cobran/);
+    expect(tabla.textContent).toMatch(/precios de prueba\. Hoy no se cobran/);
     expect(main.querySelector('#interes form')).toBeTruthy();
     expect(main.querySelector('#interes .pg form')).toBeNull();
   });

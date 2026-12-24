@@ -257,6 +257,27 @@ export async function fileAccess(db, user, fileId) {
           LIMIT 1`,
         [fileId, user.id],
       );
+      // Compartida con el grupo (actividad-grupo.js): la ven los docentes del
+      // curso y los compañeros que ya hicieron su propia entrega.
+      if (!row) {
+        row = await one(
+          db,
+          `SELECT 1
+             FROM aula_actividad_compartidas s
+             JOIN aula_activities a ON a.id = s.activity_id AND a.deleted_at IS NULL AND a.status = 'publicado'
+            WHERE s.file_id = $1 AND s.estado = 'publicado' AND (
+              EXISTS (SELECT 1 FROM aula_course_teachers t WHERE t.course_id = a.course_id AND t.user_id = $2)
+              OR EXISTS (
+                SELECT 1 FROM aula_enrollments e JOIN aula_courses c ON c.id = e.course_id
+                 WHERE e.course_id = a.course_id AND ${openCourse}
+                   AND (EXISTS (SELECT 1 FROM aula_actividad_compartidas m
+                                 WHERE m.activity_id = a.id AND m.user_id = $2 AND m.estado = 'publicado')
+                     OR EXISTS (SELECT 1 FROM aula_submissions x
+                                 WHERE x.activity_id = a.id AND x.enrollment_id = e.id AND x.current_revision > 0))))
+            LIMIT 1`,
+          [fileId, user.id],
+        );
+      }
       return { file, canView: Boolean(row), canDownload: Boolean(row) };
 
     default:

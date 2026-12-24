@@ -292,6 +292,21 @@ Backend:
 - Frontend: `src/aula/pages/Muro.jsx`, `src/aula/comunidad/{Compositor,Publicacion,red}.jsx`, `src/aula/pages/Estadisticas.jsx`, perfil de colega en `Perfil.jsx`, estilos en `src/aula/aula-red.css`.
 - Las fotos se recodifican en el navegador (sin EXIF ni GPS). La moderación de fotos depende de los reportes: no hay revisión automática de imágenes.
 
+## Actividades en grupo (aula)
+
+- Orden de la consigna (`src/aula/entregas/consigna.js`): «Actividad 1. Nombre», introducción sin título, «Caso de estudio», «Instrucciones», «Qué entregas». Se ordena al mostrar; el texto guardado no cambia. El nivel de Bloom no se muestra.
+- Preparar el borrador (PDF incluido), compartirlo y comentar está abierto a quien tenga acceso a la unidad. **La revisión y la nota del docente siguen siendo del certificado** (402 en `/submissions`).
+- Compartir guarda una copia y no cambia la nota. Los trabajos ajenos se ven solo después de compartir o enviar el propio.
+- Backend: `api/lib/aula/actividad-grupo.js`, migración `272_aula_actividades_en_grupo.sql`, pruebas `api/tests/aula-actividad-grupo.test.js`. Frontend: `src/aula/entregas/GrupoDeActividad.jsx` y la vista docente `/aula/docente/curso/:courseId/actividad/:activityId`. Los reportes llegan a `/aula/admin/moderacion`.
+
+## Tipografía y texto de las páginas públicas (24-dic-2026)
+
+- Texto negro (`#111`, `#1a1a1a`; metadatos `#3a3a3a`). Títulos en `#152d60`.
+- Siempre h1 > h2 > h3: en escritorio h1 45–52 px, h2 hasta 38–41 px, h3 hasta 27 px. Un h2 no puede superar al h1 de la página.
+- Cuerpo desde 16 px; notas y formularios 14–15 px.
+- Sin frases que solo describen la sección o explican lo que Edvanta no hace. Los avisos legales, de salud y de afiliados se conservan.
+- Si cambian los estilos de la primera pantalla: `npm run build`, `npm run css:critico` y otra vez `npm run build`.
+
 ## Payment Flow
 
 1. User adds products to cart.

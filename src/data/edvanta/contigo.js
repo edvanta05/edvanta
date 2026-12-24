@@ -244,7 +244,7 @@ export const CONTIGO_PLANES = [
     nombre: 'Convenio institucional',
     lema: 'Para organizaciones y asociaciones',
     precio: 'Según población y alcance',
-    nota: 'Propuesta B2B con alcance definido.',
+    nota: 'La propuesta se acuerda con cada organización.',
     estado: 'en_preparacion',
     incluye: [
       'Cohortes educativas',

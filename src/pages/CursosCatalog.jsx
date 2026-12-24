@@ -397,7 +397,7 @@ export default function CursosCatalog({ defaultProvider = '' }) {
 
         <section id="otras-plataformas" className="in-sec in-sec--lila">
           <div className="in-wrap">
-            <Titulo desc="No son de Edvanta: los dictan Coursera, Udemy y Edutin. El acceso, el precio y el certificado dependen de cada plataforma. Algunos enlaces son de afiliado: Edvanta puede recibir una comisión sin costo adicional para ti.">
+            <Titulo desc="No son de Edvanta: los dictan Coursera, Udemy y Edutin. Algunos enlaces son de afiliado.">
               Cursos recomendados de otras plataformas
             </Titulo>
             {otras}

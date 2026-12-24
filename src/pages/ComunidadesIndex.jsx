@@ -220,8 +220,8 @@ export default function ComunidadesIndex() {
           <section className="s2 pl">
             <div className="wrap">
               <div className="s2h">
-                <h2>La información no alcanza; el acompañamiento ayuda</h2>
-                <p>Si no sabes cuál elegir, escríbenos y te orientamos. Los grupos de apoyo son gratuitos y no reemplazan tu tratamiento.</p>
+                <h2>¿No sabes qué grupo elegir?</h2>
+                <p>Escríbenos y te orientamos. Los grupos de apoyo son gratuitos y no reemplazan tu tratamiento.</p>
               </div>
               <div className="act">
                 <Boton href={ORIENTACION} externo icono={MessageCircle}>Hablar con Karla por WhatsApp</Boton>

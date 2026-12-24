@@ -231,7 +231,7 @@ export async function borrarMiOpinionDeCurso(db, curso, userId) {
 
 /* ── 2 y 4. Comentarios ───────────────────────────────────── */
 
-function comentarioPublico(fila, yo, esModerador) {
+export function comentarioPublico(fila, yo, esModerador) {
   // Un comentario retirado deja su hueco, para que las respuestas no
   // queden colgando de la nada, pero no enseña lo que decía.
   const retirado = fila.estado !== 'publicado';
@@ -338,7 +338,7 @@ export async function comentariosDeLaClase(db, courseId, lessonId, { pagina = 1,
   };
 }
 
-function validarCuerpo(cuerpo) {
+export function validarCuerpo(cuerpo) {
   const texto = typeof cuerpo === 'string' ? cuerpo.trim() : '';
   if (!texto) throw badRequest('Escribe tu pregunta o comentario.', { field: 'cuerpo' });
   if (texto.length > MAX_COMENTARIO) {
@@ -509,11 +509,35 @@ export async function bandejaDeModeracion(db, { filtro = 'reportados', pagina = 
       ) r ON r.objeto_id = c.id
      WHERE ${condicion}`;
 
+  // Lo que se escribe en las actividades: comentarios y entregas compartidas.
+  // Una entrega que quitó su propia autora no es un retiro de moderación.
+  const slugDelCurso = "(SELECT ps.slug FROM public_slugs ps WHERE ps.entity = 'aula' AND ps.entity_id = a.course_id AND ps.is_current LIMIT 1)";
+  const deActividad = (tabla, tipo, cuerpo) => `
+    SELECT '${tipo}'::text AS donde, c.id, ${cuerpo} AS cuerpo, c.estado, c.created_at, c.editado_at,
+           ${tipo === 'actividad' ? 'c.padre_id' : 'NULL::bigint'} AS padre_id, c.user_id,
+           u.first_name, u.last_name, u.email,
+           ac3.title AS curso, a.title AS clase, NULL::text AS ref, a.course_id, a.id AS lesson_id,
+           ${slugDelCurso} AS curso_slug, NULL::text AS clase_slug,
+           COALESCE(r.pendientes, 0)::int AS reportes
+      FROM ${tabla} c
+      JOIN aula_users u ON u.id = c.user_id
+      JOIN aula_activities a ON a.id = c.activity_id
+      JOIN aula_courses ac3 ON ac3.id = a.course_id
+      LEFT JOIN (
+        SELECT objeto_id, COUNT(*)::int AS pendientes FROM reportes_de_contenido
+         WHERE tipo = 'comentario_${tipo}' AND resuelto_at IS NULL GROUP BY objeto_id
+      ) r ON r.objeto_id = c.id
+     WHERE ${condicion}${tipo === 'entrega' ? " AND c.estado <> 'eliminado'" : ''}`;
+
   const filas = await many(
     db,
     `${base('comentarios_curso', 'curso')}
      UNION ALL
      ${base('comentarios_clase', 'clase')}
+     UNION ALL
+     ${deActividad('aula_actividad_comentarios', 'actividad', 'c.cuerpo')}
+     UNION ALL
+     ${deActividad('aula_actividad_compartidas', 'entrega', "concat_ws(E'\n\n', c.mensaje, c.text_body, c.link_url, CASE WHEN c.file_id IS NOT NULL THEN '(Incluye un archivo)' END)")}
      ORDER BY reportes DESC, created_at DESC
      LIMIT $1 OFFSET $2`,
     [porPagina + 1, (Math.max(1, pagina) - 1) * porPagina],
@@ -544,7 +568,9 @@ export async function bandejaDeModeracion(db, { filtro = 'reportados', pagina = 
         // A dónde ir para verlo en su sitio.
         url: f.donde === 'curso'
           ? (rutas.get(f.ref) || (f.ref?.startsWith('edvanta-') ? `/curso/${f.ref.replace('edvanta-', '')}` : `/cursos/${f.ref}`))
-          : `${f.curso_slug ? `/aula/${f.curso_slug}` : `/aula/curso/${f.course_id}`}/clase/${f.clase_slug || f.lesson_id}`,
+          : ['actividad', 'entrega'].includes(f.donde)
+            ? `/aula/docente/curso/${f.course_id}/actividad/${f.lesson_id}`
+            : `${f.curso_slug ? `/aula/${f.curso_slug}` : `/aula/curso/${f.course_id}`}/clase/${f.clase_slug || f.lesson_id}`,
       },
     })),
   };
@@ -554,7 +580,9 @@ export async function bandejaDeModeracion(db, { filtro = 'reportados', pagina = 
 export async function pendientesDeModerar(db) {
   const fila = await one(
     db,
-    `SELECT COUNT(*)::int AS n FROM reportes_de_contenido WHERE resuelto_at IS NULL`,
+    // El muro y las salas tienen su propia cola (comunidad.js).
+    `SELECT COUNT(*)::int AS n FROM reportes_de_contenido
+      WHERE resuelto_at IS NULL AND tipo NOT IN ('muro', 'muro_respuesta', 'sala_mensaje')`,
   );
   return fila.n;
 }

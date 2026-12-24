@@ -66,6 +66,7 @@ const ForoCurso = lazy(() => import('./pages/curso/ForoCurso'));
 const DocenteCursos = lazy(() => import('./pages/docente/DocenteCursos'));
 const DocenteCurso = lazy(() => import('./pages/docente/DocenteCurso'));
 const DocenteEntrega = lazy(() => import('./pages/docente/DocenteEntrega'));
+const DocenteActividad = lazy(() => import('./pages/docente/DocenteActividad'));
 const DocenteForo = lazy(() => import('./pages/docente/DocenteForo'));
 const DocenteGestion = lazy(() => import('./pages/docente/DocenteGestion'));
 
@@ -135,6 +136,7 @@ const TITLES = [
   [/^\/aula\/(curso\/\d+|curso-[^/]+)\/evaluacion\/foro/, 'Foro'],
   [/^\/aula\/(curso\/\d+|curso-[^/]+)\/evaluacion/, 'Evaluación'],
   [/^\/aula\/docente\/curso\/\d+\/gestion/, 'Gestionar curso · Docencia'],
+  [/^\/aula\/docente\/curso\/\d+\/actividad/, 'Actividad en grupo · Docencia'],
   [/^\/aula\/docente\/curso/, 'Curso · Docencia'],
   [/^\/aula\/docente\/entrega/, 'Revisar entrega'],
   [/^\/aula\/docente\/foro/, 'Revisar foro'],
@@ -257,6 +259,7 @@ export default function AulaApp() {
             <Route index element={fullPage(<DocenteCursos />)} />
             <Route path="curso/:courseId" element={fullPage(<DocenteCurso />)} />
             <Route path="curso/:courseId/gestion" element={fullPage(<DocenteGestion />)} />
+            <Route path="curso/:courseId/actividad/:activityId" element={fullPage(<DocenteActividad />)} />
             <Route path="entrega/:submissionId" element={fullPage(<DocenteEntrega />)} />
             <Route path="foro/:forumId" element={fullPage(<DocenteForo />)} />
             <Route path="*" element={<NotFoundInAula />} />

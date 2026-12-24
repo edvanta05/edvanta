@@ -82,9 +82,9 @@ export default function EmpresasTalento() {
             ficha={{ icono: Briefcase, linea: 'Banco de la comunidad', destacado: 'Publica tu vacante gratis' }}
             icono={UserSearch}
             etiqueta="Reclutamiento farmacéutico"
-            titulo={<>Recluta los mejores talentos <em>para tu empresa</em></>}
+            titulo={<>Recluta talento farmacéutico <em>para tu empresa</em></>}
             talla="md"
-            lead="Los profesionales mejor capacitados por Edvanta, la mejor empresa de educación para químicos farmacéuticos."
+            lead="Encuentra profesionales farmacéuticos por área, cargo o habilidad y escríbeles sin intermediarios."
             acciones={(
               <>
                 <Boton href="#directorio">Buscar talento ahora</Boton>

@@ -13,7 +13,7 @@
 .m-t i .i{width:22px;height:22px}
 .m-t b{display:block;font:700 18.5px/1.2 Manrope,sans-serif;letter-spacing:-.03em}
 .m-t small{display:block;margin-top:3px;font-size:14.5px;line-height:1.3;font-weight:500}
-.pg.m-modos .m-nota{margin:12px 0 0;font-size:14.5px;line-height:1.5;color:#4a5a73}
+.pg.m-modos .m-nota{margin:12px 0 0;font-size:14.5px;line-height:1.5;color:#1a1a1a}
 .m-suena{border-radius:10px;background:#e4f3f2;box-shadow:0 0 0 10px #e4f3f2;transition:background .3s,box-shadow .3s}
 
 /* Barra al alcance del pulgar */
@@ -88,7 +88,7 @@
 .m-pasos span{flex:1;height:5px;border-radius:5px;background:linear-gradient(90deg,#1f666c var(--p),#d5d1e8 var(--p))}
 .m-cab{display:flex;align-items:center;gap:2px;margin-right:-8px}
 .m-cab p{flex:1;min-width:0;margin:0;padding:10px 0;font-size:15px;font-weight:600;line-height:1.3}
-.m-cab small{display:block;font-size:14px;font-weight:500;color:#4a5a73}
+.m-cab small{display:block;font-size:14px;font-weight:500;color:#1a1a1a}
 .m-ver .m-ic:hover{background:#e6e1f6}
 .m-cab .m-ic[aria-pressed=true]{background:#1f666c;color:#fff}
 .m-lona{-webkit-mask-image:linear-gradient(#000 calc(100% - 26px),transparent);mask-image:linear-gradient(#000 calc(100% - 26px),transparent);flex:1;min-height:0;overflow:hidden auto;display:flex}

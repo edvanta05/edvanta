@@ -17,13 +17,15 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useParams } from 'react-router-dom';
 import {
   AlertTriangle, Check, CheckCircle2, Clock3, CloudOff, Download, ExternalLink, FileText, FileUp, Link2,
-  Loader2, MessageSquareQuote, PenLine, RotateCcw, Send, Type,
+  Loader2, MessageSquareQuote, PenLine, RotateCcw, Send, Share2, Type,
 } from 'lucide-react';
 import { fileUrl, get, post, put } from '../../api';
 import { useAsync } from '../../hooks';
 import { FileUploader } from '../../ui/FileUploader';
 import { useToast } from '../../ui/Toast';
 import { Ventana } from '../../../components/clase/piezas';
+import GrupoDeActividad, { Archivo, rutaDelGrupo } from '../../entregas/GrupoDeActividad';
+import { ordenarConsigna, tituloDeActividad } from '../../entregas/consigna';
 import RecordatorioCertificado from '../../components/RecordatorioCertificado';
 import { useCourseData } from './CursoParticipante';
 import {
@@ -32,10 +34,11 @@ import {
 } from '../../entregas/piezas';
 
 const PASOS = ['Prepara', 'Envía', 'En revisión', 'Nota'];
+const PASOS_EN_GRUPO = ['Prepara', 'Comparte', 'Recibe comentarios'];
 const FORMATOS = {
   texto: { nombre: 'Texto', icono: Type },
   enlace: { nombre: 'Enlace', icono: Link2 },
-  archivo: { nombre: 'Archivo', icono: FileUp },
+  archivo: { nombre: 'PDF o archivo', icono: FileUp },
 };
 const enlaceValido = (v) => !v || /^https?:\/\/\S+$/i.test(v.trim());
 const palabras = (t) => (t.trim() ? t.trim().split(/\s+/).length : 0);
@@ -72,9 +75,7 @@ function Lista({ puntos, clave }) {
   const listos = puntos.filter((_, i) => marcadas.has(i)).length;
   return (
     <section className="e-cd lv" aria-labelledby="t-lista">
-      <span className="e-kk">Antes de enviar</span>
-      <h2 id="t-lista">Lo que debe tener tu entrega</h2>
-      <p>Marca cada punto cuando tu entrega lo cumpla. La lista es solo para ti y queda en este navegador.</p>
+      <h2 id="t-lista">Revisa antes de enviar</h2>
       <ul className="e-ck">
         {puntos.map((punto, i) => (
           <li key={i}>
@@ -119,38 +120,45 @@ function Materiales({ materiales }) {
 }
 
 function Consigna({ activity, clave, lista = true }) {
+  const c = useMemo(() => ordenarConsigna(activity), [activity]);
+  const conRubrica = activity.rubric?.criteria?.length > 0;
   return (
     <div className="e-st">
-      <section className="e-cd" aria-labelledby="t-consigna">
-        <h2 id="t-consigna">La consigna</h2>
-        {activity.caseHtml && (
+      <section className="e-cd e-cs" aria-label="La actividad">
+        {c.intro.map((p, i) => (
+          <div key={i} className="e-in">
+            {p.objetivos && <p>Al terminar esta actividad podrás:</p>}
+            <Texto html={p.html} />
+          </div>
+        ))}
+        {c.caso && <><h2>Caso de estudio</h2><Texto html={c.caso} /></>}
+        {c.instrucciones && <><h2>Instrucciones</h2><Texto html={c.instrucciones} /></>}
+        {(activity.expectedProduct || c.entregas || activity.extensionHint || c.tiempo) && (
           <>
-            <h3 className="e-h3">El caso</h3>
-            <Texto html={activity.caseHtml} />
-            <h3 className="e-h3">Qué tienes que hacer</h3>
+            <h2>Qué entregas</h2>
+            {activity.expectedProduct ? <p>{activity.expectedProduct}</p> : <Texto html={c.entregas} />}
+            {(activity.extensionHint || c.tiempo) && (
+              <dl className="e-tl">
+                {activity.extensionHint && <div><dt>Extensión</dt><dd>{activity.extensionHint}</dd></div>}
+                {c.tiempo && <div><dt>Tiempo</dt><dd>{c.tiempo}</dd></div>}
+              </dl>
+            )}
           </>
         )}
-        <Texto html={activity.instructionsHtml} className={activity.caseHtml ? '' : 'e-mt'} />
-        {(activity.expectedProduct || activity.extensionHint) && (
-          <div className="e-tl">
-            {activity.expectedProduct && <div><small>Qué entregas</small><p>{activity.expectedProduct}</p></div>}
-            {activity.extensionHint && <div><small>Extensión orientativa</small><p>{activity.extensionHint}</p></div>}
-          </div>
-        )}
+        {c.evaluacion && <><h2>Cómo se califica</h2><Texto html={c.evaluacion} /></>}
       </section>
       {lista && activity.pointsToSolve?.length > 0 && <Lista puntos={activity.pointsToSolve} clave={clave} />}
-      <Materiales materiales={activity.materials} />
-      {activity.supportHtml && (
-        <section className="e-cd" aria-labelledby="t-apoyo">
-          <h2 id="t-apoyo">Para apoyarte</h2>
-          <Texto html={activity.supportHtml} className="e-mt" />
-        </section>
-      )}
-      {activity.rubric?.criteria?.length > 0 && (
+      {conRubrica && (
         <section className="e-cd" aria-labelledby="t-rubrica">
           <h2 id="t-rubrica">Cómo se califica</h2>
-          <p>Tu docente califica con estos criterios. Cada uno pesa lo que dice su porcentaje; ábrelo para ver qué se espera en cada nivel.</p>
-          <Rubrica rubrica={activity.rubric} abierto />
+          <Rubrica rubrica={activity.rubric} />
+        </section>
+      )}
+      <Materiales materiales={activity.materials} />
+      {c.apoyo.length > 0 && (
+        <section className="e-cd" aria-labelledby="t-apoyo">
+          <h2 id="t-apoyo">Fuentes y apoyo</h2>
+          {c.apoyo.map((p) => <div key={p.titulo}><h3>{p.titulo}</h3><Texto html={p.html} /></div>)}
         </section>
       )}
     </div>
@@ -159,14 +167,14 @@ function Consigna({ activity, clave, lista = true }) {
 
 // ── Lo que ya se envió ───────────────────────────────────────
 
-function Version({ revision, titulo }) {
+function Version({ revision, titulo, archivos = {} }) {
   if (!revision) return null;
   return (
     <div className="e-vr">
       <small>{titulo || `Versión ${revision.revision_number}`}, {fechaYHora(revision.submitted_at)}{revision.is_late ? ', tardía' : ''}</small>
       {revision.text_body && <pre>{revision.text_body}</pre>}
       {revision.link_url && <p><a className="e-lk" href={revision.link_url} target="_blank" rel="noopener noreferrer"><ExternalLink className="i" aria-hidden="true" />{dominio(revision.link_url)}</a></p>}
-      {revision.file_id && <p><a className="e-lk" href={fileUrl(revision.file_id, { download: true })}><Download className="i" aria-hidden="true" />Descargar el archivo</a></p>}
+      {revision.file_id && <Archivo archivo={{ id: revision.file_id, nombre: archivos[revision.file_id]?.name || 'Archivo de la entrega', extension: archivos[revision.file_id]?.extension, peso: archivos[revision.file_id]?.size }} />}
     </div>
   );
 }
@@ -212,7 +220,7 @@ function Revision({ submission, state }) {
   );
 }
 
-function Enviada({ activity, submission, state, rutas, recien }) {
+function Enviada({ activity, submission, state, rutas, recien, archivos }) {
   const estado = estadoDe(state);
   const titulo = useRef(null);
   useEffect(() => { if (recien) titulo.current?.focus(); }, [recien]);
@@ -240,11 +248,11 @@ function Enviada({ activity, submission, state, rutas, recien }) {
           </dl>
         </div>
       )}
-      <Version revision={ultima} titulo="Lo que enviaste" />
+      <Version revision={ultima} titulo="Lo que enviaste" archivos={archivos} />
       {anteriores.length > 0 && (
         <details>
           <summary className="e-lk" style={{ cursor: 'pointer' }}>Ver {contar(anteriores.length, 'versión anterior', 'versiones anteriores')}</summary>
-          <div style={{ marginTop: 10 }}>{anteriores.map((r) => <Version key={r.id} revision={r} />)}</div>
+          <div style={{ marginTop: 10 }}>{anteriores.map((r) => <Version key={r.id} revision={r} archivos={archivos} />)}</div>
         </details>
       )}
       <Acciones lleno>
@@ -257,7 +265,7 @@ function Enviada({ activity, submission, state, rutas, recien }) {
 // ── El panel para entregar ───────────────────────────────────
 
 function EstadoDelGuardado({ guardado, vacio, onGuardar }) {
-  if (vacio) return <p className="e-sv">Escribe, enlaza o adjunta algo para empezar.</p>;
+  if (vacio) return <p className="e-sv">Con un archivo, un texto o un enlace basta.</p>;
   const { estado } = guardado;
   if (estado === 'guardando') return <p className="e-sv" role="status"><Loader2 className="i animate-spin" aria-hidden="true" />Guardando el borrador…</p>;
   if (estado === 'mal') {
@@ -313,25 +321,25 @@ function LoQueVasAEnviar({ formatos, texto, enlace, archivo, onIr }) {
   const filas = {
     texto: { si: Boolean(texto.trim()), titulo: 'Texto', detalle: texto.trim() ? contar(palabras(texto), 'palabra', 'palabras') : 'Sin escribir', icono: Type },
     enlace: { si: Boolean(enlace.trim()), titulo: 'Enlace', detalle: enlace.trim() ? dominio(enlace.trim()) : 'Sin enlace', icono: Link2 },
-    archivo: { si: Boolean(archivo), titulo: 'Archivo', detalle: archivo ? archivo.name || 'Archivo de la entrega' : 'Sin archivo', icono: FileUp },
+    archivo: { si: Boolean(archivo), titulo: 'PDF o archivo', detalle: archivo ? archivo.name || 'Archivo de la entrega' : 'Sin archivo', icono: FileUp },
   };
+  const listas = formatos.filter((f) => filas[f].si);
+  if (!listas.length) return null;
   return (
     <div>
       <h3 className="e-h3" style={{ margin: '0 0 10px', fontSize: 16.5 }}>Lo que vas a enviar</h3>
       <ul className="e-ld">
-        {formatos.map((f) => {
+        {listas.map((f) => {
           const r = filas[f];
-          const Icono = r.si ? Check : r.icono;
           return (
-            <li key={f} className={r.si ? 'si' : 'no'}>
-              <i aria-hidden="true"><Icono className="i" /></i>
+            <li key={f} className="si">
+              <i aria-hidden="true"><Check className="i" /></i>
               <span><b>{r.titulo}</b><small>{r.detalle}</small></span>
-              {formatos.length > 1 && <button type="button" onClick={() => onIr(f)}>{r.si ? 'Ver' : 'Agregar'}</button>}
+              {formatos.length > 1 && <button type="button" onClick={() => onIr(f)}>Ver</button>}
             </li>
           );
         })}
       </ul>
-      {formatos.length > 1 && <p className="e-mu" style={{ marginTop: 8, fontSize: 14 }}>Con uno basta. Puedes combinarlos si te ayuda.</p>}
     </div>
   );
 }
@@ -348,6 +356,13 @@ export default function ActividadCurso() {
   const [guardado, setGuardado] = useState({ estado: 'listo' });
   const [confirmar, setConfirmar] = useState(false);
   const [enviando, setEnviando] = useState(false);
+  const grupo = useAsync(({ signal }) => get(rutaDelGrupo(courseId, activityId), { signal }).catch((err) => {
+    // Sin acceso a la actividad completa no hay grupo: la tarjeta del certificado ya lo explica.
+    if (err.status === 402) return null;
+    throw err;
+  }), [courseId, activityId]);
+  const [compartir, setCompartir] = useState(false);
+  const [mensaje, setMensaje] = useState('');
   const [error, setError] = useState(null);
   const [recien, setRecien] = useState(false);
   const [panelVisible, setPanelVisible] = useState(false);
@@ -361,9 +376,11 @@ export default function ActividadCurso() {
   const state = detail.data?.state;
   const ajustes = state?.rawStatus === 'requiere_ajustes';
   const editable = Boolean(state) && (['sin_entregar', 'borrador'].includes(state.status) || ajustes);
-  const bloqueada = editable && detail.data?.revisionIncluida === false;
+  // Sin certificado se prepara y se comparte con el grupo; la revisión docente es del certificado.
+  const sinRevision = editable && detail.data?.revisionIncluida === false;
+  const bloqueada = sinRevision && !detail.data?.puedeTrabajar;
   const formatos = useMemo(() => (activity ? [
-    activity.allowText && 'texto', activity.allowLink && 'enlace', activity.allowFile && 'archivo',
+    activity.allowFile && 'archivo', activity.allowText && 'texto', activity.allowLink && 'enlace',
   ].filter(Boolean) : []), [activity]);
 
   const payload = useMemo(() => ({ text: texto.trim() || null, link: enlace.trim() || null, fileId: archivo?.id || null }), [texto, enlace, archivo]);
@@ -385,25 +402,27 @@ export default function ActividadCurso() {
     const f = borrador?.fileId || ultima?.file_id || null;
     setTexto(t);
     setEnlace(l);
-    setArchivo(f ? { id: f, name: 'Archivo de la entrega' } : null);
+    setArchivo(f ? { id: f, name: detail.data?.files?.[f]?.name || 'Archivo de la entrega', size: detail.data?.files?.[f]?.size } : null);
     // Lo que llega ya está en el servidor: no hay nada que autoguardar hasta que cambie.
     ultimoGuardado.current = JSON.stringify({ text: t.trim() || null, link: l.trim() || null, fileId: f });
     setGuardado({ estado: borrador ? 'listo' : 'nuevo' });
-    setFormato((actual) => actual || (f && !t ? 'archivo' : l && !t ? 'enlace' : null));
-  }, [activity, state, submission, ajustes]);
+    setFormato((actual) => actual || (f ? 'archivo' : t ? 'texto' : l ? 'enlace' : null));
+  }, [activity, state, submission, ajustes, detail.data]);
 
   const formatoActual = formatos.includes(formato) ? formato : formatos[0];
 
   const guardar = useCallback(async () => {
-    if (enviandoRef.current || !conContenido || enlaceMal) return;
+    if (enviandoRef.current || !conContenido || enlaceMal) return false;
     const esta = clave;
     setGuardado({ estado: 'guardando' });
     try {
       await put(`/me/courses/${courseId}/activities/${activityId}/draft`, payload);
       ultimoGuardado.current = esta;
       if (!enviandoRef.current) setGuardado({ estado: 'ok', cuando: new Date() });
+      return true;
     } catch (err) {
       if (!enviandoRef.current) setGuardado({ estado: 'mal', error: err.message });
+      return false;
     }
   }, [activityId, clave, conContenido, courseId, enlaceMal, payload]);
 
@@ -457,6 +476,31 @@ export default function ActividadCurso() {
     }
   };
 
+  const abrirCompartir = () => {
+    setMensaje(grupo.data?.miEntrega?.mensaje || '');
+    setError(null);
+    setCompartir(true);
+  };
+  const confirmarCompartir = async () => {
+    setEnviando(true);
+    setError(null);
+    try {
+      // La copia sale de lo guardado: primero se guarda lo último que escribió.
+      if (sinGuardar && !(await guardar())) throw new Error('No se pudo guardar tu trabajo. Inténtalo de nuevo.');
+      grupo.setData(await put(`${rutaDelGrupo(courseId, activityId)}/mi-entrega`, { mensaje: mensaje.trim() || null }));
+      setCompartir(false);
+      toast.success('Tu grupo ya puede ver y comentar tu trabajo.');
+      window.requestAnimationFrame(() => {
+        document.getElementById('grupo-entregas')?.click();
+        document.getElementById('conversacion')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    } catch (err) {
+      setError(err);
+    } finally {
+      setEnviando(false);
+    }
+  };
+
   const unidad = useMemo(() => {
     const i = (data.snapshot?.modules || []).findIndex((m) => (m.resources || []).some((r) => r.type === 'activity' && String(r.id) === String(activityId)));
     return i >= 0 ? i + 1 : null;
@@ -478,13 +522,11 @@ export default function ActividadCurso() {
       rutas={rutas}
       courseId={courseId}
       volver={{ to: rutas.evaluacion, label: 'Tus entregas' }}
-      sobre={`Actividad${unidad ? `, unidad ${unidad}` : ''}`}
-      iconoSobre={FileText}
-      titulo={activity?.title || 'Actividad'}
+      sobre={unidad ? `Unidad ${unidad}` : null}
+      titulo={activity ? tituloDeActividad(activity.title, unidad) : 'Actividad'}
       datos={activity ? [
         activity.weight ? `${nota(activity.weight)} % de la nota` : 'Formativa',
-        `${activity.maxPoints} puntos`,
-        comoSeEntrega && `Se entrega en ${comoSeEntrega}`,
+        comoSeEntrega && `Se entrega en ${comoSeEntrega.replace('pdf', 'PDF')}`,
         plazo && plazo.corto,
       ] : []}
       lado={estado && <Pildora tono={estado.tono === '' ? 'bl' : estado.tono}>{estado.texto}</Pildora>}
@@ -498,10 +540,10 @@ export default function ActividadCurso() {
           {editable && <Consigna activity={activity} clave={`${courseId}-${activity.id}`} />}
 
           <div className={editable ? 'e-lt' : undefined} ref={panel}>
-            {error && <div style={{ marginBottom: 14 }}><Aviso tono="ml" icono={AlertTriangle} titulo="No se pudo enviar" rol="alert"><p>{error.message}</p></Aviso></div>}
+            {error && !compartir && <div style={{ marginBottom: 14 }}><Aviso tono="ml" icono={AlertTriangle} titulo="No se pudo enviar" rol="alert"><p>{error.message}</p></Aviso></div>}
 
             {!editable ? (
-              <Enviada activity={activity} submission={submission} state={state} rutas={rutas} recien={recien} />
+              <Enviada activity={activity} submission={submission} state={state} rutas={rutas} recien={recien} archivos={detail.data.files} />
             ) : bloqueada ? (
               <RecordatorioCertificado courseId={courseId} fijo titulo="Para enviar esta actividad, estudia con certificado" />
             ) : (
@@ -510,7 +552,9 @@ export default function ActividadCurso() {
                   <h2 id="t-entrega">{ajustes ? `Versión ${numeroDeVersion}` : 'Tu entrega'}</h2>
                   <Pildora tono={estado.tono}>{estado.texto}</Pildora>
                 </header>
-                <Pasos pasos={PASOS} actual={conContenido ? 1 : 0} />
+                {sinRevision
+                  ? <Pasos pasos={PASOS_EN_GRUPO} actual={!grupo.data?.miEntrega ? (conContenido ? 1 : 0) : grupo.data.miEntrega.comentarios ? 3 : 2} />
+                  : <Pasos pasos={PASOS} actual={conContenido ? 1 : 0} />}
 
                 {ajustes && (
                   <Aviso tono="rv" icono={RotateCcw} titulo="Tu docente pidió ajustes">
@@ -581,12 +625,21 @@ export default function ActividadCurso() {
                 <EstadoDelGuardado guardado={guardado} vacio={!conContenido} onGuardar={guardar} />
 
                 <Acciones lleno>
-                  <Boton icono={Send} onClick={() => setConfirmar(true)} disabled={!conContenido || enlaceMal || enviando}>
-                    {ajustes ? `Revisar y enviar la versión ${numeroDeVersion}` : 'Revisar y enviar'}
-                  </Boton>
+                  {!sinRevision && (
+                    <Boton icono={Send} onClick={() => setConfirmar(true)} disabled={!conContenido || enlaceMal || enviando}>
+                      {ajustes ? `Revisar y enviar la versión ${numeroDeVersion}` : 'Enviar al docente'}
+                    </Boton>
+                  )}
+                  {grupo.data?.puedo.compartir && (
+                    <Boton tipo={sinRevision ? 'p' : 's'} icono={Share2} onClick={abrirCompartir} disabled={!conContenido || enlaceMal || enviando}>
+                      {grupo.data.miEntrega ? 'Actualizar en el grupo' : 'Compartir con el grupo'}
+                    </Boton>
+                  )}
                 </Acciones>
-                <p className="e-nt">Tu borrador se guarda solo mientras trabajas. Puedes cerrar y volver cuando quieras.</p>
               </section>
+            )}
+            {sinRevision && !bloqueada && (
+              <div className="e-fo-up"><RecordatorioCertificado courseId={courseId} fijo titulo="¿Quieres que un docente la califique?" /></div>
             )}
           </div>
 
@@ -598,6 +651,29 @@ export default function ActividadCurso() {
             </div>
           )}
         </div>
+      )}
+
+      {activity && grupo.data !== null && (
+        <GrupoDeActividad
+          courseId={courseId}
+          activityId={activityId}
+          grupo={grupo}
+          onCompartir={abrirCompartir}
+          puedeCompartir={editable ? conContenido && !enlaceMal : true}
+        />
+      )}
+
+      {compartir && (
+        <Ventana titulo="Comparte tu trabajo con el grupo" onCerrar={() => { if (!enviando) setCompartir(false); }}>
+          <p>Lo ven tus docentes y quienes ya hicieron su entrega. Quita antes los datos de pacientes o de tu empresa.</p>
+          <div className="e-cp">
+            <label htmlFor="compartir-mensaje">¿Qué quieres que te comenten? (opcional)</label>
+            <textarea id="compartir-mensaje" value={mensaje} onChange={(e) => setMensaje(e.target.value)} rows={3} maxLength={600} placeholder="Por ejemplo: ¿la tabla compara bien los cuatro marcos?" />
+          </div>
+          {error && <p role="alert" className="dl-e">{error.message}</p>}
+          <Boton icono={Share2} onClick={confirmarCompartir} disabled={enviando} aria-busy={enviando || undefined}>{enviando ? 'Compartiendo…' : 'Compartir'}</Boton>
+          <button type="button" className="dl-y" onClick={() => setCompartir(false)} disabled={enviando}>Cancelar</button>
+        </Ventana>
       )}
 
       {confirmar && (

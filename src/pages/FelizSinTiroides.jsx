@@ -202,7 +202,7 @@ export default function FelizSinTiroides() {
             <>
               <div className="s2h">
                 <h2>Tu guía de levotiroxina, sin costo</h2>
-                <p>Horarios, alimentos e interacciones en lenguaje claro, para que tu tratamiento por fin funcione. Escrita por una Química Farmacéutica que también vive sin tiroides.</p>
+                <p>Horarios, alimentos e interacciones en lenguaje claro. Escrita por una Química Farmacéutica que también vive sin tiroides.</p>
               </div>
               <ListaSi items={['Horarios', 'Alimentos', 'Interacciones', 'PDF gratis']} />
               <div className="act">

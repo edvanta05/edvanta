@@ -52,7 +52,7 @@ export default function ContigoRedProfesional() {
             antetitulo="Red de profesionales"
             titulo={postulacion
               ? <>Enviar mi solicitud <em>de vinculación</em></>
-              : <>Una red que empieza por verificar, <em>no por publicar</em></>}
+              : <>Únete a la red <em>de profesionales de Contigo</em></>}
             lead={postulacion
               ? 'Completa la solicitud. Revisaremos la información y el proceso de verificación aplicable. Enviar el formulario no activa tu perfil ni una agenda.'
               : RED_PROFESIONAL.lead}

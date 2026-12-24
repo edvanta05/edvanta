@@ -108,7 +108,7 @@ export default function LearningPathsIndex() {
           alt="Un químico farmacéutico y una colega con bata revisan juntos un documento"
           icono={Route}
           etiqueta="Rutas profesionales"
-          titulo={<>Rutas para <em>construir una carrera</em>, no solo acumular cursos</>}
+          titulo={<>Rutas para tu <em>carrera farmacéutica</em></>}
           talla="md"
           lead="Cada ruta te dice qué aprender, en qué orden y qué puedes mostrar al terminar."
           buscador={{ etiqueta: 'Buscar una ruta', ejemplo: 'Busca por carrera o tema', valor: query, onCambio: setQuery, destino: 'rutas' }}

@@ -8,7 +8,7 @@
    y el cargador de archivos del aula van fuera de .pg, que les
    quitaría bordes y rellenos.
    ============================================================ */
-.ent{--e-nv:#152d60;--e-tl:#1f666c;--e-tl2:#27747b;--e-aq:#e4f3f2;--e-aq2:#d3ebeb;--e-lv:#f3f1fb;--e-lv2:#ece9f8;--e-vi:#5d5296;--e-vi2:#4a436f;--e-ln:#dddbe9;--e-ln2:#c5c0dd;--e-tx2:#2c3d58;--e-tx3:#4a5a73;--e-ok:#1f666c;--e-okf:#d3ebeb;--e-rv:#7a4f00;--e-rvf:#fbefd5;--e-ml:#a1283b;--e-mlf:#f6e3e7}
+.ent{--e-nv:#152d60;--e-tl:#1f666c;--e-tl2:#27747b;--e-aq:#e4f3f2;--e-aq2:#d3ebeb;--e-lv:#f3f1fb;--e-lv2:#ece9f8;--e-vi:#5d5296;--e-vi2:#4a436f;--e-ln:#dddbe9;--e-ln2:#c5c0dd;--e-tx2:#111;--e-tx3:#333;--e-ok:#1f666c;--e-okf:#d3ebeb;--e-rv:#7a4f00;--e-rvf:#fbefd5;--e-ml:#a1283b;--e-mlf:#f6e3e7}
 .ent h1,.ent h2,.ent h3{font-family:Manrope,Inter,Arial,sans-serif;font-weight:700;letter-spacing:-.035em;line-height:1.15;color:var(--e-nv);margin:0;text-wrap:balance}
 .ent p{margin:0}
 .ent ul,.ent ol{margin:0;padding:0;list-style:none}
@@ -42,7 +42,8 @@
 .ent .e-cd{background:#fff;border:1px solid var(--e-ln);border-radius:30px;padding:30px 32px}
 .ent .e-cd.lv{background:var(--e-lv);border-color:transparent}
 .ent .e-cd.aq{background:var(--e-aq);border-color:transparent}
-.ent .e-cd h2{font-size:23px}
+.ent .e-cd h2{font-size:clamp(24px,2vw,28px)}
+.ent .e-cd h3{font-size:19px;margin:22px 0 8px}
 .ent .e-cd>h2+p,.ent .e-cd>header+p{margin-top:8px}
 .ent .e-cd>p{font-size:16px;line-height:1.6;color:var(--e-tx3)}
 .ent .e-ca{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
@@ -60,7 +61,7 @@
 /* Texto que llega del editor del docente */
 .ent .e-tx{font-size:17px;line-height:1.7;color:var(--e-tx2)}
 .ent .e-tx :is(p,ul,ol)+:is(p,ul,ol){margin-top:12px}
-.ent .e-tx :is(h2,h3,h4){font-family:Manrope,Inter,sans-serif;color:var(--e-nv);font-size:19px;margin:22px 0 8px;letter-spacing:-.03em}
+.ent .e-tx :is(h2,h3,h4){font-family:Manrope,Inter,sans-serif;color:var(--e-nv);font-size:18px;margin:22px 0 8px;letter-spacing:-.03em}
 .ent .e-tx ul{list-style:disc;padding-left:22px}
 .ent .e-tx ol{list-style:decimal;padding-left:22px}
 .ent .e-tx a{color:var(--e-tl);text-decoration:underline}
@@ -439,3 +440,57 @@
   .ent .e-tb{font-size:14.5px}
   .ent .e-ps li{font-size:12.5px}
 }
+
+/* ── La consigna: introducción, caso, instrucciones ───────── */
+.ent .e-cs h2{margin:34px 0 12px}
+.ent .e-cs>:first-child{margin-top:0}
+.ent .e-cs>p{font-size:17px;line-height:1.7;color:var(--e-tx2)}
+.ent .e-in+.e-in{margin-top:16px}
+.ent .e-in>p{font-size:18px;line-height:1.6;font-weight:600;color:var(--e-tx2);margin-bottom:8px}
+.ent .e-tx em{color:var(--e-tx3);font-size:15.5px}
+.ent .e-tx li+li{margin-top:7px}
+.ent .e-tx li::marker{font-weight:700;color:var(--e-tl)}
+.ent .e-tl dt{font-size:14px;font-weight:600;color:var(--e-tx3)}
+.ent .e-tl dd{margin:4px 0 0;font-size:16px;line-height:1.45;color:var(--e-tx2)}
+
+/* ── Archivo con «Ver» y «Descargar» ──────────────────────── */
+.ent .e-fi{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px;align-items:center;margin-top:14px;padding:12px 16px 12px 12px;border:1px solid var(--e-ln);border-radius:20px;background:#fff}
+.ent .e-fi>i{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--e-lv2);color:var(--e-vi)}
+.ent .e-fi b{display:block;font-weight:600;font-size:15.5px;line-height:1.35;color:var(--e-nv);overflow-wrap:anywhere}
+.ent .e-fi small{font-size:13.5px;color:var(--e-tx3)}
+.ent .e-fi>div{grid-column:2;display:flex;flex-wrap:wrap;gap:0 20px}
+
+/* ── La actividad con compañeros ──────────────────────────── */
+.ent .e-gr{margin-top:64px;max-width:860px;scroll-margin-top:24px}
+.ent .e-gr>h2{font-size:clamp(28px,2.6vw,36px);margin-bottom:20px}
+.ent .e-gr>.e-fm{max-width:520px;margin-bottom:26px}
+.ent .e-gr [role=tabpanel][hidden]{display:none}
+.ent .e-gr textarea{border:1.5px solid var(--e-ln2);border-radius:20px;background:#fbfaff;padding:14px 18px;font-size:16.5px;line-height:1.6;color:#111}
+.ent .e-gr textarea::placeholder{color:#55586e;opacity:1}
+.ent .e-gr li article{padding:18px 20px;border-radius:22px;background:var(--e-lv)}
+.ent .e-gr li article p{font-size:16px;line-height:1.6;color:#111}
+.ent .e-gr li article button{min-height:44px;font-size:14px}
+.ent .e-gr .e-rd li article{background:#fff}
+.ent .e-gr .e-po{scroll-margin-top:24px}
+.ent .e-gr .e-cd h3{margin-top:0;font-size:21px}
+.ent .e-gr .e-cd .e-mu{display:flex;align-items:center;gap:8px;margin-top:12px}
+.ent .e-gr .e-cd .e-mu .i{width:16px;height:16px}
+.ent .e-ms{margin-top:14px;font-size:17px;line-height:1.55;font-weight:600;color:#111}
+.ent .e-ct,.ent .e-lg>p{margin-top:12px;font-size:16px;line-height:1.7;color:#111;white-space:pre-wrap;overflow-wrap:anywhere}
+.ent .e-lg summary{display:block;list-style:none;cursor:pointer;margin-top:12px;font-size:16px;line-height:1.7;color:#111}
+.ent .e-lg summary::-webkit-details-marker{display:none}
+.ent .e-lg summary em{display:flex;font-style:normal}
+.ent .e-lg[open] summary>span,.ent .e-lg[open] summary em{display:none}
+.ent .e-bn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1.5px solid var(--e-ln2);border-radius:40px;background:#fff;font:600 15px/1 Inter,sans-serif;color:var(--e-nv);cursor:pointer}
+.ent .e-bn:hover{border-color:var(--e-nv)}
+.ent .e-bn[aria-pressed=true]{background:var(--e-okf);border-color:#8cc5c8}
+.ent .e-bn .i{width:17px;height:17px}
+.c-sug{display:flex;flex-wrap:wrap;gap:8px}
+.c-sug button{min-height:40px;padding:0 14px;border:1px solid #c5c0dd;border-radius:40px;background:#fff;font:500 14.5px/1 Inter,sans-serif;color:#152d60;cursor:pointer}
+.c-sug button:hover{border-color:#152d60}
+.c-doc{margin-left:8px;padding:2px 9px;border-radius:40px;background:#152d60;color:#fff;font-size:12.5px;font-weight:600}
+.ent .e-gr .mt-6{margin-top:28px}
+.ent .e-gr ul.mt-4{margin-top:14px}
+.ent .e-gr .mt-1{margin-top:6px}
+.ent .e-cp textarea[rows="3"]{min-height:110px}
+.ent .e-cp+.e-b{margin-top:16px}

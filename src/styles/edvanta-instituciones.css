@@ -13,7 +13,7 @@
 .pg.in-pg{background:transparent}
 
 /* ── Migas: flotan en el margen de arriba del héroe ───────── */
-:where(.pg) .in-mig{position:absolute;z-index:2;top:12px;left:max(5%,calc((100% - 1300px)/2));right:5%;font-size:14px;line-height:1.4;color:#44566e}
+:where(.pg) .in-mig{position:absolute;z-index:2;top:12px;left:max(5%,calc((100% - 1300px)/2));right:5%;font-size:15px;line-height:1.4;color:#1a1a1a}
 :where(.pg) .in-mig ol{display:flex;flex-wrap:wrap;gap:0 8px}
 :where(.pg) .in-mig li{display:flex;align-items:center;gap:8px;min-height:32px}
 :where(.pg) .in-mig li+li:before{content:"/";color:#6e6698}
@@ -48,16 +48,16 @@
 .in-tit h2{font:700 clamp(29px,3.2vw,46px)/1.08 Manrope,Inter,sans-serif;letter-spacing:-.042em;color:#152d60;margin:0;max-width:18em;text-wrap:balance}
 .in-tit{margin-bottom:40px}
 .in-dcol>.in-tit,.in-dcol .in-tit--sin{margin-bottom:0}
-.in-tit p{font-size:18px;line-height:1.6;color:#44566e;margin:14px 0 0;max-width:38em;text-wrap:pretty}
+.in-tit p{font-size:18px;line-height:1.6;color:#1a1a1a;margin:14px 0 0;max-width:38em;text-wrap:pretty}
 
 /* ── Listas, avisos y tarjetas ────────────────────────────── */
 .in-lista{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:14px}
-.in-lista li{display:flex;gap:12px;font-size:16.5px;line-height:1.55;color:#33455f}
+.in-lista li{display:flex;gap:12px;font-size:16.5px;line-height:1.55;color:#1a1a1a}
 .in-lista svg{flex:none;width:22px;height:22px;margin-top:2px;color:#27747b}
 .in-lista--dos{grid-template-columns:1fr 1fr;gap:18px 44px}
-.in-nota{margin:28px 0 0;padding:18px 22px;border-radius:18px;background:#fff;border:1px solid #dddeeb;font-size:15.5px;line-height:1.6;color:#44566e}
+.in-nota{margin:28px 0 0;padding:18px 22px;border-radius:18px;background:#fff;border:1px solid #dddeeb;font-size:16px;line-height:1.6;color:#1a1a1a}
 .in-nota strong{color:#152d60}
-.in-nota--lila{background:#eceaf6;border-color:#d9d4ef;color:#33455f}
+.in-nota--lila{background:#eceaf6;border-color:#d9d4ef;color:#1a1a1a}
 .in-enl{color:#1f666c;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 .in-enl:hover{color:#534d7b}
 
@@ -72,10 +72,10 @@
 .in-tar a,.in-tar .in-caja{display:flex;flex-direction:column;align-items:flex-start;width:100%;padding:28px 26px;border-radius:24px;border:1px solid #dddeeb;background:#fff;color:#152d60;text-decoration:none;transition:transform .2s,box-shadow .2s,border-color .2s}
 .in-tar a:hover{transform:translateY(-4px);border-color:#9691bc;box-shadow:0 16px 34px #51497722}
 .in-tar h3{font:700 21px/1.25 Manrope,Inter,sans-serif;letter-spacing:-.035em;margin:0;color:#152d60}
-.in-tar p{font-size:16px;line-height:1.55;color:#44566e;margin:9px 0 18px}
+.in-tar p{font-size:16px;line-height:1.55;color:#1a1a1a;margin:9px 0 18px}
 .in-tar .in-ic{width:54px;height:54px;padding:14px;border-radius:18px;background:linear-gradient(140deg,#d5eeee,#edf8f8);color:#215f64;margin-bottom:18px}
 .in-tar>li:nth-child(even) .in-ic{background:linear-gradient(140deg,#e0dbf3,#f3f1fb);color:#5d5587}
-.in-tar .in-ver{margin-top:auto;display:inline-flex;align-items:center;gap:7px;font-size:15.5px;font-weight:700;color:#1f666c}
+.in-tar .in-ver{margin-top:auto;display:inline-flex;align-items:center;gap:7px;font-size:16px;font-weight:700;color:#1f666c}
 .in-tar .in-ver svg{width:17px;height:17px;transition:transform .2s}
 .in-tar a:hover .in-ver svg{transform:translateX(4px)}
 .in-tar--foto a{padding:0;overflow:hidden}
@@ -90,15 +90,15 @@
 .in-foto--alta{aspect-ratio:.82}
 
 /* Pasos del diseño (.pt) con lo que deja cada etapa. */
-:where(.pg) .in-sale{font-size:15px;font-weight:600;color:#215f64;line-height:1.4}
+:where(.pg) .in-sale{font-size:16px;font-weight:600;color:#215f64;line-height:1.4}
 :where(.pg) .pt.in-cinco li>*{padding-right:22px}
 :where(.pg) .pt.in-cinco h3{font-size:22px}
-:where(.pg) .in-pie{font-size:15.5px;margin-top:44px!important;max-width:52em}
+:where(.pg) .in-pie{font-size:16px;margin-top:44px!important;max-width:52em}
 
 /* Cierre con acción. */
 :where(.pg) .in-cie .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:30px 60px}
 :where(.pg) .in-cie .act{margin-top:0}
-:where(.pg) .in-cie h2{font-size:clamp(28px,2.9vw,42px);max-width:16em}
+:where(.pg) .in-cie h2{font-size:clamp(27px,2.8vw,38px);max-width:16em}
 :where(.pg) .in-cie .s2h{flex:1 1 420px}
 :where(.pg) .in-cie.s2{padding:72px 0 78px}
 
@@ -107,7 +107,7 @@
    son los del componente. El borde #8a85b0 da 3:1 sobre blanco. */
 .in-form{background:#fff;border:1px solid #dddeeb;border-radius:32px;padding:38px 36px 40px;box-shadow:0 30px 70px -40px #152d6066}
 .in-form>h2,.in-form>h3{font:700 27px/1.2 Manrope,Inter,sans-serif;letter-spacing:-.04em;color:#152d60;margin:0}
-.in-form>h2+p,.in-form>h3+p{margin:8px 0 26px;font-size:16px;line-height:1.55;color:#44566e}
+.in-form>h2+p,.in-form>h3+p{margin:8px 0 26px;font-size:16px;line-height:1.55;color:#1a1a1a}
 .in-form form{position:relative}
 .in-form :is(input:not([type=checkbox]),select,textarea){border:1px solid #8a85b0;border-radius:14px;min-height:50px;font-size:16px;color:#152d60;background-color:#fff}
 .in-form :is(input:not([type=checkbox]),select,textarea):focus{border-color:#1f666c;box-shadow:0 0 0 3px #1f666c33}
@@ -121,7 +121,7 @@
 .in-pieza .ed-btn--primary:hover:not(:disabled){background:#152d60;box-shadow:none}
 .in-pieza .ed-btn--secondary{background:#fff;border:1px solid #b3aed0;border-radius:60px;color:#152d60;box-shadow:none}
 .in-pieza input[type=search]{border:1px solid #8a85b0;border-radius:40px;min-height:54px;font-size:16px;background:#fff}
-.in-pieza [aria-pressed]{min-height:44px;font-size:14.5px;font-weight:600}
+.in-pieza [aria-pressed]{min-height:44px;font-size:15px;font-weight:600}
 .in-pieza :is([aria-pressed=true],section>div>div>[aria-expanded=true]){background:#152d60;border-color:#152d60}
 
 .in-pieza form .ed-btn--primary{flex:none}
@@ -131,7 +131,7 @@
 .in-faq details{padding:0 26px}
 .in-faq summary{min-height:64px;padding:14px 0;font:700 18px/1.35 Manrope,Inter,sans-serif;letter-spacing:-.025em;color:#152d60}
 .in-faq summary svg{color:#1f666c}
-.in-faq details p{margin:0;padding:0 0 22px;font-size:16.5px;line-height:1.65;color:#44566e}
+.in-faq details p{margin:0;padding:0 0 22px;font-size:16.5px;line-height:1.65;color:#1a1a1a}
 .in-faq>div{border-radius:26px;border-color:#dddeeb}
 
 /* Catálogo y servicios plegados de /instituciones. */

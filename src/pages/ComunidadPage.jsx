@@ -89,7 +89,7 @@ export default function ComunidadPage() {
           icono={Users}
           etiqueta="Comunidad Edvanta"
           talla="sm"
-          titulo={<Dos a="La comunidad de químicos farmacéuticos para" b="crecer con criterio" />}
+          titulo={<Dos a="Comunidad de" b="químicos farmacéuticos" />}
           lead="Conecta con colegas, resuelve dudas del trabajo diario y accede a temas y webinars que se aplican en farmacia clínica, calidad, regulatorio, industria y carrera."
           acciones={(
             <>

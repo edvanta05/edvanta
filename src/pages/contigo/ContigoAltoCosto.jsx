@@ -361,7 +361,7 @@ export default function ContigoAltoCosto() {
           <section className="s2 te">
             <div className="wrap">
               <div className="s2h">
-                <h2>Acompañamiento farmacéutico, no publicidad</h2>
+                <h2>Qué recibes en el programa</h2>
               </div>
               <div className="pc-inc cuatro">
                 {ALTO_COSTO.ofrece.map((o) => (

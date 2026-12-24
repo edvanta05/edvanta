@@ -109,7 +109,7 @@ export default function Ofertas() {
         <section className="s2 of" id="lista">
           <div className="wrap">
             <div className="s2h">
-              <h2>La vitrina</h2>
+              <h2>Guías destacadas</h2>
               <Boton tono="s" href="#vitrina">{verTodas}</Boton>
             </div>
             <div className="ofg">

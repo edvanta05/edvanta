@@ -108,8 +108,7 @@ export default function MarketingServicios() {
             <div className="wrap">
               <div className="edh">
                 <div className="s2h">
-                  <h2>Empieza por la necesidad, no por el formato</h2>
-                  <p>Cada servicio explica qué resuelve, qué puede entregar y cómo se trabaja.</p>
+                  <h2>Elige el servicio que necesitas</h2>
                   <Boton href="#solicitar-propuesta" tono="w">Pedir una propuesta</Boton>
                 </div>
                 <Foto foto="equipo-revisando-materiales" ancho={910} alto={815} alt="Dos profesionales de la salud revisan un material en una tableta" />
@@ -133,7 +132,7 @@ export default function MarketingServicios() {
             <div className="wrap">
               <div className="s2h">
                 <h2>Un proceso claro, con entregables en cada etapa</h2>
-                <p>No empezamos produciendo piezas. Primero entendemos el objetivo y el público; después definimos qué se va a entregar y cómo se revisará.</p>
+                <p>Primero acordamos el objetivo y el público. Después, qué se entrega y quién lo revisa.</p>
               </div>
               <ol>
                 {PROCESO_MARKETING.map((paso, i) => (
@@ -214,7 +213,7 @@ export default function MarketingServicios() {
             <div className="wrap">
               <div className="s2h">
                 <h2>Conoce la Escuela de Marketing y Comunicación</h2>
-                <p>Programas en desarrollo y una ruta para entender la comunicación desde la evidencia.</p>
+                <p>Cinco cursos abiertos en el aula y más programas en desarrollo.</p>
               </div>
               <div className="act"><Boton to="/escuelas/marketing-y-comunicacion-farmaceutica">Ir a la escuela</Boton></div>
             </div>
