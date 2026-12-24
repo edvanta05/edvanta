@@ -213,7 +213,7 @@ export default {
     },
   ],
   acciones: [
-    { despuesDe: 4, titulo: 'Lo que pasó en Puerto Tejada empezó como una desviación', texto: 'Este artículo te muestra cómo se registra y se investiga una desviación. Es el lugar donde muchos ciclos de riesgo empiezan.', boton: 'Leer sobre desviaciones', ruta: '/articulos/manejo-de-desviaciones' },
+    { despuesDe: 4, titulo: 'Lo que pasó en Puerto Tejada empezó como una desviación', texto: 'Este artículo te muestra cómo se registra y se investiga una desviación. Es el lugar donde muchos ciclos de riesgo empiezan.', boton: 'Leer sobre desviaciones', ruta: '/articulos/gestionar-no-conformidad' },
     { titulo: 'Comprueba con qué base entras a esta unidad', texto: 'Resuelve el examen de calidad farmacéutica y anota las preguntas que te hicieron dudar. Te servirán de guía en las próximas clases.', boton: 'Hacer el examen', ruta: '/examenes/examen-de-calidad-farmaceutica' },
   ],
   ejemploResuelto: {

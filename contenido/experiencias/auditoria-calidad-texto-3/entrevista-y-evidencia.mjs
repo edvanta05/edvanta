@@ -228,7 +228,7 @@ export default {
   ],
   acciones: [
     { despuesDe: 3, titulo: 'Entrena la conversación', texto: 'Preguntar sin que suene a interrogatorio se practica. El Curso de Comunicación Asertiva te da ejercicios para eso.', boton: 'Ver el curso', ruta: '/curso-de-comunicacion-asertiva' },
-    { titulo: '¿Qué pasa después de encontrar algo así?', texto: 'La diferencia entre seis y diez minutos se convierte en una desviación por manejar. Este artículo cuenta cómo se hace.', boton: 'Leer sobre desviaciones', ruta: '/articulos/manejo-de-desviaciones' },
+    { titulo: '¿Qué pasa después de encontrar algo así?', texto: 'La diferencia entre seis y diez minutos se convierte en una desviación por manejar. Este artículo cuenta cómo se hace.', boton: 'Leer sobre desviaciones', ruta: '/articulos/gestionar-no-conformidad' },
   ],
   ejemploResuelto: {
     titulo: 'De una frase suelta a un dato firme',
