@@ -1,5 +1,5 @@
 -- ============================================================
---  273_aula_perfil_profesional.sql — El perfil como una hoja de vida viva
+--  274_aula_perfil_profesional.sql — El perfil como una hoja de vida viva
 --
 --  Lo que suma al perfil de 206_aula_comunidad.sql:
 --  - Foto de perfil y foto de portada (archivos con propósito «perfil»).

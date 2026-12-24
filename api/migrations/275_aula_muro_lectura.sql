@@ -1,5 +1,5 @@
 -- ============================================================================
---  274_aula_muro_lectura.sql — Cuánto tiempo pasó cada publicación en pantalla
+--  275_aula_muro_lectura.sql — Cuánto tiempo pasó cada publicación en pantalla
 -- ----------------------------------------------------------------------------
 --  El navegador mide el tiempo que una publicación estuvo a la vista de cada
 --  persona y lo manda junto con las vistas. Sirve al orden del muro: lo que
