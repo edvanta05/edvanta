@@ -9,9 +9,9 @@ import {
   CHUNK_SIZE, FILE_TYPES, checkUpload, matchesSignature, newStorageKey, parseRange, safeOriginalName, uploadRules,
 } from '../../lib/aula/storage.js';
 
-const ADMIN_PURPOSES = ['contenido', 'recurso', 'logo', 'portada', 'foro', 'sala', 'muro'];
-const DOCENTE_PURPOSES = ['recurso', 'sala', 'muro'];
-const PARTICIPANT_PURPOSES = ['entrega', 'foro', 'sala', 'muro'];
+const ADMIN_PURPOSES = ['contenido', 'recurso', 'logo', 'portada', 'foro', 'sala', 'muro', 'perfil'];
+const DOCENTE_PURPOSES = ['recurso', 'sala', 'muro', 'perfil'];
+const PARTICIPANT_PURPOSES = ['entrega', 'foro', 'sala', 'muro', 'perfil'];
 const STALE_UPLOAD_MS = 24 * 60 * 60 * 1000;
 const purposesFor = (user) => (user.role === 'admin'
   ? ADMIN_PURPOSES
@@ -255,8 +255,9 @@ export function filesRouter({ storage }) {
     res.setHeader('Content-Type', file.mime_type);
     res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('Accept-Ranges', 'bytes');
-    // Las fotos del muro se repiten al desplazarse: una hora en el navegador de quien ya las vio.
-    res.setHeader('Cache-Control', file.purpose === 'muro' ? 'private, max-age=3600' : 'private, no-store');
+    // Las fotos del muro y de perfil se repiten al desplazarse: una hora en el navegador de quien ya las vio.
+    // Cambiar la foto sube otro archivo, con otro id: la vieja no se queda pegada.
+    res.setHeader('Cache-Control', file.purpose === 'muro' || file.purpose === 'perfil' ? 'private, max-age=3600' : 'private, no-store');
     res.setHeader('Content-Security-Policy', "frame-ancestors 'self'");
     res.setHeader('Content-Disposition', contentDisposition(wantsDownload ? 'attachment' : 'inline', file.original_name));
 

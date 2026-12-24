@@ -53,12 +53,25 @@ export function perfilRouter() {
     await perfil.guardarCurso(db, user, num(req), bool(req.body?.guardado, 'guardado', 'El estado'), now);
     res.json({ guardados: await perfil.cursosGuardados(db, user) });
   }));
+  // Las secciones del perfil, como en una hoja de vida.
+  r.post('/experiencia', route(async (req, res) => res.status(201).json(await perfil.agregarExperiencia(req.aula.db, req.aula.user, req.body, req.aula.now))));
+  r.put('/experiencia/:id', route(async (req, res) => res.json(await perfil.editarExperiencia(req.aula.db, req.aula.user, num(req), req.body, req.aula.now))));
+  r.delete('/experiencia/:id', route(async (req, res) => { await perfil.quitarExperiencia(req.aula.db, req.aula.user, num(req)); res.json(ok); }));
+  r.post('/educacion', route(async (req, res) => res.status(201).json(await perfil.agregarEducacion(req.aula.db, req.aula.user, req.body, req.aula.now))));
+  r.put('/educacion/:id', route(async (req, res) => res.json(await perfil.editarEducacion(req.aula.db, req.aula.user, num(req), req.body, req.aula.now))));
+  r.delete('/educacion/:id', route(async (req, res) => { await perfil.quitarEducacion(req.aula.db, req.aula.user, num(req)); res.json(ok); }));
+  r.put('/aptitudes', route(async (req, res) => res.json({ aptitudes: await perfil.guardarAptitudes(req.aula.db, req.aula.user, req.body?.aptitudes, req.aula.now) })));
+  r.put('/:id/aptitudes/:aptitud/validacion', route(async (req, res) => {
+    const { db, user, now } = req.aula;
+    res.json(await perfil.validarAptitud(db, user, num(req), num(req, 'aptitud', 'La aptitud'), bool(req.body?.activo, 'activo', 'El estado'), now));
+  }));
+
   r.patch('/constancias/:codigo', route(async (req, res) => {
     res.json(await perfil.ponerConstanciaEnPerfil(req.aula.db, req.aula.user.id, req.params.codigo, bool(req.body?.enPerfil, 'enPerfil', 'El estado')));
   }));
   r.get('/:id', route(async (req, res) => {
     const { db, user } = req.aula;
-    const colega = await perfil.perfilDeColega(db, num(req));
+    const colega = await perfil.perfilDeColega(db, num(req), user.id);
     // Solo cuenta si el perfil se pudo ver: uno oculto ya respondió 404.
     await red.anotarVisitaPerfil(db, user, colega.id, req.query, req.aula.now);
     res.json({ ...colega, red: await red.relacion(db, user, colega.id) });

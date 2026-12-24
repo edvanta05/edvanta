@@ -104,7 +104,7 @@ export async function fileAccess(db, user, fileId) {
 
   if (user.role === 'admin') return { file, canView: true, canDownload: true };
 
-  if (file.uploaded_by === user.id && (file.purpose === 'entrega' || file.purpose === 'foro' || file.purpose === 'muro')) {
+  if (file.uploaded_by === user.id && ['entrega', 'foro', 'muro', 'perfil'].includes(file.purpose)) {
     return { file, canView: true, canDownload: true };
   }
 
@@ -244,6 +244,17 @@ export async function fileAccess(db, user, fileId) {
         [fileId],
       );
       return { file, canView: Boolean(row), canDownload: Boolean(row) };
+
+    case 'perfil':
+      // La foto y la portada de un perfil visible las ve cualquiera con
+      // sesión. Si la persona oculta su perfil o cambia la foto, deja de verse.
+      row = await one(
+        db,
+        `SELECT 1 FROM aula_perfiles p JOIN aula_users u ON u.id = p.user_id AND u.deleted_at IS NULL
+          WHERE p.user_id = $2 AND p.visible AND (p.foto_id = $1 OR p.portada_id = $1) LIMIT 1`,
+        [fileId, file.uploaded_by],
+      );
+      return { file, canView: Boolean(row), canDownload: false };
 
     case 'entrega':
       row = await one(
