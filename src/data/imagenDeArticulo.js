@@ -423,7 +423,20 @@ const conservaAltDe = (a) => a.imageAlt && (ALT_DEL_ARTICULO.test(a.imageAlt) ||
  * Imagen que debe mostrar el artículo: { image, imageAlt }.
  * Devuelve las mismas que trae cuando no hay nada que cambiar.
  */
+/**
+ * Imágenes que ningún artículo debe mostrar como cabecera, con la que va en
+ * su lugar. La portada de la guía nutricional dice «antinflamatoria» y
+ * promete «curar problemas de la tiroides»: como cabecera de 11 artículos de
+ * salud (y su imagen para compartir) repetía una promesa que el texto no
+ * hace (24-dic-2026). La guía conserva su portada en su propia página.
+ */
+export const IMAGEN_EN_LUGAR_DE = {
+  '/img/port-nutricional.jpg': '/img/feliz-sin-tiroides-hero-v2.webp',
+};
+
 export function imagenDeArticulo(a) {
+  const reemplazo = IMAGEN_EN_LUGAR_DE[sinVersion(a.image)];
+  if (reemplazo) return { image: reemplazo, imageAlt: ALT_DE_IMAGEN_PROPIA[reemplazo] };
   const actual = { image: a.image, imageAlt: a.imageAlt };
   const propia = ALT_DE_IMAGEN_PROPIA[sinVersion(a.image)];
   const conAltPropio = propia && !conservaAltDe(a) ? { ...actual, imageAlt: propia } : actual;

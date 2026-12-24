@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { articulos } from '../data/articulos.js';
 import {
-  ALT_DE_IMAGEN_PROPIA, FOTOS, IMAGENES_GENERICAS, TEMAS, conImagenDeArticulo, imagenDeArticulo,
+  ALT_DE_IMAGEN_PROPIA, FOTOS, IMAGEN_EN_LUGAR_DE, IMAGENES_GENERICAS, TEMAS, conImagenDeArticulo, imagenDeArticulo,
 } from '../data/imagenDeArticulo.js';
 
 const PUBLIC = path.resolve(__dirname, '../../public');
@@ -151,5 +151,12 @@ describe('cabecera de artículo por tema o comunidad', () => {
     const conAltDeEscena = imagenDeArticulo({ ...base, imageAlt: 'Farmacéutica atendiendo a una paciente en el mostrador' });
     expect(conAltDeEscena.image).toBe('/img/temas/antibioticos.webp');
     expect(conAltDeEscena.imageAlt).toBe(TEMAS.antibioticos);
+  });
+  it('ningún artículo lleva de cabecera la portada que promete «curar»', () => {
+    expect(Object.keys(IMAGEN_EN_LUGAR_DE)).toContain('/img/port-nutricional.jpg');
+    for (const destino of Object.values(IMAGEN_EN_LUGAR_DE)) expect(existe(destino)).toBe(true);
+    expect(articulos.filter((a) => sinVersion(a.image) === '/img/port-nutricional.jpg')).toEqual([]);
+    expect(imagenDeArticulo({ image: '/img/port-nutricional.jpg?v=2', imageAlt: 'x', marca: 'fst' }))
+      .toEqual({ image: '/img/feliz-sin-tiroides-hero-v2.webp', imageAlt: ALT_DE_IMAGEN_PROPIA['/img/feliz-sin-tiroides-hero-v2.webp'] });
   });
 });
