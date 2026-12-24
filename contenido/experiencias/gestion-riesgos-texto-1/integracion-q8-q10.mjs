@@ -189,7 +189,7 @@ export default {
   ],
   acciones: [
     { despuesDe: 4, titulo: '¿Cómo se arma un sistema de calidad?', texto: 'Si la guía Q10 te dejó con ganas de ver el panorama completo, este artículo explica las piezas de un sistema de gestión.', boton: 'Conocer el sistema', ruta: '/articulos/que-es-un-sistema-de-gestion-de-calidad' },
-    { titulo: 'Cuando el lote ya falló', texto: 'Servio cerró seis investigaciones sin llegar a la causa. Aquí puedes ver cómo se maneja una desviación paso a paso.', boton: 'Leer sobre desviaciones', ruta: '/articulos/manejo-de-desviaciones' },
+    { titulo: 'Cuando el lote ya falló', texto: 'Servio cerró seis investigaciones sin llegar a la causa. Aquí puedes ver cómo se maneja una desviación paso a paso.', boton: 'Leer sobre desviaciones', ruta: '/articulos/gestionar-no-conformidad' },
   ],
   ejemploResuelto: {
     titulo: 'Del paciente al medidor de humedad',

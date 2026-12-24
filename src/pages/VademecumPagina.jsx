@@ -111,7 +111,6 @@ export default function VademecumPagina() {
   useEffect(() => {
     const id = decodeURIComponent(window.location.hash.slice(1));
     if (id) setTimeout(() => abrirSeccion(id), 60);
-    else window.scrollTo(0, 0);
   }, [slug]);
 
   useEffect(() => {

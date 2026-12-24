@@ -220,7 +220,7 @@ export default {
     },
   ],
   acciones: [
-    { despuesDe: 1, titulo: 'Repasa cómo se trata una desviación', texto: 'Si dudas de qué escribir cuando algo se apartó de lo previsto, este artículo te lleva paso a paso.', boton: 'Ver el paso a paso', ruta: '/articulos/manejo-de-desviaciones' },
+    { despuesDe: 1, titulo: 'Repasa cómo se trata una desviación', texto: 'Si dudas de qué escribir cuando algo se apartó de lo previsto, este artículo te lleva paso a paso.', boton: 'Ver el paso a paso', ruta: '/articulos/gestionar-no-conformidad' },
     { titulo: 'Mide cómo llegas tú', texto: 'Resuelve el examen de calidad farmacéutica como si fuera tu propia autoinspección. Anota los temas donde dudaste.', boton: 'Resolver el examen', ruta: '/examenes/examen-de-calidad-farmaceutica' },
   ],
   ejemploResuelto: {

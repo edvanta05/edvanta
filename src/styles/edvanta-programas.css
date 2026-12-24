@@ -495,7 +495,7 @@
 .prb-cab__in{width:min(90%,1300px);margin:0 auto;min-height:88px;display:flex;align-items:center;gap:12px 28px}
 .prb-marca{display:inline-flex;align-items:center;gap:12px;flex:none;min-height:44px}
 .prb-marca img{width:auto;height:52px}
-.prb-marca span{border-radius:30px;padding:5px 13px;background:#d5eeee;color:#174f54;font-weight:700;font-size:14px}
+.prb-marca span,.prb-marca__pais{border-radius:30px;padding:5px 13px;background:#d5eeee;color:#174f54;font-weight:700;font-size:14px}
 .prb-cab nav{display:flex;gap:4px;margin-left:auto}
 .prb-cab nav a{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:30px;color:#152d60;font-weight:600;text-decoration:none;transition:background .2s}
 .prb-cab nav a:hover{background:#f1effa}

@@ -12,7 +12,6 @@ export default function MisCursos() {
   const [courses, setCourses] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  useEffect(() => { window.scrollTo(0, 0); }, []);
   useEffect(() => {
     updatePageSeo({
       title: 'Mis cursos | Academia Feliz Sin Tiroides',

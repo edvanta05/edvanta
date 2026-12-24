@@ -153,6 +153,7 @@ import { AuthProvider } from './context/AuthContext';
 import { ProfessionalProvider } from './context/ProfessionalContext';
 import CartToast     from './components/CartToast';
 import PaymentStatus from './components/PaymentStatus';
+import PosicionAlNavegar from './components/PosicionAlNavegar';
 import AnalyticsConsent from './components/AnalyticsConsent';
 import AcademiaLinkModal from './components/AcademiaLinkModal';
 import { DIRECCIONES_ANTIGUAS } from './data/edvanta/direcciones';
@@ -192,28 +193,6 @@ const APLICACIONES = [
   '/vida-360-pro/workspace', '/atenfarmaclinic/workspace',
 ];
 
-/**
- * Un enlace a /instituciones#solicitar-propuesta debe llegar a esa
- * sección aunque la página se cargue en diferido. Se espera a que el
- * elemento exista. Los hash con «=» son de acceso (Google, enlaces del
- * aula) y no se tocan.
- */
-function IrAlAncla() {
-  const { pathname, hash } = useLocation();
-  useEffect(() => {
-    if (!hash || hash.includes('=')) return undefined;
-    const id = decodeURIComponent(hash.slice(1));
-    let intentos = 0;
-    const t = setInterval(() => {
-      const el = document.getElementById(id);
-      if (el) { el.scrollIntoView({ block: 'start' }); clearInterval(t); }
-      else if (++intentos > 40) clearInterval(t);
-    }, 50);
-    return () => clearInterval(t);
-  }, [pathname, hash]);
-  return null;
-}
-
 function EdvantaTheme({ children }) {
   const { pathname } = useLocation();
   const esAplicacion = APLICACIONES.some((p) => pathname === p || pathname.startsWith(`${p}/`));
@@ -226,7 +205,7 @@ export default function App() {
       <ProfessionalProvider>
       <Suspense fallback={<RouteFallback />}>
       <EdvantaTheme>
-      <IrAlAncla />
+      <PosicionAlNavegar />
       <Routes>
         {/* Marca principal: Edvanta */}
         <Route path="/" element={<BibliotecaHome />} />

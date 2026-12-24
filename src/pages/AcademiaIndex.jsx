@@ -53,7 +53,6 @@ export default function AcademiaIndex() {
   const [loginOpen, setLoginOpen] = useState(false);
   const [reto, setReto] = useState(null);
 
-  useEffect(() => { window.scrollTo(0, 0); }, []);
   useEffect(() => {
     if (user) setLoginOpen(false);
     else if (searchParams.get('login') === '1') setLoginOpen(true);

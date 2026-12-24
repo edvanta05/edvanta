@@ -42,8 +42,6 @@ export default function RetoDia() {
 
   const dayKey = Number(dayNumber);
 
-  useEffect(() => { window.scrollTo(0, 0); }, [slug, dayNumber]);
-
   const load = useCallback(() => {
     let cancelled = false;
     setLoading(true);

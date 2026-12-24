@@ -33,7 +33,9 @@ export default function SiteFooter() {
         <footer id="contacto" className="ft">
           <div className="wrap">
             <div>
-              <img src="/img/logo-edvanta.svg" width="124" height="67" alt="Edvanta" loading="lazy" />
+              <Link className="logo" to="/" aria-label="Edvanta, ir al inicio">
+                <img src="/img/logo-edvanta.svg" width="124" height="67" alt="Edvanta" loading="lazy" />
+              </Link>
               <p>© {year} {EDVANTA_BRAND_FULL}</p>
               <a className="con" href={EDVANTA_WHATSAPP_URL} target="_blank" rel="noopener noreferrer"><MessageCircle className="i" aria-hidden="true" />WhatsApp</a>
               {EDVANTA_EMAIL && <a className="con" href={`mailto:${EDVANTA_EMAIL}`}><Mail className="i" aria-hidden="true" />Escríbenos</a>}

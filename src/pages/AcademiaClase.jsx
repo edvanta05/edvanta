@@ -66,8 +66,6 @@ export default function AcademiaClase() {
     [lessons, lessonKey]
   );
 
-  useEffect(() => { window.scrollTo(0, 0); }, [lessonId]);
-
   useEffect(() => {
     let cancelled = false;
     setLoading(true);

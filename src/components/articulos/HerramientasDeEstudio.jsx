@@ -2,7 +2,7 @@
  * Subrayar y tomar notas sobre un artículo. Se guarda solo en este
  * navegador (localStorage): es una comodidad, no un dato de la persona.
  */
-import { useCallback, useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 import { Highlighter, X } from 'lucide-react';
 
 export default function StudyTools({ slug }) {
@@ -12,15 +12,18 @@ export default function StudyTools({ slug }) {
   const [notes, setNotes] = useState(() => {
     try { return JSON.parse(localStorage.getItem(`notes_${slug}`) || '[]'); } catch { return []; }
   });
+  const [aviso, setAviso] = useState(false);
   const [noteText, setNoteText] = useState('');
   const [showNotes, setShowNotes] = useState(false);
   const [showHighlights, setShowHighlights] = useState(false);
+  const campoNota = useRef(null);
 
   const toggleHighlight = useCallback(() => {
     const sel = window.getSelection();
-    if (!sel || sel.isCollapsed) return;
-    const text = sel.toString().trim();
-    if (!text) return;
+    const text = sel && !sel.isCollapsed ? sel.toString().trim() : '';
+    // Sin texto elegido el botón no puede quedarse callado: muestra cómo se usa.
+    if (!text) { setAviso(true); setShowHighlights(true); return; }
+    setAviso(false);
     const exists = highlights.find(h => h.text === text);
     let updated;
     if (exists) {
@@ -34,7 +37,7 @@ export default function StudyTools({ slug }) {
   }, [highlights, slug]);
 
   const addNote = () => {
-    if (!noteText.trim()) return;
+    if (!noteText.trim()) { campoNota.current?.focus(); return; }
     const updated = [...notes, { text: noteText.trim(), date: new Date().toISOString() }];
     setNotes(updated);
     localStorage.setItem(`notes_${slug}`, JSON.stringify(updated));
@@ -56,7 +59,7 @@ export default function StudyTools({ slug }) {
   return (
     <div className="bp-est2">
       <div className="flex flex-wrap items-center gap-2.5">
-        <button type="button" onClick={toggleHighlight} className="bp-bot">
+        <button type="button" onMouseDown={(e) => e.preventDefault()} onClick={toggleHighlight} className="bp-bot">
           <Highlighter className="h-4 w-4" aria-hidden="true" />
           Subrayar selección
         </button>
@@ -71,9 +74,8 @@ export default function StudyTools({ slug }) {
       {showHighlights && (
         <div className="mt-6">
           <h3>Tus subrayados</h3>
-          {highlights.length === 0 ? (
-            <p>Selecciona un texto del artículo y toca «Subrayar selección».</p>
-          ) : (
+          {(aviso || highlights.length === 0) && <p role="status">Selecciona un texto del artículo y toca «Subrayar selección».</p>}
+          {highlights.length > 0 && (
             <ul>
               {highlights.map((h, i) => (
                 <li key={h.date + h.text}>
@@ -91,6 +93,7 @@ export default function StudyTools({ slug }) {
           <h3>Tus notas de estudio</h3>
           <div className="flex flex-wrap gap-2.5">
             <input
+              ref={campoNota}
               aria-label="Escribe una nota"
               value={noteText}
               onChange={e => setNoteText(e.target.value)}

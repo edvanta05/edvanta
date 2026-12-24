@@ -60,7 +60,6 @@ export default function NutriFstPublic() {
   const listRef = useRef(null);
 
   useEffect(() => {
-    window.scrollTo(0, 0);
     trackEvent('page_view', { page_name: 'nutrifst_public' });
     trackFstClick({ section: 'nutrifst', element: 'page_view', label: 'Página NutriFST' });
     return updatePageSeo({

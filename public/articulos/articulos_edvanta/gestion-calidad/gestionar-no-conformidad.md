@@ -37,13 +37,13 @@ Gestionar una no conformidad no consiste en llenar un formato ni en asignar culp
 
 ## Tabla de contenido
 
-1. [Qué es una no conformidad](#qué-es-una-no-conformidad)
-2. [Cómo documentarla](#cómo-documentar-una-no-conformidad)
-3. [Corrección y acción correctiva](#corrección-y-acción-correctiva-no-son-lo-mismo)
-4. [Proceso paso a paso](#gestión-paso-a-paso)
-5. [Análisis de causa raíz](#cómo-realizar-el-análisis-de-causa-raíz)
-6. [Plan de acciones](#cómo-definir-un-plan-de-acciones)
-7. [Verificación de eficacia](#cómo-verificar-la-eficacia)
+1. [Qué es una no conformidad](#que-es-una-no-conformidad)
+2. [Cómo documentarla](#como-documentar-una-no-conformidad)
+3. [Corrección y acción correctiva](#correccion-y-accion-correctiva-no-son-lo-mismo)
+4. [Proceso paso a paso](#gestion-paso-a-paso)
+5. [Análisis de causa raíz](#como-realizar-el-analisis-de-causa-raiz)
+6. [Plan de acciones](#como-definir-un-plan-de-acciones)
+7. [Verificación de eficacia](#como-verificar-la-eficacia)
 8. [Ejemplos aplicados](#ejemplos-aplicados)
 9. [Errores frecuentes](#errores-frecuentes)
 10. [Preguntas frecuentes](#preguntas-frecuentes)
@@ -394,7 +394,7 @@ Antes de aprobar el cierre, confirma:
 - [ ] Se revisó la posible extensión a otros procesos.
 - [ ] El cierre tiene aprobación y justificación.
 
-**CTA:** [Utiliza esta lista de verificación](#lista-de-verificación-para-cierre) para revisar una no conformidad antes de aprobar su cierre.
+**CTA:** [Utiliza esta lista de verificación](#lista-de-verificacion-para-cierre) para revisar una no conformidad antes de aprobar su cierre.
 
 ## Artículos relacionados
 

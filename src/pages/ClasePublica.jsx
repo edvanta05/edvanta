@@ -169,7 +169,6 @@ export default function ClasePublica() {
     if (delHtml) {
       // Ya está pintada con los datos del servidor: no hace falta la API.
       setEstado({ cargando: false, datos: delHtml.data, error: null });
-      window.scrollTo(0, 0);
       return () => { vivo = false; };
     }
     setEstado({ cargando: true, datos: null, error: null });
@@ -182,7 +181,6 @@ export default function ClasePublica() {
         setEstado({ cargando: false, datos: j.data, error: null });
       })
       .catch(() => vivo && setEstado({ cargando: false, datos: null, error: 'No pudimos cargar la clase. Revisa tu conexión.' }));
-    window.scrollTo(0, 0);
     return () => { vivo = false; };
   }, [slugPublico, claseSlug, refClase, navigate]);
 

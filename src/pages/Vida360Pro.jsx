@@ -48,8 +48,6 @@ const PLANES = [
 ];
 
 export default function Vida360Pro() {
-  useEffect(() => { window.scrollTo(0, 0); }, []);
-
   useEffect(() => {
     return updatePageSeo({
       title: 'Vida 360 Pro | Plataforma profesional multidisciplinaria en salud tiroidea',

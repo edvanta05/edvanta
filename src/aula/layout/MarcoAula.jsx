@@ -166,7 +166,7 @@ export default function MarcoAula({ children }) {
       <a className="saltar" href="#contenido-aula">Ir al contenido</a>
       <div className="ap">
         <aside className="sd">
-          <Link className="logo" to={inicio} aria-label="Edvanta, mi aula"><img src="/img/logo-edvanta.png" width="124" height="68" alt="Edvanta" /></Link>
+          <Link className="logo" to="/" aria-label="Edvanta, ir al inicio"><img src="/img/logo-edvanta.png" width="124" height="68" alt="Edvanta" /></Link>
           <nav className="nv" aria-label="Aula">{enlaces(MENU)}</nav>
           <nav className="n2" aria-label="Aprender">
             <b>Aprender</b>
@@ -178,7 +178,7 @@ export default function MarcoAula({ children }) {
         </aside>
         <div className="mn">
           <header className="tb">
-            <Link className="logo lm" to={inicio} aria-label="Edvanta, mi aula"><img src="/img/logo-edvanta.png" width="84" height="46" alt="Edvanta" /></Link>
+            <Link className="logo lm" to="/" aria-label="Edvanta, ir al inicio"><img src="/img/logo-edvanta.png" width="84" height="46" alt="Edvanta" /></Link>
             <GlobalSearch />
             <Avisos />
             <MenuDePersona />

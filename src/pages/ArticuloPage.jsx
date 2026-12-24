@@ -428,8 +428,6 @@ export default function ArticuloPage() {
   const [estado, setEstado] = useState('cargando');
   const progreso = useProgresoDeLectura();
 
-  useEffect(() => { window.scrollTo(0, 0); }, [slug]);
-
   useEffect(() => {
     if (!art) return undefined;
     let vivo = true;

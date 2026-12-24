@@ -25,7 +25,6 @@ export default function FstPastelLanding() {
   const featured = useMemo(() => featuredIds.map(id => ebooks.find(book => book.id === id)).filter(Boolean), []);
 
   useEffect(() => {
-    window.scrollTo(0, 0);
     trackEvent('page_view', { page_name: 'feliz_sin_tiroides' });
     return updatePageSeo({
       title: 'Feliz Sin Tiroides | Comunidad, ebooks y atención farmacéutica',

@@ -100,8 +100,6 @@ export function CoursePlayer({
     <div className="aula-root c-raiz" data-sin-revelado="">
       <div className="pg">
         <BarraDeClase
-          inicio="/aula"
-          nombreInicio="Aula Edvanta, ir a mi aula"
           volver={backTo}
           enlaces={enlaces}
           avance={mode === 'preview' ? null : { hechas: lessons.filter((l) => lessonState(l.id).status === 'completado').length, total: lessons.length }}
