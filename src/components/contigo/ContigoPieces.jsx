@@ -11,6 +11,9 @@ import {
   ArrowRight, CalendarDays, Check, ClipboardList, Compass, FileText, HeartPulse,
   Pill, ShieldCheck, Stethoscope, Users,
 } from 'lucide-react';
+// Las clases .contigo-* ya no se cargan con todo el sitio (dic-2026): las
+// trae esta pieza, que ninguna página usa tras el rediseño.
+import '../../styles/contigo.css';
 
 const ICONOS = {
   Compass, HeartPulse, Stethoscope, Pill, FileText, CalendarDays, Users, ClipboardList, ShieldCheck,

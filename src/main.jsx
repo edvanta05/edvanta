@@ -6,7 +6,6 @@ import './styles/edvanta-ds.css'
 import './styles/curso-ficha.css'
 import './styles/caminos.css'
 import './styles/marketing.css'
-import './styles/contigo.css'
 // Sitio público (diseño de dic-2026): encabezado, pie, héroes y bloques. Todo
 // vive dentro de .pg; va de último para ganarle al resto con igual peso.
 import './styles/edvanta-sitio.css'

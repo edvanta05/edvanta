@@ -139,3 +139,28 @@ En el servidor local los colores no se pueden medir con exactitud: la caché de 
 | C6 | Diseño único nuevo (`api/lib/aula/correo-diseno.js`) para los 15 correos: fondo muy claro con luces lavanda y aqua; tarjeta blanca de 28 px; panel principal con degradado violeta → azul → turquesa; tipografía Inter; botones en píldora con degradado; cupón con borde degradado coral → violeta; posdata en tarjeta clara; firma con foto | Prueba: todos los correos usan el mismo diseño | Hecho |
 | C7 | Contraste: el texto blanco va sobre la parte oscura de cada degradado (#5B53C9, #2F62D3 y #0E8691, 4,3:1 o más en textos grandes). Cada degradado tiene un color sólido de respaldo para Outlook | Revisión | Hecho |
 | C8 | Se retiró `correo-academico.js`; el estilo sigue siendo propio, sin imitar a ninguna institución | Prueba | Hecho |
+
+### Entregas del aula · 23-dic-2026
+
+**Pedido de la dueña:** llevar el diseño nuevo a las actividades, los foros y los quizzes, y que entregar sea más fácil, moderno y claro para el estudiante.
+
+| Id | Acción | Control | Estado |
+|---|---|---|---|
+| E1 | «Tus entregas», actividad, foro y quiz con el diseño de la clase (`src/aula/entregas/`) | Capturas a 390, 768 y 1280 px sin desborde | Hecho |
+| E2 | Entrega de actividades: pestañas texto / enlace / archivo, autoguardado, resumen de lo que se envía y confirmación | Revisión con datos de prueba | Hecho |
+| E3 | Una actividad devuelta con ajustes ya se puede corregir y reenviar (antes el formulario no se abría) | Revisión | Hecho |
+| E4 | Mismos servicios del API: no cambian inscripción, pagos ni cálculo de notas | Pruebas del sitio y del API | Hecho |
+| E5 | Foco visible, pestañas con flechas, `prefers-reduced-motion` y textos de estado con `role="status"` | Revisión | Hecho |
+
+### Landings de Contigo · 23-dic-2026
+
+**Pedido de la dueña:** llevar el diseño nuevo a todas las landings y optimizar para no afectar la velocidad. Lo único que seguía con el diseño anterior eran las subpáginas de Edvanta Contigo y los paneles de servicios de `/contigo`.
+
+| Id | Acción | Control | Estado |
+|---|---|---|---|
+| L1 | Doce subpáginas de Contigo con el diseño del sitio: héroe de texto, cajas, pasos, notas; formularios en `SeccionFormulario` | Capturas a 390, 768 y 1280 px sin desborde; `src/__tests__/paginas-contigo.test.jsx` | Hecho |
+| L2 | Paneles de servicios de `/contigo` (atención, Mi cuidado, cómo funciona, red, planes, instituciones, preguntas) con el diseño nuevo | Prueba y capturas de cada panel | Hecho |
+| L3 | `/operacion/contigo`, `/profesional/agenda` y `/profesional/pacientes` se caían («description is not defined»); corregido | Prueba | Hecho |
+| L4 | Mismos textos, enlaces, formularios y lógica de registro y autorizaciones; sin cifras ni testimonios nuevos | Pruebas del sitio y del API | Hecho |
+| L5 | Velocidad: `contigo.css` fuera de la carga de todo el sitio (CSS principal de 51,3 a 50,3 KB comprimido en todas las páginas); foto de Alto Costo de 600 px en celular (imágenes de 73 a 27 KB); guías y fichas de Alto Costo cargadas al acercarse (DOM inicial de 746 a 566 nodos); rutas con imágenes pequeñas y diferidas (`/contigo/rutas` de 62 a 1 KB de imágenes) | Medición en celular con CPU 4x y red lenta, mediana de 5 vueltas, antes y después: JS igual o menor (salvo +2 KB en interés y reserva), CLS 0 | Hecho |
+

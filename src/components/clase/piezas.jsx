@@ -30,11 +30,14 @@ const sinNumero = (t = '') => String(t).replace(/^\s*unidad\s+\d+\s*[.:·\-–�
 
 // ── Barra de arriba ──────────────────────────────────────────
 
-/** `avance`: { hechas, total }. `enlaces`: [{ to, texto }]. `children`: el botón. */
-export function BarraDeClase({ inicio = '/', nombreInicio = 'Edvanta, ir al inicio', volver, avance = null, enlaces = [], children }) {
+/**
+ * `avance`: { hechas, total }. `enlaces`: [{ to, texto }]. `children`: el botón.
+ * `saltar`: el texto del enlace para saltar al contenido (#clase).
+ */
+export function BarraDeClase({ inicio = '/', nombreInicio = 'Edvanta, ir al inicio', volver, avance = null, enlaces = [], saltar = 'Ir a la clase', children }) {
   return (
     <header className="c-tp">
-      <a className="c-sa" href="#clase">Ir a la clase</a>
+      <a className="c-sa" href="#clase">{saltar}</a>
       <div className="c-w">
         <Link className="logo" to={inicio} aria-label={nombreInicio}><img src="/img/logo-edvanta.svg" alt="" width="104" height="56" /></Link>
         <Link className="c-bk" to={volver.to} aria-label={`Volver a ${volver.label}`} title={volver.label}><ArrowLeft className="i" aria-hidden="true" /><span>{volver.label}</span></Link>

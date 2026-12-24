@@ -7,30 +7,26 @@
  * contar la condición o el medicamento es opcional y exige una
  * autorización expresa propia. Mientras la API no esté activa, el
  * formulario lo dice y no envía nada.
+ *
+ * Rendimiento: las guías y las fichas de medicamentos salen de los
+ * datos de artículos (unos 100 KB). Se cargan cuando la sección está
+ * por verse, no con la página.
  */
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight, BookOpen, Check, ClipboardList, HeartPulse, Lock, Pill, ShieldCheck, Users,
+  ArrowRight, BookOpen, Check, ClipboardList, Clock, HeartPulse, Lock, Pill, ShieldCheck, Users,
 } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
-import { Breadcrumb, Card } from '../../components/edvanta/ui';
-import { ContigoEyebrow, ContigoSection, EstadoContigo } from '../../components/contigo/ContigoPieces';
+import {
+  Antetitulo, Aviso, Boton, Icono, ListaSi, Migas, Nota, Pasos, Pg, Preguntas, SeccionFormulario,
+} from '../../components/contigo/PacientesPg';
 import {
   ALTO_COSTO, CONDICIONES_ALTO_COSTO, NECESIDADES_ALTO_COSTO, FINALIDADES_ALTO_COSTO,
 } from '../../data/edvanta/contigoAltoCosto';
 import { apiUrl } from '../../config/api';
-import { ARTICULOS_ALTO_COSTO } from '../../data/articulosAltoCosto';
-import { ARTICULOS_CONDICIONES } from '../../data/articulosCondiciones';
 import { updatePageSeo } from '../../utils/seo';
-
-// Fichas «para qué sirve» de medicamentos de alto costo, en orden alfabético.
-const FICHAS = ARTICULOS_ALTO_COSTO
-  .map((a) => ({ slug: a.slug, nombre: a.title.split(':')[0] }))
-  .sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
-
-const ICONOS = { BookOpen, Pill, ClipboardList, Users };
 
 export const DEPARTAMENTOS = [
   'Amazonas', 'Antioquia', 'Arauca', 'Atlántico', 'Bogotá D.C.', 'Bolívar', 'Boyacá', 'Caldas', 'Caquetá',
@@ -40,17 +36,17 @@ export const DEPARTAMENTOS = [
   'Fuera de Colombia',
 ];
 
-const campo = 'mt-1 w-full rounded-xl border border-[var(--contigo-border)] bg-white px-3.5 py-2.5 text-[15px] text-edvanta-deep focus:border-[var(--contigo-primary)] focus:outline-none focus:ring-2 focus:ring-[var(--contigo-primary)]/20';
+const campo = 'mt-1 w-full rounded-xl border border-edvanta-border bg-white px-3.5 py-2.5 text-[15px] text-edvanta-deep focus:border-edvanta-tealdark focus:outline-none focus:ring-2 focus:ring-edvanta-tealdark/20';
 
 function Casilla({ checked, onChange, titulo, texto, obligatoria, disabled }) {
   return (
-    <label className={`flex gap-3 rounded-2xl border p-4 ${checked ? 'border-[var(--contigo-primary)] bg-[var(--contigo-mint)]' : 'border-[var(--contigo-border)] bg-white'} ${disabled ? 'opacity-60' : 'cursor-pointer'}`}>
-      <input type="checkbox" className="mt-1 h-4 w-4 shrink-0 accent-[var(--contigo-primary)]" checked={checked} onChange={(e) => onChange(e.target.checked)} disabled={disabled} />
+    <label className={`flex gap-3 rounded-2xl border p-4 ${checked ? 'border-edvanta-tealdark bg-edvanta-mint/50' : 'border-edvanta-border bg-white'} ${disabled ? 'opacity-60' : 'cursor-pointer'}`}>
+      <input type="checkbox" className="mt-1 h-4 w-4 shrink-0 accent-edvanta-tealdark" checked={checked} onChange={(e) => onChange(e.target.checked)} disabled={disabled} />
       <span>
         <span className="block font-bold text-edvanta-deep">
-          {titulo} {obligatoria ? <span className="text-xs font-semibold text-[var(--contigo-primary)]">(necesaria para registrarte)</span> : <span className="text-xs font-semibold text-[var(--contigo-muted)]">(opcional)</span>}
+          {titulo} {obligatoria ? <span className="text-xs font-semibold text-edvanta-tealdark">(necesaria para registrarte)</span> : <span className="text-xs font-semibold text-edvanta-muted">(opcional)</span>}
         </span>
-        <span className="mt-1 block text-sm leading-6 text-[var(--contigo-muted)]">{texto}</span>
+        <span className="mt-1 block text-sm leading-6 text-edvanta-muted">{texto}</span>
       </span>
     </label>
   );
@@ -122,11 +118,11 @@ function FormularioAltoCosto() {
 
   if (envio.ok) {
     return (
-      <div className="rounded-2xl border border-[var(--contigo-primary)] bg-[var(--contigo-mint)] p-6" role="status">
+      <div className="rounded-2xl border border-edvanta-tealdark bg-edvanta-mint/50 p-6" role="status">
         <p className="flex items-center gap-2 font-display text-xl font-extrabold text-edvanta-deep">
-          <Check className="h-6 w-6 text-[var(--contigo-primary)]" aria-hidden="true" /> Revisa tu correo
+          <Check className="h-6 w-6 text-edvanta-tealdark" aria-hidden="true" /> Revisa tu correo
         </p>
-        <p className="mt-2 text-[15px] leading-7 text-[var(--contigo-muted)]">
+        <p className="mt-2 text-[15px] leading-7 text-edvanta-muted">
           Te enviamos un enlace personal para confirmar tu registro y gestionar tus datos y autorizaciones cuando quieras.
         </p>
       </div>
@@ -136,9 +132,9 @@ function FormularioAltoCosto() {
   return (
     <form onSubmit={enviar} className="space-y-8" noValidate>
       {!estado.cargando && !estado.activo && (
-        <div className="rounded-2xl border border-[#e4dcf3] bg-[var(--contigo-lavender)] p-4 text-sm leading-6 text-edvanta-deep" role="note">
+        <div className="rounded-2xl border border-[#d9d3f3] bg-edvanta-lilac p-4 text-sm leading-6 text-edvanta-deep" role="note">
           <strong>El registro todavía no está abierto.</strong> Estamos terminando la revisión legal del programa. Puedes leer cómo funcionará
-          y, mientras tanto, conocer las <Link className="font-bold text-[var(--contigo-primary)] underline" to="/contigo/rutas">rutas de Edvanta Contigo</Link>.
+          y, mientras tanto, conocer las <Link className="font-bold text-edvanta-tealdark underline" to="/contigo/rutas">rutas de Edvanta Contigo</Link>.
         </div>
       )}
 
@@ -151,10 +147,10 @@ function FormularioAltoCosto() {
           <label className="text-sm font-semibold text-edvanta-deep">Correo
             <input className={campo} type="email" value={f.email} onChange={(e) => set('email', e.target.value)} autoComplete="email" required />
           </label>
-          <label className="text-sm font-semibold text-edvanta-deep">Celular <span className="font-normal text-[var(--contigo-muted)]">(opcional)</span>
+          <label className="text-sm font-semibold text-edvanta-deep">Celular <span className="font-normal text-edvanta-muted">(opcional)</span>
             <input className={campo} type="tel" value={f.celular} onChange={(e) => set('celular', e.target.value)} autoComplete="tel" />
           </label>
-          <label className="text-sm font-semibold text-edvanta-deep">Departamento <span className="font-normal text-[var(--contigo-muted)]">(opcional)</span>
+          <label className="text-sm font-semibold text-edvanta-deep">Departamento <span className="font-normal text-edvanta-muted">(opcional)</span>
             <select className={campo} value={f.departamento} onChange={(e) => set('departamento', e.target.value)}>
               <option value="">Elige uno</option>
               {DEPARTAMENTOS.map((d) => <option key={d} value={d}>{d}</option>)}
@@ -163,7 +159,7 @@ function FormularioAltoCosto() {
         </div>
         <div className="mt-4 flex flex-wrap gap-3" role="radiogroup" aria-label="Me registro como">
           {[['paciente', 'Soy paciente'], ['cuidador', 'Cuido a un paciente']].map(([valor, texto]) => (
-            <label key={valor} className={`cursor-pointer rounded-full border px-4 py-2 text-sm font-bold ${f.rol === valor ? 'border-[var(--contigo-primary)] bg-[var(--contigo-mint)] text-edvanta-deep' : 'border-[var(--contigo-border)] text-[var(--contigo-muted)]'}`}>
+            <label key={valor} className={`cursor-pointer rounded-full border px-4 py-2 text-sm font-bold has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-edvanta-tealdark ${f.rol === valor ? 'border-edvanta-tealdark bg-edvanta-mint/50 text-edvanta-deep' : 'border-edvanta-border text-edvanta-muted'}`}>
               <input type="radio" name="rol" value={valor} className="sr-only" checked={f.rol === valor} onChange={() => set('rol', valor)} />
               {texto}
             </label>
@@ -176,8 +172,8 @@ function FormularioAltoCosto() {
         <legend className="font-display text-lg font-extrabold text-edvanta-deep">2. ¿En qué te ayudamos?</legend>
         <div className="mt-4 grid gap-2 sm:grid-cols-2">
           {NECESIDADES_ALTO_COSTO.map((n) => (
-            <label key={n.slug} className="flex cursor-pointer items-start gap-2 rounded-xl border border-[var(--contigo-border)] p-3 text-sm leading-6 text-edvanta-deep">
-              <input type="checkbox" className="mt-1 h-4 w-4 accent-[var(--contigo-primary)]" checked={f.necesidades.includes(n.slug)} onChange={() => alternarNecesidad(n.slug)} />
+            <label key={n.slug} className="flex cursor-pointer items-start gap-2 rounded-xl border border-edvanta-border p-3 text-sm leading-6 text-edvanta-deep">
+              <input type="checkbox" className="mt-1 h-4 w-4 accent-edvanta-tealdark" checked={f.necesidades.includes(n.slug)} onChange={() => alternarNecesidad(n.slug)} />
               {n.texto}
             </label>
           ))}
@@ -185,12 +181,12 @@ function FormularioAltoCosto() {
       </fieldset>
 
       <fieldset>
-        <legend className="font-display text-lg font-extrabold text-edvanta-deep">3. Tu condición y tu medicamento <span className="text-sm font-semibold text-[var(--contigo-muted)]">(opcional)</span></legend>
-        <p className="mt-2 text-sm leading-6 text-[var(--contigo-muted)]">
+        <legend className="font-display text-lg font-extrabold text-edvanta-deep">3. Tu condición y tu medicamento <span className="text-sm font-semibold text-edvanta-muted">(opcional)</span></legend>
+        <p className="mt-2 text-sm leading-6 text-edvanta-muted">
           Son datos sensibles. No estás obligado a contarlos y puedes usar el programa sin ellos. Si los compartes, te enviaremos contenido de tu condición.
         </p>
         <label className="mt-3 flex cursor-pointer items-center gap-2 text-sm font-bold text-edvanta-deep">
-          <input type="checkbox" className="h-4 w-4 accent-[var(--contigo-primary)]" checked={f.contarCondicion} onChange={(e) => set('contarCondicion', e.target.checked)} />
+          <input type="checkbox" className="h-4 w-4 accent-edvanta-tealdark" checked={f.contarCondicion} onChange={(e) => set('contarCondicion', e.target.checked)} />
           Quiero contar mi condición y mi medicamento
         </label>
         {f.contarCondicion && (
@@ -216,9 +212,9 @@ function FormularioAltoCosto() {
 
       <fieldset>
         <legend className="font-display text-lg font-extrabold text-edvanta-deep">4. Tus autorizaciones</legend>
-        <p className="mt-2 text-sm leading-6 text-[var(--contigo-muted)]">
+        <p className="mt-2 text-sm leading-6 text-edvanta-muted">
           Cada uso de tus datos tiene su casilla. Solo la primera es necesaria. Puedes cambiarlas cuando quieras desde el enlace que te enviaremos. Lee la{' '}
-          <Link to="/privacidad" className="font-bold text-[var(--contigo-primary)] underline">política de tratamiento de datos</Link>.
+          <Link to="/privacidad" className="font-bold text-edvanta-tealdark underline">política de tratamiento de datos</Link>.
         </p>
         <div className="mt-4 space-y-3">
           {otras.map((a) => (
@@ -229,12 +225,92 @@ function FormularioAltoCosto() {
 
       {envio.error && <p className="rounded-xl bg-red-50 p-3 text-sm font-semibold text-red-800" role="alert">{envio.error}</p>}
 
-      <button type="submit" disabled={!puedeEnviar} className="inline-flex items-center gap-2 rounded-full bg-[var(--contigo-primary)] px-6 py-3 font-bold text-white transition hover:bg-[var(--contigo-primary-strong)] disabled:cursor-not-allowed disabled:opacity-50">
+      <button type="submit" disabled={!puedeEnviar} className="ed-btn ed-btn--primary w-full sm:w-auto disabled:cursor-not-allowed disabled:opacity-50">
         {envio.enviando ? 'Enviando…' : 'Registrarme en Contigo Alto Costo'} <ArrowRight className="h-4 w-4" aria-hidden="true" />
       </button>
     </form>
   );
 }
+
+/**
+ * Las guías por enfermedad y las fichas «para qué sirve», en orden
+ * alfabético. Los datos llegan cuando la sección se acerca a la
+ * pantalla (o enseguida, si el navegador no sabe observarla).
+ */
+function useGuiasYFichas(ref) {
+  const [datos, setDatos] = useState(null);
+  useEffect(() => {
+    let vivo = true;
+    let observador;
+    const cargar = () => {
+      Promise.all([import('../../data/articulosCondiciones'), import('../../data/articulosAltoCosto')])
+        .then(([c, a]) => {
+          if (!vivo) return;
+          setDatos({
+            guias: c.ARTICULOS_CONDICIONES.map((g) => ({ slug: g.slug, nombre: g.title.split(':')[0] })),
+            fichas: a.ARTICULOS_ALTO_COSTO
+              .map((f) => ({ slug: f.slug, nombre: f.title.split(':')[0] }))
+              .sort((x, y) => x.nombre.localeCompare(y.nombre, 'es')),
+          });
+        })
+        .catch(() => {});
+    };
+    if (typeof IntersectionObserver === 'undefined' || !ref.current) cargar();
+    else {
+      observador = new IntersectionObserver((entradas) => {
+        if (entradas.some((e) => e.isIntersecting)) { observador.disconnect(); cargar(); }
+      }, { rootMargin: '1200px 0px' });
+      observador.observe(ref.current);
+    }
+    return () => { vivo = false; observador?.disconnect(); };
+  }, [ref]);
+  return datos;
+}
+
+function Medicamentos() {
+  const ref = useRef(null);
+  const datos = useGuiasYFichas(ref);
+  return (
+    <div ref={ref}>
+      <section className="s2 te dr2" id="medicamentos">
+        <div className="wrap">
+          <div className="s2h">
+            <h2>Guías por enfermedad</h2>
+            <p>Síntomas, tratamiento, medicamentos y cómo acceder al tratamiento en Colombia, con una lista para tu próxima cita.</p>
+          </div>
+          <ul className="pc-temas pc-reserva" aria-busy={!datos}>
+            {datos?.guias.map((g) => (
+              <li key={g.slug}>
+                <Link to={`/articulos/${g.slug}`}><b>{g.nombre}</b><Icono de={BookOpen} /><em>Síntomas, tratamiento y medicamentos</em></Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+      <section className="s2" id="fichas">
+        <div className="wrap">
+          <div className="s2h">
+            <h2>Fichas de medicamentos de alto costo</h2>
+            <p>
+              Para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar, con la ficha técnica como fuente.
+              {datos && ` Son ${datos.fichas.length} fichas del equipo editorial de Edvanta, revisadas por Karla Hernández, química farmacéutica.`}
+            </p>
+          </div>
+          <ul className="pc-chips pc-reserva" aria-busy={!datos}>
+            {datos?.fichas.map((f) => (
+              <li key={f.slug}><Link to={`/articulos/${f.slug}`}>{f.nombre}</Link></li>
+            ))}
+          </ul>
+          <div className="act">
+            <Boton to="/articulos/categoria/medicamentos-de-alto-costo" tono="s">Ver todas las fichas</Boton>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
+
+const ICONOS_OFRECE = { BookOpen, Pill, ClipboardList, Users };
 
 export default function ContigoAltoCosto() {
   useEffect(() => {
@@ -246,137 +322,104 @@ export default function ContigoAltoCosto() {
     });
   }, []);
 
+  const foto = ALTO_COSTO.imagen;
+
   return (
     <div className="contigo-page min-h-screen bg-white">
       <SiteHeader />
       <main>
-        <header className="border-b border-[var(--contigo-border)] bg-white">
-          <div className="mx-auto w-full max-w-[1200px] px-5 pb-10 pt-8 sm:px-6 lg:px-8 lg:pb-14 lg:pt-12">
-            <Breadcrumb items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo', to: '/contigo' }, { label: 'Alto costo' }]} className="mb-8" />
-            <div className="grid gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center">
-              <div>
-                <EstadoContigo estado="en_preparacion" />
-                <p className="contigo-eyebrow mt-4">{ALTO_COSTO.eyebrow}</p>
-                <h1 className="mt-3 font-display text-[2.1rem] font-extrabold leading-[1.1] tracking-[-0.03em] text-edvanta-blue sm:text-[2.65rem]">
-                  {ALTO_COSTO.titulo}
-                </h1>
-                <p className="mt-5 max-w-xl text-[17px] leading-8 text-[var(--contigo-muted)]">{ALTO_COSTO.lead}</p>
-                <a href="#registro" className="mt-6 inline-flex items-center gap-2 rounded-full bg-[var(--contigo-primary)] px-6 py-3 font-bold text-white hover:bg-[var(--contigo-primary-strong)]">
-                  Quiero registrarme <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </a>
+        <Pg>
+          <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo', to: '/contigo' }, { label: 'Alto costo' }]} />
+          <section className="hb" data-sin-revelado>
+            <div className="wrap">
+              <div className="tx">
+                <Antetitulo icono={HeartPulse}>{ALTO_COSTO.eyebrow}</Antetitulo>
+                <h1 className="h1 sm">{ALTO_COSTO.titulo}</h1>
+                <p className="ld">{ALTO_COSTO.lead}</p>
+                <div className="act">
+                  <Boton href="#registro">Quiero registrarme</Boton>
+                  <Boton href="#medicamentos" tono="s">Entender mi medicamento</Boton>
+                </div>
+                <Aviso icono={Clock}>Programa en preparación. Es gratuito.</Aviso>
               </div>
-              <img src={ALTO_COSTO.imagen} alt={ALTO_COSTO.imagenAlt} className="aspect-[4/3] w-full rounded-3xl object-cover" loading="eager" />
+              <div className="bx">
+                <img
+                  src={foto}
+                  srcSet={`${foto.replace(/\.webp$/, '-600.webp')} 600w, ${foto} 1200w`}
+                  sizes="(max-width:900px) 90vw, 560px"
+                  width="1200"
+                  height="800"
+                  alt={ALTO_COSTO.imagenAlt}
+                  loading="eager"
+                  fetchpriority="high"
+                  decoding="async"
+                />
+              </div>
             </div>
-          </div>
-        </header>
+          </section>
 
-        <ContigoSection tone="sage">
-          <ContigoEyebrow>Qué recibes</ContigoEyebrow>
-          <h2 className="mt-3 font-display text-2xl font-extrabold text-edvanta-deep sm:text-3xl">Acompañamiento farmacéutico, no publicidad</h2>
-          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {ALTO_COSTO.ofrece.map((o) => {
-              const Icono = ICONOS[o.icono] || HeartPulse;
-              return (
-                <Card key={o.titulo} className="bg-white">
-                  <Icono className="h-6 w-6 text-[var(--contigo-primary)]" aria-hidden="true" />
-                  <p className="mt-3 font-display text-lg font-extrabold text-edvanta-deep">{o.titulo}</p>
-                  <p className="mt-1 text-sm leading-6 text-[var(--contigo-muted)]">{o.texto}</p>
-                </Card>
-              );
-            })}
-          </div>
-        </ContigoSection>
-
-        <ContigoSection tone="white">
-          <div className="grid gap-8 lg:grid-cols-2">
-            <div>
-              <ContigoEyebrow>Cómo funciona</ContigoEyebrow>
-              <ol className="mt-4 space-y-4">
-                {ALTO_COSTO.pasos.map((p, i) => (
-                  <li key={p.titulo} className="flex gap-4">
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[var(--contigo-mint)] font-display font-extrabold text-[var(--contigo-primary)]">{i + 1}</span>
-                    <span>
-                      <span className="block font-bold text-edvanta-deep">{p.titulo}</span>
-                      <span className="block text-sm leading-6 text-[var(--contigo-muted)]">{p.texto}</span>
-                    </span>
-                  </li>
+          <section className="s2 te">
+            <div className="wrap">
+              <div className="s2h">
+                <h2>Acompañamiento farmacéutico, no publicidad</h2>
+              </div>
+              <div className="pc-inc cuatro">
+                {ALTO_COSTO.ofrece.map((o) => (
+                  <div key={o.titulo}>
+                    <span className="ci"><Icono de={ICONOS_OFRECE[o.icono] || HeartPulse} /></span>
+                    <h3>{o.titulo}</h3>
+                    <p>{o.texto}</p>
+                  </div>
                 ))}
-              </ol>
+              </div>
             </div>
-            <Card className="bg-[var(--contigo-lavender)]">
-              <p className="flex items-center gap-2 font-display text-lg font-extrabold text-edvanta-deep">
-                <Lock className="h-5 w-5 text-[var(--contigo-primary)]" aria-hidden="true" /> Nuestras promesas sobre tus datos
-              </p>
-              <ul className="mt-4 space-y-2">
-                {ALTO_COSTO.promesas.map((p) => (
-                  <li key={p} className="flex gap-2 text-sm leading-6 text-edvanta-deep">
-                    <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[var(--contigo-primary)]" aria-hidden="true" /> {p}
-                  </li>
-                ))}
-              </ul>
-            </Card>
-          </div>
-        </ContigoSection>
+          </section>
 
-        <ContigoSection id="registro" tone="mint">
-          <ContigoEyebrow>Registro</ContigoEyebrow>
-          <h2 className="mt-3 font-display text-2xl font-extrabold text-edvanta-deep sm:text-3xl">Únete a Contigo Alto Costo</h2>
-          <p className="mt-2 max-w-2xl text-[15px] leading-7 text-[var(--contigo-muted)]">
-            Gratis. Solo necesitas tu nombre, tu correo y aceptar el tratamiento de tus datos de contacto. Todo lo demás es opcional.
-          </p>
-          <div className="mt-8 max-w-3xl rounded-3xl bg-white p-5 shadow-sm sm:p-8">
-            <FormularioAltoCosto />
-          </div>
-        </ContigoSection>
+          <section className="s2">
+            <div className="wrap pc-par">
+              <div>
+                <div className="s2h"><h2>Cómo funciona</h2></div>
+                <Pasos items={ALTO_COSTO.pasos} />
+              </div>
+              <div className="pc-caja">
+                <span className="ci"><Icono de={Lock} /></span>
+                <h3>Nuestras promesas sobre tus datos</h3>
+                <ListaSi items={ALTO_COSTO.promesas} />
+              </div>
+            </div>
+          </section>
+        </Pg>
 
-        <ContigoSection id="medicamentos" tone="white">
-          <ContigoEyebrow>Entiende tu medicamento</ContigoEyebrow>
-          <h2 className="mt-3 font-display text-2xl font-extrabold text-edvanta-deep sm:text-3xl">Guías por enfermedad</h2>
-          <p className="mt-2 max-w-3xl text-[15px] leading-7 text-[var(--contigo-muted)]">
-            Síntomas, tratamiento, medicamentos y cómo acceder al tratamiento en Colombia, con una lista para tu próxima cita.
-          </p>
-          <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {ARTICULOS_CONDICIONES.map((g) => (
-              <li key={g.slug}>
-                <Link to={`/articulos/${g.slug}`} className="block h-full rounded-2xl border border-[var(--contigo-border)] p-4 hover:border-[var(--contigo-primary)]">
-                  <span className="block font-display font-extrabold text-edvanta-deep">{g.title.split(':')[0]}</span>
-                  <span className="mt-1 block text-sm text-[var(--contigo-muted)]">Síntomas, tratamiento y medicamentos</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <h2 className="mt-12 font-display text-2xl font-extrabold text-edvanta-deep sm:text-3xl">Fichas de medicamentos de alto costo</h2>
-          <p className="mt-2 max-w-3xl text-[15px] leading-7 text-[var(--contigo-muted)]">
-            Para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar, con la ficha técnica como fuente. Son {FICHAS.length} fichas del equipo editorial de Edvanta, revisadas por Karla Hernández, química farmacéutica.
-          </p>
-          <ul className="mt-6 flex flex-wrap gap-2">
-            {FICHAS.map((f) => (
-              <li key={f.slug}>
-                <Link to={`/articulos/${f.slug}`} className="inline-block rounded-full border border-[var(--contigo-border)] px-3 py-1.5 text-sm font-semibold text-edvanta-deep hover:border-[var(--contigo-primary)] hover:text-[var(--contigo-primary)]">
-                  {f.nombre}
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <Link to="/articulos/categoria/medicamentos-de-alto-costo" className="mt-6 inline-block font-bold text-[var(--contigo-primary)] hover:underline">
-            Ver todas las fichas
-          </Link>
-        </ContigoSection>
+        <SeccionFormulario
+          id="registro"
+          texto={(
+            <>
+              <div className="s2h">
+                <h2>Únete a Contigo Alto Costo</h2>
+                <p>Gratis. Solo necesitas tu nombre, tu correo y aceptar el tratamiento de tus datos de contacto. Todo lo demás es opcional.</p>
+              </div>
+              <Nota icono={ShieldCheck}>Cada uso de tus datos tiene su casilla y puedes cambiarla cuando quieras.</Nota>
+            </>
+          )}
+        >
+          <FormularioAltoCosto />
+        </SeccionFormulario>
 
-        <ContigoSection tone="white">
-          <ContigoEyebrow>Preguntas frecuentes</ContigoEyebrow>
-          <div className="mt-4 divide-y divide-[var(--contigo-border)]">
-            {ALTO_COSTO.preguntas.map((q) => (
-              <details key={q.p} className="py-4">
-                <summary className="cursor-pointer font-bold text-edvanta-deep">{q.p}</summary>
-                <p className="mt-2 text-[15px] leading-7 text-[var(--contigo-muted)]">{q.r}</p>
-              </details>
-            ))}
-          </div>
-          <p className="mt-8 text-sm leading-6 text-[var(--contigo-muted)]">
-            Edvanta educa y acompaña; no diagnostica, no prescribe y no cambia tratamientos. Ante una urgencia, acude a un servicio de salud.
-          </p>
-        </ContigoSection>
+        <Pg>
+          <Medicamentos />
+
+          <section className="s2 pl" id="preguntas">
+            <div className="wrap">
+              <div className="s2h"><h2>Preguntas frecuentes</h2></div>
+              <Preguntas items={ALTO_COSTO.preguntas.map((q) => ({ q: q.p, a: q.r }))} />
+              <Aviso icono={ShieldCheck}>Edvanta educa y acompaña; no diagnostica, no prescribe y no cambia tratamientos. Ante una urgencia, acude a un servicio de salud.</Aviso>
+              <div className="act">
+                <Boton href="#registro">Quiero registrarme</Boton>
+                <Boton to="/contigo/rutas" tono="s" icono={ArrowRight}>Ver las rutas de Contigo</Boton>
+              </div>
+            </div>
+          </section>
+        </Pg>
       </main>
       <SiteFooter />
     </div>

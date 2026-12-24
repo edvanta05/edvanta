@@ -6,6 +6,9 @@
    Lo único fuera es .pc-form: los formularios compartidos tienen
    sus propios estilos y no pueden vivir dentro de .pg.
    ============================================================ */
+/* El contenedor de las páginas de Contigo (antes en contigo.css, que ya
+   no se carga con todo el sitio) */
+.contigo-page{background:#fff;color:#14233f}
 .pg.pc [hidden]{display:none!important}
 :where(.pg.pc) picture{display:contents}
 :where(.pg.pc) .pc-fuera{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -105,14 +108,108 @@
 :where(.pg.pc) .dr2 .pc-temas li a{align-items:center;padding:18px 0;grid-template-columns:1fr auto}
 :where(.pg.pc) .dr2 .pc-temas .i{color:#27747b;width:20px;height:20px}
 
+/* Héroe sin foto: se pinta con el texto (páginas de estado y de formulario) */
+:where(.pg.pc) .pc-ht{background:linear-gradient(113deg,#f1effb,#fff 52%,#e4f5f4)}
+:where(.pg.pc) .pc-ht .wrap{padding:72px 0 80px}
+:where(.pg.pc) .pc-ht .tx{width:min(100%,800px)}
+:where(.pg.pc) .pc-ht.dos .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:6%;align-items:center}
+:where(.pg.pc) .pc-ht.dos .tx{width:auto}
+:where(.pg.pc) .pc-ht .pc-nota{margin-top:26px!important}
+:where(.pg.pc) .pc-nota.caja{background:#f1effa;border-radius:20px;padding:18px 22px;font-size:15.5px;color:#33455f}
+.pg.pc .pc-nota.caja strong{color:#152d60}
+.pg.pc .pc-nota.bien{background:#e2f3f2;color:#152d60}
+.pg.pc .pc-nota.mal{background:#fdeeee;color:#8a1c1c}
+.pg.pc .pc-nota.mal .i{color:#b42318}
+
+/* Caja blanca y dos columnas: texto a un lado, lista o caja al otro */
+:where(.pg.pc) .pc-caja{background:#fff;border:1px solid #dddeeb;border-radius:28px;padding:34px 36px;box-shadow:0 40px 80px -40px #152d6040}
+:where(.pg.pc) .pc-caja h2,:where(.pg.pc) .pc-caja h3{font-size:24px;line-height:1.2}
+:where(.pg.pc) .pc-caja .pc-si{margin-top:20px!important;gap:12px}
+:where(.pg.pc) .pc-caja .pc-si li{font-size:16px}
+:where(.pg.pc) .pc-caja .act{margin-top:26px}
+:where(.pg.pc) .pc-caja .pc-dl{margin-bottom:0}
+:where(.pg.pc) .pc-caja>.ci{margin-bottom:18px}
+:where(.pg.pc) .pc-par{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px 84px;align-items:start}
+:where(.pg.pc) .pc-par .s2h h2{font-size:clamp(29px,3vw,44px)}
+:where(.pg.pc) .pc-no{display:grid;gap:8px;margin-top:12px!important}
+:where(.pg.pc) .pc-no li{display:flex;gap:10px;font-size:15px;color:#44566e}
+:where(.pg.pc) .pc-no li:before{content:"";flex:none;width:6px;height:6px;margin-top:.62em;border-radius:50%;background:#8a93a8}
+:where(.pg.pc) .pc-pre{margin-top:26px!important;font-size:13.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4a5a73}
+
+/* Franja corta: texto y botón en una fila */
+:where(.pg.pc) .s2.pc-corta{padding:60px 0}
+:where(.pg.pc) .pc-fila{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:22px 40px}
+:where(.pg.pc) .pc-fila>div{max-width:46em}
+:where(.pg.pc) .pc-fila h2{font-size:clamp(24px,2.3vw,32px);line-height:1.18}
+:where(.pg.pc) .pc-fila p{margin-top:8px;font-size:16.5px}
+:where(.pg.pc) .pc-fila small,:where(.pg.pc) .pc-par .s2h>small{display:block;margin-bottom:8px;font-weight:600;color:#215f64}
+:where(.pg.pc) .pc-fila .pc-nota{margin-top:0!important;flex:1 1 520px}
+
+/* Pasos numerados */
+:where(.pg.pc) .pc-pasos{margin-top:44px!important}
+:where(.pg.pc) .pc-pasos li{display:grid;grid-template-columns:54px minmax(0,1fr);align-content:start;gap:22px;padding-bottom:30px;position:relative}
+:where(.pg.pc) .pc-pasos li:last-child{padding-bottom:0}
+:where(.pg.pc) .pc-pasos li:not(:last-child):before{content:"";position:absolute;left:26px;top:54px;bottom:0;width:2px;background:#b9cfd2}
+:where(.pg.pc) .pc-pasos b{font:700 19px/1 Manrope,sans-serif;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#152d60;color:#fff}
+:where(.pg.pc) .pc-pasos h3{font-size:21px;line-height:1.3;margin:13px 0 4px}
+:where(.pg.pc) .pc-pasos p{font-size:16.5px;max-width:38em}
+:where(.pg.pc) .pc-pasos.fila{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:32px 28px}
+:where(.pg.pc) .pc-pasos.fila li{grid-template-columns:minmax(0,1fr);gap:16px;padding:0}
+:where(.pg.pc) .pc-pasos.fila li:before{display:none}
+:where(.pg.pc) .pc-pasos.fila h3{font-size:18px;margin:0}
+
+/* Lo que ofrece un programa: ícono, título y texto */
+:where(.pg.pc) .pc-inc .ci{margin-bottom:18px}
+:where(.pg.pc) .pc-inc.cuatro{grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 44px}
+:where(.pg.pc) .pc-inc.dos{grid-template-columns:repeat(2,minmax(0,1fr))}
+:where(.pg.pc) .pc-inc>div>h3+p{margin-top:8px}
+
+/* Listas que llegan después: guardan su lugar mientras cargan */
+:where(.pg.pc) .pc-temas.pc-reserva[aria-busy="true"]{min-height:520px}
+:where(.pg.pc) .pc-chips.pc-reserva[aria-busy="true"]{min-height:540px}
+@media(max-width:760px){
+  :where(.pg.pc) .pc-temas.pc-reserva[aria-busy="true"]{min-height:1000px}
+  :where(.pg.pc) .pc-chips.pc-reserva[aria-busy="true"]{min-height:1300px}
+}
+
+/* Enlaces en píldora (fichas de medicamentos) */
+:where(.pg.pc) .pc-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px!important}
+:where(.pg.pc) .pc-chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #b3aed0;border-radius:30px;background:#fff;font-weight:600;font-size:15px;transition:background .2s,border-color .2s}
+:where(.pg.pc) .pc-chips a:hover{background:#c9ecee;border-color:#c9ecee;color:#152d60}
+
+/* Paneles de «Atención, herramientas y planes» del inicio: un .pg dentro
+   del panel del catálogo compartido */
+.pg.pc.pc-panel{background:none}
+:where(.pg.pc) .pc-intro{font-size:16.5px;max-width:46em}
+:where(.pg.pc.pc-panel) .pc-inc{margin-top:30px;gap:36px 48px}
+:where(.pg.pc) .pc-inc small{display:block;font-weight:600;color:#215f64;margin-bottom:6px}
+:where(.pg.pc) .pc-inc .act{margin-top:18px}
+:where(.pg.pc) .pc-precio{font:700 22px/1.25 Manrope,Inter,sans-serif;letter-spacing:-.03em;color:#152d60!important;margin-top:8px!important}
+:where(.pg.pc.pc-panel) .pc-pasos{margin-top:4px!important}
+:where(.pg.pc.pc-panel) .pc-faq{margin-top:0}
+:where(.pg.pc.pc-panel) .ed li>*{padding:20px 0}
+:where(.pg.pc.pc-panel) .ed h3{font-size:21px}
+:where(.pg.pc.pc-panel) .ed li p{font-size:16px}
+:where(.pg.pc.pc-panel) .pc-fila>.act{margin-top:0}
+
+/* Catálogo compartido del inicio (fuera de .pg): la medida y los títulos
+   del diseño, como en /instituciones */
+.pc-cat h2{font-family:Manrope,Inter,sans-serif;font-weight:700;letter-spacing:-.042em;color:#152d60}
+.pc-cat section button{min-height:44px;min-width:44px}
+.pc-cat section>div>div>[aria-expanded=true]{background:#152d60;border-color:#152d60}
+@media(min-width:1081px){.pc-cat .max-w-7xl{width:min(90%,1300px);max-width:none;padding-inline:0}}
+
 /* Formularios compartidos */
 .pc-form{background:linear-gradient(115deg,#e2f3f2,#f3f9f9 60%)}
 .pc-form.lila{background:linear-gradient(115deg,#efecf9,#f9f8fd 62%)}
 .pc-form>div{width:min(90%,1300px);margin:0 auto;padding:104px 0 112px;display:grid;grid-template-columns:1fr 1.1fr;gap:80px;align-items:start}
 .pc-form .pg{background:none}
+.pc-form .ed-btn--primary{background:#1f666c;border-color:#1f666c;border-radius:60px;box-shadow:none;min-height:54px;padding-inline:28px;font-weight:600}
+.pc-form .ed-btn--primary:hover:not(:disabled){background:#152d60;border-color:#152d60;box-shadow:none}
 .pc-form__caja{background:#fff;border:1px solid #dddeeb;border-radius:32px;padding:36px;box-shadow:0 40px 80px -40px #152d6057;min-width:0}
 
 @media(max-width:1080px){
+  :where(.pg.pc) .pc-inc.cuatro{grid-template-columns:repeat(2,minmax(0,1fr))}
   .pc-form>div{grid-template-columns:minmax(0,1fr);gap:40px;padding:72px 0 78px}
   :where(.pg.pc) .dr4.pc-cuatro .pc-lis{grid-template-columns:1fr 1fr}
   :where(.pg.pc) .pl2 .pc-franja{grid-template-columns:54px 1fr 1fr;gap:18px 24px}
@@ -120,10 +217,15 @@
   :where(.pg.pc) .pc-franja .bt{grid-column:2/4}
 }
 @media(max-width:900px){
+  :where(.pg.pc) .pc-ht .wrap{padding:34px 0 44px}
+  :where(.pg.pc) .pc-ht.dos .wrap,:where(.pg.pc) .pc-par{grid-template-columns:minmax(0,1fr);gap:30px}
+  :where(.pg.pc) .pc-caja{padding:24px 20px;border-radius:24px}
+  :where(.pg.pc) .s2.pc-corta{padding:40px 0}
   /* La foto de celular ya viene recortada en la persona */
   :where(.pg.pc) .ha .ph{height:auto;aspect-ratio:1.25;max-height:420px;object-position:center 20%}
 }
 @media(max-width:760px){
+  :where(.pg.pc) .pc-inc:is(.cuatro,.dos){grid-template-columns:minmax(0,1fr);gap:30px}
   .pc-form>div{padding:56px 0 60px}
   .pc-form__caja{padding:22px 18px;border-radius:24px}
   :where(.pg.pc) .bt{white-space:normal;line-height:1.25;text-align:left}

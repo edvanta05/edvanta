@@ -8,11 +8,12 @@
 
 import { useEffect } from 'react';
 import { useParams } from 'react-router-dom';
-import { ArrowRight, CalendarClock, CheckCircle2, Info, ShieldCheck } from 'lucide-react';
+import { Bell, CalendarClock, Clock, Info, ShieldCheck } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
-import { Breadcrumb, Btn, Card } from '../../components/edvanta/ui';
-import { ContigoEyebrow, ContigoSection, EstadoContigo } from '../../components/contigo/ContigoPieces';
+import {
+  Boton, HeroTexto, Icono, ListaSi, Migas, Nota, Pg, SeccionFormulario,
+} from '../../components/contigo/PacientesPg';
 import FormularioSolicitud from '../../components/formularios/FormularioSolicitud';
 import { servicioContigoPorSlug } from '../../data/edvanta/contigo';
 import { updatePageSeo } from '../../utils/seo';
@@ -38,90 +39,64 @@ export default function ContigoReservar() {
     <div className="contigo-page min-h-screen bg-white">
       <SiteHeader />
       <main>
-        <header className="border-b border-[var(--contigo-border)] bg-white">
-          <div className="mx-auto w-full max-w-[1200px] px-5 pb-10 pt-8 sm:px-6 lg:px-8 lg:pb-14 lg:pt-12">
-            <Breadcrumb
-              items={[
-                { label: 'Inicio', to: '/' },
-                { label: 'Edvanta Contigo', to: '/contigo' },
-                { label: 'Profesionales', to: '/contigo/profesionales' },
-                { label: servicio.nombre },
-              ]}
-              className="mb-8"
-            />
-            <div className="grid gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-start">
-              <div>
-                <EstadoContigo estado="en_preparacion" />
-                <h1 className="mt-4 font-display text-[2.1rem] font-extrabold leading-[1.1] tracking-[-0.035em] text-edvanta-blue sm:text-[2.65rem]">
-                  {servicio.nombre}
-                </h1>
-                <p className="mt-5 max-w-xl text-[17px] leading-8 text-[var(--contigo-muted)]">{servicio.descripcion}</p>
-                <div className="mt-6 flex items-start gap-2 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm leading-6 text-amber-900">
-                  <Info className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
-                  <span><strong>Reservas no habilitadas.</strong> No hay profesionales verificados ni agenda publicada. {servicio.precio} es un precio de ejemplo, no un cobro activo.</span>
-                </div>
-                <div className="mt-6 flex flex-wrap gap-3">
-                  <Btn href="#interes" size="lg" iconRight={ArrowRight} className="!bg-[var(--contigo-primary)] hover:!bg-[var(--contigo-primary-strong)]">
-                    Quiero recibir novedades
-                  </Btn>
-                  <Btn to="/contigo/planes" variant="secondary" size="lg">Ver planes</Btn>
-                </div>
+        <Pg>
+          <Migas
+            items={[
+              { label: 'Inicio', to: '/' },
+              { label: 'Edvanta Contigo', to: '/contigo' },
+              { label: 'Profesionales', to: '/contigo/profesionales' },
+              { label: servicio.nombre },
+            ]}
+          />
+          <HeroTexto
+            icono={Clock}
+            antetitulo="En preparación"
+            titulo={servicio.nombre}
+            lead={servicio.descripcion}
+            lado={(
+              <div className="pc-caja">
+                <span className="ci"><Icono de={CalendarClock} /></span>
+                <h2>Qué incluiría</h2>
+                <ListaSi items={servicio.incluye} />
+                <p className="pc-pre">No incluye</p>
+                <ul className="pc-no">
+                  {servicio.noIncluye.map((x) => <li key={x}>{x}</li>)}
+                </ul>
               </div>
-              <Card className="bg-[var(--contigo-mint)]">
-                <h2 className="flex items-center gap-2 font-display text-lg font-extrabold text-edvanta-deep">
-                  <CalendarClock className="h-5 w-5 text-[var(--contigo-primary)]" aria-hidden="true" />
-                  Qué incluiría
-                </h2>
-                <ul className="mt-4 space-y-2.5">
-                  {servicio.incluye.map((x) => (
-                    <li key={x} className="flex items-start gap-2.5 text-sm leading-6 text-edvanta-deep">
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[var(--contigo-primary)]" aria-hidden="true" />
-                      {x}
-                    </li>
-                  ))}
-                </ul>
-                <p className="mt-5 text-xs font-bold uppercase tracking-[.12em] text-[var(--contigo-muted)]">No incluye</p>
-                <ul className="mt-2 space-y-2">
-                  {servicio.noIncluye.map((x) => (
-                    <li key={x} className="flex items-start gap-2.5 text-xs leading-5 text-[var(--contigo-muted)]">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--contigo-muted)]" aria-hidden="true" />
-                      {x}
-                    </li>
-                  ))}
-                </ul>
-              </Card>
+            )}
+          >
+            <Nota icono={Info} caja>
+              <strong>Reservas no habilitadas.</strong> No hay profesionales verificados ni agenda publicada. {servicio.precio} es un precio de ejemplo, no un cobro activo.
+            </Nota>
+            <div className="act">
+              <Boton href="#interes" icono={Bell}>Quiero recibir novedades</Boton>
+              <Boton to="/contigo/planes" tono="s">Ver planes</Boton>
             </div>
-          </div>
-        </header>
+          </HeroTexto>
+        </Pg>
 
-        <ContigoSection id="interes" tone="sage">
-          <div className="grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:items-start">
-            <div>
-              <ContigoEyebrow>Lista de interés</ContigoEyebrow>
-              <h2 className="mt-3 font-display text-3xl font-extrabold tracking-[-0.025em] text-edvanta-deep sm:text-4xl">
-                Avísame cuando haya agenda
-              </h2>
-              <p className="mt-4 text-base leading-7 text-[var(--contigo-muted)]">
-                Déjanos tu correo si quieres conocer cuándo se habilite el acompañamiento. No reserva un cupo ni genera un cobro.
-              </p>
-              <p className="mt-5 flex items-start gap-2 text-xs leading-5 text-[var(--contigo-muted)]">
-                <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[var(--contigo-primary)]" aria-hidden="true" />
-                No escribas diagnósticos, medicamentos ni resultados en este formulario público.
-              </p>
-            </div>
-            <Card className="bg-white">
-              <FormularioSolicitud
-                tipo="interes"
-                referencia={servicio.slug}
-                roles={['paciente', 'cuidador', 'otro']}
-                pacientes
-                boton="Quiero recibir novedades"
-                exito="Te escribiremos cuando la agenda esté habilitada. No se reservó ningún cupo."
-                resumenWa={`Me interesa ${servicio.nombre} de Edvanta Contigo.`}
-              />
-            </Card>
-          </div>
-        </ContigoSection>
+        <SeccionFormulario
+          id="interes"
+          texto={(
+            <>
+              <div className="s2h">
+                <h2>Avísame cuando haya agenda</h2>
+                <p>Déjanos tu correo si quieres conocer cuándo se habilite el acompañamiento. No reserva un cupo ni genera un cobro.</p>
+              </div>
+              <Nota icono={ShieldCheck}>No escribas diagnósticos, medicamentos ni resultados en este formulario público.</Nota>
+            </>
+          )}
+        >
+          <FormularioSolicitud
+            tipo="interes"
+            referencia={servicio.slug}
+            roles={['paciente', 'cuidador', 'otro']}
+            pacientes
+            boton="Quiero recibir novedades"
+            exito="Te escribiremos cuando la agenda esté habilitada. No se reservó ningún cupo."
+            resumenWa={`Me interesa ${servicio.nombre} de Edvanta Contigo.`}
+          />
+        </SeccionFormulario>
       </main>
       <SiteFooter />
     </div>

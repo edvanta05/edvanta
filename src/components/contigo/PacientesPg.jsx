@@ -13,7 +13,7 @@
 
 import { Link } from 'react-router-dom';
 import {
-  ArrowDown, ArrowRight, CalendarHeart, Check, ChevronDown, ChevronRight, NotebookPen, Pill, Search, TestTube,
+  ArrowDown, ArrowRight, CalendarHeart, Check, ChevronDown, ChevronRight, Info, NotebookPen, Pill, Search, TestTube,
 } from 'lucide-react';
 import '../../styles/edvanta-sitio.css';
 import '../../styles/edvanta-pacientes.css';
@@ -138,6 +138,77 @@ export function HeroFoto({ tono = 'l', estrecho = false, foto, alt, flotante, ch
   );
 }
 
+/**
+ * Héroe sin foto, para las páginas de estado, de formulario y de datos.
+ * Se pinta con el texto, sin esperar una imagen. `lado`: una caja a la
+ * derecha (sin campos: los formularios van en SeccionFormulario).
+ */
+export function HeroTexto({ icono, antetitulo, titulo, lead, lado, children }) {
+  return (
+    <section className={`pc-ht${lado ? ' dos' : ''}`} data-sin-revelado>
+      <div className="wrap">
+        <div className="tx">
+          {antetitulo && <Antetitulo icono={icono}>{antetitulo}</Antetitulo>}
+          <h1 className="h1 sm">{titulo}</h1>
+          {lead && <p className="ld">{lead}</p>}
+          {children}
+        </div>
+        {lado}
+      </div>
+    </section>
+  );
+}
+
+/**
+ * Una nota con ícono. `caja`: con fondo, para lo que no hay que pasar por
+ * alto. `tono`: «bien» o «mal» para el resultado de una acción. Los demás
+ * atributos (role) pasan al párrafo.
+ */
+export function Nota({ icono = Info, caja = false, tono = '', children, ...resto }) {
+  return (
+    <p className={`pc-nota${caja ? ' caja' : ''}${tono ? ` ${tono}` : ''}`} {...resto}>
+      <Icono de={icono} />
+      <span>{children}</span>
+    </p>
+  );
+}
+
+/** Pasos numerados: [{ titulo, texto }] o textos sueltos. `fila`: en columnas. */
+export function Pasos({ items, fila = false }) {
+  return (
+    <ol className={`pc-pasos${fila ? ' fila' : ''}`}>
+      {items.map((p, i) => {
+        const { titulo, texto } = typeof p === 'string' ? { titulo: p } : p;
+        return (
+          <li key={titulo}>
+            <b aria-hidden="true">{i + 1}</b>
+            <div>
+              <h3>{titulo}</h3>
+              {texto && <p>{texto}</p>}
+            </div>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+/** Lo que todavía no existe: lo dice, sin datos de ejemplo. */
+export function EnPreparacion({ icono, titulo, children, acciones }) {
+  return (
+    <section className="s2 pl">
+      <div className="wrap">
+        <span className="ci"><Icono de={icono} /></span>
+        <div className="s2h pc-cta">
+          <h2>{titulo}</h2>
+          <p>{children}</p>
+        </div>
+        {acciones && <div className="act">{acciones}</div>}
+      </div>
+    </section>
+  );
+}
+
 /** La foto de los héroes de dos columnas (caja redondeada o arco). */
 export function FotoHero({ foto, alt, ancho, alto }) {
   return (
@@ -210,7 +281,7 @@ const NOMBRE_ACCION = 'Avísame cuando abra';
  * Las rutas por condición. La abierta va destacada; las demás llevan a
  * su lista de interés, que ya existe en /contigo/:ruta/interes.
  */
-export function RutasPorCondicion({ id, titulo, texto, conAbierta = true }) {
+export function RutasPorCondicion({ id, titulo, texto, conAbierta = true, enlace = true }) {
   const abierta = CONTIGO_RUTAS.find((r) => r.estado === 'disponible');
   const futuras = CONTIGO_RUTAS.filter((r) => r.estado !== 'disponible');
   return (
@@ -221,7 +292,7 @@ export function RutasPorCondicion({ id, titulo, texto, conAbierta = true }) {
             <h2>{titulo}</h2>
             {texto && <p>{texto}</p>}
           </div>
-          <Link to="/contigo/rutas" className="lk">Ver las rutas <Icono de={ArrowRight} /></Link>
+          {enlace && <Link to="/contigo/rutas" className="lk">Ver las rutas <Icono de={ArrowRight} /></Link>}
         </div>
         {conAbierta && abierta && (
           <Link to={abierta.to} className="rt1">
