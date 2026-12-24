@@ -4,6 +4,7 @@
  */
 import { useEffect, useId, useRef, useState } from 'react';
 import { AlertTriangle, Check, UserRound } from 'lucide-react';
+import { fileUrl } from '../api';
 
 /** Áreas del muro y de las salas (las mismas que acepta el servidor). */
 export const AREAS = [
@@ -25,10 +26,15 @@ export const carreraDe = (clave) => CARRERAS.find(([c]) => c === clave) || null;
 export const cx = (...partes) => partes.filter(Boolean).join(' ') || undefined;
 
 /** Círculo de una persona: sus iniciales, o un ícono si no se sabe quién es. */
-export function Avatar({ iniciales, tam = 48 }) {
+export function Avatar({ iniciales, foto = null, tam = 48, disponible = false }) {
+  // Si la foto deja de estar disponible (perfil oculto, foto cambiada), vuelven las iniciales.
+  const [fallo, setFallo] = useState(null);
+  const conFoto = foto && fallo !== foto;
   return (
-    <span className="yo" style={{ width: tam, height: tam, fontSize: Math.round(tam * 0.34) }} aria-hidden="true">
-      {iniciales ? <b className="ini">{iniciales}</b> : <UserRound className="i" />}
+    <span className={cx('yo', conFoto && 'yo-f', disponible && 'yo-d')} style={{ width: tam, height: tam, fontSize: Math.round(tam * 0.34) }} aria-hidden="true">
+      {conFoto
+        ? <img src={fileUrl(foto)} alt="" width={tam} height={tam} loading="lazy" decoding="async" onError={() => setFallo(foto)} />
+        : iniciales ? <b className="ini">{iniciales}</b> : <UserRound className="i" />}
     </span>
   );
 }

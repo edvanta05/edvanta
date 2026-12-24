@@ -16,10 +16,10 @@ export default function BrasilLayout({ children }) {
     <div className="min-h-screen bg-white">
       <header className="prb-cab">
         <div className="prb-cab__in">
-          <Link to="/br" className="prb-marca" aria-label="Edvanta Brasil, início">
-            <img src="/img/logo-edvanta.png" alt="" width="931" height="512" />
-            <span>Brasil</span>
-          </Link>
+          <span className="prb-marca">
+            <Link to="/" aria-label="Edvanta, ir para a página inicial"><img src="/img/logo-edvanta.png" alt="" width="931" height="512" /></Link>
+            <Link to="/br" className="prb-marca__pais" aria-label="Edvanta Brasil, início">Brasil</Link>
+          </span>
           <nav aria-label="Edvanta Brasil">
             {BRASIL_NAV.map((item) => <Link key={item.to} to={item.to} aria-current={atual(item.to)}>{item.label}</Link>)}
           </nav>
@@ -30,10 +30,10 @@ export default function BrasilLayout({ children }) {
       <footer className="prb-pie">
         <div>
           <div>
-            <Link to="/br" className="prb-marca" aria-label="Edvanta Brasil, início">
-              <img src="/img/logo-edvanta.png" alt="" width="931" height="512" loading="lazy" />
-              <span>Brasil</span>
-            </Link>
+            <span className="prb-marca">
+              <Link to="/" aria-label="Edvanta, ir para a página inicial"><img src="/img/logo-edvanta.png" alt="" width="931" height="512" loading="lazy" /></Link>
+              <Link to="/br" className="prb-marca__pais" aria-label="Edvanta Brasil, início">Brasil</Link>
+            </span>
             <p>Educação farmacêutica em português para profissionais, estudantes, pacientes e instituições. Conteúdo educacional; não substitui avaliação clínica ou orientação regulatória oficial.</p>
           </div>
           <ul>

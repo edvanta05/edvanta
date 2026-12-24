@@ -121,7 +121,7 @@ function MenuDePersona() {
   return (
     <div className="nt per" ref={ref}>
       <button type="button" className="me" aria-expanded={abierto} aria-label={`Menú de ${user.firstName}`} onClick={() => setAbierto((v) => !v)}>
-        <Avatar iniciales={inicialesDe(user)} tam={46} />
+        <Avatar iniciales={inicialesDe(user)} foto={user.fotoId} tam={46} />
         <span><b>{user.firstName}</b><small>Ver mi perfil</small></span>
       </button>
       {abierto && (
@@ -166,7 +166,7 @@ export default function MarcoAula({ children }) {
       <a className="saltar" href="#contenido-aula">Ir al contenido</a>
       <div className="ap">
         <aside className="sd">
-          <Link className="logo" to={inicio} aria-label="Edvanta, mi aula"><img src="/img/logo-edvanta.png" width="124" height="68" alt="Edvanta" /></Link>
+          <Link className="logo" to="/" aria-label="Edvanta, ir al inicio"><img src="/img/logo-edvanta.png" width="124" height="68" alt="Edvanta" /></Link>
           <nav className="nv" aria-label="Aula">{enlaces(MENU)}</nav>
           <nav className="n2" aria-label="Aprender">
             <b>Aprender</b>
@@ -178,7 +178,7 @@ export default function MarcoAula({ children }) {
         </aside>
         <div className="mn">
           <header className="tb">
-            <Link className="logo lm" to={inicio} aria-label="Edvanta, mi aula"><img src="/img/logo-edvanta.png" width="84" height="46" alt="Edvanta" /></Link>
+            <Link className="logo lm" to="/" aria-label="Edvanta, ir al inicio"><img src="/img/logo-edvanta.png" width="84" height="46" alt="Edvanta" /></Link>
             <GlobalSearch />
             <Avisos />
             <MenuDePersona />

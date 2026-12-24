@@ -216,9 +216,15 @@
 .pa .rs-muro .cl>.btn{justify-self:center}
 
 .pa .rs-yo{align-items:stretch}
-.pa .rs-yoh{display:flex;gap:12px;align-items:center}
+/* Como la tarjeta de la izquierda de una red profesional: portada arriba y la foto encima. */
+.pa .rs-yoc{height:64px;margin:-24px -24px 0;border-radius:22px 22px 0 0;overflow:hidden;background:#d3ecec}
+.pa .rs-yoc img{width:100%;height:100%;object-fit:cover;display:block}
+.pa .rs-yoc.v{background:linear-gradient(112deg,#dcd7f0,#d3ecec)}
+.pa .rs-yoh{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;color:#152d60;text-decoration:none}
+.pa .rs-yoh .yo{margin-top:-36px;border:3px solid #fff;box-sizing:content-box}
 .pa .rs-yoh>div{min-width:0;line-height:1.35}
 .pa .rs-yoh b{display:block;font-size:17px}
+.pa .rs-yoh:hover b{text-decoration:underline}
 .pa .rs-yoh small{display:block;color:#55667c;font-size:14px}
 .pa .rs-yod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;margin:16px 0 14px;padding:12px 0;border-block:1px solid #e6e8f1}
 .pa .rs-yod dt{font-size:12.5px;color:#55667c}

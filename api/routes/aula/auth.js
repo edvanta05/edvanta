@@ -5,6 +5,7 @@ import {
 import { usuarioDeSupabase } from '../../lib/aula/supabase.js';
 import { accessLink, inviteEmail, resetEmail } from '../../lib/aula/emails.js';
 import { badRequest, email as emailField, route, tooMany } from '../../lib/aula/http.js';
+import { one } from '../../lib/aula/db.js';
 import { clearedSessionCookie, createRateLimiter, sessionCookie } from '../../lib/aula/security.js';
 import { requireUser } from './middleware.js';
 
@@ -24,9 +25,13 @@ export function authRouter({ mailer, siteUrl, secureCookies, adminEmailHashes = 
     return value;
   };
 
-  router.get('/me', (req, res) => {
-    res.json({ user: req.aula.user });
-  });
+  router.get('/me', route(async (req, res) => {
+    const { db, user } = req.aula;
+    if (!user) return res.json({ user: null });
+    // La foto de perfil acompaña a la sesión: la usan el encabezado y el muro.
+    const p = await one(db, 'SELECT foto_id FROM aula_perfiles WHERE user_id = $1', [user.id]);
+    return res.json({ user: { ...user, fotoId: p?.foto_id ?? null } });
+  }));
 
   router.post('/login', route(async (req, res) => {
     const { db, ip, now } = req.aula;

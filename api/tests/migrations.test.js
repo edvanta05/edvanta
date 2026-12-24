@@ -37,6 +37,27 @@ describe('migraciones', () => {
   beforeAll(async () => { base = await baseMigrada(); }, 240_000);
   afterAll(async () => { await base?.db.close(); });
 
+  it('la 273 corrige el enlace de cinco clases y aprueba la versión nueva de cada curso', async () => {
+    const con = async (slug) => (await base.db.query(
+      `SELECT DISTINCT l.course_id, l.id FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
+        WHERE b.deleted_at IS NULL AND b.data::text LIKE $1`, [`%"/articulos/${slug}"%`])).rows;
+    expect(await con('manejo-de-desviaciones')).toEqual([]);
+    expect((await con('gestionar-no-conformidad')).length).toBeGreaterThanOrEqual(5);
+    // Con los cursos publicados: se devuelve el enlace viejo a una clase y se vuelve a correr.
+    const sql273 = cleanMigrationSql(readFileSync(path.join(dir, '273_enlace_a_articulo_inexistente.sql'), 'utf8'));
+    await base.db.exec('BEGIN');
+    try {
+      const [{ course_id: curso, id: clase }] = await con('gestionar-no-conformidad');
+      const { rows: [v] } = await base.db.query('SELECT current_version_id FROM aula_courses WHERE id = $1', [curso]);
+      await base.db.query(`UPDATE aula_lesson_blocks SET data = replace(data::text, 'gestionar-no-conformidad', 'manejo-de-desviaciones')::jsonb WHERE lesson_id = $1`, [clase]);
+      const filas = async () => (await base.db.query(`SELECT count(*)::int n FROM aula_republicaciones_aprobadas WHERE course_id = $1 AND nota LIKE '%273_%'`, [curso])).rows[0].n;
+      const antes = await filas();
+      await base.db.exec(sql273);
+      expect(await con('manejo-de-desviaciones')).toEqual([]);
+      expect(await filas()).toBe(antes + (v.current_version_id ? 1 : 0));
+    } finally { await base.db.exec('ROLLBACK'); }
+  });
+
   it('quita el BOM que dejan algunos editores de Windows', () => {
     expect(cleanMigrationSql('﻿-- hola\nSELECT 1;')).toBe('-- hola\nSELECT 1;');
     expect(cleanMigrationSql('SELECT 1;')).toBe('SELECT 1;');

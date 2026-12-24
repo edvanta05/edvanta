@@ -13,14 +13,17 @@ const Page = () => (
   </Suspense>
 );
 
+/** El logo va al inicio de Edvanta; «Aula», al inicio de este espacio. */
 function Logo({ to }) {
   return (
-    <Link to={to} className="flex shrink-0 items-center gap-2.5" aria-label="Aula Edvanta, ir al inicio">
-      <img src="/img/logo-edvanta.png" alt="Edvanta" width="931" height="512" className="h-10 w-auto" />
-      <span className="hidden border-l border-[var(--aula-border)] pl-2.5 font-[family-name:var(--aula-font-display)] text-sm font-bold text-[var(--aula-secondary)] sm:inline">
+    <span className="flex shrink-0 items-center gap-2.5">
+      <Link to="/" aria-label="Edvanta, ir al inicio">
+        <img src="/img/logo-edvanta.png" alt="Edvanta" width="931" height="512" className="h-10 w-auto" />
+      </Link>
+      <Link to={to} className="hidden border-l border-[var(--aula-border)] pl-2.5 font-[family-name:var(--aula-font-display)] text-sm font-bold text-[var(--aula-secondary)] sm:inline" aria-label="Aula, ir al inicio del aula">
         Aula
-      </span>
-    </Link>
+      </Link>
+    </span>
   );
 }
 

@@ -71,8 +71,6 @@ function Curso({ curso, oculto }) {
 export default function AtenFarmaClinic() {
   const [todos, setTodos] = useState(false);
 
-  useEffect(() => { window.scrollTo(0, 0); }, []);
-
   useEffect(() => {
     return updatePageSeo({
       title: 'AtenFarmaClinic | Herramientas de farmacia clínica y atención farmacéutica',

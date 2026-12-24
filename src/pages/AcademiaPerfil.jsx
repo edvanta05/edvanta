@@ -22,7 +22,6 @@ export default function AcademiaPerfil() {
   const [loginOpen, setLoginOpen] = useState(false);
 
   useEffect(() => {
-    window.scrollTo(0, 0);
     updatePageSeo({
       title: 'Mi perfil | Academia Feliz Sin Tiroides',
       description: 'Perfil privado de aprendizaje en la Academia Feliz Sin Tiroides.',

@@ -172,7 +172,7 @@ function EnElMuro() {
         {({ items }) => (items.length ? (
           <ul className="mm">
             {items.slice(0, 2).map((p) => (
-              <li key={p.id}><Avatar iniciales={p.autor.iniciales} tam={44} />
+              <li key={p.id}><Avatar iniciales={p.autor.iniciales} foto={p.autor.foto} tam={44} />
                 <Link to={`/aula/muro?p=${p.id}`}><b>{p.autor.nombre}</b><span className="dos">{p.cuerpo}</span></Link>
               </li>
             ))}

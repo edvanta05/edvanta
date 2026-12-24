@@ -38,8 +38,6 @@ export default function RetoDetalle() {
   const [loginOpen, setLoginOpen] = useState(false);
   const [error, setError] = useState('');
 
-  useEffect(() => { window.scrollTo(0, 0); }, [slug]);
-
   const load = useCallback(() => {
     let cancelled = false;
     setLoading(true);

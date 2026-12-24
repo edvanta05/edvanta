@@ -1,5 +1,5 @@
 -- ============================================================
---  272_aula_actividades_en_grupo.sql — Las actividades, con compañeros
+--  276_aula_actividades_en_grupo.sql — Las actividades, con compañeros
 --
 --  Hasta aquí una actividad era un trámite entre el estudiante y su
 --  docente. Esta migración agrega lo que pasa entre compañeros:

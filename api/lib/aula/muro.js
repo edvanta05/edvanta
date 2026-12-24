@@ -567,14 +567,50 @@ const ORIGENES = ['para-ti', 'siguiendo', 'recientes', 'perfil', 'enlace'];
 // Volver a ver la misma publicación cuenta como otra impresión solo si pasó este tiempo.
 const NUEVA_IMPRESION_MIN = 30;
 
+// Lo que se suma de tiempo en pantalla en un lote, y en total por persona.
+const LECTURA_LOTE_MS = 120_000;
+const LECTURA_TOTAL_MS = 600_000;
+
+/** [{ id, ms }] → Map id → ms, con topes; lo que no es un número se ignora. */
+function lecturasDe(lista) {
+  const salida = new Map();
+  if (!Array.isArray(lista)) return salida;
+  for (const l of lista.slice(0, 40)) {
+    const id = Number(l?.id);
+    const ms = Math.round(Number(l?.ms));
+    if (!Number.isSafeInteger(id) || id <= 0 || !Number.isFinite(ms) || ms <= 0) continue;
+    salida.set(id, Math.min(LECTURA_LOTE_MS, (salida.get(id) || 0) + ms));
+  }
+  return salida;
+}
+
 /**
- * Lo que apareció en la pantalla de alguien. La pantalla lo manda en
- * lotes; lo propio no cuenta. Devuelve cuántas se anotaron.
+ * Lo que apareció en la pantalla de alguien, y cuánto tiempo estuvo a la
+ * vista (`lecturas`). La pantalla lo manda en lotes; lo propio no cuenta.
+ * El tiempo solo se suma a lo que ya contó como vista. Devuelve cuántas
+ * se anotaron.
  */
 export async function anotarVistas(db, user, datos = {}, now = new Date()) {
   const ids = Array.isArray(datos.ids) ? [...new Set(datos.ids.map(Number).filter((n) => Number.isSafeInteger(n) && n > 0))].slice(0, 40) : [];
-  if (!ids.length) return { anotadas: 0 };
-  const origen = datos.origen && ORIGENES.includes(datos.origen) ? datos.origen : null;
+  const lecturas = lecturasDe(datos.lecturas);
+  if (!ids.length && !lecturas.size) return { anotadas: 0, lecturas: 0 };
+  const anotadas = ids.length ? await anotarImpresiones(db, user, ids, datos.origen, now) : 0;
+  let leidas = 0;
+  if (lecturas.size) {
+    const r = await db.query(
+      `UPDATE aula_muro_vistas v SET lectura_ms = LEAST(${LECTURA_TOTAL_MS}, v.lectura_ms + l.ms)
+         FROM unnest($1::bigint[], $2::int[]) AS l(id, ms)
+        WHERE v.muro_id = l.id AND v.user_id = $3
+       RETURNING v.muro_id`,
+      [[...lecturas.keys()], [...lecturas.values()], user.id],
+    );
+    leidas = r.rows.length;
+  }
+  return { anotadas, lecturas: leidas };
+}
+
+async function anotarImpresiones(db, user, ids, origenPedido, now) {
+  const origen = origenPedido && ORIGENES.includes(origenPedido) ? origenPedido : null;
   // `previa` ve la tabla como estaba antes del INSERT: así se sabe qué
   // filas sumaron una impresión (nueva o repetida tras media hora).
   const filas = await many(
@@ -611,7 +647,7 @@ export async function anotarVistas(db, user, datos = {}, now = new Date()) {
       });
     }
   }
-  return { anotadas: filas.length };
+  return filas.length;
 }
 
 /** Abrir una foto, el PDF o «ver más»: señal de interés para el orden y las estadísticas. */

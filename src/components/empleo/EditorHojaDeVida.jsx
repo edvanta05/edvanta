@@ -364,8 +364,10 @@ export default function EditorHojaDeVida({ disenoInicial = '' }) {
   const barra = (
     <header className="sticky top-0 z-40 border-b border-edvanta-border bg-white/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-[1440px] items-center gap-3 px-4 sm:px-6">
-        <Link to="/hoja-de-vida" className="inline-flex items-center gap-2 rounded-lg py-2 pr-2 text-sm font-bold text-edvanta-deep transition hover:text-edvanta-blue">
+        <Link to="/hoja-de-vida" aria-label="Volver a hoja de vida" className="inline-flex h-11 w-11 items-center justify-center rounded-lg text-edvanta-deep transition hover:text-edvanta-blue">
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+        </Link>
+        <Link to="/" aria-label="Edvanta, ir al inicio">
           <img src="/img/logo-edvanta.png" alt="Edvanta" width="931" height="512" className="h-8 w-auto" />
         </Link>
         <span className="hidden h-6 w-px bg-edvanta-border sm:block" aria-hidden="true" />

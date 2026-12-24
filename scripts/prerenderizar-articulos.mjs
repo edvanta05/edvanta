@@ -30,6 +30,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
 import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
+import { medidasDeImagen } from './lib/medidas-de-imagen.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dist = path.join(raiz, 'dist');
@@ -105,7 +106,15 @@ function markdownAHtml(md) {
     table: ({ children }) => React.createElement('div', { className: 'ed-table' }, React.createElement('table', null, children)),
     // Las del cuerpo, diferidas: la imagen principal (LCP) se descarga sola
     // primero (Core Web Vitals, Search Console 11-dic-2026).
-    img: ({ src, alt }) => React.createElement('img', { src, alt: alt || '', loading: 'lazy', decoding: 'async' }),
+    // Con su ancho y alto (de la cabecera del archivo): sin ellos la página
+    // salta al cargar la imagen (CLS), 24-dic-2026.
+    img: ({ src, alt }) => {
+      const medidas = medidasDeImagen(src);
+      return React.createElement('img', {
+        src, alt: alt || '', loading: 'lazy', decoding: 'async',
+        ...(medidas ? { width: medidas.ancho, height: medidas.alto } : {}),
+      });
+    },
     // Los mismos atributos que pone la página: los de afiliado, patrocinados.
     a: ({ href = '', children }) => (href.startsWith('/') || href.startsWith('#')
       ? React.createElement('a', { href }, children)

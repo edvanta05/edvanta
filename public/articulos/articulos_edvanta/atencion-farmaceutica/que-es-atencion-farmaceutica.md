@@ -37,14 +37,14 @@ La atención farmacéutica es una práctica asistencial centrada en la persona q
 
 ## Tabla de contenido
 
-1. [Definición](#qué-es-la-atención-farmacéutica)
-2. [Qué no es](#qué-no-es-atención-farmacéutica)
-3. [Principios](#principios-de-la-práctica)
-4. [Proceso asistencial](#proceso-de-atención-farmacéutica)
-5. [Aplicación por escenarios](#cómo-se-aplica-en-distintos-escenarios)
-6. [Documentación](#qué-debe-documentarse)
-7. [Indicadores](#cómo-evaluar-la-calidad-del-servicio)
-8. [Caso clínico](#ejemplo-clínico-aplicado)
+1. [Definición](#que-es-la-atencion-farmaceutica)
+2. [Qué no es](#que-no-es-atencion-farmaceutica)
+3. [Principios](#principios-de-la-practica)
+4. [Proceso asistencial](#proceso-de-atencion-farmaceutica)
+5. [Aplicación por escenarios](#como-se-aplica-en-distintos-escenarios)
+6. [Documentación](#que-debe-documentarse)
+7. [Indicadores](#como-evaluar-la-calidad-del-servicio)
+8. [Caso clínico](#ejemplo-clinico-aplicado)
 9. [Preguntas frecuentes](#preguntas-frecuentes)
 
 ## Qué es la atención farmacéutica
@@ -366,7 +366,7 @@ Utiliza esta secuencia en cada revisión:
 8. Fecha y criterio de seguimiento.
 9. Resultado documentado.
 
-**CTA:** [Descarga y utiliza la lista de evaluación incluida en este artículo](#herramienta-de-aplicación) como punto de partida para diseñar un formato institucional de revisión farmacoterapéutica.
+**CTA:** [Descarga y utiliza la lista de evaluación incluida en este artículo](#herramienta-de-aplicacion) como punto de partida para diseñar un formato institucional de revisión farmacoterapéutica.
 
 ## Artículos relacionados
 

@@ -136,7 +136,7 @@ function Conversacion({ salaId, alAportar }) {
             <>
               {hayMas && <button type="button" className="lkb centro" disabled={ocupado} onClick={anteriores}>Ver mensajes anteriores</button>}
               {items.map((m) => (
-                <div key={m.id} className={cx('m1', m.autor.yo && 'yo1')}><Avatar iniciales={m.autor.iniciales} tam={42} />
+                <div key={m.id} className={cx('m1', m.autor.yo && 'yo1')}><Avatar iniciales={m.autor.iniciales} foto={m.autor.foto} tam={42} />
                   <div><small><b>{m.autor.yo ? 'Tú' : m.autor.nombre}</b>{haceCuanto(m.creadoEl)}{' · '}
                     {m.autor.yo || user.role === 'admin' ? <button type="button" onClick={() => borrar(m)}>Borrar</button> : <button type="button" onClick={() => setReporte(`${base}/${m.id}/reporte`)}>Reportar</button>}</small>
                     {m.pregunta ? <Pregunta mensaje={m} alResponder={responder} /> : <p><ConEnlaces texto={m.cuerpo} /></p>}
@@ -298,7 +298,7 @@ export default function Sala() {
                 <Meta sala={s} recargar={sala.reload} />
                 <Archivos sala={s} recargar={sala.reload} />
                 <section className="cd"><h2>Integrantes</h2>
-                  <ul className="mm gente">{s.miembros.map((m, i) => <li key={m.id || i}><Avatar iniciales={m.iniciales} tam={40} /><span><b>{m.yo ? 'Tú' : m.id ? <Link to={`/aula/perfil/${m.id}?origen=sala`}>{m.nombre}</Link> : m.nombre}</b>{(m.anfitrion || m.detalle) && <small>{m.anfitrion ? 'Abrió la sala' : m.detalle}</small>}</span></li>)}</ul>
+                  <ul className="mm gente">{s.miembros.map((m, i) => <li key={m.id || i}><Avatar iniciales={m.iniciales} foto={m.foto} tam={40} /><span><b>{m.yo ? 'Tú' : m.id ? <Link to={`/aula/perfil/${m.id}?origen=sala`}>{m.nombre}</Link> : m.nombre}</b>{(m.anfitrion || m.detalle) && <small>{m.anfitrion ? 'Abrió la sala' : m.detalle}</small>}</span></li>)}</ul>
                 </section>
               </aside>
             </div>

@@ -185,7 +185,7 @@ export default function Compositor({ alPublicar, areaInicial = '', idea = '', ab
     return (
       <section className="cd rs-comp cerrado" aria-label="Crear una publicación">
         <div className="rs-fila">
-          <Avatar iniciales={inicialesDe(user)} tam={48} />
+          <Avatar iniciales={inicialesDe(user)} foto={user.fotoId} tam={48} />
           <button type="button" className="rs-abrir" onClick={() => abrir(null)}>¿Qué quieres compartir, {user?.firstName}?</button>
         </div>
         <div className="rs-rapidas">
@@ -211,7 +211,7 @@ export default function Compositor({ alPublicar, areaInicial = '', idea = '', ab
         ))}
       </div>
       <div className="rs-fila">
-        <Avatar iniciales={inicialesDe(user)} tam={48} />
+        <Avatar iniciales={inicialesDe(user)} foto={user.fotoId} tam={48} />
         <div className={cx('rs-texto', fondoActivo && `fondo ${fondoActivo}`)}>
           <textarea
             ref={caja} rows={fondoActivo ? 3 : 4} aria-label="Escribe tu publicación" placeholder={placeholder}

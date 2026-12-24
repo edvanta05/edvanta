@@ -404,18 +404,35 @@ function destinoDe(a) {
 const ALT_DEL_ARTICULO = /^(Monografía de|Formación profesional:|Imagen editorial sobre|Ficha para|Cursos de|Comunidad de pacientes:|Guía para pacientes:|Recursos de Edvanta:|Guía de estudio)/;
 
 /**
+ * Lo que se ve en las imágenes propias de Feliz Sin Tiroides, que sus artículos
+ * conservan como cabecera (24-dic-2026). 70 de esos artículos traían un alt de
+ * otra foto que nunca se hizo («Botella de vinagre de manzana…», «Dos cajas de
+ * levotiroxina…») o atribuían a Karla la foto de otra persona. El alt tiene que
+ * describir la imagen que se ve: lo leen Google Imágenes y los lectores de pantalla.
+ */
+export const ALT_DE_IMAGEN_PROPIA = {
+  '/img/feliz-sin-tiroides-hero-v2.webp': 'Mujer anota en su agenda junto a un pastillero semanal, un vaso de agua y un desayuno con fruta',
+  '/img/port-hipotiroidismo.jpg': 'Portada de la guía «Aprende a comer en hipotiroidismo», de Karla Hernández, química farmacéutica',
+  '/img/port-nutricional.jpg': 'Portada de la guía nutricional antiinflamatoria de Feliz Sin Tiroides, de Karla Hernández, química farmacéutica',
+  '/img/port-vivirsintiroides.jpg': 'Portada de la «Guía completa para vivir sin tiroides», volumen 1, de Karla Hernández, química farmacéutica',
+};
+
+const conservaAltDe = (a) => a.imageAlt && (ALT_DEL_ARTICULO.test(a.imageAlt) || a.imageAlt === a.title);
+
+/**
  * Imagen que debe mostrar el artículo: { image, imageAlt }.
  * Devuelve las mismas que trae cuando no hay nada que cambiar.
  */
 export function imagenDeArticulo(a) {
   const actual = { image: a.image, imageAlt: a.imageAlt };
-  if (!a.image || !IMAGENES_GENERICAS.has(sinVersion(a.image))) return actual;
+  const propia = ALT_DE_IMAGEN_PROPIA[sinVersion(a.image)];
+  const conAltPropio = propia && !conservaAltDe(a) ? { ...actual, imageAlt: propia } : actual;
+  if (!a.image || !IMAGENES_GENERICAS.has(sinVersion(a.image))) return conAltPropio;
   // Marca propia y blog institucional: su imagen es parte de su identidad.
-  if (a.marca === 'fst' || a.category === 'Conoce Edvanta' || Array.isArray(a.imagenes)) return actual;
+  if (a.marca === 'fst' || a.category === 'Conoce Edvanta' || Array.isArray(a.imagenes)) return conAltPropio;
   const destino = destinoDe(a);
-  if (!destino) return actual;
-  const conservaAlt = a.imageAlt && (ALT_DEL_ARTICULO.test(a.imageAlt) || a.imageAlt === a.title);
-  return { image: destino.src, imageAlt: conservaAlt ? a.imageAlt : destino.alt };
+  if (!destino) return conAltPropio;
+  return { image: destino.src, imageAlt: conservaAltDe(a) ? a.imageAlt : destino.alt };
 }
 
 /** El artículo con su imagen de cabecera definitiva. */

@@ -100,7 +100,6 @@ export default function CursosCatalog({ defaultProvider = '' }) {
   const llegaFiltrado = useRef(!defaultProvider && ['career', 'skill', 'category', 'area', 'provider', 'page'].some((k) => searchParams.get(k)));
   useEffect(() => {
     if (llegaFiltrado.current) document.getElementById('otras-plataformas')?.scrollIntoView();
-    else window.scrollTo(0, 0);
   }, []);
 
   // Los cursos que dicta Edvanta encabezan el catálogo general. En las

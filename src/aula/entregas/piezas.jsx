@@ -227,8 +227,6 @@ export function MarcoDeEntregas({
     <div className={`aula-root c-raiz ent${simple ? ' ac' : ''}`}>
       <div className="pg">
         <BarraDeClase
-          inicio="/aula"
-          nombreInicio="Aula Edvanta, ir a mi aula"
           volver={volver}
           enlaces={enlaces}
           avance={{ hechas, total: clases.length }}
