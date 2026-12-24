@@ -29,7 +29,7 @@ const extOf = (name) => (/\.([a-z0-9]+)$/i.exec(name)?.[1] || '').toLowerCase();
  * `value` es { id, name, size } del archivo actual (o null).
  */
 export function FileUploader({
-  purpose, context, value, onChange, label, hint, accept, preview, disabled, className = '',
+  purpose, context, value, onChange, label, hint, accept, preview, disabled, className = '', invitacion = 'Elige un archivo o arrástralo aquí',
 }) {
   const inputId = useId();
   const inputRef = useRef(null);
@@ -140,7 +140,7 @@ export function FileUploader({
           } ${disabled ? 'cursor-not-allowed opacity-60' : ''}`}
         >
           <FileUp className="h-6 w-6 text-[var(--aula-primary)]" aria-hidden="true" />
-          <span className="text-sm font-semibold text-[var(--aula-primary)]">Elige un archivo o arrástralo aquí</span>
+          <span className="text-sm font-semibold text-[var(--aula-primary)]">{invitacion}</span>
           {summary && <span className="text-xs text-[var(--aula-muted)]">{summary}</span>}
         </div>
       )}

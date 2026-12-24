@@ -1,0 +1,145 @@
+/* ============================================================
+   La página de una actividad: leer, subir y conversar.
+
+   Una sola columna, sin tarjetas dentro de tarjetas. El único bloque
+   con fondo es «Tu trabajo», porque es lo único que hay que hacer.
+   ============================================================ */
+.ac{--a-ink:#111;--a-2:#3a3a3a;--a-nv:#152d60;--a-tl:#1f666c;--a-ln:#dfe3ea;--a-bg:#eef6f6;background:#fff;color:var(--a-ink)}
+.ac .ac-w{width:min(100% - 40px,760px);margin:0 auto;padding:56px 0 140px}
+.ac .ac-w:focus{outline:0}
+.ac .ac-t h1{font-size:clamp(32px,4.4vw,50px);line-height:1.08;letter-spacing:-.045em;color:var(--a-nv)}
+.ac .ac-t p{margin-top:16px;font-size:17px;line-height:1.5;color:var(--a-2)}
+.ac .ac-t p b{font-weight:600;color:var(--a-ink)}
+.ac .ac-t .ml{color:#a1283b}
+
+/* Lectura */
+.ac .ac-l{margin-top:36px;font-size:18px;line-height:1.7}
+.ac .ac-l h2{font-size:clamp(25px,2.8vw,32px);margin:52px 0 14px}
+.ac .ac-l>.ac-in:first-child{margin-top:0}
+.ac .ac-in>p{font-weight:600;margin-bottom:8px}
+.ac .ac-l .e-tx{font-size:18px;line-height:1.7;color:var(--a-ink)}
+.ac .ac-l .e-tx :is(p,li){font-size:inherit;line-height:inherit;color:inherit}
+.ac .ac-l .e-tx li+li{margin-top:10px}
+.ac .ac-pt{margin-top:16px;display:grid;gap:10px}
+.ac .ac-pt li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:12px;line-height:1.55}
+.ac .ac-pt .i{margin-top:3px;color:var(--a-tl)}
+
+/* Lo que se consulta solo si hace falta */
+.ac .ac-mas{margin-top:48px;border-top:1px solid var(--a-ln)}
+.ac .ac-mas>details{border-bottom:1px solid var(--a-ln)}
+.ac .ac-mas>details>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;font:600 18px/1.3 Inter,sans-serif;color:var(--a-nv);cursor:pointer;list-style:none}
+.ac summary::-webkit-details-marker{display:none}
+.ac .ac-mas>details>summary .i{transition:transform .2s}
+.ac .ac-mas>details[open]>summary .i{transform:rotate(180deg)}
+.ac .ac-mas>details>div{padding:0 0 28px}
+.ac .ac-mas h3{font-size:18px;margin:20px 0 6px}
+.ac .ac-mas h3:first-child{margin-top:0}
+
+/* Botones: uno lleno por pantalla, los demás son texto */
+.ac .ac-b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border:0;border-radius:16px;background:var(--a-tl);color:#fff;font:600 17.5px/1.2 Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .15s}
+.ac .ac-b:hover{background:var(--a-nv)}
+.ac .ac-b:disabled{background:#d5dcde;color:#4a5558;cursor:default}
+.ac .ac-x{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;border:0;background:none;font:600 16px/1.3 Inter,sans-serif;color:var(--a-tl);cursor:pointer;text-decoration:none}
+.ac .ac-x:hover{text-decoration:underline;text-underline-offset:4px}
+.ac .ac-x .i{width:19px;height:19px}
+.ac .ac-x[aria-pressed=true]{color:var(--a-nv)}
+.ac .ac-x[aria-pressed=true] .i{fill:#bfe0e0}
+.ac .ac-x.g{color:var(--a-2);font-weight:500}
+
+/* Tu trabajo */
+.ac .ac-tu{margin-top:64px;padding:36px;border-radius:28px;background:var(--a-bg);scroll-margin-top:20px}
+.ac .ac-tu h2{font-size:clamp(26px,3vw,34px)}
+.ac .ac-tu h2+p{margin-top:8px;font-size:17px;line-height:1.55;color:var(--a-ink)}
+.ac .ac-ca{display:grid;gap:18px;margin-top:22px}
+.ac .ac-ca:empty{display:none}
+.ac .ac-up [role=button]{min-height:190px;justify-content:center;gap:10px;border:2px dashed #7fb0b3;border-radius:20px;background:#fff}
+.ac .ac-up [role=button]:hover{border-color:var(--a-tl);background:#fbfefe}
+.ac .ac-up [role=button] svg{width:34px;height:34px;color:var(--a-tl)}
+.ac .ac-up [role=button] span{font-size:15px;color:var(--a-2)}
+.ac .ac-up [role=button] svg+span{font-size:19px;color:var(--a-nv)}
+.ac .ac-up>div>div:not([role]){border:0;border-radius:18px;background:#fff;padding:16px 18px}
+.ac .ac-up p{font-size:16px}
+.ac .ac-up [role=alert]{font-size:15px;background:#f6e3e7}
+.ac .ac-f label{display:block;margin-bottom:8px;font-size:16.5px;font-weight:600}
+.ac .ac-f :is(textarea,input){display:block;width:100%;border:1.5px solid #b9c9cb;border-radius:16px;background:#fff;padding:15px 18px;font:400 17px/1.6 Inter,sans-serif;color:var(--a-ink);resize:vertical}
+.ac .ac-f input{min-height:58px}
+.ac :is(textarea,input)::placeholder{color:#5c6466;opacity:1}
+.ac .ac-f small{display:block;margin-top:7px;font-size:15px;line-height:1.45;color:var(--a-2)}
+.ac .ac-f small.ml{color:#a1283b}
+.ac .ac-o{display:flex;flex-wrap:wrap;gap:4px 26px;margin-top:10px}
+.ac .ac-ck{display:flex;align-items:flex-start;gap:12px;font-size:16.5px;line-height:1.5;cursor:pointer}
+.ac .ac-ck input{width:22px;height:22px;margin-top:1px;flex:none;accent-color:var(--a-tl)}
+.ac .ac-ir{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:24px}
+.ac .ac-ir>span{font-size:15.5px;color:var(--a-2)}
+.ac .ac-ir>.ml{color:#a1283b}
+.ac .ac-ok{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:600;color:var(--a-tl)}
+.ac .ac-nt{margin-top:16px;font-size:15.5px;line-height:1.5;color:var(--a-2)}
+.ac .ac-av{margin-top:20px;padding:18px 20px;border-radius:18px;background:#fff;font-size:17px;line-height:1.6}
+.ac .ac-av b{display:block;margin-bottom:4px}
+.ac .ac-av p{white-space:pre-wrap}
+.ac .ac-nota{display:flex;align-items:baseline;gap:10px;margin-top:14px;font:700 60px/1 Manrope,sans-serif;letter-spacing:-.05em;color:var(--a-nv)}
+.ac .ac-nota small{font:500 18px/1 Inter,sans-serif;letter-spacing:0;color:var(--a-2)}
+.ac .ac-d{margin-top:16px}
+.ac .ac-d>summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:16.5px;color:var(--a-tl);cursor:pointer;list-style:none}
+.ac .ac-d>summary .i{width:18px;height:18px;transition:transform .2s}
+.ac .ac-d[open]>summary .i{transform:rotate(180deg)}
+.ac .ac-d .aula-cert-tarjeta{margin-top:12px;background:#fff}
+
+/* Botón que acompaña la lectura */
+.ac .ac-fl{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:center;padding:28px 20px max(18px,env(safe-area-inset-bottom));background:linear-gradient(#fff0,#fff 55%);pointer-events:none}
+.ac .ac-fl .ac-b{pointer-events:auto;box-shadow:0 12px 30px -10px #152d6066}
+
+/* Archivo: una línea */
+.ac .ac-ar{display:flex;align-items:center;gap:14px;margin-top:16px;padding:14px 18px;border-radius:16px;background:#f3f6f8;text-decoration:none}
+.ac .ac-tu .ac-ar{background:#fff}
+.ac .ac-ar>.i{color:var(--a-tl);width:24px;height:24px}
+.ac .ac-ar>span{flex:1;min-width:0;font-size:16.5px;font-weight:600;line-height:1.35;overflow-wrap:anywhere;color:var(--a-ink)}
+.ac .ac-ar small{display:block;font-weight:400;font-size:14.5px;color:var(--a-2)}
+.ac .ac-ar .ac-x{flex:none;min-width:44px;justify-content:center}
+
+/* El grupo */
+.ac .ac-gr{margin-top:72px;scroll-margin-top:20px}
+.ac .ac-gr>h2{font-size:clamp(26px,3vw,34px)}
+.ac .ac-tb{display:flex;gap:28px;margin:18px 0 28px;border-bottom:1px solid var(--a-ln)}
+.ac .ac-tb button{min-height:52px;margin-bottom:-1px;padding:0;border:0;border-bottom:3px solid transparent;background:none;font:600 17.5px/1.2 Inter,sans-serif;color:var(--a-2);cursor:pointer}
+.ac .ac-tb button span{margin-left:5px;font-weight:500}
+.ac .ac-tb button[aria-selected=true]{color:var(--a-nv);border-color:var(--a-tl)}
+.ac .ac-gr [role=tabpanel][hidden]{display:none}
+.ac .ac-va{font-size:17px;line-height:1.6;color:var(--a-2)}
+.ac .ac-va .ac-b{margin-top:18px}
+.ac .ac-en{padding:28px 0;border-bottom:1px solid var(--a-ln);scroll-margin-top:20px}
+.ac .ac-en:first-child{padding-top:0}
+.ac .ac-en>header{display:flex;align-items:center;gap:14px}
+.ac .ac-en>header i{width:44px;height:44px;flex:none;border-radius:50%;display:grid;place-items:center;background:#e4edf0;font:600 15px/1 Inter,sans-serif;color:var(--a-nv)}
+.ac .ac-en>header b{display:block;font-size:17px}
+.ac .ac-en>header small{font-size:14.5px;color:var(--a-2)}
+.ac .ac-en>p{margin-top:14px;font-size:17px;line-height:1.65;white-space:pre-wrap;overflow-wrap:anywhere}
+.ac .ac-en>footer{display:flex;flex-wrap:wrap;gap:2px 26px;margin-top:10px}
+.ac .ac-en>footer .g{margin-left:auto}
+.ac .ac-re{margin-top:14px;padding-left:20px;border-left:3px solid #d5e5e6}
+
+/* Comentarios: una línea que crece al escribir */
+.ac .ac-gr form textarea{min-height:58px;height:58px;padding:15px 18px;border:1.5px solid #b9c3cb;border-radius:16px;background:#fff;font-size:17px;line-height:1.5;color:var(--a-ink);transition:height .15s}
+.ac .ac-gr form textarea:is(:focus,:not(:placeholder-shown)){height:128px}
+.ac .ac-gr form:has(textarea:placeholder-shown) .ac-ir{display:none}
+.ac .ac-gr form .ac-ir{margin-top:4px}
+.ac .ac-gr form .ac-b{min-height:48px;font-size:16.5px;padding:0 24px}
+.ac .ac-gr .mt-6{margin-top:26px}
+.ac .ac-gr ul.mt-4{margin-top:18px}
+.ac .ac-gr li article p{font-size:17px;line-height:1.6;color:var(--a-ink)}
+.ac .ac-gr li article p.text-sm{font-size:16px}
+.ac .ac-gr li article button{min-height:40px;font-size:15px}
+
+@media (max-width:640px){
+  .ac .ac-w{padding-top:32px}
+  /* El certificado se ofrece dentro de «Tu trabajo»: arriba no cabe. */
+  .ac .c-tp .c-w>:is(a,button):not(.logo,.c-bk){display:none}
+  .ac .ac-l,.ac .ac-l .e-tx{font-size:17.5px}
+  .ac .ac-tu{margin-inline:-12px;padding:26px 18px;border-radius:24px}
+  .ac .ac-up [role=button]{min-height:160px}
+  .ac .ac-tu .ac-ir .ac-b{width:100%}
+  .ac .ac-tb{gap:22px}
+}
+@media (prefers-reduced-motion:reduce){.ac *{transition:none!important}}
+.ac .ac-av>small{display:block;font-size:15px;color:var(--a-2)}
+.ac .ac-av .ac-ar{padding-inline:0;margin-top:6px}

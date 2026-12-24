@@ -297,6 +297,7 @@ Backend:
 - Orden de la consigna (`src/aula/entregas/consigna.js`): «Actividad 1. Nombre», introducción sin título, «Caso de estudio», «Instrucciones», «Qué entregas». Se ordena al mostrar; el texto guardado no cambia. El nivel de Bloom no se muestra.
 - Preparar el borrador (PDF incluido), compartirlo y comentar está abierto a quien tenga acceso a la unidad. **La revisión y la nota del docente siguen siendo del certificado** (402 en `/submissions`).
 - Compartir guarda una copia y no cambia la nota. Los trabajos ajenos se ven solo después de compartir o enviar el propio.
+- La página es una sola columna (`src/aula/entregas/actividad.css`): leer, «Tu trabajo» con un único botón y «Tu grupo». La rúbrica, las fuentes y el certificado van plegados. No volver a sumar pasos, tarjetas ni pestañas de formato.
 - Backend: `api/lib/aula/actividad-grupo.js`, migración `272_aula_actividades_en_grupo.sql`, pruebas `api/tests/aula-actividad-grupo.test.js`. Frontend: `src/aula/entregas/GrupoDeActividad.jsx` y la vista docente `/aula/docente/curso/:courseId/actividad/:activityId`. Los reportes llegan a `/aula/admin/moderacion`.
 
 ## Tipografía y texto de las páginas públicas (24-dic-2026)

@@ -20,7 +20,7 @@ export default function DocenteActividad() {
       />
       {grupo.loading && !grupo.data && <LoadingBlock rows={4} label="Cargando la actividad" />}
       {grupo.error && !grupo.data && <ErrorState error={grupo.error} onRetry={grupo.reload} />}
-      {grupo.data && <div className="ent c-raiz" style={{ minHeight: 0, background: 'none' }}><GrupoDeActividad docente courseId={courseId} activityId={activityId} grupo={grupo} /></div>}
+      {grupo.data && <div className="ent ac c-raiz" style={{ minHeight: 0, maxWidth: 760, background: 'none' }}><GrupoDeActividad docente courseId={courseId} activityId={activityId} grupo={grupo} /></div>}
     </div>
   );
 }

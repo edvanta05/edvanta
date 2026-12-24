@@ -38,7 +38,7 @@ function Avatar({ iniciales }) {
 }
 
 /** El cuadro de escribir. Guarda borrador por si el envío falla. */
-function Escribir({ sitio, placeholder, onEnviar, onCancelar, autoFoco = false, etiqueta, BotonEnviar = null, sugerencias = null }) {
+function Escribir({ sitio, placeholder, onEnviar, onCancelar, autoFoco = false, etiqueta, BotonEnviar = null }) {
   const [texto, setTexto] = useState(() => leerBorrador(sitio));
   const [enviando, setEnviando] = useState(false);
   const [error, setError] = useState('');
@@ -82,13 +82,6 @@ function Escribir({ sitio, placeholder, onEnviar, onCancelar, autoFoco = false, 
         maxLength={4000}
         className="w-full resize-y rounded-xl border border-edvanta-border bg-white p-3 text-sm leading-6 outline-none transition focus:border-edvanta-blue focus:ring-2 focus:ring-edvanta-blue/20"
       />
-      {sugerencias && !texto && (
-        <div className="c-sug" role="group" aria-label="Frases para empezar">
-          {sugerencias.map((s) => (
-            <button key={s} type="button" onClick={() => { cambiar(s); campo.current?.focus(); }}>{s.replace(/[\s:]+$/, '')}…</button>
-          ))}
-        </div>
-      )}
       <div className="flex flex-wrap items-center gap-2">
         {BotonEnviar ? <BotonEnviar disabled={!texto.trim() || enviando} enviando={enviando} /> : (
           <Btn type="submit" size="sm" disabled={!texto.trim() || enviando}>
@@ -233,7 +226,7 @@ export default function Comentarios({
   donde, titulo, descripcion, sitio, puedo, invitacion,
   cargar, publicar, editar, borrar, reportar,
   // La clase (diseño de diciembre de 2026) usa un h2 y su propio botón.
-  Titulo = null, placeholder = 'Escribe tu pregunta o comentario…', BotonEnviar = null, sugerencias = null,
+  Titulo = null, placeholder = 'Escribe tu pregunta o comentario…', BotonEnviar = null,
   vacio = 'Todavía no hay preguntas. Si algo no te queda claro, pregúntalo: a quien venga detrás probablemente le sirva la respuesta.',
 }) {
   const [datos, setDatos] = useState(null);
@@ -274,7 +267,6 @@ export default function Comentarios({
             etiqueta={titulo}
             placeholder={placeholder}
             BotonEnviar={BotonEnviar}
-            sugerencias={sugerencias}
             onEnviar={(t) => tras(() => publicar(t, null))}
           />
         </div>
