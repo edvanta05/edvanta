@@ -115,7 +115,7 @@ export default crearMonografia({
   },
   ofertas: [CURSOS.renal, GUIAS.seguridad],
   refs: { FT: F.ftAlopurinol, CUM: F.invimaCum16, MN: F.cipolle2012, EX: F.ramalho2012 },
-  enlaces: [['Colchicina: farmacología', '/vademecum/colchicina'], ['Dieta para el ácido úrico', '/articulos/dieta-para-el-acido-urico'], ['Medicamentos para el dolor y la inflamación', '/vademecum/medicamentos-para-el-dolor-y-la-inflamacion']],
+  enlaces: [['Alopurinol: para qué sirve, dosis y efectos secundarios', '/articulos/alopurinol-para-que-sirve'], ['Colchicina: farmacología', '/vademecum/colchicina'], ['Dieta para el ácido úrico', '/articulos/dieta-para-el-acido-urico'], ['Medicamentos para el dolor y la inflamación', '/vademecum/medicamentos-para-el-dolor-y-la-inflamacion']],
   seo: {
     titulo: 'Alopurinol: dosis, gota y alertas de seguridad',
     descripcion: 'Alopurinol: inhibidor de la xantina oxidasa para la gota, dosis de inicio y máxima, erupción cutánea, HLA-B*5801, azatioprina y consejería.',

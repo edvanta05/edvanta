@@ -9,7 +9,7 @@ import { Encabezado } from '../components/estudio';
 import { BookOpenText, ChevronDown, ChevronRight, List, Pill } from 'lucide-react';
 import '../styles/vademecum-visual.css';
 import { grupoDe, monografiasDelGrupo, paginaDelVademecum } from '../data/vademecum';
-import { jsonLdDePagina, SITIO, TEXTO_CLASES_VADEMECUM } from '../lib/vademecum/html.js';
+import { articuloParaPacientes, jsonLdDePagina, SITIO, TEXTO_CLASES_VADEMECUM } from '../lib/vademecum/html.js';
 import { clasesDelVademecum, urlsAbsolutas } from '../../api/lib/enlaces-de-salud.js';
 import { TEXTO_CASOS, TITULO_CASOS, casosDeVademecum } from '../lib/casosClinicos/enlacesInversos.js';
 import { tieneRevisionClinica } from '../lib/seo/indexabilidad';
@@ -88,6 +88,7 @@ export default function VademecumPagina() {
   const grupo = p?.tipo === 'medicamento' ? grupoDe(p) : null;
   const hijos = p?.tipo === 'grupo' ? monografiasDelGrupo(p.slug) : [];
   const revisada = p ? tieneRevisionClinica(p) : false;
+  const pacientes = p ? articuloParaPacientes(p) : null;
   // Las clases gratuitas que enseñan lo mismo (api/lib/enlaces-de-salud.js).
   const clases = clasesDelVademecum(slug);
   const casosPractica = casosDeVademecum(slug);
@@ -193,7 +194,7 @@ export default function VademecumPagina() {
           etiqueta={p.tipo === 'grupo' ? 'Grupo terapéutico' : p.clase}
           titulo={conBajada ? <>{nombre}<span className="es-oculto">: {resto.join(': ')}</span></> : p.titulo}
           texto={p.resumen}
-          nota={<>Para profesionales de la salud · Actualizado el {fecha(p.actualizado)} · {revisada ? <>Revisado por {p.revisor} el {fecha(p.reviewedAt)}</> : 'En revisión clínica'}</>}
+          nota={<>Para profesionales de la salud · Actualizado el {fecha(p.actualizado)} · {revisada ? <>Revisado por {p.revisor} el {fecha(p.reviewedAt)}</> : 'En revisión clínica'}{pacientes ? <> · Para pacientes: <Link to={pacientes.url}>{pacientes.titulo}</Link></> : null}</>}
         >
           <BuscadorVademecum />
         </Encabezado>
