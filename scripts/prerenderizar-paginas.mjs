@@ -335,13 +335,15 @@ escribir(`${rutaEscuelaMarketing.slice(1)}/index.html`, htmlEscuelaMarketing);
 // La escuela ya figura en el sitemap base; no se duplica aquí.
 
 // Programas en desarrollo: se prerenderizan para que una recarga directa
-// tenga contenido y noindex, pero no entran al sitemap ni al índice.
-for (const p of PROGRAMAS_MARKETING) {
+// tenga contenido y noindex, pero no entran al sitemap ni al índice. Los
+// cursos ya abiertos no: su página es la del curso, y la aplicación lleva
+// allá a quien abra su dirección vieja de programa.
+for (const p of PROGRAMAS_MARKETING.filter((x) => !x.abierto)) {
   const ruta = `/escuelas/${ESCUELA_MARKETING.slug}/programas/${p.slug}`;
   const canonical = `${SITIO}${ruta}`;
   escribir(`${ruta.slice(1)}.html`, pagina({
-    titulo: `${p.nombre} | ${p.enPreparacion ? 'Curso en preparación' : 'Programa en desarrollo'} | Edvanta`,
-    descripcion: `${p.resultado} ${p.enPreparacion ? 'Curso en preparación' : 'Programa propuesto'} de la Escuela de Marketing y Comunicación Farmacéutica.`,
+    titulo: `${p.nombre} | Programa en desarrollo | Edvanta`,
+    descripcion: `${p.resultado} Programa propuesto de la Escuela de Marketing y Comunicación Farmacéutica.`,
     canonical,
     robots: 'noindex,follow',
     cuerpo: `<main><h1>${esc(p.nombre)}</h1><p>${esc(p.resumen)}</p><p><strong>Programa en desarrollo:</strong> sin fecha, matrícula ni certificado confirmados.</p></main>`,

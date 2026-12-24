@@ -24,6 +24,7 @@ import { cleanMigrationSql } from '../lib/sql-text.js';
 import { fromPglite } from '../lib/aula/db.js';
 import { buildSnapshot, validateSnapshot } from '../lib/aula/snapshot.js';
 import { publicarAprobados } from '../lib/aula/publicaciones.js';
+import { REESCRITOS_SIN_REVISAR } from '../lib/revision-de-clases.js';
 
 const dir = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'migrations');
 
@@ -408,19 +409,32 @@ describe('publicación aprobada al arrancar', () => {
     // Desde 183 se aprueba el catálogo completo de Edvanta (antes eran 15:
     // 4 de farmacoterapia, 10 de habilidades blandas y manipulación de
     // alimentos). Todos deben pasar la validación del botón «Publicar».
-    // La Escuela de Marketing (250) llega después de 183 y espera la
-    // lectura de la dirección académica: no tiene aprobación todavía.
+    // La Escuela de Marketing (250) llega después de 183: su publicación
+    // la aprueba 271, y sus textos siguen sin revisión editorial.
     const [{ total }] = (await pglite.query(
       `SELECT count(*)::int AS total FROM aula_courses
-        WHERE kind = 'edvanta' AND deleted_at IS NULL AND area IS DISTINCT FROM 'Marketing Farmacéutico'`,
+        WHERE kind = 'edvanta' AND deleted_at IS NULL`,
     )).rows;
-    expect(total).toBeGreaterThanOrEqual(15);
+    expect(total).toBeGreaterThanOrEqual(20);
     const hechos = await publicarAprobados(db);
     expect(hechos).toHaveLength(total);
     const { rows: conError } = await pglite.query(
       'SELECT course_id, error FROM aula_publicaciones_aprobadas WHERE error IS NOT NULL',
     );
     expect(conError).toEqual([]);
+
+    const { rows: marketing } = await pglite.query(
+      `SELECT c.status, v.version_number, (v.snapshot->'totals'->>'lessons')::int AS clases, s.slug
+         FROM aula_courses c
+         JOIN aula_course_versions v ON v.id = c.current_version_id
+         LEFT JOIN public_slugs s ON s.entity = 'aula' AND s.entity_id = c.id AND s.is_current
+        WHERE c.kind = 'edvanta' AND c.area = 'Marketing Farmacéutico' AND c.deleted_at IS NULL`,
+    );
+    expect(marketing).toHaveLength(5);
+    expect(marketing.every((r) => r.status === 'publicado' && r.version_number === 1 && r.clases === 12)).toBe(true);
+    // Su dirección es la que los marca sin revisar: si cambiara, sus clases
+    // dirían «Verificada por Karla» sin que ella las haya leído.
+    expect(marketing.filter((r) => !REESCRITOS_SIN_REVISAR.has(r.slug)).map((r) => r.slug)).toEqual([]);
 
     const { rows } = await pglite.query(
       `SELECT c.title, c.status, v.version_number, v.snapshot->'totals'->>'lessons' AS clases, p.error

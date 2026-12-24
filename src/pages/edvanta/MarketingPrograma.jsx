@@ -5,11 +5,13 @@
  *  Landing de una propuesta de programa. Es un borrador público de
  *  lectura: no tiene fecha, precio, matrícula ni certificado. Se marca
  *  noindex y el interés se registra por el formulario existente.
+ *  Un curso de la escuela que ya abrió no tiene landing aquí: lleva a su
+ *  página de curso (/curso-de-…), donde están la matrícula y el certificado.
  * ============================================================
  */
 
 import { useEffect } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, Navigate, useParams } from 'react-router-dom';
 import { CalendarClock, Megaphone } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
@@ -19,7 +21,7 @@ import {
 } from '../../components/edvanta/piezasCatalogo';
 import FormularioSolicitud from '../../components/formularios/FormularioSolicitud';
 import {
-  ESCUELA_MARKETING, PROGRAMAS_MARKETING, SERVICIOS_MARKETING, programaMarketingPorSlug,
+  ESCUELA_MARKETING, PROGRAMAS_MARKETING, SERVICIOS_MARKETING, programaMarketingPorSlug, rutaDePrograma,
 } from '../../data/edvanta/marketing';
 import { updatePageSeo } from '../../utils/seo';
 import NotFound from '../NotFound';
@@ -36,10 +38,10 @@ export default function MarketingPrograma() {
   )).slice(0, 2);
 
   useEffect(() => {
-    if (!programa) return;
+    if (!programa || programa.abierto) return;
     updatePageSeo({
-      title: `${programa.nombre} | ${programa.enPreparacion ? 'Curso en preparación' : 'Programa en desarrollo'} | Edvanta`,
-      description: `${programa.resultado} ${programa.enPreparacion ? 'Curso en preparación' : 'Programa propuesto'} de la Escuela de Marketing y Comunicación Farmacéutica.`,
+      title: `${programa.nombre} | Programa en desarrollo | Edvanta`,
+      description: `${programa.resultado} Programa propuesto de la Escuela de Marketing y Comunicación Farmacéutica.`,
       canonical: `https://edvanta.co/escuelas/${ESCUELA_MARKETING.slug}/programas/${programa.slug}`,
       robots: 'noindex,follow',
       jsonLdId: `marketing-programa-${programa.slug}`,
@@ -57,6 +59,7 @@ export default function MarketingPrograma() {
   }, [programa]);
 
   if (!programa) return <NotFound />;
+  if (programa.abierto) return <Navigate to={programa.ruta} replace />;
 
   const escuela = `/escuelas/${ESCUELA_MARKETING.slug}`;
 
@@ -68,7 +71,7 @@ export default function MarketingPrograma() {
           <HeroeImagen
             imagen={ESCUELA_MARKETING.imagen}
             alt={ESCUELA_MARKETING.imagenAlt}
-            ficha={{ icono: CalendarClock, linea: programa.enPreparacion ? 'Curso en preparación' : 'Programa en desarrollo', destacado: 'Sin fecha confirmada' }}
+            ficha={{ icono: CalendarClock, linea: 'Programa en desarrollo', destacado: 'Sin fecha confirmada' }}
             icono={Megaphone}
             etiqueta={programa.linea}
             titulo={<EnDosTonos>{programa.nombre}</EnDosTonos>}
@@ -95,14 +98,8 @@ export default function MarketingPrograma() {
               <div>
                 <h2 className="cat-h3">A quién se dirige</h2>
                 <p className="cat-parrafo">{programa.publico}</p>
-                {programa.enPreparacion ? (
-                  <p className="in-nota in-nota--lila"><strong>Curso en preparación.</strong> Sus doce clases están escritas y pendientes de revisión editorial. Todavía no tiene fecha de apertura, matrícula publicada ni certificado confirmado.</p>
-                ) : (
-                  <>
-                    <p className="cat-parrafo">No hay requisitos publicados. Si el programa avanza, se confirmarán los conocimientos previos recomendados.</p>
-                    <p className="in-nota in-nota--lila"><strong>Programa en desarrollo.</strong> Todavía no tiene fecha de apertura, matrícula publicada ni certificado confirmado. Esta página presenta la propuesta para recibir comentarios e interés.</p>
-                  </>
-                )}
+                <p className="cat-parrafo">No hay requisitos publicados. Si el programa avanza, se confirmarán los conocimientos previos recomendados.</p>
+                <p className="in-nota in-nota--lila"><strong>Programa en desarrollo.</strong> Todavía no tiene fecha de apertura, matrícula publicada ni certificado confirmado. Esta página presenta la propuesta para recibir comentarios e interés.</p>
               </div>
             </div>
           </section>
@@ -110,10 +107,8 @@ export default function MarketingPrograma() {
           <section className="s2 te">
             <div className="wrap cat-ruta">
               <div className="s2h">
-                <h2>{programa.enPreparacion ? 'Temario del curso' : 'Cómo podría organizarse'}</h2>
-                <p>{programa.enPreparacion
-                  ? 'Cuatro unidades de tres clases, con los títulos que tendrán en el aula. La última clase es un proyecto final.'
-                  : 'Es una propuesta de estructura, no un temario definitivo. Los contenidos se revisarán antes de abrir el programa.'}</p>
+                <h2>Cómo podría organizarse</h2>
+                <p>Es una propuesta de estructura, no un temario definitivo. Los contenidos se revisarán antes de abrir el programa.</p>
               </div>
               <ol className="cat-pasos">
                 {programa.temario.map((t, i) => (
@@ -160,7 +155,7 @@ export default function MarketingPrograma() {
         <div className="pg">
           <Enlaces
             titulo="Otros programas de la escuela"
-            items={relacionados.map((p) => ({ to: `${escuela}/programas/${p.slug}`, icono: Megaphone, titulo: p.nombre, desc: p.resumen }))}
+            items={relacionados.map((p) => ({ to: rutaDePrograma(p), icono: Megaphone, titulo: p.nombre, desc: p.resumen }))}
           />
         </div>
       </main>

@@ -90,9 +90,11 @@ export const AREAS_MARKETING = [
  * tienen fecha ni certificado anunciado y no entran en el sitemap.
  */
 /*
- * Los cinco cursos de la escuela, en preparación en el aula (migraciones 250
- * a 270). Sus títulos y temarios salen de scripts/datos/escuela-marketing.mjs,
- * la misma fuente que crea los cursos: aquí no se escriben a mano.
+ * Los cinco cursos de la escuela, abiertos en el aula desde el 23-dic-2026
+ * (creados en 250, clases en 251 a 270, publicación aprobada en 271). Sus
+ * títulos y temarios salen de scripts/datos/escuela-marketing.mjs, la misma
+ * fuente que crea los cursos: aquí no se escriben a mano. Su página de venta
+ * es la del curso (/curso-de-…); la de programa lleva allá.
  */
 const AREA_DE_CURSO = {
   fundamentos: 'marketing-farmaceutico',
@@ -111,7 +113,9 @@ const cursoComoPrograma = (c) => ({
   area: AREA_DE_CURSO[c.clave],
   nombre: c.title.replace(/^Curso de /, ''),
   linea: 'Curso de la escuela',
-  enPreparacion: true,
+  abierto: true,
+  // La misma dirección que le da el servidor al publicarlo (slugBaseDeCurso).
+  ruta: `/curso-de-${slugDeCurso(c.title)}`,
   resumen: c.short,
   publico: c.audience,
   resultado: `${c.objective}`,
@@ -119,16 +123,18 @@ const cursoComoPrograma = (c) => ({
   temario: c.unidades.map((u) => ({ titulo: u.titulo, desc: u.clases.map((k) => k.titulo).join(' · ') })),
   metodologia: 'Doce clases en texto de unos 30 minutos, en cuatro unidades. Cada clase tiene lectura con fuentes citadas, figuras de revistas científicas con licencia abierta, ejemplo resuelto, práctica, caso y preguntas de comprobación.',
   faq: [
-    { q: '¿El curso ya está disponible?', a: 'No. Está en preparación en el aula: sus doce clases están escritas y pendientes de revisión editorial. Todavía no tiene fecha de apertura ni matrícula publicada.' },
-    { q: '¿Incluye certificado?', a: 'No lo anunciamos todavía. Las condiciones del certificado se publicarán cuando el curso abra.' },
-    { q: '¿Puedo dejar mis datos?', a: 'Sí. El formulario de esta página registra tu interés para avisarte cuando el curso abra.' },
+    { q: '¿El curso ya está disponible?', a: 'Sí. Está abierto en el aula: doce clases en texto, en cuatro unidades. Te inscribes desde la página del curso.' },
+    { q: '¿Incluye certificado?', a: 'Las condiciones y el precio del certificado están en la página del curso, igual que en los demás cursos de Edvanta.' },
   ],
 });
 
-export const CURSOS_EN_PREPARACION = CURSOS_DE_LA_ESCUELA.map(cursoComoPrograma);
+export const CURSOS_ABIERTOS = CURSOS_DE_LA_ESCUELA.map(cursoComoPrograma);
+
+/** A dónde lleva un programa: la página del curso si ya abrió. */
+export const rutaDePrograma = (p) => (p?.abierto ? p.ruta : `/escuelas/marketing-y-comunicacion-farmaceutica/programas/${p?.slug}`);
 
 export const PROGRAMAS_MARKETING = [
-  ...CURSOS_EN_PREPARACION,
+  ...CURSOS_ABIERTOS,
   {
     slug: 'marketing-farmaceutico',
     area: 'marketing-farmaceutico',
@@ -559,11 +565,11 @@ export const EJEMPLOS_ENTREGABLES = [
 export const FAQ_MARKETING = [
   {
     q: '¿Quién puede formarse en esta escuela?',
-    a: 'Profesionales del sector farmacéutico y de la salud, y personas que trabajan en marketing, comunicación, producto o áreas afines. Los programas están en desarrollo; puedes consultar la propuesta de cada uno.',
+    a: 'Profesionales del sector farmacéutico y de la salud, y personas que trabajan en marketing, comunicación, producto o áreas afines. Los cinco primeros cursos ya están abiertos; los demás programas están en desarrollo y puedes consultar la propuesta de cada uno.',
   },
   {
-    q: '¿Qué programas están abiertos hoy?',
-    a: 'Ninguno todavía. Los cinco primeros cursos de la escuela están en preparación en el aula y ningún programa tiene fecha de apertura ni matrícula publicada. Los cursos que ya existen en el catálogo se consultan en /cursos.',
+    q: '¿Qué está abierto hoy?',
+    a: 'Los cinco primeros cursos de la escuela: Fundamentos del Marketing Farmacéutico, Publicidad y Promoción Ética de Medicamentos, Visita Médica y Comunicación Basada en Evidencia, Marketing Digital Farmacéutico y Marketing en Droguerías y Farmacias. Los demás programas son propuestas, sin fecha de apertura ni matrícula publicada.',
   },
   {
     q: '¿Cómo se personaliza una propuesta para una empresa?',
