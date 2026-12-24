@@ -10,8 +10,10 @@ import { describe, expect, it } from 'vitest';
 const src = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const archivos = readdirSync(src, { recursive: true }).map(String).filter((f) => f.endsWith('.jsx') && !f.includes('__tests__'));
 
-// Aquí el logo es parte de un certificado dibujado, no un botón.
-const DIBUJOS = ['aula/pages/Proyecto.jsx', 'aula/pages/Perfil.jsx'];
+// Aquí el logo es parte de un certificado dibujado, no un botón: el
+// proyecto y la sección «Licencias y certificaciones» del perfil, donde
+// marca a Edvanta como quien emite el certificado.
+const DIBUJOS = ['aula/pages/Proyecto.jsx', 'aula/perfil/Secciones.jsx'];
 
 describe('logo de Edvanta', () => {
   const logos = archivos.filter((f) => !DIBUJOS.includes(f.replaceAll('\\', '/'))).flatMap((f) => {
