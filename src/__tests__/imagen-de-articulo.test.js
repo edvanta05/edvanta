@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { articulos } from '../data/articulos.js';
 import {
-  FOTOS, IMAGENES_GENERICAS, TEMAS, conImagenDeArticulo, imagenDeArticulo,
+  ALT_DE_IMAGEN_PROPIA, FOTOS, IMAGENES_GENERICAS, TEMAS, conImagenDeArticulo, imagenDeArticulo,
 } from '../data/imagenDeArticulo.js';
 
 const PUBLIC = path.resolve(__dirname, '../../public');
@@ -68,6 +68,20 @@ describe('cabecera de artículo por tema o comunidad', () => {
     expect(de('que-es-edvanta').image).toBe('/img/og-edvanta.png');
     expect(de('marketing-farmaceutico-con-criterio').image).toBe('/img/escuelas/marketing.webp');
     expect(de('aprender-con-casos-edvanta').image).toBe('/img/escuelas/salud.webp');
+  });
+
+  it('las imágenes propias de Feliz Sin Tiroides llevan el alt de lo que muestran', () => {
+    for (const src of Object.keys(ALT_DE_IMAGEN_PROPIA)) expect(existe(src)).toBe(true);
+    const conPropia = articulos.filter((a) => ALT_DE_IMAGEN_PROPIA[sinVersion(a.image)]);
+    expect(conPropia.length).toBeGreaterThanOrEqual(60);
+    const malos = conPropia
+      .filter((a) => a.imageAlt !== a.title && !/^(Monografía de|Formación profesional:|Imagen editorial sobre|Ficha para|Cursos de|Comunidad de pacientes:|Guía para pacientes:|Recursos de Edvanta:|Guía de estudio)/.test(a.imageAlt))
+      .filter((a) => a.imageAlt !== ALT_DE_IMAGEN_PROPIA[sinVersion(a.image)])
+      .map((a) => `${a.slug}: ${a.imageAlt}`);
+    expect(malos).toEqual([]);
+    expect(de('te-verde-tiroides-beneficios-precauciones').imageAlt).toMatch(/^Mujer anota en su agenda/);
+    // La foto no es de Karla: ya no se dice que lo es.
+    expect(de('feliz-sin-tiroides-programa-edvanta').imageAlt).not.toMatch(/^Karla/);
   });
 
   it('deja como está un artículo genérico sin tema seguro', () => {
