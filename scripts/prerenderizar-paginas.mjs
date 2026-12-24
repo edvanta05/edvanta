@@ -45,7 +45,7 @@ const FECHA_DE_PAGINAS_FIJAS = fechaDeFuentes();
 const {
   contenidoCategoria, contenidoHerramienta, contenidoReto, contenidoRetos, contenidoServicioMarketing,
 } = await importar('scripts/lib/contenido-paginas-fijas.mjs');
-const { categoriaIndexable } = await importar('src/lib/seo/indexabilidad.js');
+const { categoriaIndexable, puedeIndexarse } = await importar('src/lib/seo/indexabilidad.js');
 const { metaDeCategoria } = await importar('src/lib/seo/titulos.js');
 
 const { COMUNIDADES } = await importar('src/data/comunidadesSalud.js');
@@ -199,6 +199,32 @@ for (const c of categorias.values()) {
 
 /* ── Cursos en vivo ───────────────────────────────────────── */
 
+/**
+ * El HTML del curso en vivo con lo que ya dice su ficha (productos.js): para
+ * quién es, qué resuelve, formato, temario y aclaraciones. Antes llegaba solo
+ * el título y el objetivo (44 palabras), y Search Console no indexaba la
+ * página del producto destacado del sitio (24-dic-2026).
+ */
+function cuerpoDeCursoEnVivo(p) {
+  const lista = (xs) => `<ul>${xs.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`;
+  const f = p.formato || {};
+  return [
+    '<main>',
+    `<h1>${esc(p.nombre)}</h1>`,
+    `<p>${esc(p.objetivo)}</p>`,
+    p.dirigidoA ? `<h2>Para quién es</h2><p>${esc(p.dirigidoA)}</p>` : '',
+    p.necesidad ? `<h2>Qué resuelve</h2><p>${esc(p.necesidad)}</p>` : '',
+    `<h2>Cómo es el curso</h2><p>${esc([p.tipoTexto, p.modalidad, f.duracion, f.encuentros].filter(Boolean).join('. '))}.</p>`,
+    f.incluye?.length ? `<h3>Incluye</h3>${lista(f.incluye)}` : '',
+    p.temario?.length ? `<h2>Temario</h2><ol>${p.temario.map((t) => `<li>${esc(t)}</li>`).join('')}</ol>` : '',
+    p.aclaraciones?.length ? `<h2>Antes de inscribirte</h2>${lista(p.aclaraciones)}` : '',
+    p.docente ? `<p>Docente: ${esc(p.docente.nombre)}, ${esc(String(p.docente.profesion || '').toLowerCase())}${p.docente.ciudad ? ` (${esc(p.docente.ciudad)})` : ''}.</p>` : '',
+    `<p>Fecha de inicio: ${esc(p.fechaInicio || 'por confirmar')}. Valor del curso: ${p.precio == null ? 'por confirmar' : esc(String(p.precio))}.</p>`,
+    p.accion?.etiqueta ? `<p><a href="#registro">${esc(p.accion.etiqueta)}</a></p>` : '',
+    '</main>',
+  ].join('');
+}
+
 for (const p of PRODUCTOS.filter((x) => x.tipo === 'curso_en_vivo' && x.to?.startsWith('/curso-'))) {
   const canonical = `${SITIO}${p.to}`;
   const nombre = nombreDeCurso(p.nombre.split(':')[0].trim());
@@ -219,7 +245,8 @@ for (const p of PRODUCTOS.filter((x) => x.tipo === 'curso_en_vivo' && x.to?.star
       },
       migas([['Inicio', `${SITIO}/`], ['Cursos', `${SITIO}/cursos`], [nombre, canonical]]),
     ],
-    cuerpo: `<main><h1>${esc(p.nombre)}</h1><p>${esc(p.objetivo)}</p></main>`,
+    imagen: p.imagen ? `${SITIO}${p.imagen}` : undefined,
+    cuerpo: cuerpoDeCursoEnVivo(p),
   }));
   enSitemap.push({ ruta: p.to, prioridad: '0.9' });
 }
@@ -231,6 +258,20 @@ const { GUIAS_VENTA, MARCAS, datosDeGuia, esCurso, faqDeGuia, guiasRelacionadas,
 const FECHA_DE_GUIAS = fechaDeFuentes(GRUPOS.guias);
 const { seoDeGuia } = await importar('src/data/seoGuias.js');
 const { articulosDeGuia } = await importar('src/data/articulosDeGuia.js');
+/**
+ * Guías y artículos de Feliz Sin Tiroides, enlazados en el HTML de sus tres
+ * portadas (/feliz-sin-tiroides, /contigo/tiroides y sus guías). Llegaban con
+ * 38 a 73 palabras y sin un solo enlace a las 21 guías ni a los 70 artículos
+ * que Google tiene sin descubrir (24-dic-2026). Solo títulos y bajadas que ya
+ * están en los datos: no se escribe texto nuevo.
+ */
+const GUIAS_FST = GUIAS_VENTA.filter((g) => g.marca === 'fst');
+const ARTICULOS_FST = articulos
+  .filter((a) => a.marca === 'fst' && puedeIndexarse(a))
+  .sort((x, y) => String(y.updated || y.date || '').localeCompare(String(x.updated || x.date || '')));
+const listaDeGuiasFst = () => `<h2>Guías de Feliz Sin Tiroides</h2><ul>${GUIAS_FST.map((g) => `<li><a href="/guia/${esc(g.slug)}">${esc(g.titulo)}</a>${g.bajada ? `: ${esc(g.bajada)}` : ''}</li>`).join('')}</ul>`;
+const listaDeArticulosFst = (n = ARTICULOS_FST.length) => `<h2>Artículos para pacientes con condiciones de la tiroides</h2><ul>${ARTICULOS_FST.slice(0, n).map((a) => `<li><a href="/articulos/${esc(a.slug)}">${esc(a.title)}</a></li>`).join('')}</ul>`;
+
 // El precio del JSON-LD también se ve en la página.
 const precioVisible = (o) => (o ? `<p>Precio en Hotmart para Colombia: $${Number(o.price).toLocaleString('es-CO')} ${o.priceCurrency}.</p>` : '');
 for (const g of GUIAS_VENTA) {
@@ -498,7 +539,7 @@ const htmlTiroidesContigo = pagina({
     },
     migas([['Inicio', `${SITIO}/`], ['Edvanta Contigo', `${SITIO}/contigo`], ['Salud tiroidea', canonicalTiroidesContigo]]),
   ],
-  cuerpo: `<main><h1>Salud tiroidea</h1><p>Hipotiroidismo, Hashimoto, vivir sin tiroides y cómo tomar la levotiroxina.</p><p><a href="/contigo/tiroides/guias">Ver guías de salud tiroidea</a></p><p>La ruta educativa no diagnostica, no cambia dosis y no reemplaza a tu médico.</p>${avisoContigo}</main>`,
+  cuerpo: `<main><h1>Salud tiroidea</h1><p>Hipotiroidismo, Hashimoto, vivir sin tiroides y cómo tomar la levotiroxina.</p><p><a href="/contigo/tiroides/guias">Ver guías de salud tiroidea</a></p><p>La ruta educativa no diagnostica, no cambia dosis y no reemplaza a tu médico.</p>${listaDeArticulosFst(20)}<p><a href="/contigo/tiroides/guias">Ver las ${GUIAS_FST.length} guías de salud tiroidea</a></p>${avisoContigo}</main>`,
 });
 escribir('contigo/tiroides.html', htmlTiroidesContigo);
 escribir('contigo/tiroides/index.html', htmlTiroidesContigo);
@@ -519,7 +560,7 @@ const htmlGuiasContigo = pagina({
     },
     migas([['Inicio', `${SITIO}/`], ['Edvanta Contigo', `${SITIO}/contigo`], ['Salud tiroidea', canonicalTiroidesContigo], ['Guías', `${SITIO}/contigo/tiroides/guias`]]),
   ],
-  cuerpo: `<main><h1>Guías de salud tiroidea</h1><p>Material educativo para leer en casa y llevar a tu consulta. No sustituye la valoración de tu equipo de salud.</p><p><a href="/feliz-sin-tiroides">Ver Feliz Sin Tiroides</a> · <a href="/contigo/tiroides">Volver a la ruta</a></p></main>`,
+  cuerpo: `<main><h1>Guías de salud tiroidea</h1><p>Material educativo para leer en casa y llevar a tu consulta. No sustituye la valoración de tu equipo de salud.</p><p><a href="/feliz-sin-tiroides">Ver Feliz Sin Tiroides</a> · <a href="/contigo/tiroides">Volver a la ruta</a></p>${listaDeGuiasFst()}</main>`,
 });
 escribir('contigo/tiroides/guias.html', htmlGuiasContigo);
 enSitemap.push({ ruta: '/contigo/tiroides/guias', prioridad: '0.8' });
@@ -683,6 +724,8 @@ const contenidoDeHub = {
 };
 for (const r of RUTAS_FIJAS) {
   if (contenidoDeHub[r.ruta]) r.contenido = `${contenidoDeHub[r.ruta]}${r.contenido || ''}`;
+  // La portada de Feliz Sin Tiroides: sus guías y sus artículos.
+  if (r.ruta === '/feliz-sin-tiroides') r.contenido = `${listaDeGuiasFst()}${listaDeArticulosFst()}${r.contenido || ''}`;
 }
 
 // /cursos con el enlace a cada ficha del sitemap (scripts/lib/contenido-catalogo.mjs).
