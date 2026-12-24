@@ -17,6 +17,8 @@ const POR_CATEGORIA = [
   [/^(calidad|gesti[oó]n empresarial y calidad|iso y auditor[ií]a|gesti[oó]n de calidad|mejora de procesos)/i, 'calidad-y-produccion-farmaceutica'],
   [/^asuntos regulatorios/i, 'asuntos-regulatorios'],
   [/^(comunicaci[oó]n interpersonal|liderazgo|oratoria|servicio al paciente|habilidades blandas)/i, 'habilidades-blandas'],
+  // Solo los cursos propios de la escuela: los de Edutin llegan como «Marketing».
+  [/^marketing farmac[eé]utico/i, 'marketing-y-comunicacion-farmaceutica'],
 ];
 
 /** La escuela del curso, o null si no es de ninguna. */
@@ -33,6 +35,9 @@ const FOTO_POR_ESCUELA = {
   'calidad-y-produccion-farmaceutica': { src: '/img/recursos/area-calidad.webp', chica: '/img/recursos/area-calidad-640.webp', ancho: 820, alt: 'Químico farmacéutico examina una muestra en el laboratorio' },
   'asuntos-regulatorios': { src: '/img/recursos/regulacion.webp', chica: '/img/recursos/regulacion-640.webp', ancho: 860, alt: 'Profesional de asuntos regulatorios revisa un expediente en su escritorio' },
   'habilidades-blandas': { src: '/img/recursos/area-habilidades.webp', chica: '/img/recursos/area-habilidades-640.webp', ancho: 880, alt: 'Profesional de la salud conversa con dos colegas' },
+  // La foto de la página de la escuela (24-dic-2026): sin ella, los cinco
+  // cursos de marketing salían con la foto general del sitio.
+  'marketing-y-comunicacion-farmaceutica': { src: '/img/escuelas/marketing.webp', chica: '/img/escuelas/marketing-640.webp', ancho: 1200, alt: 'Equipo de comunicación farmacéutica revisa piezas educativas para pacientes frente a una pantalla' },
 };
 
 /** Foto ancha con espacio para el texto: ocupa todo el héroe. */
