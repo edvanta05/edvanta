@@ -58,6 +58,8 @@ describe('migración 272: portadas editoriales sobre archivos perdidos', () => {
     const sinEditorial = await cursoConArchivo('Autocuidado de la tiroides', null);
     // Con portada editorial pero fuera de la lista.
     const otro = await cursoConArchivo('Curso de prueba con portada propia', '/img/cursos/portadas-2026/oratoria.webp');
+    // Sin portada editorial, pero en la lista: queda sin portada.
+    const bpm = await cursoConArchivo('Buenas Prácticas de Manufactura (BPM) en la Industria Farmacéutica', null);
 
     await db.exec(sql(MIGRACION));
 
@@ -68,13 +70,18 @@ describe('migración 272: portadas editoriales sobre archivos perdidos', () => {
     expect((await portadaDe(sinEditorial.curso)).cover_file_id).toBe(sinEditorial.archivo);
     expect((await portadaDe(otro.curso)).cover_file_id).toBe(otro.archivo);
 
-    const { rows } = await db.query('SELECT course_id, cover_file_id FROM aula_portadas_retiradas');
-    expect(rows).toEqual([{ course_id: validaciones.curso, cover_file_id: validaciones.archivo }]);
+    expect(await portadaDe(bpm.curso)).toEqual({ cover_file_id: null, cover_url: null });
+
+    const { rows } = await db.query('SELECT course_id, cover_file_id FROM aula_portadas_retiradas ORDER BY course_id');
+    expect(rows).toEqual([
+      { course_id: validaciones.curso, cover_file_id: validaciones.archivo },
+      { course_id: bpm.curso, cover_file_id: bpm.archivo },
+    ]);
     // El archivo no se borra.
     expect((await db.query('SELECT 1 FROM aula_files WHERE id = $1', [validaciones.archivo])).rows).toHaveLength(1);
 
     // Correrla otra vez no cambia nada.
     await db.exec(sql(MIGRACION));
-    expect((await db.query('SELECT count(*)::int AS n FROM aula_portadas_retiradas')).rows[0].n).toBe(1);
+    expect((await db.query('SELECT count(*)::int AS n FROM aula_portadas_retiradas')).rows[0].n).toBe(2);
   });
 });
