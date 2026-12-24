@@ -27,7 +27,7 @@ import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { Boton } from '../components/edvanta/instituciones';
 import { HeroeTexto } from '../components/edvanta/piezasCatalogo';
-import { supabase, supabaseConfigured } from '../lib/supabase';
+import { obtenerSupabase, supabaseConfigured } from '../lib/supabase';
 import { apiUrl } from '../config/api';
 
 const TABLAS_DE_LA_CUENTA = ['profiles'];
@@ -97,6 +97,7 @@ export default function Diagnostico() {
     }
 
     try {
+      const supabase = await obtenerSupabase();
       const { data, error } = await supabase.auth.getSession();
       salida.errorSesion = resumirError(error);
       if (data?.session?.user) {
@@ -115,7 +116,7 @@ export default function Diagnostico() {
     // todas y no se sabe cuál es la que estorba.
     for (const tabla of [...TABLAS_DE_LA_CUENTA, ...TABLAS_DEL_ESPACIO]) {
       try {
-        const { error } = await supabase.from(tabla).select('*').limit(1);
+        const { error } = await (await obtenerSupabase()).from(tabla).select('*').limit(1);
         salida.tablas.push({ tabla, error: resumirError(error) });
       } catch (e) {
         salida.tablas.push({ tabla, error: resumirError(e) });

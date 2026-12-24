@@ -49,6 +49,7 @@ import {
   META_PUBLICACIONES, cuerpoDePublicacion, cuerpoDePublicaciones, datosDePublicacion, descripcionDePublicacion, tituloDePublicacion,
 } from '../lib/html-de-publicacion.js';
 import { cuerpoDeCurso, datosDeCurso, faqDeCurso } from '../lib/html-de-ficha.js';
+import { precargaDeFotoDeCurso } from '../../src/data/edvanta/presentacionDeCurso.js';
 import { articulosDelCurso } from '../lib/articulos-de-cursos.js';
 import { cuerpoDeCatalogo, cursosDelCatalogo, listaDeCursos } from '../lib/html-de-catalogo.js';
 import { cuerpoDePerfil, extrasDePerfil } from '../lib/html-de-perfil.js';
@@ -70,7 +71,7 @@ function resumenConRobots(datos, urls, ruta) {
 
 export function conMetadatos(html, {
   titulo, descripcion, canonical, imagen, tipo = 'website', jsonLd = [], cuerpo = '', indexar = true,
-  datosIniciales = null,
+  datosIniciales = null, precargas = '',
 }) {
   const t = esc(titulo);
   const d = esc(descripcion);
@@ -97,6 +98,9 @@ export function conMetadatos(html, {
   if (!indexar) salida = salida.replace(/<meta name="robots"[^>]*>/, '<meta name="robots" content="noindex, follow" />');
   const extra = [
     indexar || /<meta name="robots"/.test(salida) ? '' : '<meta name="robots" content="noindex, follow" />',
+    // Lo primero del encabezado: la imagen que decide el LCP, para que
+    // el navegador la pida sin esperar a que arranque la aplicación.
+    precargas,
     ...jsonLd.map((datos) => `<script type="application/ld+json" data-prerender>${JSON.stringify(datos).replaceAll('</', '<\\/')}</script>`),
     // Los mismos datos que da la API (/api/ficha/…): la aplicación arranca
     // con ellos y no borra la página mientras pide la ficha (11-dic-2026).
@@ -284,6 +288,7 @@ export function crearRutasPublicas({ db, sitio = '', obtenerPlantilla = async ()
         // La aplicación pinta la ficha desde aquí, sin pasar por «Cargando
         // el curso…» mientras responde la API.
         datosIniciales: { tipo: 'ficha', ref: slug, data: ficha },
+        precargas: precargaDeFotoDeCurso(ficha),
       });
       return aplicacion(res, 200, html);
     } catch (e) {

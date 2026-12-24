@@ -1,0 +1,74 @@
+{
+  "/img/clases/como-ven-pacientes-y-publico-la-farmacia-comunitaria.webp": {
+    "alto": 301,
+    "ancho": 709,
+    "archivo": "HEX-21-409-g002.jpg",
+    "credito": {
+      "fuente": "Hindi AMK, Schafheutle EI, Jacobs S. Health Expect. 2017;21(2):409–28, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1111/hex.12639"
+    },
+    "pmcid": "PMC5867331",
+    "recorte": null
+  },
+  "/img/clases/consejos-del-personal-de-farmacia-al-vender-sin-formula.webp": {
+    "alto": 747,
+    "ancho": 800,
+    "archivo": "pone.0243555.g001.jpg",
+    "credito": {
+      "fuente": "Kuang L, Liu Y, Wei W, et al. PLoS One. 2020;15(12):e0243555, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0243555"
+    },
+    "pmcid": "PMC7728288",
+    "recorte": null
+  },
+  "/img/clases/medicamentos-vendidos-sin-formula-en-farmacias-de-punjab.webp": {
+    "alto": 384,
+    "ancho": 684,
+    "archivo": "pone.0194240.g002.jpg",
+    "credito": {
+      "fuente": "Aziz MM, Masood I, Yousaf M, et al. PLoS One. 2018;13(3):e0194240, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0194240"
+    },
+    "pmcid": "PMC5863987",
+    "recorte": null
+  },
+  "/img/clases/preguntas-y-consejos-al-pedir-un-descongestionante-nasal.webp": {
+    "alto": 388,
+    "ancho": 781,
+    "archivo": "arm-93-00018-g001.jpg",
+    "credito": {
+      "fuente": "Langer B, Kunow C, Dethloff T, et al. Adv Respir Med. 2025;93(3):18, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/arm93030018"
+    },
+    "pmcid": "PMC12190096",
+    "recorte": null
+  },
+  "/img/clases/productos-recomendados-para-el-resfriado-comun.webp": {
+    "alto": 1107,
+    "ancho": 708,
+    "archivo": "12875_2021_1561_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Pietrusiewicz M, Kopa-Stojak PN, Pawliczak R. BMC Fam Pract. 2021;22:216, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12875-021-01561-2"
+    },
+    "pmcid": "PMC8556806",
+    "recorte": null
+  },
+  "/img/clases/razones-del-farmaceutico-para-recomendar-un-producto.webp": {
+    "alto": 365,
+    "ancho": 777,
+    "archivo": "12875_2021_1561_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Pietrusiewicz M, Kopa-Stojak PN, Pawliczak R. BMC Fam Pract. 2021;22:216, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12875-021-01561-2"
+    },
+    "pmcid": "PMC8556806",
+    "recorte": null
+  }
+}

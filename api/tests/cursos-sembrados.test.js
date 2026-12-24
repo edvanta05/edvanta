@@ -201,6 +201,60 @@ describe('cursos de la Escuela de Habilidades Blandas', () => {
   }, 240_000);
 });
 
+// Escuela de Marketing y Comunicación Farmacéutica (250): cinco cursos de
+// cuatro unidades y tres clases. Las clases escritas con la plantilla
+// llegan en las migraciones 251 en adelante.
+describe('cursos de la Escuela de Marketing y Comunicación Farmacéutica', () => {
+  let cursos;
+
+  beforeAll(async () => {
+    cursos = (await pglite.query(
+      `SELECT id, title, status, category, certificate_price FROM aula_courses
+        WHERE area = 'Marketing Farmacéutico' AND kind = 'edvanta' AND deleted_at IS NULL
+        ORDER BY id`,
+    )).rows;
+  });
+
+  it('están los cinco, en borrador, con su categoría y su certificado', () => {
+    expect(cursos.map((c) => c.title)).toEqual([
+      'Curso de Fundamentos del Marketing Farmacéutico',
+      'Curso de Publicidad y Promoción Ética de Medicamentos',
+      'Curso de Visita Médica y Comunicación Basada en Evidencia',
+      'Curso de Marketing Digital Farmacéutico',
+      'Curso de Marketing en Droguerías y Farmacias',
+    ]);
+    expect(cursos.every((c) => c.status === 'borrador' && c.category === 'Marketing farmacéutico' && c.certificate_price === 60000)).toBe(true);
+  });
+
+  it('cuatro unidades y doce clases por curso, ninguna hueca', async () => {
+    const { rows } = await pglite.query(
+      `SELECT c.id,
+              (SELECT COUNT(*)::int FROM aula_modules m WHERE m.course_id = c.id) AS unidades,
+              (SELECT COUNT(*)::int FROM aula_lessons l WHERE l.course_id = c.id) AS clases,
+              (SELECT COUNT(*)::int FROM aula_lessons l WHERE l.course_id = c.id
+                  AND NOT EXISTS (SELECT 1 FROM aula_lesson_blocks b WHERE b.lesson_id = l.id AND b.deleted_at IS NULL)) AS huecas
+         FROM aula_courses c WHERE c.id = ANY($1)`,
+      [cursos.map((c) => c.id)],
+    );
+    expect(rows).toHaveLength(5);
+    for (const r of rows) {
+      expect(r.unidades).toBe(4);
+      expect(r.clases).toBe(12);
+      expect(r.huecas).toBe(0);
+    }
+  });
+
+  it('todos pasan la validación de publicar', async () => {
+    const fallos = [];
+    for (const c of cursos) {
+      const snapshot = await buildSnapshot(db, c.id);
+      const { errors } = validateSnapshot(snapshot, { status: 'borrador', kind: 'edvanta' });
+      if (errors.length) fallos.push(`${c.title}: ${errors.slice(0, 3).map((e) => e.message).join(' | ')}`);
+    }
+    expect(fallos).toEqual([]);
+  }, 240_000);
+});
+
 describe('las categorías con las que se agrupan', () => {
   it('cada curso profesional cae en una, y solo en una', async () => {
     const { rows } = await pglite.query(
@@ -213,12 +267,13 @@ describe('las categorías con las que se agrupan', () => {
     // Una por escuela con cursos propios: si aparece otra, alguien creó
     // una categoría nueva sin decidir dónde encaja.
     const areas = rows.map((r) => r.area).filter(Boolean).sort();
-    expect(areas).toEqual(['Asuntos Regulatorios', 'Calidad', 'Farmacología', 'Habilidades Blandas']);
+    expect(areas).toEqual(['Asuntos Regulatorios', 'Calidad', 'Farmacología', 'Habilidades Blandas', 'Marketing Farmacéutico']);
 
     expect(porArea['Calidad']).toBe(15);               // 10 sembrados + 4 anteriores + manipulación de alimentos (161)
     expect(porArea['Asuntos Regulatorios']).toBe(21);  // 10 + 10 + el que ya existía
     expect(porArea['Farmacología']).toBe(16);          // 12 de farmacología + 4 de farmacoterapia
     expect(porArea['Habilidades Blandas']).toBe(10);   // la escuela de la migración 075
+    expect(porArea['Marketing Farmacéutico']).toBe(5); // los primeros cinco de la escuela (250)
     // Autocuidado de la tiroides se queda fuera a propósito: es para
     // pacientes, no formación profesional.
     expect(porArea['(sin área)']).toBe(1);
@@ -353,8 +408,11 @@ describe('publicación aprobada al arrancar', () => {
     // Desde 183 se aprueba el catálogo completo de Edvanta (antes eran 15:
     // 4 de farmacoterapia, 10 de habilidades blandas y manipulación de
     // alimentos). Todos deben pasar la validación del botón «Publicar».
+    // La Escuela de Marketing (250) llega después de 183 y espera la
+    // lectura de la dirección académica: no tiene aprobación todavía.
     const [{ total }] = (await pglite.query(
-      "SELECT count(*)::int AS total FROM aula_courses WHERE kind = 'edvanta' AND deleted_at IS NULL",
+      `SELECT count(*)::int AS total FROM aula_courses
+        WHERE kind = 'edvanta' AND deleted_at IS NULL AND area IS DISTINCT FROM 'Marketing Farmacéutico'`,
     )).rows;
     expect(total).toBeGreaterThanOrEqual(15);
     const hechos = await publicarAprobados(db);

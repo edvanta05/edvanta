@@ -456,6 +456,30 @@ export const TEXTOS_DE_PORTADA = {
     enlaces: [['Ver los medicamentos', '/medicamentos'], ['Ver los cursos', '/cursos'], ['Ver los artículos', '/articulos']],
   },
 
+/* ── Edvanta Brasil, em português ─────────────────────────── */
+
+  '/br': {
+    titulo: 'O que é Edvanta Brasil',
+    tituloPreguntas: 'Perguntas frequentes',
+    parrafos: [
+      'Edvanta é uma plataforma colombiana de educação farmacêutica. Edvanta Brasil reúne, em português, o material que serve a quem trabalha com medicamentos no Brasil: artigos sobre prática farmacêutica e qualidade, cursos organizados por área profissional e guias para estudar ou consultar no dia a dia.',
+      'A tradução é feita aos poucos e com cuidado. Um texto sobre medicamentos mal traduzido não é apenas um texto ruim: pode induzir a erro. Por isso cada conteúdo passa por revisão antes de ser publicado para busca, e o que ainda está em tradução aparece marcado e fora dos buscadores.',
+      'Há uma diferença que não some na tradução: a norma. A regulação sanitária brasileira é da ANVISA e não coincide com a colombiana. Onde um texto cita uma norma da Colômbia, isso está dito de forma explícita; os conceitos técnicos (documentação, desvio, CAPA, risco, farmacovigilância) são os mesmos, mas o requisito legal aplicável no Brasil é o da ANVISA.',
+    ],
+    lista: [
+      'Artigos: explicações com fonte verificável sobre medicamentos, saúde, qualidade e prática farmacêutica.',
+      'Cursos: formação aplicada por área, com o conteúdo visível antes de qualquer inscrição.',
+      'Guias: materiais mais longos para estudar, revisar e aplicar.',
+    ],
+    preguntas: [
+      { p: "Os certificados de Edvanta valem no Brasil?", r: "São certificados de educação informal emitidos na Colômbia, verificáveis com código e QR. Servem como comprovação de estudo, não como título profissional nem como registro no conselho. O exercício da profissão no Brasil depende do CRF, e nenhum curso substitui esse registro." },
+      { p: "O conteúdo segue a norma brasileira?", r: "Os conceitos técnicos são internacionais e se aplicam em qualquer país. Quando um texto cita uma norma específica, indica de qual país é. Para o requisito legal aplicável no Brasil, a fonte é a ANVISA." },
+      { p: "Por que alguns conteúdos estão em espanhol?", r: "Porque a tradução está em andamento. Preferimos deixar o texto em espanhol a publicar uma versão em português que ainda não foi revisada, sobretudo quando fala de medicamentos." },
+      { p: "É preciso pagar para ler?", r: "Não. Os artigos e os guias são de acesso livre. Os cursos com certificado têm custo, e o valor aparece na página de cada um." },
+    ],
+    enlaces: [['Artigos em português', '/br/artigos'], ['Cursos para o Brasil', '/br/cursos'], ['Guias práticos', '/br/guias']],
+  },
+
   /* ── Hubs del grafo profesional ───────────────────────────── */
 
   '/carreras': {
@@ -778,7 +802,7 @@ export function htmlDeTextoDePortada(texto) {
   const parrafos = (texto.parrafos || []).map((p) => `<p>${esc(p)}</p>`).join('');
   const lista = (texto.lista || []).length ? `<ul>${texto.lista.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '';
   const preguntas = (texto.preguntas || []).length
-    ? `<h3>Preguntas frecuentes</h3>${texto.preguntas.map(({ p, r }) => `<h4>${esc(p)}</h4><p>${esc(r)}</p>`).join('')}` : '';
+    ? `<h3>${esc(texto.tituloPreguntas || 'Preguntas frecuentes')}</h3>${texto.preguntas.map(({ p, r }) => `<h4>${esc(p)}</h4><p>${esc(r)}</p>`).join('')}` : '';
   const enlaces = (texto.enlaces || []).length
     ? `<ul>${texto.enlaces.map(([t, u]) => `<li><a href="${esc(u)}">${esc(t)}</a></li>`).join('')}</ul>` : '';
   return `<section><h2>${esc(texto.titulo)}</h2>${parrafos}${lista}${preguntas}${enlaces}</section>`;

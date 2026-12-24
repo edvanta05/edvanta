@@ -1,0 +1,19 @@
+Fuentes alojadas en edvanta.co
+==============================
+
+Inter        · SIL Open Font License 1.1 · https://github.com/rsms/inter
+             Copyright (c) 2016 The Inter Project Authors.
+
+Manrope      · SIL Open Font License 1.1 · https://github.com/sharanda/manrope
+             Copyright (c) 2018 The Manrope Project Authors.
+
+Los dos archivos .woff2 de esta carpeta son el subconjunto latino de las
+versiones variables publicadas por Google Fonts. La licencia permite
+alojarlos y servirlos desde este dominio; no se venden por separado y
+conservan este aviso de copyright.
+
+Texto completo de la licencia: https://openfontlicense.org
+
+Los archivos -es.woff2 son el mismo subconjunto recortado a los
+caracteres que escribe el sitio (scripts/fuentes-subconjunto.mjs).
+Los -latin.woff2 se conservan como original para volver a recortarlos.

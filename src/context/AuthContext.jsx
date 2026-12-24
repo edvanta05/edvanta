@@ -17,7 +17,7 @@
  */
 
 import { createContext, useContext, useState, useEffect, useCallback, useMemo, useRef } from 'react';
-import { supabase, requireSupabase, supabaseConfigured } from '../lib/supabase';
+import { requireSupabase, supabaseConfigured, haySesionGuardada } from '../lib/supabase';
 import { apiUrl } from '../config/api';
 import { authRedirect, safeNextPath } from '../lib/authRedirect';
 
@@ -47,12 +47,17 @@ export function AuthProvider({ children }) {
   const hadSupabaseUserRef = useRef(false);
 
   useEffect(() => {
-    if (!supabaseConfigured) {
+    // Quien llega de Google a leer un artículo no tiene sesión ni va a
+    // entrar: no se le descargan los 203 KB de Supabase (23-dic-2026).
+    // Se cargan solo si ya hay sesión guardada o si vuelve de Google;
+    // cuando alguien pulsa «entrar», lo carga esa misma acción.
+    if (!supabaseConfigured || !haySesionGuardada()) {
       setLoading(false);
       return undefined;
     }
-    const client = requireSupabase();
     let settled = false;
+    let vivo = true;
+    let listener = null;
     const settle = () => {
       if (!settled) {
         settled = true;
@@ -68,25 +73,29 @@ export function AuthProvider({ children }) {
       `${window.location.hash}${window.location.search}`,
     );
 
-    const { data: listener } = client.auth.onAuthStateChange((event, nextSession) => {
-      setSession(nextSession);
-      setUser(nextSession?.user || null);
-      if (!nextSession) setProfile(null);
-      if (event === 'INITIAL_SESSION' || event === 'SIGNED_IN' || event === 'TOKEN_REFRESHED' || !traeCredenciales) {
-        settle();
-      }
-    });
+    requireSupabase().then((client) => {
+      if (!vivo) return;
+      listener = client.auth.onAuthStateChange((event, nextSession) => {
+        setSession(nextSession);
+        setUser(nextSession?.user || null);
+        if (!nextSession) setProfile(null);
+        if (event === 'INITIAL_SESSION' || event === 'SIGNED_IN' || event === 'TOKEN_REFRESHED' || !traeCredenciales) {
+          settle();
+        }
+      }).data;
 
-    client.auth.getSession().then(({ data }) => {
-      setSession(data.session);
-      setUser(data.session?.user || null);
-      if (!traeCredenciales) settle();
-    });
+      client.auth.getSession().then(({ data }) => {
+        setSession(data.session);
+        setUser(data.session?.user || null);
+        if (!traeCredenciales) settle();
+      });
+    }, settle);
 
     // Red de seguridad: si el evento no llega, no se queda «Entrando…»
     // para siempre. Con credenciales en la dirección se da más margen.
     const timeout = setTimeout(settle, traeCredenciales ? 10_000 : 2_000);
     return () => {
+      vivo = false;
       clearTimeout(timeout);
       listener?.subscription?.unsubscribe();
     };
@@ -97,7 +106,7 @@ export function AuthProvider({ children }) {
       setProfile(null);
       return null;
     }
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { data, error } = await client
       .from('profiles')
       .select('*')
@@ -136,7 +145,7 @@ export function AuthProvider({ children }) {
 
   const register = useCallback(async ({ name, email, password, privacyAccepted, redirectPath = '/mi-espacio', consentScope = 'health' }) => {
     setAuthError('');
-    const client = requireSupabase();
+    const client = await requireSupabase();
     if (!privacyAccepted) {
       setAuthError('Debes aceptar los términos y la política de privacidad.');
       return { error: 'Debes aceptar los términos y la política de privacidad.' };
@@ -175,7 +184,7 @@ export function AuthProvider({ children }) {
 
   const login = useCallback(async (email, password) => {
     setAuthError('');
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { data, error } = await client.auth.signInWithPassword({ email, password });
     if (error) {
       setAuthError(error.message);
@@ -195,7 +204,7 @@ export function AuthProvider({ children }) {
    */
   const loginWithGoogle = useCallback(async ({ redirectPath = '/mi-espacio', next } = {}) => {
     setAuthError('');
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const safeNext = next ? safeNextPath(next, '') : '';
     const destino = safeNext
       ? `${redirectPath}?next=${encodeURIComponent(safeNext)}`
@@ -219,7 +228,7 @@ export function AuthProvider({ children }) {
 
   const resetPassword = useCallback(async email => {
     setAuthError('');
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { error } = await client.auth.resetPasswordForEmail(email, {
       redirectTo: `${window.location.origin}/mi-espacio?reset=true`,
     });
@@ -232,7 +241,7 @@ export function AuthProvider({ children }) {
 
   const resendConfirmationEmail = useCallback(async (email, redirectPath = '/mi-espacio') => {
     setAuthError('');
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { error } = await client.auth.resend({
       type: 'signup',
       email,
@@ -247,7 +256,7 @@ export function AuthProvider({ children }) {
 
   const updatePassword = useCallback(async newPassword => {
     setAuthError('');
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { error } = await client.auth.updateUser({ password: newPassword });
     if (error) {
       setAuthError(error.message);
@@ -276,7 +285,7 @@ export function AuthProvider({ children }) {
       });
     } catch { /* sin red: se cierra lo que se pueda */ }
     try {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       await client.auth.signOut();
     } catch { /* Supabase no configurado o sin red: igual se limpia lo local */ }
     setUser(null);
@@ -294,7 +303,7 @@ export function AuthProvider({ children }) {
 
   const updateProfile = useCallback(async patch => {
     if (!user) return { error: 'Sin sesión' };
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { data, error } = await client
       .from('profiles')
       .update({ ...patch, updated_at: new Date().toISOString() })
@@ -308,7 +317,7 @@ export function AuthProvider({ children }) {
 
   const requestAccountDeletion = useCallback(async () => {
     if (!user) return { error: 'Sin sesión' };
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { error } = await client.rpc('request_account_deletion');
     if (error) return { error: error.message };
     return { ok: true };
@@ -316,7 +325,7 @@ export function AuthProvider({ children }) {
 
   const exportMyData = useCallback(async () => {
     if (!user) return { error: 'Sin sesión' };
-    const client = requireSupabase();
+    const client = await requireSupabase();
     const { data, error } = await client.rpc('export_my_data');
     if (error) return { error: error.message };
     return { data };
@@ -344,7 +353,7 @@ export function AuthProvider({ children }) {
     if (academiaExchangeRef.current) return academiaExchangeRef.current;
 
     const request = (async () => {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       const { data } = await client.auth.getSession();
       const accessToken = data?.session?.access_token;
       if (!accessToken) return '';
@@ -459,7 +468,7 @@ export function AuthProvider({ children }) {
   const academiaLinkSupabase = useCallback(async password => {
     setAcademiaLoading(true);
     try {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       const { data } = await client.auth.getSession();
       const accessToken = data?.session?.access_token;
       if (!accessToken) throw new Error('Tu sesión de Edvanta no está disponible. Vuelve a entrar.');

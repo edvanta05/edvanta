@@ -1,0 +1,74 @@
+{
+  "/img/clases/aciertos-al-elegir-un-medicamento-de-venta-libre.webp": {
+    "alto": 500,
+    "ancho": 800,
+    "archivo": "pone.0329725.g004.jpg",
+    "credito": {
+      "fuente": "Liu L, Becker MW, Singh S, et al. PLoS One. 2026;21(2):e0329725, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0329725"
+    },
+    "pmcid": "PMC12863541",
+    "recorte": null
+  },
+  "/img/clases/catalogo-de-autocuidado-frente-a-guias-por-categoria.webp": {
+    "alto": 827,
+    "ancho": 751,
+    "archivo": "210_2024_3571_Fig6_HTML.jpg",
+    "credito": {
+      "fuente": "Barlage L, Seifert R. Naunyn Schmiedebergs Arch Pharmacol. 2024;398(5):5195–211, figura 6",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00210-024-03571-0"
+    },
+    "pmcid": "PMC11985653",
+    "recorte": null
+  },
+  "/img/clases/pasos-para-clasificar-productos-por-margen.webp": {
+    "alto": 631,
+    "ancho": 789,
+    "archivo": "gr1.jpg",
+    "credito": {
+      "fuente": "Jelić AG, Vučenović VT, Vučenović S, et al. Explor Res Clin Soc Pharm. 2026;22:100727, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.rcsop.2026.100727"
+    },
+    "pmcid": "PMC12993228",
+    "recorte": null
+  },
+  "/img/clases/precio-del-mismo-medicamento-en-distintos-puntos-de-venta.webp": {
+    "alto": 563,
+    "ancho": 777,
+    "archivo": "ajtmh.22-0692f6.jpg",
+    "credito": {
+      "fuente": "Pisani E, Dewi A, Palagyi A, et al. Am J Trop Med Hyg. 2023;108(6):1287–99, figura 6",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.4269/ajtmh.22-0692"
+    },
+    "pmcid": "PMC10540131",
+    "recorte": null
+  },
+  "/img/clases/precio-y-dosis-diaria-de-preparados-de-equinacea.webp": {
+    "alto": 420,
+    "ancho": 690,
+    "archivo": "210_2024_3634_Fig6_HTML.jpg",
+    "credito": {
+      "fuente": "Groß C, Seifert R. Naunyn Schmiedebergs Arch Pharmacol. 2024;398(5):5743–56, figura 6",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00210-024-03634-2"
+    },
+    "pmcid": "PMC11985562",
+    "recorte": null
+  },
+  "/img/clases/ventas-semanales-de-venta-libre-en-suecia.webp": {
+    "alto": 484,
+    "ancho": 656,
+    "archivo": "pone.0253944.g003.jpg",
+    "credito": {
+      "fuente": "Karlsson P, Nakitanda AO, Löfling L, et al. PLoS One. 2021;16(8):e0253944, figura 3A",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0253944"
+    },
+    "pmcid": "PMC8362980",
+    "recorte": "0,0,656,484"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "/img/clases/acciones-de-seguridad-despues-de-la-aprobacion.webp": {
+    "alto": 384,
+    "ancho": 780,
+    "archivo": "jamanetwopen-e2553764-g001.jpg",
+    "credito": {
+      "fuente": "Mooghali M, Wallach JD, Mitchell AP, et al. JAMA Netw Open. 2026;9(1):e2553764, figura",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2025.53764"
+    },
+    "pmcid": "PMC12801081",
+    "recorte": null
+  },
+  "/img/clases/diagrama-de-flujo-de-un-ensayo-aleatorizado.webp": {
+    "alto": 691,
+    "ancho": 796,
+    "archivo": "pmed.1004587.g001.jpg",
+    "credito": {
+      "fuente": "Hopewell S, Chan AW, Collins GS, et al. PLoS Med. 2025;22(4):e1004587, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pmed.1004587"
+    },
+    "pmcid": "PMC11996237",
+    "recorte": null
+  },
+  "/img/clases/prevalencia-de-conclusiones-enganosas-en-ensayos.webp": {
+    "alto": 268,
+    "ancho": 780,
+    "archivo": "jamanetwopen-e2135765-g003.jpg",
+    "credito": {
+      "fuente": "Ito C, Hashimoto A, Uemura K, et al. JAMA Netw Open. 2021;4(12):e2135765, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2021.35765"
+    },
+    "pmcid": "PMC8652604",
+    "recorte": null
+  },
+  "/img/clases/razones-para-no-reportar-reacciones-adversas.webp": {
+    "alto": 434,
+    "ancho": 709,
+    "archivo": "BCP-92-2797-g001.jpg",
+    "credito": {
+      "fuente": "Strobel FA, Stammschulte T, Beeler PE. Br J Clin Pharmacol. 2026;92(8):2797–808, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1002/bcp.70543"
+    },
+    "pmcid": "PMC13421059",
+    "recorte": null
+  },
+  "/img/clases/tres-formas-de-presentar-el-beneficio-de-un-antihipertensivo.webp": {
+    "alto": 620,
+    "ancho": 633,
+    "archivo": "pone.0009469.g002.jpg",
+    "credito": {
+      "fuente": "Carling CLL, Kristoffersen DT, Oxman AD, et al. PLoS One. 2010;5(3):e9469, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0009469"
+    },
+    "pmcid": "PMC2830888",
+    "recorte": null
+  },
+  "/img/clases/vacuna-de-influenza-y-eventos-cardiovasculares-por-subgrupo.webp": {
+    "alto": 773,
+    "ancho": 1400,
+    "archivo": "jamanetwopen-e228873-g002.jpg",
+    "credito": {
+      "fuente": "Behrouzi B, Bhatt DL, Cannon CP, et al. JAMA Netw Open. 2022;5(4):e228873, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2022.8873"
+    },
+    "pmcid": "PMC9055450",
+    "recorte": null
+  }
+}

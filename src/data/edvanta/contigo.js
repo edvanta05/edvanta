@@ -51,6 +51,29 @@ export const CONTIGO = {
   imagenAlt: 'Química farmacéutica explicando una cartilla educativa a pacientes y cuidadores',
 };
 
+/**
+ * El héroe de /contigo. Vive aquí, y no dentro del componente, porque
+ * lo escriben dos sitios: React, al montar la página, y el
+ * prerenderizado, que lo deja ya en el HTML para que la foto no espere
+ * a que cargue la aplicación (scripts/lib/enlaces-del-inicio.mjs). Si
+ * los dos no dicen lo mismo, la página salta al montar; lo compara
+ * src/__tests__/contigo-heroe.test.jsx.
+ */
+export const CONTIGO_HEROE = {
+  eyebrow: 'Edvanta Contigo',
+  titulo: ['Tu salud merece un espacio ', 'que te acompañe'],
+  lead: 'Guías, cursos y herramientas para comprender tu tratamiento y organizar tu cuidado.',
+  foto: 'contigo-acompanamiento',
+  alt: 'Una química farmacéutica con bata conversa con una paciente en una sala luminosa y le toma la mano',
+  acciones: [
+    { texto: 'Ver las guías', href: '#guias', tono: 'p' },
+    { texto: 'Encuentra tu ruta', href: '#rutas', tono: 's' },
+  ],
+  aviso: 'Educación y herramientas. No diagnostica ni modifica tu tratamiento.',
+  flotante: { arriba: 'Descarga gratuita', texto: 'Cómo tomar la levotiroxina', to: '/recurso/levotiroxina' },
+  migas: [['Inicio', '/'], ['Edvanta Contigo', '']],
+};
+
 /** Las seis rutas, con la única abierta y las demás en lista de interés. */
 export const CONTIGO_RUTAS = RUTAS_BASE.map((r) => {
   const slug = SLUG[r.slug] || r.slug;

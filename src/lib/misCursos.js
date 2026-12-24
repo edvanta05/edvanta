@@ -40,7 +40,9 @@ export function pareceHaberEntrado() {
 async function abrirSesionDeAula() {
   if (!pareceHaberEntrado()) return false;
   try {
-    const { supabase } = await import('./supabase');
+    const { obtenerSupabase, haySesionGuardada } = await import('./supabase');
+    if (!haySesionGuardada()) return false;
+    const supabase = await obtenerSupabase();
     if (!supabase) return false;
     const { data } = await supabase.auth.getSession();
     const accessToken = data?.session?.access_token;

@@ -204,6 +204,14 @@ describe('migraciones de experiencias y clases abiertas', () => {
       const f = filas.find((x) => x.title === c.titulo && (!c.unidad || x.unidad === c.unidad));
       expect(f?.n, `${c.unidad || ''} ${c.titulo}`).toBe(1);
     }
+    // Un curso en borrador (por ejemplo, los de la Escuela de Marketing mientras
+    // se escriben) guarda sus clases sin publicarlas: la migración no puede
+    // haberle creado una versión publicada.
+    const [curso] = await many(db, 'SELECT status, current_version_id FROM aula_courses WHERE id = $1', [id]);
+    if (curso.status === 'borrador') {
+      expect(curso.current_version_id, `${paquete.CURSO} sigue en borrador`).toBeNull();
+      return;
+    }
     // Un curso puede venir en varios paquetes (por ejemplo, farmacologia-snc-1 a 5):
     // cada clase de este paquete debe estar publicada con su experiencia.
     const [v] = await many(db, 'SELECT v.snapshot FROM aula_courses c JOIN aula_course_versions v ON v.id = c.current_version_id WHERE c.id = $1', [id]);

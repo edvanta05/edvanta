@@ -121,6 +121,7 @@ export const F = {
   setmelanotidaFase3: pubmed('Clément K, van den Akker E, Argente J, Bahm A, Chung WK, Connors H, et al. Efficacy and safety of setmelanotide, an MC4R agonist, in individuals with severe obesity due to LEPR or POMC deficiency: single-arm, open-label, multicentre, phase 3 trials. Lancet Diabetes Endocrinol. 2020;8(12):960-970. doi:10.1016/S2213-8587(20)30364-8', 33137293),
 
   // ── Farmacoquímica y farmacología básica (PubMed) ──
+  collin1970: pubmed('Collin DT, Hartley D, Jack D, Lunts LH, Press JC, Ritchie AC, et al. Saligenin analogs of sympathomimetic catecholamines. J Med Chem. 1970;13(4):674-80. doi:10.1021/jm00298a022', 5452431),
   lau2015: pubmed('Lau J, Bloch P, Schäffer L, Pettersson I, Spetzler J, Kofoed J, et al. Discovery of the Once-Weekly Glucagon-Like Peptide-1 (GLP-1) Analogue Semaglutide. J Med Chem. 2015;58(18):7370-80. doi:10.1021/acs.jmedchem.5b00726', 26308095),
   knudsen2000: pubmed('Knudsen LB, Nielsen PF, Huusfeldt PO, Johansen NL, Madsen K, Pedersen FZ, et al. Potent derivatives of glucagon-like peptide-1 with pharmacokinetic properties suitable for once daily administration. J Med Chem. 2000;43(9):1664-9. doi:10.1021/jm9909645', 10794683),
   coskun2018: pubmed('Coskun T, Sloop KW, Loghin C, Alsina-Fernandez J, Urva S, Bokvist KB, et al. LY3298176, a novel dual GIP and GLP-1 receptor agonist for the treatment of type 2 diabetes mellitus: From discovery to clinical proof of concept. Mol Metab. 2018;18:3-14. doi:10.1016/j.molmet.2018.09.009', 30473097),

@@ -35,7 +35,7 @@ export function ProfessionalProvider({ children }) {
     setLoading(true);
     setWorkspaceError('');
     try {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       const [profileResult, coursesResult, resourcesResult, pathsResult] = await Promise.all([
         client.from('professional_profiles').select('*').eq('user_id', user.id).maybeSingle(),
         client.from('saved_courses').select('*').eq('user_id', user.id).order('saved_at', { ascending: false }),
@@ -66,7 +66,7 @@ export function ProfessionalProvider({ children }) {
   const upsertProfessionalProfile = useCallback(async patch => {
     if (!user) return { error: 'Debes iniciar sesión.' };
     try {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       const payload = {
         user_id: user.id,
         display_name: patch.display_name || professionalProfile?.display_name || accountProfile?.full_name || user.email?.split('@')[0],
@@ -94,7 +94,7 @@ export function ProfessionalProvider({ children }) {
     if (!destinationUrl) return { error: 'Este curso no tiene un enlace disponible.' };
 
     try {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       const payload = {
         user_id: user.id,
         course_id: String(course.id || course.slug),
@@ -120,7 +120,7 @@ export function ProfessionalProvider({ children }) {
   const removeCourse = useCallback(async courseId => {
     if (!user) return { error: 'AUTH_REQUIRED' };
     try {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       const { error } = await client.from('saved_courses').delete().eq('user_id', user.id).eq('course_id', String(courseId));
       if (error) throw error;
       setSavedCourses(current => current.filter(item => item.course_id !== String(courseId)));
@@ -136,7 +136,7 @@ export function ProfessionalProvider({ children }) {
     if (!destinationUrl) return { error: 'Este recurso no tiene un enlace disponible.' };
 
     try {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       const payload = {
         user_id: user.id,
         resource_id: String(resource.id || resource.slug),
@@ -161,7 +161,7 @@ export function ProfessionalProvider({ children }) {
   const removeResource = useCallback(async resourceId => {
     if (!user) return { error: 'AUTH_REQUIRED' };
     try {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       const { error } = await client.from('saved_resources').delete().eq('user_id', user.id).eq('resource_id', String(resourceId));
       if (error) throw error;
       setSavedResources(current => current.filter(item => item.resource_id !== String(resourceId)));
@@ -174,7 +174,7 @@ export function ProfessionalProvider({ children }) {
   const startLearningPath = useCallback(async path => {
     if (!user) return { error: 'AUTH_REQUIRED' };
     try {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       const payload = {
         user_id: user.id,
         path_slug: path.slug,
@@ -199,7 +199,7 @@ export function ProfessionalProvider({ children }) {
   const updateLearningPath = useCallback(async (pathSlug, patch) => {
     if (!user) return { error: 'AUTH_REQUIRED' };
     try {
-      const client = requireSupabase();
+      const client = await requireSupabase();
       const { data, error } = await client
         .from('user_learning_paths')
         .update(patch)

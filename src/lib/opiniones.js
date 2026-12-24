@@ -19,7 +19,9 @@ const BASE = '/api/aula/opiniones';
 
 async function abrirSesionDeAula() {
   try {
-    const { supabase } = await import('./supabase');
+    const { obtenerSupabase, haySesionGuardada } = await import('./supabase');
+    if (!haySesionGuardada()) return false;
+    const supabase = await obtenerSupabase();
     if (!supabase) return false;
     const { data } = await supabase.auth.getSession();
     const token = data?.session?.access_token;

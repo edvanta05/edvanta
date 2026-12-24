@@ -87,7 +87,7 @@ export function NutriFstChat() {
   };
 
   const clearChat = async () => {
-    const client = requireSupabase();
+    const client = await requireSupabase();
     if (!user) return;
     await client.from('chat_history').delete().eq('user_id', user.id);
   };

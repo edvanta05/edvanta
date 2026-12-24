@@ -103,9 +103,25 @@ const icono = (nombre, clase = 'i') => {
  * compara src/__tests__/inicio-nuevo.test.jsx. El buscador ya funciona
  * como formulario; el menú, las sugerencias y el carrito llegan con React.
  */
-export function encabezadoDelInicio() {
+/**
+ * Las precargas del inicio: la imagen de la primera lámina (23-dic-2026).
+ *
+ * Es el elemento LCP del inicio. Aunque el HTML ya la trae con
+ * fetchpriority="high", el navegador no la descubre hasta llegar al
+ * cuerpo; anunciada en el encabezado, su descarga empieza unos 70 ms
+ * antes. Son dos avisos con el mismo «media» que el <picture>, para que
+ * el celular no se baje además la versión de escritorio.
+ */
+export function precargasDelInicio() {
+  const im = LAMINAS[0].imagen;
+  return `<link rel="preload" as="image" href="${esc(im.movil)}" media="${MEDIA_MOVIL}" fetchpriority="high">`
+    + `<link rel="preload" as="image" href="${esc(im.src)}" imagesrcset="${esc(im.srcSet)}" imagesizes="${esc(im.sizes)}"`
+    + ` media="not all and ${MEDIA_MOVIL}" fetchpriority="high">`;
+}
+
+export function encabezadoDelInicio(publicoActual = '/escuelas') {
   const publicos = PUBLICOS_DE_LA_CABECERA
-    .map(([texto, href], i) => `<a${i ? '' : ' class="cur" aria-current="true"'} href="${esc(href)}">${esc(texto)}</a>`).join('');
+    .map(([texto, href]) => `<a${href === publicoActual ? ' class="cur" aria-current="true"' : ''} href="${esc(href)}">${esc(texto)}</a>`).join('');
   return '<div class="pg encabezado">'
     + `<nav class="util" aria-label="Públicos y servicios"><div class="wrap">${publicos}`
     + `<a class="r hm" href="/certificados">${icono('BadgeCheck')}Verificar certificado</a>`
@@ -180,7 +196,96 @@ ${articulosPacientes.length ? `<section><h2>Artículos de salud para pacientes</
 </div></div></div></main></div>`;
 }
 
+/**
+ * El héroe de /contigo, ya escrito en el HTML.
+ *
+ * Por qué: la foto de este héroe era el elemento que Google cronometra
+ * y la pintaba React, así que el navegador no sabía de ella hasta que
+ * la aplicación montaba. En el celular eso costaba 2,7 segundos
+ * (medido el 23-dic-2026). Con el héroe en el HTML, la foto se pide
+ * desde el primer byte, igual que en el inicio.
+ *
+ * Las etiquetas y las clases son las de SiteHeader.jsx y de
+ * PacientesPg.jsx (Migas, HeroFoto, Antetitulo, Boton, Aviso,
+ * Flotante): así nada salta cuando la aplicación reemplaza este HTML.
+ * Lo compara src/__tests__/contigo-heroe.test.jsx. Los textos salen de
+ * CONTIGO_HEROE, que es el mismo que usa el componente.
+ */
+export function heroeDeContigo(h, extra = '') {
+  const IMG = '/img/pacientes';
+  // Las reglas de .pc-migas viven en la hoja de esta ruta, que llega con
+  // React: sin ellas las migas se apilaban en tres líneas. El estilo va
+  // aquí encima para que se vean en fila desde el primer pintado.
+  const EN_FILA = 'display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0';
+  const migas = h.migas.map(([texto, to], i) => `<li style="${EN_FILA}">${i ? icono('ChevronRight') : ''}`
+    + (to ? `<a href="${esc(to)}">${esc(texto)}</a>` : `<span aria-current="page">${esc(texto)}</span>`)
+    + '</li>').join('');
+  const acciones = h.acciones
+    .map((a) => `<a class="bt ${esc(a.tono)}" href="${esc(a.href)}">${esc(a.texto)}<i>${icono('ArrowRight')}</i></a>`)
+    .join('');
+  const fl = h.flotante;
+  // data-inicio: este <main> ya trae las clases del diseño, no los
+  // estilos del texto pelado (scripts/lib/contenido-estatico.mjs).
+  return `<div class="contigo-page min-h-screen bg-white">${encabezadoDelInicio('/contigo')}<main data-inicio><div class="pg bp">`
+    + `<nav class="pc-migas" aria-label="Ruta de navegación"><div class="wrap"><ol style="${EN_FILA};gap:.5rem">${migas}</ol></div></nav>`
+    + '<section class="ha m" data-sin-revelado=""><picture>'
+    + `<source media="(max-width:900px)" srcset="${IMG}/${esc(h.foto)}-movil.webp">`
+    + `<img class="ph" src="${IMG}/${esc(h.foto)}.webp"`
+    + ` srcset="${IMG}/${esc(h.foto)}-1200.webp 1200w, ${IMG}/${esc(h.foto)}.webp 1920w"`
+    + ` sizes="100vw" width="1920" height="815" alt="${esc(h.alt)}" loading="eager" fetchpriority="high" decoding="async">`
+    + '</picture><div class="wrap"><div class="tx">'
+    + `<span class="ey">${icono('Heart')}${esc(h.eyebrow)}</span>`
+    + `<h1 class="h1 md">${esc(h.titulo[0])}<em>${esc(h.titulo[1])}</em></h1>`
+    + `<p class="ld">${esc(h.lead)}</p>`
+    + `<div class="act">${acciones}</div>`
+    + `<ul class="pf"><li>${icono('ShieldCheck')}${esc(h.aviso)}</li></ul>`
+    + '</div>'
+    + `<a class="fl" href="${esc(fl.to)}">${icono('Download')}`
+    + `<span><small>${esc(fl.arriba)}</small><strong>${esc(fl.texto)}</strong></span>${icono('ArrowRight', 'i go2')}</a>`
+    + '</div></section>'
+    + (extra ? `<div class="sec t"><div class="wrap enlaces-del-inicio">${extra}</div></div>` : '')
+    + '</div></main></div>';
+}
+
+/**
+ * Las precargas de /contigo: la foto del héroe, con el mismo «media»
+ * que su <picture>, para que el celular no se baje la de escritorio.
+ */
+export function precargasDeContigo(h) {
+  const IMG = '/img/pacientes';
+  return `<link rel="preload" as="image" href="${IMG}/${esc(h.foto)}-movil.webp" media="(max-width:900px)" fetchpriority="high">`
+    + `<link rel="preload" as="image" href="${IMG}/${esc(h.foto)}.webp"`
+    + ` imagesrcset="${IMG}/${esc(h.foto)}-1200.webp 1200w, ${IMG}/${esc(h.foto)}.webp 1920w" imagesizes="100vw"`
+    + ' media="not all and (max-width:900px)" fetchpriority="high">';
+}
+
 /** Lo que se suma al cuerpo estático de /contigo: grupos de apoyo y artículos. */
 export function extraDeContigo({ comunidades = [], articulosPacientes = [] }) {
   return `${comunidades.length ? `<h2>Grupos de apoyo gratuitos</h2>${lista(comunidades.map((c) => [c.titulo, c.ruta]))}` : ''}${articulosPacientes.length ? `<h2>Artículos para pacientes</h2>${lista(articulosPacientes.map((a) => [a.title, `/articulos/${a.slug}`]))}` : ''}`;
+}
+
+/**
+ * Fotos que mandan en la pantalla de algunas páginas y que React pinta
+ * cuando ya montó: el navegador no sabe de ellas hasta ese momento, así
+ * que llegan tarde y marcan el LCP.
+ *
+ * La lista es corta a propósito. Solo entra una página cuando se midió
+ * que su LCP ES esa foto; precargar donde el LCP es texto hace daño: en
+ * /guias y /sobre-edvanta la prueba del 23-dic-2026 pasó de 390 ms a
+ * 4.880 ms, porque la foto le quitaba red al texto y encima se volvía
+ * ella misma el elemento más grande.
+ *
+ * Hoy está vacía: /contigo, que era su único caso, pasó a traer su
+ * héroe entero en el HTML (heroeDeContigo), que es mejor todavía. La
+ * lista se queda porque la próxima página así se arregla en una línea.
+ */
+export const FOTOS_QUE_LLEGAN_TARDE = {};
+
+/** El <link rel=preload> de una ruta, o cadena vacía si no está en la lista. */
+export function precargaDeFotoTardia(ruta) {
+  const foto = FOTOS_QUE_LLEGAN_TARDE[ruta];
+  if (!foto) return '';
+  const esc = (t) => String(t ?? '').replaceAll('&', '&amp;').replaceAll('"', '&quot;');
+  const media = foto.media ? ` media="${esc(foto.media)}"` : '';
+  return `<link rel="preload" as="image" href="${esc(foto.src)}"${media} fetchpriority="high">`;
 }

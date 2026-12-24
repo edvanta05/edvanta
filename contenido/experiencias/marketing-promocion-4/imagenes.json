@@ -1,0 +1,74 @@
+{
+  "/img/clases/cartas-de-la-fda-por-promocion-de-medicamentos.webp": {
+    "alto": 391,
+    "ancho": 600,
+    "archivo": "1472-6963-13-27-2.jpg",
+    "credito": {
+      "fuente": "Nguyen D, Seoane-Vazquez E, Rodriguez-Monguio R, et al. BMC Health Serv Res. 2013;13:27, figura 2",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.1186/1472-6963-13-27"
+    },
+    "pmcid": "PMC3582490",
+    "recorte": null
+  },
+  "/img/clases/cumplimiento-de-dos-catalogos-de-farmacias-en-linea.webp": {
+    "alto": 449,
+    "ancho": 678,
+    "archivo": "210_2024_3370_Fig8_HTML.jpg",
+    "credito": {
+      "fuente": "Barlage L, Seifert R. Naunyn Schmiedebergs Arch Pharmacol. 2024;398(2):1925–47, figura 8",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00210-024-03370-7"
+    },
+    "pmcid": "PMC11825602",
+    "recorte": null
+  },
+  "/img/clases/metodo-para-auditar-un-catalogo-de-farmacia-en-linea.webp": {
+    "alto": 367,
+    "ancho": 750,
+    "archivo": "210_2024_3370_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Barlage L, Seifert R. Naunyn Schmiedebergs Arch Pharmacol. 2024;398(2):1925–47, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00210-024-03370-7"
+    },
+    "pmcid": "PMC11825602",
+    "recorte": null
+  },
+  "/img/clases/riesgos-de-la-semaglutida-en-videos-de-youtube.webp": {
+    "alto": 351,
+    "ancho": 800,
+    "archivo": "infodemiology_v5i1e59767_fig3.jpg",
+    "credito": {
+      "fuente": "Yeung AWK, Hammerle FP, Behrens S, et al. JMIR Infodemiology. 2025;5:e59767, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/59767"
+    },
+    "pmcid": "PMC12015341",
+    "recorte": null
+  },
+  "/img/clases/sistemas-de-quejas-y-sanciones-en-reino-unido-y-suecia.webp": {
+    "alto": 895,
+    "ancho": 784,
+    "archivo": "pmed.1001785.g001.jpg",
+    "credito": {
+      "fuente": "Zetterqvist AV, Merlo J, Mulinari S. PLoS Med. 2015;12(2):e1001785, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pmed.1001785"
+    },
+    "pmcid": "PMC4331559",
+    "recorte": null
+  },
+  "/img/clases/ubicacion-de-la-informacion-de-riesgo-en-facebook.webp": {
+    "alto": 450,
+    "ancho": 800,
+    "archivo": "jmir_v27i1e67361_fig1.jpg",
+    "credito": {
+      "fuente": "Amoozegar JB, Williams P, Giombi KC, et al. J Med Internet Res. 2025;27:e67361, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/67361"
+    },
+    "pmcid": "PMC11979525",
+    "recorte": null
+  }
+}

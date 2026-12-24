@@ -28,7 +28,7 @@ import {
   EncuestaRapida, FilaDeCatalogo, ServiciosPlegados, TarjetaArticulo, TarjetaLibro, useArticulosRecientes,
 } from '../../components/edvanta/catalogo';
 import {
-  CONTIGO_FAQ, CONTIGO_PASOS, CONTIGO_PLANES, RED_PROFESIONAL,
+  CONTIGO_FAQ, CONTIGO_HEROE, CONTIGO_PASOS, CONTIGO_PLANES, RED_PROFESIONAL,
 } from '../../data/edvanta/contigo';
 import { GRUPOS_FST, ROLES_PACIENTES, tienePortadaPrestada } from '../../data/edvanta/catalogoInicio';
 import { ebooks, servicios as SERVICIOS_FST } from '../../data/fst';
@@ -262,21 +262,22 @@ export default function ContigoHome() {
       <SiteHeader />
       <main>
         <Pg>
-          <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo' }]} />
+          <Migas items={CONTIGO_HEROE.migas.map(([label, to]) => (to ? { label, to } : { label }))} />
           <HeroFoto
             tono="m"
-            foto="contigo-acompanamiento"
-            alt="Una química farmacéutica con bata conversa con una paciente en una sala luminosa y le toma la mano"
-            flotante={<Flotante icono={Download} arriba="Descarga gratuita" texto="Cómo tomar la levotiroxina" to="/recurso/levotiroxina" />}
+            foto={CONTIGO_HEROE.foto}
+            alt={CONTIGO_HEROE.alt}
+            flotante={<Flotante icono={Download} {...CONTIGO_HEROE.flotante} />}
           >
-            <Antetitulo icono={Heart}>Edvanta Contigo</Antetitulo>
-            <h1 className="h1 md">Tu salud merece un espacio <em>que te acompañe</em></h1>
-            <p className="ld">Guías, cursos y herramientas para comprender tu tratamiento y organizar tu cuidado.</p>
+            <Antetitulo icono={Heart}>{CONTIGO_HEROE.eyebrow}</Antetitulo>
+            <h1 className="h1 md">{CONTIGO_HEROE.titulo[0]}<em>{CONTIGO_HEROE.titulo[1]}</em></h1>
+            <p className="ld">{CONTIGO_HEROE.lead}</p>
             <div className="act">
-              <Boton href="#guias">Ver las guías</Boton>
-              <Boton href="#rutas" tono="s">Encuentra tu ruta</Boton>
+              {CONTIGO_HEROE.acciones.map((a) => (
+                <Boton key={a.href} href={a.href} tono={a.tono}>{a.texto}</Boton>
+              ))}
             </div>
-            <Aviso icono={ShieldCheck}>Educación y herramientas. No diagnostica ni modifica tu tratamiento.</Aviso>
+            <Aviso icono={ShieldCheck}>{CONTIGO_HEROE.aviso}</Aviso>
           </HeroFoto>
           <RutasPorCondicion
             id="rutas"

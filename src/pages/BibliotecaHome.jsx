@@ -46,7 +46,7 @@ import {
   CUANTOS_GRUPOS, FILTROS_DE_CURSOS, FOTO_DE_ESCUELA, GRUPOS_DEL_INICIO, GUIAS_DEL_INICIO, MUNDOS, nombreDeFiltro,
 } from '../data/edvanta/seccionesInicio';
 import { GUIAS_VENTA } from '../data/guiasVenta';
-import { srcsetDe } from '../data/imagenesResponsivas';
+import { SIZES_DE_FILA, srcsetDe } from '../data/imagenesResponsivas';
 import { portadaChica } from '../data/portadas';
 import { trackEvent } from '../utils/analytics';
 import { updatePageSeo } from '../utils/seo';
@@ -391,7 +391,7 @@ function SeccionArticulos() {
         <div className="g3 fila">
           {articulos.map((a) => (
             <Link key={a.slug} className="cd tl" to={`/articulos/${a.slug}`} onClick={medir('articulos', { articulo: a.slug })}>
-              <img src={portadaDeArticulo(a)} width="640" height="360" loading="lazy" decoding="async" alt="" />
+              <img src={portadaDeArticulo(a)} srcSet={srcsetDe(portadaDeArticulo(a))} sizes={srcsetDe(portadaDeArticulo(a)) ? SIZES_DE_FILA.curso : undefined} width="640" height="360" loading="lazy" decoding="async" alt="" />
               <div>
                 <h3>{a.title}</h3>
                 <ul className="mt"><li><Newspaper className="i" aria-hidden="true" />Artículo{a.readingTime ? ` · ${a.readingTime} de lectura` : ''}</li></ul>

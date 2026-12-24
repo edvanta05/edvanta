@@ -21,7 +21,13 @@ export default crearMonografia({
     ['Señal de alarma', 'Más de 2 usos por semana: reevaluar [FT]'],
     ['Colombia', '13 registros con R03AC02 y 2 con R03CC02 [CUM]'],
   ],
-  quimica: ['La presentación de referencia es una suspensión para inhalación en envase a presión con 100 microgramos por pulsación [FT].'],
+  quimica: [
+    'El salbutamol (C₁₃H₂₁NO₃, 239,3 g/mol) es un derivado de la saligenina: una catecolamina modificada en tres puntos, y cada modificación explica una propiedad clínica [SAR].',
+    'El grupo terc-butilo unido al nitrógeno es voluminoso, y a mayor tamaño del sustituyente mayor es la selectividad por el receptor beta y la afinidad por el subtipo beta-2. Es lo que separa al salbutamol de la adrenalina, que estimula también los receptores alfa [SAR].',
+    'El hidroxilo beta forma el puente de hidrógeno con el receptor; la forma activa es la R, de modo que la mezcla racémica comercializada contiene la mitad de fármaco activo [SAR].',
+    'El grupo hidroximetilo reemplaza uno de los hidroxilos del catecol y hace que la molécula resista a la catecol-O-metiltransferasa: por eso su efecto dura horas en vez de minutos y puede administrarse por vía inhalada [SAR].',
+    'La presentación de referencia es una suspensión para inhalación en envase a presión con 100 microgramos por pulsación [FT].',
+  ],
   dinamia: [
     'Agonista selectivo de los receptores beta-2 adrenérgicos del músculo liso bronquial [FT].',
     { claves: [
@@ -109,7 +115,7 @@ export default crearMonografia({
     },
   },
   ofertas: [CURSOS.asma, GUIAS.problemas],
-  refs: { FT: F.ftSalbutamol, CUM: F.invimaCum16, MN: F.cipolle2012, EX: F.ramalho2012 },
+  refs: { FT: F.ftSalbutamol, CUM: F.invimaCum16, MN: F.cipolle2012, EX: F.ramalho2012, SAR: F.collin1970 },
   enlaces: [['Salbutamol: para qué sirve y cómo usarlo', '/articulos/salbutamol-para-que-sirve'], ['Montelukast: farmacología', '/vademecum/montelukast'], ['Prednisolona: farmacología', '/vademecum/prednisolona'], ['Alergia y vías respiratorias', '/vademecum/alergia-y-vias-respiratorias']],
   seo: {
     titulo: 'Salbutamol inhalado: dosis, técnica y consejería',

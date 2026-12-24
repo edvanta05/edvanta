@@ -1,0 +1,74 @@
+{
+  "/img/clases/actitudes-de-estudiantes-de-medicina-hacia-la-industria.webp": {
+    "alto": 501,
+    "ancho": 778,
+    "archivo": "12909_2018_1394_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Saito S, Maeno T, Miyata Y, et al. BMC Med Educ. 2018;18:286, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12909-018-1394-9"
+    },
+    "pmcid": "PMC6278117",
+    "recorte": null
+  },
+  "/img/clases/fortalezas-de-un-territorio-de-ventas.webp": {
+    "alto": 500,
+    "ancho": 669,
+    "archivo": "12889_2024_19642_Figc_HTML.jpg",
+    "credito": {
+      "fuente": "Lee C, Tsui A, Xu S, et al. BMC Public Health. 2024;24:2153, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12889-024-19642-z"
+    },
+    "pmcid": "PMC11308442",
+    "recorte": null
+  },
+  "/img/clases/influencia-percibida-de-la-mezcla-de-mercadeo.webp": {
+    "alto": 442,
+    "ancho": 709,
+    "archivo": "12889_2020_10063_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Hailu AD, Workneh BD, Kahissay MH. BMC Public Health. 2021;21:65, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12889-020-10063-2"
+    },
+    "pmcid": "PMC7791818",
+    "recorte": null
+  },
+  "/img/clases/marco-de-influencia-de-la-visita-medica.webp": {
+    "alto": 384,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000111349-i02.jpg",
+    "credito": {
+      "fuente": "R B, Mangalasserri K. Cureus. 2026;18(6):e111349, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.111349"
+    },
+    "pmcid": "PMC13393282",
+    "recorte": null
+  },
+  "/img/clases/metaanalisis-de-interacciones-con-la-industria-y-prescripcion.webp": {
+    "alto": 518,
+    "ancho": 745,
+    "archivo": "pone.0175493.g003.jpg",
+    "credito": {
+      "fuente": "Brax H, Fadlallah R, Al-Khaled L, et al. PLoS One. 2017;12(4):e0175493, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0175493"
+    },
+    "pmcid": "PMC5391068",
+    "recorte": null
+  },
+  "/img/clases/plan-de-visitas-segun-restricciones-de-la-institucion.webp": {
+    "alto": 502,
+    "ancho": 669,
+    "archivo": "12889_2024_19642_Figb_HTML.jpg",
+    "credito": {
+      "fuente": "Lee C, Tsui A, Xu S, et al. BMC Public Health. 2024;24:2153, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12889-024-19642-z"
+    },
+    "pmcid": "PMC11308442",
+    "recorte": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "/img/clases/busquedas-de-acidez-en-cinco-paises.webp": {
+    "alto": 553,
+    "ancho": 784,
+    "archivo": "ijerph-16-04591-g002.jpg",
+    "credito": {
+      "fuente": "Kamiński M, Łoniewski I, Misera A, et al. Int J Environ Res Public Health. 2019;16(23):4591, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijerph16234591"
+    },
+    "pmcid": "PMC6926592",
+    "recorte": null
+  },
+  "/img/clases/conocimiento-segun-el-orden-de-los-resultados.webp": {
+    "alto": 639,
+    "ancho": 798,
+    "archivo": "jmir_v16i4e100_fig2.jpg",
+    "credito": {
+      "fuente": "Allam A, Schulz PJ, Nakamoto K. J Med Internet Res. 2014;16(4):e100, figura 2",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.2196/jmir.2642"
+    },
+    "pmcid": "PMC4004139",
+    "recorte": null
+  },
+  "/img/clases/incumplimientos-de-campanas-de-concienciacion.webp": {
+    "alto": 709,
+    "ancho": 787,
+    "archivo": "12889_2018_6202_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Leonardo Alves T, Poplavska E, Mezinska S, et al. BMC Public Health. 2018;18:1322, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12889-018-6202-2"
+    },
+    "pmcid": "PMC6263056",
+    "recorte": null
+  },
+  "/img/clases/legibilidad-de-materiales-para-pacientes-por-fuente.webp": {
+    "alto": 800,
+    "ancho": 800,
+    "archivo": "jmir_v24i1e31284_fig2.jpg",
+    "credito": {
+      "fuente": "Pearson K, Ngo S, Ekpo E, et al. J Med Internet Res. 2022;24(1):e31284, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/31284"
+    },
+    "pmcid": "PMC8790699",
+    "recorte": null
+  },
+  "/img/clases/niveles-de-alfabetizacion-en-salud-en-europa.webp": {
+    "alto": 387,
+    "ancho": 800,
+    "archivo": "ckv043f1p.jpg",
+    "credito": {
+      "fuente": "Sørensen K, Pelikan JM, Röthlin F, et al. Eur J Public Health. 2015;25(6):1053–8, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1093/eurpub/ckv043"
+    },
+    "pmcid": "PMC4668324",
+    "recorte": null
+  },
+  "/img/clases/palabras-por-oracion-en-resumenes-y-material-publico.webp": {
+    "alto": 880,
+    "ancho": 727,
+    "archivo": "bjbs-82-15435-g005.jpg",
+    "credito": {
+      "fuente": "Millar BC, Peters C, Moore JE. Br J Biomed Sci. 2025;82:15435, figura 5A",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/bjbs.2025.15435"
+    },
+    "pmcid": "PMC12766163",
+    "recorte": "0,0,727,880"
+  }
+}
