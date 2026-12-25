@@ -38,7 +38,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import QRCode from 'qrcode';
-import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, IMPRENTA, VADEMECUM, TIROIDES, CASOS, EXAMENES, BIBLIOTECA_FST, BIBLIOTECA_ATENFARMA, BIBLIOTECA_CONTIGO } from '../../contenido/ebooks/plan.mjs';
+import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, IMPRENTA, VADEMECUM, TIROIDES, CASOS, EXAMENES, BIBLIOTECA_FST, BIBLIOTECA_ATENFARMA, BIBLIOTECA_CONTIGO, PLANTILLAS, PLANTILLA_DEL_AREA } from '../../contenido/ebooks/plan.mjs';
 import { IMAGENES_DE_PACIENTES, PIES_REVISADOS } from '../../contenido/ebooks/imagenes-pacientes.mjs';
 import { IMAGENES_DEL_VADEMECUM, PIES_REVISADOS_VADEMECUM, IMAGENES_DE_TIROIDES, PIES_REVISADOS_TIROIDES, IMAGENES_DE_CASOS, PIES_REVISADOS_CASOS, NO_PORTADA, IMAGENES_DE_EXAMENES, PIES_REVISADOS_EXAMENES, IMAGENES_DE_BIBLIOTECA_FST, PIES_REVISADOS_BIBLIOTECA_FST, IMAGENES_DE_BIBLIOTECA_ATENFARMA, PIES_REVISADOS_BIBLIOTECA_ATENFARMA, IMAGENES_DE_BIBLIOTECA_CONTIGO, PIES_REVISADOS_BIBLIOTECA_CONTIGO } from '../../contenido/ebooks/imagenes-vademecum.mjs';
 import { LICENCIAS } from '../../api/lib/experiencia-piezas.js';
@@ -49,7 +49,7 @@ import { cargarVademecum, libroDeVademecum, revisionDePagina } from './lib/vadem
 import { cargarTiroides, libroDeTiroides, revisionDePaginas } from './lib/tiroides.mjs';
 import { cargarCasos, libroDeCasos, libroDeExamenes } from './lib/casos.mjs';
 import { leerArticulo, libroDeArticulos } from './lib/articulos.mjs';
-import { htmlDelLibro, estilosBase, estilosCubierta, variablesDeMarca } from './lib/maqueta.mjs';
+import { htmlDelLibro, estilosBase, estilosCubierta, variablesDeMarca, estilosPlantilla } from './lib/maqueta.mjs';
 import { htmlCubierta, anchoDeLomo } from './lib/cubierta.mjs';
 import { cargarSvg } from './lib/svg.mjs';
 import { abrirNavegador, imprimir, imprimirPagina, preparadorDeImagenes } from './lib/pdf.mjs';
@@ -435,6 +435,9 @@ async function armar(spec, ctx, hermanos) {
     fuenteNombre: vademecum ? 'el Vademécum de Edvanta' : tiroides || articulosFst ? 'Feliz Sin Tiroides' : atenfarma ? 'AtenFarmaClinic' : contigoLib ? 'Edvanta Contigo' : casosClinicos ? 'los casos clínicos de Edvanta' : examenes ? 'los exámenes de práctica de Edvanta' : null,
     marca: MARCAS[spec.marca],
     cubierta: { acento: MARCAS[spec.marca].luz },
+    // Plantilla juvenil por área: en prueba, se activa con EBOOK_PLANTILLA=juvenil.
+    plantilla: process.env.EBOOK_PLANTILLA === 'juvenil' && PLANTILLA_DEL_AREA[spec.coleccion.area]
+      ? { clave: PLANTILLA_DEL_AREA[spec.coleccion.area], ...PLANTILLAS[PLANTILLA_DEL_AREA[spec.coleccion.area]] } : null,
     coleccion: spec.coleccion,
     volumen: spec.volumen,
     titulo: spec.titulo,
@@ -483,7 +486,8 @@ async function armar(spec, ctx, hermanos) {
       : { titulo: 'Sigue acompañado en Edvanta Contigo', texto: 'La guía en línea, las fichas de cada medicamento y las comunidades de pacientes y cuidadores.', url: `${SITIO}${spec.g.articulo}` },
   };
   const qr = await QRCode.toString(meta.cta.url, { type: 'svg', margin: 0, color: { dark: '#0d1a33', light: '#ffffff' } });
-  const portada = meta.portada ? ctx.duotono(meta.portada.src, mezcla(meta.marca.hondo, '#000000', 0.25), meta.marca.duo || mezcla(meta.marca.color, meta.marca.luz, 0.55)) : null;
+  // La plantilla juvenil pega la imagen a color, como un sticker; la clásica la usa en duotono.
+  const portada = meta.portada && meta.plantilla ? ctx.img(meta.portada.src) : meta.portada ? ctx.duotono(meta.portada.src, mezcla(meta.marca.hondo, '#000000', 0.25), meta.marca.duo || mezcla(meta.marca.color, meta.marca.luz, 0.55)) : null;
   const { html } = htmlDelLibro(meta, { img: ctx.img, portada, qr, modo: 'digital' });
   return { meta, html, n, qr, portada };
 }
@@ -651,7 +655,7 @@ async function main() {
           problemas.push(...ri.problemas);
           const lomo = anchoDeLomo(ri.paginas, IMPRENTA);
           await imprimirPagina(navegador, {
-            html: htmlCubierta(meta, { estilos: `${variablesDeMarca(meta)}\n${estilosBase()}\n${estilosCubierta()}`, portada, qr, paginas: ri.paginas, imprenta: IMPRENTA }),
+            html: htmlCubierta(meta, { estilos: `${variablesDeMarca(meta)}\n${estilosBase()}\n${estilosCubierta()}\n${estilosPlantilla(meta)}`, portada, qr, paginas: ri.paginas, imprenta: IMPRENTA }),
             archivoHtml: path.join(SALIDA, 'html', `${spec.slug}-cubierta.html`),
             archivoPdf: path.join(dirI, `${spec.slug}-cubierta.pdf`),
           });

@@ -232,10 +232,35 @@ export function estilosBase() {
   return process.env.EBOOK_CSS_EXTRA ? `${base}\n${readFileSync(process.env.EBOOK_CSS_EXTRA, 'utf8')}` : base;
 }
 export const estilosCubierta = () => readFileSync(new URL('../cubierta.css', import.meta.url), 'utf8');
+/** Variables de color del libro; con plantilla de área, además sus colores y la hoja juvenil. */
 export const variablesDeMarca = (libro) => {
   const m = libro.marca;
-  return `:root { --m: ${m.color}; --m-hondo: ${m.hondo}; --m-acento: ${m.acento}; --m-suave: ${m.suave}; --cub-acento: ${libro.cubierta.acento}; }`;
+  const base = `:root { --m: ${m.color}; --m-hondo: ${m.hondo}; --m-acento: ${m.acento}; --m-suave: ${m.suave}; --cub-acento: ${libro.cubierta.acento}; }`;
+  const p = libro.plantilla;
+  if (!p) return base;
+  return `${base}
+:root { --a-fondo: ${p.fondo}; --a-hondo: ${p.hondo}; --a-resaltado: ${p.resaltado}; --a-tinta: ${p.tinta}; --a-suave: ${p.suave}; --a-mano: ${p.mano}; --a-cinta: ${p.cinta};
+  --m: ${p.fondo}; --m-hondo: ${p.hondo}; --m-acento: ${p.fondo}; --m-suave: ${p.suave}; --cub-acento: ${p.resaltado}; }`;
 };
+/** Hoja de la plantilla juvenil (va después de la base y la de cubierta). */
+export const estilosPlantilla = (libro) => {
+  if (!libro.plantilla) return '';
+  const f = (n) => pathToFileURL(new URL(n, FUENTES).pathname).href;
+  return readFileSync(new URL('../juvenil.css', import.meta.url), 'utf8').replace(/__F_([\w-]+)__/g, (_, n) => f(`${n}.woff2`));
+};
+
+/**
+ * Plantilla juvenil: el resaltador va detrás de la parte principal del título
+ * de cada capítulo (antes de los dos puntos; si no hay, la última palabra).
+ */
+function conResaltador(html) {
+  return html.replace(/(<h1 class="cap-titulo">)([^<]+)(<\/h1>)/g, (_, a, t, z) => {
+    const i = t.indexOf(': ');
+    if (i > 0) return `${a}<span class="resalta">${t.slice(0, i)}</span>${t.slice(i)}${z}`;
+    const j = t.trimEnd().lastIndexOf(' ');
+    return j > 0 ? `${a}${t.slice(0, j + 1)}<span class="resalta">${t.slice(j + 1)}</span>${z}` : `${a}<span class="resalta">${t}</span>${z}`;
+  });
+}
 
 /**
  * HTML del libro. `rectos` (ids que deben abrir en página impar, en orden)
@@ -270,13 +295,14 @@ export function htmlDelLibro(libro, { img, portada, qr, modo = 'digital' }) {
 <style>${variablesDeMarca(libro)}
 ${estilosBase()}
 ${estilosCubierta()}
+${estilosPlantilla(libro)}
 ${paginas(libro, modo)}</style></head>
-<body class="pub-${libro.publico} modo-${modo}${libro.obra ? ` obra-${libro.obra}` : ''}">
+<body class="pub-${libro.publico} modo-${modo}${libro.obra ? ` obra-${libro.obra}` : ''}${libro.plantilla ? ` plantilla-juvenil area-${libro.plantilla.clave}` : ''}">
 ${nav}
-${sinCortarSiglas(urlsPartibles(`${delante.join('\n')}
+${sinCortarSiglas(urlsPartibles((libro.plantilla ? conResaltador : (x) => x)(`${delante.join('\n')}
 <main>${cuerpo}</main>
 ${anexos}
-${detras.join('\n')}`))}
+${detras.join('\n')}`)))}
 </body></html>`;
   return { html, rectos: imprenta ? rectos : [], sondas };
 }

@@ -335,3 +335,27 @@ export const BIBLIOTECA_CONTIGO = {
   ],
 };
 
+/**
+ * Plantillas por área (diseño juvenil, inspirado en las piezas de redes de
+ * Edvanta): titulares en Manrope muy gruesa y apretada, resaltador detrás de
+ * las palabras clave, notas en letra manuscrita, etiquetas redondeadas y
+ * tarjetas de papel con cinta. El texto corrido sigue en serif.
+ *  · fondo: color de la cubierta y de los titulares; hondo: más oscuro.
+ *  · resaltado: el marcador (y las etiquetas); tinta: el texto sobre él.
+ *  · suave: fondos claros de tarjetas; mano: la letra manuscrita.
+ *  · patron: dibujo de la cubierta (rayos, puntos o liso).
+ */
+export const PLANTILLAS = {
+  clinica: { nombre: 'Farmacología clínica', fondo: '#1f3a8a', hondo: '#14245c', resaltado: '#ffe15a', tinta: '#14245c', suave: '#eef2fc', mano: '#c2410c', cinta: '#8fd3d4', patron: 'puntos' },
+  calidad: { nombre: 'Calidad', fondo: '#3d3a5e', hondo: '#26243e', resaltado: '#8fd3d4', tinta: '#1c2a5c', suave: '#e8f6f6', mano: '#c0392b', cinta: '#8fd3d4', patron: 'liso' },
+  marketing: { nombre: 'Marketing farmacéutico', fondo: '#6e62a8', hondo: '#3f3672', resaltado: '#ffe15a', tinta: '#1c2a5c', suave: '#f0edfa', mano: '#1c2a5c', cinta: '#ffe15a', patron: 'rayos' },
+  pacientes: { nombre: 'Pacientes', fondo: '#f59a8b', hondo: '#1c2a5c', resaltado: '#fbc2b5', tinta: '#1c2a5c', suave: '#ece7fb', mano: '#b3261e', cinta: '#c9bff3', patron: 'puntos' },
+};
+/** Área de cada colección (campo `area`) → plantilla. */
+export const PLANTILLA_DEL_AREA = {
+  'Farmacología clínica': 'clinica', Farmacoterapia: 'clinica', 'Farmacología y farmacoterapia': 'clinica', 'Atención farmacéutica': 'clinica',
+  Calidad: 'calidad',
+  'Marketing farmacéutico': 'marketing',
+  Oncología: 'pacientes', Crónicas: 'pacientes', Tiroides: 'pacientes', 'Salud para pacientes y cuidadores': 'pacientes',
+};
+

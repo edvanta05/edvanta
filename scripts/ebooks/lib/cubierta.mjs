@@ -24,7 +24,60 @@ const dos = (n) => String(n).padStart(2, '0');
 const claseTitulo = (t) => (t.length > 96 ? 'muy-largo' : t.length > 62 ? 'largo' : '');
 const preliminar = (libro) => !libro.revision || libro.pendiente;
 
+/* ── Plantilla juvenil: dibujos de fondo en vector (rayos, puntos, papel rasgado) ── */
+function patron(clave, tipo, tinta) {
+  const W = 176, H = 246; // 170 × 240 mm con 3 mm de sangrado
+  const svg = (cuerpo) => `<svg class="cj-patron" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">${cuerpo}</svg>`;
+  const puntos = (y0, color, op) => {
+    let c = '';
+    for (let y = y0 + 4; y < H; y += 6) for (let x = 4; x < W; x += 6) c += `<circle cx="${x}" cy="${y}" r=".55"/>`;
+    return `<g fill="${color}" fill-opacity="${op}">${c}</g>`;
+  };
+  if (clave === 'pacientes') {
+    // Borde rasgado: zigzag irregular pero fijo (siempre el mismo dibujo).
+    let borde = `M0 ${H} L0 150`;
+    for (let x = 0, i = 0; x <= W; x += 3.2, i++) borde += ` L${x.toFixed(1)} ${(150 + ((i * 37) % 7) * 0.45 - 1.2).toFixed(2)}`;
+    borde += ` L${W} ${H} Z`;
+    return svg(`<path d="${borde}" fill="#ece7fb"/>${puntos(152, tinta, 0.22).replace('<g ', `<g clip-path="url(#cj-papel)" `)}<clipPath id="cj-papel"><path d="${borde}"/></clipPath>`);
+  }
+  if (tipo === 'rayos') {
+    const cx = 128, cy = 190, n = 30; let r = '';
+    for (let i = 0; i < n; i += 2) {
+      const a1 = (i / n) * 2 * Math.PI, a2 = ((i + 1) / n) * 2 * Math.PI;
+      r += `<path d="M${cx} ${cy} L${(cx + 400 * Math.cos(a1)).toFixed(1)} ${(cy + 400 * Math.sin(a1)).toFixed(1)} L${(cx + 400 * Math.cos(a2)).toFixed(1)} ${(cy + 400 * Math.sin(a2)).toFixed(1)} Z"/>`;
+    }
+    return svg(`<g fill="#ffffff" fill-opacity=".075">${r}</g>`);
+  }
+  if (tipo === 'puntos') return svg(puntos(0, '#ffffff', 0.14));
+  return '';
+}
+/** Título de cubierta con la última palabra (o las dos últimas, si la última es corta) resaltada. */
+function tituloResaltado(t) {
+  const p = t.trim().split(' ');
+  const n = p.length > 2 && p.at(-1).length <= 4 ? 2 : 1;
+  return `${esc(p.slice(0, -n).join(' '))} <span class="cj-resalta">${esc(p.slice(-n).join(' '))}</span>`;
+}
+function frenteJuvenil(libro, portada) {
+  const p = libro.plantilla, v = libro.volumen;
+  const marca = p.clave === 'pacientes' ? logo({ tinta: p.hondo, medio: '#9691bc', acento: '#459ea4' }) : logoBlanco(p.resaltado);
+  const etiqueta = `${libro.edicion}${v ? ` · Vol. ${v.n}` : ''}`;
+  return `<section class="cub cub-frente juvenil area-${p.clave}">
+    ${patron(p.clave, p.patron, p.hondo)}
+    <div class="cj-logo">${marca}</div>
+    <span class="cj-etiqueta">${esc(etiqueta)}</span>
+    <div class="cj-texto">
+      <p class="cj-col">${esc(libro.coleccion.nombre)}</p>
+      <h1 class="cj-titulo ${claseTitulo(libro.titulo)}">${tituloResaltado(libro.titulo)}</h1>
+      ${libro.subtitulo ? `<p class="cj-sub">${esc(libro.subtitulo)}</p>` : ''}
+    </div>
+    ${portada ? `<div class="cj-foto"><img src="${esc(portada)}" alt=""></div>` : ''}
+    <div class="cj-nota">${esc(libro.publicoNombre)}${v ? `<small>Volumen ${v.n} de ${v.de}</small>` : ''}</div>
+    <div class="cj-pie"><span class="cj-boton">edvanta.co &rarr;</span>${preliminar(libro) ? '<span class="cj-preliminar">Edición preliminar</span>' : ''}</div>
+  </section>`;
+}
+
 export function frente(libro, portada) {
+  if (libro.plantilla) return frenteJuvenil(libro, portada);
   const v = libro.volumen;
   return `<section class="cub cub-frente">
     <div class="cf-banda">${logoBlanco(libro.cubierta.acento)}<span class="cf-edicion">${esc(libro.edicion)}</span></div>

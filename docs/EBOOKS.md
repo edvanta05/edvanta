@@ -160,6 +160,36 @@ presencial y no solo para la pantalla:
   fondo quede oscuro). La página legal dice de qué artículo sale y que es un
   recorte con duotono.
 
+### Plantilla juvenil por área (en prueba)
+
+Una segunda plantilla toma el lenguaje de las piezas de redes de Edvanta:
+titulares en Manrope muy gruesa y apretada, un resaltador detrás de la parte
+principal del título de cada capítulo, números de sección en pastillas,
+tarjetas de papel con cinta para «En resumen», «Al terminar podrás» y las
+alertas (su rótulo va en letra manuscrita, Caveat Brush, OFL), imágenes con
+borde blanco y una cubierta con fondo de color, dibujo de rayos o puntos,
+título con la última palabra resaltada, la imagen de revista a color como una
+foto pegada, una nota manuscrita con el público y una pastilla «edvanta.co».
+El texto corrido no cambia: serif justificada.
+
+Hay una paleta por área, definida en `PLANTILLAS` de
+`contenido/ebooks/plan.mjs`; `PLANTILLA_DEL_AREA` asigna a cada colección la
+suya según su campo `area`:
+
+| Área | Colores | Dibujo de cubierta |
+|---|---|---|
+| Farmacología clínica (clínica, farmacoterapia, exámenes, AtenFarmaClinic) | azul y amarillo | puntos |
+| Calidad | índigo y menta | liso |
+| Marketing farmacéutico | violeta y amarillo | rayos |
+| Pacientes (Contigo, Feliz Sin Tiroides, oncología, crónicas) | coral, azul marino y lavanda | papel rasgado con puntos |
+
+Se activa con `EBOOK_PLANTILLA=juvenil` (estilos en
+`scripts/ebooks/juvenil.css`, cubierta en `frenteJuvenil` de
+`lib/cubierta.mjs`). Sin esa variable los libros salen con la plantilla
+clásica. Suma pocas páginas por libro (de 1 a 4), por el aire de las tarjetas.
+Si se adopta para todos, la fábrica completa se corre con la variable y se
+revisan de nuevo las portadas de la tienda (`public/img/ebooks/`).
+
 ### Dos salidas por libro
 
 | Salida | Archivo | Qué cambia |
