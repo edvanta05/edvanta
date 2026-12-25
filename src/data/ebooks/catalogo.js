@@ -633,6 +633,20 @@ export const COLECCIONES_EBOOKS = [
     ]
   },
   {
+    "slug": "biblioteca-edvanta-contigo",
+    "nombre": "Biblioteca Edvanta Contigo",
+    "area": "Salud para pacientes y cuidadores",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "ebooks": [
+      "diabetes-presion-alta-y-corazon",
+      "digestion-rinones-y-respiracion",
+      "dolor-huesos-piel-y-salud-mental",
+      "alimentacion-peso-y-plantas-medicinales"
+    ]
+  },
+  {
     "slug": "vademecum-edvanta",
     "nombre": "Vademécum Edvanta",
     "area": "Farmacología clínica",
@@ -5571,6 +5585,162 @@ export const EBOOKS = [
     "revision": {
       "nombre": "Karla Hernández",
       "fecha": "2026-11-09"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "diabetes-presion-alta-y-corazon",
+    "slug": "diabetes-presion-alta-y-corazon",
+    "titulo": "Diabetes, presión alta y corazón",
+    "subtitulo": "Diabetes tipo 2, resistencia a la insulina, colesterol, triglicéridos, hígado graso, presión arterial, insuficiencia cardíaca y fibrilación auricular",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "biblioteca-edvanta-contigo",
+    "volumen": {
+      "n": 1,
+      "de": 4
+    },
+    "descripcion": "Volumen 1 de la Biblioteca Edvanta Contigo, para pacientes y cuidadores: 13 artículos de Karla Hernández, química farmacéutica, sobre diabetes tipo 2, resistencia a la insulina, colesterol, triglicéridos, hígado graso, presión arterial, insuficiencia cardíaca y fibrilación auricular. En lenguaje claro, con señales de alarma, preguntas frecuentes, 53 referencias y 2 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/diabetes-presion-alta-y-corazon.webp",
+    "capitulos": 13,
+    "figuras": 0,
+    "imagenes": 2,
+    "referencias": 53,
+    "paginas": 76,
+    "imprenta": {
+      "paginas": 80,
+      "blancas": 4,
+      "lomoMm": 4.5,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-18"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "digestion-rinones-y-respiracion",
+    "slug": "digestion-rinones-y-respiracion",
+    "titulo": "Digestión, riñones y respiración",
+    "subtitulo": "Gastritis, reflujo, colon irritable, estreñimiento, infección urinaria, enfermedad renal, cálculos, asma, EPOC, infecciones respiratorias, dengue y anemia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "biblioteca-edvanta-contigo",
+    "volumen": {
+      "n": 2,
+      "de": 4
+    },
+    "descripcion": "Volumen 2 de la Biblioteca Edvanta Contigo, para pacientes y cuidadores: 13 artículos de Karla Hernández, química farmacéutica, sobre gastritis, reflujo, colon irritable, estreñimiento, infección urinaria, enfermedad renal, cálculos, asma, EPOC, infecciones respiratorias, dengue y anemia. En lenguaje claro, con señales de alarma, preguntas frecuentes, 48 referencias y 2 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/digestion-rinones-y-respiracion.webp",
+    "capitulos": 13,
+    "figuras": 0,
+    "imagenes": 2,
+    "referencias": 48,
+    "paginas": 66,
+    "imprenta": {
+      "paginas": 72,
+      "blancas": 6,
+      "lomoMm": 4.1,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-18"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "dolor-huesos-piel-y-salud-mental",
+    "slug": "dolor-huesos-piel-y-salud-mental",
+    "titulo": "Dolor, huesos, piel y salud mental",
+    "subtitulo": "Migraña, artrosis, rodilla, fibromialgia, gota, osteoporosis, menopausia, acné, dermatitis, hongos, ansiedad, pánico, depresión e insomnio",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "biblioteca-edvanta-contigo",
+    "volumen": {
+      "n": 3,
+      "de": 4
+    },
+    "descripcion": "Volumen 3 de la Biblioteca Edvanta Contigo, para pacientes y cuidadores: 14 artículos de Karla Hernández, química farmacéutica, sobre migraña, artrosis, rodilla, fibromialgia, gota, osteoporosis, menopausia, acné, dermatitis, hongos, ansiedad, pánico, depresión e insomnio. En lenguaje claro, con señales de alarma, preguntas frecuentes, 52 referencias y 2 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/dolor-huesos-piel-y-salud-mental.webp",
+    "capitulos": 14,
+    "figuras": 0,
+    "imagenes": 2,
+    "referencias": 52,
+    "paginas": 68,
+    "imprenta": {
+      "paginas": 72,
+      "blancas": 4,
+      "lomoMm": 4.1,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-18"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "alimentacion-peso-y-plantas-medicinales",
+    "slug": "alimentacion-peso-y-plantas-medicinales",
+    "titulo": "Alimentación, peso y plantas medicinales",
+    "subtitulo": "La alimentación en cada condición, bajar de peso con seguridad, plantas medicinales y cómo reconocer un medicamento seguro",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "biblioteca-edvanta-contigo",
+    "volumen": {
+      "n": 4,
+      "de": 4
+    },
+    "descripcion": "Volumen 4 de la Biblioteca Edvanta Contigo, para pacientes y cuidadores: 22 artículos de Karla Hernández, química farmacéutica, sobre la alimentación en cada condición, bajar de peso con seguridad, plantas medicinales y cómo reconocer un medicamento seguro. En lenguaje claro, con señales de alarma, preguntas frecuentes, 67 referencias y 1 imagen de revistas científicas.",
+    "portada": "/img/ebooks/alimentacion-peso-y-plantas-medicinales.webp",
+    "capitulos": 22,
+    "figuras": 0,
+    "imagenes": 1,
+    "referencias": 67,
+    "paginas": 106,
+    "imprenta": {
+      "paginas": 112,
+      "blancas": 6,
+      "lomoMm": 6.1,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-12-12"
     },
     "estado": "pendiente-de-revision",
     "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",

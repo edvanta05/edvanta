@@ -392,3 +392,21 @@ export const IMAGENES_DE_BIBLIOTECA_ATENFARMA = {
 /** Pies de la Biblioteca AtenFarmaClinic revisados por Karla: { slug: 'AAAA-MM-DD' }. */
 export const PIES_REVISADOS_BIBLIOTECA_ATENFARMA = {};
 
+/**
+ * Biblioteca Edvanta Contigo: imágenes de las clases con un pie en lenguaje
+ * de paciente (sin dosis), tras la sección del artículo que trata ese tema.
+ */
+const paciente = (clase, seccion, pie) => ({ ...caso(clase, pie), seccion });
+export const IMAGENES_DE_BIBLIOTECA_CONTIGO = {
+  'resistencia-a-la-insulina-sintomas': [paciente('islote-sano-con-tres-hormonas', 'inicio', 'Islote del páncreas de una persona sana, con un color para cada hormona: la insulina en azul claro, el glucagón en rojo y la somatostatina en verde. La insulina la fabrican las células beta y permite que el azúcar de la sangre entre en las células. En la diabetes tipo 2 el cuerpo responde mal a ella y, con los años, estas células funcionan cada vez peor.')],
+  'alimentos-para-bajar-el-colesterol': [paciente('arteria-coronaria-con-placa', 'que-es-el-colesterol-ldl-y-por-que-importa', 'Corte al microscopio de una arteria del corazón: varias placas de aterosclerosis, formadas en parte por colesterol, estrechan el espacio por donde pasa la sangre. Es lo que el colesterol LDL alto favorece con los años, sin dar síntomas. La imagen no dice cuánto riesgo tiene una persona: eso se calcula con el perfil lipídico y los demás factores.')],
+  'fibrilacion-auricular-sintomas-y-tratamiento': [paciente('trombo-en-orejuela-izquierda', 'prevencion-del-accidente-cerebrovascular', 'Coágulo (trombo) que llena casi por completo la orejuela, una pequeña bolsa de la aurícula izquierda del corazón. En la fibrilación auricular la sangre se estanca allí y puede coagularse; si un fragmento se suelta y llega al cerebro, causa un accidente cerebrovascular. Es de una mujer que además tenía una válvula artificial y ya había tenido uno: el riesgo de cada persona lo estima el médico.')],
+  'gastritis-sintomas-causas-tratamiento': [paciente('ulceras-de-estomago-por-antiinflamatorio', 'causas', 'Imagen de una endoscopia, la cámara que entra por la boca hasta el estómago: las flechas señalan dos úlceras en una mujer de 85 años que vomitó sangre tras cinco días de ibuprofeno comprado sin fórmula. Los antiinflamatorios pueden lesionar el estómago en pocos días, sobre todo en personas mayores.')],
+  'enfermedad-renal-cronica-sintomas-y-etapas': [paciente('nodulos-de-diabetes-en-glomerulo', 'causas-frecuentes', 'Glomérulo, uno de los pequeños filtros del riñón, visto al microscopio en una persona con daño renal por diabetes: las flechas señalan nódulos de material rosado que ocupan el lugar de los vasos que filtran la sangre. Es de una mujer que tenía además otras dos enfermedades del riñón. Este daño avanza sin síntomas durante años.')],
+  'gota-sintomas-y-tratamiento': [paciente('tofos-de-gota-en-las-manos', 'sintomas-de-una-crisis', 'Tofos en las manos de un hombre con quince años de gota sin tratamiento: son depósitos de ácido úrico en los tejidos, alrededor de las articulaciones. Aparecen cuando el ácido úrico se mantiene alto durante años; el tratamiento que lo baja de forma sostenida busca evitarlos.')],
+  'hongos-en-la-piel-sintomas-y-tratamiento': [paciente('candida-con-hifas', 'tipos-frecuentes', 'Candida albicans cultivada en el laboratorio y vista al microscopio: las formas redondeadas son levaduras; los filamentos largos, hifas, la forma con la que el hongo invade el tejido. Es la levadura de la candidiasis de los pliegues de la piel. La imagen no sirve para reconocer una infección en la propia piel.')],
+};
+
+/** Pies de la Biblioteca Edvanta Contigo revisados por Karla: { slug: 'AAAA-MM-DD' }. */
+export const PIES_REVISADOS_BIBLIOTECA_CONTIGO = {};
+

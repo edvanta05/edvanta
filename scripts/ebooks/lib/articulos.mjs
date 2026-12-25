@@ -26,7 +26,9 @@ import { creditosHtml } from './ediciones.mjs';
 const SITIO = 'https://edvanta.co';
 const UNIDAD = /(?:mg|mcg|µg|ug|UI|mL|ml)(?:\/kg)?(?:\/d[ií]a)?/;
 const DOSIS_ENTRE_PARENTESIS = new RegExp(String.raw`\s*\([^()]*\d\s?${UNIDAD.source}\b[^()]*\)`, 'g');
-const SECCIONES_FUERA = /^(tabla de contenido|contenido|art[ií]culos relacionados|lecturas relacionadas|sigue leyendo|videos? recomendados?|aviso m[eé]dico|aviso legal)$/i;
+/** En las ediciones para pacientes, además: los enlaces para profesionales (vademécum, casos) y las listas de lecturas. */
+const SECCIONES_FUERA_PACIENTES = /^(para profesionales\b.*|m[aá]s lecturas|para leer m[aá]s\b.*)$/i;
+const SECCIONES_FUERA = /^(tabla de contenido|contenido|art[ií]culos relacionados|lecturas relacionadas|sigue leyendo|videos? recomendados?|aviso m[eé]dico|aviso legal|[uú]nete a la comunidad|para estudiantes y profesionales de la salud)$/i;
 const COMERCIAL = /hotmart|pay\.|gu[ií]a digital de pago|gu[ií]a relacionada|comprar|checkout/i;
 
 export const slugDe = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -57,7 +59,7 @@ export function partesDelArticulo(arbol) {
       const t = textoDe(n).trim();
       seccion = slugDe(t);
       if (/^referencias|^fuentes|^bibliograf/i.test(t)) { modo = 'referencias'; continue; }
-      if (SECCIONES_FUERA.test(t)) { modo = 'fuera'; fuera.push(`sección «${t}»`); continue; }
+      if (SECCIONES_FUERA.test(t) || (quitarDosis && SECCIONES_FUERA_PACIENTES.test(t))) { modo = 'fuera'; fuera.push(`sección «${t}»`); continue; }
       modo = 'cuerpo';
     }
     if (modo === 'fuera') continue;

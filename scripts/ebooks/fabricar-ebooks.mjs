@@ -38,9 +38,9 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import QRCode from 'qrcode';
-import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, IMPRENTA, VADEMECUM, TIROIDES, CASOS, EXAMENES, BIBLIOTECA_FST, BIBLIOTECA_ATENFARMA } from '../../contenido/ebooks/plan.mjs';
+import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, IMPRENTA, VADEMECUM, TIROIDES, CASOS, EXAMENES, BIBLIOTECA_FST, BIBLIOTECA_ATENFARMA, BIBLIOTECA_CONTIGO } from '../../contenido/ebooks/plan.mjs';
 import { IMAGENES_DE_PACIENTES, PIES_REVISADOS } from '../../contenido/ebooks/imagenes-pacientes.mjs';
-import { IMAGENES_DEL_VADEMECUM, PIES_REVISADOS_VADEMECUM, IMAGENES_DE_TIROIDES, PIES_REVISADOS_TIROIDES, IMAGENES_DE_CASOS, PIES_REVISADOS_CASOS, NO_PORTADA, IMAGENES_DE_EXAMENES, PIES_REVISADOS_EXAMENES, IMAGENES_DE_BIBLIOTECA_FST, PIES_REVISADOS_BIBLIOTECA_FST, IMAGENES_DE_BIBLIOTECA_ATENFARMA, PIES_REVISADOS_BIBLIOTECA_ATENFARMA } from '../../contenido/ebooks/imagenes-vademecum.mjs';
+import { IMAGENES_DEL_VADEMECUM, PIES_REVISADOS_VADEMECUM, IMAGENES_DE_TIROIDES, PIES_REVISADOS_TIROIDES, IMAGENES_DE_CASOS, PIES_REVISADOS_CASOS, NO_PORTADA, IMAGENES_DE_EXAMENES, PIES_REVISADOS_EXAMENES, IMAGENES_DE_BIBLIOTECA_FST, PIES_REVISADOS_BIBLIOTECA_FST, IMAGENES_DE_BIBLIOTECA_ATENFARMA, PIES_REVISADOS_BIBLIOTECA_ATENFARMA, IMAGENES_DE_BIBLIOTECA_CONTIGO, PIES_REVISADOS_BIBLIOTECA_CONTIGO } from '../../contenido/ebooks/imagenes-vademecum.mjs';
 import { LICENCIAS } from '../../api/lib/experiencia-piezas.js';
 import { cargarCursosDelAula } from './lib/fuente-aula.mjs';
 import { cargarCondiciones } from './lib/fuente-condiciones.mjs';
@@ -127,6 +127,7 @@ async function planear() {
   }
   specs.push(...await planearBiblioteca(avisos, 'fst', 2, volumenesFst));
   specs.push(...await planearBiblioteca(avisos, 'atenfarma', 1, BIBLIOTECA_ATENFARMA.volumenes.length));
+  specs.push(...await planearBiblioteca(avisos, 'contigo', 1, BIBLIOTECA_CONTIGO.volumenes.length));
   specs.push(...await planearVademecum(avisos));
   const casos = await cargarCasos(RAIZ);
   const areasConCasos = casos.areas.filter((a) => casos.casosDelArea(a.slug).length);
@@ -213,6 +214,8 @@ const BIBLIOTECAS = {
     esDeLaBiblioteca: (a) => a.marca === 'fst' || a.category === 'Feliz Sin Tiroides' },
   atenfarma: { conf: BIBLIOTECA_ATENFARMA, publico: 'profesionales', marca: 'atenfarma', coleccion: BIBLIOTECA_ATENFARMA.coleccion, nombre: 'Biblioteca AtenFarmaClinic', imagenes: IMAGENES_DE_BIBLIOTECA_ATENFARMA, pies: PIES_REVISADOS_BIBLIOTECA_ATENFARMA,
     esDeLaBiblioteca: (a) => a.category === BIBLIOTECA_ATENFARMA.categoria },
+  contigo: { conf: BIBLIOTECA_CONTIGO, publico: 'pacientes', marca: 'contigo', coleccion: BIBLIOTECA_CONTIGO.coleccion, nombre: 'Biblioteca Edvanta Contigo', imagenes: IMAGENES_DE_BIBLIOTECA_CONTIGO, pies: PIES_REVISADOS_BIBLIOTECA_CONTIGO,
+    esDeLaBiblioteca: (a) => a.marca === 'contigo' && BIBLIOTECA_CONTIGO.categorias.includes(a.category) },
 };
 
 async function planearBiblioteca(avisos, clave, primero, de) {
@@ -269,13 +272,16 @@ function imagenesDe(paginas, tabla) {
 
 /* ── 2. Controles antes de imprimir ─────────────────────────────── */
 
-const DOSIS = /\b\d+(?:[.,]\d+)?\s?(?:mg|mcg|µg|ug|g\/d[ií]a|mL|ml|UI|U\/kg|mg\/kg)\b/;
+const DOSIS = /\b\d+(?:[.,]\d+)?\s?(?:mg(?!\s?\/\s?d[lL])|mcg|µg|ug|g\/d[ií]a|mL|ml|UI|U\/kg|mg\/kg)\b/;
 
 /**
- * Artículos de Feliz Sin Tiroides: hablan de comida (magnesio de las
- * almendras, cafeína del té, mililitros de una receta), así que el control
- * busca la cifra con unidad solo en las frases que hablan de un medicamento
- * o un suplemento. Las demás guías para pacientes usan el control estricto.
+ * Bibliotecas de artículos para pacientes (Feliz Sin Tiroides, Edvanta
+ * Contigo): hablan de comida (magnesio de las almendras, cafeína del té,
+ * mililitros de una receta), así que el control busca la cifra con unidad
+ * solo en las frases que hablan de un medicamento o un suplemento. Tampoco
+ * cuenta la concentración impresa en la caja cuando se enseña a leerla
+ * («500 mg no es lo mismo que 1 g»): no dice cuánto tomar. Las demás guías
+ * para pacientes usan el control estricto.
  */
 const MEDICAMENTO = /levotiroxina|tiroxina|liotironina|eutirox|tableta|comprimido|c[aá]psula|suplemento|f[aá]rmaco|medicamento|dosis|prescri/i;
 function dosisDeMedicamento(html) {
@@ -284,7 +290,7 @@ function dosisDeMedicamento(html) {
   for (const trozo of limpio.split(/<\/(?:p|li|tr|h\d|figcaption|div)>/)) {
     for (const frase of trozo.replace(/<[^>]+>/g, ' ').split(/(?<=[.!?])\s+/)) {
       const m = frase.match(DOSIS);
-      if (m && MEDICAMENTO.test(frase)) return m;
+      if (m && MEDICAMENTO.test(frase) && !/concentraci[oó]n/i.test(trozo)) return m;
     }
   }
   return null;
@@ -332,6 +338,9 @@ function descripcion(spec, n) {
   if (spec.tipo === 'casos') {
     const nombres = spec.casos.map((c) => c.enfermedad.charAt(0).toLowerCase() + c.enfermedad.slice(1));
     return `Volumen ${spec.volumen.n} de Casos clínicos de farmacoterapia (${minuscula(spec.area.nombre)}): ${spec.casos.length} casos para estudiantes de Química Farmacéutica y químicos farmacéuticos (${nombres.slice(0, -1).join(', ')} y ${nombres.at(-1)}). Cada caso trae objetivos, presentación, datos del paciente, preguntas de selección múltiple, completar y relacionar, claves y referencias (${n.referencias} en total); al final, el solucionario con las ${n.preguntas} respuestas razonadas y citadas, y ${n.imagenes} imágenes de revistas científicas.`;
+  }
+  if (spec.tipo === 'articulos' && spec.biblioteca === 'contigo') {
+    return `Volumen ${spec.volumen.n} de la Biblioteca Edvanta Contigo, para pacientes y cuidadores: ${n.capitulos} artículos de Karla Hernández, química farmacéutica, sobre ${inicialMinuscula(spec.subtitulo)}. En lenguaje claro, con señales de alarma, preguntas frecuentes, ${n.referencias} referencias y ${n.imagenes} ${n.imagenes === 1 ? 'imagen' : 'imágenes'} de revistas científicas.`;
   }
   if (spec.tipo === 'articulos' && spec.biblioteca === 'atenfarma') {
     return `Volumen ${spec.volumen.n} de la Biblioteca AtenFarmaClinic, para químicos farmacéuticos: ${n.capitulos} artículos de Karla Hernández, química farmacéutica, sobre ${inicialMinuscula(spec.subtitulo)}. Con tablas, casos clínicos, listas de chequeo, preguntas frecuentes, ${n.referencias} referencias y ${n.imagenes} ${n.imagenes === 1 ? 'imagen' : 'imágenes'} de revistas científicas.`;
@@ -387,13 +396,14 @@ async function armar(spec, ctx, hermanos) {
   const examenes = spec.tipo === 'examenes';
   const articulosFst = spec.tipo === 'articulos' && spec.biblioteca === 'fst';
   const atenfarma = spec.tipo === 'articulos' && spec.biblioteca === 'atenfarma';
+  const contigoLib = spec.tipo === 'articulos' && spec.biblioteca === 'contigo';
   const paginasVad = vademecum ? spec.grupos.flatMap((g) => [g.grupo, ...g.monografias]) : [];
   const libro = spec.tipo === 'aula'
     ? libroDeAula({ publico: spec.publico, curso: spec.curso, unidades: spec.unidades, volumen: spec.volumen, coleccion: spec.coleccion, ctx })
     : vademecum ? libroDeVademecum({ grupos: spec.grupos, imagenes: imagenesDe(paginasVad, IMAGENES_DEL_VADEMECUM), ctx })
     : tiroides ? libroDeTiroides({ paginas: spec.paginas, imagenes: imagenesDe(spec.paginas, IMAGENES_DE_TIROIDES), ctx })
     : casosClinicos ? libroDeCasos({ casos: spec.casos, imagenes: imagenesDe(spec.casos, IMAGENES_DE_CASOS), ctx })
-    : articulosFst || atenfarma ? libroDeArticulos({ volumen: spec.volumenArmado, imagenes: imagenesDe(spec.articulos, BIBLIOTECAS[spec.biblioteca].imagenes), ctx, sinDosis: spec.publico === 'pacientes' })
+    : articulosFst || atenfarma || contigoLib ? libroDeArticulos({ volumen: spec.volumenArmado, imagenes: imagenesDe(spec.articulos, BIBLIOTECAS[spec.biblioteca].imagenes), ctx, sinDosis: spec.publico === 'pacientes' })
     : examenes ? libroDeExamenes({ examenes: spec.examenes, imagenes: imagenesDe(spec.examenes, IMAGENES_DE_EXAMENES), ctx })
     : libroDePaciente({ g: spec.g, imagenes: IMAGENES_DE_PACIENTES[spec.g.slug] || [], ctx });
   const n = cuentas(libro);
@@ -402,7 +412,7 @@ async function armar(spec, ctx, hermanos) {
     : tiroides ? revisionDePaginas(spec.paginas)
     : casosClinicos ? revisionDePaginas(spec.casos)
     : examenes ? revisionDePaginas(spec.examenes)
-    : articulosFst || atenfarma ? revisionDePaginas(spec.articulos)
+    : articulosFst || atenfarma || contigoLib ? revisionDePaginas(spec.articulos)
     : (spec.g.revision ? { nombre: spec.g.revision.nombre, fecha: spec.g.revision.fecha } : null);
   // Lo que todavía no revisó Karla aunque el texto de origen sí lo esté.
   const piesSinRevisar = vademecum
@@ -410,7 +420,7 @@ async function armar(spec, ctx, hermanos) {
     : tiroides ? spec.paginas.some((p) => IMAGENES_DE_TIROIDES[p.slug]?.length && !PIES_REVISADOS_TIROIDES[p.slug])
     : casosClinicos ? spec.casos.some((c) => IMAGENES_DE_CASOS[c.slug]?.length && !PIES_REVISADOS_CASOS[c.slug])
     : examenes ? spec.examenes.some((e) => IMAGENES_DE_EXAMENES[e.slug]?.length && !PIES_REVISADOS_EXAMENES[e.slug])
-    : articulosFst || atenfarma ? spec.articulos.some((a) => BIBLIOTECAS[spec.biblioteca].imagenes[a.slug]?.length && !BIBLIOTECAS[spec.biblioteca].pies[a.slug])
+    : articulosFst || atenfarma || contigoLib ? spec.articulos.some((a) => BIBLIOTECAS[spec.biblioteca].imagenes[a.slug]?.length && !BIBLIOTECAS[spec.biblioteca].pies[a.slug])
     : spec.tipo === 'paciente' && (IMAGENES_DE_PACIENTES[spec.g.slug] || []).length && !PIES_REVISADOS[spec.g.slug];
   const pendiente = revision && piesSinRevisar ? 'los pies de las imágenes de revista, escritos para esta edición' : null;
   const curso = spec.curso;
@@ -422,7 +432,7 @@ async function armar(spec, ctx, hermanos) {
       : casosClinicos || examenes ? 'Para estudiantes de Química Farmacéutica y químicos farmacéuticos' : `Para ${PUBLICOS[spec.publico].nombre.charAt(0).toLowerCase()}${PUBLICOS[spec.publico].nombre.slice(1)}`,
     edicion: vademecum ? 'Vademécum profesional' : atenfarma ? 'Biblioteca profesional' : casosClinicos ? 'Casos clínicos' : examenes ? 'Exámenes de práctica' : PUBLICOS[spec.publico].edicion,
     obra: vademecum ? 'vademecum' : casosClinicos ? 'casos' : examenes ? 'examenes' : atenfarma ? 'biblioteca' : null,
-    fuenteNombre: vademecum ? 'el Vademécum de Edvanta' : tiroides || articulosFst ? 'Feliz Sin Tiroides' : atenfarma ? 'AtenFarmaClinic' : casosClinicos ? 'los casos clínicos de Edvanta' : examenes ? 'los exámenes de práctica de Edvanta' : null,
+    fuenteNombre: vademecum ? 'el Vademécum de Edvanta' : tiroides || articulosFst ? 'Feliz Sin Tiroides' : atenfarma ? 'AtenFarmaClinic' : contigoLib ? 'Edvanta Contigo' : casosClinicos ? 'los casos clínicos de Edvanta' : examenes ? 'los exámenes de práctica de Edvanta' : null,
     marca: MARCAS[spec.marca],
     cubierta: { acento: MARCAS[spec.marca].luz },
     coleccion: spec.coleccion,
@@ -443,6 +453,8 @@ async function armar(spec, ctx, hermanos) {
       ? `Exámenes de práctica de Edvanta (${SITIO}/examenes), con sus preguntas, explicaciones y fuentes tal como se revisaron; se quitaron de las introducciones las frases que solo valen en línea (el puntaje y los enlaces).`
       : casosClinicos
       ? `Casos clínicos de Edvanta (${SITIO}/casos-clinicos), con sus preguntas, explicaciones y referencias tal como se aprobaron. Los nombres y las historias de los pacientes son ficticios.`
+      : contigoLib
+      ? `Artículos para pacientes de Edvanta Contigo (${SITIO}/articulos), escritos por Karla Hernández y reproducidos tal como se revisaron. Quedaron fuera la cabecera de cada página, la tabla de contenido, las invitaciones a la comunidad y a los casos clínicos, los artículos relacionados y los enlaces de compra; se quitaron las cifras de dosis entre paréntesis, porque una guía para pacientes no las da, y las imágenes del sitio se reemplazaron por imágenes de revistas científicas.`
       : atenfarma
       ? `Artículos de atención farmacéutica de AtenFarmaClinic en Edvanta (${SITIO}/articulos), escritos por Karla Hernández y reproducidos tal como se revisaron. Quedaron fuera la cabecera de cada página, la tabla de contenido, los artículos relacionados, los videos, el aviso médico final (sus advertencias están en esta página) y los enlaces de compra; las imágenes del sitio se reemplazaron por imágenes de revistas científicas.`
       : articulosFst
@@ -458,6 +470,8 @@ async function armar(spec, ctx, hermanos) {
       ? { titulo: 'Practica en línea', texto: 'Cada examen con puntaje inmediato y la explicación de cada respuesta.', url: `${SITIO}/examenes` }
       : casosClinicos
       ? { titulo: 'Resuelve los casos en línea', texto: 'Cada caso como examen interactivo, con nota de 0 a 5 y explicaciones citadas.', url: `${SITIO}/casos-clinicos` }
+      : contigoLib
+      ? { titulo: 'Sigue en Edvanta Contigo', texto: 'Guías por condición, artículos y comunidades para pacientes y cuidadores.', url: `${SITIO}/contigo` }
       : atenfarma
       ? { titulo: 'Sigue en AtenFarmaClinic', texto: 'Artículos, cursos y herramientas de atención farmacéutica para el químico farmacéutico clínico.', url: `${SITIO}/atenfarmaclinic` }
       : tiroides || articulosFst

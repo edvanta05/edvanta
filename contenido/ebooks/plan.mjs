@@ -284,3 +284,54 @@ export const BIBLIOTECA_ATENFARMA = {
   ],
 };
 
+/**
+ * Biblioteca Edvanta Contigo: los artículos para pacientes que Karla revisó
+ * (REVISION_CLINICA), de las categorías de `categorias`. «Medicamentos» no
+ * entra: casi todos dan dosis y la edición para pacientes no las lleva.
+ * `fuera`: artículos que dan dosis de un medicamento en el texto.
+ */
+export const BIBLIOTECA_CONTIGO = {
+  coleccion: { slug: 'biblioteca-edvanta-contigo', nombre: 'Biblioteca Edvanta Contigo', area: 'Salud para pacientes y cuidadores' },
+  categorias: ['Enfermedades y síntomas', 'Nutrición y recetas', 'Bajar de peso', 'Plantas medicinales', 'Asuntos regulatorios', 'Homeopatía'],
+  fuera: ['presion-alta-preguntas-frecuentes', 'calcio-y-vitamina-d-osteoporosis', 'orlistat-para-bajar-de-peso'],
+  volumenes: [
+    {
+      slug: 'diabetes-presion-alta-y-corazon', titulo: 'Diabetes, presión alta y corazón',
+      subtitulo: 'Diabetes tipo 2, resistencia a la insulina, colesterol, triglicéridos, hígado graso, presión arterial, insuficiencia cardíaca y fibrilación auricular',
+      partes: [
+        { titulo: 'Diabetes y metabolismo', articulos: ['sintomas-de-diabetes-tipo-2', 'resistencia-a-la-insulina-sintomas', 'diabetes-tipo-2-tratamiento', 'colesterol-alto-sintomas-y-causas', 'trigliceridos-altos-que-hacer', 'higado-graso-sintomas-y-tratamiento'] },
+        { titulo: 'La presión arterial', articulos: ['presion-alta-sintomas-y-como-bajarla', 'presion-arterial-normal-por-edad', 'como-tomar-la-presion-arterial-en-casa', 'crisis-hipertensiva-que-hacer', 'presion-alta-en-el-embarazo'] },
+        { titulo: 'El corazón', articulos: ['insuficiencia-cardiaca-sintomas-y-tratamiento', 'fibrilacion-auricular-sintomas-y-tratamiento'] },
+      ],
+    },
+    {
+      slug: 'digestion-rinones-y-respiracion', titulo: 'Digestión, riñones y respiración',
+      subtitulo: 'Gastritis, reflujo, colon irritable, estreñimiento, infección urinaria, enfermedad renal, cálculos, asma, EPOC, infecciones respiratorias, dengue y anemia',
+      partes: [
+        { titulo: 'La digestión', articulos: ['gastritis-sintomas-causas-tratamiento', 'reflujo-gastroesofagico-sintomas', 'colon-irritable-sintomas-y-dieta', 'estrenimiento-cronico-que-hacer'] },
+        { titulo: 'Riñones y vías urinarias', articulos: ['infeccion-urinaria-sintomas-tratamiento', 'enfermedad-renal-cronica-sintomas-y-etapas', 'creatinina-alta-que-significa', 'calculos-renales-sintomas-y-tratamiento'] },
+        { titulo: 'Respiración, infecciones y sangre', articulos: ['asma-bronquial-sintomas-y-tratamiento', 'epoc-que-es-sintomas-y-tratamiento', 'gripa-resfriado-o-covid-diferencias', 'dengue-sintomas-de-alarma', 'anemia-sintomas-y-alimentos-con-hierro'] },
+      ],
+    },
+    {
+      slug: 'dolor-huesos-piel-y-salud-mental', titulo: 'Dolor, huesos, piel y salud mental',
+      subtitulo: 'Migraña, artrosis, rodilla, fibromialgia, gota, osteoporosis, menopausia, acné, dermatitis, hongos, ansiedad, pánico, depresión e insomnio',
+      partes: [
+        { titulo: 'Dolor, huesos y articulaciones', articulos: ['migrana-sintomas-y-tratamiento', 'artrosis-sintomas-y-tratamiento', 'dolor-de-rodilla-causas-y-cuidados', 'fibromialgia-sintomas-y-tratamiento', 'gota-sintomas-y-tratamiento', 'osteoporosis-sintomas-y-tratamiento', 'menopausia-sintomas-y-cuidados'] },
+        { titulo: 'La piel', articulos: ['acne-sintomas-y-tratamiento', 'dermatitis-atopica-sintomas-y-cuidados', 'hongos-en-la-piel-sintomas-y-tratamiento'] },
+        { titulo: 'Salud mental y sueño', articulos: ['ansiedad-sintomas-fisicos', 'ataque-de-panico-sintomas', 'depresion-sintomas-y-tratamiento', 'insomnio-que-hacer'] },
+      ],
+    },
+    {
+      slug: 'alimentacion-peso-y-plantas-medicinales', titulo: 'Alimentación, peso y plantas medicinales',
+      subtitulo: 'La alimentación en cada condición, bajar de peso con seguridad, plantas medicinales y cómo reconocer un medicamento seguro',
+      partes: [
+        { titulo: 'Comer según la condición', articulos: ['menu-semanal-saludable-para-bajar-de-peso', 'desayunos-para-diabeticos', 'alimentos-para-bajar-el-colesterol', 'alimentos-para-bajar-la-presion-alta', 'dieta-para-el-acido-urico', 'dieta-para-la-gastritis', 'dieta-para-enfermedad-renal-cronica', 'dieta-para-calculos-renales'] },
+        { titulo: 'Bajar de peso con seguridad', articulos: ['como-bajar-de-peso-de-forma-saludable', 'deficit-calorico-como-calcularlo', 'ayuno-intermitente-funciona', 'ozempic-para-bajar-de-peso', 'pastillas-para-adelgazar-riesgos'] },
+        { titulo: 'Plantas medicinales y homeopatía', articulos: ['plantas-medicinales-interacciones-medicamentos', 'valeriana-para-dormir', 'curcuma-beneficios-y-contraindicaciones', 'moringa-beneficios-y-riesgos', 'manzanilla-para-que-sirve', 'homeopatia-funciona-evidencia'] },
+        { titulo: 'Medicamentos seguros', articulos: ['como-consultar-registro-sanitario-invima', 'medicamentos-genericos-vs-de-marca', 'como-reportar-efecto-adverso-medicamento'] },
+      ],
+    },
+  ],
+};
+
