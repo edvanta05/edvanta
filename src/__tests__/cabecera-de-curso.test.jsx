@@ -31,7 +31,7 @@ import { ProfessionalProvider } from '../context/ProfessionalContext';
 import FichaDeCurso from '../pages/FichaDeCurso';
 import { cabeceraDeCurso, cabeceraDeFicha } from '../ssr/cabeceraDeCurso.jsx';
 import {
-  FUENTES, conCabeceraDeCurso, datosDeLaPagina, fuentesDespuesDeLaFicha, hojasDeLaFicha, prioridadDeLaFoto, textoDe,
+  FUENTES, carasDeFuentes, conCabeceraDeCurso, datosDeLaPagina, fuentesDespuesDeLaFicha, hojasDeLaFicha, prioridadDeLaFoto, textoDe,
 } from '../../scripts/lib/cabecera-de-curso.mjs';
 import { cargarDespuesDePintar } from '../../scripts/lib/js-despues-de-pintar.mjs';
 import { cuerpoDeCurso } from '../../api/lib/html-de-ficha.js';
@@ -44,6 +44,9 @@ const CASOS = [
   ['BPM (propio, foto de escuela)', 'curso-de-buenas-practicas-de-manufactura-bpm', bpm.data],
   ['manipulación de alimentos (propio, foto ancha)', 'curso-de-manipulacion-de-alimentos', manipulacion.data],
   ['asistente administrativo (otra plataforma)', 'curso-de-asistente-administrativo', asistente.data],
+  // Con calificaciones publicadas: la API las deja en la ficha (las estrellas
+  // de los datos estructurados) y la fila sale ya en el HTML.
+  ['BPM con calificaciones publicadas', 'curso-de-buenas-practicas-de-manufactura-bpm', { ...bpm.data, valoraciones: { total: 3, promedio: 4.7 } }],
 ];
 
 function conDatos(slug, ficha) {
@@ -130,6 +133,24 @@ describe('la cabecera estática es el primer renderizado de la ficha', () => {
     expect(forma(html)).toEqual(forma(montada));
     expect(html.querySelectorAll('h1')).toHaveLength(1);
     expect(html.querySelector('main.pg.cu > section.u-h h1.h1.md')).toBeTruthy();
+  });
+
+  it('la fila de la calificación sale con lo que contó el servidor, antes de las opiniones', () => {
+    const [, slug, ficha] = CASOS[3];
+    conDatos(slug, ficha);
+    const html = document.createElement('div');
+    html.innerHTML = `${cabeceraDeCurso(slug)}</main></div></div>`;
+    const fila = html.querySelector('section.u-h .u-ra a[href="#opiniones"]');
+    expect(fila).toBeTruthy();
+    expect(fila.textContent).toContain('4,7');
+    expect(fila.textContent).toContain('3 opiniones');
+    // Va antes de los botones: es lo que los empujaba al llegar.
+    expect(fila.closest('.tx').innerHTML.indexOf('u-ra')).toBeLessThan(fila.closest('.tx').innerHTML.indexOf('class="act"'));
+  });
+
+  it('sin calificaciones publicadas no hay fila', () => {
+    conDatos(CASOS[0][1], bpm.data);
+    expect(cabeceraDeCurso(CASOS[0][1])).not.toContain('u-ra');
   });
 
   it('sin datos de esa ficha en el HTML no hay cabecera', () => {
@@ -296,6 +317,111 @@ describe('las fuentes llegan después de la ficha de React', () => {
     expect(puestas()).toEqual([]);
     vi.advanceTimersByTime(1);
     expect(puestas()).toEqual([css]);
+  });
+});
+
+describe('las fuentes se bajan temprano y se aplican juntas', () => {
+  const css = ESTILO_DE_FUENTES.replace(/^<style>\s*|\s*<\/style>$/g, '').replace(/\s*\n\s*/g, '');
+  const guion = /<script>([\s\S]*?)<\/script>/.exec(fuentesDespuesDeLaFicha(css))[1];
+  let creadas;
+  let anadidas;
+  beforeEach(() => {
+    vi.useFakeTimers();
+    creadas = [];
+    anadidas = [];
+    vi.stubGlobal('requestAnimationFrame', (fn) => setTimeout(fn, 16));
+    vi.stubGlobal('fetch', vi.fn((url) => Promise.resolve({ ok: true, status: 200, arrayBuffer: () => Promise.resolve(`bytes de ${url}`) })));
+    vi.stubGlobal('FontFace', class {
+      constructor(familia, datos, descriptores) { Object.assign(this, { familia, datos, descriptores }); creadas.push(this); }
+      load() { return Promise.resolve(this); }
+    });
+    Object.defineProperty(document, 'fonts', { configurable: true, value: { add: (c) => anadidas.push(c) } });
+  });
+  afterEach(() => {
+    delete document.fonts;
+    document.head.querySelectorAll('style#fuentes').forEach((n) => n.remove());
+    document.body.innerHTML = '';
+    vi.unstubAllGlobals();
+    vi.useRealTimers();
+  });
+  const vaciar = async () => { for (let i = 0; i < 6; i += 1) await Promise.resolve(); };
+
+  it('las reglas de index.html se entienden: Inter y Manrope, un archivo cada una', () => {
+    expect(carasDeFuentes(css)).toEqual([
+      { f: 'Inter', u: '/fuentes/inter-es.woff2', w: '100 900', s: 'normal', d: 'swap' },
+      { f: 'Manrope', u: '/fuentes/manrope-es.woff2', w: '200 800', s: 'normal', d: 'swap' },
+    ]);
+    // Lo que no tiene esa forma se aplica como hoja, como antes.
+    expect(carasDeFuentes("@font-face{font-family:X;src:local('Arial'),url(/a.woff2)}")).toBeNull();
+    expect(carasDeFuentes('')).toBeNull();
+  });
+
+  it('se piden con prioridad baja después de la carga, no antes; se aplican las dos juntas al pintar la ficha', async () => {
+    // eslint-disable-next-line no-new-func
+    new Function(guion)();
+    vi.advanceTimersByTime(100);
+    expect(fetch).not.toHaveBeenCalled();
+    // jsdom no tiene Paint Timing: vale el evento load.
+    window.dispatchEvent(new Event('load'));
+    vi.advanceTimersByTime(1);
+    expect(fetch.mock.calls).toEqual([['/fuentes/inter-es.woff2', { priority: 'low' }], ['/fuentes/manrope-es.woff2', { priority: 'low' }]]);
+    await vaciar();
+    expect(creadas).toHaveLength(0);
+    document.body.innerHTML = '<div id="root"><main class="pg cu"><section class="u-h"><h1>x</h1></section><div class="u-b"></div></main></div>';
+    await vaciar();
+    vi.advanceTimersByTime(17);
+    await vaciar();
+    expect(creadas.map((c) => [c.familia, c.datos, c.descriptores])).toEqual([
+      ['Inter', 'bytes de /fuentes/inter-es.woff2', { weight: '100 900', style: 'normal', display: 'swap' }],
+      ['Manrope', 'bytes de /fuentes/manrope-es.woff2', { weight: '200 800', style: 'normal', display: 'swap' }],
+    ]);
+    expect(anadidas).toEqual(creadas);
+    expect(document.querySelector('style#fuentes')).toBeNull();
+    expect(fetch).toHaveBeenCalledTimes(2);
+  });
+
+  it('se piden en cuanto llega el código de la aplicación, no con el primer pintado', () => {
+    let alObservar = null;
+    vi.stubGlobal('PerformanceObserver', Object.assign(class {
+      constructor(fn) { this.fn = fn; }
+      observe(o) { if (o.type === 'resource') alObservar = this.fn; }
+      disconnect() { alObservar = null; }
+    }, { supportedEntryTypes: ['paint', 'resource'] }));
+    // eslint-disable-next-line no-new-func
+    new Function(guion)();
+    const llega = (name) => alObservar({ getEntries: () => [{ name }] }, { disconnect() { alObservar = null; } });
+    llega('https://edvanta.co/assets/index-JPJeY1OW.css');
+    llega('https://edvanta.co/img/logo-edvanta.svg');
+    vi.advanceTimersByTime(1);
+    expect(fetch).not.toHaveBeenCalled();
+    llega('https://edvanta.co/assets/index-D6grzImV.js');
+    vi.advanceTimersByTime(1);
+    expect(fetch).toHaveBeenCalledTimes(2);
+    // El evento load ya no las vuelve a pedir.
+    window.dispatchEvent(new Event('load'));
+    vi.advanceTimersByTime(1);
+    expect(fetch).toHaveBeenCalledTimes(2);
+  });
+
+  it('si la descarga falla, se aplican como hoja (como antes)', async () => {
+    fetch.mockImplementation(() => Promise.resolve({ ok: false, status: 404 }));
+    // eslint-disable-next-line no-new-func
+    new Function(guion)();
+    window.dispatchEvent(new Event('load'));
+    vi.advanceTimersByTime(1);
+    vi.advanceTimersByTime(8000);
+    await vaciar();
+    expect(anadidas).toHaveLength(0);
+    expect(document.querySelectorAll('style#fuentes')).toHaveLength(1);
+  });
+
+  it('sin la ficha de React, a los 8 s, aunque no se hubieran pedido', async () => {
+    // eslint-disable-next-line no-new-func
+    new Function(guion)();
+    vi.advanceTimersByTime(8000);
+    await vaciar();
+    expect(fetch).toHaveBeenCalledTimes(2);
+    expect(anadidas).toHaveLength(2);
   });
 });
 

@@ -39,10 +39,16 @@
  *     24-dic-2026 en un celular simulado. Con la fuente después del
  *     montaje, las dos copias salen con la misma letra y el cambio a
  *     Inter ocurre sobre el nodo de React, que ya no cuenta como nuevo.
- *     Siguen siendo las mismas fuentes locales con font-display:swap; solo
- *     cambia el momento en que se piden. Si la aplicación no llega a
- *     pintar la ficha, se aplican igual a los 8 s; sin JavaScript, desde
- *     el principio (<noscript>).
+ *     Siguen siendo las mismas fuentes locales con font-display:swap.
+ *     Los archivos se bajan temprano, cuando ya llegó el código de la
+ *     aplicación, con prioridad baja; al pintar React la ficha se
+ *     aplican las dos de una vez (FontFace), con un solo recálculo de la
+ *     página. Antes se pedían al montar y cada paso (las reglas, Inter,
+ *     Manrope) volvía a medir la ficha entera: en un celular lento eran
+ *     hasta tres tareas de 50–220 ms y la letra llegaba a los ~6 s
+ *     (25-dic-2026). Si la aplicación no llega a pintar la ficha, se
+ *     aplican igual a los 8 s; sin JavaScript, desde el principio
+ *     (<noscript>); si algo falla al bajarlas, como antes (<style>).
  *
  *  La foto del héroe va sin prioridad alta: en el celular queda debajo
  *  del texto (column-reverse), fuera de la primera pantalla (a 938–964 px
@@ -80,13 +86,48 @@ const DATOS = /<script type="application\/json" id="datos-iniciales">([\s\S]*?)<
 export const FUENTES = /<style>\s*(@font-face\{font-family:'Inter';[^}]*\}\s*@font-face\{font-family:'Manrope';[^}]*\})\s*<\/style>/;
 
 /**
- * Las mismas reglas @font-face, aplicadas cuando la ficha de React está
- * en pantalla (su barra de secciones, .u-b, no está en el HTML), tras su
- * primer pintado. Ver el punto 4 arriba.
+ * Las reglas @font-face de `css` como datos para FontFace:
+ * [{ f: familia, u: archivo, w: peso, s: estilo, d: display, r?: unicode-range }].
+ * null si alguna no se entiende (entonces se aplican como hoja, sin más).
+ */
+export function carasDeFuentes(css) {
+  const caras = [];
+  for (const [, cuerpo] of String(css).matchAll(/@font-face\s*\{([^}]*)\}/g)) {
+    const valor = (nombre) => (new RegExp(`(?:^|;)\\s*${nombre}\\s*:\\s*([^;]+)`).exec(cuerpo) || [])[1]?.trim();
+    const f = valor('font-family')?.replace(/^['"]|['"]$/g, '');
+    const fuentes = valor('src') || '';
+    const u = /url\(\s*['"]?([^'")\s]+)['"]?\s*\)/.exec(fuentes)?.[1];
+    // Una sola fuente local en woff2: es lo que escribe index.html.
+    if (!f || !u || (fuentes.match(/url\(/g) || []).length !== 1 || /local\(/.test(fuentes)) return null;
+    const cara = { f, u, w: valor('font-weight') || 'normal', s: valor('font-style') || 'normal', d: valor('font-display') || 'swap' };
+    const r = valor('unicode-range');
+    if (r) cara.r = r;
+    caras.push(cara);
+  }
+  return caras.length ? caras : null;
+}
+
+/**
+ * Las mismas fuentes, aplicadas cuando la ficha de React está en pantalla
+ * (su barra de secciones, .u-b, no está en el HTML), tras su primer
+ * pintado. Los archivos se bajan antes, con prioridad baja, en cuanto
+ * llega el código de la aplicación (index-*.js) o con el evento load, lo
+ * que pase primero: desde ahí la red queda casi quieta mientras se piden,
+ * uno tras otro, los trozos de la ficha. Bajarlas justo después del
+ * primer pintado retrasaba ~260 ms la aplicación y ~170 ms la ficha en un
+ * celular lento (25-dic-2026). Ver el punto 4 arriba.
  */
 export function fuentesDespuesDeLaFicha(css) {
-  return `<script>(function(){var c=${JSON.stringify(css)},h=0,o;`
-    + 'function f(){if(h)return;h=1;if(o)o.disconnect();var s=document.createElement("style");s.id="fuentes";s.textContent=c;document.head.appendChild(s)}'
+  const caras = carasDeFuentes(css);
+  return `<script>(function(){var c=${JSON.stringify(css)},k=${JSON.stringify(caras)},h=0,o,b=null,F=window.FontFace,D=document.fonts;`
+    + 'function e(){var s=document.createElement("style");s.id="fuentes";s.textContent=c;document.head.appendChild(s)}'
+    + 'function g(){if(b||!k)return;try{b=Promise.all(k.map(function(x){return fetch(x.u,{priority:"low"}).then(function(r){if(!r.ok)throw r.status;return r.arrayBuffer()})}))}catch(z){b=Promise.reject(z)}b.catch(function(){})}'
+    + 'function f(){if(h)return;h=1;if(o)o.disconnect();if(!k||!F||!D||!window.fetch){e();return}g();'
+    + 'b.then(function(d){var a=k.map(function(x,i){var p={weight:x.w,style:x.s,display:x.d};if(x.r)p.unicodeRange=x.r;return new F(x.f,d[i],p)});'
+    + 'return Promise.all(a.map(function(x){return x.load()})).then(function(){a.forEach(function(x){D.add(x)})})}).catch(e)}'
+    + 'if(k&&F&&D&&window.fetch){var P=window.PerformanceObserver,R=/\\/assets\\/index-[^\\/]*\\.js(\\?|$)/,t=function(){setTimeout(g,0)};'
+    + 'if(P&&P.supportedEntryTypes&&P.supportedEntryTypes.indexOf("resource")>-1)new P(function(l,q){if(l.getEntries().some(function(x){return R.test(x.name)})){q.disconnect();t()}}).observe({type:"resource",buffered:true});'
+    + 'addEventListener("load",t)}'
     + 'if(window.MutationObserver){o=new MutationObserver(function(){if(document.querySelector("main.pg.cu .u-b")){o.disconnect();requestAnimationFrame(function(){setTimeout(f,0)})}});'
     + 'o.observe(document.documentElement,{childList:true,subtree:true})}'
     + 'setTimeout(f,8000)})()</script>'

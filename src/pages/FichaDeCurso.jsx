@@ -21,8 +21,8 @@ import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { Boton } from '../components/edvanta/instituciones';
-import { apiUrl } from '../config/api';
 import { datosDelHtml } from '../lib/datosIniciales';
+import { fichaYaPedida, tomarFicha } from '../lib/precargaDeFichas';
 import { formatPrice } from '../utils/format';
 import { nombreDeCurso } from '../lib/slug';
 import { miAula, precioDelCertificado } from '../lib/misCursos';
@@ -85,7 +85,9 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
   const ref = modo === 'publico' ? String(slugPublico || params.slugPublico || '').toLowerCase()
     : modo === 'propio' ? `edvanta-${params.id}` : params.slug;
 
-  const [ficha, setFicha] = useState(() => fichaDelHtml(ref)?.data ?? null);
+  // La del HTML (primera carga) o la que se pidió al tocar el enlace
+  // (navegación interna, lib/precargaDeFichas.js): con ella no hay «Cargando».
+  const [ficha, setFicha] = useState(() => fichaDelHtml(ref)?.data ?? fichaYaPedida(ref)?.data ?? null);
   const [relacionados, setRelacionados] = useState([]);
   const [fallo, setFallo] = useState(null);
   const [estado, setEstado] = useState('visitante'); // visitante | fuera | dentro
@@ -115,13 +117,13 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
     }
     // La ficha que el servidor ya escribió en el HTML se pinta de una vez;
     // la API solo completa lo que falta (cursos relacionados de la app).
-    const delHtml = fichaDelHtml(ref);
+    // Si el enlace ya la pidió (lib/precargaDeFichas.js), se usa esa respuesta.
+    const delHtml = fichaDelHtml(ref) || fichaYaPedida(ref);
     setFicha(delHtml?.data ?? null);
-    fetch(apiUrl(`/api/ficha/${encodeURIComponent(ref)}`))
-      .then(async (r) => {
-        const j = await r.json().catch(() => null);
+    tomarFicha(ref)
+      .then(({ ok, j }) => {
         if (!vivo) return;
-        if (!r.ok || !j?.ok) { if (!delHtml) setFallo(j?.error || 'No encontramos este curso.'); return; }
+        if (!ok || !j?.ok) { if (!delHtml) setFallo(j?.error || 'No encontramos este curso.'); return; }
         if (fichasRecientes.size > 20) fichasRecientes.clear();
         if (j.data?.url?.startsWith('/curso-')) fichasRecientes.set(j.data.url.slice(1), j);
         setFicha(j.data);
@@ -282,7 +284,11 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
   const propio = ficha.capacidades.inscribirse;
   const nombre = nombreDeCurso(ficha.titulo);
   const horas = textoDeHoras(ficha.certificado.horas) || duracion(ficha.duracionMinutos) || ficha.duracionTexto;
-  const resumenOpiniones = resumenNuevo || opiniones?.resumen;
+  // Mientras llegan las opiniones vale lo que el servidor ya contó al armar
+  // la página (las mismas estrellas de los datos estructurados): así la fila
+  // de la calificación sale desde el primer pintado y no empuja los botones
+  // cuando responde /api/aula/opiniones.
+  const resumenOpiniones = resumenNuevo || opiniones?.resumen || ficha.valoraciones || null;
   const precioVisible = Number(oferta?.precio ?? ficha.certificado.precio) || 0;
   const destacado = destacadoDeCurso(ficha);
   const conTemario = ficha.capacidades.verTemario && ficha.temario?.length > 0;
