@@ -227,7 +227,9 @@ const FUENTES = new URL('../fuentes/', import.meta.url);
 
 export function estilosBase() {
   const f = (n) => pathToFileURL(new URL(n, FUENTES).pathname).href;
-  return readFileSync(new URL('../estilos.css', import.meta.url), 'utf8').replace(/__F_([\w-]+)__/g, (_, n) => f(`${n}.woff2`));
+  const base = readFileSync(new URL('../estilos.css', import.meta.url), 'utf8').replace(/__F_([\w-]+)__/g, (_, n) => f(`${n}.woff2`));
+  // Pruebas de diseño: EBOOK_CSS_EXTRA apunta a una hoja que se añade al final (p. ej., otra tipografía).
+  return process.env.EBOOK_CSS_EXTRA ? `${base}\n${readFileSync(process.env.EBOOK_CSS_EXTRA, 'utf8')}` : base;
 }
 export const estilosCubierta = () => readFileSync(new URL('../cubierta.css', import.meta.url), 'utf8');
 export const variablesDeMarca = (libro) => {
