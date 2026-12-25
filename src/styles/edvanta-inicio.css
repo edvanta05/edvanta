@@ -91,6 +91,10 @@
 :where(.pg) .cer ul{display:flex;justify-content:center;gap:42px;margin-top:20px;font-weight:600;font-size:15px}
 :where(.pg) .cer .sel{position:absolute;right:-20px;bottom:-20px;width:86px;height:86px;padding:20px;border-radius:50%;background:#27747b;color:#fff;border:6px solid #fff;stroke-width:1.6}
 :where(.pg) .d3 a:nth-child(3){background:#dfe5f3}
+/* Sobre este fondo, el verde de .lk queda en 4,3:1; un tono apenas más
+   oscuro llega a 4,6:1 (WCAG AA, auditoría 25-dic-2026). */
+:where(.pg) .d3 a:nth-child(3) .lk{color:#236f76!important}
+:where(.pg) .d3 a:nth-child(3) .lk:hover{color:#534d7b!important}
 @media(max-width:1020px){
   :where(.pg) .g3{grid-template-columns:repeat(2,minmax(0,1fr))}
   :where(.pg) .cmm{grid-template-columns:minmax(0,1fr)}

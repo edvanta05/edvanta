@@ -142,18 +142,22 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
   }, [ficha, location.pathname, location.search, location.hash, navigate]);
 
   // Quién mira. Solo importa en los cursos propios, que son los que se cursan aquí.
+  // Depende del curso, no del objeto: la ficha del HTML y la de la API son
+  // el mismo curso y no hace falta volver a preguntar.
+  const idDeFicha = ficha?.id;
+  const sePuedeInscribir = Boolean(ficha?.capacidades?.inscribirse);
   useEffect(() => {
-    if (!ficha?.capacidades.inscribirse) return undefined;
+    if (!sePuedeInscribir) return undefined;
     let vivo = true;
     miAula().then(({ sesion, cursos }) => {
       if (!vivo) return;
       setEstadoListo(true);
       if (!sesion) { setEstado('visitante'); return; }
-      const id = Number(String(ficha.id).replace('edvanta-', ''));
+      const id = Number(String(idDeFicha).replace('edvanta-', ''));
       setEstado(cursos.some((c) => Number(c.courseId) === id) ? 'dentro' : 'fuera');
     });
     return () => { vivo = false; };
-  }, [ficha]);
+  }, [idDeFicha, sePuedeInscribir]);
 
   // El precio del certificado lo dice el servidor: según el país de quien
   // mira y, si hay una oferta con plazo, desde cuándo cuenta.

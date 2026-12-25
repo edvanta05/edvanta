@@ -160,8 +160,9 @@ describe('las fotos que React pinta tarde', () => {
     // Precargar donde el LCP es texto hace daño: la foto le quita red al
     // texto y encima se vuelve ella misma el elemento más grande. El
     // 23-dic-2026, /guias pasó de 0,4 s a 4,9 s al precargar su portada.
-    // Hoy la lista está vacía: /contigo, su único caso, pasó a traer su
-    // héroe entero en el HTML, que resultó mejor (2.728 ms a 672 ms).
+    // /contigo, su primer caso, pasó a traer su héroe entero en el HTML,
+    // que resultó mejor (2.728 ms a 672 ms). Hoy están las tres escuelas
+    // cuyo LCP es la foto (25-dic-2026).
     for (const [ruta, foto] of Object.entries(FOTOS_QUE_LLEGAN_TARDE)) {
       const html = precargaDeFotoTardia(ruta);
       expect(html.match(/rel="preload"/g), ruta).toHaveLength(1);
@@ -172,7 +173,8 @@ describe('las fotos que React pinta tarde', () => {
   });
 
   it('una página que no está en la lista no precarga nada', () => {
-    for (const ruta of ['/guias', '/sobre-edvanta', '/cursos', '/']) {
+    // Calidad y marketing: su LCP es un párrafo del HTML (25-dic-2026).
+    for (const ruta of ['/guias', '/sobre-edvanta', '/cursos', '/', '/escuelas/calidad-y-produccion-farmaceutica', '/escuelas/marketing-y-comunicacion-farmaceutica']) {
       expect(precargaDeFotoTardia(ruta), ruta).toBe('');
     }
   });
@@ -216,5 +218,65 @@ describe('las cabeceras de caché del sitio', () => {
       expect(i, ruta).toBeGreaterThan(0);
       expect(cabeceras.slice(i, i + 160), ruta).toContain('no-store');
     }
+  });
+});
+
+describe('el favicon (auditoría del 25-dic-2026: daba 404 en todas las páginas)', () => {
+  it('los archivos existen y la plantilla los enlaza', () => {
+    for (const f of ['favicon.svg', 'favicon.ico', 'apple-touch-icon.png']) {
+      expect(existsSync(join(RAIZ, 'public', f)), f).toBe(true);
+    }
+    const plantilla = leer('index.html');
+    expect(plantilla).toContain('href="/favicon.ico"');
+    expect(plantilla).toContain('href="/favicon.svg"');
+    expect(plantilla).toContain('href="/apple-touch-icon.png"');
+    // Google pide un favicon cuadrado de 48 px o múltiplo.
+    expect(leer('public', 'favicon.svg')).toMatch(/viewBox="[\d.-]+ [\d.-]+ (\d+) \1"/);
+  });
+});
+
+describe('las letras de respaldo también en Android (sin Arial)', () => {
+  // Con dos caras de la misma familia, el navegador prueba la última; si
+  // no está en el equipo, pasa a la anterior. Roboto va primero para que
+  // donde hay Arial nada cambie.
+  const FAMILIAS = ['Inter Fallback', 'Manrope Fallback'];
+  const caras = (css, comillas) => [...css.matchAll(/@font-face\s*\{[^}]*\}/g)].map((m) => m[0])
+    .filter((c) => FAMILIAS.some((f) => c.includes(`${comillas}${f}${comillas}`)));
+
+  it('index.css: cada cara de Arial tiene antes su par de Roboto', () => {
+    const lista = caras(leer('src', 'index.css'), "'");
+    expect(lista).toHaveLength(6);
+    const roboto = lista.filter((c) => c.includes("local('Roboto"));
+    const arial = lista.filter((c) => c.includes("local('Arial"));
+    expect(roboto).toHaveLength(3);
+    expect(arial).toHaveLength(3);
+    expect(lista.indexOf(arial[0])).toBeGreaterThan(lista.indexOf(roboto[2]));
+  });
+
+  it('el CSS crítico de cada plantilla lleva las mismas caras', () => {
+    for (const f of readdirSync(join(RAIZ, 'src', 'styles', 'critico')).filter((n) => n.endsWith('.css'))) {
+      const lista = caras(leer('src', 'styles', 'critico', f), '"');
+      expect(lista.filter((c) => c.includes('local("Roboto')), f).toHaveLength(3);
+      expect(lista.filter((c) => c.includes('local("Arial')), f).toHaveLength(3);
+    }
+  });
+});
+
+describe('el índice de artículos', () => {
+  it('cada tema del mapa estático se dibuja solo cuando está a la vista', () => {
+    const script = leer('scripts', 'prerenderizar-articulos.mjs');
+    expect(script).toContain('content-visibility:auto');
+    expect(script).toMatch(/map\(\(\[tema, lista\]\) => `\$\{SECCION_DEL_INDICE\}<h2>/);
+  });
+});
+
+describe('Fraunces, la letra del diploma, sale de edvanta.co', () => {
+  it('sin pedidos a Google Fonts y con sus archivos en public/fuentes', async () => {
+    const { CARAS_DE_FRAUNCES } = await import('../components/edvanta/Diploma.jsx');
+    expect(leer('src', 'components', 'edvanta', 'Diploma.jsx')).not.toMatch(/https:\/\/fonts\.(googleapis|gstatic)\.com/);
+    for (const archivo of CARAS_DE_FRAUNCES.match(/\/fuentes\/[\w-]+\.woff2/g)) {
+      expect(existsSync(join(RAIZ, 'public', archivo)), archivo).toBe(true);
+    }
+    expect(CARAS_DE_FRAUNCES).toContain('font-display:swap');
   });
 });

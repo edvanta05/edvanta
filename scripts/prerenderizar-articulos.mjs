@@ -226,6 +226,12 @@ for (const art of articulos) {
 }
 
 // Índice: todos los artículos por tema, enlazados. Es el mapa que recorre el buscador.
+// Son más de 3.000 enlaces: cada hoja de estilo que llegaba recalculaba y
+// volvía a medir la página entera (2,5 s de estilo y diseño y TBT de 1,5 s
+// en Lighthouse móvil, 25-dic-2026). Con content-visibility el navegador
+// solo dibuja los temas que están a la vista; el resto sigue en la página
+// para el buscador y los lectores de pantalla, y se dibuja al llegar a él.
+const SECCION_DEL_INDICE = '<section style="content-visibility:auto;contain-intrinsic-size:auto 900px">';
 const porTema = new Map();
 for (const a of articulos) {
   if (!porTema.has(a.category)) porTema.set(a.category, []);
@@ -235,7 +241,7 @@ const indice = `
 <main class="mx-auto max-w-5xl px-4 py-10">
   <h1>Salud y farmacia, explicadas con claridad</h1>
   <p>Artículos de Edvanta sobre medicamentos, enfermedades, bajar de peso, recetas, plantas medicinales, regulación y noticias farmacéuticas.</p>
-  ${[...porTema.entries()].map(([tema, lista]) => `<section><h2>${esc(tema)}</h2><ul>${lista.map((a) => `<li><a href="/articulos/${a.slug}">${esc(a.title)}</a> — ${esc(textoPlano(a.description))}</li>`).join('')}</ul></section>`).join('\n  ')}
+  ${[...porTema.entries()].map(([tema, lista]) => `${SECCION_DEL_INDICE}<h2>${esc(tema)}</h2><ul>${lista.map((a) => `<li><a href="/articulos/${a.slug}">${esc(a.title)}</a> — ${esc(textoPlano(a.description))}</li>`).join('')}</ul></section>`).join('\n  ')}
 </main>`;
 let htmlIndice = conMeta(plantilla, {
   title: 'Artículos de salud, medicamentos y farmacia | Edvanta',

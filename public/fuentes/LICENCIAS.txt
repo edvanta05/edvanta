@@ -7,6 +7,12 @@ Inter        · SIL Open Font License 1.1 · https://github.com/rsms/inter
 Manrope      · SIL Open Font License 1.1 · https://github.com/sharanda/manrope
              Copyright (c) 2018 The Manrope Project Authors.
 
+Fraunces     · SIL Open Font License 1.1 · https://github.com/undercasetype/Fraunces
+             Copyright 2020 The Fraunces Project Authors.
+             Solo la usa el diploma (src/components/edvanta/Diploma.jsx):
+             fraunces-latin.woff2 y fraunces-latin-ext.woff2 son los
+             archivos variables que publica Google Fonts, sin recortar.
+
 Los dos archivos .woff2 de esta carpeta son el subconjunto latino de las
 versiones variables publicadas por Google Fonts. La licencia permite
 alojarlos y servirlos desde este dominio; no se venden por separado y

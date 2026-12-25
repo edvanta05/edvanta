@@ -11,7 +11,20 @@
    sirve edvanta.co: ancho de una frase de 120 caracteres y ascenso/descenso.
    Inter 400 = Arial × 1,072; Inter 700 = Arial Bold × 1,032;
    Manrope 800 = Arial Bold × 1,027. Ascenso y descenso de cada fuente
-   (Inter 0,969/0,242; Manrope 1,066/0,300) divididos por ese factor. */
+   (Inter 0,969/0,242; Manrope 1,066/0,300) divididos por ese factor.
+   Android no tiene Arial: sin las caras de Roboto, las de Arial no valían
+   y el texto salía en Roboto sin ajustar, ~7 % más angosto. Al llegar Inter
+   el texto crecía, y ese texto más grande contaba como un LCP nuevo (índice
+   de artículos: 0,9 → 3,0 s en un celular lento, 25-dic-2026). Las caras de
+   Roboto van primero: con dos caras iguales, el navegador prueba la última
+   y, si no está en el equipo (Arial en Android), pasa a la anterior.
+   Medidas igual que las de Arial (fontTools, frase en español):
+   Inter 400 = Roboto × 1,067; Inter 700 = Roboto Bold × 1,086;
+   Manrope 800 = Roboto Bold × 1,087. En Android 12+ Roboto es variable:
+   local('Roboto') con su eje de peso cubre también la negrita. */
+@font-face { font-family: 'Inter Fallback'; src: local('Roboto'), local('Roboto-Regular'); font-weight: 100 550; size-adjust: 106.7%; ascent-override: 90.8%; descent-override: 22.6%; line-gap-override: 0%; }
+@font-face { font-family: 'Inter Fallback'; src: local('Roboto Bold'), local('Roboto-Bold'), local('Roboto'); font-weight: 551 900; size-adjust: 108.6%; ascent-override: 89.2%; descent-override: 22.2%; line-gap-override: 0%; }
+@font-face { font-family: 'Manrope Fallback'; src: local('Roboto Bold'), local('Roboto-Bold'), local('Roboto'); font-weight: 100 900; size-adjust: 108.7%; ascent-override: 98.1%; descent-override: 27.6%; line-gap-override: 0%; }
 @font-face { font-family: 'Inter Fallback'; src: local('Arial'), local('ArialMT'); font-weight: 100 550; size-adjust: 107.2%; ascent-override: 90.4%; descent-override: 22.6%; line-gap-override: 0%; }
 @font-face { font-family: 'Inter Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'); font-weight: 551 900; size-adjust: 103.2%; ascent-override: 93.9%; descent-override: 23.5%; line-gap-override: 0%; }
 @font-face { font-family: 'Manrope Fallback'; src: local('Arial Bold'), local('Arial-BoldMT'); font-weight: 100 900; size-adjust: 102.7%; ascent-override: 103.8%; descent-override: 29.2%; line-gap-override: 0%; }
