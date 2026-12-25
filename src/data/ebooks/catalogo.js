@@ -603,6 +603,17 @@ export const COLECCIONES_EBOOKS = [
     ]
   },
   {
+    "slug": "feliz-sin-tiroides",
+    "nombre": "Feliz Sin Tiroides",
+    "area": "Tiroides",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "fst",
+    "ebooks": [
+      "guia-de-la-tiroides-para-pacientes"
+    ]
+  },
+  {
     "slug": "vademecum-edvanta",
     "nombre": "Vademécum Edvanta",
     "area": "Farmacología clínica",
@@ -5122,6 +5133,42 @@ export const EBOOKS = [
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
       "fecha": "2026-11-22"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "guia-de-la-tiroides-para-pacientes",
+    "slug": "guia-de-la-tiroides-para-pacientes",
+    "titulo": "Guía de la tiroides",
+    "subtitulo": "Hipotiroidismo, Hashimoto, levotiroxina, hipertiroidismo, nódulos, cáncer de tiroides, vida sin tiroides, metabolismo y nutrición",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "fst",
+    "coleccion": "feliz-sin-tiroides",
+    "volumen": null,
+    "descripcion": "Guía de Feliz Sin Tiroides para pacientes y cuidadores: 9 capítulos en lenguaje claro sobre hipotiroidismo, tiroiditis de Hashimoto, levotiroxina, hipertiroidismo, nódulos, cáncer de tiroides, vivir sin tiroides, salud metabólica y nutrición. Cada uno explica qué es, causas, síntomas, diagnóstico, tratamiento sin dosis, seguimiento, errores frecuentes y preguntas frecuentes, con 5 imágenes de revistas científicas explicadas y una lista para la próxima cita.",
+    "portada": "/img/ebooks/guia-de-la-tiroides-para-pacientes.webp",
+    "capitulos": 10,
+    "figuras": 0,
+    "imagenes": 5,
+    "referencias": 0,
+    "paginas": 39,
+    "imprenta": {
+      "paginas": 40,
+      "blancas": 1,
+      "lomoMm": 2.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-09"
     },
     "estado": "pendiente-de-revision",
     "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",

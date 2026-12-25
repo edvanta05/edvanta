@@ -26,6 +26,7 @@ Necesita Playwright con Chromium (`npm i -D playwright` y
 | Químicos farmacéuticos | Guía profesional | Clases del Aula (formato de diciembre de 2026) | Un volumen por unidad del curso |
 | Estudiantes de Química Farmacéutica (universidad) | Guía de estudio universitaria | Las mismas clases | Un volumen por unidad del curso |
 | Estudiantes técnicos y tecnólogos en servicios farmacéuticos | Cuaderno de repaso | Las mismas clases, resumidas | Un cuaderno por curso |
+| Pacientes con enfermedad tiroidea | Guía para pacientes y cuidadores (Feliz Sin Tiroides) | Páginas de condición de `src/data/enfermedades.js`, con la revisión de Karla | Un libro, la Guía de la tiroides (`TIROIDES` en `plan.mjs`) |
 | Químicos farmacéuticos y estudiantes de Química Farmacéutica | Vademécum profesional | El vademécum del sitio (`src/data/vademecum/`), con la revisión de Karla | Un volumen por grupo terapéutico (14 volúmenes, `VADEMECUM` en `plan.mjs`) |
 
 Los cursos de marketing (12 clases) salen en un solo volumen. Las
@@ -54,6 +55,15 @@ Qué trae cada edición:
   volúmenes con dos grupos se dividen en partes. El texto es el de la página
   del sitio, sin cambios: solo se omiten en los datos clave la clase y el
   código ATC, que ya están en la ficha.
+- **Guía de la tiroides** (Feliz Sin Tiroides): un capítulo por página de
+  condición (hipotiroidismo, Hashimoto, levotiroxina, hipertiroidismo,
+  nódulos, cáncer de tiroides, vivir sin tiroides, salud metabólica y
+  nutrición), con los títulos del sitio: definición, causas, síntomas,
+  diagnóstico, tratamiento, seguimiento, errores frecuentes, qué puedes
+  gestionar y preguntas frecuentes; cierra con la lista para la próxima cita.
+  Se quitan las cifras de dosis entre paréntesis (hoy, una en «Vivir sin
+  tiroides»); si apareciera una dosis fuera de paréntesis, el control lo
+  detiene.
 - **Guía para pacientes**: lo esencial, qué es, síntomas y señales de alarma,
   causas, diagnóstico, tratamiento y medicamentos (sin dosis), el tratamiento
   en Colombia (EPS, MIPRES, derecho de petición, tutela), vivir con la
@@ -131,6 +141,8 @@ se puede concluir.
   El pie solo usa datos del pie de la clase (que salen del artículo) o del
   texto revisado de la monografía; las imágenes que el texto revisado no
   respalda no se usan.
+- La Guía de la tiroides usa imágenes de las clases con pies en lenguaje
+  claro (`IMAGENES_DE_TIROIDES`, en el mismo archivo).
 - Las guías para pacientes usan imágenes propias:
 
   ```bash
@@ -182,6 +194,9 @@ La portada y la página legal dicen la verdad sobre la revisión:
   noviembre de 2026 (`src/data/revisionClinica.js`), pero los pies de imagen
   se escribieron para los ebooks. Hasta que Karla los revise, la guía sale
   como edición preliminar y la página legal lo dice.
+- **Guía de la tiroides**: las nueve páginas tienen la revisión de Karla del
+  9 de noviembre de 2026 (`REVISION_ENFERMEDADES`); los pies de imagen están
+  pendientes en `PIES_REVISADOS_TIROIDES`.
 - **Vademécum**: todas las monografías y panoramas tienen la revisión de
   Karla (`REVISION_VADEMECUM`); la página legal pone la fecha más reciente del
   volumen. Los pies de imagen se escribieron para los ebooks, así que cada
@@ -237,6 +252,7 @@ En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
 - `scripts/ebooks/lib/fuente-aula.mjs` y `fuente-condiciones.mjs`: leen el
   contenido.
 - `scripts/ebooks/lib/ediciones.mjs`: un capítulo por edición y los anexos.
+- `scripts/ebooks/lib/tiroides.mjs`: la Guía de la tiroides.
 - `scripts/ebooks/lib/vademecum.mjs`: carga el vademécum y arma sus
   volúmenes (bloques del sitio convertidos a libro e índice de medicamentos).
 - `scripts/ebooks/lib/figuras.mjs`: tablas, flujos, líneas de tiempo,

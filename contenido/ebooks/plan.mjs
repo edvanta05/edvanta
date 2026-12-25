@@ -60,6 +60,8 @@ export const MARCAS = {
   // Cuadernos de repaso: otro color de lomo para distinguirlos en el estante.
   // Vademécum: verde inglés y dorado, el color de las obras de consulta.
   vademecum: { nombre: 'Edvanta', sello: 'Vademécum Edvanta', color: '#1f6b4f', hondo: '#10382a', acento: '#b8912a', suave: '#e6f1eb', luz: '#e2c56d', duo: '#9fc7b0' },
+  // Feliz Sin Tiroides: azul marino y turquesa de la marca (tailwind: fst.navy, fst.teal).
+  fst: { nombre: 'Feliz Sin Tiroides', sello: 'Feliz Sin Tiroides · Pacientes', color: '#1b8a7e', hondo: '#0a2540', acento: '#9274c9', suave: '#e6f5f3', luz: '#7fd8cc', duo: '#8fd3c9' },
   repaso: { nombre: 'Edvanta', sello: 'Edvanta · Estudiantes', color: '#a2421f', hondo: '#5e2412', acento: '#e0892f', suave: '#fbeee6', luz: '#f6c47a' },
 };
 
@@ -158,5 +160,13 @@ export const VADEMECUM = {
     { slug: 'vademecum-oncologia-terapia-dirigida-oral-y-hormonoterapia', titulo: 'Oncología de alto costo: terapia dirigida oral y hormonoterapia', grupos: ['medicamentos-oncologicos-de-alto-costo'], familias: ['dirigidaOral', 'hormonoterapia'], incluir: ['imatinib'] },
     { slug: 'vademecum-oncologia-quimioterapia-y-soporte', titulo: 'Oncología de alto costo: quimioterapia y soporte', grupos: ['medicamentos-oncologicos-de-alto-costo'], familias: ['quimioterapia', 'soporte'] },
   ],
+};
+
+/** Guía de la tiroides de Feliz Sin Tiroides (páginas de src/data/enfermedades.js). */
+export const TIROIDES = {
+  coleccion: { slug: 'feliz-sin-tiroides', nombre: 'Feliz Sin Tiroides', area: 'Tiroides' },
+  slug: 'guia-de-la-tiroides-para-pacientes',
+  titulo: 'Guía de la tiroides',
+  subtitulo: 'Hipotiroidismo, Hashimoto, levotiroxina, hipertiroidismo, nódulos, cáncer de tiroides, vida sin tiroides, metabolismo y nutrición',
 };
 

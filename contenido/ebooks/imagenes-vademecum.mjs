@@ -235,3 +235,33 @@ export const IMAGENES_DEL_VADEMECUM = {
  * Mientras un volumen tenga pies sin revisar sale como edición preliminar.
  */
 export const PIES_REVISADOS_VADEMECUM = {};
+
+/**
+ * Guía de la tiroides (Feliz Sin Tiroides), para pacientes: imágenes de las
+ * clases con un pie en lenguaje claro. Clave: slug de la página de
+ * src/data/enfermedades.js. `seccion`: what, causes, symptoms, diagnosis,
+ * treatment o followUp.
+ */
+export const IMAGENES_DE_TIROIDES = {
+  hipotiroidismo: [
+    { clase: 'electrocardiograma-lento-en-hipotiroidismo', seccion: 'symptoms',
+      pie: 'Electrocardiograma de un hombre con tiroiditis de Hashimoto y la TSH muy alta, por encima de 100. El corazón late despacio y las ondas se ven bajas. Sin suficiente hormona tiroidea, casi todo el cuerpo va más lento, también el pulso. El electrocardiograma no diagnostica el hipotiroidismo: eso se hace con el examen de sangre de TSH y T4 libre.' },
+  ],
+  hashimoto: [
+    { clase: 'tiroides-invadida-por-linfocitos', seccion: 'what',
+      pie: 'Tejido de una tiroides con enfermedad de Hashimoto, visto al microscopio. Las manchas moradas son grupos de linfocitos, células de defensa que ocuparon el lugar de los folículos, las bolsitas donde se fabrica la hormona. Cuando queda poco tejido que funcione, aparece el hipotiroidismo, y la levotiroxina reemplaza la hormona que falta.' },
+    { clase: 'bocio-en-tomografia-de-cuello', seccion: 'symptoms',
+      pie: 'Tomografía del cuello y la parte alta del pecho, vista de frente. La flecha señala una tiroides tan grande que rodea la tráquea y baja por detrás del esternón: eso es un bocio. En esta persona la causa fue una tiroiditis de Hashimoto, confirmada al microscopio. El tamaño de la tiroides no dice si produce mucha o poca hormona: eso lo dice el examen de TSH.' },
+  ],
+  hipertiroidismo: [
+    { clase: 'gammagrafia-de-tiroides-en-graves', seccion: 'diagnosis',
+      pie: 'Gammagrafía de tiroides en la enfermedad de Graves. Se aplica un trazador que la tiroides capta, y lo oscuro es donde se acumula. Aquí la glándula entera lo capta con fuerza y de forma pareja: toda la tiroides está trabajando de más, no un solo nódulo. Por eso la gammagrafía ayuda a diferenciar las causas del hipertiroidismo.' },
+  ],
+  'cancer-de-tiroides': [
+    { clase: 'celulas-c-de-tiroides', seccion: 'what',
+      pie: 'Tejido de tiroides con una tinción que hace brillar en rojo las células C, las que producen calcitonina. En la foto C, de tiroides sana, son pocas y están entre los folículos, marcados con F. En A y B, de un cáncer medular de tiroides, las células rojas lo llenan todo. El medular es uno de los tipos menos frecuentes; a esta mujer de 54 años se lo encontraron por casualidad.' },
+  ],
+};
+
+/** Pies de la guía de la tiroides revisados por Karla: { slug: 'AAAA-MM-DD' }. */
+export const PIES_REVISADOS_TIROIDES = {};

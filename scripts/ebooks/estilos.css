@@ -448,3 +448,7 @@ h2.sub + p, h2.sec + p, .bloque-t + p { text-indent: 0; }
 .im-t strong { font-weight: 700; color: var(--m-hondo); }
 .im-clase { color: var(--gris); font-size: .92em; }
 .indice-med .toc-p { flex: none; font: 700 7.6pt var(--sans); color: var(--m); font-variant-numeric: lining-nums tabular-nums; }
+
+/* Guía de la tiroides: bajada bajo el título del capítulo. */
+.pac-tit { flex: 1; min-width: 0; }
+.pac-bajada { font: italic 400 9.6pt/1.4 var(--serif); color: var(--gris); margin: 1.4mm 0 0; text-align: left; text-indent: 0 !important; }
