@@ -86,7 +86,7 @@ describe('/contigo', () => {
     for (const r of CONTIGO_RUTAS_FUTURAS) {
       expect(enlaces(rutas)).toContain(`/contigo/${r.slug}`);
     }
-    expect(within(rutas).getAllByText('Avísame cuando abra')).toHaveLength(5);
+    expect(within(rutas).getAllByText('Abrir la guía')).toHaveLength(5);
     expect(enlaces(rutas)).toContain('/contigo/tiroides');
   });
 

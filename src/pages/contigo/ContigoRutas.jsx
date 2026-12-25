@@ -26,7 +26,7 @@ export default function ContigoRutas() {
   useEffect(() => {
     updatePageSeo({
       title: 'Rutas de Edvanta Contigo | Elige tu condición',
-      description: 'Seis rutas educativas por condición. Salud tiroidea está abierta hoy; las demás se están preparando y puedes dejar tu interés.',
+      description: 'Seis rutas educativas por condición. Entiende tus exámenes, practica paso a paso y prepara tu consulta.',
       canonical: 'https://edvanta.co/contigo/rutas',
       jsonLdId: 'contigo-rutas',
       jsonLd: {
@@ -49,18 +49,18 @@ export default function ContigoRutas() {
             icono={Compass}
             antetitulo="Elige tu ruta"
             titulo={<>Una condición puede necesitar <em>más de una ruta</em></>}
-            lead="Una misma cuenta puede reunir varias condiciones. Empieza por la que hoy tiene contenido y deja tu interés en las que se están preparando."
+            lead="Elige tu condición, entiende tus exámenes y prepara tu próxima consulta. Son guías gratuitas y no necesitas cuenta."
           >
             <div className="act">
               <Boton to="/contigo/tiroides" icono={HeartPulse}>Conocer salud tiroidea</Boton>
-              <Boton href="#en-preparacion" tono="s">Ver las rutas en preparación</Boton>
+              <Boton href="#guias" tono="s">Ver las guías interactivas</Boton>
             </div>
           </HeroTexto>
 
           <section className="s2" id="disponible">
             <div className="wrap pc-par">
               <div className="s2h">
-                <small>Disponible hoy</small>
+                <small>La ruta más completa</small>
                 <h2>Salud tiroidea</h2>
                 <p>La ruta de Feliz Sin Tiroides reúne guías, contenido educativo, comunidad y las herramientas privadas del portal.</p>
                 <div className="act">
@@ -87,9 +87,9 @@ export default function ContigoRutas() {
           </section>
 
           <RutasPorCondicion
-            id="en-preparacion"
-            titulo="Las siguientes rutas todavía no están abiertas"
-            texto="Puedes dejar tu interés. No mostramos fechas, profesionales, herramientas ni precios que no estén confirmados."
+            id="guias"
+            titulo="Guías interactivas por condición"
+            texto="Una herramienta para tus exámenes o tus síntomas, una práctica paso a paso y tu lista para la consulta. El acompañamiento profesional de estas rutas todavía se está preparando."
             conAbierta={false}
             enlace={false}
           />

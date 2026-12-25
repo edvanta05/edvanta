@@ -275,11 +275,11 @@ export function Preguntas({ items }) {
   );
 }
 
-const NOMBRE_ACCION = 'Avísame cuando abra';
+const NOMBRE_ACCION = 'Abrir la guía';
 
 /**
  * Las rutas por condición. La abierta va destacada; las demás llevan a
- * su lista de interés, que ya existe en /contigo/:ruta.
+ * su guía interactiva (/contigo/:ruta); su acompañamiento se prepara.
  */
 export function RutasPorCondicion({ id, titulo, texto, conAbierta = true, enlace = true }) {
   const abierta = CONTIGO_RUTAS.find((r) => r.estado === 'disponible');
@@ -310,7 +310,7 @@ export function RutasPorCondicion({ id, titulo, texto, conAbierta = true, enlace
               <Link to={r.to}>
                 <img src={`${IMG}/ruta-${r.id}.webp`} width="255" height="255" loading="lazy" decoding="async" alt="" />
                 <h3>{r.nombre}</h3>
-                <small>En preparación</small>
+                <small>Guía interactiva</small>
                 <span className="ul">{NOMBRE_ACCION}</span>
               </Link>
             </li>

@@ -1,0 +1,101 @@
+/** /contigo/enfermedades-cardiovasculares — contenido de la ruta (reglas en ./index.js). */
+export default {
+  id: 'cardiovascular',
+  alt: 'Hombre de cabello y barba canosos con camisa azul, sonriente',
+  h1: ['Cuida tu corazón ', 'con tus propios números'],
+  lead: 'Presión, colesterol, falla cardíaca y fibrilación auricular, explicados con herramientas que puedes usar en casa.',
+  seo: {
+    title: 'Enfermedades cardiovasculares: presión y colesterol',
+    description: 'Entiende tu presión arterial, aprende a medirla bien en casa y reconoce las señales de infarto y ACV. Guía interactiva para pacientes en Colombia.',
+  },
+  claves: [
+    { titulo: 'La presión alta no se siente', texto: 'El dolor de cabeza no es una señal confiable. La única forma de saberlo es medirla.' },
+    { titulo: 'Cuenta el promedio', texto: 'Una cifra alta no hace el diagnóstico y una normal no lo descarta. Importan varias mediciones bien hechas.' },
+    { titulo: 'El tiempo es vida', texto: 'En un infarto o un ACV cada minuto cuenta. Reconocer las señales y llamar al 123 cambia el resultado.' },
+  ],
+  herramienta: {
+    tipo: 'presion',
+    titulo: '¿Cómo está mi presión en casa?',
+    texto: 'Usa el promedio de tus mediciones en casa, no una sola toma. Mueve los dos controles.',
+    nota: 'Los rangos son los de la guía europea de 2024 para mediciones en casa. En el consultorio los límites son un poco más altos, y otras guías usan valores distintos. Tu meta la define tu médico.',
+  },
+  explora: {
+    titulo: 'Cuatro condiciones, un mismo corazón',
+    texto: 'Suelen ir juntas. Toca la tuya para saber qué es y qué cuidar primero.',
+    items: [
+      { nombre: 'Presión alta', icono: 'Gauge', resumen: 'La sangre empuja con demasiada fuerza las arterias.', puntos: ['Con los años daña el corazón, el cerebro, los riñones y los ojos.', 'Baja la sal: máximo unos 5 gramos al día, contando la de los alimentos empacados.', 'Toma tu medicamento todos los días, aunque te sientas bien.'], to: '/articulos/presion-alta-sintomas-y-como-bajarla', enlace: 'Leer sobre la presión alta' },
+      { nombre: 'Colesterol alto', icono: 'Droplets', resumen: 'El LDL se deposita en las arterias.', puntos: ['No da síntomas: se ve en el perfil lipídico.', 'Tu meta de LDL depende de tu riesgo, no solo del rango del laboratorio.', 'Si el LDL es de 190 mg/dl o más, hay que buscar una causa hereditaria.'], to: '/articulos/colesterol-alto-sintomas-y-causas', enlace: 'Leer sobre el colesterol' },
+      { nombre: 'Falla cardíaca', icono: 'HeartPulse', resumen: 'El corazón no bombea o no se llena como debería.', puntos: ['Pésate todas las mañanas, después de orinar y antes de desayunar.', 'Si subes de peso rápido o te hinchas, avisa a tu equipo: puede ser líquido.', 'No tomes antiinflamatorios sin preguntar.'], to: '/articulos/insuficiencia-cardiaca-sintomas-y-tratamiento', enlace: 'Leer sobre la falla cardíaca' },
+      { nombre: 'Fibrilación auricular', icono: 'Activity', resumen: 'Un ritmo irregular que puede formar coágulos.', puntos: ['Puede sentirse como palpitaciones, o no sentirse.', 'Aumenta el riesgo de un ACV, y por eso algunas personas toman anticoagulante.', 'No suspendas el anticoagulante por tu cuenta.'], to: '/articulos/fibrilacion-auricular-sintomas-y-tratamiento', enlace: 'Leer sobre la fibrilación' },
+    ],
+  },
+  practica: {
+    titulo: 'Mídete la presión como en el consultorio',
+    texto: 'Un brazo colgando o una conversación cambian el resultado. Sigue los pasos con tu tensiómetro al lado.',
+    variantes: [{
+      nombre: 'Presión en casa',
+      pasos: [
+        { titulo: 'Prepárate 30 minutos antes', texto: 'No comas, no fumes, no tomes café ni alcohol y no hagas ejercicio. Ve al baño antes de empezar.' },
+        { titulo: 'Siéntate y descansa 5 minutos', texto: 'Espalda apoyada, los dos pies en el piso y piernas sin cruzar.', segundos: 300 },
+        { titulo: 'Acomoda el brazo', texto: 'Apóyalo en una mesa a la altura del corazón. El brazalete va sobre la piel, en la parte alta del brazo, y debe ser de tu talla.' },
+        { titulo: 'Mide en silencio', texto: 'No hables ni mires el celular. Anota las dos cifras y la hora.' },
+        { titulo: 'Espera un minuto', texto: 'No te levantes. La segunda medición ayuda a que el promedio sea confiable.', segundos: 60 },
+        { titulo: 'Mide otra vez y anota', texto: 'Hazlo dos veces en la mañana, antes de tus medicamentos, y dos en la noche, durante 3 a 7 días. Lleva todo el registro a la consulta.' },
+      ],
+    }],
+    aviso: 'No tomes una dosis extra ni medicamentos debajo de la lengua para bajar la presión rápido: una caída brusca también es peligrosa.',
+  },
+  alarma: {
+    texto: 'Llama al 123 si aparece alguna de estas señales. No manejes tú:',
+    items: [
+      'Dolor o presión en el centro del pecho, o molestia en los brazos, la mandíbula o la espalda.',
+      'Falta de aire repentina.',
+      'La cara se tuerce, o un brazo o una pierna pierden fuerza.',
+      'Dificultad para hablar o para entender.',
+      'Pérdida repentina de la visión o dolor de cabeza súbito y muy intenso.',
+      'Presión de 180/110 mmHg o más con cualquiera de estos síntomas.',
+    ],
+  },
+  mitos: [
+    { frase: 'Si no me duele la cabeza, mi presión está bien.', cierto: false, explica: 'La mayoría de las personas con presión alta no siente nada. Solo midiéndola se sabe.' },
+    { frase: 'La sal «dietética» con potasio no es para todos.', cierto: true, explica: 'Puede subir demasiado el potasio si tienes enfermedad renal o tomas medicamentos como losartán, enalapril o espironolactona.' },
+    { frase: 'Si mi presión ya está normal, puedo dejar la pastilla.', cierto: false, explica: 'Probablemente está normal gracias al tratamiento. Habla con tu médico antes de cualquier cambio.' },
+    { frase: 'Algunos calmantes para el dolor pueden subir la presión.', cierto: true, explica: 'Los antiinflamatorios como el ibuprofeno o el naproxeno pueden subirla y restarle efecto a tu tratamiento.' },
+    { frase: 'El colesterol alto solo les da a personas con sobrepeso.', cierto: false, explica: 'También hay causas hereditarias. Una persona delgada puede tener el LDL muy alto.' },
+  ],
+  medicamentos: [
+    { nombre: 'Para la presión', que: 'Muchas personas necesitan dos o más.', items: [['Losartán', 'losartan-para-que-sirve'], ['Enalapril', 'enalapril-para-que-sirve'], ['Amlodipino', 'amlodipino-para-que-sirve'], ['Hidroclorotiazida', 'hidroclorotiazida-para-que-sirve']] },
+    { nombre: 'Para el colesterol', que: 'Bajan el LDL y el riesgo de infarto y ACV.', items: [['Atorvastatina', 'atorvastatina-para-que-sirve'], ['Rosuvastatina', 'rosuvastatina-para-que-sirve']] },
+    { nombre: 'Para sacar líquido', que: 'Alivian el ahogo y la hinchazón.', items: [['Furosemida', 'furosemida-para-que-sirve']] },
+    { nombre: 'Para prevenir coágulos', que: 'Necesitan seguimiento cuidadoso.', items: [['Apixabán', 'apixaban-para-que-sirve'], ['Warfarina: dieta e INR', 'warfarina-dieta-e-inr']] },
+  ],
+  articulos: [
+    ['Cómo tomar la presión en casa', 'como-tomar-la-presion-arterial-en-casa'],
+    ['Crisis hipertensiva: qué hacer', 'crisis-hipertensiva-que-hacer'],
+    ['Alimentos para bajar la presión', 'alimentos-para-bajar-la-presion-alta'],
+    ['Alimentos para bajar el colesterol', 'alimentos-para-bajar-el-colesterol'],
+    ['Estatinas: efectos secundarios', 'estatinas-efectos-secundarios'],
+    ['Anticoagulantes: cuidados y riesgos', 'anticoagulantes-cuidados-y-riesgos'],
+  ],
+  consulta: [
+    '¿Cuál es mi meta de presión en casa?',
+    '¿Cuál es mi meta de colesterol LDL según mi riesgo?',
+    '¿Mi tensiómetro y mi brazalete son los correctos?',
+    '¿Puedo tomar algo para el dolor sin afectar mi presión?',
+    '¿Qué hago si olvido una dosis?',
+  ],
+  comunidades: ['hipertension-arterial', 'colesterol-alto', 'insuficiencia-cardiaca', 'fibrilacion-auricular'],
+  pro: { curso: ['Farmacología cardiovascular', '/curso-de-farmacologia-cardiovascular'], vademecum: '/vademecum/medicamentos-para-la-hipertension-arterial' },
+  faq: [
+    { q: '¿De cuánto es la presión alta?', a: 'En casa, un promedio de 135/85 mmHg o más se considera alto. En el consultorio, la guía europea usa 140/90 mmHg y la estadounidense 130/80 mmHg. Tu médico te dirá cuál usa y por qué.' },
+    { q: '¿En qué brazo debo medirme?', a: 'La primera vez se miden los dos. Después usa siempre el mismo, el que te indiquen, para poder comparar.' },
+    { q: '¿Sirven los tensiómetros de muñeca?', a: 'Son menos confiables que los de brazo, porque el resultado cambia con la posición de la mano. Se aceptan cuando no hay un brazalete que ajuste bien.' },
+    { q: '¿Qué hago si me sale 180/110 y me siento bien?', a: 'Descansa 5 minutos y vuelve a medir con buena técnica. Si sigue igual y no tienes síntomas, comunícate con tu médico ese mismo día. Con síntomas, llama al 123.' },
+  ],
+  fuentes: [
+    { nombre: 'ESC 2024. Guía de presión arterial elevada e hipertensión', url: 'https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension' },
+    { nombre: 'Organización Mundial de la Salud. Hipertensión', url: 'https://www.who.int/es/news-room/fact-sheets/detail/hypertension' },
+    { nombre: 'Organización Mundial de la Salud. Enfermedades cardiovasculares', url: 'https://www.who.int/es/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)' },
+    { nombre: 'CDC. Cómo medir la presión arterial en casa', url: 'https://www.cdc.gov/high-blood-pressure/measure/index.html' },
+  ],
+};

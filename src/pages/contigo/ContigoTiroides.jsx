@@ -230,7 +230,7 @@ export default function ContigoTiroides() {
           <RutasPorCondicion
             id="otras-rutas"
             titulo="Si tu cuidado incluye otra condición"
-            texto="Estas rutas se están preparando. Déjanos tu correo y te avisamos."
+            texto="Cada una tiene su guía interactiva: entiende tus exámenes, practica y prepara tu consulta."
             conAbierta={false}
           />
         </Pg>

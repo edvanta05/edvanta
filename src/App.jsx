@@ -110,8 +110,8 @@ const ContigoHome = lazy(() => import('./pages/contigo/ContigoHome'));
 const ContigoRutas = lazy(() => import('./pages/contigo/ContigoRutas'));
 const ContigoTiroides = lazy(() => import('./pages/contigo/ContigoTiroides'));
 const ContigoGuias = lazy(() => import('./pages/contigo/ContigoGuias'));
-const ContigoInteres = lazy(() => import('./pages/contigo/ContigoInteres'));
-const ContigoInteresAntiguo = lazy(() => import('./pages/contigo/ContigoInteres').then((m) => ({ default: m.ContigoInteresAntiguo })));
+const ContigoCondicion = lazy(() => import('./pages/contigo/ContigoCondicion'));
+const ContigoInteresAntiguo = lazy(() => import('./pages/contigo/ContigoInteres'));
 const ContigoPlanes = lazy(() => import('./pages/contigo/ContigoPlanes'));
 const ContigoProfesionales = lazy(() => import('./pages/contigo/ContigoProfesionales'));
 const ContigoPerfil = lazy(() => import('./pages/contigo/ContigoPerfil'));
@@ -225,7 +225,7 @@ export default function App() {
         <Route path="/contigo/alto-costo/mis-datos" element={<ContigoAltoCostoDatos />} />
         <Route path="/contigo/tiroides" element={<ContigoTiroides />} />
         <Route path="/contigo/tiroides/guias" element={<ContigoGuias />} />
-        <Route path="/contigo/:ruta" element={<ContigoInteres />} />
+        <Route path="/contigo/:ruta" element={<ContigoCondicion />} />
         <Route path="/contigo/:ruta/interes" element={<ContigoInteresAntiguo />} />
         <Route path="/contigo/planes" element={<ContigoPlanes />} />
         <Route path="/contigo/profesionales" element={<ContigoProfesionales />} />

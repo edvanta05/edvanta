@@ -59,6 +59,8 @@ const {
 const { cargarCatalogoDeCursos, contenidoCatalogo } = await importar('scripts/lib/contenido-catalogo.mjs');
 const { baseDeApi } = await importar('scripts/lib/base-de-api.mjs');
 const { estaPodada } = await importar('src/data/seo/podaPorRendimiento.js');
+const { CONDICIONES, robotsDeCondicion } = await importar('src/data/edvanta/condiciones/index.js');
+const { cuerpoDeCondicion } = await importar('scripts/lib/contenido-condiciones.mjs');
 const articulosPacientes = articulosParaPacientes(articulos, 30);
 
 const plantilla = readFileSync(path.join(dist, 'index.html'), 'utf8');
@@ -489,7 +491,7 @@ enSitemap.push({ ruta: '/contigo', prioridad: '0.9' });
 
 const htmlRutasContigo = pagina({
   titulo: 'Rutas de salud de Edvanta Contigo | Edvanta',
-  descripcion: 'Seis rutas educativas por condición. Salud tiroidea está disponible y las demás están en lista de interés.',
+  descripcion: 'Seis rutas educativas por condición. Entiende tus exámenes, practica paso a paso y prepara tu consulta.',
   canonical: `${SITIO}/contigo/rutas`,
   jsonLd: [
     {
@@ -502,7 +504,7 @@ const htmlRutasContigo = pagina({
     },
     migas([['Inicio', `${SITIO}/`], ['Edvanta Contigo', `${SITIO}/contigo`], ['Rutas', `${SITIO}/contigo/rutas`]]),
   ],
-  cuerpo: `<main><h1>Rutas de salud</h1><ul>${CONTIGO_RUTAS.map((r) => `<li><a href="${esc(r.to)}">${esc(r.nombre)}</a> — ${esc(r.texto)} ${r.estado === 'disponible' ? '(Disponible)' : '(En lista de interés)'}</li>`).join('')}</ul>${avisoContigo}</main>`,
+  cuerpo: `<main><h1>Rutas de salud</h1><ul>${CONTIGO_RUTAS.map((r) => `<li><a href="${esc(r.to)}">${esc(r.nombre)}</a> — ${esc(r.texto)} ${r.estado === 'disponible' ? '(Disponible)' : '(Guía interactiva)'}</li>`).join('')}</ul>${avisoContigo}</main>`,
 });
 escribir('contigo/rutas.html', htmlRutasContigo);
 enSitemap.push({ ruta: '/contigo/rutas', prioridad: '0.8' });
@@ -599,18 +601,39 @@ const htmlPlanesContigo = pagina({
 });
 escribir('contigo/planes.html', htmlPlanesContigo);
 
-// Páginas de utilidad y rutas en preparación: noindex y sin sitemap.
-for (const r of CONTIGO_RUTAS.filter((x) => x.estado !== 'disponible')) {
-  const ruta = `/contigo/${r.slug}`;
-  escribir(`${ruta.slice(1)}.html`, pagina({
-    titulo: `${r.condicion}: ruta en preparación | Edvanta Contigo`,
-    descripcion: r.texto,
-    canonical: `${SITIO}${ruta}`,
-    robots: 'noindex,follow',
-    cuerpo: `<main><h1>${esc(r.nombre)}: una ruta en preparación</h1><p>${esc(r.texto)}</p><p><a href="/contigo/rutas">Ver las rutas</a></p></main>`,
+// Guías por condición: noindex y fuera del sitemap hasta su revisión clínica
+// (REVISION_DE_RUTAS, en src/data/edvanta/condiciones/index.js).
+for (const r of CONTIGO_RUTAS.filter((x) => CONDICIONES[x.id])) {
+  const c = CONDICIONES[r.id];
+  const canonical = `${SITIO}${r.to}`;
+  const robots = robotsDeCondicion(c);
+  escribir(`${r.to.slice(1)}.html`, pagina({
+    titulo: c.seo.title,
+    descripcion: c.seo.description,
+    canonical,
+    robots,
+    jsonLd: [
+      migas([['Inicio', `${SITIO}/`], ['Edvanta Contigo', `${SITIO}/contigo`], ['Rutas', `${SITIO}/contigo/rutas`], [r.condicion, canonical]]),
+      {
+        '@context': 'https://schema.org',
+        '@type': 'MedicalWebPage',
+        name: c.seo.title,
+        description: c.seo.description,
+        url: canonical,
+        inLanguage: 'es-CO',
+        about: { '@type': 'MedicalCondition', name: r.condicion },
+        audience: { '@type': 'PeopleAudience', audienceType: 'Pacientes y cuidadores' },
+        citation: c.fuentes.map((f) => f.url),
+        publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+        ...(robots === 'index,follow' ? { lastReviewed: c.reviewedAt } : {}),
+      },
+    ],
+    cuerpo: cuerpoDeCondicion(c, r),
   }));
+  if (robots === 'index,follow') enSitemap.push({ ruta: r.to, prioridad: '0.8', fecha: c.reviewedAt });
 }
 
+// Páginas de utilidad: noindex y sin sitemap.
 const paginasUtilidadContigo = [
   {
     ruta: '/mi-cuidado',

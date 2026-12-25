@@ -282,7 +282,7 @@ export default function ContigoHome() {
           <RutasPorCondicion
             id="rutas"
             titulo="Rutas por condición"
-            texto="Hoy está abierta la salud tiroidea; las demás se preparan."
+            texto="Salud tiroidea tiene además herramientas privadas con tu cuenta. Las otras cinco son guías interactivas gratuitas."
           />
         </Pg>
 

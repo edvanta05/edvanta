@@ -190,7 +190,7 @@ Frontend:
 - `/fst-app/*` (app HealthTech: dashboard, NutriFST, levotiroxina, alimentos, escáner, menús, cocina, lista, suplementos, síntomas, yodo, consulta, progreso, perfil)
 - `/contigo` (Edvanta Contigo home)
 - `/contigo/rutas`, `/contigo/tiroides`, `/contigo/tiroides/guias`
-- `/contigo/diabetes`, `/contigo/enfermedad-renal-cronica`, `/contigo/enfermedades-cardiovasculares`, `/contigo/asma-y-epoc`, `/contigo/cancer` (interest lists for the five future routes, `noindex`; the old `/contigo/:ruta/interes` URLs return 301)
+- `/contigo/diabetes`, `/contigo/enfermedad-renal-cronica`, `/contigo/enfermedades-cardiovasculares`, `/contigo/asma-y-epoc`, `/contigo/cancer` (interactive guides, `noindex` until clinically reviewed; the old `/contigo/:ruta/interes` URLs return 301)
 - `/contigo/planes`, `/contigo/profesionales`, `/contigo/profesionales/:slug`
 - `/contigo/servicios/:slug/reservar` (placeholder; no active bookings)
 - `/contigo/red-profesional`, `/contigo/red-profesional/postulacion`
@@ -250,7 +250,7 @@ Backend:
 ## Edvanta Contigo
 
 - Patient-facing brand that replaces the old `/pacientes` section. The public home is `/contigo`.
-- Only the thyroid route (`/contigo/tiroides`) is open. Diabetes, renal, cardiovascular, respiratory and oncology are interest lists.
+- Only the thyroid route (`/contigo/tiroides`) is open. Diabetes, renal, cardiovascular, respiratory and oncology have a free interactive guide (`src/pages/contigo/ContigoCondicion.jsx`, content in `src/data/edvanta/condiciones/`) plus an interest list; their professional support is still in preparation. A guide becomes indexable only when its reviewer and date are added to `REVISION_DE_RUTAS`. What users mark in the tools is never stored, sent or tracked.
 - Real private tools stay in Feliz Sin Tiroides (`/fst-app`). Mi cuidado links to them and does not duplicate clinical histories.
 - Plans, the individual consultation and the professional network are proposals in preparation. Demo prices are labeled; this version does not charge or book.
 - No professional profiles are invented. `CONTIGO_PROFESIONALES` stays empty until verified professionals exist.

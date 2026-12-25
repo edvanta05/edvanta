@@ -14,7 +14,7 @@ import ContigoRutas from '../pages/contigo/ContigoRutas.jsx';
 import ContigoAltoCosto from '../pages/contigo/ContigoAltoCosto.jsx';
 import ContigoAltoCostoDatos from '../pages/contigo/ContigoAltoCostoDatos.jsx';
 import ContigoGuias from '../pages/contigo/ContigoGuias.jsx';
-import ContigoInteres from '../pages/contigo/ContigoInteres.jsx';
+import ContigoCondicion from '../pages/contigo/ContigoCondicion.jsx';
 import ContigoProfesionales from '../pages/contigo/ContigoProfesionales.jsx';
 import ContigoPerfil from '../pages/contigo/ContigoPerfil.jsx';
 import ContigoReservar from '../pages/contigo/ContigoReservar.jsx';
@@ -29,7 +29,7 @@ const PAGINAS = [
   ['/contigo/alto-costo', '/contigo/alto-costo', ContigoAltoCosto, 'Si tu tratamiento es de alto costo, no tienes que entenderlo solo'],
   ['/contigo/alto-costo/mis-datos', '/contigo/alto-costo/mis-datos', ContigoAltoCostoDatos, 'Mis datos y autorizaciones'],
   ['/contigo/tiroides/guias', '/contigo/tiroides/guias', ContigoGuias, 'Recursos para leer en casa y llevar a la consulta'],
-  ['/contigo/diabetes', '/contigo/:ruta', ContigoInteres, 'Diabetes: una ruta en preparación'],
+  ['/contigo/diabetes', '/contigo/:ruta', ContigoCondicion, 'Entiende tu diabetes y decide con calma'],
   ['/contigo/profesionales', '/contigo/profesionales', ContigoProfesionales, 'Acompañamiento con profesionales verificados'],
   ['/contigo/profesionales/alguien', '/contigo/profesionales/:slug', ContigoPerfil, 'Este perfil todavía no está publicado'],
   ['/contigo/servicios/consulta-farmaceutica/reservar', '/contigo/servicios/:slug/reservar', ContigoReservar, 'Consulta farmacéutica individual'],
@@ -86,9 +86,9 @@ describe('subpáginas de Contigo con el diseño nuevo', () => {
 });
 
 describe('/contigo/rutas', () => {
-  it('las cinco rutas en preparación llevan a su lista de interés y la abierta a tiroides', () => {
+  it('las cinco condiciones llevan a su guía interactiva y la abierta a tiroides', () => {
     const main = abrir('/contigo/rutas', '/contigo/rutas', ContigoRutas);
-    const futuras = main.querySelector('#en-preparacion');
+    const futuras = main.querySelector('#guias');
     for (const r of CONTIGO_RUTAS_FUTURAS) expect(enlaces(futuras)).toContain(`/contigo/${r.slug}`);
     expect(enlaces(futuras)).not.toContain('/contigo/rutas');
     expect(enlaces(main)).toEqual(expect.arrayContaining(['/contigo/tiroides', '/contigo/alto-costo', '/contigo']));
@@ -151,11 +151,11 @@ describe('/contigo/alto-costo/mis-datos', () => {
 
 describe('formularios de interés y postulación', () => {
   it('/contigo/:ruta conserva el formulario de novedades fuera de .pg', () => {
-    const main = abrir('/contigo/diabetes', '/contigo/:ruta', ContigoInteres);
+    const main = abrir('/contigo/diabetes', '/contigo/:ruta', ContigoCondicion);
     const novedades = main.querySelector('#novedades');
     expect(novedades.querySelector('form')).toBeTruthy();
     expect(novedades.querySelector('form').closest('.pg')).toBeNull();
-    expect(enlaces(main)).toEqual(expect.arrayContaining(['#novedades', '/contigo/rutas', '/contigo/tiroides']));
+    expect(enlaces(main)).toEqual(expect.arrayContaining(['#herramienta', '/contigo/rutas', '/comunidades/diabetes-tipo-2']));
     expect(main.textContent).toMatch(/no reserva un cupo ni genera un cobro/);
   });
 

@@ -33,7 +33,7 @@ Análisis de páginas públicas el 21-nov-2026, respetando su `robots.txt`, que 
 | Capa | URL | Estado |
 |---|---|---|
 | Portada | `/contigo` | Publicada |
-| Rutas por condición | `/contigo/{condicion}` | Tiroides abierta; las demás, en lista de interés |
+| Rutas por condición | `/contigo/{condicion}` | Tiroides abierta. Las otras cinco son guías interactivas gratuitas (25-dic-2026), en `noindex` hasta su revisión clínica: contenido en `src/data/edvanta/condiciones/` y revisor en `REVISION_DE_RUTAS` (`index.js` de esa carpeta). Su acompañamiento profesional sigue en preparación |
 | Programa Contigo Alto Costo | `/contigo/alto-costo` | Publicado el 21-nov-2026; registro cerrado y en `noindex` |
 | Gestión de datos del titular | `/contigo/alto-costo/mis-datos?t=` | Construida |
 | Artículos para pacientes | `/articulos/{tema}` y `/articulos/{medicamento}-para-que-sirve` | Los de «para qué sirve» son los que más posicionan |

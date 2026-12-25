@@ -197,3 +197,9 @@ Se anota una fila nueva en las tablas de arriba. El indicador principal es **pá
 - **Plan de keywords:** las monografías pasan del clúster 3b al clúster 1; en el recorte de P3, las monografías indexables van antes que las pendientes de revisión.
 - **Cómo medir (tras la aprobación):** impresiones por URL de `/vademecum/` en Search Console y clics desde las monografías a los cursos de Farmacología Oncológica, Terapias Dirigidas, Inmunoterapia y Quimioterapia.
 
+
+## Guías por condición de Contigo (25-dic-2026)
+
+- **Qué cambió:** `/contigo/diabetes`, `/contigo/enfermedad-renal-cronica`, `/contigo/enfermedades-cardiovasculares`, `/contigo/asma-y-epoc` y `/contigo/cancer` pasan de «ruta en preparación» a guía interactiva completa.
+- **Estado:** `noindex,follow` y fuera del sitemap hasta la revisión clínica. Al agregar revisor y fecha en `REVISION_DE_RUTAS` (`src/data/edvanta/condiciones/index.js`), cada una pasa a `index,follow` y entra al sitemap.
+- **Cómo medir (30 y 60 días después de abrir cada una):** impresiones, clics y posición por URL en Search Console; solicitudes de interés por `referencia` (`diabetes`, `renal`, `cardiovascular`, `respiratoria`, `oncologica`). El uso de las herramientas no se mide: son datos de salud.

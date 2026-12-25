@@ -146,6 +146,7 @@ Todas las páginas de Edvanta Contigo usan el diseño del sitio (`.pg`). Las pie
 
 Reglas de velocidad:
 
+- Guías por condición (`/contigo/diabetes`, `/contigo/cancer`…): `HerramientaRuta.jsx` (escala, mapa renal, presión, semáforo, informe) y `PiezasRuta.jsx` (Explora, Practica, Mitos, MiLista, Alarma). Los resultados usan los tonos `t-verde`, `t-ambar`, `t-naranja`, `t-rojo` y siempre dicen el rango con palabras, no solo con color. Nada de lo que marca la persona se guarda, se envía ni se mide.
 - `contigo.css` ya no se carga en todo el sitio; solo lo importa `ContigoPieces.jsx`, que ninguna página usa hoy.
 - Una foto de héroe lleva `srcSet` con una versión de 600 px para el celular (por ejemplo `pacientes-taller-600.webp`, 27 KB frente a 73 KB).
 - Las listas largas que van al final (guías y fichas de Alto Costo) se cargan con `import()` cuando la sección se acerca a la pantalla, y reservan su alto mientras tanto (`.pc-reserva[aria-busy]`) para no mover la página.
