@@ -27,6 +27,7 @@ Necesita Playwright con Chromium (`npm i -D playwright` y
 | Estudiantes de Química Farmacéutica (universidad) | Guía de estudio universitaria | Las mismas clases | Un volumen por unidad del curso |
 | Estudiantes técnicos y tecnólogos en servicios farmacéuticos | Cuaderno de repaso | Las mismas clases, resumidas | Un cuaderno por curso |
 | Pacientes con enfermedad tiroidea | Guía para pacientes y cuidadores (Feliz Sin Tiroides) | Páginas de condición de `src/data/enfermedades.js` y artículos de Feliz Sin Tiroides (Markdown de `public/articulos/`), con la revisión de Karla | Seis volúmenes: la Guía de la tiroides (`TIROIDES`) y cinco de artículos por tema (`BIBLIOTECA_FST` en `plan.mjs`) |
+| Químicos farmacéuticos | Biblioteca profesional (AtenFarmaClinic) | Artículos de Atención Farmacéutica (Markdown de `public/articulos/`), con la revisión de Karla | Cuatro volúmenes por tema (`BIBLIOTECA_ATENFARMA` en `plan.mjs`) |
 | Estudiantes de Química Farmacéutica y químicos farmacéuticos | Exámenes de práctica | Los exámenes del sitio (`src/data/examenes/`) con la revisión de Karla | Un cuaderno por nivel (2, `EXAMENES` en `plan.mjs`) |
 | Estudiantes de Química Farmacéutica y químicos farmacéuticos | Casos clínicos | Los casos clínicos del sitio (`src/data/casosClinicos/`), aprobados por Karla | Un volumen por área (7, `CASOS` en `plan.mjs`) |
 | Químicos farmacéuticos y estudiantes de Química Farmacéutica | Vademécum profesional | El vademécum del sitio (`src/data/vademecum/`), con la revisión de Karla | Un volumen por grupo terapéutico (14 volúmenes, `VADEMECUM` en `plan.mjs`) |
@@ -91,6 +92,11 @@ Qué trae cada edición:
   presentan o venden las guías de pago están en `BIBLIOTECA_FST.fuera`; si
   aparece un artículo revisado que no está en ningún volumen, la fábrica lo
   avisa.
+- **Biblioteca AtenFarmaClinic**: el mismo formato de artículo por capítulo,
+  para químicos farmacéuticos; conserva las dosis (es una edición
+  profesional) y deja fuera además «Video recomendado» y el aviso médico
+  final. Los artículos que presentan o venden cursos están en
+  `BIBLIOTECA_ATENFARMA.fuera`.
 - **Guía para pacientes**: lo esencial, qué es, síntomas y señales de alarma,
   causas, diagnóstico, tratamiento y medicamentos (sin dosis), el tratamiento
   en Colombia (EPS, MIPRES, derecho de petición, tutela), vivir con la
@@ -172,6 +178,8 @@ se puede concluir.
   claro (`IMAGENES_DE_TIROIDES`, en el mismo archivo), y los casos clínicos,
   el pie profesional del vademécum de la misma imagen (`IMAGENES_DE_CASOS`,
   `IMAGENES_DE_EXAMENES`).
+- La Biblioteca AtenFarmaClinic usa `IMAGENES_DE_BIBLIOTECA_ATENFARMA`, con el
+  pie profesional del vademécum de cada imagen.
 - La Biblioteca Feliz Sin Tiroides usa `IMAGENES_DE_BIBLIOTECA_FST`: cada
   imagen va tras la sección del artículo que trata ese tema (`seccion` es el
   slug del título de nivel 2); si la sección no existe, la fábrica se detiene.
@@ -240,6 +248,8 @@ La portada y la página legal dicen la verdad sobre la revisión:
 - **Casos clínicos**: los 66 casos tienen la aprobación escrita de Karla del
   18 de noviembre de 2026 (`src/data/casosClinicos/revision.js`); los pies
   de imagen esperan en `PIES_REVISADOS_CASOS`.
+- **Biblioteca AtenFarmaClinic**: revisión de Karla en `REVISION_CLINICA`;
+  pies de imagen en `PIES_REVISADOS_BIBLIOTECA_ATENFARMA`.
 - **Biblioteca Feliz Sin Tiroides**: los artículos tienen la revisión de
   Karla en `REVISION_CLINICA` (src/data/revisionClinica.js); los pies de
   imagen esperan en `PIES_REVISADOS_BIBLIOTECA_FST`.
@@ -303,7 +313,8 @@ En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
 - `scripts/ebooks/lib/ediciones.mjs`: un capítulo por edición y los anexos.
 - `scripts/ebooks/lib/tiroides.mjs`: la Guía de la tiroides.
 - `scripts/ebooks/lib/articulos.mjs`: lee el Markdown de los artículos y
-  arma los volúmenes de la Biblioteca Feliz Sin Tiroides.
+  arma los volúmenes de las bibliotecas Feliz Sin Tiroides y AtenFarmaClinic
+  (el plan de cada una, en `BIBLIOTECAS` de `fabricar-ebooks.mjs`).
 - `scripts/ebooks/lib/casos.mjs`: los volúmenes de casos clínicos y los
   cuadernos de exámenes, con su solucionario.
 - `scripts/ebooks/lib/vademecum.mjs`: carga el vademécum y arma sus

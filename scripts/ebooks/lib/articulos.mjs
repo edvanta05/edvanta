@@ -1,15 +1,17 @@
 /**
- * Biblioteca Feliz Sin Tiroides: volúmenes para pacientes con los artículos
- * de Feliz Sin Tiroides que Karla revisó (REVISION_CLINICA), leídos de su
- * Markdown en public/articulos/. El texto es el del artículo; solo se deja
- * fuera lo que no tiene sentido en papel o es publicidad:
+ * Bibliotecas de artículos: volúmenes con los artículos revisados por Karla
+ * (REVISION_CLINICA), leídos de su Markdown en public/articulos/. Hoy, la
+ * Biblioteca Feliz Sin Tiroides (pacientes) y la Biblioteca AtenFarmaClinic
+ * (químicos farmacéuticos). El texto es el del artículo; solo se deja fuera
+ * lo que no tiene sentido en papel o es publicidad:
  *  · la cabecera de la página (migas, ficha, foto de portada del sitio);
- *  · la tabla de contenido y «Artículos relacionados»;
+ *  · la tabla de contenido, «Artículos relacionados», «Video recomendado» y
+ *    el aviso médico final (el aviso va en la página legal del libro);
  *  · los avisos de guías de pago y cualquier enlace de compra;
  *  · «Próximamente en esta serie» y la firma final (va en la página legal);
  *  · las imágenes del sitio (el libro usa imágenes de revistas científicas);
- *  · las cifras de dosis entre paréntesis (un libro para pacientes no lleva
- *    dosis; el control de la fábrica frena cualquier otra).
+ *  · en las ediciones para pacientes, las cifras de dosis entre paréntesis
+ *    (el control de la fábrica frena cualquier otra).
  * Los enlaces quedan como texto; las referencias, con su dirección.
  */
 import fs from 'node:fs';
@@ -24,7 +26,7 @@ import { creditosHtml } from './ediciones.mjs';
 const SITIO = 'https://edvanta.co';
 const UNIDAD = /(?:mg|mcg|µg|ug|UI|mL|ml)(?:\/kg)?(?:\/d[ií]a)?/;
 const DOSIS_ENTRE_PARENTESIS = new RegExp(String.raw`\s*\([^()]*\d\s?${UNIDAD.source}\b[^()]*\)`, 'g');
-const SECCIONES_FUERA = /^(tabla de contenido|contenido|art[ií]culos relacionados|lecturas relacionadas|sigue leyendo)$/i;
+const SECCIONES_FUERA = /^(tabla de contenido|contenido|art[ií]culos relacionados|lecturas relacionadas|sigue leyendo|videos? recomendados?|aviso m[eé]dico|aviso legal)$/i;
 const COMERCIAL = /hotmart|pay\.|gu[ií]a digital de pago|gu[ií]a relacionada|comprar|checkout/i;
 
 export const slugDe = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -71,11 +73,14 @@ export function partesDelArticulo(arbol) {
   return { titulo, cuerpo, referencias, fuera };
 }
 
-/** Texto en línea → HTML (escapado, con citas y sin dosis entre paréntesis). */
+/** Ediciones para pacientes: sin cifras de dosis entre paréntesis. Las profesionales las conservan. */
+let quitarDosis = true;
+
+/** Texto en línea → HTML (escapado y con citas). */
 function enLineaMd(nodos, k) {
   const html = nodos.map((n) => {
     switch (n.type) {
-      case 'text': return esc(n.value.replace(DOSIS_ENTRE_PARENTESIS, ''));
+      case 'text': return esc(quitarDosis ? n.value.replace(DOSIS_ENTRE_PARENTESIS, '') : n.value);
       case 'strong': return `<strong>${enLineaMd(n.children, null)}</strong>`;
       case 'emphasis': return `<em>${enLineaMd(n.children, null)}</em>`;
       case 'inlineCode': return esc(n.value);
@@ -83,6 +88,7 @@ function enLineaMd(nodos, k) {
       case 'link': case 'linkReference': return enLineaMd(n.children, null);
       case 'delete': return '';
       case 'image': case 'imageReference': return '';
+      case 'html': return /^<br\s*\/?>$/i.test(n.value.trim()) ? '<br>' : ''; // <a href>…</a>: queda el texto
       default: return n.children ? enLineaMd(n.children, null) : esc(n.value || '');
     }
   }).join('');
@@ -128,9 +134,15 @@ function bloque(n, k, ctx) {
 
 function referenciaHtml(li, k, i) {
   const urls = [];
+  let dentroDeEnlace = false; // <a href="…">rótulo</a> en HTML: se guarda la dirección, no el rótulo
   const recorrer = (nodos) => nodos.map((n) => {
     if (n.type === 'link') { urls.push(n.url); const txt = textoDe(n); return txt === n.url || /^https?:/.test(txt) ? '' : esc(txt); }
-    if (n.type === 'text') return esc(n.value);
+    if (n.type === 'html') {
+      const href = n.value.match(/href="([^"]+)"/i);
+      if (href) { urls.push(href[1]); dentroDeEnlace = true; } else if (/^<\/a/i.test(n.value)) dentroDeEnlace = false;
+      return '';
+    }
+    if (n.type === 'text') return dentroDeEnlace ? '' : esc(n.value);
     if (n.type === 'emphasis') return `<em>${recorrer(n.children)}</em>`;
     if (n.type === 'strong') return recorrer(n.children);
     return n.children ? recorrer(n.children) : esc(n.value || '');
@@ -145,7 +157,8 @@ function referenciaHtml(li, k, i) {
  * `imagenes`: { slug → [imagen] } con `seccion` = slug del título de nivel 2
  * tras el que va la imagen ('inicio': tras la entrada).
  */
-export function libroDeArticulos({ volumen, imagenes, ctx }) {
+export function libroDeArticulos({ volumen, imagenes, ctx, sinDosis = true }) {
+  quitarDosis = sinDosis;
   ctx.creditos = [];
   ctx.fuera = [];
   let nImg = 0;

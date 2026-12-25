@@ -619,6 +619,20 @@ export const COLECCIONES_EBOOKS = [
     ]
   },
   {
+    "slug": "biblioteca-atenfarmaclinic",
+    "nombre": "Biblioteca AtenFarmaClinic",
+    "area": "Atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Biblioteca profesional",
+    "marca": "atenfarma",
+    "ebooks": [
+      "fundamentos-de-la-atencion-farmaceutica",
+      "seguridad-del-paciente-y-del-medicamento",
+      "poblaciones-especiales-y-antimicrobianos",
+      "atencion-farmaceutica-en-enfermedades-cronicas"
+    ]
+  },
+  {
     "slug": "vademecum-edvanta",
     "nombre": "Vademécum Edvanta",
     "area": "Farmacología clínica",
@@ -5349,10 +5363,10 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 1,
     "referencias": 55,
-    "paginas": 113,
+    "paginas": 112,
     "imprenta": {
       "paginas": 116,
-      "blancas": 3,
+      "blancas": 4,
       "lomoMm": 6.3,
       "encuadernacion": "rústica"
     },
@@ -5388,10 +5402,10 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 1,
     "referencias": 38,
-    "paginas": 83,
+    "paginas": 82,
     "imprenta": {
       "paginas": 84,
-      "blancas": 1,
+      "blancas": 2,
       "lomoMm": 4.7,
       "encuadernacion": "rústica"
     },
@@ -5401,6 +5415,162 @@ export const EBOOKS = [
     "revision": {
       "nombre": "Karla Hernández",
       "fecha": "2026-12-13"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "fundamentos-de-la-atencion-farmaceutica",
+    "slug": "fundamentos-de-la-atencion-farmaceutica",
+    "titulo": "Fundamentos de la atención farmacéutica",
+    "subtitulo": "Modelos de práctica, PRM y RNM, seguimiento farmacoterapéutico, plan de cuidados, entrevista y ética",
+    "publico": "profesionales",
+    "edicion": "Biblioteca profesional",
+    "marca": "atenfarma",
+    "coleccion": "biblioteca-atenfarmaclinic",
+    "volumen": {
+      "n": 1,
+      "de": 4
+    },
+    "descripcion": "Volumen 1 de la Biblioteca AtenFarmaClinic, para químicos farmacéuticos: 13 artículos de Karla Hernández, química farmacéutica, sobre modelos de práctica, PRM y RNM, seguimiento farmacoterapéutico, plan de cuidados, entrevista y ética. Con tablas, casos clínicos, listas de chequeo, preguntas frecuentes, 66 referencias y 1 imagen de revistas científicas.",
+    "portada": "/img/ebooks/fundamentos-de-la-atencion-farmaceutica.webp",
+    "capitulos": 13,
+    "figuras": 0,
+    "imagenes": 1,
+    "referencias": 66,
+    "paginas": 100,
+    "imprenta": {
+      "paginas": 104,
+      "blancas": 4,
+      "lomoMm": 5.7,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-09"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "seguridad-del-paciente-y-del-medicamento",
+    "slug": "seguridad-del-paciente-y-del-medicamento",
+    "titulo": "Seguridad del paciente y del medicamento",
+    "subtitulo": "Conciliación, farmacovigilancia, medicamentos de alto riesgo, errores de medicación, interacciones, polifarmacia y adherencia",
+    "publico": "profesionales",
+    "edicion": "Biblioteca profesional",
+    "marca": "atenfarma",
+    "coleccion": "biblioteca-atenfarmaclinic",
+    "volumen": {
+      "n": 2,
+      "de": 4
+    },
+    "descripcion": "Volumen 2 de la Biblioteca AtenFarmaClinic, para químicos farmacéuticos: 12 artículos de Karla Hernández, química farmacéutica, sobre conciliación, farmacovigilancia, medicamentos de alto riesgo, errores de medicación, interacciones, polifarmacia y adherencia. Con tablas, casos clínicos, listas de chequeo, preguntas frecuentes, 72 referencias y 1 imagen de revistas científicas.",
+    "portada": "/img/ebooks/seguridad-del-paciente-y-del-medicamento.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 1,
+    "referencias": 72,
+    "paginas": 107,
+    "imprenta": {
+      "paginas": 112,
+      "blancas": 5,
+      "lomoMm": 6.1,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-09"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "poblaciones-especiales-y-antimicrobianos",
+    "slug": "poblaciones-especiales-y-antimicrobianos",
+    "titulo": "Poblaciones especiales y antimicrobianos",
+    "subtitulo": "Ajuste de dosis en insuficiencia renal y hepática, embarazo, pediatría y geriatría, uso racional de antibióticos, PROA y terapias de alta complejidad",
+    "publico": "profesionales",
+    "edicion": "Biblioteca profesional",
+    "marca": "atenfarma",
+    "coleccion": "biblioteca-atenfarmaclinic",
+    "volumen": {
+      "n": 3,
+      "de": 4
+    },
+    "descripcion": "Volumen 3 de la Biblioteca AtenFarmaClinic, para químicos farmacéuticos: 12 artículos de Karla Hernández, química farmacéutica, sobre ajuste de dosis en insuficiencia renal y hepática, embarazo, pediatría y geriatría, uso racional de antibióticos, PROA y terapias de alta complejidad. Con tablas, casos clínicos, listas de chequeo, preguntas frecuentes, 60 referencias y 2 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/poblaciones-especiales-y-antimicrobianos.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 2,
+    "referencias": 60,
+    "paginas": 89,
+    "imprenta": {
+      "paginas": 92,
+      "blancas": 3,
+      "lomoMm": 5.1,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-17"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "atencion-farmaceutica-en-enfermedades-cronicas",
+    "slug": "atencion-farmaceutica-en-enfermedades-cronicas",
+    "titulo": "Atención farmacéutica en enfermedades crónicas",
+    "subtitulo": "Diabetes, hipertensión, dislipidemias, anticoagulación, dolor crónico y salud mental",
+    "publico": "profesionales",
+    "edicion": "Biblioteca profesional",
+    "marca": "atenfarma",
+    "coleccion": "biblioteca-atenfarmaclinic",
+    "volumen": {
+      "n": 4,
+      "de": 4
+    },
+    "descripcion": "Volumen 4 de la Biblioteca AtenFarmaClinic, para químicos farmacéuticos: 8 artículos de Karla Hernández, química farmacéutica, sobre diabetes, hipertensión, dislipidemias, anticoagulación, dolor crónico y salud mental. Con tablas, casos clínicos, listas de chequeo, preguntas frecuentes, 46 referencias y 5 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/atencion-farmaceutica-en-enfermedades-cronicas.webp",
+    "capitulos": 8,
+    "figuras": 0,
+    "imagenes": 5,
+    "referencias": 46,
+    "paginas": 63,
+    "imprenta": {
+      "paginas": 64,
+      "blancas": 1,
+      "lomoMm": 3.7,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-09"
     },
     "estado": "pendiente-de-revision",
     "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",

@@ -240,3 +240,47 @@ export const BIBLIOTECA_FST = {
   ],
 };
 
+/**
+ * Biblioteca AtenFarmaClinic: los artículos de Atención Farmacéutica que
+ * Karla revisó (REVISION_CLINICA), para químicos farmacéuticos, leídos de su
+ * Markdown. `fuera`: los que presentan o venden cursos.
+ */
+export const BIBLIOTECA_ATENFARMA = {
+  coleccion: { slug: 'biblioteca-atenfarmaclinic', nombre: 'Biblioteca AtenFarmaClinic', area: 'Atención farmacéutica' },
+  categoria: 'Atención Farmacéutica',
+  fuera: ['5-razones-especializarte-atencion-farmaceutica-fibrosis-quistica', 'curso-atencion-farmaceutica-hipertension-arterial', 'curso-entrevista-farmaceutica-avanzada-comunicacion-clinica', 'curso-gestion-integral-farmacoterapia', 'curso-pharmacotherapy-workup-cipolle-strand-morley', 'curso-plan-cuidados-farmacoterapeutico', 'curso-problemas-farmacoterapeuticos', 'curso-seguridad-medicamento-problemas-farmacoterapeuticos', 'curso-stewardship-farmaceutico-proa', 'curso-terapia-reemplazo-enzimatico-enfermedades-lisosomales'],
+  volumenes: [
+    {
+      slug: 'fundamentos-de-la-atencion-farmaceutica', titulo: 'Fundamentos de la atención farmacéutica',
+      subtitulo: 'Modelos de práctica, PRM y RNM, seguimiento farmacoterapéutico, plan de cuidados, entrevista y ética',
+      partes: [
+        { titulo: 'Modelos de práctica', articulos: ['que-es-atencion-farmaceutica', 'atencion-farmaceutica-modelo-minnesota', 'pharmacotherapy-workup-cipolle-strand-morley', 'gestion-integral-farmacoterapia-fundamentos', 'metodo-dader-seguimiento-farmacoterapeutico', 'plan-cuidados-farmacoterapeutico-diseno-seguimiento'] },
+        { titulo: 'Problemas de la farmacoterapia', articulos: ['diferencia-prm-rnm', 'clasificacion-prm-rnm-ejemplos-clinicos', 'problemas-farmacoterapeuticos-identificacion-clasificacion'] },
+        { titulo: 'Comunicación, ética y evidencia', articulos: ['entrevista-farmaceutica-tecnicas-comunicacion', 'entrevista-farmaceutica-claves-comunicacion-clinica', 'etica-farmaceutica-toma-decisiones-clinicas', 'evidencia-cientifica-farmacia-practica-basada'] },
+      ],
+    },
+    {
+      slug: 'seguridad-del-paciente-y-del-medicamento', titulo: 'Seguridad del paciente y del medicamento',
+      subtitulo: 'Conciliación, farmacovigilancia, medicamentos de alto riesgo, errores de medicación, interacciones, polifarmacia y adherencia',
+      partes: [
+        { titulo: 'Seguridad del medicamento', articulos: ['conciliacion-medicamentosa', 'conciliacion-medicamentosa-guia-practica', 'farmacovigilancia-reporte-ram-paso-a-paso', 'medicamentos-alto-riesgo-estrategias-seguridad', 'errores-medicacion-prevencion-sistemas', 'seguridad-medicamento-prevencion-errores-gestion-riesgos', 'interacciones-medicamentosas-deteccion-manejo'] },
+        { titulo: 'El paciente y el servicio', articulos: ['paciente-polidrogado-manejo-integral', 'adherencia-terapeutica-intervenciones-efectivas', 'farmacia-comunitaria-servicios-profesionales', 'indicadores-servicio-farmaceutico', 'tecnologia-farmacia-clinica-herramientas-digitales'] },
+      ],
+    },
+    {
+      slug: 'poblaciones-especiales-y-antimicrobianos', titulo: 'Poblaciones especiales y antimicrobianos',
+      subtitulo: 'Ajuste de dosis en insuficiencia renal y hepática, embarazo, pediatría y geriatría, uso racional de antibióticos, PROA y terapias de alta complejidad',
+      partes: [
+        { titulo: 'Ajuste de dosis y poblaciones especiales', articulos: ['farmacocinetica-clinica-ajuste-de-dosis', 'insuficiencia-renal-ajuste-farmacos', 'insuficiencia-hepatica-ajuste-farmacos', 'farmacos-embarazo-lactancia-seguridad', 'farmacos-pediatricos-dosificacion-segura', 'farmacos-geriatricos-criterios-beers'] },
+        { titulo: 'Antimicrobianos', articulos: ['antibioticos-uso-racional-resistencia', 'stewardship-farmaceutico-proa-optimizacion-antimicrobianos', 'farmacocinetica-pkpd-antibioticos', 'dispensacion-de-antibioticos-en-drogueria'] },
+        { titulo: 'Alta complejidad', articulos: ['rol-farmaceutico-fibrosis-quistica', 'terapia-reemplazo-enzimatico-guia-farmaceutica-lisosomal'] },
+      ],
+    },
+    {
+      slug: 'atencion-farmaceutica-en-enfermedades-cronicas', titulo: 'Atención farmacéutica en enfermedades crónicas',
+      subtitulo: 'Diabetes, hipertensión, dislipidemias, anticoagulación, dolor crónico y salud mental',
+      partes: [{ titulo: null, articulos: ['atencion-farmaceutica-pacientes-cronico', 'diabetes-mellitus-seguimiento-farmaceutico', 'hipertension-arterial-intervencion-farmaceutica', 'estrategias-farmaceuticas-hipertension-arterial', 'dislipidemias-manejo-farmacologico', 'anticoagulacion-manejo-farmaceutico', 'dolor-cronico-manejo-farmacologico-seguro', 'salud-mental-psicofarmacos-rol-farmaceutico'] }],
+    },
+  ],
+};
+

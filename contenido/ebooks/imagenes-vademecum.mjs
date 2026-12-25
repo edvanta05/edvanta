@@ -372,3 +372,23 @@ export const IMAGENES_DE_EXAMENES = {
 /** Pies de los exámenes revisados por Karla: { slug del examen: 'AAAA-MM-DD' }. */
 export const PIES_REVISADOS_EXAMENES = {};
 
+/**
+ * Biblioteca AtenFarmaClinic: imágenes de las clases con el pie profesional
+ * del vademécum, tras la sección del artículo que trata ese tema.
+ */
+const profesional = (clase, seccion) => ({ ...caso(clase), seccion });
+export const IMAGENES_DE_BIBLIOTECA_ATENFARMA = {
+  'diferencia-prm-rnm': [profesional('lengua-y-labios-con-angioedema-por-ieca', 'clasificacion-de-los-rnm')],
+  'interacciones-medicamentosas-deteccion-manejo': [profesional('fibras-de-musculo-muertas-con-simvastatina', 'interacciones-farmacocineticas')],
+  'farmacos-geriatricos-criterios-beers': [profesional('parkinsonismo-por-farmacos-talamo', 'medicamentos-a-evitar-en-todos-los-ancianos')],
+  'antibioticos-uso-racional-resistencia': [profesional('neumococo-en-microscopio-electronico', 'resistencia-antimicrobiana')],
+  'diabetes-mellitus-seguimiento-farmaceutico': [profesional('sglt2-en-tubulo-proximal', 'farmacos-antidiabeticos')],
+  'hipertension-arterial-intervencion-farmaceutica': [profesional('renina-en-la-arteriola-del-rinon', 'clasificacion-de-antihipertensivos')],
+  'dislipidemias-manejo-farmacologico': [profesional('arteria-coronaria-con-placa', 'objetivos-de-ldl-segun-riesgo-cv')],
+  'anticoagulacion-manejo-farmaceutico': [profesional('trombo-en-orejuela-izquierda', 'warfarina-vs-acod')],
+  'dolor-cronico-manejo-farmacologico-seguro': [profesional('ulceras-de-estomago-por-antiinflamatorio', 'analgesicos-no-opioides')],
+};
+
+/** Pies de la Biblioteca AtenFarmaClinic revisados por Karla: { slug: 'AAAA-MM-DD' }. */
+export const PIES_REVISADOS_BIBLIOTECA_ATENFARMA = {};
+

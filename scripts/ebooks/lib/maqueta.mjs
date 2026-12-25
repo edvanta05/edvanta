@@ -49,6 +49,12 @@ const COMO_USAR = {
     ['Claves del caso', 'Lo que hay que llevarse, con su referencia, al final de cada caso.'],
     ['Solucionario', 'Al final del libro, la respuesta de cada pregunta con la explicación razonada y la cita que la respalda.'],
   ],
+  biblioteca: [
+    ['Un artículo por capítulo', 'Cada capítulo es un artículo completo, con sus secciones numeradas, tablas, casos clínicos y listas de chequeo.'],
+    ['Lectura citada', 'Los números volados remiten a las referencias del final de cada capítulo, con su dirección para consultarlas.'],
+    ['Imágenes de revistas', 'Cuando un artículo trata un tema que se ve en una imagen de revista científica, la imagen va con un pie que explica qué mirar.'],
+    ['En línea', 'Cada capítulo da la dirección del artículo en edvanta.co, donde se actualiza.'],
+  ],
   examenes: [
     ['Un examen por tema', 'Diez preguntas de selección múltiple con una sola respuesta correcta, como en un parcial.'],
     ['Primero resuelve', 'Responde todo el examen antes de mirar el solucionario: así sabes qué repasar.'],
