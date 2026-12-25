@@ -131,8 +131,21 @@ presencial y no solo para la pantalla:
   página de créditos, «Cómo usar», índice, aperturas de capítulo a página
   completa (número grande, objetivo, «Al terminar podrás» y la clase de
   origen), divisores de unidad, anexos y colofón.
+- **Cuerpo de texto**: 9,5/13,6 pt; en los libros para pacientes, 10,3/14,6 pt,
+  para lectura cómoda a cualquier edad. Párrafos justificados con división
+  silábica; listas en bandera (justificadas abren huecos entre palabras).
 - **Encabezados y folios**: en página par, el título del libro; en impar, el
-  capítulo. Las aperturas solo llevan folio; los preliminares, nada.
+  capítulo (en las bibliotecas de artículos también), recortado en los dos
+  puntos si el título es largo («Resistencia a la insulina»). Las aperturas
+  solo llevan folio; los preliminares, nada.
+- **Imágenes**: las apaisadas (ancho/alto ≥ 1,6) van a todo el ancho con el
+  pie debajo; las demás, a la izquierda con el pie al lado, alineado con su
+  base. Así una imagen alta no empuja el texto y no deja media página en
+  blanco antes de ella.
+- **Detalles de composición**: los números de cita van pegados a la palabra
+  (nunca solos al principio de una línea); las direcciones web se cortan
+  después de una barra o antes de un punto o guion, nunca en medio de una
+  palabra; la primera columna de una tabla (fármaco, parámetro) no se parte.
 - **Lenguaje visual sobrio**: filetes en vez de cajas con sombra, tintas
   claras de un solo color, tablas con filete grueso arriba y fino bajo el
   encabezado, numeración «Figura 7.2» en versalitas. Texto negro y grises que

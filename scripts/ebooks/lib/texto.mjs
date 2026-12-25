@@ -52,8 +52,9 @@ export const llano = (t) => enLinea(sinCitas(t));
  * HTML ya escapado → cada [n] como superíndice enlazado a la referencia
  * del capítulo (`pref` evita choques entre capítulos).
  */
+const CITA_CON_ESPACIO = new RegExp(`\\s*${CITA.source}`, 'g');
 export function conCitas(html, pref) {
-  return html.replace(CITA, (_, dentro) => {
+  return html.replace(CITA_CON_ESPACIO, (_, dentro) => {
     const partes = dentro.split(',').map((parte) => {
       const nums = numerosDeCita(parte);
       return `<a href="#${pref}-ref-${nums[0]}">${parte.trim().replace('-', '–')}</a>`;

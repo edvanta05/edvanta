@@ -167,6 +167,12 @@ function soloFolio(nombre) {
 @page ${nombre}:right { @bottom-right { content: counter(page); ${CAJA.folio} } }`;
 }
 
+/** Cabeza de página de un capítulo: lo que va antes de los dos puntos, si el título es largo. */
+const cabezaDe = (titulo) => { const t = llano(titulo); const corto = t.split(/:\s/)[0]; return t.length > 44 && corto.length >= 12 ? corto : t; };
+
+/** Cada capítulo abre página (bibliotecas de artículos): puede tener su propia cabeza sin forzar saltos. */
+const capitulosAbrenPagina = (libro) => libro.capitulos.length > 0 && libro.capitulos.every((c) => c.nuevaPagina);
+
 function paginas(libro, modo) {
   const corto = recorte(libro.tituloCorto || libro.titulo, 58);
   const r = [
@@ -181,10 +187,10 @@ function paginas(libro, modo) {
   for (const p of libro.partes) {
     if (libro.publico === 'estudiantes' && p.unidad) r.push(cabezas(`uni-${p.unidad.numero}`, corto, `Unidad ${p.unidad.numero} · ${recorte(llano(p.unidad.titulo), 56)}`));
   }
-  if (libro.obra) {
-    for (const c of libro.capitulos) r.push(cabezas(`cap-${c.numero}`, corto, recorte(llano(c.titulo), 60)));
+  if (libro.obra || (libro.publico === 'pacientes' && capitulosAbrenPagina(libro))) {
+    for (const c of libro.capitulos) r.push(cabezas(`cap-${c.numero}`, corto, recorte(cabezaDe(c.titulo), 60)));
   } else if (libro.publico === 'profesionales' || libro.publico === 'universitarios') {
-    for (const c of libro.capitulos) r.push(cabezas(`cap-${c.numero}`, corto, `${c.numero} · ${recorte(llano(c.titulo), 60)}`));
+    for (const c of libro.capitulos) r.push(cabezas(`cap-${c.numero}`, corto, `${c.numero} · ${recorte(cabezaDe(c.titulo), 60)}`));
   }
   for (const a of libro.anexos) r.push(cabezas(`anexo-${a.id}`, corto, a.titulo));
   return r.join('\n');
@@ -199,6 +205,18 @@ function paginas(libro, modo) {
  */
 const SIGLA = /(?<![\p{L}\d-])((?:[\p{L}\d]+-)+[\p{L}\d]+)(?![\p{L}\d-])/gu;
 const esSigla = (w) => w.split('-').some((p, i) => i > 0 && /^\d/.test(p)) || w.split('-').some((p) => p.length <= 4 && /\p{Lu}/u.test(p) && /^[\p{L}\d]+$/u.test(p) && p === p.toUpperCase());
+/**
+ * Las direcciones web se cortan donde se cortan en un libro: después de una
+ * barra o antes de un punto, guion, signo de interrogación, igual o &; nunca
+ * en medio de una palabra ni dentro de «https://».
+ */
+function urlsPartibles(html) {
+  return html.replace(/(<span class="(?:ref-url|img-url|enlace)">)([^<]+)(<\/span>)/g, (_, a, u, z) => {
+    const m = u.match(/^(https?:\/\/)?(.*)$/s);
+    const resto = m[2].replace(/(\/+)(?=.)/g, '$1<wbr>').replace(/(?<=[^\s/>])([.?#=_~-]|&amp;)(?=.)/g, '<wbr>$1');
+    return a + (m[1] || '') + resto + z;
+  });
+}
 function sinCortarSiglas(html) {
   return html.split(/(<svg[\s\S]*?<\/svg>|<[^>]+>)/).map((x) => (x.startsWith('<') ? x : x.replace(SIGLA, (w) => (esSigla(w) ? `<span class="nw">${w}</span>` : w)))).join('');
 }
@@ -230,7 +248,7 @@ export function htmlDelLibro(libro, { img, portada, qr, modo = 'digital' }) {
       // En el vademécum las monografías empiezan página, pero no siempre impar: serían decenas de blancas.
       if (!libro.obra && (libro.publico === 'profesionales' || libro.publico === 'universitarios')) rectos.push(`cap-${c.numero}`);
       const clases = ['capitulo', libro.continuo ? 'continuo' : '', c.nuevaPagina ? 'nueva-pagina' : ''].filter(Boolean).join(' ');
-      const estilo = libro.publico === 'pacientes' ? ' style="page: cuerpo"' : '';
+      const estilo = libro.publico !== 'pacientes' ? '' : capitulosAbrenPagina(libro) ? ` style="page: cap-${c.numero}"` : ' style="page: cuerpo"';
       return `<article class="${clases}" id="cap-${c.numero}"${estilo}>${c.html}</article>`;
     }).join('');
     return div + caps;
@@ -253,10 +271,10 @@ ${estilosCubierta()}
 ${paginas(libro, modo)}</style></head>
 <body class="pub-${libro.publico} modo-${modo}${libro.obra ? ` obra-${libro.obra}` : ''}">
 ${nav}
-${sinCortarSiglas(`${delante.join('\n')}
+${sinCortarSiglas(urlsPartibles(`${delante.join('\n')}
 <main>${cuerpo}</main>
 ${anexos}
-${detras.join('\n')}`)}
+${detras.join('\n')}`))}
 </body></html>`;
   return { html, rectos: imprenta ? rectos : [], sondas };
 }

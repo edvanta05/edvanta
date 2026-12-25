@@ -56,6 +56,8 @@ body {
   font-variant-numeric: oldstyle-nums proportional-nums; font-kerning: normal;
   hyphens: auto; -webkit-hyphens: auto; hyphenate-limit-chars: 6 3 3;
 }
+/* Libros para pacientes: cuerpo más grande, para lectura cómoda a cualquier edad. */
+body.pub-pacientes { font-size: 10.3pt; line-height: 14.6pt; }
 p { margin: 0; orphans: 2; widows: 2; text-align: justify; }
 p + p { text-indent: var(--sangria); }
 strong, b { font-weight: 650; }
@@ -63,13 +65,13 @@ em, i { font-style: italic; }
 h1, h2, h3 { font-family: var(--sans); color: var(--m-hondo); break-after: avoid; break-inside: avoid; hyphens: manual; text-align: left; font-variant-numeric: lining-nums; }
 img { display: block; max-width: 100%; }
 ol, ul { margin: 1.6mm 0 2.6mm; padding-left: 5mm; }
-li { margin-bottom: .9mm; text-align: justify; }
+li { margin-bottom: .9mm; text-align: left; } /* listas en bandera: justificadas abren huecos entre palabras */
 ul > li::marker { content: '■  '; color: var(--m); font-size: .62em; }
 ol > li::marker { font: 700 .85em var(--sans); color: var(--m); }
 a { color: inherit; text-decoration: none; }
 sup.cita { font: 600 5.8pt/0 var(--sans); vertical-align: 3pt; margin-left: .3mm; letter-spacing: .02em; }
 sup.cita a { color: var(--m); }
-.enlace, .ref-url, .img-url { font-family: var(--sans); font-size: .86em; color: var(--m); word-break: break-all; hyphens: none; }
+.enlace, .ref-url, .img-url { font-family: var(--sans); font-size: .86em; color: var(--m); overflow-wrap: anywhere; hyphens: none; }
 .nw { white-space: nowrap; }
 .rotulo {
   display: block; font: 700 6.3pt/1.3 var(--sans); letter-spacing: .17em; text-transform: uppercase;
@@ -77,6 +79,7 @@ sup.cita a { color: var(--m); }
 }
 table { font-variant-numeric: lining-nums tabular-nums; }
 th { hyphens: none; }
+
 
 /* Texto de un elemento flexible envuelto en <b> (para que las siglas sin corte no lo partan): mismo peso que el padre. */
 .serie-pag li > b, .toc-t > b, .divisor li > b, .opciones li > b, .flujo-pregunta > b { font-weight: inherit; flex: 1; min-width: 0; }
@@ -194,8 +197,12 @@ h2.sub + p, h2.sec + p, .bloque-t + p { text-indent: 0; }
 
 /* ── Imágenes de revista ─────────────────────────────────── */
 .imagen { margin: 5mm 0 5.6mm; break-inside: avoid; }
-.imagen img { width: auto; height: auto; max-width: min(100%, var(--mmw, 100%)); max-height: 98mm; margin: 0 auto; }
-.imagen.vertical img { max-height: 92mm; }
+.imagen img { width: auto; height: auto; max-width: min(100%, var(--mmw, 100%)); max-height: 86mm; margin: 0 auto; }
+/* Pie al lado: la imagen a la izquierda, el pie alineado con su base. */
+.imagen.lateral { display: grid; grid-template-columns: auto minmax(40mm, 1fr); column-gap: 5mm; align-items: end; }
+.imagen.lateral img { max-width: min(86mm, var(--mmw, 86mm)); max-height: 80mm; margin: 0; }
+.imagen.lateral figcaption { margin-top: 0; }
+.imagen.lateral .fig-n { display: block; margin: 0 0 1mm; }
 .imagen figcaption { font: 400 7.4pt/10.4pt var(--sans); color: #262626; margin-top: 2.2mm; text-align: left; hyphens: auto; }
 .fig-n { display: inline; font: 700 6.4pt var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--m); margin-right: 1.6mm; }
 .img-credito { display: block; margin-top: 1mm; font-size: 6.3pt; line-height: 8.8pt; color: var(--gris-claro); }
@@ -211,7 +218,7 @@ h2.sub + p, h2.sec + p, .bloque-t + p { text-indent: 0; }
 .fig-tabla > figcaption, .fig-flujo > figcaption, .fig-linea_de_tiempo > figcaption { break-after: avoid; }
 .tabla thead { display: table-header-group; }
 .tabla { width: 100%; border-collapse: collapse; font: 400 7.7pt/10.6pt var(--sans); }
-.tabla th, .tabla td { text-align: left; vertical-align: top; padding: 1.5mm 2mm 1.5mm 0; border-bottom: .3pt solid var(--filete-suave); hyphens: auto; }
+.tabla th, .tabla td { text-align: left; vertical-align: top; padding: 1.5mm 3mm 1.5mm 0; border-bottom: .3pt solid var(--filete-suave); hyphens: auto; }
 .tabla thead th { font: 700 6.6pt/1.3 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--m-hondo); border-bottom: .7pt solid var(--m-hondo); padding-top: 0; hyphens: none; }
 .tabla tbody th { font-weight: 700; color: var(--tinta); }
 .tabla tbody tr:last-child > * { border-bottom: 0; }
@@ -497,3 +504,8 @@ h2.sub + p, h2.sec + p, .bloque-t + p { text-indent: 0; }
 .art .vad-sub { margin-top: 4.4mm; }
 .art .tabla-envoltura { margin: 3mm 0 4mm; }
 .art .tabla-nutricional { max-width: 70%; }
+
+/* ── Ajustes de imprenta ─────────────────────────────────── */
+/* La primera columna de una tabla nombra (fármaco, parámetro, etapa): no se parte. */
+table td:first-child, table th:first-child { hyphens: manual; }
+

@@ -69,8 +69,10 @@ export function figuraHtml(f, numero, t, svg) {
 export function imagenHtml(m, numero, t, src) {
   const c = m.credito;
   const credito = c ? `<span class="img-credito">Imagen: ${esc(c.fuente)}. ${esc(c.licencia)}.${c.cambios ? ` ${esc(c.cambios)}` : ''} <span class="img-url">${esc(c.url)}</span></span>` : '';
-  const apaisada = m.ancho / m.alto >= 1.25;
+  // Las apaisadas van a todo el ancho con el pie debajo; las demás, más
+  // estrechas y con el pie al lado: no empujan el texto a la página siguiente.
+  const apaisada = m.ancho / m.alto >= 1.6;
   // Ancho máximo según la resolución del archivo: nunca por debajo de 130 ppp impresos.
   const mm = Math.round((m.ancho / 130) * 25.4);
-  return `<figure class="imagen ${apaisada ? 'apaisada' : 'vertical'}"><img src="${esc(src)}" alt="${esc(m.alt)}" width="${m.ancho}" height="${m.alto}" style="--mmw:${mm}mm"><figcaption><span class="fig-n">Imagen ${numero}</span>${t(m.pie)}${credito}</figcaption></figure>`;
+  return `<figure class="imagen ${apaisada ? 'apaisada' : 'lateral'}"><img src="${esc(src)}" alt="${esc(m.alt)}" width="${m.ancho}" height="${m.alto}" style="--mmw:${mm}mm"><figcaption><span class="fig-n">Imagen ${numero}</span>${t(m.pie)}${credito}</figcaption></figure>`;
 }
