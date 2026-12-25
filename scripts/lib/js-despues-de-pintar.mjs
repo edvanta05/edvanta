@@ -32,6 +32,12 @@
  *  distinto de «visible», donde no se pinta) sigue pidiendo la
  *  aplicación, y los 4 segundos quedan de respaldo.
  *
+ *  Las páginas que llegan sin contenido (el respaldo de la SPA,
+ *  __aplicacion__.html, con <div id="root"></div>: /cuenta, /carrito,
+ *  /aula…) no tienen nada que pintar antes de React y no anuncian ningún
+ *  pintado: ahí la aplicación se pide en cuanto el HTML termina de leerse
+ *  (DOMContentLoaded), sin esperar a nada.
+ *
  *  Desde el 23-dic-2026 también pide la hoja de estilos completa, que
  *  scripts/css-critico.mjs deja anunciada en window.hojaEdvanta: la
  *  primera pantalla se pinta con el estilo que ya viene dentro del HTML,
@@ -76,7 +82,9 @@ export function cargarDespuesDePintar(html) {
     + 'q=P&&P.supportedEntryTypes&&P.supportedEntryTypes.indexOf("paint")>-1;'
     + 'if(q)new P(function(l,o){if(l.getEntriesByName("first-contentful-paint").length){o.disconnect();d()}}).observe({type:"paint",buffered:true});'
     + 'else requestAnimationFrame(function(){requestAnimationFrame(d)});'
-    + 'addEventListener("load",function(){if(!q||document.visibilityState!=="visible")c()});'
+    + 'function v(){var r=document.getElementById("root");return!r||!r.firstElementChild}'
+    + 'document.addEventListener("DOMContentLoaded",function(){if(v())c()});'
+    + 'addEventListener("load",function(){if(!q||document.visibilityState!=="visible"||v())c()});'
     + 'setTimeout(c,4000)})()</script>';
   return html
     .replace(modulo[0], () => guion)

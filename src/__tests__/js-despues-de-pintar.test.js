@@ -1,4 +1,4 @@
-import { afterEach, describe, expect, it, vi } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { cargarDespuesDePintar } from '../../scripts/lib/js-despues-de-pintar.mjs';
 
 const HTML = `<!DOCTYPE html>
@@ -29,7 +29,8 @@ describe('la aplicación se pide después de pintar', () => {
   it('la pide con un guion que espera a que se vea la página, con dos respaldos', () => {
     expect(s).toContain('s.src="/assets/index-ABC123.js"');
     expect(s).toContain('requestAnimationFrame');
-    expect(s).toContain('addEventListener("load",function(){if(!q||document.visibilityState!=="visible")c()})');
+    expect(s).toContain('addEventListener("load",function(){if(!q||document.visibilityState!=="visible"||v())c()})');
+    expect(s).toContain('document.addEventListener("DOMContentLoaded",function(){if(v())c()})');
     expect(s).toContain('setTimeout(c,4000)');
   });
   it('conserva la hoja de estilos, los datos estructurados y el texto', () => {
@@ -56,8 +57,11 @@ describe('el guion de carga, en marcha', () => {
   const pedidos = () => [...document.head.querySelectorAll('link[rel="stylesheet"],script[type="module"]')]
     .map((n) => n.getAttribute('href') || n.getAttribute('src'));
 
+  // La página trae su texto en #root, salvo donde se dice otra cosa.
+  beforeEach(() => { document.body.innerHTML = '<div id="root"><main><h1>Título</h1></main></div>'; });
   afterEach(() => {
     document.head.innerHTML = '';
+    document.body.innerHTML = '';
     delete window.hojaEdvanta;
     vi.unstubAllGlobals();
     vi.useRealTimers();
@@ -152,6 +156,27 @@ describe('el guion de carga, en marcha', () => {
     new Function(guion)();
     window.dispatchEvent(new Event('load'));
     expect(pedidos()).toEqual(['/assets/index-ABC123.js']);
+  });
+
+  it('una página sin contenido (respaldo de la SPA) pide la aplicación al terminar de leer el HTML', () => {
+    // /cuenta, /carrito y /aula llegan con <div id="root"></div>: no hay pintado que esperar.
+    vi.useFakeTimers();
+    conPaintTiming();
+    document.body.innerHTML = '<div id="root"></div>';
+    // eslint-disable-next-line no-new-func
+    new Function(guion)();
+    expect(pedidos()).toEqual([]);
+    document.dispatchEvent(new Event('DOMContentLoaded'));
+    expect(pedidos()).toEqual(['/assets/index-ABC123.js']);
+  });
+
+  it('con contenido, DOMContentLoaded no la pide antes del pintado', () => {
+    vi.useFakeTimers();
+    conPaintTiming();
+    // eslint-disable-next-line no-new-func
+    new Function(guion)();
+    document.dispatchEvent(new Event('DOMContentLoaded'));
+    expect(pedidos()).toEqual([]);
   });
 
   it('si el navegador nunca pinta (pestaña en segundo plano), lo pide a los 4 s', () => {
