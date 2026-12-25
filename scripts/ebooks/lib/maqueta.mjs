@@ -49,6 +49,12 @@ const COMO_USAR = {
     ['Claves del caso', 'Lo que hay que llevarse, con su referencia, al final de cada caso.'],
     ['Solucionario', 'Al final del libro, la respuesta de cada pregunta con la explicación razonada y la cita que la respalda.'],
   ],
+  examenes: [
+    ['Un examen por tema', 'Diez preguntas de selección múltiple con una sola respuesta correcta, como en un parcial.'],
+    ['Primero resuelve', 'Responde todo el examen antes de mirar el solucionario: así sabes qué repasar.'],
+    ['Solucionario', 'Al final del libro, cada respuesta con su explicación y la fuente que la respalda.'],
+    ['Para ampliar', 'Cada examen remite al curso, la guía y el vademécum de edvanta.co sobre el tema.'],
+  ],
   pacientes: [
     ['Lenguaje claro', 'Explicaciones sin tecnicismos. Cuando aparece una palabra médica, se explica.'],
     ['Señales de alarma', 'Un recuadro dice cuándo consultar pronto o ir a urgencias.'],

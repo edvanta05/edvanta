@@ -272,7 +272,7 @@ export const PIES_REVISADOS_TIROIDES = {};
  * cuando la imagen ya está allí; si no, se escribe aquí.
  * Clave: slug del caso (src/data/casosClinicos/casos/).
  */
-const PIE_PROFESIONAL = Object.fromEntries(Object.values(IMAGENES_DEL_VADEMECUM).flat().filter((e) => e.clase).map((e) => [e.clase, e.pie]));
+const PIE_PROFESIONAL = Object.fromEntries(Object.values(IMAGENES_DEL_VADEMECUM).flat().map((e) => [e.clase || e.src.split('/').pop().replace(/\.webp$/, ''), e.pie]));
 const caso = (clase, pie) => {
   const texto = pie || PIE_PROFESIONAL[clase];
   if (!texto) throw new Error(`Imagen de caso sin pie: ${clase}`);
@@ -316,5 +316,34 @@ export const NO_PORTADA = new Set([
   'lengua-y-labios-con-angioedema-por-ieca', 'ampollas-tensas-con-linagliptina', 'tofos-de-gota-en-las-manos',
   'herpes-zoster-en-una-pierna', 'capecitabina-sindrome-mano-pie',
   // Diagramas y gráficos con rótulos: en la cubierta son texto ilegible.
-  'cadenas-de-glp1-gip-y-tirzepatida', 'contenido-gastrico-retenido-en-endoscopia',
+  'cadenas-de-glp1-gip-y-tirzepatida', 'contenido-gastrico-retenido-en-endoscopia', 'glibenclamida-dentro-del-receptor-sur1',
 ]);
+
+/**
+ * Exámenes de práctica: una imagen de las clases tras las preguntas, solo
+ * cuando alguna pregunta trata ese tema; el pie es el del vademécum.
+ * Clave: slug del examen (src/data/examenes/).
+ */
+const examen = (nombre) => {
+  const deRevista = Object.values(IMAGENES_DEL_VADEMECUM).flat().find((x) => x.src?.endsWith(`/${nombre}.webp`));
+  return deRevista ? { ...deRevista, seccion: 'claves' } : caso(nombre);
+};
+export const IMAGENES_DE_EXAMENES = {
+  'examen-de-hipertension-arterial': [examen('renina-en-la-arteriola-del-rinon')],
+  'examen-de-diabetes-tipo-2': [examen('glibenclamida-dentro-del-receptor-sur1')],
+  'examen-de-insuficiencia-cardiaca': [examen('sglt2-en-tubulo-proximal')],
+  'examen-de-asma-y-epoc': [examen('cara-redonda-por-corticoide-oral-en-asma')],
+  'examen-de-farmacologia-cardiovascular': [examen('fibras-de-musculo-muertas-con-simvastatina')],
+  'examen-avanzado-de-farmacologia-cardiovascular': [examen('renina-en-la-arteriola-del-rinon')],
+  'examen-avanzado-de-diabetes': [examen('islote-sano-con-tres-hormonas')],
+  'examen-avanzado-de-diabetes-y-comorbilidades': [examen('nodulos-de-diabetes-en-glomerulo')],
+  'examen-avanzado-de-asma': [examen('electrocardiograma-salbutamol-taquicardia')],
+  'examen-avanzado-de-asma-y-epoc': [examen('cara-redonda-por-corticoide-oral-en-asma')],
+  'examen-avanzado-de-trombosis-y-anticoagulacion': [examen('trombo-en-orejuela-izquierda')],
+  'examen-avanzado-de-cardiologia-aguda': [examen('arteria-coronaria-con-placa')],
+  'examen-avanzado-de-oncologia-de-soporte': [examen('capecitabina-sindrome-mano-pie')],
+};
+
+/** Pies de los exámenes revisados por Karla: { slug del examen: 'AAAA-MM-DD' }. */
+export const PIES_REVISADOS_EXAMENES = {};
+

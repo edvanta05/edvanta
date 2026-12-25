@@ -64,6 +64,8 @@ export const MARCAS = {
   fst: { nombre: 'Feliz Sin Tiroides', sello: 'Feliz Sin Tiroides · Pacientes', color: '#1b8a7e', hondo: '#0a2540', acento: '#9274c9', suave: '#e6f5f3', luz: '#7fd8cc', duo: '#8fd3c9' },
   // Casos clínicos: vino tinto y dorado.
   casos: { nombre: 'Edvanta', sello: 'Edvanta · Casos clínicos', color: '#8a2f4c', hondo: '#3f1424', acento: '#c99a3e', suave: '#f7ebef', luz: '#efc983', duo: '#d9a3b4' },
+  // Exámenes de práctica: azul tinta y dorado.
+  examenes: { nombre: 'Edvanta', sello: 'Edvanta · Exámenes de práctica', color: '#2b4a8b', hondo: '#121f3d', acento: '#c4973b', suave: '#e9eef8', luz: '#e8c47a', duo: '#a9bbe0' },
   repaso: { nombre: 'Edvanta', sello: 'Edvanta · Estudiantes', color: '#a2421f', hondo: '#5e2412', acento: '#e0892f', suave: '#fbeee6', luz: '#f6c47a' },
 };
 
@@ -180,5 +182,18 @@ export const TIROIDES = {
 export const CASOS = {
   coleccion: { slug: 'casos-clinicos-de-farmacoterapia', nombre: 'Casos clínicos de farmacoterapia', area: 'Farmacoterapia' },
   prefijo: 'casos-clinicos-',
+};
+
+/**
+ * Exámenes de práctica (src/data/examenes/): un cuaderno por nivel, con
+ * los exámenes que Karla revisó. Los de revisión editorial (calidad y
+ * asuntos regulatorios) no entran: el volumen tendría dos revisiones.
+ */
+export const EXAMENES = {
+  coleccion: { slug: 'examenes-de-practica', nombre: 'Exámenes de práctica', area: 'Farmacología y farmacoterapia' },
+  volumenes: [
+    { slug: 'examenes-de-practica-nivel-intermedio', nivel: 'Intermedio', titulo: 'Exámenes de práctica: nivel intermedio' },
+    { slug: 'examenes-de-practica-nivel-avanzado', nivel: 'Avanzado', titulo: 'Exámenes de práctica: nivel avanzado' },
+  ],
 };
 

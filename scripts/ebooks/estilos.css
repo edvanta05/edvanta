@@ -483,3 +483,7 @@ h2.sub + p, h2.sec + p, .bloque-t + p { text-indent: 0; }
 .cc-respuestas > li::marker { content: none; }
 .cc-respuestas strong { color: var(--verde); font-weight: 700; }
 .cc-exp { color: #262626; }
+.ex-temas { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1.4mm 1.6mm; margin: 3mm 0 4mm; }
+.ex-temas .rotulo { margin-right: 1.4mm; }
+.ex-tema { font: 600 7.6pt/1 var(--sans); color: var(--m-hondo); background: var(--m-suave); padding: 1.3mm 2.2mm; border-radius: 1mm; }
+.ex-fuente { display: block; font: italic 400 7.4pt/10.4pt var(--serif); color: var(--gris); margin-top: .5mm; }

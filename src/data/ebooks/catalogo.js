@@ -638,6 +638,18 @@ export const COLECCIONES_EBOOKS = [
     ]
   },
   {
+    "slug": "examenes-de-practica",
+    "nombre": "Exámenes de práctica",
+    "area": "Farmacología y farmacoterapia",
+    "publico": "universitarios",
+    "edicion": "Exámenes de práctica",
+    "marca": "examenes",
+    "ebooks": [
+      "examenes-de-practica-nivel-intermedio",
+      "examenes-de-practica-nivel-avanzado"
+    ]
+  },
+  {
     "slug": "casos-clinicos-de-farmacoterapia",
     "nombre": "Casos clínicos de farmacoterapia",
     "area": "Farmacoterapia",
@@ -5760,6 +5772,86 @@ export const EBOOKS = [
     "revision": {
       "nombre": "Karla Hernández",
       "fecha": "2026-11-22"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "examenes-de-practica-nivel-intermedio",
+    "slug": "examenes-de-practica-nivel-intermedio",
+    "titulo": "Exámenes de práctica: nivel intermedio",
+    "subtitulo": "8 exámenes con 80 preguntas de selección múltiple y solucionario razonado, con la fuente de cada respuesta",
+    "publico": "universitarios",
+    "edicion": "Exámenes de práctica",
+    "marca": "examenes",
+    "coleccion": "examenes-de-practica",
+    "volumen": {
+      "n": 1,
+      "de": 2
+    },
+    "descripcion": "Volumen 1 de Exámenes de práctica: 8 exámenes de nivel intermedio para estudiantes de Química Farmacéutica y químicos farmacéuticos (farmacología general, hipertensión arterial, diabetes tipo 2, antibióticos y uso racional, atención farmacéutica, farmacovigilancia, insuficiencia cardíaca y asma y EPOC). 80 preguntas de selección múltiple con su solucionario razonado y la fuente de cada respuesta, 24 fuentes y 4 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/examenes-de-practica-nivel-intermedio.webp",
+    "capitulos": 8,
+    "figuras": 0,
+    "imagenes": 4,
+    "referencias": 24,
+    "preguntas": 80,
+    "paginas": 48,
+    "imprenta": {
+      "paginas": 52,
+      "blancas": 4,
+      "lomoMm": 3.1,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/examenes",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-18"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "examenes-de-practica-nivel-avanzado",
+    "slug": "examenes-de-practica-nivel-avanzado",
+    "titulo": "Exámenes de práctica: nivel avanzado",
+    "subtitulo": "13 exámenes con 130 preguntas de selección múltiple y solucionario razonado, con la fuente de cada respuesta",
+    "publico": "universitarios",
+    "edicion": "Exámenes de práctica",
+    "marca": "examenes",
+    "coleccion": "examenes-de-practica",
+    "volumen": {
+      "n": 2,
+      "de": 2
+    },
+    "descripcion": "Volumen 2 de Exámenes de práctica: 13 exámenes de nivel avanzado para estudiantes de Química Farmacéutica y químicos farmacéuticos (farmacología cardiovascular, farmacología cardiovascular, farmacología oncológica, antibacterianos, diabetes mellitus, farmacología del asma, farmacología de la hemostasia, cardiología aguda, oncología de soporte, infecciones bacterianas, diabetes y comorbilidades, asma y EPOC y trombosis y anticoagulación). 130 preguntas de selección múltiple con su solucionario razonado y la fuente de cada respuesta, 40 fuentes y 9 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/examenes-de-practica-nivel-avanzado.webp",
+    "capitulos": 13,
+    "figuras": 0,
+    "imagenes": 9,
+    "referencias": 40,
+    "preguntas": 130,
+    "paginas": 77,
+    "imprenta": {
+      "paginas": 80,
+      "blancas": 3,
+      "lomoMm": 4.5,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/examenes",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-18"
     },
     "estado": "pendiente-de-revision",
     "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
