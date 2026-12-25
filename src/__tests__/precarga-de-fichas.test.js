@@ -122,6 +122,31 @@ describe('en la página', () => {
     quitar();
   });
 
+  it('los enlaces a la vista se miran solo 3 s después de que la ruta pintó lo suyo', () => {
+    vi.useFakeTimers();
+    const observados = [];
+    vi.stubGlobal('IntersectionObserver', class {
+      observe(a) { observados.push(a.getAttribute('href')); }
+      disconnect() {}
+    });
+    try {
+      document.body.innerHTML = '<a href="/curso-de-bpm">BPM</a><a href="/cursos">Todos</a>';
+      const quitar = m.instalarPrecargaDeFichas(document);
+      // Cargada la página pero con el HTML de respaldo: todavía no.
+      vi.advanceTimersByTime(10_000);
+      expect(observados).toEqual([]);
+      m.avisarRutaLista();
+      vi.advanceTimersByTime(m.ESPERA_TRAS_PINTAR_MS - 1);
+      expect(observados).toEqual([]);
+      // Después, cuando el navegador está libre (sin requestIdleCallback, 1,5 s).
+      vi.advanceTimersByTime(1 + 1500);
+      expect(observados).toEqual(['/curso-de-bpm']);
+      quitar();
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
   it('con ahorro de datos no se escucha nada', async () => {
     const antes = Object.getOwnPropertyDescriptor(navigator, 'connection');
     Object.defineProperty(navigator, 'connection', { configurable: true, value: { saveData: true } });

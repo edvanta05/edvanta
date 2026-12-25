@@ -8,8 +8,11 @@
  *  (/api/ficha/<ref>). En un celular lento eran ~3 s hasta ver el título.
  *
  *  Aquí se adelantan:
- *  · Al ver un enlace a una ficha, cuando la página ya cargó y el
- *    navegador está libre: el código, que es el mismo para todas.
+ *  · Al ver un enlace a una ficha, cuando la página ya pintó su contenido
+ *    (App avisa con avisarRutaLista), 3 s después y con el navegador
+ *    libre: el código, que es el mismo para todas. Antes de eso competía
+ *    con la propia página: en /cursos, cuyo HTML ya trae enlaces a fichas,
+ *    retrasaba ~0,7 s los datos del catálogo en un celular lento.
  *  · Al pasar el puntero, tocar o enfocar el enlace: el código y los datos
  *    de ese curso, a la vez. FichaDeCurso los toma de aquí (tomarFicha).
  *
@@ -108,6 +111,23 @@ async function esFicha(ref) {
   }
 }
 
+// La ruta ya pintó su contenido (no el HTML de respaldo): lo avisa App.
+let rutaLista = false;
+let alEstarLista = [];
+export function avisarRutaLista() {
+  if (rutaLista) return;
+  rutaLista = true;
+  const pendientes = alEstarLista;
+  alEstarLista = [];
+  pendientes.forEach((fn) => fn());
+}
+function cuandoLaRutaEsteLista(fn) {
+  if (rutaLista) fn(); else alEstarLista.push(fn);
+}
+
+/** Lo que se pide al ver un enlace espera esto después de pintada la ruta. */
+export const ESPERA_TRAS_PINTAR_MS = 3000;
+
 function cuandoEsteLibre(fn) {
   if (typeof requestIdleCallback === 'function') requestIdleCallback(fn, { timeout: 3000 });
   else setTimeout(fn, 1500);
@@ -155,9 +175,11 @@ export function instalarPrecargaDeFichas(doc = typeof document !== 'undefined' ?
       mo.observe(doc.body || doc.documentElement, { childList: true, subtree: true });
     }
   };
-  // Después de la carga, para no competir con lo que la página necesita.
-  if (doc.readyState === 'complete') cuandoEsteLibre(empezar);
-  else (doc.defaultView || window).addEventListener('load', () => cuandoEsteLibre(empezar), { once: true });
+  // Después de la carga y de que la ruta pinte lo suyo (sus datos incluidos,
+  // con margen), para no competir con lo que la página necesita.
+  const despues = () => cuandoLaRutaEsteLista(() => setTimeout(() => cuandoEsteLibre(empezar), ESPERA_TRAS_PINTAR_MS));
+  if (doc.readyState === 'complete') despues();
+  else (doc.defaultView || window).addEventListener('load', despues, { once: true });
 
   return () => {
     for (const tipo of ['pointerover', 'touchstart', 'focusin']) doc.removeEventListener(tipo, alIntentar, opciones);
