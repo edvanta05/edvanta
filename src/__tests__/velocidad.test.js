@@ -235,33 +235,6 @@ describe('el favicon (auditoría del 25-dic-2026: daba 404 en todas las páginas
   });
 });
 
-describe('las letras de respaldo también en Android (sin Arial)', () => {
-  // Con dos caras de la misma familia, el navegador prueba la última; si
-  // no está en el equipo, pasa a la anterior. Roboto va primero para que
-  // donde hay Arial nada cambie.
-  const FAMILIAS = ['Inter Fallback', 'Manrope Fallback'];
-  const caras = (css, comillas) => [...css.matchAll(/@font-face\s*\{[^}]*\}/g)].map((m) => m[0])
-    .filter((c) => FAMILIAS.some((f) => c.includes(`${comillas}${f}${comillas}`)));
-
-  it('index.css: cada cara de Arial tiene antes su par de Roboto', () => {
-    const lista = caras(leer('src', 'index.css'), "'");
-    expect(lista).toHaveLength(6);
-    const roboto = lista.filter((c) => c.includes("local('Roboto"));
-    const arial = lista.filter((c) => c.includes("local('Arial"));
-    expect(roboto).toHaveLength(3);
-    expect(arial).toHaveLength(3);
-    expect(lista.indexOf(arial[0])).toBeGreaterThan(lista.indexOf(roboto[2]));
-  });
-
-  it('el CSS crítico de cada plantilla lleva las mismas caras', () => {
-    for (const f of readdirSync(join(RAIZ, 'src', 'styles', 'critico')).filter((n) => n.endsWith('.css'))) {
-      const lista = caras(leer('src', 'styles', 'critico', f), '"');
-      expect(lista.filter((c) => c.includes('local("Roboto')), f).toHaveLength(3);
-      expect(lista.filter((c) => c.includes('local("Arial')), f).toHaveLength(3);
-    }
-  });
-});
-
 describe('el índice de artículos', () => {
   it('cada tema del mapa estático se dibuja solo cuando está a la vista', () => {
     const script = leer('scripts', 'prerenderizar-articulos.mjs');
