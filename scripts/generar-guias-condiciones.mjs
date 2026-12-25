@@ -100,7 +100,7 @@ function markdown(g) {
     const com = comunidadDeSlug(c);
     return `- **[Comunidad de ${/^[A-ZÁÉÍÓÚÑ]{2}/.test(com.nombre) ? com.nombre : com.nombre.toLowerCase()}](${com.ruta}).** ${motivo}`;
   });
-  const onco = g.tipo === 'cancer' ? '\n- **[Tu Ruta Oncológica](/contigo/oncologica/interes).** Deja tu interés y te avisamos cuando abra la ruta de acompañamiento para pacientes en tratamiento oncológico y sus familias.' : '';
+  const onco = g.tipo === 'cancer' ? '\n- **[Tu Ruta Oncológica](/contigo/cancer).** Deja tu interés y te avisamos cuando abra la ruta de acompañamiento para pacientes en tratamiento oncológico y sus familias.' : '';
   md.push(`## Acompañamiento de Edvanta Contigo\n\nNo tienes que entender todo esto en soledad.\n\n- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.${onco}\n${comunidades.join('\n')}${comunidades.length ? '\n' : ''}\nEdvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.`);
 
   const [cursoUrl, cursoNombre, cursoTema] = CURSO[g.curso];

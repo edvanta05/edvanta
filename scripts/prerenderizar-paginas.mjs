@@ -601,9 +601,9 @@ escribir('contigo/planes.html', htmlPlanesContigo);
 
 // Páginas de utilidad y rutas en preparación: noindex y sin sitemap.
 for (const r of CONTIGO_RUTAS.filter((x) => x.estado !== 'disponible')) {
-  const ruta = `/contigo/${r.slug}/interes`;
+  const ruta = `/contigo/${r.slug}`;
   escribir(`${ruta.slice(1)}.html`, pagina({
-    titulo: `${r.nombre}: ruta en preparación | Edvanta Contigo`,
+    titulo: `${r.condicion}: ruta en preparación | Edvanta Contigo`,
     descripcion: r.texto,
     canonical: `${SITIO}${ruta}`,
     robots: 'noindex,follow',

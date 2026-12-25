@@ -211,23 +211,43 @@
       "status": 301
     },
     "/contigo/ruta-diabetes/interes": {
-      "to": "/contigo/diabetes/interes",
+      "to": "/contigo/diabetes",
+      "status": 301
+    },
+    "/contigo/diabetes/interes": {
+      "to": "/contigo/diabetes",
       "status": 301
     },
     "/contigo/ruta-renal/interes": {
-      "to": "/contigo/renal/interes",
+      "to": "/contigo/enfermedad-renal-cronica",
+      "status": 301
+    },
+    "/contigo/renal/interes": {
+      "to": "/contigo/enfermedad-renal-cronica",
       "status": 301
     },
     "/contigo/ruta-cardiovascular/interes": {
-      "to": "/contigo/cardiovascular/interes",
+      "to": "/contigo/enfermedades-cardiovasculares",
+      "status": 301
+    },
+    "/contigo/cardiovascular/interes": {
+      "to": "/contigo/enfermedades-cardiovasculares",
       "status": 301
     },
     "/contigo/ruta-respiratoria/interes": {
-      "to": "/contigo/respiratoria/interes",
+      "to": "/contigo/asma-y-epoc",
+      "status": 301
+    },
+    "/contigo/respiratoria/interes": {
+      "to": "/contigo/asma-y-epoc",
       "status": 301
     },
     "/contigo/ruta-oncologica/interes": {
-      "to": "/contigo/oncologica/interes",
+      "to": "/contigo/cancer",
+      "status": 301
+    },
+    "/contigo/oncologica/interes": {
+      "to": "/contigo/cancer",
       "status": 301
     },
     "/guias/jugos-funcionales": {

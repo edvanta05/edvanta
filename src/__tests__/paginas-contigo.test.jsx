@@ -29,7 +29,7 @@ const PAGINAS = [
   ['/contigo/alto-costo', '/contigo/alto-costo', ContigoAltoCosto, 'Si tu tratamiento es de alto costo, no tienes que entenderlo solo'],
   ['/contigo/alto-costo/mis-datos', '/contigo/alto-costo/mis-datos', ContigoAltoCostoDatos, 'Mis datos y autorizaciones'],
   ['/contigo/tiroides/guias', '/contigo/tiroides/guias', ContigoGuias, 'Recursos para leer en casa y llevar a la consulta'],
-  ['/contigo/diabetes/interes', '/contigo/:ruta/interes', ContigoInteres, 'Diabetes: una ruta en preparación'],
+  ['/contigo/diabetes', '/contigo/:ruta', ContigoInteres, 'Diabetes: una ruta en preparación'],
   ['/contigo/profesionales', '/contigo/profesionales', ContigoProfesionales, 'Acompañamiento con profesionales verificados'],
   ['/contigo/profesionales/alguien', '/contigo/profesionales/:slug', ContigoPerfil, 'Este perfil todavía no está publicado'],
   ['/contigo/servicios/consulta-farmaceutica/reservar', '/contigo/servicios/:slug/reservar', ContigoReservar, 'Consulta farmacéutica individual'],
@@ -89,7 +89,7 @@ describe('/contigo/rutas', () => {
   it('las cinco rutas en preparación llevan a su lista de interés y la abierta a tiroides', () => {
     const main = abrir('/contigo/rutas', '/contigo/rutas', ContigoRutas);
     const futuras = main.querySelector('#en-preparacion');
-    for (const r of CONTIGO_RUTAS_FUTURAS) expect(enlaces(futuras)).toContain(`/contigo/${r.slug}/interes`);
+    for (const r of CONTIGO_RUTAS_FUTURAS) expect(enlaces(futuras)).toContain(`/contigo/${r.slug}`);
     expect(enlaces(futuras)).not.toContain('/contigo/rutas');
     expect(enlaces(main)).toEqual(expect.arrayContaining(['/contigo/tiroides', '/contigo/alto-costo', '/contigo']));
     expect(main.textContent).toMatch(/no es una consulta médica/);
@@ -150,8 +150,8 @@ describe('/contigo/alto-costo/mis-datos', () => {
 });
 
 describe('formularios de interés y postulación', () => {
-  it('/contigo/:ruta/interes conserva el formulario de novedades fuera de .pg', () => {
-    const main = abrir('/contigo/diabetes/interes', '/contigo/:ruta/interes', ContigoInteres);
+  it('/contigo/:ruta conserva el formulario de novedades fuera de .pg', () => {
+    const main = abrir('/contigo/diabetes', '/contigo/:ruta', ContigoInteres);
     const novedades = main.querySelector('#novedades');
     expect(novedades.querySelector('form')).toBeTruthy();
     expect(novedades.querySelector('form').closest('.pg')).toBeNull();

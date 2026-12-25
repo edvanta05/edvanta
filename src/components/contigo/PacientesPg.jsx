@@ -279,7 +279,7 @@ const NOMBRE_ACCION = 'Avísame cuando abra';
 
 /**
  * Las rutas por condición. La abierta va destacada; las demás llevan a
- * su lista de interés, que ya existe en /contigo/:ruta/interes.
+ * su lista de interés, que ya existe en /contigo/:ruta.
  */
 export function RutasPorCondicion({ id, titulo, texto, conAbierta = true, enlace = true }) {
   const abierta = CONTIGO_RUTAS.find((r) => r.estado === 'disponible');
@@ -308,7 +308,7 @@ export function RutasPorCondicion({ id, titulo, texto, conAbierta = true, enlace
           {futuras.map((r) => (
             <li key={r.slug}>
               <Link to={r.to}>
-                <img src={`${IMG}/ruta-${r.slug}.webp`} width="255" height="255" loading="lazy" decoding="async" alt="" />
+                <img src={`${IMG}/ruta-${r.id}.webp`} width="255" height="255" loading="lazy" decoding="async" alt="" />
                 <h3>{r.nombre}</h3>
                 <small>En preparación</small>
                 <span className="ul">{NOMBRE_ACCION}</span>

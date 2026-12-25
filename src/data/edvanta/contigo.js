@@ -24,13 +24,28 @@ const NOMBRE = {
   'ruta-oncologica': 'Apoyo oncológico',
 };
 
+/**
+ * La dirección lleva el nombre con que se busca la condición:
+ * /contigo/{condicion}. Si cambia una, agrega su 301 en nginx.conf y
+ * amplify.jsonc.
+ */
 const SLUG = {
   tiroides: 'tiroides',
   'ruta-diabetes': 'diabetes',
-  'ruta-renal': 'renal',
-  'ruta-cardiovascular': 'cardiovascular',
-  'ruta-respiratoria': 'respiratoria',
-  'ruta-oncologica': 'oncologica',
+  'ruta-renal': 'enfermedad-renal-cronica',
+  'ruta-cardiovascular': 'enfermedades-cardiovasculares',
+  'ruta-respiratoria': 'asma-y-epoc',
+  'ruta-oncologica': 'cancer',
+};
+
+/** El nombre de la condición para el título de la página en buscadores. */
+const CONDICION = {
+  tiroides: 'Salud tiroidea',
+  'ruta-diabetes': 'Diabetes',
+  'ruta-renal': 'Enfermedad renal crónica',
+  'ruta-cardiovascular': 'Enfermedades cardiovasculares',
+  'ruta-respiratoria': 'Asma y EPOC',
+  'ruta-oncologica': 'Cáncer',
 };
 
 const DESCRIPCION = {
@@ -79,12 +94,16 @@ export const CONTIGO_RUTAS = RUTAS_BASE.map((r) => {
   const slug = SLUG[r.slug] || r.slug;
   return {
     ...r,
+    // Identificador estable: con él se guardan las solicitudes de interés
+    // y se reconocen las direcciones antiguas (/contigo/{id}/interes).
+    id: r.slug.replace(/^ruta-/, ''),
     slug,
+    condicion: CONDICION[r.slug] || r.nombre,
     nombre: NOMBRE[r.slug] || r.nombre,
     texto: DESCRIPCION[r.slug] || r.texto,
     imagen: r.imagen,
     estado: r.estado,
-    to: r.estado === 'disponible' ? '/contigo/tiroides' : `/contigo/${slug}/interes`,
+    to: `/contigo/${slug}`,
     interes: r.estado !== 'disponible',
   };
 });
@@ -92,6 +111,11 @@ export const CONTIGO_RUTAS = RUTAS_BASE.map((r) => {
 export const CONTIGO_RUTAS_DISPONIBLES = CONTIGO_RUTAS.filter((r) => r.estado === 'disponible');
 export const CONTIGO_RUTAS_FUTURAS = CONTIGO_RUTAS.filter((r) => r.estado !== 'disponible');
 export const rutaContigoPorSlug = (slug) => CONTIGO_RUTAS.find((r) => r.slug === slug) || null;
+/** La ruta de una dirección antigua: /contigo/renal/interes o /contigo/ruta-renal/interes. */
+export const rutaContigoAntigua = (valor = '') => {
+  const id = valor.replace(/^ruta-/, '');
+  return CONTIGO_RUTAS.find((r) => r.id === id || r.slug === id) || null;
+};
 
 export const CONTIGO_NECESIDADES = [
   {

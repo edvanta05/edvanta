@@ -1,5 +1,5 @@
 /**
- * ContigoInteres.jsx — /contigo/:ruta/interes
+ * ContigoInteres.jsx — /contigo/:ruta (antes /contigo/:ruta/interes)
  *
  * Lista de interés de una ruta todavía no abierta. No simula
  * herramientas, agenda, profesionales ni precios: recoge el permiso
@@ -7,7 +7,7 @@
  */
 
 import { useEffect } from 'react';
-import { Navigate, useParams } from 'react-router-dom';
+import { Navigate, useLocation, useParams } from 'react-router-dom';
 import { Bell, Clock, HeartPulse, Info, ShieldCheck } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
@@ -15,9 +15,17 @@ import {
   Boton, HeroTexto, Migas, Nota, Pg, SeccionFormulario,
 } from '../../components/contigo/PacientesPg';
 import FormularioSolicitud from '../../components/formularios/FormularioSolicitud';
-import { rutaContigoPorSlug } from '../../data/edvanta/contigo';
+import { rutaContigoAntigua, rutaContigoPorSlug } from '../../data/edvanta/contigo';
 import { updatePageSeo } from '../../utils/seo';
 import NotFound from '../NotFound';
+
+/** Direcciones antiguas dentro de la app; desde fuera responde la 301 del servidor. */
+export function ContigoInteresAntiguo() {
+  const { ruta: valor } = useParams();
+  const { search } = useLocation();
+  const ruta = rutaContigoAntigua(valor);
+  return ruta ? <Navigate to={`${ruta.to}${search}`} replace /> : <NotFound />;
+}
 
 export default function ContigoInteres() {
   const { ruta: slug } = useParams();
@@ -26,9 +34,9 @@ export default function ContigoInteres() {
   useEffect(() => {
     if (!ruta || ruta.estado === 'disponible') return;
     updatePageSeo({
-      title: `${ruta.nombre} | Ruta en preparación | Edvanta Contigo`,
+      title: `${ruta.condicion}: ruta en preparación | Edvanta Contigo`,
       description: `Conoce la propuesta de la ruta ${ruta.nombre} y deja tu interés. Todavía no tiene fecha, herramientas ni servicios habilitados.`,
-      canonical: `https://edvanta.co/contigo/${ruta.slug}/interes`,
+      canonical: `https://edvanta.co/contigo/${ruta.slug}`,
       robots: 'noindex,follow',
     });
   }, [ruta]);
@@ -77,7 +85,7 @@ export default function ContigoInteres() {
           <FormularioSolicitud
             key={ruta.slug}
             tipo="interes"
-            referencia={ruta.slug}
+            referencia={ruta.id}
             roles={['paciente', 'cuidador', 'otro']}
             pacientes
             boton="Quiero recibir novedades"

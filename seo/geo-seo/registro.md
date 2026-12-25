@@ -63,6 +63,7 @@ Lo usa el workflow `/edvanta-geo-seo`. Cada cambio se anota con su fecha, el hal
 | 2026-12-24 | 8 H1 de cursos externos repetían «curso» y 5 direcciones mal escritas | `b42e4f3`, `0f3be64` | 8 fichas, 5 direcciones con su redirección | Pruebas de la migración 273 y de `nombreDeCurso` |
 | 2026-12-24 | La portada que promete «curar» era cabecera de 11 artículos de salud | `7789671` | 11 artículos | En el build: 0 páginas con `port-nutricional.jpg` |
 | 2026-12-24 | P3: 102 medicamentos con artículo para pacientes y monografía. Se conservan las dos y se marca el público de cada una | `8dcd3fc` | 204 páginas | En el build: «Para pacientes: …» arriba de la monografía y `audience` en el JSON-LD de las dos |
+| 2026-12-25 | Rutas de Contigo sin palabra clave en la dirección (`/contigo/renal/interes`): ahora `/contigo/{condicion}` | rama `claude/peaceful-knuth-ex03r5` | 5 páginas (siguen en `noindex`), 61 artículos enlazan a `/contigo/cancer` | 10 redirecciones 301 de un salto en nginx y Amplify, con prueba automática. Volúmenes sin medir: Semrush sin unidades |
 
 ### Pendiente tras el 11-dic
 

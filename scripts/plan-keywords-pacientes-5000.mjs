@@ -198,7 +198,7 @@ const PROGRAMA = {
   cta: 'Conocer Contigo Alto Costo y saber cuándo abre el registro',
   nota: 'Página construida en la rama; se despliega y abre solo tras la lista de apertura de docs/pacientes/README.md',
 };
-const RUTA_ONCO = { url: `${SITIO}/contigo/ruta-oncologica/interes`, cta: 'Dejar mi interés en Tu Ruta Oncológica' };
+const RUTA_ONCO = { url: `${SITIO}/contigo/cancer`, cta: 'Dejar mi interés en Tu Ruta Oncológica' };
 const CONTIGO = { url: `${SITIO}/contigo`, cta: 'Conocer Edvanta Contigo' };
 
 /* ------------------------------------------------------------------ */

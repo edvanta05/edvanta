@@ -190,7 +190,7 @@ Frontend:
 - `/fst-app/*` (app HealthTech: dashboard, NutriFST, levotiroxina, alimentos, escáner, menús, cocina, lista, suplementos, síntomas, yodo, consulta, progreso, perfil)
 - `/contigo` (Edvanta Contigo home)
 - `/contigo/rutas`, `/contigo/tiroides`, `/contigo/tiroides/guias`
-- `/contigo/:ruta/interes` (interest list for the five future routes)
+- `/contigo/diabetes`, `/contigo/enfermedad-renal-cronica`, `/contigo/enfermedades-cardiovasculares`, `/contigo/asma-y-epoc`, `/contigo/cancer` (interest lists for the five future routes, `noindex`; the old `/contigo/:ruta/interes` URLs return 301)
 - `/contigo/planes`, `/contigo/profesionales`, `/contigo/profesionales/:slug`
 - `/contigo/servicios/:slug/reservar` (placeholder; no active bookings)
 - `/contigo/red-profesional`, `/contigo/red-profesional/postulacion`
