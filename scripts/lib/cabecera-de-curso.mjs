@@ -111,11 +111,14 @@ export function carasDeFuentes(css) {
  * Las mismas fuentes, aplicadas cuando la ficha de React está en pantalla
  * (su barra de secciones, .u-b, no está en el HTML), tras su primer
  * pintado. Los archivos se bajan antes, con prioridad baja, en cuanto
- * llega el código de la aplicación (index-*.js) o con el evento load, lo
- * que pase primero: desde ahí la red queda casi quieta mientras se piden,
- * uno tras otro, los trozos de la ficha. Bajarlas justo después del
- * primer pintado retrasaba ~260 ms la aplicación y ~170 ms la ficha en un
- * celular lento (25-dic-2026). Ver el punto 4 arriba.
+ * llega el código de la aplicación (index-*.js), que el guion de carga
+ * pide ya pintada la página: desde ahí la red queda casi quieta mientras
+ * se piden, uno tras otro, los trozos de la ficha. Bajarlas justo después
+ * del primer pintado retrasaba ~260 ms la aplicación y ~170 ms la ficha en
+ * un celular lento (25-dic-2026). El evento load solo vale sin Resource
+ * Timing: en una carga rápida llega antes del primer pintado, y Lighthouse
+ * contaba las fuentes en el camino del LCP (1,0 → 1,4 s simulado). Ver el
+ * punto 4 arriba.
  */
 export function fuentesDespuesDeLaFicha(css) {
   const caras = carasDeFuentes(css);
@@ -127,7 +130,7 @@ export function fuentesDespuesDeLaFicha(css) {
     + 'return Promise.all(a.map(function(x){return x.load()})).then(function(){a.forEach(function(x){D.add(x)})})}).catch(e)}'
     + 'if(k&&F&&D&&window.fetch){var P=window.PerformanceObserver,R=/\\/assets\\/index-[^\\/]*\\.js(\\?|$)/,t=function(){setTimeout(g,0)};'
     + 'if(P&&P.supportedEntryTypes&&P.supportedEntryTypes.indexOf("resource")>-1)new P(function(l,q){if(l.getEntries().some(function(x){return R.test(x.name)})){q.disconnect();t()}}).observe({type:"resource",buffered:true});'
-    + 'addEventListener("load",t)}'
+    + 'else addEventListener("load",t)}'
     + 'if(window.MutationObserver){o=new MutationObserver(function(){if(document.querySelector("main.pg.cu .u-b")){o.disconnect();requestAnimationFrame(function(){setTimeout(f,0)})}});'
     + 'o.observe(document.documentElement,{childList:true,subtree:true})}'
     + 'setTimeout(f,8000)})()</script>'

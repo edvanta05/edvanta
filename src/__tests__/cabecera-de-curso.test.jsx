@@ -356,12 +356,12 @@ describe('las fuentes se bajan temprano y se aplican juntas', () => {
     expect(carasDeFuentes('')).toBeNull();
   });
 
-  it('se piden con prioridad baja después de la carga, no antes; se aplican las dos juntas al pintar la ficha', async () => {
+  it('sin Resource Timing se piden con el evento load, con prioridad baja; se aplican las dos juntas al pintar la ficha', async () => {
+    vi.stubGlobal('PerformanceObserver', undefined);
     // eslint-disable-next-line no-new-func
     new Function(guion)();
     vi.advanceTimersByTime(100);
     expect(fetch).not.toHaveBeenCalled();
-    // jsdom no tiene Paint Timing: vale el evento load.
     window.dispatchEvent(new Event('load'));
     vi.advanceTimersByTime(1);
     expect(fetch.mock.calls).toEqual([['/fuentes/inter-es.woff2', { priority: 'low' }], ['/fuentes/manrope-es.woff2', { priority: 'low' }]]);
@@ -397,14 +397,23 @@ describe('las fuentes se bajan temprano y se aplican juntas', () => {
     llega('https://edvanta.co/assets/index-D6grzImV.js');
     vi.advanceTimersByTime(1);
     expect(fetch).toHaveBeenCalledTimes(2);
-    // El evento load ya no las vuelve a pedir.
+  });
+
+  it('con Resource Timing, el evento load no las pide: en una carga rápida llega antes del primer pintado', () => {
+    vi.stubGlobal('PerformanceObserver', Object.assign(class {
+      observe() {}
+      disconnect() {}
+    }, { supportedEntryTypes: ['paint', 'resource'] }));
+    // eslint-disable-next-line no-new-func
+    new Function(guion)();
     window.dispatchEvent(new Event('load'));
     vi.advanceTimersByTime(1);
-    expect(fetch).toHaveBeenCalledTimes(2);
+    expect(fetch).not.toHaveBeenCalled();
   });
 
   it('si la descarga falla, se aplican como hoja (como antes)', async () => {
     fetch.mockImplementation(() => Promise.resolve({ ok: false, status: 404 }));
+    vi.stubGlobal('PerformanceObserver', undefined);
     // eslint-disable-next-line no-new-func
     new Function(guion)();
     window.dispatchEvent(new Event('load'));
