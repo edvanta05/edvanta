@@ -27,4 +27,4 @@ Para las empresas con operación internacional, la guía de la FDA es una refere
 ## Contenido relacionado
 
 - [Farmacovigilancia industrial en Colombia: la Resolución INVIMA 2024015321](/articulos/farmacovigilancia-industrial-resolucion-invima-2024015321)
-- [Curso práctico de farmacovigilancia: ICSR](/curso-de-certificate-course-in-pharmacovigilance-practical-icsr)
+- [Curso práctico de farmacovigilancia: ICSR](/curso-de-pharmacovigilance-practical-icsr)

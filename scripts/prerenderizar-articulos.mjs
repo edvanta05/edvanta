@@ -61,6 +61,11 @@ const { guiaParaArticulo } = await importar('src/data/guiaParaArticulo.js');
 
 const plantilla = readFileSync(path.join(dist, 'index.html'), 'utf8');
 const SALUD = ['fst', 'contigo', 'atenfarma'];
+// Marcas escritas para pacientes y cuidadores (AtenFarma es para profesionales).
+// El vademécum declara «Profesionales de la salud»: así se distinguen el
+// artículo «para qué sirve» y la monografía del mismo medicamento.
+const PARA_PACIENTES = ['fst', 'contigo'];
+const AUDIENCIA_PACIENTES = { '@type': 'MedicalAudience', audienceType: 'Pacientes y cuidadores' };
 
 const esc = (t) => String(t ?? '')
   .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -164,6 +169,7 @@ for (const art of articulos) {
       inLanguage: 'es-CO',
       author: entidadAutor(art),
       ...(entidadRevisor(art) ? { reviewedBy: entidadRevisor(art) } : {}),
+      ...(PARA_PACIENTES.includes(art.marca) ? { audience: AUDIENCIA_PACIENTES } : {}),
       ...(tieneRevisionClinica(art) && SALUD.includes(art.marca) ? { lastReviewed: art.reviewedAt || art.reviewed_at || art.fechaRevision } : {}),
       datePublished: art.date,
       dateModified: art.updated || art.date,

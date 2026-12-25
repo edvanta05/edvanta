@@ -21,7 +21,7 @@ Claude Code es la herramienta de programación con inteligencia artificial de An
 | [Master Claude Code](/curso-de-master-claude-code) | Inglés | Recorrido completo | [Ver en Udemy](https://trk.udemy.com/yZLQ3B) |
 | [Claude Code: Generative AI-Assisted Development](/curso-de-claude-code-generative-ai-assisted-development) | Inglés | Desarrollo asistido por IA | [Ver en Udemy](https://trk.udemy.com/m4bV3y) |
 | [Claude Code for Agentic AI: Build AI Agents 10x Faster](/curso-de-claude-code-for-agentic-ai-build-ai-agents-10x-faster) | Inglés | Construir agentes | [Ver en Udemy](https://trk.udemy.com/KB93Lv) |
-| [AI Coding Mastery 2026: Claude Code and Multi-Model Stack](/curso-de-ai-coding-mastery-2026-claude-code-and-multi-model-stack) | Inglés | Claude Code junto con otros modelos | [Ver en Udemy](https://trk.udemy.com/YVo3GK) |
+| [AI Coding Mastery 2026: Claude Code and Multi-Model Stack](/curso-de-ai-coding-mastery-claude-code-multi-model-stack) | Inglés | Claude Code junto con otros modelos | [Ver en Udemy](https://trk.udemy.com/YVo3GK) |
 | [Claude API](/curso-de-claude-api) | Inglés | Integrar Claude en tus aplicaciones | [Ver en Udemy](https://trk.udemy.com/QYe3r9) |
 
 Los cursos de Udemy son de pago y la plataforma tiene descuentos frecuentes. Antes de comprar, revisa en cada uno la fecha de la última actualización: las herramientas de IA cambian rápido y un curso de hace un año puede mostrar funciones distintas a las actuales.

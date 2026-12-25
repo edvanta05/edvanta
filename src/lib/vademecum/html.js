@@ -265,12 +265,25 @@ export function htmlDeFichaInteractiva(datos) {
   return `<section id="ficha-interactiva"><h2>La ficha en uso</h2>${p.join('')}</section>`;
 }
 
+/**
+ * El artículo para pacientes del mismo medicamento («<x>-para-que-sirve»), si
+ * la monografía lo enlaza. Las dos páginas responden a búsquedas distintas
+ * (profesional y paciente): se señalan arriba la una a la otra para que
+ * Google y la persona sepan cuál es cuál (24-dic-2026).
+ */
+export function articuloParaPacientes(pagina) {
+  const ruta = `/articulos/${pagina?.slug}-para-que-sirve`;
+  const enlace = (pagina?.enlaces || []).find(([, u]) => u === ruta);
+  return enlace ? { titulo: enlace[0], url: ruta } : null;
+}
+
 export function htmlDePagina(pagina, { hijos = [], enlaces = [], clases = null, casosHtml = '', interactiva = null } = {}) {
   const partes = [];
   const secciones = partesDe(pagina).flatMap((x) => x.secciones);
   for (const parrafo of parrafosDeResumen(pagina.resumen)) partes.push(`<p>${conCitas(parrafo)}</p>`);
   if (pagina.actualizado) {
-    partes.push(`<p>Información para profesionales de la salud · Actualizado el <time datetime="${esc(pagina.actualizado)}">${esc(fechaLarga(pagina.actualizado))}</time></p>`);
+    const pacientes = articuloParaPacientes(pagina);
+    partes.push(`<p>Información para profesionales de la salud · Actualizado el <time datetime="${esc(pagina.actualizado)}">${esc(fechaLarga(pagina.actualizado))}</time>${pacientes ? ` · Para pacientes: <a href="${esc(pacientes.url)}">${esc(pacientes.titulo)}</a>` : ''}</p>`);
   }
   if (pagina.datosClave?.length) {
     partes.push(`<table><tbody>${pagina.datosClave.map(([k, v]) => `<tr><th>${conCitas(k)}</th><td>${conCitas(v)}</td></tr>`).join('')}</tbody></table>`);

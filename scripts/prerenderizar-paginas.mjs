@@ -757,6 +757,7 @@ for (const r of RUTAS_FIJAS) {
       inLanguage: r.idioma || 'es-CO',
       isPartOf: { '@type': 'WebSite', name: 'Edvanta', url: SITIO },
       publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+      ...(r.audience ? { audience: r.audience } : {}),
       ...(r.mainEntity ? { mainEntity: r.mainEntity } : {}),
       ...(r.reviewedBy ? { reviewedBy: r.reviewedBy } : {}),
       ...(r.relatedLink?.length ? { relatedLink: r.relatedLink } : {}),

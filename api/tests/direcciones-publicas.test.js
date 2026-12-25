@@ -55,6 +55,12 @@ describe('slugs de curso · reglas', () => {
     expect(nombreDeCurso('Gestión de calidad')).toBe('Curso de Gestión de calidad');
     expect(nombreDeCurso('Curso de Farmacología Renal')).toBe('Curso de Farmacología Renal');
     expect(nombreDeCurso('Certificado Profesional de Google Data Analytics')).toBe('Certificado Profesional de Google Data Analytics');
+    // Los cursos en inglés que ya dicen lo que son no repiten «curso».
+    expect(nombreDeCurso('Certificate Course in Pharmacovigilance')).toBe('Certificate Course in Pharmacovigilance');
+    expect(nombreDeCurso('Basic Course in Drug Regulatory Affairs')).toBe('Basic Course in Drug Regulatory Affairs');
+    expect(nombreDeCurso('Claude Code Bootcamp')).toBe('Claude Code Bootcamp');
+    expect(nombreDeCurso('Antibiotic Stewardship')).toBe('Curso de Antibiotic Stewardship');
+    expect(nombreDeCurso('Escuela de salud')).toBe('Curso de fundamentos de salud de Edutin');
   });
 });
 

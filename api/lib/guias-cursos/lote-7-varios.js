@@ -439,7 +439,7 @@ export const GUIAS_LOTE_7 = {
       'Redactar un informe técnico con vocabulario preciso.',
     ],
     paraQuien: ['Profesionales con nivel intermedio', 'Personas que preparan un examen internacional de inglés'],
-    complementa: [INGLES, ['Curso gratis: Oratoria', '/curso-de-oratoria'], ['Curso: Basic Course in Drug Regulatory Affairs (Udemy)', '/curso-de-basic-course-in-drug-regulatory-affairs']],
+    complementa: [INGLES, ['Curso gratis: Oratoria', '/curso-de-oratoria'], ['Curso: Basic Course in Drug Regulatory Affairs (Udemy)', '/curso-de-drug-regulatory-affairs-basico']],
     preguntas: [
       ['¿Qué diferencia hay entre B1 y B2?', 'Con B2 se puede discutir temas complejos y técnicos con fluidez; con B1, temas conocidos y sencillos.'],
       ['¿Sirve para un examen internacional?', 'Ayuda a prepararse; cada examen tiene su propio formato y conviene practicarlo.'],

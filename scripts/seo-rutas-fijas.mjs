@@ -600,6 +600,9 @@ for (const p of [...GRUPOS_VADEMECUM, ...MONOGRAFIAS]) {
   add(`/vademecum/${p.slug}`, tituloDeVademecum(p), p.seo.descripcion, {
     tipo: 'MedicalWebPage',
     seccion: 'Vademécum',
+    // Igual que VademecumPagina.jsx: la monografía es para profesionales; el
+    // artículo «para qué sirve» del mismo medicamento, para pacientes.
+    audience: { '@type': 'MedicalAudience', audienceType: 'Profesionales de la salud' },
     h1: p.titulo,
     // El cuerpo ya abre con el resumen de la monografía, que es la
     // respuesta citable; repetir aquí la descripción para buscadores

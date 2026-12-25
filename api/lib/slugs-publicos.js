@@ -69,9 +69,19 @@ const CURSO_AL_INICIO = /^\s*curso(\s+(pr[aá]ctico|completo|online|virtual|inte
 export function nombreDeCurso(titulo) {
   const t = String(titulo ?? '').trim();
   if (!t) return '';
+  if (NOMBRES_ELEGIDOS[t]) return NOMBRES_ELEGIDOS[t];
   if (/^(curso|certificado|especializaci[oó]n|diplomado|programa|m[aá]ster|maestr[ií]a|taller|seminario)\b/i.test(t)) return t;
+  // Cursos externos en inglés que ya dicen lo que son: «Curso de Certificate
+  // Course in…» o «Curso de Claude Code Bootcamp» repetían la palabra (24-dic-2026).
+  if (/\b(course|certificate|certification|bootcamp|masterclass)\b/i.test(t)) return t;
   return `Curso de ${t}`;
 }
+
+/** Títulos de catálogo que no dicen de qué trata el curso. */
+const NOMBRES_ELEGIDOS = {
+  // Programa de Edutin: su ficha es de fundamentos de salud.
+  'Escuela de salud': 'Curso de fundamentos de salud de Edutin',
+};
 
 /**
  * Slugs elegidos a mano para títulos que, convertidos tal cual, quedan
