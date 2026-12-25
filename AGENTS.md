@@ -303,7 +303,7 @@ Backend:
 ## Saludos y WhatsApp en el aula
 
 - Los subtítulos de las páginas del aula saludan por el nombre y hablan en primera persona (Karla). No se describen a sí mismas («todo en un solo lugar»).
-- `src/aula/components/AyudaWhatsApp.jsx`: `AyudaDeKarla` (foto y botón), `AyudaFlotante` (todas las páginas de un curso, y el aula en el celular), `BotonAyuda` y `mensajeDeAyuda`. El mensaje ya lleva el nombre, el curso y la página; nunca datos sensibles.
+- `src/aula/components/AyudaWhatsApp.jsx`: `AyudaDeKarla` (avatar ilustrado y botón; Karla pidió no usar su foto aquí), `AyudaFlotante` (todas las páginas de un curso, y el aula en el celular), `BotonAyuda` y `mensajeDeAyuda`. El mensaje ya lleva el nombre, el curso y la página; nunca datos sensibles.
 - En entregas se pide con `saludo` o `ayuda={{ titulo, texto }}` en `MarcoDeEntregas`.
 - La respuesta en 48 horas hábiles es del certificado: solo se promete a quien ya pagó (`RecordatorioCertificado`).
 - Cada clic envía `whatsapp_click` con `origen` (`aula-*`, `ficha-*`) y `ruta`.

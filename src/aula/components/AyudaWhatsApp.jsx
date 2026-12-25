@@ -1,7 +1,7 @@
 /**
  * Hablar con Karla por WhatsApp desde el aula.
  *
- *   AyudaDeKarla     la invitación con su foto y el botón verde.
+ *   AyudaDeKarla     la invitación con un avatar ilustrado y el botón verde.
  *   AyudaFlotante    el botón redondo, siempre a mano en cada curso.
  *   mensajeDeAyuda   el mensaje ya escrito: quién es, qué curso y en qué
  *                    parte va, para que Karla responda sin preguntar.
@@ -46,7 +46,7 @@ export function AyudaDeKarla({ curso, lugar, origen, titulo = '¿Tienes una duda
   if (useEsAdmin()) return null;
   return (
     <div className={`ayk${suelta ? ' su' : ''}`}>
-      <img src="/img/karla-avatar.webp" width="64" height="64" alt="Karla Hernández, química farmacéutica" loading="lazy" />
+      <img src="/img/avatar-asesora.svg" width="64" height="64" alt="" loading="lazy" />
       <p><b>{titulo}</b>{children}</p>
       <BotonAyuda curso={curso} lugar={lugar} origen={origen} />
     </div>
