@@ -1,0 +1,373 @@
+{
+  "ok": true,
+  "data": {
+    "id": "edvanta-11",
+    "variante": "edvanta",
+    "dondeSeEstudia": "edvanta",
+    "proveedor": {
+      "clave": "edvanta",
+      "nombre": "Edvanta",
+      "imparte": "Edvanta"
+    },
+    "url": "/curso-de-buenas-practicas-de-manufactura-bpm",
+    "titulo": "Curso de Buenas Prácticas de Manufactura — BPM",
+    "resumen": "Curso práctico sobre las Buenas Prácticas de Manufactura de medicamentos en Colombia: desde su historia y el marco OMS/PIC/S hasta la Resolución 1160 de 2016, las normas especiales y la certificación del INVIMA. Cubre personal, instalaciones, equipos, sistemas de apoyo crítico, producción, productos estériles, materiales, contratos y autoinspección.",
+    "descripcionHtml": "<p>Curso práctico sobre las Buenas Prácticas de Manufactura de medicamentos en Colombia: desde su historia y el marco OMS/PIC/S hasta la Resolución 1160 de 2016, las normas especiales y la certificación del INVIMA. Cubre personal, instalaciones, equipos, sistemas de apoyo crítico, producción, productos estériles, materiales, contratos y autoinspección.</p><h3>Objetivo general</h3><p>Que el Químico Farmacéutico interprete y aplique los requisitos de BPM vigentes en Colombia en las operaciones de fabricación de medicamentos y prepare a su organización para obtener y mantener la certificación BPM del INVIMA.</p><h3>A quién va dirigido</h3><p>Químicos Farmacéuticos, estudiantes de últimos semestres de Química Farmacéutica, y profesionales de producción, aseguramiento de calidad y asuntos regulatorios de laboratorios fabricantes en Colombia.</p><h3>Contexto normativo</h3><p>Colombia — normativa INVIMA / MinSalud</p>",
+    "objetivo": "Que el Químico Farmacéutico interprete y aplique los requisitos de BPM vigentes en Colombia en las operaciones de fabricación de medicamentos y prepare a su organización para obtener y mantener la certificación BPM del INVIMA.",
+    "publico": "Químicos Farmacéuticos, estudiantes de últimos semestres de Química Farmacéutica, y profesionales de producción, aseguramiento de calidad y asuntos regulatorios de laboratorios fabricantes en Colombia.",
+    "requisitos": null,
+    "queAprenderas": [
+      "Interpretar los requisitos de BPM de la Resolución 1160 de 2016 y su relación con el registro sanitario.",
+      "Distinguir el alcance de la certificación BPM del INVIMA por línea de producción y la evidencia que la sostiene.",
+      "Reconocer los controles de personal, instalaciones, equipos, documentación y producción que evitan contaminación y errores de lote.",
+      "Preparar una autoinspección y un plan de mejoramiento con hallazgos clasificados por riesgo."
+    ],
+    "categoria": "Calidad farmacéutica",
+    "area": null,
+    "nivel": "Intermedio",
+    "idioma": "Español",
+    "modalidad": "A tu ritmo",
+    "duracionMinutos": 1200,
+    "unidades": 5,
+    "clases": 35,
+    "portada": "/img/cursos/portadas-2026/buenas-practicas-manufactura.webp",
+    "autoria": "Edvanta",
+    "publicadoEl": "2026-10-11T18:51:24.775Z",
+    "actualizadoEl": "2026-11-19T21:05:16.347Z",
+    "temario": [
+      {
+        "id": 36,
+        "numero": 1,
+        "title": "Unidad 1. Fundamentos y marco regulatorio de las BPM en Colombia",
+        "lessons": [
+          {
+            "id": 160,
+            "title": "Introducción al curso: qué son las BPM y por qué importan",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/introduccion-al-curso-que-son-las-bpm-y-por-que-importan"
+          },
+          {
+            "id": 161,
+            "title": "Origen de las BPM: de la tragedia de la talidomida a la OMS",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/origen-de-las-bpm-de-la-tragedia-de-la-talidomida-a-la-oms"
+          },
+          {
+            "id": 162,
+            "title": "Informes técnicos de la OMS: Informe 32 (TRS 823), TRS 961 y TRS 986",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": false,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/informes-tecnicos-de-la-oms-informe-32-trs-823-trs-961-y-trs"
+          },
+          {
+            "id": 163,
+            "title": "PIC/S y la convergencia regulatoria internacional",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": false,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/pic-s-y-la-convergencia-regulatoria-internacional"
+          },
+          {
+            "id": 164,
+            "title": "Decreto 677 de 1995 y Decreto 549 de 2001: base legal de la fabricación y la certificación",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": false,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/decreto-677-de-1995-y-decreto-549-de-2001-base-legal"
+          },
+          {
+            "id": 165,
+            "title": "Resolución 1160 de 2016: manuales y guías de inspección",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/resolucion-1160-de-2016-manuales-y-guias-de-inspeccion"
+          },
+          {
+            "id": 166,
+            "title": "Normas especiales: Res. 3028/2008 (áreas especiales), fitoterapéuticos (Res. 3131/1998, Decreto 2266/2004)",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": false,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/normas-especiales-res-3028-2008-areas-especiales"
+          }
+        ]
+      },
+      {
+        "id": 37,
+        "numero": 2,
+        "title": "Unidad 2. Personal, instalaciones, equipos y sistemas de apoyo crítico",
+        "lessons": [
+          {
+            "id": 167,
+            "title": "Introducción a la unidad: los recursos que sostienen las BPM",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/introduccion-a-la-unidad-los-recursos-que-sostienen-las-bpm"
+          },
+          {
+            "id": 168,
+            "title": "Personal clave, responsabilidades y capacitación",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/personal-clave-responsabilidades-y-capacitacion"
+          },
+          {
+            "id": 169,
+            "title": "Higiene personal, salud y vestimenta por áreas",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/higiene-personal-salud-y-vestimenta-por-areas"
+          },
+          {
+            "id": 170,
+            "title": "Diseño de instalaciones: flujos, esclusas y acabados sanitarios",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/diseno-de-instalaciones-flujos-esclusas-y-acabados"
+          },
+          {
+            "id": 171,
+            "title": "Equipos: calificación (DQ/IQ/OQ/PQ), limpieza, mantenimiento y calibración",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/equipos-calificacion-dq-iq-oq-pq-limpieza-mantenimiento"
+          },
+          {
+            "id": 172,
+            "title": "Sistemas de agua para uso farmacéutico",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/sistemas-de-agua-para-uso-farmaceutico"
+          },
+          {
+            "id": 173,
+            "title": "Sistemas HVAC: presiones diferenciales, filtración y renovaciones de aire",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/sistemas-hvac-presiones-diferenciales-filtracion"
+          },
+          {
+            "id": 174,
+            "title": "Clasificación de áreas limpias: ISO 14644 y grados OMS/GMP",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/clasificacion-de-areas-limpias-iso-14644-y-grados-oms-gmp"
+          }
+        ]
+      },
+      {
+        "id": 38,
+        "numero": 3,
+        "title": "Unidad 3. Producción, contaminación cruzada y materiales",
+        "lessons": [
+          {
+            "id": 175,
+            "title": "Introducción a la unidad: el proceso productivo bajo BPM",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/introduccion-a-la-unidad-el-proceso-productivo-bajo-bpm"
+          },
+          {
+            "id": 176,
+            "title": "Contaminación y contaminación cruzada: fuentes y medidas de control",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/contaminacion-y-contaminacion-cruzada-fuentes-y-medidas"
+          },
+          {
+            "id": 177,
+            "title": "Áreas y productos de alto riesgo: betalactámicos, hormonas y citostáticos",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": false,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/areas-y-productos-de-alto-riesgo-betalactamicos-hormonas"
+          },
+          {
+            "id": 178,
+            "title": "Despeje de línea",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/despeje-de-linea"
+          },
+          {
+            "id": 179,
+            "title": "Rendimientos y conciliación de materiales",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/rendimientos-y-conciliacion-de-materiales"
+          },
+          {
+            "id": 180,
+            "title": "Registro de lote y controles en proceso",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/registro-de-lote-y-controles-en-proceso"
+          },
+          {
+            "id": 181,
+            "title": "Recepción, cuarentena, muestreo y liberación de materias primas",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": false,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/recepcion-cuarentena-muestreo-y-liberacion-de-materias"
+          },
+          {
+            "id": 182,
+            "title": "Material de envase, rotulado, rechazos y devoluciones",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/material-de-envase-rotulado-rechazos-y-devoluciones"
+          }
+        ]
+      },
+      {
+        "id": 39,
+        "numero": 4,
+        "title": "Unidad 4. Productos estériles (Anexo 1)",
+        "lessons": [
+          {
+            "id": 183,
+            "title": "Introducción a la unidad: por qué los estériles son distintos",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": false,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/introduccion-a-la-unidad-por-que-los-esteriles-son-distintos"
+          },
+          {
+            "id": 184,
+            "title": "Anexo 1 (2022) y TRS 1044: principales cambios",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": false,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/anexo-1-2022-y-trs-1044-principales-cambios"
+          },
+          {
+            "id": 185,
+            "title": "Grados A-D, monitoreo ambiental y estrategia de control de la contaminación (CCS)",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/grados-a-d-monitoreo-ambiental-y-estrategia-de-control"
+          },
+          {
+            "id": 186,
+            "title": "Llenado aséptico y validación por media fill",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/llenado-aseptico-y-validacion-por-media-fill"
+          },
+          {
+            "id": 187,
+            "title": "Esterilización terminal vs procesamiento aséptico",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/esterilizacion-terminal-vs-procesamiento-aseptico"
+          }
+        ]
+      },
+      {
+        "id": 40,
+        "numero": 5,
+        "title": "Unidad 5. Contratos, autoinspección y certificación INVIMA",
+        "lessons": [
+          {
+            "id": 188,
+            "title": "Introducción a la unidad: del cumplimiento interno a la certificación",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": false,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/introduccion-a-la-unidad-del-cumplimiento-interno"
+          },
+          {
+            "id": 189,
+            "title": "Requisitos BPM para la fabricación y el análisis por contrato",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": false,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/requisitos-bpm-para-la-fabricacion-y-el-analisis"
+          },
+          {
+            "id": 190,
+            "title": "Acuerdo técnico de calidad",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/acuerdo-tecnico-de-calidad"
+          },
+          {
+            "id": 191,
+            "title": "Programa de autoinspección con las guías de inspección",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/programa-de-autoinspeccion-con-las-guias-de-inspeccion"
+          },
+          {
+            "id": 192,
+            "title": "Clasificación de hallazgos y plan de mejoramiento",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/clasificacion-de-hallazgos-y-plan-de-mejoramiento"
+          },
+          {
+            "id": 193,
+            "title": "Procedimiento de certificación: Decreto 335 de 2022",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": false,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/procedimiento-de-certificacion-decreto-335-de-2022"
+          },
+          {
+            "id": 194,
+            "title": "La visita de certificación: preparación, desarrollo y cierre",
+            "durationMinutes": null,
+            "isRequired": true,
+            "hasVideo": true,
+            "ruta": "/curso-de-buenas-practicas-de-manufactura-bpm/clase/la-visita-de-certificacion-preparacion-desarrollo-y-cierre"
+          }
+        ]
+      }
+    ],
+    "certificado": {
+      "estado": "available",
+      "emisor": "Edvanta S.A.S. (NIT 902.120.527-6)",
+      "condiciones": "Completa todas las clases obligatorias del curso, paga el certificado y pídelo desde tu aula.",
+      "horas": 20,
+      "precio": 60000,
+      "nota": "La primera unidad es abierta. El curso completo tiene un pago único que incluye el certificado: lo emites al completar el curso, con tu nombre, sus horas y un código para verificarlo."
+    },
+    "capacidades": {
+      "inscribirse": true,
+      "verTemario": true,
+      "comentarios": false,
+      "valoraciones": false,
+      "irAlProveedor": false
+    },
+    "valoraciones": null,
+    "valoracionesDelProveedor": null,
+    "guia": null
+  }
+}

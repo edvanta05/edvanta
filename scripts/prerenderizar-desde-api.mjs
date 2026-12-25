@@ -20,12 +20,20 @@
  * dirección. Si la API no responde, la dirección queda como estaba (la
  * aplicación la arma en el navegador) y el paso no detiene el despliegue.
  *
+ * Las fichas de curso (/curso-…, no sus clases) se guardan además con la
+ * cabecera que dibuja la aplicación y con el estilo crítico de las fichas
+ * (scripts/lib/cabecera-de-curso.mjs). Si eso falla, la ficha se guarda
+ * como la dio la API.
+ *
  * Uso: node scripts/prerenderizar-desde-api.mjs [dist]
  */
 
 import fs from 'node:fs';
 import path from 'node:path';
 import { baseDeApi } from './lib/base-de-api.mjs';
+import {
+  CARGADOR, conCabeceraDeCurso, crearCabeceras, datosDeLaPagina, hojasDeLaFicha,
+} from './lib/cabecera-de-curso.mjs';
 
 const SITIO = 'https://edvanta.co';
 const CONCURRENCIA = 8;
@@ -104,6 +112,38 @@ async function pedir(url) {
   return { estado: 'sin respuesta' };
 }
 
+/** Una ficha de curso, no una de sus clases. */
+export function esFichaDeCurso(ruta) {
+  return /^\/curso-[a-z0-9-]+$/i.test(ruta);
+}
+
+/**
+ * Lo que hace falta para dibujar la cabecera de las fichas en este build,
+ * o null (con el motivo en la consola) si falta algo: entonces las fichas
+ * se guardan como las da la API.
+ */
+async function prepararFichas(plantilla) {
+  const critico = path.join(path.dirname(new URL(import.meta.url).pathname), '..', 'src', 'styles', 'critico', 'curso.css');
+  if (!fs.existsSync(critico)) { console.warn('  Fichas sin cabecera: falta src/styles/critico/curso.css'); return null; }
+  const cargador = (CARGADOR.exec(plantilla) || [])[0];
+  if (!cargador) { console.warn('  Fichas sin cabecera: index.html no tiene el guion de carga'); return null; }
+  try {
+    const assets = path.join(dist, 'assets');
+    const archivos = fs.readdirSync(assets).filter((f) => f.endsWith('.js'))
+      .map((nombre) => ({ nombre, codigo: fs.readFileSync(path.join(assets, nombre), 'utf8') }));
+    const hojas = hojasDeLaFicha(archivos);
+    if (!hojas || !hojas.every((h) => fs.existsSync(path.join(dist, h)))) {
+      console.warn('  Fichas sin cabecera: no encuentro las hojas de FichaDeCurso en dist/assets');
+      return null;
+    }
+    const cabeceras = await crearCabeceras();
+    return { cabeceras, critico: fs.readFileSync(critico, 'utf8').trim(), hojas, cargador };
+  } catch (e) {
+    console.warn(`  Fichas sin cabecera: ${e.message}`);
+    return null;
+  }
+}
+
 async function main() {
   const plantillaRuta = path.join(dist, 'index.html');
   if (!fs.existsSync(plantillaRuta)) {
@@ -119,6 +159,10 @@ async function main() {
     '/cursos/coursera', '/cursos/udemy', '/cursos/edutin',
   ])];
 
+  const fichas = await prepararFichas(plantilla);
+  let conCabecera = 0;
+  const sinCabecera = [];
+
   const fallas = {};
   let guardadas = 0;
   let existentes = 0;
@@ -133,8 +177,14 @@ async function main() {
       const { estado, html } = await pedir(`${api}${endpointDe(ruta)}`);
       if (estado !== 200) { (fallas[estado] ||= []).push(ruta); continue; }
       if (canonicalDe(html) !== `${SITIO}${ruta}`) { (fallas['canonical distinto'] ||= []).push(ruta); continue; }
-      const final = conAssetsDelBuild(html, plantilla);
+      let final = conAssetsDelBuild(html, plantilla);
       if (!final) { (fallas['archivo compilado sin equivalente'] ||= []).push(ruta); continue; }
+      if (fichas && esFichaDeCurso(ruta)) {
+        const datos = datosDeLaPagina(final);
+        const cabecera = datos && fichas.cabeceras.cabecera(datos);
+        const conLaCabecera = cabecera && conCabeceraDeCurso(final, { ...fichas, cabecera });
+        if (conLaCabecera) { final = conLaCabecera; conCabecera++; } else sinCabecera.push(ruta);
+      }
       fs.mkdirSync(path.dirname(destino), { recursive: true });
       fs.writeFileSync(destino, final);
       guardadas++;
@@ -142,6 +192,11 @@ async function main() {
   }
 
   await Promise.all(Array.from({ length: CONCURRENCIA }, trabajador));
+  if (fichas) {
+    await fichas.cabeceras.cerrar();
+    console.log(`Fichas de curso con su cabecera desde el HTML: ${conCabecera}.`);
+    if (sinCabecera.length) console.warn(`  ${sinCabecera.length} como las dio la API: ${sinCabecera.slice(0, 5).join(', ')}${sinCabecera.length > 5 ? '…' : ''}`);
+  }
 
   console.log(`Páginas de la API: ${guardadas} guardadas, ${existentes} ya existían, de ${rutas.length} rutas (${api}).`);
   for (const [motivo, lista] of Object.entries(fallas)) {

@@ -20,7 +20,8 @@ const RAIZ = join(import.meta.dirname, '..', '..');
 const leer = (...p) => readFileSync(join(RAIZ, ...p), 'utf8');
 
 describe('estilo crítico', () => {
-  const plantillas = ['inicio', 'plantilla', 'vademecum', 'articulos', 'general'];
+  // «curso» lo incrusta scripts/prerenderizar-desde-api.mjs en las fichas (24-dic-2026).
+  const plantillas = ['inicio', 'plantilla', 'curso', 'vademecum', 'articulos', 'general'];
 
   it('hay un archivo por plantilla y ninguno pesa más que la hoja completa', () => {
     for (const id of plantillas) {
@@ -186,14 +187,27 @@ describe('las fotos que React pinta tarde', () => {
 describe('las cabeceras de caché del sitio', () => {
   const cabeceras = leer('customHttp.yml');
 
-  it('los archivos con hash se guardan un año y el HTML no', () => {
-    // PageSpeed medía «duración de la caché 3 segundos» en CSS, JS e
-    // imágenes: era la cabecera por defecto de Amplify.
-    expect(cabeceras).toMatch(/pattern: '\/assets\/\*\*'/);
-    expect(cabeceras).toContain('max-age=31536000, immutable');
-    expect(cabeceras).toMatch(/pattern: '\/fuentes\/\*\*'/);
-    // El HTML se revalida: una página antigua no puede quedarse fija.
-    expect(cabeceras).toMatch(/\*\*\/\*\.html'[\s\S]{0,120}max-age=60/);
+  /** Las reglas del archivo: [{ patron, valor }]. */
+  const reglas = [...cabeceras.matchAll(/pattern: '([^']+)'\s+headers:\s+- key: Cache-Control\s+value: '([^']+)'/g)]
+    .map(([, patron, valor]) => ({ patron, valor }));
+
+  it('solo los archivos con hash se guardan un año', () => {
+    // PageSpeed medía «duración de la caché 3 segundos» en el CSS y el JS
+    // de /assets: era la cabecera por defecto de Amplify.
+    const largas = reglas.filter((r) => /max-age=\d{6,}/.test(r.valor)).map((r) => r.patron);
+    expect(largas.sort()).toEqual(['/assets/*.css', '/assets/*.js', '/assets/*.mjs']);
+    for (const r of reglas.filter((x) => largas.includes(x.patron))) {
+      expect(r.valor).toBe('public, max-age=31536000, immutable');
+    }
+  });
+
+  it('no alcanza al respaldo de la SPA, al HTML ni a lo que no lleva hash', () => {
+    // /assets/abc responde 200 con el HTML de la aplicación: «/assets/**»
+    // lo guardaría un año en el navegador (24-dic-2026).
+    const patrones = reglas.map((r) => r.patron);
+    for (const amplio of ['/assets/**', '/assets/*', '/**', '**/*.html', '/', '/fuentes/**', '/img/**']) {
+      expect(patrones, amplio).not.toContain(amplio);
+    }
   });
 
   it('nada de lo que es de la persona conectada se guarda', () => {
