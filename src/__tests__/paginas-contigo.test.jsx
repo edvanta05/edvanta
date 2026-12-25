@@ -25,7 +25,7 @@ import { ARTICULOS_CONDICIONES } from '../data/articulosCondiciones.js';
 import { ARTICULOS_ALTO_COSTO } from '../data/articulosAltoCosto.js';
 
 const PAGINAS = [
-  ['/contigo/rutas', '/contigo/rutas', ContigoRutas, 'Una condición puede necesitar más de una ruta'],
+  ['/contigo/rutas', '/contigo/rutas', ContigoRutas, 'Elige la ruta de tu condición'],
   ['/contigo/alto-costo', '/contigo/alto-costo', ContigoAltoCosto, 'Si tu tratamiento es de alto costo, no tienes que entenderlo solo'],
   ['/contigo/alto-costo/mis-datos', '/contigo/alto-costo/mis-datos', ContigoAltoCostoDatos, 'Mis datos y autorizaciones'],
   ['/contigo/tiroides/guias', '/contigo/tiroides/guias', ContigoGuias, 'Recursos para leer en casa y llevar a la consulta'],
@@ -33,7 +33,7 @@ const PAGINAS = [
   ['/contigo/profesionales', '/contigo/profesionales', ContigoProfesionales, 'Acompañamiento con profesionales verificados'],
   ['/contigo/profesionales/alguien', '/contigo/profesionales/:slug', ContigoPerfil, 'Este perfil todavía no está publicado'],
   ['/contigo/servicios/consulta-farmaceutica/reservar', '/contigo/servicios/:slug/reservar', ContigoReservar, 'Consulta farmacéutica individual'],
-  ['/contigo/red-profesional', '/contigo/red-profesional', ContigoRedProfesional, 'Una red que empieza por verificar, no por publicar'],
+  ['/contigo/red-profesional', '/contigo/red-profesional', ContigoRedProfesional, 'Únete a la red de profesionales de Contigo'],
   ['/contigo/red-profesional/postulacion', '/contigo/red-profesional/postulacion', ContigoRedProfesional, 'Enviar mi solicitud de vinculación'],
 ];
 

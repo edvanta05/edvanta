@@ -27,7 +27,7 @@ const PUBLIC = join(__dirname, '..', '..', 'public');
 const PAGINAS = [
   ['/instituciones', Instituciones, 'Capacitación farmacéutica para empresas e instituciones'],
   ['/empresas/marketing', MarketingServicios, 'Marketing y comunicación para empresas'],
-  ['/empresas/recluta-talento-farmaceutico', EmpresasTalento, 'Recluta los mejores talentos para tu empresa'],
+  ['/empresas/recluta-talento-farmaceutico', EmpresasTalento, 'Recluta talento farmacéutico para tu empresa'],
   ['/alianzas', Alianzas, ALIANZAS.titulo],
   ['/sobre-edvanta', SobreEdvanta, SOBRE_EDVANTA.titulo],
   ['/contacto', Contacto, CONTACTO.titulo],

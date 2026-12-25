@@ -70,7 +70,6 @@ export default function SobreEdvanta() {
             <div className="wrap">
               <div className="s2h">
                 <h2>Así trabajamos</h2>
-                <p>Compromisos que se pueden comprobar en el propio sitio.</p>
               </div>
               <ul>
                 {SOBRE_EDVANTA.principios.map((p) => <li key={p.t}><h3>{p.t}</h3><p>{p.d}</p></li>)}

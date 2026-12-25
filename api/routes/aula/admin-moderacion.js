@@ -18,15 +18,17 @@
  */
 
 import express from 'express';
-import { route } from '../../lib/aula/http.js';
+import { comentarActividad } from '../../lib/aula/actividad-grupo.js';
+import { one } from '../../lib/aula/db.js';
+import { notFound, route } from '../../lib/aula/http.js';
 import {
   bandejaDeModeracion, comentarClase, comentarCurso, motivosDeReporte,
   pendientesDeModerar, resolverCurso, resolverReportes, restaurarComentario,
   retirarComentario,
 } from '../../lib/aula/opiniones.js';
 
-const TABLAS = { curso: 'comentarios_curso', clase: 'comentarios_clase' };
-const TIPOS = { curso: 'comentario_curso', clase: 'comentario_clase' };
+const TABLAS = { curso: 'comentarios_curso', clase: 'comentarios_clase', actividad: 'aula_actividad_comentarios', entrega: 'aula_actividad_compartidas' };
+const TIPOS = { curso: 'comentario_curso', clase: 'comentario_clase', actividad: 'comentario_actividad', entrega: 'comentario_entrega' };
 
 export function adminModeracionRouter() {
   const router = express.Router();
@@ -52,7 +54,12 @@ export function adminModeracionRouter() {
   router.post('/moderacion/:donde/:id/retirar', route(async (req, res) => {
     const tabla = TABLAS[req.params.donde];
     if (!tabla) return res.status(404).json({ error: { message: 'No existe esa ruta.' } });
-    await retirarComentario(req.aula.db, tabla, req.params.id, req.aula.user.id, { esModerador: true });
+    if (req.params.donde === 'entrega') {
+      // «oculto», no «eliminado»: así su autora no la vuelve a publicar sola.
+      await req.aula.db.query("UPDATE aula_actividad_compartidas SET estado = 'oculto' WHERE id = $1", [Number(req.params.id)]);
+    } else {
+      await retirarComentario(req.aula.db, tabla, req.params.id, req.aula.user.id, { esModerador: true });
+    }
     // Retirar cierra el aviso: ya se actuó, no hace falta volver a verlo.
     await resolverReportes(req.aula.db, TIPOS[req.params.donde], req.params.id, req.aula.user.id);
     return res.json({ ok: true });
@@ -95,6 +102,23 @@ export function adminModeracionRouter() {
       cuerpo: req.body?.cuerpo, padreId: req.body?.padreId ?? null,
     });
     res.status(201).json({ ok: true, id });
+  }));
+
+  /** Responder a un comentario de una actividad o a una entrega compartida. */
+  router.post('/moderacion/:donde(actividad|entrega)/:id/responder', route(async (req, res) => {
+    const { db, user, now } = req.aula;
+    const deEntrega = req.params.donde === 'entrega';
+    const c = await one(
+      db,
+      `SELECT c.activity_id, a.course_id, ${deEntrega ? 'c.id' : 'c.compartida_id'} AS entrega_id
+         FROM ${TABLAS[req.params.donde]} c JOIN aula_activities a ON a.id = c.activity_id WHERE c.id = $1`,
+      [Number(req.params.id)],
+    );
+    if (!c) throw notFound('No encontramos ese comentario.');
+    await comentarActividad(db, user, c.course_id, c.activity_id, {
+      cuerpo: req.body?.cuerpo, entregaId: c.entrega_id, padreId: deEntrega ? null : Number(req.params.id),
+    }, { now });
+    res.status(201).json({ ok: true });
   }));
 
   return router;

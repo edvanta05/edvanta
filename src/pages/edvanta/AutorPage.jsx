@@ -125,7 +125,7 @@ export default function AutorPage() {
           <div className="wrap">
             <div className="s2h">
               <h2>Contenido firmado por Karla</h2>
-              <p>Una selección de artículos y recursos. Las páginas de salud se indexan solo después de la revisión clínica.</p>
+              <p>Una selección de artículos y recursos.</p>
               <Boton to="/articulos" tono="s">Ver todos los artículos</Boton>
             </div>
             <ul>
@@ -148,7 +148,6 @@ export default function AutorPage() {
           <div className="wrap">
             <div className="s2h">
               <h2>Cómo se produce y se revisa el contenido</h2>
-              <p>La autoría y la revisión no son un sello decorativo: tienen criterios, fuentes y fecha.</p>
             </div>
             <ul>
               {PAGINAS_EEAT.map((p) => (

@@ -27,9 +27,12 @@ const extOf = (name) => (/\.([a-z0-9]+)$/i.exec(name)?.[1] || '').toLowerCase();
 /**
  * Selector + subida de un archivo del aula.
  * `value` es { id, name, size } del archivo actual (o null).
+ * `dibujo` y `boton` hacen la versión grande: una imagen de lo que se sube
+ * y un botón a la vista dentro de la zona (entregas de actividades).
  */
 export function FileUploader({
-  purpose, context, value, onChange, label, hint, accept, preview, disabled, className = '',
+  purpose, context, value, onChange, label, hint, accept, preview, disabled, className = '', invitacion = 'Elige un archivo o arrástralo aquí',
+  dibujo = null, boton = null,
 }) {
   const inputId = useId();
   const inputRef = useRef(null);
@@ -45,6 +48,13 @@ export function FileUploader({
   const summary = rules
     ? `${rules.extensions.map((e) => e.toUpperCase()).join(', ')} · máx. ${fmtBytes(Math.max(...Object.values(rules.maxBytes)))}`
     : '';
+
+  const amable = rules && (() => {
+    const e = rules.extensions;
+    const otros = [e.includes('docx') && 'Word', e.includes('xlsx') && 'Excel', e.includes('pptx') && 'PowerPoint', e.includes('png') && 'foto'].filter(Boolean);
+    const mb = Math.floor(Math.max(...Object.values(rules.maxBytes)) / (1024 * 1024));
+    return `${otros.length ? `También ${otros.length > 1 ? `${otros.slice(0, -1).join(', ')} o ${otros.at(-1)}` : otros[0]}. ` : ''}Hasta ${mb} MB.`;
+  })();
 
   const start = async (file) => {
     if (!file) return;
@@ -139,9 +149,10 @@ export function FileUploader({
             dragging ? 'border-[var(--aula-primary)] bg-[var(--aula-primary-soft)]' : 'border-[var(--aula-border-strong)] hover:border-[var(--aula-primary)] hover:bg-[var(--aula-surface-muted)]'
           } ${disabled ? 'cursor-not-allowed opacity-60' : ''}`}
         >
-          <FileUp className="h-6 w-6 text-[var(--aula-primary)]" aria-hidden="true" />
-          <span className="text-sm font-semibold text-[var(--aula-primary)]">Elige un archivo o arrástralo aquí</span>
-          {summary && <span className="text-xs text-[var(--aula-muted)]">{summary}</span>}
+          {dibujo || <FileUp className="h-6 w-6 text-[var(--aula-primary)]" aria-hidden="true" />}
+          <span className="text-sm font-semibold text-[var(--aula-primary)]">{invitacion}</span>
+          {(boton ? amable : summary) && <span className="text-xs text-[var(--aula-muted)]">{boton ? amable : summary}</span>}
+          {boton && <strong>{boton}</strong>}
         </div>
       )}
 

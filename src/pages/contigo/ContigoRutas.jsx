@@ -48,7 +48,7 @@ export default function ContigoRutas() {
           <HeroTexto
             icono={Compass}
             antetitulo="Elige tu ruta"
-            titulo={<>Una condición puede necesitar <em>más de una ruta</em></>}
+            titulo={<>Elige la ruta <em>de tu condición</em></>}
             lead="Una misma cuenta puede reunir varias condiciones. Empieza por la que hoy tiene contenido y deja tu interés en las que se están preparando."
           >
             <div className="act">
@@ -89,7 +89,7 @@ export default function ContigoRutas() {
           <RutasPorCondicion
             id="en-preparacion"
             titulo="Las siguientes rutas todavía no están abiertas"
-            texto="Puedes dejar tu interés. No mostramos fechas, profesionales, herramientas ni precios que no estén confirmados."
+            texto="Deja tu correo y te avisamos cuando abran."
             conAbierta={false}
             enlace={false}
           />

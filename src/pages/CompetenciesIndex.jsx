@@ -91,7 +91,7 @@ export default function CompetenciesIndex() {
           alt="Un profesional con bata conversa con dos colegas en una sala de trabajo"
           icono={Target}
           etiqueta="Competencias"
-          titulo={<>Comprende qué necesitas aprender y <em>dónde lo vas a usar</em></>}
+          titulo={<>Competencias farmacéuticas: <em>qué aprender y dónde usarlo</em></>}
           talla="sm"
           lead="Busca una competencia y mira qué carreras la piden, qué rutas la practican y qué cursos la enseñan."
           buscador={{ etiqueta: 'Buscar competencia', ejemplo: 'GMP, Power BI, auditorías', valor: query, onCambio: setQuery, destino: 'lista' }}

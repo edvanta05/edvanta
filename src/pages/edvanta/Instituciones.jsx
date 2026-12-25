@@ -413,7 +413,6 @@ export default function Instituciones() {
           id="servicios"
           eyebrow="Servicios"
           titulo="Todo lo que hacemos por tu institución"
-          desc="Ábrelos cuando los necesites."
           servicios={servicios}
           anclas={{ catalogo: 'areas', areas: 'areas' }}
           listo={!cargando}

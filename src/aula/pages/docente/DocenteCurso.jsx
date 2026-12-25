@@ -122,6 +122,23 @@ export default function DocenteCurso() {
             )}
           </section>
 
+          {data.activities?.length > 0 && (
+            <section>
+              <h2 className="mb-3 flex items-center gap-2 text-lg font-bold"><Users className="h-5 w-5 text-[var(--aula-secondary)]" aria-hidden="true" />Actividades en grupo</h2>
+              <div className="grid gap-3">
+                {data.activities.map((a) => (
+                  <div key={a.id} className="flex flex-wrap items-center justify-between gap-3 rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white p-4">
+                    <div>
+                      <p className="font-bold">{a.title}</p>
+                      <p className="text-xs text-[var(--aula-muted)]">{a.comments} comentarios · {a.shared} entregas compartidas</p>
+                    </div>
+                    <Button size="sm" variant="secondary" to={`/aula/docente/curso/${data.course.id}/actividad/${a.id}`} iconRight={ArrowRight}>Abrir</Button>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+
           <section>
             <h2 className="mb-3 flex items-center gap-2 text-lg font-bold"><MessageSquare className="h-5 w-5 text-[var(--aula-secondary)]" aria-hidden="true" />Foros</h2>
             <div className="grid gap-3">

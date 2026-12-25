@@ -123,6 +123,7 @@ function Comentario({ c, donde, puedo, onResponder, onEditar, onBorrar, onReport
         <div className="min-w-0 flex-1">
           <p className="text-sm">
             <span className="font-bold text-edvanta-deep">{c.autor.nombre}</span>
+            {c.autor.docente && <span className="c-doc">Docente</span>}
             <span className="text-edvanta-muted"> · {fecha(c.fecha)}</span>
             {c.editado && <span className="text-edvanta-subtle"> · editado</span>}
           </p>
@@ -291,7 +292,7 @@ export default function Comentarios({
 
       {datos?.comentarios.length > 0 && (
         <>
-          <p className="mt-6 text-xs font-bold uppercase tracking-wide text-edvanta-muted">
+          <p className="mt-6 text-base font-bold text-edvanta-deep">
             {datos.total} {datos.total === 1 ? 'comentario' : 'comentarios'}
           </p>
           <ul className="mt-4 flex flex-col gap-6">

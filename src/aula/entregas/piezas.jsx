@@ -209,9 +209,10 @@ export function Rubrica({ rubrica, abierto = false }) {
  * Marco de una página de entregas: la barra de la clase, la banda con el
  * título y el contenido. `lado` va a la derecha del título (una nota, un
  * estado). `volver`: { to, label }.
+ * `simple`: una columna de lectura, sin banda (la página de una actividad).
  */
 export function MarcoDeEntregas({
-  data, rutas, courseId, volver, sobre, iconoSobre: IconoSobre, titulo, bajada, datos = [], lado, children,
+  data, rutas, courseId, volver, sobre, iconoSobre: IconoSobre, titulo, bajada, datos = [], lado, simple = false, children,
 }) {
   const certificado = useCertificado(courseId, data.courseSlug);
   const clases = (data.snapshot?.modules || []).flatMap((m) => m.lessons || []);
@@ -223,7 +224,7 @@ export function MarcoDeEntregas({
   ].filter(Boolean);
   const visibles = datos.filter(Boolean);
   return (
-    <div className="aula-root c-raiz ent">
+    <div className={`aula-root c-raiz ent${simple ? ' ac' : ''}`}>
       <div className="pg">
         <BarraDeClase
           volver={volver}
@@ -234,22 +235,26 @@ export function MarcoDeEntregas({
           <BotonCertificado certificado={certificado} ruta={rutas.certificado} />
         </BarraDeClase>
       </div>
-      <div className="pg">
-        <header className="e-hd">
-          <div className="c-w">
-            <div>
-              {sobre && <p className="e-sb">{IconoSobre && <IconoSobre className="i" aria-hidden="true" />}{sobre}</p>}
-              <h1>{titulo}</h1>
-              {bajada && <p className="e-bj">{bajada}</p>}
-              {visibles.length > 0 && <ul className="e-dt">{visibles.map((d, i) => <li key={i}>{d}</li>)}</ul>}
-            </div>
-            {lado && <div className="e-hd-l">{lado}</div>}
+      {simple ? <main id="clase" tabIndex={-1} className="ac-w">{children}</main> : (
+        <>
+          <div className="pg">
+            <header className="e-hd">
+              <div className="c-w">
+                <div>
+                  {sobre && <p className="e-sb">{IconoSobre && <IconoSobre className="i" aria-hidden="true" />}{sobre}</p>}
+                  <h1>{titulo}</h1>
+                  {bajada && <p className="e-bj">{bajada}</p>}
+                  {visibles.length > 0 && <ul className="e-dt">{visibles.map((d, i) => <li key={i}>{d}</li>)}</ul>}
+                </div>
+                {lado && <div className="e-hd-l">{lado}</div>}
+              </div>
+            </header>
           </div>
-        </header>
-      </div>
-      <main id="clase" tabIndex={-1} className="e-mn">
-        <div className="c-w">{children}</div>
-      </main>
+          <main id="clase" tabIndex={-1} className="e-mn">
+            <div className="c-w">{children}</div>
+          </main>
+        </>
+      )}
     </div>
   );
 }

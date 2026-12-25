@@ -13,7 +13,7 @@
 
 export const SOBRE_EDVANTA = {
   titulo: 'Una empresa de educación farmacéutica',
-  lead: 'Formamos a quienes trabajan con medicamentos, acompañamos con educación a pacientes y cuidadores, y diseñamos programas para instituciones. Todo bajo una misma marca y un mismo criterio.',
+  lead: 'Formamos a quienes trabajan con medicamentos, acompañamos con educación a pacientes y cuidadores, y diseñamos programas para instituciones.',
   puertas: [
     {
       to: '/contigo',

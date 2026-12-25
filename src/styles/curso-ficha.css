@@ -146,7 +146,7 @@
 
 .curso-objetivo p {
   margin: 6px 0 0;
-  color: #14233F;
+  color: #111;
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.65;
@@ -416,7 +416,7 @@
 
 .curso-benefit h3 {
   margin: 0;
-  color: #14233f;
+  color: #111;
   font-family: var(--ds-font-display, 'Manrope', 'Inter', system-ui, sans-serif);
   font-size: 1.0625rem;
   font-weight: 700;
@@ -425,7 +425,7 @@
 
 .curso-benefit p {
   margin: 6px 0 0;
-  color: #4a5a73;
+  color: #1a1a1a;
   font-size: 0.9375rem;
   line-height: 1.6;
 }
@@ -597,7 +597,7 @@
 .curso-unit-title {
   display: block;
   margin-top: 3px;
-  color: #14233f;
+  color: #111;
   font-size: 0.9875rem;
   font-weight: 700;
   line-height: 1.45;
@@ -729,7 +729,7 @@
 
 .curso-info-card h3 {
   margin: 0;
-  color: #14233f;
+  color: #111;
   font-family: var(--ds-font-display, 'Manrope', 'Inter', system-ui, sans-serif);
   font-size: 1rem;
   font-weight: 700;
@@ -738,7 +738,7 @@
 
 .curso-info-card p {
   margin: 8px 0 0;
-  color: #4a5a73;
+  color: #1a1a1a;
   font-size: 0.9375rem;
   line-height: 1.65;
 }
@@ -771,7 +771,7 @@
 
 .curso-teacher h3 {
   margin: 0;
-  color: #14233f;
+  color: #111;
   font-family: var(--ds-font-display, 'Manrope', 'Inter', system-ui, sans-serif);
   font-size: 1.05rem;
   font-weight: 700;
@@ -781,7 +781,7 @@
 .curso-teacher p {
   max-width: 72ch;
   margin: 6px 0 0;
-  color: #4a5a73;
+  color: #1a1a1a;
   font-size: 0.9375rem;
   line-height: 1.65;
 }
@@ -954,7 +954,7 @@
 
 .curso-related-title {
   margin: 5px 0 0;
-  color: #14233f;
+  color: #111;
   font-size: 0.9rem;
   font-weight: 700;
   line-height: 1.45;

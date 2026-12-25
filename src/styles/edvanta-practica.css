@@ -13,7 +13,7 @@
 .pg.practi .s2,.pg.practi #casos{scroll-margin-top:110px}
 
 /* ── Notas ── */
-.pg.practi .practi-nota{display:flex;gap:12px;align-items:flex-start;margin-top:44px;font-size:15.5px;max-width:60em}
+.pg.practi .practi-nota{display:flex;gap:12px;align-items:flex-start;margin-top:44px;font-size:16px;max-width:60em}
 .pg.practi .practi-nota .i{color:#27747b;margin-top:1px}
 .pg.practi .practi-nota a{color:#215f64;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .pg.practi .no0 p{margin:8px 0 20px}
@@ -31,9 +31,9 @@
 .pg.practi .practi-avance{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:20px 56px;align-items:center;margin:-40px 0 84px;padding:30px 36px;border-radius:34px;background:linear-gradient(115deg,#e6f4f4,#efecf9)}
 .pg.practi .practi-avance dl{display:flex;gap:34px;margin:0}
 .pg.practi .practi-avance dl div{display:flex;flex-direction:column-reverse}
-.pg.practi .practi-avance dt{font-size:14.5px;color:#44566e}
+.pg.practi .practi-avance dt{font-size:15px;color:#1a1a1a}
 .pg.practi .practi-avance dd{margin:0;font:700 32px/1.15 Manrope,sans-serif;letter-spacing:-.04em}
-.pg.practi .practi-avance p{font-size:14.5px;font-weight:600;color:#215f64}
+.pg.practi .practi-avance p{font-size:15px;font-weight:600;color:#215f64}
 .pg.practi .practi-avance h2{font-size:clamp(22px,2vw,28px)}
 .pg .practi-faq{border-top:1.5px solid #152d60;margin-top:40px}
 .pg .practi-faq details{border-bottom:1px solid #d3cfe3}
@@ -62,7 +62,7 @@
 .practi-suelto .in-mig{position:static;padding:0;margin-bottom:30px}
 .practi-suelto .tx{width:auto;max-width:800px}
 .practi-suelto .pf li{font-variant-numeric:tabular-nums}
-.practi-suelto .practi-pie{margin-top:22px;font-size:14.5px;line-height:1.5}
+.practi-suelto .practi-pie{margin-top:22px;font-size:15px;line-height:1.5}
 .practi-noesta{min-height:56vh;display:grid;align-items:center}
 .practi-noesta h1{font-size:clamp(31px,3.7vw,51px)}
 
@@ -74,13 +74,13 @@
 .pg .practi-lee h2+*{margin-top:18px}
 .pg .practi-lee h3{font-size:clamp(20px,1.7vw,24px);margin-bottom:12px}
 .pg .practi-lee p{font-size:18px;line-height:1.65;max-width:40em}
-.pg .practi-lee .practi-chica{font-size:15.5px;margin-top:16px}
+.pg .practi-lee .practi-chica{font-size:16px;margin-top:16px}
 /* Avisos de salud: color propio, icono y título, siempre a la vista. */
 .pg .practi-caja{border-radius:30px;padding:32px 36px 34px}
 .pg .practi-lee>.practi-caja{padding:32px 36px 34px;border:0;margin:0 0 20px}
 .pg .practi-lee>.practi-caja+section:not(.practi-caja){border-top:0;padding-top:24px}
 .pg .practi-lee>section:not(.practi-caja)+.practi-caja{margin-top:8px}
-.pg .practi-caja h2,.pg .practi-caja h3{display:flex;align-items:center;gap:14px;font-size:clamp(23px,2vw,29px)}
+.pg .practi-caja h2,.pg .practi-caja h3{display:flex;align-items:center;gap:14px;font-size:clamp(22px,2vw,27px)}
 .pg .practi-caja h2 .i,.pg .practi-caja h3 .i{width:42px;height:42px;padding:10px;border-radius:50%;background:#fff}
 .pg .practi-caja--ojo{background:#fdf1dc}
 .pg .practi-caja--ojo :is(p,li){color:#4f3a12}
@@ -90,12 +90,12 @@
 .pg .practi-caja--menta h2 .i{color:#1f666c}
 .pg .practi-caja--lila{background:#efecf9}
 .pg .practi-puntos{display:grid;gap:12px;font-size:18px;line-height:1.5}
-.pg .practi-puntos li{position:relative;padding-left:26px;color:#33455f}
+.pg .practi-puntos li{position:relative;padding-left:26px;color:#1a1a1a}
 .pg .practi-puntos li:before{content:"";position:absolute;left:4px;top:.56em;width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.65}
 .pg .practi-puntos--dos{grid-template-columns:1fr 1fr;gap:12px 40px}
 .pg .practi-lado{position:sticky;top:120px;display:grid;gap:34px}
 .pg .practi-lado h2{font-size:21px;margin-bottom:6px}
-.pg .practi-lado p{font-size:15.5px;line-height:1.55;margin:8px 0 4px}
+.pg .practi-lado p{font-size:16px;line-height:1.55;margin:8px 0 4px}
 .pg .practi-filas li{border-bottom:1px solid #d9d7e6}
 .pg .practi-filas a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;padding:12px 0;font-weight:600;line-height:1.35}
 .pg .practi-filas a:hover{color:#215f64}
@@ -115,7 +115,7 @@
 .pg .practi-arts li{border-bottom:1px solid #d9d7e6}
 .pg .practi-arts a{display:block;height:100%;padding:24px 0}
 .pg .practi-arts h3{font-size:22px;line-height:1.25;margin-top:4px}
-.pg .practi-arts p{font-size:15.5px;line-height:1.5;margin-top:6px}
+.pg .practi-arts p{font-size:16px;line-height:1.5;margin-top:6px}
 .pg .practi-arts a:hover h3{color:#215f64}
 .pg .practi-gratis{display:grid;grid-template-columns:1fr 1fr;gap:18px 40px;margin-top:36px!important}
 .pg .practi-gratis li{display:flex;align-items:center;gap:18px;font-weight:600}
@@ -133,7 +133,7 @@
 .practi-registro__caja>form input{min-height:54px;padding-inline:20px;border-color:#b3aed0;border-radius:40px;font-size:16px;color:#152d60}
 .practi-registro__caja>form button{min-height:54px;font-size:16px;background:#1f666c}
 .practi-registro__caja>form button:hover{background:#152d60}
-.practi-registro__caja>form p{font-size:14px;color:#44566e}
+.practi-registro__caja>form p{font-size:15px;color:#1a1a1a}
 .practi-foto{width:100%;height:auto;border-radius:34px;object-fit:cover}
 .pg .practi-lee--sub>h2{margin-bottom:8px}
 .pg .practi-lee--sub>h2+section{border-top:0;margin-top:0;padding-top:22px}

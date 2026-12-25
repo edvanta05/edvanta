@@ -63,7 +63,7 @@ export default function HerramientasPage() {
         </section>
 
         <section className="s2" id="temas">
-          <Dos titulo="Herramientas y guías por tema" desc="Todo lo que tenemos para tu carrera, en un solo lugar.">
+          <Dos titulo="Herramientas y guías por tema">
             <Plegables
               items={clasificacionHerramientas.map((g, i) => ({
                 titulo: g.categoria,

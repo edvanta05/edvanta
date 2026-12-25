@@ -66,13 +66,13 @@ export default function ContigoProfesionales() {
               </>
             )}
           >
-            No mostramos perfiles, testimonios, valoraciones ni agendas inventadas. Cuando haya profesionales vinculados y verificados, aparecerán aquí con su título, formación, país, alcance, precio y disponibilidad.
+            Cuando haya profesionales vinculados y verificados, aparecerán aquí con su título, formación, país, alcance, precio y disponibilidad.
           </EnPreparacion>
 
           <section className="s2">
             <div className="wrap pc-par">
               <div className="s2h">
-                <h2>Una red, no un directorio de perfiles sin verificar</h2>
+                <h2>Cómo verificamos a cada profesional</h2>
                 <p>La vinculación exige revisión documental, verificación profesional y delimitación de servicios. Una solicitud no habilita la atención automáticamente.</p>
               </div>
               <div className="pc-caja">

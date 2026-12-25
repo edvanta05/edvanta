@@ -3,30 +3,30 @@
  *  Complemento de edvanta-curso.css: los dos caminos, el plazo del
  *  descuento y la barra del celular. El resto usa las clases u-*.
  * ============================================================ */
-.ins-espera{padding:96px 20px;text-align:center;font-weight:600;color:#44566e}
+.ins-espera{padding:96px 20px;text-align:center;font-weight:600;color:#1a1a1a}
 
 .pg .ins-ld{margin-top:20px!important}
 :where(.pg) .ins-pl{padding:104px 0}
-:where(.pg) .ins-pl h2{font-size:clamp(29px,3vw,44px)}
-.pg .ins-plazo{margin-top:16px;font-size:17.5px;line-height:1.55;color:#44566e}
+:where(.pg) .ins-pl h2{font-size:clamp(27px,2.8vw,38px)}
+.pg .ins-plazo{margin-top:16px;font-size:17.5px;line-height:1.55;color:#1a1a1a}
 .pg .ins-plazo b{color:#152d60;font-weight:600}
 :where(.pg) .ins-dos{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);margin-top:40px;border-radius:38px;overflow:hidden;background:#f3f1fb}
 :where(.pg) .ins-dos article{display:flex;flex-direction:column;padding:48px 52px 46px}
 :where(.pg) .ins-dos .ins-uno{background:#dcefee}
 :where(.pg) .ins-dos h3{font-size:24px}
-.pg .ins-dos p{font-size:16px;line-height:1.5;margin-top:12px;color:#33455f}
+.pg .ins-dos p{font-size:16px;line-height:1.5;margin-top:12px;color:#1a1a1a}
 .pg .ins-dos .ins-precio{font:700 clamp(34px,3.4vw,50px)/1.05 Manrope,sans-serif;letter-spacing:-.05em;color:#152d60;margin-top:16px}
-.pg .ins-precio span{font:500 16px/1.4 Inter,sans-serif;letter-spacing:0;color:#33455f}
+.pg .ins-precio span{font:500 16px/1.4 Inter,sans-serif;letter-spacing:0;color:#1a1a1a}
 .pg .ins-ahorro{font-weight:600;color:#1f5a5f}
-.pg .ins-ahorro s{font-weight:400;color:#44566e;margin-right:8px}
+.pg .ins-ahorro s{font-weight:400;color:#1a1a1a;margin-right:8px}
 :where(.pg) .ins-dos ul{margin:26px 0 30px;border-top:1px solid #152d6024;flex:1}
 :where(.pg) .ins-dos li{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid #152d6018;line-height:1.4;font-size:16.5px}
 :where(.pg) .ins-dos li .i{width:20px;height:20px;margin-top:2px;flex:none;color:#1f666c;stroke-width:2.4}
 :where(.pg) .ins-dos li b{font-weight:600}
-:where(.pg) .ins-dos li small{display:block;font-size:15px;margin-top:2px;color:#44566e}
+:where(.pg) .ins-dos li small{display:block;font-size:16px;margin-top:2px;color:#1a1a1a}
 :where(.pg) .ins-dos .no,:where(.pg) .ins-dos .no .i{color:#565f78}
 :where(.pg) .ins-dos .no b{font-weight:400}
-.pg .ins-dos .ins-seguro{font-size:15px}
+.pg .ins-dos .ins-seguro{font-size:16px}
 .pg .ins-error{color:#a1283b;font-weight:600;margin-top:18px}
 :where(.pg) .ins-barra{display:none}
 
@@ -47,7 +47,7 @@
   .pg .ins-barra{display:flex;position:fixed;inset:auto 0 0;z-index:30;align-items:center;justify-content:space-between;gap:14px;padding:10px 20px max(10px,env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid #dcdaea}
   .pg .ins-barra p{line-height:1.25}
   :where(.pg) .ins-barra b{display:block;font:700 20px/1.2 Manrope,sans-serif;letter-spacing:-.04em}
-  :where(.pg) .ins-barra s{margin-left:8px;font:400 14px/1 Inter,sans-serif;letter-spacing:0;color:#4a5a73}
-  :where(.pg) .ins-barra span{font-size:14px;color:#4a5a73}
-  .pg .ins-barra .bt{min-height:50px;padding:0 20px;font-size:15.5px}
+  :where(.pg) .ins-barra s{margin-left:8px;font:400 14px/1 Inter,sans-serif;letter-spacing:0;color:#1a1a1a}
+  :where(.pg) .ins-barra span{font-size:15px;color:#1a1a1a}
+  .pg .ins-barra .bt{min-height:50px;padding:0 20px;font-size:16px}
 }

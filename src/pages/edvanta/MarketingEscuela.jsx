@@ -151,7 +151,6 @@ export default function MarketingEscuela() {
 
         <Preguntas
           titulo="Lo que conviene saber antes de empezar"
-          desc="No prometemos fechas, certificados ni resultados que no estén confirmados."
           items={FAQ_MARKETING}
         />
       </main>

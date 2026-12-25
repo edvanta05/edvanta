@@ -99,7 +99,7 @@ export default function ContigoPlanes() {
             <div className="wrap">
               <div className="s2h">
                 <h2>Elige cómo quieres empezar</h2>
-                <p>Los valores son hipótesis de trabajo. No se cobran en esta versión y no deben tratarse como tarifas definitivas.</p>
+                <p>Son precios de prueba. Hoy no se cobran y pueden cambiar.</p>
               </div>
               <ul>
                 {PLANES.map((p) => {

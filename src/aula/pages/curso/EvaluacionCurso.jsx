@@ -17,6 +17,7 @@ import { useCourseData } from './CursoParticipante';
 import {
   Acciones, Anillo, Aviso, Barra, Boton, Cargando, Fallo, MarcoDeEntregas, Pildora, contar, fechaCorta, nota, plazoDe,
 } from '../../entregas/piezas';
+import { tituloDeActividad } from '../../entregas/consigna';
 
 const ICONO = { quiz: ClipboardCheck, actividad: FileText, foro: MessagesSquare };
 const TIPO = { quiz: 'Quiz', actividad: 'Actividad', foro: 'Foro' };
@@ -50,7 +51,7 @@ function delQuiz(a) {
 }
 
 function deLaActividad({ activity: a, state: s, submission }) {
-  const base = { tipo: 'actividad', id: a.id, titulo: a.title, peso: a.weight, prioridad: 2, vence: a.dueAt };
+  const base = { tipo: 'actividad', id: a.id, titulo: tituloDeActividad(a.title), peso: a.weight, prioridad: 2, vence: a.dueAt };
   if (s.rawStatus === 'requiere_ajustes') {
     return { ...base, grupo: 'hacer', prioridad: 0, tono: 'rv', estado: 'Devuelta con ajustes', siguiente: 'Tu docente te pidió ajustes. Corrige y envía una nueva versión.', accion: 'Corregir y reenviar' };
   }

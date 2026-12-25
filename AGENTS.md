@@ -300,6 +300,23 @@ Backend:
 - Frontend del perfil: `src/aula/pages/Perfil.jsx` (propio y de colega, con portada, foto sobre la portada, secciones con lápiz y «+», actividad, análisis privado, nivel del perfil y «Más perfiles para ti»), `src/aula/perfil/{datos.js,Recortar.jsx,Fotos.jsx,Editores.jsx,Secciones.jsx}`, estilos en `src/aula/aula-perfil.css` (todo bajo `.pf-pag` o `pf-*`: `.pf` ya existe en las fichas del sitio). Pruebas: `api/tests/perfil-profesional.test.js` y `src/__tests__/aula-perfil-profesional.test.js`.
 - Las fotos se recodifican en el navegador (sin EXIF ni GPS). La moderación de fotos depende de los reportes: no hay revisión automática de imágenes.
 
+## Actividades en grupo (aula)
+
+- Orden de la consigna (`src/aula/entregas/consigna.js`): «Actividad 1. Nombre», introducción sin título, «Caso de estudio», «Instrucciones», «Qué entregas». Se ordena al mostrar; el texto guardado no cambia. El nivel de Bloom no se muestra.
+- Preparar el borrador (PDF incluido), compartirlo y comentar está abierto a quien tenga acceso a la unidad. **La revisión y la nota del docente siguen siendo del certificado** (402 en `/submissions`).
+- Compartir guarda una copia y no cambia la nota. Los trabajos ajenos se ven solo después de compartir o enviar el propio.
+- La página es una sola columna (`src/aula/entregas/actividad.css`): leer, «Tu trabajo» con un único botón y «Tu grupo». La rúbrica, las fuentes y el certificado van plegados. No volver a sumar pasos, tarjetas ni pestañas de formato.
+- Los botones de entrega llevan dibujos del objeto real (`src/aula/entregas/dibujos.jsx`): hoja PDF, cuaderno y enlace. Un PDF subido muestra su primera página (`MiniaturaPdf`).
+- Backend: `api/lib/aula/actividad-grupo.js`, migración `276_aula_actividades_en_grupo.sql`, pruebas `api/tests/aula-actividad-grupo.test.js`. Frontend: `src/aula/entregas/GrupoDeActividad.jsx` y la vista docente `/aula/docente/curso/:courseId/actividad/:activityId`. Los reportes llegan a `/aula/admin/moderacion`.
+
+## Tipografía y texto de las páginas públicas (24-dic-2026)
+
+- Texto negro (`#111`, `#1a1a1a`; metadatos `#3a3a3a`). Títulos en `#152d60`.
+- Siempre h1 > h2 > h3: en escritorio h1 45–52 px, h2 hasta 38–41 px, h3 hasta 27 px. Un h2 no puede superar al h1 de la página.
+- Cuerpo desde 16 px; notas y formularios 14–15 px.
+- Sin frases que solo describen la sección o explican lo que Edvanta no hace. Los avisos legales, de salud y de afiliados se conservan.
+- Si cambian los estilos de la primera pantalla: `npm run build`, `npm run css:critico` y otra vez `npm run build`.
+
 ## Payment Flow
 
 1. User adds products to cart.

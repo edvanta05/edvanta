@@ -329,15 +329,15 @@ add('/carreras', 'Carreras farmacéuticas en Colombia | Edvanta', 'Carreras, mae
 
 add('/rutas', 'Rutas profesionales para químicos farmacéuticos | Edvanta', 'Explora rutas de aprendizaje conectadas con carreras, competencias, cursos y proyectos para construir tu perfil profesional farmacéutico.', { tipo: 'CollectionPage', seccion: 'Carreras', enlaces: [['Carreras', '/carreras'], ['Competencias', '/competencias'], ['Cursos', '/cursos']] });
 
-add('/recursos', 'Recursos profesionales farmacéuticos | Edvanta', 'Artículos, guías, plantillas, regulación, casos y lecturas conectados con carreras y competencias farmacéuticas.', { tipo: 'CollectionPage', h1: 'Encuentra contexto para aprender, aplicar y decidir mejor', seccion: 'Recursos', enlaces: [['Artículos', '/articulos'], ['Guías', '/guias'], ['Herramientas', '/herramientas']] });
+add('/recursos', 'Recursos profesionales farmacéuticos | Edvanta', 'Artículos, guías, plantillas, regulación, casos y lecturas conectados con carreras y competencias farmacéuticas.', { tipo: 'CollectionPage', h1: 'Recursos para tu trabajo farmacéutico', seccion: 'Recursos', enlaces: [['Artículos', '/articulos'], ['Guías', '/guias'], ['Herramientas', '/herramientas']] });
 
-add('/certificaciones', 'Certificaciones profesionales | Edvanta', 'Información editorial sobre proveedor, alcance, nivel y relación con carreras o competencias específicas.', { tipo: 'CollectionPage', h1: 'Evalúa certificaciones antes de invertir tiempo y dinero', seccion: 'Carreras', enlaces: [['Cursos', '/cursos'], ['Carreras', '/carreras'], ['Competencias', '/competencias']] });
+add('/certificaciones', 'Certificaciones profesionales | Edvanta', 'Compara quién certifica, qué cubre, el nivel y para qué carrera sirve.', { tipo: 'CollectionPage', h1: 'Evalúa certificaciones antes de invertir tiempo y dinero', seccion: 'Carreras', enlaces: [['Cursos', '/cursos'], ['Carreras', '/carreras'], ['Competencias', '/competencias']] });
 
-add('/oportunidades', 'Oportunidades profesionales | Edvanta', 'Empleo, prácticas, investigación, becas, eventos y retos conectados con carreras y competencias farmacéuticas.', { tipo: 'CollectionPage', h1: 'Encuentra oportunidades con contexto y fuente verificable', seccion: 'Carreras', enlaces: [['Carreras', '/carreras'], ['Rutas', '/rutas'], ['Empleo', '/empleo']] });
+add('/oportunidades', 'Oportunidades profesionales | Edvanta', 'Empleo, prácticas, investigación, becas y eventos, con el enlace a la fuente original.', { tipo: 'CollectionPage', h1: 'Oportunidades para químicos farmacéuticos', seccion: 'Carreras', enlaces: [['Carreras', '/carreras'], ['Rutas', '/rutas'], ['Empleo', '/empleo']] });
 
 add('/conecta', 'Conecta con objetivos profesionales | Edvanta', 'Explora grupos, proyectos, investigación, mentoría y retos organizados alrededor de metas profesionales farmacéuticas.', { tipo: 'CollectionPage', seccion: 'Comunidad', enlaces: [['Proyectos', '/proyectos'], ['Oportunidades', '/oportunidades'], ['Comunidad', '/comunidad']] });
 
-add('/proyectos', 'Proyectos para construir evidencia | Edvanta', 'Proyectos educativos, de investigación, innovación y retos que declaran su alcance y las competencias que permiten practicar.', { tipo: 'CollectionPage', h1: 'Construye evidencia con proyectos claramente identificados', seccion: 'Carreras', enlaces: [['Rutas', '/rutas'], ['Competencias', '/competencias'], ['Conecta', '/conecta']] });
+add('/proyectos', 'Proyectos para construir evidencia | Edvanta', 'Proyectos educativos, de investigación e innovación. Cada uno dice qué competencias practicas.', { tipo: 'CollectionPage', h1: 'Proyectos farmacéuticos para tu portafolio', seccion: 'Carreras', enlaces: [['Rutas', '/rutas'], ['Competencias', '/competencias'], ['Conecta', '/conecta']] });
 
 const legales = [
   ['privacidad', 'Política de privacidad', 'Cómo Edvanta recopila, usa y protege los datos personales de quienes usan sus cursos, recursos y herramientas.'],
@@ -625,7 +625,7 @@ for (const p of [...GRUPOS_VADEMECUM, ...MONOGRAFIAS]) {
 add('/comunidad', 'Comunidad de químicos farmacéuticos | Edvanta', 'Comunidad gratuita de químicos farmacéuticos: temas de farmacia clínica, calidad, regulatorio y carrera, webinars y recursos para aplicar lo que sabes.', {
   tipo: 'CollectionPage',
   seccion: 'Comunidad',
-  h1: 'La comunidad de químicos farmacéuticos para crecer con criterio',
+  h1: 'Comunidad de químicos farmacéuticos',
   contenido: contenidoComunidadQF(),
   enlaces: [['Temas de la comunidad', '/comunidad/temas'], ['Webinars', '/webinars'], ['Cursos', '/cursos'], ['Instituciones', '/instituciones'], ['Edvanta Contigo', '/contigo']],
   extraJsonLd: [{

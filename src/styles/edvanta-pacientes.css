@@ -8,16 +8,16 @@
    ============================================================ */
 /* El contenedor de las páginas de Contigo (antes en contigo.css, que ya
    no se carga con todo el sitio) */
-.contigo-page{background:#fff;color:#14233f}
+.contigo-page{background:#fff;color:#111}
 .pg.pc [hidden]{display:none!important}
 :where(.pg.pc) picture{display:contents}
 :where(.pg.pc) .pc-fuera{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 /* Migas de pan */
-:where(.pg.pc) .pc-migas{border-bottom:1px solid #e9e9f3;font-size:14px}
+:where(.pg.pc) .pc-migas{border-bottom:1px solid #e9e9f3;font-size:15px}
 :where(.pg.pc) .pc-migas ol{display:flex;flex-wrap:wrap;align-items:center;gap:0 8px}
 :where(.pg.pc) .pc-migas li{display:flex;align-items:center;gap:8px;color:#152d60}
-:where(.pg.pc) .pc-migas a{display:flex;align-items:center;min-height:44px;color:#4a5a73;font-weight:500}
+:where(.pg.pc) .pc-migas a{display:flex;align-items:center;min-height:44px;color:#1a1a1a;font-weight:500}
 :where(.pg.pc) .pc-migas a:hover{color:#1f666c;text-decoration:underline}
 :where(.pg.pc) .pc-migas .i{width:14px;height:14px;color:#8a93a8}
 
@@ -34,7 +34,7 @@
 
 /* Lista con visto bueno */
 :where(.pg.pc) .pc-si{display:grid;gap:14px;margin-top:30px!important}
-:where(.pg.pc) .pc-si li{display:flex;gap:13px;align-items:flex-start;color:#33455f;font-size:17px}
+:where(.pg.pc) .pc-si li{display:flex;gap:13px;align-items:flex-start;color:#1a1a1a;font-size:17px}
 :where(.pg.pc) .pc-si .i{width:26px;height:26px;padding:5.5px;border-radius:50%;background:#c7e8e9;color:#215f64;stroke-width:2.6}
 
 :where(.pg.pc) .pc-si li:not(:last-child):before{display:none}
@@ -44,7 +44,7 @@
 /* Datos en pares: valoración y planes */
 :where(.pg.pc) .pc-dl{margin:18px 0 26px}
 :where(.pg.pc) .pc-dl div{display:flex;justify-content:space-between;gap:18px;padding:15px 0;border-bottom:1px solid #dddeeb}
-:where(.pg.pc) .pc-dl dt{color:#44566e}
+:where(.pg.pc) .pc-dl dt{color:#1a1a1a}
 :where(.pg.pc) .pc-dl dd{margin:0;font-weight:600;text-align:right}
 
 /* Preguntas frecuentes */
@@ -59,7 +59,7 @@
 :where(.pg.pc) .pc-faq details>p{max-width:46em;padding-bottom:26px;font-size:17px}
 
 /* Ebooks: la misma estantería, con todo el catálogo */
-:where(.pg.pc) .shg p{font-size:15px;line-height:1.5;margin-bottom:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+:where(.pg.pc) .shg p{font-size:16px;line-height:1.5;margin-bottom:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 :where(.pg.pc) .shg>a{display:flex;flex-direction:column;align-items:flex-start}
 :where(.pg.pc) .shg .bk3{width:100%;position:relative}
 :where(.pg.pc) .shg .ul{margin-top:auto}
@@ -69,9 +69,9 @@
 :where(.pg.pc) .dr7 li{border-top:1px solid #bcd0d6;padding-bottom:18px}
 :where(.pg.pc) .dr7 li>a{border-top:0;height:auto;padding:24px 0 6px}
 :where(.pg.pc) .dr7 li b{font-size:25px}
-:where(.pg.pc) .dr7 em strong{display:block;color:#33455f;font-weight:600;margin-bottom:3px}
+:where(.pg.pc) .dr7 em strong{display:block;color:#1a1a1a;font-weight:600;margin-bottom:3px}
 :where(.pg.pc) .pc-acc{display:flex;flex-wrap:wrap;gap:0 26px;padding-left:76px}
-.pg.pc .pc-acc a{border:0;padding:0;height:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:15.5px;color:#215f64}
+.pg.pc .pc-acc a{border:0;padding:0;height:auto;display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;font-size:16px;color:#215f64}
 .pg.pc .pc-acc a:hover{color:#152d60;text-decoration:underline}
 :where(.pg.pc) .pc-acc .i{width:18px;height:18px}
 :where(.pg.pc) .pc-cta{margin-top:24px!important}
@@ -88,7 +88,7 @@
 /* Planes: el quinto va como franja al pie de la tabla */
 :where(.pg.pc) .pl2 .num small{display:block;font:600 15px/1.3 Inter,sans-serif;letter-spacing:0;margin-top:6px}
 :where(.pg.pc) .pl2 .num{line-height:1.2}
-:where(.pg.pc) .pl2 li p+p{margin-top:-16px;font-size:14.5px}
+:where(.pg.pc) .pl2 li p+p{margin-top:-16px;font-size:15px}
 :where(.pg.pc) .pl2 .pc-franja{grid-column:1/-1;border-left:0!important;border-top:1px solid #dddeeb;display:grid;grid-template-columns:54px 1.1fr 1fr 1.4fr auto;gap:28px;align-items:center;padding:26px 28px}
 :where(.pg.pc) .pc-franja .ci{margin:0}
 :where(.pg.pc) .pc-franja h3{margin:4px 0 0;min-height:0}
@@ -115,7 +115,7 @@
 :where(.pg.pc) .pc-ht.dos .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:6%;align-items:center}
 :where(.pg.pc) .pc-ht.dos .tx{width:auto}
 :where(.pg.pc) .pc-ht .pc-nota{margin-top:26px!important}
-:where(.pg.pc) .pc-nota.caja{background:#f1effa;border-radius:20px;padding:18px 22px;font-size:15.5px;color:#33455f}
+:where(.pg.pc) .pc-nota.caja{background:#f1effa;border-radius:20px;padding:18px 22px;font-size:16px;color:#1a1a1a}
 .pg.pc .pc-nota.caja strong{color:#152d60}
 .pg.pc .pc-nota.bien{background:#e2f3f2;color:#152d60}
 .pg.pc .pc-nota.mal{background:#fdeeee;color:#8a1c1c}
@@ -130,11 +130,11 @@
 :where(.pg.pc) .pc-caja .pc-dl{margin-bottom:0}
 :where(.pg.pc) .pc-caja>.ci{margin-bottom:18px}
 :where(.pg.pc) .pc-par{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px 84px;align-items:start}
-:where(.pg.pc) .pc-par .s2h h2{font-size:clamp(29px,3vw,44px)}
+:where(.pg.pc) .pc-par .s2h h2{font-size:clamp(27px,2.8vw,38px)}
 :where(.pg.pc) .pc-no{display:grid;gap:8px;margin-top:12px!important}
-:where(.pg.pc) .pc-no li{display:flex;gap:10px;font-size:15px;color:#44566e}
+:where(.pg.pc) .pc-no li{display:flex;gap:10px;font-size:16px;color:#1a1a1a}
 :where(.pg.pc) .pc-no li:before{content:"";flex:none;width:6px;height:6px;margin-top:.62em;border-radius:50%;background:#8a93a8}
-:where(.pg.pc) .pc-pre{margin-top:26px!important;font-size:13.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4a5a73}
+:where(.pg.pc) .pc-pre{margin-top:26px!important;font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#1a1a1a}
 
 /* Franja corta: texto y botón en una fila */
 :where(.pg.pc) .s2.pc-corta{padding:60px 0}
@@ -174,7 +174,7 @@
 
 /* Enlaces en píldora (fichas de medicamentos) */
 :where(.pg.pc) .pc-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px!important}
-:where(.pg.pc) .pc-chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #b3aed0;border-radius:30px;background:#fff;font-weight:600;font-size:15px;transition:background .2s,border-color .2s}
+:where(.pg.pc) .pc-chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #b3aed0;border-radius:30px;background:#fff;font-weight:600;font-size:16px;transition:background .2s,border-color .2s}
 :where(.pg.pc) .pc-chips a:hover{background:#c9ecee;border-color:#c9ecee;color:#152d60}
 
 /* Paneles de «Atención, herramientas y planes» del inicio: un .pg dentro
@@ -231,7 +231,7 @@
   :where(.pg.pc) .bt{white-space:normal;line-height:1.25;text-align:left}
   :where(.pg.pc) .dr4.pc-cuatro .pc-lis{grid-template-columns:minmax(0,1fr)}
   :where(.pg.pc) .pc-acc{padding-left:70px;gap:0 14px}
-  .pg.pc .pc-acc a{font-size:15px}
+  .pg.pc .pc-acc a{font-size:16px}
   :where(.pg.pc) .kt li{grid-template-columns:104px minmax(0,1fr);align-items:start}
   :where(.pg.pc) .kt .bt{gap:10px;padding-left:20px}
   :where(.pg.pc) .pl2 .pc-franja{display:flex;align-items:flex-start;gap:0;padding:38px 28px 32px}

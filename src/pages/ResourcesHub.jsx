@@ -110,9 +110,9 @@ export default function ResourcesHub() {
           migas={[{ label: 'Inicio', to: '/' }, { label: 'Recursos' }]}
           icono={Library}
           etiqueta="Biblioteca profesional"
-          titulo={<>Encuentra contexto para <em>aprender, aplicar y decidir mejor</em></>}
+          titulo={<>Recursos para tu <em>trabajo farmacéutico</em></>}
           talla="sm"
-          lead="Recursos conectados con problemas profesionales concretos, fuentes identificables y próximos pasos útiles."
+          lead="Artículos, guías, plantillas y regulación, con sus fuentes."
           buscador={{ etiqueta: 'Busca un tipo de recurso', valor: q, onCambio: setQ, sugerencias: ['Guías', 'Plantillas', 'Regulación'] }}
           ficha={{ icono: Landmark, linea: 'ICH, EMA, FDA, OMS e INVIMA', destacado: 'Fuentes identificables' }}
         />

@@ -516,7 +516,13 @@ async function activityDetail(db, user, courseId, activityId, { now = new Date()
       [submission.id],
     )
     : [];
+  // Nombre y peso de lo que subió, para que reconozca su PDF al volver.
+  const fileIds = [...new Set([submission?.draft_file_id, ...revisions.map((r) => r.file_id)].filter(Boolean))];
+  const files = fileIds.length
+    ? await many(db, 'SELECT id, original_name, size_bytes, extension FROM aula_files WHERE id = ANY($1::bigint[])', [fileIds])
+    : [];
   return {
+    files: Object.fromEntries(files.map((f) => [f.id, { name: f.original_name, size: Number(f.size_bytes), extension: f.extension }])),
     activity: {
       id: activity.id, moduleId: activity.module_id, title: activity.title,
       instructionsHtml: activity.instructions_html, caseHtml: activity.case_html || '',
@@ -1222,6 +1228,15 @@ export async function teacherCourseOverview(db, user, courseId) {
       ORDER BY at.submitted_at DESC NULLS LAST`,
     [courseId],
   );
+  const activities = await many(
+    db,
+    `SELECT a.id, a.title,
+            (SELECT count(*)::int FROM aula_actividad_compartidas s WHERE s.activity_id = a.id AND s.estado = 'publicado') AS shared,
+            (SELECT count(*)::int FROM aula_actividad_comentarios c WHERE c.activity_id = a.id AND c.estado = 'publicado') AS comments
+       FROM aula_activities a
+      WHERE a.course_id = $1 AND a.deleted_at IS NULL AND a.status = 'publicado' ORDER BY a.sort_order, a.id`,
+    [courseId],
+  );
   const forums = await many(
     db,
     `SELECT f.id, f.title, f.weight,
@@ -1250,6 +1265,7 @@ export async function teacherCourseOverview(db, user, courseId) {
       submittedAt: a.submitted_at, assessmentTitle: a.assessment_title,
       student: authorName(a), email: a.email,
     })),
+    activities,
     forums: forums.map((f) => ({
       id: f.id, title: f.title, weight: f.weight === null ? null : Number(f.weight),
       posts: f.posts, grades: f.grades,

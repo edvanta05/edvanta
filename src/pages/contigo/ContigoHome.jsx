@@ -341,7 +341,6 @@ export default function ContigoHome() {
           id="servicios"
           eyebrow="Edvanta Contigo"
           titulo="Atención, herramientas y planes"
-          desc="Ábrelos cuando los necesites."
           servicios={servicios}
           anclas={{ 'mi-cuidado': 'mi-cuidado' }}
         />
