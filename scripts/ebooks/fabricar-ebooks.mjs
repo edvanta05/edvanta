@@ -1,0 +1,375 @@
+#!/usr/bin/env node
+/**
+ * ============================================================
+ *  Fábrica de ebooks de Edvanta
+ *
+ *  Arma, diseña y exporta en PDF ebooks y colecciones para cuatro
+ *  públicos (pacientes, químicos farmacéuticos, estudiantes técnicos y
+ *  estudiantes universitarios) a partir de contenido ya escrito y citado:
+ *  las clases del Aula en el formato de diciembre de 2026 y las guías de
+ *  condición de Edvanta Contigo. Las imágenes son figuras de revistas
+ *  científicas de acceso abierto, curadas como las de las clases.
+ *
+ *  Qué se publica y para quién: contenido/ebooks/plan.mjs.
+ *  Cómo funciona y cómo se activa un producto: docs/EBOOKS.md.
+ *
+ *  Uso:
+ *    node scripts/ebooks/fabricar-ebooks.mjs                 todo
+ *    node scripts/ebooks/fabricar-ebooks.mjs --plan          solo lista lo que saldría
+ *    node scripts/ebooks/fabricar-ebooks.mjs --publico pacientes
+ *    node scripts/ebooks/fabricar-ebooks.mjs --coleccion farmacoterapia-de-la-diabetes-guia-profesional
+ *    node scripts/ebooks/fabricar-ebooks.mjs --ebook vih-guia-para-pacientes
+ *    node scripts/ebooks/fabricar-ebooks.mjs --sin-pdf       catálogo y HTML, sin imprimir
+ *    node scripts/ebooks/fabricar-ebooks.mjs --paralelo 3
+ *
+ *  Salida:
+ *    salida/ebooks/pdf/<colección>/<ebook>.pdf   (no se versiona: son productos)
+ *    salida/ebooks/html/<ebook>.html             (el mismo libro, para revisar)
+ *    salida/ebooks/index.html                    (vitrina local de todo lo generado)
+ *    public/img/ebooks/<ebook>.webp              (portada para la tienda)
+ *    src/data/ebooks/catalogo.js                 (colecciones y productos para el sitio)
+ * ============================================================
+ */
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import QRCode from 'qrcode';
+import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS } from '../../contenido/ebooks/plan.mjs';
+import { IMAGENES_DE_PACIENTES, PIES_REVISADOS } from '../../contenido/ebooks/imagenes-pacientes.mjs';
+import { LICENCIAS } from '../../api/lib/experiencia-piezas.js';
+import { cargarCursosDelAula } from './lib/fuente-aula.mjs';
+import { cargarCondiciones } from './lib/fuente-condiciones.mjs';
+import { libroDeAula, libroDePaciente } from './lib/ediciones.mjs';
+import { htmlDelLibro } from './lib/maqueta.mjs';
+import { cargarSvg } from './lib/svg.mjs';
+import { abrirNavegador, imprimir, preparadorDeImagenes } from './lib/pdf.mjs';
+import { esc, sinCitas, NUMEROS, minuscula, inicialMinuscula } from './lib/texto.mjs';
+
+const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
+const SALIDA = path.join(RAIZ, 'salida', 'ebooks');
+const PORTADAS = path.join(RAIZ, 'public', 'img', 'ebooks');
+const CATALOGO = path.join(RAIZ, 'src', 'data', 'ebooks', 'catalogo.js');
+const SITIO = 'https://edvanta.co';
+const HOY = new Date().toISOString().slice(0, 10);
+
+const args = process.argv.slice(2);
+const opcion = (n) => { const i = args.indexOf(`--${n}`); return i >= 0 ? args[i + 1] : null; };
+const bandera = (n) => args.includes(`--${n}`);
+
+const SUFIJO = { profesionales: 'guia-profesional', universitarios: 'guia-de-estudio', estudiantes: 'cuaderno-de-repaso', pacientes: 'guia-para-pacientes' };
+const MARCA_DE_PUBLICO = { universitarios: 'estudio', estudiantes: 'estudio' };
+
+/* ── 1. Plan: qué volúmenes y colecciones salen ─────────────────── */
+
+async function planear() {
+  const { cursos, avisos } = await cargarCursosDelAula(RAIZ);
+  const specs = [];
+  for (const curso of cursos) {
+    const cfg = COLECCIONES_DE_AULA[curso.slug];
+    if (!cfg) { avisos.push(`${curso.slug}: no está en COLECCIONES_DE_AULA (contenido/ebooks/plan.mjs); se omite.`); continue; }
+    const base = curso.slug.replace(/^curso-de-/, '');
+    const completas = curso.unidades.filter((u) => u.completa);
+    const incompletas = curso.unidades.filter((u) => !u.completa);
+    if (incompletas.length) avisos.push(`${curso.slug}: unidades sin todas sus clases en el formato nuevo, todavía sin volumen: ${incompletas.map((u) => u.numero).join(', ')}`);
+    if (!completas.length) continue;
+    for (const [publico, ed] of Object.entries(EDICIONES_DE_AULA)) {
+      const agrupar = AGRUPAR_POR_CURSO.has(curso.slug) ? 'curso' : ed.agrupar;
+      const coleccion = { slug: `${base}-${SUFIJO[publico]}`, nombre: cfg.nombre, area: cfg.area, publico };
+      const marca = MARCA_DE_PUBLICO[publico] || cfg.marca;
+      const grupos = agrupar === 'curso' ? [completas] : completas.map((u) => [u]);
+      grupos.forEach((unidades, i) => {
+        const vol = grupos.length > 1 ? { n: i + 1, de: grupos.length } : null;
+        const caps = unidades.flatMap((u) => u.clases);
+        const titulo = agrupar === 'curso' ? cfg.nombre : unidades[0].titulo;
+        const rango = `capítulos ${caps[0].n} a ${caps.at(-1).n}`;
+        specs.push({
+          tipo: 'aula', publico, curso, unidades, marca, coleccion, volumen: vol,
+          slug: vol ? `${coleccion.slug}-vol-${vol.n}` : coleccion.slug,
+          titulo,
+          subtitulo: agrupar === 'curso'
+            ? `${unidades.length === curso.unidades.length ? 'El curso completo' : `${unidades.length} unidades`} en ${caps.length} capítulos, del ${curso.titulo}`
+            : `Unidad ${unidades[0].numero} del ${curso.titulo}: ${rango}`,
+        });
+      });
+    }
+  }
+  for (const g of cargarCondiciones()) {
+    const col = COLECCIONES_DE_PACIENTES[g.tipo];
+    if (!col) { avisos.push(`${g.slug}: tipo ${g.tipo} sin colección de pacientes; se omite.`); continue; }
+    specs.push({
+      tipo: 'paciente', publico: 'pacientes', g, marca: 'contigo',
+      coleccion: { slug: col.slug, nombre: col.nombre, area: col.area, publico: 'pacientes' },
+      volumen: null,
+      slug: `${g.slug}-${SUFIJO.pacientes}`,
+      titulo: g.nombre,
+      subtitulo: 'Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia',
+    });
+  }
+  return { specs, avisos };
+}
+
+/* ── 2. Controles antes de imprimir ─────────────────────────────── */
+
+const DOSIS = /\b\d+(?:[.,]\d+)?\s?(?:mg|mcg|µg|ug|g\/d[ií]a|mL|ml|UI|U\/kg|mg\/kg)\b/;
+
+function controlar(spec, libro, html) {
+  const fallos = [];
+  for (const m of libro.creditos) {
+    const c = m.credito;
+    if (!c?.fuente || !c?.url || !LICENCIAS[c.licencia]) fallos.push(`imagen ${m.src} sin crédito completo o con licencia no permitida (${c?.licencia})`);
+  }
+  if (spec.publico === 'pacientes') {
+    const texto = html.replace(/<[^>]+>/g, ' ');
+    const m = texto.match(DOSIS);
+    if (m) fallos.push(`la guía para pacientes menciona una dosis («${m[0]}»)`);
+    if (!libro.creditos.length) fallos.push('la guía para pacientes no tiene imágenes de revista curadas (contenido/ebooks/imagenes-pacientes.mjs)');
+  }
+  if (spec.tipo === 'aula' && !libro.creditos.length) fallos.push('el volumen no tiene imágenes de revista');
+  return fallos;
+}
+
+/* ── 3. Armar un libro ──────────────────────────────────────────── */
+
+function cuentas(libro) {
+  const caps = libro.capitulos;
+  return {
+    capitulos: caps.length,
+    figuras: caps.reduce((s, c) => s + (c.figuras || 0), 0),
+    imagenes: new Set(libro.creditos.map((m) => m.src)).size,
+    referencias: libro.referencias ?? caps.reduce((s, c) => s + (c.refs || 0), 0),
+  };
+}
+
+function descripcion(spec, n) {
+  if (spec.publico === 'pacientes') {
+    return `Guía para pacientes y cuidadores sobre ${spec.g.el}: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con ${n.imagenes === 1 ? 'una imagen de revista científica explicada' : `${n.imagenes} imágenes de revistas científicas explicadas`} en lenguaje claro.`;
+  }
+  const tema = spec.unidades.length === 1 ? inicialMinuscula(spec.unidades[0].titulo) : minuscula(spec.coleccion.nombre);
+  const que = {
+    profesionales: `Guía profesional para químicos farmacéuticos sobre ${tema}: ${n.capitulos} capítulos con lectura citada en normas Vancouver (${n.referencias} referencias), ${n.figuras} figuras para decidir, ${n.imagenes} imágenes de revistas científicas, ejemplos resueltos, casos con respuesta razonada y errores frecuentes.`,
+    universitarios: `Guía de estudio para estudiantes de Química Farmacéutica sobre ${tema}: ${n.capitulos} capítulos con objetivos, conceptos clave, lectura citada (${n.referencias} referencias), ${n.figuras} figuras, ${n.imagenes} imágenes de revistas, pausas de comprobación, práctica con pistas, glosario, plan de estudio y solucionario.`,
+    estudiantes: `Cuaderno de repaso de ${tema} para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: ${n.capitulos} capítulos con conceptos clave, mapas para repasar, figuras clave, ${n.imagenes} imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.`,
+  };
+  return que[spec.publico];
+}
+
+function datosPortada(spec, n) {
+  if (spec.publico === 'pacientes') return [[String(n.capitulos), 'secciones en lenguaje claro'], [String(n.imagenes), n.imagenes === 1 ? 'imagen de revista explicada' : 'imágenes de revistas explicadas'], ['0', 'dosis: eso lo decide tu equipo']];
+  return [[String(n.capitulos), 'capítulos'], [String(n.figuras), 'figuras y tablas'], [String(n.imagenes), 'imágenes de revistas'], [String(n.referencias), 'referencias citadas']];
+}
+
+function portadaDe(spec, libro) {
+  if (spec.tipo === 'paciente') return libro.creditos[0] || null;
+  for (const u of spec.unidades) for (const c of u.clases) {
+    const m = (c.datos.ilustraciones || []).find((x) => x.tipo === 'revista' && x.despuesDe === 0 && x.credito);
+    if (m && m.ancho >= 900) return m;
+  }
+  return libro.creditos.find((m) => m.ancho >= 900) || libro.creditos[0] || null;
+}
+
+async function armar(spec, ctx, hermanos) {
+  const libro = spec.tipo === 'aula'
+    ? libroDeAula({ publico: spec.publico, curso: spec.curso, unidades: spec.unidades, volumen: spec.volumen, coleccion: spec.coleccion, ctx })
+    : libroDePaciente({ g: spec.g, imagenes: IMAGENES_DE_PACIENTES[spec.g.slug] || [], ctx });
+  const n = cuentas(libro);
+  const revision = spec.tipo === 'aula' ? spec.curso.revision : (spec.g.revision ? { nombre: spec.g.revision.nombre, fecha: spec.g.revision.fecha } : null);
+  // Lo que todavía no revisó Karla aunque el texto de origen sí lo esté.
+  const pendiente = revision && spec.tipo !== 'aula' && (IMAGENES_DE_PACIENTES[spec.g.slug] || []).length && !PIES_REVISADOS[spec.g.slug]
+    ? 'los pies de las imágenes de revista, escritos para esta edición' : null;
+  const curso = spec.curso;
+  const meta = {
+    ...libro,
+    slug: spec.slug,
+    publico: spec.publico,
+    publicoNombre: `Para ${PUBLICOS[spec.publico].nombre.charAt(0).toLowerCase()}${PUBLICOS[spec.publico].nombre.slice(1)}`,
+    edicion: PUBLICOS[spec.publico].edicion,
+    marca: MARCAS[spec.marca],
+    coleccion: spec.coleccion,
+    volumen: spec.volumen,
+    titulo: spec.titulo,
+    tituloCorto: spec.volumen ? `${spec.coleccion.nombre} · Vol. ${spec.volumen.n}` : spec.titulo,
+    subtitulo: spec.subtitulo,
+    descripcion: descripcion(spec, n),
+    datosPortada: datosPortada(spec, n),
+    portada: portadaDe(spec, libro),
+    revision,
+    pendiente,
+    fechaTexto: curso?.fechaTexto || null,
+    fecha: HOY,
+    continuo: spec.publico === 'pacientes',
+    hermanos,
+    origen: spec.tipo === 'aula'
+      ? `Contenido de las clases ${libro.capitulos[0].numero} a ${libro.capitulos.at(-1).numero} del ${curso.titulo}, en el Aula de Edvanta (${SITIO}/${curso.slug}). Cada capítulo cita sus fuentes en normas Vancouver; los artículos se verificaron en PubMed o por su DOI y las normas en el normograma oficial.`
+      : `Contenido de la guía «${spec.g.nombre}: síntomas, tratamiento y medicamentos» de Edvanta Contigo (${SITIO}${spec.g.articulo}), verificada en MedlinePlus en español y en las fichas técnicas de cada medicamento.`,
+    cta: spec.tipo === 'aula'
+      ? { titulo: `Estudia el ${curso.titulo.replace(/^Curso de /, 'curso de ')}`, texto: 'Clases, evaluaciones, casos y certificado en el Aula de Edvanta.', url: `${SITIO}/${curso.slug}` }
+      : { titulo: 'Sigue acompañado en Edvanta Contigo', texto: 'La guía en línea, las fichas de cada medicamento y las comunidades de pacientes y cuidadores.', url: `${SITIO}${spec.g.articulo}` },
+  };
+  const qr = await QRCode.toString(meta.cta.url, { type: 'svg', margin: 0, color: { dark: '#0d1a33', light: '#ffffff' } });
+  const html = htmlDelLibro(meta, { raiz: RAIZ, img: ctx.img, qr });
+  return { meta, html, n };
+}
+
+/* ── 4. Catálogo para el sitio y vitrina local ─────────────────── */
+
+function entradaDeCatalogo(spec, meta, n, impreso) {
+  return {
+    id: spec.slug,
+    slug: spec.slug,
+    titulo: meta.titulo,
+    subtitulo: meta.subtitulo,
+    publico: spec.publico,
+    edicion: meta.edicion,
+    marca: spec.marca,
+    coleccion: spec.coleccion.slug,
+    volumen: spec.volumen,
+    descripcion: meta.descripcion,
+    portada: `/img/ebooks/${spec.slug}.webp`,
+    ...n,
+    paginas: impreso?.paginas ?? null,
+    cursoRelacionado: spec.curso ? `/${spec.curso.slug}` : null,
+    guiaEnLinea: spec.g ? spec.g.articulo : null,
+    revision: meta.revision ? { nombre: meta.revision.nombre, fecha: meta.revision.fecha } : null,
+    estado: meta.revision && !meta.pendiente ? 'revisado' : 'pendiente-de-revision',
+    pendienteDeRevision: meta.pendiente || (meta.revision ? null : 'todo el texto'),
+    precio: PRECIOS[spec.slug] ?? null,
+    moneda: 'COP',
+    generadoEl: HOY,
+  };
+}
+
+function escribirCatalogo(entradas) {
+  const colecciones = [];
+  for (const e of entradas) {
+    let c = colecciones.find((x) => x.slug === e.coleccion);
+    if (!c) {
+      const spec = e._spec;
+      c = { slug: e.coleccion, nombre: spec.coleccion.nombre, area: spec.coleccion.area, publico: e.publico, edicion: e.edicion, marca: e.marca, ebooks: [] };
+      colecciones.push(c);
+    }
+    c.ebooks.push(e.slug);
+  }
+  const ebooks = entradas.map(({ _spec, ...e }) => e);
+  mkdirSync(path.dirname(CATALOGO), { recursive: true });
+  writeFileSync(CATALOGO, `/**
+ * Catálogo de ebooks de Edvanta: colecciones y productos por público.
+ * ARCHIVO GENERADO por scripts/ebooks/fabricar-ebooks.mjs: no se edita a
+ * mano. Qué se publica se decide en contenido/ebooks/plan.mjs.
+ *
+ * Un ebook se vende solo cuando tiene revisión (estado 'revisado'),
+ * precio decidido por Karla y archivo de entrega en api/lib/descargas.js.
+ * Los PDF no viven en el repositorio (es público): salen en salida/ebooks/.
+ */
+export const PUBLICOS_EBOOKS = ${JSON.stringify(Object.fromEntries(Object.entries(PUBLICOS).map(([k, v]) => [k, { nombre: v.nombre, edicion: v.edicion, corto: v.corto, descripcion: v.descripcion }])), null, 2)};
+
+export const COLECCIONES_EBOOKS = ${JSON.stringify(colecciones, null, 2)};
+
+export const EBOOKS = ${JSON.stringify(ebooks, null, 2)};
+
+/** Ebooks que ya se pueden vender: revisados y con precio. */
+export const ebooksALaVenta = () => EBOOKS.filter((e) => e.estado === 'revisado' && e.precio);
+
+export const ebooksDeColeccion = (slug) => EBOOKS.filter((e) => e.coleccion === slug);
+`);
+  return colecciones;
+}
+
+function escribirVitrina(entradas, colecciones) {
+  const porPublico = Object.keys(PUBLICOS).map((p) => {
+    const cols = colecciones.filter((c) => c.publico === p);
+    if (!cols.length) return '';
+    return `<h2>${esc(PUBLICOS[p].edicion)} <small>${esc(PUBLICOS[p].nombre)}</small></h2>${cols.map((c) => `<h3>${esc(c.nombre)}</h3><div class="fila">${c.ebooks.map((s) => {
+      const e = entradas.find((x) => x.slug === s);
+      return `<a class="libro" href="pdf/${esc(e.coleccion)}/${esc(e.slug)}.pdf"><img src="../../public${esc(e.portada)}" alt=""><span>${e.volumen ? `Vol. ${e.volumen.n} · ` : ''}${esc(e.titulo)}</span><small>${e.paginas ?? '?'} páginas · ${e.imagenes} imágenes · ${e.estado}</small></a>`;
+    }).join('')}</div>`).join('')}`;
+  }).join('');
+  writeFileSync(path.join(SALIDA, 'index.html'), `<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>Vitrina de ebooks de Edvanta</title><style>body{font:15px/1.5 Inter,system-ui,sans-serif;margin:32px;color:#14233f}h1{color:#031d5c}h2{margin-top:40px;color:#082e86}h2 small{font-weight:500;color:#4a5a73;font-size:14px;margin-left:8px}h3{margin:22px 0 8px}.fila{display:flex;flex-wrap:wrap;gap:16px}.libro{width:170px;text-decoration:none;color:inherit}.libro img{width:170px;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.18)}.libro span{display:block;font-weight:650;font-size:13px;margin-top:6px}.libro small{color:#4a5a73;font-size:11px}</style><h1>Vitrina de ebooks de Edvanta</h1><p>${entradas.length} ebooks en ${colecciones.length} colecciones, generados el ${HOY}.</p>${porPublico}</html>`);
+}
+
+/* ── 5. Correr ──────────────────────────────────────────────────── */
+
+async function main() {
+  const { specs: todos, avisos } = await planear();
+  for (const a of avisos) console.warn(`Aviso: ${a}`);
+  const filtro = (s) => (!opcion('publico') || s.publico === opcion('publico'))
+    && (!opcion('coleccion') || s.coleccion.slug === opcion('coleccion'))
+    && (!opcion('ebook') || s.slug === opcion('ebook'));
+  const specs = todos.filter(filtro);
+  const hermanosDe = (s) => todos.filter((x) => x.coleccion.slug === s.coleccion.slug).map((x) => ({ slug: x.slug, titulo: x.titulo, volumen: x.volumen }));
+
+  if (bandera('plan')) {
+    const porCol = new Map();
+    for (const s of specs) porCol.set(s.coleccion.slug, [...(porCol.get(s.coleccion.slug) || []), s]);
+    for (const [col, ss] of porCol) console.log(`${col} (${PUBLICOS[ss[0].publico].edicion}, ${ss.length})\n${ss.map((s) => `  ${s.slug} · ${s.titulo}`).join('\n')}`);
+    console.log(`\n${specs.length} ebooks en ${porCol.size} colecciones.`);
+    return;
+  }
+  if (!specs.length) throw new Error('Ningún ebook coincide con el filtro.');
+
+  for (const d of ['pdf', 'html']) mkdirSync(path.join(SALIDA, d), { recursive: true });
+  mkdirSync(PORTADAS, { recursive: true });
+  const svg = await cargarSvg(RAIZ);
+  const imagenes = preparadorDeImagenes(RAIZ, path.join(SALIDA, '.imagenes'));
+  const ctx = { svg, img: (src) => imagenes.ruta(src) };
+
+  // Armar todos primero (rápido) y controlar; luego imprimir en paralelo.
+  const libros = [];
+  let fallidos = 0;
+  for (const spec of specs) {
+    const { meta, html, n } = await armar(spec, ctx, hermanosDe(spec));
+    const fallos = controlar(spec, meta, html);
+    if (fallos.length) { fallidos++; console.error(`✗ ${spec.slug}\n  ${fallos.join('\n  ')}`); continue; }
+    libros.push({ spec, meta, html, n });
+  }
+  await imagenes.listo();
+
+  const impresos = new Map();
+  if (!bandera('sin-pdf')) {
+    const navegador = await abrirNavegador();
+    const paralelo = Math.max(1, Number(opcion('paralelo') || 3));
+    let i = 0;
+    const t0 = Date.now();
+    const trabajador = async () => {
+      while (i < libros.length) {
+        const { spec, html } = libros[i++];
+        const dir = path.join(SALIDA, 'pdf', spec.coleccion.slug);
+        mkdirSync(dir, { recursive: true });
+        const r = await imprimir(navegador, {
+          html,
+          archivoHtml: path.join(SALIDA, 'html', `${spec.slug}.html`),
+          archivoPdf: path.join(dir, `${spec.slug}.pdf`),
+          archivoPortada: path.join(PORTADAS, `${spec.slug}.webp`),
+        });
+        impresos.set(spec.slug, r);
+        console.log(`✓ ${spec.slug} · ${r.paginas} páginas · ${(r.bytes / 1048576).toFixed(1)} MB${r.sinNumero.length ? ` · índice sin número: ${r.sinNumero.join(', ')}` : ''}`);
+      }
+    };
+    await Promise.all(Array.from({ length: Math.min(paralelo, libros.length) }, trabajador));
+    await navegador.close();
+    console.log(`${impresos.size} PDF en ${Math.round((Date.now() - t0) / 1000)} s.`);
+  } else {
+    for (const { spec, html } of libros) writeFileSync(path.join(SALIDA, 'html', `${spec.slug}.html`), html);
+  }
+
+  // El catálogo siempre se escribe con TODO el plan (no solo lo filtrado):
+  // lo ya impreso conserva sus páginas del catálogo anterior.
+  const previo = existsSync(CATALOGO) ? JSON.parse(readFileSync(CATALOGO, 'utf8').match(/export const EBOOKS = (\[[\s\S]*?\n\]);/)?.[1] || '[]') : [];
+  const entradas = [];
+  for (const spec of todos) {
+    const hecho = libros.find((l) => l.spec.slug === spec.slug);
+    if (hecho) {
+      const anterior = previo.find((p) => p.slug === spec.slug);
+      const imp = impresos.get(spec.slug) || (anterior ? { paginas: anterior.paginas } : null);
+      entradas.push({ ...entradaDeCatalogo(spec, hecho.meta, hecho.n, imp), _spec: spec });
+    } else {
+      const anterior = previo.find((p) => p.slug === spec.slug);
+      if (anterior) entradas.push({ ...anterior, _spec: spec });
+    }
+  }
+  const colecciones = escribirCatalogo(entradas);
+  escribirVitrina(entradas, colecciones);
+  console.log(`Catálogo: ${entradas.length} ebooks en ${colecciones.length} colecciones → ${path.relative(RAIZ, CATALOGO)}`);
+  if (fallidos) { console.error(`${fallidos} ebooks no pasaron los controles.`); process.exitCode = 1; }
+}
+
+main().catch((e) => { console.error(e); process.exit(1); });

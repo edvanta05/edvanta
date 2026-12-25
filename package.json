@@ -13,6 +13,8 @@
     "test:api": "vitest run --config vitest.api.config.js",
     "css:critico": "node scripts/css-critico.mjs --generar",
     "fuentes:subconjunto": "node scripts/fuentes-subconjunto.mjs",
+    "ebooks": "node scripts/ebooks/fabricar-ebooks.mjs",
+    "ebooks:plan": "node scripts/ebooks/fabricar-ebooks.mjs --plan",
     "seo:keywords30k": "node scripts/generar-30000-keywords-comunidad-webinars.mjs",
     "seo:blogs-cursos": "node scripts/generar-blogs-cursos.mjs",
     "seo:keywords-cursos": "node scripts/generar-30000-keywords-cursos.mjs",

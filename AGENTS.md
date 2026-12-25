@@ -285,6 +285,14 @@ Backend:
 - Control reproducible: `src/__tests__/estudiantes-1000-articulos.test.jsx` (1.000, 50 materias, cobertura, enlaces, mínimo 3.000 caracteres, sin unidades de dosis y similitud).
 - Son borradores editoriales generados: revisar antes de una campaña pagada.
 
+## Fábrica de ebooks (pacientes, profesionales y estudiantes)
+
+- `npm run ebooks` (`scripts/ebooks/fabricar-ebooks.mjs`) diseña y exporta en PDF los ebooks de cuatro públicos: guía para pacientes (guías de condición de Edvanta Contigo), guía profesional y guía de estudio universitaria (un volumen por unidad de cada curso del Aula) y cuaderno de repaso para técnicos y tecnólogos (uno por curso). Qué sale y en qué colección: `contenido/ebooks/plan.mjs`. Guía completa: `docs/EBOOKS.md`.
+- Solo usa contenido ya escrito y citado; no se escribe texto clínico para el libro. Las guías para pacientes no llevan dosis (el control lo impide).
+- Imágenes de revista curadas como las de las clases: las de pacientes con `python3 -I scripts/imagenes-revista.py usar ebooks …`, crédito en `contenido/ebooks/imagenes.json` y pie en `contenido/ebooks/imagenes-pacientes.mjs`.
+- Los PDF van a `salida/ebooks/` y no se versionan (repositorio público). Se versionan las portadas (`public/img/ebooks/`) y el catálogo generado (`src/data/ebooks/catalogo.js`).
+- Nada se vende sin la revisión de Karla: los cursos toman la de `api/lib/revision-de-clases.js` y los pies de imagen de pacientes la de `PIES_REVISADOS`. Sin ella, portada y página legal dicen «Edición preliminar». Activar un ebook: revisión, precio en `plan.mjs` y `api/lib/catalog.js`, PDF subido en `api/lib/descargas.js` y su id en `src/data/entregaInmediata.js`.
+
 ## Red social del Aula (muro, salas, estadísticas)
 
 - Migración `api/migrations/261_aula_red_social.sql`: publicaciones con fotos (hasta 6) o un PDF (`aula_muro_adjuntos`, propósito de archivo `muro`), fondo de color para texto corto, compartir, editar, cinco reacciones, respuestas en hilo, respuesta que resolvió, seguir (`aula_seguimientos`), vistas (`aula_muro_vistas`), "No me interesa" y actividad diaria. Idempotente y sin datos de ejemplo.
