@@ -17,10 +17,12 @@ export async function cargarSvg(raiz) {
   try {
     const { default: Dibujo } = await vite.ssrLoadModule('/src/components/experiencia/dibujos.jsx');
     const { ICONO } = await vite.ssrLoadModule('/src/components/experiencia/iconos.js');
+    // El vademécum nombra sus iconos con los de lucide-react, que el sitio ya usa.
+    const lucide = await vite.ssrLoadModule('lucide-react');
     const dibujos = Object.fromEntries(DIBUJOS.map((n) => [n, renderToStaticMarkup(createElement(Dibujo, { nombre: n, size: 56 }))]));
     const iconos = {};
     const icono = (nombre, size = 20) => {
-      const C = ICONO[nombre] || ICONO.Lightbulb;
+      const C = ICONO[nombre] || lucide[nombre] || ICONO.Lightbulb;
       const k = `${nombre}-${size}`;
       iconos[k] ??= renderToStaticMarkup(createElement(C, { size, strokeWidth: 1.9, 'aria-hidden': true }));
       return iconos[k];

@@ -58,6 +58,8 @@ export const MARCAS = {
   contigo: { nombre: 'Edvanta Contigo', sello: 'Edvanta Contigo · Pacientes y cuidadores', color: '#5a4fb0', hondo: '#2f2774', acento: '#25a7b0', suave: '#eee8fc', luz: '#cfc4ff' },
   estudio: { nombre: 'Edvanta', sello: 'Edvanta · Estudiantes', color: '#1d4fb8', hondo: '#1e2530', acento: '#f2a33a', suave: '#e8eefb', luz: '#f5b95a', duo: '#c9a063' },
   // Cuadernos de repaso: otro color de lomo para distinguirlos en el estante.
+  // Vademécum: verde inglés y dorado, el color de las obras de consulta.
+  vademecum: { nombre: 'Edvanta', sello: 'Vademécum Edvanta', color: '#1f6b4f', hondo: '#10382a', acento: '#b8912a', suave: '#e6f1eb', luz: '#e2c56d', duo: '#9fc7b0' },
   repaso: { nombre: 'Edvanta', sello: 'Edvanta · Estudiantes', color: '#a2421f', hondo: '#5e2412', acento: '#e0892f', suave: '#fbeee6', luz: '#f6c47a' },
 };
 
@@ -128,3 +130,33 @@ export const COLECCIONES_DE_PACIENTES = {
 
 /** Precio por ebook (COP). Ninguno decidido: Karla los fija. */
 export const PRECIOS = {};
+
+/**
+ * Vademécum Edvanta: un volumen por grupo terapéutico del vademécum del
+ * sitio (src/data/vademecum/), con sus monografías tal como Karla las
+ * revisó (REVISION_VADEMECUM). Los grupos pequeños se juntan con uno
+ * afín y la oncología de alto costo se divide por tipo de terapia.
+ * `familias` filtra las monografías oncológicas por el archivo de
+ * src/data/vademecum/altoCosto/ del que salen; `incluir` suma
+ * monografías sueltas del grupo. El slug de cada volumen no cambia.
+ */
+export const VADEMECUM = {
+  coleccion: { slug: 'vademecum-edvanta', nombre: 'Vademécum Edvanta', area: 'Farmacología clínica' },
+  volumenes: [
+    { slug: 'vademecum-diabetes-tipo-2-y-enfermedad-renal-cronica', titulo: 'Diabetes tipo 2 y enfermedad renal crónica', grupos: ['medicamentos-para-la-diabetes-tipo-2', 'medicamentos-para-la-enfermedad-renal-cronica'] },
+    { slug: 'vademecum-obesidad', titulo: 'Medicamentos para la obesidad', grupos: ['medicamentos-para-la-obesidad'] },
+    { slug: 'vademecum-hipertension-arterial', titulo: 'Medicamentos para la hipertensión arterial', grupos: ['medicamentos-para-la-hipertension-arterial'] },
+    { slug: 'vademecum-dislipidemia-y-anticoagulacion', titulo: 'Dislipidemia y anticoagulación', grupos: ['medicamentos-para-la-dislipidemia', 'medicamentos-anticoagulantes'] },
+    { slug: 'vademecum-antibioticos-de-uso-ambulatorio', titulo: 'Antibióticos de uso ambulatorio', grupos: ['antibioticos-de-uso-ambulatorio'] },
+    { slug: 'vademecum-antimicoticos-antivirales-y-antiparasitarios', titulo: 'Antimicóticos, antivirales y antiparasitarios', grupos: ['antimicoticos-antivirales-y-antiparasitarios'] },
+    { slug: 'vademecum-dolor-e-inflamacion', titulo: 'Medicamentos para el dolor y la inflamación', grupos: ['medicamentos-para-el-dolor-y-la-inflamacion'] },
+    { slug: 'vademecum-aparato-digestivo', titulo: 'Medicamentos para el aparato digestivo', grupos: ['medicamentos-para-el-aparato-digestivo'] },
+    { slug: 'vademecum-alergia-y-vias-respiratorias', titulo: 'Alergia y vías respiratorias', grupos: ['alergia-y-vias-respiratorias'] },
+    { slug: 'vademecum-corticoides-sistemicos-y-tiroides', titulo: 'Corticoides sistémicos y tiroides', grupos: ['corticoides-sistemicos', 'medicamentos-para-la-tiroides'] },
+    { slug: 'vademecum-salud-mental-y-sistema-nervioso', titulo: 'Salud mental y sistema nervioso', grupos: ['salud-mental-y-sistema-nervioso'] },
+    { slug: 'vademecum-oncologia-inmunoterapia-y-terapia-dirigida-parenteral', titulo: 'Oncología de alto costo: inmunoterapia y terapia dirigida parenteral', grupos: ['medicamentos-oncologicos-de-alto-costo'], familias: ['inmunoterapia', 'dirigidaParenteral'], incluir: ['pembrolizumab', 'trastuzumab'] },
+    { slug: 'vademecum-oncologia-terapia-dirigida-oral-y-hormonoterapia', titulo: 'Oncología de alto costo: terapia dirigida oral y hormonoterapia', grupos: ['medicamentos-oncologicos-de-alto-costo'], familias: ['dirigidaOral', 'hormonoterapia'], incluir: ['imatinib'] },
+    { slug: 'vademecum-oncologia-quimioterapia-y-soporte', titulo: 'Oncología de alto costo: quimioterapia y soporte', grupos: ['medicamentos-oncologicos-de-alto-costo'], familias: ['quimioterapia', 'soporte'] },
+  ],
+};
+

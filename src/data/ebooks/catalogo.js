@@ -601,6 +601,30 @@ export const COLECCIONES_EBOOKS = [
       "esclerosis-multiple-guia-para-pacientes",
       "hemofilia-guia-para-pacientes"
     ]
+  },
+  {
+    "slug": "vademecum-edvanta",
+    "nombre": "Vademécum Edvanta",
+    "area": "Farmacología clínica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "ebooks": [
+      "vademecum-diabetes-tipo-2-y-enfermedad-renal-cronica",
+      "vademecum-obesidad",
+      "vademecum-hipertension-arterial",
+      "vademecum-dislipidemia-y-anticoagulacion",
+      "vademecum-antibioticos-de-uso-ambulatorio",
+      "vademecum-antimicoticos-antivirales-y-antiparasitarios",
+      "vademecum-dolor-e-inflamacion",
+      "vademecum-aparato-digestivo",
+      "vademecum-alergia-y-vias-respiratorias",
+      "vademecum-corticoides-sistemicos-y-tiroides",
+      "vademecum-salud-mental-y-sistema-nervioso",
+      "vademecum-oncologia-inmunoterapia-y-terapia-dirigida-parenteral",
+      "vademecum-oncologia-terapia-dirigida-oral-y-hormonoterapia",
+      "vademecum-oncologia-quimioterapia-y-soporte"
+    ]
   }
 ];
 
@@ -632,6 +656,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -667,6 +692,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -702,6 +728,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -737,6 +764,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -772,6 +800,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -807,6 +836,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -842,6 +872,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -877,6 +908,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -912,6 +944,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -947,6 +980,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -979,6 +1013,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1014,6 +1049,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1049,6 +1085,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1084,6 +1121,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1119,6 +1157,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1154,6 +1193,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1189,6 +1229,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1224,6 +1265,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1259,6 +1301,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1294,6 +1337,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1329,6 +1373,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1361,6 +1406,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1396,6 +1442,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1431,6 +1478,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1466,6 +1514,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1501,6 +1550,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1536,6 +1586,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1571,6 +1622,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1606,6 +1658,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1641,6 +1694,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1676,6 +1730,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1711,6 +1766,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1743,6 +1799,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1778,6 +1835,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1813,6 +1871,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1848,6 +1907,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1883,6 +1943,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1918,6 +1979,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1953,6 +2015,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -1988,6 +2051,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2023,6 +2087,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2058,6 +2123,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2093,6 +2159,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2125,6 +2192,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2160,6 +2228,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2195,6 +2264,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2230,6 +2300,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2265,6 +2336,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2300,6 +2372,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2335,6 +2408,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2370,6 +2444,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2405,6 +2480,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2440,6 +2516,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2475,6 +2552,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2507,6 +2585,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2539,6 +2618,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-fundamentos-del-marketing-farmaceutico",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2571,6 +2651,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-fundamentos-del-marketing-farmaceutico",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2603,6 +2684,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-fundamentos-del-marketing-farmaceutico",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2638,6 +2720,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2673,6 +2756,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2708,6 +2792,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2743,6 +2828,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2778,6 +2864,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2813,6 +2900,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2848,6 +2936,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2883,6 +2972,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2918,6 +3008,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2953,6 +3044,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -2985,6 +3077,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3020,6 +3113,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3055,6 +3149,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3090,6 +3185,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3125,6 +3221,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3160,6 +3257,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3195,6 +3293,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3230,6 +3329,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3265,6 +3365,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3300,6 +3401,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3335,6 +3437,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3367,6 +3470,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3402,6 +3506,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3437,6 +3542,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3472,6 +3578,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3507,6 +3614,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3542,6 +3650,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3577,6 +3686,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3612,6 +3722,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3647,6 +3758,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3682,6 +3794,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3717,6 +3830,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3749,6 +3863,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3784,6 +3899,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3819,6 +3935,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3854,6 +3971,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3889,6 +4007,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3924,6 +4043,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3959,6 +4079,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -3994,6 +4115,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4029,6 +4151,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4064,6 +4187,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4099,6 +4223,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4131,6 +4256,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4163,6 +4289,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-marketing-digital-farmaceutico",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4195,6 +4322,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-marketing-digital-farmaceutico",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4227,6 +4355,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-marketing-digital-farmaceutico",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4259,6 +4388,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-marketing-en-droguerias-y-farmacias",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4291,6 +4421,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-marketing-en-droguerias-y-farmacias",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4323,6 +4454,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-marketing-en-droguerias-y-farmacias",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4355,6 +4487,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-publicidad-y-promocion-etica-de-medicamentos",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4387,6 +4520,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-publicidad-y-promocion-etica-de-medicamentos",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4419,6 +4553,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-publicidad-y-promocion-etica-de-medicamentos",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4451,6 +4586,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-visita-medica-y-comunicacion-basada-en-evidencia",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4483,6 +4619,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-visita-medica-y-comunicacion-basada-en-evidencia",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4515,6 +4652,7 @@ export const EBOOKS = [
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": "/curso-de-visita-medica-y-comunicacion-basada-en-evidencia",
+    "consultaEnLinea": null,
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
@@ -4547,6 +4685,7 @@ export const EBOOKS = [
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
+    "consultaEnLinea": null,
     "guiaEnLinea": "/articulos/cancer-de-mama-sintomas-tratamiento-y-medicamentos",
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
@@ -4582,6 +4721,7 @@ export const EBOOKS = [
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
+    "consultaEnLinea": null,
     "guiaEnLinea": "/articulos/cancer-colorrectal-sintomas-tratamiento-y-medicamentos",
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
@@ -4617,6 +4757,7 @@ export const EBOOKS = [
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
+    "consultaEnLinea": null,
     "guiaEnLinea": "/articulos/cancer-de-pulmon-sintomas-tratamiento-y-medicamentos",
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
@@ -4652,6 +4793,7 @@ export const EBOOKS = [
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
+    "consultaEnLinea": null,
     "guiaEnLinea": "/articulos/cancer-de-prostata-sintomas-tratamiento-y-medicamentos",
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
@@ -4687,6 +4829,7 @@ export const EBOOKS = [
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
+    "consultaEnLinea": null,
     "guiaEnLinea": "/articulos/leucemia-mieloide-cronica-sintomas-tratamiento-y-medicamentos",
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
@@ -4722,6 +4865,7 @@ export const EBOOKS = [
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
+    "consultaEnLinea": null,
     "guiaEnLinea": "/articulos/mieloma-multiple-sintomas-tratamiento-y-medicamentos",
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
@@ -4757,6 +4901,7 @@ export const EBOOKS = [
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
+    "consultaEnLinea": null,
     "guiaEnLinea": "/articulos/linfoma-no-hodgkin-sintomas-tratamiento-y-medicamentos",
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
@@ -4792,6 +4937,7 @@ export const EBOOKS = [
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
+    "consultaEnLinea": null,
     "guiaEnLinea": "/articulos/linfoma-de-hodgkin-sintomas-tratamiento-y-medicamentos",
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
@@ -4827,6 +4973,7 @@ export const EBOOKS = [
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
+    "consultaEnLinea": null,
     "guiaEnLinea": "/articulos/artritis-reumatoide-sintomas-tratamiento-y-medicamentos",
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
@@ -4862,6 +5009,7 @@ export const EBOOKS = [
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
+    "consultaEnLinea": null,
     "guiaEnLinea": "/articulos/vih-sintomas-tratamiento-y-medicamentos",
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
@@ -4897,6 +5045,7 @@ export const EBOOKS = [
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
+    "consultaEnLinea": null,
     "guiaEnLinea": "/articulos/hepatitis-c-sintomas-tratamiento-y-medicamentos",
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
@@ -4932,6 +5081,7 @@ export const EBOOKS = [
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
+    "consultaEnLinea": null,
     "guiaEnLinea": "/articulos/esclerosis-multiple-sintomas-tratamiento-y-medicamentos",
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
@@ -4967,9 +5117,584 @@ export const EBOOKS = [
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
+    "consultaEnLinea": null,
     "guiaEnLinea": "/articulos/hemofilia-sintomas-tratamiento-y-medicamentos",
     "revision": {
       "nombre": "Karla Hernández, Química Farmacéutica",
+      "fecha": "2026-11-22"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-diabetes-tipo-2-y-enfermedad-renal-cronica",
+    "slug": "vademecum-diabetes-tipo-2-y-enfermedad-renal-cronica",
+    "titulo": "Diabetes tipo 2 y enfermedad renal crónica",
+    "subtitulo": "Panorama de dos grupos y 6 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 1,
+      "de": 14
+    },
+    "descripcion": "Volumen 1 del Vademécum Edvanta: el panorama de dos grupos terapéuticos y 6 monografías (metformina, empagliflozina, dapagliflozina, gliclazida, sitagliptina y finerenona). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 58 referencias en total, 8 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-diabetes-tipo-2-y-enfermedad-renal-cronica.webp",
+    "capitulos": 8,
+    "figuras": 0,
+    "imagenes": 8,
+    "referencias": 58,
+    "monografias": 6,
+    "tablas": 36,
+    "paginas": 74,
+    "imprenta": {
+      "paginas": 80,
+      "blancas": 6,
+      "lomoMm": 4.5,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-18"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-obesidad",
+    "slug": "vademecum-obesidad",
+    "titulo": "Medicamentos para la obesidad",
+    "subtitulo": "Panorama del grupo y 6 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 2,
+      "de": 14
+    },
+    "descripcion": "Volumen 2 del Vademécum Edvanta: el panorama del grupo terapéutico y 6 monografías (semaglutida, tirzepatida, liraglutida, orlistat, naltrexona/bupropión y setmelanotida). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 80 referencias en total, 4 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-obesidad.webp",
+    "capitulos": 7,
+    "figuras": 0,
+    "imagenes": 4,
+    "referencias": 80,
+    "monografias": 6,
+    "tablas": 38,
+    "paginas": 71,
+    "imprenta": {
+      "paginas": 76,
+      "blancas": 5,
+      "lomoMm": 4.3,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-12"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-hipertension-arterial",
+    "slug": "vademecum-hipertension-arterial",
+    "titulo": "Medicamentos para la hipertensión arterial",
+    "subtitulo": "Panorama del grupo y 9 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 3,
+      "de": 14
+    },
+    "descripcion": "Volumen 3 del Vademécum Edvanta: el panorama del grupo terapéutico y 9 monografías (losartán, enalapril, amlodipino, hidroclorotiazida, valsartán, carvedilol, metoprolol, espironolactona y 1 más). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 64 referencias en total, 6 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-hipertension-arterial.webp",
+    "capitulos": 10,
+    "figuras": 0,
+    "imagenes": 6,
+    "referencias": 64,
+    "monografias": 9,
+    "tablas": 51,
+    "paginas": 87,
+    "imprenta": {
+      "paginas": 92,
+      "blancas": 5,
+      "lomoMm": 5.1,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-17"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-dislipidemia-y-anticoagulacion",
+    "slug": "vademecum-dislipidemia-y-anticoagulacion",
+    "titulo": "Dislipidemia y anticoagulación",
+    "subtitulo": "Panorama de dos grupos y 6 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 4,
+      "de": 14
+    },
+    "descripcion": "Volumen 4 del Vademécum Edvanta: el panorama de dos grupos terapéuticos y 6 monografías (atorvastatina, rosuvastatina, ezetimiba, warfarina, apixabán y rivaroxabán). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 65 referencias en total, 4 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-dislipidemia-y-anticoagulacion.webp",
+    "capitulos": 8,
+    "figuras": 0,
+    "imagenes": 4,
+    "referencias": 65,
+    "monografias": 6,
+    "tablas": 38,
+    "paginas": 73,
+    "imprenta": {
+      "paginas": 80,
+      "blancas": 7,
+      "lomoMm": 4.5,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-12"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-antibioticos-de-uso-ambulatorio",
+    "slug": "vademecum-antibioticos-de-uso-ambulatorio",
+    "titulo": "Antibióticos de uso ambulatorio",
+    "subtitulo": "Panorama del grupo y 17 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 5,
+      "de": 14
+    },
+    "descripcion": "Volumen 5 del Vademécum Edvanta: el panorama del grupo terapéutico y 17 monografías (amoxicilina con ácido clavulánico, cefalexina, clindamicina, ciprofloxacino, metronidazol, trimetoprim/sulfametoxazol, nitrofurantoína, secnidazol y 9 más). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 104 referencias en total, 6 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-antibioticos-de-uso-ambulatorio.webp",
+    "capitulos": 18,
+    "figuras": 0,
+    "imagenes": 6,
+    "referencias": 104,
+    "monografias": 17,
+    "tablas": 72,
+    "paginas": 116,
+    "imprenta": {
+      "paginas": 120,
+      "blancas": 4,
+      "lomoMm": 6.5,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-17"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-antimicoticos-antivirales-y-antiparasitarios",
+    "slug": "vademecum-antimicoticos-antivirales-y-antiparasitarios",
+    "titulo": "Antimicóticos, antivirales y antiparasitarios",
+    "subtitulo": "Panorama del grupo y 7 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 6,
+      "de": 14
+    },
+    "descripcion": "Volumen 6 del Vademécum Edvanta: el panorama del grupo terapéutico y 7 monografías (fluconazol, clotrimazol, nistatina, ketoconazol, aciclovir, albendazol y ivermectina). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 38 referencias en total, 4 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-antimicoticos-antivirales-y-antiparasitarios.webp",
+    "capitulos": 8,
+    "figuras": 0,
+    "imagenes": 4,
+    "referencias": 38,
+    "monografias": 7,
+    "tablas": 29,
+    "paginas": 59,
+    "imprenta": {
+      "paginas": 64,
+      "blancas": 5,
+      "lomoMm": 3.7,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-17"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-dolor-e-inflamacion",
+    "slug": "vademecum-dolor-e-inflamacion",
+    "titulo": "Medicamentos para el dolor y la inflamación",
+    "subtitulo": "Panorama del grupo y 13 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 7,
+      "de": 14
+    },
+    "descripcion": "Volumen 7 del Vademécum Edvanta: el panorama del grupo terapéutico y 13 monografías (meloxicam, etoricoxib, celecoxib, ketorolaco, dipirona (metamizol), tramadol, metocarbamol, diclofenaco y 5 más). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 84 referencias en total, 2 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-dolor-e-inflamacion.webp",
+    "capitulos": 14,
+    "figuras": 0,
+    "imagenes": 2,
+    "referencias": 84,
+    "monografias": 13,
+    "tablas": 69,
+    "paginas": 95,
+    "imprenta": {
+      "paginas": 100,
+      "blancas": 5,
+      "lomoMm": 5.5,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-17"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-aparato-digestivo",
+    "slug": "vademecum-aparato-digestivo",
+    "titulo": "Medicamentos para el aparato digestivo",
+    "subtitulo": "Panorama del grupo y 12 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 8,
+      "de": 14
+    },
+    "descripcion": "Volumen 8 del Vademécum Edvanta: el panorama del grupo terapéutico y 12 monografías (omeprazol, esomeprazol, lansoprazol, metoclopramida, domperidona, ondansetrón, dimenhidrinato, butilescopolamina (hioscina) y 4 más). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 64 referencias en total, 3 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-aparato-digestivo.webp",
+    "capitulos": 13,
+    "figuras": 0,
+    "imagenes": 3,
+    "referencias": 64,
+    "monografias": 12,
+    "tablas": 58,
+    "paginas": 92,
+    "imprenta": {
+      "paginas": 96,
+      "blancas": 4,
+      "lomoMm": 5.3,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-12-03"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-alergia-y-vias-respiratorias",
+    "slug": "vademecum-alergia-y-vias-respiratorias",
+    "titulo": "Alergia y vías respiratorias",
+    "subtitulo": "Panorama del grupo y 8 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 9,
+      "de": 14
+    },
+    "descripcion": "Volumen 9 del Vademécum Edvanta: el panorama del grupo terapéutico y 8 monografías (loratadina, cetirizina, desloratadina, clorfeniramina (dexclorfeniramina), hidroxizina, montelukast, salbutamol y acetilcisteína). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 44 referencias en total, 1 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-alergia-y-vias-respiratorias.webp",
+    "capitulos": 9,
+    "figuras": 0,
+    "imagenes": 1,
+    "referencias": 44,
+    "monografias": 8,
+    "tablas": 41,
+    "paginas": 64,
+    "imprenta": {
+      "paginas": 68,
+      "blancas": 4,
+      "lomoMm": 3.9,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-17"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-corticoides-sistemicos-y-tiroides",
+    "slug": "vademecum-corticoides-sistemicos-y-tiroides",
+    "titulo": "Corticoides sistémicos y tiroides",
+    "subtitulo": "Panorama de dos grupos y 6 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 10,
+      "de": 14
+    },
+    "descripcion": "Volumen 10 del Vademécum Edvanta: el panorama de dos grupos terapéuticos y 6 monografías (prednisona, prednisolona, dexametasona, betametasona, hidrocortisona y levotiroxina). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 36 referencias en total, 4 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-corticoides-sistemicos-y-tiroides.webp",
+    "capitulos": 8,
+    "figuras": 0,
+    "imagenes": 4,
+    "referencias": 36,
+    "monografias": 6,
+    "tablas": 32,
+    "paginas": 64,
+    "imprenta": {
+      "paginas": 68,
+      "blancas": 4,
+      "lomoMm": 3.9,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-17"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-salud-mental-y-sistema-nervioso",
+    "slug": "vademecum-salud-mental-y-sistema-nervioso",
+    "titulo": "Salud mental y sistema nervioso",
+    "subtitulo": "Panorama del grupo y 8 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 11,
+      "de": 14
+    },
+    "descripcion": "Volumen 11 del Vademécum Edvanta: el panorama del grupo terapéutico y 8 monografías (sertralina, fluoxetina, amitriptilina, trazodona, quetiapina, clonazepam, pregabalina y gabapentina). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 46 referencias en total, 1 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-salud-mental-y-sistema-nervioso.webp",
+    "capitulos": 9,
+    "figuras": 0,
+    "imagenes": 1,
+    "referencias": 46,
+    "monografias": 8,
+    "tablas": 41,
+    "paginas": 67,
+    "imprenta": {
+      "paginas": 72,
+      "blancas": 5,
+      "lomoMm": 4.1,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-17"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-oncologia-inmunoterapia-y-terapia-dirigida-parenteral",
+    "slug": "vademecum-oncologia-inmunoterapia-y-terapia-dirigida-parenteral",
+    "titulo": "Oncología de alto costo: inmunoterapia y terapia dirigida parenteral",
+    "subtitulo": "Panorama del grupo y 14 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 12,
+      "de": 14
+    },
+    "descripcion": "Volumen 12 del Vademécum Edvanta: el panorama del grupo terapéutico y 14 monografías (trastuzumab, pembrolizumab, nivolumab, atezolizumab, durvalumab, ipilimumab, trastuzumab deruxtecán, pertuzumab y 6 más). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 76 referencias en total, 2 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-oncologia-inmunoterapia-y-terapia-dirigida-parenteral.webp",
+    "capitulos": 15,
+    "figuras": 0,
+    "imagenes": 2,
+    "referencias": 76,
+    "monografias": 14,
+    "tablas": 84,
+    "paginas": 129,
+    "imprenta": {
+      "paginas": 132,
+      "blancas": 3,
+      "lomoMm": 7.1,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-22"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-oncologia-terapia-dirigida-oral-y-hormonoterapia",
+    "slug": "vademecum-oncologia-terapia-dirigida-oral-y-hormonoterapia",
+    "titulo": "Oncología de alto costo: terapia dirigida oral y hormonoterapia",
+    "subtitulo": "Panorama del grupo y 23 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 13,
+      "de": 14
+    },
+    "descripcion": "Volumen 13 del Vademécum Edvanta: el panorama del grupo terapéutico y 23 monografías (imatinib, tamoxifeno, letrozol, anastrozol, enzalutamida, abiraterona, nilotinib, dasatinib y 15 más). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 108 referencias en total, 2 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-oncologia-terapia-dirigida-oral-y-hormonoterapia.webp",
+    "capitulos": 24,
+    "figuras": 0,
+    "imagenes": 2,
+    "referencias": 108,
+    "monografias": 23,
+    "tablas": 141,
+    "paginas": 203,
+    "imprenta": {
+      "paginas": 204,
+      "blancas": 1,
+      "lomoMm": 10.7,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-22"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "vademecum-oncologia-quimioterapia-y-soporte",
+    "slug": "vademecum-oncologia-quimioterapia-y-soporte",
+    "titulo": "Oncología de alto costo: quimioterapia y soporte",
+    "subtitulo": "Panorama del grupo y 17 monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica",
+    "publico": "profesionales",
+    "edicion": "Vademécum profesional",
+    "marca": "vademecum",
+    "coleccion": "vademecum-edvanta",
+    "volumen": {
+      "n": 14,
+      "de": 14
+    },
+    "descripcion": "Volumen 14 del Vademécum Edvanta: el panorama del grupo terapéutico y 17 monografías (capecitabina, docetaxel, paclitaxel, carboplatino, cisplatino, doxorrubicina, ciclofosfamida, oxaliplatino y 9 más). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con 82 referencias en total, 1 imágenes de revistas científicas e índice de medicamentos y marcas.",
+    "portada": "/img/ebooks/vademecum-oncologia-quimioterapia-y-soporte.webp",
+    "capitulos": 18,
+    "figuras": 0,
+    "imagenes": 1,
+    "referencias": 82,
+    "monografias": 17,
+    "tablas": 104,
+    "paginas": 149,
+    "imprenta": {
+      "paginas": 152,
+      "blancas": 3,
+      "lomoMm": 8.1,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/vademecum",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
       "fecha": "2026-11-22"
     },
     "estado": "pendiente-de-revision",

@@ -1,8 +1,8 @@
 # Fábrica de ebooks de Edvanta
 
 `scripts/ebooks/fabricar-ebooks.mjs` arma, diseña y exporta en PDF ebooks y
-colecciones para cuatro públicos. Solo usa contenido que ya está escrito y
-citado en el repositorio. Ningún texto clínico se escribe para el libro.
+colecciones para cuatro públicos, más el Vademécum Edvanta. Solo usa
+contenido que ya está escrito y citado en el repositorio. Ningún texto clínico se escribe para el libro.
 
 ```bash
 npm run ebooks:plan                                   # qué saldría, sin imprimir
@@ -26,6 +26,7 @@ Necesita Playwright con Chromium (`npm i -D playwright` y
 | Químicos farmacéuticos | Guía profesional | Clases del Aula (formato de diciembre de 2026) | Un volumen por unidad del curso |
 | Estudiantes de Química Farmacéutica (universidad) | Guía de estudio universitaria | Las mismas clases | Un volumen por unidad del curso |
 | Estudiantes técnicos y tecnólogos en servicios farmacéuticos | Cuaderno de repaso | Las mismas clases, resumidas | Un cuaderno por curso |
+| Químicos farmacéuticos y estudiantes de Química Farmacéutica | Vademécum profesional | El vademécum del sitio (`src/data/vademecum/`), con la revisión de Karla | Un volumen por grupo terapéutico (14 volúmenes, `VADEMECUM` en `plan.mjs`) |
 
 Los cursos de marketing (12 clases) salen en un solo volumen. Las
 colecciones, marcas y precios están en `contenido/ebooks/plan.mjs`.
@@ -41,6 +42,18 @@ Qué trae cada edición:
   estudio, glosario y solucionario al final.
 - **Cuaderno de repaso**: objetivos, conceptos, mapa, una imagen, hasta tres
   figuras, lo esencial, errores y tarjetas de repaso. Cierra con un glosario.
+- **Vademécum profesional**: cada volumen abre con el panorama del grupo
+  terapéutico y sigue con una monografía por principio activo, cada una en
+  página nueva: ficha (código ATC, marcas, vías, fecha), mecanismo, resumen,
+  datos clave y las 13 secciones de siempre (farmacoquímica, farmacodinamia,
+  farmacocinética, indicaciones, posología, contraindicaciones,
+  interacciones, reacciones adversas, embarazo y lactancia, evidencia,
+  regulación, atención farmacéutica y experiencia farmacoterapéutica), con
+  sus tablas, alertas, mapas, ciclos, barras y preguntas, y referencias al
+  final. Cierra con un índice alfabético de principios activos y marcas. Los
+  volúmenes con dos grupos se dividen en partes. El texto es el de la página
+  del sitio, sin cambios: solo se omiten en los datos clave la clase y el
+  código ATC, que ya están en la ficha.
 - **Guía para pacientes**: lo esencial, qué es, síntomas y señales de alarma,
   causas, diagnóstico, tratamiento y medicamentos (sin dosis), el tratamiento
   en Colombia (EPS, MIPRES, derecho de petición, tutela), vivir con la
@@ -112,6 +125,12 @@ paciente, y con un pie que explica qué es, dónde mirar, qué significa y qué 
 se puede concluir.
 
 - Los ebooks del Aula usan las imágenes que ya tienen las clases.
+- El vademécum reutiliza imágenes de las clases (archivo, texto alternativo y
+  crédito salen del registro de la clase) y algunas propias, con un pie nuevo
+  escrito para químicos farmacéuticos en `contenido/ebooks/imagenes-vademecum.mjs`.
+  El pie solo usa datos del pie de la clase (que salen del artículo) o del
+  texto revisado de la monografía; las imágenes que el texto revisado no
+  respalda no se usan.
 - Las guías para pacientes usan imágenes propias:
 
   ```bash
@@ -131,8 +150,10 @@ Un ebook no se imprime si falla algún control:
 
 - toda imagen tiene fuente, URL y una licencia CC0, CC BY o CC BY-SA;
 - una guía para pacientes no contiene unidades de dosis (mg, mcg, UI, mL…);
-- toda guía para pacientes y todo volumen del Aula tienen al menos una imagen
-  de revista.
+- toda guía para pacientes, todo volumen del Aula y todo volumen del
+  vademécum tienen al menos una imagen de revista;
+- el vademécum solo incluye páginas con la revisión anotada (`revisor` y
+  `reviewedAt`); avisa si una monografía del grupo no entra en ningún volumen.
 
 ## Lo que produce
 
@@ -161,6 +182,11 @@ La portada y la página legal dicen la verdad sobre la revisión:
   noviembre de 2026 (`src/data/revisionClinica.js`), pero los pies de imagen
   se escribieron para los ebooks. Hasta que Karla los revise, la guía sale
   como edición preliminar y la página legal lo dice.
+- **Vademécum**: todas las monografías y panoramas tienen la revisión de
+  Karla (`REVISION_VADEMECUM`); la página legal pone la fecha más reciente del
+  volumen. Los pies de imagen se escribieron para los ebooks, así que cada
+  volumen sale como edición preliminar hasta que estén en
+  `PIES_REVISADOS_VADEMECUM` (`contenido/ebooks/imagenes-vademecum.mjs`).
 
 En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
 (`pendienteDeRevision` dice qué falta).
@@ -175,6 +201,8 @@ En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
    - Guía para pacientes: cuando revise los pies de imagen, poner el slug de
      la condición y la fecha en `PIES_REVISADOS` de
      `contenido/ebooks/imagenes-pacientes.mjs`.
+   - Vademécum: cuando revise los pies, poner el slug de cada página con
+     imágenes (grupo o monografía) y la fecha en `PIES_REVISADOS_VADEMECUM`.
 2. **Precio** (lo decide Karla): en `PRECIOS` de `contenido/ebooks/plan.mjs`
    (`slug → COP`) y en `api/lib/catalog.js`, con el mismo id, que es el precio
    que cobra el servidor.
@@ -197,6 +225,11 @@ En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
   `scripts/data/guias-condiciones/`, su colección en
   `COLECCIONES_DE_PACIENTES` según su `tipo`, y sus imágenes curadas en
   `imagenes-pacientes.mjs`.
+- **Una monografía nueva del vademécum**: entra sola en el volumen de su
+  grupo cuando tiene la revisión anotada. Un grupo nuevo necesita su volumen
+  en `VADEMECUM`; una familia oncológica nueva, su archivo en
+  `cargarVademecum` (`scripts/ebooks/lib/vademecum.mjs`) y su lugar en
+  `familias`. El slug de cada volumen no cambia.
 
 ## Código
 
@@ -204,6 +237,8 @@ En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
 - `scripts/ebooks/lib/fuente-aula.mjs` y `fuente-condiciones.mjs`: leen el
   contenido.
 - `scripts/ebooks/lib/ediciones.mjs`: un capítulo por edición y los anexos.
+- `scripts/ebooks/lib/vademecum.mjs`: carga el vademécum y arma sus
+  volúmenes (bloques del sitio convertidos a libro e índice de medicamentos).
 - `scripts/ebooks/lib/figuras.mjs`: tablas, flujos, líneas de tiempo,
   gráficos, esquemas, ideas clave e imágenes para imprimir.
 - `scripts/ebooks/lib/maqueta.mjs`: preliminares (portadilla, colección,

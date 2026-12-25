@@ -181,7 +181,7 @@ th { hyphens: none; }
 /* ── Texto de los capítulos ───────────────────────────────── */
 .seccion { margin-top: 6mm; }
 h2.sec { font: 700 11.6pt/1.28 var(--sans); margin: 0 0 2.4mm; padding-left: 9mm; text-indent: -9mm; }
-.sec-n { display: inline-block; min-width: 9mm; font: 700 9.4pt var(--sans); color: var(--m-acento); white-space: nowrap; }
+.sec-n { display: inline-block; min-width: 9mm; text-indent: 0; font: 700 9.4pt var(--sans); color: var(--m-acento); white-space: nowrap; }
 h2.sub { font: 700 11pt/1.3 var(--sans); margin: 6mm 0 2.4mm; }
 h2.sub + p, h2.sec + p, .bloque-t + p { text-indent: 0; }
 .bloque-t { font: 700 11pt/1.3 var(--sans); margin: 0 0 2.4mm; }
@@ -403,3 +403,48 @@ h2.sub + p, h2.sec + p, .bloque-t + p { text-indent: 0; }
 
 /* ── Páginas en blanco (solo en la salida de imprenta) ─────── */
 .blanca { page: blanca; break-before: page; height: 1mm; }
+
+/* ── Vademécum ───────────────────────────────────────────── */
+.vad-cabeza { padding-top: 2mm; border-bottom: .9pt solid var(--m-hondo); padding-bottom: 3.4mm; margin-bottom: 3.6mm; break-after: avoid; }
+.vad-cabeza .cap-kicker { margin-bottom: 2mm; }
+.vad-cabeza .cap-titulo { font-size: 22pt; margin: 0; }
+.vad-clase { font: italic 400 10.4pt/1.35 var(--serif); color: var(--gris); margin: 1.6mm 0 0; text-align: left; }
+.vad-ficha { display: grid; grid-template-columns: 1fr 1fr; gap: 0 6mm; margin: 0 0 4mm; padding: 2.4mm 3.6mm 1.2mm; background: var(--papel-tinta); break-inside: avoid; }
+.vad-ficha > div { padding: 1mm 0 1.4mm; border-bottom: .3pt solid color-mix(in srgb, var(--m) 22%, transparent); }
+.vad-ficha > div:nth-last-child(-n+2) { border-bottom: 0; }
+.vad-ficha dt { font: 700 5.9pt var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--m); margin-bottom: .4mm; }
+.vad-ficha dd { margin: 0; font: 500 8pt/1.36 var(--sans); color: var(--tinta); }
+.vad-mecanismo { font: italic 400 9.4pt/13.4pt var(--serif); border-left: 1.4pt solid var(--m-acento); padding: .4mm 0 .4mm 3.4mm; margin: 0 0 4mm; text-align: left; text-indent: 0 !important; break-inside: avoid; }
+.vad-mecanismo .rotulo { font-style: normal; margin-bottom: .8mm; }
+.vad .entrada { font-size: 10.4pt; line-height: 14.6pt; margin: 0 0 4mm; text-indent: 0; }
+.vad-datos { margin: 0 0 3mm; border-top: .9pt solid var(--m-hondo); }
+.vad-datos th { width: 36mm; color: var(--m-hondo) !important; }
+.vad h2.sec { padding-left: 11.5mm; text-indent: -11.5mm; }
+.vad .sec-n { min-width: 11.5mm; }
+.vad-sub { font: 700 8.8pt/1.3 var(--sans); color: var(--m-hondo); margin: 3.6mm 0 1.4mm; }
+.vad-sub + p { text-indent: 0; }
+.vad-tabla { margin: 2.6mm 0 3.6mm; }
+.vad-tabla .tabla { border-top: .9pt solid var(--m-hondo); }
+.vad-tabla .tabla thead th { padding-top: 1.4mm; }
+.clave-alto { border-top-color: var(--rojo); }
+.clave-alto .clave-rotulo { color: var(--rojo); }
+.clave .vad-alerta-t { display: block; font: 700 9pt/1.32 var(--sans); color: var(--tinta); margin-bottom: 1mm; }
+.clave p.vad-alerta-p { font: 400 9pt/12.8pt var(--serif); }
+.vad-esquema .vad-centro { font: 700 8.4pt/1.35 var(--sans); color: var(--m); margin: 0 0 2.6mm; text-indent: 0 !important; text-align: left; }
+.barras { width: 100%; border-collapse: collapse; font: 400 7.4pt/1.3 var(--sans); }
+.barras th { width: 42mm; text-align: left; font-weight: 600; padding: 1mm 3mm 1mm 0; vertical-align: middle; }
+.barras td { padding: 1mm 0; vertical-align: middle; }
+.barra { display: block; height: 3.4mm; background: var(--m); }
+.barras tr:nth-child(even) .barra { background: color-mix(in srgb, var(--m) 70%, #fff); }
+.barra-v { width: 24mm; padding-left: 2.4mm !important; color: var(--gris); white-space: nowrap; font-variant-numeric: lining-nums tabular-nums; }
+.vad-quiz .vad-respuesta { font: 400 8pt/11.4pt var(--sans); color: #262626; border-top: .4pt solid var(--filete); padding-top: 1.8mm; margin: 1.6mm 0 .8mm; text-indent: 0 !important; text-align: left; }
+.vad-quiz .vad-respuesta strong { color: var(--verde); }
+.vad-pasos > li { margin-bottom: 1.2mm; }
+.indice-med { list-style: none; padding: 0; margin: 4mm 0 0; columns: 2; column-gap: 7mm; }
+.indice-med li { margin: 0; break-inside: avoid; }
+.indice-med li::marker { content: none; }
+.indice-med a { display: flex; align-items: baseline; gap: 2mm; padding: .7mm 0; border-bottom: .3pt solid var(--filete-suave); }
+.im-t { flex: 1; font: 400 7.8pt/1.3 var(--sans); text-align: left; }
+.im-t strong { font-weight: 700; color: var(--m-hondo); }
+.im-clase { color: var(--gris); font-size: .92em; }
+.indice-med .toc-p { flex: none; font: 700 7.6pt var(--sans); color: var(--m); font-variant-numeric: lining-nums tabular-nums; }

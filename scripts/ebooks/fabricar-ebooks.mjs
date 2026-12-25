@@ -6,8 +6,8 @@
  *  Arma, diseña y exporta en PDF ebooks y colecciones para cuatro
  *  públicos (pacientes, químicos farmacéuticos, estudiantes técnicos y
  *  estudiantes universitarios) a partir de contenido ya escrito y citado:
- *  las clases del Aula en el formato de diciembre de 2026 y las guías de
- *  condición de Edvanta Contigo. Las imágenes son figuras de revistas
+ *  las clases del Aula en el formato de diciembre de 2026, las guías de
+ *  condición de Edvanta Contigo y el Vademécum de Edvanta. Las imágenes son figuras de revistas
  *  científicas de acceso abierto, curadas como las de las clases.
  *
  *  Qué se publica y para quién: contenido/ebooks/plan.mjs.
@@ -37,12 +37,14 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import QRCode from 'qrcode';
-import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, IMPRENTA } from '../../contenido/ebooks/plan.mjs';
+import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, IMPRENTA, VADEMECUM } from '../../contenido/ebooks/plan.mjs';
 import { IMAGENES_DE_PACIENTES, PIES_REVISADOS } from '../../contenido/ebooks/imagenes-pacientes.mjs';
+import { IMAGENES_DEL_VADEMECUM, PIES_REVISADOS_VADEMECUM } from '../../contenido/ebooks/imagenes-vademecum.mjs';
 import { LICENCIAS } from '../../api/lib/experiencia-piezas.js';
 import { cargarCursosDelAula } from './lib/fuente-aula.mjs';
 import { cargarCondiciones } from './lib/fuente-condiciones.mjs';
 import { libroDeAula, libroDePaciente } from './lib/ediciones.mjs';
+import { cargarVademecum, libroDeVademecum, revisionDePagina } from './lib/vademecum.mjs';
 import { htmlDelLibro, estilosBase, estilosCubierta, variablesDeMarca } from './lib/maqueta.mjs';
 import { htmlCubierta, anchoDeLomo } from './lib/cubierta.mjs';
 import { cargarSvg } from './lib/svg.mjs';
@@ -109,7 +111,68 @@ async function planear() {
       subtitulo: 'Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia',
     });
   }
+  specs.push(...await planearVademecum(avisos));
+  // Imágenes de las clases, para reutilizarlas (con su crédito) en el vademécum.
+  for (const c of cursos) for (const u of c.unidades) for (const cl of u.clases) for (const m of (cl.datos.ilustraciones || [])) {
+    if (m.tipo === 'revista' && m.credito) IMAGENES_DE_CLASE[path.basename(m.src, '.webp')] ??= m;
+  }
   return { specs, avisos };
+}
+
+const IMAGENES_DE_CLASE = {};
+const REGISTRO_EBOOKS = JSON.parse(readFileSync(path.join(RAIZ, 'contenido', 'ebooks', 'imagenes.json'), 'utf8'));
+
+/** Volúmenes del Vademécum Edvanta: solo con páginas que tienen la revisión anotada. */
+async function planearVademecum(avisos) {
+  const vad = await cargarVademecum(RAIZ);
+  const col = { ...VADEMECUM.coleccion, publico: 'profesionales' };
+  const asignadas = new Set();
+  const specs = VADEMECUM.volumenes.map((v, i) => {
+    const grupos = v.grupos.map((slug) => {
+      const grupo = vad.grupos.find((g) => g.slug === slug);
+      if (!grupo) { avisos.push(`${v.slug}: el grupo ${slug} no está en el vademécum.`); return null; }
+      let monografias = vad.monografiasDelGrupo(slug);
+      if (v.familias) monografias = monografias.filter((m) => v.familias.some((f) => vad.familias[f].has(m.slug)) || v.incluir?.includes(m.slug));
+      const sinRevision = [grupo, ...monografias].filter((p) => !revisionDePagina(p));
+      if (sinRevision.length) avisos.push(`${v.slug}: sin revisión anotada, se omiten: ${sinRevision.map((p) => p.slug).join(', ')}`);
+      monografias = monografias.filter((p) => revisionDePagina(p));
+      for (const m of monografias) asignadas.add(m.slug);
+      return revisionDePagina(grupo) ? { grupo, monografias } : null;
+    }).filter(Boolean);
+    const n = grupos.reduce((s, g) => s + g.monografias.length, 0);
+    return {
+      tipo: 'vademecum', publico: 'profesionales', marca: 'vademecum', coleccion: col,
+      volumen: { n: i + 1, de: VADEMECUM.volumenes.length },
+      slug: v.slug, titulo: v.titulo, grupos,
+      subtitulo: `${grupos.length > 1 ? 'Panorama de dos grupos' : 'Panorama del grupo'} y ${n} monografías: farmacología, posología, seguridad, interacciones y atención farmacéutica`,
+    };
+  });
+  const todas = new Set(VADEMECUM.volumenes.flatMap((v) => v.grupos).flatMap((g) => vad.monografiasDelGrupo(g).map((m) => m.slug)));
+  const fuera = [...todas].filter((s) => !asignadas.has(s));
+  if (fuera.length) avisos.push(`Vademécum: monografías que no entran en ningún volumen (revisa familias/incluir en VADEMECUM): ${fuera.join(', ')}`);
+  const huerfanos = vad.grupos.filter((g) => !VADEMECUM.volumenes.some((v) => v.grupos.includes(g.slug)));
+  if (huerfanos.length) avisos.push(`Vademécum: grupos sin volumen: ${huerfanos.map((g) => g.slug).join(', ')}`);
+  return specs;
+}
+
+/** Imágenes de un volumen del vademécum, con archivo y crédito de su registro. */
+function imagenesDelVademecum(spec) {
+  const r = {};
+  for (const { grupo, monografias } of spec.grupos) for (const p of [grupo, ...monografias]) {
+    for (const e of IMAGENES_DEL_VADEMECUM[p.slug] || []) {
+      let m;
+      if (e.clase) {
+        m = IMAGENES_DE_CLASE[e.clase];
+        if (!m) throw new Error(`${p.slug}: la imagen de clase «${e.clase}» no está en ninguna clase del Aula.`);
+      } else {
+        const reg = REGISTRO_EBOOKS[e.src];
+        if (!reg) throw new Error(`${e.src} no está en contenido/ebooks/imagenes.json: cúrala con scripts/imagenes-revista.py`);
+        m = { src: e.src, ancho: reg.ancho, alto: reg.alto, alt: e.alt, credito: { ...reg.credito, ...(reg.recorte ? { cambios: 'Recorte.' } : {}) } };
+      }
+      (r[p.slug] ||= []).push({ tipo: 'revista', src: m.src, ancho: m.ancho, alto: m.alto, alt: m.alt, credito: m.credito, seccion: e.seccion, pie: e.pie });
+    }
+  }
+  return r;
 }
 
 /* ── 2. Controles antes de imprimir ─────────────────────────────── */
@@ -128,7 +191,7 @@ function controlar(spec, libro, html) {
     if (m) fallos.push(`la guía para pacientes menciona una dosis («${m[0]}»)`);
     if (!libro.creditos.length) fallos.push('la guía para pacientes no tiene imágenes de revista curadas (contenido/ebooks/imagenes-pacientes.mjs)');
   }
-  if (spec.tipo === 'aula' && !libro.creditos.length) fallos.push('el volumen no tiene imágenes de revista');
+  if (spec.tipo !== 'paciente' && !libro.creditos.length) fallos.push('el volumen no tiene imágenes de revista');
   return fallos;
 }
 
@@ -141,12 +204,18 @@ function cuentas(libro) {
     figuras: caps.reduce((s, c) => s + (c.figuras || 0), 0),
     imagenes: new Set(libro.creditos.map((m) => m.src)).size,
     referencias: libro.referencias ?? caps.reduce((s, c) => s + (c.refs || 0), 0),
+    ...(libro.monografias !== undefined ? { monografias: libro.monografias, tablas: libro.tablas } : {}),
   };
 }
 
 function descripcion(spec, n) {
   if (spec.publico === 'pacientes') {
     return `Guía para pacientes y cuidadores sobre ${spec.g.el}: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con ${n.imagenes === 1 ? 'una imagen de revista científica explicada' : `${n.imagenes} imágenes de revistas científicas explicadas`} en lenguaje claro.`;
+  }
+  if (spec.tipo === 'vademecum') {
+    const nombres = spec.grupos.flatMap((g) => g.monografias.map((m) => m.nombre.charAt(0).toLowerCase() + m.nombre.slice(1)));
+    const lista = nombres.length > 8 ? `${nombres.slice(0, 8).join(', ')} y ${nombres.length - 8} más` : `${nombres.slice(0, -1).join(', ')} y ${nombres.at(-1)}`;
+    return `Volumen ${spec.volumen.n} del Vademécum Edvanta: ${spec.grupos.length > 1 ? 'el panorama de dos grupos terapéuticos' : 'el panorama del grupo terapéutico'} y ${nombres.length} monografías (${lista}). Cada una con ficha de identidad y datos clave, farmacología, indicaciones, posología, contraindicaciones, interacciones, reacciones adversas, embarazo y lactancia, evidencia, regulación en Colombia y atención farmacéutica, con ${n.referencias} referencias en total, ${n.imagenes} imágenes de revistas científicas e índice de medicamentos y marcas.`;
   }
   const tema = spec.unidades.length === 1 ? inicialMinuscula(spec.unidades[0].titulo) : minuscula(spec.coleccion.nombre);
   const que = {
@@ -159,11 +228,13 @@ function descripcion(spec, n) {
 
 function datosPortada(spec, n) {
   if (spec.publico === 'pacientes') return [[String(n.capitulos), 'secciones en lenguaje claro'], [String(n.imagenes), n.imagenes === 1 ? 'imagen de revista explicada' : 'imágenes de revistas explicadas'], ['0', 'dosis: eso lo decide tu equipo']];
+  if (spec.tipo === 'vademecum') return [[String(n.monografias), 'monografías'], [String(n.tablas), 'tablas'], [String(n.imagenes), 'imágenes de revistas'], [String(n.referencias), 'referencias citadas']];
   return [[String(n.capitulos), 'capítulos'], [String(n.figuras), 'figuras y tablas'], [String(n.imagenes), 'imágenes de revistas'], [String(n.referencias), 'referencias citadas']];
 }
 
 function portadaDe(spec, libro) {
   if (spec.tipo === 'paciente') return libro.creditos[0] || null;
+  if (spec.tipo === 'vademecum') return [...libro.creditos].sort((a, b) => b.ancho - a.ancho)[0] || null;
   for (const u of spec.unidades) for (const c of u.clases) {
     const m = (c.datos.ilustraciones || []).find((x) => x.tipo === 'revista' && x.despuesDe === 0 && x.credito);
     if (m && m.ancho >= 900) return m;
@@ -172,21 +243,30 @@ function portadaDe(spec, libro) {
 }
 
 async function armar(spec, ctx, hermanos) {
+  const vademecum = spec.tipo === 'vademecum';
   const libro = spec.tipo === 'aula'
     ? libroDeAula({ publico: spec.publico, curso: spec.curso, unidades: spec.unidades, volumen: spec.volumen, coleccion: spec.coleccion, ctx })
+    : vademecum ? libroDeVademecum({ grupos: spec.grupos, imagenes: imagenesDelVademecum(spec), ctx })
     : libroDePaciente({ g: spec.g, imagenes: IMAGENES_DE_PACIENTES[spec.g.slug] || [], ctx });
   const n = cuentas(libro);
-  const revision = spec.tipo === 'aula' ? spec.curso.revision : (spec.g.revision ? { nombre: spec.g.revision.nombre, fecha: spec.g.revision.fecha } : null);
+  const paginasVad = vademecum ? spec.grupos.flatMap((g) => [g.grupo, ...g.monografias]) : [];
+  const revision = spec.tipo === 'aula' ? spec.curso.revision
+    : vademecum ? revisionDelVademecum(paginasVad)
+    : (spec.g.revision ? { nombre: spec.g.revision.nombre, fecha: spec.g.revision.fecha } : null);
   // Lo que todavía no revisó Karla aunque el texto de origen sí lo esté.
-  const pendiente = revision && spec.tipo !== 'aula' && (IMAGENES_DE_PACIENTES[spec.g.slug] || []).length && !PIES_REVISADOS[spec.g.slug]
-    ? 'los pies de las imágenes de revista, escritos para esta edición' : null;
+  const piesSinRevisar = vademecum
+    ? paginasVad.some((p) => IMAGENES_DEL_VADEMECUM[p.slug]?.length && !PIES_REVISADOS_VADEMECUM[p.slug])
+    : spec.tipo === 'paciente' && (IMAGENES_DE_PACIENTES[spec.g.slug] || []).length && !PIES_REVISADOS[spec.g.slug];
+  const pendiente = revision && piesSinRevisar ? 'los pies de las imágenes de revista, escritos para esta edición' : null;
   const curso = spec.curso;
   const meta = {
     ...libro,
     slug: spec.slug,
     publico: spec.publico,
-    publicoNombre: `Para ${PUBLICOS[spec.publico].nombre.charAt(0).toLowerCase()}${PUBLICOS[spec.publico].nombre.slice(1)}`,
-    edicion: PUBLICOS[spec.publico].edicion,
+    publicoNombre: vademecum ? 'Para químicos farmacéuticos y estudiantes de Química Farmacéutica' : `Para ${PUBLICOS[spec.publico].nombre.charAt(0).toLowerCase()}${PUBLICOS[spec.publico].nombre.slice(1)}`,
+    edicion: vademecum ? 'Vademécum profesional' : PUBLICOS[spec.publico].edicion,
+    obra: vademecum ? 'vademecum' : null,
+    fuenteNombre: vademecum ? 'el Vademécum de Edvanta' : null,
     marca: MARCAS[spec.marca],
     cubierta: { acento: MARCAS[spec.marca].luz },
     coleccion: spec.coleccion,
@@ -203,10 +283,14 @@ async function armar(spec, ctx, hermanos) {
     fecha: HOY,
     continuo: spec.publico === 'pacientes',
     hermanos,
-    origen: spec.tipo === 'aula'
+    origen: vademecum
+      ? `Panorama de grupo y monografías del Vademécum de Edvanta (${SITIO}/vademecum). Cada monografía cita sus fuentes (fichas técnicas, guías y estudios) con su enlace; el texto se reproduce tal como se revisó, sin cambios de contenido.`
+      : spec.tipo === 'aula'
       ? `Contenido de las clases ${libro.capitulos[0].numero} a ${libro.capitulos.at(-1).numero} del ${curso.titulo}, en el Aula de Edvanta (${SITIO}/${curso.slug}). Cada capítulo cita sus fuentes en normas Vancouver; los artículos se verificaron en PubMed o por su DOI y las normas en el normograma oficial.`
       : `Contenido de la guía «${spec.g.nombre}: síntomas, tratamiento y medicamentos» de Edvanta Contigo (${SITIO}${spec.g.articulo}), verificada en MedlinePlus en español y en las fichas técnicas de cada medicamento.`,
-    cta: spec.tipo === 'aula'
+    cta: vademecum
+      ? { titulo: 'Consulta el Vademécum Edvanta en línea', texto: 'Las monografías actualizadas y las fichas para pacientes de cada medicamento.', url: `${SITIO}/vademecum` }
+      : spec.tipo === 'aula'
       ? { titulo: `Estudia el ${curso.titulo.replace(/^Curso de /, 'curso de ')}`, texto: 'Clases, evaluaciones, casos y certificado en el Aula de Edvanta.', url: `${SITIO}/${curso.slug}` }
       : { titulo: 'Sigue acompañado en Edvanta Contigo', texto: 'La guía en línea, las fichas de cada medicamento y las comunidades de pacientes y cuidadores.', url: `${SITIO}${spec.g.articulo}` },
   };
@@ -214,6 +298,16 @@ async function armar(spec, ctx, hermanos) {
   const portada = meta.portada ? ctx.duotono(meta.portada.src, mezcla(meta.marca.hondo, '#000000', 0.25), meta.marca.duo || mezcla(meta.marca.color, meta.marca.luz, 0.55)) : null;
   const { html } = htmlDelLibro(meta, { img: ctx.img, portada, qr, modo: 'digital' });
   return { meta, html, n, qr, portada };
+}
+
+/** Revisión de un volumen del vademécum: la de Karla, con la fecha más reciente de sus páginas. */
+function revisionDelVademecum(paginas) {
+  const revs = paginas.map(revisionDePagina);
+  if (revs.some((r) => !r)) return null;
+  const nombres = new Set(revs.map((r) => r.nombre));
+  if (nombres.size !== 1) return null;
+  const ultima = revs.reduce((a, b) => (a.fecha >= b.fecha ? a : b));
+  return { nombre: ultima.nombre, profesion: ultima.profesion, fecha: ultima.fecha };
 }
 
 /** Mezcla dos colores hex: t = 0 da el primero, t = 1 el segundo. */
@@ -242,6 +336,7 @@ function entradaDeCatalogo(spec, meta, n, impreso) {
     paginas: impreso?.paginas ?? null,
     imprenta: impreso?.imprenta ?? null,
     cursoRelacionado: spec.curso ? `/${spec.curso.slug}` : null,
+    consultaEnLinea: spec.tipo === 'vademecum' ? '/vademecum' : null,
     guiaEnLinea: spec.g ? spec.g.articulo : null,
     revision: meta.revision ? { nombre: meta.revision.nombre, fecha: meta.revision.fecha } : null,
     estado: meta.revision && !meta.pendiente ? 'revisado' : 'pendiente-de-revision',
@@ -314,7 +409,7 @@ async function main() {
   if (bandera('plan')) {
     const porCol = new Map();
     for (const s of specs) porCol.set(s.coleccion.slug, [...(porCol.get(s.coleccion.slug) || []), s]);
-    for (const [col, ss] of porCol) console.log(`${col} (${PUBLICOS[ss[0].publico].edicion}, ${ss.length})\n${ss.map((s) => `  ${s.slug} · ${s.titulo}`).join('\n')}`);
+    for (const [col, ss] of porCol) console.log(`${col} (${ss[0].tipo === 'vademecum' ? 'Vademécum profesional' : PUBLICOS[ss[0].publico].edicion}, ${ss.length})\n${ss.map((s) => `  ${s.slug} · ${s.titulo}`).join('\n')}`);
     console.log(`\n${specs.length} ebooks en ${porCol.size} colecciones.`);
     return;
   }

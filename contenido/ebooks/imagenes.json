@@ -11,6 +11,18 @@
     "pmcid": "PMC4433665",
     "recorte": null
   },
+  "/img/ebooks/revista/capecitabina-sindrome-mano-pie.webp": {
+    "alto": 321,
+    "ancho": 716,
+    "archivo": "gr1.jpg",
+    "credito": {
+      "fuente": "Nascimento ADAD, Porto DM, Vidal AKDL. An Bras Dermatol. 2023;98(3):302–9, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.abd.2022.05.004"
+    },
+    "pmcid": "PMC10173070",
+    "recorte": null
+  },
   "/img/ebooks/revista/colon-cancer-ciego-colonoscopia.webp": {
     "alto": 525,
     "ancho": 652,
@@ -105,6 +117,30 @@
       "url": "https://doi.org/10.1186/1746-1596-8-116"
     },
     "pmcid": "PMC3751227",
+    "recorte": null
+  },
+  "/img/ebooks/revista/imatinib-gist-antes-tomografia.webp": {
+    "alto": 541,
+    "ancho": 600,
+    "archivo": "1477-7819-7-30-1.jpg",
+    "credito": {
+      "fuente": "Annaberdyev S, Gibbons J, Hardacre JM. World J Surg Oncol. 2009;7:30, figura 1",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.1186/1477-7819-7-30"
+    },
+    "pmcid": "PMC2661077",
+    "recorte": null
+  },
+  "/img/ebooks/revista/imatinib-gist-seis-meses-tomografia.webp": {
+    "alto": 521,
+    "ancho": 600,
+    "archivo": "1477-7819-7-30-2.jpg",
+    "credito": {
+      "fuente": "Annaberdyev S, Gibbons J, Hardacre JM. World J Surg Oncol. 2009;7:30, figura 2",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.1186/1477-7819-7-30"
+    },
+    "pmcid": "PMC2661077",
     "recorte": null
   },
   "/img/ebooks/revista/linfoma-no-hodgkin-pet-tc.webp": {
