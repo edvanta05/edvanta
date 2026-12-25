@@ -226,6 +226,7 @@ export default function InscripcionCurso() {
 
         <PreguntasFrecuentes
           propias={false}
+          curso={nombre}
           items={[
             { q: '¿Puedo probar el curso antes de pagar?', a: `Sí. Al inscribirte ves la primera unidad completa y, en las demás clases, el video y el inicio. Puedes comprar el curso completo desde tu aula; el precio con descuento rige 7 días desde tu inscripción${conDescuento ? `; después, el curso completo cuesta ${formatPrice(oferta.lista)}` : ''}.` },
             { q: '¿Cuándo recibo el certificado?', a: 'Al completar todas las clases obligatorias del curso. Lo emites tú mismo desde el aula y lo descargas en PDF.' },

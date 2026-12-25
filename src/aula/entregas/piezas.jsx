@@ -10,6 +10,7 @@ import { Link } from 'react-router-dom';
 import {
   AlertTriangle, ArrowRight, CalendarClock, Check, ChevronDown, Clock3,
 } from 'lucide-react';
+import { AyudaDeKarla } from '../components/AyudaWhatsApp';
 import { BarraDeClase } from '../../components/clase/piezas';
 import { BotonCertificado, useCertificado } from '../components/CertificadoDeLaClase';
 import { cleanHtml } from '../ui/RichText';
@@ -212,7 +213,7 @@ export function Rubrica({ rubrica, abierto = false }) {
  * `simple`: una columna de lectura, sin banda (la página de una actividad).
  */
 export function MarcoDeEntregas({
-  data, rutas, courseId, volver, sobre, iconoSobre: IconoSobre, titulo, bajada, datos = [], lado, simple = false, children,
+  data, rutas, courseId, volver, sobre, iconoSobre: IconoSobre, titulo, bajada, datos = [], lado, saludo, ayuda, lugar = titulo, simple = false, children,
 }) {
   const certificado = useCertificado(courseId, data.courseSlug);
   const clases = (data.snapshot?.modules || []).flatMap((m) => m.lessons || []);
@@ -223,6 +224,11 @@ export function MarcoDeEntregas({
     data.resourcesEnabled && { to: rutas.recursos, texto: 'Recursos' },
   ].filter(Boolean);
   const visibles = datos.filter(Boolean);
+  const pie = ayuda && (
+    <div className="e-ay">
+      <AyudaDeKarla origen={simple ? 'actividad' : 'entrega'} curso={data.snapshot.course.title} lugar={lugar} titulo={ayuda.titulo}>{ayuda.texto}</AyudaDeKarla>
+    </div>
+  );
   return (
     <div className={`aula-root c-raiz ent${simple ? ' ac' : ''}`}>
       <div className="pg">
@@ -235,7 +241,7 @@ export function MarcoDeEntregas({
           <BotonCertificado certificado={certificado} ruta={rutas.certificado} />
         </BarraDeClase>
       </div>
-      {simple ? <main id="clase" tabIndex={-1} className="ac-w">{children}</main> : (
+      {simple ? <main id="clase" tabIndex={-1} className="ac-w">{children}{pie}</main> : (
         <>
           <div className="pg">
             <header className="e-hd">
@@ -245,13 +251,14 @@ export function MarcoDeEntregas({
                   <h1>{titulo}</h1>
                   {bajada && <p className="e-bj">{bajada}</p>}
                   {visibles.length > 0 && <ul className="e-dt">{visibles.map((d, i) => <li key={i}>{d}</li>)}</ul>}
+                  {saludo}
                 </div>
                 {lado && <div className="e-hd-l">{lado}</div>}
               </div>
             </header>
           </div>
           <main id="clase" tabIndex={-1} className="e-mn">
-            <div className="c-w">{children}</div>
+            <div className="c-w">{children}{pie}</div>
           </main>
         </>
       )}

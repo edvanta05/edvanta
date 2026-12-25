@@ -4,10 +4,12 @@ import { get } from '../../api';
 import { useAsync } from '../../hooks';
 import { EmptyState, ErrorState, LoadingBlock } from '../../ui/States';
 import { ResourceList } from '../../player/CourseOverview';
+import { AyudaDeKarla, useNombre } from '../../components/AyudaWhatsApp';
 import { useCourseData } from './CursoParticipante';
 
 export default function RecursosCurso() {
   const { data, courseId, rutas } = useCourseData();
+  const nombre = useNombre();
   const res = useAsync(({ signal }) => get(`/me/courses/${courseId}/resources`, { signal }), [courseId]);
   if (!data.resourcesEnabled) return <Navigate to={rutas.base} replace />;
 
@@ -20,7 +22,7 @@ export default function RecursosCurso() {
         <h1 className="mt-3 flex items-center gap-2 text-2xl font-extrabold text-[var(--aula-primary)]">
           <Library className="h-6 w-6" aria-hidden="true" /> Recursos de trabajo
         </h1>
-        <p className="mt-1 text-sm text-[var(--aula-muted)]">Material de consulta del curso, siempre en su versión más reciente.</p>
+        <p className="mt-2 max-w-2xl text-[17px] leading-relaxed text-[var(--aula-text)]"><b>{nombre ? `Hola, ${nombre}.` : 'Hola.'}</b> Aquí te dejo el material para que lo descargues y lo uses en tu trabajo.</p>
         <div className="mt-6">
           {res.loading && !res.data && <LoadingBlock rows={3} label="Cargando recursos" />}
           {res.error && <ErrorState error={res.error} onRetry={res.reload} />}
@@ -28,6 +30,7 @@ export default function RecursosCurso() {
             ? <ResourceList resources={res.data.resources} categories={res.data.categories} />
             : <EmptyState icon={Library} title="Todavía no hay recursos" description="Cuando el equipo publique material de consulta, aparecerá aquí." />)}
         </div>
+        <div className="mt-8"><AyudaDeKarla origen="recursos" curso={data.snapshot.course.title} lugar="Recursos de trabajo" titulo="¿Buscas un formato y no lo encuentras?">Escríbeme y te digo dónde está.</AyudaDeKarla></div>
       </div>
     </div>
   );

@@ -567,3 +567,6 @@
 @media(prefers-reduced-motion:reduce){
   .pg.cu *,.pg.cu *:before,.pg.cu *:after{transition:none!important;animation:none!important}
 }
+/* Preguntar por WhatsApp: en el encabezado y junto a las preguntas. */
+.pg .u-lk .u-wa{width:20px;height:20px;color:#1a9e4b;fill:currentColor}
+.pg .u-wb{display:inline-flex;align-items:center;gap:10px;margin:16px 0 18px;text-decoration:none!important;color:#052e28!important}

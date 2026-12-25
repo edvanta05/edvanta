@@ -12,6 +12,7 @@ import { useActiveTime, useVideoTracker } from '../../player/tracking';
 import { buscarClase } from '../../rutas';
 import { useCourseData } from './CursoParticipante';
 import RecordatorioCertificado from '../../components/RecordatorioCertificado';
+import { AyudaDeKarla } from '../../components/AyudaWhatsApp';
 import BarraCertificado from '../../components/BarraCertificado';
 import { BotonCertificado, TarjetaCertificado, useCertificado } from '../../components/CertificadoDeLaClase';
 
@@ -268,6 +269,7 @@ export default function ClaseParticipante() {
               curso={data.snapshot.course.title}
               titulo="Esta clase es parte del curso completo"
             />
+            <AyudaDeKarla origen="clase-cerrada" curso={data.snapshot.course.title} lugar={current.title} titulo="¿Tienes dudas antes de comprar?">Escríbeme y te cuento qué incluye el curso.</AyudaDeKarla>
           </>
         ) : (
           <>
@@ -287,6 +289,7 @@ export default function ClaseParticipante() {
             <RecordatorioCertificado
               courseId={courseId}
               curso={data.snapshot.course.title}
+              clase={current.title}
               claseCompletada={(data.lessonStates[current.id] || {}).status === 'completado'}
               avance={data.enrollment.progressPct}
             />

@@ -396,7 +396,7 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
           onResumen={setResumenNuevo}
         />
         <GuiaPractica ficha={ficha} />
-        <PreguntasFrecuentes items={seo}>
+        <PreguntasFrecuentes items={seo} curso={nombreDeCurso(ficha.titulo)}>
           <PreguntasDelCurso refCurso={refCurso} urlVolver={ficha.url} puedo={puedo} />
         </PreguntasFrecuentes>
         <AcercaDelCurso ficha={ficha} incluye={incluye} />

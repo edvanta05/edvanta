@@ -11,20 +11,32 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowRight, Check, ChevronRight, Play, Plus, Share2 } from 'lucide-react';
 import { apiUrl } from '../../../config/api';
-import { EDVANTA_WHATSAPP_URL } from '../../../config/links';
+import { waLink } from '../../../config/links';
 import { AUTORA_PERFIL } from '../../../data/edvanta/eeat';
 import { esPortadaFinal, portadaChica } from '../../../data/portadas';
 import { guiasParaCurso } from '../../../data/guiaParaCurso';
 import { MARCAS } from '../../../data/guiasVenta';
 import { EMISOR, FIRMA, textoDeHoras } from '../../../lib/certificado/formato';
 import { apartadosDeDescripcion, esCaso, nombreCorto, partesDeUnidad, partirTitulo, publicoEnLista } from '../../../lib/textosDeFicha';
+import { nombreDeCurso } from '../../../lib/slug';
 import { trackEvent } from '../../../utils/analytics';
 import { formatPrice } from '../../../utils/format';
 import { cleanHtml } from '../../../aula/ui/RichText';
 import { Boton } from '../../edvanta/instituciones';
+import LogoWhatsApp from '../../edvanta/LogoWhatsApp';
 import { PortadaGenerada } from '../../edvanta/catalogo';
 import MuestraCertificado from '../../edvanta/MuestraCertificado';
 import { Estrella, Estrellas, conComa, plural } from './piezas';
+
+/** El enlace a WhatsApp con el curso ya escrito en el mensaje. */
+function PreguntarPorWhatsApp({ curso, origen, children, ...mas }) {
+  return (
+    <a href={waLink(`Hola, Karla. Estoy viendo el curso «${curso}» en Edvanta y tengo una duda: `)} {...AFUERA} {...mas}
+      onClick={() => trackEvent('whatsapp_click', { origen: `ficha-${origen}`, curso })}>
+      {children}
+    </a>
+  );
+}
 
 const AFUERA = { target: '_blank', rel: 'noopener noreferrer' };
 
@@ -82,6 +94,7 @@ export function HeroeDeCurso({ ficha, nombre, escuela, foto, lead, opiniones, ac
             <a href={`https://wa.me/?text=${encodeURIComponent(mensaje)}`} {...AFUERA} onClick={() => trackEvent('curso_compartir', { canal: 'whatsapp', curso: ficha.url })}>
               <Share2 className="i u-sh" aria-hidden="true" />Enviar a un colega
             </a>
+            <PreguntarPorWhatsApp curso={nombre} origen="heroe"><LogoWhatsApp className="u-wa" />Preguntar por WhatsApp</PreguntarPorWhatsApp>
           </div>
         </div>
       </div>
@@ -250,7 +263,7 @@ export function QuienYParaQuien({ ficha, destacado }) {
           {publico.length === 1 && <p className="u-p1">{publico[0]}.</p>}
           {publico.length > 1 && <ul>{publico.map((t) => <li key={t}>{t}</li>)}</ul>}
           {ficha.requisitos && <><h3>Qué necesitas antes</h3><p>{ficha.requisitos}</p></>}
-          {!publico.length && !ficha.requisitos && <p>El curso no declara requisitos ni un público específico. Si tienes dudas, <a href={EDVANTA_WHATSAPP_URL} {...AFUERA}>escríbenos</a>.</p>}
+          {!publico.length && !ficha.requisitos && <p>El curso no declara requisitos ni un público específico. Si tienes dudas, <PreguntarPorWhatsApp curso={nombreDeCurso(ficha.titulo)} origen="requisitos">escríbenos por WhatsApp</PreguntarPorWhatsApp>.</p>}
         </div>
       </div>
     </section>
@@ -351,14 +364,16 @@ export function GuiaPractica({ ficha }) {
 /* ── Preguntas frecuentes ──────────────────────────────────── */
 
 /** `propias`: false donde no hay formulario de preguntas (inscripción). */
-export function PreguntasFrecuentes({ items, propias = true, children }) {
+export function PreguntasFrecuentes({ items, curso, propias = true, children }) {
   return (
     <section className="u-s u-f" id="preguntas">
       <span id="preguntas-frecuentes" className="u-anc" />
       <div className="wrap">
         <div>
           <h2>Preguntas frecuentes</h2>
-          <p>¿Tienes otra duda? <a href={EDVANTA_WHATSAPP_URL} {...AFUERA}>Escríbenos</a>{propias ? ' o pregunta aquí. Se lee en público, así que no pongas datos personales.' : ' por WhatsApp.'}</p>
+          <p>¿No encuentras la tuya? Soy Karla: escríbeme y te respondo sobre este curso.</p>
+          <PreguntarPorWhatsApp curso={curso} origen="preguntas" className="ed-btn ed-btn--whatsapp u-wb"><LogoWhatsApp />Escríbeme por WhatsApp</PreguntarPorWhatsApp>
+          {propias && <p>También puedes preguntar aquí. Se lee en público, así que no pongas datos personales.</p>}
           {children}
         </div>
         <div>

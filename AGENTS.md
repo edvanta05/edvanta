@@ -300,6 +300,14 @@ Backend:
 - Frontend del perfil: `src/aula/pages/Perfil.jsx` (propio y de colega, con portada, foto sobre la portada, secciones con lápiz y «+», actividad, análisis privado, nivel del perfil y «Más perfiles para ti»), `src/aula/perfil/{datos.js,Recortar.jsx,Fotos.jsx,Editores.jsx,Secciones.jsx}`, estilos en `src/aula/aula-perfil.css` (todo bajo `.pf-pag` o `pf-*`: `.pf` ya existe en las fichas del sitio). Pruebas: `api/tests/perfil-profesional.test.js` y `src/__tests__/aula-perfil-profesional.test.js`.
 - Las fotos se recodifican en el navegador (sin EXIF ni GPS). La moderación de fotos depende de los reportes: no hay revisión automática de imágenes.
 
+## Saludos y WhatsApp en el aula
+
+- Los subtítulos de las páginas del aula saludan por el nombre y hablan en primera persona (Karla). No se describen a sí mismas («todo en un solo lugar»).
+- `src/aula/components/AyudaWhatsApp.jsx`: `AyudaDeKarla` (foto y botón), `AyudaFlotante` (todas las páginas de un curso, y el aula en el celular), `BotonAyuda` y `mensajeDeAyuda`. El mensaje ya lleva el nombre, el curso y la página; nunca datos sensibles.
+- En entregas se pide con `saludo` o `ayuda={{ titulo, texto }}` en `MarcoDeEntregas`.
+- La respuesta en 48 horas hábiles es del certificado: solo se promete a quien ya pagó (`RecordatorioCertificado`).
+- Cada clic envía `whatsapp_click` con `origen` (`aula-*`, `ficha-*`) y `ruta`.
+
 ## Actividades en grupo (aula)
 
 - Orden de la consigna (`src/aula/entregas/consigna.js`): «Actividad 1. Nombre», introducción sin título, «Caso de estudio», «Instrucciones», «Qué entregas». Se ordena al mostrar; el texto guardado no cambia. El nivel de Bloom no se muestra.

@@ -16,6 +16,7 @@ import Repaso from '../comunidad/Repaso';
 import { useAsync } from '../hooks';
 import { fmtDate, fmtMinutes, plural } from '../labels';
 import { rutaEnAula } from '../rutas';
+import { AyudaDeKarla } from '../components/AyudaWhatsApp';
 import { useAulaSession } from '../session';
 
 const PORTADA = '/img/fotos/profesionales-estudiando-con-laptop-800.webp';
@@ -244,12 +245,13 @@ export default function MiAula() {
   const deGuardados = guardados.map((id) => mios.find((c) => c.courseId === id) || nuevos.find((c) => c.courseId === id)).filter(Boolean);
 
   const saludo = mios.length
-    ? 'Continúa con tu plan: tus cursos, tu ruta y tus colegas están aquí.'
-    : 'Empieza por un curso. Tu avance se guarda solo y lo retomas cuando quieras.';
+    ? 'Qué bueno verte de nuevo. Sigue donde ibas y, si algo te frena, escríbeme.'
+    : 'Te doy la bienvenida a Edvanta. Elige tu primer curso y, si no sabes por cuál empezar, escríbeme y te oriento.';
 
   return (
     <main className="bd">
-      <section className="hi"><div><h1>Hola, <em>{user.firstName}</em></h1><p>{saludo}</p></div></section>
+      <section className="hi"><div><h1>Hola, <em>{user.firstName}</em></h1><p>{saludo}</p>
+        <AyudaDeKarla suelta origen="mi-aula" lugar="Mi aula" titulo="Soy Karla, química farmacéutica">¿Tienes una duda con tus cursos? Escríbeme.</AyudaDeKarla></div></section>
       <div className="c2">
         <div className="cl">
           <Falla>{error}</Falla>

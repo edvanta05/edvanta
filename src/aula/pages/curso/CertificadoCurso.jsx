@@ -23,6 +23,7 @@ import { Alert, ErrorState, LoadingBlock } from '../../ui/States';
 import { useToast } from '../../ui/Toast';
 import Diploma from '../../../components/edvanta/Diploma';
 import { enlaceDeLinkedin, urlDeVerificacion } from '../../../lib/certificado/formato';
+import { AyudaDeKarla, useNombre } from '../../components/AyudaWhatsApp';
 import { useCourseData } from './CursoParticipante';
 
 function Emitido({ c, onDescargar, descargando }) {
@@ -187,6 +188,7 @@ export default function CertificadoCurso() {
       .finally(() => vivo && setConfirmandoPayPal(false));
     return () => { vivo = false; };
   }, [volvioDePayPal, ordenPayPal]); // eslint-disable-line react-hooks/exhaustive-deps
+  const nombre = useNombre();
   const debePago = Boolean(d?.pago?.requerido && d.pago.estado !== 'pagado');
 
   return (
@@ -198,6 +200,8 @@ export default function CertificadoCurso() {
         <h1 className="mt-3 flex items-center gap-2 text-2xl font-extrabold text-[var(--aula-primary)]">
           <Award className="h-6 w-6" aria-hidden="true" /> Tu certificado de aprobación
         </h1>
+        <p className="mt-2 max-w-2xl text-[17px] leading-relaxed text-[var(--aula-text)]"><b>{nombre ? `Hola, ${nombre}.` : 'Hola.'}</b> {d?.certificado ? '¡Felicitaciones! Este es tu certificado: descárgalo y compártelo.' : 'Aquí ves lo que te falta y emites tu certificado al terminar.'}</p>
+        <AyudaDeKarla suelta origen="certificado" curso={data.snapshot.course.title} lugar="Tu certificado" titulo="¿Dudas con el pago o con tu certificado?">Escríbeme y lo resolvemos.</AyudaDeKarla>
 
         <div className="mt-6">
           {estado.loading && !d && <LoadingBlock rows={3} label="Cargando tu certificado" />}

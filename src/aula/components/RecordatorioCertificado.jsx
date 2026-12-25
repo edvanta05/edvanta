@@ -11,10 +11,10 @@
  * Sistema de diseño 2.0 (styles/caminos.css). Sin íconos.
  */
 import { useEffect, useState } from 'react';
-import { waLink } from '../../config/links';
 import { Btn } from '../../components/edvanta/ui';
 import { PrecioCertificado } from '../../components/curso/DosCaminos';
 import { beneficiosVigentes } from '../../data/beneficiosCertificado';
+import { AyudaDeKarla } from './AyudaWhatsApp';
 import { cursoDelCertificado, estadoDelCertificado } from '../certificadoEstado';
 import { useComprarCurso } from '../../lib/useComprarCurso';
 
@@ -25,7 +25,7 @@ function cerradoEnEstaSesion(courseId) {
 }
 
 export default function RecordatorioCertificado({
-  courseId, fijo = false, titulo = 'Completa tu curso con el certificado', curso = '',
+  courseId, fijo = false, titulo = 'Completa tu curso con el certificado', curso = '', clase = '',
   claseCompletada = false, avance = null,
 }) {
   const [datos, setDatos] = useState(null);
@@ -43,23 +43,19 @@ export default function RecordatorioCertificado({
   // Quien ya pagó: su canal de acompañamiento, en cada clase.
   if (!fijo && pago?.requerido && pago.estado === 'pagado') {
     return (
-      <div className="aula-cert-acompanamiento">
-        <p className="m-0"><b>Tu acompañamiento.</b> Karla o un docente te responde por WhatsApp en 48 horas hábiles.</p>
-        <Btn
-          variant="teal"
-          size="sm"
-          href={waLink(`Hola, equipo Edvanta. Estudio con certificado el curso «${curso}» y tengo una duda: `)}
-          external
-        >
-          Escribir
-        </Btn>
-      </div>
+      <AyudaDeKarla origen="acompanamiento" curso={curso} lugar={clase} titulo="Tu acompañamiento">
+        Un docente o yo te respondemos por WhatsApp en 48 horas hábiles.
+      </AyudaDeKarla>
     );
   }
-  if (cerrado || !pago?.requerido || pago.estado === 'pagado') return null;
-  if (!fijo && pago.estado !== 'sin_pagar') return null;
+  // Los demás también pueden escribir, sin un tiempo de respuesta prometido.
+  const ayuda = !fijo && clase
+    ? <AyudaDeKarla origen="clase" curso={curso} lugar={clase} titulo="¿Algo de esta clase no te quedó claro?">Escríbeme y te lo explico.</AyudaDeKarla>
+    : null;
+  if (cerrado || !pago?.requerido || pago.estado === 'pagado') return ayuda;
+  if (!fijo && pago.estado !== 'sin_pagar') return ayuda;
   // Fuera de una actividad bloqueada, solo en el momento de logro.
-  if (!fijo && !claseCompletada) return null;
+  if (!fijo && !claseCompletada) return ayuda;
   const tituloVisible = fijo ? titulo
     : `¡Clase completada!${avance ? ` Llevas el ${Math.round(avance)} % del curso.` : ''} Que tu esfuerzo quede certificado`;
 
@@ -69,6 +65,8 @@ export default function RecordatorioCertificado({
   };
 
   return (
+    <>
+    {ayuda}
     <aside aria-label="Estudia con certificado" className="aula-cert-tarjeta">
       {!fijo && (
         <button type="button" onClick={cerrar} className="camino-cerrar" aria-label="Cerrar el recordatorio">
@@ -87,5 +85,6 @@ export default function RecordatorioCertificado({
         Estudiar con certificado
       </Btn>
     </aside>
+    </>
   );
 }
