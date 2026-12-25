@@ -47,6 +47,18 @@
     "pmcid": "PMC13305575",
     "recorte": null
   },
+  "/img/ebooks/revista/duodeno-normal-y-celiaquia-en-tiroiditis.webp": {
+    "alto": 600,
+    "ancho": 789,
+    "archivo": "1516-3180-spmj-132-06-00364-gf02.jpg",
+    "credito": {
+      "fuente": "Ventura A, Ronsoni MF, Shiozawa MBC, et al. Sao Paulo Med J. 2014;132(6):364–71, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1590/1516-3180-2014-1326725"
+    },
+    "pmcid": "PMC10496779",
+    "recorte": null
+  },
   "/img/ebooks/revista/esclerosis-resonancia-flair-lesiones.webp": {
     "alto": 414,
     "ancho": 749,
@@ -106,6 +118,18 @@
     },
     "pmcid": "PMC12387026",
     "recorte": null
+  },
+  "/img/ebooks/revista/higado-tras-te-para-adelgazar-con-camellia.webp": {
+    "alto": 286,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000036023-i04.jpg",
+    "credito": {
+      "fuente": "Sacoto DH, Turbay V, Sandhu J, et al. Cureus. 2023;15(3):e36023, figura 4",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.36023"
+    },
+    "pmcid": "PMC10085537",
+    "recorte": "0,0,750,286"
   },
   "/img/ebooks/revista/hodgkin-celula-reed-sternberg.webp": {
     "alto": 450,
@@ -213,6 +237,18 @@
       "url": "https://doi.org/10.1093/omcr/omaf242"
     },
     "pmcid": "PMC12648541",
+    "recorte": null
+  },
+  "/img/ebooks/revista/paratiroides-en-ecografia-antes-de-tiroidectomia.webp": {
+    "alto": 561,
+    "ancho": 800,
+    "archivo": "medi-98-e16020-g001.jpg",
+    "credito": {
+      "fuente": "Shou JD, He SM, Jiang XF, et al. Medicine (Baltimore). 2019;98(24):e16020, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1097/MD.0000000000016020"
+    },
+    "pmcid": "PMC6587641",
     "recorte": null
   },
   "/img/ebooks/revista/prostata-biopsia-fusion-resonancia.webp": {

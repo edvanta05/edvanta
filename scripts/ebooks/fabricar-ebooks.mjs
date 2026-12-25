@@ -38,9 +38,9 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import QRCode from 'qrcode';
-import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, IMPRENTA, VADEMECUM, TIROIDES, CASOS, EXAMENES } from '../../contenido/ebooks/plan.mjs';
+import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, IMPRENTA, VADEMECUM, TIROIDES, CASOS, EXAMENES, BIBLIOTECA_FST } from '../../contenido/ebooks/plan.mjs';
 import { IMAGENES_DE_PACIENTES, PIES_REVISADOS } from '../../contenido/ebooks/imagenes-pacientes.mjs';
-import { IMAGENES_DEL_VADEMECUM, PIES_REVISADOS_VADEMECUM, IMAGENES_DE_TIROIDES, PIES_REVISADOS_TIROIDES, IMAGENES_DE_CASOS, PIES_REVISADOS_CASOS, NO_PORTADA, IMAGENES_DE_EXAMENES, PIES_REVISADOS_EXAMENES } from '../../contenido/ebooks/imagenes-vademecum.mjs';
+import { IMAGENES_DEL_VADEMECUM, PIES_REVISADOS_VADEMECUM, IMAGENES_DE_TIROIDES, PIES_REVISADOS_TIROIDES, IMAGENES_DE_CASOS, PIES_REVISADOS_CASOS, NO_PORTADA, IMAGENES_DE_EXAMENES, PIES_REVISADOS_EXAMENES, IMAGENES_DE_BIBLIOTECA_FST, PIES_REVISADOS_BIBLIOTECA_FST } from '../../contenido/ebooks/imagenes-vademecum.mjs';
 import { LICENCIAS } from '../../api/lib/experiencia-piezas.js';
 import { cargarCursosDelAula } from './lib/fuente-aula.mjs';
 import { cargarCondiciones } from './lib/fuente-condiciones.mjs';
@@ -48,6 +48,7 @@ import { libroDeAula, libroDePaciente } from './lib/ediciones.mjs';
 import { cargarVademecum, libroDeVademecum, revisionDePagina } from './lib/vademecum.mjs';
 import { cargarTiroides, libroDeTiroides, revisionDePaginas } from './lib/tiroides.mjs';
 import { cargarCasos, libroDeCasos, libroDeExamenes } from './lib/casos.mjs';
+import { leerArticulo, libroDeArticulos } from './lib/articulos.mjs';
 import { htmlDelLibro, estilosBase, estilosCubierta, variablesDeMarca } from './lib/maqueta.mjs';
 import { htmlCubierta, anchoDeLomo } from './lib/cubierta.mjs';
 import { cargarSvg } from './lib/svg.mjs';
@@ -116,13 +117,15 @@ async function planear() {
   }
   const tiroides = await cargarTiroides(RAIZ);
   avisos.push(...tiroides.avisos);
+  const volumenesFst = BIBLIOTECA_FST.volumenes.length + 1;
   if (tiroides.paginas.length) {
     specs.push({
       tipo: 'tiroides', publico: 'pacientes', marca: 'fst', paginas: tiroides.paginas,
-      coleccion: { ...TIROIDES.coleccion, publico: 'pacientes' }, volumen: null,
+      coleccion: { ...TIROIDES.coleccion, publico: 'pacientes' }, volumen: { n: 1, de: volumenesFst },
       slug: TIROIDES.slug, titulo: TIROIDES.titulo, subtitulo: TIROIDES.subtitulo,
     });
   }
+  specs.push(...await planearBibliotecaFst(avisos, volumenesFst));
   specs.push(...await planearVademecum(avisos));
   const casos = await cargarCasos(RAIZ);
   const areasConCasos = casos.areas.filter((a) => casos.casosDelArea(a.slug).length);
@@ -199,6 +202,38 @@ async function planearVademecum(avisos) {
   return specs;
 }
 
+/** Biblioteca Feliz Sin Tiroides: volúmenes de artículos revisados, en la colección de la guía. */
+async function planearBibliotecaFst(avisos, de) {
+  const { articulos } = await import(pathToFileURL(path.join(RAIZ, 'src/data/articulos.js')).href);
+  const { REVISION_CLINICA } = await import(pathToFileURL(path.join(RAIZ, 'src/data/revisionClinica.js')).href);
+  const porSlug = new Map(articulos.map((a) => [a.slug, a]));
+  const usados = new Set(BIBLIOTECA_FST.fuera);
+  const specs = [];
+  BIBLIOTECA_FST.volumenes.forEach((v, i) => {
+    const partes = v.partes.map((p) => ({
+      titulo: p.titulo,
+      articulos: p.articulos.flatMap((slug) => {
+        usados.add(slug);
+        const a = porSlug.get(slug);
+        const rev = REVISION_CLINICA[slug];
+        if (!a || !a.mdPath) { avisos.push(`Biblioteca FST: el artículo ${slug} no existe o no tiene Markdown.`); return []; }
+        if (!rev) { avisos.push(`Biblioteca FST: ${slug} no tiene revisión clínica anotada, se omite.`); return []; }
+        return [{ slug, title: a.title, description: a.description, readingTime: a.readingTime, revisor: rev.revisor, reviewedAt: rev.reviewedAt, arbol: leerArticulo(RAIZ, a) }];
+      }),
+    })).filter((p) => p.articulos.length);
+    const lista = partes.flatMap((p) => p.articulos);
+    if (!lista.length) return;
+    specs.push({
+      tipo: 'articulos', publico: 'pacientes', marca: 'fst', articulos: lista, volumenArmado: { partes },
+      coleccion: { ...TIROIDES.coleccion, publico: 'pacientes' }, volumen: { n: i + 2, de },
+      slug: v.slug, titulo: v.titulo, subtitulo: v.subtitulo,
+    });
+  });
+  const sueltos = articulos.filter((a) => (a.marca === 'fst' || a.category === 'Feliz Sin Tiroides') && REVISION_CLINICA[a.slug] && !usados.has(a.slug));
+  if (sueltos.length) avisos.push(`Biblioteca FST: artículos revisados que no están en ningún volumen (BIBLIOTECA_FST en plan.mjs): ${sueltos.map((a) => a.slug).join(', ')}`);
+  return specs;
+}
+
 /** Imágenes de un volumen (vademécum o guía de la tiroides), con archivo y crédito de su registro. */
 function imagenesDe(paginas, tabla) {
   const r = {};
@@ -223,6 +258,25 @@ function imagenesDe(paginas, tabla) {
 
 const DOSIS = /\b\d+(?:[.,]\d+)?\s?(?:mg|mcg|µg|ug|g\/d[ií]a|mL|ml|UI|U\/kg|mg\/kg)\b/;
 
+/**
+ * Artículos de Feliz Sin Tiroides: hablan de comida (magnesio de las
+ * almendras, cafeína del té, mililitros de una receta), así que el control
+ * busca la cifra con unidad solo en las frases que hablan de un medicamento
+ * o un suplemento. Las demás guías para pacientes usan el control estricto.
+ */
+const MEDICAMENTO = /levotiroxina|tiroxina|liotironina|eutirox|tableta|comprimido|c[aá]psula|suplemento|f[aá]rmaco|medicamento|dosis|prescri/i;
+function dosisDeMedicamento(html) {
+  const limpio = html.replace(/<section class="referencias">[\s\S]*?<\/section>/g, ' ')
+    .replace(/<table class="[^"]*tabla-nutricional[^"]*">[\s\S]*?<\/table>/g, ' ');
+  for (const trozo of limpio.split(/<\/(?:p|li|tr|h\d|figcaption|div)>/)) {
+    for (const frase of trozo.replace(/<[^>]+>/g, ' ').split(/(?<=[.!?])\s+/)) {
+      const m = frase.match(DOSIS);
+      if (m && MEDICAMENTO.test(frase)) return m;
+    }
+  }
+  return null;
+}
+
 function controlar(spec, libro, html) {
   const fallos = [];
   for (const m of libro.creditos) {
@@ -230,8 +284,12 @@ function controlar(spec, libro, html) {
     if (!c?.fuente || !c?.url || !LICENCIAS[c.licencia]) fallos.push(`imagen ${m.src} sin crédito completo o con licencia no permitida (${c?.licencia})`);
   }
   if (spec.publico === 'pacientes') {
-    const texto = html.replace(/<[^>]+>/g, ' ');
-    const m = texto.match(DOSIS);
+    // Fuera del control: las referencias (títulos de fichas técnicas) y las
+    // tablas de composición de alimentos de las recetas, que no son dosis.
+    const texto = html.replace(/<section class="referencias">[\s\S]*?<\/section>/g, ' ')
+      .replace(/<table class="[^"]*tabla-nutricional[^"]*">[\s\S]*?<\/table>/g, ' ')
+      .replace(/<[^>]+>/g, ' ');
+    const m = spec.tipo === 'articulos' ? dosisDeMedicamento(html) : texto.match(DOSIS);
     if (m) fallos.push(`la guía para pacientes menciona una dosis («${m[0]}»)`);
     if (!libro.creditos.length) fallos.push('la guía para pacientes no tiene imágenes de revista curadas');
   }
@@ -261,6 +319,9 @@ function descripcion(spec, n) {
   if (spec.tipo === 'casos') {
     const nombres = spec.casos.map((c) => c.enfermedad.charAt(0).toLowerCase() + c.enfermedad.slice(1));
     return `Volumen ${spec.volumen.n} de Casos clínicos de farmacoterapia (${minuscula(spec.area.nombre)}): ${spec.casos.length} casos para estudiantes de Química Farmacéutica y químicos farmacéuticos (${nombres.slice(0, -1).join(', ')} y ${nombres.at(-1)}). Cada caso trae objetivos, presentación, datos del paciente, preguntas de selección múltiple, completar y relacionar, claves y referencias (${n.referencias} en total); al final, el solucionario con las ${n.preguntas} respuestas razonadas y citadas, y ${n.imagenes} imágenes de revistas científicas.`;
+  }
+  if (spec.tipo === 'articulos') {
+    return `Volumen ${spec.volumen.n} de Feliz Sin Tiroides, para pacientes y cuidadores: ${n.capitulos} artículos en lenguaje claro sobre ${inicialMinuscula(spec.subtitulo)}. Escritos por Karla Hernández, química farmacéutica, con sus referencias (${n.referencias} en total), preguntas frecuentes, señales para consultar y ${n.imagenes} ${n.imagenes === 1 ? 'imagen' : 'imágenes'} de revistas científicas explicadas. Sin dosis: eso lo decide tu equipo de salud.`;
   }
   if (spec.tipo === 'tiroides') {
     return `Guía de Feliz Sin Tiroides para pacientes y cuidadores: ${n.capitulos - 1} capítulos en lenguaje claro sobre hipotiroidismo, tiroiditis de Hashimoto, levotiroxina, hipertiroidismo, nódulos, cáncer de tiroides, vivir sin tiroides, salud metabólica y nutrición. Cada uno explica qué es, causas, síntomas, diagnóstico, tratamiento sin dosis, seguimiento, errores frecuentes y preguntas frecuentes, con ${n.imagenes} imágenes de revistas científicas explicadas y una lista para la próxima cita.`;
@@ -292,7 +353,7 @@ function datosPortada(spec, n) {
 
 function portadaDe(spec, libro) {
   if (spec.tipo === 'paciente') return libro.creditos[0] || null;
-  if (['vademecum', 'casos', 'examenes', 'tiroides'].includes(spec.tipo)) {
+  if (['vademecum', 'casos', 'examenes', 'tiroides', 'articulos'].includes(spec.tipo)) {
     const aptas = libro.creditos.filter((m) => !NO_PORTADA.has(path.basename(m.src, '.webp')));
     return [...(aptas.length ? aptas : libro.creditos)].sort((a, b) => b.ancho - a.ancho)[0] || null;
   }
@@ -308,12 +369,14 @@ async function armar(spec, ctx, hermanos) {
   const tiroides = spec.tipo === 'tiroides';
   const casosClinicos = spec.tipo === 'casos';
   const examenes = spec.tipo === 'examenes';
+  const articulosFst = spec.tipo === 'articulos';
   const paginasVad = vademecum ? spec.grupos.flatMap((g) => [g.grupo, ...g.monografias]) : [];
   const libro = spec.tipo === 'aula'
     ? libroDeAula({ publico: spec.publico, curso: spec.curso, unidades: spec.unidades, volumen: spec.volumen, coleccion: spec.coleccion, ctx })
     : vademecum ? libroDeVademecum({ grupos: spec.grupos, imagenes: imagenesDe(paginasVad, IMAGENES_DEL_VADEMECUM), ctx })
     : tiroides ? libroDeTiroides({ paginas: spec.paginas, imagenes: imagenesDe(spec.paginas, IMAGENES_DE_TIROIDES), ctx })
     : casosClinicos ? libroDeCasos({ casos: spec.casos, imagenes: imagenesDe(spec.casos, IMAGENES_DE_CASOS), ctx })
+    : articulosFst ? libroDeArticulos({ volumen: spec.volumenArmado, imagenes: imagenesDe(spec.articulos, IMAGENES_DE_BIBLIOTECA_FST), ctx })
     : examenes ? libroDeExamenes({ examenes: spec.examenes, imagenes: imagenesDe(spec.examenes, IMAGENES_DE_EXAMENES), ctx })
     : libroDePaciente({ g: spec.g, imagenes: IMAGENES_DE_PACIENTES[spec.g.slug] || [], ctx });
   const n = cuentas(libro);
@@ -322,6 +385,7 @@ async function armar(spec, ctx, hermanos) {
     : tiroides ? revisionDePaginas(spec.paginas)
     : casosClinicos ? revisionDePaginas(spec.casos)
     : examenes ? revisionDePaginas(spec.examenes)
+    : articulosFst ? revisionDePaginas(spec.articulos)
     : (spec.g.revision ? { nombre: spec.g.revision.nombre, fecha: spec.g.revision.fecha } : null);
   // Lo que todavía no revisó Karla aunque el texto de origen sí lo esté.
   const piesSinRevisar = vademecum
@@ -329,6 +393,7 @@ async function armar(spec, ctx, hermanos) {
     : tiroides ? spec.paginas.some((p) => IMAGENES_DE_TIROIDES[p.slug]?.length && !PIES_REVISADOS_TIROIDES[p.slug])
     : casosClinicos ? spec.casos.some((c) => IMAGENES_DE_CASOS[c.slug]?.length && !PIES_REVISADOS_CASOS[c.slug])
     : examenes ? spec.examenes.some((e) => IMAGENES_DE_EXAMENES[e.slug]?.length && !PIES_REVISADOS_EXAMENES[e.slug])
+    : articulosFst ? spec.articulos.some((a) => IMAGENES_DE_BIBLIOTECA_FST[a.slug]?.length && !PIES_REVISADOS_BIBLIOTECA_FST[a.slug])
     : spec.tipo === 'paciente' && (IMAGENES_DE_PACIENTES[spec.g.slug] || []).length && !PIES_REVISADOS[spec.g.slug];
   const pendiente = revision && piesSinRevisar ? 'los pies de las imágenes de revista, escritos para esta edición' : null;
   const curso = spec.curso;
@@ -340,7 +405,7 @@ async function armar(spec, ctx, hermanos) {
       : casosClinicos || examenes ? 'Para estudiantes de Química Farmacéutica y químicos farmacéuticos' : `Para ${PUBLICOS[spec.publico].nombre.charAt(0).toLowerCase()}${PUBLICOS[spec.publico].nombre.slice(1)}`,
     edicion: vademecum ? 'Vademécum profesional' : casosClinicos ? 'Casos clínicos' : examenes ? 'Exámenes de práctica' : PUBLICOS[spec.publico].edicion,
     obra: vademecum ? 'vademecum' : casosClinicos ? 'casos' : examenes ? 'examenes' : null,
-    fuenteNombre: vademecum ? 'el Vademécum de Edvanta' : tiroides ? 'Feliz Sin Tiroides' : casosClinicos ? 'los casos clínicos de Edvanta' : examenes ? 'los exámenes de práctica de Edvanta' : null,
+    fuenteNombre: vademecum ? 'el Vademécum de Edvanta' : tiroides || articulosFst ? 'Feliz Sin Tiroides' : casosClinicos ? 'los casos clínicos de Edvanta' : examenes ? 'los exámenes de práctica de Edvanta' : null,
     marca: MARCAS[spec.marca],
     cubierta: { acento: MARCAS[spec.marca].luz },
     coleccion: spec.coleccion,
@@ -361,6 +426,8 @@ async function armar(spec, ctx, hermanos) {
       ? `Exámenes de práctica de Edvanta (${SITIO}/examenes), con sus preguntas, explicaciones y fuentes tal como se revisaron; se quitaron de las introducciones las frases que solo valen en línea (el puntaje y los enlaces).`
       : casosClinicos
       ? `Casos clínicos de Edvanta (${SITIO}/casos-clinicos), con sus preguntas, explicaciones y referencias tal como se aprobaron. Los nombres y las historias de los pacientes son ficticios.`
+      : articulosFst
+      ? `Artículos de Feliz Sin Tiroides en Edvanta (${SITIO}/articulos), escritos por Karla Hernández y reproducidos tal como se revisaron. Quedaron fuera la cabecera de cada página, la tabla de contenido, los artículos relacionados, los avisos y enlaces de guías de pago y las cifras de dosis entre paréntesis; las imágenes del sitio se reemplazaron por imágenes de revistas científicas.`
       : tiroides
       ? `Páginas de condición de Feliz Sin Tiroides en Edvanta (${SITIO}/enfermedades), en el orden y con los títulos del sitio. El texto se reproduce tal como se revisó; solo se quitaron las cifras de dosis entre paréntesis, porque una guía para pacientes no lleva dosis.`
       : vademecum
@@ -372,7 +439,7 @@ async function armar(spec, ctx, hermanos) {
       ? { titulo: 'Practica en línea', texto: 'Cada examen con puntaje inmediato y la explicación de cada respuesta.', url: `${SITIO}/examenes` }
       : casosClinicos
       ? { titulo: 'Resuelve los casos en línea', texto: 'Cada caso como examen interactivo, con nota de 0 a 5 y explicaciones citadas.', url: `${SITIO}/casos-clinicos` }
-      : tiroides
+      : tiroides || articulosFst
       ? { titulo: 'Sigue aprendiendo con Feliz Sin Tiroides', texto: 'Las páginas de cada condición, artículos, guías y la comunidad.', url: `${SITIO}/feliz-sin-tiroides` }
       : vademecum
       ? { titulo: 'Consulta el Vademécum Edvanta en línea', texto: 'Las monografías actualizadas y las fichas para pacientes de cada medicamento.', url: `${SITIO}/vademecum` }

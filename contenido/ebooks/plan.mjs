@@ -197,3 +197,46 @@ export const EXAMENES = {
   ],
 };
 
+/**
+ * Biblioteca Feliz Sin Tiroides: los artículos de Feliz Sin Tiroides que
+ * Karla revisó (REVISION_CLINICA), leídos de su Markdown, en volúmenes por
+ * tema. Va en la misma colección que la Guía de la tiroides. `fuera`: los
+ * artículos que no entran porque presentan o venden las guías de pago.
+ */
+export const BIBLIOTECA_FST = {
+  fuera: ['feliz-sin-tiroides-programa-edvanta', 'como-comprar-guias-feliz-sin-tiroides', 'que-guia-de-feliz-sin-tiroides-elegir'],
+  volumenes: [
+    {
+      slug: 'hipotiroidismo-y-hashimoto-para-pacientes', titulo: 'Hipotiroidismo y Hashimoto',
+      subtitulo: 'El diagnóstico, los análisis, los síntomas del día a día y cómo preparar cada control',
+      partes: [
+        { titulo: 'El diagnóstico', articulos: ['recien-diagnosticado-con-hipotiroidismo', 'guia-para-recien-diagnosticados-con-hipotiroidismo', 'diferencia-hipotiroidismo-e-hipertiroidismo', 'tsh-y-t4-libre', 'hipotiroidismo-subclinico', 'hashimoto-e-hipotiroidismo', 'preguntas-control-hipotiroidismo'] },
+        { titulo: 'Los síntomas del día a día', articulos: ['cambios-de-peso-e-hipotiroidismo', 'piel-seca-e-hipotiroidismo', 'caida-del-cabello-y-tiroides', 'estrenimiento-e-hipotiroidismo', 'niebla-mental-e-hipotiroidismo', 'cansancio-emocional-hipotiroidismo', 'cambios-de-animo-hipotiroidismo-consulta', 'insomnio-y-tiroides', 'despertares-nocturnos-tiroides', 'diario-de-sueno-hipotiroidismo', 'diario-emocional-hipotiroidismo', 'diario-de-sintomas-o-emocional'] },
+      ],
+    },
+    {
+      slug: 'levotiroxina-en-la-vida-diaria', titulo: 'Levotiroxina en la vida diaria',
+      subtitulo: 'Horario, café, comidas, suplementos, antiácidos, olvidos, viajes, turnos y cambio de marca',
+      partes: [{ titulo: null, articulos: ['como-tomar-levotiroxina-correctamente', 'levotiroxina-y-cafe', 'levotiroxina-con-comida', 'desayunos-compatibles-levotiroxina', 'alimentos-suplementos-levotiroxina', 'levotiroxina-hierro-calcio', 'levotiroxina-y-antiacidos', 'olvide-tomar-levotiroxina', 'cambio-de-marca-levotiroxina', 'como-guardar-levotiroxina', 'viajar-con-levotiroxina', 'levotiroxina-trabajo-por-turnos'] }],
+    },
+    {
+      slug: 'despues-de-la-tiroidectomia', titulo: 'Después de la tiroidectomía',
+      subtitulo: 'El regreso a casa, el calcio, los controles, el cansancio, el cabello, el cáncer de tiroides y cómo acompañar',
+      partes: [{ titulo: null, articulos: ['vivir-sin-tiroides', 'regreso-a-casa-despues-de-tiroidectomia', 'primera-consulta-despues-de-tiroidectomia', 'organizar-controles-despues-de-tiroidectomia', 'cansancio-despues-de-tiroidectomia', 'caida-del-cabello-despues-de-tiroidectomia', 'preguntas-control-cancer-de-tiroides', 'como-acompanar-a-alguien-sin-tiroides'] }],
+    },
+    {
+      slug: 'comer-bien-con-hipotiroidismo', titulo: 'Comer bien con hipotiroidismo',
+      subtitulo: 'Qué dice la evidencia sobre gluten, yodo y selenio, y un recetario para organizar la semana',
+      partes: [
+        { titulo: 'Lo que dice la evidencia', articulos: ['alimentacion-e-hipotiroidismo', 'como-evaluar-consejos-de-alimentacion-para-hashimoto', 'dieta-antiinflamatoria-hashimoto', 'hashimoto-y-gluten', 'hashimoto-y-yodo', 'selenio-y-hashimoto', 'leer-etiqueta-suplemento-hashimoto', 'fibra-y-estrenimiento-hipotiroidismo'] },
+        { titulo: 'La cocina de la semana', articulos: ['menu-semanal-hipotiroidismo', 'lista-de-compras-hipotiroidismo', 'batch-cooking-tiroides', 'almuerzos-antiinflamatorios-hipotiroidismo', 'cenas-ligeras-hipotiroidismo', 'sopas-y-cremas-tiroides', 'ensaladas-completas-tiroides', 'proteinas-saludables-tiroides', 'snacks-saludables-tiroides', 'postres-saludables-tiroides'] },
+      ],
+    },
+    {
+      slug: 'remedios-naturales-y-tiroides', titulo: 'Remedios naturales y tiroides',
+      subtitulo: 'Té verde, jengibre, cúrcuma, lino, aloe, magnesio, adaptógenos, aceites esenciales y vinagre: qué dice la evidencia',
+      partes: [{ titulo: null, articulos: ['te-verde-tiroides-beneficios-precauciones', 'infusion-jengibre-curcuma-tiroides', 'batido-antiinflamatorio-tiroides', 'caldo-de-huesos-tiroides', 'semillas-de-lino-tiroides', 'aloe-vera-tiroides-digestion', 'magnesio-relajacion-muscular-tiroides', 'adaptogenos-tiroides-ashwagandha', 'aceites-esenciales-tiroides-mitos', 'vinagre-de-manzana-tiroides'] }],
+    },
+  ],
+};
+

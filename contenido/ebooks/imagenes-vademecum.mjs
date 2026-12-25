@@ -267,6 +267,31 @@ export const IMAGENES_DE_TIROIDES = {
 export const PIES_REVISADOS_TIROIDES = {};
 
 /**
+ * Biblioteca Feliz Sin Tiroides: imágenes de revista en lenguaje claro, solo
+ * donde el artículo trata ese tema. `seccion`: slug del título de nivel 2
+ * del artículo tras el que va la imagen. Clave: slug del artículo.
+ */
+const deTiroides = (pagina, clase) => ({ ...IMAGENES_DE_TIROIDES[pagina].find((e) => e.clase === clase) });
+export const IMAGENES_DE_BIBLIOTECA_FST = {
+  'hashimoto-e-hipotiroidismo': [{ ...deTiroides('hashimoto', 'tiroides-invadida-por-linfocitos'), seccion: 'que-es-la-tiroiditis-de-hashimoto' }],
+  'diferencia-hipotiroidismo-e-hipertiroidismo': [{ ...deTiroides('hipertiroidismo', 'gammagrafia-de-tiroides-en-graves'), seccion: 'que-pruebas-se-usan' }],
+  'levotiroxina-y-antiacidos': [{ clase: 'bomba-de-protones-tenida-en-celulas-parietales', seccion: 'por-que-los-antiacidos-afectan-la-levotiroxina',
+    pie: 'Células del estómago que fabrican el ácido, vistas al microscopio. El azul, y el verde en la otra imagen, marca la bomba de protones: la pieza que saca el ácido y sobre la que actúan el omeprazol y los medicamentos parecidos. Con menos ácido, la levotiroxina se disuelve y se absorbe peor; por eso, si empiezas o dejas uno de ellos, se vigila la función tiroidea. Los puntos marrones y rojos son una bacteria del estómago, Helicobacter pylori, que no tiene que ver con este tema.' }],
+  'regreso-a-casa-despues-de-tiroidectomia': [{ src: '/img/ebooks/revista/paratiroides-en-ecografia-antes-de-tiroidectomia.webp', seccion: 'calcio-y-paratiroides',
+    alt: 'Cuatro ecografías del cuello con flechas que señalan las glándulas paratiroides junto a la tiroides',
+    pie: 'Ecografías del cuello hechas antes de una tiroidectomía. Las flechas con siglas señalan las paratiroides (LSPG, superior izquierda; RIPG, inferior derecha; LIPG, inferior izquierda): glándulas de medio centímetro, pegadas a la parte de atrás de la tiroides, cerca de sus polos superior e inferior («upper pole» y «lower pole»). Por estar tan cerca, la cirugía puede afectarlas y bajar el calcio por un tiempo; en este estudio, ubicarlas antes de operar redujo ese problema.' }],
+  'hashimoto-y-gluten': [{ src: '/img/ebooks/revista/duodeno-normal-y-celiaquia-en-tiroiditis.webp', seccion: 'cuando-evaluar-celiaquia',
+    alt: 'Cuatro cortes de intestino al microscopio: arriba con vellosidades largas, abajo aplanadas',
+    pie: 'Biopsias del duodeno, la primera parte del intestino delgado, de un estudio en personas con tiroiditis autoinmune. Arriba (A y B), una mucosa normal: vellosidades largas, como dedos, que absorben los nutrientes. Abajo (C y D), los cambios de la celiaquía: vellosidades cortas y aplanadas y muchas células de defensa. Estos cambios se ven mientras la persona come gluten; por eso las pruebas se hacen antes de retirarlo.' }],
+  'te-verde-tiroides-beneficios-precauciones': [{ src: '/img/ebooks/revista/higado-tras-te-para-adelgazar-con-camellia.webp', seccion: 'te-verde-en-capsulas-el-riesgo-de-los-extractos',
+    alt: 'Dos cortes de hígado al microscopio con flechas amarillas que señalan zonas inflamadas',
+    pie: 'Biopsia de hígado de una mujer de 42 años que había tomado un té para adelgazar con Camellia sinensis, la planta del té verde. Las flechas señalan células de defensa alrededor de los vasos y conductos del hígado (A) y, a mayor aumento, un conducto biliar dañado (B); los médicos lo atribuyeron a una hepatitis autoinmune desencadenada por el producto. Es un solo caso, con un producto para adelgazar y no con el té común; ilustra el daño hepático poco frecuente que describe el texto.' }],
+};
+
+/** Pies de la Biblioteca Feliz Sin Tiroides revisados por Karla: { slug: 'AAAA-MM-DD' }. */
+export const PIES_REVISADOS_BIBLIOTECA_FST = {};
+
+/**
  * Casos clínicos: imágenes de las clases tras las claves de cada caso. El
  * pie es el mismo del vademécum (escrito para químicos farmacéuticos)
  * cuando la imagen ya está allí; si no, se escribe aquí.

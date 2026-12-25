@@ -610,7 +610,12 @@ export const COLECCIONES_EBOOKS = [
     "edicion": "Guía para pacientes y cuidadores",
     "marca": "fst",
     "ebooks": [
-      "guia-de-la-tiroides-para-pacientes"
+      "guia-de-la-tiroides-para-pacientes",
+      "hipotiroidismo-y-hashimoto-para-pacientes",
+      "levotiroxina-en-la-vida-diaria",
+      "despues-de-la-tiroidectomia",
+      "comer-bien-con-hipotiroidismo",
+      "remedios-naturales-y-tiroides"
     ]
   },
   {
@@ -5178,7 +5183,10 @@ export const EBOOKS = [
     "edicion": "Guía para pacientes y cuidadores",
     "marca": "fst",
     "coleccion": "feliz-sin-tiroides",
-    "volumen": null,
+    "volumen": {
+      "n": 1,
+      "de": 6
+    },
     "descripcion": "Guía de Feliz Sin Tiroides para pacientes y cuidadores: 9 capítulos en lenguaje claro sobre hipotiroidismo, tiroiditis de Hashimoto, levotiroxina, hipertiroidismo, nódulos, cáncer de tiroides, vivir sin tiroides, salud metabólica y nutrición. Cada uno explica qué es, causas, síntomas, diagnóstico, tratamiento sin dosis, seguimiento, errores frecuentes y preguntas frecuentes, con 5 imágenes de revistas científicas explicadas y una lista para la próxima cita.",
     "portada": "/img/ebooks/guia-de-la-tiroides-para-pacientes.webp",
     "capitulos": 10,
@@ -5198,6 +5206,201 @@ export const EBOOKS = [
     "revision": {
       "nombre": "Karla Hernández",
       "fecha": "2026-11-09"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "hipotiroidismo-y-hashimoto-para-pacientes",
+    "slug": "hipotiroidismo-y-hashimoto-para-pacientes",
+    "titulo": "Hipotiroidismo y Hashimoto",
+    "subtitulo": "El diagnóstico, los análisis, los síntomas del día a día y cómo preparar cada control",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "fst",
+    "coleccion": "feliz-sin-tiroides",
+    "volumen": {
+      "n": 2,
+      "de": 6
+    },
+    "descripcion": "Volumen 2 de Feliz Sin Tiroides, para pacientes y cuidadores: 19 artículos en lenguaje claro sobre el diagnóstico, los análisis, los síntomas del día a día y cómo preparar cada control. Escritos por Karla Hernández, química farmacéutica, con sus referencias (62 en total), preguntas frecuentes, señales para consultar y 2 imágenes de revistas científicas explicadas. Sin dosis: eso lo decide tu equipo de salud.",
+    "portada": "/img/ebooks/hipotiroidismo-y-hashimoto-para-pacientes.webp",
+    "capitulos": 19,
+    "figuras": 0,
+    "imagenes": 2,
+    "referencias": 62,
+    "paginas": 79,
+    "imprenta": {
+      "paginas": 84,
+      "blancas": 5,
+      "lomoMm": 4.7,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-12-12"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "levotiroxina-en-la-vida-diaria",
+    "slug": "levotiroxina-en-la-vida-diaria",
+    "titulo": "Levotiroxina en la vida diaria",
+    "subtitulo": "Horario, café, comidas, suplementos, antiácidos, olvidos, viajes, turnos y cambio de marca",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "fst",
+    "coleccion": "feliz-sin-tiroides",
+    "volumen": {
+      "n": 3,
+      "de": 6
+    },
+    "descripcion": "Volumen 3 de Feliz Sin Tiroides, para pacientes y cuidadores: 12 artículos en lenguaje claro sobre horario, café, comidas, suplementos, antiácidos, olvidos, viajes, turnos y cambio de marca. Escritos por Karla Hernández, química farmacéutica, con sus referencias (43 en total), preguntas frecuentes, señales para consultar y 1 imagen de revistas científicas explicadas. Sin dosis: eso lo decide tu equipo de salud.",
+    "portada": "/img/ebooks/levotiroxina-en-la-vida-diaria.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 1,
+    "referencias": 43,
+    "paginas": 78,
+    "imprenta": {
+      "paginas": 80,
+      "blancas": 2,
+      "lomoMm": 4.5,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-12-13"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "despues-de-la-tiroidectomia",
+    "slug": "despues-de-la-tiroidectomia",
+    "titulo": "Después de la tiroidectomía",
+    "subtitulo": "El regreso a casa, el calcio, los controles, el cansancio, el cabello, el cáncer de tiroides y cómo acompañar",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "fst",
+    "coleccion": "feliz-sin-tiroides",
+    "volumen": {
+      "n": 4,
+      "de": 6
+    },
+    "descripcion": "Volumen 4 de Feliz Sin Tiroides, para pacientes y cuidadores: 8 artículos en lenguaje claro sobre el regreso a casa, el calcio, los controles, el cansancio, el cabello, el cáncer de tiroides y cómo acompañar. Escritos por Karla Hernández, química farmacéutica, con sus referencias (28 en total), preguntas frecuentes, señales para consultar y 1 imagen de revistas científicas explicadas. Sin dosis: eso lo decide tu equipo de salud.",
+    "portada": "/img/ebooks/despues-de-la-tiroidectomia.webp",
+    "capitulos": 8,
+    "figuras": 0,
+    "imagenes": 1,
+    "referencias": 28,
+    "paginas": 41,
+    "imprenta": {
+      "paginas": 44,
+      "blancas": 3,
+      "lomoMm": 2.7,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-12-13"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "comer-bien-con-hipotiroidismo",
+    "slug": "comer-bien-con-hipotiroidismo",
+    "titulo": "Comer bien con hipotiroidismo",
+    "subtitulo": "Qué dice la evidencia sobre gluten, yodo y selenio, y un recetario para organizar la semana",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "fst",
+    "coleccion": "feliz-sin-tiroides",
+    "volumen": {
+      "n": 5,
+      "de": 6
+    },
+    "descripcion": "Volumen 5 de Feliz Sin Tiroides, para pacientes y cuidadores: 18 artículos en lenguaje claro sobre qué dice la evidencia sobre gluten, yodo y selenio, y un recetario para organizar la semana. Escritos por Karla Hernández, química farmacéutica, con sus referencias (55 en total), preguntas frecuentes, señales para consultar y 1 imagen de revistas científicas explicadas. Sin dosis: eso lo decide tu equipo de salud.",
+    "portada": "/img/ebooks/comer-bien-con-hipotiroidismo.webp",
+    "capitulos": 18,
+    "figuras": 0,
+    "imagenes": 1,
+    "referencias": 55,
+    "paginas": 113,
+    "imprenta": {
+      "paginas": 116,
+      "blancas": 3,
+      "lomoMm": 6.3,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-12-12"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "remedios-naturales-y-tiroides",
+    "slug": "remedios-naturales-y-tiroides",
+    "titulo": "Remedios naturales y tiroides",
+    "subtitulo": "Té verde, jengibre, cúrcuma, lino, aloe, magnesio, adaptógenos, aceites esenciales y vinagre: qué dice la evidencia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "fst",
+    "coleccion": "feliz-sin-tiroides",
+    "volumen": {
+      "n": 6,
+      "de": 6
+    },
+    "descripcion": "Volumen 6 de Feliz Sin Tiroides, para pacientes y cuidadores: 10 artículos en lenguaje claro sobre té verde, jengibre, cúrcuma, lino, aloe, magnesio, adaptógenos, aceites esenciales y vinagre: qué dice la evidencia. Escritos por Karla Hernández, química farmacéutica, con sus referencias (38 en total), preguntas frecuentes, señales para consultar y 1 imagen de revistas científicas explicadas. Sin dosis: eso lo decide tu equipo de salud.",
+    "portada": "/img/ebooks/remedios-naturales-y-tiroides.webp",
+    "capitulos": 10,
+    "figuras": 0,
+    "imagenes": 1,
+    "referencias": 38,
+    "paginas": 83,
+    "imprenta": {
+      "paginas": 84,
+      "blancas": 1,
+      "lomoMm": 4.7,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-12-13"
     },
     "estado": "pendiente-de-revision",
     "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
