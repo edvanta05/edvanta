@@ -23,6 +23,7 @@ Rama: `claude/admiring-volta-dlhifi`. **No se publicó nada en producción ni se
   - Las fuentes web se aplican más tarde en las fichas: en el perfil lento, 2,0 s → 4,9 s.
   - El HTML de las fichas pesa ≈ 4 KB más comprimido.
   - Quien ve un enlace a un curso durante 3 s baja el código de la ficha aunque no entre.
+- **Auditoría del resto del sitio** (sección 11): favicon (daba 404 en todas las páginas, también en producción), índice `/articulos` (Lighthouse móvil 58 → 87, TBT 1,92 → 0,15 s), foto del héroe de tres escuelas precargada, una sola consulta a «mis cursos» por ficha, Fraunces alojada en edvanta.co, contraste del inicio y pestañas de `/cuenta`. Buenas prácticas pasa de 96 a 100 en todas las plantillas menos las fichas.
 - Los 2,3 s de PageSpeed no se reproducen igual en local, porque aquí la red y el servidor son distintos. La comparación vale entre «antes» y «después» medidos en el mismo entorno.
 
 ## 2. Método
@@ -266,7 +267,7 @@ En celular (412 px) y escritorio (1366 px), antes y después, con los mismos res
 - «Estudiar con certificado» lleva a `/carrito` con el curso y el total que da la API. El 25-dic eran $199.000 COP, igual con `main`; el 24-dic eran $60.000.
 - `/cuenta` muestra su formulario con Google.
 
-Ninguna petición de escritura salió del navegador. Las 2.196 pruebas del proyecto pasan (`npm test`: 96 + 63 archivos).
+Ninguna petición de escritura salió del navegador. Las 2.202 pruebas del proyecto pasan (`npm test`: 97 + 63 archivos).
 
 ## 10. Publicación, reversión y seguimiento
 
@@ -278,6 +279,7 @@ Ninguna petición de escritura salió del navegador. Las 2.196 pruebas del proye
 4. Después de publicar:
    - registrar la fecha;
    - comprobar en el sitio público una ficha (un H1, cabecera final sin JavaScript, canonical igual), el carrito y `/cuenta`;
+   - comprobar que `/favicon.ico`, `/favicon.svg` y `/apple-touch-icon.png` responden 200;
    - seguir el período móvil de 28 días en Search Console y CrUX antes de dar nada por corregido.
 
 **Reversión:**
@@ -285,4 +287,49 @@ Ninguna petición de escritura salió del navegador. Las 2.196 pruebas del proye
 - Código: `git revert` de los commits de esta rama (o volver a desplegar `2ada325`). Las imágenes nuevas pueden quedarse: ningún archivo existente cambió.
 - Caché: quitar la regla en AWS o Cloudflare. Como los nombres llevan hash, revertirla no deja a nadie con archivos viejos.
 
-**Archivos modificados:** `customHttp.yml`, `docs/CACHE-AMPLIFY.md`, `scripts/css-critico.mjs`, `scripts/lib/cabecera-de-curso.mjs` (nuevo), `scripts/lib/js-despues-de-pintar.mjs`, `scripts/prerenderizar-articulos.mjs`, `scripts/prerenderizar-desde-api.mjs`, `scripts/variantes-de-imagenes.mjs`, `scripts/verificar-cache.mjs` (nuevo), `src/App.jsx`, `src/data/imagenesResponsivas.js`, `src/lib/precargaDeFichas.js` (nuevo), `src/main.jsx`, `src/pages/ArticuloPage.jsx`, `src/pages/FichaDeCurso.jsx`, `src/ssr/cabeceraDeCurso.jsx` (nuevo), `src/styles/critico/curso.css` (nuevo), pruebas en `src/__tests__/`, este informe con su secuencia de capturas y 184 imágenes nuevas en `public/img/`.
+**Archivos modificados:** `customHttp.yml`, `docs/CACHE-AMPLIFY.md`, `scripts/css-critico.mjs`, `scripts/lib/cabecera-de-curso.mjs` (nuevo), `scripts/lib/js-despues-de-pintar.mjs`, `scripts/prerenderizar-articulos.mjs`, `scripts/prerenderizar-desde-api.mjs`, `scripts/variantes-de-imagenes.mjs`, `scripts/verificar-cache.mjs` (nuevo), `src/App.jsx`, `src/data/imagenesResponsivas.js`, `src/lib/precargaDeFichas.js` (nuevo), `src/main.jsx`, `src/pages/ArticuloPage.jsx`, `src/pages/FichaDeCurso.jsx`, `src/ssr/cabeceraDeCurso.jsx` (nuevo), `src/styles/critico/curso.css` (nuevo), pruebas en `src/__tests__/`, este informe con su secuencia de capturas y 184 imágenes nuevas en `public/img/`. De la auditoría (sección 11): `index.html`, `public/favicon.svg`, `public/favicon.ico` y `public/apple-touch-icon.png` (nuevos), `public/fuentes/fraunces-latin.woff2` y `fraunces-latin-ext.woff2` (nuevos), `public/fuentes/LICENCIAS.txt`, `scripts/lib/enlaces-del-inicio.mjs`, `scripts/prerenderizar-articulos.mjs`, `src/components/edvanta/Diploma.jsx`, `src/lib/misCursos.js`, `src/pages/FichaDeCurso.jsx`, `src/pages/ProfessionalAccount.jsx` y `src/styles/edvanta-inicio.css`.
+
+## 11. Auditoría del resto del sitio (25 de diciembre)
+
+Lighthouse con sus cuatro categorías (rendimiento, accesibilidad, buenas prácticas y SEO) en 15 plantillas, en celular y escritorio: las cinco páginas de arriba más `/cursos`, `/articulos`, un medicamento, una página de salud, una escuela, Feliz Sin Tiroides, AtenFarmaClinic, `/contigo`, `/guias` y `/cuenta`. Mismo entorno y mismos builds que en las secciones anteriores: «antes» es esta rama sin la auditoría (`753b8d8`).
+
+**Hallazgos y lo que se hizo:**
+
+| Hallazgo | Cambio |
+|---|---|
+| `/favicon.svg` daba 404 en todas las páginas, también en edvanta.co hoy: error en la consola, pestaña sin icono e icono genérico junto al resultado en Google. Nunca hubo un favicon en el repositorio. | `favicon.svg` con el emblema del logo, `favicon.ico` (16, 32 y 48 px; Google pide 48 px o múltiplos) y `apple-touch-icon.png` (180 px). |
+| `/articulos`: el mapa estático (3.131 enlaces en 38 temas) se recalculaba con cada hoja de estilo; 2,5 s de estilo y diseño, TBT 1,9 s. | Cada tema del mapa va con `content-visibility:auto`: el navegador no lo dibuja hasta que está cerca de la pantalla. No se quitó ningún enlace y el HTML que lee Google es el mismo. |
+| Escuelas: en tres de las cinco, el LCP es la foto del héroe, que React pinta tarde. | Precarga de esa foto desde el HTML (`FOTOS_QUE_LLEGAN_TARDE`). En calidad y en marketing el LCP es un párrafo del HTML y no se precarga. |
+| Fichas, sin sesión: tres respuestas 401 seguidas de `/api/aula/me/courses`. La ficha volvía a preguntar cada vez que cambiaban sus datos. | La pregunta depende del curso y de si se puede inscribir, no del objeto de la ficha. Las preguntas que coinciden en el tiempo comparten la misma respuesta. Ya respondida, no se guarda: quien entra a su cuenta o se inscribe se ve así en la siguiente. |
+| Fichas: el diploma pedía Fraunces a fonts.googleapis.com y fonts.gstatic.com. | Los mismos archivos variables (latino y latino extendido, licencia OFL) salen de `/fuentes`, como Inter y Manrope. El latino extendido solo se baja si un nombre lo necesita. |
+| Inicio: el enlace de la tercera tarjeta tenía contraste 4,3:1. | Mismo tono, más oscuro: 4,6:1. |
+| `/cuenta`: las pestañas «Ingresar» y «Crear cuenta» no tenían `role="tab"` dentro de su `tablist`. | `role="tab"` y `aria-selected`. |
+
+**Resultados, Lighthouse móvil** (mediana de 3 cuando dice «3 rondas»; si no, 1 ronda):
+
+| Página | Antes: rend. · LCP · TBT | Después: rend. · LCP · TBT |
+|---|---|---|
+| `/articulos` (3 rondas) | 58 · 4085 ms · 1920 ms | 87 · 3753 ms · 148 ms |
+| Escuela de asuntos regulatorios (3 rondas) | 96 · 2701 ms · 40 ms | 97 · 2588 ms · 41 ms |
+| `/contigo` (3 rondas) | 96 · 2702 ms | 96 · 2703 ms |
+| INVIMA (3 rondas) | 90 · 1353 ms · 402 ms | 92 · 1353 ms · 353 ms |
+| Diabetes (3 rondas) | 98 · 967 ms · 164 ms | 97 · 970 ms · 201 ms |
+| Inicio · `/cursos` · `/guias` | 100 · 1504 · 1203 · 1203 ms | 100 · 1503 · 1204 · 1203 ms |
+
+- **Buenas prácticas:** 96 → 100 en todas las plantillas menos las fichas, que siguen en 96 por la respuesta 401 que queda (ver abajo) y, solo en este entorno, por la miniatura de YouTube que no se puede resolver.
+- **Accesibilidad:** inicio 96 → 100 y `/cuenta` 94 → 100. Las 15 plantillas quedan en 100, en celular y escritorio.
+- **SEO:** 100, salvo el medicamento, la página de salud y `/cuenta` (69), que llevan `noindex` a propósito (100 de 101 medicamentos y 200 de 201 páginas de salud de la muestra). No se tocaron.
+
+**Medición directa (celular lento):**
+
+- `/articulos`: el LCP, un enlace del mapa que crecía al llegar Inter, pasa de 4,64 s a 2,80 s (perfil Android: 5,10 s → 2,82 s). El primer pintado no cambia (0,72–0,76 s).
+- Foto del héroe de las escuelas: regulatorios 4,77 → 3,98 s, salud 4,67 → 4,10 s, habilidades blandas 4,96 → 4,10 s.
+- Diploma de una ficha: Fraunces llega de `/fuentes/fraunces-latin.woff2` y se aplica. Las respuestas 401 por ficha bajan de 3 a 1.
+
+**Probado y descartado: caras de respaldo sobre Roboto.** Las caras `Inter Fallback` y `Manrope Fallback` usan `local('Arial')`, y Android no trae Arial: allí no valen y el texto sale en Roboto sin ajustar. Se probaron caras calibradas sobre Roboto (con fontTools, igual que las de Arial) y se quitaron (commit `1f806ef`). Con ellas, el subtítulo del inicio ocupaba una línea más antes de llegar Inter (104 px en lugar de 78). Eso bajaba 26 px la foto del héroe, y el LCP pasaba de 1,40–1,85 s a 2,82–2,95 s en el celular lento. En Lighthouse móvil, el LCP del inicio, `/cursos`, `/guias`, FST y AFC subía de 1,2–1,5 s a 2,3–2,6 s. Sin ellas, esas páginas vuelven a su valor, y la mejora de `/articulos` se mantiene con `content-visibility`. Calibrarlas bien requiere medir con teléfonos Android reales, plantilla por plantilla.
+
+**Queda pendiente:**
+
+- **Una respuesta 401 por ficha sin sesión:** es la manera en que el aula dice «no hay sesión». Quitarla exige que la API responda 200 sin sesión, o una señal de sesión legible desde el navegador. Las dos cambian el contrato con el aula y no se hicieron.
+- **Medicamentos:** LCP 4,1 s en Lighthouse móvil; el texto principal lo pinta React. La página de la muestra lleva `noindex`, como casi todas las de medicamentos.
+- **`/contigo` y escuelas:** LCP de 2,6–2,7 s en Lighthouse móvil, algo por encima del umbral de «bueno» (2,5 s) en la simulación.
