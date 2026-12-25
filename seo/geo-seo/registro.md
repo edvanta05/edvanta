@@ -55,14 +55,22 @@ Lo usa el workflow `/edvanta-geo-seo`. Cada cambio se anota con su fecha, el hal
 | 2026-12-23 | 241 direcciones del mapa del sitio sin lastmod | `7975134`, `637119a` | páginas fijas, herramientas, guías, categorías, Brasil | 1.064 de 1.064 con fecha en el build; en producción, `sitemap-paginas` 142/142, `herramientas` 10/10, `salud` 298/298. La fecha se sella con `node scripts/sellar-fechas.mjs` porque el build de Amplify no tiene historia de git |
 | 2026-12-23 | Las 11 rutas sembradas sin tildes («Quimicos farmaceuticos», «Reconocer senales») | `0b9290f` | base de datos, migración 260 | 49 textos corregidos; `/api/learning-paths/farmacovigilancia` con tildes. Carreras y 50 competencias revisadas: ya estaban bien |
 | 2026-12-23 | Hubs y herramientas delgados: `/herramientas` con 63 palabras, `/carreras` 165, cada herramienta entre 139 y 172 | `0441e2e` | 6 hubs y 9 herramientas | En el build: `/herramientas` 197, `/escuelas` 289, creador de hoja de vida 321, analizador 300. Los 39 enlaces responden 200 |
-| 2026-12-24 | Portadas de 6 cursos propios daban 404 (archivo perdido en la mudanza del 14-dic) | `1f83ad2`, `6b09992` (PR #8) | 23 fichas y clases | La API devuelve la portada editorial de los cursos 2 y 7 (migración 272 corrida a las 16:51 UTC) |
+| 2026-12-24 | Portadas de 6 cursos propios daban 404 (archivo perdido en la mudanza del 14-dic) | `1f83ad2`, `6b09992` (PR #8) | 23 fichas y clases | En producción: Validaciones y Autocuidado comparten su portada editorial; BPM, la imagen general (sin 404) |
 | 2026-12-24 | Alt de 70 artículos de Feliz Sin Tiroides que describía otra foto | `9933305` (PR #8) | `/articulos/*` de la marca | En producción, té verde: «Mujer anota en su agenda…» |
 | 2026-12-24 | Capturas del artículo del INVIMA sin ancho ni alto (CLS) | `624fff8` (PR #8) | la página con más impresiones | En producción: `width="640" height="320"` |
 | 2026-12-24 | Páginas delgadas: curso en vivo (44 palabras), `/feliz-sin-tiroides` (38), `/contigo/tiroides` y sus guías | `af4f850` (PR #8) | 4 páginas | En producción: 219, 1.233 y 558 palabras |
 | 2026-12-24 | Fotos de encabezado de los cursos de marketing y dos figuras de clases de más de 200 KB | `ffba836`, `1d9ba40` (PR #8) | 5 fichas, 2 clases | Build y pruebas |
-| 2026-12-24 | 8 H1 de cursos externos repetían «curso» y 5 direcciones mal escritas | `b42e4f3`, `0f3be64` | 8 fichas, 5 direcciones con su redirección | Pruebas de la migración 273 y de `nombreDeCurso` |
-| 2026-12-24 | La portada que promete «curar» era cabecera de 11 artículos de salud | `7789671` | 11 artículos | En el build: 0 páginas con `port-nutricional.jpg` |
-| 2026-12-24 | P3: 102 medicamentos con artículo para pacientes y monografía. Se conservan las dos y se marca el público de cada una | `8dcd3fc` | 204 páginas | En el build: «Para pacientes: …» arriba de la monografía y `audience` en el JSON-LD de las dos |
+| 2026-12-24 | 8 H1 de cursos externos repetían «curso» y 5 direcciones mal escritas | `b42e4f3`, `0f3be64` | 8 fichas, 5 direcciones con su redirección | En producción (25-dic, 05:32 UTC): las 5 nuevas con canonical propio y H1 corregido; las 5 viejas y las `/cursos/udemy-…` redirigen directo a la nueva; el sitemap de cursos lista solo las nuevas |
+| 2026-12-24 | La portada que promete «curar» era cabecera de 11 artículos de salud | `7789671` | 11 artículos | En producción: `dieta-antiinflamatoria-hashimoto` comparte la foto de la marca |
+| 2026-12-24 | P3: 102 medicamentos con artículo para pacientes y monografía. Se conservan las dos y se marca el público de cada una | `8dcd3fc` | 204 páginas | En producción: «Para pacientes: …» en `/vademecum/alopurinol` y `audience` en el JSON-LD de las dos plantillas |
+| 2026-12-25 | `/atenfarmaclinic` con 43 palabras y 2 enlaces | `94bb347` | 1 página | En el build: 794 palabras y 70 enlaces, todos con página |
+
+### Nota de despliegue (25-dic)
+
+La API (EC2) no se actualiza en el mismo momento que Amplify. Con el PR #9, Amplify construyó el sitio
+antes de que la API corriera la migración 273, y las fichas salieron con los datos viejos. Se arregló
+relanzando «Desplegar en Amplify» a mano cuando `api.edvanta.co/api/health` mostró un `started_at` nuevo.
+Cuando un cambio toca datos de la API que el build lee, hay que comprobar eso antes de dar el despliegue por terminado.
 
 ### Pendiente tras el 11-dic
 

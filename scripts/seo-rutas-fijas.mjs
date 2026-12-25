@@ -9,11 +9,11 @@ import { legalDocs } from '../src/data/legal.js';
 import { CASOS, META_CASOS, areaDe, siguienteCaso } from '../src/data/casosClinicos/index.js';
 import { htmlDeCaso, jsonLdDeCaso, robotsDeCaso, rutaDeCaso, tituloDeCaso } from '../src/lib/casosClinicos/motor.js';
 import { htmlDelCatalogo, PREGUNTAS_CASOS, robotsDelCatalogo } from '../src/lib/casosClinicos/catalogo.js';
-import { tieneRevisionClinica } from '../src/lib/seo/indexabilidad.js';
+import { puedeIndexarse, tieneRevisionClinica } from '../src/lib/seo/indexabilidad.js';
 import {
   contenidoAlianzas, contenidoArea, contenidoAutora, contenidoContacto, contenidoEditorial, contenidoEnfermedad, contenidoEscuela, contenidoEscuelas, contenidoLegal,
   contenidoGuias, contenidoInstituciones, contenidoNoticias, contenidoPaquete, contenidoPrensa, contenidoRecursosEstudiantes,
-  contenidoSobreEdvanta,
+  contenidoSobreEdvanta, esc,
 } from './lib/contenido-paginas-fijas.mjs';
 import {
   CURSOS_POR_AREA, HERRAMIENTAS_CARRERA, HTML_PARA_ENLAZAR, PREGUNTAS_RECURSOS, RECURSOS_ESTUDIANTES, RUTA_RECURSOS_ESTUDIANTES,
@@ -252,7 +252,19 @@ add('/alianzas', ALIANZAS.seoTitle, ALIANZAS.seoDescription, { tipo: 'WebPage', 
 
 add('/feliz-sin-tiroides', 'Feliz Sin Tiroides | Comunidad, ebooks y atención farmacéutica para pacientes tiroideos', 'La comunidad de pacientes tiroideos de habla hispana. Ebooks prácticos y atención farmacéutica personalizada con enfoque biopsicosocial.', { tipo: 'CollectionPage', seccion: 'Feliz Sin Tiroides', enlaces: [['Contigo', '/contigo'], ['Enfermedades tiroideas', '/enfermedades/hipotiroidismo'], ['Academia', '/academia']] });
 
-add('/atenfarmaclinic', 'AtenFarmaClinic | Herramientas de farmacia clínica y atención farmacéutica', 'Herramientas, casos y recursos para que químicos farmacéuticos evalúen la farmacoterapia, documenten intervenciones y construyan planes de cuidado.', { tipo: 'CollectionPage', seccion: 'AtenFarmaClinic', enlaces: [['Escuela de Salud y Farmacia Clínica', '/escuelas/salud-y-farmacia-clinica'], ['Cursos profesionales', '/cursos']], h1: 'Herramientas para tu seguimiento farmacoterapéutico' });
+// La portada de la marca llegaba con 43 palabras y dos enlaces. Ahora enlaza
+// sus guías (con su bajada) y sus artículos indexables: solo títulos y textos
+// que ya están en los datos (24-dic-2026).
+const GUIAS_ATENFARMA = GUIAS_VENTA.filter((g) => g.marca === 'atenfarma');
+const ARTICULOS_ATENFARMA = ARTICULOS
+  .filter((a) => a.marca === 'atenfarma' && puedeIndexarse(a))
+  .sort((x, y) => String(y.updated || y.date || '').localeCompare(String(x.updated || x.date || '')));
+const contenidoAtenFarma = () => [
+  `<h2>Guías de atención farmacéutica</h2><ul>${GUIAS_ATENFARMA.map((g) => `<li><a href="/guia/${esc(g.slug)}">${esc(g.titulo)}</a>${g.bajada ? `: ${esc(g.bajada)}` : ''}</li>`).join('')}</ul>`,
+  `<h2>Artículos de farmacia clínica</h2><ul>${ARTICULOS_ATENFARMA.map((a) => `<li><a href="/articulos/${esc(a.slug)}">${esc(a.title)}</a></li>`).join('')}</ul>`,
+  '<p><a href="/casos-clinicos">Casos clínicos para practicar</a></p>',
+].join('');
+add('/atenfarmaclinic', 'AtenFarmaClinic | Herramientas de farmacia clínica y atención farmacéutica', 'Herramientas, casos y recursos para que químicos farmacéuticos evalúen la farmacoterapia, documenten intervenciones y construyan planes de cuidado.', { tipo: 'CollectionPage', seccion: 'AtenFarmaClinic', enlaces: [['Escuela de Salud y Farmacia Clínica', '/escuelas/salud-y-farmacia-clinica'], ['Cursos profesionales', '/cursos']], h1: 'Herramientas para tu seguimiento farmacoterapéutico', contenido: contenidoAtenFarma() });
 
 add('/academia', 'Academia Feliz Sin Tiroides | Cursos gratuitos de salud', 'Cursos gratuitos curados sobre tiroides, farmacología, nutrición, salud mental, enfermería y autocuidado. Aprende a tu ritmo con contenido basado en evidencia.', { tipo: 'CollectionPage', seccion: 'Academia', enlaces: [['Curso de autocuidado de la tiroides', '/academia/curso/autocuidado-de-la-tiroides'], ['Retos FST', '/academia/retos'], ['Feliz Sin Tiroides', '/feliz-sin-tiroides']], h1: 'Aprende a cuidar tu tiroides con una ruta clara' });
 
