@@ -1,26 +1,34 @@
 /**
- * El libro completo en un solo HTML para imprimir con Chromium:
- * portada, página legal, cómo usar la guía, índice, capítulos, anexos y
- * contraportada. Encabezados y números de página van en las cajas de
- * margen de @page; cada capítulo usa su propia página con nombre para
- * llevar su título en el encabezado.
+ * El libro completo en un solo HTML para imprimir con Chromium.
+ *
+ * Dos salidas con el mismo diseño (formato 17 × 24 cm):
+ *   digital   cubierta, portada, créditos, cómo usar, índice, capítulos,
+ *             anexos, colofón y contracubierta; márgenes iguales.
+ *   imprenta  el interior para la imprenta: portadilla, página de la
+ *             colección, portada, créditos…; márgenes espejo, capítulos
+ *             y unidades en página impar (pdf.mjs inserta las páginas en
+ *             blanco) y total múltiplo de 4. La cubierta va aparte.
+ *
+ * Encabezados y folios van en las cajas de margen de @page: en página
+ * par el título del libro, en impar el del capítulo; las aperturas,
+ * divisores y preliminares no llevan encabezado.
  */
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
-import path from 'node:path';
 import { esc, enLinea, fechaLarga } from './texto.mjs';
+import { frente, contra, logo } from './cubierta.mjs';
 
 const COMO_USAR = {
   profesionales: [
     ['Lectura citada', 'Cada afirmación lleva su número de referencia, en normas Vancouver; la lista está al final de cada capítulo, con DOI o enlace.'],
     ['Figuras para decidir', 'Tablas, flujos, líneas de tiempo y gráficos con datos de la fuente citada. Se leen solos, sin volver al párrafo.'],
-    ['Imágenes de revistas', 'Fotografías clínicas, imágenes diagnósticas y esquemas publicados en revistas científicas de acceso abierto, con su crédito y licencia.'],
+    ['Imágenes de revistas', 'Imágenes diagnósticas, microscopía y esquemas publicados en revistas científicas de acceso abierto, con su crédito y licencia.'],
     ['Ejemplo y caso', 'Un problema resuelto paso a paso y un caso con la respuesta razonada, también la de las opciones que no son.'],
   ],
   universitarios: [
     ['Antes de empezar', 'Dos preguntas para activar lo que ya sabes. Respóndelas antes de leer.'],
     ['Pausas', 'Entre secciones, una pregunta corta para comprobar que entendiste. Las respuestas están en el solucionario.'],
-    ['Ahora tú', 'Un problema parecido al ejemplo resuelto, con pistas. La solución completa está al final.'],
+    ['Ahora tú', 'Un problema parecido al ejemplo resuelto, con pistas y espacio para escribir. La solución completa está al final.'],
     ['Comprueba y repasa', 'Preguntas de autoevaluación, mapa conceptual, glosario y plan de estudio para preparar parciales.'],
   ],
   estudiantes: [
@@ -42,39 +50,50 @@ const AVISO_PROFESIONAL = 'Material de formación para profesionales y estudiant
 
 const recorte = (t, n) => (t.length <= n ? t : `${t.slice(0, t.lastIndexOf(' ', n - 1))}…`);
 const cssTexto = (t) => `"${String(t).replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/\n/g, ' ')}"`;
+const llano = (t) => String(t).replace(/\*\*/g, '');
+const preliminar = (libro) => !libro.revision || libro.pendiente;
+const logoColor = (libro) => logo({ tinta: libro.marca.hondo, medio: libro.marca.color, acento: libro.marca.acento });
 
-function portada(libro, img) {
-  const hero = libro.portada ? `<div class="por-hero"><img src="${esc(img(libro.portada.src))}" alt=""></div>` : '';
-  const pendiente = libro.revision && !libro.pendiente ? '' : '<p class="por-preliminar">Edición preliminar · pendiente de revisión editorial</p>';
-  return `<section class="portada" style="page: portada">
-    <div class="por-arriba"><span class="por-sello">${esc(libro.marca.sello)}</span><span class="por-edicion">${esc(libro.edicion)}</span></div>
-    <div class="por-centro">
-      <p class="por-coleccion">${esc(libro.coleccion.nombre)}${libro.volumen ? ` · Volumen ${libro.volumen.n} de ${libro.volumen.de}` : ''}</p>
-      <h1 class="por-titulo">${esc(libro.titulo)}</h1>
-      ${libro.subtitulo ? `<p class="por-subtitulo">${esc(libro.subtitulo)}</p>` : ''}
-    </div>
-    ${hero}
-    <div class="por-abajo">
-      <ul class="por-datos">${libro.datosPortada.map(([n, t]) => `<li><strong>${esc(n)}</strong><span>${esc(t)}</span></li>`).join('')}</ul>
-      <p class="por-publico">${esc(libro.publicoNombre)}</p>
-      ${pendiente}
-      <p class="por-sitio">edvanta.co</p>
-    </div>
+/* ── Preliminares ─────────────────────────────────────────── */
+
+function portadilla(libro) {
+  return `<section class="preliminar portadilla"><h1>${esc(libro.titulo)}</h1><p>${esc(libro.coleccion.nombre)}${libro.volumen ? ` · Volumen ${libro.volumen.n}` : ''}</p></section>`;
+}
+
+function paginaDeSerie(libro) {
+  const lista = libro.hermanos?.length > 1
+    ? `<span class="rotulo">En esta colección</span><ol>${libro.hermanos.map((h) => `<li${h.slug === libro.slug ? ' class="actual"' : ''}><span>${h.volumen ? `Vol. ${h.volumen.n}` : '·'}</span><b>${esc(h.titulo)}</b></li>`).join('')}</ol>`
+    : '';
+  return `<section class="preliminar serie-pag">${lista}</section>`;
+}
+
+function titular(libro) {
+  const v = libro.volumen;
+  return `<section class="preliminar titular" id="titular">
+    <div class="tit-sello">${logoColor(libro)}<span>${esc(libro.marca.sello)}</span></div>
+    <p class="tit-col">${esc(libro.coleccion.nombre)}</p>
+    <h1>${esc(libro.titulo)}</h1>
+    ${libro.subtitulo ? `<p class="tit-sub">${esc(libro.subtitulo)}</p>` : ''}
+    <div class="tit-filete"></div>
+    <p class="tit-edicion">${esc(libro.edicion)}${v ? `<br>Volumen ${v.n} de ${v.de}` : ''}<br>${esc(libro.publicoNombre)}</p>
+    <p class="tit-pie">Edvanta · Biblioteca Profesional KH<br>Barranquilla, Colombia · ${libro.fecha.slice(0, 4)}</p>
   </section>`;
 }
 
-function legal(libro) {
+function legal(libro, modo) {
   const rev = libro.revision
     ? `${libro.pendiente ? 'Revisión del texto de origen' : 'Revisión'}: ${esc(libro.revision.nombre)}${libro.revision.profesion ? `, ${esc(libro.revision.profesion.toLowerCase())}` : ''}, ${fechaLarga(libro.revision.fecha)}.${libro.pendiente ? ` Pendiente de su revisión: ${esc(libro.pendiente)}. Esta edición no se vende hasta que la tenga.` : ''}`
     : `Estado: edición preliminar. El texto de origen${libro.fechaTexto ? ` se escribió el ${fechaLarga(libro.fechaTexto)} y` : ''} todavía no tiene la revisión de Karla Hernández, química farmacéutica. Esta edición no se vende hasta que la tenga.`;
-  return `<section class="legal" style="page: legal">
-    <h2>${esc(libro.titulo)}</h2>
+  return `<section class="preliminar legal">
+    <p class="leg-titulo">${esc(libro.titulo)}</p>
     <p>${esc(libro.edicion)} · ${esc(libro.coleccion.nombre)}${libro.volumen ? `, volumen ${libro.volumen.n} de ${libro.volumen.de}` : ''}.</p>
-    <p>Edición del ${fechaLarga(libro.fecha)}. Identificador: ${esc(libro.slug)}.</p>
+    <p>Edición del ${fechaLarga(libro.fecha)}. Identificador: ${esc(libro.slug)}${modo === 'imprenta' ? ' · interior para imprenta' : ''}.</p>
     <p>${esc(libro.origen)}</p>
-    <p>${rev}</p>
+    <p class="${preliminar(libro) ? 'preliminar-aviso' : ''}">${rev}</p>
     <p>Dirección editorial: Karla Hernández, química farmacéutica clínica de la Universidad del Atlántico, cofundadora de Edvanta.</p>
     <p>Imágenes: figuras de revistas científicas de acceso abierto (CC0, CC BY o CC BY-SA), con su crédito junto a cada imagen y en el anexo de créditos. Las licencias de las imágenes son las de sus autores; el texto y el diseño son de Edvanta.</p>
+    ${libro.portada?.credito ? `<p>Cubierta: detalle de la imagen de ${esc(libro.portada.credito.fuente)}. ${esc(libro.portada.credito.licencia)}. Recorte y duotono de Edvanta.</p>` : ''}
+    <p>Formato 17 × 24 cm. Compuesto en Source Serif 4 y Manrope (SIL Open Font License).</p>
     <p class="aviso">${libro.publico === 'pacientes' ? AVISO_SALUD : AVISO_PROFESIONAL}</p>
     <p>© ${libro.fecha.slice(0, 4)} Edvanta · Biblioteca Profesional KH. Uso personal. Prohibida su reventa o distribución sin autorización.</p>
     <p>edvanta.co · Barranquilla, Colombia</p>
@@ -82,8 +101,8 @@ function legal(libro) {
 }
 
 function comoUsar(libro) {
-  return `<section class="como-usar" style="page: cuerpo">
-    <p class="cap-kicker">Cómo usar esta guía</p>
+  return `<section class="preliminar como-usar" id="como-usar">
+    <p class="cap-kicker">Cómo usar este libro</p>
     <h1 class="cap-titulo">${esc(libro.edicion)}</h1>
     <p class="entrada">${esc(libro.descripcion)}</p>
     <div class="usos">${COMO_USAR[libro.publico].map(([t, d]) => `<div class="uso"><strong>${esc(t)}</strong><p>${esc(d)}</p></div>`).join('')}</div>
@@ -91,46 +110,61 @@ function comoUsar(libro) {
 }
 
 function indice(libro) {
-  const fila = (id, etiqueta, titulo, cls = '') => `<li class="toc-f ${cls}"><a href="#${id}"><span class="toc-n">${etiqueta}</span><span class="toc-t">${titulo}</span><span class="toc-p" data-id="${id}">·</span></a></li>`;
+  const fila = (id, etiqueta, titulo, cls = '') => `<li class="toc-f ${cls}"><a href="#${id}"><span class="toc-n">${etiqueta}</span><span class="toc-t"><b>${titulo}</b></span><span class="toc-p" data-id="${id}">·</span></a></li>`;
   const partes = libro.partes.map((p) => {
     const cabeza = p.unidad && libro.partes.length > 1 ? fila(`unidad-${p.unidad.numero}`, `Unidad ${p.unidad.numero}`, enLinea(p.unidad.titulo), 'toc-unidad') : '';
     return cabeza + p.capitulos.map((c) => fila(`cap-${c.numero}`, libro.publico === 'pacientes' ? String(c.numero).padStart(2, '0') : String(c.numero), enLinea(c.titulo))).join('');
   }).join('');
   const anexos = libro.anexos.map((a) => fila(`anexo-${a.id}`, 'Anexo', esc(a.titulo), 'toc-anexo')).join('');
-  return `<section class="indice" style="page: cuerpo"><p class="cap-kicker">Contenido</p><h1 class="cap-titulo">Índice</h1><ol class="toc">${partes}${anexos}</ol></section>`;
+  return `<section class="preliminar indice" id="indice"><p class="cap-kicker">Contenido</p><h1 class="cap-titulo">Índice</h1><ol class="toc">${partes}${anexos}</ol></section>`;
 }
 
 function divisor(u, libro) {
-  return `<section class="divisor" id="unidad-${u.numero}" style="page: divisor"><p class="div-n">Unidad ${u.numero}</p><h1>${enLinea(u.titulo)}</h1><ol>${u.clases.map((c) => `<li><span>${c.n}</span>${enLinea(c.titulo)}</li>`).join('')}</ol><p class="div-col">${esc(libro.coleccion.nombre)}</p></section>`;
+  return `<section class="divisor" id="unidad-${u.numero}"><p class="div-n">Unidad</p><p class="div-num">${String(u.numero).padStart(2, '0')}</p><h1>${enLinea(u.titulo)}</h1><ol>${u.clases.map((c) => `<li><span>${c.n}</span><b>${enLinea(c.titulo)}</b></li>`).join('')}</ol><p class="div-col">${esc(libro.coleccion.nombre)}${libro.volumen ? ` · Volumen ${libro.volumen.n}` : ''}</p></section>`;
 }
 
-function contraportada(libro, qr) {
-  const otros = libro.hermanos?.length ? `<div class="con-serie"><span class="rotulo">En esta colección</span><ol>${libro.hermanos.map((h) => `<li${h.slug === libro.slug ? ' class="actual"' : ''}>${h.volumen ? `<span>Vol. ${h.volumen.n}</span>` : ''}${esc(h.titulo)}</li>`).join('')}</ol></div>` : '';
-  return `<section class="contraportada" style="page: portada">
-    <div class="con-cuerpo">
-      <p class="por-sello">${esc(libro.marca.sello)}</p>
-      <h2>${esc(libro.titulo)}</h2>
-      <p>${esc(libro.descripcion)}</p>
-      ${otros}
-    </div>
-    <div class="con-pie">
-      <div class="con-qr">${qr}</div>
-      <div><strong>${esc(libro.cta.titulo)}</strong><p>${esc(libro.cta.texto)}</p><p class="enlace">${esc(libro.cta.url)}</p></div>
-    </div>
-  </section>`;
+function colofon(libro) {
+  return `<section class="colofon" id="colofon">${logoColor(libro)}<p>Este libro forma parte de la Biblioteca Edvanta. Se compuso en Source Serif 4 y Manrope, en formato de 17 × 24 cm, a partir del contenido citado de ${libro.publico === 'pacientes' ? 'Edvanta Contigo' : 'las clases del Aula de Edvanta'}. Edición del ${fechaLarga(libro.fecha)}, Barranquilla, Colombia.</p></section>`;
 }
 
-/** CSS de las páginas con nombre: el encabezado de cada capítulo. */
-function paginas(libro) {
-  const corto = cssTexto(recorte(libro.tituloCorto || libro.titulo, 60));
-  const reglas = [`@page cuerpo { @top-left { content: ${corto}; } }`, `@page anexo { @top-left { content: ${corto}; } }`];
-  if (!libro.continuo) {
-    for (const c of libro.capitulos) {
-      reglas.push(`@page cap-${c.numero} { @top-left { content: ${cssTexto(`Capítulo ${c.numero} · ${recorte(c.titulo.replace(/\*\*/g, ''), 62)}`)}; } @top-right { content: ${corto}; } }`);
-    }
+/* ── Reglas de página ─────────────────────────────────────── */
+
+const CAJA = {
+  cabeza: 'font: 600 6.2pt var(--sans); letter-spacing: .16em; text-transform: uppercase; color: #5a5a5a; vertical-align: bottom; padding-bottom: 7mm;',
+  folio: 'font: 700 7.8pt var(--sans); color: var(--m-hondo); vertical-align: top; padding-top: 8mm; font-variant-numeric: lining-nums;',
+};
+
+function cabezas(nombre, verso, recto) {
+  return `@page ${nombre}:left { @top-left { content: ${cssTexto(verso)}; ${CAJA.cabeza} } @bottom-left { content: counter(page); ${CAJA.folio} } }
+@page ${nombre}:right { @top-right { content: ${cssTexto(recto)}; ${CAJA.cabeza} } @bottom-right { content: counter(page); ${CAJA.folio} } }`;
+}
+function soloFolio(nombre) {
+  return `@page ${nombre}:left { @bottom-left { content: counter(page); ${CAJA.folio} } }
+@page ${nombre}:right { @bottom-right { content: counter(page); ${CAJA.folio} } }`;
+}
+
+function paginas(libro, modo) {
+  const corto = recorte(libro.tituloCorto || libro.titulo, 58);
+  const r = [
+    '@page { size: 170mm 240mm; margin: 20mm 19mm 22mm 19mm; }',
+    modo === 'imprenta'
+      ? '@page :left { margin-left: 16mm; margin-right: 22mm; } @page :right { margin-left: 22mm; margin-right: 16mm; }'
+      : '',
+    '@page portada { margin: 0; }',
+    soloFolio('apertura'),
+    cabezas('cuerpo', corto, libro.publico === 'pacientes' ? libro.edicion : corto),
+  ];
+  for (const p of libro.partes) {
+    if (libro.publico === 'estudiantes' && p.unidad) r.push(cabezas(`uni-${p.unidad.numero}`, corto, `Unidad ${p.unidad.numero} · ${recorte(llano(p.unidad.titulo), 56)}`));
   }
-  return reglas.join('\n');
+  if (libro.publico === 'profesionales' || libro.publico === 'universitarios') {
+    for (const c of libro.capitulos) r.push(cabezas(`cap-${c.numero}`, corto, `${c.numero} · ${recorte(llano(c.titulo), 60)}`));
+  }
+  for (const a of libro.anexos) r.push(cabezas(`anexo-${a.id}`, corto, a.titulo));
+  return r.join('\n');
 }
+
+/* ── Siglas que no se parten ──────────────────────────────── */
 
 /**
  * Evita que una sigla con guion y número se parta al final de línea
@@ -143,30 +177,59 @@ function sinCortarSiglas(html) {
   return html.split(/(<svg[\s\S]*?<\/svg>|<[^>]+>)/).map((x) => (x.startsWith('<') ? x : x.replace(SIGLA, (w) => (esSigla(w) ? `<span class="nw">${w}</span>` : w)))).join('');
 }
 
-export function htmlDelLibro(libro, { raiz, img, qr }) {
-  const fuente = (f) => pathToFileURL(path.join(raiz, 'public', 'fuentes', f)).href;
-  const css = readFileSync(new URL('../estilos.css', import.meta.url), 'utf8')
-    .replaceAll('__INTER__', fuente('inter-latin.woff2')).replaceAll('__INTER_ES__', fuente('inter-es.woff2'))
-    .replaceAll('__MANROPE__', fuente('manrope-latin.woff2')).replaceAll('__MANROPE_ES__', fuente('manrope-es.woff2'));
+/* ── El libro ─────────────────────────────────────────────── */
+
+const FUENTES = new URL('../fuentes/', import.meta.url);
+
+export function estilosBase() {
+  const f = (n) => pathToFileURL(new URL(n, FUENTES).pathname).href;
+  return readFileSync(new URL('../estilos.css', import.meta.url), 'utf8').replace(/__F_([\w-]+)__/g, (_, n) => f(`${n}.woff2`));
+}
+export const estilosCubierta = () => readFileSync(new URL('../cubierta.css', import.meta.url), 'utf8');
+export const variablesDeMarca = (libro) => {
   const m = libro.marca;
-  const vars = `:root { --m: ${m.color}; --m-hondo: ${m.hondo}; --m-acento: ${m.acento}; --m-suave: ${m.suave}; }`;
+  return `:root { --m: ${m.color}; --m-hondo: ${m.hondo}; --m-acento: ${m.acento}; --m-suave: ${m.suave}; --cub-acento: ${libro.cubierta.acento}; }`;
+};
+
+/**
+ * HTML del libro. `rectos` (ids que deben abrir en página impar, en orden)
+ * y `sondas` (ids cuyo número de página se necesita) los usa pdf.mjs.
+ */
+export function htmlDelLibro(libro, { img, portada, qr, modo = 'digital' }) {
+  const rectos = ['como-usar', 'indice'];
   const cuerpo = libro.partes.map((p) => {
-    const div = p.unidad && libro.partes.length > 1 ? divisor(p.unidad, libro) : '';
-    const caps = p.capitulos.map((c) => `<article class="capitulo${libro.continuo ? ' continuo' : ''}" id="cap-${c.numero}" style="page: ${libro.continuo ? 'cuerpo' : `cap-${c.numero}`}">${c.html}</article>`).join('');
+    let div = '';
+    if (p.unidad && libro.partes.length > 1) { div = divisor(p.unidad, libro); rectos.push(`unidad-${p.unidad.numero}`); }
+    const caps = p.capitulos.map((c) => {
+      if (libro.publico === 'profesionales' || libro.publico === 'universitarios') rectos.push(`cap-${c.numero}`);
+      const clases = ['capitulo', libro.continuo ? 'continuo' : '', c.nuevaPagina ? 'nueva-pagina' : ''].filter(Boolean).join(' ');
+      const estilo = libro.publico === 'pacientes' ? ' style="page: cuerpo"' : '';
+      return `<article class="${clases}" id="cap-${c.numero}"${estilo}>${c.html}</article>`;
+    }).join('');
     return div + caps;
   }).join('');
-  const anexos = libro.anexos.map((a) => `<section class="anexo" id="anexo-${a.id}" style="page: anexo"><p class="cap-kicker">Anexo</p><h1 class="cap-titulo">${esc(a.titulo)}</h1>${a.html}</section>`).join('');
-  return `<!DOCTYPE html>
+  const anexos = libro.anexos.map((a) => { rectos.push(`anexo-${a.id}`); return `<section class="anexo" id="anexo-${a.id}" style="page: anexo-${a.id}"><p class="cap-kicker">Anexo</p><h1 class="cap-titulo">${esc(a.titulo)}</h1>${a.html}</section>`; }).join('');
+  const imprenta = modo === 'imprenta';
+  const delante = imprenta
+    ? [portadilla(libro), paginaDeSerie(libro), titular(libro), legal(libro, modo), comoUsar(libro), indice(libro)]
+    : [`<div style="page: portada">${frente(libro, portada)}</div>`, titular(libro), legal(libro, modo), comoUsar(libro), indice(libro)];
+  const detras = imprenta ? [colofon(libro)] : [colofon(libro), `<div style="page: portada; break-before: page">${contra(libro, qr)}</div>`];
+  const toc = [...libro.partes.flatMap((p) => [...(p.unidad && libro.partes.length > 1 ? [`unidad-${p.unidad.numero}`] : []), ...p.capitulos.map((c) => `cap-${c.numero}`)]), ...libro.anexos.map((a) => `anexo-${a.id}`)];
+  const sondas = [...new Set([...rectos, ...toc, 'colofon'])];
+  const nav = `<nav class="sondas" style="position:absolute; left:0; top:0; z-index:-1">${sondas.map((id) => `<a href="#${id}" style="display:block; font-size:1px; line-height:1px; color:transparent">.</a>`).join('')}</nav>`;
+  const html = `<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><title>${esc(libro.titulo)}</title>
 <meta name="author" content="Edvanta"><meta name="description" content="${esc(libro.descripcion)}">
-<style>${vars}\n${css}\n${paginas(libro)}</style></head>
-<body class="pub-${libro.publico}">
-${sinCortarSiglas(`${portada(libro, img)}
-${legal(libro)}
-${comoUsar(libro)}
-${indice(libro)}
+<style>${variablesDeMarca(libro)}
+${estilosBase()}
+${estilosCubierta()}
+${paginas(libro, modo)}</style></head>
+<body class="pub-${libro.publico} modo-${modo}">
+${nav}
+${sinCortarSiglas(`${delante.join('\n')}
 <main>${cuerpo}</main>
 ${anexos}
-${contraportada(libro, qr)}`)}
+${detras.join('\n')}`)}
 </body></html>`;
+  return { html, rectos: imprenta ? rectos : [], sondas };
 }

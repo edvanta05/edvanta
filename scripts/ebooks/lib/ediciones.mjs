@@ -36,7 +36,7 @@ function referencias(d, k, titulo = 'Referencias del capítulo') {
 }
 
 function opciones(p, t) {
-  return `<ol class="opciones">${p.opciones.map((o, i) => `<li><span class="op-letra">${LETRAS[i]}</span>${t(o.texto)}</li>`).join('')}</ol>`;
+  return `<ol class="opciones">${p.opciones.map((o, i) => `<li><span class="op-letra">${LETRAS[i]}</span><b>${t(o.texto)}</b></li>`).join('')}</ol>`;
 }
 
 const correcta = (p) => p.opciones.findIndex((o) => o.correcta);
@@ -96,12 +96,17 @@ function situacion(d, k) {
 }
 
 function apertura(c, d, k, unidad, { objetivos = true, curso = null } = {}) {
-  const portada = revista(d).filter((m) => m.despuesDe === 0).map(k.imagen).join('');
   const obj = d.objetivo ? `<p class="cap-objetivo">${k.t(d.objetivo)}</p>` : '';
   const lista = objetivos ? `<div class="cap-logros"><span class="rotulo">Al terminar podrás</span><ol>${d.objetivos.map((o) => `<li>${k.t(o)}</li>`).join('')}</ol></div>` : '';
-  const meta = [`${d.duracion || 20} min de lectura`, `${d.referencias.length} referencias`, `${(d.figuras || []).filter((f) => f.tipo !== 'clave').length} figuras`, `${revista(d).length} imágenes`];
-  return `<header class="cap-portada"><p class="cap-kicker">Capítulo ${c.n}${unidad ? ` · Unidad ${unidad.numero}` : ''}</p><h1 class="cap-titulo">${k.t(c.titulo)}</h1><ul class="cap-meta">${meta.map((m) => `<li>${m}</li>`).join('')}</ul>${curso ? enlaceDeClase(c, curso) : ''}${obj}${lista}${portada}</header>`;
+  const nFig = (d.figuras || []).filter((f) => f.tipo !== 'clave').length;
+  const nImg = revista(d).length;
+  const meta = [`${d.duracion || 20} min de lectura`, `${d.referencias.length} referencias`, `${nFig} ${nFig === 1 ? 'figura' : 'figuras'}`, `${nImg} ${nImg === 1 ? 'imagen' : 'imágenes'}`];
+  return `<section class="apertura"><div class="ap-cabeza"><span class="ap-num">${String(c.n).padStart(2, '0')}</span><div class="ap-etq"><span>Capítulo ${c.n}</span>${unidad ? `<em>Unidad ${unidad.numero} · ${enLinea(unidad.titulo)}</em>` : ''}</div></div><h1 class="cap-titulo">${k.t(c.titulo)}</h1><p class="ap-meta">${meta.map((m) => `<span>${m}</span>`).join('')}</p>${obj}${lista}${curso ? enlaceDeClase(c, curso) : ''}</section>`;
 }
+
+/** Imagen de portada del capítulo: abre el cuerpo, después de la apertura. */
+const imagenDeEntrada = (d, k) => revista(d).filter((m) => m.despuesDe === 0).map(k.imagen).join('');
+const cuerpo = (n, partes) => `<div class="cap-cuerpo" style="page: cap-${n}">${partes.join('')}</div>`;
 
 function enlaceDeClase(c, curso) {
   const ruta = c.ruta || `/${curso.slug}`;
@@ -113,8 +118,8 @@ function enlaceDeClase(c, curso) {
 function capituloProfesional(c, unidad, curso, ctx) {
   const d = c.datos;
   const k = { ...capituloCtx(ctx, c.n), numero: c.n };
-  const html = [
-    apertura(c, d, k, unidad, { curso }),
+  const html = apertura(c, d, k, unidad, { curso }) + cuerpo(c.n, [
+    imagenDeEntrada(d, k),
     situacion(d, k),
     secciones(d, k),
     ejemplo(d, k),
@@ -123,7 +128,7 @@ function capituloProfesional(c, unidad, curso, ctx) {
     resumen(d, k),
     (d.acciones || []).filter((a) => a.despuesDe == null).map((a) => accionHtml(a, k)).join(''),
     referencias(d, k),
-  ].join('');
+  ]);
   return { numero: c.n, titulo: c.titulo, html, ...k.cuenta(), refs: d.referencias.length };
 }
 
@@ -137,8 +142,8 @@ function capituloUniversitario(c, unidad, curso, ctx) {
   if (p) sol.push({ tipo: 'Ahora tú', pregunta: p.titulo, respuesta: p.solucion.join(' ') });
   if (d.caso) { const ok = correcta(d.caso); sol.push({ tipo: 'Caso', pregunta: d.caso.pregunta, respuesta: `${LETRAS[ok]}. ${d.caso.opciones[ok].texto} ${d.caso.opciones[ok].retro}` }); }
   const comprueba = d.comprueba?.length ? `<section class="comprueba"><h2 class="bloque-t"><span class="rotulo">Comprueba lo que aprendiste</span></h2><ol>${d.comprueba.map((q) => { sol.push({ tipo: 'Comprueba', pregunta: q.pregunta, respuesta: q.respuesta }); return `<li>${k.t(q.pregunta)}</li>`; }).join('')}</ol><p class="ver-sol">Respuestas en el solucionario.</p></section>` : '';
-  const html = [
-    apertura(c, d, k, unidad, { curso }),
+  const html = apertura(c, d, k, unidad, { curso }) + cuerpo(c.n, [
+    imagenDeEntrada(d, k),
     activacion,
     conceptos(d, k, ctx),
     situacion(d, k),
@@ -151,7 +156,7 @@ function capituloUniversitario(c, unidad, curso, ctx) {
     mapa(d, k, ctx),
     resumen(d, k, 'En resumen'),
     referencias(d, k),
-  ].join('');
+  ]);
   return { numero: c.n, titulo: c.titulo, html, ...k.cuenta(), refs: d.referencias.length, solucion: sol, conceptos: d.conceptos || [], pref: k.pref, duracion: d.duracion || 20 };
 }
 
@@ -161,7 +166,7 @@ function capituloDeRepaso(c, unidad, curso, ctx) {
   const foto = revista(d)[0];
   const figs = (d.figuras || []).filter((f) => ['tabla', 'esquema', 'flujo', 'clave', 'linea_de_tiempo'].includes(f.tipo)).slice(0, 3);
   const tarjetas = d.comprueba?.length ? `<section class="repaso"><h2 class="bloque-t"><span class="rotulo">Tarjetas de repaso</span>Tapa la columna derecha y responde</h2><table class="tarjetas-repaso"><tbody>${d.comprueba.map((q) => `<tr><td>${k.t(q.pregunta)}</td><td>${k.t(q.respuesta)}</td></tr>`).join('')}</tbody></table></section>` : '';
-  const html = [
+  const html = `<div class="cap-cuerpo" style="page: uni-${unidad.numero}">` + [
     `<header class="rep-cabeza"><p class="cap-kicker">Capítulo ${c.n} · Unidad ${unidad.numero}</p><h1 class="cap-titulo">${k.t(c.titulo)}</h1></header>`,
     `<div class="cap-logros"><span class="rotulo">Lo que debes saber</span><ol>${d.objetivos.map((o) => `<li>${k.t(o)}</li>`).join('')}</ol></div>`,
     conceptos(d, k, ctx),
@@ -172,7 +177,7 @@ function capituloDeRepaso(c, unidad, curso, ctx) {
     errores(d, k),
     tarjetas,
     referencias(d, k, 'Fuentes del capítulo'),
-  ].join('');
+  ].join('') + '</div>';
   return { numero: c.n, titulo: c.titulo, html, ...k.cuenta(), refs: d.referencias.length, conceptos: d.conceptos || [], pref: k.pref, continuo: true };
 }
 
@@ -232,9 +237,11 @@ export function libroDePaciente({ g, imagenes, ctx }) {
   let nImg = 0;
   let nCap = 0;
   const fotos = (seccion) => imagenes.filter((m) => m.seccion === seccion).map((m) => { ctx.creditos.push({ capitulo: nCap, ...m }); return imagenHtml(m, `${++nImg}`, t, ctx.img(m.src)); }).join('');
+  // La lista para la cita abre página: así se puede fotocopiar y llevar a la consulta.
+  const NUEVA_PAGINA = new Set([11]);
   const cap = (titulo, cuerpo, seccion) => {
     nCap++;
-    return { numero: nCap, titulo, html: `<header class="pac-cabeza"><p class="cap-kicker">${String(nCap).padStart(2, '0')}</p><h1 class="cap-titulo">${esc(titulo)}</h1></header>${cuerpo}${seccion ? fotos(seccion) : ''}`, continuo: true };
+    return { numero: nCap, titulo, html: `<header class="pac-cabeza"><p class="cap-kicker">${String(nCap).padStart(2, '0')}</p><h1 class="cap-titulo">${esc(titulo)}</h1></header>${cuerpo}${seccion ? fotos(seccion) : ''}`, continuo: true, nuevaPagina: NUEVA_PAGINA.has(nCap) };
   };
   const El = mayus(g.el);
   const capitulos = [

@@ -21,9 +21,12 @@
  *    node scripts/ebooks/fabricar-ebooks.mjs --ebook vih-guia-para-pacientes
  *    node scripts/ebooks/fabricar-ebooks.mjs --sin-pdf       catálogo y HTML, sin imprimir
  *    node scripts/ebooks/fabricar-ebooks.mjs --paralelo 3
+ *    node scripts/ebooks/fabricar-ebooks.mjs --sin-imprenta  solo el PDF digital
  *
  *  Salida:
- *    salida/ebooks/pdf/<colección>/<ebook>.pdf   (no se versiona: son productos)
+ *    salida/ebooks/pdf/<colección>/<ebook>.pdf   (digital, con cubierta; no se versiona)
+ *    salida/ebooks/imprenta/<colección>/<ebook>-interior.pdf   (interior para imprenta)
+ *    salida/ebooks/imprenta/<colección>/<ebook>-cubierta.pdf   (cubierta con lomo y sangrado)
  *    salida/ebooks/html/<ebook>.html             (el mismo libro, para revisar)
  *    salida/ebooks/index.html                    (vitrina local de todo lo generado)
  *    public/img/ebooks/<ebook>.webp              (portada para la tienda)
@@ -34,15 +37,16 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import QRCode from 'qrcode';
-import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS } from '../../contenido/ebooks/plan.mjs';
+import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, IMPRENTA } from '../../contenido/ebooks/plan.mjs';
 import { IMAGENES_DE_PACIENTES, PIES_REVISADOS } from '../../contenido/ebooks/imagenes-pacientes.mjs';
 import { LICENCIAS } from '../../api/lib/experiencia-piezas.js';
 import { cargarCursosDelAula } from './lib/fuente-aula.mjs';
 import { cargarCondiciones } from './lib/fuente-condiciones.mjs';
 import { libroDeAula, libroDePaciente } from './lib/ediciones.mjs';
-import { htmlDelLibro } from './lib/maqueta.mjs';
+import { htmlDelLibro, estilosBase, estilosCubierta, variablesDeMarca } from './lib/maqueta.mjs';
+import { htmlCubierta, anchoDeLomo } from './lib/cubierta.mjs';
 import { cargarSvg } from './lib/svg.mjs';
-import { abrirNavegador, imprimir, preparadorDeImagenes } from './lib/pdf.mjs';
+import { abrirNavegador, imprimir, imprimirPagina, preparadorDeImagenes } from './lib/pdf.mjs';
 import { esc, sinCitas, NUMEROS, minuscula, inicialMinuscula } from './lib/texto.mjs';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -57,7 +61,7 @@ const opcion = (n) => { const i = args.indexOf(`--${n}`); return i >= 0 ? args[i
 const bandera = (n) => args.includes(`--${n}`);
 
 const SUFIJO = { profesionales: 'guia-profesional', universitarios: 'guia-de-estudio', estudiantes: 'cuaderno-de-repaso', pacientes: 'guia-para-pacientes' };
-const MARCA_DE_PUBLICO = { universitarios: 'estudio', estudiantes: 'estudio' };
+const MARCA_DE_PUBLICO = { universitarios: 'estudio', estudiantes: 'repaso' };
 
 /* ── 1. Plan: qué volúmenes y colecciones salen ─────────────────── */
 
@@ -184,6 +188,7 @@ async function armar(spec, ctx, hermanos) {
     publicoNombre: `Para ${PUBLICOS[spec.publico].nombre.charAt(0).toLowerCase()}${PUBLICOS[spec.publico].nombre.slice(1)}`,
     edicion: PUBLICOS[spec.publico].edicion,
     marca: MARCAS[spec.marca],
+    cubierta: { acento: MARCAS[spec.marca].luz },
     coleccion: spec.coleccion,
     volumen: spec.volumen,
     titulo: spec.titulo,
@@ -206,8 +211,16 @@ async function armar(spec, ctx, hermanos) {
       : { titulo: 'Sigue acompañado en Edvanta Contigo', texto: 'La guía en línea, las fichas de cada medicamento y las comunidades de pacientes y cuidadores.', url: `${SITIO}${spec.g.articulo}` },
   };
   const qr = await QRCode.toString(meta.cta.url, { type: 'svg', margin: 0, color: { dark: '#0d1a33', light: '#ffffff' } });
-  const html = htmlDelLibro(meta, { raiz: RAIZ, img: ctx.img, qr });
-  return { meta, html, n };
+  const portada = meta.portada ? ctx.duotono(meta.portada.src, mezcla(meta.marca.hondo, '#000000', 0.25), meta.marca.duo || mezcla(meta.marca.color, meta.marca.luz, 0.55)) : null;
+  const { html } = htmlDelLibro(meta, { img: ctx.img, portada, qr, modo: 'digital' });
+  return { meta, html, n, qr, portada };
+}
+
+/** Mezcla dos colores hex: t = 0 da el primero, t = 1 el segundo. */
+function mezcla(a, b, t) {
+  const x = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  const [p, q] = [x(a), x(b)];
+  return `#${p.map((v, i) => Math.round(v + (q[i] - v) * t).toString(16).padStart(2, '0')).join('')}`;
 }
 
 /* ── 4. Catálogo para el sitio y vitrina local ─────────────────── */
@@ -227,6 +240,7 @@ function entradaDeCatalogo(spec, meta, n, impreso) {
     portada: `/img/ebooks/${spec.slug}.webp`,
     ...n,
     paginas: impreso?.paginas ?? null,
+    imprenta: impreso?.imprenta ?? null,
     cursoRelacionado: spec.curso ? `/${spec.curso.slug}` : null,
     guiaEnLinea: spec.g ? spec.g.articulo : null,
     revision: meta.revision ? { nombre: meta.revision.nombre, fecha: meta.revision.fecha } : null,
@@ -306,20 +320,20 @@ async function main() {
   }
   if (!specs.length) throw new Error('Ningún ebook coincide con el filtro.');
 
-  for (const d of ['pdf', 'html']) mkdirSync(path.join(SALIDA, d), { recursive: true });
+  for (const d of ['pdf', 'html', 'imprenta']) mkdirSync(path.join(SALIDA, d), { recursive: true });
   mkdirSync(PORTADAS, { recursive: true });
   const svg = await cargarSvg(RAIZ);
   const imagenes = preparadorDeImagenes(RAIZ, path.join(SALIDA, '.imagenes'));
-  const ctx = { svg, img: (src) => imagenes.ruta(src) };
+  const ctx = { svg, img: (src) => imagenes.ruta(src), duotono: (src, a, b) => imagenes.duotono(src, a, b) };
 
   // Armar todos primero (rápido) y controlar; luego imprimir en paralelo.
   const libros = [];
   let fallidos = 0;
   for (const spec of specs) {
-    const { meta, html, n } = await armar(spec, ctx, hermanosDe(spec));
+    const { meta, html, n, qr, portada } = await armar(spec, ctx, hermanosDe(spec));
     const fallos = controlar(spec, meta, html);
     if (fallos.length) { fallidos++; console.error(`✗ ${spec.slug}\n  ${fallos.join('\n  ')}`); continue; }
-    libros.push({ spec, meta, html, n });
+    libros.push({ spec, meta, html, n, qr, portada });
   }
   await imagenes.listo();
 
@@ -331,7 +345,7 @@ async function main() {
     const t0 = Date.now();
     const trabajador = async () => {
       while (i < libros.length) {
-        const { spec, html } = libros[i++];
+        const { spec, meta, html, qr, portada } = libros[i++];
         const dir = path.join(SALIDA, 'pdf', spec.coleccion.slug);
         mkdirSync(dir, { recursive: true });
         const r = await imprimir(navegador, {
@@ -340,8 +354,29 @@ async function main() {
           archivoPdf: path.join(dir, `${spec.slug}.pdf`),
           archivoPortada: path.join(PORTADAS, `${spec.slug}.webp`),
         });
+        const problemas = [...r.problemas];
+        let linea = `✓ ${spec.slug} · ${r.paginas} páginas · ${(r.bytes / 1048576).toFixed(1)} MB`;
+        if (!bandera('sin-imprenta')) {
+          const dirI = path.join(SALIDA, 'imprenta', spec.coleccion.slug);
+          mkdirSync(dirI, { recursive: true });
+          const interior = htmlDelLibro(meta, { img: ctx.img, portada, qr, modo: 'imprenta' });
+          const ri = await imprimir(navegador, {
+            html: interior.html, rectos: interior.rectos, multiploDe: 4,
+            archivoHtml: path.join(SALIDA, 'html', `${spec.slug}-imprenta.html`),
+            archivoPdf: path.join(dirI, `${spec.slug}-interior.pdf`),
+          });
+          problemas.push(...ri.problemas);
+          const lomo = anchoDeLomo(ri.paginas, IMPRENTA);
+          await imprimirPagina(navegador, {
+            html: htmlCubierta(meta, { estilos: `${variablesDeMarca(meta)}\n${estilosBase()}\n${estilosCubierta()}`, portada, qr, paginas: ri.paginas, imprenta: IMPRENTA }),
+            archivoHtml: path.join(SALIDA, 'html', `${spec.slug}-cubierta.html`),
+            archivoPdf: path.join(dirI, `${spec.slug}-cubierta.pdf`),
+          });
+          r.imprenta = { paginas: ri.paginas, blancas: ri.blancas, lomoMm: lomo, encuadernacion: ri.paginas >= IMPRENTA.paginasParaRustica ? 'rústica' : 'grapado' };
+          linea += ` · imprenta ${ri.paginas} p. (${ri.blancas} en blanco), lomo ${lomo} mm`;
+        }
         impresos.set(spec.slug, r);
-        console.log(`✓ ${spec.slug} · ${r.paginas} páginas · ${(r.bytes / 1048576).toFixed(1)} MB${r.sinNumero.length ? ` · índice sin número: ${r.sinNumero.join(', ')}` : ''}`);
+        console.log(`${linea}${r.sinNumero.length ? ` · índice sin número: ${r.sinNumero.join(', ')}` : ''}${problemas.length ? `\n  ⚠ ${problemas.join('\n  ⚠ ')}` : ''}`);
       }
     };
     await Promise.all(Array.from({ length: Math.min(paralelo, libros.length) }, trabajador));
@@ -359,7 +394,7 @@ async function main() {
     const hecho = libros.find((l) => l.spec.slug === spec.slug);
     if (hecho) {
       const anterior = previo.find((p) => p.slug === spec.slug);
-      const imp = impresos.get(spec.slug) || (anterior ? { paginas: anterior.paginas } : null);
+      const imp = impresos.get(spec.slug) || (anterior ? { paginas: anterior.paginas, imprenta: anterior.imprenta } : null);
       entradas.push({ ...entradaDeCatalogo(spec, hecho.meta, hecho.n, imp), _spec: spec });
     } else {
       const anterior = previo.find((p) => p.slug === spec.slug);

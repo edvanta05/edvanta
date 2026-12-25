@@ -53,10 +53,25 @@ export const PUBLICOS = {
 
 /** Las marcas de guiasVenta.js, más Edvanta Contigo para pacientes. */
 export const MARCAS = {
-  edvanta: { nombre: 'Edvanta', sello: 'Biblioteca Profesional Edvanta', color: '#082e86', hondo: '#031d5c', acento: '#25a7b0', suave: '#e8eefb' },
-  atenfarma: { nombre: 'AtenFarmaClinic', sello: 'AtenFarmaClinic · Farmacia clínica', color: '#0f6b75', hondo: '#073f47', acento: '#25a7b0', suave: '#ddf3f2' },
-  contigo: { nombre: 'Edvanta Contigo', sello: 'Edvanta Contigo · Pacientes y cuidadores', color: '#5a4fb0', hondo: '#2f2774', acento: '#25a7b0', suave: '#eee8fc' },
-  estudio: { nombre: 'Edvanta', sello: 'Edvanta · Estudiantes', color: '#1d4fb8', hondo: '#0b2a6f', acento: '#f2a33a', suave: '#e8eefb' },
+  edvanta: { nombre: 'Edvanta', sello: 'Biblioteca Profesional Edvanta', color: '#082e86', hondo: '#031d5c', acento: '#25a7b0', suave: '#e8eefb', luz: '#86d3d8' },
+  atenfarma: { nombre: 'AtenFarmaClinic', sello: 'AtenFarmaClinic · Farmacia clínica', color: '#0f6b75', hondo: '#073f47', acento: '#25a7b0', suave: '#ddf3f2', luz: '#9fe3dc' },
+  contigo: { nombre: 'Edvanta Contigo', sello: 'Edvanta Contigo · Pacientes y cuidadores', color: '#5a4fb0', hondo: '#2f2774', acento: '#25a7b0', suave: '#eee8fc', luz: '#cfc4ff' },
+  estudio: { nombre: 'Edvanta', sello: 'Edvanta · Estudiantes', color: '#1d4fb8', hondo: '#1e2530', acento: '#f2a33a', suave: '#e8eefb', luz: '#f5b95a', duo: '#c9a063' },
+  // Cuadernos de repaso: otro color de lomo para distinguirlos en el estante.
+  repaso: { nombre: 'Edvanta', sello: 'Edvanta · Estudiantes', color: '#a2421f', hondo: '#5e2412', acento: '#e0892f', suave: '#fbeee6', luz: '#f6c47a' },
+};
+
+/**
+ * Imprenta: papel y encuadernación para calcular el lomo de la cubierta.
+ * Bond de 75 g ≈ 0,1 mm por hoja; cubierta en propalcote de 240 g.
+ * Revisa el grosor con la imprenta antes de mandar a imprimir.
+ */
+export const IMPRENTA = {
+  papel: 'bond de 75 g',
+  grosorHojaMm: 0.1,
+  cartulinaMm: 0.5,
+  sangrado: 3,
+  paginasParaRustica: 60,
 };
 
 /**

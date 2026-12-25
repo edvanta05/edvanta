@@ -12,7 +12,7 @@ function tabla(f, t) {
 }
 
 function flujo(f, t) {
-  return `<ol class="flujo">${f.preguntas.map((p, i) => `<li class="flujo-paso"><div class="flujo-pregunta"><span class="flujo-n">${i + 1}</span>${t(p.pregunta)}</div><div class="flujo-respuestas">${p.respuestas.map((r) => `<div class="flujo-r tono-${TONO[r.tono] || 'normal'}"><span class="flujo-cuando">${t(r.cuando)}</span><span class="flujo-hacer">${t(r.hacer)}${r.sigue ? ' <em class="flujo-sigue">→ sigue al paso ' + (i + 2) + '</em>' : ''}</span></div>`).join('')}</div></li>`).join('')}</ol>`;
+  return `<ol class="flujo">${f.preguntas.map((p, i) => `<li class="flujo-paso"><div class="flujo-pregunta"><span class="flujo-n">${i + 1}</span><b>${t(p.pregunta)}</b></div><div class="flujo-respuestas">${p.respuestas.map((r) => `<div class="flujo-r tono-${TONO[r.tono] || 'normal'}"><span class="flujo-cuando">${t(r.cuando)}</span><span class="flujo-hacer">${t(r.hacer)}${r.sigue ? ' <em class="flujo-sigue">→ sigue al paso ' + (i + 2) + '</em>' : ''}</span></div>`).join('')}</div></li>`).join('')}</ol>`;
 }
 
 function lineaDeTiempo(f, t) {

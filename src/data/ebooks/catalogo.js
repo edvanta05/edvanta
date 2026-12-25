@@ -71,7 +71,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Farmacología clínica",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "farmacoterapia-del-asma-y-la-epoc-cuaderno-de-repaso"
     ]
@@ -112,7 +112,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Calidad",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "auditoria-de-calidad-farmaceutica-cuaderno-de-repaso"
     ]
@@ -153,7 +153,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Farmacología clínica",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "farmacologia-endocrina-cuaderno-de-repaso"
     ]
@@ -194,7 +194,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Farmacología clínica",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "farmacologia-gastrointestinal-cuaderno-de-repaso"
     ]
@@ -235,7 +235,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Farmacología clínica",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "farmacoterapia-de-la-diabetes-cuaderno-de-repaso"
     ]
@@ -268,7 +268,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Marketing farmacéutico",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "fundamentos-del-marketing-farmaceutico-cuaderno-de-repaso"
     ]
@@ -309,7 +309,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Calidad",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "gestion-de-calidad-farmaceutica-cuaderno-de-repaso"
     ]
@@ -350,7 +350,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Calidad",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "gestion-de-riesgos-en-la-calidad-farmaceutica-cuaderno-de-repaso"
     ]
@@ -391,7 +391,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Farmacología clínica",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "farmacoterapia-de-la-hipertension-arterial-cuaderno-de-repaso"
     ]
@@ -432,7 +432,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Farmacología clínica",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "farmacoterapia-de-la-insuficiencia-cardiaca-cuaderno-de-repaso"
     ]
@@ -465,7 +465,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Marketing farmacéutico",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "marketing-digital-farmaceutico-cuaderno-de-repaso"
     ]
@@ -498,7 +498,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Marketing farmacéutico",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "marketing-en-droguerias-y-farmacias-cuaderno-de-repaso"
     ]
@@ -531,7 +531,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Marketing farmacéutico",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "publicidad-y-promocion-etica-de-medicamentos-cuaderno-de-repaso"
     ]
@@ -564,7 +564,7 @@ export const COLECCIONES_EBOOKS = [
     "area": "Marketing farmacéutico",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "ebooks": [
       "visita-medica-y-comunicacion-basada-en-evidencia-cuaderno-de-repaso"
     ]
@@ -624,11 +624,18 @@ export const EBOOKS = [
     "figuras": 21,
     "imagenes": 12,
     "referencias": 50,
-    "paginas": 57,
+    "paginas": 72,
+    "imprenta": {
+      "paginas": 76,
+      "blancas": 4,
+      "lomoMm": 4.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -652,11 +659,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 13,
     "referencias": 85,
-    "paginas": 58,
+    "paginas": 75,
+    "imprenta": {
+      "paginas": 80,
+      "blancas": 5,
+      "lomoMm": 4.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -680,11 +694,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 15,
     "referencias": 50,
-    "paginas": 66,
+    "paginas": 85,
+    "imprenta": {
+      "paginas": 92,
+      "blancas": 7,
+      "lomoMm": 5.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -708,11 +729,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 16,
     "referencias": 81,
-    "paginas": 67,
+    "paginas": 84,
+    "imprenta": {
+      "paginas": 92,
+      "blancas": 8,
+      "lomoMm": 5.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -736,11 +764,18 @@ export const EBOOKS = [
     "figuras": 26,
     "imagenes": 17,
     "referencias": 87,
-    "paginas": 74,
+    "paginas": 96,
+    "imprenta": {
+      "paginas": 100,
+      "blancas": 4,
+      "lomoMm": 5.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -764,11 +799,18 @@ export const EBOOKS = [
     "figuras": 21,
     "imagenes": 12,
     "referencias": 50,
-    "paginas": 79,
+    "paginas": 101,
+    "imprenta": {
+      "paginas": 108,
+      "blancas": 7,
+      "lomoMm": 5.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -792,11 +834,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 13,
     "referencias": 85,
-    "paginas": 84,
+    "paginas": 105,
+    "imprenta": {
+      "paginas": 112,
+      "blancas": 7,
+      "lomoMm": 6.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -820,11 +869,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 15,
     "referencias": 50,
-    "paginas": 97,
+    "paginas": 119,
+    "imprenta": {
+      "paginas": 128,
+      "blancas": 9,
+      "lomoMm": 6.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -848,11 +904,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 16,
     "referencias": 81,
-    "paginas": 98,
+    "paginas": 121,
+    "imprenta": {
+      "paginas": 128,
+      "blancas": 7,
+      "lomoMm": 6.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -876,11 +939,18 @@ export const EBOOKS = [
     "figuras": 26,
     "imagenes": 17,
     "referencias": 87,
-    "paginas": 106,
+    "paginas": 132,
+    "imprenta": {
+      "paginas": 140,
+      "blancas": 8,
+      "lomoMm": 7.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -892,7 +962,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 34 capítulos, del Curso de Farmacoterapia del Asma y la EPOC",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "farmacoterapia-del-asma-y-la-epoc-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de farmacoterapia del asma y la EPOC para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 34 capítulos con conceptos clave, mapas para repasar, figuras clave, 34 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -901,11 +971,18 @@ export const EBOOKS = [
     "figuras": 83,
     "imagenes": 34,
     "referencias": 353,
-    "paginas": 196,
+    "paginas": 236,
+    "imprenta": {
+      "paginas": 240,
+      "blancas": 4,
+      "lomoMm": 12.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-del-asma-y-la-epoc",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -929,11 +1006,18 @@ export const EBOOKS = [
     "figuras": 13,
     "imagenes": 13,
     "referencias": 41,
-    "paginas": 53,
+    "paginas": 70,
+    "imprenta": {
+      "paginas": 76,
+      "blancas": 6,
+      "lomoMm": 4.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -957,11 +1041,18 @@ export const EBOOKS = [
     "figuras": 17,
     "imagenes": 11,
     "referencias": 41,
-    "paginas": 48,
+    "paginas": 64,
+    "imprenta": {
+      "paginas": 68,
+      "blancas": 4,
+      "lomoMm": 3.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -985,11 +1076,18 @@ export const EBOOKS = [
     "figuras": 29,
     "imagenes": 16,
     "referencias": 42,
-    "paginas": 72,
+    "paginas": 94,
+    "imprenta": {
+      "paginas": 100,
+      "blancas": 6,
+      "lomoMm": 5.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1013,11 +1111,18 @@ export const EBOOKS = [
     "figuras": 18,
     "imagenes": 15,
     "referencias": 54,
-    "paginas": 59,
+    "paginas": 79,
+    "imprenta": {
+      "paginas": 84,
+      "blancas": 5,
+      "lomoMm": 4.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1041,11 +1146,18 @@ export const EBOOKS = [
     "figuras": 19,
     "imagenes": 14,
     "referencias": 48,
-    "paginas": 56,
+    "paginas": 73,
+    "imprenta": {
+      "paginas": 80,
+      "blancas": 7,
+      "lomoMm": 4.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1069,11 +1181,18 @@ export const EBOOKS = [
     "figuras": 13,
     "imagenes": 13,
     "referencias": 41,
-    "paginas": 75,
+    "paginas": 97,
+    "imprenta": {
+      "paginas": 108,
+      "blancas": 11,
+      "lomoMm": 5.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1097,11 +1216,18 @@ export const EBOOKS = [
     "figuras": 17,
     "imagenes": 11,
     "referencias": 41,
-    "paginas": 68,
+    "paginas": 88,
+    "imprenta": {
+      "paginas": 92,
+      "blancas": 4,
+      "lomoMm": 5.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1125,11 +1251,18 @@ export const EBOOKS = [
     "figuras": 29,
     "imagenes": 16,
     "referencias": 42,
-    "paginas": 100,
+    "paginas": 125,
+    "imprenta": {
+      "paginas": 136,
+      "blancas": 11,
+      "lomoMm": 7.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1153,11 +1286,18 @@ export const EBOOKS = [
     "figuras": 18,
     "imagenes": 15,
     "referencias": 54,
-    "paginas": 87,
+    "paginas": 111,
+    "imprenta": {
+      "paginas": 120,
+      "blancas": 9,
+      "lomoMm": 6.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1181,11 +1321,18 @@ export const EBOOKS = [
     "figuras": 19,
     "imagenes": 14,
     "referencias": 48,
-    "paginas": 77,
+    "paginas": 97,
+    "imprenta": {
+      "paginas": 104,
+      "blancas": 7,
+      "lomoMm": 5.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1197,7 +1344,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 32 capítulos, del Curso de Auditoría de Calidad Farmacéutica",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "auditoria-de-calidad-farmaceutica-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de auditoría de calidad farmacéutica para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 32 capítulos con conceptos clave, mapas para repasar, figuras clave, 32 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -1206,11 +1353,18 @@ export const EBOOKS = [
     "figuras": 75,
     "imagenes": 32,
     "referencias": 226,
-    "paginas": 165,
+    "paginas": 192,
+    "imprenta": {
+      "paginas": 200,
+      "blancas": 8,
+      "lomoMm": 10.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-auditoria-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1234,11 +1388,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 16,
     "referencias": 76,
-    "paginas": 71,
+    "paginas": 92,
+    "imprenta": {
+      "paginas": 100,
+      "blancas": 8,
+      "lomoMm": 5.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1262,11 +1423,18 @@ export const EBOOKS = [
     "figuras": 28,
     "imagenes": 19,
     "referencias": 110,
-    "paginas": 82,
+    "paginas": 105,
+    "imprenta": {
+      "paginas": 116,
+      "blancas": 11,
+      "lomoMm": 6.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1290,11 +1458,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 15,
     "referencias": 44,
-    "paginas": 58,
+    "paginas": 76,
+    "imprenta": {
+      "paginas": 84,
+      "blancas": 8,
+      "lomoMm": 4.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1318,11 +1493,18 @@ export const EBOOKS = [
     "figuras": 20,
     "imagenes": 15,
     "referencias": 38,
-    "paginas": 59,
+    "paginas": 77,
+    "imprenta": {
+      "paginas": 84,
+      "blancas": 7,
+      "lomoMm": 4.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1346,11 +1528,18 @@ export const EBOOKS = [
     "figuras": 14,
     "imagenes": 15,
     "referencias": 30,
-    "paginas": 57,
+    "paginas": 71,
+    "imprenta": {
+      "paginas": 76,
+      "blancas": 5,
+      "lomoMm": 4.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1374,11 +1563,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 16,
     "referencias": 76,
-    "paginas": 101,
+    "paginas": 127,
+    "imprenta": {
+      "paginas": 136,
+      "blancas": 9,
+      "lomoMm": 7.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1402,11 +1598,18 @@ export const EBOOKS = [
     "figuras": 28,
     "imagenes": 19,
     "referencias": 110,
-    "paginas": 117,
+    "paginas": 145,
+    "imprenta": {
+      "paginas": 156,
+      "blancas": 11,
+      "lomoMm": 8.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1430,11 +1633,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 15,
     "referencias": 44,
-    "paginas": 82,
+    "paginas": 104,
+    "imprenta": {
+      "paginas": 112,
+      "blancas": 8,
+      "lomoMm": 6.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1458,11 +1668,18 @@ export const EBOOKS = [
     "figuras": 20,
     "imagenes": 15,
     "referencias": 38,
-    "paginas": 82,
+    "paginas": 106,
+    "imprenta": {
+      "paginas": 112,
+      "blancas": 6,
+      "lomoMm": 6.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1486,11 +1703,18 @@ export const EBOOKS = [
     "figuras": 14,
     "imagenes": 15,
     "referencias": 30,
-    "paginas": 80,
+    "paginas": 104,
+    "imprenta": {
+      "paginas": 112,
+      "blancas": 8,
+      "lomoMm": 6.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1502,7 +1726,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 35 capítulos, del Curso de Farmacología Endocrina",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "farmacologia-endocrina-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de farmacología endocrina para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 35 capítulos con conceptos clave, mapas para repasar, figuras clave, 35 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -1511,11 +1735,18 @@ export const EBOOKS = [
     "figuras": 86,
     "imagenes": 35,
     "referencias": 298,
-    "paginas": 186,
+    "paginas": 219,
+    "imprenta": {
+      "paginas": 228,
+      "blancas": 9,
+      "lomoMm": 11.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-endocrina",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1539,11 +1770,18 @@ export const EBOOKS = [
     "figuras": 28,
     "imagenes": 19,
     "referencias": 101,
-    "paginas": 77,
+    "paginas": 103,
+    "imprenta": {
+      "paginas": 116,
+      "blancas": 13,
+      "lomoMm": 6.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1567,11 +1805,18 @@ export const EBOOKS = [
     "figuras": 27,
     "imagenes": 14,
     "referencias": 78,
-    "paginas": 69,
+    "paginas": 91,
+    "imprenta": {
+      "paginas": 96,
+      "blancas": 5,
+      "lomoMm": 5.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1595,11 +1840,18 @@ export const EBOOKS = [
     "figuras": 28,
     "imagenes": 19,
     "referencias": 77,
-    "paginas": 82,
+    "paginas": 105,
+    "imprenta": {
+      "paginas": 116,
+      "blancas": 11,
+      "lomoMm": 6.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1623,11 +1875,18 @@ export const EBOOKS = [
     "figuras": 28,
     "imagenes": 23,
     "referencias": 107,
-    "paginas": 81,
+    "paginas": 108,
+    "imprenta": {
+      "paginas": 116,
+      "blancas": 8,
+      "lomoMm": 6.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1651,11 +1910,18 @@ export const EBOOKS = [
     "figuras": 25,
     "imagenes": 17,
     "referencias": 47,
-    "paginas": 65,
+    "paginas": 86,
+    "imprenta": {
+      "paginas": 92,
+      "blancas": 6,
+      "lomoMm": 5.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1679,11 +1945,18 @@ export const EBOOKS = [
     "figuras": 28,
     "imagenes": 19,
     "referencias": 101,
-    "paginas": 114,
+    "paginas": 144,
+    "imprenta": {
+      "paginas": 156,
+      "blancas": 12,
+      "lomoMm": 8.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1707,11 +1980,18 @@ export const EBOOKS = [
     "figuras": 27,
     "imagenes": 14,
     "referencias": 78,
-    "paginas": 98,
+    "paginas": 122,
+    "imprenta": {
+      "paginas": 128,
+      "blancas": 6,
+      "lomoMm": 6.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1735,11 +2015,18 @@ export const EBOOKS = [
     "figuras": 28,
     "imagenes": 19,
     "referencias": 77,
-    "paginas": 109,
+    "paginas": 144,
+    "imprenta": {
+      "paginas": 156,
+      "blancas": 12,
+      "lomoMm": 8.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1763,11 +2050,18 @@ export const EBOOKS = [
     "figuras": 28,
     "imagenes": 23,
     "referencias": 107,
-    "paginas": 115,
+    "paginas": 144,
+    "imprenta": {
+      "paginas": 156,
+      "blancas": 12,
+      "lomoMm": 8.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1791,11 +2085,18 @@ export const EBOOKS = [
     "figuras": 25,
     "imagenes": 17,
     "referencias": 47,
-    "paginas": 95,
+    "paginas": 116,
+    "imprenta": {
+      "paginas": 124,
+      "blancas": 8,
+      "lomoMm": 6.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1807,7 +2108,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 40 capítulos, del Curso de Farmacología Gastrointestinal",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "farmacologia-gastrointestinal-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de farmacología gastrointestinal para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 40 capítulos con conceptos clave, mapas para repasar, figuras clave, 40 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -1816,11 +2117,18 @@ export const EBOOKS = [
     "figuras": 96,
     "imagenes": 40,
     "referencias": 410,
-    "paginas": 218,
+    "paginas": 260,
+    "imprenta": {
+      "paginas": 268,
+      "blancas": 8,
+      "lomoMm": 13.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacologia-gastrointestinal",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1844,11 +2152,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 13,
     "referencias": 34,
-    "paginas": 59,
+    "paginas": 76,
+    "imprenta": {
+      "paginas": 84,
+      "blancas": 8,
+      "lomoMm": 4.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1872,11 +2187,18 @@ export const EBOOKS = [
     "figuras": 30,
     "imagenes": 13,
     "referencias": 95,
-    "paginas": 64,
+    "paginas": 85,
+    "imprenta": {
+      "paginas": 92,
+      "blancas": 7,
+      "lomoMm": 5.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1900,11 +2222,18 @@ export const EBOOKS = [
     "figuras": 31,
     "imagenes": 16,
     "referencias": 90,
-    "paginas": 77,
+    "paginas": 104,
+    "imprenta": {
+      "paginas": 112,
+      "blancas": 8,
+      "lomoMm": 6.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1928,11 +2257,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 16,
     "referencias": 53,
-    "paginas": 70,
+    "paginas": 91,
+    "imprenta": {
+      "paginas": 96,
+      "blancas": 5,
+      "lomoMm": 5.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1956,11 +2292,18 @@ export const EBOOKS = [
     "figuras": 31,
     "imagenes": 14,
     "referencias": 69,
-    "paginas": 69,
+    "paginas": 90,
+    "imprenta": {
+      "paginas": 96,
+      "blancas": 6,
+      "lomoMm": 5.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -1984,11 +2327,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 13,
     "referencias": 34,
-    "paginas": 85,
+    "paginas": 108,
+    "imprenta": {
+      "paginas": 116,
+      "blancas": 8,
+      "lomoMm": 6.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2012,11 +2362,18 @@ export const EBOOKS = [
     "figuras": 30,
     "imagenes": 13,
     "referencias": 95,
-    "paginas": 87,
+    "paginas": 112,
+    "imprenta": {
+      "paginas": 120,
+      "blancas": 8,
+      "lomoMm": 6.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2040,11 +2397,18 @@ export const EBOOKS = [
     "figuras": 31,
     "imagenes": 16,
     "referencias": 90,
-    "paginas": 111,
+    "paginas": 143,
+    "imprenta": {
+      "paginas": 152,
+      "blancas": 9,
+      "lomoMm": 8.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2068,11 +2432,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 16,
     "referencias": 53,
-    "paginas": 100,
+    "paginas": 128,
+    "imprenta": {
+      "paginas": 140,
+      "blancas": 12,
+      "lomoMm": 7.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2096,11 +2467,18 @@ export const EBOOKS = [
     "figuras": 31,
     "imagenes": 14,
     "referencias": 69,
-    "paginas": 100,
+    "paginas": 122,
+    "imprenta": {
+      "paginas": 132,
+      "blancas": 10,
+      "lomoMm": 7.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2112,7 +2490,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 35 capítulos, del Curso de Farmacoterapia de la Diabetes",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "farmacoterapia-de-la-diabetes-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de farmacoterapia de la diabetes para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 35 capítulos con conceptos clave, mapas para repasar, figuras clave, 35 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -2121,11 +2499,18 @@ export const EBOOKS = [
     "figuras": 86,
     "imagenes": 35,
     "referencias": 341,
-    "paginas": 197,
+    "paginas": 235,
+    "imprenta": {
+      "paginas": 240,
+      "blancas": 5,
+      "lomoMm": 12.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-diabetes",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2146,11 +2531,18 @@ export const EBOOKS = [
     "figuras": 37,
     "imagenes": 26,
     "referencias": 84,
-    "paginas": 107,
+    "paginas": 140,
+    "imprenta": {
+      "paginas": 148,
+      "blancas": 8,
+      "lomoMm": 7.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-fundamentos-del-marketing-farmaceutico",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2171,11 +2563,18 @@ export const EBOOKS = [
     "figuras": 37,
     "imagenes": 26,
     "referencias": 84,
-    "paginas": 152,
+    "paginas": 195,
+    "imprenta": {
+      "paginas": 212,
+      "blancas": 17,
+      "lomoMm": 11.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-fundamentos-del-marketing-farmaceutico",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2187,7 +2586,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 12 capítulos, del Curso de Fundamentos del Marketing Farmacéutico",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "fundamentos-del-marketing-farmaceutico-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de fundamentos del marketing farmacéutico para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 12 capítulos con conceptos clave, mapas para repasar, figuras clave, 12 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -2196,11 +2595,18 @@ export const EBOOKS = [
     "figuras": 27,
     "imagenes": 12,
     "referencias": 84,
-    "paginas": 67,
+    "paginas": 82,
+    "imprenta": {
+      "paginas": 84,
+      "blancas": 2,
+      "lomoMm": 4.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-fundamentos-del-marketing-farmaceutico",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2224,11 +2630,18 @@ export const EBOOKS = [
     "figuras": 18,
     "imagenes": 13,
     "referencias": 59,
-    "paginas": 55,
+    "paginas": 74,
+    "imprenta": {
+      "paginas": 80,
+      "blancas": 6,
+      "lomoMm": 4.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2252,11 +2665,18 @@ export const EBOOKS = [
     "figuras": 29,
     "imagenes": 14,
     "referencias": 54,
-    "paginas": 69,
+    "paginas": 90,
+    "imprenta": {
+      "paginas": 96,
+      "blancas": 6,
+      "lomoMm": 5.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2280,11 +2700,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 16,
     "referencias": 56,
-    "paginas": 71,
+    "paginas": 94,
+    "imprenta": {
+      "paginas": 104,
+      "blancas": 10,
+      "lomoMm": 5.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2308,11 +2735,18 @@ export const EBOOKS = [
     "figuras": 25,
     "imagenes": 16,
     "referencias": 49,
-    "paginas": 66,
+    "paginas": 85,
+    "imprenta": {
+      "paginas": 92,
+      "blancas": 7,
+      "lomoMm": 5.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2336,11 +2770,18 @@ export const EBOOKS = [
     "figuras": 27,
     "imagenes": 14,
     "referencias": 70,
-    "paginas": 67,
+    "paginas": 88,
+    "imprenta": {
+      "paginas": 96,
+      "blancas": 8,
+      "lomoMm": 5.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2364,11 +2805,18 @@ export const EBOOKS = [
     "figuras": 18,
     "imagenes": 13,
     "referencias": 59,
-    "paginas": 81,
+    "paginas": 103,
+    "imprenta": {
+      "paginas": 112,
+      "blancas": 9,
+      "lomoMm": 6.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2392,11 +2840,18 @@ export const EBOOKS = [
     "figuras": 29,
     "imagenes": 14,
     "referencias": 54,
-    "paginas": 102,
+    "paginas": 127,
+    "imprenta": {
+      "paginas": 132,
+      "blancas": 5,
+      "lomoMm": 7.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2420,11 +2875,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 16,
     "referencias": 56,
-    "paginas": 101,
+    "paginas": 127,
+    "imprenta": {
+      "paginas": 136,
+      "blancas": 9,
+      "lomoMm": 7.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2448,11 +2910,18 @@ export const EBOOKS = [
     "figuras": 25,
     "imagenes": 16,
     "referencias": 49,
-    "paginas": 94,
+    "paginas": 119,
+    "imprenta": {
+      "paginas": 128,
+      "blancas": 9,
+      "lomoMm": 6.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2476,11 +2945,18 @@ export const EBOOKS = [
     "figuras": 27,
     "imagenes": 14,
     "referencias": 70,
-    "paginas": 96,
+    "paginas": 121,
+    "imprenta": {
+      "paginas": 128,
+      "blancas": 7,
+      "lomoMm": 6.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2492,7 +2968,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 35 capítulos, del Curso de Gestión de Calidad Farmacéutica",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "gestion-de-calidad-farmaceutica-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de gestión de calidad farmacéutica para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 35 capítulos con conceptos clave, mapas para repasar, figuras clave, 35 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -2501,11 +2977,18 @@ export const EBOOKS = [
     "figuras": 88,
     "imagenes": 35,
     "referencias": 288,
-    "paginas": 195,
+    "paginas": 227,
+    "imprenta": {
+      "paginas": 232,
+      "blancas": 5,
+      "lomoMm": 12.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2529,11 +3012,18 @@ export const EBOOKS = [
     "figuras": 15,
     "imagenes": 12,
     "referencias": 40,
-    "paginas": 54,
+    "paginas": 69,
+    "imprenta": {
+      "paginas": 72,
+      "blancas": 3,
+      "lomoMm": 4.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2557,11 +3047,18 @@ export const EBOOKS = [
     "figuras": 18,
     "imagenes": 12,
     "referencias": 40,
-    "paginas": 54,
+    "paginas": 72,
+    "imprenta": {
+      "paginas": 80,
+      "blancas": 8,
+      "lomoMm": 4.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2585,11 +3082,18 @@ export const EBOOKS = [
     "figuras": 28,
     "imagenes": 16,
     "referencias": 51,
-    "paginas": 73,
+    "paginas": 94,
+    "imprenta": {
+      "paginas": 104,
+      "blancas": 10,
+      "lomoMm": 5.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2613,11 +3117,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 16,
     "referencias": 56,
-    "paginas": 74,
+    "paginas": 95,
+    "imprenta": {
+      "paginas": 100,
+      "blancas": 5,
+      "lomoMm": 5.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2641,11 +3152,18 @@ export const EBOOKS = [
     "figuras": 17,
     "imagenes": 11,
     "referencias": 35,
-    "paginas": 49,
+    "paginas": 65,
+    "imprenta": {
+      "paginas": 72,
+      "blancas": 7,
+      "lomoMm": 4.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2669,11 +3187,18 @@ export const EBOOKS = [
     "figuras": 15,
     "imagenes": 12,
     "referencias": 40,
-    "paginas": 74,
+    "paginas": 96,
+    "imprenta": {
+      "paginas": 104,
+      "blancas": 8,
+      "lomoMm": 5.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2697,11 +3222,18 @@ export const EBOOKS = [
     "figuras": 18,
     "imagenes": 12,
     "referencias": 40,
-    "paginas": 80,
+    "paginas": 101,
+    "imprenta": {
+      "paginas": 108,
+      "blancas": 7,
+      "lomoMm": 5.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2725,11 +3257,18 @@ export const EBOOKS = [
     "figuras": 28,
     "imagenes": 16,
     "referencias": 51,
-    "paginas": 106,
+    "paginas": 134,
+    "imprenta": {
+      "paginas": 140,
+      "blancas": 6,
+      "lomoMm": 7.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2753,11 +3292,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 16,
     "referencias": 56,
-    "paginas": 106,
+    "paginas": 133,
+    "imprenta": {
+      "paginas": 144,
+      "blancas": 11,
+      "lomoMm": 7.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2781,11 +3327,18 @@ export const EBOOKS = [
     "figuras": 17,
     "imagenes": 11,
     "referencias": 35,
-    "paginas": 68,
+    "paginas": 89,
+    "imprenta": {
+      "paginas": 96,
+      "blancas": 7,
+      "lomoMm": 5.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2797,7 +3350,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 33 capítulos, del Curso de Gestión de Riesgos en la Calidad Farmacéutica",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "gestion-de-riesgos-en-la-calidad-farmaceutica-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de gestión de riesgos en la calidad farmacéutica para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 33 capítulos con conceptos clave, mapas para repasar, figuras clave, 33 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -2806,11 +3359,18 @@ export const EBOOKS = [
     "figuras": 77,
     "imagenes": 33,
     "referencias": 222,
-    "paginas": 176,
+    "paginas": 205,
+    "imprenta": {
+      "paginas": 212,
+      "blancas": 7,
+      "lomoMm": 11.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2834,11 +3394,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 13,
     "referencias": 62,
-    "paginas": 57,
+    "paginas": 75,
+    "imprenta": {
+      "paginas": 84,
+      "blancas": 9,
+      "lomoMm": 4.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2862,11 +3429,18 @@ export const EBOOKS = [
     "figuras": 18,
     "imagenes": 12,
     "referencias": 71,
-    "paginas": 54,
+    "paginas": 70,
+    "imprenta": {
+      "paginas": 76,
+      "blancas": 6,
+      "lomoMm": 4.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2890,11 +3464,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 12,
     "referencias": 78,
-    "paginas": 59,
+    "paginas": 75,
+    "imprenta": {
+      "paginas": 84,
+      "blancas": 9,
+      "lomoMm": 4.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2918,11 +3499,18 @@ export const EBOOKS = [
     "figuras": 33,
     "imagenes": 17,
     "referencias": 86,
-    "paginas": 77,
+    "paginas": 98,
+    "imprenta": {
+      "paginas": 104,
+      "blancas": 6,
+      "lomoMm": 5.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2946,11 +3534,18 @@ export const EBOOKS = [
     "figuras": 25,
     "imagenes": 14,
     "referencias": 97,
-    "paginas": 68,
+    "paginas": 86,
+    "imprenta": {
+      "paginas": 92,
+      "blancas": 6,
+      "lomoMm": 5.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -2974,11 +3569,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 13,
     "referencias": 62,
-    "paginas": 82,
+    "paginas": 100,
+    "imprenta": {
+      "paginas": 108,
+      "blancas": 8,
+      "lomoMm": 5.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3002,11 +3604,18 @@ export const EBOOKS = [
     "figuras": 18,
     "imagenes": 12,
     "referencias": 71,
-    "paginas": 79,
+    "paginas": 98,
+    "imprenta": {
+      "paginas": 108,
+      "blancas": 10,
+      "lomoMm": 5.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3030,11 +3639,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 12,
     "referencias": 78,
-    "paginas": 84,
+    "paginas": 103,
+    "imprenta": {
+      "paginas": 108,
+      "blancas": 5,
+      "lomoMm": 5.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3058,11 +3674,18 @@ export const EBOOKS = [
     "figuras": 33,
     "imagenes": 17,
     "referencias": 86,
-    "paginas": 107,
+    "paginas": 131,
+    "imprenta": {
+      "paginas": 140,
+      "blancas": 9,
+      "lomoMm": 7.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3086,11 +3709,18 @@ export const EBOOKS = [
     "figuras": 25,
     "imagenes": 14,
     "referencias": 97,
-    "paginas": 94,
+    "paginas": 119,
+    "imprenta": {
+      "paginas": 128,
+      "blancas": 9,
+      "lomoMm": 6.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3102,7 +3732,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 33 capítulos, del Curso de Farmacoterapia de la Hipertensión Arterial",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "farmacoterapia-de-la-hipertension-arterial-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de farmacoterapia de la hipertensión arterial para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 33 capítulos con conceptos clave, mapas para repasar, figuras clave, 33 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -3111,11 +3741,18 @@ export const EBOOKS = [
     "figuras": 86,
     "imagenes": 33,
     "referencias": 394,
-    "paginas": 180,
+    "paginas": 216,
+    "imprenta": {
+      "paginas": 224,
+      "blancas": 8,
+      "lomoMm": 11.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-hipertension-arterial",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3139,11 +3776,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 15,
     "referencias": 46,
-    "paginas": 61,
+    "paginas": 78,
+    "imprenta": {
+      "paginas": 84,
+      "blancas": 6,
+      "lomoMm": 4.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3167,11 +3811,18 @@ export const EBOOKS = [
     "figuras": 21,
     "imagenes": 15,
     "referencias": 79,
-    "paginas": 66,
+    "paginas": 88,
+    "imprenta": {
+      "paginas": 92,
+      "blancas": 4,
+      "lomoMm": 5.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3195,11 +3846,18 @@ export const EBOOKS = [
     "figuras": 28,
     "imagenes": 17,
     "referencias": 66,
-    "paginas": 73,
+    "paginas": 94,
+    "imprenta": {
+      "paginas": 100,
+      "blancas": 6,
+      "lomoMm": 5.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3223,11 +3881,18 @@ export const EBOOKS = [
     "figuras": 21,
     "imagenes": 15,
     "referencias": 80,
-    "paginas": 67,
+    "paginas": 87,
+    "imprenta": {
+      "paginas": 92,
+      "blancas": 5,
+      "lomoMm": 5.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3251,11 +3916,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 14,
     "referencias": 69,
-    "paginas": 62,
+    "paginas": 83,
+    "imprenta": {
+      "paginas": 92,
+      "blancas": 9,
+      "lomoMm": 5.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3279,11 +3951,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 15,
     "referencias": 46,
-    "paginas": 86,
+    "paginas": 110,
+    "imprenta": {
+      "paginas": 116,
+      "blancas": 6,
+      "lomoMm": 6.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3307,11 +3986,18 @@ export const EBOOKS = [
     "figuras": 21,
     "imagenes": 15,
     "referencias": 79,
-    "paginas": 95,
+    "paginas": 118,
+    "imprenta": {
+      "paginas": 124,
+      "blancas": 6,
+      "lomoMm": 6.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3335,11 +4021,18 @@ export const EBOOKS = [
     "figuras": 28,
     "imagenes": 17,
     "referencias": 66,
-    "paginas": 104,
+    "paginas": 128,
+    "imprenta": {
+      "paginas": 136,
+      "blancas": 8,
+      "lomoMm": 7.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3363,11 +4056,18 @@ export const EBOOKS = [
     "figuras": 21,
     "imagenes": 15,
     "referencias": 80,
-    "paginas": 91,
+    "paginas": 115,
+    "imprenta": {
+      "paginas": 120,
+      "blancas": 5,
+      "lomoMm": 6.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3391,11 +4091,18 @@ export const EBOOKS = [
     "figuras": 23,
     "imagenes": 14,
     "referencias": 69,
-    "paginas": 86,
+    "paginas": 106,
+    "imprenta": {
+      "paginas": 116,
+      "blancas": 10,
+      "lomoMm": 6.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3407,7 +4114,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 34 capítulos, del Curso de Farmacoterapia de la Insuficiencia Cardíaca",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "farmacoterapia-de-la-insuficiencia-cardiaca-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de farmacoterapia de la insuficiencia cardíaca para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 34 capítulos con conceptos clave, mapas para repasar, figuras clave, 34 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -3416,11 +4123,18 @@ export const EBOOKS = [
     "figuras": 89,
     "imagenes": 34,
     "referencias": 340,
-    "paginas": 193,
+    "paginas": 228,
+    "imprenta": {
+      "paginas": 236,
+      "blancas": 8,
+      "lomoMm": 12.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3441,11 +4155,18 @@ export const EBOOKS = [
     "figuras": 35,
     "imagenes": 24,
     "referencias": 82,
-    "paginas": 106,
+    "paginas": 136,
+    "imprenta": {
+      "paginas": 148,
+      "blancas": 12,
+      "lomoMm": 7.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-marketing-digital-farmaceutico",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3466,11 +4187,18 @@ export const EBOOKS = [
     "figuras": 35,
     "imagenes": 24,
     "referencias": 82,
-    "paginas": 145,
+    "paginas": 188,
+    "imprenta": {
+      "paginas": 208,
+      "blancas": 20,
+      "lomoMm": 10.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-marketing-digital-farmaceutico",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3482,7 +4210,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 12 capítulos, del Curso de Marketing Digital Farmacéutico",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "marketing-digital-farmaceutico-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de marketing digital farmacéutico para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 12 capítulos con conceptos clave, mapas para repasar, figuras clave, 12 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -3491,11 +4219,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 12,
     "referencias": 82,
-    "paginas": 63,
+    "paginas": 78,
+    "imprenta": {
+      "paginas": 80,
+      "blancas": 2,
+      "lomoMm": 4.5,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-marketing-digital-farmaceutico",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3516,11 +4251,18 @@ export const EBOOKS = [
     "figuras": 35,
     "imagenes": 24,
     "referencias": 88,
-    "paginas": 106,
+    "paginas": 135,
+    "imprenta": {
+      "paginas": 144,
+      "blancas": 9,
+      "lomoMm": 7.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-marketing-en-droguerias-y-farmacias",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3541,11 +4283,18 @@ export const EBOOKS = [
     "figuras": 35,
     "imagenes": 24,
     "referencias": 88,
-    "paginas": 145,
+    "paginas": 187,
+    "imprenta": {
+      "paginas": 208,
+      "blancas": 21,
+      "lomoMm": 10.9,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-marketing-en-droguerias-y-farmacias",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3557,7 +4306,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 12 capítulos, del Curso de Marketing en Droguerías y Farmacias",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "marketing-en-droguerias-y-farmacias-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de marketing en droguerías y farmacias para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 12 capítulos con conceptos clave, mapas para repasar, figuras clave, 12 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -3566,11 +4315,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 12,
     "referencias": 88,
-    "paginas": 63,
+    "paginas": 79,
+    "imprenta": {
+      "paginas": 84,
+      "blancas": 5,
+      "lomoMm": 4.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-marketing-en-droguerias-y-farmacias",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3591,11 +4347,18 @@ export const EBOOKS = [
     "figuras": 37,
     "imagenes": 26,
     "referencias": 83,
-    "paginas": 106,
+    "paginas": 140,
+    "imprenta": {
+      "paginas": 156,
+      "blancas": 16,
+      "lomoMm": 8.3,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-publicidad-y-promocion-etica-de-medicamentos",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3616,11 +4379,18 @@ export const EBOOKS = [
     "figuras": 37,
     "imagenes": 26,
     "referencias": 83,
-    "paginas": 151,
+    "paginas": 193,
+    "imprenta": {
+      "paginas": 212,
+      "blancas": 19,
+      "lomoMm": 11.1,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-publicidad-y-promocion-etica-de-medicamentos",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3632,7 +4402,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 12 capítulos, del Curso de Publicidad y Promoción Ética de Medicamentos",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "publicidad-y-promocion-etica-de-medicamentos-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de publicidad y promoción ética de medicamentos para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 12 capítulos con conceptos clave, mapas para repasar, figuras clave, 12 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -3641,11 +4411,18 @@ export const EBOOKS = [
     "figuras": 27,
     "imagenes": 12,
     "referencias": 83,
-    "paginas": 68,
+    "paginas": 81,
+    "imprenta": {
+      "paginas": 84,
+      "blancas": 3,
+      "lomoMm": 4.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-publicidad-y-promocion-etica-de-medicamentos",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3666,11 +4443,18 @@ export const EBOOKS = [
     "figuras": 36,
     "imagenes": 24,
     "referencias": 81,
-    "paginas": 103,
+    "paginas": 134,
+    "imprenta": {
+      "paginas": 144,
+      "blancas": 10,
+      "lomoMm": 7.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-visita-medica-y-comunicacion-basada-en-evidencia",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3691,11 +4475,18 @@ export const EBOOKS = [
     "figuras": 36,
     "imagenes": 24,
     "referencias": 81,
-    "paginas": 144,
+    "paginas": 186,
+    "imprenta": {
+      "paginas": 204,
+      "blancas": 18,
+      "lomoMm": 10.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-visita-medica-y-comunicacion-basada-en-evidencia",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3707,7 +4498,7 @@ export const EBOOKS = [
     "subtitulo": "El curso completo en 12 capítulos, del Curso de Visita Médica y Comunicación Basada en Evidencia",
     "publico": "estudiantes",
     "edicion": "Cuaderno de repaso",
-    "marca": "estudio",
+    "marca": "repaso",
     "coleccion": "visita-medica-y-comunicacion-basada-en-evidencia-cuaderno-de-repaso",
     "volumen": null,
     "descripcion": "Cuaderno de repaso de visita médica y comunicación basada en evidencia para estudiantes técnicos y tecnólogos en regencia de farmacia y servicios farmacéuticos: 12 capítulos con conceptos clave, mapas para repasar, figuras clave, 12 imágenes de revistas científicas, errores frecuentes y tarjetas de repaso.",
@@ -3716,11 +4507,18 @@ export const EBOOKS = [
     "figuras": 24,
     "imagenes": 12,
     "referencias": 81,
-    "paginas": 65,
+    "paginas": 79,
+    "imprenta": {
+      "paginas": 84,
+      "blancas": 5,
+      "lomoMm": 4.7,
+      "encuadernacion": "rústica"
+    },
     "cursoRelacionado": "/curso-de-visita-medica-y-comunicacion-basada-en-evidencia",
     "guiaEnLinea": null,
     "revision": null,
     "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
     "precio": null,
     "moneda": "COP",
     "generadoEl": "2026-12-25"
@@ -3741,7 +4539,13 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 2,
     "referencias": 1,
-    "paginas": 14,
+    "paginas": 19,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 1,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
     "cursoRelacionado": null,
     "guiaEnLinea": "/articulos/cancer-de-mama-sintomas-tratamiento-y-medicamentos",
     "revision": {
@@ -3770,7 +4574,13 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 2,
     "referencias": 1,
-    "paginas": 13,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
     "cursoRelacionado": null,
     "guiaEnLinea": "/articulos/cancer-colorrectal-sintomas-tratamiento-y-medicamentos",
     "revision": {
@@ -3799,7 +4609,13 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 1,
     "referencias": 1,
-    "paginas": 13,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
     "cursoRelacionado": null,
     "guiaEnLinea": "/articulos/cancer-de-pulmon-sintomas-tratamiento-y-medicamentos",
     "revision": {
@@ -3828,7 +4644,13 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 1,
     "referencias": 1,
-    "paginas": 13,
+    "paginas": 16,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 4,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
     "cursoRelacionado": null,
     "guiaEnLinea": "/articulos/cancer-de-prostata-sintomas-tratamiento-y-medicamentos",
     "revision": {
@@ -3857,7 +4679,13 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 1,
     "referencias": 1,
-    "paginas": 12,
+    "paginas": 16,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 4,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
     "cursoRelacionado": null,
     "guiaEnLinea": "/articulos/leucemia-mieloide-cronica-sintomas-tratamiento-y-medicamentos",
     "revision": {
@@ -3886,7 +4714,13 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 2,
     "referencias": 1,
-    "paginas": 13,
+    "paginas": 17,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 3,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
     "cursoRelacionado": null,
     "guiaEnLinea": "/articulos/mieloma-multiple-sintomas-tratamiento-y-medicamentos",
     "revision": {
@@ -3915,7 +4749,13 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 1,
     "referencias": 1,
-    "paginas": 12,
+    "paginas": 16,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 4,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
     "cursoRelacionado": null,
     "guiaEnLinea": "/articulos/linfoma-no-hodgkin-sintomas-tratamiento-y-medicamentos",
     "revision": {
@@ -3944,7 +4784,13 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 1,
     "referencias": 1,
-    "paginas": 12,
+    "paginas": 16,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 4,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
     "cursoRelacionado": null,
     "guiaEnLinea": "/articulos/linfoma-de-hodgkin-sintomas-tratamiento-y-medicamentos",
     "revision": {
@@ -3973,7 +4819,13 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 1,
     "referencias": 1,
-    "paginas": 13,
+    "paginas": 17,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 3,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
     "cursoRelacionado": null,
     "guiaEnLinea": "/articulos/artritis-reumatoide-sintomas-tratamiento-y-medicamentos",
     "revision": {
@@ -4002,7 +4854,13 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 1,
     "referencias": 1,
-    "paginas": 13,
+    "paginas": 16,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 4,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
     "cursoRelacionado": null,
     "guiaEnLinea": "/articulos/vih-sintomas-tratamiento-y-medicamentos",
     "revision": {
@@ -4031,7 +4889,13 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 2,
     "referencias": 1,
-    "paginas": 14,
+    "paginas": 17,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 3,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
     "cursoRelacionado": null,
     "guiaEnLinea": "/articulos/hepatitis-c-sintomas-tratamiento-y-medicamentos",
     "revision": {
@@ -4060,7 +4924,13 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 1,
     "referencias": 1,
-    "paginas": 13,
+    "paginas": 16,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 4,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
     "cursoRelacionado": null,
     "guiaEnLinea": "/articulos/esclerosis-multiple-sintomas-tratamiento-y-medicamentos",
     "revision": {
@@ -4089,7 +4959,13 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 2,
     "referencias": 2,
-    "paginas": 13,
+    "paginas": 17,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 3,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
     "cursoRelacionado": null,
     "guiaEnLinea": "/articulos/hemofilia-sintomas-tratamiento-y-medicamentos",
     "revision": {

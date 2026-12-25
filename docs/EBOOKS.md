@@ -11,6 +11,7 @@ node scripts/ebooks/fabricar-ebooks.mjs --publico pacientes
 node scripts/ebooks/fabricar-ebooks.mjs --coleccion farmacoterapia-de-la-diabetes-guia-profesional
 node scripts/ebooks/fabricar-ebooks.mjs --ebook vih-guia-para-pacientes
 node scripts/ebooks/fabricar-ebooks.mjs --sin-pdf     # catálogo y HTML, sin PDF
+node scripts/ebooks/fabricar-ebooks.mjs --sin-imprenta # solo el PDF digital (más rápido)
 ```
 
 Necesita Playwright con Chromium (`npm i -D playwright` y
@@ -47,8 +48,60 @@ Qué trae cada edición:
   próxima cita y acompañamiento.
 
 Todas llevan portada, página legal, «Cómo usar», índice con número de página,
-anexo de créditos de imágenes y contraportada con un código QR hacia el curso
-o la guía en línea.
+anexo de créditos de imágenes, colofón y contracubierta con un código QR hacia
+el curso o la guía en línea.
+
+## Diseño editorial: un libro para imprimir
+
+El diseño es el de un libro de colección, pensado para la biblioteca
+presencial y no solo para la pantalla:
+
+- **Formato 17 × 24 cm** (libro técnico), con márgenes amplios.
+- **Tipografía**: el texto en Source Serif 4 (serif de lectura, justificado
+  y con división silábica en español, cifras elzevirianas) y los títulos,
+  rótulos y tablas en Manrope, la tipografía de la marca. Ambas con licencia
+  SIL Open Font License, en `scripts/ebooks/fuentes/`. Son instancias
+  estáticas de cada peso: Chromium incrusta las fuentes variables como
+  Type 3, que una imprenta no acepta; con las estáticas el PDF lleva
+  TrueType normales.
+- **Estructura de libro**: portadilla, página de la colección, portada,
+  página de créditos, «Cómo usar», índice, aperturas de capítulo a página
+  completa (número grande, objetivo, «Al terminar podrás» y la clase de
+  origen), divisores de unidad, anexos y colofón.
+- **Encabezados y folios**: en página par, el título del libro; en impar, el
+  capítulo. Las aperturas solo llevan folio; los preliminares, nada.
+- **Lenguaje visual sobrio**: filetes en vez de cajas con sombra, tintas
+  claras de un solo color, tablas con filete grueso arriba y fino bajo el
+  encabezado, numeración «Figura 7.2» en versalitas. Texto negro y grises que
+  se sostienen en papel.
+- **Color por edición** para distinguirlas en el estante: guía profesional en
+  el color de la marca del curso (Edvanta o AtenFarmaClinic), guía de estudio
+  en azul, cuaderno de repaso en terracota y guías para pacientes en violeta
+  (Edvanta Contigo).
+- **Cubierta**: fondo del color de la colección, número de volumen grande,
+  título, subtítulo en cursiva y una franja con una imagen de revista del
+  libro en duotono (las imágenes sobre fondo blanco se invierten para que el
+  fondo quede oscuro). La página legal dice de qué artículo sale y que es un
+  recorte con duotono.
+
+### Dos salidas por libro
+
+| Salida | Archivo | Qué cambia |
+|---|---|---|
+| Digital (la que se vende) | `salida/ebooks/pdf/<colección>/<ebook>.pdf` | Cubierta y contracubierta como primera y última página, márgenes iguales, sin páginas en blanco |
+| Interior para imprenta | `salida/ebooks/imprenta/<colección>/<ebook>-interior.pdf` | Sin cubierta; márgenes espejo (más margen en el lomo); capítulos, unidades y anexos abren en página impar con páginas en blanco donde hace falta; total múltiplo de 4 |
+| Cubierta para imprenta | `salida/ebooks/imprenta/<colección>/<ebook>-cubierta.pdf` | Contracubierta, lomo y frente en un solo pliego, con 3 mm de sangrado, marcas de corte y de pliegue, y una nota técnica con el ancho del lomo |
+
+El lomo se calcula con el número de páginas del interior y el grosor del
+papel de `IMPRENTA` en `contenido/ebooks/plan.mjs` (bond de 75 g, 0,1 mm por
+hoja, más la cartulina). **Confirma el grosor con la imprenta** antes de
+mandar a imprimir y cámbialo ahí si el papel es otro. Con menos de 60
+páginas la nota sugiere grapado al caballete; desde 60, rústica pegada. El
+lomo lleva texto solo si mide 4 mm o más.
+
+Después de imprimir, la fábrica comprueba que cada número del índice lleve a
+la página correcta, que cada apertura caiga en página impar y que el total
+sea múltiplo de 4; si algo falla lo marca con ⚠ en la consola.
 
 ## Imágenes
 
@@ -85,7 +138,8 @@ Un ebook no se imprime si falla algún control:
 
 | Archivo | Para qué | ¿Se versiona? |
 |---|---|---|
-| `salida/ebooks/pdf/<colección>/<ebook>.pdf` | El producto | No (`.gitignore`): el repositorio es público |
+| `salida/ebooks/pdf/<colección>/<ebook>.pdf` | El producto digital | No (`.gitignore`): el repositorio es público |
+| `salida/ebooks/imprenta/<colección>/` | Interior y cubierta para imprenta | No |
 | `salida/ebooks/html/<ebook>.html` | El mismo libro en HTML, para revisar | No |
 | `salida/ebooks/index.html` | Vitrina local de todo lo generado | No |
 | `public/img/ebooks/<ebook>.webp` | Portada para la tienda | Sí |
@@ -152,8 +206,17 @@ En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
 - `scripts/ebooks/lib/ediciones.mjs`: un capítulo por edición y los anexos.
 - `scripts/ebooks/lib/figuras.mjs`: tablas, flujos, líneas de tiempo,
   gráficos, esquemas, ideas clave e imágenes para imprimir.
-- `scripts/ebooks/lib/maqueta.mjs`: portada, legal, índice, divisores,
-  contraportada y el HTML completo.
-- `scripts/ebooks/lib/pdf.mjs`: imprime con Chromium en dos pasadas (la
-  segunda pone los números de página del índice) y saca la portada en webp.
-- `scripts/ebooks/estilos.css`: la hoja de estilos de impresión (A4).
+- `scripts/ebooks/lib/maqueta.mjs`: preliminares (portadilla, colección,
+  portada, créditos, cómo usar, índice), divisores, colofón, reglas de
+  página con encabezados par e impar, y el HTML completo en modo digital o
+  imprenta.
+- `scripts/ebooks/lib/cubierta.mjs`: frente, lomo, contracubierta y el pliego
+  de imprenta con sangrado y marcas de corte.
+- `scripts/ebooks/lib/pdf.mjs`: imprime con Chromium (la segunda pasada pone
+  los números del índice; en imprenta, antes inserta las páginas en blanco),
+  comprueba el resultado, prepara las imágenes y el duotono de la cubierta, y
+  saca la portada en webp.
+- `scripts/ebooks/estilos.css`: el interior del libro (17 × 24 cm).
+- `scripts/ebooks/cubierta.css`: la cubierta.
+- `scripts/ebooks/fuentes/`: Source Serif 4 y Manrope en instancias estáticas,
+  con sus licencias.
