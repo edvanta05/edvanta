@@ -7,8 +7,8 @@
  *  públicos (pacientes, químicos farmacéuticos, estudiantes técnicos y
  *  estudiantes universitarios) a partir de contenido ya escrito y citado:
  *  las clases del Aula en el formato de diciembre de 2026, las guías de
- *  condición de Edvanta Contigo, las páginas de Feliz Sin Tiroides y el
- *  Vademécum de Edvanta. Las imágenes son figuras de revistas
+ *  condición de Edvanta Contigo, las páginas de Feliz Sin Tiroides, el
+ *  Vademécum de Edvanta y los casos clínicos. Las imágenes son figuras de revistas
  *  científicas de acceso abierto, curadas como las de las clases.
  *
  *  Qué se publica y para quién: contenido/ebooks/plan.mjs.
@@ -38,15 +38,16 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import QRCode from 'qrcode';
-import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, IMPRENTA, VADEMECUM, TIROIDES } from '../../contenido/ebooks/plan.mjs';
+import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, IMPRENTA, VADEMECUM, TIROIDES, CASOS } from '../../contenido/ebooks/plan.mjs';
 import { IMAGENES_DE_PACIENTES, PIES_REVISADOS } from '../../contenido/ebooks/imagenes-pacientes.mjs';
-import { IMAGENES_DEL_VADEMECUM, PIES_REVISADOS_VADEMECUM, IMAGENES_DE_TIROIDES, PIES_REVISADOS_TIROIDES } from '../../contenido/ebooks/imagenes-vademecum.mjs';
+import { IMAGENES_DEL_VADEMECUM, PIES_REVISADOS_VADEMECUM, IMAGENES_DE_TIROIDES, PIES_REVISADOS_TIROIDES, IMAGENES_DE_CASOS, PIES_REVISADOS_CASOS, NO_PORTADA } from '../../contenido/ebooks/imagenes-vademecum.mjs';
 import { LICENCIAS } from '../../api/lib/experiencia-piezas.js';
 import { cargarCursosDelAula } from './lib/fuente-aula.mjs';
 import { cargarCondiciones } from './lib/fuente-condiciones.mjs';
 import { libroDeAula, libroDePaciente } from './lib/ediciones.mjs';
 import { cargarVademecum, libroDeVademecum, revisionDePagina } from './lib/vademecum.mjs';
-import { cargarTiroides, libroDeTiroides, revisionDeTiroides } from './lib/tiroides.mjs';
+import { cargarTiroides, libroDeTiroides, revisionDePaginas } from './lib/tiroides.mjs';
+import { cargarCasos, libroDeCasos } from './lib/casos.mjs';
 import { htmlDelLibro, estilosBase, estilosCubierta, variablesDeMarca } from './lib/maqueta.mjs';
 import { htmlCubierta, anchoDeLomo } from './lib/cubierta.mjs';
 import { cargarSvg } from './lib/svg.mjs';
@@ -123,6 +124,23 @@ async function planear() {
     });
   }
   specs.push(...await planearVademecum(avisos));
+  const casos = await cargarCasos(RAIZ);
+  const areasConCasos = casos.areas.filter((a) => casos.casosDelArea(a.slug).length);
+  areasConCasos.forEach((a, i) => {
+    const todos = casos.casosDelArea(a.slug);
+    const sinRevision = todos.filter((c) => !c.revisor || !c.reviewedAt);
+    if (sinRevision.length) avisos.push(`Casos ${a.slug}: sin revisión anotada, se omiten: ${sinRevision.map((c) => c.slug).join(', ')}`);
+    const lista = todos.filter((c) => c.revisor && c.reviewedAt);
+    if (!lista.length) return;
+    const preguntas = lista.reduce((s, c) => s + c.preguntas.length, 0);
+    specs.push({
+      tipo: 'casos', publico: 'universitarios', marca: 'casos', area: a, casos: lista,
+      coleccion: { ...CASOS.coleccion, publico: 'universitarios' },
+      volumen: { n: i + 1, de: areasConCasos.length },
+      slug: `${CASOS.prefijo}${a.slug}`, titulo: a.nombre,
+      subtitulo: `${lista.length} casos resueltos con ${preguntas} preguntas de selección múltiple, completar y relacionar, claves y solucionario razonado`,
+    });
+  });
   // Imágenes de las clases, para reutilizarlas (con su crédito) en el vademécum.
   for (const c of cursos) for (const u of c.unidades) for (const cl of u.clases) for (const m of (cl.datos.ilustraciones || [])) {
     if (m.tipo === 'revista' && m.credito) IMAGENES_DE_CLASE[path.basename(m.src, '.webp')] ??= m;
@@ -216,10 +234,15 @@ function cuentas(libro) {
     imagenes: new Set(libro.creditos.map((m) => m.src)).size,
     referencias: libro.referencias ?? caps.reduce((s, c) => s + (c.refs || 0), 0),
     ...(libro.monografias !== undefined ? { monografias: libro.monografias, tablas: libro.tablas } : {}),
+    ...(libro.preguntas !== undefined ? { preguntas: libro.preguntas } : {}),
   };
 }
 
 function descripcion(spec, n) {
+  if (spec.tipo === 'casos') {
+    const nombres = spec.casos.map((c) => c.enfermedad.charAt(0).toLowerCase() + c.enfermedad.slice(1));
+    return `Volumen ${spec.volumen.n} de Casos clínicos de farmacoterapia (${minuscula(spec.area.nombre)}): ${spec.casos.length} casos para estudiantes de Química Farmacéutica y químicos farmacéuticos (${nombres.slice(0, -1).join(', ')} y ${nombres.at(-1)}). Cada caso trae objetivos, presentación, datos del paciente, preguntas de selección múltiple, completar y relacionar, claves y referencias (${n.referencias} en total); al final, el solucionario con las ${n.preguntas} respuestas razonadas y citadas, y ${n.imagenes} imágenes de revistas científicas.`;
+  }
   if (spec.tipo === 'tiroides') {
     return `Guía de Feliz Sin Tiroides para pacientes y cuidadores: ${n.capitulos - 1} capítulos en lenguaje claro sobre hipotiroidismo, tiroiditis de Hashimoto, levotiroxina, hipertiroidismo, nódulos, cáncer de tiroides, vivir sin tiroides, salud metabólica y nutrición. Cada uno explica qué es, causas, síntomas, diagnóstico, tratamiento sin dosis, seguimiento, errores frecuentes y preguntas frecuentes, con ${n.imagenes} imágenes de revistas científicas explicadas y una lista para la próxima cita.`;
   }
@@ -242,13 +265,17 @@ function descripcion(spec, n) {
 
 function datosPortada(spec, n) {
   if (spec.publico === 'pacientes') return [[String(n.capitulos), 'secciones en lenguaje claro'], [String(n.imagenes), n.imagenes === 1 ? 'imagen de revista explicada' : 'imágenes de revistas explicadas'], ['0', 'dosis: eso lo decide tu equipo']];
+  if (spec.tipo === 'casos') return [[String(n.capitulos), 'casos'], [String(n.preguntas), 'preguntas con solución'], [String(n.imagenes), 'imágenes de revistas'], [String(n.referencias), 'referencias citadas']];
   if (spec.tipo === 'vademecum') return [[String(n.monografias), 'monografías'], [String(n.tablas), 'tablas'], [String(n.imagenes), 'imágenes de revistas'], [String(n.referencias), 'referencias citadas']];
   return [[String(n.capitulos), 'capítulos'], [String(n.figuras), 'figuras y tablas'], [String(n.imagenes), 'imágenes de revistas'], [String(n.referencias), 'referencias citadas']];
 }
 
 function portadaDe(spec, libro) {
-  if (spec.tipo === 'paciente' || spec.tipo === 'tiroides') return libro.creditos[0] || null;
-  if (spec.tipo === 'vademecum') return [...libro.creditos].sort((a, b) => b.ancho - a.ancho)[0] || null;
+  if (spec.tipo === 'paciente') return libro.creditos[0] || null;
+  if (spec.tipo === 'vademecum' || spec.tipo === 'casos' || spec.tipo === 'tiroides') {
+    const aptas = libro.creditos.filter((m) => !NO_PORTADA.has(path.basename(m.src, '.webp')));
+    return [...(aptas.length ? aptas : libro.creditos)].sort((a, b) => b.ancho - a.ancho)[0] || null;
+  }
   for (const u of spec.unidades) for (const c of u.clases) {
     const m = (c.datos.ilustraciones || []).find((x) => x.tipo === 'revista' && x.despuesDe === 0 && x.credito);
     if (m && m.ancho >= 900) return m;
@@ -259,21 +286,25 @@ function portadaDe(spec, libro) {
 async function armar(spec, ctx, hermanos) {
   const vademecum = spec.tipo === 'vademecum';
   const tiroides = spec.tipo === 'tiroides';
+  const casosClinicos = spec.tipo === 'casos';
   const paginasVad = vademecum ? spec.grupos.flatMap((g) => [g.grupo, ...g.monografias]) : [];
   const libro = spec.tipo === 'aula'
     ? libroDeAula({ publico: spec.publico, curso: spec.curso, unidades: spec.unidades, volumen: spec.volumen, coleccion: spec.coleccion, ctx })
     : vademecum ? libroDeVademecum({ grupos: spec.grupos, imagenes: imagenesDe(paginasVad, IMAGENES_DEL_VADEMECUM), ctx })
     : tiroides ? libroDeTiroides({ paginas: spec.paginas, imagenes: imagenesDe(spec.paginas, IMAGENES_DE_TIROIDES), ctx })
+    : casosClinicos ? libroDeCasos({ casos: spec.casos, imagenes: imagenesDe(spec.casos, IMAGENES_DE_CASOS), ctx })
     : libroDePaciente({ g: spec.g, imagenes: IMAGENES_DE_PACIENTES[spec.g.slug] || [], ctx });
   const n = cuentas(libro);
   const revision = spec.tipo === 'aula' ? spec.curso.revision
     : vademecum ? revisionDelVademecum(paginasVad)
-    : tiroides ? revisionDeTiroides(spec.paginas)
+    : tiroides ? revisionDePaginas(spec.paginas)
+    : casosClinicos ? revisionDePaginas(spec.casos)
     : (spec.g.revision ? { nombre: spec.g.revision.nombre, fecha: spec.g.revision.fecha } : null);
   // Lo que todavía no revisó Karla aunque el texto de origen sí lo esté.
   const piesSinRevisar = vademecum
     ? paginasVad.some((p) => IMAGENES_DEL_VADEMECUM[p.slug]?.length && !PIES_REVISADOS_VADEMECUM[p.slug])
     : tiroides ? spec.paginas.some((p) => IMAGENES_DE_TIROIDES[p.slug]?.length && !PIES_REVISADOS_TIROIDES[p.slug])
+    : casosClinicos ? spec.casos.some((c) => IMAGENES_DE_CASOS[c.slug]?.length && !PIES_REVISADOS_CASOS[c.slug])
     : spec.tipo === 'paciente' && (IMAGENES_DE_PACIENTES[spec.g.slug] || []).length && !PIES_REVISADOS[spec.g.slug];
   const pendiente = revision && piesSinRevisar ? 'los pies de las imágenes de revista, escritos para esta edición' : null;
   const curso = spec.curso;
@@ -281,10 +312,11 @@ async function armar(spec, ctx, hermanos) {
     ...libro,
     slug: spec.slug,
     publico: spec.publico,
-    publicoNombre: vademecum ? 'Para químicos farmacéuticos y estudiantes de Química Farmacéutica' : `Para ${PUBLICOS[spec.publico].nombre.charAt(0).toLowerCase()}${PUBLICOS[spec.publico].nombre.slice(1)}`,
-    edicion: vademecum ? 'Vademécum profesional' : PUBLICOS[spec.publico].edicion,
-    obra: vademecum ? 'vademecum' : null,
-    fuenteNombre: vademecum ? 'el Vademécum de Edvanta' : tiroides ? 'Feliz Sin Tiroides' : null,
+    publicoNombre: vademecum ? 'Para químicos farmacéuticos y estudiantes de Química Farmacéutica'
+      : casosClinicos ? 'Para estudiantes de Química Farmacéutica y químicos farmacéuticos' : `Para ${PUBLICOS[spec.publico].nombre.charAt(0).toLowerCase()}${PUBLICOS[spec.publico].nombre.slice(1)}`,
+    edicion: vademecum ? 'Vademécum profesional' : casosClinicos ? 'Casos clínicos' : PUBLICOS[spec.publico].edicion,
+    obra: vademecum ? 'vademecum' : casosClinicos ? 'casos' : null,
+    fuenteNombre: vademecum ? 'el Vademécum de Edvanta' : tiroides ? 'Feliz Sin Tiroides' : casosClinicos ? 'los casos clínicos de Edvanta' : null,
     marca: MARCAS[spec.marca],
     cubierta: { acento: MARCAS[spec.marca].luz },
     coleccion: spec.coleccion,
@@ -301,14 +333,18 @@ async function armar(spec, ctx, hermanos) {
     fecha: HOY,
     continuo: spec.publico === 'pacientes',
     hermanos,
-    origen: tiroides
+    origen: casosClinicos
+      ? `Casos clínicos de Edvanta (${SITIO}/casos-clinicos), con sus preguntas, explicaciones y referencias tal como se aprobaron. Los nombres y las historias de los pacientes son ficticios.`
+      : tiroides
       ? `Páginas de condición de Feliz Sin Tiroides en Edvanta (${SITIO}/enfermedades), en el orden y con los títulos del sitio. El texto se reproduce tal como se revisó; solo se quitaron las cifras de dosis entre paréntesis, porque una guía para pacientes no lleva dosis.`
       : vademecum
       ? `Panorama de grupo y monografías del Vademécum de Edvanta (${SITIO}/vademecum). Cada monografía cita sus fuentes (fichas técnicas, guías y estudios) con su enlace; el texto se reproduce tal como se revisó, sin cambios de contenido.`
       : spec.tipo === 'aula'
       ? `Contenido de las clases ${libro.capitulos[0].numero} a ${libro.capitulos.at(-1).numero} del ${curso.titulo}, en el Aula de Edvanta (${SITIO}/${curso.slug}). Cada capítulo cita sus fuentes en normas Vancouver; los artículos se verificaron en PubMed o por su DOI y las normas en el normograma oficial.`
       : `Contenido de la guía «${spec.g.nombre}: síntomas, tratamiento y medicamentos» de Edvanta Contigo (${SITIO}${spec.g.articulo}), verificada en MedlinePlus en español y en las fichas técnicas de cada medicamento.`,
-    cta: tiroides
+    cta: casosClinicos
+      ? { titulo: 'Resuelve los casos en línea', texto: 'Cada caso como examen interactivo, con nota de 0 a 5 y explicaciones citadas.', url: `${SITIO}/casos-clinicos` }
+      : tiroides
       ? { titulo: 'Sigue aprendiendo con Feliz Sin Tiroides', texto: 'Las páginas de cada condición, artículos, guías y la comunidad.', url: `${SITIO}/feliz-sin-tiroides` }
       : vademecum
       ? { titulo: 'Consulta el Vademécum Edvanta en línea', texto: 'Las monografías actualizadas y las fichas para pacientes de cada medicamento.', url: `${SITIO}/vademecum` }
@@ -358,7 +394,7 @@ function entradaDeCatalogo(spec, meta, n, impreso) {
     paginas: impreso?.paginas ?? null,
     imprenta: impreso?.imprenta ?? null,
     cursoRelacionado: spec.curso ? `/${spec.curso.slug}` : null,
-    consultaEnLinea: spec.tipo === 'vademecum' ? '/vademecum' : null,
+    consultaEnLinea: spec.tipo === 'vademecum' ? '/vademecum' : spec.tipo === 'casos' ? '/casos-clinicos' : null,
     guiaEnLinea: spec.g ? spec.g.articulo : null,
     revision: meta.revision ? { nombre: meta.revision.nombre, fecha: meta.revision.fecha } : null,
     estado: meta.revision && !meta.pendiente ? 'revisado' : 'pendiente-de-revision',
@@ -431,7 +467,7 @@ async function main() {
   if (bandera('plan')) {
     const porCol = new Map();
     for (const s of specs) porCol.set(s.coleccion.slug, [...(porCol.get(s.coleccion.slug) || []), s]);
-    for (const [col, ss] of porCol) console.log(`${col} (${ss[0].tipo === 'vademecum' ? 'Vademécum profesional' : PUBLICOS[ss[0].publico].edicion}, ${ss.length})\n${ss.map((s) => `  ${s.slug} · ${s.titulo}`).join('\n')}`);
+    for (const [col, ss] of porCol) console.log(`${col} (${{ vademecum: 'Vademécum profesional', casos: 'Casos clínicos' }[ss[0].tipo] || PUBLICOS[ss[0].publico].edicion}, ${ss.length})\n${ss.map((s) => `  ${s.slug} · ${s.titulo}`).join('\n')}`);
     console.log(`\n${specs.length} ebooks en ${porCol.size} colecciones.`);
     return;
   }

@@ -636,6 +636,23 @@ export const COLECCIONES_EBOOKS = [
       "vademecum-oncologia-terapia-dirigida-oral-y-hormonoterapia",
       "vademecum-oncologia-quimioterapia-y-soporte"
     ]
+  },
+  {
+    "slug": "casos-clinicos-de-farmacoterapia",
+    "nombre": "Casos clínicos de farmacoterapia",
+    "area": "Farmacoterapia",
+    "publico": "universitarios",
+    "edicion": "Casos clínicos",
+    "marca": "casos",
+    "ebooks": [
+      "casos-clinicos-cardiovascular",
+      "casos-clinicos-endocrino",
+      "casos-clinicos-respiratorio",
+      "casos-clinicos-infecciosas",
+      "casos-clinicos-neurologia",
+      "casos-clinicos-digestivo",
+      "casos-clinicos-renal-y-otros"
+    ]
   }
 ];
 
@@ -5743,6 +5760,286 @@ export const EBOOKS = [
     "revision": {
       "nombre": "Karla Hernández",
       "fecha": "2026-11-22"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "casos-clinicos-cardiovascular",
+    "slug": "casos-clinicos-cardiovascular",
+    "titulo": "Cardiovascular",
+    "subtitulo": "11 casos resueltos con 110 preguntas de selección múltiple, completar y relacionar, claves y solucionario razonado",
+    "publico": "universitarios",
+    "edicion": "Casos clínicos",
+    "marca": "casos",
+    "coleccion": "casos-clinicos-de-farmacoterapia",
+    "volumen": {
+      "n": 1,
+      "de": 7
+    },
+    "descripcion": "Volumen 1 de Casos clínicos de farmacoterapia (cardiovascular): 11 casos para estudiantes de Química Farmacéutica y químicos farmacéuticos (hipertensión arterial, insuficiencia cardiaca con fracción de eyección reducida, fibrilación auricular, dislipidemia, crisis hipertensiva, preeclampsia, síndrome coronario crónico (angina estable), anticoagulación con warfarina, síndrome coronario agudo, trombosis venosa profunda y embolia pulmonar). Cada caso trae objetivos, presentación, datos del paciente, preguntas de selección múltiple, completar y relacionar, claves y referencias (63 en total); al final, el solucionario con las 110 respuestas razonadas y citadas, y 5 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/casos-clinicos-cardiovascular.webp",
+    "capitulos": 11,
+    "figuras": 0,
+    "imagenes": 5,
+    "referencias": 63,
+    "preguntas": 110,
+    "paginas": 66,
+    "imprenta": {
+      "paginas": 68,
+      "blancas": 2,
+      "lomoMm": 3.9,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/casos-clinicos",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-18"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "casos-clinicos-endocrino",
+    "slug": "casos-clinicos-endocrino",
+    "titulo": "Endocrino y metabolismo",
+    "subtitulo": "11 casos resueltos con 110 preguntas de selección múltiple, completar y relacionar, claves y solucionario razonado",
+    "publico": "universitarios",
+    "edicion": "Casos clínicos",
+    "marca": "casos",
+    "coleccion": "casos-clinicos-de-farmacoterapia",
+    "volumen": {
+      "n": 2,
+      "de": 7
+    },
+    "descripcion": "Volumen 2 de Casos clínicos de farmacoterapia (endocrino y metabolismo): 11 casos para estudiantes de Química Farmacéutica y químicos farmacéuticos (diabetes mellitus tipo 2, diabetes mellitus tipo 1, cetoacidosis diabética, hipoglucemia inducida por fármacos, hipotiroidismo, hipertiroidismo (enfermedad de Graves), obesidad, osteoporosis posmenopáusica, insuficiencia suprarrenal, diabetes gestacional y síndrome metabólico). Cada caso trae objetivos, presentación, datos del paciente, preguntas de selección múltiple, completar y relacionar, claves y referencias (49 en total); al final, el solucionario con las 110 respuestas razonadas y citadas, y 5 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/casos-clinicos-endocrino.webp",
+    "capitulos": 11,
+    "figuras": 0,
+    "imagenes": 5,
+    "referencias": 49,
+    "preguntas": 110,
+    "paginas": 65,
+    "imprenta": {
+      "paginas": 68,
+      "blancas": 3,
+      "lomoMm": 3.9,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/casos-clinicos",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-18"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "casos-clinicos-respiratorio",
+    "slug": "casos-clinicos-respiratorio",
+    "titulo": "Respiratorio y alergias",
+    "subtitulo": "8 casos resueltos con 80 preguntas de selección múltiple, completar y relacionar, claves y solucionario razonado",
+    "publico": "universitarios",
+    "edicion": "Casos clínicos",
+    "marca": "casos",
+    "coleccion": "casos-clinicos-de-farmacoterapia",
+    "volumen": {
+      "n": 3,
+      "de": 7
+    },
+    "descripcion": "Volumen 3 de Casos clínicos de farmacoterapia (respiratorio y alergias): 8 casos para estudiantes de Química Farmacéutica y químicos farmacéuticos (asma, enfermedad pulmonar obstructiva crónica, neumonía adquirida en la comunidad, rinitis alérgica, tuberculosis pulmonar, sinusitis aguda, bronquiolitis y apnea obstructiva del sueño). Cada caso trae objetivos, presentación, datos del paciente, preguntas de selección múltiple, completar y relacionar, claves y referencias (35 en total); al final, el solucionario con las 80 respuestas razonadas y citadas, y 2 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/casos-clinicos-respiratorio.webp",
+    "capitulos": 8,
+    "figuras": 0,
+    "imagenes": 2,
+    "referencias": 35,
+    "preguntas": 80,
+    "paginas": 48,
+    "imprenta": {
+      "paginas": 52,
+      "blancas": 4,
+      "lomoMm": 3.1,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/casos-clinicos",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-18"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "casos-clinicos-infecciosas",
+    "slug": "casos-clinicos-infecciosas",
+    "titulo": "Infecciosas y antimicrobianos",
+    "subtitulo": "12 casos resueltos con 120 preguntas de selección múltiple, completar y relacionar, claves y solucionario razonado",
+    "publico": "universitarios",
+    "edicion": "Casos clínicos",
+    "marca": "casos",
+    "coleccion": "casos-clinicos-de-farmacoterapia",
+    "volumen": {
+      "n": 4,
+      "de": 7
+    },
+    "descripcion": "Volumen 4 de Casos clínicos de farmacoterapia (infecciosas y antimicrobianos): 12 casos para estudiantes de Química Farmacéutica y químicos farmacéuticos (cistitis aguda no complicada, pielonefritis aguda, faringoamigdalitis por estreptococo del grupo A, otitis media aguda, celulitis, vaginosis bacteriana, infección por Helicobacter pylori, herpes zóster, sepsis, meningitis bacteriana, hepatitis C y dengue). Cada caso trae objetivos, presentación, datos del paciente, preguntas de selección múltiple, completar y relacionar, claves y referencias (48 en total); al final, el solucionario con las 120 respuestas razonadas y citadas, y 2 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/casos-clinicos-infecciosas.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 2,
+    "referencias": 48,
+    "preguntas": 120,
+    "paginas": 66,
+    "imprenta": {
+      "paginas": 68,
+      "blancas": 2,
+      "lomoMm": 3.9,
+      "encuadernacion": "rústica"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/casos-clinicos",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-18"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "casos-clinicos-neurologia",
+    "slug": "casos-clinicos-neurologia",
+    "titulo": "Sistema nervioso y salud mental",
+    "subtitulo": "9 casos resueltos con 90 preguntas de selección múltiple, completar y relacionar, claves y solucionario razonado",
+    "publico": "universitarios",
+    "edicion": "Casos clínicos",
+    "marca": "casos",
+    "coleccion": "casos-clinicos-de-farmacoterapia",
+    "volumen": {
+      "n": 5,
+      "de": 7
+    },
+    "descripcion": "Volumen 5 de Casos clínicos de farmacoterapia (sistema nervioso y salud mental): 9 casos para estudiantes de Química Farmacéutica y químicos farmacéuticos (trastorno depresivo mayor, trastorno de ansiedad generalizada, epilepsia, migraña, enfermedad de Parkinson, insomnio crónico, neuropatía diabética dolorosa, esquizofrenia y aCV isquémico). Cada caso trae objetivos, presentación, datos del paciente, preguntas de selección múltiple, completar y relacionar, claves y referencias (42 en total); al final, el solucionario con las 90 respuestas razonadas y citadas, y 1 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/casos-clinicos-neurologia.webp",
+    "capitulos": 9,
+    "figuras": 0,
+    "imagenes": 1,
+    "referencias": 42,
+    "preguntas": 90,
+    "paginas": 51,
+    "imprenta": {
+      "paginas": 56,
+      "blancas": 5,
+      "lomoMm": 3.3,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/casos-clinicos",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-18"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "casos-clinicos-digestivo",
+    "slug": "casos-clinicos-digestivo",
+    "titulo": "Digestivo",
+    "subtitulo": "7 casos resueltos con 70 preguntas de selección múltiple, completar y relacionar, claves y solucionario razonado",
+    "publico": "universitarios",
+    "edicion": "Casos clínicos",
+    "marca": "casos",
+    "coleccion": "casos-clinicos-de-farmacoterapia",
+    "volumen": {
+      "n": 6,
+      "de": 7
+    },
+    "descripcion": "Volumen 6 de Casos clínicos de farmacoterapia (digestivo): 7 casos para estudiantes de Química Farmacéutica y químicos farmacéuticos (enfermedad por reflujo gastroesofágico, diarrea aguda infecciosa, síndrome de intestino irritable, estreñimiento crónico, náuseas y vómito agudos, pancreatitis aguda y cirrosis). Cada caso trae objetivos, presentación, datos del paciente, preguntas de selección múltiple, completar y relacionar, claves y referencias (28 en total); al final, el solucionario con las 70 respuestas razonadas y citadas, y 3 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/casos-clinicos-digestivo.webp",
+    "capitulos": 7,
+    "figuras": 0,
+    "imagenes": 3,
+    "referencias": 28,
+    "preguntas": 70,
+    "paginas": 42,
+    "imprenta": {
+      "paginas": 44,
+      "blancas": 2,
+      "lomoMm": 2.7,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/casos-clinicos",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-18"
+    },
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-25"
+  },
+  {
+    "id": "casos-clinicos-renal-y-otros",
+    "slug": "casos-clinicos-renal-y-otros",
+    "titulo": "Renal, reumatología y urgencias",
+    "subtitulo": "8 casos resueltos con 80 preguntas de selección múltiple, completar y relacionar, claves y solucionario razonado",
+    "publico": "universitarios",
+    "edicion": "Casos clínicos",
+    "marca": "casos",
+    "coleccion": "casos-clinicos-de-farmacoterapia",
+    "volumen": {
+      "n": 7,
+      "de": 7
+    },
+    "descripcion": "Volumen 7 de Casos clínicos de farmacoterapia (renal, reumatología y urgencias): 8 casos para estudiantes de Química Farmacéutica y químicos farmacéuticos (enfermedad renal crónica, gota, artritis reumatoide, anemia por deficiencia de hierro, intoxicación por paracetamol (acetaminofén), anafilaxia, artrosis de rodilla y cálculos renales). Cada caso trae objetivos, presentación, datos del paciente, preguntas de selección múltiple, completar y relacionar, claves y referencias (32 en total); al final, el solucionario con las 80 respuestas razonadas y citadas, y 2 imágenes de revistas científicas.",
+    "portada": "/img/ebooks/casos-clinicos-renal-y-otros.webp",
+    "capitulos": 8,
+    "figuras": 0,
+    "imagenes": 2,
+    "referencias": 32,
+    "preguntas": 80,
+    "paginas": 48,
+    "imprenta": {
+      "paginas": 52,
+      "blancas": 4,
+      "lomoMm": 3.1,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": "/casos-clinicos",
+    "guiaEnLinea": null,
+    "revision": {
+      "nombre": "Karla Hernández",
+      "fecha": "2026-11-18"
     },
     "estado": "pendiente-de-revision",
     "pendienteDeRevision": "los pies de las imágenes de revista, escritos para esta edición",

@@ -62,6 +62,8 @@ export const MARCAS = {
   vademecum: { nombre: 'Edvanta', sello: 'Vademécum Edvanta', color: '#1f6b4f', hondo: '#10382a', acento: '#b8912a', suave: '#e6f1eb', luz: '#e2c56d', duo: '#9fc7b0' },
   // Feliz Sin Tiroides: azul marino y turquesa de la marca (tailwind: fst.navy, fst.teal).
   fst: { nombre: 'Feliz Sin Tiroides', sello: 'Feliz Sin Tiroides · Pacientes', color: '#1b8a7e', hondo: '#0a2540', acento: '#9274c9', suave: '#e6f5f3', luz: '#7fd8cc', duo: '#8fd3c9' },
+  // Casos clínicos: vino tinto y dorado.
+  casos: { nombre: 'Edvanta', sello: 'Edvanta · Casos clínicos', color: '#8a2f4c', hondo: '#3f1424', acento: '#c99a3e', suave: '#f7ebef', luz: '#efc983', duo: '#d9a3b4' },
   repaso: { nombre: 'Edvanta', sello: 'Edvanta · Estudiantes', color: '#a2421f', hondo: '#5e2412', acento: '#e0892f', suave: '#fbeee6', luz: '#f6c47a' },
 };
 
@@ -168,5 +170,15 @@ export const TIROIDES = {
   slug: 'guia-de-la-tiroides-para-pacientes',
   titulo: 'Guía de la tiroides',
   subtitulo: 'Hipotiroidismo, Hashimoto, levotiroxina, hipertiroidismo, nódulos, cáncer de tiroides, vida sin tiroides, metabolismo y nutrición',
+};
+
+/**
+ * Casos clínicos de farmacoterapia (src/data/casosClinicos/): un volumen
+ * por área, con los casos que Karla aprobó. El slug de cada volumen sale
+ * del slug del área y no cambia.
+ */
+export const CASOS = {
+  coleccion: { slug: 'casos-clinicos-de-farmacoterapia', nombre: 'Casos clínicos de farmacoterapia', area: 'Farmacoterapia' },
+  prefijo: 'casos-clinicos-',
 };
 

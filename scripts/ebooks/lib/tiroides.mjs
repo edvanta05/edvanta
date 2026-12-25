@@ -35,7 +35,7 @@ export async function cargarTiroides(raiz) {
 }
 
 /** Revisión del libro: la de las páginas, si es una sola persona. */
-export function revisionDeTiroides(paginas) {
+export function revisionDePaginas(paginas) {
   const revs = paginas.map((p) => ({ nombre: p.revisor.split(',')[0].trim(), profesion: p.revisor.split(',').slice(1).join(',').trim() || null, fecha: p.reviewedAt }));
   if (!revs.length || new Set(revs.map((r) => r.nombre)).size !== 1) return null;
   return revs.reduce((a, b) => (a.fecha >= b.fecha ? a : b));

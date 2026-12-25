@@ -265,3 +265,56 @@ export const IMAGENES_DE_TIROIDES = {
 
 /** Pies de la guía de la tiroides revisados por Karla: { slug: 'AAAA-MM-DD' }. */
 export const PIES_REVISADOS_TIROIDES = {};
+
+/**
+ * Casos clínicos: imágenes de las clases tras las claves de cada caso. El
+ * pie es el mismo del vademécum (escrito para químicos farmacéuticos)
+ * cuando la imagen ya está allí; si no, se escribe aquí.
+ * Clave: slug del caso (src/data/casosClinicos/casos/).
+ */
+const PIE_PROFESIONAL = Object.fromEntries(Object.values(IMAGENES_DEL_VADEMECUM).flat().filter((e) => e.clase).map((e) => [e.clase, e.pie]));
+const caso = (clase, pie) => {
+  const texto = pie || PIE_PROFESIONAL[clase];
+  if (!texto) throw new Error(`Imagen de caso sin pie: ${clase}`);
+  return { clase, seccion: 'claves', pie: texto };
+};
+
+export const IMAGENES_DE_CASOS = {
+  'hipertension-arterial': [caso('renina-en-la-arteriola-del-rinon')],
+  'crisis-hipertensiva': [caso('fondo-de-ojo-retinopatia-hipertensiva')],
+  'fibrilacion-auricular': [caso('trombo-en-orejuela-izquierda')],
+  dislipidemia: [caso('arteria-coronaria-con-placa')],
+  'insuficiencia-cardiaca': [caso('ginecomastia-por-espironolactona')],
+  'diabetes-tipo-2': [caso('sglt2-en-tubulo-proximal')],
+  'diabetes-tipo-1': [caso('islote-sano-con-tres-hormonas')],
+  hipotiroidismo: [caso('tiroides-invadida-por-linfocitos')],
+  hipertiroidismo: [caso('gammagrafia-de-tiroides-en-graves', 'Gammagrafía tiroidea en la enfermedad de Graves: la glándula entera capta el trazador con fuerza y de forma homogénea, sin huecos. Toda la tiroides trabaja de más, no un nódulo aislado; por eso la gammagrafía ayuda a diferenciar el Graves de las causas nodulares, como el adenoma tóxico o el bocio multinodular tóxico.')],
+  obesidad: [caso('adipocitos-segun-peso-y-glucemia')],
+  asma: [caso('cara-redonda-por-corticoide-oral-en-asma')],
+  'neumonia-adquirida-en-la-comunidad': [caso('neumococo-en-microscopio-electronico')],
+  'helicobacter-pylori': [caso('helicobacter-tres-antibioticos-en-placa')],
+  'herpes-zoster': [caso('herpes-zoster-en-una-pierna')],
+  parkinson: [caso('parkinsonismo-por-farmacos-talamo')],
+  'reflujo-gastroesofagico': [caso('bomba-de-protones-tenida-en-celulas-parietales')],
+  estrenimiento: [caso('melanosis-del-colon-por-laxantes', 'Melanosis del colon en un hombre de 31 años que usó bisacodilo y lactulosa durante más de cinco años: el pigmento café está guardado dentro de las células que limpian la mucosa. Alarma en el informe de la colonoscopia, pero es benigna.')],
+  'diarrea-aguda': [caso('electrocardiograma-por-sobredosis-de-loperamida')],
+  gota: [caso('tofos-de-gota-en-las-manos')],
+  'enfermedad-renal-cronica': [caso('nodulos-de-diabetes-en-glomerulo')],
+};
+
+/** Pies de los casos revisados por Karla: { slug del caso: 'AAAA-MM-DD' }. */
+export const PIES_REVISADOS_CASOS = {};
+
+
+/**
+ * Imágenes que van dentro del libro con su pie, pero no en la cubierta:
+ * fotos clínicas del cuerpo de un paciente (ahí se verían sin
+ * explicación) y diagramas o gráficos con rótulos.
+ */
+export const NO_PORTADA = new Set([
+  'ginecomastia-por-espironolactona', 'cara-redonda-por-corticoide-oral-en-asma', 'encia-crecida-por-amlodipino',
+  'lengua-y-labios-con-angioedema-por-ieca', 'ampollas-tensas-con-linagliptina', 'tofos-de-gota-en-las-manos',
+  'herpes-zoster-en-una-pierna', 'capecitabina-sindrome-mano-pie',
+  // Diagramas y gráficos con rótulos: en la cubierta son texto ilegible.
+  'cadenas-de-glp1-gip-y-tirzepatida', 'contenido-gastrico-retenido-en-endoscopia',
+]);

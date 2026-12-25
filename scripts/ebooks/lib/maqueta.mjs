@@ -43,6 +43,12 @@ const COMO_USAR = {
     ['Lectura citada', 'Ficha técnica, guías y estudios citados con su número; la lista está al final de cada monografía, con enlace.'],
     ['Índice de medicamentos', 'Al final, todos los principios activos y marcas en orden alfabético, con la página de su monografía.'],
   ],
+  casos: [
+    ['Presentación y datos', 'Cada caso abre con la historia del paciente y una tabla con sus datos: lo que tendrías en la mano en la farmacia o el servicio.'],
+    ['Preguntas', 'Selección múltiple, completar y relacionar, como en un parcial. Resuélvelas antes de pasar la página.'],
+    ['Claves del caso', 'Lo que hay que llevarse, con su referencia, al final de cada caso.'],
+    ['Solucionario', 'Al final del libro, la respuesta de cada pregunta con la explicación razonada y la cita que la respalda.'],
+  ],
   pacientes: [
     ['Lenguaje claro', 'Explicaciones sin tecnicismos. Cuando aparece una palabra médica, se explica.'],
     ['Señales de alarma', 'Un recuadro dice cuándo consultar pronto o ir a urgencias.'],
@@ -163,7 +169,7 @@ function paginas(libro, modo) {
   for (const p of libro.partes) {
     if (libro.publico === 'estudiantes' && p.unidad) r.push(cabezas(`uni-${p.unidad.numero}`, corto, `Unidad ${p.unidad.numero} · ${recorte(llano(p.unidad.titulo), 56)}`));
   }
-  if (libro.obra === 'vademecum') {
+  if (libro.obra) {
     for (const c of libro.capitulos) r.push(cabezas(`cap-${c.numero}`, corto, recorte(llano(c.titulo), 60)));
   } else if (libro.publico === 'profesionales' || libro.publico === 'universitarios') {
     for (const c of libro.capitulos) r.push(cabezas(`cap-${c.numero}`, corto, `${c.numero} · ${recorte(llano(c.titulo), 60)}`));
@@ -210,7 +216,7 @@ export function htmlDelLibro(libro, { img, portada, qr, modo = 'digital' }) {
     if (p.unidad && libro.partes.length > 1) { div = divisor(p.unidad, libro); rectos.push(`unidad-${p.unidad.numero}`); }
     const caps = p.capitulos.map((c) => {
       // En el vademécum las monografías empiezan página, pero no siempre impar: serían decenas de blancas.
-      if (libro.obra !== 'vademecum' && (libro.publico === 'profesionales' || libro.publico === 'universitarios')) rectos.push(`cap-${c.numero}`);
+      if (!libro.obra && (libro.publico === 'profesionales' || libro.publico === 'universitarios')) rectos.push(`cap-${c.numero}`);
       const clases = ['capitulo', libro.continuo ? 'continuo' : '', c.nuevaPagina ? 'nueva-pagina' : ''].filter(Boolean).join(' ');
       const estilo = libro.publico === 'pacientes' ? ' style="page: cuerpo"' : '';
       return `<article class="${clases}" id="cap-${c.numero}"${estilo}>${c.html}</article>`;

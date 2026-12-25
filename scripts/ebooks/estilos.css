@@ -452,3 +452,34 @@ h2.sub + p, h2.sec + p, .bloque-t + p { text-indent: 0; }
 /* Guía de la tiroides: bajada bajo el título del capítulo. */
 .pac-tit { flex: 1; min-width: 0; }
 .pac-bajada { font: italic 400 9.6pt/1.4 var(--serif); color: var(--gris); margin: 1.4mm 0 0; text-align: left; text-indent: 0 !important; }
+
+/* ── Casos clínicos ─────────────────────────────────────── */
+.cc .cap-logros { margin: 0 0 4mm; }
+.cc-presentacion { background: var(--papel-tinta); padding: 3.2mm 4.2mm 2.6mm; margin: 0 0 3.6mm; break-inside: avoid; }
+.cc-presentacion p { font-size: 9.6pt; line-height: 13.8pt; text-indent: 0; }
+.cc-datos { margin-bottom: 4mm; }
+.cc-indica { font: italic 400 8.4pt var(--serif); color: var(--gris); text-indent: 0 !important; }
+.cc-preguntas { list-style: none; padding: 0; margin: 2mm 0 0; }
+.cc-p { display: grid; grid-template-columns: 7.4mm 1fr; margin: 0 0 3.4mm; break-inside: avoid; }
+.cc-p::marker { content: none; }
+.cc-n { width: 5.4mm; height: 5.4mm; border-radius: 50%; border: .9pt solid var(--m); color: var(--m); font: 700 7pt/5mm var(--sans); text-align: center; margin-top: .4mm; }
+.cc-p .pregunta { margin: 0 0 1mm !important; }
+.cc-p .opciones { margin: 0; }
+.cc-blanco { display: inline-block; width: 26mm; border-bottom: .7pt solid var(--tinta); margin: 0 1mm; vertical-align: -1mm; }
+.cc-pista { font: italic 400 8.2pt/11.4pt var(--serif); color: var(--gris); margin: .6mm 0 0; text-indent: 0 !important; }
+.cc-rel { display: grid; grid-template-columns: 1fr 1fr; gap: 0 6mm; margin-top: 1mm; }
+.cc-rel ol { list-style: none; padding: 0; margin: 0; }
+.cc-rel li { display: flex; gap: 2mm; font-size: 8.8pt; line-height: 12.2pt; padding: 1.1mm 0; border-bottom: .3pt solid var(--filete-suave); margin: 0; text-align: left; }
+.cc-rel li::marker { content: none; }
+.cc-rel li > span { flex: none; width: 4mm; font: 700 7.6pt/12.2pt var(--sans); color: var(--m); }
+.cc-sol { margin: 5mm 0 0; }
+.cc-sol-t { display: flex; align-items: baseline; gap: 3mm; font: 700 9.4pt/1.3 var(--sans); color: var(--m-hondo); border-bottom: .8pt solid var(--m-hondo); padding-bottom: 1.4mm; margin: 0 0 2mm; break-after: avoid; }
+.cc-sol-t > b { flex: 1; min-width: 0; font-weight: inherit; }
+.cc-sol-n { flex: none; font: 700 6.6pt var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--m); }
+.cc-sol-pag { flex: none; font: 600 7.4pt var(--sans); color: var(--gris); }
+.cc-sol-pag .toc-p { width: auto; font: inherit; color: inherit; }
+.cc-respuestas { list-style: none; padding: 0; margin: 0; }
+.cc-respuestas > li { display: grid; grid-template-columns: 7.4mm 1fr; margin: 0 0 2mm; font: 400 8pt/11.4pt var(--sans); text-align: left; break-inside: avoid; }
+.cc-respuestas > li::marker { content: none; }
+.cc-respuestas strong { color: var(--verde); font-weight: 700; }
+.cc-exp { color: #262626; }

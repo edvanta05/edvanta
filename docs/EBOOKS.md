@@ -27,6 +27,7 @@ Necesita Playwright con Chromium (`npm i -D playwright` y
 | Estudiantes de Química Farmacéutica (universidad) | Guía de estudio universitaria | Las mismas clases | Un volumen por unidad del curso |
 | Estudiantes técnicos y tecnólogos en servicios farmacéuticos | Cuaderno de repaso | Las mismas clases, resumidas | Un cuaderno por curso |
 | Pacientes con enfermedad tiroidea | Guía para pacientes y cuidadores (Feliz Sin Tiroides) | Páginas de condición de `src/data/enfermedades.js`, con la revisión de Karla | Un libro, la Guía de la tiroides (`TIROIDES` en `plan.mjs`) |
+| Estudiantes de Química Farmacéutica y químicos farmacéuticos | Casos clínicos | Los casos clínicos del sitio (`src/data/casosClinicos/`), aprobados por Karla | Un volumen por área (7, `CASOS` en `plan.mjs`) |
 | Químicos farmacéuticos y estudiantes de Química Farmacéutica | Vademécum profesional | El vademécum del sitio (`src/data/vademecum/`), con la revisión de Karla | Un volumen por grupo terapéutico (14 volúmenes, `VADEMECUM` en `plan.mjs`) |
 
 Los cursos de marketing (12 clases) salen en un solo volumen. Las
@@ -55,6 +56,13 @@ Qué trae cada edición:
   volúmenes con dos grupos se dividen en partes. El texto es el de la página
   del sitio, sin cambios: solo se omiten en los datos clave la clase y el
   código ATC, que ya están en la ficha.
+- **Casos clínicos**: cada caso en página nueva, con objetivos,
+  presentación, tabla de datos del paciente, diez preguntas (selección
+  múltiple, completar con espacio y pista, relacionar en dos columnas),
+  claves del caso, una imagen de revista cuando la hay y referencias. Las
+  respuestas razonadas y citadas van al final, en el solucionario, con la
+  página de cada caso. En «relacionar», la columna derecha va en orden
+  alfabético y el solucionario da los pares (1-c, 2-a…).
 - **Guía de la tiroides** (Feliz Sin Tiroides): un capítulo por página de
   condición (hipotiroidismo, Hashimoto, levotiroxina, hipertiroidismo,
   nódulos, cáncer de tiroides, vivir sin tiroides, salud metabólica y
@@ -142,7 +150,11 @@ se puede concluir.
   texto revisado de la monografía; las imágenes que el texto revisado no
   respalda no se usan.
 - La Guía de la tiroides usa imágenes de las clases con pies en lenguaje
-  claro (`IMAGENES_DE_TIROIDES`, en el mismo archivo).
+  claro (`IMAGENES_DE_TIROIDES`, en el mismo archivo), y los casos clínicos,
+  el pie profesional del vademécum de la misma imagen (`IMAGENES_DE_CASOS`).
+- La cubierta usa la imagen más ancha del libro, salvo las de `NO_PORTADA`:
+  fotos clínicas del cuerpo de un paciente y diagramas o gráficos con
+  rótulos, que solo van dentro, con su pie.
 - Las guías para pacientes usan imágenes propias:
 
   ```bash
@@ -194,6 +206,9 @@ La portada y la página legal dicen la verdad sobre la revisión:
   noviembre de 2026 (`src/data/revisionClinica.js`), pero los pies de imagen
   se escribieron para los ebooks. Hasta que Karla los revise, la guía sale
   como edición preliminar y la página legal lo dice.
+- **Casos clínicos**: los 66 casos tienen la aprobación escrita de Karla del
+  18 de noviembre de 2026 (`src/data/casosClinicos/revision.js`); los pies
+  de imagen esperan en `PIES_REVISADOS_CASOS`.
 - **Guía de la tiroides**: las nueve páginas tienen la revisión de Karla del
   9 de noviembre de 2026 (`REVISION_ENFERMEDADES`); los pies de imagen están
   pendientes en `PIES_REVISADOS_TIROIDES`.
@@ -253,6 +268,8 @@ En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
   contenido.
 - `scripts/ebooks/lib/ediciones.mjs`: un capítulo por edición y los anexos.
 - `scripts/ebooks/lib/tiroides.mjs`: la Guía de la tiroides.
+- `scripts/ebooks/lib/casos.mjs`: los volúmenes de casos clínicos y su
+  solucionario.
 - `scripts/ebooks/lib/vademecum.mjs`: carga el vademécum y arma sus
   volúmenes (bloques del sitio convertidos a libro e índice de medicamentos).
 - `scripts/ebooks/lib/figuras.mjs`: tablas, flujos, líneas de tiempo,
