@@ -41,8 +41,6 @@ export default function ContigoProfesionales() {
         <Pg>
           <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo', to: '/contigo' }, { label: 'Profesionales' }]} />
           <HeroTexto
-            icono={Stethoscope}
-            antetitulo="Red de profesionales"
             titulo={<>Acompañamiento con profesionales <em>verificados</em></>}
             lead={RED_PROFESIONAL.lead}
           >

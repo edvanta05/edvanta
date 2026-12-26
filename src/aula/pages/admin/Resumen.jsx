@@ -1,9 +1,10 @@
 /** Inicio del panel: cómo va el mes, qué hay que atender y a dónde ir. */
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  AlarmClock, ArrowRight, BookOpen, Building2, GraduationCap, Handshake, Inbox, MailPlus, Plus, Receipt, ShoppingBag, TrendingUp, UserCheck, Wallet,
+  AlarmClock, ArrowRight, BookOpen, Building2, Copy, GraduationCap, Handshake, Inbox, KeyRound, MailPlus, Plus, Receipt, ShoppingBag, TrendingUp, UserCheck, Wallet,
 } from 'lucide-react';
-import { get } from '../../api';
+import { get, post } from '../../api';
 import { cambio, cop, copCorto, entero, mesLargo } from '../../formato';
 import { useAsync } from '../../hooks';
 import { useAulaSession } from '../../session';
@@ -69,6 +70,8 @@ export default function Resumen() {
         </Card>
       </div>
 
+      <CodigoDeEbooks />
+
       {aula.error && <ErrorState error={aula.error} onRetry={aula.reload} />}
       {s && (
         <section aria-label="El aula">
@@ -82,6 +85,46 @@ export default function Resumen() {
         </section>
       )}
     </div>
+  );
+}
+
+/**
+ * Código de 6 horas para subir los PDF de los ebooks a la tienda
+ * (api/routes/aula/admin-ebooks.js). Solo abre la subida de ebooks y queda
+ * en la bitácora.
+ */
+function CodigoDeEbooks() {
+  const [estado, setEstado] = useState({ cargando: false, codigo: null, vence: null, error: null, copiado: false });
+  const pedir = async () => {
+    setEstado({ cargando: true, codigo: null, vence: null, error: null, copiado: false });
+    try {
+      const r = await post('/admin/ebooks/codigo-de-subida');
+      setEstado({ cargando: false, codigo: r.codigo, vence: r.vence, error: null, copiado: false });
+    } catch (e) {
+      setEstado({ cargando: false, codigo: null, vence: null, error: e, copiado: false });
+    }
+  };
+  const copiar = async () => {
+    try { await navigator.clipboard.writeText(estado.codigo); setEstado((x) => ({ ...x, copiado: true })); } catch { /* se copia a mano */ }
+  };
+  const hora = estado.vence ? new Date(estado.vence).toLocaleString('es-CO', { hour: 'numeric', minute: '2-digit', day: 'numeric', month: 'short' }) : '';
+  return (
+    <Card title="Subir ebooks a la tienda" description="Un código de 6 horas que solo sirve para subir los PDF de los ebooks. Queda en la bitácora."
+      actions={<Button size="sm" icon={KeyRound} onClick={pedir} loading={estado.cargando} loadingLabel="Generando">Generar código</Button>}>
+      {estado.error && <ErrorState error={estado.error} onRetry={pedir} />}
+      {estado.codigo ? (
+        <div className="space-y-3">
+          <div className="flex flex-wrap items-center gap-2">
+            <input readOnly value={estado.codigo} aria-label="Código para subir ebooks" onFocus={(ev) => ev.target.select()}
+              className="min-w-0 flex-1 rounded-[var(--aula-radius-sm)] border border-[var(--aula-border)] bg-[var(--aula-surface-muted)] px-3 py-2 font-mono text-sm" />
+            <Button size="sm" variant="secondary" icon={Copy} onClick={copiar}>{estado.copiado ? 'Copiado' : 'Copiar'}</Button>
+          </div>
+          <p className="text-sm text-[var(--aula-muted)]">Vence el {hora}. Pégalo solo en el formulario seguro que te abre Claude; no lo envíes por chat ni por correo.</p>
+        </div>
+      ) : !estado.error && (
+        <p className="text-sm text-[var(--aula-muted)]">Úsalo cuando haya PDF nuevos para la tienda de ebooks. No da acceso a pedidos, personas ni pagos.</p>
+      )}
+    </Card>
   );
 }
 

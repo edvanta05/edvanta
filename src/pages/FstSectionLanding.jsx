@@ -54,15 +54,14 @@ function PageShell({ children }) {
   );
 }
 
-function PageHero({ eyebrow, title, description, image, imageAlt, actions }) {
+function PageHero({ title, description, image, imageAlt, actions }) {
   return (
     <>
       <section className="overflow-hidden bg-[#f8f5fb]">
         <div className="mx-auto grid min-h-[520px] max-w-7xl lg:grid-cols-[1.02fr_.98fr]">
           <div className="flex items-center px-5 py-16 sm:px-8 lg:px-12">
             <div className="max-w-2xl">
-              <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#0b8176]">{eyebrow}</p>
-              <h1 className="mt-4 text-4xl font-semibold leading-tight text-[#102c52] sm:text-5xl">{title}</h1>
+              <h1 className="text-4xl font-semibold leading-tight text-[#102c52] sm:text-5xl">{title}</h1>
               <p className="mt-5 text-lg leading-8 text-[#526279]">{description}</p>
               {actions && <div className="mt-8 flex flex-wrap gap-3">{actions}</div>}
             </div>
@@ -100,11 +99,10 @@ function GuidesPage() {
   return (
     <PageShell>
       <Seo section="guias" title="Ebooks y guías para cuidar tu tiroides" description="Guías educativas sobre hipotiroidismo, hipertiroidismo, levotiroxina, alimentación, síntomas, yodoterapia y vida sin tiroides." />
-      <PageHero eyebrow="Biblioteca Feliz Sin Tiroides" title="Accede a más de 1.200 ebooks para cuidar tu tiroides" description="Encuentra contenidos sobre hipotiroidismo, Hashimoto, Graves, cáncer de tiroides, yodoterapia, alimentación, medicamentos, síntomas y vida sin tiroides. La biblioteca crece continuamente." image="/img/COLECCION DE LA TIROIDES (10).png" imageAlt="Colección de guías educativas de Feliz Sin Tiroides" actions={<a href="#catalogo-guias" className="inline-flex min-h-12 items-center rounded-md bg-[#0b8176] px-5 text-sm font-bold text-white">Explorar la biblioteca</a>} />
+      <PageHero title="Accede a más de 1.200 ebooks para cuidar tu tiroides" description="Encuentra contenidos sobre hipotiroidismo, Hashimoto, Graves, cáncer de tiroides, yodoterapia, alimentación, medicamentos, síntomas y vida sin tiroides. La biblioteca crece continuamente." image="/img/COLECCION DE LA TIROIDES (10).png" imageAlt="Colección de guías educativas de Feliz Sin Tiroides" actions={<a href="#catalogo-guias" className="inline-flex min-h-12 items-center rounded-md bg-[#0b8176] px-5 text-sm font-bold text-white">Explorar la biblioteca</a>} />
       <section id="catalogo-guias" className="scroll-mt-8 py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#76539a]">Elige según tu momento</p>
-          <h2 className="mt-2 text-3xl font-semibold">Ebooks disponibles</h2>
+          <h2 className="text-3xl font-semibold">Ebooks disponibles</h2>
           <div className="mt-6 flex gap-2 overflow-x-auto pb-2" aria-label="Filtrar guías">
             {bookGroups.map(item => <button key={item.id} type="button" onClick={() => setGroup(item.id)} className={`min-h-10 shrink-0 rounded-md border px-4 text-sm font-semibold ${group === item.id ? 'border-[#563a78] bg-[#563a78] text-white' : 'border-[#d7dfe3] bg-white text-[#405268] hover:border-[#0b8176]'}`}>{item.label}</button>)}
           </div>
@@ -138,10 +136,10 @@ function PharmaceuticalPage() {
   return (
     <PageShell>
       <Seo section="atencion-farmaceutica" title="Atención farmacéutica personalizada para pacientes tiroideos" description="Organiza medicamentos, suplementos, horarios, interacciones, síntomas y controles con acompañamiento farmacéutico educativo." image="/img/herramienta-farmaceutica.jpg" />
-      <PageHero eyebrow="Acompañamiento profesional 100 % virtual" title="Recibe atención farmacéutica personalizada" description="Una conversación individual para organizar medicamentos, suplementos, alimentación, controles y dudas de tu tratamiento con mayor claridad." image="/img/herramienta-farmaceutica.jpg" imageAlt="Química farmacéutica orientando a una paciente" actions={<CTA />} />
+      <PageHero title="Recibe atención farmacéutica personalizada" description="Una conversación individual para organizar medicamentos, suplementos, alimentación, controles y dudas de tu tratamiento con mayor claridad." image="/img/herramienta-farmaceutica.jpg" imageAlt="Química farmacéutica orientando a una paciente" actions={<CTA />} />
       <section className="py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl"><p className="text-xs font-bold uppercase tracking-[0.16em] text-[#0b8176]">Lo que trabajaremos</p><h2 className="mt-2 text-3xl font-semibold">De la información dispersa a un plan claro</h2><p className="mt-4 text-lg leading-8 text-[#526279]">La sesión se enfoca en comprender cómo usas tu tratamiento y ayudarte a preparar decisiones y preguntas más seguras junto a tu médico.</p></div>
+          <div className="max-w-3xl"><h2 className="text-3xl font-semibold">De la información dispersa a un plan claro</h2><p className="mt-4 text-lg leading-8 text-[#526279]">La sesión se enfoca en comprender cómo usas tu tratamiento y ayudarte a preparar decisiones y preguntas más seguras junto a tu médico.</p></div>
           <div className="mt-10 grid gap-x-10 gap-y-8 md:grid-cols-2">
             {careSteps.map(([title, text], index) => <article key={title} className="flex gap-4 border-t border-[#dfe6e5] pt-5"><span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-[#dff3ee] text-sm font-bold text-[#087168]">{index + 1}</span><div><h3 className="text-lg font-bold">{title}</h3><p className="mt-2 leading-7 text-[#5d6b7d]">{text}</p></div></article>)}
           </div>
@@ -149,7 +147,7 @@ function PharmaceuticalPage() {
       </section>
       <section className="bg-[#f7f2fa] py-16">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
-          <div><p className="text-xs font-bold uppercase tracking-[0.16em] text-[#76539a]">Especial atención a tu levotiroxina</p><h2 className="mt-2 text-3xl font-semibold">No tienes que seguir preguntándote si la estás tomando bien</h2><p className="mt-4 leading-7 text-[#5d6b7d]">Revisamos la rutina indicada por tu prescriptor y organizamos los factores que pueden afectar su administración.</p></div>
+          <div><h2 className="text-3xl font-semibold">No tienes que seguir preguntándote si la estás tomando bien</h2><p className="mt-4 leading-7 text-[#5d6b7d]">Revisamos la rutina indicada por tu prescriptor y organizamos los factores que pueden afectar su administración.</p></div>
           <ul className="grid gap-3 sm:grid-cols-2">
             {['Hora de la toma', 'Tiempo antes de comer', 'Otros medicamentos', 'Suplementos utilizados', 'Alimentos o bebidas cercanos', 'Dificultades para cumplir el horario'].map(item => <li key={item} className="flex items-start gap-3 rounded-md border border-[#dfd3e9] bg-white p-4 font-semibold"><Icon name="checkCircle" className="mt-0.5 h-5 w-5 shrink-0 text-[#0b8176]" />{item}</li>)}
           </ul>
@@ -168,7 +166,7 @@ function PharmaceuticalPage() {
 
 const sectionContent = {
   herramientas: {
-    title: 'Herramientas para organizar tu bienestar tiroideo', eyebrow: 'Recursos prácticos', description: 'Registra hábitos, explora recetas y prepara mejor tus preguntas. Cada herramienta convierte información en una acción sencilla.', image: '/img/feliz-sin-tiroides-hero-v2.webp',
+    title: 'Herramientas para organizar tu bienestar tiroideo', description: 'Registra hábitos, explora recetas y prepara mejor tus preguntas. Cada herramienta convierte información en una acción sencilla.', image: '/img/feliz-sin-tiroides-hero-v2.webp',
     items: [
       ['Mi espacio', 'Organiza tus registros personales y guarda tus avances.', '/fst-app?modo=registro', 'Crear mi cuenta'],
       ['Vida 360', 'Lleva una visión más completa de hábitos, bienestar y seguimiento.', '/vida-360', 'Abrir Vida 360'],
@@ -177,7 +175,7 @@ const sectionContent = {
     ],
   },
   academy: {
-    title: 'Aprende a cuidarte, clase a clase', eyebrow: 'Feliz Sin Tiroides Academy', description: 'Videos, lecturas, actividades y seguimiento de progreso dentro de un espacio educativo pensado para avanzar a tu ritmo.', image: '/img/nutricion.jpg',
+    title: 'Aprende a cuidarte, clase a clase', description: 'Videos, lecturas, actividades y seguimiento de progreso dentro de un espacio educativo pensado para avanzar a tu ritmo.', image: '/img/nutricion.jpg',
     items: [
       ['Curso de autocuidado de la tiroides', 'Ocho clases con video, lectura y actividades prácticas.', '/academia', 'Entrar a Academy'],
       ['Mis cursos', 'Continúa donde quedaste y revisa tus clases completadas.', '/academia/mis-cursos', 'Ver mis cursos'],
@@ -185,7 +183,7 @@ const sectionContent = {
     ],
   },
   'sobre-mi': {
-    title: 'Educación farmacéutica con claridad y empatía', eyebrow: 'Sobre Feliz Sin Tiroides', description: 'Este proyecto acerca información comprensible para que cada persona pueda conversar mejor con sus profesionales y participar activamente en su cuidado.', image: '/img/karla-real.jpg',
+    title: 'Educación farmacéutica con claridad y empatía', description: 'Este proyecto acerca información comprensible para que cada persona pueda conversar mejor con sus profesionales y participar activamente en su cuidado.', image: '/img/karla-real.jpg',
     items: [
       ['Información responsable', 'Contenido educativo que diferencia orientación, evidencia y opinión.'],
       ['Lenguaje humano', 'Explicaciones comprensibles sin minimizar la complejidad de cada proceso.'],
@@ -193,7 +191,7 @@ const sectionContent = {
     ],
   },
   comunidad: {
-    title: 'Un espacio para aprender sin sentirte sola', eyebrow: 'Comunidad Feliz Sin Tiroides', description: 'Comparte aprendizajes, descubre recursos y acompaña a otras personas desde el respeto. La comunidad no reemplaza la consulta profesional.', image: '/img/feliz-sin-tiroides-hero-v2.webp',
+    title: 'Un espacio para aprender sin sentirte sola', description: 'Comparte aprendizajes, descubre recursos y acompaña a otras personas desde el respeto. La comunidad no reemplaza la consulta profesional.', image: '/img/feliz-sin-tiroides-hero-v2.webp',
     items: [
       ['Conversaciones respetuosas', 'Preguntas y experiencias sin juicios ni promesas de curación.'],
       ['Nuevos recursos', 'Acceso a guías, clases y actividades educativas.'],
@@ -207,7 +205,7 @@ function StandardPage({ section, data }) {
   return (
     <PageShell>
       <Seo section={section} title={data.title} description={data.description} image={data.image} />
-      <PageHero eyebrow={data.eyebrow} title={data.title} description={data.description} image={data.image} imageAlt={data.title} actions={community ? <a href={FST_COMMUNITY_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center rounded-md bg-[#563a78] px-5 font-bold text-white">Unirme a la comunidad</a> : null} />
+      <PageHero title={data.title} description={data.description} image={data.image} imageAlt={data.title} actions={community ? <a href={FST_COMMUNITY_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center rounded-md bg-[#563a78] px-5 font-bold text-white">Unirme a la comunidad</a> : null} />
       <section className="py-16"><div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"><div className="grid gap-5 md:grid-cols-3">{data.items.map(([title, text, href, cta]) => <article key={title} className="rounded-lg border border-[#dfe6e5] bg-white p-6"><h2 className="text-xl font-bold">{title}</h2><p className="mt-3 leading-7 text-[#5d6b7d]">{text}</p>{href && <Link to={href} className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-md bg-[#0b8176] px-4 text-sm font-bold text-white">{cta}<Icon name="arrowRight" className="h-4 w-4" /></Link>}</article>)}</div></div></section>
       <section className="bg-[#fff5f1] py-12"><div className="mx-auto max-w-4xl px-4 text-center sm:px-6"><h2 className="text-2xl font-semibold">Información para acompañar, no para reemplazar tu atención</h2><p className="mt-3 leading-7 text-[#665c65]">Consulta decisiones sobre diagnóstico, dosis, tratamiento o síntomas de alarma con profesionales de salud habilitados.</p></div></section>
     </PageShell>

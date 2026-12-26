@@ -9,7 +9,6 @@
  */
 
 import { useEffect, useState } from 'react';
-import { Award, Building2, FlaskConical, SearchCheck } from 'lucide-react';
 import { HeroeFoto } from '../components/edvanta/instituciones';
 import { FOTOS_RECURSOS, Lista, Pagina, Pestanas, Pg, SinResultados } from '../components/edvanta/biblioteca';
 import { apiUrl } from '../config/api';
@@ -19,10 +18,9 @@ const configs = {
   opportunities: {
     endpoint: '/api/opportunities',
     canonical: '/oportunidades',
-    eyebrow: 'Oportunidades profesionales',
+    nombre: 'Oportunidades profesionales',
     title: 'Oportunidades para químicos farmacéuticos',
     description: 'Empleo, prácticas, investigación, becas y eventos, con el enlace a la fuente original.',
-    icon: SearchCheck,
     resalta: 'químicos farmacéuticos',
     foto: ['empleo', 'Una mujer sostiene una carpeta junto a un portátil'],
     lista: 'Convocatorias publicadas',
@@ -33,10 +31,9 @@ const configs = {
   companies: {
     endpoint: '/api/companies',
     canonical: '/empresas',
-    eyebrow: 'Ecosistema empresarial',
+    nombre: 'Ecosistema empresarial',
     title: 'Conoce organizaciones relacionadas con el sector farmacéutico',
     description: 'Perfiles empresariales verificados para comprender sectores, presencia regional y oportunidades publicadas.',
-    icon: Building2,
     resalta: 'sector farmacéutico',
     foto: ['comunidad-colegas', 'Tres colegas miran un teléfono'],
     lista: 'Organizaciones',
@@ -47,10 +44,9 @@ const configs = {
   projects: {
     endpoint: '/api/projects',
     canonical: '/proyectos',
-    eyebrow: 'Práctica y portafolio',
+    nombre: 'Práctica y portafolio',
     title: 'Proyectos farmacéuticos para tu portafolio',
     description: 'Proyectos educativos, de investigación e innovación. Cada uno dice qué competencias practicas.',
-    icon: FlaskConical,
     resalta: 'para tu portafolio',
     foto: ['comunidad', 'Cuatro colegas conversan en una sala'],
     lista: 'Proyectos abiertos',
@@ -61,10 +57,9 @@ const configs = {
   certifications: {
     endpoint: '/api/certifications',
     canonical: '/certificaciones',
-    eyebrow: 'Credenciales profesionales',
+    nombre: 'Credenciales profesionales',
     title: 'Evalúa certificaciones antes de invertir tiempo y dinero',
     description: 'Compara quién certifica, qué cubre, el nivel y para qué carrera sirve.',
-    icon: Award,
     resalta: 'invertir tiempo y dinero',
     foto: ['webinars', 'Una mujer con micrófono habla frente a su portátil'],
     lista: 'Certificaciones',
@@ -116,7 +111,6 @@ function aFila(kind, item) {
 
 export default function EcosystemDirectory({ kind }) {
   const config = configs[kind] || configs.opportunities;
-  const Icon = config.icon;
   const [items, setItems] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
@@ -158,9 +152,7 @@ export default function EcosystemDirectory({ kind }) {
             carpeta={FOTOS_RECURSOS}
             foto={foto}
             alt={alt}
-            migas={[{ label: 'Inicio', to: '/' }, { label: config.eyebrow }]}
-            icono={Icon}
-            etiqueta={config.eyebrow}
+            migas={[{ label: 'Inicio', to: '/' }, { label: config.nombre }]}
             titulo={<>{config.title.replace(config.resalta, '')}<em>{config.resalta}</em></>}
             talla="sm"
             lead={config.description}

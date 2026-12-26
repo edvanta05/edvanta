@@ -96,8 +96,6 @@ export default function AcademiaIndex() {
             }}
             ficha={courses.length > 0 ? { icono: GraduationCap, linea: 'Con cuenta gratis', destacado: courses.length === 1 ? '1 curso abierto' : `${courses.length} cursos abiertos` } : undefined}
             migas={[{ to: '/', label: 'Inicio' }, { to: '/feliz-sin-tiroides', label: 'Feliz Sin Tiroides' }, { label: 'Academia' }]}
-            icono={GraduationCap}
-            etiqueta="Academia Feliz Sin Tiroides"
             titulo={<>Aprende a cuidar tu tiroides <em>con una ruta clara</em></>}
             lead="Clases en video, gratis y a tu ritmo, seleccionadas por Karla Hernández, química farmacéutica."
             acciones={(

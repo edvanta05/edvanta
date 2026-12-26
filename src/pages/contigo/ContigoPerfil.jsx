@@ -31,7 +31,7 @@ export default function ContigoPerfil() {
       <main>
         <Pg>
           <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo', to: '/contigo' }, { label: 'Profesionales', to: '/contigo/profesionales' }, { label: 'Perfil' }]} />
-          <HeroTexto icono={UserRound} antetitulo="Perfil profesional" titulo="Este perfil todavía no está publicado" />
+          <HeroTexto titulo="Este perfil todavía no está publicado" />
           <EnPreparacion
             icono={UserRound}
             titulo="No mostramos perfiles sin verificar"

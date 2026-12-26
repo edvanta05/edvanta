@@ -17,7 +17,7 @@
 
 import { useEffect, useId, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { ArrowRight, BookOpen, Check, Lock, ShieldCheck } from 'lucide-react';
+import { ArrowRight, Check, Lock, ShieldCheck } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { PortadaGenerada } from '../components/edvanta/catalogo';
@@ -237,7 +237,6 @@ export default function GuiaVenta() {
             <Migas items={[{ label: marca.nombre, to: marca.inicio }, { label: 'Guías', to: '/ofertas' }, { label: guia.antetitulo }]} />
             <div className="wrap">
               <div className="tx">
-                <span className="ey"><BookOpen className="i" aria-hidden="true" />{guia.antetitulo}</span>
                 <h1 className={guia.h1.length > 72 ? 'largo' : undefined}>
                   {corte > 0 ? <>{guia.h1.slice(0, corte + 1)} <em>{guia.h1.slice(corte + 2)}</em></> : guia.h1}
                 </h1>

@@ -20,7 +20,6 @@ export const HERRAMIENTAS = [
     kind: 'builder',
     icon: 'file',
     nav: 'Creador de hoja de vida',
-    eyebrow: 'Herramienta Edvanta',
     h1: 'Construye una hoja de vida lista para el sector farmacéutico',
     tagline:
       'Un creador guiado con formato ATS 2026: escribes por secciones, ves tu puntaje de compatibilidad en vivo y descargas un PDF legible por máquinas.',
@@ -50,7 +49,6 @@ export const HERRAMIENTAS = [
     kind: 'analyzer',
     icon: 'scan',
     nav: 'Analizador ATS',
-    eyebrow: 'Herramienta Edvanta',
     h1: 'Descubre qué tan compatible es tu hoja de vida con el cargo',
     tagline:
       'Pega tu hoja de vida y el cargo objetivo: el analizador calcula un puntaje de compatibilidad y te dice qué palabras clave y secciones mejorar.',
@@ -80,7 +78,6 @@ export const HERRAMIENTAS = [
     kind: 'library',
     icon: 'mail',
     nav: 'Correos a RR. HH.',
-    eyebrow: 'Herramienta Edvanta',
     h1: 'Envía correos profesionales a recursos humanos sin quedarte en blanco',
     tagline:
       'Plantillas de correo en español listas para postular, dar seguimiento y agradecer, con el tono profesional del sector farmacéutico. Editas los campos y copias.',
@@ -110,7 +107,6 @@ export const HERRAMIENTAS = [
     kind: 'explorer',
     icon: 'briefcase',
     nav: 'Banco de vacantes',
-    eyebrow: 'Herramienta Edvanta',
     h1: 'Encuentra vacantes farmacéuticas y comparte las tuyas',
     tagline:
       'Un banco colaborativo donde las ofertas se publican con la misma plantilla: cargo, empresa, ciudad, modalidad y contacto directo. Consulta o comparte una vacante.',
@@ -140,7 +136,6 @@ export const HERRAMIENTAS = [
     kind: 'wizard',
     icon: 'compass',
     nav: 'Orientación vocacional',
-    eyebrow: 'Herramienta Edvanta',
     h1: 'Descubre en qué área farmacéutica encajas mejor',
     tagline:
       'Un recorrido guiado por tus intereses y fortalezas que te sugiere las áreas profesionales del químico farmacéutico donde tienes más afinidad.',
@@ -170,7 +165,6 @@ export const HERRAMIENTAS = [
     kind: 'generator',
     icon: 'linkedin',
     nav: 'LinkedIn',
-    eyebrow: 'Herramienta Edvanta',
     h1: 'Mejora tu LinkedIn con prompts pensados para farmacéuticos',
     tagline:
       'Un banco de prompts por categoría (titular, "Acerca de", experiencia, contenido) con botón de copia, más una guía visual de 6 pasos para optimizar tu perfil.',
@@ -200,7 +194,6 @@ export const HERRAMIENTAS = [
     kind: 'wizard',
     icon: 'clipboard',
     nav: 'Prácticas',
-    eyebrow: 'Herramienta Edvanta',
     h1: 'Prepárate para tus prácticas paso a paso',
     tagline:
       'Una guía práctica para llegar preparado a tus prácticas: elegir área, preparar tu perfil, tu hoja de vida y tu correo, y postularte con las fuentes oficiales.',
@@ -230,7 +223,6 @@ export const HERRAMIENTAS = [
     kind: 'wizard',
     icon: 'rocket',
     nav: 'Emprende',
-    eyebrow: 'Herramienta Edvanta',
     h1: 'Convierte tu idea farmacéutica en un proyecto validado',
     tagline:
       'Un recorrido de emprendimiento con canvas de idea y preguntas guiadas de validación, más recursos para probar productos, enseñar o publicar en equipo.',
@@ -260,7 +252,6 @@ export const HERRAMIENTAS = [
     kind: 'builder',
     icon: 'building',
     nav: 'Perfil para empresas',
-    eyebrow: 'Herramienta Edvanta',
     h1: 'Muestra tus habilidades y proyectos a las empresas',
     tagline:
       'Publica tu perfil profesional con tus proyectos, artículos y certificados. Te clasificas por área y las empresas pueden filtrar y contactarte según lo que buscan.',

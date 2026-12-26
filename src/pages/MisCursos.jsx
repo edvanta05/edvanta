@@ -55,7 +55,6 @@ export default function MisCursos() {
       <section className="pt-10 pb-12 md:pt-14 md:pb-16">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <FstSectionTitle
-            eyebrow="Mi aprendizaje"
             title="Mis cursos"
             subtitle={`Hola, ${user.name}. Estos son los cursos en los que estás inscrita.`}
           />

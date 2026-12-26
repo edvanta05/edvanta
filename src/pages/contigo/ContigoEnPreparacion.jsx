@@ -6,7 +6,7 @@
  */
 
 import { useEffect } from 'react';
-import { Clock, LockKeyhole } from 'lucide-react';
+import { LockKeyhole } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
@@ -34,7 +34,7 @@ export default function ContigoEnPreparacion({
       <main>
         <Pg>
           <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo', to: '/contigo' }, ...breadcrumb]} />
-          <HeroTexto icono={Clock} antetitulo="Fase posterior" titulo={titulo} lead={descripcion} />
+          <HeroTexto titulo={titulo} lead={descripcion} />
           <EnPreparacion
             icono={LockKeyhole}
             titulo="Sin datos de demostración en este espacio"

@@ -7,7 +7,7 @@
  */
 
 import { useEffect } from 'react';
-import { Compass, HeartPulse, ShieldCheck } from 'lucide-react';
+import { HeartPulse, ShieldCheck } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
@@ -46,8 +46,6 @@ export default function ContigoRutas() {
         <Pg>
           <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo', to: '/contigo' }, { label: 'Rutas' }]} />
           <HeroTexto
-            icono={Compass}
-            antetitulo="Elige tu ruta"
             titulo={<>Elige la ruta <em>de tu condición</em></>}
             lead="Una misma cuenta puede reunir varias condiciones. Empieza por la que hoy tiene contenido y deja tu interés en las que se están preparando."
           >

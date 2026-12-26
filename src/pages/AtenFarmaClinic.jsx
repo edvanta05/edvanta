@@ -14,8 +14,8 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  Calculator, ClipboardList, FileText, FlaskConical, HeartPulse, ListChecks, MessageSquareText, Scale, ShieldAlert,
-  Stethoscope, TrendingUp,
+  Calculator, ClipboardList, FileText, FlaskConical, HeartPulse, ListChecks, MessageSquareText, Scale,
+  ShieldAlert, TrendingUp,
 } from 'lucide-react';
 import AfcHeader from '../components/atenfarma/AfcHeader';
 import AfcFooter from '../components/atenfarma/AfcFooter';
@@ -112,10 +112,8 @@ export default function AtenFarmaClinic() {
             }}
             ficha={{ icono: FlaskConical, linea: 'Sin registro', destacado: `${demoCases.length} casos ficticios` }}
             migas={[{ to: '/', label: 'Inicio' }, { label: 'AtenFarmaClinic' }]}
-            icono={Stethoscope}
-            etiqueta="Para químicos farmacéuticos"
             titulo={<>Herramientas para tu <em>seguimiento farmacoterapéutico</em></>}
-            lead="Registra un caso, clasifica los problemas, arma el plan de cuidado y redacta la intervención."
+            lead="Para químicos farmacéuticos: registra un caso, clasifica los problemas, arma el plan de cuidado y redacta la intervención."
             acciones={(
               <>
                 <Boton to="/atenfarmaclinic/workspace">Probar las herramientas</Boton>

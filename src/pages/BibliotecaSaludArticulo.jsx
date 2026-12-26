@@ -6,7 +6,7 @@
  */
 
 import { useEffect } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import { AlertTriangle, BookOpen, ShieldCheck, Stethoscope } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
@@ -111,11 +111,9 @@ export default function BibliotecaSaludArticulo() {
         <HeroeCorto
           fondo="l"
           migas={[['Inicio', '/'], ['Biblioteca de salud', '/salud'], [articulo.nombre]]}
-          icono={BookOpen}
-          etiqueta={categoria}
           titulo={`${articulo.nombre}: para qué sirve`}
           texto={articulo.para}
-          datos={[[ShieldCheck, 'Información educativa'], [Stethoscope, 'Con fuentes para ampliar']]}
+          datos={[[BookOpen, categoria], [ShieldCheck, 'Información educativa'], [Stethoscope, 'Con fuentes para ampliar']]}
         />
 
         <div className="pg practi">

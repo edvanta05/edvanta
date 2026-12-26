@@ -4,7 +4,7 @@ import FstHeader from '../components/fst/FstHeader';
 import FstFooter from '../components/fst/FstFooter';
 import EbookCard from '../components/fst/EbookCard';
 import Icon from '../components/Icon';
-import { ArrowRight, HeartPulse, ShieldAlert } from 'lucide-react';
+import { ArrowRight, ShieldAlert } from 'lucide-react';
 import { Boton } from '../components/edvanta/instituciones';
 import { BotonMas, HeroeCorto, Preguntas } from '../components/estudio/piezas';
 import LeadForm from '../components/LeadForm';
@@ -108,8 +108,6 @@ export default function EnfermedadPage({ slug: propSlug }) {
         <HeroeCorto
           fondo="l"
           migas={[['Inicio', '/'], ['Feliz Sin Tiroides', '/feliz-sin-tiroides'], [enf.name]]}
-          icono={HeartPulse}
-          etiqueta="Enfermedades tiroideas"
           titulo={enf.heroTitle}
           texto={enf.heroText}
           acciones={(

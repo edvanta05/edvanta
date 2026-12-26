@@ -38,7 +38,6 @@ export const PAGINAS_EEAT = [
     title: 'Política editorial | Edvanta',
     description: 'Cómo seleccionamos, escribimos, revisamos y actualizamos el contenido de Edvanta.',
     h1: 'Política editorial',
-    eyebrow: 'Transparencia',
     lead: 'Qué publicamos, con qué fuentes, quién revisa y cómo corregimos.',
     actualizado: '2026-11-07',
     secciones: [
@@ -106,7 +105,6 @@ export const PAGINAS_EEAT = [
     title: 'Política de revisión clínica | Edvanta',
     description: 'Quién revisa el contenido clínico de Edvanta, qué se revisa, cómo y cada cuánto.',
     h1: 'Política de revisión clínica',
-    eyebrow: 'Transparencia',
     lead: 'La revisión clínica es un requisito, no un sello decorativo.',
     actualizado: '2026-11-07',
     secciones: [
@@ -163,7 +161,6 @@ export const PAGINAS_EEAT = [
     title: 'Equipo editorial | Edvanta',
     description: 'Quién dirige, escribe y revisa el contenido de Edvanta.',
     h1: 'Equipo editorial',
-    eyebrow: 'Transparencia',
     lead: 'Roles claros para que la autoría y la revisión se puedan verificar.',
     actualizado: '2026-11-07',
     secciones: [
@@ -205,7 +202,6 @@ export const PAGINAS_EEAT = [
     title: 'Fuentes y criterios de verificación | Edvanta',
     description: 'Qué fuentes usa Edvanta, cómo las verifica y cómo las cita.',
     h1: 'Fuentes y criterios de verificación',
-    eyebrow: 'Transparencia',
     lead: 'Una afirmación sin fuente verificable no se publica como hecho.',
     actualizado: '2026-11-07',
     secciones: [
@@ -247,7 +243,6 @@ export const PAGINAS_EEAT = [
     title: 'Metodología editorial | Edvanta',
     description: 'Cómo investigamos, escribimos, revisamos y actualizamos el contenido de Edvanta.',
     h1: 'Metodología editorial',
-    eyebrow: 'Transparencia',
     lead: 'Un proceso repetible para que cada página sea útil, verificable y revisada.',
     actualizado: '2026-11-07',
     secciones: [

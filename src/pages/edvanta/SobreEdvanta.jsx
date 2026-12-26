@@ -13,7 +13,7 @@
 
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Building2, GraduationCap, HeartHandshake, Landmark } from 'lucide-react';
+import { ArrowRight, Building2, GraduationCap, HeartHandshake } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
@@ -49,8 +49,6 @@ export default function SobreEdvanta() {
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Sobre Edvanta' }]}
             foto="equipo-edvanta-salud"
             alt="Cuatro profesionales de la salud y la industria en el pasillo de un edificio de vidrio"
-            icono={Landmark}
-            etiqueta="Sobre Edvanta"
             titulo={<>Una empresa de <em>educación farmacéutica</em></>}
             lead={SOBRE_EDVANTA.lead}
             acciones={(

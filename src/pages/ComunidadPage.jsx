@@ -9,7 +9,7 @@
  */
 
 import { useEffect, useRef } from 'react';
-import { BookOpen, Route, Users, Video, X } from 'lucide-react';
+import { BookOpen, Route, Video, X } from 'lucide-react';
 import { Boton, HeroeFoto } from '../components/edvanta/instituciones';
 import { Dos, Numerada, Pagina, Pg, Preguntas } from '../components/edvanta/carrera';
 import { EDVANTA_COMMUNITY_URL } from '../config/links';
@@ -86,8 +86,6 @@ export default function ComunidadPage() {
           carpeta="/img/recursos"
           foto="comunidad"
           alt="Cuatro colegas conversan y ríen alrededor de una mesa con una tableta"
-          icono={Users}
-          etiqueta="Comunidad Edvanta"
           talla="sm"
           titulo={<Dos a="Comunidad de" b="químicos farmacéuticos" />}
           lead="Conecta con colegas, resuelve dudas del trabajo diario y accede a temas y webinars que se aplican en farmacia clínica, calidad, regulatorio, industria y carrera."

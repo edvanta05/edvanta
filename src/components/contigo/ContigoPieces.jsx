@@ -40,10 +40,6 @@ export function ContigoSection({ id, tone = 'white', children, className = '' })
   );
 }
 
-export function ContigoEyebrow({ children }) {
-  return <p className="contigo-eyebrow">{children}</p>;
-}
-
 export function EstadoContigo({ estado = 'en_preparacion' }) {
   const map = {
     disponible: { label: 'Disponible', clase: 'contigo-chip--available' },

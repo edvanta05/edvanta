@@ -6,7 +6,7 @@
 
 import { useEffect } from 'react';
 import { useParams } from 'react-router-dom';
-import { BookOpenText, MessagesSquare, Video } from 'lucide-react';
+import { BookOpenText, Video, Users } from 'lucide-react';
 import { Boton, HeroeMarco } from '../components/edvanta/instituciones';
 import { Encabezado, Filas, Numerada, Pagina, Pg, Preguntas } from '../components/edvanta/carrera';
 import { CierreDePublico, filaDeTema, filaDeWebinar, fotoDeCluster, publicoCorto } from '../components/edvanta/comunidadWebinars';
@@ -68,8 +68,6 @@ export default function ComunidadCluster() {
             { label: 'Temas', to: '/comunidad/temas' },
             { label: cluster.corto },
           ]}
-          icono={MessagesSquare}
-          etiqueta={publicoCorto(cluster.publico)}
           talla="sm"
           titulo={cluster.nombre}
           lead={cluster.promesa}
@@ -80,6 +78,7 @@ export default function ComunidadCluster() {
             </>
           )}
           puntos={[
+            { icono: Users, texto: publicoCorto(cluster.publico) },
             { icono: BookOpenText, texto: temas.length === 1 ? '1 guía' : `${temas.length} guías` },
             ...(webinars.length ? [{ icono: Video, texto: webinars.length === 1 ? '1 webinar' : `${webinars.length} webinars` }] : []),
           ]}

@@ -5,7 +5,7 @@
  */
 
 import { useEffect, useMemo, useState } from 'react';
-import { BookOpenText, Layers, MessagesSquare } from 'lucide-react';
+import { BookOpenText, Layers } from 'lucide-react';
 import { Boton } from '../components/edvanta/instituciones';
 import { Chips, Dos, Encabezado, Filas, HeroeSimple, Pagina, Pg, Vacio } from '../components/edvanta/carrera';
 import { CierreDePublico, filaDeTema } from '../components/edvanta/comunidadWebinars';
@@ -55,8 +55,6 @@ export default function ComunidadTemas() {
           ancho={1440}
           alto={810}
           alt="Siete profesionales farmacéuticos conversan alrededor de una mesa con libros, cuadernos y una tableta"
-          icono={MessagesSquare}
-          etiqueta="Guías de la comunidad"
           talla="sm"
           titulo={<Dos a="Temas de la" b="comunidad farmacéutica" />}
           lead="Guías para resolver una tarea concreta del trabajo farmacéutico. Elige por área o por público."

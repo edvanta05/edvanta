@@ -76,8 +76,6 @@ export default function MarketingServicio() {
             alto={815}
             alt="Dos profesionales de la salud revisan un material en una tableta"
             ficha={{ icono: ClipboardList, linea: 'Bajo propuesta', destacado: 'Alcance según necesidades' }}
-            icono={Megaphone}
-            etiqueta="Servicio para empresas"
             titulo={<EnDosTonos>{servicio.nombre}</EnDosTonos>}
             talla="md"
             lead={servicio.necesidad}

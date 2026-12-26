@@ -10,7 +10,6 @@
 
 import { useState, useEffect, useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Search } from 'lucide-react';
 import { Boton, HeroeFoto } from '../components/edvanta/instituciones';
 import {
   BotonMas, FOTOS_RECURSOS, Lista, Pagina, Pestanas, Pg, SinResultados,
@@ -104,8 +103,6 @@ export default function BuscarPage() {
             foto="vademecum"
             alt="Una farmacéutica consulta un libro de referencia"
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Buscar' }]}
-            icono={Search}
-            etiqueta="Buscador"
             titulo={q ? <>Resultados para <em>«{q}»</em></> : <>Busca en <em>todo Edvanta</em></>}
             talla="md"
             lead={q

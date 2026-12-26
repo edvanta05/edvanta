@@ -11,7 +11,6 @@
 
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { MessageCircle } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
@@ -43,8 +42,6 @@ export default function Contacto() {
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Contacto' }]}
             foto="atencion-por-whatsapp"
             alt="Una mujer sonríe en su escritorio con el celular en la mano y un portátil abierto"
-            icono={MessageCircle}
-            etiqueta="Contacto"
             titulo={CONTACTO.titulo}
             lead={CONTACTO.intro}
             acciones={(

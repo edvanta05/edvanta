@@ -10,7 +10,7 @@
  */
 
 import { useEffect } from 'react';
-import { BadgeCheck, MessageCircle, Star, UserRound } from 'lucide-react';
+import { MessageCircle, Star, UserRound } from 'lucide-react';
 import { Boton, HeroeMarco, Titulo } from '../components/edvanta/instituciones';
 import { Dos, Lista, Pagina, PasosConEjemplo, Pg, Preguntas } from '../components/edvanta/carrera';
 import { TalentPublishForm } from '../components/edvanta/talento';
@@ -77,8 +77,6 @@ export default function TalentoVitrina() {
           ancho={850}
           alto={676}
           alt="Profesional con bata blanca y corbata, sonriente, en una oficina con ventanales"
-          icono={BadgeCheck}
-          etiqueta="Vitrina de talento"
           talla="sm"
           titulo={<Dos a="Publica tus logros y espera a que" b="un cazatalento te contacte" />}
           lead="Deja tu perfil listo para que las empresas del sector puedan encontrarte: lo que sabes hacer y lo que has logrado."
