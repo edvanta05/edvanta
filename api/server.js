@@ -218,6 +218,10 @@ app.get('/api/health', (_req, res) => {
     // El enlace de invitación se arma con SITE_URL. Si falta, cae en el
     // valor por defecto y el enlace puede apuntar a otro sitio.
     site_url: process.env.SITE_URL || '(por defecto: https://edvanta.co)',
+    // Dirección pública de la API: ahí avisa Mercado Pago (notification_url)
+    // y ahí abren los enlaces de descarga de ebooks. Con el sitio en Amplify
+    // debe ser la de la API (https://api.edvanta.co), no la del sitio.
+    api_url: process.env.API_URL || '(sin definir: se usa SITE_URL)',
   });
 });
 
