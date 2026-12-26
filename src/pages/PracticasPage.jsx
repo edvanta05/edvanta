@@ -6,7 +6,7 @@
 
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Check, Copy, FileText, FlaskConical, Mail } from 'lucide-react';
+import { Check, Copy, FileText, Mail } from 'lucide-react';
 import { Boton, CajaFormulario, Titulo } from '../components/edvanta/instituciones';
 import { Cierre, Dos, Encabezado, Filas, HeroeSimple, Lista, Numerada, Pagina, Pg } from '../components/edvanta/carrera';
 import { updatePageSeo } from '../utils/seo';
@@ -90,8 +90,6 @@ export default function PracticasPage() {
           ancho={1440}
           alto={810}
           alt="Practicante tomando notas en el laboratorio mientras una química farmacéutica la acompaña con una tableta"
-          icono={FlaskConical}
-          etiqueta="Prácticas profesionales"
           talla="sm"
           titulo={<Dos a="¿Cómo prepararte" b="para tus prácticas?" />}
           lead="Elige el perfil que va contigo, arma tu hoja de vida de práctica y escribe el correo para pedirla."

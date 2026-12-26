@@ -85,7 +85,6 @@ export const FINALIDADES_ALTO_COSTO = [
 ];
 
 export const ALTO_COSTO = {
-  eyebrow: 'Contigo Alto Costo',
   titulo: 'Si tu tratamiento es de alto costo, no tienes que entenderlo solo',
   lead: 'Un programa de Edvanta para pacientes y cuidadores que viven con artritis reumatoide, cáncer, enfermedad renal crónica, hemofilia, hepatitis C, VIH o una enfermedad huérfana. Te ayudamos a comprender tu tratamiento, organizar tu cuidado y llegar mejor preparado a cada cita.',
   imagen: '/img/fotos/pacientes-taller.webp',

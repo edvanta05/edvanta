@@ -27,7 +27,7 @@ const pesos = (n) => `COP ${Number(n).toLocaleString('es-CO')}`;
  * Con `curso`, la guía sale de las reglas por área (guiaParaCurso.js).
  * Un artículo del blog pasa la suya en `guia` (guiaParaArticulo.js).
  */
-export default function GuiaRecomendada({ curso, guia: elegida = null, origen = 'ficha-curso', compacta = false, className = '', etiqueta = 'Llévalo a la práctica' }) {
+export default function GuiaRecomendada({ curso, guia: elegida = null, origen = 'ficha-curso', compacta = false, className = '' }) {
   const guia = elegida ? { ...elegida, precio: PRECIOS_GUIAS[elegida.slug] || null } : guiasParaCurso(curso, 1)[0];
   if (!guia) return null;
   const marca = MARCAS[guia.marca];
@@ -52,8 +52,7 @@ export default function GuiaRecomendada({ curso, guia: elegida = null, origen = 
           )}
         </div>
         <div className="min-w-0 flex-1">
-          <p className="text-xs font-bold uppercase tracking-[0.12em] text-edvanta-tealdark">{etiqueta} · {guia.antetitulo}</p>
-          <h3 className={`mt-1 font-display font-bold text-edvanta-deep ${compacta ? 'text-base' : 'text-lg sm:text-xl'}`}>{guia.titulo}</h3>
+          <h3 className={`font-display font-bold text-edvanta-deep ${compacta ? 'text-base' : 'text-lg sm:text-xl'}`}>{guia.titulo}</h3>
           {!compacta && <p className="mt-1.5 text-sm leading-6 text-edvanta-muted">{guia.bajada}</p>}
           <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
             {conPrecio && (

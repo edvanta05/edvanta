@@ -8,7 +8,7 @@
 
 import { useEffect } from 'react';
 import { Navigate, useParams } from 'react-router-dom';
-import { Bell, Clock, HeartPulse, Info, ShieldCheck } from 'lucide-react';
+import { Bell, HeartPulse, Info, ShieldCheck } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
@@ -50,8 +50,6 @@ export default function ContigoInteres() {
             ]}
           />
           <HeroTexto
-            icono={Clock}
-            antetitulo="En preparación"
             titulo={<>{ruta.nombre}: <em>una ruta en preparación</em></>}
             lead={ruta.texto}
           >

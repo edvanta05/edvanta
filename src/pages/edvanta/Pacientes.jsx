@@ -102,7 +102,6 @@ export default function Pacientes() {
       <main>
         <HeroPaciente
           breadcrumb={<Breadcrumb items={[{ label: 'Inicio', to: '/' }, { label: 'Para pacientes' }]} className="mb-8" />}
-          eyebrow={EDVANTA_CONTIGO.nombre}
           title={EDVANTA_CONTIGO.lema}
           highlight="Participa en tu cuidado."
           lead={EDVANTA_CONTIGO.texto}
@@ -125,7 +124,6 @@ export default function Pacientes() {
 
         <Section id="rutas" tone="white">
           <SectionHeading
-            eyebrow="Rutas por condición"
             tone="teal"
             title="Empieza por la condición que te importa"
             desc="Cada ruta reúne guías, talleres y respuestas para una condición de salud. Hoy está abierta la de salud tiroidea; las demás están en preparación."
@@ -159,7 +157,6 @@ export default function Pacientes() {
 
         <Section tone="aqua">
           <SectionHeading
-            eyebrow="Formatos"
             tone="teal"
             title="Tres formas de aprender"
             desc="Elige cómo te queda más fácil: en vivo, a tu ritmo con material para leer, o en un encuentro para resolver dudas."

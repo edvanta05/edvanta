@@ -23,14 +23,13 @@ export function dosTonos(titulo) {
  * Lo que llega como `children` (elegir modo, buscador) va a la derecha,
  * fuera de .pg para que conserve sus propios estilos.
  */
-export function HeroeCorto({ fondo = 'l', migas = [], icono: I, etiqueta, titulo, texto, datos = [], nota, acciones, children }) {
+export function HeroeCorto({ fondo = 'l', migas = [], titulo, texto, datos = [], nota, acciones, children }) {
   return (
     <header className={`practi-h practi-h--${fondo}`}>
       <div className={`practi-ancho practi-h__caja ${children ? '' : 'practi-h__caja--sola'}`}>
         <div className="pg practi-suelto">
           <Migas items={migas.map(([label, to]) => ({ label, to }))} />
           <div className="tx">
-            {etiqueta && <span className="ey">{I && <I className="i" aria-hidden="true" />}{etiqueta}</span>}
             <h1 className="h1 sm">{typeof titulo === 'string' ? dosTonos(titulo) : titulo}</h1>
             {texto && <p className="ld">{texto}</p>}
             {acciones && <div className="act">{acciones}</div>}

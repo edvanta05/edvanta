@@ -228,16 +228,6 @@
   .card-edvanta {
     @apply bg-white rounded-2xl border border-edvanta-border shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md;
   }
-  .eyebrow-edvanta,
-  .ed-eyebrow {
-    @apply inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[.14em] text-edvanta-blue;
-  }
-  .eyebrow-edvanta::before,
-  .ed-eyebrow::before {
-    content: "";
-    @apply h-[3px] w-6 shrink-0 rounded-full;
-    background: linear-gradient(90deg, #8179C9 0%, #65A7C1 50%, #28A8AF 100%);
-  }
   .edvanta h1, .edvanta h2, .edvanta h3 {
     font-family: 'Manrope', 'Manrope Fallback', 'Inter', 'Inter Fallback', system-ui, sans-serif;
   }

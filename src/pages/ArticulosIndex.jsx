@@ -17,7 +17,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { Link, Navigate, useParams, useSearchParams } from 'react-router-dom';
-import { FileText, Newspaper } from 'lucide-react';
+import { FileText } from 'lucide-react';
 import { CajaFormulario, HeroeFoto, Titulo } from '../components/edvanta/instituciones';
 import {
   BotonMas, coincide, FOTOS_RECURSOS, ListaArticulos, Pagina, Pg, SinResultados,
@@ -237,8 +237,6 @@ export default function ArticulosIndex() {
               carpeta={FOTOS_RECURSOS}
               {...foto}
               migas={[{ label: 'Inicio', to: '/' }, { label: 'Artículos', to: '/articulos' }, { label: actual.nombre }]}
-              icono={Newspaper}
-              etiqueta="Artículos de Edvanta"
               titulo={<>Artículos de <em>{actual.nombre.toLowerCase()}</em></>}
               talla="sm"
               lead={`${cuantos(actual.total)} de ${actual.nombre.toLowerCase()}, en lenguaje claro y con fuentes.`}
@@ -271,8 +269,6 @@ export default function ArticulosIndex() {
           carpeta={FOTOS_RECURSOS}
           {...FOTO_INDICE}
           migas={[{ label: 'Inicio', to: '/' }, { label: 'Artículos' }]}
-          icono={Newspaper}
-          etiqueta="Artículos de Edvanta"
           titulo={<>Salud y farmacia, <em>explicadas con claridad</em></>}
           lead="Para qué sirve cada medicamento, qué significan tus síntomas, cómo bajar de peso sin riesgos y lo que cambia en la regulación farmacéutica."
           buscador={{

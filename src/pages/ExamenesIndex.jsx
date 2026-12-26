@@ -8,7 +8,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ClipboardCheck, Zap } from 'lucide-react';
+import { Zap } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { HeroeFoto } from '../components/edvanta/instituciones';
@@ -95,8 +95,6 @@ export default function ExamenesIndex() {
             foto="examenes"
             alt="Química farmacéutica responde un examen en una biblioteca luminosa"
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Exámenes' }]}
-            icono={ClipboardCheck}
-            etiqueta="Práctica abierta"
             titulo={<>Exámenes interactivos <em>para estudiar y repasar</em></>}
             talla="md"
             lead="Preguntas de farmacia y salud con corrección inmediata, explicaciones y enlaces a los contenidos que necesitas para repasar. Sin registro y sin costo."

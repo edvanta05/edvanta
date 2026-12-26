@@ -5,7 +5,7 @@
  */
 
 import { useEffect, useMemo, useState } from 'react';
-import { Check, Copy, ListChecks, MessageSquareText, UserRound } from 'lucide-react';
+import { Check, Copy, ListChecks, MessageSquareText } from 'lucide-react';
 import { Boton, HeroeMarco } from '../components/edvanta/instituciones';
 import { Chips, Cierre, Dos, Encabezado, Lista, Numerada, Pagina, Pg } from '../components/edvanta/carrera';
 import { apiUrl } from '../config/api';
@@ -97,8 +97,6 @@ export default function LinkedinPage() {
           ancho={960}
           alto={768}
           alt="Profesional con blazer claro, sonriente, trabajando en su portátil junto a una ventana"
-          icono={UserRound}
-          etiqueta="Marca personal"
           talla="sm"
           titulo={<Dos a="Mejora tu LinkedIn" b="paso a paso" />}
           lead="Copia instrucciones listas para tu asistente de IA y ordena tu perfil en seis pasos."

@@ -7,7 +7,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { CalendarCheck, Check } from 'lucide-react';
+import { Check } from 'lucide-react';
 import FstHeader from '../components/fst/FstHeader';
 import FstFooter from '../components/fst/FstFooter';
 import AcademiaLoginModal from '../components/AcademiaLoginModal';
@@ -131,8 +131,6 @@ export default function RetoDetalle() {
           <Heroe
             imagen={{ src: challenge.cover_image || '/img/comunidades/obesidad.webp', ancho: 1200, alto: 675, alt: '' }}
             migas={[{ to: '/academia', label: 'Academia' }, { to: '/academia/retos', label: 'Retos' }, { label: challenge.title }]}
-            icono={CalendarCheck}
-            etiqueta="Reto de 7 días"
             titulo={challenge.title}
             lead={larga ? challenge.tagline : challenge.description || challenge.tagline}
             acciones={(

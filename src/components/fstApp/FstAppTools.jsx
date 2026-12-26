@@ -95,7 +95,6 @@ export function NutriFstChat() {
   return (
     <>
       <PageHeading
-        eyebrow="NutriFST IA"
         title="Pregúntale a NutriFST"
         description="Alimentos, interacciones con levotiroxina, menús, suplementos y más. Respuestas educativas con evidencia verificable."
       />
@@ -314,7 +313,7 @@ export function LevoSection() {
 
   return (
     <>
-      <PageHeading eyebrow="Mi medicamento" title="Registrar mi levotiroxina" description="Guarda tu horario y marca tu toma diaria. Nunca te sugeriremos cambiar dosis: eso es decisión de tu equipo de salud." />
+      <PageHeading title="Registrar mi levotiroxina" description="Guarda tu horario y marca tu toma diaria. Nunca te sugeriremos cambiar dosis: eso es decisión de tu equipo de salud." />
       <SafetyNote>Esta herramienta organiza tu registro. No modifica dosis, no suspende medicamentos y no reemplaza la indicación de tu profesional.</SafetyNote>
 
       {message && <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm font-semibold text-emerald-800">{message}</div>}
@@ -418,7 +417,7 @@ export function FoodCheckSection() {
 
   return (
     <>
-      <PageHeading eyebrow="Herramienta rápida" title="¿Puedo comer esto?" description={'Escribe un alimento o bebida y revisa su información, su relación con la levotiroxina y sus consideraciones. Sin categorías absolutas de "bueno" o "malo".'} />
+      <PageHeading title="¿Puedo comer esto?" description={'Escribe un alimento o bebida y revisa su información, su relación con la levotiroxina y sus consideraciones. Sin categorías absolutas de "bueno" o "malo".'} />
       <SafetyNote>Esta herramienta ofrece información educativa. No es una prescripción ni una prohibición: las decisiones alimentarias se conversan con tu equipo de salud.</SafetyNote>
 
       <form onSubmit={check} className="mt-6 flex gap-2 rounded-2xl border border-[#f0eaf5] bg-white p-2 shadow-[0_2px_12px_rgba(10,37,64,0.05)]">
@@ -534,7 +533,7 @@ export function PlateScanner() {
 
   return (
     <>
-      <PageHeading eyebrow="Escáner de comidas" title="Analiza tu plato" description="Sube una fotografía de tu comida. La IA identifica tentativamente los alimentos y tú confirmas antes de analizar." />
+      <PageHeading title="Analiza tu plato" description="Sube una fotografía de tu comida. La IA identifica tentativamente los alimentos y tú confirmas antes de analizar." />
       <SafetyNote>La identificación de alimentos es tentativa y puede fallar. Siempre revisa y corrige antes de guardar.</SafetyNote>
 
       {message && <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm font-semibold text-emerald-800">{message}</div>}
@@ -685,7 +684,6 @@ export function MenusSection() {
   return (
     <>
       <PageHeading
-        eyebrow="Mis menús"
         title="Menús con IA"
         description="Menús personalizados según tu objetivo, país, presupuesto, preferencias y tiempo para cocinar."
         action={
@@ -797,7 +795,7 @@ export function CookSection() {
 
   return (
     <>
-      <PageHeading eyebrow="Cocina con lo que tengo" title="¿Qué puedo cocinar hoy?" description="Escribe los ingredientes que tienes en casa y NutriFST te propone opciones que los aprovechan." />
+      <PageHeading title="¿Qué puedo cocinar hoy?" description="Escribe los ingredientes que tienes en casa y NutriFST te propone opciones que los aprovechan." />
       <form onSubmit={cook} className="mt-6 flex gap-2 rounded-2xl border border-[#f0eaf5] bg-white p-2 shadow-[0_2px_12px_rgba(10,37,64,0.05)]">
         <input
           value={ingredients}
@@ -854,7 +852,7 @@ export function ShoppingListSection() {
   if (!list) {
     return (
       <>
-        <PageHeading eyebrow="Lista de compras" title="Tu lista de mercado" description="Se genera automáticamente a partir de tu menú semanal." />
+        <PageHeading title="Tu lista de mercado" description="Se genera automáticamente a partir de tu menú semanal." />
         <EmptyState
           icon={ShoppingBasket}
           title="Aún no hay lista"
@@ -867,7 +865,7 @@ export function ShoppingListSection() {
 
   return (
     <>
-      <PageHeading eyebrow="Lista de compras" title="Tu lista de mercado" description="Marca lo que ya compraste o indica que ya lo tienes en casa." />
+      <PageHeading title="Tu lista de mercado" description="Marca lo que ya compraste o indica que ya lo tienes en casa." />
       <div className="grid gap-4 md:grid-cols-2">
         {Object.entries(list).map(([groupKey, group]) => (
           <Panel key={groupKey} title={group.label} icon={ShoppingBasket}>
@@ -956,7 +954,7 @@ export function SupplementsSection() {
 
   return (
     <>
-      <PageHeading eyebrow="Escáner de suplementos" title="Revisa tus suplementos" description="Sube una fotografía de la etiqueta. Detectamos tentativamente los componentes y tú confirmas antes de guardar." />
+      <PageHeading title="Revisa tus suplementos" description="Sube una fotografía de la etiqueta. Detectamos tentativamente los componentes y tú confirmas antes de guardar." />
       <SafetyNote>No recomendamos iniciar suplementos automáticamente. Esta herramienta solo organiza lo que ya tomas y señala consideraciones para conversar con tu profesional.</SafetyNote>
 
       {message && <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm font-semibold text-emerald-800">{message}</div>}
@@ -1087,7 +1085,7 @@ export function SymptomsSection() {
 
   return (
     <>
-      <PageHeading eyebrow="Diario de síntomas" title="Registra cómo te sientes" description="Energía, sueño, digestión, concentración y más. Sin lenguaje de culpa: registrar es observar, no juzgar." />
+      <PageHeading title="Registra cómo te sientes" description="Energía, sueño, digestión, concentración y más. Sin lenguaje de culpa: registrar es observar, no juzgar." />
       <SafetyNote>Una asociación observada no significa necesariamente que una variable sea la causa de la otra. Lleva tus tendencias a la consulta.</SafetyNote>
 
       {message && <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm font-semibold text-emerald-800">{message}</div>}
@@ -1167,7 +1165,7 @@ export function YodoSection() {
 
   return (
     <>
-      <PageHeading eyebrow="Modo especial" title="Preparación para radioyodo" description="Un modo independiente con calendario, alimentos, recetas, menú, lista de compras y revisión de suplementos." />
+      <PageHeading title="Preparación para radioyodo" description="Un modo independiente con calendario, alimentos, recetas, menú, lista de compras y revisión de suplementos." />
       <SafetyNote>La dieta baja en yodo es temporal y debe realizarse siguiendo las indicaciones del equipo tratante.</SafetyNote>
 
       {message && <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm font-semibold text-emerald-800">{message}</div>}
@@ -1294,7 +1292,6 @@ export function ConsultaSection() {
   return (
     <>
       <PageHeading
-        eyebrow="Preparar mi consulta"
         title="Resumen para tu profesional"
         description="Reúne tus últimos registros en un informe claro para llevar a consulta."
         action={

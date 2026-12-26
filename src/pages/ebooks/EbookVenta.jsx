@@ -19,7 +19,7 @@
  */
 import { useEffect, useState } from 'react';
 import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
-import { BookOpen, Check, FileText, Lock, Mail, ShoppingCart } from 'lucide-react';
+import { Check, FileText, Lock, Mail, ShoppingCart } from 'lucide-react';
 import { Boton, Migas } from '../../components/edvanta/instituciones';
 import { Pagina, Pg, Plegables } from '../../components/edvanta/biblioteca';
 import { useCart } from '../../context/CartContext';
@@ -142,10 +142,9 @@ export default function EbookVenta() {
           <Migas items={[{ label: 'Ebooks', to: '/ebooks' }, ...(col ? [{ label: col.nombre, to: `/ebooks?coleccion=${col.slug}` }] : []), { label: e.volumen ? `Volumen ${e.volumen.n}` : e.edicion }]} />
           <div className="wrap">
             <div className="tx">
-              <span className="ey"><BookOpen className="i" aria-hidden="true" />{e.edicion}{col && e.volumen ? ` · ${col.nombre} · Vol. ${e.volumen.n} de ${e.volumen.de}` : ''}</span>
               <h1 className={e.titulo.length > 72 ? 'largo' : undefined}>{e.titulo}</h1>
               {e.subtitulo && <p className="ld">{e.subtitulo}</p>}
-              <p className="eb-publico">Para {PUBLICO_CORTO[e.publico].charAt(0).toLowerCase()}{PUBLICO_CORTO[e.publico].slice(1)}</p>
+              <p className="eb-publico">Para {PUBLICO_CORTO[e.publico].charAt(0).toLowerCase()}{PUBLICO_CORTO[e.publico].slice(1)} · {col && e.volumen ? `Volumen ${e.volumen.n} de ${e.volumen.de} de ${col.nombre}` : e.edicion}</p>
               {venta && (
                 <p className="bp-precio">
                   <strong>{pesos(e.precio)}</strong> <span>{e.moneda || 'COP'} · ebook en PDF, pago único</span>

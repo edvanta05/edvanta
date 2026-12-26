@@ -5,19 +5,12 @@
  */
 
 import { useEffect, useMemo } from 'react';
-import {
-  BriefcaseBusiness, Building2, Check, ClipboardList, Compass, FileText, Mail, Rocket, ScanSearch, Share2,
-} from 'lucide-react';
+import { Check } from 'lucide-react';
 import { Boton, HeroeMarco } from './instituciones';
 import { FOTOS_RECURSOS, Lista, Pagina, Pg } from './biblioteca';
 import { getRelatedByMeta } from '../../lib/edvanta/related';
 import { updatePageSeo } from '../../utils/seo';
 import { KIND_LABEL } from '../../data/edvanta/herramientas';
-
-const ICONOS = {
-  file: FileText, scan: ScanSearch, mail: Mail, briefcase: BriefcaseBusiness,
-  compass: Compass, linkedin: Share2, clipboard: ClipboardList, rocket: Rocket, building: Building2,
-};
 
 /** La foto del héroe, según de qué trata la herramienta. */
 const HOJA = ['hoja-de-vida', 'Un hombre trabaja en su portátil en una oficina'];
@@ -68,11 +61,9 @@ export default function ToolLanding({ tool }) {
           ancho={960}
           alto={768}
           migas={[{ label: 'Inicio', to: '/' }, { label: 'Herramientas', to: '/herramientas' }, { label: tool.nav }]}
-          icono={ICONOS[tool.icon] || FileText}
-          etiqueta={KIND_LABEL[tool.kind] ? `${tool.nav} · Gratis` : tool.nav}
           titulo={tool.h1}
           talla="sm"
-          lead={tool.tagline}
+          lead={KIND_LABEL[tool.kind] ? `${tool.tagline} Es gratis.` : tool.tagline}
           acciones={(
             <>
               <Boton {...accion}>{tool.cta.label}</Boton>

@@ -8,7 +8,7 @@
 
 import { useEffect } from 'react';
 import { useParams } from 'react-router-dom';
-import { Bell, CalendarClock, Clock, Info, ShieldCheck } from 'lucide-react';
+import { Bell, CalendarClock, Info, ShieldCheck } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
@@ -49,8 +49,6 @@ export default function ContigoReservar() {
             ]}
           />
           <HeroTexto
-            icono={Clock}
-            antetitulo="En preparación"
             titulo={servicio.nombre}
             lead={servicio.descripcion}
             lado={(
@@ -66,7 +64,7 @@ export default function ContigoReservar() {
             )}
           >
             <Nota icono={Info} caja>
-              <strong>Reservas no habilitadas.</strong> No hay profesionales verificados ni agenda publicada. {servicio.precio} es un precio de ejemplo, no un cobro activo.
+              <strong>Servicio en preparación: reservas no habilitadas.</strong> No hay profesionales verificados ni agenda publicada. {servicio.precio} es un precio de ejemplo, no un cobro activo.
             </Nota>
             <div className="act">
               <Boton href="#interes" icono={Bell}>Quiero recibir novedades</Boton>

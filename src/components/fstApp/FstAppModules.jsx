@@ -73,7 +73,7 @@ export function LabsSection() {
 
   return (
     <>
-      <PageHeading eyebrow="Mis laboratorios" title="Seguimiento de exámenes" description="Registra TSH, T4 libre, T3, tiroglobulina, calcio y más. Las tendencias son informativas: no diagnosticamos ni modificamos tratamientos." />
+      <PageHeading title="Seguimiento de exámenes" description="Registra TSH, T4 libre, T3, tiroglobulina, calcio y más. Las tendencias son informativas: no diagnosticamos ni modificamos tratamientos." />
       <SafetyNote>Esta herramienta organiza tus resultados. No interpreta ni diagnostica: lleva tus exámenes a tu profesional de salud.</SafetyNote>
 
       {message && <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm font-semibold text-emerald-800">{message}</div>}
@@ -220,7 +220,7 @@ export function AppointmentsSection() {
 
   return (
     <>
-      <PageHeading eyebrow="Mis citas" title="Citas y consultas" description="Organiza tus controles con endocrinología, oncología, nutrición y más." />
+      <PageHeading title="Citas y consultas" description="Organiza tus controles con endocrinología, oncología, nutrición y más." />
       {message && <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm font-semibold text-emerald-800">{message}</div>}
       {error && <div className="mt-4 rounded-xl border border-rose-200 bg-rose-50 p-3 text-sm font-semibold text-rose-700">{error}</div>}
 
@@ -329,7 +329,7 @@ export function TimelineSection() {
 
   return (
     <>
-      <PageHeading eyebrow="Mi historia tiroidea" title="Línea de tiempo" description="Tu historia se construye automáticamente con tus registros: cirugía, yodoterapia, medicamentos, laboratorios, consultas y síntomas." />
+      <PageHeading title="Línea de tiempo" description="Tu historia se construye automáticamente con tus registros: cirugía, yodoterapia, medicamentos, laboratorios, consultas y síntomas." />
       {events.length ? (
         <div className="mt-6 space-y-0">
           {events.map((event, index) => (
@@ -392,7 +392,7 @@ export function HabitsSection() {
 
   return (
     <>
-      <PageHeading eyebrow="Mis hábitos" title="Hábitos y rutinas" description="Registra hábitos de hidratación, sueño, movimiento y más. Sin culpa: observar es el primer paso." />
+      <PageHeading title="Hábitos y rutinas" description="Registra hábitos de hidratación, sueño, movimiento y más. Sin culpa: observar es el primer paso." />
       {message && <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm font-semibold text-emerald-800">{message}</div>}
 
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
@@ -475,7 +475,7 @@ export function QuestionsSection() {
 
   return (
     <>
-      <PageHeading eyebrow="Preguntas para mi consulta" title="Tus preguntas organizadas" description="Escribe las preguntas que quieres llevar a tu próxima consulta y márcalas cuando las respondan." />
+      <PageHeading title="Tus preguntas organizadas" description="Escribe las preguntas que quieres llevar a tu próxima consulta y márcalas cuando las respondan." />
       {message && <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm font-semibold text-emerald-800">{message}</div>}
 
       <div className="mt-6 grid gap-4 lg:grid-cols-2">
@@ -569,7 +569,7 @@ export function PrivacySection() {
 
   return (
     <>
-      <PageHeading eyebrow="Configuración" title="Privacidad y cuenta" description="Controla tus datos: descárgalos, cambia tu contraseña o solicita la eliminación de tu cuenta." />
+      <PageHeading title="Privacidad y cuenta" description="Controla tus datos: descárgalos, cambia tu contraseña o solicita la eliminación de tu cuenta." />
       {message && <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm font-semibold text-emerald-800">{message}</div>}
       {error && <div className="mt-4 rounded-xl border border-rose-200 bg-rose-50 p-3 text-sm font-semibold text-rose-700">{error}</div>}
 
