@@ -128,6 +128,42 @@ export function leerDescarga(token, secreto = secretoDeDescargas()) {
   return { pago: Number(pago), id };
 }
 
+/* ── Código de subida desde el panel del Aula ───────────────── */
+
+/**
+ * Un administrador del Aula pide en su panel un código para subir los PDF
+ * de ebooks. Es una firma con su propia clave (otra etiqueta, no sirve como
+ * enlace de descarga), dura 6 horas y solo lo aceptan las rutas de subida
+ * de ebooks (routes/ebooks.js). No se guarda en ningún lado: vence solo.
+ */
+export const HORAS_DEL_CODIGO_DE_SUBIDA = 6;
+
+export function secretoDeSubida(env = process.env) {
+  const base = String(env.EBOOKS_SECRET || env.JWT_SECRET || '').trim();
+  return base ? crypto.createHash('sha256').update(`edvanta-ebooks-subida:${base}`).digest() : null;
+}
+
+/** { codigo, vence } o null si el servidor no tiene clave. */
+export function crearCodigoDeSubida(ahora = Date.now(), secreto = secretoDeSubida()) {
+  if (!secreto) return null;
+  const hasta = Math.floor(ahora / 1000) + HORAS_DEL_CODIGO_DE_SUBIDA * 3600;
+  const cuerpo = `eus.${hasta}`;
+  return { codigo: `${cuerpo}.${firma(cuerpo, secreto)}`, vence: new Date(hasta * 1000).toISOString() };
+}
+
+/** true si el código es auténtico y no ha vencido. */
+export function codigoDeSubidaValido(codigo, ahora = Date.now(), secreto = secretoDeSubida()) {
+  if (!secreto) return false;
+  const m = /^eus\.(\d{10})\.([A-Za-z0-9_-]{43})$/.exec(String(codigo || ''));
+  if (!m) return false;
+  const hasta = Number(m[1]) * 1000;
+  // Vencido, o más largo de lo que el servidor firma: no sirve.
+  if (hasta <= ahora || hasta - ahora > (HORAS_DEL_CODIGO_DE_SUBIDA * 3600 + 60) * 1000) return false;
+  const a = Buffer.from(m[2]);
+  const b = Buffer.from(firma(`eus.${m[1]}`, secreto));
+  return a.length === b.length && crypto.timingSafeEqual(a, b);
+}
+
 /** Dirección que va en el correo de la compra. */
 export function enlaceDeDescarga({ sitio, pago, id }, secreto = secretoDeDescargas()) {
   const t = firmarDescarga({ pago, id }, secreto);

@@ -71,6 +71,7 @@ export const AUDIT_ACTIONS = {
   'correos.campana_pausar': 'Campaña de correo pausada',
   'correos.prueba': 'Correo de prueba enviado',
   'crm.campana_prueba': 'Correo de prueba de una campaña',
+  'ebooks.codigo_subida': 'Código para subir PDF de ebooks',
 };
 
 export async function audit(db, {

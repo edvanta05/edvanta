@@ -11,7 +11,10 @@
  *
  *  Las dos rutas de administración aceptan:
  *   - x-admin-token: el ADMIN_TOKEN de siempre, o
- *   - x-ebooks-token: un token de subida que SOLO sirve aquí. Se activa con
+ *   - x-ebooks-token con un código del panel del Aula: un administrador lo
+ *     genera en /aula/admin (botón «Código para subir ebooks»), dura 6 horas
+ *     y queda en la bitácora (lib/ebooks.js, crearCodigoDeSubida), o
+ *   - x-ebooks-token con un token de subida que SOLO sirve aquí. Se activa con
  *     EBOOKS_UPLOAD_TOKEN (32 caracteres o más) y EBOOKS_UPLOAD_HASTA (fecha
  *     y hora ISO, p. ej. 2026-12-28T23:59:00-05:00): pasada esa hora deja de
  *     funcionar aunque siga puesto. Ninguna otra ruta lo acepta. Así se
@@ -23,7 +26,7 @@
 import { timingSafeEqual } from 'node:crypto';
 import express from 'express';
 import {
-  ebookALaVenta, ebooksConPdf, esEbook, guardarPdf, idsDeEbooks, leerDescarga, leerPdf,
+  codigoDeSubidaValido, ebookALaVenta, ebooksConPdf, esEbook, guardarPdf, idsDeEbooks, leerDescarga, leerPdf,
   pdfListo, pedidoIncluye, registroDelPdf,
 } from '../lib/ebooks.js';
 
@@ -68,6 +71,7 @@ export function crearRutasDeEbooks({ query, adminToken = process.env.ADMIN_TOKEN
     const subida = req.headers['x-ebooks-token'];
     const t = estadoDelTokenDeSubida(env, ahora());
     if (t.activo && subida && igual(subida, t.token)) { req.quienSube = 'token de subida'; return next(); }
+    if (subida && codigoDeSubidaValido(subida, ahora())) { req.quienSube = 'código del panel'; return next(); }
     return res.status(401).json({ error: 'No autorizado' });
   };
 

@@ -31,6 +31,7 @@ import { adminCorreosRouter } from './admin-correos.js';
 import { attachSession, requireAdmin, requireDocente, requireUser } from './middleware.js';
 import { precioPublicoRouter } from './precio-publico.js';
 import { adminComunidadRouter } from './admin-comunidad.js';
+import { adminEbooksRouter } from './admin-ebooks.js';
 import {
   avisosRouter, muroRouter, perfilRouter, proyectosRouter, publicacionesRouter, redRouter, salasRouter,
 } from './comunidad.js';
@@ -104,6 +105,8 @@ export function createAulaRouter({
   // Correos automáticos y campañas escritas en el panel.
   admin.use('/correos', adminCorreosRouter(deps));
   admin.use('/', adminComunidadRouter());
+  // Código de 6 horas para subir los PDF de los ebooks (routes/ebooks.js).
+  admin.use('/ebooks', adminEbooksRouter());
   router.use('/admin', requireAdmin, admin);
 
   router.use((_req, _res, next) => next(notFound('Esta ruta del aula no existe.')));
