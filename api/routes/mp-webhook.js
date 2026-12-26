@@ -225,9 +225,13 @@ export async function mpWebhookRoute(req, res) {
       try {
         // Diseño común de los correos (lib/aula/correo-diseno.js).
         const sitio = String(process.env.SITE_URL || 'https://edvanta.co').replace(/\/+$/, '');
+        // El PDF lo entrega la API. En producción el sitio es estático
+        // (Amplify) y no atiende /api/*: el enlace va a API_URL, la misma
+        // dirección a la que Mercado Pago manda este aviso.
+        const api = String(process.env.API_URL || sitio).replace(/\/+$/, '');
         const descargas = downloadableIds
           .map((id) => (esEbook(id)
-            ? { name: ebookALaVenta(id).name.replace(/^Ebook: /, ''), url: enlaceDeDescarga({ sitio, pago: pid, id }) }
+            ? { name: ebookALaVenta(id).name.replace(/^Ebook: /, ''), url: enlaceDeDescarga({ sitio: api, pago: pid, id }) }
             : getDownload(id)))
           .filter((d) => d?.url);
         const html = cartaCorreo({

@@ -3,7 +3,9 @@
  * cobrar y entregar (api/routes/ebooks.js). Solo sube los que faltan o
  * cambiaron (compara la huella SHA-256 con la del servidor).
  *
- *   ADMIN_TOKEN=… node scripts/ebooks/subir-ebooks.mjs [--api https://edvanta.co] [--solo slug] [--prueba]
+ *   ADMIN_TOKEN=… node scripts/ebooks/subir-ebooks.mjs [--api https://api.edvanta.co] [--solo slug] [--prueba]
+ *   (la API vive en api.edvanta.co: el sitio edvanta.co es estático en Amplify
+ *   y no atiende /api/*)
  *
  * --prueba dice qué subiría sin subir nada. Los PDF salen de
  * salida/ebooks/pdf/<colección>/<ebook>.pdf (npm run ebooks).
@@ -15,7 +17,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const arg = (n, d = null) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : d; };
-const API = String(arg('--api', process.env.EDVANTA_API || 'https://edvanta.co')).replace(/\/+$/, '');
+const API = String(arg('--api', process.env.EDVANTA_API || 'https://api.edvanta.co')).replace(/\/+$/, '');
 const SOLO = arg('--solo');
 const PRUEBA = process.argv.includes('--prueba');
 // Sin token propio se manda uno de relleno: un proxy que guarda la clave la pone.

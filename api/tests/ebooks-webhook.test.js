@@ -53,6 +53,19 @@ describe('el aviso de pago de un ebook', () => {
     expect(leerDescarga(decodeURIComponent(t))).toEqual({ pago: 555, id: ID });
   });
 
+  it('el enlace va a la API (API_URL), no al sitio estático', async () => {
+    process.env.API_URL = 'https://api.edvanta.co/';
+    process.env.SITE_URL = 'https://edvanta.co';
+    try {
+      await avisar();
+      expect(enviados[0].html).toContain('https://api.edvanta.co/api/ebooks/descargar?t=');
+      expect(enviados[0].html).not.toContain('https://edvanta.co/api/ebooks/descargar');
+    } finally {
+      delete process.env.API_URL;
+      delete process.env.SITE_URL;
+    }
+  });
+
   it('no repite el correo si Mercado Pago vuelve a avisar el mismo pago', async () => {
     estado.enviadoAntes = true;
     await avisar();

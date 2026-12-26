@@ -355,12 +355,16 @@ En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
   (`/api/ebooks/descargar?t=<pago>.<ebook>.<firma>`). El enlace no vence:
   cada vez que se abre, el servidor comprueba la firma y que ese pago esté
   aprobado y traiga ese ebook, y entrega el PDF desde el almacenamiento
-  privado. La firma usa `EBOOKS_SECRET` o, si no está, `JWT_SECRET`; sin
+  privado. El enlace va a `API_URL` (la misma dirección a la que avisa
+  Mercado Pago): el sitio edvanta.co es estático en Amplify y no atiende
+  `/api/*`, así que en producción `API_URL` debe ser `https://api.edvanta.co`
+  (`/api/health` la muestra). La firma usa `EBOOKS_SECRET` o, si no está, `JWT_SECRET`; sin
   ninguno de los dos no se pueden firmar enlaces. Código en `api/lib/ebooks.js`
   y `api/routes/ebooks.js`.
 - **Subir los PDF**: viven en el almacenamiento del Aula (el volumen
   `aula-files` o S3 con `AULA_S3_BUCKET`), en `ebooks/<id>.pdf`. Se suben con
-  `ADMIN_TOKEN=… npm run ebooks:subir` (opciones: `--api https://edvanta.co`,
+  `ADMIN_TOKEN=… npm run ebooks:subir` (opciones: `--api` con la dirección
+  de la API, por defecto `https://api.edvanta.co`;
   `--solo <slug>`, `--prueba`), que compara el sha256 con lo que ya hay
   (`GET /api/admin/ebooks`) y sube solo lo nuevo o cambiado
   (`PUT /api/admin/ebooks/<id>`). Los PDF nunca van al repositorio (es
