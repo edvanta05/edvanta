@@ -1,0 +1,74 @@
+{
+  "/img/clases/biosimilar-liraglutida-concentracion-en-sangre.webp": {
+    "alto": 364,
+    "ancho": 672,
+    "archivo": "fphar-11-610880-g002.jpg",
+    "credito": {
+      "fuente": "Mai G, Fan L, Li M, et al. Front Pharmacol. 2021;11:610880, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fphar.2020.610880"
+    },
+    "pmcid": "PMC7878668",
+    "recorte": null
+  },
+  "/img/clases/biosimilar-evidencia-frente-a-referencia.webp": {
+    "alto": 219,
+    "ancho": 767,
+    "archivo": "pharmaceuticals-17-00235-g002.jpg",
+    "credito": {
+      "fuente": "Mascarenhas-Melo F, Diaz M, Gonçalves MBS, et al. Pharmaceuticals (Basel). 2024;17(2):235, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ph17020235"
+    },
+    "pmcid": "PMC10892806",
+    "recorte": null
+  },
+  "/img/clases/motivos-para-pedir-informacion-medica.webp": {
+    "alto": 378,
+    "ancho": 709,
+    "archivo": "43441_2022_385_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Jindia L, Keane S, Wnorowski S, et al. Ther Innov Regul Sci. 2022;56(3):483–91, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s43441-022-00385-1"
+    },
+    "pmcid": "PMC8964574",
+    "recorte": null
+  },
+  "/img/clases/glp1-habitos-para-reducir-molestias-digestivas.webp": {
+    "alto": 832,
+    "ancho": 724,
+    "archivo": "jcm-12-00145-g001.jpg",
+    "credito": {
+      "fuente": "Gorgojo-Martínez JJ, Mezquita-Raya P, Carretero-Gómez J, et al. J Clin Med. 2022;12(1):145, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/jcm12010145"
+    },
+    "pmcid": "PMC9821052",
+    "recorte": null
+  },
+  "/img/clases/biosimilar-liraglutida-peso-eje-recortado.webp": {
+    "alto": 431,
+    "ancho": 732,
+    "archivo": "40842_2025_219_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Ghosh S, Sethi B, Kalra S, et al. Cardiovasc Diabetol Endocrinol Rep. 2025;11:6, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s40842-025-00219-7"
+    },
+    "pmcid": "PMC11964147",
+    "recorte": null
+  },
+  "/img/clases/calidad-de-las-respuestas-de-informacion-medica.webp": {
+    "alto": 495,
+    "ancho": 709,
+    "archivo": "43441_2022_385_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Jindia L, Keane S, Wnorowski S, et al. Ther Innov Regul Sci. 2022;56(3):483–91, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s43441-022-00385-1"
+    },
+    "pmcid": "PMC8964574",
+    "recorte": null
+  }
+}
