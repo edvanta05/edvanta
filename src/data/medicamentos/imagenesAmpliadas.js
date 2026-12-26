@@ -54,7 +54,7 @@ export const IMAGENES_AMPLIADAS = {
   },
   "diltiazem": {
     "src": "/img/clases/pulso-lento-con-carvedilol-y-verapamilo.webp",
-    "alt": "Electrocardiograma con pocos latidos, muy separados entre sí, y ondas altas y puntiagudas en varias derivaciones.",
+    "alt": "Electrocardiograma con pocos latidos muy separados entre sí y ondas altas y puntiagudas.",
     "ancho": 750,
     "alto": 398,
     "credito": {
@@ -80,7 +80,7 @@ export const IMAGENES_AMPLIADAS = {
   },
   "nebivolol": {
     "src": "/img/clases/bradicardia-sinusal-con-betabloqueador.webp",
-    "alt": "Electrocardiograma con latidos regulares y muy separados entre sí; cada uno tiene su onda previa.",
+    "alt": "Electrocardiograma con latidos regulares y separados; antes de cada pico alto hay una onda pequeña.",
     "ancho": 1400,
     "alto": 751,
     "credito": {
@@ -93,14 +93,14 @@ export const IMAGENES_AMPLIADAS = {
   },
   "ranolazina": {
     "src": "/img/clases/coronaria-casi-cerrada.webp",
-    "alt": "Radiografía de las arterias del corazón con contraste oscuro. Una flecha roja gruesa apunta a un tramo donde la arteria casi desaparece.",
+    "alt": "Imagen de una arteria del corazón dibujada con contraste; una flecha señala un punto donde el vaso casi desaparece.",
     "ancho": 547,
     "alto": 526,
     "credito": {
       "fuente": "Pallangyo P, Bhalia S, Longopa G, et al. J Investig Med High Impact Case Rep. 2020;8:2324709620918552, figura 3",
       "url": "https://doi.org/10.1177/2324709620918552",
       "licencia": "CC BY 4.0",
-      "cambios": "Recorte: se quitó el borde con texto del equipo. Se convirtió a formato web.",
+      "cambios": "Sin cambios en la figura; se convirtió a formato web.",
       "urlLicencia": "https://creativecommons.org/licenses/by/4.0/deed.es"
     }
   },
@@ -158,7 +158,7 @@ export const IMAGENES_AMPLIADAS = {
   },
   "verapamilo": {
     "src": "/img/clases/pulso-lento-con-carvedilol-y-verapamilo.webp",
-    "alt": "Electrocardiograma con pocos latidos, muy separados entre sí, y ondas altas y puntiagudas en varias derivaciones.",
+    "alt": "Electrocardiograma con pocos latidos muy separados entre sí y ondas altas y puntiagudas.",
     "ancho": 750,
     "alto": 398,
     "credito": {
@@ -171,27 +171,27 @@ export const IMAGENES_AMPLIADAS = {
   },
   "nitroglicerina": {
     "src": "/img/clases/coronaria-casi-cerrada.webp",
-    "alt": "Radiografía de las arterias del corazón con contraste oscuro. Una flecha roja gruesa apunta a un tramo donde la arteria casi desaparece.",
+    "alt": "Imagen de una arteria del corazón dibujada con contraste; una flecha señala un punto donde el vaso casi desaparece.",
     "ancho": 547,
     "alto": 526,
     "credito": {
       "fuente": "Pallangyo P, Bhalia S, Longopa G, et al. J Investig Med High Impact Case Rep. 2020;8:2324709620918552, figura 3",
       "url": "https://doi.org/10.1177/2324709620918552",
       "licencia": "CC BY 4.0",
-      "cambios": "Recorte: se quitó el borde con texto del equipo. Se convirtió a formato web.",
+      "cambios": "Sin cambios en la figura; se convirtió a formato web.",
       "urlLicencia": "https://creativecommons.org/licenses/by/4.0/deed.es"
     }
   },
   "isosorbide": {
     "src": "/img/clases/arterias-del-corazon-con-obstrucciones.webp",
-    "alt": "Radiografía de las arterias del corazón llenas de contraste. Cuatro flechas de colores señalan distintos puntos.",
+    "alt": "Arterias del corazón vistas con contraste; dos flechas de colores señalan puntos estrechados.",
     "ancho": 1400,
     "alto": 1320,
     "credito": {
       "fuente": "Khan A, Elmobark M, Chen X, et al. Cureus. 2026;18(10):e117717, figura 2",
       "url": "https://doi.org/10.7759/cureus.117717",
       "licencia": "CC BY 4.0",
-      "cambios": "",
+      "cambios": "Sin cambios en la figura; se convirtió a formato web.",
       "urlLicencia": "https://creativecommons.org/licenses/by/4.0/deed.es"
     }
   },
@@ -244,6 +244,32 @@ export const IMAGENES_AMPLIADAS = {
       "url": "https://doi.org/10.1002/deo2.70269",
       "licencia": "CC BY 4.0",
       "cambios": "",
+      "urlLicencia": "https://creativecommons.org/licenses/by/4.0/deed.es"
+    }
+  },
+  "pioglitazona": {
+    "src": "/img/clases/edema-por-insulina-glargina.webp",
+    "alt": "Dos fotografías de los pies de la misma persona: A, con los tobillos hinchados; B, sin hinchazón y con sandalias.",
+    "ancho": 700,
+    "alto": 319,
+    "credito": {
+      "fuente": "Wood J, Samji V, Celi FS, et al. JCEM Case Rep. 2023;2(1):luad158, figura 1",
+      "url": "https://doi.org/10.1210/jcemcr/luad158",
+      "licencia": "CC BY 4.0",
+      "cambios": "Sin cambios en la figura; se convirtió a formato web.",
+      "urlLicencia": "https://creativecommons.org/licenses/by/4.0/deed.es"
+    }
+  },
+  "tiotropio": {
+    "src": "/img/clases/pulmones-muy-inflados-en-radiografia.webp",
+    "alt": "Radiografía de tórax con los pulmones muy grandes y oscuros y los músculos de la base aplanados.",
+    "ancho": 551,
+    "alto": 522,
+    "credito": {
+      "fuente": "Ragnoli B, Pochetti P, Veselagu X, et al. Diagnostics (Basel). 2026;16(9):1329, figura 1",
+      "url": "https://doi.org/10.3390/diagnostics16091329",
+      "licencia": "CC BY 4.0",
+      "cambios": "Sin cambios en la figura; se convirtió a formato web.",
       "urlLicencia": "https://creativecommons.org/licenses/by/4.0/deed.es"
     }
   }

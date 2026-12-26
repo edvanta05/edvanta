@@ -1,0 +1,134 @@
+{
+  "/img/clases/arco-corneal-por-colesterol.webp": {
+    "alto": 693,
+    "ancho": 714,
+    "archivo": "gr2.jpg",
+    "credito": {
+      "fuente": "Young L, Brown EE, Martin SS. JACC Case Rep. 2022;4(23):101666, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.jaccas.2022.10.005"
+    },
+    "pmcid": "PMC9730161",
+    "recorte": null
+  },
+  "/img/clases/arteria-coronaria-con-placa.webp": {
+    "alto": 559,
+    "ancho": 750,
+    "archivo": "pone.0207943.g001.jpg",
+    "credito": {
+      "fuente": "Lindeman JH, Hulsbos L, van den Bogaerdt AJ, et al. PLoS One. 2018;13(11):e0207943, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0207943"
+    },
+    "pmcid": "PMC6258539",
+    "recorte": null
+  },
+  "/img/clases/arterias-del-corazon-con-obstrucciones.webp": {
+    "alto": 1320,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000117717-i02.webp",
+    "credito": {
+      "fuente": "Khan A, Elmobark M, Chen X, et al. Cureus. 2026;18(10):e117717, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.117717"
+    },
+    "pmcid": "PMC13746131",
+    "recorte": null
+  },
+  "/img/clases/coronaria-antes-y-despues-del-stent.webp": {
+    "alto": 375,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000032768-i01.jpg",
+    "credito": {
+      "fuente": "Yamaguchi S, Shimabukuro M. Cureus. 2022;14(12):e32768, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.32768"
+    },
+    "pmcid": "PMC9775000",
+    "recorte": null
+  },
+  "/img/clases/coronaria-casi-cerrada.webp": {
+    "alto": 526,
+    "ancho": 547,
+    "archivo": "10.1177_2324709620918552-fig3.jpg",
+    "credito": {
+      "fuente": "Pallangyo P, Bhalia S, Longopa G, et al. J Investig Med High Impact Case Rep. 2020;8:2324709620918552, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1177/2324709620918552"
+    },
+    "pmcid": "PMC7218459",
+    "recorte": "0,22,547,548"
+  },
+  "/img/clases/fibras-de-musculo-muertas-con-simvastatina.webp": {
+    "alto": 347,
+    "ancho": 473,
+    "archivo": "13256_2016_1169_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Frydrychowicz C, Pasieka B, Pierer M, et al. J Med Case Rep. 2017;11:8, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s13256-016-1169-z"
+    },
+    "pmcid": "PMC5209950",
+    "recorte": "0,0,473,347"
+  },
+  "/img/clases/placas-coronarias-vistas-con-luz.webp": {
+    "alto": 998,
+    "ancho": 673,
+    "archivo": "pone.0167645.g002.jpg",
+    "credito": {
+      "fuente": "Suzuki K, Takano H, Kubota Y, et al. PLoS One. 2016;11(12):e0167645, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0167645"
+    },
+    "pmcid": "PMC5147949",
+    "recorte": "0,0,673,998"
+  },
+  "/img/clases/pulso-lento-con-carvedilol-y-verapamilo.webp": {
+    "alto": 398,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000040176-i01.jpg",
+    "credito": {
+      "fuente": "Patel K, Singh V, Bissonette A. Cureus. 2023;15(6):e40176, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.40176"
+    },
+    "pmcid": "PMC10277163",
+    "recorte": "0,0,750,398"
+  },
+  "/img/clases/resonancia-de-muslos-con-dano-muscular.webp": {
+    "alto": 346,
+    "ancho": 709,
+    "archivo": "12883_2019_1490_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Nersesjan V, Hansen K, Krag T, et al. BMC Neurol. 2019;19:247, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12883-019-1490-4"
+    },
+    "pmcid": "PMC6806583",
+    "recorte": "0,814,709,1160"
+  },
+  "/img/clases/xantoma-en-el-tendon-de-aquiles.webp": {
+    "alto": 459,
+    "ancho": 714,
+    "archivo": "gr3.jpg",
+    "credito": {
+      "fuente": "Young L, Brown EE, Martin SS. JACC Case Rep. 2022;4(23):101666, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.jaccas.2022.10.005"
+    },
+    "pmcid": "PMC9730161",
+    "recorte": null
+  },
+  "/img/clases/xantomas-en-rodillas-y-codos.webp": {
+    "alto": 572,
+    "ancho": 709,
+    "archivo": "CCR3-11-e7024-g001.jpg",
+    "credito": {
+      "fuente": "Chamli A, Zaouak A, Frioui R, et al. Clin Case Rep. 2023;11(3):e7024, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1002/ccr3.7024"
+    },
+    "pmcid": "PMC9984865",
+    "recorte": null
+  }
+}

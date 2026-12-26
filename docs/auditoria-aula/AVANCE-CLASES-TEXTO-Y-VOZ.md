@@ -222,8 +222,26 @@ Unidad 4 completa (26-dic-2026). Puntos para la lectura clínica de las cuatro c
 
 Interacciones de amiodarona: bajar la digoxina a la mitad sale de una revisión de 2024 (Șorodoc); las fichas piden medir niveles y ajustar, sin cifra. El tope de 20 mg de simvastatina sale de la ficha española de ezetimiba/simvastatina. Las tres imágenes ya se usan en clases de Insuficiencia Cardíaca e Hipertensión y ninguna es de una persona con amiodarona: los pies lo dicen.
 
+## Farmacología Cardiovascular, unidad 5 (26-dic-2026, sin publicar)
+
+Dislipidemias y seguridad farmacológica: 4 de 7 clases escritas con la plantilla final. Faltan «Fármacos cardiovasculares en ERC, embarazo, adulto mayor y perioperatorio», «Farmacovigilancia de medicamentos cardiovasculares en Colombia» y el caso integrador. La migración (281) se genera cuando se apruebe publicar.
+
+| Curso | Clase | Control automático | Lectura clínica de Karla | Audio |
+|---|---|---|---|---|
+| Farmacología Cardiovascular, unidad 5 | Introducción a la unidad: metabolismo lipídico y metas de colesterol LDL | Pasa | Pendiente | Pendiente |
+| Farmacología Cardiovascular, unidad 5 | Estatinas: mecanismo, intensidad y uso clínico | Pasa | Pendiente | Pendiente |
+| Farmacología Cardiovascular, unidad 5 | Terapias no estatínicas: ezetimiba, ácido bempedoico, iPCSK9 e inclisirán | Pasa | Pendiente | Pendiente |
+| Farmacología Cardiovascular, unidad 5 | Miopatía por estatinas e interacciones | Pasa | Pendiente | Pendiente |
+
+Puntos para la lectura clínica:
+
+- **Metas de colesterol LDL.** No se abrieron las guías ESC/EAS 2019 ni su actualización de 2025. Las cifras (menos de 55 en riesgo muy alto, menos de 40 en riesgo extremo) salen de una comparación de guías publicada en Global Heart en 2026. Falta contrastarlas con la guía colombiana vigente.
+- **Eficacia de las terapias nuevas.** Las cifras de ácido bempedoico (CLEAR Outcomes) e inclisirán vienen de las fichas técnicas europeas, no de los ensayos originales. De evolocumab no se da cifra de reducción.
+- **Miopatía.** La frecuencia de intolerancia varía entre fuentes: 9 % en el meta-análisis de Bytyçi y del 10 al 25 % en la revisión de mecanismos. La clase explica de dónde viene la diferencia.
+- Tres imágenes son de hipercolesterolemia familiar grave (xantomas, arco corneal) y una es de daño muscular real; los pies aclaran que no corresponden a los personajes de las clases.
+
 ## Artículos y fichas de medicamentos (26-dic-2026, sin publicar)
 
 - **Imágenes en artículos.** El plan está en `seo/articulos/imagenes-de-articulos.txt` (artículo, sección, imagen y pie). `node scripts/imagenes-en-articulos.mjs` las coloca con crédito y licencia, sin duplicar.
 - **Artículos con citas numeradas.** Omeprazol, metformina y atorvastatina: se numeraron las citas y se quitó de las fuentes el libro de Cipolle donde el texto no lo usaba. Furosemida se reescribió completo; se citó la guía ESC 2021 que ya estaba en sus fuentes, sin volver a abrirla.
-- **Fichas ampliadas.** `src/data/medicamentos/ampliadas.js`: 24 de 100. La segunda tanda (26-dic-2026): aspirina, nifedipino, verapamilo, nitroglicerina, isosorbide, clonidina, fenofibrato, gemfibrozilo, glimepirida, pantoprazol, famotidina y escitalopram. La hidralazina quedó fuera: en CIMA solo hay prospecto del inyectable. Fuente: prospecto de CIMA leído. Siguen fuera de Google hasta que Karla las lea y se agreguen a `FICHAS_REESCRITAS`. Después de cambiar una imagen: `node scripts/generar-imagenes-de-fichas.mjs`.
+- **Fichas ampliadas.** `src/data/medicamentos/ampliadas.js`: 36 de 100. La tercera tanda (26-dic-2026): formoterol, paroxetina, citalopram, venlafaxina, duloxetina, mirtazapina, bupropión, risperidona, olanzapina, pioglitazona, acarbosa y tiotropio. No se amplió sertralina porque no está en el catálogo de 100 fichas. La segunda tanda (26-dic-2026): aspirina, nifedipino, verapamilo, nitroglicerina, isosorbide, clonidina, fenofibrato, gemfibrozilo, glimepirida, pantoprazol, famotidina y escitalopram. La hidralazina quedó fuera: en CIMA solo hay prospecto del inyectable. Fuente: prospecto de CIMA leído. Siguen fuera de Google hasta que Karla las lea y se agreguen a `FICHAS_REESCRITAS`. Después de cambiar una imagen: `node scripts/generar-imagenes-de-fichas.mjs`.
