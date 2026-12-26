@@ -10,7 +10,7 @@
 
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { CalendarClock, UserCheck, Video } from 'lucide-react';
+import { CalendarClock, UserCheck } from 'lucide-react';
 import { Boton, Flecha, HeroeFoto } from '../components/edvanta/instituciones';
 import { Chips, Dos, Pagina, Pg } from '../components/edvanta/carrera';
 import { WEBINARS, CLUSTERS, clusterPorSlug, rutaWebinar } from '../data/edvanta/comunidadWebinars';
@@ -53,8 +53,6 @@ export default function WebinarsIndex() {
           carpeta="/img/recursos"
           foto="webinars"
           alt="Profesional con bata blanca habla ante un micrófono, con un portátil al frente"
-          icono={Video}
-          etiqueta="Ciclo Edvanta"
           talla="sm"
           titulo={<Dos a="Webinars para químicos farmacéuticos" b="y equipos de salud" />}
           lead="Sesiones en vivo para resolver un problema concreto de farmacia clínica, calidad, regulatorio, carrera o formación de equipos."

@@ -8,7 +8,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { CalendarCheck, Clock, Dumbbell, Footprints, Gauge } from 'lucide-react';
+import { CalendarCheck, Clock, Dumbbell, Gauge } from 'lucide-react';
 import FstHeader from '../components/fst/FstHeader';
 import FstFooter from '../components/fst/FstFooter';
 import ChallengeCard from '../components/retos/ChallengeCard';
@@ -108,8 +108,6 @@ export default function RetosIndex() {
             imagenes={FOTOS}
             ficha={{ icono: CalendarCheck, linea: 'Empiezas cualquier día', destacado: 'Una semana por reto' }}
             migas={[{ to: '/feliz-sin-tiroides', label: 'Feliz Sin Tiroides' }, { to: '/academia', label: 'Academia' }, { label: 'Retos' }]}
-            icono={Footprints}
-            etiqueta="Retos FST"
             titulo={<>Siete días de movimiento, <em>a tu medida</em></>}
             lead="Elige tu objetivo y sigue un video por día: Pilates, caminata, fuerza o movilidad. Guardas tu avance con tu cuenta."
             acciones={(

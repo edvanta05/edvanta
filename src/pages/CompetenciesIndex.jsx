@@ -89,8 +89,6 @@ export default function CompetenciesIndex() {
           ancho={960}
           alto={768}
           alt="Un profesional con bata conversa con dos colegas en una sala de trabajo"
-          icono={Target}
-          etiqueta="Competencias"
           titulo={<>Competencias farmacéuticas: <em>qué aprender y dónde usarlo</em></>}
           talla="sm"
           lead="Busca una competencia y mira qué carreras la piden, qué rutas la practican y qué cursos la enseñan."

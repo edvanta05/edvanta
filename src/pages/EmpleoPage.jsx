@@ -15,7 +15,7 @@
 
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { BadgeCheck, Briefcase, Gauge, Mail } from 'lucide-react';
+import { BadgeCheck, Gauge, Mail } from 'lucide-react';
 import PublicarVacanteForm from '../components/edvanta/vacantes';
 import { Boton, CajaFormulario, HeroeFoto, Titulo } from '../components/edvanta/instituciones';
 import { Cargando, Dos, Filas, Pagina, Pestanas, Pg, Recorrido, Vacio } from '../components/edvanta/carrera';
@@ -142,8 +142,6 @@ export default function EmpleoPage() {
           carpeta="/img/recursos"
           foto="empleo"
           alt="Profesional sonriente con una carpeta de cuero en las manos, junto a un escritorio con un portátil"
-          icono={Briefcase}
-          etiqueta="Centro de empleo"
           titulo={<Dos a="De tu hoja de vida" b="a tu próxima vacante" />}
           lead="Cada paso del proceso tiene su herramienta. Empieza por donde estás: armar la hoja de vida, escribir el correo, buscar la vacante o hacerte visible para las empresas."
           acciones={(

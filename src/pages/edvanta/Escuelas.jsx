@@ -9,7 +9,6 @@
  */
 
 import { useEffect, useMemo } from 'react';
-import { GraduationCap } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
@@ -40,8 +39,6 @@ export default function Escuelas() {
           ancho={1920}
           alto={768}
           alt="Tres profesionales de la salud, dos con uniforme y bata y uno de traje"
-          icono={GraduationCap}
-          etiqueta="Escuelas de Edvanta"
           titulo={<>Cinco escuelas, <em>una sola Edvanta</em></>}
           lead="Cada escuela reúne los cursos, guías y servicios de un campo del trabajo farmacéutico. Elige la tuya."
           acciones={(

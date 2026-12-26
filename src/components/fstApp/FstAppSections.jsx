@@ -87,7 +87,6 @@ export function FstDashboard() {
   return (
     <>
       <PageHeading
-        eyebrow="Panel personal"
         title={`Buenos días, ${firstName}`}
         description="¿Cómo podemos ayudarte hoy?"
       />
@@ -563,7 +562,7 @@ export function FstProfile() {
 
   return (
     <>
-      <PageHeading eyebrow="Perfil" title="Tu información" description="Toda la información es opcional y editable. No se usa para diagnosticar." />
+      <PageHeading title="Tu información" description="Toda la información es opcional y editable. No se usa para diagnosticar." />
       {message && <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm font-semibold text-emerald-800">{message}</div>}
       {error && <div className="mt-4 rounded-xl border border-rose-200 bg-rose-50 p-3 text-sm font-semibold text-rose-700">{error}</div>}
 
@@ -718,7 +717,7 @@ export function FstProgress() {
 
   return (
     <>
-      <PageHeading eyebrow="Progreso" title="Tus registros y tendencias" description="Observa patrones sin culpa. Una asociación observada no significa que una variable sea la causa de la otra." />
+      <PageHeading title="Tus registros y tendencias" description="Observa patrones sin culpa. Una asociación observada no significa que una variable sea la causa de la otra." />
       <div className="grid gap-4 lg:grid-cols-3">
         <Panel title="Tendencias de síntomas" description={`Últimos ${range} días`} icon={Activity} action={
           <div className="flex gap-1">

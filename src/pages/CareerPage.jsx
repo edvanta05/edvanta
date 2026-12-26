@@ -6,7 +6,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { Navigate, useParams } from 'react-router-dom';
-import { Compass, GraduationCap } from 'lucide-react';
+import { GraduationCap } from 'lucide-react';
 import { Boton, HeroeMarco } from '../components/edvanta/instituciones';
 import {
   Cargando, Cierre, Encabezado, Filas, Lista, Numerada, Pagina, Pg, Preguntas, Vacio,
@@ -172,8 +172,6 @@ export default function CareerPage() {
           ancho={960}
           alto={768}
           alt="Profesional con bata blanca y brazos cruzados, sonriente, frente a un edificio de vidrio"
-          icono={Compass}
-          etiqueta={career.family?.name || 'Carrera farmacéutica'}
           talla="sm"
           titulo={career.name}
           lead={career.headline}

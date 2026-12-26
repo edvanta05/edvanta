@@ -62,10 +62,9 @@ export function EnDosTonos({ children }) {
 }
 
 /** El texto de los héroes de este archivo. */
-function TextoHeroe({ icono: Icono, etiqueta, titulo, talla = '', lead, buscador, acciones, puntos = [], children }) {
+function TextoHeroe({ titulo, talla = '', lead, buscador, acciones, puntos = [], children }) {
   return (
     <div className="tx">
-      {etiqueta && <span className="ey">{Icono && <Icono className="i" aria-hidden="true" />}{etiqueta}</span>}
       <h1 className={`h1 ${talla}`.trim()}>{titulo}</h1>
       {lead && <p className="ld">{lead}</p>}
       {buscador && <BuscadorHeroe {...buscador} />}
@@ -218,9 +217,9 @@ export function TarjetaCurso({ curso, etiqueta, nivel: Nivel = 'h3', ...rest }) 
         ? <img src={curso.coverUrl} srcSet={srcSet} sizes={srcSet ? '(max-width: 640px) 90vw, (max-width: 1080px) 45vw, 420px' : undefined} width="1440" height="810" alt="" onError={() => setSinFoto(true)} loading="lazy" decoding="async" />
         : <span className="cat-sin" aria-hidden="true"><Icono className="i" /></span>}
       <div>
-        {etiqueta && <span className="lb">{etiqueta}</span>}
         <Nivel><Link to={curso.to} className="cat-todo">{tituloCorto(curso.title)}</Link></Nivel>
         <ul className="mt">
+          {etiqueta && <li>{etiqueta}</li>}
           {dura && <li><Clock className="i" aria-hidden="true" />{dura}</li>}
           {curso.lessons > 0 && <li><BookOpen className="i" aria-hidden="true" />{cuantos(curso.lessons, 'clase', 'clases')}</li>}
         </ul>

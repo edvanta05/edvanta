@@ -17,12 +17,13 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight, Building2, Download, Heart, HeartPulse, HelpCircle, Layers, MessageCircle, Pill, ShieldCheck, Stethoscope, Users,
+  ArrowRight, Building2, Download, HeartPulse, HelpCircle, Layers, MessageCircle, Pill, ShieldCheck, Stethoscope,
+  Users,
 } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
-  Antetitulo, Aviso, Boton, Flotante, HERRAMIENTAS, HeroFoto, Icono, ListaSi, Migas, Pasos, Pg, Preguntas, RutasPorCondicion,
+  Aviso, Boton, Flotante, HERRAMIENTAS, HeroFoto, Icono, ListaSi, Migas, Pasos, Pg, Preguntas, RutasPorCondicion,
 } from '../../components/contigo/PacientesPg';
 import {
   EncuestaRapida, FilaDeCatalogo, ServiciosPlegados, TarjetaArticulo, TarjetaLibro, useArticulosRecientes,
@@ -269,7 +270,6 @@ export default function ContigoHome() {
             alt={CONTIGO_HEROE.alt}
             flotante={<Flotante icono={Download} {...CONTIGO_HEROE.flotante} />}
           >
-            <Antetitulo icono={Heart}>{CONTIGO_HEROE.eyebrow}</Antetitulo>
             <h1 className="h1 md">{CONTIGO_HEROE.titulo[0]}<em>{CONTIGO_HEROE.titulo[1]}</em></h1>
             <p className="ld">{CONTIGO_HEROE.lead}</p>
             <div className="act">
@@ -339,7 +339,6 @@ export default function ContigoHome() {
 
         <ServiciosPlegados
           id="servicios"
-          eyebrow="Edvanta Contigo"
           titulo="Atención, herramientas y planes"
           servicios={servicios}
           anclas={{ 'mi-cuidado': 'mi-cuidado' }}

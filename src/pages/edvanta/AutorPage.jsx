@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { BookOpen, GraduationCap, MapPin, PenLine } from 'lucide-react';
+import { BookOpen, GraduationCap, MapPin } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import { Boton, Flecha } from '../../components/edvanta/instituciones';
@@ -79,8 +79,6 @@ export default function AutorPage() {
           ancho={800}
           alto={1000}
           alt="Retrato profesional de Karla Melissa Hernández Salcedo"
-          icono={PenLine}
-          etiqueta="Autora y revisora clínica"
           titulo={<>Karla Melissa <em>Hernández Salcedo</em></>}
           talla="md"
           lead={AUTORA_PERFIL.resumen}

@@ -1,6 +1,5 @@
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ShieldCheck } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import { Boton, HeroeFoto } from '../../components/edvanta/instituciones';
@@ -84,8 +83,6 @@ export default function PaginaEditorial({ slug }) {
   }
 
   const heroe = {
-    icono: ShieldCheck,
-    etiqueta: pagina.eyebrow,
     titulo: <EnDosTonos>{pagina.h1}</EnDosTonos>,
     talla: 'md',
     lead: pagina.lead,

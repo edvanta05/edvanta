@@ -9,7 +9,7 @@
  */
 
 import { useEffect, useMemo, useState } from 'react';
-import { Check, Copy, Download, Lightbulb, MonitorSmartphone, Printer, RotateCcw, SquareStack } from 'lucide-react';
+import { Check, Copy, Download, MonitorSmartphone, Printer, RotateCcw, SquareStack } from 'lucide-react';
 import { Boton, CajaFormulario, Titulo } from '../components/edvanta/instituciones';
 import { Dos, Encabezado, HeroeSimple, Lista, Numerada, Pagina, Pg } from '../components/edvanta/carrera';
 import { waLink, EDVANTA_COMMUNITY_URL } from '../config/links';
@@ -111,8 +111,6 @@ export default function EmprendimientosPage() {
           ancho={1440}
           alto={810}
           alt="Tres profesionales farmacéuticos revisando un producto frente a un tablero con los pasos del proyecto: idea, desarrollo, validación e impacto en salud"
-          icono={Lightbulb}
-          etiqueta="Emprendimiento"
           talla="sm"
           titulo={<Dos a="Lleva tu conocimiento farmacéutico" b="a un proyecto" />}
           lead="Ordena tu idea con un Lean Canvas guiado, arma tu pitch de 30 segundos y muéstrala en la comunidad."

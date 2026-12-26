@@ -56,19 +56,6 @@
 
 /* ── Tipografía ────────────────────────────────────────────── */
 
-.exp-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin: 0;
-  color: var(--exp-turquesa);
-  font-family: var(--exp-display);
-  font-size: 0.75rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
 .exp-h2 {
   margin: 0;
   color: var(--exp-azul-hondo);
@@ -161,7 +148,6 @@
   color: rgba(8, 46, 134, 0.08);
   pointer-events: none;
 }
-.exp-eyebrow--hero { margin-bottom: 10px; }
 .exp-hero__titulo {
   position: relative;
   max-width: 30ch;
@@ -691,7 +677,7 @@
 }
 .exp-tarjeta__frente { border: 1px solid var(--exp-borde); background: #fff; box-shadow: var(--exp-sombra); }
 .exp-tarjeta__dorso { background: linear-gradient(135deg, var(--exp-turquesa) 0%, #128a96 100%); color: #fff; transform: rotateY(180deg); }
-.exp-tarjeta__dorso .exp-eyebrow, .exp-tarjeta__dorso strong { color: #fff; }
+.exp-tarjeta__dorso strong { color: #fff; }
 .exp-tarjeta.is-volteada .exp-tarjeta__frente { transform: rotateY(-180deg); }
 .exp-tarjeta.is-volteada .exp-tarjeta__dorso { transform: rotateY(0); }
 .exp-tarjeta__texto { font-size: 0.96875rem; font-weight: 600; line-height: 1.55; }
@@ -719,7 +705,6 @@
   border-radius: 50%;
   background: radial-gradient(circle, rgba(37, 167, 176, 0.45) 0%, transparent 70%);
 }
-.exp-eyebrow--claro { color: #9fe3e6; }
 .exp-h2--claro { margin: 4px 0 14px; color: #fff; }
 .exp-resumen ul { position: relative; display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
 .exp-resumen li { display: flex; align-items: flex-start; gap: 10px; max-width: 72ch; line-height: 1.6; }

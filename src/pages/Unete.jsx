@@ -187,7 +187,6 @@ export default function Unete() {
       <main className="pru">
         <div>
           <Pg className="pru-tx">
-            <span className="hp">{conf.antetitulo}</span>
             <h1 className="h1">{conf.titulo}</h1>
             <p>{conf.bajada}</p>
             <ul className="pr-si">

@@ -7,7 +7,6 @@ import { useEffect } from 'react';
 import { Navigate } from 'react-router-dom';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import { Scale } from 'lucide-react';
 import { HeroeTexto, MenuDocumentos } from '../components/edvanta/piezasCatalogo';
 import { FOOTER_LEGAL } from '../config/navEdvanta';
 import { legalDocs } from '../data/legal';
@@ -33,8 +32,6 @@ export default function LegalPage({ doc }) {
       <main>
         <div className="pg">
           <HeroeTexto
-            icono={Scale}
-            etiqueta="Información legal"
             titulo={data.title}
             lead={data.updated}
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Información legal' }]}

@@ -66,12 +66,10 @@ export const GUIAS = {
   titulo: 'Material para aplicar lo que sabes',
   lead: 'Kits editables para el trabajo diario, guías para pacientes y lecturas gratuitas. Cada recurso dice para quién es, cómo se usa y si es gratis o de pago.',
   kits: {
-    eyebrow: 'Para profesionales',
     titulo: 'Kits de plantillas de Edvanta',
     desc: 'Formatos editables en Word, Excel y PDF. Los pides por WhatsApp y por ahí mismo coordinamos el pago y la entrega.',
   },
   pacientes: {
-    eyebrow: 'Guías Contigo · Para pacientes y cuidadores',
     titulo: 'Guías para leer en casa y llevar a la consulta',
     desc: 'Educación en lenguaje claro. No reemplaza la indicación de tu médico.',
   },
@@ -81,7 +79,6 @@ export const GUIAS = {
     { to: '/atenfarmaclinic', icono: 'FileText', tono: 'teal', titulo: 'AtenFarmaClinic', desc: 'Artículos y herramientas para la práctica de la farmacia clínica.', cta: 'Entrar' },
   ],
   carrera: {
-    eyebrow: 'Para tu carrera',
     titulo: 'Herramientas gratuitas',
     desc: 'Complementos gratuitos para quien busca empleo o quiere mostrar su perfil profesional.',
     herramientas: [

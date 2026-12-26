@@ -17,14 +17,13 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight, Award, BadgeCheck, BookMarked, Briefcase, ChevronLeft, ChevronRight, GraduationCap, Heart,
-  MessagesSquare, MonitorPlay, Pause, Play, Route, Users, Zap,
+  ArrowRight, Award, BadgeCheck, Briefcase, ChevronLeft, ChevronRight, Heart, MessagesSquare, Pause, Play, Zap,
 } from 'lucide-react';
 import { LAMINAS, MEDIA_MOVIL, TRAZO } from '../data/edvanta/heroInicio';
 import { trackEvent } from '../utils/analytics';
 
 const ICONOS = {
-  Award, BadgeCheck, BookMarked, Briefcase, GraduationCap, Heart, MessagesSquare, MonitorPlay, Route, Users, Zap,
+  Award, BadgeCheck, Briefcase, Heart, MessagesSquare, Zap,
 };
 const CADA_MS = 7000;
 
@@ -33,7 +32,6 @@ const alPulsar = (lamina, destino) => () => trackEvent('hero_cta_clicked', { cta
 function Lamina({ lamina, activa, primera, conImagen }) {
   const { imagen: im } = lamina;
   const Titulo = primera ? 'h1' : 'h2';
-  const IconoAnte = ICONOS[lamina.antetitulo[0]];
   const IconoFicha = ICONOS[lamina.ficha[0]];
   const [antes, lavanda, subrayada] = lamina.titulo;
   return (
@@ -57,7 +55,6 @@ function Lamina({ lamina, activa, primera, conImagen }) {
         ) : <picture><span className="ph" /></picture>}
         <div className="wrap">
           <div className="tx">
-            <span className="ey"><IconoAnte className="i" aria-hidden="true" />{lamina.antetitulo[1]}</span>
             <Titulo className="h1">
               {antes}
               <em>

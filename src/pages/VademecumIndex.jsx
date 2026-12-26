@@ -5,7 +5,7 @@
  */
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { BookOpenText, Quote } from 'lucide-react';
+import { Quote } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { Boton, HeroeFoto } from '../components/edvanta/instituciones';
@@ -92,10 +92,8 @@ export default function VademecumIndex() {
             foto="vademecum"
             alt="Química farmacéutica consulta un libro de farmacología"
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Vademécum' }]}
-            icono={BookOpenText}
-            etiqueta="Para profesionales de la salud"
             titulo={<>Vademécum <em>de Edvanta</em></>}
-            lead="Monografías con farmacoquímica, farmacodinamia, farmacocinética, evidencia clínica y situación regulatoria en Colombia, con referencias Vancouver y atención farmacéutica con el modelo de Minnesota."
+            lead="Monografías para profesionales de la salud con farmacoquímica, farmacodinamia, farmacocinética, evidencia clínica y situación regulatoria en Colombia, con referencias Vancouver y atención farmacéutica con el modelo de Minnesota."
             buscador={{
               etiqueta: 'Busca un grupo o un medicamento',
               valor: texto,

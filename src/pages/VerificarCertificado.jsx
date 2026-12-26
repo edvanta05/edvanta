@@ -12,7 +12,7 @@
  */
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { ArrowRight, BadgeCheck, CircleAlert, CircleHelp, Search, ShieldCheck, ShieldX } from 'lucide-react';
+import { ArrowRight, BadgeCheck, CircleAlert, Search, ShieldCheck, ShieldX } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import Diploma from '../components/edvanta/Diploma';
@@ -128,8 +128,6 @@ export default function VerificarCertificado() {
               fondo="m"
               foto="certificado-verificable"
               alt="Una profesional sonríe con una carpeta de certificado en las manos"
-              icono={ShieldCheck}
-              etiqueta="Verificación de certificados"
               titulo={<>Verifica un certificado <em>de Edvanta</em></>}
               talla="md"
               lead="Escribe el código o escanea el QR del certificado. Te decimos si es auténtico y si sigue vigente."
@@ -143,8 +141,6 @@ export default function VerificarCertificado() {
         {(estado === 'cargando' || estado === 'no-existe' || estado === 'error') && (
           <div className="pg">
             <HeroeTexto
-              icono={estado === 'cargando' ? Search : estado === 'error' ? CircleAlert : CircleHelp}
-              etiqueta={estado === 'cargando' ? 'Consultando' : estado === 'error' ? 'Sin respuesta' : 'Código no encontrado'}
               titulo={estado === 'no-existe' ? <>No encontramos <em>ese certificado</em></> : <>Verifica un certificado <em>de Edvanta</em></>}
               migas={migas}
             >

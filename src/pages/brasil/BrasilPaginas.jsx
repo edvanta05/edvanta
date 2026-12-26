@@ -30,8 +30,6 @@ export function BrasilCatalogo({ tipo }) {
           <Heroe
             imagen={meta.foto}
             migas={[{ to: '/br', label: 'Edvanta Brasil' }, { label: BRASIL_NAV.find((n) => n.to === `/br/${tipo}`).label }]}
-            icono={meta.icon}
-            etiqueta="Edvanta Brasil"
             titulo={meta.title}
             lead={meta.description}
           />
@@ -102,8 +100,6 @@ export function BrasilArtigo() {
           <Heroe
             tipo="texto"
             migas={[{ to: '/br', label: 'Edvanta Brasil' }, { to: '/br/artigos', label: 'Artigos' }, { label: artigo.titulo }]}
-            icono={BookOpen}
-            etiqueta={artigo.categoria}
             titulo={artigo.titulo}
             lead={artigo.descricao}
           >
@@ -143,8 +139,6 @@ export function BrasilProduto({ tipo }) {
           <Heroe
             tipo="texto"
             migas={[{ to: '/br', label: 'Edvanta Brasil' }, { to: `/br/${tipo}`, label: tipo === 'cursos' ? 'Cursos' : 'Guias' }, { label: item.titulo }]}
-            icono={config[tipo].icon}
-            etiqueta={item.categoria}
             titulo={item.titulo}
             lead={description}
             acciones={(

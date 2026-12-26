@@ -16,7 +16,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Bell, BookOpen, Check, Compass, Copy, GraduationCap } from 'lucide-react';
+import { ArrowRight, Bell, BookOpen, Check, Compass, Copy } from 'lucide-react';
 import { Boton, Foto, HeroeFoto } from '../../components/edvanta/instituciones';
 import { Dos, FOTOS_RECURSOS, Pagina, Pg, Plegables } from '../../components/edvanta/biblioteca';
 import { EDVANTA_EMAIL } from '../../config/links';
@@ -107,8 +107,6 @@ export default function RecursosEstudiantes() {
           foto="estudiantes"
           alt="Tres estudiantes con bata miran una tableta en el patio de la facultad"
           migas={[{ label: 'Inicio', to: '/' }, { label: 'Cursos', to: '/cursos' }, { label: 'Recursos para estudiantes' }]}
-          icono={GraduationCap}
-          etiqueta="Para estudiantes y egresados"
           titulo={<>{RECURSOS_ESTUDIANTES.titulo} <em>{RECURSOS_ESTUDIANTES.resaltado}</em></>}
           talla="sm"
           lead="Cursos con casos de Colombia y la primera unidad abierta, guías para elegir tu área, alertas sanitarias con fuente oficial y herramientas para tu primer empleo."

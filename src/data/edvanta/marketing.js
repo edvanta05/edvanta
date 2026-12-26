@@ -18,7 +18,6 @@ export const ESCUELA_MARKETING = {
   slug: 'marketing-y-comunicacion-farmaceutica',
   nombre: 'Escuela de Marketing y Comunicación Farmacéutica',
   corto: 'Marketing y Comunicación',
-  eyebrow: 'Escuela de Marketing y Comunicación Farmacéutica',
   titulo: 'Conecta ciencia, estrategia y marketing',
   lead: 'Formación para profesionales y soluciones para empresas que quieren comunicar con claridad en el sector farmacéutico y de la salud.',
   imagen: '/img/escuelas/marketing.webp',

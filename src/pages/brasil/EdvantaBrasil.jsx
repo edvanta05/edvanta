@@ -38,8 +38,6 @@ export default function EdvantaBrasil() {
               movil: '/img/inicio/rutas-de-aprendizaje-movil.webp',
               ancho: 1920, alto: 815, alt: 'Dois profissionais de saúde consultam uma tela na recepção de uma clínica',
             }}
-            icono={GraduationCap}
-            etiqueta="Edvanta Brasil"
             titulo={<>Educação farmacêutica para aprender, <em>aplicar e avançar.</em></>}
             lead="Conteúdo em português do Brasil para quem cuida de medicamentos, qualidade, pacientes e decisões regulatórias."
             acciones={(

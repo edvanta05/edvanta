@@ -12,7 +12,7 @@
 
 import { useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { BookHeart, BookMarked, ChevronDown, FileSpreadsheet, Newspaper } from 'lucide-react';
+import { BookHeart, ChevronDown, FileSpreadsheet, Newspaper } from 'lucide-react';
 import { Boton, HeroeFoto } from '../../components/edvanta/instituciones';
 import { FOTOS_RECURSOS, Pagina, Pg } from '../../components/edvanta/biblioteca';
 import { waLink } from '../../config/links';
@@ -89,8 +89,6 @@ export default function Guias() {
           foto="guias"
           alt="Una química farmacéutica revisa documentos en su escritorio, junto a una ventana"
           migas={[{ label: 'Inicio', to: '/' }, { label: 'Guías y recursos' }]}
-          icono={BookMarked}
-          etiqueta="Guías y recursos"
           titulo={<>Material para aplicar <em>lo que sabes</em></>}
           lead={GUIAS.lead}
           acciones={(

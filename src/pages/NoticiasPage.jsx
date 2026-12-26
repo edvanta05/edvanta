@@ -9,7 +9,7 @@
  */
 
 import { useEffect, useMemo, useState } from 'react';
-import { ExternalLink, FileCheck2, Newspaper } from 'lucide-react';
+import { ExternalLink, FileCheck2 } from 'lucide-react';
 import { Boton, HeroeFoto } from '../components/edvanta/instituciones';
 import {
   BotonMas, coincide, Filas, FOTOS_RECURSOS, Lista, Pagina, Pestanas, Pg, SinResultados,
@@ -58,8 +58,6 @@ export default function NoticiasPage() {
             foto="articulos"
             alt="Una profesional de la salud lee una revista junto a la ventana"
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Recursos', to: '/recursos' }, { label: 'Noticias' }]}
-            icono={Newspaper}
-            etiqueta="Noticias del sector"
             titulo={<>Mantente al día con el <em>sector farmacéutico</em></>}
             talla="md"
             lead="Alertas, aprobaciones y cambios de norma, explicados y con enlace a la fuente oficial."

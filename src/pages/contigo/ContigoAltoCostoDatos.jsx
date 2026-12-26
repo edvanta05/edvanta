@@ -85,8 +85,6 @@ export default function ContigoAltoCostoDatos() {
         <Pg>
           <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Edvanta Contigo', to: '/contigo' }, { label: 'Alto costo', to: '/contigo/alto-costo' }, { label: 'Mis datos' }]} />
           <HeroTexto
-            icono={ShieldCheck}
-            antetitulo="Contigo Alto Costo"
             titulo="Mis datos y autorizaciones"
             lead="Revisa tus datos, cambia tus autorizaciones o pide la eliminación de tus datos en Contigo Alto Costo."
           >

@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import { Target } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { Boton, Flecha, HeroeMarco } from '../components/edvanta/instituciones';
@@ -11,13 +10,6 @@ import { metaDeCompetencia } from '../../api/lib/meta-seo.js';
 import { faqDeTextoDePerfil, textoDePerfil } from '../../api/lib/textos-de-perfiles.js';
 import TextoDePerfil from '../components/edvanta/TextoDePerfil';
 import { trackEvent } from '../utils/analytics';
-
-const TYPE_LABELS = {
-  technical: 'Competencia técnica',
-  digital: 'Competencia digital',
-  business: 'Competencia de negocio y gestión',
-  human: 'Competencia humana',
-};
 
 const LEVEL_LABELS = {
   foundation: 'Fundamentos',
@@ -120,8 +112,6 @@ export default function CompetencyPage() {
             carpeta="/img/recursos"
             ancho={960}
             alto={768}
-            icono={Target}
-            etiqueta={TYPE_LABELS[skill.skill_type] || 'Competencia profesional'}
             titulo={<EnDosTonos>{skill.name}</EnDosTonos>}
             talla="md"
             lead={skill.description}

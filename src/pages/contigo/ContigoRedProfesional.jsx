@@ -7,7 +7,7 @@
 
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { FileSignature, ShieldCheck, Stethoscope, UserRound } from 'lucide-react';
+import { FileSignature, ShieldCheck, UserRound } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
@@ -48,8 +48,6 @@ export default function ContigoRedProfesional() {
             ]}
           />
           <HeroTexto
-            icono={Stethoscope}
-            antetitulo="Red de profesionales"
             titulo={postulacion
               ? <>Enviar mi solicitud <em>de vinculación</em></>
               : <>Únete a la red <em>de profesionales de Contigo</em></>}

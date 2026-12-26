@@ -52,12 +52,11 @@ function Ficha({ icono, linea, destacado }) {
  * `respaldo` es la foto que se pone si la de `src`, de otro sitio, no carga.
  */
 export function Heroe({
-  tipo = 'marco', fondo = 'l', imagen, imagenes = [], ficha, migas, icono, etiqueta, titulo, talla = 'md',
+  tipo = 'marco', fondo = 'l', imagen, imagenes = [], ficha, migas, titulo, talla = 'md',
   lead, buscador, acciones, puntos = [], children,
 }) {
   const texto = (
     <div className="tx">
-      {etiqueta && <span className="ey"><Icono de={icono} />{etiqueta}</span>}
       <h1 className={`h1 ${talla}`.trim()}>{titulo}</h1>
       {lead && <p className="ld">{lead}</p>}
       {buscador && <BuscadorHeroe {...buscador} />}

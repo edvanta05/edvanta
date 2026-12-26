@@ -12,7 +12,7 @@ import {
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
-  Antetitulo, Aviso, Boton, HeroFoto, Icono, ListaSi, Migas, Pg, Preguntas, SeccionFormulario,
+  Aviso, Boton, HeroFoto, Icono, ListaSi, Migas, Pg, Preguntas, SeccionFormulario,
 } from '../../components/contigo/PacientesPg';
 import FormularioSolicitud from '../../components/formularios/FormularioSolicitud';
 import { CONTIGO_PLANES } from '../../data/edvanta/contigo';
@@ -86,7 +86,6 @@ export default function ContigoPlanes() {
             foto="planes-conversacion-con-profesional"
             alt="Profesional de la salud con bata escucha a una paciente al otro lado de una mesa"
           >
-            <Antetitulo icono={Layers}>Planes y servicios</Antetitulo>
             <h1 className="h1 sm">Educación, herramientas y acompañamiento <em>por separado</em></h1>
             <p className="ld">La comunidad es gratuita. La membresía y la consulta son propuestas de piloto con precios de prueba. Esta versión no procesa pagos.</p>
             <div className="act">

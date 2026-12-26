@@ -5,7 +5,7 @@ import { articulosPorMarca, gradientDe } from '../data/articulos';
  * Sección con las tarjetas de artículos de una marca.
  * marca: 'fst' | 'atenfarma' | 'biblioteca' | 'edvanta'
  */
-export default function ArticulosSection({ marca, eyebrow = 'Blog', title = 'Aprende con nuestros artículos', dark = false }) {
+export default function ArticulosSection({ marca, title = 'Aprende con nuestros artículos', dark = false }) {
   const allArts = articulosPorMarca(marca);
   const isEdvanta = marca === 'edvanta';
   const arts = isEdvanta ? allArts.slice(0, 6) : allArts;
@@ -15,7 +15,6 @@ export default function ArticulosSection({ marca, eyebrow = 'Blog', title = 'Apr
     <section id="articulos" className={`py-16 md:py-20 ${dark ? 'bg-sand-50' : 'bg-white'}`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-10">
-          <p className="text-xs font-bold text-teal-600 uppercase tracking-widest mb-2">{eyebrow}</p>
           <h2 className="text-2xl md:text-3xl font-bold text-deepblue-900">{title}</h2>
         </div>
 

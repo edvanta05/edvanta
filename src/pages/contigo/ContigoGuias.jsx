@@ -52,8 +52,6 @@ export default function ContigoGuias() {
             ]}
           />
           <HeroTexto
-            icono={BookOpen}
-            antetitulo="Guías Contigo"
             titulo={<>Recursos para leer en casa <em>y llevar a la consulta</em></>}
             lead="Material educativo de Feliz Sin Tiroides. Cada recurso conserva su autor, su propósito y sus condiciones de uso."
           >

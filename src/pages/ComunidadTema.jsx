@@ -6,7 +6,7 @@
 
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { BarChart3, BookOpenText, Clock, X } from 'lucide-react';
+import { BarChart3, Clock, X, Users } from 'lucide-react';
 import { Boton, HeroeMarco } from '../components/edvanta/instituciones';
 import { Encabezado, Filas, Lista, Numerada, Pagina, Pg, Preguntas } from '../components/edvanta/carrera';
 import { CierreDePublico, filaDeTema, filaDeWebinar, fotoDeCluster, publicoCorto } from '../components/edvanta/comunidadWebinars';
@@ -94,8 +94,6 @@ export default function ComunidadTema() {
             { label: cluster.corto, to: `/comunidad/temas/${cluster.slug}` },
             { label: 'Guía' },
           ]}
-          icono={BookOpenText}
-          etiqueta={publicoCorto(tema.publico)}
           talla="sm"
           titulo={tema.titulo}
           lead={tema.promesa}
@@ -107,7 +105,7 @@ export default function ComunidadTema() {
               <Boton tono="s" to="/comunidad" onClick={() => clicCta('hero_comunidad')}>Unirme a la comunidad</Boton>
             </>
           )}
-          puntos={[{ icono: BarChart3, texto: tema.nivel }, { icono: Clock, texto: `${tema.minutos} min` }]}
+          puntos={[{ icono: Users, texto: publicoCorto(tema.publico) }, { icono: BarChart3, texto: tema.nivel }, { icono: Clock, texto: `${tema.minutos} min` }]}
         />
 
         <section className="s2 ca-corta">
