@@ -58,6 +58,69 @@ describe('migraciones', () => {
     } finally { await base.db.exec('ROLLBACK'); }
   });
 
+  it('la 277 crea en borrador un curso para visitadores y uno para pacientes por producto', async () => {
+    const { rows } = await base.db.query(
+      `SELECT c.title, c.publico, c.area, c.status, c.kind, c.certificate_price,
+              (SELECT count(*)::int FROM aula_modules m WHERE m.course_id = c.id AND m.deleted_at IS NULL) AS unidades,
+              (SELECT count(*)::int FROM aula_lessons l WHERE l.course_id = c.id AND l.deleted_at IS NULL) AS clases
+         FROM aula_courses c
+        WHERE c.area IN ('Visita Médica por Producto', 'Mi Tratamiento') AND c.deleted_at IS NULL
+        ORDER BY c.id`);
+    const visita = rows.filter((r) => r.publico === 'profesionales');
+    const pacientes = rows.filter((r) => r.publico === 'pacientes');
+    expect(visita).toHaveLength(9);
+    expect(pacientes).toHaveLength(9);
+    expect(rows.every((r) => r.status === 'borrador' && r.kind === 'edvanta')).toBe(true);
+    expect(visita.every((r) => r.area === 'Visita Médica por Producto' && r.unidades === 4 && r.clases === 12 && r.certificate_price === 60000)).toBe(true);
+    expect(pacientes.every((r) => r.area === 'Mi Tratamiento' && r.unidades === 3 && r.clases === 9 && r.certificate_price === null)).toBe(true);
+    expect(rows.map((r) => r.title)).toContain('Curso de liraglutida para visitadores médicos');
+    expect(rows.map((r) => r.title)).toContain('Curso de liraglutida para pacientes');
+    // Ningún curso por producto lleva una marca comercial en el título.
+    expect(rows.filter((r) => /LIRATIDA|LIRATIDE|XDermal|Metaprol|SunVita|Longride|Impilo|Adimod|Relax Elixir/i.test(r.title))).toEqual([]);
+    // Es idempotente: volver a correrla no duplica nada.
+    await base.db.exec(cleanMigrationSql(readFileSync(path.join(dir, '277_cursos_de_producto.sql'), 'utf8')));
+    const { rows: [{ n }] } = await base.db.query(`SELECT count(*)::int n FROM aula_courses WHERE area IN ('Visita Médica por Producto', 'Mi Tratamiento') AND deleted_at IS NULL`);
+    expect(n).toBe(18);
+  });
+
+  it('la unidad 1 del curso de liraglutida para visitadores llega con sus clases escritas (278)', async () => {
+    const { rows } = await base.db.query(`
+      SELECT l.title, l.sort_order, b.data->>'estiloCitas' AS citas,
+             jsonb_array_length(b.data->'referencias') AS referencias,
+             jsonb_array_length(b.data->'ilustraciones') AS imagenes
+        FROM aula_courses c
+        JOIN aula_modules m ON m.course_id = c.id AND m.sort_order = 0
+        JOIN aula_lessons l ON l.module_id = m.id AND l.deleted_at IS NULL
+        LEFT JOIN aula_lesson_blocks b ON b.lesson_id = l.id AND b.type = 'experiencia' AND b.deleted_at IS NULL
+       WHERE c.title = 'Curso de liraglutida para visitadores médicos' AND c.deleted_at IS NULL
+       ORDER BY l.sort_order`);
+    expect(rows.map((r) => r.title)).toEqual([
+      'Introducción al curso: por qué la liraglutida exige un visitador bien formado',
+      'Diabetes tipo 2 y obesidad: la carga que ve el médico',
+      'El efecto incretina y el receptor de GLP-1',
+    ]);
+    expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
+  });
+
+  it('la unidad 2 del curso de liraglutida para visitadores llega con sus clases escritas (279)', async () => {
+    const { rows } = await base.db.query(`
+      SELECT l.title, b.data->>'estiloCitas' AS citas,
+             jsonb_array_length(b.data->'referencias') AS referencias,
+             jsonb_array_length(b.data->'ilustraciones') AS imagenes
+        FROM aula_courses c
+        JOIN aula_modules m ON m.course_id = c.id AND m.sort_order = 1
+        JOIN aula_lessons l ON l.module_id = m.id AND l.deleted_at IS NULL
+        LEFT JOIN aula_lesson_blocks b ON b.lesson_id = l.id AND b.type = 'experiencia' AND b.deleted_at IS NULL
+       WHERE c.title = 'Curso de liraglutida para visitadores médicos' AND c.deleted_at IS NULL
+       ORDER BY l.sort_order`);
+    expect(rows.map((r) => r.title)).toEqual([
+      'Farmacología de la liraglutida: de la molécula al efecto',
+      'Dos indicaciones, dos esquemas: posología y titulación',
+      'La pluma, la cadena de frío y la técnica de inyección',
+    ]);
+    expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
+  });
+
   it('quita el BOM que dejan algunos editores de Windows', () => {
     expect(cleanMigrationSql('﻿-- hola\nSELECT 1;')).toBe('-- hola\nSELECT 1;');
     expect(cleanMigrationSql('SELECT 1;')).toBe('SELECT 1;');

@@ -1,0 +1,98 @@
+{
+  "/img/clases/ajustes-de-la-titulacion-ante-efectos-gastrointestinales.webp": {
+    "alto": 278,
+    "ancho": 786,
+    "archivo": "jcm-12-00145-g004.jpg",
+    "credito": {
+      "fuente": "Gorgojo-Martínez JJ, Mezquita-Raya P, Carretero-Gómez J, et al. J Clin Med. 2022;12(1):145, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/jcm12010145"
+    },
+    "pmcid": "PMC9821052",
+    "recorte": "0,192,786,470"
+  },
+  "/img/clases/casos-por-agonistas-de-glp-1-en-centros-toxicologicos.webp": {
+    "alto": 587,
+    "ancho": 762,
+    "archivo": "13181_2024_999_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Gaw CE, Hays HL, Kemp CA, et al. J Med Toxicol. 2024;20(2):193–204, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s13181-024-00999-x"
+    },
+    "pmcid": "PMC10959851",
+    "recorte": null
+  },
+  "/img/clases/degradacion-del-glp-1-por-la-dpp-4.webp": {
+    "alto": 453,
+    "ancho": 1400,
+    "archivo": "228_2026_4234_Fig5_HTML.webp",
+    "credito": {
+      "fuente": "Aboelela O, Hazim C, Kabalan J, et al. Eur J Clin Pharmacol. 2026;82(12):311, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00228-026-04234-0"
+    },
+    "pmcid": "PMC13840485",
+    "recorte": null
+  },
+  "/img/clases/estructura-de-la-liraglutida-y-union-a-la-albumina.webp": {
+    "alto": 349,
+    "ancho": 765,
+    "archivo": "ijms-24-10449-g006.jpg",
+    "credito": {
+      "fuente": "Popoviciu MS, Păduraru L, Yahya G, et al. Int J Mol Sci. 2023;24(13):10449, figura 6",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijms241310449"
+    },
+    "pmcid": "PMC10341852",
+    "recorte": null
+  },
+  "/img/clases/metodo-para-evaluar-agonistas-de-glp-1-comprados-en-linea.webp": {
+    "alto": 459,
+    "ancho": 780,
+    "archivo": "jamanetwopen-e2428280-g001.jpg",
+    "credito": {
+      "fuente": "Ashraf AR, Mackey TK, Schmidt J, et al. JAMA Netw Open. 2024;7(8):e2428280, figura",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2024.28280"
+    },
+    "pmcid": "PMC11297364",
+    "recorte": null
+  },
+  "/img/clases/regresion-de-lipohipertrofia-al-rotar-sitios.webp": {
+    "alto": 304,
+    "ancho": 731,
+    "archivo": "diagnostics-13-01515-g003.jpg",
+    "credito": {
+      "fuente": "Yu J, Wang H, Zhou M, et al. Diagnostics (Basel). 2023;13(9):1515, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diagnostics13091515"
+    },
+    "pmcid": "PMC10177501",
+    "recorte": null
+  },
+  "/img/clases/secuencias-de-dulaglutida-liraglutida-y-semaglutida.webp": {
+    "alto": 494,
+    "ancho": 556,
+    "archivo": "228_2026_4234_Fig2_HTML.webp",
+    "credito": {
+      "fuente": "Aboelela O, Hazim C, Kabalan J, et al. Eur J Clin Pharmacol. 2026;82(12):311, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00228-026-04234-0"
+    },
+    "pmcid": "PMC13840485",
+    "recorte": "1000,318,1556,812"
+  },
+  "/img/clases/temperatura-en-un-hogar-sin-nevera.webp": {
+    "alto": 355,
+    "ancho": 665,
+    "archivo": "pone.0245372.g001.jpg",
+    "credito": {
+      "fuente": "Kaufmann B, Boulle P, Berthou F, et al. PLoS One. 2021;16(2):e0245372, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1371/journal.pone.0245372"
+    },
+    "pmcid": "PMC7857579",
+    "recorte": null
+  }
+}

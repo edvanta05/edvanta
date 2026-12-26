@@ -29,7 +29,7 @@ Te inspiras en PatientsLikeMe (comunidades por condición, páginas por condici�
    - Si cambias un texto de autorización, sube `VERSION_CONSENTIMIENTO` en `src/data/edvanta/contigoAltoCosto.js` y en `api/lib/contigo-alto-costo.js`.
 2. **Nunca entregues datos a terceros** (laboratorios, EPS, IPS, aseguradoras, empleadores) sin una autorización específica para ese tercero y esa finalidad. Lo agregado se publica o entrega solo en grupos de al menos `MINIMO_PARA_MOSTRAR` personas; para publicar en la web, 30 como mínimo.
 3. **No vendas datos.** La monetización sale de servicios, no de bases de datos.
-4. **Sin publicidad de medicamentos con fórmula médica dirigida al público** (Decreto 677 de 1995, art. 79).
+4. **Sin publicidad de medicamentos con fórmula médica dirigida al público** (Decreto 334 de 2022, art. 11, que derogó el art. 79 del Decreto 677 de 1995).
    - El contenido para pacientes es educativo y neutral: usa denominación común, no compares marcas para inducir consumo y no exageres beneficios.
    - Un patrocinio educativo se declara en la página y no da control editorial al patrocinador.
 5. **Investigación con personas**, incluidas encuestas para un estudio: consentimiento informado propio y aprobación de un comité de ética (Resolución 8430 de 1993). La casilla de «análisis anonimizados» no reemplaza ese consentimiento.
