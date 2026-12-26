@@ -5,12 +5,13 @@ import express from 'express';
 import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { createDiskStorage } from '../lib/aula/storage.js';
 import {
-  enlaceDeDescarga, esEbook, firmarDescarga, idsDeEbooks, leerDescarga, pdfListo, pedidoIncluye, usarAlmacenDeEbooks,
+  codigoDeSubidaValido, crearCodigoDeSubida, enlaceDeDescarga, esEbook, firmarDescarga, idsDeEbooks, leerDescarga, pdfListo, pedidoIncluye, usarAlmacenDeEbooks,
 } from '../lib/ebooks.js';
 import { EBOOKS_A_LA_VENTA } from '../lib/ebooks-a-la-venta.js';
 import { getServerProduct } from '../lib/catalog.js';
 import { crearRutasDeEbooks, estadoDelTokenDeSubida } from '../routes/ebooks.js';
 import { listOrdersRoute } from '../routes/list-orders.js';
+import { adminEbooksRouter } from '../routes/aula/admin-ebooks.js';
 
 const creadas = vi.hoisted(() => []);
 vi.mock('mercadopago', () => ({
@@ -199,5 +200,59 @@ describe('el token de subida de ebooks (permisos mínimos y con vencimiento)', (
     } finally {
       delete process.env.ADMIN_TOKEN;
     }
+  });
+});
+
+describe('el código de subida del panel del Aula', () => {
+  const AHORA = Date.parse('2026-12-26T15:00:00-05:00');
+  let srv;
+  let url;
+  let reloj = AHORA;
+  const bitacora = [];
+
+  beforeAll(async () => {
+    const app = express();
+    app.use('/api', crearRutasDeEbooks({ query: async () => ({ rows: [] }), adminToken: 'admin-prueba', env: {}, ahora: () => reloj }));
+    app.use('/panel', (req, _res, next) => {
+      req.aula = { db: { query: async (sql, v) => { bitacora.push({ sql, v }); return { rows: [] }; } }, user: { id: 7, email: 'karla@edvanta.co' }, ip: '1.2.3.4' };
+      next();
+    }, adminEbooksRouter());
+    await new Promise((ok) => { srv = app.listen(0, ok); });
+    url = `http://127.0.0.1:${srv.address().port}`;
+  });
+  afterAll(async () => { await new Promise((ok) => srv.close(ok)); });
+
+  it('dura 6 horas, no se puede alterar y no sirve como enlace de descarga', () => {
+    const { codigo, vence } = crearCodigoDeSubida(AHORA);
+    expect(Date.parse(vence) - AHORA).toBe(6 * 3600 * 1000);
+    expect(codigoDeSubidaValido(codigo, AHORA)).toBe(true);
+    expect(codigoDeSubidaValido(codigo, AHORA + 6 * 3600 * 1000 + 1)).toBe(false);
+    const [, hasta, f] = codigo.split('.');
+    expect(codigoDeSubidaValido(`eus.${Number(hasta) + 86400}.${f}`, AHORA)).toBe(false);
+    expect(codigoDeSubidaValido(firmarDescarga({ pago: 1, id: ID }), AHORA)).toBe(false);
+    expect(leerDescarga(codigo)).toBeNull();
+  });
+
+  it('el panel lo entrega y lo anota en la bitácora', async () => {
+    const r = await fetch(`${url}/panel/codigo-de-subida`, { method: 'POST' });
+    expect(r.status).toBe(200);
+    const { codigo, vence } = await r.json();
+    expect(codigoDeSubidaValido(codigo, Date.now())).toBe(true);
+    expect(vence).toMatch(/^\d{4}-/);
+    const anotado = bitacora.find((b) => /INSERT INTO aula_audit_log/.test(b.sql));
+    expect(anotado.v).toEqual(expect.arrayContaining([7, 'karla@edvanta.co', 'ebooks.codigo_subida', 'ebooks', '1.2.3.4']));
+    expect(JSON.stringify(anotado.v)).not.toContain(codigo);
+  });
+
+  it('con el código se sube; vencido o como x-admin-token, no', async () => {
+    const { codigo } = crearCodigoDeSubida(AHORA);
+    reloj = AHORA + 60 * 1000;
+    const up = await fetch(`${url}/api/admin/ebooks/${idsDeEbooks()[3]}`, { method: 'PUT', headers: { 'Content-Type': 'application/pdf', 'x-ebooks-token': codigo }, body: PDF });
+    expect(up.status).toBe(200);
+    const comoAdmin = await fetch(`${url}/api/admin/ebooks`, { headers: { 'x-admin-token': codigo } });
+    expect(comoAdmin.status).toBe(401);
+    reloj = AHORA + 7 * 3600 * 1000;
+    const vencido = await fetch(`${url}/api/admin/ebooks`, { headers: { 'x-ebooks-token': codigo } });
+    expect(vencido.status).toBe(401);
   });
 });
