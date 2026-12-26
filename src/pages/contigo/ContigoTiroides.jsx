@@ -9,14 +9,12 @@
 
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import {
-  ArrowRight, BookOpen, Download, HeartPulse, MessageCircle, ShieldCheck,
-} from 'lucide-react';
+import { ArrowRight, BookOpen, Download, MessageCircle, ShieldCheck } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import CourseCarousel from '../../components/CourseCarousel';
 import {
-  Antetitulo, Aviso, Boton, HERRAMIENTAS, HeroFoto, Icono, Migas, Pg, RutasPorCondicion,
+  Aviso, Boton, HERRAMIENTAS, HeroFoto, Icono, Migas, Pg, RutasPorCondicion,
 } from '../../components/contigo/PacientesPg';
 import { useCursosPropios } from '../../components/edvanta/oferta';
 import { PRODUCTOS } from '../../data/edvanta/productos';
@@ -126,10 +124,9 @@ export default function ContigoTiroides() {
             foto="tiroides-mujer-junto-a-la-ventana"
             alt="Mujer junto a una ventana que da a un jardín florecido, con la mano cerca del cuello"
           >
-            <Antetitulo icono={HeartPulse}>Edvanta Contigo × Feliz Sin Tiroides</Antetitulo>
             <h1 className="h1">Tu tiroides, explicada <em>con claridad</em></h1>
             <p className="ld">
-              Guías, contenido educativo y herramientas para personas con hipotiroidismo, Hashimoto o que viven sin tiroides. Lo creó Karla Hernández, química farmacéutica que también vive sin tiroides.
+              Guías, contenido educativo y herramientas de Feliz Sin Tiroides para personas con hipotiroidismo, Hashimoto o que viven sin tiroides. Lo creó Karla Hernández, química farmacéutica que también vive sin tiroides.
             </p>
             <div className="act">
               <Boton to="/mi-cuidado">Abrir Mi cuidado</Boton>

@@ -44,7 +44,6 @@ const DESCRIPCION = {
 
 export const CONTIGO = {
   nombre: 'Edvanta Contigo',
-  eyebrow: 'Edvanta Contigo',
   titulo: 'Tu salud merece un espacio que te acompañe',
   lead: 'Comprende tu tratamiento, organiza tu cuidado y encuentra profesionales que puedan ayudarte.',
   imagen: '/img/fotos/pacientes-taller.webp',
@@ -60,7 +59,6 @@ export const CONTIGO = {
  * src/__tests__/contigo-heroe.test.jsx.
  */
 export const CONTIGO_HEROE = {
-  eyebrow: 'Edvanta Contigo',
   titulo: ['Tu salud merece un espacio ', 'que te acompañe'],
   lead: 'Guías, cursos y herramientas para comprender tu tratamiento y organizar tu cuidado.',
   foto: 'contigo-acompanamiento',

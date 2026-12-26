@@ -64,7 +64,7 @@ const RASGOS = [
   [BookOpen, 'Primera unidad gratis', 'En cada curso propio de Edvanta'],
   [ListChecks, 'Quiz en cada unidad', 'Con retroalimentación por respuesta'],
   [MessagesSquare, 'Casos y foros', 'Un proyecto que crece con el curso'],
-  [BadgeCheck, 'Certificado verificable', 'Incluido en el curso completo, con código y verificación en línea'],
+  [BadgeCheck, 'Certificado verificable', 'Incluido en el curso completo'],
 ];
 
 const ICONO_DE_ESCUELA = { HeartPulse: Stethoscope, ShieldCheck: FlaskConical, FileCheck2: FileBadge, MessagesSquare, Megaphone };
@@ -112,9 +112,9 @@ function Curso({ curso }) {
     <Link className="cd tl" to={curso.to} onClick={medir('cursos', { curso: curso.id })}>
       <img src={curso.portada} srcSet={srcSet} sizes={srcSet ? SIZES_DE_CURSO : undefined} width="640" height="360" loading="lazy" decoding="async" alt="" />
       <div>
-        {nombreDeFiltro(curso.area) && <span className="lb">{nombreDeFiltro(curso.area)}</span>}
         <h3>{curso.titulo}</h3>
         <ul className="mt">
+          {nombreDeFiltro(curso.area) && <li className="area">{nombreDeFiltro(curso.area)}</li>}
           {curso.horas > 0 && <li><Clock className="i" aria-hidden="true" />{curso.horas} h</li>}
           {curso.clases > 0 && <li><MonitorPlay className="i" aria-hidden="true" />{curso.clases} clases</li>}
           {curso.certificado && <li><Award className="i" aria-hidden="true" />Certificado</li>}
@@ -153,7 +153,7 @@ function SeccionCursos({ cargando, propios }) {
         <div className="hd">
           <div>
             <h2>Cursos</h2>
-            <p>Los de Edvanta, con certificado verificable y la primera unidad gratis.</p>
+            <p>Farmacia clínica, farmacología, calidad y regulación, con la primera unidad gratis en los de Edvanta.</p>
           </div>
           <Link className="lk" to="/cursos">Ver todos los cursos<Flecha /></Link>
         </div>
@@ -253,7 +253,7 @@ function SeccionComunidades() {
         <div className="hd">
           <div>
             <h2>Comunidades a las que te puedes unir</h2>
-            <p>Sin datos de pacientes, sin ventas agresivas y sin consejos que reemplacen al equipo de salud.</p>
+            <p>Grupos gratuitos de WhatsApp para profesionales, pacientes y cuidadores. No reemplazan a tu equipo de salud.</p>
           </div>
           <Link className="lk" to="/comunidades">Ver los grupos de pacientes<Flecha /></Link>
         </div>
@@ -261,7 +261,6 @@ function SeccionComunidades() {
           <a className="cmq" href={EDVANTA_COMMUNITY_URL} target="_blank" rel="noopener noreferrer" onClick={alGrupo('profesionales')}>
             <img src="/img/inicio/comunidades-tarjeta.webp" width="900" height="450" loading="lazy" decoding="async" alt="Tres colegas de bata blanca revisan juntos un celular" />
             <div>
-              <span className="lb">Profesionales</span>
               <h3>Comunidad de químicos farmacéuticos</h3>
               <p>Farmacia clínica, calidad, regulatorio, industria y carrera, en un mismo espacio.</p>
               <span className="btn g"><MessageCircle className="i" aria-hidden="true" />Unirme por WhatsApp</span>
@@ -308,7 +307,7 @@ function SeccionCertificado() {
       <div>
         <div className="pg">
           <h2>Termina el curso y muestra lo que sabes</h2>
-          <p>Al completar el curso, Edvanta te expide tu certificado con tu nombre, las horas del curso y un código para verificarlo.</p>
+          <p>Tu certificado lleva tu nombre, las horas del curso y un código que cualquiera puede verificar en línea.</p>
           <div className="act">
             <Link className="btn w" to="/cursos"><BookOpen className="i" aria-hidden="true" />Elegir mi curso</Link>
             <Link className="btn ln" to="/certificados"><BadgeCheck className="i" aria-hidden="true" />Verificar un certificado</Link>
@@ -420,9 +419,11 @@ function SeccionRutas() {
             <Link key={r.id} className="cd tl" to={r.to} onClick={medir('rutas', { ruta: r.id })}>
               <img src={r.portada} srcSet={srcsetDe(r.portada)} sizes={srcsetDe(r.portada) ? SIZES_DE_CURSO : undefined} width="640" height="360" loading="lazy" decoding="async" alt="" />
               <div>
-                <span className="lb">{r.antetitulo}</span>
                 <h3>{r.nombre}</h3>
-                <ul className="mt"><li><Route className="i" aria-hidden="true" />{r.accion}</li></ul>
+                <ul className="mt">
+                  <li><Route className="i" aria-hidden="true" />{r.accion}</li>
+                  {r.duracion && <li><Clock className="i" aria-hidden="true" />{r.duracion}</li>}
+                </ul>
                 <span className="lk">Ver la ruta<Flecha /></span>
               </div>
             </Link>
@@ -497,7 +498,7 @@ export default function BibliotecaHome() {
       {masNuevo && (
         <AvisoNovedad
           clave="edvanta-aviso-novedad-inicio"
-          texto={masNuevo.titulo}
+          texto={`Curso nuevo: ${masNuevo.titulo}`}
           to={masNuevo.to}
           imagen={masNuevo.portada}
         />

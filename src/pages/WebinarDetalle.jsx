@@ -6,10 +6,10 @@
 
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { CalendarClock, Clock, MonitorPlay, Video } from 'lucide-react';
+import { CalendarClock, Clock, MonitorPlay } from 'lucide-react';
 import { Boton, HeroeMarco } from '../components/edvanta/instituciones';
 import { Encabezado, Filas, Lista, Numerada, Pagina, Pg, Preguntas } from '../components/edvanta/carrera';
-import { CierreDePublico, filaDeTema, filaDeWebinar, fotoDeCluster, publicoCorto } from '../components/edvanta/comunidadWebinars';
+import { CierreDePublico, filaDeTema, filaDeWebinar, fotoDeCluster } from '../components/edvanta/comunidadWebinars';
 import { BotonWhatsApp } from '../components/edvanta/embudo';
 import {
   PUBLICOS, TEMAS, clusterPorSlug, webinarPorSlug, webinarsRelacionados, rutaWebinar,
@@ -96,8 +96,6 @@ export default function WebinarDetalle() {
             { label: 'Webinars', to: '/webinars' },
             { label: 'Sesión' },
           ]}
-          icono={Video}
-          etiqueta={`Webinar · ${publicoCorto(webinar.publico)}`}
           talla="sm"
           titulo={webinar.titulo}
           lead={webinar.promesa}

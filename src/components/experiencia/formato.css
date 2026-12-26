@@ -105,7 +105,6 @@
 .exp-activacion details > p { max-width: 68ch; margin: 0; padding: 0 16px 16px; }
 
 .exp-pausa { padding: clamp(16px, 2.4vw, 24px); border: 1px solid #d9d2f5; border-radius: var(--exp-radio); background: #fbfaff; }
-.exp-pausa .exp-eyebrow { color: var(--exp-lavanda); font-size: 0.8125rem; }
 .exp-pausa__pregunta { margin: 6px 0 14px; color: var(--exp-azul-hondo); font-weight: 700; line-height: 1.5; }
 
 .exp-ejemplo > ol { display: grid; gap: 0; margin: 20px 0 0; padding: 0; list-style: none; counter-reset: paso; }

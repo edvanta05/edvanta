@@ -152,7 +152,7 @@ function lamina(l, i) {
     .map(([texto, href], n) => `<a class="bt ${n ? 's' : 'p'}" href="${esc(href)}"${fuera}>${esc(texto)}<i>${icono('ArrowRight')}</i></a>`).join('');
   const [iconoFicha, arriba, abajo, destino] = l.ficha;
   return `<div class="sl${i ? '' : ' on'}"${i ? ' aria-hidden="true"' : ''}><div class="ha ${l.fondo}">${foto}`
-    + `<div class="wrap"><div class="tx"><span class="ey">${icono(l.antetitulo[0])}${esc(l.antetitulo[1])}</span>`
+    + `<div class="wrap"><div class="tx">`
     + `<${h} class="h1">${esc(antes)}<em>${esc(lavanda)}<span class="sw">${esc(subrayada)}<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="${TRAZO}"></path></svg></span></em></${h}>`
     + `<p class="ld">${esc(l.texto)}</p><div class="act">${botones}</div></div>`
     + `<a class="fl" href="${esc(destino)}"${fuera}>${icono(iconoFicha)}<span><small>${esc(arriba)}</small><strong>${esc(abajo)}</strong></span>${icono('ArrowRight', 'i go2')}</a>`
@@ -206,7 +206,7 @@ ${articulosPacientes.length ? `<section><h2>Artículos de salud para pacientes</
  * desde el primer byte, igual que en el inicio.
  *
  * Las etiquetas y las clases son las de SiteHeader.jsx y de
- * PacientesPg.jsx (Migas, HeroFoto, Antetitulo, Boton, Aviso,
+ * PacientesPg.jsx (Migas, HeroFoto, Boton, Aviso,
  * Flotante): así nada salta cuando la aplicación reemplaza este HTML.
  * Lo compara src/__tests__/contigo-heroe.test.jsx. Los textos salen de
  * CONTIGO_HEROE, que es el mismo que usa el componente.
@@ -234,7 +234,6 @@ export function heroeDeContigo(h, extra = '') {
     + ` srcset="${IMG}/${esc(h.foto)}-1200.webp 1200w, ${IMG}/${esc(h.foto)}.webp 1920w"`
     + ` sizes="100vw" width="1920" height="815" alt="${esc(h.alt)}" loading="eager" fetchpriority="high" decoding="async">`
     + '</picture><div class="wrap"><div class="tx">'
-    + `<span class="ey">${icono('Heart')}${esc(h.eyebrow)}</span>`
     + `<h1 class="h1 md">${esc(h.titulo[0])}<em>${esc(h.titulo[1])}</em></h1>`
     + `<p class="ld">${esc(h.lead)}</p>`
     + `<div class="act">${acciones}</div>`

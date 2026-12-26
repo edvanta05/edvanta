@@ -13,7 +13,7 @@
 
 import { useEffect, useState } from 'react';
 import { Link, useParams, Navigate, useNavigate } from 'react-router-dom';
-import { Check, Clock, Gift, GraduationCap, ListVideo, Play, UserRound } from 'lucide-react';
+import { Check, Clock, Gift, ListVideo, Play, UserRound } from 'lucide-react';
 import FstHeader from '../components/fst/FstHeader';
 import FstFooter from '../components/fst/FstFooter';
 import { AvisoSalud, Boton, Cabeza, Heroe, Icono, Pg } from '../components/programas/Piezas';
@@ -169,8 +169,6 @@ export default function AcademiaCurso() {
             }}
             ficha={{ icono: Gift, linea: 'Con tu cuenta', destacado: 'Curso gratuito' }}
             migas={[{ to: '/feliz-sin-tiroides', label: 'Feliz Sin Tiroides' }, { to: '/academia', label: 'Academia' }, { label: course.title }]}
-            icono={GraduationCap}
-            etiqueta={course.category || 'Academia'}
             titulo={course.title}
             talla="sm"
             lead={course.description}

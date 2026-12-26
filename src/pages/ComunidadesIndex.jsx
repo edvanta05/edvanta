@@ -16,7 +16,7 @@ import {
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import {
-  Antetitulo, Boton, BotonMas, BuscadorHero, Flotante, FotoHero, Icono, Migas, Pg, Preguntas,
+  Boton, BotonMas, BuscadorHero, Flotante, FotoHero, Icono, Migas, Pg, Preguntas,
 } from '../components/contigo/PacientesPg';
 import { COMUNIDADES, META_COMUNIDADES, PREGUNTAS_COMUNIDADES } from '../data/comunidadesSalud';
 import { faqJsonLd } from '../lib/comunidades/seo';
@@ -120,7 +120,6 @@ export default function ComunidadesIndex() {
           <section className="hc" data-sin-revelado>
             <div className="wrap">
               <div className="tx">
-                <Antetitulo icono={Users}>Grupos de apoyo Edvanta</Antetitulo>
                 <h1 className="h1 sm">{antes} {despues && <em>{despues}</em>}</h1>
                 <p className="ld">
                   En línea, gratis y por WhatsApp. Experiencias, preguntas y educación clara, con Karla Hernández, química farmacéutica, como puerta de entrada. No son consultorios ni servicios de urgencias.

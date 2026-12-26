@@ -17,7 +17,6 @@ export default function RelatedContent({
   mode = 'related',
   limit = 6,
   title,
-  eyebrow,
   variant = 'card',
   className = '',
 }) {
@@ -31,12 +30,10 @@ export default function RelatedContent({
   if (!items.length) return null;
 
   const heading = title || (mode === 'next' ? 'Tu siguiente paso' : 'También te puede interesar');
-  const eyebrowText = eyebrow || (mode === 'next' ? 'Sigue avanzando' : 'Ecosistema Edvanta');
 
   return (
     <section className={`edvanta ${className}`}>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <p className="eyebrow-edvanta mb-1.5">{eyebrowText}</p>
         <h2 className="font-display text-2xl font-extrabold text-edvanta-deep md:text-3xl">{heading}</h2>
 
         {variant === 'row' ? (

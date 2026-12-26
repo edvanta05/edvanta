@@ -53,12 +53,11 @@ export function Rico({ children }) {
     : negritas(p.texto.replace(/\s+$/, (s) => (i < partirCitas(t).length - 1 ? '\u2060' : s)), i)));
 }
 
-export function Encabezado({ icono: Icono, eyebrow, titulo, id }) {
+export function Encabezado({ icono: Icono, titulo, id }) {
   return (
     <header className="exp-encabezado">
       <span className="exp-encabezado__icono" aria-hidden="true"><Icono size={18} strokeWidth={2.2} /></span>
       <div>
-        {eyebrow && <p className="exp-eyebrow">{eyebrow}</p>}
         <h2 id={id} className="exp-h2"><Rico>{titulo}</Rico></h2>
       </div>
     </header>

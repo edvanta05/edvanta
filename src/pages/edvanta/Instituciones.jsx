@@ -15,9 +15,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import {
-  ArrowRight, BarChart3, BookOpen, Building, Building2, CheckCircle2, ClipboardList, Factory, FileSignature,
-  FlaskConical, HeartPulse, HelpCircle, Hospital, Layers, Megaphone, MessagesSquare, MonitorPlay, Pill,
-  Rocket, ShieldCheck, Sparkles, Store, Truck, Users,
+  ArrowRight, BarChart3, BookOpen, Building2, CheckCircle2, ClipboardList, Factory, FileSignature, FlaskConical,
+  HeartPulse, HelpCircle, Hospital, Layers, Megaphone, MessagesSquare, MonitorPlay, Pill, Rocket, ShieldCheck,
+  Sparkles, Store, Truck, Users,
 } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
@@ -328,8 +328,7 @@ export default function Instituciones() {
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)]">
           <Faq items={PREGUNTAS_GENERALES} />
           <Card className="h-fit bg-edvanta-bg">
-            <p className="text-xs font-bold uppercase tracking-[.14em] text-edvanta-tealdark">Aula virtual</p>
-            <h3 className="mt-2 font-display text-lg font-extrabold text-edvanta-deep">La plataforma ya está disponible</h3>
+            <h3 className="font-display text-lg font-extrabold text-edvanta-deep">El aula virtual ya está disponible</h3>
             <p className="mt-2 text-sm leading-6 text-edvanta-muted">
               Las cohortes cerradas y las licencias usan el aula virtual de Edvanta: cada participante tiene su cuenta y el avance queda registrado.
             </p>
@@ -349,8 +348,6 @@ export default function Instituciones() {
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Instituciones' }]}
             foto="acuerdo-de-capacitacion"
             alt="Dos mujeres y un hombre cierran un acuerdo en la sala de reuniones de una institución"
-            icono={Building}
-            etiqueta="Edvanta para organizaciones"
             titulo={<>Capacitación farmacéutica para <em>empresas e instituciones</em></>}
             talla="md"
             lead="Diseñamos propuestas de formación para fortalecer las competencias de tus equipos, desde la atención y el uso seguro de medicamentos hasta la producción y la calidad."
@@ -411,7 +408,6 @@ export default function Instituciones() {
         <div className="in-cat in-pieza">
         <ServiciosPlegados
           id="servicios"
-          eyebrow="Servicios"
           titulo="Todo lo que hacemos por tu institución"
           servicios={servicios}
           anclas={{ catalogo: 'areas', areas: 'areas' }}

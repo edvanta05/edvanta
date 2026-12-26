@@ -8,7 +8,7 @@
  */
 
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Clock, CookingPot, Flame, Salad, Users, X } from 'lucide-react';
+import { Clock, CookingPot, Flame, Users, X } from 'lucide-react';
 import FstHeader from '../components/fst/FstHeader';
 import FstFooter from '../components/fst/FstFooter';
 import { AvisoSalud, BotonMas, Flecha, Heroe, Icono, Pg, SinResultados } from '../components/programas/Piezas';
@@ -206,8 +206,6 @@ export default function RecetasFinder() {
             }}
             ficha={{ icono: CookingPot, linea: 'Con ingredientes y pasos', destacado: `${RECETAS.length} recetas` }}
             migas={[{ to: '/', label: 'Inicio' }, { to: '/feliz-sin-tiroides', label: 'Feliz Sin Tiroides' }, { label: 'Recetas' }]}
-            icono={Salad}
-            etiqueta="Recetas de Feliz Sin Tiroides"
             titulo={<>Encuentra recetas <em>según tu tiroides</em></>}
             lead="Busca por ingrediente y mira si la receta va con tu condición, tu dieta y el momento del día."
             buscador={{

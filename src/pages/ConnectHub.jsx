@@ -9,7 +9,6 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { UsersRound } from 'lucide-react';
 import { Boton } from '../components/edvanta/instituciones';
 import { Cargando, Chips, Cierre, Dos, Encabezado, Filas, HeroeSimple, Pagina, Pg, Vacio } from '../components/edvanta/carrera';
 import { apiUrl } from '../config/api';
@@ -99,8 +98,6 @@ export default function ConnectHub() {
           alto={811}
           foco="82% center"
           alt="Dos profesionales estudian juntos frente a un portátil en una biblioteca"
-          icono={UsersRound}
-          etiqueta="Conecta en Edvanta"
           talla="sm"
           titulo={<Dos a="Conecta con colegas" b="alrededor de una meta" />}
           lead="Encuentra grupos y proyectos para estudiar, practicar o investigar con otras personas del sector."

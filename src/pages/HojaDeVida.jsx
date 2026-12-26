@@ -10,7 +10,7 @@
 
 import { useEffect, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { FileText, FileUser, Gauge, LayoutTemplate, UserX } from 'lucide-react';
+import { FileText, Gauge, LayoutTemplate, UserX } from 'lucide-react';
 import { MuestraPlantillas } from '../components/empleo/plantillasUi';
 import { Boton, HeroeMarco } from '../components/edvanta/instituciones';
 import { Dos, Pagina, PasosConEjemplo, Pg, Preguntas } from '../components/edvanta/carrera';
@@ -73,10 +73,8 @@ export default function HojaDeVida() {
           ancho={960}
           alto={768}
           alt="Profesional sonriente frente a su portátil, en un escritorio junto a una ventana"
-          icono={FileUser}
-          etiqueta="Hoja de vida ATS · gratis"
           titulo={<Dos a="Tu hoja de vida, lista para" b="pasar los filtros" />}
-          lead="Sube la que ya tienes en PDF o Word y la pasamos a un diseño nuevo en segundos, o créala desde cero con ayuda en cada paso."
+          lead="Crea gratis una hoja de vida ATS. Sube la que ya tienes en PDF o Word y la pasamos a un diseño nuevo en segundos, o créala desde cero con ayuda en cada paso."
           acciones={(
             <>
               <Boton to={CREAR}>Crear mi hoja de vida</Boton>

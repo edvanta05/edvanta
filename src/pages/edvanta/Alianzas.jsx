@@ -15,9 +15,7 @@
 
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import {
-  BookOpen, BriefcaseBusiness, Check, GraduationCap, Handshake, Newspaper, NotebookText, Users,
-} from 'lucide-react';
+import { BookOpen, BriefcaseBusiness, Check, GraduationCap, Newspaper, NotebookText, Users } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
@@ -47,8 +45,6 @@ export default function Alianzas() {
             angosto
             foto="alianza-academica"
             alt="Un directivo y una profesional de la salud conversan en el claustro de una universidad"
-            icono={Handshake}
-            etiqueta="Alianzas"
             titulo={<>Alianzas académicas <em>y gremiales</em></>}
             lead={ALIANZAS.lead}
             acciones={(

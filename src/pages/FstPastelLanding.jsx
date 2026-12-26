@@ -95,8 +95,7 @@ export default function FstPastelLanding() {
           <div className="mx-auto max-w-[1140px] px-5">
             <div className="mb-9 flex flex-wrap items-end justify-between gap-5">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#7E63CE]">Productos digitales</p>
-                <h2 className="mt-3 text-3xl font-bold leading-tight text-[#38305C] sm:text-4xl">Ebooks para cuidar tu tiroides</h2>
+                <h2 className="text-3xl font-bold leading-tight text-[#38305C] sm:text-4xl">Ebooks para cuidar tu tiroides</h2>
                 <p className="mt-3 max-w-2xl leading-7">Recursos en PDF, escritos en lenguaje claro y organizados para ayudarte a conversar mejor con tus profesionales.</p>
               </div>
               <div className="flex gap-2.5">
@@ -130,11 +129,9 @@ export default function FstPastelLanding() {
         <section id="atencion" className="scroll-mt-28 bg-[#F9F7FE] py-16 sm:py-24">
           <div className="mx-auto grid max-w-[1140px] items-center gap-12 px-5 lg:grid-cols-2 lg:gap-16">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#7E63CE]">Servicio uno a uno</p>
-              <h2 className="mt-3 text-3xl font-bold leading-tight text-[#38305C] sm:text-4xl">Atención farmacéutica personalizada</h2>
-              <p className="mt-4 text-lg">Medicación, alimentación y bienestar emocional, en una sola conversación.</p>
-              <div className="my-5 flex flex-wrap gap-2"><span className="rounded-full border border-[#EDE9F8] bg-white px-4 py-2 text-sm font-semibold text-[#6A50B8]">Enfoque biopsicosocial</span><span className="rounded-full border border-[#EDE9F8] bg-white px-4 py-2 text-sm font-semibold text-[#6A50B8]">100 % virtual</span></div>
-              <ul className="space-y-5">
+              <h2 className="text-3xl font-bold leading-tight text-[#38305C] sm:text-4xl">Atención farmacéutica personalizada</h2>
+              <p className="mt-4 text-lg">Medicación, alimentación y bienestar emocional, en una sola conversación 100 % virtual.</p>
+              <ul className="mt-5 space-y-5">
                 {[
                   'Organiza tus medicamentos y suplementos y aprende cuándo y cómo tomarlos sin tantas dudas.',
                   'Entiende qué comer y qué evitar, sin perderte entre consejos contradictorios de redes sociales.',

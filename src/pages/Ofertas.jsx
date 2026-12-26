@@ -13,7 +13,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Bot, Sparkles } from 'lucide-react';
+import { ArrowRight, Bot } from 'lucide-react';
 import { Boton, Flecha, HeroeFoto } from '../components/edvanta/instituciones';
 import { BotonMas, FOTOS_RECURSOS, Pagina, Pg } from '../components/edvanta/biblioteca';
 import { PortadaGenerada } from '../components/edvanta/catalogo';
@@ -77,8 +77,6 @@ export default function Ofertas() {
           foto="guias-que-ahorran-horas"
           alt="Una profesional de la salud lee en una tableta, sentada junto a un ventanal"
           migas={[{ label: 'Inicio', to: '/' }, { label: 'Guías prácticas' }]}
-          icono={Sparkles}
-          etiqueta="Guías prácticas"
           titulo={<>Guías que te <em>ahorran horas</em></>}
           lead="IA con Claude, calidad, farmacia clínica y salud tiroidea: guías prácticas escritas por una química farmacéutica clínica."
           acciones={<Boton href="#vitrina">{verTodas}</Boton>}

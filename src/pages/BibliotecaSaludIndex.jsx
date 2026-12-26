@@ -10,7 +10,7 @@ import {
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import {
-  Antetitulo, BotonMas, BuscadorHero, Flotante, FotoHero, Icono, Migas, Pg,
+  BotonMas, BuscadorHero, Flotante, FotoHero, Icono, Migas, Pg,
 } from '../components/contigo/PacientesPg';
 import { BIBLIOTECA_SALUD, CATEGORIAS_SALUD, META_BIBLIOTECA } from '../data/salud/biblioteca.js';
 import { updatePageSeo } from '../utils/seo';
@@ -70,7 +70,6 @@ export default function BibliotecaSaludIndex() {
           <section className="hc" data-sin-revelado>
             <div className="wrap">
               <div className="tx">
-                <Antetitulo icono={Leaf}>{`${BIBLIOTECA_SALUD.length} artículos`}</Antetitulo>
                 <h1 className="h1 md">{antes} {despues && <em>{despues}</em>}</h1>
                 <p className="ld">
                   Plantas medicinales, vitaminas, suplementos, medicamentos y productos de cuidado: para qué sirven, qué precauciones tener y qué dice la evidencia. Sin dosis ni promesas de cura.

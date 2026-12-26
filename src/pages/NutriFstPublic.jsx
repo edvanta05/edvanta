@@ -8,7 +8,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, MessageCircleQuestion, ShieldCheck } from 'lucide-react';
+import { ArrowRight, ShieldCheck } from 'lucide-react';
 import FstHeader from '../components/fst/FstHeader';
 import FstFooter from '../components/fst/FstFooter';
 import { LevelBadge } from '../components/fstApp/ui';
@@ -103,8 +103,6 @@ export default function NutriFstPublic() {
             }}
             ficha={{ icono: ShieldCheck, linea: 'Sin crear cuenta', destacado: 'Pregunta y lee la respuesta' }}
             migas={[{ to: '/', label: 'Inicio' }, { to: '/feliz-sin-tiroides', label: 'Feliz Sin Tiroides' }, { label: 'NutriFST' }]}
-            icono={MessageCircleQuestion}
-            etiqueta="NutriFST"
             titulo={<>Resuelve tus dudas de alimentación <em>y levotiroxina</em></>}
             lead="Pregúntale a NutriFST por alimentos, interacciones, menús y suplementos. Son respuestas educativas ya preparadas, con sus referencias cuando las hay."
             acciones={<Boton href="#preguntar">Hacer una pregunta</Boton>}

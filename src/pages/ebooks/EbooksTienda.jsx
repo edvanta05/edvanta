@@ -72,7 +72,6 @@ export default function EbooksTienda() {
           <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Ebooks', ...(coleccion ? { to: '/ebooks' } : {}) }, ...(coleccion ? [{ label: coleccion.nombre }] : [])]} />
           <div className="wrap">
             <div className="tx">
-              <span className="ey">Biblioteca Edvanta</span>
               <h1>{coleccion ? coleccion.nombre : <>{A_LA_VENTA.length} ebooks para aprender y <em>cuidar mejor</em></>}</h1>
               <p className="ld">
                 {coleccion

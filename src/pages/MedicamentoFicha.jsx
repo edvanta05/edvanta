@@ -6,7 +6,7 @@
  */
 
 import { useEffect } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import { AlertTriangle, Pill, ShieldCheck, Stethoscope } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
@@ -81,11 +81,9 @@ export default function MedicamentoFicha() {
         <HeroeCorto
           fondo="m"
           migas={[['Inicio', '/'], ['Medicamentos', '/medicamentos'], [ficha.nombre]]}
-          icono={Pill}
-          etiqueta={ficha.clase}
           titulo={`${ficha.nombre}: para qué sirve y cuidados`}
           texto={ficha.para}
-          datos={[[ShieldCheck, 'Información educativa'], [Stethoscope, 'Sin dosis personalizadas']]}
+          datos={[[Pill, ficha.clase], [ShieldCheck, 'Información educativa'], [Stethoscope, 'Sin dosis personalizadas']]}
         />
 
         <div className="pg practi">

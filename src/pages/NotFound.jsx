@@ -23,7 +23,6 @@ export default function NotFound() {
       <SiteHeader />
       <main className="pg">
         <HeroeTexto
-          etiqueta="Error 404"
           titulo={<>Página <em>no encontrada</em></>}
           lead="La página que buscas no existe o fue movida. Revisa la dirección o busca en el sitio desde la parte de arriba."
           acciones={(
