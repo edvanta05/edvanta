@@ -129,5 +129,122 @@ export const IMAGENES_AMPLIADAS = {
       "cambios": "Recorte: fila superior, al ingreso.",
       "urlLicencia": "https://creativecommons.org/licenses/by/4.0/deed.es"
     }
+  },
+  "aspirina": {
+    "src": "/img/clases/ulceras-de-estomago-por-antiinflamatorio.webp",
+    "alt": "Dos imágenes del interior del estómago vistas con una cámara. Unas flechas negras señalan dos heridas en la pared.",
+    "ancho": 750,
+    "alto": 281,
+    "credito": {
+      "fuente": "Vemulakonda SHP, Dutta S, Jain A, et al. Cureus. 2022;14(7):e27490, figura 1",
+      "url": "https://doi.org/10.7759/cureus.27490",
+      "licencia": "CC BY 3.0",
+      "cambios": "",
+      "urlLicencia": "https://creativecommons.org/licenses/by/3.0/deed.es"
+    }
+  },
+  "nifedipino": {
+    "src": "/img/clases/dedos-palidos-y-morados-por-frio.webp",
+    "alt": "Dedos de una mano. Unos se ven pálidos y otros morados. La figura trae unos letreros en inglés que señalan cada color.",
+    "ancho": 750,
+    "alto": 563,
+    "credito": {
+      "fuente": "Sony S, Shekhar S, Walikar BN, et al. Cureus. 2022;14(12):e32906, figura 1",
+      "url": "https://doi.org/10.7759/cureus.32906",
+      "licencia": "CC BY 3.0",
+      "cambios": "Sin cambios en la figura; se convirtió a formato web.",
+      "urlLicencia": "https://creativecommons.org/licenses/by/3.0/deed.es"
+    }
+  },
+  "verapamilo": {
+    "src": "/img/clases/pulso-lento-con-carvedilol-y-verapamilo.webp",
+    "alt": "Electrocardiograma con pocos latidos, muy separados entre sí, y ondas altas y puntiagudas en varias derivaciones.",
+    "ancho": 750,
+    "alto": 398,
+    "credito": {
+      "fuente": "Patel K, Singh V, Bissonette A. Cureus. 2023;15(6):e40176, figura 1",
+      "url": "https://doi.org/10.7759/cureus.40176",
+      "licencia": "CC BY 3.0",
+      "cambios": "Sin cambios en la figura; se convirtió a formato web.",
+      "urlLicencia": "https://creativecommons.org/licenses/by/3.0/deed.es"
+    }
+  },
+  "nitroglicerina": {
+    "src": "/img/clases/coronaria-casi-cerrada.webp",
+    "alt": "Radiografía de las arterias del corazón con contraste oscuro. Una flecha roja gruesa apunta a un tramo donde la arteria casi desaparece.",
+    "ancho": 547,
+    "alto": 526,
+    "credito": {
+      "fuente": "Pallangyo P, Bhalia S, Longopa G, et al. J Investig Med High Impact Case Rep. 2020;8:2324709620918552, figura 3",
+      "url": "https://doi.org/10.1177/2324709620918552",
+      "licencia": "CC BY 4.0",
+      "cambios": "Recorte: se quitó el borde con texto del equipo. Se convirtió a formato web.",
+      "urlLicencia": "https://creativecommons.org/licenses/by/4.0/deed.es"
+    }
+  },
+  "isosorbide": {
+    "src": "/img/clases/arterias-del-corazon-con-obstrucciones.webp",
+    "alt": "Radiografía de las arterias del corazón llenas de contraste. Cuatro flechas de colores señalan distintos puntos.",
+    "ancho": 1400,
+    "alto": 1320,
+    "credito": {
+      "fuente": "Khan A, Elmobark M, Chen X, et al. Cureus. 2026;18(10):e117717, figura 2",
+      "url": "https://doi.org/10.7759/cureus.117717",
+      "licencia": "CC BY 4.0",
+      "cambios": "",
+      "urlLicencia": "https://creativecommons.org/licenses/by/4.0/deed.es"
+    }
+  },
+  "gemfibrozilo": {
+    "src": "/img/clases/fibras-de-musculo-muertas-con-simvastatina.webp",
+    "alt": "Músculo al microscopio: fibras rosadas con varias muertas, marcadas con asteriscos, y otras dos tinciones del mismo daño.",
+    "ancho": 473,
+    "alto": 347,
+    "credito": {
+      "fuente": "Frydrychowicz C, Pasieka B, Pierer M, et al. J Med Case Rep. 2017;11:8, figura 1",
+      "url": "https://doi.org/10.1186/s13256-016-1169-z",
+      "licencia": "CC BY 4.0",
+      "cambios": "Sin cambios en la figura; se convirtió a formato web.",
+      "urlLicencia": "https://creativecommons.org/licenses/by/4.0/deed.es"
+    }
+  },
+  "glimepirida": {
+    "src": "/img/clases/cerebro-tras-hipoglucemia-grave.webp",
+    "alt": "Tres cortes de resonancia del cerebro con zonas blancas brillantes a ambos lados, en posiciones simétricas.",
+    "ancho": 709,
+    "alto": 285,
+    "credito": {
+      "fuente": "Chuang KI, Hsieh KLC, Chen CY. BMC Med Imaging. 2019;19:11, figura 1",
+      "url": "https://doi.org/10.1186/s12880-019-0310-z",
+      "licencia": "CC BY 4.0",
+      "cambios": "Recorte: paneles A, B y C.",
+      "urlLicencia": "https://creativecommons.org/licenses/by/4.0/deed.es"
+    }
+  },
+  "pantoprazol": {
+    "src": "/img/clases/esofagitis-leve-en-endoscopia.webp",
+    "alt": "Endoscopia del final del esófago: sobre la mucosa rosada se ven líneas rojas alargadas que suben desde la unión con el estómago.",
+    "ancho": 637,
+    "alto": 482,
+    "credito": {
+      "fuente": "Takeda T, Asaoka D, Abe D, et al. BMC Gastroenterol. 2020;20:356, figura 3",
+      "url": "https://doi.org/10.1186/s12876-020-01511-9",
+      "licencia": "CC BY 4.0",
+      "cambios": "Recorte: se muestra solo el panel a, con luz blanca.",
+      "urlLicencia": "https://creativecommons.org/licenses/by/4.0/deed.es"
+    }
+  },
+  "famotidina": {
+    "src": "/img/clases/ulcera-de-duodeno-antes-y-despues.webp",
+    "alt": "Cuatro vistas de endoscopia. En la primera fila, el duodeno con una herida de fondo blanquecino y luego la misma zona ya cerrada; en la segunda fila, dos vistas del esófago.",
+    "ancho": 400,
+    "alto": 356,
+    "credito": {
+      "fuente": "Nakatani S, Mizuno S, Fuji T, et al. DEN Open. 2026;6(1):e70269, figura 1",
+      "url": "https://doi.org/10.1002/deo2.70269",
+      "licencia": "CC BY 4.0",
+      "cambios": "",
+      "urlLicencia": "https://creativecommons.org/licenses/by/4.0/deed.es"
+    }
   }
 };

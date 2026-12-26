@@ -201,12 +201,24 @@ La auditoría contra la plantilla final está en `plantilla-final.md` (389 clase
 
 | Curso | Clase | Control automático | Lectura clínica de Karla | Audio |
 |---|---|---|---|---|
+| Farmacología Cardiovascular, unidad 4 | Introducción a la unidad: electrofisiología básica y potencial de acción cardiaco | Pasa | Pendiente | Pendiente |
+| Farmacología Cardiovascular, unidad 4 | Clases I a IV y otros antiarrítmicos (adenosina, digoxina) | Pasa | Pendiente | Pendiente |
+| Farmacología Cardiovascular, unidad 4 | Proarritmia y prolongación del QT | Pasa | Pendiente | Pendiente |
 | Farmacología Cardiovascular, unidad 4 | Amiodarona: farmacocinética, toxicidad y monitorización | Pasa | Pendiente | Pendiente |
 | Farmacología Cardiovascular, unidad 4 | Interacciones de amiodarona con digoxina, estatinas y bradicardizantes | Pasa | Pendiente | Pendiente |
+| Farmacología Cardiovascular, unidad 4 | Caso: inicio de amiodarona en fibrilación auricular – plan de monitorización | Pasa | Pendiente | Pendiente |
 
-La migración (277) no se ha generado: se genera cuando Karla apruebe publicar. Hasta entonces la auditoría no cuenta esta clase como lista. Al publicar, hay que agregar el curso a `REESCRITOS_SIN_REVISAR`.
+La unidad 4 está completa: 6 de 6 clases. La migración (277) no se ha generado: se genera cuando Karla apruebe publicar. Hasta entonces la auditoría no cuenta estas clases como listas. Al publicar, hay que agregar el curso a `REESCRITOS_SIN_REVISAR`.
 
 Puntos para la lectura clínica: el umbral de transaminasas no coincide entre fuentes (3 veces el límite en la ficha española, 2 en dos revisiones); la frecuencia del electrocardiograma tampoco; las dosis salen de la ficha española y falta contrastarlas con el inserto aprobado por el INVIMA; no se abrió el original de la guía europea de fibrilación auricular.
+
+Unidad 4 completa (26-dic-2026). Puntos para la lectura clínica de las cuatro clases nuevas:
+
+- **Electrofisiología:** las fases y los voltajes salen de una revisión de 2025 (Liu, Med Rev) con licencia que no permite usar sus figuras, así que solo se cita el texto. Las tres imágenes son de otros casos: una persona con metoprolol, otra con magnesio bajo y una taquicardia supraventricular; ninguna ilustra el esquema del potencial de acción.
+- **Clases I a IV:** las cifras del estudio CAST (63 muertes frente a 26) salen del resumen en PubMed; no se abrió el texto completo. La contraindicación de la flecainida es más amplia en el consenso europeo que en la ficha española, y la clase lo dice.
+- **Proarritmia y QT:** el riesgo de torsades con sotalol no coincide entre fuentes (cerca del 2 % en la ficha española hasta 320 mg al día; del 5 % a menos del 2 % según el consenso europeo si se evitan las dosis altas). La clase usa el rango y no una sola cifra. El límite de QTc por debajo de 500 ms con sotalol y de 550 ms con amiodarona es del consenso europeo, no de las fichas.
+- **Caso de amiodarona en FA:** la radiografía de tórax, las pruebas de función pulmonar y el examen anual de los ojos los pide el consenso europeo; la ficha española los enfoca en los síntomas. El dato de que solo el 3 % tiene todos los exámenes iniciales es de un estudio israelí de 2024, no colombiano.
+- Faltan por contrastar con el inserto del INVIMA todas las dosis y condiciones que salen de fichas españolas.
 
 Interacciones de amiodarona: bajar la digoxina a la mitad sale de una revisión de 2024 (Șorodoc); las fichas piden medir niveles y ajustar, sin cifra. El tope de 20 mg de simvastatina sale de la ficha española de ezetimiba/simvastatina. Las tres imágenes ya se usan en clases de Insuficiencia Cardíaca e Hipertensión y ninguna es de una persona con amiodarona: los pies lo dicen.
 
@@ -214,4 +226,4 @@ Interacciones de amiodarona: bajar la digoxina a la mitad sale de una revisión 
 
 - **Imágenes en artículos.** El plan está en `seo/articulos/imagenes-de-articulos.txt` (artículo, sección, imagen y pie). `node scripts/imagenes-en-articulos.mjs` las coloca con crédito y licencia, sin duplicar.
 - **Artículos con citas numeradas.** Omeprazol, metformina y atorvastatina: se numeraron las citas y se quitó de las fuentes el libro de Cipolle donde el texto no lo usaba. Furosemida se reescribió completo; se citó la guía ESC 2021 que ya estaba en sus fuentes, sin volver a abrirla.
-- **Fichas ampliadas.** `src/data/medicamentos/ampliadas.js`: 12 de 100. Fuente: prospecto de CIMA leído. Siguen fuera de Google hasta que Karla las lea y se agreguen a `FICHAS_REESCRITAS`. Después de cambiar una imagen: `node scripts/generar-imagenes-de-fichas.mjs`.
+- **Fichas ampliadas.** `src/data/medicamentos/ampliadas.js`: 24 de 100. La segunda tanda (26-dic-2026): aspirina, nifedipino, verapamilo, nitroglicerina, isosorbide, clonidina, fenofibrato, gemfibrozilo, glimepirida, pantoprazol, famotidina y escitalopram. La hidralazina quedó fuera: en CIMA solo hay prospecto del inyectable. Fuente: prospecto de CIMA leído. Siguen fuera de Google hasta que Karla las lea y se agreguen a `FICHAS_REESCRITAS`. Después de cambiar una imagen: `node scripts/generar-imagenes-de-fichas.mjs`.
