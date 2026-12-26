@@ -1,0 +1,74 @@
+{
+  "/img/clases/colirio-sin-conservante-contaminacion.webp": {
+    "alto": 424,
+    "ancho": 739,
+    "archivo": "life-15-01646-g005.jpg",
+    "credito": {
+      "fuente": "Klang V, Brenner S, Grabner J, et al. Life (Basel). 2025;15(11):1646, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/life15111646"
+    },
+    "pmcid": "PMC12653081",
+    "recorte": null
+  },
+  "/img/clases/interferon-respuesta-antiviral.webp": {
+    "alto": 622,
+    "ancho": 778,
+    "archivo": "43556_2025_381_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Wen C, Lan Q, Wang Y, et al. Mol Biomed. 2025;6:135, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s43556-025-00381-5"
+    },
+    "pmcid": "PMC12686292",
+    "recorte": null
+  },
+  "/img/clases/interferon-senalizacion-jak-stat.webp": {
+    "alto": 377,
+    "ancho": 730,
+    "archivo": "ijms-26-11679-g003.jpg",
+    "credito": {
+      "fuente": "Vorona K, Ryapolova A, Sokolova O, et al. Int J Mol Sci. 2025;26(23):11679, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijms262311679"
+    },
+    "pmcid": "PMC12691938",
+    "recorte": null
+  },
+  "/img/clases/ossn-antes-y-despues-mmc-interferon.webp": {
+    "alto": 805,
+    "ancho": 650,
+    "archivo": "12886_2023_3092_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Alvarado-Castillo B, Santa Cruz-Pavlovich FJ, Gonzalez-Castillo C, et al. BMC Ophthalmol. 2023;23:335, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12886-023-03092-z"
+    },
+    "pmcid": "PMC10373405",
+    "recorte": null
+  },
+  "/img/clases/ossn-curva-de-resolucion-mmc-interferon.webp": {
+    "alto": 470,
+    "ancho": 669,
+    "archivo": "12886_2023_3092_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Alvarado-Castillo B, Santa Cruz-Pavlovich FJ, Gonzalez-Castillo C, et al. BMC Ophthalmol. 2023;23:335, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12886-023-03092-z"
+    },
+    "pmcid": "PMC10373405",
+    "recorte": null
+  },
+  "/img/clases/prueba-de-la-punta-del-gotero.webp": {
+    "alto": 300,
+    "ancho": 763,
+    "archivo": "life-15-01646-g002.jpg",
+    "credito": {
+      "fuente": "Klang V, Brenner S, Grabner J, et al. Life (Basel). 2025;15(11):1646, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/life15111646"
+    },
+    "pmcid": "PMC12653081",
+    "recorte": null
+  }
+}
