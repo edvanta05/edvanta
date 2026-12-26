@@ -10,5 +10,5 @@ import interaccionesAmiodarona from './interacciones-amiodarona.mjs';
 import casoAmiodaronaFa from './caso-amiodarona-fa.mjs';
 
 export const CURSO = 'Curso de Farmacología Cardiovascular';
-export const MIGRACION = '277_clases_texto_farmacologia_cardiovascular_4.sql';
+export const MIGRACION = '280_clases_texto_farmacologia_cardiovascular_4.sql';
 export const CLASES = [electrofisiologia, clasesAntiarritmicos, proarritmiaQt, amiodarona, interaccionesAmiodarona, casoAmiodaronaFa];

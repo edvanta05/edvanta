@@ -208,7 +208,7 @@ La auditoría contra la plantilla final está en `plantilla-final.md` (389 clase
 | Farmacología Cardiovascular, unidad 4 | Interacciones de amiodarona con digoxina, estatinas y bradicardizantes | Pasa | Pendiente | Pendiente |
 | Farmacología Cardiovascular, unidad 4 | Caso: inicio de amiodarona en fibrilación auricular – plan de monitorización | Pasa | Pendiente | Pendiente |
 
-La unidad 4 está completa: 6 de 6 clases. La migración (277) no se ha generado: se genera cuando Karla apruebe publicar. Hasta entonces la auditoría no cuenta estas clases como listas. Al publicar, hay que agregar el curso a `REESCRITOS_SIN_REVISAR`.
+La unidad 4 está completa: 6 de 6 clases. Karla aprobó publicarla el 26-dic-2026: migración 280 y curso agregado a `REESCRITOS_SIN_REVISAR` (las clases no dicen «Verificada por Karla» hasta la lectura clínica dato por dato).
 
 Puntos para la lectura clínica: el umbral de transaminasas no coincide entre fuentes (3 veces el límite en la ficha española, 2 en dos revisiones); la frecuencia del electrocardiograma tampoco; las dosis salen de la ficha española y falta contrastarlas con el inserto aprobado por el INVIMA; no se abrió el original de la guía europea de fibrilación auricular.
 

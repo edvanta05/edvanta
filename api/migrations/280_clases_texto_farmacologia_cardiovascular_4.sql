@@ -1,5 +1,5 @@
 -- ============================================================
---  277_clases_texto_farmacologia_cardiovascular_4.sql — Experiencias de clase: Curso de Farmacología Cardiovascular
+--  280_clases_texto_farmacologia_cardiovascular_4.sql — Experiencias de clase: Curso de Farmacología Cardiovascular
 --
 --  Generado por scripts/generar-migracion-experiencias.mjs farmacologia-cardiovascular-texto-4
 --  a partir de contenido/experiencias/farmacologia-cardiovascular-texto-4. No editar a mano.
@@ -189,7 +189,7 @@ BEGIN
 
   IF v_n > 0 THEN
     INSERT INTO aula_republicaciones_aprobadas (course_id, aprobado_por, nota)
-    SELECT v_curso, 'Dirección académica de Edvanta', 'Clases ampliadas con experiencia interactiva (277_clases_texto_farmacologia_cardiovascular_4.sql).'
+    SELECT v_curso, 'Dirección académica de Edvanta', 'Clases ampliadas con experiencia interactiva (280_clases_texto_farmacologia_cardiovascular_4.sql).'
      WHERE EXISTS (SELECT 1 FROM aula_courses WHERE id = v_curso AND current_version_id IS NOT NULL);
   END IF;
 
