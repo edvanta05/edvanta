@@ -7,7 +7,7 @@
  */
 
 import { useCallback, useEffect, useState } from 'react';
-import { BookOpen, Download, FileText, Star } from 'lucide-react';
+import { Download, FileText, Star } from 'lucide-react';
 import FstHeader from '../components/fst/FstHeader';
 import FstFooter from '../components/fst/FstFooter';
 import { AvisoSalud, Boton, Cabeza, Heroe, Pg } from '../components/programas/Piezas';
@@ -145,10 +145,8 @@ export default function RecursoLevotiroxina() {
             }}
             ficha={{ icono: FileText, linea: 'Guía gratuita', destacado: 'PDF para leer y descargar' }}
             migas={[{ to: '/', label: 'Inicio' }, { to: '/feliz-sin-tiroides', label: 'Feliz Sin Tiroides' }, { label: 'Guía gratis' }]}
-            icono={BookOpen}
-            etiqueta="Guía gratuita en PDF"
             titulo={<>Cómo tomar la levotiroxina <em>correctamente</em></>}
-            lead="Una guía práctica sobre horarios, alimentos e interacciones, escrita por una química farmacéutica que vive sin tiroides."
+            lead="Guía gratuita en PDF sobre horarios, alimentos e interacciones, escrita por una química farmacéutica que vive sin tiroides."
             acciones={unlocked
               ? <Boton onClick={download}>Descargar la guía</Boton>
               : <Boton href="#gate">Quiero la guía gratis</Boton>}

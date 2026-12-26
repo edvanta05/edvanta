@@ -42,8 +42,6 @@ export default function HerramientasPage() {
           ancho={960}
           alto={768}
           migas={[{ label: 'Inicio', to: '/' }, { label: 'Recursos', to: '/recursos' }, { label: 'Herramientas' }]}
-          icono={Wrench}
-          etiqueta="Herramientas"
           titulo={<>Herramientas para tu <em>carrera farmacéutica</em></>}
           talla="md"
           lead="Prepara tu hoja de vida, escribe a una empresa, busca vacantes o define tu área. Entra y empieza."

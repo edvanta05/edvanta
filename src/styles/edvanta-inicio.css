@@ -102,6 +102,13 @@
   :where(.pg) .bks a{flex:0 0 190px;scroll-snap-align:center}
 }
 @media(max-width:640px){
+  /* La portada del celular: título, texto, botones y foto. El acceso flotante
+     repite un enlace del menú y del pie, y alejaba la foto. */
+  :where(.pg) .hs .fl{display:none}
+  :where(.pg) .hs .ha .wrap{padding:26px 0 28px}
+  :where(.pg) .hs .ld{margin-top:16px!important}
+  :where(.pg) .hs .act{margin-top:24px;gap:10px}
+  :where(.pg) .hs .bt{flex:1 1 100%}
   :where(.pg) .ctl .dt{width:24px}
   :where(.pg) .ctl .dt.on{width:36px}
   :where(.pg) .ctl .dt.on:before{width:26px}

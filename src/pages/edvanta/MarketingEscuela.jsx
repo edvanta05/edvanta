@@ -74,11 +74,9 @@ export default function MarketingEscuela() {
           <HeroeImagen
             imagen={e.imagen}
             alt={e.imagenAlt}
-            icono={Megaphone}
-            etiqueta={e.corto}
             titulo={<>Conecta ciencia, <em>estrategia y marketing</em></>}
             talla="md"
-            lead={e.lead}
+            lead={`${e.nombre}: ${e.lead.charAt(0).toLowerCase()}${e.lead.slice(1)}`}
             acciones={(
               <>
                 <Boton href="#formacion">Ver los programas</Boton>

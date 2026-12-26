@@ -128,7 +128,7 @@ describe('carrusel del inicio', () => {
   it('un solo h1; las demás láminas llevan h2 y no reciben el foco', () => {
     const { container } = montar(<Hero />);
     expect(container.querySelectorAll('h1')).toHaveLength(1);
-    expect(container.querySelector('h1').textContent).toBe('Estudia online y certifica tus conocimientos.');
+    expect(container.querySelector('h1').textContent).toBe('Cursos de farmacia online con certificado.');
     expect(container.querySelectorAll('.sl')).toHaveLength(6);
     const ocultas = [...container.querySelectorAll('.sl:not(.on)')];
     for (const s of ocultas) {
@@ -199,7 +199,7 @@ describe('página de inicio', () => {
     const boton = within(screen.getByRole('group', { name: 'Filtrar por área' })).getByRole('button', { name: 'Datos e IA' });
     fireEvent.click(boton);
     expect(boton.getAttribute('aria-pressed')).toBe('true');
-    const areas = new Set([...container.querySelectorAll('#cursos .cd .lb')].map((e) => e.textContent));
+    const areas = new Set([...container.querySelectorAll('#cursos .cd .area')].map((e) => e.textContent));
     expect([...areas]).toEqual(['Datos e IA']);
   });
 });

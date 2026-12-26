@@ -23,7 +23,7 @@ import FstHeader from '../components/fst/FstHeader';
 import FstFooter from '../components/fst/FstFooter';
 import FstLeadForm from '../components/fst/FstLeadForm';
 import {
-  Antetitulo, Aviso, Boton, BotonMas, Enlace, HeroFoto, Icono, ListaSi, Migas, Pg, SeccionFormulario,
+  Aviso, Boton, BotonMas, Enlace, HeroFoto, Icono, ListaSi, Migas, Pg, SeccionFormulario,
 } from '../components/contigo/PacientesPg';
 import { ebooks } from '../data/fst';
 import { rutaDeGuia } from '../data/guiasVenta';
@@ -141,7 +141,6 @@ export default function FelizSinTiroides() {
             foto="comunidad-tiroidea-en-el-jardin"
             alt="Tres mujeres conversan y ríen mientras toman té en una mesa de jardín"
           >
-            <Antetitulo icono={Users}>Feliz Sin Tiroides</Antetitulo>
             <h1 className="h1 sm">Únete a la comunidad de pacientes tiroideos <em>más grande de habla hispana</em></h1>
             <p className="ld">Información clara, ebooks prácticos y acompañamiento profesional para que entiendas tu tiroides y tomes decisiones con seguridad.</p>
             <div className="act">

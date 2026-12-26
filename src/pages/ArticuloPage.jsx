@@ -22,9 +22,7 @@ import { Link, useParams } from 'react-router-dom';
 import BotonesDeCompra from '../components/curso/BotonesDeCompra';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
-import {
-  BookOpen, CalendarDays, Check, ChevronDown, Clock, Link2, ListOrdered, MessageCircle, ShieldCheck,
-} from 'lucide-react';
+import { CalendarDays, Check, ChevronDown, Clock, Link2, ListOrdered, MessageCircle, ShieldCheck } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import { TEXTO_CASOS, TITULO_CASOS, casosDeArticulo } from '../lib/casosClinicos/enlacesInversos.js';
 import SiteFooter from '../components/edvanta/SiteFooter';
@@ -567,15 +565,9 @@ export default function ArticuloPage() {
 
       <header className="pg bp">
         <div className="hb in-h bp-hart">
-          <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Artículos', to: '/articulos' }, { label: art.category }]} />
+          <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Artículos', to: '/articulos' }, { label: art.category, to: rutaDeCategoria(art.category) }]} />
           <div className="wrap">
             <div className="tx">
-              <div className="bp-eti">
-                <Link className="ey" to={rutaDeCategoria(art.category)}><BookOpen className="i" aria-hidden="true" />{art.category}</Link>
-                {art.marca !== 'edvanta' && art.marca !== 'biblioteca' && marca.name !== art.category && (
-                  <Link className="ey" to={marca.to}>{marca.name}</Link>
-                )}
-              </div>
               <h1 className={art.title.length > 72 ? 'largo' : undefined}>{art.title}</h1>
               <p className="ld">{art.description}</p>
               <div className="bp-firma bp-txt">
@@ -583,6 +575,9 @@ export default function ArticuloPage() {
                   {'Por '}
                   <Link to={esAutoraKarla(art) ? '/autores/karla-hernandez' : '/equipo-editorial'}>{autor}</Link>
                 </span>
+                {art.marca !== 'edvanta' && art.marca !== 'biblioteca' && marca.name !== art.category && (
+                  <span><Link to={marca.to}>{marca.name}</Link></span>
+                )}
                 {art.revisor && (
                   <span><ShieldCheck className="i" aria-hidden="true" />
                     {/* Un solo bloque de texto: en el celular se lee de corrido, sin columnas. */}
@@ -661,7 +656,7 @@ export default function ArticuloPage() {
             )}
 
             {/* La guía de Hotmart que resuelve lo mismo que este artículo (guiaParaArticulo.js). */}
-            <GuiaRecomendada guia={guiaParaArticulo(art)} origen="articulo" etiqueta="Guía recomendada" className="mt-10" />
+            <GuiaRecomendada guia={guiaParaArticulo(art)} origen="articulo" className="mt-10" />
 
             {comunidad && (
               <BloqueComunidad comunidad={comunidad} articuloSlug={art.slug} origen="articulo" />

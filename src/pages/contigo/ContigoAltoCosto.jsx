@@ -20,7 +20,7 @@ import {
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
-  Antetitulo, Aviso, Boton, Icono, ListaSi, Migas, Nota, Pasos, Pg, Preguntas, SeccionFormulario,
+  Aviso, Boton, Icono, ListaSi, Migas, Nota, Pasos, Pg, Preguntas, SeccionFormulario,
 } from '../../components/contigo/PacientesPg';
 import {
   ALTO_COSTO, CONDICIONES_ALTO_COSTO, NECESIDADES_ALTO_COSTO, FINALIDADES_ALTO_COSTO,
@@ -333,7 +333,6 @@ export default function ContigoAltoCosto() {
           <section className="hb" data-sin-revelado>
             <div className="wrap">
               <div className="tx">
-                <Antetitulo icono={HeartPulse}>{ALTO_COSTO.eyebrow}</Antetitulo>
                 <h1 className="h1 sm">{ALTO_COSTO.titulo}</h1>
                 <p className="ld">{ALTO_COSTO.lead}</p>
                 <div className="act">

@@ -10,7 +10,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { Bookmark, BookmarkCheck, Landmark, Library } from 'lucide-react';
+import { Bookmark, BookmarkCheck, Landmark } from 'lucide-react';
 import { Boton, Foto, HeroeFoto } from '../components/edvanta/instituciones';
 import { coincide, FOTOS_RECURSOS, Pagina, Pg, SinResultados } from '../components/edvanta/biblioteca';
 import { apiUrl } from '../config/api';
@@ -108,8 +108,6 @@ export default function ResourcesHub() {
           foto="recursos"
           alt="Un médico organiza sus documentos en su oficina"
           migas={[{ label: 'Inicio', to: '/' }, { label: 'Recursos' }]}
-          icono={Library}
-          etiqueta="Biblioteca profesional"
           titulo={<>Recursos para tu <em>trabajo farmacéutico</em></>}
           talla="sm"
           lead="Artículos, guías, plantillas y regulación, con sus fuentes."

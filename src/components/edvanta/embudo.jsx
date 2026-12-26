@@ -62,7 +62,6 @@ export const llevaCierre = (pathname = '/') => seccionDeRuta(pathname) !== null 
 
 export const OFERTAS = {
   profesionales: {
-    antetitulo: 'Empieza hoy',
     titulo: 'Prueba la primera unidad. Certifícate con el curso completo.',
     texto: 'En cada curso de Edvanta la primera unidad es abierta. El curso completo, con certificado verificable, cuesta COP 60.000 si lo compras en tus primeros 7 días, en un solo pago.',
     puntos: ['Primera unidad abierta en cada curso', 'Curso completo con certificado: COP 60.000', 'Casos reales y quices en el aula'],
@@ -71,7 +70,6 @@ export const OFERTAS = {
     formulario: 'Te recomendamos por dónde empezar',
   },
   instituciones: {
-    antetitulo: 'Para tu equipo',
     titulo: 'Capacita a tu equipo con una propuesta a la medida.',
     texto: 'Conversamos antes de cotizar: nos cuentas las áreas, los perfiles y cuántas personas, y armamos la propuesta.',
     puntos: ['Propuesta según tus áreas y perfiles', 'Aula virtual, en vivo o combinada', 'Regentes, auxiliares, técnicos y dirección'],
@@ -80,7 +78,6 @@ export const OFERTAS = {
     formulario: 'Te llamamos para armar tu propuesta',
   },
   contigo: {
-    antetitulo: 'Edvanta Contigo',
     titulo: 'Aprende a cuidarte, gratis y a tu ritmo.',
     texto: 'Guía, curso, retos y recetas sin costo para pacientes y cuidadores, con información clara sobre tus medicamentos.',
     puntos: ['Guía, curso, retos y recetas gratis', 'Comunidad gratuita', 'Educativo: no reemplaza a tu equipo de salud'],
@@ -89,7 +86,6 @@ export const OFERTAS = {
     formulario: 'Te orientamos por WhatsApp',
   },
   carrera: {
-    antetitulo: 'Tu carrera',
     titulo: 'Prepárate para tu próximo empleo farmacéutico.',
     texto: 'Arma tu hoja de vida, mejora tu perfil y demuestra lo que sabes con cursos con certificado verificable.',
     puntos: ['Hoja de vida con diseños listos', 'Cursos con certificado verificable', 'Guías de empleo, prácticas y LinkedIn'],

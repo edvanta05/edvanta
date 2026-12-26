@@ -6,7 +6,7 @@ import Bloques, { ConCitas } from '../components/vademecum/Bloques';
 import { Icono } from '../components/vademecum/Visuales';
 import BuscadorVademecum from '../components/vademecum/BuscadorVademecum';
 import { Encabezado } from '../components/estudio';
-import { BookOpenText, ChevronDown, ChevronRight, List, Pill } from 'lucide-react';
+import { ChevronDown, ChevronRight, List, Pill } from 'lucide-react';
 import '../styles/vademecum-visual.css';
 import { grupoDe, monografiasDelGrupo, paginaDelVademecum } from '../data/vademecum';
 import { articuloParaPacientes, jsonLdDePagina, SITIO, TEXTO_CLASES_VADEMECUM } from '../lib/vademecum/html.js';
@@ -189,10 +189,9 @@ export default function VademecumPagina() {
         ) : null}
         <Encabezado
           migas={[['Inicio', '/'], ['Vademécum', '/vademecum'], ...(grupo ? [[grupo.nombre, `/vademecum/${grupo.slug}`]] : []), [p.nombre]]}
-          icono={p.tipo === 'grupo' ? BookOpenText : Pill}
-          etiqueta={p.tipo === 'grupo' ? 'Grupo terapéutico' : p.clase}
           titulo={conBajada ? <>{nombre}<span className="es-oculto">: {resto.join(': ')}</span></> : p.titulo}
           texto={p.resumen}
+          datos={p.tipo !== 'grupo' && p.clase ? [[Pill, p.clase]] : []}
           nota={<>Para profesionales de la salud · Actualizado el {fecha(p.actualizado)} · {revisada ? <>Revisado por {p.revisor} el {fecha(p.reviewedAt)}</> : 'En revisión clínica'}{pacientes ? <> · Para pacientes: <Link to={pacientes.url}>{pacientes.titulo}</Link></> : null}</>}
         >
           <BuscadorVademecum />

@@ -525,7 +525,6 @@
 /* ── Registro corto: /unete ───────────────────────────────── */
 .pru-cab{justify-content:space-between}
 .pru{width:min(90%,1200px);margin:0 auto;padding:56px 0 96px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:80px;align-items:start}
-.pg.pr.pru-tx .hp{display:inline-flex;align-items:center;min-height:38px;padding:6px 18px;border-radius:30px;background:#e4e0f3;color:#33306b;font-weight:600;font-size:16px}
 .pg.pr.pru-tx .h1{margin:22px 0 0;font-size:clamp(31px,3.3vw,48px);line-height:1.1}
 .pg.pr.pru-tx>p{margin:20px 0 0;font-size:18px;line-height:1.6;color:#1a1a1a;max-width:32em}
 .pg.pr.pru-tx .pr-si{margin-top:26px}

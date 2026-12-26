@@ -16,32 +16,11 @@ import { ArrowRight, ChevronRight, ImageIcon, Loader2 } from 'lucide-react';
 
 /* ── Texto de sección ─────────────────────────────────────── */
 
-export function Eyebrow({ children, tone = 'blue', className = '' }) {
-  const tones = {
-    blue: 'text-edvanta-blue',
-    teal: 'text-edvanta-tealdark',
-    violet: 'text-[#5E51A8]',
-    white: 'text-white/80',
-  };
-  // El filo de marca antes del texto es la firma de cada sección.
-  return (
-    <p className={`inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[.14em] ${tones[tone] || tones.blue} ${className}`}>
-      <span
-        className={`h-[3px] w-6 shrink-0 rounded-full ${tone === 'white' ? 'bg-white/60' : ''}`}
-        style={tone === 'white' ? undefined : { background: 'var(--ed-gradient-brand)' }}
-        aria-hidden="true"
-      />
-      <span>{children}</span>
-    </p>
-  );
-}
-
-export function SectionHeading({ eyebrow, title, desc, align = 'left', tone = 'blue', as: Tag = 'h2', className = '' }) {
+export function SectionHeading({ title, desc, align = 'left', tone = 'blue', as: Tag = 'h2', className = '' }) {
   const dark = tone === 'white';
   return (
     <div className={`${align === 'center' ? 'mx-auto max-w-3xl text-center' : 'max-w-3xl'} ${className}`}>
-      {eyebrow && <Eyebrow tone={dark ? 'white' : tone}>{eyebrow}</Eyebrow>}
-      <Tag className={`mt-2 font-display text-[1.75rem] font-extrabold leading-tight sm:text-4xl ${dark ? 'text-white' : 'text-edvanta-deep'}`}>
+      <Tag className={`font-display text-[1.75rem] font-extrabold leading-tight sm:text-4xl ${dark ? 'text-white' : 'text-edvanta-deep'}`}>
         {title}
       </Tag>
       {desc && (
@@ -281,7 +260,7 @@ export function TituloConAcento({ title, highlight }) {
  * foto con marco de marca.
  */
 export function LandingHero({
-  eyebrow, title, highlight, lead, actions, media, bullets, tone = 'light', breadcrumb, children,
+  title, highlight, lead, actions, media, bullets, tone = 'light', breadcrumb, children,
 }) {
   const dark = tone === 'dark';
   return (
@@ -298,7 +277,6 @@ export function LandingHero({
         {breadcrumb}
         <div className={`gap-12 ${media ? 'lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,46%)] lg:items-center' : ''}`}>
           <div className={`ds-rise ${media ? '' : 'max-w-3xl'}`}>
-            {eyebrow && <Eyebrow tone={dark ? 'white' : 'blue'}>{eyebrow}</Eyebrow>}
             <h1
               className={`mt-4 font-display font-extrabold leading-[1.07] tracking-[-0.03em] ${dark ? 'text-white' : 'text-edvanta-blue'}`}
               style={{ fontSize: 'var(--ds-fs-display)' }}
@@ -472,7 +450,7 @@ export function Breadcrumb({ items, tone = 'light', className = '' }) {
 }
 
 /** Cierre de landing: una acción clara antes de salir de la página. */
-export function CtaBanner({ eyebrow, title, desc, actions, media }) {
+export function CtaBanner({ title, desc, actions, media }) {
   return (
     <section className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
       <div className="ed-edge relative overflow-hidden rounded-[1.75rem] bg-edvanta-blue px-6 py-12 sm:px-12">
@@ -480,7 +458,6 @@ export function CtaBanner({ eyebrow, title, desc, actions, media }) {
         <div className="pointer-events-none absolute -bottom-28 left-1/3 h-72 w-72 rounded-full bg-edvanta-teal/30 blur-3xl" aria-hidden="true" />
         <div className={`relative ${media ? 'gap-10 lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,38%)] lg:items-center' : ''}`}>
           <div>
-            {eyebrow && <Eyebrow tone="white">{eyebrow}</Eyebrow>}
             <h2 className="mt-2 max-w-2xl font-display text-2xl font-extrabold leading-tight text-white sm:text-3xl">{title}</h2>
             {desc && <p className="mt-3 max-w-2xl text-base leading-7 text-white/80">{desc}</p>}
             {actions && <div className="mt-7 flex flex-wrap gap-3">{actions}</div>}

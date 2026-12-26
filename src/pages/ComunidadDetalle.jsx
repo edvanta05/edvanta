@@ -9,7 +9,7 @@
 
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { HeartPulse, MessageCircle, ShieldCheck, Wallet } from 'lucide-react';
+import { MessageCircle, ShieldCheck, Wallet } from 'lucide-react';
 import { Boton } from '../components/edvanta/instituciones';
 import { Cierre, Encabezado, Filas, HeroeSimple, Lista, Numerada, Pagina, Pg, Preguntas } from '../components/edvanta/carrera';
 import InscripcionComunidad from '../components/comunidad/InscripcionComunidad';
@@ -132,8 +132,6 @@ export default function ComunidadDetalle() {
           ancho={440}
           alto={440}
           alt={comunidad.fotoAlt}
-          icono={HeartPulse}
-          etiqueta={`Grupo de apoyo · ${comunidad.nombre}`}
           talla="sm"
           titulo={comunidad.titulo}
           lead={`Grupo de apoyo gratis por WhatsApp para ${paraDeComunidad(comunidad)}.`}

@@ -72,8 +72,6 @@ export default function MarketingPrograma() {
             imagen={ESCUELA_MARKETING.imagen}
             alt={ESCUELA_MARKETING.imagenAlt}
             ficha={{ icono: CalendarClock, linea: 'Programa en desarrollo', destacado: 'Sin fecha confirmada' }}
-            icono={Megaphone}
-            etiqueta={programa.linea}
             titulo={<EnDosTonos>{programa.nombre}</EnDosTonos>}
             talla="md"
             lead={programa.resumen}

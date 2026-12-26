@@ -55,7 +55,6 @@ export default function PacientesTiroides() {
       <main>
         <HeroInmersivo
           breadcrumb={<Breadcrumb items={[{ label: 'Inicio', to: '/' }, { label: 'Para pacientes', to: '/contigo' }, { label: 'Salud tiroidea' }]} className="mb-8" />}
-          eyebrow="Edvanta Contigo · Feliz Sin Tiroides"
           title="Tu tiroides, explicada con claridad"
           highlight="con claridad"
           lead={`${fst.nombre} es el programa de Edvanta para personas con hipotiroidismo, Hashimoto o que viven sin tiroides. Lo creó Karla Hernández, química farmacéutica que también vive sin tiroides.`}
@@ -71,7 +70,7 @@ export default function PacientesTiroides() {
         />
 
         <Section tone="white">
-          <SectionHeading eyebrow="Empieza por aquí" tone="teal" title="Guías para leer en casa y llevar a la consulta" />
+          <SectionHeading tone="teal" title="Guías para leer en casa y llevar a la consulta" />
           <div className="mt-10 grid gap-6 md:grid-cols-2">
             {guias.map((p) => <ProductoCard key={p.slug} producto={p} />)}
           </div>
@@ -84,7 +83,7 @@ export default function PacientesTiroides() {
         )}
 
         <Section tone="white">
-          <SectionHeading eyebrow="Comprende tu condición" tone="teal" title="Información por tema" desc="Páginas en lenguaje claro, para leer con calma y conversar con tu médico." />
+          <SectionHeading tone="teal" title="Información por tema" desc="Páginas en lenguaje claro, para leer con calma y conversar con tu médico." />
           <ul className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {CONDICIONES.map((c) => (
               <li key={c.to}>

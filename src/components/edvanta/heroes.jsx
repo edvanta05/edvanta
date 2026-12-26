@@ -30,7 +30,7 @@
 
 import { Link } from 'react-router-dom';
 import { Heart, Play } from 'lucide-react';
-import { Eyebrow, TituloConAcento } from './ui';
+import { TituloConAcento } from './ui';
 
 /* ── Piezas comunes ───────────────────────────────────────── */
 
@@ -132,7 +132,7 @@ function Foto({ src, alt, ratio = 'aspect-[5/4]', position, className = '', roun
 /* ── A · Editorial Split ──────────────────────────────────── */
 
 export function HeroEditorial({
-  eyebrow, title, highlight, lead, actions, image, imageAlt = '', imagePosition, aside, features, breadcrumb, children,
+  title, highlight, lead, actions, image, imageAlt = '', imagePosition, aside, features, breadcrumb, children,
 }) {
   return (
     <section className="ds-surface-glow relative overflow-hidden">
@@ -141,7 +141,6 @@ export function HeroEditorial({
         {breadcrumb}
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1.02fr)_minmax(0,0.98fr)] lg:gap-14">
           <div className="ds-rise">
-            {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
             <Titulo title={title} highlight={highlight} className="mt-4" />
             <Lead>{lead}</Lead>
             <Acciones>{actions}</Acciones>
@@ -163,7 +162,7 @@ export function HeroEditorial({
 /* ── B · Immersive Image ──────────────────────────────────── */
 
 export function HeroInmersivo({
-  eyebrow, title, highlight, lead, actions, image, imageAlt = '', imagePosition = 'center', note, breadcrumb, children,
+  title, highlight, lead, actions, image, imageAlt = '', imagePosition = 'center', note, breadcrumb, children,
   fullBleed = false, imageMobile,
 }) {
   const NotaIcono = note?.icon || Heart;
@@ -191,7 +190,6 @@ export function HeroInmersivo({
         <Contenedor className="-mt-8 pb-14 sm:-mt-12 xl:mt-0 xl:flex xl:min-h-[560px] xl:items-center xl:py-16">
           <div className="ds-rise relative max-w-xl xl:max-w-[30rem]">
             {breadcrumb}
-            {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
             <h1 className="mt-4 font-display text-[2.1rem] font-extrabold leading-[1.07] tracking-[-0.03em] text-edvanta-blue sm:text-[2.6rem] xl:text-[2.75rem]">
               <TituloConAcento title={title} highlight={highlight} />
             </h1>
@@ -217,7 +215,6 @@ export function HeroInmersivo({
       <Contenedor className="-mt-10 pb-14 sm:-mt-16 lg:mt-0 lg:flex lg:min-h-[600px] lg:items-center lg:py-20">
         <div className="ds-rise relative max-w-xl">
           {breadcrumb}
-          {eyebrow && <Eyebrow tone="teal">{eyebrow}</Eyebrow>}
           <Titulo title={title} highlight={highlight} className="mt-4" />
           <Lead>{lead}</Lead>
           <Acciones>{actions}</Acciones>
@@ -261,7 +258,7 @@ function RedMolecular({ className = '' }) {
 }
 
 export function HeroCientifico({
-  eyebrow, title, highlight, lead, actions, image, imageAlt = '', imagePosition, badges, features, breadcrumb, children,
+  title, highlight, lead, actions, image, imageAlt = '', imagePosition, badges, features, breadcrumb, children,
 }) {
   return (
     <section className="relative overflow-hidden">
@@ -271,7 +268,6 @@ export function HeroCientifico({
         {breadcrumb}
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-14">
           <div className="ds-rise">
-            {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
             <Titulo title={title} highlight={highlight} className="mt-4" />
             <Lead>{lead}</Lead>
             <Acciones>{actions}</Acciones>
@@ -307,7 +303,7 @@ const PUNTOS_RUTA = [
 ];
 
 export function HeroRuta({
-  eyebrow, title, highlight, lead, actions, steps = [], footer, breadcrumb, children,
+  title, highlight, lead, actions, steps = [], footer, breadcrumb, children,
 }) {
   const pasos = steps.slice(0, 4);
   return (
@@ -318,7 +314,6 @@ export function HeroRuta({
         {breadcrumb}
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)]">
           <div className="ds-rise">
-            {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
             <Titulo title={title} highlight={highlight} className="mt-4" />
             <Lead>{lead}</Lead>
             <Acciones>{actions}</Acciones>
@@ -376,7 +371,7 @@ export function HeroRuta({
 /* ── E · Corporate Solutions ──────────────────────────────── */
 
 export function HeroCorporativo({
-  eyebrow, title, highlight, lead, actions, image, imageAlt = '', imagePosition, services, sectors, breadcrumb, children,
+  title, highlight, lead, actions, image, imageAlt = '', imagePosition, services, sectors, breadcrumb, children,
 }) {
   return (
     <section className="relative overflow-hidden bg-white">
@@ -386,7 +381,6 @@ export function HeroCorporativo({
         {breadcrumb}
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-16">
           <div className="ds-rise">
-            {eyebrow && <Eyebrow tone="violet">{eyebrow}</Eyebrow>}
             <Titulo title={title} highlight={highlight} className="mt-4" />
             <Lead>{lead}</Lead>
             <Acciones>{actions}</Acciones>
@@ -409,7 +403,7 @@ export function HeroCorporativo({
 /* ── F · Patient Education ────────────────────────────────── */
 
 export function HeroPaciente({
-  eyebrow, title, highlight, lead, actions, image, imageAlt = '', imagePosition, note, topics, breadcrumb, children,
+  title, highlight, lead, actions, image, imageAlt = '', imagePosition, note, topics, breadcrumb, children,
 }) {
   const NotaIcono = note?.icon || Heart;
   return (
@@ -420,7 +414,6 @@ export function HeroPaciente({
         {breadcrumb}
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-14">
           <div className="ds-rise">
-            {eyebrow && <Eyebrow tone="teal">{eyebrow}</Eyebrow>}
             <Titulo title={title} highlight={highlight} className="mt-4" />
             <Lead>{lead}</Lead>
             <Acciones>{actions}</Acciones>
@@ -477,7 +470,7 @@ export function Portatil({ children, className = '' }) {
 }
 
 export function HeroPlataforma({
-  eyebrow, title, highlight, lead, actions, preview, features, breadcrumb, children,
+  title, highlight, lead, actions, preview, features, breadcrumb, children,
 }) {
   return (
     <section className="ds-surface-glow relative overflow-hidden">
@@ -486,7 +479,6 @@ export function HeroPlataforma({
         {breadcrumb}
         <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
           <div className="ds-rise">
-            {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
             <Titulo title={title} highlight={highlight} className="mt-4" />
             <Lead>{lead}</Lead>
             <Acciones>{actions}</Acciones>
@@ -507,7 +499,7 @@ export function HeroPlataforma({
 /* ── H · Course Experience ────────────────────────────────── */
 
 export function HeroCurso({
-  badges, eyebrow, title, lead, meta, actions, image, imageAlt = '', imagePosition, play = false, aside, progress, breadcrumb, children,
+  badges, title, lead, meta, actions, image, imageAlt = '', imagePosition, play = false, aside, progress, breadcrumb, children,
 }) {
   return (
     <section className="ds-surface-diagonal relative overflow-hidden">
@@ -518,7 +510,6 @@ export function HeroCurso({
         <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-14">
           <div className="ds-rise min-w-0">
             {badges && <div className="flex flex-wrap items-center gap-2">{badges}</div>}
-            {eyebrow && <Eyebrow className="mt-4">{eyebrow}</Eyebrow>}
             <h1 className="mt-4 font-display text-[2rem] font-extrabold leading-[1.1] tracking-[-0.025em] text-edvanta-blue sm:text-[2.6rem] lg:text-[2.85rem]">{title}</h1>
             <Lead className="text-base sm:text-lg">{lead}</Lead>
             {meta?.length > 0 && (

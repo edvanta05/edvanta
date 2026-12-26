@@ -8,13 +8,11 @@
 
 import { useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import {
-  ArrowRight, HeartPulse, Info, Lock, ShieldCheck, Stethoscope,
-} from 'lucide-react';
+import { ArrowRight, Info, Lock, ShieldCheck, Stethoscope } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
-  Antetitulo, Aviso, Boton, Flotante, FotoHero, HERRAMIENTAS, Icono, Migas, Pg, SeccionFormulario,
+  Aviso, Boton, Flotante, FotoHero, HERRAMIENTAS, Icono, Migas, Pg, SeccionFormulario,
 } from '../../components/contigo/PacientesPg';
 import FormularioSolicitud from '../../components/formularios/FormularioSolicitud';
 import { useAuth } from '../../context/AuthContext';
@@ -112,7 +110,6 @@ export default function MiCuidado() {
           <section className="hb" data-sin-revelado>
             <div className="wrap">
               <div className="tx">
-                <Antetitulo icono={HeartPulse}>Mi cuidado</Antetitulo>
                 <h1 className="h1">{nombre ? <>Hola, <em>{nombre}</em></> : <>Tu espacio <em>de cuidado</em></>}</h1>
                 <p className="ld">
                   Un punto de entrada para tus herramientas de salud tiroidea. La información clínica vive en tu espacio privado de Feliz Sin Tiroides, no en la comunidad.

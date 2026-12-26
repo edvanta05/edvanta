@@ -12,7 +12,7 @@
 
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Activity, Brain, FlaskConical, Pill, Salad, Users } from 'lucide-react';
+import { Activity, Brain, FlaskConical, Pill, Salad } from 'lucide-react';
 import { EncabezadoDePrograma, PieDePrograma } from '../components/edvanta/programa';
 import { AvisoSalud, Boton, Cabeza, Casos, Heroe, Icono, Pg, Preguntas, Proceso } from '../components/programas/Piezas';
 import { PROGRAMA_V360PRO } from '../config/navProgramas';
@@ -70,8 +70,6 @@ export default function Vida360Pro() {
             }}
             ficha={{ icono: FlaskConical, linea: 'Sin registro', destacado: `${DEMO_CASES_V360.length} casos ficticios` }}
             migas={[{ to: '/', label: 'Inicio' }, { label: 'Vida 360 Pro' }]}
-            icono={Users}
-            etiqueta="Para equipos de salud"
             titulo={<>Practica la atención tiroidea <em>en equipo</em></>}
             lead="Un espacio de práctica donde endocrinología, farmacia, nutrición y psicología trabajan sobre el mismo caso ficticio."
             acciones={(

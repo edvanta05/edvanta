@@ -8,7 +8,7 @@
  */
 
 import { useEffect, useMemo, useState } from 'react';
-import { BadgeCheck, Briefcase, CalendarDays, MapPin } from 'lucide-react';
+import { BadgeCheck, CalendarDays, MapPin } from 'lucide-react';
 import { Boton } from '../components/edvanta/instituciones';
 import { Chips, Cierre, Dos, Encabezado, Filas, HeroeSimple, Lista, Pagina, Pg, Vacio } from '../components/edvanta/carrera';
 import { updatePageSeo } from '../utils/seo';
@@ -95,8 +95,6 @@ export default function OfertasQFPage() {
           alto={1080}
           foco="center 40%"
           alt="Química farmacéutica en una entrevista de trabajo con dos personas del equipo de selección"
-          icono={Briefcase}
-          etiqueta="Vacantes en Colombia"
           talla="sm"
           titulo={<Dos a="Ofertas para" b="químicos farmacéuticos" />}
           lead="Vacantes en Bogotá, Medellín, Cali y Barranquilla. Cada una abre la publicación original y te postulas allí, sin intermediarios."

@@ -18,9 +18,7 @@
 
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import {
-  ArrowRight, BookOpen, Check, Copy, HeartHandshake, MessageCircle, ShieldCheck, Stethoscope, User, Users,
-} from 'lucide-react';
+import { ArrowRight, Check, Copy, HeartHandshake, MessageCircle, ShieldCheck, Stethoscope, User } from 'lucide-react';
 import { trackEvent } from '../../utils/analytics';
 import { cortoDeComunidad, paraDeComunidad } from '../../lib/comunidades/seo';
 
@@ -57,17 +55,13 @@ export default function BloqueComunidad({ comunidad, articuloSlug = '', origen =
             <img src={comunidad.foto} alt={comunidad.fotoAlt} width="440" height="440" loading="lazy" decoding="async" className="h-20 w-20 shrink-0 rounded-2xl object-cover shadow-[0_14px_30px_-18px_rgba(3,29,92,.6)] ring-1 ring-white sm:h-28 sm:w-28" />
           )}
           <div className="min-w-0">
-            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[.14em] text-edvanta-tealdark">
-              <Users className="h-4 w-4" aria-hidden="true" />
-              Grupo de apoyo gratis
-            </p>
-            <h2 className="mt-2 font-display text-2xl font-extrabold leading-tight text-edvanta-deep">
+            <h2 className="font-display text-2xl font-extrabold leading-tight text-edvanta-deep">
               Grupo de apoyo de {corto}
             </h2>
           </div>
         </div>
         <p className="mt-2 max-w-2xl text-[15px] leading-7 text-edvanta-ink/80">
-          No tienes que resolverlo a solas. Un espacio por WhatsApp para {paraDeComunidad(comunidad)} y sus
+          No tienes que resolverlo a solas. Un espacio gratuito por WhatsApp para {paraDeComunidad(comunidad)} y sus
           cuidadores: experiencias, preguntas y educación clara. No reemplaza a tu equipo de salud y no se
           comparten dosis ni datos clínicos.
         </p>
@@ -97,7 +91,6 @@ export default function BloqueComunidad({ comunidad, articuloSlug = '', origen =
       <div className="p-6 sm:p-7" aria-live="polite">
         {quien === 'profesional' ? (
           <>
-            <p className="text-xs font-bold uppercase tracking-[.12em] text-edvanta-muted">Para tu práctica</p>
             {comunidad.curso && (
               <Link
                 to={comunidad.curso.ruta}
@@ -105,11 +98,7 @@ export default function BloqueComunidad({ comunidad, articuloSlug = '', origen =
                 className="group mt-2 flex items-center justify-between gap-4 rounded-2xl border border-edvanta-blue/15 bg-edvanta-light/60 p-4 transition hover:border-edvanta-blue/40"
               >
                 <span>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[.12em] text-edvanta-blue">
-                    <BookOpen className="h-4 w-4" aria-hidden="true" />
-                    Curso con certificado
-                  </span>
-                  <span className="mt-1 block font-display text-lg font-bold text-edvanta-deep group-hover:text-edvanta-blue">{comunidad.curso.nombre}</span>
+                  <span className="block font-display text-lg font-bold text-edvanta-deep group-hover:text-edvanta-blue">{comunidad.curso.nombre}</span>
                   <span className="mt-0.5 block text-sm text-edvanta-muted">Empieza por la primera unidad gratis; el curso completo incluye certificado verificable.</span>
                 </span>
                 <ArrowRight className="h-5 w-5 shrink-0 text-edvanta-blue" aria-hidden="true" />

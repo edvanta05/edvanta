@@ -90,10 +90,6 @@ export function Migas({ items }) {
   );
 }
 
-export function Antetitulo({ icono, children }) {
-  return <span className="ey"><Icono de={icono} />{children}</span>;
-}
-
 /** La línea de seguridad bajo los botones. */
 export function Aviso({ icono, children }) {
   return <ul className="pf"><li><Icono de={icono} />{children}</li></ul>;
@@ -143,12 +139,11 @@ export function HeroFoto({ tono = 'l', estrecho = false, foto, alt, flotante, ch
  * Se pinta con el texto, sin esperar una imagen. `lado`: una caja a la
  * derecha (sin campos: los formularios van en SeccionFormulario).
  */
-export function HeroTexto({ icono, antetitulo, titulo, lead, lado, children }) {
+export function HeroTexto({ titulo, lead, lado, children }) {
   return (
     <section className={`pc-ht${lado ? ' dos' : ''}`} data-sin-revelado>
       <div className="wrap">
         <div className="tx">
-          {antetitulo && <Antetitulo icono={icono}>{antetitulo}</Antetitulo>}
           <h1 className="h1 sm">{titulo}</h1>
           {lead && <p className="ld">{lead}</p>}
           {children}

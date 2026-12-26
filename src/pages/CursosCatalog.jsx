@@ -9,7 +9,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Award, BookOpenCheck, ChevronDown, ExternalLink, GraduationCap, PlayCircle, Radio } from 'lucide-react';
+import { Award, ChevronDown, PlayCircle, Radio } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import ExternalCourseCard from '../components/ExternalCourseCard';
@@ -317,17 +317,15 @@ export default function CursosCatalog({ defaultProvider = '' }) {
               carpeta="/img/recursos"
               foto="estudiantes"
               alt="Tres estudiantes con bata blanca miran juntas una tableta en un corredor con plantas"
-              icono={ExternalLink}
-              etiqueta="Curso de otra plataforma"
               titulo={<>Cursos de <em>{nombrePlataforma}</em></>}
-              lead={`Explora nuestra selección de cursos de ${nombrePlataforma} en farmacia, calidad, datos, IA, gestión de proyectos y más.`}
+              lead={`Cursos de otra plataforma que recomendamos: farmacia, calidad, datos, IA y gestión de proyectos. Los dicta ${nombrePlataforma}, no Edvanta.`}
               buscador={{ ...buscador, etiqueta: `Buscar en los cursos de ${nombrePlataforma}`, ejemplo: 'Busca por tema o título', destino: 'lista' }}
               migas={[{ label: 'Inicio', to: '/' }, { label: 'Cursos', to: '/cursos' }, { label: nombrePlataforma }]}
             />
           </div>
           <section id="lista" className="in-sec">
             <div className="in-wrap">
-              <Titulo desc={`Los dicta ${nombrePlataforma}, no Edvanta. El acceso, el precio y el certificado dependen de esa plataforma.`}>Elige tu curso</Titulo>
+              <Titulo desc={`El acceso, el precio y el certificado dependen de esa plataforma.`}>Elige tu curso</Titulo>
               {otras}
             </div>
           </section>
@@ -345,8 +343,6 @@ export default function CursosCatalog({ defaultProvider = '' }) {
           <HeroeInicio
             foto="aprende-a-tu-ritmo"
             alt="Química farmacéutica con bata estudia en su portátil junto a una biblioteca"
-            icono={GraduationCap}
-            etiqueta="Catálogo de cursos"
             titulo={<>Cursos de Edvanta <em>y recomendados</em></>}
             lead="Encuentra tu próximo curso de farmacia: primero los de Edvanta, por escuela; después, los de otras plataformas que recomendamos."
             buscador={{ ...buscador, etiqueta: 'Buscar cursos', ejemplo: 'Busca por tema: diabetes, BPM, INVIMA', destino: 'cursos-edvanta', sugerencias: ['Farmacovigilancia', 'Validación', 'Oratoria'] }}

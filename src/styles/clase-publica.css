@@ -30,18 +30,6 @@
 .cp-migas { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; color: var(--cp-muted); font-size: 0.8125rem; }
 .cp-migas a { color: var(--cp-azul); font-weight: 600; text-decoration: none; }
 .cp-migas a:hover { text-decoration: underline; }
-.cp-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  margin: 0 0 8px;
-  color: var(--cp-turquesa);
-  font-family: 'Manrope', 'Inter', sans-serif;
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-}
 .cp-titulo {
   max-width: 28ch;
   margin: 0 0 10px;

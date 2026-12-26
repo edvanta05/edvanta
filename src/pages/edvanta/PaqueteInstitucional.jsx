@@ -41,7 +41,6 @@ export default function PaqueteInstitucional() {
 
   if (!paquete) return <NotFound />;
 
-  const Icono = ICONOS_PAQUETE[paquete.slug] || Layers;
   const relacionados = (paquete.areasRelacionadas || []).map(areaPorSlug).filter(Boolean);
   const otros = PAQUETES.filter((p) => p.slug !== paquete.slug);
 
@@ -54,8 +53,6 @@ export default function PaqueteInstitucional() {
             imagen={paquete.imagen}
             alt={paquete.imagenAlt}
             ficha={{ icono: ClipboardList, linea: 'Bajo propuesta', destacado: 'Alcance según necesidades' }}
-            icono={Icono}
-            etiqueta={paquete.lema}
             titulo={<DosTonos texto={paquete.heroTitle || paquete.nombre} violeta={paquete.heroTitle?.includes(paquete.nombre) ? paquete.nombre : undefined} />}
             talla="sm"
             lead={paquete.heroLead || paquete.necesidad}

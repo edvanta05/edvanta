@@ -38,7 +38,7 @@ export const Dos = ({ a, b }) => <>{a} <em>{b}</em></>;
  * tamaño (HeroeMarco pide además la versión de 640 px).
  */
 export function HeroeSimple({
-  src, alt, ancho, alto, foco, ficha, migas, icono: Icono, etiqueta, titulo, talla = '', lead, buscador, acciones, puntos = [],
+  src, alt, ancho, alto, foco, ficha, migas, titulo, talla = '', lead, buscador, acciones, puntos = [],
 }) {
   const FichaIcono = ficha?.icono;
   return (
@@ -46,7 +46,6 @@ export function HeroeSimple({
       {migas && <Migas items={migas} />}
       <div className="wrap">
         <div className="tx">
-          <span className="ey"><Icono className="i" aria-hidden="true" />{etiqueta}</span>
           <h1 className={`h1 ${talla}`.trim()}>{titulo}</h1>
           {lead && <p className="ld">{lead}</p>}
           {buscador && <BuscadorHeroe {...buscador} />}

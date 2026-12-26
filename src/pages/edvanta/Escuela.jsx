@@ -23,7 +23,7 @@ import SiteFooter from '../../components/edvanta/SiteFooter';
 import ProductModal from '../../components/ProductModal';
 import { Boton, CajaFormulario, Flecha, Titulo } from '../../components/edvanta/instituciones';
 import {
-  BotonMas, CargandoTarjetas, Estado, HeroeImagen, ListaAreas, NoCargo, TarjetaCurso, cuantos, iconoDeEscuela, useCursos,
+  BotonMas, CargandoTarjetas, Estado, HeroeImagen, ListaAreas, NoCargo, TarjetaCurso, cuantos, useCursos,
 } from '../../components/edvanta/piezasCatalogo';
 import FormularioSolicitud from '../../components/formularios/FormularioSolicitud';
 import { cursoEnEscuela, escuelaPorSlug } from '../../data/edvanta/escuelas';
@@ -94,7 +94,6 @@ export default function Escuela() {
   const programas = escuela.programas.map((p) => PROGRAMAS[p]).filter(Boolean);
   const sinCatalogo = !escuela.catalogo;
   const dosPublicos = escuela.recorridos.length > 1;
-  const Icono = iconoDeEscuela(escuela);
 
   return (
     <div className="min-h-screen bg-white">
@@ -105,8 +104,6 @@ export default function Escuela() {
             imagen={escuela.imagen}
             alt={escuela.imagenAlt}
             ficha={cursos.length > 0 ? { icono: MonitorPlay, linea: 'En el aula, a tu ritmo', destacado: cuantos(cursos.length, 'curso virtual', 'cursos virtuales') } : null}
-            icono={Icono}
-            etiqueta="Escuela de Edvanta"
             titulo={<>Escuela de <em>{escuela.nombre.replace(/^Escuela de /, '')}</em></>}
             talla="sm"
             lead={escuela.resumen}

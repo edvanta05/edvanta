@@ -10,8 +10,7 @@
 import { useId, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  ArrowRight, CheckCircle2, CircleDot, FileText, LayoutGrid, LineChart, Megaphone,
-  NotebookPen, Presentation, Sparkles,
+  ArrowRight, CheckCircle2, CircleDot, FileText, LayoutGrid, Megaphone, NotebookPen, Presentation, Sparkles,
 } from 'lucide-react';
 
 const ICONOS_SERVICIO = {
@@ -35,15 +34,6 @@ export function MarketingSection({ id, tone = 'white', className = '', children 
         {children}
       </div>
     </section>
-  );
-}
-
-export function MarketingEyebrow({ children }) {
-  return (
-    <p className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[.16em] text-edvanta-tealdark">
-      <span className="h-0.5 w-6 rounded-full bg-gradient-to-r from-edvanta-violet to-edvanta-teal" aria-hidden="true" />
-      {children}
-    </p>
   );
 }
 
@@ -211,7 +201,7 @@ export function ProgramaMarketingCard({ programa, escuelaSlug }) {
     <article className="marketing-card flex h-full flex-col p-6">
       <div className="flex flex-wrap items-center gap-2">
         <EstadoMarketing estado="en_desarrollo" />
-        <span className="text-xs font-bold uppercase tracking-[.1em] text-edvanta-subtle">{programa.linea}</span>
+        <span className="text-sm text-edvanta-muted">{programa.linea}</span>
       </div>
       <h3 className="mt-4 font-display text-xl font-extrabold leading-snug text-edvanta-deep">{programa.nombre}</h3>
       <p className="mt-2 flex-1 text-sm leading-6 text-edvanta-muted">{programa.resumen}</p>

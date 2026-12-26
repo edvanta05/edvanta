@@ -9,7 +9,7 @@ import {
 } from '../../components/edvanta/piezasCatalogo';
 import FormularioCapacitacion from '../../components/formularios/FormularioCapacitacion';
 import {
-  CATEGORIAS_CAPACITACION, ENTREGABLES_GENERALES, MODALIDADES, PROCESO_PROPUESTA,
+  ENTREGABLES_GENERALES, MODALIDADES, PROCESO_PROPUESTA,
   areaPorSlug, areasRelacionadas,
 } from '../../data/edvanta/capacitacion';
 import { updatePageSeo } from '../../utils/seo';
@@ -35,7 +35,6 @@ export default function CapacitacionArea() {
 
   if (!area) return <NotFound />;
 
-  const categoria = CATEGORIAS_CAPACITACION[area.categoria];
   const relacionadas = areasRelacionadas(area);
   const highlight = area.heroTitle.includes(area.nombre) ? area.nombre : undefined;
 
@@ -56,8 +55,6 @@ export default function CapacitacionArea() {
             forma={area.imagen.startsWith('/img/rutas/') ? 'portada' : ''}
             imagen={area.imagen}
             alt={area.imagenAlt}
-            icono={Building2}
-            etiqueta={categoria.etiqueta}
             titulo={<DosTonos texto={area.heroTitle} violeta={highlight} />}
             talla="sm"
             lead={area.heroLead}

@@ -8,7 +8,7 @@
  */
 
 import { useEffect, useMemo, useState } from 'react';
-import { Check, Copy, Mail, MonitorSmartphone, Send } from 'lucide-react';
+import { Check, Copy, MonitorSmartphone, Send } from 'lucide-react';
 import { Boton, CajaFormulario, Titulo } from '../../components/edvanta/instituciones';
 import { Cierre, Dos, Encabezado, HeroeSimple, Lista, Pagina, Pg } from '../../components/edvanta/carrera';
 import { CAMPOS_CORREO, PLANTILLAS_CORREO } from '../../data/empleo/correos';
@@ -100,8 +100,6 @@ export default function CorreosRRHH() {
           ancho={1440}
           alto={1080}
           alt="Química farmacéutica escribe en su portátil un correo de postulación"
-          icono={Mail}
-          etiqueta="Plantillas de correo"
           talla="sm"
           titulo={<Dos a="El correo que acompaña" b="tu hoja de vida" />}
           lead="Llena tus datos una vez y las cinco plantillas quedan listas: postulación, postulación espontánea, seguimiento, agradecimiento y referido."

@@ -8,7 +8,7 @@
  */
 
 import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, Compass, ListChecks, Target, UserX } from 'lucide-react';
+import { ArrowRight, ListChecks, Target, UserX } from 'lucide-react';
 import { Boton } from '../components/edvanta/instituciones';
 import { Dos, Filas, HeroeSimple, Lista, Pagina, Pg } from '../components/edvanta/carrera';
 import { updatePageSeo } from '../utils/seo';
@@ -76,8 +76,6 @@ export default function Vocacion() {
           alto={810}
           foco="22% center"
           alt="Química farmacéutica con una tableta en la mano, pensativa, junto a imágenes de una planta, un laboratorio y una farmacia"
-          icono={Compass}
-          etiqueta="Orientación vocacional"
           talla="sm"
           titulo={<Dos a="Descubre tu mejor encaje" b="en la industria farmacéutica" />}
           lead="Responde tres preguntas cortas. Al final ves carreras, formación y un primer paso para empezar."

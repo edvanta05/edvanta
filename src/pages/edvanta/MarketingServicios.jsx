@@ -11,7 +11,7 @@
 
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ClipboardList, GraduationCap, HandHeart, Megaphone, Presentation } from 'lucide-react';
+import { ClipboardList, GraduationCap, HandHeart, Presentation } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import { Faq } from '../../components/edvanta/ui';
@@ -91,8 +91,6 @@ export default function MarketingServicios() {
             alto={768}
             alt="Una consultora explica una estrategia de comunicación a un médico en una mesa de trabajo"
             ficha={{ icono: ClipboardList, linea: 'Bajo propuesta', destacado: 'Alcance según necesidades' }}
-            icono={Megaphone}
-            etiqueta="Edvanta para empresas"
             titulo={<>Marketing y comunicación <em>para empresas</em></>}
             lead="Soluciones para equipos que necesitan ordenar una estrategia, producir materiales, activar una campaña o formar a su equipo. Todo se trabaja bajo propuesta."
             acciones={(

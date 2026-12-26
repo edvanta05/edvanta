@@ -23,25 +23,6 @@
 .contigo-bg-lavender { background: var(--contigo-lavender); }
 .contigo-bg-mint { background: var(--contigo-mint); }
 
-.contigo-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  color: var(--contigo-primary);
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-}
-
-.contigo-eyebrow::before {
-  content: '';
-  width: 24px;
-  height: 2px;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--contigo-primary), #9f91c9);
-}
-
 .contigo-card {
   border: 1px solid var(--contigo-border);
   border-radius: 20px;

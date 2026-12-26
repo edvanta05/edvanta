@@ -10,9 +10,9 @@
 import { describe, expect, it } from 'vitest';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { MemoryRouter } from 'react-router-dom';
-import { Heart, ShieldCheck, Download } from 'lucide-react';
+import { ShieldCheck, Download } from 'lucide-react';
 import {
-  Antetitulo, Aviso, Boton, Flotante, HeroFoto, Migas,
+  Aviso, Boton, Flotante, HeroFoto, Migas,
 } from '../components/contigo/PacientesPg';
 import { CONTIGO_HEROE } from '../data/edvanta/contigo';
 import { heroeDeContigo, precargasDeContigo } from '../../scripts/lib/enlaces-del-inicio.mjs';
@@ -30,7 +30,6 @@ const deReact = renderToStaticMarkup(
         alt={h.alt}
         flotante={<Flotante icono={Download} {...h.flotante} />}
       >
-        <Antetitulo icono={Heart}>{h.eyebrow}</Antetitulo>
         <h1 className="h1 md">{h.titulo[0]}<em>{h.titulo[1]}</em></h1>
         <p className="ld">{h.lead}</p>
         <div className="act">
@@ -60,7 +59,7 @@ describe('el héroe de /contigo', () => {
 
   it('dice exactamente lo mismo', () => {
     const texto = (html) => html.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
-    const esperado = [h.eyebrow, h.titulo[0].trim(), h.titulo[1], h.lead, h.aviso,
+    const esperado = [h.titulo[0].trim(), h.titulo[1], h.lead, h.aviso,
       h.flotante.arriba, h.flotante.texto, ...h.acciones.map((a) => a.texto)];
     for (const frase of esperado) {
       expect(texto(deReact), `React: ${frase}`).toContain(frase);
@@ -69,7 +68,7 @@ describe('el héroe de /contigo', () => {
   });
 
   it('lleva las mismas clases, para que nada salte al montar', () => {
-    for (const clase of ['ha m', 'pc-migas', 'h1 md', 'ld', 'act', 'bt p', 'bt s', 'pf', 'fl', 'ey']) {
+    for (const clase of ['ha m', 'pc-migas', 'h1 md', 'ld', 'act', 'bt p', 'bt s', 'pf', 'fl']) {
       expect(deReact, `React: ${clase}`).toContain(`class="${clase}"`);
       expect(estatico, `HTML: ${clase}`).toContain(`class="${clase}"`);
     }

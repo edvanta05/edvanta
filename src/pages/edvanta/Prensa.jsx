@@ -43,8 +43,6 @@ export default function Prensa() {
           carpeta="/img/recursos"
           foto="webinars"
           alt="Profesional con bata blanca habla ante un micrófono, con un portátil al frente"
-          icono={Newspaper}
-          etiqueta="Prensa"
           titulo={<DosTonos texto={PRENSA.titulo} violeta="citas" />}
           talla="md"
           lead={PRENSA.lead}

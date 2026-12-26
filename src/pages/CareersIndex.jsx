@@ -9,7 +9,7 @@
 
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Compass, MapPin } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import { Boton, HeroeMarco } from '../components/edvanta/instituciones';
 import { Dos, Filas, Pagina, Pestanas, Pg, Recorrido } from '../components/edvanta/carrera';
 import {
@@ -117,8 +117,6 @@ export default function CareersIndex() {
           ancho={960}
           alto={768}
           alt="Profesional con bata blanca y brazos cruzados, sonriente, frente a un edificio de vidrio"
-          icono={Compass}
-          etiqueta="Centro profesional farmacéutico"
           talla="sm"
           titulo={<Dos a="Todo para construir tu carrera farmacéutica" b="en Colombia" />}
           lead="Formación verificada, orientación vocacional, empleo, prácticas, emprendimiento y herramientas en un solo lugar."

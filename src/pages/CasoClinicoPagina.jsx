@@ -369,11 +369,9 @@ export default function CasoClinicoPagina() {
             <Encabezado
               migas={[['Inicio', '/'], ['Casos clínicos', RUTA_BASE], [caso.enfermedad]]}
               fondo="m"
-              icono={ClipboardList}
-              etiqueta={area?.nombre}
               titulo={caso.titulo}
               texto={`Lee la historia, responde ${total} preguntas y recibe tu nota de 0 a 5 con la explicación de cada respuesta.`}
-              datos={[[ListChecks, `${total} preguntas`], [Clock, `${caso.minutos} min`], [BarChart3, `Nivel ${caso.nivel.toLowerCase()}`]]}
+              datos={[...(area ? [[ClipboardList, area.nombre]] : []), [ListChecks, `${total} preguntas`], [Clock, `${caso.minutos} min`], [BarChart3, `Nivel ${caso.nivel.toLowerCase()}`]]}
               nota={<>Actualizado el {fecha(caso.actualizado)}{caso.revisor ? <> · Revisado por {caso.revisor} el {fecha(caso.reviewedAt)}</> : ' · En revisión clínica'}</>}
             >
               <div className="es-tarjeta es-inicio">

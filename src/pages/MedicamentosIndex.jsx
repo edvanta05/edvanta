@@ -5,7 +5,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Pill, ShieldCheck } from 'lucide-react';
+import { ShieldCheck } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { HeroeFoto } from '../components/edvanta/instituciones';
@@ -53,8 +53,6 @@ export default function MedicamentosIndex() {
             foto="medicamentos"
             alt="Químico farmacéutico revisa la caja de un medicamento"
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Medicamentos' }]}
-            icono={Pill}
-            etiqueta={`${FICHAS.length} fichas`}
             titulo={<>Fichas de medicamentos, <em>explicadas con claridad</em></>}
             talla="md"
             lead="Para qué sirve cada medicamento, cuidados importantes, efectos secundarios y cuándo consultar. Información educativa, sin dosis personalizadas."

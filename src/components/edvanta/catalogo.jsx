@@ -25,8 +25,8 @@
 import { useCallback, useEffect, useId, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import {
-  ArrowLeft, ArrowRight, Award, Bell, BookOpen, BrainCircuit, Briefcase, Check, ChevronDown, Clock, FileCheck2,
-  HardHat, HeartPulse, LibraryBig, Megaphone, MessagesSquare, Newspaper, Pill, PlayCircle, Radio, Route, Salad, Send,
+  ArrowLeft, ArrowRight, Award, BookOpen, BrainCircuit, Briefcase, Check, ChevronDown, Clock, FileCheck2,
+  HardHat, HeartPulse, LibraryBig, Megaphone, MessagesSquare, Newspaper, Pill, PlayCircle, Route, Salad, Send,
   ShieldCheck, Sparkles, X, Zap,
 } from 'lucide-react';
 import { apiUrl } from '../../config/api';
@@ -74,7 +74,7 @@ export function useRutasConPortada() {
             nombre: r.name,
             to: `/rutas/${r.slug}`,
             portada: portadaDeRuta(r.slug),
-            antetitulo: r.estimated_duration ? `Ruta · ${r.estimated_duration}` : 'Ruta profesional',
+            duracion: r.estimated_duration || null,
             accion: r.step_count ? `${r.step_count} pasos` : 'Ver la ruta',
           }))
           .filter((r) => r.portada));
@@ -249,11 +249,11 @@ export function TarjetaCurso({ curso, nuevo = false, fila, sizes = SIZES_DE_FILA
         />
       </div>
       <div className="flex flex-1 flex-col p-4">
-        {etiqueta && <p className="text-xs font-semibold uppercase tracking-[.1em] text-edvanta-tealdark">{etiqueta}</p>}
-        <h3 className="mt-1 line-clamp-2 font-display text-base font-bold leading-snug text-edvanta-deep transition-colors group-hover:text-edvanta-blue">
+        <h3 className="line-clamp-2 font-display text-base font-bold leading-snug text-edvanta-deep transition-colors group-hover:text-edvanta-blue">
           {curso.titulo}
         </h3>
         <p className="mt-auto flex flex-wrap items-center gap-x-3 gap-y-1 pt-3 text-[13px] text-edvanta-muted">
+          {etiqueta && <span>{etiqueta}</span>}
           {curso.horas > 0 && <span className="inline-flex items-center gap-1"><Clock className="h-3.5 w-3.5" aria-hidden="true" />{curso.horas} h</span>}
           {curso.clases > 0 && <span className="inline-flex items-center gap-1"><PlayCircle className="h-3.5 w-3.5" aria-hidden="true" />{curso.clases} clases</span>}
           {curso.certificado && <span className="inline-flex items-center gap-1 text-edvanta-tealdark"><Award className="h-3.5 w-3.5" aria-hidden="true" />Certificado</span>}
@@ -382,8 +382,7 @@ export function TarjetaRuta({ ruta }) {
       {ruta.portada && <img src={ruta.portada} srcSet={srcsetDe(ruta.portada)} sizes={srcsetDe(ruta.portada) ? SIZES_DE_FILA.ruta : undefined} alt="" width="800" height="600" loading="lazy" decoding="async" onError={ocultarSiFalla} className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-[1.06]" />}
       <div className="absolute inset-0 bg-gradient-to-t from-[#031D5C]/92 via-[#031D5C]/35 to-transparent" aria-hidden="true" />
       <div className="absolute inset-x-0 bottom-0 p-5 text-white">
-        {ruta.antetitulo && <p className="text-xs font-bold uppercase tracking-[.14em] text-edvanta-mint">{ruta.antetitulo}</p>}
-        <h3 className="mt-1 font-display text-lg font-extrabold leading-tight sm:text-xl">{ruta.nombre}</h3>
+        <h3 className="font-display text-lg font-extrabold leading-tight sm:text-xl">{ruta.nombre}</h3>
         <p className="mt-2 inline-flex items-center gap-1.5 text-sm font-semibold text-white/90">
           {ruta.accion || 'Ver la ruta'} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
         </p>
@@ -400,7 +399,7 @@ export function TarjetaRuta({ ruta }) {
  * `listo` avisa cuando ya cargó lo de arriba: hasta entonces la sección
  * se movería y bajar a ella antes la dejaría lejos.
  */
-export function ServiciosPlegados({ id, eyebrow, titulo, desc, servicios, anclas = {}, listo = true }) {
+export function ServiciosPlegados({ id, titulo, desc, servicios, anclas = {}, listo = true }) {
   const { hash } = useLocation();
   const [abierto, setAbierto] = useState(null);
   const base = useId();
@@ -417,8 +416,7 @@ export function ServiciosPlegados({ id, eyebrow, titulo, desc, servicios, anclas
     <section ref={seccion} id={id} className="scroll-mt-32 border-y border-edvanta-border bg-edvanta-bg">
       {Object.keys(anclas).map((a) => <span key={a} id={a} className="block scroll-mt-32" aria-hidden="true" />)}
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
-        {eyebrow && <p className="text-xs font-bold uppercase tracking-[.14em] text-edvanta-tealdark">{eyebrow}</p>}
-        <h2 className="mt-1 font-display text-xl font-extrabold text-edvanta-deep sm:text-2xl">{titulo}</h2>
+        <h2 className="font-display text-xl font-extrabold text-edvanta-deep sm:text-2xl">{titulo}</h2>
         {desc && <p className="mt-1 max-w-2xl text-sm leading-6 text-edvanta-muted">{desc}</p>}
         <div className="mt-5 flex flex-wrap gap-2.5">
           {servicios.map((s) => {
@@ -490,7 +488,7 @@ function Chip({ activo, onClick, children }) {
  * solicitudes del aula, como el resto de formularios del sitio.
  */
 export function EncuestaRapida({
-  referencia, eyebrow = 'Encuesta de un minuto', titulo, desc, temas, roles, modalidades, preguntaModalidad = '¿Cómo prefieres aprender?',
+  referencia, titulo, desc, temas, roles, modalidades, preguntaModalidad = '¿Cómo prefieres aprender?',
   preguntaTemas = '¿Qué te gustaría aprender?', preguntaIdea = '¿Qué curso o guía te gustaría que creáramos? (opcional)',
 }) {
   const { pathname } = useLocation();
@@ -563,8 +561,7 @@ export function EncuestaRapida({
     <section id="encuesta" className="ds-surface-glow scroll-mt-32 border-t border-edvanta-border">
       <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-4 py-14 sm:px-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-14 lg:px-8">
         <div>
-          <p className="text-xs font-bold uppercase tracking-[.14em] text-edvanta-tealdark">{eyebrow}</p>
-          <h2 className="mt-2 font-display text-2xl font-extrabold leading-tight text-edvanta-deep sm:text-3xl">{titulo}</h2>
+          <h2 className="font-display text-2xl font-extrabold leading-tight text-edvanta-deep sm:text-3xl">{titulo}</h2>
           {desc && <p className="mt-3 max-w-md text-base leading-7 text-edvanta-muted">{desc}</p>}
         </div>
 
@@ -680,7 +677,7 @@ export function EncuestaRapida({
  * nuevo y real (el curso más reciente). Espera a que se cierre el aviso
  * de cookies para no taparlo, y se va solo.
  */
-export function AvisoNovedad({ clave, antetitulo = 'Nuevo en Edvanta', texto, to, imagen, accion = 'Ver el curso', retraso = 6000 }) {
+export function AvisoNovedad({ clave, texto, to, imagen, accion = 'Ver el curso', retraso = 6000 }) {
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -708,10 +705,7 @@ export function AvisoNovedad({ clave, antetitulo = 'Nuevo en Edvanta', texto, to
       <div className="relative flex gap-3 rounded-2xl border border-edvanta-border bg-white p-3 pr-10 shadow-[0_18px_44px_rgba(23,34,59,.22)]">
         {imagen && <img src={imagen} alt="" className="h-16 w-24 shrink-0 rounded-lg object-cover" />}
         <div className="min-w-0">
-          <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-[.12em] text-edvanta-tealdark">
-            <Bell className="h-3.5 w-3.5" aria-hidden="true" /> {antetitulo}
-          </p>
-          <p className="mt-0.5 line-clamp-2 text-sm font-semibold leading-snug text-edvanta-deep">{texto}</p>
+          <p className="line-clamp-2 text-sm font-semibold leading-snug text-edvanta-deep">{texto}</p>
           <Link to={to} onClick={() => { setVisible(false); trackEvent('aviso_novedad_click', { destino: to }); }} className="mt-1 inline-flex items-center gap-1 text-xs font-bold text-edvanta-blue hover:underline">
             {accion} <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
           </Link>

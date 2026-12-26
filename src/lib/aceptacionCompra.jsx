@@ -72,8 +72,7 @@ function DialogoAceptacion({ onResponder, paypal }) {
     // cerraba el diálogo y la persona se quedaba sin llegar al pago.
     <div className="fixed inset-0 z-[1000] flex items-end justify-center overflow-y-auto bg-[rgba(3,29,92,.55)] p-4 sm:items-center">
       <div role="dialog" aria-modal="true" aria-labelledby="aceptacion-titulo" className="w-full max-w-lg rounded-[20px] bg-white p-6 shadow-[0_30px_70px_-30px_rgba(3,29,92,.8)] sm:p-7">
-        <p className="text-xs font-bold uppercase tracking-[.14em] text-edvanta-tealdark">Curso completo con certificado</p>
-        <h2 id="aceptacion-titulo" className="mt-2 font-display text-xl font-extrabold leading-tight text-edvanta-deep">Antes de ir al pago</h2>
+        <h2 id="aceptacion-titulo" className="font-display text-xl font-extrabold leading-tight text-edvanta-deep">Antes de ir al pago</h2>
         <p className="mt-2 text-sm leading-6 text-edvanta-muted">
           Con la compra se abren todas las clases, las evaluaciones, los foros y tu certificado verificable. El acceso empieza apenas se apruebe el pago.
         </p>

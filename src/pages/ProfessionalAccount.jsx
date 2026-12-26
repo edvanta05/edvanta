@@ -311,7 +311,6 @@ export default function ProfessionalAccount() {
         <section className="relative overflow-hidden border-b border-edvanta-border"><div className="ed-backdrop" aria-hidden="true" /><div className="ed-grid" aria-hidden="true" />
           <div className="relative mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,1fr)_440px] lg:px-8 lg:py-16">
             <div className="max-w-2xl self-center">
-              <p className="ed-eyebrow">{compra ? 'Tu certificado' : 'Tu espacio profesional'}</p>
               <h1 className="mt-3 text-4xl font-extrabold leading-[1.08] tracking-[-0.03em] text-edvanta-blue sm:text-5xl">{compra ? 'Un paso y pasas al pago' : 'Convierte tus intereses en un plan que puedas seguir'}</h1>
               <p className="mt-5 text-lg leading-8 text-edvanta-muted">{compra
                 ? 'Crea tu cuenta o entra para que el certificado quede a tu nombre. Después vuelves a tu pedido para elegir el medio de pago.'

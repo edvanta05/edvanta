@@ -130,8 +130,7 @@ export default function InicioEstudiante({ nombre }) {
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="text-sm font-bold uppercase tracking-wide text-edvanta-teal">Mi aula</p>
-            <h2 className="mt-1 font-display text-2xl font-extrabold text-edvanta-deep sm:text-3xl">{saludo}</h2>
+            <h2 className="font-display text-2xl font-extrabold text-edvanta-deep sm:text-3xl">{saludo}</h2>
             <p className="mt-1 text-sm leading-6 text-edvanta-muted">
               {cursos.length
                 ? `Tienes ${pendientes.length} ${pendientes.length === 1 ? 'curso pendiente' : 'cursos pendientes'}.`

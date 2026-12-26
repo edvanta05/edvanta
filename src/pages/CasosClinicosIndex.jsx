@@ -11,7 +11,7 @@
  */
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ClipboardList, Trophy } from 'lucide-react';
+import { Trophy } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { Boton, Foto, HeroeFoto } from '../components/edvanta/instituciones';
@@ -152,10 +152,8 @@ export default function CasosClinicosIndex() {
             foto="casos-clinicos"
             alt="Dos médicos discuten un caso clínico con una tableta"
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Casos clínicos' }]}
-            icono={ClipboardList}
-            etiqueta="Gratis · Para estudiantes de la salud"
             titulo={<>Casos clínicos <em>para practicar</em></>}
-            lead={`${CASOS.length} casos clínicos con ${TOTAL} preguntas tipo parcial de farmacología y farmacoterapia. Suma puntos, sostén la racha y conoce tu nota de 0 a 5 con la explicación citada de cada respuesta.`}
+            lead={`${CASOS.length} casos clínicos gratis para estudiantes de la salud, con ${TOTAL} preguntas tipo parcial de farmacología y farmacoterapia. Suma puntos, sostén la racha y conoce tu nota de 0 a 5 con la explicación citada de cada respuesta.`}
             buscador={{ etiqueta: 'Buscar un caso', valor: texto, onCambio: buscar, sugerencias: ['Hipertensión', 'Diabetes', 'Asma'], destino: 'casos' }}
             ficha={{ icono: Trophy, linea: 'Nota de 0 a 5', destacado: `${TOTAL} preguntas` }}
           />

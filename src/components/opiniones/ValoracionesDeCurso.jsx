@@ -17,8 +17,7 @@
  */
 
 import { useCallback, useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { Card, Btn, Eyebrow } from '../edvanta/ui';
+import { Card, Btn } from '../edvanta/ui';
 import { Distribucion, ElegirEstrellas, Estrellas } from './Estrellas';
 import {
   borrarMiOpinion, guardarMiOpinion, listaDeOpiniones,
@@ -248,8 +247,7 @@ export default function ValoracionesDeCurso({ refCurso, urlVolver, inicial, exig
         </div>
       ) : (
         <Card>
-          <Eyebrow>Todavía nadie</Eyebrow>
-          <p className="mt-2 text-base font-bold text-edvanta-deep">
+          <p className="text-base font-bold text-edvanta-deep">
             Este curso aún no tiene valoraciones en Edvanta.
           </p>
           <p className="mt-1 text-sm leading-6 text-edvanta-muted">

@@ -10,9 +10,7 @@
  */
 
 import { useEffect, useState } from 'react';
-import {
-  BadgeCheck, Briefcase, GraduationCap, Layers, MessageCircle, UserRound, UserSearch,
-} from 'lucide-react';
+import { BadgeCheck, Briefcase, GraduationCap, Layers, MessageCircle, UserRound } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import { ArrowLink, Faq } from '../../components/edvanta/ui';
@@ -80,8 +78,6 @@ export default function EmpresasTalento() {
             alto={815}
             alt="Una profesional joven y un directivo se dan la mano junto a un ventanal con vista a la ciudad"
             ficha={{ icono: Briefcase, linea: 'Banco de la comunidad', destacado: 'Publica tu vacante gratis' }}
-            icono={UserSearch}
-            etiqueta="Reclutamiento farmacéutico"
             titulo={<>Recluta talento farmacéutico <em>para tu empresa</em></>}
             talla="md"
             lead="Encuentra profesionales farmacéuticos por área, cargo o habilidad y escríbeles sin intermediarios."

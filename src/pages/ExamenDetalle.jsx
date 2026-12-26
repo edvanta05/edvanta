@@ -123,11 +123,9 @@ export default function ExamenDetalle() {
         {fase === 'inicio' ? (
           <Encabezado
             migas={[['Inicio', '/'], ['Exámenes', '/examenes'], [examen.titulo]]}
-            icono={ClipboardCheck}
-            etiqueta={examen.categoria}
             titulo={examen.titulo}
             texto={examen.descripcion}
-            datos={[[ListChecks, `${examen.preguntas.length} preguntas`], [Clock, examen.duracion], [BarChart3, `Nivel ${examen.nivel.toLowerCase()}`]]}
+            datos={[[ClipboardCheck, examen.categoria], [ListChecks, `${examen.preguntas.length} preguntas`], [Clock, examen.duracion], [BarChart3, `Nivel ${examen.nivel.toLowerCase()}`]]}
             nota={revisado ? 'Práctica educativa: no genera certificado ni reemplaza la evaluación de un curso.' : 'Revisión clínica pendiente.'}
           >
             <div className="es-tarjeta es-inicio">

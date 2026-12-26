@@ -96,10 +96,9 @@ function Ficha({ icono: Icono, linea, destacado }) {
   return <div className="fl"><Icono className="i" aria-hidden="true" /><span><small>{linea}</small><strong>{destacado}</strong></span></div>;
 }
 
-function Texto({ icono: Icono, etiqueta, titulo, talla = '', lead, buscador, acciones, puntos = [] }) {
+function Texto({ titulo, talla = '', lead, buscador, acciones, puntos = [] }) {
   return (
     <div className="tx">
-      <span className="ey"><Icono className="i" aria-hidden="true" />{etiqueta}</span>
       <h1 className={`h1 ${talla}`.trim()}>{titulo}</h1>
       <p className="ld">{lead}</p>
       {buscador && <BuscadorHeroe {...buscador} />}

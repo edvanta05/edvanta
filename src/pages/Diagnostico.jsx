@@ -147,8 +147,6 @@ export default function Diagnostico() {
       <main>
         <div className="pg">
           <HeroeTexto
-            icono={RefreshCw}
-            etiqueta="Revisión técnica"
             titulo={<>Qué ve la plataforma <em>de tu cuenta</em></>}
             lead="Si algo falla al entrar, esta página dice en qué punto. Hazle una captura completa y mándala: con eso se sabe exactamente qué arreglar. No se muestra ninguna contraseña."
             acciones={(

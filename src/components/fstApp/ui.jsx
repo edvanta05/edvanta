@@ -7,11 +7,10 @@
 import { useState } from 'react';
 import { getEvidence } from '../../data/fstApp/evidence';
 
-export function PageHeading({ eyebrow, title, description, action }) {
+export function PageHeading({ title, description, action }) {
   return (
     <header className="mb-6 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
       <div>
-        {eyebrow && <p className="text-xs font-bold uppercase tracking-[0.16em] text-[#9274C9]">{eyebrow}</p>}
         <h1 className="mt-1 text-2xl font-semibold text-[#0A2540] sm:text-3xl">{title}</h1>
         {description && <p className="mt-2 max-w-3xl text-sm leading-6 text-slate-600">{description}</p>}
       </div>

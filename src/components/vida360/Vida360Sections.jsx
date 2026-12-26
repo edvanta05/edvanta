@@ -19,8 +19,8 @@ import {
 const formatDate = value => value ? new Date(`${value}T12:00:00`).toLocaleDateString('es-CO', { day: 'numeric', month: 'short', year: 'numeric' }) : 'Sin fecha';
 const today = () => new Date().toISOString().slice(0, 10);
 
-function PageHeading({ eyebrow, title, description, action }) {
-  return <header className="mb-6 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><p className="text-xs font-bold uppercase tracking-[0.16em] text-[#0B8176]">{eyebrow}</p><h1 className="mt-1 text-2xl font-semibold text-[#0A2540] sm:text-3xl">{title}</h1>{description && <p className="mt-2 max-w-3xl text-sm leading-6 text-slate-600">{description}</p>}</div>{action}</header>;
+function PageHeading({ title, description, action }) {
+  return <header className="mb-6 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><h1 className="mt-1 text-2xl font-semibold text-[#0A2540] sm:text-3xl">{title}</h1>{description && <p className="mt-2 max-w-3xl text-sm leading-6 text-slate-600">{description}</p>}</div>{action}</header>;
 }
 
 function Panel({ title, description, icon: Icon, action, children, className = '' }) {
@@ -68,7 +68,7 @@ export function Vida360Dashboard() {
   };
 
   return <>
-    <PageHeading eyebrow="Panel personal" title={`Hola, ${state.profile.firstName || 'bienvenida'}`} description="Estas son las acciones mas utiles segun la informacion que has organizado." action={<Link to="/vida-360/registrar" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-[#0A2540] px-4 text-sm font-bold text-white"><Plus className="h-4 w-4" /> Registrar</Link>} />
+    <PageHeading title={`Hola, ${state.profile.firstName || 'bienvenida'}`} description="Estas son las acciones mas utiles segun la informacion que has organizado." action={<Link to="/vida-360/registrar" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-md bg-[#0A2540] px-4 text-sm font-bold text-white"><Plus className="h-4 w-4" /> Registrar</Link>} />
 
     <SafetyNote>Esta herramienta organiza la informacion que registras. No sustituye la evaluacion de un profesional de salud ni modifica tu tratamiento.</SafetyNote>
 
@@ -123,7 +123,7 @@ export function Vida360Health() {
   const changeThyroid = (key, value) => update('thyroid', current => ({ ...current, [key]: value }));
 
   return <>
-    <PageHeading eyebrow="Mi salud" title="Tu historia, en un solo lugar" description="Registra hechos y experiencias sin asumir una interpretacion clinica." />
+    <PageHeading title="Tu historia, en un solo lugar" description="Registra hechos y experiencias sin asumir una interpretacion clinica." />
     <div className="mb-5 flex gap-2 overflow-x-auto pb-2" role="tablist" aria-label="Secciones de Mi salud">{healthTabs.map(([id, label, Icon]) => <button key={id} type="button" role="tab" aria-selected={tab === id} onClick={() => setTab(id)} className={`inline-flex min-h-11 shrink-0 items-center gap-2 rounded-md border px-3 text-xs font-bold ${tab === id ? 'border-[#2CB1A1] bg-[#e8f7f4] text-[#0A655D]' : 'border-slate-200 bg-white text-slate-600'}`}><Icon className="h-4 w-4" /> {label}</button>)}</div>
 
     {tab === 'historia' && <Panel title="Perfil tiroideo" description="No se calcula riesgo oncologico ni se interpreta el informe" icon={FileHeart}>
@@ -194,7 +194,7 @@ export function Vida360Register() {
   const closeSchedules = useMemo(() => { const levo = state.medications.find(item => /levotiroxina/i.test(item.name)); if (!levo?.time) return []; return state.medications.filter(item => item.id !== levo.id && /calcio|hierro|magnesio|antiacido/i.test(`${item.name} ${item.ingredient}`) && item.time && Math.abs(Number(item.time.slice(0, 2)) * 60 + Number(item.time.slice(3)) - (Number(levo.time.slice(0, 2)) * 60 + Number(levo.time.slice(3)))) < 240); }, [state.medications]);
 
   return <>
-    <PageHeading eyebrow="Registro rapido" title="¿Que quieres registrar?" description="Guarda solo la informacion que te ayude a organizar, observar una tendencia o preparar una consulta." />
+    <PageHeading title="¿Que quieres registrar?" description="Guarda solo la informacion que te ayude a organizar, observar una tendencia o preparar una consulta." />
     <div className="grid gap-6 lg:grid-cols-[220px_1fr]">
       <div className="flex gap-2 overflow-x-auto lg:flex-col" role="tablist">{registerKinds.map(([id, label, Icon]) => <button key={id} type="button" onClick={() => setKind(id)} className={`flex min-h-12 min-w-[150px] items-center gap-3 rounded-md border px-4 text-sm font-bold lg:min-w-0 ${kind === id ? 'border-[#2CB1A1] bg-[#e8f7f4] text-[#0A655D]' : 'border-slate-200 bg-white text-slate-600'}`}><Icon className="h-5 w-5" /> {label}</button>)}</div>
       <div>
@@ -218,7 +218,7 @@ export function Vida360Consultations() {
   const submitAppointment = event => { event.preventDefault(); if (!appointment.date) return; add('appointments', { id: uid('apt'), ...appointment }); setAppointment({ professional: 'Endocrinologia', reason: '', date: '', time: '', location: '', status: 'scheduled' }); };
 
   return <>
-    <PageHeading eyebrow="Consultas" title="Llega con tu informacion y tus preguntas" description="Edita el resumen antes de descargarlo. Tu profesional conserva el criterio clinico." />
+    <PageHeading title="Llega con tu informacion y tus preguntas" description="Edita el resumen antes de descargarlo. Tu profesional conserva el criterio clinico." />
     <div className="grid gap-4 xl:grid-cols-[1.1fr_.9fr]">
       <Panel title="Preparador de consulta" description="Resumen editable paso a paso" icon={Stethoscope}>
         <div className="grid gap-5 sm:grid-cols-2"><Field label="Profesional"><select value={state.consultation.professional} onChange={e => change('professional', e.target.value)}><option value="">Selecciona</option><option>Endocrinologia</option><option>Medicina general</option><option>Oncologia</option><option>Quimica farmaceutica</option><option>Nutricion</option><option>Otro profesional</option></select></Field><Field label="Motivo"><input value={state.consultation.reason} onChange={e => change('reason', e.target.value)} /></Field><div className="sm:col-span-2"><Field label="¿Que cambio desde el ultimo control?"><textarea rows="3" value={state.consultation.changes} onChange={e => change('changes', e.target.value)} /></Field></div><div className="sm:col-span-2"><Field label="Sintomas, barreras o decisiones prioritarias"><textarea rows="3" value={state.consultation.priorities} onChange={e => change('priorities', e.target.value)} /></Field></div><div className="sm:col-span-2"><Field label="Preguntas que no quieres olvidar" hint="Una pregunta por linea."><textarea rows="5" value={state.consultation.questions} onChange={e => change('questions', e.target.value)} /></Field></div></div>
@@ -254,7 +254,7 @@ export function Vida360Profile() {
   };
 
   return <>
-    <PageHeading eyebrow="Perfil y privacidad" title="Tu informacion, bajo tu control" description="Revisa que datos has registrado, tus autorizaciones y la actividad reciente." />
+    <PageHeading title="Tu informacion, bajo tu control" description="Revisa que datos has registrado, tus autorizaciones y la actividad reciente." />
     {message && <div className="mb-4 rounded-md border border-[#bce6e0] bg-[#f0faf8] p-4 text-sm text-[#0A655D]" role="status">{message}</div>}
     <div className="grid gap-4 xl:grid-cols-[1.05fr_.95fr]">
       <Panel title="Perfil personal" description="No solicitamos documento de identidad en este MVP" icon={UserRound}>
@@ -385,7 +385,7 @@ export function Vida360Tools() {
 
   return (
     <>
-      <PageHeading eyebrow="Herramientas" title="Herramientas para tu salud tiroidea" description="Calculadoras, guías y recursos para apoyar el manejo de tu condición. Ninguna herramienta sustituye la evaluación de un profesional de salud." />
+      <PageHeading title="Herramientas para tu salud tiroidea" description="Calculadoras, guías y recursos para apoyar el manejo de tu condición. Ninguna herramienta sustituye la evaluación de un profesional de salud." />
       {!activeTool ? (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {patientTools.map(tool => (
