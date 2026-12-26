@@ -134,8 +134,103 @@ export const COLECCIONES_DE_PACIENTES = {
   hemato: { slug: 'enfermedades-cronicas-y-alto-costo', nombre: 'Enfermedades crónicas y de alto costo', area: 'Crónicas' },
 };
 
-/** Precio por ebook (COP). Ninguno decidido: Karla los fija. */
+/**
+ * Precio por ebook (COP). Karla fijó 100.000 COP para cada ebook el
+ * 26-dic-2026 (PRECIO_EBOOK). Un precio distinto para un ebook va en
+ * PRECIOS (slug → COP). El servidor cobra lo que sale de aquí: la fábrica
+ * escribe api/lib/ebooks-a-la-venta.js.
+ */
+export const PRECIO_EBOOK = 100000;
 export const PRECIOS = {};
+
+/**
+ * Aprobación editorial de Karla para publicar y vender los ebooks. El
+ * 26-dic-2026 aprobó todos («aprobados todos»). Es la aprobación de las
+ * ediciones: no cambia el registro de revisión de las clases ni de los
+ * artículos del sitio (REVISION_POR_CURSO, REVISION_CLINICA), que sigue
+ * aparte. `alcance`: 'todos' o una lista de slugs.
+ */
+export const APROBACION_EBOOKS = { nombre: 'Karla Hernández', profesion: 'Química farmacéutica', fecha: '2026-12-26', alcance: 'todos' };
+
+/**
+ * PDF propios: productos que Karla diseña fuera de la fábrica y entrega por
+ * el mismo sistema (tienda, página de venta, Mercado Pago, correo con
+ * enlace firmado). La fábrica no los arma: solo los suma al catálogo, saca
+ * la portada de la tienda de su primera página y cuenta sus páginas.
+ *
+ * Para agregar uno: copia el PDF a salida/ebooks/pdf/<coleccion>/<slug>.pdf,
+ * añade su ficha aquí y corre `npm run ebooks:catalogo`, luego
+ * `npm run ebooks:muestras -- --ebook <slug>` y `npm run ebooks:subir`.
+ * El slug es el id del producto: no se cambia después de publicarlo.
+ *
+ * `aprobacion`: Karla los envió para publicar (26-dic-2026). `muestras`:
+ * páginas del PDF que se ven en la página de venta (1 = cubierta).
+ */
+export const EBOOKS_PROPIOS = [
+  {
+    slug: 'flashcards-de-farmacologia-para-profesionales',
+    titulo: 'Flashcards de farmacología para profesionales',
+    subtitulo: '10 medicamentos con mecanismo, molécula, uso crítico, interacciones y evidencia',
+    publico: 'profesionales',
+    edicion: 'Flashcards para profesionales',
+    marca: 'edvanta',
+    coleccion: { slug: 'flashcards-de-farmacologia', nombre: 'Flashcards de farmacología', area: 'Farmacología clínica' },
+    descripcion: 'Diez medicamentos de uso diario en 30 tarjetas de doble cara: losartán, levotiroxina, salbutamol, semaglutida, metformina, amlodipino, atorvastatina, omeprazol, acetaminofén y amoxicilina. Cada uno con su mecanismo ilustrado, la molécula y su farmacocinética, qué vigilar y cuándo no usarlo, qué hacer con cada interacción y lo que mostraron sus ensayos clave, con referencias Vancouver.',
+    indice: [{
+      unidad: null,
+      capitulos: [
+        'Losartán: antagonista del receptor AT1 (ARA-II)',
+        'Levotiroxina: hormona tiroidea (T4)',
+        'Salbutamol: agonista beta-2 de acción corta',
+        'Semaglutida: agonista del receptor de GLP-1',
+        'Metformina: biguanida',
+        'Amlodipino: antagonista del calcio, dihidropiridina',
+        'Atorvastatina: inhibidor de la HMG-CoA reductasa',
+        'Omeprazol: inhibidor de la bomba de protones',
+        'Acetaminofén: analgésico y antipirético',
+        'Amoxicilina: penicilina de amplio espectro',
+        'Abreviaturas y notas antes de llevarlas a la práctica',
+      ],
+    }],
+    cifras: [[10, 'medicamentos'], [30, 'tarjetas de doble cara'], [10, 'gráficos de ensayos clínicos'], [33, 'referencias']],
+    paraQuien: 'Químicos farmacéuticos y profesionales de la salud. Para repasar antes de un turno, una consulta o un examen: mira la escena, di el grupo y el mecanismo, y voltea para comprobar.',
+    creditos: 'Contenido de Karla Hernández, química farmacéutica clínica de la Universidad del Atlántico y cofundadora de Edvanta. Los datos vienen de las fichas técnicas de la AEMPS y de ensayos localizados en PubMed, cada uno con su referencia; las ilustraciones están creadas con inteligencia artificial.',
+    formato: { muestras: 'Así se ven por dentro: formato de bolsillo de 10,8 × 14 cm, pensado para estudiar en el celular.', imprimir: 'Sí, para tu uso personal. Su formato de bolsillo (10,8 × 14 cm) se lee cómodo en el celular y se puede imprimir como tarjetas. No se permite revenderlo ni compartir el archivo.' },
+    muestras: [2, 4, 8],
+  },
+  {
+    slug: 'fichas-de-medicamentos-para-pacientes',
+    titulo: '10 medicamentos explicados fácil',
+    subtitulo: 'Fichas para pacientes y familias: para qué sirve cada uno, cómo tomarlo, con qué tener cuidado y cuándo buscar atención',
+    publico: 'pacientes',
+    edicion: 'Fichas para pacientes y familias',
+    marca: 'contigo',
+    coleccion: { slug: 'medicamentos-explicados-facil', nombre: 'Medicamentos explicados fácil', area: 'Salud para pacientes y cuidadores' },
+    descripcion: 'Diez fichas de doble cara, en lenguaje claro, sobre losartán, levotiroxina, salbutamol, semaglutida, metformina, amlodipino, atorvastatina, omeprazol, acetaminofén y amoxicilina: para qué sirve cada uno, cómo tomarlo, con qué tener cuidado y cuándo buscar atención. Para llevar a la consulta o a la farmacia.',
+    indice: [{
+      unidad: null,
+      capitulos: [
+        'Losartán: baja la presión arterial',
+        'Levotiroxina: reemplaza la hormona tiroidea',
+        'Salbutamol: abre los bronquios en el asma',
+        'Semaglutida: controla el azúcar en la diabetes tipo 2',
+        'Metformina: controla el azúcar en la diabetes tipo 2',
+        'Amlodipino: baja la presión arterial',
+        'Atorvastatina: baja el colesterol',
+        'Omeprazol: reduce el ácido del estómago',
+        'Acetaminofén: alivia el dolor y baja la fiebre',
+        'Amoxicilina: trata infecciones por bacterias',
+        'Antes de cambiar algo, pregunta',
+      ],
+    }],
+    cifras: [[10, 'medicamentos'], [10, 'fichas de doble cara'], [10, 'prospectos oficiales citados']],
+    paraQuien: 'Pacientes, familias y cuidadores. Cada ficha dice de frente para qué sirve el medicamento y, al reverso, cómo tomarlo, con qué tener cuidado y cuándo buscar atención.',
+    nota: 'Es información educativa: no reemplaza la consulta. No empieces, suspendas ni cambies la dosis por tu cuenta; cualquier ajuste lo decide tu médico.',
+    creditos: 'Contenido de Karla Hernández, química farmacéutica clínica de la Universidad del Atlántico y cofundadora de Edvanta. Se basa en los prospectos oficiales de la AEMPS, citados uno por uno; las ilustraciones están creadas con inteligencia artificial.',
+    formato: { muestras: 'Así se ven por dentro: formato de bolsillo de 10,8 × 14 cm, pensado para leer en el celular.', imprimir: 'Sí, para tu uso personal. Su formato de bolsillo (10,8 × 14 cm) se lee cómodo en el celular y se puede imprimir para llevar a la consulta. No se permite revenderlo ni compartir el archivo.' },
+    muestras: [2, 3, 4],
+  },
+];
 
 /**
  * Vademécum Edvanta: un volumen por grupo terapéutico del vademécum del

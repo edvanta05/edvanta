@@ -75,7 +75,8 @@ const AVISO_PROFESIONAL = 'Material de formación para profesionales y estudiant
 const recorte = (t, n) => (t.length <= n ? t : `${t.slice(0, t.lastIndexOf(' ', n - 1))}…`);
 const cssTexto = (t) => `"${String(t).replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/\n/g, ' ')}"`;
 const llano = (t) => String(t).replace(/\*\*/g, '');
-const preliminar = (libro) => !libro.revision || libro.pendiente;
+// La aprobación de Karla para publicar (plan.mjs) quita la marca de edición preliminar.
+const preliminar = (libro) => !libro.aprobacion && (!libro.revision || libro.pendiente);
 const logoColor = (libro) => logo({ tinta: libro.marca.hondo, medio: libro.marca.color, acento: libro.marca.acento });
 
 /* ── Preliminares ─────────────────────────────────────────── */
@@ -105,7 +106,11 @@ function titular(libro) {
 }
 
 function legal(libro, modo) {
-  const rev = libro.revision
+  const ap = libro.aprobacion;
+  const aprobada = ap ? `Aprobación para publicación: ${esc(ap.nombre)}, ${esc(ap.profesion.toLowerCase())}, ${fechaLarga(ap.fecha)}.` : '';
+  const rev = ap
+    ? (libro.revision ? `Revisión del texto de origen: ${esc(libro.revision.nombre)}${libro.revision.profesion ? `, ${esc(libro.revision.profesion.toLowerCase())}` : ''}, ${fechaLarga(libro.revision.fecha)}. ${aprobada}` : aprobada)
+    : libro.revision
     ? `${libro.pendiente ? 'Revisión del texto de origen' : 'Revisión'}: ${esc(libro.revision.nombre)}${libro.revision.profesion ? `, ${esc(libro.revision.profesion.toLowerCase())}` : ''}, ${fechaLarga(libro.revision.fecha)}.${libro.pendiente ? ` Pendiente de su revisión: ${esc(libro.pendiente)}. Esta edición no se vende hasta que la tenga.` : ''}`
     : `Estado: edición preliminar. El texto de origen${libro.fechaTexto ? ` se escribió el ${fechaLarga(libro.fechaTexto)} y` : ''} todavía no tiene la revisión de Karla Hernández, química farmacéutica. Esta edición no se vende hasta que la tenga.`;
   return `<section class="preliminar legal">
@@ -116,8 +121,8 @@ function legal(libro, modo) {
     <p class="${preliminar(libro) ? 'preliminar-aviso' : ''}">${rev}</p>
     <p>Dirección editorial: Karla Hernández, química farmacéutica clínica de la Universidad del Atlántico, cofundadora de Edvanta.</p>
     <p>Imágenes: figuras de revistas científicas de acceso abierto (CC0, CC BY o CC BY-SA), con su crédito junto a cada imagen y en el anexo de créditos. Las licencias de las imágenes son las de sus autores; el texto y el diseño son de Edvanta.</p>
-    ${libro.portada?.credito ? `<p>Cubierta: detalle de la imagen de ${esc(libro.portada.credito.fuente)}. ${esc(libro.portada.credito.licencia)}. Recorte y duotono de Edvanta.</p>` : ''}
-    <p>Formato 17 × 24 cm. Compuesto en Source Serif 4 y Manrope (SIL Open Font License).</p>
+    ${libro.portada?.credito ? `<p>Cubierta: detalle de la imagen de ${esc(libro.portada.credito.fuente)}. ${esc(libro.portada.credito.licencia)}. ${libro.plantilla ? 'Recorte de Edvanta' : 'Recorte y duotono de Edvanta'}.</p>` : ''}
+    <p>Formato 17 × 24 cm. Compuesto en Source Serif 4${libro.plantilla ? ', Manrope y Caveat Brush' : ' y Manrope'} (SIL Open Font License).</p>
     <p class="aviso">${libro.publico === 'pacientes' ? AVISO_SALUD : AVISO_PROFESIONAL}</p>
     <p>© ${libro.fecha.slice(0, 4)} Edvanta · Biblioteca Profesional KH. Uso personal. Prohibida su reventa o distribución sin autorización.</p>
     <p>edvanta.co · Barranquilla, Colombia</p>

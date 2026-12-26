@@ -22,7 +22,8 @@ export const simbolo = (acento = '#7fd0d4') => logoBlanco(acento).replace(/<g[\s
 
 const dos = (n) => String(n).padStart(2, '0');
 const claseTitulo = (t) => (t.length > 96 ? 'muy-largo' : t.length > 62 ? 'largo' : '');
-const preliminar = (libro) => !libro.revision || libro.pendiente;
+// La aprobación de Karla para publicar (plan.mjs) quita la marca de edición preliminar.
+const preliminar = (libro) => !libro.aprobacion && (!libro.revision || libro.pendiente);
 
 /* ── Plantilla juvenil: dibujos de fondo en vector (rayos, puntos, papel rasgado) ── */
 function patron(clave, tipo, tinta) {

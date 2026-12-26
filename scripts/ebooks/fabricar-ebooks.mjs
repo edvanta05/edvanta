@@ -21,6 +21,8 @@
  *    node scripts/ebooks/fabricar-ebooks.mjs --coleccion farmacoterapia-de-la-diabetes-guia-profesional
  *    node scripts/ebooks/fabricar-ebooks.mjs --ebook vih-guia-para-pacientes
  *    node scripts/ebooks/fabricar-ebooks.mjs --sin-pdf       catálogo y HTML, sin imprimir
+ *    node scripts/ebooks/fabricar-ebooks.mjs --solo-catalogo rehace solo el catálogo (y suma
+ *                                    los PDF propios), sin armar ni imprimir
  *    node scripts/ebooks/fabricar-ebooks.mjs --paralelo 3
  *    node scripts/ebooks/fabricar-ebooks.mjs --sin-imprenta  solo el PDF digital
  *
@@ -34,11 +36,13 @@
  *    src/data/ebooks/catalogo.js                 (colecciones y productos para el sitio)
  * ============================================================
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import QRCode from 'qrcode';
-import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, IMPRENTA, VADEMECUM, TIROIDES, CASOS, EXAMENES, BIBLIOTECA_FST, BIBLIOTECA_ATENFARMA, BIBLIOTECA_CONTIGO, PLANTILLAS, PLANTILLA_DEL_AREA } from '../../contenido/ebooks/plan.mjs';
+import sharp from 'sharp';
+import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, PRECIO_EBOOK, APROBACION_EBOOKS, EBOOKS_PROPIOS, IMPRENTA, VADEMECUM, TIROIDES, CASOS, EXAMENES, BIBLIOTECA_FST, BIBLIOTECA_ATENFARMA, BIBLIOTECA_CONTIGO, PLANTILLAS, PLANTILLA_DEL_AREA } from '../../contenido/ebooks/plan.mjs';
 import { IMAGENES_DE_PACIENTES, PIES_REVISADOS } from '../../contenido/ebooks/imagenes-pacientes.mjs';
 import { IMAGENES_DEL_VADEMECUM, PIES_REVISADOS_VADEMECUM, IMAGENES_DE_TIROIDES, PIES_REVISADOS_TIROIDES, IMAGENES_DE_CASOS, PIES_REVISADOS_CASOS, NO_PORTADA, IMAGENES_DE_EXAMENES, PIES_REVISADOS_EXAMENES, IMAGENES_DE_BIBLIOTECA_FST, PIES_REVISADOS_BIBLIOTECA_FST, IMAGENES_DE_BIBLIOTECA_ATENFARMA, PIES_REVISADOS_BIBLIOTECA_ATENFARMA, IMAGENES_DE_BIBLIOTECA_CONTIGO, PIES_REVISADOS_BIBLIOTECA_CONTIGO } from '../../contenido/ebooks/imagenes-vademecum.mjs';
 import { LICENCIAS } from '../../api/lib/experiencia-piezas.js';
@@ -435,8 +439,9 @@ async function armar(spec, ctx, hermanos) {
     fuenteNombre: vademecum ? 'el Vademécum de Edvanta' : tiroides || articulosFst ? 'Feliz Sin Tiroides' : atenfarma ? 'AtenFarmaClinic' : contigoLib ? 'Edvanta Contigo' : casosClinicos ? 'los casos clínicos de Edvanta' : examenes ? 'los exámenes de práctica de Edvanta' : null,
     marca: MARCAS[spec.marca],
     cubierta: { acento: MARCAS[spec.marca].luz },
-    // Plantilla juvenil por área: en prueba, se activa con EBOOK_PLANTILLA=juvenil.
-    plantilla: process.env.EBOOK_PLANTILLA === 'juvenil' && PLANTILLA_DEL_AREA[spec.coleccion.area]
+    // Plantilla juvenil por área (la de siempre desde el 26-dic-2026); la
+    // clásica sale con EBOOK_PLANTILLA=clasica.
+    plantilla: process.env.EBOOK_PLANTILLA !== 'clasica' && PLANTILLA_DEL_AREA[spec.coleccion.area]
       ? { clave: PLANTILLA_DEL_AREA[spec.coleccion.area], ...PLANTILLAS[PLANTILLA_DEL_AREA[spec.coleccion.area]] } : null,
     coleccion: spec.coleccion,
     volumen: spec.volumen,
@@ -448,6 +453,7 @@ async function armar(spec, ctx, hermanos) {
     portada: portadaDe(spec, libro),
     revision,
     pendiente,
+    aprobacion: aprobacionDe(spec.slug),
     fechaTexto: curso?.fechaTexto || null,
     fecha: HOY,
     continuo: spec.publico === 'pacientes',
@@ -511,6 +517,19 @@ function mezcla(a, b, t) {
 
 /* ── 4. Catálogo para el sitio y vitrina local ─────────────────── */
 
+/** La aprobación de Karla para publicar este ebook, si la tiene (plan.mjs). */
+function aprobacionDe(slug) {
+  const a = APROBACION_EBOOKS;
+  return a && (a.alcance === 'todos' || (Array.isArray(a.alcance) && a.alcance.includes(slug))) ? a : null;
+}
+
+/** Títulos de unidades y capítulos, en texto plano, para la página de venta. */
+const textoPlano = (t) => String(t || '').replace(/<[^>]+>/g, '').replace(/\*\*|__|`/g, '').replace(/\s+/g, ' ').trim();
+const indiceDe = (meta) => meta.partes.map((p) => ({
+  unidad: p.unidad && meta.partes.length > 1 ? textoPlano(`${p.unidad.etiqueta || 'Unidad'} ${p.unidad.numero}: ${p.unidad.titulo}`) : null,
+  capitulos: p.capitulos.map((c) => textoPlano(c.titulo)),
+}));
+
 function entradaDeCatalogo(spec, meta, n, impreso) {
   return {
     id: spec.slug,
@@ -521,8 +540,10 @@ function entradaDeCatalogo(spec, meta, n, impreso) {
     edicion: meta.edicion,
     marca: spec.marca,
     coleccion: spec.coleccion.slug,
+    area: spec.coleccion.area,
     volumen: spec.volumen,
     descripcion: meta.descripcion,
+    indice: indiceDe(meta),
     portada: `/img/ebooks/${spec.slug}.webp`,
     ...n,
     paginas: impreso?.paginas ?? null,
@@ -531,12 +552,98 @@ function entradaDeCatalogo(spec, meta, n, impreso) {
     consultaEnLinea: spec.tipo === 'vademecum' ? '/vademecum' : spec.tipo === 'casos' ? '/casos-clinicos' : spec.tipo === 'examenes' ? '/examenes' : null,
     guiaEnLinea: spec.g ? spec.g.articulo : null,
     revision: meta.revision ? { nombre: meta.revision.nombre, fecha: meta.revision.fecha } : null,
-    estado: meta.revision && !meta.pendiente ? 'revisado' : 'pendiente-de-revision',
-    pendienteDeRevision: meta.pendiente || (meta.revision ? null : 'todo el texto'),
-    precio: PRECIOS[spec.slug] ?? null,
+    aprobacion: meta.aprobacion ? { nombre: meta.aprobacion.nombre, fecha: meta.aprobacion.fecha } : null,
+    estado: meta.aprobacion ? 'aprobado' : meta.revision && !meta.pendiente ? 'revisado' : 'pendiente-de-revision',
+    pendienteDeRevision: meta.aprobacion ? null : meta.pendiente || (meta.revision ? null : 'todo el texto'),
+    precio: PRECIOS[spec.slug] ?? (meta.aprobacion ? PRECIO_EBOOK : null),
     moneda: 'COP',
     generadoEl: HOY,
   };
+}
+
+/**
+ * PDF propios (EBOOKS_PROPIOS): no se arman; se suman al catálogo con sus
+ * páginas contadas y la portada de la tienda sacada de su primera página,
+ * llevada al lienzo de las demás (640 × 904).
+ * Sin el PDF a mano (otra máquina), conserva lo del catálogo anterior.
+ */
+async function franjaEnEspejo({ data, info }, lado, alto) {
+  // Solo el margen exterior de la página (3 % arriba, 5 % abajo) es fondo
+  // liso o patrón simétrico: se repite en espejo hasta cubrir la franja.
+  const borde = Math.max(4, Math.round(info.height * (lado === 'arriba' ? 0.03 : 0.05)));
+  const tira = await sharp(data).extract({ left: 0, top: lado === 'arriba' ? 0 : info.height - borde, width: info.width, height: borde }).png().toBuffer();
+  const espejo = await sharp(tira).flip().png().toBuffer();
+  const n = Math.ceil(alto / borde);
+  const total = n * borde;
+  const piezas = Array.from({ length: n }, (_, k) => ({
+    input: k % 2 === 0 ? espejo : tira,
+    top: lado === 'arriba' ? total - (k + 1) * borde : k * borde,
+    left: 0,
+  }));
+  const banda = await sharp({ create: { width: info.width, height: total, channels: 3, background: '#ffffff' } }).composite(piezas).png().toBuffer();
+  return sharp(banda).extract({ left: 0, top: lado === 'arriba' ? total - alto : 0, width: info.width, height: alto }).png().toBuffer();
+}
+
+async function entradasPropias(previo) {
+  const entradas = [];
+  const tmp = path.join(SALIDA, '.propios');
+  mkdirSync(tmp, { recursive: true });
+  for (const p of EBOOKS_PROPIOS) {
+    const pdf = path.join(SALIDA, 'pdf', p.coleccion.slug, `${p.slug}.pdf`);
+    const anterior = previo.find((x) => x.slug === p.slug);
+    let paginas = anterior?.paginas ?? null;
+    if (existsSync(pdf)) {
+      paginas = Number(execFileSync('pdfinfo', [pdf], { encoding: 'utf8' }).match(/^Pages:\s+(\d+)/m)?.[1]) || paginas;
+      const base = path.join(tmp, p.slug);
+      execFileSync('pdftoppm', ['-r', '200', '-f', '1', '-l', '1', '-png', '-singlefile', pdf, base]);
+      const pagina = await sharp(`${base}.png`).resize({ width: 640 }).toBuffer({ resolveWithObject: true });
+      const sobra = Math.max(0, 904 - pagina.info.height);
+      const [arriba, abajo] = [Math.floor(sobra / 2), Math.ceil(sobra / 2)];
+      const capas = [{ input: pagina.data, top: arriba, left: 0 }];
+      if (arriba) capas.push({ input: await franjaEnEspejo(pagina, 'arriba', arriba), top: 0, left: 0 });
+      if (abajo) capas.push({ input: await franjaEnEspejo(pagina, 'abajo', abajo), top: arriba + pagina.info.height, left: 0 });
+      await sharp({ create: { width: 640, height: 904, channels: 3, background: '#ffffff' } })
+        .composite(capas).webp({ quality: 82 }).toFile(path.join(PORTADAS, `${p.slug}.webp`));
+    } else {
+      console.warn(`Aviso: falta ${path.relative(RAIZ, pdf)}; ${p.slug} conserva su ficha anterior.`);
+    }
+    entradas.push({
+      id: p.slug,
+      slug: p.slug,
+      titulo: p.titulo,
+      subtitulo: p.subtitulo,
+      publico: p.publico,
+      edicion: p.edicion,
+      marca: p.marca,
+      coleccion: p.coleccion.slug,
+      area: p.coleccion.area,
+      volumen: null,
+      descripcion: p.descripcion,
+      indice: p.indice,
+      portada: `/img/ebooks/${p.slug}.webp`,
+      propio: true,
+      cifras: p.cifras,
+      paraQuien: p.paraQuien,
+      nota: p.nota ?? null,
+      creditos: p.creditos,
+      formato: p.formato,
+      paginas,
+      imprenta: null,
+      cursoRelacionado: null,
+      consultaEnLinea: null,
+      guiaEnLinea: null,
+      revision: null,
+      aprobacion: { nombre: APROBACION_EBOOKS.nombre, fecha: APROBACION_EBOOKS.fecha },
+      estado: 'aprobado',
+      pendienteDeRevision: null,
+      precio: PRECIOS[p.slug] ?? PRECIO_EBOOK,
+      moneda: 'COP',
+      generadoEl: existsSync(pdf) ? HOY : anterior?.generadoEl ?? HOY,
+      _spec: { coleccion: p.coleccion },
+    });
+  }
+  rmSync(tmp, { recursive: true, force: true });
+  return entradas;
 }
 
 function escribirCatalogo(entradas) {
@@ -551,15 +658,19 @@ function escribirCatalogo(entradas) {
     c.ebooks.push(e.slug);
   }
   const ebooks = entradas.map(({ _spec, ...e }) => e);
+  escribirVentaDelServidor(entradas);
   mkdirSync(path.dirname(CATALOGO), { recursive: true });
   writeFileSync(CATALOGO, `/**
  * Catálogo de ebooks de Edvanta: colecciones y productos por público.
  * ARCHIVO GENERADO por scripts/ebooks/fabricar-ebooks.mjs: no se edita a
  * mano. Qué se publica se decide en contenido/ebooks/plan.mjs.
  *
- * Un ebook se vende solo cuando tiene revisión (estado 'revisado'),
- * precio decidido por Karla y archivo de entrega en api/lib/descargas.js.
- * Los PDF no viven en el repositorio (es público): salen en salida/ebooks/.
+ * Un ebook se vende cuando tiene la aprobación de Karla (estado 'aprobado')
+ * o su revisión completa ('revisado'), y precio. El servidor cobra con
+ * api/lib/ebooks-a-la-venta.js (también generado) y entrega el PDF desde su
+ * almacenamiento privado (api/lib/ebooks.js). Los PDF no viven en el
+ * repositorio (es público): salen en salida/ebooks/ y se suben con
+ * scripts/ebooks/subir-ebooks.mjs.
  */
 export const PUBLICOS_EBOOKS = ${JSON.stringify(Object.fromEntries(Object.entries(PUBLICOS).map(([k, v]) => [k, { nombre: v.nombre, edicion: v.edicion, corto: v.corto, descripcion: v.descripcion }])), null, 2)};
 
@@ -567,12 +678,40 @@ export const COLECCIONES_EBOOKS = ${JSON.stringify(colecciones, null, 2)};
 
 export const EBOOKS = ${JSON.stringify(ebooks, null, 2)};
 
-/** Ebooks que ya se pueden vender: revisados y con precio. */
-export const ebooksALaVenta = () => EBOOKS.filter((e) => e.estado === 'revisado' && e.precio);
+/** Ebooks que ya se pueden vender: aprobados (o revisados) y con precio. */
+export const seVende = (e) => Boolean(e && ['aprobado', 'revisado'].includes(e.estado) && e.precio);
+export const ebooksALaVenta = () => EBOOKS.filter(seVende);
+export const ebookPorSlug = (slug) => EBOOKS.find((e) => e.slug === slug) || null;
+export const coleccionDe = (e) => COLECCIONES_EBOOKS.find((c) => c.slug === e?.coleccion) || null;
 
 export const ebooksDeColeccion = (slug) => EBOOKS.filter((e) => e.coleccion === slug);
 `);
   return colecciones;
+}
+
+/**
+ * Lo que el servidor necesita para cobrar y entregar cada ebook a la venta:
+ * nombre para Mercado Pago, precio y colección. La API no lee src/ (su
+ * imagen solo copia api/), por eso va en un archivo propio.
+ */
+function escribirVentaDelServidor(entradas) {
+  const venta = {};
+  for (const { _spec: spec, ...e } of entradas) {
+    if (!['aprobado', 'revisado'].includes(e.estado) || !e.precio) continue;
+    const col = spec.coleccion.nombre;
+    const nombre = e.volumen && !e.titulo.startsWith(col) ? `${col} · Vol. ${e.volumen.n}: ${e.titulo}` : e.titulo;
+    venta[e.id] = { name: `Ebook: ${nombre}`, price: e.precio, currency_id: e.moneda || 'COP', coleccion: e.coleccion, description: e.descripcion.length > 240 ? `${e.descripcion.slice(0, 240).replace(/\s+\S*$/, '')}…` : e.descripcion };
+  }
+  writeFileSync(path.join(RAIZ, 'api', 'lib', 'ebooks-a-la-venta.js'), `/**
+ * Ebooks a la venta: el precio que cobra el servidor (COP) y el nombre que
+ * ve el comprador en Mercado Pago. ARCHIVO GENERADO por
+ * scripts/ebooks/fabricar-ebooks.mjs desde contenido/ebooks/plan.mjs
+ * (PRECIO_EBOOK, PRECIOS, APROBACION_EBOOKS): no se edita a mano.
+ * El PDF de cada uno se entrega desde el almacenamiento privado de la API
+ * (lib/ebooks.js); sin PDF subido, el ebook no se cobra.
+ */
+export const EBOOKS_A_LA_VENTA = ${JSON.stringify(venta, null, 2)};
+`);
 }
 
 function escribirVitrina(entradas, colecciones) {
@@ -581,7 +720,7 @@ function escribirVitrina(entradas, colecciones) {
     if (!cols.length) return '';
     return `<h2>${esc(PUBLICOS[p].edicion)} <small>${esc(PUBLICOS[p].nombre)}</small></h2>${cols.map((c) => `<h3>${esc(c.nombre)}</h3><div class="fila">${c.ebooks.map((s) => {
       const e = entradas.find((x) => x.slug === s);
-      return `<a class="libro" href="pdf/${esc(e.coleccion)}/${esc(e.slug)}.pdf"><img src="../../public${esc(e.portada)}" alt=""><span>${e.volumen ? `Vol. ${e.volumen.n} · ` : ''}${esc(e.titulo)}</span><small>${e.paginas ?? '?'} páginas · ${e.imagenes} imágenes · ${e.estado}</small></a>`;
+      return `<a class="libro" href="pdf/${esc(e.coleccion)}/${esc(e.slug)}.pdf"><img src="../../public${esc(e.portada)}" alt=""><span>${e.volumen ? `Vol. ${e.volumen.n} · ` : ''}${esc(e.titulo)}</span><small>${e.paginas ?? '?'} páginas · ${e.propio ? 'PDF propio' : `${e.imagenes} imágenes`} · ${e.estado}</small></a>`;
     }).join('')}</div>`).join('')}`;
   }).join('');
   writeFileSync(path.join(SALIDA, 'index.html'), `<!DOCTYPE html><html lang="es"><meta charset="utf-8"><title>Vitrina de ebooks de Edvanta</title><style>body{font:15px/1.5 Inter,system-ui,sans-serif;margin:32px;color:#14233f}h1{color:#031d5c}h2{margin-top:40px;color:#082e86}h2 small{font-weight:500;color:#4a5a73;font-size:14px;margin-left:8px}h3{margin:22px 0 8px}.fila{display:flex;flex-wrap:wrap;gap:16px}.libro{width:170px;text-decoration:none;color:inherit}.libro img{width:170px;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.18)}.libro span{display:block;font-weight:650;font-size:13px;margin-top:6px}.libro small{color:#4a5a73;font-size:11px}</style><h1>Vitrina de ebooks de Edvanta</h1><p>${entradas.length} ebooks en ${colecciones.length} colecciones, generados el ${HOY}.</p>${porPublico}</html>`);
@@ -603,6 +742,20 @@ async function main() {
     for (const s of specs) porCol.set(s.coleccion.slug, [...(porCol.get(s.coleccion.slug) || []), s]);
     for (const [col, ss] of porCol) console.log(`${col} (${({ vademecum: 'Vademécum profesional', casos: 'Casos clínicos', examenes: 'Exámenes de práctica' }[ss[0].tipo] || (ss[0].biblioteca === 'atenfarma' ? 'Biblioteca profesional' : null)) || PUBLICOS[ss[0].publico].edicion}, ${ss.length})\n${ss.map((s) => `  ${s.slug} · ${s.titulo}`).join('\n')}`);
     console.log(`\n${specs.length} ebooks en ${porCol.size} colecciones.`);
+    return;
+  }
+  if (bandera('solo-catalogo')) {
+    const previo = existsSync(CATALOGO) ? JSON.parse(readFileSync(CATALOGO, 'utf8').match(/export const EBOOKS = (\[[\s\S]*?\n\]);/)?.[1] || '[]') : [];
+    mkdirSync(PORTADAS, { recursive: true });
+    const entradas = [];
+    for (const spec of todos) {
+      const anterior = previo.find((p) => p.slug === spec.slug);
+      if (anterior) entradas.push({ ...anterior, _spec: spec });
+      else console.warn(`Aviso: ${spec.slug} aún no se ha fabricado; queda fuera del catálogo.`);
+    }
+    entradas.push(...await entradasPropias(previo));
+    const colecciones = escribirCatalogo(entradas);
+    console.log(`Catálogo: ${entradas.length} ebooks en ${colecciones.length} colecciones → ${path.relative(RAIZ, CATALOGO)}`);
     return;
   }
   if (!specs.length) throw new Error('Ningún ebook coincide con el filtro.');
@@ -688,6 +841,7 @@ async function main() {
       if (anterior) entradas.push({ ...anterior, _spec: spec });
     }
   }
+  entradas.push(...await entradasPropias(previo));
   const colecciones = escribirCatalogo(entradas);
   escribirVitrina(entradas, colecciones);
   console.log(`Catálogo: ${entradas.length} ebooks en ${colecciones.length} colecciones → ${path.relative(RAIZ, CATALOGO)}`);

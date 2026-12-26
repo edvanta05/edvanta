@@ -160,7 +160,7 @@ presencial y no solo para la pantalla:
   fondo quede oscuro). La página legal dice de qué artículo sale y que es un
   recorte con duotono.
 
-### Plantilla juvenil por área (en prueba)
+### Plantilla juvenil por área (la de todos los ebooks)
 
 Una segunda plantilla toma el lenguaje de las piezas de redes de Edvanta:
 titulares en Manrope muy gruesa y apretada, un resaltador detrás de la parte
@@ -183,12 +183,11 @@ suya según su campo `area`:
 | Marketing farmacéutico | violeta y amarillo | rayos |
 | Pacientes (Contigo, Feliz Sin Tiroides, oncología, crónicas) | coral, azul marino y lavanda | papel rasgado con puntos |
 
-Se activa con `EBOOK_PLANTILLA=juvenil` (estilos en
-`scripts/ebooks/juvenil.css`, cubierta en `frenteJuvenil` de
-`lib/cubierta.mjs`). Sin esa variable los libros salen con la plantilla
-clásica. Suma pocas páginas por libro (de 1 a 4), por el aire de las tarjetas.
-Si se adopta para todos, la fábrica completa se corre con la variable y se
-revisan de nuevo las portadas de la tienda (`public/img/ebooks/`).
+Karla la aprobó el 26 de diciembre de 2026 y es la plantilla por defecto
+(estilos en `scripts/ebooks/juvenil.css`, cubierta en `frenteJuvenil` de
+`lib/cubierta.mjs`). Para fabricar con la plantilla clásica:
+`EBOOK_PLANTILLA=clasica npm run ebooks`. Suma pocas páginas por libro (de 1
+a 4), por el aire de las tarjetas.
 
 ### Dos salidas por libro
 
@@ -284,9 +283,20 @@ Un ebook no se imprime si falla algún control:
 `ebooksALaVenta()` y `ebooksDeColeccion(slug)`. El `id` de cada ebook es su
 slug y no debe cambiar.
 
-## Revisión: nada sale a la venta sin la de Karla
+## Revisión y aprobación
 
-La portada y la página legal dicen la verdad sobre la revisión:
+El 26 de diciembre de 2026 Karla aprobó todos los ebooks para la venta
+(`APROBACION_EBOOKS` en `contenido/ebooks/plan.mjs`). Con esa aprobación el
+ebook sale con `estado: 'aprobado'`, sin la franja de edición preliminar, y la
+página legal dice «Aprobación para publicación: Karla Hernández, química
+farmacéutica, 26 de diciembre de 2026». Es una aprobación de publicación de
+los ebooks: no cambia la revisión de las clases ni de los artículos del sitio
+(`REVISION_POR_CURSO`, `REVISION_CLINICA`), que siguen como están. Si un día
+se retira (`alcance: []` o una lista de slugs), cada ebook vuelve a mostrar su
+revisión real, como se explica abajo.
+
+Sin la aprobación, la portada y la página legal dicen la verdad sobre la
+revisión:
 
 - **Ebooks del Aula**: toman la revisión del curso en
   `api/lib/revision-de-clases.js`. Hoy los 14 cursos están en
@@ -321,29 +331,65 @@ La portada y la página legal dicen la verdad sobre la revisión:
 En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
 (`pendienteDeRevision` dice qué falta).
 
-## Cómo activar un ebook para la venta
+## Venta y entrega
 
-1. **Revisión de Karla**.
-   - Curso del Aula: cuando revise el curso, poner su slug y la fecha en
-     `REVISION_POR_CURSO` de `api/lib/revision-de-clases.js`. Esto cambia
-     también la fecha de revisión de las clases en el sitio, porque es el
-     mismo texto.
-   - Guía para pacientes: cuando revise los pies de imagen, poner el slug de
-     la condición y la fecha en `PIES_REVISADOS` de
-     `contenido/ebooks/imagenes-pacientes.mjs`.
-   - Vademécum: cuando revise los pies, poner el slug de cada página con
-     imágenes (grupo o monografía) y la fecha en `PIES_REVISADOS_VADEMECUM`.
-2. **Precio** (lo decide Karla): en `PRECIOS` de `contenido/ebooks/plan.mjs`
-   (`slug → COP`) y en `api/lib/catalog.js`, con el mismo id, que es el precio
-   que cobra el servidor.
-3. **Volver a fabricar**: `npm run ebooks` (o `--ebook <slug>`). Sale sin la
-   franja de edición preliminar.
-4. **Archivo de entrega**: subir el PDF de `salida/ebooks/pdf/` a un
-   almacenamiento con enlace https (por ejemplo, Google Drive) y pegar la
-   dirección en `api/lib/descargas.js` con el mismo id.
-5. **Entrega inmediata**: agregar el id en `src/data/entregaInmediata.js`.
-   `api/tests/compra.test.js` revisa que coincida con `descargas.js`.
-6. `npm run build` y desplegar.
+- **Precio**: 100.000 COP por ebook (`PRECIO_EBOOK`, lo fijó Karla el
+  26-dic-2026). Un precio distinto va en `PRECIOS` (`slug → COP`). La fábrica
+  escribe `api/lib/ebooks-a-la-venta.js` (generado: nombre para Mercado Pago,
+  precio, colección y descripción), que es lo que cobra el servidor:
+  `api/lib/catalog.js` lo consulta para todo id que no esté en su catálogo.
+  Después de cambiar un precio: `npm run ebooks:catalogo`.
+- **Tienda y páginas de venta**: `/ebooks` (`src/pages/ebooks/EbooksTienda.jsx`)
+  y `/ebooks/<slug>` (`EbookVenta.jsx`), con índice, páginas de muestra,
+  colección y preguntas frecuentes. `scripts/prerenderizar-paginas.mjs`
+  escribe su HTML (`dist/ebooks.html`, `dist/ebooks/<slug>.html`) y los suma
+  al sitemap, porque nginx no tiene respaldo de SPA.
+- **Páginas de muestra**: `npm run ebooks:muestras` (o `-- --ebook <slug>`)
+  saca tres páginas de cada PDF a `public/img/ebooks/muestras/` y escribe
+  `src/data/ebooks/muestras.js`. Necesita `pdftotext` y `pdftoppm`.
+- **Cobro**: el carrito manda el ebook a `api/routes/create-preference.js`,
+  que solo lo cobra si su PDF ya está en el almacenamiento (si no, 409 y la
+  página ofrece WhatsApp). `GET /api/ebooks/disponibles` dice cuáles están.
+- **Entrega**: al aprobarse el pago, `api/routes/mp-webhook.js` envía un
+  correo con un enlace firmado por ebook
+  (`/api/ebooks/descargar?t=<pago>.<ebook>.<firma>`). El enlace no vence:
+  cada vez que se abre, el servidor comprueba la firma y que ese pago esté
+  aprobado y traiga ese ebook, y entrega el PDF desde el almacenamiento
+  privado. La firma usa `EBOOKS_SECRET` o, si no está, `JWT_SECRET`; sin
+  ninguno de los dos no se pueden firmar enlaces. Código en `api/lib/ebooks.js`
+  y `api/routes/ebooks.js`.
+- **Subir los PDF**: viven en el almacenamiento del Aula (el volumen
+  `aula-files` o S3 con `AULA_S3_BUCKET`), en `ebooks/<id>.pdf`. Se suben con
+  `ADMIN_TOKEN=… npm run ebooks:subir` (opciones: `--api https://edvanta.co`,
+  `--solo <slug>`, `--prueba`), que compara el sha256 con lo que ya hay
+  (`GET /api/admin/ebooks`) y sube solo lo nuevo o cambiado
+  (`PUT /api/admin/ebooks/<id>`). Los PDF nunca van al repositorio (es
+  público).
+
+### PDF propios (flashcards, fichas)
+
+Los PDF que Karla diseña fuera de la fábrica se venden y entregan igual. Van
+en `EBOOKS_PROPIOS` de `contenido/ebooks/plan.mjs`, con su título,
+colección, descripción, índice, cifras, créditos, formato y páginas de
+muestra. La fábrica no los arma: los suma al catálogo, cuenta sus páginas y
+saca la portada de la tienda de su primera página.
+
+1. Copiar el PDF a `salida/ebooks/pdf/<coleccion>/<slug>.pdf`.
+2. Añadir su ficha en `EBOOKS_PROPIOS` (el slug es el id del producto: no se
+   cambia después).
+3. `npm run ebooks:catalogo` (rehace el catálogo sin volver a imprimir).
+4. `npm run ebooks:muestras -- --ebook <slug>`.
+5. `npm run build`, desplegar y `npm run ebooks:subir -- --solo <slug>`.
+
+Hoy hay dos: *Flashcards de farmacología para profesionales* (64 páginas) y
+*10 medicamentos explicados fácil*, fichas para pacientes (24 páginas), los
+dos en formato de bolsillo de 10,8 × 14 cm.
+
+## Cómo activar un ebook nuevo de la fábrica
+
+Con la aprobación vigente, un ebook nuevo del plan sale aprobado y con
+precio. Basta con fabricarlo (`npm run ebooks -- --ebook <slug>`), sacar sus
+muestras, construir, desplegar y subir su PDF.
 
 ## Agregar contenido
 
@@ -363,7 +409,11 @@ En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
 
 ## Código
 
-- `scripts/ebooks/fabricar-ebooks.mjs`: plan, controles, catálogo y vitrina.
+- `scripts/ebooks/fabricar-ebooks.mjs`: plan, controles, catálogo, vitrina,
+  archivo de venta del servidor y los PDF propios.
+- `scripts/ebooks/muestras.mjs`: páginas de muestra para la página de venta.
+- `scripts/ebooks/subir-ebooks.mjs`: sube los PDF al almacenamiento de
+  producción.
 - `scripts/ebooks/lib/fuente-aula.mjs` y `fuente-condiciones.mjs`: leen el
   contenido.
 - `scripts/ebooks/lib/ediciones.mjs`: un capítulo por edición y los anexos.

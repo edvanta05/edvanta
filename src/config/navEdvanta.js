@@ -42,6 +42,7 @@ export const EXPLORAR = [
       { label: 'Exámenes', to: '/examenes', icon: BookOpenCheck },
       { label: 'Casos clínicos', to: '/casos-clinicos', icon: ClipboardList },
       { label: 'Vademécum', to: '/vademecum', icon: Pill },
+      { label: 'Ebooks', to: '/ebooks', icon: BookOpenCheck },
       { label: 'Guías y kits', to: '/guias', icon: BookMarked },
       { label: 'Artículos', to: '/articulos', icon: Newspaper },
       { label: 'Biblioteca profesional', to: '/recursos', icon: Library },
