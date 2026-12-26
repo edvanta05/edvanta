@@ -12,6 +12,7 @@
  * Daniela y la internista son ficticias.
  */
 import { GBD, OMS_DIABETES, OMS_OBESIDAD, RUBINO, NCD_DIABETES, NCD_OBESIDAD, ARTEAGA, GUTIERREZ, CASTRO, DEC334 } from './fuentes.mjs';
+import { CARGA } from './presentaciones.mjs';
 
 export default {
   titulo: 'Diabetes tipo 2 y obesidad: la carga que ve el médico',
@@ -256,6 +257,7 @@ export default {
     'En Bogotá, el 11,0 % de los adultos tiene diabetes tipo 2 y muchos no lo saben [7].',
     'Una cifra útil dice su fuente, su año y su población, y nunca se usa para presionar [10].',
   ],
+  presentaciones: CARGA,
   referencias: [GBD, OMS_DIABETES, OMS_OBESIDAD, RUBINO, NCD_DIABETES, NCD_OBESIDAD, ARTEAGA, GUTIERREZ, CASTRO, DEC334],
   keywords: ['epidemiología de la diabetes tipo 2', 'prevalencia de diabetes en Colombia', 'obesidad en Colombia', 'obesidad clínica', 'índice de masa corporal', 'diabetes en Bogotá', 'carga mundial de enfermedad', 'cobertura de tratamiento de la diabetes', 'visitador médico'],
 };
