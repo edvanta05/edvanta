@@ -12,18 +12,27 @@ Títulos exactos de la plataforma (migración 277_cursos_de_producto.sql, genera
 
 ## Unidad 1. Entender tu tratamiento
 
-1. Introducción al curso: para qué son tus gotas de interferón — Entender qué lesión trata tu oftalmólogo y qué busca con las gotas.
-2. Cómo se confirma el diagnóstico y cómo se sigue — Saber qué exámenes te hacen y cómo se mide la respuesta.
-3. Cómo actúa el interferón — Entender cómo las gotas de interferón actúan sobre la lesión.
+1. Introducción al curso: para qué son tus gotas de interferón — `por asignar al publicar`
+   Objetivo: Entender qué lesión trata tu oftalmólogo y qué busca con las gotas.
+2. Cómo se confirma el diagnóstico y cómo se sigue — `por asignar al publicar`
+   Objetivo: Saber qué exámenes te hacen y cómo se mide la respuesta.
+3. Cómo actúa el interferón — `por asignar al publicar`
+   Objetivo: Entender cómo las gotas de interferón actúan sobre la lesión.
 
 ## Unidad 2. Usar bien las gotas
 
-4. Aplicar las gotas paso a paso — Aplicar las gotas con las manos limpias, sin tocar el ojo con el gotero.
-5. Nevera y fecha límite de uso — Guardar el frasco entre 2 y 8 °C y no usarlo después de su fecha límite de uso.
-6. Molestias frecuentes y señales de alarma — Reconocer las molestias esperables y los signos que obligan a consultar.
+4. Aplicar las gotas paso a paso — `por asignar al publicar`
+   Objetivo: Aplicar las gotas con las manos limpias, sin tocar el ojo con el gotero.
+5. Nevera y fecha límite de uso — `por asignar al publicar`
+   Objetivo: Guardar el frasco entre 2 y 8 °C y no usarlo después de su fecha límite de uso.
+6. Molestias frecuentes y señales de alarma — `por asignar al publicar`
+   Objetivo: Reconocer las molestias esperables y los signos que obligan a consultar.
 
 ## Unidad 3. Vivir con el tratamiento
 
-7. Proteger los ojos del sol — Proteger los ojos de la radiación ultravioleta durante y después del tratamiento.
-8. Tus controles con el oftalmólogo — Preparar los controles y saber qué contarle al oftalmólogo.
-9. Mi plan personal con las gotas de interferón — Armar tu plan de aplicación, conservación y controles.
+7. Proteger los ojos del sol — `por asignar al publicar`
+   Objetivo: Proteger los ojos de la radiación ultravioleta durante y después del tratamiento.
+8. Tus controles con el oftalmólogo — `por asignar al publicar`
+   Objetivo: Preparar los controles y saber qué contarle al oftalmólogo.
+9. Mi plan personal con las gotas de interferón — `por asignar al publicar`
+   Objetivo: Armar tu plan de aplicación, conservación y controles.

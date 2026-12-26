@@ -143,7 +143,7 @@ BEGIN
     md.push(`\n## ${u.titulo}\n`);
     u.clases.forEach((cl, ci) => {
       k += 1;
-      md.push(`${k}. ${cl.titulo} — ${cl.objetivo}`);
+      md.push(`${k}. ${cl.titulo} — \`por asignar al publicar\``, `   Objetivo: ${cl.objetivo}`);
       sql.push(`
   INSERT INTO aula_lessons (course_id, module_id, title, subtitle, sort_order, completion_rule, duration_minutes, is_required)
   VALUES (v_curso, v_unidad, ${txt(cl.titulo)}, 'Unidad ${ui + 1} · Clase ${ui + 1}.${ci + 1}', ${ci}, 'manual', ${c.minutosClase}, TRUE)

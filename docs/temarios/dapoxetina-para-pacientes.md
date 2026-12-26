@@ -12,18 +12,27 @@ Títulos exactos de la plataforma (migración 277_cursos_de_producto.sql, genera
 
 ## Unidad 1. Entender lo que pasa
 
-1. Introducción al curso: hablar de la eyaculación precoz sin vergüenza — Entender que la eyaculación precoz es frecuente, se trata y se puede hablar con el médico.
-2. Qué es la eyaculación precoz y por qué ocurre — Explicar con palabras sencillas qué es y qué se sabe de sus causas.
-3. Cómo actúa la dapoxetina — Entender cómo la dapoxetina ayuda a retrasar la eyaculación.
+1. Introducción al curso: hablar de la eyaculación precoz sin vergüenza — `por asignar al publicar`
+   Objetivo: Entender que la eyaculación precoz es frecuente, se trata y se puede hablar con el médico.
+2. Qué es la eyaculación precoz y por qué ocurre — `por asignar al publicar`
+   Objetivo: Explicar con palabras sencillas qué es y qué se sabe de sus causas.
+3. Cómo actúa la dapoxetina — `por asignar al publicar`
+   Objetivo: Entender cómo la dapoxetina ayuda a retrasar la eyaculación.
 
 ## Unidad 2. Usar bien el medicamento
 
-4. Cómo y cuándo tomar la tableta — Tomar la dosis indicada entre una y tres horas antes, sin pasar de una al día.
-5. Mareo y desmayo: cómo prevenirlos — Reconocer los síntomas de aviso y qué hacer para no caerse.
-6. Alcohol, otros medicamentos y lo que no se mezcla — Saber qué sustancias y medicamentos no se deben combinar con la dapoxetina.
+4. Cómo y cuándo tomar la tableta — `por asignar al publicar`
+   Objetivo: Tomar la dosis indicada entre una y tres horas antes, sin pasar de una al día.
+5. Mareo y desmayo: cómo prevenirlos — `por asignar al publicar`
+   Objetivo: Reconocer los síntomas de aviso y qué hacer para no caerse.
+6. Alcohol, otros medicamentos y lo que no se mezcla — `por asignar al publicar`
+   Objetivo: Saber qué sustancias y medicamentos no se deben combinar con la dapoxetina.
 
 ## Unidad 3. Vivir con el tratamiento
 
-7. La pareja y otras estrategias que ayudan — Conocer las estrategias que acompañan al medicamento, incluida la conversación en pareja.
-8. La consulta de control: qué contarle al médico — Preparar la consulta de control con lo que notaste en las primeras semanas.
-9. Mi plan personal con la dapoxetina — Armar tu plan de uso seguro y de seguimiento.
+7. La pareja y otras estrategias que ayudan — `por asignar al publicar`
+   Objetivo: Conocer las estrategias que acompañan al medicamento, incluida la conversación en pareja.
+8. La consulta de control: qué contarle al médico — `por asignar al publicar`
+   Objetivo: Preparar la consulta de control con lo que notaste en las primeras semanas.
+9. Mi plan personal con la dapoxetina — `por asignar al publicar`
+   Objetivo: Armar tu plan de uso seguro y de seguimiento.

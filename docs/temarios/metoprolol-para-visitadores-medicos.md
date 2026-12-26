@@ -12,24 +12,36 @@ Títulos exactos de la plataforma (migración 277_cursos_de_producto.sql, genera
 
 ## Unidad 1. Las enfermedades cardiovasculares que trata
 
-1. Introducción al curso: el metoprolol y la carga cardiovascular — Explicar en qué enfermedades se usa el metoprolol y por qué la enfermedad cardiovascular es la primera causa de muerte.
-2. Hipertensión, cardiopatía isquémica y arritmias: lo esencial — Describir lo que el visitador necesita saber de cada una de estas enfermedades.
-3. Falla cardiaca con fracción de eyección reducida — Explicar la fisiopatología de la falla cardiaca y el lugar de los betabloqueadores en su tratamiento.
+1. Introducción al curso: el metoprolol y la carga cardiovascular — `por asignar al publicar`
+   Objetivo: Explicar en qué enfermedades se usa el metoprolol y por qué la enfermedad cardiovascular es la primera causa de muerte.
+2. Hipertensión, cardiopatía isquémica y arritmias: lo esencial — `por asignar al publicar`
+   Objetivo: Describir lo que el visitador necesita saber de cada una de estas enfermedades.
+3. Falla cardiaca con fracción de eyección reducida — `por asignar al publicar`
+   Objetivo: Explicar la fisiopatología de la falla cardiaca y el lugar de los betabloqueadores en su tratamiento.
 
 ## Unidad 2. La molécula
 
-4. Farmacología de los betabloqueadores y selectividad beta-1 — Explicar cómo actúa un betabloqueador y qué significa que sea selectivo beta-1.
-5. Succinato de liberación prolongada frente a tartrato — Explicar por qué la liberación prolongada permite una toma al día y en qué se diferencia del tartrato.
-6. Posología y titulación por indicación — Explicar la dosis por indicación y la titulación paso a paso en falla cardiaca.
+4. Farmacología de los betabloqueadores y selectividad beta-1 — `por asignar al publicar`
+   Objetivo: Explicar cómo actúa un betabloqueador y qué significa que sea selectivo beta-1.
+5. Succinato de liberación prolongada frente a tartrato — `por asignar al publicar`
+   Objetivo: Explicar por qué la liberación prolongada permite una toma al día y en qué se diferencia del tartrato.
+6. Posología y titulación por indicación — `por asignar al publicar`
+   Objetivo: Explicar la dosis por indicación y la titulación paso a paso en falla cardiaca.
 
 ## Unidad 3. Evidencia y seguridad
 
-7. La evidencia en falla cardiaca — Interpretar la evidencia de mortalidad del metoprolol succinato en falla cardiaca.
-8. La evidencia en hipertensión, cardiopatía isquémica, arritmias y migraña — Distinguir el peso de la evidencia en cada una de las demás indicaciones.
-9. Seguridad, contraindicaciones e interacciones — Reconocer contraindicaciones, interacciones y el riesgo de suspender el medicamento de golpe.
+7. La evidencia en falla cardiaca — `por asignar al publicar`
+   Objetivo: Interpretar la evidencia de mortalidad del metoprolol succinato en falla cardiaca.
+8. La evidencia en hipertensión, cardiopatía isquémica, arritmias y migraña — `por asignar al publicar`
+   Objetivo: Distinguir el peso de la evidencia en cada una de las demás indicaciones.
+9. Seguridad, contraindicaciones e interacciones — `por asignar al publicar`
+   Objetivo: Reconocer contraindicaciones, interacciones y el riesgo de suspender el medicamento de golpe.
 
 ## Unidad 4. Comunicación responsable con el profesional de la salud
 
-10. Medicamentos genéricos y equivalencia terapéutica — Explicar qué garantiza la bioequivalencia y cómo hablar de ella sin confundir.
-11. Preguntas frecuentes del médico y límites de la indicación — Responder las preguntas frecuentes de un médico sin salir de la indicación aprobada.
-12. Proyecto final: plan de visita para el metoprolol — Preparar una visita completa con mensajes sostenidos en evidencia y su revisión regulatoria.
+10. Medicamentos genéricos y equivalencia terapéutica — `por asignar al publicar`
+   Objetivo: Explicar qué garantiza la bioequivalencia y cómo hablar de ella sin confundir.
+11. Preguntas frecuentes del médico y límites de la indicación — `por asignar al publicar`
+   Objetivo: Responder las preguntas frecuentes de un médico sin salir de la indicación aprobada.
+12. Proyecto final: plan de visita para el metoprolol — `por asignar al publicar`
+   Objetivo: Preparar una visita completa con mensajes sostenidos en evidencia y su revisión regulatoria.

@@ -268,13 +268,18 @@ describe('las categorías con las que se agrupan', () => {
     // Una por escuela con cursos propios: si aparece otra, alguien creó
     // una categoría nueva sin decidir dónde encaja.
     const areas = rows.map((r) => r.area).filter(Boolean).sort();
-    expect(areas).toEqual(['Asuntos Regulatorios', 'Calidad', 'Farmacología', 'Habilidades Blandas', 'Marketing Farmacéutico']);
+    // Las dos últimas son de los cursos por producto (277): siguen en
+    // borrador y no tienen escuela. Al publicarlos van a la página para
+    // instituciones y a «Mi tratamiento» (docs/cursos-de-producto/DISENO.md).
+    expect(areas).toEqual(['Asuntos Regulatorios', 'Calidad', 'Farmacología', 'Habilidades Blandas', 'Marketing Farmacéutico', 'Mi Tratamiento', 'Visita Médica por Producto']);
 
     expect(porArea['Calidad']).toBe(15);               // 10 sembrados + 4 anteriores + manipulación de alimentos (161)
     expect(porArea['Asuntos Regulatorios']).toBe(21);  // 10 + 10 + el que ya existía
     expect(porArea['Farmacología']).toBe(16);          // 12 de farmacología + 4 de farmacoterapia
     expect(porArea['Habilidades Blandas']).toBe(10);   // la escuela de la migración 075
     expect(porArea['Marketing Farmacéutico']).toBe(5); // los primeros cinco de la escuela (250)
+    expect(porArea['Visita Médica por Producto']).toBe(9); // un curso por producto para visitadores (277)
+    expect(porArea['Mi Tratamiento']).toBe(9);             // su curso hermano para pacientes (277)
     // Autocuidado de la tiroides se queda fuera a propósito: es para
     // pacientes, no formación profesional.
     expect(porArea['(sin área)']).toBe(1);
@@ -411,13 +416,21 @@ describe('publicación aprobada al arrancar', () => {
     // alimentos). Todos deben pasar la validación del botón «Publicar».
     // La Escuela de Marketing (250) llega después de 183: su publicación
     // la aprueba 271, y sus textos siguen sin revisión editorial.
+    // Los cursos por producto (277) no tienen aprobación: se quedan en
+    // borrador hasta que Karla los revise.
+    const POR_PRODUCTO = `COALESCE(area, '') IN ('Visita Médica por Producto', 'Mi Tratamiento')`;
     const [{ total }] = (await pglite.query(
       `SELECT count(*)::int AS total FROM aula_courses
-        WHERE kind = 'edvanta' AND deleted_at IS NULL`,
+        WHERE kind = 'edvanta' AND deleted_at IS NULL AND NOT ${POR_PRODUCTO}`,
     )).rows;
     expect(total).toBeGreaterThanOrEqual(20);
     const hechos = await publicarAprobados(db);
     expect(hechos).toHaveLength(total);
+    const { rows: porProducto } = await pglite.query(
+      `SELECT status FROM aula_courses WHERE kind = 'edvanta' AND deleted_at IS NULL AND ${POR_PRODUCTO}`,
+    );
+    expect(porProducto).toHaveLength(18);
+    expect(porProducto.every((r) => r.status === 'borrador')).toBe(true);
     const { rows: conError } = await pglite.query(
       'SELECT course_id, error FROM aula_publicaciones_aprobadas WHERE error IS NOT NULL',
     );

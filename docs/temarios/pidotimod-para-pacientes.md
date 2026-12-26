@@ -12,18 +12,27 @@ Títulos exactos de la plataforma (migración 277_cursos_de_producto.sql, genera
 
 ## Unidad 1. Entender las infecciones que se repiten
 
-1. Introducción al curso: cuando las infecciones se repiten — Entender por qué el médico formuló pidotimod y qué se espera de él.
-2. Cómo se defiende el cuerpo de las infecciones — Explicar con palabras sencillas cómo funcionan las defensas.
-3. Cómo actúa el pidotimod — Entender cómo el pidotimod ayuda a las defensas y por qué no es un antibiótico.
+1. Introducción al curso: cuando las infecciones se repiten — `por asignar al publicar`
+   Objetivo: Entender por qué el médico formuló pidotimod y qué se espera de él.
+2. Cómo se defiende el cuerpo de las infecciones — `por asignar al publicar`
+   Objetivo: Explicar con palabras sencillas cómo funcionan las defensas.
+3. Cómo actúa el pidotimod — `por asignar al publicar`
+   Objetivo: Entender cómo el pidotimod ayuda a las defensas y por qué no es un antibiótico.
 
 ## Unidad 2. Darlo bien
 
-4. El frasco de cada día: dosis y horario lejos de las comidas — Dar la dosis indicada dos horas antes o dos horas después de comer.
-5. Completar el ciclo de tratamiento — Seguir la fase aguda y la profilaxis hasta el final, sin suspender antes.
-6. Efectos que puedes notar y cuándo consultar — Reconocer los efectos poco frecuentes y cuándo hablar con el médico.
+4. El frasco de cada día: dosis y horario lejos de las comidas — `por asignar al publicar`
+   Objetivo: Dar la dosis indicada dos horas antes o dos horas después de comer.
+5. Completar el ciclo de tratamiento — `por asignar al publicar`
+   Objetivo: Seguir la fase aguda y la profilaxis hasta el final, sin suspender antes.
+6. Efectos que puedes notar y cuándo consultar — `por asignar al publicar`
+   Objetivo: Reconocer los efectos poco frecuentes y cuándo hablar con el médico.
 
 ## Unidad 3. Prevenir y estar atentos
 
-7. Vacunas, lavado de manos y otras medidas que previenen — Aplicar las medidas que previenen las infecciones respiratorias en casa y en el colegio.
-8. Señales de alarma de una infección respiratoria — Reconocer los signos que obligan a consultar por urgencias.
-9. Mi plan personal con el pidotimod — Armar tu plan de tratamiento y de prevención.
+7. Vacunas, lavado de manos y otras medidas que previenen — `por asignar al publicar`
+   Objetivo: Aplicar las medidas que previenen las infecciones respiratorias en casa y en el colegio.
+8. Señales de alarma de una infección respiratoria — `por asignar al publicar`
+   Objetivo: Reconocer los signos que obligan a consultar por urgencias.
+9. Mi plan personal con el pidotimod — `por asignar al publicar`
+   Objetivo: Armar tu plan de tratamiento y de prevención.
