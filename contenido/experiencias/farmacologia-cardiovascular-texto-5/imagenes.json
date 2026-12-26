@@ -35,6 +35,42 @@
     "pmcid": "PMC13746131",
     "recorte": null
   },
+  "/img/clases/arterias-del-corazon-con-placa.webp": {
+    "alto": 382,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000101364-i06.jpg",
+    "credito": {
+      "fuente": "Davies A. Cureus. 2026;18(1):e101364, figura 6",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.101364"
+    },
+    "pmcid": "PMC12893235",
+    "recorte": null
+  },
+  "/img/clases/cadera-fracturada-tras-una-caida.webp": {
+    "alto": 562,
+    "ancho": 600,
+    "archivo": "1752-1947-7-65-1.jpg",
+    "credito": {
+      "fuente": "Huang Y, Kim S, Dharia A, et al. J Med Case Rep. 2013;7:65, figura 1",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.1186/1752-1947-7-65"
+    },
+    "pmcid": "PMC3601021",
+    "recorte": null
+  },
+  "/img/clases/colageno-en-el-corazon-en-tres-grados.webp": {
+    "alto": 333,
+    "ancho": 778,
+    "archivo": "12968_2018_445_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Cui Y, Cao Y, Song J, et al. J Cardiovasc Magn Reson. 2018;20:25, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12968-018-0445-z"
+    },
+    "pmcid": "PMC5911945",
+    "recorte": null
+  },
   "/img/clases/coronaria-antes-y-despues-del-stent.webp": {
     "alto": 375,
     "ancho": 750,
@@ -71,6 +107,18 @@
     "pmcid": "PMC5209950",
     "recorte": "0,0,473,347"
   },
+  "/img/clases/manos-con-ampollas-por-espironolactona.webp": {
+    "alto": 831,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000040690-i02.jpg",
+    "credito": {
+      "fuente": "Philip V, Ogunleye OO, Chukwu N, et al. Cureus. 2023;15(6):e40690, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.40690"
+    },
+    "pmcid": "PMC10358603",
+    "recorte": "0,0,750,831"
+  },
   "/img/clases/placas-coronarias-vistas-con-luz.webp": {
     "alto": 998,
     "ancho": 673,
@@ -82,6 +130,18 @@
     },
     "pmcid": "PMC5147949",
     "recorte": "0,0,673,998"
+  },
+  "/img/clases/placas-sin-el-principio-activo-declarado.webp": {
+    "alto": 240,
+    "ancho": 750,
+    "archivo": "JPPP_A_2432471_F0001_OC.jpg",
+    "credito": {
+      "fuente": "Lächele M, Gabel J, Sunny-Abarikwu N, et al. J Pharm Policy Pract. 2024;17(1):2432471, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1080/20523211.2024.2432471"
+    },
+    "pmcid": "PMC11632929",
+    "recorte": "0,272,750,512"
   },
   "/img/clases/pulso-lento-con-carvedilol-y-verapamilo.webp": {
     "alto": 398,
@@ -106,6 +166,30 @@
     },
     "pmcid": "PMC6806583",
     "recorte": "0,814,709,1160"
+  },
+  "/img/clases/rinon-con-nefroesclerosis.webp": {
+    "alto": 243,
+    "ancho": 368,
+    "archivo": "41440_2024_1916_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Kohagura K, Zamami R, Oshiro N, et al. Hypertens Res. 2024;47(12):3383–96, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41440-024-01916-z"
+    },
+    "pmcid": "PMC11618077",
+    "recorte": "0,22,368,265"
+  },
+  "/img/clases/rinones-con-calcio-por-furosemida-oculta.webp": {
+    "alto": 256,
+    "ancho": 692,
+    "archivo": "cjim-15-184-g001.jpg",
+    "credito": {
+      "fuente": "Sablón-González N, Morán-Calcedo L, Alonso-Ortiz MB, et al. Caspian J Intern Med. 2024;15(1):184–7, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.22088/cjim.15.1.22"
+    },
+    "pmcid": "PMC10921103",
+    "recorte": "0,0,692,256"
   },
   "/img/clases/xantoma-en-el-tendon-de-aquiles.webp": {
     "alto": 459,

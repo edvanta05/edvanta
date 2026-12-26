@@ -224,7 +224,7 @@ Interacciones de amiodarona: bajar la digoxina a la mitad sale de una revisión 
 
 ## Farmacología Cardiovascular, unidad 5 (26-dic-2026, sin publicar)
 
-Dislipidemias y seguridad farmacológica: 4 de 7 clases escritas con la plantilla final. Faltan «Fármacos cardiovasculares en ERC, embarazo, adulto mayor y perioperatorio», «Farmacovigilancia de medicamentos cardiovasculares en Colombia» y el caso integrador. La migración (281) se genera cuando se apruebe publicar.
+Dislipidemias y seguridad farmacológica: **unidad completa, 7 de 7 clases**. Con la unidad 4, el curso tiene 13 de 33 clases con la plantilla final. La migración (281) se genera cuando se apruebe publicar.
 
 | Curso | Clase | Control automático | Lectura clínica de Karla | Audio |
 |---|---|---|---|---|
@@ -232,12 +232,18 @@ Dislipidemias y seguridad farmacológica: 4 de 7 clases escritas con la plantill
 | Farmacología Cardiovascular, unidad 5 | Estatinas: mecanismo, intensidad y uso clínico | Pasa | Pendiente | Pendiente |
 | Farmacología Cardiovascular, unidad 5 | Terapias no estatínicas: ezetimiba, ácido bempedoico, iPCSK9 e inclisirán | Pasa | Pendiente | Pendiente |
 | Farmacología Cardiovascular, unidad 5 | Miopatía por estatinas e interacciones | Pasa | Pendiente | Pendiente |
+| Farmacología Cardiovascular, unidad 5 | Fármacos cardiovasculares en ERC, embarazo, adulto mayor y perioperatorio | Pasa | Pendiente | Pendiente |
+| Farmacología Cardiovascular, unidad 5 | Farmacovigilancia de medicamentos cardiovasculares en Colombia | Pasa | Pendiente | Pendiente |
+| Farmacología Cardiovascular, unidad 5 | Caso integrador: paciente post-SCA con HTA, dislipidemia e IC | Pasa | Pendiente | Pendiente |
 
 Puntos para la lectura clínica:
 
 - **Metas de colesterol LDL.** No se abrieron las guías ESC/EAS 2019 ni su actualización de 2025. Las cifras (menos de 55 en riesgo muy alto, menos de 40 en riesgo extremo) salen de una comparación de guías publicada en Global Heart en 2026. Falta contrastarlas con la guía colombiana vigente.
 - **Eficacia de las terapias nuevas.** Las cifras de ácido bempedoico (CLEAR Outcomes) e inclisirán vienen de las fichas técnicas europeas, no de los ensayos originales. De evolocumab no se da cifra de reducción.
 - **Miopatía.** La frecuencia de intolerancia varía entre fuentes: 9 % en el meta-análisis de Bytyçi y del 10 al 25 % en la revisión de mecanismos. La clase explica de dónde viene la diferencia.
+- **Poblaciones especiales.** Lo renal sigue el resumen de KDIGO 2024 para farmacéuticos, no el documento original. Lo del embarazo viene de una revisión de 2023 y de una revisión de farmacocinética de 2022, que advierte que los estudios de metildopa, labetalol y nifedipino en el embarazo son pocos y heterogéneos. Lo perioperatorio es conducta general de servicio farmacéutico, sin guía citada, salvo la advertencia de retirada brusca que sí está en la ficha del sotalol.
+- **Farmacovigilancia.** Todo el marco colombiano sale de la página oficial del Invima leída el 26-dic-2026 (canales VigiFlow, eForms y eReporting Industria; Resolución 1403 de 2007; Resolución 2024015321 de 2024). No se abrieron los PDF de las resoluciones. Conviene confirmar los enlaces antes de publicar: el Invima los ha cambiado varias veces.
+- **Caso integrador.** El paciente es inventado y reúne situaciones de las clases anteriores. Los cuatro pilares de la insuficiencia cardíaca se mencionan como marco, sin cifras de ensayos.
 - Tres imágenes son de hipercolesterolemia familiar grave (xantomas, arco corneal) y una es de daño muscular real; los pies aclaran que no corresponden a los personajes de las clases.
 
 ## Artículos y fichas de medicamentos (26-dic-2026, sin publicar)
