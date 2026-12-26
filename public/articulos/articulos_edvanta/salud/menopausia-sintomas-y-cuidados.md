@@ -2,6 +2,10 @@
 
 La menopausia es el cese permanente de la menstruación por pérdida de la función ovárica. Se diagnostica después de 12 meses sin periodo, sin otra causa. La transición hacia ella, la perimenopausia, puede durar años y es cuando aparecen la mayoría de los síntomas.
 
+![Gráfico de líneas con los años antes y después de la menopausia. Dos líneas descienden de forma marcada y dos ascienden.](/img/clases/hormonas-antes-y-despues-de-la-menopausia.webp)
+
+*Cómo cambian las hormonas alrededor de la menopausia: el estradiol cae y suben las hormonas del cerebro que estimulan el ovario. Son estimaciones de los autores a partir de otros estudios. Imagen: [Xia W, Khalil RA. Int J Mol Sci. 2025;26(11):5078, figura 2](https://doi.org/10.3390/ijms26115078). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Se recortó el panel A de la figura y se convirtió a formato web.*
+
 No es una enfermedad. Es una etapa fisiológica, pero sus síntomas y sus efectos sobre el hueso, el corazón y el bienestar merecen atención.
 
 ## Síntomas frecuentes

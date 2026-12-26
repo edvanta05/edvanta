@@ -19,6 +19,10 @@ En FEVI reducida: betabloqueador, IECA/ARNI/ARA-II, ARM e iSGLT2. En FEVI preser
 ## 6. Titular rápido y no retirar
 Las reseñas destacan aumentos de dosis cada 1-2 semanas cuando sea posible, optimización antes y después de la hospitalización y la indicación de continuar el tratamiento aunque el paciente quede asintomático o su FEVI mejore mucho. Para el QF esto se traduce en protocolos de titulación con lista de chequeo, laboratorios programados y comunicación ágil con el médico.
 
+![Tres ecocardiogramas de la misma persona, de izquierda a derecha: el ventrículo izquierdo se ve cada vez más pequeño.](/img/clases/corazon-antes-y-despues-de-recuperar-fevi.webp)
+
+*El mismo corazón en tres momentos: fracción de eyección de 14 % al inicio, 26 % dos días después de corregir una arritmia y 50 % a los seis meses, con tratamiento completo. Es un solo caso, con una causa corregible. Imagen: [Chen S, Saguner AM, Duru F, et al. Eur Heart J Case Rep. 2026;10(3):ytag089, figura 4](https://doi.org/10.1093/ehjcr/ytag089). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: se quitó el encabezado de la figura.*
+
 ## 7. Novedades farmacológicas
 - Semaglutida o tirzepatida: recomendación IIa en IC sintomática con FEVI preservada y obesidad, con o sin diabetes, para mejorar peso, capacidad de ejercicio y calidad de vida (las reseñas citan FEVI ≥45 % e IMC ≥30 kg/m²).
 - Digoxina o digitoxina: suben a IIa en pacientes seleccionados con FEVI reducida sintomática pese a terapia fundamental óptima, tras el ensayo DIGIT-HF.

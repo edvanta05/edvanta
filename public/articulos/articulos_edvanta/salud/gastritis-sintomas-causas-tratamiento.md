@@ -24,6 +24,10 @@ Algunas gastritis no dan síntomas y se descubren en una endoscopia.
 - **Estrés físico intenso**, como cirugías o enfermedades graves.
 - **Causas autoinmunes**, menos frecuentes.
 
+![Dos imágenes en blanco y negro, marcadas A y B, con cientos de bacterias alargadas y curvas que cubren toda la superficie.](/img/clases/helicobacter-en-microscopio-electronico.webp)
+
+*Dos cepas de Helicobacter pylori vistas con un microscopio electrónico. Son bastones cortos y algo curvos, cultivados en un laboratorio. Imagen: [Parra-Sepúlveda C, Sánchez-Alonzo K, Becerra J, et al. Int J Mol Sci. 2026;27(14):6295, figura 4](https://doi.org/10.3390/ijms27146295). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: paneles A y B.*
+
 ## Cómo se diagnostica
 
 Según la edad y los síntomas, el médico puede pedir una prueba para *H. pylori* (en aliento, heces o en la endoscopia) o una endoscopia digestiva alta, sobre todo si hay señales de alarma o síntomas nuevos después de los 50 a 55 años.
@@ -43,6 +47,10 @@ Según la edad y los síntomas, el médico puede pedir una prueba para *H. pylor
 - Pérdida de peso sin explicación.
 - Dificultad o dolor para tragar.
 - Anemia o cansancio progresivo.
+
+![Endoscopia del estómago: una herida ovalada con el fondo blanco amarillento, rodeada de mucosa roja e hinchada.](/img/clases/ulcera-de-estomago-con-base-amarilla.webp)
+
+*Úlcera de casi un centímetro en el estómago de un hombre de 61 años que llegó a urgencias con vómito con sangre y heces negras. Esas dos señales no dan espera. Imagen: [Wu D, Wei H, Sun DY, et al. Medicine (Baltimore). 2026;105(40):e50817, figura 1](https://doi.org/10.1097/MD.0000000000050817). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
 
 ## Únete a la comunidad
 

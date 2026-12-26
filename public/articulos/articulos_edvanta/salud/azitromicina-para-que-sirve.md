@@ -56,6 +56,10 @@ Las más frecuentes son diarrea, cefalea, vómitos, dolor abdominal y náuseas. 
 
 Contraindicada en hipersensibilidad a la azitromicina, la eritromicina u otros macrólidos o cetólidos.
 
+![Electrocardiograma de la misma persona, en papel rosado, con doce derivaciones y tres tiras largas de ritmo.](/img/clases/electrocardiograma-despues-de-azitromicina.webp)
+
+*Electrocardiograma de una mujer colombiana de 71 años después de una dosis de azitromicina por la vena. Tuvo una arritmia grave y se recuperó. También tenía enfermedad del corazón y de la tiroides, así que el antibiótico no lo explica todo. Imagen: [Foster A, Cancarevic I, Haseeb ul Rasool M, et al. Cureus. 2023;15(4):e37653, figura 3](https://doi.org/10.7759/cureus.37653). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es). Recorte: se retiró la franja superior con datos de identificación.*
+
 ## Embarazo, lactancia y niños
 
 - Embarazo: no hay estudios bien controlados, pero en estudios observacionales con más de 7.000 embarazos expuestos la mayoría no sugiere más malformaciones importantes.

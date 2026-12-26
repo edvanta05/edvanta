@@ -39,6 +39,10 @@ Ir cada dos días puede ser normal si las heces son blandas y no hay esfuerzo. L
 - **Suavizantes (docusato):** poco eficaces como monoterapia.
 - **Enemas:** solo con indicación; no para uso habitual.
 
+![Tejido del colon visto al microscopio: entre las glándulas hay muchas células con gránulos de color café.](/img/clases/melanosis-del-colon-por-laxantes.webp)
+
+*El colon de un hombre de 31 años que usó laxantes durante más de cinco años. Lo café es un pigmento llamado melanosis. Es benigno, aunque asuste en el informe de la colonoscopia. Imagen: [Ezike KN, Okwudire-Ejeh IA, Salu IK, et al. Cureus. 2023;15(1):e34393, figura 2](https://doi.org/10.7759/cureus.34393). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 En [lactulosa: farmacología](/vademecum/lactulosa) y [bisacodilo: farmacología](/vademecum/bisacodilo) están los detalles para profesionales. Si el estreñimiento es por opioides, el tratamiento es distinto y se planifica con el equipo.
 
 ## Estreñimiento y tiroides

@@ -45,6 +45,10 @@ La dosis y la duración dependen de la infección y las define el médico. Como 
 
 Los más frecuentes son náuseas y diarrea.
 
+![Tejido de hígado al microscopio con flechas rosadas en depósitos de bilis y una flecha amarilla en una gota de grasa.](/img/clases/colestasis-tras-ciprofloxacina.webp)
+
+*Biopsia del hígado de una mujer de 32 años que tomó ciprofloxacino diez días. Las flechas rosadas señalan bilis detenida. A las seis semanas sus exámenes eran normales. Es un solo caso y no dice con qué frecuencia ocurre. Imagen: [Ahmad W, Waqar M, Hadi MH, et al. Cureus. 2021;13(2):e13340, figura 1](https://doi.org/10.7759/cureus.13340). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es).*
+
 Las más notificadas son náuseas y diarrea. Las graves se describen en las advertencias.
 
 ## Interacciones

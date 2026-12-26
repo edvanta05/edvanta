@@ -8,13 +8,17 @@ El omeprazol es una pastilla que reduce el ácido del estómago. Sirve para cica
 
 ## ¿Qué es el omeprazol?
 
-El omeprazol pertenece al grupo de los inhibidores de la bomba de protones (IBP), los medicamentos más potentes para bajar el ácido del estómago. En el estómago hay unas células, las parietales, que fabrican el ácido con una pieza llamada bomba de protones. El omeprazol apaga esa bomba, y por eso el ácido baja durante todo el día con una sola toma.
+El omeprazol pertenece al grupo de los inhibidores de la bomba de protones (IBP), los medicamentos más potentes para bajar el ácido del estómago. En el estómago hay unas células, las parietales, que fabrican el ácido con una pieza llamada bomba de protones. El omeprazol apaga esa bomba, y por eso el ácido baja durante todo el día con una sola toma [1].
+
+![Dos microscopías de mucosa del estómago humano: a la izquierda las células parietales se ven azules y a la derecha verdes, con puntos café o rojos de la bacteria en su interior.](/img/clases/bomba-de-protones-tenida-en-celulas-parietales.webp)
+
+*Células parietales humanas, las que fabrican el ácido del estómago. El color azul, y el verde en la otra foto, marcan la bomba de protones. Los puntos café y rojos son Helicobacter pylori. Imagen: [Ogawa T, Wada Y, Takemura K, et al. Helicobacter. 2019;24(4):e12598, figura 3](https://doi.org/10.1111/hel.12598). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: se muestra solo la fila superior, paneles A y B.*
 
 Es un medicamento conocido desde hace décadas, con buena seguridad en tratamientos cortos. El problema más frecuente en la farmacia no es que falle, sino que muchas personas lo siguen tomando por años sin que nadie revise si todavía hace falta.
 
 ## ¿Para qué sirve la pastilla de omeprazol?
 
-La ficha técnica autoriza el omeprazol para estas situaciones en adultos:
+La ficha técnica autoriza el omeprazol para estas situaciones en adultos [1]:
 
 - **Úlcera de duodeno y úlcera de estómago:** para cicatrizarlas y para evitar que vuelvan.
 - **Infección por *Helicobacter pylori*:** junto con dos antibióticos, durante una semana. Erradicar la bacteria evita que la úlcera regrese.
@@ -23,7 +27,7 @@ La ficha técnica autoriza el omeprazol para estas situaciones en adultos:
 - **Reflujo con síntomas (ERGE):** agruras, ardor que sube al pecho y regurgitación ácida.
 - **Síndrome de Zollinger-Ellison:** una enfermedad rara en la que el estómago produce ácido en exceso.
 
-En niños mayores de 1 año que pesan 10 kg o más, la ficha técnica también lo autoriza para la esofagitis y los síntomas del reflujo, con dosis por peso que define el pediatra.
+En niños mayores de 1 año que pesan 10 kg o más, la ficha técnica también lo autoriza para la esofagitis y los síntomas del reflujo, con dosis por peso que define el pediatra [1].
 
 ### ¿Para qué sirve el omeprazol de 20 mg?
 
@@ -35,9 +39,9 @@ Depende de lo que haya detrás de la palabra «gastritis». Si la molestia viene
 
 ## Cómo tomar el omeprazol
 
-- **Una vez al día.** La ficha técnica recomienda tomarlo por la mañana. MedlinePlus indica tomarlo antes de una comida y, en el de venta libre, al menos 1 hora antes de comer.
+- **Una vez al día.** La ficha técnica recomienda tomarlo por la mañana [1]. MedlinePlus indica tomarlo antes de una comida y, en el de venta libre, al menos 1 hora antes de comer [2].
 - **Entero, con medio vaso de agua.** La cápsula no se mastica ni se tritura: sus gránulos tienen una cubierta que los protege del ácido del estómago.
-- **Si no puedes tragar la cápsula:** la ficha técnica permite abrirla y mezclar los gránulos con agua sin gas, un jugo de fruta o compota de manzana. La mezcla se toma de inmediato o dentro de los 30 minutos siguientes, sin masticar los gránulos.
+- **Si no puedes tragar la cápsula:** la ficha técnica permite abrirla y mezclar los gránulos con agua sin gas, un jugo de fruta o compota de manzana. La mezcla se toma de inmediato o dentro de los 30 minutos siguientes, sin masticar los gránulos [1].
 - **Si olvidas una dosis:** tómala apenas lo recuerdes. Si ya casi es hora de la siguiente, sáltala y sigue con tu horario. No tomes doble dosis.
 
 ### ¿Se puede tomar omeprazol en la noche?
@@ -46,7 +50,7 @@ La pauta habitual de una toma al día es por la mañana, porque así lo recomien
 
 ## Dosis de omeprazol en adultos
 
-Esta tabla resume las dosis que trae la ficha técnica española de omeprazol. Sirve para entender una fórmula, no para elegir una dosis: la indicación, la dosis y la duración las define el médico.
+Esta tabla resume las dosis que trae la ficha técnica española de omeprazol [1]. Sirve para entender una fórmula, no para elegir una dosis: la indicación, la dosis y la duración las define el médico.
 
 | Indicación | Dosis habitual | Duración habitual |
 | --- | --- | --- |
@@ -59,13 +63,15 @@ Esta tabla resume las dosis que trae la ficha técnica española de omeprazol. S
 | Reflujo con síntomas | 20 mg una vez al día | Revaluar si no mejora en 4 semanas |
 | *Helicobacter pylori* | 20 mg dos veces al día con dos antibióticos (o 40 mg una vez al día en otra pauta) | 1 semana |
 
-No hace falta ajustar la dosis en personas mayores ni en enfermedad del riñón. En enfermedad del hígado puede bastar con 10 a 20 mg al día.
+No hace falta ajustar la dosis en personas mayores ni en enfermedad del riñón. En enfermedad del hígado puede bastar con 10 a 20 mg al día [1].
 
-**Omeprazol sin fórmula médica.** Para la acidez ocasional, MedlinePlus indica tratamientos de 14 días seguidos, que se pueden repetir como máximo una vez cada 4 meses. Si los síntomas empeoran, no mejoran a los 14 días o vuelven antes de 4 meses, hay que consultar.
+**Omeprazol sin fórmula médica.** Para la acidez ocasional, MedlinePlus indica tratamientos de 14 días seguidos, que se pueden repetir como máximo una vez cada 4 meses [2]. Si los síntomas empeoran, no mejoran a los 14 días o vuelven antes de 4 meses, hay que consultar.
 
 ## Cuánto tarda en hacer efecto
 
-El omeprazol no es un antiácido: no neutraliza el ácido que ya está en el estómago, sino que frena su producción. Por eso no sirve para el alivio inmediato del ardor, y el beneficio completo puede tardar de 1 a 4 días. Para una molestia aislada que necesitas calmar ya, pregunta en la farmacia por un antiácido.
+El omeprazol no es un antiácido: no neutraliza el ácido que ya está en el estómago, sino que frena su producción. Por eso no sirve para el alivio inmediato del ardor, y el beneficio completo puede tardar de 1 a 4 días [2]. Para una molestia aislada que necesitas calmar ya, pregunta en la farmacia por un antiácido.
+
+Así se comporta en el cuerpo, según la ficha técnica [1]:
 
 | Parámetro | Valor |
 | --- | --- |
@@ -77,13 +83,17 @@ El omeprazol no es un antiácido: no neutraliza el ácido que ya está en el est
 
 ## Efectos secundarios
 
-Los más frecuentes son dolor de cabeza, dolor abdominal, estreñimiento, diarrea, gases, náuseas o vómito. También aparecen pólipos benignos en el estómago (pólipos de glándulas fúndicas).
+Los más frecuentes son dolor de cabeza, dolor abdominal, estreñimiento, diarrea, gases, náuseas o vómito. También aparecen pólipos benignos en el estómago (pólipos de glándulas fúndicas) [1].
+
+![Endoscopia del estómago con varios pólipos pálidos señalados con flechas.](/img/clases/polipos-de-estomago-con-ibp-prolongado.webp)
+
+*Pólipos en el estómago de un hombre de 44 años que tomó un inhibidor de la bomba de protones por largo tiempo. Le sangraron y desaparecieron un año después de suspenderlo. Que sangren así es excepcional. Imagen: [Takeda T, Asaoka D, Tajima Y, et al. Clin J Gastroenterol. 2017;10(5):478–84, figura 1](https://doi.org/10.1007/s12328-017-0756-x). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
 
 Son raros pero graves: reacciones alérgicas intensas, alteraciones de la sangre como la agranulocitosis, daño del hígado, inflamación del riñón (nefritis intersticial) y reacciones graves de la piel como el síndrome de Stevens-Johnson. Busca atención si aparecen ampollas, fiebre con manchas en la piel, coloración amarilla o hinchazón de la cara.
 
 ## Qué pasa si lo tomas por mucho tiempo
 
-La ficha técnica describe estos riesgos con el uso prolongado:
+La ficha técnica describe estos riesgos con el uso prolongado [1]:
 
 - **Magnesio bajo:** se ha visto en personas que lo tomaron al menos 3 meses, y en la mayoría después de un año. Puede dar cansancio, calambres, temblor o palpitaciones. Si lo tomas por largo tiempo, o junto con digoxina o diuréticos, el médico puede pedir el magnesio en sangre.
 - **Vitamina B12 baja:** el menor ácido dificulta su absorción, sobre todo en tratamientos largos.
@@ -91,7 +101,7 @@ La ficha técnica describe estos riesgos con el uso prolongado:
 - **Infecciones intestinales:** puede subir un poco el riesgo de diarreas por *Salmonella*, *Campylobacter* y, en personas hospitalizadas, *Clostridioides difficile*.
 - **Lupus cutáneo:** es muy raro. Consulta si salen manchas en zonas expuestas al sol, sobre todo con dolor en las articulaciones.
 
-**Antes de un examen de cromogranina A** (se usa para buscar tumores neuroendocrinos), el omeprazol se suspende al menos 5 días antes, porque altera el resultado. Avisa al médico que pidió el examen.
+**Antes de un examen de cromogranina A** (se usa para buscar tumores neuroendocrinos), el omeprazol se suspende al menos 5 días antes, porque altera el resultado [1]. Avisa al médico que pidió el examen.
 
 ### ¿Es malo tomar omeprazol todos los días?
 
@@ -99,7 +109,7 @@ No, si existe una indicación y el médico la revisa con regularidad. Hay person
 
 ## Interacciones
 
-El omeprazol cambia la absorción de algunos medicamentos (porque baja el ácido) y el metabolismo de otros (porque frena el CYP2C19 del hígado).
+El omeprazol cambia la absorción de algunos medicamentos (porque baja el ácido) y el metabolismo de otros (porque frena el CYP2C19 del hígado) [1].
 
 | Medicamento | Qué pasa | Qué hacer |
 | --- | --- | --- |
@@ -114,17 +124,17 @@ Si tomas alguno de estos medicamentos, muestra la lista completa a tu farmacéut
 
 ## Quién no debe tomarlo
 
-No deben tomarlo las personas alérgicas al omeprazol o a medicamentos parecidos (benzimidazoles sustituidos, como el esomeprazol o el lansoprazol), ni quienes toman nelfinavir.
+No deben tomarlo las personas alérgicas al omeprazol o a medicamentos parecidos (benzimidazoles sustituidos, como el esomeprazol o el lansoprazol), ni quienes toman nelfinavir [1].
 
 ## Embarazo, lactancia y niños
 
-- **Embarazo:** según la ficha técnica, los estudios no muestran efectos adversos sobre el embarazo ni sobre el bebé, y puede usarse. Aun así, cualquier medicamento en el embarazo debe indicarlo el médico.
-- **Lactancia:** pasa a la leche, pero no se espera que afecte al bebé con las dosis habituales.
+- **Embarazo:** según la ficha técnica, los estudios no muestran efectos adversos sobre el embarazo ni sobre el bebé, y puede usarse [1]. Aun así, cualquier medicamento en el embarazo debe indicarlo el médico.
+- **Lactancia:** pasa a la leche, pero no se espera que afecte al bebé con las dosis habituales [1].
 - **Niños:** solo con indicación del pediatra, a partir de 1 año y 10 kg de peso para el reflujo, y desde los 4 años para *Helicobacter pylori*, con supervisión de un especialista.
 
 ## Omeprazol en Colombia
 
-El Código Único de Medicamentos (CUM) del INVIMA tiene 36 registros sanitarios vigentes y activos de omeprazol, consultados el 8 de diciembre de 2026.
+El Código Único de Medicamentos (CUM) del INVIMA tiene 36 registros sanitarios vigentes y activos de omeprazol, consultados el 8 de diciembre de 2026 [3].
 
 | Presentación | Qué hay registrado |
 | --- | --- |
@@ -161,7 +171,7 @@ Si eres profesional de la salud, consulta la [monografía de Omeprazol](/vademec
 
 ### ¿Qué es mejor, omeprazol antes o después de comer?
 
-La ficha técnica española dice que la comida no cambia cuánto omeprazol se absorbe y recomienda tomarlo por la mañana. MedlinePlus lo indica antes de una comida, y en el de venta libre, al menos 1 hora antes de comer. En la práctica, tomarlo por la mañana antes del desayuno cumple con ambas.
+La ficha técnica española dice que la comida no cambia cuánto omeprazol se absorbe y recomienda tomarlo por la mañana [1]. MedlinePlus lo indica antes de una comida, y en el de venta libre, al menos 1 hora antes de comer [2]. En la práctica, tomarlo por la mañana antes del desayuno cumple con ambas.
 
 ### ¿El omeprazol sirve para el dolor de estómago inmediato?
 
@@ -185,11 +195,9 @@ Catorce días seguidos, y no más de un tratamiento cada 4 meses. Si necesitas m
 
 ## Fuentes
 
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Omeprazol Cinfa 20 mg cápsulas duras gastrorresistentes EFG (revisión de marzo de 2023) [Internet]. Madrid: AEMPS; [citado 8 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/63983/FT_63983.html](https://cima.aemps.es/cima/dochtml/ft/63983/FT_63983.html)
-- MedlinePlus en español. Omeprazol (revisado el 15 nov 2023) [Internet]. Bethesda: Biblioteca Nacional de Medicina de EE. UU.; [citado 8 dic 2026]. Disponible en: [https://medlineplus.gov/spanish/druginfo/meds/a693050-es.html](https://medlineplus.gov/spanish/druginfo/meds/a693050-es.html)
-- MedlinePlus en español. Reflujo gastroesofágico [Internet]. Bethesda: Biblioteca Nacional de Medicina de EE. UU.; [citado 16 nov 2026]. Disponible en: [https://medlineplus.gov/spanish/gerd.html](https://medlineplus.gov/spanish/gerd.html)
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 8 dic 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
-- Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Omeprazol Cinfa 20 mg cápsulas duras gastrorresistentes EFG (revisión de marzo de 2023) [Internet]. Madrid: AEMPS; [citado 8 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/63983/FT_63983.html](https://cima.aemps.es/cima/dochtml/ft/63983/FT_63983.html)
+2. MedlinePlus en español. Omeprazol (revisado el 15 nov 2023) [Internet]. Bethesda: Biblioteca Nacional de Medicina de EE. UU.; [citado 8 dic 2026]. Disponible en: [https://medlineplus.gov/spanish/druginfo/meds/a693050-es.html](https://medlineplus.gov/spanish/druginfo/meds/a693050-es.html)
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 8 dic 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
 
 ## Sobre este artículo
 

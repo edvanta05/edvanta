@@ -53,6 +53,10 @@ La mayoría de las personas lo tolera bien. Según la ficha técnica:
 
 **Muy frecuente (más de 1 de cada 10 personas):** hinchazón (edema), sobre todo en los tobillos y los pies.
 
+![Encía abultada que crece entre los dientes de adelante y tapa parte de ellos.](/img/clases/encia-crecida-por-amlodipino.webp)
+
+*Encía crecida en una mujer de 50 años que tomaba amlodipino. Es un efecto raro y la mala higiene lo empeora. Cedió bastante tres meses después de que su médico cambió el medicamento y de una limpieza dental. Imagen: [Triveni MG, Rudrakshi C, Mehta DS. J Indian Soc Periodontol. 2009;13(3):160–3, figura 1](https://doi.org/10.4103/0972-124X.60231). Licencia [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 **Frecuentes (entre 1 de cada 10 y 1 de cada 100 personas):**
 - Dolor de cabeza, sobre todo al comienzo del tratamiento.
 - Mareo, somnolencia y cansancio.

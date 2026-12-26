@@ -51,6 +51,10 @@ La dosis concreta la define el médico. No la ajustes por tu cuenta.
 - Hipoglucemia si se combina con insulina o sulfonilureas.
 - Reacciones en el sitio de inyección.
 
+![Ecografía del estómago en tonos grises. La cavidad está abierta y ocupada por material claro e irregular.](/img/clases/estomago-lleno-en-ecografia.webp)
+
+*Ecografía del estómago de una adolescente de 14 años que usaba semaglutida. Llevaba 32 horas sin comer sólidos y todavía tenía líquido y comida. Por eso hay que avisar que se usa antes de una anestesia o una endoscopia. Imagen: [Lookabaugh M, Strupp KM, Webb L. Cureus. 2025;17(12):e99731, figura 1](https://doi.org/10.7759/cureus.99731). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 Se han descrito tumores de células C del tiroides en roedores. No se ha demostrado la misma relación en humanos, pero no se recomienda en personas con antecedente personal o familiar de carcinoma medular de tiroides o neoplasia endocrina múltiple tipo 2.
 
 Las más frecuentes son gastrointestinales y aparecen sobre todo durante el escalado.

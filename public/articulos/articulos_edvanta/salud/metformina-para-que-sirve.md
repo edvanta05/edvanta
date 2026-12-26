@@ -14,9 +14,9 @@ Disminuye la cantidad de glucosa que produce el hígado y ayuda a que el cuerpo 
 
 ## ¿Para qué sirve la metformina?
 
-La ficha técnica la autoriza para tratar la diabetes tipo 2, sobre todo en personas con sobrepeso, cuando la alimentación y el ejercicio no bastan para controlar el azúcar. Puede usarse sola, junto con otros medicamentos para la diabetes o con insulina. En niños desde los 10 años y adolescentes también puede usarse, siempre con indicación médica.
+La ficha técnica la autoriza para tratar la diabetes tipo 2, sobre todo en personas con sobrepeso, cuando la alimentación y el ejercicio no bastan para controlar el azúcar [1]. Puede usarse sola, junto con otros medicamentos para la diabetes o con insulina. En niños desde los 10 años y adolescentes también puede usarse, siempre con indicación médica [1].
 
-Las guías de la Asociación Americana de Diabetes (ADA) de 2026 la consideran una opción inicial habitual, aunque el médico puede preferir o agregar otros medicamentos si la persona tiene enfermedad del corazón o de los riñones.
+Las guías de la Asociación Americana de Diabetes (ADA) de 2026 la consideran una opción inicial habitual, aunque el médico puede preferir o agregar otros medicamentos si la persona tiene enfermedad del corazón o de los riñones [2].
 
 ### ¿Para qué sirve la metformina de 500 mg?
 
@@ -33,18 +33,22 @@ No es un medicamento para bajar de peso: su indicación es la diabetes tipo 2. A
 | Tableta normal (500, 850 o 1.000 mg) | De 2 a 3 veces al día, durante o después de las comidas |
 | Tableta de liberación prolongada (500, 750 o 1.000 mg) | Una vez al día, con la cena; se traga entera, sin partirla, masticarla ni triturarla |
 
-- **Empieza con dosis bajas.** La ficha técnica describe empezar con 500 u 850 mg dos o tres veces al día y ajustar a los 10 a 15 días, según la glucosa. Subir poco a poco ayuda a que el estómago se acostumbre.
-- **Tómala más o menos a la misma hora todos los días**, como recomienda MedlinePlus.
+![Cuatro imágenes de microscopio electrónico de una tableta de metformina: antes de mojarse se ve lisa y compacta; después de dos horas en líquido se ve gelificada, con fibras y huecos.](/img/clases/tableta-de-metformina-seca-y-mojada.webp)
+
+*Una tableta de liberación prolongada por dentro. Arriba, seca. Abajo, después de dos horas en un líquido de prueba, ya convertida en un gel con poros por donde sale el medicamento. Es una tableta de laboratorio, no una marca comercial. Imagen: [Senjoti FG, Mahmood S, Jaffri JM, et al. Iran J Pharm Res. 2016;15(1):53–70, figura 7](https://pmc.ncbi.nlm.nih.gov/articles/PMC4986121/). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es). Recorte de los bordes.*
+
+- **Empieza con dosis bajas.** La ficha técnica describe empezar con 500 u 850 mg dos o tres veces al día y ajustar a los 10 a 15 días, según la glucosa [1]. Subir poco a poco ayuda a que el estómago se acostumbre.
+- **Tómala más o menos a la misma hora todos los días**, como recomienda MedlinePlus [3].
 - **Si olvidas una dosis:** tómala apenas lo recuerdes. Si ya casi es hora de la siguiente, sáltala y sigue con tu horario. No tomes doble dosis.
-- **Si ves algo parecido a una tableta en las heces:** con la de liberación prolongada puede pasar. MedlinePlus explica que es solo la cubierta vacía y que sí recibiste la dosis.
+- **Si ves algo parecido a una tableta en las heces:** con la de liberación prolongada puede pasar. MedlinePlus explica que es solo la cubierta vacía y que sí recibiste la dosis [3].
 
 ### ¿Puedo tomar la metformina con el estómago vacío?
 
-Es mejor no. La ficha técnica indica tomarla durante o después de las comidas, porque así se reducen las náuseas, la diarrea y el dolor de estómago. Si tu fórmula dice otra cosa, sigue la indicación de tu médico.
+Es mejor no. La ficha técnica indica tomarla durante o después de las comidas, porque así se reducen las náuseas, la diarrea y el dolor de estómago [1]. Si tu fórmula dice otra cosa, sigue la indicación de tu médico.
 
 ## Dosis de metformina
 
-Estas son las dosis que describe la ficha técnica española. Sirven para entender una fórmula, no para elegir una dosis: la define el médico según la glucosa y la función de los riñones. No cambies la dosis por tu cuenta.
+Estas son las dosis que describe la ficha técnica española [1]. Sirven para entender una fórmula, no para elegir una dosis: la define el médico según la glucosa y la función de los riñones. No cambies la dosis por tu cuenta.
 
 | Situación | Lo que describe la ficha técnica |
 | --- | --- |
@@ -53,7 +57,7 @@ Estas son las dosis que describe la ficha técnica española. Sirven para entend
 | Dosis máxima en adultos | 3 g al día, repartidos en 3 tomas |
 | Niños desde los 10 años | Empezar con 500 u 850 mg una vez al día; máximo 2 g al día en 2 o 3 tomas |
 
-**Según la función de los riñones** (tasa de filtración glomerular, TFG), la ficha técnica limita la dosis máxima diaria:
+**Según la función de los riñones** (tasa de filtración glomerular, TFG), la ficha técnica limita la dosis máxima diaria [1]:
 
 | TFG (ml/min) | Dosis máxima al día |
 | --- | --- |
@@ -62,21 +66,25 @@ Estas son las dosis que describe la ficha técnica española. Sirven para entend
 | 30 a 44 | 1.000 mg |
 | Menos de 30 | No se usa |
 
-Por eso el médico mide la función de los riñones antes de empezar y al menos una vez al año; en personas mayores o con más riesgo, cada 3 a 6 meses.
+Por eso el médico mide la función de los riñones antes de empezar y al menos una vez al año; en personas mayores o con más riesgo, cada 3 a 6 meses [1].
 
 ## Efectos secundarios
 
-**Muy frecuentes:** náuseas, vómito, diarrea, dolor de estómago y pérdida del apetito. Aparecen sobre todo al comienzo y desaparecen solos en la mayoría de las personas. Tomarla con las comidas y subir la dosis poco a poco ayuda.
+**Muy frecuentes:** náuseas, vómito, diarrea, dolor de estómago y pérdida del apetito. Aparecen sobre todo al comienzo y desaparecen solos en la mayoría de las personas [1]. Tomarla con las comidas y subir la dosis poco a poco ayuda.
+
+![Muestra de sangre al microscopio con glóbulos rojos de tamaños desiguales. Tres flechas señalan un glóbulo blanco con el núcleo muy dividido, un glóbulo rojo grande y otro que conserva el núcleo.](/img/clases/sangre-con-falta-de-b12.webp)
+
+*Sangre de una persona con falta de vitamina B12. Las flechas señalan un glóbulo blanco con el núcleo muy partido, un glóbulo rojo más grande de lo normal y otro que todavía tiene núcleo. El caso no se atribuyó a la metformina. Imagen: [Parakh N, Dewan P. Front Nutr. 2026;13:1898533, figura 2](https://doi.org/10.3389/fnut.2026.1898533). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: panel a.*
 
 **Frecuentes:** cambios en el sabor de los alimentos.
 
-**Con el uso prolongado:** puede disminuir la absorción de vitamina B12. Si sientes hormigueo en los pies, cansancio o te encuentran anemia, recuerda a tu médico que tomas metformina, para que valore medir la vitamina B12.
+**Con el uso prolongado:** puede disminuir la absorción de vitamina B12 [1]. Si sientes hormigueo en los pies, cansancio o te encuentran anemia, recuerda a tu médico que tomas metformina, para que valore medir la vitamina B12.
 
-**Muy rara pero grave: acidosis láctica.** Es más probable si los riñones dejan de funcionar bien de repente, por ejemplo por deshidratación. Sus señales son falta de aire, dolor abdominal, calambres, debilidad intensa y sensación de frío. Si las tienes, deja de tomarla y busca atención médica de inmediato.
+**Muy rara pero grave: acidosis láctica.** Es más probable si los riñones dejan de funcionar bien de repente, por ejemplo por deshidratación. Sus señales son falta de aire, dolor abdominal, calambres, debilidad intensa y sensación de frío [1]. Si las tienes, deja de tomarla y busca atención médica de inmediato.
 
 ## Cuándo se suspende temporalmente
 
-La ficha técnica indica suspenderla:
+La ficha técnica indica suspenderla [1]:
 
 - **Antes de un examen con medio de contraste yodado** (algunas tomografías y cateterismos), o en el momento del examen.
 - **En el momento de una cirugía** con anestesia general, raquídea o epidural.
@@ -85,6 +93,8 @@ La ficha técnica indica suspenderla:
 No se reinicia hasta al menos 48 horas después del examen o de la cirugía (o hasta que vuelvas a comer, en el caso de la cirugía), y solo cuando el médico confirme que los riñones funcionan bien.
 
 ## Interacciones
+
+Estas son las más importantes según la ficha técnica [1]:
 
 | Medicamento o situación | Qué pasa | Qué hacer |
 | --- | --- | --- |
@@ -98,7 +108,7 @@ No se reinicia hasta al menos 48 horas después del examen o de la cirugía (o h
 
 ## Quién no debe tomarla
 
-La ficha técnica indica que no se debe usar en estos casos:
+La ficha técnica indica que no se debe usar en estos casos [1]:
 
 - Alergia a la metformina o a los componentes de la tableta.
 - Acidosis metabólica aguda de cualquier tipo (incluida la cetoacidosis diabética) o precoma diabético.
@@ -109,13 +119,13 @@ La ficha técnica indica que no se debe usar en estos casos:
 
 ## Embarazo, lactancia y niños
 
-- **Embarazo:** la información disponible no sugiere un aumento de malformaciones, pero la ficha técnica recomienda controlar la diabetes con insulina durante el embarazo. Si estás embarazada o planeas estarlo, consulta a tu médico.
-- **Lactancia:** la metformina pasa a la leche materna y la ficha técnica no recomienda la lactancia durante el tratamiento.
+- **Embarazo:** la información disponible no sugiere un aumento de malformaciones, pero la ficha técnica recomienda controlar la diabetes con insulina durante el embarazo [1]. Si estás embarazada o planeas estarlo, consulta a tu médico.
+- **Lactancia:** la metformina pasa a la leche materna y la ficha técnica no recomienda la lactancia durante el tratamiento [1].
 - **Niños:** desde los 10 años, con diagnóstico confirmado de diabetes tipo 2 y vigilancia del crecimiento y la pubertad.
 
 ## Metformina en Colombia: presentaciones
 
-El Código Único de Medicamentos (CUM) del INVIMA tiene 39 registros sanitarios vigentes y activos de metformina sola, consultados el 8 de diciembre de 2026.
+El Código Único de Medicamentos (CUM) del INVIMA tiene 39 registros sanitarios vigentes y activos de metformina sola, consultados el 8 de diciembre de 2026 [4].
 
 | Concentración | Presentaciones registradas |
 | --- | --- |
@@ -128,7 +138,7 @@ También hay 54 registros de metformina combinada con otro antidiabético en la 
 
 ## Qué dice la evidencia
 
-El estudio UKPDS 34 evaluó a adultos con diabetes tipo 2 y sobrepeso que no lograban el control con dieta sola. La metformina redujo, frente a la dieta sola:
+El estudio UKPDS 34 evaluó a adultos con diabetes tipo 2 y sobrepeso que no lograban el control con dieta sola. La metformina redujo, frente a la dieta sola [5]:
 
 | Resultado | Metformina | Dieta sola |
 | --- | --- | --- |
@@ -182,12 +192,11 @@ Es el nombre completo de la metformina en las cajas y fórmulas: la metformina u
 
 ## Fuentes
 
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Metformina Cinfa 850 mg comprimidos recubiertos con película EFG (revisión de marzo de 2025) [Internet]. Madrid: AEMPS; [citado 8 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
-- MedlinePlus en español. Metformina (actualizado el 15 nov 2026) [Internet]. Bethesda: Biblioteca Nacional de Medicina de EE. UU.; [citado 8 dic 2026]. Disponible en: [https://medlineplus.gov/spanish/druginfo/meds/a696005-es.html](https://medlineplus.gov/spanish/druginfo/meds/a696005-es.html)
-- American Diabetes Association Professional Practice Committee. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2026 [Internet]. [citado 12 nov 2026]. Disponible en: [https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185)
-- UK Prospective Diabetes Study (UKPDS) Group. Effect of intensive blood-glucose control with metformin on complications in overweight patients with type 2 diabetes (UKPDS 34). Lancet. 1998;352(9131):854-65. doi:10.1016/S0140-6736(98)07037-8
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 8 dic 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
-- Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Metformina Cinfa 850 mg comprimidos recubiertos con película EFG (revisión de marzo de 2025) [Internet]. Madrid: AEMPS; [citado 8 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
+2. American Diabetes Association Professional Practice Committee. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2026 [Internet]. [citado 12 nov 2026]. Disponible en: [https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185)
+3. MedlinePlus en español. Metformina (actualizado el 15 nov 2026) [Internet]. Bethesda: Biblioteca Nacional de Medicina de EE. UU.; [citado 8 dic 2026]. Disponible en: [https://medlineplus.gov/spanish/druginfo/meds/a696005-es.html](https://medlineplus.gov/spanish/druginfo/meds/a696005-es.html)
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 8 dic 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
+5. UK Prospective Diabetes Study (UKPDS) Group. Effect of intensive blood-glucose control with metformin on complications in overweight patients with type 2 diabetes (UKPDS 34). Lancet. 1998;352(9131):854-65. doi:10.1016/S0140-6736(98)07037-8
 
 ## Sobre este artículo
 

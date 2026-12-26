@@ -20,6 +20,10 @@ Una sola medición alta no basta para hablar de hipertensión. La presión cambi
 ## Síntomas: por qué la llaman «enemigo silencioso»
 La mayoría de las personas con presión alta no siente nada durante años. El dolor de cabeza, el mareo o el zumbido en los oídos pueden tener muchas causas y no son una forma confiable de saber si la presión está alta. La única manera de saberlo es medirla.
 
+![Ecografía del corazón con la pared del ventrículo izquierdo engrosada y medida en milímetros.](/img/clases/corazon-de-paredes-gruesas-en-ecografia.webp)
+
+*Ecografía de un corazón que lleva tiempo empujando contra una presión alta. La pared mide unos trece milímetros, más de lo normal. Este cambio puede avanzar sin causar molestias. Imagen: [Governa J, Marquês B, Agostinho P, et al. Cureus. 2025;17(12):e99860, figura 2](https://doi.org/10.7759/cureus.99860). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Se recortó el panel A; se convirtió a formato web.*
+
 Por eso se recomienda medir la presión periódicamente a todos los adultos, con más frecuencia si hay antecedentes familiares, sobrepeso, diabetes o enfermedad renal.
 
 ## ¿A qué se debe la presión alta? Causas y factores de riesgo

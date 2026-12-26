@@ -57,6 +57,10 @@ La dosis la define el médico según la infección y el peso. Como referencia en
 | Profilaxis de malaria | 100 mg al día, comenzando antes del viaje y continuando después |
 | Sífilis en alérgicos | Según el esquema indicado por el médico |
 
+![Vista de endoscopia de la mitad del esófago: zonas rojas y heridas con bordes irregulares, y un resto de medicamento pegado a la pared.](/img/clases/esofagitis-por-capsula-de-doxiciclina.webp)
+
+*Heridas en el esófago de un hombre de 50 años, con un resto de la cápsula de doxiciclina pegado a la pared. Tomarla con bastante agua y no acostarse enseguida ayuda a evitarlo. Imagen: [Roro GM, Folvik G, Louis L, et al. BMC Gastroenterol. 2021;21:486, figura 2](https://doi.org/10.1186/s12876-021-02063-2). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 - Tómala con un vaso grande de agua.
 - Permanece erguido al menos 30 minutos después de la toma.
 - Se puede tomar con alimentos si hay molestias digestivas, pero evita la leche y los lácteos en la misma toma.

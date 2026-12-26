@@ -2,6 +2,10 @@
 
 Casi nunca. La mayoría de las personas con colesterol alto se sienten bien y lo descubren en un examen de rutina o después de un evento cardiovascular. Por eso no sirve esperar a «sentir» el colesterol: hay que medirlo.
 
+![Corte de arteria al microscopio, en tonos rosados y morados, con la pared muy engrosada.](/img/clases/placa-en-arteria-del-cuello.webp)
+
+*Un pedazo de arteria del cuello de una persona con diabetes, visto al microscopio. Todo el grosor rosado es placa. Puede crecer durante años sin dar ninguna señal. Imagen: [Biscetti F, Tinelli G, Rando MM, et al. Cardiovasc Diabetol. 2021;20:114, figura 1](https://doi.org/10.1186/s12933-021-01304-8). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: panel a.*
+
 En algunos casos aparecen señales visibles, sobre todo en personas con colesterol genéticamente muy alto (hipercolesterolemia familiar): bultos amarillentos en tendones, codos o párpados (xantomas), un anillo blanquecino alrededor del iris antes de los 45 años (arco corneal) o engrosamiento del tendón de Aquiles. No son frecuentes y no hacen falta para diagnosticar.
 
 ## Qué significan los números del perfil lipídico

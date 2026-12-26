@@ -41,6 +41,10 @@ No se usa en caso de [1]:
 - Tuberculosis u otras infecciones graves, como sepsis, abscesos o infecciones oportunistas
 - Insuficiencia cardíaca moderada o grave
 
+![Radiografía de tórax con los dos pulmones llenos de puntos claros muy pequeños; cuatro flechas naranjas los señalan.](/img/clases/torax-tuberculosis-miliar-con-infliximab.webp)
+
+*Tuberculosis diseminada, señalada con flechas, en un hombre que había recibido dos dosis de infliximab. La prueba previa había salido negativa. Tos, sudores nocturnos o pérdida de peso se consultan pronto. Imagen: [Kenawi A, Zahid N, Humeda M, et al. Cureus. 2026;18(10):e117581, figura 1](https://doi.org/10.7759/cureus.117581). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o productos naturales usas, y si tienes otras enfermedades.
 
 ## Efectos secundarios

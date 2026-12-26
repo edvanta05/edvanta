@@ -1,0 +1,206 @@
+{
+  "/img/clases/arritmia-breve-tras-adenosina.webp": {
+    "alto": 210,
+    "ancho": 605,
+    "archivo": "2317-6385-eins-22-eRC0522-gf01.jpg",
+    "credito": {
+      "fuente": "Paixão MR, Ribas FF, Accorsi TAD, et al. Einstein (Sao Paulo). 2024;22:eRC0522, 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.31744/einstein_journal/2024RC0522"
+    },
+    "pmcid": "PMC11081022",
+    "recorte": "85,235,690,445"
+  },
+  "/img/clases/bloqueo-completo-con-digoxina-y-metoprolol.webp": {
+    "alto": 426,
+    "ancho": 748,
+    "archivo": "life-15-00215-g001.jpg",
+    "credito": {
+      "fuente": "Bustea C, Radu AF, Vesa CM, et al. Life (Basel). 2025;15(2):215, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/life15020215"
+    },
+    "pmcid": "PMC11856498",
+    "recorte": null
+  },
+  "/img/clases/bradicardia-sinusal-con-betabloqueador.webp": {
+    "alto": 751,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000115159-i04.webp",
+    "credito": {
+      "fuente": "Bettinotti BG, Gomez JG, Sanku K, et al. Cureus. 2026;18(8):e115159, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.115159"
+    },
+    "pmcid": "PMC13606319",
+    "recorte": null
+  },
+  "/img/clases/corazon-a-doscientos-latidos.webp": {
+    "alto": 452,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000103026-i01.jpg",
+    "credito": {
+      "fuente": "Szymkiewicz S. Cureus. 2026;18(2):e103026, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.103026"
+    },
+    "pmcid": "PMC12883264",
+    "recorte": null
+  },
+  "/img/clases/corazon-tras-la-adenosina.webp": {
+    "alto": 444,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000103026-i02.jpg",
+    "credito": {
+      "fuente": "Szymkiewicz S. Cureus. 2026;18(2):e103026, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.103026"
+    },
+    "pmcid": "PMC12883264",
+    "recorte": null
+  },
+  "/img/clases/cornea-con-remolino-por-amiodarona.webp": {
+    "alto": 620,
+    "ancho": 600,
+    "archivo": "cureus-0017-00000096670-i01.jpg",
+    "credito": {
+      "fuente": "Saigal K, Sussmane S, Tuli S. Cureus. 2025;17(11):e96670, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.96670"
+    },
+    "pmcid": "PMC12700184",
+    "recorte": "90,60,690,680"
+  },
+  "/img/clases/electrocardiograma-con-magnesio-bajo.webp": {
+    "alto": 410,
+    "ancho": 800,
+    "archivo": "cureus-0012-00000008191-i01.jpg",
+    "credito": {
+      "fuente": "Pawlukiewicz AJ, Geringer M, Dado D, et al. Cureus. 2020;12(5):e8191, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.8191"
+    },
+    "pmcid": "PMC7302721",
+    "recorte": null
+  },
+  "/img/clases/fibras-de-musculo-muertas-con-simvastatina.webp": {
+    "alto": 347,
+    "ancho": 473,
+    "archivo": "13256_2016_1169_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Frydrychowicz C, Pasieka B, Pierer M, et al. J Med Case Rep. 2017;11:8, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s13256-016-1169-z"
+    },
+    "pmcid": "PMC5209950",
+    "recorte": "0,0,473,347"
+  },
+  "/img/clases/fibrilacion-auricular-con-eyeccion-conservada.webp": {
+    "alto": 745,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000116676-i03.webp",
+    "credito": {
+      "fuente": "Kurisu S, Fujiwara H. Cureus. 2026;18(9):e116676, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.116676"
+    },
+    "pmcid": "PMC13688277",
+    "recorte": null
+  },
+  "/img/clases/higado-y-pulmon-con-amiodarona-en-tomografia.webp": {
+    "alto": 250,
+    "ancho": 765,
+    "archivo": "fcvm-09-839441-g0001.jpg",
+    "credito": {
+      "fuente": "You HS, Yoon JH, Cho SB, et al. Front Cardiovasc Med. 2022;9:839441, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fcvm.2022.839441"
+    },
+    "pmcid": "PMC8918574",
+    "recorte": "0,0,765,250"
+  },
+  "/img/clases/piel-gris-azulada-por-amiodarona.webp": {
+    "alto": 224,
+    "ancho": 796,
+    "archivo": "13256_2023_3954_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Samadi Takaldani AH, Negaresh M, Salimi M, et al. J Med Case Rep. 2023;17:248, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s13256-023-03954-6"
+    },
+    "pmcid": "PMC10250067",
+    "recorte": null
+  },
+  "/img/clases/pulso-de-treinta-por-digoxina-y-rinon.webp": {
+    "alto": 399,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000096841-i03.jpg",
+    "credito": {
+      "fuente": "Williams JM, Reddy P. Cureus. 2025;17(11):e96841, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.96841"
+    },
+    "pmcid": "PMC12702486",
+    "recorte": null
+  },
+  "/img/clases/qt-antes-y-despues-de-magnesio.webp": {
+    "alto": 370,
+    "ancho": 578,
+    "archivo": "cureus-0012-00000009132-i01.jpg",
+    "credito": {
+      "fuente": "Umapathi KK, Lee S, Jacobson J, et al. Cureus. 2020;12(7):e9132, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.9132"
+    },
+    "pmcid": "PMC7358902",
+    "recorte": "0,0,578,370"
+  },
+  "/img/clases/qt-muy-largo-con-sotalol-y-amiodarona.webp": {
+    "alto": 714,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000108395-i01.jpg",
+    "credito": {
+      "fuente": "Sapkota S, Balasubramanian A, Vishakh P, et al. Cureus. 2026;18(5):e108395, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.108395"
+    },
+    "pmcid": "PMC13241603",
+    "recorte": null
+  },
+  "/img/clases/taquicardia-ancha-con-flecainida.webp": {
+    "alto": 423,
+    "ancho": 760,
+    "archivo": "ytaf368f3.jpg",
+    "credito": {
+      "fuente": "Kumar A, Gupta M, Varshney A, et al. Eur Heart J Case Rep. 2025;9(8):ytaf368, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1093/ehjcr/ytaf368"
+    },
+    "pmcid": "PMC12342815",
+    "recorte": null
+  },
+  "/img/clases/torsades-tras-ondansetron.webp": {
+    "alto": 326,
+    "ancho": 627,
+    "archivo": "CCR3-7-1557-g001.jpg",
+    "credito": {
+      "fuente": "Patel E, Rosemond D, Afzal A. Clin Case Rep. 2019;7(8):1557–8, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1002/ccr3.2251"
+    },
+    "pmcid": "PMC6692972",
+    "recorte": null
+  },
+  "/img/clases/trombo-en-orejuela-izquierda.webp": {
+    "alto": 938,
+    "ancho": 800,
+    "archivo": "medi-100-e26137-g002.jpg",
+    "credito": {
+      "fuente": "D’Angelo M, Manganaro R, Boretti I, et al. Medicine (Baltimore). 2021;100(23):e26137, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1097/MD.0000000000026137"
+    },
+    "pmcid": "PMC8202545",
+    "recorte": null
+  }
+}

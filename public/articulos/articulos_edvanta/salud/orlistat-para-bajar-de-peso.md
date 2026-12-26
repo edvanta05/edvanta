@@ -63,6 +63,10 @@ Según la ficha técnica, son sobre todo digestivos y disminuyen con el uso prol
 | Muy frecuentes (más de 1 de cada 10 personas) | Dolor o molestias abdominales, manchas de aceite del recto, gases con descarga fecal, urgencia para ir al baño, heces grasosas, gases, heces líquidas, más deposiciones; también dolor de cabeza e infecciones respiratorias altas |
 | Frecuentes (1 a 10 de cada 100) | Dolor rectal, heces blandas, incontinencia fecal, distensión abdominal, cansancio, ansiedad, irregularidad menstrual, infección urinaria |
 
+![Corte de riñón visto con luz polarizada. Sobre un fondo oscuro brillan cristales dentro de los túbulos.](/img/clases/cristales-de-oxalato-en-rinon-con-orlistat.webp)
+
+*Biopsia del riñón de una persona que tomaba orlistat y tuvo una lesión renal. Lo que brilla son cristales de oxalato. Es un caso raro. Imagen: [Chaudhari D, Crisostomo C, Ganote C, et al. Case Rep Nephrol. 2013;2013:124604, figura 1](https://doi.org/10.1155/2013/124604). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 Después de su comercialización se han notificado, con frecuencia desconocida, efectos más serios [1]:
 
 - **Hepatitis**, que puede ser grave, con algunos casos de muerte o trasplante de hígado.

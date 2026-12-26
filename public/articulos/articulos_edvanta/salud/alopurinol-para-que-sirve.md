@@ -6,6 +6,10 @@ El alopurinol reduce la producción de ácido úrico: él y su metabolito princi
 
 El alopurinol reduce el ácido úrico en sangre y en orina. Inhibe la xantina oxidasa, la enzima que produce ácido úrico a partir de las purinas. Se usa para prevenir las crisis de gota, los cálculos de ácido úrico y las complicaciones de la hiperuricemia, y en situaciones de destrucción celular rápida, como algunos tratamientos oncológicos.
 
+![Dos manos con bultos grandes y duros sobre los nudillos y las articulaciones de los dedos, que se ven deformados.](/img/clases/tofos-de-gota-en-las-manos.webp)
+
+*Tofos, depósitos de ácido úrico, en un hombre de 65 años con gota sin tratar durante quince. El alopurinol se usa para bajar el ácido úrico y evitar que se acumule así. Imagen: [Neupane D, Lageju N, Jaiswal LS, et al. Clin Case Rep. 2024;12(6):e9033, figura 1](https://doi.org/10.1002/ccr3.9033). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 No es un analgésico. No alivia la crisis de gota que ya empezó; su función es prevenir las siguientes. Por eso se toma todos los días, aunque no duela.
 
 ## Cómo funciona

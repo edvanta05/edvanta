@@ -6,6 +6,10 @@ La levotiroxina es la hormona tiroidea T4 en forma sintética: el organismo no l
 
 La levotiroxina es una hormona tiroidea sintética que reemplaza la T4 que la tiroides no produce. Se usa en hipotiroidismo, después de una tiroidectomía o yodoterapia, en algunas formas de bocio y en el cáncer de tiroides cuando se busca suprimir la TSH.
 
+![Corte de tiroides al microscopio. Grandes manchas moradas y redondas, formadas por muchas células pequeñas, ocupan casi todo el espacio; entre ellas quedan pocos folículos rosados.](/img/clases/tiroides-invadida-por-linfocitos.webp)
+
+*Tiroides con enfermedad de Hashimoto. Las manchas moradas son grupos de células de defensa que ocuparon el lugar donde se fabrica la hormona. La levotiroxina reemplaza la que falta. Imagen: [Cassar N, Milic M. Cureus. 2026;18(8):e114471, figura 2](https://doi.org/10.7759/cureus.114471). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: panel E.*
+
 No es un tratamiento para bajar de peso en personas sin hipotiroidismo. Usarla con fines estéticos puede causar hipertiroidismo, arritmias y pérdida de masa ósea.
 
 ## Cómo funciona

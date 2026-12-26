@@ -35,6 +35,10 @@ En adultos, sobre todo hombres y mujeres después de la menopausia, una anemia p
 | Mujeres adultas no embarazadas | 12 g/dL |
 | Embarazadas | 11 g/dL |
 
+![Glóbulos rojos vistos al microscopio. Muchos son pequeños y tienen el centro muy claro, casi vacío.](/img/clases/globulos-rojos-palidos-por-falta-de-hierro.webp)
+
+*Glóbulos rojos pequeños y con el centro casi vacío, por falta de hierro. Es la muestra de una niña de 12 años con una anemia muy grave; una anemia leve puede no verse así. Imagen: [Al Amri T, Al Mamari I, AlSawafi AS, et al. Cureus. 2024;16(6):e62175, figura 1](https://doi.org/10.7759/cureus.62175). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 Los valores exactos pueden variar según el laboratorio y la altitud donde vives.
 
 ## Alimentos ricos en hierro

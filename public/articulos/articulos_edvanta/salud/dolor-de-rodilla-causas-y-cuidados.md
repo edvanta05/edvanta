@@ -2,6 +2,10 @@
 
 La rodilla es una articulación que soporta peso y trabaja en varios planos. Por eso el dolor puede venir de estructuras distintas: cartílago, meniscos, ligamentos, tendones, bursa o incluso de la cadera o la espalda.
 
+![Dos radiografías de rodilla lado a lado. La de la derecha tiene flechas azules y verdes en los bordes del hueso y una flecha roja en el espacio entre los huesos.](/img/clases/rodilla-con-artrosis-en-radiografia.webp)
+
+*La artrosis es una de las causas de dolor de rodilla. A la izquierda, una rodilla sana; a la derecha, una con artrosis, con puntas de hueso en los bordes y menos espacio entre los huesos. Imagen: [Tiulpin A, Saarakkala S. Diagnostics (Basel). 2020;10(11):932, figura 1](https://doi.org/10.3390/diagnostics10110932). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 Las causas más frecuentes en adultos son:
 
 - **Artrosis:** dolor con la actividad, rigidez breve, crujido.

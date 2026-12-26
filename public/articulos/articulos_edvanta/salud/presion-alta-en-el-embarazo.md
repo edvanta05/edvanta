@@ -41,6 +41,10 @@ Muchas veces la preeclampsia no da síntomas, por eso la presión se mide en cad
 - Orinar menos de lo habitual.
 - Convulsiones.
 
+![Resonancia de un cerebro vista desde arriba. En la parte de atrás, a los dos lados, hay zonas más claras de lo normal.](/img/clases/cerebro-inflamado-en-eclampsia-resonancia.webp)
+
+*Resonancia de una mujer con preeclampsia grave que llegó a convulsionar. Las zonas claras de atrás son cerebro hinchado, un cambio que suele mejorar con tratamiento a tiempo. Por eso el dolor de cabeza con luces en la vista no espera. Imagen: [Trent AR, Parry JW, Yokley JE, et al. Cureus. 2022;14(3):e23659, figura 1](https://doi.org/10.7759/cureus.23659). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es). Se convirtió a formato web.*
+
 ## ¿Se puede prevenir?
 No existe una forma segura de prevenir la preeclampsia en todos los casos, pero hay medidas que reducen el riesgo en algunas personas:
 - **Aspirina en dosis baja.** La OMS la recomienda en quienes tienen riesgo alto, iniciada antes de la semana 20 o cuando empiezan los controles. **No la empiece por su cuenta:** solo con indicación de su médico, que decide si la necesita, la dosis y cuándo suspenderla.

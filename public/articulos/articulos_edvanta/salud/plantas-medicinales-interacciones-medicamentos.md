@@ -10,6 +10,10 @@
 
 Muchos medicamentos se transforman en el hígado mediante enzimas. Algunas plantas aceleran esas enzimas (el medicamento pierde efecto) y otras las frenan (el medicamento se acumula). Otras plantas tienen un efecto parecido al del medicamento y lo suman: por ejemplo, dos productos que hacen más líquida la sangre.
 
+![Esquema de una célula en la que la hiperforina entra y activa receptores que encienden genes de enzimas y de transportadores de medicamentos.](/img/clases/hierba-de-san-juan-e-induccion-enzimatica.webp)
+
+*Cómo interactúa la hierba de San Juan: activa genes que fabrican más enzimas y transportadores, y el cuerpo elimina más rápido otros medicamentos. Imagen: [Nicolussi S, Drewe J, Butterweck V, et al. Br J Pharmacol. 2020;177(6):1212–26, figura 3](https://doi.org/10.1111/bph.14936). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 ## Las interacciones más importantes
 
 | Planta o producto | Con qué interactúa | Qué puede pasar |

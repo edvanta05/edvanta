@@ -24,6 +24,10 @@ Cada registro sanitario aprueba un producto para usos concretos, con base en los
 
 El INVIMA ha emitido alertas por la comercialización fraudulenta de productos que se venden como semaglutida, como una supuesta «semaglutida + vitamina B12», sin registro sanitario. Estos productos no tienen evaluación de calidad, seguridad ni eficacia, y se desconoce su composición, fabricación, almacenamiento y trazabilidad.
 
+![Cuatro fotos de frascos pequeños con polvo blanco, tapas de colores y etiquetas distintas, junto a jeringas y bolsas de plástico.](/img/clases/frascos-de-semaglutida-ilegal.webp)
+
+*Frascos que unos investigadores compraron en farmacias ilegales de internet. No tienen registro sanitario, dirección del fabricante ni pluma con la dosis marcada. En uno se lee, en inglés, que no es para uso en humanos. Imagen: [Ashraf AR, Mackey TK, Vida RG, et al. J Med Internet Res. 2024;26:e65440, figura 4](https://doi.org/10.2196/65440). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 ## Lo que advierten los especialistas
 
 - Estos tratamientos no son para todas las personas y requieren valoración médica previa.

@@ -49,6 +49,10 @@ En la insuficiencia cardíaca, el enalapril reduce la poscarga y la precarga, me
 - **Importantes:** potasio alto, alteración de la función renal.
 - **Urgentes:** hinchazón de cara, labios, lengua o garganta (angioedema), con o sin dificultad para respirar. Busca atención de inmediato y no vuelvas a tomar ningún IECA.
 
+![Boca de un hombre con la lengua tan hinchada que sobresale entre los labios y no puede guardarla.](/img/clases/lengua-y-labios-con-angioedema-por-ieca.webp)
+
+*Angioedema en un hombre de 56 años que llevaba tres tomando perindopril, un medicamento del mismo grupo del enalapril. No hay ronchas en la piel. Es una urgencia, porque la hinchazón puede cerrar el paso del aire. Imagen: [Khalid M, Nafis S. Cureus. 2026;18(1):e100829, figura 1](https://doi.org/10.7759/cureus.100829). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 Las reacciones adversas más frecuentes son mareo, cefalea, astenia, hipotensión, tos y elevación del potasio.
 
 - Frecuentes: mareo, cefalea, síncope, alteración del gusto, hipotensión, tos, disnea, náuseas, diarrea, dolor abdominal, erupción, calambres musculares, fatiga e hiperpotasemia.

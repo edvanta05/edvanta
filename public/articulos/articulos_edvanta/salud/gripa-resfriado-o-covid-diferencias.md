@@ -35,6 +35,10 @@ Muchos antigripales en sobre o tableta ya contienen acetaminofén. Si además to
 
 No curan la gripa ni el COVID-19 ni hacen que pase más rápido. Usarlos sin necesidad causa efectos secundarios y aumenta la resistencia de las bacterias. Solo sirven si el médico diagnostica una complicación bacteriana. Lee sobre la [amoxicilina](/articulos/amoxicilina-para-que-sirve) y la [azitromicina](/articulos/azitromicina-para-que-sirve).
 
+![Partículas del virus de la influenza vistas con microscopio electrónico: unas largas como hilos, otras cortas y otras redondas.](/img/clases/virus-de-la-influenza-en-filamentos.webp)
+
+*El virus de la influenza, el de la gripa, visto con microscopio electrónico. Los hilos, los bastones y las esferas son el mismo virus. Los antibióticos actúan contra bacterias, no contra virus como este. Imagen: [Vijayakrishnan S, Loney C, Jackson D, et al. PLoS Pathog. 2013;9(6):e1003413, figura 7](https://doi.org/10.1371/journal.ppat.1003413). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte de la figura original.*
+
 ## Antivirales
 
 Para la influenza y el COVID-19 existen antivirales que el médico puede indicar a personas con riesgo de complicaciones, idealmente en los primeros días de síntomas.

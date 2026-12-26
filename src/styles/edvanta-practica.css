@@ -180,3 +180,17 @@
 @media(prefers-reduced-motion:reduce){
   .practi-h *,.practi-libros *,.practi-registro *{transition:none!important;animation:none!important}
 }
+/* Fichas de medicamentos ampliadas */
+.pg .practi-figura{margin:28px 0 0}
+.pg .practi-figura img{display:block;max-width:100%;height:auto;border-radius:22px}
+.pg .practi-figura figcaption{margin-top:12px;font-size:15px;line-height:1.55;max-width:46em}
+.pg .practi-figura a,.pg .practi-fuentes a{text-decoration:underline;overflow-wrap:anywhere}
+.pg .practi-tabla{margin-top:18px;overflow-x:auto}
+.pg .practi-tabla table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.5}
+.pg .practi-tabla th,.pg .practi-tabla td{padding:12px 14px 12px 0;border-bottom:1px solid #d9d7e6;text-align:left;vertical-align:top}
+.pg .practi-tabla tbody th{font-weight:600;width:46%}
+.pg .practi-pregunta+.practi-pregunta{margin-top:26px}
+.pg .practi-fuentes{padding-left:1.3em;list-style:decimal;font-size:16px;line-height:1.6}
+.pg .practi-fuentes li+li{margin-top:10px}
+.pg .practi-lee p+.practi-puntos{margin-top:14px}
+.pg .practi-lee section p+p{margin-top:12px}

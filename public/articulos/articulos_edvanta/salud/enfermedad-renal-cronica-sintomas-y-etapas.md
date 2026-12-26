@@ -17,6 +17,10 @@ La clasificación actual combina la tasa de filtración glomerular estimada (TFG
 | G4 | 15 a 29 | Descenso grave |
 | G5 | Menos de 15 | Fallo renal; puede requerir diálisis o trasplante |
 
+![Cuatro imágenes en gris de microscopio electrónico. La superficie del filtro está casi desnuda, con una célula a medio desprender marcada con un asterisco y agujeros señalados con flechas.](/img/clases/filtro-del-rinon-danado.webp)
+
+*El filtro del riñón en una enfermedad renal avanzada por diabetes, visto con microscopio electrónico. Las flechas de la última imagen señalan agujeros. Por un filtro así se escapa la albúmina. Imagen: [Conti S, Perico N, Novelli R, et al. Sci Rep. 2018;8:4909, figura 8](https://doi.org/10.1038/s41598-018-23244-2). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: paneles C a F.*
+
 La albuminuria se mide con el cociente albúmina/creatinina en orina y se clasifica en A1, A2 y A3. Una persona con TFGe de 70 pero albuminuria alta puede tener más riesgo que otra con TFGe de 55 y albuminuria normal. La guía KDIGO 2024 insiste en usar las dos medidas para decidir el seguimiento.
 
 ## Síntomas: por qué casi no se sienten

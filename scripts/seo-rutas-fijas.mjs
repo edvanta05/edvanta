@@ -56,6 +56,7 @@ import { DIFICULTADES } from '../src/data/encuestaComunidades.js';
 import { cortoDeComunidad, descripcionDeComunidad, faqJsonLd, paraDeComunidad, preguntasDeComunidad, tituloSeoDeComunidad } from '../src/lib/comunidades/seo.js';
 import { EXAMENES, META_EXAMENES, robotsDeExamen } from '../src/data/examenes/index.js';
 import { FICHAS, META_FICHAS, robotsDeFicha } from '../src/data/medicamentos/fichas.js';
+import { htmlDeFichaAmpliada } from '../src/lib/medicamentos/fichaAmpliada.js';
 import { BIBLIOTECA_SALUD, CATEGORIAS_SALUD, META_BIBLIOTECA, robotsDeArticuloSalud } from '../src/data/salud/biblioteca.js';
 import { fichaInteractiva } from '../src/data/vademecum/interactivas/index.js';
 import { CLUSTERS, TEMAS, WEBINARS, rutaCluster, rutaTema, rutaWebinar } from '../src/data/edvanta/comunidadWebinars.js';
@@ -165,7 +166,7 @@ const contenidoExamenes = () => `<section><h2>Exámenes disponibles</h2><ul>${EX
 <p>Preguntas de farmacia y salud con corrección inmediata, explicaciones y enlaces a los contenidos que necesitas para repasar. Sin registro y sin costo.</p><p>Práctica educativa. No genera certificado ni reemplaza la evaluación de un curso.</p>
 <section><h2>Quiz en grupos</h2><p>Cada examen tiene un modo para 2 a 4 equipos: turnos, temporizador opcional, marcador y explicación después de cada respuesta. Sirve para repasar en clase, con compañeros o en un grupo de estudio.</p></section>`;
 
-const contenidoFicha = (f) => `<section><h2>Para qué sirve</h2><p>${f.nombre} pertenece al grupo de ${f.clase.toLowerCase()}. ${f.para}</p></section>
+const contenidoFicha = (f) => htmlDeFichaAmpliada(f.slug) || `<section><h2>Para qué sirve</h2><p>${f.nombre} pertenece al grupo de ${f.clase.toLowerCase()}. ${f.para}</p></section>
 <section><h2>Cuidados importantes</h2><ul>${f.cuidados.map((t) => `<li>${t}</li>`).join('')}</ul></section>
 <section><h2>Efectos secundarios frecuentes</h2><ul>${f.efectos.map((t) => `<li>${t}</li>`).join('')}</ul><p>No es una lista completa. Consulta el prospecto y avisa a tu equipo de salud.</p></section>
 <section><h2>Cuándo consultar</h2><p>Consulta si tienes una reacción intensa, un síntoma nuevo, fiebre, dificultad para respirar, sangrado o desmayo. No cambies la dosis ni suspendas por tu cuenta.</p></section>
