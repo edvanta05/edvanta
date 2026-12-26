@@ -52,12 +52,12 @@ Todos los cursos nacen en **borrador**. Se publican cuando sus clases estén esc
 1. **Ficha de la lidocaína en parche.** Resolver con el titular las dos contradicciones de la tabla: la edad mínima y el número de parches y horas.
 2. **Indicaciones aprobadas en Colombia.** Revisar en el CUM del INVIMA el registro de la liraglutida de referencia y el de cada molécula. Las clases de la unidad 4 citan lo que diga el registro.
 3. **Decisión 516 de la CAN.** Leer su texto para la unidad 2 del curso de cosméticos.
-4. **Resolución 1896 de 2023.** Ya la citan los cursos de la Escuela de Marketing. Hay que comprobar qué dice sobre la información a profesionales y la visita médica para la unidad 4 de cada curso.
+4. **Resolución 1896 de 2023 frente al Decreto 334 de 2022.** Leídos los artículos 3, 7, 10, 11 y 21 de la resolución; la clase 1 de liraglutida ya los cita. Queda una duda para el área regulatoria: el parágrafo del artículo 11 del decreto prohíbe la información y la publicidad de venta con fórmula en «plataformas digitales» y «aplicaciones de mensajería instantánea», y el artículo 10 de la resolución permite la publicidad digital individualizada («mailing; mensaje de texto») y las plataformas con clave y validación del acceso. La clase lo presenta así y le pide al visitador consultar al área regulatoria antes de usar un canal digital. La unidad 4 de cada curso necesita la respuesta.
 5. **¿Uno o dos cursos de cosméticos?** Hoy hay un solo par (cosméticos en general, con el aceite relajante como caso). Si la carpeta «Cosméticos» trae otros productos, se puede separar.
 
 ## Orden de escritura
 
-1. Unidad 1 del curso de liraglutida para visitadores médicos: es el primer lanzamiento de la hoja de seguimiento.
+1. Unidad 1 del curso de liraglutida para visitadores médicos: es el primer lanzamiento de la hoja de seguimiento. **Escrita** el 26-dic-2026: tres clases en `contenido/experiencias/liraglutida-visita-1/`, migración `278_clases_texto_liraglutida_visita_1.sql`, 7 figuras CC BY de PMC y 21 fuentes de 2021 a 2026: 19 artículos y páginas de la OMS, y dos normas. El curso sigue en borrador.
 2. Las demás unidades de liraglutida y su curso para pacientes.
 3. Los demás productos, en el orden de la hoja «Seguimiento de productos».
 4. La página para instituciones (`/instituciones/visitadores-medicos`) y la sección de cursos de «Mi tratamiento» en Edvanta Contigo, cuando haya cursos publicados que mostrar.
