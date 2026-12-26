@@ -370,14 +370,29 @@ En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
   cambiado (`PUT /api/admin/ebooks/<id>`). Los PDF nunca van al repositorio
   (es público).
 
-#### Token de subida (permisos mínimos)
+#### Código de subida desde el panel (lo más fácil)
+
+En `/aula/admin` (inicio del panel), la tarjeta «Subir ebooks a la tienda»
+tiene el botón «Generar código». El código dura 6 horas, solo lo aceptan las
+dos rutas de subida (cabecera `x-ebooks-token`), queda en la bitácora
+(`ebooks.codigo_subida`) y vence solo: no se guarda en ningún lado. Se firma
+con una clave derivada de `EBOOKS_SECRET` o `JWT_SECRET`
+(`crearCodigoDeSubida` en `api/lib/ebooks.js`; ruta en
+`api/routes/aula/admin-ebooks.js`). Quien sube lo usa así:
+`EBOOKS_UPLOAD_TOKEN=<código> npm run ebooks:subir`, o guardado como secreto
+de red de la sesión para `api.edvanta.co`.
+
+#### Token de subida por variables (alternativa)
 
 Para subir no hace falta el `ADMIN_TOKEN`, que abre pedidos, Aula y Contigo
-Alto Costo. Hay un token que solo aceptan las dos rutas de arriba:
+Alto Costo. También hay un token por variables que solo aceptan las dos
+rutas de arriba:
 
 1. Generar un valor aleatorio de 32 caracteres o más (por ejemplo,
    `openssl rand -hex 32`, o el generador del gestor de contraseñas).
-2. En las variables del servicio de la API: `EBOOKS_UPLOAD_TOKEN=<valor>` y
+2. En las variables de la API (secreto `edvanta/api/produccion` de AWS
+   Secrets Manager, us-east-1; `deploy/aws-ec2/cargar-secretos.sh`):
+   `EBOOKS_UPLOAD_TOKEN=<valor>` y
    `EBOOKS_UPLOAD_HASTA=<fecha y hora ISO>`, por ejemplo
    `2026-12-28T23:59:00-05:00`. Reiniciar la API. `/api/health` muestra
    `ebooks_upload_token: activo hasta …` (nunca el valor).
