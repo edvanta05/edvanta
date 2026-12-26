@@ -9,7 +9,8 @@ import {
 } from '../lib/ebooks.js';
 import { EBOOKS_A_LA_VENTA } from '../lib/ebooks-a-la-venta.js';
 import { getServerProduct } from '../lib/catalog.js';
-import { crearRutasDeEbooks } from '../routes/ebooks.js';
+import { crearRutasDeEbooks, estadoDelTokenDeSubida } from '../routes/ebooks.js';
+import { listOrdersRoute } from '../routes/list-orders.js';
 
 const creadas = vi.hoisted(() => []);
 vi.mock('mercadopago', () => ({
@@ -137,5 +138,66 @@ describe('subir, cobrar y descargar', () => {
     const ajeno = await fetch(`${base}/api/ebooks/descargar?t=${firmarDescarga({ pago: 777, id: idsDeEbooks()[1] })}`);
     expect(ajeno.status).toBe(403);
     expect(esEbook(ID)).toBe(true);
+  });
+});
+
+describe('el token de subida de ebooks (permisos mínimos y con vencimiento)', () => {
+  const T = 'x'.repeat(20) + 'token-de-subida-de-prueba-0123456789';
+  const HASTA = '2026-12-28T23:59:00-05:00';
+  const env = { EBOOKS_UPLOAD_TOKEN: T, EBOOKS_UPLOAD_HASTA: HASTA };
+  let reloj = Date.parse('2026-12-27T10:00:00-05:00');
+  let srv;
+  let url;
+
+  beforeAll(async () => {
+    const app = express();
+    app.use('/api', crearRutasDeEbooks({ query: async () => ({ rows: [] }), adminToken: 'admin-prueba', env, ahora: () => reloj }));
+    await new Promise((ok) => { srv = app.listen(0, ok); });
+    url = `http://127.0.0.1:${srv.address().port}`;
+  });
+  afterAll(async () => { await new Promise((ok) => srv.close(ok)); });
+
+  it('solo se activa con 32 caracteres o más y una fecha de vencimiento futura', () => {
+    const ahora = Date.parse('2026-12-27T10:00:00-05:00');
+    expect(estadoDelTokenDeSubida({}, ahora)).toMatchObject({ activo: false, estado: 'missing' });
+    expect(estadoDelTokenDeSubida({ EBOOKS_UPLOAD_TOKEN: 'corto', EBOOKS_UPLOAD_HASTA: HASTA }, ahora).activo).toBe(false);
+    expect(estadoDelTokenDeSubida({ EBOOKS_UPLOAD_TOKEN: T }, ahora).estado).toMatch(/falta EBOOKS_UPLOAD_HASTA/);
+    expect(estadoDelTokenDeSubida(env, Date.parse('2026-12-29T00:00:00-05:00')).estado).toMatch(/^vencido/);
+    const activo = estadoDelTokenDeSubida(env, ahora);
+    expect(activo.activo).toBe(true);
+    expect(activo.estado).toMatch(/^activo hasta /);
+    expect(activo.estado).not.toContain(T);
+  });
+
+  it('con x-ebooks-token lee el estado y sube un PDF', async () => {
+    reloj = Date.parse('2026-12-27T10:00:00-05:00');
+    const id = idsDeEbooks()[2];
+    const estado = await fetch(`${url}/api/admin/ebooks`, { headers: { 'x-ebooks-token': T } });
+    expect(estado.status).toBe(200);
+    const up = await fetch(`${url}/api/admin/ebooks/${id}`, { method: 'PUT', headers: { 'Content-Type': 'application/pdf', 'x-ebooks-token': T }, body: PDF });
+    expect(up.status).toBe(200);
+  });
+
+  it('no sirve como ADMIN_TOKEN, ni con otro valor, ni vencido', async () => {
+    reloj = Date.parse('2026-12-27T10:00:00-05:00');
+    const comoAdmin = await fetch(`${url}/api/admin/ebooks`, { headers: { 'x-admin-token': T } });
+    expect(comoAdmin.status).toBe(401);
+    const otro = await fetch(`${url}/api/admin/ebooks`, { headers: { 'x-ebooks-token': `${T}x` } });
+    expect(otro.status).toBe(401);
+    reloj = Date.parse('2026-12-29T00:00:01-05:00');
+    const vencido = await fetch(`${url}/api/admin/ebooks/${idsDeEbooks()[2]}`, { method: 'PUT', headers: { 'Content-Type': 'application/pdf', 'x-ebooks-token': T }, body: PDF });
+    expect(vencido.status).toBe(401);
+  });
+
+  it('no abre el listado de pedidos', async () => {
+    process.env.ADMIN_TOKEN = 'admin-prueba';
+    try {
+      const r = { status: 200 };
+      const res = { status(s) { r.status = s; return this; }, json() { return this; }, set() { return this; }, setHeader() {} };
+      await listOrdersRoute({ method: 'GET', url: '/api/list-orders', headers: { host: 'api.edvanta.co', 'x-ebooks-token': T } }, res);
+      expect(r.status).toBe(401);
+    } finally {
+      delete process.env.ADMIN_TOKEN;
+    }
   });
 });

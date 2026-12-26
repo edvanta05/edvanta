@@ -3,12 +3,19 @@
  * cobrar y entregar (api/routes/ebooks.js). Solo sube los que faltan o
  * cambiaron (compara la huella SHA-256 con la del servidor).
  *
- *   ADMIN_TOKEN=… node scripts/ebooks/subir-ebooks.mjs [--api https://api.edvanta.co] [--solo slug] [--prueba]
+ *   node scripts/ebooks/subir-ebooks.mjs [--api https://api.edvanta.co] [--solo slug] [--prueba]
  *   (la API vive en api.edvanta.co: el sitio edvanta.co es estático en Amplify
  *   y no atiende /api/*)
  *
- * --prueba dice qué subiría sin subir nada. Los PDF salen de
- * salida/ebooks/pdf/<colección>/<ebook>.pdf (npm run ebooks).
+ * Se autentica con el token de subida de ebooks (cabecera x-ebooks-token,
+ * EBOOKS_UPLOAD_TOKEN), que solo abre estas rutas y vence en
+ * EBOOKS_UPLOAD_HASTA. Si no está en el entorno, se manda uno de relleno
+ * que el proxy de la sesión reemplaza por el guardado. Con ADMIN_TOKEN en el
+ * entorno usa ese en su lugar (no recomendado: abre mucho más).
+ *
+ * --prueba dice qué subiría sin subir nada (solo lee el estado).
+ * --paralelo N sube N a la vez (1 por defecto, para no cargar la API).
+ * Los PDF salen de salida/ebooks/pdf/<colección>/<ebook>.pdf.
  */
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync } from 'node:fs';
@@ -20,8 +27,11 @@ const arg = (n, d = null) => { const i = process.argv.indexOf(n); return i > 0 ?
 const API = String(arg('--api', process.env.EDVANTA_API || 'https://api.edvanta.co')).replace(/\/+$/, '');
 const SOLO = arg('--solo');
 const PRUEBA = process.argv.includes('--prueba');
-// Sin token propio se manda uno de relleno: un proxy que guarda la clave la pone.
-const TOKEN = process.env.ADMIN_TOKEN || 'clave-en-el-proxy';
+const PARALELO = Math.max(1, Math.min(4, Number(arg('--paralelo', 1)) || 1));
+// Sin token en el entorno se manda uno de relleno: el proxy pone el guardado.
+const CABECERA = process.env.ADMIN_TOKEN
+  ? { 'x-admin-token': process.env.ADMIN_TOKEN }
+  : { 'x-ebooks-token': process.env.EBOOKS_UPLOAD_TOKEN || 'clave-en-el-proxy' };
 
 const { ebooksALaVenta } = await import(pathToFileURL(path.join(RAIZ, 'src/data/ebooks/catalogo.js')).href);
 const ebooks = ebooksALaVenta().filter((e) => !SOLO || e.slug === SOLO);
@@ -29,7 +39,7 @@ const ebooks = ebooksALaVenta().filter((e) => !SOLO || e.slug === SOLO);
 const pedir = async (ruta, opciones = {}, intentos = 4) => {
   for (let i = 1; ; i++) {
     try {
-      const r = await fetch(`${API}${ruta}`, { ...opciones, headers: { 'x-admin-token': TOKEN, ...(opciones.headers || {}) } });
+      const r = await fetch(`${API}${ruta}`, { ...opciones, headers: { ...CABECERA, ...(opciones.headers || {}) } });
       if (r.status >= 500 && i < intentos) throw new Error(`HTTP ${r.status}`);
       return r;
     } catch (e) {
@@ -71,6 +81,6 @@ const trabajar = async () => {
     }
   }
 };
-await Promise.all([trabajar(), trabajar(), trabajar()]);
+await Promise.all(Array.from({ length: PARALELO }, trabajar));
 console.log(`Listo: ${subidos} subidos, ${iguales} sin cambios, ${fallos} con error.`);
 if (fallos || faltan) process.exitCode = 1;

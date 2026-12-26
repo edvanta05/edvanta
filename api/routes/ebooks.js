@@ -5,11 +5,22 @@
  *    GET  /api/ebooks/disponibles        Ids con PDF listo (la página de
  *                                        venta muestra «Comprar» o WhatsApp)
  *    GET  /api/ebooks/descargar?t=…      Descarga con el enlace del correo
- *    GET  /api/admin/ebooks              Estado de cada PDF (x-admin-token)
- *    PUT  /api/admin/ebooks/:id          Sube o reemplaza un PDF (x-admin-token,
- *                                        cuerpo application/pdf)
+ *    GET  /api/admin/ebooks              Estado de cada PDF
+ *    PUT  /api/admin/ebooks/:id          Sube o reemplaza un PDF (cuerpo
+ *                                        application/pdf)
+ *
+ *  Las dos rutas de administración aceptan:
+ *   - x-admin-token: el ADMIN_TOKEN de siempre, o
+ *   - x-ebooks-token: un token de subida que SOLO sirve aquí. Se activa con
+ *     EBOOKS_UPLOAD_TOKEN (32 caracteres o más) y EBOOKS_UPLOAD_HASTA (fecha
+ *     y hora ISO, p. ej. 2026-12-28T23:59:00-05:00): pasada esa hora deja de
+ *     funcionar aunque siga puesto. Ninguna otra ruta lo acepta. Así se
+ *     pueden subir los PDF sin entregar el ADMIN_TOKEN, que abre pedidos,
+ *     Aula y Contigo Alto Costo.
+ *  Cada subida queda en el registro (id, tamaño, huella y quién la hizo).
  * ============================================================
  */
+import { timingSafeEqual } from 'node:crypto';
 import express from 'express';
 import {
   ebookALaVenta, ebooksConPdf, esEbook, guardarPdf, idsDeEbooks, leerDescarga, leerPdf,
@@ -17,6 +28,27 @@ import {
 } from '../lib/ebooks.js';
 
 const WHATSAPP = 'https://wa.me/573006332244';
+const LARGO_MINIMO_DEL_TOKEN = 32;
+
+const igual = (a, b) => {
+  const x = Buffer.from(String(a));
+  const y = Buffer.from(String(b));
+  return x.length === y.length && timingSafeEqual(x, y);
+};
+
+/**
+ * Si el token de subida de ebooks sirve ahora. `estado` es lo que muestra
+ * /api/health (nunca el valor).
+ */
+export function estadoDelTokenDeSubida(env = process.env, ahora = Date.now()) {
+  const token = String(env.EBOOKS_UPLOAD_TOKEN || '');
+  if (!token) return { activo: false, estado: 'missing' };
+  if (token.length < LARGO_MINIMO_DEL_TOKEN) return { activo: false, estado: `inactivo: menos de ${LARGO_MINIMO_DEL_TOKEN} caracteres` };
+  const hasta = Date.parse(String(env.EBOOKS_UPLOAD_HASTA || ''));
+  if (!Number.isFinite(hasta)) return { activo: false, estado: 'inactivo: falta EBOOKS_UPLOAD_HASTA' };
+  if (hasta <= ahora) return { activo: false, estado: `vencido el ${new Date(hasta).toISOString()}` };
+  return { activo: true, estado: `activo hasta ${new Date(hasta).toISOString()}`, token };
+}
 const MAX_PDF = 40 * 1024 * 1024;
 
 function paginaDeAviso(res, estado, titulo, texto) {
@@ -27,13 +59,16 @@ function paginaDeAviso(res, estado, titulo, texto) {
 <p><a href="${WHATSAPP}?text=${encodeURIComponent('Hola, necesito ayuda con la descarga de mi ebook.')}" style="color:#0b6b6e;font-weight:700">Escríbenos por WhatsApp</a> · <a href="https://edvanta.co/ebooks" style="color:#0b6b6e">Ver los ebooks</a></p></body></html>`);
 }
 
-export function crearRutasDeEbooks({ query, adminToken = process.env.ADMIN_TOKEN } = {}) {
+export function crearRutasDeEbooks({ query, adminToken = process.env.ADMIN_TOKEN, env = process.env, ahora = () => Date.now() } = {}) {
   const router = express.Router();
 
-  const soloAdmin = (req, res, next) => {
-    const token = req.headers['x-admin-token'];
-    if (!adminToken || !token || token !== adminToken) return res.status(401).json({ error: 'No autorizado' });
-    return next();
+  const paraSubir = (req, res, next) => {
+    const admin = req.headers['x-admin-token'];
+    if (adminToken && admin && igual(admin, adminToken)) { req.quienSube = 'admin'; return next(); }
+    const subida = req.headers['x-ebooks-token'];
+    const t = estadoDelTokenDeSubida(env, ahora());
+    if (t.activo && subida && igual(subida, t.token)) { req.quienSube = 'token de subida'; return next(); }
+    return res.status(401).json({ error: 'No autorizado' });
   };
 
   router.get('/ebooks/disponibles', async (_req, res) => {
@@ -79,7 +114,7 @@ export function crearRutasDeEbooks({ query, adminToken = process.env.ADMIN_TOKEN
     console.log(JSON.stringify({ msg: 'descarga de ebook', ebook: datos.id, pago: datos.pago }));
   });
 
-  router.get('/admin/ebooks', soloAdmin, async (_req, res) => {
+  router.get('/admin/ebooks', paraSubir, async (_req, res) => {
     const ids = idsDeEbooks();
     const estado = [];
     for (let i = 0; i < ids.length; i += 16) {
@@ -91,7 +126,7 @@ export function crearRutasDeEbooks({ query, adminToken = process.env.ADMIN_TOKEN
     res.json({ total: ids.length, subidos: estado.filter((e) => e.subido).length, ebooks: estado });
   });
 
-  router.put('/admin/ebooks/:id', soloAdmin, express.raw({ type: 'application/pdf', limit: MAX_PDF }), async (req, res) => {
+  router.put('/admin/ebooks/:id', paraSubir, express.raw({ type: 'application/pdf', limit: MAX_PDF }), async (req, res) => {
     const { id } = req.params;
     if (!ebookALaVenta(id)) return res.status(404).json({ error: `«${id}» no es un ebook a la venta` });
     const buf = req.body;
@@ -100,6 +135,7 @@ export function crearRutasDeEbooks({ query, adminToken = process.env.ADMIN_TOKEN
     }
     try {
       const registro = await guardarPdf(id, buf);
+      console.log(JSON.stringify({ level: 'info', msg: 'PDF de ebook subido', id, size: registro.size, sha256: registro.sha256, por: req.quienSube }));
       return res.json(registro);
     } catch (e) {
       console.error('[ebooks] Guardar PDF:', e.message);
