@@ -12,7 +12,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Btn } from '../../components/edvanta/ui';
-import { cursoDelCertificado, estadoDelCertificado, estudiaGratis } from '../certificadoEstado';
+import { cursoDelCertificado, estadoDelCertificado, estudiaGratis, medirActivar } from '../certificadoEstado';
 import { useComprarCurso } from '../../lib/useComprarCurso';
 
 const pesos = (n) => `$${Number(n).toLocaleString('es-CO')}`;
@@ -36,13 +36,13 @@ export default function BarraCertificado({ courseId, cursoSlug, muestra = false 
       <p className="aula-barra-cert__texto">
         {muestra ? (
           <>
-            <b>Estás en la muestra gratis: la primera unidad completa.</b>{' '}
-            <span className="aula-barra-cert__detalle">Todas las clases, evaluaciones, foros y tu certificado por </span>
+            <b>Sigue con un docente a tu lado.</b>{' '}
+            <span className="aula-barra-cert__detalle">Todas las clases, revisión de tus actividades, respuesta a tus dudas y certificado por </span>
           </>
         ) : (
           <>
-            <b>Tu curso aún no incluye el certificado.</b>{' '}
-            <span className="aula-barra-cert__detalle">Curso completo, certificado, revisión de actividades y acompañamiento por </span>
+            <b>Estudia con un docente a tu lado.</b>{' '}
+            <span className="aula-barra-cert__detalle">Revisión de tus actividades, respuesta a tus dudas y certificado por </span>
           </>
         )}
         <b>{pesos(p.precio)}</b>
@@ -54,8 +54,8 @@ export default function BarraCertificado({ courseId, cursoSlug, muestra = false 
         )}
         {cursoSlug && <span className="aula-barra-cert__detalle"> · <Link to={`/${cursoSlug}/inscripcion`}>Comparar</Link></span>}
       </p>
-      <Btn variant="gradient" size="sm" onClick={() => comprar(cursoDelCertificado(courseId, d, cursoSlug))}>
-        Estudiar con certificado
+      <Btn variant="gradient" size="sm" onClick={() => { medirActivar('aula_barra', courseId); comprar(cursoDelCertificado(courseId, d, cursoSlug)); }}>
+        Activar mi certificado
       </Btn>
     </div>
   );

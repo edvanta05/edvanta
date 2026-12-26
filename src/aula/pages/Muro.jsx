@@ -7,6 +7,7 @@
  * semana, la idea de la semana, preguntas que esperan respuesta, colegas
  * para seguir y salas.
  */
+import { useNombre } from '../components/AyudaWhatsApp';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import {
@@ -126,6 +127,7 @@ function SalasParaTi({ salas }) {
 /* ── La página ────────────────────────────────────────────── */
 
 export default function Muro() {
+  const nombre = useNombre();
   const toast = useToast();
   const [params, setParams] = useSearchParams();
   const una = /^\d+$/.test(params.get('p') || '') ? params.get('p') : null;
@@ -218,7 +220,7 @@ export default function Muro() {
 
   return (
     <main className="bd rs-muro">
-      <section className="hi" ref={arriba}><div><h1>Muro</h1><p>Tu red profesional: comparte lo que aprendes, pregunta y ayuda a tus colegas.</p></div></section>
+      <section className="hi" ref={arriba}><div><h1>Muro</h1><p>{nombre ? `Hola, ${nombre}. ` : ''}Cuéntales a tus colegas qué estás aprendiendo o pregúntales lo que necesites.</p></div></section>
       <div className="c2">
         <div className="cl">
           {una ? <Link className="lk" to="/aula/muro">Ver todo el muro<ArrowRight className="i" aria-hidden="true" /></Link> : (

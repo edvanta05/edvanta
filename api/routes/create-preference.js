@@ -14,6 +14,7 @@ import { query } from '../db.js';
 import { getServerProduct } from '../lib/catalog.js';
 import { CATEGORIA_DIGITAL, crearConMedio, DESCRIPTOR, impuestosMP, itemMP, pagadorMP } from '../lib/mp-preferencia.js';
 import { SIN_ENTREGA, tieneEntrega } from '../lib/descargas.js';
+import { esEbook, pdfListo } from '../lib/ebooks.js';
 
 export async function createPreferenceRoute(req, res) {
   if (req.method !== 'POST') {
@@ -43,8 +44,10 @@ export async function createPreferenceRoute(req, res) {
         error: `Producto no disponible: ${id || '(sin id)'}`,
       });
     }
-    // Sin archivo que entregar no se cobra (lib/descargas.js).
-    if (!tieneEntrega(serverProduct.id)) {
+    // Sin archivo que entregar no se cobra: lib/descargas.js para los kits;
+    // para los ebooks, su PDF en el almacenamiento privado (lib/ebooks.js).
+    const listo = esEbook(serverProduct.id) ? await pdfListo(serverProduct.id) : tieneEntrega(serverProduct.id);
+    if (!listo) {
       return res.status(409).json({ code: 'sin_entrega', error: SIN_ENTREGA(serverProduct.name) });
     }
     if (productIds.includes(serverProduct.id)) continue; // un archivo se compra una vez

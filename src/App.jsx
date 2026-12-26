@@ -19,6 +19,8 @@ const AdminEdvantaContent = lazy(() => import('./pages/AdminEdvantaContent'));
 const AdminDesign = lazy(() => import('./pages/AdminDesign'));
 const AdminAuditoriaDiseno = lazy(() => import('./pages/AdminAuditoriaDiseno'));
 const GuiaVenta = lazy(() => import('./pages/GuiaVenta'));
+const EbooksTienda = lazy(() => import('./pages/ebooks/EbooksTienda'));
+const EbookVenta = lazy(() => import('./pages/ebooks/EbookVenta'));
 const EncuestaArea = lazy(() => import('./pages/EncuestaArea'));
 const Unete = lazy(() => import('./pages/Unete'));
 const Ofertas = lazy(() => import('./pages/Ofertas'));
@@ -385,6 +387,9 @@ export default function App() {
             dentro del sitio. */}
         <Route path="/curso/:id" element={<FichaDeCurso modo="propio" />} />
         <Route path="/guia/:slug" element={<GuiaVenta />} />
+        {/* Biblioteca Edvanta en ebooks: tienda y página de cada ebook (Mercado Pago) */}
+        <Route path="/ebooks" element={<EbooksTienda />} />
+        <Route path="/ebooks/:slug" element={<EbookVenta />} />
         <Route path="/encuesta/:area" element={<EncuestaArea />} />
         <Route path="/unete/:publico" element={<Unete />} />
         <Route path="/ofertas" element={<Ofertas />} />

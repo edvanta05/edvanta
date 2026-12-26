@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { get } from '../../api';
 import { useAsync } from '../../hooks';
+import { AyudaDeKarla, useNombre } from '../../components/AyudaWhatsApp';
 import { useCourseData } from './CursoParticipante';
 import {
   Acciones, Anillo, Aviso, Barra, Boton, Cargando, Fallo, MarcoDeEntregas, Pildora, contar, fechaCorta, nota, plazoDe,
@@ -204,6 +205,7 @@ function ComoSeCalcula({ grade }) {
 
 export default function EvaluacionCurso() {
   const { data, courseId, rutas } = useCourseData();
+  const nombre = useNombre();
   const vista = useAsync(({ signal }) => get(`/me/courses/${courseId}/pedagogy`, { signal }), [courseId]);
   const [filtro, setFiltro] = useState('todo');
   const p = vista.data;
@@ -241,7 +243,8 @@ export default function EvaluacionCurso() {
       sobre={data.snapshot.course.title}
       iconoSobre={Layers}
       titulo="Tus entregas"
-      bajada="Los quizzes, las actividades y los foros del curso en un solo lugar: lo que te falta, lo que está en revisión y tu nota."
+      bajada={<><b>{nombre ? `Hola, ${nombre}.` : 'Hola.'}</b> Te doy la bienvenida a tus entregas. Aquí encontrarás tus quizzes, actividades y foros, con lo que te falta y tu nota.</>}
+      saludo={<AyudaDeKarla origen="entregas" curso={data.snapshot.course.title} lugar="Tus entregas">¿Alguna duda? Soy Karla.</AyudaDeKarla>}
     >
       {vista.loading && !p && <Cargando texto="Cargando tus entregas…" />}
       {vista.error && !p && <Fallo error={vista.error} onReintentar={vista.reload} />}

@@ -39,7 +39,7 @@ export default function Cuenta() {
   const { fields, general } = errorsFrom(error);
   return (
     <div className="mx-auto max-w-2xl">
-      <PageHeader title="Mi cuenta" description="Tus datos de acceso al aula." />
+      <PageHeader title="Mi cuenta" description={`${user.firstName}, aquí cambias tu contraseña y revisas tus datos.`} />
       <div className="flex flex-col gap-5">
         <Card title="Datos">
           <dl className="grid gap-4 text-sm sm:grid-cols-2">

@@ -9,7 +9,30 @@
  * ============================================================
  */
 
+/**
+ * El argumento de venta (pedido de Karla, 26-dic-2026): el acompañamiento
+ * pedagógico. Son dos cosas concretas y confirmadas, la revisión de las
+ * actividades y las dudas por WhatsApp; el certificado es el resultado.
+ */
+export const ACOMPANAMIENTO = {
+  titulo: 'Estudia con un docente a tu lado',
+  texto: 'Un docente revisa tus actividades, te dice qué mejorar y resuelve tus dudas por WhatsApp. Al terminar, emites tu certificado.',
+};
+
 export const BENEFICIOS_CERTIFICADO = [
+  {
+    id: 'revision',
+    titulo: 'Revisión de tus actividades',
+    texto: 'Un docente revisa tus entregas y te da retroalimentación.',
+    confirmado: true,
+  },
+  {
+    id: 'acompanamiento',
+    titulo: 'Tus dudas, resueltas',
+    texto: 'Escribes por WhatsApp y Karla o un docente te responde en 48 horas hábiles.',
+    // Confirmado por la propietaria el 18-nov-2026.
+    confirmado: true,
+  },
   {
     id: 'certificado',
     titulo: 'Certificado de aprobación de Edvanta',
@@ -28,19 +51,6 @@ export const BENEFICIOS_CERTIFICADO = [
     texto: 'Lo descargas desde tu aula y lo agregas a tu perfil con un clic.',
     confirmado: true,
   },
-  {
-    id: 'acompanamiento',
-    titulo: 'Acompañamiento personalizado',
-    texto: 'Por WhatsApp con Karla o un docente: respuesta en 48 horas hábiles.',
-    // Confirmado por la propietaria el 18-nov-2026.
-    confirmado: true,
-  },
-  {
-    id: 'revision',
-    titulo: 'Revisión de tus actividades',
-    texto: 'Un docente revisa tus entregas y te da retroalimentación.',
-    confirmado: true,
-  },
 ];
 
 export const beneficiosVigentes = () => BENEFICIOS_CERTIFICADO.filter((b) => b.confirmado);
@@ -52,11 +62,11 @@ export const beneficiosVigentes = () => BENEFICIOS_CERTIFICADO.filter((b) => b.c
  * demás clases, el video y el inicio. La columna `gratis` es esa prueba.
  */
 export const COMPARATIVA_CAMINOS = [
+  { id: 'revision', titulo: 'Revisión de tus actividades', detalle: 'Un docente revisa tus entregas y te da retroalimentación', certificado: true, gratis: false },
+  { id: 'acompanamiento', titulo: 'Tus dudas, resueltas', detalle: 'Por WhatsApp con Karla o un docente, en 48 horas hábiles', certificado: true, gratis: false },
   { id: 'primera', titulo: 'Primera unidad completa', detalle: 'Para conocer el curso antes de pagar', certificado: true, gratis: true },
   { id: 'contenido', titulo: 'Todas las clases del curso', detalle: 'A tu ritmo, en el celular o el computador', certificado: true, gratis: false },
   { id: 'quices', titulo: 'Quices, actividades y foros', detalle: 'En todas las unidades del curso', certificado: true, gratis: false },
-  { id: 'revision', titulo: 'Revisión de tus actividades', detalle: 'Un docente revisa tus entregas y te da retroalimentación', certificado: true, gratis: false },
-  { id: 'acompanamiento', titulo: 'Acompañamiento personalizado', detalle: 'Por WhatsApp con Karla o un docente, en 48 horas hábiles', certificado: true, gratis: false },
   { id: 'certificado', titulo: 'Certificado de aprobación de Edvanta', detalle: 'Con tu nombre, el curso y sus horas', certificado: true, gratis: false },
   { id: 'verificable', titulo: 'Código y QR verificables', detalle: 'Cualquier empleador lo comprueba en edvanta.co/certificados', certificado: true, gratis: false },
   { id: 'linkedin', titulo: 'PDF y LinkedIn', detalle: 'Lo descargas y lo agregas a tu perfil', certificado: true, gratis: false },

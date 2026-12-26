@@ -10,6 +10,7 @@ import { ArrowLeft, CalendarClock, Eye, Lock, SearchX } from 'lucide-react';
 import { get, post } from '../../api';
 import { useAsync } from '../../hooks';
 import { direccionVigente, rutasDelCurso } from '../../rutas';
+import { AyudaFlotante, BotonAyuda } from '../../components/AyudaWhatsApp';
 import { useAulaSessionOptional } from '../../session';
 import { Button } from '../../ui/Button';
 import { PageLoader } from '../../ui/States';
@@ -50,8 +51,11 @@ function Unavailable({ error, courseId }) {
           {admin && !courseId && <Button icon={ArrowLeft} to="/aula/admin/cursos">Ir a los cursos</Button>}
           {!admin && <Button icon={ArrowLeft} to="/aula">Volver a Mi aula</Button>}
         </div>
-        {!admin && error.status === 404 && (
-          <p className="text-xs text-[var(--aula-muted)]">Si crees que deberías tenerlo, escribe a quien coordina tu capacitación.</p>
+        {!admin && (
+          <>
+            <p className="mt-3 text-sm text-[var(--aula-text)]">¿Deberías tener este curso? Escríbeme y lo revisamos.</p>
+            <BotonAyuda origen="sin-acceso" />
+          </>
         )}
       </div>
     </div>
@@ -147,6 +151,7 @@ export default function CursoParticipante() {
   return (
     <Suspense fallback={<PageLoader />}>
       <Outlet context={{ data: course.data, reload: course.reload, applyProgress, setVideoProgress, courseId, rutas }} />
+      <AyudaFlotante curso={course.data.snapshot.course.title} />
     </Suspense>
   );
 }

@@ -13,6 +13,7 @@
  *  Se monta solo al abrirla: la ficha no depende de que haya sesión.
  * ============================================================
  */
+import { waLink } from '../../../config/links';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Check, X } from 'lucide-react';
@@ -214,7 +215,7 @@ export default function VentanaCuenta({ destino, onCerrar }) {
             <BotonAccion type="submit" tono="s" cargando={ocupado && !yendo} disabled={ocupado} espera="Creando tu cuenta…">Crear cuenta con mi correo</BotonAccion>
             </>
             )}
-            {!supabaseConfigured && <p className="dl-e" role="alert">El registro no está disponible en este momento. Escríbenos por WhatsApp.</p>}
+            {!supabaseConfigured && <p className="dl-e" role="alert">El registro no está disponible en este momento. <a href={waLink('Hola, Karla. Quiero crear mi cuenta en Edvanta y no pude. ')} target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a>.</p>}
             <Link className="dl-y" to={entrar}>Ya tengo cuenta</Link>
           </form>
         )}

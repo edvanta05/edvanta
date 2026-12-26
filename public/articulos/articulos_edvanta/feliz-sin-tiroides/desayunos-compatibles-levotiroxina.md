@@ -289,7 +289,7 @@ Sin harina refinada, sin lácteos y sin soya. El plátano aporta dulzor natural 
 | Vitamina C | 45 mg |
 | Magnesio | 70 mg |
 
-### ¿Por qué es compatible?**
+### ¿Por qué es compatible?
 
 Este batido está formulado sin soya, sin lácteos y con una cantidad moderada de fibra. La piña y el jengibre aportan propiedades antiinflamatorias. Para más recetas de batidos, consulta nuestra [Guía de Jugos Funcionales para la Tiroides](/guia/jugos-digestivos-para-tu-tiroides).
 

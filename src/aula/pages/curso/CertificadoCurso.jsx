@@ -15,7 +15,8 @@ import {
 } from 'lucide-react';
 import GuiaRecomendada from '../../../components/curso/GuiaRecomendada';
 import { get, post } from '../../api';
-import { cursoDelCertificado } from '../../certificadoEstado';
+import { cursoDelCertificado, medirActivar } from '../../certificadoEstado';
+import { ACOMPANAMIENTO } from '../../../data/beneficiosCertificado';
 import { useComprarCurso } from '../../../lib/useComprarCurso';
 import { useAsync } from '../../hooks';
 import { Button } from '../../ui/Button';
@@ -23,6 +24,7 @@ import { Alert, ErrorState, LoadingBlock } from '../../ui/States';
 import { useToast } from '../../ui/Toast';
 import Diploma from '../../../components/edvanta/Diploma';
 import { enlaceDeLinkedin, urlDeVerificacion } from '../../../lib/certificado/formato';
+import { useNombre } from '../../components/AyudaWhatsApp';
 import { useCourseData } from './CursoParticipante';
 
 function Emitido({ c, onDescargar, descargando }) {
@@ -96,7 +98,7 @@ function PagoDelCertificado({ datos, courseId, cursoSlug }) {
   if (!pago?.requerido || pago.estado === 'pagado') return null;
   return (
     <div className="flex flex-col gap-3 rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white p-5">
-      <p className="text-sm font-bold">Precio del certificado</p>
+      <p className="text-lg font-bold text-[var(--aula-primary)]">{ACOMPANAMIENTO.titulo}</p>
       <p className="text-2xl font-extrabold text-[var(--aula-primary)]">{pesos(pago.precio)} <span className="text-sm font-semibold text-[var(--aula-muted)]">COP · pago único</span>
         {pago.conDescuento && pago.lista && (
           <span className="ml-2 text-base"><s className="font-semibold text-[var(--aula-muted)]">{pesos(pago.lista)}</s> <b className="text-[var(--ds-teal-strong)]">−{pago.descuentoPct} %</b></span>
@@ -108,14 +110,14 @@ function PagoDelCertificado({ datos, courseId, cursoSlug }) {
         </p>
       )}
       <p className="text-sm leading-6 text-[var(--aula-muted)]">
-        El curso es gratis; el certificado tiene costo. Puedes pagarlo ahora o cuando termines. Al completar el curso lo emites aquí mismo.
+        {ACOMPANAMIENTO.texto} Si lo activas desde ya, aprovechas la revisión en todas tus actividades.
       </p>
       {pago.estado === 'pendiente' && (
         <Alert tone="info" title="Tienes un pago en proceso">
           Si ya pagaste, Mercado Pago puede tardar unos minutos en confirmarlo: recarga esta página más tarde. Si no terminaste el pago, puedes intentarlo de nuevo.
         </Alert>
       )}
-      <Button icon={ShoppingCart} onClick={() => comprar(cursoDelCertificado(courseId, datos, cursoSlug))}>Estudiar con certificado</Button>
+      <Button icon={ShoppingCart} onClick={() => { medirActivar('aula_certificado', courseId); comprar(cursoDelCertificado(courseId, datos, cursoSlug)); }}>Activar mi certificado</Button>
     </div>
   );
 }
@@ -187,6 +189,7 @@ export default function CertificadoCurso() {
       .finally(() => vivo && setConfirmandoPayPal(false));
     return () => { vivo = false; };
   }, [volvioDePayPal, ordenPayPal]); // eslint-disable-line react-hooks/exhaustive-deps
+  const nombre = useNombre();
   const debePago = Boolean(d?.pago?.requerido && d.pago.estado !== 'pagado');
 
   return (
@@ -198,6 +201,7 @@ export default function CertificadoCurso() {
         <h1 className="mt-3 flex items-center gap-2 text-2xl font-extrabold text-[var(--aula-primary)]">
           <Award className="h-6 w-6" aria-hidden="true" /> Tu certificado de aprobación
         </h1>
+        <p className="mt-2 max-w-2xl text-[17px] leading-relaxed text-[var(--aula-text)]"><b>{nombre ? `Hola, ${nombre}.` : 'Hola.'}</b> {d?.certificado ? '¡Felicitaciones! Este es tu certificado: descárgalo y compártelo.' : 'Aquí ves lo que te falta y emites tu certificado al terminar.'}</p>
 
         <div className="mt-6">
           {estado.loading && !d && <LoadingBlock rows={3} label="Cargando tu certificado" />}

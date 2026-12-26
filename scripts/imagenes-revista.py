@@ -12,6 +12,10 @@
       crédito de la clase con ese registro: no se escribe de memoria.
   python3 -I scripts/imagenes-revista.py comprobar <paquete>
       Relee los artículos y avisa si algún crédito del registro no coincide.
+
+  Con <paquete> = ebooks, la imagen va a public/img/ebooks/revista/ y su
+  crédito a contenido/ebooks/imagenes.json (guías para pacientes de la
+  fábrica de ebooks, scripts/ebooks/fabricar-ebooks.mjs).
 """
 import io, json, os, re, sys, urllib.request
 import xml.etree.ElementTree as E
@@ -115,13 +119,21 @@ def bajar(pmc, archivo, carpeta):
     print(destino, Image.open(destino).size)
 
 
+def destino(paquete, nombre):
+    """(archivo webp, registro json, src público) de una imagen."""
+    if paquete == 'ebooks':
+        return (os.path.join(RAIZ, 'public', 'img', 'ebooks', 'revista', f'{nombre}.webp'),
+                os.path.join(RAIZ, 'contenido', 'ebooks', 'imagenes.json'), f'/img/ebooks/revista/{nombre}.webp')
+    return (os.path.join(RAIZ, 'public', 'img', 'clases', f'{nombre}.webp'),
+            os.path.join(RAIZ, 'contenido', 'experiencias', paquete, 'imagenes.json'), f'/img/clases/{nombre}.webp')
+
+
 def usar(paquete, pmc, archivo, nombre, *resto):
     from PIL import Image
     if not re.fullmatch(r'[a-z0-9-]+', nombre): raise SystemExit('El nombre va en minúsculas y con guiones.')
-    salida = os.path.join(RAIZ, 'public', 'img', 'clases', f'{nombre}.webp')
-    registro = os.path.join(RAIZ, 'contenido', 'experiencias', paquete, 'imagenes.json')
+    salida, registro, src = destino(paquete, nombre)
+    os.makedirs(os.path.dirname(salida), exist_ok=True)
     datos = json.load(open(registro)) if os.path.exists(registro) else {}
-    src = f'/img/clases/{nombre}.webp'
     if os.path.exists(salida) and src not in datos: raise SystemExit(f'Ya existe {salida}: usa otro nombre.')
     j, x = articulo(pmc)
     if x is None: raise SystemExit(f"Licencia {j.get('license_code')}: no se puede usar en un curso de pago.")
@@ -146,7 +158,7 @@ def usar(paquete, pmc, archivo, nombre, *resto):
 
 def comprobar(paquete):
     """Vuelve a leer cada artículo y compara su crédito con el registro."""
-    datos = json.load(open(os.path.join(RAIZ, 'contenido', 'experiencias', paquete, 'imagenes.json')))
+    datos = json.load(open(destino(paquete, 'x')[1]))
     def uno(par):
         src, r = par
         try: return src, r, credito(*articulo(r['pmcid']), r['credito']['fuente'].rsplit(', ', 1)[1])

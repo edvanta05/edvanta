@@ -371,7 +371,7 @@ export default function ActividadCurso() {
 
           {bloqueada && (
             <div className="ac-tu" id="mi-entrega">
-              <RecordatorioCertificado courseId={courseId} fijo titulo="Para enviar esta actividad, estudia con certificado" />
+              <RecordatorioCertificado courseId={courseId} fijo titulo="Activa tu certificado y un docente revisa esta actividad" />
             </div>
           )}
 
@@ -449,8 +449,8 @@ export default function ActividadCurso() {
 
               {sinRevision && (
                 <details className="ac-d">
-                  <summary>¿Quieres que un docente la califique?<ChevronDown className="i" aria-hidden="true" /></summary>
-                  <RecordatorioCertificado courseId={courseId} fijo titulo="Nota y comentarios de un docente" />
+                  <summary>¿Quieres que un docente revise tu trabajo?<ChevronDown className="i" aria-hidden="true" /></summary>
+                  <RecordatorioCertificado courseId={courseId} fijo titulo="Un docente lee tu trabajo y te dice qué mejorar" />
                 </details>
               )}
             </section>

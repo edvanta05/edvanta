@@ -5,10 +5,13 @@
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import {
-  BarChart3, Bell, ClipboardCheck, GraduationCap, KeyRound, LayoutDashboard, LifeBuoy, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
+  BarChart3, Bell, ClipboardCheck, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
 } from 'lucide-react';
 import GlobalSearch from '../../components/edvanta/GlobalSearch';
-import { EDVANTA_WHATSAPP_URL } from '../../config/links';
+import { waLink } from '../../config/links';
+import LogoWhatsApp from '../../components/edvanta/LogoWhatsApp';
+import { trackEvent } from '../../utils/analytics';
+import { AyudaFlotante, mensajeDeAyuda } from '../components/AyudaWhatsApp';
 import { get, post } from '../api';
 import { Avatar, Carga, cx, haceCuanto, inicialesDe } from '../comunidad/piezas';
 import { homeFor, useAulaSession } from '../session';
@@ -172,8 +175,8 @@ export default function MarcoAula({ children }) {
             <b>Aprender</b>
             {APRENDER.map((m) => <NavLink key={m.to} to={m.to}><m.Icono className="i" aria-hidden="true" />{m.texto}</NavLink>)}
           </nav>
-          <a className="ay" href={EDVANTA_WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
-            <LifeBuoy className="i" aria-hidden="true" /><span><b>¿Necesitas ayuda?</b>Escríbenos</span>
+          <a className="ay" href={waLink(mensajeDeAyuda({ nombre: user.firstName }))} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('whatsapp_click', { origen: 'aula-menu', ruta: pathname })}>
+            <LogoWhatsApp className="ayk-m" /><span><b>¿Tienes una duda?</b>Escríbele a Karla</span>
           </a>
         </aside>
         <div className="mn">
@@ -191,6 +194,7 @@ export default function MarcoAula({ children }) {
         </div>
       </div>
       <nav className="bt" aria-label="Aula, móvil">{enlaces(MENU.filter((m) => !m.soloLateral))}</nav>
+      <AyudaFlotante />
     </div>
   );
 }

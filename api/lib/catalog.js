@@ -13,8 +13,13 @@
  *    1) Crea el producto en src/data/products.js (o fst.js).
  *    2) Copia el mismo 'id' y 'price' aquí.
  *    3) Listo. create-preference.js lo reconocerá.
+ *
+ *  Los ebooks de la Biblioteca Edvanta no se escriben aquí: su precio
+ *  sale de ebooks-a-la-venta.js, que genera la fábrica de ebooks desde
+ *  contenido/ebooks/plan.mjs (PRECIO_EBOOK y PRECIOS).
  * ============================================================
  */
+import { ebookALaVenta } from './ebooks.js';
 export const CATALOG = {
   // ── Packs profesionales (Biblioteca KH) ──────────────────
   'atencion-farmaceutica':    { name: 'Kit de Atención Farmacéutica Pro',                  price: 44900 },
@@ -48,12 +53,13 @@ export const DEFAULT_CURRENCY = 'COP';
  */
 export function getServerProduct(id) {
   if (!id) return null;
-  const entry = CATALOG[String(id)];
+  const entry = CATALOG[String(id)] || ebookALaVenta(id);
   if (!entry) return null;
   return {
     id: String(id),
     name: entry.name,
     price: Number(entry.price),
     currency_id: entry.currency_id || DEFAULT_CURRENCY,
+    ...(entry.description ? { description: entry.description } : {}),
   };
 }

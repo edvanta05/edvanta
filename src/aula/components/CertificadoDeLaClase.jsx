@@ -8,7 +8,8 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
-import { cursoDelCertificado, estadoDelCertificado, estudiaGratis } from '../certificadoEstado';
+import { cursoDelCertificado, estadoDelCertificado, estudiaGratis, medirActivar } from '../certificadoEstado';
+import { ACOMPANAMIENTO } from '../../data/beneficiosCertificado';
 import { useComprarCurso } from '../../lib/useComprarCurso';
 
 const pesos = (n) => `$${Number(n).toLocaleString('es-CO')}`;
@@ -24,16 +25,16 @@ export function useCertificado(courseId, cursoSlug) {
     estadoDelCertificado(courseId).then((r) => { if (vivo) setD(r); });
     return () => { vivo = false; };
   }, [courseId]);
-  const pagar = () => comprar(cursoDelCertificado(courseId, d, cursoSlug));
+  const pagar = (origen) => { medirActivar(origen, courseId); comprar(cursoDelCertificado(courseId, d, cursoSlug)); };
   return { listo: d !== undefined, gratis: estudiaGratis(d), pago: d?.pago || null, emitido: Boolean(d?.certificado), pagar };
 }
 
-export function BotonCertificado({ certificado: c, ruta, className = 'bt w' }) {
+export function BotonCertificado({ certificado: c, ruta, className = 'bt w', origen = 'aula_encabezado' }) {
   if (!c.listo) return null;
   if (!c.gratis) return <Link className={className} to={ruta}>{c.emitido ? 'Ver mi certificado' : 'Tu certificado'}<Flecha /></Link>;
   return (
-    <button type="button" className={className} onClick={c.pagar}>
-      Estudiar con certificado<Flecha />
+    <button type="button" className={className} onClick={() => c.pagar(origen)}>
+      Activar mi certificado<Flecha />
     </button>
   );
 }
@@ -42,10 +43,10 @@ export function TarjetaCertificado({ certificado: c, ruta, cursoSlug }) {
   const p = c.pago;
   return (
     <>
-      <h2>{c.emitido ? 'Tu certificado está listo' : 'Certifica lo que aprendes'}</h2>
+      <h2>{c.emitido ? 'Tu certificado está listo' : c.gratis ? ACOMPANAMIENTO.titulo : 'Certifica lo que aprendes'}</h2>
       {c.gratis ? (
         <>
-          <p>Un docente revisa tus actividades, tienes acompañamiento por WhatsApp y al terminar emites tu certificado verificable.</p>
+          <p>{ACOMPANAMIENTO.texto}</p>
           <span className="pz">
             <b>{pesos(p.precio)}</b>
             {p.conDescuento && p.lista && <> <s>{pesos(p.lista)}</s>{p.venceEl && <>, hasta el {fecha(p.venceEl)}</>}</>}
@@ -55,7 +56,7 @@ export function TarjetaCertificado({ certificado: c, ruta, cursoSlug }) {
       ) : (
         <p>{c.emitido ? 'Descárgalo o compártelo cuando lo necesites.' : 'Al completar el curso emites tu certificado verificable.'}</p>
       )}
-      <BotonCertificado certificado={c} ruta={ruta} className="bt p" />
+      <BotonCertificado certificado={c} ruta={ruta} className="bt p" origen="aula_lateral" />
     </>
   );
 }

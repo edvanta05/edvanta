@@ -212,7 +212,7 @@ export function Rubrica({ rubrica, abierto = false }) {
  * `simple`: una columna de lectura, sin banda (la página de una actividad).
  */
 export function MarcoDeEntregas({
-  data, rutas, courseId, volver, sobre, iconoSobre: IconoSobre, titulo, bajada, datos = [], lado, simple = false, children,
+  data, rutas, courseId, volver, sobre, iconoSobre: IconoSobre, titulo, bajada, datos = [], lado, saludo, simple = false, children,
 }) {
   const certificado = useCertificado(courseId, data.courseSlug);
   const clases = (data.snapshot?.modules || []).flatMap((m) => m.lessons || []);
@@ -245,6 +245,7 @@ export function MarcoDeEntregas({
                   <h1>{titulo}</h1>
                   {bajada && <p className="e-bj">{bajada}</p>}
                   {visibles.length > 0 && <ul className="e-dt">{visibles.map((d, i) => <li key={i}>{d}</li>)}</ul>}
+                  {saludo}
                 </div>
                 {lado && <div className="e-hd-l">{lado}</div>}
               </div>

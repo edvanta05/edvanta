@@ -33,7 +33,7 @@ import { pedirAceptacion } from '../lib/aceptacionCompra';
 import { precioDelCertificado } from '../lib/misCursos';
 
 const ID_CERTIFICADO = /^certificado-(\d+)$/;
-const INCLUYE_CERTIFICADO = ['Certificado verificable con código y QR', 'Revisión docente de tus actividades', 'Acompañamiento por WhatsApp'];
+const INCLUYE_CERTIFICADO = ['Un docente revisa tus actividades', 'Respuesta a tus dudas por WhatsApp', 'Certificado verificable con código y QR'];
 const ETIQUETA = { certificado: 'Certificado', guia: 'Guía', pack: 'Pack' };
 const ruta = (u) => (u && u.startsWith('/api') ? apiUrl(u) : u);
 

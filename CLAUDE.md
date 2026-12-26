@@ -45,6 +45,7 @@ node --check server.js
 - `api/lib/free-guides.js`: free guide URLs.
 - `api/routes/create-preference.js`: Mercado Pago preference (products without a download are refused with 409).
 - `api/lib/descargas.js`: paid download map; when a link is set, add its id to `src/data/entregaInmediata.js`.
+- `api/lib/ebooks.js` + `api/routes/ebooks.js`: ebook delivery (private storage, signed download links); `api/lib/ebooks-a-la-venta.js` is GENERATED from `contenido/ebooks/plan.mjs` (ebook prices). Store: `/ebooks`, `/ebooks/:slug`. See `docs/EBOOKS.md`.
 - `src/pages/Carrito.jsx`: `/carrito`, `/carrito/pago`, `/carrito/resultado` (payment logic in `src/lib/compra.js`).
 - `api/routes/mp-webhook.js`: payment confirmation, DB log, download email.
 - `api/routes/list-orders.js`: admin order listing.
@@ -66,6 +67,8 @@ node --check server.js
 
 - `edvanta.co` returning 503 is likely Coolify/Cloudflare/origin routing, not frontend build.
 - Paid download links in `api/lib/descargas.js` may still be placeholders; those products cannot be charged online.
+- An ebook cannot be charged until its PDF is uploaded to production storage (`npm run ebooks:subir` with the scoped, expiring `EBOOKS_UPLOAD_TOKEN` in header `x-ebooks-token`; never ask for `ADMIN_TOKEN` for this).
+- Production frontend is AWS Amplify (static, `amplify.jsonc`, `.github/workflows/deploy-amplify.yml`): `edvanta.co/api/*` returns 404 there. The API answers at `https://api.edvanta.co`; links the API puts in emails must use `API_URL`, not `SITE_URL`.
 - Free guide URLs in `api/lib/free-guides.js` may still be empty.
 - Mercado Pago webhook signature validation is not implemented.
 - Frontend audit reports Vite/esbuild dev-server advisory; plan an upgrade.

@@ -11,11 +11,11 @@
  * Sistema de diseño 2.0 (styles/caminos.css). Sin íconos.
  */
 import { useEffect, useState } from 'react';
-import { waLink } from '../../config/links';
 import { Btn } from '../../components/edvanta/ui';
 import { PrecioCertificado } from '../../components/curso/DosCaminos';
 import { beneficiosVigentes } from '../../data/beneficiosCertificado';
-import { cursoDelCertificado, estadoDelCertificado } from '../certificadoEstado';
+import { AyudaDeKarla } from './AyudaWhatsApp';
+import { cursoDelCertificado, estadoDelCertificado, medirActivar } from '../certificadoEstado';
 import { useComprarCurso } from '../../lib/useComprarCurso';
 
 const clave = (courseId) => `edv-recordatorio-certificado-${courseId}`;
@@ -25,7 +25,7 @@ function cerradoEnEstaSesion(courseId) {
 }
 
 export default function RecordatorioCertificado({
-  courseId, fijo = false, titulo = 'Completa tu curso con el certificado', curso = '',
+  courseId, fijo = false, titulo = 'Completa tu curso con el certificado', curso = '', clase = '',
   claseCompletada = false, avance = null,
 }) {
   const [datos, setDatos] = useState(null);
@@ -43,17 +43,9 @@ export default function RecordatorioCertificado({
   // Quien ya pagó: su canal de acompañamiento, en cada clase.
   if (!fijo && pago?.requerido && pago.estado === 'pagado') {
     return (
-      <div className="aula-cert-acompanamiento">
-        <p className="m-0"><b>Tu acompañamiento.</b> Karla o un docente te responde por WhatsApp en 48 horas hábiles.</p>
-        <Btn
-          variant="teal"
-          size="sm"
-          href={waLink(`Hola, equipo Edvanta. Estudio con certificado el curso «${curso}» y tengo una duda: `)}
-          external
-        >
-          Escribir
-        </Btn>
-      </div>
+      <AyudaDeKarla origen="acompanamiento" curso={curso} lugar={clase}>
+        <b>Tu acompañamiento.</b> Karla o un docente te responde en 48 horas hábiles.
+      </AyudaDeKarla>
     );
   }
   if (cerrado || !pago?.requerido || pago.estado === 'pagado') return null;
@@ -61,7 +53,7 @@ export default function RecordatorioCertificado({
   // Fuera de una actividad bloqueada, solo en el momento de logro.
   if (!fijo && !claseCompletada) return null;
   const tituloVisible = fijo ? titulo
-    : `¡Clase completada!${avance ? ` Llevas el ${Math.round(avance)} % del curso.` : ''} Que tu esfuerzo quede certificado`;
+    : `¡Clase completada!${avance ? ` Llevas el ${Math.round(avance)} % del curso.` : ''} Sigue con un docente a tu lado`;
 
   const cerrar = () => {
     try { window.sessionStorage.setItem(clave(courseId), '1'); } catch { /* sin almacenamiento */ }
@@ -75,16 +67,21 @@ export default function RecordatorioCertificado({
           <span aria-hidden="true">×</span>
         </button>
       )}
-      <p className="camino-etiqueta">Estudiar con certificado</p>
+      <p className="camino-etiqueta">Acompañamiento pedagógico</p>
       <p className="aula-cert-tarjeta__titulo">{tituloVisible}</p>
-      <ul className="aula-cert-tarjeta__lista">
-        {beneficiosVigentes().map((b) => (
-          <li key={b.id}><b>{b.titulo}.</b> {b.texto}</li>
-        ))}
-      </ul>
-      <PrecioCertificado oferta={pago} compacto />
-      <Btn variant="gradient" onClick={() => comprar(cursoDelCertificado(courseId, datos))}>
-        Estudiar con certificado
+      {/* Al completar una clase basta una frase: el precio ya está en la barra o en la tarjeta lateral. */}
+      {fijo ? (
+        <>
+          <ul className="aula-cert-tarjeta__lista">
+            {beneficiosVigentes().slice(0, 3).map((b) => (
+              <li key={b.id}><b>{b.titulo}.</b> {b.texto}</li>
+            ))}
+          </ul>
+          <PrecioCertificado oferta={pago} compacto />
+        </>
+      ) : <p className="m-0 mt-2">Un docente revisa tus actividades y resuelve tus dudas por WhatsApp.</p>}
+      <Btn variant="gradient" onClick={() => { medirActivar(fijo ? 'aula_bloqueo' : 'aula_logro', courseId); comprar(cursoDelCertificado(courseId, datos)); }}>
+        Activar mi certificado
       </Btn>
     </aside>
   );

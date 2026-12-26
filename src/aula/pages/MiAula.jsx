@@ -244,8 +244,8 @@ export default function MiAula() {
   const deGuardados = guardados.map((id) => mios.find((c) => c.courseId === id) || nuevos.find((c) => c.courseId === id)).filter(Boolean);
 
   const saludo = mios.length
-    ? 'Continúa con tu plan: tus cursos, tu ruta y tus colegas están aquí.'
-    : 'Empieza por un curso. Tu avance se guarda solo y lo retomas cuando quieras.';
+    ? 'Qué bueno verte de nuevo. Sigue donde ibas y, si algo te frena, escríbeme.'
+    : 'Te doy la bienvenida a Edvanta. Elige tu primer curso y, si no sabes por cuál empezar, escríbeme y te oriento.';
 
   return (
     <main className="bd">
