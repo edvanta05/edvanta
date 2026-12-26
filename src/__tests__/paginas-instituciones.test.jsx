@@ -7,7 +7,7 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
-import { MemoryRouter } from 'react-router-dom';
+import { MemoryRouter, Route, Routes } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import Instituciones from '../pages/edvanta/Instituciones';
 import MarketingServicios from '../pages/edvanta/MarketingServicios';
@@ -15,7 +15,8 @@ import EmpresasTalento from '../pages/empresas/EmpresasTalento';
 import Alianzas from '../pages/edvanta/Alianzas';
 import SobreEdvanta from '../pages/edvanta/SobreEdvanta';
 import Contacto from '../pages/edvanta/Contacto';
-import { PAQUETES } from '../data/edvanta/servicios';
+import PaqueteInstitucional from '../pages/edvanta/PaqueteInstitucional';
+import { PAQUETES, paquetePorSlug } from '../data/edvanta/servicios';
 import { SERVICIOS_MARKETING } from '../data/edvanta/marketing';
 import { ALIANZAS, CONTACTO, SOBRE_EDVANTA } from '../data/edvanta/paginasInstitucionales';
 import { ESCUELAS } from '../data/edvanta/escuelas';
@@ -109,9 +110,9 @@ describe('/instituciones', () => {
     PAQUETES.forEach((p) => expect(container.querySelector(`a[href="/instituciones/paquetes/${p.slug}"]`), p.slug).toBeTruthy());
   });
 
-  it('un enlace a #ruta-contigo llega con ese paquete abierto', () => {
-    const { container } = abrir(Instituciones, '/instituciones#ruta-contigo');
-    expect(container.querySelector('.ix button[aria-expanded="true"] b').textContent).toBe('Ruta Contigo');
+  it('un enlace a #programa-a-pacientes llega con ese paquete abierto', () => {
+    const { container } = abrir(Instituciones, '/instituciones#programa-a-pacientes');
+    expect(container.querySelector('.ix button[aria-expanded="true"] b').textContent).toBe('Programa a pacientes');
   });
 
   it('Cotizar deja el paquete elegido en el formulario, que valida y envía', async () => {
@@ -131,6 +132,47 @@ describe('/instituciones', () => {
     await waitFor(() => expect(screen.getByText('Recibimos tu solicitud')).toBeTruthy());
     expect(envios[0].url).toMatch(/\/api\/aula\/solicitudes$/);
     expect(envios[0].datos).toMatchObject({ tipo: 'propuesta', referencia: 'biblioteca-contigo', institucion: 'Institución de prueba' });
+  });
+});
+
+describe('Programa a pacientes', () => {
+  const p = paquetePorSlug('programa-a-pacientes');
+
+  it('muestra niveles, recorrido, muestra y límites, y su formulario lo identifica', () => {
+    const { container } = render(
+      <MemoryRouter initialEntries={['/instituciones/paquetes/programa-a-pacientes']}>
+        <Routes><Route path="/instituciones/paquetes/:slug" element={<PaqueteInstitucional />} /></Routes>
+      </MemoryRouter>,
+    );
+    expect(container.querySelector('h1').textContent).toBe(p.heroTitle);
+    ['niveles', 'recorrido', 'muestra', 'limites', 'solicitar-propuesta'].forEach((id) => expect(container.querySelector(`#${id}`), id).toBeTruthy());
+    expect(container.querySelector('#muestra a').getAttribute('href')).toBe('/contigo/diabetes');
+    expect(container.querySelector('form [name="paquete"]').value).toBe('programa-a-pacientes');
+    expect(container.textContent).not.toMatch(/por participante/);
+  });
+
+  it('su formulario pregunta por pacientes, sin exigir perfiles de capacitación', async () => {
+    const { container } = abrir(Instituciones, '/instituciones');
+    fireEvent.click(screen.getByRole('button', { name: 'Cotizar Programa a pacientes' }));
+    const form = container.querySelector('#solicitar-propuesta form');
+    expect(form.querySelector('[data-perfiles]')).toBeNull();
+    expect(within(form).getByLabelText(/Número aproximado de pacientes/)).toBeTruthy();
+    escribir(form, 'institucion', 'Institución de prueba');
+    escribir(form, 'correo', 'a@b.co');
+    fireEvent.submit(form);
+    await waitFor(() => expect(screen.getByText('Recibimos tu solicitud')).toBeTruthy());
+    expect(envios[0].datos).toMatchObject({ referencia: 'programa-a-pacientes', areas: [], perfiles: [] });
+  });
+
+  it('solo ofrece el nivel educativo mientras no haya un prestador habilitado', () => {
+    expect(p.niveles.filter((n) => n.estado === 'a_solicitud').map((n) => n.nombre)).toEqual(['Educación']);
+    expect(p.notaNiveles).toMatch(/prestador de salud habilitado/);
+  });
+
+  it('la dirección antigua redirige en los dos servidores', () => {
+    const raiz = join(__dirname, '..', '..');
+    expect(readFileSync(join(raiz, 'nginx.conf'), 'utf8')).toMatch(/paquetes\/ruta-contigo \{ return 301 [^;]*programa-a-pacientes/);
+    expect(readFileSync(join(raiz, 'amplify.jsonc'), 'utf8')).toMatch(/paquetes\/ruta-contigo": \{\s*"to": "\/instituciones\/paquetes\/programa-a-pacientes"/);
   });
 });
 

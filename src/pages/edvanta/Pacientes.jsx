@@ -225,7 +225,7 @@ export default function Pacientes() {
             </div>
             <div className="flex flex-wrap gap-3">
               <Btn to="/escuelas/salud-y-farmacia-clinica" variant="secondary">Escuela de Salud</Btn>
-              <Btn to="/instituciones/paquetes/ruta-contigo" variant="primary" iconRight={ArrowRight}>Ruta Contigo para instituciones</Btn>
+              <Btn to="/instituciones/paquetes/programa-a-pacientes" variant="primary" iconRight={ArrowRight}>Programa a pacientes para instituciones</Btn>
             </div>
           </div>
         </Section>

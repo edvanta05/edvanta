@@ -123,6 +123,7 @@ el pie): `/hoja-de-vida`, `/empleo`, `/vitrina-de-talento-farmaceutico`,
 | --- | --- | --- |
 | `/empresas` | `/instituciones` | 301 en `nginx.conf` + `Navigate` en `App.jsx` |
 | `/empresas/capacitacion` | `/instituciones/paquetes/equipo-que-cuida` | Igual |
+| `/instituciones/paquetes/ruta-contigo` | `/instituciones/paquetes/programa-a-pacientes` | Cambio de nombre del paquete |
 | `/aprende` | `/escuelas` | Igual |
 | `/curso/:id`, `/cursos/:slug`, `/cursos-gratis/:código` | `/curso-de-…` (la ficha) | 301 de la API (tabla `public_slugs`) |
 | Herramientas, escuelas, páginas y curso en vivo renombrados, `/cursos-gratis` | Su dirección en español | 301 en `nginx.conf` + ruta en `App.jsx`, listados en `src/data/edvanta/direcciones.js` |

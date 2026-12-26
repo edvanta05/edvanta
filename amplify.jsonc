@@ -210,6 +210,10 @@
       "to": "/guia/guia-completa-de-ayunos",
       "status": 301
     },
+    "/instituciones/paquetes/ruta-contigo": {
+      "to": "/instituciones/paquetes/programa-a-pacientes",
+      "status": 301
+    },
     "/contigo/ruta-diabetes/interes": {
       "to": "/contigo/diabetes",
       "status": 301

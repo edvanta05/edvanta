@@ -74,9 +74,9 @@ const VITRINA = {
     frase: 'Actualiza a un equipo en servicio farmacéutico, calidad, regulatorio o farmacoterapia.',
     foto: { foto: 'equipo-que-cuida', ancho: 935, alto: 815, alt: 'Tres profesionales de farmacia conversan en el vestíbulo de una institución de salud' },
   },
-  'ruta-contigo': {
+  'programa-a-pacientes': {
     para: 'Pacientes',
-    frase: 'Acompaña con educación a los pacientes de una condición sin recargar al equipo asistencial.',
+    frase: 'Educa a los pacientes de una condición y conoce qué entendieron, sin recargar al equipo asistencial.',
     foto: { foto: 'ruta-contigo', ancho: 935, alto: 815, alt: 'Una profesional de la salud conversa con una paciente en un sofá' },
   },
   'biblioteca-contigo': {
@@ -101,7 +101,7 @@ const SECTORES = [
 /**
  * Los paquetes: la lista a un lado y la foto del elegido al otro. En el
  * celular la foto se abre debajo de su nombre. Un enlace como
- * /instituciones#ruta-contigo llega con ese paquete ya abierto.
+ * /instituciones#programa-a-pacientes llega con ese paquete ya abierto.
  */
 function SelectorDePaquetes({ paquetes, onCotizar }) {
   const { hash } = useLocation();

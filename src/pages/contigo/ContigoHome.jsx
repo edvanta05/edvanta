@@ -238,9 +238,9 @@ export default function ContigoHome() {
         <Pg className="pc-panel">
           <div className="pc-fila">
             <p className="pc-intro">
-              Ruta Contigo lleva educación para pacientes a clínicas, IPS y programas de pacientes de tu organización.
+              El Programa a pacientes lleva educación a clínicas, IPS y programas de pacientes de tu organización.
             </p>
-            <Boton to="/instituciones/paquetes/ruta-contigo" tono="s" icono={Building2}>Conocer Ruta Contigo</Boton>
+            <Boton to="/instituciones/paquetes/programa-a-pacientes" tono="s" icono={Building2}>Conocer el Programa a pacientes</Boton>
           </div>
         </Pg>
       ),

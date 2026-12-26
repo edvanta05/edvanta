@@ -164,7 +164,7 @@ function bandaDelKit(siteUrl, curso, contenido, conKit) {
 /** Las cuatro propuestas para instituciones (src/data/edvanta/servicios.js). */
 export const FORMAS_DE_TRABAJAR = [
   { slug: 'equipo-que-cuida', titulo: 'Equipo que Cuida', texto: 'Actualiza a tu equipo en servicio farmacéutico, calidad, regulatorio o farmacoterapia.' },
-  { slug: 'ruta-contigo', titulo: 'Ruta Contigo', texto: 'Educa a los pacientes de una condición sin recargar al equipo asistencial.' },
+  { slug: 'programa-a-pacientes', titulo: 'Programa a pacientes', texto: 'Educa a los pacientes de una condición sin recargar al equipo asistencial.' },
   { slug: 'biblioteca-contigo', titulo: 'Biblioteca Contigo', texto: 'Acceso ordenado a cursos y guías, sin comprar uno por uno.' },
   { slug: 'comunicacion-con-evidencia', titulo: 'Comunicación con Evidencia', texto: 'Materiales educativos y comerciales con referencias verificables.' },
 ];

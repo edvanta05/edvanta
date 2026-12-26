@@ -1,11 +1,11 @@
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { BookOpen, Building2, ClipboardList, Layers, PackageCheck, Sparkles, Users } from 'lucide-react';
+import { BookOpen, Building2, ClipboardList, HeartPulse, Layers, PackageCheck, Sparkles, Users } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import { Boton } from '../../components/edvanta/instituciones';
 import {
-  DosTonos, Enlaces, HeroeImagen, Pasos, Preguntas, Puntos, Solicitud,
+  DosTonos, Enlaces, Estado, HeroeImagen, Pasos, Preguntas, Puntos, Solicitud,
 } from '../../components/edvanta/piezasCatalogo';
 import FormularioCapacitacion from '../../components/formularios/FormularioCapacitacion';
 import {
@@ -19,7 +19,7 @@ import NotFound from '../NotFound';
 
 const ICONOS_PAQUETE = {
   'equipo-que-cuida': Users,
-  'ruta-contigo': Sparkles,
+  'programa-a-pacientes': Sparkles,
   'biblioteca-contigo': BookOpen,
   'comunicacion-con-evidencia': PackageCheck,
 };
@@ -101,13 +101,61 @@ export default function PaqueteInstitucional() {
                 <div>
                   <h3 className="cat-h3">Modalidad</h3>
                   <p className="cat-parrafo">{paquete.modalidad}</p>
-                  <h3 className="cat-h3 cat-h3--otra">Entregables generales que se pueden sumar</h3>
-                  <Puntos items={ENTREGABLES_GENERALES} />
-                  <p className="cat-parrafo">Se incluyen según el alcance acordado, no automáticamente.</p>
+                  {!paquete.paraPacientes && (
+                    <>
+                      <h3 className="cat-h3 cat-h3--otra">Entregables generales que se pueden sumar</h3>
+                      <Puntos items={ENTREGABLES_GENERALES} />
+                      <p className="cat-parrafo">Se incluyen según el alcance acordado, no automáticamente.</p>
+                    </>
+                  )}
                 </div>
               </div>
             </div>
           </section>
+
+          {paquete.niveles && (
+            <section className="s2" id="niveles">
+              <div className="wrap">
+                <div className="s2h">
+                  <h2>Elige hasta dónde acompañar</h2>
+                  <p>{paquete.notaNiveles}</p>
+                </div>
+                <ol className="cat-niveles">
+                  {paquete.niveles.map((n) => (
+                    <li key={n.nombre}>
+                      <Estado de={n.estado} />
+                      <h3 className="cat-h3">{n.nombre}</h3>
+                      <p>{n.texto}</p>
+                      <p><strong>{n.para}</strong></p>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            </section>
+          )}
+
+          {paquete.recorrido && <Pasos id="recorrido" titulo="Cómo funciona el programa" pasos={paquete.recorrido} />}
+
+          {paquete.muestra && (
+            <Enlaces
+              id="muestra"
+              titulo="Pruébalo como paciente"
+              desc="Recorre una guía antes de pedir la propuesta."
+              items={[{ ...paquete.muestra, icono: HeartPulse }]}
+            />
+          )}
+
+          {paquete.limites && (
+            <section className="s2 te" id="limites">
+              <div className="wrap">
+                <div className="s2h">
+                  <h2>Lo que el programa no hace</h2>
+                  <p>Estos límites protegen al paciente y a tu institución.</p>
+                </div>
+                <Puntos items={paquete.limites} dos />
+              </div>
+            </section>
+          )}
 
           <Pasos
             titulo="De la conversación a la propuesta"
@@ -133,7 +181,9 @@ export default function PaqueteInstitucional() {
 
         <Solicitud
           titulo={`Cotiza ${paquete.nombre} para tu institución`}
-          desc="El paquete ya está seleccionado. Puedes agregar áreas o perfiles para que la propuesta refleje la necesidad completa de tu organización."
+          desc={paquete.paraPacientes
+            ? 'Cuéntanos la condición, cuántos pacientes son y qué deberían entender mejor. No envíes datos de pacientes.'
+            : 'El paquete ya está seleccionado. Puedes agregar áreas o perfiles para que la propuesta refleje la necesidad completa de tu organización.'}
           nota={<>Paquete de origen: <strong>{paquete.nombre}</strong>. ¿Necesitas conocer otra alternativa? <Link to="/instituciones#paquetes" className="in-enl">Compara los paquetes</Link>.</>}
           caja="Solicitar propuesta"
           formulario={<FormularioCapacitacion key={paquete.slug} paqueteInicial={paquete.slug} boton="Solicitar propuesta" />}

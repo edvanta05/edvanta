@@ -244,6 +244,7 @@ export default function App() {
         <Route path="/profesional/pacientes" element={<ContigoEnPreparacion titulo="Mis pacientes" descripcion="Los casos asignados y autorizados aparecerán aquí cuando la red profesional esté operativa." breadcrumb={[{label:'Profesionales', to:'/contigo/red-profesional'},{label:'Pacientes'}]} />} />
         <Route path="/operacion/contigo" element={<ContigoEnPreparacion titulo="Operación de Edvanta Contigo" descripcion="La gestión de contenidos, cupos, pagos y permisos se habilitará con la operación del piloto." breadcrumb={[{label:'Operación'}]} />} />
         <Route path="/instituciones" element={<Instituciones />} />
+        <Route path="/instituciones/paquetes/ruta-contigo" element={<Navigate to="/instituciones/paquetes/programa-a-pacientes" replace />} />
         <Route path="/instituciones/paquetes/:slug" element={<PaqueteInstitucional />} />
         <Route path="/sobre-edvanta" element={<SobreEdvanta />} />
         <Route path="/contacto" element={<Contacto />} />

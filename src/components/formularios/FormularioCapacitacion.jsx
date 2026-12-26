@@ -84,6 +84,8 @@ export default function FormularioCapacitacion({
   );
   const paqueteElegido = paquetePorSlug(datos.paquete);
   const referencia = datos.paquete || areas[0] || null;
+  // Si el paquete es para pacientes, no pide áreas ni perfiles del personal.
+  const paraPacientes = Boolean(paqueteElegido?.paraPacientes);
 
   const enviar = async (e) => {
     e.preventDefault();
@@ -96,7 +98,7 @@ export default function FormularioCapacitacion({
       areaList.current?.focus();
       return;
     }
-    if (!perfiles.length) {
+    if (!paraPacientes && !perfiles.length) {
       setError('Selecciona al menos un perfil que recibiría la capacitación.');
       setCampo('perfiles');
       form.current?.querySelector('[data-perfiles]')?.focus();
@@ -113,8 +115,8 @@ export default function FormularioCapacitacion({
       institucion: datos.institucion,
       tipoInstitucion: datos.tipoInstitucion,
       cargo: datos.cargo,
-      areas: areasElegidas.map((a) => a.nombre),
-      perfiles,
+      areas: paraPacientes ? [] : areasElegidas.map((a) => a.nombre),
+      perfiles: paraPacientes ? [] : perfiles,
       participantes: datos.participantes || null,
       modalidad: datos.modalidad || null,
       resultadoEsperado: datos.resultadoEsperado,
@@ -130,7 +132,7 @@ export default function FormularioCapacitacion({
 
     if (r.ok) {
       setEstado('listo');
-      trackEvent('solicitud_enviada', { tipo: 'propuesta', referencia, areas: areas.length, paquete: datos.paquete || null });
+      trackEvent('solicitud_enviada', { tipo: 'propuesta', referencia, areas: paraPacientes ? 0 : areas.length, paquete: datos.paquete || null });
       return;
     }
     setEstado('editando');
@@ -143,9 +145,9 @@ export default function FormularioCapacitacion({
 
   const mensajeWa = [
     'Hola, equipo Edvanta.',
-    'Quiero solicitar una propuesta de capacitación para una organización.',
+    paraPacientes ? 'Quiero solicitar una propuesta de educación para pacientes.' : 'Quiero solicitar una propuesta de capacitación para una organización.',
     datos.institucion && `Organización: ${datos.institucion}.`,
-    areasElegidas.length > 0 && `Áreas de interés: ${areasElegidas.map((a) => a.nombre).join(', ')}.`,
+    !paraPacientes && areasElegidas.length > 0 && `Áreas de interés: ${areasElegidas.map((a) => a.nombre).join(', ')}.`,
     paqueteElegido && `Paquete de interés: ${paqueteElegido.nombre}.`,
     datos.nombre && `Contacto: ${datos.nombre}${datos.cargo ? `, ${datos.cargo}` : ''}.`,
   ].filter(Boolean).join(' ');
@@ -164,7 +166,7 @@ export default function FormularioCapacitacion({
           <div className="mt-4 rounded-xl bg-white/70 p-4 text-sm leading-6 text-emerald-950">
             <p className="font-bold">Lo que registramos</p>
             {paqueteElegido && <p>Paquete: {paqueteElegido.nombre}</p>}
-            {areasElegidas.length > 0 && <p>Áreas: {areasElegidas.map((a) => a.nombre).join(', ')}</p>}
+            {!paraPacientes && areasElegidas.length > 0 && <p>Áreas: {areasElegidas.map((a) => a.nombre).join(', ')}</p>}
           </div>
         )}
       </div>
@@ -220,74 +222,78 @@ export default function FormularioCapacitacion({
         </select>
       </Campo>
 
-      <fieldset
-        id="areas-capacitacion"
-        ref={areaList}
-        tabIndex={-1}
-        aria-describedby={id('areas-ayuda')}
-        className="scroll-mt-28 rounded-2xl border border-edvanta-border bg-edvanta-bg/60 p-4 sm:p-5"
-      >
-        <legend className="px-1 text-base font-bold text-edvanta-deep">
-          Áreas de interés <span className="font-normal text-edvanta-muted">(puedes marcar varias)</span>
-        </legend>
-        <p id={id('areas-ayuda')} className="mt-1 text-sm leading-6 text-edvanta-muted">
-          Una misma propuesta puede combinar perfiles y áreas. Si no sabes cuál elegir, marca las que se acerquen a la necesidad y lo afinamos en la conversación.
-        </p>
-        <div className="mt-4 grid max-h-80 gap-2 overflow-y-auto pr-1 sm:grid-cols-2">
-          {AREAS_CAPACITACION.map((a) => (
-            <label key={a.slug} className="flex cursor-pointer items-start gap-2.5 rounded-xl bg-white px-3 py-2.5 text-sm leading-5 text-edvanta-deep ring-1 ring-inset ring-edvanta-border transition hover:ring-edvanta-blue/40">
-              <input type="checkbox" checked={areas.includes(a.slug)} onChange={() => alternar(areas, setAreas, a.slug)} className={CHECK} />
-              <span>{a.nombre}</span>
+      {!paraPacientes && (
+        <>
+          <fieldset
+            id="areas-capacitacion"
+            ref={areaList}
+            tabIndex={-1}
+            aria-describedby={id('areas-ayuda')}
+            className="scroll-mt-28 rounded-2xl border border-edvanta-border bg-edvanta-bg/60 p-4 sm:p-5"
+          >
+            <legend className="px-1 text-base font-bold text-edvanta-deep">
+              Áreas de interés <span className="font-normal text-edvanta-muted">(puedes marcar varias)</span>
+            </legend>
+            <p id={id('areas-ayuda')} className="mt-1 text-sm leading-6 text-edvanta-muted">
+              Una misma propuesta puede combinar perfiles y áreas. Si no sabes cuál elegir, marca las que se acerquen a la necesidad y lo afinamos en la conversación.
+            </p>
+            <div className="mt-4 grid max-h-80 gap-2 overflow-y-auto pr-1 sm:grid-cols-2">
+              {AREAS_CAPACITACION.map((a) => (
+                <label key={a.slug} className="flex cursor-pointer items-start gap-2.5 rounded-xl bg-white px-3 py-2.5 text-sm leading-5 text-edvanta-deep ring-1 ring-inset ring-edvanta-border transition hover:ring-edvanta-blue/40">
+                  <input type="checkbox" checked={areas.includes(a.slug)} onChange={() => alternar(areas, setAreas, a.slug)} className={CHECK} />
+                  <span>{a.nombre}</span>
+                </label>
+              ))}
+            </div>
+            <label className="mt-3 flex cursor-pointer items-start gap-2.5 rounded-xl bg-white px-3 py-2.5 text-sm leading-5 text-edvanta-deep ring-1 ring-inset ring-edvanta-border">
+              <input
+                type="checkbox"
+                checked={sinArea}
+                onChange={() => {
+                  setSinArea((v) => !v);
+                  setAreas([]);
+                  setCampo(null);
+                  setError(null);
+                }}
+                className={CHECK}
+              />
+              <span>Todavía no lo sé. Prefiero que me orienten en la conversación.</span>
             </label>
-          ))}
-        </div>
-        <label className="mt-3 flex cursor-pointer items-start gap-2.5 rounded-xl bg-white px-3 py-2.5 text-sm leading-5 text-edvanta-deep ring-1 ring-inset ring-edvanta-border">
-          <input
-            type="checkbox"
-            checked={sinArea}
-            onChange={() => {
-              setSinArea((v) => !v);
-              setAreas([]);
-              setCampo(null);
-              setError(null);
-            }}
-            className={CHECK}
-          />
-          <span>Todavía no lo sé. Prefiero que me orienten en la conversación.</span>
-        </label>
-        {areasElegidas.length > 0 && (
-          <p className="mt-3 text-xs font-semibold text-edvanta-tealdark">
-            {areasElegidas.length} {areasElegidas.length === 1 ? 'área seleccionada' : 'áreas seleccionadas'}.
-          </p>
-        )}
-      </fieldset>
+            {areasElegidas.length > 0 && (
+              <p className="mt-3 text-xs font-semibold text-edvanta-tealdark">
+                {areasElegidas.length} {areasElegidas.length === 1 ? 'área seleccionada' : 'áreas seleccionadas'}.
+              </p>
+            )}
+          </fieldset>
 
-      <fieldset
-        data-perfiles
-        tabIndex={-1}
-        aria-describedby={id('perfiles-ayuda')}
-        className="scroll-mt-28 rounded-2xl border border-edvanta-border bg-white p-4 sm:p-5"
-      >
-        <legend className="px-1 text-base font-bold text-edvanta-deep">
-          Perfiles que recibirían la capacitación <span className="font-normal text-edvanta-muted">(puedes marcar varios)</span>
-        </legend>
-        <p id={id('perfiles-ayuda')} className="mt-1 text-sm leading-6 text-edvanta-muted">
-          Sirve para ajustar el nivel de responsabilidad y los ejemplos de cada grupo.
-        </p>
-        <div className="mt-4 grid gap-2 sm:grid-cols-2">
-          {PERFILES_CAPACITACION.map((p) => (
-            <label key={p} className="flex cursor-pointer items-start gap-2.5 rounded-xl px-3 py-2 text-sm leading-5 text-edvanta-deep transition hover:bg-edvanta-bg">
-              <input type="checkbox" checked={perfiles.includes(p)} onChange={() => alternar(perfiles, setPerfiles, p)} className={CHECK} />
-              <span>{p}</span>
-            </label>
-          ))}
-        </div>
-      </fieldset>
+          <fieldset
+            data-perfiles
+            tabIndex={-1}
+            aria-describedby={id('perfiles-ayuda')}
+            className="scroll-mt-28 rounded-2xl border border-edvanta-border bg-white p-4 sm:p-5"
+          >
+            <legend className="px-1 text-base font-bold text-edvanta-deep">
+              Perfiles que recibirían la capacitación <span className="font-normal text-edvanta-muted">(puedes marcar varios)</span>
+            </legend>
+            <p id={id('perfiles-ayuda')} className="mt-1 text-sm leading-6 text-edvanta-muted">
+              Sirve para ajustar el nivel de responsabilidad y los ejemplos de cada grupo.
+            </p>
+            <div className="mt-4 grid gap-2 sm:grid-cols-2">
+              {PERFILES_CAPACITACION.map((p) => (
+                <label key={p} className="flex cursor-pointer items-start gap-2.5 rounded-xl px-3 py-2 text-sm leading-5 text-edvanta-deep transition hover:bg-edvanta-bg">
+                  <input type="checkbox" checked={perfiles.includes(p)} onChange={() => alternar(perfiles, setPerfiles, p)} className={CHECK} />
+                  <span>{p}</span>
+                </label>
+              ))}
+            </div>
+          </fieldset>
+        </>
+      )}
 
       <div className="grid gap-4 sm:grid-cols-2">
-        <Campo id={id('participantes')} label="Número aproximado de participantes" opcional error={campo === 'participantes' && error}>
-          <input id={id('participantes')} name="participantes" type="number" min="1" max="10000" inputMode="numeric"
-            value={datos.participantes} onChange={cambiar} className={INPUT} {...marca('participantes')} placeholder="Por ejemplo, 25" />
+        <Campo id={id('participantes')} label={paraPacientes ? 'Número aproximado de pacientes' : 'Número aproximado de participantes'} opcional error={campo === 'participantes' && error}>
+          <input id={id('participantes')} name="participantes" type="number" min="1" max={paraPacientes ? 100000 : 10000} inputMode="numeric"
+            value={datos.participantes} onChange={cambiar} className={INPUT} {...marca('participantes')} placeholder={paraPacientes ? 'Por ejemplo, 50' : 'Por ejemplo, 25'} />
         </Campo>
         <Campo id={id('modalidad')} label="Modalidad preferida" opcional error={campo === 'modalidad' && error}>
           <select id={id('modalidad')} name="modalidad" value={datos.modalidad} onChange={cambiar} className={INPUT} {...marca('modalidad')}>
@@ -297,10 +303,12 @@ export default function FormularioCapacitacion({
         </Campo>
       </div>
 
-      <Campo id={id('resultadoEsperado')} label="Necesidad o resultado esperado" error={campo === 'resultadoEsperado' && error}>
+      <Campo id={id('resultadoEsperado')} label={paraPacientes ? 'Condición y necesidad' : 'Necesidad o resultado esperado'} error={campo === 'resultadoEsperado' && error}>
         <textarea id={id('resultadoEsperado')} name="resultadoEsperado" rows={4} required maxLength={1500}
           value={datos.resultadoEsperado} onChange={cambiar} className={INPUT} {...marca('resultadoEsperado')}
-          placeholder="Qué necesita el equipo, qué situaciones quiere resolver o qué espera que cambie después de la formación." />
+          placeholder={paraPacientes
+            ? 'Qué condición tienen los pacientes y qué deberían entender o hacer mejor. No incluyas nombres ni datos de pacientes.'
+            : 'Qué necesita el equipo, qué situaciones quiere resolver o qué espera que cambie después de la formación.'} />
       </Campo>
 
       <Campo id={id('fechaTentativa')} label="Fecha tentativa" opcional error={campo === 'fechaTentativa' && error}>

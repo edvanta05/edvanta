@@ -275,7 +275,7 @@ export const CONTIGO_PLANES = [
       'Acompañamiento contratado',
       'Presupuesto según trabajo requerido',
     ],
-    cta: { label: 'Ver Ruta Contigo', to: '/instituciones/paquetes/ruta-contigo' },
+    cta: { label: 'Ver Programa a pacientes', to: '/instituciones/paquetes/programa-a-pacientes' },
   },
 ];
 
