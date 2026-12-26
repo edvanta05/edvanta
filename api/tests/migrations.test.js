@@ -102,6 +102,25 @@ describe('migraciones', () => {
     expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
   });
 
+  it('la unidad 2 del curso de liraglutida para visitadores llega con sus clases escritas (279)', async () => {
+    const { rows } = await base.db.query(`
+      SELECT l.title, b.data->>'estiloCitas' AS citas,
+             jsonb_array_length(b.data->'referencias') AS referencias,
+             jsonb_array_length(b.data->'ilustraciones') AS imagenes
+        FROM aula_courses c
+        JOIN aula_modules m ON m.course_id = c.id AND m.sort_order = 1
+        JOIN aula_lessons l ON l.module_id = m.id AND l.deleted_at IS NULL
+        LEFT JOIN aula_lesson_blocks b ON b.lesson_id = l.id AND b.type = 'experiencia' AND b.deleted_at IS NULL
+       WHERE c.title = 'Curso de liraglutida para visitadores médicos' AND c.deleted_at IS NULL
+       ORDER BY l.sort_order`);
+    expect(rows.map((r) => r.title)).toEqual([
+      'Farmacología de la liraglutida: de la molécula al efecto',
+      'Dos indicaciones, dos esquemas: posología y titulación',
+      'La pluma, la cadena de frío y la técnica de inyección',
+    ]);
+    expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
+  });
+
   it('quita el BOM que dejan algunos editores de Windows', () => {
     expect(cleanMigrationSql('﻿-- hola\nSELECT 1;')).toBe('-- hola\nSELECT 1;');
     expect(cleanMigrationSql('SELECT 1;')).toBe('SELECT 1;');

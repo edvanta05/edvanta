@@ -58,6 +58,7 @@ Todos los cursos nacen en **borrador**. Se publican cuando sus clases estén esc
 ## Orden de escritura
 
 1. Unidad 1 del curso de liraglutida para visitadores médicos: es el primer lanzamiento de la hoja de seguimiento. **Escrita** el 26-dic-2026: tres clases en `contenido/experiencias/liraglutida-visita-1/`, migración `278_clases_texto_liraglutida_visita_1.sql`, 7 figuras CC BY de PMC y 21 fuentes de 2021 a 2026: 19 artículos y páginas de la OMS, y dos normas. El curso sigue en borrador.
-2. Las demás unidades de liraglutida y su curso para pacientes.
+   Unidad 2 **escrita** el 26-dic-2026: farmacología, posología y titulación, y la pluma con su conservación. Son tres clases en `contenido/experiencias/liraglutida-visita-2/`, con la migración `279_clases_texto_liraglutida_visita_2.sql`. Usa 8 figuras CC BY de PMC y 20 fuentes de 2021 a 2026: 16 artículos, las dos fichas técnicas europeas de la liraglutida, una alerta de la EMA y una de la OMS. Las fichas se citan como información del producto de referencia; el texto nombra la molécula, no la marca. De la guía FITTER Forward (2025) solo se leyó el resumen de PubMed, porque el texto completo no está en un repositorio abierto. La clase cita únicamente lo que dice ese resumen.
+2. Las unidades 3 y 4 de liraglutida y su curso para pacientes.
 3. Los demás productos, en el orden de la hoja «Seguimiento de productos».
 4. La página para instituciones (`/instituciones/visitadores-medicos`) y la sección de cursos de «Mi tratamiento» en Edvanta Contigo, cuando haya cursos publicados que mostrar.
