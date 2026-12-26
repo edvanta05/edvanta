@@ -370,8 +370,8 @@ export default function ProfessionalAccount() {
             ) : (
             <div className="ds-card p-6 shadow-sm sm:p-7">
               <div className="flex gap-1 border-b border-edvanta-border" role="tablist" aria-label="Acceso a Edvanta">
-                <button type="button" onClick={() => switchMode('login')} className={`min-h-11 flex-1 border-b-2 px-3 text-sm font-bold ${mode === 'login' ? 'border-edvanta-teal text-edvanta-tealdark' : 'border-transparent text-edvanta-subtle'}`}>Ingresar</button>
-                <button type="button" onClick={() => switchMode('register')} className={`min-h-11 flex-1 border-b-2 px-3 text-sm font-bold ${mode === 'register' ? 'border-edvanta-teal text-edvanta-tealdark' : 'border-transparent text-edvanta-subtle'}`}>Crear cuenta</button>
+                <button type="button" role="tab" aria-selected={mode === 'login'} onClick={() => switchMode('login')} className={`min-h-11 flex-1 border-b-2 px-3 text-sm font-bold ${mode === 'login' ? 'border-edvanta-teal text-edvanta-tealdark' : 'border-transparent text-edvanta-subtle'}`}>Ingresar</button>
+                <button type="button" role="tab" aria-selected={mode === 'register'} onClick={() => switchMode('register')} className={`min-h-11 flex-1 border-b-2 px-3 text-sm font-bold ${mode === 'register' ? 'border-edvanta-teal text-edvanta-tealdark' : 'border-transparent text-edvanta-subtle'}`}>Crear cuenta</button>
               </div>
 
               <h2 className="mt-6 text-2xl font-bold text-edvanta-deep">{compra ? (mode === 'login' ? 'Entra para pagar tu certificado' : 'Crea tu cuenta para pagar') : (mode === 'login' ? 'Continúa con tu plan' : 'Crea tu perfil profesional')}</h2>

@@ -275,11 +275,20 @@ export function extraDeContigo({ comunidades = [], articulosPacientes = [] }) {
  * 4.880 ms, porque la foto le quitaba red al texto y encima se volvía
  * ella misma el elemento más grande.
  *
- * Hoy está vacía: /contigo, que era su único caso, pasó a traer su
- * héroe entero en el HTML (heroeDeContigo), que es mejor todavía. La
- * lista se queda porque la próxima página así se arregla en una línea.
+ * /contigo, que era su primer caso, pasó a traer su héroe entero en el
+ * HTML (heroeDeContigo), que es mejor todavía.
+ *
+ * Escuelas (25-dic-2026, celular lento, 2 rondas): en estas tres el LCP
+ * es la foto del héroe, que React pintaba a los 4,6–5,1 s; con la
+ * precarga, a los 4,0 s, sin mover el primer pintado (0,71 s). En
+ * calidad y producción, y en marketing, el LCP es un párrafo que ya
+ * trae el HTML: no se precarga.
  */
-export const FOTOS_QUE_LLEGAN_TARDE = {};
+export const FOTOS_QUE_LLEGAN_TARDE = {
+  '/escuelas/asuntos-regulatorios': { src: '/img/escuelas/regulatorios.webp' },
+  '/escuelas/salud-y-farmacia-clinica': { src: '/img/escuelas/salud.webp' },
+  '/escuelas/habilidades-blandas': { src: '/img/escuelas/habilidades-blandas.webp' },
+};
 
 /** El <link rel=preload> de una ruta, o cadena vacía si no está en la lista. */
 export function precargaDeFotoTardia(ruta) {

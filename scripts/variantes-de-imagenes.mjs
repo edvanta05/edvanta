@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 /**
- * variantes-de-imagenes.mjs — Copias de 480, 640 y 960 px para srcset
+ * variantes-de-imagenes.mjs — Copias de 480, 640, 768 y 960 px para srcset
  *
  * Recorre las carpetas de src/data/imagenesResponsivas.js y, para cada
- * <nombre>.webp original, escribe <nombre>-480.webp, -640.webp y -960.webp
+ * <nombre>.webp original, escribe <nombre>-480.webp, -640.webp, -768.webp
+ * y -960.webp
  * en la misma carpeta, con la misma proporción. No toca los originales ni
  * rehace una copia que ya existe y es más nueva que su original.
  *
@@ -15,18 +16,18 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
-import { ANCHOS_RESPONSIVOS, CARPETAS_RESPONSIVAS, copiaDe } from '../src/data/imagenesResponsivas.js';
+import { ANCHOS_RESPONSIVOS, CARPETAS_RESPONSIVAS, copiaDe, originalesDe } from '../src/data/imagenesResponsivas.js';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const todas = process.argv.includes('--todas');
-const COPIA = /-\d{3,4}\.webp$/;
 
 let hechas = 0;
 let antes = 0;
 let despues = 0;
-for (const { carpeta } of CARPETAS_RESPONSIVAS) {
+for (const c of CARPETAS_RESPONSIVAS) {
+  const { carpeta } = c;
   const dir = path.join(raiz, 'public', carpeta);
-  const originales = fs.readdirSync(dir).filter((f) => f.endsWith('.webp') && !COPIA.test(f));
+  const originales = originalesDe(c, fs.readdirSync(dir));
   for (const f of originales) {
     const origen = path.join(dir, f);
     const meta = await sharp(origen).metadata();

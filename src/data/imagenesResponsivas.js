@@ -10,6 +10,14 @@
  *
  * Para sumar una carpeta: se agrega aquí con el ancho de sus originales, se
  * corre el script y se usa srcsetDe() en la tarjeta.
+ *
+ * 24-dic-2026: copia de 768. PageSpeed (celular de 412 px con densidad
+ * 1,75) medía la portada de «Servicio al cliente» del inicio descargada a
+ * 960×540 para mostrarse a 648×365 píxeles reales, y la foto del artículo
+ * de la carrera a 1440×811 para 665×375. Entre 640 y 960 no había nada: una
+ * tarjeta de 370 px necesita 648 píxeles y saltaba a la de 960. Con la de
+ * 768 baja a la más cercana; la de 960 y el original siguen para pantallas
+ * de más densidad.
  */
 
 export const CARPETAS_RESPONSIVAS = [
@@ -24,14 +32,37 @@ export const CARPETAS_RESPONSIVAS = [
   { carpeta: '/img/cursos/edvanta/', original: 1200 },
   // Fotos de los temas del catálogo: 1200×600.
   { carpeta: '/img/temas/', original: 1200 },
+  // Fotos de las páginas principales que también encabezan artículos
+  // (imagenDeArticulo.js): solo las de 1440×811. La carpeta tiene otras de
+  // varios tamaños, que se quedan como están (24-dic-2026).
+  {
+    carpeta: '/img/fotos/',
+    original: 1440,
+    solo: [
+      'capacitacion-de-equipo-de-farmacia.webp',
+      'contigo-madre-e-hija-con-tableta.webp',
+      'empleo-farmaceutico.webp',
+      'estudio-en-linea.webp',
+      'farmacia-clinica-quimica-farmaceutica.webp',
+      'presion-arterial-en-casa.webp',
+      'profesionales-estudiando-con-laptop.webp',
+      'taller-educativo-con-pacientes.webp',
+    ],
+  },
 ];
 
-export const ANCHOS_RESPONSIVOS = [480, 640, 960];
+export const ANCHOS_RESPONSIVOS = [480, 640, 768, 960];
 
 const COPIA = /-(?:\d{3,4})\.webp$/;
 
+/** Los originales de una carpeta de arriba entre los archivos dados (nombres sin carpeta). */
+export function originalesDe(c, archivos) {
+  return archivos.filter((f) => f.endsWith('.webp') && !COPIA.test(f) && (!c.solo || c.solo.includes(f)));
+}
+
 const carpetaDe = (ruta) => (typeof ruta === 'string' && /\.webp$/.test(ruta) && !COPIA.test(ruta)
-  ? CARPETAS_RESPONSIVAS.find((c) => ruta.startsWith(c.carpeta) && !ruta.slice(c.carpeta.length).includes('/'))
+  ? CARPETAS_RESPONSIVAS.find((c) => ruta.startsWith(c.carpeta) && !ruta.slice(c.carpeta.length).includes('/')
+    && originalesDe(c, [ruta.slice(c.carpeta.length)]).length > 0)
   : undefined);
 
 /** La copia de un ancho dado: /img/x/foto.webp → /img/x/foto-640.webp. */
@@ -60,3 +91,15 @@ export const SIZES_DE_FILA = {
   // w-[84%] sm:w-[calc(50%-0.5rem)] lg:w-[calc(33.333%-0.667rem)]
   ruta: '(min-width: 1280px) 395px, (min-width: 1024px) calc(33.3vw - 32px), (min-width: 640px) calc(50vw - 32px), calc(84vw - 27px)',
 };
+
+/**
+ * sizes de la imagen principal de un artículo (24-dic-2026). Es el ancho que
+ * tiene en el HTML estático (scripts/prerenderizar-articulos.mjs): dentro de
+ * <main class="mx-auto max-w-3xl px-4">, 100vw − 32 px hasta 736 px. La
+ * cabecera de React (ArticuloPage, .bp-hart .bx) la muestra igual o más
+ * angosta: 90vw − 12 px en el celular y entre 338 y 554 px en escritorio.
+ * Las dos etiquetas y el preload llevan este mismo valor para que el
+ * navegador elija un solo archivo y React reutilice el que ya bajó, sin
+ * mostrarlo nunca estirado.
+ */
+export const SIZES_DE_ARTICULO = '(max-width: 767px) calc(100vw - 32px), 736px';

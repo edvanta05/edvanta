@@ -91,7 +91,7 @@ export async function conSesion(path, init = {}) {
  * página son dos situaciones muy distintas: una pide crear cuenta y la
  * otra, elegir curso.
  */
-export async function miAula() {
+async function pedirMiAula() {
   const res = await conSesion('/me/courses');
   if (!res || !res.ok) return { sesion: false, cursos: [] };
   try {
@@ -100,6 +100,26 @@ export async function miAula() {
   } catch {
     return { sesion: true, cursos: [] };
   }
+}
+
+// Si varias partes de la página preguntan a la vez, comparten la pregunta
+// que ya va en camino. Una vez respondida no se guarda: quien entra a su
+// cuenta o se inscribe tiene que verse así en la siguiente pregunta. Sin
+// sesión, cada ficha recibía tres 401 seguidos (auditoría 25-dic-2026).
+let miAulaEnCamino = null;
+
+export function miAula() {
+  if (miAulaEnCamino) return miAulaEnCamino;
+  const pregunta = pedirMiAula().finally(() => {
+    if (miAulaEnCamino === pregunta) miAulaEnCamino = null;
+  });
+  miAulaEnCamino = pregunta;
+  return pregunta;
+}
+
+/** Lo que cambia la matrícula no espera la respuesta que iba en camino. */
+export function olvidarMiAula() {
+  miAulaEnCamino = null;
 }
 
 /**
@@ -120,6 +140,7 @@ export async function misCursos() {
  */
 export async function inscribirme(courseId) {
   const res = await conSesion(`/me/catalog/${courseId}/enroll`, { method: 'POST' });
+  olvidarMiAula();
   if (!res) return { ok: false, motivo: 'sin_sesion' };
   if (res.ok) return { ok: true };
   let mensaje = null;

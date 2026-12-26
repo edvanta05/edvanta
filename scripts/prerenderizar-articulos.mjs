@@ -58,6 +58,7 @@ const { comunidadDeArticulo } = await importar('src/data/comunidadesSalud.js');
 const { cortoDeComunidad, paraDeComunidad } = await importar('src/lib/comunidades/seo.js');
 const { examenDeArticulo } = await importar('src/data/examenes/index.js');
 const { guiaParaArticulo } = await importar('src/data/guiaParaArticulo.js');
+const { SIZES_DE_ARTICULO, srcsetDe } = await importar('src/data/imagenesResponsivas.js');
 
 const plantilla = readFileSync(path.join(dist, 'index.html'), 'utf8');
 const SALUD = ['fst', 'contigo', 'atenfarma'];
@@ -71,7 +72,7 @@ const esc = (t) => String(t ?? '')
   .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 
 /** Cambia el contenido de una etiqueta <meta> o <link> de la plantilla. */
-function conMeta(html, { title, description, canonical, image, imageAlt = '', type = 'article', robots = 'index,follow' }) {
+function conMeta(html, { title, description, canonical, image, imageAlt = '', type = 'article', robots = 'index,follow', srcset = '' }) {
   // Nada sale de aquí pasado de largo: 60 y 155 caracteres (23-dic-2026).
   const t = esc(tituloCorto(title));
   const d = esc(recortarDescripcion(description));
@@ -91,7 +92,7 @@ function conMeta(html, { title, description, canonical, image, imageAlt = '', ty
     .replace(/(<meta name="twitter:image" content=")[^"]*(")/, `$1${image}$2`)
     // La portada es el LCP en móvil: se pide desde el HTML, sin esperar a la
     // aplicación (Core Web Vitals: LCP 2,9 s en 127 artículos, 30-nov-2026).
-    .replace('</head>', `${alt ? `<meta property="og:image:alt" content="${alt}" />\n    <meta name="twitter:image:alt" content="${alt}" />\n  ` : ''}${image && !image.endsWith('/og-edvanta.png') ? `<link rel="preload" as="image" href="${esc(image)}" fetchpriority="high" />\n  ` : ''}</head>`);
+    .replace('</head>', `${alt ? `<meta property="og:image:alt" content="${alt}" />\n    <meta name="twitter:image:alt" content="${alt}" />\n  ` : ''}${image && !image.endsWith('/og-edvanta.png') ? `<link rel="preload" as="image" href="${esc(image)}"${srcset ? ` imagesrcset="${esc(srcset)}" imagesizes="${SIZES_DE_ARTICULO}"` : ''} fetchpriority="high" />\n  ` : ''}</head>`);
 }
 
 function conJsonLd(html, datos) {
@@ -144,6 +145,13 @@ for (const art of articulos) {
   const md = readFileSync(archivo, 'utf8');
   const canonical = `${SITIO}/articulos/${art.slug}`;
   const image = `${SITIO}${art.image || '/img/og-edvanta.png'}`;
+  // Copias de 480 a 960 px para la imagen principal, si las tiene; el
+  // preload lleva el mismo srcset para no bajar dos archivos (24-dic-2026).
+  const srcset = srcsetDe(art.image) || '';
+  // Ancho y alto del archivo, para reservar su proporción antes de que
+  // llegue: las fotos de /img/fotos son 16:9 y la etiqueta decía 1200×600
+  // (2:1). Si no se puede leer, queda 1200×600 como antes (24-dic-2026).
+  const portada = medidasDeImagen(art.image) || { ancho: 1200, alto: 600 };
   const imagenJsonLd = { '@type': 'ImageObject', url: image, caption: art.imageAlt || art.title };
   const autor = art.autor || (art.marca === 'fst' ? 'Karla Hernández' : 'Equipo editorial de Edvanta');
   const faq = preguntasFrecuentes(md);
@@ -201,7 +209,7 @@ for (const art of articulos) {
     <p>${esc(art.category)}</p>
     <h1>${esc(art.title)}</h1>
     <p>${esc(art.description)}</p>
-    ${art.image ? `<img src="${esc(art.image)}" alt="${esc(art.imageAlt || art.title)}" width="1200" height="600" fetchpriority="high" decoding="async" style="width:100%;height:auto" />` : ''}
+    ${art.image ? `<img src="${esc(art.image)}"${srcset ? ` srcset="${esc(srcset)}" sizes="${SIZES_DE_ARTICULO}"` : ''} alt="${esc(art.imageAlt || art.title)}" width="${portada.ancho}" height="${portada.alto}" fetchpriority="high" decoding="async" style="width:100%;height:auto" />` : ''}
     <p><a href="${esAutoraKarla(art) ? '/autores/karla-hernandez' : '/equipo-editorial'}">${esc(autor)}</a>${art.revisor ? ` · Revisado por ${art.revisorUrl ? `<a href="${esc(art.revisorUrl)}" rel="noopener">${esc(art.revisor)}</a>` : esc(art.revisor)}${tieneRevisionClinica(art) ? ` el ${esc(fecha(art.reviewedAt || art.reviewed_at || art.fechaRevision))}` : ' · fecha de revisión pendiente'}` : ''} · Actualizado el ${esc(fecha(art.updated || art.date))}</p>
     <div class="ed-prose">${markdownAHtml(limpiarMarkdown(md))}</div>
     ${comunidad ? `<section><h2>Grupo de apoyo de ${esc(cortoDeComunidad(comunidad))}</h2><p>Grupo de apoyo gratis por WhatsApp para ${esc(paraDeComunidad(comunidad))} y sus cuidadores.</p><p>${esc(comunidad.intro[0])}</p><ul>${comunidad.queEncuentras.map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p><a href="${esc(comunidad.ruta)}">Grupo de apoyo de ${esc(cortoDeComunidad(comunidad))}</a> · <a href="${esc(comunidad.whatsapp)}">Entrar por WhatsApp</a>${comunidad.curso ? ` · <a href="${esc(comunidad.curso.ruta)}">Curso: ${esc(comunidad.curso.nombre)}</a>` : ''}${comunidad.guiaPro ? ` · <a href="${esc(comunidad.guiaPro.ruta)}">Guía: ${esc(comunidad.guiaPro.nombre)}</a>` : ''}${comunidad.guia?.publico === 'pacientes' ? ` · <a href="${esc(comunidad.guia.ruta)}">Guía para pacientes: ${esc(comunidad.guia.nombre)}</a>` : ''}</p><p>Contenido educativo. No diagnostica ni prescribe.</p></section>` : ''}
@@ -216,7 +224,7 @@ for (const art of articulos) {
   ${relacionados.length ? `<aside><h2>Sigue leyendo</h2><ul>${relacionados.map((r) => `<li><a href="/articulos/${r.slug}">${esc(r.title)}</a></li>`).join('')}</ul></aside>` : ''}
 </main>`;
 
-  let html = conMeta(plantilla, { title: tituloDeArticulo(art), description: descripcionDeArticulo(art), canonical, image, imageAlt: art.imageAlt || art.title, robots: robotsDeArticulo(art) });
+  let html = conMeta(plantilla, { title: tituloDeArticulo(art), description: descripcionDeArticulo(art), canonical, image, imageAlt: art.imageAlt || art.title, robots: robotsDeArticulo(art), srcset });
   html = conJsonLd(html, { '@context': 'https://schema.org', '@graph': grafo });
   html = conCuerpo(html, cuerpo);
   writeFileSync(path.join(dist, 'articulos', `${art.slug}.html`), html);
@@ -224,6 +232,12 @@ for (const art of articulos) {
 }
 
 // Índice: todos los artículos por tema, enlazados. Es el mapa que recorre el buscador.
+// Son más de 3.000 enlaces: cada hoja de estilo que llegaba recalculaba y
+// volvía a medir la página entera (2,5 s de estilo y diseño y TBT de 1,5 s
+// en Lighthouse móvil, 25-dic-2026). Con content-visibility el navegador
+// solo dibuja los temas que están a la vista; el resto sigue en la página
+// para el buscador y los lectores de pantalla, y se dibuja al llegar a él.
+const SECCION_DEL_INDICE = '<section style="content-visibility:auto;contain-intrinsic-size:auto 900px">';
 const porTema = new Map();
 for (const a of articulos) {
   if (!porTema.has(a.category)) porTema.set(a.category, []);
@@ -233,7 +247,7 @@ const indice = `
 <main class="mx-auto max-w-5xl px-4 py-10">
   <h1>Salud y farmacia, explicadas con claridad</h1>
   <p>Artículos de Edvanta sobre medicamentos, enfermedades, bajar de peso, recetas, plantas medicinales, regulación y noticias farmacéuticas.</p>
-  ${[...porTema.entries()].map(([tema, lista]) => `<section><h2>${esc(tema)}</h2><ul>${lista.map((a) => `<li><a href="/articulos/${a.slug}">${esc(a.title)}</a> — ${esc(textoPlano(a.description))}</li>`).join('')}</ul></section>`).join('\n  ')}
+  ${[...porTema.entries()].map(([tema, lista]) => `${SECCION_DEL_INDICE}<h2>${esc(tema)}</h2><ul>${lista.map((a) => `<li><a href="/articulos/${a.slug}">${esc(a.title)}</a> — ${esc(textoPlano(a.description))}</li>`).join('')}</ul></section>`).join('\n  ')}
 </main>`;
 let htmlIndice = conMeta(plantilla, {
   title: 'Artículos de salud, medicamentos y farmacia | Edvanta',
