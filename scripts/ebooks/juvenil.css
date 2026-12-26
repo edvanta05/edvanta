@@ -1,0 +1,91 @@
+/*
+ * Plantilla juvenil por área (en prueba: EBOOK_PLANTILLA=juvenil).
+ * Toma el lenguaje de las piezas de redes de Edvanta: titulares en Manrope
+ * muy gruesa y apretada, resaltador detrás de las palabras clave, notas en
+ * letra manuscrita, etiquetas redondeadas y tarjetas de papel con cinta.
+ * El texto corrido no cambia: serif justificada, para leer.
+ * Colores: --a-fondo, --a-hondo, --a-resaltado, --a-tinta, --a-suave,
+ * --a-mano y --a-cinta (variablesDeMarca, desde PLANTILLAS en plan.mjs).
+ */
+@font-face { font-family: 'EdvMano'; font-weight: 400; font-style: normal; src: url(__F_CaveatBrush-Regular__) format('woff2'); }
+
+/* ── Titulares ─────────────────────────────────────────────── */
+.plantilla-juvenil .cap-titulo { font-weight: 800; letter-spacing: -.028em; line-height: 1.06; color: var(--a-hondo); }
+.plantilla-juvenil .resalta {
+  background: linear-gradient(180deg, transparent 48%, var(--a-resaltado) 48%, var(--a-resaltado) 94%, transparent 94%);
+  -webkit-box-decoration-break: clone; box-decoration-break: clone; padding: 0 .07em; margin: 0 -.07em;
+}
+.plantilla-juvenil h2.sec { font-weight: 800; letter-spacing: -.012em; }
+.plantilla-juvenil .sec-n {
+  min-width: 7.2mm; margin-right: 1.8mm; padding: .5mm 0 .3mm; text-align: center; border-radius: 99px;
+  background: var(--a-resaltado); color: var(--a-tinta); font-weight: 800; font-size: 8pt;
+}
+
+/* Número del capítulo: una pastilla gruesa en vez del número fino. */
+.plantilla-juvenil .pac-cabeza .cap-kicker {
+  font: 800 24pt/1 var(--sans); letter-spacing: -.03em; color: var(--a-tinta);
+  background: var(--a-resaltado); border-radius: 3.2mm; padding: 2mm 2.6mm 1.6mm;
+}
+.plantilla-juvenil .ap-num, .plantilla-juvenil .div-num { font-weight: 800; letter-spacing: -.045em; color: var(--a-fondo); }
+
+/* Antetítulos como etiquetas redondeadas. */
+.plantilla-juvenil .vad-cabeza .cap-kicker, .plantilla-juvenil .rep-cabeza .cap-kicker,
+.plantilla-juvenil .anexo > .cap-kicker, .plantilla-juvenil .indice > .cap-kicker, .plantilla-juvenil .divisor .div-n {
+  display: inline-block; background: var(--a-resaltado); color: var(--a-tinta);
+  border-radius: 99px; padding: 1.3mm 3.2mm 1.1mm; letter-spacing: .12em;
+}
+.plantilla-juvenil .fig-n { width: fit-content; justify-self: start; background: var(--a-resaltado); color: var(--a-tinta); border-radius: 99px; padding: .6mm 2.2mm .5mm; }
+
+/* ── Tarjetas de papel con cinta ───────────────────────────── */
+.plantilla-juvenil .resumen, .plantilla-juvenil .esencial, .plantilla-juvenil .clave, .plantilla-juvenil .cap-logros {
+  position: relative; background: #fff; border: .6pt solid color-mix(in srgb, var(--a-fondo) 22%, #fff);
+  border-radius: 1.8mm; padding: 5.4mm 5mm 3.6mm; margin-top: 8mm;
+}
+.plantilla-juvenil .resumen::before, .plantilla-juvenil .esencial::before, .plantilla-juvenil .clave::before, .plantilla-juvenil .cap-logros::before {
+  content: ''; position: absolute; top: -2.8mm; left: 12mm; width: 24mm; height: 5.4mm; transform: rotate(-3.5deg);
+  background: repeating-linear-gradient(-45deg, var(--a-cinta) 0 1.5mm, color-mix(in srgb, var(--a-cinta) 55%, #fff) 1.5mm 3mm);
+}
+.plantilla-juvenil .clave-alerta::before, .plantilla-juvenil .clave-alto::before { background: repeating-linear-gradient(-45deg, #f6b26b 0 1.5mm, #fbd9b5 1.5mm 3mm); }
+/* Su rótulo, a mano. */
+.plantilla-juvenil .resumen .rotulo, .plantilla-juvenil .esencial .rotulo, .plantilla-juvenil .clave-rotulo, .plantilla-juvenil .cap-logros .rotulo {
+  display: inline-block; font: 400 15pt/1 'EdvMano', var(--sans); letter-spacing: 0; text-transform: none;
+  color: var(--a-mano); transform: rotate(-2deg); transform-origin: left bottom; margin: 0 0 2.2mm;
+}
+
+/* ── Imágenes con borde blanco, como una foto pegada ───────── */
+.plantilla-juvenil .imagen img { border: 1.4mm solid #fff; outline: .4pt solid color-mix(in srgb, var(--a-fondo) 30%, #fff); }
+
+/* ── Cubierta ──────────────────────────────────────────────── */
+.cub-frente.juvenil { background: var(--a-fondo); overflow: hidden; }
+.cub-frente.juvenil .cj-patron { position: absolute; inset: -3mm; width: calc(100% + 6mm); height: calc(100% + 6mm); }
+.cub-frente.juvenil .cj-logo { position: absolute; left: 15mm; top: 13mm; width: 30mm; }
+.cub-frente.juvenil .cj-logo svg { width: 100%; height: auto; display: block; }
+.cub-frente.juvenil .cj-etiqueta {
+  position: absolute; right: -3mm; top: 15mm; padding: 2.4mm 9mm 2.2mm 5mm; border-radius: 99px 0 0 99px;
+  background: var(--a-resaltado); color: var(--a-tinta); font: 700 8.6pt var(--sans); letter-spacing: -.005em;
+}
+.cub-frente.juvenil .cj-texto { position: absolute; left: 15mm; right: 15mm; top: 42mm; }
+.cub-frente.juvenil .cj-col { font: 700 7pt/1.4 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: rgba(255,255,255,.82); margin: 0 0 5mm; }
+.cub-frente.juvenil .cj-titulo { font: 800 30pt/1.12 var(--sans); letter-spacing: -.035em; color: #fff; margin: 0 0 5mm; max-width: 138mm; text-wrap: balance; }
+.cub-frente.juvenil .cj-titulo.largo { font-size: 25pt; }
+.cub-frente.juvenil .cj-titulo.muy-largo { font-size: 20pt; }
+.cub-frente.juvenil .cj-titulo .cj-resalta { background: linear-gradient(180deg, transparent 16%, var(--a-resaltado) 16%, var(--a-resaltado) 97%, transparent 97%); color: var(--a-tinta); padding: 0 .1em; margin: 0 -.04em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.cub-frente.juvenil .cj-sub { font: 500 9.6pt/1.42 var(--sans); color: rgba(255,255,255,.88); margin: 0; max-width: 118mm; }
+.cub-frente.juvenil .cj-foto { position: absolute; right: 15mm; bottom: 34mm; transform: rotate(3.5deg); background: #fff; padding: 2.4mm; max-width: 76mm; }
+.cub-frente.juvenil .cj-foto img { display: block; max-width: 71mm; max-height: 58mm; width: auto; height: auto; }
+.cub-frente.juvenil .cj-nota {
+  position: absolute; left: 15mm; bottom: 40mm; width: 62mm; padding: 5mm 5mm 4.4mm; background: #fff; transform: rotate(-3deg);
+  font: 400 17pt/1.12 'EdvMano', var(--sans); color: var(--a-tinta);
+}
+.cub-frente.juvenil .cj-nota small { display: block; margin-top: 1.6mm; font-size: 12pt; color: var(--a-mano); }
+.cub-frente.juvenil .cj-pie { position: absolute; left: 15mm; right: 15mm; bottom: 12mm; display: flex; justify-content: space-between; align-items: center; }
+.cub-frente.juvenil .cj-boton { background: #fff; color: var(--a-tinta); border-radius: 99px; padding: 2.6mm 6mm 2.4mm; font: 400 13pt 'EdvMano', var(--sans); }
+.cub-frente.juvenil .cj-preliminar { font: 700 5.8pt var(--sans); letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.85); }
+/* Pacientes: arriba coral con el título en azul; abajo papel rasgado lavanda con puntos. */
+.cub-frente.juvenil.area-pacientes .cj-col { color: var(--a-hondo); opacity: .75; }
+.cub-frente.juvenil.area-pacientes .cj-titulo { color: var(--a-hondo); }
+.cub-frente.juvenil.area-pacientes .cj-titulo .cj-resalta { background: linear-gradient(180deg, transparent 16%, #fff 16%, #fff 97%, transparent 97%); }
+.cub-frente.juvenil.area-pacientes .cj-sub { color: var(--a-hondo); }
+.cub-frente.juvenil.area-pacientes .cj-boton { background: var(--a-hondo); color: #fff; }
+.cub-frente.juvenil.area-pacientes .cj-preliminar { color: var(--a-hondo); }
+.cub-frente.juvenil.area-pacientes .cj-etiqueta { background: #fff; }

@@ -1,0 +1,76 @@
+/* ============================================================
+ * Biblioteca Edvanta — cubiertas (frente, lomo y contracubierta)
+ *
+ * El mismo diseño sirve para la primera y la última página del PDF
+ * digital y para la cubierta de imprenta, que une contracubierta, lomo
+ * y frente sobre un fondo con 3 mm de sangrado y marcas de corte.
+ * Todas las medidas se dan sobre el formato cortado de 17 × 24 cm.
+ * ============================================================ */
+
+.cub { position: relative; width: 170mm; height: 240mm; overflow: hidden; color: #fff; background: var(--m-hondo); font-family: var(--sans); }
+.cub * { box-sizing: border-box; }
+
+/* Frente */
+.cf-banda { position: absolute; left: 16mm; right: 16mm; top: 13mm; display: flex; justify-content: space-between; align-items: center; }
+.cf-banda svg { width: 25mm; height: auto; display: block; }
+.cf-edicion { font: 700 6.4pt var(--sans); letter-spacing: .22em; text-transform: uppercase; color: rgba(255,255,255,.86); border: .6pt solid rgba(255,255,255,.5); padding: 1.5mm 2.8mm 1.3mm; }
+.cf-filete { position: absolute; left: 16mm; top: 34mm; width: 138mm; border-top: .5pt solid rgba(255,255,255,.28); }
+.cf-texto { position: absolute; left: 16mm; right: 16mm; top: 43mm; }
+.cf-col { font: 700 7pt/1.4 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--cub-acento); margin: 0 0 5mm; max-width: 120mm; }
+.cf-vol { display: flex; align-items: baseline; gap: 2.4mm; margin: 0 0 4mm; }
+.cf-vol strong { font: 200 46pt/0.86 var(--sans); color: var(--cub-acento); letter-spacing: -.02em; font-variant-numeric: lining-nums; }
+.cf-vol span { font: 600 6.6pt var(--sans); letter-spacing: .18em; text-transform: uppercase; color: rgba(255,255,255,.7); }
+.cf-titulo { font: 800 24pt/1.07 var(--sans); letter-spacing: -.015em; color: #fff; margin: 0 0 4.5mm; text-wrap: balance; max-width: 134mm; }
+.cf-titulo.largo { font-size: 20pt; }
+.cf-titulo.muy-largo { font-size: 17pt; }
+.cf-sub { font: italic 400 10.4pt/1.42 var(--serif); color: rgba(255,255,255,.84); margin: 0; max-width: 126mm; }
+.cf-imagen { position: absolute; left: 0; right: 0; bottom: 30mm; height: 74mm; background: var(--m-hondo); }
+.cf-imagen img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cf-imagen::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: 26mm; background: linear-gradient(var(--m-hondo), color-mix(in srgb, var(--m-hondo) 40%, transparent) 55%, transparent); }
+.cf-pie { position: absolute; left: 16mm; right: 16mm; bottom: 11mm; display: flex; justify-content: space-between; align-items: flex-end; gap: 6mm; }
+.cf-publico { font: 600 7pt/1.45 var(--sans); color: rgba(255,255,255,.9); letter-spacing: .04em; }
+.cf-publico small { display: block; font: 700 5.8pt var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--cub-acento); margin-bottom: .6mm; }
+.cf-sitio { font: 800 8.4pt var(--sans); letter-spacing: .08em; color: #fff; white-space: nowrap; }
+.cf-preliminar { display: block; margin-top: 1.6mm; font: 700 5.6pt var(--sans); letter-spacing: .18em; text-transform: uppercase; color: #f2b84b; }
+
+/* Contracubierta */
+.cc-texto { position: absolute; left: 16mm; right: 16mm; top: 20mm; }
+.cc-col { font: 700 6.6pt/1.4 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--cub-acento); margin: 0 0 4mm; }
+.cc-titulo { font: 800 14pt/1.16 var(--sans); color: #fff; margin: 0 0 5mm; text-wrap: balance; }
+.cc-desc { font: 400 9.2pt/13.4pt var(--serif); color: rgba(255,255,255,.9); margin: 0 0 7mm; text-align: left; hyphens: auto; }
+.cc-serie { border-top: .6pt solid rgba(255,255,255,.4); }
+.cc-serie .cc-etq { display: block; font: 700 5.8pt var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--cub-acento); margin: 2.4mm 0 1.4mm; }
+.cc-serie ol { list-style: none; padding: 0; margin: 0; }
+.cc-serie li { display: flex; gap: 2.6mm; font: 400 7.4pt/1.32 var(--serif); color: rgba(255,255,255,.78); padding: 1.1mm 0; border-bottom: .3pt solid rgba(255,255,255,.16); margin: 0; }
+.cc-serie li span { flex: none; width: 9mm; font: 700 6.2pt/1.6 var(--sans); color: rgba(255,255,255,.62); letter-spacing: .06em; }
+.cc-serie li.actual { color: #fff; font-weight: 650; }
+.cc-serie li > b { font-weight: inherit; flex: 1; min-width: 0; }
+.cc-serie li.actual span { color: var(--cub-acento); }
+.cc-pie { position: absolute; left: 16mm; right: 16mm; bottom: 13mm; display: flex; gap: 5mm; align-items: center; }
+.cc-qr { flex: none; width: 24mm; height: 24mm; background: #fff; padding: 1.6mm; }
+.cc-qr svg { width: 100%; height: 100%; display: block; }
+.cc-cta strong { display: block; font: 700 8pt/1.3 var(--sans); color: #fff; margin-bottom: 1mm; }
+.cc-cta p { font: 400 7pt/1.45 var(--sans); color: rgba(255,255,255,.8); margin: 0; }
+.cc-cta .cc-url { font: 600 6.4pt var(--sans); color: var(--cub-acento); word-break: break-all; margin-top: 1mm; }
+.cc-marca { position: absolute; left: 16mm; right: 16mm; bottom: 43mm; display: flex; justify-content: space-between; align-items: flex-end; border-top: .5pt solid rgba(255,255,255,.28); padding-top: 3mm; }
+.cc-marca svg { width: 19mm; height: auto; }
+.cc-marca p { font: 500 6.2pt/1.5 var(--sans); color: rgba(255,255,255,.72); text-align: right; margin: 0; }
+.cc-estado { font: 700 6pt/1.45 var(--sans) !important; color: #f2b84b !important; }
+
+/* Lomo */
+.lomo { position: relative; height: 240mm; overflow: hidden; background: var(--m-hondo); color: #fff; display: flex; flex-direction: column; align-items: center; }
+.lomo-vol { margin-top: 10mm; text-align: center; font: 200 15pt/1 var(--sans); color: var(--cub-acento); }
+.lomo-vol small { display: block; font: 700 4.6pt var(--sans); letter-spacing: .14em; text-transform: uppercase; color: rgba(255,255,255,.7); margin-bottom: .8mm; }
+.lomo-texto { flex: 1; writing-mode: vertical-rl; display: flex; align-items: center; gap: 4mm; padding: 9mm 0; min-height: 0; overflow: hidden; white-space: nowrap; }
+.lomo-titulo { font: 800 var(--lomo-letra, 8pt) var(--sans); color: #fff; letter-spacing: .01em; }
+.lomo-col { font: 600 calc(var(--lomo-letra, 8pt) * .72) var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--cub-acento); }
+.lomo-marca { margin-bottom: 9mm; width: 70%; max-width: 9mm; }
+.lomo-marca svg { width: 100%; height: auto; display: block; }
+
+/* Pliego de imprenta: contracubierta + lomo + frente */
+.pliego { position: relative; }
+.pliego-fondo { position: absolute; background: var(--m-hondo); }
+.pliego .cub, .pliego .lomo { position: absolute; }
+.marca-corte { position: absolute; background: #000; }
+.pliego-nota { position: absolute; font: 500 6pt var(--sans); color: #000; white-space: nowrap; }
+.lomo-guia { position: absolute; border-left: .25pt dashed rgba(255,255,255,.0); }

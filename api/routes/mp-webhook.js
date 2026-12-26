@@ -13,6 +13,7 @@ import { fromWithName, sendEmail } from '../lib/correo.js';
 import { avisarCertificadosPagados } from '../lib/aula/aviso-pago.js';
 import { cartaCorreo, esc, filas, nota, titular } from '../lib/aula/correo-diseno.js';
 import { getDownload } from '../lib/descargas.js';
+import { ebookALaVenta, enlaceDeDescarga, esEbook, secretoDeDescargas } from '../lib/ebooks.js';
 import { firmaDelAviso } from '../lib/mp-preferencia.js';
 
 export async function mpWebhookRoute(req, res) {
@@ -75,7 +76,13 @@ export async function mpWebhookRoute(req, res) {
       payment?.order?.id ||
       null;
 
+    // Ebooks: el enlace se firma por pago; sin clave para firmar no hay entrega.
+    const puedeFirmar = Boolean(secretoDeDescargas());
     const items = ids.map((id) => {
+      if (esEbook(id)) {
+        if (!puedeFirmar) console.error('[webhook] Falta EBOOKS_SECRET o JWT_SECRET: no se puede firmar la descarga del ebook', id);
+        return { id: String(id), name: ebookALaVenta(id).name, has_download: puedeFirmar, tipo: 'ebook' };
+      }
       const d = getDownload(id);
       return {
         id: String(id),
@@ -203,11 +210,26 @@ export async function mpWebhookRoute(req, res) {
       console.error('[webhook] Error aprobando certificados:', e.message);
     }
 
+    // Mercado Pago avisa varias veces el mismo pago: el correo sale una vez.
+    let yaEnviado = false;
     if (email && downloadableIds.length > 0) {
       try {
+        const { rows } = await query('SELECT email_sent_at FROM orders WHERE payment_id = $1 LIMIT 1', [pid]);
+        yaEnviado = Boolean(rows?.[0]?.email_sent_at);
+      } catch (e) {
+        console.error('[webhook] Revisión del correo ya enviado:', e.message);
+      }
+    }
+
+    if (email && downloadableIds.length > 0 && !yaEnviado) {
+      try {
         // Diseño común de los correos (lib/aula/correo-diseno.js).
-        const descargas = downloadableIds.map((id) => getDownload(id)).filter(Boolean);
         const sitio = String(process.env.SITE_URL || 'https://edvanta.co').replace(/\/+$/, '');
+        const descargas = downloadableIds
+          .map((id) => (esEbook(id)
+            ? { name: ebookALaVenta(id).name.replace(/^Ebook: /, ''), url: enlaceDeDescarga({ sitio, pago: pid, id }) }
+            : getDownload(id)))
+          .filter((d) => d?.url);
         const html = cartaCorreo({
           siteUrl: sitio,
           asunto: 'Tus descargas están listas',

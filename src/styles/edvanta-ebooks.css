@@ -1,0 +1,61 @@
+/* Tienda de ebooks: /ebooks y /ebooks/:slug (pages/ebooks/*). Se apoya en
+   .pg.bp (edvanta-sitio.css, edvanta-biblioteca.css); aquí va lo propio. */
+.eb .eb-publico{margin:10px 0 0;font-weight:700;color:#215f64}
+.eb .eb-tapa .bk3 img{display:block;width:100%;height:auto}
+.eb .act .eb-carrito{display:inline-flex;align-items:center;gap:8px}
+.eb .act .eb-carrito .i{width:18px;height:18px}
+
+.eb .eb-dos{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:start}
+.eb .eb-desc{margin:12px 0 0;font-size:18px;line-height:1.6;color:#1a1a1a;max-width:40em}
+.eb .eb-cifras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 22px;margin:28px 0}
+.eb .eb-cifras div{border-top:3px solid #ffe15a;padding-top:10px}
+.eb .eb-cifras dt{font:800 28px/1 Manrope,Inter,sans-serif;letter-spacing:-.02em;color:#152d60}
+.eb .eb-cifras dd{margin:6px 0 0;font-size:14.5px;line-height:1.35;color:#3b4660}
+.eb .eb-para{font-size:16px;line-height:1.55;color:#1a1a1a;background:#f4f1fc;border-radius:14px;padding:16px 18px}
+.eb .eb-caps{margin:6px 0 4px;padding-left:22px;list-style:decimal}
+.eb .eb-caps li{font-size:15.5px;line-height:1.45;margin:0 0 8px;color:#1a1a1a}
+.eb .eb-caps--solo{margin-top:14px}
+
+.eb .eb-nota-muestra{margin:10px 0 26px;color:#3b4660}
+.eb .eb-muestras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;list-style:none;padding:0;margin:0}
+.eb .eb-muestras li{margin:0}
+.eb .eb-muestras img{display:block;width:100%;height:auto;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(21,45,96,.12),0 12px 30px -12px rgba(21,45,96,.35)}
+.eb .eb-muestras span{display:inline-block;margin-top:12px;font-size:13px;font-weight:700;letter-spacing:.02em;color:#152d60;background:#ffe15a;border-radius:99px;padding:3px 12px}
+
+.eb .eb-aprobado{display:flex;gap:8px;align-items:flex-start;font-weight:600;color:#215f64}
+.eb .eb-aprobado .i{flex:none;width:20px;height:20px;margin-top:2px}
+
+.eb .eb-serie .eb-actual .bk3{outline:3px solid #ffe15a;outline-offset:6px;border-radius:4px}
+.eb .eb-cierre{background:#152d60;color:#fff;border-radius:22px;padding:30px 30px 26px}
+.eb .eb-cierre .bp-h2{color:#fff;font-size:22px;line-height:1.25}
+.eb .eb-cierre .bp-precio strong,.eb .eb-cierre .bp-precio span{color:#fff}
+.eb .eb-cierre .bp-txt a{color:#ffe15a}
+.eb .eb-cierre .eb-carrito{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.eb .eb-cierre .bp-txt{margin-top:14px}
+.eb .eb-cierre .act{margin-top:6px}
+.eb .eb-icono{width:34px;height:34px;color:#ffe15a;margin-bottom:10px}
+
+.eb .eb-filtros{display:flex;flex-wrap:wrap;gap:14px;margin:22px 0 0}
+.eb .eb-buscar{position:relative;flex:1 1 320px;display:block}
+.eb .eb-buscar .i{position:absolute;left:14px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:#3b4660}
+.eb .eb-buscar input{width:100%;min-height:48px;border:1.5px solid #c9cfdc;border-radius:99px;padding:0 18px 0 42px;font-size:16px}
+.eb .eb-select{display:flex;align-items:center;gap:10px;font-weight:600;color:#152d60}
+.eb .eb-select select{min-height:48px;border:1.5px solid #c9cfdc;border-radius:99px;padding:0 16px;font-size:15.5px;background:#fff}
+.eb .eb-resultado{margin:22px 0 0;font-size:14px;font-weight:700;color:#3b4660}
+.eb .eb-lista{margin-top:22px!important}
+.eb .eb-lista .ul,.eb .eb-serie .ul{font-weight:800;color:#152d60}
+.eb .eb-filtro-col{font-size:16px}
+.eb .eb-vacio{margin-top:28px}
+
+@media (max-width:900px){
+  .eb .eb-dos{grid-template-columns:minmax(0,1fr);gap:36px}
+  .eb .eb-cifras{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .eb .eb-muestras{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .eb .eb-muestras span{font-size:11.5px;padding:2px 8px}
+}
+/* En el celular, las muestras pasan de lado a lado a buen tamaño. */
+@media (max-width:640px){
+  .eb .eb-muestras{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:78%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 10px}
+  .eb .eb-muestras li{scroll-snap-align:start}
+  .eb .eb-muestras span{font-size:13px;padding:3px 12px}
+}

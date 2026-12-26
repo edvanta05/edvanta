@@ -25,7 +25,7 @@ import cors from 'cors';
 import cluster from 'node:cluster';
 import { procesosDeLaApi } from './lib/procesos.js';
 import { runMigrations } from './lib/migrate.js';
-import { pool, POOL_MAX } from './db.js';
+import { pool, POOL_MAX, query } from './db.js';
 import { CANDADOS, conCandado } from './lib/candado.js';
 import { createPreferenceRoute } from './routes/create-preference.js';
 import { mpWebhookRoute } from './routes/mp-webhook.js';
@@ -77,6 +77,8 @@ import { crearRutasDeNovedades } from './routes/correos-novedades.js';
 import { configDeRuta, correrRuta } from './lib/aula/campana-ruta-gratuita.js';
 import { correrCampanasDelPanel } from './lib/aula/correos-panel.js';
 import { crearWebhookHotmart } from './routes/hotmart-webhook.js';
+import { crearRutasDeEbooks } from './routes/ebooks.js';
+import { usarAlmacenDeEbooks } from './lib/ebooks.js';
 import { noIndexarApiDeLectura } from './lib/api-de-lectura.js';
 
 const PORT = parseInt(process.env.PORT || '3000', 10);
@@ -422,6 +424,10 @@ app.use('/api', crearRutasPublicas({
 // Aula virtual empresarial (cuentas propias, sesiones por cookie)
 const aulaDb = fromPgPool(pool);
 const aulaStorage = createAulaStorage(process.env);
+// Los PDF de los ebooks pagados viven en el mismo almacenamiento privado
+// (lib/ebooks.js): subida, comprobación antes de cobrar y descarga.
+usarAlmacenDeEbooks(aulaStorage);
+app.use('/api', crearRutasDeEbooks({ query }));
 const aulaAdminHashes = parseAdminHashes(process.env.AULA_ADMIN_EMAIL_HASHES);
 const aulaMailer = {
   // Devuelve el id del correo (o true) si salió y false si no: el embudo y

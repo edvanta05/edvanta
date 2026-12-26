@@ -161,6 +161,71 @@ for (const h of HERRAMIENTAS) {
   enSitemap.push({ ruta: `/herramientas/${h.slug}`, prioridad: '0.7' });
 }
 
+/* ── Ebooks (tienda y página de cada ebook) ─────────────────── */
+// nginx no tiene respaldo a index.html para direcciones sin .html: estas
+// páginas existen porque se escriben aquí (dist/ebooks.html y dist/ebooks/<slug>.html).
+{
+  const { EBOOKS, COLECCIONES_EBOOKS } = await importar('src/data/ebooks/catalogo.js');
+  const PUBLICO = { profesionales: 'químicos farmacéuticos', universitarios: 'universitarios de Química Farmacéutica', estudiantes: 'técnicos y tecnólogos en farmacia', pacientes: 'pacientes y cuidadores' };
+  const venta = EBOOKS.filter((e) => ['aprobado', 'revisado'].includes(e.estado) && e.precio);
+  const col = Object.fromEntries(COLECCIONES_EBOOKS.map((c) => [c.slug, c]));
+  const nombre = (e) => (e.volumen && !e.titulo.startsWith(col[e.coleccion].nombre) ? `${col[e.coleccion].nombre} · Vol. ${e.volumen.n}: ${e.titulo}` : e.titulo);
+  const pesos = (n) => `$${Number(n).toLocaleString('es-CO')}`;
+  for (const e of venta) {
+    const c = col[e.coleccion];
+    const canonical = `${SITIO}/ebooks/${e.slug}`;
+    const hermanos = c.ebooks.filter((s) => s !== e.slug).map((s) => venta.find((x) => x.slug === s)).filter(Boolean);
+    const indice = (e.indice || []).map((p) => `${p.unidad ? `<h3>${esc(p.unidad)}</h3>` : ''}<ol>${p.capitulos.map((t) => `<li>${esc(t)}</li>`).join('')}</ol>`).join('');
+    escribir(`ebooks/${e.slug}.html`, pagina({
+      titulo: `${nombre(e)} | Ebook Edvanta`,
+      descripcion: e.descripcion,
+      canonical,
+      imagen: `${SITIO}${e.portada}`,
+      jsonLd: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'Book',
+          name: nombre(e),
+          description: e.descripcion,
+          image: `${SITIO}${e.portada}`,
+          url: canonical,
+          inLanguage: 'es',
+          bookFormat: 'https://schema.org/EBook',
+          ...(e.paginas ? { numberOfPages: e.paginas } : {}),
+          author: { '@type': 'Organization', name: 'Edvanta · Biblioteca Profesional KH', url: SITIO },
+          editor: { '@type': 'Person', name: 'Karla Hernández' },
+          publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
+          isPartOf: { '@type': 'BookSeries', name: c.nombre },
+          audience: { '@type': 'Audience', audienceType: PUBLICO[e.publico] },
+          offers: { '@type': 'Offer', price: String(e.precio), priceCurrency: e.moneda || 'COP', availability: 'https://schema.org/InStock', url: canonical, seller: { '@type': 'Organization', name: 'Edvanta' } },
+        },
+        migas([['Inicio', `${SITIO}/`], ['Ebooks', `${SITIO}/ebooks`], [nombre(e), canonical]]),
+      ],
+      cuerpo: `<main><p>${esc(e.edicion)} · ${esc(c.nombre)}${e.volumen ? ` · Volumen ${e.volumen.n} de ${e.volumen.de}` : ''}</p><h1>${esc(e.titulo)}</h1>${e.subtitulo ? `<p>${esc(e.subtitulo)}</p>` : ''}`
+        + `<p>Para ${esc(PUBLICO[e.publico])}. ${esc(e.descripcion)}</p><p><strong>${pesos(e.precio)} ${esc(e.moneda || 'COP')}</strong> · ebook en PDF · ${e.paginas} páginas. Pago con Mercado Pago; el PDF llega al correo al aprobarse el pago.</p>`
+        + `<h2>Índice</h2>${indice}`
+        + (hermanos.length ? `<h2>Otros volúmenes de ${esc(c.nombre)}</h2><ul>${hermanos.map((h) => `<li><a href="/ebooks/${esc(h.slug)}">${esc(h.titulo)}</a></li>`).join('')}</ul>` : '')
+        + `<p><a href="/ebooks">Ver todos los ebooks de Edvanta</a></p></main>`,
+    }));
+    enSitemap.push({ ruta: `/ebooks/${e.slug}`, prioridad: '0.6', fecha: e.generadoEl });
+  }
+  const porArea = new Map();
+  for (const e of venta) porArea.set(e.area, [...(porArea.get(e.area) || []), e]);
+  escribir('ebooks.html', pagina({
+    titulo: `Ebooks de farmacia y salud: ${venta.length} títulos | Edvanta`,
+    descripcion: `${venta.length} ebooks para químicos farmacéuticos, estudiantes y pacientes: farmacología clínica, calidad, marketing farmacéutico y salud. PDF con descarga inmediata.`,
+    canonical: `${SITIO}/ebooks`,
+    jsonLd: [
+      { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Ebooks de Edvanta', url: `${SITIO}/ebooks`, mainEntity: { '@type': 'ItemList', numberOfItems: venta.length, itemListElement: venta.slice(0, 30).map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITIO}/ebooks/${e.slug}`, name: e.titulo })) } },
+      migas([['Inicio', `${SITIO}/`], ['Ebooks', `${SITIO}/ebooks`]]),
+    ],
+    cuerpo: `<main><h1>${venta.length} ebooks para aprender y cuidar mejor</h1><p>Farmacología clínica, calidad, marketing farmacéutico y guías para pacientes, en PDF para leer o imprimir. Pago con Mercado Pago y descarga en tu correo.</p>`
+      + [...porArea.entries()].map(([area, lista]) => `<h2>${esc(area)}</h2><ul>${lista.map((e) => `<li><a href="/ebooks/${esc(e.slug)}">${esc(nombre(e))}</a> · ${pesos(e.precio)} COP</li>`).join('')}</ul>`).join('')
+      + '</main>',
+  }));
+  enSitemap.push({ ruta: '/ebooks', prioridad: '0.8' });
+}
+
 /* ── Categorías de artículos ──────────────────────────────── */
 
 const categorias = new Map();
