@@ -67,7 +67,7 @@ node --check server.js
 
 - `edvanta.co` returning 503 is likely Coolify/Cloudflare/origin routing, not frontend build.
 - Paid download links in `api/lib/descargas.js` may still be placeholders; those products cannot be charged online.
-- An ebook cannot be charged until its PDF is uploaded to production storage (`ADMIN_TOKEN=… npm run ebooks:subir`).
+- An ebook cannot be charged until its PDF is uploaded to production storage (`npm run ebooks:subir` with the scoped, expiring `EBOOKS_UPLOAD_TOKEN` in header `x-ebooks-token`; never ask for `ADMIN_TOKEN` for this).
 - Production frontend is AWS Amplify (static, `amplify.jsonc`, `.github/workflows/deploy-amplify.yml`): `edvanta.co/api/*` returns 404 there. The API answers at `https://api.edvanta.co`; links the API puts in emails must use `API_URL`, not `SITE_URL`.
 - Free guide URLs in `api/lib/free-guides.js` may still be empty.
 - Mercado Pago webhook signature validation is not implemented.

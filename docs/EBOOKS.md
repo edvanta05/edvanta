@@ -362,13 +362,33 @@ En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
   ninguno de los dos no se pueden firmar enlaces. Código en `api/lib/ebooks.js`
   y `api/routes/ebooks.js`.
 - **Subir los PDF**: viven en el almacenamiento del Aula (el volumen
-  `aula-files` o S3 con `AULA_S3_BUCKET`), en `ebooks/<id>.pdf`. Se suben con
-  `ADMIN_TOKEN=… npm run ebooks:subir` (opciones: `--api` con la dirección
-  de la API, por defecto `https://api.edvanta.co`;
-  `--solo <slug>`, `--prueba`), que compara el sha256 con lo que ya hay
-  (`GET /api/admin/ebooks`) y sube solo lo nuevo o cambiado
-  (`PUT /api/admin/ebooks/<id>`). Los PDF nunca van al repositorio (es
-  público).
+  `aula-files` o S3 con `AULA_S3_BUCKET`), en `ebooks/<id>.pdf` y
+  `ebooks/<id>.json` (huella y fecha). Se suben con `npm run ebooks:subir`
+  (opciones: `--api`, por defecto `https://api.edvanta.co`; `--solo <slug>`;
+  `--prueba`, que solo lee el estado; `--paralelo N`, 1 por defecto). Compara
+  el sha256 con lo que ya hay (`GET /api/admin/ebooks`) y sube solo lo nuevo o
+  cambiado (`PUT /api/admin/ebooks/<id>`). Los PDF nunca van al repositorio
+  (es público).
+
+#### Token de subida (permisos mínimos)
+
+Para subir no hace falta el `ADMIN_TOKEN`, que abre pedidos, Aula y Contigo
+Alto Costo. Hay un token que solo aceptan las dos rutas de arriba:
+
+1. Generar un valor aleatorio de 32 caracteres o más (por ejemplo,
+   `openssl rand -hex 32`, o el generador del gestor de contraseñas).
+2. En las variables del servicio de la API: `EBOOKS_UPLOAD_TOKEN=<valor>` y
+   `EBOOKS_UPLOAD_HASTA=<fecha y hora ISO>`, por ejemplo
+   `2026-12-28T23:59:00-05:00`. Reiniciar la API. `/api/health` muestra
+   `ebooks_upload_token: activo hasta …` (nunca el valor).
+3. Quien sube lo manda en la cabecera `x-ebooks-token`
+   (`EBOOKS_UPLOAD_TOKEN=<valor> npm run ebooks:subir`, o guardado como
+   secreto de red de la sesión para `api.edvanta.co`).
+4. Al terminar, borrar las dos variables (o dejar que venza) y el secreto de
+   la sesión.
+
+Cada subida queda en el registro de la API (`PDF de ebook subido`: id,
+tamaño, huella y si fue con el token de subida o con el de administración).
 
 ### PDF propios (flashcards, fichas)
 

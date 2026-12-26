@@ -77,7 +77,7 @@ import { crearRutasDeNovedades } from './routes/correos-novedades.js';
 import { configDeRuta, correrRuta } from './lib/aula/campana-ruta-gratuita.js';
 import { correrCampanasDelPanel } from './lib/aula/correos-panel.js';
 import { crearWebhookHotmart } from './routes/hotmart-webhook.js';
-import { crearRutasDeEbooks } from './routes/ebooks.js';
+import { crearRutasDeEbooks, estadoDelTokenDeSubida } from './routes/ebooks.js';
 import { usarAlmacenDeEbooks } from './lib/ebooks.js';
 import { noIndexarApiDeLectura } from './lib/api-de-lectura.js';
 
@@ -222,6 +222,9 @@ app.get('/api/health', (_req, res) => {
     // y ahí abren los enlaces de descarga de ebooks. Con el sitio en Amplify
     // debe ser la de la API (https://api.edvanta.co), no la del sitio.
     api_url: process.env.API_URL || '(sin definir: se usa SITE_URL)',
+    // Token que solo sirve para subir PDF de ebooks (routes/ebooks.js):
+    // dice si está activo y hasta cuándo, nunca su valor.
+    ebooks_upload_token: estadoDelTokenDeSubida().estado,
   });
 });
 
