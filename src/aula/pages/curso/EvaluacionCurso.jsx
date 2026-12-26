@@ -244,7 +244,7 @@ export default function EvaluacionCurso() {
       iconoSobre={Layers}
       titulo="Tus entregas"
       bajada={<><b>{nombre ? `Hola, ${nombre}.` : 'Hola.'}</b> Te doy la bienvenida a tus entregas. Aquí encontrarás tus quizzes, actividades y foros, con lo que te falta y tu nota.</>}
-      saludo={<AyudaDeKarla suelta origen="entregas" curso={data.snapshot.course.title} lugar="Tus entregas" titulo="Soy Karla. ¿Tienes una duda?">Escríbeme y te ayudo a avanzar.</AyudaDeKarla>}
+      saludo={<AyudaDeKarla origen="entregas" curso={data.snapshot.course.title} lugar="Tus entregas">¿Alguna duda? Soy Karla.</AyudaDeKarla>}
     >
       {vista.loading && !p && <Cargando texto="Cargando tus entregas…" />}
       {vista.error && !p && <Fallo error={vista.error} onReintentar={vista.reload} />}

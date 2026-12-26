@@ -16,7 +16,6 @@ import Repaso from '../comunidad/Repaso';
 import { useAsync } from '../hooks';
 import { fmtDate, fmtMinutes, plural } from '../labels';
 import { rutaEnAula } from '../rutas';
-import { AyudaDeKarla } from '../components/AyudaWhatsApp';
 import { useAulaSession } from '../session';
 
 const PORTADA = '/img/fotos/profesionales-estudiando-con-laptop-800.webp';
@@ -250,8 +249,7 @@ export default function MiAula() {
 
   return (
     <main className="bd">
-      <section className="hi"><div><h1>Hola, <em>{user.firstName}</em></h1><p>{saludo}</p>
-        <AyudaDeKarla suelta origen="mi-aula" lugar="Mi aula" titulo="Soy Karla, química farmacéutica">¿Tienes una duda con tus cursos? Escríbeme.</AyudaDeKarla></div></section>
+      <section className="hi"><div><h1>Hola, <em>{user.firstName}</em></h1><p>{saludo}</p></div></section>
       <div className="c2">
         <div className="cl">
           <Falla>{error}</Falla>

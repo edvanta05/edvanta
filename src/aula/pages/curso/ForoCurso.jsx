@@ -241,7 +241,6 @@ export default function ForoCurso() {
       sobre={`Foro${unidad ? `, unidad ${unidad}` : ''}`}
       iconoSobre={MessagesSquare}
       titulo={forum?.title || 'Foro'}
-      ayuda={{ titulo: '¿No sabes cómo empezar tu mensaje?', texto: 'Escríbeme y te oriento para participar.' }}
       bajada={forum?.purpose || null}
       datos={forum ? [
         evaluado ? `${nota(forum.weight)} % de la nota` : 'Formativo',

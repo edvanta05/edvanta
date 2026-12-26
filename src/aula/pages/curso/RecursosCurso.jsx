@@ -4,7 +4,7 @@ import { get } from '../../api';
 import { useAsync } from '../../hooks';
 import { EmptyState, ErrorState, LoadingBlock } from '../../ui/States';
 import { ResourceList } from '../../player/CourseOverview';
-import { AyudaDeKarla, useNombre } from '../../components/AyudaWhatsApp';
+import { useNombre } from '../../components/AyudaWhatsApp';
 import { useCourseData } from './CursoParticipante';
 
 export default function RecursosCurso() {
@@ -30,7 +30,6 @@ export default function RecursosCurso() {
             ? <ResourceList resources={res.data.resources} categories={res.data.categories} />
             : <EmptyState icon={Library} title="Todavía no hay recursos" description="Cuando el equipo publique material de consulta, aparecerá aquí." />)}
         </div>
-        <div className="mt-8"><AyudaDeKarla origen="recursos" curso={data.snapshot.course.title} lugar="Recursos de trabajo" titulo="¿Buscas un formato y no lo encuentras?">Escríbeme y te digo dónde está.</AyudaDeKarla></div>
       </div>
     </div>
   );

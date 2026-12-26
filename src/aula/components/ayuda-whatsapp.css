@@ -1,32 +1,22 @@
-/* Hablar con Karla por WhatsApp desde el aula. El verde es el de WhatsApp;
-   el texto va oscuro para que se lea bien encima. */
-.ayk{display:flex;align-items:center;flex-wrap:wrap;gap:14px 18px;padding:20px 24px;border-radius:22px;background:#e9f8ef;font-family:Inter,sans-serif;color:#111}
-.ayk.su{justify-content:flex-start!important;padding:0;margin-top:22px;background:none}
-.ayk img{flex:none;width:64px;height:64px;border-radius:50%;object-fit:cover;background:#fff;border:3px solid #fff;box-shadow:0 0 0 2px #25d366}
-.ayk p{flex:1 1 220px;margin:0;font-size:16.5px;line-height:1.45;color:#1a1a1a;max-width:none}
-.ayk.su p{flex:0 1 auto}
-.ayk p b{display:block;font-size:18px;font-weight:700;color:#111}
-.e-ay{margin-top:36px}
-.ayk-b{display:inline-flex!important;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border-radius:16px;background:#25d366;color:#052e28!important;font:700 17px/1.2 Inter,sans-serif;text-decoration:none!important;transition:background .15s}
-.ayk-b:hover{background:#1fbe5b}
-.ayk-b .ayk-l{width:25px;height:25px;flex:none}
-.ayk-fl{position:fixed;right:20px;bottom:20px;z-index:31;display:grid;place-items:center;width:62px;height:62px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 14px 30px -10px #0a5c37a6;transition:transform .15s,background .15s}
-.ayk-fl:hover{background:#1fbe5b;transform:translateY(-2px)}
-.ayk-fl .ayk-l{width:35px;height:35px}
+/* Hablar con Karla por WhatsApp desde el aula. Solo el logo va en verde. */
+.ayk{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin-top:20px;font-family:Inter,sans-serif}
+.ayk img{flex:none;width:40px;height:40px;border-radius:50%}
+.ayk p{margin:0;font-size:16.5px;line-height:1.45;color:#1a1a1a}
+.ayk-b{display:inline-flex!important;align-items:center;gap:9px;min-height:44px;padding:0 18px;border:1px solid #cfd6e4;border-radius:40px;background:#fff;color:#152d60!important;font:600 16px/1.2 Inter,sans-serif;text-decoration:none!important;transition:border-color .15s}
+.ayk-b:hover{border-color:#152d60}
+.ayk-l,.ayk-m{flex:none;color:#1fa855}
+.ayk-b .ayk-l{width:21px;height:21px}
+.ayk-m{width:26px;height:26px}
+.ayk-fl{position:fixed;right:20px;bottom:20px;z-index:31;display:grid;place-items:center;width:52px;height:52px;border:1px solid #dfe3ee;border-radius:50%;background:#fff;box-shadow:0 8px 22px -10px #152d6066;transition:border-color .15s}
+.ayk-fl:hover{border-color:#1fa855}
+.ayk-fl .ayk-l{width:28px;height:28px}
 :is(.ayk-b,.ayk-fl):focus-visible{outline:3px solid #152d60;outline-offset:3px}
-/* En el aula de escritorio la ayuda ya está en el menú; en el celular el menú no se ve. */
-.pa>.ayk-fl{display:none}
-body:has(.dl) .ayk-fl{display:none}
+/* Un solo acceso por pantalla. En el aula de escritorio la ayuda está en el menú. */
+.pa>.ayk-fl,body:has(.ayk) .ayk-fl,body:has(.dl) .ayk-fl{display:none}
 @media (max-width:900px){.pa>.ayk-fl{display:grid;bottom:calc(88px + env(safe-area-inset-bottom))}}
 @media (max-width:760px){
-  .ayk{padding:18px}
-  .ayk-b{width:100%}
-  .ayk p,.ayk.su p{flex:1 1 0;min-width:0}
-  .ayk-fl{right:14px;bottom:14px;width:56px;height:56px}
-  .ayk-fl .ayk-l{width:31px;height:31px}
+  .ayk-fl{right:14px;bottom:14px;width:48px;height:48px}
   /* Sobre el botón fijo del quiz y de la actividad. */
   body:has(:is(.e-fj,.ac-fl)) .ayk-fl{bottom:92px}
 }
-@media (prefers-reduced-motion:reduce){.ayk-fl{transition:none}}
 @media print{.ayk,.ayk-fl{display:none!important}}
-:where(.pa) .ay .ayk-m{flex:none;width:30px;height:30px;color:#1a9e4b}

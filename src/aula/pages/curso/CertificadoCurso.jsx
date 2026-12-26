@@ -23,7 +23,7 @@ import { Alert, ErrorState, LoadingBlock } from '../../ui/States';
 import { useToast } from '../../ui/Toast';
 import Diploma from '../../../components/edvanta/Diploma';
 import { enlaceDeLinkedin, urlDeVerificacion } from '../../../lib/certificado/formato';
-import { AyudaDeKarla, useNombre } from '../../components/AyudaWhatsApp';
+import { useNombre } from '../../components/AyudaWhatsApp';
 import { useCourseData } from './CursoParticipante';
 
 function Emitido({ c, onDescargar, descargando }) {
@@ -201,7 +201,6 @@ export default function CertificadoCurso() {
           <Award className="h-6 w-6" aria-hidden="true" /> Tu certificado de aprobación
         </h1>
         <p className="mt-2 max-w-2xl text-[17px] leading-relaxed text-[var(--aula-text)]"><b>{nombre ? `Hola, ${nombre}.` : 'Hola.'}</b> {d?.certificado ? '¡Felicitaciones! Este es tu certificado: descárgalo y compártelo.' : 'Aquí ves lo que te falta y emites tu certificado al terminar.'}</p>
-        <AyudaDeKarla suelta origen="certificado" curso={data.snapshot.course.title} lugar="Tu certificado" titulo="¿Dudas con el pago o con tu certificado?">Escríbeme y lo resolvemos.</AyudaDeKarla>
 
         <div className="mt-6">
           {estado.loading && !d && <LoadingBlock rows={3} label="Cargando tu certificado" />}

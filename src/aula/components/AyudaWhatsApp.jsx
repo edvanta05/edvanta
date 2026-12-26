@@ -1,5 +1,6 @@
 /**
- * Hablar con Karla por WhatsApp desde el aula.
+ * Hablar con Karla por WhatsApp desde el aula. Un solo acceso por
+ * pantalla: donde ya está la línea de ayuda, el botón redondo se esconde.
  *
  *   AyudaDeKarla     la invitación con un avatar ilustrado y el botón verde.
  *   AyudaFlotante    el botón redondo, siempre a mano en cada curso.
@@ -41,13 +42,13 @@ export function BotonAyuda({ curso, lugar, origen, children = 'Escríbeme por Wh
   );
 }
 
-/** `suelta`: sin fondo propio, para el encabezado de una página. */
-export function AyudaDeKarla({ curso, lugar, origen, titulo = '¿Tienes una duda?', children = 'Escríbeme y te ayudo.', suelta = false }) {
+/** Una línea discreta: el avatar, la frase y el botón. */
+export function AyudaDeKarla({ curso, lugar, origen, children = '¿Alguna duda?' }) {
   if (useEsAdmin()) return null;
   return (
-    <div className={`ayk${suelta ? ' su' : ''}`}>
-      <img src="/img/avatar-asesora.svg" width="64" height="64" alt="" loading="lazy" />
-      <p><b>{titulo}</b>{children}</p>
+    <div className="ayk">
+      <img src="/img/avatar-asesora.svg" width="40" height="40" alt="" />
+      <p>{children}</p>
       <BotonAyuda curso={curso} lugar={lugar} origen={origen} />
     </div>
   );

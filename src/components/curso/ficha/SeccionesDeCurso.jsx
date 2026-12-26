@@ -23,7 +23,6 @@ import { trackEvent } from '../../../utils/analytics';
 import { formatPrice } from '../../../utils/format';
 import { cleanHtml } from '../../../aula/ui/RichText';
 import { Boton } from '../../edvanta/instituciones';
-import LogoWhatsApp from '../../edvanta/LogoWhatsApp';
 import { PortadaGenerada } from '../../edvanta/catalogo';
 import MuestraCertificado from '../../edvanta/MuestraCertificado';
 import { Estrella, Estrellas, conComa, plural } from './piezas';
@@ -94,7 +93,6 @@ export function HeroeDeCurso({ ficha, nombre, escuela, foto, lead, opiniones, ac
             <a href={`https://wa.me/?text=${encodeURIComponent(mensaje)}`} {...AFUERA} onClick={() => trackEvent('curso_compartir', { canal: 'whatsapp', curso: ficha.url })}>
               <Share2 className="i u-sh" aria-hidden="true" />Enviar a un colega
             </a>
-            <PreguntarPorWhatsApp curso={nombre} origen="heroe"><LogoWhatsApp className="u-wa" />Preguntar por WhatsApp</PreguntarPorWhatsApp>
           </div>
         </div>
       </div>
@@ -371,9 +369,7 @@ export function PreguntasFrecuentes({ items, curso, propias = true, children }) 
       <div className="wrap">
         <div>
           <h2>Preguntas frecuentes</h2>
-          <p>¿No encuentras la tuya? Soy Karla: escríbeme y te respondo sobre este curso.</p>
-          <PreguntarPorWhatsApp curso={curso} origen="preguntas" className="ed-btn ed-btn--whatsapp u-wb"><LogoWhatsApp />Escríbeme por WhatsApp</PreguntarPorWhatsApp>
-          {propias && <p>También puedes preguntar aquí. Se lee en público, así que no pongas datos personales.</p>}
+          <p>¿Tienes otra duda? <PreguntarPorWhatsApp curso={curso} origen="preguntas">Escríbeme por WhatsApp</PreguntarPorWhatsApp>{propias ? ' o pregunta aquí. Se lee en público, así que no pongas datos personales.' : '.'}</p>
           {children}
         </div>
         <div>

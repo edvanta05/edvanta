@@ -346,7 +346,7 @@ export default function ActividadCurso() {
   );
 
   return (
-    <MarcoDeEntregas simple lugar={activity && tituloDeActividad(activity.title, unidad)} ayuda={{ titulo: '¿Te quedaste en alguna parte?', texto: 'Dime en qué instrucción vas y te oriento.' }} data={data} rutas={rutas} courseId={courseId} volver={{ to: rutas.evaluacion, label: 'Tus entregas' }}>
+    <MarcoDeEntregas simple data={data} rutas={rutas} courseId={courseId} volver={{ to: rutas.evaluacion, label: 'Tus entregas' }}>
       {activity && (
         <header className="ac-t">
           <h1>{tituloDeActividad(activity.title, unidad)}</h1>

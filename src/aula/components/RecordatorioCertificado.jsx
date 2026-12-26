@@ -43,19 +43,15 @@ export default function RecordatorioCertificado({
   // Quien ya pagó: su canal de acompañamiento, en cada clase.
   if (!fijo && pago?.requerido && pago.estado === 'pagado') {
     return (
-      <AyudaDeKarla origen="acompanamiento" curso={curso} lugar={clase} titulo="Tu acompañamiento">
-        Un docente o yo te respondemos por WhatsApp en 48 horas hábiles.
+      <AyudaDeKarla origen="acompanamiento" curso={curso} lugar={clase}>
+        <b>Tu acompañamiento.</b> Karla o un docente te responde en 48 horas hábiles.
       </AyudaDeKarla>
     );
   }
-  // Los demás también pueden escribir, sin un tiempo de respuesta prometido.
-  const ayuda = !fijo && clase
-    ? <AyudaDeKarla origen="clase" curso={curso} lugar={clase} titulo="¿Algo de esta clase no te quedó claro?">Escríbeme y te lo explico.</AyudaDeKarla>
-    : null;
-  if (cerrado || !pago?.requerido || pago.estado === 'pagado') return ayuda;
-  if (!fijo && pago.estado !== 'sin_pagar') return ayuda;
+  if (cerrado || !pago?.requerido || pago.estado === 'pagado') return null;
+  if (!fijo && pago.estado !== 'sin_pagar') return null;
   // Fuera de una actividad bloqueada, solo en el momento de logro.
-  if (!fijo && !claseCompletada) return ayuda;
+  if (!fijo && !claseCompletada) return null;
   const tituloVisible = fijo ? titulo
     : `¡Clase completada!${avance ? ` Llevas el ${Math.round(avance)} % del curso.` : ''} Que tu esfuerzo quede certificado`;
 
@@ -65,8 +61,6 @@ export default function RecordatorioCertificado({
   };
 
   return (
-    <>
-    {ayuda}
     <aside aria-label="Estudia con certificado" className="aula-cert-tarjeta">
       {!fijo && (
         <button type="button" onClick={cerrar} className="camino-cerrar" aria-label="Cerrar el recordatorio">
@@ -85,6 +79,5 @@ export default function RecordatorioCertificado({
         Estudiar con certificado
       </Btn>
     </aside>
-    </>
   );
 }

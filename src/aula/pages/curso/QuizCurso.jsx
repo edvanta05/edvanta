@@ -417,7 +417,6 @@ export default function QuizCurso() {
       sobre={`Quiz${unidad ? `, unidad ${unidad}` : ''}`}
       iconoSobre={ClipboardCheck}
       titulo={assessment?.title || 'Quiz'}
-      ayuda={!attempt && { titulo: '¿Algo del quiz no te quedó claro?', texto: 'Cuéntame qué tema o qué parte y lo repasamos.' }}
       datos={assessment ? [
         assessment.weight ? `${nota(assessment.weight)} % de la nota` : 'Formativo',
         contar(assessment.maxAttempts, 'intento', 'intentos'),
