@@ -246,6 +246,23 @@ Puntos para la lectura clínica:
 - **Caso integrador.** El paciente es inventado y reúne situaciones de las clases anteriores. Los cuatro pilares de la insuficiencia cardíaca se mencionan como marco, sin cifras de ensayos.
 - Tres imágenes son de hipercolesterolemia familiar grave (xantomas, arco corneal) y una es de daño muscular real; los pies aclaran que no corresponden a los personajes de las clases.
 
+## Farmacología del Sistema Nervioso Central, unidad 1 (26-dic-2026, sin publicar)
+
+Curso nuevo en la reescritura. Bases de la neurofarmacología y anestesia: 3 de 6 clases. Faltan la introducción al curso, neurotransmisores y receptores, y el caso clínico de toxicidad por anestésicos locales e hipertermia maligna. La migración (282) se genera cuando se apruebe publicar. Al publicar, hay que agregar el curso a `REESCRITOS_SIN_REVISAR`.
+
+| Curso | Clase | Control automático | Lectura clínica de Karla | Audio |
+|---|---|---|---|---|
+| Sistema Nervioso Central, unidad 1 | Barrera hematoencefálica y farmacocinética en el SNC | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 1 | Anestésicos generales inhalados e intravenosos | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 1 | Anestésicos locales: mecanismo, tipos y toxicidad | Pasa | Pendiente | Pendiente |
+
+Puntos para la lectura clínica:
+
+- **Barrera hematoencefálica.** La estructura y las vías de paso salen de una revisión de 2023 en Signal Transduction and Targeted Therapy. Los ejemplos de antihistamínicos que dan sueño y los que no se presentan como conocimiento general, sin fuente citada.
+- **Anestésicos generales.** Todo lo cuantitativo viene de las fichas europeas: el umbral de 4 mg/kg/h por más de 48 horas es del propofol, y el manejo de la hipertermia maligna, del sevoflurano. No se abrieron guías de anestesia.
+- **Anestésicos locales.** La secuencia de la toxicidad y los tiempos son de la ficha de bupivacaína. No se abrieron las recomendaciones de la ASRA ni de la AHA, y por eso la clase no da dosis de emulsión lipídica: solo el principio del tratamiento.
+- Las imágenes incluyen un caso de toxicidad en una mujer de 95 años y un kit de emulsión lipídica; los pies aclaran a quién corresponden.
+
 ## Artículos y fichas de medicamentos (26-dic-2026, sin publicar)
 
 - **Imágenes en artículos.** El plan está en `seo/articulos/imagenes-de-articulos.txt` (artículo, sección, imagen y pie). `node scripts/imagenes-en-articulos.mjs` las coloca con crédito y licencia, sin duplicar.
