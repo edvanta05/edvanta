@@ -306,6 +306,7 @@ Backend:
 - Un solo acceso a WhatsApp por pantalla y sin bloques verdes: Karla pidió bajarle (26-dic). `src/aula/components/AyudaWhatsApp.jsx`: `AyudaFlotante` (botón redondo de cada curso, y del aula en el celular) y `AyudaDeKarla` (línea con avatar ilustrado; solo en «Tus entregas» y en la clase de quien ya pagó). Donde está la línea, el flotante se esconde. Su foto no va aquí.
 - El mensaje ya lleva el nombre, el curso y la página; nunca datos sensibles.
 - La respuesta en 48 horas hábiles es del certificado: solo se promete a quien ya pagó (`RecordatorioCertificado`).
+- Argumento de venta del certificado: el acompañamiento pedagógico (`ACOMPANAMIENTO` en `src/data/beneficiosCertificado.js`): un docente revisa las actividades y responde dudas por WhatsApp. En el aula el botón dice «Activar mi certificado» y envía `curso_cta_click` con `origen` `aula_*`. No se agregan más bloques: se usan los que ya hay.
 - Cada clic envía `whatsapp_click` con `origen` (`aula-*`, `ficha-*`) y `ruta`.
 
 ## Actividades en grupo (aula)

@@ -15,7 +15,8 @@ import {
 } from 'lucide-react';
 import GuiaRecomendada from '../../../components/curso/GuiaRecomendada';
 import { get, post } from '../../api';
-import { cursoDelCertificado } from '../../certificadoEstado';
+import { cursoDelCertificado, medirActivar } from '../../certificadoEstado';
+import { ACOMPANAMIENTO } from '../../../data/beneficiosCertificado';
 import { useComprarCurso } from '../../../lib/useComprarCurso';
 import { useAsync } from '../../hooks';
 import { Button } from '../../ui/Button';
@@ -97,7 +98,7 @@ function PagoDelCertificado({ datos, courseId, cursoSlug }) {
   if (!pago?.requerido || pago.estado === 'pagado') return null;
   return (
     <div className="flex flex-col gap-3 rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white p-5">
-      <p className="text-sm font-bold">Precio del certificado</p>
+      <p className="text-lg font-bold text-[var(--aula-primary)]">{ACOMPANAMIENTO.titulo}</p>
       <p className="text-2xl font-extrabold text-[var(--aula-primary)]">{pesos(pago.precio)} <span className="text-sm font-semibold text-[var(--aula-muted)]">COP · pago único</span>
         {pago.conDescuento && pago.lista && (
           <span className="ml-2 text-base"><s className="font-semibold text-[var(--aula-muted)]">{pesos(pago.lista)}</s> <b className="text-[var(--ds-teal-strong)]">−{pago.descuentoPct} %</b></span>
@@ -109,14 +110,14 @@ function PagoDelCertificado({ datos, courseId, cursoSlug }) {
         </p>
       )}
       <p className="text-sm leading-6 text-[var(--aula-muted)]">
-        El curso es gratis; el certificado tiene costo. Puedes pagarlo ahora o cuando termines. Al completar el curso lo emites aquí mismo.
+        {ACOMPANAMIENTO.texto} Si lo activas desde ya, aprovechas la revisión en todas tus actividades.
       </p>
       {pago.estado === 'pendiente' && (
         <Alert tone="info" title="Tienes un pago en proceso">
           Si ya pagaste, Mercado Pago puede tardar unos minutos en confirmarlo: recarga esta página más tarde. Si no terminaste el pago, puedes intentarlo de nuevo.
         </Alert>
       )}
-      <Button icon={ShoppingCart} onClick={() => comprar(cursoDelCertificado(courseId, datos, cursoSlug))}>Estudiar con certificado</Button>
+      <Button icon={ShoppingCart} onClick={() => { medirActivar('aula_certificado', courseId); comprar(cursoDelCertificado(courseId, datos, cursoSlug)); }}>Activar mi certificado</Button>
     </div>
   );
 }

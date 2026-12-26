@@ -172,8 +172,8 @@ export default function InscripcionCurso() {
                 Inscríbete en el {antes.replace(/^Curso/, 'curso')} <em>{despues}</em>
               </h1>
               <p className="ld ins-ld">
-                El curso completo trae todas las clases, la revisión de un docente, acompañamiento y un certificado
-                verificable. Si prefieres conocerlo antes, la primera unidad es gratis.
+                Con el curso completo un docente revisa tus actividades, te dice qué mejorar y resuelve tus dudas por
+                WhatsApp. Si prefieres conocerlo antes, la primera unidad es gratis.
               </p>
               <div className="act"><Boton href="#planes">Comparar las opciones</Boton></div>
             </div>
@@ -193,7 +193,7 @@ export default function InscripcionCurso() {
             )}
             <div className="ins-dos">
               <article className="ins-uno">
-                <h3>Curso completo con certificado</h3>
+                <h3>Con acompañamiento y certificado</h3>
                 <p className="ins-precio">{formatPrice(precio)} <span>COP, pago único</span></p>
                 {conDescuento && (
                   <p className="ins-ahorro"><s>{formatPrice(oferta.lista)}</s> Ahorras {formatPrice(ahorro)} ({oferta.descuentoPct} %)</p>
@@ -210,7 +210,7 @@ export default function InscripcionCurso() {
                 </p>
               </article>
               <article>
-                <h3>Primera unidad</h3>
+                <h3>Primera unidad, por tu cuenta</h3>
                 <p className="ins-precio">Gratis</p>
                 <p>Sin certificado. Puedes comprar el curso completo desde tu aula; el descuento rige 7 días desde tu inscripción.</p>
                 <ul>{COMPARATIVA_CAMINOS.map((f) => <Fila key={f.id} fila={f} incluido={f.gratis} />)}</ul>

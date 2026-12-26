@@ -301,6 +301,7 @@ export function CertificadoDelCurso({ ficha, nombre, oferta, accion }) {
             <h2>Un certificado que se puede comprobar</h2>
             <p>Lo emites al completar el curso, con tu nombre{horas ? ` y sus ${horas}` : ''}.</p>
             <dl>
+              {Number(oferta?.precio) > 0 && <div><dt>Quién te acompaña</dt><dd>Un docente revisa tus actividades y resuelve tus dudas por WhatsApp en 48 horas hábiles</dd></div>}
               <div><dt>Quién lo expide</dt><dd>{EMISOR.nombre}, NIT {EMISOR.nit}</dd></div>
               <div><dt>Cómo se verifica</dt><dd>Con su código o su QR en edvanta.co/certificados</dd></div>
               <div><dt>Cómo lo recibes</dt><dd>En PDF desde tu aula, y lo agregas a LinkedIn</dd></div>

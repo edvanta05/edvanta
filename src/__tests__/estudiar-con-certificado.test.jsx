@@ -76,7 +76,7 @@ describe('«Estudiar con certificado»', () => {
   it('desde una clase del aula también abre el carrito', async () => {
     respuestas['/me/courses/7/certificate'] = { pago: PAGO, borrador: { curso: 'Diabetes' } };
     abrir('/clase', <BarraCertificado courseId={7} cursoSlug="curso-de-diabetes" />);
-    fireEvent.click(await screen.findByRole('button', { name: 'Estudiar con certificado' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Activar mi certificado' }));
     expect(await screen.findByRole('heading', { name: 'Tu carrito' })).toBeTruthy();
     expect(screen.getByRole('link', { name: 'Curso de Diabetes' }).getAttribute('href')).toBe('/curso-de-diabetes');
   });

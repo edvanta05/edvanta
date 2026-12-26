@@ -5,6 +5,7 @@
  */
 import { get } from './api';
 import { cursoParaCarrito } from '../lib/compra';
+import { trackEvent } from '../utils/analytics';
 
 const cache = new Map(); // courseId → { promesa, hasta }
 const UN_MINUTO = 60 * 1000;
@@ -20,6 +21,9 @@ export function estadoDelCertificado(courseId) {
 
 /** ¿Estudia gratis un curso con certificado de pago? */
 export const estudiaGratis = (d) => Boolean(d && !d.certificado && d.pago?.requerido && d.pago.estado === 'sin_pagar');
+
+/** El clic en «Activar mi certificado», con el lugar del aula donde se tocó. */
+export const medirActivar = (origen, courseId) => trackEvent('curso_cta_click', { camino: 'certificado', origen, curso: String(courseId), mensaje: 'acompanamiento' });
 
 /** El curso, listo para el carrito: con lo que ya respondió el servidor. */
 export const cursoDelCertificado = (courseId, d, cursoSlug = null) => cursoParaCarrito({
