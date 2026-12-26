@@ -58,6 +58,31 @@ describe('migraciones', () => {
     } finally { await base.db.exec('ROLLBACK'); }
   });
 
+  it('la 277 crea en borrador un curso para visitadores y uno para pacientes por producto', async () => {
+    const { rows } = await base.db.query(
+      `SELECT c.title, c.publico, c.area, c.status, c.kind, c.certificate_price,
+              (SELECT count(*)::int FROM aula_modules m WHERE m.course_id = c.id AND m.deleted_at IS NULL) AS unidades,
+              (SELECT count(*)::int FROM aula_lessons l WHERE l.course_id = c.id AND l.deleted_at IS NULL) AS clases
+         FROM aula_courses c
+        WHERE c.area IN ('Visita Médica por Producto', 'Mi Tratamiento') AND c.deleted_at IS NULL
+        ORDER BY c.id`);
+    const visita = rows.filter((r) => r.publico === 'profesionales');
+    const pacientes = rows.filter((r) => r.publico === 'pacientes');
+    expect(visita).toHaveLength(9);
+    expect(pacientes).toHaveLength(9);
+    expect(rows.every((r) => r.status === 'borrador' && r.kind === 'edvanta')).toBe(true);
+    expect(visita.every((r) => r.area === 'Visita Médica por Producto' && r.unidades === 4 && r.clases === 12 && r.certificate_price === 60000)).toBe(true);
+    expect(pacientes.every((r) => r.area === 'Mi Tratamiento' && r.unidades === 3 && r.clases === 9 && r.certificate_price === null)).toBe(true);
+    expect(rows.map((r) => r.title)).toContain('Curso de liraglutida para visitadores médicos');
+    expect(rows.map((r) => r.title)).toContain('Curso de liraglutida para pacientes');
+    // Ningún curso por producto lleva una marca comercial en el título.
+    expect(rows.filter((r) => /LIRATIDA|LIRATIDE|XDermal|Metaprol|SunVita|Longride|Impilo|Adimod|Relax Elixir/i.test(r.title))).toEqual([]);
+    // Es idempotente: volver a correrla no duplica nada.
+    await base.db.exec(cleanMigrationSql(readFileSync(path.join(dir, '277_cursos_de_producto.sql'), 'utf8')));
+    const { rows: [{ n }] } = await base.db.query(`SELECT count(*)::int n FROM aula_courses WHERE area IN ('Visita Médica por Producto', 'Mi Tratamiento') AND deleted_at IS NULL`);
+    expect(n).toBe(18);
+  });
+
   it('quita el BOM que dejan algunos editores de Windows', () => {
     expect(cleanMigrationSql('﻿-- hola\nSELECT 1;')).toBe('-- hola\nSELECT 1;');
     expect(cleanMigrationSql('SELECT 1;')).toBe('SELECT 1;');
