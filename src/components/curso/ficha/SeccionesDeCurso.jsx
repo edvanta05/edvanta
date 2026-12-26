@@ -11,13 +11,14 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDown, ArrowRight, Check, ChevronRight, Play, Plus, Share2 } from 'lucide-react';
 import { apiUrl } from '../../../config/api';
-import { EDVANTA_WHATSAPP_URL } from '../../../config/links';
+import { waLink } from '../../../config/links';
 import { AUTORA_PERFIL } from '../../../data/edvanta/eeat';
 import { esPortadaFinal, portadaChica } from '../../../data/portadas';
 import { guiasParaCurso } from '../../../data/guiaParaCurso';
 import { MARCAS } from '../../../data/guiasVenta';
 import { EMISOR, FIRMA, textoDeHoras } from '../../../lib/certificado/formato';
 import { apartadosDeDescripcion, esCaso, nombreCorto, partesDeUnidad, partirTitulo, publicoEnLista } from '../../../lib/textosDeFicha';
+import { nombreDeCurso } from '../../../lib/slug';
 import { trackEvent } from '../../../utils/analytics';
 import { formatPrice } from '../../../utils/format';
 import { cleanHtml } from '../../../aula/ui/RichText';
@@ -25,6 +26,16 @@ import { Boton } from '../../edvanta/instituciones';
 import { PortadaGenerada } from '../../edvanta/catalogo';
 import MuestraCertificado from '../../edvanta/MuestraCertificado';
 import { Estrella, Estrellas, conComa, plural } from './piezas';
+
+/** El enlace a WhatsApp con el curso ya escrito en el mensaje. */
+function PreguntarPorWhatsApp({ curso, origen, children, ...mas }) {
+  return (
+    <a href={waLink(`Hola, Karla. Estoy viendo el curso «${curso}» en Edvanta y tengo una duda: `)} {...AFUERA} {...mas}
+      onClick={() => trackEvent('whatsapp_click', { origen: `ficha-${origen}`, curso })}>
+      {children}
+    </a>
+  );
+}
 
 const AFUERA = { target: '_blank', rel: 'noopener noreferrer' };
 
@@ -250,7 +261,7 @@ export function QuienYParaQuien({ ficha, destacado }) {
           {publico.length === 1 && <p className="u-p1">{publico[0]}.</p>}
           {publico.length > 1 && <ul>{publico.map((t) => <li key={t}>{t}</li>)}</ul>}
           {ficha.requisitos && <><h3>Qué necesitas antes</h3><p>{ficha.requisitos}</p></>}
-          {!publico.length && !ficha.requisitos && <p>El curso no declara requisitos ni un público específico. Si tienes dudas, <a href={EDVANTA_WHATSAPP_URL} {...AFUERA}>escríbenos</a>.</p>}
+          {!publico.length && !ficha.requisitos && <p>El curso no declara requisitos ni un público específico. Si tienes dudas, <PreguntarPorWhatsApp curso={nombreDeCurso(ficha.titulo)} origen="requisitos">escríbenos por WhatsApp</PreguntarPorWhatsApp>.</p>}
         </div>
       </div>
     </section>
@@ -290,6 +301,7 @@ export function CertificadoDelCurso({ ficha, nombre, oferta, accion }) {
             <h2>Un certificado que se puede comprobar</h2>
             <p>Lo emites al completar el curso, con tu nombre{horas ? ` y sus ${horas}` : ''}.</p>
             <dl>
+              {Number(oferta?.precio) > 0 && <div><dt>Quién te acompaña</dt><dd>Un docente revisa tus actividades y resuelve tus dudas por WhatsApp en 48 horas hábiles</dd></div>}
               <div><dt>Quién lo expide</dt><dd>{EMISOR.nombre}, NIT {EMISOR.nit}</dd></div>
               <div><dt>Cómo se verifica</dt><dd>Con su código o su QR en edvanta.co/certificados</dd></div>
               <div><dt>Cómo lo recibes</dt><dd>En PDF desde tu aula, y lo agregas a LinkedIn</dd></div>
@@ -351,14 +363,14 @@ export function GuiaPractica({ ficha }) {
 /* ── Preguntas frecuentes ──────────────────────────────────── */
 
 /** `propias`: false donde no hay formulario de preguntas (inscripción). */
-export function PreguntasFrecuentes({ items, propias = true, children }) {
+export function PreguntasFrecuentes({ items, curso, propias = true, children }) {
   return (
     <section className="u-s u-f" id="preguntas">
       <span id="preguntas-frecuentes" className="u-anc" />
       <div className="wrap">
         <div>
           <h2>Preguntas frecuentes</h2>
-          <p>¿Tienes otra duda? <a href={EDVANTA_WHATSAPP_URL} {...AFUERA}>Escríbenos</a>{propias ? ' o pregunta aquí. Se lee en público, así que no pongas datos personales.' : ' por WhatsApp.'}</p>
+          <p>¿Tienes otra duda? <PreguntarPorWhatsApp curso={curso} origen="preguntas">Escríbeme por WhatsApp</PreguntarPorWhatsApp>{propias ? ' o pregunta aquí. Se lee en público, así que no pongas datos personales.' : '.'}</p>
           {children}
         </div>
         <div>

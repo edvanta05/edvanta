@@ -287,6 +287,7 @@ export default function ClaseParticipante() {
             <RecordatorioCertificado
               courseId={courseId}
               curso={data.snapshot.course.title}
+              clase={current.title}
               claseCompletada={(data.lessonStates[current.id] || {}).status === 'completado'}
               avance={data.enrollment.progressPct}
             />

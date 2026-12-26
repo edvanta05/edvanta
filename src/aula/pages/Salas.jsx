@@ -1,4 +1,5 @@
 /** Salas de estudio: encontrar una, unirse o abrir la propia. */
+import { useNombre } from '../components/AyudaWhatsApp';
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Activity, MessagesSquare, Plus } from 'lucide-react';
@@ -67,6 +68,7 @@ function TarjetaDeSala({ sala, alUnirme, alSalir, ocupado }) {
 }
 
 export default function Salas() {
+  const nombre = useNombre();
   const navigate = useNavigate();
   const [area, setArea] = useState('');
   const [creando, setCreando] = useState(false);
@@ -82,7 +84,7 @@ export default function Salas() {
     <main className="bd">
       <TipoDeSala activa="estudio" />
       <section className="sh">
-        <div><h1>Salas de estudio</h1><p>Grupos pequeños de estudiantes que avanzan en el mismo tema. Entra a una o abre la tuya.</p>
+        <div><h1>Salas de estudio</h1><p>{nombre ? `${nombre}, estudiar` : 'Estudiar'} en compañía es más fácil. Entra a una sala de tu tema o abre la tuya.</p>
           <button type="button" className="btn g" aria-expanded={creando} onClick={() => setCreando((v) => !v)}><Plus className="i" aria-hidden="true" />Crear una sala</button></div>
         <img src="/img/aula/salas-de-estudio.webp" width="1100" height="467" alt="" />
       </section>

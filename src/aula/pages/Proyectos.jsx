@@ -1,4 +1,5 @@
 /** Salas de proyectos: convocatorias, propuestas e inscripción. */
+import { useNombre } from '../components/AyudaWhatsApp';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Bell, Check, DoorOpen, FlaskConical, MessageSquare, Plus, UsersRound } from 'lucide-react';
@@ -73,6 +74,7 @@ function Acciones({ p, alInscribirme, alAvisar, alRetirar, ocupado, abierto }) {
 const FILTROS = [['', 'Todos'], ['proxima', 'Próximas convocatorias'], ['mias', 'Mis propuestas'], ['publicado', 'Publicados']];
 
 export default function Proyectos() {
+  const nombre = useNombre();
   const lista = useAsync(({ signal }) => get('/proyectos', { signal }), []);
   const [filtro, setFiltro] = useState('');
   const [proponiendo, setProponiendo] = useState(false);
@@ -87,7 +89,7 @@ export default function Proyectos() {
   return (
     <main className="bd">
       <TipoDeSala activa="proyectos" />
-      <section className="sh"><div><h1>Salas de proyectos</h1><p>Equipos de químicos farmacéuticos que investigan, escriben y publican juntos. Todo proyecto termina en algo publicado en Edvanta.</p>
+      <section className="sh"><div><h1>Salas de proyectos</h1><p>{nombre ? `${nombre}, aquí` : 'Aquí'} puedes investigar y escribir con otros colegas. Cada proyecto termina en algo publicado en Edvanta.</p>
         <button type="button" className="btn g" aria-expanded={proponiendo} onClick={() => { setHecho(''); setProponiendo((v) => !v); }}><Plus className="i" aria-hidden="true" />Proponer un proyecto</button></div>
         <img src="/img/aula/salas-de-proyectos.webp" width="960" height="768" alt="" /></section>
       {hecho === 'propuesta' && <Listo titulo="Propuesta enviada">Edvanta la revisa y te avisa en las notificaciones. La ves en «Mis propuestas».</Listo>}

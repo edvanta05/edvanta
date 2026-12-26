@@ -130,9 +130,9 @@ const foto = (siteUrl, archivo) => `${siteUrl}/img/correos/${archivo}`;
  */
 function certificadoDelCurso({ cursoUrl, precio, precioLista, venceEl }, extra = {}) {
   let texto = 'Certificado de aprobación de Edvanta, verificable con código y QR, con revisión de tus actividades.';
-  if (precio && precioLista && venceEl) texto = `Curso completo y certificado verificable con código y QR: ${pesos(precio)} en Colombia hasta el ${fechaLarga(venceEl)} (precio de lista ${pesos(precioLista)}), en un solo pago.`;
-  else if (precio) texto = `Curso completo y certificado verificable con código y QR por ${pesos(precio)} en Colombia, en un solo pago.`;
-  return { titulo: 'Estudia con certificado', texto, accion: 'Estudiar con certificado', url: cursoUrl, ...extra };
+  if (precio && precioLista && venceEl) texto = `Un docente revisa tus actividades y resuelve tus dudas por WhatsApp. Curso completo y certificado verificable con código y QR: ${pesos(precio)} en Colombia hasta el ${fechaLarga(venceEl)} (precio de lista ${pesos(precioLista)}), en un solo pago.`;
+  else if (precio) texto = `Un docente revisa tus actividades y resuelve tus dudas por WhatsApp. Curso completo y certificado verificable con código y QR por ${pesos(precio)} en Colombia, en un solo pago.`;
+  return { titulo: 'Estudia con un docente a tu lado', texto, accion: 'Estudiar con certificado', url: cursoUrl, ...extra };
 }
 
 /** Lo que paga quien compra desde otro país, si es distinto. */

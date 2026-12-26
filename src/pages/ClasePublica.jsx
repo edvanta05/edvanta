@@ -14,6 +14,7 @@
  *  para los buscadores; aquí se reemplaza al cargar.
  * ============================================================
  */
+import { ACOMPANAMIENTO } from '../data/beneficiosCertificado';
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ArrowRight, ChevronDown } from 'lucide-react';
@@ -414,8 +415,8 @@ function Clase({ d, ruta }) {
           <aside className="pg c-ce" aria-label="Certificado del curso">
             <div>
               <MuestraCertificado curso={curso.titulo || curso.nombre} horas={horasDelCurso(curso.minutos)} />
-              <h2>Certifica lo que aprendes</h2>
-              <p>Con el certificado, un docente revisa tus actividades, tienes acompañamiento por WhatsApp y al terminar emites tu certificado verificable.</p>
+              <h2>{conCertificado ? ACOMPANAMIENTO.titulo : 'Certifica lo que aprendes'}</h2>
+              <p>{conCertificado ? ACOMPANAMIENTO.texto : 'Al completar el curso emites tu certificado verificable.'}</p>
               <Link className="bt p" to={conCertificado ? compraDirecta : `/${curso.slug}`} onClick={conCertificado ? medir('certificado', 'clase_lateral') : undefined}>
                 {conCertificado ? 'Estudiar con certificado' : 'Ir al curso'}<Flecha />
               </Link>

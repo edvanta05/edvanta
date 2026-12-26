@@ -300,6 +300,15 @@ Backend:
 - Frontend del perfil: `src/aula/pages/Perfil.jsx` (propio y de colega, con portada, foto sobre la portada, secciones con lápiz y «+», actividad, análisis privado, nivel del perfil y «Más perfiles para ti»), `src/aula/perfil/{datos.js,Recortar.jsx,Fotos.jsx,Editores.jsx,Secciones.jsx}`, estilos en `src/aula/aula-perfil.css` (todo bajo `.pf-pag` o `pf-*`: `.pf` ya existe en las fichas del sitio). Pruebas: `api/tests/perfil-profesional.test.js` y `src/__tests__/aula-perfil-profesional.test.js`.
 - Las fotos se recodifican en el navegador (sin EXIF ni GPS). La moderación de fotos depende de los reportes: no hay revisión automática de imágenes.
 
+## Saludos y WhatsApp en el aula
+
+- Los subtítulos de las páginas del aula saludan por el nombre y hablan en primera persona (Karla). No se describen a sí mismas («todo en un solo lugar»).
+- Un solo acceso a WhatsApp por pantalla y sin bloques verdes: Karla pidió bajarle (26-dic). `src/aula/components/AyudaWhatsApp.jsx`: `AyudaFlotante` (botón redondo de cada curso, y del aula en el celular) y `AyudaDeKarla` (línea con avatar ilustrado; solo en «Tus entregas» y en la clase de quien ya pagó). Donde está la línea, el flotante se esconde. Su foto no va aquí.
+- El mensaje ya lleva el nombre, el curso y la página; nunca datos sensibles.
+- La respuesta en 48 horas hábiles es del certificado: solo se promete a quien ya pagó (`RecordatorioCertificado`).
+- Argumento de venta del certificado: el acompañamiento pedagógico (`ACOMPANAMIENTO` en `src/data/beneficiosCertificado.js`): un docente revisa las actividades y responde dudas por WhatsApp. En el aula el botón dice «Activar mi certificado» y envía `curso_cta_click` con `origen` `aula_*`. No se agregan más bloques: se usan los que ya hay.
+- Cada clic envía `whatsapp_click` con `origen` (`aula-*`, `ficha-*`) y `ruta`.
+
 ## Actividades en grupo (aula)
 
 - Orden de la consigna (`src/aula/entregas/consigna.js`): «Actividad 1. Nombre», introducción sin título, «Caso de estudio», «Instrucciones», «Qué entregas». Se ordena al mostrar; el texto guardado no cambia. El nivel de Bloom no se muestra.
