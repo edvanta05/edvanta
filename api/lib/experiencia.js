@@ -49,7 +49,7 @@
  */
 
 import { conCitasEnlazadas, revisarCitas, sinCitas, usaVancouver } from './citas-vancouver.js';
-import { htmlDeAcciones, htmlDeActivacion, htmlDeEjemplo, htmlDeFiguras, htmlDeIlustraciones, htmlDePausas, htmlDePractica, leerPiezas, textosDePiezas } from './experiencia-piezas.js';
+import { htmlDeAcciones, htmlDeActivacion, htmlDeEjemplo, htmlDeFiguras, htmlDeIlustraciones, htmlDePausas, htmlDePractica, htmlDePresentaciones, leerPiezas, textosDePiezas } from './experiencia-piezas.js';
 import { opcionesEnOrden } from './orden-de-opciones.js';
 
 /** Iconos disponibles (nombres de lucide-react). */
@@ -246,7 +246,7 @@ export function leerExperiencia(entrada) {
   }
   Object.assign(salida, leerPiezas(d, {
     texto, enLimite, obj, lista, icono, objetivoDe, ErrorDeExperiencia, MAX,
-    secciones: salida.secciones.length, objetivos: salida.objetivos.length,
+    secciones: salida.secciones.length, objetivos: salida.objetivos.length, referencias: salida.referencias.length,
   }));
   if (d.estiloCitas) {
     if (d.estiloCitas !== 'vancouver') throw new ErrorDeExperiencia('El estilo de citas debe ser «vancouver».', 'estiloCitas');
@@ -311,6 +311,7 @@ export function htmlDeExperiencia(d) {
     partes.push(situacion, htmlDeActivacion(d, enLinea));
     partes.push(`<section id="objetivos"><h2>Lo que vas a lograr</h2>${ul(d.objetivos)}</section>`);
   }
+  partes.push(htmlDePresentaciones(d, 0, enLinea));
   if (d.conceptos?.length) {
     partes.push(`<section id="conceptos"><h2>Conceptos clave</h2><dl>${d.conceptos.map((c) => `<dt>${enLinea(c.termino)}</dt><dd>${enLinea(c.definicion)}</dd>`).join('')}</dl></section>`);
   }
@@ -318,7 +319,7 @@ export function htmlDeExperiencia(d) {
   // Con bienvenida, el mapa recoge lo visto al final; antes, lo anunciaba.
   if (!d.bienvenida) partes.push(mapa);
   for (const [i, s] of d.secciones.entries()) {
-    partes.push(`<section id="seccion-${i + 1}"><h2>${enLinea(s.titulo)}</h2>${s.parrafos.map((p) => `<p>${enLinea(p)}</p>`).join('')}${htmlDeIlustraciones(d, i + 1, enLinea)}${htmlDeFiguras(d, i + 1, enLinea)}</section>${htmlDePausas(d, i + 1, enLinea)}${htmlDeAcciones(d, i + 1, enLinea)}`);
+    partes.push(`<section id="seccion-${i + 1}"><h2>${enLinea(s.titulo)}</h2>${s.parrafos.map((p) => `<p>${enLinea(p)}</p>`).join('')}${htmlDeIlustraciones(d, i + 1, enLinea)}${htmlDeFiguras(d, i + 1, enLinea)}</section>${htmlDePresentaciones(d, i + 1, enLinea)}${htmlDePausas(d, i + 1, enLinea)}${htmlDeAcciones(d, i + 1, enLinea)}`);
   }
   partes.push(htmlDeEjemplo(d, enLinea), htmlDePractica(d, enLinea));
   if (d.proceso) {
@@ -335,6 +336,7 @@ export function htmlDeExperiencia(d) {
     partes.push(`<section id="comprueba"><h2>Comprueba lo que aprendiste</h2>${d.comprueba.map((c) => `<details><summary>${enLinea(c.pregunta)}</summary><p>${enLinea(c.respuesta)}</p></details>`).join('')}</section>`);
   }
   if (d.bienvenida) partes.push(mapa);
+  partes.push(htmlDePresentaciones(d, null, enLinea));
   partes.push(`<section id="resumen"><h2>En resumen</h2>${ul(d.resumen)}</section>${htmlDeAcciones(d, null, enLinea)}`);
   // Las citas se enlazan antes de agregar la lista: solo hay [n] en el texto.
   const cuerpo = usaVancouver(d) ? conCitasEnlazadas(partes.join('')) : partes.join('');
