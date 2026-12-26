@@ -194,3 +194,15 @@ Los cinco cursos tienen sus 12 clases escritas. La siguiente migración libre de
 Los MP3 de esta tanda van en `public/audio/clases/` (unos 4 MB por clase). El catálogo completo no cabe en el repositorio: antes de seguir hay que llevarlos al almacenamiento del aula.
 
 Siguiente: escoger el curso que sigue entre los más completos que todavía no se han reescrito; la siguiente migración es la 260.
+
+## Farmacología Cardiovascular (26-dic-2026, sin publicar)
+
+La auditoría contra la plantilla final está en `plantilla-final.md` (389 clases listas, 1.385 por escribir). Se regenera con `node scripts/auditar-plantilla-final.mjs`.
+
+| Curso | Clase | Control automático | Lectura clínica de Karla | Audio |
+|---|---|---|---|---|
+| Farmacología Cardiovascular, unidad 4 | Amiodarona: farmacocinética, toxicidad y monitorización | Pasa | Pendiente | Pendiente |
+
+La migración (277) no se ha generado: se genera cuando Karla apruebe publicar. Hasta entonces la auditoría no cuenta esta clase como lista. Al publicar, hay que agregar el curso a `REESCRITOS_SIN_REVISAR`.
+
+Puntos para la lectura clínica: el umbral de transaminasas no coincide entre fuentes (3 veces el límite en la ficha española, 2 en dos revisiones); la frecuencia del electrocardiograma tampoco; las dosis salen de la ficha española y falta contrastarlas con el inserto aprobado por el INVIMA; no se abrió el original de la guía europea de fibrilación auricular.

@@ -1,0 +1,38 @@
+{
+  "/img/clases/cornea-con-remolino-por-amiodarona.webp": {
+    "alto": 620,
+    "ancho": 600,
+    "archivo": "cureus-0017-00000096670-i01.jpg",
+    "credito": {
+      "fuente": "Saigal K, Sussmane S, Tuli S. Cureus. 2025;17(11):e96670, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.96670"
+    },
+    "pmcid": "PMC12700184",
+    "recorte": "90,60,690,680"
+  },
+  "/img/clases/higado-y-pulmon-con-amiodarona-en-tomografia.webp": {
+    "alto": 250,
+    "ancho": 765,
+    "archivo": "fcvm-09-839441-g0001.jpg",
+    "credito": {
+      "fuente": "You HS, Yoon JH, Cho SB, et al. Front Cardiovasc Med. 2022;9:839441, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fcvm.2022.839441"
+    },
+    "pmcid": "PMC8918574",
+    "recorte": "0,0,765,250"
+  },
+  "/img/clases/piel-gris-azulada-por-amiodarona.webp": {
+    "alto": 224,
+    "ancho": 796,
+    "archivo": "13256_2023_3954_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Samadi Takaldani AH, Negaresh M, Salimi M, et al. J Med Case Rep. 2023;17:248, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s13256-023-03954-6"
+    },
+    "pmcid": "PMC10250067",
+    "recorte": null
+  }
+}
