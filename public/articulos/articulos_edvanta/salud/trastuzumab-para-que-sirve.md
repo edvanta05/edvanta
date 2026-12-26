@@ -44,6 +44,10 @@ Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o pr
 
 Las reacciones más importantes o frecuentes son los problemas del corazón (disminución de su fuerza de bombeo), las reacciones durante la infusión, la disminución de las defensas (sobre todo neutropenia), las infecciones y las reacciones pulmonares. Combinado con quimioterapia también son frecuentes el cansancio, la diarrea y las náuseas [1].
 
+![Radiografía de tórax con el corazón ancho y vasos pulmonares gruesos; una flecha negra señala uno de ellos, a la izquierda de la imagen.](/img/clases/congestion-pulmonar-tras-trastuzumab.webp)
+
+*Radiografía de una mujer en tratamiento por cáncer de mama el día que llegó a urgencias sin poder acostarse por la falta de aire. El corazón se ve grande. Por eso se controla el corazón durante el tratamiento. Imagen: [Pan Q, Zhao R, Graham-Hill S. Cureus. 2024;16(4):e59172, figura 1](https://doi.org/10.7759/cureus.59172). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: se quitaron los bordes negros con los datos del equipo.*
+
 No todas las personas los presentan. Si un efecto te molesta, coméntalo con tu equipo tratante: muchas veces se puede manejar sin suspender el tratamiento.
 
 ## Cuándo consultar

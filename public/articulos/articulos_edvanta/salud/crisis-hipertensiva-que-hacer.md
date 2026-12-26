@@ -1,6 +1,10 @@
 ## ¿Qué es una crisis hipertensiva?
 Una crisis hipertensiva es una subida grave de la presión arterial, por lo general a 180/120 mmHg o más. Las guías europeas de cardiología de 2024 indican que, ante una presión de más de 180/110 mmHg, hay que descartar una emergencia hipertensiva. Lo que define la gravedad no es solo el número, sino si la presión alta está dañando algún órgano en ese momento: el corazón, el cerebro, los riñones o los ojos.
 
+![Dos fotografías del fondo del ojo, anaranjadas. En ambas, el disco del nervio se ve borroso y hay depósitos claros en forma de estrella.](/img/clases/retina-inflamada-por-presion-muy-alta.webp)
+
+*Fondo de los ojos de un niño con presión muy alta por una enfermedad de la arteria del riñón. El nervio está hinchado y hay líquido. A los seis meses de tratamiento había mejorado mucho. Imagen: [Gabison S, Khellaf R, Arndt C, et al. BMC Ophthalmol. 2026;26:236, figura 1](https://doi.org/10.1186/s12886-026-04791-z). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: paneles A y B. Se convirtió a formato web.*
+
 Por eso se distinguen dos situaciones muy diferentes:
 - **Emergencia hipertensiva:** presión muy alta **con** síntomas de daño en un órgano, como dolor en el pecho, dificultad para respirar o señales de un accidente cerebrovascular. Es una urgencia vital y se trata en el hospital.
 - **Presión muy alta sin síntomas:** la presión está muy elevada, pero la persona se siente bien y no hay señales de daño. No suele requerir urgencias, pero sí una consulta médica pronta para ajustar el tratamiento.

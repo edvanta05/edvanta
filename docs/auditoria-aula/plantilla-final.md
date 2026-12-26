@@ -97,6 +97,6 @@ Estas páginas no tienen todavía una plantilla obligatoria. Se mide si traen ci
 | Vademécum | 152 | 152 | 152 | 0 | 0 |
 | Casos clínicos | 66 | 66 | 66 | 0 | 0 |
 | Exámenes | 23 | 0 | 23 | 0 | 0 |
-| Fichas rápidas | 100 | 0 | 0 | 0 | 0 |
-| Artículos indexables | 590 | 245 | 534 | 117 | 65 |
+| Fichas rápidas | 100 | 12 | 12 | 10 | 10 |
+| Artículos indexables | 590 | 249 | 534 | 186 | 73 |
 | Artículos fuera de Google (noindex) | 2541 | 500 | 51 | 0 | 0 |

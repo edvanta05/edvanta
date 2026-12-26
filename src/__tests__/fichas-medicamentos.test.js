@@ -1,5 +1,9 @@
 import { describe, expect, it } from 'vitest';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
 import { FICHAS, FICHAS_REESCRITAS, META_FICHAS, REVISION_FICHAS, fichaPorSlug, robotsDeFicha } from '../data/medicamentos/fichas.js';
+import { FICHAS_AMPLIADAS } from '../data/medicamentos/ampliadas.js';
+import { fichaAmpliada, htmlDeFichaAmpliada } from '../lib/medicamentos/fichaAmpliada.js';
 import { estaPodada } from '../data/seo/podaPorRendimiento.js';
 
 describe('fichas de medicamentos', () => {
@@ -27,5 +31,43 @@ describe('fichas de medicamentos', () => {
       const indexable = FICHAS_REESCRITAS.has(f.slug) && !estaPodada(`/medicamentos/${f.slug}`);
       expect(robotsDeFicha(f.slug)).toBe(indexable ? 'index,follow' : 'noindex,follow');
     }
+  });
+});
+
+describe('fichas ampliadas', () => {
+  const PROSPECTO = /^https:\/\/cima\.aemps\.es\/cima\/dochtml\/p\/\d+\/P_\d+\.html$/;
+
+  it('cada una corresponde a una ficha y trae todas sus secciones, preguntas y fuentes', () => {
+    for (const slug of Object.keys(FICHAS_AMPLIADAS)) {
+      expect(fichaPorSlug(slug), slug).toBeTruthy();
+      const f = fichaAmpliada(slug);
+      expect(f.secciones).toHaveLength(10);
+      for (const s of f.secciones) expect(Boolean(s.parrafos?.length || s.lista?.length), `${slug}: ${s.titulo}`).toBe(true);
+      expect(f.preguntas.length).toBeGreaterThanOrEqual(2);
+      expect(f.fuentes[0].url).toMatch(PROSPECTO);
+    }
+  });
+
+  it('las citas numeradas existen y la imagen lleva archivo, crédito y licencia', () => {
+    for (const slug of Object.keys(FICHAS_AMPLIADAS)) {
+      const f = fichaAmpliada(slug);
+      const citas = [...JSON.stringify([f.secciones, f.preguntas, f.imagen?.pie]).matchAll(/\[(\d+)\]/g)].map((m) => Number(m[1]));
+      expect(new Set(citas).size, slug).toBe(f.fuentes.length);
+      expect(Math.max(...citas), slug).toBe(f.fuentes.length);
+      if (!f.imagen) continue;
+      expect(existsSync(path.resolve(__dirname, '../../public', f.imagen.src.slice(1))), slug).toBe(true);
+      expect(f.imagen.credito.licencia).toMatch(/^CC (0|BY)/);
+      expect(f.imagen.credito.licencia).not.toMatch(/NC|ND/);
+    }
+  });
+
+  it('no dan dosis y el HTML estático trae el mismo contenido', () => {
+    for (const slug of Object.keys(FICHAS_AMPLIADAS)) {
+      const f = fichaAmpliada(slug);
+      expect(JSON.stringify([f.secciones, f.preguntas]), slug).not.toMatch(/\d\s?(mg|microgramos|µg)\b/);
+      const html = htmlDeFichaAmpliada(slug);
+      for (const s of f.secciones) expect(html).toContain(`<h2>${s.titulo}</h2>`);
+    }
+    expect(htmlDeFichaAmpliada('ketoprofeno')).toBe('');
   });
 });

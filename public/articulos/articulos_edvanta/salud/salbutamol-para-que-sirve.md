@@ -72,6 +72,10 @@ Consulta antes de usarlo si tienes arritmias, cardiopatía, hipertiroidismo, hip
 
 La técnica es parte del tratamiento. Un inhalador mal usado deposita menos medicamento en el pulmón y puede dar la impresión de que “no funciona”.
 
+![Tres imágenes del tórax de una misma persona después de inhalar salbutamol marcado: con partículas de 1,5 micrómetros, de 6 micrómetros y con nebulizador.](/img/clases/particulas-de-salbutamol-en-pulmon.webp)
+
+*Salbutamol marcado para seguirlo en el cuerpo de una misma persona. Las partículas muy finas llegan a los pulmones; las más grandes se quedan en la garganta. La última imagen es con nebulizador. Imagen: [Usmani OS, Biddiscombe MF, Yang S, et al. Respir Res. 2018;19:25, figura 2](https://doi.org/10.1186/s12931-018-0732-0). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 1. Agita el inhalador y retira la tapa.
 2. Exhala suavemente, sin forzar.
 3. Coloca la boquilla entre los labios y presiona el dispositivo al mismo tiempo que empiezas a inhalar lento y profundo.

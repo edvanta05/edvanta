@@ -12,6 +12,10 @@ No es un diurético para bajar de peso ni un tratamiento de venta libre. En pers
 
 La inhibición del SGLT2 reduce la reabsorción renal de glucosa y sodio. El resultado es una glucosuria que arrastra agua por diuresis osmótica, una reducción del volumen intravascular y un aumento de la llegada de sodio al túbulo distal. Esos cambios explican parte de sus efectos cardiovasculares y renales.
 
+![Dos cortes de riñón humano con luz fluorescente. En verde se ve la proteína SGLT2 en la pared de los túbulos. En el segundo corte hay menos verde que en el primero.](/img/clases/sglt2-tenido-en-rinon-humano.webp)
+
+*Riñón humano al microscopio. El verde es SGLT2, el transportador que devuelve la glucosa a la sangre y que bloquea la empagliflozina. Imagen: [Barkas G, Makridakis M, Gakiopoulou H, et al. Data Brief. 2022;40:107805, figura 3](https://doi.org/10.1016/j.dib.2022.107805). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: se muestra la parte A. Se convirtió a formato web.*
+
 La empagliflozina reduce la presión arterial de forma moderada, disminuye la precarga y la poscarga, y se asocia con una reducción de la presión intraglomerular. También aumenta el hematocrito y produce una pérdida modesta de peso, sobre todo de grasa corporal.
 
 El efecto glucosúrico depende de la glucosa en sangre y de la TFG: es menor en la insuficiencia renal y puede desaparecer con TFG muy baja. Los beneficios cardiovasculares y renales se observan incluso en personas sin diabetes, lo que indica mecanismos que van más allá de la glucosa.

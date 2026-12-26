@@ -56,6 +56,10 @@ Un patrón tipo mediterráneo o DASH adaptado suele ser una buena base, siempre 
 - Dietas milagro, ayunos prolongados y planes muy restrictivos.
 - Alcohol en exceso.
 
+![Electrocardiograma con ondas anchas y deformadas en varias derivaciones.](/img/clases/electro-potasio-muy-alto-por-papa.webp)
+
+*Electrocardiograma de una mujer de 58 años en diálisis que comió sobre todo papa entre una sesión y otra. Tenía el potasio en 8,5. Con unos riñones sanos, esas papas no habrían hecho esto. Imagen: [Hunt AE, Crawford A, Newman G, et al. Cureus. 2024;16(3):e57321, figura 2](https://doi.org/10.7759/cureus.57321). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). sin cambios*
+
 En [creatinina alta: qué significa](/articulos/creatinina-alta-que-significa) explicamos por qué no basta una cifra para decidir la dieta.
 
 ## Un día de ejemplo

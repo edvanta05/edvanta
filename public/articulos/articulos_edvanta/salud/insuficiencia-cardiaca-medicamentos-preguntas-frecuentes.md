@@ -1,5 +1,10 @@
 ## Preguntas frecuentes
 
+
+![Prototipo de pastillero electrónico con compartimentos, luces, una pantalla pequeña, botones y una cámara, con rótulos en inglés.](/img/clases/pastillero-electronico-con-aviso-de-luz.webp)
+
+*Un pastillero experimental que enciende una luz en el compartimento que toca. Lo probaron catorce personas sin insuficiencia cardíaca. Un pastillero común, organizado cada semana, también ayuda a no olvidar tomas. Imagen: [Karagiannis D, Mitsis K, Nikita KS. Sensors (Basel). 2022;22(15):5818, figura 2](https://doi.org/10.3390/s22155818). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte de la figura original.*
+
 ### ¿Insuficiencia cardíaca y falla cardíaca es lo mismo?
 Sí. Son dos nombres para la misma enfermedad: el corazón no logra bombear la sangre que el cuerpo necesita, o lo hace con presiones muy altas.
 

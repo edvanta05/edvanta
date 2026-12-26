@@ -21,6 +21,7 @@ import { articulos as ARTICULOS } from '../src/data/articulos.js';
 import { CASOS } from '../src/data/casosClinicos/index.js';
 import { EXAMENES } from '../src/data/examenes/index.js';
 import { FICHAS } from '../src/data/medicamentos/fichas.js';
+import { fichaAmpliada } from '../src/lib/medicamentos/fichaAmpliada.js';
 import { MONOGRAFIAS } from '../src/data/vademecum/index.js';
 import { puedeIndexarse } from '../src/lib/seo/indexabilidad.js';
 
@@ -76,7 +77,10 @@ const contenidos = [
   ...lista(MONOGRAFIAS).map((x) => pieza('Vademécum', x, JSON.stringify(x), { referencias: x.referencias.length, imagenes: conImagen(x), indexable: '' })),
   ...lista(CASOS).map((x) => pieza('Casos clínicos', x, JSON.stringify(x), { referencias: x.referencias.length, imagenes: conImagen(x), indexable: '' })),
   ...lista(EXAMENES).map((x) => pieza('Exámenes', x, JSON.stringify(x), { referencias: x.fuentes.length, imagenes: conImagen(x), indexable: '' })),
-  ...lista(FICHAS).map((x) => pieza('Fichas rápidas', x, JSON.stringify(x), { referencias: (x.fuentes || x.referencias || []).length, imagenes: conImagen(x), indexable: '' })),
+  ...lista(FICHAS).map((x) => {
+    const larga = fichaAmpliada(x.slug);
+    return pieza('Fichas rápidas', x, JSON.stringify(larga || x), { referencias: larga?.fuentes.length || 0, imagenes: Boolean(larga?.imagen), indexable: '' });
+  }),
   ...ARTICULOS.map((x) => {
     const f = x.mdPath && path.join(raiz, 'public', x.mdPath);
     const md = f && existsSync(f) ? readFileSync(f, 'utf8') : '';

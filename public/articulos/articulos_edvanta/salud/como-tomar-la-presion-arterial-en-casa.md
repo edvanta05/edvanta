@@ -38,6 +38,10 @@ Con el promedio de las mediciones en casa, la guía europea de 2024 considera:
 - **Presión elevada:** sistólica entre 120 y 134 mmHg o diastólica entre 70 y 84 mmHg.
 - **Hipertensión:** promedio de 135/85 mmHg o más.
 
+![Esquema con los valores equivalentes de presión en consultorio, en casa, de día, en 24 horas y de noche.](/img/clases/presion-segun-donde-se-mide.webp)
+
+*El mismo cuerpo da números distintos según dónde y cuándo se mida. En la guía estadounidense, 130/80 en el consultorio corresponde a 110/65 durante el sueño. Imagen: [Kanbay M, Copur S, Sarafidis P, et al. Nephrol Dial Transplant. 2026;41(10):1909–18, figura 2](https://doi.org/10.1093/ndt/gfag055). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 Estos valores son más bajos que los del consultorio, porque la presión en casa suele ser menor. Si quiere ver todas las categorías, consulte [presión arterial normal por edad](/articulos/presion-arterial-normal-por-edad). Una medición aislada alta no significa que tenga hipertensión, y una sola normal tampoco descarta el problema: lo que cuenta es el promedio.
 
 ## Un registro sencillo

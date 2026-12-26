@@ -17,13 +17,63 @@ import { crearVecinosDeFichas, TITULO_OTRAS_FICHAS } from '../lib/articulosRelac
 // Las fichas vecinas (mismo cálculo que el HTML estático de seo-rutas-fijas.mjs).
 const vecinosDeFicha = crearVecinosDeFichas(FICHAS);
 import { paginaDelVademecum } from '../data/vademecum';
+import { fichaAmpliada } from '../lib/medicamentos/fichaAmpliada';
 import { updatePageSeo } from '../utils/seo';
 
 const SITIO = 'https://edvanta.co';
 
+/** Ficha larga: secciones, imagen científica, preguntas y fuentes numeradas. */
+function Ampliada({ datos }) {
+  const { secciones, preguntas, imagen: im, fuentes } = datos;
+  return (
+    <>
+      {secciones.map((s, i) => (
+        <section key={s.titulo} className={s.tono === 'ojo' ? 'practi-caja practi-caja--ojo' : undefined}>
+          <h2>{s.tono === 'ojo' && <AlertTriangle className="i" aria-hidden="true" />}{s.titulo}</h2>
+          {s.parrafos?.map((t) => <p key={t}>{t}</p>)}
+          {s.lista && <ul className="practi-puntos">{s.lista.map((t) => <li key={t}>{t}</li>)}</ul>}
+          {s.tabla && (
+            <div className="practi-tabla">
+              <table>
+                <thead><tr><th scope="col">Medicamento o producto</th><th scope="col">Qué puede pasar</th></tr></thead>
+                <tbody>{s.tabla.map(([a, b]) => <tr key={a}><th scope="row">{a}</th><td>{b}</td></tr>)}</tbody>
+              </table>
+            </div>
+          )}
+          {s.nota && <p className="practi-chica">{s.nota}</p>}
+          {i === 0 && im && (
+            <figure className="practi-figura">
+              <img src={im.src} alt={im.alt} width={im.ancho} height={im.alto} loading="lazy" decoding="async" />
+              <figcaption>
+                {im.pie}{' '}
+                Imagen: <a href={im.credito.url} target="_blank" rel="noopener noreferrer">{im.credito.fuente}</a>.{' '}
+                Licencia <a href={im.credito.urlLicencia} target="_blank" rel="license noopener noreferrer">{im.credito.licencia}</a>. {im.credito.cambios}
+              </figcaption>
+            </figure>
+          )}
+        </section>
+      ))}
+      <section>
+        <h2>Preguntas frecuentes</h2>
+        {preguntas.map(([q, r]) => <div key={q} className="practi-pregunta"><h3>{q}</h3><p>{r}</p></div>)}
+      </section>
+      <section>
+        <h2>Fuentes</h2>
+        <ol className="practi-fuentes">
+          {fuentes.map((x) => <li key={x.url}>{x.texto}<a href={x.url} target="_blank" rel="noopener noreferrer">{x.url}</a></li>)}
+        </ol>
+        <p className="practi-chica">
+          El prospecto es español. En Colombia prevalece el inserto aprobado por el INVIMA para el producto que compraste.
+        </p>
+      </section>
+    </>
+  );
+}
+
 export default function MedicamentoFicha() {
   const { slug } = useParams();
   const ficha = fichaPorSlug(slug);
+  const ampliada = ficha ? fichaAmpliada(ficha.slug) : null;
   const vecinas = ficha ? vecinosDeFicha(ficha, 6) : [];
   const monografia = ficha ? paginaDelVademecum(ficha.slug) : null;
 
@@ -90,6 +140,7 @@ export default function MedicamentoFicha() {
           <div className="s2">
             <div className="wrap practi-hoja">
               <article className="practi-lee">
+                {ampliada ? <Ampliada datos={ampliada} /> : (<>
                 <section>
                   <h2>Para qué sirve</h2>
                   <p>
@@ -134,6 +185,7 @@ export default function MedicamentoFicha() {
                     ]}
                   />
                 </section>
+                </>)}
               </article>
 
               <aside className="practi-lado">

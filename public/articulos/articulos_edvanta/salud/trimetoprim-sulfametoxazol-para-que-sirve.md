@@ -67,6 +67,10 @@ La dosis la define tu médico. Como referencia, la dosis estándar en adultos y 
 | Diuréticos tiazídicos | En personas mayores, más riesgo de plaquetas bajas y sodio bajo  |
 | Medicamentos que suben el potasio (por ejemplo, losartán, enalapril o espironolactona) | Más riesgo de hiperpotasemia  |
 
+![Electrocardiograma de doce derivaciones con pocos latidos, anchos y muy separados entre sí. Después de cada uno sube una onda alta y en punta.](/img/clases/electro-con-trimetoprim-y-eplerenona.webp)
+
+*Electrocardiograma de un hombre de 51 años con enfermedad del riñón que tomaba eplerenona y recibió trimetoprim/sulfametoxazol. El potasio subió a 8,6 y el corazón le latía a 39 por minuto. Se recuperó. Fue la suma de factores, no solo el antibiótico. Imagen: [Diribe N, Le J. Clin Pract Cases Emerg Med. 2019;3(3):282–5, figura 1](https://doi.org/10.5811/cpcem.2019.5.43118). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 | Fármaco | Efecto | Manejo |
 | --- | --- | --- |
 | Warfarina | Potencia el efecto anticoagulante por inhibición de su metabolismo | Vigilar el INR  |

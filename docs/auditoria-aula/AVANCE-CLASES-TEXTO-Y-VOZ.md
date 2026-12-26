@@ -202,7 +202,16 @@ La auditoría contra la plantilla final está en `plantilla-final.md` (389 clase
 | Curso | Clase | Control automático | Lectura clínica de Karla | Audio |
 |---|---|---|---|---|
 | Farmacología Cardiovascular, unidad 4 | Amiodarona: farmacocinética, toxicidad y monitorización | Pasa | Pendiente | Pendiente |
+| Farmacología Cardiovascular, unidad 4 | Interacciones de amiodarona con digoxina, estatinas y bradicardizantes | Pasa | Pendiente | Pendiente |
 
 La migración (277) no se ha generado: se genera cuando Karla apruebe publicar. Hasta entonces la auditoría no cuenta esta clase como lista. Al publicar, hay que agregar el curso a `REESCRITOS_SIN_REVISAR`.
 
 Puntos para la lectura clínica: el umbral de transaminasas no coincide entre fuentes (3 veces el límite en la ficha española, 2 en dos revisiones); la frecuencia del electrocardiograma tampoco; las dosis salen de la ficha española y falta contrastarlas con el inserto aprobado por el INVIMA; no se abrió el original de la guía europea de fibrilación auricular.
+
+Interacciones de amiodarona: bajar la digoxina a la mitad sale de una revisión de 2024 (Șorodoc); las fichas piden medir niveles y ajustar, sin cifra. El tope de 20 mg de simvastatina sale de la ficha española de ezetimiba/simvastatina. Las tres imágenes ya se usan en clases de Insuficiencia Cardíaca e Hipertensión y ninguna es de una persona con amiodarona: los pies lo dicen.
+
+## Artículos y fichas de medicamentos (26-dic-2026, sin publicar)
+
+- **Imágenes en artículos.** El plan está en `seo/articulos/imagenes-de-articulos.txt` (artículo, sección, imagen y pie). `node scripts/imagenes-en-articulos.mjs` las coloca con crédito y licencia, sin duplicar.
+- **Artículos con citas numeradas.** Omeprazol, metformina y atorvastatina: se numeraron las citas y se quitó de las fuentes el libro de Cipolle donde el texto no lo usaba. Furosemida se reescribió completo; se citó la guía ESC 2021 que ya estaba en sus fuentes, sin volver a abrirla.
+- **Fichas ampliadas.** `src/data/medicamentos/ampliadas.js`: 12 de 100. Fuente: prospecto de CIMA leído. Siguen fuera de Google hasta que Karla las lea y se agreguen a `FICHAS_REESCRITAS`. Después de cambiar una imagen: `node scripts/generar-imagenes-de-fichas.mjs`.

@@ -3,10 +3,18 @@
 ## ¿Qué es la EPOC?
 EPOC significa enfermedad pulmonar obstructiva crónica. Es una enfermedad de los pulmones en la que los bronquios se estrechan y los alvéolos (las pequeñas bolsas donde se intercambia el oxígeno) se dañan. El resultado es que el aire sale con dificultad y la persona se ahoga con esfuerzos cada vez menores. Incluye lo que antes se llamaba bronquitis crónica y enfisema.
 
+![Cuatro cortes de tomografía de los dos pulmones con zonas negras extensas y sin trama, más amplias en la parte alta.](/img/clases/enfisema-en-cuatro-cortes-de-tomografia.webp)
+
+*Tomografía de los pulmones de una persona con enfisema grave. Las zonas más negras son aire donde antes había tejido. Es un caso extremo: no describe a toda persona con EPOC. Imagen: [Marchese R, Lo Nigro C, Scaduto F. J Cardiothorac Surg. 2022;17:16, figura 1](https://doi.org/10.1186/s13019-022-01756-3). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 Es una enfermedad frecuente y seria: según la OMS, causó cerca de 3,4 millones de muertes en 2023 y es la tercera causa de muerte en el mundo. La EPOC no se cura, pero se puede controlar y es posible vivir mejor con ella.
 
 ## ¿Qué causa la EPOC pulmonar?
 La causa más conocida es fumar cigarrillo, pero no es la única. En Colombia y en otros países de ingresos medios, respirar durante años el humo de la leña o del carbón al cocinar también la produce. Otras causas son el polvo, los humos y los químicos en el trabajo, haber tenido asma o infecciones respiratorias graves en la infancia, y una condición genética llamada déficit de alfa-1 antitripsina. Por eso, una persona que nunca fumó también puede tener EPOC.
+
+![Dos cocinas de leña en blanco y negro: a la izquierda un fogón abierto y a la derecha una estufa cerrada con chimenea.](/img/clases/fogon-tradicional-y-estufa-con-chimenea.webp)
+
+*Dos cocinas de leña en casas de Honduras. A la izquierda, el fogón abierto deja el humo en el cuarto. A la derecha, una estufa cerrada con chimenea lo saca. Imagen: [Benka-Coker ML, Clark ML, Rajkumar S, et al. Int J Environ Res Public Health. 2018;15(11):2544, figura 1](https://doi.org/10.3390/ijerph15112544). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
 
 ## ¿Cuáles son los síntomas?
 - Falta de aire, primero al hacer esfuerzos y luego en actividades diarias.

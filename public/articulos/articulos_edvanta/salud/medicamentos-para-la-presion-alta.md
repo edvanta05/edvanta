@@ -61,6 +61,10 @@ Busque atención de urgencias si tiene hinchazón de la cara, los labios o la ga
 ## ¿Los medicamentos para la presión son para toda la vida?
 En la mayoría de las personas, sí: la hipertensión es una condición crónica que se controla, pero rara vez se cura. Algunas personas logran bajar la dosis o el número de medicamentos si cambian mucho sus hábitos, por ejemplo al bajar de peso, reducir la sal o hacer ejercicio con regularidad. Esa decisión la toma el médico, con mediciones que la respalden. Para empezar con los hábitos, lea [alimentos para bajar la presión alta](/articulos/alimentos-para-bajar-la-presion-alta).
 
+![Dos cortes de arterias muy pequeñas vistos al microscopio. La de la izquierda tiene la pared delgada y la de la derecha, muy gruesa y pálida.](/img/clases/arteria-pequena-sana-y-engrosada.webp)
+
+*Dos arterias pequeñas de cerebros humanos. La primera es sana, con pared delgada. En la segunda, la pared se volvió gruesa y rígida, un daño relacionado con la edad y la presión alta que ocurre en silencio. Imagen: [Hainsworth AH, Markus HS, Schneider JA. Hypertension. 2023;81(1):75–86, figura 2](https://doi.org/10.1161/HYPERTENSIONAHA.123.19943). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: paneles A y B. Se convirtió a formato web.*
+
 ## ¿Los genéricos funcionan igual?
 Los medicamentos genéricos aprobados contienen el mismo principio activo que el de marca. Lo importante es no mezclar presentaciones por error: si cambia de marca o de laboratorio, revise que el principio activo y la concentración sean los mismos y que no esté tomando dos veces el mismo medicamento.
 

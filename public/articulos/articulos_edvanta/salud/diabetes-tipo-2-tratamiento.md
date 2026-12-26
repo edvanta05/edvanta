@@ -21,6 +21,10 @@ La diabetes tipo 2 es una enfermedad crónica. En algunas personas, sobre todo a
 ## ¿La diabetes tipo 2 es peligrosa?
 Sin control, la glucosa alta daña poco a poco los vasos sanguíneos, el corazón, los riñones, los ojos y los nervios de los pies. Por eso la diabetes aumenta el riesgo de infarto, enfermedad renal, problemas de visión y amputaciones. La buena noticia es que controlar la glucosa, la presión arterial y el colesterol, y no fumar, reduce mucho estos riesgos.
 
+![Fotografía del fondo de un ojo con cuatro lesiones señaladas con sus nombres en inglés.](/img/clases/retina-con-cuatro-lesiones.webp)
+
+*Fondo del ojo con cuatro huellas de la diabetes: un vaso abombado (MA), una hemorragia (HE) y dos tipos de exudados. Aparecen antes de que la persona note cambios en la visión; por eso se pide el examen de los ojos. Imagen: [Wan C, Chen Y, Li H, et al. Dis Markers. 2021;2021:6482665, figura 1](https://doi.org/10.1155/2021/6482665). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 ## ¿Cómo se trata la diabetes tipo 2?
 El tratamiento tiene varias partes que funcionan juntas:
 - Alimentación saludable, con porciones adecuadas y menos azúcares y harinas refinadas.

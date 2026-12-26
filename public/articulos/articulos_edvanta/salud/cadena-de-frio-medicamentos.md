@@ -46,6 +46,10 @@ Siempre revisa las condiciones del empaque o del inserto: son las que mandan.
 5. **Consulta al fabricante o titular** con los datos: algunos productos toleran ciertas excursiones según sus datos de estabilidad.
 6. **Documenta la decisión** (liberar o destruir) y la causa, y corrige el problema.
 
+![Gráfico de temperatura durante un traslado: una línea se mantiene entre 3 y 4 grados dos días y al final sube por encima del límite superior marcado con línea punteada.](/img/clases/temperatura-registrada-en-un-traslado.webp)
+
+*Registro real de la temperatura durante un traslado. Hay dos días estables y, al final, dos picos por encima del límite superior: eso es una excursión de temperatura. Imagen: [Gautam A, Rayamajhi PJ, Lal BK, et al. Vaccines (Basel). 2026;14(10):837, figura 4](https://doi.org/10.3390/vaccines14100837). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 ## En casa: consejos para pacientes
 
 - Guarda las insulinas y plumas sin abrir en la nevera, nunca en el congelador ni pegadas a él.

@@ -21,6 +21,10 @@ La ficha técnica citada es la de la agencia española, que se publica completa 
 
 Bloquea la integrina α4β7, que los linfocitos usan para entrar a la pared del intestino. Con menos linfocitos en el intestino, baja la inflamación [1].
 
+![Esquema en dos mitades. En la del intestino, el vedolizumab impide que las células de defensa salgan del vaso; en la de la boca, las células salen sin obstáculo.](/img/clases/vedolizumab-intestino-y-boca.webp)
+
+*A la izquierda, el intestino: el vedolizumab, en amarillo, impide que la célula de defensa se enganche al vaso. A la derecha, la boca, donde ese enganche no existe y las células pasan igual. Los rótulos están en inglés. Imagen: [Harte M, Macken J, Zou L, et al. Front Med (Lausanne). 2024;11:1485394, figura 2](https://doi.org/10.3389/fmed.2024.1485394). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 ## Cómo se administra
 
 Según la ficha técnica [1]:

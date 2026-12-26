@@ -272,27 +272,27 @@ Fichas rápidas,caspofungina,Caspofungina,false,0,false,,
 Fichas rápidas,griseofulvina,Griseofulvina,false,0,false,,
 Fichas rápidas,valaciclovir,Valaciclovir,false,0,false,,
 Fichas rápidas,oseltamivir,Oseltamivir,false,0,false,,
-Fichas rápidas,bisoprolol,Bisoprolol,false,0,false,,
-Fichas rápidas,nebivolol,Nebivolol,false,0,false,,
+Fichas rápidas,bisoprolol,Bisoprolol,true,2,true,,
+Fichas rápidas,nebivolol,Nebivolol,true,2,true,,
 Fichas rápidas,labetalol,Labetalol,false,0,false,,
 Fichas rápidas,nifedipino,Nifedipino,false,0,false,,
-Fichas rápidas,diltiazem,Diltiazem,false,0,false,,
+Fichas rápidas,diltiazem,Diltiazem,true,2,true,,
 Fichas rápidas,verapamilo,Verapamilo,false,0,false,,
-Fichas rápidas,ivabradina,Ivabradina,false,0,false,,
-Fichas rápidas,digoxina,Digoxina,false,0,false,,
-Fichas rápidas,amiodarona,Amiodarona,false,0,false,,
+Fichas rápidas,ivabradina,Ivabradina,true,1,false,,
+Fichas rápidas,digoxina,Digoxina,true,2,true,,
+Fichas rápidas,amiodarona,Amiodarona,true,2,true,,
 Fichas rápidas,nitroglicerina,Nitroglicerina,false,0,false,,
 Fichas rápidas,isosorbide,Isosorbide,false,0,false,,
 Fichas rápidas,hidralazina,Hidralazina,false,0,false,,
 Fichas rápidas,minoxidil,Minoxidil,false,0,false,,
-Fichas rápidas,doxazosina,Doxazosina,false,0,false,,
+Fichas rápidas,doxazosina,Doxazosina,true,1,false,,
 Fichas rápidas,clonidina,Clonidina,false,0,false,,
-Fichas rápidas,torasemida,Torasemida,false,0,false,,
+Fichas rápidas,torasemida,Torasemida,true,2,true,,
 Fichas rápidas,bumetanida,Bumetanida,false,0,false,,
-Fichas rápidas,indapamida,Indapamida,false,0,false,,
-Fichas rápidas,clortalidona,Clortalidona,false,0,false,,
-Fichas rápidas,sacubitrilo-valsartan,Sacubitrilo/valsartán,false,0,false,,
-Fichas rápidas,ranolazina,Ranolazina,false,0,false,,
+Fichas rápidas,indapamida,Indapamida,true,2,true,,
+Fichas rápidas,clortalidona,Clortalidona,true,2,true,,
+Fichas rápidas,sacubitrilo-valsartan,Sacubitrilo/valsartán,true,2,true,,
+Fichas rápidas,ranolazina,Ranolazina,true,2,true,,
 Fichas rápidas,fenofibrato,Fenofibrato,false,0,false,,
 Fichas rápidas,gemfibrozilo,Gemfibrozilo,false,0,false,,
 Fichas rápidas,acido-bempedoico,Ácido bempedoico,false,0,false,,
@@ -488,81 +488,81 @@ Artículos,mhra-retira-lotes-de-movicol-plain-por-cantidades-incorrectas-de-acti
 Artículos,como-bajar-de-peso-de-forma-saludable,Cómo bajar de peso de forma saludable: lo que sí funciona,false,3,false,true,salud
 Artículos,deficit-calorico-como-calcularlo,Déficit calórico: qué es y cómo calcularlo paso a paso,false,2,false,true,salud
 Artículos,ayuno-intermitente-funciona,Ayuno intermitente: ¿funciona para bajar de peso? Beneficios y riesgos,false,2,false,true,salud
-Artículos,ozempic-para-bajar-de-peso,Ozempic para bajar de peso: lo que debes saber antes de usarlo,false,3,false,true,salud
-Artículos,orlistat-para-bajar-de-peso,"Orlistat para bajar de peso: cómo funciona, efectos secundarios e interacciones",true,2,false,true,salud
+Artículos,ozempic-para-bajar-de-peso,Ozempic para bajar de peso: lo que debes saber antes de usarlo,false,3,true,true,salud
+Artículos,orlistat-para-bajar-de-peso,"Orlistat para bajar de peso: cómo funciona, efectos secundarios e interacciones",true,2,true,true,salud
 Artículos,pastillas-para-adelgazar-riesgos,Pastillas y suplementos para adelgazar: cuáles son peligrosos,false,3,false,true,salud
 Artículos,menu-semanal-saludable-para-bajar-de-peso,"Menú semanal saludable para bajar de peso, con lista de mercado",false,2,false,true,salud
 Artículos,desayunos-para-diabeticos,Desayunos para diabéticos: 7 recetas fáciles que no disparan el azúcar,false,2,false,true,salud
 Artículos,alimentos-para-bajar-el-colesterol,"Alimentos para bajar el colesterol: qué comer, qué evitar y 3 recetas",false,2,false,true,salud
 Artículos,dieta-para-el-acido-urico,Dieta para el ácido úrico alto: alimentos permitidos y prohibidos,true,2,false,true,salud
 Artículos,dieta-para-la-gastritis,"Dieta para la gastritis: qué comer, qué evitar y menú de ejemplo",true,5,false,true,salud
-Artículos,sintomas-de-diabetes-tipo-2,Síntomas de diabetes tipo 2: señales tempranas y cómo se diagnostica,false,2,false,true,salud
-Artículos,presion-alta-sintomas-y-como-bajarla,"Presión alta: valores, síntomas, causas y cómo bajarla",false,6,false,true,salud
-Artículos,higado-graso-sintomas-y-tratamiento,"Hígado graso: síntomas, causas y tratamiento",false,1,false,true,salud
-Artículos,gastritis-sintomas-causas-tratamiento,"Gastritis: síntomas, causas y tratamiento",false,2,false,true,salud
+Artículos,sintomas-de-diabetes-tipo-2,Síntomas de diabetes tipo 2: señales tempranas y cómo se diagnostica,false,2,true,true,salud
+Artículos,presion-alta-sintomas-y-como-bajarla,"Presión alta: valores, síntomas, causas y cómo bajarla",false,6,true,true,salud
+Artículos,higado-graso-sintomas-y-tratamiento,"Hígado graso: síntomas, causas y tratamiento",false,1,true,true,salud
+Artículos,gastritis-sintomas-causas-tratamiento,"Gastritis: síntomas, causas y tratamiento",false,2,true,true,salud
 Artículos,infeccion-urinaria-sintomas-tratamiento,"Infección urinaria: síntomas, tratamiento y cómo prevenirla",false,3,false,true,salud
 Artículos,dengue-sintomas-de-alarma,"Dengue: síntomas, signos de alarma y qué medicamentos no tomar",false,2,false,true,salud
 Artículos,migrana-sintomas-y-tratamiento,"Migraña: síntomas, desencadenantes y tratamiento",false,2,false,true,salud
-Artículos,anemia-sintomas-y-alimentos-con-hierro,"Anemia: síntomas, causas y alimentos ricos en hierro",false,2,false,true,salud
-Artículos,resistencia-a-la-insulina-sintomas,"Resistencia a la insulina: síntomas, causas y cómo revertirla",false,2,false,true,salud
+Artículos,anemia-sintomas-y-alimentos-con-hierro,"Anemia: síntomas, causas y alimentos ricos en hierro",false,2,true,true,salud
+Artículos,resistencia-a-la-insulina-sintomas,"Resistencia a la insulina: síntomas, causas y cómo revertirla",false,2,true,true,salud
 Artículos,ansiedad-sintomas-fisicos,Síntomas físicos de la ansiedad: por qué ocurren y cuándo consultar,false,2,false,true,salud
-Artículos,gripa-resfriado-o-covid-diferencias,"Gripa, resfriado o COVID-19: cómo diferenciarlos y qué tomar",false,2,false,true,salud
-Artículos,ibuprofeno-para-que-sirve,"Ibuprofeno: para qué sirve, dosis y precauciones",false,6,false,true,salud
+Artículos,gripa-resfriado-o-covid-diferencias,"Gripa, resfriado o COVID-19: cómo diferenciarlos y qué tomar",false,2,true,true,salud
+Artículos,ibuprofeno-para-que-sirve,"Ibuprofeno: para qué sirve, dosis y precauciones",false,6,true,true,salud
 Artículos,acetaminofen-para-que-sirve,"Acetaminofén: para qué sirve, dosis máxima y riesgos para el hígado",false,6,false,true,salud
-Artículos,omeprazol-para-que-sirve,"Omeprazol: para qué sirve, cómo tomarlo y cuánto tiempo",false,5,false,true,salud
-Artículos,losartan-para-que-sirve,"Losartán para qué sirve, cómo se toma y efectos secundarios",false,7,false,true,salud
-Artículos,metformina-para-que-sirve,Metformina: para qué sirve y cómo se toma (500 y 850 mg),false,6,false,true,salud
+Artículos,omeprazol-para-que-sirve,"Omeprazol: para qué sirve, cómo tomarlo y cuánto tiempo",true,3,true,true,salud
+Artículos,losartan-para-que-sirve,"Losartán para qué sirve, cómo se toma y efectos secundarios",false,7,true,true,salud
+Artículos,metformina-para-que-sirve,Metformina: para qué sirve y cómo se toma (500 y 850 mg),true,5,true,true,salud
 Artículos,amoxicilina-para-que-sirve,"Amoxicilina: para qué sirve, amigdalitis y tabletas",false,5,false,true,salud
 Artículos,loratadina-para-que-sirve,"Loratadina: para qué sirve, dosis y si da sueño",false,6,false,true,salud
 Artículos,diclofenaco-para-que-sirve,"Diclofenaco crema: para qué sirve, gel y pastillas",false,6,false,true,salud
 Artículos,naproxeno-para-que-sirve,Naproxeno: para qué sirve y en qué se diferencia del ibuprofeno,false,5,false,true,salud
-Artículos,atorvastatina-para-que-sirve,"Atorvastatina: para qué sirve, efectos secundarios y dolor muscular",false,5,false,true,salud
-Artículos,enalapril-para-que-sirve,Enalapril: para qué sirve y por qué produce tos,false,6,false,true,salud
+Artículos,atorvastatina-para-que-sirve,"Atorvastatina: para qué sirve, efectos secundarios y dolor muscular",true,5,true,true,salud
+Artículos,enalapril-para-que-sirve,Enalapril: para qué sirve y por qué produce tos,false,6,true,true,salud
 Artículos,sertralina-para-que-sirve,"Sertralina: para qué sirve, cuánto tarda en hacer efecto y efectos secundarios",false,6,false,true,salud
-Artículos,azitromicina-para-que-sirve,Azitromicina: para qué sirve y por qué no es para la gripa,false,6,false,true,salud
+Artículos,azitromicina-para-que-sirve,Azitromicina: para qué sirve y por qué no es para la gripa,false,6,true,true,salud
 Artículos,buscapina-para-que-sirve,"Buscapina: qué contiene, para qué sirve y cuándo no usarla",false,7,false,true,salud
 Artículos,acido-folico-para-que-sirve,Ácido fólico: para qué sirve y cuándo tomarlo en el embarazo,false,2,false,true,salud
 Artículos,valeriana-para-dormir,Valeriana para dormir: ¿funciona? Evidencia y precauciones,false,2,false,true,salud
 Artículos,curcuma-beneficios-y-contraindicaciones,"Cúrcuma: beneficios reales, contraindicaciones e interacciones",false,2,false,true,salud
 Artículos,moringa-beneficios-y-riesgos,"Moringa: beneficios, riesgos y para quién no es",false,2,false,true,salud
 Artículos,manzanilla-para-que-sirve,Manzanilla: para qué sirve y cuándo no tomarla,false,2,false,true,salud
-Artículos,plantas-medicinales-interacciones-medicamentos,Plantas medicinales que interactúan con tus medicamentos,false,3,false,true,salud
+Artículos,plantas-medicinales-interacciones-medicamentos,Plantas medicinales que interactúan con tus medicamentos,false,3,true,true,salud
 Artículos,homeopatia-funciona-evidencia,¿Funciona la homeopatía? Lo que dice la evidencia y cómo se regula en Colombia,false,3,false,true,salud
 Artículos,como-consultar-registro-sanitario-invima,"Cómo consultar el registro sanitario INVIMA de un medicamento, alimento o suplemento",false,9,true,true,salud
-Artículos,medicamentos-genericos-vs-de-marca,Medicamentos genéricos vs. de marca: ¿son iguales?,false,2,false,true,salud
+Artículos,medicamentos-genericos-vs-de-marca,Medicamentos genéricos vs. de marca: ¿son iguales?,false,2,true,true,salud
 Artículos,como-reportar-efecto-adverso-medicamento,Cómo reportar un efecto adverso de un medicamento al INVIMA,false,2,false,true,salud
 Artículos,invima-alerta-14-suplementos-sin-registro,"INVIMA alerta por 14 suplementos sin registro para diabetes, articulaciones y presión",false,2,false,true,salud
-Artículos,desabastecimiento-medicamentos-proyecto-resolucion-2026,Desabastecimiento de medicamentos: lo que propone el Ministerio de Salud en 2026,false,3,false,true,salud
-Artículos,ozempic-wegovy-mounjaro-aprobados-colombia,"Ozempic, Wegovy y Mounjaro en Colombia: para qué están aprobados",false,2,false,true,salud
+Artículos,desabastecimiento-medicamentos-proyecto-resolucion-2026,Desabastecimiento de medicamentos: lo que propone el Ministerio de Salud en 2026,false,3,true,true,salud
+Artículos,ozempic-wegovy-mounjaro-aprobados-colombia,"Ozempic, Wegovy y Mounjaro en Colombia: para qué están aprobados",false,2,true,true,salud
 Artículos,funciones-auxiliar-de-farmacia,"Auxiliar de farmacia en Colombia: funciones, estudio, ReTHUS y empleo",false,5,false,true,salud
-Artículos,cadena-de-frio-medicamentos,"Cadena de frío de medicamentos: temperaturas, registros y qué hacer si se rompe",false,2,false,true,salud
-Artículos,diabetes-tipo-2-tratamiento,Diabetes tipo 2 tratamiento: guía de medicamentos y cuidados,false,6,false,true,salud
-Artículos,liraglutida-vs-semaglutida-vs-tirzepatida,Liraglutida vs semaglutida vs tirzepatida: guía para el QF,false,13,false,true,salud
+Artículos,cadena-de-frio-medicamentos,"Cadena de frío de medicamentos: temperaturas, registros y qué hacer si se rompe",false,2,true,true,salud
+Artículos,diabetes-tipo-2-tratamiento,Diabetes tipo 2 tratamiento: guía de medicamentos y cuidados,false,6,true,true,salud
+Artículos,liraglutida-vs-semaglutida-vs-tirzepatida,Liraglutida vs semaglutida vs tirzepatida: guía para el QF,false,13,true,true,salud
 Artículos,medicamentos-diabetes-tipo-2-preguntas-frecuentes,Medicamentos para la diabetes tipo 2: preguntas frecuentes,false,6,false,true,salud
-Artículos,guias-de-hipertension-2024-2025-que-cambia,Guías de hipertensión 2024 y 2025: qué cambia para el QF,false,7,false,true,salud
+Artículos,guias-de-hipertension-2024-2025-que-cambia,Guías de hipertensión 2024 y 2025: qué cambia para el QF,false,7,true,true,salud
 Artículos,presion-alta-preguntas-frecuentes,Presión alta: preguntas frecuentes sobre valores y medicamentos,false,6,false,true,salud
-Artículos,insuficiencia-cardiaca-sintomas-y-tratamiento,"Insuficiencia cardíaca: síntomas, tratamiento y cuidados",false,9,false,true,salud
-Artículos,furosemida-para-que-sirve,Furosemida para qué sirve y cómo se usa con espironolactona,false,9,false,true,salud
-Artículos,falla-cardiaca-guia-esc-2026-cambios,Falla cardíaca guía 2026: cambios clave para el QF,false,0,false,true,salud
-Artículos,insuficiencia-cardiaca-medicamentos-preguntas-frecuentes,Insuficiencia cardíaca y sus medicamentos: preguntas frecuentes,false,7,false,true,salud
-Artículos,asma-bronquial-sintomas-y-tratamiento,"Asma bronquial: qué es, síntomas y tratamiento con inhaladores",false,8,false,true,salud
-Artículos,epoc-que-es-sintomas-y-tratamiento,"EPOC: qué es, síntomas, tratamiento y cómo vivir mejor",false,5,false,true,salud
-Artículos,budesonida-formoterol-mart-air-gina-2026,Budesonida formoterol en MART y AIR: claves GINA 2026 para el QF,false,0,false,true,salud
-Artículos,inhaladores-para-el-asma-preguntas-frecuentes,Inhaladores para el asma: preguntas frecuentes,false,6,false,true,salud
-Artículos,presion-arterial-normal-por-edad,"Presión arterial normal por edad: tabla para adultos, mayores y niños",false,4,false,true,salud
-Artículos,como-tomar-la-presion-arterial-en-casa,Cómo tomar la presión arterial en casa: paso a paso y errores comunes,false,2,false,true,salud
-Artículos,alimentos-para-bajar-la-presion-alta,Alimentos para bajar la presión alta: qué comer y qué evitar,false,6,false,true,salud
-Artículos,amlodipino-para-que-sirve,"Amlodipino: para qué sirve, cómo se toma y efectos secundarios",false,6,false,true,salud
-Artículos,hidroclorotiazida-para-que-sirve,"Hidroclorotiazida: para qué sirve, cómo se toma y efectos secundarios",false,6,false,true,salud
-Artículos,crisis-hipertensiva-que-hacer,Crisis hipertensiva: qué hacer si la presión está muy alta,false,4,false,true,salud
-Artículos,presion-alta-en-el-embarazo,"Presión alta en el embarazo: preeclampsia, señales de alarma y cuidados",false,5,false,true,salud
-Artículos,medicamentos-para-la-presion-alta,"Medicamentos para la presión alta: tipos, cómo actúan y efectos secundarios",false,3,false,true,salud
+Artículos,insuficiencia-cardiaca-sintomas-y-tratamiento,"Insuficiencia cardíaca: síntomas, tratamiento y cuidados",false,9,true,true,salud
+Artículos,furosemida-para-que-sirve,Furosemida para qué sirve y cómo se usa con espironolactona,true,4,true,true,salud
+Artículos,falla-cardiaca-guia-esc-2026-cambios,Falla cardíaca guía 2026: cambios clave para el QF,false,0,true,true,salud
+Artículos,insuficiencia-cardiaca-medicamentos-preguntas-frecuentes,Insuficiencia cardíaca y sus medicamentos: preguntas frecuentes,false,7,true,true,salud
+Artículos,asma-bronquial-sintomas-y-tratamiento,"Asma bronquial: qué es, síntomas y tratamiento con inhaladores",false,8,true,true,salud
+Artículos,epoc-que-es-sintomas-y-tratamiento,"EPOC: qué es, síntomas, tratamiento y cómo vivir mejor",false,5,true,true,salud
+Artículos,budesonida-formoterol-mart-air-gina-2026,Budesonida formoterol en MART y AIR: claves GINA 2026 para el QF,false,0,true,true,salud
+Artículos,inhaladores-para-el-asma-preguntas-frecuentes,Inhaladores para el asma: preguntas frecuentes,false,6,true,true,salud
+Artículos,presion-arterial-normal-por-edad,"Presión arterial normal por edad: tabla para adultos, mayores y niños",false,4,true,true,salud
+Artículos,como-tomar-la-presion-arterial-en-casa,Cómo tomar la presión arterial en casa: paso a paso y errores comunes,false,2,true,true,salud
+Artículos,alimentos-para-bajar-la-presion-alta,Alimentos para bajar la presión alta: qué comer y qué evitar,false,6,true,true,salud
+Artículos,amlodipino-para-que-sirve,"Amlodipino: para qué sirve, cómo se toma y efectos secundarios",false,6,true,true,salud
+Artículos,hidroclorotiazida-para-que-sirve,"Hidroclorotiazida: para qué sirve, cómo se toma y efectos secundarios",false,6,true,true,salud
+Artículos,crisis-hipertensiva-que-hacer,Crisis hipertensiva: qué hacer si la presión está muy alta,false,4,true,true,salud
+Artículos,presion-alta-en-el-embarazo,"Presión alta en el embarazo: preeclampsia, señales de alarma y cuidados",false,5,true,true,salud
+Artículos,medicamentos-para-la-presion-alta,"Medicamentos para la presión alta: tipos, cómo actúan y efectos secundarios",false,3,true,true,salud
 Artículos,metronidazol-para-que-sirve,"Metronidazol: para qué sirve, cómo se toma y por qué no mezclarlo con alcohol",false,6,false,true,salud
 Artículos,cefalexina-para-que-sirve,"Cefalexina: para qué sirve, cómo se toma y efectos secundarios",false,3,false,true,salud
 Artículos,amoxicilina-con-acido-clavulanico-para-que-sirve,Amoxicilina con ácido clavulánico: para qué sirve y cómo tomarla,false,6,false,true,salud
-Artículos,trimetoprim-sulfametoxazol-para-que-sirve,Trimetoprim sulfametoxazol: para qué sirve y precauciones,false,6,false,true,salud
+Artículos,trimetoprim-sulfametoxazol-para-que-sirve,Trimetoprim sulfametoxazol: para qué sirve y precauciones,false,6,true,true,salud
 Artículos,nitrofurantoina-para-que-sirve,Nitrofurantoína: para qué sirve en la infección urinaria,false,6,false,true,salud
-Artículos,ciprofloxacino-para-que-sirve,"Ciprofloxacino: para qué sirve, cómo se toma y advertencias",false,6,false,true,salud
+Artículos,ciprofloxacino-para-que-sirve,"Ciprofloxacino: para qué sirve, cómo se toma y advertencias",false,6,true,true,salud
 Artículos,clindamicina-para-que-sirve,"Clindamicina: para qué sirve, cómo se toma y efectos secundarios",false,6,false,true,salud
 Artículos,secnidazol-para-que-sirve,"Secnidazol: para qué sirve, dosis y alcohol",false,7,false,true,salud
 Artículos,dicloxacilina-para-que-sirve,Dicloxacilina: para qué sirve y cómo se toma,false,7,false,true,salud
@@ -570,7 +570,7 @@ Artículos,claritromicina-para-que-sirve,"Claritromicina: para qué sirve, dosis
 Artículos,ceftriaxona-para-que-sirve,"Ceftriaxona: para qué sirve, dosis y precauciones",false,6,false,true,salud
 Artículos,penicilina-benzatinica-para-que-sirve,Penicilina benzatínica: para qué sirve y cómo se aplica,false,7,false,true,salud
 Artículos,levofloxacino-para-que-sirve,"Levofloxacino: para qué sirve, dosis y riesgos",false,6,false,true,salud
-Artículos,doxiciclina-para-que-sirve,"Doxiciclina: para qué sirve, dosis y efectos",false,8,false,true,salud
+Artículos,doxiciclina-para-que-sirve,"Doxiciclina: para qué sirve, dosis y efectos",false,8,true,true,salud
 Artículos,fosfomicina-para-que-sirve,Fosfomicina: para qué sirve y cómo se toma,false,7,false,true,salud
 Artículos,cefalosporinas-generaciones,"Cefalosporinas: generaciones, espectro y usos",true,3,false,true,salud
 Artículos,penicilinas-tipos-y-usos,"Penicilinas: tipos, espectro y usos clínicos",true,3,false,true,salud
@@ -593,21 +593,21 @@ Artículos,dipirona-para-que-sirve,Dipirona o metamizol: para qué sirve y seña
 Artículos,tramadol-para-que-sirve,"Tramadol: para qué sirve, dosis e interacciones peligrosas",false,6,false,true,salud
 Artículos,ketorolaco-para-que-sirve,"Ketorolaco: para qué sirve, dosis máxima y cuántos días",false,6,false,true,salud
 Artículos,metocarbamol-para-que-sirve,Metocarbamol: para qué sirve el relajante muscular,false,7,false,true,salud
-Artículos,colesterol-alto-sintomas-y-causas,"Colesterol alto: síntomas, causas y valores",false,4,false,true,salud
-Artículos,trigliceridos-altos-que-hacer,"Triglicéridos altos: valores, causas y cómo bajarlos",false,4,false,true,salud
-Artículos,estatinas-efectos-secundarios,Estatinas: efectos secundarios y dolor muscular,false,4,false,true,salud
-Artículos,reflujo-gastroesofagico-sintomas,"Reflujo gastroesofágico: síntomas, causas y tratamiento",false,4,false,true,salud
+Artículos,colesterol-alto-sintomas-y-causas,"Colesterol alto: síntomas, causas y valores",false,4,true,true,salud
+Artículos,trigliceridos-altos-que-hacer,"Triglicéridos altos: valores, causas y cómo bajarlos",false,4,true,true,salud
+Artículos,estatinas-efectos-secundarios,Estatinas: efectos secundarios y dolor muscular,false,4,true,true,salud
+Artículos,reflujo-gastroesofagico-sintomas,"Reflujo gastroesofágico: síntomas, causas y tratamiento",false,4,true,true,salud
 Artículos,colon-irritable-sintomas-y-dieta,"Colon irritable: síntomas, dieta y tratamiento",false,4,false,true,salud
-Artículos,estrenimiento-cronico-que-hacer,"Estreñimiento crónico: causas, laxantes y qué hacer",false,4,false,true,salud
-Artículos,artrosis-sintomas-y-tratamiento,"Artrosis: síntomas, tratamiento y ejercicio",false,4,false,true,salud
-Artículos,dolor-de-rodilla-causas-y-cuidados,"Dolor de rodilla: causas, cuidados y cuándo consultar",false,4,false,true,salud
+Artículos,estrenimiento-cronico-que-hacer,"Estreñimiento crónico: causas, laxantes y qué hacer",false,4,true,true,salud
+Artículos,artrosis-sintomas-y-tratamiento,"Artrosis: síntomas, tratamiento y ejercicio",false,4,true,true,salud
+Artículos,dolor-de-rodilla-causas-y-cuidados,"Dolor de rodilla: causas, cuidados y cuándo consultar",false,4,true,true,salud
 Artículos,fibromialgia-sintomas-y-tratamiento,"Fibromialgia: síntomas, diagnóstico y tratamiento",false,4,false,true,salud
-Artículos,gota-sintomas-y-tratamiento,"Gota: síntomas, crisis y tratamiento",false,4,false,true,salud
-Artículos,alopurinol-para-que-sirve,"Alopurinol: para qué sirve, dosis y efectos secundarios",false,7,false,true,salud
-Artículos,enfermedad-renal-cronica-sintomas-y-etapas,"Enfermedad renal crónica: síntomas, etapas y tratamiento",false,4,false,true,salud
+Artículos,gota-sintomas-y-tratamiento,"Gota: síntomas, crisis y tratamiento",false,4,true,true,salud
+Artículos,alopurinol-para-que-sirve,"Alopurinol: para qué sirve, dosis y efectos secundarios",false,7,true,true,salud
+Artículos,enfermedad-renal-cronica-sintomas-y-etapas,"Enfermedad renal crónica: síntomas, etapas y tratamiento",false,4,true,true,salud
 Artículos,creatinina-alta-que-significa,Creatinina alta: qué significa y cuándo preocuparse,false,4,false,true,salud
-Artículos,dieta-para-enfermedad-renal-cronica,Dieta para enfermedad renal crónica: qué comer y qué evitar,false,4,false,true,salud
-Artículos,fibrilacion-auricular-sintomas-y-tratamiento,"Fibrilación auricular: síntomas, riesgos y tratamiento",false,4,false,true,salud
+Artículos,dieta-para-enfermedad-renal-cronica,Dieta para enfermedad renal crónica: qué comer y qué evitar,false,4,true,true,salud
+Artículos,fibrilacion-auricular-sintomas-y-tratamiento,"Fibrilación auricular: síntomas, riesgos y tratamiento",false,4,true,true,salud
 Artículos,anticoagulantes-cuidados-y-riesgos,"Anticoagulantes: cuidados, riesgos y qué no hacer",false,4,false,true,salud
 Artículos,warfarina-dieta-e-inr,"Warfarina: dieta, INR e interacciones",false,4,false,true,salud
 Artículos,depresion-sintomas-y-tratamiento,"Depresión: síntomas, diagnóstico y tratamiento",false,4,false,true,salud
@@ -616,21 +616,21 @@ Artículos,ataque-de-panico-sintomas,"Ataque de pánico: síntomas, causas y qu�
 Artículos,acne-sintomas-y-tratamiento,"Acné: tipos, causas y tratamiento",false,4,false,true,salud
 Artículos,dermatitis-atopica-sintomas-y-cuidados,"Dermatitis atópica: síntomas, brotes y cuidados",false,4,false,true,salud
 Artículos,hongos-en-la-piel-sintomas-y-tratamiento,"Hongos en la piel: tipos, tratamiento y prevención",false,4,false,true,salud
-Artículos,osteoporosis-sintomas-y-tratamiento,"Osteoporosis: síntomas, diagnóstico y tratamiento",false,4,false,true,salud
-Artículos,menopausia-sintomas-y-cuidados,"Menopausia: síntomas, tratamiento y cuidados",false,4,false,true,salud
-Artículos,calcio-y-vitamina-d-osteoporosis,Calcio y vitamina D para el hueso: cuánto y cómo,false,4,false,true,salud
-Artículos,calculos-renales-sintomas-y-tratamiento,"Cálculos renales: síntomas, crisis y tratamiento",false,4,false,true,salud
+Artículos,osteoporosis-sintomas-y-tratamiento,"Osteoporosis: síntomas, diagnóstico y tratamiento",false,4,true,true,salud
+Artículos,menopausia-sintomas-y-cuidados,"Menopausia: síntomas, tratamiento y cuidados",false,4,true,true,salud
+Artículos,calcio-y-vitamina-d-osteoporosis,Calcio y vitamina D para el hueso: cuánto y cómo,false,4,true,true,salud
+Artículos,calculos-renales-sintomas-y-tratamiento,"Cálculos renales: síntomas, crisis y tratamiento",false,4,true,true,salud
 Artículos,dieta-para-calculos-renales,Dieta para cálculos renales: qué ayuda y qué evitar,false,4,false,true,salud
-Artículos,semaglutida-para-que-sirve,"Semaglutida: para qué sirve, dosis y efectos secundarios",false,6,false,true,salud
-Artículos,tirzepatida-para-que-sirve,Tirzepatida: para qué sirve y cómo se usa,false,6,false,true,salud
-Artículos,empagliflozina-para-que-sirve,Empagliflozina: para qué sirve y efectos secundarios,false,5,false,true,salud
-Artículos,dapagliflozina-para-que-sirve,Dapagliflozina: para qué sirve y efectos secundarios,false,5,false,true,salud
+Artículos,semaglutida-para-que-sirve,"Semaglutida: para qué sirve, dosis y efectos secundarios",false,6,true,true,salud
+Artículos,tirzepatida-para-que-sirve,Tirzepatida: para qué sirve y cómo se usa,false,6,true,true,salud
+Artículos,empagliflozina-para-que-sirve,Empagliflozina: para qué sirve y efectos secundarios,false,5,true,true,salud
+Artículos,dapagliflozina-para-que-sirve,Dapagliflozina: para qué sirve y efectos secundarios,false,5,true,true,salud
 Artículos,rosuvastatina-para-que-sirve,Rosuvastatina: para qué sirve y efectos secundarios,false,7,false,true,salud
 Artículos,apixaban-para-que-sirve,"Apixabán: para qué sirve, riesgos y cuidados",false,5,false,true,salud
-Artículos,prednisona-para-que-sirve,Prednisona: para qué sirve y efectos secundarios,false,7,false,true,salud
-Artículos,salbutamol-para-que-sirve,Salbutamol: para qué sirve y cómo usarlo,false,7,false,true,salud
+Artículos,prednisona-para-que-sirve,Prednisona: para qué sirve y efectos secundarios,false,7,true,true,salud
+Artículos,salbutamol-para-que-sirve,Salbutamol: para qué sirve y cómo usarlo,false,7,true,true,salud
 Artículos,fluconazol-para-que-sirve,Fluconazol: para qué sirve y efectos secundarios,false,7,false,true,salud
-Artículos,levotiroxina-para-que-sirve,Levotiroxina: para qué sirve y cómo tomarla,false,7,false,true,salud
+Artículos,levotiroxina-para-que-sirve,Levotiroxina: para qué sirve y cómo tomarla,false,7,true,true,salud
 Artículos,cancer-de-mama-sintomas-tratamiento-y-medicamentos,"Cáncer de mama: síntomas, tratamiento y medicamentos",true,2,false,true,salud
 Artículos,cancer-colorrectal-sintomas-tratamiento-y-medicamentos,"Cáncer colorrectal: síntomas, tratamiento y medicamentos",true,2,false,true,salud
 Artículos,cancer-de-pulmon-sintomas-tratamiento-y-medicamentos,"Cáncer de pulmón: síntomas, tratamiento y medicamentos",true,2,false,true,salud
@@ -646,7 +646,7 @@ Artículos,esclerosis-multiple-sintomas-tratamiento-y-medicamentos,"Esclerosis m
 Artículos,hemofilia-sintomas-tratamiento-y-medicamentos,"Hemofilia: síntomas, tratamiento y medicamentos",true,3,false,true,salud
 Artículos,adalimumab-para-que-sirve,"Adalimumab: para qué sirve, cómo se aplica y efectos secundarios",true,2,false,true,salud
 Artículos,etanercept-para-que-sirve,"Etanercept: para qué sirve, cómo se aplica y efectos secundarios",true,2,false,true,salud
-Artículos,infliximab-para-que-sirve,"Infliximab: para qué sirve, cómo se administra y efectos secundarios",true,2,false,true,salud
+Artículos,infliximab-para-que-sirve,"Infliximab: para qué sirve, cómo se administra y efectos secundarios",true,2,true,true,salud
 Artículos,certolizumab-para-que-sirve,"Certolizumab pegol: para qué sirve, cómo se aplica y efectos secundarios",true,2,false,true,salud
 Artículos,golimumab-para-que-sirve,"Golimumab: para qué sirve, cómo se aplica y efectos secundarios",true,2,false,true,salud
 Artículos,tocilizumab-para-que-sirve,"Tocilizumab: para qué sirve, cómo se aplica y efectos secundarios",true,2,false,true,salud
@@ -656,7 +656,7 @@ Artículos,baricitinib-para-que-sirve,"Baricitinib: para qué sirve, cómo se to
 Artículos,upadacitinib-para-que-sirve,"Upadacitinib: para qué sirve, cómo se toma y efectos secundarios",true,2,false,true,salud
 Artículos,leflunomida-para-que-sirve,"Leflunomida: para qué sirve, cómo se toma y efectos secundarios",true,2,false,true,salud
 Artículos,rituximab-para-que-sirve,"Rituximab: para qué sirve, cómo se administra y efectos secundarios",true,2,false,true,salud
-Artículos,trastuzumab-para-que-sirve,"Trastuzumab: para qué sirve, cómo se administra y efectos secundarios",true,2,false,true,salud
+Artículos,trastuzumab-para-que-sirve,"Trastuzumab: para qué sirve, cómo se administra y efectos secundarios",true,2,true,true,salud
 Artículos,pertuzumab-para-que-sirve,"Pertuzumab: para qué sirve, cómo se administra y efectos secundarios",true,2,false,true,salud
 Artículos,pembrolizumab-para-que-sirve,"Pembrolizumab: para qué sirve, cómo se administra y efectos secundarios",true,2,false,true,salud
 Artículos,nivolumab-para-que-sirve,"Nivolumab: para qué sirve, cómo se administra y efectos secundarios",true,2,false,true,salud
@@ -721,7 +721,7 @@ Artículos,alglucosidasa-alfa-para-que-sirve,"Alglucosidasa alfa: para qué sirv
 Artículos,laronidasa-para-que-sirve,"Laronidasa: para qué sirve, cómo se administra y efectos secundarios",true,2,false,true,salud
 Artículos,idursulfasa-para-que-sirve,"Idursulfasa: para qué sirve, cómo se administra y efectos secundarios",true,2,false,true,salud
 Artículos,pegfilgrastim-para-que-sirve,"Pegfilgrastim: para qué sirve, cómo se aplica y efectos secundarios",true,2,false,true,salud
-Artículos,vedolizumab-para-que-sirve,"Vedolizumab: para qué sirve, cómo se administra y efectos secundarios",true,2,false,true,salud
+Artículos,vedolizumab-para-que-sirve,"Vedolizumab: para qué sirve, cómo se administra y efectos secundarios",true,2,true,true,salud
 Artículos,belimumab-para-que-sirve,"Belimumab: para qué sirve, cómo se administra y efectos secundarios",true,2,false,true,salud
 Artículos,eculizumab-para-que-sirve,"Eculizumab: para qué sirve, cómo se administra y efectos secundarios",true,2,false,true,salud
 Artículos,ruxolitinib-para-que-sirve,"Ruxolitinib: para qué sirve, cómo se toma y efectos secundarios",true,2,false,true,salud

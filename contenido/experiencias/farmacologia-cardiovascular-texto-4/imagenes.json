@@ -34,5 +34,41 @@
     },
     "pmcid": "PMC10250067",
     "recorte": null
+  },
+  "/img/clases/bloqueo-completo-con-digoxina-y-metoprolol.webp": {
+    "alto": 426,
+    "ancho": 748,
+    "archivo": "life-15-00215-g001.jpg",
+    "credito": {
+      "fuente": "Bustea C, Radu AF, Vesa CM, et al. Life (Basel). 2025;15(2):215, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/life15020215"
+    },
+    "pmcid": "PMC11856498",
+    "recorte": null
+  },
+  "/img/clases/pulso-de-treinta-por-digoxina-y-rinon.webp": {
+    "alto": 399,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000096841-i03.jpg",
+    "credito": {
+      "fuente": "Williams JM, Reddy P. Cureus. 2025;17(11):e96841, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.96841"
+    },
+    "pmcid": "PMC12702486",
+    "recorte": null
+  },
+  "/img/clases/fibras-de-musculo-muertas-con-simvastatina.webp": {
+    "alto": 347,
+    "ancho": 473,
+    "archivo": "13256_2016_1169_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Frydrychowicz C, Pasieka B, Pierer M, et al. J Med Case Rep. 2017;11:8, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s13256-016-1169-z"
+    },
+    "pmcid": "PMC5209950",
+    "recorte": "0,0,473,347"
   }
 }

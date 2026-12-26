@@ -15,6 +15,10 @@ La cifra no se interpreta sola. Un triglicérido de 300 mg/dl en una persona con
 
 Casi siempre no. Los triglicéridos altos son silenciosos. Cuando son extremadamente altos pueden aparecer xantomas eruptivos (pequeños bultos amarillentos en brazos, espalda o nalgas), lipemia retinalis o un episodio de pancreatitis aguda con dolor abdominal intenso, náuseas y vómito.
 
+![Tomografía del abdomen con una flecha que señala el páncreas inflamado.](/img/clases/pancreas-inflamado-en-tomografia.webp)
+
+*La flecha señala un páncreas inflamado en la tomografía de un hombre de 59 años. En su caso la causa no fueron los triglicéridos: la imagen muestra la complicación que se quiere evitar cuando están muy altos. Imagen: [Mando N, Thomson E, Fowler M, et al. Cureus. 2024;16(12):e76007, figura 1](https://doi.org/10.7759/cureus.76007). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 La pancreatitis por hipertrigliceridemia es una urgencia. Si el dolor abdominal es fuerte, persistente y se acompaña de vómito, hay que buscar atención médica.
 
 ## Por qué suben

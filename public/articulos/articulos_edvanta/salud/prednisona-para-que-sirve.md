@@ -40,6 +40,10 @@ Tiene acción antiinflamatoria, inmunosupresora y metabólica: inhibe la quimiot
 - Cataratas, glaucoma y adelgazamiento de la piel.
 - Supresión suprarrenal con el uso prolongado.
 
+![Dos fotos de un hombre. En la A, la cara se ve redonda y llena, con los ojos cubiertos por una franja negra. En la B, el abdomen, abultado y con manchas oscuras.](/img/clases/cara-redonda-por-corticoide-oral-en-asma.webp)
+
+*Cara redonda (A) y manchas en el abdomen (B) de un hombre de 60 años que tomó dexametasona, otro corticoide, todos los días durante unos tres años. No es lo que deja un curso corto. Un corticoide de uso prolongado no se suspende de golpe. Imagen: [Kurudagi N, Sajjan B, Morabad S, et al. Cureus. 2026;18(7):e112250, figura 2](https://doi.org/10.7759/cureus.112250). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 Dependen de la dosis y la duración:
 
 ## Interacciones

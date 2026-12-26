@@ -2,6 +2,11 @@
 
 ## Preguntas frecuentes
 
+
+![Dos dibujos de un espaciador con válvulas verdes. En el primero, el disparo llena la cámara de puntos naranjas y las válvulas están cerradas. En el segundo, una persona toma aire, una válvula se abre y los puntos entran a la boca.](/img/clases/espaciador-con-valvulas-paso-a-paso.webp)
+
+*Una cámara espaciadora por dentro. El disparo entra y las válvulas esperan cerradas; cuando la persona toma aire, se abre la del medio y el medicamento pasa a la boca. Es un prototipo de investigación. Imagen: [Au CY, Koh KJX, Lim HF, et al. Bioengineering (Basel). 2024;11(6):552, figura 2](https://doi.org/10.3390/bioengineering11060552). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: solo los dibujos ii y iii. Rótulos explicados en el pie.*
+
 ### ¿Qué es el asma bronquial?
 Es una enfermedad crónica en la que los bronquios se inflaman y se cierran con facilidad. Produce tos, silbidos en el pecho, falta de aire y opresión en el pecho, que van y vienen. No se cura, pero se controla bien con tratamiento.
 

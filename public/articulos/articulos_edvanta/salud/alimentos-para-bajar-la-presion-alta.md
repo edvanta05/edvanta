@@ -55,6 +55,10 @@ La OMS y la guía europea sugieren que quienes usan sal de mesa la cambien por s
 - **Alcohol:** sube la presión. La guía europea pone como tope 100 gramos de alcohol puro a la semana y señala que lo mejor es evitarlo.
 - **Productos «milagrosos»:** ninguna infusión, cápsula o remedio reemplaza el tratamiento. Algunos productos naturales interactúan con los medicamentos; pregunte antes de tomarlos.
 
+![Seis rodajas secas y alargadas de una raíz, amarillas por dentro y con corteza café, sobre un fondo blanco.](/img/clases/raiz-de-regaliz-seca.webp)
+
+*Raíz seca de regaliz. Un hombre de 79 años con hipertensión la tomó en té a diario durante año y medio y llegó con el potasio muy bajo. Que sea natural no significa que sea inofensiva. Imagen: [Kwon YE, Oh DJ, Choi HM. Medicine (Baltimore). 2020;99(30):e21094, figura 1](https://doi.org/10.1097/MD.0000000000021094). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 ## Peso y ejercicio: el complemento de la dieta
 - Bajar de peso ayuda: según la guía europea, una pérdida promedio de 5 kg se asocia con una reducción de unos 4 mmHg en la sistólica y 3 a 4 mmHg en la diastólica. Le puede servir la guía [cómo bajar de peso de forma saludable](/articulos/como-bajar-de-peso-de-forma-saludable).
 - El ejercicio aeróbico de intensidad moderada, al menos 150 minutos a la semana, puede bajar la sistólica hasta 7 u 8 mmHg.

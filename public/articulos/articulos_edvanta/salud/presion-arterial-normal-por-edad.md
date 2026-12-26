@@ -12,6 +12,10 @@ Las guías europeas de cardiología de 2024 (ESC) clasifican así la presión me
 | Presión elevada | 120 a 139 mmHg | o 70 a 89 mmHg |
 | Hipertensión | 140 mmHg o más | o 90 mmHg o más |
 
+![Tabla en inglés con las categorías de presión de la ESH 2023 y de la ESC 2024.](/img/clases/clasificacion-europea-de-la-presion.webp)
+
+*Dos sociedades europeas clasifican distinto los valores intermedios, pero las dos llaman hipertensión a partir de 140/90 mmHg en el consultorio. Imagen: [Zeniodi ME, Tsaganos T, Menti A, et al. J Clin Med. 2026;15(2):859, figura 1](https://doi.org/10.3390/jcm15020859). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 Basta con que uno de los dos números esté en una categoría más alta para clasificar la presión en esa categoría. Por ejemplo, 118/85 mmHg es presión elevada por la diastólica.
 
 Las guías estadounidenses de 2025 (ACC/AHA) usan otros cortes: hablan de presión normal por debajo de 120/80 mmHg y de hipertensión desde 130/80 mmHg. Por eso su médico puede usar una u otra referencia. Las dos coinciden en lo importante: entre más baja esté la presión dentro de lo tolerado, menor es el riesgo de infarto, accidente cerebrovascular y enfermedad renal.

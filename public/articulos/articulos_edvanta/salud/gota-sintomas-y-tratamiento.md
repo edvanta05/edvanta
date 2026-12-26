@@ -36,6 +36,10 @@ Si hay fiebre con una articulación muy inflamada, hay que descartar una infecci
 
 El tratamiento preventivo busca mantener el ácido úrico por debajo de 6 mg/dl (360 µmol/l) en la mayoría de las personas, y más bajo si hay tofos o crisis frecuentes. Las guías recomiendan «tratar hasta la meta», no solo dar una dosis fija.
 
+![Dos manos con bultos grandes y duros sobre los nudillos y las articulaciones de los dedos, que se ven deformados.](/img/clases/tofos-de-gota-en-las-manos.webp)
+
+*Tofos en las manos de un hombre de 65 años que pasó quince con gota sin tratarla. Son depósitos de ácido úrico. Bajarlo de forma sostenida busca evitar que se formen. Imagen: [Neupane D, Lageju N, Jaiswal LS, et al. Clin Case Rep. 2024;12(6):e9033, figura 1](https://doi.org/10.1002/ccr3.9033). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 - **Alopurinol** es el fármaco de primera línea. Se empieza con dosis baja y se titula según el urato.
 - **Febuxostat** es una alternativa.
 - **Probenecid** se usa en casos seleccionados.
