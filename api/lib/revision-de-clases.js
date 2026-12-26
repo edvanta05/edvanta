@@ -48,6 +48,7 @@ export const REESCRITOS_SIN_REVISAR = new Map([
   ['curso-de-farmacoterapia-de-la-hipertension-arterial', '2026-12-22'],
   ['curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica', '2026-12-22'],
   ['curso-de-farmacologia-endocrina', '2026-12-23'],
+  ['curso-de-farmacologia-cardiovascular', '2026-12-26'], // unidad 4 reescrita; Karla aprobó publicarla, sin lectura clínica dato por dato
   // Escuela de Marketing y Comunicación Farmacéutica: unidades 1 a 4 de cada curso, 23-dic-2026.
   ['curso-de-fundamentos-del-marketing-farmaceutico', '2026-12-23'],
   ['curso-de-publicidad-y-promocion-etica-de-medicamentos', '2026-12-23'],
