@@ -1,0 +1,74 @@
+{
+  "/img/clases/fluorouracilo-complicaciones-corneales.webp": {
+    "alto": 222,
+    "ancho": 680,
+    "archivo": "OncolRes-33-67221-f003.jpg",
+    "credito": {
+      "fuente": "Corgiolu L, Giannaccare G, Cuccu A. Oncol Res. 2025;33(10):2725–40, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.32604/or.2025.067221"
+    },
+    "pmcid": "PMC12494095",
+    "recorte": null
+  },
+  "/img/clases/ossn-antes-y-despues-interferon.webp": {
+    "alto": 607,
+    "ancho": 696,
+    "archivo": "abo-87-04-e2023-0026-g02.jpg",
+    "credito": {
+      "fuente": "Marcos AAA, Freitas D, Barros JDN, et al. Arq Bras Oftalmol. 2024;87(4):e2023-0026, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.5935/0004-2749.2023-0026"
+    },
+    "pmcid": "PMC11620333",
+    "recorte": null
+  },
+  "/img/clases/ossn-espectro-clinico.webp": {
+    "alto": 540,
+    "ancho": 700,
+    "archivo": "OncolRes-33-67221-f001a.jpg",
+    "credito": {
+      "fuente": "Corgiolu L, Giannaccare G, Cuccu A. Oncol Res. 2025;33(10):2725–40, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.32604/or.2025.067221"
+    },
+    "pmcid": "PMC12494095",
+    "recorte": null
+  },
+  "/img/clases/ossn-foto-tomografia-histologia.webp": {
+    "alto": 224,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000036320-i01.jpg",
+    "credito": {
+      "fuente": "Başkan C, Kılıcarslan A. Cureus. 2023;15(3):e36320, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.36320"
+    },
+    "pmcid": "PMC10023871",
+    "recorte": null
+  },
+  "/img/clases/ossn-seis-formas-clinicas.webp": {
+    "alto": 391,
+    "ancho": 777,
+    "archivo": "12886_2022_2340_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Tananuvat N, Niparugs M, Wiwatwongwana D, et al. BMC Ophthalmol. 2022;22:121, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12886-022-02340-y"
+    },
+    "pmcid": "PMC8918314",
+    "recorte": null
+  },
+  "/img/clases/pterigion-foto-tomografia-histologia.webp": {
+    "alto": 223,
+    "ancho": 750,
+    "archivo": "cureus-0015-00000036320-i02.jpg",
+    "credito": {
+      "fuente": "Başkan C, Kılıcarslan A. Cureus. 2023;15(3):e36320, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.36320"
+    },
+    "pmcid": "PMC10023871",
+    "recorte": null
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "/img/clases/complicaciones-de-la-obesidad.webp": {
+    "alto": 767,
+    "ancho": 739,
+    "archivo": "ijms-24-10449-g002.jpg",
+    "credito": {
+      "fuente": "Popoviciu MS, Păduraru L, Yahya G, et al. Int J Mol Sci. 2023;24(13):10449, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijms241310449"
+    },
+    "pmcid": "PMC10341852",
+    "recorte": null
+  },
+  "/img/clases/glp1-reportes-tiroideos-eudravigilance.webp": {
+    "alto": 724,
+    "ancho": 1400,
+    "archivo": "43440_2026_864_Fig3_HTML.webp",
+    "credito": {
+      "fuente": "Anatriello A, Liguori V, Pentella C, et al. Pharmacol Rep. 2026;78(5):1653–66, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s43440-026-00864-4"
+    },
+    "pmcid": "PMC13782235",
+    "recorte": null
+  },
+  "/img/clases/glp1-riesgos-serios-certeza.webp": {
+    "alto": 477,
+    "ancho": 760,
+    "archivo": "JOIM-300-758-g003.webp",
+    "credito": {
+      "fuente": "Ueda P. J Intern Med. 2026;300(6):758–78, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1111/joim.70170"
+    },
+    "pmcid": "PMC13741813",
+    "recorte": null
+  },
+  "/img/clases/leader-resultado-por-region.webp": {
+    "alto": 463,
+    "ancho": 708,
+    "archivo": "fmed-08-662775-g0001.jpg",
+    "credito": {
+      "fuente": "Nielsen HK, DeChiaro S, Goldman B. Front Med (Lausanne). 2021;8:662775, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fmed.2021.662775"
+    },
+    "pmcid": "PMC8201994",
+    "recorte": null
+  },
+  "/img/clases/liraglutida-marcadores-riesgo-cardiovascular.webp": {
+    "alto": 311,
+    "ancho": 708,
+    "archivo": "fphar-13-786767-g001.jpg",
+    "credito": {
+      "fuente": "Tye SC, de Vries ST, Mann JFE, et al. Front Pharmacol. 2022;13:786767, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fphar.2022.786767"
+    },
+    "pmcid": "PMC9044907",
+    "recorte": null
+  },
+  "/img/clases/recuperacion-de-peso-tras-suspender-glp1.webp": {
+    "alto": 586,
+    "ancho": 777,
+    "archivo": "gr2.jpg",
+    "credito": {
+      "fuente": "Budini B, Luo S, Tam M, et al. eClinicalMedicine. 2026;93:103796, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.eclinm.2026.103796"
+    },
+    "pmcid": "PMC13043475",
+    "recorte": null
+  }
+}
