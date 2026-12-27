@@ -1,18 +1,22 @@
-/** Una sala de estudio: chat por canales, sesiones, meta, archivos e integrantes. */
-import { useCallback, useEffect, useRef, useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+/** Una sala de estudio: ruta, artículos, investigación, chat, sesiones y archivos. */
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import {
   ArrowLeft, CalendarPlus, Check, CircleHelp, ClipboardList, FileImage, FileText, MessagesSquare, Plus, Send, Trash2, Upload, Video, X, Zap,
 } from 'lucide-react';
 import { del, fileUrl, get, patch, post, put, uploadFile } from '../api';
 import {
-  Avatar, Campo, Carga, ConEnlaces, cx, diaCorto, Falla, fechaCorta, haceCuanto, hora, Puntos, useAccion, Vacio,
+  Avatar, Campo, Carga, ConEnlaces, cx, diaCorto, Falla, fechaCorta, haceCuanto, hora, Pestanas, Puntos, useAccion, Vacio,
 } from '../comunidad/piezas';
 import { useAsync } from '../hooks';
 import { fmtBytes, plural } from '../labels';
 import { useAulaSession } from '../session';
 import { ConfirmDialog } from '../ui/Dialog';
 import { useToast } from '../ui/Toast';
+import { contenidoDe } from '../salas/contenido';
+import { Articulos, Investigar, Ruta } from '../salas/Cuarto';
+import { colorDeSala, DE_PESTANA, Dibujo, dibujoDeSala, Ficha } from '../salas/iconos';
+import Foco from '../salas/Foco';
 import { Reportar } from './Muro';
 
 const CANALES = [['general', 'General', MessagesSquare], ['casos', 'Casos', ClipboardList], ['dudas', 'Dudas del quiz', CircleHelp]];
@@ -64,11 +68,11 @@ function NuevaPregunta({ alEnviar, alCerrar, ocupado }) {
   );
 }
 
-function Conversacion({ salaId, alAportar }) {
+function Conversacion({ salaId, alAportar, borrador }) {
   const { user } = useAulaSession();
   const [canal, setCanal] = useState('general');
   const [chat, setChat] = useState({ data: undefined, error: null });
-  const [texto, setTexto] = useState('');
+  const [texto, setTexto] = useState(borrador);
   const [preguntando, setPreguntando] = useState(false);
   const [reporte, setReporte] = useState(null);
   const { ocupado, error, setError, correr } = useAccion();
@@ -194,7 +198,7 @@ function Sesiones({ sala, recargar }) {
   const { ocupado, error, correr } = useAccion();
   return (
     <section className="cd">
-      <h2>Sesiones de estudio</h2>
+      <h2 className="hic"><Ficha icono="calendar-date" />Sesiones de estudio</h2>
       {sala.sesiones.map((s) => {
         const falta = new Date(s.iniciaEl) - Date.now();
         return (
@@ -223,7 +227,7 @@ function Meta({ sala, recargar }) {
   const [meta, setMeta] = useState(sala.meta);
   const { ocupado, error, correr } = useAccion();
   return (
-    <section className="cd"><h2>Meta del grupo</h2>
+    <section className="cd"><h2 className="hic"><Ficha icono="business-team-goal" tono="ambar" />Meta del grupo</h2>
       {editando ? (
         <form className="mini-f" onSubmit={(e) => { e.preventDefault(); correr(async () => { await patch(`/salas/${sala.id}`, { meta: meta.trim() }); setEditando(false); recargar(); }); }}>
           <Campo etiqueta="Meta de esta semana" placeholder="Por ejemplo, terminar la unidad 1" maxLength={160} value={meta} onChange={(e) => setMeta(e.target.value)} />
@@ -253,7 +257,7 @@ function Archivos({ sala, recargar }) {
     });
   };
   return (
-    <section className="cd"><h2>Archivos</h2>
+    <section className="cd"><h2 className="hic"><Ficha icono="folder-share" tono="lila" />Archivos</h2>
       {sala.archivos.length ? (
         <ul className="fi">
           {sala.archivos.map((a) => {
@@ -272,6 +276,62 @@ function Archivos({ sala, recargar }) {
 
 /* ── La sala ──────────────────────────────────────────────── */
 
+/** El cuarto de estudio: qué leer, en qué pensar y con quién hablarlo. */
+function Cuarto({ s, recargar, alAportar, alCerrar }) {
+  const toast = useToast();
+  const [params, setParams] = useSearchParams();
+  const [borrador, setBorrador] = useState('');
+  const contenido = useAsync(() => contenidoDe(s.clave), [s.clave]);
+  const estudio = useAsync(({ signal }) => get(`/salas/${s.id}/estudio`, { signal }), [s.id]);
+  const { hechos: lista = [], leidos = {}, minutos = { sala: 0, mios: 0 } } = estudio.data || {};
+  const hechos = new Set(lista);
+  const c = contenido.data;
+  const partes = useMemo(() => [...(s.clave ? [['ruta', 'Ruta'], ['articulos', 'Artículos']] : []), ['investigar', 'Investigar'], ['conversacion', 'Conversación']].map(([p, t]) => [p, t, DE_PESTANA[p]]), [s.clave]);
+  const pedida = params.get('ver');
+  const parte = partes.some(([p]) => p === pedida) ? pedida : s.clave ? 'ruta' : 'conversacion';
+  const ir = (p) => { setBorrador(''); setParams({ ver: p }); };
+  const conversar = (texto) => { setBorrador(texto); setParams({ ver: 'conversacion' }); };
+  const cambiar = estudio.setData;
+  const marcar = async (clave, hecho) => {
+    try { cambiar(await put(`/salas/${s.id}/avance`, { clave, hecho })); } catch (e) { toast.error(e.message); }
+  };
+  const sumarFoco = useCallback((min) => { post(`/salas/${s.id}/foco`, { minutos: min }).then(cambiar).catch((e) => toast.error(e.message)); }, [s.id, cambiar, toast]);
+  const deContenido = ['ruta', 'articulos'].includes(parte);
+  return (
+    <>
+      <header className="port" style={{ '--k': colorDeSala(s) }}>
+        <div className="port-t">
+          <Link className="port-v" to="/aula/salas"><ArrowLeft className="i" aria-hidden="true" />Salas de estudio</Link>
+          <h1>{s.nombre}</h1>
+          {(c?.lema || s.descripcion) && <p>{c?.lema || s.descripcion}</p>}
+          <small>{[s.areaNombre, plural(s.integrantes, 'integrante'), c && `${c.temas.filter((t) => hechos.has(`tema:${t.id}`)).length} de ${c.temas.length} temas`].filter(Boolean).join(' · ')}</small>
+          {s.puedoOrganizar && !s.esDeEdvanta && <button type="button" className="btn o" onClick={alCerrar}>Cerrar la sala</button>}
+        </div>
+        <div className="port-f"><img src={s.imagen} width="640" height="360" alt="" /><Dibujo id={dibujoDeSala(s)} /></div>
+      </header>
+      <Foco salaId={s.id} minutos={minutos} alTerminar={sumarFoco} />
+      <Pestanas className="pjt" etiqueta="Partes de la sala" items={partes} activa={parte} alCambiar={ir} />
+      <div className={parte === 'conversacion' ? 'r3' : 'r3 estudio'}>
+        <div className="cl">
+          {deContenido && <Carga estado={contenido} etiqueta="Abriendo el material de estudio" filas={4}>{(x) => (parte === 'ruta'
+            ? <Ruta c={x} hechos={hechos} marcar={marcar} conversar={conversar} />
+            : <Articulos c={x} hechos={hechos} leidos={leidos} marcar={marcar} conversar={conversar} />)}</Carga>}
+          {parte === 'investigar' && <Investigar c={c} salaId={s.id} />}
+          {parte === 'conversacion' && <Conversacion salaId={s.id} borrador={borrador} alAportar={alAportar} />}
+        </div>
+        <aside className="rl" aria-label="Datos de la sala">
+          <Sesiones sala={s} recargar={recargar} />
+          <Meta sala={s} recargar={recargar} />
+          <Archivos sala={s} recargar={recargar} />
+          <section className="cd"><h2 className="hic"><Ficha icono="multiple-users-1" tono="azul" />Integrantes</h2>
+            <ul className="mm gente">{s.miembros.map((m, i) => <li key={m.id || i}><Avatar iniciales={m.iniciales} foto={m.foto} tam={40} /><span><b>{m.yo ? 'Tú' : m.id ? <Link to={`/aula/perfil/${m.id}?origen=sala`}>{m.nombre}</Link> : m.nombre}</b>{(m.anfitrion || m.detalle) && <small>{m.anfitrion ? 'Abrió la sala' : m.detalle}</small>}</span></li>)}</ul>
+          </section>
+        </aside>
+      </div>
+    </>
+  );
+}
+
 export default function Sala() {
   const { id } = useParams();
   const navigate = useNavigate();
@@ -287,21 +347,7 @@ export default function Sala() {
       <Carga estado={sala} etiqueta="Abriendo la sala" filas={5}>
         {(s) => (
           <>
-            <header className="rh"><Link className="bk" to="/aula/salas" aria-label="Volver a las salas"><ArrowLeft className="i" aria-hidden="true" /></Link><img src={s.imagen} width="640" height="360" alt="" />
-              <div><h1>{s.nombre}</h1><p>{[s.areaNombre, plural(s.integrantes, 'integrante')].join(' · ')}</p></div>
-              {s.puedoOrganizar && !s.esDeEdvanta && <button type="button" className="btn o" onClick={() => setArchivando(true)}>Cerrar la sala</button>}
-            </header>
-            <div className="r3">
-              <Conversacion salaId={s.id} alAportar={() => sala.setData((x) => ({ ...x, misAportes: x.misAportes + 1 }))} />
-              <aside className="rl" aria-label="Datos de la sala">
-                <Sesiones sala={s} recargar={sala.reload} />
-                <Meta sala={s} recargar={sala.reload} />
-                <Archivos sala={s} recargar={sala.reload} />
-                <section className="cd"><h2>Integrantes</h2>
-                  <ul className="mm gente">{s.miembros.map((m, i) => <li key={m.id || i}><Avatar iniciales={m.iniciales} foto={m.foto} tam={40} /><span><b>{m.yo ? 'Tú' : m.id ? <Link to={`/aula/perfil/${m.id}?origen=sala`}>{m.nombre}</Link> : m.nombre}</b>{(m.anfitrion || m.detalle) && <small>{m.anfitrion ? 'Abrió la sala' : m.detalle}</small>}</span></li>)}</ul>
-                </section>
-              </aside>
-            </div>
+            <Cuarto s={s} alCerrar={() => setArchivando(true)} recargar={sala.reload} alAportar={() => sala.setData((x) => ({ ...x, misAportes: x.misAportes + 1 }))} />
           </>
         )}
       </Carga>

@@ -1,22 +1,26 @@
 /** Salas de estudio: encontrar una, unirse o abrir la propia. */
 import { useNombre } from '../components/AyudaWhatsApp';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Activity, MessagesSquare, Plus } from 'lucide-react';
+import { Activity, BookOpen, LayoutGrid, MessagesSquare, Plus, Trophy, UsersRound } from 'lucide-react';
 import { get, post } from '../api';
 import { AREAS, Campo, Carga, Falla, haceCuanto, Opciones, Puntos, useAccion, Vacio } from '../comunidad/piezas';
 import { useAsync } from '../hooks';
+import { colorDeSala, DE_AREA, Dibujo, dibujoDeSala } from '../salas/iconos';
 import { plural } from '../labels';
 import { ConfirmDialog } from '../ui/Dialog';
 
 // Empleabilidad vive en el muro: no tiene salas propias.
-const DE_SALA = AREAS.filter(([a]) => a !== 'empleabilidad');
+const DE_SALA = AREAS.filter(([a]) => a !== 'empleabilidad').map(([a, t]) => [a, t, DE_AREA[a]]);
 
 export function TipoDeSala({ activa }) {
+  const fila = useRef(null);
+  // En el celular la fila se desliza: la sección abierta siempre queda a la vista.
+  useEffect(() => { const el = fila.current?.querySelector('.on'); if (el) fila.current.scrollLeft = el.offsetLeft - 20; }, [activa]);
   return (
-    <nav className="tbs pjt" aria-label="Tipo de sala">
-      {[['estudio', '/aula/salas', 'Salas de estudio'], ['proyectos', '/aula/proyectos', 'Salas de proyectos']].map(([c, to, t]) => (
-        <Link key={c} className={activa === c ? 'tt on' : 'tt'} to={to} aria-current={activa === c ? 'page' : undefined}>{t}</Link>
+    <nav ref={fila} className="tbs pjt" aria-label="Tipo de sala">
+      {[['estudio', '/aula/salas', 'Salas de estudio', BookOpen], ['proyectos', '/aula/proyectos', 'Salas de proyectos', UsersRound], ['concurso', '/aula/concurso', 'Concurso', Trophy]].map(([c, to, t, Icono]) => (
+        <Link key={c} className={activa === c ? 'tt on' : 'tt'} to={to} aria-current={activa === c ? 'page' : undefined}><Icono className="i" aria-hidden="true" />{t}</Link>
       ))}
     </nav>
   );
@@ -46,8 +50,8 @@ function NuevaSala({ alCerrar }) {
 
 function TarjetaDeSala({ sala, alUnirme, alSalir, ocupado }) {
   return (
-    <article className="cd tl">
-      <img src={sala.imagen} width="640" height="360" loading="lazy" alt="" />
+    <article className="cd tl tls" style={{ '--k': colorDeSala(sala) }}>
+      <div className="tls-f"><img src={sala.imagen} width="640" height="360" loading="lazy" alt="" /><Dibujo id={dibujoDeSala(sala)} /></div>
       <div>
         <span className="lb">{sala.areaNombre}</span><h3>{sala.nombre}</h3><p>{sala.descripcion || 'Sala abierta por la comunidad.'}</p>
         {(sala.mensajes7 > 0 || sala.ultimoMensaje) && (
@@ -84,12 +88,12 @@ export default function Salas() {
     <main className="bd">
       <TipoDeSala activa="estudio" />
       <section className="sh">
-        <div><h1>Salas de estudio</h1><p>{nombre ? `${nombre}, estudiar` : 'Estudiar'} en compañía es más fácil. Entra a una sala de tu tema o abre la tuya.</p>
+        <div><h1>Salas de estudio</h1><p>{nombre ? `${nombre}, estudiar` : 'Estudiar'} en compañía es más fácil. En cada sala de Edvanta hay una ruta de temas, artículos para leer, ideas para investigar y colegas con quienes hablarlo.</p>
           <button type="button" className="btn g" aria-expanded={creando} onClick={() => setCreando((v) => !v)}><Plus className="i" aria-hidden="true" />Crear una sala</button></div>
         <img src="/img/aula/salas-de-estudio.webp" width="1100" height="467" alt="" />
       </section>
       {creando && <NuevaSala alCerrar={() => setCreando(false)} />}
-      <Opciones etiqueta="Filtrar por área" items={[['', 'Todas'], ...DE_SALA]} valor={area} alCambiar={setArea} />
+      <Opciones etiqueta="Filtrar por área" items={[['', 'Todas', LayoutGrid], ...DE_SALA]} valor={area} alCambiar={setArea} />
       <Falla>{error}</Falla>
       <Carga estado={salas} etiqueta="Cargando las salas" filas={4}>
         {({ items }) => {

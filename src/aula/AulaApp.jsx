@@ -80,6 +80,7 @@ const Salas = lazy(() => import('./pages/Salas'));
 const Sala = lazy(() => import('./pages/Sala'));
 const Proyectos = lazy(() => import('./pages/Proyectos'));
 const Proyecto = lazy(() => import('./pages/Proyecto'));
+const Concurso = lazy(() => import('./pages/Concurso'));
 const Afiliados = lazy(() => import('./pages/Afiliados'));
 const AdminAfiliados = lazy(() => import('./pages/admin/Afiliados'));
 const AdminAfiliado = lazy(() => import('./pages/admin/Afiliados').then((m) => ({ default: m.AfiliadoDetalle })));
@@ -113,6 +114,7 @@ const TITLES = [
   [/^\/aula\/salas/, 'Salas de estudio'],
   [/^\/aula\/proyectos\/\d+/, 'Sala de proyecto'],
   [/^\/aula\/proyectos/, 'Salas de proyectos'],
+  [/^\/aula\/concurso/, 'Concurso de artículos'],
   [/^\/aula\/afiliados/, 'Afiliados'],
   [/^\/aula\/admin\/afiliados/, 'Afiliados'],
   [/^\/aula\/admin\/comunidad$/, 'Muro, salas y proyectos'],
@@ -299,6 +301,7 @@ export default function AulaApp() {
             <Route path="salas/:id" element={<Sala />} />
             <Route path="proyectos" element={<Proyectos />} />
             <Route path="proyectos/:id" element={<Proyecto />} />
+            <Route path="concurso" element={<Concurso />} />
           </Route>
 
           <Route element={<RequireAula><RoleShell /></RequireAula>}>

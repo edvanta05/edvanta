@@ -18,11 +18,12 @@ import { homeFor, useAulaSession } from '../session';
 import '../aula-nueva.css';
 import '../aula-red.css';
 import '../aula-extras.css';
+import '../aula-cuarto.css';
 
 const MENU = [
   { to: '/aula', texto: 'Mi aula', Icono: LayoutDashboard, exacto: true },
   { to: '/aula/muro', texto: 'Muro', Icono: MessageCircle, salvo: '/aula/muro/estadisticas' },
-  { to: '/aula/salas', texto: 'Salas', Icono: MessagesSquare, tambien: '/aula/proyectos' },
+  { to: '/aula/salas', texto: 'Salas', Icono: MessagesSquare, tambien: ['/aula/proyectos', '/aula/concurso'] },
   { to: '/aula/perfil', texto: 'Mi perfil', Icono: UserRound },
   // En el celular la barra de abajo tiene cuatro lugares: se llega desde el perfil, el muro y cada publicación.
   { to: '/aula/muro/estadisticas', texto: 'Estadísticas', Icono: BarChart3, soloLateral: true },
@@ -160,7 +161,7 @@ export default function MarcoAula({ children }) {
 
   const inicio = homeFor(user);
   const dentro = (r) => r && (pathname === r || pathname.startsWith(`${r}/`));
-  const activo = (m) => (m.exacto ? pathname === m.to : [m.to, m.tambien].some(dentro) && !dentro(m.salvo));
+  const activo = (m) => (m.exacto ? pathname === m.to : [m.to, ...(m.tambien || [])].some(dentro) && !dentro(m.salvo));
   const enlaces = (lista) => lista.map((m) => (
     <Link key={m.to} to={m.exacto ? inicio : m.to} className={activo(m) ? 'on' : undefined} aria-current={activo(m) ? 'page' : undefined}>
       <m.Icono className="i" aria-hidden="true" /><span>{m.texto}</span>

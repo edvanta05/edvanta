@@ -227,3 +227,16 @@ Interacciones de amiodarona: bajar la digoxina a la mitad sale de una revisión 
 - **Imágenes en artículos.** El plan está en `seo/articulos/imagenes-de-articulos.txt` (artículo, sección, imagen y pie). `node scripts/imagenes-en-articulos.mjs` las coloca con crédito y licencia, sin duplicar.
 - **Artículos con citas numeradas.** Omeprazol, metformina y atorvastatina: se numeraron las citas y se quitó de las fuentes el libro de Cipolle donde el texto no lo usaba. Furosemida se reescribió completo; se citó la guía ESC 2021 que ya estaba en sus fuentes, sin volver a abrirla.
 - **Fichas ampliadas.** `src/data/medicamentos/ampliadas.js`: 24 de 100. La segunda tanda (26-dic-2026): aspirina, nifedipino, verapamilo, nitroglicerina, isosorbide, clonidina, fenofibrato, gemfibrozilo, glimepirida, pantoprazol, famotidina y escitalopram. La hidralazina quedó fuera: en CIMA solo hay prospecto del inyectable. Fuente: prospecto de CIMA leído. Siguen fuera de Google hasta que Karla las lea y se agreguen a `FICHAS_REESCRITAS`. Después de cambiar una imagen: `node scripts/generar-imagenes-de-fichas.mjs`.
+
+## Farmacología Cardiovascular, unidad 1 (27-dic-2026, sin publicar)
+
+| Curso y unidad | Clase | Control | Voz | Lectura de Karla |
+|---|---|---|---|---|
+| Farmacología Cardiovascular, unidad 1 | Introducción al curso: el QF frente a la enfermedad cardiovascular | Pasa | Pendiente | Pendiente |
+| Farmacología Cardiovascular, unidad 1 | Cuenta de Alto Costo: HTA, diabetes y ERC en cifras | Pasa | Pendiente | Pendiente |
+| Farmacología Cardiovascular, unidad 1 | Caso: paciente con HTA, DM2 y ERC en el programa de RCV | Pasa | Pendiente | Pendiente |
+
+- **Faltan dos:** programas de riesgo cardiovascular y adherencia, y medición de la presión arterial.
+- **Cuenta de Alto Costo:** las cifras de 2025 salen de su nota pública del 24-ago-2026. El libro completo pide registro y no se abrió.
+- **Triple combinación:** el metaanálisis de 2025 tiene certeza baja; la clase lo dice. Remitir el mismo día con potasio de 5,7 y creatinina que sube 43 % es criterio de la clase.
+- **Errata de una fuente:** la tabla 3 de Awdishu 2025 invierte las unidades de la RAC; se usan las correctas (30 y 300 mg/g).
