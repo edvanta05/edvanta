@@ -1,0 +1,74 @@
+{
+  "/img/clases/cristal-de-parche-de-rotigotina.webp": {
+    "alto": 275,
+    "ancho": 728,
+    "archivo": "pharmaceutics-16-00630-g002.jpg",
+    "credito": {
+      "fuente": "Liu Q, Li X, Liu B, et al. Pharmaceutics. 2024;16(5):630, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmaceutics16050630"
+    },
+    "pmcid": "PMC11125195",
+    "recorte": null
+  },
+  "/img/clases/escalera-analgesica-adaptada.webp": {
+    "alto": 357,
+    "ancho": 728,
+    "archivo": "curroncol-30-00500-g002.jpg",
+    "credito": {
+      "fuente": "Mestdagh F, Steyaert A, Lavand’homme P. Curr Oncol. 2023;30(7):6838–58, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/curroncol30070500"
+    },
+    "pmcid": "PMC10378332",
+    "recorte": null
+  },
+  "/img/clases/escalera-analgesica-de-la-oms.webp": {
+    "alto": 360,
+    "ancho": 729,
+    "archivo": "curroncol-30-00500-g001.jpg",
+    "credito": {
+      "fuente": "Mestdagh F, Steyaert A, Lavand’homme P. Curr Oncol. 2023;30(7):6838–58, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/curroncol30070500"
+    },
+    "pmcid": "PMC10378332",
+    "recorte": null
+  },
+  "/img/clases/heces-retenidas-por-opioides-tomografia.webp": {
+    "alto": 268,
+    "ancho": 435,
+    "archivo": "cureus-0015-00000050511-i01.jpg",
+    "credito": {
+      "fuente": "Chepyala PR, Daniel AR, Gould MB, et al. Cureus. 2023;15(12):e50511, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.50511"
+    },
+    "pmcid": "PMC10788235",
+    "recorte": "315,0,750,268"
+  },
+  "/img/clases/morfina-y-fentanilo-en-el-receptor-mu.webp": {
+    "alto": 761,
+    "ancho": 765,
+    "archivo": "gr2.jpg",
+    "credito": {
+      "fuente": "Sanchez-Reyes OB, Zilberg G, McCorvy JD, et al. J Biol Chem. 2023;299(9):105176, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.jbc.2023.105176"
+    },
+    "pmcid": "PMC10514560",
+    "recorte": null
+  },
+  "/img/clases/partes-de-un-parche-transdermico.webp": {
+    "alto": 360,
+    "ancho": 752,
+    "archivo": "toxics-11-00872-g002.jpg",
+    "credito": {
+      "fuente": "Sommerfeld-Klatta K, Jiers W, Łukasik-Głębocka M, et al. Toxics. 2023;11(10):872, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/toxics11100872"
+    },
+    "pmcid": "PMC10610823",
+    "recorte": null
+  }
+}

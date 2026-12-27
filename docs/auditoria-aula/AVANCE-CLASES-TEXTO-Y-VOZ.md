@@ -269,6 +269,23 @@ Puntos para la lectura clínica:
 - **Caso clínico.** La prevalencia de hipertermia maligna (alrededor de 1 por cada 98.000 anestesias) viene de una sola institución en Estados Unidos, y la mortalidad sin dantroleno, de casos publicados en China. No son datos colombianos.
 - Las imágenes incluyen un caso de toxicidad en una mujer de 95 años y un kit de emulsión lipídica; los pies aclaran a quién corresponden.
 
+## Sistema Nervioso Central, unidad 2 (27-dic-2026, sin publicar)
+
+Dolor: analgésicos opioides y no opioides. 3 de 8 clases. Faltan antagonistas opioides; tolerancia, dependencia, hiperalgesia y rotación; el Fondo Nacional de Estupefacientes; AINE y paracetamol; y el caso integrador de dolor oncológico. La migración (283) se genera cuando se apruebe publicar.
+
+| Curso | Clase | Control automático | Lectura clínica de Karla | Audio |
+|---|---|---|---|---|
+| Sistema Nervioso Central, unidad 2 | Introducción a la unidad: fisiopatología del dolor y analgesia | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 2 | Receptores opioides, agonistas y agonistas parciales | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 2 | Farmacocinética de los opioides y particularidades por molécula | Pasa | Pendiente | Pendiente |
+
+Puntos para la lectura clínica:
+
+- **Dolor.** La escalera de la OMS y su versión actualizada se citan a través de una revisión de 2023 sobre dolor oncológico, no del documento original de la OMS. La división en dolor nociceptivo, neuropático y nociplástico sigue esa misma revisión.
+- **Receptores.** Lo estructural viene de una revisión de 2023 con estructuras obtenidas por microscopía electrónica. La señalización sesgada se presenta como hipótesis discutida, no como hecho establecido. El comportamiento de la buprenorfina frente a un agonista completo se describe de forma cualitativa, sin cifras.
+- **Farmacocinética.** Todo lo cuantitativo sale de fichas europeas: no partir la oxicodona de liberación prolongada, el cambio del parche cada 72 horas y el equilibrio hasta en seis días, el metabolito activo del tramadol y la reducción de dosis de morfina en mayores de 65 años. **La clase no da equivalencias entre opioides**: eso queda para la clase de rotación.
+- Falta contrastar con los insertos del INVIMA y con las presentaciones disponibles en Colombia, que no son las mismas que en España.
+
 ## Artículos y fichas de medicamentos (26-dic-2026, sin publicar)
 
 - **Imágenes en artículos.** El plan está en `seo/articulos/imagenes-de-articulos.txt` (artículo, sección, imagen y pie). `node scripts/imagenes-en-articulos.mjs` las coloca con crédito y licencia, sin duplicar.
