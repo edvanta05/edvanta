@@ -139,6 +139,13 @@ const nuevoCodigo = () => [...randomBytes(8)].map((b) => ALFABETO[b % ALFABETO.l
 export async function crearEnlace(db, afiliado, { destino, nombre, canal = null }, { siteUrl, now = new Date() } = {}) {
   if (afiliado.estado !== 'activo') throw new AulaError(403, 'afiliado_suspendido', 'Tu inscripción al programa está suspendida. Escríbenos para revisarla.');
   const ruta = destinoValido(destino, siteUrl);
+  // El mismo enlace para la misma red no se repite: partiría sus resultados en dos.
+  const igual = await one(
+    db,
+    'SELECT * FROM afiliados_enlaces WHERE afiliado_id = $1 AND destino = $2 AND canal IS NOT DISTINCT FROM $3 AND nombre = $4 AND archivado_el IS NULL ORDER BY id LIMIT 1',
+    [afiliado.id, ruta, canal || null, nombre || ruta.slice(0, 160)],
+  );
+  if (igual) return { id: Number(igual.id), codigo: igual.codigo, nombre: igual.nombre, canal: igual.canal, destino: igual.destino, url: urlDelEnlace(igual, siteUrl), creadoEl: igual.created_at };
   const { total } = await one(db, 'SELECT count(*)::int AS total FROM afiliados_enlaces WHERE afiliado_id = $1', [afiliado.id]);
   if (total >= MAX_ENLACES) throw badRequest(`Llegaste al máximo de ${MAX_ENLACES} enlaces. Usa uno de los que ya tienes.`);
   const fila = await one(
@@ -152,6 +159,62 @@ export async function crearEnlace(db, afiliado, { destino, nombre, canal = null 
 // Una venta cuenta cuando está aprobada o ya se le pagó al afiliado.
 const VENTA = "x.tipo = 'venta' AND x.estado IN ('aprobada', 'pagada')";
 const GANADO = "x.estado IN ('aprobada', 'pagada')";
+
+/** Cambia el nombre o la red de un enlace, o lo archiva. El código no cambia: lo ya compartido sigue contando. */
+export async function editarEnlace(db, afiliadoId, enlaceId, { nombre, canal = null, archivado = false }, now = new Date()) {
+  const fila = await one(
+    db,
+    `UPDATE afiliados_enlaces SET nombre = $3, canal = $4, archivado_el = CASE WHEN $5 THEN COALESCE(archivado_el, $6) END
+      WHERE id = $2 AND afiliado_id = $1 RETURNING id`,
+    [afiliadoId, enlaceId, nombre, canal, archivado, now],
+  );
+  if (!fila) throw notFound('Ese enlace no existe.');
+  return { ok: true };
+}
+
+/** Lo que más le rindió en los últimos 7 días, por página de destino. */
+export async function campanasDeLaSemana(db, afiliadoId, now = new Date()) {
+  const desde = new Date(now.getTime() - 7 * DIA);
+  const filas = await many(
+    db,
+    `SELECT e.destino, min(e.nombre) AS nombre, sum(c.n)::int AS clics, sum(v.n)::int AS ventas, sum(v.cop)::float AS cop, sum(v.usd)::float AS usd
+       FROM afiliados_enlaces e
+       CROSS JOIN LATERAL (SELECT count(*) AS n FROM afiliados_clics WHERE enlace_id = e.id AND created_at >= $2) c
+       CROSS JOIN LATERAL (
+         SELECT count(*) FILTER (WHERE ${VENTA}) AS n,
+                COALESCE(sum(x.comision) FILTER (WHERE ${GANADO} AND x.moneda = 'COP'), 0) AS cop,
+                COALESCE(sum(x.comision) FILTER (WHERE ${GANADO} AND x.moneda = 'USD'), 0) AS usd
+           FROM afiliados_comisiones x WHERE x.enlace_id = e.id AND x.aprobada_el >= $2) v
+      WHERE e.afiliado_id = $1
+      GROUP BY e.destino HAVING sum(c.n) + sum(v.n) > 0
+      ORDER BY sum(v.n) DESC, sum(c.n) DESC, e.destino LIMIT 6`,
+    [afiliadoId, desde],
+  );
+  return filas.map((f) => ({ destino: f.destino, nombre: f.nombre, clics: f.clics, ventas: f.ventas, ganado: { COP: f.cop, USD: f.usd } }));
+}
+
+/** Inscripciones a cursos que llegaron por sus enlaces. Nunca dice quién se inscribió. */
+export async function referidosDe(db, afiliadoId, { limite = 500 } = {}) {
+  const [filas, cursos] = await Promise.all([
+    many(
+      db,
+      `SELECT i.created_at, c.title, e.nombre, e.canal
+         FROM afiliados_inscripciones i JOIN afiliados_enlaces e ON e.id = i.enlace_id JOIN aula_courses c ON c.id = i.course_id
+        WHERE e.afiliado_id = $1 ORDER BY i.created_at DESC, i.course_id LIMIT $2`,
+      [afiliadoId, limite],
+    ),
+    many(
+      db,
+      `SELECT c.title, count(*)::int AS total FROM afiliados_inscripciones i JOIN afiliados_enlaces e ON e.id = i.enlace_id JOIN aula_courses c ON c.id = i.course_id
+        WHERE e.afiliado_id = $1 GROUP BY c.id, c.title ORDER BY 2 DESC, 1 LIMIT 8`,
+      [afiliadoId],
+    ),
+  ]);
+  return {
+    referidos: filas.map((f, n) => ({ id: n + 1, dia: bogotaYmd(f.created_at), curso: f.title, enlace: f.nombre, canal: f.canal })),
+    cursos: cursos.map((c) => ({ nombre: c.title, total: c.total })),
+  };
+}
 
 export async function enlacesDe(db, afiliadoId, { siteUrl } = {}) {
   const filas = await many(
@@ -174,7 +237,7 @@ export async function enlacesDe(db, afiliadoId, { siteUrl } = {}) {
     [afiliadoId],
   );
   return filas.map((e) => ({
-    id: Number(e.id), codigo: e.codigo, nombre: e.nombre, canal: e.canal, destino: e.destino, url: urlDelEnlace(e, siteUrl), creadoEl: e.created_at,
+    id: Number(e.id), codigo: e.codigo, nombre: e.nombre, canal: e.canal, destino: e.destino, url: urlDelEnlace(e, siteUrl), creadoEl: e.created_at, archivado: Boolean(e.archivado_el),
     clics: e.clics, visitantes: e.visitantes, ultimoClic: e.ultimo, inscripciones: e.inscripciones, ventas: e.ventas,
     ganado: { COP: e.cop, USD: e.usd },
   }));
@@ -359,22 +422,22 @@ async function aplicarDevolucion(tx, c, { pagoExterno, devuelto, now }) {
 
 /* ── El panel del afiliado ───────────────────────────────────── */
 
-async function totales(db, afiliadoId, desde, hasta) {
+async function totales(db, afiliadoId, desde, hasta, enlaceId = null) {
   return one(
     db,
     `SELECT c.clics, c.visitantes, i.inscripciones, v.ventas, v.cop, v.usd
        FROM (SELECT count(*)::int AS clics, count(DISTINCT c.visitante)::int AS visitantes
                FROM afiliados_clics c JOIN afiliados_enlaces e ON e.id = c.enlace_id
-              WHERE e.afiliado_id = $1 AND c.created_at >= $2 AND c.created_at < $3) c,
+              WHERE e.afiliado_id = $1 AND ($4::bigint IS NULL OR e.id = $4) AND c.created_at >= $2 AND c.created_at < $3) c,
             (SELECT count(*)::int AS inscripciones
                FROM afiliados_inscripciones i JOIN afiliados_enlaces e ON e.id = i.enlace_id
-              WHERE e.afiliado_id = $1 AND i.created_at >= $2 AND i.created_at < $3) i,
+              WHERE e.afiliado_id = $1 AND ($4::bigint IS NULL OR e.id = $4) AND i.created_at >= $2 AND i.created_at < $3) i,
             (SELECT count(*) FILTER (WHERE ${VENTA})::int AS ventas,
                     COALESCE(sum(x.comision) FILTER (WHERE ${GANADO} AND x.moneda = 'COP'), 0)::float AS cop,
                     COALESCE(sum(x.comision) FILTER (WHERE ${GANADO} AND x.moneda = 'USD'), 0)::float AS usd
                FROM afiliados_comisiones x
-              WHERE x.afiliado_id = $1 AND x.aprobada_el >= $2 AND x.aprobada_el < $3) v`,
-    [afiliadoId, desde, hasta],
+              WHERE x.afiliado_id = $1 AND ($4::bigint IS NULL OR x.enlace_id = $4) AND x.aprobada_el >= $2 AND x.aprobada_el < $3) v`,
+    [afiliadoId, desde, hasta, enlaceId],
   );
 }
 const aTotales = (t) => ({ clics: t.clics, visitantes: t.visitantes, inscripciones: t.inscripciones, ventas: t.ventas, ganado: { COP: t.cop, USD: t.usd } });
@@ -396,7 +459,7 @@ export async function saldosDe(db, afiliadoId, now = new Date()) {
 }
 
 /** Los últimos `dias` días (hoy incluido) contra los mismos días anteriores. */
-export async function panelDe(db, afiliadoId, { dias = 30, now = new Date() } = {}) {
+export async function panelDe(db, afiliadoId, { dias = 30, enlaceId = null, now = new Date() } = {}) {
   const hoy = bogotaDayStart(bogotaYmd(now));
   const desde = new Date(hoy.getTime() - (dias - 1) * DIA);
   const hasta = new Date(hoy.getTime() + DIA);
@@ -405,14 +468,14 @@ export async function panelDe(db, afiliadoId, { dias = 30, now = new Date() } = 
   // compara con uno completo.
   const finAntes = new Date(now.getTime() - dias * DIA);
   const porDia = (tabla, campo, cond) => `SELECT to_char(${campo} AT TIME ZONE 'America/Bogota', 'YYYY-MM-DD') AS dia, count(*)::int AS n FROM ${tabla} WHERE ${cond} AND ${campo} >= $2 AND ${campo} < $3 GROUP BY 1`;
-  const delAfiliado = 'enlace_id IN (SELECT id FROM afiliados_enlaces WHERE afiliado_id = $1)';
-  const p = [afiliadoId, desde, hasta];
+  const delAfiliado = 'enlace_id IN (SELECT id FROM afiliados_enlaces WHERE afiliado_id = $1 AND ($4::bigint IS NULL OR id = $4))';
+  const p = [afiliadoId, desde, hasta, enlaceId];
   const [actual, anterior, clics, inscripciones, ventas, origenes, saldos] = await Promise.all([
-    totales(db, afiliadoId, desde, hasta),
-    totales(db, afiliadoId, antes, finAntes),
+    totales(db, afiliadoId, desde, hasta, enlaceId),
+    totales(db, afiliadoId, antes, finAntes, enlaceId),
     many(db, porDia('afiliados_clics', 'created_at', delAfiliado), p),
     many(db, porDia('afiliados_inscripciones', 'created_at', delAfiliado), p),
-    many(db, porDia('afiliados_comisiones x', 'aprobada_el', `x.afiliado_id = $1 AND ${VENTA}`), p),
+    many(db, porDia('afiliados_comisiones x', 'aprobada_el', `x.afiliado_id = $1 AND ($4::bigint IS NULL OR x.enlace_id = $4) AND ${VENTA}`), p),
     many(db, `SELECT origen, count(*)::int AS clics FROM afiliados_clics WHERE ${delAfiliado} AND created_at >= $2 AND created_at < $3 GROUP BY 1 ORDER BY 2 DESC, 1 LIMIT 8`, p),
     saldosDe(db, afiliadoId, now),
   ]);

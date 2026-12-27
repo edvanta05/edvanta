@@ -4,10 +4,13 @@
  * El panel de la persona (/api/aula/afiliados, con sesión):
  *   GET  /                 { afiliado | null, condiciones }
  *   POST /                 { acepta: true }  se inscribe
- *   GET  /panel?dias=30    clics, inscripciones, ventas, ganancias y saldo
+ *   GET  /panel?dias=30    clics, inscripciones, ventas, ganancias y saldo (&enlace=ID: solo ese enlace)
+ *   GET  /campanas         lo que más le rindió en los últimos 7 días
+ *   GET  /referidos        inscripciones por sus enlaces, sin decir quién
  *   GET  /productos        qué puede recomendar y cuánto ganaría
  *   GET  /enlaces          sus enlaces con sus resultados
  *   POST /enlaces          { destino, nombre?, canal? }
+ *   PUT  /enlaces/:id      { nombre, canal?, archivado? }
  *   GET  /ganancias        comisiones y pagos recibidos
  *   GET  /ganancias.csv
  *   PUT  /datos-de-pago    { medio, titular, documento, banco?, cuenta }
@@ -21,11 +24,11 @@
  */
 import express from 'express';
 import {
-  DIAS_ATRIBUCION, DIAS_VALIDACION, PORCENTAJE, afiliadoDe, anularComision, cambiarEstado, comisionesDe, crearEnlace, detalleDeAfiliado, enlacesDe,
-  guardarDatosDePago, inscribirAfiliado, listarAfiliados, pagosDe, panelDe, redondear, registrarPagoAfiliado,
+  DIAS_ATRIBUCION, DIAS_VALIDACION, PORCENTAJE, afiliadoDe, anularComision, cambiarEstado, campanasDeLaSemana, comisionesDe, crearEnlace, detalleDeAfiliado, editarEnlace, enlacesDe,
+  guardarDatosDePago, inscribirAfiliado, listarAfiliados, pagosDe, panelDe, redondear, referidosDe, registrarPagoAfiliado,
 } from '../../lib/afiliados.js';
 import { many } from '../../lib/aula/db.js';
-import { AulaError, bogotaYmd, id as idField, num, oneOf, route, str } from '../../lib/aula/http.js';
+import { AulaError, bogotaYmd, bool, id as idField, num, oneOf, route, str } from '../../lib/aula/http.js';
 import { ebookALaVenta, ebooksConPdf } from '../../lib/ebooks.js';
 import { precioDelCertificado } from '../../lib/precio-certificado.js';
 import { actorOf } from './middleware.js';
@@ -37,7 +40,7 @@ const PERIODOS = ['7', '30', '90'];
 async function productos(db, now) {
   const cursos = await many(
     db,
-    `SELECT c.id, c.title, c.certificate_price, ps.slug
+    `SELECT c.id, c.title, c.certificate_price, c.area, c.category, c.publico, c.cover_url, c.cover_file_id, c.published_at, ps.slug
        FROM aula_courses c
        JOIN public_slugs ps ON ps.entity = 'aula' AND ps.entity_id = c.id AND ps.is_current
       WHERE c.kind = 'edvanta' AND c.status = 'publicado' AND c.deleted_at IS NULL AND c.current_version_id IS NOT NULL AND c.certificate_price > 0
@@ -48,11 +51,15 @@ async function productos(db, now) {
     // El precio de quien compra desde Colombia al inscribirse; el de otros
     // países o fuera del plazo de la oferta es distinto, y la comisión también.
     const { precio } = precioDelCertificado(c, { pais: 'CO', ahora: now });
-    return { id: `curso-${c.id}`, tipo: 'curso', nombre: c.title, destino: `/${c.slug}`, precio, comision: gana(precio) };
+    return {
+      id: `curso-${c.id}`, tipo: 'curso', nombre: c.title, destino: `/${c.slug}`, precio, comision: gana(precio),
+      area: c.area, categoria: c.category, publico: c.publico, publicadoEl: c.published_at,
+      portada: c.cover_file_id ? `/api/cursos-edvanta/${c.id}/portada` : c.cover_url,
+    };
   });
   const deEbooks = [...await ebooksConPdf()].map((id) => {
     const e = ebookALaVenta(id);
-    return { id, tipo: 'ebook', nombre: e.name.replace(/^Ebook: /, ''), destino: `/ebooks/${id}`, precio: Number(e.price), comision: gana(Number(e.price)) };
+    return { id, tipo: 'ebook', nombre: e.name.replace(/^Ebook: /, ''), destino: `/ebooks/${id}`, precio: Number(e.price), comision: gana(Number(e.price)), portada: `/img/ebooks/${id}.webp` };
   }).sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
   return [...deCursos, ...deEbooks];
 }
@@ -86,7 +93,17 @@ export function afiliadosRouter({ siteUrl }) {
   router.get('/panel', route(async (req, res) => {
     const a = await afiliado(req);
     const dias = Number(oneOf(req.query.dias, 'dias', 'El periodo', PERIODOS, { optional: true }) || 30);
-    res.json(await panelDe(req.aula.db, a.id, { dias, now: req.aula.now }));
+    res.json(await panelDe(req.aula.db, a.id, { dias, enlaceId: req.query.enlace ? idField(req.query.enlace, 'enlace', 'El enlace') : null, now: req.aula.now }));
+  }));
+
+  router.get('/campanas', route(async (req, res) => {
+    const a = await afiliado(req);
+    res.json({ campanas: await campanasDeLaSemana(req.aula.db, a.id, req.aula.now) });
+  }));
+
+  router.get('/referidos', route(async (req, res) => {
+    const a = await afiliado(req);
+    res.json(await referidosDe(req.aula.db, a.id));
   }));
 
   router.get('/productos', route(async (req, res) => {
@@ -107,6 +124,15 @@ export function afiliadosRouter({ siteUrl }) {
       canal: str(req.body?.canal, 'canal', 'El canal', { max: 40, optional: true }),
     }, { siteUrl: sitio(), now: req.aula.now });
     res.status(201).json(enlace);
+  }));
+
+  router.put('/enlaces/:id', route(async (req, res) => {
+    const a = await afiliado(req);
+    res.json(await editarEnlace(req.aula.db, a.id, idField(req.params.id), {
+      nombre: str(req.body?.nombre, 'nombre', 'El nombre', { max: 160 }),
+      canal: str(req.body?.canal, 'canal', 'El canal', { max: 40, optional: true }),
+      archivado: bool(req.body?.archivado, 'archivado', 'Archivado', { optional: true }),
+    }, req.aula.now));
   }));
 
   router.get('/ganancias', route(async (req, res) => {

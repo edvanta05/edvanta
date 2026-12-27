@@ -123,6 +123,30 @@ describe('programa de afiliados', () => {
     expect(origenDe('https://edvanta.co/x')).toBeNull();
   });
 
+  it('campañas, métricas por enlace, edición y archivo: cada quien solo lo suyo', async () => {
+    const { c } = await persona('marta@correo.co');
+    await c.post('/afiliados', { acepta: true });
+    const uno = await enlaceDe(c, '/ebooks', { nombre: 'Ebooks', canal: 'whatsapp' });
+    const dos = await enlaceDe(c, '/cursos', { nombre: 'Cursos' });
+    expect((await enlaceDe(c, '/ebooks', { nombre: 'Ebooks', canal: 'whatsapp' })).id).toBe(uno.id);
+    await venta(uno.codigo);
+    await clic(dos.codigo, randomUUID());
+
+    const { campanas } = (await c.get('/afiliados/campanas')).data;
+    expect(campanas.map((x) => [x.destino, x.clics, x.ventas, x.ganado.COP])).toEqual([['/ebooks', 1, 1, 20000], ['/cursos', 1, 0, 0]]);
+    const soloDos = (await c.get(`/afiliados/panel?dias=7&enlace=${dos.id}`)).data;
+    expect(soloDos.actual).toMatchObject({ clics: 1, ventas: 0 });
+    expect((await ana.get(`/afiliados/panel?dias=7&enlace=${uno.id}`)).data.actual).toMatchObject({ clics: 0, ventas: 0 });
+
+    expect((await ana.put(`/afiliados/enlaces/${uno.id}`, { nombre: 'Robado' })).status).toBe(404);
+    expect((await c.put(`/afiliados/enlaces/${uno.id}`, { nombre: 'Estado de WhatsApp', canal: 'whatsapp', archivado: true })).status).toBe(200);
+    // Archivado, el enlace ya compartido sigue contando.
+    await clic(uno.codigo, randomUUID());
+    const mio = (await c.get('/afiliados/enlaces')).data.enlaces.find((x) => x.id === uno.id);
+    expect(mio).toMatchObject({ nombre: 'Estado de WhatsApp', archivado: true, clics: 2 });
+    expect((await c.get('/afiliados/referidos')).data).toEqual({ referidos: [], cursos: [] });
+  });
+
   it('una compra de curso: inscripción, 20 % al confirmarse el pago, y anulada si se devuelve', async () => {
     const e = await enlaceDe(ana, '/cursos');
     const visitante = randomUUID();
@@ -141,6 +165,10 @@ describe('programa de afiliados', () => {
     await avisoMP(mp);
     expect(await comision(ref)).toMatchObject({ estado: 'aprobada', comision: pago.data.total * 0.2, pago_externo: '9001' });
     expect((await ana.get('/afiliados/enlaces')).data.enlaces.find((x) => x.id === e.id)).toMatchObject({ ventas: 1, ganado: { COP: pago.data.total * 0.2 } });
+    // Los referidos dicen qué curso y cuándo, nunca quién.
+    const ref1 = (await ana.get('/afiliados/referidos')).data;
+    expect(ref1.cursos).toEqual([{ nombre: 'Curso de prueba', total: 1 }]);
+    expect(Object.keys(ref1.referidos[0]).sort()).toEqual(['canal', 'curso', 'dia', 'enlace', 'id']);
     const avisos = await t.db.query("SELECT 1 FROM aula_notifications WHERE user_id = $1 AND type = 'afiliado_venta'", [anaUser.id]);
     expect(avisos.rows).toHaveLength(1);
 

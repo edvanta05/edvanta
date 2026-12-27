@@ -8,6 +8,7 @@
 import { useState } from 'react';
 import { useParams } from 'react-router-dom';
 import { Handshake, MousePointerClick, ShoppingBag, Wallet } from 'lucide-react';
+import { ganado } from '../../afiliados/comunes';
 import { get, post } from '../../api';
 import { bogotaDia, cop, dia, dinero, entero } from '../../formato';
 import { useAsync } from '../../hooks';
@@ -19,7 +20,7 @@ import { Card, PageHeader, StatCard } from '../../ui/Page';
 import { Alert, EmptyState, ErrorState, LoadingBlock } from '../../ui/States';
 import { DataTable } from '../../ui/Table';
 import { useToast } from '../../ui/Toast';
-import { TablaComisiones, TablaPagos, ganado, nombreMedio } from '../Afiliados';
+import { TablaComisiones, TablaPagos, nombreMedio } from '../Afiliados';
 
 const sumar = (filas, f) => filas.reduce((s, x) => s + f(x), 0);
 const Estado = ({ estado }) => <Badge tone={estado === 'activo' ? 'success' : 'danger'}>{estado === 'activo' ? 'Activo' : 'Suspendido'}</Badge>;

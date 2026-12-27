@@ -40,6 +40,8 @@ CREATE TABLE IF NOT EXISTS afiliados_enlaces (
   nombre       TEXT NOT NULL CHECK (length(btrim(nombre)) BETWEEN 1 AND 160),
   canal        TEXT CHECK (canal IS NULL OR length(canal) <= 40),
   destino      TEXT NOT NULL CHECK (destino LIKE '/%' AND length(destino) <= 500),
+  -- Archivar solo lo quita de la lista: el enlace ya compartido sigue contando.
+  archivado_el TIMESTAMPTZ,
   created_at   TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 CREATE INDEX IF NOT EXISTS afiliados_enlaces_afiliado_idx ON afiliados_enlaces (afiliado_id, created_at DESC);

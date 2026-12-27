@@ -22,7 +22,7 @@ export const PROGRAMA_AFILIADOS = {
   pasos: [
     { t: 'Inscríbete', d: 'Entra con tu cuenta de Edvanta y acepta las condiciones. No tiene costo.' },
     { t: 'Crea tus enlaces', d: 'Elige un curso o un ebook, o pega la dirección de cualquier página de Edvanta. Puedes tener un enlace distinto para cada red.' },
-    { t: 'Compártelos', d: 'Cópialos, envíalos por WhatsApp, publícalos en tus redes o descarga su código QR.' },
+    { t: 'Compártelos', d: 'Cópialos, envíalos por WhatsApp, publícalos con el texto que preparamos para cada red o descarga una imagen con tu código QR.' },
     { t: 'Sigue tus resultados', d: 'Tu panel muestra clics, visitantes, inscripciones, ventas y comisiones de cada enlace.' },
   ],
   condiciones: [
@@ -35,5 +35,5 @@ export const PROGRAMA_AFILIADOS = {
     { t: 'Cómo recomendar', d: 'Di siempre que es un enlace de afiliado. No envíes mensajes masivos a quien no los pidió, no te presentes como Edvanta y no prometas empleo, homologaciones ni resultados de salud.' },
     { t: 'Suspensión', d: 'Podemos suspender a quien incumpla estas condiciones o genere clics o compras falsas, y anular las comisiones de esas compras. Si cambiamos las condiciones, lo publicaremos aquí; las ventas ya hechas conservan las que tenían.' },
   ],
-  datos: 'Para pagarte tratamos tu nombre, tu documento y tu cuenta. De quien abre tu enlace no guardamos nombre, correo ni dirección IP: solo un identificador al azar, el sitio de origen, el tipo de dispositivo y el país. Tú ves totales, nunca quién hizo clic o compró.',
+  datos: 'Para pagarte tratamos tu nombre, tu documento y tu cuenta. De quien abre tu enlace no guardamos nombre, correo ni dirección IP: solo un identificador al azar, el sitio de origen, el tipo de dispositivo y el país. Tú ves cuántos clics, inscripciones y compras hubo, nunca de quién.',
 };
