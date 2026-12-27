@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import {
-  ArrowLeft, CalendarPlus, Check, CircleHelp, ClipboardList, FileImage, FileText, MessagesSquare, Plus, Send, Trash2, Upload, Video, X, Zap,
+  ArrowLeft, CalendarDays, CalendarPlus, Check, CircleHelp, ClipboardList, FileImage, FileText, FolderOpen, MessagesSquare, Plus, Send, Target, Trash2, Upload, UsersRound, Video, X, Zap,
 } from 'lucide-react';
 import { del, fileUrl, get, patch, post, put, uploadFile } from '../api';
 import {
@@ -15,6 +15,7 @@ import { ConfirmDialog } from '../ui/Dialog';
 import { useToast } from '../ui/Toast';
 import { contenidoDe } from '../salas/contenido';
 import { Articulos, Investigar, Ruta } from '../salas/Cuarto';
+import { DE_PESTANA, DE_SALA_CLAVE, Ficha } from '../salas/iconos';
 import Foco from '../salas/Foco';
 import { Reportar } from './Muro';
 
@@ -197,7 +198,7 @@ function Sesiones({ sala, recargar }) {
   const { ocupado, error, correr } = useAccion();
   return (
     <section className="cd">
-      <h2>Sesiones de estudio</h2>
+      <h2 className="hic"><Ficha icono={CalendarDays} />Sesiones de estudio</h2>
       {sala.sesiones.map((s) => {
         const falta = new Date(s.iniciaEl) - Date.now();
         return (
@@ -226,7 +227,7 @@ function Meta({ sala, recargar }) {
   const [meta, setMeta] = useState(sala.meta);
   const { ocupado, error, correr } = useAccion();
   return (
-    <section className="cd"><h2>Meta del grupo</h2>
+    <section className="cd"><h2 className="hic"><Ficha icono={Target} tono="ambar" />Meta del grupo</h2>
       {editando ? (
         <form className="mini-f" onSubmit={(e) => { e.preventDefault(); correr(async () => { await patch(`/salas/${sala.id}`, { meta: meta.trim() }); setEditando(false); recargar(); }); }}>
           <Campo etiqueta="Meta de esta semana" placeholder="Por ejemplo, terminar la unidad 1" maxLength={160} value={meta} onChange={(e) => setMeta(e.target.value)} />
@@ -256,7 +257,7 @@ function Archivos({ sala, recargar }) {
     });
   };
   return (
-    <section className="cd"><h2>Archivos</h2>
+    <section className="cd"><h2 className="hic"><Ficha icono={FolderOpen} tono="lila" />Archivos</h2>
       {sala.archivos.length ? (
         <ul className="fi">
           {sala.archivos.map((a) => {
@@ -285,7 +286,7 @@ function Cuarto({ s, recargar, alAportar }) {
   const { hechos: lista = [], leidos = {}, minutos = { sala: 0, mios: 0 } } = estudio.data || {};
   const hechos = new Set(lista);
   const c = contenido.data;
-  const partes = useMemo(() => [...(s.clave ? [['ruta', 'Ruta'], ['articulos', 'Artículos']] : []), ['investigar', 'Investigar'], ['conversacion', 'Conversación']], [s.clave]);
+  const partes = useMemo(() => [...(s.clave ? [['ruta', 'Ruta'], ['articulos', 'Artículos']] : []), ['investigar', 'Investigar'], ['conversacion', 'Conversación']].map(([p, t]) => [p, t, DE_PESTANA[p]]), [s.clave]);
   const pedida = params.get('ver');
   const parte = partes.some(([p]) => p === pedida) ? pedida : s.clave ? 'ruta' : 'conversacion';
   const ir = (p) => { setBorrador(''); setParams({ ver: p }); };
@@ -298,7 +299,7 @@ function Cuarto({ s, recargar, alAportar }) {
   const deContenido = ['ruta', 'articulos'].includes(parte);
   return (
     <>
-      {c && <p className="lema">{c.lema}</p>}
+      {c && <p className="lema"><Ficha icono={DE_SALA_CLAVE[s.clave]} tono="lila" className="gde" />{c.lema}</p>}
       <Foco salaId={s.id} minutos={minutos} alTerminar={sumarFoco} />
       <Pestanas className="pjt" etiqueta="Partes de la sala" items={partes} activa={parte} alCambiar={ir} />
       <div className={parte === 'conversacion' ? 'r3' : 'r3 estudio'}>
@@ -313,7 +314,7 @@ function Cuarto({ s, recargar, alAportar }) {
           <Sesiones sala={s} recargar={recargar} />
           <Meta sala={s} recargar={recargar} />
           <Archivos sala={s} recargar={recargar} />
-          <section className="cd"><h2>Integrantes</h2>
+          <section className="cd"><h2 className="hic"><Ficha icono={UsersRound} tono="azul" />Integrantes</h2>
             <ul className="mm gente">{s.miembros.map((m, i) => <li key={m.id || i}><Avatar iniciales={m.iniciales} foto={m.foto} tam={40} /><span><b>{m.yo ? 'Tú' : m.id ? <Link to={`/aula/perfil/${m.id}?origen=sala`}>{m.nombre}</Link> : m.nombre}</b>{(m.anfitrion || m.detalle) && <small>{m.anfitrion ? 'Abrió la sala' : m.detalle}</small>}</span></li>)}</ul>
           </section>
         </aside>

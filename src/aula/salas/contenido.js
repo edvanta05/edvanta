@@ -7,6 +7,7 @@ export async function contenidoDe(clave) {
   const [{ default: c }, { default: fichas }] = await Promise.all([cargar(), import('./papers.js')]);
   return {
     ...c,
+    clave,
     papers: c.papers.map(([pmid, diseno, responde, leer]) => ({ pmid, diseno, responde, leer, ...fichas[pmid] })),
     ideas: c.ideas.map(([titulo, pregunta, diseno, paso]) => ({ titulo, pregunta, diseno, paso })),
     busquedas: c.busquedas.map(([titulo, pubmed, scielo]) => ({ titulo, pubmed, scielo })),

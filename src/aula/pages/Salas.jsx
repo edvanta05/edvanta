@@ -2,15 +2,16 @@
 import { useNombre } from '../components/AyudaWhatsApp';
 import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Activity, MessagesSquare, Plus } from 'lucide-react';
+import { Activity, BookOpen, LayoutGrid, MessagesSquare, Plus, Trophy, UsersRound } from 'lucide-react';
 import { get, post } from '../api';
 import { AREAS, Campo, Carga, Falla, haceCuanto, Opciones, Puntos, useAccion, Vacio } from '../comunidad/piezas';
 import { useAsync } from '../hooks';
+import { DE_AREA, DE_SALA_CLAVE, Ficha, TONO_DE_AREA } from '../salas/iconos';
 import { plural } from '../labels';
 import { ConfirmDialog } from '../ui/Dialog';
 
 // Empleabilidad vive en el muro: no tiene salas propias.
-const DE_SALA = AREAS.filter(([a]) => a !== 'empleabilidad');
+const DE_SALA = AREAS.filter(([a]) => a !== 'empleabilidad').map(([a, t]) => [a, t, DE_AREA[a]]);
 
 export function TipoDeSala({ activa }) {
   const fila = useRef(null);
@@ -18,8 +19,8 @@ export function TipoDeSala({ activa }) {
   useEffect(() => { const el = fila.current?.querySelector('.on'); if (el) fila.current.scrollLeft = el.offsetLeft - 20; }, [activa]);
   return (
     <nav ref={fila} className="tbs pjt" aria-label="Tipo de sala">
-      {[['estudio', '/aula/salas', 'Salas de estudio'], ['proyectos', '/aula/proyectos', 'Salas de proyectos'], ['concurso', '/aula/concurso', 'Concurso']].map(([c, to, t]) => (
-        <Link key={c} className={activa === c ? 'tt on' : 'tt'} to={to} aria-current={activa === c ? 'page' : undefined}>{t}</Link>
+      {[['estudio', '/aula/salas', 'Salas de estudio', BookOpen], ['proyectos', '/aula/proyectos', 'Salas de proyectos', UsersRound], ['concurso', '/aula/concurso', 'Concurso', Trophy]].map(([c, to, t, Icono]) => (
+        <Link key={c} className={activa === c ? 'tt on' : 'tt'} to={to} aria-current={activa === c ? 'page' : undefined}><Icono className="i" aria-hidden="true" />{t}</Link>
       ))}
     </nav>
   );
@@ -52,6 +53,7 @@ function TarjetaDeSala({ sala, alUnirme, alSalir, ocupado }) {
     <article className="cd tl">
       <img src={sala.imagen} width="640" height="360" loading="lazy" alt="" />
       <div>
+        <Ficha icono={DE_SALA_CLAVE[sala.clave] || DE_AREA[sala.area] || MessagesSquare} tono={TONO_DE_AREA[sala.area]} className="llena enfoto" />
         <span className="lb">{sala.areaNombre}</span><h3>{sala.nombre}</h3><p>{sala.descripcion || 'Sala abierta por la comunidad.'}</p>
         {(sala.mensajes7 > 0 || sala.ultimoMensaje) && (
           <small className="rs-act"><Activity className="i" aria-hidden="true" />{sala.mensajes7 > 0 ? `${plural(sala.mensajes7, 'mensaje')} esta semana` : `Último mensaje ${haceCuanto(sala.ultimoMensaje)}`}</small>
@@ -92,7 +94,7 @@ export default function Salas() {
         <img src="/img/aula/salas-de-estudio.webp" width="1100" height="467" alt="" />
       </section>
       {creando && <NuevaSala alCerrar={() => setCreando(false)} />}
-      <Opciones etiqueta="Filtrar por área" items={[['', 'Todas'], ...DE_SALA]} valor={area} alCambiar={setArea} />
+      <Opciones etiqueta="Filtrar por área" items={[['', 'Todas', LayoutGrid], ...DE_SALA]} valor={area} alCambiar={setArea} />
       <Falla>{error}</Falla>
       <Carga estado={salas} etiqueta="Cargando las salas" filas={4}>
         {({ items }) => {

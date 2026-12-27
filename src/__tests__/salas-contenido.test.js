@@ -1,9 +1,11 @@
 import { readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { BASES, FUENTES_DEL_CONCURSO, EQUIPO_MAXIMO, MESES, PALABRAS_MINIMAS } from '../../api/lib/aula/concurso.js';
+import { BASES, FUENTES_DEL_CONCURSO, EQUIPO_MAXIMO, MESES, PALABRAS_MINIMAS, PLAN, RUBRICA } from '../../api/lib/aula/concurso.js';
+import { AREAS } from '../aula/comunidad/piezas';
 import { basesDelConcurso } from '../aula/salas/bases';
 import { contenidoDe } from '../aula/salas/contenido';
-import { HERRAMIENTAS, PROMPTS } from '../aula/salas/herramientas';
+import { HERRAMIENTAS, PROMPTS, REGLAS_DE_IA } from '../aula/salas/herramientas';
+import { DE_AREA, DE_BASES, DE_GRUPO, DE_HERRAMIENTA, DE_PLAN, DE_PROMPT, DE_REGLA, DE_RUBRICA, DE_SALA_CLAVE, DE_TEMA } from '../aula/salas/iconos';
 
 const salas = readdirSync('src/aula/salas/contenido').map((f) => f.replace('.js', ''));
 
@@ -17,6 +19,18 @@ describe('contenido de las salas', () => {
     c.papers.forEach((p) => { expect(p.titulo, p.pmid).toBeTruthy(); expect(p.cita, p.pmid).toMatch(/\d{4}/); });
     // Lo que se envía al concurso debe caber en su formulario.
     c.ideas.forEach((i) => { expect(i.titulo.length).toBeGreaterThanOrEqual(5); expect(i.pregunta.length).toBeGreaterThanOrEqual(10); expect(i.pregunta.length).toBeLessThanOrEqual(800); });
+  });
+  it('todo tiene su ícono: salas, temas, herramientas, instrucciones y concurso', async () => {
+    for (const clave of salas) {
+      expect(DE_SALA_CLAVE[clave], clave).toBeTruthy();
+      (await contenidoDe(clave)).temas.forEach((t) => expect(DE_TEMA[clave][t.id], `${clave}/${t.id}`).toBeTruthy());
+    }
+    HERRAMIENTAS.forEach((g) => { expect(DE_GRUPO[g.id], g.id).toBeTruthy(); g.items.forEach(([n]) => expect(DE_HERRAMIENTA[n], n).toBeTruthy()); });
+    PROMPTS.forEach((p) => expect(DE_PROMPT[p.id], p.id).toBeTruthy());
+    RUBRICA.forEach((r) => expect(DE_RUBRICA[r.clave], r.clave).toBeTruthy());
+    AREAS.filter(([a]) => a !== 'empleabilidad').forEach(([a]) => expect(DE_AREA[a], a).toBeTruthy());
+    expect([DE_REGLA.length, DE_PLAN.length]).toEqual([REGLAS_DE_IA.length, PLAN.length]);
+    expect(DE_BASES).toHaveLength(basesDelConcurso({ palabras: 1 }, null).length);
   });
   it('una sala abierta por la comunidad no tiene contenido propio', async () => expect(await contenidoDe(null)).toBeNull());
   it('las herramientas abren con https y las instrucciones no piden referencias inventadas', () => {
