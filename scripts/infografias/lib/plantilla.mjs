@@ -7,7 +7,7 @@
  *    rediseño vigente del sitio y de las piezas de redes. Azul 152D60,
  *    acento verde azulado, resaltado amarillo, papel con trama, tarjetas
  *    blancas y notas a mano.
- *  - **Marca del titular** (tema con `familia`, hoy `liratida`): imita el
+ *  - **Marca del titular** (tema con `familia: 'titular'`, que llega con el contenido privado): imita el
  *    material aprobado del laboratorio. Héroe con degradado y empaque,
  *    etiqueta de sección en versalitas, títulos en dos pesos, pastillas de
  *    dosis, línea de momentos del día, información para prescribir y barra
@@ -52,7 +52,7 @@ const fuentesDeMarca = (raiz) => `
 `;
 
 const css = (raiz, f, acento, tema, social) => {
-  const marca = tema.familia === 'liratida';
+  const marca = tema.familia === 'titular';
   return `
 @font-face { font-family: 'Inter'; font-style: normal; font-weight: 100 900; src: url('${letra(raiz, 'inter-es.woff2')}') format('woff2'); }
 @font-face { font-family: 'Manrope'; font-style: normal; font-weight: 200 800; src: url('${letra(raiz, 'manrope-es.woff2')}') format('woff2'); }
@@ -327,7 +327,7 @@ export function html({ raiz, pieza, producto, acento, formato }) {
   const f = FORMATOS[formato];
   const social = formato === 'cuadrado' || formato === 'vertical';
   const tema = TEMAS[pieza.tema] || TEMAS.crema;
-  const marca = tema.familia === 'liratida';
+  const marca = tema.familia === 'titular';
   const aviso = pieza.aviso || AVISOS[pieza.publico];
 
   const cabezaMarca = `<div class="top">

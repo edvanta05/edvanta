@@ -73,9 +73,9 @@ Cuando el laboratorio entrega su manual y su material aprobado, la pieza puede l
 
 El control lo exige: un producto con `acento` propio solo admite piezas con `canal: 'restringido'`, y además solo las acepta si vienen de la carpeta privada.
 
-**LIRATIDA® de Pharmarket AI S.A.S.** es el primer caso. Su tema `liratida` usa los colores del sitio de marca y de la ficha comercial PM-CO-000001: morado `#332877`, magenta `#72277A`, turquesa `#22C3B8` y el degradado `#5A1F6E → #332877 → #0371B0`, con Poppins en los titulares y Plus Jakarta Sans en la lectura. Las fuentes se descargan a `salida/fuentes-marca/` y tampoco se versionan.
+La identidad del titular (tema, tipografías, contacto y acento) viaja en el mismo archivo privado, en el campo `marca`, y se registra al cargarlo. Ni el nombre de la marca ni sus datos se escriben en archivos versionados.
 
-Pendiente del titular: en todo el material recibido el registro aparece como «Reg. San. INVIMA [N.º]». Mientras no se complete, las piezas no pueden circular.
+**Regla de circulación.** Mientras el producto no tenga registro sanitario, sus piezas de visita no salen del equipo del titular. El aula lo exige al publicar un material (`api/lib/aula/materiales.js`).
 
 ## Colores: por qué las piezas abiertas no llevan la paleta del laboratorio
 
@@ -106,7 +106,7 @@ Mientras tanto, el acento es el verde azulado de Edvanta y el resto del color sa
 | Producto | Piezas | Estado |
 |---|---|---|
 | Liraglutida, molécula | 4 para pacientes y 2 para la carpeta de visita | **Borrador.** Falta la revisión clínica de Karla. |
-| LIRATIDA®, marca | 4 para la visita médica, en la carpeta privada | **Borrador.** Falta la revisión del titular y el número de registro. |
+| Marcas de titulares | En la carpeta privada, fuera del repositorio | Las lleva cada titular. |
 
 Las piezas de liraglutida toman sus datos de las clases ya escritas del curso para visitadores (`contenido/experiencias/liraglutida-visita-2/` y `liraglutida-visita-3/`) y de las fichas técnicas europeas publicadas por la AEMPS. En Colombia manda la información del registro sanitario de cada producto: esa comprobación sigue pendiente en el CUM del INVIMA.
 

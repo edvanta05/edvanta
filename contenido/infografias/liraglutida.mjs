@@ -48,7 +48,7 @@ export default {
         {
           tipo: 'datos',
           items: [
-            { valor: '13', unidad: 'horas', texto: 'Dura en tu cuerpo cerca de medio día.' },
+            { valor: '13', unidad: 'horas', texto: 'En ese tiempo tu cuerpo elimina cerca de la mitad de la dosis.' },
             { valor: '1', unidad: 'vez al día', texto: 'A cualquier hora, con o sin comida.' },
             { valor: '2 a 3', unidad: 'días', texto: 'Tarda en alcanzar su nivel estable.' },
           ],
@@ -87,7 +87,7 @@ export default {
         {
           tipo: 'regla',
           titulo: 'Cambia el sitio cada día',
-          texto: 'Rotar el sitio de inyección evita bultos en la piel. Si aparece uno, cuéntale a tu equipo de salud y no te inyectes ahí.',
+          texto: 'Rotar el sitio de inyección reduce el riesgo de bultos en la piel. Si aparece uno, cuéntale a tu equipo de salud y no te inyectes ahí.',
         },
       ],
       fuentes: [FICHA_DIABETES, 'Instrucciones de uso de la pluma precargada incluidas en la ficha técnica.'],
@@ -102,7 +102,7 @@ export default {
       formatos: ['web', 'cuadrado', 'vertical'],
       kicker: 'Usar bien la pluma',
       titulo: 'Frío, viaje y conservación',
-      bajada: 'La liraglutida es una proteína: el calor y el congelador la dañan sin que se note a simple vista.',
+      bajada: 'La liraglutida es un péptido, parecido a una proteína pequeña: el calor y el congelador la pueden dañar.',
       bloques: [
         {
           tipo: 'tarjetas',
@@ -110,7 +110,7 @@ export default {
             { titulo: 'Antes de abrirla', texto: 'En la nevera, entre 2 y 8 grados, lejos del congelador.', tono: 'bien' },
             { titulo: 'Ya en uso', texto: 'Hasta un mes por debajo de 30 grados o en la nevera, con el capuchón puesto.', tono: 'bien' },
             { titulo: 'Nunca', texto: 'No la congeles. Si se congeló, no la uses aunque se haya descongelado.', tono: 'alerta' },
-            { titulo: 'Míra la solución', texto: 'Si no está transparente e incolora, no la uses.', tono: 'alerta' },
+            { titulo: 'Mira la solución', texto: 'Si no está transparente e incolora, no la uses.', tono: 'alerta' },
           ],
         },
         {
@@ -125,8 +125,8 @@ export default {
           tipo: 'alerta',
           titulo: 'En la calle y de viaje',
           items: [
-            'La guantera del carro y el sol directo pasan de 30 grados en pocas horas.',
-            'Lleva la pluma contigo en una nevera portátil o en un termo, sin contacto con el hielo.',
+            'No la dejes en la guantera del carro ni al sol: allí puede pasar de 30 grados.',
+            'Si la llevas con frío, evita que toque el hielo: no se puede congelar.',
             'Compra siempre con fórmula médica y en un sitio autorizado: hay plumas falsificadas en venta por internet.',
           ],
         },
@@ -186,7 +186,7 @@ export default {
       formatos: ['a4', 'web'],
       kicker: 'Visita médica · información científica',
       titulo: 'Una molécula, dos esquemas de dosis',
-      bajada: 'La misma concentración de 6 mg/mL con dos fichas técnicas distintas. Confundirlas es el principal riesgo de error de medicación.',
+      bajada: 'La misma concentración de 6 mg/mL con dos fichas técnicas distintas. Nombrar la indicación evita confundir una dosis con la otra.',
       bloques: [
         {
           tipo: 'tabla',
@@ -239,7 +239,7 @@ export default {
           tipo: 'datos',
           items: [
             { valor: '5713', unidad: 'casos', texto: 'Con un solo agonista del receptor de GLP-1.' },
-            { valor: '79,9', unidad: '%', texto: 'Fueron errores terapéuticos, no sobredosis intencionales.' },
+            { valor: '79,9', unidad: '%', texto: 'Fueron errores terapéuticos.' },
             { valor: '85,6', unidad: '%', texto: 'Proporción de errores en los casos de liraglutida.' },
           ],
         },
@@ -264,9 +264,9 @@ export default {
         },
       ],
       fuentes: [
-        'Análisis de casos de agonistas del receptor de GLP-1 en centros toxicológicos de Estados Unidos, 2017 a 2022.',
+        'Gaw CE y otros. J Med Toxicol. 2024;20(2):193-204. doi 10.1007/s13181-024-00999-x.',
         FICHA_PESO,
-        'Colombia. Resolución 1403 de 2007, programa de farmacovigilancia y plazos de reporte.',
+        'INVIMA. Resolución 2024015321 de 2024: programa de farmacovigilancia y plazos de reporte.',
       ],
     },
   ],

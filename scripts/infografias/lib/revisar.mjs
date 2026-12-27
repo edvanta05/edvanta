@@ -27,6 +27,11 @@ export async function cargarProductos(soloProducto) {
       const slug = archivo.replace(/\.mjs$/, '');
       if (soloProducto && slug !== soloProducto) continue;
       const datos = (await import(pathToFileURL(path.join(dir, archivo)).href)).default;
+      // La identidad de un titular viaja con su contenido privado.
+      if (privado && datos.marca) {
+        TEMAS[datos.producto] = datos.marca.tema;
+        PRODUCTOS[datos.producto] = datos.marca.producto;
+      }
       salida.push({ ...datos, archivo, privado });
     }
   }
