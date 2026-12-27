@@ -1,6 +1,7 @@
 /** Concurso de artículos científicos: bases, plan, inscripción y entrega. */
 import { useState } from 'react';
-import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate } from '../navegacion';
+import { useSearchParams } from 'react-router-dom';
 import { ArrowRight, Check, ChevronDown, PencilLine, Send, Trophy, UsersRound } from 'lucide-react';
 import { get, post } from '../api';
 import { Campo, Carga, Casilla, cx, Falla, fechaLarga, haceCuanto, useAccion } from '../comunidad/piezas';

@@ -115,7 +115,10 @@ export async function audienciaDeResumen(db, { now = new Date() } = {}) {
   return jefes.map((j) => ({ ...j, clave: `${j.company_id}-${lunes}`, cifras: cifras.get(j.company_id) }));
 }
 
-const urlDelCurso = (siteUrl, f) => `${siteUrl}/aula/${f.slug || `curso/${f.course_id}`}`;
+// El equipo estudia en el campus de su institución, así que sus correos
+// llevan allá y no al aula del profesional (docs/aula/PROFESIONALES-E-INSTITUCIONES.md).
+const CAMPUS = '/campus';
+const urlDelCurso = (siteUrl, f) => `${siteUrl}${CAMPUS}/${f.slug || `curso/${f.course_id}`}`;
 
 /** Los datos del correo para una fila de la audiencia del equipo. */
 export const datosDelEquipo = (f, siteUrl) => ({
@@ -129,14 +132,14 @@ export const datosDelEquipo = (f, siteUrl) => ({
   total: f.lessons_required || 0,
   duracionMin: f.duration_minutes || 0,
   venceEl: f.due_at || null,
-  materialesUrl: f.hay_material ? `${siteUrl}/aula/materiales` : null,
+  materialesUrl: f.hay_material ? `${siteUrl}${CAMPUS}/materiales` : null,
   siteUrl,
 });
 
 export const datosDelResumen = (j, siteUrl) => ({
   nombre: j.first_name,
   empresa: j.empresa,
-  panelUrl: `${siteUrl}/aula/empresa`,
+  panelUrl: `${siteUrl}${CAMPUS}/equipo`,
   personas: j.cifras?.personas || 0,
   avance: j.cifras?.avance || 0,
   completados: j.cifras?.completados || 0,

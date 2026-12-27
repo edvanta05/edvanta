@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link, Navigate, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, Navigate, useNavigate } from '../navegacion';
+import { useLocation, useSearchParams } from 'react-router-dom';
 import { LogIn, MailCheck } from 'lucide-react';
 import { post } from '../api';
 import { AuthLayout } from '../layout/Shells';

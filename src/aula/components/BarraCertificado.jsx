@@ -10,7 +10,7 @@
  * curso no lo cobra.
  */
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import { Btn } from '../../components/edvanta/ui';
 import { cursoDelCertificado, estadoDelCertificado, estudiaGratis, medirActivar } from '../certificadoEstado';
 import { useComprarCurso } from '../../lib/useComprarCurso';

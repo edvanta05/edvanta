@@ -1,6 +1,7 @@
 /** Recursos: el texto para cada red y la imagen con QR de uno de tus enlaces. */
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link } from '../navegacion';
+import { useSearchParams } from 'react-router-dom';
 import { Copy, Download, ImageDown, Link2, Plus } from 'lucide-react';
 import { apiUrl } from '../../config/api';
 import { ESCUELAS } from '../../data/edvanta/escuelas';

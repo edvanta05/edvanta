@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from '../../navegacion';
 import { ArrowLeft } from 'lucide-react';
 
 /** Marco de una página interior del curso (evaluación, quiz, actividad o foro). */

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link } from '../../../navegacion';
+import { useParams } from 'react-router-dom';
 import {
   ArrowDown, ArrowUp, ChevronLeft, ChevronRight, Copy, Download, Eye, EyeOff, Pencil, Plus, Settings2, Trash2,
 } from 'lucide-react';

@@ -6,7 +6,7 @@
  * (con el plazo de su descuento) y lo lleva al carrito. Para los demás, lleva a «Tu certificado».
  */
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import { ArrowRight } from 'lucide-react';
 import { cursoDelCertificado, estadoDelCertificado, estudiaGratis, medirActivar } from '../certificadoEstado';
 import { ACOMPANAMIENTO } from '../../data/beneficiosCertificado';

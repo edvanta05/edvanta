@@ -10,7 +10,8 @@
  * Todo sale de /api/aula/admin/assist (api/lib/aula/assist.js).
  */
 import { useMemo, useState } from 'react';
-import { Link, Outlet, useSearchParams } from 'react-router-dom';
+import { Link } from '../../navegacion';
+import { Outlet, useSearchParams } from 'react-router-dom';
 import {
   Award, BadgeCheck, BookOpen, Briefcase, ClipboardCheck, Clock, CreditCard, GraduationCap, Hourglass, Inbox, KeyRound,
   Mail, MessageCircle, Percent, Search, Send, ShoppingCart, StickyNote, Target, TrendingUp, UserPlus, Users, Wallet,

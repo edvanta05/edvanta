@@ -1,9 +1,13 @@
 /**
  * Mi aula: el inicio de quien estudia. En orden: seguir donde quedó, sus
- * cursos, su ruta; y al lado la semana, el repaso, la próxima sesión de
- * estudio y lo último del muro.
+ * cursos, las guías de lo que estudia, su ruta y el catálogo.
  *
- * Son dos aulas en una (docs/aula/PROFESIONALES-E-INSTITUCIONES.md):
+ * A una sola columna, a propósito: el ancho es para mostrar y vender los
+ * cursos y las guías. Lo que acompañaba (metas, repaso, próxima sesión y
+ * lo último del muro) quedó guardado en comunidad/, listo para reusar.
+ *
+ * Esta misma página sirve a las dos aulas (docs/aula/PROFESIONALES-E-INSTITUCIONES.md),
+ * cada una en su dirección:
  *   · El profesional que estudia por su cuenta ve su ruta de carrera, sus
  *     cursos y el catálogo, con el camino a su certificado.
  *   · Quien llega por su institución ve primero la capacitación que ella
@@ -11,20 +15,20 @@
  *     «por tu cuenta», y no se mezcla con lo que pagó la institución.
  */
 import { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from '../navegacion';
 import {
-  ArrowRight, Award, BadgeCheck, Bookmark, BookOpen, Building2, Check, ClipboardList, FolderOpen, Lock, Play, Plus, Target, X,
+  ArrowRight, Award, BadgeCheck, Bookmark, BookOpen, Building2, Check, ClipboardList, FolderOpen, Lock, Play, Target,
 } from 'lucide-react';
 import { del, fileUrl, get, patch, post, put } from '../api';
 import {
-  Anillo, Avatar, Barra, Carga, carreraDe, cx, diaCorto, Falla, fechaCorta, hora, Pestanas, useAccion, Vacio,
+  Barra, Carga, carreraDe, cx, Falla, fechaCorta, Pestanas, useAccion, Vacio,
 } from '../comunidad/piezas';
-import Repaso from '../comunidad/Repaso';
 import { useAsync } from '../hooks';
 import { fmtDate, fmtMinutes, plural } from '../labels';
 import { datosDeAfiliado } from '../../lib/afiliado';
 import { rutaEnAula } from '../rutas';
 import { useAulaSession } from '../session';
+import GuiasParaTi from '../comunidad/GuiasParaTi';
 
 const PORTADA = '/img/fotos/profesionales-estudiando-con-laptop-800.webp';
 const portadaDe = (c) => (c.coverFileId ? fileUrl(c.coverFileId) : c.coverUrl) || PORTADA;
@@ -126,13 +130,16 @@ const RUTA = [
   ['Competencias', Target], ['Formación', BookOpen], ['Práctica', ClipboardList], ['Evidencia', Award],
 ];
 
-function MiRuta({ carrera, cursos, respondidas, certificados }) {
+function MiRuta({ carrera, cursos, practicas, certificados }) {
   const c = carreraDe(carrera);
-  const hechos = [Boolean(c), cursos.some((x) => x.status === 'completado'), respondidas > 0, certificados > 0];
+  // «Práctica» se marcaba solo con el repaso de un minuto. Como esa tarjeta
+  // ya no está en el aula, la señal que el estudiante sí puede conseguir es
+  // la constancia de un proyecto; un repaso anterior también cuenta.
+  const hechos = [Boolean(c), cursos.some((x) => x.status === 'completado'), practicas > 0, certificados > 0];
   const textos = [
     c ? 'Definidas' : 'Elige tu carrera',
     hechos[1] ? 'Curso terminado' : cursos.length ? 'En curso' : 'Empieza un curso',
-    'Exámenes y casos',
+    hechos[2] ? 'Proyecto con constancia' : 'Entrega un proyecto',
     hechos[3] ? 'Certificado y perfil' : 'Tu primer certificado',
   ];
   const actual = hechos.indexOf(false);
@@ -146,94 +153,6 @@ function MiRuta({ carrera, cursos, respondidas, certificados }) {
           return <li key={titulo} className={cx(hechos[i] ? 'ok' : i === actual && 'ac')}><Cual className="i" aria-hidden="true" /><b>{titulo}</b><span>{textos[i]}</span></li>;
         })}
       </ol>
-    </section>
-  );
-}
-
-function MiSemana({ semana, alCambiar }) {
-  const [texto, setTexto] = useState('');
-  const [abierto, setAbierto] = useState(false);
-  const { ocupado, error, correr } = useAccion();
-  const cambiar = (fn) => correr(async () => { alCambiar(await fn()); });
-  const agregar = (e) => {
-    e.preventDefault();
-    if (!texto.trim()) return;
-    cambiar(async () => { const s = await post('/perfil/metas', { texto: texto.trim() }); setTexto(''); setAbierto(false); return s; });
-  };
-  return (
-    <section className="cd">
-      <div className="rg">
-        <Anillo hechas={semana.hechas} total={semana.total} />
-        <div><h2>Mi semana</h2><p>{semana.hechas} de {semana.total} metas cumplidas</p></div>
-      </div>
-      <ul className="tk">
-        {semana.items.map((m) => (
-          <li key={m.id}>
-            {m.automatica ? (
-              // Las de Edvanta se cumplen solas al hacer la actividad.
-              m.enlace && !m.hecha
-                ? (m.enlace.startsWith('#')
-                  ? <a className="meta" href={m.enlace}><i /><span>{m.texto}</span></a>
-                  : <Link className="meta" to={m.enlace}><i /><span>{m.texto}</span></Link>)
-                : <span className={cx('meta', m.hecha && 'on')}><i>{m.hecha && <Check className="i" aria-hidden="true" />}</i><span>{m.texto}</span>{m.hecha && <span className="sr-only"> (cumplida)</span>}</span>
-            ) : (
-              <>
-                <button type="button" role="checkbox" aria-checked={m.hecha} className={m.hecha ? 'on' : undefined} disabled={ocupado} onClick={() => cambiar(() => patch(`/perfil/metas/${m.id}`, { hecha: !m.hecha }))}>
-                  <i><Check className="i" aria-hidden="true" /></i><span>{m.texto}</span>
-                </button>
-                <button type="button" className="quitar" aria-label={`Quitar la meta: ${m.texto}`} disabled={ocupado} onClick={() => cambiar(() => del(`/perfil/metas/${m.id}`))}><X className="i" aria-hidden="true" /></button>
-              </>
-            )}
-          </li>
-        ))}
-      </ul>
-      {semana.puedeAgregar && (abierto ? (
-        <form className="fld corto" onSubmit={agregar}>
-          <input autoFocus aria-label="Nueva meta de esta semana" placeholder="Por ejemplo, leer un artículo" maxLength={120} value={texto} onChange={(e) => setTexto(e.target.value)} />
-          <button className="go" type="submit" aria-label="Agregar meta" disabled={ocupado}><Plus className="i" aria-hidden="true" /></button>
-        </form>
-      ) : <button type="button" className="lkb" onClick={() => setAbierto(true)}><Plus className="i" aria-hidden="true" />Agregar una meta</button>)}
-      <Falla>{error}</Falla>
-    </section>
-  );
-}
-
-function EnElMuro() {
-  const muro = useAsync(({ signal }) => get('/muro', { signal }), []);
-  return (
-    <section className="cd">
-      <h2>En el muro</h2>
-      <Carga estado={muro} etiqueta="Cargando el muro" filas={2}>
-        {({ items }) => (items.length ? (
-          <ul className="mm">
-            {items.slice(0, 2).map((p) => (
-              <li key={p.id}><Avatar iniciales={p.autor.iniciales} foto={p.autor.foto} tam={44} />
-                <Link to={`/aula/muro?p=${p.id}`}><b>{p.autor.nombre}</b><span className="dos">{p.cuerpo}</span></Link>
-              </li>
-            ))}
-          </ul>
-        ) : <p>Todavía no hay publicaciones. Haz la primera pregunta a tus colegas.</p>)}
-      </Carga>
-      <Link className="lk" to="/aula/muro">Abrir el muro<ArrowRight className="i" aria-hidden="true" /></Link>
-    </section>
-  );
-}
-
-function ProximaSesion({ sesion }) {
-  if (!sesion) {
-    return (
-      <section className="cd">
-        <h2>Estudia en compañía</h2>
-        <p>Entra a una sala: cada una tiene su chat, sus archivos y sus sesiones de estudio.</p>
-        <Link className="lk" to="/aula/salas">Ver las salas<ArrowRight className="i" aria-hidden="true" /></Link>
-      </section>
-    );
-  }
-  const falta = new Date(sesion.iniciaEl) - Date.now();
-  return (
-    <section className="cd nx">
-      <span className="fe"><b>{falta < 6 * 86_400_000 ? diaCorto(sesion.iniciaEl) : fechaCorta(sesion.iniciaEl)}</b>{hora(sesion.iniciaEl)}</span>
-      <div><small>Próxima sesión de estudio · {sesion.sala}</small><h3>{sesion.titulo}</h3><Link className="lk" to={`/aula/salas/${sesion.salaId}`}>Ir a la sala<ArrowRight className="i" aria-hidden="true" /></Link></div>
     </section>
   );
 }
@@ -292,10 +211,9 @@ export default function MiAula() {
       : 'Te doy la bienvenida a Edvanta. Elige tu primer curso y, si no sabes por cuál empezar, escríbeme y te oriento.';
 
   return (
-    <main className="bd">
+    <main className="bd mi-aula">
       <section className="hi"><div><h1>Hola, <em>{user.firstName}</em></h1><p>{saludo}</p></div></section>
-      <div className="c2">
-        <div className="cl">
+      <div className="cl">
           <Falla>{error}</Falla>
           <Carga estado={cursos} etiqueta="Cargando tus cursos">
             {() => (
@@ -319,9 +237,13 @@ export default function MiAula() {
               </>
             )}
           </Carga>
+          {cursos.data && <GuiasParaTi cursos={mios} carrera={carrera} />}
           {/* La ruta de carrera es del profesional: al equipo lo guía el plan de su institución. */}
           {!esEquipo && perfil.data && cursos.data && (
-            <MiRuta carrera={carrera} cursos={mios} respondidas={semana.data?.repaso.vistas.length || 0} certificados={perfil.data.certificados.length} />
+            <MiRuta
+              carrera={carrera} cursos={mios} certificados={perfil.data.certificados.length}
+              practicas={(semana.data?.repaso.vistas.length || 0) + perfil.data.constancias.length}
+            />
           )}
           {nuevos.length > 0 && (
             <section>
@@ -331,19 +253,6 @@ export default function MiAula() {
               {nuevos.length > 6 && !todos && <button type="button" className="btn o mas" onClick={() => setTodos(true)}>Ver los {nuevos.length} cursos</button>}
             </section>
           )}
-        </div>
-        <aside className="rl" aria-label="Tu semana y tu comunidad">
-          <Carga estado={semana} etiqueta="Cargando tu semana">
-            {(s) => (
-              <>
-                <MiSemana semana={s.semana} alCambiar={(n) => semana.setData((x) => ({ ...x, semana: n }))} />
-                {(perfil.data || perfil.error) && <Repaso repaso={s.repaso} carrera={carrera} />}
-                <ProximaSesion sesion={s.proximaSesion} />
-              </>
-            )}
-          </Carga>
-          <EnElMuro />
-        </aside>
       </div>
     </main>
   );

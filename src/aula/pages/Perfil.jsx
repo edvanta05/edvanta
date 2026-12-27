@@ -5,7 +5,8 @@
  * lado, la visibilidad, el nivel del perfil y a quién más seguir.
  */
 import { useEffect, useRef, useState } from 'react';
-import { Link, useParams, useSearchParams } from 'react-router-dom';
+import { Link } from '../navegacion';
+import { useParams, useSearchParams } from 'react-router-dom';
 import {
   ArrowLeft, ArrowRight, BarChart3, Briefcase, ChevronDown, Eye, EyeOff, FileText, Lock, Newspaper, Plus, ShieldCheck, Stethoscope,
   Target, UserCheck, UserPlus, UserRound, Users,

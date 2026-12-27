@@ -3,7 +3,8 @@
  * equipo. Lo que cada quien puede hacer lo decide el servidor (`puedo`).
  */
 import { useEffect, useRef, useState } from 'react';
-import { Link, useParams, useSearchParams } from 'react-router-dom';
+import { Link } from '../navegacion';
+import { useParams, useSearchParams } from 'react-router-dom';
 import {
   ArrowLeft, ArrowRight, Award, Check, FlaskConical, Newspaper, PencilLine, Plus, Send, ShieldCheck, Stethoscope, Trash2, UsersRound, X,
 } from 'lucide-react';

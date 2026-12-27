@@ -7,7 +7,7 @@
  * ordena y se dice en palabras.
  */
 import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../../navegacion';
 import {
   CalendarClock, CheckCircle2, ChevronDown, ClipboardCheck, FileText, Layers, MessagesSquare, PartyPopper, Scale,
 } from 'lucide-react';

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../../../navegacion';
 import { AlertTriangle, CheckCircle2, Rocket, XCircle } from 'lucide-react';
 import { get, post } from '../../../api';
 import { useAsync } from '../../../hooks';

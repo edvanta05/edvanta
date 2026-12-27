@@ -60,7 +60,7 @@ const comoEntrar = (correo) => pasos([
 ]);
 
 export const PLANTILLAS_EQUIPO = {
-  'equipo-bienvenida': ({ nombre, correo, curso, siteUrl, cursoUrl = `${siteUrl}/aula`, empresa, clases, duracionMin, venceEl, materialesUrl }) => ({
+  'equipo-bienvenida': ({ nombre, correo, curso, siteUrl, cursoUrl = `${siteUrl}/campus`, empresa, clases, duracionMin, venceEl, materialesUrl }) => ({
     asunto: conNombre(nombre, `tu capacitación ${empresa ? `en ${empresa} ` : ''}ya está lista`),
     pre: `${curso}: ${clases ? `${clases} clases` : 'tu curso'}, con certificado incluido.`,
     hero: {
@@ -88,7 +88,7 @@ export const PLANTILLAS_EQUIPO = {
     opciones: opcionesDelEquipo(nombre, curso, empresa),
   }),
 
-  'equipo-sin-empezar': ({ nombre, correo, curso, siteUrl, cursoUrl = `${siteUrl}/aula`, empresa, venceEl }) => ({
+  'equipo-sin-empezar': ({ nombre, correo, curso, siteUrl, cursoUrl = `${siteUrl}/campus`, empresa, venceEl }) => ({
     asunto: conNombre(nombre, `tu curso ${empresa ? `de ${empresa}` : 'de tu institución'} te espera`),
     pre: 'La primera clase toma unos minutos. Empieza hoy.',
     hero: {
@@ -107,7 +107,7 @@ export const PLANTILLAS_EQUIPO = {
     opciones: opcionesDelEquipo(nombre, curso, empresa),
   }),
 
-  'equipo-fecha-limite': ({ nombre, curso, siteUrl, cursoUrl = `${siteUrl}/aula`, empresa, venceEl, hechas = 0, total = 0 }) => {
+  'equipo-fecha-limite': ({ nombre, curso, siteUrl, cursoUrl = `${siteUrl}/campus`, empresa, venceEl, hechas = 0, total = 0 }) => {
     const faltan = Math.max(0, Number(total) - Number(hechas));
     return {
       asunto: conNombre(nombre, `tu curso ${curso} vence el ${fecha(venceEl)}`),
@@ -129,7 +129,7 @@ export const PLANTILLAS_EQUIPO = {
     };
   },
 
-  'equipo-retomar': ({ nombre, curso, siteUrl, cursoUrl = `${siteUrl}/aula`, empresa, hechas = 0, total = 0, venceEl }) => ({
+  'equipo-retomar': ({ nombre, curso, siteUrl, cursoUrl = `${siteUrl}/campus`, empresa, hechas = 0, total = 0, venceEl }) => ({
     asunto: conNombre(nombre, `sigue donde quedaste en ${curso}`),
     pre: total ? `Llevas ${hechas} de ${total} clases.` : 'Retoma tu capacitación.',
     hero: {
@@ -170,7 +170,7 @@ export const PLANTILLAS_EQUIPO = {
     opciones: opcionesDelEquipo(nombre, curso, empresa),
   }),
 
-  'empresa-resumen': ({ nombre, empresa, siteUrl, panelUrl = `${siteUrl}/aula/empresa`, personas = 0, avance = 0, completados = 0, inscripciones = 0, sinIniciar = 0, atrasados = 0, certificados = 0 }) => ({
+  'empresa-resumen': ({ nombre, empresa, siteUrl, panelUrl = `${siteUrl}/campus/equipo`, personas = 0, avance = 0, completados = 0, inscripciones = 0, sinIniciar = 0, atrasados = 0, certificados = 0 }) => ({
     asunto: conNombre(nombre, `así va la capacitación ${empresa ? `de ${empresa}` : 'de tu equipo'} esta semana`),
     pre: `${completados} de ${inscripciones} cursos completados. Avance promedio: ${Math.round(avance)} %.`,
     hero: {

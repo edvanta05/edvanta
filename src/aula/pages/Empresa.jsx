@@ -11,7 +11,7 @@
  * ============================================================
  */
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import {
   BadgeCheck, BarChart3, Clock, Download, FolderOpen, Inbox, Users,
 } from 'lucide-react';

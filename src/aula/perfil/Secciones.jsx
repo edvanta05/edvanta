@@ -5,7 +5,7 @@
  * el perfil propio (con lápiz y «+») y para el de un colega.
  */
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import {
   ArrowRight, Award, BadgeCheck, Briefcase, Camera, Check, GraduationCap, Languages, MapPin, MessageSquare, PencilLine, Plus, ThumbsUp, Users,
 } from 'lucide-react';
