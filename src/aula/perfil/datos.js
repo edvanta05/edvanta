@@ -73,7 +73,7 @@ export function pasosDelPerfil(d) {
     { clave: 'experiencia', texto: 'Experiencia', hecho: d.experiencia.length > 0 },
     { clave: 'educacion', texto: 'Educación', hecho: d.educacion.length > 0 },
     { clave: 'aptitudes', texto: 'Tres aptitudes', hecho: d.aptitudes.length >= 3 },
-    { clave: 'portada', texto: 'Foto de portada', hecho: Boolean(p.portadaId) },
+    { clave: 'portada', texto: 'Portada', hecho: Boolean(p.portadaId || p.portadaLista) },
     { clave: 'ciudad', texto: 'Ciudad', hecho: Boolean(p.ciudad) },
     { clave: 'visible', texto: 'Perfil visible para colegas', hecho: p.visible },
   ];

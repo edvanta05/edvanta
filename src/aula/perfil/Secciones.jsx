@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { fileUrl, get, put } from '../api';
 import { Avatar, Carga, cx, fechaLarga, haceCuanto, useAccion } from '../comunidad/piezas';
+import { fotoDePortada, tienePortada } from './portadaDelPerfil';
 import { compacto } from '../comunidad/red';
 import { useAsync } from '../hooks';
 import { plural } from '../labels';
@@ -61,9 +62,9 @@ export function Cabecera({ d, propio, alFoto, alPortada, alEditar, acciones, avi
   const estudio = d.educacion?.[0];
   return (
     <section className="cd pf-top" aria-label={`Perfil de ${d.nombre}`}>
-      <div className={cx('pf-portada', !d.portadaId && 'pf-portada-v')}>
-        {d.portadaId && <img src={fileUrl(d.portadaId)} alt="" width="1584" height="396" />}
-        {propio && <button type="button" className="pf-cam pf-cam-p" onClick={alPortada} aria-label="Editar foto de portada" title="Editar foto de portada"><Camera className="i" aria-hidden="true" /></button>}
+      <div className={cx('pf-portada', !tienePortada(d) && 'pf-portada-v')}>
+        {tienePortada(d) && <img src={fotoDePortada(d.portadaId, d.portadaLista)} alt="" width="1600" height="400" />}
+        {propio && <button type="button" className="pf-cam pf-cam-p" onClick={alPortada} aria-label="Elegir portada" title="Elegir portada"><Camera className="i" aria-hidden="true" /></button>}
       </div>
       <div className="pf-cuerpo">
         <div className="pf-foto">

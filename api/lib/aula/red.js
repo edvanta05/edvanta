@@ -11,6 +11,7 @@ import { badRequest, bogotaDayStart, bogotaYmd, forbidden, int, notFound } from 
 import { AREAS, lunesDe, nombrePublico, sumarDias } from './comunidad.js';
 import { NOMBRE_AREA, REACCIONES } from './muro.js';
 import { notify } from './notify.js';
+import { PORTADAS_LISTAS } from './portadas.js';
 
 const DIA = 86_400_000;
 export const MINIMO_GRUPO = 3;
@@ -304,7 +305,7 @@ export async function inicio(db, user, now = new Date()) {
   const [yo, areas, racha] = await Promise.all([
     one(
       db,
-      `SELECT u.first_name, u.last_name, p.titular, p.carrera_objetivo, COALESCE(p.visible, FALSE) AS visible, p.foto_id, p.portada_id,
+      `SELECT u.first_name, u.last_name, p.titular, p.carrera_objetivo, COALESCE(p.visible, FALSE) AS visible, p.foto_id, p.portada_id, p.portada_lista,
               (SELECT count(*)::int FROM aula_seguimientos WHERE seguido_id = u.id) AS seguidores,
               (SELECT count(*)::int FROM aula_seguimientos WHERE seguidor_id = u.id) AS siguiendo,
               (SELECT count(*)::int FROM aula_muro WHERE user_id = u.id AND retirada_at IS NULL) AS publicaciones,
@@ -337,6 +338,7 @@ export async function inicio(db, user, now = new Date()) {
       iniciales: iniciales(yo.first_name, yo.last_name),
       foto: yo.foto_id ?? null,
       portada: yo.portada_id ?? null,
+      portadaLista: !yo.portada_id && PORTADAS_LISTAS.includes(yo.portada_lista) ? yo.portada_lista : null,
       titular: yo.titular || '',
       perfilVisible: yo.visible,
       seguidores: yo.seguidores,
