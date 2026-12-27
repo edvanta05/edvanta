@@ -41,9 +41,11 @@ export function BotonCertificado({ certificado: c, ruta, className = 'bt w', ori
 
 export function TarjetaCertificado({ certificado: c, ruta, cursoSlug }) {
   const p = c.pago;
+  // Lo pagó la institución: se dice que va incluido y no se le vende nada.
+  const incluido = p?.estado === 'institucion';
   return (
     <>
-      <h2>{c.emitido ? 'Tu certificado está listo' : c.gratis ? ACOMPANAMIENTO.titulo : 'Certifica lo que aprendes'}</h2>
+      <h2>{c.emitido ? 'Tu certificado está listo' : incluido ? 'Certificado incluido' : c.gratis ? ACOMPANAMIENTO.titulo : 'Certifica lo que aprendes'}</h2>
       {c.gratis ? (
         <>
           <p>{ACOMPANAMIENTO.texto}</p>
@@ -54,7 +56,11 @@ export function TarjetaCertificado({ certificado: c, ruta, cursoSlug }) {
           </span>
         </>
       ) : (
-        <p>{c.emitido ? 'Descárgalo o compártelo cuando lo necesites.' : 'Al completar el curso emites tu certificado verificable.'}</p>
+        <p>{c.emitido
+          ? 'Descárgalo o compártelo cuando lo necesites.'
+          : incluido
+            ? 'Va incluido en la capacitación de tu institución: al completar el curso lo emites, verificable con código y QR.'
+            : 'Al completar el curso emites tu certificado verificable.'}</p>
       )}
       <BotonCertificado certificado={c} ruta={ruta} className="bt p" origen="aula_lateral" />
     </>

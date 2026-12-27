@@ -11,6 +11,7 @@
  * ============================================================
  */
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
   BadgeCheck, BarChart3, Clock, Download, FolderOpen, Inbox, Users,
 } from 'lucide-react';
@@ -130,7 +131,13 @@ export default function Empresa() {
                       {c.kind === 'empresa' ? 'Privado de tu empresa' : 'Del catálogo de Edvanta'} · {plural(c.inscripciones, 'inscrito')} · {plural(c.completados, 'completado')}
                     </span>
                   </span>
-                  <Barra valor={c.avance} etiqueta={`Avance en ${c.title}`} />
+                  <span className="flex items-center gap-3">
+                    <Barra valor={c.avance} etiqueta={`Avance en ${c.title}`} />
+                    {/* Quien administra puede tomar el curso privado para saber qué estudia su equipo. */}
+                    {c.kind === 'empresa' && c.status === 'publicado' && (
+                      <Link className="text-sm font-semibold text-[var(--aula-primary)] underline" to={`/aula/curso/${c.id}`}>Ver el curso</Link>
+                    )}
+                  </span>
                 </li>
               ))}
             </ul>

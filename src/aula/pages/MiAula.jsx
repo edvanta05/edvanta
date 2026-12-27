@@ -2,11 +2,18 @@
  * Mi aula: el inicio de quien estudia. En orden: seguir donde quedó, sus
  * cursos, su ruta; y al lado la semana, el repaso, la próxima sesión de
  * estudio y lo último del muro.
+ *
+ * Son dos aulas en una (docs/aula/PROFESIONALES-E-INSTITUCIONES.md):
+ *   · El profesional que estudia por su cuenta ve su ruta de carrera, sus
+ *     cursos y el catálogo, con el camino a su certificado.
+ *   · Quien llega por su institución ve primero la capacitación que ella
+ *     le asignó, con el certificado incluido. El catálogo queda abajo,
+ *     «por tu cuenta», y no se mezcla con lo que pagó la institución.
  */
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
-  ArrowRight, Award, Bookmark, BookOpen, Check, ClipboardList, Lock, Play, Plus, Target, X,
+  ArrowRight, Award, BadgeCheck, Bookmark, BookOpen, Building2, Check, ClipboardList, FolderOpen, Lock, Play, Plus, Target, X,
 } from 'lucide-react';
 import { del, fileUrl, get, patch, post, put } from '../api';
 import {
@@ -56,6 +63,7 @@ function MiCurso({ curso }) {
     <>
       <img src={portadaDe(curso)} onError={aLaPortada} width="640" height="360" loading="lazy" alt="" />
       <div>
+        {curso.institucional && <span className="lb"><BadgeCheck className="i" aria-hidden="true" />Certificado incluido</span>}
         <h3>{curso.title}</h3>
         <span className="pr"><Barra valor={curso.progressPct} etiqueta={`Avance en ${curso.title}`} />
           <small>{clases(curso)}{curso.dueAt && curso.status !== 'completado' ? ` · hasta el ${fmtDate(curso.dueAt)}` : ''}</small>
@@ -85,6 +93,32 @@ function CursoNuevo({ curso, guardado, alGuardar, alEmpezar, ocupado }) {
         </div>
       </div>
     </article>
+  );
+}
+
+/** La capacitación que asignó la institución: cuánto lleva y qué sigue. */
+function MiCapacitacion({ empresa, cursos }) {
+  const hechos = cursos.filter((c) => c.status === 'completado').length;
+  const pendientes = cursos.filter((c) => c.status !== 'completado');
+  const proxima = pendientes.map((c) => c.dueAt).filter(Boolean).sort()[0] || null;
+  const titulo = empresa ? `Tu capacitación en ${empresa}` : 'Tu capacitación';
+  if (!cursos.length) {
+    return (
+      <Vacio icono={Building2} titulo={titulo}>
+        Cuando tu institución te asigne un curso, aparece aquí con su certificado incluido.
+      </Vacio>
+    );
+  }
+  return (
+    <section className="cap">
+      <div className="h0"><h2>{titulo}</h2><Link className="lk" to="/aula/materiales"><FolderOpen className="i" aria-hidden="true" />Material de campo</Link></div>
+      <ul className="cap-r" aria-label="Resumen de tu capacitación">
+        <li><b>{hechos} de {cursos.length}</b><span>{cursos.length === 1 ? 'Curso completado' : 'Cursos completados'}</span></li>
+        <li><b>{proxima ? fmtDate(proxima) : 'A tu ritmo'}</b><span>{proxima ? 'Próxima fecha límite' : 'Sin fecha límite'}</span></li>
+        <li><b><BadgeCheck className="i" aria-hidden="true" />Incluido</b><span>Certificado de cada curso</span></li>
+      </ul>
+      <div className="g3">{cursos.map((c) => <MiCurso key={c.enrollmentId} curso={c} />)}</div>
+    </section>
   );
 }
 
@@ -210,6 +244,10 @@ export default function MiAula() {
   const { user } = useAulaSession();
   const navigate = useNavigate();
   const cursos = useAsync(({ signal }) => get('/me/courses', { signal }), []);
+  // Quien pertenece a una institución: su nombre para hablarle como equipo.
+  const esEquipo = Boolean(user.companyId);
+  const inst = useAsync(({ signal }) => (esEquipo ? get('/me/institucion', { signal }) : Promise.resolve(null)), [esEquipo]);
+  const empresa = inst.data?.institucion?.nombre || null;
   const catalogo = useAsync(({ signal }) => get('/me/catalog', { signal }), []);
   const semana = useAsync(({ signal }) => get('/perfil/semana', { signal }), []);
   const perfil = useAsync(({ signal }) => get('/perfil', { signal }), []);
@@ -218,10 +256,13 @@ export default function MiAula() {
   const [abriendo, setAbriendo] = useState(null);
   const { error, setError } = useAccion();
 
-  const mios = cursos.data || [];
+  const todosMios = cursos.data || [];
+  // Al equipo de una institución, su capacitación va aparte de lo suyo.
+  const deLaInstitucion = esEquipo ? todosMios.filter((c) => c.institucional) : [];
+  const mios = esEquipo ? todosMios.filter((c) => !c.institucional) : todosMios;
   const nuevos = catalogo.data || [];
   const guardados = semana.data?.guardados || [];
-  const actual = cursoActual(mios);
+  const actual = cursoActual(deLaInstitucion) || cursoActual(mios);
   const enCurso = mios.filter((c) => c.status !== 'completado');
   const terminados = mios.filter((c) => c.status === 'completado');
   const carrera = perfil.data?.perfil.carreraObjetivo || null;
@@ -244,9 +285,11 @@ export default function MiAula() {
   const tarjetaNueva = (c) => <CursoNuevo key={c.courseId} curso={c} guardado={guardados.includes(c.courseId)} alGuardar={guardar} alEmpezar={empezar} ocupado={abriendo === c.courseId} />;
   const deGuardados = guardados.map((id) => mios.find((c) => c.courseId === id) || nuevos.find((c) => c.courseId === id)).filter(Boolean);
 
-  const saludo = mios.length
-    ? 'Qué bueno verte de nuevo. Sigue donde ibas y, si algo te frena, escríbeme.'
-    : 'Te doy la bienvenida a Edvanta. Elige tu primer curso y, si no sabes por cuál empezar, escríbeme y te oriento.';
+  const saludo = esEquipo
+    ? `Aquí está la capacitación que ${empresa || 'tu institución'} preparó para ti. Sigue las clases en orden y, si algo te frena, escríbenos.`
+    : mios.length
+      ? 'Qué bueno verte de nuevo. Sigue donde ibas y, si algo te frena, escríbeme.'
+      : 'Te doy la bienvenida a Edvanta. Elige tu primer curso y, si no sabes por cuál empezar, escríbeme y te oriento.';
 
   return (
     <main className="bd">
@@ -258,9 +301,10 @@ export default function MiAula() {
             {() => (
               <>
                 {actual && <Continuar curso={actual} />}
+                {esEquipo && <MiCapacitacion empresa={empresa} cursos={deLaInstitucion} />}
                 {mios.length > 0 && (
                   <section>
-                    <div className="h0"><h2>Mis cursos</h2><Pestanas etiqueta="Estado de mis cursos" items={VISTAS} activa={vista} alCambiar={setVista} /></div>
+                    <div className="h0"><h2>{esEquipo ? 'Mis cursos por mi cuenta' : 'Mis cursos'}</h2><Pestanas etiqueta="Estado de mis cursos" items={VISTAS} activa={vista} alCambiar={setVista} /></div>
                     {vista === 'curso' && (enCurso.length
                       ? <div className="g3">{enCurso.map((c) => <MiCurso key={c.enrollmentId} curso={c} />)}</div>
                       : <Vacio icono={BookOpen} titulo="Terminaste todo lo que empezaste">Elige abajo tu próximo curso.</Vacio>)}
@@ -275,12 +319,14 @@ export default function MiAula() {
               </>
             )}
           </Carga>
-          {perfil.data && cursos.data && (
+          {/* La ruta de carrera es del profesional: al equipo lo guía el plan de su institución. */}
+          {!esEquipo && perfil.data && cursos.data && (
             <MiRuta carrera={carrera} cursos={mios} respondidas={semana.data?.repaso.vistas.length || 0} certificados={perfil.data.certificados.length} />
           )}
           {nuevos.length > 0 && (
             <section>
-              <div className="h0"><h2>{mios.length ? 'Más cursos para ti' : 'Cursos para empezar'}</h2><Link className="lk" to="/cursos">Ver el catálogo completo<ArrowRight className="i" aria-hidden="true" /></Link></div>
+              <div className="h0"><h2>{esEquipo ? 'Cursos de Edvanta por tu cuenta' : mios.length ? 'Más cursos para ti' : 'Cursos para empezar'}</h2><Link className="lk" to="/cursos">Ver el catálogo completo<ArrowRight className="i" aria-hidden="true" /></Link></div>
+              {esEquipo && <p className="cap-n">Son aparte de tu capacitación: te inscribes gratis y, si quieres su certificado, lo pagas tú.</p>}
               <div className="g3">{(todos ? nuevos : nuevos.slice(0, 6)).map(tarjetaNueva)}</div>
               {nuevos.length > 6 && !todos && <button type="button" className="btn o mas" onClick={() => setTodos(true)}>Ver los {nuevos.length} cursos</button>}
             </section>

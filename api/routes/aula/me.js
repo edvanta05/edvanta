@@ -108,7 +108,7 @@ export function meRouter(deps = {}) {
       `SELECT e.id AS enrollment_id, e.course_id, e.effective_status, e.progress_pct,
               e.lessons_done, e.lessons_required, e.assessments_passed, e.assessments_required,
               e.activities_approved, e.activities_required, e.due_at, e.starts_at,
-              e.last_access_at, e.completed_at, e.course_version_id,
+              e.last_access_at, e.completed_at, e.course_version_id, e.assignment_id,
               c.title, c.short_description, c.cover_file_id, c.cover_url, c.kind, c.category, c.duration_minutes,
               c.status AS course_status, c.deleted_at AS course_deleted_at, c.current_version_id,
               c.available_from, c.available_until, co.name AS company_name,
@@ -135,6 +135,9 @@ export function meRouter(deps = {}) {
         kind: r.kind,
         category: r.category,
         companyName: r.company_name,
+        // Lo asignó su institución: el certificado va incluido y no se le
+        // vende nada dentro de ese curso (docs/aula/PROFESIONALES-E-INSTITUCIONES.md).
+        institucional: r.assignment_id != null,
         durationMinutes: r.duration_minutes,
         status: r.effective_status,
         progressPct: r.progress_pct,
@@ -148,6 +151,21 @@ export function meRouter(deps = {}) {
         closedMessage: closed?.message || null,
       };
     }));
+  }));
+
+  // La institución de quien estudia, para que el aula le hable como parte
+  // de su equipo y no como cliente suelto. null si estudia por su cuenta.
+  router.get('/institucion', route(async (req, res) => {
+    const { db, user } = req.aula;
+    const [fila] = await many(
+      db,
+      `SELECT co.id, co.name
+         FROM aula_users u
+         JOIN aula_companies co ON co.id = u.company_id AND co.deleted_at IS NULL
+        WHERE u.id = $1`,
+      [user.id],
+    );
+    res.json({ institucion: fila ? { id: fila.id, nombre: fila.name } : null });
   }));
 
   // ── Aula de un curso ──────────────────────────────────────

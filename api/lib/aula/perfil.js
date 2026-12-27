@@ -496,8 +496,10 @@ export async function semanaDe(db, user, now) {
     ),
     many(db, 'SELECT id, texto, hecha_at FROM aula_metas WHERE user_id = $1 AND semana = $2 ORDER BY id', [user.id, lunes]),
   ]);
+  // La carrera objetivo es del profesional que estudia por su cuenta: al
+  // equipo de una institución lo guía el plan que ella le asignó.
   const items = [
-    { id: 'carrera', texto: 'Elegir mi carrera objetivo', hecha: auto.carrera, automatica: true, enlace: '/aula/perfil' },
+    ...(user.companyId ? [] : [{ id: 'carrera', texto: 'Elegir mi carrera objetivo', hecha: auto.carrera, automatica: true, enlace: '/aula/perfil' }]),
     { id: 'clase', texto: 'Terminar una clase', hecha: auto.clase, automatica: true, enlace: null },
     { id: 'repaso', texto: 'Hacer un repaso de un minuto', hecha: auto.repaso, automatica: true, enlace: '#repaso' },
     { id: 'aporte', texto: 'Preguntar o responder en el muro o en una sala', hecha: auto.aporte, automatica: true, enlace: '/aula/muro' },

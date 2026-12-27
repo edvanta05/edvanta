@@ -31,8 +31,9 @@ export const pesos = (n) => `$${Number(n).toLocaleString('es-CO')} COP`;
 
 /**
  * Estado del pago del certificado de una persona en un curso.
- *  sin_costo   → el curso no cobra el certificado.
- *  institucion → la matrícula vino de una asignación institucional.
+ *  sin_costo   → el curso no cobra el certificado y la persona llegó por su cuenta.
+ *  institucion → la matrícula vino de una asignación institucional (cobre o
+ *                no el curso): el aula le dice que va incluido.
  *  pagado      → hay un pago aprobado.
  *  pendiente   → se inició un pago que Mercado Pago aún no confirma.
  *  sin_pagar   → nada de lo anterior.
@@ -41,7 +42,7 @@ export async function pagoDelCertificado(db, userId, curso, matricula = null, ct
   // El precio que paga esta persona (país, plazo de la oferta): precio-certificado.js.
   const oferta = precioDelCertificado(curso, { pais: ctx.pais || null, inscritoEl: matricula?.assigned_at || null, ahora: ctx.ahora || new Date() });
   const precio = oferta.precio;
-  if (precio <= 0) return { requerido: false, precio: 0, estado: 'sin_costo' };
+  if (precio <= 0) return { requerido: false, precio: 0, estado: matricula?.assignment_id ? 'institucion' : 'sin_costo' };
   // El precio de lista y el plazo solo viajan cuando hay una oferta real.
   const extra = {
     ...(!oferta.lista ? {} : { lista: oferta.lista, descuentoPct: oferta.descuentoPct, conDescuento: oferta.conDescuento, venceEl: oferta.venceEl }),
