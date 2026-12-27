@@ -108,24 +108,30 @@ export function secretoDeDescargas(env = process.env) {
 
 const firma = (texto, secreto) => crypto.createHmac('sha256', secreto).update(texto).digest('base64url');
 
-/** Token de descarga: pago y ebook, firmados. */
+/**
+ * Token de descarga: pago y ebook, firmados. `pago` es el número del pago
+ * de Mercado Pago, o «p<id>» para una orden de PayPal (paypal_ordenes.id).
+ */
 export function firmarDescarga({ pago, id }, secreto = secretoDeDescargas()) {
   if (!secreto) return null;
-  const cuerpo = `${Number(pago)}.${String(id)}`;
+  const p = /^p\d{1,20}$/.test(String(pago)) ? String(pago) : String(Number(pago));
+  const cuerpo = `${p}.${String(id)}`;
   return `${cuerpo}.${firma(cuerpo, secreto)}`;
 }
 
-/** { pago, id } si el token es válido; null si no. */
+/** { pago, id, proveedor } si el token es válido; null si no. */
 export function leerDescarga(token, secreto = secretoDeDescargas()) {
   if (!secreto) return null;
-  const m = /^(\d{1,20})\.([a-z0-9-]{1,160})\.([A-Za-z0-9_-]{43})$/.exec(String(token || ''));
+  const m = /^(p?\d{1,20})\.([a-z0-9-]{1,160})\.([A-Za-z0-9_-]{43})$/.exec(String(token || ''));
   if (!m) return null;
   const [, pago, id, dada] = m;
   const esperada = firma(`${pago}.${id}`, secreto);
   const a = Buffer.from(dada);
   const b = Buffer.from(esperada);
   if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return null;
-  return { pago: Number(pago), id };
+  return pago.startsWith('p')
+    ? { pago: Number(pago.slice(1)), id, proveedor: 'paypal' }
+    : { pago: Number(pago), id };
 }
 
 /* ── Código de subida desde el panel del Aula ───────────────── */
@@ -168,6 +174,16 @@ export function codigoDeSubidaValido(codigo, ahora = Date.now(), secreto = secre
 export function enlaceDeDescarga({ sitio, pago, id }, secreto = secretoDeDescargas()) {
   const t = firmarDescarga({ pago, id }, secreto);
   return t ? `${String(sitio).replace(/\/+$/, '')}/api/ebooks/descargar?t=${encodeURIComponent(t)}` : null;
+}
+
+/** ¿Esta orden de PayPal (fila de paypal_ordenes) pagó este ebook y sigue vigente? */
+export function ordenPayPalIncluye(orden, id) {
+  if (!orden || !['completada', 'reembolso_parcial'].includes(orden.estado)) return false;
+  let items = orden.items;
+  if (typeof items === 'string') {
+    try { items = JSON.parse(items); } catch { items = []; }
+  }
+  return Array.isArray(items) && items.some((i) => String(i?.id) === String(id));
 }
 
 /** ¿Este pedido (fila de orders) pagó este ebook? */

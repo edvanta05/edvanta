@@ -6,12 +6,15 @@
  *  - sin aceptar los términos no se crea la orden;
  *  - solo quien pagó puede capturar su orden desde el aula;
  *  - la captura COMPLETED aprueba el curso (una sola vez);
- *  - el webhook sin firma verificada no aprueba nada.
+ *  - el webhook sin firma verificada no aprueba nada;
+ *  - los pagos de antes de la migración 292 se siguen aprobando.
+ * El resto de la tienda (ebooks, guías, reembolsos) está en paypal-tienda.test.js.
  */
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { seedUser, startTestApp } from './helpers.js';
 import { crearClientePayPal, cuerpoDeOrden, precioUsd, resumenDeOrden } from '../lib/paypal.js';
 import { crearWebhookPayPal } from '../routes/paypal-webhook.js';
+import { crearSimuladorPayPal } from './paypal-simulador.js';
 
 describe('PayPal: cliente y orden', () => {
   it('precio fijo en dólares según la oferta o la lista en pesos', () => {
@@ -36,40 +39,25 @@ describe('PayPal: cliente y orden', () => {
       const responder = (j, status = 200) => ({ ok: status < 400, status, text: async () => JSON.stringify(j) });
       if (url.endsWith('/v1/oauth2/token')) return responder({ access_token: 'tok', expires_in: 3600 });
       if (url.endsWith('/v2/checkout/orders')) return responder({ id: 'ORD123456', status: 'PAYER_ACTION_REQUIRED', links: [{ rel: 'payer-action', href: 'https://sandbox.paypal.com/checkoutnow?token=ORD123456' }] });
-      if (url.endsWith('/capture')) return responder({ id: 'ORD123456', status: 'COMPLETED', purchase_units: [{ payments: { captures: [{ id: 'CAP9', status: 'COMPLETED', custom_id: 'ref-1', amount: { value: '15.00' } }] } }] });
+      if (url.endsWith('/capture')) return responder({ id: 'ORD123456', status: 'COMPLETED', purchase_units: [{ payments: { captures: [{ id: 'CAP9', status: 'COMPLETED', custom_id: 'ref-1', amount: { currency_code: 'USD', value: '15.00' } }] } }] });
       return responder({}, 404);
     };
     const cli = crearClientePayPal({ env: { PAYPAL_CLIENT_ID: 'id', PAYPAL_CLIENT_SECRET: 's' }, fetchFn });
     expect(cli.ambiente).toBe('sandbox');
-    expect(await cli.crearOrden({})).toEqual({ id: 'ORD123456', estado: 'PAYER_ACTION_REQUIRED', aprobarUrl: 'https://sandbox.paypal.com/checkoutnow?token=ORD123456' });
-    expect(await cli.capturarOrden('ORD123456')).toEqual({ estado: 'COMPLETED', capturaId: 'CAP9', referencia: 'ref-1', monto: 15 });
+    expect(await cli.crearOrden({})).toMatchObject({ id: 'ORD123456', estado: 'PAYER_ACTION_REQUIRED', aprobarUrl: 'https://sandbox.paypal.com/checkoutnow?token=ORD123456' });
+    expect(resumenDeOrden(await cli.capturarOrden('ORD123456'))).toMatchObject({ estado: 'COMPLETED', capturaId: 'CAP9', referencia: 'ref-1', monto: 15, moneda: 'USD' });
     expect(llamadas[0][0]).toBe('https://api-m.sandbox.paypal.com/v1/oauth2/token');
     expect(llamadas.filter(([u]) => u.endsWith('/token'))).toHaveLength(1);
     expect(crearClientePayPal({ env: {} })).toBeNull();
     expect(crearClientePayPal({ env: { PAYPAL_CLIENT_ID: 'a', PAYPAL_CLIENT_SECRET: 'b', PAYPAL_ENV: 'live' }, fetchFn }).ambiente).toBe('live');
-    expect(resumenDeOrden(null)).toEqual({ estado: null, capturaId: null, referencia: null, monto: null });
+    expect(resumenDeOrden(null)).toMatchObject({ estado: null, capturaId: null, referencia: null, monto: null });
   });
 });
 
 describe('PayPal en el aula', () => {
   let t;
   let curso;
-  const ordenes = [];
-  const capturadas = new Set();
-  const paypal = {
-    ambiente: 'sandbox',
-    async crearOrden(cuerpo) {
-      ordenes.push(cuerpo);
-      const id = `ORDEN${String(ordenes.length).padStart(6, '0')}`;
-      return { id, estado: 'PAYER_ACTION_REQUIRED', aprobarUrl: `https://sandbox.paypal.test/checkoutnow?token=${id}` };
-    },
-    async capturarOrden(id) {
-      const n = Number(id.replace('ORDEN', ''));
-      capturadas.add(id);
-      return { estado: 'COMPLETED', capturaId: `CAP${n}`, referencia: ordenes[n - 1].purchase_units[0].custom_id, monto: 15 };
-    },
-    async verificarAviso(headers) { return headers['paypal-transmission-sig'] === 'firma-buena'; },
-  };
+  const paypal = crearSimuladorPayPal();
 
   const participante = async (email) => {
     const u = await seedUser(t.db, { email, firstName: 'Ana', lastName: 'Ruiz' });
@@ -79,6 +67,7 @@ describe('PayPal en el aula', () => {
   };
 
   beforeAll(async () => {
+    process.env.JWT_SECRET ||= 'secreto-de-prueba';
     t = await startTestApp({ paypal });
     const admin = await seedUser(t.db, { email: 'admin@edvanta.co', role: 'admin' });
     const a = t.client();
@@ -99,8 +88,8 @@ describe('PayPal en el aula', () => {
     const r = await c.post('/me/paypal/orden', { items: [{ id: `certificado-${curso.id}`, price: 1 }], volverA: '/aula/x/certificado', aceptaTerminos: true });
     expect(r.status).toBe(201);
     expect(r.data).toMatchObject({ moneda: 'USD', total: 15 });
-    expect(r.data.aprobarUrl).toMatch(/^https:\/\/sandbox\.paypal\.test\//);
-    expect(ordenes.at(-1).payment_source.paypal.experience_context.return_url).toBe('https://aula.test/aula/x/certificado?paypal=retorno');
+    expect(r.data.aprobarUrl).toMatch(/^https:\/\/www\.sandbox\.paypal\.com\//);
+    expect(paypal.ordenes.get(r.data.ordenId)._cuerpo.payment_source.paypal.experience_context.return_url).toBe('https://aula.test/aula/x/certificado?paypal=retorno');
     const { rows } = await t.db.query("SELECT status, source, currency_id, amount FROM aula_certificate_payments WHERE user_id = $1", [u.id]);
     expect(rows).toEqual([expect.objectContaining({ status: 'pendiente', source: 'paypal', currency_id: 'USD' })]);
     expect(Number(rows[0].amount)).toBe(15);
@@ -111,29 +100,51 @@ describe('PayPal en el aula', () => {
     const orden = (await c.post('/me/paypal/orden', { items: [{ id: `certificado-${curso.id}` }], aceptaTerminos: true })).data;
     const otra = await participante('otra@correo.co');
     expect((await otra.c.post('/me/paypal/capturar', { ordenId: orden.ordenId })).status).toBe(404);
+    paypal.aprobar(orden.ordenId);
     const cap = await c.post('/me/paypal/capturar', { ordenId: orden.ordenId });
-    expect(cap.data).toEqual({ estado: 'COMPLETED', aprobados: 1 });
+    expect(cap.data).toMatchObject({ estado: 'COMPLETED', aprobados: 1 });
     const otraVez = await c.post('/me/paypal/capturar', { ordenId: orden.ordenId });
     expect(otraVez.data.aprobados).toBe(0);
     const { rows } = await t.db.query("SELECT status, provider_payment_id FROM aula_certificate_payments WHERE user_id = $1 AND status = 'aprobado'", [u.id]);
-    expect(rows).toEqual([{ status: 'aprobado', provider_payment_id: expect.stringMatching(/^CAP\d+$/) }]);
+    expect(rows).toEqual([{ status: 'aprobado', provider_payment_id: expect.stringMatching(/^CAP/) }]);
     expect(t.mails.some((m) => m.to === 'luz@correo.co')).toBe(true);
   });
 
   it('el webhook sin firma verificada no aprueba; con firma, aprueba al que no volvió', async () => {
     const { u, c } = await participante('sinvolver@correo.co');
     const orden = (await c.post('/me/paypal/orden', { items: [{ id: `certificado-${curso.id}` }], aceptaTerminos: true })).data;
-    const n = Number(orden.ordenId.replace('ORDEN', ''));
-    const evento = { event_type: 'PAYMENT.CAPTURE.COMPLETED', resource: { id: `CAP${n}`, status: 'COMPLETED', custom_id: ordenes[n - 1].purchase_units[0].custom_id } };
+    paypal.aprobar(orden.ordenId);
+    const evento = paypal.evento('CHECKOUT.ORDER.APPROVED', orden.ordenId);
     const respuesta = () => { const r = { code: null, status(c2) { r.code = c2; return r; }, send() { return r; } }; return r; };
-    const ruta = crearWebhookPayPal({ paypal, db: t.db, log: { log() {}, error() {} } });
+    const ruta = crearWebhookPayPal({ paypal, db: t.db, mailer: { send: async () => true }, log: { log() {}, error() {}, warn() {}, info() {} } });
     const mala = respuesta();
-    await ruta({ headers: { 'paypal-transmission-sig': 'falsa' }, body: evento }, mala);
+    await ruta({ headers: { 'paypal-transmission-sig': 'falsa' }, body: Buffer.from(JSON.stringify(evento)) }, mala);
     expect(mala.code).toBe(400);
+    expect((await t.db.query('SELECT status FROM aula_certificate_payments WHERE user_id = $1', [u.id])).rows.map((r) => r.status)).toEqual(['pendiente']);
     const buena = respuesta();
-    await ruta({ headers: { 'paypal-transmission-sig': 'firma-buena' }, body: evento }, buena);
+    await ruta({ headers: { 'paypal-transmission-sig': 'firma-valida' }, body: Buffer.from(JSON.stringify(evento)) }, buena);
     expect(buena.code).toBe(200);
     const { rows } = await t.db.query("SELECT status FROM aula_certificate_payments WHERE user_id = $1", [u.id]);
     expect(rows.map((r) => r.status)).toEqual(['aprobado']);
+  });
+
+  it('un pago de curso de antes de la migración 292 se aprueba como siempre (aviso firmado)', async () => {
+    const { u } = await participante('antigua@correo.co');
+    await t.db.query(
+      `INSERT INTO aula_certificate_payments (user_id, course_id, status, source, amount, currency_id, external_reference, provider_payment_id)
+       VALUES ($1, $2, 'pendiente', 'paypal', 15, 'USD', 'ref-antigua-1', 'orden:ANTIGUA0001')`,
+      [u.id, curso.id],
+    );
+    const evento = {
+      id: 'WH-ANTIGUA-1', event_type: 'PAYMENT.CAPTURE.COMPLETED',
+      resource: { id: 'CAPANTIGUA1', status: 'COMPLETED', custom_id: 'ref-antigua-1', supplementary_data: { related_ids: { order_id: 'ANTIGUA0001' } } },
+    };
+    const respuesta = () => { const r = { code: null, body: null, status(c2) { r.code = c2; return r; }, send(b) { r.body = b; return r; } }; return r; };
+    const ruta = crearWebhookPayPal({ paypal, db: t.db, mailer: { send: async () => true }, log: { log() {}, error() {}, warn() {}, info() {} } });
+    const r = respuesta();
+    await ruta({ headers: { 'paypal-transmission-sig': 'firma-valida' }, body: Buffer.from(JSON.stringify(evento)) }, r);
+    expect([r.code, r.body]).toEqual([200, 'legado_aprobado']);
+    const { rows } = await t.db.query('SELECT status FROM aula_certificate_payments WHERE user_id = $1', [u.id]);
+    expect(rows.map((x) => x.status)).toEqual(['aprobado']);
   });
 });

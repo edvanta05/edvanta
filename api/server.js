@@ -8,6 +8,7 @@
  *    GET  /api/health/db             healthcheck que valida DB
  *    POST /api/create-preference     Mercado Pago: crear preferencia
  *    POST /api/mp-webhook            Mercado Pago: webhook
+ *    POST /api/paypal-webhook        PayPal: webhook (firma verificada)
  *    POST /api/lead-capture          Captación de leads
  *    GET  /api/list-orders           Admin: listar/buscar órdenes
  *
@@ -30,6 +31,8 @@ import { CANDADOS, conCandado } from './lib/candado.js';
 import { createPreferenceRoute } from './routes/create-preference.js';
 import { mpWebhookRoute } from './routes/mp-webhook.js';
 import { crearWebhookPayPal } from './routes/paypal-webhook.js';
+import { crearClientePayPal } from './lib/paypal.js';
+import { conciliarPayPal } from './lib/paypal-tienda.js';
 import { leadCaptureRoute } from './routes/lead-capture.js';
 import { leadEventsRoute } from './routes/lead-events.js';
 import { listOrdersRoute } from './routes/list-orders.js';
@@ -110,7 +113,8 @@ app.disable('x-powered-by');
 // El aula trae su propio parser (contenidos más largos y subidas por partes).
 // Los eventos de correo (Resend, Brevo) llegan crudos: firma y huella del cuerpo exacto.
 const jsonSmall = express.json({ limit: '128kb' });
-const conParserPropio = (p) => p.startsWith('/api/aula/') || p.startsWith('/api/correos/eventos') || p.startsWith('/api/correos/brevo');
+// El aviso de PayPal también: su firma se verifica con el cuerpo tal como llegó.
+const conParserPropio = (p) => p.startsWith('/api/aula/') || p.startsWith('/api/correos/eventos') || p.startsWith('/api/correos/brevo') || p === '/api/paypal-webhook';
 app.use((req, res, next) => (conParserPropio(req.path) ? next() : jsonSmall(req, res, next)));
 
 app.use(cors({
@@ -198,9 +202,14 @@ app.get('/api/health', (_req, res) => {
     mercado_pago_webhook_firma: process.env.MP_WEBHOOK_SECRET ? 'configured' : 'missing',
     mercado_pago_iva_cero: /^(si|sí|1|true)$/i.test(String(process.env.MP_IVA_CERO || '').trim()) ? 'si' : 'no',
     // PayPal (lib/paypal.js): solo si está y en qué ambiente, nunca las claves.
+    // Cada variable por separado: así se sabe cuál falta. Si las credenciales
+    // son de otro ambiente, lo dice /api/aula/admin/paypal/diagnostico.
     paypal: process.env.PAYPAL_CLIENT_ID && process.env.PAYPAL_CLIENT_SECRET ? 'configured' : 'missing',
     paypal_modo: String(process.env.PAYPAL_ENV || '').trim().toLowerCase() === 'live' ? 'live' : 'sandbox',
+    paypal_client_id: process.env.PAYPAL_CLIENT_ID ? 'configured' : 'missing',
+    paypal_client_secret: process.env.PAYPAL_CLIENT_SECRET ? 'configured' : 'missing',
     paypal_webhook: process.env.PAYPAL_WEBHOOK_ID ? 'configured' : 'missing',
+    paypal_merchant_id: process.env.PAYPAL_MERCHANT_ID ? 'configured' : 'missing',
     // Quién envía los correos (lib/correo.js): Brevo; Resend solo de respaldo.
     correo: proveedorDeCorreo() || 'missing',
     brevo_webhook: process.env.BREVO_WEBHOOK_TOKEN ? 'configured' : 'missing',
@@ -254,8 +263,6 @@ app.get('/api/health/db', async (_req, res) => {
 // ── Rutas de negocio ─────────────────────────────────────────
 app.post('/api/create-preference', createPreferenceRoute);
 app.post('/api/mp-webhook',         mpWebhookRoute);
-// PayPal (lib/paypal.js): respaldo del pago del curso en USD.
-app.post('/api/paypal-webhook',     crearWebhookPayPal());
 app.post('/api/lead-capture',       leadCaptureRoute);
 app.post('/api/lead-events',        leadEventsRoute);
 app.get('/api/list-orders',         listOrdersRoute);
@@ -453,7 +460,12 @@ app.use('/api/aula', createAulaRouter({
   // A dónde llega el aviso de cada solicitud de la web (opcional).
   notifyEmail: process.env.NOTIFY_EMAIL || null,
   mailer: aulaMailer,
+  apiUrl: process.env.API_URL || null,
 }));
+
+// PayPal (lib/paypal-tienda.js): avisos firmados de órdenes, capturas,
+// reembolsos y contracargos. Cuerpo crudo: la firma se verifica con él.
+app.post('/api/paypal-webhook', express.raw({ type: '*/*', limit: '256kb' }), crearWebhookPayPal({ db: aulaDb, mailer: aulaMailer }));
 
 // Ventas de guías: Hotmart avisa compras, reembolsos y carritos
 // abandonados (HOTMART_HOTTOK en Coolify; ver routes/hotmart-webhook.js).
@@ -664,6 +676,28 @@ async function start() {
     };
     setTimeout(vueltaPanel, 9 * 60 * 1000);
     setInterval(vueltaPanel, 60 * 60 * 1000);
+  }
+
+  // PayPal: cada 15 minutos pone al día las órdenes que quedaron a medias
+  // (conexión cortada, aviso perdido, correo que no salió) y cierra las
+  // vencidas (lib/paypal-tienda.js, conciliarPayPal). Un proceso a la vez.
+  // Solo con PayPal configurado; PAYPAL_CONCILIACION=apagada la detiene.
+  if (process.env.DATABASE_URL && process.env.PAYPAL_CONCILIACION !== 'apagada') {
+    const vueltaPayPal = async () => {
+      const cliente = crearClientePayPal();
+      if (!cliente) return;
+      try {
+        const { corrio, resultado } = await conCandado(pool, CANDADOS.PAYPAL, () => conciliarPayPal(aulaDb, {
+          paypal: cliente,
+          entrega: { mailer: aulaMailer, siteUrl: SITIO_PUBLICO, apiUrl: process.env.API_URL || null },
+        }));
+        if (corrio && resultado?.revisadas) console.log(JSON.stringify({ level: 'info', msg: 'Conciliación de PayPal', ...resultado }));
+      } catch (e) {
+        console.error(JSON.stringify({ level: 'error', msg: 'Falló la conciliación de PayPal', error: e.message }));
+      }
+    };
+    setTimeout(vueltaPayPal, 4 * 60 * 1000);
+    setInterval(vueltaPayPal, 15 * 60 * 1000);
   }
 
   // CRM de contactos (lib/aula/crm-contactos.js): cada hora consolida las

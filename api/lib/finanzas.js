@@ -81,7 +81,23 @@ const SQL_ORDENES = `
      AND NOT (x.certs = 0 AND x.otros = 0 AND o.external_reference IS NOT NULL AND EXISTS (
        SELECT 1 FROM aula_certificate_payments p WHERE p.external_reference = o.external_reference))`;
 
-const SQL_VENTAS = (conOrdenes) => `
+// Ebooks y guías pagados con PayPal (lib/paypal-tienda.js), en USD. Los
+// cursos de esas órdenes ya están en certificados (source = 'paypal').
+const SQL_PAYPAL = `
+  SELECT 'tienda' AS linea, 'pp' || o.id::text AS ref, o.completada_el AS fecha,
+         COALESCE(x.nombres, 'Compra con PayPal') AS producto, lower(o.correo) AS correo, NULL AS nombre,
+         CASE WHEN x.usd = o.total_usd THEN GREATEST(x.usd - o.monto_reembolsado, 0) ELSE x.usd END AS valor,
+         'USD' AS moneda, 'paypal' AS medio
+    FROM paypal_ordenes o
+   CROSS JOIN LATERAL (
+     SELECT string_agg(i->>'nombre', ' + ') AS nombres,
+            COALESCE(sum(CASE WHEN i->>'usd' ~ '^[0-9]+([.][0-9]+)?$' THEN (i->>'usd')::numeric ELSE 0 END), 0) AS usd
+       FROM jsonb_array_elements(CASE WHEN jsonb_typeof(o.items) = 'array' THEN o.items ELSE '[]'::jsonb END) i
+      WHERE COALESCE(i->>'tipo', '') <> 'curso'
+   ) x
+   WHERE o.estado IN ('completada', 'reembolso_parcial') AND o.completada_el IS NOT NULL AND x.usd > 0`;
+
+const SQL_VENTAS = (conOrdenes, conPayPal = false) => `
   SELECT 'certificados' AS linea, p.id::text AS ref, p.approved_at AS fecha, c.title AS producto,
          lower(u.email) AS correo, NULLIF(btrim(concat_ws(' ', u.first_name, u.last_name)), '') AS nombre,
          p.amount AS valor, upper(p.currency_id) AS moneda, p.source AS medio
@@ -96,15 +112,16 @@ const SQL_VENTAS = (conOrdenes) => `
   UNION ALL
   SELECT 'servicios', s.id::text, s.vendida_el, s.servicio, s.correo, s.nombre, s.valor, upper(s.moneda), 'whatsapp'
     FROM ventas_servicios s WHERE s.anulada_el IS NULL
-  ${conOrdenes ? `UNION ALL ${SQL_ORDENES}` : ''}`;
+  ${conOrdenes ? `UNION ALL ${SQL_ORDENES}` : ''}
+  ${conPayPal ? `UNION ALL ${SQL_PAYPAL}` : ''}`;
 
 /** Cada venta de [desde, hasta), de la más antigua a la más nueva. */
 export async function leerVentas(db, { desde, hasta }) {
   // La tienda antigua (orders) puede no existir en una base nueva del aula.
-  const { hay } = await one(db, "SELECT to_regclass('public.orders') IS NOT NULL AS hay");
+  const { hay, paypal } = await one(db, "SELECT to_regclass('public.orders') IS NOT NULL AS hay, to_regclass('public.paypal_ordenes') IS NOT NULL AS paypal");
   const filas = await many(
     db,
-    `SELECT * FROM (${SQL_VENTAS(hay)}) v WHERE v.fecha >= $1 AND v.fecha < $2 ORDER BY v.fecha, v.linea, v.ref`,
+    `SELECT * FROM (${SQL_VENTAS(hay, paypal)}) v WHERE v.fecha >= $1 AND v.fecha < $2 ORDER BY v.fecha, v.linea, v.ref`,
     [desde, hasta],
   );
   return filas.map((f) => ({

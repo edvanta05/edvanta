@@ -384,7 +384,7 @@ Backend runtime:
 - `MP_ACCESS_TOKEN` (`TEST-…` test, `APP_USR-…` production; `/api/health` shows `mercado_pago_modo`)
 - `MP_WEBHOOK_SECRET` (Mercado Pago app > Webhooks > Configurar notificaciones; validates `x-signature`)
 - `MP_IVA_CERO` (optional, `si` = send IVA 0 in preferences; tax decision for the owner)
-- `PAYPAL_ENV` (`sandbox` | `live`), `PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET`, `PAYPAL_WEBHOOK_ID`, `PAYPAL_USD_OFERTA` (15), `PAYPAL_USD_LISTA` (50). These enable PayPal for courses in USD (`api/lib/paypal.js`, `/api/aula/me/paypal/*`, `/api/paypal-webhook`). The button is hidden while the client id or secret is missing.
+- `PAYPAL_ENV` (`sandbox` | `live`), `PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET` (server only), `PAYPAL_WEBHOOK_ID`, `PAYPAL_MERCHANT_ID` (recommended), `PAYPAL_USD_OFERTA` (15), `PAYPAL_USD_LISTA` (50), `PAYPAL_CONVERSION` (`apagada` = no TRM conversion), `PAYPAL_CONCILIACION` (`apagada` = no 15-min reconciliation). PayPal (USD) charges courses, ebooks and guides with files: `api/lib/paypal-tienda.js`, `/api/aula/paypal/*`, `/api/paypal-webhook` (register `https://api.edvanta.co/api/paypal-webhook`). USD prices: `paypal_precios_usd`, fixed course price, or COP / official TRM (fails closed). The button is hidden while the client id or secret is missing. See `docs/PAYPAL.md`.
 - `BREVO_API_KEY` (or `RESEND_API_KEY` as fallback), `BREVO_WEBHOOK_TOKEN`
 - `FROM_EMAIL`
 - `NOTIFY_EMAIL`

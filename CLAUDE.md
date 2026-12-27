@@ -18,6 +18,7 @@ Production target: `https://edvanta.co`.
 - Backend: Node 20 + Express in `api/`.
 - Database: PostgreSQL with `orders` table.
 - Payments: Mercado Pago through `api/routes/create-preference.js`.
+- PayPal (USD, all chargeable products): `api/lib/paypal-tienda.js`, `api/routes/aula/paypal.js`, webhook `https://api.edvanta.co/api/paypal-webhook`. See `docs/PAYPAL.md`.
 - Webhook: `api/routes/mp-webhook.js`.
 - Emails: Brevo via `api/lib/correo.js` (Resend only as fallback). Events webhook: `/api/correos/brevo`.
 - Deploy: Coolify Docker Compose using `docker-compose.yaml`.

@@ -15,11 +15,13 @@ import { many, one } from './db.js';
 import { AulaError, badRequest, notFound, normalizeEmail } from './http.js';
 import { getServerProduct } from '../catalog.js';
 import { SIN_ENTREGA, tieneEntrega } from '../descargas.js';
+import { esEbook, pdfListo } from '../ebooks.js';
 import { precioDelCertificado } from '../precio-certificado.js';
 import {
   CATEGORIA_CURSO, CATEGORIA_DIGITAL, crearConMedio, DESCRIPTOR, impuestosMP, itemMP, pagadorMP,
 } from '../mp-preferencia.js';
-import { cuerpoDeOrden, payPalActivo, precioUsd } from '../paypal.js';
+import { payPalActivo, resumenDeOrden } from '../paypal.js';
+import { precioEnDolares } from '../paypal-precios.js';
 
 export const PREFIJO_CERTIFICADO = 'certificado-';
 const ID_CERTIFICADO = /^certificado-(\d{1,12})$/;
@@ -42,9 +44,12 @@ export async function pagoDelCertificado(db, userId, curso, matricula = null, ct
   // El precio de lista y el plazo solo viajan cuando hay una oferta real.
   const extra = {
     ...(!oferta.lista ? {} : { lista: oferta.lista, descuentoPct: oferta.descuentoPct, conDescuento: oferta.conDescuento, venceEl: oferta.venceEl }),
-    // PayPal cobra en dólares (lib/paypal.js); el botón sale solo si está configurado.
-    ...(payPalActivo() ? { paypal: { activo: true, usd: precioUsd(precio) } } : {}),
   };
+  // PayPal cobra en dólares (lib/paypal-precios.js); el botón sale solo si está configurado.
+  if (payPalActivo()) {
+    const enUsd = await precioEnDolares(db, { id: `${PREFIJO_CERTIFICADO}${curso.id}`, cop: precio, curso: true });
+    if (enUsd) extra.paypal = { activo: true, usd: enUsd.usd };
+  }
   if (matricula?.assignment_id) return { requerido: false, precio, ...extra, estado: 'institucion' };
   const fila = await one(
     db,
@@ -115,7 +120,9 @@ export async function resolverCarrito(db, user, rawItems, ctx = {}) {
     const producto = getServerProduct(id);
     if (!producto) throw badRequest(`Producto no disponible: ${id || '(sin id)'}`, { field: 'items' });
     // Sin archivo que entregar no se cobra; y un archivo se compra una vez.
-    if (!tieneEntrega(producto.id)) throw new AulaError(409, 'sin_entrega', SIN_ENTREGA(producto.name));
+    // Los ebooks, si su PDF ya está en el almacenamiento privado (lib/ebooks.js).
+    const listo = esEbook(producto.id) ? await pdfListo(producto.id) : tieneEntrega(producto.id);
+    if (!listo) throw new AulaError(409, 'sin_entrega', SIN_ENTREGA(producto.name));
     if (vistos.has(producto.id)) continue;
     vistos.add(producto.id);
     items.push(itemMP({
@@ -214,58 +221,10 @@ export async function iniciarPago(db, user, rawItems, { crearPreferencia, siteUr
 }
 
 /**
- * Pago del curso con PayPal, en dólares (lib/paypal.js). Mismas reglas
- * que Mercado Pago: precio del servidor y aceptación expresa de los
- * términos. Por ahora solo cursos con certificado (las guías se venden
- * en pesos con Mercado Pago o en Hotmart).
- */
-export async function iniciarPagoPayPal(db, user, rawItems, { paypal, siteUrl, volverA, pais = null, aceptaTerminos = false, ip = null, env = process.env } = {}) {
-  if (!paypal) {
-    throw new AulaError(503, 'paypal_inactivo', 'El pago con PayPal aún no está activo. Usa Mercado Pago o escríbenos por WhatsApp.');
-  }
-  const { items, certificados, productos } = await resolverCarrito(db, user, rawItems, { pais });
-  if (productos.length || !certificados.length) {
-    throw badRequest('Con PayPal, por ahora, solo se pagan cursos con certificado.', { field: 'items' });
-  }
-  if (aceptaTerminos !== true) {
-    throw badRequest('Para comprar el curso, acepta los términos y que el acceso empiece de inmediato.', { field: 'aceptaTerminos' });
-  }
-  const referencia = randomUUID();
-  const volver = rutaSegura(volverA);
-  const url = (estado) => `${siteUrl}${volver}${volver.includes('?') ? '&' : '?'}paypal=${estado}`;
-  const itemsUsd = items.map((i) => ({ ...i, usd: precioUsd(i.unit_price, env) }));
-  const orden = await paypal.crearOrden(
-    cuerpoDeOrden({ referencia, items: itemsUsd, returnUrl: url('retorno'), cancelUrl: url('cancelado') }),
-    { idempotencia: referencia },
-  );
-  if (!orden?.id || !orden?.aprobarUrl) throw new AulaError(502, 'paypal_error', 'PayPal no respondió. Intenta de nuevo en unos minutos.');
-
-  const aceptacion = `Términos ${VERSION_TERMINOS} aceptados el ${new Date().toISOString()}: ${TEXTO_ACEPTACION}`;
-  await db.tx(async (tx) => {
-    for (const c of certificados) {
-      const usdDelCurso = itemsUsd.find((i) => i.id === `${PREFIJO_CERTIFICADO}${c.courseId}`)?.usd ?? null;
-      const fila = await one(
-        tx,
-        `INSERT INTO aula_certificate_payments (user_id, course_id, status, source, amount, currency_id, external_reference, provider_payment_id, note)
-         VALUES ($1, $2, 'pendiente', 'paypal', $3, 'USD', $4, $5, $6)
-         RETURNING id`,
-        [user.id, c.courseId, usdDelCurso, referencia, `orden:${orden.id}`, aceptacion.slice(0, 500)],
-      );
-      await audit(tx, {
-        actor: user, action: 'pago.aceptacion', entityType: 'certificado', entityId: fila?.id ?? null, courseId: c.courseId,
-        summary: `Compra del curso con PayPal (USD ${usdDelCurso}): ${TEXTO_ACEPTACION}`.slice(0, 500),
-        after: { version: VERSION_TERMINOS, referencia, proveedor: 'paypal' }, ip,
-      });
-    }
-  });
-  const total = itemsUsd.reduce((s, i) => s + i.usd * i.quantity, 0);
-  return { aprobarUrl: orden.aprobarUrl, ordenId: orden.id, referencia, total, moneda: 'USD' };
-}
-
-/**
- * Al volver de PayPal (o por el webhook): captura la orden y, si quedó
- * COMPLETED, aprueba el curso. Solo la persona dueña del pago puede
- * capturar desde el aula (`userId`); el webhook no lo pasa.
+ * Pagos de PayPal creados ANTES de la migración 292 (sin fila en
+ * paypal_ordenes): el webhook los sigue aprobando así. Los nuevos van por
+ * lib/paypal-tienda.js, que además verifica monto, moneda y comercio.
+ * Solo la persona dueña del pago puede capturar desde el aula (`userId`).
  */
 export async function confirmarPagoPayPal(db, { paypal, ordenId, userId = null, resumen = null } = {}) {
   if (!paypal && !resumen) throw new AulaError(503, 'paypal_inactivo', 'El pago con PayPal aún no está activo.');
@@ -276,7 +235,7 @@ export async function confirmarPagoPayPal(db, { paypal, ordenId, userId = null, 
     const yaAprobada = !propia && await one(db, "SELECT 1 FROM aula_certificate_payments WHERE user_id = $1 AND source = 'paypal' AND note LIKE $2 LIMIT 1", [userId, `%${id}%`]);
     if (!propia && !yaAprobada) throw notFound('No encontramos ese pago de PayPal en tu cuenta.');
   }
-  const r = resumen || await paypal.capturarOrden(id);
+  const r = resumen || resumenDeOrden(await paypal.capturarOrden(id));
   if (r.estado !== 'COMPLETED' || !r.referencia) return { estado: r.estado || 'desconocido', aprobados: [] };
   const aprobados = await aprobarPagosDeCertificados(db, {
     externalReference: r.referencia, fuente: 'paypal', proveedorPagoId: r.capturaId,

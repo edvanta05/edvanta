@@ -1,43 +1,90 @@
 /**
- * POST /api/paypal-webhook
+ * POST /api/paypal-webhook   (URL pública: https://api.edvanta.co/api/paypal-webhook)
  *
- * Respaldo del pago con PayPal (lib/paypal.js): si la persona pagó y no
- * volvió a la página, PAYMENT.CAPTURE.COMPLETED aprueba su curso igual.
- * La firma se verifica con PayPal (PAYPAL_WEBHOOK_ID); un aviso que no
- * se puede verificar no aprueba nada. Siempre responde rápido.
+ * Avisos de PayPal (lib/paypal-tienda.js):
+ *   CHECKOUT.ORDER.APPROVED     aprobó y no volvió: se captura aquí
+ *   PAYMENT.CAPTURE.COMPLETED   cobro confirmado: se entrega (una vez)
+ *   PAYMENT.CAPTURE.PENDING     PayPal revisa el pago
+ *   PAYMENT.CAPTURE.DENIED      rechazado: no se entrega
+ *   PAYMENT.CAPTURE.REFUNDED    reembolso: se cierra el acceso si es total
+ *   PAYMENT.CAPTURE.REVERSED    contracargo: se cierra el acceso
+ *
+ * Seguridad:
+ *  - La firma se verifica con PayPal (verify-webhook-signature y
+ *    PAYPAL_WEBHOOK_ID) usando el cuerpo EXACTO que llegó (server.js lo
+ *    pasa crudo). Un aviso sin firma válida responde 400 y no cambia nada.
+ *  - El aviso solo dice «mira esta orden»: el estado se pide a la API de
+ *    PayPal. Un aviso repetido no se procesa dos veces (paypal_eventos).
+ *  - En el registro no van correos, nombres ni datos de pago.
+ *
+ * Respuestas: 200 procesado o ignorado; 400 inválido; 503 sin PayPal
+ * configurado y 500 con un error pasajero (PayPal reintenta hasta 3 días).
  */
 import { pool } from '../db.js';
 import { fromPgPool } from '../lib/aula/db.js';
 import { confirmarPagoPayPal } from '../lib/aula/checkout.js';
 import { avisarCertificadosPagados } from '../lib/aula/aviso-pago.js';
 import { crearClientePayPal } from '../lib/paypal.js';
+import { correoPorDefecto, procesarEventoPayPal } from '../lib/paypal-tienda.js';
 
-export function crearWebhookPayPal({ paypal = undefined, db = null, log = console } = {}) {
+const textoDelCuerpo = (body) => {
+  if (Buffer.isBuffer(body)) return body.toString('utf8');
+  if (typeof body === 'string') return body;
+  return body && typeof body === 'object' ? JSON.stringify(body) : '';
+};
+
+export function crearWebhookPayPal({ paypal = undefined, db = null, mailer = null, log = console, env = process.env } = {}) {
   return async function paypalWebhookRoute(req, res) {
+    const registrar = (level, msg, extra = {}) => (log[level] || log.log).call(log, JSON.stringify({ level, msg, ns: 'paypal-webhook', ...extra }));
     try {
-      const cliente = paypal !== undefined ? paypal : crearClientePayPal();
-      const evento = req.body || {};
-      if (!cliente) return res.status(200).send('ok');
-      const valido = await cliente.verificarAviso(req.headers || {}, evento).catch((e) => {
-        log.error(JSON.stringify({ level: 'error', msg: 'No se pudo verificar el aviso de PayPal', error: e.message }));
-        return false;
-      });
-      if (!valido) return res.status(400).send('aviso no verificado');
-      if (evento.event_type !== 'PAYMENT.CAPTURE.COMPLETED') return res.status(200).send('ok');
-
-      const captura = evento.resource || {};
-      const resumen = { estado: captura.status, capturaId: captura.id || null, referencia: captura.custom_id || null };
-      const ordenId = captura?.supplementary_data?.related_ids?.order_id || '';
-      const aulaDb = db || fromPgPool(pool);
-      const r = await confirmarPagoPayPal(aulaDb, { ordenId, resumen });
-      if (r.aprobados.length) {
-        log.log(`[paypal-webhook] ${r.aprobados.length} curso(s) pagado(s) con la captura ${resumen.capturaId}`);
-        try { await avisarCertificadosPagados(aulaDb, r.aprobados); } catch (e) { log.error('[paypal-webhook] correo:', e.message); }
+      const cliente = paypal !== undefined ? paypal : crearClientePayPal({ env });
+      if (!cliente) {
+        registrar('error', 'Llegó un aviso de PayPal y PayPal no está configurado (PAYPAL_CLIENT_ID/SECRET)');
+        return res.status(503).send('paypal no configurado');
       }
-      return res.status(200).send('ok');
+      const crudo = textoDelCuerpo(req.body);
+      let evento;
+      try {
+        evento = JSON.parse(crudo);
+      } catch {
+        return res.status(400).send('cuerpo inválido');
+      }
+      const valido = await cliente.verificarAviso(req.headers || {}, crudo).catch((e) => {
+        registrar('error', 'No se pudo verificar el aviso de PayPal', { error: e.message, debugId: e.debugId || null });
+        return null;
+      });
+      // null: no se pudo preguntar (PayPal reintenta); false: firma inválida.
+      if (valido === null) return res.status(500).send('no se pudo verificar');
+      if (!valido) {
+        registrar('warn', 'Aviso de PayPal con firma inválida', { tipo: String(evento?.event_type || '').slice(0, 60), transmision: String(req.headers?.['paypal-transmission-id'] || '').slice(0, 60) || null });
+        return res.status(400).send('aviso no verificado');
+      }
+
+      const aulaDb = db || fromPgPool(pool);
+      const entrega = {
+        mailer: mailer || correoPorDefecto,
+        siteUrl: env.SITE_URL || 'https://edvanta.co',
+        apiUrl: env.API_URL || null,
+      };
+      // Pagos de cursos de antes de la migración 292: como siempre.
+      const legado = async (ev) => {
+        const captura = ev.resource || {};
+        const ordenId = captura?.supplementary_data?.related_ids?.order_id || '';
+        const r = await confirmarPagoPayPal(aulaDb, {
+          ordenId, resumen: { estado: captura.status, capturaId: captura.id || null, referencia: captura.custom_id || null },
+        });
+        if (r.aprobados.length) {
+          try { await avisarCertificadosPagados(aulaDb, r.aprobados, { mailer: entrega.mailer }); } catch (e) { registrar('error', 'Correo del curso pagado', { error: e.message }); }
+        }
+        return r.aprobados.length ? 'legado_aprobado' : 'legado_sin_cambio';
+      };
+      const r = await procesarEventoPayPal(aulaDb, { paypal: cliente, evento, entrega, log, env, legado });
+      registrar('info', 'Aviso de PayPal', { tipo: String(evento.event_type || '').slice(0, 60), resultado: r.resultado });
+      return res.status(r.codigo).send(r.resultado);
     } catch (e) {
-      log.error('[paypal-webhook] Error inesperado:', e);
-      return res.status(200).send('ok');
+      registrar('error', 'Error inesperado en el webhook de PayPal', { error: e.message });
+      // PayPal reintenta: mejor que perder un pago.
+      return res.status(500).send('error');
     }
   };
 }

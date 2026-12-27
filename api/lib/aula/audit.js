@@ -72,6 +72,9 @@ export const AUDIT_ACTIONS = {
   'correos.prueba': 'Correo de prueba enviado',
   'crm.campana_prueba': 'Correo de prueba de una campaña',
   'ebooks.codigo_subida': 'Código para subir PDF de ebooks',
+  'pago.paypal_reembolso_pedido': 'Reembolso de PayPal pedido desde el panel',
+  'pago.paypal_reembolso': 'Acceso cerrado por reembolso o contracargo de PayPal',
+  'pago.paypal_precio': 'Precio en dólares para PayPal',
 };
 
 export async function audit(db, {
