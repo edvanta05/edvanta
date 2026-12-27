@@ -142,7 +142,9 @@ piezas nuevas (`aula_material_requests`).
 
 Los archivos de marca viven en el almacenamiento del aula con el propósito
 `material`, no en el repositorio, y solo los abre quien pertenece a esa
-empresa.
+empresa. Para subir un lote está `scripts/aula/cargar-materiales.mjs`:
+cómo se usa y cómo se clasifica cada pieza, en
+[docs/aula/MATERIAL-DE-CAMPO.md](aula/MATERIAL-DE-CAMPO.md).
 
 ### Versionado
 

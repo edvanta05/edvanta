@@ -159,6 +159,23 @@ describe('migraciones', () => {
     expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
   });
 
+  it('Pharmarket queda creada como empresa cliente, con su grupo de visita (296)', async () => {
+    const { rows } = await base.db.query(`
+      SELECT c.name, c.status,
+             (SELECT count(*)::int FROM aula_groups g
+               WHERE g.company_id = c.id AND g.name = 'Fuerza de visita médica' AND g.deleted_at IS NULL) AS grupos
+        FROM aula_companies c
+       WHERE c.name = 'Pharmarket AI S.A.S.' AND c.deleted_at IS NULL`);
+    expect(rows).toHaveLength(1);
+    expect(rows[0]).toMatchObject({ status: 'activa', grupos: 1 });
+  });
+
+  it('el rol de administrador de empresa exige empresa (295)', async () => {
+    await expect(base.db.query(
+      "INSERT INTO aula_users (email, first_name, role) VALUES ('suelto@prueba.co', 'Sin', 'empresa')",
+    )).rejects.toThrow();
+  });
+
   it('la unidad 2 del curso de interferón para visitadores llega con sus clases escritas (293)', async () => {
     const { rows } = await base.db.query(`
       SELECT l.title, b.data->>'estiloCitas' AS citas,
