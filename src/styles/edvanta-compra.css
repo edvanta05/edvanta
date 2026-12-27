@@ -194,3 +194,7 @@
 @media (max-width:620px){
   :where(.pg) .q-pp{padding:14px 12px 4px;border-radius:18px}
 }
+.pg .q-otro{margin-top:16px;font-size:15px;line-height:1.5}
+.pg .q-otro a{color:#215f64;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+/* Sin el selector de país (27-dic-2026), la tarjeta de datos va sola: redonda abajo también. */
+:where(.pg) label.q-f,:where(.pg) .q-f.q-cta{border-radius:22px}

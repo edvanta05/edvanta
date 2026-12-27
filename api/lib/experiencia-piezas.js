@@ -27,6 +27,18 @@ export const LICENCIAS = {
 const RUTA_DE_ACCION = /^\/(?:vademecum|casos-clinicos|examenes|articulos|recursos|curso-de-[a-z0-9-]+)(?:\/[a-z0-9-]+)*$/;
 const RUTA_DE_IMAGEN = /^\/img\/[a-z0-9/_-]+\.(?:webp|jpg|png|svg)$/;
 const RUTA_DE_AUDIO = /^(?:\/audio\/clases\/|https:\/\/)[A-Za-z0-9/._-]+\.mp3$/;
+/**
+ * Presentaciones dentro de la clase: diapositivas que se deslizan, se abren
+ * en otra pestaña y se ven en pantalla completa. El tipo da el rótulo.
+ */
+export const TIPOS_DE_PRESENTACION = {
+  clase: 'Diapositivas de la clase',
+  ficha: 'Ficha técnica',
+  procedimiento: 'Procedimiento',
+  criterios: 'Cuándo usarla',
+  visita: 'Guion de visita',
+};
+const TONOS_DE_DIAPOSITIVA = ['normal', 'bien', 'alerta'];
 
 /** Lee las piezas nuevas. `h` trae las ayudas de validación de experiencia.js. */
 export function leerPiezas(d, h) {
@@ -245,6 +257,53 @@ export function leerPiezas(d, h) {
       };
     });
   }
+  if (d.presentaciones) {
+    // Las imágenes de una diapositiva son las de la clase: así llevan su crédito.
+    const imagenes = new Map((salida.ilustraciones || []).map((m) => [m.src, m]));
+    salida.presentaciones = entre(lista(d.presentaciones), 1, 4, 'presentaciones', 'Presentaciones').map((pr, i) => {
+      const x = obj(pr);
+      const c = `presentaciones.${i}`;
+      if (!Object.hasOwn(TIPOS_DE_PRESENTACION, x.tipo)) throw new Fallo(`El tipo de presentación debe ser uno de: ${Object.keys(TIPOS_DE_PRESENTACION).join(', ')}.`, `${c}.tipo`);
+      const diapositivas = entre(lista(x.diapositivas), 3, 16, `${c}.diapositivas`, 'Diapositivas').map((di, j) => {
+        const y = obj(di);
+        const cd = `${c}.diapositivas.${j}`;
+        const salidaDi = {
+          titulo: texto(y.titulo, `${cd}.titulo`, 'el título de la diapositiva', MAX.corto),
+          puntos: entre(lista(y.puntos), 0, 6, `${cd}.puntos`, 'Puntos de la diapositiva').map((t, k) => texto(t, `${cd}.puntos.${k}`, 'el punto', MAX.medio)),
+          tono: TONOS_DE_DIAPOSITIVA.includes(y.tono) ? y.tono : 'normal',
+        };
+        if (y.dato !== undefined) {
+          const z = obj(y.dato);
+          salidaDi.dato = { valor: texto(z.valor, `${cd}.dato.valor`, 'el dato', 24), texto: texto(z.texto, `${cd}.dato.texto`, 'qué significa el dato', MAX.corto) };
+        }
+        if (y.imagen !== undefined) {
+          const m = imagenes.get(String(y.imagen));
+          if (!m) throw new Fallo('La imagen de la diapositiva debe ser una de las imágenes de la clase (su src).', `${cd}.imagen`);
+          salidaDi.imagen = m.src;
+        }
+        if (!salidaDi.puntos.length && !salidaDi.dato && !salidaDi.imagen) throw new Fallo('La diapositiva necesita puntos, un dato o una imagen.', cd);
+        const nota = texto(y.nota, `${cd}.nota`, 'la nota de la diapositiva', largo, true);
+        if (nota) salidaDi.nota = nota;
+        if (y.fuentes !== undefined) {
+          const nums = [...new Set(lista(y.fuentes))];
+          if (!nums.length || nums.some((n) => !Number.isInteger(n) || n < 1 || n > h.referencias)) throw new Fallo(`Las fuentes de la diapositiva son números de referencia entre 1 y ${h.referencias}.`, `${cd}.fuentes`);
+          salidaDi.fuentes = nums.sort((a, b) => a - b);
+        }
+        return salidaDi;
+      });
+      const descripcion = texto(x.descripcion, `${c}.descripcion`, 'la descripción de la presentación', MAX.medio, true);
+      return {
+        tipo: x.tipo,
+        // 0: tras la situación inicial; sin sección: antes del resumen.
+        despuesDe: x.despuesDe === undefined || x.despuesDe === null ? null : (x.despuesDe === 0 ? 0 : trasSeccion(x.despuesDe, `${c}.despuesDe`)),
+        titulo: texto(x.titulo, `${c}.titulo`, 'el título de la presentación', MAX.corto),
+        ...(descripcion ? { descripcion } : {}),
+        diapositivas,
+      };
+    });
+    const titulos = salida.presentaciones.map((pr) => pr.titulo);
+    if (new Set(titulos).size !== titulos.length) throw new Fallo('Dos presentaciones de la clase tienen el mismo título.', 'presentaciones');
+  }
   if (d.audio) {
     const x = obj(d.audio);
     if (!RUTA_DE_AUDIO.test(String(x.url || ''))) throw new Fallo('El audio debe ser un archivo mp3.', 'audio.url');
@@ -317,6 +376,28 @@ function creditoEnHtml(c, attr, enLinea) {
 export function htmlDeIlustraciones(d, seccion, enLinea) {
   const attr = (t) => String(t).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
   return (d.ilustraciones || []).filter((m) => m.despuesDe === seccion).map((m) => `<figure><img src="${attr(m.src)}" alt="${attr(m.alt)}" width="${m.ancho}" height="${m.alto}"${seccion ? ' loading="lazy"' : ''}><figcaption>${enLinea(m.pie)}${creditoEnHtml(m.credito, attr, enLinea)}</figcaption></figure>`).join('');
+}
+
+/**
+ * Fuentes de una diapositiva: «Fuentes: ref. 2, ref. 5», enlazadas a la
+ * lista. Sin corchetes: el HTML de la clase convierte cada [n] en una cita.
+ */
+const fuentesEnHtml = (nums) => (nums?.length ? `<p><small>Fuente${nums.length > 1 ? 's' : ''}: ${nums.map((n) => `<a href="#ref-${n}">ref. ${n}</a>`).join(', ')}</small></p>` : '');
+
+/**
+ * Presentaciones de la clase, una diapositiva por elemento de lista: sin
+ * JavaScript se leen como un esquema. `seccion` null son las del final.
+ */
+export function htmlDePresentaciones(d, seccion, enLinea) {
+  const attr = (t) => String(t).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
+  const imagenes = new Map((d.ilustraciones || []).map((m) => [m.src, m]));
+  return (d.presentaciones || []).filter((p) => p.despuesDe === seccion).map((p) => {
+    const diapositivas = p.diapositivas.map((s) => {
+      const m = s.imagen && imagenes.get(s.imagen);
+      return `<li><h3>${enLinea(s.titulo)}</h3>${s.dato ? `<p><strong>${enLinea(s.dato.valor)}</strong> ${enLinea(s.dato.texto)}</p>` : ''}${s.puntos.length ? `<ul>${s.puntos.map((t) => `<li>${enLinea(t)}</li>`).join('')}</ul>` : ''}${m ? `<img src="${attr(m.src)}" alt="${attr(m.alt)}" width="${m.ancho}" height="${m.alto}" loading="lazy">` : ''}${s.nota ? `<p><em>${enLinea(s.nota)}</em></p>` : ''}${fuentesEnHtml(s.fuentes)}</li>`;
+    }).join('');
+    return `<section class="presentacion"><h2>${TIPOS_DE_PRESENTACION[p.tipo]}: ${enLinea(p.titulo)}</h2>${p.descripcion ? `<p>${enLinea(p.descripcion)}</p>` : ''}<ol>${diapositivas}</ol></section>`;
+  }).join('');
 }
 
 /** Llamados a practicar o consultar; `seccion` null son los del final. */

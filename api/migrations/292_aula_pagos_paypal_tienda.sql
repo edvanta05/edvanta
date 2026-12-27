@@ -50,6 +50,8 @@ CREATE TABLE IF NOT EXISTS paypal_ordenes (
   comercio_id           TEXT,
   monto_capturado       NUMERIC(12,2),
   moneda_capturada      TEXT,
+  comision_paypal       NUMERIC(12,2),  -- lo que PayPal cobró por la captura (contabilidad)
+  neto_recibido         NUMERIC(12,2),  -- lo que llegó a la cuenta: cobrado - comisión
   monto_reembolsado     NUMERIC(12,2) NOT NULL DEFAULT 0,
   pais                  TEXT,
   terminos_version      TEXT,

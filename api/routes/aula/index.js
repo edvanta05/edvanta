@@ -33,6 +33,7 @@ import { precioPublicoRouter } from './precio-publico.js';
 import { adminComunidadRouter } from './admin-comunidad.js';
 import { adminEbooksRouter } from './admin-ebooks.js';
 import { adminPayPalRouter, paypalRouter } from './paypal.js';
+import { adminAfiliadosRouter, afiliadosRouter } from './afiliados.js';
 import {
   avisosRouter, muroRouter, perfilRouter, proyectosRouter, publicacionesRouter, redRouter, salasRouter,
 } from './comunidad.js';
@@ -83,6 +84,8 @@ export function createAulaRouter({
   router.use('/red', requireUser, redRouter());
   router.use('/salas', requireUser, salasRouter());
   router.use('/proyectos', requireUser, proyectosRouter());
+  // Programa de afiliados: enlaces, clics, comisiones y pagos.
+  router.use('/afiliados', requireUser, afiliadosRouter(deps));
   // Lo que un proyecto ya publicó se lee sin cuenta.
   router.use('/publicaciones', publicacionesRouter(deps));
   router.use('/docente', requireUser, requireDocente, docenteRouter(deps));
@@ -105,6 +108,7 @@ export function createAulaRouter({
   admin.use('/finanzas', adminFinanzasRouter());
   // Embudo de ventas: de la primera conversación a la venta cerrada.
   admin.use('/oportunidades', adminOportunidadesRouter());
+  admin.use('/afiliados', adminAfiliadosRouter(deps));
   admin.use('/audit', adminAuditRouter(deps));
   admin.use('/', adminPeopleRouter(deps));
   admin.use('/', adminCoursesRouter(deps));

@@ -25,6 +25,7 @@
  * ============================================================
  */
 import crypto, { randomUUID } from 'node:crypto';
+import { anotarIntento, confirmarComision, revertirComision, sinTumbar } from './afiliados.js';
 import { audit } from './aula/audit.js';
 import { many, one } from './aula/db.js';
 import { AulaError, badRequest, notFound, normalizeEmail } from './aula/http.js';
@@ -187,7 +188,7 @@ const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 export async function crearOrdenPayPal(db, {
   paypal, user = null, items: rawItems, correo = null, intento = null, aceptaTerminos = false,
   volverA = null, pais = null, ip = null, siteUrl = 'https://edvanta.co', env = process.env,
-  trmFn = obtenerTrm, ahora = new Date(), log = log0,
+  trmFn = obtenerTrm, ahora = new Date(), log = log0, visitante = null,
 } = {}) {
   if (!paypal) throw new AulaError(503, 'paypal_inactivo', 'El pago con PayPal aún no está activo. Usa Mercado Pago o escríbenos por WhatsApp.');
   const productos = await resolverProductos(db, user, rawItems, { pais, ahora });
@@ -206,6 +207,9 @@ export async function crearOrdenPayPal(db, {
   }
   const totalUsd = redondearUsd(sumar(items, 'usd'));
   const totalCop = sumar(items, 'cop');
+  // La TRM oficial del día queda en cada orden, también con precio fijo en
+  // USD: es la que usa la contabilidad. Si no se puede leer, la orden sigue.
+  const tasaDelDia = trm || (String(env.PAYPAL_CONVERSION || '').toLowerCase() === 'apagada' ? null : await trmFn().catch(() => null));
 
   const duenio = user ? `u${user.id}` : `c${destino}`;
   const llaveItems = items.map((i) => i.id).sort().join(',');
@@ -248,7 +252,7 @@ export async function crearOrdenPayPal(db, {
      ON CONFLICT (idempotencia) DO NOTHING
      RETURNING *`,
     [referencia, paypal.ambiente, user?.id ?? null, destino, sha256(clave), idem, JSON.stringify(items),
-      totalCop, totalUsd, trm?.valor ?? null, trm?.desde ?? null, [...new Set(items.map((i) => i.origen))].join('+'),
+      totalCop, totalUsd, tasaDelDia?.valor ?? null, tasaDelDia?.desde ?? null, [...new Set(items.map((i) => i.origen))].join('+'),
       pais, conCursos ? VERSION_TERMINOS : null, aceptaEl],
   );
   if (!fila) {
@@ -308,6 +312,11 @@ export async function crearOrdenPayPal(db, {
     return f;
   });
   jsonLog(log, 'info', 'Orden de PayPal creada', { orden: Number(lista.id), ambiente: paypal.ambiente, totalUsd, productos: items.length });
+  // ¿Llegó por un enlace de afiliado? La comisión espera el cobro (lib/afiliados.js).
+  await sinTumbar('No se anotó la comisión (PayPal)', () => anotarIntento(db, {
+    visitante, referencia, productos: items.map((i) => ({ id: i.id, title: i.nombre })), total: totalUsd, moneda: 'USD',
+    userId: user?.id ?? null, correo: destino,
+  }, ahora));
   return respuestaDeOrden(lista, { clave, reutilizada: false, trm, aprobarUrl: creada.aprobarUrl });
 }
 
@@ -415,7 +424,20 @@ const reembolsadoEn = (pp) => (pp?.purchase_units?.[0]?.payments?.refunds || [])
  * Lleva la orden al estado que dice PayPal. Bloquea la fila: dos avisos a
  * la vez no se pisan. `forzar` = 'revertida' para el contracargo.
  */
-export async function aplicarOrdenDePayPal(db, ordenInterna, pp, { forzar = null, env = process.env, log = log0, ahora = new Date() } = {}) {
+export async function aplicarOrdenDePayPal(db, ordenInterna, pp, opciones = {}) {
+  const r = await aplicarEnLaBase(db, ordenInterna, pp, opciones);
+  const f = r.orden;
+  if (r.cambio && f && ['reembolso_parcial', 'reembolsada', 'revertida'].includes(f.estado)) {
+    // La comisión del afiliado baja con lo devuelto o se anula (lib/afiliados.js).
+    await sinTumbar('No se revirtió la comisión (PayPal)', () => revertirComision(db, {
+      referencia: f.referencia, pagoExterno: f.captura_id,
+      devuelto: f.estado === 'reembolso_parcial' ? Number(f.monto_reembolsado) : null,
+    }, opciones.ahora || new Date()));
+  }
+  return r;
+}
+
+async function aplicarEnLaBase(db, ordenInterna, pp, { forzar = null, env = process.env, log = log0, ahora = new Date() } = {}) {
   return db.tx(async (tx) => {
     const o = await one(tx, 'SELECT * FROM paypal_ordenes WHERE id = $1 FOR UPDATE', [ordenInterna]);
     if (!o) return { orden: null, cambio: false };
@@ -435,6 +457,15 @@ export async function aplicarOrdenDePayPal(db, ordenInterna, pp, { forzar = null
       if (o.estado === nuevo && r.capturaId && !o.captura_id) {
         await tx.query('UPDATE paypal_ordenes SET captura_id = $2, actualizada_el = NOW() WHERE id = $1', [o.id, r.capturaId]);
       }
+      // Otro reembolso parcial de la misma orden: sube lo devuelto.
+      const devuelto = redondearUsd(reembolsadoEn(pp));
+      if (o.estado === 'reembolso_parcial' && nuevo === 'reembolso_parcial' && devuelto > Number(o.monto_reembolsado || 0)) {
+        const f = await one(tx,
+          `UPDATE paypal_ordenes SET monto_reembolsado = $2, reembolsada_el = $3, actualizada_el = NOW()
+            WHERE id = $1 RETURNING *`, [o.id, devuelto, ahora]);
+        jsonLog(log, 'info', 'Otro reembolso parcial de PayPal', { orden: Number(o.id) });
+        return { orden: f, cambio: true, antes: o.estado };
+      }
       return { orden: o, cambio: false };
     }
     const reembolsado = ['reembolso_parcial', 'reembolsada', 'revertida'].includes(nuevo) ? redondearUsd(reembolsadoEn(pp)) : Number(o.monto_reembolsado || 0);
@@ -444,6 +475,7 @@ export async function aplicarOrdenDePayPal(db, ordenInterna, pp, { forzar = null
           estado = $2, estado_detalle = $3,
           captura_id = COALESCE(captura_id, $4),
           monto_capturado = COALESCE($5, monto_capturado), moneda_capturada = COALESCE($6, moneda_capturada),
+          comision_paypal = COALESCE($10, comision_paypal), neto_recibido = COALESCE($11, neto_recibido),
           comercio_id = COALESCE(comercio_id, $7),
           aprobada_el = CASE WHEN aprobada_el IS NULL AND $2 IN ('aprobada', 'pendiente', 'completada') THEN $8::timestamptz ELSE aprobada_el END,
           completada_el = CASE WHEN completada_el IS NULL AND $2 = 'completada' THEN $8::timestamptz ELSE completada_el END,
@@ -451,7 +483,8 @@ export async function aplicarOrdenDePayPal(db, ordenInterna, pp, { forzar = null
           monto_reembolsado = $9,
           actualizada_el = NOW()
         WHERE id = $1 RETURNING *`,
-      [o.id, nuevo, detalle ? String(detalle).slice(0, 200) : null, r.capturaId, r.monto, r.moneda, r.comercio, ahora, reembolsado],
+      [o.id, nuevo, detalle ? String(detalle).slice(0, 200) : null, r.capturaId, r.monto, r.moneda, r.comercio, ahora, reembolsado,
+        r.comisionPayPal, r.neto],
     );
     if (['reembolsada', 'revertida'].includes(nuevo)) await revocarAcceso(tx, f, nuevo === 'revertida' ? 'Contracargo de PayPal' : 'Reembolso de PayPal');
     if (nuevo === 'cancelada') {
@@ -503,11 +536,11 @@ async function revocarAcceso(tx, o, motivo) {
  * misma transacción; los correos salen después.
  */
 export async function entregarSiCorresponde(db, orden, { mailer = correoPorDefecto, siteUrl = process.env.SITE_URL || 'https://edvanta.co', apiUrl = process.env.API_URL || null, log = log0, env = process.env } = {}) {
-  if (!orden || orden.estado !== 'completada') return { entregada: false };
+  if (!orden || !ESTADOS_CON_ACCESO.includes(orden.estado)) return { entregada: false };
   const r = await db.tx(async (tx) => {
     const fila = await one(tx,
       `UPDATE paypal_ordenes SET entregada_el = NOW(), actualizada_el = NOW()
-        WHERE id = $1 AND estado = 'completada' AND entregada_el IS NULL RETURNING *`, [orden.id]);
+        WHERE id = $1 AND estado = ANY($2::text[]) AND entregada_el IS NULL RETURNING *`, [orden.id, ESTADOS_CON_ACCESO]);
     if (!fila) return null;
     const cursos = (fila.items || []).filter((i) => i.tipo === 'curso');
     const aprobados = cursos.length
@@ -520,6 +553,12 @@ export async function entregarSiCorresponde(db, orden, { mailer = correoPorDefec
   });
   if (!r) return { entregada: false, yaEntregada: true, aprobados: [] };
   jsonLog(log, 'info', 'Compra con PayPal entregada', { orden: Number(r.fila.id), cursos: r.aprobados.length });
+  // Comisión del afiliado sobre lo cobrado (y lo ya devuelto). Comprar por el
+  // propio enlace la anula; repetir no cambia nada.
+  await sinTumbar('No se confirmó la comisión (PayPal)', () => confirmarComision(db, {
+    referencia: r.fila.referencia, pagoExterno: r.fila.captura_id, cobrado: Number(r.fila.monto_capturado) || null,
+    devuelto: Number(r.fila.monto_reembolsado) || 0, moneda: 'USD', correo: r.fila.correo,
+  }));
   if (r.aprobados.length) {
     try {
       await avisarCertificadosPagados(db, r.aprobados, { mailer, siteUrl });
@@ -703,7 +742,9 @@ async function manejarEvento(db, { paypal, tipo, evento, ordenPP, captura, entre
   }
   if (!o) {
     // Pagos de cursos creados antes de la migración 292 (lib/aula/checkout.js).
-    if (legado && tipo === 'PAYMENT.CAPTURE.COMPLETED') return { resultado: await legado(evento), ordenPP: idOrden };
+    if (legado && ['PAYMENT.CAPTURE.COMPLETED', 'PAYMENT.CAPTURE.REFUNDED', 'PAYMENT.CAPTURE.REVERSED'].includes(tipo)) {
+      return { resultado: await legado(evento, tipo), ordenPP: idOrden };
+    }
     return { resultado: 'orden_desconocida', ordenPP: idOrden };
   }
   if (o.ambiente !== paypal.ambiente) return { resultado: 'otro_ambiente', ordenPP: o.paypal_order_id };
@@ -833,24 +874,37 @@ export async function reembolsarOrdenPayPal(db, { paypal, actor, id, usd = null,
 /* ── Panel ─────────────────────────────────────────────────── */
 
 export async function listarOrdenesPayPal(db, { estado = null, q = null, limite = 100 } = {}) {
+  // La comisión del afiliado va con la misma referencia que la orden
+  // (lib/afiliados.js): así cada venta se sigue de punta a punta.
   const filas = await many(
     db,
-    `SELECT id, paypal_order_id, captura_id, ambiente, user_id, correo, items, total_cop, total_usd, tasa_cop_usd, tasa_fecha,
-            fuente_tasa, estado, estado_detalle, monto_reembolsado, creada_el, aprobada_el, completada_el, entregada_el,
-            correo_enviado_el, reembolsada_el
-       FROM paypal_ordenes
-      WHERE ($1::text IS NULL OR estado = $1) AND ($2::text IS NULL OR lower(correo) LIKE '%' || lower($2) || '%' OR paypal_order_id = $2)
-      ORDER BY creada_el DESC
+    `SELECT o.id, o.referencia, o.paypal_order_id, o.captura_id, o.ambiente, o.user_id, o.correo, o.items, o.total_cop, o.total_usd,
+            o.tasa_cop_usd, o.tasa_fecha, o.fuente_tasa, o.estado, o.estado_detalle, o.monto_capturado, o.monto_reembolsado,
+            o.comision_paypal, o.neto_recibido,
+            o.creada_el, o.aprobada_el, o.completada_el, o.entregada_el, o.correo_enviado_el, o.reembolsada_el,
+            x.id AS comision_id, x.estado AS comision_estado, x.comision, x.moneda AS comision_moneda, e.codigo AS enlace
+       FROM paypal_ordenes o
+       LEFT JOIN afiliados_comisiones x ON x.referencia = o.referencia AND x.tipo = 'venta'
+       LEFT JOIN afiliados_enlaces e ON e.id = x.enlace_id
+      WHERE ($1::text IS NULL OR o.estado = $1)
+        AND ($2::text IS NULL OR lower(o.correo) LIKE '%' || lower($2) || '%' OR o.paypal_order_id = $2 OR o.referencia = $2 OR o.captura_id = $2)
+      ORDER BY o.creada_el DESC
       LIMIT $3`,
     [estado || null, q ? String(q).trim().slice(0, 120) : null, Math.min(500, Math.max(1, Number(limite) || 100))],
   );
   return filas.map((f) => ({
-    id: Number(f.id), ordenId: f.paypal_order_id, capturaId: f.captura_id, ambiente: f.ambiente, usuarioId: f.user_id == null ? null : Number(f.user_id),
+    id: Number(f.id), referencia: f.referencia, ordenId: f.paypal_order_id, capturaId: f.captura_id, ambiente: f.ambiente,
+    usuarioId: f.user_id == null ? null : Number(f.user_id),
     correo: f.correo, items: f.items, totalCop: Number(f.total_cop), totalUsd: Number(f.total_usd),
     tasa: f.tasa_cop_usd ? Number(f.tasa_cop_usd) : null, tasaFecha: f.tasa_fecha, fuente: f.fuente_tasa,
-    estado: f.estado, detalle: f.estado_detalle, reembolsado: Number(f.monto_reembolsado || 0),
+    estado: f.estado, detalle: f.estado_detalle,
+    cobrado: f.monto_capturado == null ? null : Number(f.monto_capturado), reembolsado: Number(f.monto_reembolsado || 0),
+    comisionPayPal: f.comision_paypal == null ? null : Number(f.comision_paypal), neto: f.neto_recibido == null ? null : Number(f.neto_recibido),
     creada: f.creada_el, aprobada: f.aprobada_el, completada: f.completada_el, entregada: f.entregada_el,
     correoEnviado: f.correo_enviado_el, reembolsada: f.reembolsada_el,
+    afiliado: f.comision_id == null ? null : {
+      enlace: f.enlace, estado: f.comision_estado, comision: Number(f.comision), moneda: f.comision_moneda,
+    },
   }));
 }
 

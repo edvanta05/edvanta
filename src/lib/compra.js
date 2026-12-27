@@ -12,6 +12,7 @@
  * ============================================================
  */
 import { apiUrl } from '../config/api';
+import { datosDeAfiliado } from './afiliado';
 import { conSesion, inscribirme } from './misCursos';
 import { crearOrdenPayPal, nuevoIntento } from './paypal';
 import { nombreDeCurso } from './slug';
@@ -78,7 +79,7 @@ export async function iniciarCompra({ items, medio, correo, intento = null }) {
     if (r.motivo === 'conexion' && conCursos) return { motivo: 'sin_sesion', mensaje: 'Tu sesión se cerró. Entra de nuevo para pagar el curso.' };
     return { motivo: r.motivo || 'error', mensaje: r.mensaje };
   }
-  const cuerpo = { items: items.map((i) => ({ id: i.id, qty: 1 })), medio };
+  const cuerpo = { items: items.map((i) => ({ id: i.id, qty: 1 })), medio, ...datosDeAfiliado() };
   let res;
   try {
     await inscribir();

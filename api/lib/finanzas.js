@@ -34,6 +34,7 @@ export const LINEAS = Object.freeze({
 export const CATEGORIAS = Object.freeze({
   gasto: Object.freeze({
     comisiones: 'Comisiones de pago',
+    afiliados: 'Comisiones de afiliados',
     publicidad: 'Publicidad',
     plataformas: 'Plataformas y software',
     contenido: 'Contenido y producción',
@@ -67,7 +68,7 @@ const SQL_ORDENES = `
          COALESCE(x.nombres, 'Compra en la tienda') AS producto,
          lower(o.email) AS correo, NULL AS nombre,
          CASE WHEN x.certs > 0 THEN x.otros ELSE o.transaction_amount END AS valor,
-         upper(o.currency_id) AS moneda, 'mercadopago' AS medio
+         upper(o.currency_id) AS moneda, 'mercadopago' AS medio, NULL::numeric AS tasa
     FROM orders o
    CROSS JOIN LATERAL (
      SELECT count(*) FILTER (WHERE i->>'id' LIKE 'certificado-%')::int AS certs,
@@ -87,7 +88,7 @@ const SQL_PAYPAL = `
   SELECT 'tienda' AS linea, 'pp' || o.id::text AS ref, o.completada_el AS fecha,
          COALESCE(x.nombres, 'Compra con PayPal') AS producto, lower(o.correo) AS correo, NULL AS nombre,
          CASE WHEN x.usd = o.total_usd THEN GREATEST(x.usd - o.monto_reembolsado, 0) ELSE x.usd END AS valor,
-         'USD' AS moneda, 'paypal' AS medio
+         'USD' AS moneda, 'paypal' AS medio, o.tasa_cop_usd AS tasa
     FROM paypal_ordenes o
    CROSS JOIN LATERAL (
      SELECT string_agg(i->>'nombre', ' + ') AS nombres,
@@ -100,17 +101,18 @@ const SQL_PAYPAL = `
 const SQL_VENTAS = (conOrdenes, conPayPal = false) => `
   SELECT 'certificados' AS linea, p.id::text AS ref, p.approved_at AS fecha, c.title AS producto,
          lower(u.email) AS correo, NULLIF(btrim(concat_ws(' ', u.first_name, u.last_name)), '') AS nombre,
-         p.amount AS valor, upper(p.currency_id) AS moneda, p.source AS medio
+         p.amount AS valor, upper(p.currency_id) AS moneda, p.source AS medio,
+         ${conPayPal ? '(SELECT po.tasa_cop_usd FROM paypal_ordenes po WHERE po.referencia = p.external_reference LIMIT 1)' : 'NULL::numeric'} AS tasa
     FROM aula_certificate_payments p
     JOIN aula_users u ON u.id = p.user_id
     JOIN aula_courses c ON c.id = p.course_id
    WHERE p.status = 'aprobado'
   UNION ALL
   SELECT 'guias', g.transaccion, g.aprobada_el, COALESCE(g.producto, 'Guía sin nombre'), lower(g.comprador_correo),
-         g.comprador_nombre, g.valor, upper(COALESCE(g.moneda, 'COP')), 'hotmart'
+         g.comprador_nombre, g.valor, upper(COALESCE(g.moneda, 'COP')), 'hotmart', NULL::numeric
     FROM ventas_guias g WHERE g.estado = 'aprobada'
   UNION ALL
-  SELECT 'servicios', s.id::text, s.vendida_el, s.servicio, s.correo, s.nombre, s.valor, upper(s.moneda), 'whatsapp'
+  SELECT 'servicios', s.id::text, s.vendida_el, s.servicio, s.correo, s.nombre, s.valor, upper(s.moneda), 'whatsapp', NULL::numeric
     FROM ventas_servicios s WHERE s.anulada_el IS NULL
   ${conOrdenes ? `UNION ALL ${SQL_ORDENES}` : ''}
   ${conPayPal ? `UNION ALL ${SQL_PAYPAL}` : ''}`;
@@ -124,9 +126,15 @@ export async function leerVentas(db, { desde, hasta }) {
     `SELECT * FROM (${SQL_VENTAS(hay, paypal)}) v WHERE v.fecha >= $1 AND v.fecha < $2 ORDER BY v.fecha, v.linea, v.ref`,
     [desde, hasta],
   );
-  return filas.map((f) => ({
-    ...f, valor: redondo(f.valor), moneda: f.moneda || 'COP', fecha: new Date(f.fecha), dia: bogotaYmd(f.fecha), medio: MEDIOS[f.medio] || f.medio,
-  }));
+  return filas.map((f) => {
+    const moneda = f.moneda || 'COP';
+    // TRM oficial guardada en la orden de PayPal (no se calcula aquí).
+    const tasa = moneda === 'USD' && Number(f.tasa) > 0 ? Number(f.tasa) : null;
+    return {
+      ...f, valor: redondo(f.valor), moneda, fecha: new Date(f.fecha), dia: bogotaYmd(f.fecha), medio: MEDIOS[f.medio] || f.medio,
+      tasa, equivalenteCop: tasa ? Math.round(Number(f.valor) * tasa) : null,
+    };
+  });
 }
 
 /* ── Movimientos escritos a mano ─────────────────────────────── */
@@ -410,8 +418,9 @@ export async function excelDelAnio(db, { anio, now = new Date() }) {
       columnas: [
         { titulo: 'Fecha', ancho: 12, formato: 'fecha' }, { titulo: 'Línea', ancho: 14 }, { titulo: 'Producto', ancho: 52 }, { titulo: 'Persona', ancho: 28 },
         { titulo: 'Correo', ancho: 32 }, { titulo: 'Valor', ancho: 14, formato: 'decimal' }, { titulo: 'Moneda', ancho: 9 }, { titulo: 'Medio', ancho: 18 }, { titulo: 'Referencia', ancho: 20 },
+        { titulo: 'TRM del pago', ancho: 13, formato: 'decimal' }, { titulo: 'Equivalente en COP', ancho: 18, formato: 'pesos' },
       ],
-      filas: ventas.map((v) => [aDia(v.dia), LINEAS[v.linea], v.producto, v.nombre, v.correo, v.valor, v.moneda, v.medio, v.ref]),
+      filas: ventas.map((v) => [aDia(v.dia), LINEAS[v.linea], v.producto, v.nombre, v.correo, v.valor, v.moneda, v.medio, v.ref, v.tasa, v.equivalenteCop]),
     },
     {
       nombre: 'Gastos y otros ingresos',
@@ -429,6 +438,7 @@ export async function excelDelAnio(db, { anio, now = new Date() }) {
         ['Cada venta cuenta el día en que se aprobó el pago, por el valor que pagó el comprador.'],
         ['Las comisiones de Mercado Pago, PayPal y Hotmart no vienen incluidas: hay que registrarlas como gasto en «Comisiones de pago».'],
         ['La hoja de resultados suma solo pesos colombianos. Las ventas y los gastos en otra moneda están en sus hojas, con su moneda.'],
+        ['Las ventas con PayPal traen la TRM oficial del día del pago (Superintendencia Financiera) y su equivalente en pesos, para el contador. La comisión de PayPal de cada orden está en el panel de PayPal del aula.'],
         ...Object.entries(r.otrasMonedas.ingresos).map(([m, v]) => [`Ingresos en ${m} que no están sumados: ${v.toLocaleString('es-CO')}`]),
         ...Object.entries(r.otrasMonedas.gastos).map(([m, v]) => [`Gastos en ${m} que no están sumados: ${v.toLocaleString('es-CO')}`]),
         ['Una venta de guía reembolsada por Hotmart sale de los ingresos. Los movimientos anulados se ven en su hoja, pero no suman.'],

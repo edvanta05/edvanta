@@ -123,7 +123,11 @@ export function crearSimuladorPayPal({ ambiente = 'sandbox', comercio = 'COMERCI
           final_capture: true,
           custom_id: pu.custom_id,
           invoice_id: pu.invoice_id,
-          seller_receivable_breakdown: { gross_amount: { currency_code: 'USD', value: valor } },
+          seller_receivable_breakdown: {
+            gross_amount: { currency_code: 'USD', value: valor },
+            paypal_fee: { currency_code: 'USD', value: (Math.round((Number(valor) * 0.054 + 0.3) * 100) / 100).toFixed(2) },
+            net_amount: { currency_code: 'USD', value: (Number(valor) - Math.round((Number(valor) * 0.054 + 0.3) * 100) / 100).toFixed(2) },
+          },
           create_time: new Date().toISOString(),
           links: [{ rel: 'up', href: `https://api-m.sandbox.paypal.com/v2/checkout/orders/${id}`, method: 'GET' }],
         }],

@@ -53,10 +53,10 @@ describe('pagar con el medio elegido', () => {
   });
 
   it('los demás medios van por Mercado Pago', async () => {
-    const r = await iniciarCompra({ items: [{ id: 'certificado-54' }], medio: 'pse' });
+    const r = await iniciarCompra({ items: [{ id: 'certificado-54' }], medio: 'mercadopago' });
     expect(r.destino).toContain('mercadopago.com.co');
     expect(cobro().url).toMatch(/\/api\/aula\/me\/checkout$/);
-    const sinCuenta = await iniciarCompra({ items: [{ id: 'mi-ebook' }], medio: 'tarjeta', correo: 'a@b.co' });
+    const sinCuenta = await iniciarCompra({ items: [{ id: 'mi-ebook' }], medio: 'mercadopago', correo: 'a@b.co' });
     expect(sinCuenta.destino).toContain('pref_id=P2');
   });
 

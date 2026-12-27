@@ -259,5 +259,8 @@ export function resumenDeOrden(orden) {
     moneda: captura?.amount?.currency_code || null,
     comercio: pu?.payee?.merchant_id || null,
     motivo: captura?.status_details?.reason || null,
+    // Para la contabilidad: lo que PayPal cobró y lo que llegó a la cuenta.
+    comisionPayPal: Number(captura?.seller_receivable_breakdown?.paypal_fee?.value) || null,
+    neto: Number(captura?.seller_receivable_breakdown?.net_amount?.value) || null,
   };
 }

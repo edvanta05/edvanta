@@ -28,3 +28,5 @@ export function cambio(actual, anterior) {
   const p = Math.round(((actual - anterior) / Math.abs(anterior)) * 100);
   return { texto: `${p > 0 ? '+' : p < 0 ? '−' : ''}${Math.abs(p)} % frente al mismo tramo anterior`, sube: p > 0 ? true : p < 0 ? false : null };
 }
+/** El día en Colombia (AAAA-MM-DD) de un instante. */
+export const bogotaDia = (instante) => (instante ? new Date(new Date(instante).getTime() - 5 * 3600000).toISOString().slice(0, 10) : null);

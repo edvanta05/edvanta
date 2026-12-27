@@ -22,7 +22,11 @@ El código está en:
 2. **Orden.** `POST /api/aula/paypal/ordenes` crea la orden en PayPal (Orders API v2, `intent: CAPTURE`, `PayPal-Request-Id`).
    - El mismo `intento` (doble clic, otra pestaña) devuelve la misma orden.
    - Sin cuenta, el navegador recibe una **clave** que prueba que la orden es suya. Va en la cabecera `X-Paypal-Clave` y vive solo en `sessionStorage`, nunca en la dirección.
-3. **Pago.** El sitio muestra los botones oficiales de PayPal: cuenta PayPal y, cuando PayPal lo permite, tarjeta. Si el SDK no carga, ofrece abrir PayPal en su página (redirección a `return_url`).
+3. **Pago.** `/carrito/pago` ofrece dos medios, sin selector de país:
+   - **Mercado Pago**, en pesos: en su página aparecen todos sus medios (tarjeta, PSE, Nequi, efectivo). El carrito manda `medio: 'mercadopago'`, que no excluye ninguno (`api/lib/mp-preferencia.js`).
+   - **PayPal**, en dólares: botones oficiales (cuenta PayPal y, cuando PayPal lo permite, tarjeta). Si el SDK no carga, ofrece abrir PayPal en su página. Va primero cuando el servidor detecta un país distinto de Colombia; solo aparece si la API tiene PayPal activo.
+
+   Para transferencia u otro medio, el mismo paso enlaza a WhatsApp con la lista del pedido.
 4. **Captura y verificación.** `POST /api/aula/paypal/ordenes/:id/capturar` captura la orden. Antes de entregar nada, el servidor comprueba:
    - estado `COMPLETED`;
    - orden y moneda USD;
@@ -32,6 +36,29 @@ El código está en:
    - abre el curso (`aula_certificate_payments` → `aprobado`);
    - manda el correo con las descargas firmadas (`/api/ebooks/descargar?t=p<id>.<ebook>.<firma>`, servidas por `API_URL`) y el aviso del curso, por Brevo.
 6. **Carrito.** Al aprobarse solo salen del carrito los productos pagados. Si el pago falla o se cancela, el carrito queda intacto. Volver a `/carrito/resultado` no entrega nada: solo consulta el estado.
+
+## Afiliados y contabilidad
+
+**Afiliados** (`api/lib/afiliados.js`). La comisión usa la misma `referencia` que la orden de PayPal, así que cada venta se sigue de punta a punta:
+
+| Momento | Qué pasa con la comisión |
+| --- | --- |
+| Se crea la orden | El navegador manda el `visitante` del enlace (`datosDeAfiliado()`) y la comisión queda `iniciada` en USD (`anotarIntento`). |
+| El cobro se verifica (captura, webhook o conciliación) | Queda `aprobada` sobre lo cobrado, una sola vez (`confirmarComision`). Comprar por el propio enlace no da comisión. |
+| El cobro no cuadra (`error`) | No se aprueba. |
+| Reembolso parcial (cada uno) | La comisión baja a lo que se quedó (`revertirComision` con el total devuelto). |
+| Reembolso total o contracargo | Se anula. Si ya se había pagado, se descuenta del próximo pago (ajuste). |
+| Pagos de cursos de antes de la migración 292 | El webhook aprueba la comisión con la captura y la baja con el reembolso, como antes. |
+
+**Contabilidad.**
+
+- Cada orden guarda:
+  - la TRM oficial del día, también cuando el precio en USD es fijo;
+  - lo cobrado, la comisión de PayPal (`comision_paypal`), lo neto recibido (`neto_recibido`) y lo reembolsado.
+- `GET /api/aula/admin/paypal/ordenes?q=<referencia|orden|captura|correo>` muestra todo eso más el afiliado (enlace, estado y valor de la comisión).
+- En finanzas, cada venta con PayPal entra en USD con su referencia (`pp<id>` para la tienda; los cursos, en certificados). La hoja «Ventas» del informe trae la TRM del pago y su equivalente en pesos.
+- La hoja de resultados sigue sumando solo pesos, como estaba definido.
+- La comisión de PayPal y el pago a cada afiliado se registran como gasto («Comisiones de pago» y «Comisiones de afiliados»). El pago a afiliados lo registra el panel de afiliados.
 
 ## Estados de una orden (`paypal_ordenes.estado`)
 

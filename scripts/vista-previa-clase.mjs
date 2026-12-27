@@ -23,7 +23,16 @@ const { titulo, unidad: _u, ...exp } = CLASES[Number(numero) - 1];
 const datosDeLaClase = leerExperiencia(exp);
 // El archivo se abre solo: las imágenes van dentro.
 const MIME = { svg: 'image/svg+xml', webp: 'image/webp', jpg: 'image/jpeg', png: 'image/png' };
-for (const m of datosDeLaClase.ilustraciones || []) m.src = `data:${MIME[m.src.split('.').pop()]};base64,${readFileSync(path.join(raiz, 'public', m.src)).toString('base64')}`;
+const enLinea = new Map();
+for (const m of datosDeLaClase.ilustraciones || []) {
+  const dato = `data:${MIME[m.src.split('.').pop()]};base64,${readFileSync(path.join(raiz, 'public', m.src)).toString('base64')}`;
+  enLinea.set(m.src, dato);
+  m.src = dato;
+}
+// Las diapositivas nombran la imagen por su ruta: se cambia por la misma copia.
+for (const p of datosDeLaClase.presentaciones || []) {
+  for (const s of p.diapositivas) if (s.imagen) s.imagen = enLinea.get(s.imagen);
+}
 const datos = JSON.stringify(datosDeLaClase).replaceAll('<', '\\u003c');
 
 const ENTRADA = 'virtual:vista-previa';

@@ -82,11 +82,20 @@ describe('la página del carrito', () => {
     abrir('/carrito/pago', [CURSO]);
     await screen.findByText('ana@prueba.co');
     fireEvent.click(screen.getByRole('checkbox'));
-    fireEvent.click(screen.getByRole('radio', { name: /Débito bancario/ }));
     fireEvent.click(screen.getByRole('button', { name: /^Pagar/ }));
     expect((await screen.findByRole('alert')).textContent).toBe('No disponible');
     const [, cuerpo] = pedidos.find(([u]) => u.includes('/me/checkout'));
-    expect(cuerpo).toEqual({ items: [{ id: 'certificado-7', qty: 1 }], medio: 'pse', volverA: '/carrito/resultado', aceptaTerminos: true });
+    // «mercadopago» no filtra: Mercado Pago muestra tarjeta, PSE, Nequi y efectivo.
+    expect(cuerpo).toEqual({ items: [{ id: 'certificado-7', qty: 1 }], medio: 'mercadopago', volverA: '/carrito/resultado', aceptaTerminos: true });
+  });
+
+  it('sin selector de país: Mercado Pago con todos sus medios y WhatsApp para otro medio', async () => {
+    abrir('/carrito/pago', [EBOOK]);
+    const mp = await screen.findByRole('radio', { name: /Mercado Pago/ });
+    expect(mp.getAttribute('aria-checked')).toBe('true');
+    expect(screen.getByText(/Tarjeta de crédito o débito, PSE, Nequi o efectivo/)).toBeTruthy();
+    expect(screen.queryByText('País de compra')).toBeNull();
+    expect(screen.getByRole('link', { name: 'Escríbenos por WhatsApp' }).getAttribute('href')).toMatch(/^https:\/\/(wa\.me|api\.whatsapp\.com)/);
   });
 
   it('un pago rechazado vuelve al pago con el carrito intacto; el aprobado lo vacía', async () => {
@@ -147,7 +156,7 @@ describe('pagar con PayPal desde el carrito', () => {
 
   it('sin PayPal activo en el servidor no se ofrece', async () => {
     abrir('/carrito/pago', [EBOOK]);
-    await screen.findByRole('radio', { name: /Tarjeta de crédito/ });
+    await screen.findByRole('radio', { name: /Mercado Pago/ });
     expect(screen.queryByRole('radio', { name: /PayPal/ })).toBeNull();
   });
 

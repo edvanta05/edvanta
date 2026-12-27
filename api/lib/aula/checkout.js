@@ -22,6 +22,7 @@ import {
 } from '../mp-preferencia.js';
 import { payPalActivo, resumenDeOrden } from '../paypal.js';
 import { precioEnDolares } from '../paypal-precios.js';
+import { anotarIntento, confirmarComision, sinTumbar } from '../afiliados.js';
 
 export const PREFIJO_CERTIFICADO = 'certificado-';
 const ID_CERTIFICADO = /^certificado-(\d{1,12})$/;
@@ -156,7 +157,7 @@ export const TEXTO_ACEPTACION = 'Acepto los términos y condiciones y pido que e
  * retracto de 5 días hábiles). Queda en la nota del pago y en la
  * bitácora, que no admite cambios: así es verificable.
  */
-export async function iniciarPago(db, user, rawItems, { crearPreferencia, siteUrl, apiUrl, volverA, pais = null, aceptaTerminos = false, ip = null, medio = null } = {}) {
+export async function iniciarPago(db, user, rawItems, { crearPreferencia, siteUrl, apiUrl, volverA, pais = null, aceptaTerminos = false, ip = null, medio = null, visitante = null } = {}) {
   if (!crearPreferencia) {
     throw new AulaError(503, 'pagos_inactivos', 'El pago en línea aún no está activo. Escríbenos por WhatsApp y te ayudamos a completar la compra.');
   }
@@ -217,6 +218,10 @@ export async function iniciarPago(db, user, rawItems, { crearPreferencia, siteUr
   } catch (e) {
     console.error('[aula/checkout] No se guardó la orden:', e.message);
   }
+  // Si llegó por un enlace de afiliado, la comisión espera la confirmación del pago.
+  await sinTumbar('No se anotó la comisión', () => anotarIntento(db, {
+    visitante, referencia: externalReference, productos: items, total, userId: user.id, correo: user.email,
+  }));
   return { initPoint: preferencia?.init_point || null, preferenceId: preferencia?.id || null, externalReference, total, items };
 }
 
@@ -244,6 +249,9 @@ export async function confirmarPagoPayPal(db, { paypal, ordenId, userId = null, 
     "UPDATE aula_certificate_payments SET note = LEFT(COALESCE(note, '') || $2, 500) WHERE external_reference = $1 AND source = 'paypal' AND COALESCE(note, '') NOT LIKE '%orden PayPal%'",
     [r.referencia, ` · orden PayPal ${id || ''} · captura ${r.capturaId || ''}`],
   );
+  await sinTumbar('No se confirmó la comisión (PayPal)', () => confirmarComision(db, {
+    referencia: r.referencia, pagoExterno: r.capturaId, cobrado: r.monto ?? null, moneda: 'USD',
+  }));
   return { estado: 'COMPLETED', aprobados };
 }
 

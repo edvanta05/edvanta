@@ -101,6 +101,7 @@ export function paypalRouter(deps = {}) {
       items: req.body?.items,
       correo: req.body?.correo,
       intento: req.body?.intento,
+      visitante: req.body?.visitante,
       aceptaTerminos: req.body?.aceptaTerminos === true,
       volverA: req.body?.volverA,
       pais: paisDeSolicitud(req),

@@ -238,11 +238,13 @@ function PasoCarrito() {
 
 /* ── /carrito/pago ────────────────────────────────────────── */
 
-const MEDIOS = [
-  { id: 'tarjeta', nombre: 'Tarjeta de crédito o débito', logos: ['visa', 'mastercard'], nota: 'Con Mercado Pago, en pesos colombianos: escribes los datos de tu tarjeta en su página segura.' },
-  { id: 'pse', nombre: 'Débito bancario', logos: ['pse'], soloColombia: true, nota: 'Con Mercado Pago: PSE te lleva a tu banco para autorizar el pago.' },
-  { id: 'billetera', nombre: 'Billetera digital', logos: ['nequi'], soloColombia: true, nota: 'Con Mercado Pago: eliges Nequi u otro medio disponible en su página.' },
-];
+/*
+ * Dos opciones, sin filtros: Mercado Pago muestra en su página todos sus
+ * medios (tarjeta, PSE, Nequi, efectivo) y PayPal cobra en dólares. Lo que
+ * no se puede pagar en línea (transferencia, otro medio) va por WhatsApp.
+ * «mercadopago» no excluye ningún medio (api/lib/mp-preferencia.js).
+ */
+const MERCADO_PAGO = { id: 'mercadopago', nombre: 'Mercado Pago', logos: ['visa', 'mastercard', 'pse', 'nequi'] };
 
 /** Flechas del teclado en un grupo de opciones. */
 function conFlechas(opciones, actual, elegir) {
@@ -349,7 +351,6 @@ function PasoPago() {
   const pp = usePayPal(cobrables);
   const [cuenta, setCuenta] = useState(undefined); // undefined: consultando · null: sin sesión
   const [correo, setCorreo] = useState('');
-  const [paisElegido, setPais] = useState(null);
   const [medioElegido, setMedio] = useState(null);
   const [acepto, setAcepto] = useState(false);
   const [fallas, setFallas] = useState({});
@@ -379,20 +380,19 @@ function PasoPago() {
   if (!cobrables.length) return <Navigate to="/carrito" replace />;
 
   const conCursos = cursos.length > 0;
-  const pais = paisElegido || (paisDelServidor && paisDelServidor !== 'CO' ? 'otro' : 'CO');
+  const valor = `${pesos(total)} COP`;
   const cot = pp.estado === 'listo' ? pp.cotizacion : null;
+  const mercadoPago = { ...MERCADO_PAGO, nota: `Tarjeta de crédito o débito, PSE, Nequi o efectivo. Pagas ${valor} en la página segura de Mercado Pago.` };
   const opcionPayPal = cot ? [{
     id: 'paypal',
     nombre: 'PayPal',
     logos: [],
-    nota: `Pagas ${dolares(cot.totalUsd)} con tu cuenta de PayPal o con una tarjeta internacional, si PayPal la acepta en tu país.`,
+    nota: `Cuenta PayPal o tarjeta internacional. Pagas ${dolares(cot.totalUsd)}.`,
   }] : [];
-  const deMercadoPago = MEDIOS.filter((m) => pais === 'CO' || !m.soloColombia);
-  // Desde otro país, PayPal va primero.
-  const medios = pais === 'CO' ? [...deMercadoPago, ...opcionPayPal] : [...opcionPayPal, ...deMercadoPago];
+  // Desde fuera de Colombia (según el servidor), PayPal va primero.
+  const medios = paisDelServidor && paisDelServidor !== 'CO' ? [...opcionPayPal, mercadoPago] : [mercadoPago, ...opcionPayPal];
   const medio = medios.some((m) => m.id === medioElegido) ? medioElegido : medios[0].id;
   const enDolares = medio === 'paypal';
-  const valor = `${pesos(total)} COP`;
   const uno = cobrables.length === 1 ? cobrables[0] : null;
   const usdDe = (id) => cot?.items?.find((i) => i.id === id)?.usd ?? null;
   const conUsd = cobrables.map((p) => ({ ...p, usd: usdDe(p.id) }));
@@ -491,14 +491,6 @@ function PasoPago() {
             )}
             {fallas.correo && <p className="q-er" id="falla-correo" role="alert">{fallas.correo}</p>}
             {fallas.cuenta && !cuenta && <p className="q-er" id="falla-cuenta" role="alert">{fallas.cuenta}</p>}
-            <div className="q-f q-pa">
-              <span id="pais-de-compra">País de compra</span>
-              <div role="radiogroup" aria-labelledby="pais-de-compra" onKeyDown={conFlechas(['CO', 'otro'], pais, setPais)}>
-                {[['CO', 'Colombia'], ['otro', 'Otro país']].map(([id, texto]) => (
-                  <button key={id} type="button" role="radio" aria-checked={pais === id} tabIndex={pais === id ? 0 : -1} className={pais === id ? 'on' : ''} onClick={() => setPais(id)}>{texto}</button>
-                ))}
-              </div>
-            </div>
           </section>
 
           <section data-sin-revelado>
@@ -513,7 +505,9 @@ function PasoPago() {
                 </div>
               ))}
             </div>
-            {pais === 'otro' && pp.estado === 'no' && pp.motivo && <p className="q-nota">{pp.motivo}</p>}
+            <p className="q-nota q-otro">
+              ¿Prefieres transferencia bancaria u otro medio? <a href={mensajeDeWhatsApp(cobrables)} target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a> y te ayudamos a pagar.
+            </p>
           </section>
 
           {conCursos && (

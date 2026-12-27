@@ -15,11 +15,13 @@
  *  - el reembolso total y el contracargo cierran el acceso;
  *  - nadie consulta ni captura la orden de otra persona.
  */
+import { randomUUID } from 'node:crypto';
 import express from 'express';
 import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { createRateLimiter } from '../lib/aula/security.js';
 import { accesoAlCurso } from '../lib/aula/acceso-pago.js';
 import { guardarPdf, idsDeEbooks, leerDescarga, usarAlmacenDeEbooks } from '../lib/ebooks.js';
+import { registrarClic } from '../lib/afiliados.js';
 import { crearClientePayPal, resumenDeOrden } from '../lib/paypal.js';
 import { obtenerTrm, olvidarTrm, precioEnDolares, trmValida } from '../lib/paypal-precios.js';
 import {
@@ -279,6 +281,9 @@ describe('compras con PayPal (sandbox simulado)', () => {
     sim.aprobar(r.data.ordenId);
     expect((await c.post('/me/paypal/capturar', { ordenId: r.data.ordenId })).data).toMatchObject({ estado: 'COMPLETED', aprobados: 1 });
     expect((await c.post('/me/paypal/capturar', { ordenId: r.data.ordenId })).data.aprobados).toBe(0);
+    // Precio fijo en USD, pero la orden guarda la TRM del día para la contabilidad.
+    expect(await fila(r.data.ordenId)).toMatchObject({ fuente_tasa: 'precio-fijo-curso' });
+    expect(Number((await fila(r.data.ordenId)).tasa_cop_usd)).toBe(4000);
     const { rows } = await t.db.query("SELECT 1 FROM aula_audit_log WHERE action = 'pago.aceptacion' AND summary LIKE '%PayPal%'");
     expect(rows.length).toBeGreaterThan(0);
     // Ya pagado: otro intento de comprarlo se rechaza.
@@ -569,6 +574,97 @@ describe('reembolsos y contracargos', () => {
     const aviso = sim.evento('PAYMENT.CAPTURE.REVERSED', orden.ordenId);
     expect((await avisar(aviso)).status).toBe(200);
     expect((await fila(orden.ordenId)).estado).toBe('revertida');
+  });
+});
+
+describe('afiliados y trazabilidad', () => {
+  let codigo;
+  const comisionDe = async (referencia) => (await t.db.query("SELECT * FROM afiliados_comisiones WHERE referencia = $1 AND tipo = 'venta'", [referencia])).rows[0];
+  const conEnlace = async (correo, items = [EBOOK3]) => {
+    const visitante = randomUUID();
+    expect((await registrarClic(t.db, { codigo, visitante })).ok).toBe(true);
+    const c = t.client();
+    const orden = await c.post('/paypal/ordenes', { items: items.map((id) => ({ id })), correo, intento: intento(), visitante });
+    expect(orden.status, JSON.stringify(orden.data)).toBe(201);
+    return { c, orden: orden.data, referencia: (await fila(orden.data.ordenId)).referencia };
+  };
+
+  beforeAll(async () => {
+    const { c } = await participante('afiliada@correo.co');
+    expect((await c.post('/afiliados', { acepta: true })).status).toBe(201);
+    codigo = (await c.post('/afiliados/enlaces', { destino: '/ebooks' })).data.codigo;
+  });
+
+  it('la comisión nace con la orden, se aprueba con el cobro verificado y baja con cada reembolso', async () => {
+    const { c, orden, referencia } = await conEnlace('cliente.afiliado@correo.co', [EBOOK]);
+    const usd = orden.totalUsd;
+    const veinte = (base) => Math.round(base * 20) / 100;
+    expect(usd).toBeGreaterThan(15);
+    // 20 % del total en dólares, con la misma referencia de la orden.
+    expect(await comisionDe(referencia)).toMatchObject({ estado: 'iniciada', moneda: 'USD' });
+    expect(Number((await comisionDe(referencia)).comision)).toBe(veinte(usd));
+
+    sim.aprobar(orden.ordenId);
+    const cap = await c.post(`/paypal/ordenes/${orden.ordenId}/capturar`, {}, { headers: { 'X-Paypal-Clave': orden.clave } });
+    expect(cap.data.estado).toBe('completada');
+    const f = await fila(orden.ordenId);
+    expect(await comisionDe(referencia)).toMatchObject({ estado: 'aprobada', pago_externo: f.captura_id });
+    expect(Number((await comisionDe(referencia)).cobrado)).toBe(usd);
+    // Volver a capturar o un aviso repetido no da otra comisión.
+    await c.post(`/paypal/ordenes/${orden.ordenId}/capturar`, {}, { headers: { 'X-Paypal-Clave': orden.clave } });
+    expect((await avisar(sim.evento('PAYMENT.CAPTURE.COMPLETED', orden.ordenId))).status).toBe(200);
+    expect((await t.db.query('SELECT count(*)::int AS n FROM afiliados_comisiones WHERE referencia = $1', [referencia])).rows[0].n).toBe(1);
+
+    // Contabilidad: comisión de PayPal y neto recibido en la orden; en finanzas,
+    // la venta en USD con la TRM del pago y su equivalente en pesos.
+    expect(Number(f.comision_paypal)).toBeGreaterThan(0);
+    expect(Number(f.neto_recibido)).toBe(Math.round((usd - Number(f.comision_paypal)) * 100) / 100);
+    const { leerVentas } = await import('../lib/finanzas.js');
+    const ventas = await leerVentas(t.db, { desde: new Date(Date.now() - 86400e3), hasta: new Date(Date.now() + 86400e3) });
+    expect(ventas.find((v) => v.ref === `pp${f.id}`)).toMatchObject({ moneda: 'USD', valor: usd, medio: 'PayPal', tasa: 4000, equivalenteCop: Math.round(usd * 4000) });
+
+    // El panel sigue la venta de punta a punta: orden, captura, tasa y comisión.
+    const lista = await admin.get(`/admin/paypal/ordenes?q=${referencia}`);
+    expect(lista.status).toBe(200);
+    expect(lista.data.ordenes).toEqual([expect.objectContaining({
+      referencia, ordenId: orden.ordenId, capturaId: f.captura_id, tasa: 4000, cobrado: usd, totalCop: Number(f.total_cop),
+      comisionPayPal: Number(f.comision_paypal), neto: Number(f.neto_recibido),
+      afiliado: { enlace: codigo, estado: 'aprobada', comision: veinte(usd), moneda: 'USD' },
+    })]);
+
+    // Reembolso parcial: la comisión queda sobre lo que se quedó.
+    expect((await admin.post(`/admin/paypal/ordenes/${f.id}/reembolso`, { motivo: 'Archivo dañado', usd: 10 })).data.estado).toBe('reembolso_parcial');
+    expect(Number((await comisionDe(referencia)).comision)).toBe(veinte(usd - 10));
+    // Un segundo reembolso parcial también cuenta.
+    expect((await admin.post(`/admin/paypal/ordenes/${f.id}/reembolso`, { motivo: 'Otro archivo dañado', usd: 5 })).data.estado).toBe('reembolso_parcial');
+    expect(Number((await fila(orden.ordenId)).monto_reembolsado)).toBe(15);
+    expect(Number((await comisionDe(referencia)).comision)).toBe(veinte(usd - 15));
+    // Reembolso total: la comisión se anula.
+    expect((await admin.post(`/admin/paypal/ordenes/${f.id}/reembolso`, { motivo: 'Cobro repetido' })).data.estado).toBe('reembolsada');
+    expect(await comisionDe(referencia)).toMatchObject({ estado: 'anulada' });
+  });
+
+  it('un cobro que no cuadra no aprueba la comisión; comprar por el propio enlace no la da', async () => {
+    const { c, orden, referencia } = await conEnlace('cliente.monto@correo.co', [EBOOK2]);
+    sim.aprobar(orden.ordenId);
+    sim.modo(orden.ordenId, 'monto', '1.00');
+    await c.post(`/paypal/ordenes/${orden.ordenId}/capturar`, {}, { headers: { 'X-Paypal-Clave': orden.clave } });
+    expect((await fila(orden.ordenId)).estado).toBe('error');
+    expect((await comisionDe(referencia)).estado).toBe('iniciada');
+
+    const propia = await conEnlace('afiliada@correo.co', [EBOOK2]);
+    expect(await comisionDe(propia.referencia)).toBeUndefined();
+  });
+
+  it('el webhook de una compra pendiente aprueba la comisión cuando PayPal confirma', async () => {
+    const { c, orden, referencia } = await conEnlace('cliente.pendiente@correo.co', [EBOOK3]);
+    sim.aprobar(orden.ordenId);
+    sim.modo(orden.ordenId, 'pendiente');
+    expect((await c.post(`/paypal/ordenes/${orden.ordenId}/capturar`, {}, { headers: { 'X-Paypal-Clave': orden.clave } })).data.estado).toBe('pendiente');
+    expect((await comisionDe(referencia)).estado).toBe('iniciada');
+    sim.completarPendiente(orden.ordenId);
+    expect((await avisar(sim.evento('PAYMENT.CAPTURE.COMPLETED', orden.ordenId))).status).toBe(200);
+    expect(await comisionDe(referencia)).toMatchObject({ estado: 'aprobada', moneda: 'USD' });
   });
 });
 

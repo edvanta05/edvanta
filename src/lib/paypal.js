@@ -16,6 +16,7 @@
  *  dirección. El secreto de PayPal nunca llega al navegador.
  * ============================================================
  */
+import { datosDeAfiliado } from './afiliado';
 import { conSesion } from './misCursos';
 
 const CLAVES = 'edv_paypal_v1';
@@ -143,7 +144,7 @@ export async function cotizarPayPal(items) {
 export async function crearOrdenPayPal({ items, correo, intento, aceptaTerminos = false, volverA = '/carrito/resultado' }) {
   const r = await pedir('/paypal/ordenes', {
     method: 'POST',
-    body: { items: ids(items), correo: String(correo || '').trim() || undefined, intento, aceptaTerminos, volverA },
+    body: { items: ids(items), correo: String(correo || '').trim() || undefined, intento, aceptaTerminos, volverA, ...datosDeAfiliado() },
   });
   if (r.ok) guardarClave(r.datos.ordenId, r.datos.clave);
   return r;

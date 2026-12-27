@@ -33,6 +33,7 @@ import { mpWebhookRoute } from './routes/mp-webhook.js';
 import { crearWebhookPayPal } from './routes/paypal-webhook.js';
 import { crearClientePayPal } from './lib/paypal.js';
 import { conciliarPayPal } from './lib/paypal-tienda.js';
+import { crearRutaDeClics } from './routes/afiliados-clic.js';
 import { leadCaptureRoute } from './routes/lead-capture.js';
 import { leadEventsRoute } from './routes/lead-events.js';
 import { listOrdersRoute } from './routes/list-orders.js';
@@ -466,6 +467,8 @@ app.use('/api/aula', createAulaRouter({
 // PayPal (lib/paypal-tienda.js): avisos firmados de órdenes, capturas,
 // reembolsos y contracargos. Cuerpo crudo: la firma se verifica con él.
 app.post('/api/paypal-webhook', express.raw({ type: '*/*', limit: '256kb' }), crearWebhookPayPal({ db: aulaDb, mailer: aulaMailer }));
+// Programa de afiliados: clics de los enlaces ?ref= (lib/afiliados.js).
+app.use('/api/afiliados', crearRutaDeClics({ db: aulaDb }));
 
 // Ventas de guías: Hotmart avisa compras, reembolsos y carritos
 // abandonados (HOTMART_HOTTOK en Coolify; ver routes/hotmart-webhook.js).

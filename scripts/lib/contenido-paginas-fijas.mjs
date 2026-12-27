@@ -238,6 +238,16 @@ export function contenidoPrensa(prensa, autora = {}, { email, whatsapp } = {}) {
   ].join('');
 }
 
+/** /programa-de-afiliados: cómo funciona y las condiciones completas. */
+export function contenidoProgramaAfiliados(p) {
+  return [
+    parrafo(p.lead),
+    seccion('Cómo funciona', `<ol>${p.pasos.map((x) => `<li><strong>${esc(x.t)}.</strong> ${esc(x.d)}</li>`).join('')}</ol>`),
+    seccion('Condiciones', `<ul>${p.condiciones.map((x) => `<li><strong>${esc(x.t)}.</strong> ${esc(x.d)}</li>`).join('')}</ul>`),
+    seccion('Datos personales', parrafo(p.datos)),
+  ].join('');
+}
+
 /** /alianzas: para quién, lo disponible hoy, formas de colaborar y cómo empezar. */
 export function contenidoAlianzas(alianzas, { email, whatsapp } = {}) {
   return [
