@@ -169,6 +169,9 @@ Cuando el pedido se parezca a uno de estos casos, pon la lección en el prompt:
 - **Correos de prueba que eran de personas reales.** Lección: usar `prueba.nombre@dominio`.
 - **Enlaces a una página pública que no existe**, como calificar un curso privado. Lección: revisar cada enlace según el tipo de curso.
 - **Un aviso que no explicaba nada.** Lección: cada bloqueo dice el motivo y qué hacer.
+- **Dos fichas para la misma empresa.**
+  - El curso de LIRATIDA® se sembró buscando «Pharmarket AI S.A.S.» por nombre exacto y creó una ficha nueva. El equipo seguía en la «Pharmarket» del panel y el aula le decía «Tu cuenta está registrada en otra empresa». Se unieron con la migración 308.
+  - Lección: antes de crear una empresa, busca la que ya existe por dominio de correo y por nombre sin sufijo legal (`empresaDelPaquete` en `api/lib/aula/importar-paquete.js`). Prueba el acceso con el equipo que ya estaba cargado, no solo con personas nuevas.
 
 ## Mapa rápido
 
