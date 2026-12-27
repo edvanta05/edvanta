@@ -12,6 +12,8 @@
  * INVIMA, las del Ministerio de Salud y las fichas técnicas de los productos.
  */
 const r = (cita, doi) => ({ cita, url: `https://doi.org/${doi}` });
+// PubMed trae un DOI que no está registrado en doi.org: se enlaza la ficha.
+const sinDoi = (cita, pmid) => ({ cita, url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/` });
 
 // Guías y consensos
 export const CRACIUN = r('Craciun ML, Rada M, Pah AM, Crisan S, Vacarescu C, Surducan DA, et al. Contemporary management of heart failure across the ejection fraction spectrum including improved ejection fraction: a narrative review aligned with the 2026 ESC guidelines. J Clin Med. 2026;15(22):8983.', '10.3390/jcm15228983');
@@ -38,7 +40,7 @@ export const SHEIKHTAHA = r('Sheikh-Taha M. Prevalence and predictors of potenti
 export const RIVERA = r('Rivera-Toquica A, Echeverría LE, Arias-Barrera CA, Mendoza-Beltrán F, Hoyos-Ballesteros DH, Plata-Mosquera CA, et al. Adherence to treatment guidelines in ambulatory heart failure patients with reduced ejection fraction in a Latin-American country: observational study of the Colombian Heart Failure Registry (RECOLFACA). Cardiology. 2024;149(3):228-36.', '10.1159/000535916');
 export const ROJAS = r('Rojas-Velandia C, Ruiz-Garzón J, Moscoso-Alcina JC, Vallejos-Narvaéz Á, Castro-Canoa J, Bustos-Martínez Y, et al. Characterization of adverse drug reactions causing admission to an intensive care unit. Br J Clin Pharmacol. 2017;83(5):1134-40.', '10.1111/bcp.13199');
 export const MARTINEZ_MONTERIA = r('Martínez M, Villa-Dangond HS, López EM, Guzmán C. Adverse drug events presented in health institutions in Monteria, Colombia, 2018-2021. J Multidiscip Healthc. 2023;16:3887-95.', '10.2147/JMDH.S426626');
-export const MACHADO = r('Machado-Alba JE, Echeverri-Cataño LF, Londoño-Builes MJ, Moreno-Gutiérrez PA, Ochoa-Orozco SA, Ruiz-Villa JO. Social, cultural and economic factors associated with self-medication. Biomedica. 2014;34(4):580-8.', '10.1590/S0120-41572014000400011');
+export const MACHADO = sinDoi('Machado-Alba JE, Echeverri-Cataño LF, Londoño-Builes MJ, Moreno-Gutiérrez PA, Ochoa-Orozco SA, Ruiz-Villa JO. Social, cultural and economic factors associated with self-medication. Biomedica. 2014;34(4):580-8.', '25504247');
 export const LOMELI = r('Lomeli-Silva A, Contreras-Salinas H, Barajas-Virgen MY, Romero-Lopez MS, Rodríguez-Herrera LY. Harmonization of individual case safety reports transmission requirements among PAHO reference authorities: a review of their current regulation. Ther Adv Drug Saf. 2024;15:20420986241228119.', '10.1177/20420986241228119');
 
 // Fármacos que dañan e interacciones
