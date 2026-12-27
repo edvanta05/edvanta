@@ -121,6 +121,23 @@ describe('migraciones', () => {
     expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
   });
 
+  it('la 292 reemplaza los videos retirados y los DOI sin registrar', async () => {
+    const con = async (texto) => (await base.db.query(
+      `SELECT DISTINCT lesson_id, type FROM aula_lesson_blocks WHERE deleted_at IS NULL AND position($1 IN data::text) > 0`, [texto])).rows;
+    const viejos = ['jsJtInFEU1M', 'GMuRFKpWDXE', 'sPEFrjmK38I', '10.1590/S0120-41572012000100005', '10.1590/S0120-41572014000500018',
+      '10.1590/S0120-41572014000400011', 'doi.org/10.2196/25868', 'Curso ICH – Clase', 'Pharmacology of Olaparib: mechanism'];
+    for (const v of viejos) expect(await con(v), v).toEqual([]);
+    // Bloques de video y clases que además lo citan en sus referencias.
+    for (const [id, videos, citas] of [['vJVL4aME2Gc', 1, 1], ['In2RyYOBgn4', 3, 2], ['vwZ07CX7ZKU', 1, 1]]) {
+      const filas = await con(id);
+      expect(filas.filter((f) => f.type === 'video'), id).toHaveLength(videos);
+      expect(filas.filter((f) => f.type === 'experiencia'), id).toHaveLength(citas);
+    }
+    for (const [url, clases] of [['/23235785/', 2], ['/24968047/', 1], ['/25504247/', 1], ['/PMC8386376/', 1]]) {
+      expect((await con(url)).length, url).toBeGreaterThanOrEqual(clases);
+    }
+  });
+
   it('quita el BOM que dejan algunos editores de Windows', () => {
     expect(cleanMigrationSql('﻿-- hola\nSELECT 1;')).toBe('-- hola\nSELECT 1;');
     expect(cleanMigrationSql('SELECT 1;')).toBe('SELECT 1;');
