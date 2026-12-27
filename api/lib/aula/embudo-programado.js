@@ -31,6 +31,8 @@
  *   8. clase-semana            CORREO_CLASE_SEMANAL   (correo-clases.js)
  *   9. campana-instituciones   CAMPANA_INSTITUCIONES  (campana-instituciones.js)
  *  10. opinion-curso           CORREO_OPINION_CURSO   (correo-opiniones.js)
+ *  11. correos-equipo          CORREOS_EQUIPO         (correos-equipo.js):
+ *      acompañamiento al equipo de cada institución, sin venta.
  *
  *  Cuidados:
  *   · Solo cuenta lo que pasó desde INICIO_DEL_EMBUDO: las matrículas y

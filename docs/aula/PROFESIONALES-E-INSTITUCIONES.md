@@ -36,7 +36,7 @@ van separados.
 | Menú | Mi aula, Muro, Salas, Mi perfil y el programa de afiliados | Mi aula, Muro, Salas, «Materiales» y Mi perfil. **Sin afiliados** |
 | Dentro del curso | Si no pagó: la muestra, «Activar mi certificado» con su precio | El curso completo, sin precios ni botones de pago |
 | Certificado | Precio, oferta, pago, emisión y «Tu siguiente paso» | «Certificado incluido: no tienes que pagar nada». En un curso de empresa no aparece el enlace para calificarlo en una página pública que no existe |
-| Correos | Embudo de venta: inscripción, bienvenida con las dos opciones, por vencer, pago pendiente, completado | Ningún correo de venta por su capacitación |
+| Correos | Embudo de venta: inscripción, bienvenida con las dos opciones, por vencer, pago pendiente, completado | Acompañamiento sin venta: bienvenida a su capacitación, aviso si no empieza, fecha límite cerca, retomar y «tu certificado va incluido». Quien administra recibe el resumen del lunes |
 
 ## Dónde se vende y dónde no
 
@@ -70,6 +70,28 @@ van separados.
 11. **El material de campo de medicamentos respeta sus canales.**
     - Mensajería y redes nacen apagadas (Decreto 334 de 2022, art. 11).
     - Ver `docs/aula/MATERIAL-DE-CAMPO.md`.
+
+## Correos al equipo
+
+`api/lib/aula/correos-equipo.js` decide quién recibe cada correo y cuándo. Las plantillas están en `api/lib/aula/plantillas-equipo.js`. En el panel aparece como «Acompañamiento a equipos de instituciones» (Correos › Automáticos): **nace apagado** y se puede simular antes de enviar. También manda la variable `CORREOS_EQUIPO` (`simular`, `enviar` o `apagado`).
+
+| Correo | A quién y cuándo |
+|---|---|
+| `equipo-bienvenida` | Su institución le asignó un curso en los últimos 14 días |
+| `equipo-fecha-limite` | Faltan 3 días o menos para su fecha límite y no ha terminado. Una vez por fecha |
+| `equipo-sin-empezar` | Lleva de 4 a 30 días asignado y no ha abierto ninguna clase |
+| `equipo-retomar` | Empezó, no terminó y lleva de 7 a 30 días sin entrar |
+| `equipo-certificado` | Emitió su certificado. Reemplaza al del profesional, que invita a comprar otro curso. Este sale siempre, porque es el aviso del certificado |
+| `empresa-resumen` | Los lunes, a quien administra la institución (rol `empresa`): avance, completados, sin empezar, atrasados y una invitación por WhatsApp a sumar otro curso o grupo |
+
+Reglas:
+
+- Solo van a matrículas con `assignment_id` de personas de una institución activa.
+- Una persona recibe a lo sumo uno de estos correos por día.
+- Salen de 8:00 a 20:00 en Bogotá y nunca dos veces el mismo.
+- Respetan la lista de bajas.
+- Ninguno lleva precios, catálogo, ofertas ni afiliados.
+- Una institución puede quedar por fuera desmarcando «Enviar correos de acompañamiento a su equipo» en su ficha (`aula_companies.correos_equipo`, migración 307).
 
 ## Cómo se decide en el código
 
@@ -105,4 +127,4 @@ En React:
 
 ## Decisiones pendientes de Karla
 
-- **Correos de servicio para el equipo.** Hoy no reciben ninguno por su capacitación: ni «tu institución te asignó un curso» ni un recordatorio de la fecha límite. Cualquier correo nuevo necesita su aprobación antes de salir.
+- **Encender el acompañamiento por correo.** Ya está construido (ver «Correos al equipo»), pero nace apagado: se enciende en Correos › Automáticos, después de revisar el ejemplo.

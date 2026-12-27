@@ -25,6 +25,7 @@ import { PORTADAS_DE_CORREO } from './correo-portadas.js';
 import { correrClaseSemanal } from './correo-clases.js';
 import { audienciaDeOpiniones, correrOpiniones, datosDeOpinion } from './correo-opiniones.js';
 import { audienciaDeInstituciones, correoDeInstituciones, correrCampanaInstituciones } from './campana-instituciones.js';
+import { correrCorreosEquipo, datosDelEquipo } from './correos-equipo.js';
 import { HORARIO_DE_ENVIO, horaEnBogota, inicioDelDiaEnBogota, modoDeCampana, primerNombre } from './campana-gestion-calidad.js';
 
 export const PLANTILLA_CAMPANA = 'campana-panel';
@@ -55,6 +56,15 @@ export const AUTOMATICOS = Object.freeze({
     aQuien: 'A quien pidió información para su equipo y aceptó novedades, una semana después, si aún no le has respondido.',
     contar: async (db, now) => (await audienciaDeInstituciones(db, { now, tope: 5000 })).length,
     ejemplo: (siteUrl, nombre, bajaUrl) => correoDeInstituciones({ nombre }, { siteUrl, bajaUrl }),
+  },
+  'correos-equipo': {
+    nombre: 'Acompañamiento a equipos de instituciones', cuenta: 'equipos', variable: 'CORREOS_EQUIPO', correr: correrCorreosEquipo,
+    aQuien: 'Al equipo de cada institución: bienvenida a su capacitación, aviso si no ha empezado, fecha límite cerca y retomar. El lunes, el resumen del equipo a quien la administra. Sin venta: el certificado va incluido. Uno por persona al día.',
+    contar: async (db, now) => (await correrCorreosEquipo(db, null, { modo: 'simular', now })).personas,
+    ejemplo: (siteUrl, nombre) => armarCorreo('equipo-bienvenida', datosDelEquipo({
+      first_name: nombre, correo: 'nombre@institucion.co', title: 'Entrenamiento de la fuerza comercial', empresa: 'Institución de ejemplo',
+      course_id: 1, slug: null, lessons_required: 12, lessons_done: 0, duration_minutes: 360, due_at: null, hay_material: true,
+    }, siteUrl)),
   },
 });
 

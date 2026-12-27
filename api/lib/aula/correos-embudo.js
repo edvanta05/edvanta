@@ -56,6 +56,7 @@ import {
   parrafo, pasos, portada, posdata, precioConLista, recuadro, saludo, segmentos, subtitulo, titular,
 } from './correo-diseno.js';
 import { datosDelCurso, duracion } from './correo-datos.js';
+import { PLANTILLAS_EQUIPO } from './plantillas-equipo.js';
 import { enlaceDeBaja, secretoDeBajas } from './bajas.js';
 import { CATALOG } from '../catalog.js';
 import { OFERTA_CERTIFICADO, PRECIO_DESDE, precioDelCertificado } from '../precio-certificado.js';
@@ -762,6 +763,9 @@ export const PLANTILLAS = {
 };
 
 /** Qué correo de registro corresponde a cada página /unete o encuesta. */
+// Los correos al equipo de una institución: de servicio, sin venta (plantillas-equipo.js).
+Object.assign(PLANTILLAS, PLANTILLAS_EQUIPO);
+
 export function plantillaDeRegistro({ publico, interes }) {
   if (interes === 'asesoria') return 'registro-asesoria';
   if (publico === 'institucion') return 'registro-institucion';
