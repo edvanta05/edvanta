@@ -129,6 +129,13 @@ export function EmpresaDetalle() {
         <StatCard label="Grupos" value={c.groups} />
         <StatCard label="Cursos privados" value={c.courses} />
       </div>
+      {c.emailDomains?.length > 0 && (
+        <Card title="Entrada por dominio de correo" className="mb-6">
+          <p className="text-sm leading-relaxed">
+            Quien entra con un correo confirmado {c.emailDomains.map((d) => `@${d}`).join(' o ')} queda en esta empresa y recibe sus cursos asignados.
+          </p>
+        </Card>
+      )}
       {c.internalNotes && (
         <Card title="Observaciones internas" className="mb-6">
           <p className="whitespace-pre-line text-sm leading-relaxed">{c.internalNotes}</p>

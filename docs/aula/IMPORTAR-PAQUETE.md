@@ -91,7 +91,57 @@ archivos. El cuerpo del pedido admite hasta 4 MB de JSON.
 
 ## Dónde viven los paquetes
 
-Fuera del repositorio. Un paquete con material de una empresa (o con
-afirmaciones de su marca que aún no tienen registro sanitario) no se
-guarda en `contenido/` ni en ninguna carpeta versionada: se entrega a
-quien administra y se importa con su sesión.
+Por defecto, fuera del repositorio. Un paquete con material de una
+empresa (o con afirmaciones de su marca que aún no tienen registro
+sanitario) no se guarda en ninguna carpeta versionada: se entrega a quien
+administra y se importa con su sesión.
+
+La excepción son los paquetes que la dueña de Edvanta decide publicar en
+el repositorio, sabiendo que el repositorio es público: van en
+`api/data/cursos-empresa/` (sin archivos; los documentos los entrega la
+empresa por sus canales).
+
+## Cursos sembrados desde el repositorio
+
+Al arrancar, la API crea cada paquete de `api/data/cursos-empresa/*.json`
+una sola vez (`api/lib/aula/paquetes-sembrados.js`), en una transacción:
+importa el paquete, guarda los dominios de la empresa, **publica** el
+curso y lo **asigna a la empresa**. Queda una fila en
+`aula_paquetes_sembrados` con la `clave` del paquete. Después el curso se
+administra en el panel: cambiar el JSON no cambia el curso, y borrarlo en
+el panel no lo vuelve a crear. Si algo falla, no queda nada a medias; el
+error queda en la fila y en el log, y se reintenta en el siguiente
+arranque.
+
+Campos extra del paquete sembrado:
+
+```json
+{
+  "clave": "liratida-pharmarket",
+  "empresa": { "nombre": "Pharmarket AI S.A.S.", "dominios": ["pharmarket.co"] },
+  "archivos": []
+}
+```
+
+Hoy hay uno: `liratida-pharmarket.json`, el entrenamiento LIRATIDA® de la
+fuerza comercial de Pharmarket (4 unidades, 12 clases).
+
+## Empresas por dominio de correo
+
+Una empresa puede declarar los dominios de su correo corporativo (ficha
+de la empresa → «Dominios de correo», columna `aula_companies.email_domains`).
+Quien entra al aula con un correo **confirmado** de ese dominio queda en la
+empresa y recibe los cursos asignados a la empresa
+(`api/lib/aula/dominios-empresa.js`):
+
+- Correo confirmado quiere decir: entrar con la cuenta de Edvanta cuyo
+  correo ya se confirmó (`email_confirmed_at` de Supabase, o Google), o con
+  un enlace del aula enviado al correo.
+- Solo aplica a participantes sin empresa; nunca mueve a nadie de una
+  empresa a otra.
+- No se aceptan dominios de correo gratuito (gmail.com, hotmail.com…).
+
+Quien abre el enlace de un curso de empresa sin ser de ella recibe 403
+`curso_institucional` y el aula le muestra «Este curso es de uso
+institucional», la invitación a preguntar por los paquetes por WhatsApp
+y, si la empresa tiene dominios, con qué correo debe entrar su equipo.

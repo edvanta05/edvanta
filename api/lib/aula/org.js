@@ -8,6 +8,7 @@ import {
 } from './http.js';
 import { audit } from './audit.js';
 import { applyStandingAssignments } from './enrollments.js';
+import { leerDominios } from './dominios-empresa.js';
 
 // ── Empresas ────────────────────────────────────────────────
 
@@ -21,6 +22,9 @@ export function readCompany(body = {}, { partial = false } = {}) {
   if (!partial || has(body, 'contactPhone')) out.contactPhone = str(body.contactPhone, 'contactPhone', 'El teléfono', { max: 40, optional: true });
   if (!partial || has(body, 'status')) out.status = oneOf(body.status ?? 'activa', 'status', 'El estado', ['activa', 'inactiva']);
   if (!partial || has(body, 'internalNotes')) out.internalNotes = str(body.internalNotes, 'internalNotes', 'Las observaciones', { max: 2000, optional: true });
+  // Dominios del correo corporativo: quien entra con un correo verificado de
+  // ellos queda en la empresa (lib/aula/dominios-empresa.js).
+  if (!partial || has(body, 'emailDomains')) out.emailDomains = leerDominios(body.emailDomains);
   if (!partial || has(body, 'logoFileId')) {
     out.logoFileId = body.logoFileId === null || body.logoFileId === undefined || body.logoFileId === '' ? null : Number(body.logoFileId);
     if (out.logoFileId !== null && !(out.logoFileId > 0)) throw badRequest('El logotipo no es válido.', { field: 'logoFileId' });
@@ -29,7 +33,7 @@ export function readCompany(body = {}, { partial = false } = {}) {
 }
 
 const COMPANY_COLUMNS = {
-  name: { name: 'name', contactName: 'contact_name', contactEmail: 'contact_email', contactPhone: 'contact_phone', status: 'status', internalNotes: 'internal_notes', logoFileId: 'logo_file_id' },
+  name: { name: 'name', contactName: 'contact_name', contactEmail: 'contact_email', contactPhone: 'contact_phone', status: 'status', internalNotes: 'internal_notes', logoFileId: 'logo_file_id', emailDomains: 'email_domains' },
 };
 
 function companyRow(r) {
@@ -42,6 +46,7 @@ function companyRow(r) {
     contactPhone: r.contact_phone,
     status: r.status,
     internalNotes: r.internal_notes,
+    emailDomains: r.email_domains || [],
     isDemo: r.is_demo,
     participants: r.participants ?? undefined,
     groups: r.groups ?? undefined,
@@ -92,9 +97,9 @@ export async function createCompany(db, input, { actor, ip }) {
   await assertLogo(db, input.logoFileId);
   const row = await one(
     db,
-    `INSERT INTO aula_companies (name, contact_name, contact_email, contact_phone, status, internal_notes, logo_file_id)
-     VALUES ($1, $2, $3, $4, $5, $6, $7) RETURNING *`,
-    [input.name, input.contactName, input.contactEmail, input.contactPhone, input.status, input.internalNotes, input.logoFileId],
+    `INSERT INTO aula_companies (name, contact_name, contact_email, contact_phone, status, internal_notes, logo_file_id, email_domains)
+     VALUES ($1, $2, $3, $4, $5, $6, $7, $8) RETURNING *`,
+    [input.name, input.contactName, input.contactEmail, input.contactPhone, input.status, input.internalNotes, input.logoFileId, input.emailDomains || []],
   ).catch((err) => {
     if (err.code === '23505') throw conflict(`Ya existe una empresa llamada «${input.name}».`, { field: 'name' });
     throw err;

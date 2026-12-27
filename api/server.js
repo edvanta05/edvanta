@@ -574,6 +574,17 @@ async function start() {
             hint: 'Revisa que AULA_STORAGE_DIR exista y sea escribible (y, con AULA_S3_BUCKET, que el bucket exista y las credenciales de AWS sirvan), y que la migración 029 se haya aplicado.',
           }));
         }
+        // Cursos de empresa del repositorio (api/data/cursos-empresa): se crean,
+        // publican y asignan una sola vez.
+        try {
+          const { sembrarPaquetes } = await import('./lib/aula/paquetes-sembrados.js');
+          const sembrados = await sembrarPaquetes(aulaDb, {
+            log: (x) => console.log(JSON.stringify({ level: 'info', ns: 'aula', ...x })),
+          });
+          if (sembrados.length) console.log(JSON.stringify({ level: 'info', ns: 'aula', msg: 'Cursos de empresa sembrados', claves: sembrados.map((x) => x.clave) }));
+        } catch (e) {
+          console.error(JSON.stringify({ level: 'error', ns: 'aula', msg: 'No se sembraron los cursos de empresa', error: e.message }));
+        }
         // Certificados pagados de cursos completos que nadie emitió: se emiten ya.
         try {
           const { emitirPagadosPendientes } = await import('./lib/aula/certificado-automatico.js');
