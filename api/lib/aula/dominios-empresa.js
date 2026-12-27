@@ -8,8 +8,10 @@
  * equipo, sin cargar listas de personas.
  *
  * Reglas:
- *   - Solo con el correo verificado: el inicio de sesión de Edvanta con el
- *     correo confirmado (Supabase) o un enlace del aula enviado al correo.
+ *   - Solo con el correo verificado (aula_users.email_verified_at): lo marca
+ *     el inicio de sesión de Edvanta con el correo confirmado (Supabase) o
+ *     un enlace del aula enviado al correo. Con eso, sirve cualquier
+ *     entrada: contraseña, sesión abierta o el enlace del curso.
  *   - Solo a participantes sin empresa: nunca mueve a nadie de empresa.
  *   - No se aceptan dominios de correo gratuito (gmail.com, hotmail.com…),
  *     que abrirían el curso a cualquiera.
@@ -58,10 +60,18 @@ export function leerDominios(valor, field = 'emailDomains') {
   return out;
 }
 
+/** Deja constancia de que el correo de la cuenta es de la persona. */
+export async function marcarCorreoVerificado(db, userId, now = new Date()) {
+  await db.query(
+    'UPDATE aula_users SET email_verified_at = COALESCE(email_verified_at, $2) WHERE id = $1',
+    [userId, now],
+  );
+}
+
 /**
  * Si la persona (participante, sin empresa) tiene un correo de un dominio
  * declarado por una empresa activa, la deja en esa empresa y le aplica las
- * asignaciones vigentes. Llamar SOLO cuando el correo está verificado.
+ * asignaciones vigentes, siempre que su correo esté verificado.
  * Devuelve { companyId, empresa, inscritos } o null si no aplica.
  */
 export async function asignarEmpresaPorDominio(db, userId, { now = new Date(), ip = null } = {}) {
@@ -78,6 +88,7 @@ export async function asignarEmpresaPorDominio(db, userId, { now = new Date(), i
                 ORDER BY co.id
                 LIMIT 1) c
         WHERE u.id = $1 AND u.company_id IS NULL AND u.role = 'participant' AND u.deleted_at IS NULL
+          AND u.email_verified_at IS NOT NULL AND u.status = 'active'
         RETURNING u.email, c.id AS company_id, c.name AS company_name`,
       [userId, now],
     );

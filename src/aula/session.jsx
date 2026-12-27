@@ -12,7 +12,7 @@ const SessionContext = createContext(null);
  * Nunca lanza: que el puente falle no puede tumbar el aula, solo deja
  * a la persona en la pantalla de acceso.
  */
-async function entrarConSesionDeEdvanta() {
+async function sesionDeEdvanta() {
   try {
     const { obtenerSupabase, haySesionGuardada } = await import('../lib/supabase');
     // Sin sesión guardada no hay nada que puentear, y así no se carga
@@ -23,7 +23,17 @@ async function entrarConSesionDeEdvanta() {
     const { data } = await supabase.auth.getSession();
     const accessToken = data?.session?.access_token;
     if (!accessToken) return null;
-    const { user } = await post('/auth/supabase', { accessToken });
+    return { accessToken, email: String(data.session.user?.email || '').trim().toLowerCase() };
+  } catch {
+    return null;
+  }
+}
+
+async function entrarConSesionDeEdvanta(sesion = null) {
+  try {
+    const s = sesion || await sesionDeEdvanta();
+    if (!s) return null;
+    const { user } = await post('/auth/supabase', { accessToken: s.accessToken });
     return user || null;
   } catch {
     return null;
@@ -39,6 +49,14 @@ export function AulaSessionProvider({ children }) {
       const { user } = await get('/auth/me');
       if (user) {
         setState({ status: 'authenticated', user, error: null });
+        // La identidad es la de Edvanta: si quien entró en el sitio es otra
+        // persona que la de la sesión vieja del aula (otra cuenta, otro
+        // correo), el aula pasa a la cuenta de Edvanta.
+        const edvanta = await sesionDeEdvanta();
+        if (edvanta?.email && edvanta.email !== String(user.email || '').toLowerCase()) {
+          const otra = await entrarConSesionDeEdvanta(edvanta);
+          if (otra) setState({ status: 'authenticated', user: otra, error: null });
+        }
         return;
       }
       // Sin sesión del aula, pero puede haberla de Edvanta: quien entró
