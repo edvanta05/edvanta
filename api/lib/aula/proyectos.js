@@ -76,7 +76,7 @@ const anotar = (db, proyectoId, userId, texto, now) => db.query(
   [proyectoId, userId, texto, now],
 );
 
-const slugDe = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+export const slugDe = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
   .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80) || 'proyecto';
 
 // ─── Lista ──────────────────────────────────────────────────
@@ -92,6 +92,7 @@ const vistaCorta = (p, user) => ({
   convoca: p.convoca || '',
   imagen: p.imagen || IMAGEN[p.tipo],
   estado: p.estado,
+  delConcurso: p.privado,
   minAutores: p.min_autores,
   maxAutores: p.max_autores,
   autores: p.autores,
@@ -114,7 +115,8 @@ export async function listarProyectos(db, user) {
   const filas = await many(
     db,
     `${SELECT}
-      WHERE p.estado NOT IN ('propuesto', 'rechazado', 'archivado') OR (p.propuesto_por = $1 AND p.estado <> 'archivado')
+      WHERE (NOT p.privado OR eq.rol IS NOT NULL)
+        AND (p.estado NOT IN ('propuesto', 'rechazado', 'archivado') OR (p.propuesto_por = $1 AND p.estado <> 'archivado'))
       ORDER BY (eq.rol IS NOT NULL) DESC,
                array_position(ARRAY['convocatoria', 'borrador', 'revision_pares', 'revision_clinica', 'proxima', 'publicado', 'propuesto', 'rechazado'], p.estado), p.id
       LIMIT 200`,
@@ -193,6 +195,7 @@ async function entrar(db, user, proyectoId) {
   const yo = await one(db, 'SELECT * FROM aula_proyecto_equipo WHERE proyecto_id = $1 AND user_id = $2', [proyectoId, user.id]);
   const admin = user.role === 'admin';
   if (['propuesto', 'proxima', 'rechazado'].includes(p.estado) && !admin) throw notFound('Este proyecto todavía no tiene sala.');
+  if (!yo && !admin && p.privado) throw notFound('No encontramos este proyecto.');
   if (!yo && !admin) throw forbidden('Esta sala es del equipo del proyecto. Inscríbete en la convocatoria para participar.');
   return { p, rol: yo?.rol || null, admin, organiza: admin || yo?.rol === 'lider' };
 }
@@ -225,7 +228,8 @@ async function requisitos(db, p) {
   if (p.cambios_de) {
     lista.push({ clave: 'cambios', texto: cambios.n ? 'Falta resolver los cambios pedidos' : 'Cambios pedidos resueltos', ok: !cambios.n, ir: 'tareas' });
   }
-  return lista;
+  // En el concurso evalúa el jurado: no se asignan pares y las fuentes se cuentan en su página.
+  return p.privado ? lista.filter((r) => !['pares', 'fuentes'].includes(r.clave)) : lista;
 }
 
 export async function verProyecto(db, user, proyectoId, now = new Date()) {
@@ -488,6 +492,7 @@ const delRol = async (db, proyectoId, roles) => (await many(
 
 export async function enviarARevision(db, user, proyectoId, now = new Date()) {
   const { p } = await editar(db, user, proyectoId);
+  if (p.privado) throw conflict('Este artículo se entrega desde la página del concurso.');
   const faltan = (await requisitos(db, p)).filter((r) => !r.ok);
   if (faltan.length) throw badRequest(`Todavía ${faltan.length === 1 ? 'falta un punto' : `faltan ${plural(faltan.length, 'punto')}`} de la lista.`);
   const aClinica = p.cambios_de === 'clinica';
@@ -591,6 +596,7 @@ export async function proyectosParaAdmin(db) {
       `SELECT p.*, u.first_name, u.last_name, u.email,
               (SELECT count(*)::int FROM aula_proyecto_avisos a WHERE a.proyecto_id = p.id) AS avisos
          FROM aula_proyectos p LEFT JOIN aula_users u ON u.id = p.propuesto_por
+        WHERE NOT p.privado -- los del concurso se ven por código en su propia página
         ORDER BY (p.estado = 'propuesto') DESC, p.id DESC LIMIT 300`,
     ),
     many(

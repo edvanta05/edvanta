@@ -3,6 +3,7 @@
  * convocatorias, armar equipos y atender lo que la gente reporta.
  */
 import { useEffect, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { get, patch, post, del, put } from '../../api';
 import { useAsync } from '../../hooks';
 import { Button } from '../../ui/Button';
@@ -12,6 +13,7 @@ import { COLOR, ComoTabla, Lineas } from '../../ui/Graficas';
 import { entero } from '../../formato';
 import { PenLine, Repeat, Timer, Users } from 'lucide-react';
 import { useToast } from '../../ui/Toast';
+import Concurso from './Concurso';
 
 const ESTADO = {
   propuesto: 'Propuesta por revisar', rechazado: 'No se abrió', proxima: 'Próxima convocatoria', convocatoria: 'Convocatoria abierta', borrador: 'En borrador',
@@ -112,7 +114,7 @@ function Proyecto({ p, hacer, ocupado }) {
   );
 }
 
-const PARTES = [['proyectos', 'Proyectos'], ['reportes', 'Reportes'], ['actividad', 'Actividad y retención']];
+const PARTES = [['proyectos', 'Proyectos'], ['concurso', 'Concurso'], ['reportes', 'Reportes'], ['actividad', 'Actividad y retención']];
 const MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 const semanaCorta = (ymd) => `${Number(ymd.slice(8, 10))} ${MES[Number(ymd.slice(5, 7)) - 1]}`;
 const porc = (x) => (x === null || x === undefined ? '—' : `${String(x).replace('.', ',')} %`);
@@ -167,7 +169,7 @@ function Actividad() {
 
 export default function Comunidad() {
   const toast = useToast();
-  const [parte, setParte] = useState('proyectos');
+  const [parte, setParte] = useState(useSearchParams()[0].get('ver') === 'concurso' ? 'concurso' : 'proyectos');
   const [ocupado, setOcupado] = useState(false);
   const proyectos = useAsync(({ signal }) => get('/admin/comunidad/proyectos', { signal }), []);
   const reportes = useAsync(({ signal }) => get('/admin/comunidad/reportes', { signal }), []);
@@ -185,8 +187,9 @@ export default function Comunidad() {
         {PARTES.map(([c, n]) => <Button key={c} variant={parte === c ? 'primary' : 'secondary'} aria-pressed={parte === c} onClick={() => setParte(c)}>{n}{c === 'reportes' && cola.length > 0 && ` (${cola.length})`}</Button>)}
       </div>
       {parte === 'actividad' && <Actividad />}
-      {parte !== 'actividad' && actual.error && <p role="alert" className={TARJETA}>{actual.error.message} <button type="button" className="underline" onClick={actual.reload}>Volver a intentar</button></p>}
-      {parte !== 'actividad' && !actual.data && !actual.error && <p role="status" className={TARJETA}>Cargando…</p>}
+      {parte === 'concurso' && <Concurso />}
+      {!['actividad', 'concurso'].includes(parte) && actual.error && <p role="alert" className={TARJETA}>{actual.error.message} <button type="button" className="underline" onClick={actual.reload}>Volver a intentar</button></p>}
+      {!['actividad', 'concurso'].includes(parte) && !actual.data && !actual.error && <p role="status" className={TARJETA}>Cargando…</p>}
       {parte === 'proyectos' && proyectos.data && <ul className="grid gap-3">{proyectos.data.proyectos.map((p) => <Proyecto key={p.id} p={p} ocupado={ocupado} hacer={con(proyectos)} />)}</ul>}
       {parte === 'reportes' && reportes.data && (cola.length ? (
         <ul className="grid gap-3">{cola.map((r) => (

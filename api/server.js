@@ -19,6 +19,7 @@
  *    - Nunca expone stack traces al cliente en producción
  * ============================================================
  */
+import { concursoPublico } from './lib/aula/concurso.js';
 import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
@@ -468,6 +469,10 @@ app.use('/api/aula', createAulaRouter({
 // reembolsos y contracargos. Cuerpo crudo: la firma se verifica con él.
 app.post('/api/paypal-webhook', express.raw({ type: '*/*', limit: '256kb' }), crearWebhookPayPal({ db: aulaDb, mailer: aulaMailer }));
 // Programa de afiliados: clics de los enlaces ?ref= (lib/afiliados.js).
+// Estado de la convocatoria para /concurso-de-articulos-cientificos.
+app.get('/api/concurso', (_req, res, next) => {
+  concursoPublico(aulaDb).then((c) => res.set('Cache-Control', 'public, max-age=60').json(c)).catch(next);
+});
 app.use('/api/afiliados', crearRutaDeClics({ db: aulaDb }));
 
 // Ventas de guías: Hotmart avisa compras, reembolsos y carritos

@@ -1,0 +1,74 @@
+{
+  "/img/clases/colesterol-en-los-tendones-de-las-manos.webp": {
+    "alto": 391,
+    "ancho": 709,
+    "archivo": "CRIM2025-2255274.003.jpg",
+    "credito": {
+      "fuente": "Bagheri B, Shokri F, Farzaneh AH. Case Rep Med. 2025;2025:2255274, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/carm/2255274"
+    },
+    "pmcid": "PMC12507493",
+    "recorte": null
+  },
+  "/img/clases/electrocardiograma-con-potasio-de-ocho.webp": {
+    "alto": 397,
+    "ancho": 786,
+    "archivo": "jetem-5-3-v1f1.jpg",
+    "credito": {
+      "fuente": "Johnson D, Wiener D. J Educ Teach Emerg Med. 2020;5(3):V1–3, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.21980/J8KH1D"
+    },
+    "pmcid": "PMC10332545",
+    "recorte": null
+  },
+  "/img/clases/fondo-de-ojo-danado-por-la-presion-alta.webp": {
+    "alto": 296,
+    "ancho": 787,
+    "archivo": "fphar-11-00843-g002.jpg",
+    "credito": {
+      "fuente": "Zhang X, Peng L, Xie Q, et al. Front Pharmacol. 2020;11:843, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fphar.2020.00843"
+    },
+    "pmcid": "PMC7291867",
+    "recorte": "0,0,787,296"
+  },
+  "/img/clases/rinon-pequeno-por-enfermedad-cronica.webp": {
+    "alto": 567,
+    "ancho": 698,
+    "archivo": "diagnostics-06-00002-g025.jpg",
+    "credito": {
+      "fuente": "Hansen KL, Nielsen MB, Ewertsen C. Diagnostics (Basel). 2015;6(1):2, figura 25",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diagnostics6010002"
+    },
+    "pmcid": "PMC4808817",
+    "recorte": null
+  },
+  "/img/clases/rinon-sano-en-ecografia.webp": {
+    "alto": 477,
+    "ancho": 694,
+    "archivo": "diagnostics-06-00002-g001.jpg",
+    "credito": {
+      "fuente": "Hansen KL, Nielsen MB, Ewertsen C. Diagnostics (Basel). 2015;6(1):2, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diagnostics6010002"
+    },
+    "pmcid": "PMC4808817",
+    "recorte": null
+  },
+  "/img/clases/stent-del-corazon-tapado-por-un-coagulo.webp": {
+    "alto": 713,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000025207-i03.jpg",
+    "credito": {
+      "fuente": "Hussain KM, Jain A, Rane RP, et al. Cureus. 2022;14(5):e25207, figura 3",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.25207"
+    },
+    "pmcid": "PMC9211379",
+    "recorte": null
+  }
+}

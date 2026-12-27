@@ -248,6 +248,17 @@ export function contenidoProgramaAfiliados(p) {
   ].join('');
 }
 
+/** /concurso-de-articulos-cientificos: preguntas, plan, rúbrica y bases. */
+export function contenidoConcurso(c, { plan, rubrica, bases }) {
+  return [
+    parrafo(c.lead),
+    seccion('Preguntas para empezar', c.preguntas.map((g) => `<h3>${esc(g.area)}</h3>${lista(g.fichas.map(([t, q]) => `${t}. ${q}`))}`).join('')),
+    seccion('Doce semanas para escribirlo', `<ol>${plan.map((x) => `<li>${esc(x.replace(/^Semana \d+\. /, ''))}</li>`).join('')}</ol>`),
+    seccion('Cómo se califica', lista(rubrica.map((r) => `${r.titulo}: ${r.max} puntos`))),
+    seccion('Bases del concurso', bases.map(([t, x]) => `<h3>${esc(t)}</h3>${parrafo(x)}`).join('')),
+  ].join('');
+}
+
 /** /alianzas: para quién, lo disponible hoy, formas de colaborar y cómo empezar. */
 export function contenidoAlianzas(alianzas, { email, whatsapp } = {}) {
   return [

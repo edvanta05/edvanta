@@ -26,6 +26,8 @@ const IMAGEN_DEL_AREA = {
 
 const vistaSala = (s) => ({
   id: s.id,
+  // Con la clave, la pantalla busca el contenido de estudio de la sala.
+  clave: s.clave || null,
   nombre: s.nombre,
   descripcion: s.descripcion || '',
   area: s.area,
@@ -382,4 +384,55 @@ export async function quitarArchivo(db, user, salaId, archivoId, now) {
     [archivoId, salaId, user.id, now, manda],
   );
   if (!a) throw notFound('No encontramos ese archivo.');
+}
+
+// ─── El cuarto de estudio: avance y minutos ─────────────────
+
+const CLAVE_DE_AVANCE = /^(tema|paper):[a-z0-9-]{1,60}$/;
+
+export async function estudio(db, user, salaId, now = new Date()) {
+  await miembro(db, user, salaId);
+  const semana = bogotaDayStart(lunesDe(now));
+  const [mias, leidos, minutos] = await Promise.all([
+    many(db, 'SELECT clave FROM aula_sala_avance WHERE sala_id = $1 AND user_id = $2', [salaId, user.id]),
+    many(db, `SELECT clave, count(*)::int AS n FROM aula_sala_avance WHERE sala_id = $1 AND clave LIKE 'paper:%' GROUP BY clave`, [salaId]),
+    one(
+      db,
+      `SELECT coalesce(sum(minutos), 0)::int AS sala, coalesce(sum(minutos) FILTER (WHERE user_id = $2), 0)::int AS mios,
+              count(DISTINCT user_id)::int AS personas
+         FROM aula_sala_foco WHERE sala_id = $1 AND created_at >= $3`,
+      [salaId, user.id, semana],
+    ),
+  ]);
+  return {
+    hechos: mias.map((m) => m.clave),
+    leidos: Object.fromEntries(leidos.map((l) => [l.clave, l.n])),
+    minutos,
+  };
+}
+
+export async function marcarAvance(db, user, salaId, datos = {}, now = new Date()) {
+  await miembro(db, user, salaId);
+  const clave = str(datos.clave, 'clave', 'El tema', { max: 70 });
+  if (!CLAVE_DE_AVANCE.test(clave)) throw badRequest('Ese tema no existe.', { field: 'clave' });
+  if (typeof datos.hecho !== 'boolean') throw badRequest('Falta el estado.', { field: 'hecho' });
+  if (!datos.hecho) {
+    await db.query('DELETE FROM aula_sala_avance WHERE sala_id = $1 AND user_id = $2 AND clave = $3', [salaId, user.id, clave]);
+    return;
+  }
+  const { n } = await one(db, 'SELECT count(*)::int AS n FROM aula_sala_avance WHERE sala_id = $1 AND user_id = $2', [salaId, user.id]);
+  if (n >= 200) throw badRequest('Ya marcaste demasiados temas en esta sala.');
+  await db.query('INSERT INTO aula_sala_avance (sala_id, user_id, clave, created_at) VALUES ($1, $2, $3, $4) ON CONFLICT DO NOTHING', [salaId, user.id, clave, now]);
+}
+
+/** Suma un bloque de estudio terminado. Nadie estudia 25 minutos en menos de 25. */
+export async function sumarFoco(db, user, salaId, minutos, now = new Date()) {
+  await miembro(db, user, salaId);
+  const m = int(minutos, 'minutos', 'Los minutos', { min: 5, max: 60 });
+  await db.query(
+    `INSERT INTO aula_sala_foco (sala_id, user_id, minutos, created_at)
+     SELECT $1::bigint, $2::bigint, $3::smallint, $4::timestamptz
+      WHERE NOT EXISTS (SELECT 1 FROM aula_sala_foco WHERE user_id = $2 AND created_at > $4::timestamptz - make_interval(mins => $3::int - 1))`,
+    [salaId, user.id, m, now],
+  );
 }
