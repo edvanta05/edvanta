@@ -194,6 +194,7 @@ export const REGLAS = [
   [/\bTNF\b/g, 'te ene efe'],
   [/\bJAK1\b/g, 'yak uno'],
   [/\bJAK\b/g, 'yak'],
+  [/\bSTAT\b/g, 'estat'],
   [/\bBCG\b/g, 'be ce ge'],
   [/\bIGRA\b/g, 'igra'],
   [/\bMIPRES\b/g, 'mipres'],
