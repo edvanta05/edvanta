@@ -1,0 +1,86 @@
+{
+  "/img/clases/bioequivalencia-de-una-liraglutida-con-la-de-referencia.webp": {
+    "alto": 217,
+    "ancho": 372,
+    "archivo": "fphar-14-1326865-g003.jpg",
+    "credito": {
+      "fuente": "Liu C, Xu H, Yuan F, et al. Front Pharmacol. 2023;14:1326865, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fphar.2023.1326865"
+    },
+    "pmcid": "PMC10766854",
+    "recorte": "0,300,372,517"
+  },
+  "/img/clases/calidad-de-webs-que-ofrecen-agonistas-de-glp-1-para-adelgazar.webp": {
+    "alto": 729,
+    "ancho": 762,
+    "archivo": "formative_v9i1e68792_fig2.jpg",
+    "credito": {
+      "fuente": "Oyama R, Okuhara T, Furukawa E, et al. JMIR Form Res. 2025;9:e68792, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/68792"
+    },
+    "pmcid": "PMC11736224",
+    "recorte": null
+  },
+  "/img/clases/incertidumbre-residual-en-las-etapas-de-comparabilidad.webp": {
+    "alto": 573,
+    "ancho": 750,
+    "archivo": "pharmaceuticals-17-00235-g004.jpg",
+    "credito": {
+      "fuente": "Mascarenhas-Melo F, Diaz M, Gonçalves MBS, et al. Pharmaceuticals (Basel). 2024;17(2):235, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ph17020235"
+    },
+    "pmcid": "PMC10892806",
+    "recorte": null
+  },
+  "/img/clases/peso-con-liraglutida-biosimilar-y-de-referencia-post-hoc.webp": {
+    "alto": 431,
+    "ancho": 732,
+    "archivo": "40842_2025_219_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Ghosh S, Sethi B, Kalra S, et al. Cardiovasc Diabetol Endocrinol Rep. 2025;11:6, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s40842-025-00219-7"
+    },
+    "pmcid": "PMC11964147",
+    "recorte": null
+  },
+  "/img/clases/requisitos-de-datos-de-un-biosimilar-y-del-producto-de-referencia.webp": {
+    "alto": 219,
+    "ancho": 767,
+    "archivo": "pharmaceuticals-17-00235-g002.jpg",
+    "credito": {
+      "fuente": "Mascarenhas-Melo F, Diaz M, Gonçalves MBS, et al. Pharmaceuticals (Basel). 2024;17(2):235, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ph17020235"
+    },
+    "pmcid": "PMC10892806",
+    "recorte": null
+  },
+  "/img/clases/riesgo-de-sesgo-en-estudios-de-visita-academica.webp": {
+    "alto": 1154,
+    "ancho": 1400,
+    "archivo": "jamanetwopen-e2453684-g002.jpg",
+    "credito": {
+      "fuente": "Rome BN, Dancel E, Chaitoff A, et al. JAMA Netw Open. 2025;8(1):e2453684, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2024.53684"
+    },
+    "pmcid": "PMC12543401",
+    "recorte": null
+  },
+  "/img/clases/uso-fuera-de-indicacion-de-agonistas-de-glp-1-por-condado.webp": {
+    "alto": 541,
+    "ancho": 764,
+    "archivo": "gr1.jpg",
+    "credito": {
+      "fuente": "Spinelli KJ, Oakes AH, Chiu ST, et al. Am J Med Open. 2025;13:100100, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.ajmo.2025.100100"
+    },
+    "pmcid": "PMC12151216",
+    "recorte": null
+  }
+}
