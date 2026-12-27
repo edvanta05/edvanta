@@ -1,0 +1,86 @@
+{
+  "/img/clases/como-ven-pacientes-y-publico-la-farmacia-comunitaria.webp": {
+    "alto": 301,
+    "ancho": 709,
+    "archivo": "HEX-21-409-g002.jpg",
+    "credito": {
+      "fuente": "Hindi AMK, Schafheutle EI, Jacobs S. Health Expect. 2017;21(2):409–28, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1111/hex.12639"
+    },
+    "pmcid": "PMC5867331",
+    "recorte": null
+  },
+  "/img/clases/errores-de-dosis-con-y-sin-teach-back.webp": {
+    "alto": 525,
+    "ancho": 794,
+    "archivo": "jamanetwopen-e2350969-g002.jpg",
+    "credito": {
+      "fuente": "Carroll AR, Johnson JA, Stassun JC, et al. JAMA Netw Open. 2024;7(1):e2350969, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2023.50969"
+    },
+    "pmcid": "PMC10792470",
+    "recorte": null
+  },
+  "/img/clases/importancia-de-los-servicios-de-farmacia-para-el-publico.webp": {
+    "alto": 490,
+    "ancho": 709,
+    "archivo": "12913_2019_3987_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Policarpo V, Romano S, António JHC, et al. BMC Health Serv Res. 2019;19:186, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12913-019-3987-3"
+    },
+    "pmcid": "PMC6429700",
+    "recorte": null
+  },
+  "/img/clases/legibilidad-de-materiales-para-pacientes-por-fuente.webp": {
+    "alto": 800,
+    "ancho": 800,
+    "archivo": "jmir_v24i1e31284_fig2.jpg",
+    "credito": {
+      "fuente": "Pearson K, Ngo S, Ekpo E, et al. J Med Internet Res. 2022;24(1):e31284, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.2196/31284"
+    },
+    "pmcid": "PMC8790699",
+    "recorte": null
+  },
+  "/img/clases/modelo-de-calidad-de-servicio-y-lealtad-en-farmacias.webp": {
+    "alto": 348,
+    "ancho": 1400,
+    "archivo": "12913_2026_15546_Fig1_HTML.webp",
+    "credito": {
+      "fuente": "Nguyen TTX, Ho TM, Doan DA, et al. BMC Health Serv Res. 2026;26:1744, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12913-026-15546-3"
+    },
+    "pmcid": "PMC13818194",
+    "recorte": null
+  },
+  "/img/clases/recomendaciones-de-farmaceuticos-ante-un-dolor-de-cabeza.webp": {
+    "alto": 327,
+    "ancho": 798,
+    "archivo": "gr1.jpg",
+    "credito": {
+      "fuente": "Mohammadi M, Torshizi A, Heidari M, et al. Explor Res Clin Soc Pharm. 2026;22:100724, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.rcsop.2026.100724"
+    },
+    "pmcid": "PMC12969350",
+    "recorte": "0,0,798,327"
+  },
+  "/img/clases/violencia-verbal-y-ganas-de-renunciar.webp": {
+    "alto": 522,
+    "ancho": 695,
+    "archivo": "pharmacy-12-00088-g002.jpg",
+    "credito": {
+      "fuente": "Popčević M, Javorina T, Košiček M, et al. Pharmacy (Basel). 2024;12(3):88, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmacy12030088"
+    },
+    "pmcid": "PMC11207363",
+    "recorte": null
+  }
+}

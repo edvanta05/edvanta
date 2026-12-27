@@ -269,6 +269,24 @@ Puntos para la lectura clínica:
 - **Caso clínico.** La prevalencia de hipertermia maligna (alrededor de 1 por cada 98.000 anestesias) viene de una sola institución en Estados Unidos, y la mortalidad sin dantroleno, de casos publicados en China. No son datos colombianos.
 - Las imágenes incluyen un caso de toxicidad en una mujer de 95 años y un kit de emulsión lipídica; los pies aclaran a quién corresponden.
 
+## Servicio al Cliente y Comunicación con el Paciente, unidad 1 (27-dic-2026, sin publicar)
+
+Fundamentos del servicio. **Unidad completa: 2 de 2 clases.** Primer curso de la familia de atención al paciente con la plantilla final. Faltan las unidades 2 (comunicación clara y teach-back), 3 (clientes difíciles y quejas) y 4 (canales digitales y medición).
+
+La migración 285 sí se generó, a diferencia de los paquetes de farmacología: este curso está en estado borrador, de modo que la migración guarda las clases sin publicarlas. No queda nada visible para el público.
+
+| Curso | Clase | Control automático | Lectura clínica de Karla | Audio |
+|---|---|---|---|---|
+| Servicio al Cliente, unidad 1 | Qué es el servicio al cliente en farmacia: de la venta a la experiencia del paciente | Pasa | Pendiente | Pendiente |
+| Servicio al Cliente, unidad 1 | Protocolo de atención al cliente en droguería: momentos de verdad paso a paso | Pasa | Pendiente | Pendiente |
+
+Puntos para la revisión:
+
+- Las seis dimensiones del servicio y su relación con lealtad y recomendación vienen de un estudio de modelado en farmacias comunitarias de 2026, hecho fuera de Colombia. Las percepciones del público, de una revisión del Reino Unido y de un estudio portugués. **No hay datos colombianos citados.**
+- El estudio de pacientes simulados que sostiene la clase de protocolo es de otro país y mide conductas, no resultados en salud.
+- La clase de protocolo **no cita normativa colombiana** de dispensación (Resolución 1403 de 2007). Si quieres que el protocolo quede amarrado a la norma, hay que abrirla y añadir esa capa.
+- Las imágenes se reutilizan del paquete de Marketing en Droguerías, con sus créditos ya verificados.
+
 ## Sistema Nervioso Central, unidad 3 (27-dic-2026, sin publicar)
 
 Antiepilépticos. 5 de 7 clases. Faltan la clase de seguridad (valproato y HLA-B*1502) y el caso integrador. La migración (284) se genera cuando se apruebe publicar.

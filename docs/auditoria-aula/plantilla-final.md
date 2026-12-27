@@ -6,20 +6,21 @@ Generada con `node scripts/auditar-plantilla-final.mjs` sobre el catálogo que r
 
 | Estado | Clases | Parte |
 |---|---:|---:|
-| Lista para audio | 401 | 20,4 % |
+| Lista para audio | 403 | 20,5 % |
 | Plantilla final con ajustes | 0 | 0,0 % |
 | Formato anterior, contenido propio | 328 | 16,7 % |
 | Formato anterior, contenido genérico | 953 | 48,5 % |
-| Sin experiencia de clase | 281 | 14,3 % |
+| Sin experiencia de clase | 279 | 14,2 % |
 | **Total** | **1963** | |
 
-**Faltan 1562 clases** para que todas puedan pasar a audio. «Lista» quiere decir que pasa las reglas automáticas, no que Karla la haya leído.
+**Faltan 1560 clases** para que todas puedan pasar a audio. «Lista» quiere decir que pasa las reglas automáticas, no que Karla la haya leído.
 
 ## Por curso
 
 | Curso | Clases | Listas | Con ajustes | Anterior propio | Anterior genérico | Sin experiencia | Faltan |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Curso de liraglutida para visitadores médicos | 12 | 6 | 0 | 0 | 0 | 6 | 6 |
+| Curso de Servicio al Cliente y Comunicación con el Paciente | 8 | 2 | 0 | 0 | 0 | 6 | 6 |
 | Curso de Farmacología Cardiovascular | 33 | 6 | 0 | 27 | 0 | 0 | 27 |
 | Asuntos Regulatorios Sanitarios ante INVIMA | 9 | 0 | 0 | 0 | 9 | 0 | 9 |
 | Autocuidado de la tiroides | 8 | 0 | 0 | 4 | 4 | 0 | 8 |
@@ -82,7 +83,6 @@ Generada con `node scripts/auditar-plantilla-final.mjs` sobre el catálogo que r
 | Curso de Regulación Sanitaria del Cannabis Medicinal en Colombia | 35 | 0 | 0 | 0 | 35 | 0 | 35 |
 | Curso de Renovación de Registros Sanitarios de Medicamentos | 32 | 0 | 0 | 0 | 32 | 0 | 32 |
 | Curso de Respuesta a Requerimientos del INVIMA | 33 | 0 | 0 | 0 | 33 | 0 | 33 |
-| Curso de Servicio al Cliente y Comunicación con el Paciente | 8 | 0 | 0 | 0 | 0 | 8 | 8 |
 | Curso de Terapias Dirigidas en Oncología | 34 | 0 | 0 | 0 | 34 | 0 | 34 |
 | Curso de uso seguro de cosméticos para pacientes | 9 | 0 | 0 | 0 | 0 | 9 | 9 |
 | Curso de Validación de Métodos Analíticos | 33 | 0 | 0 | 0 | 33 | 0 | 33 |
