@@ -184,8 +184,8 @@ const ESCUELA_SALUD = ['Escuela de Salud y Farmacia Clínica', '/escuelas/salud-
 /**
  * Del caso al curso y al certificado: lo que vende. Los beneficios y el
  * precio son los del camino «Estudiar con certificado» de la ficha
- * (COP 60.000 en Colombia y 65.000 en otros países, con descuento, si
- * se compra al inscribirse o en los primeros 7 días).
+ * (el precio del nivel del curso, de COP 60.000 a 120.000, si se compra
+ * al inscribirse o en los primeros 7 días; api/lib/precio-certificado.js).
  */
 function CertificadoCta({ curso, final = null }) {
   const destino = curso || ESCUELA_SALUD;

@@ -71,7 +71,10 @@ describe('migraciones', () => {
     expect(visita).toHaveLength(9);
     expect(pacientes).toHaveLength(9);
     expect(rows.every((r) => r.status === 'borrador' && r.kind === 'edvanta')).toBe(true);
-    expect(visita.every((r) => r.area === 'Visita Médica por Producto' && r.unidades === 4 && r.clases === 12 && r.certificate_price === 60000)).toBe(true);
+    expect(visita.every((r) => r.area === 'Visita Médica por Producto' && r.unidades === 4 && r.clases === 12)).toBe(true);
+    // Precio por nivel (migración 294): básico 60.000; intermedio y avanzado 80.000.
+    expect(visita.every((r) => [60000, 80000].includes(r.certificate_price))).toBe(true);
+    expect(visita.filter((r) => r.certificate_price === 60000).map((r) => r.title).sort()).toEqual(['Curso de cosméticos para visitadores médicos', 'Curso de vitamina D para visitadores médicos']);
     expect(pacientes.every((r) => r.area === 'Mi Tratamiento' && r.unidades === 3 && r.clases === 9 && r.certificate_price === null)).toBe(true);
     expect(rows.map((r) => r.title)).toContain('Curso de liraglutida para visitadores médicos');
     expect(rows.map((r) => r.title)).toContain('Curso de liraglutida para pacientes');

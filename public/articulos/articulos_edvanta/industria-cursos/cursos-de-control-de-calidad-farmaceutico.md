@@ -6,7 +6,7 @@ Aquí encontrarás qué aprender para trabajar en un laboratorio de análisis, q
 
 > **En resumen**
 >
-> - En Edvanta empiezas gratis, con la primera unidad abierta, Control de Calidad de Medicamentos, Validación de Métodos Analíticos, Buenas Prácticas de Laboratorio y Estudios de Estabilidad. El certificado verificable es opcional: COP 60.000.
+> - En Edvanta empiezas gratis, con la primera unidad abierta, Control de Calidad de Medicamentos, Validación de Métodos Analíticos, Buenas Prácticas de Laboratorio y Estudios de Estabilidad. El certificado verificable es opcional: de COP 60.000 a COP 120.000 según el curso.
 > - Lo que más se evalúa en entrevistas: cálculos farmacopeicos, cromatografía, validación de métodos, estabilidad e investigaciones fuera de especificación.
 > - La integridad de datos ya no es un tema de sistemas: es responsabilidad de cada analista.
 
@@ -33,7 +33,7 @@ Un buen analista no solo ejecuta: **revisa sus propios datos con escepticismo**.
 
 ## Cursos de control de calidad farmacéutico en Edvanta: primera unidad gratis
 
-Estos cursos se empiezan **gratis** (la primera unidad de cada curso) en el aula de Edvanta, en línea y a tu ritmo, con casos, quices y foros. El certificado verificable cuesta COP 60.000 por curso, si lo quieres.
+Estos cursos se empiezan **gratis** (la primera unidad de cada curso) en el aula de Edvanta, en línea y a tu ritmo, con casos, quices y foros. El certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, si lo quieres.
 
 | Curso gratis | Para qué te sirve |
 |---|---|
@@ -97,7 +97,7 @@ Hazlos primero a mano o en una hoja de cálculo. Si después usas inteligencia a
 
 ### ¿Hay cursos de control de calidad farmacéutico gratis con certificado?
 
-Sí. En Edvanta la primera unidad de los cursos de control de calidad es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000). En otras plataformas, el acceso gratuito y el certificado dependen de cada una.
+Sí. En Edvanta la primera unidad de los cursos de control de calidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). En otras plataformas, el acceso gratuito y el certificado dependen de cada una.
 
 ### ¿Qué debo aprender primero: HPLC o validación de métodos?
 

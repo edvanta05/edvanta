@@ -49,10 +49,10 @@ El curso de Edvanta dedica una unidad completa al diseño experimental y la esta
 
 | Curso | Dónde | Costo |
 |---|---|---|
-| [Validación de Métodos Analíticos](/curso-de-validacion-de-metodos-analiticos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Estudios de Estabilidad de Medicamentos](/curso-de-estudios-de-estabilidad-de-medicamentos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
+| [Validación de Métodos Analíticos](/curso-de-validacion-de-metodos-analiticos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| [Estudios de Estabilidad de Medicamentos](/curso-de-estudios-de-estabilidad-de-medicamentos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
+| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
 
 ## Cursos complementarios en otras plataformas
 
@@ -82,7 +82,7 @@ Un método indicador de estabilidad separa el principio activo de sus productos 
 
 ### ¿Hay cursos de validación de métodos analíticos gratis?
 
-Sí. En Edvanta, Validación de Métodos Analíticos se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+Sí. En Edvanta, Validación de Métodos Analíticos se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ### ¿Qué guía rige la validación de métodos analíticos?
 

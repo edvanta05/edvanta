@@ -27,7 +27,7 @@ Regentes y auxiliares de farmacia son quienes más tiempo pasan con el paciente 
 | [Farmacoterapia de la Hipertensión Arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial) | Acompañar a pacientes crónicos |
 | [Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes) | Insulinas, hipoglucemia y adherencia |
 
-El contenido se estudia gratis. La primera unidad es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+El contenido se estudia gratis. La primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ## Cursos complementarios en otras plataformas
 
@@ -74,7 +74,7 @@ Llevarlos en Excel, y luego en un tablero, convierte la experiencia del día a d
 
 ### ¿Hay cursos gratis para auxiliares de farmacia con certificado?
 
-Sí. En Edvanta el contenido de cursos como Servicio al Cliente, Farmacología Cardiovascular o BPE tiene la primera unidad gratis, y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+Sí. En Edvanta el contenido de cursos como Servicio al Cliente, Farmacología Cardiovascular o BPE tiene la primera unidad gratis, y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ### ¿Qué curso le sirve a un regente de farmacia?
 

@@ -57,7 +57,7 @@ El marketing farmacéutico es, en gran parte, comunicación científica: explica
 - [Curso para Hablar frente a la Cámara](/curso-para-hablar-frente-a-la-camara)
 - [Servicio al Cliente](/curso-de-servicio-al-cliente)
 
-La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000). La [Escuela de Marketing y Comunicación Farmacéutica](/escuelas/marketing-y-comunicacion-farmaceutica) de Edvanta reúne estos temas y los programas que tenemos en desarrollo.
+La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). La [Escuela de Marketing y Comunicación Farmacéutica](/escuelas/marketing-y-comunicacion-farmaceutica) de Edvanta reúne estos temas y los programas que tenemos en desarrollo.
 
 ## Roles de marketing en el sector farmacéutico
 

@@ -40,8 +40,8 @@ Por ejemplo: «El procedimiento de limpieza exige registrar la verificación vis
 
 | Curso | Dónde | Costo |
 |---|---|---|
-| [Auditoría de Calidad Farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Aseguramiento de la Calidad Farmacéutica](/curso-de-aseguramiento-de-la-calidad-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
+| [Auditoría de Calidad Farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| [Aseguramiento de la Calidad Farmacéutica](/curso-de-aseguramiento-de-la-calidad-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
 | [Auditoría](/curso-de-auditoria) | Curso curado | Lo define la plataforma |
 | [ISO 9001:2015 — Interpretación, Implementación y Auditoría](/curso-de-iso-9001-2015-interpretacion-implementacion-y-auditoria) | Curso curado | Lo define la plataforma |
 
@@ -89,7 +89,7 @@ Las habilidades de comunicación cuentan tanto como la norma. Los cursos de [com
 
 ### ¿Hay cursos de auditoría farmacéutica gratis?
 
-Sí. En Edvanta, Auditoría de Calidad Farmacéutica se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+Sí. En Edvanta, Auditoría de Calidad Farmacéutica se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ### ¿Qué norma se usa para auditar sistemas de gestión?
 

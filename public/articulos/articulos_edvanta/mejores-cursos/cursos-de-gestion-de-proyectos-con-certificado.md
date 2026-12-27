@@ -53,7 +53,7 @@ En estos proyectos, el riesgo regulatorio y de calidad pesa tanto como el cronog
 - [Liderazgo y Trabajo en Equipo](/curso-de-liderazgo-y-trabajo-en-equipo)
 - [Negociación y Persuasión](/curso-de-negociacion-y-persuasion)
 
-La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ## ¿Y la certificación PMP?
 

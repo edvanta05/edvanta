@@ -55,7 +55,7 @@ En la práctica, los médicos eligen tratamientos según la gravedad, la edad o 
 
 > **Contenido editorial:** algunos enlaces son de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
 
-Para manejar los datos, revisa las guías de [cursos gratis de Python para farmacia](/articulos/cursos-gratis-python-para-farmacia) y de [detección de señales en farmacovigilancia](/articulos/cursos-gratis-deteccion-de-senales). Para el contexto clínico, los cursos de Edvanta (primera unidad gratis) de [Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes) y [Farmacoterapia de la Hipertensión Arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial) ayudan a entender los tratamientos que se analizan: la primera unidad es gratis y el curso completo con certificado cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+Para manejar los datos, revisa las guías de [cursos gratis de Python para farmacia](/articulos/cursos-gratis-python-para-farmacia) y de [detección de señales en farmacovigilancia](/articulos/cursos-gratis-deteccion-de-senales). Para el contexto clínico, los cursos de Edvanta (primera unidad gratis) de [Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes) y [Farmacoterapia de la Hipertensión Arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial) ayudan a entender los tratamientos que se analizan: la primera unidad es gratis y el curso completo con certificado cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ## Errores frecuentes
 

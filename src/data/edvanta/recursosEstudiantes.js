@@ -28,7 +28,7 @@ export const RECURSOS_ESTUDIANTES = {
   titulo: 'Recursos gratuitos para estudiantes de',
   resaltado: 'Química Farmacéutica y Farmacia',
   lead: 'Cursos con casos de Colombia y la primera unidad abierta, guías para elegir tu área, alertas sanitarias con fuente oficial y herramientas para tu primer empleo. Para estudiantes y egresados de Química Farmacéutica, Farmacia y Regencia de Farmacia.',
-  certificado: 'El contenido de los cursos es gratuito. Si necesitas el certificado verificable para tu hoja de vida, es opcional y cuesta COP 60.000 por curso.',
+  certificado: 'El contenido de los cursos es gratuito. Si necesitas el certificado verificable para tu hoja de vida, es opcional y cuesta de COP 60.000 a COP 120.000 según el curso.',
 };
 
 /** Los cursos que imparte Edvanta, por área (verificados en producción). */
@@ -155,7 +155,7 @@ export const TEXTO_PARA_ENLAZAR = 'Recursos gratuitos para estudiantes de Quími
 export const HTML_PARA_ENLAZAR = `<a href="${URL_RECURSOS_ESTUDIANTES}">Recursos gratuitos para estudiantes de Química Farmacéutica (Edvanta)</a>: cursos de BPM, asuntos regulatorios, farmacología y farmacoterapia, guías de carrera y alertas del INVIMA.`;
 
 export const PREGUNTAS_RECURSOS = [
-  ['¿Los cursos son gratis de verdad?', 'Sí. Todo el contenido de los cursos de esta página es gratuito: clases, casos y evaluaciones. El certificado verificable es opcional y cuesta COP 60.000 por curso, solo si lo necesitas para tu hoja de vida.'],
+  ['¿Los cursos son gratis de verdad?', 'Sí. Todo el contenido de los cursos de esta página es gratuito: clases, casos y evaluaciones. El certificado verificable es opcional y cuesta de COP 60.000 a COP 120.000 según el curso, solo si lo necesitas para tu hoja de vida.'],
   ['¿Quién prepara los cursos?', 'Los imparte Edvanta, una empresa colombiana de educación farmacéutica. La línea editorial y la revisión clínica están a cargo de Karla Hernández, química farmacéutica clínica de la Universidad del Atlántico.'],
   ['¿Sirven para Regencia de Farmacia?', 'Varios sí: los de buenas prácticas, servicio farmacéutico, farmacología y habilidades para el trabajo también son útiles en Regencia de Farmacia. En la ficha de cada curso dice a quién va dirigido.'],
   ['¿Puedo citar el material de Edvanta en un trabajo académico?', 'Sí. Cada artículo trae la cita lista en Vancouver y APA, y en la página de prensa está la forma de citar a Edvanta como organización.'],

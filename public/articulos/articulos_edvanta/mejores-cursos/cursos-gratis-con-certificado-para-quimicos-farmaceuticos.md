@@ -4,7 +4,7 @@
 
 > **En resumen**
 >
-> - Edvanta: 61 cursos de formación farmacéutica con la primera unidad gratis; el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+> - Edvanta: 61 cursos de formación farmacéutica con la primera unidad gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 > - Edutin Academy: cursos gratuitos de calidad, datos, SST e idiomas, con certificado de pago.
 > - Coursera: cursos internacionales, la mayoría en inglés, con modelos de acceso que varían por curso.
 > - El curso virtual de 50 horas del SG-SST es gratuito por ley y lo ofrecen las ARL.
@@ -21,7 +21,7 @@ Pocas cosas entran en la tercera fila. El ejemplo más conocido en Colombia es e
 
 ## Los cursos de Edvanta: formación farmacéutica con casos de Colombia
 
-Edvanta imparte 61 cursos para profesionales. La primera unidad de cada curso es gratis; el curso completo (clases, casos, quices, actividades y certificado verificable con código) cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000). Los más pedidos:
+Edvanta imparte 61 cursos para profesionales. La primera unidad de cada curso es gratis; el curso completo (clases, casos, quices, actividades y certificado verificable con código) cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Los más pedidos:
 
 **Calidad y BPM**
 - [Buenas Prácticas de Manufactura — BPM](/curso-de-buenas-practicas-de-manufactura-bpm)
@@ -106,7 +106,7 @@ El curso virtual de 50 horas del SG-SST es gratuito por norma, incluido su certi
 
 ### ¿Cuánto cuesta el certificado de Edvanta?
 
-COP 60.000 por curso. Es opcional: el contenido completo se estudia gratis.
+De COP 60.000 a COP 120.000 según el curso, si lo compras en tus primeros 7 días. Es opcional: el contenido completo se estudia gratis.
 
 ### ¿Los cursos de Edvanta tienen validez en Colombia?
 

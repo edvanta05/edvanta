@@ -27,6 +27,7 @@ export const CANDADOS = Object.freeze({
   CRM: 7_420_005,            // sincronización del CRM de contactos (lib/aula/crm-contactos.js)
   CAMPANA_RUTA: 7_420_006,   // campaña de la ruta gratuita a listas importadas (lib/aula/campana-ruta-gratuita.js)
   CAMPANAS_PANEL: 7_420_007, // campañas escritas en el panel (lib/aula/correos-panel.js)
+  PAYPAL: 7_420_008,         // conciliación de órdenes de PayPal (lib/paypal-tienda.js)
 });
 
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));

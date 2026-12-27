@@ -57,7 +57,7 @@ El PGR no es un documento estático. Se actualiza cuando cambia el perfil de ben
 
 > **Contenido editorial:** algunos enlaces son de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
 
-Un PGR se presenta ante la autoridad y se integra al expediente del medicamento. Los cursos de Edvanta (primera unidad gratis) de [Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos), [Modificaciones al Registro Sanitario de Medicamentos](/curso-de-modificaciones-al-registro-sanitario-de-medicamentos) y [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) complementan esta formación: la primera unidad es gratis y el curso completo con certificado cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+Un PGR se presenta ante la autoridad y se integra al expediente del medicamento. Los cursos de Edvanta (primera unidad gratis) de [Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos), [Modificaciones al Registro Sanitario de Medicamentos](/curso-de-modificaciones-al-registro-sanitario-de-medicamentos) y [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) complementan esta formación: la primera unidad es gratis y el curso completo con certificado cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ## Un ejemplo de medida adicional
 

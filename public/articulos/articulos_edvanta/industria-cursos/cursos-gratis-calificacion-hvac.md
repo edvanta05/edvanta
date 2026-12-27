@@ -43,9 +43,9 @@ Estas pruebas siguen la lógica general de calificación de diseño, instalació
 
 | Curso | Dónde | Costo |
 |---|---|---|
-| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [BPM en la Industria Farmacéutica](/curso-de-bpm-en-la-industria-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Central de Mezclas](/curso-de-central-de-mezclas) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
+| [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| [BPM en la Industria Farmacéutica](/curso-de-bpm-en-la-industria-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| [Central de Mezclas](/curso-de-central-de-mezclas) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
 
 El curso de Central de Mezclas es útil si trabajas con preparaciones estériles en un servicio farmacéutico, donde las áreas limpias y las cabinas también se califican.
 
@@ -97,7 +97,7 @@ Es la prueba que confirma que el filtro instalado y su sello no tienen fugas. Se
 
 ### ¿Hay cursos gratis de calificación de HVAC?
 
-En Edvanta, Validaciones y Calificaciones te da la base de calificación y se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000). Para el diseño de HVAC existen cursos especializados en otras plataformas.
+En Edvanta, Validaciones y Calificaciones te da la base de calificación y se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Para el diseño de HVAC existen cursos especializados en otras plataformas.
 
 ### ¿Por qué importan las presiones diferenciales?
 

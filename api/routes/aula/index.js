@@ -32,6 +32,7 @@ import { attachSession, requireAdmin, requireDocente, requireUser } from './midd
 import { precioPublicoRouter } from './precio-publico.js';
 import { adminComunidadRouter } from './admin-comunidad.js';
 import { adminEbooksRouter } from './admin-ebooks.js';
+import { adminPayPalRouter, paypalRouter } from './paypal.js';
 import { adminAfiliadosRouter, afiliadosRouter } from './afiliados.js';
 import {
   avisosRouter, muroRouter, perfilRouter, proyectosRouter, concursoRouter, publicacionesRouter, redRouter, salasRouter,
@@ -50,8 +51,17 @@ export function createAulaRouter({
   crearPreferencia = null,
   // Cliente de PayPal (lib/paypal.js); sin él se crea con las variables de entorno.
   paypal = undefined,
+  // TRM para convertir a dólares (lib/paypal-precios.js); las pruebas la fijan.
+  trm = undefined,
+  // Dirección pública de la API (enlaces de descarga); sin ella, API_URL o el sitio.
+  apiUrl = null,
+  // Límites de intentos de PayPal (routes/aula/paypal.js); las pruebas los ajustan.
+  paypalLimites = null,
 }) {
-  const deps = { db, storage, mailer, siteUrl, secureCookies, adminEmailHashes, notifyEmail, crearPreferencia, paypal };
+  const deps = {
+    db, storage, mailer, siteUrl, secureCookies, adminEmailHashes, notifyEmail, crearPreferencia, paypal, trm, apiUrl,
+    limites: paypalLimites || undefined,
+  };
   const router = express.Router();
 
   router.use((_req, res, next) => {
@@ -84,6 +94,8 @@ export function createAulaRouter({
   router.use('/opiniones', opinionesRouter(deps));
   // Precio del certificado para quien mira (país y plazo de la oferta).
   router.use('/precio-certificado', precioPublicoRouter(deps));
+  // PayPal (USD) para cursos, ebooks y guías: con o sin cuenta (lib/paypal-tienda.js).
+  router.use('/paypal', paypalRouter(deps));
   // Interés, propuestas y contacto: se envían sin cuenta.
   router.use('/solicitudes', solicitudesRouter(deps));
   // Inscripción con encuesta a los grupos de apoyo: sin cuenta.
@@ -112,6 +124,8 @@ export function createAulaRouter({
   admin.use('/', adminComunidadRouter());
   // Código de 6 horas para subir los PDF de los ebooks (routes/ebooks.js).
   admin.use('/ebooks', adminEbooksRouter());
+  // PayPal: órdenes, reembolsos, conciliación, precios en USD y diagnóstico.
+  admin.use('/paypal', adminPayPalRouter(deps));
   router.use('/admin', requireAdmin, admin);
 
   router.use((_req, _res, next) => next(notFound('Esta ruta del aula no existe.')));

@@ -56,7 +56,7 @@ Para aprender a usar estos asistentes, revisa la guía de [cursos de inteligenci
 
 > **Contenido editorial:** algunos enlaces son de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
 
-Para el lado de la calidad, los cursos de Edvanta (primera unidad gratis) de [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) y [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) dan la base para evaluar y validar sistemas: la primera unidad es gratis y el curso completo con certificado cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000). Y si quieres programar tus propios análisis, revisa la guía de [cursos gratis de Python para farmacia](/articulos/cursos-gratis-python-para-farmacia).
+Para el lado de la calidad, los cursos de Edvanta (primera unidad gratis) de [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) y [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) dan la base para evaluar y validar sistemas: la primera unidad es gratis y el curso completo con certificado cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Y si quieres programar tus propios análisis, revisa la guía de [cursos gratis de Python para farmacia](/articulos/cursos-gratis-python-para-farmacia).
 
 ## Errores frecuentes
 

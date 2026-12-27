@@ -55,7 +55,7 @@ Las buenas prácticas de manufactura de la Unión Europea están reunidas en el 
 
 > **Contenido editorial:** algunos enlaces son de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
 
-Para la parte local, los cursos de Edvanta (primera unidad gratis) de [Asuntos Regulatorios Sanitarios ante el INVIMA](/curso-de-asuntos-regulatorios-sanitarios-ante-invima), [Regulación de Medicamentos Biosimilares](/curso-de-regulacion-de-medicamentos-biosimilares) y [Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos) ofrecen el contexto colombiano: la primera unidad es gratis y el curso completo con certificado cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+Para la parte local, los cursos de Edvanta (primera unidad gratis) de [Asuntos Regulatorios Sanitarios ante el INVIMA](/curso-de-asuntos-regulatorios-sanitarios-ante-invima), [Regulación de Medicamentos Biosimilares](/curso-de-regulacion-de-medicamentos-biosimilares) y [Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos) ofrecen el contexto colombiano: la primera unidad es gratis y el curso completo con certificado cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ## Cómo seguir las decisiones de la EMA
 

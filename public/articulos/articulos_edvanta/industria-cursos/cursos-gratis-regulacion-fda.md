@@ -66,7 +66,7 @@ Cuando la FDA inspecciona una planta y encuentra incumplimientos, entrega un for
 
 ## Cómo se conecta con Colombia
 
-El régimen colombiano es distinto, pero los conceptos se parecen: registro sanitario, evaluación farmacéutica y farmacológica, bioequivalencia y buenas prácticas de manufactura. Estos cursos de Edvanta (primera unidad gratis) te dan la base local, con la primera unidad gratis y certificado en el curso completo (COP 60.000 en los primeros 7 días (lista: COP 199.000)):
+El régimen colombiano es distinto, pero los conceptos se parecen: registro sanitario, evaluación farmacéutica y farmacológica, bioequivalencia y buenas prácticas de manufactura. Estos cursos de Edvanta (primera unidad gratis) te dan la base local, con la primera unidad gratis y certificado en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)):
 
 - [Asuntos Regulatorios Farmacéuticos en Colombia](/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia)
 - [Registro Sanitario de Medicamentos ante el INVIMA](/curso-de-registro-sanitario-de-medicamentos-ante-el-invima)

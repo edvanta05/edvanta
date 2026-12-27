@@ -96,7 +96,8 @@ describe('clasificación, sin base de datos', () => {
 });
 
 describe('el correo', () => {
-  const curso = { id: 1, slug: CAMPANA.slugCurso, certificate_price: 60000 };
+  // Gestión de calidad: nivel especializado, 120.000 en Colombia (lista 171.000).
+  const curso = { id: 1, slug: CAMPANA.slugCurso, certificate_price: 120000 };
   const baja = enlaceDeBaja(SITIO, 42, SECRETO);
   const amp = (url) => url.replaceAll('&', '&amp;');
 
@@ -106,9 +107,11 @@ describe('el correo', () => {
     expect(m.html).toContain(`${SITIO}/${CAMPANA.slugCurso}/inscripcion?camino=certificado&amp;utm_source=correo`);
     expect(m.html).toContain('utm_campaign=gestion-calidad-2026-12&amp;utm_content=calidad-boton');
     expect(m.html).toContain(`${SITIO}/${CAMPANA.slugCurso}/inscripcion?camino=gratis`);
-    expect(m.html).toContain('Certifícate hoy con descuento: COP 60.000 en Colombia, en vez de COP 199.000.');
-    expect(m.html).toContain('primeros 7 días desde la inscripción (desde otros países, COP 65.000)');
-    expect(m.html).toContain('COP 199.000');
+    expect(m.html).toContain('Certifícate hoy con descuento: COP 120.000 en Colombia, en vez de COP 171.000.');
+    // Ya no hay un precio más alto para otros países.
+    expect(m.html).toContain('primeros 7 días desde la inscripción.');
+    expect(m.html).not.toContain('desde otros países');
+    expect(m.html).toContain('COP 171.000');
     expect(m.html).toContain('Mercado Pago');
     expect(m.html).toContain(`${SITIO}/curso-de-auditoria-de-calidad-farmaceutica`);
     expect(m.html).toContain(amp(baja));
@@ -122,7 +125,7 @@ describe('el correo', () => {
     expect(m.html).toContain(`>${BOTON_DESCUENTO}</a>`);
     expect(BOTON_DESCUENTO).toBe('Certificarme con descuento hoy');
     // El preencabezado (lo que se ve junto al asunto) abre con la oferta.
-    expect(m.html).toMatch(/<div style="display:none;[^>]*>Certifícate hoy con descuento: COP 60\.000 en Colombia, en vez de COP 199\.000\./);
+    expect(m.html).toMatch(/<div style="display:none;[^>]*>Certifícate hoy con descuento: COP 120\.000 en Colombia, en vez de COP 171\.000\./);
     expect(m.html).toContain('Certifícate hoy con descuento');
     expect(m.html).not.toMatch(/solo hoy|termina hoy|vence hoy|últimas horas|últimos cupos/i);
   });
@@ -136,8 +139,8 @@ describe('el correo', () => {
 
   it('a quien ya está inscrito le dice su precio real: el de lista si su plazo venció', () => {
     const m = correoDeCampana({ correo: 'x@x.co', nombre: 'Luis', segmento: 'inscrito', inscritoEl: '2026-10-01T12:00:00Z', avance: 40 }, { siteUrl: SITIO, curso, bajaUrl: baja, ahora: AHORA });
-    expect(m.html).toContain('COP 199.000');
-    expect(m.html).not.toContain('COP 60.000');
+    expect(m.html).toContain('COP 171.000');
+    expect(m.html).not.toContain('COP 120.000');
     // Sin descuento vigente, el correo no habla de descuento.
     expect(m.html).not.toMatch(/descuento/i);
     expect(m.html).toContain('>Obtener mi certificado con Mercado Pago</a>');
@@ -149,7 +152,8 @@ describe('el correo', () => {
   it('y el descuento con su fecha real si aún está dentro de sus 7 días', () => {
     const m = correoDeCampana({ correo: 'x@x.co', nombre: 'Luis', segmento: 'inscrito', inscritoEl: '2026-12-05T12:00:00Z' }, { siteUrl: SITIO, curso, bajaUrl: baja, ahora: AHORA });
     expect(m.subject).toBe('Luis, tu descuento en Gestión de Calidad vence el 12 de diciembre');
-    expect(m.html).toContain('Tu descuento vence el 12 de diciembre: certifícate hoy por COP 60.000 en Colombia, en vez de COP 199.000.');
+    // Se inscribió antes del cambio de precios (27-dic): se le cumple el precio que se le prometió.
+    expect(m.html).toContain('Tu descuento vence el 12 de diciembre: certifícate hoy por COP 60.000 en Colombia, en vez de COP 171.000.');
     expect(m.html).toContain(`>${BOTON_DESCUENTO}</a>`);
   });
 

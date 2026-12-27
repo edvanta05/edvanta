@@ -27,7 +27,7 @@ import { timingSafeEqual } from 'node:crypto';
 import express from 'express';
 import {
   codigoDeSubidaValido, ebookALaVenta, ebooksConPdf, esEbook, guardarPdf, idsDeEbooks, leerDescarga, leerPdf,
-  pdfListo, pedidoIncluye, registroDelPdf,
+  ordenPayPalIncluye, pdfListo, pedidoIncluye, registroDelPdf,
 } from '../lib/ebooks.js';
 
 const WHATSAPP = 'https://wa.me/573006332244';
@@ -86,15 +86,19 @@ export function crearRutasDeEbooks({ query, adminToken = process.env.ADMIN_TOKEN
     if (!datos || !esEbook(datos.id)) {
       return paginaDeAviso(res, 403, 'Este enlace no es válido', 'Revisa que hayas copiado el enlace completo del correo de tu compra. Si el problema sigue, escríbenos con tu número de pago.');
     }
+    const conPayPal = datos.proveedor === 'paypal';
     let orden = null;
     try {
-      const { rows } = await query('SELECT status, items FROM orders WHERE payment_id = $1 LIMIT 1', [datos.pago]);
+      // Mercado Pago: orders por el número del pago. PayPal: su orden (lib/paypal-tienda.js).
+      const { rows } = conPayPal
+        ? await query('SELECT estado, items FROM paypal_ordenes WHERE id = $1 LIMIT 1', [datos.pago])
+        : await query('SELECT status, items FROM orders WHERE payment_id = $1 LIMIT 1', [datos.pago]);
       orden = rows[0] || null;
     } catch (e) {
       console.error('[ebooks] Consulta del pedido:', e.message);
       return paginaDeAviso(res, 503, 'No pudimos revisar tu compra', 'Intenta de nuevo en unos minutos.');
     }
-    if (!pedidoIncluye(orden, datos.id)) {
+    if (!(conPayPal ? ordenPayPalIncluye(orden, datos.id) : pedidoIncluye(orden, datos.id))) {
       return paginaDeAviso(res, 403, 'No encontramos esta compra', 'El pago de este enlace no aparece aprobado. Si acabas de pagar, espera unos minutos y vuelve a abrir el enlace.');
     }
     if (!(await pdfListo(datos.id))) {
@@ -115,7 +119,7 @@ export function crearRutasDeEbooks({ query, adminToken = process.env.ADMIN_TOKEN
       else res.destroy(e);
     });
     flujo.pipe(res);
-    console.log(JSON.stringify({ msg: 'descarga de ebook', ebook: datos.id, pago: datos.pago }));
+    console.log(JSON.stringify({ msg: 'descarga de ebook', ebook: datos.id, pago: conPayPal ? `p${datos.pago}` : datos.pago }));
   });
 
   router.get('/admin/ebooks', paraSubir, async (_req, res) => {

@@ -6,7 +6,7 @@ Esta guía reúne qué aprender para trabajar en producción, qué cursos existe
 
 > **En resumen**
 >
-> - En Edvanta empiezas gratis, con la primera unidad abierta, BPM, Validaciones y Calificaciones, Central de Mezclas y Buenas Prácticas de Elaboración. El certificado verificable es opcional: COP 60.000.
+> - En Edvanta empiezas gratis, con la primera unidad abierta, BPM, Validaciones y Calificaciones, Central de Mezclas y Buenas Prácticas de Elaboración. El certificado verificable es opcional: de COP 60.000 a COP 120.000 según el curso.
 > - En Colombia, la Resolución 1160 de 2016 establece los manuales de BPM, incluido uno específico para medicamentos estériles.
 > - Las competencias más valoradas: operación de procesos, control en proceso, documentación de lote, limpieza y despeje de línea.
 
@@ -30,7 +30,7 @@ Esta guía reúne qué aprender para trabajar en producción, qué cursos existe
 
 ## Cursos de producción farmacéutica en Edvanta: primera unidad gratis
 
-Se estudian **gratis**, en línea y a tu ritmo, con casos, quices y foros. El certificado verificable cuesta COP 60.000 por curso, si lo necesitas.
+Se estudian **gratis**, en línea y a tu ritmo, con casos, quices y foros. El certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, si lo necesitas.
 
 | Curso gratis | Para qué te sirve |
 |---|---|
@@ -92,7 +92,7 @@ Empieza por las BPM generales y, después, profundiza en la línea donde trabaja
 
 ### ¿Dónde estudiar un curso de BPM gratis?
 
-En Edvanta, el Curso de Buenas Prácticas de Manufactura se estudia en línea y a tu ritmo: la primera unidad es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+En Edvanta, el Curso de Buenas Prácticas de Manufactura se estudia en línea y a tu ritmo: la primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ### ¿Qué estudiar para trabajar en producción farmacéutica?
 

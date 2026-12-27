@@ -69,7 +69,7 @@ En el área de calidad, Excel suele ser la primera herramienta para llevar regis
 - [Buenas Prácticas de Documentación Farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica)
 - [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica)
 
-La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000). Una advertencia: cuando una hoja de cálculo se usa para decisiones de calidad en la industria farmacéutica, puede requerir controles y validación. La validación es la base de ese tema, y el curso gratuito de [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) la explica.
+La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Una advertencia: cuando una hoja de cálculo se usa para decisiones de calidad en la industria farmacéutica, puede requerir controles y validación. La validación es la base de ese tema, y el curso gratuito de [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones) la explica.
 
 ## Errores frecuentes en las hojas de Excel de salud
 

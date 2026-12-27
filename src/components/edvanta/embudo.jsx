@@ -20,7 +20,7 @@
  *                          diseño de dic-2026 su acción está en el héroe.
  *
  *  Las ofertas dicen solo lo que es cierto hoy: los cursos propios se
- *  estudian gratis y el certificado cuesta COP 60.000 por curso.
+ *  estudian gratis y el certificado cuesta de COP 60.000 a 120.000 según el curso.
  * ============================================================
  */
 
@@ -64,8 +64,8 @@ export const llevaCierre = (pathname = '/') => seccionDeRuta(pathname) !== null 
 export const OFERTAS = {
   profesionales: {
     titulo: 'Prueba la primera unidad. Certifícate con el curso completo.',
-    texto: 'En cada curso de Edvanta la primera unidad es abierta. El curso completo, con certificado verificable, cuesta COP 60.000 si lo compras en tus primeros 7 días, en un solo pago.',
-    puntos: ['Primera unidad abierta en cada curso', 'Curso completo con certificado: COP 60.000', 'Casos reales y quices en el aula'],
+    texto: 'En cada curso de Edvanta la primera unidad es abierta. El curso completo, con certificado verificable, cuesta desde COP 60.000 según el nivel del curso, si lo compras en tus primeros 7 días, en un solo pago.',
+    puntos: ['Primera unidad abierta en cada curso', 'Curso completo con certificado: desde COP 60.000', 'Casos reales y quices en el aula'],
     principal: { to: '/cursos', texto: 'Ver los cursos' },
     whatsapp: 'Hola, equipo Edvanta. Quiero que me recomienden un curso para empezar.',
     formulario: 'Te recomendamos por dónde empezar',

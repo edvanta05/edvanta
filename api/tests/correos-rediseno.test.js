@@ -135,7 +135,7 @@ describe('con el curso real de Hipertensión', () => {
     expect(d.totalClases).toBe(clases.length);
     expect(d.unidad.clases.map((c) => c.minutos)).toEqual(clases.slice(0, d.unidad.clases.length).map((l) => l.durationMinutes));
     expect(d.portada).toBe(`${SITIO}/img/correos/cursos/farmacoterapia-hipertension.jpg`);
-    expect(d.oferta).toMatchObject({ precio: 60000, precioLista: 199000 });
+    expect(d.oferta).toMatchObject({ precio: 60000, precioLista: 86000 });
 
     enviados.length = 0;
     await enviarCorreoEmbudo(db, mailer, { correo: 'laura@prueba.co', plantilla: 'inscripcion-curso', clave: String(curso.id), now: AHORA, datos: { nombre: 'Laura', curso: HTA, cursoUrl: `${SITIO}/aula/x`, siteUrl: SITIO } });
@@ -161,7 +161,7 @@ describe('con el curso real de Hipertensión', () => {
     const t = texto(enviados[0].html);
     expect(enviados[0].subject).toMatch(/^Tu precio de \$60\.000 termina el \d+ de \p{L}+$/u);
     expect(t).toMatch(/7 días siguientes a tu inscripción: COP 60\.000 en Colombia/);
-    expect(t).toContain('Después cuesta COP 199.000');
+    expect(t).toContain('Después cuesta COP 86.000');
   });
 
   it('los envíos nuevos están apagados si nadie los enciende', async () => {

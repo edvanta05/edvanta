@@ -22,7 +22,7 @@
 import { descripcionDeCurso, resumenUtil } from './meta-seo.js';
 import { palabraClaveDe } from './seo-cursos-propios.js';
 import { busquedasDeCompra, buscanGratis } from './keywords-cursos.js';
-import { OFERTA_CERTIFICADO } from './precio-certificado.js';
+import { OFERTA_CERTIFICADO, listaDe } from './precio-certificado.js';
 
 const esc = (t) => String(t ?? '')
   .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -73,22 +73,19 @@ const pesos = (valor) => `$${Number(valor).toLocaleString('es-CO', { maximumFrac
 
 /**
  * El precio del curso completo con la condición real de la oferta:
- * Colombia, otros países, plazo de 7 días y precio de lista. Sin esta
- * condición, «$60.000» se lee como precio permanente y la ficha no
+ * Colombia, plazo de 7 días y precio de lista del nivel del curso. Sin
+ * esta condición, el precio se lee como permanente y la ficha no
  * coincide con el checkout.
  */
 export function textoDePrecioDelCurso(ficha) {
   const co = Number(ficha?.certificado?.precio) || 0;
   if (co <= 0) return 'Acceso gratis al contenido.';
-  const otros = Number(OFERTA_CERTIFICADO.resto) > 0 && Number(OFERTA_CERTIFICADO.resto) !== co
-    ? `; ${pesos(OFERTA_CERTIFICADO.resto)} desde otros países`
-    : '';
+  // Precio de lista del curso (lib/precio-certificado.js): solo si hay oferta real.
+  const precioLista = Number(ficha?.certificado?.lista) || listaDe(co) || 0;
   const dias = Number(OFERTA_CERTIFICADO.diasDeLaOferta) || 0;
-  const plazo = dias > 0 ? ` si compras al inscribirte o dentro de los ${dias} días siguientes` : '';
-  const lista = Number(OFERTA_CERTIFICADO.precioDeLista) > co
-    ? `; después, ${pesos(OFERTA_CERTIFICADO.precioDeLista)}`
-    : '';
-  return `${pesos(co)} en Colombia${otros}${plazo}${lista}`;
+  const plazo = dias > 0 && precioLista > co ? ` si compras al inscribirte o dentro de los ${dias} días siguientes` : '';
+  const lista = precioLista > co ? `; después, ${pesos(precioLista)}` : '';
+  return `${pesos(co)} en Colombia${plazo}${lista}`;
 }
 
 /** Las mismas preguntas frecuentes de la ficha (FichaDeCurso.jsx). */

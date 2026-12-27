@@ -53,7 +53,7 @@ Cada uno se investiga como una desviación, buscando la causa raíz y no solo el
 
 ## Cursos de formas sólidas
 
-En Edvanta empiezas gratis, con la primera unidad abierta, la base de calidad y producción, con la primera unidad gratis y certificado en el curso completo (COP 60.000 en los primeros 7 días (lista: COP 199.000)):
+En Edvanta empiezas gratis, con la primera unidad abierta, la base de calidad y producción, con la primera unidad gratis y certificado en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)):
 
 - [Buenas Prácticas de Manufactura (BPM)](/curso-de-buenas-practicas-de-manufactura-bpm)
 - [BPM en la Industria Farmacéutica](/curso-de-bpm-en-la-industria-farmaceutica)

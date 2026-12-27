@@ -45,7 +45,7 @@ Las personas liberan partículas y microorganismos todo el tiempo. Por eso el pe
 
 ## Cursos de manufactura estéril
 
-En Edvanta, estos cursos gratuitos te dan la base, con la primera unidad gratis y certificado en el curso completo (COP 60.000 en los primeros 7 días (lista: COP 199.000)):
+En Edvanta, estos cursos gratuitos te dan la base, con la primera unidad gratis y certificado en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)):
 
 | Curso | Para qué sirve |
 |---|---|
