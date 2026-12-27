@@ -80,6 +80,9 @@ const Salas = lazy(() => import('./pages/Salas'));
 const Sala = lazy(() => import('./pages/Sala'));
 const Proyectos = lazy(() => import('./pages/Proyectos'));
 const Proyecto = lazy(() => import('./pages/Proyecto'));
+const Afiliados = lazy(() => import('./pages/Afiliados'));
+const AdminAfiliados = lazy(() => import('./pages/admin/Afiliados'));
+const AdminAfiliado = lazy(() => import('./pages/admin/Afiliados').then((m) => ({ default: m.AfiliadoDetalle })));
 const AdminComunidad = lazy(() => import('./pages/admin/Comunidad'));
 
 const fullPage = (element) => <Suspense fallback={<PageLoader />}>{element}</Suspense>;
@@ -110,6 +113,8 @@ const TITLES = [
   [/^\/aula\/salas/, 'Salas de estudio'],
   [/^\/aula\/proyectos\/\d+/, 'Sala de proyecto'],
   [/^\/aula\/proyectos/, 'Salas de proyectos'],
+  [/^\/aula\/afiliados/, 'Afiliados'],
+  [/^\/aula\/admin\/afiliados/, 'Afiliados'],
   [/^\/aula\/admin\/comunidad$/, 'Muro, salas y proyectos'],
   [/^\/aula\/admin\/assist\/ventas/, 'Ventas'],
   [/^\/aula\/admin\/assist/, 'Atención y ventas'],
@@ -228,6 +233,8 @@ export default function AulaApp() {
             <Route path="correos" element={<Correos />} />
             <Route path="contactos/importar" element={<ImportarLista />} />
             <Route path="embudo" element={<Embudo />} />
+            <Route path="afiliados" element={<AdminAfiliados />} />
+            <Route path="afiliados/:id" element={<AdminAfiliado />} />
             <Route path="finanzas" element={<Finanzas />} />
             <Route path="estadistica" element={<Estadistica />} />
             <Route path="cursos" element={<Cursos />} />
@@ -285,6 +292,7 @@ export default function AulaApp() {
           <Route element={<RequireAula><MarcoAula /></RequireAula>}>
             <Route path="perfil" element={<Perfil />} />
             <Route path="perfil/:id" element={<PerfilDeColega />} />
+            <Route path="afiliados/*" element={<Afiliados />} />
             <Route path="muro/estadisticas" element={<Estadisticas />} />
             <Route path="muro" element={<Muro />} />
             <Route path="salas" element={<Salas />} />

@@ -11,6 +11,7 @@
  * ============================================================
  */
 import { apiUrl } from '../config/api';
+import { datosDeAfiliado } from './afiliado';
 import { conSesion, inscribirme } from './misCursos';
 import { nombreDeCurso } from './slug';
 
@@ -62,7 +63,7 @@ export async function miCuenta() {
 export async function iniciarCompra({ items, medio, correo }) {
   const conCursos = items.some((i) => cursoDe(i.id));
   const conPayPal = medio === 'paypal';
-  const cuerpo = { items: items.map((i) => ({ id: i.id, qty: 1 })), medio };
+  const cuerpo = { items: items.map((i) => ({ id: i.id, qty: 1 })), medio, ...datosDeAfiliado() };
   let res;
   try {
     // El curso debe estar en su aula antes de pagarlo: al aprobarse el pago

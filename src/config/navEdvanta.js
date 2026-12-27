@@ -145,6 +145,7 @@ export const FOOTER_PRINCIPAL = [
       { label: 'Pacientes y cuidadores', to: '/contigo' },
       { label: 'Instituciones', to: '/instituciones' },
       { label: 'Alianzas', to: '/alianzas' },
+      { label: 'Programa de afiliados', to: '/programa-de-afiliados' },
       { label: 'Sobre Edvanta', to: '/sobre-edvanta' },
     ],
   },

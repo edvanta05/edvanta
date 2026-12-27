@@ -38,6 +38,7 @@ const PaginaPublica = lazy(() => import('./pages/PaginaPublica'));
 const ClasePublica = lazy(() => import('./pages/ClasePublica'));
 const InscripcionCurso = lazy(() => import('./pages/InscripcionCurso'));
 const VerificarCertificado = lazy(() => import('./pages/VerificarCertificado'));
+const ProgramaAfiliados = lazy(() => import('./pages/edvanta/ProgramaAfiliados'));
 const Carrito = lazy(() => import('./pages/Carrito'));
 const PresentacionAparte = lazy(() => import('./pages/PresentacionAparte'));
 const Publicacion = lazy(() => import('./pages/Publicaciones'));
@@ -250,6 +251,7 @@ export default function App() {
         <Route path="/contacto" element={<Contacto />} />
         <Route path="/prensa" element={<Prensa />} />
         <Route path="/alianzas" element={<Alianzas />} />
+        <Route path="/programa-de-afiliados" element={<ProgramaAfiliados />} />
         <Route path="/recursos-para-estudiantes-de-quimica-farmaceutica" element={<RecursosEstudiantes />} />
         <Route path="/autores/karla-hernandez" element={<AutorPage />} />
         <Route path="/politica-editorial" element={<PaginaEditorial slug="politica-editorial" />} />
