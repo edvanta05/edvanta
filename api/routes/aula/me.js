@@ -31,10 +31,34 @@ const ids = (req) => ({
  */
 async function cursoPedido(db, ref) {
   const texto = String(ref ?? '').toLowerCase();
-  if (/^\d+$/.test(texto)) return idField(texto, 'courseId', 'El curso');
+  if (/^\d+$/.test(texto)) return reemplazoDe(db, idField(texto, 'courseId', 'El curso'));
   const r = /^curso-[a-z0-9-]+$/.test(texto) ? await resolverSlug(db, texto) : null;
   if (r?.entidad !== 'aula') throw notFound('No encontramos este curso entre los que tienes asignados.');
-  return r.id;
+  return reemplazoDe(db, r.id);
+}
+
+/**
+ * Un curso archivado que se reemplazó por otro publicado con el mismo
+ * título, de la misma empresa: su enlace abre el nuevo. Pasa cuando una
+ * capacitación se vuelve a importar con sus archivos y la versión vieja se
+ * archiva; los enlaces que ya circulan en el equipo siguen sirviendo.
+ */
+async function reemplazoDe(db, courseId) {
+  const [nuevo] = await many(
+    db,
+    `SELECT n.id
+       FROM aula_courses o
+       JOIN aula_courses n
+         ON n.id <> o.id AND n.kind = o.kind
+        AND n.company_id IS NOT DISTINCT FROM o.company_id
+        AND lower(btrim(n.title)) = lower(btrim(o.title))
+      WHERE o.id = $1 AND (o.status = 'archivado' OR o.deleted_at IS NOT NULL)
+        AND n.status = 'publicado' AND n.deleted_at IS NULL AND n.current_version_id IS NOT NULL
+      ORDER BY n.published_at DESC NULLS LAST, n.id DESC
+      LIMIT 1`,
+    [courseId],
+  );
+  return nuevo ? Number(nuevo.id) : courseId;
 }
 
 /** Slug vigente de cada curso, para los enlaces de la lista. */
@@ -323,15 +347,24 @@ export function meRouter(deps = {}) {
   const cursoInstitucional = async (db, user, now, courseId) => {
     const [curso] = await many(
       db,
-      `SELECT c.id, c.title, c.current_version_id, c.company_id, co.name AS empresa, co.email_domains,
+      `SELECT c.id, c.title, c.status, c.current_version_id, c.company_id, co.name AS empresa, co.email_domains,
               ${SLUG_DEL_CURSO} AS slug
          FROM aula_courses c
          JOIN aula_companies co ON co.id = c.company_id
-        WHERE c.id = $1 AND c.kind = 'empresa' AND c.status = 'publicado'
-          AND c.deleted_at IS NULL AND c.current_version_id IS NOT NULL`,
+        WHERE c.id = $1 AND c.kind = 'empresa' AND c.deleted_at IS NULL`,
       [courseId],
     );
     if (!curso) return null;
+    if (curso.status !== 'publicado' || curso.current_version_id == null) {
+      // A quien es de la empresa se le dice por qué no abre; a los demás,
+      // lo mismo que si el curso no existiera.
+      const [yo] = await many(db, 'SELECT company_id FROM aula_users WHERE id = $1', [user.id]);
+      if (yo?.company_id == null || String(yo.company_id) !== String(curso.company_id)) return null;
+      throw new AulaError(403, curso.status === 'archivado' ? 'curso_no_disponible' : 'curso_sin_publicar',
+        curso.status === 'archivado'
+          ? `Esta capacitación de ${curso.empresa} se archivó. Busca la vigente en Mi aula.`
+          : `Esta capacitación de ${curso.empresa} todavía no está publicada. Cuando la publiquen, la verás en Mi aula.`);
+    }
     const listo = { courseId: curso.id, slug: curso.slug || null };
     const inscrito = async () => (await many(
       db,
@@ -442,7 +475,7 @@ export function meRouter(deps = {}) {
   router.post('/catalog/:courseId/enroll', route(async (req, res) => {
     const { db, user, now } = req.aula;
     const { courseId } = ids(req);
-    const inscripcion = await inscribirEnCatalogo(db, user, now, courseId, req.body?.visitante);
+    const inscripcion = await inscribirEnCatalogo(db, user, now, await reemplazoDe(db, courseId), req.body?.visitante);
     res.status(201).json({ ok: true, ...inscripcion });
   }));
 
@@ -456,7 +489,7 @@ export function meRouter(deps = {}) {
     if (resuelto?.entidad !== 'aula') {
       throw notFound('No encontramos este curso entre los disponibles.');
     }
-    const inscripcion = await inscribirEnCatalogo(db, user, now, resuelto.id, req.body?.visitante);
+    const inscripcion = await inscribirEnCatalogo(db, user, now, await reemplazoDe(db, resuelto.id), req.body?.visitante);
     res.status(201).json({ ok: true, ...inscripcion });
   }));
 

@@ -19,7 +19,7 @@ import { Link, useNavigate } from '../navegacion';
 import {
   ArrowRight, Award, BadgeCheck, Bookmark, BookOpen, Building2, Check, ClipboardList, FolderOpen, Lock, Play, Target,
 } from 'lucide-react';
-import { del, fileUrl, get, patch, post, put } from '../api';
+import { del, get, patch, post, put } from '../api';
 import {
   Barra, Carga, carreraDe, cx, Falla, fechaCorta, Pestanas, useAccion, Vacio,
 } from '../comunidad/piezas';
@@ -29,10 +29,8 @@ import { datosDeAfiliado } from '../../lib/afiliado';
 import { rutaEnAula } from '../rutas';
 import { useAulaSession } from '../session';
 import GuiasParaTi from '../comunidad/GuiasParaTi';
+import PortadaDeCurso from '../components/PortadaDeCurso';
 
-const PORTADA = '/img/fotos/profesionales-estudiando-con-laptop-800.webp';
-const portadaDe = (c) => (c.coverFileId ? fileUrl(c.coverFileId) : c.coverUrl) || PORTADA;
-const aLaPortada = (e) => { if (!e.currentTarget.src.endsWith(PORTADA)) e.currentTarget.src = PORTADA; };
 const clases = (c) => (c.lessons.required ? `${c.lessons.done} de ${plural(c.lessons.required, 'clase')}` : `${Math.round(c.progressPct || 0)} % de avance`);
 
 /** El curso que sigue: el último que abrió y todavía puede abrir. */
@@ -49,7 +47,7 @@ function Continuar({ curso }) {
   const empezo = curso.lessons.done > 0 || curso.lastAccessAt;
   return (
     <Link className="cn" to={rutaEnAula(curso)}>
-      <img src={portadaDe(curso)} onError={aLaPortada} width="640" height="360" alt="" />
+      <PortadaDeCurso curso={curso} diferida={false} />
       <div>
         {(curso.companyName || curso.category) && <span className="lb">{curso.companyName || curso.category}</span>}
         <h2>{curso.title}</h2>
@@ -65,7 +63,7 @@ function Continuar({ curso }) {
 function MiCurso({ curso }) {
   const cuerpo = (
     <>
-      <img src={portadaDe(curso)} onError={aLaPortada} width="640" height="360" loading="lazy" alt="" />
+      <PortadaDeCurso curso={curso} />
       <div>
         {curso.institucional && <span className="lb"><BadgeCheck className="i" aria-hidden="true" />Certificado incluido</span>}
         <h3>{curso.title}</h3>
@@ -84,7 +82,7 @@ function MiCurso({ curso }) {
 function CursoNuevo({ curso, guardado, alGuardar, alEmpezar, ocupado }) {
   return (
     <article className="cd tl">
-      <img src={portadaDe(curso)} onError={aLaPortada} width="640" height="360" loading="lazy" alt="" />
+      <PortadaDeCurso curso={curso} />
       <div>
         {curso.category && <span className="lb">{curso.category}</span>}
         <h3>{curso.title}</h3>
