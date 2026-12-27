@@ -29,7 +29,9 @@ reconstruir=0
 # Un build que falló (red, Docker Hub) se reintenta en la próxima vuelta.
 [ -f "$ESTADO/reconstruir-pendiente" ] && reconstruir=1
 # grep -q con <<< y no con pipe: con pipefail, el SIGPIPE de git diff daría falso.
-if [ "$antes" != "$despues" ] && grep -qE '^(api/|Dockerfile\.api$|src/data/(courses|featuredCourses|edvanta/concurso)\.js$)' \
+# Los archivos de src/ son los que copia Dockerfile.api (lo comprueba
+# api/tests/imagen-de-la-api.test.js): si uno cambia, la API cambia.
+if [ "$antes" != "$despues" ] && grep -qE '^(api/|Dockerfile\.api$|src/data/(courses|featuredCourses)\.js$|src/data/edvanta/(concurso|presentacionDeCurso|heroesDePortada|escuelas)\.js$)' \
   <<<"$(git diff --name-only "$antes" "$despues")"; then
   reconstruir=1
 fi

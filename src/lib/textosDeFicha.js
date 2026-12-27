@@ -28,6 +28,17 @@ export function partirTitulo(titulo) {
   return [palabras.slice(0, i).join(' '), palabras.slice(i).join(' ')];
 }
 
+/**
+ * El título como lo escribe la portada del curso: «Curso de» en una línea
+ * chica y el nombre debajo. ['Curso de', 'Farmacología Renal']; sin esa
+ * entrada, [null, nombre].
+ */
+export function partirComoPortada(nombre) {
+  const t = String(nombre || '').trim();
+  const m = /^(curso\s+(?:de|para))\s+(.+)$/i.exec(t);
+  return m ? [m[1], m[2]] : [null, t];
+}
+
 /** «Farmacoterapia de la Hipertensión Arterial», sin «Curso de». */
 export const nombreCorto = (nombre) => {
   const t = String(nombre || '').replace(/^Curso\s+(de|para)\s+/i, '');

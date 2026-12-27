@@ -18,13 +18,12 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, Navigate, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { medirCta } from '../components/curso/BotonesDeCompra';
-import { Check, ChevronRight, Minus } from 'lucide-react';
+import { ArrowDown, Check, ChevronRight, Minus } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import {
-  CertificadoDelCurso, DatosDelCurso, FotoDeCurso, PreguntasFrecuentes,
+  CertificadoDelCurso, DatosDelCurso, FotoDeCurso, PreguntasFrecuentes, TituloDeHeroe, marcoDeHeroe,
 } from '../components/curso/ficha/SeccionesDeCurso';
-import { Boton } from '../components/edvanta/instituciones';
 import { BotonAccion } from '../components/curso/ficha/piezas';
 import { fotoDeCurso } from '../data/edvanta/presentacionDeCurso';
 import { apiUrl } from '../config/api';
@@ -159,7 +158,7 @@ export default function InscripcionCurso() {
 
       <main className="pg cu">
         {/* 1 · Qué elige */}
-        <section className={`ha l u-h${foto.ancha ? '' : ' u-fe'}`}>
+        <section {...marcoDeHeroe(foto)}>
           <FotoDeCurso foto={foto} />
           <div className="wrap">
             <div className="tx">
@@ -168,14 +167,22 @@ export default function InscripcionCurso() {
                 <ChevronRight className="i" aria-hidden="true" />
                 <Link to={ficha.url}>Volver al curso</Link>
               </nav>
-              <h1 className={`h1 md${nombre.length > 70 ? ' u-xl' : ' u-lg'}`}>
-                Inscríbete en el {antes.replace(/^Curso/, 'curso')} <em>{despues}</em>
-              </h1>
+              {foto.portada ? <TituloDeHeroe nombre={nombre} portada antesDe="Inscríbete en el" /> : (
+                <h1 className={`h1 md${nombre.length > 70 ? ' u-xl' : ' u-lg'}`}>
+                  Inscríbete en el {antes.replace(/^Curso/, 'curso')} <em>{despues}</em>
+                </h1>
+              )}
               <p className="ld ins-ld">
                 Con el curso completo un docente revisa tus actividades, te dice qué mejorar y resuelve tus dudas por
                 WhatsApp. Si prefieres conocerlo antes, la primera unidad es gratis.
               </p>
-              <div className="act"><Boton href="#planes">Comparar las opciones</Boton></div>
+              {/* Los dos caminos, a la vista desde el primer pantallazo (27-dic-2026):
+                  antes aquí solo estaba «Comparar las opciones», que no inscribe. */}
+              <div className="act">
+                {botonCertificado('inscripcion_heroe')}
+                {botonGratis('inscripcion_heroe')}
+              </div>
+              <div className="u-lk"><a href="#planes"><ArrowDown className="i u-sh" aria-hidden="true" />Comparar las dos opciones</a></div>
             </div>
           </div>
         </section>

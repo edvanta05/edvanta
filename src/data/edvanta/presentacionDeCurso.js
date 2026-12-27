@@ -4,13 +4,16 @@
  *
  *  · La escuela a la que pertenece (los cursos propios llegan con su
  *    categoría, no con su área).
- *  · La foto del héroe: la del curso si tiene una hecha para él; si no,
- *    la de su área.
+ *  · La foto del héroe: la portada editorial del curso, sin el título
+ *    pintado (public/img/cursos/heroe/, scripts/heroes-de-portadas.py), para
+ *    que el título y los botones vayan en HTML encima, como en la portada.
+ *    Sin portada editorial, la foto hecha para el curso; si no, la de su área.
  *  · DESTACADOS: lo que el diseño aprobado escribió para un curso en
  *    concreto. Un curso sin entrada usa los textos de la base de datos.
  * ============================================================
  */
 import { escuelaPorSlug } from './escuelas.js';
+import { HEROES_DE_PORTADA } from './heroesDePortada.js';
 
 const POR_CATEGORIA = [
   [/^(farmacoterapia|farmacolog[ií]a|servicio farmac[eé]utico)/i, 'salud-y-farmacia-clinica'],
@@ -69,8 +72,44 @@ const DESTACADOS = {
 
 export const destacadoDeCurso = (ficha) => DESTACADOS[ficha?.url] || null;
 
+/** «/img/cursos/portadas-2026/vacunas.webp» (con o sin «?v=…») → «vacunas». */
+const PORTADA_EDITORIAL = /^\/img\/cursos\/portadas-2026\/([a-z0-9-]+)\.webp(?:\?.*)?$/;
+
+/**
+ * La clave del héroe hecho con la portada editorial del curso, o null.
+ * Sale de la portada que declara el curso (aula_courses.cover_url,
+ * migraciones 118 y 272): si mañana se cambia la portada en el aula por un
+ * archivo subido, la ficha deja de usar este héroe y no muestra otra cara.
+ */
+export function claveDePortada(ficha) {
+  const clave = PORTADA_EDITORIAL.exec(String(ficha?.portada || ''))?.[1];
+  return clave && Object.hasOwn(HEROES_DE_PORTADA, clave) ? clave : null;
+}
+
+/**
+ * La portada del curso como héroe: la misma persona y el mismo fondo que
+ * ve quien llega desde la tarjeta del catálogo, con el título y los botones
+ * en HTML a la derecha, donde la portada tenía el título pintado.
+ */
+function fotoDePortada(ficha) {
+  const clave = claveDePortada(ficha);
+  if (!clave) return null;
+  const { fondo, arriba } = HEROES_DE_PORTADA[clave];
+  return {
+    ancha: true,
+    portada: true,
+    src: `/img/cursos/heroe/${clave}`,
+    movil: `/img/cursos/heroe/${clave}-movil.webp`,
+    alto: 720,
+    fondo,
+    arriba,
+    // La persona es la de la portada, no alguien del curso: así se dice.
+    alt: `Portada de «${String(ficha.titulo || '').trim()}»`,
+  };
+}
+
 export function fotoDeCurso(ficha) {
-  return destacadoDeCurso(ficha)?.foto || FOTO_POR_ESCUELA[escuelaDeCurso(ficha)?.slug] || FOTO_GENERAL;
+  return fotoDePortada(ficha) || destacadoDeCurso(ficha)?.foto || FOTO_POR_ESCUELA[escuelaDeCurso(ficha)?.slug] || FOTO_GENERAL;
 }
 
 /**
