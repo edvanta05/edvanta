@@ -14,6 +14,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { seedUser, startTestApp } from './helpers.js';
 import { sembrarPaquetes } from '../lib/aula/paquetes-sembrados.js';
 import { nombreBaseDeEmpresa } from '../lib/aula/importar-paquete.js';
+import { ordenarCapacitacionesReimportadas } from '../lib/aula/capacitaciones-reimportadas.js';
 
 const MIGRACION = readFileSync(
   path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'migrations', '308_aula_unir_fichas_de_pharmarket.sql'),
@@ -168,5 +169,56 @@ describe('el enlace de una capacitación que se volvió a importar', () => {
     const abierto = await karla.c.get(`/me/courses/${slugViejo}`);
     expect(abierto.status).toBe(200);
     expect(JSON.stringify(abierto.data)).toContain(`"id":${nuevo}`);
+  });
+});
+
+describe('al reimportar el curso sembrado queda una sola capacitación vigente', () => {
+  let t; let a; let viejo; let empresa; let slugViejo; let karla; let ana;
+  beforeAll(async () => {
+    t = await startTestApp();
+    const [hecho] = await sembrarPaquetes(t.db);
+    viejo = hecho.courseId;
+    empresa = hecho.companyId;
+    slugViejo = (await t.db.query("SELECT slug FROM public_slugs WHERE entity = 'aula' AND entity_id = $1 AND is_current", [viejo])).rows[0].slug;
+    const admin = await seedUser(t.db, { email: 'admin@prueba.co', role: 'admin' });
+    a = t.client();
+    await a.login(admin.email, admin.password);
+    // Karla ya había abierto el curso sembrado; Ana todavía no entra.
+    karla = await verificado(t, { email: 'prueba.karla@pharmarket.co', companyId: empresa });
+    expect((await karla.c.post(`/me/catalog/${viejo}/enroll`, {})).status).toBe(201);
+    ana = await verificado(t, { email: 'prueba.ana@pharmarket.co', companyId: empresa });
+  }, 120_000);
+  afterAll(async () => { await t?.close(); });
+
+  const titulosDe = async (c) => {
+    const res = await c.get('/me/courses');
+    return (res.data.courses || res.data.items || res.data).map((x) => Number(x.courseId ?? x.id));
+  };
+
+  it('sin una versión reimportada publicada no toca nada', async () => {
+    expect(await ordenarCapacitacionesReimportadas(t.db)).toEqual([]);
+    expect((await t.db.query('SELECT status FROM aula_courses WHERE id = $1', [viejo])).rows[0].status).toBe('publicado');
+  });
+
+  it('la reimportada recibe la asignación, el equipo queda inscrito y la sembrada se archiva', async () => {
+    const copia = await a.post(`/admin/courses/${viejo}/duplicate`, {});
+    expect(copia.status).toBe(201);
+    const nuevo = Number(copia.data.id ?? copia.data.course?.id);
+    await t.db.query('UPDATE aula_courses SET title = (SELECT title FROM aula_courses WHERE id = $2) WHERE id = $1', [nuevo, viejo]);
+    expect((await a.post(`/admin/courses/${nuevo}/publish`, {})).status).toBeLessThan(300);
+
+    const [hecho] = await ordenarCapacitacionesReimportadas(t.db);
+    expect(hecho).toMatchObject({ clave: 'liratida-pharmarket', sembrado: viejo, vigente: nuevo, asignaciones: 1, archivado: true });
+    expect(hecho.inscritos).toBeGreaterThanOrEqual(2);
+
+    expect((await t.db.query('SELECT status FROM aula_courses WHERE id = $1', [viejo])).rows[0].status).toBe('archivado');
+    expect(await titulosDe(karla.c)).toEqual([nuevo]);
+    expect(await titulosDe(ana.c)).toEqual([nuevo]);
+    const abierto = await karla.c.get(`/me/courses/${slugViejo}`);
+    expect(abierto.status).toBe(200);
+    expect(JSON.stringify(abierto.data)).toContain(`"id":${nuevo}`);
+
+    // Una sola vez.
+    expect(await ordenarCapacitacionesReimportadas(t.db)).toEqual([]);
   });
 });

@@ -141,6 +141,15 @@ export function meRouter(deps = {}) {
          JOIN aula_courses c ON c.id = e.course_id
          LEFT JOIN aula_companies co ON co.id = c.company_id
         WHERE e.user_id = $1 AND e.withdrawn_at IS NULL AND c.deleted_at IS NULL
+          -- Un curso archivado que se reemplazó por otro en el que la persona
+          -- ya está (misma empresa, mismo título) no se muestra dos veces.
+          AND NOT (c.status = 'archivado' AND EXISTS (
+            SELECT 1 FROM aula_enrollments e2 JOIN aula_courses n ON n.id = e2.course_id
+             WHERE e2.user_id = e.user_id AND e2.withdrawn_at IS NULL AND n.id <> c.id
+               AND n.status = 'publicado' AND n.deleted_at IS NULL AND n.kind = c.kind
+               AND n.company_id IS NOT DISTINCT FROM c.company_id
+               AND lower(btrim(n.title)) = lower(btrim(c.title))
+          ))
         ORDER BY (e.effective_status IN ('completado')) ASC, e.due_at ASC NULLS LAST, e.assigned_at DESC`,
       [user.id],
     );

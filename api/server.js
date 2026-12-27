@@ -585,6 +585,16 @@ async function start() {
         } catch (e) {
           console.error(JSON.stringify({ level: 'error', ns: 'aula', msg: 'No se sembraron los cursos de empresa', error: e.message }));
         }
+        // Un curso sembrado que se reimportó con sus archivos: queda una sola
+        // capacitación vigente (lib/aula/capacitaciones-reimportadas.js).
+        try {
+          const { ordenarCapacitacionesReimportadas } = await import('./lib/aula/capacitaciones-reimportadas.js');
+          await ordenarCapacitacionesReimportadas(aulaDb, {
+            log: (x) => console.log(JSON.stringify({ level: x.level || 'info', ns: 'aula', ...x })),
+          });
+        } catch (e) {
+          console.error(JSON.stringify({ level: 'error', ns: 'aula', msg: 'No se ordenaron las capacitaciones reimportadas', error: e.message }));
+        }
         // Certificados pagados de cursos completos que nadie emitió: se emiten ya.
         try {
           const { emitirPagadosPendientes } = await import('./lib/aula/certificado-automatico.js');
