@@ -33,10 +33,14 @@ import { useAuth } from '../../context/AuthContext';
 import { useCart } from '../../context/CartContext';
 import { trackEvent } from '../../utils/analytics';
 import { EXPLORAR, EXPLORAR_MAS, PUBLICOS_NAV, contextoDe } from '../../config/navEdvanta';
+import { PUBLICOS, PUBLICO_POR_DEFECTO, panelDe } from '../../config/publicos';
 import GlobalSearch from './GlobalSearch';
 import { FranjaPromo } from './promo';
 
 const medir = (item) => () => trackEvent('nav_click', { item });
+
+/** Lo que ofrece la barra según el público: su panel y su registro. */
+const delPublico = (contexto) => PUBLICOS[contexto] || PUBLICOS[PUBLICO_POR_DEFECTO];
 
 function MenuExplorar({ contexto, conSesion, pathname }) {
   const actual = (to) => (to === pathname ? 'page' : undefined);
@@ -67,8 +71,10 @@ function MenuExplorar({ contexto, conSesion, pathname }) {
           <Link to="/cuenta" onClick={medir('mi_cuenta')}><UserRound className="i" aria-hidden="true" /><span>Mi cuenta</span></Link>
         ) : (
           <>
-            <Link to="/cuenta" onClick={medir('acceder')}><UserRound className="i" aria-hidden="true" /><span>Iniciar sesión</span></Link>
-            <Link to="/cuenta?modo=registro" onClick={medir('registro')}><UserRoundPlus className="i" aria-hidden="true" /><span>Crear cuenta</span></Link>
+            <Link to={`/cuenta?publico=${contexto}`} onClick={medir('acceder')}><UserRound className="i" aria-hidden="true" /><span>Iniciar sesión</span></Link>
+            <Link to={delPublico(contexto).registro} onClick={medir('registro')}>
+              <UserRoundPlus className="i" aria-hidden="true" /><span>{delPublico(contexto).registroTexto}</span>
+            </Link>
           </>
         )}
       </div>
@@ -142,8 +148,12 @@ export default function SiteHeader() {
               <ShoppingBag className="i" aria-hidden="true" />
               {count > 0 && <span className="num-carrito">{count}</span>}
             </Link>
-            <Link className="log" to="/cuenta" onClick={medir(user ? 'mi_cuenta' : 'acceder')}>{user ? 'Mi cuenta' : 'Iniciar sesión'}</Link>
-            <Link className="btn v" to="/aula" onClick={medir('aula_virtual')}><GraduationCap className="i" aria-hidden="true" />{user ? 'Mi aula' : 'Aula virtual'}</Link>
+            <Link className="log" to={user ? '/cuenta' : `/cuenta?publico=${contexto}`} onClick={medir(user ? 'mi_cuenta' : 'acceder')}>{user ? 'Mi cuenta' : 'Iniciar sesión'}</Link>
+            {/* Cada público a su espacio: el aula, el campus o Mi cuidado. */}
+            <Link className="btn v" to={panelDe(delPublico(contexto), Boolean(user))} onClick={medir(`panel_${contexto}`)}>
+              <GraduationCap className="i" aria-hidden="true" />
+              {user ? delPublico(contexto).panelTextoConSesion : delPublico(contexto).panelTexto}
+            </Link>
             {menu && <MenuExplorar contexto={contexto} conSesion={Boolean(user)} pathname={pathname} />}
           </div>
         </header>

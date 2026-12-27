@@ -7,6 +7,7 @@ import IconoGoogle from '../components/IconoGoogle';
 import { useAuth } from '../context/AuthContext';
 import { useProfessional } from '../context/ProfessionalContext';
 import { safeNextPath } from '../lib/authRedirect';
+import { datosDelPublico } from '../config/publicos';
 import { updatePageSeo } from '../utils/seo';
 import { trackEvent } from '../utils/analytics';
 import { waLink } from '../config/links';
@@ -65,6 +66,10 @@ export default function ProfessionalAccount() {
   const { user, loading: authLoading, authError, setAuthError, login, register, loginWithGoogle, resetPassword, resendConfirmationEmail, supabaseConfigured } = useAuth();
   const { professionalProfile, loading: workspaceLoading } = useProfessional();
   const [mode, setMode] = useState(searchParams.get('modo') === 'registro' ? 'register' : 'login');
+  // Quién está creando su cuenta: un profesional, un paciente o alguien
+  // del equipo de una institución (src/config/publicos.js). El texto y el
+  // destino cambian; el registro es el mismo.
+  const publico = datosDelPublico(searchParams.get('publico'));
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -87,9 +92,12 @@ export default function ProfessionalAccount() {
   // que buscarlo de nuevo. Ahora vale cualquier ruta interna, pero solo
   // interna: una barra sola al principio y nada que parezca otro sitio,
   // porque este parámetro llega en la dirección y lo escribe cualquiera.
+  // Sin un destino pedido, cada público vuelve a su propio espacio: el
+  // profesional a su aula, el paciente a Mi cuidado y quien llega por su
+  // institución a su campus (src/config/publicos.js).
   const nextPath = useMemo(
-    () => safeNextPath(searchParams.get('next'), '/app'),
-    [searchParams],
+    () => safeNextPath(searchParams.get('next'), publico.id === 'profesionales' ? '/app' : publico.panel),
+    [searchParams, publico],
   );
   // Viene del carrito a comprar un curso: la página habla de eso y de nada
   // más, y al terminar vuelve directo al pago (pedido de Karla, 20-nov).
@@ -98,11 +106,11 @@ export default function ProfessionalAccount() {
   const regreso = nextPath !== '/app' ? `/app?next=${encodeURIComponent(nextPath)}` : '/app';
 
   useEffect(() => updatePageSeo({
-    title: compra ? 'Paga tu certificado | Edvanta' : 'Crea tu perfil profesional | Edvanta',
+    title: compra ? 'Paga tu certificado | Edvanta' : `${publico.acceso.titulo} | Edvanta`,
     description: 'Crea un perfil privado para guardar cursos, seguir rutas y organizar tu crecimiento profesional en la industria farmacéutica.',
     canonical: 'https://edvanta.co/cuenta',
     robots: 'noindex,nofollow',
-  }), [compra]);
+  }), [compra, publico]);
 
   useEffect(() => {
     if (!authLoading && !workspaceLoading && user) {
@@ -311,20 +319,25 @@ export default function ProfessionalAccount() {
         <section className="relative overflow-hidden border-b border-edvanta-border"><div className="ed-backdrop" aria-hidden="true" /><div className="ed-grid" aria-hidden="true" />
           <div className="relative mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[minmax(0,1fr)_440px] lg:px-8 lg:py-16">
             <div className="max-w-2xl self-center">
-              <h1 className="mt-3 text-4xl font-extrabold leading-[1.08] tracking-[-0.03em] text-edvanta-blue sm:text-5xl">{compra ? 'Un paso y pasas al pago' : 'Convierte tus intereses en un plan que puedas seguir'}</h1>
+              <h1 className="mt-3 text-4xl font-extrabold leading-[1.08] tracking-[-0.03em] text-edvanta-blue sm:text-5xl">{compra ? 'Un paso y pasas al pago' : publico.id === 'pacientes'
+                ? 'Organiza tu tratamiento en un solo lugar'
+                : publico.id === 'instituciones'
+                  ? 'Entra a la capacitación que tu institución preparó'
+                  : 'Convierte tus intereses en un plan que puedas seguir'}</h1>
               <p className="mt-5 text-lg leading-8 text-edvanta-muted">{compra
                 ? 'Crea tu cuenta o entra para que el certificado quede a tu nombre. Después vuelves a tu pedido para elegir el medio de pago.'
-                : 'Guarda cursos, organiza rutas y concentra en un solo lugar las decisiones que fortalecen tu perfil.'}</p>
+                : publico.id === 'pacientes'
+                  ? 'Guarda tus guías, tus recordatorios y las preguntas para tu próxima consulta. Es gratis y tus datos son tuyos.'
+                  : publico.id === 'instituciones'
+                    ? 'Entra con el correo que registró tu empresa. Si todavía no te inscriben, escríbenos y lo resolvemos.'
+                    : 'Guarda cursos, organiza rutas y concentra en un solo lugar las decisiones que fortalecen tu perfil.'}</p>
               <div className="mt-8 grid gap-4 sm:grid-cols-3">
                 {(compra ? [
                   [CheckCircle2, 'Certificado a tu nombre'],
                   [CheckCircle2, 'Tu carrito se conserva'],
                   [CheckCircle2, 'Acompañamiento por WhatsApp'],
-                ] : [
-                  [BriefcaseBusiness, 'Define una carrera objetivo'],
-                  [CheckCircle2, 'Sigue tu avance real'],
-                  [LockKeyhole, 'Datos privados por defecto'],
-                ]).map(([Icon, label]) => (
+                ] : publico.acceso.beneficios.map((t, i) => [[BriefcaseBusiness, CheckCircle2, LockKeyhole][i] || CheckCircle2, t])
+                ).map(([Icon, label]) => (
                   <div key={label} className="border-l-2 border-teal-500 pl-3">
                     <Icon className="h-5 w-5 text-edvanta-tealdark" aria-hidden="true" />
                     <p className="mt-2 text-sm font-semibold leading-5 text-edvanta-muted">{label}</p>
@@ -373,8 +386,8 @@ export default function ProfessionalAccount() {
                 <button type="button" onClick={() => switchMode('register')} className={`min-h-11 flex-1 border-b-2 px-3 text-sm font-bold ${mode === 'register' ? 'border-edvanta-teal text-edvanta-tealdark' : 'border-transparent text-edvanta-subtle'}`}>Crear cuenta</button>
               </div>
 
-              <h2 className="mt-6 text-2xl font-bold text-edvanta-deep">{compra ? (mode === 'login' ? 'Entra para pagar tu certificado' : 'Crea tu cuenta para pagar') : (mode === 'login' ? 'Continúa con tu plan' : 'Crea tu perfil profesional')}</h2>
-              <p className="mt-2 text-sm leading-6 text-edvanta-muted">{compra ? 'Toma menos de un minuto. Luego vuelves a tu pedido para pagar.' : (mode === 'login' ? 'Accede a tus cursos guardados y rutas activas.' : 'La configuración inicial toma menos de tres minutos.')}</p>
+              <h2 className="mt-6 text-2xl font-bold text-edvanta-deep">{compra ? (mode === 'login' ? 'Entra para pagar tu certificado' : 'Crea tu cuenta para pagar') : (mode === 'login' ? publico.acceso.entrar : publico.acceso.titulo)}</h2>
+              <p className="mt-2 text-sm leading-6 text-edvanta-muted">{compra ? 'Toma menos de un minuto. Luego vuelves a tu pedido para pagar.' : (mode === 'login' ? 'Entra con el correo con el que te registraste.' : publico.acceso.lema)}</p>
 
               {!supabaseConfigured && (
                 <div className="mt-5 rounded-lg border border-amber-200 bg-amber-50 p-3 text-sm leading-6 text-amber-900">El registro todavía no está configurado en este entorno.</div>
