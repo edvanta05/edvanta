@@ -47,6 +47,10 @@ Todos los cursos nacen en **borrador**. Se publican cuando sus clases estén esc
 | Interferón alfa-2b magistral gotas | Interferón alfa-2b 5 MUI/5 mL, colirio magistral | Preparación magistral de la Central de Mezclas de la Universidad de Antioquia. | Una preparación magistral atiende la prescripción de un paciente individual y es de dispensación inmediata (Decreto 2200 de 2005, art. 3, modificado por el Decreto 2330 de 2006). No es un producto que se promocione: la visita es de información científica. Su uso en neoplasia escamosa de la superficie ocular es «según la literatura», no una indicación de registro. |
 | Cosméticos y Relax Elixir | Cosméticos; el aceite relajante es el caso | NSO NSOC04479-21CO (Decisión 516 de la CAN), vigente hasta el 24-feb-2028. | Un cosmético no puede atribuirse efectos terapéuticos. Con el salicilato de metilo, el alcanfor y el mentol hay que cuidar a los niños y la piel lesionada. Antes de escribir esta unidad hay que leer el texto de la Decisión 516, que no está en el normograma del INVIMA. |
 
+## Activos visuales
+
+Las infografías de cada producto se arman con la fábrica de `docs/infografias/DISENO.md`: el contenido vive en `contenido/infografias/<producto>.mjs` y la misma pieza sale en web, cuadrado, vertical y A4. Liraglutida ya tiene seis piezas en borrador, cuatro para pacientes y dos para la carpeta de visita. Las piezas nombran la molécula y no usan la paleta del laboratorio: el producto no tiene registro INVIMA y los canales abiertos no admiten publicidad de un medicamento de venta con fórmula.
+
 ## Pendientes de verificar antes de publicar
 
 1. **Ficha de la lidocaína en parche.** Resolver con el titular las dos contradicciones de la tabla: la edad mínima y el número de parches y horas.
