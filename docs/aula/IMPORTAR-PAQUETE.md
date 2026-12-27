@@ -29,6 +29,22 @@ cumple, no se crea nada y el error dice dónde está («Unidad 2, clase 3,
 bloque 1: …»). Solo lo usa quien administra el aula. Queda en la
 auditoría como `curso.importar`.
 
+## Volver a importar un paquete actualizado
+
+Un curso publicado no se actualiza desde un paquete: se importa uno nuevo.
+Al **publicar** un curso de empresa que salió de un paquete, los cursos
+publicados antes en la misma empresa y con el **mismo título** le pasan
+sus asignaciones vigentes (con su fecha límite, y con eso las personas
+quedan inscritas) y se archivan (`reemplazarAnterioresAlPublicar` en
+`api/lib/aula/capacitaciones-reimportadas.js`). El enlace del curso
+archivado abre el nuevo. El avance hecho en el curso anterior no pasa:
+cada persona empieza el nuevo.
+
+Un curso duplicado desde el panel, o uno que no salió de un paquete, no
+reemplaza a nadie aunque tenga el mismo título. El curso sembrado desde el
+repositorio que se volvió a importar con sus archivos se ordena igual al
+arrancar la API (`ordenarCapacitacionesReimportadas`).
+
 ## Formato (versión 1)
 
 ```json
@@ -70,7 +86,10 @@ auditoría como `curso.importar`.
   (`readCourse` en `api/lib/aula/courses.js`). `companyId` lo pone el panel.
 - `archivos`: `clave` en minúsculas, números y guiones; `nombre` es el
   nombre del archivo en el computador de quien importa. Un archivo
-  declarado y no usado es opcional.
+  declarado y no usado es opcional. Con `"opcional": true`, uno usado
+  tampoco frena la importación: si no se sube, los bloques que lo usan no
+  se crean (`resumen.omitidos`). Sirve para piezas que todavía se están
+  haciendo; se agregan después en el editor o con una reimportación.
 - `bloques`: `type` y `data` como en el editor (`api/lib/aula/blocks.js`).
   Los que llevan archivo (`pdf`, `presentacion`, `imagen`, `infografia`,
   `video`, `audio`) lo nombran en `archivo` con su clave; el importador

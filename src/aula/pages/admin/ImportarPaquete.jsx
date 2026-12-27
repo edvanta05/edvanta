@@ -112,7 +112,8 @@ export function ImportarPaqueteModal({ open, onClose }) {
     setArchivos((prev) => ({ ...prev, [a.clave]: file }));
   };
 
-  const faltan = (revision?.archivos || []).filter((a) => a.usado && !archivos[a.clave]);
+  const faltan = (revision?.archivos || []).filter((a) => a.usado && !a.opcional && !archivos[a.clave]);
+  const sinOpcionales = (revision?.archivos || []).filter((a) => a.usado && a.opcional && !archivos[a.clave]);
 
   const importar = async () => {
     if (!revision || faltan.length) return;
@@ -133,7 +134,8 @@ export function ImportarPaqueteModal({ open, onClose }) {
         companyId: empresa && empresa !== NUEVA ? Number(empresa) : null,
       });
       const r = out.resumen;
-      toast.success(`Curso «${out.course.title}» importado en borrador: ${plural(r.unidades, 'unidad', 'unidades')}, ${plural(r.clases, 'clase')}.`);
+      toast.success(`Curso «${out.course.title}» importado en borrador: ${plural(r.unidades, 'unidad', 'unidades')}, ${plural(r.clases, 'clase')}`
+        + `${r.omitidos ? `; ${plural(r.omitidos, 'bloque')} sin su archivo opcional` : ''}.`);
       onClose();
       navigate(`/aula/admin/cursos/${out.course.id}`);
     } catch (err) {
@@ -213,7 +215,7 @@ export function ImportarPaqueteModal({ open, onClose }) {
                     <Icon className={`h-4 w-4 shrink-0 ${listo ? 'text-[var(--aula-success)]' : 'text-[var(--aula-muted)]'}`} aria-hidden="true" />
                     <span className="min-w-0 flex-1 truncate" title={listo && archivos[a.clave].name !== a.nombre ? `Se subirá «${archivos[a.clave].name}»` : undefined}>{a.nombre}</span>
                     <span className="text-xs text-[var(--aula-muted)]">
-                      {listo ? 'Listo para subir' : a.usado ? 'Falta' : 'Opcional'}
+                      {listo ? 'Listo para subir' : a.usado && !a.opcional ? 'Falta' : 'Opcional'}
                     </span>
                     <Button size="sm" variant="ghost" disabled={busy}
                       aria-label={`Elegir el archivo para ${a.nombre}`}
@@ -226,6 +228,11 @@ export function ImportarPaqueteModal({ open, onClose }) {
             </ul>
             {faltan.length > 0 && (
               <p className="text-xs text-[var(--aula-muted)]">{faltan.length === 1 ? 'Falta 1 archivo' : `Faltan ${faltan.length} archivos`} para poder importar.</p>
+            )}
+            {faltan.length === 0 && sinOpcionales.length > 0 && (
+              <p className="text-xs text-[var(--aula-muted)]">
+                {sinOpcionales.length === 1 ? '1 archivo opcional no se eligió' : `${sinOpcionales.length} archivos opcionales no se eligieron`}: sus bloques no se crean. Puedes agregarlos después en el editor o volver a importar.
+              </p>
             )}
           </div>
         )}

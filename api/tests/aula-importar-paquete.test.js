@@ -115,8 +115,8 @@ describe('importar un paquete de curso', () => {
     expect(res.status).toBe(200);
     expect(res.data).toMatchObject({ titulo: 'Entrenamiento privado de prueba', tipo: 'empresa', empresa: 'Laboratorio de Prueba S.A.S.' });
     expect(res.data.archivos).toEqual([
-      { clave: 'ficha', nombre: 'ficha.pdf', usado: true },
-      { clave: 'sobrante', nombre: 'no-usado.pdf', usado: false },
+      { clave: 'ficha', nombre: 'ficha.pdf', usado: true, opcional: false },
+      { clave: 'sobrante', nombre: 'no-usado.pdf', usado: false, opcional: false },
     ]);
   });
 
@@ -142,7 +142,7 @@ describe('importar un paquete de curso', () => {
     const ficha = await subirPdf(a, 'ficha.pdf');
     const res = await a.post('/admin/courses/importar', { paquete: paquete(), archivos: { ficha } });
     expect(res.status).toBe(201);
-    expect(res.data.resumen).toEqual({ unidades: 1, clases: 2, bloques: 4, quizzes: 1, foros: 1, actividades: 1, archivos: 1 });
+    expect(res.data.resumen).toEqual({ unidades: 1, clases: 2, bloques: 4, quizzes: 1, foros: 1, actividades: 1, archivos: 1, omitidos: 0 });
 
     const course = res.data.course;
     expect(course.status).toBe('borrador');
@@ -199,5 +199,76 @@ describe('importar un paquete de curso', () => {
   it('solo lo usa quien administra', async () => {
     const res = await d.post('/admin/courses/importar', { paquete: paquete(), archivos: {} });
     expect(res.status).toBe(403);
+  });
+});
+
+describe('archivos opcionales y reimportar sin duplicar', () => {
+  const conTitulo = (title) => paquete({ curso: { ...paquete().curso, title } });
+
+  it('un archivo opcional que no se sube deja la clase sin ese bloque', async () => {
+    const p = conTitulo('Con una infografía que todavía no existe');
+    p.archivos.push({ clave: 'info', nombre: 'info.png', opcional: true });
+    p.unidades[0].clases[1].bloques.push({ type: 'infografia', archivo: 'info', data: { alt: 'Una infografía', caption: 'Infografía' }, allowDownload: true });
+
+    const rev = await a.post('/admin/courses/importar/revisar', { paquete: p });
+    expect(rev.status).toBe(200);
+    expect(rev.data.archivos.find((x) => x.clave === 'info')).toMatchObject({ usado: true, opcional: true });
+
+    const ficha = await subirPdf(a, 'ficha.pdf');
+    const res = await a.post('/admin/courses/importar', { paquete: p, archivos: { ficha } });
+    expect(res.status).toBe(201);
+    expect(res.data.resumen.omitidos).toBe(1);
+    const tipos = (await t.db.query(
+      `SELECT b.type FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
+         JOIN aula_modules m ON m.id = l.module_id WHERE m.course_id = $1 AND l.title = 'Clase 2'`,
+      [res.data.course.id],
+    )).rows.map((r) => r.type);
+    expect(tipos).toEqual(['texto']);
+
+    // Uno obligatorio sigue frenando la importación.
+    const sinFicha = await a.post('/admin/courses/importar', { paquete: p, archivos: {} });
+    expect(sinFicha.status).toBe(400);
+    expect(sinFicha.data.error.message).toMatch(/Falta subir el archivo «ficha\.pdf»/);
+  });
+
+  it('al publicar la reimportación, la copia anterior se archiva y su equipo pasa a la nueva', async () => {
+    const titulo = 'Capacitación que se vuelve a importar';
+    const primera = await a.post('/admin/courses/importar', { paquete: conTitulo(titulo), archivos: { ficha: await subirPdf(a, 'ficha.pdf') } });
+    expect(primera.status).toBe(201);
+    const viejo = primera.data.course.id;
+    const empresa = primera.data.course.companyId;
+    const pub1 = await a.post(`/admin/courses/${viejo}/publish`, {});
+    expect(pub1.status).toBe(201);
+    expect(pub1.data.reemplazos).toEqual([]);
+    const persona = await seedUser(t.db, { email: 'prueba.equipo@laboratorio.co', companyId: empresa });
+    const c = t.client();
+    await c.login(persona.email, persona.password);
+    expect((await a.post('/admin/assignments', { targetType: 'empresa', targetIds: [empresa], courseIds: [viejo], dueAt: '2027-06-30T23:59:00.000Z' })).status).toBeLessThan(300);
+    const enLista = async () => (await c.get('/me/courses')).data.map((x) => Number(x.courseId ?? x.id));
+    expect(await enLista()).toEqual([viejo]);
+
+    // Un curso de empresa que no salió de un paquete no reemplaza a nadie.
+    const copia = await a.post(`/admin/courses/${viejo}/duplicate`, {});
+    const duplicado = Number(copia.data.id ?? copia.data.course?.id);
+    await t.db.query('UPDATE aula_courses SET title = $2 WHERE id = $1', [duplicado, titulo]);
+    expect((await a.post(`/admin/courses/${duplicado}/publish`, {})).data.reemplazos).toEqual([]);
+    await t.db.query("UPDATE aula_courses SET status = 'archivado' WHERE id = $1", [duplicado]);
+
+    const segunda = await a.post('/admin/courses/importar', { paquete: conTitulo(titulo), archivos: { ficha: await subirPdf(a, 'ficha.pdf') } });
+    const nuevo = segunda.data.course.id;
+    expect(segunda.data.course.companyId).toBe(empresa);
+    // En borrador no toca nada.
+    expect((await t.db.query('SELECT status FROM aula_courses WHERE id = $1', [viejo])).rows[0].status).toBe('publicado');
+
+    const pub2 = await a.post(`/admin/courses/${nuevo}/publish`, {});
+    expect(pub2.status).toBe(201);
+    expect(pub2.data.reemplazos).toMatchObject([{ id: viejo, title: titulo, asignaciones: 1, archivado: true }]);
+    expect((await t.db.query('SELECT status FROM aula_courses WHERE id = $1', [viejo])).rows[0].status).toBe('archivado');
+    const asignacion = (await t.db.query(
+      "SELECT due_at FROM aula_assignments WHERE course_id = $1 AND target_type = 'empresa' AND revoked_at IS NULL", [nuevo],
+    )).rows;
+    expect(asignacion).toHaveLength(1);
+    expect(new Date(asignacion[0].due_at).toISOString()).toBe('2027-06-30T23:59:00.000Z');
+    expect(await enLista()).toEqual([nuevo]);
   });
 });
