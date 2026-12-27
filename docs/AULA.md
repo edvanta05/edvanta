@@ -118,6 +118,10 @@ Información, Reglas y fechas, Recursos, Participantes y Versiones.
   suben desde el computador de quien importa. Es la vía para cursos privados
   de empresa cuyo material no debe pasar por el repositorio. Formato y
   reglas: `docs/aula/IMPORTAR-PAQUETE.md`.
+- **Cursos de empresa sembrados y dominios de correo**: `api/data/cursos-empresa/*.json` se crea,
+  publica y asigna a su empresa una vez al arrancar; quien entra con un correo confirmado
+  del dominio de la empresa recibe sus cursos, y los demás ven el aviso de uso institucional.
+  Ver `docs/aula/IMPORTAR-PAQUETE.md`.
 
 ### Versionado
 

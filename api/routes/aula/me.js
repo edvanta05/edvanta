@@ -1,8 +1,8 @@
 import express from 'express';
 import { closedReason } from '../../lib/aula/access.js';
 import { many } from '../../lib/aula/db.js';
-import { enrollUsers } from '../../lib/aula/enrollments.js';
-import { badRequest, id as idField, int, notFound, route } from '../../lib/aula/http.js';
+import { applyStandingAssignments, enrollUsers } from '../../lib/aula/enrollments.js';
+import { AulaError, badRequest, id as idField, int, notFound, route } from '../../lib/aula/http.js';
 import {
   addLessonTime, completeLesson, courseForParticipant, openLesson, reportVideo,
 } from '../../lib/aula/learning.js';
@@ -275,6 +275,41 @@ export function meRouter(deps = {}) {
      )`;
 
   /**
+   * Un curso de empresa no está en el catálogo. Si la persona es de esa
+   * empresa y el curso le corresponde (una asignación vigente de su empresa
+   * o de su grupo), se inscribe y sigue. Si no, recibe 403
+   * «curso_institucional» con el nombre de la empresa y sus dominios, para
+   * que el aula le explique que es de uso institucional y cómo pedirlo.
+   * Devuelve null si el curso no es un curso de empresa publicado.
+   */
+  const cursoInstitucional = async (db, user, now, courseId) => {
+    const [curso] = await many(
+      db,
+      `SELECT c.id, c.company_id, co.name AS empresa, co.email_domains, ${SLUG_DEL_CURSO} AS slug
+         FROM aula_courses c
+         JOIN aula_companies co ON co.id = c.company_id
+        WHERE c.id = $1 AND c.kind = 'empresa' AND c.status = 'publicado'
+          AND c.deleted_at IS NULL AND c.current_version_id IS NOT NULL`,
+      [courseId],
+    );
+    if (!curso) return null;
+    const [yo] = await many(db, 'SELECT company_id FROM aula_users WHERE id = $1', [user.id]);
+    if (yo?.company_id != null && String(yo.company_id) === String(curso.company_id)) {
+      await applyStandingAssignments(db, { userId: user.id, now });
+      const [inscrito] = await many(
+        db,
+        'SELECT 1 FROM aula_enrollments WHERE course_id = $1 AND user_id = $2 AND withdrawn_at IS NULL',
+        [curso.id, user.id],
+      );
+      if (inscrito) return { courseId: curso.id, slug: curso.slug || null };
+    }
+    throw new AulaError(403, 'curso_institucional', 'Este curso es de uso institucional.', {
+      empresa: curso.empresa,
+      dominios: curso.email_domains || [],
+    });
+  };
+
+  /**
    * Inscribe a la persona en un curso del catálogo abierto, con la misma
    * condición que el listado. Se usa tanto por id como por la dirección
    * descriptiva del aula, para que abrir un enlace compartido no obligue
@@ -287,6 +322,8 @@ export function meRouter(deps = {}) {
       [user.id, now, courseId],
     );
     if (!curso) {
+      const institucional = await cursoInstitucional(db, user, now, courseId);
+      if (institucional) return institucional;
       throw notFound('Este curso ya no está disponible para inscribirse.');
     }
     await enrollUsers(db, { course: curso, userIds: [user.id], now });
