@@ -62,7 +62,7 @@ La resolución clasifica los eventos y los incidentes según su gravedad, y cada
 
 > **Contenido editorial:** algunos enlaces son de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
 
-Para el lado colombiano de los trámites y de la calidad, estos cursos de Edvanta (primera unidad gratis) sirven también en dispositivos médicos, con la primera unidad gratis y certificado en el curso completo (COP 60.000 en los primeros 7 días (lista: COP 199.000)):
+Para el lado colombiano de los trámites y de la calidad, estos cursos de Edvanta (primera unidad gratis) sirven también en dispositivos médicos, con la primera unidad gratis y certificado en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)):
 
 - [Asuntos Regulatorios Sanitarios ante el INVIMA](/curso-de-asuntos-regulatorios-sanitarios-ante-invima)
 - [Gestión Documental de Trámites ante el INVIMA](/curso-de-gestion-documental-de-tramites-ante-el-invima)

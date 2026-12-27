@@ -34,7 +34,7 @@ Las BPM tienen familia: las **Buenas Prácticas de Laboratorio (BPL)** para los 
 | [BPE y Preparaciones Magistrales](/curso-de-bpe-y-preparaciones-magistrales) | La versión para servicios farmacéuticos |
 | [Central de Mezclas](/curso-de-central-de-mezclas) | Preparaciones estériles y gestión de la calidad |
 
-Los cuatro se estudian sin costo, a tu ritmo. El certificado verificable, si lo quieres, cuesta COP 60.000 por curso.
+Los cuatro se estudian sin costo, a tu ritmo. El certificado verificable, si lo quieres, cuesta de COP 60.000 a COP 120.000 según el curso.
 
 ## Cursos de GMP online en otras plataformas
 
@@ -79,7 +79,7 @@ Con dos o tres de estos cursos y un ejemplo concreto de tu experiencia, tu perfi
 
 ### ¿Dónde hacer un curso de BPM gratis con certificado?
 
-En Edvanta, el Curso de Buenas Prácticas de Manufactura se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000). Otras plataformas tienen sus propias condiciones.
+En Edvanta, el Curso de Buenas Prácticas de Manufactura se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Otras plataformas tienen sus propias condiciones.
 
 ### ¿BPM y GMP son lo mismo?
 

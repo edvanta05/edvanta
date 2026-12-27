@@ -81,7 +81,7 @@ Además del curso de 50 horas, uno de manejo de sustancias químicas peligrosas 
 
 ### ¿Los cursos complementarios dan certificado?
 
-Sí, como opción de pago en Edutin y como certificado verificable opcional de COP 60.000 en Edvanta. El contenido se estudia gratis.
+Sí, como opción de pago en Edutin y como certificado verificable opcional en Edvanta (de COP 60.000 a COP 120.000 según el curso). El contenido se estudia gratis.
 
 ## Fuentes
 

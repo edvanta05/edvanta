@@ -44,6 +44,8 @@ node --check server.js
 - `src/data/*`: public content/catalog data.
 - `api/lib/catalog.js`: server-side prices. Keep in sync with frontend products.
 - `api/lib/free-guides.js`: free guide URLs.
+- `api/lib/precio-certificado.js`: course prices (tiers in `aula_courses.certificate_price`, 7-day welcome offer, country discounts, prior-promise rule). See `docs/PRECIOS.md`.
+- `api/lib/finanzas.js` + `api/lib/mp-comision.js`: P&L with Mercado Pago/PayPal fees read from each payment. Agent: `.claude/agents/agente-finanzas-ventas.md`.
 - `api/routes/create-preference.js`: Mercado Pago preference (products without a download are refused with 409).
 - `api/lib/descargas.js`: paid download map; when a link is set, add its id to `src/data/entregaInmediata.js`.
 - `api/lib/ebooks.js` + `api/routes/ebooks.js`: ebook delivery (private storage, signed download links); `api/lib/ebooks-a-la-venta.js` is GENERATED from `contenido/ebooks/plan.mjs` (ebook prices). Store: `/ebooks`, `/ebooks/:slug`. See `docs/EBOOKS.md`.
@@ -59,7 +61,7 @@ node --check server.js
 - Do not delete files/assets unless explicitly asked.
 - Do not commit secrets.
 - Keep product ids stable.
-- If changing visible prices, update `api/lib/catalog.js`.
+- If changing visible prices, update `api/lib/catalog.js` (products) or `certificate_price` via an additive migration plus the texts listed in `docs/PRECIOS.md` (courses).
 - Prefer editing `src/data/*` for content.
 - Keep UI professional and not emoji-heavy.
 - Run build after changes.

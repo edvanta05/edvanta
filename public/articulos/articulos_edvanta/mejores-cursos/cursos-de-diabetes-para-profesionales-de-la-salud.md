@@ -39,8 +39,8 @@ Este resumen no reemplaza las guías de práctica clínica vigentes ni el criter
 
 | Curso | Plataforma | Enfoque | Costo |
 |---|---|---|---|
-| [Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes) | Edvanta | Casos clínicos, selección de tratamiento y seguimiento farmacoterapéutico | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Farmacología Endocrina](/curso-de-farmacologia-endocrina) | Edvanta | Farmacología de los medicamentos del sistema endocrino | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
+| [Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes) | Edvanta | Casos clínicos, selección de tratamiento y seguimiento farmacoterapéutico | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
+| [Farmacología Endocrina](/curso-de-farmacologia-endocrina) | Edvanta | Farmacología de los medicamentos del sistema endocrino | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
 | [Diabetes](/curso-de-diabetes) | Edutin Academy | Repaso general de la enfermedad | Gratis; certificado de pago |
 | [Endocrinología](/curso-de-endocrinologia) | Edutin Academy | Bases de las enfermedades endocrinas | Gratis; certificado de pago |
 | [Nutrición](/curso-de-nutricion) | Edutin Academy | Bases de alimentación, útiles para la educación al paciente | Gratis; certificado de pago |
@@ -89,7 +89,7 @@ El [vademécum de diabetes tipo 2](/vademecum/medicamentos-para-la-diabetes-tipo
 
 ### ¿Hay cursos de diabetes gratis para profesionales de la salud?
 
-Edutin Academy tiene un curso de Diabetes que se toma sin costo, con certificado de pago. En Farmacoterapia de la Diabetes de Edvanta la primera unidad es gratis; el curso completo, con certificado verificable, cuesta COP 60.000 en Colombia si lo compras en los primeros 7 días desde tu inscripción (precio de lista: COP 199.000).
+Edutin Academy tiene un curso de Diabetes que se toma sin costo, con certificado de pago. En Farmacoterapia de la Diabetes de Edvanta la primera unidad es gratis; el curso completo, con certificado verificable, cuesta COP 100.000 en Colombia si lo compras en los primeros 7 días desde tu inscripción (precio de lista: COP 143.000).
 
 ### ¿Qué curso de diabetes sirve para un químico farmacéutico?
 

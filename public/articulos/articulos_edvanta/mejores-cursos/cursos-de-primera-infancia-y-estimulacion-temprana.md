@@ -68,7 +68,7 @@ Docentes y agentes educativos hablan todos los días con madres, padres y cuidad
 - [Inteligencia Emocional](/curso-de-inteligencia-emocional)
 - [Servicio al Cliente](/curso-de-servicio-al-cliente): atención respetuosa y clara a las familias.
 
-La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ## Cómo elegir un curso de primera infancia
 

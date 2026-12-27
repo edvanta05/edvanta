@@ -31,9 +31,9 @@ Antes de inscribirte, revisa si el programa incluye estos temas. Son los que má
 ## Cursos recomendados
 | Curso | Plataforma | Enfoque | Costo |
 |---|---|---|---|
-| [Farmacoterapia de la Hipertensión Arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial) | Edvanta | Diagnóstico y metas, cada grupo de antihipertensivos, HTA resistente, poblaciones especiales, adherencia y farmacovigilancia; cada unidad cierra con un caso | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular) | Edvanta | Antihipertensivos, insuficiencia cardiaca, cardiopatía isquémica y antiarrítmicos, con el riesgo cardiovascular en Colombia | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Farmacoterapia de la Insuficiencia Cardíaca](/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca) | Edvanta | El paso siguiente para quien atiende pacientes con hipertensión de larga evolución | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
+| [Farmacoterapia de la Hipertensión Arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial) | Edvanta | Diagnóstico y metas, cada grupo de antihipertensivos, HTA resistente, poblaciones especiales, adherencia y farmacovigilancia; cada unidad cierra con un caso | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
+| [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular) | Edvanta | Antihipertensivos, insuficiencia cardiaca, cardiopatía isquémica y antiarrítmicos, con el riesgo cardiovascular en Colombia | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
+| [Farmacoterapia de la Insuficiencia Cardíaca](/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca) | Edvanta | El paso siguiente para quien atiende pacientes con hipertensión de larga evolución | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
 | [Farmacología cardiovascular](/curso-de-farmacologia-cardiovascular-en-edutin) | Edutin Academy | Repaso general de los medicamentos cardiovasculares | Sin costo; el certificado es de pago |
 | [Electrocardiograma](/curso-de-electrocardiograma) | Edutin Academy | Lectura básica del electrocardiograma, útil para reconocer la hipertrofia y las arritmias | Sin costo; el certificado es de pago |
 | [Nutrición](/curso-de-nutricion) | Edutin Academy | Bases de alimentación para orientar sobre sal, potasio y patrón DASH | Sin costo; el certificado es de pago |
@@ -84,7 +84,7 @@ Si educas pacientes con hipertensión, Edvanta tiene una serie de artículos en 
 
 ### ¿Hay cursos de hipertensión gratis para profesionales de la salud?
 
-Sí. Farmacoterapia de la Hipertensión Arterial y Farmacología Cardiovascular de Edvanta son gratuitos, con certificado verificable opcional de COP 60.000. Los cursos de Edutin Academy del catálogo se toman sin costo y su certificado es de pago.
+Sí. Farmacoterapia de la Hipertensión Arterial y Farmacología Cardiovascular de Edvanta son gratuitos, con certificado verificable opcional de COP 100.000 cada uno en tus primeros 7 días (lista: COP 143.000). Los cursos de Edutin Academy del catálogo se toman sin costo y su certificado es de pago.
 
 ### ¿Qué curso de hipertensión sirve para un químico farmacéutico?
 

@@ -131,12 +131,12 @@ export async function ponerDolares(db, items, { env = process.env, trmFn = obten
   const salida = [];
   for (const item of items) {
     let p = await precioEnDolares(db, { id: item.id, cop: item.cop, curso: item.tipo === 'curso' }, { env });
-    if (!p && item.tipo !== 'curso') {
+    if (!p) {
       if (!pedida) {
         trm = await trmFn().catch(() => null);
         pedida = true;
       }
-      p = await precioEnDolares(db, { id: item.id, cop: item.cop, curso: false }, { env, trm });
+      p = await precioEnDolares(db, { id: item.id, cop: item.cop, curso: item.tipo === 'curso' }, { env, trm });
     }
     salida.push({ ...item, usd: p?.usd ?? null, origen: p?.origen ?? null });
   }

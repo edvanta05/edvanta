@@ -33,7 +33,7 @@ Lo que distingue a un buen profesional de farmacovigilancia es el **criterio cl�
 
 ## Cursos para formarte en farmacovigilancia en Edvanta
 
-La farmacovigilancia se apoya en una farmacología sólida: reconocer un efecto adverso exige saber cómo actúa el medicamento. Estos cursos de Edvanta se empiezan **gratis** (la primera unidad de cada curso), con casos, quices y foros; el certificado verificable cuesta COP 60.000 por curso.
+La farmacovigilancia se apoya en una farmacología sólida: reconocer un efecto adverso exige saber cómo actúa el medicamento. Estos cursos de Edvanta se empiezan **gratis** (la primera unidad de cada curso), con casos, quices y foros; el certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso.
 
 | Curso gratis | Por qué te sirve en farmacovigilancia |
 |---|---|
@@ -88,7 +88,7 @@ Para una formación específica en farmacovigilancia, sobre todo en la industria
 
 ### ¿Hay cursos de farmacovigilancia gratis?
 
-Sí. Algunas plataformas ofrecen cursos de farmacovigilancia con acceso gratuito y certificado opcional; en Edvanta puedes empezar gratis, con la primera unidad abierta, los cursos de farmacología que sostienen el trabajo en farmacovigilancia, con la primera unidad gratis y certificado verificable en el curso completo (COP 60.000 en los primeros 7 días (lista: COP 199.000)).
+Sí. Algunas plataformas ofrecen cursos de farmacovigilancia con acceso gratuito y certificado opcional; en Edvanta puedes empezar gratis, con la primera unidad abierta, los cursos de farmacología que sostienen el trabajo en farmacovigilancia, con la primera unidad gratis y certificado verificable en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)).
 
 ### ¿Cómo se reporta una reacción adversa en Colombia?
 

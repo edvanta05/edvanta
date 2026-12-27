@@ -26,22 +26,33 @@ import { trackEvent } from '../../utils/analytics';
 import { apiUrl } from '../../config/api';
 import '../../styles/botones-compra.css';
 
-/** El precio real del curso completo con certificado (precio-certificado.js). */
-export const PRECIO_CURSO_TEXTO = 'Curso completo con certificado: COP 60.000 en Colombia (65.000 desde otros países) si lo compras en los primeros 7 días desde tu inscripción. Precio de lista: COP 199.000.';
+/** Mientras no se sabe el precio del curso: el rango de niveles (api/lib/precio-certificado.js). */
+export const PRECIO_CURSO_TEXTO = 'Curso completo con certificado: de COP 60.000 a COP 120.000 según el curso, si lo compras en los primeros 7 días desde tu inscripción.';
+
+const cop = (n) => `COP ${Number(n).toLocaleString('es-CO')}`;
+
+/** El precio real de ESTE curso, con su condición y su precio de lista. */
+export function textoDePrecioCurso(precio, lista = null) {
+  if (!(Number(precio) > 0)) return PRECIO_CURSO_TEXTO;
+  const despues = Number(lista) > Number(precio) ? ` Precio de lista: ${cop(lista)}.` : '';
+  return `Curso completo con certificado: ${cop(precio)} en Colombia si lo compras en los primeros 7 días desde tu inscripción.${despues}`;
+}
 
 const base = (cursoUrl) => `/${String(cursoUrl || '').replace(/^\/+/, '').replace(/\/+$/, '')}`;
 export const rutaDeCompra = (cursoUrl) => `${base(cursoUrl)}/inscripcion?camino=certificado`;
 export const rutaPrimeraUnidad = (cursoUrl) => `${base(cursoUrl)}/inscripcion?camino=gratis`;
 
-/** ¿El curso se vende en Edvanta? Una consulta por curso y por visita. */
+/** ¿El curso se vende en Edvanta? { precio, lista } o null. Una consulta por curso y por visita. */
 const seVende = new Map();
 export function cursoEnVenta(cursoUrl) {
   const slug = base(cursoUrl).slice(1);
   if (!seVende.has(slug)) {
     seVende.set(slug, fetch(apiUrl(`/api/ficha/${encodeURIComponent(slug)}`))
       .then((r) => (r.ok ? r.json() : null))
-      .then((j) => Boolean(j?.ok && j.data?.capacidades?.inscribirse && Number(j.data?.certificado?.precio) > 0))
-      .catch(() => false));
+      .then((j) => (j?.ok && j.data?.capacidades?.inscribirse && Number(j.data?.certificado?.precio) > 0
+        ? { precio: Number(j.data.certificado.precio), lista: Number(j.data.certificado.lista) || null }
+        : null))
+      .catch(() => null));
   }
   return seVende.get(slug);
 }
@@ -85,7 +96,7 @@ export default function BotonesDeCompra({ cursoUrl, origen, extra = {}, conPreci
           Empezar la primera unidad gratis
         </Link>
       </div>
-      {conPrecio && <p className="botones-compra__precio">{PRECIO_CURSO_TEXTO}</p>}
+      {conPrecio && <p className="botones-compra__precio">{textoDePrecioCurso(enVenta.precio, enVenta.lista)}</p>}
     </div>
   );
 }

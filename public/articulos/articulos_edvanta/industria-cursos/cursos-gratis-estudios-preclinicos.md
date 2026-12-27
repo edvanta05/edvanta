@@ -55,7 +55,7 @@ El principio de las 3R busca **reemplazar** los animales cuando hay alternativas
 
 > **Contenido editorial:** algunos enlaces son de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
 
-En Edvanta, el curso de [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl) (primera unidad gratis) enseña la lógica de trazabilidad e integridad de datos que comparten todos los laboratorios regulados, y [Buenas Prácticas de Documentación Farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica) la forma de registrar. Para la farmacología, [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular) ayuda a entender la farmacología de seguridad. Todos tienen certificado en el curso completo (COP 60.000 en los primeros 7 días (lista: COP 199.000)).
+En Edvanta, el curso de [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl) (primera unidad gratis) enseña la lógica de trazabilidad e integridad de datos que comparten todos los laboratorios regulados, y [Buenas Prácticas de Documentación Farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica) la forma de registrar. Para la farmacología, [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular) ayuda a entender la farmacología de seguridad. Todos tienen certificado en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)).
 
 Para la etapa siguiente, revisa la guía de [cursos gratis de desarrollo de medicamentos](/articulos/cursos-gratis-desarrollo-de-medicamentos).
 

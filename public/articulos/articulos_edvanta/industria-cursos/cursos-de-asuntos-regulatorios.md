@@ -6,7 +6,7 @@ En esta guía verás qué hace un profesional regulatorio, qué normas debes con
 
 > **En resumen**
 >
-> - Edvanta tiene una de las líneas regulatorias más completas en español: registro sanitario, dossiers, requerimientos, etiquetado, modificaciones, renovaciones, bioequivalencia y productos especiales. Todos tienen la primera unidad gratis; el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+> - Edvanta tiene una de las líneas regulatorias más completas en español: registro sanitario, dossiers, requerimientos, etiquetado, modificaciones, renovaciones, bioequivalencia y productos especiales. Todos tienen la primera unidad gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 > - La base normativa en Colombia es el Decreto 677 de 1995, con sus modificaciones; se consulta siempre en el normograma del INVIMA.
 > - Para trabajar con mercados internacionales, aprende el formato CTD y los marcos de la FDA y la EMA.
 
@@ -33,7 +33,7 @@ Las normas cambian. Antes de aplicar cualquier requisito, confirma el texto vige
 
 ## Cursos de asuntos regulatorios en Edvanta: primera unidad gratis
 
-Todos se empiezan **gratis** (la primera unidad de cada curso), en línea y a tu ritmo, con casos, quices y foros. El certificado verificable cuesta COP 60.000 por curso, si lo quieres.
+Todos se empiezan **gratis** (la primera unidad de cada curso), en línea y a tu ritmo, con casos, quices y foros. El certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, si lo quieres.
 
 | Curso gratis | Para qué te sirve |
 |---|---|
@@ -93,7 +93,7 @@ Para trabajar con mercados internacionales o practicar el formato CTD en inglés
 
 ### ¿Dónde estudiar un curso de asuntos regulatorios gratis en Colombia?
 
-En Edvanta tienes más de diez cursos regulatorios con la primera unidad gratis, desde el panorama general hasta productos especiales, en línea y a tu ritmo. La primera unidad es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+En Edvanta tienes más de diez cursos regulatorios con la primera unidad gratis, desde el panorama general hasta productos especiales, en línea y a tu ritmo. La primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ### ¿Qué estudiar para trabajar en asuntos regulatorios?
 

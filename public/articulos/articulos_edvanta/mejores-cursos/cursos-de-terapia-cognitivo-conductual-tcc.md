@@ -25,7 +25,7 @@ Cursos de Edvanta (primera unidad gratis) que complementan esta ruta:
 - [Inteligencia Emocional](/curso-de-inteligencia-emocional): reconocer y manejar las propias emociones.
 - [Comunicación Asertiva](/curso-de-comunicacion-asertiva): hablar con pacientes en momentos difíciles.
 
-En Edvanta, la primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+En Edvanta, la primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ## Qué es la terapia cognitivo-conductual
 

@@ -8,21 +8,23 @@
  *
  *   1. paypal_precios_usd: el precio internacional que fija la dueña
  *      (panel del aula, /admin/paypal/precios). Empieza vacía.
- *   2. Cursos con certificado: el precio fijo que decidió Karla el
- *      29-nov-2026 (USD 15 en oferta, USD 50 de lista; lib/paypal.js).
- *   3. Lo demás: el precio en COP dividido por la TRM vigente, la tasa
- *      oficial que certifica la Superintendencia Financiera de Colombia
- *      y publica datos.gov.co. Redondeo a dos decimales.
+ *   2. Todo lo demás, cursos incluidos: el precio en COP de esa persona
+ *      (su nivel, su país y su plazo; lib/precio-certificado.js) dividido
+ *      por la TRM vigente, la tasa oficial que certifica la
+ *      Superintendencia Financiera de Colombia y publica datos.gov.co.
+ *      Redondeo a dos decimales. (Hasta el 27-dic-2026 los cursos tenían
+ *      un precio fijo de USD 15 / 50; con los precios por nivel, la TRM
+ *      mantiene el mismo valor en pesos con cualquier medio de pago.)
  *
  *  Sin TRM vigente (la consulta falla o el dato está viejo) el producto
  *  no se ofrece con PayPal: nunca se inventa una tasa. Cada orden guarda
  *  la tasa, su fecha y de dónde salió cada precio.
  *
- *  PAYPAL_CONVERSION=apagada desactiva el paso 3 (solo precios fijos).
+ *  PAYPAL_CONVERSION=apagada desactiva el paso 2 (solo los precios de la tabla).
  * ============================================================
  */
 import { one } from './aula/db.js';
-import { precioUsd, redondearUsd } from './paypal.js';
+import { redondearUsd } from './paypal.js';
 
 export const FUENTE_TRM = 'trm-superfinanciera';
 export const URL_TRM = 'https://www.datos.gov.co/resource/32sa-8pi3.json?$order=vigenciadesde%20DESC&$limit=1';
@@ -95,12 +97,11 @@ export async function precioUsdDefinido(db, productoId) {
 /**
  * Precio en USD de un producto. `item` = { id, cop, curso: boolean }.
  * Devuelve { usd, origen } o null si no se puede cobrar con PayPal.
- *   origen: 'precio-usd-definido' | 'precio-fijo-curso' | 'trm'
+ *   origen: 'precio-usd-definido' | 'trm'
  */
 export async function precioEnDolares(db, item, { trm = null, env = process.env } = {}) {
   const definido = await precioUsdDefinido(db, item.id);
   if (definido > 0) return { usd: definido, origen: 'precio-usd-definido' };
-  if (item.curso) return { usd: redondearUsd(precioUsd(item.cop, env)), origen: 'precio-fijo-curso' };
   if (!conversionActiva(env) || !trm || !(Number(item.cop) > 0)) return null;
   const valor = redondearUsd(Number(item.cop) / trm.valor);
   return valor >= 1 ? { usd: valor, origen: 'trm' } : null;

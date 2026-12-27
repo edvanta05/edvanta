@@ -16,6 +16,7 @@ import { getDownload } from '../lib/descargas.js';
 import { ebookALaVenta, enlaceDeDescarga, esEbook, secretoDeDescargas } from '../lib/ebooks.js';
 import { firmaDelAviso } from '../lib/mp-preferencia.js';
 import { confirmarComision, revertirComision, sinTumbar } from '../lib/afiliados.js';
+import { comisionDeMercadoPago } from '../lib/mp-comision.js';
 
 export async function mpWebhookRoute(req, res) {
   try {
@@ -199,6 +200,21 @@ export async function mpWebhookRoute(req, res) {
       }
     } catch (e) {
       console.error('[webhook] Error guardando orden:', e.message);
+    }
+
+    // Contabilidad: lo que Mercado Pago se quedó y lo que llegó neto
+    // (lib/mp-comision.js). Aparte, para que una base sin la migración 294
+    // no impida guardar la orden.
+    try {
+      const { comision, neto } = comisionDeMercadoPago(payment);
+      if (comision != null || neto != null) {
+        await query(
+          'UPDATE orders SET comision_medio = COALESCE($2, comision_medio), neto_recibido = COALESCE($3, neto_recibido) WHERE payment_id = $1',
+          [pid, comision, neto],
+        );
+      }
+    } catch (e) {
+      console.error('[webhook] No se guardó la comisión de Mercado Pago:', e.message);
     }
 
     // Certificados del aula pagados en esta compra.

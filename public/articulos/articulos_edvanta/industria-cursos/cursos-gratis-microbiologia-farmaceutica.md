@@ -39,9 +39,9 @@ El Anexo 1 también pide una estrategia de control de la contaminación que inte
 
 | Curso | Dónde | Costo |
 |---|---|---|
-| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Central de Mezclas](/curso-de-central-de-mezclas) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
+| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| [Central de Mezclas](/curso-de-central-de-mezclas) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
 
 El curso de BPL incluye una unidad de bioseguridad y manejo de residuos peligrosos, temas que en microbiología son obligatorios.
 
@@ -78,7 +78,7 @@ La guía de [investigaciones de laboratorio](/articulos/cursos-gratis-investigac
 
 ### ¿Dónde estudiar microbiología farmacéutica gratis?
 
-En Edvanta, Control de Calidad de Medicamentos incluye una unidad de control microbiológico y estabilidad, y Buenas Prácticas de Laboratorio cubre la bioseguridad. Ambos son gratis, con la primera unidad gratis y certificado verificable en el curso completo (COP 60.000 en los primeros 7 días (lista: COP 199.000)).
+En Edvanta, Control de Calidad de Medicamentos incluye una unidad de control microbiológico y estabilidad, y Buenas Prácticas de Laboratorio cubre la bioseguridad. Ambos son gratis, con la primera unidad gratis y certificado verificable en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)).
 
 ### ¿Qué pruebas microbiológicas se hacen a un medicamento no estéril?
 

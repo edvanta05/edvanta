@@ -146,9 +146,11 @@ describe('precio en dólares', () => {
     olvidarTrm();
   });
 
-  it('orden de precios: definido por la dueña, fijo del curso, TRM con 2 decimales', async () => {
-    expect(await precioEnDolares(t.db, { id: 'certificado-1', cop: 60000, curso: true })).toEqual({ usd: 15, origen: 'precio-fijo-curso' });
-    expect(await precioEnDolares(t.db, { id: 'certificado-1', cop: 199000, curso: true })).toEqual({ usd: 50, origen: 'precio-fijo-curso' });
+  it('orden de precios: definido por la dueña, o el precio en pesos a la TRM con 2 decimales (cursos incluidos)', async () => {
+    // Desde el 27-dic los cursos ya no tienen precio fijo en USD: su nivel en pesos a la TRM del día.
+    expect(await precioEnDolares(t.db, { id: 'certificado-1', cop: 60000, curso: true }, { trm: TRM })).toEqual({ usd: 15, origen: 'trm' });
+    expect(await precioEnDolares(t.db, { id: 'certificado-1', cop: 120000, curso: true }, { trm: TRM })).toEqual({ usd: 30, origen: 'trm' });
+    expect(await precioEnDolares(t.db, { id: 'certificado-1', cop: 120000, curso: true }, { trm: null })).toBeNull();
     expect(await precioEnDolares(t.db, { id: GUIA, cop: 29900 }, { trm: TRM })).toEqual({ usd: 7.48, origen: 'trm' });
     expect(await precioEnDolares(t.db, { id: GUIA, cop: 29900 }, { trm: null })).toBeNull();
     expect(await precioEnDolares(t.db, { id: GUIA, cop: 29900 }, { trm: TRM, env: { PAYPAL_CONVERSION: 'apagada' } })).toBeNull();
@@ -165,7 +167,8 @@ describe('precio en dólares', () => {
     const sin = await c.post('/paypal/cotizacion', { items: [{ id: EBOOK }, { id: `certificado-${curso.id}` }] });
     expect(sin.data).toMatchObject({ disponible: false, totalUsd: null });
     expect(sin.data.items.find((i) => i.id === EBOOK).disponible).toBe(false);
-    expect(sin.data.items.find((i) => i.tipo === 'curso')).toMatchObject({ usd: 15, disponible: true });
+    // Sin TRM vigente tampoco el curso: nunca se inventa una tasa.
+    expect(sin.data.items.find((i) => i.tipo === 'curso')).toMatchObject({ usd: null, disponible: false });
     const orden = await c.post('/paypal/ordenes', { items: [{ id: EBOOK }], correo: 'sintrm@correo.co', intento: intento() });
     expect(orden.status).toBe(409);
     expect(orden.data.error.code).toBe('sin_precio_usd');
@@ -281,8 +284,8 @@ describe('compras con PayPal (sandbox simulado)', () => {
     sim.aprobar(r.data.ordenId);
     expect((await c.post('/me/paypal/capturar', { ordenId: r.data.ordenId })).data).toMatchObject({ estado: 'COMPLETED', aprobados: 1 });
     expect((await c.post('/me/paypal/capturar', { ordenId: r.data.ordenId })).data.aprobados).toBe(0);
-    // Precio fijo en USD, pero la orden guarda la TRM del día para la contabilidad.
-    expect(await fila(r.data.ordenId)).toMatchObject({ fuente_tasa: 'precio-fijo-curso' });
+    // El precio del curso sale de la TRM del día, que la orden guarda para la contabilidad.
+    expect(await fila(r.data.ordenId)).toMatchObject({ fuente_tasa: 'trm' });
     expect(Number((await fila(r.data.ordenId)).tasa_cop_usd)).toBe(4000);
     const { rows } = await t.db.query("SELECT 1 FROM aula_audit_log WHERE action = 'pago.aceptacion' AND summary LIKE '%PayPal%'");
     expect(rows.length).toBeGreaterThan(0);
@@ -711,7 +714,7 @@ describe('reglas puras', () => {
 
   it('la cotización sin cuenta deja ver el precio del curso (sin crear nada)', async () => {
     const q = await cotizarPayPal(t.db, { items: [{ id: `certificado-${curso.id}` }], trmFn: async () => TRM });
-    expect(q).toMatchObject({ disponible: true, totalUsd: 15, tasa: null });
+    expect(q).toMatchObject({ disponible: true, totalUsd: 15, tasa: { valor: 4000, fuente: 'trm-superfinanciera' } });
   });
 });
 

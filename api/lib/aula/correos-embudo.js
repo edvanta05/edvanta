@@ -58,7 +58,7 @@ import {
 import { datosDelCurso, duracion } from './correo-datos.js';
 import { enlaceDeBaja, secretoDeBajas } from './bajas.js';
 import { CATALOG } from '../catalog.js';
-import { OFERTA_CERTIFICADO, precioDelCertificado } from '../precio-certificado.js';
+import { OFERTA_CERTIFICADO, PRECIO_DESDE, precioDelCertificado } from '../precio-certificado.js';
 
 export const WA_NUMERO = '573006332244';
 const wa = (mensaje) => `https://wa.me/${WA_NUMERO}?text=${encodeURIComponent(mensaje)}`;
@@ -93,13 +93,14 @@ const PORTADA_DE_GUIA = {
 };
 const portadaGuia = (siteUrl, slug, url) => (PORTADA_DE_GUIA[slug] ? portada(`${siteUrl}/img/guias/correo/${PORTADA_DE_GUIA[slug]}.jpg`, url) : '');
 
-// El precio con descuento en Colombia y su condición (lib/precio-certificado.js),
-// para quien todavía no está inscrito en ningún curso.
+// El precio más bajo con descuento en Colombia y su condición
+// (lib/precio-certificado.js), para quien todavía no está inscrito en
+// ningún curso. Cada curso tiene su nivel: por eso «desde».
 const OFERTA_NUEVOS = (() => {
-  const o = precioDelCertificado({ certificate_price: OFERTA_CERTIFICADO.porPais.CO }, { pais: 'CO' });
+  const o = precioDelCertificado({ certificate_price: PRECIO_DESDE }, { pais: 'CO' });
   return { precio: o.precio, condicion: o.conDescuento && OFERTA_CERTIFICADO.diasDeLaOferta ? ` si lo compras en tus primeros ${OFERTA_CERTIFICADO.diasDeLaOferta} días` : '' };
 })();
-const CURSO_COMPLETO = `el curso completo con certificado verificable cuesta ${pesos(OFERTA_NUEVOS.precio)} en Colombia${OFERTA_NUEVOS.condicion}, en un solo pago`;
+const CURSO_COMPLETO = `el curso completo con certificado verificable cuesta desde ${pesos(OFERTA_NUEVOS.precio)} en Colombia${OFERTA_NUEVOS.condicion}, en un solo pago`;
 const fechaLarga = (iso) => new Date(iso).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', timeZone: 'America/Bogota' });
 const pdOferta = (siteUrl, contenido) => (promoActiva()
   ? posdata(`Este mes, todas las guías tienen ${PROMOCION.porcentaje}&nbsp;% de descuento con el cupón ${destacado(PROMOCION.codigo)}, hasta el ${PROMOCION.fechaTexto}. ${enlaceEnTexto('Ver la colección', conUtm(`${siteUrl}/ofertas`, 'ciclo', contenido))}.`)
@@ -135,8 +136,8 @@ function certificadoDelCurso({ cursoUrl, precio, precioLista, venceEl }, extra =
   return { titulo: 'Estudia con un docente a tu lado', texto, accion: 'Estudiar con certificado', url: cursoUrl, ...extra };
 }
 
-/** Lo que paga quien compra desde otro país, si es distinto. */
-const desdeOtroPais = (precio) => (Number(OFERTA_CERTIFICADO.resto) > 0 && Number(OFERTA_CERTIFICADO.resto) !== Number(precio) ? ` Desde otro país, ${pesos(OFERTA_CERTIFICADO.resto)}.` : '');
+/** Desde otros países el precio es el mismo o menor (descuento regional): se dice así. */
+const desdeOtroPais = () => (Object.keys(OFERTA_CERTIFICADO.descuentoPorPais || {}).length ? ' En algunos países de la región el precio es menor: lo ves al pagar.' : '');
 
 /**
  * El Kit de Atención Farmacéutica del diseño 3, solo en cursos de tema
@@ -233,7 +234,7 @@ export const PLANTILLAS = {
         lista([
           `${destacado('Prueba primero.')} La primera unidad de cada curso es abierta.`,
           `${destacado('Con práctica.')} Casos reales, quices y foros.`,
-          `${destacado('Curso completo con certificado.')} Verificable en línea; ${pesos(OFERTA_NUEVOS.precio)} en Colombia${OFERTA_NUEVOS.condicion}.`,
+          `${destacado('Curso completo con certificado.')} Verificable en línea; desde ${pesos(OFERTA_NUEVOS.precio)} en Colombia${OFERTA_NUEVOS.condicion}.`,
         ]),
         r.guia ? recuadro([etiqueta('Para tu trabajo diario'), subtitulo(esc(r.guiaTitulo)), parrafo('Técnicas aplicables e instrucciones listas para copiar, con lo que debes verificar en cada caso.', 'margin:0;'), enlace('Conocer la guía', u(`${siteUrl}/guia/${r.guia}`))].join('')) : '',
         pdOferta(siteUrl, 'registro-profesional'),

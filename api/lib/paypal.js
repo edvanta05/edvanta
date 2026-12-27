@@ -17,7 +17,6 @@
  *    PAYPAL_CLIENT_SECRET  secreto de la app
  *    PAYPAL_WEBHOOK_ID     id del webhook registrado en esa app
  *    PAYPAL_MERCHANT_ID    (recomendada) id de comercio que debe recibir
- *    PAYPAL_USD_OFERTA (15) y PAYPAL_USD_LISTA (50): precio fijo de los cursos.
  * ============================================================
  */
 
@@ -28,17 +27,6 @@ export const ambientePayPal = (env = process.env) => (String(env.PAYPAL_ENV || '
 
 /** ¿Está configurado PayPal? Sin id y secreto el botón no se ofrece. */
 export const payPalActivo = (env = process.env) => Boolean(String(env.PAYPAL_CLIENT_ID || '').trim() && String(env.PAYPAL_CLIENT_SECRET || '').trim());
-
-/**
- * Precio fijo en dólares de un curso con certificado (decisión de Karla,
- * 29-nov-2026). El precio en pesos dice si rige la oferta (60.000 o
- * 65.000) o el de lista (199.000). paypal_precios_usd puede fijar otro.
- */
-export function precioUsd(precioCop, env = process.env) {
-  const oferta = Number(env.PAYPAL_USD_OFERTA) > 0 ? Number(env.PAYPAL_USD_OFERTA) : 15;
-  const lista = Number(env.PAYPAL_USD_LISTA) > 0 ? Number(env.PAYPAL_USD_LISTA) : 50;
-  return Number(precioCop) >= 100000 ? lista : oferta;
-}
 
 /** Dólares con dos decimales, redondeo comercial (mitad hacia arriba). */
 export const redondearUsd = (n) => Math.round((Number(n) + Number.EPSILON) * 100) / 100;

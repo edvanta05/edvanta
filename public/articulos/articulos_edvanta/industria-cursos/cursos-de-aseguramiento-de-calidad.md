@@ -6,7 +6,7 @@ Esta guía te muestra qué aprender, qué cursos de aseguramiento de calidad exi
 
 > **En resumen**
 >
-> - En Edvanta empiezas gratis el Curso de Aseguramiento de la Calidad Farmacéutica con la primera unidad abierta; el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+> - En Edvanta empiezas gratis el Curso de Aseguramiento de la Calidad Farmacéutica con la primera unidad abierta; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 > - Las bases que más piden las empresas son BPM (Resolución 1160 de 2016), gestión de riesgos, CAPA, auditorías y buenas prácticas de documentación.
 > - Al final encontrarás una ruta de 90 días para pasar de la teoría a resultados que puedas mostrar en una entrevista.
 
@@ -50,7 +50,7 @@ Las tres primeras se aprenden con práctica guiada, no solo con teoría. Por eso
 
 ## Cursos de aseguramiento de calidad en Edvanta: primera unidad gratis
 
-Edvanta tiene una línea completa de calidad farmacéutica que **empiezas gratis** (la primera unidad de cada curso) en el aula, a tu ritmo, con casos, quices y foros. Si quieres demostrarlo, el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+Edvanta tiene una línea completa de calidad farmacéutica que **empiezas gratis** (la primera unidad de cada curso) en el aula, a tu ritmo, con casos, quices y foros. Si quieres demostrarlo, el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 | Curso gratis | Qué resuelve |
 |---|---|
@@ -123,7 +123,7 @@ La formación en aseguramiento de calidad abre puertas en laboratorios fabricant
 
 ### ¿Dónde estudiar un curso de aseguramiento de calidad gratis en Colombia?
 
-En Edvanta empiezas gratis el Curso de Aseguramiento de la Calidad Farmacéutica y otros seis cursos de la línea de calidad, en línea y a tu ritmo, con la primera unidad abierta; el curso completo con certificado cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+En Edvanta empiezas gratis el Curso de Aseguramiento de la Calidad Farmacéutica y otros seis cursos de la línea de calidad, en línea y a tu ritmo, con la primera unidad abierta; el curso completo con certificado cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ### ¿El curso de aseguramiento de calidad online sirve para la certificación BPM?
 

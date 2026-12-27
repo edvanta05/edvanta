@@ -13,10 +13,9 @@ El código está en:
 
 ## Cómo funciona
 
-1. **Precio.** El navegador manda solo ids. El servidor pone el precio en COP (`api/lib/catalog.js`, oferta del curso) y en USD. El precio en USD sale de la primera regla que aplique:
+1. **Precio.** El navegador manda solo ids. El servidor pone el precio en COP (`api/lib/catalog.js`; los cursos, su nivel, país y plazo en `api/lib/precio-certificado.js`, ver `docs/PRECIOS.md`) y en USD. El precio en USD sale de la primera regla que aplique:
    1. `paypal_precios_usd`: el precio internacional que fija la administración. Empieza vacía.
-   2. Cursos con certificado: precio fijo decidido el 29-nov-2026. Son USD 15 en oferta (`PAYPAL_USD_OFERTA`) y USD 50 de lista (`PAYPAL_USD_LISTA`).
-   3. Lo demás: COP ÷ **TRM oficial vigente** (Superintendencia Financiera, publicada en datos.gov.co), redondeado a 2 decimales.
+   2. Todo lo demás, cursos incluidos: COP ÷ **TRM oficial vigente** (Superintendencia Financiera, publicada en datos.gov.co), redondeado a 2 decimales. Hasta el 27-dic-2026 los cursos tenían un precio fijo (USD 15 / 50); con los precios por nivel se cobra el mismo valor en pesos con cualquier medio de pago. La comisión de PayPal va incluida: no se suma al comprador.
 
    Sin TRM confiable (la consulta falla o el dato tiene más de 2 días) el producto **no se ofrece** con PayPal: nunca se inventa una tasa. Cada orden guarda la tasa, su fecha y el origen de cada precio.
 2. **Orden.** `POST /api/aula/paypal/ordenes` crea la orden en PayPal (Orders API v2, `intent: CAPTURE`, `PayPal-Request-Id`).
@@ -141,8 +140,7 @@ Cómo se procesa un aviso:
 | `PAYPAL_CLIENT_SECRET` | API | **Solo en el servidor** (AWS Secrets Manager `edvanta/api/produccion`). |
 | `PAYPAL_WEBHOOK_ID` | API | Id del webhook de esa misma app. |
 | `PAYPAL_MERCHANT_ID` | API | Recomendada: comercio que debe recibir cada pago. |
-| `PAYPAL_USD_OFERTA`, `PAYPAL_USD_LISTA` | API | Precio fijo del curso (15 y 50). |
-| `PAYPAL_CONVERSION` | API | `apagada`: sin TRM (solo precios fijos). |
+| `PAYPAL_CONVERSION` | API | `apagada`: sin TRM (solo los precios de `paypal_precios_usd`). |
 | `PAYPAL_CONCILIACION` | API | `apagada`: sin conciliación automática. |
 | `PAYPAL_CLAVES_SECRET` | API | Opcional; sin ella firma con `JWT_SECRET`. |
 | `VITE_PAYPAL_CLIENT_ID` | Sitio (Amplify) | Opcional. Si está y no coincide con el del servidor, el sitio no ofrece PayPal. |

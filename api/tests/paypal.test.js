@@ -12,18 +12,11 @@
  */
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { seedUser, startTestApp } from './helpers.js';
-import { crearClientePayPal, cuerpoDeOrden, precioUsd, resumenDeOrden } from '../lib/paypal.js';
+import { crearClientePayPal, cuerpoDeOrden, resumenDeOrden } from '../lib/paypal.js';
 import { crearWebhookPayPal } from '../routes/paypal-webhook.js';
 import { crearSimuladorPayPal } from './paypal-simulador.js';
 
 describe('PayPal: cliente y orden', () => {
-  it('precio fijo en dólares según la oferta o la lista en pesos', () => {
-    expect(precioUsd(60000, {})).toBe(15);
-    expect(precioUsd(65000, {})).toBe(15);
-    expect(precioUsd(199000, {})).toBe(50);
-    expect(precioUsd(60000, { PAYPAL_USD_OFERTA: '19' })).toBe(19);
-  });
-
   it('la orden lleva la referencia, USD y las URL de vuelta', () => {
     const c = cuerpoDeOrden({ referencia: 'ref-1', items: [{ id: 'certificado-3', title: 'Curso X', quantity: 1, usd: 15 }], returnUrl: 'https://e.co/a?paypal=retorno', cancelUrl: 'https://e.co/a?paypal=cancelado' });
     expect(c.intent).toBe('CAPTURE');
@@ -68,7 +61,8 @@ describe('PayPal en el aula', () => {
 
   beforeAll(async () => {
     process.env.JWT_SECRET ||= 'secreto-de-prueba';
-    t = await startTestApp({ paypal });
+    // TRM de prueba: 60.000 / 4.000 = USD 15 (los cursos se cobran a la TRM del día).
+    t = await startTestApp({ paypal, trm: async () => ({ valor: 4000, desde: '2026-12-27', hasta: '2026-12-28', fuente: 'trm-superfinanciera' }) });
     const admin = await seedUser(t.db, { email: 'admin@edvanta.co', role: 'admin' });
     const a = t.client();
     await a.login(admin.email, admin.password);

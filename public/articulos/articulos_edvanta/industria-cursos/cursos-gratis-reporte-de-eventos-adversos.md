@@ -82,7 +82,7 @@ Ambos consideran la secuencia temporal, la mejoría al retirar el medicamento, l
 
 > **Contenido editorial:** algunos enlaces son de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
 
-Para evaluar bien un caso hay que conocer la farmacología del medicamento. Los cursos de Edvanta (primera unidad gratis) de [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular), [Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) y [Farmacología Oncológica](/curso-de-farmacologia-oncologica) dan esa base: la primera unidad es gratis y el curso completo con certificado cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000). Y para la redacción y el registro, [Buenas Prácticas de Documentación Farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica).
+Para evaluar bien un caso hay que conocer la farmacología del medicamento. Los cursos de Edvanta (primera unidad gratis) de [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular), [Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) y [Farmacología Oncológica](/curso-de-farmacologia-oncologica) dan esa base: la primera unidad es gratis y el curso completo con certificado cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Y para la redacción y el registro, [Buenas Prácticas de Documentación Farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica).
 
 ## Si eres profesional de la salud o paciente
 

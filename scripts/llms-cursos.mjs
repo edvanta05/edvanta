@@ -62,7 +62,7 @@ const seccion = [
   `${total} cursos propios en línea, en español, para químicos farmacéuticos, regentes, profesionales de la salud y de la industria (y uno para pacientes). Cada curso tiene clases cortas, quices, un caso y un proyecto; se estudia a tu ritmo en el aula de Edvanta.`,
   '',
   '- Al inscribirse, la persona prueba la primera unidad completa. El curso completo incluye todas las clases, quices, actividades con revisión docente, foros, acompañamiento por WhatsApp y certificado verificable.',
-  '- Precio del curso completo con certificado: lista COP 199.000; quien lo compra al inscribirse o en sus primeros 7 días paga COP 60.000 en Colombia o COP 65.000 desde otros países (pago único con Mercado Pago).',
+  '- Precio del curso completo con certificado, según el nivel del curso: COP 120.000 (especializado: calidad farmacéutica y registro ante el INVIMA), COP 100.000 (avanzado: asuntos regulatorios y farmacología), COP 80.000 (profesional) o COP 60.000 (esencial: cursos básicos), si se compra al inscribirse o en los primeros 7 días; después, el precio de lista (COP 171.000, 143.000, 114.000 u 86.000). Algunos países de la región tienen descuento. Pago único con Mercado Pago o PayPal.',
   `- Inscripción de cada curso: ${sitio}/<curso>/inscripcion. Catálogo completo: ${sitio}/cursos.`,
   '',
   ...ORDEN.filter((a) => grupos.has(a)).flatMap((a) => [`### ${a}`, '', ...grupos.get(a), '']),
@@ -76,7 +76,7 @@ if (txt.includes(INICIO)) {
   txt = txt.replace('## Transparencia', `${seccion}\n\n## Transparencia`);
 }
 // El precio que decía la sección de datos clave ya no es el vigente.
-txt = txt.replace(/el certificado de aprobación cuesta COP 60\.000 por curso[^.\n]*\./,
-  'el certificado de aprobación tiene precio de lista de COP 199.000; quien lo toma al inscribirse o en sus primeros 7 días paga COP 60.000 en Colombia o COP 65.000 desde otros países (pago único con Mercado Pago).');
+txt = txt.replace(/el certificado de aprobación (cuesta COP 60\.000 por curso|tiene precio de lista de COP 199\.000)[^\n]*?\(pago único con Mercado Pago\)\.|el certificado de aprobación cuesta COP 60\.000 por curso[^.\n]*\./,
+  'el certificado de aprobación cuesta de COP 60.000 a COP 120.000 según el nivel del curso, si se compra al inscribirse o en los primeros 7 días (después, de COP 86.000 a COP 171.000); pago único con Mercado Pago o PayPal.');
 fs.writeFileSync(archivo, txt);
 console.log(`llms.txt: ${total} cursos en ${grupos.size} áreas.`);

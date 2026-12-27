@@ -4,7 +4,7 @@ La farmacología es la base de todo lo que hace un profesional que trabaja con m
 
 > **En resumen**
 >
-> - Edvanta tiene 12 cursos de farmacología por sistemas y 4 de farmacoterapia: la primera unidad de cada uno es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+> - Edvanta tiene 12 cursos de farmacología por sistemas y 4 de farmacoterapia: la primera unidad de cada uno es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 > - Edutin Academy suma Farmacología clínica y Farmacología cardiovascular, que se toman sin costo.
 > - Para farmacocinética y biotecnológicos: los cursos de Coursera, en inglés.
 
@@ -22,7 +22,7 @@ La farmacología es la base de todo lo que hace un profesional que trabaja con m
 | Respiratorio | [Farmacología Respiratoria](/curso-de-farmacologia-respiratoria) |
 | Oncología | [Farmacología Oncológica](/curso-de-farmacologia-oncologica), [Quimioterapia Antineoplásica](/curso-de-quimioterapia-antineoplasica), [Terapias Dirigidas](/curso-de-terapias-dirigidas-en-oncologia) e [Inmunoterapia Oncológica](/curso-de-inmunoterapia-oncologica) |
 
-El contenido completo se estudia gratis: clases, casos, quices y actividades. La primera unidad es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+El contenido completo se estudia gratis: clases, casos, quices y actividades. La primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ## De la farmacología a la farmacoterapia
 
@@ -79,7 +79,7 @@ En Edvanta, con 12 cursos gratuitos de farmacología por sistemas y 4 de farmaco
 
 ### ¿Los cursos de farmacología de Edvanta dan certificado?
 
-Sí. La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+Sí. La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ### ¿Qué diferencia hay entre farmacología y farmacoterapia?
 

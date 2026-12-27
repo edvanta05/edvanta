@@ -38,7 +38,7 @@ Parecen detalles, pero son la base de la integridad de datos que revisan hoy las
 | [Gestión Documental de Trámites ante el INVIMA](/curso-de-gestion-documental-de-tramites-ante-el-invima) | La documentación del lado regulatorio |
 | [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl) | Documentación en el laboratorio de análisis |
 
-Se estudian sin costo, a tu ritmo, con casos y quices; el certificado verificable cuesta COP 60.000 por curso, si lo necesitas.
+Se estudian sin costo, a tu ritmo, con casos y quices; el certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, si lo necesitas.
 
 ## Curso de GDP online en otras plataformas
 
@@ -93,7 +93,7 @@ Con una línea sobre el dato erróneo que lo deje legible, el dato correcto, la 
 
 ### ¿Hay cursos gratis de buenas prácticas de documentación?
 
-Sí. En Edvanta, Buenas Prácticas de Documentación Farmacéutica se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+Sí. En Edvanta, Buenas Prácticas de Documentación Farmacéutica se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ### ¿Las GDP aplican también a sistemas electrónicos?
 

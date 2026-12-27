@@ -12,10 +12,10 @@ import { id as idField, notFound, route } from '../../lib/aula/http.js';
 import { paisDeSolicitud, precioDelCertificado } from '../../lib/precio-certificado.js';
 import { equivalenteLocal, obtenerTasas } from '../../lib/tasas-de-cambio.js';
 import { payPalActivo } from '../../lib/paypal.js';
-import { precioEnDolares } from '../../lib/paypal-precios.js';
+import { obtenerTrm, precioEnDolares } from '../../lib/paypal-precios.js';
 
 // En las pruebas no se consulta la red: las tasas se inyectan o no hay equivalente.
-export function precioPublicoRouter({ db, tasas = process.env.VITEST ? async () => null : obtenerTasas }) {
+export function precioPublicoRouter({ db, tasas = process.env.VITEST ? async () => null : obtenerTasas, trm = process.env.VITEST ? async () => null : obtenerTrm }) {
   const router = express.Router();
   router.get('/:courseId', route(async (req, res) => {
     const courseId = idField(req.params.courseId, 'courseId', 'El curso');
@@ -41,9 +41,10 @@ export function precioPublicoRouter({ db, tasas = process.env.VITEST ? async () 
     const portada = curso.cover_file_id ? `/api/cursos-edvanta/${curso.id}/portada` : (curso.cover_url || null);
     // PayPal cobra en dólares (lib/paypal.js): la ficha y el carrito ofrecen
     // elegir el medio solo si está configurado, igual que la página del certificado.
-    // El precio en USD sigue las reglas de lib/paypal-precios.js (fijo o el que defina la dueña).
+    // El precio en USD sigue las reglas de lib/paypal-precios.js: el que
+    // defina la dueña o el precio en pesos de esta persona a la TRM del día.
     const enUsd = oferta.precio > 0 && payPalActivo()
-      ? await precioEnDolares(db, { id: `certificado-${curso.id}`, cop: oferta.precio, curso: true })
+      ? await precioEnDolares(db, { id: `certificado-${curso.id}`, cop: oferta.precio, curso: true }, { trm: await trm().catch(() => null) })
       : null;
     const paypal = enUsd ? { activo: true, usd: enUsd.usd } : null;
     res.json({ cursoId: Number(curso.id), ...oferta, equivalente, portada, institucion: Boolean(matricula?.assignment_id), ...(paypal ? { paypal } : {}) });

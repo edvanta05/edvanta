@@ -21,7 +21,7 @@ import {
   CATEGORIA_CURSO, CATEGORIA_DIGITAL, crearConMedio, DESCRIPTOR, impuestosMP, itemMP, pagadorMP,
 } from '../mp-preferencia.js';
 import { payPalActivo, resumenDeOrden } from '../paypal.js';
-import { precioEnDolares } from '../paypal-precios.js';
+import { obtenerTrm, precioEnDolares } from '../paypal-precios.js';
 import { anotarIntento, confirmarComision, sinTumbar } from '../afiliados.js';
 
 export const PREFIJO_CERTIFICADO = 'certificado-';
@@ -48,7 +48,10 @@ export async function pagoDelCertificado(db, userId, curso, matricula = null, ct
   };
   // PayPal cobra en dólares (lib/paypal-precios.js); el botón sale solo si está configurado.
   if (payPalActivo()) {
-    const enUsd = await precioEnDolares(db, { id: `${PREFIJO_CERTIFICADO}${curso.id}`, cop: precio, curso: true });
+    // Las pruebas no salen a internet: inyectan su TRM en ctx.trmFn.
+    const trmFn = ctx.trmFn || (process.env.VITEST ? async () => null : obtenerTrm);
+    const trm = await trmFn().catch(() => null);
+    const enUsd = await precioEnDolares(db, { id: `${PREFIJO_CERTIFICADO}${curso.id}`, cop: precio, curso: true }, { trm });
     if (enUsd) extra.paypal = { activo: true, usd: enUsd.usd };
   }
   if (matricula?.assignment_id) return { requerido: false, precio, ...extra, estado: 'institucion' };

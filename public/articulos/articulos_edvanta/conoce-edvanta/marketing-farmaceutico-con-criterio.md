@@ -14,7 +14,7 @@ El marketing bien hecho es, en el fondo, una pregunta de servicio: **¿qué nece
 2. **Nada de métricas inventadas.** Si no tenemos un dato verificado —estudiantes, calificaciones, descargas—, no lo mostramos. Preferimos un espacio vacío a un número falso.
 3. **Lo propio y lo ajeno, separados.** Los cursos de otras plataformas aparecen como tales y, cuando un enlace es de afiliado, lo señalamos.
 4. **La norma vigente, citada como vigente; el proyecto, como proyecto.** Comunicar bien también es no generar confusión regulatoria.
-5. **Precios claros.** Los cursos propios tienen contenido gratis y el certificado cuesta COP 60.000. Sin letra pequeña.
+5. **Precios claros.** Los cursos propios tienen contenido gratis y el certificado cuesta de COP 60.000 a COP 120.000 según el curso, con el precio a la vista en cada ficha. Sin letra pequeña.
 
 ## Lo que enseñamos en la Escuela de Marketing y Comunicación Farmacéutica
 
