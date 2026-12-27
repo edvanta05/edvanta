@@ -113,6 +113,11 @@ Información, Reglas y fechas, Recursos, Participantes y Versiones.
 - **Duplicar**: copia estructura, bloques y recursos a un borrador nuevo,
   también para otra empresa. Un curso publicado o asignado no se elimina:
   se archiva (y se puede restaurar).
+- **Importar paquete**: crea un curso en borrador desde un JSON con sus
+  unidades, clases, bloques y recursos, más los archivos que nombra, que se
+  suben desde el computador de quien importa. Es la vía para cursos privados
+  de empresa cuyo material no debe pasar por el repositorio. Formato y
+  reglas: `docs/aula/IMPORTAR-PAQUETE.md`.
 
 ### Versionado
 

@@ -1,6 +1,6 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { BookOpen, Building2, Copy, GraduationCap, Plus } from 'lucide-react';
+import { BookOpen, Building2, Copy, GraduationCap, PackageOpen, Plus } from 'lucide-react';
 import { fileUrl, get, post } from '../../api';
 import { useAsync, useTableState } from '../../hooks';
 import { COURSE_STATUS, fmtDate, plural } from '../../labels';
@@ -17,6 +17,7 @@ import { useToast } from '../../ui/Toast';
 import { ActionMenu } from '../../ui/Menu';
 import { Segmented } from '../../ui/Tabs';
 import { useCompanyOptions } from './forms';
+import { ImportarPaqueteModal } from './ImportarPaquete';
 
 export function CourseCover({ course, className = 'h-10 w-14' }) {
   return course.coverFileId
@@ -121,6 +122,7 @@ export default function Cursos() {
   const companies = useCompanyOptions();
   const [creating, setCreating] = useState(false);
   const [duplicating, setDuplicating] = useState(null);
+  const [importing, setImporting] = useState(false);
   const filtered = Boolean(state.q || state.status || state.kind || state.companyId);
 
   const columns = [
@@ -163,7 +165,12 @@ export default function Cursos() {
       <PageHeader
         title="Cursos"
         description="Cursos propios de Edvanta y capacitaciones privadas para empresas. Los cambios llegan a los participantes al publicar."
-        actions={<Button icon={Plus} onClick={() => setCreating(true)}>Nuevo curso</Button>}
+        actions={(
+          <>
+            <Button variant="secondary" icon={PackageOpen} onClick={() => setImporting(true)}>Importar paquete</Button>
+            <Button icon={Plus} onClick={() => setCreating(true)}>Nuevo curso</Button>
+          </>
+        )}
       />
       <Card bodyClassName="flex flex-col gap-4">
         <div className="flex flex-wrap items-end gap-3">
@@ -202,6 +209,7 @@ export default function Cursos() {
       )}
       <CourseCreateModal open={creating} onClose={() => setCreating(false)} />
       <CourseCreateModal open={Boolean(duplicating)} source={duplicating} onClose={() => setDuplicating(null)} />
+      <ImportarPaqueteModal open={importing} onClose={() => setImporting(false)} />
     </div>
   );
 }

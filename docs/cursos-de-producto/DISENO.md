@@ -23,7 +23,7 @@ Todos los cursos nacen en **borrador**. Se publican cuando sus clases estén esc
 
 1. **El repositorio es público.** El material de la carpeta de Drive marcado BORRADOR (matriz de claims, mapas competitivos, precios, plan de marketing, cartillas internas) es confidencial y no entra aquí.
 2. **La norma lo pide.** La publicidad de un medicamento de venta con fórmula solo puede ir en publicaciones de distribución restringida, dirigidas exclusivamente a profesionales en medicina y odontología. Debe identificar el principio activo con su nombre genérico y citar siempre su bibliografía. Queda prohibida en medios masivos, plataformas digitales, mensajería y redes sociales (Decreto 334 de 2022, art. 11, que derogó el art. 79 del Decreto 677 de 1995). Un curso abierto en edvanta.co no es una publicación restringida, así que enseña la molécula y no promociona una marca.
-3. **Un curso de marca va en el aula de la empresa.** Si el laboratorio quiere el módulo de su marca (su registro, su presentación, sus mensajes aprobados), ese módulo se crea como curso de empresa (`kind = 'empresa'`). Solo lo ven las personas que el laboratorio inscribe.
+3. **Un curso de marca va en el aula de la empresa.** Si el laboratorio quiere el módulo de su marca (su registro, su presentación, sus mensajes aprobados), ese módulo se crea como curso de empresa (`kind = 'empresa'`). Solo lo ven las personas que el laboratorio inscribe. Se escribe como paquete fuera del repositorio y se carga con **Importar paquete** en `/aula/admin/cursos`, con la sesión de quien administra (`docs/aula/IMPORTAR-PAQUETE.md`).
 
 ## Reglas para escribir las clases
 

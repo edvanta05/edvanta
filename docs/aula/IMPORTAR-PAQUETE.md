@@ -1,0 +1,93 @@
+# Importar un curso desde un paquete
+
+Un **paquete** es un archivo JSON con un curso completo (unidades, clases,
+bloques, quizzes, foros, actividades y calificación) más la lista de los
+archivos que usa. Sirve para cargar en el aula un curso escrito fuera del
+panel **sin que su contenido pase por este repositorio**, que es público.
+Es la vía para los cursos privados de empresa cuyo material es de la
+empresa (fichas, cartillas, guiones de visita).
+
+## Cómo se usa
+
+1. En `/aula/admin/cursos`, botón **Importar paquete**.
+2. Elegir el `.json`. El panel lo revisa (`POST /api/aula/admin/courses/importar/revisar`)
+   y muestra el título, el tipo y la lista de archivos.
+3. Si es una capacitación privada, elegir la empresa. El panel propone la
+   del paquete (`empresa.nombre`): la existente con ese nombre, o crearla.
+4. Elegir los archivos desde el computador, todos a la vez: se emparejan
+   por nombre con `archivos[].nombre`. Se suben con propósito «contenido».
+5. **Importar curso** (`POST /api/aula/admin/courses/importar`). El curso
+   queda en **borrador**; se revisa con la vista previa y se publica desde
+   el editor, como cualquier otro.
+
+Todo ocurre en una transacción: si una clase, un quiz o un archivo no
+cumple, no se crea nada y el error dice dónde está («Unidad 2, clase 3,
+bloque 1: …»). Solo lo usa quien administra el aula. Queda en la
+auditoría como `curso.importar`.
+
+## Formato (versión 1)
+
+```json
+{
+  "formato": "edvanta-paquete-curso",
+  "version": 1,
+  "empresa": { "nombre": "Laboratorio S.A.S." },
+  "curso": { "title": "…", "kind": "empresa", "shortDescription": "…", "passingScore": 70, "maxAttempts": 2 },
+  "archivos": [
+    { "clave": "ficha-tecnica", "nombre": "Ficha técnica.pdf" }
+  ],
+  "unidades": [
+    {
+      "title": "Unidad 1",
+      "description": "…",
+      "clases": [
+        {
+          "title": "Clase 1",
+          "subtitle": "…",
+          "durationMinutes": 30,
+          "isRequired": true,
+          "bloques": [
+            { "type": "destacado", "data": { "tone": "advertencia", "title": "…", "html": "<p>…</p>" } },
+            { "type": "experiencia", "data": { "…": "…" } },
+            { "type": "pdf", "archivo": "ficha-tecnica", "data": { "title": "…" }, "allowDownload": false }
+          ]
+        }
+      ],
+      "quiz": { "title": "…", "weight": 30, "questions": [ … ] },
+      "foros": [ { "title": "…", "centralQuestion": "…", "gradingMethod": "directa", "weight": 10 } ],
+      "actividades": [ { "title": "…", "instructionsHtml": "<p>…</p>", "weight": 60, "gradingMethod": "rubrica", "rubric": { … } } ]
+    }
+  ],
+  "calificacion": { "components": { "activities": 60, "quizzes": 30, "forums": 10 }, "passingScore": 70, "maxAttempts": 2 }
+}
+```
+
+- `curso`: los mismos campos que «Nuevo curso» e «Información»
+  (`readCourse` en `api/lib/aula/courses.js`). `companyId` lo pone el panel.
+- `archivos`: `clave` en minúsculas, números y guiones; `nombre` es el
+  nombre del archivo en el computador de quien importa. Un archivo
+  declarado y no usado es opcional.
+- `bloques`: `type` y `data` como en el editor (`api/lib/aula/blocks.js`).
+  Los que llevan archivo (`pdf`, `presentacion`, `imagen`, `infografia`,
+  `video`, `audio`) lo nombran en `archivo` con su clave; el importador
+  pone `data.fileId`. Video y presentación con `data.source: "enlace"` no
+  llevan archivo. `galeria` y `archivos` (varios archivos) no se importan
+  en esta versión. `allowDownload` es `false` si no se indica.
+- `experiencia`: el esquema de `api/lib/experiencia.js`, igual que en
+  `contenido/experiencias/`.
+- `quiz` (uno por unidad), `foros` (hasta 4) y `actividades` (hasta 5):
+  los mismos campos que el panel de autoría (`readQuiz`, `readForum`,
+  `readActivity` en `api/lib/aula/authoring.js`). Se crean **publicados**:
+  aparecen en cuanto se publique el curso.
+- `calificacion` (opcional): como «Configuración académica»; los pesos de
+  los componentes deben coincidir con los de los recursos publicados.
+
+Límites: 30 unidades, 40 clases por unidad, 40 bloques por clase y 120
+archivos. El cuerpo del pedido admite hasta 4 MB de JSON.
+
+## Dónde viven los paquetes
+
+Fuera del repositorio. Un paquete con material de una empresa (o con
+afirmaciones de su marca que aún no tienen registro sanitario) no se
+guarda en `contenido/` ni en ninguna carpeta versionada: se entrega a
+quien administra y se importa con su sesión.
