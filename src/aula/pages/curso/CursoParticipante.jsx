@@ -90,7 +90,7 @@ function Institucional({ error }) {
         <a href="/instituciones" className="text-sm font-semibold text-[var(--aula-primary)] underline">Ver los paquetes para instituciones</a>
         {dominios.length > 0 && (
           <p className="mt-3 border-t border-[var(--aula-border)] pt-3 text-xs leading-relaxed text-[var(--aula-muted)]">
-            ¿Eres del equipo? Cierra sesión y vuelve a entrar con tu correo {dominios.map((d) => `@${d}`).join(' o ')}, ya confirmado.
+            ¿Eres del equipo? Entra con tu correo {dominios.map((d) => `@${d}`).join(' o ')}. Si aún no tienes cuenta, créala con ese correo y confírmalo desde el mensaje que te llega.
           </p>
         )}
         <Button variant="ghost" icon={ArrowLeft} to="/aula">Volver a Mi aula</Button>

@@ -134,9 +134,15 @@ Quien entra al aula con un correo **confirmado** de ese dominio queda en la
 empresa y recibe los cursos asignados a la empresa
 (`api/lib/aula/dominios-empresa.js`):
 
-- Correo confirmado quiere decir: entrar con la cuenta de Edvanta cuyo
-  correo ya se confirmó (`email_confirmed_at` de Supabase, o Google), o con
-  un enlace del aula enviado al correo.
+- Correo confirmado quiere decir `aula_users.email_verified_at` (306): lo
+  marca entrar con la cuenta de Edvanta cuyo correo ya se confirmó
+  (`email_confirmed_at` de Supabase, o Google) o canjear un enlace del aula
+  enviado al correo. Con eso se aplica en cualquier entrada: contraseña,
+  sesión que ya estaba abierta o al abrir el enlace del curso.
+- Para dar acceso de una vez a una lista de personas: Participantes →
+  Importar, con la empresa en la columna «empresa». Quedan inscritas al
+  curso de la empresa y reciben la invitación por correo. Los correos no
+  se guardan en el repositorio.
 - Solo aplica a participantes sin empresa; nunca mueve a nadie de una
   empresa a otra.
 - No se aceptan dominios de correo gratuito (gmail.com, hotmail.com…).

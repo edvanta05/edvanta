@@ -2,6 +2,7 @@ import express from 'express';
 import { closedReason } from '../../lib/aula/access.js';
 import { many } from '../../lib/aula/db.js';
 import { applyStandingAssignments, enrollUsers } from '../../lib/aula/enrollments.js';
+import { asignarEmpresaPorDominio } from '../../lib/aula/dominios-empresa.js';
 import { AulaError, badRequest, id as idField, int, notFound, route } from '../../lib/aula/http.js';
 import {
   addLessonTime, completeLesson, courseForParticipant, openLesson, reportVideo,
@@ -312,6 +313,9 @@ export function meRouter(deps = {}) {
       [courseId],
     );
     if (!curso) return null;
+    // Una sesión abierta antes de que la empresa abriera su dominio: se
+    // revisa aquí, con el correo verificado, sin pedirle que salga y entre.
+    await asignarEmpresaPorDominio(db, user.id, { now });
     const [yo] = await many(db, 'SELECT company_id FROM aula_users WHERE id = $1', [user.id]);
     if (yo?.company_id != null && String(yo.company_id) === String(curso.company_id)) {
       await applyStandingAssignments(db, { userId: user.id, now });
