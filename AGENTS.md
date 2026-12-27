@@ -322,6 +322,8 @@ Backend:
 
 - Salas: `src/aula/pages/Sala.jsx` y `Salas.jsx`; contenido por escuela en `src/aula/salas/contenido/*.js`, herramientas en `src/aula/salas/`. El contenido se edita ahí; las reglas las vigila `src/__tests__/salas-contenido.test.js`.
 - Concurso: `api/lib/aula/concurso.js`, `src/aula/pages/Concurso.jsx` y `src/aula/pages/admin/Concurso.jsx`. Queda en preparación hasta que Karla lo abra en la administración; no anunciar premio, fechas ni jurado antes. Migración `300_aula_cuartos_de_estudio_y_concurso.sql`.
+- Convocatoria pública: `/concurso-de-articulos-cientificos` (`src/pages/edvanta/ConcursoArticulos.jsx`). Plan, rúbrica y mínimos viven en `src/data/edvanta/concurso.js`, que también importa la API: si se mueve, actualizar `Dockerfile.api`. `GET /api/concurso` da premio y fecha solo cuando abre.
+- Ilustraciones: `src/aula/salas/ilustraciones.js` es la lista y `scripts/generar-ilustraciones.mjs` crea `public/img/ilustraciones.svg` (Streamline, CC BY 4.0: conservar el crédito de la caja de herramientas).
 
 ## Programa de afiliados
 

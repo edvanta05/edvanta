@@ -1,17 +1,18 @@
 /** Concurso de artículos científicos: bases, plan, inscripción y entrega. */
 import { useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
-import { ArrowRight, CalendarDays, Check, Lightbulb, PencilLine, ScrollText, Send, Settings, SquarePen, Trophy, UsersRound, Award } from 'lucide-react';
+import { ArrowRight, Check, ChevronDown, PencilLine, Send, Trophy, UsersRound } from 'lucide-react';
 import { get, post } from '../api';
 import { Campo, Carga, Casilla, cx, Falla, fechaLarga, haceCuanto, useAccion } from '../comunidad/piezas';
 import { useAsync } from '../hooks';
 import { plural } from '../labels';
 import { basesDelConcurso } from '../salas/bases';
 import { Copiar } from '../salas/Cuarto';
-import { DE_BASES, DE_PLAN, DE_RUBRICA, Ficha, tono } from '../salas/iconos';
+import { DE_RUBRICA, Dibujo, Ficha, tono } from '../salas/iconos';
 import { useAulaSession } from '../session';
 import { ConfirmDialog } from '../ui/Dialog';
 import { useToast } from '../ui/Toast';
+import Hojita from '../../components/edvanta/Hojita';
 import { TipoDeSala } from './Salas';
 
 const pesos = (n) => `$${n.toLocaleString('es-CO')}`;
@@ -28,8 +29,7 @@ function Estado({ c }) {
     <header className="conc-h">
       <div><h1>{c.titulo}</h1><p>{texto}</p>
         {c.equipos > 0 && <small>{plural(c.equipos, 'equipo inscrito', 'equipos inscritos')}</small>}</div>
-      {c.premio ? <div className="conc-p"><Trophy className="i" aria-hidden="true" /><span>Premio</span><b>{pesos(c.premio)}</b><small>pesos colombianos</small></div>
-        : <div className="conc-p"><Trophy className="i" aria-hidden="true" /><b>Muy pronto</b><small>anunciamos el premio al abrir</small></div>}
+      <div className="conc-p"><Hojita n={12} /><Dibujo id="award-ribbon-star-1" />{c.premio ? <p><b>{pesos(c.premio)}</b> para el equipo ganador</p> : <p className="amano">El premio se anuncia al abrir</p>}</div>
     </header>
   );
 }
@@ -53,7 +53,7 @@ function Inscripcion({ alTerminar }) {
     });
   };
   return (
-    <section className="cd conc-f" id="participar"><h2 className="hic"><Ficha icono={SquarePen} />Participar</h2>
+    <section className="cd conc-f" id="participar"><h2 className="hic"><Ficha icono="content-paper-edit" />Participar</h2>
       <div className="chs" role="group" aria-label="Cómo participas">{[['nuevo', 'Empezar un artículo'], ['equipo', 'Tengo el código de un equipo']].map(([m, t]) => <button key={m} type="button" className={cx('ch', modo === m && 'on')} aria-pressed={modo === m} onClick={() => { setModo(m); setError(''); }}>{t}</button>)}</div>
       <form className="mini-f" onSubmit={enviar}>
         {modo === 'nuevo' ? (
@@ -75,7 +75,7 @@ function MiArticulo({ mia, c, alEntregar }) {
   const toast = useToast();
   const abierto = c.estado === 'abierto';
   return (
-    <section className="cd conc-m"><div className="h0"><h2 className="hic"><Ficha icono={PencilLine} />Tu artículo</h2>{mia.entregadoEl && <span className="lb">Entregado {haceCuanto(mia.entregadoEl)}</span>}</div>
+    <section className="cd conc-m"><div className="h0"><h2 className="hic"><Ficha icono="pencil-1" />Tu artículo</h2>{mia.entregadoEl && <span className="lb">Entregado {haceCuanto(mia.entregadoEl)}</span>}</div>
       <h3>{mia.titulo}</h3>
       <ul className="pjy">{mia.requisitos.map((r) => <li key={r.clave} className={r.ok ? 'ok' : undefined}><i><Check className="i" aria-hidden="true" /></i><span>{r.texto}<span className="sr-only">{r.ok ? ' (listo)' : ' (falta)'}</span></span></li>)}</ul>
       <div className="act"><Link className="btn g" to={`/aula/proyectos/${mia.proyectoId}?ver=documento`}><PencilLine className="i" aria-hidden="true" />Seguir escribiendo</Link>
@@ -88,7 +88,7 @@ function MiArticulo({ mia, c, alEntregar }) {
 }
 
 export function Bases({ c, premio = c.premio }) {
-  return <dl className="conc-b">{basesDelConcurso(c.bases, premio).map(([t, x], i) => <div key={t}><Ficha icono={DE_BASES[i]} tono={tono(i)} /><dt>{t}</dt><dd>{x}</dd></div>)}</dl>;
+  return <div className="conc-b">{basesDelConcurso(c.bases, premio).map(([t, x]) => <details key={t}><summary>{t}<ChevronDown className="i abre" aria-hidden="true" /></summary><p>{x}</p></details>)}</div>;
 }
 
 export default function Concurso() {
@@ -106,14 +106,14 @@ export default function Concurso() {
               <div className="cl">
                 {mia && <MiArticulo mia={mia} c={c} alEntregar={estado.setData} />}
                 {!mia && c.estado === 'abierto' && user.role !== 'admin' && <Inscripcion alTerminar={estado.setData} />}
-                {user.role === 'admin' && <section className="cd"><h2 className="hic"><Ficha icono={Settings} tono="azul" />Administración</h2><p>Abre la convocatoria y califica desde el panel. Quien administra no participa.</p><Link className="lk" to="/aula/admin/comunidad?ver=concurso">Ir al panel<ArrowRight className="i" aria-hidden="true" /></Link></section>}
-                <section className="cd"><h2 className="hic"><Ficha icono={CalendarDays} tono="lila" />Doce semanas para escribirlo</h2><p>{c.estado === 'preparacion' ? 'Al inscribirte, este plan queda en tu espacio con fechas.' : 'Al inscribirte, este plan queda en tu espacio con fechas. Si entras tarde, se ajusta al tiempo que queda.'}</p>
-                  <ol className="plan">{c.plan.map((t, i) => { const [semana, ...resto] = t.split('. '); return <li key={t}><Ficha icono={DE_PLAN[i]} tono={tono(i)} /><b>{semana}</b><span>{resto.join('. ')}</span></li>; })}</ol></section>
-                {c.estado !== 'preparacion' && <section className="cd"><h2 className="hic"><Ficha icono={ScrollText} tono="azul" />Bases del concurso</h2><Bases c={c} /></section>}
+                {user.role === 'admin' && <section className="cd"><h2 className="hic"><Ficha icono="settings-on" tono="azul" />Administración</h2><p>Abre la convocatoria y califica desde el panel. Quien administra no participa.</p><Link className="lk" to="/aula/admin/comunidad?ver=concurso">Ir al panel<ArrowRight className="i" aria-hidden="true" /></Link></section>}
+                <section className="cd"><h2 className="hic"><Ficha icono="calendar-date" tono="lila" />Doce semanas para escribirlo</h2><p>{c.estado === 'preparacion' ? 'Al inscribirte, este plan queda en tu espacio con fechas.' : 'Al inscribirte, este plan queda en tu espacio con fechas. Si entras tarde, se ajusta al tiempo que queda.'}</p>
+                  <ol className="plan">{c.plan.map((t, i) => { const [semana, ...resto] = t.split('. '); return <li key={t}><Hojita n={i + 1} /><p><b>{semana}</b>{resto.join('. ')}</p></li>; })}</ol></section>
+                {c.estado !== 'preparacion' && <section className="cd"><h2 className="hic"><Ficha icono="notes-checklist-flip" tono="azul" />Bases del concurso</h2><Bases c={c} /></section>}
               </div>
               <aside className="rl" aria-label="Cómo se califica">
-                <section className="cd"><h2 className="hic"><Ficha icono={Award} tono="ambar" />Cómo se califica</h2><ul className="rubr">{c.rubrica.map((r, i) => <li key={r.clave}><Ficha icono={DE_RUBRICA[r.clave]} tono={tono(i)} /><span>{r.titulo}</span><b className="num">{r.max}</b></li>)}</ul></section>
-                <section className="cd"><h2 className="hic"><Ficha icono={Lightbulb} tono="verde" />¿Sin tema todavía?</h2><p>Cada sala tiene cinco ideas con su primer paso y los artículos para empezar.</p><Link className="lk" to="/aula/salas">Buscar en las salas<ArrowRight className="i" aria-hidden="true" /></Link></section>
+                <section className="cd"><h2 className="hic"><Ficha icono="ranking-stars-ribbon" tono="ambar" />Cómo se califica</h2><ul className="rubr">{c.rubrica.map((r, i) => <li key={r.clave}><Ficha icono={DE_RUBRICA[r.clave]} tono={tono(i)} /><span>{r.titulo}</span><b className="num">{r.max}</b></li>)}</ul></section>
+                <section className="cd"><h2 className="hic"><Ficha icono="idea-strategy" tono="verde" />¿Sin tema todavía?</h2><p>Cada sala tiene cinco ideas con su primer paso y los artículos para empezar.</p><Link className="lk" to="/aula/salas">Buscar en las salas<ArrowRight className="i" aria-hidden="true" /></Link></section>
               </aside>
             </div>
           </>

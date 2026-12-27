@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import {
-  ArrowLeft, CalendarDays, CalendarPlus, Check, CircleHelp, ClipboardList, FileImage, FileText, FolderOpen, MessagesSquare, Plus, Send, Target, Trash2, Upload, UsersRound, Video, X, Zap,
+  ArrowLeft, CalendarPlus, Check, CircleHelp, ClipboardList, FileImage, FileText, MessagesSquare, Plus, Send, Trash2, Upload, Video, X, Zap,
 } from 'lucide-react';
 import { del, fileUrl, get, patch, post, put, uploadFile } from '../api';
 import {
@@ -15,7 +15,7 @@ import { ConfirmDialog } from '../ui/Dialog';
 import { useToast } from '../ui/Toast';
 import { contenidoDe } from '../salas/contenido';
 import { Articulos, Investigar, Ruta } from '../salas/Cuarto';
-import { DE_PESTANA, DE_SALA_CLAVE, Ficha } from '../salas/iconos';
+import { colorDeSala, DE_PESTANA, Dibujo, dibujoDeSala, Ficha } from '../salas/iconos';
 import Foco from '../salas/Foco';
 import { Reportar } from './Muro';
 
@@ -198,7 +198,7 @@ function Sesiones({ sala, recargar }) {
   const { ocupado, error, correr } = useAccion();
   return (
     <section className="cd">
-      <h2 className="hic"><Ficha icono={CalendarDays} />Sesiones de estudio</h2>
+      <h2 className="hic"><Ficha icono="calendar-date" />Sesiones de estudio</h2>
       {sala.sesiones.map((s) => {
         const falta = new Date(s.iniciaEl) - Date.now();
         return (
@@ -227,7 +227,7 @@ function Meta({ sala, recargar }) {
   const [meta, setMeta] = useState(sala.meta);
   const { ocupado, error, correr } = useAccion();
   return (
-    <section className="cd"><h2 className="hic"><Ficha icono={Target} tono="ambar" />Meta del grupo</h2>
+    <section className="cd"><h2 className="hic"><Ficha icono="business-team-goal" tono="ambar" />Meta del grupo</h2>
       {editando ? (
         <form className="mini-f" onSubmit={(e) => { e.preventDefault(); correr(async () => { await patch(`/salas/${sala.id}`, { meta: meta.trim() }); setEditando(false); recargar(); }); }}>
           <Campo etiqueta="Meta de esta semana" placeholder="Por ejemplo, terminar la unidad 1" maxLength={160} value={meta} onChange={(e) => setMeta(e.target.value)} />
@@ -257,7 +257,7 @@ function Archivos({ sala, recargar }) {
     });
   };
   return (
-    <section className="cd"><h2 className="hic"><Ficha icono={FolderOpen} tono="lila" />Archivos</h2>
+    <section className="cd"><h2 className="hic"><Ficha icono="folder-share" tono="lila" />Archivos</h2>
       {sala.archivos.length ? (
         <ul className="fi">
           {sala.archivos.map((a) => {
@@ -277,7 +277,7 @@ function Archivos({ sala, recargar }) {
 /* ── La sala ──────────────────────────────────────────────── */
 
 /** El cuarto de estudio: qué leer, en qué pensar y con quién hablarlo. */
-function Cuarto({ s, recargar, alAportar }) {
+function Cuarto({ s, recargar, alAportar, alCerrar }) {
   const toast = useToast();
   const [params, setParams] = useSearchParams();
   const [borrador, setBorrador] = useState('');
@@ -299,7 +299,16 @@ function Cuarto({ s, recargar, alAportar }) {
   const deContenido = ['ruta', 'articulos'].includes(parte);
   return (
     <>
-      {c && <p className="lema"><Ficha icono={DE_SALA_CLAVE[s.clave]} tono="lila" className="gde" />{c.lema}</p>}
+      <header className="port" style={{ '--k': colorDeSala(s) }}>
+        <div className="port-t">
+          <Link className="port-v" to="/aula/salas"><ArrowLeft className="i" aria-hidden="true" />Salas de estudio</Link>
+          <h1>{s.nombre}</h1>
+          {(c?.lema || s.descripcion) && <p>{c?.lema || s.descripcion}</p>}
+          <small>{[s.areaNombre, plural(s.integrantes, 'integrante'), c && `${c.temas.filter((t) => hechos.has(`tema:${t.id}`)).length} de ${c.temas.length} temas`].filter(Boolean).join(' · ')}</small>
+          {s.puedoOrganizar && !s.esDeEdvanta && <button type="button" className="btn o" onClick={alCerrar}>Cerrar la sala</button>}
+        </div>
+        <div className="port-f"><img src={s.imagen} width="640" height="360" alt="" /><Dibujo id={dibujoDeSala(s)} /></div>
+      </header>
       <Foco salaId={s.id} minutos={minutos} alTerminar={sumarFoco} />
       <Pestanas className="pjt" etiqueta="Partes de la sala" items={partes} activa={parte} alCambiar={ir} />
       <div className={parte === 'conversacion' ? 'r3' : 'r3 estudio'}>
@@ -314,7 +323,7 @@ function Cuarto({ s, recargar, alAportar }) {
           <Sesiones sala={s} recargar={recargar} />
           <Meta sala={s} recargar={recargar} />
           <Archivos sala={s} recargar={recargar} />
-          <section className="cd"><h2 className="hic"><Ficha icono={UsersRound} tono="azul" />Integrantes</h2>
+          <section className="cd"><h2 className="hic"><Ficha icono="multiple-users-1" tono="azul" />Integrantes</h2>
             <ul className="mm gente">{s.miembros.map((m, i) => <li key={m.id || i}><Avatar iniciales={m.iniciales} foto={m.foto} tam={40} /><span><b>{m.yo ? 'Tú' : m.id ? <Link to={`/aula/perfil/${m.id}?origen=sala`}>{m.nombre}</Link> : m.nombre}</b>{(m.anfitrion || m.detalle) && <small>{m.anfitrion ? 'Abrió la sala' : m.detalle}</small>}</span></li>)}</ul>
           </section>
         </aside>
@@ -338,11 +347,7 @@ export default function Sala() {
       <Carga estado={sala} etiqueta="Abriendo la sala" filas={5}>
         {(s) => (
           <>
-            <header className="rh"><Link className="bk" to="/aula/salas" aria-label="Volver a las salas"><ArrowLeft className="i" aria-hidden="true" /></Link><img src={s.imagen} width="640" height="360" alt="" />
-              <div><h1>{s.nombre}</h1><p>{[s.areaNombre, plural(s.integrantes, 'integrante')].join(' · ')}</p></div>
-              {s.puedoOrganizar && !s.esDeEdvanta && <button type="button" className="btn o" onClick={() => setArchivando(true)}>Cerrar la sala</button>}
-            </header>
-            <Cuarto s={s} recargar={sala.reload} alAportar={() => sala.setData((x) => ({ ...x, misAportes: x.misAportes + 1 }))} />
+            <Cuarto s={s} alCerrar={() => setArchivando(true)} recargar={sala.reload} alAportar={() => sala.setData((x) => ({ ...x, misAportes: x.misAportes + 1 }))} />
           </>
         )}
       </Carga>

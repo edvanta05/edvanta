@@ -1,11 +1,14 @@
+import { readFileSync } from 'node:fs';
+import { CONCURSO } from '../data/edvanta/concurso';
+import { ILUSTRACIONES } from '../aula/salas/ilustraciones';
 import { readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { BASES, FUENTES_DEL_CONCURSO, EQUIPO_MAXIMO, MESES, PALABRAS_MINIMAS, PLAN, RUBRICA } from '../../api/lib/aula/concurso.js';
+import { BASES, FUENTES_DEL_CONCURSO, EQUIPO_MAXIMO, MESES, PALABRAS_MINIMAS, RUBRICA } from '../../api/lib/aula/concurso.js';
 import { AREAS } from '../aula/comunidad/piezas';
 import { basesDelConcurso } from '../aula/salas/bases';
 import { contenidoDe } from '../aula/salas/contenido';
 import { HERRAMIENTAS, PROMPTS, REGLAS_DE_IA } from '../aula/salas/herramientas';
-import { DE_AREA, DE_BASES, DE_GRUPO, DE_HERRAMIENTA, DE_PLAN, DE_PROMPT, DE_REGLA, DE_RUBRICA, DE_SALA_CLAVE, DE_TEMA } from '../aula/salas/iconos';
+import { DE_AREA, DE_GRUPO, DE_HERRAMIENTA, DE_PROMPT, DE_REGLA, DE_RUBRICA, DE_SALA_CLAVE, DE_TEMA } from '../aula/salas/iconos';
 
 const salas = readdirSync('src/aula/salas/contenido').map((f) => f.replace('.js', ''));
 
@@ -29,8 +32,15 @@ describe('contenido de las salas', () => {
     PROMPTS.forEach((p) => expect(DE_PROMPT[p.id], p.id).toBeTruthy());
     RUBRICA.forEach((r) => expect(DE_RUBRICA[r.clave], r.clave).toBeTruthy());
     AREAS.filter(([a]) => a !== 'empleabilidad').forEach(([a]) => expect(DE_AREA[a], a).toBeTruthy());
-    expect([DE_REGLA.length, DE_PLAN.length]).toEqual([REGLAS_DE_IA.length, PLAN.length]);
-    expect(DE_BASES).toHaveLength(basesDelConcurso({ palabras: 1 }, null).length);
+    expect(DE_REGLA).toHaveLength(REGLAS_DE_IA.length);
+  });
+  it('cada ilustración usada existe en el archivo, y las preguntas de la convocatoria salen de las salas', async () => {
+    const svg = readFileSync('public/img/ilustraciones.svg', 'utf8');
+    ILUSTRACIONES.forEach((n) => expect(svg).toContain(`id="${n}"`));
+    const usadas = [...Object.values(DE_TEMA).flatMap(Object.values), ...Object.values(DE_HERRAMIENTA), ...Object.values(DE_SALA_CLAVE), ...Object.values(DE_RUBRICA), ...DE_REGLA, ...Object.values(DE_GRUPO).map(([x]) => x)];
+    usadas.filter((x) => typeof x === 'string').forEach((x) => expect(ILUSTRACIONES).toContain(x));
+    const ideas = (await Promise.all(salas.map(contenidoDe))).flatMap((c) => c.ideas.map((x) => JSON.stringify([x.titulo, x.pregunta, x.diseno, x.paso])));
+    CONCURSO.preguntas.flatMap((g) => g.fichas).forEach((f) => expect(ideas).toContain(JSON.stringify(f)));
   });
   it('una sala abierta por la comunidad no tiene contenido propio', async () => expect(await contenidoDe(null)).toBeNull());
   it('las herramientas abren con https y las instrucciones no piden referencias inventadas', () => {

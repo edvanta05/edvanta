@@ -17,3 +17,12 @@ Texto completo de la licencia: https://openfontlicense.org
 Los archivos -es.woff2 son el mismo subconjunto recortado a los
 caracteres que escribe el sitio (scripts/fuentes-subconjunto.mjs).
 Los -latin.woff2 se conservan como original para volver a recortarlos.
+
+Newsreader   · SIL Open Font License 1.1 · https://github.com/productiontype/Newsreader
+             Copyright 2020 The Newsreader Project Authors.
+
+Reenie Beanie · SIL Open Font License 1.1 · https://fonts.google.com/specimen/Reenie+Beanie
+             Copyright 2010 James Grieshaber.
+
+Newsreader y Reenie Beanie solo se descargan en el concurso de artículos
+y en las salas de estudio.

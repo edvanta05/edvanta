@@ -9,6 +9,9 @@
  *  · El jurado ve el código del equipo, no los nombres, hasta premiar.
  */
 import { randomInt } from 'node:crypto';
+import {
+  EQUIPO_MAXIMO, FUENTES_DEL_CONCURSO, MESES, PALABRAS_MINIMAS, PLAN, RUBRICA,
+} from '../../../src/data/edvanta/concurso.js';
 import { many, one } from './db.js';
 import { badRequest, conflict, forbidden, int, notFound, plural, str } from './http.js';
 import { sinDatosPersonales } from './comunidad.js';
@@ -16,34 +19,7 @@ import { notifyMany } from './notify.js';
 import { SECCIONES, slugDe } from './proyectos.js';
 
 export const BASES = 'concurso-2027-1';
-export const MESES = 3;
-export const EQUIPO_MAXIMO = 4;
-export const FUENTES_DEL_CONCURSO = 10;
-export const PALABRAS_MINIMAS = 1500;
-
-export const RUBRICA = [
-  { clave: 'pregunta', titulo: 'Pregunta clara y útil para la práctica', max: 20 },
-  { clave: 'metodo', titulo: 'Búsqueda y método que otra persona puede repetir', max: 25 },
-  { clave: 'evidencia', titulo: 'Análisis de la evidencia y sus límites', max: 25 },
-  { clave: 'aplicacion', titulo: 'Aplicación al trabajo farmacéutico en Colombia', max: 15 },
-  { clave: 'redaccion', titulo: 'Redacción y citas en norma Vancouver', max: 15 },
-];
-
-/** El plan: una tarea por semana, con la fecha contada desde la inscripción. */
-export const PLAN = [
-  'Semana 1. Elegir el tema y escribir la pregunta en una sola frase',
-  'Semana 2. Leer tres revisiones recientes y confirmar que la pregunta no está respondida',
-  'Semana 3. Definir la estrategia de búsqueda y los criterios para incluir estudios',
-  'Semana 4. Buscar en PubMed y SciELO, y guardar las referencias en Zotero',
-  'Semana 5. Elegir los estudios y anotar por qué se descartó cada uno',
-  'Semana 6. Extraer los datos en una sola tabla',
-  'Semana 7. Escribir «Cómo buscamos» y «Qué encontramos»',
-  'Semana 8. Hacer la figura o la tabla principal del artículo',
-  'Semana 9. Escribir «Qué significa para el QF» y «Límites»',
-  'Semana 10. Escribir la pregunta, las conclusiones y declarar el uso de IA',
-  'Semana 11. Abrir cada referencia, comprobar que dice lo citado y revisar Vancouver',
-  'Semana 12. Pedir una lectura a un colega, corregir y entregar',
-];
+export { EQUIPO_MAXIMO, FUENTES_DEL_CONCURSO, MESES, PALABRAS_MINIMAS, PLAN, RUBRICA };
 
 const LETRAS = '23456789ABCDEFGHJKMNPQRSTUVWXYZ';
 const codigoNuevo = () => `ART-${Array.from({ length: 6 }, () => LETRAS[randomInt(LETRAS.length)]).join('')}`;
@@ -74,6 +50,14 @@ const vista = (c, now) => ({
   plan: PLAN,
   bases: { version: BASES, equipoMaximo: EQUIPO_MAXIMO, fuentes: FUENTES_DEL_CONCURSO, palabras: PALABRAS_MINIMAS, meses: MESES },
 });
+
+/** Lo que ve cualquiera en la página pública: estado, fechas y premio si ya se anunció. */
+export async function concursoPublico(db, now = new Date()) {
+  const c = await elConcurso(db);
+  if (!c) return { estado: 'preparacion', premio: null, cierraEl: null };
+  const { estado, premio, cierraEl } = vista(c, now);
+  return { estado, premio, cierraEl };
+}
 
 const participacionDe = (db, concursoId, userId) => one(
   db,

@@ -1,24 +1,20 @@
 /** Íconos de las salas y del concurso. Al agregar un tema o una herramienta, dale aquí su ícono. */
 import {
-  Atom, BadgeCheck, Ban, Biohazard, Bone, BookMarked, BookOpenCheck, BookOpenText, BrainCircuit, CalendarCheck, CalendarDays, ChartCandlestick,
-  ChartColumn, ChartLine, ChartNoAxesColumnIncreasing, ChartPie, ChartSpline, Cigarette, CircleAlert, CircleQuestionMark, ClipboardCheck, ClipboardList,
-  Columns4, Combine, Compass, Copyright, Dna, DoorOpen, Droplet, Dumbbell, Ear, Equal, EyeOff, Factory, FileBadge, FilePenLine, FileSearch, FileText,
-  Fingerprint, Flag, FlaskConical, FolderTree, Gauge, Gavel, GitBranch, GitCompare, Globe, GraduationCap, Presentation, BriefcaseBusiness, Medal, Handshake, HeartHandshake, HeartPulse, Hexagon, Hospital,
-  House, ImageOff, ImagePlus, Landmark, Languages, Layers, Library, Lightbulb, Link2, ListChecks, ListFilter, ListOrdered, ListTree, LockKeyhole,
-  LockOpen, Map, Megaphone, MessageCircleMore, MessagesSquare, Mic, Microscope, Network, NotebookPen, Palette, PenLine, Pill, Pipette, Quote, Rabbit,
-  Radar, RadioTower, Ribbon, Route, Ruler, Scale, ScanText, Search, SearchCheck, Send, Shapes, ShieldAlert, ShieldCheck, ShieldPlus, Signature, Siren,
-  Split, SprayCan, Stamp, Stethoscope, Store, Syringe, Table2, TableProperties, Tags, Target, Telescope, TestTubeDiagonal, Thermometer, TrendingUp,
-  TriangleAlert, Trophy, UsersRound, Vote, Waypoints, Wind, Workflow, Zap,
+  BookMarked, BookOpenCheck, BookOpenText, CircleQuestionMark, ClipboardCheck, FlaskConical, Gavel, GraduationCap, Presentation, BriefcaseBusiness, Medal, ImagePlus, Landmark, MessagesSquare, Mic, Microscope, PenLine, Pill, Quote, Route, SearchCheck, Stethoscope, Table2, Workflow,
 } from 'lucide-react';
 import { cx } from '../comunidad/piezas';
 
-/** Un ícono de marca (24 × 24) o de Lucide, siempre decorativo: el texto va al lado. */
+/** Una ilustración de public/img/ilustraciones.svg (scripts/generar-ilustraciones.mjs). */
+export const Dibujo = ({ id, className }) => <svg className={cx('dib', className)} viewBox="0 0 24 24" aria-hidden="true"><use href={`/img/ilustraciones.svg#${id}`} /></svg>;
+
+/** Ilustración (texto), logo de marca (lista) o ícono de Lucide. Siempre decorativo: el texto va al lado. */
 export function Ficha({ icono, tono = 'teal', className, children }) {
   const marca = Array.isArray(icono);
-  const Icono = marca ? null : icono;
+  const dibujo = typeof icono === 'string';
+  const Icono = marca || dibujo ? null : icono;
   return (
     <span className={cx('fic', marca ? 'marca-x' : `t-${tono}`, className)} aria-hidden="true">
-      {marca ? <svg viewBox="0 0 24 24" fill={icono[0]}><path d={icono[1]} /></svg> : <Icono />}{children}
+      {marca ? <svg viewBox="0 0 24 24" fill={icono[0]}><path d={icono[1]} /></svg> : dibujo ? <Dibujo id={icono} /> : <Icono />}{children}
     </span>
   );
 }
@@ -40,104 +36,95 @@ const MARCAS = {
 
 export const DE_HERRAMIENTA = {
   'PubMed': MARCAS.pubmed,
-  'SciELO': BookOpenText,
-  'Biblioteca Virtual en Salud': Library,
-  'Cochrane': ChartCandlestick,
-  'Epistemonikos': Layers,
-  'Europe PMC': Globe,
-  'DOAJ': LockOpen,
-  'DeCS': Languages,
-  'Elicit': TableProperties,
-  'Consensus': Vote,
-  'ResearchRabbit': Rabbit,
-  'Connected Papers': Waypoints,
+  'SciELO': 'book-open-bookmark',
+  'Biblioteca Virtual en Salud': 'shelf-books-1',
+  'Cochrane': 'data-file-graph',
+  'Epistemonikos': 'layers-stacked',
+  'Europe PMC': 'earth-pin-2',
+  'DOAJ': 'lock-unlock-4',
+  'DeCS': 'conversation-sync',
+  'Elicit': 'office-file-xls',
+  'Consensus': 'task-list-approve',
+  'ResearchRabbit': 'business-rabbit-hat-1',
+  'Connected Papers': 'network',
   'NotebookLM': MARCAS.notebooklm,
   'Claude': MARCAS.claude,
-  'ChatGPT': MessageCircleMore,
+  'ChatGPT': 'messages-bubble-square-typing-1',
   'Gemini': MARCAS.googlegemini,
   'Zotero': MARCAS.zotero,
-  'Ejemplos oficiales de Vancouver': Quote,
-  'Recomendaciones del ICMJE': Scale,
+  'Ejemplos oficiales de Vancouver': 'notes-paper-text',
+  'Recomendaciones del ICMJE': 'business-deal-handshake-1',
   'ORCID': MARCAS.orcid,
-  'NIH BioArt': Microscope,
-  'Servier Medical Art': Bone,
-  'Bioicons': Dna,
-  'BioRender': Palette,
+  'NIH BioArt': 'lab-flask-experiment',
+  'Servier Medical Art': 'medical-specialty-knee-1',
+  'Bioicons': 'science-molecule',
+  'BioRender': 'color-palette-sample-1',
   'Mermaid': MARCAS.mermaid,
-  'EQUATOR': ListChecks,
-  'Rayyan': ListFilter,
-  'PROSPERO': FileBadge,
+  'EQUATOR': 'checklist',
+  'Rayyan': 'filter-1',
+  'PROSPERO': 'certified-diploma',
   'OSF': MARCAS.osf,
-  'Think. Check. Submit.': ShieldCheck,
-  'Resolución 8430 de 1993': Gavel,
+  'Think. Check. Submit.': 'shield-check-1',
+  'Resolución 8430 de 1993': 'office-file-stamp',
 };
 
-export const DE_GRUPO = {
-  'buscar': [Search, 'teal'],
-  'ia-buscar': [Telescope, 'lila'],
-  'ia-escribir': [BrainCircuit, 'azul'],
-  'citar': [Quote, 'coral'],
-  'imagenes': [Palette, 'ambar'],
-  'metodo': [Compass, 'verde'],
-};
+export const DE_GRUPO = { buscar: ['search-circle', 'teal'], 'ia-buscar': ['binocular', 'lila'], 'ia-escribir': ['idea-strategy', 'azul'], citar: ['content-ink-pen-write', 'coral'], imagenes: ['color-palette', 'ambar'], metodo: ['compass-1', 'verde'] };
 
 export const DE_SALA_CLAVE = {
-  'antimicrobianos': Microscope,
-  'asma-y-epoc': Wind,
-  'bpm-en-planta': Factory,
-  'control-de-calidad': FlaskConical,
-  'diabetes-caso-a-caso': Droplet,
-  'dossiers-paso-a-paso': FolderTree,
-  'escritura-cientifica': PenLine,
-  'farmacovigilancia': Siren,
-  'hipertension-arterial': Gauge,
-  'insuficiencia-cardiaca': HeartPulse,
-  'oncologia': Ribbon,
-  'oratoria': Mic,
-  'requerimientos-invima': Stamp,
+  antimicrobianos: 'drugs-sheet', 'asma-y-epoc': 'weather-cloud-wind-3', 'bpm-en-planta': 'style-three-pin-factory', 'control-de-calidad': 'lab-flask-experiment',
+  'diabetes-caso-a-caso': 'blood-drop', 'dossiers-paso-a-paso': 'archive-books', 'escritura-cientifica': 'content-typing-machine-1', farmacovigilancia: 'megaphone',
+  'hipertension-arterial': 'gauge-dashboard', 'insuficiencia-cardiaca': 'monitor-heart-beat', oncologia: 'transfusion-bag-hang', oratoria: 'presentation-microphone-1', 'requerimientos-invima': 'office-file-stamp',
 };
 
 export const DE_TEMA = {
-  'antimicrobianos': { espectro: Shapes, pkpd: ChartSpline, resistencia: ShieldAlert, drogueria: Store, proa: Hospital, casos: Stethoscope },
-  'asma-y-epoc': { diferenciar: Split, 'solo-salbutamol': TriangleAlert, tecnica: Wind, gina: SprayCan, gold: Cigarette, seguimiento: CalendarCheck },
-  'bpm-en-planta': { marco: Landmark, contaminacion: Biohazard, lote: NotebookPen, integridad: Fingerprint, esteriles: Syringe, inspeccion: ClipboardCheck },
-  'control-de-calidad': { muestreo: Pipette, hplc: ChartLine, validacion: BadgeCheck, impurezas: Atom, oos: CircleAlert, decision: Scale },
-  'diabetes-caso-a-caso': { diagnostico: TestTubeDiagonal, metas: Target, metformina: Pill, 'corazon-rinon': HeartPulse, insulina: Syringe, seguimiento: CalendarCheck },
-  'dossiers-paso-a-paso': { ctd: Map, 'principio-activo': Hexagon, especificaciones: Ruler, estabilidad: Thermometer, bioexencion: Equal, versiones: GitBranch },
-  'escritura-cientifica': { pregunta: CircleQuestionMark, buscar: SearchCheck, disenos: Network, vancouver: Quote, ia: BrainCircuit, etica: Handshake },
-  'farmacovigilancia': { sospecha: Siren, reporte: FilePenLine, causalidad: Link2, subregistro: EyeOff, senales: RadioTower, comunicar: Megaphone },
-  'hipertension-arterial': { medicion: Gauge, 'primera-linea': Pill, metas: Target, combinaciones: Combine, resistente: TrendingUp, seguimiento: CalendarCheck },
-  'insuficiencia-cardiaca': { clasificar: ListTree, pilares: Columns4, titular: ChartNoAxesColumnIncreasing, potasio: Zap, evitar: Ban, alta: House },
-  'oncologia': { familias: Shapes, inmunoterapia: ShieldPlus, 'manejo-seguro': Biohazard, soporte: HeartHandshake, validacion: ClipboardCheck, acceso: DoorOpen },
-  'oratoria': { miedo: Dumbbell, idea: Lightbulb, estructura: ListOrdered, datos: ChartPie, paciente: MessagesSquare, comentarios: Ear },
-  'requerimientos-invima': { autoridad: Landmark, clasificacion: Tags, lectura: ScanText, expediente: FolderTree, confianza: Globe, poscomercializacion: Radar },
+  'antimicrobianos': { espectro: 'shapes', pkpd: 'analytics-graph-lines', resistencia: 'remove-shield', drogueria: 'farmers-market-kiosk-1', proa: 'hospital-building', casos: 'medical-notes' },
+  'asma-y-epoc': { diferenciar: 'strategy-split', 'solo-salbutamol': 'alarm-bell-ring', tecnica: 'weather-cloud-wind-4', gina: 'task-list-approve', gold: 'analytics-bars-3d', seguimiento: 'calendar-edit-1' },
+  'bpm-en-planta': { marco: 'building-2', contaminacion: 'locker-room-wash-hands', lote: 'notes-book', integridad: 'touch-id', esteriles: 'lab-tube', inspeccion: 'data-file-search' },
+  'control-de-calidad': { muestreo: 'lab-tube', hplc: 'analytics-mountain', validacion: 'check-badge', impurezas: 'science-molecule', oos: 'monitor-warning', decision: 'strategy-split' },
+  'diabetes-caso-a-caso': { diagnostico: 'lab-tube-experiment', metas: 'business-team-goal', metformina: 'drugs-sheet', 'corazon-rinon': 'monitor-heart-beat', insulina: 'blood-drops-positive', seguimiento: 'calendar-edit-1' },
+  'dossiers-paso-a-paso': { ctd: 'maps', 'principio-activo': 'science-molecule-strucutre', especificaciones: 'design-tool-pencil-ruler', estabilidad: 'temperature-thermometer-high', bioexencion: 'ab-testing-monitors', versiones: 'synchronize-arrows-three' },
+  'escritura-cientifica': { pregunta: 'question-help-message', buscar: 'book-search', disenos: 'hierarchy-5', vancouver: 'notes-paper-text', ia: 'computer-chip-core', etica: 'business-deal-handshake-1' },
+  'farmacovigilancia': { sospecha: 'alarm-bell-ring', reporte: 'paper-write', causalidad: 'module-puzzle', subregistro: 'view-off', senales: 'satellite', comunicar: 'megaphone' },
+  'hipertension-arterial': { medicion: 'gauge-dashboard', 'primera-linea': 'drugs-sheet', metas: 'business-team-goal', combinaciones: 'module-hands-puzzle', resistente: 'performance-increase', seguimiento: 'calendar-edit-1' },
+  'insuficiencia-cardiaca': { clasificar: 'hierarchy-5', pilares: 'module-four', titular: 'analytics-bars-3d', potasio: 'fruit-banana', evitar: 'stop-sign', alta: 'house-4' },
+  'oncologia': { familias: 'shapes', inmunoterapia: 'shield-check-1', 'manejo-seguro': 'chef-gear-gloves', soporte: 'single-neutral-actions-heart', validacion: 'task-list-approve', acceso: 'login-key' },
+  'oratoria': { miedo: 'show-theater-masks', idea: 'idea-strategy', estructura: 'list-numbers', datos: 'presentation-board-graph', paciente: 'team-chat', comentarios: 'medical-specialty-hearing-1' },
+  'requerimientos-invima': { autoridad: 'building-2', clasificacion: 'tags-1', lectura: 'scanner', expediente: 'archive-books', confianza: 'shield-globe', poscomercializacion: 'satellite' },
 };
 
 export const DE_PROMPT = { pregunta: CircleQuestionMark, busqueda: SearchCheck, lectura: BookOpenCheck, tabla: Table2, redaccion: PenLine, jurado: Gavel, citas: Quote, imagen: ImagePlus, diagrama: Workflow };
-export const DE_REGLA = [BookOpenCheck, LockKeyhole, ImageOff, Signature];
+export const DE_REGLA = ['book-search', 'lock-shield', 'allowances-no-photos', 'content-pen-write-2'];
 export const DE_PESTANA = { ruta: Route, articulos: BookOpenText, investigar: Microscope, conversacion: MessagesSquare };
 export const DE_AREA = { 'farmacia-clinica': Stethoscope, calidad: FlaskConical, regulatorio: Landmark, 'habilidades-blandas': Mic };
 export const TONO_DE_AREA = { 'farmacia-clinica': 'teal', calidad: 'lila', regulatorio: 'azul', 'habilidades-blandas': 'coral' };
-export const DE_RUBRICA = { pregunta: CircleQuestionMark, metodo: SearchCheck, evidencia: Scale, aplicacion: Pill, redaccion: Quote };
-export const DE_PLAN = [CircleQuestionMark, BookOpenText, ListFilter, Search, ListChecks, Table2, PenLine, ChartColumn, Lightbulb, Flag, Quote, Send];
-export const DE_BASES = [UsersRound, CalendarDays, FileText, Microscope, BrainCircuit, Ban, Scale, Trophy, Copyright];
+export const DE_RUBRICA = { pregunta: 'question-help-message', metodo: 'book-search', evidencia: 'strategy-split', aplicacion: 'drugs-sheet', redaccion: 'notes-paper-text' };
 
 /** El tipo de estudio se reconoce por su nombre; gana la primera regla. */
 const DISENOS = [
-  [/alcance/i, Radar],
-  [/metaan|cohorte/i, ChartCandlestick],
-  [/sistem/i, Layers],
-  [/revisiones/i, Library],
-  [/encuesta|poblacional/i, ClipboardList],
-  [/documento|cartas|inspecc|objecion|solicitud/i, FileSearch],
-  [/instrumento|metodol/i, Ruler],
-  [/compara/i, GitCompare],
-  [/gu[ií]a de/i, BookMarked],
-  [/citas/i, Quote],
-  [/cualitativo/i, MessagesSquare],
-  [/estudio|comunidades/i, UsersRound],
+  [/alcance/i, 'binocular'],
+  [/metaan|cohorte/i, 'data-file-graph'],
+  [/sistem/i, 'layers-stacked'],
+  [/revisiones/i, 'shelf-books-1'],
+  [/encuesta|poblacional/i, 'task-list-text-1'],
+  [/documento|cartas|inspecc|objecion|solicitud/i, 'data-file-search'],
+  [/instrumento|metodol/i, 'design-tool-pencil-ruler'],
+  [/compara/i, 'ab-testing-monitors'],
+  [/gu[ií]a de/i, 'book-star'],
+  [/citas/i, 'notes-paper-text'],
+  [/cualitativo/i, 'team-chat'],
+  [/estudio|comunidades/i, 'multiple-users-1'],
 ];
-export const deDiseno = (nombre) => DISENOS.find(([r]) => r.test(nombre))?.[1] || BookOpenText;
+export const deDiseno = (nombre) => DISENOS.find(([r]) => r.test(nombre))?.[1] || 'book-open-bookmark';
 
 const ENLACES = [[/^curso/i, GraduationCap], [/^clase/i, Presentation], [/^carrera/i, BriefcaseBusiness], [/^competencia/i, Medal], [/^caso/i, Stethoscope], [/^examen/i, ClipboardCheck], [/^(ficha|vadem)/i, Pill], [/^(guía|kit)/i, BookMarked]];
 export const deEnlace = (texto) => ENLACES.find(([r]) => r.test(texto))?.[1] || BookOpenText;
+
+/** El color de la portada de cada sala. */
+const COLOR_DE_SALA = {
+  antimicrobianos: '#a5dcd5', 'asma-y-epoc': '#c3d8fb', 'bpm-en-planta': '#ffd98a', 'control-de-calidad': '#d2c8fa', 'diabetes-caso-a-caso': '#fbc5ca',
+  'dossiers-paso-a-paso': '#ffd98a', 'escritura-cientifica': '#d2c8fa', farmacovigilancia: '#ffc9a3', 'hipertension-arterial': '#c3d8fb',
+  'insuficiencia-cardiaca': '#fbc5ca', oncologia: '#d2c8fa', oratoria: '#ffc9a3', 'requerimientos-invima': '#a5dcd5',
+};
+const COLOR_DE_AREA = { 'farmacia-clinica': '#a5dcd5', calidad: '#d2c8fa', regulatorio: '#c3d8fb', 'habilidades-blandas': '#ffc9a3' };
+export const colorDeSala = (s) => COLOR_DE_SALA[s.clave] || COLOR_DE_AREA[s.area] || '#d2c8fa';
+export const dibujoDeSala = (s) => DE_SALA_CLAVE[s.clave] || { 'farmacia-clinica': 'medical-notes', calidad: 'lab-flask-experiment', regulatorio: 'building-2', 'habilidades-blandas': 'presentation-microphone-1' }[s.area] || 'team-chat';

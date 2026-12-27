@@ -11,7 +11,7 @@ import { htmlDeCaso, jsonLdDeCaso, robotsDeCaso, rutaDeCaso, tituloDeCaso } from
 import { htmlDelCatalogo, PREGUNTAS_CASOS, robotsDelCatalogo } from '../src/lib/casosClinicos/catalogo.js';
 import { puedeIndexarse, tieneRevisionClinica } from '../src/lib/seo/indexabilidad.js';
 import {
-  contenidoAlianzas, contenidoProgramaAfiliados, contenidoArea, contenidoAutora, contenidoContacto, contenidoEditorial, contenidoEnfermedad, contenidoEscuela, contenidoEscuelas, contenidoLegal,
+  contenidoAlianzas, contenidoProgramaAfiliados, contenidoConcurso, contenidoArea, contenidoAutora, contenidoContacto, contenidoEditorial, contenidoEnfermedad, contenidoEscuela, contenidoEscuelas, contenidoLegal,
   contenidoGuias, contenidoInstituciones, contenidoNoticias, contenidoPaquete, contenidoPrensa, contenidoRecursosEstudiantes,
   contenidoSobreEdvanta, esc,
 } from './lib/contenido-paginas-fijas.mjs';
@@ -35,6 +35,10 @@ import {
   ALIANZAS, CONTACTO, GUIAS, PRENSA, SOBRE_EDVANTA,
 } from '../src/data/edvanta/paginasInstitucionales.js';
 import { EDVANTA_EMAIL, EDVANTA_WHATSAPP_URL } from '../src/config/links.js';
+import {
+  CONCURSO, EQUIPO_MAXIMO, FUENTES_DEL_CONCURSO, MESES, PALABRAS_MINIMAS, PLAN, RUBRICA, RUTA_CONCURSO,
+} from '../src/data/edvanta/concurso.js';
+import { basesDelConcurso } from '../src/aula/salas/bases.js';
 import { PORCENTAJE as PORCENTAJE_AFILIADOS, PROGRAMA_AFILIADOS, RUTA_PROGRAMA } from '../src/data/edvanta/programaAfiliados.js';
 import { NOTICIAS } from '../src/data/noticiasReescritas.js';
 import { fuentesNoticias } from '../src/data/careerHub.js';
@@ -251,6 +255,11 @@ add(RUTA_RECURSOS_ESTUDIANTES, RECURSOS_ESTUDIANTES.seoTitle, RECURSOS_ESTUDIANT
 });
 
 add('/alianzas', ALIANZAS.seoTitle, ALIANZAS.seoDescription, { tipo: 'WebPage', seccion: 'Edvanta', enlaces: [['Sobre Edvanta', '/sobre-edvanta'], ['Instituciones', '/instituciones'], ['Prensa y citas', '/prensa']], h1: ALIANZAS.titulo, contenido: contenidoAlianzas(ALIANZAS, { email: EDVANTA_EMAIL, whatsapp: EDVANTA_WHATSAPP_URL }) });
+
+add(RUTA_CONCURSO, CONCURSO.seoTitle, CONCURSO.seoDescription, {
+  tipo: 'WebPage', seccion: 'Edvanta', enlaces: [['Artículos', '/articulos'], ['Cursos', '/cursos'], ['Investigación y publicaciones', '/publicaciones']], h1: CONCURSO.titulo,
+  contenido: contenidoConcurso(CONCURSO, { plan: PLAN, rubrica: RUBRICA, bases: basesDelConcurso({ equipoMaximo: EQUIPO_MAXIMO, fuentes: FUENTES_DEL_CONCURSO, palabras: PALABRAS_MINIMAS, meses: MESES }) }),
+});
 
 add(RUTA_PROGRAMA, PROGRAMA_AFILIADOS.seoTitle, PROGRAMA_AFILIADOS.seoDescription, { tipo: 'WebPage', seccion: 'Edvanta', enlaces: [['Cursos', '/cursos'], ['Ebooks', '/ebooks'], ['Tratamiento de datos', '/tratamiento-de-datos']], h1: `Gana el ${PORCENTAJE_AFILIADOS} % recomendando Edvanta`, contenido: contenidoProgramaAfiliados(PROGRAMA_AFILIADOS) });
 

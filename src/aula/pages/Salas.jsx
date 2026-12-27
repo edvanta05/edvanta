@@ -6,7 +6,7 @@ import { Activity, BookOpen, LayoutGrid, MessagesSquare, Plus, Trophy, UsersRoun
 import { get, post } from '../api';
 import { AREAS, Campo, Carga, Falla, haceCuanto, Opciones, Puntos, useAccion, Vacio } from '../comunidad/piezas';
 import { useAsync } from '../hooks';
-import { DE_AREA, DE_SALA_CLAVE, Ficha, TONO_DE_AREA } from '../salas/iconos';
+import { colorDeSala, DE_AREA, Dibujo, dibujoDeSala } from '../salas/iconos';
 import { plural } from '../labels';
 import { ConfirmDialog } from '../ui/Dialog';
 
@@ -50,10 +50,9 @@ function NuevaSala({ alCerrar }) {
 
 function TarjetaDeSala({ sala, alUnirme, alSalir, ocupado }) {
   return (
-    <article className="cd tl">
-      <img src={sala.imagen} width="640" height="360" loading="lazy" alt="" />
+    <article className="cd tl tls" style={{ '--k': colorDeSala(sala) }}>
+      <div className="tls-f"><img src={sala.imagen} width="640" height="360" loading="lazy" alt="" /><Dibujo id={dibujoDeSala(sala)} /></div>
       <div>
-        <Ficha icono={DE_SALA_CLAVE[sala.clave] || DE_AREA[sala.area] || MessagesSquare} tono={TONO_DE_AREA[sala.area]} className="llena enfoto" />
         <span className="lb">{sala.areaNombre}</span><h3>{sala.nombre}</h3><p>{sala.descripcion || 'Sala abierta por la comunidad.'}</p>
         {(sala.mensajes7 > 0 || sala.ultimoMensaje) && (
           <small className="rs-act"><Activity className="i" aria-hidden="true" />{sala.mensajes7 > 0 ? `${plural(sala.mensajes7, 'mensaje')} esta semana` : `Último mensaje ${haceCuanto(sala.ultimoMensaje)}`}</small>

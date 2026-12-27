@@ -29,7 +29,7 @@ reconstruir=0
 # Un build que falló (red, Docker Hub) se reintenta en la próxima vuelta.
 [ -f "$ESTADO/reconstruir-pendiente" ] && reconstruir=1
 # grep -q con <<< y no con pipe: con pipefail, el SIGPIPE de git diff daría falso.
-if [ "$antes" != "$despues" ] && grep -qE '^(api/|Dockerfile\.api$|src/data/(courses|featuredCourses)\.js$)' \
+if [ "$antes" != "$despues" ] && grep -qE '^(api/|Dockerfile\.api$|src/data/(courses|featuredCourses|edvanta/concurso)\.js$)' \
   <<<"$(git diff --name-only "$antes" "$despues")"; then
   reconstruir=1
 fi

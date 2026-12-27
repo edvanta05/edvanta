@@ -137,6 +137,7 @@ export const FOOTER_PRINCIPAL = [
       { label: 'Escuelas', to: '/escuelas' },
       { label: 'Rutas de aprendizaje', to: '/rutas' },
       { label: 'Guías y kits', to: '/guias' },
+      { label: 'Concurso de artículos', to: '/concurso-de-articulos-cientificos' },
     ],
   },
   {
