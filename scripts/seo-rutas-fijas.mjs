@@ -11,7 +11,7 @@ import { htmlDeCaso, jsonLdDeCaso, robotsDeCaso, rutaDeCaso, tituloDeCaso } from
 import { htmlDelCatalogo, PREGUNTAS_CASOS, robotsDelCatalogo } from '../src/lib/casosClinicos/catalogo.js';
 import { puedeIndexarse, tieneRevisionClinica } from '../src/lib/seo/indexabilidad.js';
 import {
-  contenidoAlianzas, contenidoArea, contenidoAutora, contenidoContacto, contenidoEditorial, contenidoEnfermedad, contenidoEscuela, contenidoEscuelas, contenidoLegal,
+  contenidoAlianzas, contenidoProgramaAfiliados, contenidoArea, contenidoAutora, contenidoContacto, contenidoEditorial, contenidoEnfermedad, contenidoEscuela, contenidoEscuelas, contenidoLegal,
   contenidoGuias, contenidoInstituciones, contenidoNoticias, contenidoPaquete, contenidoPrensa, contenidoRecursosEstudiantes,
   contenidoSobreEdvanta, esc,
 } from './lib/contenido-paginas-fijas.mjs';
@@ -35,6 +35,7 @@ import {
   ALIANZAS, CONTACTO, GUIAS, PRENSA, SOBRE_EDVANTA,
 } from '../src/data/edvanta/paginasInstitucionales.js';
 import { EDVANTA_EMAIL, EDVANTA_WHATSAPP_URL } from '../src/config/links.js';
+import { PORCENTAJE as PORCENTAJE_AFILIADOS, PROGRAMA_AFILIADOS, RUTA_PROGRAMA } from '../src/data/edvanta/programaAfiliados.js';
 import { NOTICIAS } from '../src/data/noticiasReescritas.js';
 import { fuentesNoticias } from '../src/data/careerHub.js';
 import { CURSOS_HABILIDADES_BLANDAS } from '../src/data/edvanta/cursosHabilidadesBlandas.js';
@@ -250,6 +251,8 @@ add(RUTA_RECURSOS_ESTUDIANTES, RECURSOS_ESTUDIANTES.seoTitle, RECURSOS_ESTUDIANT
 });
 
 add('/alianzas', ALIANZAS.seoTitle, ALIANZAS.seoDescription, { tipo: 'WebPage', seccion: 'Edvanta', enlaces: [['Sobre Edvanta', '/sobre-edvanta'], ['Instituciones', '/instituciones'], ['Prensa y citas', '/prensa']], h1: ALIANZAS.titulo, contenido: contenidoAlianzas(ALIANZAS, { email: EDVANTA_EMAIL, whatsapp: EDVANTA_WHATSAPP_URL }) });
+
+add(RUTA_PROGRAMA, PROGRAMA_AFILIADOS.seoTitle, PROGRAMA_AFILIADOS.seoDescription, { tipo: 'WebPage', seccion: 'Edvanta', enlaces: [['Cursos', '/cursos'], ['Ebooks', '/ebooks'], ['Tratamiento de datos', '/tratamiento-de-datos']], h1: `Gana el ${PORCENTAJE_AFILIADOS} % recomendando Edvanta`, contenido: contenidoProgramaAfiliados(PROGRAMA_AFILIADOS) });
 
 add('/feliz-sin-tiroides', 'Feliz Sin Tiroides | Comunidad, ebooks y atención farmacéutica para pacientes tiroideos', 'La comunidad de pacientes tiroideos de habla hispana. Ebooks prácticos y atención farmacéutica personalizada con enfoque biopsicosocial.', { tipo: 'CollectionPage', seccion: 'Feliz Sin Tiroides', enlaces: [['Contigo', '/contigo'], ['Enfermedades tiroideas', '/enfermedades/hipotiroidismo'], ['Academia', '/academia']] });
 

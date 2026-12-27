@@ -318,6 +318,16 @@ Backend:
 - Frontend del perfil: `src/aula/pages/Perfil.jsx` (propio y de colega, con portada, foto sobre la portada, secciones con lápiz y «+», actividad, análisis privado, nivel del perfil y «Más perfiles para ti»), `src/aula/perfil/{datos.js,Recortar.jsx,Fotos.jsx,Editores.jsx,Secciones.jsx}`, estilos en `src/aula/aula-perfil.css` (todo bajo `.pf-pag` o `pf-*`: `.pf` ya existe en las fichas del sitio). Pruebas: `api/tests/perfil-profesional.test.js` y `src/__tests__/aula-perfil-profesional.test.js`.
 - Las fotos se recodifican en el navegador (sin EXIF ni GPS). La moderación de fotos depende de los reportes: no hay revisión automática de imágenes.
 
+## Programa de afiliados
+
+- Página pública `/programa-de-afiliados` (`/afiliados` es el aviso legal, no el programa), panel `/aula/afiliados` y administración `/aula/admin/afiliados`. Textos y condiciones en `src/data/edvanta/programaAfiliados.js`; las cifras que se aplican (20 %, 30 días de atribución, 15 de validación) en `api/lib/afiliados.js`. Una prueba exige que coincidan. Si cambian las condiciones, sube `VERSION_CONDICIONES` en los dos.
+- Enlace: `https://edvanta.co/<ruta>?ref=<codigo>`. `src/lib/afiliado.js` avisa el clic (`POST /api/afiliados/clic`) y guarda un identificador al azar en el navegador; todo pago o inscripción debe enviar `...datosDeAfiliado()`. Quien gana lo decide el servidor (último clic).
+- La comisión se calcula sobre lo cobrado, solo con el pago confirmado por el webhook (Mercado Pago o PayPal). Las devoluciones la anulan o la descuentan. Las funciones van dentro de `sinTumbar`: un fallo de afiliados nunca bloquea una venta. Un medio de pago nuevo debe llamar a `anotarIntento`, `confirmarComision` y `revertirComision`.
+- El panel: `src/aula/pages/Afiliados.jsx` (marco, resumen, enlaces, referidos, ganancias) y `src/aula/afiliados/` (`Campanas.jsx` catálogo por escuela, `Recursos.jsx` y `pieza.js` textos e imagen con QR, `datos.js` funciones puras). El catálogo sale de la API: un curso publicado y con precio aparece solo. Recursos vive en `/aula/afiliados/material`, porque `/aula/:curso/recursos` es de los cursos.
+- Los pagos a afiliados se hacen por fuera y se registran en la administración; el registro crea el gasto en Finanzas. No cuentan cursos externos ni servicios.
+- Guías (Hotmart): `marcarEnlacesDeHotmart` agrega el identificador a todo enlace de hotmart.com al hacer clic y vuelve en el webhook (`anotarVentaExterna`). Sin `HOTMART_HOTTOK` en producción el webhook responde 503 y las guías no generan comisión: el panel lo dice.
+- Privacidad: no se guarda IP ni correo de quien hace clic, y el afiliado solo ve totales. Migración `291_aula_afiliados.sql`; pruebas en `api/tests/afiliados*.test.js` y `src/__tests__/afiliado.test.js`.
+
 ## Saludos y WhatsApp en el aula
 
 - Los subtítulos de las páginas del aula saludan por el nombre y hablan en primera persona (Karla). No se describen a sí mismas («todo en un solo lugar»).

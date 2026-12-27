@@ -18,6 +18,7 @@
  */
 import { timingSafeEqual } from 'node:crypto';
 import { Router } from 'express';
+import { anotarVentaExterna, sinTumbar } from '../lib/afiliados.js';
 import { leerEventoHotmart, registrarVentaHotmart } from '../lib/ventas.js';
 
 function mismoToken(a, b) {
@@ -47,6 +48,7 @@ export function crearWebhookHotmart({ db, hottok = () => process.env.HOTMART_HOT
       const { hottok: _omitido, ...payload } = req.body || {};
       const fila = await registrarVentaHotmart(db, evento, payload);
       log.log(JSON.stringify({ level: 'info', msg: 'Venta de Hotmart', evento: evento.evento, estado: fila.estado, producto: evento.producto, src: evento.src }));
+      await sinTumbar('hotmart', () => anotarVentaExterna(db, evento, fila.estado));
       return res.json({ ok: true, guardado: true, estado: fila.estado });
     } catch (e) {
       log.error(JSON.stringify({ level: 'error', msg: 'No se guardó la venta de Hotmart', error: e.message }));
