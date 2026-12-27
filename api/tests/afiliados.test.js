@@ -98,6 +98,20 @@ describe('programa de afiliados', () => {
     expect(dos.data.afiliado.id).toBe(uno.data.afiliado.id);
   });
 
+  it('el equipo de una institución y quien la administra no tienen afiliados', async () => {
+    const { rows: [co] } = await t.db.query("INSERT INTO aula_companies (name) VALUES ('Institución de prueba') RETURNING id");
+    for (const [email, role] of [['prueba.equipo@institucion.co', 'participant'], ['prueba.jefa@institucion.co', 'empresa']]) {
+      const u = await seedUser(t.db, { email, role, companyId: co.id });
+      const c = t.client();
+      await c.login(u.email, u.password);
+      for (const r of [await c.get('/afiliados'), await c.post('/afiliados', { acepta: true }), await c.get('/afiliados/panel')]) {
+        expect(r.status).toBe(403);
+        expect(r.data.error.code).toBe('afiliados_no_disponible');
+      }
+    }
+    expect((await t.db.query('SELECT count(*)::int AS n FROM afiliados a JOIN aula_users u ON u.id = a.user_id WHERE u.company_id = $1', [co.id])).rows[0].n).toBe(0);
+  });
+
   it('un enlace solo lleva a páginas públicas de edvanta.co', () => {
     expect(destinoValido('https://www.edvanta.co/curso-de-x?ref=otro&a=1#temario')).toBe('/curso-de-x?a=1#temario');
     expect(destinoValido('edvanta.co/ebooks')).toBe('/ebooks');

@@ -118,6 +118,7 @@ Incluye en «Lo que no puede cambiar» cada puerta que el pedido toque:
    - En esos cursos no ve precios, ofertas ni botones de pago.
    - `pagoDelCertificado` responde `institucion` y `accesoAlCurso` responde `motivo: 'institucion'`.
 4. **El equipo puede comprar por su cuenta, sin mezclar.** El catálogo va rotulado «por tu cuenta» y el certificado se paga aparte.
+   - Las instituciones no tienen afiliados: ni el equipo ni quien lo administra (`esDeInstitucion` en `src/aula/institucion.js`, 403 en `api/routes/aula/afiliados.js`).
 5. **Cada correo tiene destinatario definido.**
    - El embudo de venta es solo para el profesional (`embudo-programado.js`: sin `assignment_id` y `kind = 'edvanta'`).
    - Todo correo comercial lleva baja de un clic.

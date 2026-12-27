@@ -21,6 +21,7 @@ import Grupos, { GrupoDetalle } from './pages/admin/Grupos';
 import Importar from './pages/admin/Importar';
 import Participantes, { ParticipanteDetalle } from './pages/admin/Participantes';
 import { AulaSessionProvider, homeFor, RequireAula, useAulaSession } from './session';
+import { esDeInstitucion } from './institucion';
 import { Button } from './ui/Button';
 import { EmptyState, PageLoader } from './ui/States';
 import { ToastProvider } from './ui/Toast';
@@ -189,6 +190,12 @@ function Home() {
   return <MarcoAula><MiAula /></MarcoAula>;
 }
 
+/** Lo del profesional por su cuenta: a una cuenta de institución la lleva a su inicio. */
+function SoloProfesional({ children }) {
+  const { user } = useAulaSession();
+  return esDeInstitucion(user) ? <Navigate to={homeFor(user)} replace /> : children;
+}
+
 function NotFoundInAula() {
   const { user } = useAulaSession();
   return (
@@ -305,7 +312,7 @@ export default function AulaApp() {
             <Route path="empresa" element={<RequireAula role="empresa"><Empresa /></RequireAula>} />
             <Route path="perfil" element={<Perfil />} />
             <Route path="perfil/:id" element={<PerfilDeColega />} />
-            <Route path="afiliados/*" element={<Afiliados />} />
+            <Route path="afiliados/*" element={<SoloProfesional><Afiliados /></SoloProfesional>} />
             <Route path="muro/estadisticas" element={<Estadisticas />} />
             <Route path="muro" element={<Muro />} />
             <Route path="salas" element={<Salas />} />

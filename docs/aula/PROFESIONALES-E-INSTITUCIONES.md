@@ -33,7 +33,7 @@ van separados.
 | Inicio (`/aula`) | Saludo de bienvenida, «Mi ruta activa», sus cursos, «Más cursos para ti» | «Aquí está la capacitación que {institución} preparó para ti», el bloque «Tu capacitación en {institución}» (avance, fecha límite, certificado incluido, material de campo), luego «Mis cursos por mi cuenta» y «Cursos de Edvanta por tu cuenta» con la nota de que el certificado se paga aparte |
 | Metas de la semana | Incluye «Elegir mi carrera objetivo» | Sin la carrera objetivo: lo guía el plan de su institución |
 | Tarjeta de un curso | Avance y fecha | Además, la etiqueta «Certificado incluido» |
-| Menú | Mi aula, Muro, Salas, Mi perfil | Lo mismo y además «Materiales» |
+| Menú | Mi aula, Muro, Salas, Mi perfil y el programa de afiliados | Mi aula, Muro, Salas, «Materiales» y Mi perfil. **Sin afiliados** |
 | Dentro del curso | Si no pagó: la muestra, «Activar mi certificado» con su precio | El curso completo, sin precios ni botones de pago |
 | Certificado | Precio, oferta, pago, emisión y «Tu siguiente paso» | «Certificado incluido: no tienes que pagar nada». En un curso de empresa no aparece el enlace para calificarlo en una página pública que no existe |
 | Correos | Embudo de venta: inscripción, bienvenida con las dos opciones, por vencer, pago pendiente, completado | Ningún correo de venta por su capacitación |
@@ -50,20 +50,24 @@ van separados.
    - `embudo-programado.js` toma solo matrículas sin `assignment_id` en cursos `kind = 'edvanta'`.
    - El correo de inscripción sale solo al inscribirse por su cuenta en el catálogo.
    - Un correo nuevo debe decir a cuál de las dos aulas va.
-4. **La institución solo ve lo que asignó.** Lo que alguien estudia por su cuenta no aparece en sus paneles (`DE_LA_EMPRESA` en `api/lib/aula/empresarial.js`).
-5. **A quien no puede entrar se le explica por qué, según quién es.**
+4. **Las instituciones no tienen afiliados** (decisión de Karla, 27-dic-2026).
+   - Ni el equipo ni quien lo administra ven el programa en el menú, y `/aula/afiliados` los devuelve a su inicio.
+   - El API responde 403 `afiliados_no_disponible` (`api/routes/aula/afiliados.js`).
+   - Es del profesional que estudia por su cuenta.
+5. **La institución solo ve lo que asignó.** Lo que alguien estudia por su cuenta no aparece en sus paneles (`DE_LA_EMPRESA` en `api/lib/aula/empresarial.js`).
+6. **A quien no puede entrar se le explica por qué, según quién es.**
    - Si es de afuera, ve los paquetes y WhatsApp.
    - Si es del equipo pero no entra (sesión con otro correo, correo sin confirmar, otra empresa, sin asignación), ve el motivo, «Entrar con otra cuenta» y ayuda por WhatsApp. Nunca los paquetes.
-6. **Un curso de empresa es privado.** No tiene página pública, precio, valoraciones, SEO ni enlaces desde el catálogo.
-7. **El profesional siempre tiene su camino al certificado.**
+7. **Un curso de empresa es privado.** No tiene página pública, precio, valoraciones, SEO ni enlaces desde el catálogo.
+8. **El profesional siempre tiene su camino al certificado.**
    - Es este: inicio, curso, «Activar mi certificado», carrito, pago confirmado por el webhook y certificado.
    - Cualquier cambio del aula se prueba también con él.
    - Los precios los pone el servidor (`docs/PRECIOS.md`).
-8. **Los paquetes institucionales van bajo propuesta.** No se publican precios, clientes, testimonios ni resultados que no existan.
-9. **Los datos personales no van al repositorio, que es público.**
+9. **Los paquetes institucionales van bajo propuesta.** No se publican precios, clientes, testimonios ni resultados que no existan.
+10. **Los datos personales no van al repositorio, que es público.**
    - Los correos reales de un equipo no van en código, pruebas ni documentos.
    - El equipo entra por el dominio de su correo (`aula_companies.email_domains`, con el correo confirmado) o se carga en producción desde Participantes, Importar.
-10. **El material de campo de medicamentos respeta sus canales.**
+11. **El material de campo de medicamentos respeta sus canales.**
     - Mensajería y redes nacen apagadas (Decreto 334 de 2022, art. 11).
     - Ver `docs/aula/MATERIAL-DE-CAMPO.md`.
 
@@ -101,5 +105,4 @@ En React:
 
 ## Decisiones pendientes de Karla
 
-- **Afiliados para el equipo de una institución.** Hoy el equipo ve «Afiliados» en el menú lateral. ¿Se deja o se oculta?
 - **Correos de servicio para el equipo.** Hoy no reciben ninguno por su capacitación: ni «tu institución te asignó un curso» ni un recordatorio de la fecha límite. Cualquier correo nuevo necesita su aprobación antes de salir.
