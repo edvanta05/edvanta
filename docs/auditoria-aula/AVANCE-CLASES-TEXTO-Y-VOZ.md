@@ -271,19 +271,28 @@ Puntos para la lectura clínica:
 
 ## Sistema Nervioso Central, unidad 2 (27-dic-2026, sin publicar)
 
-Dolor: analgésicos opioides y no opioides. 3 de 8 clases. Faltan antagonistas opioides; tolerancia, dependencia, hiperalgesia y rotación; el Fondo Nacional de Estupefacientes; AINE y paracetamol; y el caso integrador de dolor oncológico. La migración (283) se genera cuando se apruebe publicar.
+Dolor: analgésicos opioides y no opioides. **Unidad completa: 8 de 8 clases.** La migración (283) se genera cuando se apruebe publicar.
 
 | Curso | Clase | Control automático | Lectura clínica de Karla | Audio |
 |---|---|---|---|---|
 | Sistema Nervioso Central, unidad 2 | Introducción a la unidad: fisiopatología del dolor y analgesia | Pasa | Pendiente | Pendiente |
 | Sistema Nervioso Central, unidad 2 | Receptores opioides, agonistas y agonistas parciales | Pasa | Pendiente | Pendiente |
 | Sistema Nervioso Central, unidad 2 | Farmacocinética de los opioides y particularidades por molécula | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 2 | Antagonistas opioides: naloxona, naltrexona y antagonistas periféricos | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 2 | Tolerancia, dependencia, hiperalgesia y rotación de opioides | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 2 | Fondo Nacional de Estupefacientes y medicamentos de control especial en Colombia | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 2 | AINE y paracetamol en el manejo del dolor: visión desde el SNC | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 2 | Caso clínico: dolor oncológico, rotación de opioides y dispensación de control especial | Pasa | Pendiente | Pendiente |
 
 Puntos para la lectura clínica:
 
 - **Dolor.** La escalera de la OMS y su versión actualizada se citan a través de una revisión de 2023 sobre dolor oncológico, no del documento original de la OMS. La división en dolor nociceptivo, neuropático y nociplástico sigue esa misma revisión.
 - **Receptores.** Lo estructural viene de una revisión de 2023 con estructuras obtenidas por microscopía electrónica. La señalización sesgada se presenta como hipótesis discutida, no como hecho establecido. El comportamiento de la buprenorfina frente a un agonista completo se describe de forma cualitativa, sin cifras.
 - **Farmacocinética.** Todo lo cuantitativo sale de fichas europeas: no partir la oxicodona de liberación prolongada, el cambio del parche cada 72 horas y el equilibrio hasta en seis días, el metabolito activo del tramadol y la reducción de dosis de morfina en mayores de 65 años. **La clase no da equivalencias entre opioides**: eso queda para la clase de rotación.
+- **Antagonistas.** La duración de la naloxona (45 minutos a 4 horas), la necesidad de vigilancia continua y la perfusión salen de la ficha española; la indicación del antagonista periférico, de la ficha de Relistor. La ficha de la naltrexona oral no está en CIMA (solo prospecto), así que la clase la describe sin cifras. Las cifras de supervivencia de programas comunitarios vienen de países con epidemia de opioides sintéticos y de estudios observacionales, no de ensayos.
+- **Tolerancia y rotación.** El modelo de tolerancia y los once criterios diagnósticos salen de una revisión de 2024 que reconoce que la discusión sigue abierta. La hiperalgesia se presenta como fenómeno real pero con mecanismos no cerrados. La rotación se apoya en un ensayo piloto de 38 personas cuyos autores dicen que no tenía potencia para demostrar superioridad. **Ninguna clase da equivalencias entre opioides.**
+- **Control especial.** Todo el marco normativo se leyó directamente de la Resolución 1478 de 2006 (texto compilado del Régimen Legal de Bogotá): recetario oficial, destino de las copias, 30 días de cantidad máxima, 15 días de plazo para dispensar, extravío del recetario, infracciones. El reporte mensual (anexo 13, primeros diez días del mes) viene del ABECÉ del Fondo Nacional de Estupefacientes, que está escrito para medicina veterinaria: conviene confirmar que el mismo plazo aplica igual al servicio farmacéutico humano. La afirmación de que Colombia tiene consumo bajo de opioides para dolor está sin cifra citada.
+- **AINE y paracetamol.** El mecanismo central del paracetamol, el AM404 y la hepatotoxicidad como causa principal de fallo hepático agudo vienen de una revisión de 2026. Los topes con alcohol (no más de 2 g al día en alcoholismo crónico) y la regla de «dosis eficaz más baja el menor tiempo posible» salen de fichas españolas.
 - Falta contrastar con los insertos del INVIMA y con las presentaciones disponibles en Colombia, que no son las mismas que en España.
 
 ## Artículos y fichas de medicamentos (26-dic-2026, sin publicar)

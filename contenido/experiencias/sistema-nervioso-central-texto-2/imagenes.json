@@ -1,4 +1,28 @@
 {
+  "/img/clases/cambio-del-dolor-tras-rotar-opioide.webp": {
+    "alto": 473,
+    "ancho": 751,
+    "archivo": "520_2024_8706_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Sulistio M, Gorelik A, Tee HJ, et al. Support Care Cancer. 2024;32(8):495, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00520-024-08706-w"
+    },
+    "pmcid": "PMC11233296",
+    "recorte": null
+  },
+  "/img/clases/concentracion-de-la-prescripcion-entre-medicos.webp": {
+    "alto": 528,
+    "ancho": 709,
+    "archivo": "DAR-42-1472-g001.jpg",
+    "credito": {
+      "fuente": "Schaffer AL, Gisev N, Blyth FM, et al. Drug Alcohol Rev. 2023;42(6):1472–81, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1111/dar.13675"
+    },
+    "pmcid": "PMC10946566",
+    "recorte": null
+  },
   "/img/clases/cristal-de-parche-de-rotigotina.webp": {
     "alto": 275,
     "ancho": 728,
@@ -9,6 +33,30 @@
       "url": "https://doi.org/10.3390/pharmaceutics16050630"
     },
     "pmcid": "PMC11125195",
+    "recorte": null
+  },
+  "/img/clases/criterios-de-trastorno-por-uso-de-opioides.webp": {
+    "alto": 731,
+    "ancho": 1400,
+    "archivo": "nihms-1968499-f0004.jpg",
+    "credito": {
+      "fuente": "Gooding SW, Whistler JL. Annu Rev Physiol. Author manuscript; Available in PMC 2024 Apr 3., figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1146/annurev-physiol-042022-015914"
+    },
+    "pmcid": "PMC10987332",
+    "recorte": null
+  },
+  "/img/clases/diferencias-entre-cox-1-y-cox-2.webp": {
+    "alto": 407,
+    "ancho": 775,
+    "archivo": "d4ra04686b-f5.jpg",
+    "credito": {
+      "fuente": "Khalil NA, Ahmed EM, Tharwat T, et al. RSC Adv. 2024;14(42):30647–61, figura 5",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.1039/d4ra04686b"
+    },
+    "pmcid": "PMC11423417",
     "recorte": null
   },
   "/img/clases/escalera-analgesica-adaptada.webp": {
@@ -47,6 +95,30 @@
     "pmcid": "PMC10788235",
     "recorte": "315,0,750,268"
   },
+  "/img/clases/kits-de-naloxona-entregados-por-ano.webp": {
+    "alto": 442,
+    "ancho": 661,
+    "archivo": "wjem-26-1605-g001.jpg",
+    "credito": {
+      "fuente": "London KS, Patel S, Lockstein D, et al. West J Emerg Med. 2025;26(6):1605–10, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.5811/westjem.47387"
+    },
+    "pmcid": "PMC12698159",
+    "recorte": null
+  },
+  "/img/clases/mecanismo-del-paracetamol-evolucion.webp": {
+    "alto": 681,
+    "ancho": 1400,
+    "archivo": "11916_2026_1553_Fig2_HTML.webp",
+    "credito": {
+      "fuente": "Nicolas J, Leoni MLG, Van Tran Y, et al. Curr Pain Headache Rep. 2026;30(1):123, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s11916-026-01553-w"
+    },
+    "pmcid": "PMC13570823",
+    "recorte": null
+  },
   "/img/clases/morfina-y-fentanilo-en-el-receptor-mu.webp": {
     "alto": 761,
     "ancho": 765,
@@ -59,6 +131,18 @@
     "pmcid": "PMC10514560",
     "recorte": null
   },
+  "/img/clases/necrosis-del-higado-por-farmaco.webp": {
+    "alto": 375,
+    "ancho": 472,
+    "archivo": "13256_2015_730_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Parra RS, Feitosa MR, Machado VF, et al. J Med Case Rep. 2015;9:249, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s13256-015-0730-5"
+    },
+    "pmcid": "PMC4627392",
+    "recorte": null
+  },
   "/img/clases/partes-de-un-parche-transdermico.webp": {
     "alto": 360,
     "ancho": 752,
@@ -69,6 +153,54 @@
       "url": "https://doi.org/10.3390/toxics11100872"
     },
     "pmcid": "PMC10610823",
+    "recorte": null
+  },
+  "/img/clases/placas-sin-el-principio-activo-declarado.webp": {
+    "alto": 240,
+    "ancho": 750,
+    "archivo": "JPPP_A_2432471_F0001_OC.jpg",
+    "credito": {
+      "fuente": "Lächele M, Gabel J, Sunny-Abarikwu N, et al. J Pharm Policy Pract. 2024;17(1):2432471, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1080/20523211.2024.2432471"
+    },
+    "pmcid": "PMC11632929",
+    "recorte": "0,272,750,512"
+  },
+  "/img/clases/seguimiento-del-dolor-en-un-estudio.webp": {
+    "alto": 748,
+    "ancho": 649,
+    "archivo": "520_2024_8706_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Sulistio M, Gorelik A, Tee HJ, et al. Support Care Cancer. 2024;32(8):495, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1007/s00520-024-08706-w"
+    },
+    "pmcid": "PMC11233296",
+    "recorte": null
+  },
+  "/img/clases/supervivencia-tras-naloxona-en-la-comunidad.webp": {
+    "alto": 1693,
+    "ancho": 702,
+    "archivo": "12889_2025_22210_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Fischer LS, Asher A, Stein R, et al. BMC Public Health. 2025;25:1135, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12889-025-22210-8"
+    },
+    "pmcid": "PMC11934755",
+    "recorte": null
+  },
+  "/img/clases/tolerancia-a-opioides-esquema.webp": {
+    "alto": 793,
+    "ancho": 1400,
+    "archivo": "nihms-1968499-f0005.jpg",
+    "credito": {
+      "fuente": "Gooding SW, Whistler JL. Annu Rev Physiol. Author manuscript; Available in PMC 2024 Apr 3., figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1146/annurev-physiol-042022-015914"
+    },
+    "pmcid": "PMC10987332",
     "recorte": null
   }
 }
