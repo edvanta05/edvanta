@@ -1157,7 +1157,7 @@ export const EBOOKS_A_LA_VENTA = {
   },
   "flashcards-de-farmacologia-para-profesionales": {
     "name": "Ebook: Flashcards de farmacología para profesionales",
-    "price": 100000,
+    "price": 50000,
     "currency_id": "COP",
     "coleccion": "flashcards-de-farmacologia",
     "description": "Diez medicamentos de uso diario en 30 tarjetas de doble cara: losartán, levotiroxina, salbutamol, semaglutida, metformina, amlodipino, atorvastatina, omeprazol, acetaminofén y amoxicilina. Cada uno con su mecanismo ilustrado, la molécula y…"

@@ -166,7 +166,7 @@ async function planear() {
     });
   });
   // Imágenes de las clases, para reutilizarlas (con su crédito) en el vademécum.
-  for (const c of cursos) for (const u of c.unidades) for (const cl of u.clases) for (const m of (cl.datos.ilustraciones || [])) {
+  for (const c of cursos) for (const u of c.unidades) for (const cl of u.clases) for (const m of (cl.datos?.ilustraciones || [])) {
     if (m.tipo === 'revista' && m.credito) IMAGENES_DE_CLASE[path.basename(m.src, '.webp')] ??= m;
   }
   return { specs, avisos };
