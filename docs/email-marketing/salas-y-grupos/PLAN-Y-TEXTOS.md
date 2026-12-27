@@ -14,7 +14,7 @@ Plan, reglas y textos del sistema de correos para quienes se unen a una sala de 
 
 Dos crecimientos a la vez:
 
-1. **Social.** Que la comunidad de Edvanta salga del aula a trabajar con quienes más lo necesitan: salidas de campo de atención farmacéutica, revisión de medicamentos, apoyo a instituciones de difícil acceso, educación en salud y encuentros.
+1. **Social.** Que la comunidad de Edvanta salga del aula a trabajar con quienes más lo necesitan: salidas de campo de atención farmacéutica, revisión de medicamentos, apoyo a instituciones de difícil acceso, educación en salud, reducción de riesgos y daños, y encuentros.
 2. **Empresarial.** Que quien entra a una sala se quede, participe y avance: más personas activas, más proyectos publicados, más certificados, más aliados institucionales.
 
 El correo no reemplaza a la sala: la hace volver. Por eso cada correo tiene **un solo botón principal** y lleva a un lugar concreto (la sala, un canal, el proyecto, la página de interés).
@@ -120,7 +120,7 @@ Vista previa con diseño: `index.html` de esta carpeta. Los textos viven en el c
 
 ### Bloque «Edvanta en territorio»
 
-Va al final de los correos 1, 2, 3, 5, 6 y 7. Presenta las cinco líneas **sin fechas, cupos ni lugares** y un botón «Quiero participar». La página muestra las líneas con casillas y el texto de la autorización; solo el botón registra (los filtros de seguridad del correo abren los enlaces solos).
+Va al final de los correos 1, 2, 3, 5, 6 y 7. Presenta las seis líneas **sin fechas, cupos ni lugares** y un botón «Quiero participar». La página muestra las líneas con casillas y el texto de la autorización; solo el botón registra (los filtros de seguridad del correo abren los enlaces solos).
 
 Texto de la autorización (versión `iniciativas-edvanta-2026-12-v1`, en `AUTORIZACION_INICIATIVAS`): si cambia, cambia la versión.
 
@@ -132,7 +132,10 @@ Texto de la autorización (versión `iniciativas-edvanta-2026-12-v1`, en `AUTORI
 | Jornadas de revisión de medicamentos | Revisión de medicamentos de personas mayores y polimedicadas en hogares, fundaciones y asociaciones | QF con tarjeta profesional; estudiantes supervisados | No se cambian tratamientos; se orienta al médico; consentimiento firmado |
 | Apoyo a instituciones de difícil acceso | Capacitación, almacenamiento, cadena de frío, farmacovigilancia y procedimientos en servicios rurales | Calidad, servicio farmacéutico, farmacovigilancia, regulatorio (mucho en línea) | Lo que la institución pide y autoriza; sin datos de sus pacientes |
 | Educación en salud en la comunidad | Charlas en colegios, juntas y empresas: antibióticos, automedicación, vencidos, botiquín | Toda la comunidad | Materiales revisados por un QF |
+| Reducción de riesgos y daños | Formación y jornadas para que farmacias atiendan sin estigma a personas que usan sustancias psicoactivas: riesgos, interacciones, señales de alarma y rutas de atención | QF, regentes, auxiliares y estudiantes, con organizaciones aliadas | Sin juicios ni datos; no se entregan ni se analizan sustancias ni se reparten medicamentos |
 | Encuentros de la comunidad | Encuentros presenciales y virtuales para conocerse y armar equipos | Toda la comunidad | Sin costo para quien participa |
+
+Cada línea es un proyecto del portafolio EET, con su acta, plan de gestión, jornada piloto, estrategia de marketing y referencias en norma Vancouver: `docs/proyectos/edvanta-en-territorio/` (se generan desde `api/lib/aula/territorio/`). En el aula: Comunidad › En territorio › Proyectos.
 
 ## Una iniciativa, de la idea al informe
 

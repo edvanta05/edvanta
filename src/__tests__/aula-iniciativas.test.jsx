@@ -30,3 +30,25 @@ describe('iniciativas: formulario', () => {
     expect(virtual).not.toContain('Municipio');
   });
 });
+
+describe('iniciativas: proyectos del portafolio', () => {
+  it('muestra los seis proyectos, con su fase calculada y el botón de la jornada piloto', async () => {
+    const { default: ProyectosTerritorio } = await import('../aula/pages/admin/ProyectosTerritorio');
+    const sin = renderToStaticMarkup(<ProyectosTerritorio iniciativas={[]} ocupado={false} alCrearPiloto={() => {}} />);
+    for (const t of ['EET-01', 'EET-06', 'Farmacia sin estigma', 'Bolsa de medicamentos', 'Gobierno del portafolio']) expect(sin).toContain(t);
+    expect(sin.match(/Crear la jornada piloto/g)).toHaveLength(6);
+    expect(sin.match(/acta por aprobar/g).length).toBeGreaterThanOrEqual(6);
+    const con = renderToStaticMarkup(<ProyectosTerritorio iniciativas={[{ id: 1, linea: 'reduccion-de-danos', estado: 'preparacion' }]} ocupado={false} alCrearPiloto={() => {}} />);
+    expect(con.match(/Crear la jornada piloto/g)).toHaveLength(5);
+    expect(con).toContain('Planeación');
+  });
+
+  it('el documento de un proyecto trae sus citas enlazadas y la lista de referencias', async () => {
+    const { Documento } = await import('../aula/pages/admin/ProyectosTerritorio');
+    const { documento, PROYECTOS } = await import('../../api/lib/aula/territorio/index.js');
+    const html = renderToStaticMarkup(<Documento doc={documento(PROYECTOS.find((p) => p.codigo === 'EET-06'))} />);
+    for (const t of ['1. Acta del proyecto', '2. Plan de gestión', '4. Estrategia de marketing', 'Referencias', 'Resolución 2100 de 2025']) expect(html).toContain(t);
+    expect(html).toContain('href="#eet-06-ref-1"');
+    expect(html).toContain('id="eet-06-ref-1"');
+  });
+});

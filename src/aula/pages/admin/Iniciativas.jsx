@@ -7,6 +7,9 @@
  * virtual): el servidor lo exige. Al convocar, el envío automático
  * «Convocatorias de Edvanta en territorio» avisa a la lista de su línea,
  * si está encendido en Correos.
+ *
+ * Arriba van los seis proyectos del portafolio (ProyectosTerritorio): cada
+ * línea es un proyecto con su acta, su plan y su estrategia de marketing.
  */
 import { useState } from 'react';
 import { CalendarCheck, Clock, HeartHandshake, Users } from 'lucide-react';
@@ -17,6 +20,8 @@ import { ConfirmDialog } from '../../ui/Dialog';
 import { Card, StatCard } from '../../ui/Page';
 import { useToast } from '../../ui/Toast';
 import { entero } from '../../formato';
+import { jornadaPiloto } from '../../../../api/lib/aula/territorio/index.js';
+import ProyectosTerritorio from './ProyectosTerritorio';
 
 const TARJETA = 'rounded-[var(--aula-radius)] border border-[var(--aula-border)] bg-white p-4 sm:p-5';
 const CAJA = 'min-h-[44px] rounded-lg border border-[var(--aula-border)] bg-white px-3 text-sm';
@@ -123,7 +128,8 @@ export default function Iniciativas() {
   const estado = useAsync(({ signal }) => get(BASE, { signal }), []);
   const toast = useToast();
   const [ocupado, setOcupado] = useState(false);
-  const [nueva, setNueva] = useState(false);
+  // null, o los valores con que se abre el formulario (vacío o la jornada piloto de un proyecto).
+  const [nueva, setNueva] = useState(null);
   const hacer = async (fn, aviso) => {
     setOcupado(true);
     try { estado.setData(await fn()); toast.success(aviso); return true; } catch (e) { toast.error(e.message); return false; } finally { setOcupado(false); }
@@ -140,6 +146,14 @@ export default function Iniciativas() {
         <StatCard label="Personas beneficiadas" value={entero(impacto.beneficiados)} icon={HeartHandshake} />
         <StatCard label="Horas de voluntariado" value={entero(impacto.horasVoluntarias)} icon={Clock} hint="Horas de cada jornada por sus participantes" />
       </div>
+      <ProyectosTerritorio
+        iniciativas={iniciativas}
+        ocupado={ocupado}
+        alCrearPiloto={(p) => {
+          setNueva({ ...VACIA, ...jornadaPiloto(p), clave: p.codigo });
+          if (typeof document !== 'undefined') setTimeout(() => document.getElementById('nueva-iniciativa')?.scrollIntoView({ behavior: 'smooth' }), 0);
+        }}
+      />
       <Card title="Quién quiere participar" description="Personas que pidieron las convocatorias de cada línea desde un correo de su sala o su grupo. Sin nombres: el correo los avisa.">
         <table className="w-full text-sm">
           <thead className="text-left text-xs uppercase tracking-wide text-[var(--aula-muted)]"><tr><th className="px-3 py-2">Línea</th><th className="px-3 py-2 text-right">En la lista</th><th className="px-3 py-2 text-right">Nuevas en 30 días</th></tr></thead>
@@ -149,9 +163,14 @@ export default function Iniciativas() {
       <section className="grid gap-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <h2 className="text-lg font-bold">Iniciativas</h2>
-          {!nueva && <Button onClick={() => setNueva(true)}>Nueva iniciativa</Button>}
+          {!nueva && <Button onClick={() => setNueva({ ...VACIA, clave: 'nueva' })}>Nueva iniciativa</Button>}
         </div>
-        {nueva && <div className={TARJETA}><Formulario inicial={VACIA} lineas={lineas} ocupado={ocupado} alGuardar={(datos) => hacer(() => post(BASE, datos), 'Iniciativa guardada en preparación.').then((ok) => ok && setNueva(false))} alCancelar={() => setNueva(false)} /></div>}
+        {nueva && (
+          <div id="nueva-iniciativa" className={TARJETA}>
+            {nueva.clave !== 'nueva' && <p className="mb-3 text-sm text-[var(--aula-muted)]">Jornada piloto del proyecto {nueva.clave}. Completa fecha, lugar, aliado y responsable cuando los tengas: se guarda en preparación y nadie recibe nada hasta que la convoques.</p>}
+            <Formulario key={nueva.clave} inicial={nueva} lineas={lineas} ocupado={ocupado} alGuardar={({ clave, ...datos }) => hacer(() => post(BASE, datos), 'Iniciativa guardada en preparación.').then((ok) => ok && setNueva(null))} alCancelar={() => setNueva(null)} />
+          </div>
+        )}
         {iniciativas.length
           ? <ul className="grid gap-3">{iniciativas.map((i) => <Iniciativa key={i.id} i={i} lineas={lineas} interesados={porLinea[i.linea] || 0} ocupado={ocupado} hacer={hacer} />)}</ul>
           : <p className={TARJETA}>Todavía no hay iniciativas. Cuando tengas una institución aliada y un responsable, créala aquí: queda en preparación hasta que la convoques.</p>}

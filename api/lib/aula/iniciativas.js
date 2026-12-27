@@ -4,7 +4,9 @@
  *
  *  La comunidad también sale del aula: salidas de campo de atención
  *  farmacéutica, jornadas de revisión de medicamentos, apoyo a
- *  instituciones de difícil acceso, educación en salud y encuentros.
+ *  instituciones de difícil acceso, educación en salud, reducción de
+ *  riesgos y daños, y encuentros. Cada línea es un proyecto con su acta,
+ *  su plan y su estrategia de marketing (territorio/, portafolio EET).
  *
  *  DOS PIEZAS
  *   1. La lista de interés. Quien recibe un correo de su sala o de su
@@ -18,7 +20,8 @@
  *   2. Las iniciativas reales, que abre administración. Nacen «en
  *      preparación» y nadie recibe su convocatoria hasta tener fecha,
  *      cupos, responsable (un químico farmacéutico) y municipio, o ser
- *      virtuales. La base de datos lo exige (CHECK de la migración 302).
+ *      virtuales. La base de datos lo exige (CHECK de la migración 302;
+ *      la 303 agrega la línea de reducción de daños).
  *
  *  REGLAS QUE NO SE NEGOCIAN
  *   · Ninguna fecha, cupo, aliado ni lugar se inventa: los correos
@@ -72,6 +75,13 @@ export const LINEAS = Object.freeze({
     resumen: 'Charlas y talleres en colegios, juntas de acción comunal y empresas: uso prudente de antibióticos, automedicación, disposición de medicamentos vencidos y botiquín del hogar.',
     quien: 'Toda la comunidad: profesionales, técnicos y estudiantes.',
     cuidado: 'Los materiales los revisa un químico farmacéutico antes de cada jornada.',
+  },
+  'reduccion-de-danos': {
+    nombre: 'Reducción de riesgos y daños',
+    corto: 'Reducción de daños',
+    resumen: 'Formación y jornadas para que farmacias y servicios farmacéuticos atiendan sin estigma a personas que usan sustancias psicoactivas: riesgos, interacciones con medicamentos, señales de alarma y rutas de atención.',
+    quien: 'Químicos farmacéuticos, regentes, auxiliares de farmacia y estudiantes, con organizaciones sociales y de salud aliadas.',
+    cuidado: 'Sin juicios y sin datos de nadie. No se entregan ni se analizan sustancias ni se reparten medicamentos: se forma, se orienta y se remite a los servicios de salud.',
   },
   encuentros: {
     nombre: 'Encuentros de la comunidad',
