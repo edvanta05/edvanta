@@ -15,6 +15,7 @@ import { cartaCorreo, esc, filas, nota, titular } from '../lib/aula/correo-disen
 import { getDownload } from '../lib/descargas.js';
 import { ebookALaVenta, enlaceDeDescarga, esEbook, secretoDeDescargas } from '../lib/ebooks.js';
 import { firmaDelAviso } from '../lib/mp-preferencia.js';
+import { confirmarComision, revertirComision, sinTumbar } from '../lib/afiliados.js';
 
 export async function mpWebhookRoute(req, res) {
   try {
@@ -61,6 +62,10 @@ export async function mpWebhookRoute(req, res) {
     }
 
     const payment = await payRes.json();
+    // Devolución o contracargo: la comisión del afiliado se anula o se descuenta.
+    if (['refunded', 'charged_back'].includes(payment?.status) && payment.external_reference) {
+      await sinTumbar('No se revirtió la comisión', () => revertirComision(fromPgPool(pool), { referencia: payment.external_reference, pagoExterno: pid }));
+    }
     if (payment?.status !== 'approved') return res.status(200).send('ok');
 
     // La entrega va al correo escrito en /carrito/pago; el de la cuenta de
@@ -208,6 +213,14 @@ export async function mpWebhookRoute(req, res) {
       await avisarCertificadosPagados(fromPgPool(pool), aprobados);
     } catch (e) {
       console.error('[webhook] Error aprobando certificados:', e.message);
+    }
+
+    // Comisión del afiliado, sobre lo que de verdad se cobró (lib/afiliados.js).
+    if (externalReference) {
+      await sinTumbar('No se confirmó la comisión', () => confirmarComision(fromPgPool(pool), {
+        referencia: externalReference, pagoExterno: pid, cobrado: payment.transaction_amount || null,
+        devuelto: payment.transaction_amount_refunded || 0, moneda: payment.currency_id || null, correo: email,
+      }));
     }
 
     // Mercado Pago avisa varias veces el mismo pago: el correo sale una vez.

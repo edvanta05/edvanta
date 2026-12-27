@@ -40,6 +40,10 @@ Reporte cualquier sospecha de reacción adversa al Programa Nacional de Farmacov
 4. Revise el contador de dosis y la adherencia al mantenimiento (en MART).
 5. Verifique que tenga un plan de acción escrito.
 
+![Seis imágenes de medicina nuclear del tórax, marcadas de la A a la F. En casi todas se dibujan los dos pulmones, y en un recuadro se ve una mancha intensa en la boca y la garganta.](/img/clases/inhaladores-deposito-boca-y-pulmon.webp)
+
+*Depósito de un inhalador con budesonida, formoterol y un tercer fármaco en seis personas con EPOC. Entre un tercio y más de la mitad de la dosis se quedó en la boca y la garganta: por eso se indica enjuagarse. Imagen: [Jain GK, Mishra A, Chandra N, et al. Cureus. 2026;18(9):e116954, figura 3](https://doi.org/10.7759/cureus.116954). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se redujo y se convirtió a formato web.*
+
 ## Barreras de implementación en Colombia
 Investigadores colombianos señalan como barreras el bajo conocimiento de las recomendaciones, la financiación y la falta de educación del paciente, y proponen garantizar ICS e ICS-formoterol en las listas de medicamentos esenciales. El QF puede contribuir identificando a los pacientes que solo retiran SABA, verificando la cobertura de las combinaciones con ICS en el Plan de Beneficios vigente y educando al equipo de salud.
 

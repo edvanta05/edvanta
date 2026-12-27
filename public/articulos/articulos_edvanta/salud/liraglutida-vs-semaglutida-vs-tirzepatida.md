@@ -9,6 +9,10 @@ Liraglutida, semaglutida y tirzepatida son de los medicamentos más buscados en 
 - Tirzepatida: agonista dual de los receptores GIP y GLP-1, de aplicación semanal (ATC A10BX16).
 Los tres aumentan la secreción de insulina dependiente de glucosa, reducen el glucagón, retrasan el vaciamiento gástrico y disminuyen el apetito.
 
+![Cadenas de aminoácidos dibujadas como collares de cuentas: GLP-1, GIP, exenatida y tirzepatida. En las dos hormonas naturales una flecha marca dónde corta la enzima. A la tirzepatida le cuelga una cadena de grasa.](/img/clases/cadenas-de-glp1-gip-y-tirzepatida.webp)
+
+*Las cadenas de GLP-1, GIP y tirzepatida. La flecha señala el sitio que corta la enzima DPP-4. La tirzepatida tiene modificada esa zona y lleva unido un ácido graso que se une a la albúmina. Los rótulos están en inglés. Imagen: [Nauck MA, D‘Alessio DA. Cardiovasc Diabetol. 2022;21:169, figura 1](https://doi.org/10.1186/s12933-022-01604-7). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 ## Titulación según la ficha técnica
 - Liraglutida (presentación para control del peso): 0,6 mg/día y aumentos de 0,6 mg al menos cada semana hasta 3,0 mg. Suspender si no se pierde al menos el 5 % del peso tras 12 semanas con 3,0 mg. Las presentaciones para diabetes tienen dosis máximas menores: verificar el inserto INVIMA.
 - Semaglutida s.c. (diabetes): 0,25 mg semanal por 4 semanas (dosis de inicio), luego 0,5 mg; si se requiere, 1 mg y luego 2 mg, con al menos 4 semanas entre pasos. Máximo 2 mg semanal.

@@ -30,6 +30,7 @@ import { CANDADOS, conCandado } from './lib/candado.js';
 import { createPreferenceRoute } from './routes/create-preference.js';
 import { mpWebhookRoute } from './routes/mp-webhook.js';
 import { crearWebhookPayPal } from './routes/paypal-webhook.js';
+import { crearRutaDeClics } from './routes/afiliados-clic.js';
 import { leadCaptureRoute } from './routes/lead-capture.js';
 import { leadEventsRoute } from './routes/lead-events.js';
 import { listOrdersRoute } from './routes/list-orders.js';
@@ -454,6 +455,9 @@ app.use('/api/aula', createAulaRouter({
   notifyEmail: process.env.NOTIFY_EMAIL || null,
   mailer: aulaMailer,
 }));
+
+// Programa de afiliados: clics de los enlaces ?ref= (lib/afiliados.js).
+app.use('/api/afiliados', crearRutaDeClics({ db: aulaDb }));
 
 // Ventas de guías: Hotmart avisa compras, reembolsos y carritos
 // abandonados (HOTMART_HOTTOK en Coolify; ver routes/hotmart-webhook.js).

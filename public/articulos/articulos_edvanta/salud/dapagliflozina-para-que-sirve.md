@@ -12,6 +12,10 @@ No es un medicamento para bajar de peso por cuenta propia ni un sustituto de la 
 
 La inhibición del SGLT2 reduce la reabsorción de glucosa y sodio. El resultado es una glucosuria que arrastra agua por diuresis osmótica, una reducción del volumen intravascular y un aumento de la llegada de sodio al túbulo distal, con retroalimentación tubuloglomerular y reducción de la presión intraglomerular.
 
+![Dos cortes de riñón humano con luz fluorescente. En verde se ve la proteína SGLT2 en la pared de los túbulos. En el segundo corte hay menos verde que en el primero.](/img/clases/sglt2-tenido-en-rinon-humano.webp)
+
+*Riñón humano al microscopio. En verde se ve el SGLT2, en los túbulos. La dapagliflozina lo bloquea y por eso sale más glucosa en la orina. Imagen: [Barkas G, Makridakis M, Gakiopoulou H, et al. Data Brief. 2022;40:107805, figura 3](https://doi.org/10.1016/j.dib.2022.107805). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: se muestra la parte A. Se convirtió a formato web.*
+
 Esos cambios explican en parte sus efectos cardiovasculares y renales: reducción de la precarga y la poscarga, descenso moderado de la presión arterial, aumento del hematocrito y pérdida modesta de peso. Los beneficios cardiorrenales se observan también en personas sin diabetes, lo que indica mecanismos que van más allá de la glucosa.
 
 La cantidad de glucosa eliminada depende de la glucosa sanguínea y de la TFG. Por eso la eficacia hipoglucemiante disminuye con TFG menor de 45 ml/min y la probabilidad de hipoglucemia en monoterapia es baja.

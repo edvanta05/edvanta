@@ -12,6 +12,10 @@ Al activar dos vías hormonales intestinales, retrasa el vaciamiento gástrico, 
 
 La tirzepatida es un agonista de acción prolongada, muy selectivo por los receptores humanos de GIP y de GLP-1. Su actividad sobre el receptor de GIP es similar a la del GIP nativo; sobre el receptor de GLP-1 es menor que la del GLP-1 nativo.
 
+![Cadenas de aminoácidos dibujadas como collares de cuentas: GLP-1, GIP, exenatida y tirzepatida. En las dos hormonas naturales una flecha marca dónde corta la enzima. A la tirzepatida le cuelga una cadena de grasa.](/img/clases/cadenas-de-glp1-gip-y-tirzepatida.webp)
+
+*Las hormonas naturales GLP-1 y GIP junto a la tirzepatida, que imita a las dos. El cambio cerca del comienzo de la cadena evita que el cuerpo la destruya pronto. Los rótulos están en inglés. Imagen: [Nauck MA, D‘Alessio DA. Cardiovasc Diabetol. 2022;21:169, figura 1](https://doi.org/10.1186/s12933-022-01604-7). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 Los dos receptores están en las células alfa y beta del páncreas, el corazón, los vasos, los leucocitos, el intestino y el riñón, y en áreas del cerebro que regulan el apetito. El receptor de GIP también está en los adipocitos: en adipocitos humanos in vitro, la tirzepatida regula la captación de glucosa y modula la captación de lípidos y la lipólisis.
 
 Reduce el peso sobre todo a expensas de la masa grasa. Disminuye la ingesta y el apetito, aumenta la saciedad y la plenitud, reduce el hambre y la intensidad del ansia de comer. En diabetes tipo 2 baja la glucosa en ayunas y posprandial por varios mecanismos.

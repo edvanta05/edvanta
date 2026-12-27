@@ -61,6 +61,10 @@ Se tratan las condiciones asociadas (diabetes, colesterol, presión). En algunos
 
 En algunas personas, la grasa del hígado se acompaña de inflamación y daño de las células hepáticas. Con el tiempo puede aparecer fibrosis, es decir, cicatrización del hígado, y en los casos avanzados cirrosis o cáncer de hígado. Por eso conviene tratarlo aunque no duela.
 
+![Cuatro fotos de tejido del hígado al microscopio. En dos, sobre fondo rosado, se ven muchos huecos blancos y redondos; en las otras dos, franjas azules rodean las células.](/img/clases/higado-con-grasa-e-inflamacion.webp)
+
+*Un hígado con grasa e inflamación, visto al microscopio. Los huecos blancos son gotas de grasa y lo azul es cicatriz, que en un hígado sano casi no se ve. Imagen: [Büyük M, Berker N, Bağbudar S, et al. Medicine (Baltimore). 2025;104(15):e42108, figura 1](https://doi.org/10.1097/MD.0000000000042108). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: paneles a, b, c y d.*
+
 ## Únete a la comunidad
 
 En la [comunidad de hígado graso](/comunidades/higado-graso) de Edvanta, pacientes y cuidadores comparten dudas, guías y experiencias, con moderación y reglas claras. La comunidad no diagnostica ni reemplaza al equipo de salud: te ayuda a llegar mejor preparado a la consulta.

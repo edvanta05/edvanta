@@ -47,6 +47,10 @@ Algunas estatinas se metabolizan por el CYP3A4 y pueden acumularse con:
 - Jugo de toronja en grandes cantidades.
 - Amiodarona, verapamilo y diltiazem, según la estatina.
 
+![Resonancia de los muslos cortados de lado a lado: varios músculos se ven brillantes en los dos lados.](/img/clases/resonancia-de-muslos-con-dano-muscular.webp)
+
+*Resonancia de los muslos de una mujer de 71 años. Lo brillante es músculo inflamado. Llevaba unos diez años con simvastatina sin problemas; el daño apareció al agregarle palbociclib, que frena la enzima que elimina la simvastatina. Imagen: [Nersesjan V, Hansen K, Krag T, et al. BMC Neurol. 2019;19:247, figura 2](https://doi.org/10.1186/s12883-019-1490-4). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: bloque B, resonancias A, B y C.*
+
 Simvastatina y atorvastatina son las más sensibles a estas interacciones. Rosuvastatina y pravastatina tienen menos. No significa que no se puedan usar: significa que hay que revisar la lista completa de medicamentos.
 
 ## ¿Se pueden suspender cuando el colesterol baja?

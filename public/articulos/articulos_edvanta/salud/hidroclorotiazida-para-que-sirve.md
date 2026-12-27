@@ -134,6 +134,10 @@ Revise bien su fórmula: si toma una combinación que ya trae hidroclorotiazida,
 - Evite el sol fuerte y las cámaras de bronceado.
 - Revise su piel y consulte si aparece una lesión nueva, una mancha que cambia o una herida que no sana.
 
+![Dorso de una mano con ronchas rojas solo en las zonas de piel sin color, las más expuestas al sol.](/img/clases/mano-con-reaccion-al-sol-e-hidroclorotiazida.webp)
+
+*Reacción al sol en la mano de una persona con vitíligo que tomaba hidroclorotiazida. Las ronchas salieron en la piel sin color, la que menos se defiende del sol. También tomaba otros medicamentos. Imagen: [Parga AD, Dubin C, Rudikoff D. Case Rep Dermatol Med. 2025;2025:4302190, figura 1](https://doi.org/10.1155/crdm/4302190). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 **Problemas en los ojos.** En casos raros puede causar acumulación de líquido detrás del ojo, miopía súbita o un tipo de glaucoma agudo, por lo general en las primeras horas o semanas del tratamiento. Si nota que de pronto ve mal de lejos o tiene dolor en los ojos, consulte de urgencia. Tener alergia a las sulfas o a la penicilina aumenta este riesgo.
 
 ## ¿Quiénes no deben tomar hidroclorotiazida?

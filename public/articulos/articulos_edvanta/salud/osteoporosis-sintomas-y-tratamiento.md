@@ -13,6 +13,10 @@ Es más frecuente después de la menopausia y en adultos mayores, pero también 
 - Fractura de muñeca o cadera.
 - Dolor óseo en casos avanzados.
 
+![Radiografía y resonancia de la columna vistas de lado; en la resonancia, una de las vértebras está más baja y deformada que sus vecinas.](/img/clases/vertebra-aplastada-por-osteoporosis.webp)
+
+*Columna de un hombre de 72 años que se cayó en su casa. A la izquierda, la radiografía; a la derecha, la resonancia. Una vértebra perdió altura por la osteoporosis. Imagen: [Huang A, Fang S, Wang L, et al. Medicine (Baltimore). 2019;98(34):e16831, figura 1](https://doi.org/10.1097/MD.0000000000016831). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 Una fractura por fragilidad es una señal de alarma: después de la primera, el riesgo de la siguiente aumenta.
 
 ## Quién debe evaluarse

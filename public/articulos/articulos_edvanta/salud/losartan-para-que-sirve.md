@@ -16,6 +16,10 @@ No sirve para «bajar la presión rápido» en una crisis ni para tomarlo solo c
 
 La angiotensina II es un vasoconstrictor potente y un estimulante de la secreción de aldosterona. El losartán bloquea el receptor AT1 y reduce sus efectos: baja la resistencia vascular periférica, disminuye la aldosterona y, con ello, la retención de sodio y agua.
 
+![Corte de riñón humano al microscopio: un anillo café oscuro rodea una arteria diminuta, pegada al filtro del riñón.](/img/clases/renina-en-la-arteriola-del-rinon.webp)
+
+*Riñón humano al microscopio. Lo café es la renina, guardada en la pared de una arteria muy fina. Con ella empieza la cadena que sube la presión; el losartán actúa al final de esa cadena. Imagen: [Stefanska A, Kenyon C, Christian HC, et al. Kidney Int. 2016;90(6):1251–61, figura 5](https://doi.org/10.1016/j.kint.2016.07.035). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: paneles e y e′.*
+
 A diferencia de los IECA, el losartán no inhibe la ECA, la enzima que degrada la bradicinina. Por eso no produce el aumento de bradicinina que se asocia con la tos seca de los IECA y tiene una incidencia mucho menor de tos.
 
 El bloqueo del receptor produce un aumento compensador de la renina y de la angiotensina II, pero la presión arterial se mantiene baja porque el receptor sigue bloqueado. La supresión del losartán no provoca un rebote de la presión.

@@ -24,6 +24,10 @@ El tamaño y la posición del cálculo influyen en los síntomas. Un cálculo pe
 - Embarazo con cólico renal.
 - Insuficiencia renal o un solo riñón.
 
+![Tomografía del abdomen: a la izquierda, un riñón grande con bordes borrosos señalado por una punta de flecha; a la derecha, un riñón más pequeño con un punto blanco señalado por una flecha.](/img/clases/rinon-hinchado-con-calculo-en-tomografia.webp)
+
+*Tomografía de una mujer de 69 años. La punta de flecha señala un riñón hinchado porque un cálculo no deja pasar la orina. Tuvo una infección grave: un cálculo con fiebre es una urgencia. Imagen: [Suetani Y, Arita Y, Iida Y, et al. Cureus. 2022;14(10):e30552, figura 1](https://doi.org/10.7759/cureus.30552). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es). Recorte: sin los márgenes de la figura.*
+
 La pielonefritis obstructiva requiere drenaje urgente además de antibióticos.
 
 ## Cómo se diagnostica

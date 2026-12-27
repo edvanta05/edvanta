@@ -15,6 +15,7 @@
  */
 
 import { apiUrl } from '../config/api';
+import { datosDeAfiliado } from './afiliado';
 
 /**
  * ¿Hay rastro de una sesión de Edvanta en este navegador?
@@ -119,7 +120,11 @@ export async function misCursos() {
  * la página necesita decir qué pasó y no limitarse a no hacer nada.
  */
 export async function inscribirme(courseId) {
-  const res = await conSesion(`/me/catalog/${courseId}/enroll`, { method: 'POST' });
+  const res = await conSesion(`/me/catalog/${courseId}/enroll`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(datosDeAfiliado()),
+  });
   if (!res) return { ok: false, motivo: 'sin_sesion' };
   if (res.ok) return { ok: true };
   let mensaje = null;

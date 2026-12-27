@@ -2,6 +2,10 @@
 
 El calcio y la vitamina D son materiales del hueso, pero no son el tratamiento completo de la osteoporosis. La cantidad recomendada depende de la edad, el sexo y la etapa de la vida.
 
+![A la izquierda, una reconstrucción en tres dimensiones del interior de un hueso, con una malla de varillas y láminas. A la derecha, un corte del mismo tejido teñido, con las varillas en azul oscuro rodeadas de espacio claro.](/img/clases/red-trabecular-en-microtomografia-y-corte-tenido.webp)
+
+*El interior del hueso, en una biopsia. Esa malla de varillas y láminas le da resistencia. Cuando se adelgaza y pierde conexiones, el hueso se rompe con más facilidad. Imagen: [Drejer LA, El-Masri BM, Ejersted C, et al. Bone Rep. 2023;19:101703, figura 2](https://doi.org/10.1016/j.bonr.2023.101703). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: paneles A y B de la figura original.*
+
 Como referencia general:
 
 | Grupo | Calcio al día | Vitamina D al día |

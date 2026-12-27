@@ -11,7 +11,7 @@ import { htmlDeCaso, jsonLdDeCaso, robotsDeCaso, rutaDeCaso, tituloDeCaso } from
 import { htmlDelCatalogo, PREGUNTAS_CASOS, robotsDelCatalogo } from '../src/lib/casosClinicos/catalogo.js';
 import { puedeIndexarse, tieneRevisionClinica } from '../src/lib/seo/indexabilidad.js';
 import {
-  contenidoAlianzas, contenidoArea, contenidoAutora, contenidoContacto, contenidoEditorial, contenidoEnfermedad, contenidoEscuela, contenidoEscuelas, contenidoLegal,
+  contenidoAlianzas, contenidoProgramaAfiliados, contenidoArea, contenidoAutora, contenidoContacto, contenidoEditorial, contenidoEnfermedad, contenidoEscuela, contenidoEscuelas, contenidoLegal,
   contenidoGuias, contenidoInstituciones, contenidoNoticias, contenidoPaquete, contenidoPrensa, contenidoRecursosEstudiantes,
   contenidoSobreEdvanta, esc,
 } from './lib/contenido-paginas-fijas.mjs';
@@ -35,6 +35,7 @@ import {
   ALIANZAS, CONTACTO, GUIAS, PRENSA, SOBRE_EDVANTA,
 } from '../src/data/edvanta/paginasInstitucionales.js';
 import { EDVANTA_EMAIL, EDVANTA_WHATSAPP_URL } from '../src/config/links.js';
+import { PORCENTAJE as PORCENTAJE_AFILIADOS, PROGRAMA_AFILIADOS, RUTA_PROGRAMA } from '../src/data/edvanta/programaAfiliados.js';
 import { NOTICIAS } from '../src/data/noticiasReescritas.js';
 import { fuentesNoticias } from '../src/data/careerHub.js';
 import { CURSOS_HABILIDADES_BLANDAS } from '../src/data/edvanta/cursosHabilidadesBlandas.js';
@@ -56,6 +57,7 @@ import { DIFICULTADES } from '../src/data/encuestaComunidades.js';
 import { cortoDeComunidad, descripcionDeComunidad, faqJsonLd, paraDeComunidad, preguntasDeComunidad, tituloSeoDeComunidad } from '../src/lib/comunidades/seo.js';
 import { EXAMENES, META_EXAMENES, robotsDeExamen } from '../src/data/examenes/index.js';
 import { FICHAS, META_FICHAS, robotsDeFicha } from '../src/data/medicamentos/fichas.js';
+import { htmlDeFichaAmpliada } from '../src/lib/medicamentos/fichaAmpliada.js';
 import { BIBLIOTECA_SALUD, CATEGORIAS_SALUD, META_BIBLIOTECA, robotsDeArticuloSalud } from '../src/data/salud/biblioteca.js';
 import { fichaInteractiva } from '../src/data/vademecum/interactivas/index.js';
 import { CLUSTERS, TEMAS, WEBINARS, rutaCluster, rutaTema, rutaWebinar } from '../src/data/edvanta/comunidadWebinars.js';
@@ -165,7 +167,7 @@ const contenidoExamenes = () => `<section><h2>Exámenes disponibles</h2><ul>${EX
 <p>Preguntas de farmacia y salud con corrección inmediata, explicaciones y enlaces a los contenidos que necesitas para repasar. Sin registro y sin costo.</p><p>Práctica educativa. No genera certificado ni reemplaza la evaluación de un curso.</p>
 <section><h2>Quiz en grupos</h2><p>Cada examen tiene un modo para 2 a 4 equipos: turnos, temporizador opcional, marcador y explicación después de cada respuesta. Sirve para repasar en clase, con compañeros o en un grupo de estudio.</p></section>`;
 
-const contenidoFicha = (f) => `<section><h2>Para qué sirve</h2><p>${f.nombre} pertenece al grupo de ${f.clase.toLowerCase()}. ${f.para}</p></section>
+const contenidoFicha = (f) => htmlDeFichaAmpliada(f.slug) || `<section><h2>Para qué sirve</h2><p>${f.nombre} pertenece al grupo de ${f.clase.toLowerCase()}. ${f.para}</p></section>
 <section><h2>Cuidados importantes</h2><ul>${f.cuidados.map((t) => `<li>${t}</li>`).join('')}</ul></section>
 <section><h2>Efectos secundarios frecuentes</h2><ul>${f.efectos.map((t) => `<li>${t}</li>`).join('')}</ul><p>No es una lista completa. Consulta el prospecto y avisa a tu equipo de salud.</p></section>
 <section><h2>Cuándo consultar</h2><p>Consulta si tienes una reacción intensa, un síntoma nuevo, fiebre, dificultad para respirar, sangrado o desmayo. No cambies la dosis ni suspendas por tu cuenta.</p></section>
@@ -249,6 +251,8 @@ add(RUTA_RECURSOS_ESTUDIANTES, RECURSOS_ESTUDIANTES.seoTitle, RECURSOS_ESTUDIANT
 });
 
 add('/alianzas', ALIANZAS.seoTitle, ALIANZAS.seoDescription, { tipo: 'WebPage', seccion: 'Edvanta', enlaces: [['Sobre Edvanta', '/sobre-edvanta'], ['Instituciones', '/instituciones'], ['Prensa y citas', '/prensa']], h1: ALIANZAS.titulo, contenido: contenidoAlianzas(ALIANZAS, { email: EDVANTA_EMAIL, whatsapp: EDVANTA_WHATSAPP_URL }) });
+
+add(RUTA_PROGRAMA, PROGRAMA_AFILIADOS.seoTitle, PROGRAMA_AFILIADOS.seoDescription, { tipo: 'WebPage', seccion: 'Edvanta', enlaces: [['Cursos', '/cursos'], ['Ebooks', '/ebooks'], ['Tratamiento de datos', '/tratamiento-de-datos']], h1: `Gana el ${PORCENTAJE_AFILIADOS} % recomendando Edvanta`, contenido: contenidoProgramaAfiliados(PROGRAMA_AFILIADOS) });
 
 add('/feliz-sin-tiroides', 'Feliz Sin Tiroides | Comunidad, ebooks y atención farmacéutica para pacientes tiroideos', 'La comunidad de pacientes tiroideos de habla hispana. Ebooks prácticos y atención farmacéutica personalizada con enfoque biopsicosocial.', { tipo: 'CollectionPage', seccion: 'Feliz Sin Tiroides', enlaces: [['Contigo', '/contigo'], ['Enfermedades tiroideas', '/enfermedades/hipotiroidismo'], ['Academia', '/academia']] });
 

@@ -19,6 +19,10 @@ La artrosis de manos puede dar nódulos en las articulaciones de los dedos. La d
 
 El diagnóstico es clínico. La radiografía puede mostrar estrechamiento del espacio articular, osteofitos y esclerosis, pero las imágenes no siempre coinciden con el dolor: hay personas con radiografía «fea» y poco dolor, y al revés.
 
+![Dos radiografías de rodilla lado a lado. La de la derecha tiene flechas azules y verdes en los bordes del hueso y una flecha roja en el espacio entre los huesos.](/img/clases/rodilla-con-artrosis-en-radiografia.webp)
+
+*A la izquierda, una rodilla sana. A la derecha, una con artrosis: hay puntas de hueso en los bordes y la flecha roja marca un espacio más angosto entre los huesos. Imagen: [Tiulpin A, Saarakkala S. Diagnostics (Basel). 2020;10(11):932, figura 1](https://doi.org/10.3390/diagnostics10110932). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 No se necesitan análisis de sangre de rutina si el cuadro es típico. Se piden para descartar otras causas cuando hay inflamación intensa, rigidez prolongada, fiebre o afectación de muchas articulaciones.
 
 ## Tratamiento: el movimiento primero

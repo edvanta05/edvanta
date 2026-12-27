@@ -4,6 +4,10 @@ En agosto de 2024 la Sociedad Europea de Cardiología publicó sus guías para e
 ## 1. Nueva clasificación europea
 La ESC 2024 divide la PA de consultorio en no elevada (<120/70), elevada (120–139/70–89) e hipertensión (≥140/90 mmHg). La AHA/ACC 2025 conserva normal, elevada, estadio 1 (130–139/80–89) y estadio 2 (≥140/90). Para el QF: un mismo valor puede rotularse distinto según la guía que use el médico. Al educar, conviene hablar de la meta individual más que de etiquetas.
 
+![Tabla en inglés con las categorías de presión de la ESH 2023 y de la ESC 2024.](/img/clases/clasificacion-europea-de-la-presion.webp)
+
+*Las dos clasificaciones europeas. La Sociedad Europea de Hipertensión conservó en 2023 varias categorías y tres grados; la de Cardiología dejó tres nombres en 2024. Las dos llaman hipertensión a partir de 140/90 mmHg. Imagen: [Zeniodi ME, Tsaganos T, Menti A, et al. J Clin Med. 2026;15(2):859, figura 1](https://doi.org/10.3390/jcm15020859). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 ## 2. Medición fuera del consultorio como estándar
 Ambas guías insisten en confirmar con AMPA o MAPA. Umbrales europeos: AMPA ≥135/85 y MAPA de 24 horas ≥130/80 mmHg. Para el servicio farmacéutico esto abre un rol concreto: enseñar AMPA, verificar equipos validados y revisar registros.
 
@@ -12,6 +16,10 @@ La AHA/ACC 2025 reemplaza las ecuaciones de cohortes agrupadas por PREVENT, que 
 
 ## 4. Metas más exigentes
 La ESC 2024 propone una PA sistólica de 120 a 129 mmHg si se tolera, con el principio ALARA en personas muy mayores o frágiles. La AHA/ACC 2025 fija <130/80 mmHg para todos los adultos y respalda una PA sistólica <130 mmHg para reducir el riesgo de deterioro cognitivo. El indicador colombiano <140/90 es un mínimo poblacional, no la meta individual.
+
+![Cuadro comparativo de umbrales y metas de presión en las guías ACC/AHA 2025, ESC 2024, ESH 2023 y KDIGO 2024.](/img/clases/umbrales-y-metas-en-cuatro-guias.webp)
+
+*Umbrales y metas de cuatro guías, comparados por especialistas europeos del riñón. Casi todas buscan menos de 130/80 mmHg para la mayoría de las personas. Imagen: [Kanbay M, Copur S, Sarafidis P, et al. Nephrol Dial Transplant. 2026;41(10):1909–18, figura 3](https://doi.org/10.1093/ndt/gfag055). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
 
 ## 5. Tratamiento inicial combinado y en una sola tableta
 La ESC recomienda iniciar la mayoría de los casos con dos fármacos a dosis bajas (IECA o ARA-II más calcioantagonista o diurético), preferiblemente en una sola tableta. La AHA/ACC recomienda dos fármacos de clases distintas en el estadio 2, también preferiblemente en una tableta, y favorece la dosis única diaria. Para el QF: vigilar duplicidades (por ejemplo, losartán solo y losartán/HCTZ), verificar dosis de cada componente y apoyar la adherencia.

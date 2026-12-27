@@ -5,10 +5,11 @@ import { REESCRITOS_SIN_REVISAR, REVISION_DE_CLASES, fechaDelTexto, revisionDeCu
 // Una clase no puede decir «Verificada por Karla» si su texto se escribió
 // después de que Karla la revisó.
 describe('quién verificó cada curso', () => {
+  // Cardiovascular salió de este ejemplo el 26-dic-2026: su unidad 4 se reescribió.
   it('los cursos sin cambios después de la revisión conservan la etiqueta', () => {
-    expect(revisionDeCurso('curso-de-farmacologia-cardiovascular')).toEqual(REVISION_DE_CLASES);
-    expect(htmlDeRevision(revisionDeCurso('curso-de-farmacologia-cardiovascular'))).toContain('Verificada por');
-    expect(fechaDelTexto('curso-de-farmacologia-cardiovascular')).toBe(REVISION_DE_CLASES.fecha);
+    expect(revisionDeCurso('curso-de-farmacologia-respiratoria')).toEqual(REVISION_DE_CLASES);
+    expect(htmlDeRevision(revisionDeCurso('curso-de-farmacologia-respiratoria'))).toContain('Verificada por');
+    expect(fechaDelTexto('curso-de-farmacologia-respiratoria')).toBe(REVISION_DE_CLASES.fecha);
   });
 
   it('los cursos reescritos después no dicen que Karla los revisó', () => {

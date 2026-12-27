@@ -28,6 +28,7 @@ import { useCart } from '../context/CartContext';
 import { formatPrice } from '../utils/format';
 import { useDialogoModal } from '../hooks/useDialogoModal';
 import { waLink } from '../config/links';
+import { datosDeAfiliado } from '../lib/afiliado';
 import { apiUrl } from '../config/api';
 import { pedirAceptacion } from '../lib/aceptacionCompra';
 import { precioDelCertificado } from '../lib/misCursos';
@@ -141,12 +142,12 @@ export default function CartDrawer() {
           credentials: 'include',
           // El aula solo acepta cambios que traen esta cabecera (protección CSRF).
           headers: { 'content-type': 'application/json', 'X-Aula-Request': '1' },
-          body: JSON.stringify({ items: items.map((i) => ({ id: i.id, qty: i.qty })), volverA, aceptaTerminos: true }),
+          body: JSON.stringify({ items: items.map((i) => ({ id: i.id, qty: i.qty })), volverA, aceptaTerminos: true, ...datosDeAfiliado() }),
         })
         : await fetch(apiUrl('/api/create-preference'), {
           method: 'POST',
           headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ items }),
+          body: JSON.stringify({ items, ...datosDeAfiliado() }),
         });
       const data = await res.json().catch(() => ({}));
       const destino = conPayPal ? data.aprobarUrl : (data.init_point || data.initPoint);

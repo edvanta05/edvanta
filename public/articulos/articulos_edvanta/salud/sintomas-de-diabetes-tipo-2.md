@@ -22,6 +22,10 @@ Los síntomas más típicos de la diabetes tipo 2 son sed intensa, orinar con fr
 
 Las manchas oscuras y aterciopeladas en el cuello, las axilas o las ingles (acantosis nigricans) se asocian con [resistencia a la insulina](/articulos/resistencia-a-la-insulina-sintomas), un estado que suele preceder a la diabetes tipo 2.
 
+![Dos fotos de piel. A la izquierda, la nuca; a la derecha, una axila. Unas flechas señalan zonas oscuras y gruesas.](/img/clases/acantosis-nigricans-cuello-y-axila.webp)
+
+*Acantosis nigricans en la nuca y la axila de una mujer de 31 años. Suele acompañar a la resistencia a la insulina. Verla no confirma una diabetes: es un motivo para pedir el examen. Imagen: [Basu P, Cohen PR. Cureus. 2019;11(1):e3956, figura 2](https://doi.org/10.7759/cureus.3956). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es).*
+
 ## Quién tiene más riesgo
 
 - Personas con sobrepeso u obesidad, sobre todo con grasa abdominal.

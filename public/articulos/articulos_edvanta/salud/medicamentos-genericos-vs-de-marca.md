@@ -22,6 +22,10 @@ En Colombia, la **Resolución 1124 de 2016** del Ministerio de Salud estableció
 - **Aspecto:** color, forma y tamaño.
 - **Precio:** suelen ser considerablemente más económicos.
 
+![Dieciocho fotos sobre fondo negro, en tres filas. Hay tabletas redondas, alargadas, en forma de corazón y cápsulas de dos colores.](/img/clases/dieciocho-tabletas-y-capsulas-distintas.webp)
+
+*Dieciocho formas de tabletas y cápsulas. El color, la forma y la cubierta cambian entre fabricantes; lo que se compara es el principio activo, la concentración y su comportamiento en el cuerpo. Imagen: [Tan L, Huangfu T, Wu L, et al. BMC Med Inform Decis Mak. 2021;21:324, figura 4](https://doi.org/10.1186/s12911-021-01691-8). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 ## Cuándo consultar antes de cambiar
 
 En la mayoría de los medicamentos el cambio es seguro. Conviene consultar y, a veces, hacer controles adicionales en los de **margen terapéutico estrecho**, en los que pequeñas diferencias de concentración pueden importar:

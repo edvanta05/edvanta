@@ -5,7 +5,7 @@
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import {
-  BarChart3, Bell, ClipboardCheck, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
+  BadgePercent, BarChart3, Bell, ClipboardCheck, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
 } from 'lucide-react';
 import GlobalSearch from '../../components/edvanta/GlobalSearch';
 import { waLink } from '../../config/links';
@@ -26,6 +26,8 @@ const MENU = [
   { to: '/aula/perfil', texto: 'Mi perfil', Icono: UserRound },
   // En el celular la barra de abajo tiene cuatro lugares: se llega desde el perfil, el muro y cada publicación.
   { to: '/aula/muro/estadisticas', texto: 'Estadísticas', Icono: BarChart3, soloLateral: true },
+  // En el celular se llega desde el menú de la persona.
+  { to: '/aula/afiliados', texto: 'Afiliados', Icono: BadgePercent, soloLateral: true },
 ];
 const APRENDER = [
   { to: '/cursos', texto: 'Cursos', Icono: GraduationCap },
@@ -131,6 +133,7 @@ function MenuDePersona() {
         <div className="sug np menu-per">
           <b>{user.fullName}</b>
           <Link to="/aula/perfil" onClick={cerrar}><UserRound className="i" aria-hidden="true" />Mi perfil</Link>
+          <Link to="/aula/afiliados" onClick={cerrar}><BadgePercent className="i" aria-hidden="true" />Programa de afiliados</Link>
           <Link to="/aula/cuenta" onClick={cerrar}><KeyRound className="i" aria-hidden="true" />Mi cuenta y contraseña</Link>
           {user.role !== 'participant' && (
             <Link to={homeFor(user)} onClick={cerrar}><LayoutDashboard className="i" aria-hidden="true" />{user.role === 'admin' ? 'Administración' : 'Mis cursos como docente'}</Link>

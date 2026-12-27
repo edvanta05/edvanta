@@ -48,6 +48,10 @@ Puede inhibir de forma competitiva el efecto del ácido acetilsalicílico a dosi
 - **Frecuentes:** ardor, dolor de estómago, náuseas, diarrea o estreñimiento.
 - **Importantes:** heces negras o vómito con sangre, hinchazón, orinar poco, reacción alérgica (ronchas, hinchazón de cara o labios, dificultad para respirar). Suspéndelo y consulta de inmediato.
 
+![Dos imágenes del interior del estómago vistas con una cámara. Unas flechas negras señalan dos heridas en la pared.](/img/clases/ulceras-de-estomago-por-antiinflamatorio.webp)
+
+*Dos úlceras, señaladas con flechas, en el estómago de una mujer de 85 años que vomitó sangre después de cinco días de ibuprofeno comprado sin fórmula. Imagen: [Vemulakonda SHP, Dutta S, Jain A, et al. Cureus. 2022;14(7):e27490, figura 1](https://doi.org/10.7759/cureus.27490). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es).*
+
 Frecuentes: cefalea, mareo, dispepsia, diarrea, náuseas, vómito, dolor abdominal, flatulencia, estreñimiento, fatiga y hemorragia digestiva.
 
 - Graves: úlcera y perforación digestiva, reacciones cutáneas graves (síndrome de Stevens-Johnson, DRESS), anafilaxia, meningitis aséptica, alteraciones hematológicas, insuficiencia cardiaca, infarto, insuficiencia renal y lesión hepática.

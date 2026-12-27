@@ -19,6 +19,10 @@ Muchas personas no sienten nada y se descubre en un electrocardiograma de rutina
 
 El electrocardiograma (ECG) es la prueba clave. Si la FA es intermitente, se usan monitores Holter, parches de registro prolongado o dispositivos implantables. Los relojes y pulseras pueden dar una pista, pero el diagnóstico necesita confirmación con un trazado.
 
+![Electrocardiograma con latidos delgados separados por distancias desiguales y sin ondas regulares entre ellos.](/img/clases/fibrilacion-auricular-con-eyeccion-conservada.webp)
+
+*Electrocardiograma con fibrilación auricular en un hombre de 94 años. La distancia entre un pico y el siguiente nunca es igual. Imagen: [Kurisu S, Fujiwara H. Cureus. 2026;18(9):e116676, figura 3](https://doi.org/10.7759/cureus.116676). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 Además del ECG, el estudio busca causas y complicaciones: ecocardiograma, análisis de sangre, función tiroidea, apnea del sueño y evaluación del riesgo de sangrado.
 
 ## Control del ritmo y de la frecuencia
@@ -32,6 +36,10 @@ La decisión depende de los síntomas, la duración de la FA, la edad, las otras
 ## Prevención del accidente cerebrovascular
 
 El riesgo de coágulos se estima con escalas como CHA2DS2-VASc. Cuando el riesgo es suficiente, se indica anticoagulación. Los anticoagulantes de acción directa (apixabán, rivaroxabán, edoxabán, dabigatrán) son la primera opción en muchas personas; la warfarina sigue siendo útil en casos concretos, como válvulas mecánicas o insuficiencia renal avanzada.
+
+![Ecografía en tres dimensiones del interior del corazón, con una masa que ocupa casi todo un rincón de la aurícula.](/img/clases/trombo-en-orejuela-izquierda.webp)
+
+*Un coágulo llena casi por completo un rincón de la aurícula izquierda. Desde ahí puede soltarse un pedazo y viajar al cerebro. Es de una mujer de 50 años con fibrilación auricular y una válvula artificial. Imagen: [D’Angelo M, Manganaro R, Boretti I, et al. Medicine (Baltimore). 2021;100(23):e26137, figura 2](https://doi.org/10.1097/MD.0000000000026137). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
 
 La anticoagulación no se inicia ni se suspende por cuenta propia. En [anticoagulantes: cuidados y riesgos](/articulos/anticoagulantes-cuidados-y-riesgos) y [warfarina, dieta e INR](/articulos/warfarina-dieta-e-inr) están los detalles.
 

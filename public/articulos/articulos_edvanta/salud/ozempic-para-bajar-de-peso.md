@@ -46,6 +46,10 @@ El INVIMA ha emitido alertas por productos que se venden como semaglutida —inc
 
 La semaglutida trata, no cura. Cuando se suspende, el apetito vuelve y la mayoría de las personas recupera parte del peso perdido si no consolidó cambios de alimentación y actividad durante el tratamiento.
 
+![Gráfico de líneas del peso durante ciento veinte semanas. La línea de semaglutida baja hasta la semana sesenta y ocho y luego sube. La de placebo casi no cambia.](/img/clases/peso-al-usar-y-al-suspender-semaglutida.webp)
+
+*El peso de 327 personas durante 120 semanas. La línea que más baja es la de semaglutida. En la semana 68 todas dejaron el tratamiento y el peso empezó a volver. Los textos están en inglés. Imagen: [Wilding JPH, Batterham RL, Davies M, et al. Diabetes Obes Metab. 2022;24(8):1553–64, figura 1](https://doi.org/10.1111/dom.14725). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: se muestra la parte A. Se convirtió a formato web.*
+
 ## Para profesionales de la salud
 
 La monografía de [semaglutida](/vademecum/semaglutida) en el vademécum de Edvanta reúne su farmacoquímica, farmacocinética, los ensayos STEP y SELECT y la atención farmacéutica con el modelo de Minnesota, con referencias en formato Vancouver.

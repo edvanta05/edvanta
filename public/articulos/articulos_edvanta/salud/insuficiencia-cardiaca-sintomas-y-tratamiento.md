@@ -23,6 +23,10 @@ Cuando falla sobre todo el lado izquierdo del corazón, el líquido se acumula e
 ## ¿Qué es la insuficiencia cardíaca descompensada?
 Es el empeoramiento de los síntomas que obliga a consultar de forma urgente o a cambiar el tratamiento, a veces con hospitalización. Las causas más comunes son dejar de tomar los medicamentos, comer con mucha sal, infecciones, alteraciones del ritmo del corazón, presión arterial alta y el uso de algunos medicamentos que retienen líquido, como los antiinflamatorios. Las guías europeas de 2026 llaman a este cuadro "insuficiencia cardíaca descompensada".
 
+![Dos radiografías de tórax de la misma persona. La A tiene flechas rojas sobre marcas blancas que llegan hasta la parte alta de los pulmones; la B es más limpia.](/img/clases/pulmon-con-edema-y-sin-edema.webp)
+
+*El tórax del mismo hombre de 60 años. En A, el líquido llena los pulmones; las flechas lo señalan. En B, dos meses antes, están limpios. Imagen: [Omodara AB, Mahar N, Milorde Attolico A, et al. Cureus. 2026;18(1):e102699, figura 4](https://doi.org/10.7759/cureus.102699). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 ## ¿Cómo se diagnostica?
 El médico pregunta por los síntomas, lo examina y solicita exámenes. Los más importantes son un análisis de sangre llamado péptido natriurético (BNP o NT-proBNP), que sube cuando el corazón está sobrecargado, un electrocardiograma y un ecocardiograma. El ecocardiograma mide la fracción de eyección, es decir, qué porcentaje de sangre expulsa el corazón en cada latido. Ese dato ayuda a elegir el tratamiento. También se piden exámenes de riñón, potasio, azúcar, tiroides y hierro.
 

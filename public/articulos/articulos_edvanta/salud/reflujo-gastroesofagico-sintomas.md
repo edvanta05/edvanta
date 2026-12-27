@@ -40,6 +40,10 @@ Estas señales no se explican por un reflujo simple y requieren valoración:
 
 En la mayoría de los casos, el médico hace un diagnóstico clínico y prueba un tratamiento con un inhibidor de la bomba de protones durante 8 semanas. Si los síntomas mejoran y no hay señales de alarma, no siempre hace falta endoscopia.
 
+![Endoscopia del final del esófago: sobre la mucosa rosada se ven líneas rojas alargadas que suben desde la unión con el estómago.](/img/clases/esofagitis-leve-en-endoscopia.webp)
+
+*Erosiones del esófago vistas por endoscopia (grado B). Muchas personas con las mismas molestias no las tienen: el ardor por sí solo no dice cuánto daño hay. Imagen: [Takeda T, Asaoka D, Abe D, et al. BMC Gastroenterol. 2020;20:356, figura 3](https://doi.org/10.1186/s12876-020-01511-9). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Recorte: se muestra solo el panel a, con luz blanca.*
+
 La endoscopia se indica cuando hay señales de alarma, síntomas persistentes a pesar del tratamiento, o para vigilar el esófago de Barrett. La pH-metría y la manometría se reservan para casos difíciles o antes de cirugía.
 
 ## Qué hacer en casa

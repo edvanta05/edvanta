@@ -58,6 +58,10 @@ En algunos casos, sobre todo con prediabetes y otros factores de riesgo o con s�
 
 Algunas personas con resistencia a la insulina o prediabetes tienen la piel oscurecida en las axilas o en la parte de atrás y los lados del cuello. Esta afección se llama acantosis nigricans y es un motivo para consultar y medir la glucosa.
 
+![Dos fotos de piel. A la izquierda, la nuca; a la derecha, una axila. Unas flechas señalan zonas oscuras y gruesas.](/img/clases/acantosis-nigricans-cuello-y-axila.webp)
+
+*Acantosis nigricans en la nuca y la axila de una mujer de 31 años: piel oscura, gruesa y aterciopelada. No es mugre y no se quita con jabón. No diagnostica diabetes, pero es una buena razón para medir la glucosa. Imagen: [Basu P, Cohen PR. Cureus. 2019;11(1):e3956, figura 2](https://doi.org/10.7759/cureus.3956). Licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.es).*
+
 ## ¿Quiénes tienen más riesgo?
 
 El riesgo aumenta con el sobrepeso, la inactividad física, los antecedentes familiares de diabetes y en algunos grupos de población, entre ellos las personas hispanas o latinas.

@@ -3,6 +3,10 @@
 ## ¿Qué es el asma bronquial?
 El asma es una enfermedad crónica de los bronquios, los tubos que llevan el aire a los pulmones. En las personas con asma, los bronquios están inflamados y se cierran con facilidad ante ciertos estímulos. Eso produce episodios de falta de aire, silbidos en el pecho y tos. Es la enfermedad crónica más común en los niños, pero puede empezar a cualquier edad. Según la OMS, en 2023 cerca de 363 millones de personas en el mundo vivían con asma.
 
+![Dos cortes de bronquio vistos al microscopio. El primero, sin asma, tiene la luz abierta y la pared delgada. El segundo, de una persona que murió por asma, tiene mucho músculo y la luz tapada por moco.](/img/clases/bronquio-normal-y-asma-fatal.webp)
+
+*Dos bronquios al microscopio. El primero, de una persona sin asma, está abierto. El segundo es de alguien que murió por una crisis: la pared es gruesa y un tapón de moco cierra el paso. La mayoría de las crisis no termina así, pero muestra por qué el asma se trata. Los rótulos están en inglés. Imagen: [Hsieh A, Assadinia N, Hackett TL. Front Physiol. 2023;14:1113100, figura 1](https://doi.org/10.3389/fphys.2023.1113100). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es). Sin cambios en la figura; se convirtió a formato web.*
+
 El asma no se cura, pero con el tratamiento adecuado la mayoría de las personas puede llevar una vida normal: estudiar, trabajar, hacer deporte y dormir bien.
 
 ## ¿Cuáles son los síntomas del asma?

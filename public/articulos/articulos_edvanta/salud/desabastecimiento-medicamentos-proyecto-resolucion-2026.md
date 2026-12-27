@@ -42,9 +42,17 @@ Las compras centralizadas serían una medida excepcional, cuando las acciones or
 
 En abril de 2026, el Ministerio de Salud afirmó que no existía un desabastecimiento generalizado de medicamentos de salud mental y antiepilépticos, aunque reconoció casos puntuales con alternativas terapéuticas o posibilidad de importación. El INVIMA publica periódicamente listados de medicamentos con problemas de abastecimiento.
 
+![Cuatro columnas de colores con porcentajes. En la primera, de causa principal, el bloque más grande dice 37 por ciento, problemas de manufactura. En la segunda, de causa secundaria, el más grande dice 56 por ciento, pocos proveedores.](/img/clases/causas-de-desabastecimiento-en-colombia.webp)
+
+*Causas de los desabastecimientos en Colombia, según los registros del INVIMA que analizó un estudio. Se destacan los problemas de manufactura y el bajo número de proveedores. Imagen: [Sabogal De La Pava ML, Tucker EL. J Pharm Policy Pract. 2022;15:42, figura 1](https://doi.org/10.1186/s40545-022-00439-7). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
+
 ## Qué significa para el servicio farmacéutico
 
 Si el proyecto se convierte en norma, los servicios farmacéuticos y los gestores tendrán nuevas obligaciones de reporte y de información al usuario. Los equipos de farmacia necesitarán procesos claros de inventario, rotación y comunicación. El curso en vivo de Edvanta [Operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico) trabaja la recepción, el almacenamiento y la rotación desde la práctica.
+
+![Gráfico de barras con la duración en días de los desabastecimientos resueltos. La barra más alta, catorce, está entre cero y noventa días. A la derecha, encerrada en un óvalo rojo, otra barra reúne nueve casos de más de mil ochenta días.](/img/clases/duracion-de-los-desabastecimientos-en-colombia.webp)
+
+*Duración de los desabastecimientos ya resueltos en Colombia. Muchos pasaron en menos de tres meses, pero nueve duraron más de 1.080 días. Imagen: [Sabogal De La Pava ML, Tucker EL. J Pharm Policy Pract. 2022;15:42, figura 3](https://doi.org/10.1186/s40545-022-00439-7). Licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
 
 ## Fuentes
 

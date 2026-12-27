@@ -15,6 +15,7 @@ import {
 import Repaso from '../comunidad/Repaso';
 import { useAsync } from '../hooks';
 import { fmtDate, fmtMinutes, plural } from '../labels';
+import { datosDeAfiliado } from '../../lib/afiliado';
 import { rutaEnAula } from '../rutas';
 import { useAulaSession } from '../session';
 
@@ -228,7 +229,7 @@ export default function MiAula() {
   const empezar = async (c) => {
     setAbriendo(c.courseId); setError('');
     try {
-      const r = await post(`/me/catalog/${c.courseId}/enroll`);
+      const r = await post(`/me/catalog/${c.courseId}/enroll`, datosDeAfiliado());
       navigate(rutaEnAula({ slug: r?.slug, courseId: c.courseId }));
     } catch (e) {
       setError(e.message || 'No fue posible inscribirte.');
