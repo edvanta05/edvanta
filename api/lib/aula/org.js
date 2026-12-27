@@ -25,6 +25,8 @@ export function readCompany(body = {}, { partial = false } = {}) {
   // Dominios del correo corporativo: quien entra con un correo verificado de
   // ellos queda en la empresa (lib/aula/dominios-empresa.js).
   if (!partial || has(body, 'emailDomains')) out.emailDomains = leerDominios(body.emailDomains);
+  // Correos de acompañamiento a su equipo (lib/aula/correos-equipo.js).
+  if (!partial || has(body, 'correosEquipo')) out.correosEquipo = body.correosEquipo === undefined ? true : body.correosEquipo === true;
   if (!partial || has(body, 'logoFileId')) {
     out.logoFileId = body.logoFileId === null || body.logoFileId === undefined || body.logoFileId === '' ? null : Number(body.logoFileId);
     if (out.logoFileId !== null && !(out.logoFileId > 0)) throw badRequest('El logotipo no es válido.', { field: 'logoFileId' });
@@ -33,7 +35,7 @@ export function readCompany(body = {}, { partial = false } = {}) {
 }
 
 const COMPANY_COLUMNS = {
-  name: { name: 'name', contactName: 'contact_name', contactEmail: 'contact_email', contactPhone: 'contact_phone', status: 'status', internalNotes: 'internal_notes', logoFileId: 'logo_file_id', emailDomains: 'email_domains' },
+  name: { name: 'name', contactName: 'contact_name', contactEmail: 'contact_email', contactPhone: 'contact_phone', status: 'status', internalNotes: 'internal_notes', logoFileId: 'logo_file_id', emailDomains: 'email_domains', correosEquipo: 'correos_equipo' },
 };
 
 function companyRow(r) {
@@ -47,6 +49,7 @@ function companyRow(r) {
     status: r.status,
     internalNotes: r.internal_notes,
     emailDomains: r.email_domains || [],
+    correosEquipo: r.correos_equipo !== false,
     isDemo: r.is_demo,
     participants: r.participants ?? undefined,
     groups: r.groups ?? undefined,
@@ -97,9 +100,9 @@ export async function createCompany(db, input, { actor, ip }) {
   await assertLogo(db, input.logoFileId);
   const row = await one(
     db,
-    `INSERT INTO aula_companies (name, contact_name, contact_email, contact_phone, status, internal_notes, logo_file_id, email_domains)
-     VALUES ($1, $2, $3, $4, $5, $6, $7, $8) RETURNING *`,
-    [input.name, input.contactName, input.contactEmail, input.contactPhone, input.status, input.internalNotes, input.logoFileId, input.emailDomains || []],
+    `INSERT INTO aula_companies (name, contact_name, contact_email, contact_phone, status, internal_notes, logo_file_id, email_domains, correos_equipo)
+     VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9) RETURNING *`,
+    [input.name, input.contactName, input.contactEmail, input.contactPhone, input.status, input.internalNotes, input.logoFileId, input.emailDomains || [], input.correosEquipo !== false],
   ).catch((err) => {
     if (err.code === '23505') throw conflict(`Ya existe una empresa llamada «${input.name}».`, { field: 'name' });
     throw err;

@@ -79,7 +79,7 @@ function useSubmit(onDone) {
 
 // ── Empresa ────────────────────────────────────────────────
 
-const emptyCompany = { name: '', contactName: '', contactEmail: '', contactPhone: '', status: 'activa', internalNotes: '', emailDomains: '', logo: null };
+const emptyCompany = { name: '', contactName: '', contactEmail: '', contactPhone: '', status: 'activa', internalNotes: '', emailDomains: '', correosEquipo: true, logo: null };
 
 export function CompanyFormModal({ open, onClose, company, onSaved }) {
   const [form, setForm] = useState(emptyCompany);
@@ -96,6 +96,7 @@ export function CompanyFormModal({ open, onClose, company, onSaved }) {
       status: company.status || 'activa',
       internalNotes: company.internalNotes || '',
       emailDomains: (company.emailDomains || []).join(', '),
+      correosEquipo: company.correosEquipo !== false,
       logo: company.logoFileId ? { id: company.logoFileId, name: 'Logotipo actual' } : null,
     } : emptyCompany);
   }, [open, company, setError]);
@@ -107,6 +108,7 @@ export function CompanyFormModal({ open, onClose, company, onSaved }) {
       name: form.name, contactName: form.contactName, contactEmail: form.contactEmail,
       contactPhone: form.contactPhone, status: form.status, internalNotes: form.internalNotes,
       emailDomains: form.emailDomains,
+      correosEquipo: form.correosEquipo,
       logoFileId: form.logo?.id ?? null,
     };
     run(
@@ -137,6 +139,12 @@ export function CompanyFormModal({ open, onClose, company, onSaved }) {
       <TextInput label="Dominios de correo (opcional)" value={form.emailDomains} error={fields.emailDomains}
         onChange={set('emailDomains')} placeholder="empresa.com"
         hint="Quien entre con un correo confirmado de estos dominios queda en la empresa y recibe sus cursos asignados. Sepáralos con comas." />
+      <Checkbox
+        label="Enviar correos de acompañamiento a su equipo"
+        description="Bienvenida, recordatorios de su capacitación y el resumen semanal para quien la administra. Solo salen cuando enciendes «Acompañamiento a equipos de instituciones» en Correos › Automáticos."
+        checked={form.correosEquipo}
+        onChange={(e) => setForm({ ...form, correosEquipo: e.target.checked })}
+      />
       <FileUploader
         label="Logotipo (opcional)"
         purpose="logo"
