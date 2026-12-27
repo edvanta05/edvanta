@@ -7,7 +7,7 @@ import { many, one } from './db.js';
 import {
   badRequest, bogotaDayStart, bogotaYmd, bool, id as idField, int, notFound, oneOf, str,
 } from './http.js';
-import { limite, lunesDe, nombrePublico, sinDatosPersonales, sumarDias } from './comunidad.js';
+import { esColegaSql, limite, lunesDe, nombrePublico, sinDatosPersonales, sumarDias } from './comunidad.js';
 import { notify } from './notify.js';
 import { PORTADAS_LISTAS } from './portadas.js';
 
@@ -435,17 +435,43 @@ export async function cifrasDeRed(db, userId) {
   );
 }
 
-/** Lo que ve un colega. Solo si la persona activó su perfil. */
+/**
+ * Lo que ve un colega. Toda cuenta activa tiene perfil básico: nombre,
+ * titular y ciudad, para seguirla y escribirle. La foto, la portada subida
+ * y la trayectoria (sobre mí, experiencia, estudios, certificados,
+ * aptitudes, idiomas) solo si la persona hizo visible su perfil.
+ */
 export async function perfilDeColega(db, userId, viewerId = null) {
   const u = await one(
     db,
-    `SELECT u.id, u.first_name, u.last_name, u.role, p.titular, p.ciudad, p.sobre_mi, p.visible, p.foto_id,
+    `SELECT u.id, u.first_name, u.last_name, u.role, p.titular, p.ciudad, p.sobre_mi, COALESCE(p.visible, FALSE) AS visible, p.foto_id,
             p.portada_id, p.portada_lista, p.disponible, p.idiomas
-       FROM aula_users u JOIN aula_perfiles p ON p.user_id = u.id
-      WHERE u.id = $1 AND p.visible AND u.deleted_at IS NULL AND u.status = 'active'`,
+       FROM aula_users u LEFT JOIN aula_perfiles p ON p.user_id = u.id
+      WHERE u.id = $1 AND u.deleted_at IS NULL AND u.status = 'active' AND ${esColegaSql()}`,
     [userId],
   );
   if (!u) throw notFound('Este perfil no está disponible.');
+  if (!u.visible) {
+    return {
+      id: u.id,
+      nombre: nombrePublico({ nombre: u.first_name, apellido: u.last_name, visible: true }),
+      iniciales: `${u.first_name?.[0] || ''}${u.last_name?.[0] || ''}`.toUpperCase() || 'E',
+      titular: u.role === 'docente' ? (u.titular || 'Docente de Edvanta') : (u.titular || ''),
+      ciudad: u.ciudad || '',
+      limitado: true,
+      sobreMi: '',
+      fotoId: null,
+      portadaId: null,
+      portadaLista: PORTADAS_LISTAS.includes(u.portada_lista) ? u.portada_lista : null,
+      disponible: false,
+      idiomas: [],
+      experiencia: [],
+      educacion: [],
+      aptitudes: [],
+      certificados: [],
+      constancias: [],
+    };
+  }
   const [certificados, constancias, experiencia, educacion, aptitudes] = await Promise.all([
     certificadosDe(db, userId),
     many(
@@ -476,6 +502,7 @@ export async function perfilDeColega(db, userId, viewerId = null) {
     // Sin el código: verificarlo es decisión de quien lo tiene (lo comparte en su hoja de vida).
     certificados: certificados.map(({ curso, horas, emitidoEl }) => ({ curso, horas, emitidoEl })),
     constancias: constancias.map((c) => ({ tipo: c.tipo, proyecto: c.titulo, slug: c.slug })),
+    limitado: false,
   };
 }
 

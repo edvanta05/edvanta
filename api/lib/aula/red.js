@@ -8,7 +8,7 @@
  */
 import { many, one } from './db.js';
 import { badRequest, bogotaDayStart, bogotaYmd, forbidden, int, notFound } from './http.js';
-import { AREAS, lunesDe, nombrePublico, sumarDias } from './comunidad.js';
+import { AREAS, esColegaSql, lunesDe, nombrePublico, sumarDias } from './comunidad.js';
 import { NOMBRE_AREA, REACCIONES } from './muro.js';
 import { notify } from './notify.js';
 import { PORTADAS_LISTAS } from './portadas.js';
@@ -68,7 +68,8 @@ export async function seguir(db, user, otroId, activo, now = new Date()) {
       type: 'red_seguidor',
       title: `${nombrePublico({ nombre: yo.first_name, apellido: yo.last_name, visible: yo.visible })} empezó a seguirte`,
       body: 'Verá tus publicaciones primero en su muro.',
-      link: yo.visible ? `/aula/perfil/${user.id}` : '/aula/muro',
+      // El perfil se abre siempre: completo si es visible, básico si no.
+      link: `/aula/perfil/${user.id}`,
       // Dejar de seguir y volver a seguir no repite el aviso.
       dedupeKey: `red-seguidor-${user.id}`,
       now,
@@ -94,15 +95,16 @@ export async function relacion(db, user, otroId) {
 // ─── A quién seguir ─────────────────────────────────────────
 
 /**
- * Personas con perfil visible a quienes todavía no sigues, por lo que
- * tienen en común contigo. Solo aparece quien decidió dejarse ver.
+ * Personas a quienes todavía no sigues, por lo que tienen en común
+ * contigo. Entran todas las cuentas activas; la foto, solo de quien hizo
+ * visible su perfil.
  */
 export async function sugerencias(db, user, now = new Date(), { limite = 5 } = {}) {
   const filas = await many(
     db,
     `WITH yo AS (SELECT carrera_objetivo FROM aula_perfiles WHERE user_id = $1),
      cand AS (
-       SELECT u.id, u.first_name, u.last_name, u.role, p.titular, p.carrera_objetivo, p.foto_id,
+       SELECT u.id, u.first_name, u.last_name, u.role, p.titular, p.carrera_objetivo, p.foto_id, COALESCE(p.visible, FALSE) AS visible,
          (SELECT count(*)::int FROM aula_sala_miembros a JOIN aula_sala_miembros b ON b.sala_id = a.sala_id
             JOIN aula_salas s ON s.id = a.sala_id AND s.archivada_at IS NULL
            WHERE a.user_id = $1 AND b.user_id = u.id) AS salas,
@@ -114,9 +116,11 @@ export async function sugerencias(db, user, now = new Date(), { limite = 5 } = {
           + (SELECT count(*) FROM aula_muro_respuestas r JOIN aula_muro m ON m.id = r.muro_id
             WHERE m.user_id = $1 AND r.user_id = u.id AND r.created_at >= $2))::int AS conmigo,
          EXISTS (SELECT 1 FROM aula_muro m WHERE m.user_id = u.id AND m.retirada_at IS NULL AND m.created_at >= $3) AS activa
-       FROM aula_users u JOIN aula_perfiles p ON p.user_id = u.id AND p.visible
-      WHERE u.id <> $1 AND u.deleted_at IS NULL AND u.status = 'active'
+       FROM aula_users u LEFT JOIN aula_perfiles p ON p.user_id = u.id
+      WHERE u.id <> $1 AND u.deleted_at IS NULL AND u.status = 'active' AND ${esColegaSql()}
         AND NOT EXISTS (SELECT 1 FROM aula_seguimientos s WHERE s.seguidor_id = $1 AND s.seguido_id = u.id)
+      -- Con muchas cuentas, se puntúan primero los perfiles más completos y las cuentas recientes.
+      ORDER BY COALESCE(p.visible, FALSE) DESC, (p.titular IS NOT NULL AND p.titular <> '') DESC, u.id DESC
       LIMIT 500
      )
      SELECT * FROM cand`,
@@ -142,13 +146,13 @@ export async function sugerencias(db, user, now = new Date(), { limite = 5 } = {
     return { f, puntos, motivo };
   });
   return puntuadas
-    .sort((a, b) => b.puntos - a.puntos || b.f.id - a.f.id)
+    .sort((a, b) => b.puntos - a.puntos || Number(b.f.visible) - Number(a.f.visible) || b.f.id - a.f.id)
     .slice(0, limite)
     .map(({ f, motivo }) => ({
       id: f.id,
       nombre: nombrePublico({ nombre: f.first_name, apellido: f.last_name, visible: true }),
       iniciales: iniciales(f.first_name, f.last_name),
-      foto: f.foto_id ?? null,
+      foto: f.visible ? (f.foto_id ?? null) : null,
       titular: f.role === 'docente' ? (f.titular || 'Docente de Edvanta') : (f.titular || ''),
       motivo,
     }));
@@ -173,19 +177,34 @@ export const AREAS_COLEGAS = [
   { clave: 'carrera-y-empleo', nombre: 'Carrera y empleo', palabras: ['estudiante', 'egresad', 'practicas', 'practicante', 'recien graduad', 'busco empleo'] },
 ];
 const POR_PAGINA_COLEGAS = 24;
-const MAX_COLEGAS = 3000;
 
-const enArea = (f, area) => (area.carrera && f.carrera_objetivo === area.carrera)
-  || (area.docente && f.role === 'docente')
-  || area.palabras.some((w) => f.texto.includes(w));
+// Sin tildes y en minúscula dentro de la base (no tiene unaccent): primero
+// se cambian las letras con tilde, mayúsculas incluidas, y luego lower().
+const CON_TILDE = 'ÁÀÄÂÉÈËÊÍÌÏÎÓÒÖÔÚÙÜÛÑÇáàäâéèëêíìïîóòöôúùüûñç';
+const SIN_TILDE = 'AAAAEEEEIIIIOOOOUUUUNCaaaaeeeeiiiioooouuuunc';
+const plano = (expr) => `lower(translate(${expr}, '${CON_TILDE}', '${SIN_TILDE}'))`;
+const comoPatron = (t) => `%${t.replace(/[\\%_]/g, (c) => `\\${c}`)}%`;
+
+/** La condición SQL de un área sobre la tabla «b» de colegas(). */
+function condicionDeArea(area, params) {
+  const partes = [];
+  if (area.carrera) { params.push(area.carrera); partes.push(`b.carrera_objetivo = $${params.length}`); }
+  if (area.docente) partes.push(`b.role = 'docente'`);
+  params.push(area.palabras.map(comoPatron));
+  partes.push(`b.texto LIKE ANY($${params.length}::text[])`);
+  return `(${partes.join(' OR ')})`;
+}
 
 /**
- * Colegas con perfil visible: «Descubrir» (todos) o «Siguiendo» (a quienes
- * sigues), por área y por nombre, área o ciudad. Solo aparece quien
- * decidió dejarse ver; nunca la persona que mira.
+ * Colegas: todas las personas con cuenta activa en el aula, en
+ * «Descubrir» (todas) o «Siguiendo» (a quienes sigues), por área y por
+ * nombre, área o ciudad. Nunca la persona que mira.
  *   consulta: { ver: 'descubrir'|'siguiendo', area, q, pagina }
- * Se filtra en el servidor y sin tildes (la base no tiene unaccent); la
- * comunidad cabe de sobra en MAX_COLEGAS perfiles visibles.
+ *
+ * Nombre, titular y ciudad salen para todas. La foto, la portada subida y
+ * la trayectoria (que también sirve para encontrar a alguien por área)
+ * solo de quien hizo visible su perfil: eso lo decide cada persona.
+ * Se filtra, cuenta y pagina en la base, sin tildes.
  */
 export async function colegas(db, user, consulta = {}) {
   const ver = consulta.ver === 'siguiendo' ? 'siguiendo' : 'descubrir';
@@ -194,63 +213,85 @@ export async function colegas(db, user, consulta = {}) {
   const q = sinTildes(String(consulta.q || '')).slice(0, 80);
   const pagina = Math.max(1, Math.min(500, Number.parseInt(consulta.pagina, 10) || 1));
 
-  const filas = await many(
-    db,
-    `SELECT u.id, u.first_name, u.last_name, u.role, p.titular, p.ciudad, p.carrera_objetivo, p.foto_id,
-            p.portada_id, p.portada_lista, p.disponible,
-            EXISTS (SELECT 1 FROM aula_seguimientos s WHERE s.seguidor_id = $1 AND s.seguido_id = u.id) AS lo_sigo,
-            (SELECT count(*)::int FROM aula_seguimientos s WHERE s.seguido_id = u.id) AS seguidores,
-            (SELECT string_agg(e.cargo || ' ' || e.organizacion, ' ') FROM aula_perfil_experiencia e WHERE e.user_id = u.id) AS experiencia,
-            (p.carrera_objetivo IS NOT NULL AND p.carrera_objetivo = (SELECT carrera_objetivo FROM aula_perfiles WHERE user_id = $1)) AS misma_carrera
-       FROM aula_users u JOIN aula_perfiles p ON p.user_id = u.id AND p.visible
-      WHERE u.id <> $1 AND u.deleted_at IS NULL AND u.status = 'active'
-      ORDER BY u.id DESC
-      LIMIT ${MAX_COLEGAS}`,
-    [user.id],
-  );
+  const base = `WITH b AS (
+       SELECT u.id, u.first_name, u.last_name, u.role, p.titular, p.ciudad, p.carrera_objetivo,
+              COALESCE(p.visible, FALSE) AS visible, p.foto_id, p.portada_id, p.portada_lista, p.disponible,
+              ${plano(`concat_ws(' ', u.first_name, u.last_name, p.ciudad)`)} AS quien,
+              ${plano(`concat_ws(' ',
+                CASE WHEN u.role = 'docente' AND COALESCE(p.titular, '') = '' THEN 'Docente de Edvanta' ELSE p.titular END,
+                CASE WHEN p.visible THEN (SELECT string_agg(e.cargo || ' ' || e.organizacion, ' ') FROM aula_perfil_experiencia e WHERE e.user_id = u.id) END,
+                (SELECT c.n FROM unnest($2::text[], $3::text[]) AS c(k, n) WHERE c.k = p.carrera_objetivo))`)} AS texto,
+              EXISTS (SELECT 1 FROM aula_seguimientos s WHERE s.seguidor_id = $1 AND s.seguido_id = u.id) AS lo_sigo
+         FROM aula_users u LEFT JOIN aula_perfiles p ON p.user_id = u.id
+        WHERE u.id <> $1 AND u.deleted_at IS NULL AND u.status = 'active' AND ${esColegaSql()}
+     )`;
 
-  const yo = await one(db, 'SELECT visible FROM aula_perfiles WHERE user_id = $1', [user.id]);
-  const todas = filas.map((f) => {
-    const titular = f.role === 'docente' ? (f.titular || 'Docente de Edvanta') : (f.titular || '');
-    return { ...f, titular, texto: sinTildes(`${titular} ${f.experiencia || ''} ${CARRERAS[f.carrera_objetivo] || ''}`) };
-  });
-  const delGrupo = ver === 'siguiendo' ? todas.filter((f) => f.lo_sigo) : todas;
-  const buscadas = q
-    ? delGrupo.filter((f) => {
-      const donde = `${sinTildes(`${f.first_name || ''} ${f.last_name || ''} ${f.ciudad || ''}`)} ${f.texto}`;
-      return q.split(/\s+/).every((t) => donde.includes(t));
-    })
-    : delGrupo;
-  const conteos = Object.fromEntries(AREAS_COLEGAS.map((a) => [a.clave, buscadas.filter((f) => enArea(f, a)).length]));
-  const elegidas = area ? buscadas.filter((f) => enArea(f, area)) : buscadas;
+  // Lo que filtran la pestaña y la búsqueda; el área va aparte, para contar cada una.
+  // Cada consulta lleva solo los parámetros que usa.
+  const palabras = q.split(/\s+/).filter(Boolean).slice(0, 8);
+  const armar = () => {
+    const params = [user.id, Object.keys(CARRERAS), Object.values(CARRERAS)];
+    const filtros = [];
+    if (ver === 'siguiendo') filtros.push('b.lo_sigo');
+    if (palabras.length) {
+      params.push(palabras.map(comoPatron));
+      filtros.push(`(b.quien || ' ' || b.texto) LIKE ALL($${params.length}::text[])`);
+    }
+    const deArea = area ? condicionDeArea(area, params) : 'TRUE';
+    return { params, filtros, deArea };
+  };
+
+  const r = armar();
+  const conteosSql = AREAS_COLEGAS.map((a) => `count(*) FILTER (WHERE ${condicionDeArea(a, r.params)})::int AS "${a.clave}"`);
+  const resumen = await one(
+    db,
+    `${base}
+     SELECT count(*) FILTER (WHERE ${r.deArea})::int AS total, ${conteosSql.join(', ')},
+            (SELECT count(*)::int FROM b WHERE b.lo_sigo) AS siguiendo
+       FROM b ${r.filtros.length ? `WHERE ${r.filtros.join(' AND ')}` : ''}`,
+    r.params,
+  );
+  const paginas = Math.max(1, Math.ceil(resumen.total / POR_PAGINA_COLEGAS));
 
   // Primero lo que tienes en común y los perfiles completos; luego los más seguidos.
-  const puntos = (f) => (f.misma_carrera ? 2 : 0) + (f.foto_id ? 1 : 0) + (f.portada_id || f.portada_lista ? 0.5 : 0)
-    + (f.titular ? 0.5 : 0) + Math.log10(1 + f.seguidores);
-  const ordenadas = [...elegidas].sort((a, b) => puntos(b) - puntos(a) || b.id - a.id);
-  const paginas = Math.max(1, Math.ceil(ordenadas.length / POR_PAGINA_COLEGAS));
+  const f = armar();
+  const filas = await many(
+    db,
+    `${base}
+     SELECT b.*,
+            (CASE WHEN b.carrera_objetivo IS NOT NULL AND b.carrera_objetivo = (SELECT carrera_objetivo FROM aula_perfiles WHERE user_id = $1) THEN 2 ELSE 0 END
+             + CASE WHEN b.visible AND b.foto_id IS NOT NULL THEN 1 ELSE 0 END
+             + CASE WHEN b.visible THEN 0.5 ELSE 0 END
+             + CASE WHEN COALESCE(b.titular, '') <> '' THEN 0.5 ELSE 0 END
+             + log(1 + COALESCE(s.n, 0))) AS puntos
+       FROM b
+       LEFT JOIN (SELECT seguido_id, count(*) AS n FROM aula_seguimientos GROUP BY seguido_id) s ON s.seguido_id = b.id
+      WHERE ${[...f.filtros, f.deArea].join(' AND ')}
+      ORDER BY puntos DESC, b.id DESC
+      LIMIT ${POR_PAGINA_COLEGAS} OFFSET ${(pagina - 1) * POR_PAGINA_COLEGAS}`,
+    f.params,
+  );
 
   return {
     ver,
     area: area?.clave || null,
     q: consulta.q ? String(consulta.q).slice(0, 80) : '',
-    total: ordenadas.length,
+    total: resumen.total,
     pagina,
     paginas,
-    siguiendo: todas.filter((f) => f.lo_sigo).length,
-    // Si quien mira tiene el perfil oculto, sus colegas no lo encuentran aquí.
-    yoVisible: Boolean(yo?.visible),
-    areas: AREAS_COLEGAS.map((a) => ({ clave: a.clave, nombre: a.nombre, total: conteos[a.clave] })),
-    items: ordenadas.slice((pagina - 1) * POR_PAGINA_COLEGAS, pagina * POR_PAGINA_COLEGAS).map((f) => ({
-      id: f.id,
+    siguiendo: resumen.siguiendo,
+    areas: AREAS_COLEGAS.map((a) => ({ clave: a.clave, nombre: a.nombre, total: resumen[a.clave] })),
+    items: filas.map((f) => ({
+      id: Number(f.id),
       nombre: nombrePublico({ nombre: f.first_name, apellido: f.last_name, visible: true }),
       iniciales: iniciales(f.first_name, f.last_name),
-      foto: f.foto_id ?? null,
-      portadaId: f.portada_id ?? null,
-      portadaLista: !f.portada_id && PORTADAS_LISTAS.includes(f.portada_lista) ? f.portada_lista : null,
-      titular: f.titular,
+      foto: f.visible ? (f.foto_id ?? null) : null,
+      portadaId: f.visible ? (f.portada_id ?? null) : null,
+      portadaLista: (!f.visible || !f.portada_id) && PORTADAS_LISTAS.includes(f.portada_lista) ? f.portada_lista : null,
+      titular: f.role === 'docente' ? (f.titular || 'Docente de Edvanta') : (f.titular || ''),
       ciudad: f.ciudad || '',
-      disponible: Boolean(f.disponible),
+      disponible: Boolean(f.visible && f.disponible),
+      perfilCompleto: f.visible,
       loSigo: f.lo_sigo,
     })),
   };

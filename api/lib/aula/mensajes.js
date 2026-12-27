@@ -5,9 +5,9 @@
  *  Diseño «Red de Químicos Farmacéuticos», página 11. Reglas:
  *
  *  - Una conversación por pareja, solo texto (hasta 2000 caracteres).
- *  - Se le escribe a quien tiene el perfil visible o a quien te sigue.
- *    A quien tiene el perfil oculto y no te sigue no se le encuentra
- *    aquí: responde «no encontramos», igual que su perfil.
+ *  - Se le escribe a cualquier participante o docente con cuenta activa
+ *    (las cuentas de administración y de empresa, si se dejan ver o te
+ *    siguen). La foto solo se muestra si esa persona hizo visible su perfil.
  *  - Mientras la otra persona no responda, quien empezó la conversación
  *    puede dejar hasta tres mensajes. Así nadie llena una bandeja ajena.
  *  - Quien bloquea deja de recibir mensajes de esa persona y tampoco le
@@ -18,7 +18,7 @@
  *    mensaje que alguien reporta (reportes_de_contenido, tipo 'mensaje').
  * ============================================================
  */
-import { nombrePublico, reportar, retirar } from './comunidad.js';
+import { nombrePublico, reportar, retirar, ROLES_DE_COLEGA } from './comunidad.js';
 import { many, one } from './db.js';
 import { badRequest, bogotaDayStart, bogotaYmd, notFound, str, tooMany } from './http.js';
 import { notify } from './notify.js';
@@ -41,7 +41,7 @@ function persona(f) {
     id: Number(f.id),
     nombre: nombrePublico({ nombre: f.first_name, apellido: f.last_name, visible: true }),
     iniciales: iniciales(f.first_name, f.last_name),
-    foto: f.foto_id ?? null,
+    foto: f.visible ? (f.foto_id ?? null) : null,
     titular: f.role === 'docente' ? (f.titular || 'Docente de Edvanta') : (f.titular || ''),
     cerrada: false,
   };
@@ -74,8 +74,9 @@ async function estado(db, user, otroId) {
     [user.id, otroId],
   );
   const conv = f && await one(db, 'SELECT * FROM aula_conversaciones WHERE user_a = $1 AND user_b = $2', [a, b]);
-  // Sin conversación, a quien no se deja ver ni te sigue no se le encuentra.
-  if (!f || (!conv && (f.deleted_at || f.status !== 'active' || !(f.visible || f.me_sigue)))) {
+  // Sin conversación, a una cuenta cerrada no se le encuentra; a una de
+  // administración o de empresa, solo si se deja ver o te sigue.
+  if (!f || (!conv && (f.deleted_at || f.status !== 'active' || !(ROLES_DE_COLEGA.includes(f.role) || f.visible || f.me_sigue)))) {
     throw notFound('No encontramos a esa persona.');
   }
 
@@ -107,7 +108,7 @@ export async function bandeja(db, user) {
         WHERE c.user_a = $1 OR c.user_b = $1
      )
      SELECT mias.id, mias.ultimo_at, mias.otro_id,
-            u.id AS uid, u.first_name, u.last_name, u.role, u.status, u.deleted_at, p.foto_id, p.titular,
+            u.id AS uid, u.first_name, u.last_name, u.role, u.status, u.deleted_at, p.foto_id, p.titular, COALESCE(p.visible, FALSE) AS visible,
             ult.cuerpo, ult.user_id AS ultimo_autor, ult.retirado_at, ult.created_at AS ultimo_creado,
             (SELECT count(*)::int FROM aula_mensajes x
               WHERE x.conversacion_id = mias.id AND x.user_id <> $1 AND x.id > mias.mi_leido AND x.retirado_at IS NULL) AS sin_leer,
@@ -125,18 +126,18 @@ export async function bandeja(db, user) {
   // «Escríbele a alguien más»: a quienes sigues o te siguen y todavía no les escribes.
   const sugeridos = await many(
     db,
-    `SELECT u.id, u.first_name, u.last_name, u.role, u.status, u.deleted_at, p.foto_id, p.titular, max(s.created_at) AS desde
+    `SELECT u.id, u.first_name, u.last_name, u.role, u.status, u.deleted_at, p.foto_id, p.titular,
+            COALESCE(p.visible, FALSE) AS visible, max(s.created_at) AS desde
        FROM aula_seguimientos s
        JOIN aula_users u ON u.id = CASE WHEN s.seguidor_id = $1 THEN s.seguido_id ELSE s.seguidor_id END
-       JOIN aula_perfiles p ON p.user_id = u.id
+       LEFT JOIN aula_perfiles p ON p.user_id = u.id
       WHERE (s.seguidor_id = $1 OR s.seguido_id = $1)
         AND u.deleted_at IS NULL AND u.status = 'active'
-        AND (p.visible OR s.seguido_id = $1)
         AND NOT EXISTS (SELECT 1 FROM aula_conversaciones c
                          WHERE (c.user_a = $1 AND c.user_b = u.id) OR (c.user_b = $1 AND c.user_a = u.id))
         AND NOT EXISTS (SELECT 1 FROM aula_bloqueos k
                          WHERE (k.user_id = $1 AND k.bloqueado_id = u.id) OR (k.user_id = u.id AND k.bloqueado_id = $1))
-      GROUP BY u.id, p.foto_id, p.titular
+      GROUP BY u.id, p.foto_id, p.titular, p.visible
       ORDER BY desde DESC
       LIMIT 8`,
     [user.id],

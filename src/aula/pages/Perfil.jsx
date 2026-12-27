@@ -49,7 +49,7 @@ function MisEstadisticas() {
   const filas = [
     {
       to: '/aula/muro/estadisticas?ver=visitas&dias=7', Icono: Users, cifra: plural(d.visitasPerfil, 'visualización del perfil', 'visualizaciones del perfil'),
-      texto: d.perfilVisible ? 'Descubre quién llega a tu perfil y desde dónde.' : 'Tu perfil está oculto: hazlo visible para que te encuentren.',
+      texto: d.perfilVisible ? 'Descubre quién llega a tu perfil y desde dónde.' : 'Tu trayectoria está oculta: hazla visible para que tus colegas vean tu foto y tu experiencia.',
     },
     { to: '/aula/muro/estadisticas?dias=7', Icono: BarChart3, cifra: plural(d.impresiones, 'impresión de publicaciones', 'impresiones de publicaciones'), texto: 'Mira cómo rinden tus publicaciones.' },
     {
@@ -142,7 +142,9 @@ function Visibilidad({ perfil, alGuardar }) {
       <Interruptor
         activo={perfil.visible} disabled={ocupado}
         titulo={perfil.visible ? 'Visible para tus colegas' : 'Oculto'}
-        detalle={perfil.visible ? 'Ven tu nombre completo, tu foto, tu portada y tu trayectoria' : 'En el muro sales con tu nombre e inicial, sin foto'}
+        detalle={perfil.visible
+          ? 'Ven tu nombre completo, tu foto, tu portada y tu trayectoria'
+          : 'En Colegas apareces con tu nombre, titular y ciudad, y te pueden seguir y escribir. Tu foto y tu trayectoria no se muestran'}
         alCambiar={(visible) => correr(() => alGuardar({ visible }))}
       />
       <Falla>{error}</Falla>
@@ -170,7 +172,7 @@ function Nivel({ datos, alPaso }) {
   );
 }
 
-/** «Más perfiles para ti»: personas con perfil visible a quienes todavía no sigues. */
+/** «Más perfiles para ti»: personas a quienes todavía no sigues. */
 function MasPerfiles({ sin, titulo = 'Más perfiles para ti' }) {
   const lista = useAsync(({ signal }) => get('/red/sugerencias', { signal }), []);
   const [seguidos, setSeguidos] = useState({});
@@ -352,7 +354,7 @@ export default function Perfil() {
                       {!d.perfil.visible && (
                         <div className="pf-caja pf-caja-o">
                           <EyeOff className="i" aria-hidden="true" />
-                          <div><b>Tu perfil está oculto</b><span>Solo tú ves tu foto, tu portada y tu trayectoria. En el muro sales con tu nombre e inicial.</span></div>
+                          <div><b>Tu perfil está oculto</b><span>Solo tú ves tu foto, tu portada y tu trayectoria. En Colegas apareces con tu nombre, titular y ciudad; en el muro, con tu nombre e inicial.</span></div>
                           <button type="button" className="rs-btn g pf-bs" disabled={disponibilidad.ocupado} onClick={() => disponibilidad.correr(async () => { await guardar({ visible: true }); toast.success('Tu perfil ya es visible para tus colegas.'); })}>Hacerlo visible</button>
                         </div>
                       )}
@@ -402,7 +404,7 @@ export default function Perfil() {
 
 /* ── El perfil de un colega ───────────────────────────────── */
 
-/** El perfil de otra persona, solo si lo activó. */
+/** El perfil de otra persona: completo si lo hizo visible; si no, lo básico para seguirla y escribirle. */
 export function PerfilDeColega() {
   const { id } = useParams();
   const [q, setQ] = useSearchParams();
@@ -410,7 +412,7 @@ export function PerfilDeColega() {
   const deDonde = new URLSearchParams([['origen', q.get('origen')], ['desde', q.get('desde')]].filter(([, v]) => v)).toString();
   const colega = useAsync(({ signal }) => get(`/perfil/${id}${deDonde ? `?${deDonde}` : ''}`, { signal }), [id]);
   if (colega.error?.status === 404) {
-    return <main className="bd pf-pag"><Vacio icono={UserRound} titulo="Este perfil no está disponible" accion={<Link className="btn o" to="/aula/muro">Volver al muro</Link>}>La persona lo tiene privado o ya no está en el aula.</Vacio></main>;
+    return <main className="bd pf-pag"><Vacio icono={UserRound} titulo="Este perfil no está disponible" accion={<Link className="btn o" to="/aula/muro">Volver al muro</Link>}>Puede que esa cuenta ya no esté en el aula.</Vacio></main>;
   }
   if (q.get('ver') === 'actividad' && colega.data) {
     return <main className="bd pf-pag"><TodaLaActividad autor={colega.data.id} nombre={colega.data.nombre} alVolver={() => setQ({})} /></main>;
@@ -453,13 +455,22 @@ function Colega({ d, alCambiar, alVerTodo }) {
             <div className="pf-caja"><Target className="i" aria-hidden="true" /><div><b>Disponible para oportunidades</b><span>Recibe propuestas de trabajo o de práctica.</span></div></div>
           )}
         />
-        <AcercaDe texto={d.sobreMi} />
-        <Actividad autorId={d.id} seguidores={red.seguidores} nombre={d.nombre} alVerTodo={alVerTodo} />
-        <Experiencia items={d.experiencia || []} />
-        <Educacion items={d.educacion || []} />
-        <Licencias certificados={d.certificados} constancias={d.constancias} />
-        <Aptitudes items={d.aptitudes || []} perfilId={d.id} alCambiar={cambiarAptitud} />
-        <Idiomas items={d.idiomas || []} />
+        {d.limitado ? (
+          <section className="cd pf-limitado" aria-label="Trayectoria">
+            <p><b>{d.nombre}</b> todavía no muestra su trayectoria: experiencia, estudios y certificados.</p>
+            <p>Puedes seguirle y escribirle desde aquí.</p>
+          </section>
+        ) : (
+          <>
+            <AcercaDe texto={d.sobreMi} />
+            <Actividad autorId={d.id} seguidores={red.seguidores} nombre={d.nombre} alVerTodo={alVerTodo} />
+            <Experiencia items={d.experiencia || []} />
+            <Educacion items={d.educacion || []} />
+            <Licencias certificados={d.certificados} constancias={d.constancias} />
+            <Aptitudes items={d.aptitudes || []} perfilId={d.id} alCambiar={cambiarAptitud} />
+            <Idiomas items={d.idiomas || []} />
+          </>
+        )}
       </div>
       <aside className="pf-lado" aria-label="Más perfiles">
         <MasPerfiles sin={d.id} />
