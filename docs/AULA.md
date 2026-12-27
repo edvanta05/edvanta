@@ -186,7 +186,7 @@ textos.
 cursos, avance, atrasos, equipo en CSV (una fila por inscripción, separado
 por punto y coma) y sus materiales de campo. El equipo de la empresa ve los
 materiales en `/aula/materiales`. Migración 296; reglas en
-`api/lib/aula/empresarial.js` y `api/lib/aula/materiales.js`.
+`api/routes/aula/empresarial.js` y `api/lib/aula/materiales.js`.
 
 - **Piezas**: cada una es de una empresa y dice qué se puede hacer con ella
   (mostrar, imprimir, correo, WhatsApp, redes). Lo que no se marca aparece
@@ -203,7 +203,7 @@ materiales en `/aula/materiales`. Migración 296; reglas en
 - API del equipo: `GET /me/materiales`, `GET|POST /me/materiales/solicitudes`.
 - API de administración, bajo `/admin/empresarial`: `GET /?q=`, `GET /:id`,
   `GET /:id/equipo.csv`, `GET|POST /:id/materiales`,
-  `PUT|DELETE /:id/materiales/:pieza`, `GET /solicitudes-material`,
+  `PATCH|DELETE /materiales/:materialId`, `GET /solicitudes-material`,
   `PATCH /solicitudes-material/:id`.
 
 ### Archivos

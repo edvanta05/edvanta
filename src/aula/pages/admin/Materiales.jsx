@@ -4,7 +4,7 @@
  */
 import { useRef, useState } from 'react';
 import { FolderOpen, Inbox, MessageSquareReply, Pencil, Plus, Trash2 } from 'lucide-react';
-import { del, get, patch, post, put } from '../../api';
+import { del, get, patch, post } from '../../api';
 import { useAsync } from '../../hooks';
 import { fmtDate, plural } from '../../labels';
 import { CANALES, ESTADOS_PEDIDO, FORMATOS, PUBLICOS, TIPOS } from '../../materiales';
@@ -53,8 +53,7 @@ function Pieza({ pieza, companyId, onClose, onSaved }) {
     const { file, ...resto } = form;
     const body = { ...resto, fileId: file?.id || null, validUntil: form.validUntil || null };
     try {
-      const ruta = `/admin/empresarial/${companyId}/materiales`;
-      onSaved(pieza ? await put(`${ruta}/${pieza.id}`, body) : await post(ruta, body));
+      onSaved(pieza ? await patch(`/admin/empresarial/materiales/${pieza.id}`, body) : await post(`/admin/empresarial/${companyId}/materiales`, body));
       onClose();
     } catch (err) { setError(err); setBusy(false); }
   };
@@ -134,7 +133,7 @@ export function Piezas({ companyId }) {
         onSaved={(m) => { lista.reload(); toast.success(`Pieza «${m.title}» guardada.`); }} />}
       <ConfirmDialog open={Boolean(borrando)} onClose={() => setBorrando(null)} tone="danger" title={`¿Eliminar «${borrando?.title}»?`}
         description="El equipo deja de verla de inmediato. Para conservarla en esta lista, cámbiala a «Retirada»." confirmLabel="Eliminar pieza"
-        onConfirm={async () => { await del(`/admin/empresarial/${companyId}/materiales/${borrando.id}`); lista.reload(); toast.success('Pieza eliminada.'); }} />
+        onConfirm={async () => { await del(`/admin/empresarial/materiales/${borrando.id}`); lista.reload(); toast.success('Pieza eliminada.'); }} />
     </Card>
   );
 }
@@ -155,7 +154,7 @@ function Responder({ pedido, onClose, onSaved }) {
       <form id="aula-pedido" onSubmit={guardar} noValidate className="flex flex-col gap-4">
         {general && <Alert tone="danger">{general}</Alert>}
         <Select label="Estado" value={form.status} error={fields.status} onChange={(e) => setForm({ ...form, status: e.target.value })} options={opciones(ESTADOS_PEDIDO)} />
-        <TextArea label="Respuesta" rows={4} maxLength={1500} value={form.response} error={fields.response} onChange={(e) => setForm({ ...form, response: e.target.value })} hint="Obligatoria si el pedido se rechaza." />
+        <TextArea label="Respuesta" rows={4} maxLength={1200} value={form.response} error={fields.response} onChange={(e) => setForm({ ...form, response: e.target.value })} hint="Obligatoria si el pedido se rechaza." />
       </form>
     </Modal>
   );

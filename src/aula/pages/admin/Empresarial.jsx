@@ -31,7 +31,7 @@ const AVANCE = {
     </div>
   ) : <span className="text-xs text-[var(--aula-muted)]">Sin inscripciones</span>),
 };
-const INGRESO = { key: 'ultimo_ingreso', header: 'Último ingreso', render: (r) => (r.ultimo_ingreso ? fmtDate(r.ultimo_ingreso) : 'Sin ingresos') };
+const INGRESO = { key: 'ultima_actividad', header: 'Última actividad', render: (r) => (r.ultima_actividad ? fmtDate(r.ultima_actividad) : 'Sin actividad') };
 const Doble = ({ titulo, detalle }) => (
   <div className="min-w-0">
     <p className="font-semibold">{titulo}</p>
@@ -46,20 +46,20 @@ const EMPRESAS = [
   },
   numero('personas', 'Personas'),
   { key: 'cursos', header: 'Cursos privados', align: 'right', render: (r) => <span className="tabular-nums">{r.cursos_publicados} de {r.cursos_privados} publicados</span> },
-  AVANCE, numero('completados', 'Completados'), ATRASADOS, INGRESO,
+  AVANCE, numero('completados', 'Completados'), ATRASADOS, numero('certificados', 'Certificados'), INGRESO,
 ];
 const CURSOS = [
   {
     key: 'title', header: 'Curso',
-    render: (r) => <Doble titulo={<Link to={`/aula/admin/cursos/${r.id}`} className="hover:text-[var(--aula-primary)]">{r.title}</Link>} detalle={r.kind === 'empresa' ? 'Privado' : 'Abierto'} />,
+    render: (r) => <Doble titulo={<Link to={`/aula/admin/cursos/${r.id}`} className="hover:text-[var(--aula-primary)]">{r.title}</Link>} detalle={r.kind === 'empresa' ? 'Privado' : 'Edvanta'} />,
   },
   { key: 'status', header: 'Estado', render: (r) => <Badge tone={COURSE_STATUS[r.status]?.tone}>{COURSE_STATUS[r.status]?.label}</Badge> },
   numero('inscripciones', 'Inscritos'), AVANCE, numero('completados', 'Completados'), ATRASADOS,
 ];
 const PERSONAS = [
   {
-    key: 'nombre', header: 'Persona',
-    render: (r) => <Doble titulo={<Link to={`/aula/admin/participantes/${r.id}`} className="hover:text-[var(--aula-primary)]">{r.nombre}</Link>} detalle={[r.job_title, r.email].filter(Boolean).join(' · ')} />,
+    key: 'first_name', header: 'Persona',
+    render: (r) => <Doble titulo={<Link to={`/aula/admin/participantes/${r.id}`} className="hover:text-[var(--aula-primary)]">{r.first_name} {r.last_name}</Link>} detalle={[r.job_title, r.email, r.grupos].filter(Boolean).join(' · ')} />,
   },
   { key: 'status', header: 'Cuenta', render: (r) => <StatusBadge kind="user" status={r.status} /> },
   numero('inscripciones', 'Cursos'), AVANCE, numero('completados', 'Completados'), ATRASADOS, INGRESO,

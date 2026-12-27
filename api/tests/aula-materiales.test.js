@@ -42,13 +42,12 @@ describe('aula · archivos, vigencia y avisos de los materiales', () => {
     expect((await ana.client.get('/me/materiales')).data.items).toEqual([]);
     expect((await ana.client.get(`/files/${archivo.id}/meta`)).status).toBe(404);
 
-    await a.put(`${piezas}/${id}`, { ...base, fileId: archivo.id, status: 'publicado', allowDownload: false });
+    await a.patch(`/admin/empresarial/materiales/${id}`, { ...base, fileId: archivo.id, status: 'publicado', allowDownload: false });
     const { items: [pieza] } = (await ana.client.get('/me/materiales')).data;
     expect(pieza.canales).toEqual({ mostrar: true, imprimir: false, correo: false, mensajeria: false, redes: false });
     expect((await ana.client.get('/auth/me')).data.user.materiales).toBe(true);
     expect((await ana.client.raw('GET', `/files/${archivo.id}`)).status).toBe(200);
     expect((await ana.client.raw('GET', `/files/${archivo.id}?download=1`)).status).toBe(403);
-    expect((await a.put(`/admin/empresarial/${sur.id}/materiales/${id}`, { ...base, fileId: archivo.id })).status).toBe(404);
     expect((await sara.client.get('/me/materiales')).data.items).toEqual([]);
     expect((await sara.client.get(`/files/${archivo.id}/meta`)).status).toBe(404);
   });
@@ -57,15 +56,35 @@ describe('aula · archivos, vigencia y avisos de los materiales', () => {
     const hoy = bogotaYmd(new Date());
     const fin = bogotaDayEnd(hoy).getTime();
     const vigente = { ...base, fileId: archivo.id, status: 'publicado', validUntil: hoy };
-    expect((await a.put(`${piezas}/${id}`, vigente)).status).toBe(200);
+    expect((await a.patch(`/admin/empresarial/materiales/${id}`, vigente)).status).toBe(200);
     t.clock.current = new Date(fin - 1000);
     expect((await ana.client.get('/me/materiales')).data.items[0].validUntil).toBe(hoy);
     t.clock.current = new Date(fin + 1000);
     expect((await ana.client.get('/me/materiales')).data.items).toEqual([]);
     expect((await ana.client.get(`/files/${archivo.id}/meta`)).status).toBe(404);
     expect((await a.get(piezas)).data.items[0].expired).toBe(true);
-    expect((await a.put(`${piezas}/${id}`, vigente)).data.error.field).toBe('validUntil');
+    expect((await a.patch(`/admin/empresarial/materiales/${id}`, vigente)).data.error.field).toBe('validUntil');
+    // Retirarla sí se puede, y un cambio parcial conserva lo demás.
+    const retirada = await a.patch(`/admin/empresarial/materiales/${id}`, { status: 'retirado' });
+    expect(retirada.data).toMatchObject({ status: 'retirado', title: base.title, validUntil: hoy, fileId: archivo.id });
     t.clock.current = null;
+  });
+
+  it('el CSV no ejecuta fórmulas ni incluye cursos eliminados, y la descarga queda en la bitácora', async () => {
+    const curso = async (title, borrado) => (await t.db.query(
+      "INSERT INTO aula_courses (kind, title, status, deleted_at) VALUES ('edvanta', $1, 'publicado', $2) RETURNING id", [title, borrado],
+    )).rows[0].id;
+    for (const id of [await curso('Farmacovigilancia', null), await curso('Eliminado', new Date())]) {
+      await t.db.query('INSERT INTO aula_enrollments (course_id, user_id, progress_pct) VALUES ($1, $2, 20)', [id, beto.id]);
+    }
+    const csv = (await a.get(`/admin/empresarial/${norte.id}/equipo.csv`)).data;
+    expect(csv).toContain("'=Beto;");
+    expect(csv).toContain('Farmacovigilancia;Edvanta;No iniciado;20 %');
+    expect(csv).not.toContain('Eliminado');
+    expect((await a.get(`/admin/empresarial?q=norte`)).data.items[0].inscripciones).toBe(1);
+    expect((await a.get('/admin/empresarial/abc')).status).toBe(400);
+    const { rows } = await t.db.query("SELECT 1 FROM aula_audit_log WHERE action = 'reporte.exportar' AND company_id = $1", [norte.id]);
+    expect(rows).toHaveLength(1);
   });
 
   it('recibe el pedido, lo responde y avisa a quien lo hizo', async () => {

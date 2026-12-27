@@ -44,7 +44,7 @@ export const AUDIT_ACTIONS = {
   'material.crear': 'Material de campo creado',
   'material.editar': 'Material de campo editado',
   'material.eliminar': 'Material de campo eliminado',
-  'material.pedido': 'Pedido de material atendido',
+  'material.solicitud': 'Solicitud de material respondida',
   'reporte.exportar': 'Reporte exportado',
   'demo.eliminar': 'Datos demostrativos eliminados',
   'demo.crear': 'Datos demostrativos creados',

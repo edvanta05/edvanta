@@ -10,8 +10,6 @@ import { many, one } from './db.js';
 import {
   badRequest, bogotaYmd, bool, calendarDate, conflict, id as idField, int, notFound, oneOf, str,
 } from './http.js';
-import { audit } from './audit.js';
-import { empresaPorId } from './empresarial.js';
 import { notify } from './notify.js';
 
 export const CANALES = ['mostrar', 'imprimir', 'correo', 'mensajeria', 'redes'];
@@ -29,7 +27,8 @@ export const PIEZA_AL_ALCANCE = (user, hoy) => `
                WHERE u.id = ${user} AND u.deleted_at IS NULL AND co.id = m.company_id
                  AND co.status = 'activa' AND co.deleted_at IS NULL)`;
 
-const pieza = (r) => ({
+/** Lo que ve el equipo; con `admin`, además el estado y el archivo. */
+export const publicMaterial = (r, { admin = false, now = new Date() } = {}) => ({
   id: r.id,
   product: r.product,
   kind: r.kind,
@@ -44,9 +43,18 @@ const pieza = (r) => ({
   allowDownload: r.allow_download,
   canales: Object.fromEntries(CANALES.map((c) => [c, r[`can_${c}`]])),
   channelNote: r.channel_note,
+  extension: r.extension ?? null,
+  ...(admin && {
+    companyId: r.company_id,
+    status: r.status,
+    expired: Boolean(r.valid_until && r.valid_until < bogotaYmd(now)),
+    file: r.file_id ? { id: r.file_id, name: r.original_name, size: r.size_bytes } : null,
+    updatedAt: r.updated_at,
+  }),
 });
 
-const pedido = (r) => ({
+/** Una solicitud; en administración, con la persona y su empresa. */
+export const publicRequest = (r) => ({
   id: r.id,
   product: r.product,
   audience: r.audience,
@@ -57,6 +65,9 @@ const pedido = (r) => ({
   status: r.status,
   response: r.response,
   createdAt: r.created_at,
+  ...(r.user_email && {
+    companyId: r.company_id, companyName: r.company_name, userId: r.user_id, userName: r.user_name, userEmail: r.user_email,
+  }),
 });
 
 // ── Equipo de la empresa ────────────────────────────────────
@@ -90,14 +101,14 @@ export async function materialesPara(db, user, { now = new Date() } = {}) {
       ORDER BY m.product NULLS LAST, m.title, m.id`,
     [user.id, bogotaYmd(now)],
   );
-  return { empresa: (await suEmpresa(db, user))?.name ?? null, items: rows.map((r) => ({ ...pieza(r), extension: r.extension })) };
+  return { empresa: (await suEmpresa(db, user))?.name ?? null, items: rows.map((r) => publicMaterial(r)) };
 }
 
 const PEDIDOS = 'SELECT s.* FROM aula_material_requests s';
 
 export async function misPedidos(db, user) {
   const rows = await many(db, `${PEDIDOS} WHERE s.user_id = $1 ORDER BY s.created_at DESC, s.id DESC LIMIT 100`, [user.id]);
-  return { items: rows.map(pedido) };
+  return { items: rows.map(publicRequest) };
 }
 
 export async function pedirMaterial(db, user, body = {}, { now = new Date() } = {}) {
@@ -126,7 +137,7 @@ export async function pedirMaterial(db, user, body = {}, { now = new Date() } = 
      VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $9) RETURNING id`,
     [co.id, user.id, datos.product, datos.audience, datos.format, datos.quantity, datos.neededBy, datos.details, now],
   );
-  return pedido(await one(db, `${PEDIDOS} WHERE s.id = $1`, [id]));
+  return publicRequest(await one(db, `${PEDIDOS} WHERE s.id = $1`, [id]));
 }
 
 // ── Administración ──────────────────────────────────────────
@@ -160,10 +171,7 @@ function leerPieza(body = {}) {
   };
 }
 
-async function validar(tx, datos, now) {
-  if (datos.file_id && !(await one(
-    tx, "SELECT 1 FROM aula_files WHERE id = $1 AND purpose = 'material' AND status = 'listo' AND deleted_at IS NULL", [datos.file_id],
-  ))) throw badRequest('El archivo no terminó de subir. Súbelo de nuevo.', { field: 'fileId' });
+async function validar(db, datos, now) {
   if (!datos.file_id && !datos.external_url) throw conflict('Sube el archivo de la pieza o indica un enlace.', { field: 'fileId' });
   if ((datos.can_mensajeria || datos.can_redes) && !datos.channel_note) {
     throw conflict('Para permitir WhatsApp o redes, escribe en la nota quién lo autorizó y cuándo (Decreto 334 de 2022).', { field: 'channelNote' });
@@ -171,125 +179,93 @@ async function validar(tx, datos, now) {
   if (datos.status === 'publicado' && datos.valid_until && datos.valid_until < bogotaYmd(now)) {
     throw badRequest('Esa vigencia ya pasó. Cambia la fecha o deja la pieza sin publicar.', { field: 'validUntil' });
   }
+  if (datos.file_id && !(await one(
+    db, "SELECT 1 FROM aula_files WHERE id = $1 AND purpose = 'material' AND status = 'listo' AND deleted_at IS NULL", [datos.file_id],
+  ))) throw badRequest('El archivo no terminó de subir. Súbelo de nuevo.', { field: 'fileId' });
 }
 
-const ADMIN = `SELECT m.*, co.name AS company_name, f.original_name, f.size_bytes
-  FROM aula_field_materials m
-  JOIN aula_companies co ON co.id = m.company_id
-  LEFT JOIN aula_files f ON f.id = m.file_id`;
+const PIEZAS = `SELECT m.*, f.extension, f.original_name, f.size_bytes
+  FROM aula_field_materials m LEFT JOIN aula_files f ON f.id = m.file_id`;
 
-const piezaAdmin = (r, now) => ({
-  ...pieza(r),
-  companyId: r.company_id,
-  companyName: r.company_name,
-  status: r.status,
-  expired: Boolean(r.valid_until && r.valid_until < bogotaYmd(now)),
-  file: r.file_id ? { id: r.file_id, name: r.original_name, size: r.size_bytes } : null,
-  updatedAt: r.updated_at,
-});
-
-export async function listarPiezas(db, companyId, { now = new Date() } = {}) {
-  await empresaPorId(db, companyId);
-  const rows = await many(
+export async function listMaterials(db, companyId, { status } = {}) {
+  const estado = oneOf(status, 'status', 'El estado', ESTADOS_PIEZA, { optional: true });
+  return many(
     db,
-    `${ADMIN} WHERE m.deleted_at IS NULL AND m.company_id = $1
+    `${PIEZAS} WHERE m.deleted_at IS NULL AND m.company_id = $1 AND ($2::text IS NULL OR m.status = $2)
       ORDER BY m.product NULLS LAST, m.title, m.id LIMIT 1000`,
-    [companyId],
+    [companyId, estado],
   );
-  return { items: rows.map((r) => piezaAdmin(r, now)) };
 }
 
-async function leerUna(db, companyId, id, now) {
-  const r = await one(db, `${ADMIN} WHERE m.id = $1 AND m.company_id = $2 AND m.deleted_at IS NULL`, [id, companyId]);
+async function leerUna(db, id) {
+  const r = await one(db, `${PIEZAS} WHERE m.id = $1 AND m.deleted_at IS NULL`, [id]);
   if (!r) throw notFound('No encontramos esa pieza.');
-  return piezaAdmin(r, now);
+  return r;
 }
 
-export async function crearPieza(db, companyId, body, { actor, ip, now = new Date() }) {
+export async function createMaterial(db, companyId, body, { actor, now = new Date() }) {
   const datos = leerPieza(body);
-  return db.tx(async (tx) => {
-    const co = await empresaPorId(tx, companyId);
-    if (co.status !== 'activa') throw conflict('Esa empresa está inactiva. Actívala para agregarle materiales.');
-    await validar(tx, datos, now);
-    const cols = Object.keys(datos);
-    const { id } = await one(
-      tx,
-      `INSERT INTO aula_field_materials (company_id, created_by, created_at, updated_at, ${cols.join(', ')})
-       VALUES ($1, $2, $3, $3, ${cols.map((_, i) => `$${i + 4}`).join(', ')}) RETURNING id`,
-      [co.id, actor.id, now, ...Object.values(datos)],
-    );
-    const creada = await leerUna(tx, companyId, id, now);
-    await audit(tx, {
-      actor, ip, action: 'material.crear', entityType: 'material', entityId: id, companyId: co.id,
-      summary: `Material «${creada.title}» creado para «${co.name}» (${creada.status}).`, after: creada,
-    });
-    return creada;
-  });
+  await validar(db, datos, now);
+  const cols = Object.keys(datos);
+  const { id } = await one(
+    db,
+    `INSERT INTO aula_field_materials (company_id, created_by, created_at, updated_at, ${cols.join(', ')})
+     VALUES ($1, $2, $3, $3, ${cols.map((_, i) => `$${i + 4}`).join(', ')}) RETURNING id`,
+    [companyId, actor.id, now, ...Object.values(datos)],
+  );
+  return leerUna(db, id);
 }
 
-export async function editarPieza(db, companyId, id, body, { actor, ip, now = new Date() }) {
-  const datos = leerPieza(body);
+/** Cambia solo lo que llega. La empresa no cambia: una pieza es de un titular. */
+export async function updateMaterial(db, id, body, { now = new Date() } = {}) {
   return db.tx(async (tx) => {
-    const antes = await leerUna(tx, companyId, id, now);
+    await tx.query('SELECT 1 FROM aula_field_materials WHERE id = $1 FOR UPDATE', [id]);
+    const antes = publicMaterial(await leerUna(tx, id), { admin: true });
+    const datos = leerPieza({ ...antes, ...body, canales: { ...antes.canales, ...body?.canales } });
     await validar(tx, datos, now);
     const cols = Object.keys(datos);
     await tx.query(
       `UPDATE aula_field_materials SET updated_at = $2, ${cols.map((c, i) => `${c} = $${i + 3}`).join(', ')} WHERE id = $1`,
       [id, now, ...Object.values(datos)],
     );
-    const despues = await leerUna(tx, companyId, id, now);
-    await audit(tx, {
-      actor, ip, action: 'material.editar', entityType: 'material', entityId: id, companyId: antes.companyId,
-      summary: `Material «${despues.title}» de «${antes.companyName}» editado (${despues.status}).`, before: antes, after: despues,
-    });
-    return despues;
+    return leerUna(tx, id);
   });
 }
 
-export async function eliminarPieza(db, companyId, id, { actor, ip, now = new Date() }) {
-  return db.tx(async (tx) => {
-    const antes = await leerUna(tx, companyId, id, now);
-    await tx.query('UPDATE aula_field_materials SET deleted_at = $2, updated_at = $2 WHERE id = $1', [id, now]);
-    await audit(tx, {
-      actor, ip, action: 'material.eliminar', entityType: 'material', entityId: id, companyId: antes.companyId,
-      summary: `Material «${antes.title}» de «${antes.companyName}» eliminado.`, before: antes,
-    });
-  });
+/** Deja de verse, pero la fila se conserva. */
+export async function deleteMaterial(db, id, { now = new Date() } = {}) {
+  const row = await leerUna(db, id);
+  await db.query('UPDATE aula_field_materials SET deleted_at = $2, updated_at = $2 WHERE id = $1', [id, now]);
+  return row;
 }
 
-const PEDIDOS_ADMIN = `SELECT s.*, co.name AS company_name,
-    btrim(u.first_name || ' ' || u.last_name) AS person, u.email
+const SOLICITUDES = `SELECT s.*, co.name AS company_name, btrim(u.first_name || ' ' || u.last_name) AS user_name, u.email AS user_email
   FROM aula_material_requests s
   JOIN aula_companies co ON co.id = s.company_id
   JOIN aula_users u ON u.id = s.user_id`;
-const pedidoAdmin = (r) => ({
-  ...pedido(r), companyId: r.company_id, companyName: r.company_name, userId: r.user_id, userName: r.person, userEmail: r.email,
-});
 
-export async function listarPedidos(db, { status, companyId } = {}) {
-  const estado = oneOf(status, 'status', 'El estado', ESTADOS_PEDIDO, { optional: true });
-  const co = companyId ? idField(companyId, 'companyId', 'La empresa') : null;
-  const rows = await many(
+/** Primero las que faltan por cerrar, y entre ellas la fecha más cercana. */
+export async function listRequests(db, { companyId = null, status = null } = {}) {
+  return many(
     db,
-    `${PEDIDOS_ADMIN} WHERE ($1::text IS NULL OR s.status = $1) AND ($2::bigint IS NULL OR s.company_id = $2)
+    `${SOLICITUDES} WHERE ($1::text IS NULL OR s.status = $1) AND ($2::bigint IS NULL OR s.company_id = $2)
       ORDER BY (s.status IN ('nueva', 'en_proceso')) DESC, s.needed_by NULLS LAST, s.created_at DESC, s.id DESC LIMIT 500`,
-    [estado, co],
+    [status, companyId],
   );
-  return { items: rows.map(pedidoAdmin) };
 }
 
-export async function responderPedido(db, id, body = {}, { actor, ip, now = new Date() }) {
-  const status = oneOf(body.status, 'status', 'El estado', ESTADOS_PEDIDO);
-  const response = str(body.response, 'response', 'La respuesta', { max: 1500, optional: true });
-  if (status === 'rechazada' && !response) throw badRequest('Cuéntale a la persona por qué no se puede.', { field: 'response' });
+/** Responde la solicitud y le avisa a quien la hizo. */
+export async function answerRequest(db, id, { status, response }, { actor, now = new Date() }) {
+  const estado = oneOf(status, 'status', 'El estado', ESTADOS_PEDIDO);
+  if (estado === 'rechazada' && !response) throw badRequest('Cuéntale a la persona por qué no se puede.', { field: 'response' });
   return db.tx(async (tx) => {
-    const r = await one(tx, `${PEDIDOS_ADMIN} WHERE s.id = $1 FOR UPDATE OF s`, [id]);
-    if (!r) throw notFound('No encontramos ese pedido.');
-    const antes = pedidoAdmin(r);
-    if (antes.status === status && antes.response === response) return antes;
+    const r = await one(tx, `${SOLICITUDES} WHERE s.id = $1 FOR UPDATE OF s`, [id]);
+    if (!r) throw notFound('No encontramos esa solicitud.');
+    const antes = publicRequest(r);
+    if (antes.status === estado && antes.response === response) return antes;
     await tx.query(
       'UPDATE aula_material_requests SET status = $2, response = $3, answered_by = $4, updated_at = $5 WHERE id = $1',
-      [id, status, response, actor.id, now],
+      [id, estado, response, actor.id, now],
     );
     const que = antes.product ? `Tu pedido de material de ${antes.product}` : 'Tu pedido de material';
     await notify(tx, {
@@ -297,13 +273,8 @@ export async function responderPedido(db, id, body = {}, { actor, ip, now = new 
       title: {
         nueva: `${que} volvió a la lista`, en_proceso: `${que} está en proceso`,
         entregada: `${que} fue entregado`, rechazada: `${que} no se puede atender`,
-      }[status],
+      }[estado],
     });
-    const despues = { ...antes, status, response };
-    await audit(tx, {
-      actor, ip, action: 'material.pedido', entityType: 'pedido_material', entityId: id, companyId: antes.companyId,
-      summary: `Pedido de material de ${antes.userEmail} («${antes.companyName}»): ${status.replace('_', ' ')}.`, before: antes, after: despues,
-    });
-    return despues;
+    return { ...antes, status: estado, response };
   });
 }
