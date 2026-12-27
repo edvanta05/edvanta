@@ -62,3 +62,4 @@ contenido/voz/.cache/
 # Ebooks generados por scripts/ebooks/fabricar-ebooks.mjs: son productos
 # pagos y no se publican en el repositorio (ver docs/EBOOKS.md).
 salida/
+contenido/infografias/privado/

@@ -22,7 +22,8 @@ describe('infografías', () => {
     for (const datos of productos) {
       for (const pieza of datos.piezas) {
         for (const formato of pieza.formatos) {
-          const archivo = `public/img/infografias/${datos.producto}/${pieza.slug}-${formato}.webp`;
+          const base = datos.privado ? 'salida/infografias' : 'public/img/infografias';
+          const archivo = `${base}/${datos.producto}/${pieza.slug}-${formato}.webp`;
           if (!existsSync(path.join(RAIZ, archivo))) faltan.push(archivo);
         }
       }

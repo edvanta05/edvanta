@@ -43,6 +43,13 @@ export const TEMAS = {
   menta: { fondo: '#EAF5F4', textura: 'cuadricula', trama: 'rgba(31,102,108,0.10)', chip: '#1F666C', chipTexto: '#FFFFFF' },
   salmon: { fondo: '#FFE6E0', textura: 'puntos', trama: 'rgba(21,45,96,0.10)', chip: '#FFFFFF', chipTexto: '#152D60' },
   navy: { fondo: '#152D60', textura: 'puntos', trama: 'rgba(255,255,255,0.14)', chip: '#A9DBDE', chipTexto: '#152D60', oscuro: true },
+  /* Tema de la marca LIRATIDA. Solo para piezas de canal restringido. */
+  liratida: {
+    fondo: '#F6F5FB', textura: 'puntos', trama: 'rgba(51,40,119,0.08)',
+    chip: '#332877', chipTexto: '#FFFFFF', familia: 'liratida',
+    titulo: '#332877', tinta: '#2F3446', tinta2: '#4A4F5C', linea: '#E2E0EE',
+    cabeza: 'linear-gradient(120deg, #5A1F6E 0%, #332877 52%, #0371B0 100%)',
+  },
 };
 
 /** Acento de Edvanta: el que usan todas las piezas mientras no haya manual de marca. */
@@ -61,6 +68,31 @@ export const ACENTO_EDVANTA = {
  * tiene `canal: 'restringido'`.
  */
 export const PRODUCTOS = {
+  /**
+   * LIRATIDA de Pharmarket AI S.A.S.: material de marca, solo canal
+   * restringido. Los colores son los del sitio de marca y de la ficha
+   * comercial del titular; no se escriben de memoria.
+   */
+  liratida: {
+    molecula: 'LIRATIDA® (liraglutida) 6 mg/mL',
+    titulo: 'LIRATIDA',
+    titular: 'Pharmarket AI S.A.S.',
+    linea: 'Línea metabólica',
+    contacto: {
+      rotulo: 'Atención al profesional y farmacovigilancia',
+      telefono: '+57 315 310 6663',
+      sitio: 'pharmarket.co',
+      ciudad: 'Medellín, Colombia · Reg. San. INVIMA [N.º]',
+    },
+    acento: {
+      nombre: 'LIRATIDA',
+      origen: 'Tokens del sitio de marca de LIRATIDA y ficha comercial PM-CO-000001 de Pharmarket AI S.A.S., recibidas el 27-dic-2026.',
+      fuerte: '#332877',
+      medio: '#72277A',
+      suave: '#22C3B8',
+    },
+    nota: 'Reg. San. INVIMA por definir en el material del titular: las piezas llevan el pie tal como lo trae la ficha.',
+  },
   liraglutida: {
     molecula: 'Liraglutida',
     titulo: 'Liraglutida',

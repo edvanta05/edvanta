@@ -22,7 +22,8 @@ import { html } from './lib/plantilla.mjs';
 const require = createRequire(import.meta.url);
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const SALIDA = path.join(RAIZ, 'salida/infografias');
-const DESTINO = (producto) => path.join(RAIZ, 'public/img/infografias', producto);
+/** Lo abierto va a public/ y se versiona; lo de marca, a salida/, que no. */
+const DESTINO = (producto, privado) => path.join(RAIZ, privado ? 'salida/infografias' : 'public/img/infografias', producto);
 
 async function rendir({ datos, soloPieza, contacto }) {
   const { chromium } = require('playwright');
@@ -30,7 +31,7 @@ async function rendir({ datos, soloPieza, contacto }) {
   const producto = PRODUCTOS[datos.producto];
   const acento = acentoDe(datos.producto);
   const dirHtml = path.join(SALIDA, 'html', datos.producto);
-  const dirImg = DESTINO(datos.producto);
+  const dirImg = DESTINO(datos.producto, datos.privado);
   mkdirSync(dirHtml, { recursive: true });
   mkdirSync(dirImg, { recursive: true });
   const navegador = await chromium.launch();
@@ -113,7 +114,7 @@ if (fallos.length) {
 console.log(`${productos.length} producto(s) · ${productos.reduce((a, p) => a + p.piezas.length, 0)} piezas · datos correctos`);
 
 if (!args.includes('validar')) {
-  if (bandera('limpiar')) for (const p of productos) if (existsSync(DESTINO(p.producto))) rmSync(DESTINO(p.producto), { recursive: true });
+  if (bandera('limpiar')) for (const p of productos) if (existsSync(DESTINO(p.producto, p.privado))) rmSync(DESTINO(p.producto, p.privado), { recursive: true });
   let avisos = [];
   for (const datos of productos) {
     const r = await rendir({ datos, soloPieza: bandera('solo'), contacto: !!bandera('contacto') });

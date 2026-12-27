@@ -60,9 +60,26 @@ La escala tipográfica se ajusta sola: los márgenes de la lámina son fijos y l
 
 `datos` (de 2 a 4 cifras), `pasos` (hasta 7), `tarjetas`, `alerta` (lista con viñetas; `tono: 'peligro'` para urgencias), `regla` (una frase que no se puede olvidar), `tabla` y `escalera` (titulación). Cada pieza lleva de 1 a 5 bloques. `ancho: 'completo'` ocupa el ancho en los formatos de dos columnas.
 
-## Colores: por qué no se usa la paleta del laboratorio
+## Material de marca de un titular
 
-Karla pidió que las piezas de liraglutida llevaran «los colores del laboratorio». La fábrica deja el espacio preparado, pero **hoy ninguna pieza usa una paleta comercial**, por tres razones que conviene tener escritas:
+Cuando el laboratorio entrega su manual y su material aprobado, la pieza puede llevar su identidad. Eso no cambia dónde vive: **el material de marca no entra a este repositorio, que es público.**
+
+| Qué | Dónde |
+|---|---|
+| Mecanismo: acento del producto y tema de lámina | `contenido/infografias/marca.mjs`, versionado |
+| Contenido con la marca y sus mensajes | `contenido/infografias/privado/<producto>.mjs`, en `.gitignore` |
+| Piezas rendidas | `salida/infografias/<producto>/`, en `.gitignore` |
+| Entrega | Aula de la empresa, descarga con acceso controlado o el canal del titular |
+
+El control lo exige: un producto con `acento` propio solo admite piezas con `canal: 'restringido'`, y además solo las acepta si vienen de la carpeta privada.
+
+**LIRATIDA® de Pharmarket AI S.A.S.** es el primer caso. Su tema `liratida` usa los colores del sitio de marca y de la ficha comercial PM-CO-000001: morado `#332877`, magenta `#72277A`, turquesa `#22C3B8` y el degradado `#5A1F6E → #332877 → #0371B0`, con Poppins en los titulares y Plus Jakarta Sans en la lectura. Las fuentes se descargan a `salida/fuentes-marca/` y tampoco se versionan.
+
+Pendiente del titular: en todo el material recibido el registro aparece como «Reg. San. INVIMA [N.º]». Mientras no se complete, las piezas no pueden circular.
+
+## Colores: por qué las piezas abiertas no llevan la paleta del laboratorio
+
+Las piezas abiertas de liraglutida, las de pacientes y las de redes, **no llevan la paleta comercial**, por tres razones que conviene tener escritas:
 
 1. **El producto no tiene registro INVIMA.** El Decreto 334 de 2022, artículo 16.1, prohíbe divulgar información no aprobada en el registro sanitario. Mientras no exista registro, no hay marca que vestir.
 2. **El canal no lo permite.** El mismo decreto, artículo 11, restringe la publicidad de medicamentos de venta con fórmula a publicaciones dirigidas exclusivamente a profesionales, y la prohíbe en medios masivos, plataformas digitales, mensajería y redes sociales. Las piezas para pacientes y las de redes van por canales abiertos: ahí la pieza es educativa y nombra la molécula.
@@ -88,7 +105,8 @@ Mientras tanto, el acento es el verde azulado de Edvanta y el resto del color sa
 
 | Producto | Piezas | Estado |
 |---|---|---|
-| Liraglutida | 4 para pacientes y 2 para la carpeta de visita | **Borrador.** Falta la revisión clínica de Karla. |
+| Liraglutida, molécula | 4 para pacientes y 2 para la carpeta de visita | **Borrador.** Falta la revisión clínica de Karla. |
+| LIRATIDA®, marca | 4 para la visita médica, en la carpeta privada | **Borrador.** Falta la revisión del titular y el número de registro. |
 
 Las piezas de liraglutida toman sus datos de las clases ya escritas del curso para visitadores (`contenido/experiencias/liraglutida-visita-2/` y `liraglutida-visita-3/`) y de las fichas técnicas europeas publicadas por la AEMPS. En Colombia manda la información del registro sanitario de cada producto: esa comprobación sigue pendiente en el CUM del INVIMA.
 
