@@ -269,6 +269,23 @@ Puntos para la lectura clínica:
 - **Caso clínico.** La prevalencia de hipertermia maligna (alrededor de 1 por cada 98.000 anestesias) viene de una sola institución en Estados Unidos, y la mortalidad sin dantroleno, de casos publicados en China. No son datos colombianos.
 - Las imágenes incluyen un caso de toxicidad en una mujer de 95 años y un kit de emulsión lipídica; los pies aclaran a quién corresponden.
 
+## Sistema Nervioso Central, unidad 3 (27-dic-2026, sin publicar)
+
+Antiepilépticos. 3 de 7 clases. Faltan los nuevos antiepilépticos, la inducción e inhibición enzimática, la clase de seguridad (valproato y HLA-B*1502) y el caso integrador. La migración (284) se genera cuando se apruebe publicar.
+
+| Curso | Clase | Control automático | Lectura clínica de Karla | Audio |
+|---|---|---|---|---|
+| Sistema Nervioso Central, unidad 3 | Introducción a la unidad: epilepsia y principios del tratamiento antiepiléptico | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 3 | Mecanismos de acción y clasificación de los antiepilépticos | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 3 | Antiepilépticos clásicos y monitorización de niveles plasmáticos | Pasa | Pendiente | Pendiente |
+
+Puntos para la lectura clínica:
+
+- **Introducción.** La prevalencia mundial, los patrones horarios de las crisis y la cifra de un tercio de epilepsia resistente vienen de una revisión de 2026. La retirada brusca que precipita crisis y la medición de niveles para verificar cumplimiento salen de la ficha de Tegretol.
+- **Mecanismos.** Las cuatro dianas y los medicamentos de cada grupo vienen de dos revisiones (2024 y 2026). La idea de no repetir mecanismo al combinar se presenta como principio orientador, no como regla demostrada: la propia revisión lo plantea como pregunta abierta. El riesgo de pensamientos suicidas con antiepilépticos sale de la ficha de levetiracetam.
+- **Clásicos.** La cinética saturable, el efecto del alcohol, los metabolizadores lentos, la higiene bucal, el 8 % de diferencia entre sal sódica y forma ácida y los efectos cardiacos salen de la ficha de Epanutin. **La clase no da rangos de concentraciones plasmáticas**: no se abrió ninguna fuente con esas cifras.
+- Falta contrastar con los insertos del INVIMA y revisar qué presentaciones de fenitoína y carbamazepina circulan en Colombia.
+
 ## Sistema Nervioso Central, unidad 2 (27-dic-2026, sin publicar)
 
 Dolor: analgésicos opioides y no opioides. **Unidad completa: 8 de 8 clases.** La migración (283) se genera cuando se apruebe publicar.
