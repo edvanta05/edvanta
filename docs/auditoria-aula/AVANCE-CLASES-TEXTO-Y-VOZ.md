@@ -271,19 +271,23 @@ Puntos para la lectura clínica:
 
 ## Sistema Nervioso Central, unidad 3 (27-dic-2026, sin publicar)
 
-Antiepilépticos. 3 de 7 clases. Faltan los nuevos antiepilépticos, la inducción e inhibición enzimática, la clase de seguridad (valproato y HLA-B*1502) y el caso integrador. La migración (284) se genera cuando se apruebe publicar.
+Antiepilépticos. 5 de 7 clases. Faltan la clase de seguridad (valproato y HLA-B*1502) y el caso integrador. La migración (284) se genera cuando se apruebe publicar.
 
 | Curso | Clase | Control automático | Lectura clínica de Karla | Audio |
 |---|---|---|---|---|
 | Sistema Nervioso Central, unidad 3 | Introducción a la unidad: epilepsia y principios del tratamiento antiepiléptico | Pasa | Pendiente | Pendiente |
 | Sistema Nervioso Central, unidad 3 | Mecanismos de acción y clasificación de los antiepilépticos | Pasa | Pendiente | Pendiente |
 | Sistema Nervioso Central, unidad 3 | Antiepilépticos clásicos y monitorización de niveles plasmáticos | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 3 | Nuevos antiepilépticos: levetiracetam, lamotrigina y otros | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 3 | Inducción e inhibición enzimática con antiepilépticos | Pasa | Pendiente | Pendiente |
 
 Puntos para la lectura clínica:
 
 - **Introducción.** La prevalencia mundial, los patrones horarios de las crisis y la cifra de un tercio de epilepsia resistente vienen de una revisión de 2026. La retirada brusca que precipita crisis y la medición de niveles para verificar cumplimiento salen de la ficha de Tegretol.
 - **Mecanismos.** Las cuatro dianas y los medicamentos de cada grupo vienen de dos revisiones (2024 y 2026). La idea de no repetir mecanismo al combinar se presenta como principio orientador, no como regla demostrada: la propia revisión lo plantea como pregunta abierta. El riesgo de pensamientos suicidas con antiepilépticos sale de la ficha de levetiracetam.
 - **Clásicos.** La cinética saturable, el efecto del alcohol, los metabolizadores lentos, la higiene bucal, el 8 % de diferencia entre sal sódica y forma ácida y los efectos cardiacos salen de la ficha de Epanutin. **La clase no da rangos de concentraciones plasmáticas**: no se abrió ninguna fuente con esas cifras.
+- **Nuevos.** Las cifras de erupción cutánea grave con lamotrigina (cerca de 1 de cada 500, la mitad notificadas como Stevens-Johnson), los factores de riesgo y la necesidad de reescalar tras una pausa salen de la ficha de Lamictal. La cinética lineal, la vida media de 7 horas y la ausencia de inducción relevante, de la ficha de levetiracetam.
+- **Inducción.** La lista de medicamentos afectados y la indicación de considerar métodos anticonceptivos alternativos salen de la ficha de Tegretol. Las interacciones del valproato con lamotrigina, fenobarbital, primidona y el metabolito de la carbamazepina, de la ficha de Depakine Crono. **No se abrió** el metaanálisis sobre magnitud de inducción de CYP3A, así que la clase no compara inductores entre sí con cifras.
 - Falta contrastar con los insertos del INVIMA y revisar qué presentaciones de fenitoína y carbamazepina circulan en Colombia.
 
 ## Sistema Nervioso Central, unidad 2 (27-dic-2026, sin publicar)

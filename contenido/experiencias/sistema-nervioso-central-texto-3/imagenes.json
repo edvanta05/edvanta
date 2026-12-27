@@ -1,4 +1,16 @@
 {
+  "/img/clases/caida-de-niveles-por-carbamazepina.webp": {
+    "alto": 782,
+    "ancho": 739,
+    "archivo": "pharmaceutics-13-00270-g005.jpg",
+    "credito": {
+      "fuente": "Fuhr LM, Marok FZ, Hanke N, et al. Pharmaceutics. 2021;13(2):270, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmaceutics13020270"
+    },
+    "pmcid": "PMC7922031",
+    "recorte": null
+  },
   "/img/clases/canales-ionicos-en-la-epilepsia.webp": {
     "alto": 268,
     "ancho": 560,
@@ -71,6 +83,30 @@
     "pmcid": "PMC13319420",
     "recorte": null
   },
+  "/img/clases/exantema-por-lamotrigina-en-el-brazo.webp": {
+    "alto": 804,
+    "ancho": 600,
+    "archivo": "CRPS-2026-2560198-g004.webp",
+    "credito": {
+      "fuente": "Christopherson S, Graham N, Wirjo J. Case Rep Psychiatry. 2026;2026:2560198, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/crps/2560198"
+    },
+    "pmcid": "PMC13578926",
+    "recorte": null
+  },
+  "/img/clases/hierba-de-san-juan-e-induccion-enzimatica.webp": {
+    "alto": 614,
+    "ancho": 709,
+    "archivo": "BPH-177-1212-g003.jpg",
+    "credito": {
+      "fuente": "Nicolussi S, Drewe J, Butterweck V, et al. Br J Pharmacol. 2020;177(6):1212–26, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1111/bph.14936"
+    },
+    "pmcid": "PMC7056460",
+    "recorte": null
+  },
   "/img/clases/necrolisis-epidermica-por-fenobarbital.webp": {
     "alto": 826,
     "ancho": 620,
@@ -81,6 +117,18 @@
       "url": "https://doi.org/10.3389/fphar.2024.1433506"
     },
     "pmcid": "PMC11324585",
+    "recorte": null
+  },
+  "/img/clases/piel-desprendida-en-la-espalda.webp": {
+    "alto": 540,
+    "ancho": 600,
+    "archivo": "CRPS-2026-2560198-g002.webp",
+    "credito": {
+      "fuente": "Christopherson S, Graham N, Wirjo J. Case Rep Psychiatry. 2026;2026:2560198, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/crps/2560198"
+    },
+    "pmcid": "PMC13578926",
     "recorte": null
   },
   "/img/clases/riesgo-neurodesarrollo-por-antiepileptico.webp": {
