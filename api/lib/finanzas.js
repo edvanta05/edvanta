@@ -34,6 +34,7 @@ export const LINEAS = Object.freeze({
 export const CATEGORIAS = Object.freeze({
   gasto: Object.freeze({
     comisiones: 'Comisiones de pago',
+    afiliados: 'Comisiones de afiliados',
     publicidad: 'Publicidad',
     plataformas: 'Plataformas y software',
     contenido: 'Contenido y producción',

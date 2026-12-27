@@ -10,6 +10,7 @@ import { ArrowLeft, CalendarClock, Eye, Lock, SearchX } from 'lucide-react';
 import { get, post } from '../../api';
 import { useAsync } from '../../hooks';
 import { direccionVigente, rutasDelCurso } from '../../rutas';
+import { datosDeAfiliado } from '../../../lib/afiliado';
 import { AyudaFlotante, BotonAyuda } from '../../components/AyudaWhatsApp';
 import { useAulaSessionOptional } from '../../session';
 import { Button } from '../../ui/Button';
@@ -93,7 +94,7 @@ export default function CursoParticipante() {
       : `/me/catalog/${Number(ref)}/enroll`;
     autoIntentado.current = ref;
     let vivo = true;
-    post(destino)
+    post(destino, datosDeAfiliado())
       .then(() => { if (vivo) course.reload(); })
       .catch(() => { if (vivo) setAutoFallo(true); });
     return () => { vivo = false; };

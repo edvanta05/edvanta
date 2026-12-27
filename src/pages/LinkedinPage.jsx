@@ -8,6 +8,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Check, Copy, ListChecks, MessageSquareText } from 'lucide-react';
 import { Boton, HeroeMarco } from '../components/edvanta/instituciones';
 import { Chips, Cierre, Dos, Encabezado, Lista, Numerada, Pagina, Pg } from '../components/edvanta/carrera';
+import { datosDeAfiliado } from '../lib/afiliado';
 import { apiUrl } from '../config/api';
 import { updatePageSeo } from '../utils/seo';
 import { bancoPromptsLinkedin, guiaLinkedinPasos, productoLinkedin } from '../data/careerHub';
@@ -72,6 +73,7 @@ export default function LinkedinPage() {
         body: JSON.stringify({
           items: [{ id: productoLinkedin.id, qty: 1 }],
           checkout: 'linkedin_guia',
+          ...datosDeAfiliado(),
         }),
       });
       const data = await res.json();

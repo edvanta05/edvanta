@@ -14,10 +14,13 @@ import App from './App.jsx'
 import { CartProvider } from './context/CartContext.jsx'
 import ErrorBoundary from './components/ErrorBoundary.jsx'
 import { instalarFetchDeApi } from './config/api.js'
+import { capturarAfiliado } from './lib/afiliado.js'
 
 // La API vive en otro origen (api.edvanta.co): las llamadas a /api/* se
 // reescriben hacia allí y llevan la cookie de sesión. Debe ir antes de pintar.
 instalarFetchDeApi()
+// ¿Llegó por un enlace de afiliado (?ref=)? Cuenta el clic.
+capturarAfiliado()
 
 // ErrorBoundary recarga con «?v=<hora>» para saltar la caché tras un
 // despliegue. Ya cargada la versión nueva, el parámetro sobra: se quita de
