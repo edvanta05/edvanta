@@ -206,15 +206,18 @@ export function pieza(p, ctx) {
   if (p.maqueta) {
     const hacer = ctx.direccion?.[p.maqueta]
     if (!hacer) throw new Error(`La dirección de arte del producto no tiene la maqueta «${p.maqueta}» (${p.archivo})`)
+    const pies = []
     const kit = {
       F, t: (s) => texto(s, ctx), css, img: (id, o) => imagen(id, ctx, o), logo: (blanco, ancho = 132) => logo(ctx, blanco, ancho), bloques: (l) => bloques(l, ctx),
-      pie(o = {}) {
+      // El pie se escribe al final, cuando ya se sabe qué referencias citó la página.
+      pie(o = {}) { return `@@pie${pies.push(o) - 1}@@` },
+    }
+    const pie = (o) => {
         const refs = ctx.referencias(), l = p.legal === false ? '' : ctx.legal(p.legal ?? 'prescriptor')
         const e = css({ margin: 0, 'font-size': `${F.minimo}px`, 'line-height': 1.4, color: o.color ?? ctx.t.gris })
         return (refs.length ? `<p data-referencias="1" style="${e}">${refs.map((r, k) => `<strong style="font-weight: 600">${k + 1}.</strong> ${cita(r)}`).join(' ')}</p>` : '') + (l ? `<p data-legal="1" style="${e}; margin-top: ${o.gap ?? 5}px">${texto(l, ctx)}</p>` : '')
-      },
     }
-    const dentro = hacer(p.datos ?? {}, kit, ctx)
+    const dentro = hacer(p.datos ?? {}, kit, ctx).replace(/@@pie(\d+)@@/g, (_, n) => pie(pies[n]))
     return caja({ width: `${F.w}px`, height: `${F.h}px`, position: 'relative', overflow: 'hidden', 'box-sizing': 'border-box', background: p.fondo ? ctx.t[p.fondo] ?? p.fondo : '#FFFFFF', color: ctx.t.gris, 'font-family': "'Poppins', sans-serif" }, dentro)
   }
   const m = F.margen
