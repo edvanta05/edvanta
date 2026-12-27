@@ -128,7 +128,9 @@ export default function CursoLayout() {
           onPublished={(result) => {
             setPublishing(false);
             course.reload();
-            toast.success(`Versión ${result.version.number} publicada.${result.moved ? ` ${result.moved} ${result.moved === 1 ? 'inscripción pasa' : 'inscripciones pasan'} a esta versión.` : ''}`);
+            const reemplazos = result.reemplazos || [];
+            toast.success(`Versión ${result.version.number} publicada.${result.moved ? ` ${result.moved} ${result.moved === 1 ? 'inscripción pasa' : 'inscripciones pasan'} a esta versión.` : ''}`
+              + (reemplazos.length ? ` Reemplaza a la copia anterior con el mismo nombre: se archivó y su equipo quedó en esta.` : ''));
           }}
         />
       )}

@@ -17,6 +17,11 @@
  * Se hace una sola vez por curso (fila «<clave>@reemplazo» en
  * aula_paquetes_sembrados). Si todavía no hay versión reimportada
  * publicada, no toca nada y lo revisa en el próximo arranque.
+ *
+ * Lo mismo pasa al publicar cualquier curso de empresa importado desde un
+ * paquete (reemplazarAnterioresAlPublicar): los cursos publicados antes,
+ * de la misma empresa y con el mismo título, le pasan sus asignaciones y
+ * se archivan. Así un paquete actualizado se reimporta sin duplicar.
  */
 import { many, one } from './db.js';
 import { setCourseStatus } from './courses.js';
@@ -47,8 +52,8 @@ const MISMO_DESTINO = `
   AND b.group_id IS NOT DISTINCT FROM a.group_id
   AND b.company_id IS NOT DISTINCT FROM a.company_id`;
 
-/** Pasa las asignaciones y archiva la sembrada. Devuelve lo que hizo. */
-export async function reemplazarSembrado(db, viejoId, nuevoId, { now = new Date() } = {}) {
+/** Pasa las asignaciones del curso viejo al nuevo y archiva el viejo. Devuelve lo que hizo. */
+export async function reemplazarCurso(db, viejoId, nuevoId, { now = new Date() } = {}) {
   return db.tx(async (tx) => {
     const faltan = await many(
       tx,
@@ -109,7 +114,7 @@ export async function ordenarCapacitacionesReimportadas(db, { now = new Date(), 
     try {
       const nuevo = await versionReimportada(db, Number(s.course_id));
       if (!nuevo) continue;
-      const r = await reemplazarSembrado(db, Number(s.course_id), Number(nuevo.id), { now });
+      const r = await reemplazarCurso(db, Number(s.course_id), Number(nuevo.id), { now });
       await db.query(
         `INSERT INTO aula_paquetes_sembrados (clave, course_id, sembrado_at, error, updated_at)
          VALUES ($1, $2, $3, NULL, $3)
@@ -122,6 +127,40 @@ export async function ordenarCapacitacionesReimportadas(db, { now = new Date(), 
     } catch (error) {
       log({ level: 'error', msg: 'No se pudo ordenar una capacitación reimportada', clave: s.clave, error: error.message });
     }
+  }
+  return hechos;
+}
+
+/**
+ * Al publicar `courseId`: si es un curso de empresa importado desde un
+ * paquete, reemplaza a los publicados antes con el mismo título en la misma
+ * empresa. Devuelve los cursos que archivó.
+ */
+export async function reemplazarAnterioresAlPublicar(db, courseId, { now = new Date() } = {}) {
+  const nuevo = await one(
+    db,
+    `SELECT id, kind, company_id, title, status FROM aula_courses WHERE id = $1 AND deleted_at IS NULL`,
+    [courseId],
+  );
+  if (!nuevo || nuevo.kind !== 'empresa' || nuevo.status !== 'publicado' || !nuevo.company_id) return [];
+  const importado = await one(
+    db,
+    `SELECT 1 AS si FROM aula_audit_log WHERE action = 'curso.importar' AND entity_type = 'curso' AND entity_id = $1 LIMIT 1`,
+    [courseId],
+  );
+  if (!importado) return [];
+  const anteriores = await many(
+    db,
+    `SELECT id, title FROM aula_courses
+      WHERE id < $1 AND kind = 'empresa' AND company_id = $2 AND deleted_at IS NULL
+        AND status = 'publicado' AND lower(btrim(title)) = lower(btrim($3))
+      ORDER BY id`,
+    [courseId, nuevo.company_id, nuevo.title],
+  );
+  const hechos = [];
+  for (const viejo of anteriores) {
+    const r = await reemplazarCurso(db, Number(viejo.id), Number(courseId), { now });
+    hechos.push({ id: Number(viejo.id), title: viejo.title, ...r });
   }
   return hechos;
 }
