@@ -1,0 +1,12 @@
+{
+ "titulo": "Producto de ejemplo · Activos visuales",
+ "direccion": "direccion.mjs",
+ "tema": { "marca": "#B4371F", "profundo": "#7A2110", "gris": "#3C3C3C", "linea": "#DDDDDD" },
+ "imagenes": { "logo": { "archivo": "img/logo.svg", "alt": "Laboratorio de ejemplo" } },
+ "referencias": { "ft": { "cita": "Laboratorio de ejemplo. Ficha técnica del producto ficticio. Medellín; 2026." } },
+ "legales": { "prescriptor": "Pieza ficticia para probar la herramienta. No corresponde a ningún medicamento." },
+ "obligatorio": { "prescriptor": [{ "patron": "ficticia", "que": "el aviso de pieza ficticia" }] },
+ "listaRoja": [{ "patron": "\\bmejor\\b", "motivo": "superlativo" }],
+ "paginas": [{ "id": "ficha", "nombre": "1 · Ficha", "filas": [{ "id": "ficha", "titulo": "Ficha" }] }],
+ "piezas": [{ "archivo": "Main", "titulo": "Ficha · portada", "formato": "a4", "fila": "ficha", "maqueta": "portada", "datos": { "titulo": "Cuarenta gotas.\nUna dosis.", "texto": "Cada dosis son 2 mL, que equivalen a 40 gotas.[^ft] La página las muestra todas: se cuentan, no se imaginan." } }]
+}

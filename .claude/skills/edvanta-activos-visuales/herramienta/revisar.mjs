@@ -99,6 +99,18 @@ function medir(cfg) {
     for (let i = 1; i < hijos.length; i++) { const g = hijos[i].top - hijos[i - 1].bottom; if (g > F.h * 0.075) avisos.push(`Hueco de ${Math.round(g)} px entre bloques ${i} y ${i + 1}`) }
     cfg.usado = Math.round(usado / c.height * 100)
   }
+  // 6. Sello de plantilla: los recursos que hacen que toda pieza parezca la misma
+  let degradados = 0, sombras = 0, redondas = 0
+  for (const e of document.body.querySelectorAll('*')) {
+    const cs = getComputedStyle(e), q = e.getBoundingClientRect()
+    if (q.width < 60 || q.height < 40) continue
+    if (/gradient/.test(cs.backgroundImage)) degradados++
+    if (cs.boxShadow !== 'none') sombras++
+    if (Math.max(...['TopLeft', 'TopRight', 'BottomLeft', 'BottomRight'].map((k) => parseFloat(cs[`border${k}Radius`]))) >= 20 && (e.tagName === 'IMG' || cs.backgroundColor !== 'rgba(0, 0, 0, 0)' || cs.backgroundImage !== 'none')) redondas++
+  }
+  const sello = [degradados && `${degradados} fondos degradados`, sombras && `${sombras} sombras`, redondas > 1 && `${redondas} tarjetas o fotos muy redondeadas`].filter(Boolean)
+  if (sello.length) (cfg.propia ? fallos : avisos).push(`Parece plantilla: ${sello.join(', ')}`)
+  if (!cfg.propia) avisos.push('Sin dirección de arte propia del producto: es un bosquejo, no se entrega')
   const pag = document.body.firstElementChild
   if (pag.scrollHeight > F.h + 1 || pag.scrollWidth > F.w + 1) fallos.push(`La página se desborda (${pag.scrollWidth}×${pag.scrollHeight})`)
   const legal = document.querySelector('[data-legal]')

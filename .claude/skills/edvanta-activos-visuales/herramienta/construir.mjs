@@ -11,7 +11,10 @@ const P = JSON.parse(readFileSync(entrada, 'utf8'))
 const base = dirname(resolve(entrada))
 for (const d of ['project', 'vista']) mkdirSync(join(salida, d), { recursive: true })
 
-const FUENTE = 'https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&amp;display=swap'
+// La letra del empaque se declara en el producto: {google: 'Dosis:wght@200;400', local: [{familia, peso, archivo}]}.
+const FUENTE = `https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700${P.tipografia ? `&amp;family=${P.tipografia.google}` : ''}&amp;display=swap`
+const LOCALES = (P.tipografia?.local ?? []).map((f) => `@font-face{font-family:'${f.familia}';font-weight:${f.peso};src:url('${pathToFileURL(resolve(base, f.archivo)).href}')}`).join('')
+const DIRECCION = P.direccion ? await import(pathToFileURL(resolve(base, P.direccion)).href) : null
 
 // Las piezas de una misma «serie» (las dos caras de un folleto) comparten numeración de referencias.
 const series = {}
@@ -21,7 +24,7 @@ function contexto(p, local, urls = {}) {
   if (!F) throw new Error(`Formato desconocido en ${p.archivo}: ${p.formato}`)
   const citadas = p.serie ? (series[p.serie] ??= []) : []
   return {
-    t: P.tema, f: p.formato, cuerpo: F.cuerpo, minimo: F.minimo, oscuro: false,
+    t: P.tema, direccion: DIRECCION, f: p.formato, cuerpo: F.cuerpo, minimo: F.minimo, oscuro: false,
     imagen(id) { const i = P.imagenes[id]; if (!i) throw new Error(`Falta la imagen «${id}» (${p.archivo})`); if (!i.alt) throw new Error(`La imagen «${id}» no tiene texto alternativo`); return i },
     src(id) {
       const i = P.imagenes[id]
@@ -40,7 +43,7 @@ function contexto(p, local, urls = {}) {
 const documento = (p, cuerpo, local) => {
   const F = FORMATOS[p.formato]
   const estilo = `body{margin:0}a{color:${P.tema.marca}}a:hover{color:${P.tema.profundo}}`
-  if (local) return `<!doctype html><html lang="es"><head><meta charset="utf-8"><title>${p.titulo}</title><style>${estilo}</style></head><body>${cuerpo}</body></html>`
+  if (local) return `<!doctype html><html lang="es"><head><meta charset="utf-8"><title>${p.titulo}</title><style>${LOCALES}${estilo}</style></head><body>${cuerpo}</body></html>`
   return `<!doctype html>
 <html lang="es">
 <head>
@@ -87,7 +90,7 @@ for (const p of P.piezas) if (p.serie) pieza(p, contexto(p, false))
 for (const p of P.piezas) {
   writeFileSync(join(salida, 'project', `${p.archivo}.dc.html`), documento(p, pieza(p, contexto(p, false)), false))
   writeFileSync(join(salida, 'vista', `${p.archivo}.html`), documento(p, pieza(p, contexto(p, true)), true))
-  manifiesto.push({ archivo: p.archivo, titulo: p.titulo, formato: p.formato, publico: p.publico ?? 'prescriptor', serie: p.serie ?? null, maxPalabras: p.maxPalabras ?? null, sinReferencias: Boolean(p.sinReferencias), interno: Boolean(p.interno), ...FORMATOS[p.formato] })
+  manifiesto.push({ archivo: p.archivo, titulo: p.titulo, formato: p.formato, publico: p.publico ?? 'prescriptor', serie: p.serie ?? null, maxPalabras: p.maxPalabras ?? null, sinReferencias: Boolean(p.sinReferencias), interno: Boolean(p.interno), propia: Boolean(p.maqueta), ...FORMATOS[p.formato] })
 }
 const lienzo = join(salida, 'project', 'canvas.json')
 const previo = existsSync(lienzo) ? JSON.parse(readFileSync(lienzo, 'utf8')) : null
