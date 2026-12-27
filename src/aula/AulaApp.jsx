@@ -33,6 +33,7 @@ const Embudo = lazy(() => import('./pages/admin/Embudo'));
 const Correos = lazy(() => import('./pages/admin/Correos'));
 const ImportarLista = lazy(() => import('./pages/admin/ImportarLista'));
 const Cursos = lazy(() => import('./pages/admin/Cursos'));
+const Visor = lazy(() => import('./pages/Visor'));
 const Seguimiento = lazy(() => import('./pages/admin/Seguimiento'));
 const Contactos = lazy(() => import('./pages/admin/Contactos'));
 // Edvanta Assist: un solo archivo, cargado solo cuando se abre.
@@ -141,6 +142,7 @@ const TITLES = [
   [/^\/aula\/docente\/entrega/, 'Revisar entrega'],
   [/^\/aula\/docente\/foro/, 'Revisar foro'],
   [/^\/aula\/docente/, 'Docencia'],
+  [/^\/aula\/visor\//, 'Documento'],
   [/^\/aula\/(curso\/\d+|curso-[^/]+)\/clase/, 'Clase'],
   [/^\/aula\/(curso\/\d+|curso-[^/]+)\/recursos/, 'Recursos del curso'],
   [/^\/aula\/(curso\/\d+|curso-[^/]+)\/certificado/, 'Certificado'],
@@ -264,6 +266,9 @@ export default function AulaApp() {
             <Route path="foro/:forumId" element={fullPage(<DocenteForo />)} />
             <Route path="*" element={<NotFoundInAula />} />
           </Route>
+
+          {/* Un documento o una presentación en su propia pestaña («Abrir» del visor). */}
+          <Route path="visor/:fileId" element={<RequireAula>{fullPage(<Visor />)}</RequireAula>} />
 
           {/* Curso del participante a pantalla completa, por su nombre
               (/aula/curso-de-…). La dirección vieja por id lleva a esa. */}

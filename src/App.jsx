@@ -39,6 +39,7 @@ const ClasePublica = lazy(() => import('./pages/ClasePublica'));
 const InscripcionCurso = lazy(() => import('./pages/InscripcionCurso'));
 const VerificarCertificado = lazy(() => import('./pages/VerificarCertificado'));
 const Carrito = lazy(() => import('./pages/Carrito'));
+const PresentacionAparte = lazy(() => import('./pages/PresentacionAparte'));
 const Publicacion = lazy(() => import('./pages/Publicaciones'));
 const ListaDePublicaciones = lazy(() => import('./pages/Publicaciones').then((m) => ({ default: m.ListaDePublicaciones })));
 const Diagnostico = lazy(() => import('./pages/Diagnostico'));
@@ -484,6 +485,9 @@ export default function App() {
         {/* Verificación pública de certificados (lo que abre su QR) */}
         <Route path="/certificados" element={<VerificarCertificado />} />
         <Route path="/certificados/:codigo" element={<VerificarCertificado />} />
+
+        {/* Una presentación de la clase en su propia pestaña (botón «Abrir»). */}
+        <Route path="/presentacion" element={<PresentacionAparte />} />
 
         {/* Carrito, pago y resultado del pago */}
         <Route path="/carrito" element={<Carrito />} />

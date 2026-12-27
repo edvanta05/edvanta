@@ -14,6 +14,7 @@
  * Daniela y la endocrinóloga son ficticias.
  */
 import { ZHENG, NAUCK, OMS_FALSIFICADOS, DEC334, RES1896, TILINCA, OMS_GLP1, POPOVICIU, CELLETTI, MINTZES } from './fuentes.mjs';
+import { INTRODUCCION } from './presentaciones.mjs';
 
 export default {
   titulo: 'Introducción al curso: por qué la liraglutida exige un visitador bien formado',
@@ -272,6 +273,7 @@ export default {
     'La demanda de estas terapias crece y con ella aparecen productos falsificados [3,7].',
     'En Colombia, su publicidad va solo a quien prescribe, completa y dentro del registro sanitario [4,5].',
   ],
+  presentaciones: INTRODUCCION,
   referencias: [ZHENG, NAUCK, OMS_FALSIFICADOS, DEC334, RES1896, TILINCA, OMS_GLP1, POPOVICIU, CELLETTI, MINTZES],
   keywords: ['liraglutida', 'agonista del receptor de GLP-1', 'visitador médico', 'diabetes tipo 2', 'obesidad', 'titulación de dosis', 'medicamentos falsificados', 'guía de la OMS sobre GLP-1', 'Decreto 334 de 2022', 'Resolución 1896 de 2023'],
 };

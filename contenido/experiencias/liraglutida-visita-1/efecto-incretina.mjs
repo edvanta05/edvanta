@@ -12,6 +12,7 @@
  * Daniela y los médicos de esta clase son ficticios.
  */
 import { ZHENG, NAUCK_MULLER, JALLEH, NAUCK, TILINCA } from './fuentes.mjs';
+import { INCRETINA } from './presentaciones.mjs';
 
 export default {
   titulo: 'El efecto incretina y el receptor de GLP-1',
@@ -248,6 +249,7 @@ export default {
     'Hace más lentos el estómago, el intestino y la vesícula, y solo el freno gástrico pierde fuerza con el tiempo [2,3].',
     'En el hipotálamo activa la saciedad e inhibe el hambre [1].',
   ],
+  presentaciones: INCRETINA,
   referencias: [ZHENG, NAUCK_MULLER, JALLEH, NAUCK, TILINCA],
   keywords: ['efecto incretina', 'GLP-1', 'GIP', 'receptor de GLP-1', 'mecanismo de acción de la liraglutida', 'glucagón', 'vaciamiento gástrico', 'taquifilaxia', 'freno ileal', 'saciedad', 'DPP-4'],
 };
