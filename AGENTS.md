@@ -257,6 +257,13 @@ Backend:
 - Public pages are prerendered in `scripts/prerenderizar-paginas.mjs`; plans, interest, profiles, Mi cuidado and professional/operation placeholders are `noindex`.
 - Route-card photos are cropped with CSS so the text baked into the source images is not shown; titles remain real HTML text.
 
+## Portadas de curso en el héroe (27-dic-2026)
+
+- La ficha `/curso-de-…` y su `/inscripcion` usan como héroe la portada editorial del curso (`public/img/cursos/portadas-2026/<clave>.webp`, la misma de la tarjeta del catálogo) sin el título pintado: persona a la izquierda, título y botones en HTML a la derecha (`.u-po` en `src/styles/edvanta-curso.css`).
+- Los fondos sin título salen de `python3 -I scripts/heroes-de-portadas.py [clave …] [--revisar]` → `public/img/cursos/heroe/<clave>{,-1280,-movil}.webp` y `src/data/edvanta/heroesDePortada.js` (colores, GENERADO). Una portada nueva: subirla a `portadas-2026/` (1440×810, persona a la izquierda), correr el script con su clave y revisar la hoja de `salida/heroes/`.
+- `fotoDeCurso` (`src/data/edvanta/presentacionDeCurso.js`) elige: portada editorial que declara el curso (`ficha.portada`) → foto hecha para el curso (`DESTACADOS`) → foto de la escuela. Un curso con portada subida como archivo (`/api/cursos-edvanta/<id>/portada`) no usa estos héroes.
+- Los botones del héroe son los de siempre según quién mira (crear cuenta gratis, estudiar gratis o continuar, y estudiar con certificado); en la inscripción, los dos caminos reales (certificado y primera unidad gratis).
+
 ## Blogs de cursos y keywords
 
 - 500 artículos en `public/articulos/articulos_edvanta/cursos-recomendados/`, registrados en `src/data/blogCursos500.js` y publicados en `/articulos/<slug>`.

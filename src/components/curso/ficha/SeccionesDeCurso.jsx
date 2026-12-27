@@ -17,7 +17,7 @@ import { esPortadaFinal, portadaChica } from '../../../data/portadas';
 import { guiasParaCurso } from '../../../data/guiaParaCurso';
 import { MARCAS } from '../../../data/guiasVenta';
 import { EMISOR, FIRMA, textoDeHoras } from '../../../lib/certificado/formato';
-import { apartadosDeDescripcion, esCaso, nombreCorto, partesDeUnidad, partirTitulo, publicoEnLista } from '../../../lib/textosDeFicha';
+import { apartadosDeDescripcion, esCaso, nombreCorto, partesDeUnidad, partirComoPortada, partirTitulo, publicoEnLista } from '../../../lib/textosDeFicha';
 import { nombreDeCurso } from '../../../lib/slug';
 import { trackEvent } from '../../../utils/analytics';
 import { formatPrice } from '../../../utils/format';
@@ -47,7 +47,7 @@ export function FotoDeCurso({ foto }) {
     return (
       <picture>
         <source media="(max-width: 900px)" srcSet={foto.movil} />
-        <img className="ph" src={`${foto.src}.webp`} srcSet={`${foto.src}-1280.webp 1280w, ${foto.src}.webp 1920w`} sizes="100vw" width="1920" height="815" alt={foto.alt} decoding="async" fetchpriority="high" />
+        <img className="ph" src={`${foto.src}.webp`} srcSet={`${foto.src}-1280.webp 1280w, ${foto.src}.webp 1920w`} sizes="100vw" width="1920" height={foto.alto || 815} alt={foto.alt} decoding="async" fetchpriority="high" />
       </picture>
     );
   }
@@ -56,13 +56,46 @@ export function FotoDeCurso({ foto }) {
   );
 }
 
+/**
+ * Las clases y los colores del héroe según su foto. Con la portada del
+ * curso (foto.portada) el héroe toma su fondo: la persona a la izquierda y
+ * el texto a la derecha, donde la portada tenía el título pintado.
+ */
+export function marcoDeHeroe(foto) {
+  if (foto.portada) {
+    return {
+      className: 'ha l u-h u-po',
+      style: { '--po-fondo': foto.fondo, '--po-a1': foto.arriba?.[0] || foto.fondo, '--po-a2': foto.arriba?.[1] || foto.fondo },
+    };
+  }
+  return { className: `ha l u-h${foto.ancha ? '' : ' u-fe'}` };
+}
+
+/**
+ * El título del héroe. Con la portada, como ella lo escribe: «Curso de» en
+ * una línea chica y el nombre en negrilla (antesDe: «Inscríbete en el» →
+ * «Inscríbete en el curso de»). El texto del H1 es el mismo de siempre.
+ */
+export function TituloDeHeroe({ nombre, portada, antesDe = '' }) {
+  const largo = nombre.length > 90 ? ' u-xl' : nombre.length > 58 ? ' u-lg' : '';
+  if (portada) {
+    const [entrada, resto] = partirComoPortada(nombre);
+    const conEntrada = antesDe ? `${antesDe} ${(entrada || '').toLowerCase()}`.trim() : entrada;
+    return (
+      <h1 className={`h1 md${largo}`}>
+        {conEntrada && <><span className="u-po-ey">{conEntrada}</span>{' '}</>}{resto}
+      </h1>
+    );
+  }
+  const [antes, despues] = partirTitulo(nombre);
+  return <h1 className={`h1 md${largo}`}>{antes} <em>{despues}</em></h1>;
+}
+
 export function HeroeDeCurso({ ficha, nombre, escuela, foto, lead, opiniones, acciones, nota, claseAbierta }) {
   const propio = ficha.capacidades.inscribirse;
-  const [antes, despues] = partirTitulo(nombre);
-  const largo = nombre.length > 90 ? ' u-xl' : nombre.length > 58 ? ' u-lg' : '';
   const mensaje = `${nombre}, en Edvanta: https://edvanta.co${ficha.url}`;
   return (
-    <section className={`ha l u-h${foto.ancha ? '' : ' u-fe'}`}>
+    <section {...marcoDeHeroe(foto)}>
       <FotoDeCurso foto={foto} />
       <div className="wrap">
         <div className="tx">
@@ -71,7 +104,7 @@ export function HeroeDeCurso({ ficha, nombre, escuela, foto, lead, opiniones, ac
             {escuela && <><ChevronRight className="i" aria-hidden="true" /><Link to={`/escuelas/${escuela.slug}`}>{escuela.corto}</Link></>}
             {!escuela && ficha.categoria && <><ChevronRight className="i" aria-hidden="true" /><Link to={`/cursos?category=${encodeURIComponent(ficha.categoria)}`}>{ficha.categoria}</Link></>}
           </nav>
-          <h1 className={`h1 md${largo}`}>{antes} <em>{despues}</em></h1>
+          <TituloDeHeroe nombre={nombre} portada={foto.portada} />
           <p className="u-by">
             {propio
               ? `${FIRMA.cargo}: ${AUTORA_PERFIL.nombreCorto}, química farmacéutica`
