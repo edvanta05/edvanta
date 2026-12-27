@@ -6,12 +6,12 @@
  */
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Link, Navigate, Outlet, useLocation, useOutletContext, useParams } from 'react-router-dom';
-import { ArrowLeft, CalendarClock, Eye, Lock, SearchX } from 'lucide-react';
+import { ArrowLeft, Building2, CalendarClock, Eye, Lock, SearchX } from 'lucide-react';
 import { get, post } from '../../api';
 import { useAsync } from '../../hooks';
 import { direccionVigente, rutasDelCurso } from '../../rutas';
 import { datosDeAfiliado } from '../../../lib/afiliado';
-import { AyudaFlotante, BotonAyuda } from '../../components/AyudaWhatsApp';
+import { AyudaFlotante, BotonAyuda, useNombre } from '../../components/AyudaWhatsApp';
 import { useAulaSessionOptional } from '../../session';
 import { Button } from '../../ui/Button';
 import { PageLoader } from '../../ui/States';
@@ -63,6 +63,42 @@ function Unavailable({ error, courseId }) {
   );
 }
 
+/**
+ * Un curso de empresa que no es de la persona (403 «curso_institucional»):
+ * se explica que es de uso institucional y se invita a preguntar por los
+ * paquetes por WhatsApp. Quien sí es del equipo ve con qué correo entrar.
+ */
+function Institucional({ error }) {
+  const nombre = useNombre();
+  const empresa = error.details?.empresa || '';
+  const dominios = Array.isArray(error.details?.dominios) ? error.details.dominios : [];
+  const mensaje = `Hola, Karla.${nombre ? ` Soy ${nombre}.` : ''} Vi en el aula de Edvanta un curso de uso institucional${empresa ? ` (${empresa})` : ''} y me interesa para mi equipo. ¿Me cuentas de los paquetes?`;
+  return (
+    <div className="aula-root flex min-h-screen items-center justify-center px-4">
+      <div className="flex w-full max-w-md flex-col items-center gap-3 rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white px-6 py-10 text-center">
+        <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[var(--aula-accent-soft)] text-[var(--aula-accent)]">
+          <Building2 className="h-6 w-6" aria-hidden="true" />
+        </span>
+        <h1 className="text-xl font-bold">Este curso es de uso institucional</h1>
+        <p className="text-sm leading-relaxed text-[var(--aula-muted)]">
+          Es una capacitación privada{empresa ? ` de ${empresa}` : ''}: solo la ven las personas de su equipo.
+        </p>
+        <p className="mt-2 text-sm leading-relaxed text-[var(--aula-text)]">
+          <strong>¿Te interesa un curso así para tu equipo?</strong> Pregunta por los paquetes para instituciones.
+        </p>
+        <BotonAyuda origen="curso-institucional" mensaje={mensaje}>Preguntar por WhatsApp</BotonAyuda>
+        <a href="/instituciones" className="text-sm font-semibold text-[var(--aula-primary)] underline">Ver los paquetes para instituciones</a>
+        {dominios.length > 0 && (
+          <p className="mt-3 border-t border-[var(--aula-border)] pt-3 text-xs leading-relaxed text-[var(--aula-muted)]">
+            ¿Eres del equipo? Cierra sesión y vuelve a entrar con tu correo {dominios.map((d) => `@${d}`).join(' o ')}, ya confirmado.
+          </p>
+        )}
+        <Button variant="ghost" icon={ArrowLeft} to="/aula">Volver a Mi aula</Button>
+      </div>
+    </div>
+  );
+}
+
 export default function CursoParticipante() {
   const { cursoRef, courseId: idViejo } = useParams();
   const ref = cursoRef ?? idViejo;
@@ -96,7 +132,7 @@ export default function CursoParticipante() {
     let vivo = true;
     post(destino, datosDeAfiliado())
       .then(() => { if (vivo) course.reload(); })
-      .catch(() => { if (vivo) setAutoFallo(true); });
+      .catch((err) => { if (vivo) setAutoFallo(err || true); });
     return () => { vivo = false; };
   }, [course.error, course.reload, ref, user?.role, valida]);
 
@@ -128,6 +164,7 @@ export default function CursoParticipante() {
   if (course.error?.status === 404 && !course.data && user && user.role !== 'admin' && valida && !autoFallo) {
     return <PageLoader label="Inscribiéndote y abriendo el curso…" />;
   }
+  if (autoFallo?.code === 'curso_institucional' && !course.data) return <Institucional error={autoFallo} />;
   if (course.error && !course.data) {
     if (course.error.status === 403 || course.error.status === 404) return <Unavailable error={course.error} courseId={numerico} />;
     return (

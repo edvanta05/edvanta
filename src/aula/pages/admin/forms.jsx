@@ -79,7 +79,7 @@ function useSubmit(onDone) {
 
 // ── Empresa ────────────────────────────────────────────────
 
-const emptyCompany = { name: '', contactName: '', contactEmail: '', contactPhone: '', status: 'activa', internalNotes: '', logo: null };
+const emptyCompany = { name: '', contactName: '', contactEmail: '', contactPhone: '', status: 'activa', internalNotes: '', emailDomains: '', logo: null };
 
 export function CompanyFormModal({ open, onClose, company, onSaved }) {
   const [form, setForm] = useState(emptyCompany);
@@ -95,6 +95,7 @@ export function CompanyFormModal({ open, onClose, company, onSaved }) {
       contactPhone: company.contactPhone || '',
       status: company.status || 'activa',
       internalNotes: company.internalNotes || '',
+      emailDomains: (company.emailDomains || []).join(', '),
       logo: company.logoFileId ? { id: company.logoFileId, name: 'Logotipo actual' } : null,
     } : emptyCompany);
   }, [open, company, setError]);
@@ -105,6 +106,7 @@ export function CompanyFormModal({ open, onClose, company, onSaved }) {
     const body = {
       name: form.name, contactName: form.contactName, contactEmail: form.contactEmail,
       contactPhone: form.contactPhone, status: form.status, internalNotes: form.internalNotes,
+      emailDomains: form.emailDomains,
       logoFileId: form.logo?.id ?? null,
     };
     run(
@@ -117,7 +119,7 @@ export function CompanyFormModal({ open, onClose, company, onSaved }) {
     );
   };
 
-  const { fields, general } = errorsFrom(error, ['name', 'contactName', 'contactPhone', 'contactEmail', 'status', 'internalNotes']);
+  const { fields, general } = errorsFrom(error, ['name', 'contactName', 'contactPhone', 'contactEmail', 'status', 'internalNotes', 'emailDomains']);
   return (
     <FormModal open={open} onClose={onClose} busy={busy} failure={error} general={general} onSubmit={submit}
       title={company ? 'Editar empresa' : 'Nueva empresa'}
@@ -132,6 +134,9 @@ export function CompanyFormModal({ open, onClose, company, onSaved }) {
       <Select label="Estado" value={form.status} onChange={set('status')} error={fields.status}
         hint="Una empresa inactiva conserva su historial pero no aparece en los selectores nuevos."
         options={[{ value: 'activa', label: 'Activa' }, { value: 'inactiva', label: 'Inactiva' }]} />
+      <TextInput label="Dominios de correo (opcional)" value={form.emailDomains} error={fields.emailDomains}
+        onChange={set('emailDomains')} placeholder="empresa.com"
+        hint="Quien entre con un correo confirmado de estos dominios queda en la empresa y recibe sus cursos asignados. Sepáralos con comas." />
       <FileUploader
         label="Logotipo (opcional)"
         purpose="logo"

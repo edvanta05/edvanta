@@ -48,6 +48,10 @@ export async function verifySupabaseAccessToken(accessToken) {
       avatarUrl: meta.avatar_url || meta.picture || null,
       provider,
       googleSub: googleSub ? String(googleSub) : null,
+      // El correo está confirmado (enlace de confirmación o Google). Lo que
+      // depende de que el correo sea suyo, como entrar a la empresa por su
+      // dominio, solo se hace con esto en true.
+      emailConfirmed: Boolean(user.email_confirmed_at),
     };
   } catch {
     return null;
