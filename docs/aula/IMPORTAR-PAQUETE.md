@@ -15,7 +15,11 @@ empresa (fichas, cartillas, guiones de visita).
 3. Si es una capacitación privada, elegir la empresa. El panel propone la
    del paquete (`empresa.nombre`): la existente con ese nombre, o crearla.
 4. Elegir los archivos desde el computador, todos a la vez: se emparejan
-   por nombre con `archivos[].nombre`. Se suben con propósito «contenido».
+   por nombre con `archivos[].nombre`, sin distinguir mayúsculas ni la forma
+   Unicode, y aceptando los sufijos de copia que añade el navegador
+   («Ficha (1).pdf»). Un archivo con otro nombre se elige en su fila
+   («Elegir»), siempre con la misma extensión. Se suben con propósito
+   «contenido».
 5. **Importar curso** (`POST /api/aula/admin/courses/importar`). El curso
    queda en **borrador**; se revisa con la vista previa y se publica desde
    el editor, como cualquier otro.

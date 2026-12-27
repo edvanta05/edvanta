@@ -11,7 +11,10 @@ import { useToast } from '../../ui/Toast';
 import { useCompanyOptions } from './forms';
 
 const NUEVA = 'nueva';
-const norm = (s) => String(s || '').trim().toLowerCase();
+const norm = (s) => String(s || '').normalize('NFC').trim().replace(/\s+/g, ' ').toLowerCase();
+// Sin los « (1)», « (2)» que el navegador o el sistema añaden al descargar dos veces.
+const sinCopia = (s) => norm(s).replace(/(\s*\(\d+\))+(?=\.[^.]+$|$)/, '');
+const extension = (s) => (norm(s).match(/\.([^.]+)$/) || [])[1] || '';
 
 /**
  * Importar un curso desde un paquete (docs/aula/IMPORTAR-PAQUETE.md):
@@ -32,6 +35,8 @@ export function ImportarPaqueteModal({ open, onClose }) {
   const [error, setError] = useState(null);
   const jsonRef = useRef(null);
   const filesRef = useRef(null);
+  const unoRef = useRef(null);
+  const [paraClave, setParaClave] = useState(null);
 
   useLayoutEffect(() => {
     if (!open) return;
@@ -72,16 +77,39 @@ export function ImportarPaqueteModal({ open, onClose }) {
     }
   };
 
-  // Empareja por nombre de archivo; lo que no coincide se ignora.
+  // Empareja por nombre de archivo: primero el nombre exacto y después sin
+  // los sufijos de copia (« (1)»). Lo que no coincide se ignora.
   const elegirArchivos = (lista) => {
     if (!revision) return;
-    const porNombre = new Map([...lista].map((f) => [norm(f.name), f]));
+    const libres = [...lista];
+    const tomar = (igual) => {
+      const i = libres.findIndex(igual);
+      return i < 0 ? null : libres.splice(i, 1)[0];
+    };
     const siguiente = { ...archivos };
+    const pendientes = [];
     for (const a of revision.archivos) {
-      const f = porNombre.get(norm(a.nombre));
+      const f = tomar((x) => norm(x.name) === norm(a.nombre));
+      if (f) siguiente[a.clave] = f; else pendientes.push(a);
+    }
+    for (const a of pendientes) {
+      const f = tomar((x) => sinCopia(x.name) === sinCopia(a.nombre));
       if (f) siguiente[a.clave] = f;
     }
     setArchivos(siguiente);
+  };
+
+  // Elegir a mano el archivo de una fila, con cualquier nombre pero la misma extensión.
+  const elegirUno = (file) => {
+    const a = revision?.archivos.find((x) => x.clave === paraClave);
+    setParaClave(null);
+    if (!a || !file) return;
+    if (extension(file.name) !== extension(a.nombre)) {
+      setError({ message: `«${file.name}» no sirve para «${a.nombre}»: debe ser un archivo .${extension(a.nombre)}.` });
+      return;
+    }
+    setError(null);
+    setArchivos((prev) => ({ ...prev, [a.clave]: file }));
   };
 
   const faltan = (revision?.archivos || []).filter((a) => a.usado && !archivos[a.clave]);
@@ -167,10 +195,12 @@ export function ImportarPaqueteModal({ open, onClose }) {
           <div className="flex flex-col gap-2">
             <span className="text-sm font-semibold">{revision.tipo === 'empresa' ? '3' : '2'}. Archivos del curso</span>
             <p className="text-xs text-[var(--aula-muted)]">
-              Selecciónalos todos a la vez desde tu computador: se emparejan por nombre. Se suben al aula como contenido privado del curso.
+              Selecciónalos todos a la vez desde tu computador: se emparejan por nombre. Si alguno tiene otro nombre, elígelo en su fila. Se suben al aula como contenido privado del curso.
             </p>
             <input ref={filesRef} type="file" multiple className="sr-only" tabIndex={-1}
               onChange={(e) => { elegirArchivos(e.target.files || []); e.target.value = ''; }} />
+            <input ref={unoRef} type="file" className="sr-only" tabIndex={-1}
+              onChange={(e) => { elegirUno(e.target.files?.[0]); e.target.value = ''; }} />
             <div>
               <Button variant="secondary" icon={FileUp} onClick={() => filesRef.current?.click()} disabled={busy}>Elegir archivos</Button>
             </div>
@@ -181,10 +211,15 @@ export function ImportarPaqueteModal({ open, onClose }) {
                 return (
                   <li key={a.clave} className="flex items-center gap-3 px-3 py-2 text-sm">
                     <Icon className={`h-4 w-4 shrink-0 ${listo ? 'text-[var(--aula-success)]' : 'text-[var(--aula-muted)]'}`} aria-hidden="true" />
-                    <span className="min-w-0 flex-1 truncate">{a.nombre}</span>
+                    <span className="min-w-0 flex-1 truncate" title={listo && archivos[a.clave].name !== a.nombre ? `Se subirá «${archivos[a.clave].name}»` : undefined}>{a.nombre}</span>
                     <span className="text-xs text-[var(--aula-muted)]">
                       {listo ? 'Listo para subir' : a.usado ? 'Falta' : 'Opcional'}
                     </span>
+                    <Button size="sm" variant="ghost" disabled={busy}
+                      aria-label={`Elegir el archivo para ${a.nombre}`}
+                      onClick={() => { setParaClave(a.clave); unoRef.current?.click(); }}>
+                      {listo ? 'Cambiar' : 'Elegir'}
+                    </Button>
                   </li>
                 );
               })}
