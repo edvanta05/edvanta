@@ -23,6 +23,11 @@ export const CARRERAS = [
 ];
 export const carreraDe = (clave) => CARRERAS.find(([c]) => c === clave) || null;
 
+/** El tercer elemento de una opción se dibuja solo si es un ícono (un
+    componente). CARRERAS lleva ahí la ruta, un texto: dibujarlo tumbaba
+    el perfil propio. */
+const esIcono = (x) => Boolean(x) && typeof x !== 'string';
+
 export const cx = (...partes) => partes.filter(Boolean).join(' ') || undefined;
 
 /** Círculo de una persona: sus iniciales, o un ícono si no se sabe quién es. */
@@ -107,7 +112,7 @@ export function Pestanas({ etiqueta, items, activa, alCambiar, className }) {
           className={cx('tt', activa === clave && 'on')} aria-selected={activa === clave}
           tabIndex={activa === clave ? 0 : -1} onClick={() => alCambiar(clave)} onKeyDown={(e) => mover(e, i)}
         >
-          {Icono && <Icono className="i" aria-hidden="true" />}{texto}
+          {esIcono(Icono) && <Icono className="i" aria-hidden="true" />}{texto}
         </button>
       ))}
     </div>
@@ -123,7 +128,7 @@ export function Opciones({ etiqueta, items, valor, alCambiar, disabled }) {
           key={clave || 'todo'} type="button" className={cx('ch', valor === clave && 'on')}
           aria-pressed={valor === clave} disabled={disabled} onClick={() => alCambiar(clave)}
         >
-          {Icono && <Icono className="i" aria-hidden="true" />}{texto}
+          {esIcono(Icono) && <Icono className="i" aria-hidden="true" />}{texto}
         </button>
       ))}
     </div>
