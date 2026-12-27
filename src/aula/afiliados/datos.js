@@ -3,6 +3,7 @@
  * Funciones puras: las prueba src/__tests__/afiliados-catalogo.test.js.
  */
 import { ESCUELAS, cursoEnEscuela } from '../../data/edvanta/escuelas';
+import { portadaChica } from '../../data/portadas';
 import { copiaDe, srcsetDe } from '../../data/imagenesResponsivas';
 
 export const CANALES = [
@@ -49,6 +50,11 @@ export function grupos(productos) {
   return [...lista, ...otros.values()].filter((g) => g.productos.length);
 }
 
+const MARCAS_GUIAS = { edvanta: 'Edvanta', atenfarma: 'AtenFarmaClinic', fst: 'Feliz Sin Tiroides' };
+export const gruposDeGuias = (productos) => Object.entries(MARCAS_GUIAS)
+  .map(([marca, nombre]) => ({ id: `guias-${marca}`, nombre: `Guías de ${nombre}`, escuela: null, productos: productos.filter((p) => p.tipo === 'guia' && p.marca === marca) }))
+  .filter((g) => g.productos.length);
+
 export const categorias = (productos) => [...new Set(productos.map((p) => p.categoria).filter(Boolean))];
 export const llano = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 export const buscar = (productos, texto) => {
@@ -70,6 +76,7 @@ export function respaldoDe(p) {
 /** src y srcset del tamaño de la tarjeta (unos 250 px): nunca el original de 1440. */
 export function fotoDe(p) {
   if (p.tipo === 'escuela' || !p.portada) return { src: respaldoDe(p) };
+  if (p.tipo === 'guia') return { src: portadaChica(p.portada) };
   const srcSet = srcsetDe(p.portada);
   return srcSet ? { src: copiaDe(p.portada, 480), srcSet } : { src: p.portada };
 }
@@ -80,18 +87,20 @@ const tipoDeDestino = (d) => {
   const ruta = d.split(/[?#]/)[0];
   if (ruta.startsWith('/curso-de-') || ruta.startsWith('/curso/')) return 'curso';
   if (/^\/ebooks\/./.test(ruta)) return 'ebook';
+  if (ruta.startsWith('/guia/')) return 'guia';
   return 'pagina';
 };
 const PRUEBA = {
   curso: 'La primera unidad es gratis: puedes ver cómo enseña antes de decidir.',
   ebook: 'En la página puedes leer el índice y unas páginas de muestra antes de comprar.',
+  guia: 'En la página ves qué incluye y para quién es.',
   pagina: 'Encuentras cursos, ebooks y recursos de educación farmacéutica.',
 };
-const QUE = { curso: 'este curso', ebook: 'este ebook', pagina: 'esta página' };
+const QUE = { curso: 'este curso', ebook: 'este ebook', guia: 'esta guía', pagina: 'esta página' };
 
 /** El texto listo para cada red. Se puede editar antes de copiarlo. */
 export function textoPara(enlace, canal = enlace.canal) {
-  const tipo = ['curso', 'ebook'].includes(enlace.tipo) ? enlace.tipo : tipoDeDestino(enlace.destino);
+  const tipo = ['curso', 'ebook', 'guia'].includes(enlace.tipo) ? enlace.tipo : tipoDeDestino(enlace.destino);
   // El nombre del enlace lo escribe la persona y puede ser privado: se usa el del producto.
   const nombre = enlace.producto && tipo !== 'pagina' ? enlace.producto : null;
   const que = nombre ? `«${nombre}»` : QUE[tipo];

@@ -108,7 +108,8 @@ export function afiliadosRouter({ siteUrl }) {
 
   router.get('/productos', route(async (req, res) => {
     await afiliado(req);
-    res.json({ productos: await productos(req.aula.db, req.aula.now) });
+    // Sin HOTMART_HOTTOK no llega el aviso de las guías vendidas: el panel no promete esa comisión.
+    res.json({ productos: await productos(req.aula.db, req.aula.now), guiasActivas: Boolean(process.env.HOTMART_HOTTOK) });
   }));
 
   router.get('/enlaces', route(async (req, res) => {

@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { capturarAfiliado, datosDeAfiliado } from '../lib/afiliado';
+import { capturarAfiliado, conAfiliadoEnHotmart, datosDeAfiliado } from '../lib/afiliado';
 
 const responder = (ok, status = 200) => { globalThis.fetch = vi.fn(async () => ({ ok: status < 400, status, json: async () => ({ ok }) })); };
 const cuerpo = (n = 0) => JSON.parse(globalThis.fetch.mock.calls[n][1].body);
@@ -45,5 +45,19 @@ describe('visitas por un enlace de afiliado', () => {
     const d = JSON.parse(window.localStorage.getItem('edv_afiliado_v1'));
     window.localStorage.setItem('edv_afiliado_v1', JSON.stringify({ ...d, el: Date.now() - 31 * 864e5 }));
     expect(datosDeAfiliado()).toEqual({});
+  });
+
+  it('marca los enlaces de Hotmart solo si llegó por un afiliado', async () => {
+    const pago = 'https://pay.hotmart.com/M1?sck=HOTMART_SITE&off=abc&src=edv-guia-hero';
+    expect(conAfiliadoEnHotmart(pago)).toBe(pago);
+    responder(true);
+    await capturarAfiliado({ search: '?ref=abc23456' });
+    const marca = `af_${datosDeAfiliado().visitante.replace(/-/g, '')}`;
+    const u = new URL(conAfiliadoEnHotmart(pago)).searchParams;
+    expect([u.get('sck'), u.get('off'), u.get('src')]).toEqual([marca, 'abc', 'edv-guia-hero']);
+    const go = conAfiliadoEnHotmart('https://go.hotmart.com/X?dp=1&src=edv-guia-hero');
+    expect(new URL(go).searchParams.get('src')).toBe(`edv-guia-hero-${marca}`);
+    expect(conAfiliadoEnHotmart(go)).toBe(go);
+    expect(conAfiliadoEnHotmart('https://otro.com/hotmart.com')).toBe('https://otro.com/hotmart.com');
   });
 });

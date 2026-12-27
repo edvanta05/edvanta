@@ -6,7 +6,7 @@
  * api/tests/afiliados-condiciones.test.js). Si cambian las condiciones,
  * cambia también la versión en los dos archivos.
  */
-export const VERSION_CONDICIONES = '2026-12-26';
+export const VERSION_CONDICIONES = '2026-12-27';
 export const PORCENTAJE = 20;
 export const DIAS_ATRIBUCION = 30;
 export const DIAS_VALIDACION = 15;
@@ -16,18 +16,18 @@ export const RUTA_PANEL = '/aula/afiliados';
 
 export const PROGRAMA_AFILIADOS = {
   seoTitle: `Programa de afiliados: gana el ${PORCENTAJE} % | Edvanta`,
-  seoDescription: `Recomienda los cursos y ebooks de Edvanta con tu enlace y gana el ${PORCENTAJE} % de cada venta. Mira tus clics, tus ventas y tus comisiones en un panel.`,
+  seoDescription: `Recomienda los cursos, ebooks y guías de Edvanta con tu enlace y gana el ${PORCENTAJE} % de cada venta. Mira tus clics, tus ventas y tus comisiones en un panel.`,
   titulo: 'Programa de afiliados',
-  lead: `Recomienda los cursos y ebooks de Edvanta con tu propio enlace. Ganas el ${PORCENTAJE} % de cada compra que llegue por él y ves en tu panel cuántas personas le dieron clic.`,
+  lead: `Recomienda los cursos, ebooks y guías de Edvanta con tu propio enlace. Ganas el ${PORCENTAJE} % de cada compra que llegue por él y ves en tu panel cuántas personas le dieron clic.`,
   pasos: [
     { t: 'Inscríbete', d: 'Entra con tu cuenta de Edvanta y acepta las condiciones. No tiene costo.' },
-    { t: 'Crea tus enlaces', d: 'Elige un curso o un ebook, o pega la dirección de cualquier página de Edvanta. Puedes tener un enlace distinto para cada red.' },
+    { t: 'Crea tus enlaces', d: 'Elige un curso, un ebook o una guía, o pega la dirección de cualquier página de Edvanta. Puedes tener un enlace distinto para cada red.' },
     { t: 'Compártelos', d: 'Cópialos, envíalos por WhatsApp, publícalos con el texto que preparamos para cada red o descarga una imagen con tu código QR.' },
     { t: 'Sigue tus resultados', d: 'Tu panel muestra clics, visitantes, inscripciones, ventas y comisiones de cada enlace.' },
   ],
   condiciones: [
-    { t: 'Cuánto ganas', d: `El ${PORCENTAJE} % de lo que paga la persona, con los descuentos ya aplicados. Si paga en dólares con PayPal, la comisión queda en dólares.` },
-    { t: 'Qué ventas cuentan', d: 'Los cursos propios con certificado y los ebooks que se pagan en edvanta.co, aunque la persona compre un producto distinto al del enlace. No cuentan los productos que se venden en Hotmart u otras plataformas, los cursos externos que recomendamos ni los servicios para instituciones.' },
+    { t: 'Cuánto ganas', d: `El ${PORCENTAJE} % de lo que paga la persona, con los descuentos ya aplicados. Si paga en dólares, la comisión queda en dólares.` },
+    { t: 'Qué ventas cuentan', d: 'Los cursos propios con certificado y los ebooks que se pagan en edvanta.co, aunque la persona compre un producto distinto al del enlace. Las guías de Edvanta se pagan en Hotmart: cuentan desde que tu panel muestre su comisión, si la persona entra a pagar desde edvanta.co. No cuentan los cursos externos que recomendamos ni los servicios para instituciones.' },
     { t: 'Cuánto dura tu enlace', d: `La compra cuenta si ocurre en los ${DIAS_ATRIBUCION} días siguientes al último clic, en el mismo navegador. Si la persona abrió enlaces de varios afiliados, cuenta el último.` },
     { t: 'Cuándo está disponible', d: `${DIAS_VALIDACION} días después de que se confirma el pago. Si la compra se devuelve, la comisión se anula; si ya te la habíamos pagado, se descuenta de la siguiente.` },
     { t: 'Cómo te pagamos', d: 'Por Nequi, Daviplata, cuenta bancaria o PayPal, a la cuenta que registres en tu panel. Edvanta hace el pago manualmente y te deja el comprobante. Puede pedirte los documentos que exija la ley y aplicar las retenciones que correspondan.' },

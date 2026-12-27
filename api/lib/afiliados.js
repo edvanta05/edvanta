@@ -15,8 +15,9 @@
  *      15 días después, disponible para pagarla.
  *   5. Una devolución la baja o la anula (revertirComision).
  *
- *  Cuenta lo que se cobra en edvanta.co: cursos propios y ebooks. No
- *  cuenta lo que venden otros (Hotmart, Edutin…) ni los servicios.
+ *  Cuenta lo que se cobra en edvanta.co (cursos propios y ebooks) y las
+ *  guías de Edvanta que se pagan en Hotmart, cuando su webhook avisa la
+ *  compra (anotarVentaExterna). No cuenta lo de terceros ni los servicios.
  *
  *  Nada de esto puede tumbar un pago: quien llama desde el cobro usa
  *  `sinTumbar`.
@@ -38,7 +39,7 @@ export const DIAS_ATRIBUCION = 30;
 /** Días entre el pago del comprador y la comisión disponible (devoluciones). */
 export const DIAS_VALIDACION = 15;
 /** Versión de las condiciones que acepta quien se inscribe (programaAfiliados.js). */
-export const VERSION_CONDICIONES = '2026-12-26';
+export const VERSION_CONDICIONES = '2026-12-27';
 export const MAX_ENLACES = 500;
 
 const DIA = 24 * 60 * 60 * 1000;
@@ -380,6 +381,25 @@ export async function confirmarComision(db, { referencia, pagoExterno = null, co
     });
     return { id: Number(c.id), estado: 'aprobada', comision };
   });
+}
+
+/**
+ * Una guía vendida en Hotmart. No hay «intento» previo: el aviso de compra
+ * trae el identificador de la visita. Las comisiones se llevan en pesos o en
+ * dólares; si se pagó en otra moneda, vale el precio de la oferta.
+ */
+export async function anotarVentaExterna(db, e, estado) {
+  const referencia = `hotmart:${e.transaccion}`;
+  if (['reembolsada', 'contracargo', 'cancelada'].includes(estado)) return revertirComision(db, { referencia });
+  if (estado !== 'aprobada' || !e.visitante) return null;
+  const usable = (p) => Number(p.valor) > 0 && ['COP', 'USD'].includes(p.moneda);
+  const precio = [{ valor: e.valor, moneda: e.moneda }, e.precioOferta || {}].find(usable);
+  if (!precio) throw new Error(`Venta ${e.transaccion} por afiliado sin precio en COP ni USD (${e.moneda}): hay que calcularla a mano.`);
+  const a = await anotarIntento(db, {
+    visitante: e.visitante, referencia, productos: [{ id: `hotmart-${e.productoId}`, title: e.producto || 'Guía' }],
+    total: precio.valor, moneda: precio.moneda, correo: e.correo,
+  }, e.compradaEl || e.aprobadaEl || new Date());
+  return a ? confirmarComision(db, { referencia, pagoExterno: e.transaccion, correo: e.correo }, e.aprobadaEl || new Date()) : null;
 }
 
 /** Devolución o contracargo. Sin `devuelto`, se devolvió todo. */

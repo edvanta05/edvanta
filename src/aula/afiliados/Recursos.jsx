@@ -16,8 +16,8 @@ import { CANALES, SITIOS, deEscuela, nombreCanal, respaldoGrande, textoPara } fr
 import { traerProductos } from './productos';
 
 const CON_TEXTO = CANALES.filter((c) => c.value !== 'otro');
-const ETIQUETA = { curso: 'Curso de Edvanta', ebook: 'Ebook de Edvanta' };
-const APOYO = { curso: 'La primera unidad es gratis. Escanea el código.', ebook: 'Mira unas páginas de muestra. Escanea el código.' };
+const ETIQUETA = { curso: 'Curso de Edvanta', ebook: 'Ebook de Edvanta', guia: 'Guía de Edvanta' };
+const APOYO = { curso: 'La primera unidad es gratis. Escanea el código.', ebook: 'Mira unas páginas de muestra. Escanea el código.', guia: 'Mira qué incluye. Escanea el código.' };
 
 export function Recursos() {
   const consulta = useAsync(({ signal }) => Promise.all([get('/afiliados/enlaces', { signal }), traerProductos()]).then(([e, p]) => ({ enlaces: e.enlaces.filter((x) => !x.archivado), productos: p })), []);
@@ -79,7 +79,7 @@ function Imagen({ enlace, producto }) {
     const foto = p.portada?.startsWith('/api/') ? apiUrl(p.portada) : p.portada;
     return {
       url: enlace.url, titulo: producto && enlace.destino !== '/' ? producto.nombre : 'Educación farmacéutica con Edvanta', etiqueta: ETIQUETA[p.tipo] || 'Edvanta',
-      apoyo: APOYO[p.tipo] || 'Escanea el código para conocerla.', fotos: [foto, respaldoGrande(p)], entera: p.tipo === 'ebook',
+      apoyo: APOYO[p.tipo] || 'Escanea el código para conocerla.', fotos: [foto, respaldoGrande(p)], entera: ['ebook', 'guia'].includes(p.tipo),
     };
   }, [enlace, producto]);
   const crear = async (f = formato) => {

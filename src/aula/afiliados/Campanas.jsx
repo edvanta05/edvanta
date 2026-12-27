@@ -8,15 +8,15 @@ import { get } from '../api';
 import { cop, entero } from '../formato';
 import { useAsync } from '../hooks';
 import { Button } from '../ui/Button';
-import { EmptyState, ErrorState, LoadingBlock } from '../ui/States';
+import { Alert, EmptyState, ErrorState, LoadingBlock } from '../ui/States';
 import { SearchInput } from '../ui/Table';
 import { Segmented } from '../ui/Tabs';
-import { SITIOS, buscar, categorias, deEscuela, fotoDe, grupos, recientes, respaldoDe } from './datos';
+import { SITIOS, buscar, categorias, deEscuela, fotoDe, grupos, gruposDeGuias, recientes, respaldoDe } from './datos';
 import { ganado } from './comunes';
 import { traerProductos } from './productos';
 
 const ICONOS = { HeartPulse, ShieldCheck, FileCheck2, Megaphone, MessagesSquare };
-const VER = [['todos', 'Todos'], ['sitios', 'Sitios'], ['escuelas', 'Escuelas'], ['cursos', 'Cursos'], ['ebooks', 'Ebooks']].map(([value, label]) => ({ value, label }));
+const VER = [['todos', 'Todos'], ['sitios', 'Sitios'], ['escuelas', 'Escuelas'], ['cursos', 'Cursos'], ['guias', 'Guías'], ['ebooks', 'Ebooks']].map(([value, label]) => ({ value, label }));
 const REJILLA = 'grid grid-cols-2 gap-3 sm:gap-4 md:grid-cols-3 xl:grid-cols-4';
 const propia = (src) => (src?.startsWith('/api/') ? apiUrl(src) : src);
 
@@ -25,7 +25,7 @@ function Foto({ p }) {
   const { src, srcSet } = falla ? { src: respaldoDe(p) } : fotoDe(p);
   return (
     <img src={propia(src)} srcSet={srcSet} sizes={srcSet ? '(min-width: 1280px) 250px, (min-width: 768px) 30vw, 45vw' : undefined} alt="" width="320" height="180" loading="lazy" decoding="async"
-      onError={() => setFalla(true)} className={`aspect-video w-full rounded-[var(--aula-radius)] bg-[var(--aula-primary-soft)] ${p.tipo === 'ebook' ? 'object-contain py-1.5' : 'object-cover'}`} />
+      onError={() => setFalla(true)} className={`aspect-video w-full rounded-[var(--aula-radius)] bg-[var(--aula-primary-soft)] ${['ebook', 'guia'].includes(p.tipo) ? 'object-contain py-1.5' : 'object-cover'}`} />
   );
 }
 
@@ -37,7 +37,7 @@ function Tarjeta({ p, onPromocionar }) {
         <Foto p={p} />
         <span className="mt-2.5 line-clamp-3 px-1 text-sm font-semibold leading-snug text-[var(--aula-text)]">{p.nombre}</span>
         <span className="mt-auto flex flex-wrap items-center justify-between gap-x-3 gap-y-1 px-1 pb-1 pt-2 text-xs">
-          {p.comision ? <span className="font-semibold text-[var(--aula-success)]">Ganas {cop(p.comision)}</span> : <span />}
+          {p.comision ? <span className="font-semibold text-[var(--aula-success)]">Ganas {cop(p.comision)}</span> : p.sinComision ? <span className="text-[var(--aula-muted)]">Aún sin comisión</span> : <span />}
           <span className="inline-flex items-center gap-1 font-semibold text-[var(--aula-primary)] group-hover:underline"><Rocket className="h-3.5 w-3.5" aria-hidden="true" />Promocionar</span>
         </span>
       </button>
@@ -174,13 +174,14 @@ export function Campanas({ onPromocionar }) {
   const q = useDeferredValue(texto);
   const productos = consulta.data;
   const lista = useMemo(() => (productos ? grupos(productos) : []), [productos]);
+  const guias = useMemo(() => (productos ? gruposDeGuias(productos) : []), [productos]);
   const resultados = useMemo(() => (q.trim() && productos ? buscar([...productos, ...SITIOS, ...ESCUELAS.map(deEscuela)], q) : null), [productos, q]);
   const nuevos = useMemo(() => (productos ? recientes(productos) : []), [productos]);
   if (consulta.error) return <ErrorState error={consulta.error} onRetry={consulta.reload} />;
   if (!productos) return <LoadingBlock rows={6} label="Cargando las campañas" />;
 
   const ver = VER.some((v) => v.value === params.get('ver')) ? params.get('ver') : 'todos';
-  const grupo = lista.find((g) => g.id === params.get('grupo'));
+  const grupo = [...lista, ...guias].find((g) => g.id === params.get('grupo'));
   const ir = (p) => { setTexto(''); setParams(p); };
   const ebooks = productos.filter((p) => p.tipo === 'ebook');
   const en = (...v) => v.includes(ver);
@@ -203,6 +204,8 @@ export function Campanas({ onPromocionar }) {
           {en('todos', 'sitios') && <Seccion id="sitios" titulo="Sitios"><Rejilla lista={SITIOS} onPromocionar={onPromocionar} /></Seccion>}
           {en('todos', 'escuelas') && <Escuelas conCursos={new Set(lista.map((g) => g.id))} onVer={(slug) => { ir({ grupo: slug }); window.scrollTo({ top: 0 }); }} onPromocionar={onPromocionar} />}
           {en('todos', 'cursos') && lista.map((g) => <Grupo key={g.id} grupo={g} onVerTodo={() => { ir({ grupo: g.id }); window.scrollTo({ top: 0 }); }} onPromocionar={onPromocionar} />)}
+          {en('todos', 'guias') && guias[0]?.productos[0].sinComision && <Alert tone="info" title="Las guías todavía no generan comisión">Ya puedes crear y compartir sus enlaces y ver los clics. La comisión empieza cuando Edvanta active el reporte de ventas de Hotmart. Los cursos y ebooks que compren por tu enlace sí cuentan.</Alert>}
+          {en('todos', 'guias') && guias.map((g) => <Grupo key={g.id} grupo={g} completo={ver === 'guias'} onVerTodo={() => { ir({ grupo: g.id }); window.scrollTo({ top: 0 }); }} onPromocionar={onPromocionar} />)}
           {en('todos', 'ebooks') && <Ebooks lista={ebooks} completo={ver === 'ebooks'} onVerTodo={() => { ir({ ver: 'ebooks' }); window.scrollTo({ top: 0 }); }} onPromocionar={onPromocionar} />}
         </>
       )}

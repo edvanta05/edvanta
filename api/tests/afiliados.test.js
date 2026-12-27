@@ -25,6 +25,7 @@ vi.mock('../lib/correo.js', () => ({ fromWithName: () => null, sendEmail: async 
 const { crearRutaDeClics } = await import('../routes/afiliados-clic.js');
 const { mpWebhookRoute } = await import('../routes/mp-webhook.js');
 const { crearWebhookPayPal } = await import('../routes/paypal-webhook.js');
+const { crearWebhookHotmart } = await import('../routes/hotmart-webhook.js');
 const { anotarIntento, confirmarComision, destinoValido, origenDe, registrarClic, revertirComision, urlDelEnlace } = await import('../lib/afiliados.js');
 
 const DIA = 24 * 3600e3;
@@ -68,6 +69,7 @@ describe('programa de afiliados', () => {
     const app = express();
     app.use(express.json());
     app.use('/api/afiliados', crearRutaDeClics({ db: t.db, limite: { hit: () => true } }));
+    app.use('/api/hotmart/webhook', crearWebhookHotmart({ db: t.db, hottok: () => 'secreto', log: { log() {}, error() {} } }));
     servidor = await new Promise((ok) => { const s = app.listen(0, '127.0.0.1', () => ok(s)); });
     clics = `http://127.0.0.1:${servidor.address().port}/api/afiliados/clic`;
 
@@ -274,5 +276,35 @@ describe('programa de afiliados', () => {
   it('lista el curso con su dirección pública, su precio y la comisión', async () => {
     const { productos } = (await ana.get('/afiliados/productos')).data;
     expect(productos.find((p) => p.id === `curso-${curso.id}`)).toMatchObject({ tipo: 'curso', precio: 60000, comision: 12000, destino: expect.stringMatching(/^\/curso-/) });
+  });
+
+  it('una guía vendida en Hotmart: 20 % con el aviso de compra, y anulada si se reembolsa', async () => {
+    const e = await enlaceDe(ana, '/guia/claude-control-de-calidad-farmaceutica');
+    const visitante = randomUUID();
+    await clic(e.codigo, visitante);
+    const marca = `af_${visitante.replace(/-/g, '')}`;
+    const avisar = (event, tx, { origin = { sck: marca, src: 'edv-guia-hero' }, price = { value: 34900, currency_value: 'COP' }, correo = 'guia@correo.co', mas = {} } = {}) => fetch(clics.replace('/afiliados/clic', '/hotmart/webhook'), {
+      method: 'POST', headers: { 'Content-Type': 'application/json', 'X-HOTMART-HOTTOK': 'secreto' },
+      body: JSON.stringify({ id: tx, event, version: '2.0.0', creation_date: Date.now(), data: { product: { id: 5, name: 'Guía X' }, buyer: { email: correo }, purchase: { transaction: tx, order_date: Date.now(), approved_date: Date.now(), price, origin, ...mas } } }),
+    });
+    await avisar('PURCHASE_APPROVED', 'HP1');
+    await avisar('PURCHASE_COMPLETE', 'HP1');
+    expect(await comision('hotmart:HP1')).toMatchObject({ estado: 'aprobada', comision: 6980, moneda: 'COP' });
+    const guardada = (await t.db.query("SELECT origen_src, origen_sck FROM ventas_guias WHERE transaccion = 'HP1'")).rows[0];
+    expect(guardada).toEqual({ origen_src: 'edv-guia-hero', origen_sck: null });
+    await avisar('PURCHASE_REFUNDED', 'HP1');
+    expect(await comision('hotmart:HP1')).toMatchObject({ estado: 'anulada' });
+    // Un aviso viejo no la revive.
+    await avisar('PURCHASE_APPROVED', 'HP1');
+    expect(await comision('hotmart:HP1')).toMatchObject({ estado: 'anulada' });
+
+    // Marca en src (go.hotmart.com) y pago en otra moneda: vale el precio de la oferta.
+    await avisar('PURCHASE_APPROVED', 'HP2', { origin: { src: `edv-guia-hero-${marca}` }, price: { value: 180, currency_value: 'MXN' }, mas: { original_offer_price: { value: 10, currency_value: 'USD' } } });
+    expect(await comision('hotmart:HP2')).toMatchObject({ estado: 'aprobada', comision: 2, moneda: 'USD' });
+    // Sin marca, o compra propia: sin comisión.
+    await avisar('PURCHASE_APPROVED', 'HP3', { origin: { sck: 'HOTMART_SITE' } });
+    await avisar('PURCHASE_APPROVED', 'HP4', { correo: 'ana@correo.co' });
+    expect(await comision('hotmart:HP3')).toBeUndefined();
+    expect(await comision('hotmart:HP4')).toBeUndefined();
   });
 });

@@ -52,6 +52,15 @@ const numero = (v) => {
  * Lee el cuerpo del webhook 2.0.0 de Hotmart. Devuelve null si no es un
  * evento de compra que nos interese (o si no trae lo mínimo).
  */
+// El identificador de una visita por enlace de afiliado (src/lib/afiliado.js).
+const MARCA_AFILIADO = /-?af_([0-9a-f]{8})([0-9a-f]{4})([0-9a-f]{4})([0-9a-f]{4})([0-9a-f]{12})/;
+const visitanteDe = (...valores) => {
+  const m = valores.map((v) => MARCA_AFILIADO.exec(v || '')).find(Boolean);
+  return m ? m.slice(1).join('-') : null;
+};
+// Se quita del origen: si no, cada venta por afiliado parecería una página distinta.
+const sinMarca = (v) => texto(String(v || '').replace(MARCA_AFILIADO, ''), 120);
+
 export function leerEventoHotmart(body) {
   const evento = texto(body?.event, 60);
   const estado = evento && ESTADO_DE_EVENTO[evento];
@@ -78,8 +87,11 @@ export function leerEventoHotmart(body) {
     pais: texto(compra.checkout_country?.iso ?? d.checkout_country?.iso, 4),
     valor: carrito ? null : numero(precio.value),
     moneda: carrito ? null : texto(precio.currency_value, 8),
-    src: texto(compra.origin?.src, 120),
-    sck: texto(compra.origin?.sck ?? compra.sckPaymentLink, 120),
+    src: sinMarca(compra.origin?.src),
+    sck: sinMarca(compra.origin?.sck ?? compra.sckPaymentLink),
+    visitante: visitanteDe(compra.origin?.sck ?? compra.sckPaymentLink, compra.origin?.src),
+    // El precio de la oferta en su moneda: sirve cuando se pagó en otra.
+    precioOferta: { valor: numero(compra.original_offer_price?.value), moneda: texto(compra.original_offer_price?.currency_value, 8) },
     compradaEl: fechaDe(compra.order_date ?? body.creation_date),
     aprobadaEl: estado === 'aprobada' ? (fechaDe(compra.approved_date) || fechaDe(body.creation_date) || new Date()) : null,
   };

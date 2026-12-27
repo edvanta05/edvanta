@@ -69,3 +69,35 @@ export const datosDeAfiliado = () => {
   const d = leer();
   return d ? { visitante: d.visitante } : {};
 };
+
+/**
+ * Las guías se pagan en Hotmart. Si la persona llegó por un enlace de
+ * afiliado, su identificador viaja en el enlace de pago y vuelve en el aviso
+ * de compra (api/routes/hotmart-webhook.js). En la página de pago el
+ * parámetro es `sck`; en las de venta y los go.hotmart.com, `src`, que
+ * conserva la página y el botón de origen. Sin afiliado no cambia nada.
+ */
+export function conAfiliadoEnHotmart(href) {
+  const { visitante } = datosDeAfiliado();
+  if (!visitante) return href;
+  try {
+    const u = new URL(href);
+    if (!/(^|\.)hotmart\.com$/.test(u.hostname)) return href;
+    const marca = `af_${visitante.replace(/-/g, '')}`;
+    u.searchParams.set('sck', marca);
+    if (u.hostname !== 'pay.hotmart.com') {
+      const origen = (u.searchParams.get('src') || '').replace(/-?af_[0-9a-f]{32}/, '');
+      u.searchParams.set('src', [origen, marca].filter(Boolean).join('-'));
+    }
+    return u.toString();
+  } catch { return href; }
+}
+
+/** Un solo oyente para todos los botones de Hotmart del sitio: ninguno se queda sin la marca. */
+export function marcarEnlacesDeHotmart(doc = document) {
+  const marcar = (e) => {
+    const a = e.target?.closest?.('a[href*="hotmart.com"]');
+    if (a) { const href = conAfiliadoEnHotmart(a.href); if (href !== a.href) a.href = href; }
+  };
+  for (const tipo of ['click', 'auxclick', 'contextmenu']) doc.addEventListener(tipo, marcar, true);
+}

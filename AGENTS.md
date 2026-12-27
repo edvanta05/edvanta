@@ -324,7 +324,8 @@ Backend:
 - Enlace: `https://edvanta.co/<ruta>?ref=<codigo>`. `src/lib/afiliado.js` avisa el clic (`POST /api/afiliados/clic`) y guarda un identificador al azar en el navegador; todo pago o inscripción debe enviar `...datosDeAfiliado()`. Quien gana lo decide el servidor (último clic).
 - La comisión se calcula sobre lo cobrado, solo con el pago confirmado por el webhook (Mercado Pago o PayPal). Las devoluciones la anulan o la descuentan. Las funciones van dentro de `sinTumbar`: un fallo de afiliados nunca bloquea una venta. Un medio de pago nuevo debe llamar a `anotarIntento`, `confirmarComision` y `revertirComision`.
 - El panel: `src/aula/pages/Afiliados.jsx` (marco, resumen, enlaces, referidos, ganancias) y `src/aula/afiliados/` (`Campanas.jsx` catálogo por escuela, `Recursos.jsx` y `pieza.js` textos e imagen con QR, `datos.js` funciones puras). El catálogo sale de la API: un curso publicado y con precio aparece solo. Recursos vive en `/aula/afiliados/material`, porque `/aula/:curso/recursos` es de los cursos.
-- Los pagos a afiliados se hacen por fuera y se registran en la administración; el registro crea el gasto en Finanzas. No cuentan Hotmart, cursos externos ni servicios.
+- Los pagos a afiliados se hacen por fuera y se registran en la administración; el registro crea el gasto en Finanzas. No cuentan cursos externos ni servicios.
+- Guías (Hotmart): `marcarEnlacesDeHotmart` agrega el identificador a todo enlace de hotmart.com al hacer clic y vuelve en el webhook (`anotarVentaExterna`). Sin `HOTMART_HOTTOK` en producción el webhook responde 503 y las guías no generan comisión: el panel lo dice.
 - Privacidad: no se guarda IP ni correo de quien hace clic, y el afiliado solo ve totales. Migración `291_aula_afiliados.sql`; pruebas en `api/tests/afiliados*.test.js` y `src/__tests__/afiliado.test.js`.
 
 ## Saludos y WhatsApp en el aula

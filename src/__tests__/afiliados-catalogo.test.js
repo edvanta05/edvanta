@@ -1,6 +1,7 @@
 import { existsSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { AVISO, CANALES, SITIOS, buscar, fotoDe, grupos, recientes, respaldoDe, textoPara } from '../aula/afiliados/datos';
+import { AVISO, CANALES, SITIOS, buscar, fotoDe, grupos, gruposDeGuias, recientes, respaldoDe, textoPara } from '../aula/afiliados/datos';
+import { GUIAS_VENTA } from '../data/guiasVenta';
 import { ESCUELAS } from '../data/edvanta/escuelas';
 
 const curso = (id, x = {}) => ({ id, tipo: 'curso', nombre: `Curso ${id}`, destino: `/curso-de-${id}`, area: 'Calidad', categoria: 'Calidad', publico: 'profesionales', ...x });
@@ -34,5 +35,11 @@ describe('catálogo de campañas', () => {
       expect(t).not.toContain('Para mi tía');
       if (!['instagram', 'tiktok'].includes(value)) expect(t.replace(/&amp;/g, '&')).toContain(e.url);
     }
+  });
+
+  it('todas las guías a la venta se pueden promocionar, con su portada', () => {
+    const guias = GUIAS_VENTA.map((g) => ({ id: g.slug, tipo: 'guia', nombre: g.titulo, destino: `/guia/${g.slug}`, portada: g.portada, marca: g.marca }));
+    expect(gruposDeGuias(guias).flatMap((g) => g.productos)).toHaveLength(GUIAS_VENTA.length);
+    for (const g of guias) expect(existsSync(`public${fotoDe(g).src}`), g.id).toBe(true);
   });
 });
