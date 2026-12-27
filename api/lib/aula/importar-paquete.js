@@ -123,7 +123,11 @@ export function leerPaquete(entrada) {
 
   return {
     paquete: p,
-    archivos: archivos.map((a) => ({ clave: a.clave, nombre: String(a.nombre || a.clave), usado: usados.has(a.clave) })),
+    // «opcional»: si no se sube, los bloques que lo usan no se crean (una
+    // imagen que todavía se está haciendo no frena la importación).
+    archivos: archivos.map((a) => ({
+      clave: a.clave, nombre: String(a.nombre || a.clave), usado: usados.has(a.clave), opcional: a.opcional === true,
+    })),
   };
 }
 
@@ -133,7 +137,7 @@ export function leerArchivos(entrada, declarados) {
   const out = new Map();
   for (const a of declarados) {
     if (mapa[a.clave] === undefined || mapa[a.clave] === null || mapa[a.clave] === '') {
-      if (a.usado) throw badRequest(`Falta subir el archivo «${a.nombre}».`, { field: `archivos.${a.clave}` });
+      if (a.usado && !a.opcional) throw badRequest(`Falta subir el archivo «${a.nombre}».`, { field: `archivos.${a.clave}` });
       continue;
     }
     out.set(a.clave, idField(mapa[a.clave], `archivos.${a.clave}`, `El archivo «${a.nombre}»`));
@@ -209,7 +213,7 @@ export async function importarPaquete(db, entrada, { archivos: mapaArchivos, com
   const { paquete, archivos: declarados } = leerPaquete(entrada);
   const ids = leerArchivos(mapaArchivos, declarados);
   const ctx = { actor, ip, now };
-  const resumen = { unidades: 0, clases: 0, bloques: 0, quizzes: 0, foros: 0, actividades: 0, archivos: ids.size };
+  const resumen = { unidades: 0, clases: 0, bloques: 0, quizzes: 0, foros: 0, actividades: 0, archivos: ids.size, omitidos: 0 };
 
   return db.tx(async (tx) => {
     const datosCurso = await enLugar('Curso', async () => {
@@ -237,6 +241,11 @@ export async function importarPaquete(db, entrada, { archivos: mapaArchivos, com
         })));
         resumen.clases += 1;
         for (const [bi, bloque] of clase.bloques.entries()) {
+          // Archivo opcional que no se subió: el bloque se deja por fuera.
+          if (bloque.archivo !== undefined && !ids.has(bloque.archivo)) {
+            resumen.omitidos += 1;
+            continue;
+          }
           await enLugar(`${lugar}, bloque ${bi + 1}`, () => createBlock(tx, leccion.id, readBlockInput({
             type: bloque.type,
             data: datosConArchivo(bloque, ids),
@@ -271,7 +280,8 @@ export async function importarPaquete(db, entrada, { archivos: mapaArchivos, com
       actor, ip, action: 'curso.importar', entityType: 'curso', entityId: curso.id, courseId: curso.id,
       companyId: datosCurso.companyId || null,
       summary: `Curso «${curso.title}» importado desde un paquete: ${resumen.unidades} unidades, ${resumen.clases} clases, `
-        + `${resumen.quizzes} quizzes, ${resumen.foros} foros y ${resumen.actividades} actividades.`,
+        + `${resumen.quizzes} quizzes, ${resumen.foros} foros y ${resumen.actividades} actividades`
+        + `${resumen.omitidos ? ` (${resumen.omitidos} bloques sin su archivo opcional)` : ''}.`,
       after: resumen,
     });
     return { course: curso, resumen };

@@ -26,6 +26,7 @@ import {
 } from '../../lib/aula/http.js';
 import { actorOf } from './middleware.js';
 import { importarPaquete, leerPaquete } from '../../lib/aula/importar-paquete.js';
+import { reemplazarAnterioresAlPublicar } from '../../lib/aula/capacitaciones-reimportadas.js';
 
 const ctx = (req) => ({ actor: actorOf(req), ip: req.aula.ip, now: req.aula.now });
 const param = (req, name = 'id') => idField(req.params[name], name, 'El identificador');
@@ -94,7 +95,16 @@ export function adminCoursesRouter() {
       mandatory: bool(b.mandatory, 'mandatory', 'Actualización obligatoria', { optional: true }),
       reopenCompleted: bool(b.reopenCompleted, 'reopenCompleted', 'Reabrir completados', { optional: true }),
     };
-    res.status(201).json(await publishCourse(req.aula.db, param(req), options, ctx(req)));
+    const id = param(req);
+    const publicado = await publishCourse(req.aula.db, id, options, ctx(req));
+    // Un curso de empresa reimportado reemplaza al anterior con el mismo título.
+    let reemplazos = [];
+    try {
+      reemplazos = await reemplazarAnterioresAlPublicar(req.aula.db, id);
+    } catch (e) {
+      console.error(JSON.stringify({ level: 'error', ns: 'aula', msg: 'No se archivó la versión anterior del curso reimportado', courseId: id, error: e.message }));
+    }
+    res.status(201).json({ ...publicado, reemplazos });
   }));
   router.get('/courses/:id/versions', route(async (req, res) => res.json(await listVersions(req.aula.db, param(req)))));
   router.get('/courses/:id/versions/:versionId', route(async (req, res) => {
