@@ -17,6 +17,7 @@
  * Lucía y la enfermera de esta clase son ficticias.
  */
 import { KAUFMANN, EMA_DIABETES, MADER, EMA_PESO, YU, KLONOFF, MARASSI, EMA_ILEGALES, ASHRAF, STERCKX, OMS_FALSIFICADOS } from './fuentes.mjs';
+import { PLUMA } from './presentaciones.mjs';
 
 export default {
   titulo: 'La pluma, la cadena de frío y la técnica de inyección',
@@ -41,7 +42,7 @@ export default {
       tipo: 'revista', despuesDe: 3, src: '/img/clases/regresion-de-lipohipertrofia-al-rotar-sitios.webp', ancho: 731, alto: 304,
       credito: { fuente: 'Yu J, Wang H, Zhou M, et al. Diagnostics (Basel). 2023;13(9):1515, figura 3', url: 'https://doi.org/10.3390/diagnostics13091515', licencia: 'CC BY 4.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
       alt: 'Tres ecografías de la misma zona de piel. En la primera, un rectángulo punteado marca una banda brillante difusa. En la segunda, a los seis meses, un óvalo marca un nódulo más pequeño. En la tercera, a los doce meses, la lesión ya no se ve.',
-      pie: 'Lipohipertrofia en una persona con insulina: difusa al inicio, nodular a los seis meses y ausente a los doce, tras dejar de inyectarse en esa zona [@YU].',
+      pie: 'Lipohipertrofia en una persona con insulina: difusa al inicio, nodular a los seis meses y ausente a los doce, tras dejar de inyectarse en esa zona [5].',
     },
     {
       tipo: 'revista', despuesDe: 5, src: '/img/clases/metodo-para-evaluar-agonistas-de-glp-1-comprados-en-linea.webp', ancho: 780, alto: 459,
@@ -295,6 +296,7 @@ export default {
     'Sin abrir va en la nevera; en uso, por debajo de 30 °C o en la nevera durante un mes, y nunca congelada [2,4].',
     'Los productos ilegales pueden no tener el principio activo o traer más de lo declarado: solo con fórmula y en fuentes autorizadas [8,9].',
   ],
+  presentaciones: PLUMA,
   referencias: [KAUFMANN, EMA_DIABETES, MADER, EMA_PESO, YU, KLONOFF, MARASSI, EMA_ILEGALES, ASHRAF, STERCKX, OMS_FALSIFICADOS],
   keywords: ['pluma de liraglutida', 'cómo aplicar liraglutida', 'técnica de inyección', 'conservación de liraglutida', 'liraglutida en la nevera', 'cadena de frío', 'prueba de flujo', 'rotación de sitios de inyección', 'lipohipertrofia', 'agujas para pluma', 'medicamentos falsificados', 'liraglutida comprada en internet'],
 };

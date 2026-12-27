@@ -1,70 +1,82 @@
 {
-  "/img/clases/fluorouracilo-complicaciones-corneales.webp": {
-    "alto": 222,
-    "ancho": 680,
-    "archivo": "OncolRes-33-67221-f003.jpg",
+  "/img/clases/algoritmo-para-elegir-manejo-medico-o-quirurgico-de-la-neoplasia-escamosa.webp": {
+    "alto": 900,
+    "ancho": 745,
+    "archivo": "ijms-24-00713-g001.jpg",
     "credito": {
-      "fuente": "Corgiolu L, Giannaccare G, Cuccu A. Oncol Res. 2025;33(10):2725–40, figura 3",
+      "fuente": "Yeoh CHY, Lee JJR, Lim BXH, et al. Int J Mol Sci. 2022;24(1):713, figura 1",
       "licencia": "CC BY 4.0",
-      "url": "https://doi.org/10.32604/or.2025.067221"
+      "url": "https://doi.org/10.3390/ijms24010713"
     },
-    "pmcid": "PMC12494095",
+    "pmcid": "PMC9821412",
     "recorte": null
   },
-  "/img/clases/ossn-antes-y-despues-interferon.webp": {
-    "alto": 607,
-    "ancho": 696,
-    "archivo": "abo-87-04-e2023-0026-g02.jpg",
+  "/img/clases/carcinoma-in-situ-conjuntival-en-lampara-tomografia-e-histologia.webp": {
+    "alto": 1115,
+    "ancho": 599,
+    "archivo": "10792_2021_1743_Fig2_HTML.jpg",
     "credito": {
-      "fuente": "Marcos AAA, Freitas D, Barros JDN, et al. Arq Bras Oftalmol. 2024;87(4):e2023-0026, figura 2",
+      "fuente": "Füst Á, Tóth J, Imre L, et al. Int Ophthalmol. 2021;41(5):1827–34, figura 2",
       "licencia": "CC BY 4.0",
-      "url": "https://doi.org/10.5935/0004-2749.2023-0026"
+      "url": "https://doi.org/10.1007/s10792-021-01743-y"
     },
-    "pmcid": "PMC11620333",
+    "pmcid": "PMC8087600",
     "recorte": null
   },
-  "/img/clases/ossn-espectro-clinico.webp": {
-    "alto": 540,
-    "ancho": 700,
-    "archivo": "OncolRes-33-67221-f001a.jpg",
+  "/img/clases/exito-clinico-del-tratamiento-topico-frente-a-la-cirugia.webp": {
+    "alto": 355,
+    "ancho": 669,
+    "archivo": "41598_2022_18545_Fig2_HTML.jpg",
     "credito": {
-      "fuente": "Corgiolu L, Giannaccare G, Cuccu A. Oncol Res. 2025;33(10):2725–40, figura 1",
+      "fuente": "Kozma K, Dömötör ZR, Csutak A, et al. Sci Rep. 2022;12:14221, figura 2",
       "licencia": "CC BY 4.0",
-      "url": "https://doi.org/10.32604/or.2025.067221"
+      "url": "https://doi.org/10.1038/s41598-022-18545-6"
     },
-    "pmcid": "PMC12494095",
+    "pmcid": "PMC9392743",
     "recorte": null
   },
-  "/img/clases/ossn-foto-tomografia-histologia.webp": {
-    "alto": 224,
+  "/img/clases/neoplasia-intraepitelial-en-lampara-de-hendidura-y-tomografia.webp": {
+    "alto": 347,
+    "ancho": 783,
+    "archivo": "diagnostics-14-00122-g004.jpg",
+    "credito": {
+      "fuente": "Chong YJ, Azzopardi M, Hussain G, et al. Diagnostics (Basel). 2024;14(2):122, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diagnostics14020122"
+    },
+    "pmcid": "PMC10814678",
+    "recorte": null
+  },
+  "/img/clases/pterigion-en-la-tomografia-de-segmento-anterior.webp": {
+    "alto": 223,
     "ancho": 750,
-    "archivo": "cureus-0015-00000036320-i01.jpg",
+    "archivo": "cureus-0015-00000036320-i02.jpg",
     "credito": {
-      "fuente": "Başkan C, Kılıcarslan A. Cureus. 2023;15(3):e36320, figura 1",
+      "fuente": "Başkan C, Kılıcarslan A. Cureus. 2023;15(3):e36320, figura 2",
       "licencia": "CC BY 3.0",
       "url": "https://doi.org/10.7759/cureus.36320"
     },
     "pmcid": "PMC10023871",
     "recorte": null
   },
-  "/img/clases/ossn-seis-formas-clinicas.webp": {
-    "alto": 391,
-    "ancho": 777,
-    "archivo": "12886_2022_2340_Fig1_HTML.jpg",
+  "/img/clases/subtipos-clinicos-de-la-neoplasia-escamosa-de-la-superficie-ocular.webp": {
+    "alto": 758,
+    "ancho": 673,
+    "archivo": "41433_2023_2565_Fig1_HTML.jpg",
     "credito": {
-      "fuente": "Tananuvat N, Niparugs M, Wiwatwongwana D, et al. BMC Ophthalmol. 2022;22:121, figura 1",
+      "fuente": "Hӧllhumer R, Michelow P, Williams S. Eye (Lond). 2023;37(17):3602–8, figura 1",
       "licencia": "CC BY 4.0",
-      "url": "https://doi.org/10.1186/s12886-022-02340-y"
+      "url": "https://doi.org/10.1038/s41433-023-02565-1"
     },
-    "pmcid": "PMC8918314",
+    "pmcid": "PMC10686408",
     "recorte": null
   },
-  "/img/clases/pterigion-foto-tomografia-histologia.webp": {
-    "alto": 223,
+  "/img/clases/tres-signos-de-la-neoplasia-escamosa-en-la-tomografia.webp": {
+    "alto": 224,
     "ancho": 750,
-    "archivo": "cureus-0015-00000036320-i02.jpg",
+    "archivo": "cureus-0015-00000036320-i01.jpg",
     "credito": {
-      "fuente": "Başkan C, Kılıcarslan A. Cureus. 2023;15(3):e36320, figura 2",
+      "fuente": "Başkan C, Kılıcarslan A. Cureus. 2023;15(3):e36320, figura 1",
       "licencia": "CC BY 3.0",
       "url": "https://doi.org/10.7759/cureus.36320"
     },

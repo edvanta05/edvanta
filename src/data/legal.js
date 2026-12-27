@@ -22,7 +22,7 @@ export const legalDocs = {
   },
   'tratamiento-de-datos': {
     title: 'Política de tratamiento de datos personales',
-    updated: 'Última actualización: noviembre de 2026',
+    updated: 'Última actualización: diciembre de 2026',
     sections: [
       { h: '1. Responsable', p: `Karla Hernández, operadora de Feliz Sin Tiroides y Edvanta, es responsable del tratamiento de los datos recopilados en esta plataforma. Contacto: ${EMAIL}.` },
       { h: '2. Datos tratados', p: 'Podemos recopilar nombre, correo, país, WhatsApp opcional, interés educativo, fuente de campaña y registros necesarios para entregar recursos o gestionar una compra. No solicitamos historia clínica, identificación ni resultados de laboratorio en los formularios de captación.' },
@@ -32,6 +32,7 @@ export const legalDocs = {
       { h: '6. Derechos', p: `Puedes solicitar acceso, actualización, corrección, revocación o eliminación escribiendo a ${EMAIL} desde el correo registrado. Atenderemos la solicitud de acuerdo con la normativa aplicable.` },
       { h: '7. Seguridad y conservación', p: 'Aplicamos medidas razonables de acceso restringido y minimización. Conservamos los datos durante la relación educativa o comercial y el tiempo necesario para obligaciones legales, salvo solicitud procedente de eliminación.' },
       { h: '8. Grupos de apoyo y datos sensibles', p: 'Al inscribirte en un grupo de apoyo de edvanta.co/comunidades tratamos tu nombre, correo, WhatsApp opcional, país, el grupo que elegiste, quién eres (paciente, cuidador o profesional) y lo que quieres encontrar, para darte el acceso al grupo por WhatsApp y preparar sus temas. Las preguntas de salud de la encuesta (hace cuánto el diagnóstico, qué te cuesta más y tu pregunta) son datos sensibles según la Ley 1581 de 2012: son opcionales, no estás obligado a responderlas y solo se guardan si marcas la autorización expresa para datos sensibles. Esas respuestas solo las ve el equipo de Edvanta, no se comparten con terceros, no se envían por correo y no se usan para publicidad. Puedes pedir en cualquier momento que se corrijan o se borren escribiendo a ' + EMAIL + '.' },
+      { h: '9. Programa de afiliados', p: `Si te inscribes en el programa de afiliados tratamos tu nombre, correo, documento y la cuenta que registres, para calcular y pagarte las comisiones. Si llegas a edvanta.co por el enlace de una persona afiliada, guardamos en tu navegador un identificador al azar durante 30 días, y en nuestros registros el sitio de origen, el tipo de dispositivo y el país de la visita, para saber a quién corresponde la comisión si te inscribes o compras. Si pagas una guía en Hotmart, ese identificador viaja en el enlace de pago y Hotmart nos lo devuelve con la compra. No guardamos tu dirección IP con ese registro y la persona afiliada nunca ve quién eres. Puedes borrar ese identificador limpiando los datos del sitio en tu navegador.` },
     ],
   },
   terminos: {
@@ -78,6 +79,7 @@ export const legalDocs = {
       { h: 'Cómo funcionan', p: 'Si haces clic en un enlace de afiliado y realizas una compra o registro, podemos recibir una comisión, sin ningún costo adicional para ti.' },
       { h: 'Independencia', p: 'Las recomendaciones se hacen con criterio profesional y buscando aportar valor. La disponibilidad, condiciones, certificados y precios de los productos recomendados pueden variar según cada plataforma.' },
       { h: 'Transparencia', p: 'Creemos en la recomendación ética: solo enlazamos recursos que consideramos útiles para nuestra comunidad.' },
+      { h: 'Personas afiliadas a Edvanta', p: 'Edvanta también tiene su propio programa de afiliados (edvanta.co/programa-de-afiliados). Quien participa recibe una comisión por las compras que llegan desde su enlace. El precio que pagas es el mismo.' },
     ],
   },
 };

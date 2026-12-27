@@ -1,5 +1,5 @@
 -- ============================================================
---  284_clases_texto_interferon_visita_2.sql — Experiencias de clase: Curso de interferón alfa-2b en colirio para visitadores médicos
+--  293_clases_texto_interferon_visita_2.sql — Experiencias de clase: Curso de interferón alfa-2b en colirio para visitadores médicos
 --
 --  Generado por scripts/generar-migracion-experiencias.mjs interferon-visita-2
 --  a partir de contenido/experiencias/interferon-visita-2. No editar a mano.
@@ -111,7 +111,7 @@ BEGIN
 
   IF v_n > 0 THEN
     INSERT INTO aula_republicaciones_aprobadas (course_id, aprobado_por, nota)
-    SELECT v_curso, 'Dirección académica de Edvanta', 'Clases ampliadas con experiencia interactiva (284_clases_texto_interferon_visita_2.sql).'
+    SELECT v_curso, 'Dirección académica de Edvanta', 'Clases ampliadas con experiencia interactiva (293_clases_texto_interferon_visita_2.sql).'
      WHERE EXISTS (SELECT 1 FROM aula_courses WHERE id = v_curso AND current_version_id IS NOT NULL);
   END IF;
 

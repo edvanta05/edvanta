@@ -33,6 +33,7 @@ const Embudo = lazy(() => import('./pages/admin/Embudo'));
 const Correos = lazy(() => import('./pages/admin/Correos'));
 const ImportarLista = lazy(() => import('./pages/admin/ImportarLista'));
 const Cursos = lazy(() => import('./pages/admin/Cursos'));
+const Visor = lazy(() => import('./pages/Visor'));
 const Seguimiento = lazy(() => import('./pages/admin/Seguimiento'));
 const Contactos = lazy(() => import('./pages/admin/Contactos'));
 // Edvanta Assist: un solo archivo, cargado solo cuando se abre.
@@ -79,6 +80,9 @@ const Salas = lazy(() => import('./pages/Salas'));
 const Sala = lazy(() => import('./pages/Sala'));
 const Proyectos = lazy(() => import('./pages/Proyectos'));
 const Proyecto = lazy(() => import('./pages/Proyecto'));
+const Afiliados = lazy(() => import('./pages/Afiliados'));
+const AdminAfiliados = lazy(() => import('./pages/admin/Afiliados'));
+const AdminAfiliado = lazy(() => import('./pages/admin/Afiliados').then((m) => ({ default: m.AfiliadoDetalle })));
 const AdminComunidad = lazy(() => import('./pages/admin/Comunidad'));
 
 const fullPage = (element) => <Suspense fallback={<PageLoader />}>{element}</Suspense>;
@@ -109,6 +113,8 @@ const TITLES = [
   [/^\/aula\/salas/, 'Salas de estudio'],
   [/^\/aula\/proyectos\/\d+/, 'Sala de proyecto'],
   [/^\/aula\/proyectos/, 'Salas de proyectos'],
+  [/^\/aula\/afiliados/, 'Afiliados'],
+  [/^\/aula\/admin\/afiliados/, 'Afiliados'],
   [/^\/aula\/admin\/comunidad$/, 'Muro, salas y proyectos'],
   [/^\/aula\/admin\/assist\/ventas/, 'Ventas'],
   [/^\/aula\/admin\/assist/, 'Atención y ventas'],
@@ -141,6 +147,7 @@ const TITLES = [
   [/^\/aula\/docente\/entrega/, 'Revisar entrega'],
   [/^\/aula\/docente\/foro/, 'Revisar foro'],
   [/^\/aula\/docente/, 'Docencia'],
+  [/^\/aula\/visor\//, 'Documento'],
   [/^\/aula\/(curso\/\d+|curso-[^/]+)\/clase/, 'Clase'],
   [/^\/aula\/(curso\/\d+|curso-[^/]+)\/recursos/, 'Recursos del curso'],
   [/^\/aula\/(curso\/\d+|curso-[^/]+)\/certificado/, 'Certificado'],
@@ -226,6 +233,8 @@ export default function AulaApp() {
             <Route path="correos" element={<Correos />} />
             <Route path="contactos/importar" element={<ImportarLista />} />
             <Route path="embudo" element={<Embudo />} />
+            <Route path="afiliados" element={<AdminAfiliados />} />
+            <Route path="afiliados/:id" element={<AdminAfiliado />} />
             <Route path="finanzas" element={<Finanzas />} />
             <Route path="estadistica" element={<Estadistica />} />
             <Route path="cursos" element={<Cursos />} />
@@ -265,6 +274,9 @@ export default function AulaApp() {
             <Route path="*" element={<NotFoundInAula />} />
           </Route>
 
+          {/* Un documento o una presentación en su propia pestaña («Abrir» del visor). */}
+          <Route path="visor/:fileId" element={<RequireAula>{fullPage(<Visor />)}</RequireAula>} />
+
           {/* Curso del participante a pantalla completa, por su nombre
               (/aula/curso-de-…). La dirección vieja por id lleva a esa. */}
           <Route path=":cursoRef" element={<RequireAula>{fullPage(<CursoParticipante />)}</RequireAula>}>
@@ -280,6 +292,7 @@ export default function AulaApp() {
           <Route element={<RequireAula><MarcoAula /></RequireAula>}>
             <Route path="perfil" element={<Perfil />} />
             <Route path="perfil/:id" element={<PerfilDeColega />} />
+            <Route path="afiliados/*" element={<Afiliados />} />
             <Route path="muro/estadisticas" element={<Estadisticas />} />
             <Route path="muro" element={<Muro />} />
             <Route path="salas" element={<Salas />} />

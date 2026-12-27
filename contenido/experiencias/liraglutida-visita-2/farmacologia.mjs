@@ -17,6 +17,7 @@
  * Andrés y los médicos de esta clase son ficticios.
  */
 import { ABOELELA, MIN, ZHENG, WANG, POPOVICIU, TAMAYO, TILINCA } from './fuentes.mjs';
+import { FARMACOLOGIA } from './presentaciones.mjs';
 
 export default {
   titulo: 'Farmacología de la liraglutida: de la molécula al efecto',
@@ -273,6 +274,7 @@ export default {
     'Su biodisponibilidad es de cerca del 55 %, su vida media de unas 13 horas y su estado estable llega en dos a tres días [1,2].',
     'Casi no actúa sobre el citocromo P450; el vaciamiento gástrico lento y la suma con insulina o sulfonilureas son las interacciones que importan [2,7].',
   ],
+  presentaciones: FARMACOLOGIA,
   referencias: [ABOELELA, MIN, ZHENG, WANG, POPOVICIU, TAMAYO, TILINCA],
   keywords: ['farmacología de la liraglutida', 'estructura de la liraglutida', 'farmacocinética de la liraglutida', 'vida media de la liraglutida', 'unión a la albúmina', 'acilación', 'ácido palmítico', 'DPP-4', 'biodisponibilidad', 'interacciones de la liraglutida', 'agonistas del receptor de GLP-1'],
 };

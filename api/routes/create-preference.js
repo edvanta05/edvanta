@@ -10,7 +10,9 @@
  */
 import { MercadoPagoConfig, Preference } from 'mercadopago';
 import { randomUUID } from 'node:crypto';
-import { query } from '../db.js';
+import { pool, query } from '../db.js';
+import { fromPgPool } from '../lib/aula/db.js';
+import { anotarIntento, sinTumbar } from '../lib/afiliados.js';
 import { getServerProduct } from '../lib/catalog.js';
 import { CATEGORIA_DIGITAL, crearConMedio, DESCRIPTOR, impuestosMP, itemMP, pagadorMP } from '../lib/mp-preferencia.js';
 import { SIN_ENTREGA, tieneEntrega } from '../lib/descargas.js';
@@ -123,6 +125,13 @@ export async function createPreferenceRoute(req, res) {
       ]);
     } catch (e) {
       console.error('[create-preference] Error guardando intento:', e.message);
+    }
+
+    // Si llegó por un enlace de afiliado, la comisión espera la confirmación del pago.
+    if (req.body?.visitante) {
+      await sinTumbar('No se anotó la comisión', () => anotarIntento(fromPgPool(pool), {
+        visitante: req.body.visitante, referencia: externalReference, productos: items, total, moneda: currencyId, correo: pagador?.email || null,
+      }));
     }
 
     return res.json({

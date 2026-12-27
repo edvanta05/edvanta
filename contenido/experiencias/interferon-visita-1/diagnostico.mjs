@@ -2,185 +2,169 @@
  * Unidad 1, clase 2. Diagnóstico: clínica, citología y tomografía de
  * coherencia óptica.
  *
- * Leídos en PMC: Höllhumer y otros, 2024, resumen, métodos y resultados con sus
- * tablas 1 a 3; Başkan y Kılıcarslan, 2023, completo con sus figuras 1 y 2;
- * Marcos y otros, 2024, resumen, métodos y resultados; Alvarez y otros, 2021,
- * las partes de tomografía y de seguimiento; Yeoh y otros, 2022, hasta la
- * sección 5; Kozma y otros, 2022, los límites de la tomografía.
+ * Leídos en el texto completo de PMC: Venkateswaran y otros, 2021; Chong y
+ * otros, 2024, con su figura 4; Başkan y Kılıcarslan, 2023, con sus figuras 1
+ * y 2; Füst y otros, 2021; Yeoh y otros, 2022, con su figura 1; Höllhumer y
+ * otros, 2023; Patel y otros, 2021. Leídos en el resumen de PubMed: Phiri y
+ * otros, 2025; Greenfield y otros, 2025.
  *
- * De Höllhumer, los 13 carcinomas invasores y las 16 de 107 lesiones
- * preinvasoras salen de su tabla 1. La especificidad de 33,3 % con leucoplasia
- * tiene un intervalo de 4,3 a 77,7: la clase advierte que es poco firme.
- *
- * El ejemplo de los 100 pacientes es un cálculo de Edvanta con la
- * sensibilidad, la especificidad y la frecuencia de enfermedad (74 %) de
- * Höllhumer. Se redondea a personas enteras.
- *
- * Marcela y el corneólogo son ficticios.
+ * La oftalmóloga y Andrés son ficticios; las imágenes de la pantalla son las
+ * figuras publicadas.
  */
-import { BASKAN, YEOH, HOLLHUMER, KOZMA, MARCOS, ALVAREZ } from './fuentes.mjs';
+import { CHONG, BASKAN, HOLLHUMER_2023, PATEL, YEOH, PHIRI, VENKATESWARAN, FUST, GREENFIELD } from './fuentes.mjs';
 
 export default {
   titulo: 'Diagnóstico: clínica, citología y tomografía de coherencia óptica',
   estiloCitas: 'vancouver',
   duracion: 30,
   bienvenida: {
-    texto: 'Te damos la bienvenida a la segunda clase del Curso de interferón alfa-2b en colirio para visitadores médicos. Ya sabes qué es la enfermedad. Hoy vas a ver cómo la confirma el oftalmólogo y cómo sabe si el tratamiento está funcionando. Vas a leer imágenes reales y a entender qué puede y qué no puede decir cada prueba.',
+    texto: 'Te damos la bienvenida a la segunda clase del Curso de interferón alfa-2b en colirio para visitadores médicos. Hoy vas a ver cómo confirma el oftalmólogo que una lesión de la superficie ocular es una neoplasia escamosa. Vas a conocer la biopsia, la citología, la microscopía confocal y la tomografía de coherencia óptica. También vas a ver cómo esa misma tomografía sirve para seguir la respuesta a las gotas. No vas a interpretar imágenes: vas a entender el lenguaje de quien las interpreta.',
   },
-  objetivo: 'Al terminar vas a poder describir cómo confirma el oftalmólogo el diagnóstico de la neoplasia escamosa y cómo sigue la respuesta al tratamiento.',
+  objetivo: 'Al terminar vas a poder describir cómo confirma el oftalmólogo el diagnóstico y cómo sigue la respuesta al tratamiento.',
   gancho: {
-    titulo: 'La imagen que lo cambió todo',
-    texto: 'Marcela visita a un corneólogo en Medellín. En la pantalla hay dos fotos casi iguales: dos ojos con una carnosidad. El médico abre las tomografías. En una, el epitelio es una línea delgada. En la otra es una franja gruesa y brillante que empieza de golpe. Le pregunta a Marcela cuál de los dos necesita biopsia. Ella mira otra vez las fotos y no puede decidir.',
+    titulo: 'Dos imágenes en la pantalla',
+    texto: 'La oftalmóloga que recibió a Andrés en la clase anterior le muestra dos cortes de tomografía en su pantalla, sin datos de los pacientes. «Una es un pterigión y la otra una neoplasia escamosa. ¿Cuál es cuál? Y otra pregunta: ¿por qué a veces trato sin biopsia?». Andrés ve dos manchas grises. Al terminar esta clase vas a saber qué buscar y por qué ella confía en esa imagen.',
   },
   ilustraciones: [
     {
-      tipo: 'revista', despuesDe: 0, src: '/img/clases/ossn-foto-tomografia-histologia.webp', ancho: 750, alto: 224,
-      credito: { fuente: 'Başkan C, Kılıcarslan A. Cureus. 2023;15(3):e36320, figura 1', url: 'https://doi.org/10.7759/cureus.36320', licencia: 'CC BY 3.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
-      alt: 'Tres paneles de un ojo con neoplasia escamosa. 1A: fotografía con la línea del corte. 1B: tomografía con el epitelio grueso y brillante en la flecha a, el paso brusco al epitelio normal en la flecha b y el plano de separación en la flecha c. 1C: corte teñido de rosa y morado con un epitelio grueso y muchas células de núcleo oscuro.',
-      pie: 'El mismo ojo visto de tres maneras: foto, tomografía e histología. La flecha a señala el epitelio engrosado. La b, el cambio brusco entre lo anormal y lo normal. La c, el plano que separa la lesión del tejido [1].',
+      tipo: 'revista', despuesDe: 0, src: '/img/clases/neoplasia-intraepitelial-en-lampara-de-hendidura-y-tomografia.webp', ancho: 783, alto: 347,
+      credito: { fuente: 'Chong YJ, Azzopardi M, Hussain G, et al. Diagnostics (Basel). 2024;14(2):122, figura 4', url: 'https://doi.org/10.3390/diagnostics14020122', licencia: 'CC BY 4.0' },
+      alt: 'A la izquierda, foto de lámpara de hendidura de un ojo con una lesión blanca y gelatinosa en el borde de la córnea, señalada con una flecha roja. A la derecha, el corte de tomografía de la misma zona, con flechas amarillas sobre el epitelio engrosado.',
+      pie: 'Una neoplasia intraepitelial vista de dos maneras. La lámpara muestra la lesión; la tomografía de segmento anterior muestra el epitelio engrosado en la conjuntiva, el limbo y la córnea [1].',
     },
     {
-      tipo: 'revista', despuesDe: 3, src: '/img/clases/pterigion-foto-tomografia-histologia.webp', ancho: 750, alto: 223,
-      credito: { fuente: 'Başkan C, Kılıcarslan A. Cureus. 2023;15(3):e36320, figura 2', url: 'https://doi.org/10.7759/cureus.36320', licencia: 'CC BY 3.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
-      alt: 'Tres paneles de un ojo con pterigión. 2A: fotografía con la línea del corte. 2B: tomografía con un epitelio delgado en la flecha b y, debajo, un tejido grueso y brillante en la flecha a. 2C: corte teñido con un epitelio delgado sobre un tejido laxo.',
-      pie: 'Un pterigión con las mismas tres pruebas. Aquí el epitelio de la flecha b es delgado. Lo grueso está debajo, en la flecha a. Compáralo con la imagen de apertura [1].',
+      tipo: 'revista', despuesDe: 4, src: '/img/clases/tres-signos-de-la-neoplasia-escamosa-en-la-tomografia.webp', ancho: 750, alto: 224,
+      credito: { fuente: 'Başkan C, Kılıcarslan A. Cureus. 2023;15(3):e36320, figura 1', url: 'https://doi.org/10.7759/cureus.36320', licencia: 'CC BY 3.0' },
+      alt: 'Tres paneles de una neoplasia escamosa. A la izquierda, la foto del ojo con la línea del corte. En el centro, el corte de tomografía con tres flechas. A la derecha, la histología con células displásicas.',
+      pie: 'Los tres signos en la tomografía: epitelio grueso y brillante, flecha a; cambio brusco entre el epitelio normal y el anormal, flecha b; y un plano de separación con el tejido que la rodea, flecha c. La histología confirma la displasia [3].',
+    },
+    {
+      tipo: 'revista', despuesDe: 4, src: '/img/clases/pterigion-en-la-tomografia-de-segmento-anterior.webp', ancho: 750, alto: 223,
+      credito: { fuente: 'Başkan C, Kılıcarslan A. Cureus. 2023;15(3):e36320, figura 2', url: 'https://doi.org/10.7759/cureus.36320', licencia: 'CC BY 3.0' },
+      alt: 'Tres paneles de un pterigión. A la izquierda, la foto del ojo. En el centro, el corte de tomografía con un epitelio delgado sobre un tejido brillante y grueso. A la derecha, la histología con epitelio delgado.',
+      pie: 'En el pterigión, lo grueso y brillante está debajo del epitelio, flecha a, y el epitelio es delgado, flecha b. Es el patrón contrario al de la neoplasia [3].',
     },
   ],
   activacion: [
-    { pregunta: '¿Qué es más útil para descartar una enfermedad: una prueba que casi nunca la pasa por alto o una que casi nunca se equivoca al decir que sí?', respuesta: 'La que casi nunca la pasa por alto. A esa capacidad se le llama sensibilidad.' },
-    { pregunta: 'Si una lesión ya no se ve a simple vista, ¿el tratamiento terminó?', respuesta: 'No siempre. Puede quedar enfermedad que solo se ve con una prueba de imagen.' },
+    { pregunta: '¿Qué crees que es más seguro para confirmar un tumor: una foto, una imagen o un pedazo de tejido?', respuesta: 'El tejido. La biopsia con estudio histológico es la prueba de referencia; los demás métodos ayudan a sospechar y a seguir la lesión [2].' },
+    { pregunta: '¿Has oído hablar de una «biopsia óptica»?', respuesta: 'Así se le dice a la tomografía de coherencia óptica de alta resolución, porque sus imágenes se parecen a lo que muestra el microscopio [4].' },
   ],
   objetivos: [
-    'Reconocer los signos clínicos que despiertan la sospecha y las lesiones con las que se confunde.',
-    'Explicar qué ve la tomografía de coherencia óptica y sus tres signos clásicos.',
-    'Comparar la tomografía, la citología de impresión y el azul de metileno con la histología.',
-    'Describir cómo se sigue la respuesta al tratamiento.',
+    'Reconocer los signos clínicos que hacen sospechar la enfermedad y sus principales imitadores.',
+    'Explicar por qué la biopsia con estudio histológico es la prueba de referencia.',
+    'Comparar la citología de impresión, la microscopía confocal y la tomografía de coherencia óptica.',
+    'Describir los tres signos de la enfermedad en la tomografía y sus límites.',
+    'Explicar cómo se sigue la respuesta al tratamiento tópico.',
   ],
   conceptos: [
-    { icono: 'Ruler', termino: 'Tomografía de coherencia óptica', definicion: 'Imagen de cortes muy finos del ojo hecha con luz, sin contacto. Se abrevia OCT.' },
-    { icono: 'Droplets', termino: 'Citología de impresión', definicion: 'Un filtro de papel se apoya sobre la lesión y levanta las células superficiales para verlas al microscopio.' },
-    { icono: 'Target', termino: 'Sensibilidad', definicion: 'De quienes tienen la enfermedad, el porcentaje en que la prueba sale positiva.' },
-    { icono: 'ShieldCheck', termino: 'Especificidad', definicion: 'De quienes no tienen la enfermedad, el porcentaje en que la prueba sale negativa.' },
+    { icono: 'Microscope', termino: 'Estudio histológico', definicion: 'Análisis al microscopio del tejido que se retira en una biopsia. Es la prueba de referencia para confirmar la enfermedad [2].' },
+    { icono: 'StickyNote', termino: 'Citología de impresión', definicion: 'Prueba poco invasiva que recoge las células de la superficie de la lesión. Solo evalúa las capas más superficiales [2,3].' },
+    { icono: 'ScanEye', termino: 'Tomografía de coherencia óptica', definicion: 'Imagen hecha con luz que muestra un corte transversal del ojo, sin tocarlo, con una resolución de pocas micras [4].' },
+    { icono: 'Focus', termino: 'Microscopía confocal in vivo', definicion: 'Técnica que muestra las células del ojo vivo en un plano frontal, con mucho aumento y un campo de visión pequeño [4].' },
+    { icono: 'EyeOff', termino: 'Enfermedad subclínica', definicion: 'Lesión que ya no se ve en el examen, pero que la tomografía todavía detecta [4].' },
   ],
   mapa: {
-    centro: 'Confirmar y seguir',
+    centro: 'Cómo se confirma la neoplasia escamosa',
     ramas: [
-      { titulo: 'Sospechar', icono: 'Activity', nodos: ['Lámpara de hendidura', 'Vasos nutricios', 'Placa o gelatina'] },
-      { titulo: 'Mirar sin cortar', icono: 'Ruler', nodos: ['Tomografía', 'Citología de impresión', 'Azul de metileno'] },
-      { titulo: 'Confirmar', icono: 'ClipboardCheck', nodos: ['Biopsia', 'Histología', 'Membrana basal'] },
-      { titulo: 'Seguir', icono: 'Clock', nodos: ['Fotos en serie', 'Tomografía en controles', 'Vigilar recurrencia'] },
+      { titulo: 'Sospecha', icono: 'Search', nodos: ['Masa que crece', 'Vasos nutricios', 'Imita a un pterigión'] },
+      { titulo: 'Tejido', icono: 'Microscope', nodos: ['Biopsia', 'Prueba de referencia', 'Define el grado'] },
+      { titulo: 'Células', icono: 'StickyNote', nodos: ['Citología de impresión', 'Solo la superficie', 'Útil con pocos recursos'] },
+      { titulo: 'Imagen', icono: 'ScanEye', nodos: ['Epitelio grueso', 'Epitelio brillante', 'Cambio brusco'] },
+      { titulo: 'Seguimiento', icono: 'Repeat', nodos: ['Grosor que baja', 'Enfermedad que no se ve', 'Más semanas de gotas'] },
     ],
   },
   secciones: [
     {
-      titulo: 'La sospecha empieza en la lámpara',
+      titulo: 'La sospecha empieza en la lámpara de hendidura',
       parrafos: [
-        'El oftalmólogo examina la lesión con la lámpara de hendidura, un microscopio con luz para el ojo. Busca una lesión elevada, gelatinosa, papiliforme o blanquecina, con vasos que la alimentan [1]. También mide cuánto limbo ocupa y toma una foto para comparar en los controles.',
-        'Esa medida se da en horas de reloj. El limbo se imagina como la esfera de un reloj, y una lesión que va de las tres a las cinco ocupa dos horas. El dato vuelve en la próxima clase, porque ayuda a elegir el tratamiento.',
-        'El examen clínico no basta. La lista de lesiones parecidas incluye el pterigión, el papiloma, la disqueratosis, las cicatrices, el pannus y el melanoma sin pigmento [1]. Algunas son benignas. Otras son más graves que la neoplasia escamosa.',
-        'Por eso existe un estándar de referencia: la histología [2]. Se toma una muestra o se retira la lesión completa, y el patólogo la estudia. Solo así se ve si las células cruzaron la membrana basal.',
-        'La biopsia puede ser de dos tipos. La incisional toma un fragmento, y se usa cuando la lesión es grande. La escisional retira toda la lesión y sirve a la vez de diagnóstico y de tratamiento. En el estudio que verás más adelante, las lesiones de hasta cuatro horas de reloj se retiraron completas. De las mayores se tomó un fragmento, y luego recibieron gotas [3].',
+        'Todo empieza con lo que el oftalmólogo ve. En la clase anterior viste las señales: una masa elevada, que crece y tiene vasos nutricios. Su aspecto puede ser gelatinoso, blanco como una placa o con papilas [5]. Algunas tinciones ayudan. La lesión suele teñirse con rosa de bengala, un colorante que se aplica sobre la superficie del ojo [3]. Y el azul de metileno sirve para ver mejor los bordes [5].',
+        'En los pacientes con VIH, las lesiones suelen ser más grandes. Llegan con más frecuencia al fondo del saco conjuntival, tienen más placa blanca y vasos nutricios más marcados [6].',
+        '¿Por qué no basta con mirar? Porque muchas lesiones se parecen. La lista de imitadores incluye el pterigión, la disqueratosis, el melanoma sin pigmento, el papiloma, las cicatrices y el pannus, que es una invasión de vasos sobre la córnea [3]. Varias son benignas. Otras pueden ser graves. Y el pterigión y la pinguécula comparten con la neoplasia un mismo factor de riesgo, el sol [2].',
+        'Aquí está la primera lección para tu visita. Una sospecha clínica no es un diagnóstico. Por eso el oftalmólogo necesita pruebas que confirmen lo que ve. Vamos con ellas, de la más invasiva a la menos invasiva.',
       ],
     },
     {
-      titulo: 'La tomografía: un corte sin bisturí',
+      titulo: 'La biopsia: la prueba de referencia',
       parrafos: [
-        'La tomografía de coherencia óptica usa luz para dibujar un corte del ojo. No toca la superficie y no duele. Por eso se la describe como una biopsia óptica [3].',
-        'En la neoplasia escamosa se buscan tres signos. El primero es un epitelio grueso y muy brillante. El segundo es un paso brusco entre el epitelio normal y el anormal. El tercero es un plano que separa el epitelio del tejido que lo sostiene [3]. Ubícalos en la imagen de apertura.',
-        'El grosor ayuda mucho. En un estudio con 40 pacientes, el epitelio midió en promedio 295 micras en la neoplasia y 81 en el pterigión [1]. Con un corte de 97 micras, los autores separaron los dos grupos casi sin errores [1].',
-        'Ese resultado viene de un estudio pequeño, retrospectivo y con solo dos diagnósticos posibles. En la consulta real hay más. Por eso conviene mirar también un estudio con pacientes menos seleccionados.',
-        'Hay otro detalle que un buen lector nota. El punto de corte cambió entre estudios: 97 micras en uno y 140 en el otro [1,3]. Depende del equipo, de la población y de con qué se compara. Un número de micras no se traslada de un consultorio a otro como si fuera una ley.',
+        'La primera es la biopsia. Se retira una parte de la lesión, que se llama biopsia incisional, o la lesión completa, que se llama excisional. Luego el patólogo la estudia al microscopio. Ese estudio histológico es la prueba de referencia para confirmar la enfermedad [2]. Además, define el grado: si es una neoplasia intraepitelial, un carcinoma in situ o un carcinoma invasor [5].',
+        'Cuando se sospecha un cáncer, lo recomendable es retirar la lesión completa [3]. Pero la biopsia tiene límites. Es un procedimiento invasivo. Y puede no detectar toda la enfermedad, porque solo estudia la pieza que se retiró [3].',
+        'Aquí aparece la segunda pregunta de la oftalmóloga. Si el plan es tratar con gotas, retirar la lesión completa cambia el plan. Por eso, en el manejo médico, el diagnóstico a menudo se apoya en la clínica y en la imagen, sin biopsia [7]. Esa decisión es del especialista. Tu tarea es entender por qué la toma, no opinar sobre ella.',
       ],
     },
     {
-      titulo: 'Tres pruebas frente a la biopsia',
+      titulo: 'Citología y microscopía confocal',
       parrafos: [
-        'Un hospital de Johannesburgo comparó tres pruebas en 182 masas de la conjuntiva. Todas tuvieron biopsia. En 135 se confirmó la neoplasia y 47 fueron benignas [3].',
-        'La tomografía, con un corte de 140 micras, tuvo una sensibilidad del 87,2 % y una especificidad del 75,6 % [3]. La citología de impresión quedó por debajo, con 72,4 % y 74,3 % [3]. Además, el 27 % de sus muestras no tenía células suficientes para analizarse [3].',
-        'El azul de metileno es un colorante que tiñe las células tumorales. Su sensibilidad fue la más alta, 91,9 %. Su especificidad fue la más baja, 55,3 % [3]. Sirve para tamizar, no para confirmar: muchas lesiones benignas también se tiñen.',
-        'Ninguna prueba reemplazó a la biopsia. La tomografía tuvo sombras en casi la mitad de los casos, por la placa blanca o por el grosor de la masa [3]. Con sombra no se ve la profundidad. Y aunque se vea, la tomografía no puede asegurar que no haya invasión [4].',
-        'La etapa de la enfermedad también cambia el resultado. La tomografía detectó los 13 carcinomas invasores del estudio, pero dejó pasar 16 de 107 lesiones preinvasoras [3]. Es decir, falla más donde el daño es más sutil. Un resultado normal no debe frenar el estudio de una lesión que preocupa.',
-        'Si te preguntan cuál es la mejor prueba, la respuesta es otra pregunta. ¿Mejor para qué? Para tamizar, la que pasa menos casos por alto. Para confirmar, la histología.',
+        'Vamos con dos métodos menos invasivos. El primero es la citología de impresión. Recoge células de la superficie de la lesión sin cortar tejido. Su límite es claro: solo evalúa las capas más superficiales del epitelio [2,3].',
+        '¿Qué tan bien funciona? Un estudio en dos hospitales de Kenia la comparó con la histología en 40 pacientes. Detectó a todos los que tenían la enfermedad. Pero de cada 100 resultados positivos, unos 71 fueron verdaderos y el resto falsas alarmas [8]. Los autores advierten que muchos pacientes llegaron con lesiones avanzadas, más fáciles de detectar. Concluyen que es útil donde no hay acceso fácil a la histología [8].',
+        'El segundo es la microscopía confocal in vivo. Muestra las células del ojo vivo con mucho aumento. En la enfermedad se ven células con el citoplasma brillante y un núcleo grande para su tamaño. También un borde claro entre el epitelio normal y el anormal, y la pérdida de los nervios bajo el epitelio [4].',
+        'Pero tiene límites prácticos. Exige un operador con mucha experiencia y un paciente que colabore, porque el equipo se acerca mucho al ojo. Solo muestra un plano frontal y un campo pequeño. Y en un estudio con población afroamericana no logró separar bien la enfermedad de las lesiones benignas [4].',
       ],
     },
     {
-      titulo: 'Cuándo ayuda la citología',
+      titulo: 'La tomografía de coherencia óptica',
       parrafos: [
-        'La citología de impresión es sencilla. Se pone anestesia en gotas, se apoya un filtro sobre la lesión unos segundos y se retira con las células pegadas [5]. Se puede repetir sin dejar cicatriz. La lectura necesita un citólogo con experiencia en el ojo.',
-        'Es valiosa cuando hay que vigilar durante años. Un estudio de Brasil la usó en personas con xeroderma pigmentoso, una enfermedad hereditaria con riesgo muy alto de tumores en la piel y los ojos [5]. Un resultado negativo acertó en el 93 % de los casos. Uno positivo, en el 67 % [5].',
-        'Fíjate en la referencia de ese estudio. No compararon con la biopsia, sino con el diagnóstico clínico [5]. Sus cifras no se pueden poner en la misma tabla que las de Johannesburgo.',
-        'La citología tiene otro límite. Solo muestra las capas superficiales [1]. No puede decir si hay invasión. Un resultado negativo con una lesión sospechosa no cierra el caso.',
-        'La placa blanca le pone otra dificultad, porque la queratina cubre las células que interesan. En las lesiones con leucoplasia la especificidad cayó al 33,3 %. Sin leucoplasia fue del 82,8 % [3]. El primer dato viene de muy pocas lesiones benignas, así que tómalo como una señal y no como una cifra firme.',
+        'Llegamos a la prueba que más ha cambiado la práctica. La tomografía de coherencia óptica de alta resolución usa luz para hacer un corte transversal del ojo. Es rápida, no toca el ojo y permite varios cortes de la lesión. Además, sus imágenes son fáciles de leer incluso para clínicos con poca experiencia [4].',
+        'En la neoplasia escamosa muestra tres signos. Primero, un epitelio engrosado. Segundo, un epitelio hiperreflectivo, es decir, que se ve más brillante. Tercero, un cambio brusco entre el epitelio normal y el anormal [4]. Esos signos se parecen a lo que muestra el microscopio. Por eso se habla de una «biopsia óptica» [4].',
+        'Ahora resolvamos la pantalla de la oftalmóloga. En el pterigión, el epitelio es delgado y lo grueso y brillante está debajo de él [3]. En la neoplasia pasa lo contrario: el engrosado es el propio epitelio. En un estudio con 21 neoplasias y 19 pterigiones, el epitelio midió en promedio unas 295 micras en la neoplasia, frente a unas 81 en el pterigión. Un límite de 97 micras detectó todas las neoplasias y solo confundió cerca de 1 de cada 20 pterigiones [3]. Otro estudio, con un equipo comercial, encontró que un límite de 120 micras separaba ambos sin errores [4].',
+        'La tomografía también tiene límites. En lesiones muy gruesas, la luz no llega al fondo y se pierde el borde inferior [4]. Para esos casos, la ecografía de alta frecuencia mide mejor el grosor y ayuda a buscar invasión dentro del ojo [4]. Y hay lesiones benignas que la imitan. En una serie de 13 pacientes con una tomografía típica de la enfermedad, 6 tenían otra cosa, como un papiloma [7]. Por eso sus autores se preguntan si se puede omitir la histología antes de tratar con gotas [7].',
+        'La investigación sigue. Un modelo de inteligencia artificial analizó cortes de tomografía para separar la neoplasia del pterigión y la pinguécula. Acertó en unos 90 de cada 100 cortes, y detectó más neoplasias que los expertos [9]. Todavía es un estudio de un solo centro, no una herramienta de uso diario.',
       ],
     },
     {
-      titulo: 'Seguir la respuesta',
+      titulo: 'Seguir la respuesta a las gotas',
       parrafos: [
-        'Cuando el tratamiento son gotas, no hay una pieza quirúrgica que estudiar. La pregunta en cada control es si queda enfermedad. Las fotos en serie ayudan, pero no alcanzan.',
-        'Un trabajo citado por el grupo de Miami encontró enfermedad en la tomografía en el 17 % de los casos que parecían resueltos a simple vista [6]. Por eso ese grupo considera la imagen muy útil para seguir el tratamiento con gotas [6]. La prueba se puede repetir en cada control, sin contacto y sin molestias.',
-        'La consecuencia es práctica. Suspender cuando la lesión deja de verse puede ser demasiado pronto. El especialista combina el examen, las fotos y la tomografía antes de decidir [6]. Después sigue vigilando, porque la lesión puede volver.',
-        'La citología también puede confundir en el seguimiento. En el estudio de Brasil, una paciente tratada con gotas de interferón ya no tenía lesión visible. La citología aún mostraba células atípicas, y los autores la contaron como falso positivo [5].',
-        'Para tu visita, esto tiene una traducción. Antes de hablar de porcentajes de respuesta, pregunta cómo se midió la respuesta. Un estudio que usó tomografía y otro que usó solo el examen clínico no miden lo mismo.',
-        'Tres preguntas te sirven en cualquier conversación. ¿Cómo se confirmó el diagnóstico? ¿Cómo se definió la resolución? ¿Cuánto tiempo se siguió a los pacientes? Las vas a usar en toda la unidad 3, cuando leamos los estudios del interferón.',
+        'La tomografía no solo diagnostica. También sigue el tratamiento. Con las gotas, el epitelio se vuelve más delgado y menos brillante, hasta recuperar su forma normal [4]. La microscopía confocal también muestra cambios. Tras dos meses de interferón alfa-2b tópico, las células se vieron menos brillantes y el borde entre lo normal y lo anormal se desdibujó. Más adelante reaparecieron los nervios [4].',
+        'Aquí está un dato que te conviene recordar. En un estudio, 17 de cada 100 pacientes que parecían curados en el examen todavía tenían enfermedad en la tomografía. Necesitaron uno o dos meses más de gotas. Y a los dos años no hubo recurrencias [4]. Esa es la enfermedad subclínica: la que ya no se ve, pero sigue ahí.',
+        '¿Qué significa para ti? Que la duración del tratamiento la decide el oftalmólogo con lo que ve en la tomografía, no con el calendario. Si un médico te dice que siguió las gotas después de que la lesión desapareció, tiene una razón. Y si el diagnóstico es incierto, una propuesta publicada sugiere hacer tomografía y citología de impresión antes de operar [2].',
+        'Vuelve a Andrés. Ya sabe cuál imagen es cuál: el epitelio grueso y brillante, con cambio brusco, es la neoplasia. Y ya sabe por qué la oftalmóloga a veces trata sin biopsia: porque la tomografía se parece al microscopio, aunque no lo reemplaza del todo.',
       ],
     },
   ],
   figuras: [
     {
-      tipo: 'grafico', despuesDe: 3, titulo: 'Sensibilidad y especificidad frente a la biopsia',
-      alt: 'Barras con la sensibilidad y la especificidad de tres pruebas. Azul de metileno: 91,9 % y 55,3 %. Tomografía: 87,2 % y 75,6 %. Citología de impresión: 72,4 % y 74,3 %.',
-      eje: 'Porcentaje frente a la histología',
-      barras: [
-        { etiqueta: 'Azul de metileno, sensibilidad', valor: 91.9, rotulo: '91,9 %', tono: 'bien' },
-        { etiqueta: 'Azul de metileno, especificidad', valor: 55.3, rotulo: '55,3 %', tono: 'alerta' },
-        { etiqueta: 'Tomografía, sensibilidad', valor: 87.2, rotulo: '87,2 %', tono: 'bien' },
-        { etiqueta: 'Tomografía, especificidad', valor: 75.6, rotulo: '75,6 %', tono: 'normal' },
-        { etiqueta: 'Citología, sensibilidad', valor: 72.4, rotulo: '72,4 %', tono: 'normal' },
-        { etiqueta: 'Citología, especificidad', valor: 74.3, rotulo: '74,3 %', tono: 'normal' },
-      ],
-      nota: 'La citología se calculó solo con las muestras que tenían células suficientes. El 27 % quedó por fuera.',
-      fuente: 'Höllhumer y otros, 2024 [3].',
-    },
-    {
-      tipo: 'tabla', despuesDe: 4, titulo: 'Qué responde cada prueba',
-      alt: 'Tabla con cuatro pruebas, lo que muestra cada una, su ventaja y su límite.',
-      columnas: ['Prueba', 'Qué muestra', 'Ventaja', 'Límite'],
+      tipo: 'tabla', despuesDe: 3, titulo: 'Cuatro formas de confirmar o seguir la lesión',
+      alt: 'Tabla que compara la histología, la citología de impresión, la microscopía confocal y la tomografía de coherencia óptica según qué muestran, su ventaja y su límite.',
+      columnas: ['Método', 'Qué muestra', 'Ventaja', 'Límite'],
       filas: [
-        ['Tomografía', 'Un corte del epitelio y del tejido profundo', 'Sin contacto y repetible', 'Sombras; no asegura ausencia de invasión'],
-        ['Citología de impresión', 'Células de las capas superficiales', 'Repetible y poco invasiva', 'Muestras insuficientes; no ve la profundidad'],
-        ['Azul de metileno', 'Zonas que captan el colorante', 'Pasa pocos casos por alto', 'También tiñe lesiones benignas'],
-        ['Biopsia con histología', 'Todo el espesor del tejido', 'Es la referencia', 'Exige un procedimiento'],
+        ['Biopsia con histología', 'El tejido al microscopio [2]', 'Prueba de referencia y define el grado [2,5]', 'Invasiva; solo informa sobre lo que se retiró [3]'],
+        ['Citología de impresión', 'Las células de la superficie [2]', 'Poco invasiva [8]', 'Solo las capas superficiales [3]'],
+        ['Microscopía confocal', 'Las células en un plano frontal [4]', 'Mucho aumento [4]', 'Campo pequeño y operador experto [4]'],
+        ['Tomografía de coherencia óptica', 'Un corte transversal del epitelio [4]', 'Rápida, sin contacto y repetible [4]', 'No ve el fondo de lesiones muy gruesas [4]'],
       ],
-      fuente: 'Höllhumer y otros [3], Kozma y otros [4], y Başkan y Kılıcarslan [1].',
+      fuente: 'Yeoh y otros, 2022; Başkan y Kılıcarslan, 2023; Phiri y otros, 2025; Venkateswaran y otros, 2021.',
     },
     {
-      tipo: 'clave', despuesDe: 5, variante: 'dato',
-      titulo: 'Lo que el ojo ya no ve',
-      texto: 'En un estudio, la tomografía encontró enfermedad en el 17 % de los casos que parecían resueltos en el examen.',
+      tipo: 'tabla', despuesDe: 4, titulo: 'Neoplasia o pterigión en la tomografía',
+      alt: 'Tabla que compara la neoplasia escamosa y el pterigión en la tomografía: grosor del epitelio, brillo y dónde está lo grueso.',
+      columnas: ['Rasgo', 'Neoplasia escamosa', 'Pterigión'],
+      filas: [
+        ['Epitelio', 'Grueso: unas 295 micras en promedio [3]', 'Delgado: unas 81 micras en promedio [3]'],
+        ['Brillo del epitelio', 'Alto [4]', 'Moderado [3]'],
+        ['Transición', 'Brusca entre lo normal y lo anormal [4]', 'Sin cambio brusco del epitelio [3]'],
+        ['Dónde está lo grueso', 'En el propio epitelio [3]', 'Debajo del epitelio [3]'],
+      ],
+      fuente: 'Başkan y Kılıcarslan, 2023; Venkateswaran y otros, 2021.',
     },
     {
-      tipo: 'flujo', despuesDe: 5, titulo: 'El recorrido del diagnóstico',
-      alt: 'Flujo de tres preguntas: si la lesión es sospechosa, si la tomografía muestra los signos clásicos y si ya hay confirmación por histología.',
+      tipo: 'clave', despuesDe: 4, variante: 'idea', titulo: 'Los tres signos',
+      texto: 'Epitelio grueso, epitelio brillante y cambio brusco entre lo normal y lo anormal. Con esas tres palabras vas a entender cualquier conversación sobre la tomografía [4].',
+    },
+    {
+      tipo: 'flujo', despuesDe: 5, titulo: 'Del hallazgo al plan, según una propuesta publicada',
+      alt: 'Flujo de dos preguntas tomado de una propuesta de manejo: si el diagnóstico es seguro y si la lesión es grande o múltiple, con sus caminos hacia la cirugía o el manejo médico.',
       preguntas: [
         {
-          pregunta: '¿La lesión tiene signos de sospecha en la lámpara?',
+          pregunta: '¿El diagnóstico es seguro?',
           respuestas: [
-            { cuando: 'Sí', hacer: 'Se documenta con fotos y se estudia con las pruebas disponibles.', tono: 'alerta', sigue: true },
-            { cuando: 'No, pero cambia o no mejora', hacer: 'También se estudia: puede imitar otras lesiones [1].', tono: 'normal', sigue: true },
+            { cuando: 'Sí', hacer: 'Se valora el tamaño y el número de lesiones.', tono: 'normal' },
+            { cuando: 'No', hacer: 'Se sugiere tomografía y citología de impresión antes de la cirugía [2].', tono: 'alerta' },
           ],
         },
         {
-          pregunta: '¿La tomografía muestra epitelio grueso, brillante y con cambio brusco?',
+          pregunta: '¿La lesión es grande o hay varias?',
           respuestas: [
-            { cuando: 'Sí', hacer: 'La sospecha aumenta. Se planea la confirmación.', tono: 'alerta', sigue: true },
-            { cuando: 'No, o hay sombra', hacer: 'La duda sigue abierta. La prueba no reemplaza la histología [3].', tono: 'normal', sigue: true },
-          ],
-        },
-        {
-          pregunta: '¿Hay confirmación por histología?',
-          respuestas: [
-            { cuando: 'Sí', hacer: 'El especialista define el tratamiento y el seguimiento.', tono: 'bien' },
-            { cuando: 'No', hacer: 'El especialista decide si hace biopsia; es el estándar de referencia [2].', tono: 'normal' },
+            { cuando: 'Sí', hacer: 'El manejo médico con gotas es una opción, según el paciente [2].', tono: 'normal' },
+            { cuando: 'No', hacer: 'La cirugía suele preferirse en lesiones pequeñas y únicas [2].', tono: 'normal' },
           ],
         },
       ],
@@ -189,98 +173,98 @@ export default {
   pausas: [
     {
       despuesDe: 2, objetivo: 2,
-      pregunta: '¿Cuál de estos es un signo clásico de la neoplasia en la tomografía?',
+      pregunta: '¿Cuál es la prueba de referencia para confirmar la enfermedad?',
       opciones: [
-        { texto: 'Un epitelio delgado sobre un tejido grueso.', correcta: false, retro: 'Ese patrón es el del pterigión.' },
-        { texto: 'Un paso brusco del epitelio normal al anormal.', correcta: true, retro: 'Correcto. Se acompaña de un epitelio grueso y brillante [3].' },
-        { texto: 'Una córnea transparente sin ningún relieve.', correcta: false, retro: 'Eso corresponde a una córnea sin lesión.' },
+        { texto: 'La biopsia con estudio histológico.', correcta: true, retro: 'Correcto. Además define el grado de la lesión [2,5].' },
+        { texto: 'La foto tomada con la lámpara de hendidura.', correcta: false, retro: 'La lámpara da la sospecha, no la confirmación [2].' },
+        { texto: 'La tinción de la superficie con azul de metileno.', correcta: false, retro: 'Ayuda a ver los bordes, pero no confirma el diagnóstico [5].' },
       ],
     },
     {
-      despuesDe: 3, objetivo: 3,
-      pregunta: 'El azul de metileno tuvo 91,9 % de sensibilidad y 55,3 % de especificidad. ¿Para qué sirve?',
+      despuesDe: 4, objetivo: 4,
+      pregunta: '¿Qué signos de la tomografía sugieren una neoplasia escamosa?',
       opciones: [
-        { texto: 'Para tamizar, porque pasa pocos casos por alto.', correcta: true, retro: 'Correcto. Un resultado positivo todavía necesita confirmarse [3].' },
-        { texto: 'Para confirmar, porque casi nunca se equivoca.', correcta: false, retro: 'Su especificidad es baja: tiñe muchas lesiones benignas.' },
-        { texto: 'Para medir qué tan profunda es la invasión.', correcta: false, retro: 'Es un colorante de superficie y no mide profundidad.' },
+        { texto: 'Epitelio grueso, brillante y con cambio brusco.', correcta: true, retro: 'Exacto. Son los tres signos clásicos [4].' },
+        { texto: 'Un epitelio delgado sobre un tejido muy brillante.', correcta: false, retro: 'Ese es el patrón del pterigión [3].' },
+        { texto: 'Un epitelio normal con una sombra oscura debajo.', correcta: false, retro: 'No corresponde a los signos descritos de la neoplasia [4].' },
       ],
     },
     {
-      despuesDe: 5, objetivo: 4,
-      pregunta: 'La lesión ya no se ve en el examen. ¿Qué aporta la tomografía?',
+      despuesDe: 5, objetivo: 5,
+      pregunta: '¿Qué es la enfermedad subclínica?',
       opciones: [
-        { texto: 'Puede mostrar enfermedad que no se ve a simple vista.', correcta: true, retro: 'Correcto. Ocurrió en el 17 % de los casos de un estudio [6].' },
-        { texto: 'Nada, porque el examen clínico es suficiente.', correcta: false, retro: 'El examen puede pasar por alto enfermedad residual.' },
-        { texto: 'Confirma que la persona no volverá a enfermarse.', correcta: false, retro: 'Ninguna prueba garantiza que no habrá recurrencia.' },
+        { texto: 'La que ya no se ve, pero la tomografía detecta.', correcta: true, retro: 'Correcto. En un estudio la tenían 17 de cada 100 pacientes aparentemente curados [4].' },
+        { texto: 'Una lesión benigna que imita a la neoplasia escamosa.', correcta: false, retro: 'Eso es un imitador, como el papiloma [7].' },
+        { texto: 'La que solo aparece en pacientes que tienen VIH.', correcta: false, retro: 'La enfermedad subclínica puede quedar en cualquier paciente tratado [4].' },
       ],
     },
   ],
   acciones: [
-    { despuesDe: 3, titulo: 'Practica la lectura de pruebas', texto: 'Resuelve el examen de atención farmacéutica y fíjate en las preguntas que piden interpretar un dato antes de actuar.', boton: 'Ir al examen', ruta: '/examenes/examen-de-atencion-farmaceutica' },
-    { titulo: 'Explica un corte', texto: 'Vuelve a las dos imágenes de esta clase. Tapa los pies de foto y explica en voz alta cuál es la neoplasia y cuál el pterigión. Después, mide tus bases con un examen.', boton: 'Ir al examen', ruta: '/examenes/examen-de-farmacologia-general' },
+    { despuesDe: 5, titulo: 'Conoce uno de los colirios', texto: 'La tomografía sigue la respuesta a las gotas. Revisa la monografía del fluorouracilo, uno de los tres medicamentos tópicos.', boton: 'Ver fluorouracilo', ruta: '/vademecum/fluorouracilo' },
+    { titulo: 'Prepárate para la clase 3', texto: 'La próxima clase compara la cirugía con los medicamentos tópicos. Pon a prueba lo que sabes de farmacología oncológica.', boton: 'Ir al examen', ruta: '/examenes/examen-avanzado-de-farmacologia-oncologica' },
   ],
   ejemploResuelto: {
-    titulo: 'Cien pacientes con una masa sospechosa',
-    enunciado: 'El corneólogo le propone a Marcela un ejercicio. De 100 masas como las de Johannesburgo, 74 serían neoplasia y 26 benignas. ¿Qué pasa si se usa solo la tomografía?',
+    titulo: 'Andrés explica la tomografía a un colega',
+    enunciado: 'Un visitador nuevo le pregunta a Andrés por qué los oftalmólogos hablan tanto de la tomografía. Andrés le responde en cuatro pasos.',
     pasos: [
-      { titulo: 'Contar los aciertos', accion: 'Aplica la sensibilidad de 87,2 % a las 74 con neoplasia: detecta unas 65.', porque: 'La sensibilidad se calcula solo entre quienes tienen la enfermedad [3].' },
-      { titulo: 'Contar los que se escapan', accion: 'Resta 65 de 74: unas 9 pasarían por alto.', porque: 'Son los falsos negativos, los más preocupantes en un tumor.' },
-      { titulo: 'Mirar las benignas', accion: 'Aplica la especificidad de 75,6 % a las 26 benignas: descarta bien unas 20.', porque: 'La especificidad se calcula entre quienes no tienen la enfermedad [3].' },
-      { titulo: 'Contar las falsas alarmas', accion: 'Resta 20 de 26: unas 6 parecerían neoplasia sin serlo.', porque: 'Son los falsos positivos, que llevarían a tratar de más.' },
-      { titulo: 'Sacar la conclusión', accion: 'Explica que la tomografía orienta bien, pero no cierra el diagnóstico.', porque: 'Por eso la histología sigue siendo la referencia [2].' },
+      { titulo: 'Qué es', accion: 'Explica que es una imagen con luz que corta el ojo sin tocarlo.', porque: 'Es rápida, sin contacto y permite varios cortes [4].' },
+      { titulo: 'Qué busca', accion: 'Nombra los tres signos: epitelio grueso, brillante y con cambio brusco.', porque: 'Son los signos clásicos de la enfermedad [4].' },
+      { titulo: 'Para qué sirve después', accion: 'Cuenta que también sigue la respuesta a las gotas y detecta la enfermedad que ya no se ve.', porque: 'En un estudio, 17 de cada 100 pacientes aparentemente curados la tenían [4].' },
+      { titulo: 'Qué no hace', accion: 'Aclara que no reemplaza del todo a la histología.', porque: 'Algunas lesiones benignas la imitan [7].' },
     ],
-    conclusion: 'Marcela ya puede responder. El ojo con la franja gruesa y brillante es el más sospechoso, y la biopsia es la que confirma.',
+    conclusion: 'El colega entiende que la tomografía es la herramienta que une el diagnóstico con el seguimiento. Y entiende que hablar de ella con precisión es parte de una visita seria.',
   },
   practica: {
-    titulo: 'El resumen del congreso',
-    objetivo: [2, 3, 4],
-    enunciado: 'Un colega resume un congreso así: «La tomografía ya reemplazó a la biopsia. Tiene 100 % de sensibilidad. Y cuando la lesión no se ve, se suspende el tratamiento».',
+    titulo: 'La pregunta sobre la citología',
+    objetivo: [3],
+    enunciado: 'Un oftalmólogo de una ciudad pequeña le cuenta a Andrés que no tiene tomografía y que el patólogo más cercano está lejos. Le pregunta qué dice la literatura sobre la citología de impresión.',
     preguntas: [
-      '¿De dónde sale el 100 % y qué límite tiene?',
-      '¿Es cierto que reemplazó a la biopsia?',
-      '¿Qué le falta a la última frase?',
+      '¿Qué evalúa la citología de impresión?',
+      '¿Qué encontró el estudio de Kenia?',
+      '¿Qué advertencia debe hacer Andrés?',
     ],
     pistas: [
-      'Recuerda el estudio que comparó solo dos diagnósticos.',
-      'Piensa en las sombras y en la invasión.',
-      'Busca el dato del 17 %.',
+      'Piensa en qué capas del epitelio alcanza.',
+      'Recuerda cuántos enfermos detectó y cuántas falsas alarmas dio.',
+      'Piensa en el tipo de pacientes del estudio y en quién decide.',
     ],
     solucion: [
-      'De un estudio con 40 pacientes que separó neoplasia de pterigión [1]. Con 182 masas variadas, la sensibilidad fue del 87,2 % [3].',
-      'No. Hay sombras, y la tomografía no asegura que no haya invasión [3,4].',
-      'Falta confirmar con imagen. En el 17 % de los casos que parecían resueltos quedaba enfermedad [6].',
+      'Las células de las capas más superficiales del epitelio [2,3].',
+      'Detectó a todos los enfermos, pero cerca de 29 de cada 100 positivos fueron falsas alarmas [8].',
+      'Que muchos pacientes tenían lesiones avanzadas y que la decisión diagnóstica es del oftalmólogo [8].',
     ],
   },
   caso: {
-    titulo: 'La citología negativa',
-    objetivo: [1, 3],
-    contexto: 'Una oftalmóloga te cuenta que un paciente tiene una placa blanca con vasos gruesos en el limbo. La citología de impresión salió negativa. Se pregunta si puede tranquilizarlo.',
-    pregunta: '¿Qué evidencia le resulta útil?',
+    titulo: 'La lesión que desapareció',
+    objetivo: [5],
+    contexto: 'Un oftalmólogo le cuenta a Andrés que la lesión de un paciente ya no se ve en el examen, pero que la tomografía todavía muestra un epitelio engrosado. Le pregunta qué dice la literatura.',
+    pregunta: '¿Qué puede responder Andrés con base en la evidencia?',
     opciones: [
-      { texto: 'Que un resultado negativo descarta la neoplasia por completo.', correcta: false, retro: 'La sensibilidad fue del 72,4 %, así que se escapan casos.' },
-      { texto: 'Que la citología solo ve la superficie y pasa casos por alto.', correcta: true, retro: 'Correcto. Con una lesión sospechosa, la histología es la referencia [1,2].' },
-      { texto: 'Que la placa blanca siempre corresponde a una lesión benigna.', correcta: false, retro: 'La leucoplasia es una de las formas de la neoplasia.' },
+      { texto: 'Que eso se describe como enfermedad subclínica.', correcta: true, retro: 'Correcto. En un estudio, esos pacientes necesitaron uno o dos meses más de gotas y no recurrieron a los dos años [4].' },
+      { texto: 'Que si ya no se ve en el examen, la tomografía se equivoca.', correcta: false, retro: 'Al contrario: la tomografía detecta enfermedad que el examen no ve [4].' },
+      { texto: 'Que debe suspender las gotas cuanto antes para evitar efectos adversos.', correcta: false, retro: 'Andrés no decide el tratamiento. Y la evidencia describe seguir las gotas en la enfermedad subclínica [4].' },
     ],
   },
   errores: [
-    { error: 'Decir que la tomografía confirma el diagnóstico.', correccion: 'Orienta con buena precisión. La referencia es la histología [2].' },
-    { error: 'Usar el 100 % de un estudio pequeño como cifra general.', correccion: 'En pacientes menos seleccionados la sensibilidad fue del 87,2 % [3].' },
-    { error: 'Comparar cifras de estudios con referencias distintas.', correccion: 'Uno usó la biopsia [3] y otro el diagnóstico clínico [5].' },
-    { error: 'Dar por terminado el tratamiento cuando la lesión no se ve.', correccion: 'La imagen puede mostrar enfermedad que el examen no detecta [6].' },
+    { error: 'Pensar que la lámpara de hendidura basta para el diagnóstico.', correccion: 'Da la sospecha. La confirmación es histológica o se apoya en pruebas como la tomografía [2].' },
+    { error: 'Decir que la tomografía reemplaza por completo a la biopsia.', correccion: 'Se parece mucho a la histología, pero algunas lesiones benignas la imitan [4,7].' },
+    { error: 'Creer que la citología de impresión ve toda la lesión.', correccion: 'Solo evalúa las capas más superficiales del epitelio [2,3].' },
+    { error: 'Asumir que si la lesión ya no se ve, el tratamiento terminó.', correccion: 'Puede quedar enfermedad subclínica que solo detecta la tomografía [4].' },
   ],
   comprueba: [
-    { objetivo: 1, pregunta: '¿Qué lesión benigna muy conocida entra en el diagnóstico diferencial?', respuesta: 'El pterigión, conocido como carnosidad.' },
-    { objetivo: 2, pregunta: '¿Cuáles son los tres signos clásicos en la tomografía?', respuesta: 'Epitelio grueso y brillante, paso brusco entre lo normal y lo anormal, y un plano de separación con el tejido profundo.' },
-    { objetivo: 3, pregunta: '¿Cuál es el estándar de referencia?', respuesta: 'La biopsia con estudio histológico.' },
-    { objetivo: 3, pregunta: '¿Por qué el azul de metileno no sirve para confirmar?', respuesta: 'Porque su especificidad fue del 55,3 %: también tiñe muchas lesiones benignas.' },
-    { objetivo: 4, pregunta: '¿Por qué se usa la tomografía en el seguimiento?', respuesta: 'Porque puede mostrar enfermedad que ya no se ve en el examen.' },
+    { objetivo: 1, pregunta: '¿Qué lesiones pueden imitar a la neoplasia escamosa?', respuesta: 'El pterigión, la pinguécula, la disqueratosis, el melanoma sin pigmento, el papiloma, las cicatrices y el pannus.' },
+    { objetivo: 2, pregunta: '¿Qué dos límites tiene la biopsia?', respuesta: 'Es invasiva y solo informa sobre el tejido que se retiró.' },
+    { objetivo: 3, pregunta: '¿Por qué la microscopía confocal es difícil de usar?', respuesta: 'Exige un operador experto y un paciente que colabore, y muestra un campo pequeño.' },
+    { objetivo: 4, pregunta: '¿Cuáles son los tres signos de la enfermedad en la tomografía?', respuesta: 'Epitelio engrosado, epitelio brillante y cambio brusco entre lo normal y lo anormal.' },
+    { objetivo: 4, pregunta: '¿Dónde está lo grueso en el pterigión?', respuesta: 'Debajo del epitelio, que es delgado.' },
+    { objetivo: 5, pregunta: '¿Cuántos pacientes aparentemente curados tenían enfermedad subclínica en el estudio citado?', respuesta: '17 de cada 100.' },
   ],
   resumen: [
-    'La sospecha nace en la lámpara de hendidura y la histología confirma [1,2].',
-    'En la tomografía se buscan un epitelio grueso y brillante, un cambio brusco y un plano de separación [3].',
-    'Ninguna prueba sin biopsia asegura que no haya invasión [4].',
-    'En el seguimiento, la tomografía puede mostrar enfermedad que el examen ya no ve [6].',
+    'La sospecha nace en la lámpara de hendidura, pero muchas lesiones imitan a la neoplasia escamosa [3].',
+    'La biopsia con estudio histológico es la prueba de referencia y define el grado [2,5].',
+    'La tomografía muestra un epitelio grueso, brillante y con cambio brusco, y por eso se habla de una biopsia óptica [4].',
+    'La tomografía también sigue la respuesta a las gotas y detecta la enfermedad que ya no se ve [4].',
   ],
-  referencias: [BASKAN, YEOH, HOLLHUMER, KOZMA, MARCOS, ALVAREZ],
-  keywords: ['neoplasia escamosa de la superficie ocular', 'tomografía de coherencia óptica', 'citología de impresión', 'azul de metileno', 'biopsia', 'pterigión'],
+  referencias: [CHONG, YEOH, BASKAN, VENKATESWARAN, HOLLHUMER_2023, PATEL, FUST, PHIRI, GREENFIELD],
+  keywords: ['diagnóstico de la neoplasia escamosa de la superficie ocular', 'tomografía de coherencia óptica de segmento anterior', 'biopsia óptica', 'citología de impresión', 'microscopía confocal in vivo', 'pterigión', 'enfermedad subclínica', 'visitador médico', 'interferón alfa-2b en colirio'],
 };

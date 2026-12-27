@@ -7,7 +7,11 @@ const r = (cita, doi) => ({ cita, url: `https://doi.org/${doi}` });
 export { DEC334, RES1896, MINTZES } from '../marketing-fundamentos-1/fuentes.mjs';
 export { DEC1782 } from '../marketing-fundamentos-3/fuentes.mjs';
 export { RES15321 } from '../marketing-visita-2/fuentes.mjs';
-export { FICHA_DIABETES, FICHA_PESO, BUDINI, UEDA } from '../liraglutida-visita-3/fuentes.mjs';
+const web = (cita, url) => ({ cita, url });
+export const FICHA_DIABETES = web('Agencia Española de Medicamentos y Productos Sanitarios. Ficha técnica de Victoza 6 mg/ml solución inyectable en pluma precargada [Internet]. Madrid: AEMPS, CIMA [consultado 2026 dic 26]. Secciones 4.3, 4.4, 4.6, 4.8 y 5.1.', 'https://cima.aemps.es/cima/dochtml/ft/09529002/FT_09529002.html');
+export const FICHA_PESO = web('Agencia Española de Medicamentos y Productos Sanitarios. Ficha técnica de Saxenda 6 mg/ml solución inyectable en pluma precargada [Internet]. Madrid: AEMPS, CIMA [consultado 2026 dic 26]. Secciones 4.1 a 4.4, 4.6, 4.8 y 5.1.', 'https://cima.aemps.es/cima/dochtml/ft/115992002/FT_115992002.html');
+export const BUDINI = r('Budini B, Luo S, Tam M, Stead I, Lee A, Akrami A, et al. Trajectory of weight regain after cessation of GLP-1 receptor agonists: a systematic review and nonlinear meta-regression. eClinicalMedicine. 2026;93:103796.', '10.1016/j.eclinm.2026.103796');
+export const UEDA = r('Ueda P. GLP-1 receptor agonists and serious adverse events: Evidence, uncertainty and clinical implications. J Intern Med. 2026;300(6):758-78.', '10.1111/joim.70170');
 
 export const MAI = r('Mai G, Fan L, Li M, Zhang P, Gan C, Huang Q, et al. A Randomized Phase 1 Pharmacokinetic Study Comparing the Potential Biosimilar LRG201902 With Liraglutide (Victoza®) in Healthy Male Subjects. Front Pharmacol. 2021;11:610880.', '10.3389/fphar.2020.610880');
 export const ESTEGHAMATI = r('Esteghamati A, Zamanzadeh M, Malek M, Khaledi M, Monavari A, Najafi L, et al. Efficacy and Safety of a Biosimilar Liraglutide (Melitide®) Versus the Reference Liraglutide (Victoza®) in People with Type 2 Diabetes Mellitus: A Randomized, Double-Blind, Noninferiority Clinical Trial. Diabetes Ther. 2023;14(11):1889-902.', '10.1007/s13300-023-01462-w');

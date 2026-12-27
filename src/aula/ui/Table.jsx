@@ -154,7 +154,7 @@ export function SearchInput({ value, onChange, placeholder = 'Buscar…', label 
         value={text}
         onChange={(e) => setText(e.target.value)}
         placeholder={placeholder}
-        className="h-11 w-full rounded-[var(--aula-radius)] border border-[var(--aula-border-strong)] bg-white pl-9 pr-9 text-sm focus:border-[var(--aula-primary)] focus:outline-none focus:ring-[3px] focus:ring-[var(--aula-primary-soft)]"
+        className="h-11 w-full [&::-webkit-search-cancel-button]:hidden rounded-[var(--aula-radius)] border border-[var(--aula-border-strong)] bg-white pl-9 pr-9 text-sm focus:border-[var(--aula-primary)] focus:outline-none focus:ring-[3px] focus:ring-[var(--aula-primary-soft)]"
       />
       {text && (
         <button type="button" onClick={() => setText('')} aria-label="Limpiar búsqueda" className="absolute right-2 top-1/2 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded text-[var(--aula-muted)] hover:text-[var(--aula-text)]">

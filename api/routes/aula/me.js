@@ -14,6 +14,7 @@ import { crearClientePayPal } from '../../lib/paypal.js';
 import { avisarCertificadosPagados } from '../../lib/aula/aviso-pago.js';
 import { paisDeSolicitud } from '../../lib/precio-certificado.js';
 import { resolverSlug } from '../../lib/slugs-publicos.js';
+import { anotarInscripcion, sinTumbar } from '../../lib/afiliados.js';
 import { enviarCorreoEmbudo } from '../../lib/aula/correos-embudo.js';
 
 const ids = (req) => ({
@@ -51,7 +52,7 @@ export function meRouter(deps = {}) {
     // inicio inmediato del acceso (checkout.js, Ley 1480 arts. 47 y 50).
     const pago = await iniciarPago(req.aula.db, req.aula.user, req.body?.items, {
       crearPreferencia, siteUrl, apiUrl, volverA: req.body?.volverA, pais: paisDeSolicitud(req),
-      aceptaTerminos: req.body?.aceptaTerminos === true, ip: req.ip || null, medio: req.body?.medio,
+      aceptaTerminos: req.body?.aceptaTerminos === true, ip: req.ip || null, medio: req.body?.medio, visitante: req.body?.visitante,
     });
     res.status(201).json(pago);
   }));
@@ -63,7 +64,7 @@ export function meRouter(deps = {}) {
     const siteUrl = process.env.SITE_URL || deps.siteUrl || 'https://edvanta.co';
     const pago = await iniciarPagoPayPal(req.aula.db, req.aula.user, req.body?.items, {
       paypal: clientePayPal(), siteUrl, volverA: req.body?.volverA, pais: paisDeSolicitud(req),
-      aceptaTerminos: req.body?.aceptaTerminos === true, ip: req.ip || null,
+      aceptaTerminos: req.body?.aceptaTerminos === true, ip: req.ip || null, visitante: req.body?.visitante,
     });
     res.status(201).json(pago);
   }));
@@ -276,7 +277,7 @@ export function meRouter(deps = {}) {
    * descriptiva del aula, para que abrir un enlace compartido no obligue
    * a pasar por una pantalla de inscripción.
    */
-  const inscribirEnCatalogo = async (db, user, now, courseId) => {
+  const inscribirEnCatalogo = async (db, user, now, courseId, visitante = null) => {
     const [curso] = await many(
       db,
       `SELECT c.id, c.title, c.current_version_id, ${SLUG_DEL_CURSO} AS slug ${CATALOGO} AND c.id = $3`,
@@ -286,6 +287,8 @@ export function meRouter(deps = {}) {
       throw notFound('Este curso ya no está disponible para inscribirse.');
     }
     await enrollUsers(db, { course: curso, userIds: [user.id], now });
+    // ¿Llegó por un enlace de afiliado? (lib/afiliados.js)
+    if (visitante) await sinTumbar('No se anotó la inscripción', () => anotarInscripcion(db, { visitante, userId: user.id, courseId: curso.id }, now));
     // Correo de inscripción (una vez por curso). La bienvenida con las dos
     // opciones —WhatsApp o certificado— sale al día siguiente (embudo-programado).
     const siteUrl = String(process.env.SITE_URL || deps.siteUrl || 'https://edvanta.co').replace(/\/+$/, '');
@@ -329,7 +332,7 @@ export function meRouter(deps = {}) {
   router.post('/catalog/:courseId/enroll', route(async (req, res) => {
     const { db, user, now } = req.aula;
     const { courseId } = ids(req);
-    const inscripcion = await inscribirEnCatalogo(db, user, now, courseId);
+    const inscripcion = await inscribirEnCatalogo(db, user, now, courseId, req.body?.visitante);
     res.status(201).json({ ok: true, ...inscripcion });
   }));
 
@@ -343,7 +346,7 @@ export function meRouter(deps = {}) {
     if (resuelto?.entidad !== 'aula') {
       throw notFound('No encontramos este curso entre los disponibles.');
     }
-    const inscripcion = await inscribirEnCatalogo(db, user, now, resuelto.id);
+    const inscripcion = await inscribirEnCatalogo(db, user, now, resuelto.id, req.body?.visitante);
     res.status(201).json({ ok: true, ...inscripcion });
   }));
 

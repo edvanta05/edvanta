@@ -1,192 +1,214 @@
 /**
  * Unidad 3, clase 9. Seguridad, contraindicaciones y farmacovigilancia.
  *
- * Leídas completas en CIMA: las secciones 4.3, 4.4, 4.6 y 4.8 de las dos
- * fichas técnicas europeas de la liraglutida. En PMC: Ueda, 2026, con su
- * figura 2; Wen y otros, 2025, resumen y resultados de pancreatitis; Anatriello
- * y otros, 2026, resumen, resultados descriptivos, límites y figura 3. La
- * Resolución INVIMA 2024015321 de 2024 (artículos 2, 3, 6, 8 y 23) se leyó
- * para el Curso de Visita Médica y se usa la misma referencia.
+ * Leídos completos: las fichas técnicas europeas de la liraglutida para
+ * diabetes tipo 2 y para manejo del peso, secciones 4.3, 4.4, 4.6, 4.8 y 5.3;
+ * la Resolución 2024015321 de 2024 del INVIMA en su normograma; la página de
+ * servicios en línea de farmacovigilancia del INVIMA; el comunicado del PRAC de
+ * abril de 2024. En PMC: Jalleh y otros, 2024, con su figura 1; Pasternak y
+ * otros, 2024, con su figura 2; Liu y otros, 2022, con su figura 3. Resúmenes
+ * completos de He y otros, Bezin y otros, Ueda y otros, El-Boghdadly y otros, y
+ * Muller y otros en PubMed.
  *
- * Las contraindicaciones son las de la ficha europea. La de Estados Unidos
- * añade la del carcinoma medular de tiroides: el dato sale de Ueda, no se
- * abrió la ficha estadounidense. La clase pide confirmar el registro
- * sanitario colombiano de cada producto antes de hablar.
+ * Los datos de reportes espontáneos de Liu y otros se presentan como señal,
+ * no como frecuencia. Los plazos de reporte son los del artículo 8 de la
+ * resolución, que rige desde el 1 de marzo de 2025.
  *
- * Los números de la figura 2 de Ueda suponen que el riesgo es causal; el autor
- * lo advierte y la clase también.
- *
- * Liliana y el médico de esta clase son ficticios.
+ * Mariana y los profesionales de esta clase son ficticios.
  */
-import { ANATRIELLO, UEDA, FICHA_DIABETES, FICHA_PESO, WEN, RES15321 } from './fuentes.mjs';
+import {
+  JALLEH_VACIAMIENTO, EMA_DIABETES, EMA_PESO, MULLER, LIU, HE, EL_BOGHDADLY,
+  PASTERNAK, BEZIN, UEDA, EMA_PRAC, INVIMA_RES_2024015321, INVIMA_FV,
+} from './fuentes.mjs';
+import { SEGURIDAD } from './presentaciones.mjs';
 
 export default {
   titulo: 'Seguridad, contraindicaciones y farmacovigilancia',
   estiloCitas: 'vancouver',
   duracion: 30,
   bienvenida: {
-    texto: 'Te damos la bienvenida a la novena clase del Curso de liraglutida para visitadores médicos. Con ella cierras la unidad de evidencia. Vas a aprender a hablar de los riesgos con el mismo orden que usas para los beneficios. También vas a saber qué hacer cuando un médico te cuenta un evento adverso.',
+    texto: 'Te damos la bienvenida a la novena clase del Curso de liraglutida para visitadores médicos. Hoy cierras la unidad de evidencia con la parte que más protege al paciente: la seguridad. Vas a distinguir una contraindicación de una advertencia. Vas a conocer los efectos adversos que más preguntan los médicos. Y vas a aprender cómo y en qué plazo se reporta un evento adverso en Colombia.',
   },
-  objetivo: 'Al terminar vas a poder explicar las contraindicaciones y advertencias de la liraglutida y canalizar un evento adverso según la norma colombiana.',
+  objetivo: 'Al terminar vas a poder reconocer las contraindicaciones y advertencias de la liraglutida y explicar cómo se reporta un evento adverso en Colombia.',
   gancho: {
-    titulo: 'Un dolor que no era del estómago',
-    texto: 'Liliana es visitadora en Ibagué. Al despedirse, un internista le comenta algo de pasada. Una paciente que usa liraglutida ingresó anoche con dolor fuerte en el abdomen y vómito. Los médicos sospechan una pancreatitis. Él dice que seguro fue la comida. Liliana tiene dos segundos para decidir. Si sonríe y se va, el caso se pierde.',
+    titulo: 'La llamada desde la droguería',
+    texto: 'Mariana visita droguerías en Pereira. Un lunes, un regente la llama preocupado. Un cliente que usa liraglutida desde hace un mes llegó a urgencias el fin de semana. Tenía un dolor abdominal fuerte que le pasaba a la espalda y vómito. El regente pregunta si eso tiene que ver con el medicamento y qué debe hacer. Mariana no puede diagnosticar. Pero sí sabe qué hacer con esa información, y en qué plazo.',
   },
   ilustraciones: [
     {
-      tipo: 'revista', despuesDe: 0, src: '/img/clases/glp1-reportes-tiroideos-eudravigilance.webp', ancho: 1400, alto: 724,
-      credito: { fuente: 'Anatriello A, Liguori V, Pentella C, et al. Pharmacol Rep. 2026;78(5):1653–66, figura 3', url: 'https://doi.org/10.1007/s43440-026-00864-4', licencia: 'CC BY 4.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
-      alt: 'Gráfico de barras horizontales en inglés con el número de eventos reportados por sistema del cuerpo. Los gastrointestinales llegan a cerca de 28 000. Siguen los generales y del sitio de administración, con unos 11 000, y las lesiones y complicaciones de procedimientos, con unos 9000.',
-      pie: 'Eventos reportados en Europa con los agonistas de GLP-1, agrupados por sistema del cuerpo. Los digestivos superan con claridad a los demás. El gráfico cuenta reportes, no mide qué tan probable es cada evento [1].',
+      tipo: 'revista', despuesDe: 0, src: '/img/clases/vaciamiento-gastrico-con-liraglutida.webp', ancho: 733, alto: 783,
+      credito: { fuente: 'Jalleh RJ, Plummer MP, Marathe CS, et al. J Clin Endocrinol Metab. 2024;110(1):1–15, figura 1', url: 'https://doi.org/10.1210/clinem/dgae719', licencia: 'CC BY 4.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
+      alt: 'Cinco paneles. Los de la izquierda muestran el tiempo de vaciamiento gástrico antes y después de 10 semanas con lixisenatida; los de la derecha, con liraglutida 1,8 mg. En los dos casos el promedio sube, con líneas individuales muy distintas entre sí. El panel inferior muestra que el efecto es menor cuando el vaciamiento ya era lento al inicio.',
+      pie: 'Vaciamiento gástrico antes y después de 10 semanas con lixisenatida y con liraglutida de 1,8 mg. La liraglutida lo hizo más lento en promedio, con mucha variación entre personas [1].',
     },
     {
-      tipo: 'revista', despuesDe: 4, src: '/img/clases/glp1-riesgos-serios-certeza.webp', ancho: 760, alto: 477,
-      credito: { fuente: 'Ueda P. J Intern Med. 2026;300(6):758–78, figura 2', url: 'https://doi.org/10.1111/joim.70170', licencia: 'CC BY 4.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
-      alt: 'Tabla en inglés con siete eventos serios, el riesgo relativo usado y el número de personas tratadas por año para que ocurra un caso más, si la relación fuera causal. Vesícula y vías biliares: 160 en diabetes tipo 2 y 300 en obesidad. Pancreatitis aguda: 700 y 3000. Cáncer de tiroides: 12 000 y 15 000.',
-      pie: 'Cuántas personas habría que tratar durante un año para ver un caso más de cada evento, si el medicamento fuera la causa. El autor lo presenta como ejercicio: para la mayoría, esa causa no está demostrada [5].',
+      tipo: 'revista', despuesDe: 2, src: '/img/clases/casos-graves-digestivos-con-agonistas-de-glp-1.webp', ancho: 697, alto: 345,
+      credito: { fuente: 'Liu L, Chen J, Wang L, et al. Front Endocrinol (Lausanne). 2022;13:1043789, figura 3', url: 'https://doi.org/10.3389/fendo.2022.1043789', licencia: 'CC BY 4.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
+      alt: 'Barras dobles por medicamento. A la izquierda, en verde, el porcentaje de casos graves entre los reportes digestivos: liraglutida 23,31 %, lixisenatida rotulada como lixiglutide 21,43 %, semaglutida 17,64 %, exenatida 14,52 %, dulaglutida 12,29 %. A la derecha, en azul, el número de casos graves; para liraglutida, 657.',
+      pie: 'Proporción de casos graves entre los reportes digestivos de cada agonista en la base de reportes espontáneos de la FDA. Son reportes voluntarios: muestran señales, no frecuencias [5].',
+    },
+    {
+      tipo: 'revista', despuesDe: 4, src: '/img/clases/cancer-de-tiroides-con-agonistas-de-glp-1.webp', ancho: 706, alto: 496,
+      credito: { fuente: 'Pasternak B, Wintzell V, Hviid A, et al. BMJ. 2024;385:e078225, figura 2', url: 'https://doi.org/10.1136/bmj-2023-078225', licencia: 'CC BY 4.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
+      alt: 'Curvas de incidencia acumulada de cáncer de tiroides durante 10 años: una azul para inhibidores de la DPP-4 y una amarilla para agonistas del receptor de GLP-1. Las dos suben juntas hasta cerca de 0,14 %. El cociente de riesgo es 0,93, de 0,66 a 1,31.',
+      pie: 'Cáncer de tiroides en 145 410 usuarios de agonistas del receptor de GLP-1 y 291 667 de inhibidores de la DPP-4 en tres países nórdicos. Las curvas no se separan [8].',
     },
   ],
   activacion: [
-    { pregunta: 'Si un medicamento tiene pocas contraindicaciones, ¿es seguro para todos?', respuesta: 'No. Además de las contraindicaciones hay advertencias, poblaciones sin datos y situaciones en las que no se recomienda.' },
-    { pregunta: '¿Hay que estar seguro de la causa para reportar un evento adverso?', respuesta: 'No. Basta la sospecha. Evaluar la causa es trabajo del programa de farmacovigilancia.' },
+    { pregunta: '¿Cuántas contraindicaciones crees que tiene la liraglutida en su ficha técnica?', respuesta: 'Una sola: la hipersensibilidad al principio activo o a sus excipientes. Lo demás son advertencias y poblaciones en las que no se recomienda [2,3].' },
+    { pregunta: 'Si un médico te cuenta que su paciente tuvo una pancreatitis con liraglutida, ¿es tu tarea decidir si fue por el medicamento?', respuesta: 'No. Tu tarea es pasar la información de inmediato a farmacovigilancia de tu empresa. La causalidad se evalúa después.' },
   ],
   objetivos: [
-    'Enumerar la contraindicación, las advertencias y las poblaciones en las que no se recomienda la liraglutida.',
-    'Describir las reacciones adversas más frecuentes y cuándo aparecen.',
-    'Diferenciar un riesgo establecido de una señal que todavía es incierta.',
-    'Canalizar un evento adverso según la norma colombiana y sus plazos.',
+    'Diferenciar la contraindicación de las advertencias y de las poblaciones en las que no se recomienda.',
+    'Explicar los efectos adversos digestivos, biliares y pancreáticos y qué hacer ante ellos.',
+    'Interpretar la evidencia actual sobre tiroides, frecuencia cardiaca y ánimo sin minimizar ni alarmar.',
+    'Explicar cómo, por qué medio y en qué plazo se reporta un evento adverso en Colombia.',
   ],
   conceptos: [
-    { icono: 'AlertTriangle', termino: 'Contraindicación', definicion: 'Situación en la que el medicamento no debe usarse. En la ficha europea de la liraglutida es la hipersensibilidad al principio activo o a sus excipientes [2].' },
-    { icono: 'Flag', termino: 'Advertencia', definicion: 'Riesgo que exige vigilar, informar o suspender. No siempre impide el uso.' },
-    { icono: 'Activity', termino: 'Señal', definicion: 'Información sobre una posible relación entre un evento y un medicamento, desconocida o mal documentada antes [3].' },
-    { icono: 'ClipboardCheck', termino: 'Trazabilidad', definicion: 'Registrar el nombre y el número de lote del medicamento administrado. La ficha lo pide por ser un producto biológico [2].' },
+    { icono: 'XCircle', termino: 'Contraindicación', definicion: 'Situación en la que el medicamento no debe usarse. En la liraglutida es solo la hipersensibilidad a ella o a sus excipientes [2].' },
+    { icono: 'AlertTriangle', termino: 'Advertencia', definicion: 'Riesgo que obliga a vigilar, informar al paciente o evitar el uso en ciertos grupos, sin ser una prohibición absoluta [2].' },
+    { icono: 'Timer', termino: 'Vaciamiento gástrico lento', definicion: 'El estómago tarda más en vaciarse. Explica parte de la náusea y el riesgo de contenido gástrico en una anestesia [1].' },
+    { icono: 'Tag', termino: 'Trazabilidad', definicion: 'Registro del nombre y del lote del producto aplicado. Las dos fichas lo piden por ser un medicamento biológico [2,3].' },
   ],
   mapa: {
     centro: 'Seguridad de la liraglutida',
     ramas: [
-      { titulo: 'No usar', icono: 'AlertTriangle', nodos: ['Hipersensibilidad', 'Diabetes tipo 1', 'Embarazo y lactancia'] },
-      { titulo: 'Vigilar', icono: 'Activity', nodos: ['Pancreatitis', 'Vesícula', 'Deshidratación', 'Hipoglucemia con otros'] },
-      { titulo: 'Lo frecuente', icono: 'Users', nodos: ['Náuseas', 'Diarrea', 'Primeras semanas'] },
-      { titulo: 'Lo incierto', icono: 'Scale', nodos: ['Tiroides', 'Pancreatitis en conjunto', 'Nervio óptico'] },
-      { titulo: 'Reportar', icono: 'ClipboardCheck', nodos: ['Basta la sospecha', 'Serio: 15 días', 'No serio: 90 días'] },
+      { titulo: 'Quién no debe usarla', icono: 'XCircle', nodos: ['Hipersensibilidad', 'Embarazo y lactancia', 'Diabetes tipo 1'] },
+      { titulo: 'Digestivo', icono: 'Activity', nodos: ['Náusea al inicio', 'Deshidratación', 'Anestesia y sedación'] },
+      { titulo: 'Páncreas y vesícula', icono: 'Search', nodos: ['Suspender si hay sospecha', 'No reiniciar si se confirma', 'Más cálculos biliares'] },
+      { titulo: 'Otros riesgos', icono: 'Eye', nodos: ['Tiroides: datos mixtos', 'Frecuencia cardiaca', 'Ánimo: sin relación causal'] },
+      { titulo: 'Reporte en Colombia', icono: 'FileText', nodos: ['Serio: 15 días', 'No serio: 90 días', 'eReporting Industria'] },
     ],
   },
   secciones: [
     {
-      titulo: 'Quién no debe usarla',
+      titulo: 'Una contraindicación y muchas advertencias',
       parrafos: [
-        'La ficha europea tiene una sola contraindicación: la hipersensibilidad al principio activo o a los excipientes [2]. Eso no significa que sirva para todos. Las demás restricciones están en las advertencias, y hay que leerlas completas.',
-        'La liraglutida no se usa en la diabetes tipo 1 ni para tratar la cetoacidosis. Tampoco reemplaza a la insulina [2]. Se ha reportado cetoacidosis en personas que dependen de la insulina y la redujeron o suspendieron de golpe [2].',
-        'No se recomienda en la insuficiencia cardiaca de clase IV, porque no hay experiencia. Tampoco en la enfermedad inflamatoria intestinal ni en la gastroparesia diabética, porque la experiencia es limitada [2].',
-        'No se debe usar en el embarazo. Se suspende si la persona desea quedar embarazada o si ya lo está [4]. En la lactancia tampoco se usa, por falta de experiencia [4].',
-        'En Estados Unidos la ficha añade otra contraindicación. Es el antecedente personal o familiar de carcinoma medular de tiroides, o de neoplasia endocrina múltiple tipo 2 [5]. Las fichas cambian entre países. En Colombia manda la información del registro sanitario de cada producto.',
+        'Las dos fichas de la liraglutida tienen una sola contraindicación. Es la hipersensibilidad al principio activo o a alguno de sus excipientes [2,3]. Todo lo demás son advertencias y poblaciones en las que no se recomienda.',
+        'La ficha de diabetes dice que no se usa en diabetes tipo 1 ni para tratar la cetoacidosis. Tampoco reemplaza a la insulina. Se ha reportado cetoacidosis cuando se retiró o se bajó rápido la insulina en pacientes que dependían de ella [2].',
+        'Las dos fichas coinciden en otros límites. No hay experiencia en insuficiencia cardíaca clase IV, así que no se recomienda. Tampoco se recomienda en enfermedad inflamatoria intestinal ni en gastroparesia diabética [2,3]. La de manejo del peso agrega más grupos. No se recomienda desde los 75 años, con otros productos para el peso, ni en obesidad secundaria a otra enfermedad o a medicamentos [3].',
+        'El embarazo merece una frase clara. Las dos fichas dicen que la liraglutida no debe usarse en el embarazo ni en la lactancia. Si la paciente quiere quedar embarazada o queda embarazada, se suspende [2,3].',
+        'La razón es la falta de datos, no un daño demostrado en humanos. En animales, estos medicamentos se asociaron con menor peso y crecimiento fetal. En una sola placenta humana estudiada, la liraglutida no pasó en forma significativa al feto [4]. Con tan poca información, la regla de la ficha es la que manda.',
       ],
     },
     {
-      titulo: 'Lo que se vigila durante el tratamiento',
+      titulo: 'El aparato digestivo: lo más frecuente',
       parrafos: [
-        'La pancreatitis aguda encabeza la lista. El paciente debe conocer sus síntomas. Ante la sospecha se interrumpe la liraglutida, y no se reinicia si el diagnóstico se confirma [2].',
-        'Le sigue la vesícula. En los ensayos de peso hubo más cálculos y colecistitis que con placebo, y la pérdida de peso explicó solo una parte [4]. El paciente debe saber cuándo consultar por dolor abdominal.',
-        'El vómito y la diarrea pueden deshidratar. Se han reportado casos de falla renal aguda, así que hay que cuidar la hidratación [2]. Con una sulfonilurea o con insulina, además, aumenta el riesgo de hipoglucemia. Reducir la dosis de esos medicamentos lo disminuye [2].',
-        'Hay una advertencia que interesa a cirujanos y anestesiólogos. Se han notificado casos de aspiración pulmonar en personas sometidas a anestesia general o sedación profunda. Por eso, antes del procedimiento se considera que el estómago puede conservar contenido [2].',
-        'También se usa con precaución en la enfermedad tiroidea [2]. Y en el manejo del peso se controla la frecuencia cardiaca [4]. Ninguna de estas advertencias es letra pequeña. Es la parte de la ficha que evita daños, y merece el mismo tiempo que la eficacia.',
+        'Los efectos digestivos son los más comunes. En diabetes, la náusea apareció en el 20,7 % de quienes la combinaron con metformina y en el 9,1 % con una sulfonilurea. Casi siempre fue leve o moderada, dependió de la dosis y disminuyó con el tiempo [2].',
+        'En los estudios de manejo del peso, con dosis más altas, el 67,9 % tuvo alguna reacción digestiva [3]. En diabetes, el 7,8 % dejó el tratamiento por efectos adversos, frente al 3,4 % con los comparadores. Las causas más frecuentes fueron la náusea y el vómito [2].',
+        'Parte del mecanismo es el vaciamiento gástrico lento. Con el uso continuo el efecto se atenúa, pero no desaparece del todo [1]. Por eso las fichas advierten sobre la deshidratación. El vómito y la diarrea pueden llevar a falla renal aguda, y el paciente debe saber que tiene que tomar líquidos [2,3].',
+        'Los reportes espontáneos aportan otra mirada. En la base de la FDA, la mayoría de los eventos digestivos con estos medicamentos aparecieron en el primer mes. La liraglutida tuvo la mayor proporción de casos graves entre sus reportes digestivos: 23,31 % [5]. Es una señal para vigilar, no una frecuencia, porque nadie sabe cuántos usuarios no reportaron.',
       ],
     },
     {
-      titulo: 'Las reacciones que el médico verá más',
+      titulo: 'Páncreas, vesícula y anestesia',
       parrafos: [
-        'Las náuseas y la diarrea son muy frecuentes en la ficha de diabetes. El vómito, el estreñimiento, el dolor abdominal y la dispepsia son frecuentes [2]. En la de manejo del peso, el vómito, el estreñimiento y el dolor de cabeza también son muy frecuentes [4].',
-        'En los ensayos de peso, el 67,9 % de los participantes tuvo alguna reacción gastrointestinal [4]. La mayoría fue leve o moderada, y no llevó a suspender. Se concentraron en las primeras semanas y luego bajaron [4].',
-        'Eso no quiere decir que nadie abandone. En los ensayos largos de diabetes suspendió por reacciones adversas el 7,8 % con liraglutida, frente al 3,4 % con el comparador [2]. Es un dato que ayuda al médico a preparar el seguimiento.',
-        'En LEADER hubo cálculos en la vesícula en el 1,5 % con liraglutida y en el 1,1 % con placebo. La pancreatitis confirmada fue del 0,4 % y del 0,5 % [2]. El segundo dato tranquiliza, pero no elimina la advertencia.',
+        'La pancreatitis aguda se ha observado con los agonistas del receptor de GLP-1. El paciente debe conocer sus síntomas. Si se sospecha, se suspende la liraglutida; si se confirma, no se reinicia [2]. En los estudios de fase 3 hubo menos de 0,2 % de casos. En LEADER, 0,4 % con liraglutida y 0,5 % con placebo [2].',
+        'La vesícula es otro punto. En LEADER, los cálculos biliares aparecieron en el 1,5 % con liraglutida y el 1,1 % con placebo. La colecistitis, en el 1,1 % frente al 0,7 % [2]. En manejo del peso también fueron más frecuentes, y la pérdida de peso solo lo explicó en parte [3].',
+        'Un metaanálisis de 76 ensayos con 103 371 pacientes lo confirma para toda la clase. El riesgo de enfermedad de vesícula o vías biliares subió un 37 %. En los ensayos para bajar de peso subió más del doble, y también fue mayor con dosis altas y con uso prolongado [6].',
+        'La anestesia es una advertencia reciente de las fichas. Se han reportado casos de aspiración pulmonar con anestesia general o sedación profunda. Antes de esos procedimientos se debe considerar el riesgo de contenido gástrico residual [2]. En el estudio más grande de endoscopias, el contenido retenido fue de 13,6 % con estos medicamentos y de 2,3 % sin ellos [1].',
+        'Un consenso multidisciplinario del Reino Unido, de 2025, propone no suspenderlos de rutina antes de una cirugía. Recomienda evaluar el riesgo de cada paciente y usar técnicas que reduzcan la aspiración [7]. Esa decisión es del anestesiólogo y del médico tratante.',
       ],
     },
     {
-      titulo: 'Lo establecido y lo incierto',
+      titulo: 'Tiroides, frecuencia cardiaca y ánimo',
       parrafos: [
-        'No todos los riesgos tienen la misma certeza. Una revisión de 2026 examinó siete eventos serios discutidos con los agonistas de GLP-1 [5]. Solo uno tuvo pruebas consistentes de relación causal: la enfermedad de la vesícula y las vías biliares [5].',
-        'En los ensayos, su riesgo relativo fue de 1,37 [5]. Fue mayor con dosis más altas, con tratamientos más largos y en los estudios de peso [5]. Ese patrón, donde más dosis trae más eventos, refuerza la idea de causa.',
-        'Con la pancreatitis los datos no coinciden. Un metaanálisis de 62 estudios encontró un riesgo relativo de 1,44 [6]. Pero al separar los ensayos según el tratamiento de base, la diferencia dejó de ser significativa en los dos grupos [6]. La causalidad sigue incierta, y la precaución se mantiene [5].',
-        'El cáncer de tiroides es la pregunta que más llega. Los roedores desarrollaron tumores de las células C [5]. En humanos esas células tienen muchos menos receptores, y los estudios grandes en general no mostraron más riesgo [5]. Aun así, la revisión considera incierta la causalidad [5]. La respuesta honesta no es sí ni no.',
-        'Las cifras absolutas ponen proporción. Si la relación fuera causal, en diabetes tipo 2 habría un caso biliar más por cada 160 personas tratadas durante un año. Para la tiroides, uno por cada 12 000 [5]. Son cálculos ilustrativos, no una medida del riesgo de cada paciente.',
+        'En ratas y ratones, la liraglutida produjo tumores no letales de las células C de la tiroides. No se vieron en monos. La ficha dice que la relevancia para humanos es probablemente baja, pero no se puede descartar [2]. Además, en los ensayos hubo eventos como el bocio, sobre todo en personas con enfermedad tiroidea previa. Por eso se usa con precaución en ellas [2].',
+        'Los estudios en humanos no coinciden. Una cohorte de tres países nórdicos siguió a 145 410 usuarios durante 3,9 años en promedio. No encontró más cáncer de tiroides: cociente de 0,93. Para el carcinoma medular, el cociente fue de 1,19, con un intervalo muy amplio [8].',
+        'Un estudio francés de casos y controles sí encontró más riesgo tras uno a tres años de uso. El cociente fue de 1,58 para todo cáncer de tiroides y de 1,78 para el medular [9]. Con datos que no coinciden, el visitador no niega el riesgo ni lo exagera. Remite a la ficha y al criterio del médico.',
+        'La frecuencia cardiaca sube en promedio 2,5 latidos por minuto en los estudios de peso. La ficha pide vigilarla y suspender si hay un aumento sostenido y relevante en reposo [3].',
+        'Sobre el ánimo, una cohorte de Suecia y Dinamarca comparó 124 517 usuarios con usuarios de inhibidores del cotransportador de sodio y glucosa tipo 2. No encontró más muertes por suicidio: cociente de 1,25, sin significancia. Tampoco más depresión ni ansiedad [10]. En abril de 2024, el comité de farmacovigilancia europeo concluyó que la evidencia no respalda una relación causal [11].',
       ],
     },
     {
-      titulo: 'Qué dice y qué no dice un reporte',
+      titulo: 'Hipoglucemia, anticuerpos y trazabilidad',
       parrafos: [
-        'La figura de apertura viene de una base europea. Reunió 34 956 casos con agonistas de GLP-1 entre enero de 2022 y septiembre de 2024 [1]. El 55 % lo reportó un profesional de la salud [1].',
-        'Esos números cuentan reportes. No dicen cuántas personas usaron el medicamento ni si el medicamento fue la causa. Por eso no se puede calcular con ellos la frecuencia de un evento, ni decir que un producto es más seguro que otro.',
-        'Tienen además un problema conocido: se reporta mucho menos de lo que ocurre, tanto lo serio como lo no serio [1]. Cuando faltan reportes, las señales tardan más en aparecer [1].',
-        'Entonces, ¿para qué sirven? Para detectar lo que los ensayos no alcanzan a ver, porque un evento raro no aparece en unos miles de participantes. El reporte abre la pregunta. Otros estudios la responden. Por eso un caso bien contado, con fechas, dosis y otros medicamentos, vale más que diez casos incompletos.',
+        'El riesgo de hipoglucemia aparece sobre todo al combinar la liraglutida con una sulfonilurea o con insulina. Se reduce bajando la dosis de esos medicamentos [2]. Con otros antidiabéticos orales, los episodios fueron muy pocos [2]. En LEADER, la hipoglucemia grave fue menos frecuente con liraglutida: 1,0 frente a 1,5 episodios por cada 100 pacientes al año [2].',
+        'Como todo péptido, puede generar anticuerpos. En diabetes los desarrolló el 8,6 % de los pacientes, y en manejo del peso, el 2,5 %. En ninguno de los dos casos se asociaron con menos eficacia [2,3].',
+        'La trazabilidad es una advertencia que el visitador debe repetir. Por ser un medicamento biológico, se debe registrar con claridad el nombre y el lote del producto aplicado [2,3]. Sin ese dato, un reporte pierde gran parte de su valor.',
       ],
     },
     {
-      titulo: 'Cómo se reporta en Colombia',
+      titulo: 'Cómo se reporta un evento adverso en Colombia',
       parrafos: [
-        'La norma define el evento adverso como cualquier suceso médico desafortunado durante un tratamiento. No exige que el medicamento lo haya causado [3]. Una hospitalización lo convierte en serio [3]. La paciente de Liliana cumple las dos condiciones.',
-        'Los titulares del registro y los fabricantes deben tener un programa de farmacovigilancia [3]. Ese programa comunica los eventos serios al INVIMA dentro de los 15 días calendario siguientes a conocerlos. Los no serios, dentro de los 90 días [3]. Incluye los fallos terapéuticos [3].',
-        'Tu tarea es corta y tiene afán. Escuchas, anotas lo que el médico quiera contar y pasas el caso ese mismo día al programa de tu empresa. No investigas la causa. No opinas sobre el diagnóstico. La edad y el sexo ayudan; el nombre y la cédula no se piden en la visita.',
-        'Con la liraglutida hay un dato que se olvida: el número de lote. La ficha pide registrar el nombre y el lote porque es un medicamento biológico [2]. Sin él, es difícil saber si varios casos comparten el mismo producto.',
-        'El médico también puede reportar por su cuenta. Ofrécele el canal de su institución y el del programa de tu empresa. Un caso reportado dos veces se depura. Un caso que nadie reporta se pierde.',
+        'Desde el 1 de marzo de 2025 rige la Resolución 2024015321 de 2024 del INVIMA. Reemplazó a la Resolución 9455 de 2004 [12]. Define el evento adverso como cualquier suceso médico desafortunado durante un tratamiento, tenga o no relación causal con el medicamento [12].',
+        'Un evento es serio si causa la muerte, amenaza la vida, causa o prolonga una hospitalización, deja una discapacidad persistente o una anomalía congénita. También si es médicamente significativo [12]. El paciente de la droguería de Pereira fue a urgencias con un dolor que puede ser una pancreatitis. Ese caso puede ser serio.',
+        'Los titulares de registro sanitario deben tener un programa de farmacovigilancia a cargo de un médico o un químico farmacéutico que viva en Colombia. Deben inscribirse en la Red Nacional de Farmacovigilancia [12]. Entre las fuentes de información, la norma incluye los programas de soporte a pacientes [12].',
+        'Los plazos están en el artículo 8. Los eventos serios, esperados o no, se reportan al INVIMA en 15 días calendario desde el día siguiente a su conocimiento. Los no serios, en 90 días. La información nueva de un caso serio se envía en los 15 días siguientes; la de uno no serio, en 30 [12].',
+        'El reporte se envía en español, con los diccionarios MedDRA y WHODrug, por eReporting Industria [12]. Los profesionales de la salud reportan por VigiFlow [13]. Un solo reporte puede ayudar a construir una señal, que es la sospecha de una relación antes desconocida [12].',
+        'Vuelve a Pereira. Mariana no opina sobre la causa. Pide al regente los datos que tenga: el producto y su lote, las fechas, qué pasó y quién lo atendió. Y entrega el caso ese mismo día al responsable de farmacovigilancia de su empresa, porque el plazo ya empezó a correr.',
       ],
     },
   ],
   figuras: [
     {
-      tipo: 'tabla', despuesDe: 2, titulo: 'De la ficha a la conversación',
-      alt: 'Tabla con seis advertencias de la liraglutida, lo que pide la ficha y la pregunta que ayuda al médico.',
-      columnas: ['Situación', 'Lo que pide la ficha', 'A quién le interesa más'],
+      tipo: 'tabla', despuesDe: 1, titulo: 'Quién no debe usarla y en quién no se recomienda',
+      alt: 'Tabla de tres columnas: la situación, lo que dice la ficha y si aplica a diabetes, a manejo del peso o a las dos.',
+      columnas: ['Situación', 'Lo que dice la ficha', 'Ficha'],
       filas: [
-        ['Dolor abdominal intenso', 'Interrumpir ante la sospecha de pancreatitis y no reiniciar si se confirma', 'Urgencias y medicina interna'],
-        ['Cálculos o colecistitis', 'Informar los síntomas al paciente', 'Medicina general y cirugía'],
-        ['Vómito o diarrea', 'Prevenir la deshidratación', 'Nefrología y medicina familiar'],
-        ['Insulina o sulfonilurea', 'Considerar reducir la dosis de ese medicamento', 'Endocrinología'],
-        ['Anestesia o sedación profunda', 'Considerar contenido gástrico residual', 'Anestesiología'],
-        ['Deseo de embarazo', 'Suspender', 'Ginecología'],
+        ['Hipersensibilidad a la liraglutida o a sus excipientes', 'Contraindicada', 'Las dos [2,3]'],
+        ['Embarazo y lactancia', 'No debe usarse; suspender si se planea o hay embarazo', 'Las dos [2,3]'],
+        ['Diabetes tipo 1 o cetoacidosis', 'No debe usarse; no reemplaza a la insulina', 'Diabetes [2]'],
+        ['Insuficiencia cardíaca clase IV', 'No se recomienda por falta de experiencia', 'Las dos [2,3]'],
+        ['Enfermedad inflamatoria intestinal o gastroparesia diabética', 'No se recomienda', 'Las dos [2,3]'],
+        ['75 años o más, otros productos para el peso u obesidad secundaria', 'No se recomienda', 'Manejo del peso [3]'],
       ],
-      fuente: 'Fichas técnicas de la liraglutida para diabetes [2] y para manejo del peso [4], secciones 4.4 y 4.6. La última columna es una orientación de Edvanta.',
+      fuente: 'Fichas técnicas europeas de la liraglutida, secciones 4.3, 4.4 y 4.6 [2,3].',
     },
     {
-      tipo: 'esquema', despuesDe: 4, titulo: 'Qué tan firme es cada riesgo',
-      alt: 'Esquema con cuatro riesgos ordenados por la certeza de la evidencia: vesícula, retinopatía, pancreatitis y cáncer de tiroides.',
-      nodos: [
-        { icono: 'ShieldCheck', titulo: 'Vesícula y vías biliares', efecto: 'Evidencia consistente', texto: 'Más casos en los ensayos, sobre todo con dosis altas y tratamientos largos.', tono: 'alerta' },
-        { icono: 'Activity', titulo: 'Retinopatía diabética', efecto: 'Empeoramiento temprano', texto: 'Parece ligado a la mejoría rápida de la glucosa en quien ya tenía retinopatía.', tono: 'normal' },
-        { icono: 'Scale', titulo: 'Pancreatitis aguda', efecto: 'Causalidad incierta', texto: 'Resultados distintos entre análisis. La advertencia se mantiene.', tono: 'normal' },
-        { icono: 'Atom', titulo: 'Cáncer de tiroides', efecto: 'Causalidad incierta', texto: 'Señal en roedores. Los estudios grandes en humanos en general no la confirman.', tono: 'normal' },
+      tipo: 'clave', despuesDe: 3, variante: 'alerta', titulo: 'Pancreatitis: suspender y no reiniciar',
+      texto: 'Si se sospecha una pancreatitis, se suspende la liraglutida. Si se confirma, no se reinicia. El paciente debe conocer los síntomas [2].',
+    },
+    {
+      tipo: 'grafico', despuesDe: 3, titulo: 'Vesícula y vías biliares con agonistas del receptor de GLP-1',
+      alt: 'Barras horizontales del riesgo relativo frente a control: ensayos para bajar de peso, 2,29; dosis altas, 1,56; uso prolongado, 1,40; todos los ensayos, 1,37; ensayos de diabetes, 1,27.',
+      eje: 'Riesgo relativo frente al grupo control',
+      barras: [
+        { etiqueta: 'Ensayos para bajar de peso', valor: 2.29, rotulo: '2,29', tono: 'alto' },
+        { etiqueta: 'Dosis altas', valor: 1.56, rotulo: '1,56', tono: 'alerta' },
+        { etiqueta: 'Uso prolongado', valor: 1.40, rotulo: '1,40', tono: 'alerta' },
+        { etiqueta: 'Todos los ensayos', valor: 1.37, rotulo: '1,37', tono: 'alerta' },
+        { etiqueta: 'Ensayos de diabetes y otras', valor: 1.27, rotulo: '1,27', tono: 'normal' },
       ],
-      resultado: 'Incierto no significa descartado. Significa que hay que decirlo así.',
-      fuente: 'Ueda, 2026 [5].',
+      nota: 'Un riesgo relativo de 1 significa igual riesgo que el control. Son datos de toda la clase de agonistas, en 76 ensayos.',
+      fuente: 'He y otros, 2022 [6].',
     },
     {
-      tipo: 'clave', despuesDe: 5, variante: 'alerta',
-      titulo: 'Contar reportes no es medir riesgo',
-      texto: 'Un gráfico de reportes no dice cuántas personas usaron el medicamento. No lo uses para comparar la seguridad de dos productos.',
+      tipo: 'linea_de_tiempo', despuesDe: 6, titulo: 'Los plazos de reporte al INVIMA',
+      alt: 'Línea de tiempo desde que se conoce el evento: cinco días hábiles para las alertas sanitarias, 15 días calendario para los eventos serios, 45 días para el plan ante una alerta y 90 días calendario para los no serios.',
+      hitos: [
+        { cuando: 'Día 0', titulo: 'Se conoce el evento', texto: 'El plazo cuenta desde el día siguiente [12].' },
+        { cuando: '5 días hábiles', titulo: 'Alertas sanitarias', texto: 'Las alertas en Colombia u otros países se reportan desde su publicación [12].', tono: 'alerta' },
+        { cuando: '15 días', titulo: 'Eventos serios', texto: 'Esperados o inesperados, y fallos terapéuticos con desenlace serio [12].', tono: 'alerta' },
+        { cuando: '45 días', titulo: 'Plan ante una alerta', texto: 'Acciones preventivas o correctivas del titular, desde la publicación de la alerta [12].' },
+        { cuando: '90 días', titulo: 'Eventos no serios', texto: 'Esperados o inesperados, y fallos terapéuticos sin desenlace serio [12].', tono: 'bien' },
+      ],
+      nota: 'Los plazos de eventos y de planes son en días calendario. El seguimiento de un caso serio va en 15 días y el de uno no serio en 30.',
+      fuente: 'Resolución 2024015321 de 2024 del INVIMA, artículo 8 [12].',
     },
     {
-      tipo: 'flujo', despuesDe: 6, titulo: 'Un médico te cuenta un evento con liraglutida',
-      alt: 'Flujo de tres preguntas para canalizar un evento adverso: si es serio, si se conoce el lote y si el médico quiere reportar.',
+      tipo: 'flujo', despuesDe: 6, titulo: 'Cuando te cuentan un evento adverso',
+      alt: 'Flujo de tres preguntas: si hay un paciente, un medicamento y un evento; si el evento es serio; y si ya entregaste el caso a farmacovigilancia.',
       preguntas: [
         {
-          pregunta: '¿Hubo hospitalización, riesgo para la vida, discapacidad o muerte?',
+          pregunta: '¿Hay un paciente, un medicamento sospechoso y un evento?',
           respuestas: [
-            { cuando: 'Sí', hacer: 'Es serio. Pásalo hoy al programa: el INVIMA debe conocerlo en 15 días calendario [3].', tono: 'alerta', sigue: true },
-            { cuando: 'No, o no lo sabes', hacer: 'Pásalo también hoy. El programa lo clasifica; el plazo del no serio es de 90 días [3].', tono: 'normal', sigue: true },
+            { cuando: 'Sí', hacer: 'Es un caso que debe llegar a farmacovigilancia, aunque no se sepa la causa [12].', tono: 'alerta' },
+            { cuando: 'Falta algún dato', hacer: 'Anota lo que haya; farmacovigilancia completa el seguimiento [12].', tono: 'normal' },
           ],
         },
         {
-          pregunta: '¿El médico conoce el producto y el lote?',
+          pregunta: '¿Hubo muerte, riesgo vital, hospitalización o discapacidad?',
           respuestas: [
-            { cuando: 'Sí', hacer: 'Anótalos. Ayudan a encontrar casos del mismo producto.', tono: 'bien', sigue: true },
-            { cuando: 'No', hacer: 'Reporta sin esperar el dato y pide que lo busquen en la pluma o en la farmacia.', tono: 'normal', sigue: true },
+            { cuando: 'Sí', hacer: 'Es serio: la empresa tiene 15 días calendario para reportarlo [12].', tono: 'alerta' },
+            { cuando: 'No', hacer: 'Es no serio: 90 días calendario, pero igual se entrega ya [12].', tono: 'normal' },
           ],
         },
         {
-          pregunta: '¿El médico quiere reportarlo también?',
+          pregunta: '¿Tienes el nombre del producto y el lote?',
           respuestas: [
-            { cuando: 'Sí', hacer: 'Facilítale el canal de su institución.', tono: 'bien' },
-            { cuando: 'No', hacer: 'Confírmale que tu empresa hará la notificación.', tono: 'normal' },
+            { cuando: 'Sí', hacer: 'Inclúyelos: son la base de la trazabilidad [2].', tono: 'bien' },
+            { cuando: 'No', hacer: 'Pídelos, sin retrasar la entrega del caso.', tono: 'normal' },
           ],
         },
       ],
@@ -195,99 +217,103 @@ export default {
   pausas: [
     {
       despuesDe: 1, objetivo: 1,
-      pregunta: 'Una persona con diabetes tipo 1 pregunta si puede cambiar su insulina por liraglutida. ¿Qué dice la ficha?',
+      pregunta: '¿Cuál es la única contraindicación de la liraglutida en sus fichas técnicas?',
       opciones: [
-        { texto: 'Que puede hacerlo si baja la insulina poco a poco.', correcta: false, retro: 'La liraglutida no reemplaza a la insulina a ningún ritmo.' },
-        { texto: 'Que no se usa en diabetes tipo 1 ni la sustituye.', correcta: true, retro: 'Correcto. Se han reportado casos de cetoacidosis [2].' },
-        { texto: 'Que puede hacerlo si su peso es mayor de lo esperado.', correcta: false, retro: 'El peso no cambia esa restricción.' },
+        { texto: 'La insuficiencia cardíaca de clase IV.', correcta: false, retro: 'Ahí no se recomienda por falta de experiencia, pero es una advertencia [2].' },
+        { texto: 'La hipersensibilidad a ella o a sus excipientes.', correcta: true, retro: 'Correcto. Es la única contraindicación de las dos fichas [2,3].' },
+        { texto: 'Tener 75 años o más al iniciar el tratamiento.', correcta: false, retro: 'En manejo del peso no se recomienda a esa edad, pero no es una contraindicación [3].' },
       ],
     },
     {
       despuesDe: 3, objetivo: 2,
-      pregunta: '¿Cuándo se concentran las reacciones gastrointestinales?',
+      pregunta: 'Se confirma una pancreatitis aguda en un paciente con liraglutida. ¿Qué dice la ficha?',
       opciones: [
-        { texto: 'En las primeras semanas, y luego disminuyen.', correcta: true, retro: 'Correcto. La mayoría es leve o moderada [4].' },
-        { texto: 'Después del primer año de uso continuo.', correcta: false, retro: 'Los ensayos las muestran sobre todo al inicio.' },
-        { texto: 'Solo cuando la persona no cumple la dieta.', correcta: false, retro: 'Son una reacción al medicamento, no una falla del paciente.' },
+        { texto: 'Bajar la dosis a 0,6 mg y seguir.', correcta: false, retro: 'La ficha no permite seguir con una dosis menor tras una pancreatitis confirmada [2].' },
+        { texto: 'Suspenderla y reiniciarla al sanar.', correcta: false, retro: 'Si la pancreatitis se confirma, la liraglutida no se reinicia [2].' },
+        { texto: 'Suspenderla y no volver a usarla.', correcta: true, retro: 'Correcto. Si se confirma la pancreatitis, no se reinicia [2].' },
       ],
     },
     {
-      despuesDe: 4, objetivo: 3,
-      pregunta: '¿Para cuál evento encontró la revisión pruebas consistentes de causalidad?',
+      despuesDe: 6, objetivo: 4,
+      pregunta: '¿En qué plazo debe el titular reportar al INVIMA un evento adverso serio?',
       opciones: [
-        { texto: 'Para el cáncer de tiroides en humanos.', correcta: false, retro: 'La evidencia en humanos es incierta.' },
-        { texto: 'Para la enfermedad de la vesícula biliar.', correcta: true, retro: 'Exacto, con un riesgo relativo de 1,37 [5].' },
-        { texto: 'Para la conducta suicida y la autolesión.', correcta: false, retro: 'La revisión la deja entre los eventos de causalidad incierta.' },
+        { texto: 'En 15 días calendario.', correcta: true, retro: 'Correcto, desde el día siguiente a su conocimiento [12].' },
+        { texto: 'En 90 días calendario.', correcta: false, retro: 'Ese es el plazo de los eventos no serios [12].' },
+        { texto: 'En 5 días hábiles.', correcta: false, retro: 'Ese es el plazo de las alertas sanitarias [12].' },
       ],
     },
   ],
   acciones: [
-    { despuesDe: 5, titulo: 'Repasa las definiciones', texto: 'Resuelve el examen de farmacovigilancia y comprueba que distingues un evento, una reacción y una señal sin mirar la clase.', boton: 'Ir al examen', ruta: '/examenes/examen-de-farmacovigilancia' },
-    { titulo: 'Busca las advertencias', texto: 'Abre la ficha de la liraglutida en el Vademécum y localiza las advertencias que viste hoy. Practica decir cada una en una sola frase.', boton: 'Ver la ficha', ruta: '/vademecum/liraglutida' },
+    { despuesDe: 3, titulo: 'Repasa la pancreatitis', texto: 'Abre el caso clínico de pancreatitis aguda y fíjate en los síntomas que el paciente con liraglutida debe conocer.', boton: 'Ver el caso', ruta: '/casos-clinicos/pancreatitis-aguda' },
+    { titulo: 'Pon a prueba lo que sabes', texto: 'Resuelve el examen de farmacovigilancia y repasa cómo se clasifica un evento adverso.', boton: 'Ir al examen', ruta: '/examenes/examen-de-farmacovigilancia' },
   ],
   ejemploResuelto: {
-    titulo: 'Liliana no deja ir el caso',
-    enunciado: 'El internista dice que fue la comida. Liliana tiene pocos minutos antes de que entre el siguiente paciente.',
+    titulo: 'Mariana recibe el caso de la droguería',
+    enunciado: 'El regente de Pereira le cuenta a Mariana que un cliente con liraglutida fue a urgencias por dolor abdominal fuerte y vómito. Ella debe decidir qué hacer con esa información.',
     pasos: [
-      { titulo: 'Reconocer el evento', accion: 'Identifica que hubo una hospitalización durante el tratamiento.', porque: 'Eso basta para que sea un evento adverso serio, aunque la causa no se conozca [3].' },
-      { titulo: 'Recordar la advertencia', accion: 'Menciona que la ficha pide interrumpir la liraglutida ante la sospecha de pancreatitis.', porque: 'Es información de la ficha que el médico debe tener a la mano [2].' },
-      { titulo: 'Anotar lo mínimo', accion: 'Registra el evento, la fecha en que lo supo, el producto y el lote si lo conocen.', porque: 'El plazo se cuenta desde que la empresa conoce el caso [3].' },
-      { titulo: 'Pasarlo el mismo día', accion: 'Envía el caso al programa de farmacovigilancia antes de terminar la jornada.', porque: 'El programa tiene 15 días calendario para comunicarlo al INVIMA [3].' },
-      { titulo: 'No opinar sobre la causa', accion: 'Evita decir que fue o que no fue el medicamento.', porque: 'La evidencia sobre pancreatitis es incierta y el caso debe evaluarse [5].' },
+      { titulo: 'No diagnosticar', accion: 'Le dice al regente que la causa la evalúan el médico y farmacovigilancia.', porque: 'Un evento adverso no necesita relación causal demostrada para reportarse [12].' },
+      { titulo: 'Clasificar', accion: 'Reconoce que una consulta de urgencias con posible hospitalización puede ser un evento serio.', porque: 'La hospitalización es uno de los criterios de evento serio [12].' },
+      { titulo: 'Recoger lo esencial', accion: 'Pide el nombre del producto, el lote, las fechas y un relato de lo que pasó.', porque: 'El lote permite la trazabilidad de un medicamento biológico [2].' },
+      { titulo: 'Entregar el mismo día', accion: 'Envía el caso al responsable de farmacovigilancia de su empresa.', porque: 'Para un evento serio hay 15 días calendario desde el día siguiente a su conocimiento [12].' },
     ],
-    conclusion: 'Liliana no contradijo al internista ni defendió el producto. Hizo que una sospecha llegara a quien puede evaluarla.',
+    conclusion: 'Mariana no opina sobre la causa ni recomienda suspender. Hace lo que le toca: que el caso llegue completo y a tiempo a quien debe reportarlo.',
   },
   practica: {
-    titulo: 'La tarjeta de seguridad',
-    objetivo: [1, 2, 3],
-    enunciado: 'Tu equipo quiere imprimir una tarjeta que dice: «Liraglutida: solo una contraindicación. Sin riesgo de cáncer de tiroides. Molestias digestivas ocasionales».',
+    titulo: 'Tres llamadas en una semana',
+    objetivo: [2, 4],
+    enunciado: 'Durante una semana, Mariana recibe tres comentarios de profesionales sobre pacientes que usan liraglutida. Debe clasificar cada uno.',
     preguntas: [
-      '¿Qué oculta la frase «solo una contraindicación»?',
-      '¿Se puede afirmar que no hay riesgo tiroideo?',
-      '¿Es correcto decir «ocasionales»?',
+      'Una paciente tuvo náusea leve las dos primeras semanas y siguió el tratamiento.',
+      'Un paciente fue hospitalizado por una colecistitis.',
+      'Un médico cuenta que un paciente que se aplica bien la liraglutida no mejoró nada su glucosa en meses.',
     ],
     pistas: [
-      'Repasa las advertencias y las poblaciones en las que no se recomienda.',
-      'Recuerda la diferencia entre incierto y descartado.',
-      'Busca el porcentaje de los ensayos de peso.',
+      'Piensa en los criterios de evento serio.',
+      'Una hospitalización cambia la clasificación.',
+      'Revisa qué es un fallo terapéutico y en qué grupo de plazos cae.',
     ],
     solucion: [
-      'Oculta la diabetes tipo 1, el embarazo, la lactancia y las demás advertencias [2,4].',
-      'No. La causalidad es incierta y la ficha pide precaución en la enfermedad tiroidea [2,5].',
-      'No. El 67,9 % tuvo alguna reacción gastrointestinal en los ensayos de peso [4].',
+      'Evento no serio: se entrega a farmacovigilancia y la empresa tiene 90 días calendario para reportarlo [12].',
+      'Evento serio por hospitalización: la empresa tiene 15 días calendario [12].',
+      'Posible fallo terapéutico sin desenlace serio: se entrega y la empresa tiene 90 días calendario [12].',
     ],
   },
   caso: {
-    titulo: 'La pluma que no hizo efecto',
-    objetivo: [4],
-    contexto: 'Una médica te cuenta que a un paciente le dejó de funcionar la liraglutida después de abrir una pluma nueva. La glucosa subió varios días. No hubo hospitalización.',
-    pregunta: '¿Qué haces con esa información?',
+    titulo: 'La pregunta sobre la tiroides',
+    objetivo: [3],
+    contexto: 'Un endocrinólogo le dice a Mariana que leyó que estos medicamentos causan cáncer de tiroides. Le pide que le diga la verdad.',
+    pregunta: '¿Qué responde Mariana?',
     opciones: [
-      { texto: 'La dejas pasar, porque una falta de efecto no es un evento adverso.', correcta: false, retro: 'Los fallos terapéuticos también se notifican.' },
-      { texto: 'La pasas al programa como posible fallo terapéutico, con el lote.', correcta: true, retro: 'Correcto. El programa la clasifica y la notifica [3].' },
-      { texto: 'Le pides a la médica que espere un mes antes de contarlo de nuevo.', correcta: false, retro: 'El plazo empieza cuando la empresa conoce el caso.' },
+      { texto: 'Que es un mito: se probó que no aumenta el cáncer de tiroides.', correcta: false, retro: 'Un estudio francés sí encontró más riesgo tras uno a tres años de uso. Negarlo no es honesto [9].' },
+      { texto: 'Que los datos no coinciden y la ficha pide precaución en enfermedad tiroidea.', correcta: true, retro: 'Correcto. Una cohorte nórdica no halló más riesgo y un estudio francés sí; la ficha pide precaución [2,8,9].' },
+      { texto: 'Que mejor no la formule a nadie con antecedentes en la familia.', correcta: false, retro: 'Mariana no puede dar una indicación clínica nueva. Informa la evidencia y la ficha [2].' },
     ],
   },
   errores: [
-    { error: 'Decir que la liraglutida es segura porque tiene una sola contraindicación.', correccion: 'Las restricciones de las advertencias también pesan: diabetes tipo 1, embarazo o gastroparesia [2,4].' },
-    { error: 'Descartar un caso porque el médico cree que fue otra cosa.', correccion: 'El evento adverso no exige causa probada [3].' },
-    { error: 'Comparar productos con el número de reportes.', correccion: 'Los reportes no dicen cuántas personas usaron cada uno, y hay subregistro [1].' },
-    { error: 'Asegurar que un riesgo incierto no existe.', correccion: 'Di que la causalidad no está demostrada y qué precaución pide la ficha [2,5].' },
-    { error: 'Olvidar el número de lote.', correccion: 'La ficha pide registrarlo por ser un medicamento biológico [2].' },
+    { error: 'Decir que la liraglutida tiene muchas contraindicaciones.', correccion: 'Tiene una: la hipersensibilidad. Lo demás son advertencias y poblaciones en las que no se recomienda [2,3].' },
+    { error: 'Pensar que un evento solo se reporta si se probó que lo causó el medicamento.', correccion: 'El evento adverso no requiere relación causal demostrada. Se reporta y la causalidad se evalúa después [12].' },
+    { error: 'Guardar el caso para el informe de fin de mes.', correccion: 'Un evento serio tiene 15 días calendario desde el día siguiente a su conocimiento. Se entrega de inmediato [12].' },
+    { error: 'Decir que la náusea siempre obliga a suspender.', correccion: 'Suele ser leve o moderada y disminuye con el tiempo. Lo que sí hay que vigilar es la deshidratación [2].' },
+    { error: 'Asegurar que el riesgo de suicidio está demostrado o que está descartado del todo.', correccion: 'Las cohortes no mostraron más riesgo y el comité europeo no halló relación causal. Se informa así, sin exagerar [10,11].' },
   ],
   comprueba: [
-    { objetivo: 1, pregunta: '¿Cuál es la contraindicación de la ficha europea?', respuesta: 'La hipersensibilidad al principio activo o a los excipientes.' },
-    { objetivo: 1, pregunta: '¿Qué se hace ante la sospecha de pancreatitis?', respuesta: 'Interrumpir la liraglutida, y no reiniciarla si se confirma.' },
-    { objetivo: 2, pregunta: '¿Cuáles son las reacciones más frecuentes?', respuesta: 'Las gastrointestinales, sobre todo náuseas y diarrea, en las primeras semanas.' },
-    { objetivo: 3, pregunta: '¿Qué dice la evidencia sobre el cáncer de tiroides?', respuesta: 'Hubo tumores en roedores. En humanos la causalidad es incierta y los estudios grandes en general no mostraron más riesgo.' },
-    { objetivo: 4, pregunta: '¿En qué plazo se comunica al INVIMA un evento serio?', respuesta: 'Dentro de los 15 días calendario siguientes a conocerlo.' },
+    { objetivo: 1, pregunta: '¿Qué dicen las fichas sobre el embarazo?', respuesta: 'Que la liraglutida no debe usarse en el embarazo ni en la lactancia, y se suspende si la paciente quiere quedar embarazada.' },
+    { objetivo: 1, pregunta: '¿Por qué no se usa en diabetes tipo 1?', respuesta: 'Porque no reemplaza a la insulina; se ha reportado cetoacidosis al retirar o bajar rápido la insulina.' },
+    { objetivo: 2, pregunta: '¿Qué proporción tuvo reacciones digestivas en los estudios de manejo del peso?', respuesta: 'El 67,9 %.' },
+    { objetivo: 2, pregunta: '¿Cuánto subió el riesgo de enfermedad biliar en el metaanálisis de 76 ensayos?', respuesta: 'Un 37 %; más del doble en los ensayos para bajar de peso.' },
+    { objetivo: 3, pregunta: '¿Qué encontró la cohorte nórdica sobre el cáncer de tiroides?', respuesta: 'No encontró más riesgo: cociente de 0,93 en 145 410 usuarios.' },
+    { objetivo: 3, pregunta: '¿Qué hacer si la frecuencia cardiaca en reposo sube de forma sostenida y relevante?', respuesta: 'La ficha de manejo del peso indica suspender la liraglutida.' },
+    { objetivo: 4, pregunta: '¿Desde cuándo rige la Resolución 2024015321 de 2024?', respuesta: 'Desde el 1 de marzo de 2025; reemplazó a la Resolución 9455 de 2004.' },
+    { objetivo: 4, pregunta: '¿Por qué medio reporta el titular de registro sanitario?', respuesta: 'Por eReporting Industria, en español y con MedDRA y WHODrug.' },
   ],
   resumen: [
-    'La ficha europea tiene una contraindicación, pero hay advertencias y poblaciones en las que no se recomienda [2,4].',
-    'Las reacciones digestivas son las más frecuentes y se concentran en las primeras semanas [4].',
-    'La enfermedad de la vesícula tiene evidencia consistente. La de pancreatitis y tiroides es incierta [5].',
-    'Todo evento adverso va al programa de la empresa el mismo día. El plazo ante el INVIMA es de 15 o 90 días [3].',
+    'La única contraindicación es la hipersensibilidad; no se usa en el embarazo, la lactancia ni la diabetes tipo 1 [2,3].',
+    'Los efectos digestivos son los más frecuentes y disminuyen con el tiempo; el riesgo a vigilar es la deshidratación [2,3].',
+    'Ante sospecha de pancreatitis se suspende y, si se confirma, no se reinicia; los problemas de vesícula son más frecuentes con la clase [2,6].',
+    'Sobre tiroides los datos no coinciden, y sobre el ánimo no se demostró relación causal: se informa sin minimizar ni alarmar [8,9,10,11].',
+    'En Colombia, un evento serio se reporta al INVIMA en 15 días calendario y uno no serio en 90; el visitador lo entrega de inmediato a farmacovigilancia [12].',
   ],
-  referencias: [ANATRIELLO, FICHA_DIABETES, RES15321, FICHA_PESO, UEDA, WEN],
-  keywords: ['liraglutida', 'seguridad', 'contraindicaciones', 'farmacovigilancia', 'evento adverso', 'pancreatitis', 'INVIMA'],
+  presentaciones: SEGURIDAD,
+  referencias: [JALLEH_VACIAMIENTO, EMA_DIABETES, EMA_PESO, MULLER, LIU, HE, EL_BOGHDADLY, PASTERNAK, BEZIN, UEDA, EMA_PRAC, INVIMA_RES_2024015321, INVIMA_FV],
+  keywords: ['contraindicaciones de la liraglutida', 'efectos adversos de la liraglutida', 'liraglutida y pancreatitis', 'liraglutida y vesícula', 'liraglutida y cáncer de tiroides', 'liraglutida en el embarazo', 'liraglutida y anestesia', 'farmacovigilancia en Colombia', 'Resolución 2024015321 de 2024', 'reporte de eventos adversos INVIMA', 'eReporting Industria', 'evento adverso serio'],
 };

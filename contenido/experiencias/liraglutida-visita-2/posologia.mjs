@@ -18,6 +18,7 @@
  * Lucía y los profesionales de esta clase son ficticios.
  */
 import { GAW, EMA_DIABETES, EMA_PESO, GORGOJO } from './fuentes.mjs';
+import { POSOLOGIA } from './presentaciones.mjs';
 
 export default {
   titulo: 'Dos indicaciones, dos esquemas: posología y titulación',
@@ -294,6 +295,7 @@ export default {
     'Una dosis olvidada se aplica o se omite según la regla de las 12 horas, y nunca se duplica [3].',
     'Cuatro de cada cinco casos reportados a centros toxicológicos fueron errores terapéuticos: hay que hablar en miligramos y por indicación [1].',
   ],
+  presentaciones: POSOLOGIA,
   referencias: [GAW, EMA_DIABETES, EMA_PESO, GORGOJO],
   keywords: ['posología de la liraglutida', 'dosis de liraglutida', 'titulación de liraglutida', 'liraglutida 3 mg', 'liraglutida 1,8 mg', 'liraglutida para bajar de peso', 'liraglutida en diabetes tipo 2', 'dosis olvidada de liraglutida', 'errores de medicación', 'regla de suspensión', 'agonistas del receptor de GLP-1'],
 };
