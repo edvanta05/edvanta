@@ -318,6 +318,11 @@ Backend:
 - Frontend del perfil: `src/aula/pages/Perfil.jsx` (propio y de colega, con portada, foto sobre la portada, secciones con lápiz y «+», actividad, análisis privado, nivel del perfil y «Más perfiles para ti»), `src/aula/perfil/{datos.js,Recortar.jsx,Fotos.jsx,Editores.jsx,Secciones.jsx}`, estilos en `src/aula/aula-perfil.css` (todo bajo `.pf-pag` o `pf-*`: `.pf` ya existe en las fichas del sitio). Pruebas: `api/tests/perfil-profesional.test.js` y `src/__tests__/aula-perfil-profesional.test.js`.
 - Las fotos se recodifican en el navegador (sin EXIF ni GPS). La moderación de fotos depende de los reportes: no hay revisión automática de imágenes.
 
+## Salas de estudio y concurso de artículos
+
+- Salas: `src/aula/pages/Sala.jsx` y `Salas.jsx`; contenido por escuela en `src/aula/salas/contenido/*.js`, herramientas en `src/aula/salas/`. El contenido se edita ahí; las reglas las vigila `src/__tests__/salas-contenido.test.js`.
+- Concurso: `api/lib/aula/concurso.js`, `src/aula/pages/Concurso.jsx` y `src/aula/pages/admin/Concurso.jsx`. Queda en preparación hasta que Karla lo abra en la administración; no anunciar premio, fechas ni jurado antes. Migración `300_aula_cuartos_de_estudio_y_concurso.sql`.
+
 ## Programa de afiliados
 
 - Página pública `/programa-de-afiliados` (`/afiliados` es el aviso legal, no el programa), panel `/aula/afiliados` y administración `/aula/admin/afiliados`. Textos y condiciones en `src/data/edvanta/programaAfiliados.js`; las cifras que se aplican (20 %, 30 días de atribución, 15 de validación) en `api/lib/afiliados.js`. Una prueba exige que coincidan. Si cambian las condiciones, sube `VERSION_CONDICIONES` en los dos.

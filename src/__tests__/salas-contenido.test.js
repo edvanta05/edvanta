@@ -1,11 +1,11 @@
 import { readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { BASES, FUENTES_DEL_CONCURSO, EQUIPO_MAXIMO, MESES, PALABRAS_MINIMAS } from '../../../api/lib/aula/concurso.js';
-import { basesDelConcurso } from './bases';
-import { contenidoDe } from './contenido';
-import { HERRAMIENTAS, PROMPTS } from './herramientas';
+import { BASES, FUENTES_DEL_CONCURSO, EQUIPO_MAXIMO, MESES, PALABRAS_MINIMAS } from '../../api/lib/aula/concurso.js';
+import { basesDelConcurso } from '../aula/salas/bases';
+import { contenidoDe } from '../aula/salas/contenido';
+import { HERRAMIENTAS, PROMPTS } from '../aula/salas/herramientas';
 
-const salas = readdirSync(new URL('./contenido/', import.meta.url)).map((f) => f.replace('.js', ''));
+const salas = readdirSync('src/aula/salas/contenido').map((f) => f.replace('.js', ''));
 
 describe('contenido de las salas', () => {
   it('cubre las trece salas de Edvanta', () => expect(salas).toHaveLength(13));
