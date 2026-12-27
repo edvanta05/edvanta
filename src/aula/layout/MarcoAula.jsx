@@ -1,11 +1,15 @@
 /**
- * Marco del aula de quien estudia: menú lateral, buscador, avisos y menú de
- * la persona. En el celular el menú pasa a la barra de abajo.
+ * Marco del aula de quien estudia: menú desplegable, buscador, avisos y
+ * menú de la persona. En el celular, la barra de abajo.
+ *
+ * El menú no está siempre abierto: se abre con el botón de la barra de
+ * arriba y se cierra solo al entrar a una página, con Escape o al tocar
+ * fuera. Así el ancho completo queda para los cursos y las guías.
  */
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import {
-  BadgePercent, BarChart3, Bell, Building2, ClipboardCheck, FolderOpen, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
+  BadgePercent, BarChart3, Bell, Building2, ClipboardCheck, FolderOpen, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, Menu, NotebookText, Route as RouteIcon, UserRound, X,
 } from 'lucide-react';
 import GlobalSearch from '../../components/edvanta/GlobalSearch';
 import { waLink } from '../../config/links';
@@ -152,13 +156,27 @@ export default function MarcoAula({ children }) {
   const { user } = useAulaSession();
   const principal = useRef(null);
   const primera = useRef(true);
+  const [menu, setMenu] = useState(false);
+  const botonMenu = useRef(null);
+  const panel = useRef(null);
 
   // Al pasar de página el foco va al contenido, como al cargar una nueva.
   useEffect(() => {
     if (primera.current) { primera.current = false; return; }
     window.scrollTo(0, 0);
+    setMenu(false);
     principal.current?.focus({ preventScroll: true });
   }, [pathname]);
+
+  // Con el menú abierto: Escape lo cierra y el foco entra al panel, para
+  // que quien navega con el teclado no se quede detrás.
+  useEffect(() => {
+    if (!menu) return undefined;
+    const alTeclear = (e) => { if (e.key === 'Escape') { setMenu(false); botonMenu.current?.focus(); } };
+    document.addEventListener('keydown', alTeclear);
+    panel.current?.querySelector('a')?.focus();
+    return () => document.removeEventListener('keydown', alTeclear);
+  }, [menu]);
 
   const inicio = homeFor(user);
   // «Materiales» es de las empresas: quien no pertenece a una no lo ve.
@@ -174,9 +192,15 @@ export default function MarcoAula({ children }) {
   return (
     <div className="aula-root pa aula-nueva">
       <a className="saltar" href="#contenido-aula">Ir al contenido</a>
-      <div className="ap">
-        <aside className="sd">
-          <Link className="logo" to="/" aria-label="Edvanta, ir al inicio"><img src="/img/logo-edvanta.png" width="124" height="68" alt="Edvanta" /></Link>
+      <div className={cx('ap', menu && 'ap-menu')}>
+        {menu && <button type="button" className="sdbg" aria-label="Cerrar el menú" onClick={() => setMenu(false)} />}
+        <aside className={cx('sd', menu && 'on')} ref={panel} id="menu-del-aula" aria-hidden={menu ? undefined : true} inert={menu ? undefined : ''}>
+          <div className="sdt">
+            <Link className="logo" to="/" aria-label="Edvanta, ir al inicio"><img src="/img/logo-edvanta.png" width="124" height="68" alt="Edvanta" /></Link>
+            <button type="button" className="mb" onClick={() => { setMenu(false); botonMenu.current?.focus(); }}>
+              <X className="i" aria-hidden="true" /><span className="sr-only">Cerrar el menú</span>
+            </button>
+          </div>
           <nav className="nv" aria-label="Aula">{enlaces(visibles)}</nav>
           <nav className="n2" aria-label="Aprender">
             <b>Aprender</b>
@@ -188,6 +212,13 @@ export default function MarcoAula({ children }) {
         </aside>
         <div className="mn">
           <header className="tb">
+            <button
+              type="button" className="mb" ref={botonMenu} aria-expanded={menu} aria-controls="menu-del-aula"
+              onClick={() => setMenu((x) => !x)}
+            >
+              <Menu className="i" aria-hidden="true" />
+              <span className="sr-only">{menu ? 'Cerrar el menú' : 'Abrir el menú'}</span>
+            </button>
             <Link className="logo lm" to="/" aria-label="Edvanta, ir al inicio"><img src="/img/logo-edvanta.png" width="84" height="46" alt="Edvanta" /></Link>
             <GlobalSearch />
             <Avisos />

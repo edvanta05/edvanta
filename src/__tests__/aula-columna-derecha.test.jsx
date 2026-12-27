@@ -1,10 +1,10 @@
 /**
- * La columna derecha de Mi aula y del muro.
+ * El ancho del aula de quien estudia.
  *
- * Las tarjetas «Mi semana» y «Un minuto para repasar» se retiraron de las
- * dos páginas para dejarle el ancho al contenido. Esta prueba evita que
- * vuelvan sin querer, por ejemplo al traerse un componente de la carpeta
- * de comunidad donde quedaron guardados.
+ * Mi aula quedó a una sola columna y el menú lateral dejó de estar
+ * siempre abierto: el ancho es para mostrar y vender los cursos y las
+ * guías. Lo que acompañaba quedó guardado en comunidad/. Estas pruebas
+ * evitan que vuelva sin querer.
  */
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
@@ -22,15 +22,40 @@ describe('aula · la columna derecha ya no lleva metas ni repaso', () => {
     });
   }
 
-  it('los dos componentes quedan guardados, listos para reusar', () => {
+  it('los componentes quedan guardados, listos para reusar', () => {
     expect(leer('src/aula/comunidad/MiSemana.jsx')).toMatch(/export default function MiSemana/);
     expect(leer('src/aula/comunidad/Repaso.jsx')).toMatch(/export default function Repaso/);
+    const acompanan = leer('src/aula/comunidad/TarjetasDeAcompanamiento.jsx');
+    expect(acompanan).toMatch(/export function ProximaSesion/);
+    expect(acompanan).toMatch(/export function EnElMuro/);
   });
 
-  it('el contenido gana ancho en esas dos páginas', () => {
+  it('Mi aula va a una sola columna, sin nada al lado', () => {
+    const codigo = leer('src/aula/pages/MiAula.jsx');
+    expect(codigo).not.toMatch(/<aside/);
+    expect(codigo).not.toMatch(/className="c2"/);
+    expect(codigo).not.toMatch(/<ProximaSesion\b|<EnElMuro\b/);
+  });
+
+  it('el menú del aula se abre con un botón y no está siempre', () => {
+    const marco = leer('src/aula/layout/MarcoAula.jsx');
+    expect(marco).toMatch(/aria-expanded=\{menu\}/);
+    expect(marco).toMatch(/aria-controls="menu-del-aula"/);
+    // Escape lo cierra y el foco vuelve al botón.
+    expect(marco).toMatch(/e\.key === 'Escape'/);
+    // Al entrar a una página se cierra solo.
+    expect(marco).toMatch(/setMenu\(false\);\n    principal\.current\?\.focus/);
+
     const css = leer('src/aula/aula-nueva.css');
-    expect(css).toMatch(/\.rs-muro \.c2,:where\(\.pa\) \.mi-aula \.c2\{grid-template-columns:minmax\(0,1fr\) 288px/);
-    expect(leer('src/aula/pages/MiAula.jsx')).toMatch(/className="bd mi-aula"/);
+    expect(css).toMatch(/\.sd\{[^}]*position:fixed/);
+    expect(css).toMatch(/\.sd\{[^}]*transform:translateX\(-102%\)/);
+    expect(css).toMatch(/\.sd\.on\{transform:none/);
+    expect(css).not.toMatch(/\.ap\{display:grid;grid-template-columns:256px/);
+  });
+
+  it('el muro deja más ancho a las publicaciones', () => {
+    const css = leer('src/aula/aula-nueva.css');
+    expect(css).toMatch(/\.rs-muro \.c2[^{]*\{grid-template-columns:minmax\(0,1fr\) 288px/);
   });
 
   it('la ruta del estudiante marca la práctica con algo que todavía puede hacer', () => {
