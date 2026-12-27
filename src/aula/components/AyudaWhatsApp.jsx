@@ -61,6 +61,8 @@ export function AyudaFlotante({ curso }) {
   const nombre = useNombre();
   const { pathname } = useLocation();
   if (useEsAdmin()) return null;
+  // Dentro de una conversación de Mensajes ese rincón es del botón de enviar.
+  if (/^\/(?:aula|campus)\/mensajes\/\d+/.test(pathname)) return null;
   // El título se lee al tocar: es el de la clase o entrega que está abierta.
   const alTocar = (e) => {
     const lugar = CON_TITULO.test(pathname) ? document.querySelector('main h1')?.textContent.trim() : '';

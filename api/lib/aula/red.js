@@ -11,6 +11,7 @@ import { badRequest, bogotaDayStart, bogotaYmd, forbidden, int, notFound } from 
 import { AREAS, lunesDe, nombrePublico, sumarDias } from './comunidad.js';
 import { NOMBRE_AREA, REACCIONES } from './muro.js';
 import { notify } from './notify.js';
+import { PORTADAS_LISTAS } from './portadas.js';
 
 const DIA = 86_400_000;
 export const MINIMO_GRUPO = 3;
@@ -151,6 +152,108 @@ export async function sugerencias(db, user, now = new Date(), { limite = 5 } = {
       titular: f.role === 'docente' ? (f.titular || 'Docente de Edvanta') : (f.titular || ''),
       motivo,
     }));
+}
+
+// ─── Colegas: el directorio ─────────────────────────────────
+
+/**
+ * Las áreas del directorio (diseño «Red de Químicos Farmacéuticos»). Una
+ * persona entra en un área por su carrera objetivo o porque su titular o
+ * su experiencia la nombran. Las palabras van sin tildes: se comparan con
+ * el texto ya sin tildes.
+ */
+export const AREAS_COLEGAS = [
+  { clave: 'farmacia-clinica', nombre: 'Farmacia clínica', carrera: 'farmacia-clinica', palabras: ['farmacia clinica', 'clinic', 'hospital', 'atencion farmaceutica', 'servicio farmaceutico', 'drogueria', 'farmacia'] },
+  { clave: 'calidad', nombre: 'Calidad', carrera: 'calidad', palabras: ['calidad', 'bpm', 'auditor', 'validacion'] },
+  { clave: 'asuntos-regulatorios', nombre: 'Asuntos regulatorios', carrera: 'asuntos-regulatorios', palabras: ['regulator', 'registro sanitario', 'invima', 'dossier'] },
+  { clave: 'farmacovigilancia', nombre: 'Farmacovigilancia', carrera: 'farmacovigilancia', palabras: ['farmacovigilancia', 'tecnovigilancia', 'seguridad del paciente'] },
+  { clave: 'produccion', nombre: 'Producción', palabras: ['produccion', 'manufactura', 'planta', 'esteril', 'envasado'] },
+  { clave: 'investigacion', nombre: 'Investigación', palabras: ['investigacion', 'investigador', 'formulacion', 'desarrollo de producto', 'i+d', 'laboratorio'] },
+  { clave: 'docencia', nombre: 'Docencia', docente: true, palabras: ['docente', 'docencia', 'profesor', 'catedra'] },
+  { clave: 'carrera-y-empleo', nombre: 'Carrera y empleo', palabras: ['estudiante', 'egresad', 'practicas', 'practicante', 'recien graduad', 'busco empleo'] },
+];
+const POR_PAGINA_COLEGAS = 24;
+const MAX_COLEGAS = 3000;
+
+const enArea = (f, area) => (area.carrera && f.carrera_objetivo === area.carrera)
+  || (area.docente && f.role === 'docente')
+  || area.palabras.some((w) => f.texto.includes(w));
+
+/**
+ * Colegas con perfil visible: «Descubrir» (todos) o «Siguiendo» (a quienes
+ * sigues), por área y por nombre, área o ciudad. Solo aparece quien
+ * decidió dejarse ver; nunca la persona que mira.
+ *   consulta: { ver: 'descubrir'|'siguiendo', area, q, pagina }
+ * Se filtra en el servidor y sin tildes (la base no tiene unaccent); la
+ * comunidad cabe de sobra en MAX_COLEGAS perfiles visibles.
+ */
+export async function colegas(db, user, consulta = {}) {
+  const ver = consulta.ver === 'siguiendo' ? 'siguiendo' : 'descubrir';
+  const area = AREAS_COLEGAS.find((a) => a.clave === consulta.area) || null;
+  if (consulta.area && !area) throw badRequest('Esa área no existe.', { field: 'area' });
+  const q = sinTildes(String(consulta.q || '')).slice(0, 80);
+  const pagina = Math.max(1, Math.min(500, Number.parseInt(consulta.pagina, 10) || 1));
+
+  const filas = await many(
+    db,
+    `SELECT u.id, u.first_name, u.last_name, u.role, p.titular, p.ciudad, p.carrera_objetivo, p.foto_id,
+            p.portada_id, p.portada_lista, p.disponible,
+            EXISTS (SELECT 1 FROM aula_seguimientos s WHERE s.seguidor_id = $1 AND s.seguido_id = u.id) AS lo_sigo,
+            (SELECT count(*)::int FROM aula_seguimientos s WHERE s.seguido_id = u.id) AS seguidores,
+            (SELECT string_agg(e.cargo || ' ' || e.organizacion, ' ') FROM aula_perfil_experiencia e WHERE e.user_id = u.id) AS experiencia,
+            (p.carrera_objetivo IS NOT NULL AND p.carrera_objetivo = (SELECT carrera_objetivo FROM aula_perfiles WHERE user_id = $1)) AS misma_carrera
+       FROM aula_users u JOIN aula_perfiles p ON p.user_id = u.id AND p.visible
+      WHERE u.id <> $1 AND u.deleted_at IS NULL AND u.status = 'active'
+      ORDER BY u.id DESC
+      LIMIT ${MAX_COLEGAS}`,
+    [user.id],
+  );
+
+  const yo = await one(db, 'SELECT visible FROM aula_perfiles WHERE user_id = $1', [user.id]);
+  const todas = filas.map((f) => {
+    const titular = f.role === 'docente' ? (f.titular || 'Docente de Edvanta') : (f.titular || '');
+    return { ...f, titular, texto: sinTildes(`${titular} ${f.experiencia || ''} ${CARRERAS[f.carrera_objetivo] || ''}`) };
+  });
+  const delGrupo = ver === 'siguiendo' ? todas.filter((f) => f.lo_sigo) : todas;
+  const buscadas = q
+    ? delGrupo.filter((f) => {
+      const donde = `${sinTildes(`${f.first_name || ''} ${f.last_name || ''} ${f.ciudad || ''}`)} ${f.texto}`;
+      return q.split(/\s+/).every((t) => donde.includes(t));
+    })
+    : delGrupo;
+  const conteos = Object.fromEntries(AREAS_COLEGAS.map((a) => [a.clave, buscadas.filter((f) => enArea(f, a)).length]));
+  const elegidas = area ? buscadas.filter((f) => enArea(f, area)) : buscadas;
+
+  // Primero lo que tienes en común y los perfiles completos; luego los más seguidos.
+  const puntos = (f) => (f.misma_carrera ? 2 : 0) + (f.foto_id ? 1 : 0) + (f.portada_id || f.portada_lista ? 0.5 : 0)
+    + (f.titular ? 0.5 : 0) + Math.log10(1 + f.seguidores);
+  const ordenadas = [...elegidas].sort((a, b) => puntos(b) - puntos(a) || b.id - a.id);
+  const paginas = Math.max(1, Math.ceil(ordenadas.length / POR_PAGINA_COLEGAS));
+
+  return {
+    ver,
+    area: area?.clave || null,
+    q: consulta.q ? String(consulta.q).slice(0, 80) : '',
+    total: ordenadas.length,
+    pagina,
+    paginas,
+    siguiendo: todas.filter((f) => f.lo_sigo).length,
+    // Si quien mira tiene el perfil oculto, sus colegas no lo encuentran aquí.
+    yoVisible: Boolean(yo?.visible),
+    areas: AREAS_COLEGAS.map((a) => ({ clave: a.clave, nombre: a.nombre, total: conteos[a.clave] })),
+    items: ordenadas.slice((pagina - 1) * POR_PAGINA_COLEGAS, pagina * POR_PAGINA_COLEGAS).map((f) => ({
+      id: f.id,
+      nombre: nombrePublico({ nombre: f.first_name, apellido: f.last_name, visible: true }),
+      iniciales: iniciales(f.first_name, f.last_name),
+      foto: f.foto_id ?? null,
+      portadaId: f.portada_id ?? null,
+      portadaLista: !f.portada_id && PORTADAS_LISTAS.includes(f.portada_lista) ? f.portada_lista : null,
+      titular: f.titular,
+      ciudad: f.ciudad || '',
+      disponible: Boolean(f.disponible),
+      loSigo: f.lo_sigo,
+    })),
+  };
 }
 
 // ─── Lo que impulsa a publicar ──────────────────────────────
@@ -304,7 +407,7 @@ export async function inicio(db, user, now = new Date()) {
   const [yo, areas, racha] = await Promise.all([
     one(
       db,
-      `SELECT u.first_name, u.last_name, p.titular, p.carrera_objetivo, COALESCE(p.visible, FALSE) AS visible, p.foto_id, p.portada_id,
+      `SELECT u.first_name, u.last_name, p.titular, p.carrera_objetivo, COALESCE(p.visible, FALSE) AS visible, p.foto_id, p.portada_id, p.portada_lista,
               (SELECT count(*)::int FROM aula_seguimientos WHERE seguido_id = u.id) AS seguidores,
               (SELECT count(*)::int FROM aula_seguimientos WHERE seguidor_id = u.id) AS siguiendo,
               (SELECT count(*)::int FROM aula_muro WHERE user_id = u.id AND retirada_at IS NULL) AS publicaciones,
@@ -337,6 +440,7 @@ export async function inicio(db, user, now = new Date()) {
       iniciales: iniciales(yo.first_name, yo.last_name),
       foto: yo.foto_id ?? null,
       portada: yo.portada_id ?? null,
+      portadaLista: !yo.portada_id && PORTADAS_LISTAS.includes(yo.portada_lista) ? yo.portada_lista : null,
       titular: yo.titular || '',
       perfilVisible: yo.visible,
       seguidores: yo.seguidores,
@@ -745,7 +849,7 @@ export async function estadisticasDeSeguidores(db, user, consulta = {}, now = ne
   };
 }
 
-const ORIGENES_PERFIL = ['muro', 'publicacion', 'sugerencias', 'seguidores', 'sala', 'enlace'];
+const ORIGENES_PERFIL = ['muro', 'publicacion', 'sugerencias', 'seguidores', 'sala', 'enlace', 'colegas'];
 
 /**
  * Anota una visita al perfil: una por persona y por día, con de dónde

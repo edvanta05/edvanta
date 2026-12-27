@@ -254,3 +254,23 @@
   .pf-idi li select{grid-column:1;grid-row:2}
   .pf-add{flex-direction:column}
 }
+
+/* «Elige tu portada»: las seis portadas de la red y «Subir la mía»
+   (diseño «Red de Químicos Farmacéuticos», dic-2026). */
+.pf-elige{display:grid;gap:16px}
+.pf-elige .pf-ver-p{box-shadow:0 10px 28px #1523501f}
+.pf-elige-n{margin:0;font-size:14px;color:#4d5876}
+.pf-elige-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.pf-elige-g button{display:grid;gap:6px;padding:0;border:0;background:none;text-align:left;cursor:pointer;font:inherit;color:#152d60}
+.pf-elige-g button img{width:100%;aspect-ratio:720/264;object-fit:cover;border-radius:12px;border:3px solid transparent;transition:border-color .2s,transform .2s}
+.pf-elige-g button:hover img{transform:translateY(-2px)}
+.pf-elige-g button[aria-checked="true"] img{border-color:#1f666c}
+.pf-elige-g button span{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600}
+.pf-elige-g button span .i{width:16px;height:16px;color:#1f666c}
+.pf-elige-g button:focus-visible{outline:3px solid #9691bc;outline-offset:3px;border-radius:12px}
+.pf-elige-g .pf-elige-sub{place-content:center;justify-items:center;gap:8px;aspect-ratio:720/264;border:2px dashed #b3aed0;border-radius:12px;background:#f6f5fb;color:#514977;text-align:center;transition:background .2s,border-color .2s}
+.pf-elige-g .pf-elige-sub:hover{background:#efedf8;border-color:#6e6698}
+.pf-elige-g .pf-elige-sub .i{width:22px;height:22px}
+.pf-elige-g .pf-elige-sub span{flex-direction:column;gap:0;font-size:14px}
+.pf-elige-g .pf-elige-sub small{font-weight:400;font-size:12px;color:#6a7190}
+@media (max-width:640px){.pf-elige-g{grid-template-columns:repeat(2,minmax(0,1fr))}}

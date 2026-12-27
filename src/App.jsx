@@ -87,6 +87,7 @@ const HojaDeVidaCrear = lazy(() => import('./pages/HojaDeVidaCrear'));
 const CorreosRRHH = lazy(() => import('./pages/empleo/CorreosRRHH'));
 const BuscarPage = lazy(() => import('./pages/BuscarPage'));
 const ComunidadPage = lazy(() => import('./pages/ComunidadPage'));
+const RedDeQuimicos = lazy(() => import('./pages/RedDeQuimicos'));
 const ComunidadTemas = lazy(() => import('./pages/ComunidadTemas'));
 const ComunidadCluster = lazy(() => import('./pages/ComunidadCluster'));
 const ComunidadTema = lazy(() => import('./pages/ComunidadTema'));
@@ -274,6 +275,7 @@ export default function App() {
 
         {/* Comunidad QF: hub, rutas de contenido y webinars */}
         <Route path="/comunidad" element={<ComunidadPage />} />
+        <Route path="/red" element={<RedDeQuimicos />} />
         <Route path="/comunidad/temas" element={<ComunidadTemas />} />
         <Route path="/comunidad/temas/:cluster" element={<ComunidadCluster />} />
         <Route path="/comunidad/temas/:cluster/:tema" element={<ComunidadTema />} />

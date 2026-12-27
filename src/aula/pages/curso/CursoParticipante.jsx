@@ -196,7 +196,9 @@ export default function CursoParticipante() {
   if (course.error && !course.data) {
     // Si la inscripción automática explicó por qué no abre (por ejemplo, una
     // capacitación de su empresa sin publicar), eso vale más que «no encontramos».
-    if (autoFallo?.status === 403 && autoFallo.code) return <Unavailable error={autoFallo} courseId={numerico} />;
+    if (autoFallo?.message && autoFallo.status && autoFallo.status !== 404) {
+      return <Unavailable error={{ ...autoFallo, status: 403 }} courseId={numerico} />;
+    }
     if (course.error.status === 403 || course.error.status === 404) return <Unavailable error={course.error} courseId={numerico} />;
     return (
       <div className="aula-root flex min-h-screen flex-col items-center justify-center gap-3 px-4 text-center">
