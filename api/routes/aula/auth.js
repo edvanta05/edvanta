@@ -3,6 +3,7 @@ import {
   changePassword, createSession, inspectAuthToken, login, prepareReset, redeemAuthToken, revokeSession,
 } from '../../lib/aula/accounts.js';
 import { usuarioDeSupabase } from '../../lib/aula/supabase.js';
+import { asignarEmpresaPorDominio, marcarCorreoVerificado } from '../../lib/aula/dominios-empresa.js';
 import { accessLink, inviteEmail, resetEmail } from '../../lib/aula/emails.js';
 import { badRequest, email as emailField, route, tooMany } from '../../lib/aula/http.js';
 import { one } from '../../lib/aula/db.js';
@@ -19,6 +20,17 @@ export function authRouter({ mailer, siteUrl, secureCookies, adminEmailHashes = 
   const recoverByIp = createRateLimiter({ windowMs: ONE_HOUR, max: 10 });
   const recoverByEmail = createRateLimiter({ windowMs: ONE_HOUR, max: 3 });
   const linkByIp = createRateLimiter({ windowMs: FIFTEEN_MIN, max: 30 });
+
+  // Entrar a la empresa por el dominio del correo nunca debe impedir la
+  // entrada: si falla, la persona entra igual y queda en la bitácora.
+  const empresaPorDominio = async (db, userId, ctx, { verificado = false } = {}) => {
+    try {
+      if (verificado) await marcarCorreoVerificado(db, userId, ctx.now);
+      await asignarEmpresaPorDominio(db, userId, ctx);
+    } catch (err) {
+      console.error(JSON.stringify({ level: 'error', ns: 'aula', msg: 'No se aplicó la empresa por dominio', userId, error: err.message }));
+    }
+  };
 
   const password = (value, field = 'password') => {
     if (typeof value !== 'string' || value === '') throw badRequest('Escribe tu contraseña.', { field });
@@ -43,6 +55,8 @@ export function authRouter({ mailer, siteUrl, secureCookies, adminEmailHashes = 
     }
     const result = await login(db, { email, password: pass, ip, userAgent: req.headers['user-agent'], now });
     loginByAccount.reset(key);
+    // Con contraseña también: si su correo ya está verificado, entra a su empresa.
+    if (result.user?.id) await empresaPorDominio(db, result.user.id, { now, ip });
     res.setHeader('Set-Cookie', sessionCookie(result.token, { secure: secureCookies }));
     res.json({ user: result.user });
   }));
@@ -102,6 +116,10 @@ export function authRouter({ mailer, siteUrl, secureCookies, adminEmailHashes = 
       );
       userId = creado.id;
     }
+
+    // Con el correo confirmado, quien es de una empresa que abre sus cursos
+    // por dominio (p. ej. @pharmarket.co) entra a ella y recibe sus cursos.
+    await empresaPorDominio(db, userId, { now, ip }, { verificado: identidad.emailConfirmed });
 
     const token = await createSession(db, userId, {
       ip, userAgent: req.headers['user-agent'], now,
@@ -163,6 +181,8 @@ export function authRouter({ mailer, siteUrl, secureCookies, adminEmailHashes = 
       userAgent: req.headers['user-agent'],
       now,
     });
+    // El enlace llegó a su correo: el correo es suyo.
+    if (result.user?.id) await empresaPorDominio(db, result.user.id, { now, ip }, { verificado: true });
     res.setHeader('Set-Cookie', sessionCookie(result.token, { secure: secureCookies }));
     res.json({ user: result.user, purpose: result.purpose });
   }));

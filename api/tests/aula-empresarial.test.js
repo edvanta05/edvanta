@@ -1,5 +1,5 @@
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
-import { seedUser, startTestApp } from './helpers.js';
+import { pdfBytes, seedUser, startTestApp } from './helpers.js';
 
 /** Un curso privado de la empresa o uno abierto de Edvanta. */
 async function seedCourse(db, { title, companyId = null, status = 'publicado' }) {
@@ -51,6 +51,10 @@ describe('aula · capacitación empresarial', () => {
     await seedEnrollment(t.db, { courseId: cursoPrivado, userId: lia.id, pct: 100, estado: 'completado', completedAt: new Date() });
     await seedEnrollment(t.db, { courseId: cursoPrivado, userId: bruno.id, pct: 40, estado: 'en_progreso', dueAt: new Date(Date.now() - 86400000) });
     await seedEnrollment(t.db, { courseId: abierto, userId: lia.id, pct: 10, estado: 'en_progreso' });
+    await t.db.query("INSERT INTO aula_assignments (course_id, target_type, company_id) VALUES ($1, 'empresa', $2)", [abierto, empresa]);
+    // Lo que Lía estudia por su cuenta no es asunto de la empresa.
+    const personal = (await seedCourse(t.db, { title: 'Curso de liraglutida para pacientes' })).id;
+    await seedEnrollment(t.db, { courseId: personal, userId: lia.id, pct: 100, estado: 'completado' });
     await seedEnrollment(t.db, { courseId: ajeno, userId: ajena.id, pct: 80, estado: 'en_progreso' });
   });
   afterAll(async () => { await t.close(); });
@@ -64,6 +68,14 @@ describe('aula · capacitación empresarial', () => {
     });
     expect(ph.avance).toBeCloseTo(50, 1);
     expect(ph.contact_email).toBe('contacto@pharmarket.co');
+  });
+
+  it('no muestra lo que una persona estudia por su cuenta', async () => {
+    const r = await a.get(`/admin/empresarial/${empresa}`);
+    expect(r.data.cursos.map((c) => c.title).sort()).toEqual(['Farmacovigilancia', 'Visita médica por producto']);
+    expect(r.data.personas.find((x) => x.email === 'lia@pharmarket.co').inscripciones).toBe(2);
+    const csv = await a.get(`/admin/empresarial/${empresa}/equipo.csv`);
+    expect(String(csv.data)).not.toContain('para pacientes');
   });
 
   it('filtra por nombre', async () => {
@@ -131,7 +143,7 @@ describe('aula · materiales de campo', () => {
       externalUrl: 'https://ejemplo.co/lamina.pdf',
       code: 'PM-CO-000001',
       canales: { mostrar: true, imprimir: true, correo: false, mensajeria: false, redes: false },
-      status: 'publicado',
+      status: 'publicado', sanitaryRecord: 'INVIMA 2026M-0000001',
     });
     expect(r.status).toBe(201);
     expect(r.data).toMatchObject({ title: 'Una pluma, dos indicaciones', status: 'publicado' });
@@ -157,6 +169,48 @@ describe('aula · materiales de campo', () => {
     expect(ok.data.canales.mensajeria).toBe(true);
   });
 
+  it('sin registro sanitario no publica lo que sale del equipo; lo interno sí', async () => {
+    const base = { externalUrl: 'https://ejemplo.co/ficha.pdf', status: 'publicado' };
+    const crear = (x) => a.post(`/admin/empresarial/${empresa}/materiales`, { ...base, ...x });
+    expect((await crear({ title: 'Sin registro' })).data.error.message).toMatch(/INVIMA/);
+    expect((await crear({ title: 'Por completar', sanitaryRecord: 'INVIMA [N.º]' })).status).toBe(409);
+    expect((await crear({ title: 'Cartilla del equipo', audience: 'interno' })).status).toBe(201);
+    const borrador = await crear({ title: 'Ficha', status: 'borrador' });
+    expect(borrador.status).toBe(201);
+    expect((await a.patch(`/admin/empresarial/materiales/${borrador.data.id}`, { status: 'publicado' })).status).toBe(409);
+    expect((await a.patch(`/admin/empresarial/materiales/${borrador.data.id}`, { status: 'publicado', sanitaryRecord: 'INVIMA 2026M-0000002' })).status).toBe(200);
+  });
+
+  it('no acepta enlaces que no sean https', async () => {
+    const r = await a.post(`/admin/empresarial/${empresa}/materiales`, { title: 'Raro', externalUrl: 'javascript:alert(1)' });
+    expect(r.status).toBe(409);
+  });
+
+  it('lo vencido deja de verse', async () => {
+    const r = await a.post(`/admin/empresarial/${empresa}/materiales`, {
+      title: 'Versión vieja', externalUrl: 'https://ejemplo.co/v1.pdf', audience: 'interno', status: 'publicado', validUntil: '2020-01-31',
+    });
+    expect(r.status).toBe(201);
+    expect((await p.get('/me/materiales')).data.items.map((m) => m.title)).not.toContain('Versión vieja');
+  });
+
+  it('el archivo se abre en el aula, y se descarga solo si la pieza se puede imprimir o enviar', async () => {
+    const up = await a.post('/uploads', { purpose: 'material', filename: 'cartilla.pdf', size: 5000 });
+    await a.raw('PUT', `/uploads/${up.data.id}/chunk`, { body: pdfBytes(5000), headers: { 'X-Chunk-Offset': '0', 'Content-Type': 'application/octet-stream' } });
+    const listo = await a.post(`/uploads/${up.data.id}/complete`, {});
+    const m = await a.post(`/admin/empresarial/${empresa}/materiales`, {
+      title: 'Cartilla', fileId: listo.data.id, audience: 'interno', status: 'publicado', canales: { mostrar: true },
+    });
+    expect(m.status).toBe(201);
+    const abrir = (q = '') => p.raw('GET', `/files/${listo.data.id}${q}`);
+    expect((await abrir()).status).toBe(200);
+    expect((await abrir('?download=1')).status).toBe(403);
+    await a.patch(`/admin/empresarial/materiales/${m.data.id}`, { canales: { imprimir: true } });
+    expect((await abrir('?download=1')).status).toBe(200);
+    await a.patch(`/admin/empresarial/materiales/${m.data.id}`, { status: 'retirado' });
+    expect((await abrir()).status).toBe(404);
+  });
+
   it('pide archivo o enlace', async () => {
     const r = await a.post(`/admin/empresarial/${empresa}/materiales`, { title: 'Sin origen' });
     expect(r.status).toBe(409);
@@ -168,7 +222,7 @@ describe('aula · materiales de campo', () => {
     });
     const { rows: [otra] } = await t.db.query("INSERT INTO aula_companies (name) VALUES ('Otra') RETURNING id");
     await a.post(`/admin/empresarial/${otra.id}/materiales`, {
-      title: 'De otra empresa', externalUrl: 'https://ejemplo.co/otra.pdf', status: 'publicado',
+      title: 'De otra empresa', externalUrl: 'https://ejemplo.co/otra.pdf', status: 'publicado', sanitaryRecord: 'INVIMA 2026M-0000001',
     });
 
     const r = await p.get('/me/materiales');
@@ -245,10 +299,10 @@ describe('aula · el panel de la empresa cliente', () => {
       [curso.id, lia.id],
     );
     await a.post(`/admin/empresarial/${c.id}/materiales`, {
-      title: 'Lámina de dosis', externalUrl: 'https://ejemplo.co/dosis.pdf', status: 'publicado',
+      title: 'Lámina de dosis', externalUrl: 'https://ejemplo.co/dosis.pdf', status: 'publicado', sanitaryRecord: 'INVIMA 2026M-0000001',
     });
     await a.post(`/admin/empresarial/${otraEmpresaId}/materiales`, {
-      title: 'Material ajeno', externalUrl: 'https://ejemplo.co/ajeno.pdf', status: 'publicado',
+      title: 'Material ajeno', externalUrl: 'https://ejemplo.co/ajeno.pdf', status: 'publicado', sanitaryRecord: 'INVIMA 2026M-0000001',
     });
 
     cliente = t.client();

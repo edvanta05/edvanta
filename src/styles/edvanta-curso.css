@@ -567,3 +567,38 @@
 @media(prefers-reduced-motion:reduce){
   .pg.cu *,.pg.cu *:before,.pg.cu *:after{transition:none!important;animation:none!important}
 }
+/* Héroe con la portada del curso (u-po, 27-dic-2026). La misma persona y el
+   mismo fondo de la tarjeta del catálogo (public/img/cursos/heroe/), con el
+   título y los botones en HTML donde la portada tenía el título pintado:
+   persona a la izquierda, texto a la derecha. Colores por curso en
+   src/data/edvanta/heroesDePortada.js (--po-fondo, --po-a1, --po-a2). */
+:where(.pg) .u-h.u-po{background:var(--po-fondo,#eef3fb)}
+:where(.pg) .u-h.u-po .ph{object-position:0 0}
+:where(.pg) .u-h.u-po:after{display:none}
+:where(.pg) .u-h.u-po .wrap{align-items:flex-end}
+:where(.pg) .u-h.u-po .tx{width:min(50%,610px)}
+:where(.pg) .u-h.u-po .tx .h1{font-size:clamp(32px,3.5vw,52px);color:#10295a}
+:where(.pg) .u-h.u-po .tx .h1.u-lg{font-size:clamp(30px,3.1vw,46px)}
+:where(.pg) .u-h.u-po .tx .h1.u-xl{font-size:clamp(28px,2.75vw,40px)}
+.pg .u-po .u-po-ey{display:block;font-size:max(.5em,19px);font-weight:600;line-height:1.2;letter-spacing:-.025em;color:#1f666c;margin-bottom:.32em}
+.pg .u-po .u-mg,.pg .u-po .u-by{color:#3f3966}
+.pg .u-po .act .bt.s{background:#fff;border-color:#fff;box-shadow:0 10px 26px -14px #152d6066}
+.pg .u-po .act .bt.s:hover{border-color:#152d60}
+:where(.pg) .u-po .act .bt.p{box-shadow:0 14px 30px -14px #1f666cb3}
+@media(min-width:901px) and (max-width:1279px){
+  /* Ventana mediana: el texto queda más cerca del hombro. Un velo del mismo
+     fondo lo separa sin tapar la cara. */
+  :where(.pg) .u-h.u-po:after{display:block;inset:0 0 0 auto;width:62%;background:linear-gradient(90deg,transparent,var(--po-fondo,#eef3fb) 34%)}
+  :where(.pg) .u-h.u-po .tx{width:min(54%,560px)}
+}
+@media(min-width:901px) and (max-width:1100px){
+  :where(.pg) .u-h.u-po .ph{object-position:-80px 0}
+}
+@media(max-width:900px){
+  /* Celular: primero el título y los botones, sobre el color del borde de
+     arriba de la foto; la persona debajo, sin el título pintado. */
+  :where(.pg) .u-h.u-po{background:linear-gradient(90deg,var(--po-a1,#eef3fb),var(--po-a2,#eef3fb))}
+  :where(.pg) .u-h.u-po .wrap{align-items:flex-start}
+  :where(.pg) .u-h.u-po .tx{width:100%}
+  :where(.pg) .u-h.u-po .ph{height:auto;aspect-ratio:4/3;max-height:440px;object-position:0 0}
+}

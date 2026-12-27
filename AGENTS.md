@@ -257,6 +257,13 @@ Backend:
 - Public pages are prerendered in `scripts/prerenderizar-paginas.mjs`; plans, interest, profiles, Mi cuidado and professional/operation placeholders are `noindex`.
 - Route-card photos are cropped with CSS so the text baked into the source images is not shown; titles remain real HTML text.
 
+## Portadas de curso en el héroe (27-dic-2026)
+
+- La ficha `/curso-de-…` y su `/inscripcion` usan como héroe la portada editorial del curso (`public/img/cursos/portadas-2026/<clave>.webp`, la misma de la tarjeta del catálogo) sin el título pintado: persona a la izquierda, título y botones en HTML a la derecha (`.u-po` en `src/styles/edvanta-curso.css`).
+- Los fondos sin título salen de `python3 -I scripts/heroes-de-portadas.py [clave …] [--revisar]` → `public/img/cursos/heroe/<clave>{,-1280,-movil}.webp` y `src/data/edvanta/heroesDePortada.js` (colores, GENERADO). Una portada nueva: subirla a `portadas-2026/` (1440×810, persona a la izquierda), correr el script con su clave y revisar la hoja de `salida/heroes/`.
+- `fotoDeCurso` (`src/data/edvanta/presentacionDeCurso.js`) elige: portada editorial que declara el curso (`ficha.portada`) → foto hecha para el curso (`DESTACADOS`) → foto de la escuela. Un curso con portada subida como archivo (`/api/cursos-edvanta/<id>/portada`) no usa estos héroes.
+- Los botones del héroe son los de siempre según quién mira (crear cuenta gratis, estudiar gratis o continuar, y estudiar con certificado); en la inscripción, los dos caminos reales (certificado y primera unidad gratis).
+
 ## Blogs de cursos y keywords
 
 - 500 artículos en `public/articulos/articulos_edvanta/cursos-recomendados/`, registrados en `src/data/blogCursos500.js` y publicados en `/articulos/<slug>`.
@@ -317,6 +324,13 @@ Backend:
 - Privacidad del perfil: la foto, la portada, el nombre completo y la trayectoria de otra persona solo se ven si su perfil es visible (`aula_perfiles.visible`); quien sube la foto siempre la ve. Las validaciones de aptitudes muestran cuántas, nunca quién. Los códigos de certificado no se muestran a colegas. Las opciones (tipos de empleo, niveles de idioma, máximos) viven en `api/lib/aula/perfil.js` y se repiten en `src/aula/perfil/datos.js`; una prueba del cliente exige que coincidan.
 - Frontend del perfil: `src/aula/pages/Perfil.jsx` (propio y de colega, con portada, foto sobre la portada, secciones con lápiz y «+», actividad, análisis privado, nivel del perfil y «Más perfiles para ti»), `src/aula/perfil/{datos.js,Recortar.jsx,Fotos.jsx,Editores.jsx,Secciones.jsx}`, estilos en `src/aula/aula-perfil.css` (todo bajo `.pf-pag` o `pf-*`: `.pf` ya existe en las fichas del sitio). Pruebas: `api/tests/perfil-profesional.test.js` y `src/__tests__/aula-perfil-profesional.test.js`.
 - Las fotos se recodifican en el navegador (sin EXIF ni GPS). La moderación de fotos depende de los reportes: no hay revisión automática de imágenes.
+
+## Salas de estudio y concurso de artículos
+
+- Salas: `src/aula/pages/Sala.jsx` y `Salas.jsx`; contenido por escuela en `src/aula/salas/contenido/*.js`, herramientas en `src/aula/salas/`. El contenido se edita ahí; las reglas las vigila `src/__tests__/salas-contenido.test.js`.
+- Concurso: `api/lib/aula/concurso.js`, `src/aula/pages/Concurso.jsx` y `src/aula/pages/admin/Concurso.jsx`. Queda en preparación hasta que Karla lo abra en la administración; no anunciar premio, fechas ni jurado antes. Migración `300_aula_cuartos_de_estudio_y_concurso.sql`.
+- Convocatoria pública: `/concurso-de-articulos-cientificos` (`src/pages/edvanta/ConcursoArticulos.jsx`). Plan, rúbrica y mínimos viven en `src/data/edvanta/concurso.js`, que también importa la API: si se mueve, actualizar `Dockerfile.api`. `GET /api/concurso` da premio y fecha solo cuando abre.
+- Ilustraciones: `src/aula/salas/ilustraciones.js` es la lista y `scripts/generar-ilustraciones.mjs` crea `public/img/ilustraciones.svg` (Streamline, CC BY 4.0: conservar el crédito de la caja de herramientas).
 
 ## Programa de afiliados
 
@@ -394,7 +408,7 @@ Backend runtime:
 - `MP_ACCESS_TOKEN` (`TEST-…` test, `APP_USR-…` production; `/api/health` shows `mercado_pago_modo`)
 - `MP_WEBHOOK_SECRET` (Mercado Pago app > Webhooks > Configurar notificaciones; validates `x-signature`)
 - `MP_IVA_CERO` (optional, `si` = send IVA 0 in preferences; tax decision for the owner)
-- `PAYPAL_ENV` (`sandbox` | `live`), `PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET`, `PAYPAL_WEBHOOK_ID`, `PAYPAL_USD_OFERTA` (15), `PAYPAL_USD_LISTA` (50). These enable PayPal for courses in USD (`api/lib/paypal.js`, `/api/aula/me/paypal/*`, `/api/paypal-webhook`). The button is hidden while the client id or secret is missing.
+- `PAYPAL_ENV` (`sandbox` | `live`), `PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET` (server only), `PAYPAL_WEBHOOK_ID`, `PAYPAL_MERCHANT_ID` (recommended), `PAYPAL_CONVERSION` (`apagada` = no TRM conversion), `PAYPAL_CONCILIACION` (`apagada` = no 15-min reconciliation). PayPal (USD) charges courses, ebooks and guides with files: `api/lib/paypal-tienda.js`, `/api/aula/paypal/*`, `/api/paypal-webhook` (register `https://api.edvanta.co/api/paypal-webhook`). USD prices: `paypal_precios_usd`, or COP / official TRM (fails closed), courses included. Course prices (COP): tiers in `aula_courses.certificate_price`, rules in `api/lib/precio-certificado.js`, see `docs/PRECIOS.md`. The button is hidden while the client id or secret is missing. See `docs/PAYPAL.md`.
 - `BREVO_API_KEY` (or `RESEND_API_KEY` as fallback), `BREVO_WEBHOOK_TOKEN`
 - `FROM_EMAIL`
 - `NOTIFY_EMAIL`

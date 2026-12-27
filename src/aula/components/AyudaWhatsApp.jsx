@@ -31,11 +31,11 @@ const AFUERA = { target: '_blank', rel: 'noopener noreferrer' };
 /** Quien administra no se escribe a sí mismo. */
 const useEsAdmin = () => useAulaSessionOptional()?.user?.role === 'admin';
 
-export function BotonAyuda({ curso, lugar, origen, children = 'Escríbeme por WhatsApp' }) {
+export function BotonAyuda({ curso, lugar, origen, mensaje, children = 'Escríbeme por WhatsApp' }) {
   const nombre = useNombre();
   const { pathname } = useLocation();
   return (
-    <a className="ayk-b" href={waLink(mensajeDeAyuda({ nombre, curso, lugar }))} {...AFUERA}
+    <a className="ayk-b" href={waLink(mensaje || mensajeDeAyuda({ nombre, curso, lugar }))} {...AFUERA}
       onClick={() => trackEvent('whatsapp_click', { origen: `aula-${origen}`, ruta: pathname })}>
       <LogoWhatsApp className="ayk-l" />{children}
     </a>

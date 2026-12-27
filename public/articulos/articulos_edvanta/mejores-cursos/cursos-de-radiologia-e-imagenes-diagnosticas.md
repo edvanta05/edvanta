@@ -22,7 +22,7 @@ Esta guía reúne los cursos de radiología, prácticas clínicas y áreas relac
 | [Farmacología Renal](/curso-de-farmacologia-renal) | Edvanta | Medicamentos y función renal, útil en pacientes con contraste | [Ver curso](/curso-de-farmacologia-renal) |
 | [Asuntos Regulatorios de Radiofármacos](/curso-de-asuntos-regulatorios-de-radiofarmacos) | Edvanta | Registro y regulación de los radiofármacos en Colombia | [Ver curso](/curso-de-asuntos-regulatorios-de-radiofarmacos) |
 
-En Edutin el curso se toma sin costo y el certificado es de pago. En Edvanta el contenido es gratuito y el certificado verificable cuesta COP 60.000.
+En Edutin el curso se toma sin costo y el certificado es de pago. En Edvanta el contenido es gratuito y el certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso.
 
 ## Qué debería cubrir un curso de radiología
 

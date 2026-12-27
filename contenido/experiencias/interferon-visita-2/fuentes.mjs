@@ -1,28 +1,39 @@
 /**
- * Fuentes de la unidad 2 del Curso de interferón alfa-2b en colirio para
- * visitadores médicos. Qué se leyó de cada una lo dice el encabezado de cada
- * clase.
+ * Referencias de la unidad 2 del Curso de interferón alfa-2b en colirio para
+ * visitadores médicos. Las citas se armaron con los datos de PubMed el
+ * 27-dic-2026; las normas se leyeron ese mismo día en la compilación
+ * jurídica del INVIMA. Cada clase importa las que cita y las numera según su
+ * propio orden.
  */
 const r = (cita, doi) => ({ cita, url: `https://doi.org/${doi}` });
+const norma = (cita, archivo) => ({ cita, url: `https://normograma.invima.gov.co/normograma/compilacion/docs/${archivo}.htm` });
 
-export const VORONA = r('Vorona K, Ryapolova A, Sokolova O, Karabelsky A, Ivanov R, Reshetnikov V, et al. Interferon-Based Therapeutics in Cancer Therapy: Past, Present, and Future. Int J Mol Sci. 2025;26(23):11679.', '10.3390/ijms262311679');
-export const WEN = r('Wen C, Lan Q, Wang Y, Ni Y, Wong AST, Liu D. Interferon signaling pathways in health and disease. Mol Biomed. 2025;6:135.', '10.1186/s43556-025-00381-5');
-export const FENTON = r('Fenton SE, Saleiro D, Platanias LC. Type I and II Interferons in the Anti-Tumor Immune Response. Cancers (Basel). 2021;13(5):1037.', '10.3390/cancers13051037');
-export const SHASTRI = r('Shastri DH, Silva AC, Almeida H. Ocular Delivery of Therapeutic Proteins: A Review. Pharmaceutics. 2023;15(1):205.', '10.3390/pharmaceutics15010205');
-export const YEOH = r('Yeoh CHY, Lee JJR, Lim BXH, Sundar G, Mehta JS, Chan ASY, et al. The Management of Ocular Surface Squamous Neoplasia (OSSN). Int J Mol Sci. 2022;24(1):713.', '10.3390/ijms24010713');
-export const CORGIOLU = r('Corgiolu L, Giannaccare G, Cuccu A. Topical Chemotherapy for Ocular Surface Squamous Neoplasia: A Review of Adverse Effects and Their Clinical Management. Oncol Res. 2025;33(10):2725-40.', '10.32604/or.2025.067221');
-export const BANSAL = r('Bansal R, Honavar SG. Oncological principles in the management of ocular surface squamous neoplasia: a review. Indian J Ophthalmol. 2025;73(2):173-90.', '10.4103/IJO.IJO_2340_24');
-export const MOHAMED = { cita: 'Mohamed-Ahmed AHA, Kuguminkiriza D. Local production of eye drops in the hospital or pharmacy setting: considerations and safety tips. Community Eye Health. 2023;36(118):17-8.', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10236422/' };
+/* De la unidad 1: la revisión de referencia, el metaanálisis y las normas de la preparación magistral. */
+export { YEOH, KOZMA, PATEL, DEC2200, RES444 } from '../interferon-visita-1/fuentes.mjs';
+
+export const RES1403 = norma('Ministerio de la Protección Social. Resolución 1403 de 2007, por la cual se determina el Modelo de Gestión del Servicio Farmacéutico, se adopta el Manual de Condiciones Esenciales y Procedimientos y se dictan otras disposiciones. Título II, capítulo II, numerales 5.1.1 y 5.1.3, y capítulo III, numerales 2 a 2.3. Diario Oficial 46639; 25 de mayo de 2007.', 'resolucion_minproteccion_1403_2007');
+
+/* Farmacología del interferón alfa-2b. */
+export const XIONG = r('Xiong F, Wang Q, Wu GH, Liu WZ, Wang B, Chen YJ. Direct and indirect effects of IFN-α2b in malignancy treatment: not only an archer but also an arrow. Biomark Res. 2022;10(1):69.', '10.1186/s40364-022-00415-y');
+export const SHI = r('Shi W, Yao X, Fu Y, Wang Y. Interferon-α and its effects on cancer cell apoptosis. Oncol Lett. 2022;24(1):235.', '10.3892/ol.2022.13355');
+export const PARK = r('Park J, Han J, Chung TY, Lim DH, Choi CY. Pegylated interferon alpha 2a for the treatment of ocular surface squamous neoplasia. Cornea. 2022;41(10):1271-1275.', '10.1097/ICO.0000000000003086');
+
+/* Estudios clínicos con interferón alfa-2b en gotas. */
+export const SRIPAWADKUL = r('Sripawadkul W, Reyes-Capo D, Zein M, Wylegala A, Albayyat G, Galor A, et al. Long term study of topical interferon α-2b eye drops as primary treatment of ocular surface squamous neoplasia. Ocul Surf. 2023;28:108-114.', '10.1016/j.jtos.2022.12.009');
+export const GHAFFARI = r('Ghaffari R, Barijani S, Alivand A, Latifi G, Ghassemi H, Zarei-Ghanavati M, et al. Recombinant interferon alpha-2b as primary treatment for ocular surface squamous neoplasia. J Curr Ophthalmol. 2021;33(3):260-265.', '10.4103/2452-2325.329089');
+export const SHIELDS = r('Shields CL, Constantinescu AB, Paulose SA, Yaghy A, Dalvin LA, Shields JA, et al. Primary treatment of ocular surface squamous neoplasia with topical interferon alpha-2b: comparative analysis of outcomes based on original tumor configuration. Indian J Ophthalmol. 2021;69(3):563-567.', '10.4103/ijo.IJO_1665_20');
+export const VILALTELLA = r('Vilaltella M, Huerva V. The regression time of ocular surface squamous neoplasia using topical interferon alfa-2b does not depend on the initial tumor size. Arq Bras Oftalmol. 2022;85(2):109-114.', '10.5935/0004-2749.20220018');
+export const GENG = r('Geng W, Wang JS, Shi BJ, Xie HT, Zhang MC. Topical chemotherapy for treating ocular surface squamous neoplasia with a combination of interferon α-2b and 5-fluorouracil. Ophthalmol Ther. 2022;11(4):1563-1576.', '10.1007/s40123-022-00535-6');
+export const SAN_ROMAN = r('San Román Llorens JJ, Fernández-Gurria M, Artaechevarria Artieda J, Alejandre Alba N, García Sandoval B, Jiménez-Alfaro Morote I. Efficacy, safety and cost-effectiveness of 5-fluorouracil versus interferon α-2b as adjuvant therapy after surgery in ocular surface squamous neoplasia in a southern European tertiary hospital. Int Ophthalmol. 2024;44(1):184.', '10.1007/s10792-024-03105-w');
+
+/* Revisiones y protocolos de manejo. */
+export const ALVAREZ = r('Alvarez OP, Zein M, Galor A, Karp CL. Management of ocular surface squamous neoplasia: Bowman Club Lecture 2021. BMJ Open Ophthalmol. 2021;6(1):e000842.', '10.1136/bmjophth-2021-000842');
+export const TSATSOS = r('Tsatsos M, Delimitrou C, Tsinopoulos I, Ziakas N. Update in the diagnosis and management of ocular surface squamous neoplasia (OSSN). J Clin Med. 2025;14(5):1699.', '10.3390/jcm14051699');
+export const DARYABARI = r('Daryabari SH, Aghamollaei H, Hassanpour SR, Rezaei J, Hosseini Imeni SM, Sepandi M, et al. Formulation of treatment protocol for ocular surface squamous neoplasia. Int Ophthalmol. 2026;46(1):212.', '10.1007/s10792-026-04080-0');
+
+/* Estabilidad de proteínas y colirios magistrales sin conservante. */
+export const AKBARIAN = r('Akbarian M, Chen SH. Instability challenges and stabilization strategies of pharmaceutical proteins. Pharmaceutics. 2022;14(11):2533.', '10.3390/pharmaceutics14112533');
+export const VICARIO = r('Vicario-de-la-Torre M, Puebla-García V, Ybañez-García L, López-Cano JJ, González-Cela-Casamayor MA, Brugnera M, et al. Topical insulin eye drops: stability and safety of two compounded formulations for treating persistent corneal epithelial defects. Pharmaceutics. 2024;16(5):580.', '10.3390/pharmaceutics16050580');
+export const KLANG = r('Klang V, Brenner S, Grabner J, Unzeitig P, Nguyen Hoang MV, Lummerstorfer M, et al. Microbial and chemical stability of unpreserved atropine sulfate 0.01% w/w eye drops: a pilot study on the impact of dispenser type and storage temperature over 12 weeks of daily use after compounding. Life (Basel). 2025;15(11):1646.', '10.3390/life15111646');
 export const CHANTRA = r('Chantra S, Hathaisaard P, Grzybowski A, Ruamviboonsuk P. Microbial contamination of multiple-dose preservative-free hospital ophthalmic preparations in a tertiary care hospital. Adv Ophthalmol Pract Res. 2022;2(1):100046.', '10.1016/j.aopr.2022.100046');
-export const ISKANDAR = r('Iskandar K, Marchin L, Kodjikian L, Rocher M, Roques C. Highlighting the Microbial Contamination of the Dropper Tip and Cap of In-Use Eye Drops, the Associated Contributory Factors, and the Risk of Infection: A Past-30-Years Literature Review. Pharmaceutics. 2022;14(10):2176.', '10.3390/pharmaceutics14102176');
-export const BRAND = r('Brand G, Hecht I, Burgansky-Eliash Z, Naftali Ben Haim L, Leadbetter D, Spierer O, et al. Comparison of the Usability of Eye Drop Aids and the Conventional Bottle. J Clin Med. 2021;10(23):5658.', '10.3390/jcm10235658');
-export const KLANG = r('Klang V, Brenner S, Grabner J, Unzeitig P, Nguyen Hoang MV, Lummerstorfer M, et al. Microbial and Chemical Stability of Unpreserved Atropine Sulfate 0.01% w/w Eye Drops: A Pilot Study on the Impact of Dispenser Type and Storage Temperature over 12 Weeks of Daily Use After Compounding. Life (Basel). 2025;15(11):1646.', '10.3390/life15111646');
-export const SRIPAWADKUL = r('Sripawadkul W, Reyes-Capo D, Zein M, Wylegala A, Albayyat G, Galor A, et al. Long term study of topical interferon alpha-2b eye drops as primary treatment of ocular surface squamous neoplasia. Ocul Surf. 2023;28:108-14.', '10.1016/j.jtos.2022.12.009');
-export const SHIELDS = r('Shields CL, Constantinescu AB, Paulose SA, Yaghy A, Dalvin LA, Shields JA, et al. Primary treatment of ocular surface squamous neoplasia with topical interferon alpha-2b: comparative analysis of outcomes based on original tumor configuration. Indian J Ophthalmol. 2021;69(3):563-7.', '10.4103/ijo.IJO_1665_20');
-export const GHAFFARI = r('Ghaffari R, Barijani S, Alivand A, Latifi G, Ghassemi H, Zarei-Ghanavati M, et al. Recombinant Interferon Alpha-2b as Primary Treatment for Ocular Surface Squamous Neoplasia. J Curr Ophthalmol. 2021;33(3):260-5.', '10.4103/2452-2325.329089');
-export const MEEL = r('Meel R, Dhiman R, Vanathi M, Sen S, Gupta N, Tandon R. Treatment outcome with interferon alpha 2b in ocular surface squamous neoplasia: recommendation as primary treatment by peripheral ophthalmologists. Oman J Ophthalmol. 2021;14(1):27-32.', '10.4103/ojo.OJO_201_2018');
-export const BAKAL = r('Bakal K, Gupta A, Kaliki S. Interferon alpha-2b versus 5-fluorouracil as primary treatment modalities for ocular surface squamous neoplasia: a study of 116 eyes. Int Ophthalmol. 2025;45(1):87.', '10.1007/s10792-025-03465-x');
-export const GENG = r('Geng W, Wang JS, Shi BJ, Xie HT, Zhang MC. Topical Chemotherapy for Treating Ocular Surface Squamous Neoplasia with a Combination of Interferon alpha-2b and 5-Fluorouracil. Ophthalmol Ther. 2022;11(4):1563-76.', '10.1007/s40123-022-00535-6');
-export const ALVARADO = r('Alvarado-Castillo B, Santa Cruz-Pavlovich FJ, Gonzalez-Castillo C, Vidal-Paredes IA, Garcia-Benavides L, Rosales-Gradilla ME, et al. Safety and efficacy of topical interferon alpha 2B and mitomycin C for localized conjunctival intraepithelial neoplasia: long-term report of their pharmacological safety and efficacy. BMC Ophthalmol. 2023;23:335.', '10.1186/s12886-023-03092-z');
-export const CIONE = r('Cione F, De Bernardo M, Graziano M, Cornetta P, Centola R, Caputo A, et al. New Paradigm in Ocular Surface Squamous Neoplasia: Insights from a Case Report on the Use of Interferon in Treatment. Oncol Res. 2026;34(7):31.', '10.32604/or.2026.073113');
-export const DEC2330 = { cita: 'Colombia. Presidencia de la República. Decreto 2330 de 2006, por el cual se modifica el Decreto 2200 de 2005 y se dictan otras disposiciones. Artículo 1.', url: 'https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=20830' };
+export const LEE = r('Lee JH, Kang MJ, Sim HE, Hwang JH. Microbial contamination of preservative-free artificial tears based on instillation techniques. Pathogens. 2022;11(5):592.', '10.3390/pathogens11050592');

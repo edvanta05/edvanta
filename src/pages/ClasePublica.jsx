@@ -38,7 +38,7 @@ import { updatePageSeo } from '../utils/seo';
 import { faqDeExperiencia, textoDeExperiencia } from '../../api/lib/experiencia.js';
 import { REVISION_DE_CLASES, fechaLarga } from '../../api/lib/revision-de-clases.js';
 import { TITULOS_DE_LECTURAS } from '../../api/lib/enlaces-de-salud.js';
-import { PRECIO_CURSO_TEXTO, medirCta, rutaPrimeraUnidad } from '../components/curso/BotonesDeCompra';
+import { medirCta, rutaPrimeraUnidad, textoDePrecioCurso } from '../components/curso/BotonesDeCompra';
 
 const SITIO = 'https://edvanta.co';
 const Flecha = () => <i aria-hidden="true"><ArrowRight className="i" /></i>;
@@ -477,7 +477,7 @@ function Clase({ d, ruta }) {
                   </>
                 ) : <Link to={`/${curso.slug}`} className="bt p">Inscribirme al curso<Flecha /></Link>}
               </div>
-              {conCertificado && <p className="pr">{PRECIO_CURSO_TEXTO}</p>}
+              {conCertificado && <p className="pr">{textoDePrecioCurso(curso.precioCertificado, curso.listaCertificado)}</p>}
             </section>
           </div>
         </div>

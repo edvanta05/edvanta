@@ -52,7 +52,7 @@ La guía **ICH Q8** propone empezar por el **perfil objetivo de calidad del prod
 
 ## Cursos de formulación farmacéutica
 
-En Edvanta, estos cursos gratuitos cubren piezas clave de la formulación, con la primera unidad gratis y certificado en el curso completo (COP 60.000 en los primeros 7 días (lista: COP 199.000)):
+En Edvanta, estos cursos gratuitos cubren piezas clave de la formulación, con la primera unidad gratis y certificado en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)):
 
 - [BPE y Preparaciones Magistrales](/curso-de-bpe-y-preparaciones-magistrales): formulación en el servicio farmacéutico.
 - [Estudios de Estabilidad de Medicamentos](/curso-de-estudios-de-estabilidad-de-medicamentos)

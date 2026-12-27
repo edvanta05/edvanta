@@ -3,6 +3,7 @@ import express from 'express';
 import { audit } from '../../lib/aula/audit.js';
 import { cerrarReportes, colaDeReportes, restaurar, retirar, tipoReportable } from '../../lib/aula/comunidad.js';
 import { id as idField, oneOf, route } from '../../lib/aula/http.js';
+import * as concurso from '../../lib/aula/concurso.js';
 import * as proyectos from '../../lib/aula/proyectos.js';
 import { metricasDeComunidad } from '../../lib/aula/red.js';
 import { actorOf } from './middleware.js';
@@ -38,6 +39,17 @@ export function adminComunidadRouter() {
     await proyectos.resolverInscripcion(db, num(req), num(req, 'iid'), now);
     return { inscripcion: num(req, 'iid') };
   }));
+
+  const concursoDe = async (req, res) => res.json(await concurso.concursoParaAdmin(req.aula.db, req.aula.now));
+  const enConcurso = (que, fn) => route(async (req, res) => {
+    await fn(req, req.aula);
+    await anotar(req, req.params.id ? num(req) : null, { que });
+    await concursoDe(req, res);
+  });
+  r.get('/comunidad/concurso', route(concursoDe));
+  r.post('/comunidad/concurso/abrir', enConcurso('abrir el concurso', (req, { db, now }) => concurso.abrirConcurso(db, req.body, now)));
+  r.put('/comunidad/concurso/:id/puntaje', enConcurso('calificar un artículo', (req, { db, now }) => concurso.calificar(db, num(req), req.body, now)));
+  r.post('/comunidad/concurso/:id/premiar', enConcurso('premiar un artículo', (req, { db, now }) => concurso.premiar(db, num(req), now)));
 
   r.get('/comunidad/metricas', route(async (req, res) => res.json(await metricasDeComunidad(req.aula.db, req.aula.now))));
   r.get('/comunidad/reportes', route(async (req, res) => res.json({ reportes: await colaDeReportes(req.aula.db) })));

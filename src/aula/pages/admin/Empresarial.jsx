@@ -13,65 +13,30 @@
  * ============================================================
  */
 import { useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { useLocation, useParams } from 'react-router-dom';
 import {
-  Building2, Check, Download, FolderOpen, Inbox, Pencil, Plus, Printer, Send, Smartphone, Trash2, X,
+  Building2, Download, FolderOpen, Inbox, Pencil, Plus, Trash2,
 } from 'lucide-react';
 import { del, downloadFrom, get, patch, post } from '../../api';
 import { useAsync } from '../../hooks';
-import { fmtDate, fmtPct, plural } from '../../labels';
+import {
+  AbrirMaterial, Canales, CANALES, ESTADOS_PEDIDO, FORMATOS_PEDIDO, PUBLICOS_MATERIAL, ResponderPedido, TIPOS_MATERIAL,
+} from '../../empresas-piezas';
+import { fmtDate, plural } from '../../labels';
 import { Badge } from '../../ui/Badge';
 import { Button } from '../../ui/Button';
 import { ConfirmDialog, Modal } from '../../ui/Dialog';
 import {
   checkForm, errorsFrom, isBlank, Select, TextArea, TextInput, Toggle,
 } from '../../ui/Form';
+import { FileUploader } from '../../ui/FileUploader';
 import { Card, PageHeader, ProgressBar, StatCard } from '../../ui/Page';
 import { EmptyState, ErrorState, LoadingBlock } from '../../ui/States';
 import { DataTable, SearchInput } from '../../ui/Table';
 import { Segmented } from '../../ui/Tabs';
 import { useToast } from '../../ui/Toast';
 
-const TIPOS = [
-  { value: 'lamina', label: 'Lámina' }, { value: 'ficha', label: 'Ficha' },
-  { value: 'triptico', label: 'Tríptico' }, { value: 'guia', label: 'Guía' },
-  { value: 'video', label: 'Video' }, { value: 'formato', label: 'Formato' },
-  { value: 'otro', label: 'Otro' },
-];
-const PUBLICOS = [
-  { value: 'medico', label: 'Médico' }, { value: 'farmaceutico', label: 'Químico farmacéutico' },
-  { value: 'paciente', label: 'Paciente' }, { value: 'interno', label: 'Equipo interno' },
-];
-const CANALES = [
-  { clave: 'mostrar', label: 'Mostrar en consulta', icon: Smartphone },
-  { clave: 'imprimir', label: 'Imprimir y dejar', icon: Printer },
-  { clave: 'correo', label: 'Enviar por correo', icon: Send },
-  { clave: 'mensajeria', label: 'WhatsApp', icon: Smartphone },
-  { clave: 'redes', label: 'Redes', icon: Send },
-];
-const ESTADOS_SOLICITUD = [
-  { value: 'nueva', label: 'Nueva' }, { value: 'en_proceso', label: 'En proceso' },
-  { value: 'entregada', label: 'Entregada' }, { value: 'rechazada', label: 'Rechazada' },
-];
-
-/** Sellos de canal: verde lo permitido, gris lo que no. */
-export function Canales({ canales }) {
-  return (
-    <ul className="flex flex-wrap gap-1.5">
-      {CANALES.map((c) => (
-        <li key={c.clave}>
-          <span className={`inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-semibold ${
-            canales?.[c.clave] ? 'bg-[#ECFDF3] text-[#067647]' : 'bg-[var(--aula-neutral-soft)] text-[var(--aula-muted)] line-through'
-          }`}
-          >
-            {canales?.[c.clave] ? <Check className="h-3 w-3" aria-hidden="true" /> : <X className="h-3 w-3" aria-hidden="true" />}
-            {c.label}
-          </span>
-        </li>
-      ))}
-    </ul>
-  );
-}
+const opciones = (o) => Object.entries(o).map(([value, label]) => ({ value, label }));
 
 export default function Empresarial() {
   const [q, setQ] = useState('');
@@ -140,7 +105,7 @@ export default function Empresarial() {
           error={list.error}
           onRetry={list.reload}
           rowHref={(c) => `/aula/admin/empresarial/${c.id}`}
-          empty={<EmptyState icon={Building2} title="Aún no hay empresas" description="Crea la empresa en Formación › Empresas y vuelve aquí." />}
+          empty={<EmptyState icon={Building2} title="Aún no hay empresas" description="Crea la primera en Empresas." />}
         />
       </Card>
     </div>
@@ -150,24 +115,32 @@ export default function Empresarial() {
 function MaterialModal({ open, onClose, empresaId, material, onSaved }) {
   const vacio = {
     title: '', summary: '', product: '', kind: 'lamina', audience: 'medico', externalUrl: '',
-    code: '', version: '', channelNote: '', status: 'borrador',
+    code: '', version: '', validUntil: '', sanitaryRecord: '', channelNote: '', status: 'borrador',
     canales: { mostrar: true, imprimir: false, correo: false, mensajeria: false, redes: false },
   };
-  const [form, setForm] = useState(material ? { ...vacio, ...material, externalUrl: material.externalUrl || '' } : vacio);
+  const [form, setForm] = useState(material
+    ? { ...vacio, ...Object.fromEntries(Object.entries(material).filter(([, v]) => v !== null)), validUntil: material.validUntil?.slice(0, 10) || '' }
+    : vacio);
+  const [archivo, setArchivo] = useState(material?.fileId ? { id: material.fileId, name: material.fileName, size: Number(material.fileSize) } : null);
   const [error, setError] = useState(null);
   const [busy, setBusy] = useState(false);
-  const fields = errorsFrom(error);
+  const { fields, general } = errorsFrom(error, ['title', 'externalUrl', 'code', 'version', 'validUntil', 'sanitaryRecord', 'channelNote']);
 
   const submit = async (e) => {
     e.preventDefault();
     const problems = checkForm([
       ['title', isBlank(form.title), 'Escribe el título del material.'],
-      ['externalUrl', isBlank(form.externalUrl), 'Escribe el enlace del archivo en el almacenamiento del titular.'],
+      ['externalUrl', !archivo && isBlank(form.externalUrl), 'Sube el archivo o escribe su enlace.'],
     ]);
     if (problems) { setError(problems); return; }
     setBusy(true);
     try {
-      const body = { ...form, canales: form.canales };
+      const body = {
+        ...form,
+        fileId: archivo?.id ?? null,
+        externalUrl: archivo ? null : form.externalUrl,
+        validUntil: form.validUntil || null,
+      };
       if (material) await patch(`/admin/empresarial/materiales/${material.id}`, body);
       else await post(`/admin/empresarial/${empresaId}/materiales`, body);
       onSaved();
@@ -186,26 +159,29 @@ function MaterialModal({ open, onClose, empresaId, material, onSaved }) {
         <TextArea label="Para qué sirve" rows={2} value={form.summary} onChange={(e) => setForm({ ...form, summary: e.target.value })} />
         <div className="grid gap-4 sm:grid-cols-3">
           <TextInput label="Producto" value={form.product} onChange={(e) => setForm({ ...form, product: e.target.value })} />
-          <Select label="Tipo" options={TIPOS} value={form.kind} onChange={(e) => setForm({ ...form, kind: e.target.value })} />
-          <Select label="Público" options={PUBLICOS} value={form.audience} onChange={(e) => setForm({ ...form, audience: e.target.value })} />
+          <Select label="Tipo" options={opciones(TIPOS_MATERIAL)} value={form.kind} onChange={(e) => setForm({ ...form, kind: e.target.value })} />
+          <Select label="Público" options={opciones(PUBLICOS_MATERIAL)} value={form.audience} onChange={(e) => setForm({ ...form, audience: e.target.value })} />
         </div>
-        <TextInput
-          label="Enlace del archivo"
-          required
-          hint="El material del titular no se guarda en el repositorio: enlaza su almacenamiento."
-          value={form.externalUrl}
-          error={fields.externalUrl}
-          onChange={(e) => setForm({ ...form, externalUrl: e.target.value })}
-        />
+        <FileUploader label="Archivo" purpose="material" value={archivo} onChange={setArchivo} hint="Queda en el almacenamiento privado: solo lo abre el equipo de esta empresa." />
+        {!archivo && (
+          <TextInput label="O un enlace" value={form.externalUrl} error={fields.externalUrl} placeholder="https://"
+            onChange={(e) => setForm({ ...form, externalUrl: e.target.value })} />
+        )}
         <div className="grid gap-4 sm:grid-cols-3">
           <TextInput label="Código de la pieza" value={form.code} onChange={(e) => setForm({ ...form, code: e.target.value })} />
           <TextInput label="Versión" value={form.version} onChange={(e) => setForm({ ...form, version: e.target.value })} />
+          <TextInput label="Vigente hasta" type="date" value={form.validUntil} onChange={(e) => setForm({ ...form, validUntil: e.target.value })} />
+        </div>
+        <div className="grid gap-4 sm:grid-cols-3">
+          <TextInput label="Registro sanitario INVIMA" className="sm:col-span-2" value={form.sanitaryRecord}
+            hint="Necesario para publicar lo que sale del equipo. Si no aplica, escribe por qué."
+            onChange={(e) => setForm({ ...form, sanitaryRecord: e.target.value })} />
           <Select label="Estado" options={[{ value: 'borrador', label: 'Borrador' }, { value: 'publicado', label: 'Publicado' }, { value: 'retirado', label: 'Retirado' }]}
             value={form.status} onChange={(e) => setForm({ ...form, status: e.target.value })} />
         </div>
         <fieldset className="rounded-[var(--aula-radius)] border border-[var(--aula-border)] p-4">
           <legend className="px-1 text-sm font-bold">Qué puede hacer el visitador con la pieza</legend>
-          <div className="grid gap-2 sm:grid-cols-2">
+          <div className="grid gap-x-10 gap-y-2 sm:grid-cols-2">
             {CANALES.map((c) => (
               <Toggle
                 key={c.clave}
@@ -224,7 +200,7 @@ function MaterialModal({ open, onClose, empresaId, material, onSaved }) {
             onChange={(e) => setForm({ ...form, channelNote: e.target.value })}
           />
         </fieldset>
-        {error && !Object.keys(fields).length && <p role="alert" className="text-sm font-medium text-[var(--aula-danger)]">{error.message}</p>}
+        {general && <p role="alert" className="text-sm font-medium text-[var(--aula-danger)]">{general}</p>}
         <div className="flex justify-end gap-2">
           <Button variant="secondary" type="button" onClick={onClose}>Cancelar</Button>
           <Button type="submit" loading={busy}>{material ? 'Guardar' : 'Crear material'}</Button>
@@ -236,9 +212,8 @@ function MaterialModal({ open, onClose, empresaId, material, onSaved }) {
 
 export function EmpresaCapacitacion() {
   const { id } = useParams();
-  const navigate = useNavigate();
   const toast = useToast();
-  const [tab, setTab] = useState('equipo');
+  const [tab, setTab] = useState(useLocation().hash === '#solicitudes' ? 'solicitudes' : 'equipo');
   const [nuevo, setNuevo] = useState(false);
   const [editando, setEditando] = useState(null);
   const [borrando, setBorrando] = useState(null);
@@ -251,8 +226,8 @@ export function EmpresaCapacitacion() {
   if (detalle.error) return <ErrorState error={detalle.error} onRetry={detalle.reload} />;
   const { empresa, cursos, personas } = detalle.data;
 
-  const responder = async (solicitud, status) => {
-    await patch(`/admin/empresarial/solicitudes-material/${solicitud.id}`, { status });
+  const responder = async (solicitud, cuerpo) => {
+    await patch(`/admin/empresarial/solicitudes-material/${solicitud.id}`, cuerpo);
     toast.success('Solicitud actualizada.');
     solicitudes.reload();
   };
@@ -260,7 +235,6 @@ export function EmpresaCapacitacion() {
   return (
     <div>
       <PageHeader
-        eyebrow="Capacitación empresarial"
         title={empresa.name}
         description={empresa.contact_email ? `Contacto: ${empresa.contact_email}` : 'Sin contacto registrado'}
         back={{ to: '/aula/admin/empresarial', label: 'Empresas' }}
@@ -313,7 +287,7 @@ export function EmpresaCapacitacion() {
             ]}
             rows={personas}
             rowHref={(p) => `/aula/admin/participantes/${p.id}`}
-            empty={<EmptyState title="Esta empresa aún no tiene personas" description="Agrégalas desde Formación › Participantes." />}
+            empty={<EmptyState title="Esta empresa aún no tiene personas" description="Agrégalas en Participantes y elige esta empresa." />}
           />
         </Card>
       )}
@@ -340,7 +314,7 @@ export function EmpresaCapacitacion() {
             ]}
             rows={cursos}
             rowHref={(c) => `/aula/admin/cursos/${c.id}`}
-            empty={<EmptyState title="Sin cursos todavía" description="Crea un curso privado en Formación › Cursos y asígnalo a la empresa." />}
+            empty={<EmptyState title="Sin cursos todavía" description="Asigna un curso a la empresa o a uno de sus grupos." />}
           />
         </Card>
       )}
@@ -361,7 +335,7 @@ export function EmpresaCapacitacion() {
                     <div className="min-w-0">
                       <p className="font-semibold">{m.title}</p>
                       <p className="text-xs text-[var(--aula-muted)]">
-                        {[m.product, TIPOS.find((t) => t.value === m.kind)?.label, m.code, m.version].filter(Boolean).join(' · ')}
+                        {[m.product, TIPOS_MATERIAL[m.kind], PUBLICOS_MATERIAL[m.audience], m.code, m.version, m.validUntil && `vigente hasta el ${fmtDate(m.validUntil)}`].filter(Boolean).join(' · ')}
                       </p>
                       {m.summary && <p className="mt-1 text-sm">{m.summary}</p>}
                     </div>
@@ -371,7 +345,8 @@ export function EmpresaCapacitacion() {
                       <Button size="sm" variant="danger-soft" icon={Trash2} onClick={() => setBorrando(m)}>Retirar</Button>
                     </div>
                   </div>
-                  <div className="mt-3"><Canales canales={m.canales} /></div>
+                  <div className="my-3"><Canales canales={m.canales} /></div>
+                  <AbrirMaterial material={m} />
                   {m.channelNote && <p className="mt-2 text-xs text-[var(--aula-muted)]">{m.channelNote}</p>}
                 </li>
               ))}
@@ -397,21 +372,16 @@ export function EmpresaCapacitacion() {
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <p className="font-semibold">{s.userName || 'Sin nombre'} <span className="font-normal text-[var(--aula-muted)]">· {fmtDate(s.createdAt)}</span></p>
                     <Badge tone={s.status === 'nueva' ? 'warning' : s.status === 'entregada' ? 'success' : 'neutral'}>
-                      {ESTADOS_SOLICITUD.find((e) => e.value === s.status)?.label}
+                      {ESTADOS_PEDIDO[s.status]}
                     </Badge>
                   </div>
                   <p className="mt-1 text-xs text-[var(--aula-muted)]">
-                    {[s.product, PUBLICOS.find((p) => p.value === s.audience)?.label, s.format, s.quantity ? plural(s.quantity, 'unidad', 'unidades') : null,
+                    {[s.product, PUBLICOS_MATERIAL[s.audience], FORMATOS_PEDIDO[s.format], s.quantity ? plural(s.quantity, 'unidad', 'unidades') : null,
                       s.neededBy ? `para el ${fmtDate(s.neededBy)}` : null].filter(Boolean).join(' · ')}
                   </p>
                   <p className="mt-2 text-sm">{s.details}</p>
-                  {s.response && <p className="mt-2 rounded-[var(--aula-radius-sm)] bg-[var(--aula-neutral-soft)] p-2 text-sm">{s.response}</p>}
-                  {s.status !== 'entregada' && (
-                    <div className="mt-3 flex gap-2">
-                      <Button size="sm" variant="secondary" onClick={() => responder(s, 'en_proceso')}>En proceso</Button>
-                      <Button size="sm" onClick={() => responder(s, 'entregada')}>Entregada</Button>
-                    </div>
-                  )}
+                  {s.response && ['entregada', 'rechazada'].includes(s.status) && <p className="mt-2 rounded-[var(--aula-radius-sm)] bg-[var(--aula-neutral-soft)] p-2 text-sm">{s.response}</p>}
+                  <ResponderPedido pedido={s} onResponder={responder} />
                 </li>
               ))}
             </ul>

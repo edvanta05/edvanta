@@ -49,7 +49,7 @@ La guía **ICH Q10** sobre el sistema de calidad farmacéutica describe el ciclo
 
 ## Cursos de transferencia de tecnología
 
-En Edvanta, estos cursos gratuitos cubren las piezas que más se usan en una transferencia, con la primera unidad gratis y certificado en el curso completo (COP 60.000 en los primeros 7 días (lista: COP 199.000)):
+En Edvanta, estos cursos gratuitos cubren las piezas que más se usan en una transferencia, con la primera unidad gratis y certificado en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)):
 
 - [Validaciones y Calificaciones](/curso-de-validaciones-y-calificaciones)
 - [Validación de Métodos Analíticos](/curso-de-validacion-de-metodos-analiticos)

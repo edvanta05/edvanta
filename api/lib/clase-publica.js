@@ -32,6 +32,7 @@ import { REVISION_DE_CLASES, fechaDelTexto, fechaLarga, personaRevisora, revisio
 import { htmlDeLecturasDeClase, lecturasDeClase, urlsAbsolutas } from './enlaces-de-salud.js';
 import { busquedasDeClase } from './keywords-clases.js';
 import { sanitizeRichText } from './aula/richtext.js';
+import { listaDe } from './precio-certificado.js';
 
 const esc = (t) => String(t ?? '')
   .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -167,6 +168,8 @@ export async function clasePublica(db, slugCurso, slugClase) {
       clases: totalDelCurso || null,
       unidades: modulos.length || null,
       precioCertificado: curso.certificate_price == null ? null : Number(curso.certificate_price),
+      // Precio de lista del nivel del curso (lib/precio-certificado.js).
+      listaCertificado: listaDe(curso.certificate_price),
       minutos: Number(curso.duration_minutes) || null,
     },
     clase: clases[i],

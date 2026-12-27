@@ -44,6 +44,10 @@ revisar() {
         echo "no es un Webhook ID: tiene ${#v} caracteres (son unos 17, mayúsculas y números)." ;;
     PAYPAL_ENV)
       [[ $v == live || $v == sandbox ]] || echo "debe ser live o sandbox." ;;
+    PAYPAL_MERCHANT_ID)
+      # PayPal > Configuración de la cuenta > Información de la empresa (ID de cuenta de comercio).
+      [[ $v =~ ^[A-Z0-9]{10,20}$ ]] ||
+        echo "no es un Merchant ID de PayPal: tiene ${#v} caracteres (son 13, mayúsculas y números)." ;;
     MP_ACCESS_TOKEN)
       [[ $v == APP_USR-* ]] || echo "no es un Access Token de Mercado Pago (empieza con APP_USR-)." ;;
     BREVO_API_KEY)
@@ -108,6 +112,9 @@ if [ "$tocoPayPal" -eq 1 ]; then
         curl -s -K - "$pp_base/v1/notifications/webhooks/$pp_wh" | jq -r '.url // empty' 2>/dev/null || true)
       if [ -n "$pp_url" ]; then
         echo "✓ Webhook encontrado en esa app: $pp_url" >&2
+        # La API está en api.edvanta.co: edvanta.co/api/* es el sitio estático y responde 404.
+        [ "$pp_url" = "https://api.edvanta.co/api/paypal-webhook" ] ||
+          echo "⚠ La URL del webhook debería ser https://api.edvanta.co/api/paypal-webhook. Cámbiala en la app de PayPal." >&2
       else
         echo "⚠ PayPal no encuentra el Webhook ID en esa app. Se guarda igual; revisalo en Live Webhooks." >&2
       fi

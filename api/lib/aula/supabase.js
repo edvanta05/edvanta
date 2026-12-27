@@ -30,5 +30,6 @@ export async function usuarioDeSupabase(accessToken) {
     name: identidad.name,
     firstName: (primero || 'Estudiante').slice(0, 80),
     lastName: resto.join(' ').slice(0, 80) || null,
+    emailConfirmed: identidad.emailConfirmed === true,
   };
 }

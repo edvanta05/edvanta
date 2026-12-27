@@ -19,21 +19,24 @@ import { AyudaFlotante, mensajeDeAyuda } from '../components/AyudaWhatsApp';
 import { get, post } from '../api';
 import { Avatar, Carga, cx, haceCuanto, inicialesDe } from '../comunidad/piezas';
 import { homeFor, useAulaSession } from '../session';
+import { esDeInstitucion } from '../institucion';
 import '../aula-nueva.css';
 import '../aula-red.css';
 import '../aula-extras.css';
+import '../aula-cuarto.css';
 
 const MENU = [
+  { to: '/aula/empresa', texto: 'Mi equipo', Icono: Building2, soloRol: 'empresa' },
   { to: '/aula', texto: 'Mi aula', Icono: LayoutDashboard, exacto: true },
   { to: '/aula/muro', texto: 'Muro', Icono: MessageCircle, salvo: '/aula/muro/estadisticas' },
-  { to: '/aula/salas', texto: 'Salas', Icono: MessagesSquare, tambien: '/aula/proyectos' },
-  { to: '/aula/empresa', texto: 'Mi equipo', Icono: Building2, soloRol: 'empresa' },
+  { to: '/aula/salas', texto: 'Salas', Icono: MessagesSquare, tambien: ['/aula/proyectos', '/aula/concurso'] },
   { to: '/aula/materiales', texto: 'Materiales', Icono: FolderOpen, soloEmpresa: true },
   { to: '/aula/perfil', texto: 'Mi perfil', Icono: UserRound },
   // En el celular la barra de abajo tiene cuatro lugares: se llega desde el perfil, el muro y cada publicación.
   { to: '/aula/muro/estadisticas', texto: 'Estadísticas', Icono: BarChart3, soloLateral: true },
   // En el celular se llega desde el menú de la persona.
-  { to: '/aula/afiliados', texto: 'Afiliados', Icono: BadgePercent, soloLateral: true },
+  // Del profesional por su cuenta: las instituciones no tienen afiliados.
+  { to: '/aula/afiliados', texto: 'Afiliados', Icono: BadgePercent, soloLateral: true, soloProfesional: true },
 ];
 const APRENDER = [
   { to: '/cursos', texto: 'Cursos', Icono: GraduationCap },
@@ -139,7 +142,7 @@ function MenuDePersona() {
         <div className="sug np menu-per">
           <b>{user.fullName}</b>
           <Link to="/aula/perfil" onClick={cerrar}><UserRound className="i" aria-hidden="true" />Mi perfil</Link>
-          <Link to="/aula/afiliados" onClick={cerrar}><BadgePercent className="i" aria-hidden="true" />Programa de afiliados</Link>
+          {!esDeInstitucion(user) && <Link to="/aula/afiliados" onClick={cerrar}><BadgePercent className="i" aria-hidden="true" />Programa de afiliados</Link>}
           <Link to="/aula/cuenta" onClick={cerrar}><KeyRound className="i" aria-hidden="true" />Mi cuenta y contraseña</Link>
           {user.role !== 'participant' && (
             <Link to={homeFor(user)} onClick={cerrar}><LayoutDashboard className="i" aria-hidden="true" />{user.role === 'admin' ? 'Administración' : 'Mis cursos como docente'}</Link>
@@ -180,9 +183,12 @@ export default function MarcoAula({ children }) {
 
   const inicio = homeFor(user);
   // «Materiales» es de las empresas: quien no pertenece a una no lo ve.
-  const visibles = MENU.filter((m) => (!m.soloEmpresa || user.companyId) && (!m.soloRol || m.soloRol === user.role));
+  const visibles = MENU.filter((m) => !(m.exacto && user.role === 'empresa') && (!m.soloEmpresa || user.companyId) && (!m.soloRol || m.soloRol === user.role)
+    && !(m.soloProfesional && esDeInstitucion(user)));
+  // Cuatro lugares: al equipo de una empresa el perfil le queda arriba, en su foto.
+  const delCelular = visibles.filter((m) => !m.soloLateral && !(user.companyId && m.to === '/aula/perfil'));
   const dentro = (r) => r && (pathname === r || pathname.startsWith(`${r}/`));
-  const activo = (m) => (m.exacto ? pathname === m.to : [m.to, m.tambien].some(dentro) && !dentro(m.salvo));
+  const activo = (m) => (m.exacto ? pathname === m.to : [m.to, ...(m.tambien || [])].some(dentro) && !dentro(m.salvo));
   const enlaces = (lista) => lista.map((m) => (
     <Link key={m.to} to={m.exacto ? inicio : m.to} className={activo(m) ? 'on' : undefined} aria-current={activo(m) ? 'page' : undefined}>
       <m.Icono className="i" aria-hidden="true" /><span>{m.texto}</span>
@@ -231,7 +237,7 @@ export default function MarcoAula({ children }) {
           </div>
         </div>
       </div>
-      <nav className="bt" aria-label="Aula, móvil">{enlaces(visibles.filter((m) => !m.soloLateral))}</nav>
+      <nav className="bt" aria-label="Aula, móvil">{enlaces(delCelular)}</nav>
       <AyudaFlotante />
     </div>
   );

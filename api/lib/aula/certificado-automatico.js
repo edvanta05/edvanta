@@ -61,15 +61,25 @@ export async function emitirYAvisar(db, userId, courseId, { mailer = null, siteU
   const curso = await one(
     db,
     `SELECT c.id, c.title,
-            (SELECT ps.slug FROM public_slugs ps WHERE ps.entity = 'aula' AND ps.entity_id = c.id AND ps.is_current LIMIT 1) AS slug
+            (SELECT ps.slug FROM public_slugs ps WHERE ps.entity = 'aula' AND ps.entity_id = c.id AND ps.is_current LIMIT 1) AS slug,
+            (SELECT co.name FROM aula_enrollments e
+               JOIN aula_users u ON u.id = e.user_id
+               JOIN aula_companies co ON co.id = u.company_id
+              WHERE e.user_id = $2 AND e.course_id = c.id AND e.withdrawn_at IS NULL AND e.assignment_id IS NOT NULL
+              LIMIT 1) AS empresa,
+            EXISTS (SELECT 1 FROM aula_enrollments e
+                     WHERE e.user_id = $2 AND e.course_id = c.id AND e.withdrawn_at IS NULL AND e.assignment_id IS NOT NULL) AS institucional
        FROM aula_courses c WHERE c.id = $1`,
-    [courseId],
+    [courseId, userId],
   );
+  // A quien estudió por su institución no se le invita a comprar otro curso:
+  // su correo dice que el certificado va incluido (plantillas-equipo.js).
   await enviarCorreoEmbudo(db, mailer || mailerPorDefecto(), {
     correo: r.user.email,
-    plantilla: 'certificado-emitido',
+    plantilla: curso?.institucional ? 'equipo-certificado' : 'certificado-emitido',
     clave: String(courseId),
     datos: {
+      empresa: curso?.empresa || null,
       nombre: r.user.first_name,
       curso: curso?.title || r.certificado.curso,
       codigo: r.certificado.codigo,

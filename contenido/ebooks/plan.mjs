@@ -139,9 +139,13 @@ export const COLECCIONES_DE_PACIENTES = {
  * 26-dic-2026 (PRECIO_EBOOK). Un precio distinto para un ebook va en
  * PRECIOS (slug → COP). El servidor cobra lo que sale de aquí: la fábrica
  * escribe api/lib/ebooks-a-la-venta.js.
+ *
+ * Flashcards de farmacología: 50.000 COP, fijado por Karla el 27-dic-2026.
  */
 export const PRECIO_EBOOK = 100000;
-export const PRECIOS = {};
+export const PRECIOS = {
+  'flashcards-de-farmacologia-para-profesionales': 50000,
+};
 
 /**
  * Aprobación editorial de Karla para publicar y vender los ebooks. El

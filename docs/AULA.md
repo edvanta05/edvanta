@@ -56,7 +56,7 @@ Secciones de administración: `/aula/admin/empresas`, `/aula/admin/grupos`,
 - **Roles**: `participant` (estudia), `docente` (enseña en los cursos que
   se le asignan), `admin` (Edvanta, ve todo) y `empresa` (administra la
   capacitación de **una** empresa cliente). Una cuenta `empresa` exige
-  `company_id`: la base lo impide si falta (migración 295).
+  `company_id`: la base lo impide si falta (migración 303).
 - **Personas**: correo único. Un administrador no pertenece a empresas ni a
   grupos. Siempre queda al menos un administrador activo, y nadie puede
   suspenderse ni eliminarse a sí mismo. Suspender cierra sus sesiones.
@@ -117,8 +117,21 @@ Información, Reglas y fechas, Recursos, Participantes y Versiones.
 - **Duplicar**: copia estructura, bloques y recursos a un borrador nuevo,
   también para otra empresa. Un curso publicado o asignado no se elimina:
   se archiva (y se puede restaurar).
+- **Importar paquete**: crea un curso en borrador desde un JSON con sus
+  unidades, clases, bloques y recursos, más los archivos que nombra, que se
+  suben desde el computador de quien importa. Es la vía para cursos privados
+  de empresa cuyo material no debe pasar por el repositorio. Formato y
+  reglas: `docs/aula/IMPORTAR-PAQUETE.md`.
+- **Cursos de empresa sembrados y dominios de correo**: `api/data/cursos-empresa/*.json` se crea,
+  publica y asigna a su empresa una vez al arrancar; quien entra con un correo confirmado
+  del dominio de la empresa recibe sus cursos, y los demás ven el aviso de uso institucional.
+  Ver `docs/aula/IMPORTAR-PAQUETE.md`.
 
 ### Capacitación empresarial
+
+Qué ve y qué se le vende a cada quien (el profesional que paga su curso, el
+equipo de una institución, quien la administra y quien llega de afuera) está
+en [docs/aula/PROFESIONALES-E-INSTITUCIONES.md](aula/PROFESIONALES-E-INSTITUCIONES.md).
 
 Dos paneles sobre los mismos datos, con las consultas en
 `api/lib/aula/empresarial.js` para que «avance» y «atrasado» signifiquen lo
@@ -131,7 +144,7 @@ mismo en los dos:
   mirar otra empresa cambiando un número. Ve y responde; crear cursos,
   inscribir gente y publicar material sigue siendo de Edvanta.
 
-**Materiales de campo** (`aula_field_materials`, migración 294): lo que el
+**Materiales de campo** (`aula_field_materials`, migración 302): lo que el
 visitador se lleva a la calle, con la clasificación de canal que dice si la
 pieza se puede mostrar, imprimir, enviar por correo, por mensajería o
 publicar en redes. Mensajería y redes nacen apagadas y el servidor no las
@@ -139,6 +152,12 @@ enciende sin una nota que diga quién lo autorizó: la publicidad de un
 medicamento de venta con fórmula está prohibida en esos canales (Decreto 334
 de 2022, art. 11). El equipo las ve en `/aula/materiales` y desde ahí pide
 piezas nuevas (`aula_material_requests`).
+
+**Privacidad del equipo.** Los dos paneles solo cuentan los cursos privados de
+la empresa y los que se asignaron a la empresa o a uno de sus grupos. Lo que
+alguien estudia por su cuenta no aparece (`DE_LA_EMPRESA` en
+`empresarial.js`). Para que un curso salga en el panel, asígnalo a la empresa o
+al grupo, no a la persona.
 
 Los archivos de marca viven en el almacenamiento del aula con el propósito
 `material`, no en el repositorio, y solo los abre quien pertenece a esa

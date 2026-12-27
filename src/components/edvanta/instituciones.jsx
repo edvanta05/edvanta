@@ -215,7 +215,7 @@ export function Tarjetas({ items }) {
   return (
     <ul className={`in-tar${items.length === 5 ? ' in-tar--cinco' : ''}`}>
       {items.map(({ to, titulo, desc, icono: Icono, cta }) => (
-        <li key={to}>
+        <li key={`${to}-${titulo}`}>
           <Link to={to}>
             {Icono && <Icono className="in-ic" strokeWidth={1.65} aria-hidden="true" />}
             <h3>{titulo}</h3>

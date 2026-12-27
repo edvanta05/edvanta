@@ -55,7 +55,7 @@ Cuando un informe se usa para decisiones de calidad en un entorno regulado, pued
 
 > **Contenido editorial:** algunos enlaces son de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
 
-Para entender lo que vas a medir, los cursos de Edvanta (primera unidad gratis) de [Gestión de Desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa), [Gestión de Calidad Farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) y [Auditoría de Calidad Farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) explican los procesos detrás de cada indicador: la primera unidad es gratis y el curso completo con certificado cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000). Y si todavía trabajas con hojas de cálculo, empieza por la guía de [cursos de Excel para profesionales de la salud](/articulos/cursos-de-excel-para-profesionales-de-la-salud).
+Para entender lo que vas a medir, los cursos de Edvanta (primera unidad gratis) de [Gestión de Desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa), [Gestión de Calidad Farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) y [Auditoría de Calidad Farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) explican los procesos detrás de cada indicador: la primera unidad es gratis y el curso completo con certificado cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Y si todavía trabajas con hojas de cálculo, empieza por la guía de [cursos de Excel para profesionales de la salud](/articulos/cursos-de-excel-para-profesionales-de-la-salud).
 
 ## Un ejemplo: tablero de desviaciones
 

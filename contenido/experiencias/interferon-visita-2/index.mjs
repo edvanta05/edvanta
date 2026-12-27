@@ -1,8 +1,7 @@
-/** Unidad 2 del Curso de interferón alfa-2b en colirio para visitadores médicos. */
 import farmacologia from './farmacologia.mjs';
-import preparacion from './preparacion-magistral.mjs';
-import esquemas from './esquemas.mjs';
+import preparacionMagistral from './preparacion-magistral.mjs';
+import esquemasDeUso from './esquemas-de-uso.mjs';
 
 export const CURSO = 'Curso de interferón alfa-2b en colirio para visitadores médicos';
-export const MIGRACION = '293_clases_texto_interferon_visita_2.sql';
-export const CLASES = [farmacologia, preparacion, esquemas];
+export const MIGRACION = '291_clases_texto_interferon_visita_2.sql';
+export const CLASES = [farmacologia, preparacionMagistral, esquemasDeUso];

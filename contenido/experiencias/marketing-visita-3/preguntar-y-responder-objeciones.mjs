@@ -29,7 +29,7 @@ export default {
   ilustraciones: [
     {
       tipo: 'revista', despuesDe: 0, src: '/img/clases/preguntas-de-los-profesionales-sobre-medicamentos.webp', ancho: 678, alto: 332,
-      credito: { fuente: 'Hermes-DeSantis ER, Hunter RT, Welch J, et al. J Med Internet Res. 2021;23(6):e25868, figura 2', url: 'https://doi.org/10.2196/25868', licencia: 'CC BY 4.0' },
+      credito: { fuente: 'Hermes-DeSantis ER, Hunter RT, Welch J, et al. J Med Internet Res. 2021;23(6):e25868, figura 2', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8386376/', licencia: 'CC BY 4.0' },
       alt: 'Barras agrupadas en inglés con el porcentaje de profesionales de salud de Estados Unidos que suele buscar cada tipo de información sobre medicamentos, por profesión.',
       pie: 'Cada grupo de barras es un tipo de pregunta: dosis y administración, dosing; interacciones, drug-drug interactions; eventos adversos, adverse events; guías clínicas, guidelines; la enfermedad y la clase de medicamento. Cada color es una profesión; la primera barra, médicos, MD/DO [1].',
     },

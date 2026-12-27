@@ -7,6 +7,7 @@ import express from 'express';
 import { reportar, retirar } from '../../lib/aula/comunidad.js';
 import { one } from '../../lib/aula/db.js';
 import { bool, id as idField, notFound, route, str } from '../../lib/aula/http.js';
+import * as concurso from '../../lib/aula/concurso.js';
 import * as muro from '../../lib/aula/muro.js';
 import { listNotifications } from '../../lib/aula/notify.js';
 import * as perfil from '../../lib/aula/perfil.js';
@@ -194,6 +195,16 @@ export function salasRouter() {
   r.post('/:id/unirme', cambia((req, { db, user, now }) => salas.unirse(db, user, num(req), now)));
   r.post('/:id/salir', route(async (req, res) => { await salas.salir(req.aula.db, req.aula.user, num(req)); res.json(ok); }));
 
+  // El cuarto de estudio: temas vistos, artículos leídos y minutos.
+  const alEstudio = (fn) => route(async (req, res) => {
+    const { db, user, now } = req.aula;
+    if (fn) await fn(req, req.aula);
+    res.json(await salas.estudio(db, user, num(req), now));
+  });
+  r.get('/:id/estudio', alEstudio());
+  r.put('/:id/avance', alEstudio((req, { db, user, now }) => salas.marcarAvance(db, user, num(req), req.body, now)));
+  r.post('/:id/foco', alEstudio((req, { db, user, now }) => salas.sumarFoco(db, user, num(req), req.body?.minutos, now)));
+
   r.get('/:id/mensajes', route(async (req, res) => res.json(await salas.mensajes(req.aula.db, req.aula.user, num(req), req.query))));
   r.post('/:id/mensajes', route(async (req, res) => res.status(201).json(await salas.escribir(req.aula.db, req.aula.user, num(req), req.body, req.aula.now))));
   r.post('/:id/mensajes/:mid/respuesta', route(async (req, res) => {
@@ -254,6 +265,21 @@ export function proyectosRouter() {
   r.put('/:id/mi-aporte', cambia((req, { db, user, now }) => p.miAporte(db, user, num(req), req.body, now)));
   r.post('/:id/enviar', cambia((req, { db, user, now }) => p.enviarARevision(db, user, num(req), now)));
   r.post('/:id/revisiones', cambia((req, { db, user, now }) => p.revisar(db, user, num(req), req.body, now), 201));
+  return r;
+}
+
+export function concursoRouter() {
+  const r = express.Router();
+  r.use(actividad);
+  const ver = (fn, estado = 200) => route(async (req, res) => {
+    const { db, user, now } = req.aula;
+    if (fn) await fn(req, req.aula);
+    res.status(estado).json(await concurso.verConcurso(db, user, now));
+  });
+  r.get('/', ver());
+  r.post('/', ver((req, { db, user, now }) => concurso.participar(db, user, req.body, now), 201));
+  r.post('/equipo', ver((req, { db, user, now }) => concurso.unirseAlEquipo(db, user, req.body, now), 201));
+  r.post('/entrega', ver((req, { db, user, now }) => concurso.entregar(db, user, now)));
   return r;
 }
 

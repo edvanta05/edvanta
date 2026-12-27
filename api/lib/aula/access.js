@@ -178,14 +178,15 @@ export async function fileAccess(db, user, fileId) {
 
     case 'material':
       // Material de campo: solo lo ve el equipo de la empresa dueña, y solo
-      // si está publicado. Descargar exige que la pieza se pueda imprimir o
-      // mostrar; la clasificación de canal la fija Edvanta en el panel.
+      // si está publicado y vigente. Descargar exige que la pieza se pueda
+      // imprimir o enviar: lo que solo se muestra se abre en el aula.
       row = await one(
         db,
-        `SELECT bool_or(m.can_print OR m.can_show) AS downloadable
+        `SELECT bool_or(m.can_print OR m.can_email OR m.can_message OR m.can_social) AS downloadable
            FROM aula_field_materials m
            JOIN aula_users u ON u.company_id = m.company_id
           WHERE m.file_id = $1 AND m.status = 'publicado' AND m.deleted_at IS NULL
+            AND (m.valid_until IS NULL OR m.valid_until >= (now() AT TIME ZONE 'America/Bogota')::date)
             AND u.id = $2 AND u.deleted_at IS NULL
          HAVING count(*) > 0`,
         [fileId, user.id],

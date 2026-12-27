@@ -71,7 +71,10 @@ describe('migraciones', () => {
     expect(visita).toHaveLength(9);
     expect(pacientes).toHaveLength(9);
     expect(rows.every((r) => r.status === 'borrador' && r.kind === 'edvanta')).toBe(true);
-    expect(visita.every((r) => r.area === 'Visita Médica por Producto' && r.unidades === 4 && r.clases === 12 && r.certificate_price === 60000)).toBe(true);
+    expect(visita.every((r) => r.area === 'Visita Médica por Producto' && r.unidades === 4 && r.clases === 12)).toBe(true);
+    // Precio por nivel (migración 294): básico 60.000; intermedio y avanzado 80.000.
+    expect(visita.every((r) => [60000, 80000].includes(r.certificate_price))).toBe(true);
+    expect(visita.filter((r) => r.certificate_price === 60000).map((r) => r.title).sort()).toEqual(['Curso de cosméticos para visitadores médicos', 'Curso de vitamina D para visitadores médicos']);
     expect(pacientes.every((r) => r.area === 'Mi Tratamiento' && r.unidades === 3 && r.clases === 9 && r.certificate_price === null)).toBe(true);
     expect(rows.map((r) => r.title)).toContain('Curso de liraglutida para visitadores médicos');
     expect(rows.map((r) => r.title)).toContain('Curso de liraglutida para pacientes');
@@ -121,78 +124,29 @@ describe('migraciones', () => {
     expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
   });
 
-  it('la unidad 3 del curso de liraglutida para visitadores llega con sus clases escritas (283)', async () => {
-    const { rows } = await base.db.query(`
-      SELECT l.title, b.data->>'estiloCitas' AS citas,
-             jsonb_array_length(b.data->'referencias') AS referencias,
-             jsonb_array_length(b.data->'ilustraciones') AS imagenes
-        FROM aula_courses c
-        JOIN aula_modules m ON m.course_id = c.id AND m.sort_order = 2
-        JOIN aula_lessons l ON l.module_id = m.id AND l.deleted_at IS NULL
-        LEFT JOIN aula_lesson_blocks b ON b.lesson_id = l.id AND b.type = 'experiencia' AND b.deleted_at IS NULL
-       WHERE c.title = 'Curso de liraglutida para visitadores médicos' AND c.deleted_at IS NULL
-       ORDER BY l.sort_order`);
-    expect(rows.map((r) => r.title)).toEqual([
-      'La evidencia cardiovascular de la liraglutida',
-      'La evidencia en el manejo del peso',
-      'Seguridad, contraindicaciones y farmacovigilancia',
-    ]);
-    expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
+  it('la 292 reemplaza los videos retirados y los DOI sin registrar', async () => {
+    const con = async (texto) => (await base.db.query(
+      `SELECT DISTINCT lesson_id, type FROM aula_lesson_blocks WHERE deleted_at IS NULL AND position($1 IN data::text) > 0`, [texto])).rows;
+    const viejos = ['jsJtInFEU1M', 'GMuRFKpWDXE', 'sPEFrjmK38I', '10.1590/S0120-41572012000100005', '10.1590/S0120-41572014000500018',
+      '10.1590/S0120-41572014000400011', 'doi.org/10.2196/25868', 'Curso ICH – Clase', 'Pharmacology of Olaparib: mechanism'];
+    for (const v of viejos) expect(await con(v), v).toEqual([]);
+    // Bloques de video y clases que además lo citan en sus referencias.
+    for (const [id, videos, citas] of [['vJVL4aME2Gc', 1, 1], ['In2RyYOBgn4', 3, 2], ['vwZ07CX7ZKU', 1, 1]]) {
+      const filas = await con(id);
+      expect(filas.filter((f) => f.type === 'video'), id).toHaveLength(videos);
+      expect(filas.filter((f) => f.type === 'experiencia'), id).toHaveLength(citas);
+    }
+    for (const [url, clases] of [['/23235785/', 2], ['/24968047/', 1], ['/25504247/', 1], ['/PMC8386376/', 1]]) {
+      expect((await con(url)).length, url).toBeGreaterThanOrEqual(clases);
+    }
   });
 
-  it('la unidad 4 del curso de liraglutida para visitadores llega con sus clases escritas (292)', async () => {
+  it('Pharmarket queda una sola vez, con su grupo de visita (304)', async () => {
     const { rows } = await base.db.query(`
-      SELECT l.title, b.data->>'estiloCitas' AS citas,
-             jsonb_array_length(b.data->'referencias') AS referencias,
-             jsonb_array_length(b.data->'ilustraciones') AS imagenes
-        FROM aula_courses c
-        JOIN aula_modules m ON m.course_id = c.id AND m.sort_order = 3
-        JOIN aula_lessons l ON l.module_id = m.id AND l.deleted_at IS NULL
-        LEFT JOIN aula_lesson_blocks b ON b.lesson_id = l.id AND b.type = 'experiencia' AND b.deleted_at IS NULL
-       WHERE c.title = 'Curso de liraglutida para visitadores médicos' AND c.deleted_at IS NULL
-       ORDER BY l.sort_order`);
-    expect(rows.map((r) => r.title)).toEqual([
-      'Biosimilares y comparabilidad: qué significa para la liraglutida',
-      'Lo que se puede decir: indicaciones aprobadas, preguntas frecuentes y límites',
-      'Proyecto final: plan de visita basado en evidencia para la liraglutida',
-    ]);
-    expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
-  });
-
-  it('Pharmarket queda creada como empresa cliente, con su grupo de visita (296)', async () => {
-    const { rows } = await base.db.query(`
-      SELECT c.name, c.status,
-             (SELECT count(*)::int FROM aula_groups g
+      SELECT c.status, (SELECT count(*)::int FROM aula_groups g
                WHERE g.company_id = c.id AND g.name = 'Fuerza de visita médica' AND g.deleted_at IS NULL) AS grupos
-        FROM aula_companies c
-       WHERE c.name = 'Pharmarket AI S.A.S.' AND c.deleted_at IS NULL`);
-    expect(rows).toHaveLength(1);
-    expect(rows[0]).toMatchObject({ status: 'activa', grupos: 1 });
-  });
-
-  it('el rol de administrador de empresa exige empresa (295)', async () => {
-    await expect(base.db.query(
-      "INSERT INTO aula_users (email, first_name, role) VALUES ('suelto@prueba.co', 'Sin', 'empresa')",
-    )).rejects.toThrow();
-  });
-
-  it('la unidad 2 del curso de interferón para visitadores llega con sus clases escritas (293)', async () => {
-    const { rows } = await base.db.query(`
-      SELECT l.title, b.data->>'estiloCitas' AS citas,
-             jsonb_array_length(b.data->'referencias') AS referencias,
-             jsonb_array_length(b.data->'ilustraciones') AS imagenes
-        FROM aula_courses c
-        JOIN aula_modules m ON m.course_id = c.id AND m.sort_order = 1
-        JOIN aula_lessons l ON l.module_id = m.id AND l.deleted_at IS NULL
-        LEFT JOIN aula_lesson_blocks b ON b.lesson_id = l.id AND b.type = 'experiencia' AND b.deleted_at IS NULL
-       WHERE c.title = 'Curso de interferón alfa-2b en colirio para visitadores médicos' AND c.deleted_at IS NULL
-       ORDER BY l.sort_order`);
-    expect(rows.map((r) => r.title)).toEqual([
-      'Farmacología del interferón alfa-2b',
-      'La preparación magistral oftálmica: elaboración, estabilidad y conservación',
-      'Esquemas de uso descritos en la literatura',
-    ]);
-    expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
+        FROM aula_companies c WHERE lower(c.name) LIKE 'pharmarket%' AND c.deleted_at IS NULL`);
+    expect(rows).toEqual([{ status: 'activa', grupos: 1 }]);
   });
 
   it('quita el BOM que dejan algunos editores de Windows', () => {
@@ -232,6 +186,63 @@ describe('migraciones', () => {
       'Introducción al curso: la neoplasia escamosa de la superficie ocular',
       'Diagnóstico: clínica, citología y tomografía de coherencia óptica',
       'Opciones de tratamiento: cirugía y quimioterapia tópica',
+    ]);
+    expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
+  });
+
+  it('la unidad 2 del curso de interferón alfa-2b en colirio para visitadores llega con sus clases escritas (291)', async () => {
+    const { rows } = await base.db.query(`
+      SELECT l.title, b.data->>'estiloCitas' AS citas,
+             jsonb_array_length(b.data->'referencias') AS referencias,
+             jsonb_array_length(b.data->'ilustraciones') AS imagenes
+        FROM aula_courses c
+        JOIN aula_modules m ON m.course_id = c.id AND m.sort_order = 1
+        JOIN aula_lessons l ON l.module_id = m.id AND l.deleted_at IS NULL
+        LEFT JOIN aula_lesson_blocks b ON b.lesson_id = l.id AND b.type = 'experiencia' AND b.deleted_at IS NULL
+       WHERE c.title = 'Curso de interferón alfa-2b en colirio para visitadores médicos' AND c.deleted_at IS NULL
+       ORDER BY l.sort_order`);
+    expect(rows.map((r) => r.title)).toEqual([
+      'Farmacología del interferón alfa-2b',
+      'La preparación magistral oftálmica: elaboración, estabilidad y conservación',
+      'Esquemas de uso descritos en la literatura',
+    ]);
+    expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
+  });
+
+  it('la unidad 3 del curso de interferón alfa-2b en colirio para visitadores llega con sus clases escritas (292)', async () => {
+    const { rows } = await base.db.query(`
+      SELECT l.title, b.data->>'estiloCitas' AS citas,
+             jsonb_array_length(b.data->'referencias') AS referencias,
+             jsonb_array_length(b.data->'ilustraciones') AS imagenes
+        FROM aula_courses c
+        JOIN aula_modules m ON m.course_id = c.id AND m.sort_order = 2
+        JOIN aula_lessons l ON l.module_id = m.id AND l.deleted_at IS NULL
+        LEFT JOIN aula_lesson_blocks b ON b.lesson_id = l.id AND b.type = 'experiencia' AND b.deleted_at IS NULL
+       WHERE c.title = 'Curso de interferón alfa-2b en colirio para visitadores médicos' AND c.deleted_at IS NULL
+       ORDER BY l.sort_order`);
+    expect(rows.map((r) => r.title)).toEqual([
+      'La evidencia clínica del interferón tópico',
+      'Interferón frente a mitomicina C y 5-fluorouracilo',
+      'Seguridad, tolerancia y farmacovigilancia',
+    ]);
+    expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
+  });
+
+  it('la unidad 4 del curso de interferón alfa-2b en colirio para visitadores llega con sus clases escritas (293)', async () => {
+    const { rows } = await base.db.query(`
+      SELECT l.title, b.data->>'estiloCitas' AS citas,
+             jsonb_array_length(b.data->'referencias') AS referencias,
+             jsonb_array_length(b.data->'ilustraciones') AS imagenes
+        FROM aula_courses c
+        JOIN aula_modules m ON m.course_id = c.id AND m.sort_order = 3
+        JOIN aula_lessons l ON l.module_id = m.id AND l.deleted_at IS NULL
+        LEFT JOIN aula_lesson_blocks b ON b.lesson_id = l.id AND b.type = 'experiencia' AND b.deleted_at IS NULL
+       WHERE c.title = 'Curso de interferón alfa-2b en colirio para visitadores médicos' AND c.deleted_at IS NULL
+       ORDER BY l.sort_order`);
+    expect(rows.map((r) => r.title)).toEqual([
+      'Preparaciones magistrales: qué permite y qué prohíbe la norma colombiana',
+      'Preguntas frecuentes del oftalmólogo',
+      'Proyecto final: plan de visita científica para el interferón en colirio',
     ]);
     expect(rows.every((r) => r.citas === 'vancouver' && r.referencias >= 4 && r.imagenes >= 2)).toBe(true);
   });

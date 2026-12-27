@@ -215,7 +215,7 @@ describe('/instituciones/visitadores-medicos', () => {
   it('dice que los cursos son privados y por qué el material no va por redes', () => {
     abrir(VisitaMedica, '/instituciones/visitadores-medicos');
     expect(screen.getAllByText(/Decreto 334 de 2022/i).length).toBeGreaterThan(0);
-    expect(screen.getAllByText(/sin registro sanitario/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/registro sanitario/i).length).toBeGreaterThan(0);
   });
 
   it('trae el formulario de propuesta con sus campos', () => {

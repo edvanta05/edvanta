@@ -34,7 +34,7 @@ function Resumen({ p, ir, hacer, ocupado }) {
   const hechas = p.tareas.filter((t) => t.estado === 2).length;
   const listas = p.secciones.filter((s) => s.estado === 2).length;
   const verificadas = p.fuentes.filter((f) => f.verificada).length;
-  const cuentas = [['tareas', `${hechas} de ${p.tareas.length}`, 'tareas terminadas'], ['documento', `${listas} de ${p.secciones.length}`, 'secciones listas'], ['fuentes', `${verificadas} de ${Math.max(3, p.fuentes.length)}`, 'fuentes verificadas']];
+  const cuentas = [['tareas', `${hechas} de ${p.tareas.length}`, 'tareas terminadas'], ['documento', `${listas} de ${p.secciones.length}`, 'secciones listas'], ['fuentes', `${verificadas} de ${Math.max(p.delConcurso ? 10 : 3, p.fuentes.length)}`, 'fuentes verificadas']];
   return (
     <>
       <section className="cd"><h2>Qué vamos a lograr</h2><p>{p.objetivo}</p>
@@ -226,7 +226,7 @@ function Lista({ p, ir, hacer, ocupado }) {
   const [ia, setIa] = useState(p.usoIa || '');
   const faltan = p.requisitos.filter((r) => !r.ok).length;
   return (
-    <section className="cd"><h2>{p.conCambios ? 'Resolver y volver a enviar' : 'Enviar a revisión'}</h2><p>{p.conCambios ? 'Quien revisó pidió cambios. Están en las tareas.' : 'Cuando la lista esté completa, dos pares revisan el documento.'}</p>
+    <section className="cd"><h2>{p.delConcurso ? 'Antes de entregar' : p.conCambios ? 'Resolver y volver a enviar' : 'Enviar a revisión'}</h2><p>{p.delConcurso ? 'Completa la lista. La entrega se hace en la página del concurso.' : p.conCambios ? 'Quien revisó pidió cambios. Están en las tareas.' : 'Cuando la lista esté completa, dos pares revisan el documento.'}</p>
       <ul className="pjy">{p.requisitos.map((r) => <li key={r.clave} className={r.ok ? 'ok' : undefined}><i><Check className="i" aria-hidden="true" /></i><span>{r.texto}<span className="sr-only">{r.ok ? ' (listo)' : ' (falta)'}</span></span>{!r.ok && r.ir && <button type="button" className="lkb" onClick={() => ir(r.ir)}>Completar</button>}</li>)}</ul>
       {p.puedo.escribir && (
         <>
@@ -235,7 +235,7 @@ function Lista({ p, ir, hacer, ocupado }) {
             <button className="btn o" disabled={ocupado || ia.trim() === (p.usoIa || '')}>Guardar la declaración</button>
           </form>
           <div className="rub"><Casilla marcada={p.sinPacientes} disabled={ocupado} alCambiar={(v) => hacer(() => patch(`/proyectos/${p.id}`, { sinPacientes: v }))}>Confirmamos que no hay datos de pacientes ni dosis individuales</Casilla></div>
-          <div className="act"><button type="button" className="btn g" disabled={ocupado || faltan > 0} onClick={() => hacer(() => post(`/proyectos/${p.id}/enviar`), 'El documento está en revisión.')}><Send className="i" aria-hidden="true" />{faltan ? `Faltan ${faltan} ${faltan === 1 ? 'punto' : 'puntos'}` : 'Enviar a revisión'}</button></div>
+          <div className="act">{p.delConcurso ? <Link className="btn g" to="/aula/concurso">Ver requisitos y entregar</Link> : <button type="button" className="btn g" disabled={ocupado || faltan > 0} onClick={() => hacer(() => post(`/proyectos/${p.id}/enviar`), 'El documento está en revisión.')}><Send className="i" aria-hidden="true" />{faltan ? `Faltan ${faltan} ${faltan === 1 ? 'punto' : 'puntos'}` : 'Enviar a revisión'}</button>}</div>
         </>
       )}
     </section>
@@ -322,6 +322,7 @@ function Equipo({ p, hacer, ocupado }) {
 
 /** El siguiente paso de quien mira, en una frase y un botón. */
 export function queSigue(p) {
+  if (p.delConcurso && !p.tareas.some((t) => t.estado < 2 && t.responsable?.yo)) return ['Terminaste tus tareas. Comprueba los requisitos en la página del concurso.', 'Ver mis tareas', 'tareas'];
   if (p.estado === 'publicado') return ['El proyecto está publicado. Puedes llevar tu constancia al perfil.', 'Ver mi constancia', 'revision'];
   if (p.puedo.revisar) return ['Te toca revisar el documento.', 'Empezar la revisión', 'revision'];
   if (p.etapa > 0) return ['El documento está en revisión. Te avisamos cuando haya respuesta.', 'Ver la revisión', 'revision'];
@@ -348,7 +349,8 @@ function Sala({ p, estado }) {
   return (
     <>
       <header className="rh pjr"><Link className="bk" to="/aula/proyectos" aria-label="Volver a los proyectos"><ArrowLeft className="i" aria-hidden="true" /></Link><div><h1>{p.titulo}</h1><p>{p.tipoNombre} en equipo</p></div></header>
-      <ol className="pjs" aria-label="Etapa del proyecto">{ETAPAS.map(([t, Icono], i) => { const ok = i < p.etapa || p.estado === 'publicado'; const Cual = ok ? Check : Icono; return <li key={t} className={ok ? 'ok' : i === p.etapa ? 'ac' : undefined} aria-current={i === p.etapa ? 'step' : undefined}><i><Cual className="i" aria-hidden="true" /></i><b>{t}</b></li>; })}</ol>
+      {p.delConcurso && <p className="dcc"><Award className="i" aria-hidden="true" /><span>Este artículo participa en el concurso. Solo lo ve tu equipo.</span><Link className="lk" to="/aula/concurso">Requisitos y entrega<ArrowRight className="i" aria-hidden="true" /></Link></p>}
+      {!p.delConcurso && <ol className="pjs" aria-label="Etapa del proyecto">{ETAPAS.map(([t, Icono], i) => { const ok = i < p.etapa || p.estado === 'publicado'; const Cual = ok ? Check : Icono; return <li key={t} className={ok ? 'ok' : i === p.etapa ? 'ac' : undefined} aria-current={i === p.etapa ? 'step' : undefined}><i><Cual className="i" aria-hidden="true" /></i><b>{t}</b></li>; })}</ol>}
       <Pestanas className="pjt" etiqueta="Partes de la sala" items={PARTES} activa={parte} alCambiar={ir} />
       <Falla>{error}</Falla>
       <div className="r3">

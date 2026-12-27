@@ -57,11 +57,15 @@ afterAll(async () => {
 beforeEach(() => { creadas.length = 0; ordenes = []; process.env.MP_ACCESS_TOKEN = 'prueba'; });
 
 describe('los ebooks a la venta', () => {
-  it('todos tienen precio del servidor de 100.000 COP y nombre para Mercado Pago', () => {
+  // Precios distintos de 100.000 COP que Karla fijó para un ebook concreto.
+  const PRECIOS_ESPECIALES = { 'flashcards-de-farmacologia-para-profesionales': 50000 };
+
+  it('todos tienen precio del servidor (100.000 COP o el especial que fijó Karla) y nombre para Mercado Pago', () => {
     expect(idsDeEbooks().length).toBeGreaterThan(100);
+    expect(getServerProduct('flashcards-de-farmacologia-para-profesionales')).toMatchObject({ price: 50000, currency_id: 'COP' });
     for (const id of idsDeEbooks()) {
       const p = getServerProduct(id);
-      expect(p, id).toMatchObject({ price: 100000, currency_id: 'COP' });
+      expect(p, id).toMatchObject({ price: PRECIOS_ESPECIALES[id] ?? 100000, currency_id: 'COP' });
       expect(p.name.startsWith('Ebook: ')).toBe(true);
       expect(EBOOKS_A_LA_VENTA[id].description.length).toBeLessThanOrEqual(241);
     }

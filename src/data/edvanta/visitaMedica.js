@@ -35,10 +35,10 @@ export const VISITA_MEDICA = {
     'Mensajería y redes: apagadas por defecto; se abren solo con autorización escrita del titular.',
   ],
   seguimiento: [
-    'Avance por persona, por curso y por grupo, con la fecha límite de cada asignación.',
-    'Alerta de quién va atrasado antes de que se venza el plazo.',
-    'Certificados emitidos y pendientes, con su código de verificación.',
-    'Descarga en Excel del equipo completo para la dirección médica o comercial.',
+    'Avance por persona y por curso, con el grupo de cada quien.',
+    'Quién ya pasó su fecha límite, por persona y por curso.',
+    'Certificados emitidos al equipo, cada uno con su código de verificación.',
+    'Descarga para Excel del equipo completo, con fechas y certificados.',
   ],
   paraQuien: [
     'Laboratorios que lanzan un producto y necesitan preparar a su fuerza de visita.',
@@ -46,11 +46,11 @@ export const VISITA_MEDICA = {
     'Áreas médicas que quieren que el discurso de visita se apoye en la ficha técnica.',
     'Equipos con varios productos que necesitan el material ordenado por versión.',
   ],
-  noHacemos: [
-    'No escribimos ni aprobamos claims: eso es del titular y su área regulatoria.',
-    'No publicamos material de marca en páginas abiertas ni en redes.',
-    'No entregamos material de un producto sin registro sanitario.',
-    'No comparamos productos más allá de lo que diga su información para prescribir.',
+  decideElTitular: [
+    'Los mensajes promocionales y su aprobación regulatoria.',
+    'Qué piezas se publican en el aula y por qué canal circula cada una.',
+    'El número de registro sanitario: el aula lo pide antes de publicar una pieza.',
+    'La información para prescribir vigente que sustenta cada clase.',
   ],
   pasos: [
     { titulo: 'Conversamos el alcance', texto: 'Qué productos, cuántas personas y para cuándo. Revisamos la información para prescribir de cada producto.', sale: 'Propuesta escrita' },

@@ -9,61 +9,92 @@
  */
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { seedUser, startTestApp } from './helpers.js';
-import { OFERTA_CERTIFICADO, paisDeSolicitud, precioDelCertificado } from '../lib/precio-certificado.js';
+import { NIVELES_DE_PRECIO, OFERTA_CERTIFICADO, listaDe, paisDeSolicitud, precioDelCertificado } from '../lib/precio-certificado.js';
 import { revisionIncluida } from '../lib/aula/checkout.js';
 
 const curso = { certificate_price: 60000 };
 const ahora = new Date('2026-11-18T12:00:00-05:00');
 
 describe('precioDelCertificado', () => {
+  const nivel = (precio) => ({ certificate_price: precio });
+
   it('sin oferta configurada cobra el precio del curso y no anuncia descuento', () => {
-    const p = precioDelCertificado(curso, { pais: 'MX', ahora, oferta: { porPais: {} } });
+    const p = precioDelCertificado(curso, { pais: 'MX', ahora, oferta: {} });
     expect(p).toMatchObject({ precio: 60000, lista: null, conDescuento: false, descuentoPct: 0 });
   });
 
-  it('la oferta vigente es la que decidió Karla (18-nov): lista 199.000, 7 días, CO 60.000 y resto 65.000', () => {
-    expect(precioDelCertificado(curso, { pais: 'CO', ahora })).toMatchObject({ precio: 60000, lista: 199000, descuentoPct: 70 });
-    expect(precioDelCertificado(curso, { pais: 'MX', ahora })).toMatchObject({ precio: 65000, lista: 199000, descuentoPct: 67 });
-    // Sin país conocido, el de Colombia.
-    expect(precioDelCertificado(curso, { pais: null, ahora }).precio).toBe(60000);
+  it('la oferta vigente es la que decidió Karla (27-dic): cuatro niveles, 30 % los primeros 7 días y lista hasta 180.000', () => {
+    expect(OFERTA_CERTIFICADO).toMatchObject({ descuentoDeBienvenidaPct: 30, listaMaxima: 180000, diasDeLaOferta: 7, paisPorDefecto: 'CO' });
+    expect(NIVELES_DE_PRECIO.map((n) => n.precio)).toEqual([120000, 100000, 80000, 60000]);
+    const tabla = NIVELES_DE_PRECIO.map((n) => precioDelCertificado(nivel(n.precio), { pais: 'CO', ahora }));
+    expect(tabla.map((p) => [p.precio, p.lista, p.descuentoPct, p.nivel])).toEqual([
+      [120000, 171000, 30, 'especializado'],
+      [100000, 143000, 30, 'avanzado'],
+      [80000, 114000, 30, 'profesional'],
+      [60000, 86000, 30, 'esencial'],
+    ]);
+    // La lista nunca pasa de 180.000 (incluye la comisión del medio de pago).
+    expect(precioDelCertificado(nivel(150000), { pais: 'CO', ahora })).toMatchObject({ precio: 150000, lista: 180000, descuentoPct: 17 });
+    expect(listaDe(200000)).toBeNull();
+    // Sin país conocido, o desde un país sin descuento regional, lo mismo que en Colombia: ya no hay recargo.
+    expect(precioDelCertificado(curso, { pais: null, ahora })).toMatchObject({ precio: 60000, lista: 86000 });
+    expect(precioDelCertificado(curso, { pais: 'MX', ahora })).toMatchObject({ precio: 60000, lista: 86000 });
     // Una inscripción anterior al lanzamiento cuenta sus 7 días desde el lanzamiento.
     const vieja = precioDelCertificado(curso, { pais: 'CO', inscritoEl: '2026-10-01T00:00:00-05:00', ahora });
     expect(vieja).toMatchObject({ precio: 60000, conDescuento: true });
     expect(vieja.venceEl).toBe(new Date('2026-11-25T00:00:00-05:00').toISOString());
-    expect(precioDelCertificado(curso, { pais: 'CO', inscritoEl: '2026-10-01', ahora: new Date('2026-11-26') }).precio).toBe(199000);
+    expect(precioDelCertificado(curso, { pais: 'CO', inscritoEl: '2026-10-01', ahora: new Date('2026-11-26') }).precio).toBe(86000);
   });
 
   it('un curso sin costo sigue sin costo', () => {
     expect(precioDelCertificado({ certificate_price: null }, { ahora }).precio).toBe(0);
+    expect(precioDelCertificado({ certificate_price: 0 }, { pais: 'BO', ahora }).precio).toBe(0);
   });
 
-  it('cobra por país y el resto paga el precio general', () => {
-    const oferta = { porPais: { CO: 60000 }, resto: 65000 };
-    expect(precioDelCertificado(curso, { pais: 'CO', ahora, oferta }).precio).toBe(60000);
-    expect(precioDelCertificado(curso, { pais: 'PE', ahora, oferta }).precio).toBe(65000);
-    expect(precioDelCertificado(curso, { pais: 'BR', ahora, oferta }).precio).toBe(65000);
+  it('descuento por país: baja el precio y la lista de ese país, redondeados a mil', () => {
+    expect(precioDelCertificado(nivel(120000), { pais: 'PE', ahora })).toMatchObject({ precio: 102000, lista: 146000, descuentoPais: 15, descuentoPct: 30 });
+    expect(precioDelCertificado(nivel(120000), { pais: 'BO', ahora })).toMatchObject({ precio: 84000, lista: 120000, descuentoPais: 30 });
+    expect(precioDelCertificado(nivel(60000), { pais: 'VE', ahora })).toMatchObject({ precio: 42000, lista: 60000 });
+    expect(precioDelCertificado(nivel(120000), { pais: 'US', ahora })).toMatchObject({ precio: 120000, descuentoPais: 0 });
+    // Configurable: un país nuevo en la tabla.
+    const oferta = { ...OFERTA_CERTIFICADO, descuentoPorPais: { MX: 10 } };
+    expect(precioDelCertificado(nivel(100000), { pais: 'MX', ahora, oferta }).precio).toBe(90000);
   });
 
   it('un precio de lista sin plazo ni fecha no se anuncia', () => {
-    const p = precioDelCertificado(curso, { pais: 'CO', ahora, oferta: { precioDeLista: 199000, porPais: { CO: 60000 } } });
+    const p = precioDelCertificado(curso, { pais: 'CO', ahora, oferta: { descuentoDeBienvenidaPct: 30 } });
     expect(p).toMatchObject({ precio: 60000, lista: null, conDescuento: false });
   });
 
   it('con plazo desde la inscripción: descuento dentro del plazo y precio de lista después', () => {
-    const oferta = { precioDeLista: 199000, porPais: { CO: 60000 }, resto: 65000, diasDeLaOferta: 7 };
-    const dentro = precioDelCertificado(curso, { pais: 'CO', inscritoEl: '2026-11-15T12:00:00-05:00', ahora, oferta });
-    expect(dentro).toMatchObject({ precio: 60000, lista: 199000, descuentoPct: 70, conDescuento: true });
+    const oferta = { descuentoDeBienvenidaPct: 30, diasDeLaOferta: 7 };
+    const dentro = precioDelCertificado(nivel(100000), { pais: 'CO', inscritoEl: '2026-11-15T12:00:00-05:00', ahora, oferta });
+    expect(dentro).toMatchObject({ precio: 100000, lista: 143000, descuentoPct: 30, conDescuento: true });
     expect(dentro.venceEl).toBe(new Date('2026-11-22T12:00:00-05:00').toISOString());
-    const fuera = precioDelCertificado(curso, { pais: 'CO', inscritoEl: '2026-11-01T12:00:00-05:00', ahora, oferta });
-    expect(fuera).toMatchObject({ precio: 199000, conDescuento: false });
+    const fuera = precioDelCertificado(nivel(100000), { pais: 'CO', inscritoEl: '2026-11-01T12:00:00-05:00', ahora, oferta });
+    expect(fuera).toMatchObject({ precio: 143000, conDescuento: false });
     // Quien aún no se inscribe ve el plazo completo desde hoy.
-    expect(precioDelCertificado(curso, { pais: 'AR', ahora, oferta })).toMatchObject({ precio: 65000, descuentoPct: 67 });
+    expect(precioDelCertificado(nivel(100000), { pais: 'AR', ahora, oferta })).toMatchObject({ precio: 100000, conDescuento: true });
   });
 
   it('con fecha de campaña: al vencer rige el precio de lista', () => {
-    const oferta = { precioDeLista: 199000, resto: 60000, hasta: '2026-12-31T23:59:59-05:00' };
+    const oferta = { descuentoDeBienvenidaPct: 30, hasta: '2026-12-31T23:59:59-05:00' };
     expect(precioDelCertificado(curso, { ahora, oferta }).conDescuento).toBe(true);
-    expect(precioDelCertificado(curso, { ahora: new Date('2027-01-02'), oferta }).precio).toBe(199000);
+    expect(precioDelCertificado(curso, { ahora: new Date('2027-01-02'), oferta }).precio).toBe(86000);
+  });
+
+  it('cumple la promesa anterior: quien se inscribió antes del cambio paga 60.000 (65.000 desde otros países) hasta que vence su plazo', () => {
+    const dia = new Date('2026-12-27T12:00:00-05:00');
+    const antes = '2026-12-24T09:00:00-05:00';
+    expect(precioDelCertificado(nivel(120000), { pais: 'CO', inscritoEl: antes, ahora: dia })).toMatchObject({ precio: 60000, lista: 171000, conDescuento: true });
+    expect(precioDelCertificado(nivel(120000), { pais: 'MX', inscritoEl: antes, ahora: dia }).precio).toBe(65000);
+    // Lo menor: si el precio nuevo es más bajo, ese.
+    expect(precioDelCertificado(nivel(120000), { pais: 'BO', inscritoEl: antes, ahora: dia }).precio).toBe(65000);
+    expect(precioDelCertificado(nivel(60000), { pais: 'BO', inscritoEl: antes, ahora: dia }).precio).toBe(42000);
+    // Vencido su plazo, la lista nueva (menor que la anterior de 199.000).
+    expect(precioDelCertificado(nivel(120000), { pais: 'CO', inscritoEl: antes, ahora: new Date('2027-01-01T12:00:00-05:00') }).precio).toBe(171000);
+    // Quien se inscribe con los precios nuevos paga el de su nivel.
+    expect(precioDelCertificado(nivel(120000), { pais: 'CO', inscritoEl: '2026-12-29T09:00:00-05:00', ahora: new Date('2026-12-30T09:00:00-05:00') }).precio).toBe(120000);
   });
 
   it('el país sale de Cloudflare y se ignoran los desconocidos', () => {
@@ -83,11 +114,11 @@ describe('precio por país en la API y en el checkout', () => {
     return { id: `pref-${preferencias.length}`, init_point: 'https://mp.test/checkout' };
   };
   const original = { ...OFERTA_CERTIFICADO };
-  const MX = { headers: { 'CF-IPCountry': 'MX' } };
+  const BO = { headers: { 'CF-IPCountry': 'BO' } };
   const CO = { headers: { 'CF-IPCountry': 'CO' } };
 
   beforeAll(async () => {
-    t = await startTestApp({ crearPreferencia });
+    t = await startTestApp({ crearPreferencia, trm: async () => ({ valor: 4000, desde: '2026-12-27', hasta: '2026-12-28', fuente: 'trm-superfinanciera' }) });
     const admin = await seedUser(t.db, { email: 'admin@edvanta.co', role: 'admin' });
     const a = t.client();
     await a.login(admin.email, admin.password);
@@ -96,9 +127,11 @@ describe('precio por país en la API y en el checkout', () => {
     const l = (await a.post(`/admin/modules/${m.id}/lessons`, { title: 'Clase' })).data;
     await a.post(`/admin/lessons/${l.id}/blocks`, { type: 'texto', data: { html: '<p>Hola</p>' } });
     await a.post(`/admin/courses/${c.id}/publish`, {});
-    await t.db.query('UPDATE aula_courses SET certificate_price = 60000 WHERE id = $1', [c.id]);
+    // Nivel avanzado: 100.000 en Colombia (lista 143.000); Bolivia tiene 30 % de descuento regional.
+    await t.db.query('UPDATE aula_courses SET certificate_price = 100000 WHERE id = $1', [c.id]);
     cursoId = c.id;
-    Object.assign(OFERTA_CERTIFICADO, { precioDeLista: 199000, porPais: { CO: 60000 }, resto: 65000, diasDeLaOferta: 7, hasta: null, lanzamiento: null });
+    // Sin fecha de lanzamiento ni promesa anterior: la prueba no depende del día en que corre.
+    Object.assign(OFERTA_CERTIFICADO, { lanzamiento: null, promesaAnterior: null, hasta: null });
   }, 120_000);
   afterAll(async () => {
     Object.assign(OFERTA_CERTIFICADO, original);
@@ -107,11 +140,11 @@ describe('precio por país en la API y en el checkout', () => {
 
   it('la ficha recibe el precio del país de quien mira, sin caché', async () => {
     const anon = t.client();
-    const mx = await anon.get(`/precio-certificado/${cursoId}`, MX);
-    expect(mx.status).toBe(200);
-    expect(mx.headers.get('cache-control')).toMatch(/no-store/);
-    expect(mx.data).toMatchObject({ precio: 65000, lista: 199000, descuentoPct: 67, conDescuento: true, pais: 'MX', moneda: 'COP' });
-    expect((await anon.get(`/precio-certificado/${cursoId}`, CO)).data.precio).toBe(60000);
+    const bo = await anon.get(`/precio-certificado/${cursoId}`, BO);
+    expect(bo.status).toBe(200);
+    expect(bo.headers.get('cache-control')).toMatch(/no-store/);
+    expect(bo.data).toMatchObject({ precio: 70000, lista: 100000, descuentoPct: 30, conDescuento: true, pais: 'BO', moneda: 'COP', descuentoPais: 30 });
+    expect((await anon.get(`/precio-certificado/${cursoId}`, CO)).data).toMatchObject({ precio: 100000, lista: 143000, nivel: 'avanzado' });
     expect((await anon.get('/precio-certificado/999999', CO)).status).toBe(404);
   });
 
@@ -126,7 +159,9 @@ describe('precio por país en la API y en el checkout', () => {
       process.env.PAYPAL_CLIENT_ID = 'cliente-de-prueba';
       expect((await anon.get(`/precio-certificado/${cursoId}`, CO)).data.paypal).toBeUndefined();
       process.env.PAYPAL_CLIENT_SECRET = 'secreto-de-prueba';
-      expect((await anon.get(`/precio-certificado/${cursoId}`, CO)).data.paypal).toEqual({ activo: true, usd: 15 });
+      // El precio en pesos de esa persona a la TRM del día: 100.000 / 4.000 = USD 25; desde Bolivia, 70.000 / 4.000.
+      expect((await anon.get(`/precio-certificado/${cursoId}`, CO)).data.paypal).toEqual({ activo: true, usd: 25 });
+      expect((await anon.get(`/precio-certificado/${cursoId}`, BO)).data.paypal).toEqual({ activo: true, usd: 17.5 });
     } finally {
       volver('PAYPAL_CLIENT_ID', antes.id);
       volver('PAYPAL_CLIENT_SECRET', antes.secreto);
@@ -134,15 +169,15 @@ describe('precio por país en la API y en el checkout', () => {
   });
 
   it('el checkout cobra el precio del país, no el que manda el navegador', async () => {
-    const u = await seedUser(t.db, { email: 'ana@correo.mx', firstName: 'Ana', lastName: 'Ruiz' });
+    const u = await seedUser(t.db, { email: 'ana@correo.bo', firstName: 'Ana', lastName: 'Ruiz' });
     const c = t.client();
     await c.login(u.email, u.password);
     await c.post(`/me/catalog/${cursoId}/enroll`, {});
-    const pago = await c.post('/me/checkout', { aceptaTerminos: true, items: [{ id: `certificado-${cursoId}`, price: 1 }] }, MX);
+    const pago = await c.post('/me/checkout', { aceptaTerminos: true, items: [{ id: `certificado-${cursoId}`, price: 1 }] }, BO);
     expect(pago.status).toBe(201);
-    expect(preferencias.at(-1).items[0]).toMatchObject({ unit_price: 65000, currency_id: 'COP' });
-    const cert = await c.get(`/me/courses/${cursoId}/certificate`, MX);
-    expect(cert.data.pago).toMatchObject({ precio: 65000, lista: 199000, conDescuento: true });
+    expect(preferencias.at(-1).items[0]).toMatchObject({ unit_price: 70000, currency_id: 'COP' });
+    const cert = await c.get(`/me/courses/${cursoId}/certificate`, BO);
+    expect(cert.data.pago).toMatchObject({ precio: 70000, lista: 100000, conDescuento: true });
   });
 
   it('vencido el plazo desde la inscripción, cobra el precio de lista', async () => {
@@ -152,7 +187,7 @@ describe('precio por país en la API y en el checkout', () => {
     await c.post(`/me/catalog/${cursoId}/enroll`, {});
     await t.db.query("UPDATE aula_enrollments SET assigned_at = NOW() - INTERVAL '30 days' WHERE user_id = $1", [u.id]);
     await c.post('/me/checkout', { aceptaTerminos: true, items: [{ id: `certificado-${cursoId}` }] }, CO);
-    expect(preferencias.at(-1).items[0].unit_price).toBe(199000);
+    expect(preferencias.at(-1).items[0].unit_price).toBe(143000);
   });
 
   it('el correo de vencimiento sale una vez, con 48 horas o menos de plazo y con los precios reales', async () => {
@@ -169,9 +204,9 @@ describe('precio por país en la API y en el checkout', () => {
     // A los 6 días (queda 1): sí, una sola vez.
     const seis = new Date(Date.now() + 6 * dia);
     expect((await correrEmbudoProgramado(t.db, mailer, { now: seis })).porVencer).toBe(1);
-    const correo = enviados.find((m) => /^Tu precio de \$60\.000 termina el/.test(m.subject));
-    expect(correo.html).toContain('COP 60.000');
-    expect(correo.html).toContain('COP 199.000');
+    const correo = enviados.find((m) => /^Tu precio de \$100\.000 termina el/.test(m.subject));
+    expect(correo.html).toContain('COP 100.000');
+    expect(correo.html).toContain('COP 143.000');
     expect((await correrEmbudoProgramado(t.db, mailer, { now: seis })).porVencer).toBe(0);
   });
 
@@ -190,6 +225,6 @@ describe('precio por país en la API y en el checkout', () => {
     await t.db.query('UPDATE aula_courses SET certificate_price = NULL WHERE id = $1', [cursoId]);
     const otro = await seedUser(t.db, { email: 'mario@correo.co' });
     expect(await revisionIncluida(t.db, otro.id, cursoId)).toBe(true);
-    await t.db.query('UPDATE aula_courses SET certificate_price = 60000 WHERE id = $1', [cursoId]);
+    await t.db.query('UPDATE aula_courses SET certificate_price = 100000 WHERE id = $1', [cursoId]);
   });
 });

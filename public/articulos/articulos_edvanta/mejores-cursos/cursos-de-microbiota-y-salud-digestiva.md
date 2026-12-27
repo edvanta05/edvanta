@@ -22,7 +22,7 @@ Esta guía ordena los cursos de microbiota, nutrición y digestivo que están en
 | [Farmacología Gastrointestinal](/curso-de-farmacologia-gastrointestinal) | Edvanta | Fármacos del aparato digestivo y su uso seguro | [Ver curso](/curso-de-farmacologia-gastrointestinal) |
 | [Registro Sanitario de Suplementos Dietarios](/curso-de-registro-sanitario-de-suplementos-dietarios) | Edvanta | Qué es legalmente un suplemento en Colombia y qué puede decir su etiqueta | [Ver curso](/curso-de-registro-sanitario-de-suplementos-dietarios) |
 
-En Edutin el curso se toma sin costo y el certificado es de pago. En Edvanta el contenido es gratuito y el certificado verificable cuesta COP 60.000. Antes de inscribirte, revisa el temario y el precio vigente en cada plataforma.
+En Edutin el curso se toma sin costo y el certificado es de pago. En Edvanta el contenido es gratuito y el certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso. Antes de inscribirte, revisa el temario y el precio vigente en cada plataforma.
 
 ## Qué debería cubrir un curso de microbiota
 

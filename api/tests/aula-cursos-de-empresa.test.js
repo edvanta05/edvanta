@@ -1,0 +1,242 @@
+/**
+ * Cursos de empresa sembrados desde el repositorio y empresas por dominio.
+ *
+ * El paquete de api/data/cursos-empresa se crea, publica y asigna a su
+ * empresa una sola vez. Quien entra con un correo VERIFICADO del dominio de
+ * la empresa queda en ella y recibe el curso; los demás reciben el aviso
+ * de uso institucional (403 «curso_institucional»).
+ */
+import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
+import { mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { seedUser, startTestApp } from './helpers.js';
+import { DIR_PAQUETES, sembrarPaquetes } from '../lib/aula/paquetes-sembrados.js';
+import { asignarEmpresaPorDominio, leerDominios } from '../lib/aula/dominios-empresa.js';
+
+let t;
+let a;
+let curso;
+let empresaId;
+const identidades = new Map();
+
+const identidad = (token, email, confirmado) => identidades.set(token, {
+  id: `sb-${token}`,
+  email,
+  email_confirmed_at: confirmado ? '2026-12-01T00:00:00Z' : null,
+  user_metadata: { full_name: 'Visitadora Prueba' },
+  app_metadata: { provider: 'email' },
+  identities: [],
+});
+
+beforeAll(async () => {
+  const fetchReal = globalThis.fetch;
+  vi.spyOn(globalThis, 'fetch').mockImplementation(async (url, init) => {
+    if (String(url).endsWith('/auth/v1/user')) {
+      const token = String(init?.headers?.Authorization || '').replace(/^Bearer /, '');
+      const u = identidades.get(token);
+      return new Response(JSON.stringify(u || {}), { status: u ? 200 : 401, headers: { 'Content-Type': 'application/json' } });
+    }
+    return fetchReal(url, init);
+  });
+  t = await startTestApp();
+  const admin = await seedUser(t.db, { email: 'admin@prueba.co', role: 'admin' });
+  a = t.client();
+  await a.login(admin.email, admin.password);
+}, 120_000);
+
+afterAll(async () => {
+  vi.restoreAllMocks();
+  await t?.close();
+});
+
+describe('curso de empresa sembrado desde el repositorio', () => {
+  it('crea, publica y asigna el curso de LIRATIDA® a Pharmarket, una sola vez', async () => {
+    const hechos = await sembrarPaquetes(t.db);
+    expect(hechos).toHaveLength(1);
+    expect(hechos[0]).toMatchObject({ clave: 'liratida-pharmarket', unidades: 4, clases: 12, quizzes: 4, foros: 4, actividades: 3, archivos: 0, dominios: ['pharmarket.co'], version: 1 });
+
+    const { rows: [c] } = await t.db.query(
+      `SELECT c.id, c.kind, c.status, c.current_version_id, co.id AS company_id, co.name, co.email_domains
+         FROM aula_courses c JOIN aula_companies co ON co.id = c.company_id WHERE c.id = $1`,
+      [hechos[0].courseId],
+    );
+    expect(c).toMatchObject({ kind: 'empresa', status: 'publicado', name: 'Pharmarket AI S.A.S.', email_domains: ['pharmarket.co'] });
+    expect(c.current_version_id).toBeTruthy();
+    curso = c;
+    empresaId = c.company_id;
+
+    const { rows: asignaciones } = await t.db.query(
+      "SELECT target_type, company_id FROM aula_assignments WHERE course_id = $1 AND revoked_at IS NULL", [c.id],
+    );
+    expect(asignaciones).toEqual([{ target_type: 'empresa', company_id: empresaId }]);
+
+    // Segundo arranque: no duplica nada.
+    expect(await sembrarPaquetes(t.db)).toEqual([]);
+    const { rows: [{ n }] } = await t.db.query("SELECT count(*)::int AS n FROM aula_courses WHERE company_id = $1", [empresaId]);
+    expect(n).toBe(1);
+    // Y no lo lista el catálogo abierto.
+    const p = await seedUser(t.db, { email: 'catalogo@otra.co' });
+    const cli = t.client();
+    await cli.login(p.email, p.password);
+    const cat = await cli.get('/me/catalog');
+    expect(cat.data.map((x) => x.courseId)).not.toContain(c.id);
+  });
+
+  it('un paquete que no se puede publicar no deja nada a medias y guarda el error', async () => {
+    const dir = await mkdtemp(path.join(tmpdir(), 'paquetes-'));
+    try {
+      await writeFile(path.join(dir, 'roto.json'), JSON.stringify({
+        formato: 'edvanta-paquete-curso', version: 1, clave: 'roto', empresa: { nombre: 'Otra S.A.S.', dominios: ['gmail.com'] },
+        curso: { title: 'Roto', kind: 'empresa' }, unidades: [{ title: 'U', clases: [{ title: 'C', bloques: [{ type: 'texto', data: { html: '<p>x</p>' } }] }] }],
+      }));
+      expect(await sembrarPaquetes(t.db, { dir })).toEqual([]);
+      const { rows: [fila] } = await t.db.query("SELECT course_id, sembrado_at, error FROM aula_paquetes_sembrados WHERE clave = 'roto'");
+      expect(fila.course_id).toBeNull();
+      expect(fila.sembrado_at).toBeNull();
+      expect(fila.error).toMatch(/correo gratuito/);
+      const { rows } = await t.db.query("SELECT id FROM aula_courses WHERE title = 'Roto'");
+      expect(rows).toEqual([]);
+    } finally {
+      await rm(dir, { recursive: true, force: true });
+    }
+  });
+});
+
+describe('acceso por el dominio del correo', () => {
+  it('quien entra con un correo @pharmarket.co confirmado recibe el curso', async () => {
+    identidad('tk-ana', 'prueba.ana@pharmarket.co', true);
+    const cli = t.client();
+    const res = await cli.post('/auth/supabase', { accessToken: 'tk-ana' });
+    expect(res.status).toBe(200);
+    const { rows: [u] } = await t.db.query("SELECT company_id FROM aula_users WHERE email = 'prueba.ana@pharmarket.co'");
+    expect(u.company_id).toBe(empresaId);
+    const abierto = await cli.get(`/me/courses/${curso.id}`);
+    expect(abierto.status).toBe(200);
+    const { rows: [v] } = await t.db.query("SELECT email_verified_at FROM aula_users WHERE email = 'prueba.ana@pharmarket.co'");
+    expect(v.email_verified_at).toBeTruthy();
+    // Abrir el enlace no falla aunque ya esté inscrita.
+    const otra = await cli.post(`/me/catalog/${curso.id}/enroll`, {});
+    expect(otra.status).toBe(201);
+  });
+
+  it('con el correo sin confirmar no entra a la empresa y recibe el aviso institucional', async () => {
+    identidad('tk-falso', 'prueba.falso@pharmarket.co', false);
+    const cli = t.client();
+    expect((await cli.post('/auth/supabase', { accessToken: 'tk-falso' })).status).toBe(200);
+    const { rows: [u] } = await t.db.query("SELECT company_id FROM aula_users WHERE email = 'prueba.falso@pharmarket.co'");
+    expect(u.company_id).toBeNull();
+    expect((await cli.get(`/me/courses/${curso.id}`)).status).toBe(404);
+    const res = await cli.post(`/me/catalog/${curso.id}/enroll`, {});
+    expect(res.status).toBe(403);
+    expect(res.data.error).toMatchObject({
+      code: 'curso_institucional', empresa: 'Pharmarket AI S.A.S.', dominios: ['pharmarket.co'],
+      cuenta: 'prueba.falso@pharmarket.co', motivo: 'sin_verificar',
+    });
+  });
+
+  it('quien es de otro dominio recibe el aviso también por la dirección del curso', async () => {
+    const p = await seedUser(t.db, { email: 'medico@clinica.co' });
+    const cli = t.client();
+    await cli.login(p.email, p.password);
+    const { rows: [{ slug }] } = await t.db.query(
+      "SELECT slug FROM public_slugs WHERE entity = 'aula' AND entity_id = $1 AND is_current", [curso.id],
+    );
+    expect(slug).toMatch(/^curso-/);
+    const res = await cli.post(`/me/catalog/slug/${slug}/enroll`, {});
+    expect(res.status).toBe(403);
+    expect(res.data.error).toMatchObject({ code: 'curso_institucional', cuenta: 'medico@clinica.co', motivo: 'otro_correo' });
+  });
+
+  it('nunca mueve a quien ya es de otra empresa ni a quien no es participante', async () => {
+    const { rows: [otra] } = await t.db.query("INSERT INTO aula_companies (name) VALUES ('Distribuidora X') RETURNING id");
+    const p = await seedUser(t.db, { email: 'prueba.luis@pharmarket.co', companyId: otra.id });
+    const doc = await seedUser(t.db, { email: 'prueba.docente@pharmarket.co', role: 'docente' });
+    expect(await asignarEmpresaPorDominio(t.db, p.id)).toBeNull();
+    expect(await asignarEmpresaPorDominio(t.db, doc.id)).toBeNull();
+    const libre = await seedUser(t.db, { email: 'prueba.maria@pharmarket.co' });
+    // Sin el correo verificado, no.
+    expect(await asignarEmpresaPorDominio(t.db, libre.id)).toBeNull();
+    await t.db.query('UPDATE aula_users SET email_verified_at = NOW() WHERE id = $1', [libre.id]);
+    expect(await asignarEmpresaPorDominio(t.db, libre.id)).toMatchObject({ companyId: empresaId, inscritos: 1 });
+  });
+
+  it('con contraseña y el correo verificado también recibe el curso', async () => {
+    const p = await seedUser(t.db, { email: 'prueba.carolina@pharmarket.co' });
+    await t.db.query('UPDATE aula_users SET email_verified_at = NOW() WHERE id = $1', [p.id]);
+    const cli = t.client();
+    await cli.login(p.email, p.password);
+    expect((await cli.get(`/me/courses/${curso.id}`)).status).toBe(200);
+
+    // Una cuenta con contraseña cuyo correo nadie verificó sigue con el aviso.
+    const sin = await seedUser(t.db, { email: 'prueba.sinverificar@pharmarket.co' });
+    const otro = t.client();
+    await otro.login(sin.email, sin.password);
+    const res = await otro.post(`/me/catalog/${curso.id}/enroll`, {});
+    expect(res.status).toBe(403);
+    expect(res.data.error.code).toBe('curso_institucional');
+  });
+
+  it('una sesión abierta antes de abrir el dominio recibe el curso al abrir el enlace', async () => {
+    await t.db.query("UPDATE aula_companies SET email_domains = '{}' WHERE id = $1", [empresaId]);
+    const p = await seedUser(t.db, { email: 'prueba.jorge@pharmarket.co' });
+    await t.db.query('UPDATE aula_users SET email_verified_at = NOW() WHERE id = $1', [p.id]);
+    const cli = t.client();
+    await cli.login(p.email, p.password);
+    expect((await cli.post(`/me/catalog/${curso.id}/enroll`, {})).status).toBe(403);
+
+    await t.db.query("UPDATE aula_companies SET email_domains = '{pharmarket.co}' WHERE id = $1", [empresaId]);
+    const res = await cli.post(`/me/catalog/${curso.id}/enroll`, {});
+    expect(res.status).toBe(201);
+    expect(res.data.courseId).toBe(curso.id);
+    expect((await cli.get(`/me/courses/${curso.id}`)).status).toBe(200);
+  });
+
+  it('valida los dominios de la empresa en el panel', async () => {
+    expect(leerDominios('@Pharmarket.co, pharmarket.co labx.com.co')).toEqual(['pharmarket.co', 'labx.com.co']);
+    expect(() => leerDominios(['gmail.com'])).toThrow(/correo gratuito/);
+    expect(() => leerDominios('no es dominio')).toThrow(/no parece un dominio/);
+
+    const mal = await a.patch(`/admin/companies/${empresaId}`, { emailDomains: 'hotmail.com' });
+    expect(mal.status).toBe(400);
+    const bien = await a.patch(`/admin/companies/${empresaId}`, { emailDomains: ['pharmarket.co', 'pharmarket.com.co'] });
+    expect(bien.status).toBe(200);
+    expect(bien.data.emailDomains).toEqual(['pharmarket.co', 'pharmarket.com.co']);
+  });
+
+  it('dice si la cuenta está en otra empresa, y deja entrar a quien administra la empresa', async () => {
+    const { rows: [otra] } = await t.db.query("INSERT INTO aula_companies (name) VALUES ('Pharmarket') RETURNING id");
+    const p = await seedUser(t.db, { email: 'prueba.duplicada@pharmarket.co', companyId: otra.id });
+    const cli = t.client();
+    await cli.login(p.email, p.password);
+    const res = await cli.post(`/me/catalog/${curso.id}/enroll`, {});
+    expect(res.status).toBe(403);
+    expect(res.data.error).toMatchObject({ motivo: 'otra_empresa', otraEmpresa: 'Pharmarket' });
+
+    const jefe = await seedUser(t.db, { email: 'prueba.jefe@pharmarket.co', role: 'empresa', companyId: empresaId });
+    const j = t.client();
+    await j.login(jefe.email, jefe.password);
+    expect((await j.post(`/me/catalog/${curso.id}/enroll`, {})).status).toBe(201);
+    expect((await j.get(`/me/courses/${curso.id}`)).status).toBe(200);
+  });
+
+  it('al equipo le dice cuál es su institución, qué curso es institucional y que no paga el certificado', async () => {
+    const p = await seedUser(t.db, { email: 'prueba.equipo@pharmarket.co' });
+    await t.db.query('UPDATE aula_users SET email_verified_at = NOW() WHERE id = $1', [p.id]);
+    const cli = t.client();
+    await cli.login(p.email, p.password);
+    expect((await cli.get('/me/institucion')).data).toEqual({ institucion: { id: empresaId, nombre: 'Pharmarket AI S.A.S.' } });
+    const cursos = (await cli.get('/me/courses')).data;
+    expect(cursos.find((c) => c.courseId === curso.id)).toMatchObject({ institucional: true, companyName: 'Pharmarket AI S.A.S.' });
+    const detalle = (await cli.get(`/me/courses/${curso.id}`)).data;
+    expect(detalle.snapshot.course.kind).toBe('empresa');
+    const cert = (await cli.get(`/me/courses/${curso.id}/certificate`)).data;
+    expect(cert.pago).toMatchObject({ requerido: false, estado: 'institucion' });
+
+    // Quien estudia por su cuenta no tiene institución.
+    const solo = await seedUser(t.db, { email: 'prueba.independiente@clinica.co' });
+    const s2 = t.client();
+    await s2.login(solo.email, solo.password);
+    expect((await s2.get('/me/institucion')).data).toEqual({ institucion: null });
+  });
+});

@@ -6,7 +6,7 @@ Aquí encontrarás qué aprender, qué cursos de I+D farmacéutico existen y una
 
 > **En resumen**
 >
-> - En Edvanta empiezas gratis, con la primera unidad abierta, Estudios de Estabilidad, Bioequivalencia, Validación de Métodos Analíticos y Control de Calidad de Medicamentos. El certificado verificable es opcional: COP 60.000.
+> - En Edvanta empiezas gratis, con la primera unidad abierta, Estudios de Estabilidad, Bioequivalencia, Validación de Métodos Analíticos y Control de Calidad de Medicamentos. El certificado verificable es opcional: de COP 60.000 a COP 120.000 según el curso.
 > - Las bases del desarrollo moderno son el diseño basado en la calidad (QbD, guía ICH Q8) y la gestión del conocimiento del producto.
 > - La investigación clínica en Colombia se rige por las Buenas Prácticas Clínicas de la Resolución 2378 de 2008.
 
@@ -30,7 +30,7 @@ Aquí encontrarás qué aprender, qué cursos de I+D farmacéutico existen y una
 
 ## Cursos de I+D farmacéutico en Edvanta: primera unidad gratis
 
-Se estudian **gratis**, en línea y a tu ritmo, con casos, quices y foros. El certificado verificable cuesta COP 60.000 por curso, si lo necesitas.
+Se estudian **gratis**, en línea y a tu ritmo, con casos, quices y foros. El certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, si lo necesitas.
 
 | Curso gratis | Para qué te sirve en I+D |
 |---|---|
@@ -106,7 +106,7 @@ La Resolución 2378 de 2008 adoptó las Buenas Prácticas Clínicas para las ins
 
 ### ¿Hay cursos de I+D farmacéutico gratis?
 
-Sí. En Edvanta empiezas gratis cursos de estabilidad, bioequivalencia, validación de métodos y control de calidad: la primera unidad es abierta y el curso completo con certificado cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+Sí. En Edvanta empiezas gratis cursos de estabilidad, bioequivalencia, validación de métodos y control de calidad: la primera unidad es abierta y el curso completo con certificado cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ### ¿Cuál es la diferencia entre preformulación y formulación?
 

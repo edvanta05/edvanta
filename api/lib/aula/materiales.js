@@ -34,6 +34,8 @@ export const CANALES = [
 
 const AVISO_CANAL = 'Para habilitar mensajería o redes hay que escribir en la nota de canal quién lo autorizó: la publicidad de un medicamento de venta con fórmula está prohibida en esos canales (Decreto 334 de 2022, art. 11).';
 
+const AVISO_REGISTRO = 'Para publicar una pieza que sale del equipo, escribe su número de registro sanitario INVIMA, o por qué no aplica. Mientras tanto, déjala en borrador.';
+
 export function publicMaterial(row, { admin = false } = {}) {
   return {
     id: row.id,
@@ -53,6 +55,7 @@ export function publicMaterial(row, { admin = false } = {}) {
     version: row.version ?? null,
     validUntil: row.valid_until ?? null,
     canales: Object.fromEntries(CANALES.map((c) => [c.clave, Boolean(row[c.campo])])),
+    sanitaryRecord: row.sanitary_record ?? null,
     channelNote: row.channel_note ?? null,
     status: row.status,
     updatedAt: row.updated_at,
@@ -74,6 +77,7 @@ export function readMaterial(body = {}, { partial = false } = {}) {
   if (!opcional(body.code)) out.code = str(body.code, 'code', 'El código de la pieza', { max: 60, optional: true });
   if (!opcional(body.version)) out.version = str(body.version, 'version', 'La versión', { max: 40, optional: true });
   if (!opcional(body.validUntil)) out.validUntil = calendarDate(body.validUntil, 'validUntil', 'La fecha de vigencia', { optional: true });
+  if (!opcional(body.sanitaryRecord)) out.sanitaryRecord = str(body.sanitaryRecord, 'sanitaryRecord', 'El registro sanitario', { max: 200, optional: true });
   if (!opcional(body.channelNote)) out.channelNote = str(body.channelNote, 'channelNote', 'La nota de canal', { max: 600, optional: true });
   if (!opcional(body.status)) out.status = oneOf(body.status ?? 'borrador', 'status', 'El estado', ['borrador', 'publicado', 'retirado']);
   for (const c of CANALES) {
@@ -84,11 +88,16 @@ export function readMaterial(body = {}, { partial = false } = {}) {
   return out;
 }
 
+/** Un registro por completar («[N.º]», «pendiente») no cuenta como registro. */
+export const registroCompleto = (v) => Boolean(v && String(v).trim()) && !/\[.*\]|pendiente|en tr[aá]mite/i.test(v);
+
 /** Un material tiene que tener de dónde salir y, si va a canales abiertos, por qué. */
 function validar(datos) {
   if ('fileId' in datos || 'externalUrl' in datos) {
     if (!datos.fileId && !datos.externalUrl) throw conflict('Sube el archivo o escribe el enlace del material.');
   }
+  if (datos.externalUrl && !/^https:\/\//i.test(datos.externalUrl)) throw conflict('El enlace del material debe empezar por https://');
+  if (datos.status === 'publicado' && datos.audience !== 'interno' && !registroCompleto(datos.sanitaryRecord)) throw conflict(AVISO_REGISTRO);
   const abre = datos.can_message || datos.can_social;
   if (abre && !datos.channelNote) throw conflict(AVISO_CANAL);
 }
@@ -96,7 +105,7 @@ function validar(datos) {
 const CAMPOS = {
   title: 'title', summary: 'summary', product: 'product', kind: 'kind', audience: 'audience',
   courseId: 'course_id', fileId: 'file_id', externalUrl: 'external_url', code: 'code',
-  version: 'version', validUntil: 'valid_until', channelNote: 'channel_note', status: 'status',
+  version: 'version', validUntil: 'valid_until', sanitaryRecord: 'sanitary_record', channelNote: 'channel_note', status: 'status',
   can_show: 'can_show', can_print: 'can_print', can_email: 'can_email', can_message: 'can_message', can_social: 'can_social',
 };
 
@@ -110,7 +119,8 @@ export async function listMaterials(db, companyId, { status = null, soloPublicad
   const rows = await many(db, `
     SELECT ${SELECT}
      WHERE m.company_id = $1 AND m.deleted_at IS NULL
-       ${soloPublicados ? "AND m.status = 'publicado'" : ''}
+       ${soloPublicados ? `AND m.status = 'publicado'
+       AND (m.valid_until IS NULL OR m.valid_until >= (now() AT TIME ZONE 'America/Bogota')::date)` : ''}
        ${status && !soloPublicados ? 'AND m.status = $2' : ''}
      ORDER BY lower(coalesce(m.product, '')), lower(m.title)`,
   status && !soloPublicados ? [companyId, status] : [companyId]);
@@ -140,6 +150,9 @@ export async function updateMaterial(db, materialId, input, { companyId = null }
     can_message: 'can_message' in datos ? datos.can_message : actual.can_message,
     can_social: 'can_social' in datos ? datos.can_social : actual.can_social,
     channelNote: 'channelNote' in datos ? datos.channelNote : actual.channel_note,
+    status: 'status' in datos ? datos.status : actual.status,
+    audience: 'audience' in datos ? datos.audience : actual.audience,
+    sanitaryRecord: 'sanitaryRecord' in datos ? datos.sanitaryRecord : actual.sanitary_record,
   });
   const campos = Object.entries(datos).filter(([k]) => CAMPOS[k]);
   if (!campos.length) return one(db, `SELECT ${SELECT} WHERE m.id = $1`, [materialId]);

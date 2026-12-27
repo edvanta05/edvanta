@@ -53,7 +53,7 @@ En otros países, incluida Colombia, conviene revisar los requisitos vigentes de
 
 ## Cursos de empaque y serialización
 
-En Edvanta, estos cursos gratuitos cubren la base de calidad y de información del producto, con la primera unidad gratis y certificado en el curso completo (COP 60.000 en los primeros 7 días (lista: COP 199.000)):
+En Edvanta, estos cursos gratuitos cubren la base de calidad y de información del producto, con la primera unidad gratis y certificado en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)):
 
 - [Etiquetado e Insertos de Medicamentos](/curso-de-etiquetado-e-insertos-de-medicamentos)
 - [Buenas Prácticas de Manufactura (BPM)](/curso-de-buenas-practicas-de-manufactura-bpm)

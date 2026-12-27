@@ -11,7 +11,7 @@ Hay dos formas de subirlo.
 
 En `/aula/admin/empresarial`, entra a la empresa, pestaña **Materiales**,
 «Agregar material». Sirve para una pieza suelta o para corregir una que ya
-está.
+está. El archivo se sube ahí mismo.
 
 ## 2. Con el cargador, para un lote
 
@@ -43,6 +43,7 @@ horas y no se guarda en ningún archivo del proyecto.
       "audience": "medico",
       "code": "PM-CO-000001",
       "version": "Rev. 2026",
+      "sanitaryRecord": "INVIMA …",
       "status": "borrador",
       "canales": { "mostrar": true, "imprimir": true, "correo": false, "mensajeria": false, "redes": false },
       "channelNote": "Por qué, y quién lo autorizó."
@@ -70,9 +71,12 @@ Dos reglas que el servidor hace cumplir, no solo la documentación:
    La publicidad de un medicamento de venta con fórmula está prohibida en
    plataformas digitales, mensajería y redes sociales (Decreto 334 de 2022,
    art. 11). Encenderlas es una decisión del titular, por escrito.
-2. **Sin registro sanitario, nada circula.** Mientras el número de registro
-   esté pendiente, la pieza va en `borrador` y el equipo no la ve. La nota de
-   canal dice qué falta.
+2. **Sin registro sanitario, nada circula.** Una pieza que no sea `interno` no
+   pasa a `publicado` sin `sanitaryRecord` (número INVIMA, o por qué no
+   aplica). Textos como `[N.º]`, «pendiente» o «en trámite» no cuentan.
+
+Además: una pieza con `validUntil` vencido deja de verse, y solo se descarga lo
+que se puede imprimir o enviar; lo demás se abre en el aula.
 
 ## Qué revisar antes de publicar un lote
 

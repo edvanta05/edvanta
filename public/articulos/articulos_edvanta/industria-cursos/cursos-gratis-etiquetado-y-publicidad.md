@@ -51,7 +51,7 @@ Para entender cómo se aplica al marketing digital, revisa la guía de [cursos d
 
 ## Cursos de etiquetado y publicidad
 
-En Edvanta, el curso de [Etiquetado e Insertos de Medicamentos](/curso-de-etiquetado-e-insertos-de-medicamentos) (primera unidad gratis) es el punto de partida: la primera unidad es gratis y el curso completo con certificado cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000). Lo complementan [Modificaciones al Registro Sanitario de Medicamentos](/curso-de-modificaciones-al-registro-sanitario-de-medicamentos), para los cambios de información, y [Registro Sanitario de Productos Fitoterapéuticos](/curso-de-registro-sanitario-de-productos-fitoterapeuticos), porque la Resolución 1896 de 2023 también los cubre.
+En Edvanta, el curso de [Etiquetado e Insertos de Medicamentos](/curso-de-etiquetado-e-insertos-de-medicamentos) (primera unidad gratis) es el punto de partida: la primera unidad es gratis y el curso completo con certificado cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Lo complementan [Modificaciones al Registro Sanitario de Medicamentos](/curso-de-modificaciones-al-registro-sanitario-de-medicamentos), para los cambios de información, y [Registro Sanitario de Productos Fitoterapéuticos](/curso-de-registro-sanitario-de-productos-fitoterapeuticos), porque la Resolución 1896 de 2023 también los cubre.
 
 | Curso | Plataforma | Enlace |
 |---|---|---|

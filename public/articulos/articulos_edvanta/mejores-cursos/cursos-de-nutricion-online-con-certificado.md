@@ -48,7 +48,7 @@ Para esa parte, los cursos de Edvanta (primera unidad gratis) complementan bien 
 - [Farmacología Endocrina](/curso-de-farmacologia-endocrina): tiroides, diabetes y otras hormonas.
 - [Registro Sanitario de Suplementos Dietarios](/curso-de-registro-sanitario-de-suplementos-dietarios): qué es legalmente un suplemento en Colombia y qué puede decir su etiqueta.
 
-El contenido completo de estos cursos se estudia gratis. La primera unidad es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+El contenido completo de estos cursos se estudia gratis. La primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ## Nutrición para tu propia salud
 

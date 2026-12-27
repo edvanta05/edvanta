@@ -51,8 +51,8 @@ export function empresaRouter() {
   }));
 
   router.get('/materiales', route(async (req, res) => {
-    const rows = await listMaterials(req.aula.db, miEmpresa(req));
-    res.json({ items: rows.map((r) => publicMaterial(r, { admin: true })) });
+    const rows = await listMaterials(req.aula.db, miEmpresa(req), { soloPublicados: true });
+    res.json({ items: rows.map((r) => publicMaterial(r)) });
   }));
 
   router.get('/solicitudes', route(async (req, res) => {

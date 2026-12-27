@@ -21,6 +21,7 @@ import Grupos, { GrupoDetalle } from './pages/admin/Grupos';
 import Importar from './pages/admin/Importar';
 import Participantes, { ParticipanteDetalle } from './pages/admin/Participantes';
 import { AulaSessionProvider, homeFor, RequireAula, useAulaSession } from './session';
+import { esDeInstitucion } from './institucion';
 import { Button } from './ui/Button';
 import { EmptyState, PageLoader } from './ui/States';
 import { ToastProvider } from './ui/Toast';
@@ -83,6 +84,7 @@ const Salas = lazy(() => import('./pages/Salas'));
 const Sala = lazy(() => import('./pages/Sala'));
 const Proyectos = lazy(() => import('./pages/Proyectos'));
 const Proyecto = lazy(() => import('./pages/Proyecto'));
+const Concurso = lazy(() => import('./pages/Concurso'));
 const Afiliados = lazy(() => import('./pages/Afiliados'));
 const AdminAfiliados = lazy(() => import('./pages/admin/Afiliados'));
 const AdminAfiliado = lazy(() => import('./pages/admin/Afiliados').then((m) => ({ default: m.AfiliadoDetalle })));
@@ -116,6 +118,7 @@ const TITLES = [
   [/^\/aula\/salas/, 'Salas de estudio'],
   [/^\/aula\/proyectos\/\d+/, 'Sala de proyecto'],
   [/^\/aula\/proyectos/, 'Salas de proyectos'],
+  [/^\/aula\/concurso/, 'Concurso de artículos'],
   [/^\/aula\/materiales/, 'Materiales de campo'],
   [/^\/aula\/empresa/, 'Mi equipo'],
   [/^\/aula\/afiliados/, 'Afiliados'],
@@ -185,6 +188,12 @@ function Home() {
   if (user.role === 'docente') return <Navigate to="/aula/docente" replace />;
   if (user.role === 'empresa') return <Navigate to="/aula/empresa" replace />;
   return <MarcoAula><MiAula /></MarcoAula>;
+}
+
+/** Lo del profesional por su cuenta: a una cuenta de institución la lleva a su inicio. */
+function SoloProfesional({ children }) {
+  const { user } = useAulaSession();
+  return esDeInstitucion(user) ? <Navigate to={homeFor(user)} replace /> : children;
 }
 
 function NotFoundInAula() {
@@ -303,13 +312,14 @@ export default function AulaApp() {
             <Route path="empresa" element={<RequireAula role="empresa"><Empresa /></RequireAula>} />
             <Route path="perfil" element={<Perfil />} />
             <Route path="perfil/:id" element={<PerfilDeColega />} />
-            <Route path="afiliados/*" element={<Afiliados />} />
+            <Route path="afiliados/*" element={<SoloProfesional><Afiliados /></SoloProfesional>} />
             <Route path="muro/estadisticas" element={<Estadisticas />} />
             <Route path="muro" element={<Muro />} />
             <Route path="salas" element={<Salas />} />
             <Route path="salas/:id" element={<Sala />} />
             <Route path="proyectos" element={<Proyectos />} />
             <Route path="proyectos/:id" element={<Proyecto />} />
+            <Route path="concurso" element={<Concurso />} />
           </Route>
 
           <Route element={<RequireAula><RoleShell /></RequireAula>}>

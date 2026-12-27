@@ -1,5 +1,5 @@
 {
-  "/img/clases/colirio-sin-conservante-contaminacion.webp": {
+  "/img/clases/contaminacion-de-un-colirio-sin-conservante-en-uso-diario.webp": {
     "alto": 424,
     "ancho": 739,
     "archivo": "life-15-01646-g005.jpg",
@@ -11,64 +11,64 @@
     "pmcid": "PMC12653081",
     "recorte": null
   },
-  "/img/clases/interferon-respuesta-antiviral.webp": {
-    "alto": 622,
-    "ancho": 778,
-    "archivo": "43556_2025_381_Fig3_HTML.jpg",
+  "/img/clases/diferencia-entre-el-interferon-alfa-2a-y-el-alfa-2b.webp": {
+    "alto": 203,
+    "ancho": 777,
+    "archivo": "40364_2022_415_Fig1_HTML.jpg",
     "credito": {
-      "fuente": "Wen C, Lan Q, Wang Y, et al. Mol Biomed. 2025;6:135, figura 3",
+      "fuente": "Xiong F, Wang Q, Wu GH, et al. Biomark Res. 2022;10:69, figura 1B",
       "licencia": "CC BY 4.0",
-      "url": "https://doi.org/10.1186/s43556-025-00381-5"
+      "url": "https://doi.org/10.1186/s40364-022-00415-y"
     },
-    "pmcid": "PMC12686292",
+    "pmcid": "PMC9472737",
+    "recorte": "0,640,777,843"
+  },
+  "/img/clases/esquemas-publicados-de-interferon-y-fluorouracilo-topicos.webp": {
+    "alto": 355,
+    "ancho": 794,
+    "archivo": "ijms-24-00713-g003.jpg",
+    "credito": {
+      "fuente": "Yeoh CHY, Lee JJR, Lim BXH, et al. Int J Mol Sci. 2022;24(1):713, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijms24010713"
+    },
+    "pmcid": "PMC9821412",
+    "recorte": "0,335,794,690"
+  },
+  "/img/clases/la-agitacion-desdobla-las-proteinas-en-solucion.webp": {
+    "alto": 617,
+    "ancho": 791,
+    "archivo": "pharmaceutics-14-02533-g005.jpg",
+    "credito": {
+      "fuente": "Akbarian M, Chen SH. Pharmaceutics. 2022;14(11):2533, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmaceutics14112533"
+    },
+    "pmcid": "PMC9699111",
     "recorte": null
   },
-  "/img/clases/interferon-senalizacion-jak-stat.webp": {
-    "alto": 377,
-    "ancho": 730,
-    "archivo": "ijms-26-11679-g003.jpg",
+  "/img/clases/medicion-de-la-lesion-al-inicio-y-a-los-15-dias.webp": {
+    "alto": 463,
+    "ancho": 694,
+    "archivo": "abo-85-02-0109-g01.jpg",
     "credito": {
-      "fuente": "Vorona K, Ryapolova A, Sokolova O, et al. Int J Mol Sci. 2025;26(23):11679, figura 3",
+      "fuente": "Vilaltella M, Huerva V. Arq Bras Oftalmol. 2022;85(2):109–14, figura 1",
       "licencia": "CC BY 4.0",
-      "url": "https://doi.org/10.3390/ijms262311679"
+      "url": "https://doi.org/10.5935/0004-2749.20220018"
     },
-    "pmcid": "PMC12691938",
+    "pmcid": "PMC11826566",
     "recorte": null
   },
-  "/img/clases/ossn-antes-y-despues-mmc-interferon.webp": {
-    "alto": 805,
-    "ancho": 650,
-    "archivo": "12886_2023_3092_Fig2_HTML.jpg",
+  "/img/clases/via-de-senal-del-interferon-alfa-2b-hasta-el-nucleo.webp": {
+    "alto": 796,
+    "ancho": 708,
+    "archivo": "40364_2022_415_Fig3_HTML.jpg",
     "credito": {
-      "fuente": "Alvarado-Castillo B, Santa Cruz-Pavlovich FJ, Gonzalez-Castillo C, et al. BMC Ophthalmol. 2023;23:335, figura 2",
+      "fuente": "Xiong F, Wang Q, Wu GH, et al. Biomark Res. 2022;10:69, figura 3",
       "licencia": "CC BY 4.0",
-      "url": "https://doi.org/10.1186/s12886-023-03092-z"
+      "url": "https://doi.org/10.1186/s40364-022-00415-y"
     },
-    "pmcid": "PMC10373405",
-    "recorte": null
-  },
-  "/img/clases/ossn-curva-de-resolucion-mmc-interferon.webp": {
-    "alto": 470,
-    "ancho": 669,
-    "archivo": "12886_2023_3092_Fig3_HTML.jpg",
-    "credito": {
-      "fuente": "Alvarado-Castillo B, Santa Cruz-Pavlovich FJ, Gonzalez-Castillo C, et al. BMC Ophthalmol. 2023;23:335, figura 3",
-      "licencia": "CC BY 4.0",
-      "url": "https://doi.org/10.1186/s12886-023-03092-z"
-    },
-    "pmcid": "PMC10373405",
-    "recorte": null
-  },
-  "/img/clases/prueba-de-la-punta-del-gotero.webp": {
-    "alto": 300,
-    "ancho": 763,
-    "archivo": "life-15-01646-g002.jpg",
-    "credito": {
-      "fuente": "Klang V, Brenner S, Grabner J, et al. Life (Basel). 2025;15(11):1646, figura 2",
-      "licencia": "CC BY 4.0",
-      "url": "https://doi.org/10.3390/life15111646"
-    },
-    "pmcid": "PMC12653081",
+    "pmcid": "PMC9472737",
     "recorte": null
   }
 }

@@ -146,9 +146,9 @@ describe('muro', () => {
 
 describe('salas de estudio', () => {
   let sala;
-  it('vienen seis salas sin nadie dentro ni mensajes', async () => {
+  it('vienen trece salas sin nadie dentro ni mensajes', async () => {
     const { items } = bien(await c('ana').get('/salas'));
-    expect(items).toHaveLength(6);
+    expect(items).toHaveLength(13);
     expect(items.every((s) => s.integrantes === 0 && !s.soyMiembro && s.imagen)).toBe(true);
   });
 

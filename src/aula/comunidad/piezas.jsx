@@ -101,13 +101,13 @@ export function Pestanas({ etiqueta, items, activa, alCambiar, className }) {
   };
   return (
     <div className={cx('tbs', className)} role="tablist" aria-label={etiqueta}>
-      {items.map(([clave, texto], i) => (
+      {items.map(([clave, texto, Icono], i) => (
         <button
           key={clave} type="button" role="tab" ref={(el) => { refs.current[i] = el; }}
           className={cx('tt', activa === clave && 'on')} aria-selected={activa === clave}
           tabIndex={activa === clave ? 0 : -1} onClick={() => alCambiar(clave)} onKeyDown={(e) => mover(e, i)}
         >
-          {texto}
+          {Icono && <Icono className="i" aria-hidden="true" />}{texto}
         </button>
       ))}
     </div>
@@ -118,12 +118,12 @@ export function Pestanas({ etiqueta, items, activa, alCambiar, className }) {
 export function Opciones({ etiqueta, items, valor, alCambiar, disabled }) {
   return (
     <div className="chs" role="group" aria-label={etiqueta}>
-      {items.map(([clave, texto]) => (
+      {items.map(([clave, texto, Icono]) => (
         <button
           key={clave || 'todo'} type="button" className={cx('ch', valor === clave && 'on')}
           aria-pressed={valor === clave} disabled={disabled} onClick={() => alCambiar(clave)}
         >
-          {texto}
+          {Icono && <Icono className="i" aria-hidden="true" />}{texto}
         </button>
       ))}
     </div>

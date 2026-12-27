@@ -133,7 +133,7 @@ export default function VisitaMedica() {
                 <div className="s2h">
                   <h2>Un curso por producto, no una charla</h2>
                   <p>
-                    Doce clases de treinta minutos, con caso inicial, lectura citada, figuras de artículos de acceso
+                    Doce clases con caso inicial, lectura citada, figuras de artículos de acceso
                     abierto, práctica y evaluación. El visitador estudia a su ritmo y la empresa ve el avance.
                   </p>
                 </div>
@@ -182,8 +182,8 @@ export default function VisitaMedica() {
                 <Puntos items={VISITA_MEDICA.paraQuien} />
               </div>
               <div>
-                <h2 className="cat-h3">Lo que no hacemos</h2>
-                <Puntos items={VISITA_MEDICA.noHacemos} />
+                <h2 className="cat-h3">Lo que decide tu laboratorio</h2>
+                <Puntos items={VISITA_MEDICA.decideElTitular} />
               </div>
             </div>
           </section>

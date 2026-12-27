@@ -334,7 +334,8 @@ En el catálogo, `estado` es `'revisado'` solo cuando no queda nada pendiente
 ## Venta y entrega
 
 - **Precio**: 100.000 COP por ebook (`PRECIO_EBOOK`, lo fijó Karla el
-  26-dic-2026). Un precio distinto va en `PRECIOS` (`slug → COP`). La fábrica
+  26-dic-2026). Un precio distinto va en `PRECIOS` (`slug → COP`): las
+  Flashcards de farmacología cuestan 50.000 COP (27-dic-2026). La fábrica
   escribe `api/lib/ebooks-a-la-venta.js` (generado: nombre para Mercado Pago,
   precio, colección y descripción), que es lo que cobra el servidor:
   `api/lib/catalog.js` lo consulta para todo id que no esté en su catálogo.

@@ -6,7 +6,7 @@ Datos clave:
 
 - Cinco escuelas para profesionales: Salud y Farmacia Clínica; Calidad y Producción Farmacéutica; Asuntos Regulatorios; Habilidades Blandas (oratoria, comunicación, negociación, inteligencia emocional, liderazgo y servicio al paciente); Marketing y Comunicación Farmacéutica.
 - Edvanta Contigo es la puerta para pacientes y cuidadores; su primera ruta es Feliz Sin Tiroides. Es educación, no atención clínica.
-- Los cursos propios se toman en el aula de Edvanta. La primera unidad de cada curso se prueba al inscribirse; el curso completo con certificado tiene precio de lista de COP 199.000, y quien lo compra al inscribirse o en sus primeros 7 días paga COP 60.000 en Colombia o COP 65.000 desde otros países (pago único con Mercado Pago en pesos, o con PayPal en dólares: USD 15 en oferta y USD 50 de lista). En los cursos asignados por una institución, el acceso y el certificado van incluidos.
+- Los cursos propios se toman en el aula de Edvanta. La primera unidad de cada curso se prueba al inscribirse; el curso completo con certificado cuesta de COP 60.000 a COP 120.000 según el nivel del curso si se compra al inscribirse o en los primeros 7 días (después, el precio de lista: de COP 86.000 a COP 171.000); algunos países de la región tienen descuento (pago único con Mercado Pago en pesos, o con PayPal en dólares a la TRM del día). En los cursos asignados por una institución, el acceso y el certificado van incluidos.
 - Los certificados se expiden en Medellín, llevan código EDV-XXXX-XXXX y QR, no se vencen (salvo revocación) y se verifican en https://edvanta.co/certificados.
 - Los cursos de Edvanta son educación informal según el Decreto 1075 de 2015 (art. 2.6.6.8): no otorgan títulos profesionales ni certificados de aptitud ocupacional.
 - Método: casos de estudio, quizzes ordenados según la taxonomía de Bloom, actividades con rúbrica, foros de bienvenida e interacción y un proyecto integrador por curso.
@@ -60,7 +60,7 @@ Monografías para profesionales de la salud, revisadas por una química farmacé
 63 cursos propios en línea, en español, para químicos farmacéuticos, regentes, profesionales de la salud y de la industria (y uno para pacientes). Cada curso tiene clases cortas, quices, un caso y un proyecto; se estudia a tu ritmo en el aula de Edvanta.
 
 - Al inscribirse, la persona prueba la primera unidad completa. El curso completo incluye todas las clases, quices, actividades con revisión docente, foros, acompañamiento por WhatsApp y certificado verificable.
-- Precio del curso completo con certificado: lista COP 199.000; quien lo compra al inscribirse o en sus primeros 7 días paga COP 60.000 en Colombia o COP 65.000 desde otros países (pago único con Mercado Pago en pesos, o con PayPal en dólares: USD 15 en oferta y USD 50 de lista).
+- Precio del curso completo con certificado, según el nivel del curso: COP 120.000 (especializado: calidad farmacéutica y registro ante el INVIMA), COP 100.000 (avanzado: asuntos regulatorios y farmacología), COP 80.000 (profesional) o COP 60.000 (esencial: cursos básicos), si se compra al inscribirse o en los primeros 7 días; después, el precio de lista (COP 171.000, 143.000, 114.000 u 86.000). Algunos países de la región tienen descuento. Pago único con Mercado Pago o PayPal.
 - Inscripción de cada curso: https://edvanta.co/<curso>/inscripcion. Catálogo completo: https://edvanta.co/cursos.
 
 ### Habilidades Blandas

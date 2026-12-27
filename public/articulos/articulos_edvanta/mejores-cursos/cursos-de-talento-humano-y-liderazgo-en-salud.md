@@ -33,7 +33,7 @@ Las herramientas de gestión funcionan solo si el líder sabe relacionarse con s
 - [Negociación y Persuasión](/curso-de-negociacion-y-persuasion)
 - [Oratoria](/curso-de-oratoria)
 
-La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ## Lo que cambia cuando pasas de lo técnico a dirigir
 
@@ -115,4 +115,4 @@ Es el conjunto de prácticas para implementar cambios en una organización con m
 
 ### ¿Los cursos de liderazgo de Edvanta tienen certificado?
 
-Sí. La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+Sí. La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).

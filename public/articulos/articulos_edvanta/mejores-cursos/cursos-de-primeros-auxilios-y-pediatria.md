@@ -58,7 +58,7 @@ Para formarte en el uso de medicamentos, los cursos de Edvanta (primera unidad g
 - [Farmacoterapia del Asma y la EPOC](/curso-de-farmacoterapia-del-asma-y-la-epoc): casos clínicos de control del asma.
 - [Farmacología Gastrointestinal](/curso-de-farmacologia-gastrointestinal): diarrea, vómito y rehidratación.
 
-La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000). Si eres auxiliar o regente, revisa también la guía de [cursos para regentes y auxiliares de farmacia](/articulos/cursos-para-regentes-y-auxiliares-de-farmacia).
+La primera unidad de cada curso es gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Si eres auxiliar o regente, revisa también la guía de [cursos para regentes y auxiliares de farmacia](/articulos/cursos-para-regentes-y-auxiliares-de-farmacia).
 
 ## Cómo estudiar primeros auxilios para recordarlo en una emergencia
 

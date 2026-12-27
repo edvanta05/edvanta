@@ -70,4 +70,15 @@ describe('imagen de la API', () => {
   it('los archivos que copia existen', () => {
     for (const origen of copiasAbsolutas().keys()) expect(existsSync(path.join(RAIZ, origen)), origen).toBe(true);
   });
+
+  it('el actualizador de EC2 reconstruye la API cuando cambia uno de esos archivos', () => {
+    // deploy/aws-ec2/actualizar.sh solo reconstruye si el cambio toca su
+    // lista. Una portada nueva cambia src/data/edvanta/heroesDePortada.js y
+    // nada más: sin él en la lista, la API seguía con el héroe viejo.
+    const guion = readFileSync(path.join(RAIZ, 'deploy', 'aws-ec2', 'actualizar.sh'), 'utf8');
+    const lista = new RegExp(/grep -qE '([^']+)'/.exec(guion)[1]);
+    const todos = [...copiasAbsolutas().keys(), ...necesariosFueraDeApi()];
+    const sinReconstruir = [...new Set(todos)].filter((archivo) => archivo.startsWith('src/') && !lista.test(archivo));
+    expect(sinReconstruir, 'Agrega el archivo a la lista de deploy/aws-ec2/actualizar.sh').toEqual([]);
+  });
 });

@@ -492,6 +492,17 @@
 :where(.pa) .vc p{max-width:46ch}
 :where(.pa) .ap .vc .lk{align-self:center;margin:0}
 :where(.pa) .rt .h0{margin-bottom:0}
+/* Capacitación de la institución (docs/aula/PROFESIONALES-E-INSTITUCIONES.md) */
+:where(.pa) .cap-r{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 18px;padding:0;list-style:none}
+:where(.pa) .cap-r li{display:flex;flex-direction:column;gap:3px;padding:14px 16px;border-radius:16px;background:#fff;border:1px solid #e3e5ef}
+:where(.pa) .cap-r b{display:flex;align-items:center;gap:6px;font:700 18px/1.2 Manrope,sans-serif;color:#1d2b45}
+:where(.pa) .cap-r b .i{width:18px;height:18px;color:#27747b}
+:where(.pa) .cap-r span{font-size:13.5px;color:#55667c}
+:where(.pa) .cap .h0 .lk .i{margin-right:4px}
+:where(.pa) .tl .lb:has(.i){display:inline-flex;align-items:center;gap:5px}
+:where(.pa) .tl .lb .i{width:15px;height:15px;flex:none}
+:where(.pa) .cap-n{margin:-8px 0 16px;font-size:14.5px;color:#55667c}
+@media (max-width:640px){:where(.pa) .cap-r{gap:8px}:where(.pa) .cap-r li{padding:10px 11px;border-radius:13px}:where(.pa) .cap-r b{font-size:15px}:where(.pa) .cap-r b .i{width:15px;height:15px}:where(.pa) .cap-r span{font-size:12px;line-height:1.3}}
 :where(.pa) .rt ol{display:grid;grid-template-columns:repeat(4,1fr);margin-top:8px}
 :where(.pa) .rt li{position:relative;padding-top:58px;font-size:15px}
 :where(.pa) .rt li:before{content:"";position:absolute;top:21px;left:0;right:0;height:3px;background:#dfe0ec}

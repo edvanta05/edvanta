@@ -1,271 +1,333 @@
 /**
- * Unidad 4, clase 1. Biosimilares y comparabilidad: qué significa para la
+ * Unidad 4, clase 10. Biosimilares y comparabilidad: qué significa para la
  * liraglutida.
  *
- * Leídos en PMC: Mai y otros, 2021, resumen, métodos de inmunogenicidad y
- * límites, con su figura 2; Esteghamati y otros, 2023, resumen, tamaño de
- * muestra, inmunogenicidad y límites; Mascarenhas-Melo y otros, 2024, partes
- * de definición, genéricos, trazabilidad y nocebo, con su figura 2; Kopp y
- * otros, 2026, resumen, afiliaciones y límites; Teli y otros, 2026, resumen y
- * parte regulatoria. En CIMA: la ficha europea de la liraglutida para
- * diabetes, secciones 2 y 4.4.
+ * Leídos completos: el Decreto 1782 de 2014 y la Resolución 4490 de 2016, con
+ * la Resolución 553 de 2017 que la modificó, en el normograma del INVIMA; las
+ * guías de la OMS para evaluar biosimilares, anexo 3 del informe técnico 1043;
+ * la sección 2 y el apartado de trazabilidad de la ficha técnica europea de la
+ * liraglutida para diabetes tipo 2. En PMC: Mascarenhas-Melo y otros, 2024,
+ * con sus figuras 2 y 4; Liu y otros, 2023, con su figura 3; De Groot y otros,
+ * 2025. Resúmenes completos de Esteghamati y otros, Krishnan y otros, Tang y
+ * otros, y Kim y otros en PubMed.
  *
- * El Decreto 1782 de 2014 y la Resolución 1896 de 2023 se citan por la lectura
- * que ya hicieron las clases de marketing farmacéutico y de asuntos
- * regulatorios de este repositorio. No se volvieron a abrir para esta clase.
+ * La clase no afirma cómo clasifica el INVIMA cada liraglutida que llega al
+ * país: eso lo dice el registro sanitario de cada producto. Los productos de
+ * los ensayos citados se nombran por el país donde se estudiaron, sin marca.
  *
- * La clase no dice qué liraglutidas tienen registro en Colombia: no se
- * consultó el registro del Invima.
- *
- * Patricia y el jefe de farmacia son ficticios.
+ * Julián y la endocrinóloga de esta clase son ficticios.
  */
-import { MAI, MASCARENHAS, FICHA_DIABETES, TELI, ESTEGHAMATI, DEC1782, KOPP, RES1896 } from './fuentes.mjs';
+import {
+  MASCARENHAS, OMS_BIOSIMILARES, DEC1782, RES4490, EMA_DIABETES,
+  LIU_BIOEQUIVALENCIA, TANG, DE_GROOT, KIM_MAPEO, ESTEGHAMATI, KRISHNAN,
+} from './fuentes.mjs';
+import { BIOSIMILARES } from './presentaciones.mjs';
 
 export default {
   titulo: 'Biosimilares y comparabilidad: qué significa para la liraglutida',
   estiloCitas: 'vancouver',
   duracion: 30,
   bienvenida: {
-    texto: 'Te damos la bienvenida a la décima clase del Curso de liraglutida para visitadores médicos. Empieza la última unidad, la de comunicación responsable. Hoy vas a aprender qué es un biosimilar, cómo se demuestra que se parece a su referencia y qué exige la norma colombiana. Con eso vas a poder responder una de las preguntas más incómodas de la visita: si es lo mismo.',
+    texto: 'Te damos la bienvenida a la décima clase del Curso de liraglutida para visitadores médicos. Con ella empieza la última unidad, dedicada a comunicar con responsabilidad. Hoy vas a entender qué es un biosimilar y por qué no es un genérico. Vas a ver cómo evalúa el INVIMA un medicamento biológico. Y vas a saber por qué el lote de cada pluma importa tanto.',
   },
-  objetivo: 'Al terminar vas a poder explicar qué es un biosimilar, cómo se evalúa en Colombia y por qué importa registrar el nombre y el lote.',
+  objetivo: 'Al terminar vas a poder explicar qué es un biosimilar, cómo se evalúa en Colombia y por qué importa la trazabilidad del lote.',
   gancho: {
-    titulo: '¿Es lo mismo?',
-    texto: 'Patricia presenta una liraglutida biosimilar en un hospital de Manizales. El jefe de farmacia la escucha y le hace una sola pregunta: ¿es lo mismo que la original? Si ella dice que sí, exagera. Si dice que no, siembra una duda que quizá no se sostiene. Patricia respira y pide un minuto. Hay una tercera respuesta, y es la correcta.',
+    titulo: 'La caja que trajo el paciente',
+    texto: 'Julián visita consultorios de endocrinología en Bucaramanga. Una tarde, una endocrinóloga le muestra la caja de otra liraglutida que le trajo un paciente. Cuesta menos que la que ella conoce. Le pregunta sin rodeos si es un genérico y si es lo mismo. Julián siente la tentación de responder rápido. Pero un sí o un no, sin más, puede ser falso. Hoy vas a aprender lo que él necesita saber para contestar bien.',
   },
   ilustraciones: [
     {
-      tipo: 'revista', despuesDe: 0, src: '/img/clases/biosimilar-liraglutida-concentracion-en-sangre.webp', ancho: 672, alto: 364,
-      credito: { fuente: 'Mai G, Fan L, Li M, et al. Front Pharmacol. 2021;11:610880, figura 2', url: 'https://doi.org/10.3389/fphar.2020.610880', licencia: 'CC BY 4.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
-      alt: 'Gráfico de líneas con la concentración de liraglutida en la sangre durante 72 horas. Las dos curvas suben juntas, llegan al máximo cerca de las 12 horas y bajan casi superpuestas. La del candidato a biosimilar queda un poco más alta en el pico.',
-      pie: 'Concentración en la sangre después de una dosis de 0,6 mg. La línea continua es un candidato a biosimilar y la punteada es la referencia. Las curvas son muy parecidas, no idénticas [1].',
+      tipo: 'revista', despuesDe: 0, src: '/img/clases/requisitos-de-datos-de-un-biosimilar-y-del-producto-de-referencia.webp', ancho: 767, alto: 219,
+      credito: { fuente: 'Mascarenhas-Melo F, Diaz M, Gonçalves MBS, et al. Pharmaceuticals (Basel). 2024;17(2):235, figura 2', url: 'https://doi.org/10.3390/ph17020235', licencia: 'CC BY 4.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
+      alt: 'Esquema de dos filas. Arriba, el biológico original pasa de los estudios de calidad a estudios no clínicos y a estudios clínicos de seguridad, eficacia, farmacocinética, farmacodinamia e inmunogenicidad. Abajo, el biosimilar hace estudios comparativos de calidad, comparativos no clínicos y comparativos clínicos. Las dos filas terminan en la gestión de riesgos.',
+      pie: 'Los datos que pide un biológico nuevo y los que pide un biosimilar. El biosimilar pone el peso en comparar con el producto de referencia, desde la calidad hasta la clínica [1].',
     },
     {
-      tipo: 'revista', despuesDe: 2, src: '/img/clases/biosimilar-evidencia-frente-a-referencia.webp', ancho: 767, alto: 219,
-      credito: { fuente: 'Mascarenhas-Melo F, Diaz M, Gonçalves MBS, et al. Pharmaceuticals (Basel). 2024;17(2):235, figura 2', url: 'https://doi.org/10.3390/ph17020235', licencia: 'CC BY 4.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
-      alt: 'Dos filas de recuadros. La fila verde es el biológico de referencia: calidad, estudios no clínicos y estudios clínicos. La fila amarilla es el biosimilar: calidad, y luego estudios comparativos de calidad, no clínicos y clínicos. Las dos terminan en gestión del riesgo.',
-      pie: 'En verde, lo que presenta el biológico de referencia. En amarillo, lo del biosimilar: añade una comparación de calidad y todos sus estudios son comparativos [2].',
+      tipo: 'revista', despuesDe: 2, src: '/img/clases/incertidumbre-residual-en-las-etapas-de-comparabilidad.webp', ancho: 750, alto: 573,
+      credito: { fuente: 'Mascarenhas-Melo F, Diaz M, Gonçalves MBS, et al. Pharmaceuticals (Basel). 2024;17(2):235, figura 4', url: 'https://doi.org/10.3390/ph17020235', licencia: 'CC BY 4.0', cambios: 'Sin cambios en la figura; se convirtió a formato web.' },
+      alt: 'Gráfico con un eje vertical de incertidumbre residual y un eje horizontal de etapas de comparabilidad. La etapa 1, comparabilidad analítica, está arriba a la izquierda. La etapa 2, no clínica, en el centro. La etapa 3, clínica, abajo a la derecha.',
+      pie: 'Cada etapa del ejercicio de comparabilidad reduce la incertidumbre que queda. Los estudios clínicos resuelven lo que las etapas anteriores no aclararon [1].',
+    },
+    {
+      tipo: 'revista', despuesDe: 4, src: '/img/clases/bioequivalencia-de-una-liraglutida-con-la-de-referencia.webp', ancho: 372, alto: 217,
+      credito: { fuente: 'Liu C, Xu H, Yuan F, et al. Front Pharmacol. 2023;14:1326865, figura 3', url: 'https://doi.org/10.3389/fphar.2023.1326865', licencia: 'CC BY 4.0', cambios: 'Se recortó el panel C de la figura y se convirtió a formato web.' },
+      alt: 'Tres líneas horizontales con un punto en el centro de cada una: concentración máxima, área bajo la curva hasta la última muestra y área extrapolada al infinito. Los tres puntos quedan cerca de 103 por ciento y sus intervalos caben entre las líneas punteadas de 80 y 125 por ciento.',
+      pie: 'Bioequivalencia de una liraglutida fabricada en la bacteria Escherichia coli frente al producto de referencia, en 36 voluntarios sanos. Los intervalos de confianza del 90 % quedaron entre 80 y 125 % [6].',
     },
   ],
   activacion: [
-    { pregunta: 'Dos panaderos usan la misma receta de masa madre. ¿Les sale el mismo pan?', respuesta: 'Muy parecido, pero no idéntico, porque la masa está viva. Con los medicamentos producidos en células ocurre algo similar.' },
-    { pregunta: '¿Qué te haría confiar en que dos panes alimentan igual?', respuesta: 'Compararlos con pruebas: composición, peso y efecto. Esa es la idea de la comparabilidad.' },
+    { pregunta: '¿Un biosimilar es lo mismo que un genérico?', respuesta: 'No. Un genérico demuestra que su molécula es igual y que es bioequivalente. Para un biológico eso no basta: la OMS pide un ejercicio completo de comparabilidad [2].' },
+    { pregunta: 'Si dos plumas dicen liraglutida, ¿da igual cuál se anote en la historia clínica?', respuesta: 'No. Para un biológico se registra el nombre del producto y el lote. Sin esos datos no se puede saber qué producto recibió el paciente [2,5].' },
   ],
   objetivos: [
-    'Diferenciar un biosimilar de un genérico y de una copia sin comparación.',
-    'Explicar cómo se demuestra la comparabilidad y leer sus resultados con la liraglutida.',
-    'Describir las tres rutas que define la norma colombiana para los biológicos.',
-    'Justificar por qué se registran el nombre comercial y el número de lote.',
+    'Diferenciar un biosimilar de un genérico y explicar qué es un producto de referencia.',
+    'Describir las etapas del ejercicio de comparabilidad y lo que aporta cada una.',
+    'Explicar cómo evalúa el INVIMA un medicamento biológico según el Decreto 1782 de 2014.',
+    'Interpretar la evidencia publicada de otras liraglutidas sin extrapolarla a un producto distinto.',
+    'Explicar por qué el nombre del producto, el fabricante y el lote deben quedar registrados.',
   ],
   conceptos: [
-    { icono: 'Atom', termino: 'Biológico de referencia', definicion: 'El medicamento ya autorizado con el que se compara el biosimilar. También se le llama innovador u original.' },
-    { icono: 'Shuffle', termino: 'Biosimilar', definicion: 'Biológico muy similar a su referencia, que lo demuestra paso a paso en calidad, seguridad y eficacia. No es una copia idéntica ni un genérico [2].' },
-    { icono: 'Scale', termino: 'No inferioridad', definicion: 'Diseño que busca probar que un tratamiento no es peor que otro más allá de un margen fijado de antemano.' },
-    { icono: 'ShieldCheck', termino: 'Inmunogenicidad', definicion: 'Capacidad de un medicamento de provocar una respuesta de las defensas, como la aparición de anticuerpos contra él.' },
+    { icono: 'Award', termino: 'Producto de referencia', definicion: 'Biológico aprobado con un expediente completo de calidad, seguridad y eficacia. Es el comparador de un biosimilar [2].' },
+    { icono: 'Layers', termino: 'Biosimilar', definicion: 'Producto biológico que demostró ser altamente similar a un producto de referencia ya aprobado, en calidad, seguridad y eficacia [2].' },
+    { icono: 'Microscope', termino: 'Ejercicio de comparabilidad', definicion: 'Comparación escalonada y secuencial, desde la caracterización del principio activo hasta la fase clínica [3].' },
+    { icono: 'ShieldCheck', termino: 'Inmunogenicidad', definicion: 'Capacidad de un medicamento de provocar una respuesta inmune, como anticuerpos contra el fármaco [4].' },
+    { icono: 'Tag', termino: 'Trazabilidad', definicion: 'Poder identificar qué producto y qué lote recibió un paciente. La ficha pide registrar el nombre y el lote [5].' },
   ],
   mapa: {
-    centro: 'Similar y demostrado',
+    centro: 'Biosimilares de liraglutida',
     ramas: [
-      { titulo: 'Qué es', icono: 'Atom', nodos: ['Hecho en células vivas', 'Muy similar', 'No es un genérico'] },
-      { titulo: 'Cómo se prueba', icono: 'Search', nodos: ['Estructura y función', 'Concentración en sangre', 'Eficacia y seguridad', 'Anticuerpos'] },
-      { titulo: 'Qué pide Colombia', icono: 'Scale', nodos: ['Decreto 1782 de 2014', 'Tres rutas', 'Mismo rigor'] },
-      { titulo: 'Qué se vigila', icono: 'ClipboardCheck', nodos: ['Nombre comercial', 'Número de lote', 'Farmacovigilancia activa'] },
+      { titulo: 'Qué es', icono: 'Layers', nodos: ['Altamente similar', 'No es un genérico', 'Producto de referencia'] },
+      { titulo: 'Comparabilidad', icono: 'Microscope', nodos: ['Calidad', 'Etapa no clínica', 'Etapa clínica'] },
+      { titulo: 'En Colombia', icono: 'Landmark', nodos: ['Decreto 1782 de 2014', 'Tres rutas', 'Guía de inmunogenicidad'] },
+      { titulo: 'Evidencia', icono: 'BarChart3', nodos: ['Bioequivalencia', 'No inferioridad en HbA1c', 'Cada producto, su evidencia'] },
+      { titulo: 'Trazabilidad', icono: 'Tag', nodos: ['Nombre del producto', 'Fabricante', 'Lote'] },
     ],
   },
   secciones: [
     {
-      titulo: 'Por qué no se habla de genérico',
+      titulo: 'Por qué un biológico no se copia como un genérico',
       parrafos: [
-        'Un genérico contiene una molécula pequeña hecha por síntesis química. Se puede fabricar igual en dos plantas distintas. Un biológico sale de células vivas, y siempre tiene una variabilidad natural [2]. Incluso dos lotes del mismo fabricante varían un poco.',
-        'La liraglutida de referencia es un biológico. Se produce con tecnología de ADN recombinante en una levadura, la misma especie que se usa para hacer pan [3]. Por eso su versión de otro laboratorio no se evalúa con las reglas de una tableta genérica.',
-        'La liraglutida tiene una particularidad. Es un péptido corto, y hoy también se puede fabricar por síntesis química. En la Unión Europea, una versión sintética que toma como referencia un biológico en general no usa la vía de los biosimilares, sino la de genéricos o una mixta [4].',
-        'La consecuencia para ti es sencilla. No todo lo que contiene liraglutida es un biosimilar. Antes de usar esa palabra, confirma con el área regulatoria cómo se fabrica el producto y por qué ruta se registró.',
+        'Un genérico de síntesis química se aprueba con dos pruebas centrales. Demuestra que su molécula es la misma y que es bioequivalente al producto de referencia. Con eso se infiere que tendrá el mismo efecto terapéutico [2].',
+        'La OMS dice que ese camino no sirve para los biosimilares. Los productos biológicos suelen ser proteínas grandes y complejas. Son más difíciles de caracterizar y de fabricar que una molécula pequeña [2]. Por eso un biosimilar no es un genérico.',
+        'La OMS define el biosimilar como un producto biológico que demostró ser altamente similar a un producto de referencia ya aprobado. La similitud se demuestra en calidad, seguridad y eficacia [2]. El producto de referencia debe haberse aprobado con un expediente completo. Y el biosimilar debe tener la misma posología y la misma vía de administración [2].',
+        'La liraglutida de referencia es un análogo del GLP-1 humano. Se produce con tecnología de ADN recombinante en la levadura Saccharomyces cerevisiae [5]. Por eso su ficha pide registrar con claridad el nombre y el lote del producto aplicado [5].',
+        'En Colombia, el Decreto 1782 de 2014 define los medicamentos biológicos como los derivados de organismos o células vivas o de sus partes. A los que se obtienen por ADN recombinante, transgénesis o hibridomas los llama biotecnológicos [3]. El mismo decreto define el medicamento de referencia: el autorizado por el INVIMA o por otra agencia de referencia con un expediente completo [3].',
       ],
     },
     {
-      titulo: 'Cómo se demuestra que son similares',
+      titulo: 'La comparabilidad, paso a paso',
       parrafos: [
-        'La comparación avanza por escalones. Primero se comparan la estructura y la función de la molécula en el laboratorio. Después vienen los estudios no clínicos. Al final están los estudios en personas [2].',
-        'El objetivo también cambia. El producto original debe probar que funciona. El biosimilar debe probar que se comporta como el original, con eficacia, seguridad e inmunogenicidad similares [2]. No repite toda la historia: se apoya en la que ya existe.',
-        'Piensa en un músico que audiciona para reemplazar a otro en la orquesta. Nadie le pide que demuestre que la sinfonía es buena. Le piden que la toque igual de bien, compás por compás.',
-        'De ahí sale un malentendido frecuente. Un médico puede decir que el biosimilar tiene pocos ensayos clínicos. Es cierto, y es así por diseño. La mayor parte de la evidencia está en la comparación analítica, que casi nunca llega a la visita.',
-        'Si te piden esa parte, no la resumas de memoria. Pide a tu área médica el dossier técnico que se pueda compartir. Un jefe de farmacia sabe leer una comparación de calidad, y agradece que se la muestren.',
+        'Todo empieza por conocer a fondo el producto de referencia. Después viene el ejercicio de comparabilidad, con métodos analíticos sensibles y complementarios entre sí. Busca demostrar similitud estructural, funcional y clínica [2].',
+        'El Decreto 1782 lo describe como un proceso escalonado y secuencial. Va desde la caracterización del principio activo hasta las fases preclínica y clínica. Las diferencias que aparezcan deben explicarse y justificarse, y la Sala Especializada del INVIMA evalúa su relevancia clínica [3].',
+        'La lógica es reducir la duda en cada etapa. Si la calidad y la función son muy parecidas, queda poca incertidumbre para la etapa clínica [1]. La OMS acepta que un ensayo comparativo de eficacia puede no ser necesario si las etapas anteriores ya dieron suficiente evidencia [2].',
+        'Cuando se hace un ensayo clínico comparativo, la OMS prefiere el diseño de equivalencia. Acepta el de no inferioridad si se justifica. En cualquier caso, el margen debe definirse antes del estudio y justificarse por su relevancia clínica [2].',
+        'La inmunogenicidad tiene un lugar propio. Para un medicamento de uso crónico, la OMS considera aceptables en general seis meses de datos para descartar una inmunogenicidad excesiva [2]. La guía colombiana recuerda que, en general, la vía subcutánea se asocia con más inmunogenicidad que la intramuscular o la intravenosa [4].',
       ],
     },
     {
-      titulo: 'Qué se ha visto con la liraglutida',
+      titulo: 'Cómo evalúa el INVIMA un medicamento biológico',
       parrafos: [
-        'El primer tipo de estudio compara la concentración en la sangre. En uno de ellos, 38 hombres sanos recibieron una dosis de cada producto. El pico del candidato fue el 113,5 % del de la referencia, y la exposición total, cerca del 107 % [1].',
-        '¿Es mucha diferencia? El criterio no mira solo ese número. Exige que el intervalo de confianza del 90 % quede entre 80 % y 125 %. Los tres parámetros quedaron dentro, y no aparecieron anticuerpos contra el medicamento [1]. El estudio solo incluyó hombres, y los autores lo reconocen como límite [1].',
-        'El segundo tipo compara el efecto en pacientes. Un ensayo doble ciego de Irán asignó al azar a 300 adultos con diabetes tipo 2. Recibieron 1,8 mg al día del biosimilar o de la referencia durante 26 semanas [5].',
-        'La hemoglobina glicosilada bajó 1,76 puntos con el biosimilar y 1,59 con la referencia. La diferencia fue de menos 0,18, con un intervalo de menos 0,5 a 0,15 [5]. El margen fijado era 0,4. Como el límite superior no lo pasó, el biosimilar cumplió la no inferioridad.',
-        'Mira también lo que falta. En el análisis principal quedaron 235 de los 300 participantes, y la pandemia aumentó los retiros. El tamaño no permite comparar eventos raros [5]. Y cada estudio habla de un producto. Sus resultados no se le prestan a otra liraglutida.',
+        'La evaluación farmacológica es función exclusiva de la Sala Especializada de Medicamentos y Productos Biológicos del INVIMA. Revisa la eficacia y la seguridad, y dentro de la seguridad incluye la inmunogenicidad [3].',
+        'El decreto ofrece tres rutas: la del expediente completo, la de la comparabilidad y la abreviada de comparabilidad. El estándar no cambia con la ruta: la Sala debe evaluar con el mismo rigor en las tres [3].',
+        'Hay información que se pide en todas las rutas. Incluye el proceso y el lugar de producción, el sistema de expresión, la identidad, la potencia, las propiedades fisicoquímicas, la actividad biológica y la pureza. También las pruebas de inmunogenicidad y un plan de gestión de riesgo [3].',
+        'En la ruta de comparabilidad, el producto de referencia puede venir de otra agencia. El decreto acepta, entre otras, la EMA, la ANVISA, la ANMAT y los países de alta vigilancia sanitaria de la OCDE [3]. La ruta abreviada solo aplica a principios activos bien caracterizados, con mucha experiencia clínica y farmacovigilancia robusta [3].',
+        'La Resolución 4490 de 2016 adoptó la guía de inmunogenicidad. Dice que la extensión de los estudios clínicos de inmunogenicidad depende de cuán similar es el producto en lo fisicoquímico y lo funcional. También obliga al titular a vigilar después de la venta los eventos ligados a la inmunogenicidad, incluidos los anticuerpos antifármaco [4]. La guía rige desde el 19 de agosto de 2017 [4].',
+        'Un detalle útil para el visitador está en el artículo 19. El número de registro sanitario de un biológico lleva las letras MB, y el de un biotecnológico, MBT [3].',
       ],
     },
     {
-      titulo: 'Tres rutas y un solo estándar en Colombia',
+      titulo: 'Tres maneras de fabricar una liraglutida',
       parrafos: [
-        'El Decreto 1782 de 2014 fija cómo se evalúan los biológicos en el trámite del registro. Define tres rutas [6]. La del expediente completo pide estudios propios. La de comparabilidad pide un ejercicio escalonado frente a una referencia.',
-        'La tercera es la abreviada de comparabilidad. Solo procede si el principio activo está bien caracterizado y tiene un perfil de seguridad y eficacia muy documentado. También exige amplia experiencia clínica y buena información de farmacovigilancia [6].',
-        'La palabra abreviada confunde. No significa que se exija menos. El estándar de calidad, seguridad y eficacia es el mismo en las tres rutas [6]. Lo que cambia es el tipo de pruebas con que se llega a él.',
-        'Todos los solicitantes presentan pruebas de identidad, potencia, pureza e inmunogenicidad, además de un plan de gestión del riesgo [6]. Si un médico pregunta por qué ruta se aprobó tu producto, no improvises. Llévale la respuesta de tu área regulatoria.',
+        'La liraglutida de referencia se fabrica con ADN recombinante en levadura [5]. No es la única forma. Un estudio chino de 2023 evaluó una liraglutida que produce la cadena del péptido en la bacteria Escherichia coli. Después le agrega la cadena de ácido graso en el laboratorio [6].',
+        'Ese producto se comparó con el de referencia en 36 voluntarios sanos, con una sola dosis de cada uno. Las concentraciones fueron casi iguales: la razón fue de 103,73 % para la concentración máxima y de 103,01 % para el área bajo la curva. Los intervalos de confianza del 90 % quedaron entre 80 y 125 % [6]. Según los autores, se aprobó en China en marzo de 2023 [6].',
+        'La tercera vía es la síntesis química del péptido. En Estados Unidos, una liraglutida genérica sintética recibió la aprobación provisional de la FDA el 21 de junio de 2024 [7]. Allí, la guía para genéricos de péptidos sintéticos menciona de forma expresa a la liraglutida [8].',
+        'La FDA exige un control estricto de impurezas. Toda impureza propia del genérico entre 0,1 y 0,5 % del principio activo debe evaluarse por su riesgo inmunogénico. También la que supere el nivel del producto de referencia. Y exige al menos dos métodos complementarios [8].',
+        'La investigación reciente apoya esos controles. Un método de mapeo de péptidos por espectrometría de masas permitió demostrar que la secuencia sintética era igual a la recombinante [9]. Un ensayo con células inmunes de sangre humana no encontró diferencias significativas de inmunogenicidad innata entre una liraglutida sintética y la recombinante [7].',
+        'Cómo clasifica el INVIMA cada liraglutida que llega al país lo dice su registro sanitario. El visitador no lo supone ni lo deduce del precio. Lo lee.',
       ],
     },
     {
-      titulo: 'El lote no es un detalle',
+      titulo: 'Lo que muestran los ensayos de biosimilares',
       parrafos: [
-        'Imagina que tres pacientes del mismo hospital reportan una reacción inesperada. Si en la historia clínica solo dice liraglutida, nadie sabe si usaron el mismo producto. Si aparecen el nombre comercial y el lote, la investigación puede empezar ese día.',
-        'La ficha europea lo pide de forma expresa: registrar el nombre y el número de lote del medicamento administrado [3]. Sin embargo, una revisión advierte que la mayoría de los médicos reporta solo la marca y olvida el lote [2].',
-        'En Colombia, el titular de un biológico debe tener un programa de farmacovigilancia activa y entregar informes periódicos de seguridad al Invima [6]. Ese programa solo sirve si los datos llegan completos. Ahí puedes ayudar en cada visita, con una pregunta corta sobre dónde se anota el lote.',
-        'El registro protege a todos los productos, no solo al nuevo. También el original puede cambiar de planta o de proceso a lo largo de los años.',
-        '¿Y si el hospital quiere cambiar a sus pacientes de un producto al otro? El intercambio sigue siendo uno de los temas que más se discuten con los biosimilares [2]. No prometas que se puede hacer sin más. Esa decisión es del médico y del comité de la institución, con las reglas del país. Si el cambio se hace, la fecha, el nombre y el lote deben quedar escritos.',
+        'Dos ensayos de fase 3 compararon biosimilares de liraglutida con el producto de referencia en diabetes tipo 2. Los dos usaron un diseño de no inferioridad, con un margen de 0,4 puntos de HbA1c fijado antes de empezar [10,11].',
+        'En Irán, 300 adultos con diabetes mal controlada recibieron el biosimilar o el producto de referencia, 1,8 mg al día durante 26 semanas. La HbA1c bajó 1,76 puntos con el biosimilar y 1,59 con el de referencia. La diferencia fue de menos 0,18, y su intervalo de confianza no cruzó el margen. Ningún paciente desarrolló anticuerpos contra la liraglutida [10].',
+        'En India, el ensayo duró 24 semanas. La HbA1c bajó 1,09 puntos con el biosimilar y 1,04 con el de referencia. El límite superior del intervalo quedó por debajo del margen de 0,4, con una p de 0,0003. La seguridad fue comparable [11].',
+        'Estos resultados enseñan cómo se demuestra la similitud clínica: con un margen definido antes y justificado [2]. Pero tienen un límite claro. Cada resultado pertenece al producto que se estudió. No se puede usar el ensayo de un biosimilar para respaldar otro producto, aunque tenga el mismo nombre genérico.',
       ],
     },
     {
-      titulo: 'Cómo hablar de un biosimilar sin exagerar',
+      titulo: 'Trazabilidad: el nombre y el lote',
       parrafos: [
-        'La respuesta que buscaba Patricia tiene tres partes. No es idéntico, porque ningún biológico lo es. Es muy similar, y eso se demostró con estas pruebas. Y se sigue vigilando después de salir al mercado.',
-        'Hay que cuidar también lo que se dice del otro. Un estudio de 2026 encontró impurezas distintas y menor estabilidad física en versiones de liraglutida diferentes a la original [7]. Es un dato serio. Pero fue un trabajo de laboratorio, con pocas muestras y hecho por el fabricante del producto original [7]. No midió daño en pacientes.',
-        'Ese ejemplo sirve en las dos direcciones. Quien vende el original no debe usarlo para asustar. Quien vende el biosimilar no debe esconderlo. La norma colombiana exige que la promoción sea precisa, equilibrada, honesta, objetiva y completa [8].',
-        'El miedo también tiene efectos. Un paciente que espera lo peor puede sentirse peor, aunque el medicamento funcione. Se llama efecto nocebo, y se ha descrito con los biosimilares [2]. A veces basta con que asocie un precio bajo con un producto que no sirve [2]. Una frase descuidada en el consultorio puede provocarlo.',
+        'La ficha de la liraglutida lo dice en su apartado de trazabilidad. Para mejorar la trazabilidad de los biológicos, se deben registrar con claridad el nombre y el lote del producto administrado [5].',
+        'La OMS explica por qué. Un biosimilar suele tener el mismo nombre genérico que su producto de referencia. Además del nombre genérico, el reporte de una reacción adversa con cualquier biológico debe incluir el nombre comercial, el fabricante y el lote [2]. El lote es parte de la información de producción y es crítico cuando aparece un problema con un producto [2].',
+        'El Decreto 1782 pide lo mismo desde otro ángulo. El titular de un biológico debe tener un plan de gestión de riesgos y farmacovigilancia activa. Además, debe incorporar una tecnología que permita identificar el producto en cualquier punto de la cadena de distribución [3].',
+        'La OMS deja a cada autoridad nacional las reglas sobre intercambio y sustitución entre biosimilares y producto de referencia [2]. El visitador no promueve cambios de un producto a otro. Esa decisión es del médico, dentro de lo que permitan las normas.',
+        'Vuelve a Bucaramanga. Julián no dice que es igual ni que es peor. Explica que una liraglutida distinta a la de referencia debe demostrar su similitud en el registro sanitario. Ofrece revisar con ella el registro de ese producto. Y le recuerda que, si el paciente cambia de producto, conviene anotar el nombre y el lote de cada uno.',
       ],
     },
   ],
   figuras: [
     {
-      tipo: 'tabla', despuesDe: 1, titulo: 'Genérico, biosimilar y versión sintética',
-      alt: 'Tabla que compara un genérico, un biosimilar y una versión sintética de un péptido según su origen, lo que demuestran y lo que conviene decir.',
-      columnas: ['Tipo', 'De dónde sale', 'Qué demuestra', 'Cómo nombrarlo'],
+      tipo: 'tabla', despuesDe: 1, titulo: 'Genérico de síntesis química y biosimilar',
+      alt: 'Tabla de tres columnas que compara un genérico de síntesis química con un biosimilar en cuatro aspectos: la molécula, lo que se demuestra, los estudios clínicos y el nombre.',
+      columnas: ['Aspecto', 'Genérico de síntesis química', 'Biosimilar'],
       filas: [
-        ['Genérico', 'Síntesis química de una molécula pequeña', 'Mismo principio activo y, cuando se exige, bioequivalencia', 'Genérico'],
-        ['Biosimilar', 'Células vivas', 'Alta similitud con una referencia, paso a paso', 'Biosimilar'],
-        ['Péptido sintético', 'Síntesis química de un péptido', 'Depende del país y de la ruta', 'Como lo diga su registro'],
+        ['La molécula', 'Pequeña y fácil de caracterizar', 'Grande, compleja y más difícil de caracterizar [2]'],
+        ['Lo que se demuestra', 'Molécula igual y bioequivalencia [2]', 'Similitud alta en calidad, seguridad y eficacia [2]'],
+        ['Estudios clínicos', 'Por lo general, solo bioequivalencia [2]', 'Comparativos; su extensión depende de la incertidumbre que quede [2]'],
+        ['El nombre', 'Mismo nombre genérico', 'Suele tener el mismo nombre genérico; se identifica por su nombre comercial [2]'],
       ],
-      fuente: 'Mascarenhas-Melo y otros, 2024 [2], y Teli y otros, 2026 [4].',
+      fuente: 'Guías de la OMS para evaluar biosimilares, 2022 [2].',
     },
     {
-      tipo: 'grafico', despuesDe: 3, titulo: 'Cuánto bajó la hemoglobina glicosilada en 26 semanas',
-      alt: 'Dos barras: con el biosimilar la hemoglobina glicosilada bajó 1,76 puntos; con la referencia, 1,59 puntos.',
-      eje: 'Reducción en puntos porcentuales',
+      tipo: 'tabla', despuesDe: 3, titulo: 'Las tres rutas del Decreto 1782 de 2014',
+      alt: 'Tabla de tres filas: ruta del expediente completo, ruta de la comparabilidad y ruta abreviada de comparabilidad, con lo que pide cada una además de la información común.',
+      columnas: ['Ruta', 'Qué pide además de la información común'],
+      filas: [
+        ['Expediente completo', 'Estudios preclínicos y ensayos clínicos propios en desenlaces clínicos relevantes [3]'],
+        ['Comparabilidad', 'Un ejercicio de comparabilidad escalonado frente a un producto de referencia [3]'],
+        ['Abreviada de comparabilidad', 'Principio activo bien caracterizado, mucha experiencia clínica y farmacovigilancia robusta [3]'],
+      ],
+      fuente: 'Decreto 1782 de 2014, artículos 5 a 9 [3].',
+    },
+    {
+      tipo: 'linea_de_tiempo', despuesDe: 3, titulo: 'El marco de los biológicos en Colombia',
+      alt: 'Línea de tiempo con cinco hitos: el Decreto 1782 en septiembre de 2014, la Resolución 4490 en septiembre de 2016, la Resolución 553 en marzo de 2017, el inicio de la guía de inmunogenicidad en agosto de 2017 y la guía actual de la OMS en 2022.',
+      hitos: [
+        { cuando: 'Septiembre de 2014', titulo: 'Decreto 1782', texto: 'Requisitos para evaluar los medicamentos biológicos en el registro sanitario [3].' },
+        { cuando: 'Septiembre de 2016', titulo: 'Resolución 4490', texto: 'Adopta la guía de evaluación de la inmunogenicidad [4].' },
+        { cuando: 'Marzo de 2017', titulo: 'Resolución 553', texto: 'Modifica la guía, entre otros puntos en la vigilancia después de la venta [4].' },
+        { cuando: '19 de agosto de 2017', titulo: 'Empieza a regir la guía', texto: 'Fecha de vigencia fijada en su artículo 8 [4].', tono: 'bien' },
+        { cuando: '2022', titulo: 'Guías actuales de la OMS', texto: 'Actualización de las recomendaciones para evaluar biosimilares [2].' },
+      ],
+      nota: 'El decreto ordena adoptar las últimas versiones de las recomendaciones de la OMS para evaluar productos bioterapéuticos similares.',
+      fuente: 'Decreto 1782 de 2014, Resolución 4490 de 2016 y guías de la OMS [2,3,4].',
+    },
+    {
+      tipo: 'grafico', despuesDe: 5, titulo: 'Reducción de HbA1c en dos ensayos de biosimilares de liraglutida',
+      alt: 'Barras horizontales de reducción de HbA1c: ensayo de Irán, biosimilar 1,76 y referencia 1,59 puntos; ensayo de India, biosimilar 1,09 y referencia 1,04 puntos.',
+      eje: 'Reducción de HbA1c en puntos porcentuales',
       barras: [
-        { etiqueta: 'Biosimilar', valor: 1.76, rotulo: '1,76', tono: 'normal' },
-        { etiqueta: 'Referencia', valor: 1.59, rotulo: '1,59', tono: 'normal' },
+        { etiqueta: 'Irán, biosimilar, 26 semanas', valor: 1.76, rotulo: '1,76', tono: 'bien' },
+        { etiqueta: 'Irán, referencia, 26 semanas', valor: 1.59, rotulo: '1,59', tono: 'normal' },
+        { etiqueta: 'India, biosimilar, 24 semanas', valor: 1.09, rotulo: '1,09', tono: 'bien' },
+        { etiqueta: 'India, referencia, 24 semanas', valor: 1.04, rotulo: '1,04', tono: 'normal' },
       ],
-      nota: 'La barra más larga no significa que el biosimilar sea mejor. El ensayo se diseñó para probar que no es peor.',
-      fuente: 'Esteghamati y otros, 2023 [5].',
+      nota: 'Las dos comparaciones son dentro de cada ensayo. No se comparan los ensayos entre sí, porque tienen pacientes y duraciones distintas.',
+      fuente: 'Esteghamati y otros, 2023, y Krishnan y otros, 2024 [10,11].',
     },
     {
-      tipo: 'esquema', despuesDe: 4, titulo: 'Las tres rutas del Decreto 1782',
-      alt: 'Esquema con las tres rutas de evaluación de biológicos en Colombia: expediente completo, comparabilidad y abreviada de comparabilidad.',
-      nodos: [
-        { icono: 'FileText', titulo: 'Expediente completo', efecto: 'Estudios propios', texto: 'Estudios preclínicos y ensayos clínicos con el mismo medicamento.', tono: 'normal' },
-        { icono: 'Scale', titulo: 'Comparabilidad', efecto: 'Frente a una referencia', texto: 'Comparación escalonada de calidad, seguridad y eficacia.', tono: 'normal' },
-        { icono: 'ClipboardCheck', titulo: 'Abreviada', efecto: 'Solo con condiciones', texto: 'Principio activo muy conocido, con amplia experiencia clínica.', tono: 'alerta' },
-      ],
-      resultado: 'El estándar de calidad, seguridad y eficacia es el mismo en las tres.',
-      fuente: 'Decreto 1782 de 2014 [6].',
+      tipo: 'clave', despuesDe: 6, variante: 'alerta', titulo: 'Nombre y lote, siempre',
+      texto: 'Con un biológico se anota el nombre del producto y su lote. El nombre genérico solo no basta para saber qué recibió el paciente [2,5].',
     },
     {
-      tipo: 'clave', despuesDe: 6, variante: 'dato',
-      titulo: 'La respuesta completa',
-      texto: 'No es idéntico, porque ningún biológico lo es. Es muy similar a su referencia, se demostró con pruebas y se sigue vigilando.',
+      tipo: 'flujo', despuesDe: 6, titulo: 'Cuando un médico pregunta si otra liraglutida es lo mismo',
+      alt: 'Flujo de tres preguntas: si el producto tiene registro sanitario del INVIMA, qué dice ese registro y si el médico quiere cambiar a un paciente de producto.',
+      preguntas: [
+        {
+          pregunta: '¿Tiene registro sanitario del INVIMA?',
+          respuestas: [
+            { cuando: 'Sí', hacer: 'Revisa en ese registro las indicaciones y las condiciones aprobadas [3].', tono: 'bien' },
+            { cuando: 'No o no se sabe', hacer: 'No opines sobre su calidad; sugiere verificarlo en la consulta pública del INVIMA.', tono: 'alerta' },
+          ],
+        },
+        {
+          pregunta: '¿El médico pide comparar resultados?',
+          respuestas: [
+            { cuando: 'Sí', hacer: 'Cita solo la evidencia del producto concreto, no la de otro con el mismo nombre genérico [10,11].', tono: 'normal' },
+            { cuando: 'No', hacer: 'Responde lo que pregunta, sin descalificar al otro producto.', tono: 'normal' },
+          ],
+        },
+        {
+          pregunta: '¿Va a cambiar a un paciente de producto?',
+          respuestas: [
+            { cuando: 'Sí', hacer: 'La decisión es suya; recuerda anotar el nombre y el lote de cada producto [2,5].', tono: 'alerta' },
+            { cuando: 'No', hacer: 'Recuerda igual la trazabilidad del producto que ya usa [5].', tono: 'normal' },
+          ],
+        },
+      ],
     },
   ],
   pausas: [
     {
       despuesDe: 1, objetivo: 1,
-      pregunta: 'Un producto contiene liraglutida fabricada por síntesis química. ¿Se le puede llamar biosimilar?',
+      pregunta: '¿Por qué la OMS dice que el camino de los genéricos no sirve para aprobar un biosimilar?',
       opciones: [
-        { texto: 'Sí, porque toda liraglutida distinta a la original lo es.', correcta: false, retro: 'El nombre depende de cómo se fabrica y de la ruta de registro.' },
-        { texto: 'Hay que confirmar primero su origen y su ruta de registro.', correcta: true, retro: 'Correcto. Una versión sintética puede seguir otra vía [4].' },
-        { texto: 'No, porque los péptidos no son medicamentos de verdad.', correcta: false, retro: 'Los péptidos son medicamentos. Lo que cambia es cómo se evalúan.' },
+        { texto: 'Porque los biológicos son moléculas grandes y complejas, difíciles de caracterizar.', correcta: true, retro: 'Correcto. Por eso no basta con mostrar molécula igual y bioequivalencia [2].' },
+        { texto: 'Porque los biosimilares se venden siempre más caros que su producto de referencia.', correcta: false, retro: 'El precio no es el criterio. La razón es la complejidad de la molécula y de su fabricación [2].' },
+        { texto: 'Porque un biosimilar puede usar otra dosis y otra vía distinta a la del producto de referencia.', correcta: false, retro: 'Al revés: la posología y la vía deben ser las mismas del producto de referencia [2].' },
       ],
     },
     {
-      despuesDe: 3, objetivo: 2,
-      pregunta: 'El margen era 0,4 y el límite superior del intervalo fue 0,15. ¿Qué se concluye?',
+      despuesDe: 3, objetivo: 3,
+      pregunta: '¿Qué dice el Decreto 1782 sobre el rigor de la evaluación en sus tres rutas?',
       opciones: [
-        { texto: 'El biosimilar no fue inferior a la referencia.', correcta: true, retro: 'Correcto. El límite superior no pasó el margen fijado [5].' },
-        { texto: 'El biosimilar es más eficaz que la referencia.', correcta: false, retro: 'El ensayo no se diseñó para probar superioridad.' },
-        { texto: 'Los dos productos son químicamente idénticos.', correcta: false, retro: 'Un ensayo de eficacia no prueba identidad.' },
+        { texto: 'Que la ruta abreviada tiene un estándar menor de calidad y seguridad.', correcta: false, retro: 'El decreto dice lo contrario: el estándar no depende de la ruta [3].' },
+        { texto: 'Que el rigor es el mismo, sin importar la ruta que se escoja.', correcta: true, retro: 'Correcto. La Sala Especializada evalúa con el mismo rigor en las tres rutas [3].' },
+        { texto: 'Que solo la ruta del expediente completo evalúa la inmunogenicidad.', correcta: false, retro: 'Las pruebas de inmunogenicidad son parte de la información común a las tres rutas [3].' },
       ],
     },
     {
-      despuesDe: 4, objetivo: 3,
-      pregunta: '¿Qué cambia entre las tres rutas del decreto?',
+      despuesDe: 6, objetivo: 5,
+      pregunta: '¿Qué datos debe tener un reporte de reacción adversa de un biológico, según la OMS?',
       opciones: [
-        { texto: 'El nivel de seguridad que se le exige al producto.', correcta: false, retro: 'El estándar es el mismo en las tres rutas.' },
-        { texto: 'El tipo de pruebas con que se cumple el estándar.', correcta: true, retro: 'Correcto. La exigencia final no cambia [6].' },
-        { texto: 'La necesidad de tener un registro sanitario.', correcta: false, retro: 'Las tres son rutas para obtener el registro.' },
+        { texto: 'Solo el nombre genérico, porque es igual en todos los productos.', correcta: false, retro: 'Ese es justo el problema: el nombre genérico suele ser el mismo y no identifica el producto [2].' },
+        { texto: 'El nombre genérico y el país de origen del producto aplicado.', correcta: false, retro: 'La OMS dice que el país de origen no es estrictamente necesario [2].' },
+        { texto: 'Nombre genérico, nombre comercial, fabricante y número de lote.', correcta: true, retro: 'Correcto. Con esos datos se sabe qué producto recibió el paciente [2].' },
       ],
     },
   ],
   acciones: [
-    { despuesDe: 5, titulo: 'Practica el registro completo', texto: 'Resuelve el examen de farmacovigilancia. Fíjate en qué datos hacen útil un reporte y dónde entra el lote.', boton: 'Ir al examen', ruta: '/examenes/examen-de-farmacovigilancia' },
-    { titulo: 'Vuelve a la ficha', texto: 'Abre la ficha de la liraglutida en el Vademécum. Busca cómo se clasifica y anota dos datos que un jefe de farmacia te pediría.', boton: 'Ver la ficha', ruta: '/vademecum/liraglutida' },
+    { despuesDe: 4, titulo: 'Repasa la ficha de la molécula', texto: 'Abre la ficha de la liraglutida en el vademécum y fíjate en cómo se presenta el principio activo y su origen.', boton: 'Ver la ficha', ruta: '/vademecum/liraglutida' },
+    { titulo: 'Pon a prueba lo que sabes', texto: 'Resuelve el examen de asuntos regulatorios y repasa cómo se evalúa un registro sanitario.', boton: 'Ir al examen', ruta: '/examenes/examen-de-asuntos-regulatorios' },
   ],
   ejemploResuelto: {
-    titulo: 'Patricia responde en un minuto',
-    enunciado: 'El jefe de farmacia repite la pregunta: ¿es lo mismo que la original? Patricia organiza su respuesta.',
+    titulo: 'Julián prepara su respuesta',
+    enunciado: 'La endocrinóloga de Bucaramanga quiere saber si la otra liraglutida es un genérico y si es lo mismo. Julián tiene dos días antes de volver a verla [2,3].',
     pasos: [
-      { titulo: 'Empezar por la verdad incómoda', accion: 'Dice que no es idéntica, porque ningún biológico lo es.', porque: 'La variabilidad es propia de lo que se produce en células [2].' },
-      { titulo: 'Mostrar la prueba', accion: 'Explica con qué estudios se comparó su producto y ofrece el artículo.', porque: 'Los resultados de una liraglutida no sirven para otra.' },
-      { titulo: 'Decir el límite', accion: 'Reconoce que los estudios no alcanzan a comparar eventos raros.', porque: 'Los propios autores de un ensayo lo advierten [5].' },
-      { titulo: 'Proponer una acción', accion: 'Pregunta dónde registra el hospital la marca y el lote.', porque: 'Es lo que permite investigar una reacción [3].' },
-      { titulo: 'Reconocer lo que no sabe', accion: 'Se compromete a enviar por escrito la ruta de registro.', porque: 'Es un dato regulatorio y no se improvisa.' },
+      { titulo: 'Corregir el término', accion: 'Explica que un producto de liraglutida distinto al de referencia no se aprueba como un genérico común.', porque: 'La OMS dice que el camino de los genéricos no sirve para los biológicos [2].' },
+      { titulo: 'Ir al registro', accion: 'Busca el registro sanitario del otro producto en la consulta pública del INVIMA.', porque: 'Las indicaciones y condiciones aprobadas son las de cada registro [3].' },
+      { titulo: 'Separar la evidencia', accion: 'Si el médico pide estudios, cita solo los del producto concreto.', porque: 'El ensayo de un biosimilar no respalda a otro producto, aunque comparta nombre genérico [10,11].' },
+      { titulo: 'Cerrar con la trazabilidad', accion: 'Recuerda anotar el nombre y el lote si el paciente cambia de producto.', porque: 'La ficha y la OMS lo piden para los biológicos [2,5].' },
     ],
-    conclusion: 'El jefe de farmacia no recibió un sí ni un no. Recibió información con la que puede decidir.',
+    conclusion: 'Julián no dice que es igual ni que es peor. Da a la endocrinóloga los criterios para decidir y la forma de rastrear lo que recibe su paciente.',
   },
   practica: {
-    titulo: 'Corrige el argumento',
-    objetivo: [1, 2, 4],
-    enunciado: 'Un compañero prepara esta frase para una visita: «Nuestro genérico de liraglutida es idéntico al original. Lo prueba un estudio hecho en otro país con un biosimilar. El lote no hace falta anotarlo».',
+    titulo: 'Tres frases para revisar',
+    objetivo: [2, 4],
+    enunciado: 'Un compañero de Julián prepara una presentación sobre otras liraglutidas. Le pide revisar tres frases antes de usarlas [10].',
     preguntas: [
-      '¿Qué está mal en «genérico» y en «idéntico»?',
-      '¿Sirve el estudio de otro biosimilar?',
-      '¿Qué responderías sobre el lote?',
+      '«Como fue bioequivalente en voluntarios sanos, ya se probó en pacientes.»',
+      '«El biosimilar de Irán fue superior, porque bajó más la HbA1c.»',
+      '«Todas las liraglutidas que tienen el mismo nombre genérico tienen la misma evidencia.»',
     ],
     pistas: [
-      'Recuerda de dónde sale la liraglutida de referencia.',
-      'Piensa si los resultados se prestan entre productos.',
-      'Imagina tres reacciones en el mismo hospital.',
+      'Piensa en lo que mide un estudio de bioequivalencia y en quiénes participaron.',
+      'Revisa qué diseño tenía el ensayo y qué buscaba demostrar.',
+      'Recuerda a qué producto pertenece cada resultado.',
     ],
     solucion: [
-      'Si es un biológico, no es un genérico. Y es muy similar, no idéntico [2].',
-      'No. Cada estudio habla del producto que se probó. Hay que citar los del propio.',
-      'Se anotan el nombre y el lote, porque así se puede rastrear una reacción [3].',
+      'Falsa. La bioequivalencia compara concentraciones en sangre; el estudio fue en 36 voluntarios sanos, no en pacientes [6].',
+      'Falsa. Fue un ensayo de no inferioridad: demostró que no era peor dentro de un margen de 0,4, no que fuera superior [10].',
+      'Falsa. Cada resultado pertenece al producto estudiado y no se traslada a otro con el mismo nombre genérico [10,11].',
     ],
   },
   caso: {
-    titulo: 'La hoja que asusta',
-    objetivo: [2, 4],
-    contexto: 'Una médica internista te muestra una hoja que le dejaron. Dice que las otras liraglutidas «tienen impurezas peligrosas». La hoja cita el estudio de laboratorio de 2026. Ella te pregunta si debe preocuparse por los pacientes que ya usan un biosimilar.',
-    pregunta: '¿Cuál es la respuesta más honesta?',
+    titulo: 'La pregunta del farmacéutico de hospital',
+    objetivo: [3],
+    contexto: 'Un químico farmacéutico de un hospital de Bucaramanga le pregunta a Julián si el INVIMA aprueba más fácil los biosimilares que entran por la ruta abreviada [3].',
+    pregunta: '¿Qué responde Julián?',
     opciones: [
-      { texto: 'Que el estudio es falso, porque lo hizo el fabricante de la competencia.', correcta: false, retro: 'El conflicto de interés obliga a leerlo con cuidado, no a llamarlo falso.' },
-      { texto: 'Que halló diferencias en el laboratorio, pero no midió daño en pacientes.', correcta: true, retro: 'Correcto. También conviene decir quién lo hizo y ofrecer los datos de su producto [7].' },
-      { texto: 'Que suspenda el biosimilar hasta que aparezcan más datos.', correcta: false, retro: 'Un visitador no recomienda suspender un tratamiento.' },
+      { texto: 'Que sí, porque esa ruta exige menos estudios y un estándar menor.', correcta: false, retro: 'El decreto dice que el estándar no depende de la ruta y que el rigor es el mismo [3].' },
+      { texto: 'Que el estándar es el mismo; la ruta abreviada exige un principio activo muy caracterizado y con experiencia.', correcta: true, retro: 'Correcto. Además debe demostrar que es altamente similar con métodos analíticos de última generación [3].' },
+      { texto: 'Que la ruta abreviada no existe y todos los biológicos necesitan un expediente completo.', correcta: false, retro: 'El decreto contempla tres rutas: completa, comparabilidad y abreviada de comparabilidad [3].' },
     ],
   },
   errores: [
-    { error: 'Decir que un biosimilar es idéntico a su referencia.', correccion: 'Di que es muy similar y muestra con qué pruebas se demostró [2].' },
-    { error: 'Usar el estudio de otra liraglutida como si fuera del producto propio.', correccion: 'Cita solo la evidencia del producto que representas.' },
-    { error: 'Creer que la ruta abreviada exige menos calidad.', correccion: 'El estándar es el mismo en las tres rutas [6].' },
-    { error: 'Leer la no inferioridad como superioridad.', correccion: 'Significa que no fue peor más allá del margen fijado.' },
+    { error: 'Llamar genérico a cualquier liraglutida que no sea la de referencia.', correccion: 'Un biológico no se aprueba por el camino de los genéricos. Hay que mirar cómo se evaluó cada producto [2].' },
+    { error: 'Decir que un biosimilar es idéntico al producto de referencia.', correccion: 'Se exige que sea altamente similar, sin diferencias clínicas relevantes. Idéntico no es el término correcto [2].' },
+    { error: 'Usar el ensayo de un biosimilar para respaldar otro producto.', correccion: 'Cada resultado pertenece al producto estudiado, aunque comparta el nombre genérico [10,11].' },
+    { error: 'Anotar solo el nombre genérico en un reporte de evento adverso.', correccion: 'Se registran el nombre comercial, el fabricante y el lote. Sin ellos no se sabe qué producto fue [2,5].' },
+    { error: 'Sugerir al médico que cambie a sus pacientes de producto.', correccion: 'El intercambio depende de las normas de cada país y de la decisión del médico. El visitador no lo promueve [2].' },
   ],
   comprueba: [
-    { objetivo: 1, pregunta: '¿Por qué un biosimilar no es un genérico?', respuesta: 'Porque se produce en células vivas, tiene variabilidad natural y demuestra similitud paso a paso.' },
-    { objetivo: 2, pregunta: '¿Entre qué valores debe quedar el intervalo de confianza en un estudio de concentración en la sangre?', respuesta: 'Entre 80 % y 125 %.' },
-    { objetivo: 2, pregunta: '¿Qué mostró el ensayo de 300 adultos con diabetes?', respuesta: 'Que el biosimilar no fue inferior a la referencia en la hemoglobina glicosilada a las 26 semanas.' },
-    { objetivo: 3, pregunta: '¿Cuáles son las tres rutas del Decreto 1782?', respuesta: 'Expediente completo, comparabilidad y abreviada de comparabilidad.' },
-    { objetivo: 4, pregunta: '¿Qué dos datos identifican el producto que recibió un paciente?', respuesta: 'El nombre comercial y el número de lote.' },
+    { objetivo: 1, pregunta: '¿Qué condición debe cumplir un producto de referencia?', respuesta: 'Haberse aprobado con un expediente completo de calidad, seguridad y eficacia.' },
+    { objetivo: 2, pregunta: '¿Qué diseño de ensayo clínico prefiere la OMS para comparar un biosimilar?', respuesta: 'El de equivalencia, con márgenes definidos antes y justificados por su relevancia clínica.' },
+    { objetivo: 2, pregunta: '¿Cuántos meses de datos de inmunogenicidad acepta en general la OMS para un uso crónico?', respuesta: 'Seis meses, aunque en algunos casos puede pedir más.' },
+    { objetivo: 3, pregunta: '¿Qué letras lleva el registro sanitario de un medicamento biotecnológico?', respuesta: 'MBT; los biológicos llevan MB.' },
+    { objetivo: 3, pregunta: '¿Desde cuándo rige la guía de inmunogenicidad de la Resolución 4490 de 2016?', respuesta: 'Desde el 19 de agosto de 2017.' },
+    { objetivo: 4, pregunta: '¿Cuánto bajó la HbA1c con el biosimilar en el ensayo de India?', respuesta: '1,09 puntos, frente a 1,04 con el producto de referencia, en 24 semanas.' },
+    { objetivo: 4, pregunta: '¿Qué controla la FDA en una liraglutida genérica sintética?', respuesta: 'Las impurezas: las propias del genérico entre 0,1 y 0,5 % deben evaluarse por su riesgo inmunogénico.' },
+    { objetivo: 5, pregunta: '¿Qué pide el Decreto 1782 para identificar un biológico en la cadena de distribución?', respuesta: 'Incorporar una tecnología que lo identifique en cualquier punto de la cadena.' },
   ],
   resumen: [
-    'Un biosimilar es muy similar a su referencia y lo demuestra. No es idéntico ni es un genérico [2].',
-    'Con la liraglutida hay estudios de concentración en la sangre y de no inferioridad, y cada uno vale para su producto [1,5].',
-    'En Colombia hay tres rutas de evaluación y un mismo estándar [6].',
-    'El nombre comercial y el lote permiten rastrear una reacción [3].',
+    'Un biosimilar no es un genérico: debe demostrar que es altamente similar a su producto de referencia en calidad, seguridad y eficacia [2].',
+    'La comparabilidad va por etapas, de la calidad a la clínica, y cada etapa reduce la incertidumbre [1,3].',
+    'En Colombia, el Decreto 1782 de 2014 ofrece tres rutas con el mismo rigor, y la guía de inmunogenicidad rige desde agosto de 2017 [3,4].',
+    'Hay liraglutidas recombinantes en levadura o en bacteria y sintéticas; la evidencia de cada una no se traslada a otra [6,7,10,11].',
+    'Con un biológico se registran el nombre del producto, el fabricante y el lote [2,5].',
   ],
-  referencias: [MAI, MASCARENHAS, FICHA_DIABETES, TELI, ESTEGHAMATI, DEC1782, KOPP, RES1896],
-  keywords: ['liraglutida', 'biosimilar', 'comparabilidad', 'Decreto 1782 de 2014', 'no inferioridad', 'trazabilidad del lote'],
+  presentaciones: BIOSIMILARES,
+  referencias: [MASCARENHAS, OMS_BIOSIMILARES, DEC1782, RES4490, EMA_DIABETES, LIU_BIOEQUIVALENCIA, TANG, DE_GROOT, KIM_MAPEO, ESTEGHAMATI, KRISHNAN],
+  keywords: ['biosimilar de liraglutida', 'liraglutida biosimilar', 'qué es un biosimilar', 'biosimilar y genérico', 'ejercicio de comparabilidad', 'Decreto 1782 de 2014', 'Resolución 4490 de 2016', 'inmunogenicidad de biológicos', 'trazabilidad del lote', 'liraglutida genérica', 'registro sanitario de biológicos', 'medicamentos biotecnológicos'],
 };

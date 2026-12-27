@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Arnés de pruebas del aula: PostgreSQL real (PGlite) con el esquema del
  * aula, la API montada en un puerto libre, un disco temporal y clientes
  * HTTP que guardan su propia cookie de sesión.
@@ -38,7 +38,9 @@ export async function createTestDb() {
   return { pglite, db: fromPglite(pglite) };
 }
 
-export async function startTestApp({ now, adminEmailHashes = [], notifyEmail = null, crearPreferencia = null, paypal = null } = {}) {
+export async function startTestApp({
+  now, adminEmailHashes = [], notifyEmail = null, crearPreferencia = null, paypal = null, trm = undefined, apiUrl = null, paypalLimites = null,
+} = {}) {
   const { pglite, db } = await createTestDb();
   const dir = await mkdtemp(path.join(tmpdir(), 'aula-test-'));
   const storage = createDiskStorage(dir);
@@ -55,6 +57,9 @@ export async function startTestApp({ now, adminEmailHashes = [], notifyEmail = n
     notifyEmail,
     crearPreferencia,
     paypal,
+    trm,
+    apiUrl,
+    paypalLimites,
     mailer: { send: async (msg) => { mails.push(msg); return true; } },
     now: now || (() => clock.current || new Date()),
   }));
