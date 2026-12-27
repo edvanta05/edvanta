@@ -37,7 +37,7 @@ import { adminEbooksRouter } from './admin-ebooks.js';
 import { adminPayPalRouter, paypalRouter } from './paypal.js';
 import { adminAfiliadosRouter, afiliadosRouter } from './afiliados.js';
 import {
-  avisosRouter, muroRouter, perfilRouter, proyectosRouter, concursoRouter, publicacionesRouter, redRouter, salasRouter,
+  avisosRouter, mensajesRouter, muroRouter, perfilRouter, proyectosRouter, concursoRouter, publicacionesRouter, redRouter, salasRouter,
 } from './comunidad.js';
 
 export function createAulaRouter({
@@ -84,6 +84,7 @@ export function createAulaRouter({
   router.use('/avisos', requireUser, avisosRouter());
   router.use('/muro', requireUser, muroRouter());
   router.use('/red', requireUser, redRouter());
+  router.use('/mensajes', requireUser, mensajesRouter());
   router.use('/salas', requireUser, salasRouter());
   router.use('/concurso', requireUser, concursoRouter());
   router.use('/proyectos', requireUser, proyectosRouter());

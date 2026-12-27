@@ -38,7 +38,7 @@ const ORIGEN = {
   'para-ti': 'Para ti', siguiendo: 'Siguiendo', recientes: 'Recientes', perfil: 'Tu perfil', enlace: 'Un enlace o un aviso',
 };
 export const ORIGEN_PERFIL = {
-  publicacion: 'Una de tus publicaciones', muro: 'El muro', sugerencias: 'A quién seguir', seguidores: 'Tus seguidores', sala: 'Una sala', enlace: 'Un enlace directo',
+  publicacion: 'Una de tus publicaciones', muro: 'El muro', sugerencias: 'A quién seguir', colegas: 'Colegas', seguidores: 'Tus seguidores', sala: 'Una sala', enlace: 'Un enlace directo',
 };
 // Un color por pestaña, siempre el mismo: contenido, seguidores y visitas (validados
 // para daltonismo como paleta) y azul noche para las barras de audiencia.

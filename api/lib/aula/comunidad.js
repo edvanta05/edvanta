@@ -110,6 +110,8 @@ const REPORTABLES = {
   muro: { tabla: 'aula_muro', retirado: 'retirada' },
   muro_respuesta: { tabla: 'aula_muro_respuestas', retirado: 'retirada' },
   sala_mensaje: { tabla: 'aula_sala_mensajes', retirado: 'retirado' },
+  // Mensajes 1:1: moderación ve solo el mensaje reportado, nunca la conversación.
+  mensaje: { tabla: 'aula_mensajes', retirado: 'retirado' },
 };
 
 export const tipoReportable = (tipo) => {
@@ -161,7 +163,7 @@ export async function colaDeReportes(db) {
        SELECT tipo, objeto_id, count(*)::int AS veces, max(created_at) AS ultimo,
               array_remove(array_agg(DISTINCT motivo), NULL) AS motivos
          FROM reportes_de_contenido
-        WHERE resuelto_at IS NULL AND tipo IN ('muro', 'muro_respuesta', 'sala_mensaje')
+        WHERE resuelto_at IS NULL AND tipo IN ('muro', 'muro_respuesta', 'sala_mensaje', 'mensaje')
         GROUP BY tipo, objeto_id
      ), t AS (
        SELECT 'muro' AS tipo, id, user_id, cuerpo, retirada_at AS retirado, 'Muro' AS lugar FROM aula_muro
@@ -170,6 +172,8 @@ export async function colaDeReportes(db) {
        UNION ALL
        SELECT 'sala_mensaje', m.id, m.user_id, m.cuerpo, m.retirado_at, 'Sala ' || s.nombre
          FROM aula_sala_mensajes m JOIN aula_salas s ON s.id = m.sala_id
+       UNION ALL
+       SELECT 'mensaje', id, user_id, cuerpo, retirado_at, 'Mensaje privado' FROM aula_mensajes
      )
      SELECT r.*, t.cuerpo, t.retirado, t.lugar, u.first_name, u.last_name, u.email
        FROM r JOIN t ON t.tipo = r.tipo AND t.id = r.objeto_id

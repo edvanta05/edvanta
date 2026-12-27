@@ -91,6 +91,8 @@ const DocenteGestion = lazy(() => import('./pages/docente/DocenteGestion'));
 const Perfil = lazy(() => import('./pages/Perfil'));
 const PerfilDeColega = lazy(() => import('./pages/Perfil').then((m) => ({ default: m.PerfilDeColega })));
 const Muro = lazy(() => import('./pages/Muro'));
+const Colegas = lazy(() => import('./pages/Colegas'));
+const Mensajes = lazy(() => import('./pages/Mensajes'));
 const Estadisticas = lazy(() => import('./pages/Estadisticas'));
 const Salas = lazy(() => import('./pages/Salas'));
 const Sala = lazy(() => import('./pages/Sala'));
@@ -357,6 +359,9 @@ export default function AulaApp({ base = AULA_PROFESIONAL }) {
               <Route path="afiliados/*" element={<SoloProfesional><Afiliados /></SoloProfesional>} />
               <Route path="muro/estadisticas" element={<Estadisticas />} />
               <Route path="muro" element={<Muro />} />
+              <Route path="colegas" element={<Colegas />} />
+              <Route path="mensajes" element={<Mensajes />} />
+              <Route path="mensajes/:id" element={<Mensajes />} />
               <Route path="salas" element={<Salas />} />
               <Route path="salas/:id" element={<Sala />} />
               <Route path="proyectos" element={<Proyectos />} />

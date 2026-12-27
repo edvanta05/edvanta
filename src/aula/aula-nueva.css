@@ -720,7 +720,7 @@
   :where(.pa) .tb .sb{order:5;flex:1 0 100%;max-width:none}
   :where(.pa) .me span:last-child{display:none}
   :where(.pa) .tb .fld{height:52px}
-  :where(.pa) .bt{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid #dcdbea;z-index:8;padding:6px 6px 8px}
+  :where(.pa) .bt{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid #dcdbea;z-index:8;padding:6px 6px 8px}
   :where(.pa) .bt a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:13px;font-weight:600;padding:8px 0;border-radius:14px;color:#44566e}
   :where(.pa) .bt .on{background:#e8e6f3;color:#152d60}
 }

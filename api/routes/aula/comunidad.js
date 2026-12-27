@@ -8,6 +8,7 @@ import { reportar, retirar } from '../../lib/aula/comunidad.js';
 import { one } from '../../lib/aula/db.js';
 import { bool, id as idField, notFound, route, str } from '../../lib/aula/http.js';
 import * as concurso from '../../lib/aula/concurso.js';
+import * as mensajes from '../../lib/aula/mensajes.js';
 import * as muro from '../../lib/aula/muro.js';
 import { listNotifications } from '../../lib/aula/notify.js';
 import * as perfil from '../../lib/aula/perfil.js';
@@ -164,6 +165,7 @@ export function redRouter() {
   r.use(actividad);
   r.get('/inicio', route(async (req, res) => res.json(await red.inicio(req.aula.db, req.aula.user, req.aula.now))));
   r.get('/sugerencias', route(async (req, res) => res.json({ items: await red.sugerencias(req.aula.db, req.aula.user, req.aula.now, { limite: 12 }) })));
+  r.get('/colegas', route(async (req, res) => res.json(await red.colegas(req.aula.db, req.aula.user, req.query))));
   r.put('/seguir/:id', route(async (req, res) => {
     res.json(await red.seguir(req.aula.db, req.aula.user, num(req), bool(req.body?.activo, 'activo', 'El estado'), req.aula.now));
   }));
@@ -296,6 +298,31 @@ export function publicacionesRouter({ db }) {
     const p = await proyectos.proyectoPublicado(db, req.params.slug);
     if (!p) throw notFound('No encontramos esa publicación.');
     res.json(p);
+  }));
+  return r;
+}
+
+/** Mensajes 1:1 entre colegas. Las reglas viven en lib/aula/mensajes.js. */
+export function mensajesRouter() {
+  const r = express.Router();
+  r.get('/', route(async (req, res) => res.json(await mensajes.bandeja(req.aula.db, req.aula.user))));
+  r.get('/sin-leer', route(async (req, res) => res.json(await mensajes.sinLeer(req.aula.db, req.aula.user))));
+  r.get('/con/:id', route(async (req, res) => res.json(await mensajes.hilo(req.aula.db, req.aula.user, num(req), req.query))));
+  r.post('/con/:id', route(async (req, res) => {
+    const { db, user, now } = req.aula;
+    res.status(201).json(await mensajes.enviar(db, user, num(req), req.body, now));
+  }));
+  r.put('/bloqueos/:id', route(async (req, res) => {
+    const { db, user, now } = req.aula;
+    res.json(await mensajes.bloquear(db, user, num(req), bool(req.body?.activo, 'activo', 'El estado'), now));
+  }));
+  r.delete('/mensaje/:id', route(async (req, res) => {
+    await mensajes.borrar(req.aula.db, req.aula.user, num(req), req.aula.now);
+    res.json(ok);
+  }));
+  r.post('/mensaje/:id/reportar', route(async (req, res) => {
+    await mensajes.reportarMensaje(req.aula.db, req.aula.user, num(req), motivoDe(req));
+    res.status(201).json(ok);
   }));
   return r;
 }
