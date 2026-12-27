@@ -84,7 +84,8 @@ describe('correos del panel', () => {
     await vuelta();
     expect(deOpinion()).toHaveLength(0);
     const antesDe = (await a.get('/admin/correos')).data;
-    expect(antesDe.automaticos.map((x) => x.encendido)).toEqual([false, false, false]);
+    // Todos nacen apagados (también los de salas y convocatorias, correos-salas.js).
+    expect(antesDe.automaticos.map((x) => x.encendido)).toEqual([false, false, false, false, false]);
     expect(antesDe.automaticos.find((x) => x.clave === 'opinion-curso').personas).toBe(2);
 
     expect((await a.patch('/admin/correos/automaticos/opinion-curso', { encendido: true })).status).toBe(200);

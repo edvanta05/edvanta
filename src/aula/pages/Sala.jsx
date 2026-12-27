@@ -70,7 +70,9 @@ function NuevaPregunta({ alEnviar, alCerrar, ocupado }) {
 
 function Conversacion({ salaId, alAportar, borrador }) {
   const { user } = useAulaSession();
-  const [canal, setCanal] = useState('general');
+  // Los correos de la sala abren un canal con ?canal=casos o ?canal=dudas.
+  const pedido = useSearchParams()[0].get('canal');
+  const [canal, setCanal] = useState(CANALES.some(([c]) => c === pedido) ? pedido : 'general');
   const [chat, setChat] = useState({ data: undefined, error: null });
   const [texto, setTexto] = useState(borrador);
   const [preguntando, setPreguntando] = useState(false);

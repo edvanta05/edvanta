@@ -79,6 +79,7 @@ import { configDeCampana, correrCampana } from './lib/aula/campana-gestion-calid
 import { secretoDeBajas } from './lib/aula/bajas.js';
 import { crearRutasDeBajas } from './routes/correos-baja.js';
 import { crearRutasDeNovedades } from './routes/correos-novedades.js';
+import { crearRutasDeIniciativas } from './routes/correos-iniciativas.js';
 import { configDeRuta, correrRuta } from './lib/aula/campana-ruta-gratuita.js';
 import { correrCampanasDelPanel } from './lib/aula/correos-panel.js';
 import { crearWebhookHotmart } from './routes/hotmart-webhook.js';
@@ -492,6 +493,10 @@ app.use('/api/correos', crearRutasDeBajas({ db: aulaDb, secreto: secretoDeBajas(
 // «Quiero seguir recibiendo novedades»: el permiso que confirma quien vino
 // de una lista importada, con su evidencia (lib/aula/permiso-novedades.js).
 app.use('/api/correos', crearRutasDeNovedades({ db: aulaDb, secreto: secretoDeBajas(), siteUrl: SITIO_PUBLICO }));
+
+// «Quiero participar» en Edvanta en territorio: la lista de interés por
+// línea que dejan los correos de las salas y los grupos (lib/aula/iniciativas.js).
+app.use('/api/correos', crearRutasDeIniciativas({ db: aulaDb, secreto: secretoDeBajas(), siteUrl: SITIO_PUBLICO }));
 
 // La portada de un curso publicado es pública. Va aquí abajo porque
 // necesita el almacenamiento del aula, que se crea unas líneas antes.
