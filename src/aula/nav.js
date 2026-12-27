@@ -47,6 +47,7 @@ export const ADMIN_NAV = [
       { to: '/aula/admin/participantes', label: 'Participantes', icon: Users },
       { to: '/aula/admin/grupos', label: 'Grupos', icon: UsersRound },
       { to: '/aula/admin/empresas', label: 'Empresas', icon: Building2 },
+      { to: '/aula/admin/empresarial', label: 'Capacitación empresarial', icon: Briefcase },
       { to: '/aula/docente', label: 'Docencia', icon: BookOpen },
     ],
   },

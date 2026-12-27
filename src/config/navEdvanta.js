@@ -95,6 +95,7 @@ export const NAV_PACIENTES = [
 
 export const NAV_INSTITUCIONES = [
   { label: 'Capacitación', to: '/instituciones#catalogo' },
+  { label: 'Visitadores médicos', to: '/instituciones/visitadores-medicos' },
   { label: 'Webinars', to: '/webinars' },
   { label: 'Marketing', to: '/empresas/marketing' },
   { label: 'Paquetes', to: '/instituciones#paquetes' },

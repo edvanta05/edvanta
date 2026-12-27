@@ -87,6 +87,11 @@ export const tituloDeEnfermedad = (enf = {}) => {
 
 /* ── Páginas principales ─────────────────────────────────── */
 
+export const META_VISITA_MEDICA = {
+  titulo: 'Capacitación para visitadores médicos | Edvanta',
+  descripcion: 'Aula privada para la fuerza de visita de laboratorios: un curso por producto, material de campo clasificado por canal y seguimiento del equipo.',
+};
+
 export const META_INSTITUCIONES = {
   titulo: 'Capacitación farmacéutica para empresas | Edvanta',
   descripcion: 'Capacitación para laboratorios, droguerías, hospitales, clínicas e IPS: calidad, asuntos regulatorios, farmacia y gestión, a la medida de tu equipo.',

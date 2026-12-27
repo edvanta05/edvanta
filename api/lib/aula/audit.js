@@ -75,6 +75,10 @@ export const AUDIT_ACTIONS = {
   'afiliados.comision_anular': 'Comisión de afiliado anulada',
   'afiliados.pago': 'Pago a un afiliado registrado',
   'ebooks.codigo_subida': 'Código para subir PDF de ebooks',
+  'material.crear': 'Material de campo creado',
+  'material.editar': 'Material de campo editado',
+  'material.eliminar': 'Material de campo retirado',
+  'material.solicitud': 'Solicitud de material atendida',
 };
 
 export async function audit(db, {

@@ -7,6 +7,7 @@ import {
   addLessonTime, completeLesson, courseForParticipant, openLesson, reportVideo,
 } from '../../lib/aula/learning.js';
 import { participantResources } from '../../lib/aula/resources.js';
+import { createRequest, listRequests, materialsForUser, publicRequest } from '../../lib/aula/materiales.js';
 import { certificadoDelCurso, emitirCertificado } from '../../lib/aula/certificados.js';
 import { confirmarPagoPayPal, iniciarPago, iniciarPagoPayPal } from '../../lib/aula/checkout.js';
 import { crearPreferenciaMercadoPago } from '../../lib/pagos.js';
@@ -41,6 +42,24 @@ const SLUG_DEL_CURSO = `(SELECT ps.slug FROM public_slugs ps
 
 export function meRouter(deps = {}) {
   const router = express.Router();
+
+  // ── Materiales de campo de la empresa ─────────────────────────
+  // Lo que el visitador se lleva a la visita, con su clasificación de canal.
+
+  router.get('/materiales', route(async (req, res) => {
+    res.json({ items: await materialsForUser(req.aula.db, req.aula.user) });
+  }));
+
+  router.get('/materiales/solicitudes', route(async (req, res) => {
+    const companyId = req.aula.user.companyId;
+    if (!companyId) return res.json({ items: [] });
+    const rows = await listRequests(req.aula.db, { companyId });
+    return res.json({ items: rows.filter((r) => r.user_id === req.aula.user.id).map(publicRequest) });
+  }));
+
+  router.post('/materiales/solicitudes', route(async (req, res) => {
+    res.status(201).json(await createRequest(req.aula.db, req.aula.user, req.body));
+  }));
 
   // ── Pago de certificados (y productos de la tienda) ───────────
   // El precio lo pone el servidor; el navegador solo manda ids.

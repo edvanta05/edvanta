@@ -16,6 +16,7 @@ import Solicitudes from './pages/admin/Solicitudes';
 import Comunidades from './pages/admin/Comunidades';
 import Bitacora from './pages/admin/Bitacora';
 import Empresas, { EmpresaDetalle } from './pages/admin/Empresas';
+import Empresarial, { EmpresaCapacitacion } from './pages/admin/Empresarial';
 import Grupos, { GrupoDetalle } from './pages/admin/Grupos';
 import Importar from './pages/admin/Importar';
 import Participantes, { ParticipanteDetalle } from './pages/admin/Participantes';
@@ -35,6 +36,7 @@ const ImportarLista = lazy(() => import('./pages/admin/ImportarLista'));
 const Cursos = lazy(() => import('./pages/admin/Cursos'));
 const Visor = lazy(() => import('./pages/Visor'));
 const Seguimiento = lazy(() => import('./pages/admin/Seguimiento'));
+const Materiales = lazy(() => import('./pages/Materiales'));
 const Contactos = lazy(() => import('./pages/admin/Contactos'));
 // Edvanta Assist: un solo archivo, cargado solo cuando se abre.
 const AssistLayout = lazy(() => import('./pages/admin/Assist'));
@@ -113,6 +115,7 @@ const TITLES = [
   [/^\/aula\/salas/, 'Salas de estudio'],
   [/^\/aula\/proyectos\/\d+/, 'Sala de proyecto'],
   [/^\/aula\/proyectos/, 'Salas de proyectos'],
+  [/^\/aula\/materiales/, 'Materiales de campo'],
   [/^\/aula\/afiliados/, 'Afiliados'],
   [/^\/aula\/admin\/afiliados/, 'Afiliados'],
   [/^\/aula\/admin\/comunidad$/, 'Muro, salas y proyectos'],
@@ -125,6 +128,7 @@ const TITLES = [
   [/^\/aula\/admin\/cursos\/\d+\/clases/, 'Editar clase'],
   [/^\/aula\/admin\/cursos\/\d+/, 'Editar curso'],
   [/^\/aula\/admin\/cursos/, 'Cursos'],
+  [/^\/aula\/admin\/empresarial/, 'Capacitación empresarial'],
   [/^\/aula\/admin\/empresas/, 'Empresas'],
   [/^\/aula\/admin\/grupos/, 'Grupos'],
   [/^\/aula\/admin\/seguimiento/, 'Seguimiento de estudiantes'],
@@ -221,6 +225,8 @@ export default function AulaApp() {
               <Route path="persona" element={<AssistPersona />} />
               <Route path="ventas" element={<AssistVentas />} />
             </Route>
+            <Route path="empresarial" element={<Empresarial />} />
+            <Route path="empresarial/:id" element={<EmpresaCapacitacion />} />
             <Route path="empresas" element={<Empresas />} />
             <Route path="empresas/:id" element={<EmpresaDetalle />} />
             <Route path="grupos" element={<Grupos />} />
@@ -290,6 +296,7 @@ export default function AulaApp() {
 
           {/* La comunidad es la misma para todos los roles. */}
           <Route element={<RequireAula><MarcoAula /></RequireAula>}>
+            <Route path="materiales" element={<Materiales />} />
             <Route path="perfil" element={<Perfil />} />
             <Route path="perfil/:id" element={<PerfilDeColega />} />
             <Route path="afiliados/*" element={<Afiliados />} />

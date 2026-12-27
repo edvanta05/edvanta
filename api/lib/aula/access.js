@@ -176,6 +176,22 @@ export async function fileAccess(db, user, fileId) {
       );
       return row ? { file, canView: true, canDownload: Boolean(row.downloadable) } : { file, canView: false, canDownload: false };
 
+    case 'material':
+      // Material de campo: solo lo ve el equipo de la empresa dueña, y solo
+      // si está publicado. Descargar exige que la pieza se pueda imprimir o
+      // mostrar; la clasificación de canal la fija Edvanta en el panel.
+      row = await one(
+        db,
+        `SELECT bool_or(m.can_print OR m.can_show) AS downloadable
+           FROM aula_field_materials m
+           JOIN aula_users u ON u.company_id = m.company_id
+          WHERE m.file_id = $1 AND m.status = 'publicado' AND m.deleted_at IS NULL
+            AND u.id = $2 AND u.deleted_at IS NULL
+         HAVING count(*) > 0`,
+        [fileId, user.id],
+      );
+      return row ? { file, canView: true, canDownload: Boolean(row.downloadable) } : { file, canView: false, canDownload: false };
+
     case 'portada':
       row = await one(
         db,

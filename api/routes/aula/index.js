@@ -17,6 +17,7 @@ import { adminCoursesRouter } from './admin-courses.js';
 import { adminPeopleRouter } from './admin-people.js';
 import { adminCertificadosRouter } from './admin-certificados.js';
 import { adminSummaryRouter } from './admin-summary.js';
+import { adminEmpresarialRouter } from './admin-empresarial.js';
 import { meRouter } from './me.js';
 import { pedagogiaRouter } from './pedagogia.js';
 import { docenteRouter } from './docente.js';
@@ -90,6 +91,8 @@ export function createAulaRouter({
 
   const admin = express.Router();
   admin.use('/summary', adminSummaryRouter(deps));
+  // Capacitación empresarial: cómo va cada empresa cliente (docs/AULA.md).
+  admin.use('/empresarial', adminEmpresarialRouter());
   // Edvanta Assist: atención de personas, bandeja de trabajo y ventas.
   admin.use('/assist', adminAssistRouter(deps));
   // Finanzas: ingresos (leídos de las ventas), gastos, metas, estadística y Excel.

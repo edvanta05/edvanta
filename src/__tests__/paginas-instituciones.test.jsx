@@ -10,6 +10,7 @@ import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-li
 import { MemoryRouter } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import Instituciones from '../pages/edvanta/Instituciones';
+import VisitaMedica from '../pages/edvanta/VisitaMedica';
 import MarketingServicios from '../pages/edvanta/MarketingServicios';
 import EmpresasTalento from '../pages/empresas/EmpresasTalento';
 import Alianzas from '../pages/edvanta/Alianzas';
@@ -26,6 +27,7 @@ vi.mock('../components/edvanta/SiteFooter', () => ({ default: () => null }));
 const PUBLIC = join(__dirname, '..', '..', 'public');
 const PAGINAS = [
   ['/instituciones', Instituciones, 'Capacitación farmacéutica para empresas e instituciones'],
+  ['/instituciones/visitadores-medicos', VisitaMedica, 'Capacitación para visitadores médicos'],
   ['/empresas/marketing', MarketingServicios, 'Marketing y comunicación para empresas'],
   ['/empresas/recluta-talento-farmaceutico', EmpresasTalento, 'Recluta talento farmacéutico para tu empresa'],
   ['/alianzas', Alianzas, ALIANZAS.titulo],
@@ -196,5 +198,31 @@ describe('Edvanta', () => {
   it('no se cuelan emojis en las páginas', () => {
     ['edvanta/Instituciones', 'edvanta/MarketingServicios', 'empresas/EmpresasTalento', 'edvanta/Alianzas', 'edvanta/SobreEdvanta', 'edvanta/Contacto']
       .forEach((f) => expect(readFileSync(join(__dirname, `../pages/${f}.jsx`), 'utf8')).not.toMatch(/\p{Extended_Pictographic}/u));
+  });
+});
+
+describe('/instituciones/visitadores-medicos', () => {
+  it('presenta el aula empresarial con sus dos acciones y las anclas que enlaza', () => {
+    const { container } = abrir(VisitaMedica, '/instituciones/visitadores-medicos');
+    expect(container.querySelectorAll('h1')).toHaveLength(1);
+    expect(screen.getByRole('link', { name: /Solicitar propuesta/i })).toBeTruthy();
+    expect(screen.getByRole('link', { name: /Entrar al aula/i }).getAttribute('href')).toBe('/aula');
+    for (const ancla of ['formacion', 'material', 'canales', 'seguimiento', 'solicitar-propuesta']) {
+      expect(container.querySelector(`#${ancla}`)).toBeTruthy();
+    }
+  });
+
+  it('dice que los cursos son privados y por qué el material no va por redes', () => {
+    abrir(VisitaMedica, '/instituciones/visitadores-medicos');
+    expect(screen.getAllByText(/Decreto 334 de 2022/i).length).toBeGreaterThan(0);
+    expect(screen.getAllByText(/sin registro sanitario/i).length).toBeGreaterThan(0);
+  });
+
+  it('trae el formulario de propuesta con sus campos', () => {
+    const r = abrir(VisitaMedica, '/instituciones/visitadores-medicos');
+    expect(r.container.querySelector('form')).toBeTruthy();
+    for (const campo of ['institucion', 'nombre', 'correo']) {
+      expect(r.container.querySelector(`[name="${campo}"]`)).toBeTruthy();
+    }
   });
 });
