@@ -45,7 +45,9 @@ export function verificarFirmaDeBaja(id, firma, secreto) {
 }
 
 export function enlaceDeBaja(siteUrl, id, secreto) {
-  const sitio = String(siteUrl || 'https://edvanta.co').replace(/\/+$/, '');
+  // Es una ruta de la API: con el sitio en Amplify, edvanta.co/api/* responde 404,
+  // así que el enlace va a API_URL (https://api.edvanta.co) cuando está definida.
+  const sitio = String(process.env.API_URL || siteUrl || 'https://edvanta.co').replace(/\/+$/, '');
   return `${sitio}/api/correos/baja?i=${id}&t=${firmaDeBaja(id, secreto)}`;
 }
 

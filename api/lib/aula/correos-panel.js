@@ -26,6 +26,7 @@ import { correrClaseSemanal } from './correo-clases.js';
 import { audienciaDeOpiniones, correrOpiniones, datosDeOpinion } from './correo-opiniones.js';
 import { audienciaDeInstituciones, correoDeInstituciones, correrCampanaInstituciones } from './campana-instituciones.js';
 import { correrCorreosEquipo, datosDelEquipo } from './correos-equipo.js';
+import { audienciaDePerfil, correrCorreosPerfil, ejemploDePerfil } from './correos-perfil.js';
 import { HORARIO_DE_ENVIO, horaEnBogota, inicioDelDiaEnBogota, modoDeCampana, primerNombre } from './campana-gestion-calidad.js';
 
 export const PLANTILLA_CAMPANA = 'campana-panel';
@@ -56,6 +57,12 @@ export const AUTOMATICOS = Object.freeze({
     aQuien: 'A quien pidió información para su equipo y aceptó novedades, una semana después, si aún no le has respondido.',
     contar: async (db, now) => (await audienciaDeInstituciones(db, { now, tope: 5000 })).length,
     ejemplo: (siteUrl, nombre, bajaUrl) => correoDeInstituciones({ nombre }, { siteUrl, bajaUrl }),
+  },
+  'correos-perfil': {
+    nombre: 'Completar el perfil profesional', cuenta: 'perfiles', variable: 'CORREOS_PERFIL', correr: correrCorreosPerfil,
+    aQuien: 'A participantes y docentes con cuenta desde hace 2 días o más a quienes les falta foto, titular, ciudad, trayectoria o tener el perfil visible. Hasta tres correos, con 5 días entre uno y otro; se detiene cuando el perfil está listo. Sin venta.',
+    contar: async (db, now) => (await audienciaDePerfil(db, { now, tope: 5000 })).length,
+    ejemplo: (siteUrl, nombre, bajaUrl) => ejemploDePerfil(siteUrl, nombre, bajaUrl),
   },
   'correos-equipo': {
     nombre: 'Acompañamiento a equipos de instituciones', cuenta: 'equipos', variable: 'CORREOS_EQUIPO', correr: correrCorreosEquipo,
