@@ -14,7 +14,7 @@
  * Formato del paquete: docs/aula/IMPORTAR-PAQUETE.md.
  */
 import { AulaError, badRequest, id as idField } from './http.js';
-import { one } from './db.js';
+import { many, one } from './db.js';
 import { createCourse, readCourse } from './courses.js';
 import { createCompany, readCompany } from './org.js';
 import {
@@ -141,9 +141,30 @@ export function leerArchivos(entrada, declarados) {
   return out;
 }
 
+// «Pharmarket AI S.A.S.» → «pharmarket ai»: sin tildes, signos ni sufijo legal.
+const SUFIJO_LEGAL = /\s+(s\s?a\s?s|s\s?a|ltda|limitada|e\s?u|sas|sa)$/;
+export function nombreBaseDeEmpresa(nombre) {
+  let s = String(nombre || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, ' ').trim();
+  while (SUFIJO_LEGAL.test(s)) s = s.replace(SUFIJO_LEGAL, '').trim();
+  return s;
+}
+// Una es la otra con más palabras al final: «pharmarket» y «pharmarket ai».
+const mismoNombre = (a, b) => Boolean(a && b) && (a === b || a.startsWith(`${b} `) || b.startsWith(`${a} `));
+
+/**
+ * La empresa de un paquete sin companyId. Antes de crear una ficha nueva
+ * busca la que ya existe, porque una segunda ficha deja al equipo en una y
+ * al curso en otra («Tu cuenta está registrada en otra empresa»):
+ *   1. el mismo nombre;
+ *   2. la empresa que ya abre uno de los dominios del paquete;
+ *   3. una sola empresa con el mismo nombre sin el sufijo legal
+ *      («Pharmarket» es «Pharmarket AI S.A.S.»).
+ */
 async function empresaDelPaquete(tx, paquete, companyId, ctx) {
   if (companyId) return companyId;
-  const nombre = String(obj(paquete.empresa)?.nombre || '').trim();
+  const datos = obj(paquete.empresa) || {};
+  const nombre = String(datos.nombre || '').trim();
   if (!nombre) throw badRequest('Elige la empresa de esta capacitación privada.', { field: 'companyId' });
   const existe = await one(
     tx,
@@ -151,6 +172,24 @@ async function empresaDelPaquete(tx, paquete, companyId, ctx) {
     [nombre],
   );
   if (existe) return existe.id;
+
+  const dominios = (Array.isArray(datos.dominios) ? datos.dominios : [])
+    .map((d) => String(d || '').trim().toLowerCase().replace(/^@/, ''))
+    .filter(Boolean);
+  if (dominios.length) {
+    const porDominio = await many(
+      tx,
+      'SELECT id FROM aula_companies WHERE deleted_at IS NULL AND email_domains && $1::text[] ORDER BY id',
+      [dominios],
+    );
+    if (porDominio.length === 1) return porDominio[0].id;
+  }
+
+  const base = nombreBaseDeEmpresa(nombre);
+  const parecidas = (await many(tx, 'SELECT id, name FROM aula_companies WHERE deleted_at IS NULL ORDER BY id', []))
+    .filter((c) => mismoNombre(nombreBaseDeEmpresa(c.name), base));
+  if (parecidas.length === 1) return parecidas[0].id;
+
   const creada = await createCompany(tx, readCompany({ name: nombre }), ctx);
   return creada.id;
 }
