@@ -12,7 +12,8 @@
  * revelar qué cursos existen.
  */
 import { one } from './db.js';
-import { AulaError, forbidden, notFound } from './http.js';
+import { AulaError, bogotaYmd, forbidden, notFound } from './http.js';
+import { PIEZA_AL_ALCANCE } from './materiales.js';
 
 const fmtDate = (d) => new Date(d).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Bogota' });
 
@@ -93,7 +94,7 @@ export async function requireCourseTeacher(db, user, courseId) {
  * Qué puede hacer el usuario con un archivo.
  * Devuelve { file, canView, canDownload } o null si el archivo no existe.
  */
-export async function fileAccess(db, user, fileId) {
+export async function fileAccess(db, user, fileId, { now = new Date() } = {}) {
   const file = await one(
     db,
     `SELECT id, storage_key, original_name, mime_type, extension, size_bytes, purpose, status, uploaded_by
@@ -244,6 +245,16 @@ export async function fileAccess(db, user, fileId) {
         [fileId],
       );
       return { file, canView: Boolean(row), canDownload: Boolean(row) };
+
+    case 'material':
+      // Pieza publicada y vigente de la empresa de la persona (materiales.js).
+      row = await one(
+        db,
+        `SELECT bool_or(m.allow_download) AS downloadable FROM aula_field_materials m
+          WHERE m.file_id = $1 AND ${PIEZA_AL_ALCANCE('$2', '$3')} HAVING count(*) > 0`,
+        [fileId, user.id, bogotaYmd(now)],
+      );
+      return { file, canView: Boolean(row), canDownload: Boolean(row?.downloadable) };
 
     case 'perfil':
       // La foto y la portada de un perfil visible las ve cualquiera con

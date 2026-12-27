@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { Building2, Pencil, Plus, Trash2, Users } from 'lucide-react';
+import { Building2, ChartNoAxesColumn, Pencil, Plus, Trash2, Users } from 'lucide-react';
 import { del, fileUrl, get } from '../../api';
 import { useAsync, useTableState } from '../../hooks';
 import { fmtDate, listJoin, plural } from '../../labels';
@@ -119,6 +119,7 @@ export function EmpresaDetalle() {
         description={[c.contactName, c.contactEmail, c.contactPhone].filter(Boolean).join(' · ') || 'Sin datos de contacto'}
         actions={(
           <>
+            <Button variant="secondary" icon={ChartNoAxesColumn} to={`/aula/admin/empresarial/${c.id}`}>Avance y materiales</Button>
             <Button variant="secondary" icon={Pencil} onClick={() => setEditing(true)}>Editar</Button>
             <Button variant="danger-soft" icon={Trash2} onClick={() => setDeleting(true)}>Eliminar</Button>
           </>

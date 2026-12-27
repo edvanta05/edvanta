@@ -7,10 +7,17 @@ import { accessLink, inviteEmail, resetEmail } from '../../lib/aula/emails.js';
 import { badRequest, email as emailField, route, tooMany } from '../../lib/aula/http.js';
 import { one } from '../../lib/aula/db.js';
 import { clearedSessionCookie, createRateLimiter, sessionCookie } from '../../lib/aula/security.js';
+import { tieneMateriales } from '../../lib/aula/materiales.js';
 import { requireUser } from './middleware.js';
 
 const FIFTEEN_MIN = 15 * 60 * 1000;
 const ONE_HOUR = 60 * 60 * 1000;
+
+/** Lo que acompaña a la sesión: la foto (encabezado y muro) y si su empresa trabaja con materiales de campo. */
+async function paraLaSesion(db, user) {
+  const p = await one(db, 'SELECT foto_id FROM aula_perfiles WHERE user_id = $1', [user.id]);
+  return { ...user, fotoId: p?.foto_id ?? null, materiales: await tieneMateriales(db, user) };
+}
 
 export function authRouter({ mailer, siteUrl, secureCookies, adminEmailHashes = [] }) {
   const router = express.Router();
@@ -28,9 +35,7 @@ export function authRouter({ mailer, siteUrl, secureCookies, adminEmailHashes = 
   router.get('/me', route(async (req, res) => {
     const { db, user } = req.aula;
     if (!user) return res.json({ user: null });
-    // La foto de perfil acompaña a la sesión: la usan el encabezado y el muro.
-    const p = await one(db, 'SELECT foto_id FROM aula_perfiles WHERE user_id = $1', [user.id]);
-    return res.json({ user: { ...user, fotoId: p?.foto_id ?? null } });
+    return res.json({ user: await paraLaSesion(db, user) });
   }));
 
   router.post('/login', route(async (req, res) => {
@@ -44,7 +49,7 @@ export function authRouter({ mailer, siteUrl, secureCookies, adminEmailHashes = 
     const result = await login(db, { email, password: pass, ip, userAgent: req.headers['user-agent'], now });
     loginByAccount.reset(key);
     res.setHeader('Set-Cookie', sessionCookie(result.token, { secure: secureCookies }));
-    res.json({ user: result.user });
+    res.json({ user: await paraLaSesion(db, result.user) });
   }));
 
   /**
@@ -112,7 +117,7 @@ export function authRouter({ mailer, siteUrl, secureCookies, adminEmailHashes = 
          FROM aula_users WHERE id = $1`,
       [userId],
     );
-    res.json({ user });
+    res.json({ user: await paraLaSesion(db, user) });
   }));
 
   router.post('/logout', route(async (req, res) => {
@@ -164,7 +169,7 @@ export function authRouter({ mailer, siteUrl, secureCookies, adminEmailHashes = 
       now,
     });
     res.setHeader('Set-Cookie', sessionCookie(result.token, { secure: secureCookies }));
-    res.json({ user: result.user, purpose: result.purpose });
+    res.json({ user: await paraLaSesion(db, result.user), purpose: result.purpose });
   }));
 
   router.post('/password', requireUser, route(async (req, res) => {

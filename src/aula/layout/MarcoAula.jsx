@@ -5,7 +5,7 @@
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import {
-  BadgePercent, BarChart3, Bell, ClipboardCheck, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
+  BadgePercent, BarChart3, Bell, ClipboardCheck, FolderOpen, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
 } from 'lucide-react';
 import GlobalSearch from '../../components/edvanta/GlobalSearch';
 import { waLink } from '../../config/links';
@@ -29,6 +29,8 @@ const MENU = [
   // En el celular se llega desde el menú de la persona.
   { to: '/aula/afiliados', texto: 'Afiliados', Icono: BadgePercent, soloLateral: true },
 ];
+// Solo si su empresa trabaja con materiales de campo. En el celular, desde el menú de la persona.
+const MATERIALES = { to: '/aula/materiales', texto: 'Materiales', Icono: FolderOpen, soloLateral: true };
 const APRENDER = [
   { to: '/cursos', texto: 'Cursos', Icono: GraduationCap },
   { to: '/rutas', texto: 'Rutas', Icono: RouteIcon },
@@ -133,6 +135,7 @@ function MenuDePersona() {
         <div className="sug np menu-per">
           <b>{user.fullName}</b>
           <Link to="/aula/perfil" onClick={cerrar}><UserRound className="i" aria-hidden="true" />Mi perfil</Link>
+          {user.materiales && <Link to={MATERIALES.to} onClick={cerrar}><FolderOpen className="i" aria-hidden="true" />{MATERIALES.texto} de campo</Link>}
           <Link to="/aula/afiliados" onClick={cerrar}><BadgePercent className="i" aria-hidden="true" />Programa de afiliados</Link>
           <Link to="/aula/cuenta" onClick={cerrar}><KeyRound className="i" aria-hidden="true" />Mi cuenta y contraseña</Link>
           {user.role !== 'participant' && (
@@ -173,7 +176,7 @@ export default function MarcoAula({ children }) {
       <div className="ap">
         <aside className="sd">
           <Link className="logo" to="/" aria-label="Edvanta, ir al inicio"><img src="/img/logo-edvanta.png" width="124" height="68" alt="Edvanta" /></Link>
-          <nav className="nv" aria-label="Aula">{enlaces(MENU)}</nav>
+          <nav className="nv" aria-label="Aula">{enlaces(user.materiales ? [...MENU, MATERIALES] : MENU)}</nav>
           <nav className="n2" aria-label="Aprender">
             <b>Aprender</b>
             {APRENDER.map((m) => <NavLink key={m.to} to={m.to}><m.Icono className="i" aria-hidden="true" />{m.texto}</NavLink>)}

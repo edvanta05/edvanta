@@ -81,6 +81,9 @@ const Sala = lazy(() => import('./pages/Sala'));
 const Proyectos = lazy(() => import('./pages/Proyectos'));
 const Proyecto = lazy(() => import('./pages/Proyecto'));
 const Afiliados = lazy(() => import('./pages/Afiliados'));
+const Materiales = lazy(() => import('./pages/Materiales'));
+const Empresarial = lazy(() => import('./pages/admin/Empresarial'));
+const EmpresarialDetalle = lazy(() => import('./pages/admin/Empresarial').then((m) => ({ default: m.EmpresarialDetalle })));
 const AdminAfiliados = lazy(() => import('./pages/admin/Afiliados'));
 const AdminAfiliado = lazy(() => import('./pages/admin/Afiliados').then((m) => ({ default: m.AfiliadoDetalle })));
 const AdminComunidad = lazy(() => import('./pages/admin/Comunidad'));
@@ -114,6 +117,8 @@ const TITLES = [
   [/^\/aula\/proyectos\/\d+/, 'Sala de proyecto'],
   [/^\/aula\/proyectos/, 'Salas de proyectos'],
   [/^\/aula\/afiliados/, 'Afiliados'],
+  [/^\/aula\/materiales/, 'Materiales de campo'],
+  [/^\/aula\/admin\/empresarial/, 'Capacitación empresarial'],
   [/^\/aula\/admin\/afiliados/, 'Afiliados'],
   [/^\/aula\/admin\/comunidad$/, 'Muro, salas y proyectos'],
   [/^\/aula\/admin\/assist\/ventas/, 'Ventas'],
@@ -223,6 +228,8 @@ export default function AulaApp() {
             </Route>
             <Route path="empresas" element={<Empresas />} />
             <Route path="empresas/:id" element={<EmpresaDetalle />} />
+            <Route path="empresarial" element={<Empresarial />} />
+            <Route path="empresarial/:id" element={<EmpresarialDetalle />} />
             <Route path="grupos" element={<Grupos />} />
             <Route path="grupos/:id" element={<GrupoDetalle />} />
             <Route path="participantes" element={<Participantes />} />
@@ -293,6 +300,7 @@ export default function AulaApp() {
             <Route path="perfil" element={<Perfil />} />
             <Route path="perfil/:id" element={<PerfilDeColega />} />
             <Route path="afiliados/*" element={<Afiliados />} />
+            <Route path="materiales" element={<Materiales />} />
             <Route path="muro/estadisticas" element={<Estadisticas />} />
             <Route path="muro" element={<Muro />} />
             <Route path="salas" element={<Salas />} />

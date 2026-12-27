@@ -62,6 +62,8 @@ export const UPLOAD_PURPOSES = {
   perfil: { extensions: IMAGES, maxMb: 10 },
   logo: { extensions: IMAGES, maxMb: 10 },
   portada: { extensions: IMAGES, maxMb: 20 },
+  // Piezas para la visita: láminas, fichas, trípticos, formatos y videos.
+  material: { extensions: ['pdf', 'png', 'jpg', 'jpeg', 'webp', 'mp4', 'pptx', 'docx', 'xlsx'], maxMb: 1024 },
 };
 
 export function extensionOf(filename) {

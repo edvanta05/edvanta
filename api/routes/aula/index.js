@@ -31,6 +31,8 @@ import { adminCorreosRouter } from './admin-correos.js';
 import { attachSession, requireAdmin, requireDocente, requireUser } from './middleware.js';
 import { precioPublicoRouter } from './precio-publico.js';
 import { adminComunidadRouter } from './admin-comunidad.js';
+import { adminEmpresarialRouter } from './empresarial.js';
+import { materialesRouter } from './materiales.js';
 import { adminEbooksRouter } from './admin-ebooks.js';
 import { adminAfiliadosRouter, afiliadosRouter } from './afiliados.js';
 import {
@@ -65,6 +67,7 @@ export function createAulaRouter({
   router.use('/auth', authRouter(deps));
   router.use('/uploads', requireUser, uploadsRouter(deps));
   router.use('/files', requireUser, filesRouter(deps));
+  router.use('/me/materiales', requireUser, materialesRouter());
   router.use('/me', requireUser, pedagogiaRouter(deps));
   router.use('/me', requireUser, meRouter(deps));
   // Perfil, muro, salas de estudio y salas de proyectos.
@@ -98,6 +101,8 @@ export function createAulaRouter({
   admin.use('/oportunidades', adminOportunidadesRouter());
   admin.use('/afiliados', adminAfiliadosRouter(deps));
   admin.use('/audit', adminAuditRouter(deps));
+  // Avance de cada empresa cliente, sus materiales de campo y los pedidos de su equipo.
+  admin.use('/empresarial', adminEmpresarialRouter());
   admin.use('/', adminPeopleRouter(deps));
   admin.use('/', adminCoursesRouter(deps));
   admin.use('/', adminModeracionRouter(deps));

@@ -180,6 +180,32 @@ vigente de los recursos publicados, y solo si el curso tiene la biblioteca
 activa. El contenido lo carga el equipo de Edvanta; el aula no genera
 textos.
 
+### Capacitación empresarial y materiales de campo
+
+`/aula/admin/empresarial` muestra cómo va cada empresa cliente: personas,
+cursos, avance, atrasos, equipo en CSV (una fila por inscripción, separado
+por punto y coma) y sus materiales de campo. El equipo de la empresa ve los
+materiales en `/aula/materiales`. Migración 296; reglas en
+`api/lib/aula/empresarial.js` y `api/lib/aula/materiales.js`.
+
+- **Piezas**: cada una es de una empresa y dice qué se puede hacer con ella
+  (mostrar, imprimir, correo, WhatsApp, redes). Lo que no se marca aparece
+  tachado. Necesita un archivo o un enlace `https`.
+- **WhatsApp y redes** no se pueden marcar sin escribir en la nota quién lo
+  autorizó y cuándo (Decreto 334 de 2022).
+- **Quién la ve**: solo personas de esa empresa, mientras la empresa esté
+  activa y la pieza publicada y vigente. Pasado el último día de vigencia
+  (hora de Colombia) deja de listarse y su archivo deja de abrirse.
+- **Menú**: «Materiales» aparece cuando la empresa tiene su primera pieza
+  publicada.
+- **Pedidos**: el equipo pide material a la medida y ve la respuesta en la
+  misma página, con un aviso en la campana. Rechazar exige explicar por qué.
+- API del equipo: `GET /me/materiales`, `GET|POST /me/materiales/solicitudes`.
+- API de administración, bajo `/admin/empresarial`: `GET /?q=`, `GET /:id`,
+  `GET /:id/equipo.csv`, `GET|POST /:id/materiales`,
+  `PUT|DELETE /:id/materiales/:pieza`, `GET /solicitudes-material`,
+  `PATCH /solicitudes-material/:id`.
+
 ### Archivos
 
 - Subida por partes de 64 MB (`POST /uploads`, `PUT /uploads/:id/chunk`,

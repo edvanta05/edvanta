@@ -9,7 +9,7 @@ import {
   CHUNK_SIZE, FILE_TYPES, checkUpload, matchesSignature, newStorageKey, parseRange, safeOriginalName, uploadRules,
 } from '../../lib/aula/storage.js';
 
-const ADMIN_PURPOSES = ['contenido', 'recurso', 'logo', 'portada', 'entrega', 'foro', 'sala', 'muro', 'perfil'];
+const ADMIN_PURPOSES = ['contenido', 'recurso', 'logo', 'portada', 'entrega', 'foro', 'sala', 'muro', 'perfil', 'material'];
 // Un docente o administrador también puede cursar: «entrega» exige matrícula abierta (contextLimits).
 const DOCENTE_PURPOSES = ['recurso', 'entrega', 'sala', 'muro', 'perfil'];
 const PARTICIPANT_PURPOSES = ['entrega', 'foro', 'sala', 'muro', 'perfil'];
@@ -228,7 +228,7 @@ export function filesRouter({ storage }) {
 
   async function load(req) {
     const fileId = idField(req.params.id, 'id', 'El archivo');
-    const access = await fileAccess(req.aula.db, req.aula.user, fileId);
+    const access = await fileAccess(req.aula.db, req.aula.user, fileId, { now: req.aula.now });
     if (!access || !access.canView) throw notFound('No encontramos ese archivo o no tienes acceso a él.');
     return access;
   }

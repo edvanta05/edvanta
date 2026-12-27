@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useLocation, useSearchParams } from 'react-router-dom';
 
 /**
  * Carga datos con estados de carga/error y recarga manual.
@@ -31,6 +31,14 @@ export function useAsync(fn, deps = []) {
   })), []);
 
   return { ...state, reload, setData };
+}
+
+/** Al llegar con #id (un aviso de la campana), baja hasta esa parte cuando ya está en la página. */
+export function useAncla(id, lista) {
+  const { hash, key } = useLocation();
+  useEffect(() => {
+    if (lista && hash === `#${id}`) document.getElementById(id)?.scrollIntoView({ block: 'start' });
+  }, [id, lista, hash, key]);
 }
 
 export function useDebounced(value, delay = 300) {
