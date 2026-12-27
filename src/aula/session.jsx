@@ -2,6 +2,8 @@
 import { Navigate, useLocation } from 'react-router-dom';
 import { get, post } from './api';
 import { PageError, PageLoader } from './ui/States';
+import { AULA_INSTITUCIONAL, BASES } from './navegacion';
+import { esDeInstitucion } from './institucion';
 
 const SessionContext = createContext(null);
 
@@ -127,9 +129,15 @@ export function useAulaSessionOptional() {
   return useContext(SessionContext);
 }
 
+/**
+ * El inicio de cada quien, en el aula que le corresponde: el equipo de una
+ * institución y quien la administra viven en /campus; el profesional que
+ * estudia por su cuenta, en /aula (docs/aula/PROFESIONALES-E-INSTITUCIONES.md).
+ */
 export const homeFor = (user) => (user?.role === 'admin' ? '/aula/admin'
   : user?.role === 'docente' ? '/aula/docente'
-  : user?.role === 'empresa' ? '/aula/empresa'
+  : user?.role === 'empresa' ? `${AULA_INSTITUCIONAL}/equipo`
+  : user?.companyId ? AULA_INSTITUCIONAL
   : '/aula');
 
 /** Solo muestra el contenido con sesión (y el rol pedido); si no, redirige. */
@@ -152,13 +160,19 @@ export function RequireAula({ role, roles, children }) {
   return children;
 }
 
-/** Ruta de destino segura tras iniciar sesión: solo rutas internas del aula. */
+/**
+ * Ruta de destino segura tras iniciar sesión: solo rutas internas de las
+ * dos aulas, y solo las que esa persona puede abrir.
+ */
 export function safeReturn(raw, user) {
-  if (typeof raw === 'string' && raw.startsWith('/aula') && !raw.startsWith('//') && !raw.startsWith('/aula/entrar')) {
-    if (raw.startsWith('/aula/admin') && user?.role !== 'admin') return homeFor(user);
-    if (raw.startsWith('/aula/docente') && !['admin', 'docente'].includes(user?.role)) return homeFor(user);
-    if (raw.startsWith('/aula/empresa') && user?.role !== 'empresa') return homeFor(user);
-    return raw;
-  }
-  return homeFor(user);
+  const interna = typeof raw === 'string' && !raw.startsWith('//')
+    && BASES.some((b) => raw === b || raw.startsWith(`${b}/`))
+    && !raw.startsWith('/aula/entrar');
+  if (!interna) return homeFor(user);
+  if (raw.startsWith('/aula/admin') && user?.role !== 'admin') return homeFor(user);
+  if (raw.startsWith('/aula/docente') && !['admin', 'docente'].includes(user?.role)) return homeFor(user);
+  // El campus es de las instituciones; /aula, de quien estudia por su cuenta.
+  if (raw.startsWith(AULA_INSTITUCIONAL) && !esDeInstitucion(user)) return homeFor(user);
+  if (raw.endsWith('/equipo') && user?.role !== 'empresa') return homeFor(user);
+  return raw;
 }

@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from '../../../navegacion';
 import {
   ArrowDown, ArrowUp, Copy, FolderInput, Layers, Pencil, PlayCircle, Plus, Settings2, Timer, Trash2,
 } from 'lucide-react';

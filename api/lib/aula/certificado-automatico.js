@@ -84,7 +84,9 @@ export async function emitirYAvisar(db, userId, courseId, { mailer = null, siteU
       curso: curso?.title || r.certificado.curso,
       codigo: r.certificado.codigo,
       verificarUrl: `${sitio}/certificados/${r.certificado.codigo}`,
-      cursoUrl: `${sitio}/aula/${curso?.slug || `curso/${courseId}`}`,
+      // Quien estudió por su institución vuelve a su campus; quien lo hizo
+      // por su cuenta, a su aula (docs/aula/PROFESIONALES-E-INSTITUCIONES.md).
+      cursoUrl: `${sitio}${curso?.institucional ? '/campus' : '/aula'}/${curso?.slug || `curso/${courseId}`}`,
       siteUrl: sitio,
     },
   });

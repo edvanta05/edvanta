@@ -1,5 +1,6 @@
 ﻿import { useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, useNavigate } from '../../navegacion';
+import { useParams } from 'react-router-dom';
 import { Ban, Mail, Pencil, Plus, RotateCcw, Trash2, Upload, UserCheck, Users } from 'lucide-react';
 import { api, get, post } from '../../api';
 import { useAsync, useTableState } from '../../hooks';

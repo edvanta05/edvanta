@@ -1,4 +1,5 @@
-﻿import { Link, useParams } from 'react-router-dom';
+﻿import { Link } from '../../navegacion';
+import { useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, ClipboardCheck, FileText, MessageSquare, Settings2, Users } from 'lucide-react';
 import { get } from '../../api';
 import { useAsync } from '../../hooks';

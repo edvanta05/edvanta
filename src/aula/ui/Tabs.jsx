@@ -1,4 +1,5 @@
-import { NavLink, useLocation } from 'react-router-dom';
+import { NavLink } from '../navegacion';
+import { useLocation } from 'react-router-dom';
 
 /**
  * Pestañas de navegación (cada una es una ruta). Se desplazan en

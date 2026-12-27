@@ -1,13 +1,18 @@
 # Aula virtual empresarial (Aula Edvanta)
 
 LMS integrado a Edvanta para cursos propios y capacitaciones privadas para
-empresas. Vive en `/aula` (participantes) y `/aula/admin` (administración).
+empresas. Son dos aulas con dirección propia: `/aula`, la del profesional que
+estudia por su cuenta (con `/aula/admin` para la administración y
+`/aula/docente` para la docencia), y `/campus`, la del equipo de una
+institución y de quien la administra (`/campus/equipo`). Quién es quién, a
+dónde llega cada rol y qué pasa si abre la otra dirección está en
+[docs/aula/PROFESIONALES-E-INSTITUCIONES.md](aula/PROFESIONALES-E-INSTITUCIONES.md).
 
 ## Arquitectura
 
 | Capa | Dónde | Notas |
 |---|---|---|
-| Interfaz | `src/aula/` | React, carga diferida desde `src/App.jsx` (`/aula/*`). |
+| Interfaz | `src/aula/` | React, carga diferida desde `src/App.jsx`, montada dos veces: `/aula/*` y `/campus/*` (`src/aula/navegacion.jsx` traduce los enlaces a su base). |
 | API | `api/routes/aula/` montado en `/api/aula` | Router construido con sus dependencias (`createAulaRouter`). |
 | Reglas | `api/lib/aula/` | Acceso, cuentas, almacenamiento, auditoría. Sin Express. |
 | Datos | `api/migrations/029_aula_schema.sql` | Tablas `aula_*` en el mismo PostgreSQL de la API. |
@@ -139,7 +144,8 @@ mismo en los dos:
 
 - **Edvanta**, en `/aula/admin/empresarial`: todas las empresas, su equipo,
   sus cursos, sus materiales de campo y la bandeja de solicitudes.
-- **La empresa cliente**, en `/aula/empresa`: solo la suya. Las consultas
+- **La empresa cliente**, en `/campus/equipo` (antes `/aula/empresa`, que
+  sigue redirigiendo allá): solo la suya. Las consultas
   salen de su `company_id`, nunca de la dirección, así que no hay forma de
   mirar otra empresa cambiando un número. Ve y responde; crear cursos,
   inscribir gente y publicar material sigue siendo de Edvanta.
@@ -150,7 +156,7 @@ pieza se puede mostrar, imprimir, enviar por correo, por mensajería o
 publicar en redes. Mensajería y redes nacen apagadas y el servidor no las
 enciende sin una nota que diga quién lo autorizó: la publicidad de un
 medicamento de venta con fórmula está prohibida en esos canales (Decreto 334
-de 2022, art. 11). El equipo las ve en `/aula/materiales` y desde ahí pide
+de 2022, art. 11). El equipo las ve en `/campus/materiales` y desde ahí pide
 piezas nuevas (`aula_material_requests`).
 
 **Privacidad del equipo.** Los dos paneles solo cuentan los cursos privados de
@@ -187,7 +193,9 @@ muestra qué cambió y a quién afecta. Al publicar una versión nueva:
 ### Aula del participante
 
 - `/aula`: «Mi aula», con los cursos asignados, su estado, avance y fecha
-  límite.
+  límite. El equipo de una institución ve lo mismo en `/campus`, con el nombre
+  de su institución y el menú «Mi capacitación»; las páginas del curso son las
+  mismas y abren en las dos direcciones.
 - `/aula/curso/:id`: portada del curso (objetivos, contenido, avance por
   clases, evaluaciones y actividades, y recursos). El botón retoma la
   última clase abierta.

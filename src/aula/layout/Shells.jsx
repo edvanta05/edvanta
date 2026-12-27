@@ -1,5 +1,6 @@
 ﻿import { Suspense, useEffect, useRef, useState } from 'react';
-import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
+import { Link, NavLink } from '../navegacion';
+import { Outlet, useLocation } from 'react-router-dom';
 import { ChevronDown, KeyRound, LogOut, Menu, X } from 'lucide-react';
 import { useAulaSession } from '../session';
 import { ROLE_LABEL } from '../labels';

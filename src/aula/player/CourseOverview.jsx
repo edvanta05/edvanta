@@ -2,7 +2,7 @@
  * Portada de un curso: de qué trata, qué se logra y su estructura.
  * La usan la vista previa y el aula del participante.
  */
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import {
   ArrowLeft, CheckCircle2, ChevronDown, Circle, CircleDot, Clock, Download, ExternalLink, Layers, Library, Lock, PlayCircle, Target,
 } from 'lucide-react';

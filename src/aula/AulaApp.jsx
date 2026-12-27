@@ -1,6 +1,15 @@
 ﻿/**
- * Aula Edvanta: aula virtual empresarial (/aula/*).
- * Participantes en /aula, administración en /aula/admin.
+ * Las dos aulas de Edvanta, con la misma aplicación en dos direcciones
+ * independientes (docs/aula/PROFESIONALES-E-INSTITUCIONES.md):
+ *
+ *   /aula    el profesional que estudia por su cuenta; administración en
+ *            /aula/admin y docencia en /aula/docente.
+ *   /campus  el equipo de una institución y quien lo administra, en
+ *            /campus/equipo.
+ *
+ * Cada quien entra a la suya: `homeFor` lleva a cada persona a su aula y
+ * `SoloProfesional` / `SoloInstitucion` devuelven a quien se equivoca de
+ * dirección. Los enlaces se traducen solos (navegacion.jsx).
  */
 import { lazy, Suspense, useEffect } from 'react';
 import { Navigate, Outlet, Route, Routes, useLocation, useSearchParams } from 'react-router-dom';
@@ -21,6 +30,9 @@ import Grupos, { GrupoDetalle } from './pages/admin/Grupos';
 import Importar from './pages/admin/Importar';
 import Participantes, { ParticipanteDetalle } from './pages/admin/Participantes';
 import { AulaSessionProvider, homeFor, RequireAula, useAulaSession } from './session';
+import {
+  AULA_INSTITUCIONAL, AULA_PROFESIONAL, BaseAulaProvider, useBaseAula,
+} from './navegacion';
 import { esDeInstitucion } from './institucion';
 import { Button } from './ui/Button';
 import { EmptyState, PageLoader } from './ui/States';
@@ -106,61 +118,65 @@ const paginasDelCurso = (
   </>
 );
 
+/**
+ * El título de la pestaña, el mismo en las dos direcciones: una página se
+ * llama igual se abra en /aula o en /campus.
+ */
 const TITLES = [
-  [/^\/aula\/entrar/, 'Entrar'],
-  [/^\/aula\/recuperar/, 'Crear o restablecer contraseña'],
-  [/^\/aula\/acceso/, 'Crear contraseña'],
-  [/^\/aula\/cuenta/, 'Mi cuenta'],
-  [/^\/aula\/perfil/, 'Mi perfil'],
-  [/^\/aula\/muro\/estadisticas/, 'Estadísticas'],
-  [/^\/aula\/muro/, 'Muro'],
-  [/^\/aula\/salas\/\d+/, 'Sala de estudio'],
-  [/^\/aula\/salas/, 'Salas de estudio'],
-  [/^\/aula\/proyectos\/\d+/, 'Sala de proyecto'],
-  [/^\/aula\/proyectos/, 'Salas de proyectos'],
-  [/^\/aula\/concurso/, 'Concurso de artículos'],
-  [/^\/aula\/materiales/, 'Materiales de campo'],
-  [/^\/aula\/empresa/, 'Mi equipo'],
-  [/^\/aula\/afiliados/, 'Afiliados'],
-  [/^\/aula\/admin\/afiliados/, 'Afiliados'],
-  [/^\/aula\/admin\/comunidad$/, 'Muro, salas y proyectos'],
-  [/^\/aula\/admin\/assist\/ventas/, 'Ventas'],
-  [/^\/aula\/admin\/assist/, 'Atención y ventas'],
-  [/^\/aula\/admin\/auditoria/, 'Bitácora'],
-  [/^\/aula\/admin\/solicitudes/, 'Solicitudes'],
-  [/^\/aula\/admin\/comunidades/, 'Grupos de apoyo'],
-  [/^\/aula\/admin\/cursos\/\d+\/vista-previa/, 'Vista previa'],
-  [/^\/aula\/admin\/cursos\/\d+\/clases/, 'Editar clase'],
-  [/^\/aula\/admin\/cursos\/\d+/, 'Editar curso'],
-  [/^\/aula\/admin\/cursos/, 'Cursos'],
-  [/^\/aula\/admin\/empresarial/, 'Capacitación empresarial'],
-  [/^\/aula\/admin\/empresas/, 'Empresas'],
-  [/^\/aula\/admin\/grupos/, 'Grupos'],
-  [/^\/aula\/admin\/seguimiento/, 'Seguimiento de estudiantes'],
-  [/^\/aula\/admin\/correos/, 'Correos automáticos y campañas'],
-  [/^\/aula\/admin\/contactos\/importar/, 'Cargar una lista de correos'],
-  [/^\/aula\/admin\/contactos/, 'Contactos y correos'],
-  [/^\/aula\/admin\/embudo/, 'Embudo de ventas'],
-  [/^\/aula\/admin\/finanzas/, 'Finanzas'],
-  [/^\/aula\/admin\/estadistica/, 'Estadística'],
-  [/^\/aula\/admin\/participantes\/importar/, 'Importar participantes'],
-  [/^\/aula\/admin\/participantes/, 'Participantes'],
-  [/^\/aula\/admin/, 'Administración'],
-  [/^\/aula\/(curso\/\d+|curso-[^/]+)\/evaluacion\/quiz/, 'Quiz'],
-  [/^\/aula\/(curso\/\d+|curso-[^/]+)\/evaluacion\/actividad/, 'Actividad'],
-  [/^\/aula\/(curso\/\d+|curso-[^/]+)\/evaluacion\/foro/, 'Foro'],
-  [/^\/aula\/(curso\/\d+|curso-[^/]+)\/evaluacion/, 'Evaluación'],
-  [/^\/aula\/docente\/curso\/\d+\/gestion/, 'Gestionar curso · Docencia'],
-  [/^\/aula\/docente\/curso\/\d+\/actividad/, 'Actividad en grupo · Docencia'],
-  [/^\/aula\/docente\/curso/, 'Curso · Docencia'],
-  [/^\/aula\/docente\/entrega/, 'Revisar entrega'],
-  [/^\/aula\/docente\/foro/, 'Revisar foro'],
-  [/^\/aula\/docente/, 'Docencia'],
-  [/^\/aula\/visor\//, 'Documento'],
-  [/^\/aula\/(curso\/\d+|curso-[^/]+)\/clase/, 'Clase'],
-  [/^\/aula\/(curso\/\d+|curso-[^/]+)\/recursos/, 'Recursos del curso'],
-  [/^\/aula\/(curso\/\d+|curso-[^/]+)\/certificado/, 'Certificado'],
-  [/^\/aula\/curso/, 'Curso'],
+  [/^(?:\/aula|\/campus)\/entrar/, 'Entrar'],
+  [/^(?:\/aula|\/campus)\/recuperar/, 'Crear o restablecer contraseña'],
+  [/^(?:\/aula|\/campus)\/acceso/, 'Crear contraseña'],
+  [/^(?:\/aula|\/campus)\/cuenta/, 'Mi cuenta'],
+  [/^(?:\/aula|\/campus)\/perfil/, 'Mi perfil'],
+  [/^(?:\/aula|\/campus)\/muro\/estadisticas/, 'Estadísticas'],
+  [/^(?:\/aula|\/campus)\/muro/, 'Muro'],
+  [/^(?:\/aula|\/campus)\/salas\/\d+/, 'Sala de estudio'],
+  [/^(?:\/aula|\/campus)\/salas/, 'Salas de estudio'],
+  [/^(?:\/aula|\/campus)\/proyectos\/\d+/, 'Sala de proyecto'],
+  [/^(?:\/aula|\/campus)\/proyectos/, 'Salas de proyectos'],
+  [/^(?:\/aula|\/campus)\/concurso/, 'Concurso de artículos'],
+  [/^(?:\/aula|\/campus)\/materiales/, 'Materiales de campo'],
+  [/^(?:\/aula|\/campus)\/equipo/, 'Mi equipo'],
+  [/^(?:\/aula|\/campus)\/afiliados/, 'Afiliados'],
+  [/^(?:\/aula|\/campus)\/admin\/afiliados/, 'Afiliados'],
+  [/^(?:\/aula|\/campus)\/admin\/comunidad$/, 'Muro, salas y proyectos'],
+  [/^(?:\/aula|\/campus)\/admin\/assist\/ventas/, 'Ventas'],
+  [/^(?:\/aula|\/campus)\/admin\/assist/, 'Atención y ventas'],
+  [/^(?:\/aula|\/campus)\/admin\/auditoria/, 'Bitácora'],
+  [/^(?:\/aula|\/campus)\/admin\/solicitudes/, 'Solicitudes'],
+  [/^(?:\/aula|\/campus)\/admin\/comunidades/, 'Grupos de apoyo'],
+  [/^(?:\/aula|\/campus)\/admin\/cursos\/\d+\/vista-previa/, 'Vista previa'],
+  [/^(?:\/aula|\/campus)\/admin\/cursos\/\d+\/clases/, 'Editar clase'],
+  [/^(?:\/aula|\/campus)\/admin\/cursos\/\d+/, 'Editar curso'],
+  [/^(?:\/aula|\/campus)\/admin\/cursos/, 'Cursos'],
+  [/^(?:\/aula|\/campus)\/admin\/empresarial/, 'Capacitación empresarial'],
+  [/^(?:\/aula|\/campus)\/admin\/empresas/, 'Empresas'],
+  [/^(?:\/aula|\/campus)\/admin\/grupos/, 'Grupos'],
+  [/^(?:\/aula|\/campus)\/admin\/seguimiento/, 'Seguimiento de estudiantes'],
+  [/^(?:\/aula|\/campus)\/admin\/correos/, 'Correos automáticos y campañas'],
+  [/^(?:\/aula|\/campus)\/admin\/contactos\/importar/, 'Cargar una lista de correos'],
+  [/^(?:\/aula|\/campus)\/admin\/contactos/, 'Contactos y correos'],
+  [/^(?:\/aula|\/campus)\/admin\/embudo/, 'Embudo de ventas'],
+  [/^(?:\/aula|\/campus)\/admin\/finanzas/, 'Finanzas'],
+  [/^(?:\/aula|\/campus)\/admin\/estadistica/, 'Estadística'],
+  [/^(?:\/aula|\/campus)\/admin\/participantes\/importar/, 'Importar participantes'],
+  [/^(?:\/aula|\/campus)\/admin\/participantes/, 'Participantes'],
+  [/^(?:\/aula|\/campus)\/admin/, 'Administración'],
+  [/^(?:\/aula|\/campus)\/(curso\/\d+|curso-[^/]+)\/evaluacion\/quiz/, 'Quiz'],
+  [/^(?:\/aula|\/campus)\/(curso\/\d+|curso-[^/]+)\/evaluacion\/actividad/, 'Actividad'],
+  [/^(?:\/aula|\/campus)\/(curso\/\d+|curso-[^/]+)\/evaluacion\/foro/, 'Foro'],
+  [/^(?:\/aula|\/campus)\/(curso\/\d+|curso-[^/]+)\/evaluacion/, 'Evaluación'],
+  [/^(?:\/aula|\/campus)\/docente\/curso\/\d+\/gestion/, 'Gestionar curso · Docencia'],
+  [/^(?:\/aula|\/campus)\/docente\/curso\/\d+\/actividad/, 'Actividad en grupo · Docencia'],
+  [/^(?:\/aula|\/campus)\/docente\/curso/, 'Curso · Docencia'],
+  [/^(?:\/aula|\/campus)\/docente\/entrega/, 'Revisar entrega'],
+  [/^(?:\/aula|\/campus)\/docente\/foro/, 'Revisar foro'],
+  [/^(?:\/aula|\/campus)\/docente/, 'Docencia'],
+  [/^(?:\/aula|\/campus)\/visor\//, 'Documento'],
+  [/^(?:\/aula|\/campus)\/(curso\/\d+|curso-[^/]+)\/clase/, 'Clase'],
+  [/^(?:\/aula|\/campus)\/(curso\/\d+|curso-[^/]+)\/recursos/, 'Recursos del curso'],
+  [/^(?:\/aula|\/campus)\/(curso\/\d+|curso-[^/]+)\/certificado/, 'Certificado'],
+  [/^(?:\/aula|\/campus)\/curso/, 'Curso'],
   [/^\/aula/, 'Mi aula'],
 ];
 
@@ -184,9 +200,14 @@ function RoleShell() {
 
 function Home() {
   const { user } = useAulaSession();
+  const base = useBaseAula();
   if (user.role === 'admin') return <Navigate to="/aula/admin" replace />;
   if (user.role === 'docente') return <Navigate to="/aula/docente" replace />;
-  if (user.role === 'empresa') return <Navigate to="/aula/empresa" replace />;
+  if (user.role === 'empresa') return <Navigate to={`${AULA_INSTITUCIONAL}/equipo`} replace />;
+  // Cada uno en su aula: quien llega por su institución estudia en el
+  // campus, y quien estudia por su cuenta, en /aula.
+  const suya = esDeInstitucion(user) ? AULA_INSTITUCIONAL : AULA_PROFESIONAL;
+  if (base !== suya) return <Navigate to={suya} replace />;
   return <MarcoAula><MiAula /></MarcoAula>;
 }
 
@@ -194,6 +215,23 @@ function Home() {
 function SoloProfesional({ children }) {
   const { user } = useAulaSession();
   return esDeInstitucion(user) ? <Navigate to={homeFor(user)} replace /> : children;
+}
+
+/** El campus es de las instituciones: a quien no lo es, a su propia aula. */
+function SoloInstitucion({ children }) {
+  const { user } = useAulaSession();
+  return esDeInstitucion(user) ? children : <Navigate to={AULA_PROFESIONAL} replace />;
+}
+
+/**
+ * Páginas que solo existen en el campus, como el panel de quien administra
+ * la institución: abiertas desde /aula, llevan a su dirección de verdad.
+ */
+function EnElCampus({ children }) {
+  const base = useBaseAula();
+  const { pathname, search } = useLocation();
+  if (base === AULA_INSTITUCIONAL) return <SoloInstitucion>{children}</SoloInstitucion>;
+  return <Navigate to={`${AULA_INSTITUCIONAL}${pathname.slice(AULA_PROFESIONAL.length)}${search}`} replace />;
 }
 
 function NotFoundInAula() {
@@ -217,118 +255,123 @@ function AlAccesoUnico() {
   return null;
 }
 
-export default function AulaApp() {
+export default function AulaApp({ base = AULA_PROFESIONAL }) {
   return (
-    <AulaSessionProvider>
-      <ToastProvider>
-        <DocumentMeta />
-        <Routes>
-          {/* Un solo inicio de sesión: el del aula se retira y redirige
-              al de Edvanta, conservando a dónde quería ir la persona. */}
-          <Route path="entrar" element={<AlAccesoUnico />} />
-          <Route path="recuperar" element={<Recuperar />} />
-          <Route path="acceso" element={<Acceso />} />
+    <BaseAulaProvider base={base}>
+        <AulaSessionProvider>
+        <ToastProvider>
+          <DocumentMeta />
+          <Routes>
+            {/* Un solo inicio de sesión: el del aula se retira y redirige
+                al de Edvanta, conservando a dónde quería ir la persona. */}
+            <Route path="entrar" element={<AlAccesoUnico />} />
+            <Route path="recuperar" element={<Recuperar />} />
+            <Route path="acceso" element={<Acceso />} />
 
-          <Route path="admin" element={<RequireAula role="admin"><AdminShell /></RequireAula>}>
-            <Route index element={<Resumen />} />
-            <Route path="assist" element={<AssistLayout />}>
-              <Route index element={<AssistBandeja />} />
-              <Route path="personas" element={<AssistPersonas />} />
-              <Route path="persona" element={<AssistPersona />} />
-              <Route path="ventas" element={<AssistVentas />} />
-            </Route>
-            <Route path="empresarial" element={<Empresarial />} />
-            <Route path="empresarial/:id" element={<EmpresaCapacitacion />} />
-            <Route path="empresas" element={<Empresas />} />
-            <Route path="empresas/:id" element={<EmpresaDetalle />} />
-            <Route path="grupos" element={<Grupos />} />
-            <Route path="grupos/:id" element={<GrupoDetalle />} />
-            <Route path="participantes" element={<Participantes />} />
-            <Route path="participantes/importar" element={<Importar />} />
-            <Route path="participantes/:id" element={<ParticipanteDetalle />} />
-            <Route path="seguimiento" element={fullPage(<Seguimiento />)} />
-            <Route path="contactos" element={fullPage(<Contactos />)} />
-            <Route path="correos" element={<Correos />} />
-            <Route path="contactos/importar" element={<ImportarLista />} />
-            <Route path="embudo" element={<Embudo />} />
-            <Route path="afiliados" element={<AdminAfiliados />} />
-            <Route path="afiliados/:id" element={<AdminAfiliado />} />
-            <Route path="finanzas" element={<Finanzas />} />
-            <Route path="estadistica" element={<Estadistica />} />
-            <Route path="cursos" element={<Cursos />} />
-            <Route path="cursos/:id" element={<CursoLayout />}>
-              <Route index element={<Contenido />} />
-              <Route path="clases/:lessonId" element={<ClaseEditor />} />
-              <Route path="informacion" element={<Informacion />} />
-              <Route path="revision" element={<Revision />} />
-              <Route path="calificaciones" element={<Calificaciones />} />
-              <Route path="participacion" element={<Participacion />} />
-              <Route path="reglas" element={<Reglas />} />
-              <Route path="recursos" element={<Recursos />} />
-              <Route path="participantes" element={<ParticipantesCurso />} />
-              <Route path="docentes" element={<DocentesCurso />} />
-              <Route path="versiones" element={<Versiones />} />
+            <Route path="admin" element={<RequireAula role="admin"><AdminShell /></RequireAula>}>
+              <Route index element={<Resumen />} />
+              <Route path="assist" element={<AssistLayout />}>
+                <Route index element={<AssistBandeja />} />
+                <Route path="personas" element={<AssistPersonas />} />
+                <Route path="persona" element={<AssistPersona />} />
+                <Route path="ventas" element={<AssistVentas />} />
+              </Route>
+              <Route path="empresarial" element={<Empresarial />} />
+              <Route path="empresarial/:id" element={<EmpresaCapacitacion />} />
+              <Route path="empresas" element={<Empresas />} />
+              <Route path="empresas/:id" element={<EmpresaDetalle />} />
+              <Route path="grupos" element={<Grupos />} />
+              <Route path="grupos/:id" element={<GrupoDetalle />} />
+              <Route path="participantes" element={<Participantes />} />
+              <Route path="participantes/importar" element={<Importar />} />
+              <Route path="participantes/:id" element={<ParticipanteDetalle />} />
+              <Route path="seguimiento" element={fullPage(<Seguimiento />)} />
+              <Route path="contactos" element={fullPage(<Contactos />)} />
+              <Route path="correos" element={<Correos />} />
+              <Route path="contactos/importar" element={<ImportarLista />} />
+              <Route path="embudo" element={<Embudo />} />
+              <Route path="afiliados" element={<AdminAfiliados />} />
+              <Route path="afiliados/:id" element={<AdminAfiliado />} />
+              <Route path="finanzas" element={<Finanzas />} />
+              <Route path="estadistica" element={<Estadistica />} />
+              <Route path="cursos" element={<Cursos />} />
+              <Route path="cursos/:id" element={<CursoLayout />}>
+                <Route index element={<Contenido />} />
+                <Route path="clases/:lessonId" element={<ClaseEditor />} />
+                <Route path="informacion" element={<Informacion />} />
+                <Route path="revision" element={<Revision />} />
+                <Route path="calificaciones" element={<Calificaciones />} />
+                <Route path="participacion" element={<Participacion />} />
+                <Route path="reglas" element={<Reglas />} />
+                <Route path="recursos" element={<Recursos />} />
+                <Route path="participantes" element={<ParticipantesCurso />} />
+                <Route path="docentes" element={<DocentesCurso />} />
+                <Route path="versiones" element={<Versiones />} />
+                <Route path="*" element={<NotFoundInAula />} />
+              </Route>
+              <Route path="comunidad" element={<AdminComunidad />} />
+              <Route path="comentarios" element={<Moderacion />} />
+              <Route path="solicitudes" element={<Solicitudes />} />
+              <Route path="comunidades" element={<Comunidades />} />
+              <Route path="auditoria" element={<Bitacora />} />
               <Route path="*" element={<NotFoundInAula />} />
             </Route>
-            <Route path="comunidad" element={<AdminComunidad />} />
-            <Route path="comentarios" element={<Moderacion />} />
-            <Route path="solicitudes" element={<Solicitudes />} />
-            <Route path="comunidades" element={<Comunidades />} />
-            <Route path="auditoria" element={<Bitacora />} />
-            <Route path="*" element={<NotFoundInAula />} />
-          </Route>
 
-          {/* Vista previa a pantalla completa, como la vería un participante. */}
-          <Route path="admin/cursos/:id/vista-previa" element={<RequireAula role="admin">{fullPage(<VistaPrevia />)}</RequireAula>} />
-          <Route path="admin/cursos/:id/vista-previa/:lessonId" element={<RequireAula role="admin">{fullPage(<VistaPrevia />)}</RequireAula>} />
+            {/* Vista previa a pantalla completa, como la vería un participante. */}
+            <Route path="admin/cursos/:id/vista-previa" element={<RequireAula role="admin">{fullPage(<VistaPrevia />)}</RequireAula>} />
+            <Route path="admin/cursos/:id/vista-previa/:lessonId" element={<RequireAula role="admin">{fullPage(<VistaPrevia />)}</RequireAula>} />
 
-          <Route path="docente" element={<RequireAula roles={['docente', 'admin']}><DocenteShell /></RequireAula>}>
-            <Route index element={fullPage(<DocenteCursos />)} />
-            <Route path="curso/:courseId" element={fullPage(<DocenteCurso />)} />
-            <Route path="curso/:courseId/gestion" element={fullPage(<DocenteGestion />)} />
-            <Route path="curso/:courseId/actividad/:activityId" element={fullPage(<DocenteActividad />)} />
-            <Route path="entrega/:submissionId" element={fullPage(<DocenteEntrega />)} />
-            <Route path="foro/:forumId" element={fullPage(<DocenteForo />)} />
-            <Route path="*" element={<NotFoundInAula />} />
-          </Route>
+            <Route path="docente" element={<RequireAula roles={['docente', 'admin']}><DocenteShell /></RequireAula>}>
+              <Route index element={fullPage(<DocenteCursos />)} />
+              <Route path="curso/:courseId" element={fullPage(<DocenteCurso />)} />
+              <Route path="curso/:courseId/gestion" element={fullPage(<DocenteGestion />)} />
+              <Route path="curso/:courseId/actividad/:activityId" element={fullPage(<DocenteActividad />)} />
+              <Route path="entrega/:submissionId" element={fullPage(<DocenteEntrega />)} />
+              <Route path="foro/:forumId" element={fullPage(<DocenteForo />)} />
+              <Route path="*" element={<NotFoundInAula />} />
+            </Route>
 
-          {/* Un documento o una presentación en su propia pestaña («Abrir» del visor). */}
-          <Route path="visor/:fileId" element={<RequireAula>{fullPage(<Visor />)}</RequireAula>} />
+            {/* Un documento o una presentación en su propia pestaña («Abrir» del visor). */}
+            <Route path="visor/:fileId" element={<RequireAula>{fullPage(<Visor />)}</RequireAula>} />
 
-          {/* Curso del participante a pantalla completa, por su nombre
-              (/aula/curso-de-…). La dirección vieja por id lleva a esa. */}
-          <Route path=":cursoRef" element={<RequireAula>{fullPage(<CursoParticipante />)}</RequireAula>}>
-            {paginasDelCurso}
-          </Route>
-          <Route path="curso/:courseId" element={<RequireAula>{fullPage(<CursoParticipante />)}</RequireAula>}>
-            {paginasDelCurso}
-          </Route>
+            {/* Curso del participante a pantalla completa, por su nombre
+                (/aula/curso-de-…). La dirección vieja por id lleva a esa. */}
+            <Route path=":cursoRef" element={<RequireAula>{fullPage(<CursoParticipante />)}</RequireAula>}>
+              {paginasDelCurso}
+            </Route>
+            <Route path="curso/:courseId" element={<RequireAula>{fullPage(<CursoParticipante />)}</RequireAula>}>
+              {paginasDelCurso}
+            </Route>
 
-          <Route index element={<RequireAula><Home /></RequireAula>} />
+            <Route index element={<RequireAula><Home /></RequireAula>} />
 
-          {/* La comunidad es la misma para todos los roles. */}
-          <Route element={<RequireAula><MarcoAula /></RequireAula>}>
-            <Route path="materiales" element={<Materiales />} />
-            <Route path="empresa" element={<RequireAula role="empresa"><Empresa /></RequireAula>} />
-            <Route path="perfil" element={<Perfil />} />
-            <Route path="perfil/:id" element={<PerfilDeColega />} />
-            <Route path="afiliados/*" element={<SoloProfesional><Afiliados /></SoloProfesional>} />
-            <Route path="muro/estadisticas" element={<Estadisticas />} />
-            <Route path="muro" element={<Muro />} />
-            <Route path="salas" element={<Salas />} />
-            <Route path="salas/:id" element={<Sala />} />
-            <Route path="proyectos" element={<Proyectos />} />
-            <Route path="proyectos/:id" element={<Proyecto />} />
-            <Route path="concurso" element={<Concurso />} />
-          </Route>
+            {/* La comunidad es la misma para todos los roles. */}
+            <Route element={<RequireAula><MarcoAula /></RequireAula>}>
+              <Route path="materiales" element={<Materiales />} />
+              {/* El panel de quien administra la institución vive en el
+                  campus; /aula/empresa sigue llevando allá. */}
+              <Route path="equipo" element={<EnElCampus><RequireAula role="empresa"><Empresa /></RequireAula></EnElCampus>} />
+              <Route path="empresa" element={<Navigate to={`${AULA_INSTITUCIONAL}/equipo`} replace />} />
+              <Route path="perfil" element={<Perfil />} />
+              <Route path="perfil/:id" element={<PerfilDeColega />} />
+              <Route path="afiliados/*" element={<SoloProfesional><Afiliados /></SoloProfesional>} />
+              <Route path="muro/estadisticas" element={<Estadisticas />} />
+              <Route path="muro" element={<Muro />} />
+              <Route path="salas" element={<Salas />} />
+              <Route path="salas/:id" element={<Sala />} />
+              <Route path="proyectos" element={<Proyectos />} />
+              <Route path="proyectos/:id" element={<Proyecto />} />
+              <Route path="concurso" element={<Concurso />} />
+            </Route>
 
-          <Route element={<RequireAula><RoleShell /></RequireAula>}>
-            <Route path="cuenta" element={<Cuenta />} />
-            <Route path="*" element={<NotFoundInAula />} />
-          </Route>
-        </Routes>
-      </ToastProvider>
-    </AulaSessionProvider>
+            <Route element={<RequireAula><RoleShell /></RequireAula>}>
+              <Route path="cuenta" element={<Cuenta />} />
+              <Route path="*" element={<NotFoundInAula />} />
+            </Route>
+          </Routes>
+        </ToastProvider>
+      </AulaSessionProvider>
+    </BaseAulaProvider>
   );
 }
 

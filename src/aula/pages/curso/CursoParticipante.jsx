@@ -5,7 +5,8 @@
  * recursos. Las actualizaciones de avance conservan el mismo snapshot.
  */
 import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Link, Navigate, Outlet, useLocation, useOutletContext, useParams } from 'react-router-dom';
+import { Link, Navigate } from '../../navegacion';
+import { Outlet, useLocation, useOutletContext, useParams } from 'react-router-dom';
 import { ArrowLeft, Building2, CalendarClock, Eye, Lock, SearchX } from 'lucide-react';
 import { get, post } from '../../api';
 import { useAsync } from '../../hooks';

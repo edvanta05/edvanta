@@ -9,7 +9,8 @@
  *    cualquier momento; sin el pago aprobado no se emite.
  */
 import { useEffect, useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { Link } from '../../navegacion';
+import { useLocation } from 'react-router-dom';
 import {
   ArrowLeft, Award, Check, Copy, Download, ExternalLink, Share2, ShieldCheck, ShoppingCart, Star,
 } from 'lucide-react';

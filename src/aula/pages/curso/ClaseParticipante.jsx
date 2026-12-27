@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Navigate, useNavigate, useParams } from 'react-router-dom';
+import { Navigate, useNavigate } from '../../navegacion';
+import { useParams } from 'react-router-dom';
 import { Award, BookOpen, CheckCircle2, Clock, ClipboardCheck, Library, PartyPopper, PlayCircle } from 'lucide-react';
 import { post } from '../../api';
 import { fmtDate } from '../../labels';

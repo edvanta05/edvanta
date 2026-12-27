@@ -6,7 +6,7 @@
  * Las piezas son las de la página de clase (components/clase); aquí solo
  * se traducen los datos del aula.
  */
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import { ClipboardCheck, FileText, MessageSquare } from 'lucide-react';
 import { Actividades, PanelDeEstudio, Temario } from '../../components/clase/piezas';
 import ApuntesDelAula from '../../components/clase/ApuntesDelAula';

@@ -1,6 +1,7 @@
 /** Una sala de estudio: ruta, artículos, investigación, chat, sesiones y archivos. */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate } from '../navegacion';
+import { useParams, useSearchParams } from 'react-router-dom';
 import {
   ArrowLeft, CalendarPlus, Check, CircleHelp, ClipboardList, FileImage, FileText, MessagesSquare, Plus, Send, Trash2, Upload, Video, X, Zap,
 } from 'lucide-react';

@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link } from '../../navegacion';
+import { useParams } from 'react-router-dom';
 import { ArrowLeft, BarChart3, ClipboardCheck, Layers, MessageSquare, SlidersHorizontal } from 'lucide-react';
 import { get } from '../../api';
 import { useAsync } from '../../hooks';

@@ -176,7 +176,7 @@ function RedirigeA({ to }) {
  */
 function StoreGlobals() {
   const { pathname } = useLocation();
-  if (pathname === '/aula' || pathname.startsWith('/aula/') || pathname === '/br' || pathname.startsWith('/br/')) return null;
+  if (['/aula', '/campus'].some((b) => pathname === b || pathname.startsWith(`${b}/`)) || pathname === '/br' || pathname.startsWith('/br/')) return null;
   // El carrito es una página (/carrito) y muestra sus propios resultados.
   if (pathname === '/carrito' || pathname.startsWith('/carrito/')) return null;
   return (
@@ -195,7 +195,7 @@ function StoreGlobals() {
  * sola paleta, letra y botones (.edvanta-theme).
  */
 const APLICACIONES = [
-  '/fst-app', '/mi-espacio', '/vida-360', '/aula',
+  '/fst-app', '/mi-espacio', '/vida-360', '/aula', '/campus',
   '/vida-360-pro/workspace', '/atenfarmaclinic/workspace',
 ];
 
@@ -310,8 +310,11 @@ export default function App() {
         {/* Enfermedades tiroideas (FST) */}
         <Route path="/enfermedades/:slug" element={<EnfermedadPage />} />
 
-        {/* Aula virtual empresarial de Edvanta */}
+        {/* Las dos aulas, cada una en su dirección: /aula es la del
+            profesional que estudia por su cuenta y /campus la del equipo
+            de una institución (docs/aula/PROFESIONALES-E-INSTITUCIONES.md). */}
         <Route path="/aula/*" element={<AulaApp />} />
+        <Route path="/campus/*" element={<AulaApp base="/campus" />} />
 
         {/* Academia FST */}
         <Route path="/academia" element={<AcademiaIndex />} />

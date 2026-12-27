@@ -11,7 +11,8 @@
  * Quien no está inscrito ve las condiciones y se inscribe aquí mismo.
  */
 import { lazy, Suspense, useMemo, useState } from 'react';
-import { Link, Navigate, Route, Routes, useParams } from 'react-router-dom';
+import { Link, Navigate } from '../navegacion';
+import { Route, Routes, useParams } from 'react-router-dom';
 import {
   Archive, ArchiveRestore, BadgePercent, ChartColumn, Copy, Download, FolderOpen, Link2, MousePointerClick, Pencil, Plus, QrCode, Rocket, Share2, ShoppingBag, UserPlus, Users, Wallet,
 } from 'lucide-react';

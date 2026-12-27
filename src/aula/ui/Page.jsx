@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import { ArrowLeft } from 'lucide-react';
 
 export function PageHeader({ title, description, actions, back, eyebrow }) {

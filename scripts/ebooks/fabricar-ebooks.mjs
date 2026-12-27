@@ -659,6 +659,7 @@ function escribirCatalogo(entradas) {
   }
   const ebooks = entradas.map(({ _spec, ...e }) => e);
   escribirVentaDelServidor(entradas);
+  escribirVitrinaDelAula(ebooks);
   mkdirSync(path.dirname(CATALOGO), { recursive: true });
   writeFileSync(CATALOGO, `/**
  * Catálogo de ebooks de Edvanta: colecciones y productos por público.
@@ -711,6 +712,44 @@ function escribirVentaDelServidor(entradas) {
  * (lib/ebooks.js); sin PDF subido, el ebook no se cobra.
  */
 export const EBOOKS_A_LA_VENTA = ${JSON.stringify(venta, null, 2)};
+`);
+}
+
+/**
+ * Lo poco que el aula necesita para ofrecer guías al estudiante: portada,
+ * precio y con qué curso va. El catálogo completo pesa casi medio mega por
+ * sus índices y capítulos, y el aula es lo primero que abre en el celular,
+ * así que lleva su propio archivo, corto.
+ */
+function escribirVitrinaDelAula(ebooks) {
+  const corta = (t, n) => (t && t.length > n ? `${t.slice(0, n).replace(/\s+\S*$/, '')}…` : t || '');
+  const vitrina = ebooks
+    .filter((e) => ['aprobado', 'revisado'].includes(e.estado) && e.precio)
+    .map((e) => ({
+      slug: e.slug,
+      titulo: e.titulo,
+      publico: e.publico,
+      edicion: e.edicion,
+      area: e.area,
+      coleccion: e.coleccion,
+      portada: e.portada,
+      paginas: e.paginas ?? null,
+      precio: e.precio,
+      resumen: corta(e.descripcion, 150),
+      ...(e.volumen ? { volumen: e.volumen } : {}),
+      ...(e.cursoRelacionado ? { cursoRelacionado: e.cursoRelacionado } : {}),
+    }));
+  writeFileSync(path.join(RAIZ, 'src', 'data', 'ebooks', 'vitrina.js'), `/**
+ * Las guías que el aula le ofrece a quien estudia: lo justo para la
+ * tarjeta (portada, precio, páginas) y para elegir cuál mostrar (área,
+ * público, curso relacionado). ARCHIVO GENERADO por
+ * scripts/ebooks/fabricar-ebooks.mjs: no se edita a mano.
+ *
+ * Existe aparte de catalogo.js porque ese pesa casi medio mega con sus
+ * índices y capítulos, y Mi aula es lo primero que abre el estudiante.
+ * La ficha y la compra siguen en /ebooks/<slug>.
+ */
+export const GUIAS_DEL_AULA = ${JSON.stringify(vitrina, null, 1)};
 `);
 }
 

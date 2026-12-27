@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../../../navegacion';
 import {
   Building2, CalendarDays, RotateCcw, User, UserMinus, UserPlus, Users, UsersRound, XCircle,
 } from 'lucide-react';

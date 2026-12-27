@@ -1,7 +1,7 @@
 /** Salas de estudio: encontrar una, unirse o abrir la propia. */
 import { useNombre } from '../components/AyudaWhatsApp';
 import { useEffect, useRef, useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from '../navegacion';
 import { Activity, BookOpen, LayoutGrid, MessagesSquare, Plus, Trophy, UsersRound } from 'lucide-react';
 import { get, post } from '../api';
 import { AREAS, Campo, Carga, Falla, haceCuanto, Opciones, Puntos, useAccion, Vacio } from '../comunidad/piezas';
