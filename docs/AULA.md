@@ -110,6 +110,11 @@ Información, Reglas y fechas, Recursos, Participantes y Versiones.
   de Colombia.
 - **Vista previa**: `/aula/admin/cursos/:id/vista-previa` muestra la copia
   de trabajo tal como la verá un participante, sin registrar avance.
+- **Importar curso**: carga un paquete `.json` (textos y archivos juntos) en
+  un curso privado de empresa, nuevo o existente. Lo que ya existe con el
+  mismo título se actualiza; nada se publica solo. El paquete lo arma
+  `.claude/skills/edvanta-activos-visuales/herramienta/empaquetar-curso.mjs`
+  y no se guarda en el repositorio: es material del cliente.
 - **Duplicar**: copia estructura, bloques y recursos a un borrador nuevo,
   también para otra empresa. Un curso publicado o asignado no se elimina:
   se archiva (y se puede restaurar).

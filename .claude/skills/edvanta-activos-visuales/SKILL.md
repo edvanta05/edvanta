@@ -63,3 +63,12 @@ Mide recortes, choques, márgenes, contraste, tamaños, huérfanas, referencias,
 - Actualiza solo los archivos que cambiaron, sobre la última versión.
 - Mira el lienzo real: Claude Design no respeta todo lo que respeta el navegador (por ejemplo, ignora `<colgroup>`).
 - Reporta: enlaces, lo que cambió, lo que falta, contradicciones y créditos gastados.
+
+## Fase 6. Curso de la empresa en el aula
+
+Las piezas de marca van en un curso **privado** de la empresa, nunca en el curso público de la molécula.
+
+- Exporta cada pieza a PDF con sus imágenes y tipografías reales. Quita las páginas «solo para el facilitador» del PDF que verán los participantes y entrégalas aparte.
+- Escribe `curso.json` (curso, portada, módulos, clases, bloques y recursos) en una carpeta fuera del repositorio, junto a los PDF.
+- `node herramienta/empaquetar-curso.mjs <carpeta> <salida.json>` lo junta en un solo archivo.
+- Una persona administradora lo carga en `/aula/admin/cursos` › **Importar curso**, lo revisa y lo publica. Para actualizar una pieza se importa de nuevo sobre el mismo curso, con los mismos títulos.

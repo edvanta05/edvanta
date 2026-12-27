@@ -1,7 +1,10 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { BookOpen, Building2, Copy, GraduationCap, Plus } from 'lucide-react';
-import { fileUrl, get, post } from '../../api';
+import { BookOpen, Building2, Copy, FileUp, GraduationCap, Plus } from 'lucide-react';
+import {
+  fileUrl, get, patch, post, uploadFile,
+} from '../../api';
+import { importarCurso, leerPaquete, resumenDe } from '../../importarCurso';
 import { useAsync, useTableState } from '../../hooks';
 import { COURSE_STATUS, fmtDate, plural } from '../../labels';
 import { Badge, StatusBadge } from '../../ui/Badge';
@@ -114,6 +117,90 @@ export function CourseCreateModal({ open, onClose, source = null, defaultCompany
   );
 }
 
+/** Carga un paquete de curso en un curso privado, nuevo o existente. */
+function ImportarCursoModal({ open, onClose }) {
+  const navigate = useNavigate();
+  const toast = useToast();
+  const companies = useCompanyOptions();
+  const [paquete, setPaquete] = useState(null);
+  const [companyId, setCompanyId] = useState('');
+  const [destino, setDestino] = useState('');
+  const [avance, setAvance] = useState('');
+  const [error, setError] = useState(null);
+  const cursos = useAsync(
+    ({ signal }) => (companyId ? get(`/admin/options/courses?companyId=${companyId}`, { signal }) : Promise.resolve([])),
+    [companyId],
+  );
+  const propios = (cursos.data || []).filter((c) => c.kind === 'empresa' && String(c.company_id) === companyId);
+  const busy = Boolean(avance);
+
+  useLayoutEffect(() => {
+    if (!open) return;
+    setPaquete(null); setCompanyId(''); setDestino(''); setAvance(''); setError(null);
+  }, [open]);
+
+  const elegir = async (file) => {
+    setError(null);
+    setPaquete(null);
+    if (!file) return;
+    try { setPaquete(leerPaquete(await file.text())); } catch (err) { setError(err); }
+  };
+
+  const submit = async (e) => {
+    e.preventDefault();
+    if (!paquete || !companyId || !destino) { setError(new Error('Elige el paquete, la empresa y el curso.')); return; }
+    setError(null);
+    setAvance('Preparando');
+    try {
+      const r = await importarCurso({
+        api: { get, post, patch },
+        subir: (file, purpose) => uploadFile(file, { purpose }),
+        paquete,
+        companyId: Number(companyId),
+        courseId: destino === 'nuevo' ? null : Number(destino),
+        onAvance: setAvance,
+      });
+      toast.success(r.creado ? 'Curso creado en borrador. Revísalo y publícalo.' : 'Material incluido. Publica el curso para que lo vean los participantes.');
+      onClose();
+      navigate(`/aula/admin/cursos/${r.courseId}`);
+    } catch (err) {
+      setError(err);
+      setAvance('');
+    }
+  };
+
+  const total = paquete && resumenDe(paquete);
+  return (
+    <Modal
+      open={open}
+      onClose={busy ? undefined : onClose}
+      dismissable={!busy}
+      title="Importar curso"
+      description="Carga un paquete en un curso privado de una empresa. Si una clase o un recurso ya existe, se actualiza su archivo."
+      footer={(
+        <>
+          <Button variant="ghost" onClick={onClose} disabled={busy}>Cancelar</Button>
+          <Button type="submit" form="aula-importar-form" loading={busy} icon={FileUp}>Importar</Button>
+        </>
+      )}
+    >
+      <form id="aula-importar-form" onSubmit={submit} className="flex flex-col gap-4" noValidate>
+        {error && <Alert tone="danger">{error.message}</Alert>}
+        <TextInput label="Paquete del curso" required type="file" accept=".json,application/json" disabled={busy} inputClassName="py-1.5 text-sm"
+          hint={total ? `${paquete.curso.title}: ${plural(total.modulos, 'módulo')}, ${plural(total.clases, 'clase')} y ${plural(total.recursos, 'recurso')}.` : undefined}
+          onChange={(e) => elegir(e.target.files?.[0])} data-autofocus />
+        <Select label="Empresa" required value={companyId} placeholder="Elige una empresa" disabled={busy}
+          onChange={(e) => { setCompanyId(e.target.value); setDestino(''); }}
+          options={(companies.data || []).filter((c) => c.status !== 'inactiva').map((c) => ({ value: String(c.value), label: c.label }))} />
+        <Select label="Curso" required value={destino} placeholder="Elige dónde incluirlo" disabled={busy || !companyId || cursos.loading}
+          onChange={(e) => setDestino(e.target.value)}
+          options={[...propios.map((c) => ({ value: String(c.value), label: c.label })), { value: 'nuevo', label: 'Crear un curso nuevo' }]} />
+        <p role="status" className="text-sm text-[var(--aula-muted)]">{avance}</p>
+      </form>
+    </Modal>
+  );
+}
+
 export default function Cursos() {
   const table = useTableState({ sort: 'updatedAt', dir: 'desc' });
   const { state } = table;
@@ -121,6 +208,7 @@ export default function Cursos() {
   const companies = useCompanyOptions();
   const [creating, setCreating] = useState(false);
   const [duplicating, setDuplicating] = useState(null);
+  const [importing, setImporting] = useState(false);
   const filtered = Boolean(state.q || state.status || state.kind || state.companyId);
 
   const columns = [
@@ -163,7 +251,12 @@ export default function Cursos() {
       <PageHeader
         title="Cursos"
         description="Cursos propios de Edvanta y capacitaciones privadas para empresas. Los cambios llegan a los participantes al publicar."
-        actions={<Button icon={Plus} onClick={() => setCreating(true)}>Nuevo curso</Button>}
+        actions={(
+          <div className="flex shrink-0 flex-wrap gap-2 sm:flex-nowrap">
+            <Button variant="secondary" icon={FileUp} onClick={() => setImporting(true)}>Importar curso</Button>
+            <Button icon={Plus} onClick={() => setCreating(true)}>Nuevo curso</Button>
+          </div>
+        )}
       />
       <Card bodyClassName="flex flex-col gap-4">
         <div className="flex flex-wrap items-end gap-3">
@@ -200,6 +293,7 @@ export default function Cursos() {
       {list.data?.items?.some((c) => c.isDemo) && (
         <p className="mt-3 text-xs text-[var(--aula-muted)]"><Badge tone="accent">Demostrativo</Badge> Los cursos marcados así son de prueba y se pueden eliminar.</p>
       )}
+      <ImportarCursoModal open={importing} onClose={() => setImporting(false)} />
       <CourseCreateModal open={creating} onClose={() => setCreating(false)} />
       <CourseCreateModal open={Boolean(duplicating)} source={duplicating} onClose={() => setDuplicating(null)} />
     </div>
