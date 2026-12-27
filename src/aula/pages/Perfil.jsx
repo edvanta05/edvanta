@@ -8,7 +8,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from '../navegacion';
 import { useParams, useSearchParams } from 'react-router-dom';
 import {
-  ArrowLeft, ArrowRight, BarChart3, Briefcase, ChevronDown, Eye, EyeOff, FileText, Lock, Newspaper, Plus, ShieldCheck, Stethoscope,
+  ArrowLeft, ArrowRight, BarChart3, Briefcase, ChevronDown, Eye, EyeOff, FileText, Lock, MessageCircle, Newspaper, Plus, ShieldCheck, Stethoscope,
   Target, UserCheck, UserPlus, UserRound, Users,
 } from 'lucide-react';
 import { del, fileUrl, get, patch, post, put } from '../api';
@@ -445,6 +445,7 @@ function Colega({ d, alCambiar, alVerTodo }) {
               <button type="button" className={cx('rs-btn', red.loSigo ? 'o' : 'g')} onClick={seguir} disabled={ocupado} aria-pressed={red.loSigo}>
                 {red.loSigo ? <><UserCheck className="i" aria-hidden="true" />Siguiendo</> : <><Plus className="i" aria-hidden="true" />Seguir</>}
               </button>
+              <Link className="rs-btn o" to={`/aula/mensajes/${d.id}`}><MessageCircle className="i" aria-hidden="true" />Mensaje</Link>
               {red.meSigue && <span className="pf-tesigue">Te sigue</span>}
             </>
           )}

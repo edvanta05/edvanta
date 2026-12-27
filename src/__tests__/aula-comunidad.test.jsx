@@ -75,7 +75,7 @@ describe('red del muro', () => {
 describe('estadísticas de quien publica', () => {
   it('los periodos y los orígenes son los mismos que acepta el servidor', () => {
     expect(PERIODOS.map(([k]) => Number(k))).toEqual([7, 14, 28, 90, 365]);
-    expect(Object.keys(ORIGEN_PERFIL).sort()).toEqual(['enlace', 'muro', 'publicacion', 'sala', 'seguidores', 'sugerencias']);
+    expect(Object.keys(ORIGEN_PERFIL).sort()).toEqual(['colegas', 'enlace', 'muro', 'publicacion', 'sala', 'seguidores', 'sugerencias']);
   });
   it('un año se resume por semanas que empiezan el lunes', () => {
     const serie = ['2027-03-06', '2027-03-07', '2027-03-08', '2027-03-09', '2027-03-14', '2027-03-15']

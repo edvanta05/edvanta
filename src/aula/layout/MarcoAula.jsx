@@ -10,7 +10,7 @@ import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
 import { useNavigate } from '../navegacion';
 import {
-  BadgePercent, BarChart3, Bell, Building2, ClipboardCheck, FolderOpen, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, Menu, NotebookText, Route as RouteIcon, UserRound, X,
+  BadgePercent, BarChart3, Bell, Building2, ClipboardCheck, FolderOpen, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, Menu, NotebookText, Route as RouteIcon, MessageSquareText, UserRound, Users, X,
 } from 'lucide-react';
 import GlobalSearch from '../../components/edvanta/GlobalSearch';
 import { waLink } from '../../config/links';
@@ -31,10 +31,13 @@ const MENU = [
   { to: '/aula/equipo', texto: 'Mi equipo', Icono: Building2, soloRol: 'empresa' },
   { to: '/aula', texto: 'Mi aula', Icono: LayoutDashboard, exacto: true, enCampus: 'Mi capacitación' },
   { to: '/aula/muro', texto: 'Muro', Icono: MessageCircle, salvo: '/aula/muro/estadisticas' },
+  { to: '/aula/colegas', texto: 'Colegas', Icono: Users },
   { to: '/aula/salas', texto: 'Salas', Icono: MessagesSquare, tambien: ['/aula/proyectos', '/aula/concurso'] },
   { to: '/aula/materiales', texto: 'Materiales', Icono: FolderOpen, soloEmpresa: true },
   { to: '/aula/perfil', texto: 'Mi perfil', Icono: UserRound },
-  // En el celular la barra de abajo tiene cuatro lugares: se llega desde el perfil, el muro y cada publicación.
+  // En el celular, Mensajes va arriba, junto a la campana.
+  { to: '/aula/mensajes', texto: 'Mensajes', Icono: MessageSquareText, soloLateral: true },
+  // En el celular la barra de abajo tiene cinco lugares; Estadísticas se abre desde el perfil, el muro y cada publicación.
   { to: '/aula/muro/estadisticas', texto: 'Estadísticas', Icono: BarChart3, soloLateral: true },
   // En el celular se llega desde el menú de la persona.
   // Del profesional por su cuenta: las instituciones no tienen afiliados.
@@ -124,6 +127,28 @@ function Avisos() {
   );
 }
 
+/** Cuántas conversaciones tienen algo sin leer: al cambiar de página, cada minuto y medio y cuando Mensajes avisa. */
+function useMensajesSinLeer() {
+  const [n, setN] = useState(0);
+  const { pathname } = useLocation();
+  const cargar = useCallback(() => get('/mensajes/sin-leer').then((d) => setN(d.sinLeer || 0)).catch(() => {}), []);
+  useEffect(() => { cargar(); }, [cargar, pathname]);
+  useEffect(() => {
+    const id = setInterval(() => { if (!document.hidden) cargar(); }, CADA);
+    window.addEventListener('aula:mensajes', cargar);
+    return () => { clearInterval(id); window.removeEventListener('aula:mensajes', cargar); };
+  }, [cargar]);
+  return n;
+}
+
+function BotonMensajes({ sinLeer, activo }) {
+  return (
+    <Link to="/aula/mensajes" className={cx('bl msj', activo && 'on')} aria-current={activo ? 'page' : undefined} aria-label={sinLeer ? `Mensajes, ${sinLeer} sin leer` : 'Mensajes'}>
+      <MessageSquareText className="i" aria-hidden="true" />{sinLeer > 0 && <em aria-hidden="true">{sinLeer > 9 ? '9+' : sinLeer}</em>}
+    </Link>
+  );
+}
+
 function MenuDePersona() {
   const { user, logout } = useAulaSession();
   const [abierto, setAbierto] = useState(false);
@@ -192,13 +217,15 @@ export default function MarcoAula({ children }) {
   // «Materiales» es de las empresas: quien no pertenece a una no lo ve.
   const visibles = MENU.filter((m) => !(m.exacto && user.role === 'empresa') && (!m.soloEmpresa || user.companyId) && (!m.soloRol || m.soloRol === user.role)
     && !(m.soloProfesional && esDeInstitucion(user)));
-  // Cuatro lugares: al equipo de una empresa el perfil le queda arriba, en su foto.
+  // Cinco lugares a lo sumo: al equipo de una empresa el perfil le queda arriba, en su foto.
+  const mensajes = useMensajesSinLeer();
   const delCelular = visibles.filter((m) => !m.soloLateral && !(user.companyId && m.to === '/aula/perfil'));
   const dentro = (r) => r && (pathname === r || pathname.startsWith(`${r}/`));
   const activo = (m) => (m.exacto ? pathname === m.to : [m.to, ...(m.tambien || [])].some(dentro) && !dentro(m.salvo));
   const enlaces = (lista) => lista.map((m) => (
     <Link key={m.to} to={m.exacto ? inicio : m.to} className={activo(m) ? 'on' : undefined} aria-current={activo(m) ? 'page' : undefined}>
       <m.Icono className="i" aria-hidden="true" /><span>{(campus && m.enCampus) || m.texto}</span>
+      {m.to === '/aula/mensajes' && mensajes > 0 && <em className="cnt">{mensajes > 9 ? '9+' : mensajes}<span className="sr-only"> sin leer</span></em>}
     </Link>
   ));
 
@@ -237,6 +264,7 @@ export default function MarcoAula({ children }) {
             <Link className="logo lm" to="/" aria-label="Edvanta, ir al inicio"><img src="/img/logo-edvanta.png" width="84" height="46" alt="Edvanta" /></Link>
             {campus && <span className="tbi" title={institucion}><Building2 className="i" aria-hidden="true" />{institucion}</span>}
             <GlobalSearch />
+            <BotonMensajes sinLeer={mensajes} activo={/^\/(?:aula|campus)\/mensajes(?:\/|$)/.test(pathname)} />
             <Avisos />
             <MenuDePersona />
           </header>
