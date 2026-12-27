@@ -47,3 +47,34 @@ Las dos aulas con dirección propia (`/aula` y `/campus`) están en
   el equivalente de `/campus/equipo` para pacientes.
 - Antes de abrir el programa hay que cerrar la lista de `docs/pacientes/README.md`
   (revisión legal, RNBD, procedimiento de consultas y reclamos).
+
+## El aula de herramientas de cada ruta (pacientes)
+
+El espacio del paciente no es un panel de datos: es un **aula de
+herramientas por ruta de condición**, en `/mi-cuidado/ruta/<ruta>`. Cada
+herramienta está puesta donde se pierde la adherencia, no donde es fácil
+programarla, y van agrupadas con el enfoque biopsicosocial de la atención
+farmacéutica:
+
+| Dimensión | Qué atiende | Ejemplos en salud tiroidea |
+|---|---|---|
+| **Bio** | El medicamento y el cuerpo | La toma diaria, las separaciones de hierro y calcio, la curva de TSH, las señales de que algo cambió |
+| **Psico** | Lo que la persona piensa y siente | Lo que le preocupa del medicamento, sus preguntas, preparar la consulta, el mapa de sus olvidos |
+| **Social** | Lo que la rodea | Citas y controles, su historia en una línea, la autorización y la entrega, quién la acompaña |
+
+Salud tiroidea es la ruta abierta: seis herramientas ya existen en
+`/fst-app` y aquí se enlazan, dos están a medias y cuatro en preparación.
+Las otras cinco rutas declaran su aula vacía, para no prometer de más.
+
+**El modelo que se le vende a una institución** no son los datos de nadie:
+son cinco indicadores del grupo —cobertura de tomas, continuidad del
+suministro, seguimiento de laboratorio, mapa de barreras y uso— con su
+denominador, su periodo y un mínimo de personas para que nadie quede
+identificado. Lo que **no** se promete está escrito en el código
+(`LO_QUE_NO_PROMETEMOS`): ningún porcentaje de mejora, porque el efecto de
+estas herramientas todavía no se ha medido.
+
+**Antes de publicar esta ruta** hace falta: la revisión clínica de Karla,
+verificar con la norma colombiana todo lo que la herramienta de entrega le
+diga a la persona sobre trámites ante su EPS, y una autorización propia y
+revocable para cada herramienta nueva que recoja un dato de salud.

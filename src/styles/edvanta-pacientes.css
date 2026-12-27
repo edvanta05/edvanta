@@ -244,3 +244,43 @@
 @media(prefers-reduced-motion:reduce){
   .pg.pc .bk3 img{transform:none}
 }
+
+/* ── El aula de herramientas de una ruta (/mi-cuidado/ruta/<ruta>) ──
+   Las herramientas van en tarjetas iguales, agrupadas por dimensión del
+   enfoque biopsicosocial. La que ya existe se abre; la que está en
+   preparación se ve, pero no promete. */
+:where(.pg.pc.ah) .ah-he{padding-top:28px}
+:where(.pg.pc.ah) .ah-he h1{margin:12px 0 0;font-size:clamp(32px,4vw,50px);line-height:1.08;letter-spacing:-.02em;color:#152d60}
+:where(.pg.pc.ah) .ah-he .lead{margin:12px 0 0;font-size:19px;line-height:1.55;color:#38415a;max-width:62ch}
+:where(.pg.pc.ah) .ah-n{margin:14px 0 0;font-size:15px;color:#4a5a73}
+:where(.pg.pc.ah) .ah-d{padding-top:34px}
+:where(.pg.pc.ah) .ah-menta{background:#f1f9f8}
+:where(.pg.pc.ah) .ah-lavanda{background:#f4f2fb}
+:where(.pg.pc.ah) .ah-crema{background:#fbf7f1}
+:where(.pg.pc.ah) .ah-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:22px}
+:where(.pg.pc.ah) .ah-h{position:relative;display:flex;flex-direction:column;gap:7px;padding:20px 22px;border:1px solid #e3e4ef;border-radius:18px;background:#fff;color:inherit;text-decoration:none}
+:where(.pg.pc.ah) .ah-h.on:hover{border-color:#27747b;box-shadow:0 10px 26px rgba(21,45,96,.10)}
+:where(.pg.pc.ah) .ah-h>.i{position:absolute;right:18px;top:20px;width:19px;height:19px;color:#27747b}
+:where(.pg.pc.ah) .ah-h.on .ah-t{padding-right:26px}
+:where(.pg.pc.ah) .ah-t{font-weight:800;font-size:17px;line-height:1.3;color:#152d60}
+:where(.pg.pc.ah) .ah-p{font-size:15px;line-height:1.5;color:#38415a}
+:where(.pg.pc.ah) .ah-c{font-size:14px;line-height:1.5;color:#4a5a73}
+:where(.pg.pc.ah) .ah-f{margin-top:4px;font-size:13px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:#215f64}
+:where(.pg.pc.ah) .ah-h:not(.on) .ah-f{color:#6b7280}
+:where(.pg.pc.ah) .ah-lim .ck{display:grid;gap:10px;margin-top:18px;padding:0;list-style:none}
+:where(.pg.pc.ah) .ah-lim .ck li{display:flex;gap:10px;align-items:flex-start;font-size:16px;line-height:1.5;color:#38415a}
+:where(.pg.pc.ah) .ah-lim .ck .i{flex:none;width:19px;height:19px;margin-top:3px;color:#27747b}
+:where(.pg.pc.ah) .ah-ind{background:#f5f4fb}
+@media(max-width:700px){
+  :where(.pg.pc.ah) .ah-g{grid-template-columns:minmax(0,1fr)}
+}
+:where(.pg.pc.ah) .ah-sub{margin:28px 0 0;font-size:19px;color:#152d60}
+:where(.pg.pc.ah) .ah-al{background:#fff7f4}
+:where(.pg.pc.ah) .ah-al .ci{background:#ffe9e2;color:#9a3412}
+:where(.pg.pc.ah) .ah-alm{display:grid;gap:12px;margin:22px 0 0;padding:0;list-style:none}
+:where(.pg.pc.ah) .ah-alm li{display:flex;flex-direction:column;gap:5px;padding:16px 18px;border-left:3px solid #e76f51;border-radius:0 14px 14px 0;background:#fff}
+:where(.pg.pc.ah) .ah-alm span{font-size:16px;line-height:1.5;color:#38415a}
+:where(.pg.pc.ah) .ah-alm a,:where(.pg.pc.ah) .ah-refs a{font-size:13px;color:#4a5a73;text-decoration:underline}
+:where(.pg.pc.ah) .ah-refs{display:grid;gap:14px;margin:22px 0 0;padding:0;list-style:none}
+:where(.pg.pc.ah) .ah-refs li{display:flex;flex-direction:column;gap:6px}
+:where(.pg.pc.ah) .ah-refs b{font-size:16px;line-height:1.5;font-weight:600;color:#38415a}
