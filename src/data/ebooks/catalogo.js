@@ -10953,9 +10953,9 @@ export const EBOOKS = [
     },
     "estado": "aprobado",
     "pendienteDeRevision": null,
-    "precio": 100000,
+    "precio": 50000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-27"
   },
   {
     "id": "fichas-de-medicamentos-para-pacientes",
@@ -11024,7 +11024,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-27"
   }
 ];
 
