@@ -5,7 +5,7 @@
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import {
-  BadgePercent, BarChart3, Bell, ClipboardCheck, FolderOpen, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
+  BadgePercent, BarChart3, Bell, Building2, ClipboardCheck, FolderOpen, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
 } from 'lucide-react';
 import GlobalSearch from '../../components/edvanta/GlobalSearch';
 import { waLink } from '../../config/links';
@@ -23,6 +23,7 @@ const MENU = [
   { to: '/aula', texto: 'Mi aula', Icono: LayoutDashboard, exacto: true },
   { to: '/aula/muro', texto: 'Muro', Icono: MessageCircle, salvo: '/aula/muro/estadisticas' },
   { to: '/aula/salas', texto: 'Salas', Icono: MessagesSquare, tambien: '/aula/proyectos' },
+  { to: '/aula/empresa', texto: 'Mi equipo', Icono: Building2, soloRol: 'empresa' },
   { to: '/aula/materiales', texto: 'Materiales', Icono: FolderOpen, soloEmpresa: true },
   { to: '/aula/perfil', texto: 'Mi perfil', Icono: UserRound },
   // En el celular la barra de abajo tiene cuatro lugares: se llega desde el perfil, el muro y cada publicación.
@@ -161,7 +162,7 @@ export default function MarcoAula({ children }) {
 
   const inicio = homeFor(user);
   // «Materiales» es de las empresas: quien no pertenece a una no lo ve.
-  const visibles = MENU.filter((m) => !m.soloEmpresa || user.companyId);
+  const visibles = MENU.filter((m) => (!m.soloEmpresa || user.companyId) && (!m.soloRol || m.soloRol === user.role));
   const dentro = (r) => r && (pathname === r || pathname.startsWith(`${r}/`));
   const activo = (m) => (m.exacto ? pathname === m.to : [m.to, m.tambien].some(dentro) && !dentro(m.salvo));
   const enlaces = (lista) => lista.map((m) => (

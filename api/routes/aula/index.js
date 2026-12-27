@@ -18,6 +18,7 @@ import { adminPeopleRouter } from './admin-people.js';
 import { adminCertificadosRouter } from './admin-certificados.js';
 import { adminSummaryRouter } from './admin-summary.js';
 import { adminEmpresarialRouter } from './admin-empresarial.js';
+import { empresaRouter } from './empresa.js';
 import { meRouter } from './me.js';
 import { pedagogiaRouter } from './pedagogia.js';
 import { docenteRouter } from './docente.js';
@@ -29,7 +30,7 @@ import { adminSolicitudesRouter, solicitudesRouter } from './solicitudes.js';
 import { adminComunidadesRouter, comunidadesRouter } from './comunidades.js';
 import { adminContactosRouter } from './admin-contactos.js';
 import { adminCorreosRouter } from './admin-correos.js';
-import { attachSession, requireAdmin, requireDocente, requireUser } from './middleware.js';
+import { attachSession, requireAdmin, requireDocente, requireEmpresa, requireUser } from './middleware.js';
 import { precioPublicoRouter } from './precio-publico.js';
 import { adminComunidadRouter } from './admin-comunidad.js';
 import { adminEbooksRouter } from './admin-ebooks.js';
@@ -80,6 +81,8 @@ export function createAulaRouter({
   // Lo que un proyecto ya publicó se lee sin cuenta.
   router.use('/publicaciones', publicacionesRouter(deps));
   router.use('/docente', requireUser, requireDocente, docenteRouter(deps));
+  // Panel de la empresa cliente: solo su equipo, sus cursos y su material.
+  router.use('/empresa', requireUser, requireEmpresa, empresaRouter());
   // Leer opiniones y preguntas es público; escribir se comprueba dentro.
   router.use('/opiniones', opinionesRouter(deps));
   // Precio del certificado para quien mira (país y plazo de la oferta).

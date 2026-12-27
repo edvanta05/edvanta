@@ -213,3 +213,100 @@ describe('aula · materiales de campo', () => {
     expect((await s.post('/me/materiales/solicitudes', { details: 'Quiero material de visita para mi ruta.' })).status).toBe(409);
   });
 });
+
+describe('aula · el panel de la empresa cliente', () => {
+  let t;
+  let a;
+  let cliente;
+  let otraEmpresaId;
+
+  beforeAll(async () => {
+    t = await startTestApp();
+    const admin = await seedUser(t.db, { email: 'admin3@edvanta.co', role: 'admin', firstName: 'Karla' });
+    a = t.client();
+    await a.login(admin.email, admin.password);
+
+    const { rows: [c] } = await t.db.query("INSERT INTO aula_companies (name) VALUES ('Pharmarket AI') RETURNING id");
+    const { rows: [o] } = await t.db.query("INSERT INTO aula_companies (name) VALUES ('Otra farmacéutica') RETURNING id");
+    otraEmpresaId = o.id;
+
+    const jefe = await seedUser(t.db, { email: 'direccion@pharmarket.co', firstName: 'Diana', role: 'participant' });
+    await t.db.query("UPDATE aula_users SET role = 'empresa', company_id = $1 WHERE id = $2", [c.id, jefe.id]);
+    const lia = await seedUser(t.db, { email: 'lia2@pharmarket.co', firstName: 'Lía', role: 'participant' });
+    await t.db.query('UPDATE aula_users SET company_id = $1 WHERE id = $2', [c.id, lia.id]);
+    const ajena = await seedUser(t.db, { email: 'ana2@otra.co', firstName: 'Ana', role: 'participant' });
+    await t.db.query('UPDATE aula_users SET company_id = $1 WHERE id = $2', [otraEmpresaId, ajena.id]);
+
+    const { rows: [curso] } = await t.db.query(
+      "INSERT INTO aula_courses (kind, company_id, title, status) VALUES ('empresa', $1, 'Visita médica por producto', 'publicado') RETURNING id", [c.id],
+    );
+    await t.db.query(
+      `INSERT INTO aula_enrollments (course_id, user_id, progress_status, progress_pct) VALUES ($1, $2, 'en_progreso', 60)`,
+      [curso.id, lia.id],
+    );
+    await a.post(`/admin/empresarial/${c.id}/materiales`, {
+      title: 'Lámina de dosis', externalUrl: 'https://ejemplo.co/dosis.pdf', status: 'publicado',
+    });
+    await a.post(`/admin/empresarial/${otraEmpresaId}/materiales`, {
+      title: 'Material ajeno', externalUrl: 'https://ejemplo.co/ajeno.pdf', status: 'publicado',
+    });
+
+    cliente = t.client();
+    await cliente.login(jefe.email, jefe.password);
+  });
+  afterAll(async () => { await t.close(); });
+
+  it('ve su empresa, su equipo y su avance, y nada de otras', async () => {
+    const r = await cliente.get('/empresa');
+    expect(r.status).toBe(200);
+    expect(r.data.empresa.name).toBe('Pharmarket AI');
+    expect(r.data.personas.map((p) => p.email)).toEqual(['lia2@pharmarket.co']);
+    expect(r.data.cursos.map((c) => c.title)).toEqual(['Visita médica por producto']);
+    expect(r.data.resumen.avance).toBeCloseTo(60, 1);
+  });
+
+  it('descarga su equipo y ve su material, sin el de otra empresa', async () => {
+    const csv = await cliente.get('/empresa/equipo.csv');
+    expect(csv.status).toBe(200);
+    expect(String(csv.data)).toContain('lia2@pharmarket.co');
+
+    const mats = await cliente.get('/empresa/materiales');
+    expect(mats.data.items.map((m) => m.title)).toEqual(['Lámina de dosis']);
+  });
+
+  it('no entra al panel de Edvanta ni a los datos de otra empresa', async () => {
+    expect((await cliente.get('/admin/empresarial')).status).toBe(403);
+    expect((await cliente.get(`/admin/empresarial/${otraEmpresaId}`)).status).toBe(403);
+    expect((await cliente.get('/admin/companies')).status).toBe(403);
+  });
+
+  it('responde las solicitudes de su gente, pero no las de otra empresa', async () => {
+    const lia = t.client();
+    await lia.login('lia2@pharmarket.co', 'clave-segura-123');
+    const pedido = await lia.post('/me/materiales/solicitudes', {
+      details: 'Necesito 30 láminas impresas para la gira de la costa.', quantity: 30,
+    });
+    expect(pedido.status).toBe(201);
+
+    const bandeja = await cliente.get('/empresa/solicitudes');
+    expect(bandeja.data.items[0]).toMatchObject({ userEmail: 'lia2@pharmarket.co' });
+
+    const respondida = await cliente.patch(`/empresa/solicitudes/${pedido.data.id}`, { status: 'en_proceso', response: 'Lo pedimos a imprenta.' });
+    expect(respondida.data).toMatchObject({ status: 'en_proceso' });
+
+    const ajena = await a.get(`/admin/empresarial/solicitudes-material?companyId=${otraEmpresaId}`);
+    expect(ajena.data.items).toHaveLength(0);
+    expect((await cliente.patch('/empresa/solicitudes/999999', { status: 'entregada' })).status).toBe(404);
+  });
+
+  it('un participante no entra al panel de la empresa', async () => {
+    const lia = t.client();
+    await lia.login('lia2@pharmarket.co', 'clave-segura-123');
+    expect((await lia.get('/empresa')).status).toBe(403);
+  });
+
+  it('la base no deja una cuenta de empresa sin empresa', async () => {
+    const suelta = await seedUser(t.db, { email: 'sin-empresa@correo.co', role: 'participant' });
+    await expect(t.db.query("UPDATE aula_users SET role = 'empresa' WHERE id = $1", [suelta.id])).rejects.toThrow();
+  });
+});

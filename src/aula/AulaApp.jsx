@@ -37,6 +37,7 @@ const Cursos = lazy(() => import('./pages/admin/Cursos'));
 const Visor = lazy(() => import('./pages/Visor'));
 const Seguimiento = lazy(() => import('./pages/admin/Seguimiento'));
 const Materiales = lazy(() => import('./pages/Materiales'));
+const Empresa = lazy(() => import('./pages/Empresa'));
 const Contactos = lazy(() => import('./pages/admin/Contactos'));
 // Edvanta Assist: un solo archivo, cargado solo cuando se abre.
 const AssistLayout = lazy(() => import('./pages/admin/Assist'));
@@ -116,6 +117,7 @@ const TITLES = [
   [/^\/aula\/proyectos\/\d+/, 'Sala de proyecto'],
   [/^\/aula\/proyectos/, 'Salas de proyectos'],
   [/^\/aula\/materiales/, 'Materiales de campo'],
+  [/^\/aula\/empresa/, 'Mi equipo'],
   [/^\/aula\/afiliados/, 'Afiliados'],
   [/^\/aula\/admin\/afiliados/, 'Afiliados'],
   [/^\/aula\/admin\/comunidad$/, 'Muro, salas y proyectos'],
@@ -181,6 +183,7 @@ function Home() {
   const { user } = useAulaSession();
   if (user.role === 'admin') return <Navigate to="/aula/admin" replace />;
   if (user.role === 'docente') return <Navigate to="/aula/docente" replace />;
+  if (user.role === 'empresa') return <Navigate to="/aula/empresa" replace />;
   return <MarcoAula><MiAula /></MarcoAula>;
 }
 
@@ -297,6 +300,7 @@ export default function AulaApp() {
           {/* La comunidad es la misma para todos los roles. */}
           <Route element={<RequireAula><MarcoAula /></RequireAula>}>
             <Route path="materiales" element={<Materiales />} />
+            <Route path="empresa" element={<RequireAula role="empresa"><Empresa /></RequireAula>} />
             <Route path="perfil" element={<Perfil />} />
             <Route path="perfil/:id" element={<PerfilDeColega />} />
             <Route path="afiliados/*" element={<Afiliados />} />
