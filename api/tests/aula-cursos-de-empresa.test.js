@@ -219,4 +219,24 @@ describe('acceso por el dominio del correo', () => {
     expect((await j.post(`/me/catalog/${curso.id}/enroll`, {})).status).toBe(201);
     expect((await j.get(`/me/courses/${curso.id}`)).status).toBe(200);
   });
+
+  it('al equipo le dice cuál es su institución, qué curso es institucional y que no paga el certificado', async () => {
+    const p = await seedUser(t.db, { email: 'prueba.equipo@pharmarket.co' });
+    await t.db.query('UPDATE aula_users SET email_verified_at = NOW() WHERE id = $1', [p.id]);
+    const cli = t.client();
+    await cli.login(p.email, p.password);
+    expect((await cli.get('/me/institucion')).data).toEqual({ institucion: { id: empresaId, nombre: 'Pharmarket AI S.A.S.' } });
+    const cursos = (await cli.get('/me/courses')).data;
+    expect(cursos.find((c) => c.courseId === curso.id)).toMatchObject({ institucional: true, companyName: 'Pharmarket AI S.A.S.' });
+    const detalle = (await cli.get(`/me/courses/${curso.id}`)).data;
+    expect(detalle.snapshot.course.kind).toBe('empresa');
+    const cert = (await cli.get(`/me/courses/${curso.id}/certificate`)).data;
+    expect(cert.pago).toMatchObject({ requerido: false, estado: 'institucion' });
+
+    // Quien estudia por su cuenta no tiene institución.
+    const solo = await seedUser(t.db, { email: 'prueba.independiente@clinica.co' });
+    const s2 = t.client();
+    await s2.login(solo.email, solo.password);
+    expect((await s2.get('/me/institucion')).data).toEqual({ institucion: null });
+  });
 });

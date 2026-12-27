@@ -15,6 +15,7 @@ import { AyudaFlotante, mensajeDeAyuda } from '../components/AyudaWhatsApp';
 import { get, post } from '../api';
 import { Avatar, Carga, cx, haceCuanto, inicialesDe } from '../comunidad/piezas';
 import { homeFor, useAulaSession } from '../session';
+import { esDeInstitucion } from '../institucion';
 import '../aula-nueva.css';
 import '../aula-red.css';
 import '../aula-extras.css';
@@ -30,7 +31,8 @@ const MENU = [
   // En el celular la barra de abajo tiene cuatro lugares: se llega desde el perfil, el muro y cada publicación.
   { to: '/aula/muro/estadisticas', texto: 'Estadísticas', Icono: BarChart3, soloLateral: true },
   // En el celular se llega desde el menú de la persona.
-  { to: '/aula/afiliados', texto: 'Afiliados', Icono: BadgePercent, soloLateral: true },
+  // Del profesional por su cuenta: las instituciones no tienen afiliados.
+  { to: '/aula/afiliados', texto: 'Afiliados', Icono: BadgePercent, soloLateral: true, soloProfesional: true },
 ];
 const APRENDER = [
   { to: '/cursos', texto: 'Cursos', Icono: GraduationCap },
@@ -136,7 +138,7 @@ function MenuDePersona() {
         <div className="sug np menu-per">
           <b>{user.fullName}</b>
           <Link to="/aula/perfil" onClick={cerrar}><UserRound className="i" aria-hidden="true" />Mi perfil</Link>
-          <Link to="/aula/afiliados" onClick={cerrar}><BadgePercent className="i" aria-hidden="true" />Programa de afiliados</Link>
+          {!esDeInstitucion(user) && <Link to="/aula/afiliados" onClick={cerrar}><BadgePercent className="i" aria-hidden="true" />Programa de afiliados</Link>}
           <Link to="/aula/cuenta" onClick={cerrar}><KeyRound className="i" aria-hidden="true" />Mi cuenta y contraseña</Link>
           {user.role !== 'participant' && (
             <Link to={homeFor(user)} onClick={cerrar}><LayoutDashboard className="i" aria-hidden="true" />{user.role === 'admin' ? 'Administración' : 'Mis cursos como docente'}</Link>
@@ -163,7 +165,8 @@ export default function MarcoAula({ children }) {
 
   const inicio = homeFor(user);
   // «Materiales» es de las empresas: quien no pertenece a una no lo ve.
-  const visibles = MENU.filter((m) => !(m.exacto && user.role === 'empresa') && (!m.soloEmpresa || user.companyId) && (!m.soloRol || m.soloRol === user.role));
+  const visibles = MENU.filter((m) => !(m.exacto && user.role === 'empresa') && (!m.soloEmpresa || user.companyId) && (!m.soloRol || m.soloRol === user.role)
+    && !(m.soloProfesional && esDeInstitucion(user)));
   // Cuatro lugares: al equipo de una empresa el perfil le queda arriba, en su foto.
   const delCelular = visibles.filter((m) => !m.soloLateral && !(user.companyId && m.to === '/aula/perfil'));
   const dentro = (r) => r && (pathname === r || pathname.startsWith(`${r}/`));

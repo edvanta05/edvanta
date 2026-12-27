@@ -75,6 +75,17 @@ export function afiliadosRouter({ siteUrl }) {
   const router = express.Router();
   const sitio = () => process.env.SITE_URL || siteUrl || 'https://edvanta.co';
 
+  // El programa es del profesional que estudia por su cuenta: el equipo de
+  // una institución y quien la administra no lo tienen
+  // (docs/aula/PROFESIONALES-E-INSTITUCIONES.md).
+  router.use((req, res, next) => {
+    const u = req.aula.user;
+    if (u.companyId != null || u.role === 'empresa') {
+      return next(new AulaError(403, 'afiliados_no_disponible', 'El programa de afiliados es para profesionales que estudian por su cuenta.'));
+    }
+    return next();
+  });
+
   const afiliado = async (req) => {
     const a = await afiliadoDe(req.aula.db, req.aula.user.id);
     if (!a) throw new AulaError(403, 'sin_afiliacion', 'Primero inscríbete en el programa de afiliados.');

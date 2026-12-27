@@ -129,6 +129,10 @@ Información, Reglas y fechas, Recursos, Participantes y Versiones.
 
 ### Capacitación empresarial
 
+Qué ve y qué se le vende a cada quien (el profesional que paga su curso, el
+equipo de una institución, quien la administra y quien llega de afuera) está
+en [docs/aula/PROFESIONALES-E-INSTITUCIONES.md](aula/PROFESIONALES-E-INSTITUCIONES.md).
+
 Dos paneles sobre los mismos datos, con las consultas en
 `api/lib/aula/empresarial.js` para que «avance» y «atrasado» signifiquen lo
 mismo en los dos:

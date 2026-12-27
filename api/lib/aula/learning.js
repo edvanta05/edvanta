@@ -192,6 +192,9 @@ export async function courseForParticipant(db, user, courseId, { now = new Date(
   );
   // Solo los cursos de Edvanta, y solo si su texto se revisó (revision-de-clases.js).
   snapshot.course.revision = live.kind === 'edvanta' ? revisionDeCurso(curso?.slug) : null;
+  // Un curso de empresa no tiene página pública (ni valoraciones, ni venta):
+  // el aula lo usa para no enlazar a ella.
+  snapshot.course.kind = live.kind;
   const clases = await many(db, 'SELECT id, slug FROM aula_lessons WHERE course_id = $1 AND slug IS NOT NULL', [courseId]);
   const slugDe = new Map(clases.map((c) => [Number(c.id), c.slug]));
   // En los cursos de Edvanta, cada video de YouTube lleva su crédito (canal y

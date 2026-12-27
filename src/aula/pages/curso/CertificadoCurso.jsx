@@ -220,7 +220,8 @@ export default function CertificadoCurso() {
           )}
 
           {d?.certificado && <Emitido c={d.certificado} onDescargar={descargar} descargando={descargando} />}
-          {d?.certificado?.estado === 'vigente' && (
+          {/* Un curso de empresa no tiene página pública que calificar. */}
+          {d?.certificado?.estado === 'vigente' && data.snapshot.course.kind !== 'empresa' && (
             <SiguientePaso titulo={data.snapshot.course.title} slug={data.courseSlug} />
           )}
 
@@ -228,6 +229,7 @@ export default function CertificadoCurso() {
             <div className="flex flex-col gap-5">
               <Alert tone="info" title="Lo obtienes al completar el curso">
                 Llevas {e.lessons.done} de {e.lessons.required} clases obligatorias. Cuando las completes, aquí mismo emites tu certificado.
+                {d.pago?.estado === 'institucion' && ' Va incluido en la capacitación de tu institución: no tienes que pagar nada.'}
               </Alert>
               <Diploma muestra curso={d.borrador.curso} horas={d.borrador.horas} modalidad={d.borrador.modalidad} />
               <PagoDelCertificado datos={d} courseId={courseId} cursoSlug={data.courseSlug} />
