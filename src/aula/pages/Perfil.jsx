@@ -28,6 +28,8 @@ import {
   EditarAcerca, EditarAptitudes, EditarEducacion, EditarExperiencia, EditarIdiomas, EditarIntro,
 } from '../perfil/Editores';
 import { useFotos } from '../perfil/Fotos';
+import { tienePortada } from '../perfil/portadaDelPerfil';
+import { esPortadaDeLaRed } from '../../data/edvanta/portadasDeLaRed';
 import {
   AcercaDe, Actividad, Aptitudes, Cabecera, Educacion, Experiencia, Idiomas, Licencias, Tarjeta,
 } from '../perfil/Secciones';
@@ -79,7 +81,7 @@ function TuAvance({ datos, cursos, alGuardar, alCambiarConstancia }) {
     <Tarjeta id="avance" titulo="Tu avance en Edvanta" sub={<><Lock className="i" aria-hidden="true" />Solo para ti</>} className="pf-priv">
       <div className="pf-bloque">
         <h3>Carrera objetivo</h3>
-        <Opciones etiqueta="Carrera objetivo" items={CARRERAS} valor={datos.perfil.carreraObjetivo} disabled={ocupado} alCambiar={(c) => correr(() => alGuardar({ carreraObjetivo: c }))} />
+        <Opciones etiqueta="Carrera objetivo" items={CARRERAS.map(([c, n]) => [c, n])} valor={datos.perfil.carreraObjetivo} disabled={ocupado} alCambiar={(c) => correr(() => alGuardar({ carreraObjetivo: c }))} />
         <Falla>{error}</Falla>
         {carrera && <Link className="lk" to={carrera[2]}>Ver la ruta de {carrera[1]}<ArrowRight className="i" aria-hidden="true" /></Link>}
       </div>
@@ -278,6 +280,17 @@ export default function Perfil() {
   };
   const fotos = useFotos({ perfil: d0?.perfil || {}, iniciales: inicialesDe(user), alGuardar: guardar });
 
+  // Desde /red llega ?portada=<clave>: si todavía no tiene portada, se abre
+  // «Elige tu portada» con esa marcada. Nada se guarda sin su confirmación.
+  const sugerida = q.get('portada');
+  useEffect(() => {
+    if (!sugerida || !d0?.perfil) return;
+    const siguiente = new URLSearchParams(q);
+    siguiente.delete('portada');
+    setQ(siguiente, { replace: true });
+    if (esPortadaDeLaRed(sugerida) && !tienePortada(d0.perfil)) fotos.abrirPortada(sugerida);
+  }, [sugerida, d0?.perfil]); // eslint-disable-line react-hooks/exhaustive-deps
+
   const guardarExperiencia = async (datos) => {
     const r = datos.id ? await put(`/perfil/experiencia/${datos.id}`, datos) : await post('/perfil/experiencia', datos);
     const { experiencia } = await get('/perfil');
@@ -316,7 +329,7 @@ export default function Perfil() {
             <div className="pf-grid">
               <div className="pf-main">
                 <Cabecera
-                  d={cab} propio alFoto={fotos.abrirFoto} alPortada={fotos.abrirPortada} alEditar={() => abrir('intro')}
+                  d={cab} propio alFoto={fotos.abrirFoto} alPortada={() => fotos.abrirPortada()} alEditar={() => abrir('intro')}
                   acciones={(
                     <>
                       {!d.perfil.disponible && (
