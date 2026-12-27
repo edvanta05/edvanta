@@ -1,4 +1,28 @@
 {
+  "/img/clases/anuncio-de-tonico-para-los-nervios-1935.webp": {
+    "alto": 1346,
+    "ancho": 744,
+    "archivo": "jrae033_fig2.jpg",
+    "credito": {
+      "fuente": "O’Hagan LA, Runefelt L. J Hist Med Allied Sci. 2024;81(3):255–81, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1093/jhmas/jrae033"
+    },
+    "pmcid": "PMC13341248",
+    "recorte": null
+  },
+  "/img/clases/astrocitos-reciclan-glutamato-y-gaba.webp": {
+    "alto": 550,
+    "ancho": 709,
+    "archivo": "JNC-169-0-g002.jpg",
+    "credito": {
+      "fuente": "Andersen JV. J Neurochem. 2025;169(3):e70029, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1111/jnc.70029"
+    },
+    "pmcid": "PMC11894596",
+    "recorte": null
+  },
   "/img/clases/barrera-del-cerebro-esquema.webp": {
     "alto": 250,
     "ancho": 789,
@@ -81,6 +105,54 @@
       "url": "https://doi.org/10.1155/2022/9226861"
     },
     "pmcid": "PMC9200599",
+    "recorte": null
+  },
+  "/img/clases/perfil-de-medico-en-documento-de-ventas-de-opioides.webp": {
+    "alto": 501,
+    "ancho": 669,
+    "archivo": "12889_2024_19642_Figd_HTML.jpg",
+    "credito": {
+      "fuente": "Lee C, Tsui A, Xu S, et al. BMC Public Health. 2024;24:2153, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12889-024-19642-z"
+    },
+    "pmcid": "PMC11308442",
+    "recorte": null
+  },
+  "/img/clases/receptor-gaba-a-y-sus-subunidades.webp": {
+    "alto": 582,
+    "ancho": 694,
+    "archivo": "peerj-12-18712-g005.jpg",
+    "credito": {
+      "fuente": "Zhang Q, Zhu L, Li H, et al. PeerJ. 2024;12:e18712, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7717/peerj.18712"
+    },
+    "pmcid": "PMC11657192",
+    "recorte": null
+  },
+  "/img/clases/rigidez-muscular-antes-y-despues-de-emulsion.webp": {
+    "alto": 510,
+    "ancho": 600,
+    "archivo": "CRIA-2026-2604746-g002.webp",
+    "credito": {
+      "fuente": "Cao TAT, Nguyen TT. Case Rep Anesthesiol. 2026;2026:2604746, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/cria/2604746"
+    },
+    "pmcid": "PMC13528441",
+    "recorte": null
+  },
+  "/img/clases/tendencia-de-lactato-y-funcion-cardiaca.webp": {
+    "alto": 481,
+    "ancho": 600,
+    "archivo": "CRIA-2026-2604746-g003.webp",
+    "credito": {
+      "fuente": "Cao TAT, Nguyen TT. Case Rep Anesthesiol. 2026;2026:2604746, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1155/cria/2604746"
+    },
+    "pmcid": "PMC13528441",
     "recorte": null
   }
 }

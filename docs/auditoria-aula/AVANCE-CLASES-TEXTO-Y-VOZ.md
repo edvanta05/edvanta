@@ -248,19 +248,25 @@ Puntos para la lectura clínica:
 
 ## Farmacología del Sistema Nervioso Central, unidad 1 (26-dic-2026, sin publicar)
 
-Curso nuevo en la reescritura. Bases de la neurofarmacología y anestesia: 3 de 6 clases. Faltan la introducción al curso, neurotransmisores y receptores, y el caso clínico de toxicidad por anestésicos locales e hipertermia maligna. La migración (282) se genera cuando se apruebe publicar. Al publicar, hay que agregar el curso a `REESCRITOS_SIN_REVISAR`.
+Curso nuevo en la reescritura. Bases de la neurofarmacología y anestesia: **unidad completa, 6 de 6 clases**, de 34 del curso. La migración (282) se genera cuando se apruebe publicar. Al publicar, hay que agregar el curso a `REESCRITOS_SIN_REVISAR`.
 
 | Curso | Clase | Control automático | Lectura clínica de Karla | Audio |
 |---|---|---|---|---|
+| Sistema Nervioso Central, unidad 1 | Introducción al curso: el químico farmacéutico frente a la farmacología del SNC | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 1 | Neurotransmisores y receptores: dianas de los fármacos del SNC | Pasa | Pendiente | Pendiente |
 | Sistema Nervioso Central, unidad 1 | Barrera hematoencefálica y farmacocinética en el SNC | Pasa | Pendiente | Pendiente |
 | Sistema Nervioso Central, unidad 1 | Anestésicos generales inhalados e intravenosos | Pasa | Pendiente | Pendiente |
 | Sistema Nervioso Central, unidad 1 | Anestésicos locales: mecanismo, tipos y toxicidad | Pasa | Pendiente | Pendiente |
+| Sistema Nervioso Central, unidad 1 | Caso clínico: toxicidad sistémica por anestésicos locales e hipertermia maligna | Pasa | Pendiente | Pendiente |
 
 Puntos para la lectura clínica:
 
 - **Barrera hematoencefálica.** La estructura y las vías de paso salen de una revisión de 2023 en Signal Transduction and Targeted Therapy. Los ejemplos de antihistamínicos que dan sueño y los que no se presentan como conocimiento general, sin fuente citada.
 - **Anestésicos generales.** Todo lo cuantitativo viene de las fichas europeas: el umbral de 4 mg/kg/h por más de 48 horas es del propofol, y el manejo de la hipertermia maligna, del sevoflurano. No se abrieron guías de anestesia.
 - **Anestésicos locales.** La secuencia de la toxicidad y los tiempos son de la ficha de bupivacaína. No se abrieron las recomendaciones de la ASRA ni de la AHA, y por eso la clase no da dosis de emulsión lipídica: solo el principio del tratamiento.
+- **Introducción al curso.** El marco colombiano sale de la página del Fondo Nacional de Estupefacientes y de su ABECÉ de medicamentos de control especial, que es el publicado con el Consejo Profesional de Medicina Veterinaria y Zootecnia: de ahí se toman solo el marco legal y las definiciones transversales (Resolución 1478 de 2006 y Resolución 315 de 2020). No se abrieron los textos de las resoluciones ni hay cifras epidemiológicas colombianas en la clase.
+- **Neurotransmisores.** La división por neurotransmisores y los ejemplos de medicamentos que tocan cada receptor se presentan como marco general, sin fuente citada; lo citado es el GABA, el ciclo con los astrocitos y la clasificación de canales iónicos de la IUPHAR.
+- **Caso clínico.** La prevalencia de hipertermia maligna (alrededor de 1 por cada 98.000 anestesias) viene de una sola institución en Estados Unidos, y la mortalidad sin dantroleno, de casos publicados en China. No son datos colombianos.
 - Las imágenes incluyen un caso de toxicidad en una mujer de 95 años y un kit de emulsión lipídica; los pies aclaran a quién corresponden.
 
 ## Artículos y fichas de medicamentos (26-dic-2026, sin publicar)
