@@ -8,7 +8,7 @@ Edvanta forma a quienes trabajan con medicamentos, acompaña con educación a pa
 
 ## Sobre los cursos y los certificados
 
-Los cursos propios se toman en el aula de Edvanta. El contenido es gratis y el certificado de aprobación cuesta COP 60.000 por curso. Los certificados se expiden en Medellín, llevan código y QR, y se verifican en edvanta.co/certificados. Los cursos son educación informal: no otorgan títulos profesionales.
+Los cursos propios se toman en el aula de Edvanta. El contenido es gratis y el certificado de aprobación cuesta de COP 60.000 a COP 120.000 según el curso. Los certificados se expiden en Medellín, llevan código y QR, y se verifican en edvanta.co/certificados. Los cursos son educación informal: no otorgan títulos profesionales.
 
 ## Preguntas frecuentes
 
@@ -26,7 +26,7 @@ Sí. Su razón social es Edvanta S.A.S., identificada con el NIT 902.120.527-6.
 
 ### ¿Los cursos de Edvanta son gratis?
 
-El contenido de los cursos propios es gratis. El certificado de aprobación tiene un costo único de COP 60.000 por curso.
+El contenido de los cursos propios es gratis. El certificado de aprobación tiene un costo único de COP 60.000 a COP 120.000 según el curso.
 
 ### ¿Los certificados de Edvanta se vencen?
 

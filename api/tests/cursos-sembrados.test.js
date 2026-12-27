@@ -224,7 +224,9 @@ describe('cursos de la Escuela de Marketing y Comunicación Farmacéutica', () =
       'Curso de Marketing Digital Farmacéutico',
       'Curso de Marketing en Droguerías y Farmacias',
     ]);
-    expect(cursos.every((c) => c.status === 'borrador' && c.category === 'Marketing farmacéutico' && c.certificate_price === 60000)).toBe(true);
+    expect(cursos.every((c) => c.status === 'borrador' && c.category === 'Marketing farmacéutico')).toBe(true);
+    // Precio por nivel (migración 294): básico 60.000, intermedio 80.000.
+    expect(cursos.map((c) => c.certificate_price)).toEqual([60000, 80000, 80000, 80000, 60000]);
   });
 
   it('cuatro unidades y doce clases por curso, ninguna hueca', async () => {

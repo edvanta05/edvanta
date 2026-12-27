@@ -6,7 +6,7 @@ Esta guía reúne lo que debes aprender, los cursos de validaciones y calificaci
 
 > **En resumen**
 >
-> - En Edvanta empiezas gratis, con la primera unidad abierta, Validaciones y Calificaciones en la Industria Farmacéutica y Validación de Métodos Analíticos. El certificado verificable es opcional: COP 60.000.
+> - En Edvanta empiezas gratis, con la primera unidad abierta, Validaciones y Calificaciones en la Industria Farmacéutica y Validación de Métodos Analíticos. El certificado verificable es opcional: de COP 60.000 a COP 120.000 según el curso.
 > - El enfoque actual es el **ciclo de vida**: diseño, calificación y verificación continua, no un documento que se archiva y se olvida.
 > - Los temas más pedidos: calificación DQ, IQ, OQ y PQ; validación de procesos; validación de limpieza; sistemas computarizados (GAMP 5).
 
@@ -37,7 +37,7 @@ En Colombia, la Resolución 1160 de 2016 establece los manuales de Buenas Práct
 
 ## Cursos de validaciones en Edvanta: primera unidad gratis
 
-Estudias **gratis**, en línea y a tu ritmo, con casos, quices y foros. El certificado verificable cuesta COP 60.000 por curso, si lo necesitas.
+Estudias **gratis**, en línea y a tu ritmo, con casos, quices y foros. El certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, si lo necesitas.
 
 | Curso gratis | Para qué te sirve |
 |---|---|
@@ -98,7 +98,7 @@ Si vienes de sistemas o de ingeniería, CSV es una puerta de entrada natural a l
 
 ### ¿Dónde estudiar un curso de validaciones y calificaciones gratis?
 
-En Edvanta, el curso Validaciones y Calificaciones en la Industria Farmacéutica se estudia en línea y a tu ritmo: la primera unidad es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+En Edvanta, el curso Validaciones y Calificaciones en la Industria Farmacéutica se estudia en línea y a tu ritmo: la primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ### ¿Qué significan DQ, IQ, OQ y PQ?
 

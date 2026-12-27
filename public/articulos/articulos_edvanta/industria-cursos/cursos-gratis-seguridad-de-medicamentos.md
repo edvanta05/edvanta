@@ -54,11 +54,11 @@ Los errores más graves se concentran en ciertos grupos de medicamentos. Estos c
 
 | Curso | Por qué sirve para la seguridad | Costo |
 |---|---|---|
-| [Anticoagulantes y Antiagregantes](/curso-de-anticoagulantes-y-antiagregantes) | Sangrados, interacciones y reversión | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes) | Uso seguro de la insulina y la hipoglucemia | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Psicofarmacología](/curso-de-psicofarmacologia) | Sedantes, antipsicóticos y riesgo de caídas | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Central de Mezclas](/curso-de-central-de-mezclas) | Preparación segura de medicamentos estériles | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Quimioterapia Antineoplásica](/curso-de-quimioterapia-antineoplasica) | Uno de los grupos de mayor riesgo | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
+| [Anticoagulantes y Antiagregantes](/curso-de-anticoagulantes-y-antiagregantes) | Sangrados, interacciones y reversión | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
+| [Farmacoterapia de la Diabetes](/curso-de-farmacoterapia-de-la-diabetes) | Uso seguro de la insulina y la hipoglucemia | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
+| [Psicofarmacología](/curso-de-psicofarmacologia) | Sedantes, antipsicóticos y riesgo de caídas | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
+| [Central de Mezclas](/curso-de-central-de-mezclas) | Preparación segura de medicamentos estériles | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| [Quimioterapia Antineoplásica](/curso-de-quimioterapia-antineoplasica) | Uno de los grupos de mayor riesgo | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
 
 ## Cursos en otras plataformas
 

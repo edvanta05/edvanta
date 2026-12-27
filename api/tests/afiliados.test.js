@@ -213,10 +213,10 @@ describe('programa de afiliados', () => {
     const e = await enlaceDe(ana);
     const { referencia } = await venta(e.codigo, { total: 15, moneda: 'USD', pago: 'CAP1' });
     expect(await comision(referencia)).toMatchObject({ moneda: 'USD', comision: 3 });
-    const aviso = crearWebhookPayPal({ paypal: { verificarAviso: async () => true }, db: t.db });
+    const aviso = crearWebhookPayPal({ paypal: { ambiente: 'sandbox', verificarAviso: async () => true, verCaptura: async () => null }, db: t.db });
     const res = { status() { return this; }, send() { return this; } };
     await aviso({ headers: {}, body: {
-      event_type: 'PAYMENT.CAPTURE.REFUNDED',
+      id: 'WH-AFILIADO-1', event_type: 'PAYMENT.CAPTURE.REFUNDED',
       resource: { custom_id: referencia, amount: { value: '15.00' }, links: [{ rel: 'up', href: 'https://api.paypal.com/v2/payments/captures/CAP1' }] },
     } }, res);
     expect(await comision(referencia)).toMatchObject({ estado: 'anulada' });

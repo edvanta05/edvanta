@@ -17,6 +17,7 @@ import { fileURLToPath } from 'node:url';
 import { inflateRawSync } from 'node:zlib';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { cleanMigrationSql } from '../lib/sql-text.js';
+import { leerVentas } from '../lib/finanzas.js';
 import { letra, libro } from '../lib/xlsx.js';
 import { seedUser, startTestApp } from './helpers.js';
 
@@ -77,7 +78,8 @@ describe('finanzas', () => {
 
   beforeAll(async () => {
     t = await startTestApp({ now: () => AHORA });
-    for (const f of ['001_orders.sql', '002_checkout_attempts.sql']) await t.pglite.exec(cleanMigrationSql(await readFile(path.join(MIGRACIONES, f), 'utf8')));
+    // 294 otra vez: agrega a orders las columnas de comisión (la tienda llega después del aula).
+    for (const f of ['001_orders.sql', '002_checkout_attempts.sql', '294_aula_precios_por_nivel_y_comisiones.sql']) await t.pglite.exec(cleanMigrationSql(await readFile(path.join(MIGRACIONES, f), 'utf8')));
     await seedUser(t.db, { email: 'admin@correo.co', role: 'admin' });
     persona = await seedUser(t.db, { email: 'persona@correo.co', firstName: 'Ana', lastName: 'Ruiz' });
     curso = (await t.db.query("INSERT INTO aula_courses (title, kind) VALUES ('Farmacología clínica', 'edvanta') RETURNING id")).rows[0].id;
@@ -214,5 +216,58 @@ describe('finanzas', () => {
       expect((await a.post(`/admin/oportunidades/desde-solicitud/${s.id}`, { servicio: 'Capacitación' })).status).toBe(409);
       expect((await t.db.query('SELECT estado FROM solicitudes WHERE id = $1', [s.id])).rows[0].estado).toBe('en_conversacion');
     });
+  });
+});
+
+describe('comisiones de los medios de pago', () => {
+  let t; let a; let curso;
+
+  beforeAll(async () => {
+    t = await startTestApp({ now: () => AHORA });
+    for (const f of ['001_orders.sql', '002_checkout_attempts.sql', '294_aula_precios_por_nivel_y_comisiones.sql']) await t.pglite.exec(cleanMigrationSql(await readFile(path.join(MIGRACIONES, f), 'utf8')));
+    await seedUser(t.db, { email: 'admin@correo.co', role: 'admin' });
+    const persona = await seedUser(t.db, { email: 'persona@correo.co' });
+    curso = (await t.db.query("INSERT INTO aula_courses (title, kind) VALUES ('Gestión de calidad', 'edvanta') RETURNING id")).rows[0].id;
+    a = t.client();
+    await a.login('admin@correo.co', 'clave-segura-123');
+    // Un certificado de 120.000 y un kit de 30.000 en el mismo pago: Mercado Pago se quedó 6.000.
+    await t.db.query(
+      `INSERT INTO aula_certificate_payments (user_id, course_id, status, source, amount, approved_at, external_reference)
+       VALUES ($1, $2, 'aprobado', 'mercadopago', 120000, '2026-12-05T15:00:00Z', 'mixta')`,
+      [persona.id, curso],
+    );
+    await t.db.query(
+      `INSERT INTO orders (status, email, items, transaction_amount, date_approved, external_reference, comision_medio, neto_recibido)
+       VALUES ('approved', 'persona@correo.co', $1::jsonb, 150000, '2026-12-05T15:00:00Z', 'mixta', 6000, 143000)`,
+      [JSON.stringify([{ id: `certificado-${curso}`, unit_price: 120000 }, { id: 'kit', title: 'Kit', unit_price: 30000, quantity: 1 }])],
+    );
+    // Un pago sin el dato de la comisión: no se inventa.
+    await t.db.query(
+      `INSERT INTO orders (status, email, items, transaction_amount, date_approved)
+       VALUES ('approved', 'otra@correo.co', $1::jsonb, 50000, '2026-12-06T15:00:00Z')`,
+      [JSON.stringify([{ id: 'guia', title: 'Guía', unit_price: 50000, quantity: 1 }])],
+    );
+  });
+  afterAll(() => t.close());
+
+  it('reparte la comisión del pago entre lo que se compró y la suma como gasto', async () => {
+    const { data } = await a.get('/admin/finanzas?anio=2026');
+    const dic = data.meses[11];
+    expect(dic.ingresos).toMatchObject({ certificados: 120000, tienda: 80000 });
+    // 6.000 × 120/150 = 4.800 del curso y 1.200 del kit; la guía no informó comisión.
+    expect(dic.gastos.comisiones).toBe(6000);
+    expect(dic).toMatchObject({ comisionesAutomaticas: 6000, totalIngresos: 200000, totalGastos: 6000, resultado: 194000 });
+    expect(data.totales.comisionesAutomaticas).toBe(6000);
+  });
+
+  it('da la comisión y el neto de cada venta (hoja «Ventas» del Excel)', async () => {
+    const ventas = await leerVentas(t.db, { desde: new Date('2026-12-01T05:00:00Z'), hasta: new Date('2027-01-01T05:00:00Z') });
+    const cert = ventas.find((v) => v.linea === 'certificados');
+    const kit = ventas.find((v) => v.linea === 'tienda' && v.producto === 'Kit');
+    const guia = ventas.find((v) => v.producto === 'Guía');
+    expect([cert.comision, cert.neto]).toEqual([4800, 115200]);
+    expect([kit.comision, kit.neto]).toEqual([1200, 28800]);
+    expect([guia.comision, guia.neto]).toEqual([null, null]);
+    expect((await a.get('/admin/finanzas/excel?anio=2026')).status).toBe(200);
   });
 });

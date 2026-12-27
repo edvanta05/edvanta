@@ -180,3 +180,21 @@
   .pg .q-mp .mk{grid-row:1/3}
 }
 .pg .q-un1 .q-sello{margin:24px 0}
+
+/* PayPal (27-dic-2026): los botones oficiales van en una tarjeta blanca
+   dentro del pedido; la tasa y su fuente, en letra pequeña. */
+:where(.pg) .q-pp{background:#fff;color:#1a1a1a;border-radius:22px;padding:18px 18px 6px;margin-top:4px;min-height:84px}
+.pg .q-pp-carga{display:grid;place-items:center;min-height:56px;padding-bottom:12px;color:#4a436f;font-weight:600;font-size:16px}
+.pg .q-pp-nota{font-size:15px;line-height:1.5;margin:0 0 14px;color:#1a1a1a}
+.pg .q-pp .bt.w{width:100%;justify-content:space-between;margin-bottom:12px;background:#152d60;color:#fff}
+.pg .q-pp .bt.w i{background:#fff;color:#152d60}
+.pg .q-pp .bt.w:hover{background:#1f666c}
+.pg .q-r .q-tasa{font-size:15px;line-height:1.5;margin:-10px 0 22px}
+.pg .q-vs s.q-antes{display:block;font:500 14px/1.3 Inter,sans-serif;letter-spacing:0;opacity:.8;text-align:right}
+@media (max-width:620px){
+  :where(.pg) .q-pp{padding:14px 12px 4px;border-radius:18px}
+}
+.pg .q-otro{margin-top:16px;font-size:15px;line-height:1.5}
+.pg .q-otro a{color:#215f64;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+/* Sin el selector de país (27-dic-2026), la tarjeta de datos va sola: redonda abajo también. */
+:where(.pg) label.q-f,:where(.pg) .q-f.q-cta{border-radius:22px}

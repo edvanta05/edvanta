@@ -80,7 +80,8 @@ function certificado({ propio, curso }) {
     // con código, QR y verificación pública en /certificados/<código>.
     // El precio para Colombia (donde se cobra); la ficha pide luego el del
     // país de quien mira a /api/aula/precio-certificado.
-    const precio = precioDelCertificado(curso, { pais: 'CO' }).precio;
+    const oferta = precioDelCertificado(curso, { pais: 'CO' });
+    const precio = oferta.precio;
     return {
       estado: 'available',
       emisor: `${EMISOR.nombre} (NIT ${EMISOR.nit})`,
@@ -91,6 +92,8 @@ function certificado({ propio, curso }) {
       // Precio en pesos colombianos; 0 = sin costo. Con precio, el pago da
       // el curso completo con el certificado incluido (acceso-pago.js).
       precio,
+      // Precio de lista del nivel del curso (se cobra pasados los días de la oferta).
+      lista: oferta.lista || null,
       nota: precio > 0
         ? 'La primera unidad es abierta. El curso completo tiene un pago único que incluye el certificado: lo emites al completar el curso, con tu nombre, sus horas y un código para verificarlo.'
         : 'Al completar el curso, Edvanta te expide tu certificado de aprobación: con tu nombre, el curso, sus horas y un código para verificarlo.',

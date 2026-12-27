@@ -45,7 +45,7 @@ El sistema CAPA forma parte del sistema de calidad farmacéutica que describe la
 | [Gestión de Riesgos en la Calidad Farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) | Clasificar desviaciones según el riesgo |
 | [Aseguramiento de la Calidad Farmacéutica](/curso-de-aseguramiento-de-la-calidad-farmaceutica) | El sistema completo en el que vive la CAPA |
 
-Estudias gratis, a tu ritmo; el certificado verificable cuesta COP 60.000 por curso, solo si lo deseas.
+Estudias gratis, a tu ritmo; el certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, solo si lo deseas.
 
 ## Cursos complementarios en otras plataformas
 
@@ -95,7 +95,7 @@ Porque casi siempre hay algo en el sistema que facilitó el error: un procedimie
 
 ### ¿Dónde estudiar un curso de CAPA gratis?
 
-En Edvanta, Gestión de Desviaciones y CAPA se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+En Edvanta, Gestión de Desviaciones y CAPA se estudia en línea: la primera unidad es gratis y el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ### ¿Cómo se verifica la eficacia de una CAPA?
 

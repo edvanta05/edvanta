@@ -53,7 +53,7 @@ Una molécula puede quedarse en el camino porque no es eficaz en humanos, porque
 
 > **Contenido editorial:** algunos enlaces son de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
 
-En Edvanta, estos cursos gratuitos cubren piezas del desarrollo que se aplican en Colombia, con la primera unidad gratis y certificado en el curso completo (COP 60.000 en los primeros 7 días (lista: COP 199.000)):
+En Edvanta, estos cursos gratuitos cubren piezas del desarrollo que se aplican en Colombia, con la primera unidad gratis y certificado en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)):
 
 - [Estudios de Estabilidad de Medicamentos](/curso-de-estudios-de-estabilidad-de-medicamentos)
 - [Validación de Métodos Analíticos](/curso-de-validacion-de-metodos-analiticos)

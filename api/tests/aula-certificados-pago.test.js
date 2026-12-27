@@ -58,14 +58,15 @@ describe('certificados con costo', () => {
   }, 120_000);
   afterAll(async () => { await t.close(); });
 
-  it('la migración pone COP 60.000 a los cursos propios para profesionales y deja sin costo el de pacientes', async () => {
+  it('las migraciones ponen precio por nivel a los cursos propios para profesionales y dejan sin costo el de pacientes', async () => {
     const { rows } = await t.db.query(
       "SELECT publico, certificate_price FROM aula_courses WHERE kind = 'edvanta' AND deleted_at IS NULL AND id <> $1",
       [curso.id],
     );
     expect(rows.length).toBeGreaterThan(0);
+    // 068 puso 60.000 a todos; 294 los pasó a su nivel (lib/precio-certificado.js).
     for (const r of rows) {
-      if (r.publico === 'profesionales') expect(Number(r.certificate_price)).toBe(60000);
+      if (r.publico === 'profesionales') expect([120000, 100000, 80000, 60000]).toContain(Number(r.certificate_price));
       else expect(r.certificate_price).toBeNull();
     }
   });
@@ -76,7 +77,7 @@ describe('certificados con costo', () => {
 
     const antes = await c.get(`/me/courses/${curso.id}/certificate`);
     // Sin país (Cloudflare no está en las pruebas) se cobra el de Colombia, dentro del plazo.
-    expect(antes.data.pago).toMatchObject({ requerido: true, precio: 60000, estado: 'sin_pagar', lista: 199000, conDescuento: true });
+    expect(antes.data.pago).toMatchObject({ requerido: true, precio: 60000, estado: 'sin_pagar', lista: 86000, conDescuento: true });
 
     await completar(c);
     const sinPago = await c.post(`/me/courses/${curso.id}/certificate`, {});

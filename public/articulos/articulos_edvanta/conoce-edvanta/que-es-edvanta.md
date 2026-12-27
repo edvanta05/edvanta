@@ -16,7 +16,7 @@ Edvanta trabaja bajo una sola marca y un solo criterio, pero con tres puertas de
 
 Los cursos propios se toman en el aula de Edvanta, desde el celular o el computador. Cada clase parte de un caso real o realista, lo resuelve con la norma y la evidencia, y termina con una práctica que tiene solución comentada. Las evaluaciones siguen la taxonomía de Bloom: primero comprender, luego aplicar, analizar y evaluar. Las actividades se califican con rúbricas que se conocen desde el primer día.
 
-El contenido de los cursos propios es gratis. Lo que tiene costo es el **certificado de aprobación**: un pago único de COP 60.000 por curso, que se emite al completar el curso y lleva un código y un QR para verificarlo en edvanta.co/certificados.
+El contenido de los cursos propios es gratis. Lo que tiene costo es el **certificado de aprobación**: un pago único de COP 60.000 a COP 120.000 según el curso, que se emite al completar el curso y lleva un código y un QR para verificarlo en edvanta.co/certificados.
 
 ## Lo que Edvanta no es
 
@@ -42,7 +42,7 @@ Un grupo de químicos farmacéuticos de Medellín con experiencia en inteligenci
 
 ### ¿Los cursos de Edvanta son gratis?
 
-El contenido de los cursos propios es gratis. El certificado de aprobación tiene un costo único de COP 60.000 por curso.
+El contenido de los cursos propios es gratis. El certificado de aprobación tiene un costo único de COP 60.000 a COP 120.000 según el curso.
 
 ### ¿Edvanta otorga títulos profesionales?
 

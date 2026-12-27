@@ -39,7 +39,7 @@ El eCTD es el formato electrónico del CTD, con una estructura de carpetas, arch
 
 En Colombia, el registro sanitario de los medicamentos de síntesis química se rige por el Decreto 677 de 1995, que contempla las evaluaciones farmacéutica, farmacológica y legal, y los medicamentos biológicos tienen requisitos propios. Aunque la estructura que pide el INVIMA no es idéntica al CTD, la lógica de calidad, seguridad y eficacia es la misma, y muchas empresas organizan su información en formato CTD para usarla en varios países. Revisa siempre los requisitos vigentes del INVIMA para cada trámite.
 
-Estos cursos de Edvanta (primera unidad gratis) enseñan el lado colombiano, con la primera unidad gratis y certificado en el curso completo (COP 60.000 en los primeros 7 días (lista: COP 199.000)):
+Estos cursos de Edvanta (primera unidad gratis) enseñan el lado colombiano, con la primera unidad gratis y certificado en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)):
 
 - [Elaboración de Dossiers Farmacéuticos](/curso-de-elaboracion-de-dossiers-farmaceuticos)
 - [Registro Sanitario de Medicamentos ante el INVIMA](/curso-de-registro-sanitario-de-medicamentos-ante-el-invima)

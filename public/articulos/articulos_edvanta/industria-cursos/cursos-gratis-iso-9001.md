@@ -27,8 +27,8 @@ Una pregunta frecuente es si una planta farmacéutica necesita ISO 9001. Las BPM
 
 | Curso | Dónde | Costo |
 |---|---|---|
-| [Gestión de Calidad Farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Auditoría de Calidad Farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
+| [Gestión de Calidad Farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| [Auditoría de Calidad Farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
 | [Gestión de calidad](/curso-de-gestion-de-calidad) | Edutin Academy (curado) | Lo define la plataforma |
 | [Auditoría](/curso-de-auditoria) | Edutin Academy (curado) | Lo define la plataforma |
 
@@ -76,7 +76,7 @@ Dominar estas palabras te permite leer un informe de auditoría o participar en 
 
 ### ¿Hay cursos de ISO 9001 gratis con certificado?
 
-En Edvanta, el curso de Gestión de Calidad Farmacéutica tiene la primera unidad gratis; el curso completo con certificado verificable cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000). Los cursos específicos de ISO 9001 de otras plataformas tienen sus propias condiciones de acceso y certificado.
+En Edvanta, el curso de Gestión de Calidad Farmacéutica tiene la primera unidad gratis; el curso completo con certificado verificable cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000). Los cursos específicos de ISO 9001 de otras plataformas tienen sus propias condiciones de acceso y certificado.
 
 ### ¿El curso de ISO 9001 me certifica como auditor?
 

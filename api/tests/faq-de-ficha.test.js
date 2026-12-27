@@ -56,8 +56,9 @@ describe('Preguntas de la ficha con la búsqueda del curso', () => {
     expect(html).not.toMatch(/todo el contenido del curso, sin certificado/i);
     expect(html).toMatch(/Primera unidad abierta/);
     expect(html).toMatch(/\$60\.000 COP en Colombia/);
-    expect(html).toMatch(/\$65\.000 COP desde otros países/);
-    expect(html).toMatch(/\$199\.000 COP/);
+    // Ya no hay recargo desde otros países; la lista es la del nivel del curso.
+    expect(html).not.toMatch(/desde otros países/);
+    expect(html).toMatch(/después, \$86\.000 COP/);
     expect(html).toMatch(/7 días siguientes/);
   });
 
@@ -71,7 +72,7 @@ describe('Preguntas de la ficha con la búsqueda del curso', () => {
   it('la pregunta de precio incluye el plazo y no dice «cuando quieras»', () => {
     const p = preguntasDeCurso(ficha(), 'Edvanta S.A.S.').find((x) => x.q.includes('Cuánto cuesta'));
     expect(p.a).toMatch(/\$60\.000 COP en Colombia/);
-    expect(p.a).toMatch(/\$199\.000 COP/);
+    expect(p.a).toMatch(/\$86\.000 COP/);
     expect(p.a).toMatch(/7 días siguientes/);
     expect(p.a).not.toMatch(/cuando quieras/i);
   });

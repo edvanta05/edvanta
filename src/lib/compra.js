@@ -2,10 +2,11 @@
  * ============================================================
  *  compra.js — Pagar lo que hay en el carrito
  *
- *  Los cursos se pagan con la cuenta del aula (/api/aula/me/checkout o
- *  /me/paypal/orden): el curso queda a nombre de la persona. Las guías y
- *  kits solos, sin cuenta, por /api/create-preference. El precio lo pone
- *  siempre el servidor; el navegador solo manda ids.
+ *  Mercado Pago: los cursos se pagan con la cuenta del aula
+ *  (/api/aula/me/checkout), el curso queda a nombre de la persona; las
+ *  guías y ebooks solos, sin cuenta, por /api/create-preference.
+ *  PayPal (USD): todo por /api/aula/paypal (src/lib/paypal.js), con o sin
+ *  cuenta. El precio lo pone siempre el servidor; el navegador solo manda ids.
  *
  *  Mercado Pago y PayPal devuelven a /carrito/resultado.
  * ============================================================
@@ -13,6 +14,7 @@
 import { apiUrl } from '../config/api';
 import { datosDeAfiliado } from './afiliado';
 import { conSesion, inscribirme } from './misCursos';
+import { crearOrdenPayPal, nuevoIntento } from './paypal';
 import { nombreDeCurso } from './slug';
 
 const ID_CURSO = /^certificado-(\d+)$/;
@@ -57,20 +59,32 @@ export async function miCuenta() {
 }
 
 /**
- * Inicia el pago. Devuelve { destino } con la página de Mercado Pago o
- * PayPal, o { motivo, mensaje } si no se pudo.
+ * El curso debe estar en su aula antes de pagarlo: al aprobarse el pago
+ * se abre ahí. Si ya estaba, no cambia nada.
  */
-export async function iniciarCompra({ items, medio, correo }) {
+export const inscribirCursos = (items) => Promise.all(items.map((i) => cursoDe(i.id)).filter(Boolean).map((id) => inscribirme(id).catch(() => null)));
+
+/**
+ * Inicia el pago. Devuelve { destino } con la página de Mercado Pago o
+ * PayPal, o { motivo, mensaje } si no se pudo. Con PayPal, `intento`
+ * hace que el doble clic reutilice la misma orden.
+ */
+export async function iniciarCompra({ items, medio, correo, intento = null }) {
   const conCursos = items.some((i) => cursoDe(i.id));
-  const conPayPal = medio === 'paypal';
+  const inscribir = () => inscribirCursos(items);
+  if (medio === 'paypal') {
+    try { await inscribir(); } catch { /* el servidor decide */ }
+    const r = await crearOrdenPayPal({ items, correo, intento: intento || nuevoIntento(), aceptaTerminos: conCursos, volverA: RESULTADO });
+    if (r.ok && r.datos.aprobarUrl) return { destino: r.datos.aprobarUrl, orden: r.datos };
+    if (r.motivo === 'conexion' && conCursos) return { motivo: 'sin_sesion', mensaje: 'Tu sesión se cerró. Entra de nuevo para pagar el curso.' };
+    return { motivo: r.motivo || 'error', mensaje: r.mensaje };
+  }
   const cuerpo = { items: items.map((i) => ({ id: i.id, qty: 1 })), medio, ...datosDeAfiliado() };
   let res;
   try {
-    // El curso debe estar en su aula antes de pagarlo: al aprobarse el pago
-    // se abre ahí. Si ya estaba, no cambia nada.
-    await Promise.all(items.map((i) => cursoDe(i.id)).filter(Boolean).map((id) => inscribirme(id).catch(() => null)));
+    await inscribir();
     res = conCursos
-      ? await conSesion(conPayPal ? '/me/paypal/orden' : '/me/checkout', {
+      ? await conSesion('/me/checkout', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ ...cuerpo, volverA: RESULTADO, aceptaTerminos: true }),
@@ -85,7 +99,7 @@ export async function iniciarCompra({ items, medio, correo }) {
   }
   if (!res) return { motivo: 'sin_sesion', mensaje: 'Tu sesión se cerró. Entra de nuevo para pagar el curso.' };
   const datos = await res.json().catch(() => ({}));
-  const destino = conPayPal ? datos.aprobarUrl : (datos.initPoint || datos.init_point);
+  const destino = datos.initPoint || datos.init_point;
   if (res.ok && destino) return { destino };
   return {
     motivo: datos.error?.code || datos.code || 'error',
@@ -111,12 +125,14 @@ export function olvidarCompra() {
 
 /**
  * Qué dice la dirección al volver del pago: Mercado Pago agrega su propio
- * estado (collection_status) y PayPal trae la orden en `token`.
+ * estado (collection_status). PayPal trae la orden en `token` (al volver
+ * de su página) u `orden` (botón de PayPal en el sitio, ya capturada).
  */
 export function leerRetorno(search) {
   const p = new URLSearchParams(search);
   const limpio = (v) => (v && v !== 'null' ? v : null);
-  if (p.get('paypal') === 'retorno') return { estado: 'capturar', orden: limpio(p.get('token')), numero: null };
+  const orden = /^[A-Z0-9]{8,40}$/i.test(p.get('token') || p.get('orden') || '') ? (p.get('token') || p.get('orden')) : null;
+  if (p.get('paypal') === 'retorno' || p.get('paypal') === 'listo') return { estado: orden ? 'capturar' : null, orden, numero: null, paypal: true };
   if (p.get('paypal') === 'cancelado') return { estado: 'cancelado', numero: null };
   const mp = limpio(p.get('collection_status')) || limpio(p.get('status'));
   const numero = limpio(p.get('payment_id')) || limpio(p.get('collection_id'));
@@ -129,18 +145,6 @@ export function leerRetorno(search) {
   if (pago === 'pendiente') return { estado: 'pendiente', numero };
   if (pago === 'fallido') return { estado: p.has('collection_status') ? 'cancelado' : 'rechazado', numero };
   return { estado: null, numero: null };
-}
-
-/** Captura la orden de PayPal. true si el pago quedó completo. */
-export async function capturarPayPal(ordenId) {
-  const res = await conSesion('/me/paypal/capturar', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ ordenId }),
-  });
-  if (!res?.ok) return false;
-  const d = await res.json().catch(() => ({}));
-  return d.estado === 'COMPLETED';
 }
 
 /** ¿El aula ya registró el pago de este curso? null si no se pudo saber. */

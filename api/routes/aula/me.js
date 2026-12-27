@@ -8,10 +8,10 @@ import {
 } from '../../lib/aula/learning.js';
 import { participantResources } from '../../lib/aula/resources.js';
 import { certificadoDelCurso, emitirCertificado } from '../../lib/aula/certificados.js';
-import { confirmarPagoPayPal, iniciarPago, iniciarPagoPayPal } from '../../lib/aula/checkout.js';
+import { iniciarPago } from '../../lib/aula/checkout.js';
 import { crearPreferenciaMercadoPago } from '../../lib/pagos.js';
-import { crearClientePayPal } from '../../lib/paypal.js';
-import { avisarCertificadosPagados } from '../../lib/aula/aviso-pago.js';
+import { capturarOrdenPayPal, crearOrdenPayPal } from '../../lib/paypal-tienda.js';
+import { clienteDe, entregaDe } from './paypal.js';
 import { paisDeSolicitud } from '../../lib/precio-certificado.js';
 import { resolverSlug } from '../../lib/slugs-publicos.js';
 import { anotarInscripcion, sinTumbar } from '../../lib/afiliados.js';
@@ -57,24 +57,27 @@ export function meRouter(deps = {}) {
     res.status(201).json(pago);
   }));
 
-  // ── Pago del curso con PayPal (USD, lib/paypal.js) ────────────
+  // ── Pago con PayPal desde la cuenta (USD) ────────────────────
+  // La ficha del curso y «Tu certificado» abren PayPal en su página
+  // (redirección). Es el mismo servicio de /api/aula/paypal (lib/paypal-tienda.js):
+  // misma orden, mismas verificaciones y una sola entrega.
   // Sin PAYPAL_CLIENT_ID/SECRET el cliente es null y responde 503.
-  const clientePayPal = () => (deps.paypal !== undefined ? deps.paypal : crearClientePayPal());
+  const clientePayPal = clienteDe(deps);
   router.post('/paypal/orden', route(async (req, res) => {
-    const siteUrl = process.env.SITE_URL || deps.siteUrl || 'https://edvanta.co';
-    const pago = await iniciarPagoPayPal(req.aula.db, req.aula.user, req.body?.items, {
-      paypal: clientePayPal(), siteUrl, volverA: req.body?.volverA, pais: paisDeSolicitud(req),
-      aceptaTerminos: req.body?.aceptaTerminos === true, ip: req.ip || null, visitante: req.body?.visitante,
+    const orden = await crearOrdenPayPal(req.aula.db, {
+      paypal: clientePayPal(), user: req.aula.user, items: req.body?.items, intento: req.body?.intento,
+      volverA: req.body?.volverA, pais: paisDeSolicitud(req), aceptaTerminos: req.body?.aceptaTerminos === true,
+      ip: req.aula.ip || null, siteUrl: entregaDe(deps).siteUrl, visitante: req.body?.visitante, trmFn: deps.trm || undefined, ahora: req.aula.now,
     });
-    res.status(201).json(pago);
+    res.status(201).json({ ...orden, referencia: orden.id, total: orden.totalUsd });
   }));
-  // Al volver de PayPal (?paypal=retorno&token=<orden>): captura y aprueba.
+  // Al volver de PayPal (?paypal=retorno&token=<orden>): captura y entrega.
   router.post('/paypal/capturar', route(async (req, res) => {
-    const r = await confirmarPagoPayPal(req.aula.db, { paypal: clientePayPal(), ordenId: req.body?.ordenId, userId: req.aula.user.id });
-    if (r.aprobados.length) {
-      try { await avisarCertificadosPagados(req.aula.db, r.aprobados, { mailer: deps.mailer || null }); } catch (e) { console.error('[paypal] correo:', e.message); }
-    }
-    res.json({ estado: r.estado, aprobados: r.aprobados.length });
+    const r = await capturarOrdenPayPal(req.aula.db, {
+      paypal: clientePayPal(), ordenId: req.body?.ordenId, user: req.aula.user, entrega: entregaDe(deps),
+    });
+    // Forma de antes: «COMPLETED» si quedó pagado.
+    res.json({ estado: r.estado === 'completada' ? 'COMPLETED' : r.estado, aprobados: r.aprobados || 0, mensaje: r.mensaje });
   }));
 
   // Cursos asignados al participante (sin los retirados).

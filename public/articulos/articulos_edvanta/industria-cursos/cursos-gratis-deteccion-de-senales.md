@@ -67,7 +67,7 @@ La **Resolución INVIMA 2024015321 de 2024**, vigente desde el 1 de marzo de 202
 
 > **Contenido editorial:** algunos enlaces son de afiliado. Edvanta no dicta esos cursos; confirma condiciones y certificado en cada plataforma.
 
-La estadística ayuda mucho en esta área. Si necesitas reforzarla, revisa la guía de [cursos de Excel para profesionales de la salud](/articulos/cursos-de-excel-para-profesionales-de-la-salud), que incluye un curso de bioestadística. Para la parte clínica, los cursos gratuitos de [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular) y [Psicofarmacología](/curso-de-psicofarmacologia) de Edvanta sirven para evaluar plausibilidad: la primera unidad es gratis y el curso completo con certificado cuesta COP 60.000 en los primeros 7 días (lista: COP 199.000).
+La estadística ayuda mucho en esta área. Si necesitas reforzarla, revisa la guía de [cursos de Excel para profesionales de la salud](/articulos/cursos-de-excel-para-profesionales-de-la-salud), que incluye un curso de bioestadística. Para la parte clínica, los cursos gratuitos de [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular) y [Psicofarmacología](/curso-de-psicofarmacologia) de Edvanta sirven para evaluar plausibilidad: la primera unidad es gratis y el curso completo con certificado cuesta de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000).
 
 ## Un ejemplo simplificado
 

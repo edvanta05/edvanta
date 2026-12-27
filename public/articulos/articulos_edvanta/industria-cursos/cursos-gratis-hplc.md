@@ -41,9 +41,9 @@ Los criterios los fija el método o la monografía. El capítulo general de crom
 
 | Curso | Dónde | Costo |
 |---|---|---|
-| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Validación de Métodos Analíticos](/curso-de-validacion-de-metodos-analiticos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
+| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| [Validación de Métodos Analíticos](/curso-de-validacion-de-metodos-analiticos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
 
 El curso de Control de Calidad de Medicamentos tiene 35 clases en cinco unidades, desde el marco normativo del laboratorio hasta los resultados fuera de especificación y la liberación analítica.
 
@@ -84,7 +84,7 @@ La guía [Claude para químicos farmacéuticos en control de calidad](/guia/clau
 
 ### ¿Dónde aprender HPLC gratis?
 
-En Edvanta empiezas gratis, con la primera unidad abierta, Control de Calidad de Medicamentos y Validación de Métodos Analíticos, que cubren las técnicas instrumentales y la validación. El certificado verificable es opcional, por COP 60.000 cada uno.
+En Edvanta empiezas gratis, con la primera unidad abierta, Control de Calidad de Medicamentos y Validación de Métodos Analíticos, que cubren las técnicas instrumentales y la validación. El certificado verificable es opcional: COP 120.000 cada uno si lo compras en tus primeros 7 días (lista: COP 171.000).
 
 ### ¿Se puede aprender HPLC sin tener un equipo?
 

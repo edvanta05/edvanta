@@ -43,9 +43,9 @@ Aquí participan producción, aseguramiento de la calidad y otras áreas. Se rev
 
 | Curso | Dónde | Costo |
 |---|---|---|
-| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Gestión de Desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
-| [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 60.000 en los primeros 7 días (lista: COP 199.000) |
+| [Control de Calidad de Medicamentos](/curso-de-control-de-calidad-de-medicamentos) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| [Gestión de Desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
+| [Buenas Prácticas de Laboratorio — BPL](/curso-de-buenas-practicas-de-laboratorio-bpl) | Aula Edvanta | Primera unidad gratis; curso completo con certificado: COP 120.000 en los primeros 7 días (lista: COP 171.000) |
 
 ## Curso complementario en otra plataforma
 
@@ -92,7 +92,7 @@ Solo si la investigación de laboratorio encuentra un error asignable y document
 
 ### ¿Hay cursos gratis sobre investigaciones de laboratorio?
 
-En Edvanta, Control de Calidad de Medicamentos incluye una unidad sobre resultados fuera de especificación y liberación analítica. Es gratis, con la primera unidad gratis y certificado verificable en el curso completo (COP 60.000 en los primeros 7 días (lista: COP 199.000)).
+En Edvanta, Control de Calidad de Medicamentos incluye una unidad sobre resultados fuera de especificación y liberación analítica. Es gratis, con la primera unidad gratis y certificado verificable en el curso completo (de COP 60.000 a COP 120.000 según el curso, en los primeros 7 días (lista: de COP 86.000 a COP 171.000)).
 
 ### ¿Qué norma exige investigar los OOS en Colombia?
 

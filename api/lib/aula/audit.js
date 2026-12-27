@@ -75,6 +75,9 @@ export const AUDIT_ACTIONS = {
   'afiliados.comision_anular': 'Comisión de afiliado anulada',
   'afiliados.pago': 'Pago a un afiliado registrado',
   'ebooks.codigo_subida': 'Código para subir PDF de ebooks',
+  'pago.paypal_reembolso_pedido': 'Reembolso de PayPal pedido desde el panel',
+  'pago.paypal_reembolso': 'Acceso cerrado por reembolso o contracargo de PayPal',
+  'pago.paypal_precio': 'Precio en dólares para PayPal',
 };
 
 export async function audit(db, {

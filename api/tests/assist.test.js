@@ -124,8 +124,8 @@ describe('Edvanta Assist', () => {
     expect(r.data.cursos[0].certificado).toMatchObject({ conCosto: true, pagado: false });
     const accion = r.data.acciones.find((x) => x.tipo === 'recuperar-pago');
     expect(accion).toMatchObject({ prioridad: 'alta', operacion: 'recordatorio-pago', courseId: curso.id });
-    // Pasaron los 7 días de su descuento: hoy le corresponde el precio de lista.
-    expect(accion.detalle).toMatch(/COP 199\.000/);
+    // Pasaron los 7 días de su descuento: hoy le corresponde el precio de lista (nivel esencial: 86.000).
+    expect(accion.detalle).toMatch(/COP 86\.000/);
   });
 
   it('a quien terminó sin certificado le propone venderlo y lo ofrece por correo una vez por día', async () => {
