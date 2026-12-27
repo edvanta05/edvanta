@@ -1,6 +1,7 @@
 /**
  * Mi aula: el inicio de quien estudia. En orden: seguir donde quedó, sus
- * cursos, su ruta y los cursos que puede empezar.
+ * cursos, las guías de lo que estudia, su ruta y los cursos que puede
+ * empezar.
  *
  * A una sola columna, a propósito: el ancho es para mostrar y vender los
  * cursos y las guías. Lo que acompañaba (metas, repaso, próxima sesión y
@@ -20,6 +21,7 @@ import { fmtDate, fmtMinutes, plural } from '../labels';
 import { datosDeAfiliado } from '../../lib/afiliado';
 import { rutaEnAula } from '../rutas';
 import { useAulaSession } from '../session';
+import GuiasParaTi from '../comunidad/GuiasParaTi';
 
 const PORTADA = '/img/fotos/profesionales-estudiando-con-laptop-800.webp';
 const portadaDe = (c) => (c.coverFileId ? fileUrl(c.coverFileId) : c.coverUrl) || PORTADA;
@@ -191,6 +193,7 @@ export default function MiAula() {
               </>
             )}
           </Carga>
+          {cursos.data && <GuiasParaTi cursos={mios} carrera={carrera} />}
           {perfil.data && cursos.data && (
             <MiRuta
               carrera={carrera} cursos={mios} certificados={perfil.data.certificados.length}

@@ -73,6 +73,11 @@ export const listJoin = (items) => (items.length < 2
   ? items.join('')
   : `${items.slice(0, -1).join(', ')} y ${items[items.length - 1]}`);
 
+/** Precio en pesos, como lo escribe la tienda: $ 100.000. */
+export const fmtCOP = (valor) => (Number(valor) === 0
+  ? 'Gratis'
+  : new Intl.NumberFormat('es-CO', { style: 'currency', currency: 'COP', maximumFractionDigits: 0 }).format(Number(valor) || 0));
+
 export const fmtPct = (value) => `${Math.round(Number(value) || 0)} %`;
 
 export const fmtMinutes = (minutes) => {
