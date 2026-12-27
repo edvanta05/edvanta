@@ -126,6 +126,7 @@ const ContigoAltoCostoDatos = lazy(() => import('./pages/contigo/ContigoAltoCost
 const MiCuidado = lazy(() => import('./pages/contigo/MiCuidado'));
 const ContigoEnPreparacion = lazy(() => import('./pages/contigo/ContigoEnPreparacion'));
 const Instituciones = lazy(() => import('./pages/edvanta/Instituciones'));
+const VisitaMedica = lazy(() => import('./pages/edvanta/VisitaMedica'));
 const CapacitacionArea = lazy(() => import('./pages/edvanta/CapacitacionArea'));
 const PaqueteInstitucional = lazy(() => import('./pages/edvanta/PaqueteInstitucional'));
 const SobreEdvanta = lazy(() => import('./pages/edvanta/SobreEdvanta'));
@@ -247,6 +248,7 @@ export default function App() {
         <Route path="/profesional/pacientes" element={<ContigoEnPreparacion titulo="Mis pacientes" descripcion="Los casos asignados y autorizados aparecerán aquí cuando la red profesional esté operativa." breadcrumb={[{label:'Profesionales', to:'/contigo/red-profesional'},{label:'Pacientes'}]} />} />
         <Route path="/operacion/contigo" element={<ContigoEnPreparacion titulo="Operación de Edvanta Contigo" descripcion="La gestión de contenidos, cupos, pagos y permisos se habilitará con la operación del piloto." breadcrumb={[{label:'Operación'}]} />} />
         <Route path="/instituciones" element={<Instituciones />} />
+        <Route path="/instituciones/visitadores-medicos" element={<VisitaMedica />} />
         <Route path="/instituciones/paquetes/:slug" element={<PaqueteInstitucional />} />
         <Route path="/sobre-edvanta" element={<SobreEdvanta />} />
         <Route path="/contacto" element={<Contacto />} />

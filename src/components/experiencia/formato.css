@@ -54,8 +54,10 @@
 .fig-tiempo__cuando { color: var(--exp-turquesa); font-size: 0.875rem; font-weight: 700; }
 
 .fig-grafico p.fig-grafico__eje { margin: 0 0 14px; color: var(--exp-muted); font-size: 0.875rem; line-height: 1.45; }
-.fig-grafico ul { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; }
-.fig-grafico li { --c: var(--exp-azul); display: grid; grid-template-columns: minmax(110px, 26%) minmax(0, 1fr) minmax(96px, auto); align-items: center; gap: 14px; font-size: 0.9375rem; line-height: 1.35; }
+.fig-grafico ul { display: grid; grid-template-columns: minmax(110px, 26%) minmax(0, 1fr) minmax(96px, max-content); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.fig-grafico li { --c: var(--exp-azul); grid-column: 1 / -1; display: grid; grid-template-columns: minmax(110px, 26%) minmax(0, 1fr) minmax(96px, auto); align-items: center; gap: 14px; font-size: 0.9375rem; line-height: 1.35; }
+/* Todas las filas comparten columnas: la pista mide lo mismo y la línea de referencia queda alineada. */
+@supports (grid-template-columns: subgrid) { .fig-grafico li { grid-template-columns: subgrid; } }
 .fig-grafico li[data-tono='alto'] { --c: var(--exp-mal); }
 .fig-grafico li[data-tono='alerta'] { --c: #b9822a; }
 .fig-grafico li[data-tono='bien'] { --c: var(--exp-turquesa); }

@@ -25,6 +25,7 @@ import {
   bool, id as idField, idList, int, oneOf, route, str,
 } from '../../lib/aula/http.js';
 import { actorOf } from './middleware.js';
+import { importarPaquete, leerPaquete } from '../../lib/aula/importar-paquete.js';
 
 const ctx = (req) => ({ actor: actorOf(req), ip: req.aula.ip, now: req.aula.now });
 const param = (req, name = 'id') => idField(req.params[name], name, 'El identificador');
@@ -39,6 +40,22 @@ export function adminCoursesRouter() {
   router.get('/courses', route(async (req, res) => res.json(await listCourses(req.aula.db, req.query))));
   router.post('/courses', route(async (req, res) => {
     res.status(201).json(await createCourse(req.aula.db, readCourse(req.body), ctx(req)));
+  }));
+  // Paquete de curso (docs/aula/IMPORTAR-PAQUETE.md): revisar y crear.
+  // Los quizzes, foros y actividades piden el usuario completo (con rol).
+  router.post('/courses/importar/revisar', route(async (req, res) => {
+    const { paquete, archivos } = leerPaquete(req.body?.paquete);
+    res.json({ titulo: paquete.curso.title || '', tipo: paquete.curso.kind || 'edvanta', empresa: paquete.empresa?.nombre || '', archivos });
+  }));
+  router.post('/courses/importar', route(async (req, res) => {
+    const b = req.body || {};
+    const out = await importarPaquete(
+      req.aula.db,
+      b.paquete,
+      { archivos: b.archivos, companyId: b.companyId || null },
+      { actor: req.aula.user, ip: req.aula.ip, now: req.aula.now },
+    );
+    res.status(201).json(out);
   }));
   router.get('/courses/:id', route(async (req, res) => res.json(await getCourse(req.aula.db, param(req)))));
   router.patch('/courses/:id', route(async (req, res) => {
