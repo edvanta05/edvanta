@@ -11,6 +11,8 @@
  *   · pasos: se recorren uno a uno y se puede practicar el orden;
  *   · caso: se toma una decisión y se recibe la explicación;
  *   · pausas, ejemplo resuelto y práctica con pistas (piezas.jsx);
+ *   · presentaciones que se deslizan, se abren aparte y se ven en
+ *     pantalla completa (Presentacion.jsx);
  *   · repaso: tarjetas que se voltean.
  *
  * Solo aparece lo que la clase trae. Las figuras están en Figura.jsx y las
@@ -22,6 +24,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, Check, RotateCcw, X } from 'lucide-react';
 import Figura from './Figura';
+import Presentacion from './Presentacion';
 import { Accion, Activacion, Decision, EjemploResuelto, Ilustracion, Pausa, Practica } from './piezas';
 import { Citas, Rico, volverAlTexto } from './texto';
 import { anclaDeLectura } from './indice';
@@ -260,6 +263,11 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
   const numeradas = figuras.filter((f) => f.tipo !== 'clave');
   const imagenesDe = (n) => (d.ilustraciones || []).filter((m) => m.despuesDe === n).map((m) => <div key={m.src} data-voz={n ? `i${d.ilustraciones.indexOf(m)}` : undefined}><Ilustracion imagen={m} /></div>);
   const accionesDe = (n) => (d.acciones || []).filter((a) => a.despuesDe === n).map((a) => <Accion key={a.ruta + a.titulo} accion={a} />);
+  const imagenesPorRuta = Object.fromEntries((d.ilustraciones || []).map((m) => [m.src, m]));
+  const fuentesPorNumero = Object.fromEntries((d.referencias || []).map((r, i) => [i + 1, r]));
+  const presentacionesDe = (n) => (d.presentaciones || []).filter((p) => p.despuesDe === n).map((p) => (
+    <Presentacion key={p.titulo} presentacion={p} imagenes={imagenesPorRuta} referencias={fuentesPorNumero} idBase={idBase} />
+  ));
 
   const situacion = (
     <section id={ancla('situacion')} aria-labelledby={titulo('situacion')}>
@@ -316,6 +324,7 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
             )}
           </>
         )}
+        {presentacionesDe(0)}
 
         {d.conceptos?.length > 0 && (
           <section id={ancla('conceptos')} aria-labelledby={titulo('conceptos')}>
@@ -339,6 +348,7 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
             {s.parrafos.map((p, j) => <p key={j} data-voz={`s${i + 1}.${j}`}><Rico>{p}</Rico></p>)}
             {imagenesDe(i + 1)}
             {figuras.filter((f) => f.despuesDe === i + 1).map((f) => <div key={f.titulo} data-voz={`f${d.figuras.indexOf(f)}`}><Figura figura={f} numero={numeradas.indexOf(f) + 1} /></div>)}
+            {presentacionesDe(i + 1)}
             {(d.pausas || []).filter((p) => p.despuesDe === i + 1).map((p) => <Pausa key={p.pregunta} pausa={p} />)}
             {accionesDe(i + 1)}
           </section>
@@ -401,6 +411,8 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
         )}
 
         {d.bienvenida && mapa}
+
+        {presentacionesDe(null)}
 
         <section id={ancla('resumen')} aria-labelledby={titulo('resumen')}>
           {d.resumen?.length > 0 && (
