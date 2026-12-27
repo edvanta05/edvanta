@@ -1,0 +1,98 @@
+{
+  "/img/clases/albuminuria-con-liraglutida-en-leader.webp": {
+    "alto": 464,
+    "ancho": 800,
+    "archivo": "cir-145-575-g002.jpg",
+    "credito": {
+      "fuente": "Shaman AM, Bain SC, Bakris GL, et al. Circulation. 2022;145(8):575–85, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.121.055459"
+    },
+    "pmcid": "PMC8860212",
+    "recorte": null
+  },
+  "/img/clases/cancer-de-tiroides-con-agonistas-de-glp-1.webp": {
+    "alto": 496,
+    "ancho": 706,
+    "archivo": "pasb078225.f2.jpg",
+    "credito": {
+      "fuente": "Pasternak B, Wintzell V, Hviid A, et al. BMJ. 2024;385:e078225, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1136/bmj-2023-078225"
+    },
+    "pmcid": "PMC11004669",
+    "recorte": null
+  },
+  "/img/clases/casos-graves-digestivos-con-agonistas-de-glp-1.webp": {
+    "alto": 345,
+    "ancho": 697,
+    "archivo": "fendo-13-1043789-g003.jpg",
+    "credito": {
+      "fuente": "Liu L, Chen J, Wang L, et al. Front Endocrinol (Lausanne). 2022;13:1043789, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fendo.2022.1043789"
+    },
+    "pmcid": "PMC9770009",
+    "recorte": null
+  },
+  "/img/clases/efectos-cardiometabolicos-de-terapias-basadas-en-glp-1.webp": {
+    "alto": 668,
+    "ancho": 709,
+    "archivo": "JDB-17-e70082-g007.jpg",
+    "credito": {
+      "fuente": "Yin Y, Zhang M, Cao Q, et al. J Diabetes. 2025;17(4):e70082, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1111/1753-0407.70082"
+    },
+    "pmcid": "PMC11982705",
+    "recorte": null
+  },
+  "/img/clases/mace-con-y-sin-enfermedad-cardiovascular-previa.webp": {
+    "alto": 591,
+    "ancho": 784,
+    "archivo": "12933_2021_1366_Fig4_HTML.jpg",
+    "credito": {
+      "fuente": "Giugliano D, Scappaticcio L, Longo M, et al. Cardiovasc Diabetol. 2021;20:189, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12933-021-01366-8"
+    },
+    "pmcid": "PMC8442438",
+    "recorte": null
+  },
+  "/img/clases/mace-en-ocho-estudios-de-agonistas-de-glp-1.webp": {
+    "alto": 389,
+    "ancho": 784,
+    "archivo": "12933_2021_1366_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Giugliano D, Scappaticcio L, Longo M, et al. Cardiovasc Diabetol. 2021;20:189, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12933-021-01366-8"
+    },
+    "pmcid": "PMC8442438",
+    "recorte": null
+  },
+  "/img/clases/recuperacion-de-peso-al-suspender-agonistas-de-glp-1.webp": {
+    "alto": 586,
+    "ancho": 777,
+    "archivo": "gr2.jpg",
+    "credito": {
+      "fuente": "Budini B, Luo S, Tam M, et al. eClinicalMedicine. 2026;93:103796, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.eclinm.2026.103796"
+    },
+    "pmcid": "PMC13043475",
+    "recorte": null
+  },
+  "/img/clases/vaciamiento-gastrico-con-liraglutida.webp": {
+    "alto": 783,
+    "ancho": 733,
+    "archivo": "dgae719f1.jpg",
+    "credito": {
+      "fuente": "Jalleh RJ, Plummer MP, Marathe CS, et al. J Clin Endocrinol Metab. 2024;110(1):1–15, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1210/clinem/dgae719"
+    },
+    "pmcid": "PMC11651700",
+    "recorte": null
+  }
+}
