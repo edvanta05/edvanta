@@ -70,9 +70,27 @@ function Unavailable({ error, courseId }) {
  */
 function Institucional({ error }) {
   const nombre = useNombre();
-  const empresa = error.details?.empresa || '';
-  const dominios = Array.isArray(error.details?.dominios) ? error.details.dominios : [];
+  const { logout } = useAulaSessionOptional() || {};
+  const { pathname } = useLocation();
+  const d = error.details || {};
+  const empresa = d.empresa || '';
+  const dominios = Array.isArray(d.dominios) ? d.dominios : [];
+  const correos = dominios.map((x) => `@${x}`).join(' o ');
   const mensaje = `Hola, Karla.${nombre ? ` Soy ${nombre}.` : ''} Vi en el aula de Edvanta un curso de uso institucional${empresa ? ` (${empresa})` : ''} y me interesa para mi equipo. ¿Me cuentas de los paquetes?`;
+  const ayuda = `Hola, Karla. Soy del equipo de ${empresa || 'la empresa'} y no puedo abrir su curso en el aula${d.cuenta ? ` (entré como ${d.cuenta})` : ''}. ¿Me ayudas?`;
+  const porQue = {
+    otro_correo: correos ? `Ese correo no es ${correos}. Entra con tu correo del equipo.` : 'Entra con el correo de tu equipo.',
+    sin_verificar: 'Tu correo aún no está confirmado. Entra con «Continuar con Google» o confirma el correo desde el mensaje que te llegó.',
+    otra_empresa: `Tu cuenta está registrada en otra empresa${d.otraEmpresa ? ` (${d.otraEmpresa})` : ''}. Escríbenos y la corregimos.`,
+    sin_asignacion: `Tu cuenta es de ${empresa || 'la empresa'}, pero el curso aún no está asignado a tu equipo. Escríbenos y lo revisamos.`,
+    rol: 'Tu cuenta es de administración o docencia: para ver el curso como participante, entra con tu cuenta del equipo.',
+  }[d.motivo];
+  const otraCuenta = async () => {
+    try { await logout?.(); } finally {
+      window.location.replace(`/cuenta?next=${encodeURIComponent(pathname)}`);
+    }
+  };
+  const delEquipo = d.motivo && d.motivo !== 'otro_correo';
   return (
     <div className="aula-root flex min-h-screen items-center justify-center px-4">
       <div className="flex w-full max-w-md flex-col items-center gap-3 rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white px-6 py-10 text-center">
@@ -83,15 +101,24 @@ function Institucional({ error }) {
         <p className="text-sm leading-relaxed text-[var(--aula-muted)]">
           Es una capacitación privada{empresa ? ` de ${empresa}` : ''}: solo la ven las personas de su equipo.
         </p>
-        <p className="mt-2 text-sm leading-relaxed text-[var(--aula-text)]">
-          <strong>¿Te interesa un curso así para tu equipo?</strong> Pregunta por los paquetes para instituciones.
-        </p>
-        <BotonAyuda origen="curso-institucional" mensaje={mensaje}>Preguntar por WhatsApp</BotonAyuda>
-        <a href="/instituciones" className="text-sm font-semibold text-[var(--aula-primary)] underline">Ver los paquetes para instituciones</a>
-        {dominios.length > 0 && (
-          <p className="mt-3 border-t border-[var(--aula-border)] pt-3 text-xs leading-relaxed text-[var(--aula-muted)]">
-            ¿Eres del equipo? Entra con tu correo {dominios.map((d) => `@${d}`).join(' o ')}. Si aún no tienes cuenta, créala con ese correo y confírmalo desde el mensaje que te llega.
-          </p>
+        {!delEquipo && (
+          <>
+            <p className="mt-2 text-sm leading-relaxed text-[var(--aula-text)]">
+              <strong>¿Te interesa un curso así para tu equipo?</strong> Pregunta por los paquetes para instituciones.
+            </p>
+            <BotonAyuda origen="curso-institucional" mensaje={mensaje}>Preguntar por WhatsApp</BotonAyuda>
+            <a href="/instituciones" className="text-sm font-semibold text-[var(--aula-primary)] underline">Ver los paquetes para instituciones</a>
+          </>
+        )}
+        {(correos || d.cuenta) && (
+          <div className="mt-3 flex w-full flex-col items-center gap-2 border-t border-[var(--aula-border)] pt-3 text-sm leading-relaxed text-[var(--aula-muted)]">
+            {d.cuenta && <p>Entraste como <strong className="text-[var(--aula-text)]">{d.cuenta}</strong>.</p>}
+            {porQue ? <p>{porQue}</p> : correos && <p>¿Eres del equipo? Entra con tu correo {correos}.</p>}
+            {d.motivo !== 'otra_empresa' && d.motivo !== 'sin_asignacion' && (
+              <Button variant="secondary" size="sm" onClick={otraCuenta}>Entrar con otra cuenta</Button>
+            )}
+            {delEquipo && <BotonAyuda origen="curso-institucional-equipo" mensaje={ayuda}>Escríbenos por WhatsApp</BotonAyuda>}
+          </div>
         )}
         <Button variant="ghost" icon={ArrowLeft} to="/aula">Volver a Mi aula</Button>
       </div>

@@ -2,7 +2,7 @@ import express from 'express';
 import { closedReason } from '../../lib/aula/access.js';
 import { many } from '../../lib/aula/db.js';
 import { applyStandingAssignments, enrollUsers } from '../../lib/aula/enrollments.js';
-import { asignarEmpresaPorDominio } from '../../lib/aula/dominios-empresa.js';
+import { asignarEmpresaPorDominio, dominioDe } from '../../lib/aula/dominios-empresa.js';
 import { AulaError, badRequest, id as idField, int, notFound, route } from '../../lib/aula/http.js';
 import {
   addLessonTime, completeLesson, courseForParticipant, openLesson, reportVideo,
@@ -305,7 +305,8 @@ export function meRouter(deps = {}) {
   const cursoInstitucional = async (db, user, now, courseId) => {
     const [curso] = await many(
       db,
-      `SELECT c.id, c.company_id, co.name AS empresa, co.email_domains, ${SLUG_DEL_CURSO} AS slug
+      `SELECT c.id, c.title, c.current_version_id, c.company_id, co.name AS empresa, co.email_domains,
+              ${SLUG_DEL_CURSO} AS slug
          FROM aula_courses c
          JOIN aula_companies co ON co.id = c.company_id
         WHERE c.id = $1 AND c.kind = 'empresa' AND c.status = 'publicado'
@@ -313,22 +314,50 @@ export function meRouter(deps = {}) {
       [courseId],
     );
     if (!curso) return null;
+    const listo = { courseId: curso.id, slug: curso.slug || null };
+    const inscrito = async () => (await many(
+      db,
+      'SELECT 1 FROM aula_enrollments WHERE course_id = $1 AND user_id = $2 AND withdrawn_at IS NULL',
+      [curso.id, user.id],
+    )).length > 0;
+    const mismaEmpresa = (companyId) => companyId != null && String(companyId) === String(curso.company_id);
+
     // Una sesión abierta antes de que la empresa abriera su dominio: se
     // revisa aquí, con el correo verificado, sin pedirle que salga y entre.
     await asignarEmpresaPorDominio(db, user.id, { now });
-    const [yo] = await many(db, 'SELECT company_id FROM aula_users WHERE id = $1', [user.id]);
-    if (yo?.company_id != null && String(yo.company_id) === String(curso.company_id)) {
-      await applyStandingAssignments(db, { userId: user.id, now });
-      const [inscrito] = await many(
-        db,
-        'SELECT 1 FROM aula_enrollments WHERE course_id = $1 AND user_id = $2 AND withdrawn_at IS NULL',
-        [curso.id, user.id],
-      );
-      if (inscrito) return { courseId: curso.id, slug: curso.slug || null };
+    const [yo] = await many(
+      db,
+      `SELECT u.email, u.role, u.company_id, u.email_verified_at, co.name AS empresa
+         FROM aula_users u LEFT JOIN aula_companies co ON co.id = u.company_id
+        WHERE u.id = $1`,
+      [user.id],
+    );
+    if (mismaEmpresa(yo?.company_id)) {
+      if (yo.role === 'participant') {
+        await applyStandingAssignments(db, { userId: user.id, now });
+        if (await inscrito()) return listo;
+      } else if (yo.role === 'empresa') {
+        // Quien administra la capacitación de la empresa también puede
+        // tomar sus cursos, para saber qué estudia su equipo.
+        await enrollUsers(db, { course: curso, userIds: [user.id], now });
+        return listo;
+      }
     }
+
+    // Por qué no entra, para que el aula se lo diga a la persona.
+    const dominios = curso.email_domains || [];
+    const deSuDominio = dominios.includes(dominioDe(yo?.email));
+    let motivo = 'sin_asignacion';
+    if (yo?.company_id != null && !mismaEmpresa(yo.company_id)) motivo = 'otra_empresa';
+    else if (!deSuDominio && !mismaEmpresa(yo?.company_id)) motivo = 'otro_correo';
+    else if (!['participant', 'empresa'].includes(yo?.role)) motivo = 'rol';
+    else if (!yo?.email_verified_at && !mismaEmpresa(yo?.company_id)) motivo = 'sin_verificar';
     throw new AulaError(403, 'curso_institucional', 'Este curso es de uso institucional.', {
       empresa: curso.empresa,
-      dominios: curso.email_domains || [],
+      dominios,
+      cuenta: yo?.email || user.email,
+      motivo,
+      ...(motivo === 'otra_empresa' ? { otraEmpresa: yo.empresa } : {}),
     });
   };
 
