@@ -242,6 +242,8 @@ export function UserFormModal({ open, onClose, user, defaultCompanyId, defaultGr
   const set = (key) => (e) => setForm({ ...form, [key]: e.target.value });
   const isAdmin = form.role === 'admin';
   const isDocente = form.role === 'docente';
+  // Quien administra una empresa cliente sí lleva empresa: es lo único que verá.
+  const isEmpresa = form.role === 'empresa';
   const isStaff = isAdmin || isDocente;
   const toggleGroup = (id) => setForm((f) => ({
     ...f, groupIds: f.groupIds.includes(id) ? f.groupIds.filter((g) => g !== id) : [...f.groupIds, id],
@@ -261,6 +263,7 @@ export function UserFormModal({ open, onClose, user, defaultCompanyId, defaultGr
       ['firstName', isBlank(form.firstName), 'El nombre es obligatorio.'],
       ['email', isBlank(form.email), 'El correo es obligatorio.'],
       ['email', isBadEmail(form.email), 'El correo no parece válido. Revisa que tenga el formato nombre@dominio.com.'],
+      ['companyId', isEmpresa && !form.companyId, 'Elige la empresa que va a administrar.'],
     ]);
     if (user) {
       run(() => patch(`/admin/users/${user.id}`, body), 'Datos actualizados.', problems);
@@ -298,7 +301,12 @@ export function UserFormModal({ open, onClose, user, defaultCompanyId, defaultGr
         hint={user ? 'Si cambias el correo, la persona entrará con el nuevo.' : undefined} />
       <div className="grid gap-4 sm:grid-cols-2">
         <Select label="Rol" value={form.role || 'participant'} onChange={set('role')} error={fields.role}
-          options={[{ value: 'participant', label: 'Participante' }, { value: 'docente', label: 'Docente' }, { value: 'admin', label: 'Administrador de Edvanta' }]} />
+          options={[
+            { value: 'participant', label: 'Participante' },
+            { value: 'empresa', label: 'Administrador de empresa cliente' },
+            { value: 'docente', label: 'Docente' },
+            { value: 'admin', label: 'Administrador de Edvanta' },
+          ]} />
         <TextInput label="Cargo" value={form.jobTitle || ''} error={fields.jobTitle} onChange={set('jobTitle')} />
       </div>
       {isStaff ? (
@@ -309,6 +317,12 @@ export function UserFormModal({ open, onClose, user, defaultCompanyId, defaultGr
         </Alert>
       ) : (
         <>
+          {isEmpresa && (
+            <Alert tone="info">
+              Verá el avance de su equipo, sus cursos, su material de campo y las solicitudes de su gente. Solo de su
+              empresa, y sin editar cursos ni contenidos. Elige la empresa abajo: sin ella no se puede crear la cuenta.
+            </Alert>
+          )}
           <Select label="Empresa" value={form.companyId || ''} onChange={(e) => setForm({ ...form, companyId: e.target.value, groupIds: [] })}
             error={fields.companyId} placeholder="Sin empresa"
             hint={user?.companyId && String(user.companyId) !== form.companyId ? 'Al cambiar de empresa, la persona sale de los grupos de la anterior. Su historial se conserva.' : undefined}

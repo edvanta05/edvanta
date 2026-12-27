@@ -5,7 +5,7 @@
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
 import {
-  BadgePercent, BarChart3, Bell, ClipboardCheck, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
+  BadgePercent, BarChart3, Bell, Building2, ClipboardCheck, FolderOpen, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, NotebookText, Route as RouteIcon, UserRound,
 } from 'lucide-react';
 import GlobalSearch from '../../components/edvanta/GlobalSearch';
 import { waLink } from '../../config/links';
@@ -21,9 +21,11 @@ import '../aula-extras.css';
 import '../aula-cuarto.css';
 
 const MENU = [
+  { to: '/aula/empresa', texto: 'Mi equipo', Icono: Building2, soloRol: 'empresa' },
   { to: '/aula', texto: 'Mi aula', Icono: LayoutDashboard, exacto: true },
   { to: '/aula/muro', texto: 'Muro', Icono: MessageCircle, salvo: '/aula/muro/estadisticas' },
   { to: '/aula/salas', texto: 'Salas', Icono: MessagesSquare, tambien: ['/aula/proyectos', '/aula/concurso'] },
+  { to: '/aula/materiales', texto: 'Materiales', Icono: FolderOpen, soloEmpresa: true },
   { to: '/aula/perfil', texto: 'Mi perfil', Icono: UserRound },
   // En el celular la barra de abajo tiene cuatro lugares: se llega desde el perfil, el muro y cada publicación.
   { to: '/aula/muro/estadisticas', texto: 'Estadísticas', Icono: BarChart3, soloLateral: true },
@@ -160,6 +162,8 @@ export default function MarcoAula({ children }) {
   }, [pathname]);
 
   const inicio = homeFor(user);
+  // «Materiales» es de las empresas: quien no pertenece a una no lo ve.
+  const visibles = MENU.filter((m) => !(m.exacto && user.role === 'empresa') && (!m.soloEmpresa || user.companyId) && (!m.soloRol || m.soloRol === user.role));
   const dentro = (r) => r && (pathname === r || pathname.startsWith(`${r}/`));
   const activo = (m) => (m.exacto ? pathname === m.to : [m.to, ...(m.tambien || [])].some(dentro) && !dentro(m.salvo));
   const enlaces = (lista) => lista.map((m) => (
@@ -174,7 +178,7 @@ export default function MarcoAula({ children }) {
       <div className="ap">
         <aside className="sd">
           <Link className="logo" to="/" aria-label="Edvanta, ir al inicio"><img src="/img/logo-edvanta.png" width="124" height="68" alt="Edvanta" /></Link>
-          <nav className="nv" aria-label="Aula">{enlaces(MENU)}</nav>
+          <nav className="nv" aria-label="Aula">{enlaces(visibles)}</nav>
           <nav className="n2" aria-label="Aprender">
             <b>Aprender</b>
             {APRENDER.map((m) => <NavLink key={m.to} to={m.to}><m.Icono className="i" aria-hidden="true" />{m.texto}</NavLink>)}
@@ -197,7 +201,7 @@ export default function MarcoAula({ children }) {
           </div>
         </div>
       </div>
-      <nav className="bt" aria-label="Aula, móvil">{enlaces(MENU.filter((m) => !m.soloLateral))}</nav>
+      <nav className="bt" aria-label="Aula, móvil">{enlaces(visibles.filter((m) => !m.soloLateral))}</nav>
       <AyudaFlotante />
     </div>
   );

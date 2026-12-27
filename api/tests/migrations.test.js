@@ -141,6 +141,14 @@ describe('migraciones', () => {
     }
   });
 
+  it('Pharmarket queda una sola vez, con su grupo de visita (304)', async () => {
+    const { rows } = await base.db.query(`
+      SELECT c.status, (SELECT count(*)::int FROM aula_groups g
+               WHERE g.company_id = c.id AND g.name = 'Fuerza de visita médica' AND g.deleted_at IS NULL) AS grupos
+        FROM aula_companies c WHERE lower(c.name) LIKE 'pharmarket%' AND c.deleted_at IS NULL`);
+    expect(rows).toEqual([{ status: 'activa', grupos: 1 }]);
+  });
+
   it('quita el BOM que dejan algunos editores de Windows', () => {
     expect(cleanMigrationSql('﻿-- hola\nSELECT 1;')).toBe('-- hola\nSELECT 1;');
     expect(cleanMigrationSql('SELECT 1;')).toBe('SELECT 1;');

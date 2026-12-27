@@ -109,7 +109,10 @@ export function useAulaSessionOptional() {
   return useContext(SessionContext);
 }
 
-export const homeFor = (user) => (user?.role === 'admin' ? '/aula/admin' : user?.role === 'docente' ? '/aula/docente' : '/aula');
+export const homeFor = (user) => (user?.role === 'admin' ? '/aula/admin'
+  : user?.role === 'docente' ? '/aula/docente'
+  : user?.role === 'empresa' ? '/aula/empresa'
+  : '/aula');
 
 /** Solo muestra el contenido con sesión (y el rol pedido); si no, redirige. */
 export function RequireAula({ role, roles, children }) {
@@ -136,6 +139,7 @@ export function safeReturn(raw, user) {
   if (typeof raw === 'string' && raw.startsWith('/aula') && !raw.startsWith('//') && !raw.startsWith('/aula/entrar')) {
     if (raw.startsWith('/aula/admin') && user?.role !== 'admin') return homeFor(user);
     if (raw.startsWith('/aula/docente') && !['admin', 'docente'].includes(user?.role)) return homeFor(user);
+    if (raw.startsWith('/aula/empresa') && user?.role !== 'empresa') return homeFor(user);
     return raw;
   }
   return homeFor(user);
