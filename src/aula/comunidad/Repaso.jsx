@@ -2,6 +2,11 @@
  * Un minuto para repasar: tres preguntas al día de los exámenes de Edvanta.
  * Las que se fallan vuelven al día siguiente; las que se aciertan, cada vez
  * más tarde. El banco se descarga al mostrar la tarjeta, no con el aula.
+ *
+ * Hoy no se muestra en ninguna página: estaba en la columna derecha de
+ * Mi aula y del muro, y se retiró para dejarle el ancho al contenido. La
+ * API de repaso espaciado y las rachas de cada estudiante siguen ahí, así
+ * que volver a mostrarlo es ponerlo donde se quiera.
  */
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';

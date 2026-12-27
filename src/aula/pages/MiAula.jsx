@@ -6,13 +6,12 @@
 import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
-  ArrowRight, Award, Bookmark, BookOpen, Check, ClipboardList, Lock, Play, Plus, Target, X,
+  ArrowRight, Award, Bookmark, BookOpen, Check, ClipboardList, Lock, Play, Target,
 } from 'lucide-react';
-import { del, fileUrl, get, patch, post, put } from '../api';
+import { fileUrl, get, post, put } from '../api';
 import {
-  Anillo, Avatar, Barra, Carga, carreraDe, cx, diaCorto, Falla, fechaCorta, hora, Pestanas, useAccion, Vacio,
+  Avatar, Barra, Carga, carreraDe, cx, diaCorto, Falla, fechaCorta, hora, Pestanas, useAccion, Vacio,
 } from '../comunidad/piezas';
-import Repaso from '../comunidad/Repaso';
 import { useAsync } from '../hooks';
 import { fmtDate, fmtMinutes, plural } from '../labels';
 import { datosDeAfiliado } from '../../lib/afiliado';
@@ -92,13 +91,16 @@ const RUTA = [
   ['Competencias', Target], ['Formación', BookOpen], ['Práctica', ClipboardList], ['Evidencia', Award],
 ];
 
-function MiRuta({ carrera, cursos, respondidas, certificados }) {
+function MiRuta({ carrera, cursos, practicas, certificados }) {
   const c = carreraDe(carrera);
-  const hechos = [Boolean(c), cursos.some((x) => x.status === 'completado'), respondidas > 0, certificados > 0];
+  // «Práctica» se marcaba solo con el repaso de un minuto. Como esa tarjeta
+  // ya no está en el aula, la señal que el estudiante sí puede conseguir es
+  // la constancia de un proyecto; un repaso anterior también cuenta.
+  const hechos = [Boolean(c), cursos.some((x) => x.status === 'completado'), practicas > 0, certificados > 0];
   const textos = [
     c ? 'Definidas' : 'Elige tu carrera',
     hechos[1] ? 'Curso terminado' : cursos.length ? 'En curso' : 'Empieza un curso',
-    'Exámenes y casos',
+    hechos[2] ? 'Proyecto con constancia' : 'Entrega un proyecto',
     hechos[3] ? 'Certificado y perfil' : 'Tu primer certificado',
   ];
   const actual = hechos.indexOf(false);
@@ -112,54 +114,6 @@ function MiRuta({ carrera, cursos, respondidas, certificados }) {
           return <li key={titulo} className={cx(hechos[i] ? 'ok' : i === actual && 'ac')}><Cual className="i" aria-hidden="true" /><b>{titulo}</b><span>{textos[i]}</span></li>;
         })}
       </ol>
-    </section>
-  );
-}
-
-function MiSemana({ semana, alCambiar }) {
-  const [texto, setTexto] = useState('');
-  const [abierto, setAbierto] = useState(false);
-  const { ocupado, error, correr } = useAccion();
-  const cambiar = (fn) => correr(async () => { alCambiar(await fn()); });
-  const agregar = (e) => {
-    e.preventDefault();
-    if (!texto.trim()) return;
-    cambiar(async () => { const s = await post('/perfil/metas', { texto: texto.trim() }); setTexto(''); setAbierto(false); return s; });
-  };
-  return (
-    <section className="cd">
-      <div className="rg">
-        <Anillo hechas={semana.hechas} total={semana.total} />
-        <div><h2>Mi semana</h2><p>{semana.hechas} de {semana.total} metas cumplidas</p></div>
-      </div>
-      <ul className="tk">
-        {semana.items.map((m) => (
-          <li key={m.id}>
-            {m.automatica ? (
-              // Las de Edvanta se cumplen solas al hacer la actividad.
-              m.enlace && !m.hecha
-                ? (m.enlace.startsWith('#')
-                  ? <a className="meta" href={m.enlace}><i /><span>{m.texto}</span></a>
-                  : <Link className="meta" to={m.enlace}><i /><span>{m.texto}</span></Link>)
-                : <span className={cx('meta', m.hecha && 'on')}><i>{m.hecha && <Check className="i" aria-hidden="true" />}</i><span>{m.texto}</span>{m.hecha && <span className="sr-only"> (cumplida)</span>}</span>
-            ) : (
-              <>
-                <button type="button" role="checkbox" aria-checked={m.hecha} className={m.hecha ? 'on' : undefined} disabled={ocupado} onClick={() => cambiar(() => patch(`/perfil/metas/${m.id}`, { hecha: !m.hecha }))}>
-                  <i><Check className="i" aria-hidden="true" /></i><span>{m.texto}</span>
-                </button>
-                <button type="button" className="quitar" aria-label={`Quitar la meta: ${m.texto}`} disabled={ocupado} onClick={() => cambiar(() => del(`/perfil/metas/${m.id}`))}><X className="i" aria-hidden="true" /></button>
-              </>
-            )}
-          </li>
-        ))}
-      </ul>
-      {semana.puedeAgregar && (abierto ? (
-        <form className="fld corto" onSubmit={agregar}>
-          <input autoFocus aria-label="Nueva meta de esta semana" placeholder="Por ejemplo, leer un artículo" maxLength={120} value={texto} onChange={(e) => setTexto(e.target.value)} />
-          <button className="go" type="submit" aria-label="Agregar meta" disabled={ocupado}><Plus className="i" aria-hidden="true" /></button>
-        </form>
-      ) : <button type="button" className="lkb" onClick={() => setAbierto(true)}><Plus className="i" aria-hidden="true" />Agregar una meta</button>)}
-      <Falla>{error}</Falla>
     </section>
   );
 }
@@ -249,7 +203,7 @@ export default function MiAula() {
     : 'Te doy la bienvenida a Edvanta. Elige tu primer curso y, si no sabes por cuál empezar, escríbeme y te oriento.';
 
   return (
-    <main className="bd">
+    <main className="bd mi-aula">
       <section className="hi"><div><h1>Hola, <em>{user.firstName}</em></h1><p>{saludo}</p></div></section>
       <div className="c2">
         <div className="cl">
@@ -276,7 +230,10 @@ export default function MiAula() {
             )}
           </Carga>
           {perfil.data && cursos.data && (
-            <MiRuta carrera={carrera} cursos={mios} respondidas={semana.data?.repaso.vistas.length || 0} certificados={perfil.data.certificados.length} />
+            <MiRuta
+              carrera={carrera} cursos={mios} certificados={perfil.data.certificados.length}
+              practicas={(semana.data?.repaso.vistas.length || 0) + perfil.data.constancias.length}
+            />
           )}
           {nuevos.length > 0 && (
             <section>
@@ -286,15 +243,9 @@ export default function MiAula() {
             </section>
           )}
         </div>
-        <aside className="rl" aria-label="Tu semana y tu comunidad">
-          <Carga estado={semana} etiqueta="Cargando tu semana">
-            {(s) => (
-              <>
-                <MiSemana semana={s.semana} alCambiar={(n) => semana.setData((x) => ({ ...x, semana: n }))} />
-                {(perfil.data || perfil.error) && <Repaso repaso={s.repaso} carrera={carrera} />}
-                <ProximaSesion sesion={s.proximaSesion} />
-              </>
-            )}
+        <aside className="rl" aria-label="Tus salas y tu comunidad">
+          <Carga estado={semana} etiqueta="Cargando tus salas">
+            {(s) => <ProximaSesion sesion={s.proximaSesion} />}
           </Carga>
           <EnElMuro />
         </aside>

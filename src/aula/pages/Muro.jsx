@@ -3,9 +3,9 @@
  *
  * «Para ti» lo ordena el algoritmo del servidor (lib/aula/feed.js) y cada
  * publicación dice por qué aparece; «Siguiendo» y «Recientes» van en
- * orden de llegada. Al lado, lo que invita a participar: tus cifras de la
- * semana, la idea de la semana, preguntas que esperan respuesta, colegas
- * para seguir y salas.
+ * orden de llegada. Al lado, lo que invita a participar: tus cifras, la
+ * idea de la semana, preguntas que esperan respuesta, colegas para seguir
+ * y salas.
  */
 import { useNombre } from '../components/AyudaWhatsApp';
 import { useCallback, useEffect, useRef, useState } from 'react';
@@ -18,7 +18,6 @@ import Compositor from '../comunidad/Compositor';
 import PublicacionBase from '../comunidad/Publicacion';
 import { Avatar, Carga, cx, haceCuanto, Opciones, Pestanas, Vacio } from '../comunidad/piezas';
 import { AREAS_MURO, compacto, useVistas } from '../comunidad/red';
-import Repaso from '../comunidad/Repaso';
 import { useAsync } from '../hooks';
 import { plural } from '../labels';
 import { ConfirmDialog } from '../ui/Dialog';
@@ -143,8 +142,6 @@ export default function Muro() {
   // «Crear una publicación» desde el perfil llega con ?publicar=1 y abre el compositor.
   const [abrirCon, setAbrirCon] = useState(() => (params.get('publicar') === '1' ? { tipo: 'publicacion' } : null));
   const inicio = useAsync(({ signal }) => get('/red/inicio', { signal }), []);
-  const semana = useAsync(({ signal }) => get('/perfil/semana', { signal }), []);
-  const perfil = useAsync(({ signal }) => get('/perfil', { signal }), []);
   const turno = useRef(0);
   const arriba = useRef(null);
   const refVista = useVistas(una ? 'enlace' : orden);
@@ -260,7 +257,6 @@ export default function Muro() {
           {datos && !una && <IdeaDeLaSemana tema={datos.tema} alUsar={usarIdea} />}
           {datos && <PreguntasAbiertas preguntas={datos.preguntas} />}
           {datos && <Sugerencias personas={datos.sugerencias} alSeguir={seguir} />}
-          {semana.data && (perfil.data || perfil.error) && <Repaso repaso={semana.data.repaso} carrera={perfil.data?.perfil.carreraObjetivo} />}
           {datos && <SalasParaTi salas={datos.salas} />}
           <section className="cd rg2"><h2>Reglas claras</h2>
             <ul className="ck">{['Sin datos ni fotos de pacientes', 'Sin ventas agresivas', 'Sin consejos que reemplacen al equipo de salud'].map((t) => <li key={t} className="ok"><ShieldCheck className="i" aria-hidden="true" />{t}</li>)}</ul>
