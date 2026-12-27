@@ -34,7 +34,7 @@ import { adminComunidadRouter } from './admin-comunidad.js';
 import { adminEbooksRouter } from './admin-ebooks.js';
 import { adminAfiliadosRouter, afiliadosRouter } from './afiliados.js';
 import {
-  avisosRouter, muroRouter, perfilRouter, proyectosRouter, publicacionesRouter, redRouter, salasRouter,
+  avisosRouter, muroRouter, perfilRouter, proyectosRouter, concursoRouter, publicacionesRouter, redRouter, salasRouter,
 } from './comunidad.js';
 
 export function createAulaRouter({
@@ -73,6 +73,7 @@ export function createAulaRouter({
   router.use('/muro', requireUser, muroRouter());
   router.use('/red', requireUser, redRouter());
   router.use('/salas', requireUser, salasRouter());
+  router.use('/concurso', requireUser, concursoRouter());
   router.use('/proyectos', requireUser, proyectosRouter());
   // Programa de afiliados: enlaces, clics, comisiones y pagos.
   router.use('/afiliados', requireUser, afiliadosRouter(deps));

@@ -1,6 +1,6 @@
 /** Salas de estudio: encontrar una, unirse o abrir la propia. */
 import { useNombre } from '../components/AyudaWhatsApp';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Activity, MessagesSquare, Plus } from 'lucide-react';
 import { get, post } from '../api';
@@ -13,9 +13,12 @@ import { ConfirmDialog } from '../ui/Dialog';
 const DE_SALA = AREAS.filter(([a]) => a !== 'empleabilidad');
 
 export function TipoDeSala({ activa }) {
+  const fila = useRef(null);
+  // En el celular la fila se desliza: la sección abierta siempre queda a la vista.
+  useEffect(() => { const el = fila.current?.querySelector('.on'); if (el) fila.current.scrollLeft = el.offsetLeft - 20; }, [activa]);
   return (
-    <nav className="tbs pjt" aria-label="Tipo de sala">
-      {[['estudio', '/aula/salas', 'Salas de estudio'], ['proyectos', '/aula/proyectos', 'Salas de proyectos']].map(([c, to, t]) => (
+    <nav ref={fila} className="tbs pjt" aria-label="Tipo de sala">
+      {[['estudio', '/aula/salas', 'Salas de estudio'], ['proyectos', '/aula/proyectos', 'Salas de proyectos'], ['concurso', '/aula/concurso', 'Concurso']].map(([c, to, t]) => (
         <Link key={c} className={activa === c ? 'tt on' : 'tt'} to={to} aria-current={activa === c ? 'page' : undefined}>{t}</Link>
       ))}
     </nav>
@@ -84,7 +87,7 @@ export default function Salas() {
     <main className="bd">
       <TipoDeSala activa="estudio" />
       <section className="sh">
-        <div><h1>Salas de estudio</h1><p>{nombre ? `${nombre}, estudiar` : 'Estudiar'} en compañía es más fácil. Entra a una sala de tu tema o abre la tuya.</p>
+        <div><h1>Salas de estudio</h1><p>{nombre ? `${nombre}, estudiar` : 'Estudiar'} en compañía es más fácil. En cada sala de Edvanta hay una ruta de temas, artículos para leer, ideas para investigar y colegas con quienes hablarlo.</p>
           <button type="button" className="btn g" aria-expanded={creando} onClick={() => setCreando((v) => !v)}><Plus className="i" aria-hidden="true" />Crear una sala</button></div>
         <img src="/img/aula/salas-de-estudio.webp" width="1100" height="467" alt="" />
       </section>
