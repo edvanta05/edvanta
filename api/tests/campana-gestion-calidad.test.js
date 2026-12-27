@@ -152,7 +152,7 @@ describe('el correo', () => {
   it('y el descuento con su fecha real si aún está dentro de sus 7 días', () => {
     const m = correoDeCampana({ correo: 'x@x.co', nombre: 'Luis', segmento: 'inscrito', inscritoEl: '2026-12-05T12:00:00Z' }, { siteUrl: SITIO, curso, bajaUrl: baja, ahora: AHORA });
     expect(m.subject).toBe('Luis, tu descuento en Gestión de Calidad vence el 12 de diciembre');
-    // Se inscribió antes del cambio de precios (28-dic): se le cumple el precio que se le prometió.
+    // Se inscribió antes del cambio de precios (27-dic): se le cumple el precio que se le prometió.
     expect(m.html).toContain('Tu descuento vence el 12 de diciembre: certifícate hoy por COP 60.000 en Colombia, en vez de COP 171.000.');
     expect(m.html).toContain(`>${BOTON_DESCUENTO}</a>`);
   });

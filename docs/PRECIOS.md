@@ -32,7 +32,7 @@ Ejemplos para un curso especializado: Perú COP 102.000 (lista 146.000); Bolivia
 
 Hasta el día del cambio, los correos prometían «COP 60.000 hasta el <fecha>» (65.000 desde otros países). Por la Ley 1480, art. 33, esa oferta se respeta: quien se inscribió antes de `promesaAnterior.desde` paga lo menor entre esa promesa y el precio nuevo, hasta que venza su plazo. Después paga la lista nueva, que es menor que la anterior de 199.000.
 
-**Antes de fusionar a `main`, pon en `promesaAnterior.desde` el día real en que los precios entran en producción.** Hoy dice 28-dic-2026.
+Los precios nuevos entraron en producción el 27-dic-2026: `promesaAnterior.desde` es `2026-12-27T04:00:00-05:00`. Si en el futuro se suben precios otra vez, actualiza esa fecha y la promesa al día en que el cambio llega a producción.
 
 ## PayPal
 

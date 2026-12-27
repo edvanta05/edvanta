@@ -471,7 +471,7 @@ export async function excelDelAnio(db, { anio, now = new Date() }) {
       columnas: [{ titulo: 'Notas', ancho: 110 }],
       filas: [
         ['Cada venta cuenta el día en que se aprobó el pago, por el valor que pagó el comprador.'],
-        ['El precio que paga el comprador incluye la comisión del medio de pago. Las comisiones de Mercado Pago y PayPal se leen de cada pago y ya suman en «Comisiones de pago»: no las registres a mano. Las de Hotmart, y las de pagos anteriores al 28-dic-2026, sí se registran a mano.'],
+        ['El precio que paga el comprador incluye la comisión del medio de pago. Las comisiones de Mercado Pago y PayPal se leen de cada pago y ya suman en «Comisiones de pago»: no las registres a mano. Las de Hotmart, y las de pagos anteriores al 27-dic-2026, sí se registran a mano.'],
         [`Comisiones de Mercado Pago y PayPal leídas de los pagos en ${anio}: ${r.totales.comisionesAutomaticas.toLocaleString('es-CO')} COP. En la hoja «Ventas», «Neto» = valor − comisión (antes de retenciones).`],
         ['La hoja de resultados suma solo pesos colombianos. Las ventas y los gastos en otra moneda están en sus hojas, con su moneda.'],
         ['Las ventas con PayPal traen la TRM oficial del día del pago (Superintendencia Financiera) y su equivalente en pesos, para el contador. Su comisión, en dólares, va en «Gastos en USD que no están sumados».'],

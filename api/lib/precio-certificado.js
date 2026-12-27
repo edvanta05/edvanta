@@ -81,7 +81,8 @@ export const OFERTA_CERTIFICADO = {
    * es menor que la lista anterior de 199.000. `desde` es el día en que los
    * precios nuevos entran en producción.
    */
-  promesaAnterior: { desde: '2026-12-28T00:00:00-05:00', porPais: { CO: 60000 }, resto: 65000 },
+  // Los precios nuevos entraron en producción el 27-dic-2026 (hora de Colombia).
+  promesaAnterior: { desde: '2026-12-27T04:00:00-05:00', porPais: { CO: 60000 }, resto: 65000 },
 };
 
 /** El precio más bajo de la tabla, para los textos «desde …». */
