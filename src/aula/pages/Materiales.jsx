@@ -15,7 +15,8 @@ import { useState } from 'react';
 import { FolderOpen } from 'lucide-react';
 import { get, post } from '../api';
 import { useAsync } from '../hooks';
-import { fmtDate } from '../labels';
+import { fmtDate, plural } from '../labels';
+import { Button } from '../ui/Button';
 import {
   AbrirMaterial, Canales, ESTADOS_PEDIDO, FORMATOS_PEDIDO, PUBLICOS_MATERIAL, TIPOS_MATERIAL,
 } from '../empresas-piezas';
@@ -43,50 +44,48 @@ function Pedido({ onEnviado }) {
   };
 
   return (
-    <form onSubmit={enviar} className="cd p-4 sm:p-5">
+    <form onSubmit={enviar} className="cd emp-form">
       <h2 className="text-lg font-bold">Pedir material para la visita</h2>
       <p className="mt-1 text-sm text-[var(--aula-muted)]">
         Dinos qué necesitas y para cuándo. La respuesta llega a esta misma página.
       </p>
       <div className="mt-4 grid gap-3 sm:grid-cols-2">
         <label className="text-sm font-semibold">Producto
-          <input className="mt-1 w-full rounded-[var(--aula-radius-sm)] border border-[var(--aula-border)] px-3 py-2 font-normal"
-            value={form.product} onChange={(e) => setForm({ ...form, product: e.target.value })} placeholder="Liraglutida" />
+          <input className="emp-campo"
+            value={form.product} onChange={(e) => setForm({ ...form, product: e.target.value })}  />
         </label>
         <label className="text-sm font-semibold">Para quién
-          <select className="mt-1 w-full rounded-[var(--aula-radius-sm)] border border-[var(--aula-border)] px-3 py-2 font-normal"
+          <select className="emp-campo"
             value={form.audience} onChange={(e) => setForm({ ...form, audience: e.target.value })}
           >
             {Object.entries(PUBLICOS_MATERIAL).map(([v, t]) => <option key={v} value={v}>{t}</option>)}
           </select>
         </label>
         <label className="text-sm font-semibold">Formato
-          <select className="mt-1 w-full rounded-[var(--aula-radius-sm)] border border-[var(--aula-border)] px-3 py-2 font-normal"
+          <select className="emp-campo"
             value={form.format} onChange={(e) => setForm({ ...form, format: e.target.value })}
           >
             {Object.entries(FORMATOS_PEDIDO).map(([v, t]) => <option key={v} value={v}>{t}</option>)}
           </select>
         </label>
         <label className="text-sm font-semibold">Cantidad
-          <input type="number" min="1" className="mt-1 w-full rounded-[var(--aula-radius-sm)] border border-[var(--aula-border)] px-3 py-2 font-normal"
+          <input type="number" min="1" className="emp-campo"
             value={form.quantity} onChange={(e) => setForm({ ...form, quantity: e.target.value })} />
         </label>
         <label className="text-sm font-semibold sm:col-span-2">¿Para cuándo?
-          <input type="date" className="mt-1 w-full rounded-[var(--aula-radius-sm)] border border-[var(--aula-border)] px-3 py-2 font-normal"
+          <input type="date" className="emp-campo"
             value={form.neededBy} onChange={(e) => setForm({ ...form, neededBy: e.target.value })} />
         </label>
         <label className="text-sm font-semibold sm:col-span-2">Lo que necesitas
-          <textarea required rows={3} minLength={10}
-            className="mt-1 w-full rounded-[var(--aula-radius-sm)] border border-[var(--aula-border)] px-3 py-2 font-normal"
+          <textarea required rows={3}
+            className="emp-campo"
             value={form.details} onChange={(e) => setForm({ ...form, details: e.target.value })}
             placeholder="50 láminas impresas de los dos esquemas de dosis para la gira de Medellín." />
         </label>
       </div>
       {estado.error && <p role="alert" className="mt-3 text-sm font-semibold text-[#B42318]">{estado.error}</p>}
       {estado.ok && <p role="status" className="mt-3 text-sm font-semibold text-[#067647]">Pedido enviado. Te respondemos por aquí.</p>}
-      <button type="submit" className="btn mt-4" disabled={estado.enviando}>
-        {estado.enviando ? 'Enviando…' : 'Enviar el pedido'}
-      </button>
+      <Button type="submit" className="mt-4" loading={estado.enviando}>Enviar el pedido</Button>
     </form>
   );
 }
@@ -103,9 +102,9 @@ export default function Materiales() {
   }, {});
 
   return (
-    <div className="flex flex-col gap-6">
+    <main className="bd emp">
       <header>
-        <h1 className="text-2xl font-bold">Materiales de campo</h1>
+        <h1>Materiales de campo</h1>
         <p className="mt-1 text-[var(--aula-muted)]">
           Lo que puedes llevar a la visita. Cada pieza dice qué se puede hacer con ella: lo tachado, no.
         </p>
@@ -154,7 +153,7 @@ export default function Materiales() {
             {pedidos.data.items.map((s) => (
               <li key={s.id} className="cd p-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
-                  <p className="font-semibold">{s.product || 'Material'} · {s.quantity || 'cantidad por definir'}</p>
+                  <p className="font-semibold">{[s.product || 'Material', s.quantity && plural(s.quantity, 'unidad', 'unidades'), fmtDate(s.createdAt)].filter(Boolean).join(' · ')}</p>
                   <span className="rounded-full bg-[var(--aula-neutral-soft)] px-2.5 py-1 text-xs font-bold">{ESTADOS_PEDIDO[s.status]}</span>
                 </div>
                 <p className="mt-1 text-sm text-[var(--aula-muted)]">{s.details}</p>
@@ -164,6 +163,6 @@ export default function Materiales() {
           </ul>
         </section>
       )}
-    </div>
+    </main>
   );
 }

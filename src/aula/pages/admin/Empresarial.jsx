@@ -124,7 +124,7 @@ function MaterialModal({ open, onClose, empresaId, material, onSaved }) {
   const [archivo, setArchivo] = useState(material?.fileId ? { id: material.fileId, name: material.fileName, size: Number(material.fileSize) } : null);
   const [error, setError] = useState(null);
   const [busy, setBusy] = useState(false);
-  const fields = errorsFrom(error);
+  const { fields, general } = errorsFrom(error, ['title', 'externalUrl', 'code', 'version', 'validUntil', 'sanitaryRecord', 'channelNote']);
 
   const submit = async (e) => {
     e.preventDefault();
@@ -181,7 +181,7 @@ function MaterialModal({ open, onClose, empresaId, material, onSaved }) {
         </div>
         <fieldset className="rounded-[var(--aula-radius)] border border-[var(--aula-border)] p-4">
           <legend className="px-1 text-sm font-bold">Qué puede hacer el visitador con la pieza</legend>
-          <div className="grid gap-2 sm:grid-cols-2">
+          <div className="grid gap-x-10 gap-y-2 sm:grid-cols-2">
             {CANALES.map((c) => (
               <Toggle
                 key={c.clave}
@@ -200,7 +200,7 @@ function MaterialModal({ open, onClose, empresaId, material, onSaved }) {
             onChange={(e) => setForm({ ...form, channelNote: e.target.value })}
           />
         </fieldset>
-        {error && !Object.keys(fields).length && <p role="alert" className="text-sm font-medium text-[var(--aula-danger)]">{error.message}</p>}
+        {general && <p role="alert" className="text-sm font-medium text-[var(--aula-danger)]">{general}</p>}
         <div className="flex justify-end gap-2">
           <Button variant="secondary" type="button" onClick={onClose}>Cancelar</Button>
           <Button type="submit" loading={busy}>{material ? 'Guardar' : 'Crear material'}</Button>
@@ -235,7 +235,6 @@ export function EmpresaCapacitacion() {
   return (
     <div>
       <PageHeader
-        eyebrow="Capacitación empresarial"
         title={empresa.name}
         description={empresa.contact_email ? `Contacto: ${empresa.contact_email}` : 'Sin contacto registrado'}
         back={{ to: '/aula/admin/empresarial', label: 'Empresas' }}

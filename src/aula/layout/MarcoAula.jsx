@@ -164,6 +164,8 @@ export default function MarcoAula({ children }) {
   const inicio = homeFor(user);
   // «Materiales» es de las empresas: quien no pertenece a una no lo ve.
   const visibles = MENU.filter((m) => !(m.exacto && user.role === 'empresa') && (!m.soloEmpresa || user.companyId) && (!m.soloRol || m.soloRol === user.role));
+  // Cuatro lugares: al equipo de una empresa el perfil le queda arriba, en su foto.
+  const delCelular = visibles.filter((m) => !m.soloLateral && !(user.companyId && m.to === '/aula/perfil'));
   const dentro = (r) => r && (pathname === r || pathname.startsWith(`${r}/`));
   const activo = (m) => (m.exacto ? pathname === m.to : [m.to, ...(m.tambien || [])].some(dentro) && !dentro(m.salvo));
   const enlaces = (lista) => lista.map((m) => (
@@ -201,7 +203,7 @@ export default function MarcoAula({ children }) {
           </div>
         </div>
       </div>
-      <nav className="bt" aria-label="Aula, móvil">{enlaces(visibles.filter((m) => !m.soloLateral))}</nav>
+      <nav className="bt" aria-label="Aula, móvil">{enlaces(delCelular)}</nav>
       <AyudaFlotante />
     </div>
   );
