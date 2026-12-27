@@ -115,3 +115,58 @@ describe('migración 308: une las dos fichas de Pharmarket', () => {
     expect((await t.db.query('SELECT id, company_id FROM aula_users ORDER BY id')).rows).toEqual(antes);
   });
 });
+
+describe('el enlace de una capacitación que se volvió a importar', () => {
+  let t; let a; let viejo; let nuevo; let empresa; let slugViejo; let karla;
+  beforeAll(async () => {
+    t = await startTestApp();
+    const [hecho] = await sembrarPaquetes(t.db);
+    viejo = hecho.courseId;
+    empresa = hecho.companyId;
+    slugViejo = (await t.db.query("SELECT slug FROM public_slugs WHERE entity = 'aula' AND entity_id = $1 AND is_current", [viejo])).rows[0].slug;
+    const admin = await seedUser(t.db, { email: 'admin@prueba.co', role: 'admin' });
+    a = t.client();
+    await a.login(admin.email, admin.password);
+    // La misma capacitación, importada otra vez desde el panel (queda en borrador).
+    nuevo = (await t.db.query(
+      `INSERT INTO aula_courses (kind, company_id, title, status)
+       SELECT kind, company_id, title, 'borrador' FROM aula_courses WHERE id = $1 RETURNING id`, [viejo],
+    )).rows[0].id;
+    karla = await verificado(t, { email: 'prueba.karla@pharmarket.co', companyId: empresa });
+  }, 120_000);
+  afterAll(async () => { await t?.close(); });
+
+  it('mientras la nueva está en borrador, a quien es de la empresa le dice por qué no abre', async () => {
+    const res = await karla.c.post(`/me/catalog/${nuevo}/enroll`, {});
+    expect(res.status).toBe(403);
+    expect(res.data.error).toMatchObject({ code: 'curso_sin_publicar' });
+    const fuera = await verificado(t, { email: 'prueba.otro@clinica.co' });
+    expect((await fuera.c.post(`/me/catalog/${nuevo}/enroll`, {})).status).toBe(404);
+  });
+
+  it('archivada la vieja y publicada la nueva, el enlace viejo abre la nueva', async () => {
+    // La nueva: una copia de la vieja con el mismo título (como al reimportar).
+    await t.db.query('DELETE FROM aula_courses WHERE id = $1', [nuevo]);
+    const copia = await a.post(`/admin/courses/${viejo}/duplicate`, {});
+    expect(copia.status, JSON.stringify(copia.data)).toBe(201);
+    nuevo = Number(copia.data.id ?? copia.data.course?.id);
+    await t.db.query('UPDATE aula_courses SET title = (SELECT title FROM aula_courses WHERE id = $2) WHERE id = $1', [nuevo, viejo]);
+
+    expect((await a.post(`/admin/courses/${viejo}/status`, { status: 'archivado' })).status).toBe(200);
+    // Archivada la vieja y la nueva aún en borrador: le dice por qué no abre.
+    const vieja = await karla.c.post(`/me/catalog/slug/${slugViejo}/enroll`, {});
+    expect(vieja.status).toBe(403);
+    expect(vieja.data.error).toMatchObject({ code: 'curso_no_disponible' });
+
+    const pub = await a.post(`/admin/courses/${nuevo}/publish`, {});
+    expect(pub.status, JSON.stringify(pub.data)).toBeLessThan(300);
+    expect((await a.post('/admin/assignments', { targetType: 'empresa', targetIds: [empresa], courseIds: [nuevo] })).status).toBeLessThan(300);
+
+    const res = await karla.c.post(`/me/catalog/slug/${slugViejo}/enroll`, {});
+    expect(res.status, JSON.stringify(res.data)).toBe(201);
+    expect(Number(res.data.courseId)).toBe(nuevo);
+    const abierto = await karla.c.get(`/me/courses/${slugViejo}`);
+    expect(abierto.status).toBe(200);
+    expect(JSON.stringify(abierto.data)).toContain(`"id":${nuevo}`);
+  });
+});
