@@ -14,12 +14,13 @@ import { useSearchParams } from 'react-router-dom';
 import {
   ArrowRight, ArrowUp, BarChart3, Bookmark, CircleHelp, Compass, Flame, MessageCircle, ShieldCheck, Sparkles, UserPlus, Users,
 } from 'lucide-react';
-import { del, fileUrl, get, post, put } from '../api';
+import { del, get, post, put } from '../api';
 import Compositor from '../comunidad/Compositor';
 import PublicacionBase from '../comunidad/Publicacion';
 import { Avatar, Carga, cx, haceCuanto, Opciones, Pestanas, Vacio } from '../comunidad/piezas';
 import { AREAS_MURO, compacto, useVistas } from '../comunidad/red';
 import { useAsync } from '../hooks';
+import { fotoDePortada } from '../perfil/portadaDelPerfil';
 import { plural } from '../labels';
 import { ConfirmDialog } from '../ui/Dialog';
 import { useToast } from '../ui/Toast';
@@ -34,9 +35,10 @@ const CADA = 60_000;
 /* ── Columna lateral ──────────────────────────────────────── */
 
 function TarjetaYo({ yo, racha }) {
+  const portada = fotoDePortada(yo.portada, yo.portadaLista, 'media');
   return (
     <section className="cd rs-yo" aria-label="Tu actividad">
-      <div className={cx('rs-yoc', !yo.portada && 'v')} aria-hidden="true">{yo.portada && <img src={fileUrl(yo.portada)} alt="" width="1584" height="396" />}</div>
+      <div className={cx('rs-yoc', !portada && 'v')} aria-hidden="true">{portada && <img src={portada} alt="" width="800" height="200" />}</div>
       <Link className="rs-yoh" to="/aula/perfil">
         <Avatar iniciales={yo.iniciales} foto={yo.foto} tam={72} />
         <div><b>{yo.nombre}</b><small>{yo.titular || 'Agrega tu titular en tu perfil'}</small></div>

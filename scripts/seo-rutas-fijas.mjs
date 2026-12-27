@@ -23,6 +23,7 @@ import {
 import { INDUSTRIA_CURSOS_50 } from '../src/data/industriaCursos50.js';
 import { MATERIAS_QF } from '../src/data/materiasQF.js';
 import { articulos as ARTICULOS } from '../src/data/articulos.js';
+import { AREAS_DE_LA_RED, PARTES_DEL_PERFIL, VALORES_DE_LA_RED } from '../src/data/edvanta/redDeQuimicos.js';
 import { REVISION_CLINICA } from '../src/data/revisionClinica.js';
 import { GUIAS_VENTA, rutaDeGuia } from '../src/data/guiasVenta.js';
 import { AREAS_DEL_INICIO, CURSOS_EDUTIN } from '../src/data/edvanta/catalogoInicio.js';
@@ -653,6 +654,22 @@ for (const p of [...GRUPOS_VADEMECUM, ...MONOGRAFIAS]) {
     contenido: `${htmlDePagina(p, { hijos, enlaces: p.enlaces || [], clases, casosHtml: htmlDeCasos(casosDeVademecum(p.slug)), interactiva: fichaInteractiva(p.slug) })}${htmlDeArticulos(tituloArticulosMonografia(p.nombre), articulosDeMonografia(p.slug, ARTICULOS))}`,
   });
 }
+
+/* ---- La red de los químicos farmacéuticos (src/pages/RedDeQuimicos.jsx) ---- */
+
+add('/red', 'La red de los químicos farmacéuticos | Edvanta', 'Pregunta lo que estás resolviendo hoy, comparte lo que te sirvió y arma un perfil que muestre tu trabajo. La red profesional de Edvanta para químicos farmacéuticos.', {
+  tipo: 'WebPage',
+  seccion: 'Comunidad',
+  seccionUrl: '/comunidad',
+  h1: 'La red de los químicos farmacéuticos',
+  imagen: '/img/red/portadas/moleculas.webp',
+  contenido: `<section><p>Pregunta lo que estás resolviendo hoy, comparte lo que te sirvió y arma un perfil que muestre tu trabajo. Crear el perfil es gratis.</p></section>
+<section><h2>Pregunta como en el trabajo</h2><p>En el muro se pregunta como en el turno: una situación concreta y respuestas de colegas que ya la resolvieron. Marca lo que te sirve, responde y comparte fichas de repaso.</p></section>
+<section><h2>Un perfil que se lee de un vistazo</h2><ul>${PARTES_DEL_PERFIL.map((p) => `<li><strong>${p.titulo}.</strong> ${p.texto}</li>`).join('')}</ul></section>
+<section><h2>Entra por tu área</h2><ul>${AREAS_DE_LA_RED.map((a) => `<li><strong>${a.nombre}:</strong> ${a.pregunta}</li>`).join('')}</ul></section>
+<section><h2>Las reglas de la red</h2><p>${VALORES_DE_LA_RED.join(' ')}</p></section>`,
+  enlaces: [['Crear mi perfil', '/cuenta'], ['Comunidad de químicos farmacéuticos', '/comunidad'], ['Vademécum', '/vademecum'], ['Cursos', '/cursos']],
+});
 
 /* ---- Comunidad farmacéutica y webinars (campaña 30k) ---- */
 

@@ -49,6 +49,20 @@ describe('la foto de perfil y la portada', () => {
     expect(bien(await c('ana').get('/perfil')).perfil.portadaId).toBe(portada);
   });
 
+  it('una portada lista reemplaza la foto de portada, y subir una foto quita la lista', async () => {
+    expect((await c('beto').put('/perfil', { portadaLista: 'playa' })).status).toBe(400);
+    const lista = bien(await c('beto').put('/perfil', { portadaLista: 'botanica' }));
+    expect(lista).toMatchObject({ portadaLista: 'botanica', portadaId: null });
+    const subida = await imagen('beto', 'perfil', 'portada-beto.png');
+    const conFoto = bien(await c('beto').put('/perfil', { portadaId: subida }));
+    expect(conFoto).toMatchObject({ portadaId: subida, portadaLista: null });
+    const otraVez = bien(await c('beto').put('/perfil', { portadaLista: 'moleculas' }));
+    expect(otraVez).toMatchObject({ portadaLista: 'moleculas', portadaId: null });
+    // Cambiar otro dato no toca la portada.
+    expect(bien(await c('beto').put('/perfil', { titular: 'QF de calidad' })).portadaLista).toBe('moleculas');
+    expect(bien(await c('beto').put('/perfil', { portadaLista: null })).portadaLista).toBeNull();
+  });
+
   it('con el perfil oculto, solo la ve su dueña; visible, la ve cualquiera con sesión', async () => {
     expect((await c('ana').get(`/files/${foto}`)).status).toBe(200);
     expect((await c('beto').get(`/files/${foto}`)).status).toBe(404);

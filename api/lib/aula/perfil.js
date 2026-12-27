@@ -9,6 +9,7 @@ import {
 } from './http.js';
 import { limite, lunesDe, nombrePublico, sinDatosPersonales, sumarDias } from './comunidad.js';
 import { notify } from './notify.js';
+import { PORTADAS_LISTAS } from './portadas.js';
 
 export const CARRERAS = ['farmacia-clinica', 'calidad', 'asuntos-regulatorios', 'farmacovigilancia'];
 const MAX_METAS = 6;
@@ -27,6 +28,9 @@ export const NIVELES_IDIOMA = {
 };
 export const MAXIMOS = { experiencia: 20, educacion: 10, aptitudes: 30, idiomas: 8 };
 
+/** La portada lista guardada, si sigue existiendo y no hay una foto subida. */
+const portadaLista = (p) => (!p?.portada_id && PORTADAS_LISTAS.includes(p?.portada_lista) ? p.portada_lista : null);
+
 const fila = (db, userId) => one(db, 'SELECT * FROM aula_perfiles WHERE user_id = $1', [userId]);
 
 const vista = (p, user) => ({
@@ -38,6 +42,7 @@ const vista = (p, user) => ({
   visible: Boolean(p?.visible),
   fotoId: p?.foto_id ?? null,
   portadaId: p?.portada_id ?? null,
+  portadaLista: portadaLista(p),
   disponible: Boolean(p?.disponible),
   idiomas: Array.isArray(p?.idiomas) ? p.idiomas : [],
 });
@@ -88,19 +93,26 @@ export async function guardarPerfil(db, user, datos = {}, now = new Date()) {
   const visible = trae('visible') ? bool(datos.visible, 'visible', 'La visibilidad') : previo.visible;
   const disponible = trae('disponible') ? bool(datos.disponible, 'disponible', 'La disponibilidad') : previo.disponible;
   const fotoId = trae('fotoId') ? await fotoPropia(db, user, datos.fotoId, 'fotoId', 'la foto de perfil') : previo.fotoId;
-  const portadaId = trae('portadaId') ? await fotoPropia(db, user, datos.portadaId, 'portadaId', 'la foto de portada') : previo.portadaId;
+  let portadaId = trae('portadaId') ? await fotoPropia(db, user, datos.portadaId, 'portadaId', 'la foto de portada') : previo.portadaId;
+  let lista = trae('portadaLista')
+    ? oneOf(datos.portadaLista, 'portadaLista', 'La portada', PORTADAS_LISTAS, { optional: true })
+    : previo.portadaLista;
+  // Una sola portada: la que llega en esta petición reemplaza a la otra.
+  if (trae('portadaLista') && lista && !trae('portadaId')) portadaId = null;
+  if (trae('portadaId') && portadaId) lista = null;
   const idiomas = trae('idiomas') ? idiomasDe(datos.idiomas) : previo.idiomas;
   const p = await one(
     db,
     `INSERT INTO aula_perfiles (user_id, titular, ciudad, sobre_mi, carrera_objetivo, visible, disponible,
-                                foto_id, portada_id, idiomas, created_at, updated_at)
-     VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10::jsonb, $11, $11)
+                                foto_id, portada_id, idiomas, portada_lista, created_at, updated_at)
+     VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10::jsonb, $12, $11, $11)
      ON CONFLICT (user_id) DO UPDATE SET titular = EXCLUDED.titular, ciudad = EXCLUDED.ciudad,
        sobre_mi = EXCLUDED.sobre_mi, carrera_objetivo = EXCLUDED.carrera_objetivo,
        visible = EXCLUDED.visible, disponible = EXCLUDED.disponible, foto_id = EXCLUDED.foto_id,
-       portada_id = EXCLUDED.portada_id, idiomas = EXCLUDED.idiomas, updated_at = EXCLUDED.updated_at
+       portada_id = EXCLUDED.portada_id, idiomas = EXCLUDED.idiomas, portada_lista = EXCLUDED.portada_lista,
+       updated_at = EXCLUDED.updated_at
      RETURNING *`,
-    [user.id, titular, ciudad, sobreMi, carrera, visible, disponible, fotoId, portadaId, JSON.stringify(idiomas), now],
+    [user.id, titular, ciudad, sobreMi, carrera, visible, disponible, fotoId, portadaId, JSON.stringify(idiomas), now, lista],
   );
   return vista(p, user);
 }
@@ -428,7 +440,7 @@ export async function perfilDeColega(db, userId, viewerId = null) {
   const u = await one(
     db,
     `SELECT u.id, u.first_name, u.last_name, u.role, p.titular, p.ciudad, p.sobre_mi, p.visible, p.foto_id,
-            p.portada_id, p.disponible, p.idiomas
+            p.portada_id, p.portada_lista, p.disponible, p.idiomas
        FROM aula_users u JOIN aula_perfiles p ON p.user_id = u.id
       WHERE u.id = $1 AND p.visible AND u.deleted_at IS NULL AND u.status = 'active'`,
     [userId],
@@ -455,6 +467,7 @@ export async function perfilDeColega(db, userId, viewerId = null) {
     sobreMi: u.sobre_mi || '',
     fotoId: u.foto_id ?? null,
     portadaId: u.portada_id ?? null,
+    portadaLista: portadaLista(u),
     disponible: Boolean(u.disponible),
     idiomas: Array.isArray(u.idiomas) ? u.idiomas : [],
     experiencia,
