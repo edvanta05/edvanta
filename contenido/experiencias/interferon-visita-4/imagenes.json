@@ -1,0 +1,74 @@
+{
+  "/img/clases/como-influye-la-visita-comercial-en-la-prescripcion.webp": {
+    "alto": 384,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000111349-i02.jpg",
+    "credito": {
+      "fuente": "R B, Mangalasserri K. Cureus. 2026;18(6):e111349, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.111349"
+    },
+    "pmcid": "PMC13393282",
+    "recorte": null
+  },
+  "/img/clases/cuando-se-justifica-una-preparacion-magistral.webp": {
+    "alto": 313,
+    "ancho": 798,
+    "archivo": "pharmaceutics-17-01005-g001.jpg",
+    "credito": {
+      "fuente": "Woerdenbag HJ, van Basten B, Oussoren C, et al. Pharmaceutics. 2025;17(8):1005, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pharmaceutics17081005"
+    },
+    "pmcid": "PMC12388994",
+    "recorte": null
+  },
+  "/img/clases/recurrencia-de-la-neoplasia-intraepitelial-frente-al-carcinoma-invasor.webp": {
+    "alto": 538,
+    "ancho": 712,
+    "archivo": "12886_2022_2340_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Tananuvat N, Niparugs M, Wiwatwongwana D, et al. BMC Ophthalmol. 2022;22:121, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12886-022-02340-y"
+    },
+    "pmcid": "PMC8918314",
+    "recorte": null
+  },
+  "/img/clases/reduccion-de-la-lesion-semana-a-semana-con-mitomicina-e-interferon.webp": {
+    "alto": 577,
+    "ancho": 744,
+    "archivo": "12886_2023_3092_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Alvarado-Castillo B, Santa Cruz-Pavlovich FJ, Gonzalez-Castillo C, et al. BMC Ophthalmol. 2023;23:335, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12886-023-03092-z"
+    },
+    "pmcid": "PMC10373405",
+    "recorte": null
+  },
+  "/img/clases/resolucion-con-gotas-frente-a-cirugia-en-un-metaanalisis.webp": {
+    "alto": 355,
+    "ancho": 669,
+    "archivo": "41598_2022_18545_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Kozma K, Dömötör ZR, Csutak A, et al. Sci Rep. 2022;12:14221, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41598-022-18545-6"
+    },
+    "pmcid": "PMC9392743",
+    "recorte": null
+  },
+  "/img/clases/seis-formas-clinicas-de-la-neoplasia-escamosa-en-tailandia.webp": {
+    "alto": 391,
+    "ancho": 777,
+    "archivo": "12886_2022_2340_Fig1_HTML.jpg",
+    "credito": {
+      "fuente": "Tananuvat N, Niparugs M, Wiwatwongwana D, et al. BMC Ophthalmol. 2022;22:121, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12886-022-02340-y"
+    },
+    "pmcid": "PMC8918314",
+    "recorte": null
+  }
+}
