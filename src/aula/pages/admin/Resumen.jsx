@@ -1,6 +1,6 @@
 /** Inicio del panel: cómo va el mes, qué hay que atender y a dónde ir. */
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../../navegacion';
 import {
   AlarmClock, ArrowRight, BookOpen, Building2, Copy, GraduationCap, Handshake, Inbox, KeyRound, MailPlus, Plus, Receipt, ShoppingBag, TrendingUp, UserCheck, Wallet,
 } from 'lucide-react';

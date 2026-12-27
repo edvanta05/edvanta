@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import { Loader2 } from 'lucide-react';
 
 const VARIANTS = {

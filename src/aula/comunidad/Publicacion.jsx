@@ -4,7 +4,7 @@
  * hilo y, para quien la escribió, sus cifras.
  */
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import {
   ArrowRight, BarChart3, Bookmark, Check, ChevronDown, ChevronLeft, ChevronRight, CircleCheck, Copy, Download, EyeOff,
   FileText, Flag, Link2, MessageCircle, MoreHorizontal, Pencil, Repeat2, Send, Trash2, UserCheck, UserPlus,

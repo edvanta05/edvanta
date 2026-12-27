@@ -6,7 +6,8 @@
  * cursos y las guías. Lo que acompañaba (metas, repaso, próxima sesión y
  * lo último del muro) quedó guardado en comunidad/, listo para reusar.
  *
- * Son dos aulas en una (docs/aula/PROFESIONALES-E-INSTITUCIONES.md):
+ * Esta misma página sirve a las dos aulas (docs/aula/PROFESIONALES-E-INSTITUCIONES.md),
+ * cada una en su dirección:
  *   · El profesional que estudia por su cuenta ve su ruta de carrera, sus
  *     cursos y el catálogo, con el camino a su certificado.
  *   · Quien llega por su institución ve primero la capacitación que ella
@@ -14,7 +15,7 @@
  *     «por tu cuenta», y no se mezcla con lo que pagó la institución.
  */
 import { useState } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from '../navegacion';
 import {
   ArrowRight, Award, BadgeCheck, Bookmark, BookOpen, Building2, Check, ClipboardList, FolderOpen, Lock, Play, Target,
 } from 'lucide-react';

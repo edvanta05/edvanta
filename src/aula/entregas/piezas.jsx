@@ -6,7 +6,7 @@
  * datos: cada página les pasa los suyos. Estilos en ./entregas.css.
  */
 import { useEffect, useMemo, useRef } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import {
   AlertTriangle, ArrowRight, CalendarClock, Check, ChevronDown, Clock3,
 } from 'lucide-react';

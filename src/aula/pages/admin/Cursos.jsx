@@ -1,5 +1,5 @@
 import { useLayoutEffect, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from '../../navegacion';
 import { BookOpen, Building2, Copy, GraduationCap, PackageOpen, Plus } from 'lucide-react';
 import { fileUrl, get, post } from '../../api';
 import { useAsync, useTableState } from '../../hooks';

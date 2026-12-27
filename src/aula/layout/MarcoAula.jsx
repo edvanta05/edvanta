@@ -7,7 +7,8 @@
  * fuera. Así el ancho completo queda para los cursos y las guías.
  */
 import { Suspense, useCallback, useEffect, useRef, useState } from 'react';
-import { Link, NavLink, Outlet, useLocation, useNavigate } from 'react-router-dom';
+import { Outlet, useLocation } from 'react-router-dom';
+import { useNavigate } from '../navegacion';
 import {
   BadgePercent, BarChart3, Bell, Building2, ClipboardCheck, FolderOpen, GraduationCap, KeyRound, LayoutDashboard, LogOut, MessageCircle, MessagesSquare, Menu, NotebookText, Route as RouteIcon, UserRound, X,
 } from 'lucide-react';
@@ -20,14 +21,15 @@ import { get, post } from '../api';
 import { Avatar, Carga, cx, haceCuanto, inicialesDe } from '../comunidad/piezas';
 import { homeFor, useAulaSession } from '../session';
 import { esDeInstitucion } from '../institucion';
+import { AULA_INSTITUCIONAL, Link, LinkDeOtraAula, NavLink, useBaseAula } from '../navegacion';
 import '../aula-nueva.css';
 import '../aula-red.css';
 import '../aula-extras.css';
 import '../aula-cuarto.css';
 
 const MENU = [
-  { to: '/aula/empresa', texto: 'Mi equipo', Icono: Building2, soloRol: 'empresa' },
-  { to: '/aula', texto: 'Mi aula', Icono: LayoutDashboard, exacto: true },
+  { to: '/aula/equipo', texto: 'Mi equipo', Icono: Building2, soloRol: 'empresa' },
+  { to: '/aula', texto: 'Mi aula', Icono: LayoutDashboard, exacto: true, enCampus: 'Mi capacitación' },
   { to: '/aula/muro', texto: 'Muro', Icono: MessageCircle, salvo: '/aula/muro/estadisticas' },
   { to: '/aula/salas', texto: 'Salas', Icono: MessagesSquare, tambien: ['/aula/proyectos', '/aula/concurso'] },
   { to: '/aula/materiales', texto: 'Materiales', Icono: FolderOpen, soloEmpresa: true },
@@ -182,6 +184,11 @@ export default function MarcoAula({ children }) {
   }, [menu]);
 
   const inicio = homeFor(user);
+  const base = useBaseAula();
+  const campus = base === AULA_INSTITUCIONAL;
+  // En el campus manda la institución: su nombre en el menú y un acento
+  // propio, para que nadie confunda su capacitación con el aula abierta.
+  const institucion = user.companyName || 'tu institución';
   // «Materiales» es de las empresas: quien no pertenece a una no lo ve.
   const visibles = MENU.filter((m) => !(m.exacto && user.role === 'empresa') && (!m.soloEmpresa || user.companyId) && (!m.soloRol || m.soloRol === user.role)
     && !(m.soloProfesional && esDeInstitucion(user)));
@@ -191,12 +198,12 @@ export default function MarcoAula({ children }) {
   const activo = (m) => (m.exacto ? pathname === m.to : [m.to, ...(m.tambien || [])].some(dentro) && !dentro(m.salvo));
   const enlaces = (lista) => lista.map((m) => (
     <Link key={m.to} to={m.exacto ? inicio : m.to} className={activo(m) ? 'on' : undefined} aria-current={activo(m) ? 'page' : undefined}>
-      <m.Icono className="i" aria-hidden="true" /><span>{m.texto}</span>
+      <m.Icono className="i" aria-hidden="true" /><span>{(campus && m.enCampus) || m.texto}</span>
     </Link>
   ));
 
   return (
-    <div className="aula-root pa aula-nueva">
+    <div className={cx('aula-root pa aula-nueva', campus && 'campus')}>
       <a className="saltar" href="#contenido-aula">Ir al contenido</a>
       <div className={cx('ap', menu && 'ap-menu')}>
         {menu && <button type="button" className="sdbg" aria-label="Cerrar el menú" onClick={() => setMenu(false)} />}
@@ -207,9 +214,11 @@ export default function MarcoAula({ children }) {
               <X className="i" aria-hidden="true" /><span className="sr-only">Cerrar el menú</span>
             </button>
           </div>
-          <nav className="nv" aria-label="Aula">{enlaces(visibles)}</nav>
+          {campus && <p className="sdi"><Building2 className="i" aria-hidden="true" /><b>{institucion}</b><small>Capacitación de tu equipo</small></p>}
+          <nav className="nv" aria-label={campus ? 'Campus' : 'Aula'}>{enlaces(visibles)}</nav>
           <nav className="n2" aria-label="Aprender">
-            <b>Aprender</b>
+            <b>{campus ? 'Por tu cuenta' : 'Aprender'}</b>
+            {campus && <LinkDeOtraAula to="/aula"><LayoutDashboard className="i" aria-hidden="true" />Mi aula personal</LinkDeOtraAula>}
             {APRENDER.map((m) => <NavLink key={m.to} to={m.to}><m.Icono className="i" aria-hidden="true" />{m.texto}</NavLink>)}
           </nav>
           <a className="ay" href={waLink(mensajeDeAyuda({ nombre: user.firstName }))} target="_blank" rel="noopener noreferrer" onClick={() => trackEvent('whatsapp_click', { origen: 'aula-menu', ruta: pathname })}>
@@ -226,6 +235,7 @@ export default function MarcoAula({ children }) {
               <span className="sr-only">{menu ? 'Cerrar el menú' : 'Abrir el menú'}</span>
             </button>
             <Link className="logo lm" to="/" aria-label="Edvanta, ir al inicio"><img src="/img/logo-edvanta.png" width="84" height="46" alt="Edvanta" /></Link>
+            {campus && <span className="tbi" title={institucion}><Building2 className="i" aria-hidden="true" />{institucion}</span>}
             <GlobalSearch />
             <Avisos />
             <MenuDePersona />

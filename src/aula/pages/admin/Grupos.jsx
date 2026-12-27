@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, useNavigate } from '../../navegacion';
+import { useParams } from 'react-router-dom';
 import { Pencil, Plus, Trash2, UserMinus, UserPlus, Users } from 'lucide-react';
 import { del, get, post } from '../../api';
 import { useAsync, useTableState } from '../../hooks';

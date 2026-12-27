@@ -9,7 +9,8 @@
  */
 import { useNombre } from '../components/AyudaWhatsApp';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link } from '../navegacion';
+import { useSearchParams } from 'react-router-dom';
 import {
   ArrowRight, ArrowUp, BarChart3, Bookmark, CircleHelp, Compass, Flame, MessageCircle, ShieldCheck, Sparkles, UserPlus, Users,
 } from 'lucide-react';

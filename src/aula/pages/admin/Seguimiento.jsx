@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../../navegacion';
 import { ArrowRight, Download, Search, Target } from 'lucide-react';
 import { downloadFrom, get } from '../../api';
 import { useAsync } from '../../hooks';

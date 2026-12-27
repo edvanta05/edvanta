@@ -11,7 +11,8 @@
  * personas o más, grupos de tres o más) y nunca quién visitó un perfil.
  */
 import { useState } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link } from '../navegacion';
+import { useSearchParams } from 'react-router-dom';
 import {
   Area, AreaChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis,
 } from 'recharts';

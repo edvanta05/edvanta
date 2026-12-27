@@ -9,7 +9,7 @@
  * que volver a mostrarlo es ponerlo donde se quiera.
  */
 import { useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import { ArrowRight } from 'lucide-react';
 import { post } from '../api';
 import { cx, Puntos } from './piezas';

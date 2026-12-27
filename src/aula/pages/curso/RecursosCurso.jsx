@@ -1,4 +1,4 @@
-import { Link, Navigate } from 'react-router-dom';
+import { Link, Navigate } from '../../navegacion';
 import { ArrowLeft, Library } from 'lucide-react';
 import { get } from '../../api';
 import { useAsync } from '../../hooks';

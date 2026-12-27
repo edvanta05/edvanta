@@ -15,7 +15,7 @@
  * hace falta. La ficha y la compra siguen en /ebooks/<slug>.
  */
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import { ArrowRight, BookMarked } from 'lucide-react';
 import { fmtCOP } from '../labels';
 

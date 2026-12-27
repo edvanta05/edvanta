@@ -61,10 +61,13 @@ describe('correos al equipo de una institución', () => {
     const [bienvenida] = para(ana.email);
     expect(bienvenida.subject).toBe('Ana, tu capacitación en Institución de Prueba ya está lista');
     expect(bienvenida.html).toContain('Certificado incluido');
-    expect(bienvenida.html).toContain('https://aula.test/aula/');
+    // El equipo estudia en el campus de su institución, no en el aula del
+    // profesional: sus correos llevan allá.
+    expect(bienvenida.html).toContain('https://aula.test/campus/');
+    expect(bienvenida.html).not.toMatch(/https:\/\/aula\.test\/aula\//);
     const [resumen] = para(jefa.email);
     expect(resumen.subject).toBe('Lucía, así va la capacitación de Institución de Prueba esta semana');
-    expect(resumen.html).toContain('https://aula.test/aula/empresa');
+    expect(resumen.html).toContain('https://aula.test/campus/equipo');
     for (const m of enviados) {
       expect(m.html).not.toMatch(/COP|\$\s?\d|Estudia con certificado|afiliad/i);
     }

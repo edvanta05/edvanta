@@ -7,7 +7,7 @@
  * La vista general del curso sigue existiendo para la vista previa del
  * administrador (`CourseOverview`), pero no como paso del participante.
  */
-import { Navigate } from 'react-router-dom';
+import { Navigate } from '../../navegacion';
 import { flattenLessons } from '../../player/CoursePlayer';
 import { useCourseData } from './CursoParticipante';
 

@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../../../navegacion';
 import {
   Archive, Download, ExternalLink, FolderPlus, History, Library, Pencil, Plus, Replace, Rocket, Tag, Trash2, Undo2,
 } from 'lucide-react';

@@ -1,7 +1,7 @@
 /** Salas de proyectos: convocatorias, propuestas e inscripción. */
 import { useNombre } from '../components/AyudaWhatsApp';
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import { Bell, Check, DoorOpen, FlaskConical, MessageSquare, Plus, UsersRound } from 'lucide-react';
 import { del, get, post, put } from '../api';
 import { Campo, Carga, Casilla, cx, Falla, Opciones, useAccion, Vacio } from '../comunidad/piezas';

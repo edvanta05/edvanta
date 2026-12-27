@@ -3,7 +3,8 @@
  * administrador ve lo mismo que verá un participante al publicar.
  * No registra avance.
  */
-import { Navigate, useParams } from 'react-router-dom';
+import { Navigate } from '../../../navegacion';
+import { useParams } from 'react-router-dom';
 import { CheckCircle2, Eye, Timer } from 'lucide-react';
 import { get } from '../../../api';
 import { useAsync } from '../../../hooks';

@@ -7,7 +7,7 @@
  * `/perfil/semana` y `/muro`, así que volver a ponerlas es usarlas donde
  * se quiera.
  */
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import { ArrowRight } from 'lucide-react';
 import { get } from '../api';
 import { useAsync } from '../hooks';

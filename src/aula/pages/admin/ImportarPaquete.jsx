@@ -1,5 +1,5 @@
 import { useLayoutEffect, useRef, useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate } from '../../navegacion';
 import { CheckCircle2, FileText, FileUp, PackageOpen } from 'lucide-react';
 import { post, uploadFile } from '../../api';
 import { plural } from '../../labels';

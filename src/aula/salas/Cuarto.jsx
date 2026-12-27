@@ -1,6 +1,6 @@
 /** Las pestañas de estudio de una sala: ruta, artículos e investigación. */
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../navegacion';
 import { ArrowRight, Check, ChevronDown, Copy, ExternalLink, MessagesSquare, TriangleAlert } from 'lucide-react';
 import { cx } from '../comunidad/piezas';
 import { plural } from '../labels';

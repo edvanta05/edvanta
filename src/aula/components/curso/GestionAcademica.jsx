@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link } from '../../navegacion';
 import {
   ArrowRight, BarChart3, ClipboardCheck, FileText, MessageSquare, Save, SlidersHorizontal, Users,
 } from 'lucide-react';

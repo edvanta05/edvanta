@@ -1,5 +1,6 @@
 ﻿import { Suspense, useState } from 'react';
-import { Link, Outlet, useNavigate, useOutletContext, useParams } from 'react-router-dom';
+import { Link, useNavigate } from '../../../navegacion';
+import { Outlet, useOutletContext, useParams } from 'react-router-dom';
 import {
   Archive, ArchiveRestore, BarChart3, ClipboardCheck, Copy, Eye, FileClock, History, Layers, Library,
   MessageSquare, Rocket, Send, Settings2, SlidersHorizontal, Trash2, Undo2, UserCog, Users,

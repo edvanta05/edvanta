@@ -24,7 +24,10 @@ const TOUCH_EVERY_MS = 5 * 60 * 1000;
 export const USER_FIELDS = `
   u.id, u.email, u.first_name, u.last_name, u.role, u.status, u.company_id,
   u.job_title, u.is_demo, u.last_login_at, u.created_at, u.updated_at,
-  u.crm_code, u.segmento, u.crm_tags, u.crm_source, u.crm_notes, u.crm_updated_at`;
+  u.crm_code, u.segmento, u.crm_tags, u.crm_source, u.crm_notes, u.crm_updated_at,
+  -- El campus lleva el nombre de la institución en su marco, así que la
+  -- sesión lo trae: quien estudia ahí ve de quién es su capacitación.
+  (SELECT c.name FROM aula_companies c WHERE c.id = u.company_id AND c.deleted_at IS NULL) AS company_name`;
 
 export function publicUser(row) {
   if (!row) return null;
@@ -37,6 +40,7 @@ export function publicUser(row) {
     role: row.role,
     status: row.status,
     companyId: row.company_id ?? null,
+    companyName: row.company_name ?? null,
     jobTitle: row.job_title ?? null,
     crmCode: row.crm_code ?? null,
     segmento: row.segmento ?? 'sin_clasificar',
