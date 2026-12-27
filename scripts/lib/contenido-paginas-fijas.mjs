@@ -132,6 +132,19 @@ export function contenidoInstituciones(areas, paquetes) {
   ].join('');
 }
 
+/** /instituciones/visitadores-medicos: el aula empresarial de la fuerza de visita. */
+export function contenidoVisitaMedica({ incluye, formacion, material, canales, seguimiento, pasos, preguntas }) {
+  return [
+    seccion('Qué recibe el equipo', `<ul>${incluye.map((x) => `<li><strong>${esc(x.titulo)}.</strong> ${esc(x.desc)}</li>`).join('')}</ul>`),
+    seccion('Un curso por producto', lista(formacion)),
+    seccion('El material de visita', lista(material)),
+    seccion('Clasificación de canal', lista(canales)),
+    seccion('Seguimiento del equipo', lista(seguimiento)),
+    seccion('Cómo se monta', `<ol>${pasos.map((x) => `<li><strong>${esc(x.titulo)}.</strong> ${esc(x.texto)}</li>`).join('')}</ol>`),
+    seccion('Preguntas frecuentes', preguntas.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')),
+  ].join('');
+}
+
 /** /herramientas/<slug>: qué hace, cómo se usa y para quién es. */
 export function contenidoHerramienta(h) {
   const pasos = (h.steps || []).filter((s) => s && s.title);

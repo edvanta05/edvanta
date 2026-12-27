@@ -53,6 +53,8 @@ const IMAGES = ['png', 'jpg', 'jpeg', 'webp'];
 export const UPLOAD_PURPOSES = {
   contenido: { extensions: ALL, maxMb: null },
   recurso: { extensions: ALL, maxMb: null },
+  // Material de campo de una empresa: láminas, fichas, trípticos y formatos.
+  material: { extensions: ['pdf', 'png', 'jpg', 'jpeg', 'webp', 'pptx', 'docx', 'xlsx', 'mp4'], maxMb: 512 },
   entrega: { extensions: ['pdf', 'docx', 'doc', 'xlsx', 'xls', 'pptx', 'ppt', 'png', 'jpg', 'jpeg', 'zip', 'txt', 'csv'], maxMb: 512 },
   foro: { extensions: ['pdf', 'png', 'jpg', 'jpeg', 'docx', 'xlsx', 'pptx'], maxMb: 25 },
   sala: { extensions: ['pdf', 'png', 'jpg', 'jpeg', 'docx', 'xlsx', 'pptx'], maxMb: 25 },

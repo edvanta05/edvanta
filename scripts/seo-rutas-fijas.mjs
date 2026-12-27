@@ -2,6 +2,7 @@ import { ESCUELAS } from '../src/data/edvanta/escuelas.js';
 import { HERRAMIENTAS } from '../src/data/edvanta/herramientas.js';
 import { AREAS_CAPACITACION } from '../src/data/edvanta/capacitacion.js';
 import { PAQUETES } from '../src/data/edvanta/servicios.js';
+import { VISITA_MEDICA } from '../src/data/edvanta/visitaMedica.js';
 import { enfermedades } from '../src/data/enfermedades.js';
 import { ebooks } from '../src/data/fst.js';
 import { AUTORA_PERFIL, PAGINAS_EEAT } from '../src/data/edvanta/eeat.js';
@@ -12,7 +13,7 @@ import { htmlDelCatalogo, PREGUNTAS_CASOS, robotsDelCatalogo } from '../src/lib/
 import { puedeIndexarse, tieneRevisionClinica } from '../src/lib/seo/indexabilidad.js';
 import {
   contenidoAlianzas, contenidoProgramaAfiliados, contenidoConcurso, contenidoArea, contenidoAutora, contenidoContacto, contenidoEditorial, contenidoEnfermedad, contenidoEscuela, contenidoEscuelas, contenidoLegal,
-  contenidoGuias, contenidoInstituciones, contenidoNoticias, contenidoPaquete, contenidoPrensa, contenidoRecursosEstudiantes,
+  contenidoGuias, contenidoInstituciones, contenidoVisitaMedica, contenidoNoticias, contenidoPaquete, contenidoPrensa, contenidoRecursosEstudiantes,
   contenidoSobreEdvanta, esc,
 } from './lib/contenido-paginas-fijas.mjs';
 import {
@@ -26,7 +27,7 @@ import { REVISION_CLINICA } from '../src/data/revisionClinica.js';
 import { GUIAS_VENTA, rutaDeGuia } from '../src/data/guiasVenta.js';
 import { AREAS_DEL_INICIO, CURSOS_EDUTIN } from '../src/data/edvanta/catalogoInicio.js';
 import {
-  META_CURSOS, META_INSTITUCIONES, META_NOTICIAS, metaDeArea, metaDeCursosDe, metaDePaquete, tituloDeEnfermedad,
+  META_CURSOS, META_INSTITUCIONES, META_NOTICIAS, META_VISITA_MEDICA, metaDeArea, metaDeCursosDe, metaDePaquete, tituloDeEnfermedad,
 } from '../src/lib/seo/titulos.js';
 import {
   AUTORA, KITS_PROFESIONALES, PRODUCTOS, formatoPrecio, productosDeEscuela,
@@ -204,6 +205,14 @@ for (const escuela of ESCUELAS) {
 add('/guias', 'Guías y recursos | Edvanta', 'Kits y guías de Edvanta para profesionales farmacéuticos, guías para pacientes, artículos y herramientas gratuitas para tu carrera.', { tipo: 'CollectionPage', seccion: 'Recursos', enlaces: [['Artículos', '/articulos'], ['Herramientas', '/herramientas'], ['Recursos profesionales', '/recursos']], h1: GUIAS.titulo, contenido: contenidoGuias(GUIAS, KITS_PROFESIONALES, PRODUCTOS.filter((p) => p.publico === 'pacientes' && p.tipo === 'guia'), formatoPrecio) });
 
 add('/instituciones', META_INSTITUCIONES.titulo, META_INSTITUCIONES.descripcion, { tipo: 'CollectionPage', seccion: 'Instituciones', enlaces: [['Áreas de capacitación', '/empresas/regentes-de-farmacia'], ['Paquetes institucionales', '/instituciones/paquetes/equipo-que-cuida'], ['Contacto', '/contacto']], contenido: contenidoInstituciones(AREAS_CAPACITACION, PAQUETES) });
+
+add('/instituciones/visitadores-medicos', META_VISITA_MEDICA.titulo, META_VISITA_MEDICA.descripcion, {
+  tipo: 'WebPage',
+  seccion: 'Instituciones',
+  h1: VISITA_MEDICA.h1,
+  enlaces: [['Instituciones', '/instituciones'], ['Equipo que Cuida', '/instituciones/paquetes/equipo-que-cuida'], ['Contacto', '/contacto']],
+  contenido: contenidoVisitaMedica(VISITA_MEDICA),
+});
 
 for (const area of AREAS_CAPACITACION) {
   add(`/empresas/${area.slug}`, metaDeArea(area).titulo, metaDeArea(area).descripcion, {

@@ -36,7 +36,7 @@ export const USER_STATUS = {
   suspended: { label: 'Suspendida', tone: 'danger' },
 };
 
-export const ROLE_LABEL = { admin: 'Administrador', participant: 'Participante', docente: 'Docente' };
+export const ROLE_LABEL = { admin: 'Administrador', participant: 'Participante', docente: 'Docente', empresa: 'Administrador de empresa' };
 
 const CALENDAR_DATE = /^\d{4}-\d{2}-\d{2}$/;
 

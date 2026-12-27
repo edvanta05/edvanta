@@ -78,6 +78,10 @@ export const AUDIT_ACTIONS = {
   'pago.paypal_reembolso_pedido': 'Reembolso de PayPal pedido desde el panel',
   'pago.paypal_reembolso': 'Acceso cerrado por reembolso o contracargo de PayPal',
   'pago.paypal_precio': 'Precio en dólares para PayPal',
+  'material.crear': 'Material de campo creado',
+  'material.editar': 'Material de campo editado',
+  'material.eliminar': 'Material de campo retirado',
+  'material.solicitud': 'Solicitud de material atendida',
 };
 
 export async function audit(db, {

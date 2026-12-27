@@ -35,6 +35,18 @@ export function requireAdmin(req, _res, next) {
   return next();
 }
 
+/** Quien administra la capacitación de una empresa cliente. */
+export function requireEmpresa(req, _res, next) {
+  if (!req.aula?.user) return next(unauthorized());
+  if (req.aula.user.role !== 'empresa') {
+    return next(forbidden('Esta sección es para quien administra la capacitación de una empresa cliente.'));
+  }
+  if (!req.aula.user.companyId) {
+    return next(forbidden('Tu cuenta no está asociada a ninguna empresa. Escríbenos y lo corregimos.'));
+  }
+  return next();
+}
+
 export function requireParticipant(req, _res, next) {
   if (!req.aula?.user) return next(unauthorized());
   if (req.aula.user.role !== 'participant') {

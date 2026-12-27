@@ -255,3 +255,21 @@
  .pa .plan{grid-template-columns:repeat(12,146px);overflow-x:auto;margin:16px -8px 0;padding:22px 18px}
 }
 @media(prefers-reduced-motion:reduce){.pa .abre{transition:none}}
+
+/* Empresas: panel de la empresa y materiales del equipo */
+.pa .emp{display:flex;flex-direction:column;gap:22px}
+.pa .emp-datos{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pa .emp-dato{display:flex;flex-direction:column;gap:4px;margin:0}
+.pa .emp-dato span{display:flex;align-items:center;gap:8px;font-weight:600;color:#44566e}
+.pa .emp-dato svg{width:18px;height:18px;color:#27747b;flex:none}
+.pa .emp-dato strong{font-size:34px;line-height:1.1;font-weight:800;color:#152d60;font-variant-numeric:tabular-nums}
+.pa .emp-dato small{font-size:14px;color:#44566e}
+.pa .emp .cd{margin:0}
+.pa .emp-campo{display:block;width:100%;margin-top:6px;min-height:46px;padding:10px 14px;border:1px solid #b9b7d3;border-radius:12px;background:#fff;color:#152d60;font-family:inherit;font-size:16px;font-weight:400;line-height:1.45}
+.pa .emp-campo:focus-visible{outline:3px solid #27747b;outline-offset:1px}
+@media (max-width:900px){.pa .emp-datos{grid-template-columns:1fr 1fr}}
+.pa .emp>*{min-width:0}
+.pa .emp h1{font-size:clamp(26px,3vw,34px);line-height:1.15}
+.pa .emp .tbs{max-width:100%;overflow-x:auto;scrollbar-width:none}
+.pa .emp .tbs>.tt{flex:none}
+.pa .emp-form button[type=submit]{align-self:flex-start;justify-self:start;width:auto}

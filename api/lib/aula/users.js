@@ -13,8 +13,8 @@ import { applyStandingAssignments } from './enrollments.js';
 
 const has = (body, key) => Object.prototype.hasOwnProperty.call(body, key);
 const MAX_IMPORT_ROWS = 2000;
-const roleNoun = (role) => (role === 'admin' ? 'administración' : role === 'docente' ? 'docencia' : 'participante');
-const roleName = (role) => (role === 'admin' ? 'administrador' : role === 'docente' ? 'docente' : 'participante');
+const roleNoun = (role) => (role === 'admin' ? 'administración' : role === 'docente' ? 'docencia' : role === 'empresa' ? 'administración de empresa' : 'participante');
+const roleName = (role) => (role === 'admin' ? 'administrador' : role === 'docente' ? 'docente' : role === 'empresa' ? 'administrador de empresa' : 'participante');
 
 export function readUser(body = {}, { partial = false } = {}) {
   const out = {};
@@ -22,7 +22,7 @@ export function readUser(body = {}, { partial = false } = {}) {
   if (!partial || has(body, 'lastName')) out.lastName = str(body.lastName, 'lastName', 'El apellido', { max: 80, optional: true }) || '';
   if (!partial || has(body, 'email')) out.email = emailField(body.email);
   if (!partial || has(body, 'jobTitle')) out.jobTitle = str(body.jobTitle, 'jobTitle', 'El cargo', { max: 120, optional: true });
-  if (!partial || has(body, 'role')) out.role = oneOf(body.role ?? 'participant', 'role', 'El rol', ['participant', 'admin', 'docente']);
+  if (!partial || has(body, 'role')) out.role = oneOf(body.role ?? 'participant', 'role', 'El rol', ['participant', 'admin', 'docente', 'empresa']);
   if (!partial || has(body, 'companyId')) {
     out.companyId = body.companyId === null || body.companyId === undefined || body.companyId === '' ? null : Number(body.companyId);
     if (out.companyId !== null && !(out.companyId > 0)) throw badRequest('La empresa no es válida.', { field: 'companyId' });
@@ -80,7 +80,7 @@ export async function listUsers(db, query) {
       OR (u.first_name || ' ' || u.last_name) ILIKE ${p} OR u.crm_code ILIKE ${p}
       OR EXISTS (SELECT 1 FROM unnest(u.crm_tags) tag WHERE tag ILIKE ${p}))`);
   }
-  if (['participant', 'admin', 'docente'].includes(query.role)) w.and(`u.role = ${w.param(query.role)}`);
+  if (['participant', 'admin', 'docente', 'empresa'].includes(query.role)) w.and(`u.role = ${w.param(query.role)}`);
   if (['invited', 'active', 'suspended'].includes(query.status)) w.and(`u.status = ${w.param(query.status)}`);
   if (query.segmento?.trim()) w.and(`u.segmento = ${w.param(query.segmento.trim())}`);
   if (query.tag?.trim()) w.and(`EXISTS (SELECT 1 FROM unnest(u.crm_tags) tag WHERE tag = ${w.param(query.tag.trim())})`);
@@ -151,6 +151,9 @@ export async function createUser(db, input, { groupIds = [], invite = true, acto
   if (input.role === 'docente' && (input.companyId || groupIds.length)) {
     throw badRequest('Los docentes no se asocian a una empresa ni a grupos de participantes.');
   }
+  if (input.role === 'empresa' && !input.companyId) {
+    throw badRequest('Quien administra una empresa cliente tiene que estar asociado a esa empresa.', { field: 'companyId' });
+  }
   const prepared = [];
   const user = await db.tx(async (tx) => {
     await assertCompany(tx, input.companyId);
@@ -211,6 +214,9 @@ export async function updateUser(db, id, input, { actor, ip, now = new Date() })
     }
     if (nextRole === 'docente' && nextCompany) {
       throw badRequest('Los docentes no se asocian a una empresa cliente.', { field: 'companyId' });
+    }
+    if (nextRole === 'empresa' && !nextCompany) {
+      throw badRequest('Quien administra una empresa cliente tiene que estar asociado a esa empresa.', { field: 'companyId' });
     }
     if ('companyId' in input) await assertCompany(tx, input.companyId);
 
