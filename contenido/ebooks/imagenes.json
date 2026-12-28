@@ -1,4 +1,52 @@
 {
+  "/img/ebooks/revista/acv-tac-hemorragia-cerebral.webp": {
+    "alto": 372,
+    "ancho": 688,
+    "archivo": "gr1.jpg",
+    "credito": {
+      "fuente": "Richmond J, Quarles J, Talati S, et al. Acad Pathol. 2025;12(1):100165, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.acpath.2025.100165"
+    },
+    "pmcid": "PMC11889578",
+    "recorte": "0,0,688,372"
+  },
+  "/img/ebooks/revista/acv-tac-infarto-cerebral.webp": {
+    "alto": 1190,
+    "ancho": 1000,
+    "archivo": "uaag034f1.webp",
+    "credito": {
+      "fuente": "Chenouni S, Adjou N, Kettani NEC, et al. BJR Case Rep. 2026;12(4):uaag034, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1093/bjrcr/uaag034"
+    },
+    "pmcid": "PMC13544956",
+    "recorte": null
+  },
+  "/img/ebooks/revista/apnea-cpap-esquema.webp": {
+    "alto": 304,
+    "ancho": 292,
+    "archivo": "biomedicines-14-01263-g005.jpg",
+    "credito": {
+      "fuente": "Alber BR, Cheung EC, Russo R, et al. Biomedicines. 2026;14(6):1263, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/biomedicines14061263"
+    },
+    "pmcid": "PMC13297110",
+    "recorte": "498,98,790,402"
+  },
+  "/img/ebooks/revista/apnea-via-aerea-normal-y-cerrada.webp": {
+    "alto": 480,
+    "ancho": 1400,
+    "archivo": "life-16-01658-g002.webp",
+    "credito": {
+      "fuente": "Rupp J, Heese E, Monegro AF. Life (Basel). 2026;16(10):1658, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/life16101658"
+    },
+    "pmcid": "PMC13706037",
+    "recorte": "0,0,1600,548"
+  },
   "/img/ebooks/revista/artritis-ecografia-doppler-muneca.webp": {
     "alto": 376,
     "ancho": 658,
@@ -35,6 +83,30 @@
     "pmcid": "PMC11355058",
     "recorte": null
   },
+  "/img/ebooks/revista/calculos-renales-piedras-aspecto.webp": {
+    "alto": 190,
+    "ancho": 515,
+    "archivo": "healthcare-11-00002-g001.jpg",
+    "credito": {
+      "fuente": "Letavernier E, Bazin D, Daudon M. Healthcare (Basel). 2022;11(1):2, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/healthcare11010002"
+    },
+    "pmcid": "PMC9818792",
+    "recorte": "0,0,515,190"
+  },
+  "/img/ebooks/revista/calculos-renales-tac-ureter-hidronefrosis.webp": {
+    "alto": 183,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000104362-i02.jpg",
+    "credito": {
+      "fuente": "Dorter M, Eid A, Darwish Saad N. Cureus. 2026;18(2):e104362, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.104362"
+    },
+    "pmcid": "PMC12949641",
+    "recorte": null
+  },
   "/img/ebooks/revista/capecitabina-sindrome-mano-pie.webp": {
     "alto": 321,
     "ancho": 716,
@@ -45,6 +117,30 @@
       "url": "https://doi.org/10.1016/j.abd.2022.05.004"
     },
     "pmcid": "PMC10173070",
+    "recorte": null
+  },
+  "/img/ebooks/revista/colesterol-arteria-coronaria-obstruida.webp": {
+    "alto": 359,
+    "ancho": 705,
+    "archivo": "diagnostics-14-02115-g002.jpg",
+    "credito": {
+      "fuente": "D’Abbronzo G, Franco R, Salzillo C, et al. Diagnostics (Basel). 2024;14(19):2115, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diagnostics14192115"
+    },
+    "pmcid": "PMC11482547",
+    "recorte": "60,482,765,841"
+  },
+  "/img/ebooks/revista/colesterol-placa-formacion-esquema.webp": {
+    "alto": 565,
+    "ancho": 732,
+    "archivo": "biomedicines-09-00418-g001.jpg",
+    "credito": {
+      "fuente": "Cismaru G, Serban T, Tirpe A. Biomedicines. 2021;9(4):418, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/biomedicines9040418"
+    },
+    "pmcid": "PMC8070406",
     "recorte": null
   },
   "/img/ebooks/revista/colon-cancer-ciego-colonoscopia.webp": {
@@ -71,6 +167,30 @@
     "pmcid": "PMC13305575",
     "recorte": null
   },
+  "/img/ebooks/revista/coronaria-angiografia-obstruccion.webp": {
+    "alto": 1382,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000116060-i04.webp",
+    "credito": {
+      "fuente": "Chamma AG, Saliba W, Chamma L. Cureus. 2026;18(9):e116060, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.116060"
+    },
+    "pmcid": "PMC13653720",
+    "recorte": null
+  },
+  "/img/ebooks/revista/coronaria-angiografia-tras-stent.webp": {
+    "alto": 1414,
+    "ancho": 1400,
+    "archivo": "cureus-0018-00000116060-i05.webp",
+    "credito": {
+      "fuente": "Chamma AG, Saliba W, Chamma L. Cureus. 2026;18(9):e116060, figura 5",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.116060"
+    },
+    "pmcid": "PMC13653720",
+    "recorte": null
+  },
   "/img/ebooks/revista/diabetes-pie-ulcera-plantar.webp": {
     "alto": 852,
     "ancho": 575,
@@ -94,6 +214,18 @@
     },
     "pmcid": "PMC9800497",
     "recorte": "2,288,344,570"
+  },
+  "/img/ebooks/revista/diabetes-tipo-1-islotes-perdida-de-insulina.webp": {
+    "alto": 137,
+    "ancho": 709,
+    "archivo": "CJP2-5-248-g001.jpg",
+    "credito": {
+      "fuente": "Seiron P, Wiberg A, Kuric E, et al. J Pathol Clin Res. 2019;5(4):248–55, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1002/cjp2.140"
+    },
+    "pmcid": "PMC6817830",
+    "recorte": null
   },
   "/img/ebooks/revista/duodeno-normal-y-celiaquia-en-tiroiditis.webp": {
     "alto": 600,
@@ -143,6 +275,30 @@
     "pmcid": "PMC12916819",
     "recorte": null
   },
+  "/img/ebooks/revista/fibrilacion-auricular-electrocardiograma.webp": {
+    "alto": 213,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000081160-i01.jpg",
+    "credito": {
+      "fuente": "Walter Sandosam EE, Othman MK, Saravanan K, et al. Cureus. 2025;17(3):e81160, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.81160"
+    },
+    "pmcid": "PMC12020777",
+    "recorte": null
+  },
+  "/img/ebooks/revista/fibrilacion-auricular-trombo-orejuela.webp": {
+    "alto": 457,
+    "ancho": 750,
+    "archivo": "cureus-0017-00000094430-i01.jpg",
+    "credito": {
+      "fuente": "Hoang VTA, Dinh HTT, Lam VS, et al. Cureus. 2025;17(10):e94430, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.94430"
+    },
+    "pmcid": "PMC12614873",
+    "recorte": null
+  },
   "/img/ebooks/revista/hemofilia-radiografia-tobillo-artropatia.webp": {
     "alto": 814,
     "ancho": 600,
@@ -190,6 +346,30 @@
     },
     "pmcid": "PMC12387026",
     "recorte": null
+  },
+  "/img/ebooks/revista/higado-graso-biopsia-esteatosis.webp": {
+    "alto": 540,
+    "ancho": 712,
+    "archivo": "ijms-26-07729-g012.jpg",
+    "credito": {
+      "fuente": "Choi JH. Int J Mol Sci. 2025;26(16):7729, figura 12",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijms26167729"
+    },
+    "pmcid": "PMC12387026",
+    "recorte": null
+  },
+  "/img/ebooks/revista/higado-graso-ecografia-grados.webp": {
+    "alto": 132,
+    "ancho": 709,
+    "archivo": "AJUM-27-179-g002.jpg",
+    "credito": {
+      "fuente": "Tan ZX, Mehta B, Kusel K, et al. Australas J Ultrasound Med. 2024;27(3):179–88, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1002/ajum.12381"
+    },
+    "pmcid": "PMC11423484",
+    "recorte": "0,0,709,132"
   },
   "/img/ebooks/revista/higado-tras-te-para-adelgazar-con-camellia.webp": {
     "alto": 286,
@@ -251,6 +431,30 @@
     "pmcid": "PMC2661077",
     "recorte": null
   },
+  "/img/ebooks/revista/infeccion-urinaria-via-ascendente.webp": {
+    "alto": 736,
+    "ancho": 720,
+    "archivo": "jcm-13-00315-g001.jpg",
+    "credito": {
+      "fuente": "Dickson K, Zhou J, Lehmann C. J Clin Med. 2024;13(2):315, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/jcm13020315"
+    },
+    "pmcid": "PMC10816374",
+    "recorte": null
+  },
+  "/img/ebooks/revista/infeccion-urinaria-vias-altas-y-bajas.webp": {
+    "alto": 395,
+    "ancho": 733,
+    "archivo": "pathogens-12-00623-g001.jpg",
+    "credito": {
+      "fuente": "Mancuso G, Midiri A, Gerace E, et al. Pathogens. 2023;12(4):623, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/pathogens12040623"
+    },
+    "pmcid": "PMC10145414",
+    "recorte": null
+  },
   "/img/ebooks/revista/insuficiencia-cardiaca-ecocardiograma.webp": {
     "alto": 573,
     "ancho": 750,
@@ -275,6 +479,18 @@
     "pmcid": "PMC13152034",
     "recorte": "0,0,750,710"
   },
+  "/img/ebooks/revista/insulina-inyeccion-subcutanea-esquema.webp": {
+    "alto": 1053,
+    "ancho": 1400,
+    "archivo": "IDRD_A_2719057_F0006_C.webp",
+    "credito": {
+      "fuente": "Desai M, Candiotti K, Pinkhasov A, et al. Drug Deliv. 2026;33(1):2719057, figura 6",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1080/10717544.2026.2719057"
+    },
+    "pmcid": "PMC13523121",
+    "recorte": null
+  },
   "/img/ebooks/revista/linfoma-no-hodgkin-pet-tc.webp": {
     "alto": 3136,
     "ancho": 1400,
@@ -298,6 +514,30 @@
     },
     "pmcid": "PMC3866831",
     "recorte": "0,20,600,552"
+  },
+  "/img/ebooks/revista/lupus-eritema-en-alas-de-mariposa.webp": {
+    "alto": 145,
+    "ancho": 334,
+    "archivo": "AD2012-834291.001.jpg",
+    "credito": {
+      "fuente": "Uva L, Miguel D, Pinheiro C, et al. Autoimmune Dis. 2012;2012:834291, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.1155/2012/834291"
+    },
+    "pmcid": "PMC3410306",
+    "recorte": "138,243,472,388"
+  },
+  "/img/ebooks/revista/lupus-lesiones-por-el-sol-en-la-mano.webp": {
+    "alto": 848,
+    "ancho": 600,
+    "archivo": "AD2012-834291.002.jpg",
+    "credito": {
+      "fuente": "Uva L, Miguel D, Pinheiro C, et al. Autoimmune Dis. 2012;2012:834291, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.1155/2012/834291"
+    },
+    "pmcid": "PMC3410306",
+    "recorte": null
   },
   "/img/ebooks/revista/mama-ecografia-masa.webp": {
     "alto": 1024,
@@ -347,6 +587,102 @@
     "pmcid": "PMC12648541",
     "recorte": null
   },
+  "/img/ebooks/revista/migrana-aura-visual-simulacion.webp": {
+    "alto": 254,
+    "ancho": 775,
+    "archivo": "diagnostics-13-00252-g002.jpg",
+    "credito": {
+      "fuente": "Barral E, Martins Silva E, García-Azorín D, et al. Diagnostics (Basel). 2023;13(2):252, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diagnostics13020252"
+    },
+    "pmcid": "PMC9857878",
+    "recorte": "0,0,775,254"
+  },
+  "/img/ebooks/revista/migrana-nervio-trigemino-esquema.webp": {
+    "alto": 223,
+    "ancho": 213,
+    "archivo": "fnmol-17-1355281-g001.jpg",
+    "credito": {
+      "fuente": "Frimpong-Manson K, Ortiz YT, McMahon LR, et al. Front Mol Neurosci. 2024;17:1355281, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fnmol.2024.1355281"
+    },
+    "pmcid": "PMC10933035",
+    "recorte": "0,262,213,485"
+  },
+  "/img/ebooks/revista/nariz-mucosa-normal-e-inflamada.webp": {
+    "alto": 523,
+    "ancho": 1400,
+    "archivo": "fimmu-17-1969392-g001.webp",
+    "credito": {
+      "fuente": "Gelardi M. Front Immunol. 2026;17:1969392, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fimmu.2026.1969392"
+    },
+    "pmcid": "PMC13643269",
+    "recorte": "0,605,1600,1203"
+  },
+  "/img/ebooks/revista/obesidad-grasa-visceral-tac.webp": {
+    "alto": 252,
+    "ancho": 708,
+    "archivo": "fnut-09-871697-g0001.jpg",
+    "credito": {
+      "fuente": "Kong M, Xu M, Zhou Y, et al. Front Nutr. 2022;9:871697, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fnut.2022.871697"
+    },
+    "pmcid": "PMC9082940",
+    "recorte": null
+  },
+  "/img/ebooks/revista/obesidad-manga-gastrica-esquema.webp": {
+    "alto": 750,
+    "ancho": 750,
+    "archivo": "cureus-0014-00000025762-i01.jpg",
+    "credito": {
+      "fuente": "Chacon D, Bernardino T, Geraghty F, et al. Cureus. 2022;14(6):e25762, figura 1",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.25762"
+    },
+    "pmcid": "PMC9270090",
+    "recorte": null
+  },
+  "/img/ebooks/revista/osteoporosis-hueso-trabecular-62-y-92-anos.webp": {
+    "alto": 1188,
+    "ancho": 600,
+    "archivo": "IJE2013-213234.003.jpg",
+    "credito": {
+      "fuente": "Chen H, Zhou X, Fujita H, et al. Int J Endocrinol. 2013;2013:213234, figura 3",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.1155/2013/213234"
+    },
+    "pmcid": "PMC3614119",
+    "recorte": "0,1273,600,2461"
+  },
+  "/img/ebooks/revista/osteoporosis-vertebras-aplastadas-resonancia.webp": {
+    "alto": 364,
+    "ancho": 468,
+    "archivo": "cureus-0015-00000038585-i02.jpg",
+    "credito": {
+      "fuente": "Ng GSN, Lee LYK, Chu ECP. Cureus. 2023;15(5):e38585, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.7759/cureus.38585"
+    },
+    "pmcid": "PMC10162351",
+    "recorte": "280,2,748,366"
+  },
+  "/img/ebooks/revista/pancreas-islotes-y-celulas-beta-esquema.webp": {
+    "alto": 357,
+    "ancho": 366,
+    "archivo": "ijms-22-06403-g002.jpg",
+    "credito": {
+      "fuente": "Rahman MS, Hossain KS, Das S, et al. Int J Mol Sci. 2021;22(12):6403, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijms22126403"
+    },
+    "pmcid": "PMC8232639",
+    "recorte": "5,15,371,372"
+  },
   "/img/ebooks/revista/paratiroides-en-ecografia-antes-de-tiroidectomia.webp": {
     "alto": 561,
     "ancho": 800,
@@ -357,6 +693,18 @@
       "url": "https://doi.org/10.1097/MD.0000000000016020"
     },
     "pmcid": "PMC6587641",
+    "recorte": null
+  },
+  "/img/ebooks/revista/prediabetes-glucosa-entra-a-la-celula.webp": {
+    "alto": 567,
+    "ancho": 799,
+    "archivo": "ijms-26-07568-g001.jpg",
+    "credito": {
+      "fuente": "Drobiova H, Alhamar G, Ahmad R, et al. Int J Mol Sci. 2025;26(15):7568, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/ijms26157568"
+    },
+    "pmcid": "PMC12347429",
     "recorte": null
   },
   "/img/ebooks/revista/prostata-biopsia-fusion-resonancia.webp": {
@@ -371,6 +719,30 @@
     "pmcid": "PMC11634337",
     "recorte": "0,0,701,392"
   },
+  "/img/ebooks/revista/psoriasis-placa-en-el-codo.webp": {
+    "alto": 448,
+    "ancho": 286,
+    "archivo": "gr4.jpg",
+    "credito": {
+      "fuente": "Costa A, Romiti R. An Bras Dermatol. 2026;101(3):501365, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.abd.2026.501365"
+    },
+    "pmcid": "PMC13202572",
+    "recorte": "0,0,286,448"
+  },
+  "/img/ebooks/revista/psoriasis-placas-en-piel-clara-y-oscura.webp": {
+    "alto": 484,
+    "ancho": 670,
+    "archivo": "gr3.jpg",
+    "credito": {
+      "fuente": "Costa A, Romiti R. An Bras Dermatol. 2026;101(3):501365, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1016/j.abd.2026.501365"
+    },
+    "pmcid": "PMC13202572",
+    "recorte": null
+  },
   "/img/ebooks/revista/pulmon-nodulo-tac-pet.webp": {
     "alto": 1361,
     "ancho": 880,
@@ -382,6 +754,18 @@
     },
     "pmcid": "PMC8527755",
     "recorte": "0,0,880,1361"
+  },
+  "/img/ebooks/revista/rinitis-prueba-cutanea-alergia.webp": {
+    "alto": 199,
+    "ancho": 600,
+    "archivo": "2045-7022-3-3-1.jpg",
+    "credito": {
+      "fuente": "Heinzerling L, Mari A, Bergmann KC, et al. Clin Transl Allergy. 2013;3:3, figura 1",
+      "licencia": "CC BY 2.0",
+      "url": "https://doi.org/10.1186/2045-7022-3-3"
+    },
+    "pmcid": "PMC3565910",
+    "recorte": null
   },
   "/img/ebooks/revista/rinon-anatomia-esquema.webp": {
     "alto": 392,

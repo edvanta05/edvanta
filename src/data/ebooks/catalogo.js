@@ -8842,7 +8842,7 @@ export const EBOOKS = [
     "coleccion": "cuidar-mi-corazon",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre el colesterol alto: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre el colesterol alto: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -8865,13 +8865,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/colesterol-alto-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 18,
+    "paginas": 20,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 2,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 4,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -8896,7 +8896,7 @@ export const EBOOKS = [
     "coleccion": "cuidar-mi-corazon",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la enfermedad coronaria: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la enfermedad coronaria: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -8919,13 +8919,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/enfermedad-coronaria-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 18,
+    "paginas": 20,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 2,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 4,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -8950,7 +8950,7 @@ export const EBOOKS = [
     "coleccion": "cuidar-mi-corazon",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre el accidente cerebrovascular: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre el accidente cerebrovascular: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -8973,13 +8973,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/accidente-cerebrovascular-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 19,
+    "paginas": 21,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 1,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 3,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -9004,7 +9004,7 @@ export const EBOOKS = [
     "coleccion": "cuidar-mi-corazon",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la fibrilación auricular: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la fibrilación auricular: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -9027,13 +9027,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/fibrilacion-auricular-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 18,
+    "paginas": 20,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 2,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 4,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -9058,7 +9058,7 @@ export const EBOOKS = [
     "coleccion": "enfermedades-cronicas-y-alto-costo",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre el lupus: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre el lupus: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -9081,13 +9081,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/lupus-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 18,
+    "paginas": 20,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 2,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 4,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -9112,7 +9112,7 @@ export const EBOOKS = [
     "coleccion": "enfermedades-cronicas-y-alto-costo",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la psoriasis: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la psoriasis: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -9135,13 +9135,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/psoriasis-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 18,
+    "paginas": 21,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 2,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 3,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -9166,7 +9166,7 @@ export const EBOOKS = [
     "coleccion": "huesos-fuertes",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la osteoporosis: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la osteoporosis: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -9189,13 +9189,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/osteoporosis-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 18,
+    "paginas": 21,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 2,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 3,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -9220,7 +9220,7 @@ export const EBOOKS = [
     "coleccion": "cabeza-y-sistema-nervioso",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la migraña: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la migraña: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -9243,13 +9243,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/migrana-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 19,
+    "paginas": 20,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 1,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 4,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -9274,7 +9274,7 @@ export const EBOOKS = [
     "coleccion": "respirar-mejor",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la rinitis alérgica: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la rinitis alérgica: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -9297,13 +9297,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/rinitis-alergica-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 3,
-    "paginas": 18,
+    "paginas": 20,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 2,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 4,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -9328,7 +9328,7 @@ export const EBOOKS = [
     "coleccion": "respirar-mejor",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la apnea del sueño: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la apnea del sueño: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -9351,13 +9351,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/apnea-del-sueno-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 18,
+    "paginas": 20,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 2,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 4,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -9382,7 +9382,7 @@ export const EBOOKS = [
     "coleccion": "cuidar-mis-rinones",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre el cálculo renal: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre el cálculo renal: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -9405,13 +9405,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/calculos-renales-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 19,
+    "paginas": 21,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 1,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 3,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -9436,7 +9436,7 @@ export const EBOOKS = [
     "coleccion": "cuidar-mis-rinones",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la infección urinaria: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la infección urinaria: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -9459,13 +9459,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/infeccion-urinaria-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 19,
+    "paginas": 21,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 1,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 3,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -9490,7 +9490,7 @@ export const EBOOKS = [
     "coleccion": "vivir-con-diabetes",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la diabetes tipo 1: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la diabetes tipo 1: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -9513,13 +9513,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/diabetes-tipo-1-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 19,
+    "paginas": 21,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 1,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 3,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -9544,7 +9544,7 @@ export const EBOOKS = [
     "coleccion": "vivir-con-diabetes",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la prediabetes: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la prediabetes: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -9567,13 +9567,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/prediabetes-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 18,
+    "paginas": 20,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 2,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 4,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -9598,7 +9598,7 @@ export const EBOOKS = [
     "coleccion": "vivir-con-diabetes",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la obesidad: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la obesidad: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -9621,13 +9621,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/obesidad-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 19,
+    "paginas": 21,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 1,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 3,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -9652,7 +9652,7 @@ export const EBOOKS = [
     "coleccion": "vivir-con-diabetes",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre el hígado graso: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre el hígado graso: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -9675,13 +9675,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/higado-graso-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 18,
+    "paginas": 20,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 2,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 4,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,

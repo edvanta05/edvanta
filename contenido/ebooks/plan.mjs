@@ -169,22 +169,7 @@ export const PRECIOS = {
  * aquí cuando sus imágenes entren en imagenes-pacientes.mjs.
  */
 export const SIN_ILUSTRAR = [
-  'colesterol-alto-guia-para-pacientes',
-  'enfermedad-coronaria-guia-para-pacientes',
-  'accidente-cerebrovascular-guia-para-pacientes',
-  'fibrilacion-auricular-guia-para-pacientes',
-  'lupus-guia-para-pacientes',
-  'psoriasis-guia-para-pacientes',
-  'osteoporosis-guia-para-pacientes',
-  'migrana-guia-para-pacientes',
-  'rinitis-alergica-guia-para-pacientes',
-  'apnea-del-sueno-guia-para-pacientes',
-  'calculos-renales-guia-para-pacientes',
-  'infeccion-urinaria-guia-para-pacientes',
-  'diabetes-tipo-1-guia-para-pacientes',
-  'prediabetes-guia-para-pacientes',
-  'obesidad-guia-para-pacientes',
-  'higado-graso-guia-para-pacientes',
+
 ];
 
 export const APROBACION_EBOOKS = {
