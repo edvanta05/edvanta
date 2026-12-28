@@ -145,6 +145,17 @@ Campos extra del paquete sembrado:
 Hoy hay uno: `liratida-pharmarket.json`, el entrenamiento LIRATIDA® de la
 fuerza comercial de Pharmarket (6 unidades, 22 clases, con la unidad del Plan de Marketing 2027).
 
+### Publicar un contenido nuevo de un paquete ya sembrado
+
+Editar el JSON no cambia un curso que ya se sembró. Para que la API publique
+la versión nueva sola, sube `"revision"` en el paquete (2, 3…) y fusiona a
+`main`. En el siguiente arranque la API importa y publica la revisión como
+curso nuevo, y el curso anterior con el mismo título en la misma empresa le
+pasa sus asignaciones y queda archivado: lo mismo que «Importar paquete» y
+«Publicar» en el panel. Cada revisión se aplica una sola vez (fila
+`<clave>@revision-N` en `aula_paquetes_sembrados`, con el error si falló).
+El avance de quien ya había empezado no pasa al curso nuevo.
+
 ## Empresas por dominio de correo
 
 Una empresa puede declarar los dominios de su correo corporativo (ficha

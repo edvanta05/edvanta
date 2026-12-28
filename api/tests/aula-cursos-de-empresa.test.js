@@ -7,7 +7,7 @@
  * de uso institucional (403 «curso_institucional»).
  */
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
-import { mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { seedUser, startTestApp } from './helpers.js';
@@ -238,5 +238,47 @@ describe('acceso por el dominio del correo', () => {
     const s2 = t.client();
     await s2.login(solo.email, solo.password);
     expect((await s2.get('/me/institucion')).data).toEqual({ institucion: null });
+  });
+});
+
+describe('revisión nueva de un paquete ya sembrado', () => {
+  it('se publica sola, reemplaza al curso anterior, conserva las asignaciones y se aplica una vez', async () => {
+    const dir = await mkdtemp(path.join(tmpdir(), 'revision-'));
+    try {
+      const paquete = JSON.parse(await readFile(path.join(DIR_PAQUETES, 'liratida-pharmarket.json'), 'utf8'));
+      const p = await seedUser(t.db, { email: 'prueba.revision@pharmarket.co' });
+      await t.db.query('UPDATE aula_users SET company_id = $2 WHERE id = $1', [p.id, empresaId]);
+      await t.db.query(
+        "INSERT INTO aula_assignments (course_id, target_type, user_id, created_at) VALUES ($1, 'usuario', $2, NOW())",
+        [curso.id, p.id],
+      );
+      await writeFile(path.join(dir, 'liratida-pharmarket.json'), JSON.stringify({ ...paquete, revision: (paquete.revision || 1) + 1 }));
+
+      const hechos = await sembrarPaquetes(t.db, { dir });
+      const { rows: [r3] } = await t.db.query("SELECT error FROM aula_paquetes_sembrados WHERE clave = 'liratida-pharmarket@revision-3'");
+      expect(r3?.error ?? null).toBeNull();
+      expect(hechos).toHaveLength(1);
+      const nuevo = hechos[0];
+      expect(nuevo).toMatchObject({ clave: 'liratida-pharmarket', companyId: empresaId, reemplazos: [Number(curso.id)] });
+      expect(Number(nuevo.courseId)).not.toBe(Number(curso.id));
+
+      const { rows: estados } = await t.db.query(
+        'SELECT id, status FROM aula_courses WHERE company_id = $1 AND deleted_at IS NULL ORDER BY id', [empresaId],
+      );
+      expect(estados.map((x) => [Number(x.id), x.status])).toEqual([[Number(curso.id), 'archivado'], [Number(nuevo.courseId), 'publicado']]);
+      const { rows: destinos } = await t.db.query(
+        'SELECT target_type, user_id FROM aula_assignments WHERE course_id = $1 AND revoked_at IS NULL ORDER BY target_type', [nuevo.courseId],
+      );
+      expect(destinos.map((x) => x.target_type)).toEqual(['empresa', 'usuario']);
+      const { rows: [fila] } = await t.db.query("SELECT course_id FROM aula_paquetes_sembrados WHERE clave = 'liratida-pharmarket'");
+      expect(Number(fila.course_id)).toBe(Number(nuevo.courseId));
+
+      // El siguiente arranque no la vuelve a aplicar.
+      expect(await sembrarPaquetes(t.db, { dir })).toEqual([]);
+      const { rows: [{ n }] } = await t.db.query('SELECT count(*)::int AS n FROM aula_courses WHERE company_id = $1', [empresaId]);
+      expect(n).toBe(2);
+    } finally {
+      await rm(dir, { recursive: true, force: true });
+    }
   });
 });

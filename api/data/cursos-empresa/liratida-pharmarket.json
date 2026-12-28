@@ -2,6 +2,7 @@
  "formato": "edvanta-paquete-curso",
  "version": 1,
  "clave": "liratida-pharmarket",
+ "revision": 2,
  "empresa": {
   "nombre": "Pharmarket AI S.A.S.",
   "dominios": [
