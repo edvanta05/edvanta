@@ -26,12 +26,16 @@
  * «Publicar». Cada revisión se aplica una sola vez (fila «<clave>@revision-N»).
  *
  * Los paquetes del repositorio son públicos: aquí no van archivos, y un
- * curso de marca solo entra si la empresa lo autoriza.
+ * curso de marca solo entra si la empresa lo autoriza. Un paquete sí puede
+ * declarar archivos opcionales (los PDF de la empresa): si ya se subieron al
+ * aula con «Importar paquete» para un curso con el mismo título, el curso
+ * sembrado los reutiliza en sus clases (archivosYaSubidos). Si no, esos
+ * bloques se dejan por fuera, como en el panel.
  */
 import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { one } from './db.js';
+import { many, one } from './db.js';
 import { importarPaquete } from './importar-paquete.js';
 import { publishCourse } from './courses.js';
 import { createAssignment } from './enrollments.js';
@@ -42,6 +46,48 @@ export const DIR_PAQUETES = path.join(path.dirname(fileURLToPath(import.meta.url
 // El arranque actúa como administración del aula, sin persona detrás (bitácora sin autor).
 const SISTEMA = { id: null, email: null, role: 'admin' };
 const CLAVE = /^[a-z0-9][a-z0-9-]{0,79}$/;
+
+// «LIRATIDA® · Tríptico (1).PDF» → «liratida® · tríptico.pdf»: la copia que
+// baja de Drive con « (1)» es el mismo archivo.
+const nombreBase = (n) => String(n || '').normalize('NFC').toLowerCase()
+  .replace(/\s+\(\d+\)(?=\.[a-z0-9]+$)/, '').replace(/\s+/g, ' ').trim();
+
+/**
+ * Clave → id de los archivos del paquete que ya están en el aula: subidos
+ * con «Importar paquete» para un curso de empresa con el mismo título (aunque
+ * ese curso ya esté archivado). Se busca por el nombre del archivo y por sus
+ * nombres alternativos ("buscar"); gana el subido más recientemente.
+ */
+export async function archivosYaSubidos(db, paquete) {
+  const declarados = (Array.isArray(paquete?.archivos) ? paquete.archivos : []).filter((a) => a && a.clave);
+  const titulo = String(paquete?.curso?.title || '').trim();
+  if (!declarados.length || !titulo) return {};
+  const filas = await many(
+    db,
+    `SELECT DISTINCT f.id, f.original_name
+       FROM aula_files f
+       JOIN aula_block_files bf ON bf.file_id = f.id
+       JOIN aula_lesson_blocks b ON b.id = bf.block_id
+       JOIN aula_lessons l ON l.id = b.lesson_id
+       JOIN aula_courses c ON c.id = l.course_id
+      WHERE c.kind = 'empresa' AND lower(btrim(c.title)) = lower($1)
+        AND f.purpose = 'contenido' AND f.status = 'listo' AND f.deleted_at IS NULL
+      ORDER BY f.id DESC`,
+    [titulo],
+  );
+  const porNombre = new Map();
+  for (const f of filas) {
+    const n = nombreBase(f.original_name);
+    if (!porNombre.has(n)) porNombre.set(n, Number(f.id));
+  }
+  const out = {};
+  for (const a of declarados) {
+    const nombres = [a.nombre, ...(Array.isArray(a.buscar) ? a.buscar : [])].map(nombreBase);
+    const ids = nombres.map((n) => porNombre.get(n)).filter(Boolean);
+    if (ids.length) out[a.clave] = Math.max(...ids);
+  }
+  return out;
+}
 
 /** La revisión del paquete (2 en adelante), o null si es la primera. */
 const revisionDe = (paquete) => (Number.isInteger(paquete?.revision) && paquete.revision > 1 ? paquete.revision : null);
@@ -61,7 +107,8 @@ export async function sembrarPaquete(tx, paquete, { now = new Date(), revision =
   }
   const dominios = leerDominios(paquete.empresa?.dominios, 'empresa.dominios');
   const ctx = { actor: SISTEMA, ip: null, now };
-  const { course, resumen } = await importarPaquete(tx, paquete, { archivos: {} }, ctx);
+  const archivos = await archivosYaSubidos(tx, paquete);
+  const { course, resumen } = await importarPaquete(tx, paquete, { archivos }, ctx);
 
   if (dominios.length) {
     await tx.query(

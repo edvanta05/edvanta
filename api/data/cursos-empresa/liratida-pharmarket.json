@@ -2,7 +2,7 @@
  "formato": "edvanta-paquete-curso",
  "version": 1,
  "clave": "liratida-pharmarket",
- "revision": 2,
+ "revision": 3,
  "empresa": {
   "nombre": "Pharmarket AI S.A.S.",
   "dominios": [
@@ -46,7 +46,62 @@
   "maxAttempts": 3,
   "sequential": true
  },
- "archivos": [],
+ "archivos": [
+  {
+   "clave": "ficha-tecnica",
+   "nombre": "SmPC_Liratide.pdf",
+   "opcional": true
+  },
+  {
+   "clave": "ficha-comercial-completa",
+   "nombre": "LIRATIDA® · Ficha comercial completa (9 páginas).pdf",
+   "opcional": true
+  },
+  {
+   "clave": "ficha-resumida",
+   "nombre": "LIRATIDA® · Ficha resumida (4 páginas).pdf",
+   "opcional": true
+  },
+  {
+   "clave": "ficha-comercial-v1",
+   "nombre": "LIRATIDA® · Ficha comercial.pdf",
+   "opcional": true
+  },
+  {
+   "clave": "triptico",
+   "nombre": "LIRATIDA® · Tríptico.pdf",
+   "opcional": true
+  },
+  {
+   "clave": "dialogo-visita",
+   "nombre": "Dialogo de visita - LIRATIDA - PM-CO-000016.pdf",
+   "opcional": true
+  },
+  {
+   "clave": "cartilla-farmacologia",
+   "nombre": "LIRATIDA® · Cartilla de capacitación · Farmacología y mecanismo de acción.pdf",
+   "opcional": true,
+   "buscar": [
+    "LIRATIDA® · Farmacología y mecanismo de acción · Participantes.pdf"
+   ]
+  },
+  {
+   "clave": "cartilla-medicina-interna",
+   "nombre": "LIRATIDA® · Cartilla de capacitación · Medicina interna.pdf",
+   "opcional": true,
+   "buscar": [
+    "LIRATIDA® · Medicina interna · Participantes.pdf"
+   ]
+  },
+  {
+   "clave": "cartilla-cadena-frio",
+   "nombre": "LIRATIDA® · Cartilla de capacitación · Cadena de frío y logística.pdf",
+   "opcional": true,
+   "buscar": [
+    "LIRATIDA® · Cadena de frío y logística · Participantes.pdf"
+   ]
+  }
+ ],
  "unidades": [
   {
    "title": "Unidad 1 · Fundamentos de LIRATIDA®: producto, farmacología y reglas de comunicación",
@@ -535,6 +590,24 @@
          }
         ]
        }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-tecnica",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha técnica de LIRATIDA® (SmPC)",
+        "description": "Léela con esta clase: de aquí salen las dos indicaciones, la posología y las advertencias que vas a repetir en cada visita. Información para prescribir aprobada por el INVIMA. Es la fuente de cada dato que dices en consulta. Puedes mostrarla y dejarla al médico; no se envía por WhatsApp ni se publica en redes."
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-resumida",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha resumida de LIRATIDA® (4 páginas)",
+        "description": "Ubica en ella los datos del perfil técnico que viste en la clase. Versión de cuatro páginas para la visita corta. Se muestra en consulta y se deja impresa. No se envía por WhatsApp ni se publica en redes."
+       }
       }
      ]
     },
@@ -958,6 +1031,15 @@
          }
         ]
        }
+      },
+      {
+       "type": "pdf",
+       "archivo": "cartilla-farmacologia",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Cartilla de farmacología y mecanismo de acción",
+        "description": "Repasa con ella la estructura de la liraglutida y su unión al receptor de GLP-1. Cartilla interna de estudio. No se muestra ni se entrega al médico."
+       }
       }
      ]
     },
@@ -1363,6 +1445,15 @@
           "url": ""
          }
         ]
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "cartilla-farmacologia",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Cartilla de farmacología y mecanismo de acción",
+        "description": "Repasa los efectos en cada órgano y por qué la dosis es una vez al día. Cartilla interna de estudio. No se muestra ni se entrega al médico."
        }
       }
      ]
@@ -3477,6 +3568,24 @@
          }
         ]
        }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-comercial-completa",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha comercial completa, PM-CO-000001, versión 2.0",
+        "description": "Es la pieza principal del plan de visitas: márcale a cada persona del plan la página que le vas a mostrar. Material promocional para profesionales facultados para prescribir. Se muestra en consulta y se deja impreso al médico. No se envía por WhatsApp ni se publica en redes."
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "triptico",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Tríptico de LIRATIDA®",
+        "description": "Úsalo en la visita corta al médico general. Pieza de visita para el prescriptor. Se muestra y se deja en consulta. No se envía por WhatsApp ni se publica en redes."
+       }
       }
      ]
     }
@@ -4244,6 +4353,24 @@
          }
         ]
        }
+      },
+      {
+       "type": "pdf",
+       "archivo": "cartilla-medicina-interna",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Cartilla de medicina interna",
+        "description": "Repasa con ella las indicaciones, las contraindicaciones y las poblaciones especiales. Cartilla interna de estudio. No se muestra ni se entrega al médico."
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-tecnica",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha técnica de LIRATIDA® (SmPC)",
+        "description": "Comprueba en las secciones 4.1 a 4.4 cada dato de la clase. Información para prescribir aprobada por el INVIMA. Es la fuente de cada dato que dices en consulta. Puedes mostrarla y dejarla al médico; no se envía por WhatsApp ni se publica en redes."
+       }
       }
      ]
     },
@@ -4600,6 +4727,15 @@
           "url": "https://doi.org/10.1016/j.kint.2022.06.008"
          }
         ]
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "cartilla-medicina-interna",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Cartilla de medicina interna",
+        "description": "Repasa el ajuste según la función renal y las interacciones. Cartilla interna de estudio. No se muestra ni se entrega al médico."
        }
       }
      ]
@@ -5049,6 +5185,15 @@
           "url": ""
          }
         ]
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-tecnica",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha técnica de LIRATIDA® (SmPC)",
+        "description": "Comprueba en la sección 4.2 el inicio, la titulación y la dosis olvidada de cada indicación. Información para prescribir aprobada por el INVIMA. Es la fuente de cada dato que dices en consulta. Puedes mostrarla y dejarla al médico; no se envía por WhatsApp ni se publica en redes."
        }
       }
      ]
@@ -5623,6 +5768,15 @@
           "url": ""
          }
         ]
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-comercial-completa",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha comercial completa, PM-CO-000001, versión 2.0",
+        "description": "Ubica la página que mostrarías a la internista del caso. Material promocional para profesionales facultados para prescribir. Se muestra en consulta y se deja impreso al médico. No se envía por WhatsApp ni se publica en redes."
        }
       }
      ]
@@ -6924,6 +7078,24 @@
          }
         ]
        }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-comercial-v1",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha comercial, PM-CO-000001, versión 1 (retirada)",
+        "description": "Solo para el ejercicio de auditoría de claims: está retirada de circulación y no se usa en visita."
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-comercial-completa",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha comercial completa, PM-CO-000001, versión 2.0",
+        "description": "Es la versión vigente: compara cada frase con la versión 1. Material promocional para profesionales facultados para prescribir. Se muestra en consulta y se deja impreso al médico. No se envía por WhatsApp ni se publica en redes."
+       }
       }
      ]
     },
@@ -7397,6 +7569,15 @@
           "url": ""
          }
         ]
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-resumida",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha resumida de LIRATIDA® (4 páginas)",
+        "description": "Ubica en ella la respuesta autorizada a cada pregunta de la clase. Versión de cuatro páginas para la visita corta. Se muestra en consulta y se deja impresa. No se envía por WhatsApp ni se publica en redes."
        }
       }
      ]
@@ -8743,6 +8924,15 @@
          }
         ]
        }
+      },
+      {
+       "type": "pdf",
+       "archivo": "dialogo-visita",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Diálogo de visita médica, PM-CO-000016",
+        "description": "Es el diálogo que se analiza en la clase. Léelo marcando los seis pasos de la visita. Documento interno de entrenamiento. No se muestra ni se entrega al médico."
+       }
       }
      ]
     },
@@ -9113,6 +9303,15 @@
           "url": ""
          }
         ]
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-resumida",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha resumida de LIRATIDA® (4 páginas)",
+        "description": "Ubica la página que acompaña cada objeción de la clase. Versión de cuatro páginas para la visita corta. Se muestra en consulta y se deja impresa. No se envía por WhatsApp ni se publica en redes."
        }
       }
      ]
@@ -9602,6 +9801,15 @@
           "url": "https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_invima_15321_2024.htm"
          }
         ]
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "cartilla-cadena-frio",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Cartilla de cadena de frío y logística",
+        "description": "Repasa con ella cada eslabón de la cadena, del importador a la nevera del paciente. Cartilla interna de estudio. No se muestra ni se entrega al médico."
        }
       }
      ]
@@ -10210,6 +10418,24 @@
           "url": "https://edvanta.co/aula/materiales"
          }
         ]
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-comercial-completa",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha comercial completa, PM-CO-000001, versión 2.0",
+        "description": "Es la pieza que usa el visitador del caso con el médico general. Material promocional para profesionales facultados para prescribir. Se muestra en consulta y se deja impreso al médico. No se envía por WhatsApp ni se publica en redes."
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "triptico",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Tríptico de LIRATIDA®",
+        "description": "Es la pieza que deja el visitador del caso en el servicio farmacéutico. Pieza de visita para el prescriptor. Se muestra y se deja en consulta. No se envía por WhatsApp ni se publica en redes."
        }
       }
      ]
@@ -11095,6 +11321,33 @@
          }
         ]
        }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-comercial-completa",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha comercial completa, PM-CO-000001, versión 2.0",
+        "description": "Revisa su pie: código, versión, vigencia y registro sanitario, como en el procedimiento. Material promocional para profesionales facultados para prescribir. Se muestra en consulta y se deja impreso al médico. No se envía por WhatsApp ni se publica en redes."
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-resumida",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha resumida de LIRATIDA® (4 páginas)",
+        "description": "Revisa su pie antes de llevarla en el kit. Versión de cuatro páginas para la visita corta. Se muestra en consulta y se deja impresa. No se envía por WhatsApp ni se publica en redes."
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "triptico",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Tríptico de LIRATIDA®",
+        "description": "Revisa su pie antes de llevarlo en el kit. Pieza de visita para el prescriptor. Se muestra y se deja en consulta. No se envía por WhatsApp ni se publica en redes."
+       }
       }
      ]
     },
@@ -11689,6 +11942,33 @@
          }
         ]
        }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-comercial-completa",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha comercial completa, PM-CO-000001, versión 2.0",
+        "description": "Practica con ella el recorrido de páginas del procedimiento. Material promocional para profesionales facultados para prescribir. Se muestra en consulta y se deja impreso al médico. No se envía por WhatsApp ni se publica en redes."
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "ficha-resumida",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Ficha resumida de LIRATIDA® (4 páginas)",
+        "description": "Practica con ella la visita corta. Versión de cuatro páginas para la visita corta. Se muestra en consulta y se deja impresa. No se envía por WhatsApp ni se publica en redes."
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "triptico",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Tríptico de LIRATIDA®",
+        "description": "Practica con él el cierre de la visita. Pieza de visita para el prescriptor. Se muestra y se deja en consulta. No se envía por WhatsApp ni se publica en redes."
+       }
       }
      ]
     },
@@ -12233,6 +12513,15 @@
           "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981"
          }
         ]
+       }
+      },
+      {
+       "type": "pdf",
+       "archivo": "cartilla-cadena-frio",
+       "allowDownload": true,
+       "data": {
+        "title": "Material de campo · Cartilla de cadena de frío y logística",
+        "description": "Repasa qué hacer ante una excursión de temperatura antes de reportarla. Cartilla interna de estudio. No se muestra ni se entrega al médico."
        }
       }
      ]
