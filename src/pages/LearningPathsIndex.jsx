@@ -5,14 +5,12 @@ import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { Boton } from '../components/edvanta/instituciones';
 import {
-  CargandoTarjetas, HeroeInicio, Pestanas, SinResultados, contiene, cuantos, duracion, useCursos,
+  CargandoTarjetas, HeroeInicio, Pestanas, SinResultados, contiene, cuantos,
 } from '../components/edvanta/piezasCatalogo';
 import { apiUrl } from '../config/api';
 import { learningRoutes } from '../data/featuredCourses';
 import { direccionNueva } from '../data/edvanta/direcciones';
-import {
-  RUTAS_CON_VITRINA, catalogoDeCursos, cursosDe, minutosTotales, vitrinaDe,
-} from '../data/edvanta/vitrinaDeRutas';
+import { vitrinaDe } from '../data/edvanta/vitrinaDeRutas';
 import { srcsetDe } from '../data/imagenesResponsivas';
 import { updatePageSeo } from '../utils/seo';
 import '../styles/edvanta-vitrina.css';
@@ -29,12 +27,9 @@ const fallbackPaths = learningRoutes.map((path) => ({
   career: { name: 'Desarrollo profesional', family: 'Formacion transversal' },
 }));
 
-/** Una ruta con los cursos de Edvanta que la forman. */
-function TarjetaDeRuta({ path, catalogo, ...rest }) {
-  const propia = RUTAS_CON_VITRINA.includes(path.slug);
-  const { plan, foto } = vitrinaDe('ruta', path.slug);
-  const cursos = propia ? cursosDe(catalogo, plan) : [];
-  const horas = duracion(minutosTotales(cursos));
+/** Una ruta. Toda la tarjeta lleva a su página, donde se ven los cursos y se paga. */
+function TarjetaDeRuta({ path, ...rest }) {
+  const { foto } = vitrinaDe('ruta', path.slug);
   const imagen = `/img/${foto[0]}.webp`;
   const srcSet = srcsetDe(imagen);
   return (
@@ -43,13 +38,7 @@ function TarjetaDeRuta({ path, catalogo, ...rest }) {
       <div>
         <h3><Link to={path.to || `/rutas/${path.slug}`}>{path.name || path.title}</Link></h3>
         <p>{path.summary}</p>
-        {cursos.length > 0 && (
-          <>
-            <b>{cuantos(cursos.length, 'curso', 'cursos')}{horas && `, ${horas}`}</b>
-            <ol>{cursos.map((c) => <li key={c.id}>{c.titulo}</li>)}</ol>
-          </>
-        )}
-        <span className="vt-b vt-b--p" aria-hidden="true">Ver la ruta<ArrowRight className="i" /></span>
+        <span className="vt-b vt-b--p" aria-hidden="true">Comprar ahora<ArrowRight className="i" /></span>
       </div>
     </li>
   );
@@ -62,8 +51,6 @@ export default function LearningPathsIndex() {
   const [loading, setLoading] = useState(true);
   const [usingFallback, setUsingFallback] = useState(false);
   const [reloadKey, setReloadKey] = useState(0);
-  const { cursos: deLaApi } = useCursos();
-  const catalogo = useMemo(() => catalogoDeCursos(deLaApi), [deLaApi]);
 
   useEffect(() => {
     return updatePageSeo({
@@ -154,7 +141,7 @@ export default function LearningPathsIndex() {
                 <p className={query.trim() ? 'cat-cta' : 'cat-cta cat-oculto'} role="status">{cuantos(total, 'ruta', 'rutas')}{query.trim() && ` con «${query.trim()}»`}</p>
                 {total === 0 && <SinResultados que="rutas" busqueda={query.trim()} todo="Ver todas las rutas" onTodo={verTodo} />}
                 <ul className="vt-rutas">
-                  {paths.map((path) => <TarjetaDeRuta key={path.slug} path={path} catalogo={catalogo} hidden={!esVisible(path)} />)}
+                  {paths.map((path) => <TarjetaDeRuta key={path.slug} path={path} hidden={!esVisible(path)} />)}
                 </ul>
               </>
             )}

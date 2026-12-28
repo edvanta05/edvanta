@@ -95,7 +95,8 @@ export function useVitrina(tipo, slug, direcciones = []) {
     // Nunca un carrito a medias sin decirlo.
     if (!productos.length || productos.some((p) => !p)) { setFalloCompra(true); return; }
     productos.forEach(addItem);
-    navigate('/carrito');
+    // Directo a pagar: aquí ya vio los cursos, quitó los que no quería y conoce el total.
+    navigate('/carrito/pago');
   };
 
   return { tipo, tema, catalogo, plan, relacionados, precios, elegidos, alternar, cuenta, comprar, comprando, falloCompra, cargando, error, recargar };
@@ -228,10 +229,6 @@ function Total({ cuenta }) {
 
 const palabra = (n) => cuantos(n, 'curso', 'cursos');
 const SIN_CURSO = 'Todavía no tenemos un curso dedicado solo a este tema. Estos son los cursos de Edvanta que cubren su base.';
-const textoDeCompra = ({ elegidos, plan, tipo, tema }) => {
-  if (elegidos.length < plan.length) return `Comprar ${palabra(elegidos.length)}`;
-  return tipo === 'ruta' && !tema.sinCursoExacto ? 'Comprar la ruta' : `Comprar los ${palabra(plan.length)}`;
-};
 
 /* ── Héroe ─────────────────────────────────────────────────── */
 
@@ -253,7 +250,7 @@ export function HeroeDeVitrina({ migas, titulo, lead, vitrina }) {
               {tema.sinCursoExacto && <p className="vt-avi">{SIN_CURSO}</p>}
               <Total cuenta={cuenta} />
               <div className="act">
-                <BotonComprar vitrina={vitrina} origen="ruta-heroe">{textoDeCompra(vitrina)}</BotonComprar>
+                <BotonComprar vitrina={vitrina} origen="ruta-heroe">Finalizar compra</BotonComprar>
                 <EstudiarGratis curso={plan[0]} origen="ruta-heroe" />
               </div>
             </>
@@ -329,7 +326,7 @@ export function PlanDeCursos({ vitrina, nombre }) {
               <h3>{nombre}</h3>
               <p className="vt-res" role="status">{palabra(elegidos.length)}{horas && `, ${horas}`}</p>
               {elegidos.length > 0 && <Total cuenta={cuenta} />}
-              <BotonComprar vitrina={vitrina} origen="ruta-plan">{elegidos.length ? textoDeCompra(vitrina) : 'Elige un curso'}</BotonComprar>
+              <BotonComprar vitrina={vitrina} origen="ruta-plan">{elegidos.length ? 'Finalizar compra' : 'Elige un curso'}</BotonComprar>
               {falloCompra && <p className="vt-fallo" role="alert">No pudimos llevar los cursos al carrito. Intenta de nuevo en un momento.</p>}
               <ul>{INCLUYE.map(([Icono, t]) => <li key={t}><Icono className="i" aria-hidden="true" />{t}</li>)}</ul>
             </aside>
@@ -512,7 +509,7 @@ export function CierreDeVitrina({ vitrina }) {
         <p>Entra gratis a la primera unidad o lleva los {palabra(plan.length)} de una vez.</p>
         <Total cuenta={cuenta} />
         <div className="act">
-          <BotonComprar vitrina={vitrina} origen="ruta-cierre">{textoDeCompra(vitrina)}</BotonComprar>
+          <BotonComprar vitrina={vitrina} origen="ruta-cierre">Finalizar compra</BotonComprar>
           <EstudiarGratis curso={plan[0]} origen="ruta-cierre" />
         </div>
         {falloCompra && <p className="vt-fallo" role="alert">No pudimos llevar los cursos al carrito. Intenta de nuevo en un momento.</p>}
