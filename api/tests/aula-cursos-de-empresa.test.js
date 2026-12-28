@@ -11,7 +11,7 @@ import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { seedUser, startTestApp } from './helpers.js';
-import { DIR_PAQUETES, cursoVigente, sembrarPaquetes, sincronizarArchivosDePaquetes } from '../lib/aula/paquetes-sembrados.js';
+import { DIR_PAQUETES, conteoDeMateriales, cursoVigente, materialesDeCampo, sembrarPaquetes, sincronizarArchivosDePaquetes } from '../lib/aula/paquetes-sembrados.js';
 import { asignarEmpresaPorDominio, leerDominios } from '../lib/aula/dominios-empresa.js';
 
 let t;
@@ -552,5 +552,33 @@ describe('revisión nueva de un paquete ya sembrado', () => {
     } finally {
       await rm(dir, { recursive: true, force: true });
     }
+  });
+
+  it('encuentra las piezas por las palabras de su título aunque el archivo se llame distinto, una pieza por archivo y solo del mismo tipo', async () => {
+    const paquete = JSON.parse(await readFile(path.join(DIR_PAQUETES, 'liratida-pharmarket.json'), 'utf8'));
+    // Otra empresa, para no mezclar con las piezas de las pruebas anteriores.
+    const { rows: [otra] } = await t.db.query("INSERT INTO aula_companies (name) VALUES ('Laboratorio de prueba palabras') RETURNING id");
+    const pieza = async (titulo, nombre, extension = 'pdf') => {
+      const { rows: [f] } = await t.db.query(
+        `INSERT INTO aula_files (storage_key, original_name, mime_type, extension, size_bytes, received_bytes, purpose, status)
+         VALUES ($1, $2, 'application/pdf', $3, 10, 10, 'material', 'listo') RETURNING id`,
+        [`material/${nombre}`, nombre, extension],
+      );
+      await t.db.query(
+        `INSERT INTO aula_field_materials (company_id, title, file_id, status, audience) VALUES ($1, $2, $3, 'borrador', 'interno')`,
+        [otra.id, titulo, f.id],
+      );
+      return Number(f.id);
+    };
+    const triptico = await pieza('LIRATIDA - TRIPTICO 2026', 'WhatsApp Document 2026-12-20.pdf');
+    const ficha = await pieza('Ficha Comercial LIRATIDA', 'ficha_final_v3.pdf');
+    await pieza('Ficha técnica (imagen)', 'ficha-tecnica.png', 'png');
+    const farmaco = await pieza('Material interno: Farmacología', 'cartilla1.pdf');
+    const halladas = await materialesDeCampo(t.db, paquete, otra.id);
+    // La ficha comercial sirve solo a un archivo; la imagen no va a un bloque PDF.
+    expect(Object.fromEntries(Object.entries(halladas).map(([k, v]) => [k, v.fileId]))).toEqual({
+      'ficha-comercial-v1': ficha, triptico, 'cartilla-farmacologia': farmaco,
+    });
+    expect(await conteoDeMateriales(t.db, otra.id)).toEqual({ total: 4, publicados: 0, porTipo: { pdf: 3, png: 1 } });
   });
 });
