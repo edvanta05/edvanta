@@ -8,7 +8,7 @@
 
 import { useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { ArrowRight, Info, Lock, ShieldCheck, Stethoscope } from 'lucide-react';
+import { ArrowRight, HeartPulse, Info, Lock, ShieldCheck, Stethoscope } from 'lucide-react';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
 import {
@@ -16,6 +16,7 @@ import {
 } from '../../components/contigo/PacientesPg';
 import FormularioSolicitud from '../../components/formularios/FormularioSolicitud';
 import { useAuth } from '../../context/AuthContext';
+import { AULAS_DE_CUIDADO } from '../../data/contigo/rutas';
 import { updatePageSeo } from '../../utils/seo';
 
 function PlanEnPreparacion() {
@@ -135,11 +136,35 @@ export default function MiCuidado() {
 
         {esPlan ? <PlanEnPreparacion /> : esSuscripcion ? <SuscripcionEnPreparacion /> : (
           <Pg>
+            {/* Cada ruta tiene su aula de herramientas: lo que esa
+                persona necesita para sostener su tratamiento. */}
+            <section className="s2" id="rutas">
+              <div className="wrap">
+                <div className="s2h">
+                  <h2>Tu ruta y sus herramientas</h2>
+                  <p>Cada condición tiene su aula: lo que tomas, lo que sientes y lo que te rodea, en un solo lugar.</p>
+                </div>
+                <div className="qdg">
+                  {AULAS_DE_CUIDADO.map((a) => (
+                    <Link key={a.slug} to={`/mi-cuidado/ruta/${a.slug}`}>
+                      <span className="ci"><Icono de={a.estado === 'disponible' ? HeartPulse : Lock} /></span>
+                      <h3>{a.nombre}</h3>
+                      <p>{a.promesa}</p>
+                      <dl><div><dt>{a.estado === 'disponible'
+                        ? `${a.herramientas.filter((h) => h.estado === 'disponible').length} herramientas listas`
+                        : 'En preparación'}</dt><dd>Ver el aula</dd></div></dl>
+                      <span className="ra"><Icono de={ArrowRight} /></span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </section>
+
             <section className="s2 qd" id="herramientas">
               <div className="wrap">
                 <div className="s2h">
-                  <h2>Salud tiroidea</h2>
-                  <p>Las herramientas de esta ruta viven en Feliz Sin Tiroides.</p>
+                  <h2>Abrir una herramienta</h2>
+                  <p>Las herramientas de salud tiroidea viven en Feliz Sin Tiroides.</p>
                 </div>
                 <div className="qdg">
                   {HERRAMIENTAS.map((h) => (
