@@ -254,7 +254,7 @@ app.get('/api/health/cursos-empresa', async (_req, res) => {
       const paquete = JSON.parse(readFileSync(path.join(DIR_PAQUETES, nombre), 'utf8'));
       const vigente = await cursoVigente(aulaDb, paquete.clave);
       const subidos = await archivosYaSubidos(aulaDb, paquete);
-      const piezas = await materialesDeCampo(aulaDb, paquete, vigente?.company_id, { todas: true });
+      const piezas = await materialesDeCampo(aulaDb, paquete, vigente?.company_id);
       const { rows: [conteo] } = vigente
         ? await pool.query(
           `SELECT count(*)::int AS total, count(*) FILTER (WHERE status = 'publicado')::int AS publicados
@@ -776,7 +776,7 @@ async function start() {
   }
 
   // Cursos de empresa sembrados (lib/aula/paquetes-sembrados.js): cada 15
-  // minutos, la pieza que se publicó en Materiales de campo entra a las clases
+  // minutos, la pieza que se sube a Materiales de campo entra a las clases
   // que la usan (solo bloques con archivo; publica versión solo si algo
   // entró). Un proceso a la vez. ARCHIVOS_PAQUETES=apagado la detiene.
   if (process.env.DATABASE_URL && process.env.ARCHIVOS_PAQUETES !== 'apagado') {

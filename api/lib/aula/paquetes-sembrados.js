@@ -97,29 +97,28 @@ export async function archivosYaSubidos(db, paquete) {
 const nombresDe = (a) => [a.nombre, ...(Array.isArray(a.buscar) ? a.buscar : [])].map(nombreBase);
 
 /**
- * Clave → pieza de Materiales de campo de la empresa con ese archivo: la
- * publicada, vigente y más reciente, buscada por el nombre del archivo o por
- * su código (PM-CO-000016). `descargable` sale del sello de la pieza: lo que
- * solo se muestra no se descarga en las clases.
+ * Clave → pieza de Materiales de campo de la empresa con ese archivo,
+ * buscada por el nombre del archivo o por su código (PM-CO-000016). Entra
+ * cualquier pieza que no se haya borrado, publicada o no, con o sin registro
+ * sanitario: la publicada primero y, entre iguales, la más reciente.
+ * `descargable`: una pieza publicada sigue su sello (lo que solo se muestra
+ * no se descarga); una sin publicar aún no tiene sello y se descarga como
+ * diga el paquete.
  */
-export async function materialesDeCampo(db, paquete, companyId, { todas = false } = {}) {
+export async function materialesDeCampo(db, paquete, companyId) {
   const declarados = (Array.isArray(paquete?.archivos) ? paquete.archivos : []).filter((a) => a && a.clave);
   if (!declarados.length || !companyId) return {};
-  // Con «todas» (solo para el diagnóstico) entran también borradores,
-  // retiradas y vencidas, con su estado; publicadas y vigentes primero.
   const filas = await many(
     db,
     `SELECT f.id, f.original_name, f.extension, m.code, m.status,
             (m.valid_until IS NOT NULL AND m.valid_until < (now() AT TIME ZONE 'America/Bogota')::date) AS vencida,
-            (m.can_print OR m.can_email OR m.can_message OR m.can_social) AS descargable
+            (m.status <> 'publicado' OR m.can_print OR m.can_email OR m.can_message OR m.can_social) AS descargable
        FROM aula_field_materials m
        JOIN aula_files f ON f.id = m.file_id
       WHERE m.company_id = $1 AND m.deleted_at IS NULL
         AND f.status = 'listo' AND f.deleted_at IS NULL
-        AND ($2 OR (m.status = 'publicado'
-             AND (m.valid_until IS NULL OR m.valid_until >= (now() AT TIME ZONE 'America/Bogota')::date)))
-      ORDER BY (m.status = 'publicado') DESC, m.updated_at DESC, m.id DESC`,
-    [companyId, todas],
+      ORDER BY (m.status = 'publicado') DESC, (m.status = 'borrador') DESC, m.updated_at DESC, m.id DESC`,
+    [companyId],
   );
   const out = {};
   for (const a of declarados) {
@@ -127,13 +126,7 @@ export async function materialesDeCampo(db, paquete, companyId, { todas = false 
     const codigo = String(a.codigo || '').trim().toLowerCase();
     const f = filas.find((x) => nombres.includes(nombreBase(x.original_name)))
       || (codigo && filas.find((x) => String(x.code || '').trim().toLowerCase() === codigo));
-    if (f) {
-      out[a.clave] = {
-        fileId: Number(f.id),
-        descargable: Boolean(f.descargable),
-        ...(todas ? { estado: f.vencida ? 'vencida' : f.status } : {}),
-      };
-    }
+    if (f) out[a.clave] = { fileId: Number(f.id), descargable: Boolean(f.descargable), estado: f.vencida ? 'vencida' : f.status };
   }
   return out;
 }
@@ -358,8 +351,8 @@ async function aplicarRevision(db, paquete, clave, revision, { now, log, hechos,
 
 /**
  * Pone al día los archivos de las clases de cada curso sembrado: si una pieza
- * se publicó en Materiales de campo después de la revisión, entra a sus
- * clases (y al kit) sin esperar otra revisión. Solo toca bloques con archivo:
+ * se sube a Materiales de campo después de la revisión, entra a sus clases
+ * (y al kit) sin esperar otra revisión. Solo toca bloques con archivo:
  * la experiencia y lo que se editó en el panel no cambian. Publica una
  * versión solo si algo entró. Nunca lanza: cada error queda en el log.
  */

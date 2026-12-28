@@ -416,12 +416,12 @@ describe('revisión nueva de un paquete ya sembrado', () => {
       await rm(dir, { recursive: true, force: true });
     }
   });
-  it('toma de Materiales de campo los PDF que faltan, los copia como contenido y respeta el sello de cada pieza', async () => {
+  it('toma de Materiales de campo los PDF que faltan, aunque no estén publicados, y respeta el sello de la pieza publicada', async () => {
     const dir = await mkdtemp(path.join(tmpdir(), 'materiales-'));
     try {
       const paquete = JSON.parse(await readFile(path.join(DIR_PAQUETES, 'liratida-pharmarket.json'), 'utf8'));
       const revision = (paquete.revision || 1) + 3;
-      const pieza = async ({ nombre, titulo, imprimir, codigo = null, vence = null }) => {
+      const pieza = async ({ nombre, titulo, imprimir, codigo = null, vence = null, estado = 'publicado' }) => {
         const clave = `material/${titulo.replace(/\W+/g, '-')}.pdf`;
         const contenido = Buffer.from(`%PDF-1.4 ${titulo}`);
         await t.storage.writeFile(clave, contenido);
@@ -432,16 +432,17 @@ describe('revisión nueva de un paquete ya sembrado', () => {
         );
         await t.db.query(
           `INSERT INTO aula_field_materials (company_id, title, file_id, status, can_print, code, valid_until)
-           VALUES ($1, $2, $3, 'publicado', $4, $5, $6)`,
-          [empresaId, titulo, f.id, imprimir, codigo, vence],
+           VALUES ($1, $2, $3, $7, $4, $5, $6)`,
+          [empresaId, titulo, f.id, imprimir, codigo, vence, estado],
         );
         return Number(f.id);
       };
       await pieza({ nombre: 'LIRATIDA® · Ficha comercial completa (9 páginas) (1).pdf', titulo: 'Ficha comercial completa', imprimir: true });
       await pieza({ nombre: 'LIRATIDA® · Tríptico.pdf', titulo: 'Tríptico', imprimir: false });
-      // Con otro nombre de archivo: se encuentra por su código.
-      await pieza({ nombre: 'dialogo-final.pdf', titulo: 'Diálogo de visita', imprimir: true, codigo: 'PM-CO-000016' });
-      // Vencida: no entra.
+      // En borrador, sin registro ni sello, y con otro nombre de archivo: se
+      // encuentra por su código y se descarga como diga el paquete.
+      await pieza({ nombre: 'dialogo-final.pdf', titulo: 'Diálogo de visita', imprimir: false, codigo: 'PM-CO-000016', estado: 'borrador' });
+      // Vencida: también entra.
       await pieza({ nombre: 'LIRATIDA® · Ficha resumida (4 páginas).pdf', titulo: 'Ficha resumida', imprimir: true, vence: '2026-01-31' });
       await writeFile(path.join(dir, 'liratida-pharmarket.json'), JSON.stringify({ ...paquete, revision }));
 
@@ -449,7 +450,7 @@ describe('revisión nueva de un paquete ya sembrado', () => {
       const { rows: [aplicada] } = await t.db.query('SELECT error FROM aula_paquetes_sembrados WHERE clave = $1', [`liratida-pharmarket@revision-${revision}`]);
       expect(aplicada.error).toBeNull();
       expect(hechos).toHaveLength(1);
-      expect(hechos[0].copiadosDeMaterialesDeCampo).toEqual(['ficha-comercial-completa', 'triptico', 'dialogo-visita']);
+      expect(hechos[0].copiadosDeMaterialesDeCampo).toEqual(['ficha-comercial-completa', 'ficha-resumida', 'triptico', 'dialogo-visita']);
       const cursoId = hechos[0].courseId;
 
       // Cada copia es contenido, con su propio objeto en el almacenamiento.
@@ -488,16 +489,16 @@ describe('revisión nueva de un paquete ya sembrado', () => {
       expect(enKits).not.toContain(id('LIRATIDA® · Tríptico.pdf'));
       expect(enKits).toContain(id('dialogo-final.pdf'));
       expect(enKits).toContain(id('LIRATIDA® · Ficha comercial completa (9 páginas) (1).pdf'));
-      // La ficha resumida vencida no aparece en ninguna clase.
+      // La ficha resumida vencida también entra.
       const { rows: [{ n: resumida }] } = await t.db.query(
         "SELECT count(*)::int AS n FROM aula_files WHERE original_name = 'LIRATIDA® · Ficha resumida (4 páginas).pdf' AND purpose = 'contenido'",
       );
-      expect(resumida).toBe(0);
+      expect(resumida).toBe(1);
     } finally {
       await rm(dir, { recursive: true, force: true });
     }
   });
-  it('cuando una pieza se publica en Materiales de campo, entra sola a sus clases sin tocar el texto de la clase', async () => {
+  it('cuando una pieza se sube a Materiales de campo, aunque esté en borrador, entra sola a sus clases sin tocar el texto de la clase', async () => {
     const dir = await mkdtemp(path.join(tmpdir(), 'sincronizar-'));
     try {
       const paquete = JSON.parse(await readFile(path.join(DIR_PAQUETES, 'liratida-pharmarket.json'), 'utf8'));
@@ -510,9 +511,9 @@ describe('revisión nueva de un paquete ya sembrado', () => {
          VALUES ('material/cartilla-frio.pdf', 'LIRATIDA® · Cadena de frío y logística · Participantes.pdf', 'application/pdf', 'pdf', $1, $1, 'material', 'listo') RETURNING id`,
         [contenido.length],
       );
-      const { rows: [pieza] } = await t.db.query(
+      await t.db.query(
         `INSERT INTO aula_field_materials (company_id, title, file_id, status, audience, can_print)
-         VALUES ($1, 'Cartilla de cadena de frío', $2, 'borrador', 'interno', TRUE) RETURNING id`,
+         VALUES ($1, 'Cartilla de cadena de frío', $2, 'borrador', 'interno', FALSE)`,
         [empresaId, f.id],
       );
       // Un cambio hecho en el panel al texto de una clase.
@@ -525,11 +526,6 @@ describe('revisión nueva de un paquete ya sembrado', () => {
       const aprobaciones = async () => (await t.db.query('SELECT count(*)::int AS n FROM aula_republicaciones_aprobadas WHERE course_id = $1', [cursoId])).rows[0].n;
       const antes = await aprobaciones();
 
-      // En borrador no entra, y no se publica nada.
-      expect(await sincronizarArchivosDePaquetes(t.db, { dir, storage: t.storage })).toEqual([]);
-      expect(await aprobaciones()).toBe(antes);
-
-      await t.db.query("UPDATE aula_field_materials SET status = 'publicado' WHERE id = $1", [pieza.id]);
       const hechos = await sincronizarArchivosDePaquetes(t.db, { dir, storage: t.storage });
       expect(hechos).toHaveLength(1);
       expect(hechos[0]).toMatchObject({ clave: 'liratida-pharmarket', courseId: Number(cursoId), copiados: ['cartilla-cadena-frio'] });
