@@ -156,12 +156,26 @@ más una clase opcional de introducción en podcast, tomada del Curso de liraglu
 
 Editar el JSON no cambia un curso que ya se sembró. Para que la API publique
 la versión nueva sola, sube `"revision"` en el paquete (2, 3…) y fusiona a
-`main`. En el siguiente arranque la API importa y publica la revisión como
-curso nuevo, y el curso anterior con el mismo título en la misma empresa le
-pasa sus asignaciones y queda archivado: lo mismo que «Importar paquete» y
-«Publicar» en el panel. Cada revisión se aplica una sola vez (fila
-`<clave>@revision-N` en `aula_paquetes_sembrados`, con el error si falló).
-El avance de quien ya había empezado no pasa al curso nuevo.
+`main`. En el siguiente arranque la API aplica la revisión **en el curso
+vigente** (el publicado más reciente con el mismo título en la misma
+empresa), sin crear otro (`api/lib/aula/revision-en-el-lugar.js`):
+
+- cada clase del paquete se busca por su título y recibe su contenido
+  nuevo: la experiencia y el destacado se actualizan, el PDF o el kit de
+  descarga que falta se agrega y el que ya está se deja;
+- lo que se agregó a mano en el panel se conserva, al final de la clase;
+- se publica una versión nueva y quien estaba inscrito pasa a ella. Las
+  clases conservan su id, así que **nadie pierde su avance**.
+
+Si una clase del paquete no está en el curso (se cambió la estructura: una
+clase nueva, otro título), la revisión no se aplica y queda con su error.
+Una clase nueva se agrega con una migración, como
+`315_liratida_clase_podcast.sql`, y después el paquete la lleva. Con
+`"revisionCursoNuevo": true` la revisión se importa como curso nuevo, el
+anterior le pasa sus asignaciones y queda archivado; el avance no pasa.
+Cada revisión se aplica una sola vez (fila `<clave>@revision-N` en
+`aula_paquetes_sembrados`, con el error si falló). El estado se consulta en
+`https://api.edvanta.co/api/health/cursos-empresa`.
 
 Los PDF de la empresa no van en el repositorio. El paquete los declara en
 `"archivos"` con `"opcional": true`, y `"buscar"` puede listar otros nombres

@@ -209,7 +209,7 @@ async function empresaDelPaquete(tx, paquete, companyId, ctx) {
   return creada.id;
 }
 
-function datosConArchivo(bloque, ids) {
+export function datosConArchivo(bloque, ids) {
   const data = { ...(obj(bloque.data) || {}) };
   if (bloque.archivo !== undefined) data.fileId = ids.get(bloque.archivo);
   if (bloque.type === 'archivos') {
