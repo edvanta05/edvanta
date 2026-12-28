@@ -119,6 +119,8 @@ Esta es la lista de puerta de entrada del lanzamiento. Se corre en producción, 
 
 Si uno falla, no se anuncia la fecha. Esta lista es la diferencia entre un lanzamiento y una disculpa pública.
 
+**Primera corrida: 28 de diciembre de 2026.** Resultado completo en `docs/evento/PUERTA-DE-ENTRADA.md`. La superficie pública y la cadena del servidor pasaron; quedaron tres cosas por resolver antes del 8 de febrero, y una de ellas (guardar la elección de publicación del autor) es consecuencia de la política aprobada esta semana.
+
 ## 9. Lo que falta decidir (de Karla)
 
 | Decisión | Por qué bloquea | Estado |
