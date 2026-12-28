@@ -35,9 +35,11 @@ function correspondiente(bloques, usados, input) {
 
 /**
  * Aplica el contenido del paquete al curso `cursoId`. Llamar dentro de una
- * transacción. `ids`: mapa clave de archivo → id (archivosYaSubidos).
+ * transacción. `ids`: mapa clave de archivo → id; `sinDescarga`: claves
+ * cuya pieza de Materiales de campo solo se muestra (no van en el kit ni se
+ * descargan).
  */
-export async function aplicarEnElLugar(tx, paquete, { cursoId, ids, revision, now = new Date() }) {
+export async function aplicarEnElLugar(tx, paquete, { cursoId, ids, sinDescarga = new Set(), revision, now = new Date() }) {
   const lecciones = await many(
     tx,
     'SELECT id, title FROM aula_lessons WHERE course_id = $1 AND deleted_at IS NULL',
@@ -55,7 +57,7 @@ export async function aplicarEnElLugar(tx, paquete, { cursoId, ids, revision, no
       resumen.clases += 1;
       const bloques = await many(
         tx,
-        'SELECT id, type, data FROM aula_lesson_blocks WHERE lesson_id = $1 AND deleted_at IS NULL ORDER BY sort_order, id',
+        'SELECT id, type, data, allow_download FROM aula_lesson_blocks WHERE lesson_id = $1 AND deleted_at IS NULL ORDER BY sort_order, id',
         [leccion.id],
       );
       const usados = new Set();
@@ -63,15 +65,19 @@ export async function aplicarEnElLugar(tx, paquete, { cursoId, ids, revision, no
       for (const bloque of clase.bloques) {
         // Archivo opcional que no se ha subido: el bloque se deja por fuera.
         if (bloque.archivo !== undefined && !ids.has(bloque.archivo)) { resumen.omitidos += 1; continue; }
-        const data = datosConArchivo(bloque, ids);
+        // Una pieza que solo se muestra no entra al kit de descarga.
+        const conSello = bloque.type === 'archivos'
+          ? { ...bloque, data: { ...bloque.data, items: (bloque.data?.items || []).filter((x) => !sinDescarga.has(x.archivo)) } }
+          : bloque;
+        const data = datosConArchivo(conSello, ids);
         if (bloque.type === 'archivos' && !data.items.length) { resumen.omitidos += 1; continue; }
-        const allowDownload = bloque.allowDownload ?? false;
+        const allowDownload = sinDescarga.has(bloque.archivo) ? false : (bloque.allowDownload ?? false);
         const input = readBlockInput({ type: bloque.type, data, allowDownload });
         const actual = correspondiente(bloques, usados, input);
         if (actual) {
           usados.add(actual.id);
           orden.push(actual.id);
-          if (!mismo(actual.data, input.data)) {
+          if (!mismo(actual.data, input.data) || Boolean(actual.allow_download) !== Boolean(input.allowDownload)) {
             await updateBlock(tx, actual.id, { data, allowDownload });
             resumen.actualizados += 1;
           }

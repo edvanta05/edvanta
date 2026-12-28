@@ -416,4 +416,84 @@ describe('revisión nueva de un paquete ya sembrado', () => {
       await rm(dir, { recursive: true, force: true });
     }
   });
+  it('toma de Materiales de campo los PDF que faltan, los copia como contenido y respeta el sello de cada pieza', async () => {
+    const dir = await mkdtemp(path.join(tmpdir(), 'materiales-'));
+    try {
+      const paquete = JSON.parse(await readFile(path.join(DIR_PAQUETES, 'liratida-pharmarket.json'), 'utf8'));
+      const revision = (paquete.revision || 1) + 3;
+      const pieza = async ({ nombre, titulo, imprimir, codigo = null, vence = null }) => {
+        const clave = `material/${titulo.replace(/\W+/g, '-')}.pdf`;
+        await t.storage.writeFile(clave, Buffer.from(`%PDF-1.4 ${titulo}`));
+        const { rows: [f] } = await t.db.query(
+          `INSERT INTO aula_files (storage_key, original_name, mime_type, extension, size_bytes, received_bytes, purpose, status)
+           VALUES ($1, $2, 'application/pdf', 'pdf', 20, 20, 'material', 'listo') RETURNING id`,
+          [clave, nombre],
+        );
+        await t.db.query(
+          `INSERT INTO aula_field_materials (company_id, title, file_id, status, can_print, code, valid_until)
+           VALUES ($1, $2, $3, 'publicado', $4, $5, $6)`,
+          [empresaId, titulo, f.id, imprimir, codigo, vence],
+        );
+        return Number(f.id);
+      };
+      await pieza({ nombre: 'LIRATIDA® · Ficha comercial completa (9 páginas) (1).pdf', titulo: 'Ficha comercial completa', imprimir: true });
+      await pieza({ nombre: 'LIRATIDA® · Tríptico.pdf', titulo: 'Tríptico', imprimir: false });
+      // Con otro nombre de archivo: se encuentra por su código.
+      await pieza({ nombre: 'dialogo-final.pdf', titulo: 'Diálogo de visita', imprimir: true, codigo: 'PM-CO-000016' });
+      // Vencida: no entra.
+      await pieza({ nombre: 'LIRATIDA® · Ficha resumida (4 páginas).pdf', titulo: 'Ficha resumida', imprimir: true, vence: '2026-01-31' });
+      await writeFile(path.join(dir, 'liratida-pharmarket.json'), JSON.stringify({ ...paquete, revision }));
+
+      const hechos = await sembrarPaquetes(t.db, { dir, storage: t.storage });
+      const { rows: [aplicada] } = await t.db.query('SELECT error FROM aula_paquetes_sembrados WHERE clave = $1', [`liratida-pharmarket@revision-${revision}`]);
+      expect(aplicada.error).toBeNull();
+      expect(hechos).toHaveLength(1);
+      expect(hechos[0].copiadosDeMaterialesDeCampo).toEqual(['ficha-comercial-completa', 'triptico', 'dialogo-visita']);
+      const cursoId = hechos[0].courseId;
+
+      // Cada copia es contenido, con su propio objeto en el almacenamiento.
+      const { rows: copias } = await t.db.query(
+        `SELECT DISTINCT f.id, f.original_name, f.purpose, f.storage_key FROM aula_files f
+           JOIN aula_block_files bf ON bf.file_id = f.id JOIN aula_lesson_blocks b ON b.id = bf.block_id
+           JOIN aula_lessons l ON l.id = b.lesson_id
+          WHERE l.course_id = $1 AND b.deleted_at IS NULL AND f.original_name IN ($2, $3, $4)`,
+        [cursoId, 'LIRATIDA® · Ficha comercial completa (9 páginas) (1).pdf', 'LIRATIDA® · Tríptico.pdf', 'dialogo-final.pdf'],
+      );
+      expect(copias).toHaveLength(3);
+      for (const c of copias) {
+        expect(c.purpose).toBe('contenido');
+        expect(c.storage_key.startsWith('material/')).toBe(false);
+        expect(await t.storage.exists(c.storage_key)).toBe(true);
+      }
+      const id = (n) => Number(copias.find((c) => c.original_name === n).id);
+
+      // El tríptico solo se muestra: en las clases sin descarga y fuera del kit.
+      const { rows: pdfs } = await t.db.query(
+        `SELECT (b.data->>'fileId')::bigint AS file_id, b.allow_download FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
+          WHERE l.course_id = $1 AND b.type = 'pdf' AND b.deleted_at IS NULL`, [cursoId],
+      );
+      const triptico = pdfs.filter((x) => Number(x.file_id) === id('LIRATIDA® · Tríptico.pdf'));
+      const ficha = pdfs.filter((x) => Number(x.file_id) === id('LIRATIDA® · Ficha comercial completa (9 páginas) (1).pdf'));
+      expect(triptico.length).toBeGreaterThan(0);
+      expect(triptico.every((x) => !x.allow_download)).toBe(true);
+      expect(ficha.length).toBeGreaterThan(0);
+      expect(ficha.every((x) => x.allow_download)).toBe(true);
+      const { rows: kits } = await t.db.query(
+        `SELECT l.title, b.data FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
+          WHERE l.course_id = $1 AND b.type = 'archivos' AND b.deleted_at IS NULL ORDER BY l.id`, [cursoId],
+      );
+      expect(kits).toHaveLength(5);
+      const enKits = kits.flatMap((k) => k.data.items.map((x) => Number(x.fileId)));
+      expect(enKits).not.toContain(id('LIRATIDA® · Tríptico.pdf'));
+      expect(enKits).toContain(id('dialogo-final.pdf'));
+      expect(enKits).toContain(id('LIRATIDA® · Ficha comercial completa (9 páginas) (1).pdf'));
+      // La ficha resumida vencida no aparece en ninguna clase.
+      const { rows: [{ n: resumida }] } = await t.db.query(
+        "SELECT count(*)::int AS n FROM aula_files WHERE original_name = 'LIRATIDA® · Ficha resumida (4 páginas).pdf' AND purpose = 'contenido'",
+      );
+      expect(resumida).toBe(0);
+    } finally {
+      await rm(dir, { recursive: true, force: true });
+    }
+  });
 });

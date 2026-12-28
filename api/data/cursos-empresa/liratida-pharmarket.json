@@ -2,7 +2,7 @@
  "formato": "edvanta-paquete-curso",
  "version": 1,
  "clave": "liratida-pharmarket",
- "revision": 4,
+ "revision": 5,
  "empresa": {
   "nombre": "Pharmarket AI S.A.S.",
   "dominios": [
@@ -75,6 +75,10 @@
   {
    "clave": "dialogo-visita",
    "nombre": "Dialogo de visita - LIRATIDA - PM-CO-000016.pdf",
+   "buscar": [
+    "Diálogo de visita - LIRATIDA - PM-CO-000016.pdf"
+   ],
+   "codigo": "PM-CO-000016",
    "opcional": true
   },
   {

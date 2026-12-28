@@ -39,6 +39,7 @@ import { readdirSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { many, one } from './db.js';
+import { newStorageKey } from './storage.js';
 import { importarPaquete } from './importar-paquete.js';
 import { publishCourse } from './courses.js';
 import { createAssignment } from './enrollments.js';
@@ -86,11 +87,86 @@ export async function archivosYaSubidos(db, paquete) {
   }
   const out = {};
   for (const a of declarados) {
-    const nombres = [a.nombre, ...(Array.isArray(a.buscar) ? a.buscar : [])].map(nombreBase);
-    const ids = nombres.map((n) => porNombre.get(n)).filter(Boolean);
+    const ids = nombresDe(a).map((n) => porNombre.get(n)).filter(Boolean);
     if (ids.length) out[a.clave] = Math.max(...ids);
   }
   return out;
+}
+
+/** Los nombres con que se busca un archivo declarado del paquete. */
+const nombresDe = (a) => [a.nombre, ...(Array.isArray(a.buscar) ? a.buscar : [])].map(nombreBase);
+
+/**
+ * Clave → pieza de Materiales de campo de la empresa con ese archivo: la
+ * publicada, vigente y más reciente, buscada por el nombre del archivo o por
+ * su código (PM-CO-000016). `descargable` sale del sello de la pieza: lo que
+ * solo se muestra no se descarga en las clases.
+ */
+export async function materialesDeCampo(db, paquete, companyId) {
+  const declarados = (Array.isArray(paquete?.archivos) ? paquete.archivos : []).filter((a) => a && a.clave);
+  if (!declarados.length || !companyId) return {};
+  const filas = await many(
+    db,
+    `SELECT f.id, f.original_name, f.extension, m.code,
+            (m.can_print OR m.can_email OR m.can_message OR m.can_social) AS descargable
+       FROM aula_field_materials m
+       JOIN aula_files f ON f.id = m.file_id
+      WHERE m.company_id = $1 AND m.status = 'publicado' AND m.deleted_at IS NULL
+        AND (m.valid_until IS NULL OR m.valid_until >= (now() AT TIME ZONE 'America/Bogota')::date)
+        AND f.status = 'listo' AND f.deleted_at IS NULL
+      ORDER BY m.updated_at DESC, m.id DESC`,
+    [companyId],
+  );
+  const out = {};
+  for (const a of declarados) {
+    const nombres = nombresDe(a);
+    const codigo = String(a.codigo || '').trim().toLowerCase();
+    const f = filas.find((x) => nombres.includes(nombreBase(x.original_name)))
+      || (codigo && filas.find((x) => String(x.code || '').trim().toLowerCase() === codigo));
+    if (f) out[a.clave] = { fileId: Number(f.id), descargable: Boolean(f.descargable) };
+  }
+  return out;
+}
+
+/**
+ * Copia un archivo de Materiales de campo como contenido de clase: otro
+ * objeto en el almacenamiento y otra fila, para que borrar o retirar la pieza
+ * del material de campo no rompa la clase (y al revés).
+ */
+async function copiarComoContenido(db, storage, fileId, now) {
+  const f = await one(db, 'SELECT original_name, mime_type, extension, storage_key FROM aula_files WHERE id = $1', [fileId]);
+  const partes = [];
+  for await (const parte of storage.readStream(f.storage_key)) partes.push(parte);
+  const clave = newStorageKey(f.extension, now);
+  const { sha256, size } = await storage.writeFile(clave, Buffer.concat(partes));
+  const fila = await one(
+    db,
+    `INSERT INTO aula_files (storage_key, original_name, mime_type, extension, size_bytes, received_bytes, sha256, purpose, status, created_at, updated_at)
+     VALUES ($1, $2, $3, $4, $5, $5, $6, 'contenido', 'listo', $7, $7) RETURNING id`,
+    [clave, f.original_name, f.mime_type, f.extension, size, sha256, now],
+  );
+  return Number(fila.id);
+}
+
+/**
+ * Los archivos que usa la revisión: los que ya son contenido de un curso con
+ * el mismo título y, si faltan, los de Materiales de campo de la empresa,
+ * copiados como contenido (necesita `storage`). Devuelve el mapa clave → id
+ * y las claves que el sello de su pieza no deja descargar.
+ */
+export async function archivosParaRevision(db, paquete, { companyId, storage = null, now = new Date() }) {
+  const ids = new Map(Object.entries(await archivosYaSubidos(db, paquete)).map(([k, v]) => [k, Number(v)]));
+  const piezas = await materialesDeCampo(db, paquete, companyId);
+  const sinDescarga = new Set(Object.entries(piezas).filter(([, p]) => !p.descargable).map(([k]) => k));
+  const copiados = [];
+  if (storage) {
+    for (const [k, pieza] of Object.entries(piezas)) {
+      if (ids.has(k)) continue;
+      ids.set(k, await copiarComoContenido(db, storage, pieza.fileId, now));
+      copiados.push(k);
+    }
+  }
+  return { ids, sinDescarga, copiados };
 }
 
 /** La revisión del paquete (2 en adelante), o null si es la primera. */
@@ -145,7 +221,7 @@ export async function sembrarPaquete(tx, paquete, { now = new Date(), revision =
  * Siembra los paquetes pendientes de `dir`. Devuelve los sembrados en
  * este arranque. Nunca lanza: cada error queda en su fila y en el log.
  */
-export async function sembrarPaquetes(db, { dir = DIR_PAQUETES, now = new Date(), log = () => {} } = {}) {
+export async function sembrarPaquetes(db, { dir = DIR_PAQUETES, now = new Date(), log = () => {}, storage = null } = {}) {
   let archivos;
   try {
     archivos = readdirSync(dir).filter((f) => f.endsWith('.json')).sort();
@@ -167,7 +243,7 @@ export async function sembrarPaquetes(db, { dir = DIR_PAQUETES, now = new Date()
     const revision = revisionDe(paquete);
     const previo = await one(db, 'SELECT sembrado_at FROM aula_paquetes_sembrados WHERE clave = $1', [clave]);
     if (previo?.sembrado_at) {
-      if (revision) await aplicarRevision(db, paquete, clave, revision, { now, log, hechos });
+      if (revision) await aplicarRevision(db, paquete, clave, revision, { now, log, hechos, storage });
       continue;
     }
     try {
@@ -197,7 +273,7 @@ export async function sembrarPaquetes(db, { dir = DIR_PAQUETES, now = new Date()
 export async function cursoVigente(db, clave) {
   return one(
     db,
-    `SELECT n.id
+    `SELECT n.id, n.company_id
        FROM aula_paquetes_sembrados s
        JOIN aula_courses o ON o.id = s.course_id
        JOIN aula_courses n ON n.kind = 'empresa' AND n.company_id = o.company_id
@@ -215,7 +291,7 @@ export async function cursoVigente(db, clave) {
  * o como curso nuevo que reemplaza al anterior (revisionCursoNuevo). Una sola
  * vez por revisión; si falla, no queda nada a medias y se reintenta.
  */
-async function aplicarRevision(db, paquete, clave, revision, { now, log, hechos }) {
+async function aplicarRevision(db, paquete, clave, revision, { now, log, hechos, storage = null }) {
   const fila = claveRevision(clave, revision);
   const hecha = await one(db, 'SELECT sembrado_at FROM aula_paquetes_sembrados WHERE clave = $1', [fila]);
   if (hecha?.sembrado_at) return;
@@ -224,9 +300,9 @@ async function aplicarRevision(db, paquete, clave, revision, { now, log, hechos 
       const r = await db.tx(async (tx) => {
         const vigente = await cursoVigente(tx, clave);
         if (!vigente) throw new Error('No hay un curso publicado de este paquete donde aplicar la revisión.');
-        const archivos = await archivosYaSubidos(tx, paquete);
-        const ids = new Map(Object.entries(archivos).map(([k, v]) => [k, Number(v)]));
-        const resumen = await aplicarEnElLugar(tx, paquete, { cursoId: vigente.id, ids, revision, now });
+        const { ids, sinDescarga, copiados } = await archivosParaRevision(tx, paquete, { companyId: vigente.company_id, storage, now });
+        const resumen = await aplicarEnElLugar(tx, paquete, { cursoId: vigente.id, ids, sinDescarga, revision, now });
+        resumen.copiadosDeMaterialesDeCampo = copiados;
         await tx.query(GUARDAR_HECHO, [fila, vigente.id, now]);
         await tx.query('UPDATE aula_paquetes_sembrados SET course_id = $2, updated_at = $3 WHERE clave = $1', [clave, vigente.id, now]);
         return { courseId: vigente.id, revision, enElLugar: true, ...resumen };
