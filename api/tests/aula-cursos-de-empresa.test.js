@@ -620,4 +620,21 @@ describe('revisión nueva de un paquete ya sembrado', () => {
       await rm(dir, { recursive: true, force: true });
     }
   });
+
+  it('usa también el tipo de la pieza (tríptico, ficha…) y dice, sin títulos, qué piezas quedaron sin usar', async () => {
+    const paquete = JSON.parse(await readFile(path.join(DIR_PAQUETES, 'liratida-pharmarket.json'), 'utf8'));
+    const { rows: [otra] } = await t.db.query("INSERT INTO aula_companies (name) VALUES ('Laboratorio de prueba tipos') RETURNING id");
+    const enlace = (titulo, kind, audience = 'medico') => t.db.query(
+      `INSERT INTO aula_field_materials (company_id, title, kind, audience, external_url, status)
+       VALUES ($1, $2, $3, $4, 'https://drive.google.com/file/d/x/view', 'borrador') RETURNING id`,
+      [otra.id, titulo, kind, audience],
+    );
+    await enlace('Pieza para la visita 2026', 'triptico');
+    await enlace('Lámina de inicio', 'lamina');
+    const halladas = await materialesDeCampo(t.db, paquete, otra.id);
+    expect(Object.keys(halladas)).toEqual(['triptico']);
+    expect(halladas.triptico).toMatchObject({ url: 'https://drive.google.com/file/d/x/view', estado: 'borrador' });
+    expect(halladas.sinUsar).toEqual([{ tipo: 'lamina', publico: 'medico', estado: 'borrador', comoEnlace: true }]);
+    expect(JSON.stringify(halladas)).not.toContain('Lámina');
+  });
 });

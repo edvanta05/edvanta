@@ -260,7 +260,7 @@ app.get('/api/health/cursos-empresa', async (_req, res) => {
         clave: paquete.clave,
         revision: paquete.revision || 1,
         cursoVigente: vigente?.id ?? null,
-        materialesDeCampo: conteo,
+        materialesDeCampo: conteo ? { ...conteo, sinUsar: piezas.sinUsar || [] } : null,
         // Por clave: si ya es contenido de clase, y el estado de su pieza en
         // Materiales de campo (publicado, borrador, retirado, vencida o false
         // si no hay pieza con ese archivo), con si su sello deja descargarla.
@@ -281,6 +281,10 @@ app.get('/api/health/cursos-empresa', async (_req, res) => {
               (SELECT count(*)::int FROM aula_lessons l WHERE l.course_id = c.id AND l.deleted_at IS NULL) AS clases,
               (SELECT count(*)::int FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
                 WHERE l.course_id = c.id AND b.deleted_at IS NULL AND b.type IN ('pdf', 'archivos', 'infografia', 'imagen')) AS bloques_con_archivo,
+              (SELECT count(*)::int FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
+                WHERE l.course_id = c.id AND b.deleted_at IS NULL AND b.type = 'enlace') AS bloques_con_enlace,
+              (SELECT v.version_number FROM aula_course_versions v WHERE v.id = c.current_version_id) AS version_publicada,
+              (SELECT v.published_at FROM aula_course_versions v WHERE v.id = c.current_version_id) AS version_publicada_at,
               (SELECT count(*)::int FROM aula_assignments a WHERE a.course_id = c.id AND a.revoked_at IS NULL) AS asignaciones
          FROM aula_courses c
         WHERE c.kind = 'empresa' AND c.deleted_at IS NULL

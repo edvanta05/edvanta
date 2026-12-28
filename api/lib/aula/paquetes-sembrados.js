@@ -149,7 +149,7 @@ export async function materialesDeCampo(db, paquete, companyId) {
   if (!declarados.length || !companyId) return {};
   const filas = await many(
     db,
-    `SELECT m.id AS pieza_id, f.id, f.original_name, f.extension, m.title, m.code, m.status, m.external_url,
+    `SELECT m.id AS pieza_id, f.id, f.original_name, f.extension, m.title, m.kind, m.audience, m.code, m.status, m.external_url,
             (m.valid_until IS NOT NULL AND m.valid_until < (now() AT TIME ZONE 'America/Bogota')::date) AS vencida,
             (m.status <> 'publicado' OR m.can_print OR m.can_email OR m.can_message OR m.can_social) AS descargable
        FROM aula_field_materials m
@@ -193,11 +193,16 @@ export async function materialesDeCampo(db, paquete, companyId) {
     const grupos = (Array.isArray(a.palabras) ? a.palabras : []).filter((g) => Array.isArray(g) && g.length);
     if (out[a.clave] || !grupos.length) continue;
     const f = libres(a).find((x) => {
-      const p = new Set([...palabrasDe(x.title), ...palabrasDe(x.original_name), ...palabrasDe(x.code)]);
+      const p = new Set([...palabrasDe(x.title), ...palabrasDe(x.original_name), ...palabrasDe(x.code), ...palabrasDe(x.kind)]);
       return grupos.some((g) => g.every((w) => p.has(String(w).toLowerCase())));
     });
     if (f) asignar(a, f);
   }
+  // Sin enumerar: lo que el diagnóstico puede decir de las piezas que no se usaron.
+  Object.defineProperty(out, 'sinUsar', {
+    enumerable: false,
+    value: filas.filter((x) => !usadas.has(x.pieza_id)).map((x) => ({ tipo: x.kind, publico: x.audience, estado: x.status, comoEnlace: !x.id })),
+  });
   return out;
 }
 
