@@ -2,8 +2,10 @@ import { useEffect, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import { Boton, Flecha, HeroeMarco } from '../components/edvanta/instituciones';
-import { CargandoPagina, EnDosTonos, FilaCurso, NoAbre } from '../components/edvanta/piezasCatalogo';
+import { Boton, Flecha } from '../components/edvanta/instituciones';
+import { CargandoPagina, EnDosTonos, NoAbre } from '../components/edvanta/piezasCatalogo';
+import { CierreDeVitrina, HeroeDeVitrina, PlanDeCursos, Vitrina, useVitrina } from '../components/edvanta/vitrina';
+import { rutaDeCurso } from '../lib/slug';
 import { apiUrl } from '../config/api';
 import { updatePageSeo } from '../utils/seo';
 import { metaDeCompetencia } from '../../api/lib/meta-seo.js';
@@ -15,14 +17,6 @@ const LEVEL_LABELS = {
   foundation: 'Fundamentos',
   working: 'Aplicación práctica',
   advanced: 'Dominio avanzado',
-};
-
-// Una foto por tipo de competencia, de las que ya usa el sitio.
-const FOTOS = {
-  technical: { foto: 'area-calidad', alt: 'Un profesional de laboratorio con gafas y guantes revisa un frasco a contraluz' },
-  digital: { foto: 'hoja-de-vida', alt: 'Un profesional trabaja en su portátil frente a un ventanal' },
-  business: { foto: 'regulacion', alt: 'Una profesional revisa documentos en su escritorio' },
-  human: { foto: 'area-habilidades', alt: 'Un profesional con bata conversa con dos colegas en una sala de trabajo' },
 };
 
 export default function CompetencyPage() {
@@ -77,6 +71,8 @@ export default function CompetencyPage() {
     });
   }, [skill]);
 
+  const vitrina = useVitrina('competencia', skill?.slug || slug, courses.map(rutaDeCurso));
+
   if (loading || error || !skill) {
     return (
       <div className="min-h-screen bg-white">
@@ -100,24 +96,19 @@ export default function CompetencyPage() {
   // Llegó por un nombre anterior de la competencia: a su dirección vigente.
   if (skill.slug && skill.slug !== slug) return <Navigate to={`/competencias/${skill.slug}`} replace />;
 
-  const foto = FOTOS[skill.skill_type] || FOTOS.technical;
-
   return (
     <div className="min-h-screen bg-white">
       <SiteHeader />
       <main>
         <div className="pg">
-          <HeroeMarco
-            {...foto}
-            carpeta="/img/recursos"
-            ancho={960}
-            alto={768}
-            titulo={<EnDosTonos>{skill.name}</EnDosTonos>}
-            talla="md"
-            lead={skill.description}
-            acciones={<Boton href="#carreras">Ver dónde se usa</Boton>}
+          <HeroeDeVitrina
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Competencias', to: '/competencias' }, { label: skill.name }]}
+            titulo={<EnDosTonos>{skill.name}</EnDosTonos>}
+            lead={skill.description}
+            vitrina={vitrina}
           />
+          <PlanDeCursos vitrina={vitrina} nombre={skill.name} />
+          <Vitrina vitrina={vitrina} nombre={skill.name} />
 
           <section className="s2 ct2 cat-filas" id="carreras">
             <div className="wrap">
@@ -170,20 +161,7 @@ export default function CompetencyPage() {
             </div>
           </section>
 
-          <section className="s2" id="cursos">
-            <div className="wrap">
-              <div className="s2h">
-                <h2>Cursos verificados que la desarrollan</h2>
-                <p>La relación se basa en cobertura de competencia, no solo en coincidencias de título.</p>
-                {courses.length > 0 && <Boton to={`/cursos?skill=${skill.slug}`} tono="s">Ver en el catálogo</Boton>}
-              </div>
-              {courses.length ? (
-                <div className="cat-pares">{courses.map((course) => <FilaCurso key={course.id} curso={course} />)}</div>
-              ) : (
-                <div className="no0"><p>Aún no hay cursos con relación editorial verificada. <Link to="/cursos" className="ul">Buscar en todo el catálogo</Link></p></div>
-              )}
-            </div>
-          </section>
+          <CierreDeVitrina vitrina={vitrina} />
         </div>
         <TextoDePerfil tipo="competencia" slug={skill.slug} />
       </main>

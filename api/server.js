@@ -239,6 +239,67 @@ app.get('/api/health', (_req, res) => {
   });
 });
 
+// Estado de los cursos de empresa sembrados desde el repositorio
+// (api/data/cursos-empresa): si cada revisión se aplicó o con qué error, qué
+// archivos del paquete ya están en las clases o en Materiales de campo (sí o
+// no, por clave) y cuántos bloques
+// con archivo y asignaciones tiene cada versión del curso. Es público: solo
+// claves, números y estados; ni nombres de archivo, ni personas, ni contenido.
+app.get('/api/health/cursos-empresa', async (_req, res) => {
+  try {
+    const { DIR_PAQUETES, archivosYaSubidos, cursoVigente, materialesDeCampo } = await import('./lib/aula/paquetes-sembrados.js');
+    const { readdirSync } = await import('node:fs');
+    const paquetes = [];
+    for (const nombre of readdirSync(DIR_PAQUETES).filter((f) => f.endsWith('.json')).sort()) {
+      const paquete = JSON.parse(readFileSync(path.join(DIR_PAQUETES, nombre), 'utf8'));
+      const vigente = await cursoVigente(aulaDb, paquete.clave);
+      const subidos = await archivosYaSubidos(aulaDb, paquete);
+      const piezas = await materialesDeCampo(aulaDb, paquete, vigente?.company_id);
+      const { rows: [conteo] } = vigente
+        ? await pool.query(
+          `SELECT count(*)::int AS total, count(*) FILTER (WHERE status = 'publicado')::int AS publicados
+             FROM aula_field_materials WHERE company_id = $1 AND deleted_at IS NULL`,
+          [vigente.company_id],
+        )
+        : { rows: [null] };
+      paquetes.push({
+        clave: paquete.clave,
+        revision: paquete.revision || 1,
+        cursoVigente: vigente?.id ?? null,
+        materialesDeCampo: conteo,
+        // Por clave: si ya es contenido de clase, y el estado de su pieza en
+        // Materiales de campo (publicado, borrador, retirado, vencida o false
+        // si no hay pieza con ese archivo), con si su sello deja descargarla.
+        archivos: Object.fromEntries((paquete.archivos || []).map((a) => [a.clave, {
+          contenido: Boolean(subidos[a.clave]),
+          materialDeCampo: piezas[a.clave]?.estado || false,
+          ...(piezas[a.clave] ? { descargable: piezas[a.clave].descargable } : {}),
+        }])),
+      });
+    }
+    const { rows: sembrados } = await pool.query(
+      `SELECT clave, course_id, sembrado_at, left(error, 200) AS error, updated_at
+         FROM aula_paquetes_sembrados ORDER BY clave`,
+    );
+    const { rows: cursos } = await pool.query(
+      `SELECT c.id, c.status, c.created_at, c.published_at,
+              (SELECT count(*)::int FROM aula_lessons l WHERE l.course_id = c.id AND l.deleted_at IS NULL) AS clases,
+              (SELECT count(*)::int FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
+                WHERE l.course_id = c.id AND b.deleted_at IS NULL AND b.type IN ('pdf', 'archivos', 'infografia', 'imagen')) AS bloques_con_archivo,
+              (SELECT count(*)::int FROM aula_assignments a WHERE a.course_id = c.id AND a.revoked_at IS NULL) AS asignaciones
+         FROM aula_courses c
+        WHERE c.kind = 'empresa' AND c.deleted_at IS NULL
+          AND lower(btrim(c.title)) IN (
+            SELECT lower(btrim(x.title)) FROM aula_courses x JOIN aula_paquetes_sembrados p ON p.course_id = x.id
+          )
+        ORDER BY c.id`,
+    );
+    res.set('Cache-Control', 'no-store').json({ ok: true, paquetes, sembrados, cursos });
+  } catch (e) {
+    res.status(503).json({ ok: false, error: e.message });
+  }
+});
+
 // Readiness: ¿la API puede servir tráfico real? Valida DB.
 app.get('/api/health/db', async (_req, res) => {
   const t0 = Date.now();
@@ -579,6 +640,7 @@ async function start() {
         try {
           const { sembrarPaquetes } = await import('./lib/aula/paquetes-sembrados.js');
           const sembrados = await sembrarPaquetes(aulaDb, {
+            storage: aulaStorage,
             log: (x) => console.log(JSON.stringify({ level: 'info', ns: 'aula', ...x })),
           });
           if (sembrados.length) console.log(JSON.stringify({ level: 'info', ns: 'aula', msg: 'Cursos de empresa sembrados', claves: sembrados.map((x) => x.clave) }));
@@ -711,6 +773,26 @@ async function start() {
     };
     setTimeout(vueltaPanel, 9 * 60 * 1000);
     setInterval(vueltaPanel, 60 * 60 * 1000);
+  }
+
+  // Cursos de empresa sembrados (lib/aula/paquetes-sembrados.js): cada 15
+  // minutos, la pieza que se sube a Materiales de campo entra a las clases
+  // que la usan (solo bloques con archivo; publica versión solo si algo
+  // entró). Un proceso a la vez. ARCHIVOS_PAQUETES=apagado la detiene.
+  if (process.env.DATABASE_URL && process.env.ARCHIVOS_PAQUETES !== 'apagado') {
+    const vueltaArchivos = async () => {
+      try {
+        const { sincronizarArchivosDePaquetes } = await import('./lib/aula/paquetes-sembrados.js');
+        await conCandado(pool, CANDADOS.ARCHIVOS_PAQUETES, () => sincronizarArchivosDePaquetes(aulaDb, {
+          storage: aulaStorage,
+          log: (x) => console.log(JSON.stringify({ level: 'info', ns: 'aula', ...x })),
+        }));
+      } catch (e) {
+        console.error(JSON.stringify({ level: 'error', msg: 'Falló la puesta al día de archivos de cursos de empresa', error: e.message }));
+      }
+    };
+    setTimeout(vueltaArchivos, 3 * 60 * 1000);
+    setInterval(vueltaArchivos, 15 * 60 * 1000);
   }
 
   // PayPal: cada 15 minutos pone al día las órdenes que quedaron a medias

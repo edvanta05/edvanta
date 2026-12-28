@@ -8,16 +8,16 @@
 const CURSOS = ['Ver todos los cursos', '/cursos'];
 const RUTAS = ['Ver todas las rutas', '/rutas'];
 const COMPETENCIAS = ['Ver las competencias', '/competencias'];
-const BPM = ['Curso gratis: Buenas Prácticas de Manufactura (BPM)', '/curso-de-buenas-practicas-de-manufactura-bpm'];
-const CAPA = ['Curso gratis: Gestión de Desviaciones y CAPA', '/curso-de-gestion-de-desviaciones-y-capa'];
-const CALIDAD = ['Curso gratis: Gestión de Calidad Farmacéutica', '/curso-de-gestion-de-calidad-farmaceutica'];
-const RIESGOS = ['Curso gratis: Gestión de Riesgos en la Calidad Farmacéutica', '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica'];
-const VALIDA = ['Curso gratis: Validaciones y Calificaciones', '/curso-de-validaciones-y-calificaciones'];
-const CONTROL = ['Curso gratis: Control de Calidad de Medicamentos', '/curso-de-control-de-calidad-de-medicamentos'];
-const REGULATORIO = ['Curso gratis: Asuntos Regulatorios Farmacéuticos en Colombia', '/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia'];
-const TRAMITES = ['Curso gratis: Gestión Documental de Trámites ante el INVIMA', '/curso-de-gestion-documental-de-tramites-ante-el-invima'];
-const GDF = ['Curso gratis: Buenas Prácticas de Documentación Farmacéutica', '/curso-de-buenas-practicas-de-documentacion-farmaceutica'];
-const SIGUIENTE = (enlaces) => ({ titulo: 'Para dónde seguir', parrafo: 'Los cursos de la ruta son gratuitos y se pueden tomar en el orden que propone, o sueltos si ya dominas una parte.', enlaces });
+const BPM = ['Curso: Buenas Prácticas de Manufactura (BPM)', '/curso-de-buenas-practicas-de-manufactura-bpm'];
+const CAPA = ['Curso: Gestión de Desviaciones y CAPA', '/curso-de-gestion-de-desviaciones-y-capa'];
+const CALIDAD = ['Curso: Gestión de Calidad Farmacéutica', '/curso-de-gestion-de-calidad-farmaceutica'];
+const RIESGOS = ['Curso: Gestión de Riesgos en la Calidad Farmacéutica', '/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica'];
+const VALIDA = ['Curso: Validaciones y Calificaciones', '/curso-de-validaciones-y-calificaciones'];
+const CONTROL = ['Curso: Control de Calidad de Medicamentos', '/curso-de-control-de-calidad-de-medicamentos'];
+const REGULATORIO = ['Curso: Asuntos Regulatorios Farmacéuticos en Colombia', '/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia'];
+const TRAMITES = ['Curso: Gestión Documental de Trámites ante el INVIMA', '/curso-de-gestion-documental-de-tramites-ante-el-invima'];
+const GDF = ['Curso: Buenas Prácticas de Documentación Farmacéutica', '/curso-de-buenas-practicas-de-documentacion-farmaceutica'];
+const SIGUIENTE = (enlaces) => ({ titulo: 'Para dónde seguir', parrafo: 'La primera unidad de cada curso es gratis. Los cursos se pueden tomar en el orden que propone, o sueltos si ya dominas una parte.', enlaces });
 
 export const TEXTOS_RUTAS = {
   'farmacovigilancia': {

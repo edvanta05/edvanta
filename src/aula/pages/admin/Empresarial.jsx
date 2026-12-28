@@ -15,7 +15,7 @@
 import { useState } from 'react';
 import { useLocation, useParams } from 'react-router-dom';
 import {
-  Building2, Download, FolderOpen, Inbox, Pencil, Plus, Trash2,
+  Building2, Download, FileUp, FolderOpen, Inbox, Pencil, Plus, Trash2,
 } from 'lucide-react';
 import { del, downloadFrom, get, patch, post } from '../../api';
 import { useAsync } from '../../hooks';
@@ -35,6 +35,7 @@ import { EmptyState, ErrorState, LoadingBlock } from '../../ui/States';
 import { DataTable, SearchInput } from '../../ui/Table';
 import { Segmented } from '../../ui/Tabs';
 import { useToast } from '../../ui/Toast';
+import { CargarMaterialesModal } from './CargarMateriales';
 
 const opciones = (o) => Object.entries(o).map(([value, label]) => ({ value, label }));
 
@@ -215,6 +216,7 @@ export function EmpresaCapacitacion() {
   const toast = useToast();
   const [tab, setTab] = useState(useLocation().hash === '#solicitudes' ? 'solicitudes' : 'equipo');
   const [nuevo, setNuevo] = useState(false);
+  const [cargando, setCargando] = useState(false);
   const [editando, setEditando] = useState(null);
   const [borrando, setBorrando] = useState(null);
 
@@ -323,7 +325,12 @@ export function EmpresaCapacitacion() {
         <Card
           title="Material de campo"
           description="Lo que el equipo se lleva a la visita. La clasificación de canal dice qué puede hacer con cada pieza."
-          actions={<Button size="sm" icon={Plus} onClick={() => setNuevo(true)}>Nuevo material</Button>}
+          actions={(
+            <div className="flex flex-wrap gap-2">
+              <Button size="sm" variant="secondary" icon={Plus} onClick={() => setNuevo(true)}>Nuevo material</Button>
+              <Button size="sm" icon={FileUp} disabled={!materiales.data} onClick={() => setCargando(true)}>Subir varios</Button>
+            </div>
+          )}
         >
           {materiales.loading && !materiales.data && <LoadingBlock rows={2} />}
           {materiales.error && <ErrorState error={materiales.error} onRetry={materiales.reload} />}
@@ -356,7 +363,7 @@ export function EmpresaCapacitacion() {
               icon={FolderOpen}
               title="Sin material de campo"
               description="Carga las láminas, fichas y formatos que el equipo usa en la visita."
-              action={<Button icon={Plus} onClick={() => setNuevo(true)}>Nuevo material</Button>}
+              action={<Button icon={FileUp} onClick={() => setCargando(true)}>Subir varios</Button>}
             />
           ))}
         </Card>
@@ -389,6 +396,8 @@ export function EmpresaCapacitacion() {
         </Card>
       )}
 
+      <CargarMaterialesModal open={cargando} onClose={() => setCargando(false)} empresa={{ id, name: empresa.name }}
+        materiales={materiales.data?.items || []} onSaved={materiales.reload} />
       <MaterialModal open={nuevo} onClose={() => setNuevo(false)} empresaId={id} onSaved={materiales.reload} />
       {editando && (
         <MaterialModal open onClose={() => setEditando(null)} empresaId={id} material={editando} onSaved={materiales.reload} />

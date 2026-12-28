@@ -460,13 +460,47 @@ function SlidesBlock({ block }) {
   );
 }
 
+// Uno tras otro: el navegador pide permiso una vez para varias descargas.
+function descargarTodos(items) {
+  items.forEach((item, i) => setTimeout(() => {
+    const a = document.createElement('a');
+    a.href = fileUrl(item.fileId, { download: true });
+    a.rel = 'noopener';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }, i * 600));
+}
+
 function FilesBlock({ block, files }) {
   const { data } = block;
+  const items = data.items || [];
   return (
-    <section className="rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white">
-      <h3 className="border-b border-[var(--aula-border)] px-4 py-3 text-base font-bold">{data.title || 'Material para descargar'}</h3>
+    <section className="overflow-hidden rounded-[var(--aula-radius-lg)] border border-[#e3e9f2] bg-white shadow-[0_1px_2px_rgba(20,35,63,.04),0_6px_18px_-8px_rgba(20,35,63,.12)]">
+      {/* Cabecera como en las landing: degradado suave y la acción en píldora turquesa. */}
+      <div className="flex flex-wrap items-center gap-4 border-b border-[#e3e9f2] bg-[linear-gradient(135deg,#eef1ff_0%,#e9e2f8_32%,#ddf3f2_70%,#f4fafa_100%)] px-5 py-4">
+        <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white text-[#1f666c] shadow-sm">
+          <Download className="h-5 w-5" aria-hidden="true" />
+        </span>
+        <div className="min-w-0 flex-1">
+          <h3 className="text-base font-bold text-[#152d60]">{data.title || 'Material para descargar'}</h3>
+          <p className="text-sm text-[#3a3a3a]">{items.length === 1 ? '1 archivo' : `${items.length} archivos`}</p>
+        </div>
+        {items.length > 1 && (
+          <button
+            type="button"
+            onClick={() => descargarTodos(items)}
+            className="group inline-flex min-h-[50px] items-center gap-4 rounded-full bg-[#1f666c] py-0 pl-6 pr-[6px] font-semibold text-white shadow-[0_10px_22px_-12px_rgba(31,102,108,.7)] transition-colors duration-300 hover:bg-[#152d60] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#152d60]"
+          >
+            Descargar todo
+            <span className="grid h-[38px] w-[38px] place-items-center rounded-full bg-white/15 transition-colors duration-300 group-hover:bg-[#a9dbde] group-hover:text-[#152d60]">
+              <Download className="h-[18px] w-[18px]" aria-hidden="true" />
+            </span>
+          </button>
+        )}
+      </div>
       <ul className="divide-y divide-[var(--aula-border)]">
-        {(data.items || []).map((item, i) => {
+        {items.map((item, i) => {
           const file = fileOf(files, item.fileId);
           return (
             <li key={`${item.fileId}-${i}`} className="flex flex-wrap items-center gap-3 px-4 py-3">

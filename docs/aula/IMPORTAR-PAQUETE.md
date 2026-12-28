@@ -94,10 +94,16 @@ arrancar la API (`ordenarCapacitacionesReimportadas`).
   Los que llevan archivo (`pdf`, `presentacion`, `imagen`, `infografia`,
   `video`, `audio`) lo nombran en `archivo` con su clave; el importador
   pone `data.fileId`. Video y presentación con `data.source: "enlace"` no
-  llevan archivo. `galeria` y `archivos` (varios archivos) no se importan
-  en esta versión. `allowDownload` es `false` si no se indica.
+  llevan archivo. `archivos` (varios archivos para descargar, con el botón
+  «Descargar todo») nombra cada uno en `data.items[].archivo`, con su
+  `label` y su `description`; un archivo `opcional` que falta se quita de
+  la lista, y si no queda ninguno el bloque se omite. `galeria` no se
+  importa en esta versión. `allowDownload` es `false` si no se indica.
 - `experiencia`: el esquema de `api/lib/experiencia.js`, igual que en
-  `contenido/experiencias/`.
+  `contenido/experiencias/`. Incluye `dialogos`: diálogos de visita que se
+  leen turno a turno, con el paso de la visita, los códigos de respuesta
+  autorizada, la pieza que se muestra y momentos de decisión en los que
+  quien estudia elige qué diría (exactamente una opción correcta).
 - `quiz` (uno por unidad), `foros` (hasta 4) y `actividades` (hasta 5):
   los mismos campos que el panel de autoría (`readQuiz`, `readForum`,
   `readActivity` en `api/lib/aula/authoring.js`). Se crean **publicados**:
@@ -143,7 +149,61 @@ Campos extra del paquete sembrado:
 ```
 
 Hoy hay uno: `liratida-pharmarket.json`, el entrenamiento LIRATIDA® de la
-fuerza comercial de Pharmarket (4 unidades, 12 clases).
+fuerza comercial de Pharmarket (6 unidades, 22 clases, con la unidad del Plan de Marketing 2027,
+más una clase opcional de introducción en podcast, tomada del Curso de liraglutida de Edvanta).
+
+### Publicar un contenido nuevo de un paquete ya sembrado
+
+Editar el JSON no cambia un curso que ya se sembró. Para que la API publique
+la versión nueva sola, sube `"revision"` en el paquete (2, 3…) y fusiona a
+`main`. En el siguiente arranque la API aplica la revisión **en el curso
+vigente** (el publicado más reciente con el mismo título en la misma
+empresa), sin crear otro (`api/lib/aula/revision-en-el-lugar.js`):
+
+- cada clase del paquete se busca por su título y recibe su contenido
+  nuevo: la experiencia y el destacado se actualizan, el PDF o el kit de
+  descarga que falta se agrega y el que ya está se deja;
+- lo que se agregó a mano en el panel se conserva, al final de la clase;
+- se publica una versión nueva y quien estaba inscrito pasa a ella. Las
+  clases conservan su id, así que **nadie pierde su avance**.
+
+Si una clase del paquete no está en el curso (se cambió la estructura: una
+clase nueva, otro título), la revisión no se aplica y queda con su error.
+Una clase nueva se agrega con una migración, como
+`315_liratida_clase_podcast.sql`, y después el paquete la lleva. Con
+`"revisionCursoNuevo": true` la revisión se importa como curso nuevo, el
+anterior le pasa sus asignaciones y queda archivado; el avance no pasa.
+Cada revisión se aplica una sola vez (fila `<clave>@revision-N` en
+`aula_paquetes_sembrados`, con el error si falló). El estado se consulta en
+`https://api.edvanta.co/api/health/cursos-empresa`.
+
+Los PDF de la empresa no van en el repositorio. El paquete los declara en
+`"archivos"` con `"opcional": true`, y `"buscar"` puede listar otros nombres
+con que se subieron. Al sembrar o al aplicar una revisión, la API busca esos
+archivos entre los que ya se subieron con «Importar paquete» para un curso de
+empresa con el mismo título, aunque ese curso ya esté archivado
+(`archivosYaSubidos` en `api/lib/aula/paquetes-sembrados.js`). Compara el
+nombre sin mayúsculas ni el « (1)» que agrega Drive, y si hay varias copias
+toma la última subida. Si no encuentra un archivo, deja por fuera el bloque
+que lo usa. Al aplicar una revisión, si un archivo no está en las clases, la
+API lo busca también en **Materiales de campo** de la empresa: cualquier
+pieza que no se haya borrado (publicada, en borrador, retirada o vencida, con
+o sin registro sanitario; la publicada primero), con ese nombre de archivo o
+con el código del archivo (`"codigo": "PM-CO-000016"`). La copia como
+contenido de clase (otro objeto en el almacenamiento, bajo `paquetes/`, para
+que retirar la pieza no rompa la clase). Una pieza publicada sigue su sello:
+si solo se muestra, queda en la clase sin descarga y no entra al kit de
+salida de campo. Una sin publicar se descarga como diga el paquete. No hace
+falta otra revisión cuando se sube una pieza: cada 15 minutos la API revisa
+Materiales de campo y la pieza entra sola a las clases que la usan y al kit
+(`sincronizarArchivosDePaquetes`). Esa puesta al día solo agrega o actualiza
+bloques con archivo, deja el texto de la clase como esté y publica una
+versión solo si algo entró (`ARCHIVOS_PAQUETES=apagado` la detiene). En
+`/api/health/cursos-empresa` cada archivo dice si ya está en las clases y el
+estado de su pieza (`publicado`, `borrador`, `retirado`, `vencida`, o `false`
+si ninguna pieza tiene ese archivo). En LIRATIDA® son los 9 PDF del material de campo: ficha técnica,
+fichas comerciales, ficha resumida, tríptico, diálogo de visita y las tres
+cartillas, cada uno dentro de las clases que lo usan.
 
 ## Empresas por dominio de correo
 

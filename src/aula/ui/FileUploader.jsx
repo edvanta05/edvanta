@@ -7,7 +7,7 @@ import { ProgressBar } from './Page';
 
 const rulesCache = new Map();
 
-function useUploadRules(purpose, context) {
+export function useUploadRules(purpose, context) {
   const cacheKey = `${purpose}:${JSON.stringify(context || {})}`;
   const [rules, setRules] = useState(() => rulesCache.get(cacheKey) || null);
   const [error, setError] = useState(null);

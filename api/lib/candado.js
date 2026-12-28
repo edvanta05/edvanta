@@ -28,6 +28,7 @@ export const CANDADOS = Object.freeze({
   CAMPANA_RUTA: 7_420_006,   // campaña de la ruta gratuita a listas importadas (lib/aula/campana-ruta-gratuita.js)
   CAMPANAS_PANEL: 7_420_007, // campañas escritas en el panel (lib/aula/correos-panel.js)
   PAYPAL: 7_420_008,         // conciliación de órdenes de PayPal (lib/paypal-tienda.js)
+  ARCHIVOS_PAQUETES: 7_420_009, // PDF de Materiales de campo en las clases (lib/aula/paquetes-sembrados.js)
 });
 
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));

@@ -1,0 +1,236 @@
+{
+ "Introducción al curso: por qué la liraglutida exige un visitador bien formado": {
+  "tipo": "podcast",
+  "url": "/audio/clases/liraglutida-visita-1/introduccion-al-curso-podcast-ed23d2a5.mp3",
+  "segundos": 717.8,
+  "voz": "Laura y Andrea",
+  "modelo": "eleven_v4",
+  "caracteres": 10974,
+  "huella": "ed23d2a5534e396f",
+  "marcas": [
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    29.9,
+    "objetivos"
+   ],
+   [
+    29.9,
+    "objetivo"
+   ],
+   [
+    53.9,
+    "situacion"
+   ],
+   [
+    101.6,
+    "s1.0"
+   ],
+   [
+    123.4,
+    "s1.1"
+   ],
+   [
+    150.3,
+    "s1.2"
+   ],
+   [
+    180.8,
+    "i1"
+   ],
+   [
+    180.8,
+    "s1.3"
+   ],
+   [
+    212,
+    "s2.0"
+   ],
+   [
+    240.5,
+    "f0"
+   ],
+   [
+    240.5,
+    "f1"
+   ],
+   [
+    240.5,
+    "s2.1"
+   ],
+   [
+    272.3,
+    "s2.2"
+   ],
+   [
+    290.2,
+    "s2.3"
+   ],
+   [
+    320.4,
+    "s2.4"
+   ],
+   [
+    349.1,
+    "s3.0"
+   ],
+   [
+    379.4,
+    "s3.1"
+   ],
+   [
+    401.5,
+    "s3.2"
+   ],
+   [
+    414.6,
+    "s3.3"
+   ],
+   [
+    442.5,
+    "f2"
+   ],
+   [
+    442.5,
+    "s3.4"
+   ],
+   [
+    471.4,
+    "s4.0"
+   ],
+   [
+    491.4,
+    "s4.1"
+   ],
+   [
+    530.6,
+    "s4.2"
+   ],
+   [
+    554.3,
+    "f3"
+   ],
+   [
+    554.3,
+    "s4.3"
+   ],
+   [
+    572.9,
+    "s4.4"
+   ],
+   [
+    598.3,
+    "s5.0"
+   ],
+   [
+    598.3,
+    "s5.1"
+   ],
+   [
+    598.3,
+    "s5.2"
+   ],
+   [
+    655.5,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Doctora: Perdón… ¿esta es la de diabetes, o la de bajar de peso?",
+    "Silencio. Esa pregunta, así de sencilla, dejó muda a una visitadora médica en pleno consultorio. Y hoy vamos a hacer que a vos no te pase.",
+    "¿Qué más, pues? Te doy la bienvenida al Curso de liraglutida para visitadores médicos, de Edvanta. Servite un tintico, ponete los audífonos… y vení te cuento."
+   ],
+   "objetivo": [
+    "Te propongo un trato. Vos me regalás unos minutos, y al final vas a poder responder tres preguntas que un médico te puede hacer cualquier día. Qué es la liraglutida, y por qué dura lo que dura. Cuáles son sus dos usos, que no llevan la misma dosis. Y qué podés decir, y qué no, según la norma colombiana. Y en el camino, yo también te voy a preguntar a vos. Así que… ¡pilas!"
+   ],
+   "situacion": [
+    "Te presento a Daniela, la protagonista de nuestro caso. Lleva dos semanas como visitadora en Bogotá. Llega donde una endocrinóloga con su folleto de liraglutida en la mano y el discurso bien aprendido. La doctora la escucha un minuto. Uno. Y arranca.",
+    "Doctora: ¿Es la de diabetes, o la de bajar de peso?",
+    "Primera.",
+    "Doctora: Una paciente me dijo que la consigue más barata por internet. ¿Eso es seguro?",
+    "Segunda.",
+    "Doctora: Y si me va a hablar de eficacia… ¿me trae el estudio completo?",
+    "Tercera. ¿Y Daniela? Nada. Ni una sola. Y no es que sea mala para su trabajo. Es que ella se aprendió un folleto… y la doctora le preguntó por la ciencia. Vamos a arreglar eso, pregunta por pregunta."
+   ],
+   "s1.0": [
+    "Arranquemos por una hormona que vos ya tenés en el cuerpo. Se llama GLP-1. La producen, entre otras, unas células del intestino, y sale cuando comés. ¿El problema? Que no dura nada. Uno o dos minutos. Lo que se demora un semáforo en cambiar. Llega una enzima, la DPP-4, la degrada… y chao efecto."
+   ],
+   "s1.1": [
+    "Entonces la ciencia se hizo una muy buena pregunta: ¿y si hacemos una versión que esa enzima no dañe tan fácil? De ahí nacieron los agonistas del receptor de GLP-1. Y la liraglutida es uno de ellos. Es casi igual a la hormona original, pero con un añadido: una cadena de ácido graso. Pensá en esa cadena como un gancho. Con ese gancho, la molécula se cuelga de la albúmina, una proteína que viaja por la sangre."
+   ],
+   "s1.2": [
+    "¿Y eso para qué sirve? Para durar. De cada cien partes de liraglutida, apenas una o dos andan sueltas: esas son las que trabajan. Las demás van agarradas de la albúmina, que funciona como una bodega. ¿Resultado? Pasamos de una hormona que actúa uno o dos minutos… a un medicamento con una vida media de unas trece horas. Por eso basta una inyección al día. Guardá esta frase, que en una visita vale oro: el gancho la pega a la albúmina, y la albúmina la hace durar."
+   ],
+   "s1.3": [
+    "¿Y qué hace en el cuerpo? Tres cosas para bajar la glucosa. Una: estimula la insulina, pero solo cuando la glucosa está alta. Dos: frena el glucagón cuando está de más. Y tres: hace que el estómago se vacíe más despacio. Pero ojo, que su receptor no está solo en el páncreas. También está en el cerebro, en el corazón, en los riñones. Así que no te sorprendás si un médico te pregunta por el apetito o por el pulso, y no solo por el azúcar."
+   ],
+   "s2.0": [
+    "Listo. Ya sabemos qué es. Ahora sí, la primera pregunta de la doctora.",
+    "Doctora: ¿Es la de diabetes, o la de bajar de peso?",
+    "Son dos usos… con dos esquemas de dosis. En diabetes tipo 2 se empieza con 0,6 mg, una vez al día. Después de una semana se sube a 1,2 mg. Y si la glucosa no se controla, se puede llegar a 1,8 mg. Ese es el tope en diabetes: uno coma ocho."
+   ],
+   "s2.1": [
+    "En el manejo del peso se empieza igual, con 0,6 mg. Pero se suben 0,6 mg cada semana, hasta llegar a 3 mg al día. Y si la persona no tolera los tres, el tratamiento se suspende. Decilo conmigo: diabetes, uno coma ocho… peso, tres. Un detalle más: esa dosis de tres se aprobó en Estados Unidos en 2014 y en Europa en 2015. En Colombia, lo que podés afirmar de cada producto depende de su registro sanitario. Eso lo vemos en la unidad dos."
+   ],
+   "s2.2": [
+    "¿Y por qué no arrancar de una con la dosis completa? Porque el estómago pasa la cuenta de cobro. Las náuseas y el vómito son frecuentes, sobre todo al empezar o al subir la dosis. Por eso se va pasito a pasito, para que el cuerpo se acostumbre. Eso se llama titulación."
+   ],
+   "s2.3": [
+    "Ahora, la doctora también pidió el estudio completo. Vamos con uno. 564 adultos con obesidad. Todos con dieta y más actividad física. Con 3 mg perdieron, en promedio, 7,2 kilos. Con placebo, 2,8 kilos. ¿Notaste lo que hice? Te di el resultado del medicamento, el del placebo, y te conté que todos hicieron dieta y se movieron más. Así se cuenta un estudio. Si solo decís «siete kilos»… estás contando media película."
+   ],
+   "s2.4": [
+    "Y ahora te pregunto yo. ¿Cuál es la dosis máxima de liraglutida en diabetes tipo 2? Te doy tres segundos.",
+    "1,8 mg al día. Si dijiste tres, tranquilidad: ese es el esquema del peso. Pero mirá por qué importa: confundir los dos esquemas es un error de medicación. Cada vez que hablés de una dosis, decí para qué uso es."
+   ],
+   "s3.0": [
+    "Segunda pregunta. Y esta es delicada.",
+    "Doctora: Una paciente me dijo que la consigue más barata por internet. ¿Eso es seguro?",
+    "Para responderla, primero hay que entender por qué tanta gente la está buscando. En diciembre de 2025, la Organización Mundial de la Salud publicó su primera guía sobre estas terapias para la obesidad: una enfermedad crónica que afecta a más de mil millones de personas. Y ahí está la liraglutida, al lado de la semaglutida y la tirzepatida."
+   ],
+   "s3.1": [
+    "Eso sí: es una recomendación condicional. Uso a largo plazo, en adultos, y no en mujeres embarazadas. ¿Y por qué condicional? Porque todavía faltan datos a largo plazo, porque cuesta, y porque no le llega a todo el mundo por igual. Además, la guía propone acompañarla con un programa de alimentación saludable y actividad física."
+   ],
+   "s3.2": [
+    "El medicamento solo no resuelve la obesidad. Y tampoco alcanza para todos: según la OMS, en 2030 estas terapias llegarían a menos del 10 % de quienes podrían beneficiarse."
+   ],
+   "s3.3": [
+    "Y cuando mucha gente busca algo que no alcanza… aparecen los falsificadores. En junio de 2024, la OMS alertó sobre tres lotes falsificados de semaglutida, un medicamento del mismo grupo. Aparecieron en Brasil, en el Reino Unido y en Estados Unidos. ¿Y qué puede haber dentro de una pluma falsa? Puede no traer el medicamento. O puede traer otro que nadie declaró… como insulina."
+   ],
+   "s3.4": [
+    "Entonces, ¿qué le respondés a la doctora? Que la OMS aconseja comprar estos medicamentos solo con fórmula médica y en sitios autorizados, revisar el empaque y la fecha de vencimiento, y guardar las plumas en la nevera. Y si un médico te cuenta que una paciente se puso una pluma comprada por internet, y está temblorosa y sudando, nunca digás «eso es normal». Mencioná la alerta, sugerí que valoren a la paciente cuanto antes, y reportá el caso."
+   ],
+   "s4.0": [
+    "Respirá, que lo más duro ya pasó. Ya tenemos la ciencia. Ahora viene lo que te cuida a vos: la norma. La liraglutida se vende con fórmula médica. Y en Colombia, su publicidad va solo para los profesionales que la pueden formular. Ni redes sociales, ni mensajería instantánea, ni medios masivos."
+   ],
+   "s4.1": [
+    "Imaginate esto. El gerente regional, emocionado, propone mandarles a todos los médicos una imagen por WhatsApp que dice: «¡Liraglutida! ¡Baja de peso sin esfuerzo! ¡Pídala ya!». ¿Qué le ves de malo? Pensalo un momentico.",
+    "Uno, el canal: esa publicidad está prohibida por mensajería instantánea. Dos, el contenido: no trae contraindicaciones, ni efectos adversos, ni advertencias. Y tres, la promesa: eso de «sin esfuerzo» crea falsas expectativas. Tres faltas en una sola imagen. No es poquito."
+   ],
+   "s4.2": [
+    "¿Y entonces, qué sí se puede? La Resolución 1896 de 2023 señala tres caminos. Algo digital e individual, como un correo. Una plataforma con clave y validación del acceso. O un impreso, entregado solo a quienes pueden formular. Y si un canal te deja con la duda, no decidás por tu cuenta: preguntale al área regulatoria de tu empresa."
+   ],
+   "s4.3": [
+    "Antes de usar cualquier material, hacete tres preguntas. ¿Va solo para quien puede formular? ¿Trae la información completa, con lo bueno, con los riesgos y con bibliografía? ¿Y todo está aprobado en el registro sanitario? Si una sola respuesta es no… ese material no sale del maletín."
+   ],
+   "s4.4": [
+    "¿Y por qué tanta exigencia? Porque lo que vos decís, pesa. Una revisión Cochrane de 2026 reunió 93 estudios. Encontró que la publicidad y la educación de la industria probablemente aumentan las prescripciones, y que quizá las vuelven menos adecuadas y más costosas. Detrás de cada fórmula hay una persona. Por eso hay que ser exactos."
+   ],
+   "s5.2": [
+    "Una semana después, Daniela vuelve al consultorio. Saluda, respira hondo… y la doctora no perdona.",
+    "Doctora: A ver, Daniela. ¿La de diabetes, o la de bajar de peso?",
+    "Y Daniela le contesta: «Son dos usos, doctora, con dos esquemas. Hasta 1,8 mg en diabetes tipo 2, y 3 mg en manejo del peso. Los dos empiezan en 0,6 mg y suben poco a poco».",
+    "Doctora: ¿Y la que venden por internet?",
+    "«Solo con fórmula y en sitios autorizados, doctora. La OMS ya alertó sobre plumas falsificadas. Y aquí le dejo la información completa: indicaciones, riesgos y bibliografía».",
+    "Doctora: Muy bien… Siéntese, Daniela. Cuénteme más.",
+    "Eso vale más que una firma en la planilla. Se llama credibilidad. ¿Y sabés por qué funcionó? Porque Daniela no sonó a venta. Sonó a medicina."
+   ],
+   "resumen": [
+    "Llevate cuatro ideas. Uno: la liraglutida actúa como el GLP-1, pero va colgada de la albúmina. Por eso basta una inyección al día. Dos: tiene dos esquemas. En diabetes tipo 2, hasta 1,8 mg al día. En manejo del peso, 3 mg al día. Y siempre subiendo poco a poco. Tres: con fórmula y en sitios autorizados, porque hay falsificaciones. Y cuatro: su publicidad va solo para quien puede formular, completa y dentro del registro sanitario.",
+    "Y te dejo un reto para hoy. Contale a alguien, en un minuto y con tus palabras, la historia del gancho y la albúmina. Si te entiende… es que ya te la sabés. Las tablas y las fuentes están en la lectura de esta clase. Y en la próxima, vamos a mirar la diabetes y la obesidad con los ojos del médico: qué es lo que llega a su consulta, todos los días. Allá nos encontramos. ¡Hágale, pues!"
+   ]
+  }
+ }
+}

@@ -1,40 +1,19 @@
 import { useEffect, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
-import {
-  BookOpenCheck, BriefcaseBusiness, CheckCircle2, Compass, FolderKanban, ListOrdered, Route,
-} from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { Boton } from '../components/edvanta/instituciones';
 import {
-  CargandoPagina, EnDosTonos, FilaCurso, HeroeImagen, HeroeTexto, NoAbre, Puntos, cuantos,
+  CargandoPagina, EnDosTonos, NoAbre, Puntos,
 } from '../components/edvanta/piezasCatalogo';
-import { srcsetDe } from '../data/imagenesResponsivas';
+import { CierreDeVitrina, HeroeDeVitrina, PlanDeCursos, Vitrina, useVitrina } from '../components/edvanta/vitrina';
+import { rutaDeCurso } from '../lib/slug';
 import { apiUrl } from '../config/api';
 import { getFeaturedCourse, getLearningRoute } from '../data/featuredCourses';
-import { portadaDeRuta } from '../data/edvanta/imagenes';
 import { updatePageSeo } from '../utils/seo';
 import { metaDeRuta } from '../../api/lib/meta-seo.js';
 import { faqDeTextoDePerfil, textoDePerfil } from '../../api/lib/textos-de-perfiles.js';
 import TextoDePerfil from '../components/edvanta/TextoDePerfil';
-
-const STEP_LABELS = {
-  orientation: 'Orientación',
-  learning: 'Aprendizaje',
-  practice: 'Práctica',
-  portfolio: 'Portafolio',
-  career: 'Empleabilidad',
-  opportunity: 'Oportunidades',
-};
-
-const STEP_ICONS = {
-  orientation: Compass,
-  learning: BookOpenCheck,
-  practice: CheckCircle2,
-  portfolio: FolderKanban,
-  career: BriefcaseBusiness,
-  opportunity: BriefcaseBusiness,
-};
 
 function buildFallbackPath(slug) {
   const legacy = getLearningRoute(slug);
@@ -134,6 +113,8 @@ export default function RutaProfesionalPage() {
     });
   }, [path]);
 
+  const vitrina = useVitrina('ruta', path?.slug || slug, (path?.steps || []).flatMap((p) => (p.courses || []).map(rutaDeCurso)));
+
   if (loading || error || !path) {
     return (
       <div className="min-h-screen bg-white">
@@ -157,68 +138,18 @@ export default function RutaProfesionalPage() {
   // Llegó por un nombre anterior de la ruta: a su dirección vigente.
   if (path.slug && path.slug !== slug) return <Navigate to={`/rutas/${path.slug}`} replace />;
 
-  const portada = portadaDeRuta(path.slug);
-  const heroe = {
-    icono: Route,
-    etiqueta: path.career?.name ? `Ruta para ${path.career.name}` : 'Ruta profesional',
-    titulo: <EnDosTonos>{path.name}</EnDosTonos>,
-    talla: 'md',
-    lead: path.summary,
-    acciones: (
-      <>
-        <Boton href="#pasos">Ver los pasos</Boton>
-        {path.career?.slug && <Boton to={`/carreras/${path.career.slug}`} tono="s">Ver la carrera</Boton>}
-      </>
-    ),
-    migas: [{ label: 'Inicio', to: '/' }, { label: 'Rutas', to: '/rutas' }, { label: path.name }],
-  };
-
   return (
     <div className="min-h-screen bg-white">
       <SiteHeader />
       <main className="pg">
-        {portada ? (
-          <HeroeImagen
-            {...heroe}
-            forma="portada"
-            imagen={portada}
-            srcSet={srcsetDe(portada)}
-            alt={`Ruta de aprendizaje: ${path.name}`}
-            ficha={{ icono: ListOrdered, linea: path.estimated_duration, destacado: cuantos(path.steps?.length || 0, 'paso', 'pasos') }}
-          />
-        ) : <HeroeTexto {...heroe} />}
-
-        <section className="s2" id="pasos">
-          <div className="wrap cat-ruta">
-            <div className="s2h">
-              <h2>Los pasos, en orden</h2>
-              <p>Puedes adaptar el ritmo, pero conviene conservar la lógica de fundamentos, aplicación y evidencia profesional.</p>
-            </div>
-            <ol className="cat-pasos">
-              {(path.steps || []).map((step) => {
-                const Icono = STEP_ICONS[step.step_type] || BookOpenCheck;
-                return (
-                  <li key={step.id}>
-                    <i aria-hidden="true">{step.step_order}</i>
-                    <div>
-                      <small><Icono className="i" aria-hidden="true" />{STEP_LABELS[step.step_type] || 'Desarrollo'}{step.is_optional && ', opcional'}</small>
-                      <h3>{step.title}</h3>
-                      <p>{step.description}</p>
-                      {step.skill && (
-                        <p className="cat-comp">
-                          Competencia: {step.skill.slug ? <Link to={`/competencias/${step.skill.slug}`}>{step.skill.name}</Link> : step.skill.name}
-                        </p>
-                      )}
-                      {(step.courses || []).map((course) => <FilaCurso key={course.id || course.slug} curso={course} />)}
-                    </div>
-                  </li>
-                );
-              })}
-            </ol>
-          </div>
-        </section>
-
-        <section className="s2 te">
+        <HeroeDeVitrina
+          migas={[{ label: 'Inicio', to: '/' }, { label: 'Rutas', to: '/rutas' }, { label: path.name }]}
+          titulo={<EnDosTonos>{path.name}</EnDosTonos>}
+          lead={path.summary}
+          vitrina={vitrina}
+        />
+        <PlanDeCursos vitrina={vitrina} nombre={`Ruta de ${path.name}`} />
+        <section className="vt-sec vt-sec--log">
           <div className="wrap cat-dosrec">
             <div>
               <div className="s2h"><h2>Lo que deberías demostrar</h2></div>
@@ -227,13 +158,21 @@ export default function RutaProfesionalPage() {
             <div>
               <h2 className="cat-h3">Pensada para</h2>
               <p style={{ fontSize: 18, marginTop: 12 }}>{path.audience}</p>
+              {path.steps?.length > 0 && (
+                <details className="vt-det">
+                  <summary>Ver los {path.steps.length} pasos de la ruta{path.estimated_duration ? ` (${path.estimated_duration})` : ''}</summary>
+                  <ol>{path.steps.map((step) => <li key={step.id}><b>{step.title}</b>{step.description && <span>{step.description}</span>}</li>)}</ol>
+                </details>
+              )}
               <div className="act">
-                <Boton to={`/cursos${path.career?.slug ? `?career=${path.career.slug}` : ''}`}>Ver cursos relacionados</Boton>
+                {path.career?.slug && <Boton to={`/carreras/${path.career.slug}`} tono="s">Ver la carrera</Boton>}
                 <Boton to="/rutas" tono="s">Comparar otras rutas</Boton>
               </div>
             </div>
           </div>
         </section>
+        <Vitrina vitrina={vitrina} nombre={`la ruta de ${path.name}`} />
+        <CierreDeVitrina vitrina={vitrina} />
         <TextoDePerfil tipo="ruta" slug={path.slug} />
       </main>
       <SiteFooter />

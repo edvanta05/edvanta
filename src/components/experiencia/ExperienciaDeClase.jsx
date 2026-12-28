@@ -25,6 +25,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, Check, RotateCcw, X } from 'lucide-react';
 import Figura from './Figura';
 import Presentacion from './Presentacion';
+import Dialogo from './Dialogo';
 import { Accion, Activacion, Decision, EjemploResuelto, Ilustracion, Pausa, Practica } from './piezas';
 import { Citas, Rico, volverAlTexto } from './texto';
 import { anclaDeLectura } from './indice';
@@ -268,6 +269,7 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
   const presentacionesDe = (n) => (d.presentaciones || []).filter((p) => p.despuesDe === n).map((p) => (
     <Presentacion key={p.titulo} presentacion={p} imagenes={imagenesPorRuta} referencias={fuentesPorNumero} idBase={idBase} />
   ));
+  const dialogosDe = (n) => (d.dialogos || []).filter((g) => g.despuesDe === n).map((g) => <Dialogo key={g.titulo} dialogo={g} />);
 
   const situacion = (
     <section id={ancla('situacion')} aria-labelledby={titulo('situacion')}>
@@ -325,6 +327,7 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
           </>
         )}
         {presentacionesDe(0)}
+        {dialogosDe(0)}
 
         {d.conceptos?.length > 0 && (
           <section id={ancla('conceptos')} aria-labelledby={titulo('conceptos')}>
@@ -349,6 +352,7 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
             {imagenesDe(i + 1)}
             {figuras.filter((f) => f.despuesDe === i + 1).map((f) => <div key={f.titulo} data-voz={`f${d.figuras.indexOf(f)}`}><Figura figura={f} numero={numeradas.indexOf(f) + 1} /></div>)}
             {presentacionesDe(i + 1)}
+            {dialogosDe(i + 1)}
             {(d.pausas || []).filter((p) => p.despuesDe === i + 1).map((p) => <Pausa key={p.pregunta} pausa={p} />)}
             {accionesDe(i + 1)}
           </section>
@@ -413,6 +417,7 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
         {d.bienvenida && mapa}
 
         {presentacionesDe(null)}
+        {dialogosDe(null)}
 
         <section id={ancla('resumen')} aria-labelledby={titulo('resumen')}>
           {d.resumen?.length > 0 && (
