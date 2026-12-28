@@ -96,9 +96,36 @@ export async function archivosYaSubidos(db, paquete) {
 /** Los nombres con que se busca un archivo declarado del paquete. */
 const nombresDe = (a) => [a.nombre, ...(Array.isArray(a.buscar) ? a.buscar : [])].map(nombreBase);
 
+/** Palabras de un texto sin tildes, mayúsculas, ® ni signos: «Tríptico (1).pdf» → triptico, 1, pdf. */
+const palabrasDe = (t) => new Set(String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  .toLowerCase().split(/[^a-z0-9]+/).filter(Boolean));
+/** La extensión del nombre declarado: la pieza debe ser del mismo tipo (un PDF para un bloque PDF). */
+const extensionDe = (nombre) => (String(nombre || '').match(/\.([a-z0-9]+)$/i)?.[1] || '').toLowerCase();
+
+/**
+ * Solo números, para el diagnóstico: cuántas piezas tiene la empresa en
+ * Materiales de campo, cuántas publicadas y de qué tipo es su archivo listo
+ * (si son imágenes, no entran a un bloque PDF).
+ */
+export async function conteoDeMateriales(db, companyId) {
+  return one(
+    db,
+    `SELECT count(*)::int AS total, count(*) FILTER (WHERE m.status = 'publicado')::int AS publicados,
+            (SELECT COALESCE(jsonb_object_agg(t.ext, t.n), '{}'::jsonb) FROM (
+               SELECT lower(f.extension) AS ext, count(*)::int AS n
+                 FROM aula_field_materials m2 JOIN aula_files f ON f.id = m2.file_id
+                WHERE m2.company_id = $1 AND m2.deleted_at IS NULL AND f.status = 'listo' AND f.deleted_at IS NULL
+                GROUP BY 1) t) AS "porTipo"
+       FROM aula_field_materials m
+      WHERE m.company_id = $1 AND m.deleted_at IS NULL`,
+    [companyId],
+  );
+}
+
 /**
  * Clave → pieza de Materiales de campo de la empresa con ese archivo,
- * buscada por el nombre del archivo o por su código (PM-CO-000016). Entra
+ * buscada por el nombre del archivo, por su código (PM-CO-000016) o por
+ * las palabras clave del paquete en el título de la pieza. Entra
  * cualquier pieza que no se haya borrado, publicada o no, con o sin registro
  * sanitario: la publicada primero y, entre iguales, la más reciente.
  * `descargable`: una pieza publicada sigue su sello (lo que solo se muestra
@@ -110,7 +137,7 @@ export async function materialesDeCampo(db, paquete, companyId) {
   if (!declarados.length || !companyId) return {};
   const filas = await many(
     db,
-    `SELECT f.id, f.original_name, f.extension, m.code, m.status,
+    `SELECT f.id, f.original_name, f.extension, m.title, m.code, m.status,
             (m.valid_until IS NOT NULL AND m.valid_until < (now() AT TIME ZONE 'America/Bogota')::date) AS vencida,
             (m.status <> 'publicado' OR m.can_print OR m.can_email OR m.can_message OR m.can_social) AS descargable
        FROM aula_field_materials m
@@ -120,13 +147,37 @@ export async function materialesDeCampo(db, paquete, companyId) {
       ORDER BY (m.status = 'publicado') DESC, (m.status = 'borrador') DESC, m.updated_at DESC, m.id DESC`,
     [companyId],
   );
+  // Tres pasadas, de la más segura a la más amplia: nombre exacto del
+  // archivo, código de la pieza y, por último, las palabras clave del
+  // paquete («palabras»: basta un grupo completo) en el título de la pieza o
+  // el nombre de su archivo. Cada pieza sirve a un solo archivo del paquete,
+  // en el orden en que el paquete los declara.
   const out = {};
+  const usadas = new Set();
+  const libres = (a) => filas.filter((x) => !usadas.has(x.id)
+    && (!extensionDe(a.nombre) || String(x.extension || '').toLowerCase() === extensionDe(a.nombre)));
+  const asignar = (a, f) => {
+    usadas.add(f.id);
+    out[a.clave] = { fileId: Number(f.id), descargable: Boolean(f.descargable), estado: f.vencida ? 'vencida' : f.status };
+  };
   for (const a of declarados) {
     const nombres = nombresDe(a);
+    const f = libres(a).find((x) => nombres.includes(nombreBase(x.original_name)));
+    if (f) asignar(a, f);
+  }
+  for (const a of declarados) {
     const codigo = String(a.codigo || '').trim().toLowerCase();
-    const f = filas.find((x) => nombres.includes(nombreBase(x.original_name)))
-      || (codigo && filas.find((x) => String(x.code || '').trim().toLowerCase() === codigo));
-    if (f) out[a.clave] = { fileId: Number(f.id), descargable: Boolean(f.descargable), estado: f.vencida ? 'vencida' : f.status };
+    const f = !out[a.clave] && codigo && libres(a).find((x) => String(x.code || '').trim().toLowerCase() === codigo);
+    if (f) asignar(a, f);
+  }
+  for (const a of declarados) {
+    const grupos = (Array.isArray(a.palabras) ? a.palabras : []).filter((g) => Array.isArray(g) && g.length);
+    if (out[a.clave] || !grupos.length) continue;
+    const f = libres(a).find((x) => {
+      const p = new Set([...palabrasDe(x.title), ...palabrasDe(x.original_name), ...palabrasDe(x.code)]);
+      return grupos.some((g) => g.every((w) => p.has(String(w).toLowerCase())));
+    });
+    if (f) asignar(a, f);
   }
   return out;
 }
