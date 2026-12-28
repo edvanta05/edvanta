@@ -14,17 +14,17 @@
 
 const C = (titulo, slug) => [titulo, `/${slug}`];
 
-const BPM = C('Curso gratis: Buenas Prácticas de Manufactura (BPM)', 'curso-de-buenas-practicas-de-manufactura-bpm');
-const CAPA = C('Curso gratis: Gestión de Desviaciones y CAPA', 'curso-de-gestion-de-desviaciones-y-capa');
-const GDF = C('Curso gratis: Buenas Prácticas de Documentación Farmacéutica', 'curso-de-buenas-practicas-de-documentacion-farmaceutica');
-const RIESGOS = C('Curso gratis: Gestión de Riesgos en la Calidad Farmacéutica', 'curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica');
-const CALIDAD = C('Curso gratis: Gestión de Calidad Farmacéutica', 'curso-de-gestion-de-calidad-farmaceutica');
-const AUDITORIA = C('Curso gratis: Auditoría de Calidad Farmacéutica', 'curso-de-auditoria-de-calidad-farmaceutica');
-const CONTROL = C('Curso gratis: Control de Calidad de Medicamentos', 'curso-de-control-de-calidad-de-medicamentos');
-const VALIDACIONES = C('Curso gratis: Validaciones y Calificaciones', 'curso-de-validaciones-y-calificaciones');
-const BPL = C('Curso gratis: Buenas Prácticas de Laboratorio (BPL)', 'curso-de-buenas-practicas-de-laboratorio-bpl');
-const REGULATORIO = C('Curso gratis: Asuntos Regulatorios Farmacéuticos en Colombia', 'curso-de-asuntos-regulatorios-farmaceuticos-en-colombia');
-const TRAMITES = C('Curso gratis: Gestión Documental de Trámites ante el INVIMA', 'curso-de-gestion-documental-de-tramites-ante-el-invima');
+const BPM = C('Curso: Buenas Prácticas de Manufactura (BPM)', 'curso-de-buenas-practicas-de-manufactura-bpm');
+const CAPA = C('Curso: Gestión de Desviaciones y CAPA', 'curso-de-gestion-de-desviaciones-y-capa');
+const GDF = C('Curso: Buenas Prácticas de Documentación Farmacéutica', 'curso-de-buenas-practicas-de-documentacion-farmaceutica');
+const RIESGOS = C('Curso: Gestión de Riesgos en la Calidad Farmacéutica', 'curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica');
+const CALIDAD = C('Curso: Gestión de Calidad Farmacéutica', 'curso-de-gestion-de-calidad-farmaceutica');
+const AUDITORIA = C('Curso: Auditoría de Calidad Farmacéutica', 'curso-de-auditoria-de-calidad-farmaceutica');
+const CONTROL = C('Curso: Control de Calidad de Medicamentos', 'curso-de-control-de-calidad-de-medicamentos');
+const VALIDACIONES = C('Curso: Validaciones y Calificaciones', 'curso-de-validaciones-y-calificaciones');
+const BPL = C('Curso: Buenas Prácticas de Laboratorio (BPL)', 'curso-de-buenas-practicas-de-laboratorio-bpl');
+const REGULATORIO = C('Curso: Asuntos Regulatorios Farmacéuticos en Colombia', 'curso-de-asuntos-regulatorios-farmaceuticos-en-colombia');
+const TRAMITES = C('Curso: Gestión Documental de Trámites ante el INVIMA', 'curso-de-gestion-documental-de-tramites-ante-el-invima');
 const COMPETENCIAS = C('Ver todas las competencias', 'competencias');
 const CURSOS = C('Ver todos los cursos de Edvanta', 'cursos');
 
@@ -73,7 +73,7 @@ export const TEXTOS_COMPETENCIAS = {
     ],
     preguntas: [
       ['¿Las BPM aplican solo a medicamentos?', 'El manual de la Resolución 1160 de 2016 es de medicamentos, pero la lógica de trabajar de forma controlada, documentada y reproducible se aplica también a cosméticos, dispositivos y alimentos, cada uno con su norma.'],
-      ['¿Por dónde empiezo si nunca he trabajado en planta?', 'Por el curso gratuito de BPM y por las buenas prácticas de documentación: son el lenguaje común de cualquier área de una planta farmacéutica.'],
+      ['¿Por dónde empiezo si nunca he trabajado en planta?', 'Por el curso de BPM y por las buenas prácticas de documentación: son el lenguaje común de cualquier área de una planta farmacéutica.'],
     ],
   },
 

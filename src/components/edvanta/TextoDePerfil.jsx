@@ -30,7 +30,7 @@ export default function TextoDePerfil({ tipo, slug }) {
               {s.enlaces?.length > 0 && (
                 <ul className="mt-4 grid gap-2 sm:grid-cols-2">
                   {s.enlaces.map(([t, u]) => (
-                    <li key={u}>
+                    <li key={t}>
                       <Link to={u} className="block rounded-xl border border-edvanta-border px-4 py-3 text-[15px] font-medium text-edvanta-tealdark hover:bg-edvanta-mint">{t}</Link>
                     </li>
                   ))}

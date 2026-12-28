@@ -4,7 +4,7 @@ import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { Boton, Flecha } from '../components/edvanta/instituciones';
 import { CargandoPagina, EnDosTonos, NoAbre } from '../components/edvanta/piezasCatalogo';
-import { CierreDeVitrina, HeroeDeVitrina, Vitrina, useVitrina } from '../components/edvanta/vitrina';
+import { CierreDeVitrina, HeroeDeVitrina, PlanDeCursos, Vitrina, useVitrina } from '../components/edvanta/vitrina';
 import { rutaDeCurso } from '../lib/slug';
 import { apiUrl } from '../config/api';
 import { updatePageSeo } from '../utils/seo';
@@ -17,14 +17,6 @@ const LEVEL_LABELS = {
   foundation: 'Fundamentos',
   working: 'Aplicación práctica',
   advanced: 'Dominio avanzado',
-};
-
-// Una foto por tipo de competencia, de las que ya usa el sitio.
-const FOTOS = {
-  technical: { foto: 'area-calidad', alt: 'Un profesional de laboratorio con gafas y guantes revisa un frasco a contraluz' },
-  digital: { foto: 'hoja-de-vida', alt: 'Un profesional trabaja en su portátil frente a un ventanal' },
-  business: { foto: 'regulacion', alt: 'Una profesional revisa documentos en su escritorio' },
-  human: { foto: 'area-habilidades', alt: 'Un profesional con bata conversa con dos colegas en una sala de trabajo' },
 };
 
 export default function CompetencyPage() {
@@ -104,9 +96,6 @@ export default function CompetencyPage() {
   // Llegó por un nombre anterior de la competencia: a su dirección vigente.
   if (skill.slug && skill.slug !== slug) return <Navigate to={`/competencias/${skill.slug}`} replace />;
 
-  const { foto, alt } = FOTOS[skill.skill_type] || FOTOS.technical;
-  const base = `/img/recursos/${foto}`;
-
   return (
     <div className="min-h-screen bg-white">
       <SiteHeader />
@@ -114,14 +103,12 @@ export default function CompetencyPage() {
         <div className="pg">
           <HeroeDeVitrina
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Competencias', to: '/competencias' }, { label: skill.name }]}
-            etiqueta="Competencia profesional"
             titulo={<EnDosTonos>{skill.name}</EnDosTonos>}
             lead={skill.description}
-            foto={{ src: `${base}.webp`, srcSet: `${base}-640.webp 640w, ${base}.webp 960w`, ancho: 960, alto: 768, alt }}
             vitrina={vitrina}
-            enlaces={[['#carreras', 'Dónde se usa']]}
           />
-          <Vitrina vitrina={vitrina} nombre={skill.name} que="competencia" />
+          <PlanDeCursos vitrina={vitrina} nombre={skill.name} />
+          <Vitrina vitrina={vitrina} nombre={skill.name} />
 
           <section className="s2 ct2 cat-filas" id="carreras">
             <div className="wrap">

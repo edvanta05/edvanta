@@ -5,9 +5,9 @@
  * cómo prepararse y preguntas frecuentes. Sin salarios ni cifras que no
  * consten en una fuente oficial.
  */
-const BPM = ['Curso gratis: Buenas Prácticas de Manufactura (BPM)', '/curso-de-buenas-practicas-de-manufactura-bpm'];
-const GDP = ['Curso gratis: Buenas Prácticas de Documentación Farmacéutica', '/curso-de-buenas-practicas-de-documentacion-farmaceutica'];
-const CAPA = ['Curso gratis: Gestión de Desviaciones y CAPA', '/curso-de-gestion-de-desviaciones-y-capa'];
+const BPM = ['Curso: Buenas Prácticas de Manufactura (BPM)', '/curso-de-buenas-practicas-de-manufactura-bpm'];
+const GDP = ['Curso: Buenas Prácticas de Documentación Farmacéutica', '/curso-de-buenas-practicas-de-documentacion-farmaceutica'];
+const CAPA = ['Curso: Gestión de Desviaciones y CAPA', '/curso-de-gestion-de-desviaciones-y-capa'];
 const EXCEL = ['Guía: cursos de Excel para profesionales de la salud', '/articulos/cursos-de-excel-para-profesionales-de-la-salud'];
 
 export const TEXTOS_CARRERAS = {
@@ -30,7 +30,7 @@ export const TEXTOS_CARRERAS = {
         'Aprende a investigar desviaciones con herramientas de causa raíz.',
         'Practica con auditorías internas como acompañante.',
         'Suma gestión de riesgos y mejora continua para crecer hacia cargos de liderazgo.',
-      ], enlaces: [BPM, CAPA, ['Curso gratis: Aseguramiento de la Calidad Farmacéutica', '/curso-de-aseguramiento-de-la-calidad-farmaceutica'], ['Guía: cursos de aseguramiento de calidad', '/articulos/cursos-de-aseguramiento-de-calidad']] },
+      ], enlaces: [BPM, CAPA, ['Curso: Aseguramiento de la Calidad Farmacéutica', '/curso-de-aseguramiento-de-la-calidad-farmaceutica'], ['Guía: cursos de aseguramiento de calidad', '/articulos/cursos-de-aseguramiento-de-calidad']] },
       { titulo: 'Qué buscan las empresas', lista: ['Criterio para decidir con base en el riesgo.', 'Rigor documental y atención al detalle.', 'Capacidad de comunicar hallazgos sin generar conflicto.', 'Conocimiento práctico de las BPM y de las inspecciones.'] },
     ],
     preguntas: [
@@ -59,13 +59,13 @@ export const TEXTOS_CARRERAS = {
         'Aprende a armar un expediente y a responder requerimientos.',
         'Domina un tipo de producto (medicamentos, biológicos o dispositivos) y luego amplía.',
         'Suma inglés técnico para leer guías internacionales.',
-      ], enlaces: [['Curso gratis: Asuntos Regulatorios Farmacéuticos en Colombia', '/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia'], ['Curso gratis: Registro Sanitario de Medicamentos ante el INVIMA', '/curso-de-registro-sanitario-de-medicamentos-ante-el-invima'], ['Curso gratis: Respuesta a Requerimientos del INVIMA', '/curso-de-respuesta-a-requerimientos-del-invima'], ['Guía: cursos de asuntos regulatorios', '/articulos/cursos-de-asuntos-regulatorios']] },
+      ], enlaces: [['Curso: Asuntos Regulatorios Farmacéuticos en Colombia', '/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia'], ['Curso: Registro Sanitario de Medicamentos ante el INVIMA', '/curso-de-registro-sanitario-de-medicamentos-ante-el-invima'], ['Curso: Respuesta a Requerimientos del INVIMA', '/curso-de-respuesta-a-requerimientos-del-invima'], ['Guía: cursos de asuntos regulatorios', '/articulos/cursos-de-asuntos-regulatorios']] },
       { titulo: 'Qué buscan las empresas', lista: ['Lectura cuidadosa de normas y capacidad de interpretarlas.', 'Organización para manejar muchos trámites y plazos.', 'Redacción técnica clara.', 'Inglés para leer y, a veces, escribir documentos.'] },
     ],
     preguntas: [
       ['¿Qué hace un profesional de asuntos regulatorios?', 'Prepara y presenta los trámites ante la autoridad sanitaria, mantiene vigentes los registros y asesora a la empresa sobre los requisitos.'],
       ['¿Es una carrera con demanda en Colombia?', 'Es una de las áreas más buscadas por laboratorios, importadores y distribuidores, porque todo producto necesita su registro y su mantenimiento.'],
-      ['¿Por dónde empiezo si no tengo experiencia?', 'Por los cursos gratuitos de asuntos regulatorios y registro sanitario de Edvanta, y por cargos de apoyo como auxiliar o analista regulatorio.'],
+      ['¿Por dónde empiezo si no tengo experiencia?', 'Por los cursos de asuntos regulatorios y registro sanitario de Edvanta, y por cargos de apoyo como auxiliar o analista regulatorio.'],
     ],
   },
   'control-de-calidad': {
@@ -87,7 +87,7 @@ export const TEXTOS_CARRERAS = {
         'Aprende buenas prácticas de laboratorio e integridad de datos.',
         'Practica cómo se investiga un resultado fuera de especificación.',
         'Suma validación de métodos y estabilidad para crecer.',
-      ], enlaces: [['Curso gratis: Control de Calidad de Medicamentos', '/curso-de-control-de-calidad-de-medicamentos'], ['Curso gratis: Buenas Prácticas de Laboratorio (BPL)', '/curso-de-buenas-practicas-de-laboratorio-bpl'], ['Curso gratis: Validación de Métodos Analíticos', '/curso-de-validacion-de-metodos-analiticos'], ['Guía: cursos de HPLC', '/articulos/cursos-gratis-hplc']] },
+      ], enlaces: [['Curso: Control de Calidad de Medicamentos', '/curso-de-control-de-calidad-de-medicamentos'], ['Curso: Buenas Prácticas de Laboratorio (BPL)', '/curso-de-buenas-practicas-de-laboratorio-bpl'], ['Curso: Validación de Métodos Analíticos', '/curso-de-validacion-de-metodos-analiticos'], ['Guía: cursos de HPLC', '/articulos/cursos-gratis-hplc']] },
       { titulo: 'Qué buscan las empresas', lista: ['Destreza analítica y cuidado en el laboratorio.', 'Integridad: registrar lo que pasó, también cuando algo sale mal.', 'Capacidad de seguir métodos y de cuestionarlos con datos.', 'Manejo de software de equipos y de hojas de cálculo.'] },
     ],
     preguntas: [
@@ -171,7 +171,7 @@ export const TEXTOS_CARRERAS = {
         'Aprende estabilidad y control de calidad aplicados a cosméticos.',
         'Entiende el trámite de notificación sanitaria y el etiquetado.',
         'Suma marketing responsable para trabajar con los equipos comerciales.',
-      ], enlaces: [['Guía: formulación farmacéutica', '/articulos/cursos-gratis-formulacion-farmaceutica'], ['Curso gratis: Estudios de Estabilidad de Medicamentos', '/curso-de-estudios-de-estabilidad-de-medicamentos'], ['Guía: etiquetado y publicidad', '/articulos/cursos-gratis-etiquetado-y-publicidad'], ['Noticia: producto para uñas con indicación terapéutica', '/articulos/anvisa-prohibe-producto-para-unas-con-indicacion-terapeutica']] },
+      ], enlaces: [['Guía: formulación farmacéutica', '/articulos/cursos-gratis-formulacion-farmaceutica'], ['Curso: Estudios de Estabilidad de Medicamentos', '/curso-de-estudios-de-estabilidad-de-medicamentos'], ['Guía: etiquetado y publicidad', '/articulos/cursos-gratis-etiquetado-y-publicidad'], ['Noticia: producto para uñas con indicación terapéutica', '/articulos/anvisa-prohibe-producto-para-unas-con-indicacion-terapeutica']] },
       { titulo: 'Qué buscan las empresas', lista: ['Química de formulación y creatividad técnica.', 'Conocimiento regulatorio del sector cosmético.', 'Control de calidad y estabilidad.', 'Trabajo con equipos de mercadeo.'] },
     ],
     preguntas: [
@@ -227,7 +227,7 @@ export const TEXTOS_CARRERAS = {
         'Aprende diseño de experimentos y estadística básica.',
         'Domina estabilidad y validación de métodos.',
         'Entiende cómo se documenta el desarrollo para el expediente.',
-      ], enlaces: [['Guía: formulación farmacéutica', '/articulos/cursos-gratis-formulacion-farmaceutica'], ['Guía: desarrollo analítico', '/articulos/cursos-gratis-desarrollo-analitico'], ['Curso gratis: Estudios de Estabilidad de Medicamentos', '/curso-de-estudios-de-estabilidad-de-medicamentos'], ['Guía: cursos de investigación y desarrollo', '/articulos/cursos-de-investigacion-y-desarrollo-farmaceutico']] },
+      ], enlaces: [['Guía: formulación farmacéutica', '/articulos/cursos-gratis-formulacion-farmaceutica'], ['Guía: desarrollo analítico', '/articulos/cursos-gratis-desarrollo-analitico'], ['Curso: Estudios de Estabilidad de Medicamentos', '/curso-de-estudios-de-estabilidad-de-medicamentos'], ['Guía: cursos de investigación y desarrollo', '/articulos/cursos-de-investigacion-y-desarrollo-farmaceutico']] },
       { titulo: 'Qué buscan las empresas', lista: ['Pensamiento científico y método experimental.', 'Tecnología farmacéutica y química analítica.', 'Documentación rigurosa.', 'Trabajo con calidad, producción y regulatorio.'] },
     ],
     preguntas: [
@@ -255,7 +255,7 @@ export const TEXTOS_CARRERAS = {
         'Aprende a comunicar ciencia de forma clara y equilibrada.',
         'Entiende la frontera entre información científica y promoción.',
         'Suma inglés para la literatura y los equipos internacionales.',
-      ], enlaces: [['Artículo: cursos de farmacología gratis', '/articulos/cursos-de-farmacologia-gratis'], ['Curso gratis: Presentaciones Efectivas y Storytelling', '/curso-de-presentaciones-efectivas-y-storytelling'], ['Guía: etiquetado y publicidad', '/articulos/cursos-gratis-etiquetado-y-publicidad'], ['Guía: reporte de eventos adversos', '/articulos/cursos-gratis-reporte-de-eventos-adversos']] },
+      ], enlaces: [['Artículo: cursos de farmacología gratis', '/articulos/cursos-de-farmacologia-gratis'], ['Curso: Presentaciones Efectivas y Storytelling', '/curso-de-presentaciones-efectivas-y-storytelling'], ['Guía: etiquetado y publicidad', '/articulos/cursos-gratis-etiquetado-y-publicidad'], ['Guía: reporte de eventos adversos', '/articulos/cursos-gratis-reporte-de-eventos-adversos']] },
       { titulo: 'Qué buscan las empresas', lista: ['Formación científica sólida.', 'Lectura crítica de la evidencia.', 'Comunicación clara con médicos y equipos.', 'Ética y cumplimiento normativo.'] },
     ],
     preguntas: [
@@ -311,7 +311,7 @@ export const TEXTOS_CARRERAS = {
         'Practica la redacción de protocolos e informes.',
         'Aprende validación de procesos, de limpieza y de métodos.',
         'Suma estadística para el análisis de resultados.',
-      ], enlaces: [['Curso gratis: Validaciones y Calificaciones', '/curso-de-validaciones-y-calificaciones'], ['Guía: validación de equipos', '/articulos/cursos-gratis-validacion-de-equipos'], ['Guía: validación de procesos', '/articulos/cursos-gratis-validacion-de-procesos'], ['Guía: validación de limpieza', '/articulos/cursos-gratis-validacion-de-limpieza']] },
+      ], enlaces: [['Curso: Validaciones y Calificaciones', '/curso-de-validaciones-y-calificaciones'], ['Guía: validación de equipos', '/articulos/cursos-gratis-validacion-de-equipos'], ['Guía: validación de procesos', '/articulos/cursos-gratis-validacion-de-procesos'], ['Guía: validación de limpieza', '/articulos/cursos-gratis-validacion-de-limpieza']] },
       { titulo: 'Qué buscan las empresas', lista: ['Rigor técnico y documental.', 'Conocimiento de equipos y sistemas.', 'Estadística aplicada.', 'Trabajo con ingeniería, producción y calidad.'] },
     ],
     preguntas: [
