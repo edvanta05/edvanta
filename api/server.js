@@ -239,6 +239,48 @@ app.get('/api/health', (_req, res) => {
   });
 });
 
+// Estado de los cursos de empresa sembrados desde el repositorio
+// (api/data/cursos-empresa): si cada revisión se aplicó o con qué error, qué
+// archivos del paquete ya están subidos (sí o no, por clave) y cuántos bloques
+// con archivo y asignaciones tiene cada versión del curso. Es público: solo
+// claves, números y estados; ni nombres de archivo, ni personas, ni contenido.
+app.get('/api/health/cursos-empresa', async (_req, res) => {
+  try {
+    const { DIR_PAQUETES, archivosYaSubidos } = await import('./lib/aula/paquetes-sembrados.js');
+    const { readdirSync } = await import('node:fs');
+    const paquetes = [];
+    for (const nombre of readdirSync(DIR_PAQUETES).filter((f) => f.endsWith('.json')).sort()) {
+      const paquete = JSON.parse(readFileSync(path.join(DIR_PAQUETES, nombre), 'utf8'));
+      const subidos = await archivosYaSubidos(aulaDb, paquete);
+      paquetes.push({
+        clave: paquete.clave,
+        revision: paquete.revision || 1,
+        archivos: Object.fromEntries((paquete.archivos || []).map((a) => [a.clave, Boolean(subidos[a.clave])])),
+      });
+    }
+    const { rows: sembrados } = await pool.query(
+      `SELECT clave, course_id, sembrado_at, left(error, 200) AS error, updated_at
+         FROM aula_paquetes_sembrados ORDER BY clave`,
+    );
+    const { rows: cursos } = await pool.query(
+      `SELECT c.id, c.status, c.created_at, c.published_at,
+              (SELECT count(*)::int FROM aula_lessons l WHERE l.course_id = c.id AND l.deleted_at IS NULL) AS clases,
+              (SELECT count(*)::int FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
+                WHERE l.course_id = c.id AND b.deleted_at IS NULL AND b.type IN ('pdf', 'archivos', 'infografia', 'imagen')) AS bloques_con_archivo,
+              (SELECT count(*)::int FROM aula_assignments a WHERE a.course_id = c.id AND a.revoked_at IS NULL) AS asignaciones
+         FROM aula_courses c
+        WHERE c.kind = 'empresa' AND c.deleted_at IS NULL
+          AND lower(btrim(c.title)) IN (
+            SELECT lower(btrim(x.title)) FROM aula_courses x JOIN aula_paquetes_sembrados p ON p.course_id = x.id
+          )
+        ORDER BY c.id`,
+    );
+    res.set('Cache-Control', 'no-store').json({ ok: true, paquetes, sembrados, cursos });
+  } catch (e) {
+    res.status(503).json({ ok: false, error: e.message });
+  }
+});
+
 // Readiness: ¿la API puede servir tráfico real? Valida DB.
 app.get('/api/health/db', async (_req, res) => {
   const t0 = Date.now();

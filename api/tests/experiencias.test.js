@@ -89,6 +89,42 @@ describe('bloque experiencia', () => {
     expect(html).toContain('&lt;b&gt;no&lt;/b&gt;');
   });
 
+  const dialogo = (turnos) => ({
+    titulo: 'Visita', despuesDe: 1, escena: 'Consultorio.',
+    personajes: [{ id: 'v', nombre: 'Laura', rol: 'Visitadora', lado: 'visitador' }, { id: 'm', nombre: 'Doctora', rol: 'Internista', lado: 'cliente' }],
+    turnos,
+  });
+  const turnos = [
+    { quien: 'v', texto: 'Buenos días, doctora.', paso: 'Abrir' },
+    { quien: 'm', texto: 'Yo prefiero el semanal.' },
+    { decision: { pregunta: '¿Qué respondes?', opciones: [
+      { texto: 'No comparo.', correcta: true, retro: 'Bien.' }, { texto: 'Es mejor.', correcta: false, retro: 'No.' },
+    ] } },
+    { quien: 'v', texto: 'No hago comparaciones.', claves: ['M-03'], muestra: 'Ficha comercial' },
+  ];
+
+  it('acepta un diálogo de visita y lo deja en el HTML, con la respuesta de cada decisión', () => {
+    const d = leerExperiencia({ ...minima(), dialogos: [dialogo(turnos)] });
+    expect(d.dialogos[0].turnos).toHaveLength(4);
+    expect(d.dialogos[0].turnos[3].claves).toEqual(['M-03']);
+    const html = htmlDeExperiencia(d);
+    expect(html).toContain('Diálogo de visita: Visita');
+    expect(html).toContain('<strong>Laura, Visitadora:</strong> Buenos días, doctora.');
+    expect(html).toContain('No comparo.');
+    expect(html).toContain('Muestra: Ficha comercial.');
+  });
+
+  it('rechaza un diálogo con un personaje que no existe, sin visitador o con dos respuestas correctas', () => {
+    expect(() => leerExperiencia({ ...minima(), dialogos: [dialogo([...turnos, { quien: 'x', texto: 'Hola.' }])] })).toThrow(ErrorDeExperiencia);
+    const sinVisitador = dialogo(turnos);
+    sinVisitador.personajes[0].lado = 'cliente';
+    expect(() => leerExperiencia({ ...minima(), dialogos: [sinVisitador] })).toThrow(ErrorDeExperiencia);
+    const dobles = structuredClone(turnos);
+    dobles[2].decision.opciones[1].correcta = true;
+    expect(() => leerExperiencia({ ...minima(), dialogos: [dialogo(dobles)] })).toThrow(ErrorDeExperiencia);
+    expect(() => leerExperiencia({ ...minima(), dialogos: [dialogo([...turnos, { quien: 'v', texto: 'x', claves: ['m03'] }])] })).toThrow(ErrorDeExperiencia);
+  });
+
   it.each(PAQUETES.map((p) => [p.clave, p]))('cada clase de %s pasa la validación y supera 3.000 caracteres de lectura', (_clave, paquete) => {
     for (const { titulo, unidad: _unidad, ...exp } of paquete.CLASES) {
       const d = leerExperiencia(exp);

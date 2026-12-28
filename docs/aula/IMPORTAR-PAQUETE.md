@@ -94,10 +94,16 @@ arrancar la API (`ordenarCapacitacionesReimportadas`).
   Los que llevan archivo (`pdf`, `presentacion`, `imagen`, `infografia`,
   `video`, `audio`) lo nombran en `archivo` con su clave; el importador
   pone `data.fileId`. Video y presentación con `data.source: "enlace"` no
-  llevan archivo. `galeria` y `archivos` (varios archivos) no se importan
-  en esta versión. `allowDownload` es `false` si no se indica.
+  llevan archivo. `archivos` (varios archivos para descargar, con el botón
+  «Descargar todo») nombra cada uno en `data.items[].archivo`, con su
+  `label` y su `description`; un archivo `opcional` que falta se quita de
+  la lista, y si no queda ninguno el bloque se omite. `galeria` no se
+  importa en esta versión. `allowDownload` es `false` si no se indica.
 - `experiencia`: el esquema de `api/lib/experiencia.js`, igual que en
-  `contenido/experiencias/`.
+  `contenido/experiencias/`. Incluye `dialogos`: diálogos de visita que se
+  leen turno a turno, con el paso de la visita, los códigos de respuesta
+  autorizada, la pieza que se muestra y momentos de decisión en los que
+  quien estudia elige qué diría (exactamente una opción correcta).
 - `quiz` (uno por unidad), `foros` (hasta 4) y `actividades` (hasta 5):
   los mismos campos que el panel de autoría (`readQuiz`, `readForum`,
   `readActivity` en `api/lib/aula/authoring.js`). Se crean **publicados**:

@@ -265,11 +265,12 @@ describe('revisión nueva de un paquete ya sembrado', () => {
         [leccion.id, JSON.stringify({ fileId: Number(archivo.id), title: 'Ficha técnica', description: '' })],
       );
       await t.db.query('INSERT INTO aula_block_files (block_id, file_id, sort_order) VALUES ($1, $2, 0)', [bloque.id, archivo.id]);
-      await writeFile(path.join(dir, 'liratida-pharmarket.json'), JSON.stringify({ ...paquete, revision: (paquete.revision || 1) + 1 }));
+      const revision = (paquete.revision || 1) + 1;
+      await writeFile(path.join(dir, 'liratida-pharmarket.json'), JSON.stringify({ ...paquete, revision }));
 
       const hechos = await sembrarPaquetes(t.db, { dir });
-      const { rows: [r3] } = await t.db.query("SELECT error FROM aula_paquetes_sembrados WHERE clave = 'liratida-pharmarket@revision-3'");
-      expect(r3?.error ?? null).toBeNull();
+      const { rows: [aplicada] } = await t.db.query('SELECT error FROM aula_paquetes_sembrados WHERE clave = $1', [`liratida-pharmarket@revision-${revision}`]);
+      expect(aplicada?.error ?? null).toBeNull();
       expect(hechos).toHaveLength(1);
       const nuevo = hechos[0];
       expect(nuevo).toMatchObject({ clave: 'liratida-pharmarket', companyId: empresaId, reemplazos: [Number(curso.id)] });
@@ -295,6 +296,26 @@ describe('revisión nueva de un paquete ya sembrado', () => {
         'Inicio, titulación, seguimiento y criterios de suspensión',
       ]);
       expect(conPdf.every((x) => x.allow_download)).toBe(true);
+      // El kit de salida de campo de las clases procedimentales trae los PDF
+      // que ya están subidos y omite los que faltan.
+      const { rows: kits } = await t.db.query(
+        `SELECT l.title, b.data FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
+          WHERE l.course_id = $1 AND b.type = 'archivos' AND b.deleted_at IS NULL ORDER BY l.id`,
+        [nuevo.courseId],
+      );
+      expect(kits).toHaveLength(5);
+      for (const k of kits) {
+        expect(k.data.title, k.title).toMatch(/^Kit de salida de campo/);
+        expect(k.data.items.map((x) => Number(x.fileId)), k.title).toEqual([Number(archivo.id)]);
+      }
+      // Los diálogos de visita van dentro de la experiencia de cada clase.
+      const { rows: conDialogo } = await t.db.query(
+        `SELECT l.title, jsonb_array_length(b.data->'dialogos') AS n FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
+          WHERE l.course_id = $1 AND b.type = 'experiencia' AND b.data ? 'dialogos' AND b.deleted_at IS NULL ORDER BY l.id`,
+        [nuevo.courseId],
+      );
+      expect(conDialogo).toHaveLength(8);
+      expect(conDialogo.reduce((a, x) => a + Number(x.n), 0)).toBe(10);
       const { rows: [fila] } = await t.db.query("SELECT course_id FROM aula_paquetes_sembrados WHERE clave = 'liratida-pharmarket'");
       expect(Number(fila.course_id)).toBe(Number(nuevo.courseId));
 

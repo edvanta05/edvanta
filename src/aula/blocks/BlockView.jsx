@@ -460,13 +460,37 @@ function SlidesBlock({ block }) {
   );
 }
 
+// Uno tras otro: el navegador pide permiso una vez para varias descargas.
+function descargarTodos(items) {
+  items.forEach((item, i) => setTimeout(() => {
+    const a = document.createElement('a');
+    a.href = fileUrl(item.fileId, { download: true });
+    a.rel = 'noopener';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }, i * 600));
+}
+
 function FilesBlock({ block, files }) {
   const { data } = block;
+  const items = data.items || [];
   return (
     <section className="rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white">
-      <h3 className="border-b border-[var(--aula-border)] px-4 py-3 text-base font-bold">{data.title || 'Material para descargar'}</h3>
+      <div className="flex flex-wrap items-center gap-3 border-b border-[var(--aula-border)] px-4 py-3">
+        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[var(--aula-radius-sm)] bg-[var(--aula-primary)] text-white">
+          <Download className="h-5 w-5" aria-hidden="true" />
+        </span>
+        <div className="min-w-0 flex-1">
+          <h3 className="text-base font-bold">{data.title || 'Material para descargar'}</h3>
+          <p className="text-xs text-[var(--aula-muted)]">{items.length === 1 ? '1 archivo' : `${items.length} archivos`}</p>
+        </div>
+        {items.length > 1 && (
+          <Button size="sm" icon={Download} onClick={() => descargarTodos(items)}>Descargar todo</Button>
+        )}
+      </div>
       <ul className="divide-y divide-[var(--aula-border)]">
-        {(data.items || []).map((item, i) => {
+        {items.map((item, i) => {
           const file = fileOf(files, item.fileId);
           return (
             <li key={`${item.fileId}-${i}`} className="flex flex-wrap items-center gap-3 px-4 py-3">
