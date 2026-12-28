@@ -234,7 +234,7 @@ function Unidad({
       <div className="flex items-center gap-2 border-b border-[var(--aula-border)] bg-white px-2 py-3 sm:px-3 rounded-t-[var(--aula-radius-lg)]">
         {puede ? <DragHandle label={`Mover la unidad ${unidad.title}`} /> : <span className="w-1" />}
         <div className="min-w-0 flex-1">
-          <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--aula-secondary)]">Unidad {indice + 1}</p>
+          <p className="text-xs font-bold uppercase tracking-[0.12em] text-[var(--aula-secondary)]">Unidad {indice + 1}</p>
           {editando ? (
             <TituloEditable valor={unidad.title} etiqueta="Título de la unidad" onGuardar={(t) => acciones.renombrarUnidad(unidad, t)} onCerrar={() => setEditando(false)} />
           ) : (

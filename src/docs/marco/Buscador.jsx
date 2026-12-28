@@ -88,7 +88,7 @@ export default function Buscador({ className = '' }) {
       />
       <span className="pointer-events-none absolute right-3 top-1/2 hidden -translate-y-1/2 items-center gap-1 sm:flex">
         {estado.cargando && <Loader2 className="h-4 w-4 animate-spin text-[var(--aula-muted)]" aria-hidden="true" />}
-        {!q && <kbd className="rounded border border-[var(--aula-border-strong)] bg-white px-1.5 text-[11px] font-semibold text-[var(--aula-subtle)]">/</kbd>}
+        {!q && <kbd className="rounded border border-[var(--aula-border-strong)] bg-white px-1.5 text-xs font-semibold text-[var(--aula-subtle)]">/</kbd>}
       </span>
       {q && (
         <button type="button" onClick={() => { setQ(''); inputRef.current?.focus(); }} aria-label="Limpiar búsqueda"

@@ -46,6 +46,7 @@ node --check server.js
 - `api/lib/free-guides.js`: free guide URLs.
 - `api/lib/precio-certificado.js`: course prices (tiers in `aula_courses.certificate_price`, 7-day welcome offer, country discounts, prior-promise rule). See `docs/PRECIOS.md`.
 - `api/lib/finanzas.js` + `api/lib/mp-comision.js`: P&L with Mercado Pago/PayPal fees read from each payment. Agent: `.claude/agents/agente-finanzas-ventas.md`.
+- Edvanta Docs (`docs.edvanta.co`, also `/docs`): class editor like Word and course production studio for the assistants (role `redactor`). Server `api/routes/aula/docs.js` + `api/lib/aula/docs-*.js` (migration 315), editor `src/docs/editor/`, studio `src/docs/`. Contract `docs/docs-edvanta/CONTRATO.md`, deploy `docs/docs-edvanta/README.md`. Agents: `.claude/agents/agente-docs-{servidor,editor,produccion}.md`. Env: `DOCS_URL`, `CORS_ORIGINS` with `https://docs.edvanta.co`.
 - `docs/aula/PROFESIONALES-E-INSTITUCIONES.md`: the two aulas (professional who pays vs institution team with certificate included), where to sell and where not. Agent that turns a request into a programming prompt with these rules: `.claude/agents/agente-prompts-edvanta.md`.
 - `api/routes/create-preference.js`: Mercado Pago preference (products without a download are refused with 409).
 - `api/lib/descargas.js`: paid download map; when a link is set, add its id to `src/data/entregaInmediata.js`.

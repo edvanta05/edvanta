@@ -368,6 +368,19 @@ Backend:
 - Sin frases que solo describen la sección o explican lo que Edvanta no hace. Los avisos legales, de salud y de afiliados se conservan.
 - Si cambian los estilos de la primera pantalla: `npm run build`, `npm run css:critico` y otra vez `npm run build`.
 
+## Edvanta Docs (docs.edvanta.co): estudio para escribir cursos
+
+- Qué es: el editor de clases tipo Word y el estudio de producción de cursos del Aula (meta: 1.000 cursos). Edita en vivo los cursos del Aula: los bloques (`aula_lesson_blocks`) siguen siendo la fuente de verdad y se publican con la misma versión del curso. Contrato técnico en `docs/docs-edvanta/CONTRATO.md`; operación y despliegue en `docs/docs-edvanta/README.md`.
+- Dónde vive: en un host `docs.*` la aplicación se monta en la raíz (`src/main.jsx`); en cualquier otro host, en `/docs/*` (`src/App.jsx`). Las rutas se arman con `ruta()` de `src/docs/base.js`. `robots.txt` bloquea `/docs`.
+- Roles: `redactor` (asistente que solo entra a Docs; el Aula lo manda allá) y, por curso, `redactor` o `revisor` (`aula_docs_asignaciones`). Administración ve y edita todo y es la única que publica. Migración `api/migrations/315_aula_docs_estudio.sql`.
+- Servidor: `api/routes/aula/docs.js` (montado en `/api/aula/docs`) y `api/lib/aula/docs-*.js`. Guardar una clase (`PUT /docs/clases/:id/contenido`) siempre guarda el borrador y solo sincroniza los bloques si todos son válidos; si no, devuelve `sincronizado:false` y `problemas`. Revisión optimista (409 `revision_desactualizada`), historial, presencia, comentarios, estados, equipo e invitaciones, importación de cursos por CSV y plantillas. Bloques nuevos `html` (iframe sandbox sin `allow-same-origin`) y `embed` (proveedores de una lista); el sanitizador del texto con formato está en `api/lib/aula/richtext.js` y su espejo del cliente en `src/aula/ui/limpiarHtml.js`.
+- Editor: `src/docs/editor/` (TipTap 3; la conversión bloques ↔ documento es del cliente, en `conversion.js`). Importar Word: `src/docs/editor/importarWord.js` (`wordABloques`, con mammoth, cargado aparte). Los bloques que Docs no edita (como `experiencia`) se conservan tal cual. La vista de los bloques en el Aula es `src/aula/blocks/BlockView.jsx`.
+- Estudio: `src/docs/` (tablero, cursos, curso con unidades y clases, subir clases desde Word, publicación, revisión, equipo por CSV, importación masiva por CSV, plantillas, guía de redacción).
+- Variables: `DOCS_URL` (API; por defecto `https://docs.edvanta.co`; los enlaces de invitación a redactores van a `DOCS_URL/acceso`), `CORS_ORIGINS` debe incluir `https://docs.edvanta.co` (la API también lo agrega sola desde `DOCS_URL`), `VITE_DOCS_URL` (opcional en el build). La cookie `aula_session` sirve desde el subdominio porque es el mismo sitio.
+- Despliegue: dominio `docs` en Amplify (rama main) con CNAME en Cloudflare solo DNS; agregar `CORS_ORIGINS` y `DOCS_URL` en Secrets Manager `edvanta/api/produccion`. Pasos en `docs/docs-edvanta/README.md`.
+- Agentes: `.claude/agents/agente-docs-servidor.md` (API y base de datos), `agente-docs-editor.md` (editor y vista de bloques), `agente-docs-produccion.md` (estudio y subdominio).
+- Pruebas: `api/tests/docs-*.test.js` y `src/__tests__/docs-*.test.*`. El logo de Edvanta enlaza a `/`; «Docs» lleva al tablero.
+
 ## Payment Flow
 
 1. User adds products to cart.
@@ -396,6 +409,7 @@ Frontend build-time:
 
 - `VITE_API_URL`: optional. Prefer empty in Coolify so frontend uses `/api` relative.
 - `VITE_FST_APP_REAL_DATA_ENABLED`: `true` enables real-data mode for the FST App (default `false`).
+- `VITE_DOCS_URL`: optional. Edvanta Docs URL (default `https://docs.edvanta.co`).
 
 Backend runtime:
 
@@ -404,6 +418,7 @@ Backend runtime:
 - `CORS_ORIGINS`
 - `SITE_URL`
 - `API_URL`
+- `DOCS_URL` (Edvanta Docs; default `https://docs.edvanta.co`; also added to CORS origins)
 - `DATABASE_URL`
 - `MP_ACCESS_TOKEN` (`TEST-…` test, `APP_USR-…` production; `/api/health` shows `mercado_pago_modo`)
 - `MP_WEBHOOK_SECRET` (Mercado Pago app > Webhooks > Configurar notificaciones; validates `x-signature`)

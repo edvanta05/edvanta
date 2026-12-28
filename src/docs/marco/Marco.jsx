@@ -45,15 +45,22 @@ export function seccionesPara(permisos = {}) {
   ].filter((s) => s.items.length);
 }
 
+/**
+ * El logo de Edvanta enlaza siempre a «/» (regla del sitio, AGENTS.md): en
+ * docs.edvanta.co es el tablero; en edvanta.co/docs, el inicio de Edvanta.
+ * «Docs» lleva siempre al tablero del estudio.
+ */
 export function Logo({ compacto = false }) {
   return (
-    <Link to={ruta('/')} className="flex items-center gap-2.5 rounded-[var(--aula-radius-sm)]" aria-label="Edvanta Docs, ir al tablero">
-      <img src="/img/logo-edvanta.png" alt="" width="931" height="512" className="h-9 w-auto" />
-      <span className="flex flex-col border-l border-[var(--aula-border)] pl-2.5 leading-none">
+    <span className="flex items-center gap-2.5">
+      <Link to="/" className="shrink-0 rounded-[var(--aula-radius-sm)]" aria-label="Edvanta, ir al inicio">
+        <img src="/img/logo-edvanta.png" alt="" width="931" height="512" className="h-9 w-auto" />
+      </Link>
+      <Link to={ruta('/')} className="flex flex-col rounded-[var(--aula-radius-sm)] border-l border-[var(--aula-border)] pl-2.5 leading-none" aria-label="Edvanta Docs, ir al tablero">
         <span className="font-[family-name:var(--aula-font-display)] text-[15px] font-extrabold tracking-[-0.01em] text-[var(--aula-primary)]">Docs</span>
-        {!compacto && <span className="mt-1 text-[11px] font-semibold text-[var(--aula-subtle)]">Estudio de cursos</span>}
-      </span>
-    </Link>
+        {!compacto && <span className="mt-1 text-xs font-semibold text-[var(--aula-subtle)]">Estudio de cursos</span>}
+      </Link>
+    </span>
   );
 }
 
@@ -62,7 +69,7 @@ function Navegacion({ permisos, esAdmin }) {
     <nav aria-label="Edvanta Docs" className="flex flex-col gap-5">
       {seccionesPara(permisos).map((s) => (
         <div key={s.titulo}>
-          <p className="px-3 pb-1.5 text-[11px] font-bold uppercase tracking-[0.12em] text-[var(--aula-subtle)]">{s.titulo}</p>
+          <p className="px-3 pb-1.5 text-xs font-bold uppercase tracking-[0.12em] text-[var(--aula-subtle)]">{s.titulo}</p>
           <ul className="flex flex-col gap-0.5">
             {s.items.map((item) => (
               <li key={item.to}>

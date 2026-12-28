@@ -61,7 +61,7 @@ function colorDe(id) {
 }
 
 export function Avatar({ persona, size = 'md' }) {
-  const dims = size === 'sm' ? 'h-6 w-6 text-[10px]' : size === 'lg' ? 'h-10 w-10 text-sm' : 'h-8 w-8 text-xs';
+  const dims = size === 'sm' ? 'h-6 w-6 text-xs' : size === 'lg' ? 'h-10 w-10 text-sm' : 'h-8 w-8 text-xs';
   return (
     <span aria-hidden="true" style={colorDe(persona?.id)} className={`inline-flex ${dims} shrink-0 items-center justify-center rounded-full font-bold ring-2 ring-white`}>
       {iniciales(persona?.nombre)}
