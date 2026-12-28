@@ -115,7 +115,19 @@ export async function conteoDeMateriales(db, companyId) {
                SELECT lower(f.extension) AS ext, count(*)::int AS n
                  FROM aula_field_materials m2 JOIN aula_files f ON f.id = m2.file_id
                 WHERE m2.company_id = $1 AND m2.deleted_at IS NULL AND f.status = 'listo' AND f.deleted_at IS NULL
-                GROUP BY 1) t) AS "porTipo"
+                GROUP BY 1) t) AS "porTipo",
+            count(*) FILTER (WHERE m.external_url IS NOT NULL)::int AS "conEnlace",
+            (SELECT COALESCE(jsonb_object_agg(t.sitio, t.n), '{}'::jsonb) FROM (
+               SELECT lower(substring(m3.external_url from '^https?://([^/:?#]+)')) AS sitio, count(*)::int AS n
+                 FROM aula_field_materials m3
+                WHERE m3.company_id = $1 AND m3.deleted_at IS NULL AND m3.external_url IS NOT NULL
+                GROUP BY 1) t WHERE t.sitio IS NOT NULL) AS "enlacesPorSitio",
+            (SELECT COALESCE(jsonb_object_agg(t.estado, t.n), '{}'::jsonb) FROM (
+               SELECT CASE WHEN f.id IS NULL THEN 'sin archivo' WHEN f.deleted_at IS NOT NULL THEN 'borrado' ELSE f.status END AS estado,
+                      count(*)::int AS n
+                 FROM aula_field_materials m4 LEFT JOIN aula_files f ON f.id = m4.file_id
+                WHERE m4.company_id = $1 AND m4.deleted_at IS NULL
+                GROUP BY 1) t) AS "archivosPorEstado"
        FROM aula_field_materials m
       WHERE m.company_id = $1 AND m.deleted_at IS NULL`,
     [companyId],
@@ -137,14 +149,15 @@ export async function materialesDeCampo(db, paquete, companyId) {
   if (!declarados.length || !companyId) return {};
   const filas = await many(
     db,
-    `SELECT f.id, f.original_name, f.extension, m.title, m.code, m.status,
+    `SELECT m.id AS pieza_id, f.id, f.original_name, f.extension, m.title, m.code, m.status, m.external_url,
             (m.valid_until IS NOT NULL AND m.valid_until < (now() AT TIME ZONE 'America/Bogota')::date) AS vencida,
             (m.status <> 'publicado' OR m.can_print OR m.can_email OR m.can_message OR m.can_social) AS descargable
        FROM aula_field_materials m
-       JOIN aula_files f ON f.id = m.file_id
+       LEFT JOIN aula_files f ON f.id = m.file_id AND f.status = 'listo' AND f.deleted_at IS NULL
       WHERE m.company_id = $1 AND m.deleted_at IS NULL
-        AND f.status = 'listo' AND f.deleted_at IS NULL
-      ORDER BY (m.status = 'publicado') DESC, (m.status = 'borrador') DESC, m.updated_at DESC, m.id DESC`,
+        AND (f.id IS NOT NULL OR m.external_url ~* '^https://')
+      ORDER BY (m.status = 'publicado') DESC, (m.status = 'borrador') DESC, (f.id IS NOT NULL) DESC,
+               m.updated_at DESC, m.id DESC`,
     [companyId],
   );
   // Tres pasadas, de la más segura a la más amplia: nombre exacto del
@@ -154,11 +167,17 @@ export async function materialesDeCampo(db, paquete, companyId) {
   // en el orden en que el paquete los declara.
   const out = {};
   const usadas = new Set();
-  const libres = (a) => filas.filter((x) => !usadas.has(x.id)
-    && (!extensionDe(a.nombre) || String(x.extension || '').toLowerCase() === extensionDe(a.nombre)));
+  // Una pieza con archivo debe ser del mismo tipo; una que es un enlace
+  // (sin archivo en el aula) entra a la clase como enlace.
+  const libres = (a) => filas.filter((x) => !usadas.has(x.pieza_id)
+    && (!x.id || !extensionDe(a.nombre) || String(x.extension || '').toLowerCase() === extensionDe(a.nombre)));
   const asignar = (a, f) => {
-    usadas.add(f.id);
-    out[a.clave] = { fileId: Number(f.id), descargable: Boolean(f.descargable), estado: f.vencida ? 'vencida' : f.status };
+    usadas.add(f.pieza_id);
+    out[a.clave] = {
+      ...(f.id ? { fileId: Number(f.id) } : { url: f.external_url }),
+      descargable: Boolean(f.descargable),
+      estado: f.vencida ? 'vencida' : f.status,
+    };
   };
   for (const a of declarados) {
     const nombres = nombresDe(a);
@@ -223,15 +242,17 @@ export async function archivosParaRevision(db, paquete, { companyId, storage = n
   const piezas = await materialesDeCampo(db, paquete, companyId);
   const sinDescarga = new Set(Object.entries(piezas).filter(([, p]) => !p.descargable).map(([k]) => k));
   const copiados = [];
+  // Clave → enlace de la pieza que no tiene archivo en el aula.
+  const enlaces = new Map(Object.entries(piezas).filter(([k, p]) => p.url && !ids.has(k)).map(([k, p]) => [k, p.url]));
   if (storage) {
     for (const [k, pieza] of Object.entries(piezas)) {
-      if (ids.has(k)) continue;
+      if (ids.has(k) || !pieza.fileId) continue;
       const copia = await copiarComoContenido(db, storage, pieza.fileId, now);
       ids.set(k, copia.id);
       if (copia.nueva) copiados.push(k);
     }
   }
-  return { ids, sinDescarga, copiados };
+  return { ids, sinDescarga, copiados, enlaces };
 }
 
 /** La revisión del paquete (2 en adelante), o null si es la primera. */
@@ -365,8 +386,8 @@ async function aplicarRevision(db, paquete, clave, revision, { now, log, hechos,
       const r = await db.tx(async (tx) => {
         const vigente = await cursoVigente(tx, clave);
         if (!vigente) throw new Error('No hay un curso publicado de este paquete donde aplicar la revisión.');
-        const { ids, sinDescarga, copiados } = await archivosParaRevision(tx, paquete, { companyId: vigente.company_id, storage, now });
-        const resumen = await aplicarEnElLugar(tx, paquete, { cursoId: vigente.id, ids, sinDescarga, revision, now });
+        const { ids, sinDescarga, copiados, enlaces } = await archivosParaRevision(tx, paquete, { companyId: vigente.company_id, storage, now });
+        const resumen = await aplicarEnElLugar(tx, paquete, { cursoId: vigente.id, ids, sinDescarga, enlaces, revision, now });
         resumen.copiadosDeMaterialesDeCampo = copiados;
         await tx.query(GUARDAR_HECHO, [fila, vigente.id, now]);
         await tx.query('UPDATE aula_paquetes_sembrados SET course_id = $2, updated_at = $3 WHERE clave = $1', [clave, vigente.id, now]);
@@ -425,10 +446,10 @@ export async function sincronizarArchivosDePaquetes(db, { dir = DIR_PAQUETES, st
       const r = await db.tx(async (tx) => {
         const vigente = await cursoVigente(tx, clave);
         if (!vigente) return null;
-        const { ids, sinDescarga, copiados } = await archivosParaRevision(tx, paquete, { companyId: vigente.company_id, storage, now });
-        if (!ids.size) return null;
+        const { ids, sinDescarga, copiados, enlaces } = await archivosParaRevision(tx, paquete, { companyId: vigente.company_id, storage, now });
+        if (!ids.size && !enlaces.size) return null;
         const resumen = await aplicarEnElLugar(tx, paquete, {
-          cursoId: vigente.id, ids, sinDescarga, revision: revisionDe(paquete) || 1, now, soloArchivos: true,
+          cursoId: vigente.id, ids, sinDescarga, enlaces, revision: revisionDe(paquete) || 1, now, soloArchivos: true,
         });
         return resumen.agregados || resumen.actualizados ? { courseId: vigente.id, copiados, ...resumen } : null;
       });

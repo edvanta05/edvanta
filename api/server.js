@@ -268,6 +268,7 @@ app.get('/api/health/cursos-empresa', async (_req, res) => {
           contenido: Boolean(subidos[a.clave]),
           materialDeCampo: piezas[a.clave]?.estado || false,
           ...(piezas[a.clave] ? { descargable: piezas[a.clave].descargable } : {}),
+          ...(piezas[a.clave]?.url ? { comoEnlace: true } : {}),
         }])),
       });
     }

@@ -193,7 +193,10 @@ del archivo (`"codigo": "PM-CO-000016"`) o, si el archivo se llama distinto,
 con las palabras clave del paquete en el título de la pieza o el nombre de su
 archivo (`"palabras": [["ficha", "tecnica"], ["smpc"]]`: basta un grupo
 completo; sin tildes ni mayúsculas). Cada pieza sirve a un solo archivo, y
-solo si es del mismo tipo (un PDF para un PDF). La copia como
+solo si es del mismo tipo (un PDF para un PDF). Una pieza que es un enlace
+(Drive u otro sitio, sin archivo subido al aula) entra como bloque «enlace»
+en el lugar de su PDF, y después del kit si la clase no tiene ese PDF; el
+enlace abre donde esté guardado, así que quien lo abra necesita permiso allí. La copia como
 contenido de clase (otro objeto en el almacenamiento, bajo `paquetes/`, para
 que retirar la pieza no rompa la clase). Una pieza publicada sigue su sello:
 si solo se muestra, queda en la clase sin descarga y no entra al kit de
