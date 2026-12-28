@@ -44,7 +44,7 @@ function ElegirPortada({ perfil, sugerida, alCerrar, alSubir, alGuardar }) {
   return (
     <Modal
       open onClose={alCerrar} size="lg" title="Elige tu portada"
-      description={perfil.visible ? 'La ven tus colegas en tu perfil, en Colegas y en el muro.' : 'Tu perfil está oculto: por ahora solo la ves tú.'}
+      description="La ven tus colegas en tu perfil, en Colegas y en el muro."
       footer={(
         <>
           {tienePortada(perfil) && (
@@ -124,7 +124,7 @@ export function useFotos({ perfil, iniciales, alGuardar }) {
       {opciones && (
         <Modal
           open onClose={() => setOpciones(null)} size="md" title="Foto de perfil"
-          description={perfil.visible ? 'La ven tus colegas en tu perfil y en el muro.' : 'Tu perfil está oculto: por ahora solo la ves tú.'}
+          description="La ven tus colegas en tu perfil, en Colegas y en el muro."
           footer={(
             <>
               <button type="button" className="rs-btn pf-quitar" onClick={sacarFoto} disabled={quitar.ocupado}><Trash2 className="i" aria-hidden="true" />{quitar.ocupado ? 'Quitando…' : 'Quitar'}</button>

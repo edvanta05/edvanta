@@ -25,10 +25,11 @@ async function entra(clave, datos = {}, perfil = null) {
 
 beforeAll(async () => {
   t = await startTestApp({ now: () => ahora });
-  await entra('mariana', {}, { visible: true, titular: 'Química farmacéutica, farmacia clínica' });
-  await entra('valentina', {}, { visible: true, titular: 'Química farmacéutica, asuntos regulatorios' });
-  await entra('oculta', {}, { visible: false });
-  await entra('karla', {}, { visible: true });
+  await entra('mariana', {}, { titular: 'Química farmacéutica, farmacia clínica' });
+  await entra('valentina', {}, { titular: 'Química farmacéutica, asuntos regulatorios' });
+  // Quien solo creó su cuenta, sin tocar su perfil.
+  await entra('nueva');
+  await entra('karla', {}, { ciudad: 'Bogotá' });
   await entra('jefa', { role: 'admin' });
 }, 120_000);
 afterAll(() => t.close());
@@ -39,7 +40,7 @@ const bien = (r, s = 200) => { expect(r.status, JSON.stringify(r.data)).toBe(s);
 const escribe = (de, a, texto) => c(de).post(`/mensajes/con/${id(a)}`, { texto });
 
 describe('Mensajes', () => {
-  it('se le escribe a quien tiene el perfil visible; la conversación aparece en las dos bandejas', async () => {
+  it('se le escribe a cualquier colega; la conversación aparece en las dos bandejas', async () => {
     const r = bien(await escribe('karla', 'mariana', 'Hola, vi que también te interesa la farmacia clínica.'), 201);
     expect(r.mensaje).toMatchObject({ mio: true, texto: 'Hola, vi que también te interesa la farmacia clínica.', retirado: false });
 
@@ -90,15 +91,18 @@ describe('Mensajes', () => {
     bien(await escribe('karla', 'valentina', 'Gracias'), 201);
   });
 
-  it('a quien tiene el perfil oculto también se le escribe, sin mostrar su foto', async () => {
-    const h = bien(await c('karla').get(`/mensajes/con/${id('oculta')}`));
-    expect(h.persona).toMatchObject({ nombre: 'Oculta Ortiz', foto: null });
-    bien(await escribe('karla', 'oculta', 'Hola, te vi en Colegas.'), 201);
-    bien(await escribe('oculta', 'mariana', 'Hola Mariana, te leo en el muro.'), 201);
-    bien(await escribe('mariana', 'oculta', 'Hola, gracias por escribir.'), 201);
+  it('a quien acaba de crear su cuenta, sin perfil, también se le escribe', async () => {
+    const h = bien(await c('karla').get(`/mensajes/con/${id('nueva')}`));
+    expect(h.persona).toMatchObject({ nombre: 'Nueva Ortiz', foto: null });
+    bien(await escribe('karla', 'nueva', 'Hola, te vi en Colegas.'), 201);
+    bien(await escribe('nueva', 'mariana', 'Hola Mariana, te leo en el muro.'), 201);
+    bien(await escribe('mariana', 'nueva', 'Hola, gracias por escribir.'), 201);
   });
 
-  it('a una cuenta de administración solo se le escribe si se deja ver o te sigue', async () => {
+  it('a una cuenta de administración solo se le escribe si te sigue', async () => {
+    expect((await escribe('karla', 'jefa', 'Hola')).status).toBe(404);
+    // Pedir «visible» ya no cambia nada: no hay perfiles ocultos ni visibles.
+    bien(await c('jefa').put('/perfil', { visible: true }));
     expect((await escribe('karla', 'jefa', 'Hola')).status).toBe(404);
     bien(await c('jefa').put(`/red/seguir/${id('karla')}`, { activo: true }));
     bien(await escribe('karla', 'jefa', 'Vi que me sigues, ¡hola!'), 201);
@@ -106,10 +110,13 @@ describe('Mensajes', () => {
   });
 
   it('«Escríbele a alguien más» propone a quienes sigues y todavía no les escribes', async () => {
-    bien(await c('jefa').put('/perfil', { visible: true }));
+    // Seguir a una cuenta de administración no la vuelve alguien a quien escribirle…
     bien(await c('mariana').put(`/red/seguir/${id('jefa')}`, { activo: true }));
-    const b = bien(await c('mariana').get('/mensajes'));
-    expect(b.sugeridos.map((p) => p.id)).toEqual([id('jefa')]);
+    expect(bien(await c('mariana').get('/mensajes')).sugeridos).toEqual([]);
+    // …que ella te siga, sí.
+    bien(await c('jefa').put(`/red/seguir/${id('mariana')}`, { activo: true }));
+    expect(bien(await c('mariana').get('/mensajes')).sugeridos.map((p) => p.id)).toEqual([id('jefa')]);
+    bien(await c('jefa').put(`/red/seguir/${id('mariana')}`, { activo: false }));
   });
 
   it('bloquear corta la conversación en los dos sentidos y se puede deshacer', async () => {
@@ -154,7 +161,7 @@ describe('Mensajes', () => {
     const nuevas = [];
     for (let i = 0; i < CONVERSACIONES_NUEVAS_POR_DIA + 1; i += 1) {
       const k = `colega${i}`;
-      await entra(k, {}, { visible: true });
+      await entra(k);
       nuevas.push(k);
     }
     pasa(60 * 24); // otro día: las de antes no cuentan

@@ -14,42 +14,40 @@ export const AREAS = {
 };
 
 /**
- * Columnas para mostrar a quien escribe. Se muestra el nombre completo
- * solo si la persona activó su perfil; si no, nombre e inicial.
+ * Columnas para mostrar a quien escribe: nombre completo, titular y foto.
+ * En el aula no hay perfiles ocultos: todos se ven.
  */
 export const AUTOR = (u = 'u', p = 'p') => `
   ${u}.id AS autor_id, ${u}.first_name AS autor_nombre, ${u}.last_name AS autor_apellido,
   ${u}.role AS autor_rol, ${u}.deleted_at AS autor_baja,
-  COALESCE(${p}.visible, FALSE) AS autor_visible, ${p}.titular AS autor_titular, ${p}.foto_id AS autor_foto`;
+  ${p}.titular AS autor_titular, ${p}.foto_id AS autor_foto`;
 
 /**
- * Quién sale en Colegas, en las sugerencias y en Mensajes: toda cuenta de
- * participante o docente. Las de administración y de empresa no son
- * colegas: salen solo si esa persona hizo visible su perfil.
- *   (alias de aula_users, alias de aula_perfiles)
+ * Quién sale en Colegas, en las sugerencias y en Mensajes: toda cuenta
+ * activa de participante o docente, con su perfil completo. Las cuentas de
+ * administración y de empresa son de gestión, no de colegas: no salen.
+ *   (alias de aula_users)
  */
 export const ROLES_DE_COLEGA = ['participant', 'docente'];
-export const esColegaSql = (u = 'u', p = 'p') => `(${u}.role IN ('participant', 'docente') OR COALESCE(${p}.visible, FALSE))`;
+export const esColegaSql = (u = 'u') => `${u}.role IN ('participant', 'docente')`;
 
-export function nombrePublico({ nombre, apellido, visible }) {
+export function nombrePublico({ nombre, apellido }) {
   const n = String(nombre || '').trim();
   const a = String(apellido || '').trim();
   if (!a) return n || 'Colega';
-  return visible ? `${n} ${a}` : `${n} ${a[0].toUpperCase()}.`;
+  return `${n} ${a}`;
 }
 
 export function autorDe(row, yoId) {
   if (row.autor_baja) return { id: null, nombre: 'Cuenta cerrada', iniciales: '·', detalle: '', yo: false };
-  const datos = { nombre: row.autor_nombre, apellido: row.autor_apellido, visible: row.autor_visible };
   return {
     id: row.autor_id,
-    nombre: nombrePublico(datos),
+    nombre: nombrePublico({ nombre: row.autor_nombre, apellido: row.autor_apellido }),
     iniciales: `${row.autor_nombre?.[0] || ''}${row.autor_apellido?.[0] || ''}`.toUpperCase() || 'E',
     detalle: row.autor_rol === 'admin' ? 'Equipo Edvanta'
       : row.autor_rol === 'docente' ? 'Docente de Edvanta'
-        : (row.autor_visible && row.autor_titular) || '',
-    // La foto, como el nombre completo, solo si la persona se deja ver (o si es la propia).
-    foto: (row.autor_visible || row.autor_id === yoId) ? (row.autor_foto ?? null) : null,
+        : row.autor_titular || '',
+    foto: row.autor_foto ?? null,
     yo: row.autor_id === yoId,
   };
 }

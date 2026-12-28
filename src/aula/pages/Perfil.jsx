@@ -8,12 +8,12 @@ import { useEffect, useRef, useState } from 'react';
 import { Link } from '../navegacion';
 import { useParams, useSearchParams } from 'react-router-dom';
 import {
-  ArrowLeft, ArrowRight, BarChart3, Briefcase, ChevronDown, Eye, EyeOff, FileText, Lock, MessageCircle, Newspaper, Plus, ShieldCheck, Stethoscope,
+  ArrowLeft, ArrowRight, BarChart3, Briefcase, ChevronDown, Eye, FileText, Lock, MessageCircle, Newspaper, Plus, ShieldCheck, Stethoscope,
   Target, UserCheck, UserPlus, UserRound, Users,
 } from 'lucide-react';
 import { del, fileUrl, get, patch, post, put } from '../api';
 import {
-  Avatar, Barra, Carga, CARRERAS, carreraDe, cx, Falla, inicialesDe, Interruptor, Opciones, Puntos, useAccion, Vacio,
+  Avatar, Barra, Carga, CARRERAS, carreraDe, cx, Falla, inicialesDe, Opciones, Puntos, useAccion, Vacio,
 } from '../comunidad/piezas';
 import { useAsync } from '../hooks';
 import { plural } from '../labels';
@@ -49,7 +49,7 @@ function MisEstadisticas() {
   const filas = [
     {
       to: '/aula/muro/estadisticas?ver=visitas&dias=7', Icono: Users, cifra: plural(d.visitasPerfil, 'visualización del perfil', 'visualizaciones del perfil'),
-      texto: d.perfilVisible ? 'Descubre quién llega a tu perfil y desde dónde.' : 'Tu trayectoria está oculta: hazla visible para que tus colegas vean tu foto y tu experiencia.',
+      texto: 'Descubre quién llega a tu perfil y desde dónde.',
     },
     { to: '/aula/muro/estadisticas?dias=7', Icono: BarChart3, cifra: plural(d.impresiones, 'impresión de publicaciones', 'impresiones de publicaciones'), texto: 'Mira cómo rinden tus publicaciones.' },
     {
@@ -134,20 +134,13 @@ function TuAvance({ datos, cursos, alGuardar, alCambiarConstancia }) {
 
 /* ── La columna lateral ───────────────────────────────────── */
 
-function Visibilidad({ perfil, alGuardar }) {
-  const { ocupado, error, correr } = useAccion();
+/** Quién ve el perfil: en el aula todos los perfiles se ven (no hay opción de ocultarlo). */
+function QuienLoVe() {
   return (
-    <section className="cd pf-side" aria-labelledby="pf-vis-t">
-      <h2 id="pf-vis-t">Visibilidad del perfil</h2>
-      <Interruptor
-        activo={perfil.visible} disabled={ocupado}
-        titulo={perfil.visible ? 'Visible para tus colegas' : 'Oculto'}
-        detalle={perfil.visible
-          ? 'Ven tu nombre completo, tu foto, tu portada y tu trayectoria'
-          : 'En Colegas apareces con tu nombre, titular y ciudad, y te pueden seguir y escribir. Tu foto y tu trayectoria no se muestran'}
-        alCambiar={(visible) => correr(() => alGuardar({ visible }))}
-      />
-      <Falla>{error}</Falla>
+    <section className="cd pf-side pf-quien" aria-labelledby="pf-vis-t">
+      <h2 id="pf-vis-t">Quién ve tu perfil</h2>
+      <p>Las personas con cuenta en el aula de Edvanta: te encuentran en Colegas y ven tu nombre, tu foto, tu portada, tu titular y tu trayectoria.</p>
+      <p>Tu correo y tu teléfono nunca se muestran.</p>
       <Link className="lk" to="/vitrina-de-talento-farmaceutico">Conocer la vitrina de talento<ArrowRight className="i" aria-hidden="true" /></Link>
     </section>
   );
@@ -312,7 +305,6 @@ export default function Perfil() {
   const abrir = (tipo, item = null) => {
     if (tipo === 'foto') { fotos.abrirFoto(); return; }
     if (tipo === 'portada') { fotos.abrirPortada(); return; }
-    if (tipo === 'visible') { document.getElementById('pf-vis-t')?.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
     setEditor({ tipo: tipo === 'titular' || tipo === 'ciudad' ? 'intro' : tipo, item });
   };
 
@@ -347,15 +339,8 @@ export default function Perfil() {
                     <>
                       {d.perfil.disponible && (
                         <div className="pf-caja">
-                          <div><b>Disponible para oportunidades</b><span>{d.perfil.visible ? 'Lo ven tus colegas en tu perfil y en tu foto.' : 'Cuando hagas visible tu perfil, lo verán tus colegas.'}</span></div>
+                          <div><b>Disponible para oportunidades</b><span>Lo ven tus colegas en tu perfil y en tu foto.</span></div>
                           <button type="button" className="pf-enl" disabled={disponibilidad.ocupado} onClick={() => disponibilidad.correr(() => guardar({ disponible: false }))}>Quitar</button>
-                        </div>
-                      )}
-                      {!d.perfil.visible && (
-                        <div className="pf-caja pf-caja-o">
-                          <EyeOff className="i" aria-hidden="true" />
-                          <div><b>Tu perfil está oculto</b><span>Solo tú ves tu foto, tu portada y tu trayectoria. En Colegas apareces con tu nombre, titular y ciudad; en el muro, con tu nombre e inicial.</span></div>
-                          <button type="button" className="rs-btn g pf-bs" disabled={disponibilidad.ocupado} onClick={() => disponibilidad.correr(async () => { await guardar({ visible: true }); toast.success('Tu perfil ya es visible para tus colegas.'); })}>Hacerlo visible</button>
                         </div>
                       )}
                       <Falla>{disponibilidad.error}</Falla>
@@ -376,7 +361,7 @@ export default function Perfil() {
                 />
               </div>
               <aside className="pf-lado" aria-label="Ajustes y sugerencias">
-                <Visibilidad perfil={d.perfil} alGuardar={guardar} />
+                <QuienLoVe />
                 <Nivel datos={d} alPaso={abrir} />
                 <MasPerfiles titulo="Personas que quizá conozcas" />
                 <section className="cd pf-side" aria-labelledby="pf-salas-t">
@@ -404,7 +389,7 @@ export default function Perfil() {
 
 /* ── El perfil de un colega ───────────────────────────────── */
 
-/** El perfil de otra persona: completo si lo hizo visible; si no, lo básico para seguirla y escribirle. */
+/** El perfil de otra persona, completo: en el aula todos los perfiles se ven. */
 export function PerfilDeColega() {
   const { id } = useParams();
   const [q, setQ] = useSearchParams();
@@ -455,22 +440,13 @@ function Colega({ d, alCambiar, alVerTodo }) {
             <div className="pf-caja"><Target className="i" aria-hidden="true" /><div><b>Disponible para oportunidades</b><span>Recibe propuestas de trabajo o de práctica.</span></div></div>
           )}
         />
-        {d.limitado ? (
-          <section className="cd pf-limitado" aria-label="Trayectoria">
-            <p><b>{d.nombre}</b> todavía no muestra su trayectoria: experiencia, estudios y certificados.</p>
-            <p>Puedes seguirle y escribirle desde aquí.</p>
-          </section>
-        ) : (
-          <>
-            <AcercaDe texto={d.sobreMi} />
-            <Actividad autorId={d.id} seguidores={red.seguidores} nombre={d.nombre} alVerTodo={alVerTodo} />
-            <Experiencia items={d.experiencia || []} />
-            <Educacion items={d.educacion || []} />
-            <Licencias certificados={d.certificados} constancias={d.constancias} />
-            <Aptitudes items={d.aptitudes || []} perfilId={d.id} alCambiar={cambiarAptitud} />
-            <Idiomas items={d.idiomas || []} />
-          </>
-        )}
+        <AcercaDe texto={d.sobreMi} />
+        <Actividad autorId={d.id} seguidores={red.seguidores} nombre={d.nombre} alVerTodo={alVerTodo} />
+        <Experiencia items={d.experiencia || []} />
+        <Educacion items={d.educacion || []} />
+        <Licencias certificados={d.certificados} constancias={d.constancias} />
+        <Aptitudes items={d.aptitudes || []} perfilId={d.id} alCambiar={cambiarAptitud} />
+        <Idiomas items={d.idiomas || []} />
       </div>
       <aside className="pf-lado" aria-label="Más perfiles">
         <MasPerfiles sin={d.id} />

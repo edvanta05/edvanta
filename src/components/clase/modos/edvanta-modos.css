@@ -50,6 +50,7 @@
 .m-tx img{display:block;width:100%;height:auto;max-height:34dvh;object-fit:cover;border-radius:22px;margin-bottom:20px}
 .m-tx img.m-lam{object-fit:contain;max-height:44dvh;background:#fff;padding:10px}
 .m-tx .m-voz{margin:0;font:600 clamp(20px,5.6vw,24px)/1.45 Manrope,sans-serif;letter-spacing:-.02em}
+.m-tx .m-voz+.m-voz{margin-top:.8em}
 .m-tx ul{margin:0;padding:0;list-style:none}
 .m-tx li{padding:12px 0;border-top:1px solid #ffffff2e;font:600 19px/1.4 Manrope,sans-serif;letter-spacing:-.02em}
 .m-tx li:first-child{border-top:0}

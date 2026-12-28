@@ -88,6 +88,7 @@ const CorreosRRHH = lazy(() => import('./pages/empleo/CorreosRRHH'));
 const BuscarPage = lazy(() => import('./pages/BuscarPage'));
 const ComunidadPage = lazy(() => import('./pages/ComunidadPage'));
 const RedDeQuimicos = lazy(() => import('./pages/RedDeQuimicos'));
+const Tutoriales = lazy(() => import('./pages/Tutoriales'));
 const ComunidadTemas = lazy(() => import('./pages/ComunidadTemas'));
 const ComunidadCluster = lazy(() => import('./pages/ComunidadCluster'));
 const ComunidadTema = lazy(() => import('./pages/ComunidadTema'));
@@ -126,6 +127,7 @@ const ContigoAltoCosto = lazy(() => import('./pages/contigo/ContigoAltoCosto'));
 const ContigoAltoCostoDatos = lazy(() => import('./pages/contigo/ContigoAltoCostoDatos'));
 const MiCuidado = lazy(() => import('./pages/contigo/MiCuidado'));
 const AulaDeHerramientas = lazy(() => import('./pages/contigo/AulaDeHerramientas'));
+const PrepararConsulta = lazy(() => import('./pages/contigo/PrepararConsulta'));
 const ContigoEnPreparacion = lazy(() => import('./pages/contigo/ContigoEnPreparacion'));
 const Instituciones = lazy(() => import('./pages/edvanta/Instituciones'));
 const VisitaMedica = lazy(() => import('./pages/edvanta/VisitaMedica'));
@@ -244,6 +246,9 @@ export default function App() {
             necesita para sostener su tratamiento, con enfoque
             biopsicosocial (src/data/contigo/aulas-de-herramientas.js). */}
         <Route path="/mi-cuidado/ruta/:ruta" element={<AulaDeHerramientas />} />
+        {/* La primera herramienta del aula que funciona en cualquier
+            ruta, sin cuenta: lo escrito se queda en el navegador. */}
+        <Route path="/mi-cuidado/ruta/:ruta/consulta" element={<PrepararConsulta />} />
         <Route path="/mi-cuidado/plan" element={<MiCuidado />} />
         <Route path="/mi-cuidado/suscripcion" element={<MiCuidado />} />
         <Route path="/mi-cuidado/medicamentos" element={<Navigate to="/fst-app/levotiroxina" replace />} />
@@ -276,6 +281,8 @@ export default function App() {
         {/* Comunidad QF: hub, rutas de contenido y webinars */}
         <Route path="/comunidad" element={<ComunidadPage />} />
         <Route path="/red" element={<RedDeQuimicos />} />
+        <Route path="/tutoriales" element={<Tutoriales />} />
+        <Route path="/tutoriales/:video" element={<Tutoriales />} />
         <Route path="/comunidad/temas" element={<ComunidadTemas />} />
         <Route path="/comunidad/temas/:cluster" element={<ComunidadCluster />} />
         <Route path="/comunidad/temas/:cluster/:tema" element={<ComunidadTema />} />

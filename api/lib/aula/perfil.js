@@ -39,7 +39,6 @@ const vista = (p, user) => ({
   ciudad: p?.ciudad || '',
   sobreMi: p?.sobre_mi || '',
   carreraObjetivo: p?.carrera_objetivo || null,
-  visible: Boolean(p?.visible),
   fotoId: p?.foto_id ?? null,
   portadaId: p?.portada_id ?? null,
   portadaLista: portadaLista(p),
@@ -90,7 +89,7 @@ export async function guardarPerfil(db, user, datos = {}, now = new Date()) {
   const carrera = trae('carreraObjetivo')
     ? oneOf(datos.carreraObjetivo, 'carreraObjetivo', 'La carrera objetivo', CARRERAS, { optional: true })
     : previo.carreraObjetivo;
-  const visible = trae('visible') ? bool(datos.visible, 'visible', 'La visibilidad') : previo.visible;
+  // No hay perfiles ocultos: un `visible` que llegue (de una pantalla vieja) no cambia nada.
   const disponible = trae('disponible') ? bool(datos.disponible, 'disponible', 'La disponibilidad') : previo.disponible;
   const fotoId = trae('fotoId') ? await fotoPropia(db, user, datos.fotoId, 'fotoId', 'la foto de perfil') : previo.fotoId;
   let portadaId = trae('portadaId') ? await fotoPropia(db, user, datos.portadaId, 'portadaId', 'la foto de portada') : previo.portadaId;
@@ -105,14 +104,14 @@ export async function guardarPerfil(db, user, datos = {}, now = new Date()) {
     db,
     `INSERT INTO aula_perfiles (user_id, titular, ciudad, sobre_mi, carrera_objetivo, visible, disponible,
                                 foto_id, portada_id, idiomas, portada_lista, created_at, updated_at)
-     VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10::jsonb, $12, $11, $11)
+     VALUES ($1, $2, $3, $4, $5, TRUE, $6, $7, $8, $9::jsonb, $11, $10, $10)
      ON CONFLICT (user_id) DO UPDATE SET titular = EXCLUDED.titular, ciudad = EXCLUDED.ciudad,
        sobre_mi = EXCLUDED.sobre_mi, carrera_objetivo = EXCLUDED.carrera_objetivo,
-       visible = EXCLUDED.visible, disponible = EXCLUDED.disponible, foto_id = EXCLUDED.foto_id,
+       visible = TRUE, disponible = EXCLUDED.disponible, foto_id = EXCLUDED.foto_id,
        portada_id = EXCLUDED.portada_id, idiomas = EXCLUDED.idiomas, portada_lista = EXCLUDED.portada_lista,
        updated_at = EXCLUDED.updated_at
      RETURNING *`,
-    [user.id, titular, ciudad, sobreMi, carrera, visible, disponible, fotoId, portadaId, JSON.stringify(idiomas), now, lista],
+    [user.id, titular, ciudad, sobreMi, carrera, disponible, fotoId, portadaId, JSON.stringify(idiomas), now, lista],
   );
   return vista(p, user);
 }
@@ -320,7 +319,6 @@ export async function validarAptitud(db, user, perfilId, aptitudId, activo, now 
   const a = await one(
     db,
     `SELECT a.id, a.nombre FROM aula_perfil_aptitudes a
-       JOIN aula_perfiles p ON p.user_id = a.user_id AND p.visible
        JOIN aula_users u ON u.id = a.user_id AND u.deleted_at IS NULL AND u.status = 'active'
       WHERE a.id = $1 AND a.user_id = $2`,
     [aptitudId, perfilId],
@@ -436,42 +434,21 @@ export async function cifrasDeRed(db, userId) {
 }
 
 /**
- * Lo que ve un colega. Toda cuenta activa tiene perfil básico: nombre,
- * titular y ciudad, para seguirla y escribirle. La foto, la portada subida
- * y la trayectoria (sobre mí, experiencia, estudios, certificados,
- * aptitudes, idiomas) solo si la persona hizo visible su perfil.
+ * Lo que ve un colega: el perfil completo de cualquier participante o
+ * docente con cuenta activa (en el aula no hay perfiles ocultos): foto,
+ * portada, sobre mí, experiencia, estudios, certificados, aptitudes e
+ * idiomas.
  */
 export async function perfilDeColega(db, userId, viewerId = null) {
   const u = await one(
     db,
-    `SELECT u.id, u.first_name, u.last_name, u.role, p.titular, p.ciudad, p.sobre_mi, COALESCE(p.visible, FALSE) AS visible, p.foto_id,
+    `SELECT u.id, u.first_name, u.last_name, u.role, p.titular, p.ciudad, p.sobre_mi, p.foto_id,
             p.portada_id, p.portada_lista, p.disponible, p.idiomas
        FROM aula_users u LEFT JOIN aula_perfiles p ON p.user_id = u.id
       WHERE u.id = $1 AND u.deleted_at IS NULL AND u.status = 'active' AND ${esColegaSql()}`,
     [userId],
   );
   if (!u) throw notFound('Este perfil no está disponible.');
-  if (!u.visible) {
-    return {
-      id: u.id,
-      nombre: nombrePublico({ nombre: u.first_name, apellido: u.last_name, visible: true }),
-      iniciales: `${u.first_name?.[0] || ''}${u.last_name?.[0] || ''}`.toUpperCase() || 'E',
-      titular: u.role === 'docente' ? (u.titular || 'Docente de Edvanta') : (u.titular || ''),
-      ciudad: u.ciudad || '',
-      limitado: true,
-      sobreMi: '',
-      fotoId: null,
-      portadaId: null,
-      portadaLista: PORTADAS_LISTAS.includes(u.portada_lista) ? u.portada_lista : null,
-      disponible: false,
-      idiomas: [],
-      experiencia: [],
-      educacion: [],
-      aptitudes: [],
-      certificados: [],
-      constancias: [],
-    };
-  }
   const [certificados, constancias, experiencia, educacion, aptitudes] = await Promise.all([
     certificadosDe(db, userId),
     many(
@@ -486,7 +463,7 @@ export async function perfilDeColega(db, userId, viewerId = null) {
   ]);
   return {
     id: u.id,
-    nombre: nombrePublico({ nombre: u.first_name, apellido: u.last_name, visible: true }),
+    nombre: nombrePublico({ nombre: u.first_name, apellido: u.last_name }),
     iniciales: `${u.first_name?.[0] || ''}${u.last_name?.[0] || ''}`.toUpperCase() || 'E',
     titular: u.role === 'docente' ? (u.titular || 'Docente de Edvanta') : (u.titular || ''),
     ciudad: u.ciudad || '',
@@ -502,7 +479,6 @@ export async function perfilDeColega(db, userId, viewerId = null) {
     // Sin el código: verificarlo es decisión de quien lo tiene (lo comparte en su hoja de vida).
     certificados: certificados.map(({ curso, horas, emitidoEl }) => ({ curso, horas, emitidoEl })),
     constancias: constancias.map((c) => ({ tipo: c.tipo, proyecto: c.titulo, slug: c.slug })),
-    limitado: false,
   };
 }
 

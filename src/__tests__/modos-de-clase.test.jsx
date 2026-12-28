@@ -42,6 +42,14 @@ describe('Escuchar, leer o ver la clase', () => {
     expect(await screen.findByRole('dialog')).toBeTruthy();
   });
 
+  it('si el audio es un podcast, muestra lo que se oye y no la lectura', async () => {
+    pintar({ ...d, audio: { ...audio, textos: { situacion: ['Vení te cuento.', 'Doctora: ¿Es segura?'] } } });
+    await act(async () => { fireEvent.click(screen.getByRole('button', { name: /^Escuchar/ })); });
+    const hoja = within(await screen.findByRole('dialog'));
+    expect(hoja.getByText('Vení te cuento.')).toBeTruthy();
+    expect(hoja.getByText('Doctora: ¿Es segura?')).toBeTruthy();
+  });
+
   it('la voz se detiene al salir de la clase', async () => {
     const { unmount } = pintar({ ...d, audio });
     await act(async () => { fireEvent.click(screen.getByRole('button', { name: /^Escuchar/ })); });

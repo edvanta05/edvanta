@@ -6,8 +6,8 @@
  */
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { pngBytes, seedUser, startTestApp, uploadFile } from './helpers.js';
-import { audienciaDePerfil, correoQueToca, correrCorreosPerfil, ejemploDePerfil } from '../lib/aula/correos-perfil.js';
-import { AUTOMATICOS } from '../lib/aula/correos-panel.js';
+import { audienciaDePerfil, correoQueToca, correrCorreosPerfil, ejemploDePerfil, PERFIL } from '../lib/aula/correos-perfil.js';
+import { AUTOMATICOS, encenderAutomatico, modosDeAutomaticos } from '../lib/aula/correos-panel.js';
 
 // Lunes 4 de enero de 2027, 10:00 en Bogotá.
 const AHORA = new Date('2027-01-04T15:00:00Z');
@@ -54,7 +54,7 @@ describe('correos para completar el perfil', () => {
     // Beto: foto, titular y ciudad; le falta la trayectoria.
     expect((await c('beto').put('/perfil', { fotoId: await foto('beto'), titular: 'QF de calidad', ciudad: 'Cali' })).status).toBe(200);
     // Cata: perfil listo.
-    expect((await c('cata').put('/perfil', { fotoId: await foto('cata'), titular: 'QF clínica', ciudad: 'Bogotá', visible: true })).status).toBe(200);
+    expect((await c('cata').put('/perfil', { fotoId: await foto('cata'), titular: 'QF clínica', ciudad: 'Bogotá' })).status).toBe(200);
     expect((await c('cata').post('/perfil/experiencia', { cargo: 'Química farmacéutica', organizacion: 'Clínica del Norte', desde: '2021-03' })).status).toBe(201);
     // Eli se dio de baja.
     await t.db.query("INSERT INTO correos_bajas (correo, origen) VALUES ('eli@perfil.co', 'enlace')");
@@ -66,12 +66,13 @@ describe('correos para completar el perfil', () => {
   afterAll(async () => { await t.close(); });
 
   it('elige lo primero que falta y no repite', () => {
-    const nada = { foto_id: null, titular: '', ciudad: '', con_experiencia: false, con_educacion: false, visible: false };
+    const nada = { foto_id: null, titular: '', ciudad: '', con_experiencia: false, con_educacion: false };
     expect(correoQueToca(nada)).toBe('perfil-foto');
     expect(correoQueToca(nada, ['perfil-foto'])).toBe('perfil-trayectoria');
-    expect(correoQueToca(nada, ['perfil-foto', 'perfil-trayectoria'])).toBe('perfil-visible');
-    expect(correoQueToca(nada, ['perfil-foto', 'perfil-trayectoria', 'perfil-visible'])).toBeNull();
-    expect(correoQueToca({ ...nada, foto_id: 1, titular: 'QF', ciudad: 'Cali', con_educacion: true })).toBe('perfil-visible');
+    expect(correoQueToca(nada, ['perfil-foto', 'perfil-trayectoria'])).toBeNull();
+    // Ya no hay correo para «dejarse ver»: todos los perfiles se ven.
+    expect(correoQueToca({ ...nada, foto_id: 1, titular: 'QF', ciudad: 'Cali', con_educacion: true })).toBeNull();
+    expect(correoQueToca({ ...nada, foto_id: 1, titular: 'QF', ciudad: 'Cali' })).toBe('perfil-trayectoria');
   });
 
   it('nace apagado y en simulación solo cuenta', async () => {
@@ -81,6 +82,27 @@ describe('correos para completar el perfil', () => {
     expect(enviados).toHaveLength(0);
     expect((await audienciaDePerfil(t.db, { now: AHORA, tope: 100 })).map((f) => f.correo).sort())
       .toEqual(['ana@perfil.co', 'beto@perfil.co', 'doc@perfil.co', 'ines@perfil.co']);
+  });
+
+  it('no sale nada antes del lunes 28 de diciembre de 2026 a las 8:00 en Bogotá', async () => {
+    expect(PERFIL.desde.toISOString()).toBe('2026-12-28T13:00:00.000Z');
+    // Domingo 27, 10:00 en Bogotá: en horario, pero todavía no.
+    expect(await vuelta(new Date('2026-12-27T15:00:00Z'))).toMatchObject({ enviados: 0, espera: '2026-12-28T13:00:00.000Z' });
+    expect(await vuelta(new Date('2026-12-28T12:59:00Z'))).toMatchObject({ enviados: 0 });
+    expect(enviados).toHaveLength(0);
+  });
+
+  it('queda encendida, y el panel apaga y enciende cualquier automático', async () => {
+    expect((await modosDeAutomaticos(t.db, {}))['correos-perfil'].modo).toBe('enviar');
+    // La variable del servidor manda sobre el panel.
+    expect((await modosDeAutomaticos(t.db, { CORREOS_PERFIL: 'apagado' }))['correos-perfil'].modo).toBe(null);
+    for (const clave of Object.keys(AUTOMATICOS)) {
+      await encenderAutomatico(t.db, clave, true, null, {});
+      expect((await modosDeAutomaticos(t.db, {}))[clave].modo).toBe('enviar');
+      await encenderAutomatico(t.db, clave, false, null, {});
+      expect((await modosDeAutomaticos(t.db, {}))[clave].modo).toBe(null);
+    }
+    await encenderAutomatico(t.db, 'correos-perfil', true, null, {});
   });
 
   it('fuera del horario no envía', async () => {
@@ -96,7 +118,10 @@ describe('correos para completar el perfil', () => {
     expect(ana.html).toContain('Tu foto');
     expect(ana.html).toContain('Tu titular');
     expect(ana.html).toContain(`${SITIO}/aula/perfil?`);
-    expect(ana.html).toContain('red-colegas.jpg');
+    // El video de un minuto: la miniatura enlazada y el enlace en el texto.
+    expect(ana.html).toContain(`${SITIO}/img/correos/tutorial-perfil.jpg`);
+    expect(ana.html).toContain(`${SITIO}/tutoriales/completa-tu-perfil?utm_source=correo&amp;utm_medium=email&amp;utm_campaign=perfil-completo&amp;utm_content=perfil-foto-video`);
+    expect(ana.html).toContain('Mira el video de un minuto');
     expect(ana.headers['List-Unsubscribe']).toContain('/api/correos/baja?i=');
     expect(ana.html).not.toMatch(/COP|\$\s?\d|certificado de aprobación/i);
 
@@ -106,6 +131,7 @@ describe('correos para completar el perfil', () => {
     expect(beto.html).toContain('una persona visitó');
     expect(beto.html).toContain('una conversación');
     expect(beto.html).not.toContain('certificados de Edvanta ya');
+    expect(beto.html).toContain('perfil-trayectoria-video');
 
     // Quien estudia con su institución entra por el campus.
     expect(para('ines')[0].html).toContain(`${SITIO}/campus/perfil?`);
@@ -117,28 +143,28 @@ describe('correos para completar el perfil', () => {
     expect((await vuelta(despues(1))).enviados).toBe(1);
     expect(para('dani')).toHaveLength(1);
     expect((await vuelta(despues(4, 20))).enviados).toBe(0);
-    expect((await vuelta(despues(5, 1))).enviados).toBe(4);
+    expect((await vuelta(despues(5, 1))).enviados).toBe(3);
     expect(para('ana').map((m) => m.subject)).toEqual([
       'Ana, tus colegas ya te pueden encontrar en Edvanta',
       'Ana, cuenta tu trayectoria en cinco minutos',
     ]);
-    // A Beto ya solo le falta dejarse ver.
-    expect(para('beto')[1].subject).toBe('Beto, ¿te dejas ver en la red de Edvanta?');
+    // A Beto solo le faltaba la trayectoria, y ese correo ya lo recibió.
+    expect(para('beto')).toHaveLength(1);
   });
 
-  it('se detiene cuando el perfil está listo, y nunca pasa de tres', async () => {
+  it('se detiene cuando el perfil está listo, y nunca pasa de dos', async () => {
     ahora = despues(6);
-    expect((await c('ana').put('/perfil', { fotoId: await foto('ana'), titular: 'QF hospitalaria', ciudad: 'Pasto', visible: true })).status).toBe(200);
+    expect((await c('ana').put('/perfil', { fotoId: await foto('ana'), titular: 'QF hospitalaria', ciudad: 'Pasto' })).status).toBe(200);
     expect((await c('ana').post('/perfil/educacion', { institucion: 'Universidad de Nariño', titulo: 'Química Farmacéutica', desde: 2015 })).status).toBe(201);
-    // Inés y el docente reciben el tercero; Dani, el segundo. Ana ya no; Beto ya recibió los dos que le tocaban.
-    expect((await vuelta(despues(11))).enviados).toBe(3);
+    // Dani recibe el segundo. Inés y el docente ya recibieron los dos; Ana está lista; Beto recibió el que le tocaba.
+    expect((await vuelta(despues(11))).enviados).toBe(1);
+    expect(para('dani')).toHaveLength(2);
     expect(para('ana')).toHaveLength(2);
-    expect(para('beto')).toHaveLength(2);
-    expect(para('ines')).toHaveLength(3);
-    expect(para('doc')).toHaveLength(3);
-    // Nunca un cuarto.
-    expect((await vuelta(despues(17))).enviados).toBe(1);
-    expect(para('dani')).toHaveLength(3);
+    expect(para('beto')).toHaveLength(1);
+    expect(para('ines')).toHaveLength(2);
+    expect(para('doc')).toHaveLength(2);
+    // Nunca un tercero.
+    expect((await vuelta(despues(17))).enviados).toBe(0);
     expect((await vuelta(despues(23))).enviados).toBe(0);
   });
 

@@ -60,7 +60,7 @@ export const AUTOMATICOS = Object.freeze({
   },
   'correos-perfil': {
     nombre: 'Completar el perfil profesional', cuenta: 'perfiles', variable: 'CORREOS_PERFIL', correr: correrCorreosPerfil,
-    aQuien: 'A participantes y docentes con cuenta desde hace 2 días o más a quienes les falta foto, titular, ciudad, trayectoria o tener el perfil visible. Hasta tres correos, con 5 días entre uno y otro; se detiene cuando el perfil está listo. Sin venta.',
+    aQuien: 'A participantes y docentes con cuenta desde hace 2 días o más a quienes les falta foto, titular, ciudad o trayectoria. Hasta dos correos, con el video de un minuto, 5 días entre uno y otro; se detiene cuando el perfil está listo. Sin venta.',
     contar: async (db, now) => (await audienciaDePerfil(db, { now, tope: 5000 })).length,
     ejemplo: (siteUrl, nombre, bajaUrl) => ejemploDePerfil(siteUrl, nombre, bajaUrl),
   },

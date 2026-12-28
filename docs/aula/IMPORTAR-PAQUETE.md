@@ -143,7 +143,7 @@ Campos extra del paquete sembrado:
 ```
 
 Hoy hay uno: `liratida-pharmarket.json`, el entrenamiento LIRATIDA® de la
-fuerza comercial de Pharmarket (4 unidades, 12 clases).
+fuerza comercial de Pharmarket (6 unidades, 22 clases, con la unidad del Plan de Marketing 2027).
 
 ## Empresas por dominio de correo
 

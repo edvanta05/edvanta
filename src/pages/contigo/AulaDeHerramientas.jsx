@@ -94,7 +94,10 @@ export default function AulaDeHerramientas() {
     );
   }
 
-  const disponibles = aula.herramientas.filter((h) => h.estado === 'disponible').length;
+  const disponibles = aula.herramientas.filter((h) => h.to).length;
+  const limites = [...LIMITES, ...(aula.limites || [])];
+  const indicadores = [...INDICADORES, ...(aula.indicadores || [])];
+  const evidencia = [...EVIDENCIA, ...(aula.evidencia || [])];
 
   return (
     <>
@@ -112,7 +115,9 @@ export default function AulaDeHerramientas() {
             <h1>{aula.titulo}</h1>
             <p className="lead">{aula.promesa}</p>
             <p className="ah-n">
-              {disponibles} de {aula.herramientas.length} herramientas ya están listas. Las demás llegan con la ruta.
+              {disponibles === 0
+                ? `Las ${aula.herramientas.length} herramientas de esta ruta están en preparación. Aquí puedes ver cuáles son.`
+                : `${disponibles} de ${aula.herramientas.length} herramientas ya están listas. Las demás llegan con la ruta.`}
             </p>
             <Aviso icono={ShieldCheck}>
               Organiza lo que ya te indicó tu equipo de salud. No cambia tu dosis, no interpreta tus exámenes y no diagnostica.
@@ -125,7 +130,7 @@ export default function AulaDeHerramientas() {
         <section className="s2 ah-lim">
           <div className="wrap">
             <div className="s2h"><h2>Lo que estas herramientas no hacen</h2></div>
-            <ul className="ck">{LIMITES.map((t) => <li key={t}><ShieldCheck className="i" aria-hidden="true" />{t}</li>)}</ul>
+            <ul className="ck">{limites.map((t) => <li key={t}><ShieldCheck className="i" aria-hidden="true" />{t}</li>)}</ul>
           </div>
         </section>
 
@@ -160,7 +165,7 @@ export default function AulaDeHerramientas() {
               </p>
             </div>
             <div className="ah-g">
-              {INDICADORES.map((i) => (
+              {indicadores.map((i) => (
                 <div key={i.id} className="ah-h">
                   <span className="ah-t">{i.titulo}</span>
                   <span className="ah-p">{i.texto}</span>
@@ -184,7 +189,7 @@ export default function AulaDeHerramientas() {
               <p>El acompañamiento farmacéutico mejora la adherencia, y las barreras de un tratamiento de por vida no son solo del medicamento. Estas son las fuentes.</p>
             </div>
             <ul className="ah-refs">
-              {EVIDENCIA.map((e) => (
+              {evidencia.map((e) => (
                 <li key={e.url}>
                   <b>{e.dice}</b>
                   <a href={e.url} target="_blank" rel="noopener noreferrer">{e.cita}</a>
