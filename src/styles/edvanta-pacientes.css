@@ -284,3 +284,32 @@
 :where(.pg.pc.ah) .ah-refs{display:grid;gap:14px;margin:22px 0 0;padding:0;list-style:none}
 :where(.pg.pc.ah) .ah-refs li{display:flex;flex-direction:column;gap:6px}
 :where(.pg.pc.ah) .ah-refs b{font-size:16px;line-height:1.5;font-weight:600;color:#38415a}
+
+/* ── Preparar mi consulta (/mi-cuidado/ruta/<ruta>/consulta) ──
+   Un formulario que se imprime: al imprimir desaparece todo lo que no
+   es la hoja que la persona lleva a la cita. */
+:where(.pg.pc.pcon) .pcon-s{padding-top:26px}
+:where(.pg.pc.pcon) .pcon-f{display:grid;gap:26px;max-width:760px}
+:where(.pg.pc.pcon) .pcon-c{display:grid;gap:6px}
+:where(.pg.pc.pcon) .pcon-c b{font-size:18px;color:#152d60}
+:where(.pg.pc.pcon) .pcon-a{margin:0 0 4px;font-size:14px;line-height:1.5;color:#4a5a73}
+:where(.pg.pc.pcon) .pcon-p{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+:where(.pg.pc.pcon) .pcon-p li{display:flex;gap:8px;align-items:center}
+:where(.pg.pc.pcon) .pcon-p input,:where(.pg.pc.pcon) .pcon-c input,:where(.pg.pc.pcon) .pcon-c textarea{flex:1;min-height:52px;padding:12px 14px;border:1px solid #dcdbea;border-radius:14px;background:#fff;font:inherit;font-size:16px;color:#1a1a1a}
+:where(.pg.pc.pcon) .pcon-p input:focus,:where(.pg.pc.pcon) .pcon-c input:focus,:where(.pg.pc.pcon) .pcon-c textarea:focus{outline:none;border-color:#27747b;box-shadow:0 0 0 3px #d9efee}
+:where(.pg.pc.pcon) .pcon-x{flex:none;width:44px;height:44px;display:grid;place-items:center;border:1px solid #dcdbea;border-radius:12px;background:#fff;color:#9a3412;cursor:pointer}
+:where(.pg.pc.pcon) .pcon-x:hover{background:#fff1ec;border-color:#e76f51}
+:where(.pg.pc.pcon) .pcon-mas{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 4px;border:0;background:none;font-weight:700;font-size:15px;color:#215f64;cursor:pointer}
+:where(.pg.pc.pcon) .pcon-act{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:6px}
+:where(.pg.pc.pcon) .pcon-g{font-size:14px;font-weight:600;color:#4a5a73;display:inline-flex;align-items:center;gap:6px}
+:where(.pg.pc.pcon) .pcon-g.on{color:#215f64}
+:where(.pg.pc.pcon) .pcon-g .i{width:17px;height:17px}
+:where(.pg.pc.pcon) .pcon-del{display:grid;gap:10px;padding:18px 20px;border:1px solid #e76f51;border-radius:16px;background:#fff7f4}
+:where(.pg.pc.pcon) .pcon-del>div{display:flex;gap:10px;flex-wrap:wrap}
+:where(.pg.pc.pcon) .pcon-vol{margin-top:4px}
+@media print{
+  .pg.pc.pcon .no-print,.pg.pc.pcon header,.pg.pc.pcon footer,.pg.pc.pcon .pc-migas{display:none!important}
+  .pg.pc.pcon textarea,.pg.pc.pcon input{border:0!important;padding:0!important;resize:none;font-size:15px}
+  .pg.pc.pcon .pcon-f{max-width:none;gap:18px}
+  .pg.pc.pcon .pcon-a{display:none}
+}

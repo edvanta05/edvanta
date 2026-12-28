@@ -126,6 +126,7 @@ const ContigoAltoCosto = lazy(() => import('./pages/contigo/ContigoAltoCosto'));
 const ContigoAltoCostoDatos = lazy(() => import('./pages/contigo/ContigoAltoCostoDatos'));
 const MiCuidado = lazy(() => import('./pages/contigo/MiCuidado'));
 const AulaDeHerramientas = lazy(() => import('./pages/contigo/AulaDeHerramientas'));
+const PrepararConsulta = lazy(() => import('./pages/contigo/PrepararConsulta'));
 const ContigoEnPreparacion = lazy(() => import('./pages/contigo/ContigoEnPreparacion'));
 const Instituciones = lazy(() => import('./pages/edvanta/Instituciones'));
 const VisitaMedica = lazy(() => import('./pages/edvanta/VisitaMedica'));
@@ -244,6 +245,9 @@ export default function App() {
             necesita para sostener su tratamiento, con enfoque
             biopsicosocial (src/data/contigo/aulas-de-herramientas.js). */}
         <Route path="/mi-cuidado/ruta/:ruta" element={<AulaDeHerramientas />} />
+        {/* La primera herramienta del aula que funciona en cualquier
+            ruta, sin cuenta: lo escrito se queda en el navegador. */}
+        <Route path="/mi-cuidado/ruta/:ruta/consulta" element={<PrepararConsulta />} />
         <Route path="/mi-cuidado/plan" element={<MiCuidado />} />
         <Route path="/mi-cuidado/suscripcion" element={<MiCuidado />} />
         <Route path="/mi-cuidado/medicamentos" element={<Navigate to="/fst-app/levotiroxina" replace />} />

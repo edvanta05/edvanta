@@ -95,11 +95,11 @@ const TIROIDES = [
     dimension: 'psico',
     titulo: 'Preparar mi consulta',
     paraQue: 'Llegar con lo que quieres lograr y salir sin sensación de que faltó algo.',
-    comoSeUsa: 'Escribes tu objetivo, tus preguntas y lo que has notado. Lo llevas impreso o en el celular.',
+    comoSeUsa: 'Escribes tu objetivo, tus preguntas y lo que has notado. Lo llevas impreso o en el celular. Lo que escribes se queda en tu dispositivo.',
     frecuencia: 'Antes de cada cita',
     senal: 'Consultas preparadas',
     estado: 'disponible',
-    to: '/fst-app/consulta',
+    to: '/mi-cuidado/ruta/tiroides/consulta',
   },
   {
     id: 'olvidos',
@@ -202,6 +202,231 @@ const ALARMAS_TIROIDES = [
   },
 ];
 
+
+/**
+ * Las herramientas de diabetes tipo 2 en adultos. Casi todas están en
+ * preparación, y se dice: el espacio privado que existe hoy (/fst-app)
+ * es de Feliz Sin Tiroides y no le sirve a una persona con diabetes.
+ * La única que ya funciona es la de preparar la consulta, que vive en
+ * el aula y sirve a cualquier ruta.
+ */
+const DIABETES = [
+  // ── El medicamento y el cuerpo ───────────────────────────
+  {
+    id: 'tomas',
+    dimension: 'bio',
+    titulo: 'Mis tomas del día, una por una',
+    paraQue: 'Que cada medicamento que ya te formularon quede tomado a su hora, incluida la inyección semanal si usas una.',
+    comoSeUsa: 'Registras lo que te formularon y marcas cada toma del día. Si tomas metformina, su ficha técnica dice tomarla con las comidas o después de ellas; no cambiamos nada de lo que te indicaron.',
+    frecuencia: 'Diaria, y semanal si tienes una inyección de ese ritmo',
+    senal: 'Tomas marcadas sobre tomas programadas en la semana',
+    estado: 'en-preparacion',
+  },
+  {
+    id: 'glucometrias',
+    dimension: 'bio',
+    titulo: 'Mi registro de glucometrías, si te las indicaron',
+    paraQue: 'Llevar a la consulta el registro ordenado de lo que tu médico te pidió medir, y no un papel suelto.',
+    comoSeUsa: 'Solo se activa si tu médico te indicó medirte. Anotas fecha, hora, valor y si fue antes o después de comer. No te decimos si está alto o bajo: ese dato lo lee tu equipo de salud.',
+    frecuencia: 'La que te haya indicado tu médico',
+    senal: 'Personas con indicación de automonitoreo que llegan con su registro completo',
+    estado: 'en-preparacion',
+    falta: 'La pregunta que confirma que hay indicación médica, y el bloqueo cuando no la hay.',
+  },
+  {
+    id: 'pies',
+    dimension: 'bio',
+    titulo: 'Mis pies, una mirada cada semana',
+    paraQue: 'Darte cuenta a tiempo de una herida que no duele, porque el pie puede perder sensibilidad.',
+    comoSeUsa: 'Una vez por semana te miras los pies, también entre los dedos y en la planta, y marcas lo que veas. Si aparece algo de la lista de consultar, te mostramos a quién llamar y qué contarle.',
+    frecuencia: 'Semanal',
+    senal: 'Semanas con revisión registrada, y avisos que terminaron en consulta',
+    estado: 'en-preparacion',
+  },
+  {
+    id: 'controles',
+    dimension: 'bio',
+    titulo: 'Mis controles del año, al día',
+    paraQue: 'No dejar pasar los exámenes y las revisiones que tu equipo ya te programó.',
+    comoSeUsa: 'Registras qué control te corresponde, cuándo fue el último y cuándo toca el siguiente, con el intervalo que te indicó tu médico. No ponemos periodicidades nuestras.',
+    frecuencia: 'Cada vez que te hagan uno',
+    senal: 'Personas con al menos un control registrado en el último año',
+    estado: 'en-preparacion',
+  },
+
+  // ── Lo que la persona piensa y siente ────────────────────
+  {
+    id: 'insulina',
+    dimension: 'psico',
+    titulo: 'Lo que me preocupa de la insulina',
+    paraQue: 'Ponerle nombre al miedo concreto —la aguja, el bajón de azúcar, sentir que fracasaste— para resolverlo con información verificada.',
+    comoSeUsa: 'Eliges lo que te preocupa y recibes lo que dice la información oficial de tu medicamento, más la pregunta que conviene llevar a tu consulta. No te decimos si la insulina te conviene: esa decisión es de tu médico.',
+    frecuencia: 'Cuando te la propongan, y cuando vuelva la duda',
+    senal: 'Preocupaciones declaradas y cuántas se conversaron con el equipo',
+    estado: 'en-preparacion',
+  },
+  {
+    id: 'peso',
+    dimension: 'psico',
+    titulo: 'Mi peso, sin culpa ni castigo',
+    paraQue: 'Separar el tratamiento de la vergüenza: tu peso es un dato de salud, no una nota de conducta.',
+    comoSeUsa: 'Registras tu peso solo si quieres, y puedes pedir que no se muestre en gráficas. Aquí no hay metas de peso puestas por nosotros.',
+    frecuencia: 'La que tú elijas, o nunca',
+    senal: 'Personas que reportan sentirse juzgadas por su diabetes o su peso',
+    estado: 'en-preparacion',
+  },
+  {
+    id: 'olvidos',
+    dimension: 'psico',
+    titulo: 'Mapa de mis olvidos',
+    paraQue: 'Descubrir cuándo y por qué se queda sin tomar una dosis, sin que nadie te califique.',
+    comoSeUsa: 'Cuando pasa un día sin marcar, eliges en un toque qué pasó. Al mes ves tu patrón y una sola acción para intentar, la más fácil.',
+    frecuencia: 'Cuando falte una toma',
+    senal: 'Por qué no se tomó: olvido, no había medicamento, costo, malestar, viaje o decisión propia',
+    estado: 'en-preparacion',
+  },
+  {
+    id: 'consulta',
+    dimension: 'psico',
+    titulo: 'Preparar mi consulta de diabetes',
+    paraQue: 'Llegar con lo que quieres lograr y salir sin la sensación de que faltó preguntar.',
+    comoSeUsa: 'Escribes tu objetivo, tus preguntas y lo que has notado. Se queda en tu navegador y lo imprimes o lo muestras en el celular.',
+    frecuencia: 'Antes de cada cita',
+    senal: 'Consultas preparadas en la ruta',
+    estado: 'disponible',
+    to: '/mi-cuidado/ruta/diabetes/consulta',
+  },
+
+  // ── Lo que rodea a la persona ────────────────────────────
+  {
+    id: 'entrega',
+    dimension: 'social',
+    titulo: 'Mi ruta de autorización y entrega',
+    paraQue: 'Que el tratamiento no se interrumpa por un trámite, y que quede constancia cuando la entrega llega incompleta.',
+    comoSeUsa: 'Registras, por cada medicamento, cuándo te formularon, cuándo autorizaron y cuándo te entregaron, y marcas si te dieron menos de lo formulado.',
+    frecuencia: 'Por cada entrega',
+    senal: 'Días entre la fórmula y la entrega, y qué medicamentos se demoran más',
+    estado: 'en-preparacion',
+    falta: 'Qué pedir y ante quién: pendiente de revisión normativa.',
+  },
+  {
+    id: 'costo',
+    dimension: 'social',
+    titulo: 'Lo que me cuesta el mes',
+    paraQue: 'Ver si el costo es lo que está tumbando el tratamiento, y poder decirlo con datos en la consulta.',
+    comoSeUsa: 'Marcas, sin escribir cifras si no quieres, cuándo dejaste de comprar o de reclamar algo por plata y qué fue. No publicamos precios ni te decimos dónde comprar.',
+    frecuencia: 'Mensual',
+    senal: 'Personas que dejaron de tomar algo por costo, y en qué momento del mes pasa',
+    estado: 'en-preparacion',
+  },
+  {
+    id: 'mesa',
+    dimension: 'social',
+    titulo: 'Comer en familia, sin dos menús',
+    paraQue: 'Que tu alimentación no te deje comiendo aparte ni convierta cada comida en una discusión en la casa.',
+    comoSeUsa: 'Acuerdas con quien cocina dos o tres cambios que ya hablaron con su nutricionista o su médico, y registras cuáles sostuvieron. Aquí no hay dietas ni listas de alimentos prohibidos.',
+    frecuencia: 'Al inicio, y cada mes',
+    senal: 'Hogares con acuerdos sostenidos a los 30 días',
+    estado: 'en-preparacion',
+  },
+  {
+    id: 'apoyo',
+    dimension: 'social',
+    titulo: 'Quién me acompaña y cómo',
+    paraQue: 'Convertir el apoyo de la familia en dos tareas concretas, y dejar escrito qué hacer si te baja el azúcar.',
+    comoSeUsa: 'Eliges a alguien de confianza y acuerdan qué hace cada uno. Si usas insulina o pastillas que pueden bajarte el azúcar, guardan ahí lo que tu médico les indicó hacer y a quién llamar.',
+    frecuencia: 'Al inicio, y cada tres meses',
+    senal: 'Personas con acompañante y con su plan escrito para una bajada de azúcar',
+    estado: 'en-preparacion',
+  },
+];
+
+/** Cuándo consultar sin esperar, en diabetes. Cada una con su fuente. */
+const ALARMAS_DIABETES = [
+  {
+    texto: 'Temblor, sudor frío, mucha hambre, el corazón acelerado o pensamiento confuso, y no mejoras después de comer algo con azúcar: pide que alguien te lleve a urgencias, no manejes tú, o llama a la línea de emergencias.',
+    fuente: 'MedlinePlus, Bajo nivel de azúcar en la sangre (rev. 25-ene-2026)',
+    url: 'https://medlineplus.gov/spanish/ency/article/000386.htm',
+  },
+  {
+    texto: 'Si una persona con diabetes pierde la lucidez o no se puede despertar, consigue ayuda médica inmediata: es una urgencia.',
+    fuente: 'MedlinePlus, Bajo nivel de azúcar en la sangre',
+    url: 'https://medlineplus.gov/spanish/ency/article/000386.htm',
+  },
+  {
+    texto: 'Aliento con olor a frutas, náuseas y vómito, dificultad para respirar o que te cueste mantenerte despierto: ve a urgencias o llama a la línea de emergencias.',
+    fuente: 'MedlinePlus, Cetoacidosis diabética (rev. 10-ene-2025)',
+    url: 'https://medlineplus.gov/spanish/ency/article/000320.htm',
+  },
+  {
+    texto: 'Sed y ganas de orinar que no paran, debilidad, boca y lengua muy secas, fiebre o confusión que empeora durante días: acude a urgencias.',
+    fuente: 'MedlinePlus, Síndrome diabético hiperosmolar hiperglucémico (rev. 25-ene-2026)',
+    url: 'https://medlineplus.gov/spanish/ency/article/000304.htm',
+  },
+  {
+    texto: 'Si estás enfermo y tienes azúcar por encima de 240 mg/dL más de un día, vómito o diarrea por más de cuatro horas, fiebre de 37,7 °C o más, dolor fuerte en el pecho o confusión: llama a tu médico, y si no te responde pronto ve a urgencias.',
+    fuente: 'MedlinePlus, Cuando usted se enferma a causa de la diabetes (rev. 18-may-2026)',
+    url: 'https://medlineplus.gov/spanish/ency/patientinstructions/000079.htm',
+  },
+  {
+    texto: 'En una herida del pie: enrojecimiento, calor o hinchazón alrededor, pus, mal olor, fiebre o escalofríos, o más dolor. Llama a tu médico, y también si la llaga se ve muy blanca, azul o negra.',
+    fuente: 'MedlinePlus, Úlceras en los pies por diabetes (rev. 18-may-2026)',
+    url: 'https://medlineplus.gov/spanish/ency/patientinstructions/000077.htm',
+  },
+  {
+    texto: 'Si tomas metformina y aparecen respiración agitada, dolor en el abdomen, calambres musculares, mucho cansancio o sensación de frío: busca atención médica inmediata. Su ficha técnica indica además interrumpirla; que esa decisión te la confirme tu médico o tu químico farmacéutico.',
+    fuente: 'Ficha técnica de metformina, sección 4.4 (CIMA/AEMPS)',
+    url: 'https://cima.aemps.es/cima/dochtml/ft/72222/FichaTecnica_72222.html',
+  },
+];
+
+/** Lo que en esta ruta, además, ninguna herramienta puede hacer. */
+const LIMITES_DIABETES = [
+  'Aquí nunca vas a ver una dosis de insulina calculada. Ninguna herramienta suma, resta ni sugiere unidades, ni te dice cuánto ponerte según lo que comiste o lo que marcó el glucómetro.',
+  'No interpretamos una glucometría. Te mostramos el número que anotaste y la hora, para que lo lleves a la consulta.',
+  'No te damos una dieta. Aquí no hay planes de alimentación, conteo de carbohidratos ni listas de alimentos prohibidos: eso lo define tu nutricionista o tu médico.',
+];
+
+/** Dos indicadores que solo tienen sentido en esta ruta. */
+const INDICADORES_DIABETES = [
+  {
+    id: 'continuidad-de-entrega',
+    titulo: 'Continuidad de la entrega del tratamiento',
+    texto: 'De las personas que registraron al menos una fórmula en el periodo, cuántas reportaron una interrupción de siete días o más por un trámite o por desabastecimiento. Es lo que informa la persona, no el registro de dispensación de la institución.',
+    para: 'Mostrar cuántas interrupciones reales produce la cadena de entrega, no cuántas fórmulas se emitieron.',
+  },
+  {
+    id: 'revision-de-pies',
+    titulo: 'Revisión de pies sostenida',
+    texto: 'De las personas que activaron la herramienta de pies, cuántas registraron al menos una revisión al mes durante tres meses seguidos. Es uso de la herramienta, no un examen del pie.',
+    para: 'Ver si el hábito que más previene una complicación costosa se sostiene, y en qué mes se cae.',
+  },
+];
+
+/** Lo que respalda lo específico de esta ruta. */
+const EVIDENCIA_DIABETES = [
+  {
+    cita: 'Zoukh I, Abbara D, Allouch S, Owusu Y, Awaisu A. Impact of pharmacist interventions in reducing therapeutic inertia among people with diabetes in ambulatory and primary care settings: a systematic review and meta-analysis. Prim Care Diabetes. 2026;20(3):250-63.',
+    url: 'https://doi.org/10.1016/j.pcd.2026.04.001',
+    dice: 'Con acompañamiento del químico farmacéutico, el tratamiento se intensificó antes y la meta de control se alcanzó antes que con la atención habitual. Los autores califican la certeza de la evidencia de baja a moderada.',
+  },
+  {
+    cita: 'Jiang H, Wang Z, Liu K, Yang D, Meng M, Li X, et al. Influencing factors of psychological insulin resistance among patients with type 2 diabetes: a systematic review and meta-analysis. J Diabetes Metab Disord. 2025;24(2):201.',
+    url: 'https://doi.org/10.1007/s40200-025-01714-5',
+    dice: 'El rechazo a empezar insulina es frecuente y pesa más donde faltó educación en diabetes. Por eso hay una herramienta dedicada a esa conversación.',
+  },
+  {
+    cita: 'Akyirem S, Ekpor E, Namumbejja Abwoye D, Batten J, Nelson LE. Type 2 diabetes stigma and its association with clinical, psychological, and behavioral outcomes: a systematic review and meta-analysis. Diabetes Res Clin Pract. 2023;202:110774.',
+    url: 'https://doi.org/10.1016/j.diabres.2023.110774',
+    dice: 'El estigma acompaña peores desenlaces, aunque su relación con el autocuidado es débil. Sostiene el diseño sin culpa, sin prometer que quitarlo mejore la adherencia.',
+  },
+  {
+    cita: 'Zou Y, Zhao S, Li G, Zhang C. The efficacy and frequency of self-monitoring of blood glucose in non-insulin-treated T2D patients: a systematic review and meta-analysis. J Gen Intern Med. 2023;38(3):755-64.',
+    url: 'https://doi.org/10.1007/s11606-022-07864-z',
+    dice: 'En quien no usa insulina, medirse la glucemia rinde poco y solo cuando es estructurado. Por eso esa herramienta se activa únicamente con indicación médica.',
+  },
+];
+
 /** Una ruta sin aula propia todavía: se declara para no prometer de más. */
 const enPreparacion = (slug, nombre, promesa) => ({
   slug,
@@ -223,7 +448,18 @@ export const AULAS_DE_CUIDADO = [
     herramientas: TIROIDES,
     alarmas: ALARMAS_TIROIDES,
   },
-  enPreparacion('diabetes', 'Diabetes', 'Para la insulina y los antidiabéticos orales, con el control que tu equipo te indique.'),
+  {
+    slug: 'diabetes',
+    nombre: 'Diabetes',
+    titulo: 'Tus herramientas para la diabetes',
+    promesa: 'Diabetes tipo 2 en adultos: metformina, otros antidiabéticos orales, inyecciones semanales e insulina cuando tu médico la indique.',
+    estado: 'disponible',
+    herramientas: DIABETES,
+    alarmas: ALARMAS_DIABETES,
+    limites: LIMITES_DIABETES,
+    indicadores: INDICADORES_DIABETES,
+    evidencia: EVIDENCIA_DIABETES,
+  },
   enPreparacion('renal', 'Salud renal', 'Para quienes viven con enfermedad renal y para quienes los cuidan.'),
   enPreparacion('cardiovascular', 'Salud cardiovascular', 'Presión arterial, colesterol y los medicamentos del corazón.'),
   enPreparacion('respiratoria', 'Salud respiratoria', 'Asma y EPOC, con el uso correcto del inhalador.'),
