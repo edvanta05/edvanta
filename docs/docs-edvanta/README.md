@@ -160,18 +160,16 @@ página, pone `noindex,nofollow` y retira el canonical.
    (`xxxx.cloudfront.net`) en el proveedor de DNS (en Cloudflare, en modo «DNS
    only», nube gris, para que Amplify pueda emitir el certificado). Espera a que
    Amplify marque el dominio como «Available» con SSL.
-3. **API** (EC2): en AWS Secrets Manager, secreto `edvanta/api/produccion`:
-   - `CORS_ORIGINS`: agrega `https://docs.edvanta.co` a la lista separada por
-     comas (quedaría `https://edvanta.co,https://www.edvanta.co,https://docs.edvanta.co`
-     más los orígenes que ya tenga). Sin esto el navegador bloquea las llamadas
-     desde el subdominio.
-   - `DOCS_URL`: `https://docs.edvanta.co` (los correos de invitación de los
-     redactores llevan `DOCS_URL/acceso#token=…`).
-
-   Desde la raíz del repo: `AWS_PROFILE=pharmarket bash deploy/aws-ec2/cargar-secretos.sh CORS_ORIGINS DOCS_URL`
-   (pide los valores sin mostrarlos; Enter deja el actual). `edvanta-actualizar.timer`
+3. **API** (EC2): no hace falta tocar secretos. La API agrega sola
+   `https://docs.edvanta.co` a los orígenes permitidos (`api/server.js`, aunque
+   `CORS_ORIGINS` venga definido sin él) y usa ese mismo valor por defecto como
+   `DOCS_URL` para los enlaces de invitación (`DOCS_URL/acceso#token=…`). Solo si
+   el estudio vive en otra dirección: en AWS Secrets Manager, secreto
+   `edvanta/api/produccion`, pon `DOCS_URL` con esa dirección. Desde la raíz del
+   repo: `AWS_PROFILE=pharmarket bash deploy/aws-ec2/cargar-secretos.sh DOCS_URL`
+   (pide el valor sin mostrarlo; Enter deja el actual). `edvanta-actualizar.timer`
    (`deploy/aws-ec2/actualizar.sh`) reescribe `api.env` y reinicia la API en
-   menos de 2 minutos.
+   menos de 2 minutos. `/health` muestra `docs_url`.
 4. **Opcional**: variable de build `VITE_DOCS_URL=https://docs.edvanta.co` en
    Amplify (es el valor por defecto) para enlaces absolutos al estudio.
 5. **Verificar**: abrir `https://docs.edvanta.co/entrar`, entrar con una cuenta

@@ -377,7 +377,7 @@ Backend:
 - Editor: `src/docs/editor/` (TipTap 3; la conversión bloques ↔ documento es del cliente, en `conversion.js`). Importar Word: `src/docs/editor/importarWord.js` (`wordABloques`, con mammoth, cargado aparte). Los bloques que Docs no edita (como `experiencia`) se conservan tal cual. La vista de los bloques en el Aula es `src/aula/blocks/BlockView.jsx`.
 - Estudio: `src/docs/` (tablero, cursos, curso con unidades y clases, subir clases desde Word, publicación, revisión, equipo por CSV, importación masiva por CSV, plantillas, guía de redacción).
 - Variables: `DOCS_URL` (API; por defecto `https://docs.edvanta.co`; los enlaces de invitación a redactores van a `DOCS_URL/acceso`), `CORS_ORIGINS` debe incluir `https://docs.edvanta.co` (la API también lo agrega sola desde `DOCS_URL`), `VITE_DOCS_URL` (opcional en el build). La cookie `aula_session` sirve desde el subdominio porque es el mismo sitio.
-- Despliegue: dominio `docs` en Amplify (rama main) con CNAME en Cloudflare solo DNS; agregar `CORS_ORIGINS` y `DOCS_URL` en Secrets Manager `edvanta/api/produccion`. Pasos en `docs/docs-edvanta/README.md`.
+- Despliegue: dominio `docs` en Amplify (rama main) con CNAME en Cloudflare solo DNS. La API ya permite `https://docs.edvanta.co` sin tocar secretos; `DOCS_URL` en Secrets Manager `edvanta/api/produccion` solo si el estudio cambia de dirección. Pasos en `docs/docs-edvanta/README.md`.
 - Agentes: `.claude/agents/agente-docs-servidor.md` (API y base de datos), `agente-docs-editor.md` (editor y vista de bloques), `agente-docs-produccion.md` (estudio y subdominio).
 - Pruebas: `api/tests/docs-*.test.js` y `src/__tests__/docs-*.test.*`. El logo de Edvanta enlaza a `/`; «Docs» lleva al tablero.
 
