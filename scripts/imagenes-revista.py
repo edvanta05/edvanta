@@ -151,8 +151,14 @@ def usar(paquete, pmc, archivo, nombre, *resto):
     if caja: im = im.crop(tuple(int(v) for v in caja.split(',')))
     if im.width > 1400: im = im.resize((1400, round(im.height * 1400 / im.width)), Image.LANCZOS)
     im.save(salida, quality=84, method=6)
+    # El registro se relee justo antes de escribir y se escribe de una
+    # vez: así dos personas (o dos agentes) que curan imágenes a la vez no
+    # se pisan el trabajo.
+    datos = json.load(open(registro)) if os.path.exists(registro) else {}
     datos[src] = dict(pmcid=pmc, archivo=n, ancho=im.width, alto=im.height, recorte=caja, credito=credito(j, x, figura))
-    json.dump(datos, open(registro, 'w'), ensure_ascii=False, indent=2, sort_keys=True)
+    tmp = f'{registro}.{os.getpid()}'
+    json.dump(datos, open(tmp, 'w'), ensure_ascii=False, indent=2, sort_keys=True)
+    os.replace(tmp, registro)
     print(json.dumps(datos[src], ensure_ascii=False, indent=2))
 
 
