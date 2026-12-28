@@ -476,6 +476,14 @@ tiene que funcionar de punta a punta con su cuenta `admin`:
    - El editor expone la conversión en `src/docs/editor/importarWord.js`:
      `export async function wordABloques(file, { onProgreso } = {}) → { titulo, bloques, avisos }`
      (bloques en el formato del punto 3, listos para `guardarContenido`).
+     Nota del editor (implementado): también devuelve `subtitulo` (párrafo con
+     estilo «Subtítulo» bajo el título, o `''`) y `archivos` (`[{ id, name, size,
+     extension, mime }]` de las imágenes subidas), y acepta `{ subir }` para
+     reemplazar `uploadFile` en pruebas. No depende del editor montado (solo
+     del `document` del navegador, sin tocar la página); cárgala con `import()` para no sumar
+     mammoth al estudio. Si el archivo no sirve lanza un `Error` con
+     `code: 'no_es_docx'` (`.doc` u otro formato) o `'docx_ilegible'` y un
+     `message` listo para mostrar. El título se corta en 160 caracteres.
    - El estudio la usa así: `crearClase(moduleId, { title })` → `guardarContenido(lessonId, { revision: 0, documento: null, bloques })`.
    - El servidor acepta `revision: 0` en una clase recién creada (sin fila en
      `aula_docs_clases`) y `documento: null`.

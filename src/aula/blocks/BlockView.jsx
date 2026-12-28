@@ -6,8 +6,10 @@
  * `onMedia` (opcional) recibe lo que pasa en videos y audios:
  *   onMedia(block, { type: 'meta' | 'time' | 'seek' | 'pause' | 'ended', current, duration, playing })
  * `positions` (opcional) indica dónde retomar cada video: { [blockId]: segundos }.
+ * `modoAutoria` muestra lo que solo ve autoría (sugerencias de imagen de una
+ * experiencia); lo usan la vista previa y la vista en vivo de Edvanta Docs.
  */
-import { lazy, Suspense, useEffect, useId, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useId, useMemo, useRef, useState } from 'react';
 import {
   AlertTriangle, ChevronLeft, ChevronRight, Download, ExternalLink, FileText, Info, Lightbulb, Megaphone, X, ZoomIn,
 } from 'lucide-react';
@@ -19,6 +21,8 @@ import { RichText } from '../ui/RichText';
 import { Spinner } from '../ui/States';
 import { PosterDeVideo } from '../../components/clase/piezas';
 import { videosPrimero } from './orden';
+import { ALTO_INICIAL, HTML_SANDBOX, altoDelMensaje, altoValido, srcdocDeHtml } from './htmlPropio';
+import { ALTO_EMBED_MAX, ALTO_EMBED_MIN, nombreProveedor, proporcion } from './inserciones';
 
 const PdfViewer = lazy(() => import('./PdfViewer'));
 const ExperienciaDeClase = lazy(() => import('../../components/experiencia/ExperienciaDeClase'));
@@ -297,19 +301,29 @@ function AudioBlock({ block, files, onMedia, startAt }) {
 
 // ── Imágenes ────────────────────────────────────────────────
 
+// Tamaño y alineación de una imagen (CONTRATO.md, punto 3.3). Sin tamaño
+// se ve como siempre: normal y centrada.
+const IMAGEN_ANCHO = { pequena: 'max-w-sm', normal: 'max-w-3xl', ancho: 'w-full', completa: 'w-full' };
+const IMAGEN_LADO = { centro: 'mx-auto', izquierda: 'mr-auto', derecha: 'ml-auto' };
+
 function ImageBlock({ block, files }) {
   const { data } = block;
+  const size = IMAGEN_ANCHO[data.size] ? data.size : 'normal';
+  const lado = size === 'ancho' || size === 'completa' ? '' : (IMAGEN_LADO[data.align] || IMAGEN_LADO.centro);
+  const completa = size === 'completa';
   return (
-    <figure className={`flex flex-col gap-2 ${data.size === 'ancho' ? '' : 'mx-auto max-w-3xl'}`}>
+    <figure className={`flex w-full flex-col gap-2 ${IMAGEN_ANCHO[size]} ${lado}`} data-size={size} data-align={data.align || undefined}>
       <img
         src={fileUrl(data.fileId)}
         alt={data.decorative ? '' : data.alt}
         loading="lazy"
         decoding="async"
-        className="w-full rounded-[var(--aula-radius)] border border-[var(--aula-border)] bg-white object-contain"
+        className={completa
+          ? 'w-full bg-white object-cover'
+          : 'w-full rounded-[var(--aula-radius)] border border-[var(--aula-border)] bg-white object-contain'}
       />
       {(data.caption || block.allowDownload) && (
-        <figcaption className="flex flex-wrap items-center justify-between gap-2 text-sm text-[var(--aula-muted)]">
+        <figcaption className={`flex flex-wrap items-center justify-between gap-2 text-sm text-[var(--aula-muted)] ${data.align === 'derecha' && !completa ? 'text-right' : ''}`}>
           <span>{data.caption}</span>
           {block.allowDownload && <DownloadButton fileId={data.fileId} file={fileOf(files, data.fileId)} />}
         </figcaption>
@@ -508,7 +522,99 @@ function LinkBlock({ block }) {
   );
 }
 
-const CALLOUT = {
+// ── HTML propio e inserciones ──────────────────────────────
+
+/**
+ * HTML propio: SIEMPRE en un iframe aislado (sandbox sin allow-same-origin,
+ * con srcdoc). Nunca se inserta en el DOM del sitio. Con alto automático,
+ * el documento avisa su alto y el iframe se ajusta.
+ */
+export function HtmlPropio({ data, className = '' }) {
+  const ref = useRef(null);
+  const fijo = altoValido(data?.height);
+  const [alto, setAlto] = useState(fijo || ALTO_INICIAL);
+  const srcDoc = useMemo(() => srcdocDeHtml(data?.html || '', { medirAlto: !fijo }), [data?.html, fijo]);
+
+  useEffect(() => {
+    if (fijo) { setAlto(fijo); return undefined; }
+    const onMessage = (e) => {
+      if (!ref.current || e.source !== ref.current.contentWindow) return;
+      const a = altoDelMensaje(e.data);
+      if (a) setAlto(a);
+    };
+    window.addEventListener('message', onMessage);
+    return () => window.removeEventListener('message', onMessage);
+  }, [fijo]);
+
+  return (
+    <iframe
+      ref={ref}
+      title={data?.title || 'Contenido interactivo'}
+      sandbox={HTML_SANDBOX}
+      srcDoc={srcDoc}
+      referrerPolicy="no-referrer"
+      style={{ height: `${alto}px` }}
+      className={`block w-full rounded-[var(--aula-radius)] border border-[var(--aula-border)] bg-white ${className}`}
+      data-bloque="html"
+    />
+  );
+}
+
+function HtmlBlock({ block }) {
+  return <HtmlPropio data={block.data} />;
+}
+
+/** Página de un servicio conocido (Genially, Canva, H5P…) dentro de la clase. */
+export function Insercion({ data, className = '' }) {
+  const libre = data?.aspect === 'libre';
+  const alto = Math.min(ALTO_EMBED_MAX, Math.max(ALTO_EMBED_MIN, Number(data?.height) || 480));
+  const vertical = data?.aspect === '9:16';
+  if (!data?.embedUrl) {
+    return (
+      <p className="rounded-[var(--aula-radius)] border border-dashed border-[var(--aula-border-strong)] px-4 py-3 text-sm text-[var(--aula-muted)]">
+        Esta inserción todavía no tiene una dirección válida.
+      </p>
+    );
+  }
+  return (
+    <div
+      className={`w-full overflow-hidden rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-white ${vertical ? 'mx-auto max-w-sm' : ''} ${className}`}
+      style={libre ? { height: `${alto}px` } : { aspectRatio: proporcion(data.aspect) }}
+    >
+      <iframe
+        src={data.embedUrl}
+        title={data.title || nombreProveedor(data.provider)}
+        loading="lazy"
+        referrerPolicy="strict-origin-when-cross-origin"
+        allow="fullscreen; clipboard-write; encrypted-media; picture-in-picture"
+        allowFullScreen
+        className="h-full w-full border-0"
+        data-provider={data.provider || undefined}
+      />
+    </div>
+  );
+}
+
+function EmbedBlock({ block }) {
+  const { data } = block;
+  return (
+    <figure className="flex flex-col gap-2">
+      <Insercion data={data} />
+      {(data.title || data.url) && (
+        <figcaption className="flex flex-wrap items-center justify-between gap-2 text-sm text-[var(--aula-muted)]">
+          <span className="font-semibold text-[var(--aula-text)]">{data.title}</span>
+          {data.url && (
+            <a href={data.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 font-semibold text-[var(--aula-primary)] underline-offset-2 hover:underline">
+              Abrir en {nombreProveedor(data.provider)} <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+          )}
+        </figcaption>
+      )}
+    </figure>
+  );
+}
+
+export const CALLOUT = {
   info: { icon: Info, box: 'border-[#C9D6F2] bg-[var(--aula-info-soft)]', text: 'text-[var(--aula-info)]', label: 'Información' },
   importante: { icon: Megaphone, box: 'border-[#D9D2F5] bg-[var(--aula-accent-soft)]', text: 'text-[#5E51A8]', label: 'Importante' },
   advertencia: { icon: AlertTriangle, box: 'border-[#F5DDAD] bg-[var(--aula-warning-soft)]', text: 'text-[var(--aula-warning)]', label: 'Advertencia' },
@@ -533,10 +639,12 @@ function CalloutBlock({ block }) {
 export function BlockView({ block, files, onMedia, startAt, modoAutoria, onAvance }) {
   const { data } = block;
   switch (block.type) {
-    case 'encabezado':
+    case 'encabezado': {
+      const align = ['center', 'right'].includes(data.align) ? { textAlign: data.align } : undefined;
       return data.level === 3
-        ? <h3 className="text-xl font-bold text-[var(--aula-text)]">{data.text}</h3>
-        : <h2 className="text-2xl font-extrabold text-[var(--aula-primary)]">{data.text}</h2>;
+        ? <h3 className="text-xl font-bold text-[var(--aula-text)]" style={align}>{data.text}</h3>
+        : <h2 className="text-2xl font-extrabold text-[var(--aula-primary)]" style={align}>{data.text}</h2>;
+    }
     case 'texto': return <RichText html={data.html} />;
     case 'imagen': return <ImageBlock block={block} files={files} />;
     case 'galeria': return <GalleryBlock block={block} files={files} />;
@@ -548,6 +656,8 @@ export function BlockView({ block, files, onMedia, startAt, modoAutoria, onAvanc
     case 'infografia': return <InfographicBlock block={block} files={files} />;
     case 'enlace': return <LinkBlock block={block} />;
     case 'destacado': return <CalloutBlock block={block} />;
+    case 'html': return <HtmlBlock block={block} />;
+    case 'embed': return <EmbedBlock block={block} />;
     case 'experiencia':
       return (
         <Suspense fallback={<div className="flex justify-center py-10"><Spinner /></div>}>
@@ -568,7 +678,7 @@ export function BlockView({ block, files, onMedia, startAt, modoAutoria, onAvanc
  * van primero; si `videoEnEscenario` trae el id del que ya se ve arriba,
  * aquí no se repite.
  */
-export function BlockList({ blocks, files, onMedia, positions, videoEnEscenario = null, onAvance }) {
+export function BlockList({ blocks, files, onMedia, positions, videoEnEscenario = null, onAvance, modoAutoria }) {
   const orden = videosPrimero(blocks).filter((b) => b.id !== videoEnEscenario);
   if (!orden.length) return null;
   return (
@@ -577,7 +687,7 @@ export function BlockList({ blocks, files, onMedia, positions, videoEnEscenario 
         <div key={b.id} id={`bloque-${b.id}`} className={b.type === 'video' ? 'pg c-ov' : undefined}>
           {b.type === 'video'
             ? <VideoDeClase block={b} files={files} onMedia={onMedia} startAt={positions?.[b.id]} />
-            : <BlockView block={b} files={files} onMedia={onMedia} startAt={positions?.[b.id]} onAvance={onAvance} />}
+            : <BlockView block={b} files={files} onMedia={onMedia} startAt={positions?.[b.id]} onAvance={onAvance} modoAutoria={modoAutoria} />}
         </div>
       ))}
     </div>

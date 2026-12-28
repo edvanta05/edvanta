@@ -1,6 +1,6 @@
 /** Nombres, iconos y ayudas de los bloques de una clase. */
 import {
-  AlignLeft, FileText, FolderDown, GalleryHorizontal, Heading, Image, Link2, Megaphone, Music, PanelTop,
+  AlignLeft, AppWindow, Code2, FileText, FolderDown, GalleryHorizontal, Heading, Image, Link2, Megaphone, Music, PanelTop,
   Presentation, Sparkles, Video,
 } from 'lucide-react';
 
@@ -18,7 +18,31 @@ export const BLOCK_META = {
   enlace: { label: 'Enlace externo', icon: Link2, description: 'Tarjeta que abre otra página en una pestaña nueva.' },
   destacado: { label: 'Recuadro destacado', icon: Megaphone, description: 'Nota importante, advertencia o consejo.' },
   experiencia: { label: 'Experiencia de clase', icon: Sparkles, description: 'Clase completa e interactiva: mapa conceptual, proceso, caso, repaso y referencias.' },
+  html: { label: 'HTML propio', icon: Code2, description: 'Una actividad, un simulador o un diseño propio en HTML, aislado del resto de la página.' },
+  embed: { label: 'Inserción', icon: AppWindow, description: 'Genially, Canva, H5P, Google, Padlet, Miro y otros servicios dentro de la clase.' },
 };
+
+/** Tamaños de imagen (CONTRATO.md, punto 3.3). */
+export const IMAGE_SIZES = [
+  { value: 'pequena', label: 'Pequeña' },
+  { value: 'normal', label: 'Normal' },
+  { value: 'ancho', label: 'Ancho completo' },
+  { value: 'completa', label: 'A sangre (sin marco)' },
+];
+
+/** Alineación de una imagen pequeña o normal. */
+export const IMAGE_ALIGNS = [
+  { value: 'centro', label: 'Centrada' },
+  { value: 'izquierda', label: 'A la izquierda' },
+  { value: 'derecha', label: 'A la derecha' },
+];
+
+/** Alineación de un encabezado (omitida = izquierda). */
+export const HEADING_ALIGNS = [
+  { value: 'left', label: 'Izquierda' },
+  { value: 'center', label: 'Centrado' },
+  { value: 'right', label: 'Derecha' },
+];
 
 export const CALLOUT_TONES = [
   { value: 'info', label: 'Información' },
@@ -53,6 +77,8 @@ export function emptyBlockData(type) {
     case 'infografia': return { fileId: null, alt: '', caption: '', longDescriptionHtml: '' };
     case 'enlace': return { url: '', title: '', description: '' };
     case 'destacado': return { tone: 'info', title: '', html: '' };
+    case 'html': return { html: '', title: '', height: null };
+    case 'embed': return { url: '', provider: '', embedUrl: '', title: '', aspect: '16:9', height: null };
     case 'experiencia': return {
       gancho: { titulo: '', texto: '' },
       objetivos: [''],

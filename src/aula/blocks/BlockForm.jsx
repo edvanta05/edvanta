@@ -16,7 +16,12 @@ import { Checkbox, Select, TextArea, TextInput, Toggle, isBlank } from '../ui/Fo
 import { RichTextField } from '../ui/RichTextField';
 import { Segmented } from '../ui/Tabs';
 import { moveBy } from '../ui/Sortable';
-import { BLOCK_ACCEPT, CALLOUT_TONES } from './meta';
+import { BLOCK_ACCEPT, CALLOUT_TONES, HEADING_ALIGNS, IMAGE_ALIGNS, IMAGE_SIZES } from './meta';
+import { HtmlPropio, Insercion } from './BlockView';
+import { ALTO_MAX, ALTO_MIN, HTML_MAX } from './htmlPropio';
+import {
+  ALTO_EMBED_MAX, ALTO_EMBED_MIN, ASPECTOS, PROVEEDORES, embedHint, nombreProveedor, parseEmbedUrl,
+} from './inserciones';
 
 const ExperienciaDeClase = lazy(() => import('../../components/experiencia/ExperienciaDeClase'));
 
@@ -117,6 +122,21 @@ export function validateBlock(type, d) {
     case 'experiencia':
       try { leerExperiencia(d); } catch (err) { e.json = err.message; }
       break;
+    case 'html':
+      if (isBlank(d.html)) e.html = 'Escribe o pega el HTML.';
+      else if (String(d.html).length > HTML_MAX) e.html = 'El HTML admite como máximo 200.000 caracteres.';
+      if (isBlank(d.title)) e.title = 'Ponle un título: lo leen los lectores de pantalla.';
+      if (d.height !== null && d.height !== undefined && d.height !== '' && !(Number(d.height) >= ALTO_MIN && Number(d.height) <= ALTO_MAX)) {
+        e.height = `El alto va de ${ALTO_MIN} a ${ALTO_MAX} píxeles.`;
+      }
+      break;
+    case 'embed':
+      if (!URL_RE.test(d.url || '')) e.url = 'Pega el enlace para compartir o insertar (https://…).';
+      else if (!parseEmbedUrl(d.url)) e.url = embedHint(d.url) || 'Ese enlace no es de un servicio que el Aula pueda insertar. Revisa la lista de servicios.';
+      if (d.aspect === 'libre' && !(Number(d.height) >= ALTO_EMBED_MIN && Number(d.height) <= ALTO_EMBED_MAX)) {
+        e.height = `Con alto fijo, el alto va de ${ALTO_EMBED_MIN} a ${ALTO_EMBED_MAX} píxeles.`;
+      }
+      break;
     default:
   }
   return e;
@@ -127,10 +147,15 @@ export function validateBlock(type, d) {
 function HeadingForm({ value, onChange, errors }) {
   const set = useSetter(value, onChange);
   return (
-    <div className="grid gap-4 sm:grid-cols-[1fr_200px]">
+    <div className="grid gap-4 sm:grid-cols-[1fr_180px_160px]">
       <TextInput label="Encabezado" required value={value.text || ''} onChange={set('text')} error={errors.text} maxLength={200} data-autofocus />
       <Select label="Nivel" value={String(value.level || 2)} onChange={(e) => onChange({ ...value, level: Number(e.target.value) })}
         options={[{ value: '2', label: 'Título de sección' }, { value: '3', label: 'Subtítulo' }]} />
+      <Select label="Alineación" value={value.align || 'left'} options={HEADING_ALIGNS}
+        onChange={(e) => {
+          const { align, ...rest } = value;
+          onChange(e.target.value === 'left' ? rest : { ...rest, align: e.target.value });
+        }} />
     </div>
   );
 }
@@ -149,10 +174,16 @@ function ImageForm({ value, onChange, errors, files, onFile }) {
         <TextInput label="Texto alternativo" required value={value.alt || ''} onChange={set('alt')} error={errors.alt} maxLength={300}
           hint="Describe lo que muestra la imagen para quien no puede verla." />
       )}
-      <div className="grid gap-4 sm:grid-cols-[1fr_200px]">
-        <TextInput label="Leyenda (opcional)" value={value.caption || ''} onChange={set('caption')} maxLength={300} error={errors.caption} />
-        <Select label="Tamaño" value={value.size || 'normal'} onChange={set('size')}
-          options={[{ value: 'normal', label: 'Normal' }, { value: 'ancho', label: 'Ancho completo' }]} />
+      <TextInput label="Leyenda (opcional)" value={value.caption || ''} onChange={set('caption')} maxLength={300} error={errors.caption} />
+      <div className="grid gap-4 sm:grid-cols-2">
+        <Select label="Tamaño" value={value.size || 'normal'} onChange={set('size')} options={IMAGE_SIZES} />
+        <Select label="Alineación" value={value.align || 'centro'} options={IMAGE_ALIGNS}
+          disabled={value.size === 'ancho' || value.size === 'completa'}
+          hint={value.size === 'ancho' || value.size === 'completa' ? 'Una imagen a todo el ancho no se alinea.' : undefined}
+          onChange={(e) => {
+            const { align, ...rest } = value;
+            onChange(e.target.value === 'centro' ? rest : { ...rest, align: e.target.value });
+          }} />
       </div>
     </div>
   );
@@ -400,6 +431,88 @@ function ExperienciaForm({ value, onChange, errors }) {
   );
 }
 
+/**
+ * HTML propio: se escribe a mano y se ve aislado (iframe sandbox), igual
+ * que lo verá el participante. El Aula no lo limpia: no puede leer la
+ * sesión ni la página porque no comparte origen.
+ */
+function HtmlForm({ value, onChange, errors }) {
+  const set = useSetter(value, onChange);
+  const [vista, setVista] = useState(Boolean(value.html));
+  const automatico = value.height === null || value.height === undefined || value.height === '';
+  return (
+    <div className="flex flex-col gap-4">
+      <TextInput label="Título" required value={value.title || ''} onChange={set('title')} error={errors.title} maxLength={200}
+        hint="Describe el contenido en pocas palabras (por ejemplo «Simulador de dosis»)." data-autofocus />
+      <TextArea
+        label="Código HTML"
+        required
+        value={value.html || ''}
+        onChange={set('html')}
+        error={errors.html}
+        rows={14}
+        spellCheck={false}
+        className="font-mono text-xs"
+        hint="Puede llevar estilos y scripts. Se muestra aislado del Aula: no ve la sesión de quien estudia."
+      />
+      <div className="grid gap-4 sm:grid-cols-[1fr_1fr]">
+        <Select label="Alto" value={automatico ? 'auto' : 'fijo'}
+          options={[{ value: 'auto', label: 'Automático (se ajusta al contenido)' }, { value: 'fijo', label: 'Fijo, en píxeles' }]}
+          onChange={(e) => onChange({ ...value, height: e.target.value === 'auto' ? null : 480 })} />
+        {!automatico && (
+          <TextInput label="Alto en píxeles" type="number" min={ALTO_MIN} max={ALTO_MAX} value={value.height ?? ''} error={errors.height}
+            onChange={(e) => onChange({ ...value, height: e.target.value === '' ? '' : Number(e.target.value) })} />
+        )}
+      </div>
+      <Toggle label="Vista previa" description="Así lo verá el participante." checked={vista} onChange={setVista} />
+      {vista && value.html && (
+        <div className="rounded-[var(--aula-radius)] border border-[var(--aula-border)] bg-[var(--aula-bg)] p-3">
+          <HtmlPropio data={{ ...value, height: automatico ? null : Number(value.height) || null }} />
+        </div>
+      )}
+    </div>
+  );
+}
+
+function EmbedForm({ value, onChange, errors }) {
+  const set = useSetter(value, onChange);
+  const parsed = parseEmbedUrl(value.url);
+  const changeUrl = (e) => {
+    const url = e.target.value;
+    const p = parseEmbedUrl(url);
+    const nuevo = p && p.provider !== value.provider;
+    onChange({
+      ...value,
+      url,
+      provider: p?.provider || '',
+      embedUrl: p?.embedUrl || '',
+      // Cada servicio sugiere su proporción (un formulario es alto; un video, 16:9).
+      ...(nuevo ? { aspect: p.aspect, height: p.aspect === 'libre' ? p.height ?? 480 : null } : {}),
+    });
+  };
+  return (
+    <div className="flex flex-col gap-4">
+      <TextInput label="Enlace" required value={value.url || ''} onChange={changeUrl} error={errors.url} inputMode="url" placeholder="https://view.genial.ly/…" data-autofocus
+        hint={parsed ? `Servicio: ${nombreProveedor(parsed.provider)}.` : `Servicios aceptados: ${Object.values(PROVEEDORES).join(', ')}.`} />
+      <TextInput label="Título (recomendado)" value={value.title || ''} onChange={set('title')} error={errors.title} maxLength={200}
+        hint="Lo leen los lectores de pantalla al llegar a la inserción." />
+      <div className="grid gap-4 sm:grid-cols-[1fr_1fr]">
+        <Select label="Proporción" value={value.aspect || '16:9'} options={ASPECTOS.map((a) => ({ value: a.valor, label: a.etiqueta }))}
+          onChange={(e) => onChange({ ...value, aspect: e.target.value, height: e.target.value === 'libre' ? (value.height || 480) : null })} />
+        {value.aspect === 'libre' && (
+          <TextInput label="Alto en píxeles" type="number" min={ALTO_EMBED_MIN} max={ALTO_EMBED_MAX} value={value.height ?? ''} error={errors.height}
+            onChange={(e) => onChange({ ...value, height: e.target.value === '' ? '' : Number(e.target.value) })} />
+        )}
+      </div>
+      {parsed && (
+        <div className="rounded-[var(--aula-radius)] border border-[var(--aula-border)] bg-[var(--aula-bg)] p-3">
+          <Insercion data={{ ...value, ...parsed }} />
+        </div>
+      )}
+    </div>
+  );
+}
+
 const FORMS = {
   encabezado: HeadingForm,
   texto: TextForm,
@@ -414,6 +527,8 @@ const FORMS = {
   enlace: LinkForm,
   destacado: CalloutForm,
   experiencia: ExperienciaForm,
+  html: HtmlForm,
+  embed: EmbedForm,
 };
 
 export function BlockForm({ type, value, onChange, errors = {}, files, onFile, allowDownload, onAllowDownload }) {

@@ -1,0 +1,79 @@
+/*
+ * Lectura del formato que produce Edvanta Docs (CONTRATO.md, punto 3.2):
+ * listas de tareas, tablas con anchos y color de celda, código, resaltado,
+ * desplegables y párrafos dentro de listas y celdas. Lo usan el reproductor
+ * del Aula (.c-raiz), la vista previa y la vista en vivo del editor.
+ * Colores y tamaños en línea (style) ya llegan filtrados por RichText.
+ */
+
+/* TipTap envuelve el texto de cada elemento de lista y de cada celda en <p>. */
+.aula-prose li > p,
+.c-raiz .aula-prose li > p,
+.aula-prose :is(th, td) > p,
+.c-raiz .aula-prose :is(th, td) > p { margin: 0; }
+.aula-prose li > p + p,
+.c-raiz .aula-prose li > p + p,
+.aula-prose :is(th, td) > p + p,
+.c-raiz .aula-prose :is(th, td) > p + p { margin-top: 0.5em; }
+.aula-prose li > :is(ul, ol),
+.c-raiz .aula-prose li > :is(ul, ol) { margin: 0.25em 0; }
+
+/* Lista de tareas: casillas que se ven pero no se marcan. */
+.aula-prose ul[data-type="taskList"],
+.c-raiz .aula-prose ul[data-type="taskList"] { list-style: none; padding-left: 0.1em; }
+.aula-prose ul[data-type="taskList"] > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6em;
+}
+.aula-prose ul[data-type="taskList"] > li > label { flex: none; display: inline-flex; padding-top: 0.32em; }
+.aula-prose ul[data-type="taskList"] > li > label > span { display: none; }
+.aula-prose ul[data-type="taskList"] input[type="checkbox"] {
+  width: 1.05em;
+  height: 1.05em;
+  margin: 0;
+  accent-color: var(--aula-primary, #082e86);
+  cursor: default;
+}
+.aula-prose ul[data-type="taskList"] > li > div { flex: 1 1 auto; min-width: 0; }
+.aula-prose ul[data-type="taskList"] > li[data-checked="true"] > div { color: var(--aula-muted, #4a5a73); }
+
+/* Código */
+.aula-prose code {
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+  font-size: 0.88em;
+  background: var(--aula-neutral-soft, #f0f3f8);
+  border-radius: 5px;
+  padding: 0.12em 0.36em;
+}
+.aula-prose pre {
+  margin: 1.2em 0;
+  padding: 1em 1.2em;
+  border-radius: var(--aula-radius, 12px);
+  background: #14233f;
+  color: #f7f9fc;
+  overflow-x: auto;
+  font-size: 0.88em;
+  line-height: 1.6;
+}
+.aula-prose pre code { background: none; padding: 0; color: inherit; font-size: inherit; }
+
+/* Resaltado: el color llega en línea; sin él, el amarillo de siempre. */
+.aula-prose mark[data-color] { padding: 0 0.12em; border-radius: 3px; }
+
+.aula-prose sub,
+.aula-prose sup { font-size: 0.75em; line-height: 0; position: relative; vertical-align: baseline; }
+.aula-prose sup { top: -0.5em; }
+.aula-prose sub { bottom: -0.25em; }
+
+/* Tablas de TipTap: anchos de columna por colgroup y celdas combinadas. */
+.aula-prose table:has(> colgroup col[style*="width"]) { table-layout: fixed; }
+.aula-prose col { min-width: 4rem; }
+
+/* Desplegable de TipTap: el contenido va en un div propio. */
+.aula-prose details > div[data-type="details-content"] { padding: 0 0.9em 0.9em; }
+.c-raiz .aula-prose details > div[data-type="details-content"] { padding: 0 0 12px; }
+.aula-prose details > div[data-type="details-content"] > :first-child { margin-top: 0; }
+
+/* Alineación justificada sin ríos de espacios en pantallas angostas. */
+.aula-prose [style*="text-align: justify"] { hyphens: auto; }
