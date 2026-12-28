@@ -4,6 +4,7 @@ import { get, post } from './api';
 import { PageError, PageLoader } from './ui/States';
 import { AULA_INSTITUCIONAL, BASES } from './navegacion';
 import { esDeInstitucion } from './institucion';
+import { esRutaDeDocs, ruta as rutaDeDocs } from '../docs/base';
 
 const SessionContext = createContext(null);
 
@@ -31,7 +32,8 @@ async function sesionDeEdvanta() {
   }
 }
 
-async function entrarConSesionDeEdvanta(sesion = null) {
+/** También lo usa Edvanta Docs (src/docs/marco/Guardia.jsx) para entrar con la sesión del sitio. */
+export async function entrarConSesionDeEdvanta(sesion = null) {
   try {
     const s = sesion || await sesionDeEdvanta();
     if (!s) return null;
@@ -133,8 +135,10 @@ export function useAulaSessionOptional() {
  * El inicio de cada quien, en el aula que le corresponde: el equipo de una
  * institución y quien la administra viven en /campus; el profesional que
  * estudia por su cuenta, en /aula (docs/aula/PROFESIONALES-E-INSTITUCIONES.md).
+ * Quien redacta cursos (`redactor`) no estudia: su inicio es Edvanta Docs.
  */
-export const homeFor = (user) => (user?.role === 'admin' ? '/aula/admin'
+export const homeFor = (user) => (user?.role === 'redactor' ? rutaDeDocs('/')
+  : user?.role === 'admin' ? '/aula/admin'
   : user?.role === 'docente' ? '/aula/docente'
   : user?.role === 'empresa' ? `${AULA_INSTITUCIONAL}/equipo`
   : user?.companyId ? AULA_INSTITUCIONAL
@@ -155,6 +159,8 @@ export function RequireAula({ role, roles, children }) {
     window.location.replace(`/cuenta?next=${back}`);
     return <PageLoader label="Llevándote al acceso…" />;
   }
+  // Una cuenta de Edvanta Docs no tiene aula: va al estudio.
+  if (user.role === 'redactor') return <Navigate to={homeFor(user)} replace />;
   if (role && user.role !== role) return <Navigate to={homeFor(user)} replace />;
   if (roles && !roles.includes(user.role)) return <Navigate to={homeFor(user)} replace />;
   return children;
@@ -165,6 +171,10 @@ export function RequireAula({ role, roles, children }) {
  * dos aulas, y solo las que esa persona puede abrir.
  */
 export function safeReturn(raw, user) {
+  // Quien redacta solo vuelve a Edvanta Docs, nunca a una página del aula.
+  if (user?.role === 'redactor') {
+    return typeof raw === 'string' && !raw.startsWith('//') && esRutaDeDocs(raw) ? raw : homeFor(user);
+  }
   const interna = typeof raw === 'string' && !raw.startsWith('//')
     && BASES.some((b) => raw === b || raw.startsWith(`${b}/`))
     && !raw.startsWith('/aula/entrar');

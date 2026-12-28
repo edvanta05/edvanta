@@ -22,7 +22,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
-  BookOpenCheck, ExternalLink, GraduationCap, Image as ImageIcon, Layers, Link2,
+  BookOpenCheck, ExternalLink, FilePen, GraduationCap, Image as ImageIcon, Layers, Link2,
   Plus, RefreshCw, Search, Trash2, Video, X,
 } from 'lucide-react';
 import { apiUrl } from '../config/api';
@@ -572,6 +572,10 @@ export default function AdminDesign() {
             <p className="mt-0.5 text-sm text-slate-300">Los cursos de Edvanta: los curados y los propios.</p>
           </div>
           <div className="flex items-center gap-3 text-xs">
+            <Link to="/docs" className="inline-flex items-center gap-1.5 rounded-full bg-teal-600 px-3.5 py-1.5 font-bold text-white hover:bg-teal-500"
+              title="El estudio para escribir, subir desde Word y publicar las clases del Aula">
+              <FilePen className="h-3.5 w-3.5" aria-hidden="true" /> Edvanta Docs
+            </Link>
             <Link to="/admin-paneles" className="text-slate-300 hover:text-white">Paneles</Link>
             <a href="/aula/admin/cursos" className="text-slate-300 hover:text-white">Aula</a>
             <button type="button" onClick={() => { setDentro(false); setToken(''); localStorage.removeItem(TOKEN_KEY); }}
@@ -680,6 +684,9 @@ export default function AdminDesign() {
                         className="inline-flex items-center gap-1 text-teal-700 hover:text-teal-900">
                         <Video className="h-3.5 w-3.5" aria-hidden="true" /> Pegar videos
                       </button>
+                      <Link to={`/docs/cursos/${c.id}`} className="inline-flex items-center gap-1 text-teal-700 hover:text-teal-900">
+                        <FilePen className="h-3.5 w-3.5" aria-hidden="true" /> Editar en Docs
+                      </Link>
                       <a href={`/aula/admin/cursos/${c.id}`} className="inline-flex items-center gap-1 text-slate-500 hover:text-slate-800">
                         <BookOpenCheck className="h-3.5 w-3.5" aria-hidden="true" /> Aula
                       </a>

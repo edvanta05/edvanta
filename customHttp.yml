@@ -16,7 +16,7 @@
 #  · El HTML se revalida siempre que haga falta: un minuto en el
 #    navegador y el año de CloudFront, que Amplify limpia al desplegar.
 #    Sin esto, una página antigua podría quedarse fija en el navegador.
-#  · /api/*, el carrito, los pagos, la cuenta y el aula no se guardan
+#  · /api/*, el carrito, los pagos, la cuenta, el aula y Edvanta Docs no se guardan
 #    nunca: devuelven datos de la persona que está conectada.
 customHeaders:
   - pattern: '/assets/**'
@@ -56,6 +56,10 @@ customHeaders:
       - key: Cache-Control
         value: 'no-store'
   - pattern: '/aula/**'
+    headers:
+      - key: Cache-Control
+        value: 'no-store'
+  - pattern: '/docs/**'
     headers:
       - key: Cache-Control
         value: 'no-store'

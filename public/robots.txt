@@ -30,6 +30,7 @@ Allow: /api/aula/opiniones/curso/
 Allow: /api/aula/precio-certificado/
 Disallow: /aula
 Disallow: /campus
+Disallow: /docs
 Disallow: /fst-app
 Disallow: /mi-espacio
 Disallow: /vida-360

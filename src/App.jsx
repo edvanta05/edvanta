@@ -56,6 +56,9 @@ const CasoClinicoPagina = lazy(() => import('./pages/CasoClinicoPagina'));
 const EnfermedadPage = lazy(() => import('./pages/EnfermedadPage'));
 const AcademiaIndex = lazy(() => import('./pages/AcademiaIndex'));
 const AulaApp = lazy(() => import('./aula/AulaApp'));
+// Edvanta Docs, el estudio de cursos: en el sitio vive en /docs (en
+// docs.edvanta.co lo monta main.jsx en la raíz). Docs: docs/docs-edvanta/.
+const DocsApp = lazy(() => import('./docs/DocsApp'));
 const AcademiaCurso = lazy(() => import('./pages/AcademiaCurso'));
 const AcademiaClase = lazy(() => import('./pages/AcademiaClase'));
 const MisCursos = lazy(() => import('./pages/MisCursos'));
@@ -180,7 +183,7 @@ function RedirigeA({ to }) {
  */
 function StoreGlobals() {
   const { pathname } = useLocation();
-  if (['/aula', '/campus'].some((b) => pathname === b || pathname.startsWith(`${b}/`)) || pathname === '/br' || pathname.startsWith('/br/')) return null;
+  if (['/aula', '/campus', '/docs'].some((b) => pathname === b || pathname.startsWith(`${b}/`)) || pathname === '/br' || pathname.startsWith('/br/')) return null;
   // El carrito es una página (/carrito) y muestra sus propios resultados.
   if (pathname === '/carrito' || pathname.startsWith('/carrito/')) return null;
   return (
@@ -199,7 +202,7 @@ function StoreGlobals() {
  * sola paleta, letra y botones (.edvanta-theme).
  */
 const APLICACIONES = [
-  '/fst-app', '/mi-espacio', '/vida-360', '/aula', '/campus',
+  '/fst-app', '/mi-espacio', '/vida-360', '/aula', '/campus', '/docs',
   '/vida-360-pro/workspace', '/atenfarmaclinic/workspace',
 ];
 
@@ -329,6 +332,9 @@ export default function App() {
             de una institución (docs/aula/PROFESIONALES-E-INSTITUCIONES.md). */}
         <Route path="/aula/*" element={<AulaApp />} />
         <Route path="/campus/*" element={<AulaApp base="/campus" />} />
+
+        {/* Edvanta Docs: el estudio donde el equipo escribe los cursos del Aula. */}
+        <Route path="/docs/*" element={<DocsApp />} />
 
         {/* Academia FST */}
         <Route path="/academia" element={<AcademiaIndex />} />

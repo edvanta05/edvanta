@@ -1,0 +1,26 @@
+/*
+ * Edvanta Docs: los tokens del Aula (aula.css) con Manrope en toda la
+ * interfaz, como pide el contrato (punto 6). `body.docs-activo` alcanza
+ * también los diálogos y avisos, que se pintan fuera del árbol del estudio.
+ */
+.docs-root,
+body.docs-activo .aula-root {
+  --aula-font-body: 'Manrope', 'Manrope Fallback', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --aula-font-display: 'Manrope', 'Manrope Fallback', system-ui, sans-serif;
+}
+
+.docs-root {
+  font-feature-settings: 'tnum' 0;
+  letter-spacing: -0.003em;
+}
+
+/* La barra lateral y las tablas no deben empujar el ancho en celular. */
+.docs-root main { min-width: 0; }
+
+/* Al saltar a un ancla (#seccion) desde la guía, que el encabezado fijo no la tape. */
+.docs-root [id] { scroll-margin-top: 5.5rem; }
+
+@media print {
+  .docs-root aside,
+  .docs-root header { display: none !important; }
+}

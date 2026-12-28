@@ -36,6 +36,8 @@ Archivos compartidos ya escritos (no cambiar su forma sin actualizar este contra
 - `DOCS_URL` (servidor, por defecto `https://docs.edvanta.co`) arma los enlaces
   de invitación y de contraseña de las cuentas `redactor`. En el navegador,
   `VITE_DOCS_URL` (por defecto el mismo).
+- (Servidor, hecho) `api/server.js` agrega **siempre** `DOCS_URL` a los orígenes
+  de CORS, aunque `CORS_ORIGINS` venga definido sin él (como en `docker-compose.yaml`).
 - Todo Edvanta Docs es `noindex,nofollow`.
 
 ## 2. Roles
@@ -106,6 +108,15 @@ admite (`api/lib/aula/richtext.js`), el sanitizador debe conservar, y
 
 Nada de `class`, `id`, eventos, `url(...)`, `expression(...)` ni otras propiedades CSS.
 
+Notas del servidor (implementado en `api/lib/aula/richtext.js`):
+- La salida normaliza el estilo sin espacios: `style="text-align:center"`,
+  `style="color:#ff0000;font-size:18px"`. El navegador no debe comparar el HTML
+  guardado contra el enviado carácter por carácter.
+- `input` solo sobrevive como `type="checkbox"` y siempre sale con
+  `disabled="disabled"`; cualquier otro `input` se elimina.
+- `data-type` solo se conserva con los valores de TipTap (`taskList`, `taskItem`,
+  `details-content`); `data-checked` solo `true|false`; `data-color` solo un color válido.
+
 ### 3.3 Bloques nuevos
 
 **`html`** — HTML propio (una actividad, un widget, una tabla con diseño):
@@ -133,6 +144,11 @@ Nada de `class`, `id`, eventos, `url(...)`, `expression(...)` ni otras propiedad
   Typeform, Vimeo y YouTube.
 - `aspect`: `16:9`, `4:3`, `1:1`, `9:16` o `libre` (entonces `height` 120–4000).
 - En el Aula: `<iframe src={embedUrl} loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; clipboard-write; encrypted-media; picture-in-picture" allowfullscreen>`.
+- (Servidor) `provider`, `embedUrl` y el `height` por defecto los arma siempre
+  `parseEmbedUrl`: lo que mande el navegador en esos campos se ignora. Genially
+  acepta `view.genial.ly` y `view.genially.com` (el id de 24 caracteres) y queda
+  como `https://view.genial.ly/<id>`. Un enlace fuera de la lista da el problema
+  `{ field: 'url' }`; sin título, `{ field: 'title' }` en `html`.
 
 **Cambios menores a bloques existentes** (opcionales, compatibles hacia atrás):
 - `encabezado.align`: `left` | `center` | `right` (omitido = izquierda).
@@ -142,9 +158,12 @@ Nada de `class`, `id`, eventos, `url(...)`, `expression(...)` ni otras propiedad
 
 - Subidas con `uploadFile(file, { purpose: 'contenido', context: { accept } })`
   de `src/aula/api.js` (por partes, se reanuda). El servidor permite el propósito
-  `contenido` al rol `redactor`.
+  `contenido` al rol `redactor` (y `portada`, para la portada del curso).
 - Un `redactor` puede ver (`GET /api/aula/files/:id`) los archivos que subió y
-  los que usan los bloques de sus cursos asignados.
+  los que usan los bloques de sus cursos asignados (y la portada de esos cursos).
+- Al guardar, un `redactor` solo puede poner en un bloque archivos que subió o
+  que ya usan sus cursos asignados; otro archivo da el problema `{ indice, field: 'fileId' }`.
+  La administración puede usar cualquier archivo listo.
 
 ---
 
@@ -153,12 +172,29 @@ Nada de `class`, `id`, eventos, `url(...)`, `expression(...)` ni otras propiedad
 Todo bajo `requireUser` + rol `admin` o `redactor`. Errores con la forma del
 Aula: `{ error: { code, message, field?, ... } }`. Las listas paginadas:
 `{ items, total, page, pageSize }` (`pageSize` máx. 100).
+El cuerpo JSON de `/api/aula/docs/*` admite hasta 12 MB (el resto del Aula, 4 MB).
+Un redactor que pide un curso, unidad, clase, versión o comentario que no es
+suyo recibe `404` (no `403`), para no revelar qué existe.
 
 ### 4.1 Sesión y tablero
 | Método y ruta | Cuerpo / consulta | Respuesta |
 |---|---|---|
 | `GET /yo` | — | `{ user, permisos: { admin, publicar, equipo, importar, plantillas }, docsUrl }` |
 | `GET /tablero` | — | `{ cursos: { total, por_asignar, en_redaccion, en_revision, cambios, aprobado, publicado }, clases: { total, pendiente, borrador, en_revision, cambios, aprobada }, palabras: { hoy, semana, total }, vencidos: n, proximos: [{ courseId, title, fechaLimite }], equipo?: [{ id, nombre, cursos, clasesSemana, palabrasSemana, ultimoAcceso }], actividad: [{ tipo, quien: { id, nombre }, courseId, courseTitle, lessonId, lessonTitle, en }], continuar: [{ courseId, courseTitle, lessonId, lessonTitle, estado, actualizadoEn }] }` (`equipo` solo admin; el redactor ve lo suyo) |
+
+Notas del estudio (agente de producción, 28-dic-2026), compatibles con lo anterior:
+- `permisos.revisar` (opcional, bool): si es `false`, el estudio oculta «Revisión»
+  del menú (quien solo redacta). Si no viene, se muestra.
+- `actividad[].tipo`: el estudio reconoce `guardado`, `creado`, `enviada`,
+  `aprobada`, `cambios`, `comentario`, `publicado`, `asignado` e `importado`;
+  cualquier otro se muestra como «actualizó».
+
+Notas del servidor (implementado):
+- `GET /yo` manda siempre `permisos.revisar` (`true` para admin y para quien es
+  revisor de al menos un curso).
+- `palabras: { hoy, semana, total }` del tablero salen de lo que cada guardado
+  sumó (palabras nuevas, día de Bogotá), no de recontar clases; para la
+  administración es todo el equipo, para un redactor lo suyo.
 
 ### 4.2 Cursos
 Estado de producción de un curso (calculado, no se guarda):
@@ -167,6 +203,32 @@ Estado de producción de un curso (calculado, no se guarda):
 menos una en revisión) › `en_redaccion` (tiene redactor) › `por_asignar`.
 `cambiosSinPublicar: true` si un curso publicado tiene clases guardadas después
 de su última versión.
+
+Notas del servidor (implementado):
+- Para la administración, `GET /cursos` lista **todos** los cursos del Aula
+  (`edvanta` y `empresa`), con o sin fila de producción y asignaciones; los
+  `archivado` solo con `archivados=1`. Orden por defecto `actualizado` (desc);
+  `dir=asc|desc`. `q` busca en el título sin tildes ni mayúsculas.
+  Un redactor solo ve los cursos donde es redactor o revisor.
+- `avance` = promedio por clase: `pendiente` 0, `borrador` y `cambios` 50,
+  `en_revision` 75, `aprobada` 100. Un curso publicado vale 100.
+- Una clase creada con plantilla sigue `pendiente` hasta que alguien cambia el
+  texto de la plantilla (sus palabras cuentan 0).
+- En la **lista**, `cambiosSinPublicar` es una aproximación barata (algo se
+  guardó o se reestructuró desde Docs o desde el Aula después de la versión
+  publicada); en `GET /cursos/:id` es exacto (compara con la versión).
+- Campos de más: en la lista `kind`; en `GET /cursos/:id`, `curso.kind`,
+  `curso.companyName`, `produccion.avance`, `produccion.clases` (conteo por
+  estado), `unidades[].clases[].publicada` y `permisos.enviar`.
+- `POST /cursos/:id/publicar` responde `{ version, inscripciones, urlAula }`.
+  Si ya había versión y falta `resumen` (mín. 5 caracteres) → `400` con `field: 'resumen'`.
+- `PATCH /cursos/:id` de un redactor: solo los campos descriptivos (título,
+  descripciones, categoría, nivel, etiquetas, objetivo, resultados, público,
+  requisitos, duración, autor y portada con un archivo que subió); cualquier
+  otro campo → `403`.
+- `POST /asignaciones/lote` **reemplaza** los redactores de cada curso por los
+  que le tocan (`todos`: todos a cada curso; `equitativo`: uno por curso, al de
+  menor carga). `revisorIds`, si viene, reemplaza los revisores.
 
 | Método y ruta | Cuerpo / consulta | Respuesta |
 |---|---|---|
@@ -196,6 +258,13 @@ solo lo puede la administración.
 | `PUT /unidades/:id/clases/orden` | `{ ids }` | `{ ok: true }` |
 | `POST /clases/:id/mover` | `{ moduleId, position }` | `{ ok: true }` |
 | `POST /clases/:id/duplicar` | — | clase |
+
+`position` de `POST /clases/:id/mover` es la posición final en la unidad de
+destino, **desde 0** (como `moveLesson` del Aula); sin `position`, al final.
+Los títulos de unidad y de clase admiten como máximo **160** caracteres (los
+lectores del Aula), no 200: el navegador debe cortar en 160.
+`POST /unidades/:id/clases` devuelve la clase con su `id`: el estudio abre el
+editor con ese `id` justo después de crearla (punto 6 bis.7).
 
 ### 4.4 Una clase en el editor
 | Método y ruta | Cuerpo | Respuesta |
@@ -251,6 +320,23 @@ solo lo puede la administración.
   `problemas: [{ indice, field, message }]` (`indice` = posición en `bloques`).
 - Respuesta: `{ revision, actualizadoEn, palabras, sincronizado, problemas, bloques: [{ id, type, data, allowDownload }], estado }`
   (`bloques` con los `id` definitivos, para que el editor los anote en sus nodos).
+  Con `sincronizado: false`, `bloques` son los que siguen vivos en la clase (sin cambios).
+- `revision: 0` y `documento: null` sirven en cualquier clase que nunca se
+  guardó desde Docs (recién creada o hecha en el Aula clásica).
+- Un bloque que llega con su `id`, el mismo `type` y los mismos `data` se
+  conserva tal cual (sin pasar por los lectores): así `experiencia`, galerías,
+  PDF y demás tipos que Docs no edita nunca se pierden ni se alteran.
+- Si nada cambió (mismos bloques, título y documento), no sube la `revision`.
+- Problemas de `title`/`subtitle` vienen con `indice: null`.
+- Campo extra opcional `restaurado: <id de historial>` al guardar lo que
+  devolvió `GET /historial/:id`: antes se anota la versión actual
+  (`motivo: 'antes_de_restaurar'`) y después la restaurada (`motivo: 'restauracion'`).
+- En el historial, `documento` se guarda solo si ese guardado no quedó
+  sincronizado; si no, viene `null` y el editor arma el documento desde `bloques`.
+- `motivo` del historial: `automatico`, `manual`, `estado`, `antes_de_restaurar` o `restauracion`.
+- Solo un redactor que **no** es revisor del curso devuelve a `borrador` una
+  clase `en_revision`/`aprobada` al guardarla; las correcciones de revisores y
+  de la administración no cambian el estado.
 - `revision` distinta de la actual → `409` `{ error: { code: 'revision_desactualizada', revision, actualizadoPor, actualizadoEn } }`,
   salvo `forzar: true`.
 - Un `redactor` que guarda una clase `aprobada` o `en_revision` la devuelve a `borrador`.
@@ -279,6 +365,13 @@ La nota de una devolución se guarda como comentario de `tipo: 'revision'`.
 | `POST /equipo/:id/invitar` | — | `{ sent: true }` |
 | `PATCH /equipo/:id` | `{ status?: 'active'\|'suspended', firstName?, lastName? }` | persona |
 
+Notas del servidor (implementado): `GET /equipo` lista solo cuentas `redactor`
+(la administración no aparece). `POST /equipo` con un correo que ya tiene cuenta
+→ `400` `code: 'correo_existente'`. La persona trae además `invitacionEnviada`.
+El correo de invitación y el de «olvidé mi contraseña» de un `redactor` llevan
+`DOCS_URL/acceso#token=…` con la marca «Edvanta Docs»; los demás roles siguen
+con el enlace del Aula. `POST /equipo/:id/invitar` de una cuenta ya activa → `409`.
+
 ### 4.7 Importación masiva de cursos (admin)
 Una fila por clase. Columnas del CSV (encabezado en español, en este orden en la plantilla):
 `curso, escuela, nivel, descripcion_corta, unidad, clase, subtitulo, minutos, redactor, revisor, fecha_limite, prioridad`
@@ -288,6 +381,25 @@ Una fila por clase. Columnas del CSV (encabezado en español, en este orden en l
   cuenta `redactor` o `admin` existente. `fecha_limite`: `AAAA-MM-DD`.
   `prioridad`: `alta|media|baja`.
 - El navegador lee el CSV (papaparse) y lo manda por partes de hasta 50 cursos.
+- Cada elemento de `filas` es un objeto con las claves de las columnas (en
+  minúscula, sin tildes, como el encabezado) ya normalizadas por el navegador:
+  `nivel` en `basico|intermedio|avanzado`, `prioridad` en `alta|media|baja`,
+  `fecha_limite` en `AAAA-MM-DD`, correos en minúscula, `minutos` como número;
+  más `fila` (número de línea del archivo, el encabezado es la 1) para que los
+  errores del servidor (`errores[].fila`) apunten a la misma línea.
+- Las respuestas de `/importar/revisar` usan el título del curso tal como vino
+  (`cursos[].curso`): el estudio los cruza por título sin distinguir mayúsculas
+  ni espacios repetidos.
+- (Servidor) `fecha_limite` también se acepta como `DD/MM/AAAA`. Límites:
+  `/importar/revisar` hasta 25.000 filas; `/importar` hasta 5.000 filas y 50
+  cursos por llamada. `curso`, `unidad` y `clase` hasta 160 caracteres. Un curso
+  cuyo título ya existe en el Aula (sin tildes ni mayúsculas) sale `existente` y
+  no se vuelve a crear (reintentos seguros). Valores distintos de `escuela`,
+  `nivel`, `fecha_limite`, `prioridad` o `descripcion_corta` en filas del mismo
+  curso, o la misma clase dos veces en una unidad, son errores.
+- Campos de más: `/importar/revisar` → `cursos[].courseId` (si existe) y
+  `totales.nuevos`/`totales.existentes`; `/importar` → `creados[]` con
+  `unidades` y `clases`, y `existentes: [{ curso, courseId }]`.
 
 | Método y ruta | Cuerpo | Respuesta |
 |---|---|---|
@@ -319,6 +431,12 @@ Idempotente (`IF NOT EXISTS`), nombre con `_aula_` para que la carguen las prueb
 - `aula_docs_asignaciones` (curso, persona, `rol` `redactor|revisor`, quién y cuándo).
 - `aula_docs_clases` (clase: estado, `revision`, `documento` JSONB, `sincronizado`, `huella_bloques`, palabras, último autor, enviada/aprobada por y cuándo).
 - `aula_docs_historial`, `aula_docs_comentarios`, `aula_docs_presencia`, `aula_docs_lotes`, `aula_docs_plantillas`.
+- (Servidor, hecho) además `aula_docs_trabajo` (palabras y guardados por
+  persona, clase y día) y `aula_docs_eventos` (actividad del tablero), y en
+  `aula_docs_clases` las columnas de ficha `bloques`, `con_contenido`,
+  `huella_plantilla`, `busqueda` (con índice trigram) y `calculado_en`. Las
+  fichas de las clases que cambian fuera de Docs se recalculan al abrir un curso
+  y cada hora en el servidor. Requiere la extensión `pg_trgm` (la migración la crea).
 
 ## 6. Experiencia y calidad (para los dos frontends)
 
@@ -331,6 +449,38 @@ Idempotente (`IF NOT EXISTS`), nombre con `_aula_` para que la carguen las prueb
 - Celular: el estudio se puede consultar; el editor es para escritorio y tableta
   (en celular abre en modo lectura con aviso).
 - Nada de cifras inventadas en el tablero: solo lo que viene de la API.
+
+## 6 bis. Prioridad: Karla sube y edita sus propias clases
+
+Pedido expreso de Karla (28-dic-2026): «la herramienta debe ser funcional para
+yo subir y editar mis clases». Antes que la producción con asistentes, esto
+tiene que funcionar de punta a punta con su cuenta `admin`:
+
+1. **Entrar** en `docs.edvanta.co/entrar` (o `/docs/entrar`) con su cuenta del Aula y caer en el tablero.
+2. **Encontrar sus cursos**: `/cursos` lista **todos** los cursos del Aula
+   (`kind` `edvanta` y `empresa`, publicados, en borrador o en revisión; no los
+   borrados), aunque no tengan fila en `aula_docs_cursos` ni asignaciones. Para
+   la administración, el orden por defecto es `actualizado` y la búsqueda `q`
+   encuentra por título de curso.
+3. **Abrir cualquier clase existente** (también las de cursos publicados con
+   bloques `experiencia`, galerías, PDF…) y editarla en el editor sin perder
+   nada; lo que Docs no edita se conserva.
+4. **Subir medios** (imágenes, video, audio, PDF, archivos) desde el editor.
+5. **Publicar en vivo**: desde la barra del editor y desde el curso, «Publicar
+   cambios» (`POST /cursos/:id/publicar`) con el resumen obligatorio cuando ya
+   había versión; al terminar, enlace «Ver en el Aula».
+6. **Subir clases desde Word**: en el curso, «Subir clases desde Word» acepta
+   uno o varios `.docx`; cada archivo es una clase nueva en la unidad elegida
+   (título = primer título del documento o el nombre del archivo), con su texto,
+   tablas e imágenes (las imágenes se suben solas con propósito `contenido`).
+   - El editor expone la conversión en `src/docs/editor/importarWord.js`:
+     `export async function wordABloques(file, { onProgreso } = {}) → { titulo, bloques, avisos }`
+     (bloques en el formato del punto 3, listos para `guardarContenido`).
+   - El estudio la usa así: `crearClase(moduleId, { title })` → `guardarContenido(lessonId, { revision: 0, documento: null, bloques })`.
+   - El servidor acepta `revision: 0` en una clase recién creada (sin fila en
+     `aula_docs_clases`) y `documento: null`.
+   - En el editor, «Importar Word» sobre una clase abierta reemplaza o agrega al final (pregunta cuál).
+7. **Crear una clase en blanco o con plantilla** desde el curso y abrirla de inmediato en el editor.
 
 ## 7. Pruebas y verificación
 

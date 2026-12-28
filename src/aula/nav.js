@@ -2,7 +2,7 @@
  * Navegación del aula. Cada módulo agrega aquí sus secciones cuando su
  * funcionalidad está completa: no se enlaza nada que no funcione.
  */
-import { BadgePercent, BookOpen, Briefcase, Building2, ChartColumn, GraduationCap, Handshake, HeartHandshake, History, Inbox, LayoutDashboard, LifeBuoy, MailCheck, MailPlus, MessageSquare, MessagesSquare, PanelsTopLeft, Send, Target, Users, UsersRound, Wallet } from 'lucide-react';
+import { BadgePercent, BookOpen, Briefcase, Building2, ChartColumn, FilePen, GraduationCap, Handshake, HeartHandshake, History, Inbox, LayoutDashboard, LifeBuoy, MailCheck, MailPlus, MessageSquare, MessagesSquare, PanelsTopLeft, Send, Target, Users, UsersRound, Wallet } from 'lucide-react';
 
 export const DOCENTE_NAV = [
   { to: '/aula/docente', label: 'Mis cursos', icon: BookOpen, end: true },
@@ -44,6 +44,8 @@ export const ADMIN_NAV = [
     title: 'Formación',
     items: [
       { to: '/aula/admin/cursos', label: 'Cursos', icon: GraduationCap },
+      // El estudio donde se escriben y suben las clases (docs.edvanta.co o /docs).
+      { to: '/docs', label: 'Edvanta Docs', icon: FilePen },
       { to: '/aula/admin/participantes', label: 'Participantes', icon: Users },
       { to: '/aula/admin/grupos', label: 'Grupos', icon: UsersRound },
       { to: '/aula/admin/empresas', label: 'Empresas', icon: Building2 },
