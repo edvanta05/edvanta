@@ -54,7 +54,7 @@ describe('curso de empresa sembrado desde el repositorio', () => {
   it('crea, publica y asigna el curso de LIRATIDA® a Pharmarket, una sola vez', async () => {
     const hechos = await sembrarPaquetes(t.db);
     expect(hechos).toHaveLength(1);
-    expect(hechos[0]).toMatchObject({ clave: 'liratida-pharmarket', unidades: 6, clases: 22, quizzes: 6, foros: 6, actividades: 5, archivos: 0, dominios: ['pharmarket.co'], version: 1 });
+    expect(hechos[0]).toMatchObject({ clave: 'liratida-pharmarket', unidades: 6, clases: 23, quizzes: 6, foros: 6, actividades: 5, archivos: 0, dominios: ['pharmarket.co'], version: 1 });
 
     const { rows: [c] } = await t.db.query(
       `SELECT c.id, c.kind, c.status, c.current_version_id, co.id AS company_id, co.name, co.email_domains
