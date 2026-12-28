@@ -23,6 +23,7 @@
  */
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowRight, Check, RotateCcw, X } from 'lucide-react';
+import { fileUrl } from '../../aula/api';
 import Figura from './Figura';
 import Presentacion from './Presentacion';
 import { Accion, Activacion, Decision, EjemploResuelto, Ilustracion, Pausa, Practica } from './piezas';
@@ -238,7 +239,75 @@ function Tarjetas({ items, onCambio }) {
 
 const dominio = (url) => { try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return 'Ver la fuente'; } };
 
-export default function ExperienciaDeClase({ data, modoAutoria = false, idBase = 'exp', onAvance = null }) {
+function MaterialEnLectura({ dato: a, permitirDescarga }) {
+  if (a.tipo === 'pausa') return (
+    <aside className="my-6 rounded-xl border border-emerald-200 bg-emerald-50 p-5 text-slate-900">
+      <strong>Haz una pausa</strong><p><Rico>{a.titulo}</Rico></p>
+      <details><summary className="cursor-pointer font-semibold">Ver explicación</summary><p><Rico>{a.respuesta}</Rico></p></details>
+    </aside>
+  );
+  const drive = a.tipo === 'drive';
+  const enlace = drive ? a.url : a.fileId ? fileUrl(a.fileId) : '';
+  const pagina = a.tipo === 'pdf' ? `#page=${a.pagina}` : '';
+  return (
+    <figure className="my-6 overflow-hidden rounded-xl border border-[var(--aula-border)] p-4">
+      <strong className="mb-3 block"><Rico>{a.titulo}</Rico></strong>
+      {a.tipo === 'tabla' && (
+        <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={a.titulo}>
+          <table className="w-full border-collapse text-left text-sm">
+            <thead><tr>{a.filas[0].map((v, j) => <th className="border bg-slate-100 p-3 text-slate-900" scope="col" key={j}>{v}</th>)}</tr></thead>
+            <tbody>{a.filas.slice(1).map((f, i) => <tr key={i}>{f.map((v, j) => <td className="border p-3" key={j}><Rico>{v}</Rico></td>)}</tr>)}</tbody>
+          </table>
+        </div>
+      )}
+      {a.tipo === 'imagen' && <a href={enlace} target="_blank" rel="noopener noreferrer" aria-label={`Ampliar ${a.titulo}`}>
+        <img src={enlace} alt={a.alt} loading="lazy" className="mx-auto h-auto max-w-full rounded-lg" />
+      </a>}
+      {a.tipo === 'pdf' && <details className="my-2">
+        <summary className="cursor-pointer font-semibold">Vista previa · Página {a.pagina}</summary>
+        <iframe title={a.titulo} loading="lazy" src={enlace + pagina} className="mt-3 w-full rounded border" style={{ height: 'min(65vh, 620px)' }} />
+      </details>}
+      {drive && <p className="text-sm">Se abre con tu cuenta de Google. Si tienes permiso, podrás descargarlo en la vista previa.</p>}
+      <figcaption className="mt-3 text-sm"><Rico>{a.fuente}</Rico></figcaption>
+      {enlace && <div className="mt-3 flex flex-wrap gap-5 text-sm font-semibold">
+        <a href={enlace + pagina} target="_blank" rel="noopener noreferrer" className="underline">
+          {drive ? 'Vista previa en Drive' : a.tipo === 'pdf' ? 'Abrir PDF' : 'Ampliar imagen'}
+        </a>
+        {permitirDescarga && !drive && <a className="underline" href={fileUrl(a.fileId, { download: true })}>Descargar</a>}
+      </div>}
+    </figure>
+  );
+}
+
+// Elementos conocidos de ProseMirror. El texto sigue pasando por Rico para las citas.
+export function DocumentoEnLectura({ documento, seccion, permitirDescarga }) {
+  const etiquetas = { heading: 'h3', blockquote: 'blockquote', orderedList: 'ol', bulletList: 'ul', listItem: 'li', paragraph: 'p' };
+  const estilos = { bold: 'strong', italic: 'em', underline: 'u', strike: 's' };
+  function render(n, key, voz) {
+    if (n.type === 'material') return <MaterialEnLectura key={key} dato={n.attrs} permitirDescarga={permitirDescarga} />;
+    if (n.type === 'hardBreak') return <br key={key} />;
+    if (n.type === 'text') {
+      const parte = (n.marks || []).reduce((contenido, marca) => {
+        if (marca.type === 'link' && /^https?:\/\//i.test(marca.attrs?.href)) {
+          return <a href={marca.attrs.href} target="_blank" rel="noopener noreferrer" className="underline">{contenido}</a>;
+        }
+        const Tipo = estilos[marca.type];
+        return Tipo ? <Tipo>{contenido}</Tipo> : contenido;
+      }, <Rico>{n.text}</Rico>);
+      return <span key={key}>{parte}</span>;
+    }
+    const Tag = etiquetas[n.type];
+    if (!Tag) return null;
+    return <Tag key={key} data-voz={voz} start={n.type === 'orderedList' ? n.attrs?.start : undefined}>
+      {(n.content || []).map((v, k) => render(v, k))}
+    </Tag>;
+  }
+  let posicion = 0;
+  const tieneTexto = n => Boolean(n.text?.trim() || n.content?.some(tieneTexto));
+  return documento.content.map((n, k) => render(n, k, tieneTexto(n) ? `s${seccion}.${posicion++}` : undefined));
+}
+
+export default function ExperienciaDeClase({ data, permitirDescarga = false, modoAutoria = false, idBase = 'exp', onAvance = null }) {
   const d = data || {};
   const [avance, setAvance] = useState({ objetivos: 0, tarjetas: 0, caso: false, practica: false, orden: false });
   const marcar = useMemo(() => {
@@ -345,7 +414,9 @@ export default function ExperienciaDeClase({ data, modoAutoria = false, idBase =
         {d.secciones.map((s, i) => (
           <section key={s.titulo} id={anclaDeLectura(idBase, i)} aria-labelledby={`${anclaDeLectura(idBase, i)}-t`}>
             <h2 id={`${anclaDeLectura(idBase, i)}-t`}><Rico>{s.titulo}</Rico></h2>
-            {s.parrafos.map((p, j) => <p key={j} data-voz={`s${i + 1}.${j}`}><Rico>{p}</Rico></p>)}
+            {s.documento
+              ? <DocumentoEnLectura documento={s.documento} seccion={i + 1} permitirDescarga={permitirDescarga} />
+              : s.parrafos.map((p, j) => <p key={j} data-voz={`s${i + 1}.${j}`}><Rico>{p}</Rico></p>)}
             {imagenesDe(i + 1)}
             {figuras.filter((f) => f.despuesDe === i + 1).map((f) => <div key={f.titulo} data-voz={`f${d.figuras.indexOf(f)}`}><Figura figura={f} numero={numeradas.indexOf(f) + 1} /></div>)}
             {presentacionesDe(i + 1)}
