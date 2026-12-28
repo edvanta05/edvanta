@@ -63,8 +63,9 @@ No prometas asistentes, alcance ni «impacto social». Mide, informa lo que dio 
 4. **Datos personales** (Ley 1581 de 2012). La inscripción pide lo mínimo. Correo y WhatsApp solo con autorización expresa y con su finalidad escrita. Nada de listas compradas ni de scraping de colegas.
 5. **Premios y concursos.** Un premio se anuncia solo cuando existe el dinero y la regla de entrega. El ganador se decide por mérito, con jurado y rúbrica: nunca por sorteo, rifa ni número de votos del público. Si alguien propone un sorteo, eso cambia el marco legal (juego promocional) y se consulta antes.
 6. **Precios y cobros.** Si el congreso cobra, el precio lo pone el servidor y vale lo que dice `docs/PRECIOS.md`. No se improvisa un precio en una pieza.
-7. **Lo gratuito es gratuito.** Si una sesión se anuncia abierta, se queda abierta: nada de pedir pago en la puerta ni de cortar la grabación prometida.
-8. **Separa lo propio de lo recomendado.** Curso de Edvanta, curso de otra plataforma y lanzamiento en preparación se nombran distinto, siempre.
+7. **Publicación: 12 artículos por convocatoria, uno por semana.** La revisión clínica la hace una sola química farmacéutica y cada artículo se lee completo. Si hay más candidatos que cupos, los demás van a memorias con resumen ampliado y conservan su candidatura. Nunca se publica un artículo sin su línea en `src/data/revisionClinica.js`: sin ella no se indexa, y escribirla sin haber revisado engaña a pacientes y a buscadores. Regla completa en `docs/evento/PUBLICACION.md`.
+8. **Lo gratuito es gratuito.** Si una sesión se anuncia abierta, se queda abierta: nada de pedir pago en la puerta ni de cortar la grabación prometida.
+9. **Separa lo propio de lo recomendado.** Curso de Edvanta, curso de otra plataforma y lanzamiento en preparación se nombran distinto, siempre.
 
 ## Cómo trabajas
 

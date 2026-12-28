@@ -26,7 +26,7 @@ Al entregar, el equipo elige **una** de tres opciones. Ninguna está marcada por
 |---|---|---|
 | **A. No publicar** | Solo el jurado lo lee. Se evalúa, compite y recibe devolución | Devolución escrita y certificado de participación |
 | **B. Memorias** | Se publica el resumen estructurado (pregunta, método, hallazgo, límites) con los autores y el enlace a donde ellos lo publiquen después | Lo anterior, más una URL citable con su nombre |
-| **C. Biblioteca** | El artículo completo se aloja en `edvanta.co` si pasa las tres revisiones | Lo anterior, más página propia, firma, perfil enlazado y el trabajo editorial hecho |
+| **C. Biblioteca** | El artículo completo se aloja en `edvanta.co` si pasa las tres revisiones y hay cupo (12 por convocatoria) | Lo anterior, más página propia, firma, perfil enlazado y el trabajo editorial hecho |
 
 La opción C es una **candidatura, no una garantía**. Puede no pasar la revisión, y eso no afecta el puntaje del concurso: son dos procesos distintos y los decide gente distinta.
 
@@ -96,7 +96,16 @@ El flujo es el mismo que ya usa la Biblioteca, sin inventar infraestructura:
 
 Nada de esto entra a las carpetas de lote masivo listadas en `indexabilidad.js`. Son artículos uno a uno, con nombre propio.
 
-**Ritmo.** Máximo cinco artículos publicados por semana, con un tope de 40 por convocatoria. Si hay más que lo merezcan, se espaciaron en el tiempo o se reúnen en una revisión temática firmada por varios equipos. Esto no es modestia: es lo que evita repetir noviembre.
+**Ritmo.** Máximo **un artículo por semana y 12 por convocatoria**, porque la revisión clínica la hace una sola persona (sección 4.2). El tope no sale de una meta de tráfico: sale del tiempo real que toma leer un artículo completo verificando dosis, indicaciones, advertencias, interacciones y fuentes. Esto no es modestia: es lo que evita repetir noviembre y, sobre todo, lo que evita una revisión firmada a medias.
+
+**Si hay más candidatos que cupos.** Pasa, y hay que decirlo antes de abrir, no después:
+
+1. Entre los que pasaron las tres revisiones, entran primero los que responden una pregunta que nadie respondió en español y que alguien busca.
+2. Los demás van a **memorias con resumen ampliado** (hasta 800 palabras, con la tabla principal), que es una publicación real y citable, no un premio de consuelo. Se les dice así, con esas palabras.
+3. Dos o tres trabajos sobre el mismo tema pueden reunirse en **una** revisión temática firmada por todos los equipos. Cuenta como un artículo del cupo y suele quedar mejor que los tres por separado.
+4. Un trabajo que no alcanzó cupo **conserva su candidatura para la siguiente convocatoria**, sin volver a competir.
+
+**Cuándo se revisa el tope.** Cuando haya un segundo revisor clínico registrado, y no antes. Si algún mes la revisión se atrasa, se publica menos: nunca se publica sin revisar.
 
 ## 6. Lo que nunca se aloja
 
@@ -151,7 +160,8 @@ Ninguna de las tres partes necesita que la otra pierda. Esa es la prueba de que 
 | Decisión | Por qué importa | Estado |
 |---|---|---|
 | ¿CC BY 4.0 como licencia de los artículos alojados? | Define qué puede hacer Edvanta y qué puede hacer un tercero | **Aprobada por Karla Hernández el 28 de diciembre de 2026.** Es la licencia de la Biblioteca y está en las bases (`concurso-2027-2`) |
-| ¿Quién hace la revisión clínica de los trabajos? | Hoy el único revisor registrado es ella; no escala sola | Pendiente. Es la que bloquea: sin revisor no hay indexación |
-| ¿Tope de 40 artículos por convocatoria? | Protege el dominio; limita el volumen | Propuesta |
+| ¿Quién hace la revisión clínica de los trabajos? | Sin revisor registrado no hay indexación | **Resuelta el 28 de diciembre de 2026: la hace Karla Hernández**, química farmacéutica con tarjeta profesional, como única revisora. Por eso el tope baja a 12 artículos por convocatoria |
+| ¿Tope de artículos por convocatoria? | Protege el dominio y el tiempo de la revisora | **12, aprobado el 28 de diciembre de 2026.** Se revisa solo cuando haya un segundo revisor clínico |
+| ¿Se suma un segundo revisor clínico más adelante? | Es lo único que permitiría subir el tope | Abierta, sin fecha |
 | ¿Se abre la Biblioteca a trabajos de fuera del concurso? | Sería un segundo flujo, con la misma política | Pendiente |
 | ¿Se tramita ISSN para las memorias? | Toma tiempo; no se promete antes de iniciarlo | Pendiente |
