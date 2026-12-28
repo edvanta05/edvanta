@@ -18,7 +18,15 @@ import { sinDatosPersonales } from './comunidad.js';
 import { notifyMany } from './notify.js';
 import { SECCIONES, slugDe } from './proyectos.js';
 
-export const BASES = 'concurso-2027-1';
+/**
+ * Versión de las bases que se guarda con cada aceptación. Se sube cuando
+ * cambia una regla de fondo.
+ *  · 2027-1: primera versión.
+ *  · 2027-2: el autor elige dónde se publica (no publicar, memorias o
+ *    biblioteca), con licencia CC BY 4.0 para lo alojado, permiso no
+ *    exclusivo, embargo y retiro a petición (docs/evento/PUBLICACION.md).
+ */
+export const BASES = 'concurso-2027-2';
 export { EQUIPO_MAXIMO, FUENTES_DEL_CONCURSO, MESES, PALABRAS_MINIMAS, PLAN, RUBRICA };
 
 const LETRAS = '23456789ABCDEFGHJKMNPQRSTUVWXYZ';
