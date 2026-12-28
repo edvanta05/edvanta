@@ -104,6 +104,31 @@ export async function fileAccess(db, user, fileId) {
 
   if (user.role === 'admin') return { file, canView: true, canDownload: true };
 
+  // Edvanta Docs: un redactor ve lo que subió y lo que usan los bloques (o
+  // la portada) de los cursos que tiene asignados.
+  if (user.role === 'redactor' && (file.purpose === 'contenido' || file.purpose === 'portada')) {
+    if (file.uploaded_by === user.id) return { file, canView: true, canDownload: true };
+    const assigned = file.purpose === 'contenido'
+      ? await one(
+        db,
+        `SELECT 1
+           FROM aula_block_files bf
+           JOIN aula_lesson_blocks b ON b.id = bf.block_id AND b.deleted_at IS NULL
+           JOIN aula_lessons l ON l.id = b.lesson_id AND l.deleted_at IS NULL
+           JOIN aula_docs_asignaciones a ON a.course_id = l.course_id AND a.user_id = $2
+          WHERE bf.file_id = $1
+          LIMIT 1`,
+        [fileId, user.id],
+      )
+      : await one(
+        db,
+        `SELECT 1 FROM aula_courses c JOIN aula_docs_asignaciones a ON a.course_id = c.id AND a.user_id = $2
+          WHERE c.cover_file_id = $1 AND c.deleted_at IS NULL LIMIT 1`,
+        [fileId, user.id],
+      );
+    return { file, canView: Boolean(assigned), canDownload: Boolean(assigned) };
+  }
+
   if (file.uploaded_by === user.id && ['entrega', 'foro', 'muro', 'perfil'].includes(file.purpose)) {
     return { file, canView: true, canDownload: true };
   }

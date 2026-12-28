@@ -76,7 +76,7 @@ export function audienciaDeInstituciones(db, { now = new Date(), tope = CAMPANA_
       WHERE s.publico = 'institucion' AND s.acepta_novedades AND s.created_at <= $1
         AND NOT EXISTS (SELECT 1 FROM solicitudes r WHERE lower(r.correo) = lower(s.correo) AND r.estado <> 'nueva')
         AND NOT EXISTS (SELECT 1 FROM correos_bajas b WHERE b.correo = lower(s.correo))
-        AND NOT EXISTS (SELECT 1 FROM aula_users u WHERE lower(u.email) = lower(s.correo) AND u.role = 'admin')
+        AND NOT EXISTS (SELECT 1 FROM aula_users u WHERE lower(u.email) = lower(s.correo) AND u.role IN ('admin', 'redactor'))
         AND NOT EXISTS (SELECT 1 FROM embudo_correos ec
                          WHERE ec.correo = lower(s.correo) AND ec.plantilla = $2 AND ec.clave = $3)
       ORDER BY lower(s.correo), s.created_at DESC

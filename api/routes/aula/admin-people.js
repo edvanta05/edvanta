@@ -18,7 +18,7 @@ import {
 import { actorOf } from './middleware.js';
 
 const ctx = (req, deps) => ({
-  actor: actorOf(req), ip: req.aula.ip, now: req.aula.now, mailer: deps.mailer, siteUrl: deps.siteUrl,
+  actor: actorOf(req), ip: req.aula.ip, now: req.aula.now, mailer: deps.mailer, siteUrl: deps.siteUrl, docsUrl: deps.docsUrl,
 });
 
 const reasonOf = (body) => str(body?.reason, 'reason', 'El motivo', { max: 500, optional: true });

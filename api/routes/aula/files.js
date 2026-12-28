@@ -13,10 +13,12 @@ const ADMIN_PURPOSES = ['contenido', 'recurso', 'material', 'logo', 'portada', '
 // Un docente o administrador también puede cursar: «entrega» exige matrícula abierta (contextLimits).
 const DOCENTE_PURPOSES = ['recurso', 'entrega', 'sala', 'muro', 'perfil'];
 const PARTICIPANT_PURPOSES = ['entrega', 'foro', 'sala', 'muro', 'perfil'];
+// Edvanta Docs: el equipo de redacción sube el contenido de las clases y la
+// portada de sus cursos (docs/docs-edvanta/CONTRATO.md, punto 3.4).
+const REDACTOR_PURPOSES = ['contenido', 'portada'];
 const STALE_UPLOAD_MS = 24 * 60 * 60 * 1000;
-const purposesFor = (user) => (user.role === 'admin'
-  ? ADMIN_PURPOSES
-  : user.role === 'docente' ? DOCENTE_PURPOSES : PARTICIPANT_PURPOSES);
+const PURPOSES_BY_ROLE = { admin: ADMIN_PURPOSES, docente: DOCENTE_PURPOSES, redactor: REDACTOR_PURPOSES };
+const purposesFor = (user) => PURPOSES_BY_ROLE[user.role] || PARTICIPANT_PURPOSES;
 
 function publicUpload(row) {
   return {

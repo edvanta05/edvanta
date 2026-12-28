@@ -30,7 +30,11 @@ import { adminSolicitudesRouter, solicitudesRouter } from './solicitudes.js';
 import { adminComunidadesRouter, comunidadesRouter } from './comunidades.js';
 import { adminContactosRouter } from './admin-contactos.js';
 import { adminCorreosRouter } from './admin-correos.js';
-import { attachSession, requireAdmin, requireDocente, requireEmpresa, requireUser } from './middleware.js';
+import {
+  attachSession, requireAdmin, requireDocente, requireEmpresa, requireEstudio, requireUser,
+} from './middleware.js';
+import { docsRouter } from './docs.js';
+import { actualizarFichas, limpiarPresencia } from '../../lib/aula/docs-fichas.js';
 import { precioPublicoRouter } from './precio-publico.js';
 import { adminComunidadRouter } from './admin-comunidad.js';
 import { adminEbooksRouter } from './admin-ebooks.js';
@@ -45,6 +49,8 @@ export function createAulaRouter({
   storage,
   mailer,
   siteUrl,
+  // Edvanta Docs (docs.edvanta.co): enlaces de invitación y contraseña de las cuentas redactor.
+  docsUrl = process.env.DOCS_URL || 'https://docs.edvanta.co',
   secureCookies = true,
   adminEmailHashes = [],
   notifyEmail = null,
@@ -61,7 +67,7 @@ export function createAulaRouter({
   paypalLimites = null,
 }) {
   const deps = {
-    db, storage, mailer, siteUrl, secureCookies, adminEmailHashes, notifyEmail, crearPreferencia, paypal, trm, apiUrl,
+    db, storage, mailer, siteUrl, docsUrl, secureCookies, adminEmailHashes, notifyEmail, crearPreferencia, paypal, trm, apiUrl,
     limites: paypalLimites || undefined,
   };
   const router = express.Router();
@@ -71,7 +77,11 @@ export function createAulaRouter({
     next();
   });
   router.use(requireAulaHeader);
-  router.use(express.json({ limit: '4mb' }));
+  // Edvanta Docs guarda clases enteras (documento del editor de hasta 2 MB
+  // más sus bloques) e importa partes de 50 cursos: su límite es mayor.
+  const jsonAula = express.json({ limit: '4mb' });
+  const jsonDocs = express.json({ limit: '12mb' });
+  router.use((req, res, next) => (req.path.startsWith('/docs/') ? jsonDocs : jsonAula)(req, res, next));
   router.use(attachSession({ db, now }));
 
   router.use('/auth', authRouter(deps));
@@ -93,6 +103,8 @@ export function createAulaRouter({
   // Lo que un proyecto ya publicó se lee sin cuenta.
   router.use('/publicaciones', publicacionesRouter(deps));
   router.use('/docente', requireUser, requireDocente, docenteRouter(deps));
+  // Edvanta Docs: administración y equipo de redacción (docs/docs-edvanta/CONTRATO.md).
+  router.use('/docs', requireUser, requireEstudio, docsRouter(deps));
   // Panel de la empresa cliente: solo su equipo, sus cursos y su material.
   router.use('/empresa', requireUser, requireEmpresa, empresaRouter());
   // Leer opiniones y preguntas es público; escribir se comprueba dentro.
@@ -167,7 +179,17 @@ export async function startAula({
   const sweep = () => envolverLimpieza(() => sweepStaleUploads({ db, storage }))
     .then((n) => { if (n) log({ msg: 'Subidas abandonadas limpiadas', count: n }); })
     .catch((err) => log({ level: 'error', msg: 'Falló la limpieza de subidas', error: err.message }));
-  const timer = setInterval(sweep, 60 * 60 * 1000);
+  // Edvanta Docs: fichas de las clases (palabras, estado, búsqueda) al día
+  // aunque los bloques cambien fuera de Docs; y presencia vieja fuera.
+  const fichas = () => envolverLimpieza(async () => {
+    const n = await actualizarFichas(db);
+    await limpiarPresencia(db);
+    return n;
+  })
+    .then((n) => { if (n) log({ msg: 'Fichas de Edvanta Docs al día', count: n }); })
+    .catch((err) => log({ level: 'error', msg: 'Falló la actualización de fichas de Docs', error: err.message }));
+  fichas();
+  const timer = setInterval(() => { sweep(); fichas(); }, 60 * 60 * 1000);
   timer.unref?.();
   return { admins, stop: () => clearInterval(timer) };
 }

@@ -90,10 +90,16 @@ const PORT = parseInt(process.env.PORT || '3000', 10);
 const NODE_ENV = process.env.NODE_ENV || 'development';
 const IS_PROD = NODE_ENV === 'production';
 
-const ALLOWED_ORIGINS = (process.env.CORS_ORIGINS || 'https://edvanta.co,https://www.edvanta.co')
-  .split(',')
-  .map(s => s.trim())
-  .filter(Boolean);
+// Edvanta Docs (docs.edvanta.co) llama a esta API con la cookie del Aula:
+// su origen va siempre, aunque CORS_ORIGINS venga definido sin él.
+const DOCS_URL = (process.env.DOCS_URL || 'https://docs.edvanta.co').replace(/\/+$/, '');
+const ALLOWED_ORIGINS = [...new Set([
+  ...(process.env.CORS_ORIGINS || 'https://edvanta.co,https://www.edvanta.co,https://docs.edvanta.co')
+    .split(',')
+    .map(s => s.trim())
+    .filter(Boolean),
+  DOCS_URL,
+])];
 
 const VERSION = '1.0.0';
 const STARTED_AT = new Date().toISOString();
@@ -233,6 +239,8 @@ app.get('/api/health', (_req, res) => {
     // y ahí abren los enlaces de descarga de ebooks. Con el sitio en Amplify
     // debe ser la de la API (https://api.edvanta.co), no la del sitio.
     api_url: process.env.API_URL || '(sin definir: se usa SITE_URL)',
+    // Edvanta Docs: enlaces de invitación de las cuentas redactor.
+    docs_url: process.env.DOCS_URL || '(por defecto: https://docs.edvanta.co)',
     // Token que solo sirve para subir PDF de ebooks (routes/ebooks.js):
     // dice si está activo y hasta cuándo, nunca su valor.
     ebooks_upload_token: estadoDelTokenDeSubida().estado,
@@ -457,6 +465,7 @@ app.use('/api/aula', createAulaRouter({
   db: aulaDb,
   storage: aulaStorage,
   siteUrl: process.env.SITE_URL || 'https://edvanta.co',
+  docsUrl: DOCS_URL,
   secureCookies: IS_PROD,
   adminEmailHashes: aulaAdminHashes,
   // A dónde llega el aviso de cada solicitud de la web (opcional).

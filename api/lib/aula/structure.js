@@ -381,7 +381,7 @@ export async function duplicateLesson(db, lessonId) {
 
 // ── Bloques ─────────────────────────────────────────────────
 
-async function filesMeta(db, ids) {
+export async function filesMeta(db, ids) {
   if (!ids.length) return {};
   const rows = await many(
     db,

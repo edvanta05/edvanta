@@ -8,13 +8,20 @@ import {
 } from './http.js';
 import { audit } from './audit.js';
 import { issueAuthToken, publicUser, revokeUserSessions, USER_FIELDS } from './accounts.js';
-import { accessLink, inviteEmail } from './emails.js';
+import { accessEmail } from './emails.js';
 import { applyStandingAssignments } from './enrollments.js';
 
 const has = (body, key) => Object.prototype.hasOwnProperty.call(body, key);
 const MAX_IMPORT_ROWS = 2000;
-const roleNoun = (role) => (role === 'admin' ? 'administración' : role === 'docente' ? 'docencia' : role === 'empresa' ? 'administración de empresa' : 'participante');
-const roleName = (role) => (role === 'admin' ? 'administrador' : role === 'docente' ? 'docente' : role === 'empresa' ? 'administrador de empresa' : 'participante');
+export const ROLES = ['participant', 'admin', 'docente', 'empresa', 'redactor'];
+const ROLE_NOUN = {
+  admin: 'administración', docente: 'docencia', empresa: 'administración de empresa', redactor: 'redacción (Edvanta Docs)', participant: 'participante',
+};
+const ROLE_NAME = {
+  admin: 'administrador', docente: 'docente', empresa: 'administrador de empresa', redactor: 'redactor de Edvanta Docs', participant: 'participante',
+};
+const roleNoun = (role) => ROLE_NOUN[role] || ROLE_NOUN.participant;
+export const roleName = (role) => ROLE_NAME[role] || ROLE_NAME.participant;
 
 export function readUser(body = {}, { partial = false } = {}) {
   const out = {};
@@ -22,7 +29,7 @@ export function readUser(body = {}, { partial = false } = {}) {
   if (!partial || has(body, 'lastName')) out.lastName = str(body.lastName, 'lastName', 'El apellido', { max: 80, optional: true }) || '';
   if (!partial || has(body, 'email')) out.email = emailField(body.email);
   if (!partial || has(body, 'jobTitle')) out.jobTitle = str(body.jobTitle, 'jobTitle', 'El cargo', { max: 120, optional: true });
-  if (!partial || has(body, 'role')) out.role = oneOf(body.role ?? 'participant', 'role', 'El rol', ['participant', 'admin', 'docente', 'empresa']);
+  if (!partial || has(body, 'role')) out.role = oneOf(body.role ?? 'participant', 'role', 'El rol', ROLES);
   if (!partial || has(body, 'companyId')) {
     out.companyId = body.companyId === null || body.companyId === undefined || body.companyId === '' ? null : Number(body.companyId);
     if (out.companyId !== null && !(out.companyId > 0)) throw badRequest('La empresa no es válida.', { field: 'companyId' });
@@ -80,7 +87,7 @@ export async function listUsers(db, query) {
       OR (u.first_name || ' ' || u.last_name) ILIKE ${p} OR u.crm_code ILIKE ${p}
       OR EXISTS (SELECT 1 FROM unnest(u.crm_tags) tag WHERE tag ILIKE ${p}))`);
   }
-  if (['participant', 'admin', 'docente', 'empresa'].includes(query.role)) w.and(`u.role = ${w.param(query.role)}`);
+  if (ROLES.includes(query.role)) w.and(`u.role = ${w.param(query.role)}`);
   if (['invited', 'active', 'suspended'].includes(query.status)) w.and(`u.status = ${w.param(query.status)}`);
   if (query.segmento?.trim()) w.and(`u.segmento = ${w.param(query.segmento.trim())}`);
   if (query.tag?.trim()) w.and(`EXISTS (SELECT 1 FROM unnest(u.crm_tags) tag WHERE tag = ${w.param(query.tag.trim())})`);
@@ -116,20 +123,15 @@ const emailTaken = (email) => (err) => {
   throw err;
 };
 
-async function sendInvite(db, user, { actor, mailer, siteUrl, now }) {
+/** Prepara la invitación; un redactor la recibe con el enlace de Edvanta Docs (DOCS_URL/acceso). */
+export async function sendInvite(db, user, { actor, siteUrl, docsUrl, now }) {
   const token = await issueAuthToken(db, user.id, 'invite', { createdBy: actor?.id ?? null, now });
-  const message = inviteEmail({
-    firstName: user.first_name ?? user.firstName,
-    link: accessLink(siteUrl, token),
-    invitedBy: 'Edvanta',
-    admin: user.role === 'admin',
-    docente: user.role === 'docente',
-  });
+  const { message } = accessEmail({ purpose: 'invite', user, siteUrl, docsUrl, token });
   return { token, message, to: user.email };
 }
 
 /** Envía correos ya preparados; nunca lanza (el alta no depende del correo). */
-async function deliver(mailer, prepared) {
+export async function deliver(mailer, prepared) {
   let sent = 0;
   for (const p of prepared) {
     try {
@@ -141,7 +143,9 @@ async function deliver(mailer, prepared) {
   return sent;
 }
 
-export async function createUser(db, input, { groupIds = [], invite = true, actor, ip, mailer, siteUrl, now = new Date() }) {
+export async function createUser(db, input, {
+  groupIds = [], invite = true, actor, ip, mailer, siteUrl, docsUrl, now = new Date(),
+}) {
   if (input.role === 'admin' && input.companyId) {
     throw badRequest('Los administradores de Edvanta no se asocian a una empresa cliente.', { field: 'companyId' });
   }
@@ -153,6 +157,9 @@ export async function createUser(db, input, { groupIds = [], invite = true, acto
   }
   if (input.role === 'empresa' && !input.companyId) {
     throw badRequest('Quien administra una empresa cliente tiene que estar asociado a esa empresa.', { field: 'companyId' });
+  }
+  if (input.role === 'redactor' && (input.companyId || groupIds.length)) {
+    throw badRequest('Las cuentas de redacción no se asocian a una empresa ni a grupos de participantes.');
   }
   const prepared = [];
   const user = await db.tx(async (tx) => {
@@ -183,7 +190,7 @@ export async function createUser(db, input, { groupIds = [], invite = true, acto
       );
     }
     const enrolled = await applyStandingAssignments(tx, { userId: row.id, now });
-    if (invite) prepared.push(await sendInvite(tx, row, { actor, mailer, siteUrl, now }));
+    if (invite) prepared.push(await sendInvite(tx, row, { actor, siteUrl, docsUrl, now }));
     await audit(tx, {
       actor, ip, action: 'usuario.crear', entityType: 'usuario', entityId: row.id, companyId: row.company_id,
       summary: `Cuenta de ${roleNoun(row.role)} creada para ${row.email}${enrolled ? `, con ${plural(enrolled, 'inscripción', 'inscripciones')} por sus grupos o su empresa` : ''}.`,
@@ -214,6 +221,9 @@ export async function updateUser(db, id, input, { actor, ip, now = new Date() })
     }
     if (nextRole === 'docente' && nextCompany) {
       throw badRequest('Los docentes no se asocian a una empresa cliente.', { field: 'companyId' });
+    }
+    if (nextRole === 'redactor' && nextCompany) {
+      throw badRequest('Las cuentas de redacción no se asocian a una empresa cliente.', { field: 'companyId' });
     }
     if (nextRole === 'empresa' && !nextCompany) {
       throw badRequest('Quien administra una empresa cliente tiene que estar asociado a esa empresa.', { field: 'companyId' });
@@ -247,7 +257,7 @@ export async function updateUser(db, id, input, { actor, ip, now = new Date() })
         [id, now, input.companyId],
       );
     }
-    if (nextRole === 'admin') {
+    if (nextRole === 'admin' || nextRole === 'redactor') {
       await tx.query('UPDATE aula_group_members SET removed_at = $2 WHERE user_id = $1 AND removed_at IS NULL', [id, now]);
     }
     const enrolled = nextRole === 'participant' ? await applyStandingAssignments(tx, { userId: id, now }) : 0;
@@ -311,12 +321,14 @@ export async function deleteUser(db, id, { actor, ip, reason = null, now = new D
   });
 }
 
-export async function inviteUser(db, id, { actor, ip, mailer, siteUrl, now = new Date() }) {
-  const u = await one(db, 'SELECT id, email, first_name, status, company_id FROM aula_users WHERE id = $1 AND deleted_at IS NULL', [id]);
+export async function inviteUser(db, id, {
+  actor, ip, mailer, siteUrl, docsUrl, now = new Date(),
+}) {
+  const u = await one(db, 'SELECT id, email, first_name, role, status, company_id FROM aula_users WHERE id = $1 AND deleted_at IS NULL', [id]);
   if (!u) throw notFound('No encontramos a esa persona.');
   if (u.status === 'suspended') throw conflict('La cuenta está suspendida. Reactívala antes de invitar.');
   if (u.status === 'active') throw conflict('Esta persona ya activó su cuenta. Si olvidó la contraseña, puede restablecerla desde la pantalla de acceso.');
-  const prepared = await sendInvite(db, u, { actor, mailer, siteUrl, now });
+  const prepared = await sendInvite(db, u, { actor, siteUrl, docsUrl, now });
   await audit(db, {
     actor, ip, action: 'usuario.invitar', entityType: 'usuario', entityId: id, companyId: u.company_id,
     summary: `Invitación enviada a ${u.email}.`,
@@ -417,7 +429,9 @@ export async function importUsers(db, {
     if (current) {
       status = 'existente';
       if (current.role !== 'participant') {
-        errors.push('Ese correo pertenece a un administrador.');
+        errors.push(current.role === 'admin'
+          ? 'Ese correo pertenece a un administrador.'
+          : `Ese correo pertenece a una cuenta de ${roleName(current.role)}.`);
       } else {
         const otherCompany = company && (company.pending || current.company_id !== company.id);
         if (otherCompany) warnings.push('Ya existe con otra empresa; no se cambió su empresa.');
@@ -489,7 +503,7 @@ export async function importUsers(db, {
         );
         userId = u.id;
         created += 1;
-        if (sendInvites) prepared.push(await sendInvite(tx, u, { actor, mailer, siteUrl, now }));
+        if (sendInvites) prepared.push(await sendInvite(tx, u, { actor, siteUrl, now }));
       } else {
         userId = d.current.id;
       }

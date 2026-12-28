@@ -530,7 +530,7 @@ export async function cargarAudiencia(db) {
     const ids = usuarios.map((u) => u.id);
     const deUsuario = new Map(usuarios.map((u) => [String(u.id), u.correo]));
     for (const u of usuarios) {
-      aula.set(u.correo, { equipo: u.role === 'admin', pagoEste: false, certificadoEste: false, institucional: false, inscritoEl: null, avance: 0, comproOtro: false });
+      aula.set(u.correo, { equipo: u.role === 'admin' || u.role === 'redactor', pagoEste: false, certificadoEste: false, institucional: false, inscritoEl: null, avance: 0, comproOtro: false });
     }
     if (ids.length) {
       const { rows: pagos } = await db.query(

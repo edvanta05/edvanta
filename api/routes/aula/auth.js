@@ -4,7 +4,7 @@ import {
 } from '../../lib/aula/accounts.js';
 import { usuarioDeSupabase } from '../../lib/aula/supabase.js';
 import { asignarEmpresaPorDominio, marcarCorreoVerificado } from '../../lib/aula/dominios-empresa.js';
-import { accessLink, inviteEmail, resetEmail } from '../../lib/aula/emails.js';
+import { accessEmail } from '../../lib/aula/emails.js';
 import { badRequest, email as emailField, route, tooMany } from '../../lib/aula/http.js';
 import { one } from '../../lib/aula/db.js';
 import { clearedSessionCookie, createRateLimiter, sessionCookie } from '../../lib/aula/security.js';
@@ -13,7 +13,7 @@ import { requireUser } from './middleware.js';
 const FIFTEEN_MIN = 15 * 60 * 1000;
 const ONE_HOUR = 60 * 60 * 1000;
 
-export function authRouter({ mailer, siteUrl, secureCookies, adminEmailHashes = [] }) {
+export function authRouter({ mailer, siteUrl, docsUrl, secureCookies, adminEmailHashes = [] }) {
   const router = express.Router();
   const loginByAccount = createRateLimiter({ windowMs: FIFTEEN_MIN, max: 8 });
   const loginByIp = createRateLimiter({ windowMs: FIFTEEN_MIN, max: 40 });
@@ -148,10 +148,8 @@ export function authRouter({ mailer, siteUrl, secureCookies, adminEmailHashes = 
     }
     const prepared = await prepareReset(db, email, { now, adminHashes: adminEmailHashes });
     if (prepared) {
-      const link = accessLink(siteUrl, prepared.token);
-      const message = prepared.purpose === 'invite'
-        ? inviteEmail({ firstName: prepared.user.firstName, link, admin: prepared.user.role === 'admin' })
-        : resetEmail({ firstName: prepared.user.firstName, link });
+      // Un redactor recibe el enlace de Edvanta Docs (docs.edvanta.co/acceso).
+      const { message } = accessEmail({ purpose: prepared.purpose, user: prepared.user, siteUrl, docsUrl, token: prepared.token });
       const sent = await mailer.send({ to: prepared.user.email, ...message });
       if (!sent) {
         console.error(JSON.stringify({ level: 'error', ns: 'aula', msg: 'No se pudo enviar el correo de recuperación', user: prepared.user.id }));

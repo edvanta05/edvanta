@@ -273,7 +273,8 @@ export function senalDeUsuario(u) {
     publicos,
     profesiones,
     cuentaAula: true,
-    equipo: u.role === 'admin',
+    // El equipo de Edvanta (administración y redacción) no recibe campañas.
+    equipo: u.role === 'admin' || u.role === 'redactor',
     cursos: Number(u.cursos) || 0,
     compras: Number(u.compras) || 0,
     ultimaCompraEl: aFecha(u.ultima_compra),

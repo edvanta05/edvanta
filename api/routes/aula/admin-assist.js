@@ -28,7 +28,7 @@ import { audit } from '../../lib/aula/audit.js';
 import { enviarCorreoEmbudo } from '../../lib/aula/correos-embudo.js';
 import { one } from '../../lib/aula/db.js';
 import { urlDelCertificado } from '../../lib/aula/embudo-programado.js';
-import { accessLink, inviteEmail, resetEmail } from '../../lib/aula/emails.js';
+import { accessEmail } from '../../lib/aula/emails.js';
 import {
   badRequest, bogotaYmd, conflict, email as emailField, id as idField, int, notFound, num, oneOf, route, str,
 } from '../../lib/aula/http.js';
@@ -42,7 +42,7 @@ import { actorOf } from './middleware.js';
 
 const SLUG = `(SELECT ps.slug FROM public_slugs ps WHERE ps.entity = 'aula' AND ps.entity_id = c.id AND ps.is_current LIMIT 1)`;
 
-export function adminAssistRouter({ mailer, siteUrl, adminEmailHashes = [] }) {
+export function adminAssistRouter({ mailer, siteUrl, docsUrl, adminEmailHashes = [] }) {
   const router = express.Router();
   const sitio = String(siteUrl || 'https://edvanta.co').replace(/\/+$/, '');
 
@@ -75,10 +75,7 @@ export function adminAssistRouter({ mailer, siteUrl, adminEmailHashes = [] }) {
     const correo = emailField(req.body?.correo, 'correo');
     const preparado = await prepareReset(db, correo, { now, adminHashes: adminEmailHashes });
     if (!preparado) throw notFound('No hay una cuenta activa con ese correo (o está suspendida).');
-    const link = accessLink(sitio, preparado.token);
-    const mensaje = preparado.purpose === 'invite'
-      ? inviteEmail({ firstName: preparado.user.firstName, link, admin: preparado.user.role === 'admin' })
-      : resetEmail({ firstName: preparado.user.firstName, link });
+    const { message: mensaje } = accessEmail({ purpose: preparado.purpose, user: preparado.user, siteUrl: sitio, docsUrl, token: preparado.token });
     const enviado = Boolean(await mailer?.send({ to: preparado.user.email, ...mensaje }));
     await audit(db, {
       actor: actorOf(req), action: 'assist.enlace', entityType: 'usuario', entityId: preparado.user.id,

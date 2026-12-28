@@ -82,6 +82,14 @@ export const AUDIT_ACTIONS = {
   'material.editar': 'Material de campo editado',
   'material.eliminar': 'Material de campo retirado',
   'material.solicitud': 'Solicitud de material atendida',
+  // Edvanta Docs (docs.edvanta.co).
+  'docs.asignar': 'Asignación de redacción',
+  'docs.estado': 'Cambio de estado de una clase',
+  'docs.equipo': 'Equipo de redacción',
+  'docs.importar': 'Importación masiva de cursos',
+  'docs.plantilla': 'Plantilla de clase',
+  'docs.produccion': 'Datos de producción de un curso',
+  'docs.restaurar': 'Versión de una clase restaurada',
 };
 
 export async function audit(db, {

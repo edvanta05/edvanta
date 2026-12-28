@@ -1,5 +1,5 @@
 ﻿import { resolveSession } from '../../lib/aula/accounts.js';
-import { forbidden, unauthorized } from '../../lib/aula/http.js';
+import { AulaError, forbidden, unauthorized } from '../../lib/aula/http.js';
 import { clientIp, readCookie, SESSION_COOKIE } from '../../lib/aula/security.js';
 
 /** Deja en req.aula la base de datos, el usuario de la sesión (o null) y la IP. */
@@ -63,6 +63,19 @@ export function requireDocente(req, _res, next) {
   if (!req.aula?.user) return next(unauthorized());
   if (!['admin', 'docente'].includes(req.aula.user.role)) {
     return next(forbidden('Esta sección es para docentes y administradores del aula.'));
+  }
+  return next();
+}
+
+/**
+ * Edvanta Docs (docs.edvanta.co): administración y equipo de redacción.
+ * Cualquier otro rol recibe 403 con el código `solo_estudio`.
+ */
+export function requireEstudio(req, _res, next) {
+  if (!req.aula?.user) return next(unauthorized());
+  if (!['admin', 'redactor'].includes(req.aula.user.role)) {
+    return next(new AulaError(403, 'solo_estudio',
+      'Edvanta Docs es para el equipo de redacción de Edvanta. Si deberías tener acceso, pídele a la administración que te invite.'));
   }
   return next();
 }

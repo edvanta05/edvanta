@@ -290,7 +290,7 @@ export async function cargarAudienciaRuta(db) {
     'SELECT id, lower(email) AS correo, role FROM aula_users WHERE deleted_at IS NULL AND lower(email) = ANY($1::text[])',
     [correos],
   );
-  const equipo = new Set(usuarios.filter((u) => u.role === 'admin').map((u) => u.correo));
+  const equipo = new Set(usuarios.filter((u) => u.role === 'admin' || u.role === 'redactor').map((u) => u.correo));
   const enElCurso = usuarios.length ? await conjunto(`
     SELECT lower(u.email) AS correo FROM aula_users u
      WHERE u.id = ANY($1::bigint[])

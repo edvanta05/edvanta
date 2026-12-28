@@ -92,7 +92,7 @@ services:
       # CRM_SINCRONIZACION=apagado detiene la sincronización de cada hora.
       RESEND_WEBHOOK_SECRET: "${RESEND_WEBHOOK_SECRET:-}"
       CRM_SINCRONIZACION: "${CRM_SINCRONIZACION:-}"
-      CORS_ORIGINS: "http://edvanta.co,https://edvanta.co,http://www.edvanta.co,https://www.edvanta.co"
+      CORS_ORIGINS: "http://edvanta.co,https://edvanta.co,http://www.edvanta.co,https://www.edvanta.co,https://docs.edvanta.co"
       SITE_URL: "https://edvanta.co"
       API_URL: "https://edvanta.co"
       DATABASE_URL: "${DATABASE_URL:?DATABASE_URL is required}"
