@@ -1,0 +1,116 @@
+/**
+ * Revisión de un paquete aplicada en el curso vigente, sin crear otro.
+ *
+ * Cada clase del paquete se busca por su título en el curso que el equipo
+ * ya tiene asignado. Sus bloques se actualizan en el mismo lugar:
+ *
+ *   - la experiencia y el destacado reciben el contenido nuevo;
+ *   - un PDF que ya está en la clase (mismo archivo) se deja, y uno que falta
+ *     se agrega; el kit de descarga («archivos») se busca por su título;
+ *   - lo que se agregó a mano en el panel se conserva, después.
+ *
+ * Luego se publica una versión nueva, como «Publicar» (queda anotada en
+ * aula_republicaciones_aprobadas), y quien estaba inscrito pasa a esa versión. Las clases conservan su id, así
+ * que nadie pierde su avance. Si una clase del paquete no existe en el curso
+ * (cambió la estructura), la revisión no se aplica: no queda nada a medias.
+ */
+import { many } from './db.js';
+import { datosConArchivo } from './importar-paquete.js';
+import { createBlock, readBlockInput, reorderBlocks, updateBlock } from './structure.js';
+import { publishCourse } from './courses.js';
+
+const titulo = (t) => String(t || '').normalize('NFC').trim().toLowerCase();
+const mismo = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+
+/** El bloque del curso que corresponde a uno del paquete, si ya está. */
+function correspondiente(bloques, usados, input) {
+  const libres = bloques.filter((b) => b.type === input.type && !usados.has(b.id));
+  if (input.type === 'pdf' || input.type === 'presentacion' || input.type === 'imagen' || input.type === 'infografia') {
+    return libres.find((b) => Number(b.data?.fileId) === Number(input.data.fileId)) || null;
+  }
+  if (input.type === 'archivos') return libres.find((b) => titulo(b.data?.title) === titulo(input.data.title)) || null;
+  if (input.type === 'experiencia' || input.type === 'destacado') return libres[0] || null;
+  return libres.find((b) => mismo(b.data, input.data)) || null;
+}
+
+/**
+ * Aplica el contenido del paquete al curso `cursoId`. Llamar dentro de una
+ * transacción. `ids`: mapa clave de archivo → id (archivosYaSubidos).
+ */
+export async function aplicarEnElLugar(tx, paquete, { cursoId, ids, revision, now = new Date() }) {
+  const lecciones = await many(
+    tx,
+    'SELECT id, title FROM aula_lessons WHERE course_id = $1 AND deleted_at IS NULL',
+    [cursoId],
+  );
+  const porTitulo = new Map(lecciones.map((l) => [titulo(l.title), l]));
+  const resumen = { clases: 0, actualizados: 0, agregados: 0, omitidos: 0 };
+
+  for (const [ui, unidad] of paquete.unidades.entries()) {
+    for (const [ci, clase] of unidad.clases.entries()) {
+      const leccion = porTitulo.get(titulo(clase.title));
+      if (!leccion) {
+        throw new Error(`Unidad ${ui + 1}, clase ${ci + 1}: «${clase.title}» no está en el curso vigente. La estructura cambió: esta revisión no se puede aplicar en el mismo curso.`);
+      }
+      resumen.clases += 1;
+      const bloques = await many(
+        tx,
+        'SELECT id, type, data FROM aula_lesson_blocks WHERE lesson_id = $1 AND deleted_at IS NULL ORDER BY sort_order, id',
+        [leccion.id],
+      );
+      const usados = new Set();
+      const orden = [];
+      for (const bloque of clase.bloques) {
+        // Archivo opcional que no se ha subido: el bloque se deja por fuera.
+        if (bloque.archivo !== undefined && !ids.has(bloque.archivo)) { resumen.omitidos += 1; continue; }
+        const data = datosConArchivo(bloque, ids);
+        if (bloque.type === 'archivos' && !data.items.length) { resumen.omitidos += 1; continue; }
+        const allowDownload = bloque.allowDownload ?? false;
+        const input = readBlockInput({ type: bloque.type, data, allowDownload });
+        const actual = correspondiente(bloques, usados, input);
+        if (actual) {
+          usados.add(actual.id);
+          orden.push(actual.id);
+          if (!mismo(actual.data, input.data)) {
+            await updateBlock(tx, actual.id, { data, allowDownload });
+            resumen.actualizados += 1;
+          }
+          continue;
+        }
+        const { block } = await createBlock(tx, leccion.id, input);
+        orden.push(block.id);
+        resumen.agregados += 1;
+      }
+      if (orden.length) {
+        const resto = bloques.filter((b) => !usados.has(b.id)).map((b) => b.id);
+        await reorderBlocks(tx, leccion.id, [...orden, ...resto]);
+      }
+    }
+  }
+
+  // La versión nueva se publica ya; quien estaba inscrito pasa a ella.
+  const nota = `Revisión ${revision} del paquete «${paquete.clave}», aplicada en el mismo curso.`;
+  let version = null;
+  try {
+    ({ version } = await publishCourse(tx, cursoId, { changeSummary: `Nueva versión aprobada por Dirección académica de Edvanta. ${nota}` }, {
+      actor: { id: null, email: null }, ip: null, now,
+    }));
+  } catch (err) {
+    // 409: la versión publicada ya tiene todo; no hay nada que publicar.
+    if (err.status !== 409) throw err;
+  }
+  if (version) {
+    await tx.query(
+      `UPDATE aula_enrollments SET course_version_id = $2, updated_at = $3
+        WHERE course_id = $1 AND withdrawn_at IS NULL AND course_version_id IS DISTINCT FROM $2`,
+      [cursoId, version.id, now],
+    );
+  }
+  await tx.query(
+    `INSERT INTO aula_republicaciones_aprobadas (course_id, aprobado_por, nota, publicado_at, version_id)
+     VALUES ($1, 'Dirección académica de Edvanta', $2, $3, $4)`,
+    [cursoId, nota, now, version?.id ?? null],
+  );
+  resumen.version = version?.number ?? null;
+  return resumen;
+}

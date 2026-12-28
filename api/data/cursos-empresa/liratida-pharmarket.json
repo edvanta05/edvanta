@@ -2,7 +2,7 @@
  "formato": "edvanta-paquete-curso",
  "version": 1,
  "clave": "liratida-pharmarket",
- "revision": 3,
+ "revision": 4,
  "empresa": {
   "nombre": "Pharmarket AI S.A.S.",
   "dominios": [
@@ -2901,6 +2901,52 @@
           "dato": "62,6 %",
           "titulo": "Del valor pasa por EPS e instituciones",
           "texto": "Por eso la batalla de 2027 es de acceso institucional, y se gana con servicio: listado, abastecimiento y trazabilidad [1]."
+         },
+         {
+          "tipo": "grafico",
+          "despuesDe": 1,
+          "titulo": "La necesidad: diabetes en la Cuenta de Alto Costo",
+          "alt": "Gráfico de barras: de 2,77 millones de personas con diabetes, el 23,1 % está controlada y el 76,9 % no.",
+          "eje": "Porcentaje de las 2,77 millones de personas con diabetes",
+          "barras": [
+           {
+            "etiqueta": "Controlada",
+            "valor": 23.1,
+            "rotulo": "23,1 %",
+            "tono": "bien"
+           },
+           {
+            "etiqueta": "Sin control",
+            "valor": 76.9,
+            "rotulo": "76,9 %",
+            "tono": "normal"
+           }
+          ],
+          "fuente": "Plan de Marketing 2027 de LIRATIDA® y Cuenta de Alto Costo [1,3].",
+          "nota": "Tres de cada cuatro personas con diabetes no están en meta: esa es la necesidad que abre la visita."
+         },
+         {
+          "tipo": "grafico",
+          "despuesDe": 4,
+          "titulo": "Por dónde pasa el valor del mercado",
+          "alt": "Gráfico de barras: el 62,6 % del valor del mercado pasa por EPS e instituciones y el 37,4 % por los demás canales.",
+          "eje": "Porcentaje del valor del mercado",
+          "barras": [
+           {
+            "etiqueta": "EPS e instituciones",
+            "valor": 62.6,
+            "rotulo": "62,6 %",
+            "tono": "bien"
+           },
+           {
+            "etiqueta": "Demás canales",
+            "valor": 37.4,
+            "rotulo": "37,4 %",
+            "tono": "normal"
+           }
+          ],
+          "fuente": "Plan de Marketing 2027 de LIRATIDA® [1].",
+          "nota": "Por eso el acceso va antes que la fórmula: la batalla de 2027 es institucional."
          }
         ],
         "pausas": [
@@ -3315,6 +3361,35 @@
           "dato": "92,6 %",
           "titulo": "De las fórmulas las firma el médico general",
           "texto": "Por eso el mayor volumen de visita está en el médico general, y por eso el mensaje debe ser claro para un médico no especialista [2]."
+         },
+         {
+          "tipo": "grafico",
+          "despuesDe": 1,
+          "titulo": "Las tres cifras que dividen el mercado",
+          "alt": "Gráfico de barras: el médico general firma el 92,6 % de las fórmulas, el 62,6 % del valor pasa por el canal institucional y el 94,8 % de la diabetes tipo 2 tratada está en cuatro regiones.",
+          "eje": "Porcentaje de cada total",
+          "barras": [
+           {
+            "etiqueta": "Fórmulas firmadas por el médico general",
+            "valor": 92.6,
+            "rotulo": "92,6 %",
+            "tono": "bien"
+           },
+           {
+            "etiqueta": "Valor que pasa por el canal institucional",
+            "valor": 62.6,
+            "rotulo": "62,6 %",
+            "tono": "normal"
+           },
+           {
+            "etiqueta": "Diabetes tipo 2 tratada en cuatro regiones",
+            "valor": 94.8,
+            "rotulo": "94,8 %",
+            "tono": "normal"
+           }
+          ],
+          "fuente": "Criterios de segmentación y estudio de prescripción en Colombia [2,4].",
+          "nota": "Cada barra es de un total distinto. Juntas dicen a quién se visita, quién paga y dónde."
          }
         ],
         "pausas": [
@@ -3943,6 +4018,39 @@
        }
       },
       {
+       "type": "archivos",
+       "data": {
+        "title": "Kit de salida de campo: la semana de visitas",
+        "items": [
+         {
+          "archivo": "ficha-comercial-completa",
+          "label": "Ficha comercial completa, PM-CO-000001, versión 2.0",
+          "description": "Se muestra en consulta y se deja impresa. Nunca por WhatsApp ni redes."
+         },
+         {
+          "archivo": "ficha-resumida",
+          "label": "Ficha resumida de LIRATIDA® (4 páginas)",
+          "description": "Para la visita corta. Se muestra y se deja impresa."
+         },
+         {
+          "archivo": "triptico",
+          "label": "Tríptico de LIRATIDA®",
+          "description": "Se deja en el consultorio. No se entrega a pacientes."
+         },
+         {
+          "archivo": "ficha-tecnica",
+          "label": "Información para prescribir (ficha técnica)",
+          "description": "Se entrega en cada presentación del producto."
+         },
+         {
+          "archivo": "dialogo-visita",
+          "label": "Diálogo de visita médica, PM-CO-000016",
+          "description": "Uso interno: para ensayar la visita. No se muestra al médico."
+         }
+        ]
+       }
+      },
+      {
        "type": "experiencia",
        "data": {
         "duracion": 40,
@@ -4127,6 +4235,41 @@
           "dato": "100 %",
           "titulo": "Dispensaciones con presentación y dosis correctas",
           "texto": "Es el indicador que más depende de la visita a la química farmacéutica. Un error entre esquemas es un error de medicación [1]."
+         },
+         {
+          "tipo": "grafico",
+          "despuesDe": 5,
+          "titulo": "Las cuatro metas que mide el plan",
+          "alt": "Gráfico de barras con las metas del plan: 5 % del uso actual al tercer mes, 40,4 % de persistencia a 360 días, 95 % de nivel de servicio mensual y 100 % de dispensaciones correctas.",
+          "eje": "Meta mínima, en porcentaje",
+          "barras": [
+           {
+            "etiqueta": "Uso actual capturado al tercer mes",
+            "valor": 5,
+            "rotulo": "5 %",
+            "tono": "normal"
+           },
+           {
+            "etiqueta": "Persistencia a 360 días",
+            "valor": 40.4,
+            "rotulo": "40,4 %",
+            "tono": "normal"
+           },
+           {
+            "etiqueta": "Nivel de servicio mensual",
+            "valor": 95,
+            "rotulo": "95 %",
+            "tono": "normal"
+           },
+           {
+            "etiqueta": "Dispensaciones con presentación y dosis correctas",
+            "valor": 100,
+            "rotulo": "100 %",
+            "tono": "bien"
+           }
+          ],
+          "fuente": "Plan de Marketing 2027 de LIRATIDA® [1].",
+          "nota": "La última meta depende de la visita a la química farmacéutica: un error entre esquemas es un error de medicación."
          }
         ],
         "proceso": {
@@ -4543,6 +4686,174 @@
          "indicadores",
          "procedimiento",
          "liratida"
+        ],
+        "dialogos": [
+         {
+          "despuesDe": 2,
+          "titulo": "Martes con Andrés, el médico general del programa de crónicos",
+          "escena": "Andrés es la persona del plan que más se visita: médico general, consulta corta, sala llena. Su frase en la ficha del plan es: ¿por qué una diaria si hay semanales? ¿La EPS la tiene?",
+          "personajes": [
+           {
+            "id": "v",
+            "nombre": "Mateo",
+            "rol": "Visitador médico",
+            "lado": "visitador"
+           },
+           {
+            "id": "m",
+            "nombre": "Doctor Andrés",
+            "rol": "Médico general, persona del plan",
+            "lado": "cliente"
+           }
+          ],
+          "turnos": [
+           {
+            "quien": "m",
+            "texto": "Rápido, Mateo, que tengo la sala llena.",
+            "paso": "Abrir"
+           },
+           {
+            "quien": "v",
+            "texto": "Un minuto, doctor. LIRATIDA® es liraglutida una vez al día, a cualquier hora, con o sin comidas, para adultos con diabetes tipo 2 y para manejo crónico del peso.",
+            "paso": "Abrir",
+            "claves": [
+             "UP-01"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "¿Y por qué una diaria si hay semanales? ¿La EPS la tiene?",
+            "paso": "Resolver objeciones"
+           },
+           {
+            "decision": {
+             "pregunta": "Andrés hizo dos preguntas en una. ¿Cómo responde Mateo?",
+             "opciones": [
+              {
+               "texto": "Responde las dos: no compara porque no hay estudios comparativos, y la ruta de la EPS la confirma por escrito el área comercial.",
+               "correcta": true,
+               "retro": "Correcto. M-03 para la primera y M-12 para la segunda. Dejar una sin responder es dejar la objeción abierta."
+              },
+              {
+               "texto": "Responde solo la de la EPS, que es la que más le importa.",
+               "correcta": false,
+               "retro": "No. La objeción del semanal queda abierta y vuelve en la siguiente visita."
+              },
+              {
+               "texto": "Le dice que la diaria se tolera mejor que la semanal.",
+               "correcta": false,
+               "retro": "No. Es una comparación sin estudio y está prohibida."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "No tenemos estudios que la comparen con otros principios activos, así que no hago comparaciones. Sobre la EPS, el área comercial le confirma por escrito la ruta para su institución. Esta semana le traigo esa respuesta.",
+            "paso": "Resolver objeciones",
+            "claves": [
+             "M-03",
+             "M-12"
+            ]
+           },
+           {
+            "quien": "v",
+            "texto": "¿Tiene un paciente con diabetes fuera de meta para iniciar con 0,6 mg? Le dejo la guía rápida y la información para prescribir. Vuelvo el martes 12 y me cuenta.",
+            "paso": "Cerrar",
+            "claves": [
+             "UP-04"
+            ],
+            "muestra": "Guía rápida de medicina general PM-CO-000005"
+           },
+           {
+            "quien": "m",
+            "texto": "Tengo una señora con metformina que no baja de 8. El martes le cuento.",
+            "paso": "Cerrar"
+           }
+          ],
+          "cierre": "Con el médico general, la visita dura un minuto: posología, las dos objeciones de su persona y un paciente con fecha."
+         },
+         {
+          "despuesDe": 4,
+          "titulo": "Jueves con Laura, la química farmacéutica de la droguería",
+          "escena": "Laura es la persona del canal en la droguería de cadena. No formula, pero dispensa, conserva y registra. Su riesgo en el plan es el error de dispensación entre los dos topes.",
+          "personajes": [
+           {
+            "id": "v",
+            "nombre": "Mateo",
+            "rol": "Visitador médico",
+            "lado": "visitador"
+           },
+           {
+            "id": "q",
+            "nombre": "Laura",
+            "rol": "Química farmacéutica, persona del plan",
+            "lado": "cliente"
+           }
+          ],
+          "turnos": [
+           {
+            "quien": "q",
+            "texto": "¿Puedo cambiarla por otra liraglutida, o al revés?",
+            "paso": "Dispensación"
+           },
+           {
+            "quien": "v",
+            "texto": "El cambio entre biológicos no se hace sin fórmula. En cada dispensación se registran el nombre comercial y el lote, y se verifican la indicación y la dosis.",
+            "paso": "Dispensación",
+            "claves": [
+             "SG-09"
+            ]
+           },
+           {
+            "quien": "q",
+            "texto": "Me llegan fórmulas de 1,8 y de 3,0 mg con la misma pluma.",
+            "paso": "Dispensación"
+           },
+           {
+            "quien": "v",
+            "texto": "Ante una fórmula que no permite saber la indicación o la dosis, se aplica su procedimiento de dispensación con el prescriptor. Le dejo la ficha de manejo para farmacia para el punto de dispensación.",
+            "paso": "Dispensación",
+            "claves": [
+             "SG-03"
+            ],
+            "muestra": "Ficha de manejo para farmacia PM-CO-000004"
+           },
+           {
+            "quien": "q",
+            "texto": "Si le recomiendo LIRATIDA® a los clientes, ¿la empresa me da algo?",
+            "paso": "Ética"
+           },
+           {
+            "decision": {
+             "pregunta": "¿Qué responde Mateo a la pregunta por un incentivo?",
+             "opciones": [
+              {
+               "texto": "Que Pharmarket no ofrece incentivos por dispensar ni por recomendar.",
+               "correcta": true,
+               "retro": "Correcto. Los incentivos por formular o dispensar son una de las cuatro prácticas prohibidas del plan."
+              },
+              {
+               "texto": "Que hay un bono por cada caja vendida en el mes.",
+               "correcta": false,
+               "retro": "No. Sería un incentivo por dispensar, prohibido en el plan y por la norma."
+              },
+              {
+               "texto": "Que lo consulta con su gerente y le cuenta.",
+               "correcta": false,
+               "retro": "No. La respuesta ya existe y es no."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "Laura, Pharmarket no ofrece incentivos por dispensar ni por recomendar. Lo que sí le traigo es capacitación para su equipo en la dispensación y la cadena de frío.",
+            "paso": "Ética"
+           }
+          ],
+          "cierre": "Con el químico farmacéutico no se vende: se capacita en la dispensación verificada, el lote y la cadena de frío."
+         }
         ],
         "referencias": [
          {
@@ -6772,6 +7083,163 @@
          "selección del paciente",
          "fórmula completa",
          "liratida"
+        ],
+        "dialogos": [
+         {
+          "despuesDe": 0,
+          "titulo": "Cinco pacientes en diez minutos con la doctora Restrepo",
+          "escena": "Jueves, 4:10 de la tarde, consultorio 302 de una IPS de Medellín. La internista tiene diez minutos entre dos pacientes y una lista de cinco casos.",
+          "personajes": [
+           {
+            "id": "v",
+            "nombre": "Valentina",
+            "rol": "Visitadora médica",
+            "lado": "visitador"
+           },
+           {
+            "id": "m",
+            "nombre": "Doctora Restrepo",
+            "rol": "Médica internista",
+            "lado": "cliente"
+           }
+          ],
+          "turnos": [
+           {
+            "quien": "m",
+            "texto": "Hoy tengo cinco casos para LIRATIDA®. Dígame en cuáles sí y en cuáles no.",
+            "paso": "Ruta del paciente"
+           },
+           {
+            "quien": "m",
+            "texto": "Don Álvaro tiene 56 años y es vigilante nocturno. Diabetes tipo 2, metformina y glibenclamida, hemoglobina glicosilada de 8,4. Come a cualquier hora.",
+            "paso": "Paciente 1"
+           },
+           {
+            "quien": "v",
+            "texto": "Doctora, es un adulto con diabetes tipo 2 que no logra el control con metformina y una sulfonilurea. Se inicia con 0,6 mg una vez al día, a la hora que él elija. Como toma glibenclamida, considere reducir su dosis para disminuir el riesgo de hipoglucemia.",
+            "paso": "Paciente 1",
+            "claves": [
+             "EF-01",
+             "UP-04",
+             "UP-15"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "Doña Inés tiene 78 años, hipertensión y un IMC de 33. Quiere bajar de peso.",
+            "paso": "Paciente 2"
+           },
+           {
+            "decision": {
+             "pregunta": "¿Qué responde Valentina sobre doña Inés?",
+             "opciones": [
+              {
+               "texto": "Lee la UP-11: desde los 65 no hay ajuste por edad; en 75 o más no están determinadas la seguridad y la eficacia, y en manejo del peso no se recomienda.",
+               "correcta": true,
+               "retro": "Correcto. No se busca la forma de que encaje."
+              },
+              {
+               "texto": "Que con el IMC de 33 cumple la indicación de peso y puede iniciar.",
+               "correcta": false,
+               "retro": "No. La edad cambia la respuesta: en 75 años o más no se recomienda en manejo del peso."
+              },
+              {
+               "texto": "Que se inicie con media dosis por la edad.",
+               "correcta": false,
+               "retro": "No. No hay un esquema reducido por edad en la información para prescribir."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "Desde los 65 años no hay ajuste por edad. En 75 años o más, la seguridad y la eficacia no están determinadas. En manejo del peso no se recomienda.",
+            "paso": "Paciente 2",
+            "claves": [
+             "UP-11"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "Tengo una paciente de 26 años, IMC de 25. Quiere bajar cinco kilos para su matrimonio en marzo.",
+            "paso": "Paciente 3"
+           },
+           {
+            "quien": "v",
+            "texto": "Doctora, la indicación es el manejo crónico del peso en adultos con IMC de 30 o más, o de 27 con una comorbilidad. Fuera de esos criterios no está indicada, y no puedo orientarle sobre ese uso.",
+            "paso": "Paciente 3",
+            "claves": [
+             "M-02",
+             "EF-03"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "Don Hernán tiene 61 años, diabetes tipo 2 y un IMC de 35. Ya tuvo un infarto hace dos años.",
+            "paso": "Paciente 4"
+           },
+           {
+            "quien": "v",
+            "texto": "Cumple las dos indicaciones. En diabetes tipo 2 el tope es 1,8 mg al día. En manejo del peso se sube cada semana hasta 3,0 mg desde la semana 5. Es la misma pluma: le pido que escriba en la fórmula la indicación y la dosis.",
+            "paso": "Paciente 4",
+            "claves": [
+             "UP-04",
+             "UP-05",
+             "SG-03"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "Este último me preocupa. Diabetes tipo 2, 64 años, filtración de 38. ¿Hasta cuánto la puedo usar?",
+            "paso": "Paciente 5"
+           },
+           {
+            "decision": {
+             "pregunta": "¿Qué responde Valentina sobre la función renal?",
+             "opciones": [
+              {
+               "texto": "Lee la UP-08 completa: en diabetes tipo 2, sin ajuste en insuficiencia renal leve, moderada o grave; no se recomienda en etapa terminal.",
+               "correcta": true,
+               "retro": "Correcto. La frase completa, sin cifras que la ficha no trae."
+              },
+              {
+               "texto": "Que protege el riñón, así que es una buena opción para él.",
+               "correcta": false,
+               "retro": "No. «Protege el riñón» no es un claim autorizado."
+              },
+              {
+               "texto": "Que con 38 hay que bajar la dosis a la mitad.",
+               "correcta": false,
+               "retro": "No. No hay ajuste en insuficiencia renal leve, moderada o grave en diabetes tipo 2."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "En diabetes tipo 2, sin ajuste de dosis en insuficiencia renal leve, moderada o grave. No se recomienda en enfermedad renal en etapa terminal.",
+            "paso": "Paciente 5",
+            "claves": [
+             "UP-08"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "Empiezo con don Álvaro esta semana.",
+            "paso": "Cerrar"
+           },
+           {
+            "quien": "v",
+            "texto": "Por favor, que la fórmula diga LIRATIDA®, pluma de 18 mg en 3 mL, indicación diabetes tipo 2, inicio con 0,6 mg y el escalamiento. Para el primer mes es una pluma. Y las agujas para pluma, que no vienen en la caja.",
+            "paso": "Cerrar",
+            "claves": [
+             "FD-01"
+            ],
+            "muestra": "Información para prescribir y tríptico para el consultorio"
+           }
+          ],
+          "cierre": "Cinco pacientes, cinco respuestas de la matriz. Dos sí, dos no y uno con la frase renal completa. Y una fórmula que no deja dudas en la farmacia."
+         }
         ],
         "referencias": [
          {
@@ -9152,6 +9620,162 @@
          "escalamiento",
          "liratida"
         ],
+        "dialogos": [
+         {
+          "despuesDe": 0,
+          "titulo": "Siete minutos con la doctora Salazar, endocrinóloga",
+          "escena": "Clínica en Bogotá. La doctora Salazar conoce la liraglutida desde hace años y no tiene paciencia para los folletos. Santiago entra con la ficha comercial cerrada.",
+          "personajes": [
+           {
+            "id": "v",
+            "nombre": "Santiago",
+            "rol": "Visitador médico",
+            "lado": "visitador"
+           },
+           {
+            "id": "m",
+            "nombre": "Doctora Salazar",
+            "rol": "Endocrinóloga",
+            "lado": "cliente"
+           }
+          ],
+          "turnos": [
+           {
+            "quien": "m",
+            "texto": "Ya conozco la molécula. Dígame qué tiene de nuevo la suya, y no me lea el folleto.",
+            "paso": "Abrir"
+           },
+           {
+            "quien": "v",
+            "texto": "Doctora, LIRATIDA® tiene dos estudios propios en diabetes tipo 2. En bioequivalencia, en 36 voluntarios sanos, los intervalos de Cmáx y AUC frente a la liraglutida de referencia quedaron dentro de 0,80 a 1,25. En el fase III de 26 semanas, en 524 adultos, la reducción de HbA1c fue equivalente: menos 1,56 % en ambos grupos.",
+            "paso": "Presentar",
+            "claves": [
+             "EF-05",
+             "EF-07"
+            ]
+           },
+           {
+            "quien": "v",
+            "texto": "LEADER y SCALE se hicieron con la liraglutida del producto de referencia, no con LIRATIDA®.",
+            "paso": "Presentar",
+            "nota": "Esta frase, dicha al principio, le da credibilidad al resto de la visita."
+           },
+           {
+            "quien": "m",
+            "texto": "Entonces es intercambiable.",
+            "paso": "Resolver objeciones"
+           },
+           {
+            "decision": {
+             "pregunta": "¿Qué responde Santiago?",
+             "opciones": [
+              {
+               "texto": "Que la intercambiabilidad no la define Pharmarket, y repite lo que muestran sus estudios: bioequivalencia en sanos y equivalencia en HbA1c.",
+               "correcta": true,
+               "retro": "Correcto. Nunca «igual», «idéntico» ni «biosimilar»."
+              },
+              {
+               "texto": "Que sí, porque los estudios lo demuestran.",
+               "correcta": false,
+               "retro": "No. Los estudios muestran equivalencia en HbA1c, no intercambiabilidad. Esa no la define Pharmarket."
+              },
+              {
+               "texto": "Que es un biosimilar, así que se puede cambiar sin problema.",
+               "correcta": false,
+               "retro": "No. «Biosimilar intercambiable» está en la lista roja."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "La intercambiabilidad no la define Pharmarket, doctora. Lo que le puedo decir es lo que muestran nuestros estudios: bioequivalencia en sanos y equivalencia en HbA1c a 26 semanas.",
+            "paso": "Resolver objeciones",
+            "claves": [
+             "M-04"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "Muéstreme LEADER.",
+            "paso": "Presentar"
+           },
+           {
+            "quien": "v",
+            "texto": "En adultos con diabetes tipo 2 y alto riesgo cardiovascular, LIRATIDA® está indicada para reducir el riesgo de muerte cardiovascular, como complemento de otras medidas. No se ha demostrado eficacia para reducir el infarto no fatal ni el ACV no fatal. LEADER, con la liraglutida del producto de referencia: 9.340 adultos, mediana de 3,5 años, HR de 0,78 en muerte cardiovascular.",
+            "paso": "Presentar",
+            "claves": [
+             "EF-02",
+             "EM-01"
+            ],
+            "muestra": "Ficha comercial, página de riesgo cardiovascular"
+           },
+           {
+            "quien": "m",
+            "texto": "¿Y los anticuerpos? Es un biológico.",
+            "paso": "Resolver objeciones"
+           },
+           {
+            "quien": "v",
+            "texto": "En el fase III propio, el 62,6 % desarrolló anticuerpos frente al 56,9 % con la liraglutida de referencia, sin impacto significativo en la eficacia. Se vigila en farmacovigilancia.",
+            "paso": "Resolver objeciones",
+            "claves": [
+             "SG-07"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "¿Y para hígado graso? Tengo pacientes con esteatosis que se beneficiarían.",
+            "paso": "Fuera de la matriz"
+           },
+           {
+            "decision": {
+             "pregunta": "La pregunta no está en la matriz. ¿Qué hace Santiago?",
+             "opciones": [
+              {
+               "texto": "Dice que no es una indicación de LIRATIDA®, que no puede orientar ese uso, y anota la pregunta textual para Dirección Médica, que responde por escrito.",
+               "correcta": true,
+               "retro": "Correcto. Si la pregunta no está en el diálogo ni en el guion, no se improvisa."
+              },
+              {
+               "texto": "Le cuenta un estudio de liraglutida en hígado graso que leyó.",
+               "correcta": false,
+               "retro": "No. Es promoción fuera de la indicación, aunque el estudio exista."
+              },
+              {
+               "texto": "Le dice que probablemente sí sirve por la pérdida de peso.",
+               "correcta": false,
+               "retro": "No. Es una opinión sobre un uso no aprobado."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "Doctora, el hígado graso no es una indicación de LIRATIDA®, y no le puedo orientar sobre ese uso. Si quiere información científica, anoto su pregunta tal como me la hizo y la envío a Dirección Médica, que le responde por escrito.",
+            "paso": "Fuera de la matriz",
+            "claves": [
+             "M-02"
+            ],
+            "nota": "Santiago anota la pregunta textual, con fecha, y la envía ese mismo día."
+           },
+           {
+            "quien": "m",
+            "texto": "Tengo un hombre de 49 años con diabetes y enfermedad coronaria que voy a intensificar después de la metformina.",
+            "paso": "Cerrar"
+           },
+           {
+            "quien": "v",
+            "texto": "Le dejo la información para prescribir. Para ese paciente se inicia con 0,6 mg y, tras al menos una semana, 1,2 mg. Vuelvo en dos semanas.",
+            "paso": "Cerrar",
+            "claves": [
+             "UP-04"
+            ]
+           }
+          ],
+          "cierre": "Con la especialista, la credibilidad viene de separar lo propio de lo de la molécula y de no improvisar cuando la pregunta sale de la matriz."
+         }
+        ],
         "referencias": [
          {
           "cita": "Pharmarket AI S.A.S. LIRATIDA®. Diálogo de visita médica, PM-CO-000016, versión 2.0 [documento interno de entrenamiento]. Medellín: Pharmarket; diciembre de 2026.",
@@ -9550,6 +10174,39 @@
        }
       },
       {
+       "type": "archivos",
+       "data": {
+        "title": "Kit de salida de campo: la visita en seis pasos",
+        "items": [
+         {
+          "archivo": "dialogo-visita",
+          "label": "Diálogo de visita médica, PM-CO-000016",
+          "description": "Uso interno: para ensayar la visita. No se muestra al médico."
+         },
+         {
+          "archivo": "ficha-comercial-completa",
+          "label": "Ficha comercial completa, PM-CO-000001, versión 2.0",
+          "description": "Se muestra en consulta y se deja impresa. Nunca por WhatsApp ni redes."
+         },
+         {
+          "archivo": "ficha-resumida",
+          "label": "Ficha resumida de LIRATIDA® (4 páginas)",
+          "description": "Para la visita corta. Se muestra y se deja impresa."
+         },
+         {
+          "archivo": "triptico",
+          "label": "Tríptico de LIRATIDA®",
+          "description": "Se deja en el consultorio. No se entrega a pacientes."
+         },
+         {
+          "archivo": "ficha-tecnica",
+          "label": "Información para prescribir (ficha técnica)",
+          "description": "Se entrega en cada presentación del producto."
+         }
+        ]
+       }
+      },
+      {
        "type": "experiencia",
        "data": {
         "duracion": 35,
@@ -9922,6 +10579,229 @@
           "texto": "Repasa qué datos tomar cuando el médico cuenta un evento adverso al final de la visita.",
           "boton": "Leer el artículo",
           "ruta": "/articulos/farmacovigilancia-reporte-ram-paso-a-paso"
+         }
+        ],
+        "dialogos": [
+         {
+          "despuesDe": 0,
+          "titulo": "La visita completa a la doctora Restrepo, en seis pasos",
+          "codigo": "PM-CO-000016 · versión 2.0",
+          "escena": "Consultorio de medicina interna en Medellín. Es la primera visita de Laura a la doctora Restrepo. Tiene entre cinco y siete minutos. La meta: que la doctora nombre un paciente concreto y decida iniciarlo con 0,6 mg al día.",
+          "personajes": [
+           {
+            "id": "v",
+            "nombre": "Laura Montoya",
+            "rol": "Visitadora médica de Pharmarket",
+            "lado": "visitador"
+           },
+           {
+            "id": "m",
+            "nombre": "Doctora Restrepo",
+            "rol": "Médica internista",
+            "lado": "cliente"
+           }
+          ],
+          "turnos": [
+           {
+            "quien": "v",
+            "texto": "Antes de entrar repaso cuatro cosas. Qué antidiabéticos formula la doctora, a quién deriva el manejo del peso, qué compromiso voy a pedir en una frase y qué llevo. Tengo la ficha comercial abierta en la página que voy a mostrar primero, el tríptico, la guía rápida y la información para prescribir.",
+            "paso": "Prepararse",
+            "muestra": "Ficha comercial PM-CO-000001, abierta en su primera página",
+            "nota": "Esto lo piensa Laura en la sala de espera. No se dice en la consulta."
+           },
+           {
+            "quien": "v",
+            "texto": "Buenos días, doctora Restrepo. Soy Laura Montoya, visitadora médica de Pharmarket. Le tomo cinco minutos para contarle de LIRATIDA®, liraglutida una vez al día, para sus pacientes adultos con diabetes tipo 2 y para manejo crónico del peso.",
+            "paso": "Abrir"
+           },
+           {
+            "quien": "v",
+            "texto": "Antes de mostrarle nada, cuénteme: ¿cuántos de sus pacientes con diabetes no llegan a la meta, aun con dieta y metformina?",
+            "paso": "Abrir",
+            "nota": "Todavía no se abre la ficha. La primera pregunta es sobre sus pacientes, no sobre el producto."
+           },
+           {
+            "quien": "m",
+            "texto": "Tengo muchos que no llegan. Les subo la metformina, les agrego glibenclamida y nada.",
+            "paso": "Sondear"
+           },
+           {
+            "quien": "v",
+            "texto": "¿Y qué cree que está fallando, doctora: el esquema o la rutina del paciente?",
+            "paso": "Sondear"
+           },
+           {
+            "quien": "m",
+            "texto": "La rutina. Trabajan por turnos, comen a cualquier hora, se les olvida la pastilla de la noche.",
+            "paso": "Sondear"
+           },
+           {
+            "decision": {
+             "pregunta": "La doctora dice que falla la rutina. ¿Con qué argumento sigue Laura?",
+             "opciones": [
+              {
+               "texto": "Con el argumento 01: una aplicación al día, a cualquier hora, con o sin comidas.",
+               "correcta": true,
+               "retro": "Correcto. El sondeo abrió la rutina, y el argumento 01 responde a eso con UP-01."
+              },
+              {
+               "texto": "Con el riesgo cardiovascular, porque es el argumento más fuerte.",
+               "correcta": false,
+               "retro": "No. Se presenta solo el argumento que abrió el sondeo. La doctora habló de horarios, no de riesgo."
+              },
+              {
+               "texto": "Con los cuatro argumentos, para que la doctora tenga todo.",
+               "correcta": false,
+               "retro": "No. Cuatro argumentos sin pedirlos alargan la visita y diluyen el que importa."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "Doctora, LIRATIDA® se aplica una vez al día, a cualquier hora del día, con o sin comidas. Es subcutánea, en abdomen, muslo o parte superior del brazo, y se rota el sitio.",
+            "paso": "Presentar",
+            "claves": [
+             "UP-01",
+             "UP-14"
+            ],
+            "muestra": "Ficha comercial, página «Un momento al día»"
+           },
+           {
+            "quien": "v",
+            "texto": "¿Ese paciente que trabaja por turnos podría acomodarse a una aplicación diaria?",
+            "paso": "Presentar"
+           },
+           {
+            "quien": "m",
+            "texto": "Puede ser. ¿Y cómo se dosifica? ¿Es igual para el peso?",
+            "paso": "Presentar"
+           },
+           {
+            "quien": "v",
+            "texto": "La misma pluma de 18 mg en 3 mL sirve para las dos indicaciones, con esquemas distintos. En diabetes tipo 2 se inicia con 0,6 mg; tras al menos una semana pasa a 1,2 mg y, según respuesta, hasta 1,8 mg, que es el tope. En manejo del peso sube 0,6 mg cada semana hasta 3,0 mg desde la semana 5.",
+            "paso": "Presentar",
+            "claves": [
+             "FD-08",
+             "UP-04",
+             "UP-05"
+            ],
+            "muestra": "Ficha comercial, página «Dos esquemas, una pluma»"
+           },
+           {
+            "quien": "v",
+            "texto": "Por seguridad, en la fórmula escriba siempre la indicación y la dosis. Así la farmacia y el paciente no confunden los dos topes.",
+            "paso": "Presentar",
+            "claves": [
+             "SG-03"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "Yo prefiero el Ozempic, que es semanal.",
+            "paso": "Resolver objeciones"
+           },
+           {
+            "decision": {
+             "pregunta": "¿Qué responde Laura a la preferencia por el semanal?",
+             "opciones": [
+              {
+               "texto": "Que LIRATIDA® es otro principio activo, que no hay estudios que la comparen y por eso no compara; y vuelve a la aplicación diaria.",
+               "correcta": true,
+               "retro": "Correcto. Es la M-03 seguida de UP-01, y termina con una pregunta que regresa al paciente."
+              },
+              {
+               "texto": "Que la diaria es mejor porque permite ajustar la dosis cada día.",
+               "correcta": false,
+               "retro": "No. «Mejor» es una comparación sin estudio. Está en la lista roja."
+              },
+              {
+               "texto": "Que LIRATIDA® es más económica por día de tratamiento.",
+               "correcta": false,
+               "retro": "No. El precio no se dice ni se compara. Es la M-13 y lo informa el área comercial por escrito."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "Entiendo, doctora. LIRATIDA® es liraglutida, un principio activo distinto, con sus propias indicaciones y posología. No tenemos estudios que la comparen con otros principios activos, por eso no hago comparaciones. Lo que dice su registro es esto: una aplicación al día, a cualquier hora, con o sin comidas.",
+            "paso": "Resolver objeciones",
+            "claves": [
+             "M-03",
+             "UP-01"
+            ]
+           },
+           {
+            "quien": "v",
+            "texto": "Doctora, ¿quién es el primer paciente que se le viene a la mente para LIRATIDA®?",
+            "paso": "Cerrar"
+           },
+           {
+            "quien": "m",
+            "texto": "Un señor de 56 años con diabetes, vigilante nocturno, con metformina y glibenclamida. Tiene una hemoglobina glicosilada de 8,4.",
+            "paso": "Cerrar"
+           },
+           {
+            "decision": {
+             "pregunta": "La doctora nombró al paciente. ¿Qué no puede faltar en lo que dice Laura ahora?",
+             "opciones": [
+              {
+               "texto": "El esquema de inicio y que, por la glibenclamida, considere reducir su dosis para disminuir el riesgo de hipoglucemia.",
+               "correcta": true,
+               "retro": "Correcto. Con una sulfonilurea en la lista, la UP-15 se dice siempre."
+              },
+              {
+               "texto": "Que el paciente va a bajar de peso con el tratamiento.",
+               "correcta": false,
+               "retro": "No. Es un paciente con diabetes tipo 2 y no se promete pérdida de peso."
+              },
+              {
+               "texto": "Que puede suspender la glibenclamida porque LIRATIDA® la reemplaza.",
+               "correcta": false,
+               "retro": "No. La decisión es de la médica, y la respuesta autorizada habla de reducir la dosis, no de suspender."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "En diabetes tipo 2 se inicia con 0,6 mg una vez al día, a la hora que él elija, y tras al menos una semana pasa a 1,2 mg. Como toma glibenclamida, considere reducir su dosis para disminuir el riesgo de hipoglucemia. En la fórmula, por favor, escriba la indicación, la dosis, el número de plumas y las agujas.",
+            "paso": "Cerrar",
+            "claves": [
+             "UP-04",
+             "UP-15",
+             "FD-01"
+            ]
+           },
+           {
+            "quien": "v",
+            "texto": "Antes de irme, la información de seguridad: está contraindicada con antecedente personal o familiar de carcinoma medular de tiroides o NEM 2. Ante sospecha de pancreatitis se suspende y, si se confirma, no se reinicia.",
+            "paso": "Cerrar",
+            "claves": [
+             "SG-01",
+             "SG-02"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "Lo veo el jueves.",
+            "paso": "Cerrar"
+           },
+           {
+            "quien": "v",
+            "texto": "Le dejo la información para prescribir y el tríptico para su consultorio. Vuelvo en dos semanas y me cuenta cómo le fue.",
+            "paso": "Cerrar",
+            "muestra": "Información para prescribir y tríptico, que se dejan en el consultorio"
+           },
+           {
+            "quien": "v",
+            "texto": "Registro hoy mismo: doctora Restrepo, paciente de 56 años con diabetes tipo 2, inicio con 0,6 mg, objeción del semanal resuelta con M-03, tríptico entregado y seguimiento en dos semanas.",
+            "paso": "Registrar",
+            "nota": "Si la médica cuenta un efecto no deseado, el caso va a Farmacovigilancia ese mismo día."
+           }
+          ],
+          "cierre": "Seis pasos y un compromiso: un paciente con nombre, una dosis de inicio y una fecha de seguimiento. Sin comparaciones, sin precio y con la seguridad al final."
          }
         ],
         "referencias": [
@@ -10302,6 +11182,182 @@
           "texto": "Resuelve un caso de diabetes tipo 2 para que tu cierre siempre termine en un paciente concreto.",
           "boton": "Resolver el caso",
           "ruta": "/casos-clinicos/diabetes-tipo-2"
+         }
+        ],
+        "dialogos": [
+         {
+          "despuesDe": 1,
+          "titulo": "Ronda de objeciones con el doctor Mejía",
+          "codigo": "Guion de respuestas autorizadas P-04",
+          "escena": "El doctor Mejía, médico general de un programa de crónicos en Barranquilla, conoce el producto y quiere probar a Santiago. En cinco minutos le lanza las objeciones que más se oyen en el campo.",
+          "personajes": [
+           {
+            "id": "v",
+            "nombre": "Santiago",
+            "rol": "Visitador médico",
+            "lado": "visitador"
+           },
+           {
+            "id": "m",
+            "nombre": "Doctor Mejía",
+            "rol": "Médico general",
+            "lado": "cliente"
+           }
+          ],
+          "turnos": [
+           {
+            "quien": "m",
+            "texto": "Con los GLP-1 todos vomitan y lo dejan.",
+            "paso": "Clínica"
+           },
+           {
+            "quien": "v",
+            "texto": "Las reacciones más frecuentes son gastrointestinales: náuseas, diarrea, vómito y estreñimiento. En el fase III propio, la suspensión por eventos adversos fue de 4,2 % con LIRATIDA® frente a 3,8 % con la liraglutida de referencia. Por eso el esquema empieza en 0,6 mg y sube semana a semana.",
+            "paso": "Clínica",
+            "claves": [
+             "SG-04",
+             "SG-07",
+             "UP-04"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "Mis pacientes le tienen pánico a la aguja.",
+            "paso": "Uso"
+           },
+           {
+            "decision": {
+             "pregunta": "¿Qué responde Santiago al miedo a la aguja?",
+             "opciones": [
+              {
+               "texto": "Que es una pluma precargada, bajo la piel; que se enseña en consulta con la guía rápida y que las agujas se formulan porque no vienen en la caja.",
+               "correcta": true,
+               "retro": "Correcto. UP-14 y FD-01, con la guía rápida como apoyo."
+              },
+              {
+               "texto": "Que la aguja es tan delgada que no duele.",
+               "correcta": false,
+               "retro": "No. Es una promesa sobre la experiencia del paciente que la información para prescribir no hace."
+              },
+              {
+               "texto": "Que le puede enviar al paciente un video de la técnica por WhatsApp.",
+               "correcta": false,
+               "retro": "No. Nada de LIRATIDA® se envía por mensajería, y las piezas para prescriptores no van al paciente."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "Lo entiendo, doctor. Es una pluma precargada, bajo la piel, en abdomen, muslo o brazo. Se le enseña en la consulta con la guía rápida y el químico farmacéutico refuerza la técnica al dispensar. Recuerde formular las agujas: no vienen en la caja.",
+            "paso": "Uso",
+            "claves": [
+             "UP-14",
+             "FD-01"
+            ],
+            "muestra": "Guía rápida de medicina general PM-CO-000005"
+           },
+           {
+            "quien": "m",
+            "texto": "¿La puedo poner junto con la insulina en la misma jeringa?",
+            "paso": "Uso"
+           },
+           {
+            "quien": "v",
+            "texto": "No, doctor. No se mezcla con otros inyectables, como la insulina, ni se combina con otros agonistas del receptor de GLP-1. Son dos aplicaciones separadas.",
+            "paso": "Uso",
+            "claves": [
+             "UP-16"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "¿Esto es lo mismo que el Saxenda o el Victoza?",
+            "paso": "Clínica"
+           },
+           {
+            "decision": {
+             "pregunta": "¿Qué responde Santiago cuando el médico nombra las marcas de referencia?",
+             "opciones": [
+              {
+               "texto": "Que LIRATIDA® es un biológico de Pharmarket con estudios propios, da el dato del fase III y aclara que la intercambiabilidad no la define Pharmarket.",
+               "correcta": true,
+               "retro": "Correcto. M-04 con EF-05 y EF-07, sin «igual», sin «idéntico» y sin decir «sí»."
+              },
+              {
+               "texto": "Que sí, que es la misma molécula a menor precio.",
+               "correcta": false,
+               "retro": "No. «Lo mismo» y el precio están en la lista roja."
+              },
+              {
+               "texto": "Que es un biosimilar intercambiable.",
+               "correcta": false,
+               "retro": "No. La intercambiabilidad no la define Pharmarket y no se afirma."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "LIRATIDA® es un medicamento biológico de Pharmarket. En su estudio fase III de 26 semanas en 524 adultos con diabetes tipo 2, la reducción de HbA1c fue equivalente a la de la liraglutida de referencia: menos 1,56 % en ambos grupos. La intercambiabilidad no la define Pharmarket.",
+            "paso": "Clínica",
+            "claves": [
+             "M-04",
+             "EF-05",
+             "EF-07"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "¿Cuánto vale? ¿Y la cubre la EPS?",
+            "paso": "Acceso"
+           },
+           {
+            "quien": "v",
+            "texto": "El precio lo informa el área comercial por escrito a su institución, y no hago comparaciones de precio. Sobre la EPS, la forma de acceso depende de la indicación y de cómo está clasificado el producto en el plan de beneficios de la EPS de su paciente. Le traigo la respuesta escrita en la próxima visita.",
+            "paso": "Acceso",
+            "claves": [
+             "M-13",
+             "M-12"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "¿Me deja muestras? ¿Me patrocinan el congreso de diciembre?",
+            "paso": "Acceso"
+           },
+           {
+            "decision": {
+             "pregunta": "¿Qué responde Santiago a la pregunta por muestras y patrocinio?",
+             "opciones": [
+              {
+               "texto": "Que muestras y apoyo a educación médica se entregan solo dentro del programa formal de Pharmarket, con soporte escrito y reporte de transferencias de valor.",
+               "correcta": true,
+               "retro": "Correcto. Es la M-14, que se apoya en la Ley 1438 de 2011, artículo 106."
+              },
+              {
+               "texto": "Que le consigue el patrocinio si formula tres pacientes este mes.",
+               "correcta": false,
+               "retro": "No. Es un incentivo por formular, una de las cuatro prácticas prohibidas del plan."
+              },
+              {
+               "texto": "Que le deja unas muestras del carro sin registrarlas.",
+               "correcta": false,
+               "retro": "No. Toda muestra va dentro del programa formal y con soporte."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "Las muestras médicas y el apoyo a educación médica se entregan solo dentro del programa formal de Pharmarket, con soporte escrito y el reporte de transferencias de valor que exige la norma. No puedo ofrecerle nada por fuera de ese programa.",
+            "paso": "Acceso",
+            "claves": [
+             "M-14"
+            ]
+           }
+          ],
+          "cierre": "Cada objeción tiene su respuesta en el guion. Reconoce, responde con el dato y su código, y termina con una pregunta que vuelva al paciente."
          }
         ],
         "referencias": [
@@ -10857,6 +11913,39 @@
        }
       },
       {
+       "type": "archivos",
+       "data": {
+        "title": "Kit de salida de campo: médico general y servicio farmacéutico",
+        "items": [
+         {
+          "archivo": "ficha-comercial-completa",
+          "label": "Ficha comercial completa, PM-CO-000001, versión 2.0",
+          "description": "Se muestra en consulta y se deja impresa. Nunca por WhatsApp ni redes."
+         },
+         {
+          "archivo": "ficha-resumida",
+          "label": "Ficha resumida de LIRATIDA® (4 páginas)",
+          "description": "Para la visita corta. Se muestra y se deja impresa."
+         },
+         {
+          "archivo": "triptico",
+          "label": "Tríptico de LIRATIDA®",
+          "description": "Se deja en el consultorio. No se entrega a pacientes."
+         },
+         {
+          "archivo": "ficha-tecnica",
+          "label": "Información para prescribir (ficha técnica)",
+          "description": "Se entrega en cada presentación del producto."
+         },
+         {
+          "archivo": "cartilla-cadena-frio",
+          "label": "Cartilla de cadena de frío y logística",
+          "description": "Uso interno: qué hacer ante una excursión de temperatura."
+         }
+        ]
+       }
+      },
+      {
        "type": "experiencia",
        "data": {
         "duracion": 40,
@@ -11399,6 +12488,281 @@
          "farmacovigilancia",
          "liratida"
         ],
+        "dialogos": [
+         {
+          "despuesDe": 0,
+          "titulo": "Cinco minutos con el doctor Gómez",
+          "escena": "Martes, ocho de la mañana. IPS de primer nivel en Cali, programa de crónicos de una EPS grande. El doctor Gómez sale al pasillo con el café en la mano y 28 pacientes en la agenda.",
+          "personajes": [
+           {
+            "id": "v",
+            "nombre": "Mateo",
+            "rol": "Visitador médico",
+            "lado": "visitador"
+           },
+           {
+            "id": "m",
+            "nombre": "Doctor Gómez",
+            "rol": "Médico general",
+            "lado": "cliente"
+           }
+          ],
+          "turnos": [
+           {
+            "quien": "m",
+            "texto": "Tengo cinco minutos, Mateo.",
+            "paso": "Abrir"
+           },
+           {
+            "quien": "v",
+            "texto": "Buenos días, doctor. Le cuento de LIRATIDA®, liraglutida una vez al día, para adultos con diabetes tipo 2 y para manejo crónico del peso. Antes, una pregunta: ¿cuántos de sus pacientes del programa no llegan a la meta con metformina?",
+            "paso": "Abrir"
+           },
+           {
+            "quien": "m",
+            "texto": "Muchos. Les subo la metformina, les agrego glibenclamida, y la hemoglobina glicosilada no baja de 8.",
+            "paso": "Sondear"
+           },
+           {
+            "quien": "v",
+            "texto": "¿Qué cree que falla, el esquema o la rutina?",
+            "paso": "Sondear"
+           },
+           {
+            "quien": "m",
+            "texto": "La rutina. Son celadores, conductores, gente que trabaja de noche.",
+            "paso": "Sondear"
+           },
+           {
+            "quien": "v",
+            "texto": "Para ese paciente: una aplicación al día, a cualquier hora del día, con o sin comidas. Se inicia con 0,6 mg. Tras al menos una semana pasa a 1,2 mg y, según la respuesta, puede llegar a 1,8 mg, que es el tope en diabetes.",
+            "paso": "Presentar",
+            "claves": [
+             "UP-01",
+             "UP-04"
+            ],
+            "muestra": "Guía rápida de medicina general, página del esquema"
+           },
+           {
+            "quien": "m",
+            "texto": "Todo muy bonito, pero ¿eso lo cubre la EPS? Mis pacientes no lo pueden comprar.",
+            "paso": "Resolver objeciones"
+           },
+           {
+            "decision": {
+             "pregunta": "¿Qué responde Mateo a la pregunta por la EPS?",
+             "opciones": [
+              {
+               "texto": "Que la forma de acceso depende de la indicación y del plan de beneficios de la EPS, y que el área comercial le confirma por escrito la ruta para la IPS.",
+               "correcta": true,
+               "retro": "Correcto. Es la M-12 completa, con el compromiso de traer la respuesta escrita."
+              },
+              {
+               "texto": "Que sí, porque la diabetes tipo 2 la cubre la UPC.",
+               "correcta": false,
+               "retro": "No. La ruta de cada institución la confirma el área comercial. El visitador no promete cobertura."
+              },
+              {
+               "texto": "Que eso lo tiene que averiguar el paciente con su EPS.",
+               "correcta": false,
+               "retro": "No. El guion tiene una respuesta y un compromiso de seguimiento."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "Doctor, la forma de acceso depende de la indicación y de cómo está clasificado el producto en el plan de beneficios de la EPS de su paciente. El área comercial le confirma por escrito la ruta para esta IPS. Yo le traigo esa respuesta en la próxima visita.",
+            "paso": "Resolver objeciones",
+            "claves": [
+             "M-12"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "¿Y cuánto vale, más o menos?",
+            "paso": "Resolver objeciones"
+           },
+           {
+            "quien": "v",
+            "texto": "El precio lo informa el área comercial por escrito a su institución. No hago comparaciones de precio con otros medicamentos. Si me autoriza, pido que se lo envíen esta semana.",
+            "paso": "Resolver objeciones",
+            "claves": [
+             "M-13"
+            ],
+            "nota": "Mateo anota la EPS del programa y envía la solicitud al área comercial ese mismo día."
+           },
+           {
+            "quien": "m",
+            "texto": "Mándeme la ficha por WhatsApp, que el papel se me pierde.",
+            "paso": "Resolver objeciones"
+           },
+           {
+            "decision": {
+             "pregunta": "El doctor saca el celular. ¿Qué hace Mateo?",
+             "opciones": [
+              {
+               "texto": "Le explica que no puede enviar información del producto por mensajería, le deja la guía rápida impresa y le ofrece la plataforma con clave.",
+               "correcta": true,
+               "retro": "Correcto. El Decreto 334 de 2022 prohíbe la publicidad de medicamentos con fórmula en mensajería y redes."
+              },
+              {
+               "texto": "Se la envía, porque el médico es un profesional facultado para prescribir.",
+               "correcta": false,
+               "retro": "No. La regla es por el canal, no por quién la recibe. WhatsApp siempre está tachado en el sello."
+              },
+              {
+               "texto": "Le envía solo una foto de la página del esquema.",
+               "correcta": false,
+               "retro": "No. Una foto de la pieza también es contenido del producto por mensajería."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "Doctor, no puedo enviarle información del producto por mensajería. Le dejo la guía rápida impresa y la información para prescribir. Si la prefiere en digital, le ofrezco el acceso del médico a la plataforma con clave.",
+            "paso": "Resolver objeciones",
+            "muestra": "Guía rápida impresa e información para prescribir"
+           },
+           {
+            "quien": "v",
+            "texto": "¿Tiene un paciente del programa con diabetes fuera de meta y metformina para pensar en iniciar con 0,6 mg?",
+            "paso": "Cerrar"
+           },
+           {
+            "quien": "m",
+            "texto": "Sí, el señor que trabaja de celador. Lo veo el jueves.",
+            "paso": "Cerrar"
+           },
+           {
+            "quien": "v",
+            "texto": "Vuelvo en dos semanas y me cuenta cómo le fue.",
+            "paso": "Cerrar"
+           }
+          ],
+          "cierre": "Tres preguntas que llegan en casi todas las visitas, EPS, precio y WhatsApp, y ninguna se resolvió prometiendo. El cierre fue un paciente con nombre."
+         },
+         {
+          "despuesDe": 3,
+          "titulo": "La doctora Ríos: la misma pluma, la caja de la mañana y un evento adverso",
+          "escena": "Servicio farmacéutico de la misma IPS. La doctora Ríos, química farmacéutica, tiene una fórmula en la mano y una caja isotérmica que llegó en la mañana.",
+          "personajes": [
+           {
+            "id": "v",
+            "nombre": "Mateo",
+            "rol": "Visitador médico",
+            "lado": "visitador"
+           },
+           {
+            "id": "q",
+            "nombre": "Doctora Ríos",
+            "rol": "Química farmacéutica",
+            "lado": "cliente"
+           }
+          ],
+          "turnos": [
+           {
+            "quien": "q",
+            "texto": "Mateo, me llegan fórmulas de LIRATIDA® de 1,8 y de 3,0 mg. La pluma es la misma. ¿Cómo evito un error?",
+            "paso": "Dispensación"
+           },
+           {
+            "quien": "v",
+            "texto": "Doctora, los topes son distintos: 1,8 mg al día en diabetes tipo 2 y 3,0 mg al día en manejo del peso. Indicación y dosis en cada fórmula y en cada dispensación. Ante una fórmula que no permite saber la indicación o la dosis, se aplica su procedimiento de dispensación con el prescriptor.",
+            "paso": "Dispensación",
+            "claves": [
+             "SG-03"
+            ],
+            "muestra": "Ficha de manejo para farmacia PM-CO-000004"
+           },
+           {
+            "quien": "q",
+            "texto": "¿Tengo que anotar el lote en cada entrega?",
+            "paso": "Dispensación"
+           },
+           {
+            "quien": "v",
+            "texto": "Sí, doctora. En un biológico se registran el nombre comercial y el lote en cada dispensación. Así cualquier evento adverso o queja se rastrea hasta el lote.",
+            "paso": "Dispensación",
+            "claves": [
+             "SG-09"
+            ]
+           },
+           {
+            "quien": "q",
+            "texto": "Esta mañana llegó una caja isotérmica con uno de los indicadores activado. La guardé en la nevera con lo demás. Está sellada, así que sirve, ¿cierto?",
+            "paso": "Cadena de frío"
+           },
+           {
+            "decision": {
+             "pregunta": "¿Qué le responde Mateo sobre la caja con el indicador activado?",
+             "opciones": [
+              {
+               "texto": "Que no se dispensa hasta que decida la Dirección Técnica: separarla, rotularla, cuarentena refrigerada, anotar hora e indicador y reportarla hoy.",
+               "correcta": true,
+               "retro": "Correcto. El visitador no da tolerancias: decide la Dirección Técnica."
+              },
+              {
+               "texto": "Que si está sellada no pasa nada, porque la pluma aguanta unas horas fuera.",
+               "correcta": false,
+               "retro": "No. Es una tolerancia que la ficha no da. Nadie en campo decide si el producto sirve."
+              },
+              {
+               "texto": "Que la dispense primero, antes de que se dañe más.",
+               "correcta": false,
+               "retro": "No. Un producto con una excursión de temperatura no se dispensa sin la decisión de la Dirección Técnica."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "Doctora, ese producto no se puede dispensar hasta que decida la Dirección Técnica. Le pido que lo separe y lo rotule, que lo deje en cuarentena refrigerada y que anote la hora y el indicador. Repórtelo a su director técnico y a la Dirección Técnica de Pharmarket. Yo dejo constancia hoy.",
+            "paso": "Cadena de frío",
+            "claves": [
+             "FD-06"
+            ]
+           },
+           {
+            "quien": "q",
+            "texto": "Ah, y un paciente que empezó la semana pasada vino con dolor abdominal fuerte. Lo mandamos a urgencias.",
+            "paso": "Farmacovigilancia"
+           },
+           {
+            "decision": {
+             "pregunta": "¿Qué dice Mateo ante el dolor abdominal fuerte?",
+             "opciones": [
+              {
+               "texto": "Agradece, pide iniciales, edad, sexo, lote y fechas, y lo reporta hoy a Farmacovigilancia, sin opinar sobre la causa.",
+               "correcta": true,
+               "retro": "Correcto. Es la EA-03. El titular lo evalúa y lo reporta al INVIMA en su plazo."
+              },
+              {
+               "texto": "Que eso es normal al inicio y que el paciente siga con la dosis.",
+               "correcta": false,
+               "retro": "No. Nunca se opina sobre la causa ni se dice «es normal», «suspéndalo» o «siga»."
+              },
+              {
+               "texto": "Que espere a ver si se repite antes de reportarlo.",
+               "correcta": false,
+               "retro": "No. Toda mención de un efecto no deseado es un caso y se reporta el mismo día."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "Gracias por contarme. Como titular del registro, Pharmarket debe registrar este caso. ¿Me permite tomar las iniciales, la edad, el sexo, el lote, el evento y las fechas? Lo reporto hoy a Farmacovigilancia. Usted también puede reportarlo al INVIMA por eReporting.",
+            "paso": "Farmacovigilancia",
+            "claves": [
+             "EA-03"
+            ]
+           }
+          ],
+          "cierre": "Con la química farmacéutica se cuida la dispensación: la indicación y la dosis en cada fórmula, el lote en cada entrega, la cuarentena ante la duda y el reporte del mismo día."
+         }
+        ],
         "referencias": [
          {
           "cita": "Pharmarket AI S.A.S. LIRATIDA®. Diálogo de visita médica, PM-CO-000016, versión 2.0 [documento interno de entrenamiento]. Medellín: Pharmarket; diciembre de 2026.",
@@ -11821,6 +13185,34 @@
         "tone": "importante",
         "title": "Entrenamiento interno de Pharmarket · Consulta y práctica de esta clase",
         "html": "<p>LIRATIDA® se promueve solo ante profesionales facultados para prescribir y solo con las piezas aprobadas que encuentras en <a href=\"/aula/materiales\">Materiales de campo</a>. Antes de cada visita, revisa en el pie de la pieza su código, su versión y el número de registro sanitario INVIMA. Esta clase es formación del equipo: no se reenvía ni se muestra a médicos ni a pacientes.</p><p><strong>Para consultar y practicar mientras estudias:</strong></p><ul><li><a href=\"/aula/materiales\">Materiales de campo: las piezas aprobadas de LIRATIDA®</a></li><li><a href=\"/curso-de-publicidad-y-promocion-etica-de-medicamentos\">Curso de publicidad y promoción ética de medicamentos</a></li><li><a href=\"/curso-de-visita-medica-y-comunicacion-basada-en-evidencia\">Curso de visita médica y comunicación basada en evidencia</a></li></ul>"
+       }
+      },
+      {
+       "type": "archivos",
+       "data": {
+        "title": "Kit de salida de campo: las piezas vigentes",
+        "items": [
+         {
+          "archivo": "ficha-comercial-completa",
+          "label": "Ficha comercial completa, PM-CO-000001, versión 2.0",
+          "description": "Se muestra en consulta y se deja impresa. Nunca por WhatsApp ni redes."
+         },
+         {
+          "archivo": "ficha-resumida",
+          "label": "Ficha resumida de LIRATIDA® (4 páginas)",
+          "description": "Para la visita corta. Se muestra y se deja impresa."
+         },
+         {
+          "archivo": "triptico",
+          "label": "Tríptico de LIRATIDA®",
+          "description": "Se deja en el consultorio. No se entrega a pacientes."
+         },
+         {
+          "archivo": "ficha-tecnica",
+          "label": "Información para prescribir (ficha técnica)",
+          "description": "Se entrega en cada presentación del producto."
+         }
+        ]
        }
       },
       {
@@ -12394,6 +13786,39 @@
        }
       },
       {
+       "type": "archivos",
+       "data": {
+        "title": "Kit de salida de campo: las piezas frente al prescriptor",
+        "items": [
+         {
+          "archivo": "ficha-comercial-completa",
+          "label": "Ficha comercial completa, PM-CO-000001, versión 2.0",
+          "description": "Se muestra en consulta y se deja impresa. Nunca por WhatsApp ni redes."
+         },
+         {
+          "archivo": "ficha-resumida",
+          "label": "Ficha resumida de LIRATIDA® (4 páginas)",
+          "description": "Para la visita corta. Se muestra y se deja impresa."
+         },
+         {
+          "archivo": "triptico",
+          "label": "Tríptico de LIRATIDA®",
+          "description": "Se deja en el consultorio. No se entrega a pacientes."
+         },
+         {
+          "archivo": "ficha-tecnica",
+          "label": "Información para prescribir (ficha técnica)",
+          "description": "Se entrega en cada presentación del producto."
+         },
+         {
+          "archivo": "dialogo-visita",
+          "label": "Diálogo de visita médica, PM-CO-000016",
+          "description": "Uso interno: para ensayar la visita. No se muestra al médico."
+         }
+        ]
+       }
+      },
+      {
        "type": "experiencia",
        "data": {
         "duracion": 40,
@@ -12925,6 +14350,120 @@
          "piezas de visita",
          "procedimiento",
          "liratida"
+        ],
+        "dialogos": [
+         {
+          "despuesDe": 2,
+          "titulo": "La ficha comercial en la mano: qué página va con cada pregunta",
+          "escena": "El doctor Vargas, médico general en Bucaramanga, hace tres preguntas seguidas. Mateo no lee la ficha: la sostiene hacia el médico y señala la página que responde.",
+          "personajes": [
+           {
+            "id": "v",
+            "nombre": "Mateo",
+            "rol": "Visitador médico",
+            "lado": "visitador"
+           },
+           {
+            "id": "m",
+            "nombre": "Doctor Vargas",
+            "rol": "Médico general",
+            "lado": "cliente"
+           }
+          ],
+          "turnos": [
+           {
+            "quien": "m",
+            "texto": "¿Cada cuánto se pone y a qué hora?",
+            "paso": "Página 1"
+           },
+           {
+            "quien": "v",
+            "texto": "Una vez al día, a cualquier hora del día, con o sin comidas. Aquí está, doctor.",
+            "paso": "Página 1",
+            "claves": [
+             "UP-01"
+            ],
+            "muestra": "Ficha comercial, página «Un momento al día»",
+            "nota": "La pieza se sostiene girada hacia el médico. El visitador señala, no lee."
+           },
+           {
+            "quien": "m",
+            "texto": "¿Y la dosis para el peso es la misma pluma?",
+            "paso": "Página 2"
+           },
+           {
+            "quien": "v",
+            "texto": "La misma pluma, con esquemas distintos. En diabetes tipo 2 el tope es 1,8 mg; en manejo del peso sube cada semana hasta 3,0 mg desde la semana 5. Por eso le pido escribir siempre la indicación y la dosis.",
+            "paso": "Página 2",
+            "claves": [
+             "UP-04",
+             "UP-05",
+             "SG-03"
+            ],
+            "muestra": "Ficha comercial, página «Dos esquemas, una pluma»"
+           },
+           {
+            "quien": "m",
+            "texto": "Mis pacientes le tienen miedo a la aguja.",
+            "paso": "Pieza A4"
+           },
+           {
+            "decision": {
+             "pregunta": "¿Qué pieza saca Mateo para el miedo a la aguja?",
+             "opciones": [
+              {
+               "texto": "La pieza A4 «Un momento al día. Cuatro pasos», que muestra la técnica de la pluma, y recuerda que las agujas no vienen en la caja.",
+               "correcta": true,
+               "retro": "Correcto. Cada pieza A4 acompaña una objeción."
+              },
+              {
+               "texto": "«Haga de su rutina su tratamiento», porque es la más llamativa.",
+               "correcta": false,
+               "retro": "No. Esa pieza acompaña la objeción de la aplicación diaria."
+              },
+              {
+               "texto": "Le deja al médico la pieza para que se la dé al paciente.",
+               "correcta": false,
+               "retro": "No. Las piezas para prescriptores no se entregan a pacientes."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "Mire, doctor: son cuatro pasos con la pluma precargada, bajo la piel, en abdomen, muslo o brazo. Las agujas se formulan aparte, porque no vienen en la caja.",
+            "paso": "Pieza A4",
+            "claves": [
+             "UP-14",
+             "FD-01"
+            ],
+            "muestra": "Pieza A4 «Un momento al día. Cuatro pasos»"
+           },
+           {
+            "quien": "v",
+            "texto": "Para cerrar, la seguridad: está contraindicada con antecedente personal o familiar de carcinoma medular de tiroides o NEM 2. Ante sospecha de pancreatitis se suspende. Las reacciones más frecuentes son gastrointestinales.",
+            "paso": "Seguridad",
+            "claves": [
+             "SG-01",
+             "SG-02",
+             "SG-04"
+            ],
+            "muestra": "Pieza A4 «Cuatro alertas. Cinco frases»"
+           },
+           {
+            "quien": "m",
+            "texto": "Déjeme la ficha resumida, que es más corta.",
+            "paso": "Seguridad"
+           },
+           {
+            "quien": "v",
+            "texto": "Con gusto, doctor. Se la dejo impresa con la información para prescribir.",
+            "paso": "Seguridad",
+            "muestra": "Ficha resumida e información para prescribir, impresas"
+           }
+          ],
+          "cierre": "Una pregunta, una página. La pieza se muestra hacia el médico, se señala, y la visita termina siempre con la seguridad."
+         }
         ],
         "referencias": [
          {
@@ -13517,6 +15056,98 @@
          "cadena de frío",
          "procedimiento",
          "liratida"
+        ],
+        "dialogos": [
+         {
+          "despuesDe": 1,
+          "titulo": "El doctor que cuenta un efecto no deseado al final de la visita",
+          "escena": "Seguimiento con el doctor Gómez, dos semanas después de la visita en Cali. El paciente celador ya va en 1,2 mg.",
+          "personajes": [
+           {
+            "id": "v",
+            "nombre": "Mateo",
+            "rol": "Visitador médico",
+            "lado": "visitador"
+           },
+           {
+            "id": "m",
+            "nombre": "Doctor Gómez",
+            "rol": "Médico general",
+            "lado": "cliente"
+           }
+          ],
+          "turnos": [
+           {
+            "quien": "v",
+            "texto": "Doctor, hace dos semanas hablamos de su paciente que trabaja de celador. ¿Pudo iniciarlo con 0,6 mg? ¿Cómo le fue?",
+            "paso": "Seguimiento"
+           },
+           {
+            "quien": "m",
+            "texto": "Sí, ya va en 1,2 mg. Tuvo náuseas fuertes la primera semana y vómito dos días, pero siguió.",
+            "paso": "Seguimiento"
+           },
+           {
+            "decision": {
+             "pregunta": "¿Qué hace Mateo con lo que contó el doctor?",
+             "opciones": [
+              {
+               "texto": "Lo registra como un caso: agradece, pide los datos mínimos y lo reporta a Farmacovigilancia el mismo día.",
+               "correcta": true,
+               "retro": "Correcto. Toda mención de un efecto no deseado es un caso, aunque sea conocido o leve."
+              },
+              {
+               "texto": "Le dice que las náuseas son normales al inicio y sigue con la visita.",
+               "correcta": false,
+               "retro": "No. Nunca se dice «es normal», y lo contado se reporta aunque esté en la información para prescribir."
+              },
+              {
+               "texto": "No lo reporta porque el paciente siguió con el tratamiento.",
+               "correcta": false,
+               "retro": "No. Que el paciente siga no cambia la obligación de reportar."
+              }
+             ]
+            }
+           },
+           {
+            "quien": "v",
+            "texto": "Gracias por contarme. Como titular del registro, Pharmarket debe registrar este caso y reportarlo al INVIMA. ¿Me permite tomar las iniciales, la edad, el sexo, el lote, el evento, las fechas y su contacto para el seguimiento?",
+            "paso": "Datos mínimos",
+            "claves": [
+             "EA-03"
+            ]
+           },
+           {
+            "quien": "m",
+            "texto": "J. P., 56 años, masculino. El lote no lo tengo aquí.",
+            "paso": "Datos mínimos"
+           },
+           {
+            "quien": "v",
+            "texto": "No hay problema, doctor. Reporto hoy con lo que tenemos, y si el lote aparece en la historia o en la farmacia, lo agrego al seguimiento. Usted también puede reportarlo al INVIMA por eReporting.",
+            "paso": "Datos mínimos",
+            "nota": "Un dato que falta no frena el reporte: se envía el mismo día y se completa después."
+           },
+           {
+            "quien": "m",
+            "texto": "¿Usted cree que fue por el medicamento?",
+            "paso": "Datos mínimos"
+           },
+           {
+            "quien": "v",
+            "texto": "Doctor, la causalidad la evalúa Farmacovigilancia. Yo solo registro lo que usted me cuenta.",
+            "paso": "Datos mínimos",
+            "nota": "Nunca se opina sobre la causa."
+           },
+           {
+            "quien": "v",
+            "texto": "Desde el carro, antes de la siguiente visita: reporte interno a Farmacovigilancia con iniciales, edad, sexo, evento, fechas, médico y contacto. Pharmarket lo reporta al INVIMA en 15 días si es serio y en 90 si no lo es.",
+            "paso": "Reporte del día",
+            "nota": "Hoy, no al final de la semana."
+           }
+          ],
+          "cierre": "Escuchar, agradecer, tomar los datos mínimos, no opinar y reportar el mismo día. Lo demás lo hace Farmacovigilancia."
+         }
         ],
         "referencias": [
          {

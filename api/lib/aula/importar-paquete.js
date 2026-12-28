@@ -103,6 +103,17 @@ export function leerPaquete(entrada) {
       if (!bloques.length) throw badRequest(`${lugar}: no trae bloques.`);
       bloques.forEach((b, bi) => {
         const bloque = obj(b) || {};
+        // «Archivos descargables»: cada elemento nombra su archivo en items[].archivo.
+        if (bloque.type === 'archivos') {
+          if (bloque.archivo !== undefined) throw badRequest(`${lugar}, bloque ${bi + 1}: en «archivos» cada elemento de data.items lleva su "archivo".`);
+          for (const [ii, it] of lista(obj(bloque.data)?.items).entries()) {
+            const k = obj(it)?.archivo;
+            if (k === undefined) continue;
+            if (!claves.has(k)) throw badRequest(`${lugar}, bloque ${bi + 1}, archivo ${ii + 1}: «${k}» no está en la lista "archivos".`);
+            usados.add(k);
+          }
+          return;
+        }
         const pideArchivo = CON_ARCHIVO.has(bloque.type) && !(POR_ENLACE.has(bloque.type) && obj(bloque.data)?.source === 'enlace');
         if (bloque.archivo === undefined) {
           if (pideArchivo) throw badRequest(`${lugar}, bloque ${bi + 1}: indica en "archivo" la clave del archivo.`);
@@ -198,9 +209,17 @@ async function empresaDelPaquete(tx, paquete, companyId, ctx) {
   return creada.id;
 }
 
-function datosConArchivo(bloque, ids) {
+export function datosConArchivo(bloque, ids) {
   const data = { ...(obj(bloque.data) || {}) };
   if (bloque.archivo !== undefined) data.fileId = ids.get(bloque.archivo);
+  if (bloque.type === 'archivos') {
+    // Los opcionales que no se subieron se quedan por fuera de la lista.
+    data.items = lista(data.items).map((it) => {
+      const { archivo, ...resto } = obj(it) || {};
+      if (archivo === undefined) return resto;
+      return ids.has(archivo) ? { ...resto, fileId: ids.get(archivo) } : null;
+    }).filter(Boolean);
+  }
   return data;
 }
 
@@ -243,6 +262,10 @@ export async function importarPaquete(db, entrada, { archivos: mapaArchivos, com
         for (const [bi, bloque] of clase.bloques.entries()) {
           // Archivo opcional que no se subió: el bloque se deja por fuera.
           if (bloque.archivo !== undefined && !ids.has(bloque.archivo)) {
+            resumen.omitidos += 1;
+            continue;
+          }
+          if (bloque.type === 'archivos' && !datosConArchivo(bloque, ids).items.length) {
             resumen.omitidos += 1;
             continue;
           }

@@ -304,6 +304,76 @@ export function leerPiezas(d, h) {
     const titulos = salida.presentaciones.map((pr) => pr.titulo);
     if (new Set(titulos).size !== titulos.length) throw new Fallo('Dos presentaciones de la clase tienen el mismo título.', 'presentaciones');
   }
+  if (d.dialogos) {
+    // Diálogos de visita: quién habla, qué dice, en qué paso de la visita va
+    // y con qué respuesta autorizada; con momentos en que quien estudia elige.
+    salida.dialogos = entre(lista(d.dialogos), 1, 4, 'dialogos', 'Diálogos').map((dg, i) => {
+      const x = obj(dg);
+      const c = `dialogos.${i}`;
+      const personajes = entre(lista(x.personajes), 2, 4, `${c}.personajes`, 'Personajes del diálogo').map((pe, j) => {
+        const y = obj(pe);
+        const cp = `${c}.personajes.${j}`;
+        if (!/^[a-z]{1,12}$/.test(String(y.id || ''))) throw new Fallo('Cada personaje necesita un id corto en minúsculas.', `${cp}.id`);
+        return {
+          id: y.id,
+          nombre: texto(y.nombre, `${cp}.nombre`, 'el nombre del personaje', 60),
+          rol: texto(y.rol, `${cp}.rol`, 'el rol del personaje', 60),
+          lado: y.lado === 'visitador' ? 'visitador' : 'cliente',
+        };
+      });
+      const ids = new Set(personajes.map((pe) => pe.id));
+      if (ids.size !== personajes.length) throw new Fallo('Dos personajes tienen el mismo id.', `${c}.personajes`);
+      if (!personajes.some((pe) => pe.lado === 'visitador')) throw new Fallo('El diálogo necesita un personaje del lado del visitador.', `${c}.personajes`);
+      const turnos = entre(lista(x.turnos), 3, 60, `${c}.turnos`, 'Turnos del diálogo').map((tu, j) => {
+        const y = obj(tu);
+        const ct = `${c}.turnos.${j}`;
+        if (y.decision !== undefined) {
+          const z = obj(y.decision);
+          const opciones = entre(lista(z.opciones), 2, 4, `${ct}.decision.opciones`, 'Opciones').map((o, k) => {
+            const w = obj(o);
+            return {
+              texto: texto(w.texto, `${ct}.decision.opciones.${k}.texto`, 'la opción', MAX.medio),
+              correcta: w.correcta === true,
+              retro: texto(w.retro, `${ct}.decision.opciones.${k}.retro`, 'por qué', MAX.medio),
+            };
+          });
+          if (opciones.filter((o) => o.correcta).length !== 1) throw new Fallo('Cada decisión del diálogo necesita exactamente una opción correcta.', `${ct}.decision.opciones`);
+          return { decision: { pregunta: texto(z.pregunta, `${ct}.decision.pregunta`, 'la pregunta', MAX.medio), opciones } };
+        }
+        if (!ids.has(y.quien)) throw new Fallo('El turno debe decir quién habla con el id de un personaje.', `${ct}.quien`);
+        const turno = { quien: y.quien, texto: texto(y.texto, `${ct}.texto`, 'lo que dice', largo) };
+        const paso = texto(y.paso, `${ct}.paso`, 'el paso de la visita', 60, true);
+        if (paso) turno.paso = paso;
+        if (y.claves !== undefined) {
+          turno.claves = entre(lista(y.claves), 1, 6, `${ct}.claves`, 'Códigos de respuesta').map((k, n) => {
+            const v = String(k || '').trim();
+            if (!/^[A-Z]{1,4}-\d{1,3}$/.test(v)) throw new Fallo('Cada código de respuesta autorizada se escribe así: UP-01, SG-03, M-13.', `${ct}.claves.${n}`);
+            return v;
+          });
+        }
+        const muestra = texto(y.muestra, `${ct}.muestra`, 'la pieza que se muestra', MAX.corto, true);
+        if (muestra) turno.muestra = muestra;
+        const nota = texto(y.nota, `${ct}.nota`, 'la nota para el visitador', MAX.medio, true);
+        if (nota) turno.nota = nota;
+        return turno;
+      });
+      if (!turnos.some((tu) => tu.quien)) throw new Fallo('El diálogo necesita turnos con lo que dice cada personaje.', `${c}.turnos`);
+      const escena = texto(x.escena, `${c}.escena`, 'la escena', MAX.medio, true);
+      const codigo = texto(x.codigo, `${c}.codigo`, 'el código del diálogo', 60, true);
+      const cierre = texto(x.cierre, `${c}.cierre`, 'lo que deja el diálogo', MAX.medio, true);
+      return {
+        despuesDe: x.despuesDe === undefined || x.despuesDe === null ? null : (x.despuesDe === 0 ? 0 : trasSeccion(x.despuesDe, `${c}.despuesDe`)),
+        titulo: texto(x.titulo, `${c}.titulo`, 'el título del diálogo', MAX.corto),
+        ...(codigo ? { codigo } : {}),
+        ...(escena ? { escena } : {}),
+        personajes,
+        turnos,
+        ...(cierre ? { cierre } : {}),
+      };
+    });
+    const titulos = salida.dialogos.map((dg) => dg.titulo);
+    if (new Set(titulos).size !== titulos.length) throw new Fallo('Dos diálogos de la clase tienen el mismo título.', 'dialogos');
+  }
   if (d.audio) {
     const x = obj(d.audio);
     if (!RUTA_DE_AUDIO.test(String(x.url || ''))) throw new Fallo('El audio debe ser un archivo mp3.', 'audio.url');
@@ -343,6 +413,9 @@ export function textosDePiezas(d) {
     ...(d.ejemploResuelto ? [d.ejemploResuelto.titulo, d.ejemploResuelto.enunciado, ...d.ejemploResuelto.pasos.flatMap((p) => [p.titulo, p.accion, p.porque]), d.ejemploResuelto.conclusion] : []),
     ...(d.practica ? [d.practica.titulo, d.practica.enunciado, ...d.practica.preguntas, ...d.practica.pistas, ...d.practica.solucion] : []),
     ...(d.ilustraciones || []).map((m) => m.pie),
+    ...(d.dialogos || []).flatMap((dg) => [dg.titulo, dg.escena, dg.cierre, ...dg.turnos.flatMap((tu) => (tu.decision
+      ? [tu.decision.pregunta, ...tu.decision.opciones.flatMap((o) => [o.texto, o.retro])]
+      : [tu.texto, tu.nota]))]),
   ].filter(Boolean);
 }
 
@@ -405,6 +478,23 @@ export function htmlDePresentaciones(d, seccion, enLinea) {
       return `<li><h3>${enLinea(s.titulo)}</h3>${s.dato ? `<p><strong>${enLinea(s.dato.valor)}</strong> ${enLinea(s.dato.texto)}</p>` : ''}${s.puntos.length ? `<ul>${s.puntos.map((t) => `<li>${enLinea(t)}</li>`).join('')}</ul>` : ''}${m ? `<img src="${attr(m.src)}" alt="${attr(m.alt)}" width="${m.ancho}" height="${m.alto}" loading="lazy">` : ''}${s.nota ? `<p><em>${enLinea(s.nota)}</em></p>` : ''}${fuentesEnHtml(s.fuentes)}</li>`;
     }).join('');
     return `<section class="presentacion"><h2>${TIPOS_DE_PRESENTACION[p.tipo]}: ${enLinea(p.titulo)}</h2>${p.descripcion ? `<p>${enLinea(p.descripcion)}</p>` : ''}<ol>${diapositivas}</ol></section>`;
+  }).join('');
+}
+
+/** Diálogos de visita: quién dice qué, con el paso y la respuesta autorizada. */
+export function htmlDeDialogos(d, seccion, enLinea) {
+  return (d.dialogos || []).filter((dg) => dg.despuesDe === seccion).map((dg) => {
+    const quien = new Map(dg.personajes.map((pe) => [pe.id, pe]));
+    const turnos = dg.turnos.map((tu) => {
+      if (tu.decision) {
+        const correcta = tu.decision.opciones.find((o) => o.correcta);
+        return `<li><details><summary><strong>¿Qué dirías tú? ${enLinea(tu.decision.pregunta)}</strong></summary><p>${enLinea(correcta.texto)} ${enLinea(correcta.retro)}</p></details></li>`;
+      }
+      const pe = quien.get(tu.quien);
+      const extra = [tu.paso && `<small>${enLinea(tu.paso)}</small>`, tu.claves && `<small>${tu.claves.join(', ')}</small>`].filter(Boolean).join(' ');
+      return `<li>${extra ? `${extra} ` : ''}<strong>${enLinea(pe.nombre)}, ${enLinea(pe.rol)}:</strong> ${enLinea(tu.texto)}${tu.muestra ? ` <em>Muestra: ${enLinea(tu.muestra)}.</em>` : ''}${tu.nota ? ` <em>${enLinea(tu.nota)}</em>` : ''}</li>`;
+    }).join('');
+    return `<section class="dialogo"><h2>Diálogo de visita: ${enLinea(dg.titulo)}</h2>${dg.codigo ? `<p><small>${enLinea(dg.codigo)}</small></p>` : ''}${dg.escena ? `<p><em>${enLinea(dg.escena)}</em></p>` : ''}<ol>${turnos}</ol>${dg.cierre ? `<p><strong>${enLinea(dg.cierre)}</strong></p>` : ''}</section>`;
   }).join('');
 }
 

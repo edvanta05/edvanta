@@ -20,10 +20,13 @@
  *
  * Para publicar un contenido nuevo del mismo curso sin entrar al panel, se
  * sube "revision" en el paquete (2, 3…). En el siguiente arranque la
- * revisión se importa y se publica como curso nuevo, y el anterior con el
- * mismo título en la misma empresa le pasa sus asignaciones y se archiva
- * (reemplazarAnterioresAlPublicar), igual que «Importar paquete» y
- * «Publicar». Cada revisión se aplica una sola vez (fila «<clave>@revision-N»).
+ * revisión se aplica en el curso vigente: cada clase, buscada por su título,
+ * recibe sus bloques nuevos y se publica una versión (revision-en-el-lugar.js).
+ * Las clases conservan su id y el equipo, su avance. Si la estructura cambió
+ * y alguna clase no está, la revisión queda con su error y no se aplica.
+ * Con "revisionCursoNuevo": true la revisión se importa como curso nuevo y
+ * el anterior le pasa sus asignaciones y se archiva (el avance no pasa).
+ * Cada revisión se aplica una sola vez (fila «<clave>@revision-N»).
  *
  * Los paquetes del repositorio son públicos: aquí no van archivos, y un
  * curso de marca solo entra si la empresa lo autoriza. Un paquete sí puede
@@ -41,6 +44,7 @@ import { publishCourse } from './courses.js';
 import { createAssignment } from './enrollments.js';
 import { leerDominios } from './dominios-empresa.js';
 import { reemplazarAnterioresAlPublicar } from './capacitaciones-reimportadas.js';
+import { aplicarEnElLugar } from './revision-en-el-lugar.js';
 
 export const DIR_PAQUETES = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'data', 'cursos-empresa');
 // El arranque actúa como administración del aula, sin persona detrás (bitácora sin autor).
@@ -187,14 +191,56 @@ export async function sembrarPaquetes(db, { dir = DIR_PAQUETES, now = new Date()
 }
 
 /**
- * Aplica una revisión nueva de un paquete ya sembrado: la importa y publica
- * como curso nuevo y reemplaza al anterior con el mismo título. Una sola vez
- * por revisión; si falla, no queda nada a medias y se reintenta.
+ * El curso vigente del paquete: el publicado más reciente con el título del
+ * sembrado, en la misma empresa (pudo reimportarse desde el panel).
+ */
+export async function cursoVigente(db, clave) {
+  return one(
+    db,
+    `SELECT n.id
+       FROM aula_paquetes_sembrados s
+       JOIN aula_courses o ON o.id = s.course_id
+       JOIN aula_courses n ON n.kind = 'empresa' AND n.company_id = o.company_id
+                          AND lower(btrim(n.title)) = lower(btrim(o.title))
+      WHERE s.clave = $1
+        AND n.status = 'publicado' AND n.current_version_id IS NOT NULL AND n.deleted_at IS NULL
+      ORDER BY n.published_at DESC NULLS LAST, n.id DESC
+      LIMIT 1`,
+    [clave],
+  );
+}
+
+/**
+ * Aplica una revisión nueva de un paquete ya sembrado: en el curso vigente,
+ * o como curso nuevo que reemplaza al anterior (revisionCursoNuevo). Una sola
+ * vez por revisión; si falla, no queda nada a medias y se reintenta.
  */
 async function aplicarRevision(db, paquete, clave, revision, { now, log, hechos }) {
   const fila = claveRevision(clave, revision);
   const hecha = await one(db, 'SELECT sembrado_at FROM aula_paquetes_sembrados WHERE clave = $1', [fila]);
   if (hecha?.sembrado_at) return;
+  if (paquete.revisionCursoNuevo !== true) {
+    try {
+      const r = await db.tx(async (tx) => {
+        const vigente = await cursoVigente(tx, clave);
+        if (!vigente) throw new Error('No hay un curso publicado de este paquete donde aplicar la revisión.');
+        const archivos = await archivosYaSubidos(tx, paquete);
+        const ids = new Map(Object.entries(archivos).map(([k, v]) => [k, Number(v)]));
+        const resumen = await aplicarEnElLugar(tx, paquete, { cursoId: vigente.id, ids, revision, now });
+        await tx.query(GUARDAR_HECHO, [fila, vigente.id, now]);
+        await tx.query('UPDATE aula_paquetes_sembrados SET course_id = $2, updated_at = $3 WHERE clave = $1', [clave, vigente.id, now]);
+        return { courseId: vigente.id, revision, enElLugar: true, ...resumen };
+      });
+      hechos.push({ clave, ...r });
+      log({ msg: 'Revisión aplicada en el curso vigente', clave, ...r });
+    } catch (err) {
+      const problemas = (err.extra?.problems || []).slice(0, 3).map((x) => x.message).join(' | ');
+      const error = [err.message, problemas].filter(Boolean).join(' — ').slice(0, 1000);
+      await db.query(GUARDAR_ERROR, [fila, error, now]).catch(() => {});
+      log({ level: 'error', msg: 'No se pudo aplicar la revisión en el curso vigente', clave, revision, error });
+    }
+    return;
+  }
   try {
     const r = await db.tx(async (tx) => {
       const hecho = await sembrarPaquete(tx, paquete, { now, revision });
