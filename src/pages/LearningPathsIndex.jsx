@@ -1,18 +1,21 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Route } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import { Boton, Flecha } from '../components/edvanta/instituciones';
+import { Boton } from '../components/edvanta/instituciones';
 import {
-  CargandoTarjetas, HeroeInicio, Pestanas, SinResultados, contiene, cuantos,
+  CargandoTarjetas, HeroeInicio, Pestanas, SinResultados, contiene, cuantos, duracion, useCursos,
 } from '../components/edvanta/piezasCatalogo';
 import { apiUrl } from '../config/api';
 import { learningRoutes } from '../data/featuredCourses';
 import { direccionNueva } from '../data/edvanta/direcciones';
-import { portadaDeRuta } from '../data/edvanta/imagenes';
+import {
+  RUTAS_CON_VITRINA, catalogoDeCursos, cursosDe, minutosTotales, vitrinaDe,
+} from '../data/edvanta/vitrinaDeRutas';
 import { srcsetDe } from '../data/imagenesResponsivas';
 import { updatePageSeo } from '../utils/seo';
+import '../styles/edvanta-vitrina.css';
 
 // Respaldo cuando la API no responde. Sus slugs no están en la base: cada
 // tarjeta enlaza a su página vigente (src/data/edvanta/direcciones.js), no a
@@ -26,15 +29,31 @@ const fallbackPaths = learningRoutes.map((path) => ({
   career: { name: 'Desarrollo profesional', family: 'Formacion transversal' },
 }));
 
-// La regla del cronograma: cuatro tramos de cinco semanas.
-const SEMANAS = 20;
-const MARCAS = [0, 5, 10, 15];
-
-/** «12 a 16 semanas» → [12, 16]. Sin números no hay barra. */
-const semanas = (texto) => {
-  const n = String(texto || '').match(/\d+/g)?.map(Number);
-  return n && /semana/i.test(texto) ? [n[0], n[1] || n[0]] : null;
-};
+/** Una ruta con los cursos de Edvanta que la forman. */
+function TarjetaDeRuta({ path, catalogo, ...rest }) {
+  const propia = RUTAS_CON_VITRINA.includes(path.slug);
+  const { plan, foto } = vitrinaDe('ruta', path.slug);
+  const cursos = propia ? cursosDe(catalogo, plan) : [];
+  const horas = duracion(minutosTotales(cursos));
+  const imagen = `/img/${foto[0]}.webp`;
+  const srcSet = srcsetDe(imagen);
+  return (
+    <li className="vt-rut" {...rest}>
+      <span className="vt-foto"><img src={imagen} srcSet={srcSet} sizes={srcSet ? '(max-width: 640px) 90vw, (max-width: 1080px) 45vw, 400px' : undefined} alt="" width="960" height="600" loading="lazy" decoding="async" /></span>
+      <div>
+        <h3><Link to={path.to || `/rutas/${path.slug}`}>{path.name || path.title}</Link></h3>
+        <p>{path.summary}</p>
+        {cursos.length > 0 && (
+          <>
+            <b>{cuantos(cursos.length, 'curso', 'cursos')}{horas && `, ${horas}`}</b>
+            <ol>{cursos.map((c) => <li key={c.id}>{c.titulo}</li>)}</ol>
+          </>
+        )}
+        <span className="vt-b vt-b--p" aria-hidden="true">Ver la ruta<ArrowRight className="i" /></span>
+      </div>
+    </li>
+  );
+}
 
 export default function LearningPathsIndex() {
   const [paths, setPaths] = useState([]);
@@ -43,6 +62,8 @@ export default function LearningPathsIndex() {
   const [loading, setLoading] = useState(true);
   const [usingFallback, setUsingFallback] = useState(false);
   const [reloadKey, setReloadKey] = useState(0);
+  const { cursos: deLaApi } = useCursos();
+  const catalogo = useMemo(() => catalogoDeCursos(deLaApi), [deLaApi]);
 
   useEffect(() => {
     return updatePageSeo({
@@ -112,11 +133,13 @@ export default function LearningPathsIndex() {
           migas={[{ label: 'Inicio', to: '/' }, { label: 'Rutas' }]}
         />
 
-        <section className="s2 gn" id="rutas">
+        <section className="vt-sec vt-sec--sua" id="rutas">
           <div className="wrap">
-            <div className="s2h">
-              <h2>Elige tu ruta</h2>
-              <p>La barra muestra cuántas semanas toma cada una.</p>
+            <div className="vt-cab">
+              <div>
+                <h2>Elige tu ruta</h2>
+                <p>Cada ruta reúne de 3 a 5 cursos de Edvanta, en orden. Puedes comprarla completa o empezar gratis.</p>
+              </div>
               <Boton to="/carreras" tono="s">Explorar carreras</Boton>
             </div>
             {usingFallback && (
@@ -130,36 +153,8 @@ export default function LearningPathsIndex() {
                 <Pestanas etiqueta="Filtrar por familia" opciones={familias} activa={family} onCambio={setFamily} />
                 <p className={query.trim() ? 'cat-cta' : 'cat-cta cat-oculto'} role="status">{cuantos(total, 'ruta', 'rutas')}{query.trim() && ` con «${query.trim()}»`}</p>
                 {total === 0 && <SinResultados que="rutas" busqueda={query.trim()} todo="Ver todas las rutas" onTodo={verTodo} />}
-                {total > 0 && (
-                  <div className="gs cat-gs" aria-hidden="true">
-                    <span>Ruta</span>
-                    <div>{MARCAS.map((m) => <i key={m} style={{ left: `${(m / SEMANAS) * 100}%` }}>{m === 0 ? 'Inicio' : `${m} sem.`}</i>)}</div>
-                    <span />
-                  </div>
-                )}
-                <ul className="cat-rutas">
-                  {paths.map((path) => {
-                    const portada = portadaDeRuta(path.slug);
-                    const s = semanas(path.estimated_duration);
-                    return (
-                      <li key={path.slug} hidden={!esVisible(path)}>
-                        <Link to={path.to || `/rutas/${path.slug}`}>
-                          {portada
-                            ? <img src={portada} srcSet={srcsetDe(portada)} sizes="132px" alt="" width="1200" height="800" loading="lazy" decoding="async" />
-                            : <span className="ci"><Route className="i" aria-hidden="true" /></span>}
-                          <div>
-                            <h3>{path.name || path.title}</h3>
-                            <small>{path.summary}</small>
-                          </div>
-                          <div className={s ? 'gb' : 'gb cat-sinbarra'}>
-                            {s && <i style={{ '--w': `${(s[1] / SEMANAS) * 100}%`, '--r': 1 - s[0] / s[1] }} />}
-                            <em>{path.estimated_duration}, {cuantos(path.step_count, 'paso', 'pasos')}</em>
-                          </div>
-                          <Flecha />
-                        </Link>
-                      </li>
-                    );
-                  })}
+                <ul className="vt-rutas">
+                  {paths.map((path) => <TarjetaDeRuta key={path.slug} path={path} catalogo={catalogo} hidden={!esVisible(path)} />)}
                 </ul>
               </>
             )}
