@@ -4,7 +4,7 @@
  */
 import { useState } from 'react';
 import {
-  Check, Download, ExternalLink, Mail, Printer, Send, Smartphone, X,
+  Check, Download, ExternalLink, Lock, Mail, Printer, Send, Smartphone, X,
 } from 'lucide-react';
 import { fileUrl } from './api';
 import { Button } from './ui/Button';
@@ -29,6 +29,13 @@ export const CANALES = [
 
 /** Qué se puede hacer con la pieza, y qué no. */
 export function Canales({ canales }) {
+  if (!CANALES.some(({ clave }) => canales?.[clave])) {
+    return (
+      <p className="inline-flex items-center gap-1.5 rounded-full bg-[var(--aula-neutral-soft)] px-2.5 py-1 text-xs font-semibold">
+        <Lock className="h-3.5 w-3.5" aria-hidden="true" />Solo para estudiar en el aula
+      </p>
+    );
+  }
   return (
     <ul className="flex flex-wrap gap-1.5" aria-label="Qué se puede hacer con esta pieza">
       {CANALES.map(({ clave, label }) => {
