@@ -18,6 +18,13 @@
  * en el panel no lo vuelve a crear. Si algo falla, no queda nada a medias:
  * el error se guarda en la fila y se reintenta en el siguiente arranque.
  *
+ * Para publicar un contenido nuevo del mismo curso sin entrar al panel, se
+ * sube "revision" en el paquete (2, 3…). En el siguiente arranque la
+ * revisión se importa y se publica como curso nuevo, y el anterior con el
+ * mismo título en la misma empresa le pasa sus asignaciones y se archiva
+ * (reemplazarAnterioresAlPublicar), igual que «Importar paquete» y
+ * «Publicar». Cada revisión se aplica una sola vez (fila «<clave>@revision-N»).
+ *
  * Los paquetes del repositorio son públicos: aquí no van archivos, y un
  * curso de marca solo entra si la empresa lo autoriza.
  */
@@ -29,14 +36,26 @@ import { importarPaquete } from './importar-paquete.js';
 import { publishCourse } from './courses.js';
 import { createAssignment } from './enrollments.js';
 import { leerDominios } from './dominios-empresa.js';
+import { reemplazarAnterioresAlPublicar } from './capacitaciones-reimportadas.js';
 
 export const DIR_PAQUETES = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'data', 'cursos-empresa');
 // El arranque actúa como administración del aula, sin persona detrás (bitácora sin autor).
 const SISTEMA = { id: null, email: null, role: 'admin' };
 const CLAVE = /^[a-z0-9][a-z0-9-]{0,79}$/;
 
+/** La revisión del paquete (2 en adelante), o null si es la primera. */
+const revisionDe = (paquete) => (Number.isInteger(paquete?.revision) && paquete.revision > 1 ? paquete.revision : null);
+const claveRevision = (clave, revision) => `${clave}@revision-${revision}`;
+
+const GUARDAR_HECHO = `INSERT INTO aula_paquetes_sembrados (clave, course_id, sembrado_at, error, updated_at)
+  VALUES ($1, $2, $3, NULL, $3)
+  ON CONFLICT (clave) DO UPDATE
+    SET course_id = EXCLUDED.course_id, sembrado_at = EXCLUDED.sembrado_at, error = NULL, updated_at = EXCLUDED.updated_at`;
+const GUARDAR_ERROR = `INSERT INTO aula_paquetes_sembrados (clave, error, updated_at) VALUES ($1, $2, $3)
+  ON CONFLICT (clave) DO UPDATE SET error = EXCLUDED.error, updated_at = EXCLUDED.updated_at`;
+
 /** Crea, publica y asigna el curso de un paquete. Llamar dentro de una transacción. */
-export async function sembrarPaquete(tx, paquete, { now = new Date() } = {}) {
+export async function sembrarPaquete(tx, paquete, { now = new Date(), revision = null } = {}) {
   if (paquete?.curso?.kind !== 'empresa') {
     throw new Error('Solo se siembran cursos de empresa (curso.kind = "empresa").');
   }
@@ -54,7 +73,9 @@ export async function sembrarPaquete(tx, paquete, { now = new Date() } = {}) {
     );
   }
   const { version } = await publishCourse(tx, course.id, {
-    changeSummary: 'Primera publicación: curso de empresa sembrado desde el repositorio.',
+    changeSummary: revision
+      ? `Revisión ${revision}: curso de empresa actualizado desde el repositorio.`
+      : 'Primera publicación: curso de empresa sembrado desde el repositorio.',
   }, ctx);
   const asignacion = await createAssignment(tx, {
     courseId: course.id, targetType: 'empresa', targetId: course.companyId, ...ctx,
@@ -92,18 +113,18 @@ export async function sembrarPaquetes(db, { dir = DIR_PAQUETES, now = new Date()
       log({ level: 'error', msg: 'Paquete de curso ilegible', archivo, error: err.message });
       continue;
     }
+    const revision = revisionDe(paquete);
     const previo = await one(db, 'SELECT sembrado_at FROM aula_paquetes_sembrados WHERE clave = $1', [clave]);
-    if (previo?.sembrado_at) continue;
+    if (previo?.sembrado_at) {
+      if (revision) await aplicarRevision(db, paquete, clave, revision, { now, log, hechos });
+      continue;
+    }
     try {
       const r = await db.tx(async (tx) => {
         const hecho = await sembrarPaquete(tx, paquete, { now });
-        await tx.query(
-          `INSERT INTO aula_paquetes_sembrados (clave, course_id, sembrado_at, error, updated_at)
-           VALUES ($1, $2, $3, NULL, $3)
-           ON CONFLICT (clave) DO UPDATE
-             SET course_id = EXCLUDED.course_id, sembrado_at = EXCLUDED.sembrado_at, error = NULL, updated_at = EXCLUDED.updated_at`,
-          [clave, hecho.courseId, now],
-        );
+        await tx.query(GUARDAR_HECHO, [clave, hecho.courseId, now]);
+        // La revisión con que nace el curso ya queda aplicada.
+        if (revision) await tx.query(GUARDAR_HECHO, [claveRevision(clave, revision), hecho.courseId, now]);
         return hecho;
       });
       hechos.push({ clave, ...r });
@@ -111,13 +132,36 @@ export async function sembrarPaquetes(db, { dir = DIR_PAQUETES, now = new Date()
     } catch (err) {
       const problemas = (err.extra?.problems || []).slice(0, 3).map((x) => x.message).join(' | ');
       const error = [err.message, problemas].filter(Boolean).join(' — ').slice(0, 1000);
-      await db.query(
-        `INSERT INTO aula_paquetes_sembrados (clave, error, updated_at) VALUES ($1, $2, $3)
-         ON CONFLICT (clave) DO UPDATE SET error = EXCLUDED.error, updated_at = EXCLUDED.updated_at`,
-        [clave, error, now],
-      ).catch(() => {});
+      await db.query(GUARDAR_ERROR, [clave, error, now]).catch(() => {});
       log({ level: 'error', msg: 'No se pudo sembrar un curso de empresa', clave, error });
     }
   }
   return hechos;
+}
+
+/**
+ * Aplica una revisión nueva de un paquete ya sembrado: la importa y publica
+ * como curso nuevo y reemplaza al anterior con el mismo título. Una sola vez
+ * por revisión; si falla, no queda nada a medias y se reintenta.
+ */
+async function aplicarRevision(db, paquete, clave, revision, { now, log, hechos }) {
+  const fila = claveRevision(clave, revision);
+  const hecha = await one(db, 'SELECT sembrado_at FROM aula_paquetes_sembrados WHERE clave = $1', [fila]);
+  if (hecha?.sembrado_at) return;
+  try {
+    const r = await db.tx(async (tx) => {
+      const hecho = await sembrarPaquete(tx, paquete, { now, revision });
+      const reemplazos = await reemplazarAnterioresAlPublicar(tx, hecho.courseId, { now });
+      await tx.query(GUARDAR_HECHO, [fila, hecho.courseId, now]);
+      await tx.query('UPDATE aula_paquetes_sembrados SET course_id = $2, updated_at = $3 WHERE clave = $1', [clave, hecho.courseId, now]);
+      return { ...hecho, revision, reemplazos: reemplazos.map((x) => x.id) };
+    });
+    hechos.push({ clave, ...r });
+    log({ msg: 'Curso de empresa actualizado a una revisión nueva', clave, ...r });
+  } catch (err) {
+    const problemas = (err.extra?.problems || []).slice(0, 3).map((x) => x.message).join(' | ');
+    const error = [err.message, problemas].filter(Boolean).join(' — ').slice(0, 1000);
+    await db.query(GUARDAR_ERROR, [fila, error, now]).catch(() => {});
+    log({ level: 'error', msg: 'No se pudo aplicar la revisión de un curso de empresa', clave, revision, error });
+  }
 }
