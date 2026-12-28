@@ -5,7 +5,7 @@ distribución restringida a profesionales facultados para prescribir y este
 repositorio es público. Vive en el almacenamiento privado del aula, y solo lo
 abre quien pertenece a esa empresa.
 
-Hay dos formas de subirlo.
+Hay tres formas de subirlo.
 
 ## 1. A mano, desde el panel
 
@@ -13,7 +13,15 @@ En `/aula/admin/empresarial`, entra a la empresa, pestaña **Materiales**,
 «Agregar material». Sirve para una pieza suelta o para corregir una que ya
 está. El archivo se sube ahí mismo.
 
-## 2. Con el cargador, para un lote
+## 2. Varios a la vez, desde el panel
+
+En la misma pestaña, «Subir varios»: arrastra los archivos y revisa título,
+tipo, público y estado, que llegan sugeridos por el nombre
+(`src/aula/clasificar-material.js`). Lo que no es del equipo interno entra
+siempre en borrador. Si ya hay una pieza con ese título, solo cambia su
+archivo.
+
+## 3. Con el cargador, para un lote
 
 ```bash
 AULA_API=https://api.edvanta.co/api/aula AULA_COOKIE='aula_session=...' \

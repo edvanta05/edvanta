@@ -106,7 +106,7 @@ export default function Materiales() {
       <header>
         <h1>Materiales de campo</h1>
         <p className="mt-1 text-[var(--aula-muted)]">
-          Lo que puedes llevar a la visita. Cada pieza dice qué se puede hacer con ella: lo tachado, no.
+          Para estudiar y para la visita. Cada pieza dice qué se puede hacer con ella: lo tachado, no.
         </p>
       </header>
 
