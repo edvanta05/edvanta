@@ -1,14 +1,16 @@
 import { useEffect, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import {
-  BookOpenCheck, BriefcaseBusiness, CheckCircle2, Compass, FolderKanban, ListOrdered, Route,
+  BookOpenCheck, BriefcaseBusiness, CheckCircle2, Compass, FolderKanban,
 } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { Boton } from '../components/edvanta/instituciones';
 import {
-  CargandoPagina, EnDosTonos, FilaCurso, HeroeImagen, HeroeTexto, NoAbre, Puntos, cuantos,
+  CargandoPagina, EnDosTonos, FilaCurso, NoAbre, Puntos, cuantos,
 } from '../components/edvanta/piezasCatalogo';
+import { CierreDeVitrina, HeroeDeVitrina, Vitrina, useVitrina } from '../components/edvanta/vitrina';
+import { rutaDeCurso } from '../lib/slug';
 import { srcsetDe } from '../data/imagenesResponsivas';
 import { apiUrl } from '../config/api';
 import { getFeaturedCourse, getLearningRoute } from '../data/featuredCourses';
@@ -134,6 +136,8 @@ export default function RutaProfesionalPage() {
     });
   }, [path]);
 
+  const vitrina = useVitrina('ruta', path?.slug || slug, (path?.steps || []).flatMap((p) => (p.courses || []).map(rutaDeCurso)));
+
   if (loading || error || !path) {
     return (
       <div className="min-h-screen bg-white">
@@ -158,35 +162,26 @@ export default function RutaProfesionalPage() {
   if (path.slug && path.slug !== slug) return <Navigate to={`/rutas/${path.slug}`} replace />;
 
   const portada = portadaDeRuta(path.slug);
-  const heroe = {
-    icono: Route,
-    etiqueta: path.career?.name ? `Ruta para ${path.career.name}` : 'Ruta profesional',
-    titulo: <EnDosTonos>{path.name}</EnDosTonos>,
-    talla: 'md',
-    lead: path.summary,
-    acciones: (
-      <>
-        <Boton href="#pasos">Ver los pasos</Boton>
-        {path.career?.slug && <Boton to={`/carreras/${path.career.slug}`} tono="s">Ver la carrera</Boton>}
-      </>
-    ),
-    migas: [{ label: 'Inicio', to: '/' }, { label: 'Rutas', to: '/rutas' }, { label: path.name }],
-  };
+  // La portada de la ruta trae el título pintado: el héroe muestra solo a la persona.
+  const foto = portada
+    ? { src: portada, srcSet: srcsetDe(portada), ancho: 1200, alto: 800, alt: `Profesional de la ruta ${path.name}`, deRuta: true }
+    : { src: '/img/recursos/carreras.webp', srcSet: '/img/recursos/carreras-640.webp 640w, /img/recursos/carreras.webp 960w', ancho: 960, alto: 768, alt: 'Profesional con bata blanca y brazos cruzados frente a un edificio de vidrio' };
+  const datos = [path.estimated_duration, cuantos(path.steps?.length || 0, 'paso', 'pasos')].filter(Boolean).join(', ');
 
   return (
     <div className="min-h-screen bg-white">
       <SiteHeader />
       <main className="pg">
-        {portada ? (
-          <HeroeImagen
-            {...heroe}
-            forma="portada"
-            imagen={portada}
-            srcSet={srcsetDe(portada)}
-            alt={`Ruta de aprendizaje: ${path.name}`}
-            ficha={{ icono: ListOrdered, linea: path.estimated_duration, destacado: cuantos(path.steps?.length || 0, 'paso', 'pasos') }}
-          />
-        ) : <HeroeTexto {...heroe} />}
+        <HeroeDeVitrina
+          migas={[{ label: 'Inicio', to: '/' }, { label: 'Rutas', to: '/rutas' }, { label: path.name }]}
+          etiqueta={`Ruta profesional: ${datos}`}
+          titulo={<EnDosTonos>{path.name}</EnDosTonos>}
+          lead={path.summary}
+          foto={foto}
+          vitrina={vitrina}
+          enlaces={[['#pasos', 'Pasos de la ruta']]}
+        />
+        <Vitrina vitrina={vitrina} nombre={`la ruta de ${path.name}`} />
 
         <section className="s2" id="pasos">
           <div className="wrap cat-ruta">
@@ -228,12 +223,13 @@ export default function RutaProfesionalPage() {
               <h2 className="cat-h3">Pensada para</h2>
               <p style={{ fontSize: 18, marginTop: 12 }}>{path.audience}</p>
               <div className="act">
-                <Boton to={`/cursos${path.career?.slug ? `?career=${path.career.slug}` : ''}`}>Ver cursos relacionados</Boton>
+                {path.career?.slug && <Boton to={`/carreras/${path.career.slug}`}>Ver la carrera</Boton>}
                 <Boton to="/rutas" tono="s">Comparar otras rutas</Boton>
               </div>
             </div>
           </div>
         </section>
+        <CierreDeVitrina vitrina={vitrina} />
         <TextoDePerfil tipo="ruta" slug={path.slug} />
       </main>
       <SiteFooter />

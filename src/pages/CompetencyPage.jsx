@@ -2,8 +2,10 @@ import { useEffect, useState } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import { Boton, Flecha, HeroeMarco } from '../components/edvanta/instituciones';
-import { CargandoPagina, EnDosTonos, FilaCurso, NoAbre } from '../components/edvanta/piezasCatalogo';
+import { Boton, Flecha } from '../components/edvanta/instituciones';
+import { CargandoPagina, EnDosTonos, NoAbre } from '../components/edvanta/piezasCatalogo';
+import { CierreDeVitrina, HeroeDeVitrina, Vitrina, useVitrina } from '../components/edvanta/vitrina';
+import { rutaDeCurso } from '../lib/slug';
 import { apiUrl } from '../config/api';
 import { updatePageSeo } from '../utils/seo';
 import { metaDeCompetencia } from '../../api/lib/meta-seo.js';
@@ -77,6 +79,8 @@ export default function CompetencyPage() {
     });
   }, [skill]);
 
+  const vitrina = useVitrina('competencia', skill?.slug || slug, courses.map(rutaDeCurso));
+
   if (loading || error || !skill) {
     return (
       <div className="min-h-screen bg-white">
@@ -100,24 +104,24 @@ export default function CompetencyPage() {
   // Llegó por un nombre anterior de la competencia: a su dirección vigente.
   if (skill.slug && skill.slug !== slug) return <Navigate to={`/competencias/${skill.slug}`} replace />;
 
-  const foto = FOTOS[skill.skill_type] || FOTOS.technical;
+  const { foto, alt } = FOTOS[skill.skill_type] || FOTOS.technical;
+  const base = `/img/recursos/${foto}`;
 
   return (
     <div className="min-h-screen bg-white">
       <SiteHeader />
       <main>
         <div className="pg">
-          <HeroeMarco
-            {...foto}
-            carpeta="/img/recursos"
-            ancho={960}
-            alto={768}
-            titulo={<EnDosTonos>{skill.name}</EnDosTonos>}
-            talla="md"
-            lead={skill.description}
-            acciones={<Boton href="#carreras">Ver dónde se usa</Boton>}
+          <HeroeDeVitrina
             migas={[{ label: 'Inicio', to: '/' }, { label: 'Competencias', to: '/competencias' }, { label: skill.name }]}
+            etiqueta="Competencia profesional"
+            titulo={<EnDosTonos>{skill.name}</EnDosTonos>}
+            lead={skill.description}
+            foto={{ src: `${base}.webp`, srcSet: `${base}-640.webp 640w, ${base}.webp 960w`, ancho: 960, alto: 768, alt }}
+            vitrina={vitrina}
+            enlaces={[['#carreras', 'Dónde se usa']]}
           />
+          <Vitrina vitrina={vitrina} nombre={skill.name} que="competencia" />
 
           <section className="s2 ct2 cat-filas" id="carreras">
             <div className="wrap">
@@ -170,20 +174,7 @@ export default function CompetencyPage() {
             </div>
           </section>
 
-          <section className="s2" id="cursos">
-            <div className="wrap">
-              <div className="s2h">
-                <h2>Cursos verificados que la desarrollan</h2>
-                <p>La relación se basa en cobertura de competencia, no solo en coincidencias de título.</p>
-                {courses.length > 0 && <Boton to={`/cursos?skill=${skill.slug}`} tono="s">Ver en el catálogo</Boton>}
-              </div>
-              {courses.length ? (
-                <div className="cat-pares">{courses.map((course) => <FilaCurso key={course.id} curso={course} />)}</div>
-              ) : (
-                <div className="no0"><p>Aún no hay cursos con relación editorial verificada. <Link to="/cursos" className="ul">Buscar en todo el catálogo</Link></p></div>
-              )}
-            </div>
-          </section>
+          <CierreDeVitrina vitrina={vitrina} />
         </div>
         <TextoDePerfil tipo="competencia" slug={skill.slug} />
       </main>
