@@ -5,7 +5,30 @@ Evento virtual de investigación farmacéutica para América Latina. **Es el lan
 Agente responsable: `.claude/agents/agente-evento-cientifico.md`.
 Banco de temas con fuentes: `docs/evento/LINEAS-DE-INVESTIGACION.md`.
 
-Estado al 27 de diciembre de 2026: `GET https://api.edvanta.co/api/concurso` responde `preparacion`. **No hay fecha, premio ni cierre públicos.** Nada de lo que sigue se anuncia con fechas hasta que la administración abra la convocatoria desde `/aula/admin/comunidad?ver=concurso`.
+Estado al 28 de diciembre de 2026: `GET https://api.edvanta.co/api/concurso` responde `preparacion`. La fecha de apertura está **decidida internamente** (abajo) pero **no se anuncia en público** hasta que pase la revisión de puerta de entrada. El premio sigue pendiente y es requisito para abrir.
+
+## 0. Calendario
+
+Fecha de apertura confirmada por Karla Hernández el 28 de diciembre de 2026: **lunes 8 de febrero de 2027**. El cierre no se elige: lo calcula el servidor a los tres meses exactos (`sumarMeses` en `api/lib/aula/concurso.js`).
+
+| Momento | Fecha | Quién |
+|---|---|---|
+| Decidir el monto del premio y confirmar el dinero | antes del **lunes 1 de febrero** | Karla |
+| Revisión de puerta de entrada en producción (sección 8) | semana del **lunes 25 de enero** | Equipo |
+| Anuncio público de la convocatoria | solo después de que la revisión pase | — |
+| **Apertura** desde `/aula/admin/comunidad?ver=concurso` | **lunes 8 de febrero de 2027** | Karla |
+| Fin del plan de 12 semanas | domingo 2 de mayo | Equipos |
+| **Cierre automático de entregas** | **sábado 8 de mayo de 2027** | Servidor |
+| Tope para publicar el resultado (30 días) | lunes 7 de junio | Jurado |
+| **Congreso en vivo** | **jueves 10 y viernes 11 de junio de 2027** | Todos |
+
+**Por qué el premio tiene que estar antes del 8 de febrero.** La página pública dice «Ese día anunciamos el premio» y la API devuelve `premio: null` mientras el estado sea `preparacion`. Abrir sin monto decidido deja esa promesa rota el primer día.
+
+**Dos semanas de margen que conviene conservar.** El plan de 12 semanas termina el 2 de mayo y el cierre es el 8: seis días de colchón para quien se atrasó. Quien entre tarde recibe el plan ajustado al tiempo que queda.
+
+**Semana 7: del 22 al 28 de marzo, y cae Semana Santa** (Jueves Santo 25, Viernes Santo 26, Pascua el domingo 28). Es la semana de escribir «Cómo buscamos» y «Qué encontramos», así que el feriado juega a favor para escribir, pero es el punto clásico de abandono en un proceso largo. Ahí va un correo de reenganche, no uno de recordatorio.
+
+**Si la revisión de puerta de entrada falla**, la fecha se mueve: no se abre con algo roto. La alternativa ya calculada es el lunes 22 de febrero, con cierre el sábado 22 de mayo.
 
 ## 1. Qué es, en una frase
 
@@ -100,8 +123,8 @@ Si uno falla, no se anuncia la fecha. Esta lista es la diferencia entre un lanza
 
 | Decisión | Por qué bloquea | Estado |
 |---|---|---|
-| Fecha de apertura de la convocatoria | De ahí salen las 12 semanas y las fechas del evento | Pendiente |
-| Monto del premio y de dónde sale | No se anuncia premio sin dinero y sin regla de entrega | Pendiente |
+| Fecha de apertura de la convocatoria | De ahí salen las 12 semanas y las fechas del evento | **Resuelta: lunes 8 de febrero de 2027** (ver sección 0) |
+| Monto del premio y de dónde sale | No se anuncia premio sin dinero y sin regla de entrega | Pendiente, **con plazo: 1 de febrero**. Bloquea la apertura |
 | Si el congreso en vivo es gratuito o pago | Cambia toda la campaña | Pendiente |
 | Jurado y comité científico | Ningún nombre sale sin acuerdo escrito | Pendiente |
 | Aliados: universidades, agremiaciones, laboratorios | Igual que el anterior | Pendiente |
