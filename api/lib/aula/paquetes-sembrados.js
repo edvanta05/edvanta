@@ -97,24 +97,27 @@ export async function archivosYaSubidos(db, paquete) {
 const nombresDe = (a) => [a.nombre, ...(Array.isArray(a.buscar) ? a.buscar : [])].map(nombreBase);
 
 /**
- * Clave → pieza de Materiales de campo de la empresa con ese archivo: la
- * publicada, vigente y más reciente, buscada por el nombre del archivo o por
- * su código (PM-CO-000016). `descargable` sale del sello de la pieza: lo que
- * solo se muestra no se descarga en las clases.
+ * Clave → pieza de Materiales de campo de la empresa con ese archivo,
+ * buscada por el nombre del archivo o por su código (PM-CO-000016). Entra
+ * cualquier pieza que no se haya borrado, publicada o no, con o sin registro
+ * sanitario: la publicada primero y, entre iguales, la más reciente.
+ * `descargable`: una pieza publicada sigue su sello (lo que solo se muestra
+ * no se descarga); una sin publicar aún no tiene sello y se descarga como
+ * diga el paquete.
  */
 export async function materialesDeCampo(db, paquete, companyId) {
   const declarados = (Array.isArray(paquete?.archivos) ? paquete.archivos : []).filter((a) => a && a.clave);
   if (!declarados.length || !companyId) return {};
   const filas = await many(
     db,
-    `SELECT f.id, f.original_name, f.extension, m.code,
-            (m.can_print OR m.can_email OR m.can_message OR m.can_social) AS descargable
+    `SELECT f.id, f.original_name, f.extension, m.code, m.status,
+            (m.valid_until IS NOT NULL AND m.valid_until < (now() AT TIME ZONE 'America/Bogota')::date) AS vencida,
+            (m.status <> 'publicado' OR m.can_print OR m.can_email OR m.can_message OR m.can_social) AS descargable
        FROM aula_field_materials m
        JOIN aula_files f ON f.id = m.file_id
-      WHERE m.company_id = $1 AND m.status = 'publicado' AND m.deleted_at IS NULL
-        AND (m.valid_until IS NULL OR m.valid_until >= (now() AT TIME ZONE 'America/Bogota')::date)
+      WHERE m.company_id = $1 AND m.deleted_at IS NULL
         AND f.status = 'listo' AND f.deleted_at IS NULL
-      ORDER BY m.updated_at DESC, m.id DESC`,
+      ORDER BY (m.status = 'publicado') DESC, (m.status = 'borrador') DESC, m.updated_at DESC, m.id DESC`,
     [companyId],
   );
   const out = {};
@@ -123,7 +126,7 @@ export async function materialesDeCampo(db, paquete, companyId) {
     const codigo = String(a.codigo || '').trim().toLowerCase();
     const f = filas.find((x) => nombres.includes(nombreBase(x.original_name)))
       || (codigo && filas.find((x) => String(x.code || '').trim().toLowerCase() === codigo));
-    if (f) out[a.clave] = { fileId: Number(f.id), descargable: Boolean(f.descargable) };
+    if (f) out[a.clave] = { fileId: Number(f.id), descargable: Boolean(f.descargable), estado: f.vencida ? 'vencida' : f.status };
   }
   return out;
 }
@@ -134,10 +137,20 @@ export async function materialesDeCampo(db, paquete, companyId) {
  * del material de campo no rompa la clase (y al revés).
  */
 async function copiarComoContenido(db, storage, fileId, now) {
-  const f = await one(db, 'SELECT original_name, mime_type, extension, storage_key FROM aula_files WHERE id = $1', [fileId]);
+  const f = await one(db, 'SELECT original_name, mime_type, extension, storage_key, size_bytes FROM aula_files WHERE id = $1', [fileId]);
+  // Una copia anterior del mismo archivo (que quizá no alcanzó a entrar a una clase) se reutiliza.
+  const previa = await one(
+    db,
+    `SELECT id FROM aula_files
+      WHERE purpose = 'contenido' AND status = 'listo' AND deleted_at IS NULL
+        AND storage_key LIKE 'paquetes/%' AND original_name = $1 AND size_bytes = $2
+      ORDER BY id DESC LIMIT 1`,
+    [f.original_name, f.size_bytes],
+  );
+  if (previa) return { id: Number(previa.id), nueva: false };
   const partes = [];
   for await (const parte of storage.readStream(f.storage_key)) partes.push(parte);
-  const clave = newStorageKey(f.extension, now);
+  const clave = `paquetes/${newStorageKey(f.extension, now)}`;
   const { sha256, size } = await storage.writeFile(clave, Buffer.concat(partes));
   const fila = await one(
     db,
@@ -145,7 +158,7 @@ async function copiarComoContenido(db, storage, fileId, now) {
      VALUES ($1, $2, $3, $4, $5, $5, $6, 'contenido', 'listo', $7, $7) RETURNING id`,
     [clave, f.original_name, f.mime_type, f.extension, size, sha256, now],
   );
-  return Number(fila.id);
+  return { id: Number(fila.id), nueva: true };
 }
 
 /**
@@ -162,8 +175,9 @@ export async function archivosParaRevision(db, paquete, { companyId, storage = n
   if (storage) {
     for (const [k, pieza] of Object.entries(piezas)) {
       if (ids.has(k)) continue;
-      ids.set(k, await copiarComoContenido(db, storage, pieza.fileId, now));
-      copiados.push(k);
+      const copia = await copiarComoContenido(db, storage, pieza.fileId, now);
+      ids.set(k, copia.id);
+      if (copia.nueva) copiados.push(k);
     }
   }
   return { ids, sinDescarga, copiados };
@@ -333,4 +347,47 @@ async function aplicarRevision(db, paquete, clave, revision, { now, log, hechos,
     await db.query(GUARDAR_ERROR, [fila, error, now]).catch(() => {});
     log({ level: 'error', msg: 'No se pudo aplicar la revisión de un curso de empresa', clave, revision, error });
   }
+}
+
+/**
+ * Pone al día los archivos de las clases de cada curso sembrado: si una pieza
+ * se sube a Materiales de campo después de la revisión, entra a sus clases
+ * (y al kit) sin esperar otra revisión. Solo toca bloques con archivo:
+ * la experiencia y lo que se editó en el panel no cambian. Publica una
+ * versión solo si algo entró. Nunca lanza: cada error queda en el log.
+ */
+export async function sincronizarArchivosDePaquetes(db, { dir = DIR_PAQUETES, storage, now = new Date(), log = () => {} } = {}) {
+  if (!storage) return [];
+  let nombres;
+  try {
+    nombres = readdirSync(dir).filter((f) => f.endsWith('.json')).sort();
+  } catch {
+    return [];
+  }
+  const hechos = [];
+  for (const nombre of nombres) {
+    let clave = nombre.replace(/\.json$/, '');
+    try {
+      const paquete = JSON.parse(readFileSync(path.join(dir, nombre), 'utf8'));
+      clave = String(paquete.clave || clave);
+      if (!(Array.isArray(paquete.archivos) && paquete.archivos.length)) continue;
+      const r = await db.tx(async (tx) => {
+        const vigente = await cursoVigente(tx, clave);
+        if (!vigente) return null;
+        const { ids, sinDescarga, copiados } = await archivosParaRevision(tx, paquete, { companyId: vigente.company_id, storage, now });
+        if (!ids.size) return null;
+        const resumen = await aplicarEnElLugar(tx, paquete, {
+          cursoId: vigente.id, ids, sinDescarga, revision: revisionDe(paquete) || 1, now, soloArchivos: true,
+        });
+        return resumen.agregados || resumen.actualizados ? { courseId: vigente.id, copiados, ...resumen } : null;
+      });
+      if (r) {
+        hechos.push({ clave, ...r });
+        log({ msg: 'Archivos de Materiales de campo en las clases', clave, ...r });
+      }
+    } catch (err) {
+      log({ level: 'error', msg: 'No se pusieron al día los archivos de un curso de empresa', clave, error: err.message });
+    }
+  }
+  return hechos;
 }

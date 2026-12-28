@@ -267,10 +267,12 @@ app.get('/api/health/cursos-empresa', async (_req, res) => {
         revision: paquete.revision || 1,
         cursoVigente: vigente?.id ?? null,
         materialesDeCampo: conteo,
-        // Por clave: si ya es contenido de clase y si está en Materiales de campo (y si su sello deja descargarlo).
+        // Por clave: si ya es contenido de clase, y el estado de su pieza en
+        // Materiales de campo (publicado, borrador, retirado, vencida o false
+        // si no hay pieza con ese archivo), con si su sello deja descargarla.
         archivos: Object.fromEntries((paquete.archivos || []).map((a) => [a.clave, {
           contenido: Boolean(subidos[a.clave]),
-          materialDeCampo: Boolean(piezas[a.clave]),
+          materialDeCampo: piezas[a.clave]?.estado || false,
           ...(piezas[a.clave] ? { descargable: piezas[a.clave].descargable } : {}),
         }])),
       });
@@ -771,6 +773,26 @@ async function start() {
     };
     setTimeout(vueltaPanel, 9 * 60 * 1000);
     setInterval(vueltaPanel, 60 * 60 * 1000);
+  }
+
+  // Cursos de empresa sembrados (lib/aula/paquetes-sembrados.js): cada 15
+  // minutos, la pieza que se sube a Materiales de campo entra a las clases
+  // que la usan (solo bloques con archivo; publica versión solo si algo
+  // entró). Un proceso a la vez. ARCHIVOS_PAQUETES=apagado la detiene.
+  if (process.env.DATABASE_URL && process.env.ARCHIVOS_PAQUETES !== 'apagado') {
+    const vueltaArchivos = async () => {
+      try {
+        const { sincronizarArchivosDePaquetes } = await import('./lib/aula/paquetes-sembrados.js');
+        await conCandado(pool, CANDADOS.ARCHIVOS_PAQUETES, () => sincronizarArchivosDePaquetes(aulaDb, {
+          storage: aulaStorage,
+          log: (x) => console.log(JSON.stringify({ level: 'info', ns: 'aula', ...x })),
+        }));
+      } catch (e) {
+        console.error(JSON.stringify({ level: 'error', msg: 'Falló la puesta al día de archivos de cursos de empresa', error: e.message }));
+      }
+    };
+    setTimeout(vueltaArchivos, 3 * 60 * 1000);
+    setInterval(vueltaArchivos, 15 * 60 * 1000);
   }
 
   // PayPal: cada 15 minutos pone al día las órdenes que quedaron a medias
