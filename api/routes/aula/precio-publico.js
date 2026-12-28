@@ -2,7 +2,7 @@
  * GET /api/aula/precio-certificado/:courseId
  *
  * Cuánto pagaría quien mira por el certificado de un curso propio: según
- * su país (Cloudflare) y, si ya está inscrito, el plazo de la oferta que
+ * su país (por la IP) y, si ya está inscrito, el plazo de la oferta que
  * cuenta desde su inscripción. Es lo mismo que cobrará el checkout
  * (lib/precio-certificado.js). Sin caché: depende de quién pregunta.
  */

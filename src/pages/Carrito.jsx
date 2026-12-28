@@ -53,6 +53,8 @@ function vista(item, oferta, listos = null) {
     forma: portada || ebook ? 'b' : 'w',
     imagen: portada || archivo(item.image || oferta?.portada) || null,
     precio: curso && oferta?.precio ? oferta.precio : Number(item.price) || 0,
+    // «Cerca de MXN 700»: solo una referencia; se cobra en pesos colombianos.
+    local: (curso && oferta?.equivalente) || null,
     lista: curso && oferta?.conDescuento ? oferta.lista : null,
     url: interna(item.url) || (curso ? null : (ebook ? '/ebooks' : '/guias')),
     enLinea: cobrableEnLinea(item, listos),
@@ -134,6 +136,14 @@ function Lado({ children }) {
       <div className="q-in">{children}</div>
     </aside>
   );
+}
+
+/** El total en la moneda de quien compra, si todo lo del carrito lo trae. */
+function EnTuMoneda({ productos }) {
+  const moneda = productos[0]?.local?.moneda;
+  if (!moneda || productos.some((p) => p.local?.moneda !== moneda)) return null;
+  const valor = productos.reduce((s, p) => s + Number(p.local.valor), 0);
+  return <p className="q-fecha">Cerca de {moneda} {valor.toLocaleString('es-CO', { maximumFractionDigits: 2 })}. Se cobra en pesos colombianos; tu banco hace la conversión.</p>;
 }
 
 const Total = ({ valor, moneda = 'COP', texto = 'Total', clase = '' }) => (
@@ -221,6 +231,7 @@ function PasoCarrito() {
         {cobrables.length > 0 ? (
           <>
             <Total valor={total} />
+            <EnTuMoneda productos={cobrables} />
             {vence && <p className="q-fecha">Precio con descuento hasta el {new Date(vence).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', timeZone: 'America/Bogota' })}.</p>}
             <Link className="bt w" to="/carrito/pago">Continuar al pago<Flecha /></Link>
             <div className="q-st"><span className="mk">{LOGOS.visa}{LOGOS.mastercard}{LOGOS.pse}{LOGOS.nequi}</span></div>
@@ -533,6 +544,7 @@ function PasoPago() {
           </div>
         ) : <Lista items={enDolares ? conUsd : cobrables} moneda={enDolares ? 'USD' : 'COP'} />}
         <Total valor={enDolares ? cot.totalUsd : total} moneda={enDolares ? 'USD' : 'COP'} texto={enDolares ? 'Total a pagar' : 'Total'} />
+        {!enDolares && <EnTuMoneda productos={cobrables} />}
         {enDolares && <p className="q-fecha q-tasa">Se cobra en dólares (USD). {textoDeLaTasa(cot)}</p>}
         {aviso && <p className="q-al" role="alert">{aviso}</p>}
         {enDolares ? (
