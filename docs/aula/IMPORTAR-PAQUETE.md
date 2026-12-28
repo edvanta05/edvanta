@@ -185,7 +185,14 @@ empresa con el mismo título, aunque ese curso ya esté archivado
 (`archivosYaSubidos` en `api/lib/aula/paquetes-sembrados.js`). Compara el
 nombre sin mayúsculas ni el « (1)» que agrega Drive, y si hay varias copias
 toma la última subida. Si no encuentra un archivo, deja por fuera el bloque
-que lo usa. En LIRATIDA® son los 9 PDF del material de campo: ficha técnica,
+que lo usa. Al aplicar una revisión, si un archivo no está en las clases, la
+API lo busca también en **Materiales de campo** de la empresa: la pieza
+publicada y vigente con ese nombre de archivo, o con el código del archivo
+(`"codigo": "PM-CO-000016"`). La copia como contenido de clase (otro objeto
+en el almacenamiento, para que retirar la pieza no rompa la clase) y respeta
+su sello: una pieza que solo se muestra queda en la clase sin descarga y no
+entra al kit de salida de campo. Una pieza en borrador, retirada o vencida no
+se usa. En LIRATIDA® son los 9 PDF del material de campo: ficha técnica,
 fichas comerciales, ficha resumida, tríptico, diálogo de visita y las tres
 cartillas, cada uno dentro de las clases que lo usan.
 

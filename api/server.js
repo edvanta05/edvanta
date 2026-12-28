@@ -241,21 +241,38 @@ app.get('/api/health', (_req, res) => {
 
 // Estado de los cursos de empresa sembrados desde el repositorio
 // (api/data/cursos-empresa): si cada revisión se aplicó o con qué error, qué
-// archivos del paquete ya están subidos (sí o no, por clave) y cuántos bloques
+// archivos del paquete ya están en las clases o en Materiales de campo (sí o
+// no, por clave) y cuántos bloques
 // con archivo y asignaciones tiene cada versión del curso. Es público: solo
 // claves, números y estados; ni nombres de archivo, ni personas, ni contenido.
 app.get('/api/health/cursos-empresa', async (_req, res) => {
   try {
-    const { DIR_PAQUETES, archivosYaSubidos } = await import('./lib/aula/paquetes-sembrados.js');
+    const { DIR_PAQUETES, archivosYaSubidos, cursoVigente, materialesDeCampo } = await import('./lib/aula/paquetes-sembrados.js');
     const { readdirSync } = await import('node:fs');
     const paquetes = [];
     for (const nombre of readdirSync(DIR_PAQUETES).filter((f) => f.endsWith('.json')).sort()) {
       const paquete = JSON.parse(readFileSync(path.join(DIR_PAQUETES, nombre), 'utf8'));
+      const vigente = await cursoVigente(aulaDb, paquete.clave);
       const subidos = await archivosYaSubidos(aulaDb, paquete);
+      const piezas = await materialesDeCampo(aulaDb, paquete, vigente?.company_id);
+      const { rows: [conteo] } = vigente
+        ? await pool.query(
+          `SELECT count(*)::int AS total, count(*) FILTER (WHERE status = 'publicado')::int AS publicados
+             FROM aula_field_materials WHERE company_id = $1 AND deleted_at IS NULL`,
+          [vigente.company_id],
+        )
+        : { rows: [null] };
       paquetes.push({
         clave: paquete.clave,
         revision: paquete.revision || 1,
-        archivos: Object.fromEntries((paquete.archivos || []).map((a) => [a.clave, Boolean(subidos[a.clave])])),
+        cursoVigente: vigente?.id ?? null,
+        materialesDeCampo: conteo,
+        // Por clave: si ya es contenido de clase y si está en Materiales de campo (y si su sello deja descargarlo).
+        archivos: Object.fromEntries((paquete.archivos || []).map((a) => [a.clave, {
+          contenido: Boolean(subidos[a.clave]),
+          materialDeCampo: Boolean(piezas[a.clave]),
+          ...(piezas[a.clave] ? { descargable: piezas[a.clave].descargable } : {}),
+        }])),
       });
     }
     const { rows: sembrados } = await pool.query(
@@ -621,6 +638,7 @@ async function start() {
         try {
           const { sembrarPaquetes } = await import('./lib/aula/paquetes-sembrados.js');
           const sembrados = await sembrarPaquetes(aulaDb, {
+            storage: aulaStorage,
             log: (x) => console.log(JSON.stringify({ level: 'info', ns: 'aula', ...x })),
           });
           if (sembrados.length) console.log(JSON.stringify({ level: 'info', ns: 'aula', msg: 'Cursos de empresa sembrados', claves: sembrados.map((x) => x.clave) }));
