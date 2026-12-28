@@ -46,7 +46,7 @@ Tres consecuencias que hay que decir en voz alta, porque es lo que la gente preg
 
 ### Por qué CC BY 4.0 y no una licencia «no comercial»
 
-El artículo publicado en la Biblioteca lleva **Creative Commons Atribución 4.0 Internacional (CC BY 4.0)**, la misma que usa la mayoría de las revistas de acceso abierto.
+El artículo publicado en la Biblioteca lleva **Creative Commons Atribución 4.0 Internacional (CC BY 4.0)**, la misma que usa la mayoría de las revistas de acceso abierto. Aprobada por Karla Hernández el 28 de diciembre de 2026.
 
 La razón es práctica y hay que ser honestos con el autor: `edvanta.co` es un sitio que **vende cursos**. Una licencia `NC` (no comercial) sobre contenido alojado junto a una oferta comercial crea una contradicción que ya está reconocida en el repositorio para las imágenes: «Las NC y ND no sirven: el curso se vende» (`docs/PLANTILLA-CLASE.md`). Y una licencia `ND` impediría corregir una errata o actualizar una referencia.
 
@@ -150,8 +150,8 @@ Ninguna de las tres partes necesita que la otra pierda. Esa es la prueba de que 
 
 | Decisión | Por qué importa | Estado |
 |---|---|---|
-| ¿CC BY 4.0 como licencia de los artículos alojados? | Define qué puede hacer Edvanta y qué puede hacer un tercero | Propuesta, pendiente de aprobación |
-| ¿Quién hace la revisión clínica de los trabajos? | Hoy el único revisor registrado es ella; no escala sola | Pendiente |
+| ¿CC BY 4.0 como licencia de los artículos alojados? | Define qué puede hacer Edvanta y qué puede hacer un tercero | **Aprobada por Karla Hernández el 28 de diciembre de 2026.** Es la licencia de la Biblioteca y está en las bases (`concurso-2027-2`) |
+| ¿Quién hace la revisión clínica de los trabajos? | Hoy el único revisor registrado es ella; no escala sola | Pendiente. Es la que bloquea: sin revisor no hay indexación |
 | ¿Tope de 40 artículos por convocatoria? | Protege el dominio; limita el volumen | Propuesta |
 | ¿Se abre la Biblioteca a trabajos de fuera del concurso? | Sería un segundo flujo, con la misma política | Pendiente |
 | ¿Se tramita ISSN para las memorias? | Toma tiempo; no se promete antes de iniciarlo | Pendiente |
