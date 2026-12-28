@@ -26,7 +26,7 @@ export function adminCertificadosRouter() {
   router.post('/courses/:id/certificate-payments', route(async (req, res) => {
     const courseId = idField(req.params.id, 'id', 'El curso');
     res.status(201).json(await concederPagoDeCertificado(req.aula.db, actorOf(req), {
-      courseId, email: req.body?.email, nota: req.body?.nota,
+      courseId, email: req.body?.email, nota: req.body?.nota, cortesia: req.body?.cortesia ?? false,
     }, { now: req.aula.now }));
   }));
 
