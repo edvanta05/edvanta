@@ -131,6 +131,96 @@ function objetivoDe(x, campo, total) {
  * Valida y normaliza el `data` de un bloque experiencia.
  * Lanza ErrorDeExperiencia con el campo que falló.
  */
+// Solo estructuras de texto y recursos del aula. Nunca se acepta HTML del cliente.
+// Los párrafos derivados siguen alimentando la voz, las citas y la búsqueda.
+export function parrafosDeDocumento(doc) {
+  const contenido = (n) => {
+    if (n.type === 'text') return n.text;
+    if (n.type === 'hardBreak') return ' ';
+    return (n.content || []).map(contenido).join(['paragraph', 'heading'].includes(n.type) ? '' : ' ');
+  };
+  return (doc.content || []).filter(n => n.type !== 'material')
+    .map(n => contenido(n).replace(/\s+/g, ' ').trim()).filter(Boolean);
+}
+
+function leerDocumento(doc, i) {
+  const campo = `secciones.${i}.documento`;
+  const fallo = mensaje => { throw new ErrorDeExperiencia(`Sección ${i + 1}. ${mensaje}`, campo); };
+  let nodos = 0;
+  let recursos = 0;
+  const bloques = ['heading', 'paragraph', 'blockquote', 'orderedList', 'bulletList'];
+  const hijos = {
+    doc: [...bloques, 'material'], paragraph: ['text', 'hardBreak'], heading: ['text', 'hardBreak'],
+    blockquote: bloques, orderedList: ['listItem'], bulletList: ['listItem'], listItem: bloques,
+  };
+  function material(a) {
+    if (++recursos > 12) fallo('Usa hasta 12 recursos por sección.');
+    const { tipo } = a;
+    const t = (v, nombre, max, opcional = false) => texto(v, campo, nombre, max, opcional);
+    const r = { tipo, titulo: t(a.titulo, 'el título o pregunta del recurso', 300) };
+    if (tipo === 'pausa') return { ...r, respuesta: t(a.respuesta, 'la explicación', 900) };
+    r.fuente = t(a.fuente, 'la fuente del recurso', 500);
+    if (tipo === 'tabla') {
+      const filas = lista(a.filas);
+      const ancho = lista(filas[0]).length;
+      if (filas.length < 2 || filas.length > 16 || ancho < 2 || ancho > 6 ||
+          filas.some(fila => lista(fila).length !== ancho)) fallo('Revisa las filas y columnas de la tabla.');
+      return { ...r, filas: filas.map(fila => fila.map(v => t(v, 'el contenido de una celda', 240))) };
+    }
+    if (tipo === 'drive') {
+      const enlace = url(a.url, campo);
+      if (!/^https:\/\/drive\.google\.com\/file\/d\/[\w-]+\/(?:view|preview)(?:\?|#|$)/.test(enlace)) {
+        fallo('Copia el enlace de un archivo de Google Drive.');
+      }
+      return { ...r, url: enlace };
+    }
+    if (!['imagen', 'pdf'].includes(tipo)) fallo('Formato de recurso no admitido.');
+    if (!Number.isSafeInteger(a.fileId) || a.fileId < 1) fallo('Termina de subir el archivo.');
+    r.fileId = a.fileId;
+    if (tipo === 'imagen') r.alt = t(a.alt, 'la descripción de la imagen', 350);
+    if (tipo === 'pdf') {
+      if (!Number.isInteger(a.pagina) || a.pagina < 1 || a.pagina > 9999) fallo('Revisa la página inicial.');
+      r.pagina = a.pagina;
+    }
+    return r;
+  }
+  function leer(n, padre, nivel) {
+    if (++nodos > 1200 || nivel > 9) fallo('Simplifica el formato o divide la sección.');
+    const type = obj(n).type;
+    if (padre ? !hijos[padre].includes(type) : type !== 'doc') fallo('Formato de texto no admitido.');
+    if (type === 'material') return { type, attrs: material(obj(n.attrs)) };
+    if (type === 'hardBreak') return { type };
+    if (type === 'text') {
+      if (typeof n.text !== 'string' || !n.text || n.text.length > MAX.largo) fallo('Revisa la extensión del texto.');
+      const marks = lista(n.marks);
+      if (new Set(marks.map(m => obj(m).type)).size !== marks.length || marks.length > 5) fallo('Revisa los estilos del texto.');
+      return { type, text: n.text, ...(marks.length ? { marks: marks.map(m => {
+        if (['bold', 'italic', 'strike', 'underline'].includes(obj(m).type)) return { type: m.type };
+        if (obj(m).type !== 'link') fallo('Estilo no admitido.');
+        const href = url(obj(m.attrs).href, campo);
+        if (!href || href.length > 2048) fallo('Revisa el enlace.');
+        return { type: 'link', attrs: { href } };
+      }) } : {}) };
+    }
+    const content = lista(n.content).map(v => leer(v, type, nivel + 1));
+    if (!content.length && !['paragraph', 'heading'].includes(type)) fallo('Completa el bloque de texto.');
+    if (type === 'listItem' && content[0].type !== 'paragraph') fallo('Revisa el formato de la lista.');
+    const nodo = { type, content };
+    if (type === 'heading') nodo.attrs = { level: 3 };
+    if (type === 'orderedList') nodo.attrs = { start: Number.isSafeInteger(n.attrs?.start) && n.attrs.start > 0 ? n.attrs.start : 1 };
+    return nodo;
+  }
+  const limpio = leer(doc, '', 0);
+  if (JSON.stringify(limpio).length > 96000) fallo('Divide el contenido en dos secciones.');
+  return limpio;
+}
+
+export function archivosDeExperiencia(d) {
+  return lista(d?.secciones).flatMap(s => lista(s?.documento?.content)
+    .filter(n => n?.type === 'material' && ['imagen', 'pdf'].includes(n.attrs?.tipo))
+    .map(n => n.attrs));
+}
+
 export function leerExperiencia(entrada) {
   const d = obj(entrada);
   const gancho = obj(d.gancho);
@@ -153,9 +243,12 @@ export function leerExperiencia(entrada) {
     }),
     secciones: enLimite(lista(d.secciones), 'secciones', 'secciones', 'Secciones del desarrollo').map((s, i) => {
       const x = obj(s);
+      const documento = x.documento == null ? null : leerDocumento(x.documento, i);
+      const parrafos = documento ? parrafosDeDocumento(documento) : lista(x.parrafos);
       return {
+        ...(documento ? { documento } : {}),
         titulo: texto(x.titulo, `secciones.${i}.titulo`, 'el título de la sección', MAX.corto),
-        parrafos: enLimite(lista(x.parrafos), 'parrafos', `secciones.${i}.parrafos`, 'Párrafos')
+        parrafos: enLimite(parrafos, 'parrafos', `secciones.${i}.parrafos`, 'Párrafos')
           .map((p, j) => texto(p, `secciones.${i}.parrafos.${j}`, 'el párrafo', MAX.largo)),
       };
     }),
