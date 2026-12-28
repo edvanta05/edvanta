@@ -6,18 +6,18 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Link } from '../navegacion';
 import {
-  ArrowRight, BarChart3, Bookmark, Check, ChevronDown, ChevronLeft, ChevronRight, CircleCheck, Copy, Download, EyeOff,
-  FileText, Flag, Link2, MessageCircle, MoreHorizontal, Pencil, Repeat2, Send, Trash2, UserCheck, UserPlus,
+  ArrowRight, BarChart3, Bookmark, Check, ChevronDown, ChevronLeft, ChevronRight, CircleCheck, Copy, EyeOff,
+  Flag, Link2, MessageCircle, MoreHorizontal, Pencil, Repeat2, Send, Trash2, UserCheck, UserPlus,
 } from 'lucide-react';
 import { del, fileUrl, get, patch, post, put } from '../api';
-import { fmtBytes, plural } from '../labels';
+import { plural } from '../labels';
 import { useAulaSession } from '../session';
 import { Modal } from '../ui/Dialog';
 import { useToast } from '../ui/Toast';
 import { Avatar, Carga, ConEnlaces, cx, Falla, haceCuanto, inicialesDe, useAccion } from './piezas';
 import { anotarApertura, compacto, REACCIONES, reaccionDe, textoDelMotivo } from './red';
 
-const PdfViewer = lazy(() => import('../blocks/PdfViewer'));
+const CarruselPdf = lazy(() => import('./CarruselPdf'));
 
 const NOMBRE_TIPO = { publicacion: null, pregunta: 'Pregunta', caso: 'Caso', recurso: 'Recurso', encuesta: 'Encuesta' };
 const LARGO = 420;
@@ -93,25 +93,10 @@ function Fotos({ pub, fotos }) {
 /* ── PDF ──────────────────────────────────────────────────── */
 
 function Documento({ pub, doc }) {
-  const [abierto, setAbierto] = useState(false);
   return (
-    <div className="rs-doc">
-      <div className="rs-doch">
-        <FileText className="i" aria-hidden="true" />
-        <span><b>{doc.nombre}</b><small>PDF · {fmtBytes(doc.tamano)}</small></span>
-        <a className="rs-ib" href={fileUrl(doc.fileId, { download: true })} onClick={() => anotarApertura(pub)} aria-label={`Descargar ${doc.nombre}`}><Download className="i" aria-hidden="true" /></a>
-        <button type="button" className="btn o" aria-expanded={abierto} onClick={() => { setAbierto((v) => !v); if (!abierto) anotarApertura(pub); }}>
-          {abierto ? 'Cerrar' : 'Ver el documento'}
-        </button>
-      </div>
-      {abierto && (
-        <div className="rs-docv">
-          <Suspense fallback={<div className="espera" role="status"><span className="sr-only">Abriendo el documento</span><span /></div>}>
-            <PdfViewer fileId={doc.fileId} title={doc.nombre} canDownload mode="presentacion" />
-          </Suspense>
-        </div>
-      )}
-    </div>
+    <Suspense fallback={<div className="rs-pdf"><div className="rs-pdfv" style={{ aspectRatio: '4 / 3' }}><span className="rs-pdfc" /></div></div>}>
+      <CarruselPdf doc={doc} alAbrir={() => anotarApertura(pub)} />
+    </Suspense>
   );
 }
 
@@ -179,7 +164,7 @@ function Reaccionar({ pub, alReaccionar }) {
 function ResumenReacciones({ pub }) {
   const top = REACCIONES.filter((r) => pub.reacciones.tipos[r.clave] > 0)
     .sort((a, b) => pub.reacciones.tipos[b.clave] - pub.reacciones.tipos[a.clave]).slice(0, 3);
-  if (!pub.reacciones.total && !pub.respuestas && !pub.compartidos && pub.alcance === null) return null;
+  if (!pub.reacciones.total && !pub.respuestas && !pub.compartidos) return null;
   const detalle = REACCIONES.filter((r) => pub.reacciones.tipos[r.clave]).map((r) => `${r.texto}: ${pub.reacciones.tipos[r.clave]}`).join(', ');
   return (
     <div className="rs-resumen">
@@ -372,16 +357,19 @@ export default function Publicacion({
     <article className="cd po rs-po" data-pub={pub.id} ref={refVista} aria-labelledby={`pub-${pub.id}`}>
       {motivo && <p className="rs-motivo">{motivo}</p>}
       <header>
-        <Avatar iniciales={pub.autor.iniciales} foto={pub.autor.foto} tam={50} />
+        <Persona autor={pub.autor} desde={pub.id}><Avatar iniciales={pub.autor.iniciales} foto={pub.autor.foto} tam={48} /></Persona>
         <div>
           <b id={`pub-${pub.id}`}><Persona autor={pub.autor} desde={pub.id}>{pub.autor.nombre}</Persona>
             {puedeSeguir && <button type="button" className="rs-seguir" onClick={() => alSeguir(pub.autor, true)}><UserPlus className="i" aria-hidden="true" />Seguir</button>}
             {pub.sigoAutor && !pub.autor.yo && <span className="rs-sigo"><UserCheck className="i" aria-hidden="true" />Siguiendo</span>}
           </b>
-          <small>{[pub.autor.detalle, pub.area !== 'general' && pub.areaNombre, haceCuanto(pub.creadaEl), pub.editadaEl && 'editada'].filter(Boolean).join(' · ')}</small>
+          {pub.autor.detalle && <span className="rs-tit">{pub.autor.detalle}</span>}
+          <small>
+            {[haceCuanto(pub.creadaEl), pub.editadaEl && 'editada', pub.area !== 'general' && pub.areaNombre].filter(Boolean).join(' · ')}
+            {etiqueta && <span className="rs-tipo">{etiqueta}</span>}
+            {pub.resuelta && <span className="rs-tipo rs-ok"><Check className="i" aria-hidden="true" />Resuelta</span>}
+          </small>
         </div>
-        {etiqueta && <span className="lb">{etiqueta}</span>}
-        {pub.resuelta && <span className="lb rs-ok"><Check className="i" aria-hidden="true" />Resuelta</span>}
         <div className="nt mas-op"><button type="button" className="re" aria-label="Más opciones" aria-expanded={menu} onClick={() => setMenu((v) => !v)} onBlur={(ev) => { if (!ev.currentTarget.parentNode.contains(ev.relatedTarget)) setMenu(false); }}><MoreHorizontal className="i" aria-hidden="true" /></button>
           {menu && (
             <div className="sug np menu-per">
@@ -423,7 +411,6 @@ export default function Publicacion({
         </div>
       )}
 
-      <ResumenReacciones pub={pub} />
       {pub.autor.yo && pub.alcance !== null && (
         <Link className="rs-alcance" to={`/aula/muro/estadisticas?p=${pub.id}`}>
           <BarChart3 className="i" aria-hidden="true" />
@@ -431,6 +418,7 @@ export default function Publicacion({
           <b>Ver estadísticas</b>
         </Link>
       )}
+      <ResumenReacciones pub={pub} />
 
       <footer className="rs-pie">
         <Reaccionar pub={pub} alReaccionar={reaccionar} />

@@ -6,8 +6,8 @@
  */
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { pngBytes, seedUser, startTestApp, uploadFile } from './helpers.js';
-import { audienciaDePerfil, correoQueToca, correrCorreosPerfil, ejemploDePerfil } from '../lib/aula/correos-perfil.js';
-import { AUTOMATICOS } from '../lib/aula/correos-panel.js';
+import { audienciaDePerfil, correoQueToca, correrCorreosPerfil, ejemploDePerfil, PERFIL } from '../lib/aula/correos-perfil.js';
+import { AUTOMATICOS, encenderAutomatico, modosDeAutomaticos } from '../lib/aula/correos-panel.js';
 
 // Lunes 4 de enero de 2027, 10:00 en Bogotá.
 const AHORA = new Date('2027-01-04T15:00:00Z');
@@ -84,6 +84,27 @@ describe('correos para completar el perfil', () => {
       .toEqual(['ana@perfil.co', 'beto@perfil.co', 'doc@perfil.co', 'ines@perfil.co']);
   });
 
+  it('no sale nada antes del lunes 28 de diciembre de 2026 a las 8:00 en Bogotá', async () => {
+    expect(PERFIL.desde.toISOString()).toBe('2026-12-28T13:00:00.000Z');
+    // Domingo 27, 10:00 en Bogotá: en horario, pero todavía no.
+    expect(await vuelta(new Date('2026-12-27T15:00:00Z'))).toMatchObject({ enviados: 0, espera: '2026-12-28T13:00:00.000Z' });
+    expect(await vuelta(new Date('2026-12-28T12:59:00Z'))).toMatchObject({ enviados: 0 });
+    expect(enviados).toHaveLength(0);
+  });
+
+  it('queda encendida, y el panel apaga y enciende cualquier automático', async () => {
+    expect((await modosDeAutomaticos(t.db, {}))['correos-perfil'].modo).toBe('enviar');
+    // La variable del servidor manda sobre el panel.
+    expect((await modosDeAutomaticos(t.db, { CORREOS_PERFIL: 'apagado' }))['correos-perfil'].modo).toBe(null);
+    for (const clave of Object.keys(AUTOMATICOS)) {
+      await encenderAutomatico(t.db, clave, true, null, {});
+      expect((await modosDeAutomaticos(t.db, {}))[clave].modo).toBe('enviar');
+      await encenderAutomatico(t.db, clave, false, null, {});
+      expect((await modosDeAutomaticos(t.db, {}))[clave].modo).toBe(null);
+    }
+    await encenderAutomatico(t.db, 'correos-perfil', true, null, {});
+  });
+
   it('fuera del horario no envía', async () => {
     // 3:00 en Bogotá.
     expect(await vuelta(new Date('2027-01-04T08:00:00Z'))).toMatchObject({ enviados: 0 });
@@ -97,7 +118,10 @@ describe('correos para completar el perfil', () => {
     expect(ana.html).toContain('Tu foto');
     expect(ana.html).toContain('Tu titular');
     expect(ana.html).toContain(`${SITIO}/aula/perfil?`);
-    expect(ana.html).toContain('red-colegas.jpg');
+    // El video de un minuto: la miniatura enlazada y el enlace en el texto.
+    expect(ana.html).toContain(`${SITIO}/img/correos/tutorial-perfil.jpg`);
+    expect(ana.html).toContain(`${SITIO}/tutoriales/completa-tu-perfil?utm_source=correo&amp;utm_medium=email&amp;utm_campaign=perfil-completo&amp;utm_content=perfil-foto-video`);
+    expect(ana.html).toContain('Mira el video de un minuto');
     expect(ana.headers['List-Unsubscribe']).toContain('/api/correos/baja?i=');
     expect(ana.html).not.toMatch(/COP|\$\s?\d|certificado de aprobación/i);
 
@@ -107,6 +131,7 @@ describe('correos para completar el perfil', () => {
     expect(beto.html).toContain('una persona visitó');
     expect(beto.html).toContain('una conversación');
     expect(beto.html).not.toContain('certificados de Edvanta ya');
+    expect(beto.html).toContain('perfil-trayectoria-video');
 
     // Quien estudia con su institución entra por el campus.
     expect(para('ines')[0].html).toContain(`${SITIO}/campus/perfil?`);

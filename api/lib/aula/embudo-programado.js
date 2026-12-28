@@ -34,7 +34,7 @@
  *  11. correos-equipo          CORREOS_EQUIPO         (correos-equipo.js):
  *      acompañamiento al equipo de cada institución, sin venta.
  *  12. correos-perfil          CORREOS_PERFIL         (correos-perfil.js):
- *      hasta tres correos para completar el perfil y dejarse ver en Colegas.
+ *      hasta dos correos, con el video, para completar el perfil.
  *
  *  Cuidados:
  *   · Solo cuenta lo que pasó desde INICIO_DEL_EMBUDO: las matrículas y

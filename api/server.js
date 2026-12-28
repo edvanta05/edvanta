@@ -644,8 +644,14 @@ async function start() {
         console.error(JSON.stringify({ level: 'error', msg: 'Falló el embudo programado', error: e.message }));
       }
     };
-    setTimeout(vuelta, 3 * 60 * 1000);
-    setInterval(vuelta, 60 * 60 * 1000);
+    // Al minuto 1 de cada hora (Bogotá va en horas enteras respecto a UTC):
+    // la primera vuelta del horario de envío sale a las 8:01 y no al
+    // minuto en que arrancó el servidor. Tras un arranque se corre una
+    // vuelta a los 3 minutos, salvo que la de la hora llegue antes de 10.
+    const HORA_MS = 60 * 60 * 1000;
+    const hastaLaHora = HORA_MS - (Date.now() % HORA_MS) + 60 * 1000;
+    if (hastaLaHora > 10 * 60 * 1000) setTimeout(vuelta, 3 * 60 * 1000);
+    setTimeout(() => { vuelta(); setInterval(vuelta, HORA_MS); }, hastaLaHora);
   }
 
   // Campaña del Curso de Gestión de Calidad (lib/aula/campana-gestion-calidad.js).
