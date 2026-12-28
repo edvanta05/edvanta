@@ -25,11 +25,32 @@ describe('aulas de herramientas por ruta', () => {
     }
   });
 
-  it('salud tiroidea es la ruta abierta y tiene herramientas en las tres dimensiones', () => {
-    expect(AULAS_ABIERTAS.map((a) => a.slug)).toEqual(['tiroides']);
-    const tiroides = aulaPorSlug('tiroides');
-    for (const dim of ORDEN_DIMENSIONES) {
-      expect(tiroides.herramientas.filter((h) => h.dimension === dim).length).toBeGreaterThanOrEqual(4);
+  it('las rutas abiertas tienen herramientas en las tres dimensiones', () => {
+    expect(AULAS_ABIERTAS.map((a) => a.slug)).toEqual(['tiroides', 'diabetes']);
+    for (const aula of AULAS_ABIERTAS) {
+      for (const dim of ORDEN_DIMENSIONES) {
+        expect(aula.herramientas.filter((h) => h.dimension === dim).length, `${aula.slug}/${dim}`).toBeGreaterThanOrEqual(4);
+      }
+      expect(aula.alarmas.length, aula.slug).toBeGreaterThanOrEqual(5);
+    }
+  });
+
+  it('diabetes dice lo que ninguna herramienta suya puede hacer', () => {
+    const diabetes = aulaPorSlug('diabetes');
+    const propios = diabetes.limites.join(' ');
+    expect(propios).toMatch(/dosis de insulina calculada/i);
+    expect(propios).toMatch(/no interpretamos una glucometría/i);
+    expect(propios).toMatch(/no te damos una dieta/i);
+    // Y sus indicadores traen denominador, no un número suelto.
+    expect(diabetes.indicadores.length).toBe(2);
+    for (const i of diabetes.indicadores) expect(i.texto).toMatch(/de las personas/i);
+  });
+
+  it('la herramienta de preparar la consulta sirve en cualquier ruta abierta', () => {
+    for (const aula of AULAS_ABIERTAS) {
+      const consulta = aula.herramientas.find((h) => h.id === 'consulta');
+      expect(consulta.to, aula.slug).toBe(`/mi-cuidado/ruta/${aula.slug}/consulta`);
+      expect(consulta.estado).toBe('disponible');
     }
   });
 
@@ -50,9 +71,13 @@ describe('aulas de herramientas por ruta', () => {
     expect(abiertas.length).toBeGreaterThan(5);
     for (const h of abiertas) {
       expect(h.to, h.id).toMatch(/^\/(fst-app|mi-espacio|mi-cuidado)\//);
-      // La sección existe en el portal, no es un enlace inventado.
-      const seccion = h.to.replace('/fst-app/', '');
-      expect(readFileSync('src/pages/FstAppPortal.jsx', 'utf8')).toContain(`/fst-app/${seccion}`);
+      // La sección existe de verdad, no es un enlace inventado.
+      if (h.to.startsWith('/fst-app/')) {
+        const seccion = h.to.replace('/fst-app/', '');
+        expect(readFileSync('src/pages/FstAppPortal.jsx', 'utf8')).toContain(`/fst-app/${seccion}`);
+      } else {
+        expect(APP).toMatch(/path="\/mi-cuidado\/ruta\/:ruta\/consulta"/);
+      }
     }
   });
 

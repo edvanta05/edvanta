@@ -62,9 +62,21 @@ farmacéutica:
 | **Psico** | Lo que la persona piensa y siente | Lo que le preocupa del medicamento, sus preguntas, preparar la consulta, el mapa de sus olvidos |
 | **Social** | Lo que la rodea | Citas y controles, su historia en una línea, la autorización y la entrega, quién la acompaña |
 
-Salud tiroidea es la ruta abierta: seis herramientas ya existen en
-`/fst-app` y aquí se enlazan, dos están a medias y cuatro en preparación.
-Las otras cinco rutas declaran su aula vacía, para no prometer de más.
+Hay dos rutas abiertas:
+
+- **Salud tiroidea**: seis herramientas ya existen en `/fst-app` y aquí se
+  enlazan, dos están a medias y cuatro en preparación.
+- **Diabetes tipo 2**: las doce están definidas con su contenido clínico
+  verificado, pero once en preparación. El espacio que existe hoy
+  (`/fst-app`) es de Feliz Sin Tiroides y no le sirve a una persona con
+  diabetes: sus herramientas hay que construirlas.
+
+La única que ya funciona en **cualquier** ruta es «Preparar mi consulta»
+(`/mi-cuidado/ruta/<ruta>/consulta`): lo que la persona escribe se queda en
+su navegador, no viaja a ningún servidor y por eso no pide autorización de
+datos de salud. Es el modelo de las que siguen.
+
+Las otras cuatro rutas declaran su aula vacía, para no prometer de más.
 
 **El modelo que se le vende a una institución** no son los datos de nadie:
 son cinco indicadores del grupo —cobertura de tomas, continuidad del

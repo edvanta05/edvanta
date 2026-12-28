@@ -5,9 +5,11 @@
  *  En el aula todos los perfiles se ven: un perfil completo es lo que
  *  hace que te encuentren y te escriban en Colegas.
  *
- *  APAGADO hasta que administración lo encienda en el panel (Correos ›
- *  Automáticos: «Completar el perfil profesional»), o con
- *  CORREOS_PERFIL=simular|enviar|apagado en el servidor.
+ *  ENCENDIDO por la migración 313, a pedido de la dirección: el primer
+ *  envío sale el lunes 28 de diciembre de 2026 a las 8:00 en Bogotá
+ *  (PERFIL.desde). Se apaga en el panel (Correos › Automáticos:
+ *  «Completar el perfil profesional») o con
+ *  CORREOS_PERFIL=simular|enviar|apagado en el servidor, que manda.
  *
  *  A QUIÉN. Participantes y docentes con cuenta activa desde hace 2 días o
  *  más a quienes les falta algo de un perfil listo: foto, titular, ciudad,
@@ -19,6 +21,9 @@
  *   1. perfil-foto         foto, titular y ciudad: «ponle cara a tu perfil».
  *   2. perfil-trayectoria  experiencia o estudios; sus certificados de
  *                          Edvanta ya salen solos.
+ *  Los dos llevan el video de un minuto «Así completas tu perfil»
+ *  (/tutoriales/completa-tu-perfil): la miniatura con el botón de
+ *  reproducir y un enlace en el texto.
  *  Lo que dice de la persona (lo que le falta, sus certificados, quién
  *  visitó su perfil, sus mensajes sin leer) sale de la base al enviar; lo
  *  que no hay, no se menciona.
@@ -27,7 +32,10 @@
  *   · A lo sumo dos correos, con 5 días o más entre uno y otro, y ninguno
  *     el mismo día que otro correo automático del aula.
  *   · Se detiene en cuanto el perfil está listo.
- *   · De 8:00 a 20:00 en Bogotá, POR_HORA por vuelta y POR_DIA por día.
+ *   · De 8:00 a 20:00 en Bogotá, porHora por vuelta y porDia por día. La
+ *     vuelta corre al minuto 1 de cada hora (server.js): la primera del
+ *     día sale a las 8:01. porDia deja cupo en Brevo para los correos de
+ *     compras, descargas y contraseñas.
  *   · Cada envío se reserva en embudo_correos: nunca dos veces el mismo.
  *   · FRENO: con 2 quejas por spam, o si rebota el 5 % de al menos 20
  *     envíos, se detiene solo.
@@ -36,7 +44,7 @@
  */
 import { many, one } from './db.js';
 import {
-  boton, cartaCorreo, conUtm, destacado, enlace, filas, nota, parrafo, pasos, recuadro, saludo,
+  boton, cartaCorreo, conUtm, destacado, enlace, enlaceEnTexto, filas, nota, parrafo, pasos, recuadro, saludo,
 } from './correo-diseno.js';
 import { enlaceDeBaja } from './bajas.js';
 import { HORARIO_DE_ENVIO, horaEnBogota, inicioDelDiaEnBogota, modoDeCampana, primerNombre } from './campana-gestion-calidad.js';
@@ -50,8 +58,16 @@ export const PERFIL = Object.freeze({
   plantillas: ['perfil-foto', 'perfil-trayectoria'],
   diasDeCuenta: 2,
   diasEntreCorreos: 5,
-  porHora: 30,
+  porHora: 100,
   porDia: 200,
+  // Antes de esta hora no sale ninguno: lunes 28 de diciembre de 2026, 8:00 en Bogotá.
+  desde: new Date('2026-12-28T13:00:00Z'),
+});
+/** El video que acompaña los dos correos. */
+export const VIDEO_DEL_PERFIL = Object.freeze({
+  ruta: '/tutoriales/completa-tu-perfil',
+  miniatura: '/img/correos/tutorial-perfil.jpg',
+  alt: 'Video de 1 minuto: así completas tu perfil en Edvanta. Pantalla del perfil de una química farmacéutica con foto, portada y titular, y el botón de reproducir',
 });
 export const FRENO_PERFIL = Object.freeze({ quejas: 2, rebotes: 0.05, minimo: 20 });
 
@@ -89,6 +105,8 @@ export function correoDePerfil(d, { siteUrl = 'https://edvanta.co', bajaUrl } = 
   const base = d.base || '/aula';
   const u = (ruta, que) => conUtm(`${sitio}${ruta}`, PERFIL.id, `${d.plantilla}-${que}`);
   const perfil = u(`${base}/perfil`, 'boton');
+  const video = u(VIDEO_DEL_PERFIL.ruta, 'video');
+  const verVideo = parrafo(`¿Prefieres verlo antes? ${enlaceEnTexto('Mira el video de un minuto', video)}: te mostramos cada paso en la plataforma.`);
   const falta = d.falta || {};
   const colegas = d.colegas >= 20 ? `${Number(d.colegas).toLocaleString('es-CO')} colegas` : 'tus colegas';
   const visitas = d.visitas > 0
@@ -118,6 +136,7 @@ export function correoDePerfil(d, { siteUrl = 'https://edvanta.co', bajaUrl } = 
       visitas,
       parrafo('A tu perfil le falta:'),
       filas(lista),
+      verVideo,
       mensajes,
       boton('Completar mi perfil', perfil),
       nota('Tu foto, tu titular y tu trayectoria las ven las personas con cuenta en el aula. Tu correo y tu teléfono nunca se muestran.'),
@@ -141,6 +160,7 @@ export function correoDePerfil(d, { siteUrl = 'https://edvanta.co', bajaUrl } = 
       d.certificados > 0
         ? recuadro(parrafo(`Tus ${d.certificados === 1 ? 'certificado' : `${d.certificados} certificados`} de Edvanta ya ${d.certificados === 1 ? 'aparece' : 'aparecen'} en tu perfil, con su código de verificación.`, 'margin:0;'))
         : '',
+      verVideo,
       visitas,
       mensajes,
       boton('Agregar mi experiencia', perfil),
@@ -153,9 +173,7 @@ export function correoDePerfil(d, { siteUrl = 'https://edvanta.co', bajaUrl } = 
     asunto,
     pre,
     hero,
-    imagen: d.plantilla === 'perfil-foto'
-      ? { src: `${sitio}/img/correos/red-colegas.jpg`, alt: 'Tarjetas de colegas en el directorio del aula de Edvanta, con foto, titular, ciudad y botón Seguir' }
-      : null,
+    imagen: { src: `${sitio}${VIDEO_DEL_PERFIL.miniatura}`, alt: VIDEO_DEL_PERFIL.alt, url: video },
     cuerpo,
     campana: PERFIL.id,
     contenido: d.plantilla,
@@ -270,6 +288,7 @@ const totalDeColegas = async (db) => (await one(
 export async function correrCorreosPerfil(db, mailer, { modo: valor = null, now = new Date(), siteUrl = 'https://edvanta.co', secreto = null } = {}) {
   const modo = modoDeCampana(valor);
   if (!modo) return { modo: 'apagada', personas: 0, enviados: 0 };
+  if (now < PERFIL.desde) return { modo, personas: 0, enviados: 0, espera: PERFIL.desde.toISOString() };
   const estado = await estadoDePerfil(db, { now });
   const cupo = Math.max(0, Math.min(PERFIL.porHora, PERFIL.porDia - estado.hoy));
   const personas = await audienciaDePerfil(db, { now, tope: modo === 'simular' ? 5000 : Math.max(cupo, 1) });

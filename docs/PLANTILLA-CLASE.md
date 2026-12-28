@@ -98,3 +98,14 @@ Salen de estos mismos datos. Para que suenen bien:
 
 - el texto alternativo de cada figura se lee en voz alta: que resuma la conclusión en una frase;
 - siglas nuevas: agregarlas a `contenido/voz/pronunciacion.mjs`.
+
+### Clase en formato podcast
+
+En vez de la lectura en voz alta, una clase puede tener su versión contada: guion propio, voz paisa, un personaje y música suave.
+
+1. Escribir el guion en `contenido/voz/podcast/<paquete>.mjs` (modelo: `liraglutida-visita-1.mjs`). Solo datos que ya estén en la lectura; cada parte dice qué partes de la clase cuenta.
+2. `node scripts/generar-podcast-clase.mjs <paquete> --clase <n> --guion`: lo revisa sin gastar y da la huella `lectura`.
+3. El mismo comando sin `--guion` graba y mezcla. Al corregir una línea solo se paga esa. En Claude Code, con `NODE_USE_ENV_PROXY=1` y la clave de ElevenLabs guardada en el entorno.
+4. Generar la migración del paquete con un número nuevo en `index.mjs`.
+
+Voces: Andrea (Medellín) conduce; Laura es la doctora. Música en `contenido/voz/pistas/`, sirve para las demás clases. Empezar una línea con `[clearly]` hace carraspear a la voz, y `[softly]` o `[quietly]` la ponen a susurrar: usarlas poco. Si la lectura cambia, el podcast no se publica hasta releer el guion y poner la huella nueva.

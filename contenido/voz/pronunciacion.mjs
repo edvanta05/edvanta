@@ -6,6 +6,8 @@
  * y lee el resultado: el comando avisa de las siglas que no están aquí.
  */
 export const REGLAS = [
+  // De corrido, la voz dice «Advanta».
+  [/\bEdvanta\b/g, 'Ed Vanta'],
   // La sigla entre paréntesis repite lo que se acaba de decir.
   [/hemoglobina glicosilada \(HbA1c\)/gi, 'hemoglobina glicosilada'],
   [/tasa de filtración glomerular \(TFG\)/gi, 'tasa de filtración glomerular'],
