@@ -88,6 +88,8 @@ async function principal() {
   let total = 0;
   for (const [i, { titulo, unidad, ...exp }] of CLASES.entries()) {
     if (solo && solo !== i + 1) continue;
+    // Esa clase ya tiene su versión en podcast (generar-podcast-clase.mjs): no se reemplaza.
+    if (manifiesto[titulo]?.tipo === 'podcast') { console.log(`✓ ${i + 1}. ${titulo} (podcast)`); continue; }
     const guion = guionDeClase(titulo, leerExperiencia(exp));
     const texto = guion.map((g) => g.texto).join('\n\n');
     const huella = huellaDeGuion(guion);

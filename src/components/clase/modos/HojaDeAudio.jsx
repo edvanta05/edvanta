@@ -32,6 +32,8 @@ export default function HojaDeAudio({ d, partes, capitulos, titulo, imagen, marc
   const p = partes[i];
   const capitulo = useMemo(() => capitulos.findIndex((c) => c.titulo === p.capitulo), [capitulos, p]);
   const suena = fase === 'sonando' || fase === 'cargando';
+  // En un podcast se lee lo que se oye, no la lectura de la clase.
+  const dicho = d.audio?.textos?.[p.id];
 
   useEffect(() => {
     const alTeclear = (e) => { if (e.key === 'Escape') onCerrar(); };
@@ -54,7 +56,7 @@ export default function HojaDeAudio({ d, partes, capitulos, titulo, imagen, marc
             <>
               {imagen && p.id === partes[0].id && <img src={imagen.src} alt="" width={imagen.ancho} height={imagen.alto} />}
               {p.imagen !== undefined && <img className="m-lam" src={d.ilustraciones[p.imagen].src} alt={d.ilustraciones[p.imagen].alt} width={d.ilustraciones[p.imagen].ancho} height={d.ilustraciones[p.imagen].alto} />}
-              {p.items ? <ul>{p.items.map((x) => <li key={x}>{x}</li>)}</ul> : <p className="m-voz">{p.texto}</p>}
+              {dicho ? dicho.map((x, n) => <p className="m-voz" key={n}>{x}</p>) : p.items ? <ul>{p.items.map((x) => <li key={x}>{x}</li>)}</ul> : <p className="m-voz">{p.texto}</p>}
             </>
           )}
         </div>

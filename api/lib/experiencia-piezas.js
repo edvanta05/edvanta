@@ -314,6 +314,14 @@ export function leerPiezas(d, h) {
       // [segundo en que empieza, parte de la clase que suena]
       marcas: entre(lista(x.marcas), 1, 200, 'audio.marcas', 'Marcas del audio').map((m, i) => [numero(lista(m)[0], `audio.marcas.${i}`), texto(lista(m)[1], `audio.marcas.${i}`, 'la parte que suena', 40)]),
     };
+    // Un podcast no dice lo mismo que la lectura: trae la transcripción de cada parte.
+    if (x.textos !== undefined) {
+      const partes = new Set(salida.audio.marcas.map((m) => m[1]));
+      salida.audio.textos = Object.fromEntries(Object.entries(obj(x.textos)).map(([id, dicho]) => {
+        if (!partes.has(id)) throw new Fallo('La transcripción nombra una parte que no suena.', 'audio.textos');
+        return [id, entre(lista(dicho), 1, 40, `audio.textos.${id}`, 'Transcripción').map((x, i) => texto(x, `audio.textos.${id}.${i}`, 'lo que se oye', 2000))];
+      }));
+    }
   }
   return salida;
 }
