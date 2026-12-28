@@ -90,15 +90,19 @@ describe('Mensajes', () => {
     bien(await escribe('karla', 'valentina', 'Gracias'), 201);
   });
 
-  it('a quien tiene el perfil oculto no se le encuentra, salvo que te siga', async () => {
-    expect((await escribe('karla', 'oculta', 'Hola')).status).toBe(404);
-    expect((await c('karla').get(`/mensajes/con/${id('oculta')}`)).status).toBe(404);
-    // Quien tiene el perfil oculto sí puede escribir a un perfil visible.
+  it('a quien tiene el perfil oculto también se le escribe, sin mostrar su foto', async () => {
+    const h = bien(await c('karla').get(`/mensajes/con/${id('oculta')}`));
+    expect(h.persona).toMatchObject({ nombre: 'Oculta Ortiz', foto: null });
+    bien(await escribe('karla', 'oculta', 'Hola, te vi en Colegas.'), 201);
     bien(await escribe('oculta', 'mariana', 'Hola Mariana, te leo en el muro.'), 201);
     bien(await escribe('mariana', 'oculta', 'Hola, gracias por escribir.'), 201);
-    // Y si te sigue, le puedes escribir.
-    bien(await c('oculta').put(`/red/seguir/${id('karla')}`, { activo: true }));
-    bien(await escribe('karla', 'oculta', 'Vi que me sigues, ¡hola!'), 201);
+  });
+
+  it('a una cuenta de administración solo se le escribe si se deja ver o te sigue', async () => {
+    expect((await escribe('karla', 'jefa', 'Hola')).status).toBe(404);
+    bien(await c('jefa').put(`/red/seguir/${id('karla')}`, { activo: true }));
+    bien(await escribe('karla', 'jefa', 'Vi que me sigues, ¡hola!'), 201);
+    bien(await c('jefa').put(`/red/seguir/${id('karla')}`, { activo: false }));
   });
 
   it('«Escríbele a alguien más» propone a quienes sigues y todavía no les escribes', async () => {

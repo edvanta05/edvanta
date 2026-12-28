@@ -194,12 +194,17 @@ describe('aptitudes y validaciones', () => {
     expect(rows[0].n).toBe(0);
   });
 
-  it('con el perfil oculto no se puede validar ni ver', async () => {
+  it('con el perfil oculto se ve solo lo básico y no se pueden validar aptitudes', async () => {
     const [una] = bien(await c('ana').get('/perfil')).aptitudes;
     bien(await c('ana').put('/perfil', { visible: false }));
-    expect((await c('beto').put(`/perfil/${gente.ana.id}/aptitudes/${una.id}/validacion`, { activo: true })).status).toBe(404);
-    expect((await c('beto').get(`/perfil/${gente.ana.id}`)).status).toBe(404);
-    bien(await c('ana').put('/perfil', { visible: true }));
+    try {
+      expect((await c('beto').put(`/perfil/${gente.ana.id}/aptitudes/${una.id}/validacion`, { activo: true })).status).toBe(404);
+      const basico = bien(await c('beto').get(`/perfil/${gente.ana.id}`));
+      expect(basico).toMatchObject({ nombre: 'Ana Gómez', limitado: true, fotoId: null, portadaId: null, aptitudes: [], experiencia: [], educacion: [], certificados: [] });
+      expect(basico.sobreMi).toBe('');
+    } finally {
+      bien(await c('ana').put('/perfil', { visible: true }));
+    }
   });
 });
 

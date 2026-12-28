@@ -3,9 +3,9 @@
  *  /aula/colegas — Colegas, el directorio de la red
  *
  *  Diseño «Edvanta, rediseño de landings - Red de Químicos
- *  Farmacéuticos» (dic-2026), páginas 9 y 15. Personas con el perfil
- *  visible, en «Descubrir» o «Siguiendo», por área y por nombre, área o
- *  ciudad. Cada tarjeta lleva su portada, su foto, su titular, su ciudad y
+ *  Farmacéuticos» (dic-2026), páginas 9 y 15. Todas las personas con
+ *  cuenta en el aula, en «Descubrir» o «Siguiendo», por área y por
+ *  nombre, área o ciudad. La foto, solo de quien hizo visible su perfil. Cada tarjeta lleva su portada, su foto, su titular, su ciudad y
  *  el botón para seguir.
  *
  *  La API (GET /red/colegas) filtra y pagina; los filtros viven en la
@@ -15,7 +15,7 @@
  */
 import { useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { EyeOff, MapPin, MessageCircle, Plus, Search, UserCheck, Users } from 'lucide-react';
+import { MapPin, MessageCircle, Plus, Search, UserCheck, Users } from 'lucide-react';
 import { get, put } from '../api';
 import { Avatar, Carga, cx, useAccion, Vacio } from '../comunidad/piezas';
 import { useAsync } from '../hooks';
@@ -91,8 +91,8 @@ function Lista({ datos, filtros, alLimpiar }) {
       );
     }
     return (
-      <Vacio icono={Users} titulo="Todavía no hay colegas con el perfil visible" accion={<Link className="btn g" to="/aula/perfil">Completar mi perfil</Link>}>
-        Aquí aparecen quienes deciden mostrar su perfil a la comunidad.
+      <Vacio icono={Users} titulo="Todavía no hay más colegas" accion={<Link className="btn g" to="/aula/perfil">Completar mi perfil</Link>}>
+        Aquí aparecen todas las personas con cuenta en el aula.
       </Vacio>
     );
   }
@@ -159,13 +159,6 @@ export default function Colegas() {
           Siguiendo{d ? <span className="cg-n">{d.siguiendo}</span> : null}
         </button>
       </nav>
-
-      {d && !d.yoVisible && (
-        <p className="cg-aviso">
-          <EyeOff className="i" aria-hidden="true" />
-          <span>Tu perfil está oculto: tus colegas no te encuentran aquí. <Link to="/aula/perfil">Hacerlo visible</Link></span>
-        </p>
-      )}
 
       <div className="cg-cols">
         <nav className="cg-areas" aria-label="Áreas">

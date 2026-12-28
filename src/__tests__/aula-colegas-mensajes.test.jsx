@@ -14,6 +14,7 @@ vi.mock('../aula/api', () => ({ get: vi.fn(), post: vi.fn(), put: vi.fn(), del: 
 import { get, post, put } from '../aula/api';
 import Colegas from '../aula/pages/Colegas';
 import Mensajes, { cuando } from '../aula/pages/Mensajes';
+import { PerfilDeColega } from '../aula/pages/Perfil';
 import { ToastProvider } from '../aula/ui/Toast';
 /* eslint-enable import/first */
 
@@ -84,11 +85,32 @@ describe('Colegas', () => {
     await waitFor(() => expect(screen.getByTestId('donde').textContent).toBe('/aula/colegas?q=bogot%C3%A1'));
   });
 
-  it('avisa cuando tu perfil está oculto', async () => {
-    vi.mocked(get).mockResolvedValue({ ver: 'descubrir', total: 0, pagina: 1, paginas: 1, siguiendo: 0, yoVisible: false, areas: AREAS, items: [] });
+  it('sin nadie más todavía, invita a completar el perfil', async () => {
+    vi.mocked(get).mockResolvedValue({ ver: 'descubrir', total: 0, pagina: 1, paginas: 1, siguiendo: 0, areas: AREAS, items: [] });
     montar('/aula/colegas', <Colegas />, '/aula/colegas');
-    expect(await screen.findByText(/Tu perfil está oculto/)).toBeTruthy();
-    expect(screen.getByRole('link', { name: 'Hacerlo visible' }).getAttribute('href')).toBe('/aula/perfil');
+    expect(await screen.findByText('Todavía no hay más colegas')).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'Completar mi perfil' }).getAttribute('href')).toBe('/aula/perfil');
+    expect(screen.queryByText(/perfil está oculto/)).toBeNull();
+  });
+});
+
+describe('El perfil de quien no muestra su trayectoria', () => {
+  it('trae lo básico, Seguir y Mensaje, sin secciones vacías', async () => {
+    vi.mocked(get).mockImplementation(async (ruta) => {
+      if (ruta.startsWith('/perfil/31')) {
+        return {
+          ...persona(31, 'Laura Pérez'), fotoId: null, sobreMi: '', limitado: true, idiomas: [], experiencia: [], educacion: [],
+          aptitudes: [], certificados: [], constancias: [], red: { seguidores: 0, siguiendo: 0, publicaciones: 0, loSigo: false, meSigue: false },
+        };
+      }
+      return { items: [] };
+    });
+    montar('/aula/perfil/31', <PerfilDeColega />, '/aula/perfil/:id');
+    expect(await screen.findByText(/todavía no muestra su trayectoria/)).toBeTruthy();
+    expect(screen.getByRole('button', { name: /Seguir/ })).toBeTruthy();
+    expect(screen.getByRole('link', { name: /Mensaje/ }).getAttribute('href')).toBe('/aula/mensajes/31');
+    expect(screen.queryByText('Experiencia')).toBeNull();
+    expect(screen.queryByText('Aptitudes')).toBeNull();
   });
 });
 

@@ -53,12 +53,13 @@ describe('acceso', () => {
 });
 
 describe('perfil y semana', () => {
-  it('nadie ve un perfil que no está activado', async () => {
-    bien(await c('ana').put('/perfil', { titular: 'QF hospitalaria', ciudad: 'Cali' }));
-    expect((await c('beto').get(`/perfil/${gente.ana.id}`)).status).toBe(404);
+  it('un perfil sin activar se ve solo en lo básico', async () => {
+    bien(await c('ana').put('/perfil', { titular: 'QF hospitalaria', ciudad: 'Cali', sobreMi: 'Trabajo en farmacia hospitalaria.' }));
+    const basico = bien(await c('beto').get(`/perfil/${gente.ana.id}`));
+    expect(basico).toMatchObject({ nombre: 'Ana Zapata', titular: 'QF hospitalaria', ciudad: 'Cali', limitado: true, sobreMi: '' });
     bien(await c('ana').put('/perfil', { visible: true }));
     const visto = bien(await c('beto').get(`/perfil/${gente.ana.id}`));
-    expect(visto).toMatchObject({ nombre: 'Ana Zapata', titular: 'QF hospitalaria', ciudad: 'Cali' });
+    expect(visto).toMatchObject({ nombre: 'Ana Zapata', titular: 'QF hospitalaria', ciudad: 'Cali', limitado: false, sobreMi: 'Trabajo en farmacia hospitalaria.' });
     expect(JSON.stringify(visto)).not.toContain('@');
   });
 

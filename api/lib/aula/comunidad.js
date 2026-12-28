@@ -22,6 +22,15 @@ export const AUTOR = (u = 'u', p = 'p') => `
   ${u}.role AS autor_rol, ${u}.deleted_at AS autor_baja,
   COALESCE(${p}.visible, FALSE) AS autor_visible, ${p}.titular AS autor_titular, ${p}.foto_id AS autor_foto`;
 
+/**
+ * Quién sale en Colegas, en las sugerencias y en Mensajes: toda cuenta de
+ * participante o docente. Las de administración y de empresa no son
+ * colegas: salen solo si esa persona hizo visible su perfil.
+ *   (alias de aula_users, alias de aula_perfiles)
+ */
+export const ROLES_DE_COLEGA = ['participant', 'docente'];
+export const esColegaSql = (u = 'u', p = 'p') => `(${u}.role IN ('participant', 'docente') OR COALESCE(${p}.visible, FALSE))`;
+
 export function nombrePublico({ nombre, apellido, visible }) {
   const n = String(nombre || '').trim();
   const a = String(apellido || '').trim();

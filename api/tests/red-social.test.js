@@ -291,15 +291,18 @@ describe('seguir y el muro «Siguiendo»', () => {
     expect(items.every((x) => x.autor.yo || x.sigoAutor)).toBe(true);
   });
 
-  it('el perfil de un colega trae su red; sugerencias solo con perfil visible', async () => {
+  it('el perfil de un colega trae su red; las sugerencias incluyen perfiles ocultos, sin foto', async () => {
     bien(await c('cata').put('/perfil', { visible: true, titular: 'QF en planta', carreraObjetivo: 'calidad' }));
     bien(await c('dani').put('/perfil', { visible: true, carreraObjetivo: 'calidad' }));
     const perfil = bien(await c('eli').get(`/perfil/${gente.cata.id}`));
     expect(perfil.red).toMatchObject({ seguidores: 1, loSigo: true });
     bien(await c('beto').put('/perfil', { carreraObjetivo: 'calidad' }));
     const { items } = bien(await c('beto').get('/red/sugerencias'));
-    expect(items.map((x) => x.nombre).sort()).toEqual(['Cata Rojas', 'Dani Rojas']);
+    expect(items.map((x) => x.nombre)).toEqual(expect.arrayContaining(['Ana Rojas', 'Cata Rojas', 'Dani Rojas', 'Eli Rojas']));
+    // La administración no es una colega: no se sugiere si no se deja ver.
+    expect(items.map((x) => x.nombre)).not.toContain('Jefa Rojas');
     expect(items.find((x) => x.nombre === 'Cata Rojas').motivo).toMatch(/Interactuó|Calidad/);
+    expect(items.filter((x) => x.foto)).toEqual([]);
     expect(JSON.stringify(items)).not.toContain('@');
   });
 
@@ -430,7 +433,9 @@ describe('la analítica de quien publica', () => {
     bien(await c('dani').get(`/perfil/${gente.cata.id}?desde=${deCata.id}`));
     // Una publicación de otra persona no vale como origen.
     bien(await c('beto').get(`/perfil/${gente.cata.id}?origen=raro&desde=${deAna.id}`));
-    expect((await c('ana').get(`/perfil/${gente.beto.id}`)).status).toBe(404);
+    // Un perfil oculto se abre en su versión básica.
+    expect(bien(await c('ana').get(`/perfil/${gente.beto.id}`)).limitado).toBe(true);
+    expect((await c('ana').get(`/perfil/${gente.jefa.id}`)).status).toBe(404);
 
     const v = bien(await c('cata').get('/red/estadisticas/visitas?dias=7'));
     // eli ya la había visitado al revisar su red.
@@ -443,7 +448,8 @@ describe('la analítica de quien publica', () => {
     expect(v.audiencia.carreras).toBeNull();
     // Nunca quién: ni nombres ni correos.
     expect(JSON.stringify(v)).not.toMatch(/Rojas|@/);
-    expect(bien(await c('beto').get('/red/estadisticas/visitas')).visitas).toBe(0);
+    // La visita de Ana a su perfil básico también le cuenta a Beto.
+    expect(bien(await c('beto').get('/red/estadisticas/visitas')).visitas).toBe(1);
     expect(bien(await c('cata').get(`/muro/${deCata.id}/estadisticas`)).visitasPerfil).toBe(1);
     expect(bien(await c('cata').get('/red/inicio')).yo.visitas7).toBe(4);
     expect(bien(await c('cata').get('/red/estadisticas/resumen'))).toMatchObject({ dias: 7, visitasPerfil: 4, perfilVisible: true });

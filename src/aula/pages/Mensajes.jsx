@@ -204,7 +204,7 @@ function Hilo({ otroId, alCambiar }) {
     return (
       <div className="ms-hilo">
         <Vacio icono={MessageSquareText} titulo="No pudimos abrir esta conversación" accion={<Link className="btn o" to="/aula/mensajes">Volver a mensajes</Link>}>
-          {error.status === 404 ? 'Puede que la persona tenga el perfil oculto o ya no esté en Edvanta.' : error.message}
+          {error.status === 404 ? 'Puede que esa cuenta ya no esté en Edvanta.' : error.message}
         </Vacio>
       </div>
     );
