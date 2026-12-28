@@ -19,8 +19,13 @@ import { datosConArchivo } from './importar-paquete.js';
 import { createBlock, readBlockInput, reorderBlocks, updateBlock } from './structure.js';
 import { publishCourse } from './courses.js';
 
+/** Bloques que llevan archivo: los únicos que cambia la puesta al día de archivos. */
+const CON_ARCHIVO = new Set(['pdf', 'archivos', 'presentacion', 'imagen', 'infografia', 'video', 'audio']);
 const titulo = (t) => String(t || '').normalize('NFC').trim().toLowerCase();
-const mismo = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+// Igualdad sin importar el orden de las claves: jsonb las guarda en otro orden.
+const canonico = (v) => (Array.isArray(v) ? v.map(canonico)
+  : v && typeof v === 'object' ? Object.fromEntries(Object.keys(v).sort().map((k) => [k, canonico(v[k])])) : v);
+const mismo = (a, b) => JSON.stringify(canonico(a)) === JSON.stringify(canonico(b));
 
 /** El bloque del curso que corresponde a uno del paquete, si ya está. */
 function correspondiente(bloques, usados, input) {
@@ -39,7 +44,7 @@ function correspondiente(bloques, usados, input) {
  * cuya pieza de Materiales de campo solo se muestra (no van en el kit ni se
  * descargan).
  */
-export async function aplicarEnElLugar(tx, paquete, { cursoId, ids, sinDescarga = new Set(), revision, now = new Date() }) {
+export async function aplicarEnElLugar(tx, paquete, { cursoId, ids, sinDescarga = new Set(), revision, now = new Date(), soloArchivos = false }) {
   const lecciones = await many(
     tx,
     'SELECT id, title FROM aula_lessons WHERE course_id = $1 AND deleted_at IS NULL',
@@ -51,6 +56,7 @@ export async function aplicarEnElLugar(tx, paquete, { cursoId, ids, sinDescarga 
   for (const [ui, unidad] of paquete.unidades.entries()) {
     for (const [ci, clase] of unidad.clases.entries()) {
       const leccion = porTitulo.get(titulo(clase.title));
+      if (!leccion && soloArchivos) continue;
       if (!leccion) {
         throw new Error(`Unidad ${ui + 1}, clase ${ci + 1}: «${clase.title}» no está en el curso vigente. La estructura cambió: esta revisión no se puede aplicar en el mismo curso.`);
       }
@@ -74,6 +80,11 @@ export async function aplicarEnElLugar(tx, paquete, { cursoId, ids, sinDescarga 
         const allowDownload = sinDescarga.has(bloque.archivo) ? false : (bloque.allowDownload ?? false);
         const input = readBlockInput({ type: bloque.type, data, allowDownload });
         const actual = correspondiente(bloques, usados, input);
+        // Al poner al día solo los archivos, el texto de la clase no se toca.
+        if (soloArchivos && !CON_ARCHIVO.has(input.type)) {
+          if (actual) { usados.add(actual.id); orden.push(actual.id); }
+          continue;
+        }
         if (actual) {
           usados.add(actual.id);
           orden.push(actual.id);
@@ -94,8 +105,12 @@ export async function aplicarEnElLugar(tx, paquete, { cursoId, ids, sinDescarga 
     }
   }
 
+  // Sin nada nuevo, al poner al día los archivos no se publica otra versión.
+  if (soloArchivos && !resumen.agregados && !resumen.actualizados) return resumen;
   // La versión nueva se publica ya; quien estaba inscrito pasa a ella.
-  const nota = `Revisión ${revision} del paquete «${paquete.clave}», aplicada en el mismo curso.`;
+  const nota = soloArchivos
+    ? `Material de campo publicado: archivos nuevos en las clases del paquete «${paquete.clave}».`
+    : `Revisión ${revision} del paquete «${paquete.clave}», aplicada en el mismo curso.`;
   let version = null;
   try {
     ({ version } = await publishCourse(tx, cursoId, { changeSummary: `Nueva versión aprobada por Dirección académica de Edvanta. ${nota}` }, {
