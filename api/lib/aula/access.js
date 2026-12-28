@@ -263,12 +263,13 @@ export async function fileAccess(db, user, fileId) {
       return { file, canView: Boolean(row), canDownload: Boolean(row) };
 
     case 'perfil':
-      // La foto y la portada de un perfil visible las ve cualquiera con
-      // sesión. Si la persona oculta su perfil o cambia la foto, deja de verse.
+      // La foto y la portada de un perfil las ve cualquiera con sesión (en el
+      // aula todos los perfiles se ven). Si la persona la cambia o cierra su
+      // cuenta, deja de verse.
       row = await one(
         db,
         `SELECT 1 FROM aula_perfiles p JOIN aula_users u ON u.id = p.user_id AND u.deleted_at IS NULL
-          WHERE p.user_id = $2 AND p.visible AND (p.foto_id = $1 OR p.portada_id = $1) LIMIT 1`,
+          WHERE p.user_id = $2 AND (p.foto_id = $1 OR p.portada_id = $1) LIMIT 1`,
         [fileId, file.uploaded_by],
       );
       return { file, canView: Boolean(row), canDownload: false };

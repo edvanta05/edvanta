@@ -5,8 +5,9 @@
  *  Diseño «Edvanta, rediseño de landings - Red de Químicos
  *  Farmacéuticos» (dic-2026), páginas 9 y 15. Todas las personas con
  *  cuenta en el aula, en «Descubrir» o «Siguiendo», por área y por
- *  nombre, área o ciudad. La foto, solo de quien hizo visible su perfil. Cada tarjeta lleva su portada, su foto, su titular, su ciudad y
- *  el botón para seguir.
+ *  nombre, área o ciudad. Todos los perfiles se ven (no hay opción de
+ *  ocultarlo). Cada tarjeta lleva su portada, su foto, su titular, su
+ *  ciudad y el botón para seguir.
  *
  *  La API (GET /red/colegas) filtra y pagina; los filtros viven en la
  *  dirección (?ver=siguiendo&area=calidad&q=…) para que «atrás» funcione.

@@ -1,8 +1,9 @@
 /**
  * ============================================================
- *  correos-perfil.js — «Completa tu perfil»: hasta tres correos para que
- *  quien tiene cuenta en el aula suba su foto, cuente su trayectoria y se
- *  deje ver en Colegas.
+ *  correos-perfil.js — «Completa tu perfil»: hasta dos correos para que
+ *  quien tiene cuenta en el aula suba su foto y cuente su trayectoria.
+ *  En el aula todos los perfiles se ven: un perfil completo es lo que
+ *  hace que te encuentren y te escriban en Colegas.
  *
  *  APAGADO hasta que administración lo encienda en el panel (Correos ›
  *  Automáticos: «Completar el perfil profesional»), o con
@@ -10,7 +11,7 @@
  *
  *  A QUIÉN. Participantes y docentes con cuenta activa desde hace 2 días o
  *  más a quienes les falta algo de un perfil listo: foto, titular, ciudad,
- *  una experiencia o un estudio, y tenerlo visible. Nunca a quien se dio de
+ *  una experiencia o un estudio. Nunca a quien se dio de
  *  baja, rebotó o se quejó (correos_bajas), ni al equipo de Edvanta ni a
  *  quien administra una empresa.
  *
@@ -18,13 +19,12 @@
  *   1. perfil-foto         foto, titular y ciudad: «ponle cara a tu perfil».
  *   2. perfil-trayectoria  experiencia o estudios; sus certificados de
  *                          Edvanta ya salen solos.
- *   3. perfil-visible      el interruptor «Visible para tus colegas».
  *  Lo que dice de la persona (lo que le falta, sus certificados, quién
  *  visitó su perfil, sus mensajes sin leer) sale de la base al enviar; lo
  *  que no hay, no se menciona.
  *
  *  CUIDADOS
- *   · A lo sumo tres correos, con 5 días o más entre uno y otro, y ninguno
+ *   · A lo sumo dos correos, con 5 días o más entre uno y otro, y ninguno
  *     el mismo día que otro correo automático del aula.
  *   · Se detiene en cuanto el perfil está listo.
  *   · De 8:00 a 20:00 en Bogotá, POR_HORA por vuelta y POR_DIA por día.
@@ -47,7 +47,7 @@ const DIA = 24 * HORA;
 
 export const PERFIL = Object.freeze({
   id: 'perfil-completo',
-  plantillas: ['perfil-foto', 'perfil-trayectoria', 'perfil-visible'],
+  plantillas: ['perfil-foto', 'perfil-trayectoria'],
   diasDeCuenta: 2,
   diasEntreCorreos: 5,
   porHora: 30,
@@ -62,7 +62,6 @@ export function loQueFalta(f) {
     titular: !String(f.titular || '').trim(),
     ciudad: !String(f.ciudad || '').trim(),
     trayectoria: !(f.con_experiencia || f.con_educacion),
-    visible: !f.visible,
   };
 }
 
@@ -73,7 +72,6 @@ export function correoQueToca(f, yaEnviados = []) {
   if (ya.size >= PERFIL.plantillas.length) return null;
   if ((falta.foto || falta.titular || falta.ciudad) && !ya.has('perfil-foto')) return 'perfil-foto';
   if (falta.trayectoria && !ya.has('perfil-trayectoria')) return 'perfil-trayectoria';
-  if (falta.visible && !ya.has('perfil-visible')) return 'perfil-visible';
   return null;
 }
 
@@ -122,14 +120,14 @@ export function correoDePerfil(d, { siteUrl = 'https://edvanta.co', bajaUrl } = 
       filas(lista),
       mensajes,
       boton('Completar mi perfil', perfil),
-      nota('Tu foto la ven tus colegas cuando activas «Visible para tus colegas» en tu perfil. Tú decides.'),
+      nota('Tu foto, tu titular y tu trayectoria las ven las personas con cuenta en el aula. Tu correo y tu teléfono nunca se muestran.'),
     ].join('');
   } else if (d.plantilla === 'perfil-trayectoria') {
     asunto = `${n ? `${n}, cuenta` : 'Cuenta'} tu trayectoria en cinco minutos`;
     pre = 'Dónde trabajas, qué estudiaste y en qué eres buena o bueno: lo que tus colegas buscan.';
     hero = {
       tono: 'menta', titulo: 'Tu trayectoria, en cinco minutos',
-      texto: 'En Colegas se busca por área. Con tu perfil visible, tu experiencia hace que aparezcas cuando alguien busca calidad, regulatorio o farmacia clínica.',
+      texto: 'En Colegas se busca por área: tu experiencia hace que aparezcas cuando alguien busca calidad, regulatorio o farmacia clínica.',
       accion: { texto: 'Agregar mi experiencia', url: perfil },
     };
     cuerpo = [
@@ -138,7 +136,7 @@ export function correoDePerfil(d, { siteUrl = 'https://edvanta.co', bajaUrl } = 
       pasos([
         { titulo: 'Experiencia', texto: 'El cargo y la organización donde trabajas o trabajaste. También cuentan las prácticas.' },
         { titulo: 'Educación', texto: 'Tu universidad y tu programa, aunque estés estudiando.' },
-        { titulo: 'Aptitudes', texto: 'Tres cosas que sabes hacer. Con tu perfil visible, tus colegas pueden validarlas.' },
+        { titulo: 'Aptitudes', texto: 'Tres cosas que sabes hacer. Tus colegas pueden validarlas.' },
       ]),
       d.certificados > 0
         ? recuadro(parrafo(`Tus ${d.certificados === 1 ? 'certificado' : `${d.certificados} certificados`} de Edvanta ya ${d.certificados === 1 ? 'aparece' : 'aparecen'} en tu perfil, con su código de verificación.`, 'margin:0;'))
@@ -146,26 +144,6 @@ export function correoDePerfil(d, { siteUrl = 'https://edvanta.co', bajaUrl } = 
       visitas,
       mensajes,
       boton('Agregar mi experiencia', perfil),
-    ].join('');
-  } else {
-    asunto = `${n ? `${n}, ¿te` : '¿Te'} dejas ver en la red de Edvanta?`;
-    pre = 'Con tu perfil visible, tus colegas ven tu foto, tu portada y tu trayectoria. Lo decides tú.';
-    hero = {
-      tono: 'marino', titulo: '¿Te dejas ver?',
-      texto: `Hoy apareces en Colegas solo con tu nombre, tu titular y tu ciudad. Con tu perfil visible, ${colegas} ven también tu foto y tu trayectoria.`,
-      accion: { texto: 'Revisar mi perfil', url: perfil },
-    };
-    cuerpo = [
-      saludo(n),
-      parrafo('En tu perfil hay un interruptor: «Visible para tus colegas».'),
-      filas([
-        { titulo: 'Visible', texto: 'Ven tu nombre completo, tu foto, tu portada, tu experiencia, tus estudios y tus certificados.' },
-        { titulo: 'Oculto', texto: 'Apareces con tu nombre, tu titular y tu ciudad, y te pueden seguir y escribir. Lo demás no se muestra.' },
-      ]),
-      parrafo('Lo cambias cuando quieras. Tu correo y tu teléfono nunca se muestran.'),
-      visitas,
-      mensajes,
-      boton('Revisar mi perfil', perfil),
     ].join('');
   }
 
@@ -197,7 +175,7 @@ export function correoDePerfil(d, { siteUrl = 'https://edvanta.co', bajaUrl } = 
 /** Un ejemplo para el panel: el primer correo, con lo que le falta a un perfil nuevo. */
 export const ejemploDePerfil = (siteUrl, nombre, bajaUrl) => correoDePerfil({
   plantilla: 'perfil-foto', nombre, base: '/aula', colegas: 0, visitas: 0, sinLeer: 0, certificados: 0,
-  falta: { foto: true, titular: true, ciudad: true, trayectoria: true, visible: true },
+  falta: { foto: true, titular: true, ciudad: true, trayectoria: true },
 }, { siteUrl, bajaUrl });
 
 /**
@@ -208,7 +186,7 @@ export async function audienciaDePerfil(db, { now = new Date(), tope = PERFIL.po
   const filasDb = await many(
     db,
     `SELECT u.id, lower(u.email) AS correo, u.first_name, u.company_id,
-            p.foto_id, p.titular, p.ciudad, COALESCE(p.visible, FALSE) AS visible,
+            p.foto_id, p.titular, p.ciudad,
             EXISTS (SELECT 1 FROM aula_perfil_experiencia x WHERE x.user_id = u.id) AS con_experiencia,
             EXISTS (SELECT 1 FROM aula_perfil_educacion x WHERE x.user_id = u.id) AS con_educacion,
             COALESCE((SELECT array_agg(ec.plantilla) FROM embudo_correos ec
@@ -217,8 +195,8 @@ export async function audienciaDePerfil(db, { now = new Date(), tope = PERFIL.po
       WHERE u.role = ANY($4::text[]) AND u.deleted_at IS NULL AND u.status = 'active'
         AND u.created_at <= $1
         AND NOT EXISTS (SELECT 1 FROM correos_bajas b WHERE b.correo = lower(u.email))
-        -- Listo: foto, titular, ciudad, una experiencia o un estudio, y visible.
-        AND NOT (p.foto_id IS NOT NULL AND COALESCE(btrim(p.titular), '') <> '' AND COALESCE(btrim(p.ciudad), '') <> '' AND p.visible
+        -- Listo: foto, titular, ciudad, y una experiencia o un estudio.
+        AND NOT (p.foto_id IS NOT NULL AND COALESCE(btrim(p.titular), '') <> '' AND COALESCE(btrim(p.ciudad), '') <> ''
                  AND (EXISTS (SELECT 1 FROM aula_perfil_experiencia x WHERE x.user_id = u.id)
                       OR EXISTS (SELECT 1 FROM aula_perfil_educacion x WHERE x.user_id = u.id)))
         -- Cinco días desde el anterior de esta serie, y ningún otro automático del aula en las últimas 20 horas.

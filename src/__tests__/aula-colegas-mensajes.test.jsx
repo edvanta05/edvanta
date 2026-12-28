@@ -94,21 +94,30 @@ describe('Colegas', () => {
   });
 });
 
-describe('El perfil de quien no muestra su trayectoria', () => {
-  it('trae lo básico, Seguir y Mensaje, sin secciones vacías', async () => {
-    vi.mocked(get).mockImplementation(async (ruta) => {
-      if (ruta.startsWith('/perfil/31')) {
-        return {
-          ...persona(31, 'Laura Pérez'), fotoId: null, sobreMi: '', limitado: true, idiomas: [], experiencia: [], educacion: [],
-          aptitudes: [], certificados: [], constancias: [], red: { seguidores: 0, siguiendo: 0, publicaciones: 0, loSigo: false, meSigue: false },
-        };
-      }
-      return { items: [] };
+describe('El perfil de un colega', () => {
+  const RED = { seguidores: 0, siguiendo: 0, publicaciones: 0, loSigo: false, meSigue: false };
+  const responder = (perfil) => vi.mocked(get).mockImplementation(async (ruta) => (ruta.startsWith('/perfil/31') ? perfil : { items: [] }));
+
+  it('se ve completo, con su trayectoria, Seguir y Mensaje', async () => {
+    responder({
+      ...persona(31, 'Laura Pérez'), fotoId: null, sobreMi: 'Trabajo en farmacia hospitalaria.', idiomas: [], educacion: [], aptitudes: [], certificados: [], constancias: [], red: RED,
+      experiencia: [{ id: 1, cargo: 'Jefa de servicio farmacéutico', organizacion: 'Clínica del Norte', tipo: 'tiempo-completo', desde: '2022-06', hasta: null, actual: true }],
     });
     montar('/aula/perfil/31', <PerfilDeColega />, '/aula/perfil/:id');
-    expect(await screen.findByText(/todavía no muestra su trayectoria/)).toBeTruthy();
+    expect(await screen.findByText('Jefa de servicio farmacéutico')).toBeTruthy();
+    expect(screen.getByText('Experiencia')).toBeTruthy();
     expect(screen.getByRole('button', { name: /Seguir/ })).toBeTruthy();
     expect(screen.getByRole('link', { name: /Mensaje/ }).getAttribute('href')).toBe('/aula/mensajes/31');
+    expect(screen.queryByText(/todavía no muestra su trayectoria/)).toBeNull();
+  });
+
+  it('si todavía no llenó su perfil, no muestra secciones vacías', async () => {
+    responder({
+      ...persona(31, 'Laura Pérez'), fotoId: null, sobreMi: '', idiomas: [], experiencia: [], educacion: [],
+      aptitudes: [], certificados: [], constancias: [], red: RED,
+    });
+    montar('/aula/perfil/31', <PerfilDeColega />, '/aula/perfil/:id');
+    expect(await screen.findByRole('button', { name: /Seguir/ })).toBeTruthy();
     expect(screen.queryByText('Experiencia')).toBeNull();
     expect(screen.queryByText('Aptitudes')).toBeNull();
   });

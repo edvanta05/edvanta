@@ -1,8 +1,8 @@
 /**
  * Colegas: el directorio de la red (diseño «Red de Químicos
- * Farmacéuticos»). Aparecen todas las cuentas activas; la foto y la
- * trayectoria, solo de quien hizo visible su perfil. Se filtra por área y
- * se busca por nombre, área o ciudad, sin importar las tildes.
+ * Farmacéuticos»). Aparecen todas las cuentas activas de participantes y
+ * docentes, con su perfil completo: no hay perfiles ocultos. Se filtra por
+ * área y se busca por nombre, área o ciudad, sin importar las tildes.
  */
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { pngBytes, seedUser, startTestApp, uploadFile } from './helpers.js';
@@ -24,11 +24,11 @@ async function entra(clave, datos = {}, perfil = null) {
 
 beforeAll(async () => {
   t = await startTestApp({ now: () => ahora });
-  await entra('ana', {}, { visible: true, titular: 'Química farmacéutica, aseguramiento de la calidad', ciudad: 'Bogotá', carreraObjetivo: 'calidad', portadaLista: 'moleculas' });
-  await entra('beto', {}, { visible: true, titular: 'Químico farmacéutico, producción de estériles', ciudad: 'Barranquilla' });
-  await entra('cata', {}, { visible: false, titular: 'Química farmacéutica, farmacia clínica', ciudad: 'Cali' });
-  await entra('dani', { role: 'docente' }, { visible: true, ciudad: 'Medellín' });
-  await entra('eli', {}, { visible: true, titular: 'Estudiante de Química Farmacéutica', ciudad: 'Bogotá', carreraObjetivo: 'calidad' });
+  await entra('ana', {}, { titular: 'Química farmacéutica, aseguramiento de la calidad', ciudad: 'Bogotá', carreraObjetivo: 'calidad', portadaLista: 'moleculas' });
+  await entra('beto', {}, { titular: 'Químico farmacéutico, producción de estériles', ciudad: 'Barranquilla' });
+  await entra('cata', {}, { titular: 'Química farmacéutica, farmacia clínica', ciudad: 'Cali' });
+  await entra('dani', { role: 'docente' }, { ciudad: 'Medellín' });
+  await entra('eli', {}, { titular: 'Estudiante de Química Farmacéutica', ciudad: 'Bogotá', carreraObjetivo: 'calidad' });
   // Quien solo creó su cuenta, sin tocar su perfil.
   await entra('fede');
 }, 120_000);
@@ -40,7 +40,7 @@ const nombres = (d) => d.items.map((x) => x.nombre).sort();
 const colegas = (k, params = '') => c(k).get(`/red/colegas${params}`);
 
 describe('Colegas', () => {
-  it('muestra todas las cuentas activas, visibles o no, y nunca a quien mira', async () => {
+  it('muestra todas las cuentas activas de colegas y nunca a quien mira', async () => {
     const d = bien(await colegas('eli'));
     expect(nombres(d)).toEqual(['Ana Mejía', 'Beto Mejía', 'Cata Mejía', 'Dani Mejía', 'Fede Mejía']);
     expect(d).toMatchObject({ ver: 'descubrir', total: 5, pagina: 1, paginas: 1, siguiendo: 0 });
@@ -94,35 +94,41 @@ describe('Colegas', () => {
     expect(bien(await colegas('eli')).siguiendo).toBe(1);
   });
 
-  it('con el perfil oculto aparece con nombre, titular y ciudad, sin foto ni trayectoria', async () => {
+  it('nadie puede ocultar su perfil: la foto se ve aunque una pantalla vieja pida ocultarlo', async () => {
     const foto = await uploadFile(c('beto'), { purpose: 'perfil', filename: 'beto.png', bytes: pngBytes(600) });
     expect(foto.done?.status).toBe(200);
     bien(await c('beto').put('/perfil', { fotoId: foto.id }));
-    expect(bien(await colegas('eli')).items.find((x) => x.nombre === 'Beto Mejía')).toMatchObject({ foto: foto.id, perfilCompleto: true });
+    expect(bien(await colegas('eli')).items.find((x) => x.nombre === 'Beto Mejía')).toMatchObject({ foto: foto.id });
 
-    bien(await c('beto').put('/perfil', { visible: false }));
+    const propio = bien(await c('beto').put('/perfil', { visible: false }));
+    expect(propio).not.toHaveProperty('visible');
     const beto = bien(await colegas('eli')).items.find((x) => x.nombre === 'Beto Mejía');
-    expect(beto).toMatchObject({ foto: null, titular: 'Químico farmacéutico, producción de estériles', ciudad: 'Barranquilla', perfilCompleto: false });
-    bien(await c('beto').put('/perfil', { visible: true }));
+    expect(beto).toMatchObject({ foto: foto.id, titular: 'Químico farmacéutico, producción de estériles', ciudad: 'Barranquilla' });
+    expect((await c('eli').get(`/files/${foto.id}`)).status).toBe(200);
   });
 
-  it('la experiencia de un perfil oculto no sirve para encontrarlo', async () => {
+  it('la experiencia de cualquiera sirve para encontrarlo', async () => {
     bien(await c('cata').post('/perfil/experiencia', { cargo: 'Jefa de manufactura', organizacion: 'Laboratorios Andinos', desde: '2020-01' }), 201);
-    expect(nombres(bien(await colegas('eli', '?q=manufactura')))).toEqual([]);
-    bien(await c('cata').put('/perfil', { visible: true }));
     expect(nombres(bien(await colegas('eli', '?q=manufactura')))).toEqual(['Cata Mejía']);
-    bien(await c('cata').put('/perfil', { visible: false }));
   });
 
-  it('el perfil de quien no lo hizo visible se abre en versión básica', async () => {
+  it('el perfil de cualquier colega se abre completo, aunque esté vacío', async () => {
     const p = bien(await c('eli').get(`/perfil/${gente.cata.id}`));
-    expect(p).toMatchObject({
-      nombre: 'Cata Mejía', titular: 'Química farmacéutica, farmacia clínica', ciudad: 'Cali', limitado: true,
-      fotoId: null, sobreMi: '', experiencia: [], certificados: [],
-    });
+    expect(p).toMatchObject({ nombre: 'Cata Mejía', titular: 'Química farmacéutica, farmacia clínica', ciudad: 'Cali' });
+    expect(p.experiencia.map((e) => e.cargo)).toEqual(['Jefa de manufactura']);
+    expect(p).not.toHaveProperty('limitado');
     expect(p.red).toMatchObject({ loSigo: false });
-    expect(bien(await c('eli').get(`/perfil/${gente.fede.id}`))).toMatchObject({ nombre: 'Fede Mejía', limitado: true });
-    expect(bien(await c('eli').get(`/perfil/${gente.ana.id}?origen=colegas`)).limitado).toBe(false);
+    expect(bien(await c('eli').get(`/perfil/${gente.fede.id}`))).toMatchObject({ nombre: 'Fede Mejía', experiencia: [], certificados: [] });
+  });
+
+  it('las cuentas de administración y de empresa no salen en Colegas ni tienen perfil en la red', async () => {
+    await entra('gina', { role: 'admin' }, { titular: 'Equipo Edvanta' });
+    const { rows: [co] } = await t.db.query("INSERT INTO aula_companies (name) VALUES ('Clínica de prueba') RETURNING id");
+    await entra('hugo', { role: 'empresa', companyId: co.id }, { titular: 'Jefe de talento humano' });
+    expect(nombres(bien(await colegas('eli')))).not.toEqual(expect.arrayContaining(['Gina Mejía']));
+    expect(nombres(bien(await colegas('eli')))).not.toEqual(expect.arrayContaining(['Hugo Mejía']));
+    expect((await c('eli').get(`/perfil/${gente.gina.id}`)).status).toBe(404);
+    expect((await c('eli').get(`/perfil/${gente.hugo.id}`)).status).toBe(404);
   });
 
   it('la visita que llega desde Colegas se cuenta con ese origen', async () => {

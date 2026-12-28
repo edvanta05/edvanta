@@ -292,8 +292,8 @@ describe('seguir y el muro «Siguiendo»', () => {
   });
 
   it('el perfil de un colega trae su red; las sugerencias incluyen perfiles ocultos, sin foto', async () => {
-    bien(await c('cata').put('/perfil', { visible: true, titular: 'QF en planta', carreraObjetivo: 'calidad' }));
-    bien(await c('dani').put('/perfil', { visible: true, carreraObjetivo: 'calidad' }));
+    bien(await c('cata').put('/perfil', { titular: 'QF en planta', carreraObjetivo: 'calidad' }));
+    bien(await c('dani').put('/perfil', { carreraObjetivo: 'calidad' }));
     const perfil = bien(await c('eli').get(`/perfil/${gente.cata.id}`));
     expect(perfil.red).toMatchObject({ seguidores: 1, loSigo: true });
     bien(await c('beto').put('/perfil', { carreraObjetivo: 'calidad' }));
@@ -306,10 +306,10 @@ describe('seguir y el muro «Siguiendo»', () => {
     expect(JSON.stringify(items)).not.toContain('@');
   });
 
-  it('la actividad de alguien se lista solo si dejó ver su perfil', async () => {
+  it('la actividad de cualquier colega se lista en su perfil', async () => {
     const deCata = bien(await c('dani').get(`/muro?autor=${gente.cata.id}`));
     expect(deCata.items.every((x) => x.autor.id === gente.cata.id)).toBe(true);
-    expect((await c('dani').get(`/muro?autor=${gente.beto.id}`)).status).toBe(404);
+    expect((await c('dani').get(`/muro?autor=${gente.beto.id}`)).status).toBe(200);
     expect((await c('beto').get(`/muro?autor=${gente.beto.id}`)).status).toBe(200);
     expect((await c('jefa').get(`/muro?autor=${gente.beto.id}`)).status).toBe(200);
   });
@@ -433,13 +433,14 @@ describe('la analítica de quien publica', () => {
     bien(await c('dani').get(`/perfil/${gente.cata.id}?desde=${deCata.id}`));
     // Una publicación de otra persona no vale como origen.
     bien(await c('beto').get(`/perfil/${gente.cata.id}?origen=raro&desde=${deAna.id}`));
-    // Un perfil oculto se abre en su versión básica.
-    expect(bien(await c('ana').get(`/perfil/${gente.beto.id}`)).limitado).toBe(true);
+    // Todo perfil de colega se abre completo; el de administración no está en la red.
+    expect(bien(await c('ana').get(`/perfil/${gente.beto.id}`))).not.toHaveProperty('limitado');
     expect((await c('ana').get(`/perfil/${gente.jefa.id}`)).status).toBe(404);
 
     const v = bien(await c('cata').get('/red/estadisticas/visitas?dias=7'));
     // eli ya la había visitado al revisar su red.
-    expect(v).toMatchObject({ visitas: 4, personas: 4, perfilVisible: true });
+    expect(v).toMatchObject({ visitas: 4, personas: 4 });
+    expect(v).not.toHaveProperty('perfilVisible');
     expect(v.serie).toHaveLength(7);
     expect(suma(v.serie, 'visitas')).toBe(4);
     const origen = Object.fromEntries(v.origenes.map((o) => [o.origen, o.n]));
@@ -448,11 +449,11 @@ describe('la analítica de quien publica', () => {
     expect(v.audiencia.carreras).toBeNull();
     // Nunca quién: ni nombres ni correos.
     expect(JSON.stringify(v)).not.toMatch(/Rojas|@/);
-    // La visita de Ana a su perfil básico también le cuenta a Beto.
+    // La visita de Ana a su perfil también le cuenta a Beto.
     expect(bien(await c('beto').get('/red/estadisticas/visitas')).visitas).toBe(1);
     expect(bien(await c('cata').get(`/muro/${deCata.id}/estadisticas`)).visitasPerfil).toBe(1);
     expect(bien(await c('cata').get('/red/inicio')).yo.visitas7).toBe(4);
-    expect(bien(await c('cata').get('/red/estadisticas/resumen'))).toMatchObject({ dias: 7, visitasPerfil: 4, perfilVisible: true });
+    expect(bien(await c('cata').get('/red/estadisticas/resumen'))).toMatchObject({ dias: 7, visitasPerfil: 4 });
 
     pasa(24);
     bien(await c('ana').get(`/perfil/${gente.cata.id}`));
@@ -467,7 +468,7 @@ describe('la analítica de quien publica', () => {
     expect(s.nuevos).toBe(suma(s.serie, 'nuevos'));
     expect(s.serie).toHaveLength(7);
     const eli = s.recientes.find((x) => x.id === gente.eli.id);
-    expect(eli).toMatchObject({ nombre: 'Eli R.', perfilVisible: false, loSigo: false });
+    expect(eli).toMatchObject({ nombre: 'Eli Rojas', conPerfil: true, loSigo: false });
     expect(JSON.stringify(s)).not.toContain('@');
     bien(await c('cata').put(`/red/seguir/${gente.eli.id}`, { activo: true }));
     s = bien(await c('cata').get('/red/estadisticas/seguidores?dias=7'));
@@ -479,11 +480,11 @@ describe('la analítica de quien publica', () => {
     await entra('fran');
     await entra('gabi');
     const perfil = async (k, datos) => bien(await c(k).put('/perfil', { titular: '', sobreMi: '', ...datos }));
-    await perfil('cata', { visible: true, titular: 'QF en planta', carreraObjetivo: 'calidad', ciudad: 'Bogotá' });
-    await perfil('dani', { visible: true, carreraObjetivo: 'calidad', ciudad: 'Bogotá' });
-    await perfil('beto', { visible: false, carreraObjetivo: 'calidad', ciudad: 'Bogotá' });
-    await perfil('fran', { visible: true, carreraObjetivo: 'asuntos-regulatorios', ciudad: 'bogota ' });
-    await perfil('gabi', { visible: true, carreraObjetivo: 'asuntos-regulatorios', ciudad: 'Cali' });
+    await perfil('cata', { titular: 'QF en planta', carreraObjetivo: 'calidad', ciudad: 'Bogotá' });
+    await perfil('dani', { carreraObjetivo: 'calidad', ciudad: 'Bogotá' });
+    await perfil('beto', { carreraObjetivo: 'calidad', ciudad: 'Bogotá' });
+    await perfil('fran', { carreraObjetivo: 'asuntos-regulatorios', ciudad: 'bogota ' });
+    await perfil('gabi', { carreraObjetivo: 'asuntos-regulatorios', ciudad: 'Cali' });
     const post = bien(await c('ana').post('/muro', { tipo: 'publicacion', area: 'calidad', cuerpo: 'Así organizamos la revisión de registros de lote.' }), 201);
     const ven = async (quienes) => { for (const k of quienes) bien(await c(k).post('/muro/vistas', { ids: [post.id] })); };
     await ven(['beto', 'cata', 'dani', 'eli', 'fran']);
@@ -495,10 +496,10 @@ describe('la analítica de quien publica', () => {
       { clave: 'calidad', nombre: 'Calidad', n: 3, pct: 50 },
       { clave: 'otras', nombre: 'Otras o sin definir', n: 3, pct: 50 },
     ]);
-    // La ciudad solo cuenta con perfil visible: Beto no suma, y «bogota» es Bogotá.
+    // La ciudad cuenta para todas (no hay perfiles ocultos): Beto suma, y «bogota» es Bogotá.
     expect(s.demografia.ciudades).toEqual([
-      { clave: 'bogota', nombre: 'Bogotá', n: 3, pct: 50 },
-      { clave: 'otras', nombre: 'Otras o sin ciudad', n: 3, pct: 50 },
+      { clave: 'bogota', nombre: 'Bogotá', n: 4, pct: 66.7 },
+      { clave: 'otras', nombre: 'Otras o sin ciudad', n: 2, pct: 33.3 },
     ]);
     expect(s.audiencia).toEqual(s.demografia.carreras);
     const tablero = bien(await c('ana').get('/muro/estadisticas?dias=7'));

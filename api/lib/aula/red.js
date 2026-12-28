@@ -8,7 +8,7 @@
  */
 import { many, one } from './db.js';
 import { badRequest, bogotaDayStart, bogotaYmd, forbidden, int, notFound } from './http.js';
-import { AREAS, esColegaSql, lunesDe, nombrePublico, sumarDias } from './comunidad.js';
+import { AREAS, esColegaSql, lunesDe, nombrePublico, ROLES_DE_COLEGA, sumarDias } from './comunidad.js';
 import { NOMBRE_AREA, REACCIONES } from './muro.js';
 import { notify } from './notify.js';
 import { PORTADAS_LISTAS } from './portadas.js';
@@ -41,8 +41,7 @@ export async function seguir(db, user, otroId, activo, now = new Date()) {
   if (otroId === user.id) throw badRequest('No puedes seguirte a ti.');
   const otro = await one(
     db,
-    `SELECT u.id, COALESCE(p.visible, FALSE) AS visible FROM aula_users u LEFT JOIN aula_perfiles p ON p.user_id = u.id
-      WHERE u.id = $1 AND u.deleted_at IS NULL AND u.status = 'active'`,
+    `SELECT u.id FROM aula_users u WHERE u.id = $1 AND u.deleted_at IS NULL AND u.status = 'active'`,
     [otroId],
   );
   if (!otro) throw notFound('Esta persona ya no está en la comunidad.');
@@ -57,19 +56,14 @@ export async function seguir(db, user, otroId, activo, now = new Date()) {
     [user.id, otroId, now],
   );
   if (nuevo) {
-    const yo = await one(
-      db,
-      `SELECT u.first_name, u.last_name, COALESCE(p.visible, FALSE) AS visible FROM aula_users u
-         LEFT JOIN aula_perfiles p ON p.user_id = u.id WHERE u.id = $1`,
-      [user.id],
-    );
+    const yo = await one(db, 'SELECT first_name, last_name, role FROM aula_users WHERE id = $1', [user.id]);
     await notify(db, {
       userId: otroId,
       type: 'red_seguidor',
-      title: `${nombrePublico({ nombre: yo.first_name, apellido: yo.last_name, visible: yo.visible })} empezó a seguirte`,
+      title: `${nombrePublico({ nombre: yo.first_name, apellido: yo.last_name })} empezó a seguirte`,
       body: 'Verá tus publicaciones primero en su muro.',
-      // El perfil se abre siempre: completo si es visible, básico si no.
-      link: `/aula/perfil/${user.id}`,
+      // Las cuentas de gestión no tienen perfil en la red: se ve en tus seguidores.
+      link: ROLES_DE_COLEGA.includes(yo.role) ? `/aula/perfil/${user.id}` : '/aula/estadisticas',
       // Dejar de seguir y volver a seguir no repite el aviso.
       dedupeKey: `red-seguidor-${user.id}`,
       now,
@@ -96,15 +90,14 @@ export async function relacion(db, user, otroId) {
 
 /**
  * Personas a quienes todavía no sigues, por lo que tienen en común
- * contigo. Entran todas las cuentas activas; la foto, solo de quien hizo
- * visible su perfil.
+ * contigo. Entran todas las cuentas activas de colegas.
  */
 export async function sugerencias(db, user, now = new Date(), { limite = 5 } = {}) {
   const filas = await many(
     db,
     `WITH yo AS (SELECT carrera_objetivo FROM aula_perfiles WHERE user_id = $1),
      cand AS (
-       SELECT u.id, u.first_name, u.last_name, u.role, p.titular, p.carrera_objetivo, p.foto_id, COALESCE(p.visible, FALSE) AS visible,
+       SELECT u.id, u.first_name, u.last_name, u.role, p.titular, p.carrera_objetivo, p.foto_id,
          (SELECT count(*)::int FROM aula_sala_miembros a JOIN aula_sala_miembros b ON b.sala_id = a.sala_id
             JOIN aula_salas s ON s.id = a.sala_id AND s.archivada_at IS NULL
            WHERE a.user_id = $1 AND b.user_id = u.id) AS salas,
@@ -120,7 +113,7 @@ export async function sugerencias(db, user, now = new Date(), { limite = 5 } = {
       WHERE u.id <> $1 AND u.deleted_at IS NULL AND u.status = 'active' AND ${esColegaSql()}
         AND NOT EXISTS (SELECT 1 FROM aula_seguimientos s WHERE s.seguidor_id = $1 AND s.seguido_id = u.id)
       -- Con muchas cuentas, se puntúan primero los perfiles más completos y las cuentas recientes.
-      ORDER BY COALESCE(p.visible, FALSE) DESC, (p.titular IS NOT NULL AND p.titular <> '') DESC, u.id DESC
+      ORDER BY (p.foto_id IS NOT NULL) DESC, (p.titular IS NOT NULL AND p.titular <> '') DESC, u.id DESC
       LIMIT 500
      )
      SELECT * FROM cand`,
@@ -146,13 +139,13 @@ export async function sugerencias(db, user, now = new Date(), { limite = 5 } = {
     return { f, puntos, motivo };
   });
   return puntuadas
-    .sort((a, b) => b.puntos - a.puntos || Number(b.f.visible) - Number(a.f.visible) || b.f.id - a.f.id)
+    .sort((a, b) => b.puntos - a.puntos || Number(Boolean(b.f.foto_id)) - Number(Boolean(a.f.foto_id)) || b.f.id - a.f.id)
     .slice(0, limite)
     .map(({ f, motivo }) => ({
       id: f.id,
-      nombre: nombrePublico({ nombre: f.first_name, apellido: f.last_name, visible: true }),
+      nombre: nombrePublico({ nombre: f.first_name, apellido: f.last_name }),
       iniciales: iniciales(f.first_name, f.last_name),
-      foto: f.visible ? (f.foto_id ?? null) : null,
+      foto: f.foto_id ?? null,
       titular: f.role === 'docente' ? (f.titular || 'Docente de Edvanta') : (f.titular || ''),
       motivo,
     }));
@@ -201,10 +194,9 @@ function condicionDeArea(area, params) {
  * nombre, área o ciudad. Nunca la persona que mira.
  *   consulta: { ver: 'descubrir'|'siguiendo', area, q, pagina }
  *
- * Nombre, titular y ciudad salen para todas. La foto, la portada subida y
- * la trayectoria (que también sirve para encontrar a alguien por área)
- * solo de quien hizo visible su perfil: eso lo decide cada persona.
- * Se filtra, cuenta y pagina en la base, sin tildes.
+ * Todos los perfiles se ven completos: nombre, foto, portada, titular,
+ * ciudad y trayectoria (que también sirve para encontrar a alguien por
+ * área). Se filtra, cuenta y pagina en la base, sin tildes.
  */
 export async function colegas(db, user, consulta = {}) {
   const ver = consulta.ver === 'siguiendo' ? 'siguiendo' : 'descubrir';
@@ -215,11 +207,11 @@ export async function colegas(db, user, consulta = {}) {
 
   const base = `WITH b AS (
        SELECT u.id, u.first_name, u.last_name, u.role, p.titular, p.ciudad, p.carrera_objetivo,
-              COALESCE(p.visible, FALSE) AS visible, p.foto_id, p.portada_id, p.portada_lista, p.disponible,
+              p.foto_id, p.portada_id, p.portada_lista, p.disponible,
               ${plano(`concat_ws(' ', u.first_name, u.last_name, p.ciudad)`)} AS quien,
               ${plano(`concat_ws(' ',
                 CASE WHEN u.role = 'docente' AND COALESCE(p.titular, '') = '' THEN 'Docente de Edvanta' ELSE p.titular END,
-                CASE WHEN p.visible THEN (SELECT string_agg(e.cargo || ' ' || e.organizacion, ' ') FROM aula_perfil_experiencia e WHERE e.user_id = u.id) END,
+                (SELECT string_agg(e.cargo || ' ' || e.organizacion, ' ') FROM aula_perfil_experiencia e WHERE e.user_id = u.id),
                 (SELECT c.n FROM unnest($2::text[], $3::text[]) AS c(k, n) WHERE c.k = p.carrera_objetivo))`)} AS texto,
               EXISTS (SELECT 1 FROM aula_seguimientos s WHERE s.seguidor_id = $1 AND s.seguido_id = u.id) AS lo_sigo
          FROM aula_users u LEFT JOIN aula_perfiles p ON p.user_id = u.id
@@ -260,9 +252,9 @@ export async function colegas(db, user, consulta = {}) {
     `${base}
      SELECT b.*,
             (CASE WHEN b.carrera_objetivo IS NOT NULL AND b.carrera_objetivo = (SELECT carrera_objetivo FROM aula_perfiles WHERE user_id = $1) THEN 2 ELSE 0 END
-             + CASE WHEN b.visible AND b.foto_id IS NOT NULL THEN 1 ELSE 0 END
-             + CASE WHEN b.visible THEN 0.5 ELSE 0 END
+             + CASE WHEN b.foto_id IS NOT NULL THEN 1 ELSE 0 END
              + CASE WHEN COALESCE(b.titular, '') <> '' THEN 0.5 ELSE 0 END
+             + CASE WHEN EXISTS (SELECT 1 FROM aula_perfil_experiencia e WHERE e.user_id = b.id) THEN 0.5 ELSE 0 END
              + log(1 + COALESCE(s.n, 0))) AS puntos
        FROM b
        LEFT JOIN (SELECT seguido_id, count(*) AS n FROM aula_seguimientos GROUP BY seguido_id) s ON s.seguido_id = b.id
@@ -283,15 +275,14 @@ export async function colegas(db, user, consulta = {}) {
     areas: AREAS_COLEGAS.map((a) => ({ clave: a.clave, nombre: a.nombre, total: resumen[a.clave] })),
     items: filas.map((f) => ({
       id: Number(f.id),
-      nombre: nombrePublico({ nombre: f.first_name, apellido: f.last_name, visible: true }),
+      nombre: nombrePublico({ nombre: f.first_name, apellido: f.last_name }),
       iniciales: iniciales(f.first_name, f.last_name),
-      foto: f.visible ? (f.foto_id ?? null) : null,
-      portadaId: f.visible ? (f.portada_id ?? null) : null,
-      portadaLista: (!f.visible || !f.portada_id) && PORTADAS_LISTAS.includes(f.portada_lista) ? f.portada_lista : null,
+      foto: f.foto_id ?? null,
+      portadaId: f.portada_id ?? null,
+      portadaLista: !f.portada_id && PORTADAS_LISTAS.includes(f.portada_lista) ? f.portada_lista : null,
       titular: f.role === 'docente' ? (f.titular || 'Docente de Edvanta') : (f.titular || ''),
       ciudad: f.ciudad || '',
-      disponible: Boolean(f.visible && f.disponible),
-      perfilCompleto: f.visible,
+      disponible: Boolean(f.disponible),
       loSigo: f.lo_sigo,
     })),
   };
@@ -448,7 +439,7 @@ export async function inicio(db, user, now = new Date()) {
   const [yo, areas, racha] = await Promise.all([
     one(
       db,
-      `SELECT u.first_name, u.last_name, p.titular, p.carrera_objetivo, COALESCE(p.visible, FALSE) AS visible, p.foto_id, p.portada_id, p.portada_lista,
+      `SELECT u.first_name, u.last_name, p.titular, p.carrera_objetivo, p.foto_id, p.portada_id, p.portada_lista,
               (SELECT count(*)::int FROM aula_seguimientos WHERE seguido_id = u.id) AS seguidores,
               (SELECT count(*)::int FROM aula_seguimientos WHERE seguidor_id = u.id) AS siguiendo,
               (SELECT count(*)::int FROM aula_muro WHERE user_id = u.id AND retirada_at IS NULL) AS publicaciones,
@@ -477,13 +468,12 @@ export async function inicio(db, user, now = new Date()) {
   return {
     yo: {
       id: user.id,
-      nombre: nombrePublico({ nombre: yo.first_name, apellido: yo.last_name, visible: true }),
+      nombre: nombrePublico({ nombre: yo.first_name, apellido: yo.last_name }),
       iniciales: iniciales(yo.first_name, yo.last_name),
       foto: yo.foto_id ?? null,
       portada: yo.portada_id ?? null,
       portadaLista: !yo.portada_id && PORTADAS_LISTAS.includes(yo.portada_lista) ? yo.portada_lista : null,
       titular: yo.titular || '',
-      perfilVisible: yo.visible,
       seguidores: yo.seguidores,
       siguiendo: yo.siguiendo,
       publicaciones: yo.publicaciones,
@@ -545,15 +535,15 @@ function agrupar(valores, total, otras) {
 }
 
 /**
- * Quiénes son, sin decir quién es nadie: carrera de todas las personas y
- * ciudad solo de quien tiene el perfil visible. Nada con menos de seis
+ * Quiénes son, sin decir quién es nadie: carrera y ciudad de todas las
+ * personas. Nada con menos de seis
  * personas y ningún grupo con menos de tres.
  * `sqlPersonas` devuelve una columna `user_id`, sin repetidos.
  */
 export async function demografia(db, sqlPersonas, params) {
   const filas = await many(
     db,
-    `SELECT p.carrera_objetivo AS carrera, CASE WHEN p.visible THEN NULLIF(trim(p.ciudad), '') END AS ciudad
+    `SELECT p.carrera_objetivo AS carrera, NULLIF(trim(p.ciudad), '') AS ciudad
        FROM (${sqlPersonas}) x LEFT JOIN aula_perfiles p ON p.user_id = x.user_id`,
     params,
   );
@@ -828,8 +818,7 @@ export async function resumenDeEstadisticas(db, user, now = new Date()) {
             (SELECT COALESCE(sum(d.n), 0)::int FROM aula_muro_impresiones_dia d JOIN aula_muro m ON m.id = d.muro_id
               WHERE m.user_id = $1 AND d.dia >= $2::date) AS impresiones,
             (SELECT count(*)::int FROM aula_seguimientos WHERE seguido_id = $1) AS seguidores,
-            (SELECT count(*)::int FROM aula_seguimientos WHERE seguido_id = $1 AND created_at >= $3) AS seguidores_nuevos,
-            (SELECT COALESCE(visible, FALSE) FROM aula_perfiles WHERE user_id = $1) AS visible`,
+            (SELECT count(*)::int FROM aula_seguimientos WHERE seguido_id = $1 AND created_at >= $3) AS seguidores_nuevos`,
     [user.id, desde, bogotaDayStart(desde)],
   );
   return {
@@ -838,7 +827,6 @@ export async function resumenDeEstadisticas(db, user, now = new Date()) {
     impresiones: r.impresiones,
     seguidores: r.seguidores,
     seguidoresNuevos: r.seguidores_nuevos,
-    perfilVisible: Boolean(r.visible),
   };
 }
 
@@ -858,7 +846,7 @@ export async function estadisticasDeSeguidores(db, user, consulta = {}, now = ne
     // Quien te sigue ya lo supiste por el aviso: aquí está para seguirle también.
     many(
       db,
-      `SELECT u.id, u.first_name, u.last_name, u.role, COALESCE(pf.visible, FALSE) AS visible, pf.titular, pf.foto_id, s.created_at,
+      `SELECT u.id, u.first_name, u.last_name, u.role, pf.titular, pf.foto_id, s.created_at,
               EXISTS (SELECT 1 FROM aula_seguimientos y WHERE y.seguidor_id = $1 AND y.seguido_id = u.id) AS lo_sigo
          FROM aula_seguimientos s JOIN aula_users u ON u.id = s.seguidor_id LEFT JOIN aula_perfiles pf ON pf.user_id = u.id
         WHERE s.seguido_id = $1 AND u.deleted_at IS NULL ORDER BY s.created_at DESC LIMIT 20`,
@@ -878,11 +866,12 @@ export async function estadisticasDeSeguidores(db, user, consulta = {}, now = ne
     }),
     recientes: recientes.map((f) => ({
       id: f.id,
-      nombre: nombrePublico({ nombre: f.first_name, apellido: f.last_name, visible: f.visible }),
+      nombre: nombrePublico({ nombre: f.first_name, apellido: f.last_name }),
       iniciales: iniciales(f.first_name, f.last_name),
-      foto: f.visible ? (f.foto_id ?? null) : null,
-      titular: f.role === 'docente' ? 'Docente de Edvanta' : f.role === 'admin' ? 'Equipo Edvanta' : (f.visible && f.titular) || '',
-      perfilVisible: f.visible,
+      foto: f.foto_id ?? null,
+      titular: f.role === 'docente' ? (f.titular || 'Docente de Edvanta') : f.role === 'admin' ? 'Equipo Edvanta' : f.titular || '',
+      // Las cuentas de gestión no tienen perfil en la red.
+      conPerfil: ROLES_DE_COLEGA.includes(f.role),
       desde: f.created_at,
       loSigo: f.lo_sigo,
     })),
@@ -918,7 +907,7 @@ export async function anotarVisitaPerfil(db, user, perfilId, consulta = {}, now 
 export async function visitasAlPerfil(db, user, consulta = {}, now = new Date()) {
   const p = periodoDe(consulta, now);
   const rango = [user.id, p.primerDia, p.hoy];
-  const [actual, anterior, porDia, origenes, publicaciones, perfil, audiencia] = await Promise.all([
+  const [actual, anterior, porDia, origenes, publicaciones, audiencia] = await Promise.all([
     one(db, 'SELECT count(*)::int AS visitas, count(DISTINCT visitante_id)::int AS personas FROM aula_perfil_vistas WHERE perfil_id = $1 AND dia BETWEEN $2::date AND $3::date', rango),
     one(db, 'SELECT count(*)::int AS visitas, count(DISTINCT visitante_id)::int AS personas FROM aula_perfil_vistas WHERE perfil_id = $1 AND dia BETWEEN $2::date AND $3::date', [user.id, p.antesPrimerDia, p.antesUltimoDia]),
     many(db, 'SELECT dia, count(*)::int AS n FROM aula_perfil_vistas WHERE perfil_id = $1 AND dia BETWEEN $2::date AND $3::date GROUP BY 1', rango),
@@ -931,13 +920,11 @@ export async function visitasAlPerfil(db, user, consulta = {}, now = new Date())
         GROUP BY m.id ORDER BY n DESC, m.id DESC LIMIT 3`,
       rango,
     ),
-    one(db, 'SELECT COALESCE(visible, FALSE) AS visible FROM aula_perfiles WHERE user_id = $1', [user.id]),
     demografia(db, 'SELECT DISTINCT visitante_id AS user_id FROM aula_perfil_vistas WHERE perfil_id = $1 AND dia BETWEEN $2::date AND $3::date', rango),
   ]);
   const dias = new Map(porDia.map((f) => [String(f.dia).slice(0, 10), f.n]));
   return {
     periodo: { dias: p.dias, desde: p.primerDia, hasta: p.hoy },
-    perfilVisible: Boolean(perfil?.visible),
     visitas: actual.visitas,
     personas: actual.personas,
     anterior,

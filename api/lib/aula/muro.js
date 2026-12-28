@@ -200,13 +200,8 @@ export async function listarMuro(db, user, consulta = {}, now = new Date()) {
   if (filtro === 'guardados') donde.push(`EXISTS (SELECT 1 FROM aula_muro_reacciones g WHERE g.muro_id = m.id AND g.user_id = $1 AND g.tipo = 'guardado')`);
   if (autor === 'yo') donde.push('m.user_id = $1');
   else if (autor) {
-    // La actividad de otra persona se lista solo si dejó ver su perfil.
-    const otro = idField(autor, 'autor', 'La persona');
-    if (otro !== user.id && user.role !== 'admin') {
-      const p = await one(db, 'SELECT visible FROM aula_perfiles WHERE user_id = $1', [otro]);
-      if (!p?.visible) throw notFound('Este perfil no está disponible.');
-    }
-    con('m.user_id = ?', otro);
+    // La actividad de otra persona (todos los perfiles se ven).
+    con('m.user_id = ?', idField(autor, 'autor', 'La persona'));
   }
   // Lo que marcaste «No me interesa» tampoco vuelve en el perfil de quien lo escribió.
   if (!filtro && autor !== 'yo') donde.push('NOT EXISTS (SELECT 1 FROM aula_muro_ocultas o WHERE o.user_id = $1 AND o.muro_id = m.id)');

@@ -32,7 +32,7 @@ export const cx = (...partes) => partes.filter(Boolean).join(' ') || undefined;
 
 /** Círculo de una persona: sus iniciales, o un ícono si no se sabe quién es. */
 export function Avatar({ iniciales, foto = null, tam = 48, disponible = false }) {
-  // Si la foto deja de estar disponible (perfil oculto, foto cambiada), vuelven las iniciales.
+  // Si la foto deja de estar disponible (foto cambiada, cuenta cerrada), vuelven las iniciales.
   const [fallo, setFallo] = useState(null);
   const conFoto = foto && fallo !== foto;
   return (
