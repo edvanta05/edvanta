@@ -138,6 +138,8 @@ export const COLECCIONES_DE_PACIENTES = {
   renal: { slug: 'cuidar-mis-rinones', nombre: 'Cuidar mis riñones', area: 'Crónicas' },
   cardio: { slug: 'cuidar-mi-corazon', nombre: 'Cuidar mi corazón', area: 'Crónicas' },
   respiratoria: { slug: 'respirar-mejor', nombre: 'Respirar mejor', area: 'Crónicas' },
+  huesos: { slug: 'huesos-fuertes', nombre: 'Huesos fuertes', area: 'Crónicas' },
+  neuro: { slug: 'cabeza-y-sistema-nervioso', nombre: 'Cabeza y sistema nervioso', area: 'Crónicas' },
 };
 
 /**
@@ -167,12 +169,22 @@ export const PRECIOS = {
  * aquí cuando sus imágenes entren en imagenes-pacientes.mjs.
  */
 export const SIN_ILUSTRAR = [
-  'diabetes-tipo-2-guia-para-pacientes',
-  'asma-guia-para-pacientes',
-  'epoc-guia-para-pacientes',
-  'enfermedad-renal-cronica-guia-para-pacientes',
-  'hipertension-arterial-guia-para-pacientes',
-  'insuficiencia-cardiaca-guia-para-pacientes',
+  'colesterol-alto-guia-para-pacientes',
+  'enfermedad-coronaria-guia-para-pacientes',
+  'accidente-cerebrovascular-guia-para-pacientes',
+  'fibrilacion-auricular-guia-para-pacientes',
+  'lupus-guia-para-pacientes',
+  'psoriasis-guia-para-pacientes',
+  'osteoporosis-guia-para-pacientes',
+  'migrana-guia-para-pacientes',
+  'rinitis-alergica-guia-para-pacientes',
+  'apnea-del-sueno-guia-para-pacientes',
+  'calculos-renales-guia-para-pacientes',
+  'infeccion-urinaria-guia-para-pacientes',
+  'diabetes-tipo-1-guia-para-pacientes',
+  'prediabetes-guia-para-pacientes',
+  'obesidad-guia-para-pacientes',
+  'higado-graso-guia-para-pacientes',
 ];
 
 export const APROBACION_EBOOKS = {
@@ -187,11 +199,27 @@ export const APROBACION_EBOOKS = {
    */
   excepto: [
     'diabetes-tipo-2-guia-para-pacientes',
-    'asma-guia-para-pacientes',
-    'epoc-guia-para-pacientes',
     'enfermedad-renal-cronica-guia-para-pacientes',
     'hipertension-arterial-guia-para-pacientes',
     'insuficiencia-cardiaca-guia-para-pacientes',
+    'asma-guia-para-pacientes',
+    'epoc-guia-para-pacientes',
+    'colesterol-alto-guia-para-pacientes',
+    'enfermedad-coronaria-guia-para-pacientes',
+    'accidente-cerebrovascular-guia-para-pacientes',
+    'fibrilacion-auricular-guia-para-pacientes',
+    'lupus-guia-para-pacientes',
+    'psoriasis-guia-para-pacientes',
+    'osteoporosis-guia-para-pacientes',
+    'migrana-guia-para-pacientes',
+    'rinitis-alergica-guia-para-pacientes',
+    'apnea-del-sueno-guia-para-pacientes',
+    'calculos-renales-guia-para-pacientes',
+    'infeccion-urinaria-guia-para-pacientes',
+    'diabetes-tipo-1-guia-para-pacientes',
+    'prediabetes-guia-para-pacientes',
+    'obesidad-guia-para-pacientes',
+    'higado-graso-guia-para-pacientes',
   ],
 };
 

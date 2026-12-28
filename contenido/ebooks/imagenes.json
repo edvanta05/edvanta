@@ -11,6 +11,30 @@
     "pmcid": "PMC4433665",
     "recorte": null
   },
+  "/img/ebooks/revista/asma-bronquio-normal-y-crisis.webp": {
+    "alto": 194,
+    "ancho": 800,
+    "archivo": "41392_2026_2853_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Xie C, Wei Y, Su C, et al. Signal Transduct Target Ther. 2026;11:317, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1038/s41392-026-02853-8"
+    },
+    "pmcid": "PMC13454633",
+    "recorte": "0,538,800,732"
+  },
+  "/img/ebooks/revista/asma-inhalador-esquema.webp": {
+    "alto": 405,
+    "ancho": 779,
+    "archivo": "jpm-14-00867-g003.jpg",
+    "credito": {
+      "fuente": "Saxena D, Murugesan N, Evbayiro UD, et al. J Pers Med. 2024;14(8):867, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/jpm14080867"
+    },
+    "pmcid": "PMC11355058",
+    "recorte": null
+  },
   "/img/ebooks/revista/capecitabina-sindrome-mano-pie.webp": {
     "alto": 321,
     "ancho": 716,
@@ -47,6 +71,30 @@
     "pmcid": "PMC13305575",
     "recorte": null
   },
+  "/img/ebooks/revista/diabetes-pie-ulcera-plantar.webp": {
+    "alto": 852,
+    "ancho": 575,
+    "archivo": "SCIENTIFICA2012-435487.002.jpg",
+    "credito": {
+      "fuente": "Sumpio BE. Scientifica (Cairo). 2012;2012:435487, figura 2",
+      "licencia": "CC BY 3.0",
+      "url": "https://doi.org/10.6064/2012/435487"
+    },
+    "pmcid": "PMC3820495",
+    "recorte": "8,8,583,860"
+  },
+  "/img/ebooks/revista/diabetes-retinopatia-fondo-de-ojo.webp": {
+    "alto": 282,
+    "ancho": 342,
+    "archivo": "fendo-13-1079217-g004.jpg",
+    "credito": {
+      "fuente": "Yang Z, Tan TE, Shao Y, et al. Front Endocrinol (Lausanne). 2022;13:1079217, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3389/fendo.2022.1079217"
+    },
+    "pmcid": "PMC9800497",
+    "recorte": "2,288,344,570"
+  },
   "/img/ebooks/revista/duodeno-normal-y-celiaquia-en-tiroiditis.webp": {
     "alto": 600,
     "ancho": 789,
@@ -58,6 +106,30 @@
     },
     "pmcid": "PMC10496779",
     "recorte": null
+  },
+  "/img/ebooks/revista/epoc-enfisema-microscopia.webp": {
+    "alto": 249,
+    "ancho": 709,
+    "archivo": "12931_2019_1017_Fig3_HTML.jpg",
+    "credito": {
+      "fuente": "Higham A, Quinn AM, Cançado JED, et al. Respir Res. 2019;20:49, figura 3",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s12931-019-1017-y"
+    },
+    "pmcid": "PMC6399904",
+    "recorte": null
+  },
+  "/img/ebooks/revista/epoc-radiografia-torax-hiperinsuflacion.webp": {
+    "alto": 672,
+    "ancho": 546,
+    "archivo": "13256_2023_4256_Fig2_HTML.jpg",
+    "credito": {
+      "fuente": "Kanaji N, Watanabe N, Inoue T, et al. J Med Case Rep. 2023;17:497, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.1186/s13256-023-04256-7"
+    },
+    "pmcid": "PMC10691103",
+    "recorte": "12,12,558,684"
   },
   "/img/ebooks/revista/esclerosis-resonancia-flair-lesiones.webp": {
     "alto": 414,
@@ -131,6 +203,18 @@
     "pmcid": "PMC10085537",
     "recorte": "0,0,750,286"
   },
+  "/img/ebooks/revista/hipertension-retinopatia-fondo-de-ojo.webp": {
+    "alto": 316,
+    "ancho": 703,
+    "archivo": "abo-86-06-e2021-0314-g01.jpg",
+    "credito": {
+      "fuente": "Cunha LP, Defina RLS, Preti RC, et al. Arq Bras Oftalmol. 2023;86(6):e2021-0314, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.5935/0004-2749.2021-0314"
+    },
+    "pmcid": "PMC11826698",
+    "recorte": "0,0,703,316"
+  },
   "/img/ebooks/revista/hodgkin-celula-reed-sternberg.webp": {
     "alto": 450,
     "ancho": 600,
@@ -166,6 +250,30 @@
     },
     "pmcid": "PMC2661077",
     "recorte": null
+  },
+  "/img/ebooks/revista/insuficiencia-cardiaca-ecocardiograma.webp": {
+    "alto": 573,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000106598-i02.jpg",
+    "credito": {
+      "fuente": "Dave PR, Hacobian M. Cureus. 2026;18(4):e106598, figura 2",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.106598"
+    },
+    "pmcid": "PMC13152034",
+    "recorte": null
+  },
+  "/img/ebooks/revista/insuficiencia-cardiaca-radiografia-torax.webp": {
+    "alto": 710,
+    "ancho": 750,
+    "archivo": "cureus-0018-00000106598-i04.jpg",
+    "credito": {
+      "fuente": "Dave PR, Hacobian M. Cureus. 2026;18(4):e106598, figura 4",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.7759/cureus.106598"
+    },
+    "pmcid": "PMC13152034",
+    "recorte": "0,0,750,710"
   },
   "/img/ebooks/revista/linfoma-no-hodgkin-pet-tc.webp": {
     "alto": 3136,
@@ -274,6 +382,42 @@
     },
     "pmcid": "PMC8527755",
     "recorte": "0,0,880,1361"
+  },
+  "/img/ebooks/revista/rinon-anatomia-esquema.webp": {
+    "alto": 392,
+    "ancho": 782,
+    "archivo": "cells-04-00112-g001.jpg",
+    "credito": {
+      "fuente": "Krause M, Rak-Raszewska A, Pietilä I, et al. Cells. 2015;4(2):112–32, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/cells4020112"
+    },
+    "pmcid": "PMC4493451",
+    "recorte": "0,0,782,392"
+  },
+  "/img/ebooks/revista/rinon-ecografia-normal-y-erc.webp": {
+    "alto": 176,
+    "ancho": 745,
+    "archivo": "diagnostics-11-00864-g001.jpg",
+    "credito": {
+      "fuente": "Kim DH, Ye SY. Diagnostics (Basel). 2021;11(5):864, figura 1",
+      "licencia": "CC BY 4.0",
+      "url": "https://doi.org/10.3390/diagnostics11050864"
+    },
+    "pmcid": "PMC8151922",
+    "recorte": null
+  },
+  "/img/ebooks/revista/tension-arterial-medicion-brazo.webp": {
+    "alto": 426,
+    "ancho": 633,
+    "archivo": "jceh_26_84_076_f03.jpg",
+    "credito": {
+      "fuente": "Pickering D, Stevens S. Community Eye Health. 2013;26(84):76, figura 2",
+      "licencia": "CC BY 2.0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3936692/"
+    },
+    "pmcid": "PMC3936692",
+    "recorte": null
   },
   "/img/ebooks/revista/vih-viriones-microscopia-electronica.webp": {
     "alto": 451,

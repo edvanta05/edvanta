@@ -602,7 +602,9 @@ export const COLECCIONES_EBOOKS = [
       "vih-guia-para-pacientes",
       "hepatitis-c-guia-para-pacientes",
       "esclerosis-multiple-guia-para-pacientes",
-      "hemofilia-guia-para-pacientes"
+      "hemofilia-guia-para-pacientes",
+      "lupus-guia-para-pacientes",
+      "psoriasis-guia-para-pacientes"
     ]
   },
   {
@@ -613,7 +615,11 @@ export const COLECCIONES_EBOOKS = [
     "edicion": "Guía para pacientes y cuidadores",
     "marca": "contigo",
     "ebooks": [
-      "diabetes-tipo-2-guia-para-pacientes"
+      "diabetes-tipo-2-guia-para-pacientes",
+      "diabetes-tipo-1-guia-para-pacientes",
+      "prediabetes-guia-para-pacientes",
+      "obesidad-guia-para-pacientes",
+      "higado-graso-guia-para-pacientes"
     ]
   },
   {
@@ -624,7 +630,9 @@ export const COLECCIONES_EBOOKS = [
     "edicion": "Guía para pacientes y cuidadores",
     "marca": "contigo",
     "ebooks": [
-      "enfermedad-renal-cronica-guia-para-pacientes"
+      "enfermedad-renal-cronica-guia-para-pacientes",
+      "calculos-renales-guia-para-pacientes",
+      "infeccion-urinaria-guia-para-pacientes"
     ]
   },
   {
@@ -636,7 +644,11 @@ export const COLECCIONES_EBOOKS = [
     "marca": "contigo",
     "ebooks": [
       "hipertension-arterial-guia-para-pacientes",
-      "insuficiencia-cardiaca-guia-para-pacientes"
+      "insuficiencia-cardiaca-guia-para-pacientes",
+      "colesterol-alto-guia-para-pacientes",
+      "enfermedad-coronaria-guia-para-pacientes",
+      "accidente-cerebrovascular-guia-para-pacientes",
+      "fibrilacion-auricular-guia-para-pacientes"
     ]
   },
   {
@@ -648,7 +660,31 @@ export const COLECCIONES_EBOOKS = [
     "marca": "contigo",
     "ebooks": [
       "asma-guia-para-pacientes",
-      "epoc-guia-para-pacientes"
+      "epoc-guia-para-pacientes",
+      "rinitis-alergica-guia-para-pacientes",
+      "apnea-del-sueno-guia-para-pacientes"
+    ]
+  },
+  {
+    "slug": "huesos-fuertes",
+    "nombre": "Huesos fuertes",
+    "area": "Crónicas",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "ebooks": [
+      "osteoporosis-guia-para-pacientes"
+    ]
+  },
+  {
+    "slug": "cabeza-y-sistema-nervioso",
+    "nombre": "Cabeza y sistema nervioso",
+    "area": "Crónicas",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "ebooks": [
+      "migrana-guia-para-pacientes"
     ]
   },
   {
@@ -8482,7 +8518,7 @@ export const EBOOKS = [
     "coleccion": "vivir-con-diabetes",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la diabetes tipo 2: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la diabetes tipo 2: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -8505,12 +8541,12 @@ export const EBOOKS = [
     "portada": "/img/ebooks/diabetes-tipo-2-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 1,
-    "paginas": 18,
+    "paginas": 19,
     "imprenta": {
       "paginas": 20,
-      "blancas": 2,
+      "blancas": 1,
       "lomoMm": 1.5,
       "encuadernacion": "grapado"
     },
@@ -8536,7 +8572,7 @@ export const EBOOKS = [
     "coleccion": "cuidar-mis-rinones",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la enfermedad renal crónica: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la enfermedad renal crónica: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -8559,13 +8595,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/enfermedad-renal-cronica-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 18,
+    "paginas": 20,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 2,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 4,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -8590,7 +8626,7 @@ export const EBOOKS = [
     "coleccion": "cuidar-mi-corazon",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la hipertensión arterial: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la hipertensión arterial: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -8613,12 +8649,12 @@ export const EBOOKS = [
     "portada": "/img/ebooks/hipertension-arterial-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 17,
+    "paginas": 19,
     "imprenta": {
       "paginas": 20,
-      "blancas": 3,
+      "blancas": 1,
       "lomoMm": 1.5,
       "encuadernacion": "grapado"
     },
@@ -8644,7 +8680,7 @@ export const EBOOKS = [
     "coleccion": "cuidar-mi-corazon",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la insuficiencia cardíaca: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la insuficiencia cardíaca: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -8667,12 +8703,12 @@ export const EBOOKS = [
     "portada": "/img/ebooks/insuficiencia-cardiaca-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 2,
-    "paginas": 17,
+    "paginas": 19,
     "imprenta": {
       "paginas": 20,
-      "blancas": 3,
+      "blancas": 1,
       "lomoMm": 1.5,
       "encuadernacion": "grapado"
     },
@@ -8698,7 +8734,7 @@ export const EBOOKS = [
     "coleccion": "respirar-mejor",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre el asma: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre el asma: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -8721,13 +8757,13 @@ export const EBOOKS = [
     "portada": "/img/ebooks/asma-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
-    "imagenes": 0,
+    "imagenes": 2,
     "referencias": 3,
-    "paginas": 17,
+    "paginas": 20,
     "imprenta": {
-      "paginas": 20,
-      "blancas": 3,
-      "lomoMm": 1.5,
+      "paginas": 24,
+      "blancas": 4,
+      "lomoMm": 1.7,
       "encuadernacion": "grapado"
     },
     "cursoRelacionado": null,
@@ -8752,7 +8788,7 @@ export const EBOOKS = [
     "coleccion": "respirar-mejor",
     "area": "Crónicas",
     "volumen": null,
-    "descripcion": "Guía para pacientes y cuidadores sobre la EPOC: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "descripcion": "Guía para pacientes y cuidadores sobre la EPOC: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 2 imágenes de revistas científicas explicadas en lenguaje claro.",
     "indice": [
       {
         "unidad": null,
@@ -8775,6 +8811,492 @@ export const EBOOKS = [
     "portada": "/img/ebooks/epoc-guia-para-pacientes.webp",
     "capitulos": 12,
     "figuras": 0,
+    "imagenes": 2,
+    "referencias": 3,
+    "paginas": 20,
+    "imprenta": {
+      "paginas": 24,
+      "blancas": 4,
+      "lomoMm": 1.7,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/epoc-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "colesterol-alto-guia-para-pacientes",
+    "slug": "colesterol-alto-guia-para-pacientes",
+    "titulo": "Colesterol alto",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "cuidar-mi-corazon",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre el colesterol alto: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es el colesterol alto",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de el colesterol alto",
+          "El tratamiento en Colombia",
+          "Vivir con el colesterol alto",
+          "Si cuidas a alguien con colesterol alto",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/colesterol-alto-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/colesterol-alto-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "enfermedad-coronaria-guia-para-pacientes",
+    "slug": "enfermedad-coronaria-guia-para-pacientes",
+    "titulo": "Infarto y enfermedad coronaria",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "cuidar-mi-corazon",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la enfermedad coronaria: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la enfermedad coronaria",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la enfermedad coronaria",
+          "El tratamiento en Colombia",
+          "Vivir con la enfermedad coronaria",
+          "Si cuidas a alguien con infarto y enfermedad coronaria",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/enfermedad-coronaria-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/enfermedad-coronaria-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "accidente-cerebrovascular-guia-para-pacientes",
+    "slug": "accidente-cerebrovascular-guia-para-pacientes",
+    "titulo": "Accidente cerebrovascular",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "cuidar-mi-corazon",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre el accidente cerebrovascular: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es el accidente cerebrovascular",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de el accidente cerebrovascular",
+          "El tratamiento en Colombia",
+          "Vivir con el accidente cerebrovascular",
+          "Si cuidas a alguien con accidente cerebrovascular",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/accidente-cerebrovascular-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 19,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 1,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/accidente-cerebrovascular-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "fibrilacion-auricular-guia-para-pacientes",
+    "slug": "fibrilacion-auricular-guia-para-pacientes",
+    "titulo": "Fibrilación auricular",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "cuidar-mi-corazon",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la fibrilación auricular: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la fibrilación auricular",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la fibrilación auricular",
+          "El tratamiento en Colombia",
+          "Vivir con la fibrilación auricular",
+          "Si cuidas a alguien con fibrilación auricular",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/fibrilacion-auricular-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/fibrilacion-auricular-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "lupus-guia-para-pacientes",
+    "slug": "lupus-guia-para-pacientes",
+    "titulo": "Lupus",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "enfermedades-cronicas-y-alto-costo",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre el lupus: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es el lupus",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de el lupus",
+          "El tratamiento en Colombia",
+          "Vivir con el lupus",
+          "Si cuidas a alguien con lupus",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/lupus-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/lupus-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "psoriasis-guia-para-pacientes",
+    "slug": "psoriasis-guia-para-pacientes",
+    "titulo": "Psoriasis",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "enfermedades-cronicas-y-alto-costo",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la psoriasis: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la psoriasis",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la psoriasis",
+          "El tratamiento en Colombia",
+          "Vivir con la psoriasis",
+          "Si cuidas a alguien con psoriasis",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/psoriasis-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/psoriasis-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "osteoporosis-guia-para-pacientes",
+    "slug": "osteoporosis-guia-para-pacientes",
+    "titulo": "Osteoporosis",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "huesos-fuertes",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la osteoporosis: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la osteoporosis",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la osteoporosis",
+          "El tratamiento en Colombia",
+          "Vivir con la osteoporosis",
+          "Si cuidas a alguien con osteoporosis",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/osteoporosis-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/osteoporosis-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "migrana-guia-para-pacientes",
+    "slug": "migrana-guia-para-pacientes",
+    "titulo": "Migraña",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "cabeza-y-sistema-nervioso",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la migraña: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la migraña",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la migraña",
+          "El tratamiento en Colombia",
+          "Vivir con la migraña",
+          "Si cuidas a alguien con migraña",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/migrana-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 19,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 1,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/migrana-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "rinitis-alergica-guia-para-pacientes",
+    "slug": "rinitis-alergica-guia-para-pacientes",
+    "titulo": "Rinitis alérgica",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "respirar-mejor",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la rinitis alérgica: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la rinitis alérgica",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la rinitis alérgica",
+          "El tratamiento en Colombia",
+          "Vivir con la rinitis alérgica",
+          "Si cuidas a alguien con rinitis alérgica",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/rinitis-alergica-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
     "imagenes": 0,
     "referencias": 3,
     "paginas": 18,
@@ -8786,7 +9308,385 @@ export const EBOOKS = [
     },
     "cursoRelacionado": null,
     "consultaEnLinea": null,
-    "guiaEnLinea": "/articulos/epoc-sintomas-tratamiento-y-medicamentos",
+    "guiaEnLinea": "/articulos/rinitis-alergica-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "apnea-del-sueno-guia-para-pacientes",
+    "slug": "apnea-del-sueno-guia-para-pacientes",
+    "titulo": "Apnea del sueño",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "respirar-mejor",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la apnea del sueño: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la apnea del sueño",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la apnea del sueño",
+          "El tratamiento en Colombia",
+          "Vivir con la apnea del sueño",
+          "Si cuidas a alguien con apnea del sueño",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/apnea-del-sueno-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/apnea-del-sueno-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "calculos-renales-guia-para-pacientes",
+    "slug": "calculos-renales-guia-para-pacientes",
+    "titulo": "Cálculos renales",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "cuidar-mis-rinones",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre el cálculo renal: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es el cálculo renal",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de el cálculo renal",
+          "El tratamiento en Colombia",
+          "Vivir con el cálculo renal",
+          "Si cuidas a alguien con cálculos renales",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/calculos-renales-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 19,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 1,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/calculos-renales-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "infeccion-urinaria-guia-para-pacientes",
+    "slug": "infeccion-urinaria-guia-para-pacientes",
+    "titulo": "Infección urinaria",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "cuidar-mis-rinones",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la infección urinaria: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la infección urinaria",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la infección urinaria",
+          "El tratamiento en Colombia",
+          "Vivir con la infección urinaria",
+          "Si cuidas a alguien con infección urinaria",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/infeccion-urinaria-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 19,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 1,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/infeccion-urinaria-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "diabetes-tipo-1-guia-para-pacientes",
+    "slug": "diabetes-tipo-1-guia-para-pacientes",
+    "titulo": "Diabetes tipo 1",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "vivir-con-diabetes",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la diabetes tipo 1: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la diabetes tipo 1",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la diabetes tipo 1",
+          "El tratamiento en Colombia",
+          "Vivir con la diabetes tipo 1",
+          "Si cuidas a alguien con diabetes tipo 1",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/diabetes-tipo-1-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 19,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 1,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/diabetes-tipo-1-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "prediabetes-guia-para-pacientes",
+    "slug": "prediabetes-guia-para-pacientes",
+    "titulo": "Prediabetes",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "vivir-con-diabetes",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la prediabetes: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la prediabetes",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la prediabetes",
+          "El tratamiento en Colombia",
+          "Vivir con la prediabetes",
+          "Si cuidas a alguien con prediabetes",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/prediabetes-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/prediabetes-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "obesidad-guia-para-pacientes",
+    "slug": "obesidad-guia-para-pacientes",
+    "titulo": "Obesidad",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "vivir-con-diabetes",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la obesidad: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la obesidad",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la obesidad",
+          "El tratamiento en Colombia",
+          "Vivir con la obesidad",
+          "Si cuidas a alguien con obesidad",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/obesidad-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 19,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 1,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/obesidad-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "higado-graso-guia-para-pacientes",
+    "slug": "higado-graso-guia-para-pacientes",
+    "titulo": "Hígado graso",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "vivir-con-diabetes",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre el hígado graso: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es el hígado graso",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de el hígado graso",
+          "El tratamiento en Colombia",
+          "Vivir con el hígado graso",
+          "Si cuidas a alguien con hígado graso",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/higado-graso-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/higado-graso-sintomas-tratamiento-y-medicamentos",
     "revision": null,
     "aprobacion": null,
     "estado": "pendiente-de-revision",
