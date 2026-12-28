@@ -13,7 +13,7 @@ Es el cáncer que se origina en los pulmones. Es más común en adultos mayores 
 
 Se divide en cáncer de pulmón de células pequeñas, que representa cerca del 13 % de los casos, y de células no pequeñas, el más frecuente. Además, en el tumor se buscan cambios genéticos que permiten usar medicamentos dirigidos [1].
 
-## Síntomas de el cáncer de pulmón
+## Síntomas del cáncer de pulmón
 
 Puede no causar síntomas al inicio [1]. Cuando aparecen, pueden ser:
 
@@ -47,7 +47,7 @@ Si es una emergencia, llama a la línea 123.
 - Biopsia para confirmar el tipo de cáncer
 - Estudios del tumor para buscar cambios genéticos o la proteína PD-L1, que orientan el tratamiento
 
-## Tratamiento de el cáncer de pulmón
+## Tratamiento del cáncer de pulmón
 
 El tratamiento se decide con el equipo especialista según el tipo, la etapa y la salud general de cada persona. Estas son las opciones principales:
 
@@ -63,35 +63,35 @@ Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada m
 
 ### Inmunoterapia
 
-- [Pembrolizumab: para qué sirve y efectos secundarios](/articulos/pembrolizumab-para-que-sirve)
-- [Nivolumab: para qué sirve y efectos secundarios](/articulos/nivolumab-para-que-sirve)
-- [Atezolizumab: para qué sirve y efectos secundarios](/articulos/atezolizumab-para-que-sirve)
-- [Durvalumab: para qué sirve y efectos secundarios](/articulos/durvalumab-para-que-sirve)
-- [Ipilimumab: para qué sirve y efectos secundarios](/articulos/ipilimumab-para-que-sirve)
+- [Pembrolizumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/pembrolizumab-para-que-sirve)
+- [Nivolumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/nivolumab-para-que-sirve)
+- [Atezolizumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/atezolizumab-para-que-sirve)
+- [Durvalumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/durvalumab-para-que-sirve)
+- [Ipilimumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/ipilimumab-para-que-sirve)
 
 ### Terapia dirigida (tumores con mutación del EGFR)
 
-- [Osimertinib: para qué sirve y efectos secundarios](/articulos/osimertinib-para-que-sirve)
+- [Osimertinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/osimertinib-para-que-sirve)
 
 ### Quimioterapia
 
-- [Cisplatino: para qué sirve y efectos secundarios](/articulos/cisplatino-para-que-sirve)
-- [Carboplatino: para qué sirve y efectos secundarios](/articulos/carboplatino-para-que-sirve)
-- [Pemetrexed: para qué sirve y efectos secundarios](/articulos/pemetrexed-para-que-sirve)
-- [Docetaxel: para qué sirve y efectos secundarios](/articulos/docetaxel-para-que-sirve)
-- [Paclitaxel: para qué sirve y efectos secundarios](/articulos/paclitaxel-para-que-sirve)
+- [Cisplatino: para qué sirve, cómo se administra y efectos secundarios](/articulos/cisplatino-para-que-sirve)
+- [Carboplatino: para qué sirve, cómo se administra y efectos secundarios](/articulos/carboplatino-para-que-sirve)
+- [Pemetrexed: para qué sirve, cómo se administra y efectos secundarios](/articulos/pemetrexed-para-que-sirve)
+- [Docetaxel: para qué sirve, cómo se administra y efectos secundarios](/articulos/docetaxel-para-que-sirve)
+- [Paclitaxel: para qué sirve, cómo se administra y efectos secundarios](/articulos/paclitaxel-para-que-sirve)
 
 ### Otros tratamientos según el tumor
 
-- [Bevacizumab: para qué sirve y efectos secundarios](/articulos/bevacizumab-para-que-sirve)
-- [Trastuzumab deruxtecán: para qué sirve y efectos secundarios](/articulos/trastuzumab-deruxtecan-para-que-sirve)
+- [Bevacizumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/bevacizumab-para-que-sirve)
+- [Trastuzumab deruxtecán: para qué sirve, cómo se administra y efectos secundarios](/articulos/trastuzumab-deruxtecan-para-que-sirve)
 
 ### Para prevenir infecciones durante la quimioterapia
 
 Se usan en algunos esquemas para acortar el tiempo con defensas bajas.
 
-- [Filgrastim: para qué sirve y efectos secundarios](/articulos/filgrastim-para-que-sirve)
-- [Pegfilgrastim: para qué sirve y efectos secundarios](/articulos/pegfilgrastim-para-que-sirve)
+- [Filgrastim: para qué sirve, cómo se aplica y efectos secundarios](/articulos/filgrastim-para-que-sirve)
+- [Pegfilgrastim: para qué sirve, cómo se aplica y efectos secundarios](/articulos/pegfilgrastim-para-que-sirve)
 
 ## Cáncer de pulmón: el tratamiento en Colombia
 

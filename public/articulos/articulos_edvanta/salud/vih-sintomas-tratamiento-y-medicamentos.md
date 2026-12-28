@@ -1,4 +1,4 @@
-El VIH es el virus de la inmunodeficiencia humana, que daña el sistema de defensa. Con el tratamiento antirretroviral, las personas con VIH pueden controlar el virus y llevar una vida larga y activa. Esta guía explica qué es el VIH, cómo funciona el tratamiento, qué medicamentos existen y cómo acceder a ellos en Colombia.
+El VIH es el virus de la inmunodeficiencia humana, que dañal sistema de defensa. Con el tratamiento antirretroviral, las personas con VIH pueden controlar el virus y llevar una vida larga y activa. Esta guía explica qué es el VIH, cómo funciona el tratamiento, qué medicamentos existen y cómo acceder a ellos en Colombia.
 
 > **En resumen**
 > - El VIH destruye un tipo de glóbulo blanco que defiende al cuerpo de las infecciones [1].
@@ -9,11 +9,11 @@ El VIH es el virus de la inmunodeficiencia humana, que daña el sistema de defen
 
 ## Qué es el VIH
 
-VIH significa virus de inmunodeficiencia humana. Daña el sistema de defensa al destruir un tipo de glóbulo blanco que ayuda a combatir las infecciones [1].
+VIH significa virus de inmunodeficiencia humana. Dañal sistema de defensa al destruir un tipo de glóbulo blanco que ayuda a combatir las infecciones [1].
 
 El sida es la etapa final de la infección por VIH, cuando el sistema de defensa está muy dañado. No todas las personas con VIH desarrollan sida [1].
 
-## Síntomas de el VIH
+## Síntomas del VIH
 
 Los primeros signos pueden parecerse a una gripe y aparecer y desaparecer en 2 a 4 semanas [1]:
 
@@ -45,7 +45,7 @@ Si es una emergencia, llama a la línea 123.
 - Un análisis de sangre indica si hay infección por VIH [1]
 - Después del diagnóstico se miden la carga viral y los linfocitos CD4 para planear el tratamiento y seguir su efecto
 
-## Tratamiento de el VIH
+## Tratamiento del VIH
 
 El tratamiento antirretroviral combina varios medicamentos que bloquean la multiplicación del virus. Lo decide el equipo de infectología:
 
@@ -61,27 +61,27 @@ Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada m
 
 ### Esquemas en un solo comprimido
 
-- [Bictegravir/emtricitabina/tenofovir alafenamida: para qué sirve y efectos secundarios](/articulos/bictegravir-emtricitabina-tenofovir-para-que-sirve)
+- [Bictegravir/emtricitabina/tenofovir alafenamida: para qué sirve, cómo se toma y efectos secundarios](/articulos/bictegravir-emtricitabina-tenofovir-para-que-sirve)
 
 ### Inhibidores de la integrasa
 
-- [Dolutegravir: para qué sirve y efectos secundarios](/articulos/dolutegravir-para-que-sirve)
-- [Raltegravir: para qué sirve y efectos secundarios](/articulos/raltegravir-para-que-sirve)
+- [Dolutegravir: para qué sirve, cómo se toma y efectos secundarios](/articulos/dolutegravir-para-que-sirve)
+- [Raltegravir: para qué sirve, cómo se toma y efectos secundarios](/articulos/raltegravir-para-que-sirve)
 
 ### Inhibidores de la transcriptasa inversa
 
-- [Tenofovir disoproxilo: para qué sirve y efectos secundarios](/articulos/tenofovir-para-que-sirve)
-- [Lamivudina: para qué sirve y efectos secundarios](/articulos/lamivudina-para-que-sirve)
-- [Abacavir: para qué sirve y efectos secundarios](/articulos/abacavir-para-que-sirve)
-- [Efavirenz: para qué sirve y efectos secundarios](/articulos/efavirenz-para-que-sirve)
+- [Tenofovir disoproxilo: para qué sirve, cómo se toma y efectos secundarios](/articulos/tenofovir-para-que-sirve)
+- [Lamivudina: para qué sirve, cómo se toma y efectos secundarios](/articulos/lamivudina-para-que-sirve)
+- [Abacavir: para qué sirve, cómo se toma y efectos secundarios](/articulos/abacavir-para-que-sirve)
+- [Efavirenz: para qué sirve, cómo se toma y efectos secundarios](/articulos/efavirenz-para-que-sirve)
 
 ### Inhibidores de la proteasa
 
-- [Darunavir: para qué sirve y efectos secundarios](/articulos/darunavir-para-que-sirve)
+- [Darunavir: para qué sirve, cómo se toma y efectos secundarios](/articulos/darunavir-para-que-sirve)
 
 ### Tratamiento inyectable
 
-- [Cabotegravir y rilpivirina inyectables: para qué sirve y efectos secundarios](/articulos/cabotegravir-rilpivirina-para-que-sirve)
+- [Cabotegravir y rilpivirina inyectables: para qué sirve, cómo se aplica y efectos secundarios](/articulos/cabotegravir-rilpivirina-para-que-sirve)
 
 ## VIH: el tratamiento en Colombia
 
@@ -100,7 +100,7 @@ En Colombia, el VIH se atiende a través de tu EPS y su red de prestadores. Algu
 - Una alimentación equilibrada, el ejercicio y no fumar cuidan tu corazón, que también se vigila en los controles.
 - Si planeas un embarazo, hazlo con tu infectólogo: con tratamiento se reduce mucho el riesgo de transmisión al bebé.
 
-## Si cuidas a alguien con vih
+## Si cuidas a alguien con VIH
 
 - Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
 - Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
@@ -129,7 +129,7 @@ Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo
 
 ## Para profesionales de la salud
 
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con vih? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
+¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con VIH? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
 
 Para el día a día de la dispensación, la guía [Problemas farmacoterapéuticos](/guia/problemas-farmacoterapeuticos) y el [vademécum de Edvanta](/vademecum) te ayudan a revisar interacciones, efectos y seguimiento.
 

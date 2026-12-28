@@ -42,7 +42,7 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import QRCode from 'qrcode';
 import sharp from 'sharp';
-import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, PRECIO_EBOOK, APROBACION_EBOOKS, EBOOKS_PROPIOS, IMPRENTA, VADEMECUM, TIROIDES, CASOS, EXAMENES, BIBLIOTECA_FST, BIBLIOTECA_ATENFARMA, BIBLIOTECA_CONTIGO, PLANTILLAS, PLANTILLA_DEL_AREA } from '../../contenido/ebooks/plan.mjs';
+import { PUBLICOS, MARCAS, EDICIONES_DE_AULA, AGRUPAR_POR_CURSO, COLECCIONES_DE_AULA, COLECCIONES_DE_PACIENTES, PRECIOS, PRECIO_EBOOK, APROBACION_EBOOKS, EBOOKS_PROPIOS, IMPRENTA, VADEMECUM, TIROIDES, CASOS, EXAMENES, BIBLIOTECA_FST, BIBLIOTECA_ATENFARMA, BIBLIOTECA_CONTIGO, PLANTILLAS, PLANTILLA_DEL_AREA, SIN_ILUSTRAR } from '../../contenido/ebooks/plan.mjs';
 import { IMAGENES_DE_PACIENTES, PIES_REVISADOS } from '../../contenido/ebooks/imagenes-pacientes.mjs';
 import { IMAGENES_DEL_VADEMECUM, PIES_REVISADOS_VADEMECUM, IMAGENES_DE_TIROIDES, PIES_REVISADOS_TIROIDES, IMAGENES_DE_CASOS, PIES_REVISADOS_CASOS, NO_PORTADA, IMAGENES_DE_EXAMENES, PIES_REVISADOS_EXAMENES, IMAGENES_DE_BIBLIOTECA_FST, PIES_REVISADOS_BIBLIOTECA_FST, IMAGENES_DE_BIBLIOTECA_ATENFARMA, PIES_REVISADOS_BIBLIOTECA_ATENFARMA, IMAGENES_DE_BIBLIOTECA_CONTIGO, PIES_REVISADOS_BIBLIOTECA_CONTIGO } from '../../contenido/ebooks/imagenes-vademecum.mjs';
 import { LICENCIAS } from '../../api/lib/experiencia-piezas.js';
@@ -314,7 +314,12 @@ function controlar(spec, libro, html) {
       .replace(/<[^>]+>/g, ' ');
     const m = spec.tipo === 'articulos' ? dosisDeMedicamento(html) : texto.match(DOSIS);
     if (m) fallos.push(`la guía para pacientes menciona una dosis («${m[0]}»)`);
-    if (!libro.creditos.length) fallos.push('la guía para pacientes no tiene imágenes de revista curadas');
+    // Una guía nueva puede estar todavía sin ilustrar: se imprime para
+    // poder leerla y revisarla, pero no se vende (SIN_ILUSTRAR y
+    // APROBACION_EBOOKS.excepto van juntos en plan.mjs).
+    if (!libro.creditos.length && !SIN_ILUSTRAR.includes(spec.slug)) {
+      fallos.push('la guía para pacientes no tiene imágenes de revista curadas');
+    }
   }
   if (spec.tipo !== 'paciente' && !libro.creditos.length) fallos.push('el volumen no tiene imágenes de revista');
   return fallos;
@@ -517,9 +522,18 @@ function mezcla(a, b, t) {
 
 /* ── 4. Catálogo para el sitio y vitrina local ─────────────────── */
 
-/** La aprobación de Karla para publicar este ebook, si la tiene (plan.mjs). */
+/**
+ * La aprobación de Karla para publicar este ebook, si la tiene (plan.mjs).
+ *
+ * `alcance: 'todos'` es la aprobación de lo que existía cuando la dio, no
+ * un cheque en blanco para lo que venga después: un ebook listado en
+ * `SIN_APROBAR` queda como pendiente de revisión y sin precio, aunque el
+ * alcance diga «todos». Así una guía nueva no sale a la venta sin que
+ * alguien la haya leído.
+ */
 function aprobacionDe(slug) {
   const a = APROBACION_EBOOKS;
+  if (a?.excepto?.includes(slug)) return null;
   return a && (a.alcance === 'todos' || (Array.isArray(a.alcance) && a.alcance.includes(slug))) ? a : null;
 }
 

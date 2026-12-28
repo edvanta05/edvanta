@@ -64,20 +64,20 @@ Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada m
 
 ### Anticuerpos monoclonales
 
-- [Ocrelizumab: para qué sirve y efectos secundarios](/articulos/ocrelizumab-para-que-sirve)
-- [Natalizumab: para qué sirve y efectos secundarios](/articulos/natalizumab-para-que-sirve)
-- [Ofatumumab: para qué sirve y efectos secundarios](/articulos/ofatumumab-para-que-sirve)
+- [Ocrelizumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/ocrelizumab-para-que-sirve)
+- [Natalizumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/natalizumab-para-que-sirve)
+- [Ofatumumab: para qué sirve, cómo se aplica y efectos secundarios](/articulos/ofatumumab-para-que-sirve)
 
 ### Tratamientos orales
 
-- [Fingolimod: para qué sirve y efectos secundarios](/articulos/fingolimod-para-que-sirve)
-- [Teriflunomida: para qué sirve y efectos secundarios](/articulos/teriflunomida-para-que-sirve)
-- [Fumarato de dimetilo: para qué sirve y efectos secundarios](/articulos/dimetilfumarato-para-que-sirve)
-- [Cladribina: para qué sirve y efectos secundarios](/articulos/cladribina-para-que-sirve)
+- [Fingolimod: para qué sirve, cómo se toma y efectos secundarios](/articulos/fingolimod-para-que-sirve)
+- [Teriflunomida: para qué sirve, cómo se toma y efectos secundarios](/articulos/teriflunomida-para-que-sirve)
+- [Fumarato de dimetilo: para qué sirve, cómo se toma y efectos secundarios](/articulos/dimetilfumarato-para-que-sirve)
+- [Cladribina: para qué sirve, cómo se toma y efectos secundarios](/articulos/cladribina-para-que-sirve)
 
 ### Inyectables clásicos
 
-- [Interferón beta: para qué sirve y efectos secundarios](/articulos/interferon-beta-para-que-sirve)
+- [Interferón beta: para qué sirve, cómo se aplica y efectos secundarios](/articulos/interferon-beta-para-que-sirve)
 
 ## Esclerosis múltiple: el tratamiento en Colombia
 

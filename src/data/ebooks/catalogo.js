@@ -606,6 +606,52 @@ export const COLECCIONES_EBOOKS = [
     ]
   },
   {
+    "slug": "vivir-con-diabetes",
+    "nombre": "Vivir con diabetes",
+    "area": "Crónicas",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "ebooks": [
+      "diabetes-tipo-2-guia-para-pacientes"
+    ]
+  },
+  {
+    "slug": "cuidar-mis-rinones",
+    "nombre": "Cuidar mis riñones",
+    "area": "Crónicas",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "ebooks": [
+      "enfermedad-renal-cronica-guia-para-pacientes"
+    ]
+  },
+  {
+    "slug": "cuidar-mi-corazon",
+    "nombre": "Cuidar mi corazón",
+    "area": "Crónicas",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "ebooks": [
+      "hipertension-arterial-guia-para-pacientes",
+      "insuficiencia-cardiaca-guia-para-pacientes"
+    ]
+  },
+  {
+    "slug": "respirar-mejor",
+    "nombre": "Respirar mejor",
+    "area": "Crónicas",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "ebooks": [
+      "asma-guia-para-pacientes",
+      "epoc-guia-para-pacientes"
+    ]
+  },
+  {
     "slug": "feliz-sin-tiroides",
     "nombre": "Feliz Sin Tiroides",
     "area": "Tiroides",
@@ -7703,7 +7749,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "cancer-colorrectal-guia-para-pacientes",
@@ -7763,7 +7809,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "cancer-de-pulmon-guia-para-pacientes",
@@ -7823,7 +7869,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "cancer-de-prostata-guia-para-pacientes",
@@ -7883,7 +7929,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "leucemia-mieloide-cronica-guia-para-pacientes",
@@ -7943,7 +7989,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "mieloma-multiple-guia-para-pacientes",
@@ -8003,7 +8049,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "linfoma-no-hodgkin-guia-para-pacientes",
@@ -8063,7 +8109,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "linfoma-de-hodgkin-guia-para-pacientes",
@@ -8123,7 +8169,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "artritis-reumatoide-guia-para-pacientes",
@@ -8183,7 +8229,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "vih-guia-para-pacientes",
@@ -8243,7 +8289,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "hepatitis-c-guia-para-pacientes",
@@ -8303,7 +8349,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "esclerosis-multiple-guia-para-pacientes",
@@ -8363,7 +8409,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "hemofilia-guia-para-pacientes",
@@ -8423,7 +8469,331 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "diabetes-tipo-2-guia-para-pacientes",
+    "slug": "diabetes-tipo-2-guia-para-pacientes",
+    "titulo": "Diabetes tipo 2",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "vivir-con-diabetes",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la diabetes tipo 2: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la diabetes tipo 2",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la diabetes tipo 2",
+          "El tratamiento en Colombia",
+          "Vivir con la diabetes tipo 2",
+          "Si cuidas a alguien con diabetes tipo 2",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/diabetes-tipo-2-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 1,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/diabetes-tipo-2-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "enfermedad-renal-cronica-guia-para-pacientes",
+    "slug": "enfermedad-renal-cronica-guia-para-pacientes",
+    "titulo": "Enfermedad renal crónica",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "cuidar-mis-rinones",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la enfermedad renal crónica: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la enfermedad renal crónica",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la enfermedad renal crónica",
+          "El tratamiento en Colombia",
+          "Vivir con la enfermedad renal crónica",
+          "Si cuidas a alguien con enfermedad renal crónica",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/enfermedad-renal-cronica-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/enfermedad-renal-cronica-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "hipertension-arterial-guia-para-pacientes",
+    "slug": "hipertension-arterial-guia-para-pacientes",
+    "titulo": "Hipertensión arterial",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "cuidar-mi-corazon",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la hipertensión arterial: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la hipertensión arterial",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la hipertensión arterial",
+          "El tratamiento en Colombia",
+          "Vivir con la hipertensión arterial",
+          "Si cuidas a alguien con hipertensión arterial",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/hipertension-arterial-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 17,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 3,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/hipertension-arterial-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "insuficiencia-cardiaca-guia-para-pacientes",
+    "slug": "insuficiencia-cardiaca-guia-para-pacientes",
+    "titulo": "Insuficiencia cardíaca",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "cuidar-mi-corazon",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la insuficiencia cardíaca: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la insuficiencia cardíaca",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la insuficiencia cardíaca",
+          "El tratamiento en Colombia",
+          "Vivir con la insuficiencia cardíaca",
+          "Si cuidas a alguien con insuficiencia cardíaca",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/insuficiencia-cardiaca-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 2,
+    "paginas": 17,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 3,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/insuficiencia-cardiaca-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "asma-guia-para-pacientes",
+    "slug": "asma-guia-para-pacientes",
+    "titulo": "Asma",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "respirar-mejor",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre el asma: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es el asma",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de el asma",
+          "El tratamiento en Colombia",
+          "Vivir con el asma",
+          "Si cuidas a alguien con asma",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/asma-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 3,
+    "paginas": 17,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 3,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/asma-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
+  },
+  {
+    "id": "epoc-guia-para-pacientes",
+    "slug": "epoc-guia-para-pacientes",
+    "titulo": "EPOC",
+    "subtitulo": "Qué es, cómo se trata, señales de alarma y cómo seguir el tratamiento en Colombia",
+    "publico": "pacientes",
+    "edicion": "Guía para pacientes y cuidadores",
+    "marca": "contigo",
+    "coleccion": "respirar-mejor",
+    "area": "Crónicas",
+    "volumen": null,
+    "descripcion": "Guía para pacientes y cuidadores sobre la EPOC: qué es, síntomas y señales de alarma, diagnóstico, opciones de tratamiento y medicamentos sin dosis, cómo seguir el tratamiento con la EPS, vivir con la enfermedad, cuidar a otra persona y una lista para la próxima cita. Con 0 imágenes de revistas científicas explicadas en lenguaje claro.",
+    "indice": [
+      {
+        "unidad": null,
+        "capitulos": [
+          "Lo esencial",
+          "Qué es la EPOC",
+          "Síntomas y señales de alarma",
+          "Causas y factores de riesgo",
+          "Cómo se diagnostica",
+          "Tratamiento de la EPOC",
+          "El tratamiento en Colombia",
+          "Vivir con la EPOC",
+          "Si cuidas a alguien con EPOC",
+          "Preguntas frecuentes",
+          "Mi lista para la próxima cita",
+          "Acompañamiento y fuentes"
+        ]
+      }
+    ],
+    "portada": "/img/ebooks/epoc-guia-para-pacientes.webp",
+    "capitulos": 12,
+    "figuras": 0,
+    "imagenes": 0,
+    "referencias": 3,
+    "paginas": 18,
+    "imprenta": {
+      "paginas": 20,
+      "blancas": 2,
+      "lomoMm": 1.5,
+      "encuadernacion": "grapado"
+    },
+    "cursoRelacionado": null,
+    "consultaEnLinea": null,
+    "guiaEnLinea": "/articulos/epoc-sintomas-tratamiento-y-medicamentos",
+    "revision": null,
+    "aprobacion": null,
+    "estado": "pendiente-de-revision",
+    "pendienteDeRevision": "todo el texto",
+    "precio": null,
+    "moneda": "COP",
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "guia-de-la-tiroides-para-pacientes",
@@ -8484,7 +8854,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "hipotiroidismo-y-hashimoto-para-pacientes",
@@ -8559,7 +8929,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "levotiroxina-en-la-vida-diaria",
@@ -8622,7 +8992,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "despues-de-la-tiroidectomia",
@@ -8681,7 +9051,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "comer-bien-con-hipotiroidismo",
@@ -8755,7 +9125,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "remedios-naturales-y-tiroides",
@@ -8816,7 +9186,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "fundamentos-de-la-atencion-farmaceutica",
@@ -9142,11 +9512,11 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 2,
     "referencias": 53,
-    "paginas": 76,
+    "paginas": 77,
     "imprenta": {
-      "paginas": 80,
-      "blancas": 4,
-      "lomoMm": 4.5,
+      "paginas": 84,
+      "blancas": 7,
+      "lomoMm": 4.7,
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": null,
@@ -9164,7 +9534,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "digestion-rinones-y-respiracion",
@@ -9216,10 +9586,10 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 2,
     "referencias": 48,
-    "paginas": 66,
+    "paginas": 67,
     "imprenta": {
       "paginas": 72,
-      "blancas": 6,
+      "blancas": 5,
       "lomoMm": 4.1,
       "encuadernacion": "rústica"
     },
@@ -9238,7 +9608,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "dolor-huesos-piel-y-salud-mental",
@@ -9313,7 +9683,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "alimentacion-peso-y-plantas-medicinales",
@@ -9379,11 +9749,11 @@ export const EBOOKS = [
     "figuras": 0,
     "imagenes": 1,
     "referencias": 67,
-    "paginas": 105,
+    "paginas": 107,
     "imprenta": {
-      "paginas": 108,
-      "blancas": 3,
-      "lomoMm": 5.9,
+      "paginas": 112,
+      "blancas": 5,
+      "lomoMm": 6.1,
       "encuadernacion": "rústica"
     },
     "cursoRelacionado": null,
@@ -9401,7 +9771,7 @@ export const EBOOKS = [
     "pendienteDeRevision": null,
     "precio": 100000,
     "moneda": "COP",
-    "generadoEl": "2026-12-26"
+    "generadoEl": "2026-12-28"
   },
   {
     "id": "vademecum-diabetes-tipo-2-y-enfermedad-renal-cronica",

@@ -2175,7 +2175,7 @@ export const GUIAS_DEL_AULA = [
   "area": "Salud para pacientes y cuidadores",
   "coleccion": "biblioteca-edvanta-contigo",
   "portada": "/img/ebooks/diabetes-presion-alta-y-corazon.webp",
-  "paginas": 76,
+  "paginas": 77,
   "precio": 100000,
   "resumen": "Volumen 1 de la Biblioteca Edvanta Contigo, para pacientes y cuidadores: 13 artículos de Karla Hernández, química farmacéutica, sobre diabetes tipo…",
   "volumen": {
@@ -2191,7 +2191,7 @@ export const GUIAS_DEL_AULA = [
   "area": "Salud para pacientes y cuidadores",
   "coleccion": "biblioteca-edvanta-contigo",
   "portada": "/img/ebooks/digestion-rinones-y-respiracion.webp",
-  "paginas": 66,
+  "paginas": 67,
   "precio": 100000,
   "resumen": "Volumen 2 de la Biblioteca Edvanta Contigo, para pacientes y cuidadores: 13 artículos de Karla Hernández, química farmacéutica, sobre gastritis,…",
   "volumen": {
@@ -2223,7 +2223,7 @@ export const GUIAS_DEL_AULA = [
   "area": "Salud para pacientes y cuidadores",
   "coleccion": "biblioteca-edvanta-contigo",
   "portada": "/img/ebooks/alimentacion-peso-y-plantas-medicinales.webp",
-  "paginas": 105,
+  "paginas": 107,
   "precio": 100000,
   "resumen": "Volumen 4 de la Biblioteca Edvanta Contigo, para pacientes y cuidadores: 22 artículos de Karla Hernández, química farmacéutica, sobre la alimentación…",
   "volumen": {
@@ -2608,7 +2608,7 @@ export const GUIAS_DEL_AULA = [
   "coleccion": "flashcards-de-farmacologia",
   "portada": "/img/ebooks/flashcards-de-farmacologia-para-profesionales.webp",
   "paginas": 64,
-  "precio": 100000,
+  "precio": 50000,
   "resumen": "Diez medicamentos de uso diario en 30 tarjetas de doble cara: losartán, levotiroxina, salbutamol, semaglutida, metformina, amlodipino, atorvastatina,…"
  },
  {

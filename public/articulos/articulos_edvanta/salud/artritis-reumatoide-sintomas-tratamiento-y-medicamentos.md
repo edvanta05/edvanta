@@ -64,27 +64,27 @@ Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada m
 
 ### Antirreumático modificador de la enfermedad
 
-- [Leflunomida: para qué sirve y efectos secundarios](/articulos/leflunomida-para-que-sirve)
+- [Leflunomida: para qué sirve, cómo se toma y efectos secundarios](/articulos/leflunomida-para-que-sirve)
 
 ### Biológicos anti-TNF
 
-- [Adalimumab: para qué sirve y efectos secundarios](/articulos/adalimumab-para-que-sirve)
-- [Etanercept: para qué sirve y efectos secundarios](/articulos/etanercept-para-que-sirve)
-- [Infliximab: para qué sirve y efectos secundarios](/articulos/infliximab-para-que-sirve)
-- [Certolizumab pegol: para qué sirve y efectos secundarios](/articulos/certolizumab-para-que-sirve)
-- [Golimumab: para qué sirve y efectos secundarios](/articulos/golimumab-para-que-sirve)
+- [Adalimumab: para qué sirve, cómo se aplica y efectos secundarios](/articulos/adalimumab-para-que-sirve)
+- [Etanercept: para qué sirve, cómo se aplica y efectos secundarios](/articulos/etanercept-para-que-sirve)
+- [Infliximab: para qué sirve, cómo se administra y efectos secundarios](/articulos/infliximab-para-que-sirve)
+- [Certolizumab pegol: para qué sirve, cómo se aplica y efectos secundarios](/articulos/certolizumab-para-que-sirve)
+- [Golimumab: para qué sirve, cómo se aplica y efectos secundarios](/articulos/golimumab-para-que-sirve)
 
 ### Otros biológicos
 
-- [Tocilizumab: para qué sirve y efectos secundarios](/articulos/tocilizumab-para-que-sirve)
-- [Abatacept: para qué sirve y efectos secundarios](/articulos/abatacept-para-que-sirve)
-- [Rituximab: para qué sirve y efectos secundarios](/articulos/rituximab-para-que-sirve)
+- [Tocilizumab: para qué sirve, cómo se aplica y efectos secundarios](/articulos/tocilizumab-para-que-sirve)
+- [Abatacept: para qué sirve, cómo se aplica y efectos secundarios](/articulos/abatacept-para-que-sirve)
+- [Rituximab: para qué sirve, cómo se administra y efectos secundarios](/articulos/rituximab-para-que-sirve)
 
 ### Inhibidores de JAK (en pastillas)
 
-- [Tofacitinib: para qué sirve y efectos secundarios](/articulos/tofacitinib-para-que-sirve)
-- [Baricitinib: para qué sirve y efectos secundarios](/articulos/baricitinib-para-que-sirve)
-- [Upadacitinib: para qué sirve y efectos secundarios](/articulos/upadacitinib-para-que-sirve)
+- [Tofacitinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/tofacitinib-para-que-sirve)
+- [Baricitinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/baricitinib-para-que-sirve)
+- [Upadacitinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/upadacitinib-para-que-sirve)
 
 ## Artritis reumatoide: el tratamiento en Colombia
 

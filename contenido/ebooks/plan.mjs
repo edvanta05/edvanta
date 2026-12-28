@@ -132,6 +132,12 @@ export const COLECCIONES_DE_PACIENTES = {
   vih: { slug: 'enfermedades-cronicas-y-alto-costo', nombre: 'Enfermedades crónicas y de alto costo', area: 'Crónicas' },
   infeccion: { slug: 'enfermedades-cronicas-y-alto-costo', nombre: 'Enfermedades crónicas y de alto costo', area: 'Crónicas' },
   hemato: { slug: 'enfermedades-cronicas-y-alto-costo', nombre: 'Enfermedades crónicas y de alto costo', area: 'Crónicas' },
+  // Las rutas de Edvanta Contigo: cada una con su colección, para que
+  // quien busca su condición encuentre su guía y no un cajón de sastre.
+  metabolica: { slug: 'vivir-con-diabetes', nombre: 'Vivir con diabetes', area: 'Crónicas' },
+  renal: { slug: 'cuidar-mis-rinones', nombre: 'Cuidar mis riñones', area: 'Crónicas' },
+  cardio: { slug: 'cuidar-mi-corazon', nombre: 'Cuidar mi corazón', area: 'Crónicas' },
+  respiratoria: { slug: 'respirar-mejor', nombre: 'Respirar mejor', area: 'Crónicas' },
 };
 
 /**
@@ -154,7 +160,40 @@ export const PRECIOS = {
  * artículos del sitio (REVISION_POR_CURSO, REVISION_CLINICA), que sigue
  * aparte. `alcance`: 'todos' o una lista de slugs.
  */
-export const APROBACION_EBOOKS = { nombre: 'Karla Hernández', profesion: 'Química farmacéutica', fecha: '2026-12-26', alcance: 'todos' };
+/**
+ * Guías para pacientes que todavía no tienen sus imágenes de revista
+ * curadas. Se imprimen igual, para que se puedan leer y revisar, pero no
+ * se venden: están también en APROBACION_EBOOKS.excepto. Un slug sale de
+ * aquí cuando sus imágenes entren en imagenes-pacientes.mjs.
+ */
+export const SIN_ILUSTRAR = [
+  'diabetes-tipo-2-guia-para-pacientes',
+  'asma-guia-para-pacientes',
+  'epoc-guia-para-pacientes',
+  'enfermedad-renal-cronica-guia-para-pacientes',
+  'hipertension-arterial-guia-para-pacientes',
+  'insuficiencia-cardiaca-guia-para-pacientes',
+];
+
+export const APROBACION_EBOOKS = {
+  nombre: 'Karla Hernández',
+  profesion: 'Química farmacéutica',
+  fecha: '2026-12-26',
+  alcance: 'todos',
+  /**
+   * Lo que llegó después de esa fecha y todavía nadie ha revisado. No se
+   * vende, se genera igual para poder leerlo. Sale de aquí cuando Karla
+   * lo apruebe.
+   */
+  excepto: [
+    'diabetes-tipo-2-guia-para-pacientes',
+    'asma-guia-para-pacientes',
+    'epoc-guia-para-pacientes',
+    'enfermedad-renal-cronica-guia-para-pacientes',
+    'hipertension-arterial-guia-para-pacientes',
+    'insuficiencia-cardiaca-guia-para-pacientes',
+  ],
+};
 
 /**
  * PDF propios: productos que Karla diseña fuera de la fábrica y entrega por

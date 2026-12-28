@@ -61,12 +61,12 @@ Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada m
 
 ### Factores de coagulación
 
-- [Factor VIII de coagulación: para qué sirve y efectos secundarios](/articulos/factor-viii-para-que-sirve)
-- [Factor IX de coagulación: para qué sirve y efectos secundarios](/articulos/factor-ix-para-que-sirve)
+- [Factor VIII de coagulación: para qué sirve, cómo se aplica y efectos secundarios](/articulos/factor-viii-para-que-sirve)
+- [Factor IX de coagulación: para qué sirve, cómo se aplica y efectos secundarios](/articulos/factor-ix-para-que-sirve)
 
 ### Tratamiento preventivo bajo la piel (hemofilia A)
 
-- [Emicizumab: para qué sirve y efectos secundarios](/articulos/emicizumab-para-que-sirve)
+- [Emicizumab: para qué sirve, cómo se aplica y efectos secundarios](/articulos/emicizumab-para-que-sirve)
 
 ## Hemofilia: el tratamiento en Colombia
 

@@ -13,7 +13,7 @@ Es el cáncer que comienza en los tejidos mamarios. Los dos tipos principales so
 
 Para elegir el tratamiento se estudia la etapa del cáncer, si el tumor es sensible a las hormonas (estrógeno y progesterona) y si produce en exceso la proteína HER2. En algunos casos también se analizan genes del tumor para saber si la quimioterapia aportará beneficio [1].
 
-## Síntomas de el cáncer de mama
+## Síntomas del cáncer de mama
 
 El cáncer de mama precoz a menudo no causa síntomas [1]. A medida que crece, puede producir:
 
@@ -48,7 +48,7 @@ Si es una emergencia, llama a la línea 123.
 - Mamografía, ecografía de mama para saber si un bulto es sólido o contiene líquido y, en algunos casos, resonancia magnética [1]
 - Biopsia, que confirma el diagnóstico y permite estudiar los receptores hormonales y el HER2 del tumor
 
-## Tratamiento de el cáncer de mama
+## Tratamiento del cáncer de mama
 
 El tratamiento se decide con el equipo especialista según el tipo, la etapa y la salud general de cada persona. Estas son las opciones principales:
 
@@ -68,41 +68,41 @@ Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada m
 
 ### Terapias dirigidas contra HER2
 
-- [Trastuzumab: para qué sirve y efectos secundarios](/articulos/trastuzumab-para-que-sirve)
-- [Pertuzumab: para qué sirve y efectos secundarios](/articulos/pertuzumab-para-que-sirve)
-- [Trastuzumab deruxtecán: para qué sirve y efectos secundarios](/articulos/trastuzumab-deruxtecan-para-que-sirve)
+- [Trastuzumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/trastuzumab-para-que-sirve)
+- [Pertuzumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/pertuzumab-para-que-sirve)
+- [Trastuzumab deruxtecán: para qué sirve, cómo se administra y efectos secundarios](/articulos/trastuzumab-deruxtecan-para-que-sirve)
 
 ### Hormonoterapia
 
-- [Tamoxifeno: para qué sirve y efectos secundarios](/articulos/tamoxifeno-para-que-sirve)
-- [Letrozol: para qué sirve y efectos secundarios](/articulos/letrozol-para-que-sirve)
-- [Anastrozol: para qué sirve y efectos secundarios](/articulos/anastrozol-para-que-sirve)
+- [Tamoxifeno: para qué sirve, cómo se toma y efectos secundarios](/articulos/tamoxifeno-para-que-sirve)
+- [Letrozol: para qué sirve, cómo se toma y efectos secundarios](/articulos/letrozol-para-que-sirve)
+- [Anastrozol: para qué sirve, cómo se toma y efectos secundarios](/articulos/anastrozol-para-que-sirve)
 
 ### Inhibidores de CDK4/6 (junto con hormonoterapia)
 
-- [Palbociclib: para qué sirve y efectos secundarios](/articulos/palbociclib-para-que-sirve)
-- [Ribociclib: para qué sirve y efectos secundarios](/articulos/ribociclib-para-que-sirve)
-- [Abemaciclib: para qué sirve y efectos secundarios](/articulos/abemaciclib-para-que-sirve)
+- [Palbociclib: para qué sirve, cómo se toma y efectos secundarios](/articulos/palbociclib-para-que-sirve)
+- [Ribociclib: para qué sirve, cómo se toma y efectos secundarios](/articulos/ribociclib-para-que-sirve)
+- [Abemaciclib: para qué sirve, cómo se toma y efectos secundarios](/articulos/abemaciclib-para-que-sirve)
 
 ### Quimioterapia
 
-- [Docetaxel: para qué sirve y efectos secundarios](/articulos/docetaxel-para-que-sirve)
-- [Paclitaxel: para qué sirve y efectos secundarios](/articulos/paclitaxel-para-que-sirve)
-- [Doxorrubicina: para qué sirve y efectos secundarios](/articulos/doxorrubicina-para-que-sirve)
-- [Ciclofosfamida: para qué sirve y efectos secundarios](/articulos/ciclofosfamida-para-que-sirve)
-- [Capecitabina: para qué sirve y efectos secundarios](/articulos/capecitabina-para-que-sirve)
+- [Docetaxel: para qué sirve, cómo se administra y efectos secundarios](/articulos/docetaxel-para-que-sirve)
+- [Paclitaxel: para qué sirve, cómo se administra y efectos secundarios](/articulos/paclitaxel-para-que-sirve)
+- [Doxorrubicina: para qué sirve, cómo se administra y efectos secundarios](/articulos/doxorrubicina-para-que-sirve)
+- [Ciclofosfamida: para qué sirve, cómo se administra y efectos secundarios](/articulos/ciclofosfamida-para-que-sirve)
+- [Capecitabina: para qué sirve, cómo se toma y efectos secundarios](/articulos/capecitabina-para-que-sirve)
 
 ### Otros tratamientos según el tipo de tumor
 
-- [Olaparib: para qué sirve y efectos secundarios](/articulos/olaparib-para-que-sirve)
-- [Pembrolizumab: para qué sirve y efectos secundarios](/articulos/pembrolizumab-para-que-sirve)
+- [Olaparib: para qué sirve, cómo se toma y efectos secundarios](/articulos/olaparib-para-que-sirve)
+- [Pembrolizumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/pembrolizumab-para-que-sirve)
 
 ### Para prevenir infecciones durante la quimioterapia
 
 Se usan en algunos esquemas para acortar el tiempo con defensas bajas.
 
-- [Filgrastim: para qué sirve y efectos secundarios](/articulos/filgrastim-para-que-sirve)
-- [Pegfilgrastim: para qué sirve y efectos secundarios](/articulos/pegfilgrastim-para-que-sirve)
+- [Filgrastim: para qué sirve, cómo se aplica y efectos secundarios](/articulos/filgrastim-para-que-sirve)
+- [Pegfilgrastim: para qué sirve, cómo se aplica y efectos secundarios](/articulos/pegfilgrastim-para-que-sirve)
 
 ## Cáncer de mama: el tratamiento en Colombia
 

@@ -1,4 +1,4 @@
-La hepatitis C es una infección del hígado causada por un virus que se transmite por la sangre. A menudo no da síntomas durante años, mientras daña el hígado. La buena noticia es que hoy existen antivirales orales que, en la mayoría de las personas, logran que el virus deje de detectarse. Esta guía te explica cómo se diagnostica y se trata.
+La hepatitis C es una infección del hígado causada por un virus que se transmite por la sangre. A menudo no da síntomas durante años, mientras dañal hígado. La buena noticia es que hoy existen antivirales orales que, en la mayoría de las personas, logran que el virus deje de detectarse. Esta guía te explica cómo se diagnostica y se trata.
 
 > **En resumen**
 > - Se transmite cuando la sangre de una persona con el virus entra al cuerpo de otra [1].
@@ -59,9 +59,9 @@ Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada m
 
 ### Antivirales de acción directa
 
-- [Sofosbuvir/velpatasvir: para qué sirve y efectos secundarios](/articulos/sofosbuvir-velpatasvir-para-que-sirve)
-- [Glecaprevir/pibrentasvir: para qué sirve y efectos secundarios](/articulos/glecaprevir-pibrentasvir-para-que-sirve)
-- [Ledipasvir/sofosbuvir: para qué sirve y efectos secundarios](/articulos/ledipasvir-sofosbuvir-para-que-sirve)
+- [Sofosbuvir/velpatasvir: para qué sirve, cómo se toma y efectos secundarios](/articulos/sofosbuvir-velpatasvir-para-que-sirve)
+- [Glecaprevir/pibrentasvir: para qué sirve, cómo se toma y efectos secundarios](/articulos/glecaprevir-pibrentasvir-para-que-sirve)
+- [Ledipasvir/sofosbuvir: para qué sirve, cómo se toma y efectos secundarios](/articulos/ledipasvir-sofosbuvir-para-que-sirve)
 
 ## Hepatitis C: el tratamiento en Colombia
 

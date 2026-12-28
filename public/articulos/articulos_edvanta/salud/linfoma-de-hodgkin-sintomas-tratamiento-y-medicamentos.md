@@ -13,7 +13,7 @@ Es un cáncer del tejido linfático. Empieza por lo general en un ganglio y pued
 
 Su causa se desconoce. Se piensa que una infección previa por el virus de Epstein-Barr contribuye a algunos casos, y las personas con VIH tienen mayor riesgo [1].
 
-## Síntomas de el linfoma de Hodgkin
+## Síntomas del linfoma de Hodgkin
 
 La primera señal suele ser la inflamación sin dolor de un ganglio, sin causa conocida [1]. También puede haber:
 
@@ -45,7 +45,7 @@ Si es una emergencia, llama a la línea 123.
 - Biopsia de un ganglio, que confirma el diagnóstico [1]
 - Exámenes de sangre y estudios de imagen para conocer la etapa [1]
 
-## Tratamiento de el linfoma de Hodgkin
+## Tratamiento del linfoma de Hodgkin
 
 El tratamiento se decide con el equipo especialista según el tipo, la etapa y la salud general de cada persona. Estas son las opciones principales:
 
@@ -61,15 +61,15 @@ Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada m
 
 ### Inmunoterapia (enfermedad que no responde o reaparece)
 
-- [Nivolumab: para qué sirve y efectos secundarios](/articulos/nivolumab-para-que-sirve)
-- [Pembrolizumab: para qué sirve y efectos secundarios](/articulos/pembrolizumab-para-que-sirve)
+- [Nivolumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/nivolumab-para-que-sirve)
+- [Pembrolizumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/pembrolizumab-para-que-sirve)
 
 ### Para prevenir infecciones durante la quimioterapia
 
 Se usan en algunos esquemas para acortar el tiempo con defensas bajas.
 
-- [Filgrastim: para qué sirve y efectos secundarios](/articulos/filgrastim-para-que-sirve)
-- [Pegfilgrastim: para qué sirve y efectos secundarios](/articulos/pegfilgrastim-para-que-sirve)
+- [Filgrastim: para qué sirve, cómo se aplica y efectos secundarios](/articulos/filgrastim-para-que-sirve)
+- [Pegfilgrastim: para qué sirve, cómo se aplica y efectos secundarios](/articulos/pegfilgrastim-para-que-sirve)
 
 ## Linfoma de Hodgkin: el tratamiento en Colombia
 

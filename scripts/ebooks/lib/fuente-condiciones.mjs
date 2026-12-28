@@ -5,10 +5,14 @@
  */
 import { GUIAS_CONDICIONES } from '../../data/guias-condiciones/index.mjs';
 import { ARTICULOS_ALTO_COSTO } from '../../../src/data/articulosAltoCosto.js';
+import { articulosSalud } from '../../../src/data/articulosSalud.js';
 import { comunidadDeSlug } from '../../../src/data/comunidadesSalud.js';
 import { REVISION_CLINICA } from '../../../src/data/revisionClinica.js';
 
-const FICHA = Object.fromEntries(ARTICULOS_ALTO_COSTO.map((a) => [a.slug.replace(/-para-que-sirve$/, ''), a]));
+const FICHA = Object.fromEntries([
+  ...ARTICULOS_ALTO_COSTO,
+  ...articulosSalud.filter((a) => a.slug.endsWith('-para-que-sirve')),
+].map((a) => [a.slug.replace(/-para-que-sirve$/, ''), a]));
 
 export function cargarCondiciones() {
   return GUIAS_CONDICIONES.map((g) => {
@@ -21,7 +25,12 @@ export function cargarCondiciones() {
       medicamentosConNombre: (g.medicamentos || []).map(([grupo, slugs, nota]) => ({
         grupo,
         nota,
-        items: slugs.map((s) => ({ nombre: FICHA[s].title.split(':')[0], ruta: `/articulos/${s}-para-que-sirve` })),
+        // Las fichas que hay son de medicamentos de alto costo. Una guía
+        // de diabetes o de asma nombra genéricos sin ficha: se nombran
+        // igual, sin enlace a una página que no existe.
+        items: slugs.map((s) => (FICHA[s]
+          ? { nombre: FICHA[s].title.split(':')[0], ruta: `/articulos/${s}-para-que-sirve` }
+          : { nombre: s.replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase()), ruta: null })),
       })),
       comunidadesConNombre: (g.comunidades || []).map(([c, motivo]) => {
         const com = comunidadDeSlug(c);

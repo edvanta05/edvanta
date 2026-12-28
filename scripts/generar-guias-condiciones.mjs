@@ -20,6 +20,7 @@
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { GUIAS_CONDICIONES } from './data/guias-condiciones/index.mjs';
+import { articulosSalud } from '../src/data/articulosSalud.js';
 import { ARTICULOS_ALTO_COSTO } from '../src/data/articulosAltoCosto.js';
 import { comunidadDeSlug } from '../src/data/comunidadesSalud.js';
 import { REVISION_CLINICA } from '../src/data/revisionClinica.js';
@@ -28,7 +29,29 @@ const FECHA = '2026-11-22';
 const FECHA_TEXTO = '22-nov-2026';
 const DIR_MD = 'public/articulos/articulos_edvanta/salud';
 const REGISTRO = 'src/data/articulosCondiciones.js';
-const FICHA = Object.fromEntries(ARTICULOS_ALTO_COSTO.map((a) => [a.slug.replace(/-para-que-sirve$/, ''), a]));
+/**
+ * Las fichas de medicamento del sitio: las de alto costo y las de salud
+ * (metformina, losartán, salbutamol…). Una guía de diabetes o de asma
+ * nombra genéricos que no son de alto costo, y sus fichas ya existen.
+ */
+const FICHA = Object.fromEntries([
+  ...ARTICULOS_ALTO_COSTO,
+  ...articulosSalud.filter((a) => a.slug.endsWith('-para-que-sirve')),
+].map((a) => [a.slug.replace(/-para-que-sirve$/, ''), a]));
+/** El nombre de un medicamento que todavía no tiene su ficha en el sitio. */
+const nombreDe = (slug) => slug.replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
+
+/**
+ * El texto del enlace a una ficha. Algunos títulos ya dicen «para qué
+ * sirve»: repetirlo daba «Losartán para qué sirve…: para qué sirve y
+ * efectos secundarios».
+ */
+const tituloDeFicha = (a) => (/para qué sirve/i.test(a.title)
+  ? a.title
+  : `${a.title.split(':')[0]}: para qué sirve y efectos secundarios`);
+
+/** Los tipos cuyo tratamiento pasa por MIPRES y por el programa de alto costo. */
+const DE_ALTO_COSTO = new Set(['cancer', 'autoinmune', 'vih', 'infeccion', 'hemato']);
 
 const CURSO = {
   onco: ['/curso-de-farmacologia-oncologica', 'Farmacología Oncológica', 'la farmacología del cáncer: quimioterapia, terapias dirigidas, inmunoterapia, hormonoterapia y el manejo de sus efectos'],
@@ -47,13 +70,20 @@ const GUIA = {
 const lista = (items) => items.map((i) => `- ${i}`).join('\n');
 const tareas = (items) => items.map((i) => `- [ ] ${i}`).join('\n');
 const mayus = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+/** «de el asma» no se dice: se contrae. Lo mismo con «a el». */
+const contraer = (t) => t.replace(/\bde el /g, 'del ').replace(/\ba el /g, 'al ');
+/** Una sigla no se escribe en minúscula: EPOC, VIH. */
+const comoSeLlama = (nombre) => (/^[A-ZÁÉÍÓÚÑ]{2}/.test(nombre) ? nombre : nombre.toLowerCase());
 const recortar = (s, max) => (s.length <= max ? s : `${s.slice(0, s.lastIndexOf(' ', max - 1)).replace(/[,;:]$/, '')}…`);
 
 function validar(g) {
   const faltan = ['slug', 'nombre', 'el', 'tipo', 'intro', 'resumen', 'queEs', 'sintomas', 'alarma', 'riesgo', 'diagnostico', 'tratamiento', 'vivir', 'cuidadores', 'faq', 'curso', 'fuentes', 'descripcion']
     .filter((k) => g[k] === undefined || (Array.isArray(g[k]) && !g[k].length));
   if (faltan.length) throw new Error(`${g.slug}: faltan ${faltan.join(', ')}`);
-  for (const [, slugs] of g.medicamentos || []) for (const s of slugs) if (!FICHA[s]) throw new Error(`${g.slug}: sin ficha ${s}`);
+  // Un medicamento sin ficha propia se nombra igual: las fichas que hay
+  // son de alto costo, y una guía de diabetes o de asma nombra genéricos
+  // que no tienen artículo. Lo que no puede faltar es su denominación.
+  for (const [, slugs] of g.medicamentos || []) for (const s of slugs) if (typeof s !== 'string' || !s.trim()) throw new Error(`${g.slug}: medicamento vacío`);
   for (const [c] of g.comunidades || []) if (!comunidadDeSlug(c)) throw new Error(`${g.slug}: sin comunidad ${c}`);
   if (!CURSO[g.curso]) throw new Error(`${g.slug}: curso ${g.curso}`);
 }
@@ -72,20 +102,29 @@ function markdown(g) {
   md.push(`## Tratamiento de ${g.el}\n\n${g.tratamientoIntro || 'El tratamiento se decide con el equipo especialista según el tipo, la etapa y la salud general de cada persona. Estas son las opciones principales:'}\n\n${g.tratamiento.map(([t, x]) => `**${t}.** ${x}`).join('\n\n')}`);
 
   if (g.medicamentos?.length) {
-    const bloques = g.medicamentos.map(([titulo, slugs, nota]) => `### ${titulo}\n\n${nota ? `${nota}\n\n` : ''}${slugs.map((s) => `- [${FICHA[s].title.split(':')[0]}: para qué sirve y efectos secundarios](/articulos/${s}-para-que-sirve)`).join('\n')}`);
-    md.push(`## Medicamentos para ${g.el}\n\nEstas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.\n\n${bloques.join('\n\n')}`);
+    const bloques = g.medicamentos.map(([titulo, slugs, nota]) => `### ${titulo}\n\n${nota ? `${nota}\n\n` : ''}${slugs.map((s) => (FICHA[s]
+      ? `- [${tituloDeFicha(FICHA[s])}](/articulos/${s}-para-que-sirve)`
+      : `- ${nombreDe(s)}`)).join('\n')}`);
+    const conFicha = g.medicamentos.some(([, slugs]) => slugs.some((x) => FICHA[x]));
+    md.push(`## Medicamentos para ${g.el}\n\n${conFicha
+      ? 'Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.'
+      : 'Estos son los grupos de medicamentos que puedes escuchar en consulta. Esta guía no da dosis ni dice cuál te conviene: eso lo decide tu médico.'}\n\n${bloques.join('\n\n')}`);
   }
 
   md.push(`## ${g.nombre}: el tratamiento en Colombia\n\nEn Colombia, ${g.el} se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:\n\n${lista([
     'Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.',
-    'Si un medicamento no está en el plan de beneficios, el médico lo formula por MIPRES, la herramienta del Ministerio de Salud para lo que no se financia con la UPC.',
+    // MIPRES es para lo que no financia la UPC: no viene al caso en una
+    // condición cuyo tratamiento está en el plan de beneficios.
+    ...(DE_ALTO_COSTO.has(g.tipo)
+      ? ['Si un medicamento no está en el plan de beneficios, el médico lo formula por MIPRES, la herramienta del Ministerio de Salud para lo que no se financia con la UPC.']
+      : ['Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.']),
     'Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.',
     'Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.',
     ...(g.colombia || []),
   ])}`);
 
   md.push(`## Vivir con ${g.el}\n\n${lista(g.vivir)}`);
-  md.push(`## Si cuidas a alguien con ${g.nombre.toLowerCase()}\n\n${lista(g.cuidadores)}`);
+  md.push(`## Si cuidas a alguien con ${comoSeLlama(g.nombre)}\n\n${lista(g.cuidadores)}`);
   if (g.prevencion?.length) md.push(`## Prevención y detección temprana\n\n${lista(g.prevencion)}`);
 
   md.push(`## Lista para tu próxima cita\n\nMárcala antes de entrar a consulta: te ayuda a no olvidar nada importante.\n\n${tareas([
@@ -98,7 +137,7 @@ function markdown(g) {
 
   const comunidades = (g.comunidades || []).map(([c, motivo]) => {
     const com = comunidadDeSlug(c);
-    return `- **[Comunidad de ${/^[A-ZÁÉÍÓÚÑ]{2}/.test(com.nombre) ? com.nombre : com.nombre.toLowerCase()}](${com.ruta}).** ${motivo}`;
+    return `- **[Comunidad de ${comoSeLlama(com.nombre)}](${com.ruta}).** ${motivo}`;
   });
   const onco = g.tipo === 'cancer' ? '\n- **[Tu Ruta Oncológica](/contigo/oncologica/interes).** Deja tu interés y te avisamos cuando abra la ruta de acompañamiento para pacientes en tratamiento oncológico y sus familias.' : '';
   md.push(`## Acompañamiento de Edvanta Contigo\n\nNo tienes que entender todo esto en soledad.\n\n- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.${onco}\n${comunidades.join('\n')}${comunidades.length ? '\n' : ''}\nEdvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.`);
@@ -106,11 +145,11 @@ function markdown(g) {
   const [cursoUrl, cursoNombre, cursoTema] = CURSO[g.curso];
   const extra = g.cursoExtra ? CURSO[g.cursoExtra] : null;
   const guia = GUIA[g.guia || 'seguridad'];
-  md.push(`## Para profesionales de la salud\n\n¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con ${g.nombre.toLowerCase()}? En el curso de [${cursoNombre}](${cursoUrl}) de Edvanta aprendes ${cursoTema}, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.${extra ? ` Para profundizar, sigue con [${extra[1]}](${extra[0]}).` : ''}\n\nPara el día a día de la dispensación, la guía [${guia[1]}](${guia[0]}) y el [vademécum de Edvanta](${g.vademecum || '/vademecum'}) te ayudan a revisar interacciones, efectos y seguimiento.`);
+  md.push(`## Para profesionales de la salud\n\n¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con ${comoSeLlama(g.nombre)}? En el curso de [${cursoNombre}](${cursoUrl}) de Edvanta aprendes ${cursoTema}, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.${extra ? ` Para profundizar, sigue con [${extra[1]}](${extra[0]}).` : ''}\n\nPara el día a día de la dispensación, la guía [${guia[1]}](${guia[0]}) y el [vademécum de Edvanta](${g.vademecum || '/vademecum'}) te ayudan a revisar interacciones, efectos y seguimiento.`);
 
   md.push(`## Preguntas frecuentes\n\n${g.faq.map(([p, r]) => `### ${p}\n\n${r}`).join('\n\n')}`);
-  md.push(`## Fuentes\n\n${g.fuentes.map(([t, u], i) => `${i + 1}. ${t}, consultada el ${FECHA_TEXTO}. [Ver fuente](${u})`).join('\n')}${g.medicamentos?.length ? `\n${g.fuentes.length + 1}. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.` : ''}`);
-  return `${md.join('\n\n')}\n`;
+  md.push(`## Fuentes\n\n${g.fuentes.map(([t, u], i) => `${i + 1}. ${t}, consultada el ${FECHA_TEXTO}. [Ver fuente](${u})`).join('\n')}${g.medicamentos?.some(([, ss]) => ss.some((x) => FICHA[x])) ? `\n${g.fuentes.length + 1}. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.` : ''}`);
+  return `${contraer(md.join('\n\n'))}\n`;
 }
 
 const entradas = [];
@@ -126,7 +165,7 @@ for (const g of GUIAS_CONDICIONES) {
   entradas.push({
     slug,
     marca: 'contigo',
-    category: 'Enfermedades de alto costo',
+    category: DE_ALTO_COSTO.has(g.tipo) ? 'Enfermedades de alto costo' : 'Enfermedades crónicas',
     title: `${g.nombre}: síntomas, tratamiento y medicamentos`,
     description: recortar(g.descripcion, 158),
     readingTime: `${Math.max(6, Math.round(palabras / 200))} min`,

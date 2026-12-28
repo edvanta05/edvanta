@@ -13,7 +13,7 @@ Es el cáncer que se origina en el colon o el recto, las partes finales del inte
 
 Extirpar los pólipos durante una colonoscopia puede prevenir este tipo de cáncer [1].
 
-## Síntomas de el cáncer colorrectal
+## Síntomas del cáncer colorrectal
 
 Muchos casos no presentan síntomas [1]. Cuando los hay, pueden ser:
 
@@ -49,7 +49,7 @@ Si es una emergencia, llama a la línea 123.
 - Examen físico y, en el cáncer de recto, tacto rectal [1]
 - Biopsia de la lesión y exámenes de sangre, como el hemograma, para planear el tratamiento [1]
 
-## Tratamiento de el cáncer colorrectal
+## Tratamiento del cáncer colorrectal
 
 El tratamiento se decide con el equipo especialista según el tipo, la etapa y la salud general de cada persona. Estas son las opciones principales:
 
@@ -67,27 +67,27 @@ Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada m
 
 ### Quimioterapia
 
-- [Fluorouracilo: para qué sirve y efectos secundarios](/articulos/fluorouracilo-para-que-sirve)
-- [Capecitabina: para qué sirve y efectos secundarios](/articulos/capecitabina-para-que-sirve)
-- [Oxaliplatino: para qué sirve y efectos secundarios](/articulos/oxaliplatino-para-que-sirve)
-- [Irinotecán: para qué sirve y efectos secundarios](/articulos/irinotecan-para-que-sirve)
+- [Fluorouracilo: para qué sirve, cómo se administra y efectos secundarios](/articulos/fluorouracilo-para-que-sirve)
+- [Capecitabina: para qué sirve, cómo se toma y efectos secundarios](/articulos/capecitabina-para-que-sirve)
+- [Oxaliplatino: para qué sirve, cómo se administra y efectos secundarios](/articulos/oxaliplatino-para-que-sirve)
+- [Irinotecán: para qué sirve, cómo se administra y efectos secundarios](/articulos/irinotecan-para-que-sirve)
 
 ### Terapias dirigidas
 
-- [Bevacizumab: para qué sirve y efectos secundarios](/articulos/bevacizumab-para-que-sirve)
-- [Cetuximab: para qué sirve y efectos secundarios](/articulos/cetuximab-para-que-sirve)
+- [Bevacizumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/bevacizumab-para-que-sirve)
+- [Cetuximab: para qué sirve, cómo se administra y efectos secundarios](/articulos/cetuximab-para-que-sirve)
 
 ### Inmunoterapia (en tumores con inestabilidad de microsatélites)
 
-- [Pembrolizumab: para qué sirve y efectos secundarios](/articulos/pembrolizumab-para-que-sirve)
-- [Nivolumab: para qué sirve y efectos secundarios](/articulos/nivolumab-para-que-sirve)
+- [Pembrolizumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/pembrolizumab-para-que-sirve)
+- [Nivolumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/nivolumab-para-que-sirve)
 
 ### Para prevenir infecciones durante la quimioterapia
 
 Se usan en algunos esquemas para acortar el tiempo con defensas bajas.
 
-- [Filgrastim: para qué sirve y efectos secundarios](/articulos/filgrastim-para-que-sirve)
-- [Pegfilgrastim: para qué sirve y efectos secundarios](/articulos/pegfilgrastim-para-que-sirve)
+- [Filgrastim: para qué sirve, cómo se aplica y efectos secundarios](/articulos/filgrastim-para-que-sirve)
+- [Pegfilgrastim: para qué sirve, cómo se aplica y efectos secundarios](/articulos/pegfilgrastim-para-que-sirve)
 
 ## Cáncer colorrectal: el tratamiento en Colombia
 

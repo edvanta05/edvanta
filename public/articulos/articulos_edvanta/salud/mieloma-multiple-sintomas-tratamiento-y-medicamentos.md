@@ -13,7 +13,7 @@ Es un cáncer de las células plasmáticas, un tipo de célula de defensa que vi
 
 Cuando no hay daño en los huesos ni en otros órganos, se habla de mieloma latente: se vigila de cerca sin tratamiento, porque a veces evoluciona a un mieloma que sí lo necesita [1].
 
-## Síntomas de el mieloma múltiple
+## Síntomas del mieloma múltiple
 
 Las consecuencias más comunes del mieloma múltiple son [1]:
 
@@ -45,7 +45,7 @@ Si es una emergencia, llama a la línea 123.
 - Electroforesis de proteínas en sangre y orina [1]
 - Biopsia de médula ósea y estudios de imagen de los huesos
 
-## Tratamiento de el mieloma múltiple
+## Tratamiento del mieloma múltiple
 
 El tratamiento se decide con el equipo especialista según el tipo, la etapa y la salud general de cada persona. Estas son las opciones principales:
 
@@ -61,22 +61,22 @@ Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada m
 
 ### Inmunomoduladores
 
-- [Lenalidomida: para qué sirve y efectos secundarios](/articulos/lenalidomida-para-que-sirve)
-- [Pomalidomida: para qué sirve y efectos secundarios](/articulos/pomalidomida-para-que-sirve)
+- [Lenalidomida: para qué sirve, cómo se toma y efectos secundarios](/articulos/lenalidomida-para-que-sirve)
+- [Pomalidomida: para qué sirve, cómo se toma y efectos secundarios](/articulos/pomalidomida-para-que-sirve)
 
 ### Inhibidores del proteasoma
 
-- [Bortezomib: para qué sirve y efectos secundarios](/articulos/bortezomib-para-que-sirve)
-- [Carfilzomib: para qué sirve y efectos secundarios](/articulos/carfilzomib-para-que-sirve)
+- [Bortezomib: para qué sirve, cómo se administra y efectos secundarios](/articulos/bortezomib-para-que-sirve)
+- [Carfilzomib: para qué sirve, cómo se administra y efectos secundarios](/articulos/carfilzomib-para-que-sirve)
 
 ### Anticuerpos monoclonales
 
-- [Daratumumab: para qué sirve y efectos secundarios](/articulos/daratumumab-para-que-sirve)
+- [Daratumumab: para qué sirve, cómo se administra y efectos secundarios](/articulos/daratumumab-para-que-sirve)
 
 ### Quimioterapia
 
-- [Ciclofosfamida: para qué sirve y efectos secundarios](/articulos/ciclofosfamida-para-que-sirve)
-- [Doxorrubicina: para qué sirve y efectos secundarios](/articulos/doxorrubicina-para-que-sirve)
+- [Ciclofosfamida: para qué sirve, cómo se administra y efectos secundarios](/articulos/ciclofosfamida-para-que-sirve)
+- [Doxorrubicina: para qué sirve, cómo se administra y efectos secundarios](/articulos/doxorrubicina-para-que-sirve)
 
 ## Mieloma múltiple: el tratamiento en Colombia
 

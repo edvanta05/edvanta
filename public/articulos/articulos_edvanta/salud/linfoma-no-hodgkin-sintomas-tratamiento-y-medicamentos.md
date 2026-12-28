@@ -13,7 +13,7 @@ Es un cáncer del tejido linfático, que forma parte del sistema de defensa. Afe
 
 Se clasifica según la rapidez con que crece: el de bajo grado progresa lentamente y el de alto grado es más agresivo [1].
 
-## Síntomas de el linfoma no Hodgkin
+## Síntomas del linfoma no Hodgkin
 
 Los síntomas dependen de la zona afectada y de la rapidez con que crece [1]:
 
@@ -45,7 +45,7 @@ Si es una emergencia, llama a la línea 123.
 - Biopsia, por lo general de un ganglio linfático, que confirma el tipo de linfoma [1]
 - Exámenes de sangre, estudios de imagen y, a veces, biopsia de médula ósea para conocer la extensión [1]
 
-## Tratamiento de el linfoma no Hodgkin
+## Tratamiento del linfoma no Hodgkin
 
 El tratamiento se decide con el equipo especialista según el tipo, la etapa y la salud general de cada persona. Estas son las opciones principales:
 
@@ -63,25 +63,25 @@ Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada m
 
 ### Anticuerpos monoclonales
 
-- [Rituximab: para qué sirve y efectos secundarios](/articulos/rituximab-para-que-sirve)
+- [Rituximab: para qué sirve, cómo se administra y efectos secundarios](/articulos/rituximab-para-que-sirve)
 
 ### Quimioterapia
 
-- [Ciclofosfamida: para qué sirve y efectos secundarios](/articulos/ciclofosfamida-para-que-sirve)
-- [Doxorrubicina: para qué sirve y efectos secundarios](/articulos/doxorrubicina-para-que-sirve)
+- [Ciclofosfamida: para qué sirve, cómo se administra y efectos secundarios](/articulos/ciclofosfamida-para-que-sirve)
+- [Doxorrubicina: para qué sirve, cómo se administra y efectos secundarios](/articulos/doxorrubicina-para-que-sirve)
 
 ### Terapias dirigidas
 
-- [Ibrutinib: para qué sirve y efectos secundarios](/articulos/ibrutinib-para-que-sirve)
-- [Venetoclax: para qué sirve y efectos secundarios](/articulos/venetoclax-para-que-sirve)
-- [Lenalidomida: para qué sirve y efectos secundarios](/articulos/lenalidomida-para-que-sirve)
+- [Ibrutinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/ibrutinib-para-que-sirve)
+- [Venetoclax: para qué sirve, cómo se toma y efectos secundarios](/articulos/venetoclax-para-que-sirve)
+- [Lenalidomida: para qué sirve, cómo se toma y efectos secundarios](/articulos/lenalidomida-para-que-sirve)
 
 ### Para prevenir infecciones durante la quimioterapia
 
 Se usan en algunos esquemas para acortar el tiempo con defensas bajas.
 
-- [Filgrastim: para qué sirve y efectos secundarios](/articulos/filgrastim-para-que-sirve)
-- [Pegfilgrastim: para qué sirve y efectos secundarios](/articulos/pegfilgrastim-para-que-sirve)
+- [Filgrastim: para qué sirve, cómo se aplica y efectos secundarios](/articulos/filgrastim-para-que-sirve)
+- [Pegfilgrastim: para qué sirve, cómo se aplica y efectos secundarios](/articulos/pegfilgrastim-para-que-sirve)
 
 ## Linfoma no Hodgkin: el tratamiento en Colombia
 

@@ -13,7 +13,7 @@ Es el cáncer que se origina en la próstata, la glándula masculina que produce
 
 Su comportamiento varía mucho: algunos crecen tan despacio que solo se vigilan, y otros requieren tratamiento intenso. El puntaje de Gleason de la biopsia ayuda a diferenciarlos [1].
 
-## Síntomas de el cáncer de próstata
+## Síntomas del cáncer de próstata
 
 En etapa inicial a menudo no hay síntomas [1]. A medida que crece, puede producir:
 
@@ -50,7 +50,7 @@ Si es una emergencia, llama a la línea 123.
 - Biopsia de la próstata, que confirma el diagnóstico y da el puntaje de Gleason [1]
 - Estudios de imagen para saber si se ha extendido, según el caso
 
-## Tratamiento de el cáncer de próstata
+## Tratamiento del cáncer de próstata
 
 El tratamiento se decide con el equipo especialista según el tipo, la etapa y la salud general de cada persona. Estas son las opciones principales:
 
@@ -70,16 +70,16 @@ Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada m
 
 ### Hormonoterapia de nueva generación
 
-- [Enzalutamida: para qué sirve y efectos secundarios](/articulos/enzalutamida-para-que-sirve)
-- [Abiraterona: para qué sirve y efectos secundarios](/articulos/abiraterona-para-que-sirve)
+- [Enzalutamida: para qué sirve, cómo se toma y efectos secundarios](/articulos/enzalutamida-para-que-sirve)
+- [Abiraterona: para qué sirve, cómo se toma y efectos secundarios](/articulos/abiraterona-para-que-sirve)
 
 ### Quimioterapia
 
-- [Docetaxel: para qué sirve y efectos secundarios](/articulos/docetaxel-para-que-sirve)
+- [Docetaxel: para qué sirve, cómo se administra y efectos secundarios](/articulos/docetaxel-para-que-sirve)
 
 ### Terapia dirigida (tumores con mutaciones de reparación del ADN)
 
-- [Olaparib: para qué sirve y efectos secundarios](/articulos/olaparib-para-que-sirve)
+- [Olaparib: para qué sirve, cómo se toma y efectos secundarios](/articulos/olaparib-para-que-sirve)
 
 ## Cáncer de próstata: el tratamiento en Colombia
 

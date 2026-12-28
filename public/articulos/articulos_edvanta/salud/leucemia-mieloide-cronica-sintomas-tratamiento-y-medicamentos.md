@@ -59,13 +59,13 @@ Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada m
 
 ### Inhibidores de tirosina cinasa
 
-- [Imatinib: para qué sirve y efectos secundarios](/articulos/imatinib-para-que-sirve)
-- [Nilotinib: para qué sirve y efectos secundarios](/articulos/nilotinib-para-que-sirve)
-- [Dasatinib: para qué sirve y efectos secundarios](/articulos/dasatinib-para-que-sirve)
+- [Imatinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/imatinib-para-que-sirve)
+- [Nilotinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/nilotinib-para-que-sirve)
+- [Dasatinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/dasatinib-para-que-sirve)
 
 ### Otros
 
-- [Hidroxicarbamida (hidroxiurea): para qué sirve y efectos secundarios](/articulos/hidroxicarbamida-para-que-sirve)
+- [Hidroxicarbamida (hidroxiurea): para qué sirve, cómo se toma y efectos secundarios](/articulos/hidroxicarbamida-para-que-sirve)
 
 ## Leucemia mieloide crónica: el tratamiento en Colombia
 
@@ -125,7 +125,7 @@ Con los inhibidores de tirosina cinasa, la mayoría de las personas permanecen e
 
 ### ¿Tengo que tomar el medicamento de por vida?
 
-Muchas personas lo toman por largo tiempo. La posibilidad de suspenderlo la evalúa el hematólogo según la respuesta molecular [1].
+Muchas personas lo toman por largo tiempo. La posibilidad de suspenderlo la evalúal hematólogo según la respuesta molecular [1].
 
 ### ¿La LMC es hereditaria?
 
