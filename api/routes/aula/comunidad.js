@@ -74,7 +74,7 @@ export function perfilRouter() {
   r.get('/:id', route(async (req, res) => {
     const { db, user } = req.aula;
     const colega = await perfil.perfilDeColega(db, num(req), user.id);
-    // Solo cuenta si el perfil se pudo ver: uno oculto ya respondió 404.
+    // Solo cuenta si el perfil se pudo ver: una cuenta cerrada ya respondió 404.
     await red.anotarVisitaPerfil(db, user, colega.id, req.query, req.aula.now);
     res.json({ ...colega, red: await red.relacion(db, user, colega.id) });
   }));

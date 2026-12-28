@@ -12,12 +12,12 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link } from '../navegacion';
 import { useSearchParams } from 'react-router-dom';
 import {
-  ArrowRight, ArrowUp, BarChart3, Bookmark, CircleHelp, Compass, Flame, MessageCircle, ShieldCheck, Sparkles, UserPlus, Users,
+  ArrowRight, ArrowUp, BarChart3, Bookmark, CircleHelp, Flame, MessageCircle, ShieldCheck, Sparkles, UserPlus, Users,
 } from 'lucide-react';
 import { del, get, post, put } from '../api';
 import Compositor from '../comunidad/Compositor';
 import PublicacionBase from '../comunidad/Publicacion';
-import { Avatar, Carga, cx, haceCuanto, Opciones, Pestanas, Vacio } from '../comunidad/piezas';
+import { Avatar, Carga, cx, haceCuanto, Vacio } from '../comunidad/piezas';
 import { AREAS_MURO, compacto, useVistas } from '../comunidad/red';
 import { useAsync } from '../hooks';
 import { fotoDePortada } from '../perfil/portadaDelPerfil';
@@ -53,6 +53,7 @@ function TarjetaYo({ yo, racha }) {
         <li><Link to="/aula/muro/estadisticas?dias=7"><span>Impresiones de tus publicaciones</span><b>{compacto(yo.impresiones7)}</b></Link></li>
       </ul>
       <Link className="rs-yoa" to="/aula/muro/estadisticas"><BarChart3 className="i" aria-hidden="true" />Ver todas tus estadísticas<ArrowRight className="i" aria-hidden="true" /></Link>
+      <Link className="rs-yoa" to="/aula/muro?ver=guardados"><Bookmark className="i" aria-hidden="true" />Publicaciones guardadas<ArrowRight className="i" aria-hidden="true" /></Link>
       {racha.semanas > 0 && (
         <p className={cx('rs-racha', !racha.estaSemana && 'riesgo')}>
           <Flame className="i" aria-hidden="true" />
@@ -63,7 +64,7 @@ function TarjetaYo({ yo, racha }) {
               : `Tu racha de ${plural(racha.semanas, 'semana')} sigue si publicas esta semana.`}
         </p>
       )}
-      {!yo.perfilVisible && <Link className="lk" to="/aula/perfil">Activa tu perfil para que te encuentren<ArrowRight className="i" aria-hidden="true" /></Link>}
+      {(!yo.foto || !yo.titular) && <Link className="lk" to="/aula/perfil">Completa tu perfil para que te reconozcan<ArrowRight className="i" aria-hidden="true" /></Link>}
     </section>
   );
 }
@@ -223,17 +224,12 @@ export default function Muro() {
       <section className="hi" ref={arriba}><div><h1>Muro</h1><p>{nombre ? `Hola, ${nombre}. ` : ''}Cuéntales a tus colegas qué estás aprendiendo o pregúntales lo que necesites.</p></div></section>
       <div className="c2">
         <div className="cl">
-          {una ? <Link className="lk" to="/aula/muro">Ver todo el muro<ArrowRight className="i" aria-hidden="true" /></Link> : (
-            <>
-              <Compositor alPublicar={publicada} areaInicial={area} idea={datos?.tema.texto || ''} abrirCon={abrirCon} />
-              <div className="rs-orden">
-                <Pestanas etiqueta="Orden del muro" items={ORDENES} activa={orden} alCambiar={(o) => cambiarParams({ orden: o === 'para-ti' ? '' : o, ver: '' })} />
-                <button type="button" className={cx('rs-guard', guardados && 'on')} aria-pressed={guardados} onClick={() => cambiarParams({ ver: guardados ? '' : 'guardados', area: '' })}><Bookmark className="i" aria-hidden="true" />Guardados</button>
-              </div>
-              {!guardados && <Opciones etiqueta="Filtrar por área" items={FILTROS} valor={area} alCambiar={(a) => cambiarParams({ area: a })} />}
-              {orden === 'para-ti' && !guardados && <p className="rs-expl"><Compass className="i" aria-hidden="true" />Ordenado por lo que te sirve: a quién sigues, tus áreas, preguntas que esperan respuesta y lo que más ayuda a tus colegas. Cada publicación dice por qué la ves.</p>}
-            </>
-          )}
+          {una || guardados || area ? (
+            <div className="rs-vista">
+              {!una && <b>{guardados ? 'Tus publicaciones guardadas' : FILTROS.find(([c]) => c === area)?.[1]}</b>}
+              <Link className="lk" to="/aula/muro">Ver todo el muro<ArrowRight className="i" aria-hidden="true" /></Link>
+            </div>
+          ) : <Compositor alPublicar={publicada} areaInicial={area} idea={datos?.tema.texto || ''} abrirCon={abrirCon} />}
           {nuevas > 0 && <button type="button" className="rs-nuevas" onClick={verNuevas}><ArrowUp className="i" aria-hidden="true" />{nuevas === 1 ? 'Hay 1 publicación nueva' : `Hay ${nuevas} publicaciones nuevas`}</button>}
           <Carga estado={{ ...muro, reload: () => pedir() }} etiqueta="Cargando el muro" filas={4}>
             {({ items, siguiente }) => (

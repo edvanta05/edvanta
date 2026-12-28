@@ -37,7 +37,8 @@ describe('la foto de perfil y la portada', () => {
     foto = await imagen('ana');
     portada = await imagen('ana', 'perfil', 'portada.png');
     const p = bien(await c('ana').put('/perfil', { fotoId: foto, portadaId: portada, titular: 'QF en farmacia hospitalaria' }));
-    expect(p).toMatchObject({ fotoId: foto, portadaId: portada, visible: false });
+    expect(p).toMatchObject({ fotoId: foto, portadaId: portada });
+    expect(p).not.toHaveProperty('visible');
     expect((await c('ana').get('/auth/me')).data.user.fotoId).toBe(foto);
   });
 
@@ -63,11 +64,10 @@ describe('la foto de perfil y la portada', () => {
     expect(bien(await c('beto').put('/perfil', { portadaLista: null })).portadaLista).toBeNull();
   });
 
-  it('con el perfil oculto, solo la ve su dueña; visible, la ve cualquiera con sesión', async () => {
+  it('la foto y la portada las ve cualquiera con sesión, desde que se suben', async () => {
     expect((await c('ana').get(`/files/${foto}`)).status).toBe(200);
-    expect((await c('beto').get(`/files/${foto}`)).status).toBe(404);
-    bien(await c('ana').put('/perfil', { visible: true }));
     expect((await c('beto').get(`/files/${foto}`)).status).toBe(200);
+    expect((await t.client().get(`/files/${foto}`)).status).toBe(401);
     expect((await c('beto').get(`/files/${portada}`)).status).toBe(200);
     // La descarga como archivo no está habilitada para otros.
     expect((await c('beto').get(`/files/${foto}?download=1`)).status).toBe(403);
@@ -82,12 +82,10 @@ describe('la foto de perfil y la portada', () => {
     expect((await c('beto').get(`/files/${foto}`)).status).toBe(404);
     expect((await c('beto').get(`/files/${nueva}`)).status).toBe(200);
     expect(bien(await c('beto').get(`/muro/${pub.id}`)).autor.foto).toBe(nueva);
-    // Si oculta el perfil, nadie más ve la foto, ni en el muro.
+    // Pedir que se oculte (una pantalla vieja) no cambia nada: la foto se sigue viendo.
     bien(await c('ana').put('/perfil', { visible: false }));
-    expect(bien(await c('beto').get(`/muro/${pub.id}`)).autor.foto).toBeNull();
-    expect(bien(await c('ana').get(`/muro/${pub.id}`)).autor.foto).toBe(nueva);
-    expect((await c('beto').get(`/files/${nueva}`)).status).toBe(404);
-    bien(await c('ana').put('/perfil', { visible: true }));
+    expect(bien(await c('beto').get(`/muro/${pub.id}`)).autor.foto).toBe(nueva);
+    expect((await c('beto').get(`/files/${nueva}`)).status).toBe(200);
     foto = nueva;
   });
 
@@ -194,12 +192,15 @@ describe('aptitudes y validaciones', () => {
     expect(rows[0].n).toBe(0);
   });
 
-  it('con el perfil oculto no se puede validar ni ver', async () => {
+  it('no hay perfiles ocultos: aunque se pida, se sigue viendo completo y se pueden validar aptitudes', async () => {
     const [una] = bien(await c('ana').get('/perfil')).aptitudes;
     bien(await c('ana').put('/perfil', { visible: false }));
-    expect((await c('beto').put(`/perfil/${gente.ana.id}/aptitudes/${una.id}/validacion`, { activo: true })).status).toBe(404);
-    expect((await c('beto').get(`/perfil/${gente.ana.id}`)).status).toBe(404);
-    bien(await c('ana').put('/perfil', { visible: true }));
+    const visto = bien(await c('beto').get(`/perfil/${gente.ana.id}`));
+    expect(visto).toMatchObject({ nombre: 'Ana Gómez' });
+    expect(visto).not.toHaveProperty('limitado');
+    expect(visto.aptitudes.length).toBeGreaterThan(0);
+    expect((await c('beto').put(`/perfil/${gente.ana.id}/aptitudes/${una.id}/validacion`, { activo: true })).status).toBe(200);
+    bien(await c('beto').put(`/perfil/${gente.ana.id}/aptitudes/${una.id}/validacion`, { activo: false }));
   });
 });
 

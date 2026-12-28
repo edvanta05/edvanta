@@ -53,12 +53,11 @@ describe('acceso', () => {
 });
 
 describe('perfil y semana', () => {
-  it('nadie ve un perfil que no está activado', async () => {
-    bien(await c('ana').put('/perfil', { titular: 'QF hospitalaria', ciudad: 'Cali' }));
-    expect((await c('beto').get(`/perfil/${gente.ana.id}`)).status).toBe(404);
-    bien(await c('ana').put('/perfil', { visible: true }));
+  it('todo perfil se ve completo desde el primer día, sin correo ni teléfono', async () => {
+    bien(await c('ana').put('/perfil', { titular: 'QF hospitalaria', ciudad: 'Cali', sobreMi: 'Trabajo en farmacia hospitalaria.' }));
     const visto = bien(await c('beto').get(`/perfil/${gente.ana.id}`));
-    expect(visto).toMatchObject({ nombre: 'Ana Zapata', titular: 'QF hospitalaria', ciudad: 'Cali' });
+    expect(visto).toMatchObject({ nombre: 'Ana Zapata', titular: 'QF hospitalaria', ciudad: 'Cali', sobreMi: 'Trabajo en farmacia hospitalaria.' });
+    expect(visto).not.toHaveProperty('limitado');
     expect(JSON.stringify(visto)).not.toContain('@');
   });
 
@@ -100,7 +99,8 @@ describe('muro', () => {
     expect(bien(await c('beto').put(`/muro/${id}/sirve`, { activo: true }))).toMatchObject({ sirve: 1, meSirve: true });
     expect(bien(await c('beto').put(`/muro/${id}/sirve`, { activo: true })).sirve).toBe(1);
     const r = bien(await c('beto').post(`/muro/${id}/respuestas`, { cuerpo: 'Con registro cada 12 horas.' }), 201);
-    expect(r.items[0].autor.nombre).toBe('Beto Z.');
+    // Todos con nombre completo: no hay perfiles ocultos.
+    expect(r.items[0].autor.nombre).toBe('Beto Zapata');
     const avisos = bien(await c('ana').get('/avisos'));
     expect(avisos.sinLeer).toBe(1);
     expect(avisos.items[0].enlace).toBe(`/aula/muro?p=${id}`);

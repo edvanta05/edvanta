@@ -49,7 +49,9 @@ export function verificarFirmaDeNovedades(id, firma, secreto) {
 }
 
 export function enlaceDeNovedades(siteUrl, id, secreto) {
-  const sitio = String(siteUrl || 'https://edvanta.co').replace(/\/+$/, '');
+  // Es una ruta de la API: con el sitio en Amplify, edvanta.co/api/* responde 404,
+  // así que el enlace va a API_URL (https://api.edvanta.co) cuando está definida.
+  const sitio = String(process.env.API_URL || siteUrl || 'https://edvanta.co').replace(/\/+$/, '');
   return `${sitio}/api/correos/novedades?i=${id}&t=${firmaDeNovedades(id, secreto)}`;
 }
 

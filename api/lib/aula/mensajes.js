@@ -5,9 +5,9 @@
  *  Diseño «Red de Químicos Farmacéuticos», página 11. Reglas:
  *
  *  - Una conversación por pareja, solo texto (hasta 2000 caracteres).
- *  - Se le escribe a quien tiene el perfil visible o a quien te sigue.
- *    A quien tiene el perfil oculto y no te sigue no se le encuentra
- *    aquí: responde «no encontramos», igual que su perfil.
+ *  - Se le escribe a cualquier participante o docente con cuenta activa
+ *    (las cuentas de administración y de empresa, solo si te siguen o ya
+ *    tienen una conversación contigo).
  *  - Mientras la otra persona no responda, quien empezó la conversación
  *    puede dejar hasta tres mensajes. Así nadie llena una bandeja ajena.
  *  - Quien bloquea deja de recibir mensajes de esa persona y tampoco le
@@ -18,7 +18,7 @@
  *    mensaje que alguien reporta (reportes_de_contenido, tipo 'mensaje').
  * ============================================================
  */
-import { nombrePublico, reportar, retirar } from './comunidad.js';
+import { nombrePublico, reportar, retirar, ROLES_DE_COLEGA } from './comunidad.js';
 import { many, one } from './db.js';
 import { badRequest, bogotaDayStart, bogotaYmd, notFound, str, tooMany } from './http.js';
 import { notify } from './notify.js';
@@ -39,7 +39,7 @@ function persona(f) {
   }
   return {
     id: Number(f.id),
-    nombre: nombrePublico({ nombre: f.first_name, apellido: f.last_name, visible: true }),
+    nombre: nombrePublico({ nombre: f.first_name, apellido: f.last_name }),
     iniciales: iniciales(f.first_name, f.last_name),
     foto: f.foto_id ?? null,
     titular: f.role === 'docente' ? (f.titular || 'Docente de Edvanta') : (f.titular || ''),
@@ -65,7 +65,7 @@ async function estado(db, user, otroId) {
   const [a, b] = par(Number(user.id), Number(otroId));
   const f = await one(
     db,
-    `SELECT u.id, u.first_name, u.last_name, u.role, u.status, u.deleted_at, p.foto_id, p.titular, COALESCE(p.visible, false) AS visible,
+    `SELECT u.id, u.first_name, u.last_name, u.role, u.status, u.deleted_at, p.foto_id, p.titular,
             EXISTS (SELECT 1 FROM aula_seguimientos s WHERE s.seguidor_id = u.id AND s.seguido_id = $1) AS me_sigue,
             EXISTS (SELECT 1 FROM aula_bloqueos k WHERE k.user_id = $1 AND k.bloqueado_id = u.id) AS lo_bloquee,
             EXISTS (SELECT 1 FROM aula_bloqueos k WHERE k.user_id = u.id AND k.bloqueado_id = $1) AS me_bloqueo
@@ -74,8 +74,9 @@ async function estado(db, user, otroId) {
     [user.id, otroId],
   );
   const conv = f && await one(db, 'SELECT * FROM aula_conversaciones WHERE user_a = $1 AND user_b = $2', [a, b]);
-  // Sin conversación, a quien no se deja ver ni te sigue no se le encuentra.
-  if (!f || (!conv && (f.deleted_at || f.status !== 'active' || !(f.visible || f.me_sigue)))) {
+  // Sin conversación, a una cuenta cerrada no se le encuentra; a una de
+  // administración o de empresa, solo si te sigue.
+  if (!f || (!conv && (f.deleted_at || f.status !== 'active' || !(ROLES_DE_COLEGA.includes(f.role) || f.me_sigue)))) {
     throw notFound('No encontramos a esa persona.');
   }
 
@@ -125,13 +126,15 @@ export async function bandeja(db, user) {
   // «Escríbele a alguien más»: a quienes sigues o te siguen y todavía no les escribes.
   const sugeridos = await many(
     db,
-    `SELECT u.id, u.first_name, u.last_name, u.role, u.status, u.deleted_at, p.foto_id, p.titular, max(s.created_at) AS desde
+    `SELECT u.id, u.first_name, u.last_name, u.role, u.status, u.deleted_at, p.foto_id, p.titular,
+            max(s.created_at) AS desde
        FROM aula_seguimientos s
        JOIN aula_users u ON u.id = CASE WHEN s.seguidor_id = $1 THEN s.seguido_id ELSE s.seguidor_id END
-       JOIN aula_perfiles p ON p.user_id = u.id
+       LEFT JOIN aula_perfiles p ON p.user_id = u.id
       WHERE (s.seguidor_id = $1 OR s.seguido_id = $1)
         AND u.deleted_at IS NULL AND u.status = 'active'
-        AND (p.visible OR s.seguido_id = $1)
+        -- A una cuenta de gestión solo se le escribe si te sigue.
+        AND (u.role IN ('participant', 'docente') OR s.seguido_id = $1)
         AND NOT EXISTS (SELECT 1 FROM aula_conversaciones c
                          WHERE (c.user_a = $1 AND c.user_b = u.id) OR (c.user_b = $1 AND c.user_a = u.id))
         AND NOT EXISTS (SELECT 1 FROM aula_bloqueos k
@@ -257,7 +260,7 @@ export async function enviar(db, user, otroId, body, now = new Date()) {
     await notify(db, {
       userId: Number(otroId),
       type: 'mensaje',
-      title: `${nombrePublico({ nombre: yo?.first_name, apellido: yo?.last_name, visible: true })} te escribió`,
+      title: `${nombrePublico({ nombre: yo?.first_name, apellido: yo?.last_name })} te escribió`,
       body: texto.length > 120 ? `${texto.slice(0, 117)}…` : texto,
       link: `/aula/mensajes/${user.id}`,
       dedupeKey: `mensaje-nuevo:${conv.id}`,

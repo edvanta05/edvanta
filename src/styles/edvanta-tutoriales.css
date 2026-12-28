@@ -1,0 +1,31 @@
+/* /tutoriales — videos del aula */
+.tu{background:#f7f6fc}
+.tu-in{max-width:1080px;margin:0 auto;padding:40px 24px 72px}
+.tu-eti{margin:0 0 16px;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#27747b}
+.tu-v{display:grid;gap:18px;background:#fff;border:1px solid #e3e2ef;border-radius:20px;padding:14px;margin:0}
+.tu-v1{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);align-items:center;gap:28px;padding:16px}
+.tu-marco{border-radius:14px;overflow:hidden;background:#152d60;aspect-ratio:16/9}
+.tu-marco video{display:block;width:100%;height:100%;object-fit:contain;background:#152d60}
+.tu-txt{padding:4px 8px 8px}
+.tu-dur{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600;color:#55667c}
+.tu-dur .i{width:17px;height:17px;color:#27747b}
+.tu-v h1{margin:8px 0 10px;font:800 clamp(26px,3vw,34px)/1.15 Manrope,Inter,sans-serif;letter-spacing:-.02em;color:#152d60}
+.tu-v h2{margin:6px 0 6px;font:700 19px/1.3 Manrope,Inter,sans-serif;color:#152d60}
+.tu-v p{margin:0 0 16px;color:#3b4767;font-size:16px;line-height:1.55}
+.tu a.tu-bt{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:24px;background:#152d60;color:#fff;font-weight:700;font-size:15.5px;text-decoration:none}
+.tu a.tu-bt:hover{background:#27747b;color:#fff}
+.tu-bt:focus-visible{outline:3px solid #9691bc;outline-offset:3px}
+.tu-bt .i{width:18px;height:18px}
+.tu-mas{margin-top:40px}
+.tu-mas>h2{margin:0 0 16px;font:800 24px/1.2 Manrope,Inter,sans-serif;color:#152d60}
+.tu-lista{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.tu-lista .tu-v p{font-size:15px}
+.tu .tu-lista a.tu-bt{min-height:42px;padding:0 16px;font-size:14.5px;background:#fff;color:#152d60;box-shadow:inset 0 0 0 1.5px #152d60}
+.tu .tu-lista a.tu-bt:hover{background:#152d60;color:#fff}
+.tu-ayuda{margin:36px 0 0;text-align:center;color:#55667c;font-size:15px}
+.tu-ayuda a{color:#1d6066;font-weight:600}
+@media(max-width:860px){
+  .tu-in{padding:24px 16px 56px}
+  .tu-v1{grid-template-columns:minmax(0,1fr);gap:14px;padding:10px}
+  .tu-lista{grid-template-columns:minmax(0,1fr)}
+}

@@ -2,7 +2,8 @@
  * Correos automáticos y campañas del panel.
  *
  * Lo que no puede fallar:
- *  - todo nace apagado y nada sale sin que administración lo encienda o confirme;
+ *  - todo nace apagado y nada sale sin que administración lo encienda o confirme
+ *    (salvo «Completa tu perfil», que la dirección pidió dejar encendido: migración 313);
  *  - una campaña solo llega a quien autorizó novedades y no se dio de baja;
  *  - nadie recibe dos veces lo mismo ni dos campañas en 48 horas;
  *  - pausar detiene, y las quejas la pausan solas;
@@ -84,7 +85,9 @@ describe('correos del panel', () => {
     await vuelta();
     expect(deOpinion()).toHaveLength(0);
     const antesDe = (await a.get('/admin/correos')).data;
-    expect(antesDe.automaticos.map((x) => x.encendido)).toEqual([false, false, false, false]);
+    expect(Object.fromEntries(antesDe.automaticos.map((x) => [x.clave, x.encendido]))).toEqual({
+      'opinion-curso': false, 'clase-semana': false, 'campana-instituciones': false, 'correos-perfil': true, 'correos-equipo': false,
+    });
     expect(antesDe.automaticos.find((x) => x.clave === 'opinion-curso').personas).toBe(2);
 
     expect((await a.patch('/admin/correos/automaticos/opinion-curso', { encendido: true })).status).toBe(200);
