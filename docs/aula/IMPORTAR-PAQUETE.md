@@ -156,6 +156,18 @@ pasa sus asignaciones y queda archivado: lo mismo que «Importar paquete» y
 `<clave>@revision-N` en `aula_paquetes_sembrados`, con el error si falló).
 El avance de quien ya había empezado no pasa al curso nuevo.
 
+Los PDF de la empresa no van en el repositorio. El paquete los declara en
+`"archivos"` con `"opcional": true`, y `"buscar"` puede listar otros nombres
+con que se subieron. Al sembrar o al aplicar una revisión, la API busca esos
+archivos entre los que ya se subieron con «Importar paquete» para un curso de
+empresa con el mismo título, aunque ese curso ya esté archivado
+(`archivosYaSubidos` en `api/lib/aula/paquetes-sembrados.js`). Compara el
+nombre sin mayúsculas ni el « (1)» que agrega Drive, y si hay varias copias
+toma la última subida. Si no encuentra un archivo, deja por fuera el bloque
+que lo usa. En LIRATIDA® son los 9 PDF del material de campo: ficha técnica,
+fichas comerciales, ficha resumida, tríptico, diálogo de visita y las tres
+cartillas, cada uno dentro de las clases que lo usan.
+
 ## Empresas por dominio de correo
 
 Una empresa puede declarar los dominios de su correo corporativo (ficha

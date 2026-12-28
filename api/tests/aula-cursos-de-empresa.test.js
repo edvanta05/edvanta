@@ -242,7 +242,7 @@ describe('acceso por el dominio del correo', () => {
 });
 
 describe('revisión nueva de un paquete ya sembrado', () => {
-  it('se publica sola, reemplaza al curso anterior, conserva las asignaciones y se aplica una vez', async () => {
+  it('se publica sola con los PDF ya subidos, reemplaza al curso anterior, conserva las asignaciones y se aplica una vez', async () => {
     const dir = await mkdtemp(path.join(tmpdir(), 'revision-'));
     try {
       const paquete = JSON.parse(await readFile(path.join(DIR_PAQUETES, 'liratida-pharmarket.json'), 'utf8'));
@@ -252,6 +252,19 @@ describe('revisión nueva de un paquete ya sembrado', () => {
         "INSERT INTO aula_assignments (course_id, target_type, user_id, created_at) VALUES ($1, 'usuario', $2, NOW())",
         [curso.id, p.id],
       );
+      // El PDF que se subió con «Importar paquete» para el curso anterior.
+      const { rows: [archivo] } = await t.db.query(
+        `INSERT INTO aula_files (storage_key, original_name, mime_type, extension, size_bytes, received_bytes, purpose, status)
+         VALUES ('prueba/smpc.pdf', 'SmPC_Liratide (1).pdf', 'application/pdf', 'pdf', 10, 10, 'contenido', 'listo') RETURNING id`,
+      );
+      const { rows: [leccion] } = await t.db.query(
+        'SELECT id FROM aula_lessons WHERE course_id = $1 ORDER BY id LIMIT 1', [curso.id],
+      );
+      const { rows: [bloque] } = await t.db.query(
+        `INSERT INTO aula_lesson_blocks (lesson_id, type, sort_order, data) VALUES ($1, 'pdf', 99, $2) RETURNING id`,
+        [leccion.id, JSON.stringify({ fileId: Number(archivo.id), title: 'Ficha técnica', description: '' })],
+      );
+      await t.db.query('INSERT INTO aula_block_files (block_id, file_id, sort_order) VALUES ($1, $2, 0)', [bloque.id, archivo.id]);
       await writeFile(path.join(dir, 'liratida-pharmarket.json'), JSON.stringify({ ...paquete, revision: (paquete.revision || 1) + 1 }));
 
       const hechos = await sembrarPaquetes(t.db, { dir });
@@ -270,6 +283,18 @@ describe('revisión nueva de un paquete ya sembrado', () => {
         'SELECT target_type, user_id FROM aula_assignments WHERE course_id = $1 AND revoked_at IS NULL ORDER BY target_type', [nuevo.courseId],
       );
       expect(destinos.map((x) => x.target_type)).toEqual(['empresa', 'usuario']);
+      // El curso nuevo lleva ese PDF dentro de sus clases, con descarga.
+      const { rows: conPdf } = await t.db.query(
+        `SELECT l.title, b.allow_download FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
+          WHERE l.course_id = $1 AND b.type = 'pdf' AND (b.data->>'fileId')::bigint = $2 AND b.deleted_at IS NULL ORDER BY l.id`,
+        [nuevo.courseId, archivo.id],
+      );
+      expect(conPdf.map((x) => x.title)).toEqual([
+        'Perfil técnico de LIRATIDA® y reglas de comunicación del producto',
+        'Indicaciones aprobadas, contraindicaciones y poblaciones especiales',
+        'Inicio, titulación, seguimiento y criterios de suspensión',
+      ]);
+      expect(conPdf.every((x) => x.allow_download)).toBe(true);
       const { rows: [fila] } = await t.db.query("SELECT course_id FROM aula_paquetes_sembrados WHERE clave = 'liratida-pharmarket'");
       expect(Number(fila.course_id)).toBe(Number(nuevo.courseId));
 
