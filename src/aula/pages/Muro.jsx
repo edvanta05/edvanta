@@ -63,7 +63,7 @@ function TarjetaYo({ yo, racha }) {
               : `Tu racha de ${plural(racha.semanas, 'semana')} sigue si publicas esta semana.`}
         </p>
       )}
-      {!yo.perfilVisible && <Link className="lk" to="/aula/perfil">Activa tu perfil para que te encuentren<ArrowRight className="i" aria-hidden="true" /></Link>}
+      {(!yo.foto || !yo.titular) && <Link className="lk" to="/aula/perfil">Completa tu perfil para que te reconozcan<ArrowRight className="i" aria-hidden="true" /></Link>}
     </section>
   );
 }

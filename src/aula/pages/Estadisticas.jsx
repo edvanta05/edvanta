@@ -175,9 +175,9 @@ function Demografia({ d, titulo, quienes }) {
         </p>
       )}
       {listo && (soloOtras
-        ? <p className="rs-nota2">{ver === 'ciudades' ? 'Todavía no hay grupos de 3 o más personas de una misma ciudad con perfil visible.' : 'Todavía no hay grupos de 3 o más personas de una misma carrera.'}</p>
+        ? <p className="rs-nota2">{ver === 'ciudades' ? 'Todavía no hay grupos de 3 o más personas de una misma ciudad.' : 'Todavía no hay grupos de 3 o más personas de una misma carrera.'}</p>
         : <BarrasHorizontales color={COLOR.audiencia} filas={grupos.map((g) => ({ clave: g.clave, nombre: g.nombre, valor: g.n, texto: porcentaje(g.pct) }))} />)}
-      {listo && <p className="rs-nota2 rs-pie2">Grupos de 3 personas o más. {ver === 'ciudades' ? 'La ciudad cuenta solo de quien tiene su perfil visible.' : 'La carrera es la que cada persona eligió en su perfil.'}</p>}
+      {listo && <p className="rs-nota2 rs-pie2">Grupos de 3 personas o más. {ver === 'ciudades' ? 'La ciudad es la que cada persona puso en su perfil.' : 'La carrera es la que cada persona eligió en su perfil.'}</p>}
     </section>
   );
 }
@@ -368,7 +368,7 @@ function Seguidor({ p }) {
   const [sigo, setSigo] = useState(p.loSigo);
   const { ocupado, error, correr } = useAccion();
   const cambiar = () => correr(async () => { const r = await put(`/red/seguir/${p.id}`, { activo: !sigo }); setSigo(r.loSigo); });
-  const nombre = p.perfilVisible ? <Link to={`/aula/perfil/${p.id}?origen=seguidores`}>{p.nombre}</Link> : p.nombre;
+  const nombre = p.conPerfil ? <Link to={`/aula/perfil/${p.id}?origen=seguidores`}>{p.nombre}</Link> : p.nombre;
   return (
     <li>
       <Avatar iniciales={p.iniciales} foto={p.foto} tam={48} />
@@ -391,7 +391,7 @@ function Seguidores({ dias }) {
         if (!s.total) {
           return (
             <Vacio icono={Users} titulo="Todavía nadie te sigue" accion={<Link className="btn g" to="/aula/muro">Ir al muro</Link>}>
-              Quien te sigue ve primero lo que publicas. Lo que más seguidores trae: responder preguntas de colegas, publicar casos de tu práctica y tener tu perfil visible.
+              Quien te sigue ve primero lo que publicas. Lo que más seguidores trae: responder preguntas de colegas, publicar casos de tu práctica y tener tu perfil completo.
             </Vacio>
           );
         }
@@ -435,16 +435,6 @@ function Visitas({ dias }) {
         const origenes = s.origenes.map((o) => ({ clave: o.origen, nombre: ORIGEN_PERFIL[o.origen] || o.origen, valor: o.n, texto: entero(o.n) }));
         return (
           <div className="rs-tab">
-            {!s.perfilVisible && (
-              <section className="cd rs-aviso" aria-labelledby="rs-av-t">
-                <Eye className="i" aria-hidden="true" />
-                <div>
-                  <h2 id="rs-av-t">Tu perfil está oculto</h2>
-                  <p>Mientras esté oculto, nadie puede visitarlo ni seguirte desde él. Actívalo para que te encuentren colegas de tu área.</p>
-                </div>
-                <Link className="btn g" to="/aula/perfil">Mostrar mi perfil</Link>
-              </section>
-            )}
             <section className="cd" aria-labelledby="rs-vi-t">
               <div className="rs-ch"><div><h2 id="rs-vi-t">Visitas al perfil</h2><p>Cada persona cuenta una vez por día.</p></div></div>
               <dl className="rs-big2">

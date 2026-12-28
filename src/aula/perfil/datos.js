@@ -75,7 +75,6 @@ export function pasosDelPerfil(d) {
     { clave: 'aptitudes', texto: 'Tres aptitudes', hecho: d.aptitudes.length >= 3 },
     { clave: 'portada', texto: 'Portada', hecho: Boolean(p.portadaId || p.portadaLista) },
     { clave: 'ciudad', texto: 'Ciudad', hecho: Boolean(p.ciudad) },
-    { clave: 'visible', texto: 'Perfil visible para colegas', hecho: p.visible },
   ];
 }
 
