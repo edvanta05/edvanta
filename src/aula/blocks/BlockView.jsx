@@ -585,7 +585,7 @@ export function BlockView({ block, files, onMedia, startAt, modoAutoria, onAvanc
     case 'experiencia':
       return (
         <Suspense fallback={<div className="flex justify-center py-10"><Spinner /></div>}>
-          <ExperienciaDeClase data={data} idBase={`clase-${block.id}`} modoAutoria={Boolean(modoAutoria)} onAvance={onAvance} />
+          <ExperienciaDeClase data={data} permitirDescarga={Boolean(block.allowDownload)} idBase={`clase-${block.id}`} modoAutoria={Boolean(modoAutoria)} onAvance={onAvance} />
         </Suspense>
       );
     default:

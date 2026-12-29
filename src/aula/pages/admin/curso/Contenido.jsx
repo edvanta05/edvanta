@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from '../../../navegacion';
 import {
   ArrowDown, ArrowUp, Copy, FolderInput, Layers, Pencil, PlayCircle, Plus, Settings2, Timer, Trash2,
@@ -231,6 +231,8 @@ function LessonRow({ lesson, index, course, onEdit, onDuplicate, onMove, onDelet
   );
 }
 
+const ImportarClases = lazy(() => import('../../../blocks/ImportarClases'));
+
 export default function Contenido() {
   const { course, reload } = useCourse();
   const navigate = useNavigate();
@@ -327,6 +329,7 @@ export default function Contenido() {
                 {!archived && (
                   <ActionMenu label={`Acciones del módulo «${m.title}»`} items={[
                     { label: 'Editar', icon: Pencil, onSelect: () => setDialog({ kind: 'module', item: m }) },
+                    { label: 'Importar clases y guías', icon: FolderInput, onSelect: () => setDialog({ kind: 'importar', item: m }) },
                     { label: 'Duplicar', icon: Copy, hint: 'Con sus clases y bloques', onSelect: async () => {
                       try { await post(`/admin/modules/${m.id}/duplicate`, {}); reload(); toast.success('Módulo duplicado.'); } catch (err) { fail(err); }
                     } },
@@ -400,6 +403,11 @@ export default function Contenido() {
           toast.success(dialog.item ? 'Módulo actualizado.' : 'Módulo creado.');
         }}
       />
+      {dialog?.kind === 'importar' && !archived && (
+        <Suspense fallback={<p role="status">Preparando el importador…</p>}>
+          <ImportarClases modulo={dialog.item} cerrar={cambio => { setDialog(null); if (cambio) reload(); }} />
+        </Suspense>
+      )}
       <LessonModal
         open={dialog?.kind === 'lesson'}
         lesson={dialog?.item}

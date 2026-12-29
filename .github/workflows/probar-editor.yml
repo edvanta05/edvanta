@@ -1,0 +1,28 @@
+name: Validar editor de clases
+on:
+  push:
+    branches: [codex/editor-visual-de-clases]
+permissions:
+  contents: read
+concurrency:
+  group: pruebas-editor-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Validar sintaxis de la API
+        run: node --check api/lib/experiencia.js && node --check api/lib/aula/blocks.js
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Probar la edición y el importador
+        run: ./node_modules/.bin/vitest run src/__tests__/editor-de-clase.test.jsx
+      - name: Compilar la aplicación completa
+        if: ${{ !cancelled() }}
+        run: npm run build

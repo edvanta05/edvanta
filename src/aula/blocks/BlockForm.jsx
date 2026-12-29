@@ -20,7 +20,10 @@ import { BLOCK_ACCEPT, CALLOUT_TONES } from './meta';
 
 const ExperienciaDeClase = lazy(() => import('../../components/experiencia/ExperienciaDeClase'));
 
+const EditorDeClase = lazy(() => import('./EditorDeClase'));
+
 const DOWNLOADABLE = {
+  experiencia: d => d.secciones?.some(s => s.documento?.content?.some(n => n.type === 'material' && n.attrs?.fileId)),
   imagen: () => true,
   galeria: () => true,
   video: (d) => d.source === 'archivo',
@@ -115,6 +118,7 @@ export function validateBlock(type, d) {
       if (isBlank(d.html)) e.html = 'Escribe el contenido del recuadro.';
       break;
     case 'experiencia':
+      if (d.htmlPendiente) { e.json = 'Aplica o cancela el HTML antes de guardar.'; break; }
       try { leerExperiencia(d); } catch (err) { e.json = err.message; }
       break;
     default:
@@ -351,12 +355,25 @@ function CalloutForm({ value, onChange, errors }) {
   );
 }
 
-/**
- * La experiencia de clase se edita como JSON (estructura en
- * api/lib/experiencia.js). Se valida con la misma función del servidor
- * y se ve al lado tal como la verá el participante.
- */
-function ExperienciaForm({ value, onChange, errors }) {
+function ExperienciaForm(props) {
+  const [avanzado, alternar] = useState(false);
+  const d = props.value;
+  const visual = d?.gancho && Array.isArray(d.secciones) && d.secciones.length &&
+    d.secciones.every(s => Array.isArray(s?.parrafos)) && Array.isArray(d.objetivos) &&
+    Array.isArray(d.resumen) && Array.isArray(d.referencias);
+  return (
+    <div className="grid min-w-0 gap-3">
+      {visual && !avanzado
+        ? <Suspense fallback={<p>Abriendo editor…</p>}><EditorDeClase {...props} /></Suspense>
+        : <ExperienciaAvanzada {...props} />}
+      {visual && !d.htmlPendiente && <button type="button" className="justify-self-start text-sm underline" onClick={() => alternar(!avanzado)}>
+        {avanzado ? 'Volver al editor visual' : 'Estructura avanzada (JSON)'}
+      </button>}
+    </div>
+  );
+}
+
+function ExperienciaAvanzada({ value, onChange, errors }) {
   const [texto, setTexto] = useState(() => JSON.stringify(value || {}, null, 2));
   const [error, setError] = useState(null);
   const [vista, setVista] = useState(false);
@@ -421,7 +438,7 @@ export function BlockForm({ type, value, onChange, errors = {}, files, onFile, a
   if (!Form) return <p className="text-sm text-[var(--aula-muted)]">Este tipo de bloque no se puede editar todavía.</p>;
   return (
     <div className="flex flex-col gap-5">
-      <Form value={value} onChange={onChange} errors={errors} files={files} onFile={onFile} />
+      <Form value={value} onChange={onChange} errors={errors} files={files} onFile={onFile} allowDownload={allowDownload} />
       {canToggleDownload(type, value) && (
         <Toggle
           label="Permitir descarga"

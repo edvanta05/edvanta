@@ -14,7 +14,7 @@ import { many } from './db.js';
 import { badRequest, bool, id as idField, int, oneOf, str } from './http.js';
 import { FILE_TYPES } from './storage.js';
 import { htmlToText, richText, sanitizeRichText } from './richtext.js';
-import { ErrorDeExperiencia, leerExperiencia } from '../experiencia.js';
+import { archivosDeExperiencia, ErrorDeExperiencia, leerExperiencia } from '../experiencia.js';
 
 const IMAGE_EXT = ['png', 'jpg', 'jpeg', 'webp', 'gif'];
 const VIDEO_EXT = Object.keys(FILE_TYPES).filter((e) => FILE_TYPES[e].kind === 'video');
@@ -34,7 +34,7 @@ export const BLOCK_TYPES = {
   infografia: { label: 'Infografía', available: true, downloadable: true },
   enlace: { label: 'Enlace externo', available: true, downloadable: false },
   destacado: { label: 'Recuadro destacado', available: true, downloadable: false },
-  experiencia: { label: 'Experiencia de clase', available: true, downloadable: false },
+  experiencia: { label: 'Experiencia de clase', available: true, downloadable: true },
   actividad: { label: 'Actividad', available: false, downloadable: false },
   quiz: { label: 'Evaluación', available: false, downloadable: false },
   foro: { label: 'Foro', available: false, downloadable: false },
@@ -286,7 +286,10 @@ const READERS = {
   // La clase completa como datos (api/lib/experiencia.js).
   experiencia(d) {
     try {
-      return { data: leerExperiencia(d), files: [] };
+      const data = leerExperiencia(d);
+      const files = archivosDeExperiencia(data).map((r, i) =>
+        fileRef(r.fileId, `secciones.recurso.${i}`, r.titulo, r.tipo === 'pdf' ? ['pdf'] : IMAGE_EXT));
+      return { data, files };
     } catch (e) {
       if (e instanceof ErrorDeExperiencia) throw badRequest(e.message, { field: e.field });
       throw e;
@@ -336,6 +339,7 @@ export async function assertBlockFiles(db, files) {
 export function blockFileIds(type, data) {
   const d = obj(data);
   switch (type) {
+    case 'experiencia': return archivosDeExperiencia(d).map(r => r.fileId);
     case 'imagen':
     case 'audio':
     case 'pdf':
