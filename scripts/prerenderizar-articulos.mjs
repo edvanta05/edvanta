@@ -30,6 +30,8 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
 import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
+import { htmlDeDescargo } from '../src/lib/salud/normasPacientes.js';
+import { esContenidoDeSalud } from '../src/lib/seo/indexabilidad.js';
 import { htmlDeRelacionado, mezclarArticulos, publicado, urlDeMedio } from './lib/contenido-studio.mjs';
 import { formulaMathML } from '../api/lib/estudio/formula.js';
 import { htmlDeDocumento } from '../api/lib/estudio/html.js';
@@ -216,6 +218,7 @@ for (const art of articulos) {
     <p><a href="${esAutoraKarla(art) ? '/autores/karla-hernandez' : '/equipo-editorial'}">${esc(autor)}</a>${art.revisor ? ` · Revisado por ${art.revisorUrl ? `<a href="${esc(art.revisorUrl)}" rel="noopener">${esc(art.revisor)}</a>` : esc(art.revisor)}${tieneRevisionClinica(art) ? ` el ${esc(fecha(art.reviewedAt || art.reviewed_at || art.fechaRevision))}` : ' · fecha de revisión pendiente'}` : ''} · Actualizado el ${esc(fecha(art.updated || art.date))}</p>
     ${art.studio ? `${htmlDeDocumento(art.studio.doc, { medio: urlDeMedio, formula: formulaMathML, referencias: art.studio.referencias })}${htmlDeRelacionado(enStudio.get(art.slug), art.studio.relacionados)}` : `<div class="ed-prose">${markdownAHtml(limpiarMarkdown(md))}</div>`}
     ${comunidad ? `<section><h2>Grupo de apoyo de ${esc(cortoDeComunidad(comunidad))}</h2><p>Grupo de apoyo gratis por WhatsApp para ${esc(paraDeComunidad(comunidad))} y sus cuidadores.</p><p>${esc(comunidad.intro[0])}</p><ul>${comunidad.queEncuentras.map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p><a href="${esc(comunidad.ruta)}">Grupo de apoyo de ${esc(cortoDeComunidad(comunidad))}</a> · <a href="${esc(comunidad.whatsapp)}">Entrar por WhatsApp</a>${comunidad.curso ? ` · <a href="${esc(comunidad.curso.ruta)}">Curso: ${esc(comunidad.curso.nombre)}</a>` : ''}${comunidad.guiaPro ? ` · <a href="${esc(comunidad.guiaPro.ruta)}">Guía: ${esc(comunidad.guiaPro.nombre)}</a>` : ''}${comunidad.guia?.publico === 'pacientes' ? ` · <a href="${esc(comunidad.guia.ruta)}">Guía para pacientes: ${esc(comunidad.guia.nombre)}</a>` : ''}</p><p>Contenido educativo. No diagnostica ni prescribe.</p></section>` : ''}
+    ${esContenidoDeSalud(art) ? htmlDeDescargo() : ''}
     ${guiaArt ? `<aside><p>Guía recomendada: <a href="/guia/${esc(guiaArt.slug)}">${esc(guiaArt.titulo)}</a></p></aside>` : ''}
     ${htmlDeSerie(serie)}
     ${examen ? `<section><h2>Practica lo que acabas de leer</h2><p><a href="${esc(examen.ruta)}">${esc(examen.titulo)}</a>: ${esc(examen.descripcion)}</p><p>${examen.preguntas.length} preguntas con corrección y explicación. Sin registro.</p></section>` : ''}

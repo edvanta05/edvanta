@@ -68,7 +68,7 @@ export const legalDocs = {
       { h: 'Contenido educativo', p: 'Toda la información de Feliz Sin Tiroides®, AtenFarmaClinic y las marcas asociadas tiene fines exclusivamente educativos e informativos. No constituye consejo médico, diagnóstico ni tratamiento.' },
       { h: 'No reemplaza a tu profesional de salud', p: 'El contenido no sustituye la consulta, evaluación, diagnóstico ni tratamiento de un médico o profesional de salud calificado. Cada caso es individual y debe ser valorado de forma personalizada.' },
       { h: 'Sobre tu medicación', p: 'No inicies, suspendas ni modifiques ninguna medicación (incluida la levotiroxina) sin la indicación expresa de tu médico tratante.' },
-      { h: 'En caso de urgencia', p: 'Si presentas una urgencia o síntomas de alarma, acude de inmediato a tu servicio de salud o línea de emergencias.' },
+      { h: 'En caso de urgencia', p: 'Si presentas una urgencia o síntomas de alarma, ve al servicio de urgencias más cercano o, en Colombia, llama a la línea 123. Si piensas en hacerte daño, llama a la línea 106, a cualquier hora.' },
       { h: 'Responsabilidad', p: 'El uso de la información aquí publicada es responsabilidad de cada persona. La autora no se hace responsable por decisiones tomadas con base en este contenido sin la debida supervisión profesional.' },
     ],
   },

@@ -18,3 +18,7 @@ Para cada afirmación del expediente, abre la fuente alrededor de la cita (`--te
 Clasifica cada hallazgo: **grave** (puede hacer daño o es falso), **impreciso** (matiz perdido) o **menor**. Corrige tú mismo en los dos archivos los graves y los imprecisos cuya fuente sea clara, y vuelve a correr el verificador. Lo que dependa de criterio clínico se deja escrito para Karla en `discrepancias`.
 
 Informa la lista de hallazgos con su cita, qué corregiste y qué queda para Karla. Si no encontraste nada grave, dilo sin adornos.
+
+## Normas en código
+
+Antes de entregar una página para pacientes, cumple `docs/pacientes/NORMAS-DE-CONTENIDO.md`. Las reglas viven en `src/lib/salud/normasPacientes.js` y las prueba `npx vitest run src/__tests__/normas-pacientes.test.jsx`. Si una regla se dispara, se corrige el texto, no la regla.

@@ -14,6 +14,7 @@
  * ============================================================
  */
 
+import { htmlDeDescargo } from '../../src/lib/salud/normasPacientes.js';
 import { partesDeTexto, titulosDe } from '../../src/lib/enfermedades/texto.js';
 
 export const esc = (t) => String(t ?? '')
@@ -426,7 +427,7 @@ export function contenidoEnfermedad(e, { guias = [], articulos = [], pregunta = 
     seccion('Preguntas frecuentes', (e.faqs || []).filter((x) => x && x.q && x.a).map((x) => `<h3>${esc(x.q)}</h3>${parrafo(x.a)}`).join('')),
     seccion('Fuentes', e.fuentes?.length ? `<ol>${e.fuentes.map((x, n) => `<li id="fuente-${n + 1}">${esc(x.texto)} <a href="${esc(x.url)}">Ver la fuente</a></li>`).join('')}</ol>` : ''),
     revision,
-    '<p><strong>Descargo:</strong> esta información es educativa y no sustituye la consulta, el diagnóstico ni el tratamiento de un profesional de salud. <a href="/descargo-medico">Ver descargo médico</a></p>',
+    htmlDeDescargo(),
   ].join('');
 }
 

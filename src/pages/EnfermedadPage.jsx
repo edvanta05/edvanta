@@ -19,6 +19,7 @@ import RelacionadoDeFicha from '../components/studio/RelacionadoDeFicha';
 import { tituloDeEnfermedad } from '../lib/seo/titulos';
 import ConFuentes from '../components/enfermedades/ConFuentes';
 import { sinMarcas, titulosDe } from '../lib/enfermedades/texto';
+import { URGENCIA_CORTA } from '../lib/salud/normasPacientes';
 
 // La pregunta de la introducción, con su artículo y sus mayúsculas: no
 // todas las páginas son «el …» (la tiroiditis, los nódulos, la levotiroxina).
@@ -161,10 +162,10 @@ export default function EnfermedadPage({ slug: propSlug }) {
                     {(x.parrafos || []).map((p) => <p key={p}><ConFuentes texto={p} /></p>)}
                     {x.puntos?.length > 0 && <ul className="practi-puntos">{x.puntos.map((p) => <li key={p}><ConFuentes texto={p} /></li>)}</ul>}
                     {x.tabla && (
-                      <div className="practi-tabla" tabIndex={0} role="region" aria-label={x.titulo}>
-                        <table>
-                          <thead><tr>{x.tabla.columnas.map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
-                          <tbody>{x.tabla.filas.map((f) => <tr key={f[0]}>{f.map((c, i) => <td key={i}><ConFuentes texto={c} /></td>)}</tr>)}</tbody>
+                      <div className="practi-tabla practi-tabla-filas">
+                        <table role="table" aria-label={x.titulo}>
+                          <thead role="rowgroup"><tr role="row">{x.tabla.columnas.map((c) => <th key={c} role="columnheader" scope="col">{c}</th>)}</tr></thead>
+                          <tbody role="rowgroup">{x.tabla.filas.map((f) => <tr key={f[0]} role="row">{f.map((c, i) => <td key={i} role="cell" data-columna={x.tabla.columnas[i]}><ConFuentes texto={c} /></td>)}</tr>)}</tbody>
                         </table>
                       </div>
                     )}
@@ -182,7 +183,7 @@ export default function EnfermedadPage({ slug: propSlug }) {
                 </section>
                 <section className="practi-caja practi-caja--ojo">
                   <h3><ShieldAlert className="i" aria-hidden="true" />Descargo de responsabilidad médica</h3>
-                  <p>Esta información es educativa y no sustituye la consulta, diagnóstico ni tratamiento de tu médico o profesional de salud. No suspendas ni modifiques tu medicación sin indicación profesional. Ante una urgencia, acude a tu servicio de salud.</p>
+                  <p>Esta información es educativa y no sustituye la consulta, diagnóstico ni tratamiento de tu médico o profesional de salud. No suspendas ni modifiques tu medicación sin indicación profesional. {URGENCIA_CORTA}</p>
                 </section>
               </aside>
             </div>

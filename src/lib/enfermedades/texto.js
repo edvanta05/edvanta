@@ -44,3 +44,12 @@ export function conTextoCurado(base, curada, revision) {
   const { cambios: _interno, ...visible } = curada;
   return { ...base, ...visible, seo: { ...base.seo, ...curada.seo }, ...revision };
 }
+
+/** Una comunidad con sus señales de alarma y su herramienta revisadas. La misma regla de conTextoCurado. */
+export function comunidadConCurado(base, curada, revision) {
+  if (!curada || !revision?.reviewedAt) return base;
+  const { alarma, noEs, herramienta, fuentes } = curada;
+  // La herramienta también sale dentro de los artículos, donde no está la lista de fuentes: va sin [n].
+  const limpia = herramienta && JSON.parse(JSON.stringify(herramienta), (_, v) => (typeof v === 'string' ? sinMarcas(v) : v));
+  return { ...base, alarma, fuentes, ...(noEs ? { noEs } : {}), ...(limpia ? { herramienta: { ...base.herramienta, ...limpia } } : {}), ...revision };
+}

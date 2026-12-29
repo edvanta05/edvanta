@@ -16,3 +16,7 @@ Lee primero `docs/CALIDAD-CONTENIDO-SALUD.md`. Ahí están el formato, el tono y
 Una cita que existe pero no dice lo que escribiste es el peor error posible: el verificador automático no lo ve y el paciente tampoco. Relee cada par texto-cita antes de entregar.
 
 No toques `revisionClinica.js`, no quites `noindex` y no hagas commit.
+
+## Normas en código
+
+Antes de entregar una página para pacientes, cumple `docs/pacientes/NORMAS-DE-CONTENIDO.md`. Las reglas viven en `src/lib/salud/normasPacientes.js` y las prueba `npx vitest run src/__tests__/normas-pacientes.test.jsx`. Si una regla se dispara, se corrige el texto, no la regla.

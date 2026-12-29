@@ -149,7 +149,7 @@ function leerMd(archivo) {
 async function revisar(slug) {
   const exp = JSON.parse(readFileSync(path.join(DIR, `${slug}.json`), 'utf8'));
   const md = exp.pagina ? leerMd(path.join(RAIZ, exp.pagina)) : null;
-  const pagina = md || (await import(pathToFileURL(path.join(RAIZ, 'src', 'data', 'enfermedadesCuradas', `${slug}.js`)).href)).default;
+  const pagina = md || (await import(pathToFileURL(path.join(RAIZ, exp.modulo || `src/data/enfermedadesCuradas/${slug}.js`)).href)).default;
   const fallas = []; const avisos = [];
   // Texto que ve el lector: sin las fuentes, los enlaces ni las notas internas.
   const { fuentes, seo, cambios, slug: _s, ...visible } = pagina;
@@ -196,8 +196,10 @@ async function revisar(slug) {
   const vigentes = exp.fuentes.filter((f) => hoy - f.anio <= (VIGENCIA[f.tipo] ?? 0)).length / (exp.fuentes.length || 1);
   const puntaje = Math.round((halladas / total) * 50 + (media / 5) * 30 + vigentes * 20);
   const mayor = Math.max(...usos.values()) / total;
-  if (exp.fuentes.length < 4) fallas.push(`solo ${exp.fuentes.length} fuentes (mínimo 4)`);
-  if (mayor > 0.6) fallas.push(`el ${Math.round(mayor * 100)} % de las afirmaciones sale de una sola fuente (máximo 60 %)`);
+  // Un bloque corto (las señales de una comunidad, `modulo`) no necesita las fuentes de una página entera.
+  const [minFuentes, maxDeUna] = exp.modulo ? [2, 0.75] : [4, 0.6];
+  if (exp.fuentes.length < minFuentes) fallas.push(`solo ${exp.fuentes.length} fuentes (mínimo ${minFuentes})`);
+  if (mayor > maxDeUna) fallas.push(`el ${Math.round(mayor * 100)} % de las afirmaciones sale de una sola fuente (máximo ${maxDeUna * 100} %)`);
   for (const f of exp.fuentes) if (!usos.has(f.id)) fallas.push(`la fuente [${f.id}] no respalda ninguna afirmación: quítala`);
   if (puntaje < MINIMO) fallas.push(`puntaje ${puntaje}, mínimo ${MINIMO}`);
   if (exp.discrepancias?.length) avisos.push(`${exp.discrepancias.length} discrepancias entre fuentes anotadas para Karla`);

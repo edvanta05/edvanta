@@ -3,6 +3,8 @@ import path from 'node:path';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, render, screen, within } from '@testing-library/react';
 import { MemoryRouter, Route, Routes } from 'react-router-dom';
+import { AuthProvider } from '../context/AuthContext';
+import { CartProvider } from '../context/CartContext';
 import { enfermedades, getEnfermedad } from '../data/enfermedades';
 import { CURADAS } from '../data/enfermedadesCuradas';
 import { REVISION_CURADAS } from '../data/revisionClinica';
@@ -13,7 +15,8 @@ const DIR = path.resolve('src/data/enfermedadesCuradas');
 const slugs = readdirSync(DIR).filter((f) => f.endsWith('.js') && f !== 'index.js').map((f) => f.slice(0, -3));
 const cargadas = await Promise.all(slugs.map(async (s) => (await import(`../data/enfermedadesCuradas/${s}.js`)).default));
 const REVISION = { revisor: 'Karla Hernández, Química Farmacéutica', reviewedAt: '2099-01-01' };
-const cadenas = (v) => (typeof v === 'string' ? [v] : v && typeof v === 'object' ? Object.values(v).flatMap(cadenas) : []);
+/** Los textos del archivo; `link` e `icon` son destinos, no se leen en pantalla. */
+const cadenas = (v) => (typeof v === 'string' ? [v] : v && typeof v === 'object' ? Object.entries(v).filter(([k]) => k !== 'link' && k !== 'icon').flatMap(([, x]) => cadenas(x)) : []);
 const articulos = new Set(readdirSync(path.resolve('public/articulos/articulos_edvanta'), { recursive: true }).filter((f) => f.endsWith('.md')).map((f) => path.basename(f, '.md')));
 
 let actual;
@@ -59,7 +62,7 @@ describe('páginas de enfermedades con fuentes', () => {
   it.each(cargadas.map((c) => [c.slug, c]))('%s: la página y el HTML estático muestran lo mismo', async (slug, c) => {
     const { default: EnfermedadPage } = await import('../pages/EnfermedadPage');
     actual = conTextoCurado(getEnfermedad(slug), c, REVISION);
-    render(<MemoryRouter initialEntries={[`/enfermedades/${slug}`]}><Routes><Route path="/enfermedades/:slug" element={<EnfermedadPage />} /></Routes></MemoryRouter>);
+    render(<AuthProvider><CartProvider><MemoryRouter initialEntries={[`/enfermedades/${slug}`]}><Routes><Route path="/enfermedades/:slug" element={<EnfermedadPage />} /></Routes></MemoryRouter></CartProvider></AuthProvider>);
     const main = screen.getByRole('main');
     const html = document.createElement('div');
     html.innerHTML = contenidoEnfermedad(actual, {});
@@ -68,7 +71,7 @@ describe('páginas de enfermedades con fuentes', () => {
     for (const t of cadenas(visible)) {
       const esperado = partesDeTexto(t).map((p) => (p.cita ? `[${p.cita}]` : p.texto)).join('').replace(/\s+/g, ' ').trim();
       expect(corrido(main), t).toContain(esperado);
-      if (t !== c.heroText) expect(corrido(html), t).toContain(esperado);
+      if (t !== c.heroText && t !== c.heroTitle) expect(corrido(html), t).toContain(esperado);
     }
     expect(within(main).getByRole('heading', { name: 'Fuentes' })).toBeTruthy();
     expect(main.querySelectorAll('.practi-fuentes li')).toHaveLength(fuentes.length);

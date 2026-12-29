@@ -763,6 +763,9 @@ export const REVISION_ENFERMEDADES = Object.fromEntries([
  */
 export const REVISION_CURADAS = {};
 
+/** Señales de alarma y herramientas de cada comunidad (src/data/comunidadesCuradas/). La misma regla. */
+export const REVISION_COMUNIDADES = {};
+
 /**
  * Vademécum (src/data/vademecum/): grupos terapéuticos y monografías de
  * medicamentos. Mismas reglas: una línea por página, solo después de que

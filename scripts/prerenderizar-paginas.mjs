@@ -23,6 +23,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
+import { htmlDeAviso } from '../src/lib/salud/normasPacientes.js';
+import { ebookEsDePacientes, guiaEsDePacientes, llevaAvisoEnElPie } from '../src/lib/salud/paginasDeSalud.js';
 import { faqDeTextoDePortada, htmlDeTextoDePortada, textoDePortada } from '../src/data/edvanta/textosDePortada.js';
 import { GRUPOS, fechaDeFuentes } from './lib/fecha-de-fuentes.mjs';
 import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
@@ -76,7 +78,7 @@ const esc = (t) => String(t ?? '')
  * alternos { hreflang: ruta } de las versiones en otros idiomas; la propia
  *          página se agrega sola con su idioma.
  */
-function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edvanta.png`, jsonLd = [], cuerpo = '', robots = null, idioma = null, alternos = null, precargas = '' }) {
+function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edvanta.png`, jsonLd = [], cuerpo = '', robots = null, idioma = null, alternos = null, precargas = '', deSalud = false }) {
   // Nada sale de aquí pasado de largo: 60 y 155 caracteres (23-dic-2026).
   const t = esc(tituloCorto(titulo));
   const d = esc(recortarDescripcion(descripcion));
@@ -120,7 +122,11 @@ function pagina({ titulo, descripcion, canonical, imagen = `${SITIO}/img/og-edva
   const scripts = todos.map((j) => `    <script type="application/ld+json" data-prerender>${JSON.stringify(j).replaceAll('</', '<\\/')}</script>`).join('\n');
   if (scripts) html = html.replace('</head>', `${scripts}\n  </head>`);
   const portada = htmlDeTextoDePortada(texto);
-  if (cuerpo || portada) html = conContenidoEstatico(html, `${cuerpo}${portada}`);
+  // El aviso de salud, el mismo que pinta <AvisoDeSalud />.
+  const aviso = cuerpo && (deSalud || llevaAvisoEnElPie(ruta)) ? htmlDeAviso() : '';
+  const fin = cuerpo.lastIndexOf('</main>');
+  const conAviso = fin < 0 ? `${cuerpo}${aviso}` : `${cuerpo.slice(0, fin)}${aviso}${cuerpo.slice(fin)}`;
+  if (cuerpo || portada) html = conContenidoEstatico(html, `${conAviso}${portada}`);
   return html;
 }
 
@@ -205,6 +211,7 @@ for (const h of HERRAMIENTAS) {
         },
         migas([['Inicio', `${SITIO}/`], ['Ebooks', `${SITIO}/ebooks`], [nombre(e), canonical]]),
       ],
+      deSalud: ebookEsDePacientes(e),
       cuerpo: `<main><p>${esc(e.edicion)} · ${esc(c.nombre)}${e.volumen ? ` · Volumen ${e.volumen.n} de ${e.volumen.de}` : ''}</p><h1>${esc(e.titulo)}</h1>${e.subtitulo ? `<p>${esc(e.subtitulo)}</p>` : ''}`
         + `<p>Para ${esc(PUBLICO[e.publico])}. ${esc(e.descripcion)}</p><p><strong>${pesos(e.precio)} ${esc(e.moneda || 'COP')}</strong> · ebook en PDF · ${e.paginas} páginas. Pago con Mercado Pago; el PDF llega al correo al aprobarse el pago.</p>`
         + `<h2>Índice</h2>${indice}`
@@ -363,6 +370,7 @@ for (const g of GUIAS_VENTA) {
       faqDeGuia(g),
       migas([['Inicio', `${SITIO}/`], [marca.nombre, `${SITIO}${marca.inicio}`], [g.titulo, canonical]]),
     ],
+    deSalud: guiaEsDePacientes(g),
     cuerpo: `<main><h1>${esc(g.h1)}</h1><p>${esc(g.bajada)}</p><h2>¿Te pasa esto?</h2><ul>${g.dolores.map((d) => `<li>${esc(d)}</li>`).join('')}</ul><h2>Al terminar podrás</h2><ul>${g.logros.map((l) => `<li>${esc(l)}</li>`).join('')}</ul>${g.incluye ? `<h2>Qué incluye</h2>${g.incluye.map(([b, it]) => `<h3>${esc(b)}</h3><ul>${it.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>`).join('')}` : ''}<h2>Para quién es</h2><ul>${g.paraQuien.map((p) => `<li>${esc(p)}</li>`).join('')}</ul><p>Formato: ${esc(g.formato)}.</p>${precioVisible(datosDeGuia(g, { canonical, sitio: SITIO }).offers)}<p><a href="${esc(g.venta || g.pago)}">Ver en Hotmart</a></p>${marca.autora ? `<h2>Quién la escribió</h2><p>${esc(marca.autora)}</p>` : ''}${seo ? `<h2>${esCurso(g) ? 'El curso' : 'La guía'}, en pocas palabras</h2><p>${esc(seo.respuesta)}</p>` : ''}${lecturas.length ? `<h3>Empieza gratis: artículos sobre este tema</h3><ul>${lecturas.map((a) => `<li><a href="/articulos/${a.slug}">${esc(a.title)}</a></li>`).join('')}</ul>` : ''}<h2>Preguntas frecuentes</h2>${preguntas.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}${guiasRelacionadas(g, 4).length ? `<h2>Otras guías</h2><ul>${guiasRelacionadas(g, 4).map((r) => `<li><a href="/guia/${r.slug}">${esc(r.titulo)}</a></li>`).join('')}</ul>` : ''}<p><a href="/guias">Ver todas las guías</a></p></main>`,
   }));
   enSitemap.push({ ruta: `/guia/${g.slug}`, prioridad: '0.8' });

@@ -24,6 +24,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { ArrowRight, AtSign, Mail, MessageCircle, Share2, Users } from 'lucide-react';
 import { waLink } from '../../config/links';
 import { trackEvent } from '../../utils/analytics';
+import { llevaAvisoEnElPie } from '../../lib/salud/paginasDeSalud';
 import SiteHeader from './SiteHeader';
 import SiteFooter from './SiteFooter';
 import '../../styles/edvanta-programas.css';
@@ -134,7 +135,9 @@ export function PieDePrograma({ programa, id, aviso, alContactar }) {
   // Las secciones ya están en la barra: aquí solo lo que no se ve en ella.
   const enBarra = new Set([...programa.enlaces.map((l) => l.to), programa.accion?.to]);
   const otros = pie.enlaces.filter((l) => !enBarra.has(l.to));
-  const textoDelAviso = aviso || pie.aviso;
+  // En las páginas de salud el aviso completo lo pone el pie (AvisoDeSalud).
+  const { pathname } = useLocation();
+  const textoDelAviso = llevaAvisoEnElPie(pathname) ? null : aviso || pie.aviso;
 
   return (
     <>

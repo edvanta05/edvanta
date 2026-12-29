@@ -70,6 +70,7 @@ export const BRASIL_GUIAS = [
     categoria: 'Saúde da tireoide',
     resumo: 'Horário, água, café, alimentos, cálcio, ferro e perguntas para levar à consulta.',
     paraQuem: 'Pessoas que usam levotiroxina e seus cuidadores',
+    paraPacientes: true,
     origem: '/guia/levotiroxina-sin-sorpresas',
   },
   {

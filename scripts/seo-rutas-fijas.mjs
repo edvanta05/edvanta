@@ -1,4 +1,6 @@
 import { ESCUELAS } from '../src/data/edvanta/escuelas.js';
+import { sinMarcas } from '../src/lib/enfermedades/texto.js';
+import { URGENCIA_CORTA } from '../src/lib/salud/normasPacientes.js';
 import { HERRAMIENTAS } from '../src/data/edvanta/herramientas.js';
 import { AREAS_CAPACITACION } from '../src/data/edvanta/capacitacion.js';
 import { PAQUETES } from '../src/data/edvanta/servicios.js';
@@ -121,7 +123,8 @@ const contenidoComunidad = (c) => {
   return `<section><p><strong>Grupo de apoyo gratis por WhatsApp para ${paraDeComunidad(c)}.</strong></p>${c.intro.map((t) => `<p>${t}</p>`).join('')}</section>
 <section><h2>Qué encontrarás</h2><ul>${c.queEncuentras.map((t) => `<li>${t}</li>`).join('')}</ul></section>
 ${(DIFICULTADES[c.slug] || []).length ? `<section><h2>Temas que se conversan en el grupo</h2><ul>${DIFICULTADES[c.slug].map(([, t]) => `<li>${t}</li>`).join('')}</ul></section>` : ''}
-<section><h2>Reglas del grupo</h2><ol>${c.reglas.map((t) => `<li>${t}</li>`).join('')}</ol><p>${c.noEs}</p></section>
+${c.alarma ? `<section><h2>Cuándo pedir ayuda</h2><h3>Ve a urgencias o llama a la línea 123</h3><ul>${c.alarma.urgencias.map((t) => `<li>${sinMarcas(t)}</li>`).join('')}</ul><h3>Llama hoy a tu equipo de salud</h3><ul>${c.alarma.hoy.map((t) => `<li>${sinMarcas(t)}</li>`).join('')}</ul></section><section><h2>Fuentes</h2><p>Revisado por Karla Hernández, química farmacéutica, el ${c.reviewedAt}.</p><ol>${c.fuentes.map((f) => `<li>${f.texto} <a href="${f.url}">Ver la fuente</a></li>`).join('')}</ol></section>
+` : ''}<section><h2>Reglas del grupo</h2><ol>${c.reglas.map((t) => `<li>${t}</li>`).join('')}</ol><p>${c.noEs}</p><p>${URGENCIA_CORTA}</p></section>
 ${articulos ? `<section><h2>Artículos para empezar</h2><ul>${articulos}</ul></section>` : ''}
 ${htmlDeArticulos(TITULO_GUIAS_COMUNIDAD, articulosDeComunidad(c.slug, ARTICULOS), TEXTO_GUIAS_COMUNIDAD)}
 <section><h2>Cómo entrar al grupo de apoyo</h2><p>${c.grupoWhatsapp

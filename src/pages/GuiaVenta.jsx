@@ -32,6 +32,8 @@ import { PRECIOS_GUIAS } from '../data/preciosGuias';
 import { enviarSolicitud } from '../lib/solicitudes';
 import { trackEvent } from '../utils/analytics';
 import { conOrigen } from '../lib/hotmart';
+import { guiaEsDePacientes } from '../lib/salud/paginasDeSalud';
+import AvisoDeSalud from '../components/salud/AvisoDeSalud';
 import { updatePageSeo } from '../utils/seo';
 import { useFicha } from '../lib/contenidoStudio';
 import { esPortadaFinal, portadaChica } from '../data/portadas';
@@ -376,6 +378,7 @@ export default function GuiaVenta() {
           )}
         </Pg>
       </main>
+      {guiaEsDePacientes(guia) && <AvisoDeSalud siempre />}
       <SiteFooter />
 
       {/* En el celular, la compra siempre a mano. */}
