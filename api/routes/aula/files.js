@@ -1,6 +1,7 @@
 import express from 'express';
 import { fileAccess, requireCourseTeacher, requireOpenEnrollment } from '../../lib/aula/access.js';
 import { one } from '../../lib/aula/db.js';
+import { permisosDe } from '../../lib/aula/studio/permisos.js';
 import { miembro } from '../../lib/aula/salas.js';
 import {
   AulaError, badRequest, conflict, forbidden, id as idField, notFound, oneOf, route, str,
@@ -14,9 +15,12 @@ const ADMIN_PURPOSES = ['contenido', 'recurso', 'material', 'logo', 'portada', '
 const DOCENTE_PURPOSES = ['recurso', 'entrega', 'sala', 'muro', 'perfil'];
 const PARTICIPANT_PURPOSES = ['entrega', 'foro', 'sala', 'muro', 'perfil'];
 const STALE_UPLOAD_MS = 24 * 60 * 60 * 1000;
-const purposesFor = (user) => (user.role === 'admin'
-  ? ADMIN_PURPOSES
-  : user.role === 'docente' ? DOCENTE_PURPOSES : PARTICIPANT_PURPOSES);
+/** Quien edita en Studio sin administrar el aula también sube «contenido». */
+async function purposesFor(db, user) {
+  if (user.role === 'admin') return ADMIN_PURPOSES;
+  const propios = user.role === 'docente' ? DOCENTE_PURPOSES : PARTICIPANT_PURPOSES;
+  return (await permisosDe(db, user))?.permisos.has('medios.editar') ? ['contenido', ...propios] : propios;
+}
 
 function publicUpload(row) {
   return {
@@ -93,8 +97,8 @@ export function uploadsRouter({ storage }) {
 
   // Consulta las reglas antes de elegir el archivo (formatos y tamaños).
   router.post('/rules', route(async (req, res) => {
-    const { user } = req.aula;
-    const allowed = purposesFor(user);
+    const { db, user } = req.aula;
+    const allowed = await purposesFor(db, user);
     const purpose = oneOf(req.body?.purpose, 'purpose', 'El tipo de subida', allowed);
     const limits = await contextLimits(req, purpose);
     res.json(uploadRules(purpose, limits));
@@ -102,7 +106,7 @@ export function uploadsRouter({ storage }) {
 
   router.post('/', route(async (req, res) => {
     const { db, user, now } = req.aula;
-    const allowed = purposesFor(user);
+    const allowed = await purposesFor(db, user);
     const purpose = oneOf(req.body?.purpose, 'purpose', 'El tipo de subida', allowed);
     const filename = safeOriginalName(str(req.body?.filename, 'filename', 'El nombre del archivo', { max: 255 }));
     const limits = await contextLimits(req, purpose);

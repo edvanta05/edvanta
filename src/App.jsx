@@ -55,6 +55,7 @@ const CasosClinicosIndex = lazy(() => import('./pages/CasosClinicosIndex'));
 const CasoClinicoPagina = lazy(() => import('./pages/CasoClinicoPagina'));
 const EnfermedadPage = lazy(() => import('./pages/EnfermedadPage'));
 const AcademiaIndex = lazy(() => import('./pages/AcademiaIndex'));
+const StudioApp = lazy(() => import('./studio/StudioApp'))
 const AulaApp = lazy(() => import('./aula/AulaApp'));
 const AcademiaCurso = lazy(() => import('./pages/AcademiaCurso'));
 const AcademiaClase = lazy(() => import('./pages/AcademiaClase'));
@@ -181,7 +182,7 @@ function RedirigeA({ to }) {
  */
 function StoreGlobals() {
   const { pathname } = useLocation();
-  if (['/aula', '/campus'].some((b) => pathname === b || pathname.startsWith(`${b}/`)) || pathname === '/br' || pathname.startsWith('/br/')) return null;
+  if (['/aula', '/campus', '/studio'].some((b) => pathname === b || pathname.startsWith(`${b}/`)) || pathname === '/br' || pathname.startsWith('/br/')) return null;
   // El carrito es una página (/carrito) y muestra sus propios resultados.
   if (pathname === '/carrito' || pathname.startsWith('/carrito/')) return null;
   return (
@@ -200,7 +201,7 @@ function StoreGlobals() {
  * sola paleta, letra y botones (.edvanta-theme).
  */
 const APLICACIONES = [
-  '/fst-app', '/mi-espacio', '/vida-360', '/aula', '/campus',
+  '/fst-app', '/mi-espacio', '/vida-360', '/aula', '/campus', '/studio',
   '/vida-360-pro/workspace', '/atenfarmaclinic/workspace',
 ];
 
@@ -329,6 +330,8 @@ export default function App() {
             profesional que estudia por su cuenta y /campus la del equipo
             de una institución (docs/aula/PROFESIONALES-E-INSTITUCIONES.md). */}
         <Route path="/aula/*" element={<AulaApp />} />
+        {/* Edvanta Studio: el gestor de contenidos (docs/studio/). */}
+        <Route path="/studio/*" element={<StudioApp />} />
         <Route path="/campus/*" element={<AulaApp base="/campus" />} />
 
         {/* Academia FST */}

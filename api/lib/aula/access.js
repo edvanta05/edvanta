@@ -93,6 +93,23 @@ export async function requireCourseTeacher(db, user, courseId) {
  * Qué puede hacer el usuario con un archivo.
  * Devuelve { file, canView, canDownload } o null si el archivo no existe.
  */
+/**
+ * Quien edita en Studio ve los archivos de la biblioteca y los de las
+ * clases que tiene a cargo; no los de otros cursos.
+ */
+async function veEnStudio(db, user, fileId) {
+  const p = await one(db, 'SELECT cursos FROM aula_studio_permisos WHERE user_id = $1', [user.id]);
+  if (!p) return false;
+  return Boolean(await one(
+    db,
+    `SELECT 1 WHERE EXISTS (SELECT 1 FROM aula_studio_medios WHERE file_id = $1)
+        OR EXISTS (SELECT 1 FROM aula_files WHERE id = $1 AND uploaded_by = $2)
+        OR EXISTS (SELECT 1 FROM aula_block_files bf JOIN aula_lesson_blocks b ON b.id = bf.block_id JOIN aula_lessons l ON l.id = b.lesson_id
+                    WHERE bf.file_id = $1 AND ($3::bigint[] IS NULL OR l.course_id = ANY($3::bigint[])))`,
+    [fileId, user.id, p.cursos],
+  ));
+}
+
 export async function fileAccess(db, user, fileId) {
   const file = await one(
     db,
@@ -125,7 +142,8 @@ export async function fileAccess(db, user, fileId) {
          HAVING count(*) > 0`,
         [fileId, user.id],
       );
-      return row ? { file, canView: true, canDownload: Boolean(row.downloadable) } : { file, canView: false, canDownload: false };
+      if (row) return { file, canView: true, canDownload: Boolean(row.downloadable) };
+      return (await veEnStudio(db, user, fileId)) ? { file, canView: true, canDownload: true } : { file, canView: false, canDownload: false };
 
     case 'recurso':
       // Un archivo de una actividad puede ser material público de la

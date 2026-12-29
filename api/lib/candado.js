@@ -30,6 +30,8 @@ export const CANDADOS = Object.freeze({
   PAYPAL: 7_420_008,         // conciliación de órdenes de PayPal (lib/paypal-tienda.js)
   ARCHIVOS_PAQUETES: 7_420_009, // PDF de Materiales de campo en las clases (lib/aula/paquetes-sembrados.js)
   ANALITICA: 7_420_010,      // depuración de la analítica del sitio (lib/aula/analitica.js)
+  STUDIO_PROGRAMADOS: 7_420_011, // publicaciones programadas de Edvanta Studio (lib/aula/studio/contenidos.js)
+  STUDIO_IA: 7_420_012,      // cola de los agentes de IA de Edvanta Studio (lib/aula/studio/ia)
 });
 
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));

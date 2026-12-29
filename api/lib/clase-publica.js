@@ -33,6 +33,11 @@ import { htmlDeLecturasDeClase, lecturasDeClase, urlsAbsolutas } from './enlaces
 import { busquedasDeClase } from './keywords-clases.js';
 import { sanitizeRichText } from './aula/richtext.js';
 import { listaDe } from './precio-certificado.js';
+import { htmlDeDocumento } from './estudio/html.js';
+import { formulaMathML } from './estudio/formula.js';
+import { urlDeMedio } from './aula/studio/medios.js';
+
+const htmlDeBloquesDeStudio = (d) => htmlDeDocumento(d, { medio: urlDeMedio, formula: formulaMathML, referencias: d.referencias || [] });
 
 const esc = (t) => String(t ?? '')
   .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -66,6 +71,9 @@ export function apoyoDeClase(blocks = []) {
       partes.push({ tipo: 'encabezado', titulo: d.text });
     } else if (b.type === 'texto' && d.html) {
       partes.push({ tipo: 'texto', html: sanitizeRichText(d.html) });
+    } else if (b.type === 'documento' && d.bloques?.length) {
+      // Bloques del editor universal (Studio): diagramas, matrices, ecuaciones…
+      partes.push({ tipo: 'documento', html: htmlDeBloquesDeStudio(d) });
     }
   }
   // Un encabezado sin su texto debajo no se muestra.
@@ -77,6 +85,7 @@ export function htmlDeApoyo(apoyo = []) {
   if (!apoyo.length) return '';
   return `<section id="clase-en-texto">${apoyo.map((p) => {
     if (p.tipo === 'encabezado') return `<h2>${esc(p.titulo)}</h2>`;
+    if (p.tipo === 'documento') return p.html;
     if (p.tipo === 'destacado') return `<section>${p.titulo ? `<h2>${esc(p.titulo)}</h2>` : ''}${p.html}</section>`;
     return p.html;
   }).join('')}</section>`;

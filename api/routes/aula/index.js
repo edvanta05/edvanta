@@ -36,6 +36,7 @@ import { adminComunidadRouter } from './admin-comunidad.js';
 import { adminEbooksRouter } from './admin-ebooks.js';
 import { adminPayPalRouter, paypalRouter } from './paypal.js';
 import { adminAfiliadosRouter, afiliadosRouter } from './afiliados.js';
+import { studioRouter } from './studio/index.js';
 import { adminAnaliticaRouter, recolectorRouter } from './analitica.js';
 import {
   avisosRouter, mensajesRouter, muroRouter, perfilRouter, proyectosRouter, concursoRouter, publicacionesRouter, redRouter, salasRouter,
@@ -60,10 +61,13 @@ export function createAulaRouter({
   apiUrl = null,
   // Límites de intentos de PayPal (routes/aula/paypal.js); las pruebas los ajustan.
   paypalLimites = null,
+  // Edvanta Studio: red para las bases científicas y proveedor de IA
+  // (lib/aula/studio); las pruebas ponen los suyos y no usan la red.
+  studio = {},
 }) {
   const deps = {
     db, storage, mailer, siteUrl, secureCookies, adminEmailHashes, notifyEmail, crearPreferencia, paypal, trm, apiUrl,
-    limites: paypalLimites || undefined,
+    limites: paypalLimites || undefined, studio,
   };
   const router = express.Router();
 
@@ -98,6 +102,8 @@ export function createAulaRouter({
   // Lo que un proyecto ya publicó se lee sin cuenta.
   router.use('/publicaciones', publicacionesRouter(deps));
   router.use('/docente', requireUser, requireDocente, docenteRouter(deps));
+  // Edvanta Studio: el gestor de contenidos (docs/studio/).
+  router.use('/studio', requireUser, studioRouter(deps));
   // Panel de la empresa cliente: solo su equipo, sus cursos y su material.
   router.use('/empresa', requireUser, requireEmpresa, empresaRouter());
   // Leer opiniones y preguntas es público; escribir se comprueba dentro.

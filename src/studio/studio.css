@@ -1,0 +1,23 @@
+/* Edvanta Studio: fondo blanco, morado de la marca para lo activo y verde para lo publicado. */
+.studio { --studio-morado: #5E51A8; --studio-morado-hover: #4C4190; --studio-suave: #F3F0FC; --studio-verde: #0F7480; background: #fff; color: var(--aula-text); }
+.studio-lateral { position: fixed; inset: 0 auto 0 0; z-index: 50; display: flex; width: 17rem; flex-direction: column; border-right: 1px solid var(--aula-border); background: #fff; transition: transform .2s; }
+.studio-enlace { display: flex; width: 100%; align-items: center; gap: .7rem; border-radius: 10px; padding: .5rem .75rem; font-size: .875rem; font-weight: 500; color: var(--aula-muted); }
+.studio-enlace:hover { background: var(--aula-surface-muted); color: var(--aula-text); }
+.studio-enlace.es-activo { background: var(--studio-suave); color: var(--studio-morado); font-weight: 700; }
+.studio-icono { display: inline-flex; height: 2.5rem; width: 2.5rem; flex-shrink: 0; align-items: center; justify-content: center; border-radius: 10px; color: var(--aula-muted); }
+.studio-icono:hover { background: var(--aula-surface-muted); color: var(--aula-text); }
+.studio-barra { position: sticky; top: 0; z-index: 30; display: flex; height: 4rem; align-items: center; gap: .75rem; border-bottom: 1px solid var(--aula-border); background: #fff; padding: 0 1.25rem; }
+.studio-buscador { height: 2.6rem; width: 100%; border: 1px solid var(--aula-border); border-radius: 12px; background: var(--aula-surface-muted); padding: 0 .9rem 0 2.4rem; font-size: .875rem; }
+.studio-buscador:focus { outline: 2px solid var(--studio-morado); outline-offset: 1px; background: #fff; }
+.studio-pagina { width: 100%; max-width: 92rem; margin: 0 auto; padding: 1.75rem 1.25rem 4rem; outline: none; }
+.studio :is(a, button, input, select, textarea, [tabindex]):focus-visible { outline: 2px solid var(--studio-morado); outline-offset: 2px; }
+@media (min-width: 1024px) {
+  .studio-lateral { position: sticky; top: 0; height: 100vh; flex-shrink: 0; }
+  .studio[data-plegado] .studio-lateral { width: 4.6rem; }
+  .studio[data-plegado] .studio-enlace { justify-content: center; }
+  .studio-pagina { padding: 2rem 2.25rem 5rem; }
+}
+/* Modo concentración: solo el editor. */
+.studio.en-foco .studio-lateral, .studio.en-foco .studio-barra { display: none; }
+@media (prefers-reduced-motion: reduce) { .studio-lateral { transition: none; } }
+@media (min-width: 1024px) { .studio .studio-icono.lg\:hidden { display: none; } }

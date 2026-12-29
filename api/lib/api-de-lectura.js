@@ -15,7 +15,7 @@
  */
 export const RUTAS_DE_LECTURA = [
   'courses', 'cursos-edvanta', 'ficha', 'careers', 'learning-paths', 'skills', 'opportunities',
-  'companies', 'projects', 'groups', 'certifications', 'resources', 'search', 'clase-publica',
+  'companies', 'projects', 'groups', 'certifications', 'resources', 'search', 'clase-publica', 'contenido',
 ];
 
 /**
@@ -35,6 +35,6 @@ export function esApiDeLectura(ruta = '') {
 
 /** Middleware: JSON de lectura pública, legible por Google pero no indexable. */
 export function noIndexarApiDeLectura(req, res, next) {
-  if (esApiDeLectura(req.path) && !/\/portada$/.test(req.path)) res.set('X-Robots-Tag', 'noindex');
+  if (esApiDeLectura(req.path) && !/\/portada$|\/contenido\/medio\//.test(req.path)) res.set('X-Robots-Tag', 'noindex');
   next();
 }

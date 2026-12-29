@@ -17,6 +17,7 @@ import { fromPglite } from '../lib/aula/db.js';
 import { cleanMigrationSql } from '../lib/sql-text.js';
 import { hashPassword } from '../lib/aula/security.js';
 import { createDiskStorage } from '../lib/aula/storage.js';
+import { crearRutaDeContenido } from '../routes/contenido-publico.js';
 import { createAulaRouter } from '../routes/aula/index.js';
 
 const MIGRATIONS = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'migrations');
@@ -39,7 +40,7 @@ export async function createTestDb() {
 }
 
 export async function startTestApp({
-  now, adminEmailHashes = [], notifyEmail = null, crearPreferencia = null, paypal = null, trm = undefined, apiUrl = null, paypalLimites = null,
+  now, adminEmailHashes = [], notifyEmail = null, crearPreferencia = null, paypal = null, trm = undefined, apiUrl = null, paypalLimites = null, studio = {},
 } = {}) {
   const { pglite, db } = await createTestDb();
   const dir = await mkdtemp(path.join(tmpdir(), 'aula-test-'));
@@ -60,9 +61,11 @@ export async function startTestApp({
     trm,
     apiUrl,
     paypalLimites,
+    studio,
     mailer: { send: async (msg) => { mails.push(msg); return true; } },
     now: now || (() => clock.current || new Date()),
   }));
+  app.use('/api/contenido', crearRutaDeContenido({ db, storage }));
   const server = await new Promise((resolve) => {
     const s = app.listen(0, '127.0.0.1', () => resolve(s));
   });

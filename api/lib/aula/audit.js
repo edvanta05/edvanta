@@ -82,6 +82,20 @@ export const AUDIT_ACTIONS = {
   'material.editar': 'Material de campo editado',
   'material.eliminar': 'Material de campo retirado',
   'material.solicitud': 'Solicitud de material atendida',
+  'studio.crear': 'Contenido creado en Studio',
+  'studio.guardar': 'Versión guardada en Studio',
+  'studio.estado': 'Paso del flujo editorial',
+  'studio.programar': 'Publicación programada',
+  'studio.publicar': 'Contenido publicado desde Studio',
+  'studio.publicar_clase': 'Clase publicada desde Studio',
+  'studio.direccion': 'Dirección de contenido cambiada',
+  'studio.estructura': 'Estructura de curso cambiada en Studio',
+  'studio.medio': 'Biblioteca multimedia',
+  'studio.plantilla': 'Plantilla o componente guardado',
+  'studio.permisos': 'Roles de Studio',
+  'studio.referencia': 'Biblioteca de referencias',
+  'studio.ia': 'Agentes de IA de Studio',
+  'studio.pregunta': 'Banco de preguntas',
 };
 
 export async function audit(db, {

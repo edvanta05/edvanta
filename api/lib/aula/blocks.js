@@ -14,6 +14,8 @@ import { many } from './db.js';
 import { badRequest, bool, id as idField, int, oneOf, str } from './http.js';
 import { FILE_TYPES } from './storage.js';
 import { htmlToText, richText, sanitizeRichText } from './richtext.js';
+import { ErrorDeDocumento, leerDocumento, problemasDeDocumento } from '../estudio/documento.js';
+import { limpiarHtml } from './studio/limpieza.js';
 import { archivosDeExperiencia, ErrorDeExperiencia, leerExperiencia } from '../experiencia.js';
 
 const IMAGE_EXT = ['png', 'jpg', 'jpeg', 'webp', 'gif'];
@@ -35,6 +37,7 @@ export const BLOCK_TYPES = {
   enlace: { label: 'Enlace externo', available: true, downloadable: false },
   destacado: { label: 'Recuadro destacado', available: true, downloadable: false },
   experiencia: { label: 'Experiencia de clase', available: true, downloadable: true },
+  documento: { label: 'Bloques de Studio', available: true, downloadable: false },
   actividad: { label: 'Actividad', available: false, downloadable: false },
   quiz: { label: 'Evaluación', available: false, downloadable: false },
   foro: { label: 'Foro', available: false, downloadable: false },
@@ -295,6 +298,24 @@ const READERS = {
       throw e;
     }
   },
+
+  // Diagramas, matrices, ecuaciones… del editor universal (Edvanta Studio).
+  // Sus archivos van por la biblioteca multimedia (medio:<clave>). Las
+  // referencias quedan escritas al publicar, en el orden en que se citan.
+  documento(d) {
+    try {
+      const doc = leerDocumento(d, { limpiar: limpiarHtml });
+      const [falta] = problemasDeDocumento(doc);
+      if (falta) throw badRequest(falta.mensaje, { field: falta.ruta });
+      const referencias = (Array.isArray(d.referencias) ? d.referencias : []).slice(0, 120).map((r) => ({
+        id: Number(r?.id) || 0, cita: String(r?.cita || '').slice(0, 2000), url: /^https?:\/\//i.test(r?.url || '') ? String(r.url).slice(0, 2048) : '',
+      })).filter((r) => r.id && r.cita);
+      return { data: { ...doc, referencias }, files: [] };
+    } catch (e) {
+      if (e instanceof ErrorDeDocumento) throw badRequest(e.message, { field: e.field });
+      throw e;
+    }
+  },
 };
 
 /** Valida el `data` de un bloque (sin consultar la base). */
@@ -370,6 +391,7 @@ export function blockSummary(type, data) {
     case 'texto': return htmlToText(d.html).slice(0, 140);
     case 'destacado': return d.title || htmlToText(d.html).slice(0, 140);
     case 'experiencia': return d.gancho?.titulo || '';
+    case 'documento': return `${(d.bloques || []).length} bloques de Studio`;
     case 'imagen': return d.caption || d.alt || '';
     case 'galeria': return `${(d.items || []).length} imágenes`;
     case 'archivos': return d.title || `${(d.items || []).length} archivos`;

@@ -67,6 +67,8 @@ import fstClicksRoutes from './routes/fst-clicks.js';
 import vida360Routes from './routes/vida360.js';
 import fstAppRoutes from './routes/fst-app.js';
 import { crearRutasAltoCosto } from './routes/contigo-alto-costo.js';
+import { crearRutaDeContenido } from './routes/contenido-publico.js';
+import { publicarProgramados } from './lib/aula/studio/contenidos.js';
 import { createAulaRouter, startAula } from './routes/aula/index.js';
 import { fromPgPool } from './lib/aula/db.js';
 import { createAulaStorage } from './lib/aula/storage-s3.js';
@@ -530,6 +532,9 @@ app.use('/api/aula', createAulaRouter({
 app.post('/api/paypal-webhook', express.raw({ type: '*/*', limit: '256kb' }), crearWebhookPayPal({ db: aulaDb, mailer: aulaMailer }));
 // Programa de afiliados: clics de los enlaces ?ref= (lib/afiliados.js).
 // Estado de la convocatoria para /concurso-de-articulos-cientificos.
+// Lo publicado desde Edvanta Studio, para el sitio (docs/studio/).
+app.use('/api/contenido', crearRutaDeContenido({ db: aulaDb, storage: aulaStorage }));
+
 app.get('/api/concurso', (_req, res, next) => {
   concursoPublico(aulaDb).then((c) => res.set('Cache-Control', 'public, max-age=60').json(c)).catch(next);
 });
@@ -835,6 +840,21 @@ async function start() {
     };
     setTimeout(vueltaPayPal, 4 * 60 * 1000);
     setInterval(vueltaPayPal, 15 * 60 * 1000);
+  }
+
+  // Edvanta Studio: publica lo programado cuya hora llegó. Un proceso a la
+  // vez; STUDIO_PROGRAMADOS=apagado lo detiene (docs/studio/).
+  if (process.env.DATABASE_URL && process.env.STUDIO_PROGRAMADOS !== 'apagado') {
+    const vueltaStudio = async () => {
+      try {
+        const { corrio, resultado } = await conCandado(pool, CANDADOS.STUDIO_PROGRAMADOS, () => publicarProgramados(aulaDb));
+        if (corrio && resultado?.total) console.log(JSON.stringify({ level: 'info', msg: 'Studio: publicaciones programadas', ...resultado }));
+      } catch (e) {
+        console.error(JSON.stringify({ level: 'error', msg: 'Falló la publicación programada de Studio', error: e.message }));
+      }
+    };
+    setTimeout(vueltaStudio, 60 * 1000);
+    setInterval(vueltaStudio, 60 * 1000);
   }
 
   // CRM de contactos (lib/aula/crm-contactos.js): cada hora consolida las
