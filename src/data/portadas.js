@@ -38,7 +38,7 @@ export const CLAVES_CON_PORTADA = [...CON_PORTADA];
 export const portadaDe = (clave) => (CON_PORTADA.has(clave) ? `/img/portadas/${clave}.webp` : null);
 
 /** ¿Es una portada final (2:3, con título)? Las anteriores tenían otras proporciones. */
-export const esPortadaFinal = (ruta) => typeof ruta === 'string' && ruta.startsWith('/img/portadas/');
+export const esPortadaFinal = (ruta) => typeof ruta === 'string' && (ruta.startsWith('/img/portadas/') || ruta.includes('/api/contenido/medio/'));
 
 /** La copia de 400×600 de una portada final, para tarjetas y miniaturas. */
 export const portadaChica = (ruta) => (esPortadaFinal(ruta) && !ruta.endsWith('-400.webp') ? ruta.replace(/\.webp$/, '-400.webp') : ruta);

@@ -18,6 +18,7 @@ import { hojasDeFicha } from '../../estudio/ficha.js';
 import { referenciasPublicas, revisarReferencias } from './citar.js';
 import { datosDeClase, huellaDe, huellaDeClase, publicarClase } from './clases.js';
 import { DEVUELVE, ESTADOS, siguientes, TRANSICIONES, VUELVE_A_BORRADOR } from './estados.js';
+import { medioPublico, urlDeMedio } from './medios.js';
 import { enlacesDe, FORMATOS, leerSeo } from './formatos.js';
 import { exigir, exigirCurso, puede } from './permisos.js';
 import { fechaDeRevision, relacionesDe } from './seo/relacionesPublicas.js';
@@ -334,6 +335,13 @@ export async function guardar(db, id, body, { studio, actor, ip, now = new Date(
 
     const n = { ...c };
     if (body.datos !== undefined) n.datos = FORMATOS[c.formato].leer(c.formato === 'monografia' ? { ...body.datos, slug: c.slug } : body.datos, { base: c.datos, ...(c.datos_base ? { original: c.datos_base } : {}), comercial: puede(studio, 'contenido.comercial') });
+    if (body.datos !== undefined && c.formato === 'ficha' && c.tipo === 'guia' && c.ruta.startsWith('/guia/') && body.datos?.portada) {
+      const ref = body.datos.portada;
+      if (typeof ref !== 'string' || !/^medio:[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(ref)) {
+        throw badRequest('Elige una portada de la biblioteca multimedia.', { field: 'portada' });
+      }
+      n.datos = { ...n.datos, portada: ref };
+    }
     if (c.formato === 'clase') await exigirArchivos(tx, c, n.datos, actor);
     if (body.titulo !== undefined) n.titulo = str(body.titulo, 'titulo', 'El título', { max: 300 });
     if (c.formato === 'clase') n.titulo = n.datos.title;
@@ -477,6 +485,12 @@ async function revisarParaPublicar(db, c) {
     if (SALUD.has(c.tipo) && !F.referenciasCitadas(c.datos).length) avisos.push({ ruta: 'referencias', mensaje: 'Un contenido de salud debería citar sus fuentes.' });
   }
   if (c.formato === 'monografia' && !c.seo?.descripcion && !c.datos.seo?.descripcion) avisos.push({ ruta: 'seo.descripcion', mensaje: 'Falta la descripción para buscadores.' });
+  if (c.formato === 'ficha' && c.tipo === 'guia' && c.datos.portada?.startsWith?.('medio:')) {
+    const archivo = await medioPublico(db, c.datos.portada.slice(6));
+    if (!archivo || !['jpg', 'jpeg', 'png', 'webp', 'gif'].includes(archivo.extension) || !archivo.mime_type?.startsWith('image/')) {
+      problemas.push({ ruta: 'portada', mensaje: 'La portada debe ser una imagen pública disponible en la biblioteca.' });
+    }
+  }
   const claves = [...new Set(JSON.stringify(c.datos).match(/medio:[0-9a-f-]{36}/g) || [])].map((m) => m.slice(6));
   if (claves.length) {
     const pub = new Set((await many(db, 'SELECT clave::text FROM aula_studio_medios WHERE publico AND archivado_en IS NULL AND clave = ANY($1::uuid[])', [claves])).map((x) => x.clave));
@@ -550,7 +564,14 @@ export async function armarPublico(db, c, now) {
     return { ...base, ...cab, doc, referencias: await referenciasPublicas(db, FORMATOS.documento.referenciasCitadas({ ...c.datos, bloques: doc.bloques })) };
   }
   if (c.formato === 'monografia') return { ...base, monografia: c.datos };
-  if (c.formato === 'ficha') return { ...base, cambios: cambiosDeFicha(c.datos_base, c.datos) };
+  if (c.formato === 'ficha') {
+    const cambios = cambiosDeFicha(c.datos_base, c.datos);
+    if (c.tipo === 'guia' && c.ruta.startsWith('/guia/') && c.datos.portada?.startsWith?.('medio:')) {
+      const src = urlDeMedio(c.datos.portada);
+      return { ...base, portada: { src, alt: c.titulo }, cambios: [...cambios.filter(x => x.ruta !== 'portada'), { ruta: 'portada', valor: src }] };
+    }
+    return { ...base, cambios };
+  }
   return base;
 }
 

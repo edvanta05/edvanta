@@ -33,6 +33,7 @@ import { enviarSolicitud } from '../lib/solicitudes';
 import { trackEvent } from '../utils/analytics';
 import { conOrigen } from '../lib/hotmart';
 import { updatePageSeo } from '../utils/seo';
+import PortadaStudio from '../components/PortadaStudio';
 import { useFicha } from '../lib/contenidoStudio';
 import { esPortadaFinal, portadaChica } from '../data/portadas';
 
@@ -43,10 +44,11 @@ function Portada({ guia, principal = false }) {
   if (!guia.portada) {
     return <span className="bk3 bp-gen"><PortadaGenerada titulo={guia.titulo} sello={MARCAS[guia.marca].sello} tono={TONO_PORTADA[guia.marca]} /></span>;
   }
+  const Imagen = principal ? 'img' : PortadaStudio;
   const vertical = esPortadaFinal(guia.portada);
   return (
     <span className="bk3">
-      <img
+      <Imagen
         src={principal ? guia.portada : portadaChica(guia.portada)}
         alt={principal ? `Portada de «${guia.titulo}»` : ''}
         width={vertical ? 800 : 900}
@@ -209,7 +211,7 @@ export default function GuiaVenta() {
       title: meta.titulo,
       description: meta.descripcion,
       canonical: url,
-      image: guia.portada ? `${SITIO}${guia.portada}` : `${SITIO}/img/og-edvanta.png`,
+      image: guia.portada ? new URL(guia.portada, SITIO).href : `${SITIO}/img/og-edvanta.png`,
       imageAlt: `Portada de ${guia.titulo}`,
       type: 'product',
       keywords: meta.keywords,

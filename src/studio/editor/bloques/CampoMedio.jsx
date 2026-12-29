@@ -9,7 +9,7 @@ import ElegirMedio from './ElegirMedio';
 // Lo elegido en esta sesión: para mostrar su nombre y avisar si es privado.
 const conocidos = new Map();
 
-export default function CampoMedio({ etiqueta, valor, clase, onChange, onMedio, error, obligatorio, soloLectura }) {
+export default function CampoMedio({ etiqueta, valor, clase, onChange, onMedio, soloBiblioteca = false, error, obligatorio, soloLectura }) {
   const id = useId();
   const [abierto, setAbierto] = useState(false);
   const [ruta, setRuta] = useState(null);
@@ -36,9 +36,9 @@ export default function CampoMedio({ etiqueta, valor, clase, onChange, onMedio, 
       )}
       {!soloLectura && (
         <div role="group" aria-labelledby={id} className="flex flex-wrap items-center gap-2">
-          <Button size="sm" variant="secondary" onClick={() => setAbierto(true)}>{valor ? 'Cambiar' : 'Elegir o subir'}</Button>
-          {valor && <Button size="sm" variant="ghost" onClick={() => onChange('')}>Quitar</Button>}
-          {ruta === null ? <Button size="sm" variant="ghost" onClick={() => setRuta(deBiblioteca ? '' : valor || '')}>Usar una ruta del sitio</Button>
+          <Button size="sm" variant="secondary" onClick={() => setAbierto(true)}>{soloBiblioteca ? 'Cambiar portada' : valor ? 'Cambiar' : 'Elegir o subir'}</Button>
+          {valor && !soloBiblioteca && <Button size="sm" variant="ghost" onClick={() => onChange('')}>Quitar</Button>}
+          {soloBiblioteca ? null : ruta === null ? <Button size="sm" variant="ghost" onClick={() => setRuta(deBiblioteca ? '' : valor || '')}>Usar una ruta del sitio</Button>
             : <input aria-label="Ruta del archivo en el sitio" autoFocus value={ruta} placeholder="/img/…" onChange={(e) => { const v = e.target.value; setRuta(v); if (medioSeguro(v)) onChange(medioSeguro(v)); }} className="h-10 min-w-0 flex-1 rounded-xl border border-[var(--aula-border-strong)] px-3 text-sm" />}
         </div>
       )}

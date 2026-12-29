@@ -37,6 +37,7 @@ import { enviarSolicitud } from '../../lib/solicitudes';
 import { trackEvent } from '../../utils/analytics';
 import { BotonWhatsApp, enlaceWhatsApp, irAWhatsApp, prepararVentana } from './embudo';
 import { InsigniaDescuento } from './promo';
+import PortadaStudio from '../PortadaStudio';
 import { esPortadaFinal, portadaChica } from '../../data/portadas';
 import { SIZES_DE_FILA, srcsetDe } from '../../data/imagenesResponsivas';
 import { cargarRecientes } from '../../lib/articulosRecientes';
@@ -295,7 +296,7 @@ export function TarjetaLibro({ libro, fila }) {
       <div className={`relative ${esPortadaFinal(libro.portada) ? 'aspect-[2/3]' : 'aspect-[3/4]'} overflow-hidden rounded-[var(--ds-r)] bg-edvanta-bg shadow-[var(--ds-sh-sm)] ring-1 ring-edvanta-border transition duration-300 group-hover:-translate-y-1 group-hover:shadow-[var(--ds-sh-md)]`}>
         {libro.oferta && <InsigniaDescuento className="absolute left-2 top-2 z-10" />}
         {libro.portada ? (
-          <img src={portadaChica(libro.portada)} alt="" width={esPortadaFinal(libro.portada) ? 400 : 300} height={esPortadaFinal(libro.portada) ? 600 : 400} loading="lazy" decoding="async" onError={ocultarSiFalla} className="h-full w-full object-cover" />
+          <PortadaStudio src={portadaChica(libro.portada)} alt="" width={esPortadaFinal(libro.portada) ? 400 : 300} height={esPortadaFinal(libro.portada) ? 600 : 400} loading="lazy" decoding="async" onError={ocultarSiFalla} className="h-full w-full object-cover" />
         ) : (
           <PortadaGenerada titulo={libro.titulo} sello={libro.sello} logo={libro.logo} tono={libro.tono} />
         )}
@@ -332,7 +333,7 @@ export function TarjetaGuia({ guia, onAbrir }) {
       {guia.portada ? (
         // Portada final del kit (2:3): entera, sobre un fondo suave, como en /ofertas.
         <div className="relative aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-[#F6F3FE] via-white to-[#F0FAF9] p-3">
-          <img src={portadaChica(guia.portada)} alt="" width="400" height="600" loading="lazy" decoding="async" onError={ocultarSiFalla} className="mx-auto h-full w-auto max-w-full rounded-[8px] object-contain shadow-[0_14px_26px_-18px_rgba(3,29,92,.6)] transition duration-500 group-hover:scale-[1.04]" />
+          <PortadaStudio src={portadaChica(guia.portada)} alt="" width="400" height="600" loading="lazy" decoding="async" onError={ocultarSiFalla} className="mx-auto h-full w-auto max-w-full rounded-[8px] object-contain shadow-[0_14px_26px_-18px_rgba(3,29,92,.6)] transition duration-500 group-hover:scale-[1.04]" />
         </div>
       ) : (
         <div className="relative aspect-[4/3] w-full overflow-hidden bg-edvanta-bg">
