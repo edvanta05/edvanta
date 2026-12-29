@@ -2,7 +2,7 @@
  * Navegación del aula. Cada módulo agrega aquí sus secciones cuando su
  * funcionalidad está completa: no se enlaza nada que no funcione.
  */
-import { Activity, BadgePercent, BookOpen, Briefcase, Building2, ChartColumn, GraduationCap, Handshake, HeartHandshake, History, Inbox, LayoutDashboard, LifeBuoy, MailCheck, MailPlus, MessageSquare, MessagesSquare, PanelsTopLeft, Send, Target, Users, UsersRound, Wallet } from 'lucide-react';
+import { Activity, BadgePercent, BookOpen, Briefcase, Building2, ChartColumn, GraduationCap, Handshake, HeartHandshake, History, Inbox, LayoutDashboard, LifeBuoy, MailCheck, MailPlus, MessageSquare, MessagesSquare, PanelsTopLeft, PenLine, Send, Target, Users, UsersRound, Wallet } from 'lucide-react';
 
 export const DOCENTE_NAV = [
   { to: '/aula/docente', label: 'Mis cursos', icon: BookOpen, end: true },
@@ -45,6 +45,7 @@ export const ADMIN_NAV = [
     title: 'Formación',
     items: [
       { to: '/aula/admin/cursos', label: 'Cursos', icon: GraduationCap },
+      { to: '/studio', label: 'Editar contenidos (Studio)', icon: PenLine },
       { to: '/aula/admin/participantes', label: 'Participantes', icon: Users },
       { to: '/aula/admin/grupos', label: 'Grupos', icon: UsersRound },
       { to: '/aula/admin/empresas', label: 'Empresas', icon: Building2 },

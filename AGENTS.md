@@ -467,6 +467,15 @@ Rules:
 - Real keys (Mercado Pago, Hotmart, Resend…) are pasted by the owner. Agents do not copy them from dashboards.
 - This access does not change code. Code goes to GitHub, and every push to `main` also deploys.
 
+## Edvanta Studio
+
+- CMS editorial en `/studio` (`src/studio/`, `api/lib/aula/studio/`, `api/routes/aula/studio/`; motor de bloques compartido por API, navegador y build en `api/lib/estudio/`). Migraciones 317 a 319.
+- Empezar por `docs/studio/ARQUITECTURA.md`. Terminado y pendiente: `docs/studio/ESTADO.md`. Volver atrás: `docs/studio/RECUPERACION.md`.
+- Una clase publicada en Studio pasa a las tablas del aula; lo demás se lee en `/api/contenido` y se mezcla con el catálogo del código, que sigue siendo la base.
+- Los agentes de IA solo proponen. Nunca darles una ruta que apruebe o publique.
+- Un bloque nuevo se define en `api/lib/estudio/bloques.js` y `html.js`; `api/tests/aula-studio-html-seguro.test.js` lo prueba solo.
+- Entorno local con cuentas de prueba: `node scripts/studio-local.mjs`.
+
 ## Known Production Gaps
 
 - `api/lib/descargas.js` still has `PEGA_AQUI_EL_LINK` placeholders unless the owner has replaced them.
