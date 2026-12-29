@@ -12,8 +12,8 @@ export const conTextos = (m, fn) => ({ ...m, resumen: fn(m.resumen || ''), datos
 
 /** [@id] → [n]: usa la referencia que ya está en la lista o la agrega al final. */
 export function numerarNuevas(m, biblioteca = new Map()) {
-  MARCA.lastIndex = 0;
-  if (!MARCA.test(JSON.stringify([m.resumen, m.datosClave, m.jurisdicciones, m.secciones]))) return m;
+  // Sin MARCA.test(): es global y dejaría corrida la búsqueda siguiente, que perdería las citas.
+  if (JSON.stringify([m.resumen, m.datosClave, m.jurisdicciones, m.secciones]).search(MARCA) < 0) return m;
   const referencias = [...(m.referencias || [])];
   const numeros = new Map();
   for (const id of idsCitados(textosCitables({ ...m, datosClave: m.datosClave || [] }))) {

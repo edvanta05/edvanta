@@ -8,6 +8,7 @@ import { canonico, legible, medirClase } from '../../scripts/medir-clases-studio
 import { studioLocal } from '../../scripts/studio-local.mjs';
 import { revisarCitas, usaVancouver } from '../lib/citas-vancouver.js';
 import { recomputeEnrollment } from '../lib/aula/progress.js';
+import { diferencias } from '../lib/aula/studio/contenidos.js';
 import { PERMISOS } from '../lib/aula/studio/permisos.js';
 import { agregarFuente, renumerar } from '../lib/estudio/citas-de-clase.js';
 import { createClient } from './helpers.js';
@@ -67,6 +68,14 @@ describe('el curso real de Gestión de Calidad Farmacéutica', () => {
     expect(g.estado).toBe('borrador');
     expect(canonico((await foto()).snapshot)).toBe(canonico(antes.foto.snapshot));
     expect(JSON.stringify(ok(await alumna.get(`/me/courses/${curso.id}`)))).not.toContain('Texto añadido en la prueba');
+  });
+
+  it('comparar versiones no marca como nuevo lo que solo pasó al editor visual', () => {
+    const p = 'Un párrafo que no cambió.'; const nodo = (t) => ({ type: 'paragraph', content: [{ type: 'text', text: t }] });
+    const con = (secciones) => ({ title: 'Clase', subtitle: '', bloques: [{ id: 1, type: 'experiencia', data: { secciones } }] });
+    const antes_ = con([{ titulo: 'S', parrafos: [p] }]);
+    const luego = con([{ titulo: 'S', parrafos: [p, 'Otro.'], documento: { type: 'doc', content: [nodo(p), nodo('Otro.'), { type: 'material', attrs: { titulo: 'Tabla nueva' } }] } }]);
+    expect(diferencias('clase', antes_, luego).map((x) => [x.clase, x.despues])).toEqual([['agregado', 'Otro.'], ['agregado', 'Tabla nueva']]);
   });
 
   it('se aprueba y se publica: ids, unidades, inscripción y avance intactos', async () => {

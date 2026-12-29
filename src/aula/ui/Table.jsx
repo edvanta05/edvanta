@@ -22,7 +22,7 @@ export function DataTable({
   const allChecked = selection && rows.every((r) => selection.selected.has(r[rowKey]));
 
   return (
-    <div className={`overflow-x-auto rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-[var(--aula-surface)] ${loading ? 'opacity-60' : ''}`}>
+    <div className={`relative overflow-x-auto rounded-[var(--aula-radius-lg)] border border-[var(--aula-border)] bg-[var(--aula-surface)] ${loading ? 'opacity-60' : ''}`}>
       <table className="w-full min-w-[640px] border-collapse text-sm">
         {caption && <caption className="sr-only">{caption}</caption>}
         <thead>

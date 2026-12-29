@@ -405,9 +405,10 @@ export function diferencias(formato, da, db_) {
     return `${m[1]}:${x.id ?? x.clave ?? m[2]}:${m[3]}`;
   };
   const F = FORMATOS[formato];
-  const A = new Map(F.textos(da).map((t) => [clave(da, t), t]));
+  const textos = F.textosParaComparar || F.textos;
+  const A = new Map(textos(da).map((t) => [clave(da, t), t]));
   const salida = [];
-  for (const t of F.textos(db_)) {
+  for (const t of textos(db_)) {
     const k = clave(db_, t);
     const antes = A.get(k);
     if (!antes) salida.push({ clase: 'agregado', ruta: t.ruta, despues: t.texto, html: t.html });

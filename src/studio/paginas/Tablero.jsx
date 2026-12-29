@@ -65,7 +65,7 @@ export default function Tablero() {
   return (
     <>
       <PageHeader title="Edvanta Studio" description={cursos ? 'Ves las clases de los cursos que tienes asignados.' : 'Lo que está en producción editorial y lo que necesita atención.'} />
-      <div className="grid gap-4 lg:grid-cols-2">
+      <div className="grid grid-cols-1 gap-4 lg:grid-cols-2">
         <Grupo titulo="Esperan a alguien">
           <div className="grid grid-cols-2 gap-1 sm:grid-cols-3">
             {['pendiente_revision', 'en_revision_cientifica', 'en_revision_regulatoria', 'aprobado', 'programado', 'requiere_actualizacion'].map((e) => <Cifra key={e} n={n(e)} nombre={e === 'aprobado' ? 'Aprobados, sin publicar' : estados[e]} a={lista(`estado=${e}`)} tono={e === 'requiere_actualizacion' ? ambar : 'text-[var(--studio-morado)]'} />)}

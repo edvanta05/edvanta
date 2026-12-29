@@ -34,7 +34,7 @@ En **Superagentes IA**:
 2. Mira la vista previa: cuántos entran, cuáles se omiten y por qué, y el costo estimado.
 3. Pon un tope en dólares y confirma. Si el alcance cambió desde la vista previa, hay que confirmar de nuevo.
 4. Sigue el avance por contenido. Puedes **cancelar** o **reintentar** lo que falló. Si el servidor se reinicia, la cola sigue donde iba.
-5. Revisa las propuestas una por una o aprueba en lote. Lo que trae señales **no se aprueba en lote**: hay que abrirlo.
+5. Revisa las propuestas una por una o aprueba en lote. Lo que trae señales queda por fuera del lote, salvo que marques la casilla para incluirlo.
 
 Un contenido no entra dos veces en la cola con el mismo agente.
 

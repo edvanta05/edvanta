@@ -216,5 +216,8 @@ export function datosNuevos(tipo) {
     if (c.clase === 'numero') return [c.campo, null];
     return [c.campo, c.defecto ?? ''];
   }));
-  return vacio(BLOQUES[tipo]?.campos || []);
+  const d = vacio(BLOQUES[tipo]?.campos || []);
+  // Un diagrama nuevo ya trae sus dos pasos conectados: solo falta escribirlos.
+  if (tipo === 'flujo') { d.nodos.forEach((n, i) => { n.id = 'AB'[i]; }); Object.assign(d.conexiones[0], { de: 'A', a: 'B' }); }
+  return d;
 }

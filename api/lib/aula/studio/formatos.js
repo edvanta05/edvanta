@@ -94,6 +94,23 @@ const clase = {
     });
     return salida;
   },
+  /**
+   * Para comparar versiones: los párrafos de la sección, y de su documento solo
+   * lo que no está en ellos. Así, abrir una sección en el editor (que le crea
+   * su documento) no se ve como texto agregado.
+   */
+  textosParaComparar(d) {
+    const salida = clase.textos({ ...d, bloques: d.bloques.map((b) => (b.type === 'experiencia' ? { ...b, data: { ...b.data, secciones: (b.data.secciones || []).map(({ documento: _d, ...s }) => s) } } : b)) });
+    d.bloques.forEach((b, i) => {
+      if (b.type !== 'experiencia') return;
+      (b.data.secciones || []).forEach((s, k) => {
+        if (!s.documento) return;
+        const parrafos = (s.parrafos || []).join('\n');
+        recorrerTextos(s.documento, (t, info) => { if (!parrafos.includes(t.trim())) salida.push({ texto: t, ...info, ruta: `bloques.${i}.data.secciones.${k}.documento.${info.ruta}` }); });
+      });
+    });
+    return salida;
+  },
   referenciasCitadas: (d) => idsCitados(d.bloques.filter((b) => b.type === 'documento').flatMap((b) => textosDeDocumento(b.data).map((t) => t.texto))),
   fuentes: (d) => d.bloques.flatMap((b) => (b.type === 'experiencia' ? (b.data.referencias || []).map((r) => ({ cita: r.cita, url: r.url || '' })) : [])),
 };
