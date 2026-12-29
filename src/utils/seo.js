@@ -11,6 +11,13 @@ export function setMeta(attr, key, content) {
 }
 
 export function setCanonical(href) {
+  // Sin dirección, la página no se declara canónica de nada: es lo que
+  // corresponde a una dirección que no existe, para que no se presente
+  // como copia indexable de la plantilla.
+  if (!href) {
+    document.head.querySelector('link[rel="canonical"]')?.remove();
+    return;
+  }
   let element = document.head.querySelector('link[rel="canonical"]');
   if (!element) {
     element = document.createElement('link');

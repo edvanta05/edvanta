@@ -4,11 +4,12 @@
  * las clases de edvanta-sitio.css (solo valen dentro de .pg) y las
  * propias de edvanta-practica.css (prefijo practi-).
  */
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Check, ChevronDown, ChevronRight, ExternalLink, ShieldCheck } from 'lucide-react';
 import { Boton, Migas } from '../edvanta/instituciones';
 import { simplificar } from '../../lib/vademecum/buscar.js';
+import { updatePageSeo } from '../../utils/seo.js';
 import '../../styles/edvanta-sitio.css';
 import '../../styles/edvanta-practica.css';
 
@@ -149,7 +150,23 @@ export function FichasPorLetra({ fichas, encontradas = null, onLetra }) {
 }
 
 /** Página de una dirección que no existe, con la salida. */
+/**
+ * Aviso de que una dirección no corresponde a nada.
+ *
+ * Marca la página noindex por su cuenta: la dirección responde 200 porque
+ * el sitio es una aplicación de una sola página, y sin esto Google la lee
+ * como una copia indexable de la plantilla (soft 404).
+ */
 export function NoEsta({ titulo, texto, to, boton }) {
+  useEffect(() => {
+    updatePageSeo({
+      title: `${titulo} | Edvanta`,
+      description: texto,
+      robots: 'noindex,follow',
+      canonical: null,
+    });
+  }, [titulo, texto]);
+
   return (
     <div className="pg">
       <section className="s2 practi-noesta">

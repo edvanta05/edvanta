@@ -7,7 +7,7 @@
 
 import { useEffect } from 'react';
 import { useParams } from 'react-router-dom';
-import { AlertTriangle, Pill, ShieldCheck, Stethoscope } from 'lucide-react';
+import { AlertTriangle, ArrowRight, Pill, ShieldCheck, Stethoscope } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { Aviso, Filas, HeroeCorto, NoEsta } from '../components/estudio/piezas';
@@ -18,6 +18,7 @@ import { crearVecinosDeFichas, TITULO_OTRAS_FICHAS } from '../lib/articulosRelac
 const vecinosDeFicha = crearVecinosDeFichas(FICHAS);
 import { paginaDelVademecum } from '../data/vademecum';
 import { fichaAmpliada } from '../lib/medicamentos/fichaAmpliada';
+import { siguientePasoDeFicha } from '../data/medicamentos/siguientePaso.js';
 import { updatePageSeo } from '../utils/seo';
 
 const SITIO = 'https://edvanta.co';
@@ -208,6 +209,9 @@ export default function MedicamentoFicha() {
               </aside>
             </div>
             <div className="wrap">
+              <SiguientePaso pasos={siguientePasoDeFicha(ficha)} nombre={ficha.nombre} />
+            </div>
+            <div className="wrap">
               <Aviso>
                 Información educativa. No es consejo médico ni una ficha técnica. La prescripción, la dosis y el
                 seguimiento corresponden a un profesional de la salud.
@@ -218,5 +222,32 @@ export default function MedicamentoFicha() {
       </main>
       <SiteFooter />
     </div>
+  );
+}
+
+/**
+ * A dónde sigue quien terminó de leer la ficha.
+ *
+ * Son los destinos que corresponden a este medicamento, no un escaparate:
+ * su guía para pacientes, la guía profesional de su área y un lugar donde
+ * formarse. Cada tarjeta dice para quién es, para que nadie compre la que
+ * no le sirve.
+ */
+function SiguientePaso({ pasos, nombre }) {
+  if (!pasos?.length) return null;
+  return (
+    <section className="practi-sigue" aria-labelledby="sigue-titulo">
+      <h2 id="sigue-titulo">Para seguir con {nombre}</h2>
+      <div className="practi-sigue-g">
+        {pasos.map((p) => (
+          <a key={p.url} className="practi-sigue-c" href={p.url}>
+            <span className="practi-sigue-para">{p.para}</span>
+            <strong>{p.titulo}</strong>
+            <span className="practi-sigue-que">{p.que}</span>
+            <span className="practi-sigue-ir">Ver <ArrowRight size={15} aria-hidden="true" /></span>
+          </a>
+        ))}
+      </div>
+    </section>
   );
 }
