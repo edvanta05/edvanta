@@ -794,6 +794,27 @@ async function start() {
     setInterval(vueltaArchivos, 15 * 60 * 1000);
   }
 
+  // Analítica del sitio (lib/aula/analitica.js, docs/ANALITICA.md): una vez
+  // al día borra los eventos de más de ANALITICA_DIAS_EVENTOS días (180) y las
+  // visitas de más de 400. El conteo diario por página se conserva. Un proceso
+  // a la vez. ANALITICA_DEPURACION=apagada la detiene.
+  if (process.env.DATABASE_URL && process.env.ANALITICA_DEPURACION !== 'apagada') {
+    const vueltaAnalitica = async () => {
+      try {
+        const { depurarAnalitica } = await import('./lib/aula/analitica.js');
+        const diasEventos = Math.max(30, Number.parseInt(process.env.ANALITICA_DIAS_EVENTOS, 10) || 180);
+        const { corrio, resultado } = await conCandado(pool, CANDADOS.ANALITICA, () => depurarAnalitica(aulaDb, { diasEventos }));
+        if (corrio && (resultado.eventos || resultado.sesiones || resultado.visitantes)) {
+          console.log(JSON.stringify({ level: 'info', msg: 'Analítica depurada', ...resultado }));
+        }
+      } catch (e) {
+        console.error(JSON.stringify({ level: 'error', msg: 'Falló la depuración de la analítica', error: e.message }));
+      }
+    };
+    setTimeout(vueltaAnalitica, 10 * 60 * 1000);
+    setInterval(vueltaAnalitica, 24 * 60 * 60 * 1000);
+  }
+
   // PayPal: cada 15 minutos pone al día las órdenes que quedaron a medias
   // (conexión cortada, aviso perdido, correo que no salió) y cierra las
   // vencidas (lib/paypal-tienda.js, conciliarPayPal). Un proceso a la vez.

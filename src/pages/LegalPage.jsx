@@ -46,6 +46,17 @@ export default function LegalPage({ doc }) {
                   <p>{s.p}</p>
                 </section>
               ))}
+              {doc === 'privacidad' && (
+                <p>
+                  <button
+                    type="button"
+                    onClick={() => window.dispatchEvent(new CustomEvent('edvanta:preferencias-analitica'))}
+                    className="min-h-11 rounded-full border border-[#c5c0dc] px-4 text-sm font-semibold text-[#152d60] hover:bg-[#f5f4fb]"
+                  >
+                    Cambiar mis preferencias de analítica
+                  </button>
+                </p>
+              )}
             </div>
             <aside><MenuDocumentos titulo="Otros documentos" items={FOOTER_LEGAL} actual={`/${doc}`} /></aside>
           </div>

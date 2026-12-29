@@ -44,6 +44,7 @@
  */
 import { CANDADOS } from '../candado.js';
 import { audit } from './audit.js';
+import { olvidarNavegacion } from './analitica.js';
 import { badRequest, bool, notFound, oneOf, str } from './http.js';
 
 // ── Diccionarios (iguales a los CHECK de las migraciones 203 y 204) ───
@@ -1037,8 +1038,10 @@ export async function suprimirContacto(db, id, cuerpo = {}, { actor = null, ip =
       ],
     );
     // Sus filas de listas importadas quedan sin datos (el correo se queda:
-    // es lo que hace respetar la supresión).
+    // es lo que hace respetar la supresión). Su navegación unida a su correo
+    // (analítica del sitio) se borra y sus visitas quedan anónimas.
     if (borrarDatos) {
+      await olvidarNavegacion(t, antes.correo);
       await t.query(
         `UPDATE crm_contactos_importados
             SET nombre = NULL, pais = NULL, ciudad = NULL, perfil = NULL, intereses = NULL, segmento = NULL,

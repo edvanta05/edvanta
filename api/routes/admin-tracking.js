@@ -70,7 +70,7 @@ router.get('/leads', async (req, res) => {
       clauses.push(`(email ILIKE $${params.length} OR name ILIKE $${params.length} OR country ILIKE $${params.length})`);
     }
     if (Number.isFinite(days) && days > 0) {
-      params.push(`NOW() - INTERVAL '${Math.min(days, 365)} days'`);
+      params.push(new Date(Date.now() - Math.min(days, 365) * 86_400_000));
       clauses.push(`created_at >= $${params.length}`);
     }
     params.push(limit);
@@ -107,7 +107,7 @@ router.get('/events', async (req, res) => {
       clauses.push(`event_type = $${params.length}`);
     }
     if (Number.isFinite(days) && days > 0) {
-      params.push(`NOW() - INTERVAL '${Math.min(days, 365)} days'`);
+      params.push(new Date(Date.now() - Math.min(days, 365) * 86_400_000));
       clauses.push(`created_at >= $${params.length}`);
     }
     params.push(limit);
@@ -142,7 +142,7 @@ router.get('/orders', async (req, res) => {
       clauses.push(`status = $${params.length}`);
     }
     if (Number.isFinite(days) && days > 0) {
-      params.push(`NOW() - INTERVAL '${Math.min(days, 365)} days'`);
+      params.push(new Date(Date.now() - Math.min(days, 365) * 86_400_000));
       clauses.push(`COALESCE(date_approved, logged_at) >= $${params.length}`);
     }
     params.push(limit);
@@ -173,7 +173,7 @@ router.get('/academy', async (req, res) => {
       clauses.push(`(u.email ILIKE $${params.length} OR u.name ILIKE $${params.length})`);
     }
     if (Number.isFinite(days) && days > 0) {
-      params.push(`NOW() - INTERVAL '${Math.min(days, 365)} days'`);
+      params.push(new Date(Date.now() - Math.min(days, 365) * 86_400_000));
       clauses.push(`u.created_at >= $${params.length}`);
     }
     params.push(limit);
@@ -212,7 +212,7 @@ router.get('/retos', async (req, res) => {
       clauses.push(`uc.status = $${params.length}`);
     }
     if (Number.isFinite(days) && days > 0) {
-      params.push(`NOW() - INTERVAL '${Math.min(days, 365)} days'`);
+      params.push(new Date(Date.now() - Math.min(days, 365) * 86_400_000));
       clauses.push(`uc.joined_at >= $${params.length}`);
     }
     params.push(limit);
@@ -254,7 +254,7 @@ router.get('/clicks', async (req, res) => {
       clauses.push(`provider = $${params.length}`);
     }
     if (Number.isFinite(days) && days > 0) {
-      params.push(`NOW() - INTERVAL '${Math.min(days, 365)} days'`);
+      params.push(new Date(Date.now() - Math.min(days, 365) * 86_400_000));
       clauses.push(`clicked_at >= $${params.length}`);
     }
     params.push(limit);
@@ -290,7 +290,7 @@ router.get('/fstclicks', async (req, res) => {
       clauses.push(`section = $${params.length}`);
     }
     if (Number.isFinite(days) && days > 0) {
-      params.push(`NOW() - INTERVAL '${Math.min(days, 365)} days'`);
+      params.push(new Date(Date.now() - Math.min(days, 365) * 86_400_000));
       clauses.push(`created_at >= $${params.length}`);
     }
     params.push(limit);

@@ -30,10 +30,17 @@ const PANELS = [
     token: 'ADMIN_TOKEN',
   },
   {
-    to: '/admin/tracking',
+    to: '/aula/admin/analitica',
     icon: LineChart,
-    title: 'Seguimiento',
-    desc: 'Eventos de comportamiento y análisis de uso de la plataforma.',
+    title: 'Analítica y segmentos',
+    desc: 'Tráfico, canales, lo que hace cada visitante, embudo hasta la compra, visitas en vivo y segmentos de personas para escribirles.',
+    token: 'Cuenta admin del aula',
+  },
+  {
+    to: '/admin/tracking/anterior',
+    icon: LineChart,
+    title: 'Seguimiento anterior',
+    desc: 'El panel de antes: guías y leads, eventos de leads, órdenes, academia, retos y clics de afiliados.',
     token: 'ADMIN_TOKEN',
   },
   {
@@ -83,7 +90,7 @@ export default function AdminIndex() {
             <p className="text-sm font-bold uppercase tracking-wide text-teal-700">Administración</p>
             <h1 className="mt-2 text-3xl font-bold text-edvanta-deep sm:text-4xl">Paneles administrativos</h1>
             <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-600">
-              Cada panel pide el token de administración (ADMIN_TOKEN) al entrar, excepto el de usuarios y métricas que usa el rol admin de Supabase.
+              Cada panel pide el token de administración (ADMIN_TOKEN) al entrar, excepto el de usuarios y métricas (rol admin de Supabase) y el de analítica, que usa tu cuenta de administración del aula.
             </p>
           </div>
         </section>

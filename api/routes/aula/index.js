@@ -36,6 +36,7 @@ import { adminComunidadRouter } from './admin-comunidad.js';
 import { adminEbooksRouter } from './admin-ebooks.js';
 import { adminPayPalRouter, paypalRouter } from './paypal.js';
 import { adminAfiliadosRouter, afiliadosRouter } from './afiliados.js';
+import { adminAnaliticaRouter, recolectorRouter } from './analitica.js';
 import {
   avisosRouter, mensajesRouter, muroRouter, perfilRouter, proyectosRouter, concursoRouter, publicacionesRouter, redRouter, salasRouter,
 } from './comunidad.js';
@@ -70,6 +71,10 @@ export function createAulaRouter({
     res.setHeader('Cache-Control', 'no-store');
     next();
   });
+  // Analítica propia del sitio (docs/ANALITICA.md): el rastreador envía con
+  // navigator.sendBeacon, que no puede poner X-Aula-Request. Va antes de esa
+  // verificación con su propio lector de texto; solo escribe analítica.
+  router.use('/analitica', attachSession({ db, now }), recolectorRouter({ now }));
   router.use(requireAulaHeader);
   router.use(express.json({ limit: '4mb' }));
   router.use(attachSession({ db, now }));
@@ -133,6 +138,8 @@ export function createAulaRouter({
   admin.use('/ebooks', adminEbooksRouter());
   // PayPal: órdenes, reembolsos, conciliación, precios en USD y diagnóstico.
   admin.use('/paypal', adminPayPalRouter(deps));
+  // Analítica del sitio: tráfico, comportamiento, embudo, personas y segmentos.
+  admin.use('/analitica', adminAnaliticaRouter({ now }));
   router.use('/admin', requireAdmin, admin);
 
   router.use((_req, _res, next) => next(notFound('Esta ruta del aula no existe.')));
