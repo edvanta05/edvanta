@@ -239,6 +239,14 @@ describe('slugs de curso · base de datos y rutas', () => {
     expect(html).not.toContain('"offers"');
   });
 
+  it('la ficha de un curado escrita en el HTML lleva su dirección vigente', async () => {
+    // Con la vieja (/cursos/<slug>), la aplicación no reconocía el curso
+    // hasta que respondía la API: ni su presentación ni su portada.
+    const html = await (await pedir('/api/paginas/slug/curso-de-farmacologia-cardiovascular-en-edutin')).text();
+    const datos = JSON.parse(html.match(/<script[^>]*id="datos-iniciales"[^>]*>([\s\S]*?)<\/script>/)[1]);
+    expect(datos.data.url).toBe('/curso-de-farmacologia-cardiovascular-en-edutin');
+  });
+
   it('mayúsculas, barra final y slugs del historial redirigen a la vigente', async () => {
     const mayus = await pedir('/api/paginas/slug/Curso-De-Farmacoterapia-De-La-Diabetes');
     expect(mayus.status).toBe(301);
