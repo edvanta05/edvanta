@@ -22,6 +22,7 @@ jobs:
         run: node --check api/lib/experiencia.js && node --check api/lib/aula/blocks.js
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Probar la edición y el importador
-        run: ./node_modules/.bin/vitest run src/aula/blocks/EditorDeClase.test.jsx
+        run: ./node_modules/.bin/vitest run src/__tests__/editor-de-clase.test.jsx
       - name: Compilar la aplicación completa
+        if: ${{ !cancelled() }}
         run: npm run build
