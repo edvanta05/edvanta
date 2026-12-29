@@ -126,13 +126,15 @@ export default function RichTextEditor({
 
   // Si el valor cambia desde fuera (otro bloque, recarga), el editor lo refleja.
   useEffect(() => {
-    if (!editor || editor.isFocused) return;
+    // Si la página tarda en montarse, Tiptap destruye este editor y crea otro: el destruido no se toca.
+    if (!editor || editor.isDestroyed || editor.isFocused) return;
     const current = editor.isEmpty ? '' : editor.getHTML();
     if ((value || '') !== current) editor.commands.setContent(value || '', { emitUpdate: false });
   }, [value, editor]);
 
   useEffect(() => {
-    editor?.setOptions({
+    if (!editor || editor.isDestroyed) return;
+    editor.setOptions({
       editorProps: {
         attributes: {
           ...editor.options.editorProps.attributes,

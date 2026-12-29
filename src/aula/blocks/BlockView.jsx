@@ -22,6 +22,7 @@ import { videosPrimero } from './orden';
 
 const PdfViewer = lazy(() => import('./PdfViewer'));
 const ExperienciaDeClase = lazy(() => import('../../components/experiencia/ExperienciaDeClase'));
+const DocumentoStudio = lazy(() => import('../../components/studio/DocumentoStudio'));
 
 const fileOf = (files, id) => (id ? files?.[id] || files?.[String(id)] || null : null);
 
@@ -586,6 +587,12 @@ export function BlockView({ block, files, onMedia, startAt, modoAutoria, onAvanc
       return (
         <Suspense fallback={<div className="flex justify-center py-10"><Spinner /></div>}>
           <ExperienciaDeClase data={data} permitirDescarga={Boolean(block.allowDownload)} idBase={`clase-${block.id}`} modoAutoria={Boolean(modoAutoria)} onAvance={onAvance} />
+        </Suspense>
+      );
+    case 'documento':
+      return (
+        <Suspense fallback={<div className="flex justify-center py-10"><Spinner /></div>}>
+          <DocumentoStudio doc={data} referencias={data.referencias} />
         </Suspense>
       );
     default:

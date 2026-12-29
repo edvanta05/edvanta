@@ -1,7 +1,7 @@
 /** Nombres, iconos y ayudas de los bloques de una clase. */
 import {
   AlignLeft, FileText, FolderDown, GalleryHorizontal, Heading, Image, Link2, Megaphone, Music, PanelTop,
-  Presentation, Sparkles, Video,
+  Presentation, Sparkles, Video, Workflow,
 } from 'lucide-react';
 
 export const BLOCK_META = {
@@ -18,6 +18,8 @@ export const BLOCK_META = {
   enlace: { label: 'Enlace externo', icon: Link2, description: 'Tarjeta que abre otra página en una pestaña nueva.' },
   destacado: { label: 'Recuadro destacado', icon: Megaphone, description: 'Nota importante, advertencia o consejo.' },
   experiencia: { label: 'Experiencia de clase', icon: Sparkles, description: 'Clase completa e interactiva: mapa conceptual, proceso, caso, repaso y referencias.' },
+  // Se edita en Edvanta Studio; el editor del aula lo muestra, pero no lo ofrece.
+  documento: { label: 'Bloques de Studio', icon: Workflow, description: 'Diagramas, matrices, ecuaciones y otros bloques de Edvanta Studio.', soloStudio: true },
 };
 
 export const CALLOUT_TONES = [

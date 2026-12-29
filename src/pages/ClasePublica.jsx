@@ -15,7 +15,7 @@
  * ============================================================
  */
 import { ACOMPANAMIENTO } from '../data/beneficiosCertificado';
-import { useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { ArrowRight, ChevronDown } from 'lucide-react';
 import SiteFooter from '../components/edvanta/SiteFooter';
@@ -40,6 +40,9 @@ import { REVISION_DE_CLASES, fechaLarga } from '../../api/lib/revision-de-clases
 import { TITULOS_DE_LECTURAS } from '../../api/lib/enlaces-de-salud.js';
 import { medirCta, rutaPrimeraUnidad, textoDePrecioCurso } from '../components/curso/BotonesDeCompra';
 
+// Los bloques de Studio traen sus estilos: solo se descargan si la clase los usa.
+const HtmlDeStudio = lazy(() => import('../components/studio/HtmlDeStudio'));
+
 const SITIO = 'https://edvanta.co';
 const Flecha = () => <i aria-hidden="true"><ArrowRight className="i" /></i>;
 
@@ -62,6 +65,7 @@ function ClaseEnTexto({ apoyo }) {
             </div>
           );
         }
+        if (p.tipo === 'documento') return <Suspense key={i} fallback={null}><HtmlDeStudio html={p.html} /></Suspense>;
         return <div key={i} className="aula-prose" dangerouslySetInnerHTML={{ __html: p.html }} />;
       })}
     </section>

@@ -435,6 +435,7 @@ const FORMS = {
 
 export function BlockForm({ type, value, onChange, errors = {}, files, onFile, allowDownload, onAllowDownload }) {
   const Form = FORMS[type];
+  if (type === 'documento') return <p className="text-sm text-[var(--aula-muted)]">Este bloque se edita en Edvanta Studio, en la misma clase. Aquí puedes moverlo, duplicarlo o eliminarlo.</p>;
   if (!Form) return <p className="text-sm text-[var(--aula-muted)]">Este tipo de bloque no se puede editar todavía.</p>;
   return (
     <div className="flex flex-col gap-5">

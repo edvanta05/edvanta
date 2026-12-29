@@ -69,7 +69,7 @@ export default function Marco() {
   const [plegado, setPlegado] = useState(guardado);
   const [cajon, setCajon] = useState(false);
   const { user, logout } = useAulaSession();
-  const { puede, roles } = useStudio();
+  const { puede, roles, cursos } = useStudio();
   const { pathname } = useLocation();
   useEffect(() => { setCajon(false); }, [pathname]);
   const plegar = () => setPlegado((v) => { try { localStorage.setItem(PLEGADO, v ? '0' : '1'); } catch { /* sin almacenamiento */ } return !v; });
@@ -90,7 +90,7 @@ export default function Marco() {
         </div>
         <nav aria-label="Edvanta Studio" className="flex-1 overflow-y-auto px-3 pb-4">
           {NAV.map((g) => {
-            const items = g.items.filter((i) => (!i.permiso || puede(i.permiso)) && (!i.externo || user?.role === 'admin'));
+            const items = g.items.filter((i) => (!i.permiso || puede(i.permiso)) && (!i.sitio || !cursos) && (!i.externo || user?.role === 'admin'));
             return items.length > 0 && (
               <div key={g.titulo} className="mt-4 first:mt-1">
                 {!corto && <p className="px-3 pb-1 text-[11px] font-bold uppercase tracking-[0.1em] text-[var(--aula-subtle)]">{g.titulo}</p>}

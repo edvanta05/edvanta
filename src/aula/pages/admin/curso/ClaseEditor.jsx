@@ -30,7 +30,7 @@ function BlockPicker({ open, onClose, types, onPick }) {
       <ul className="grid gap-2 sm:grid-cols-2">
         {types.map((t) => {
           const meta = BLOCK_META[t.type];
-          if (!meta) return null;
+          if (!meta || meta.soloStudio) return null;
           const Icon = meta.icon;
           return (
             <li key={t.type}>

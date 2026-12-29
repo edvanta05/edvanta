@@ -13,6 +13,7 @@
 import { BLOQUES } from './bloques.js';
 import { mapearTextos, videoDe } from './documento.js';
 import { numerar } from './citas.js';
+import { anclaDe } from './ancla.js';
 
 export const esc = (t) => String(t ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const CITA = /\[(\d{1,3}(?:[-,]\d{1,3})*)\]/g;
@@ -23,7 +24,7 @@ const conCitas = (html, refs) => (refs ? html.replace(CITA, (todo, dentro) => {
   return `<sup class="sd-cita">[${partes.map((p) => `<a href="#ref-${p.split('-')[0]}">${p}</a>`).join(',')}]</sup>`;
 }) : html);
 
-export const anclaDe = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 80);
+export { anclaDe };
 
 // ── Diagramas en SVG ────────────────────────────────────────
 /** Parte un texto en renglones de ancho aproximado. */
