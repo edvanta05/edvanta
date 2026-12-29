@@ -267,11 +267,15 @@ function MaterialEnLectura({ dato: a, permitirDescarga }) {
         <summary className="cursor-pointer font-semibold">Vista previa · Página {a.pagina}</summary>
         <iframe title={a.titulo} loading="lazy" src={enlace + pagina} className="mt-3 w-full rounded border" style={{ height: 'min(65vh, 620px)' }} />
       </details>}
-      {drive && <p className="text-sm">Se abre con tu cuenta de Google. Si tienes permiso, podrás descargarlo en la vista previa.</p>}
+      {drive && /^https:\/\/drive\.google\.com\/file\/d\/[\w-]+\/(?:view|preview)(?:[?#]|$)/.test(enlace) && (
+        <iframe title={`Vista previa · ${a.titulo}`} loading="lazy" referrerPolicy="no-referrer"
+          src={enlace.replace(/\/view(?=[?#]|$)/, '/preview')}
+          className="mt-3 w-full rounded-lg border" style={{ height: 'clamp(340px, 65vh, 690px)' }} />
+      )}
       <figcaption className="mt-3 text-sm"><Rico>{a.fuente}</Rico></figcaption>
       {enlace && <div className="mt-3 flex flex-wrap gap-5 text-sm font-semibold">
         <a href={enlace + pagina} target="_blank" rel="noopener noreferrer" className="underline">
-          {drive ? 'Vista previa en Drive' : a.tipo === 'pdf' ? 'Abrir PDF' : 'Ampliar imagen'}
+          {drive ? 'Abrir en Drive para ampliar o descargar' : a.tipo === 'pdf' ? 'Abrir PDF' : 'Ampliar imagen'}
         </a>
         {permitirDescarga && !drive && <a className="underline" href={fileUrl(a.fileId, { download: true })}>Descargar</a>}
       </div>}
