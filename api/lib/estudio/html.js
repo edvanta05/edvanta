@@ -214,7 +214,7 @@ export function htmlDeDocumento(doc, { medio = (s) => s, formula = (l) => `<code
 function citaConEnlace({ cita, url }) {
   const texto = esc(cita);
   if (!url) return texto;
-  const a = (dentro) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${dentro}</a>`;
+  const a = (dentro) => (!/^https?:\/\//i.test(url) ? dentro : `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${dentro}</a>`);
   return texto.includes(esc(url)) ? texto.replace(esc(url), () => a(esc(url))) : `${texto} ${a('Ver la fuente')}`;
 }
 export function htmlDeReferencias(referencias) {
