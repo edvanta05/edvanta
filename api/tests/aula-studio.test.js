@@ -3,7 +3,7 @@ import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { pngBytes, seedUser, startTestApp, uploadFile } from './helpers.js';
 import { publicarProgramados } from '../lib/aula/studio/contenidos.js';
 
-let app; let admin; let editora; let alumna; let nadie; let revisora;
+let app; let admin; let editora; let redactora; let alumna; let nadie; let revisora;
 let curso; let unidad; let clase1; let clase2; let inscripcion;
 const S = '/studio';
 const ok = (r, s = 200) => { expect(r.data?.error?.message ?? null, JSON.stringify(r.data?.error)).toBeNull(); expect(r.status).toBe(s); return r.data; };
@@ -12,8 +12,8 @@ const publico = async (ruta) => (await fetch(app.baseUrl.replace('/api/aula', `/
 beforeAll(async () => {
   app = await startTestApp();
   await seedUser(app.db, { email: 'admin@t.co', role: 'admin' });
-  for (const e of ['editora', 'alumna', 'nadie', 'revisora']) await seedUser(app.db, { email: `${e}@t.co` });
-  [admin, editora, alumna, nadie, revisora] = await Promise.all(['admin', 'editora', 'alumna', 'nadie', 'revisora'].map(async (e) => { const c = app.client(); c.user = await c.login(`${e}@t.co`, 'clave-segura-123'); return c; }));
+  for (const e of ['editora', 'alumna', 'nadie', 'revisora', 'redactora']) await seedUser(app.db, { email: `${e}@t.co` });
+  [admin, editora, alumna, nadie, revisora, redactora] = await Promise.all(['admin', 'editora', 'alumna', 'nadie', 'revisora', 'redactora'].map(async (e) => { const c = app.client(); c.user = await c.login(`${e}@t.co`, 'clave-segura-123'); return c; }));
   curso = ok(await admin.post('/admin/courses', { title: 'Calidad de prueba', kind: 'edvanta', category: 'Calidad' }), 201);
   unidad = ok(await admin.post(`/admin/courses/${curso.id}/modules`, { title: 'Unidad 1' }), 201);
   const nueva = async (title) => {
@@ -37,6 +37,7 @@ describe('permisos', () => {
   });
   it('quien administra asigna roles y cursos; cada rol hace solo lo suyo', async () => {
     ok(await admin.put(`${S}/permisos`, { email: 'editora@t.co', roles: ['editor'], cursos: [curso.id] }));
+    ok(await admin.put(`${S}/permisos`, { email: 'redactora@t.co', roles: ['editor'] }));
     ok(await admin.put(`${S}/permisos`, { email: 'revisora@t.co', roles: ['revisor_cientifico'] }));
     expect(ok(await editora.get(`${S}/yo`)).permisos).not.toContain('contenido.publicar');
     expect((await editora.get(`${S}/permisos`)).status).toBe(403);
@@ -44,6 +45,8 @@ describe('permisos', () => {
     const otro = ok(await admin.post('/admin/courses', { title: 'Curso ajeno', kind: 'edvanta', category: 'Otra' }), 201);
     expect((await editora.get(`${S}/cursos/${otro.id}`)).status).toBe(403);
     expect(ok(await editora.get(`${S}/cursos`)).cursos.map((c) => c.id)).toEqual([curso.id]);
+    // Con cursos asignados tampoco se llega al resto del sitio.
+    expect((await editora.post(`${S}/contenidos`, { tipo: 'articulo', titulo: 'x' })).status).toBe(403);
     // La sesión del aula sigue igual: no ve a otras personas.
     expect((await editora.get('/admin/summary')).status).toBe(403);
   });
@@ -129,6 +132,13 @@ describe('una clase del aula', () => {
     expect(JSON.stringify(g.datos)).not.toContain('javascript');
     expect((await admin.post(`${S}/contenidos/${id}/estado`, { a: 'aprobado' })).data.error.code).toBe('incompleto');
   });
+  it('no se referencia un archivo que no es tuyo', async () => {
+    const ajeno = await uploadFile(admin, { purpose: 'contenido', filename: 'privado.pdf', bytes: Buffer.concat([Buffer.from('%PDF-1.4\n'), Buffer.alloc(300, 0x20)]) });
+    const c = ok(await editora.get(`${S}/contenidos/${id}`));
+    const poner = (cli, rev) => cli.put(`${S}/contenidos/${id}`, { revision: rev, auto: true, datos: { ...c.datos, bloques: [...c.datos.bloques, { type: 'pdf', data: { fileId: ajeno.id, title: 'Privado' } }] } });
+    expect((await poner(editora, c.revision)).data.error.field).toBe('archivo');
+    ok(await poner(admin, c.revision));
+  });
   it('la estructura: unidad y clase nuevas desde Studio', async () => {
     const u = ok(await admin.post(`${S}/cursos/${curso.id}/estructura`, { accion: 'crear_unidad', titulo: 'Unidad 2' }));
     const l = ok(await admin.post(`${S}/cursos/${curso.id}/estructura`, { accion: 'crear_clase', unidadId: u.id, titulo: 'Clase nueva' }));
@@ -144,10 +154,10 @@ describe('una clase del aula', () => {
 
 describe('artículos, fichas y monografías', () => {
   it('artículo nuevo: se ve en su dirección solo al publicarlo, y al archivarlo deja de verse', async () => {
-    const id = ok(await editora.post(`${S}/contenidos`, { tipo: 'articulo', titulo: 'Gestión del riesgo' }), 201).id;
+    const id = ok(await redactora.post(`${S}/contenidos`, { tipo: 'articulo', titulo: 'Gestión del riesgo' }), 201).id;
     expect((await publico('/articulo/gestion-del-riesgo')).contenido).toBeNull();
-    let c = ok(await editora.get(`${S}/contenidos/${id}`));
-    ok(await editora.put(`${S}/contenidos/${id}`, { revision: c.revision, seo: { titulo: 'T', descripcion: 'D' }, datos: { bloques: [{ id: 'x', tipo: 'texto', datos: { html: '<h1>A</h1><p onclick="x()">Hola <a href="javascript:alert(1)">z</a></p>' } }] } }));
+    let c = ok(await redactora.get(`${S}/contenidos/${id}`));
+    ok(await redactora.put(`${S}/contenidos/${id}`, { revision: c.revision, seo: { titulo: 'T', descripcion: 'D' }, datos: { bloques: [{ id: 'x', tipo: 'texto', datos: { html: '<h1>A</h1><p onclick="x()">Hola <a href="javascript:alert(1)">z</a></p>' } }] } }));
     ok(await admin.post(`${S}/contenidos/${id}/estado`, { a: 'aprobado' }));
     const aviso = await admin.post(`${S}/contenidos/${id}/publicar`, {});
     expect(aviso.data.error.code).toBe('con_avisos');
@@ -172,13 +182,13 @@ describe('artículos, fichas y monografías', () => {
   });
   it('una ficha solo cambia textos; precio y estructura están protegidos', async () => {
     const base = { slug: 'curso-x', titulo: 'Guía X', precio: 90000, puntos: ['a', 'b'], checkout: 'https://pay.hotmart.com/1' };
-    const { id } = ok(await editora.post(`${S}/contenidos/importar`, { tipo: 'guia', formato: 'ficha', slug: 'guia-x', ruta: '/guia/guia-x', titulo: 'Guía X', datos: base }), 201);
-    const c = ok(await editora.get(`${S}/contenidos/${id}`));
+    const { id } = ok(await redactora.post(`${S}/contenidos/importar`, { tipo: 'guia', formato: 'ficha', slug: 'guia-x', ruta: '/guia/guia-x', titulo: 'Guía X', datos: base }), 201);
+    const c = ok(await redactora.get(`${S}/contenidos/${id}`));
     const poner = (cli, d) => cli.put(`${S}/contenidos/${id}`, { revision: c.revision, datos: { ...base, ...d } });
-    expect((await poner(editora, { precio: 1 })).data.error.code).toBe('campo_protegido');
-    expect((await poner(editora, { checkout: 'https://malo.co' })).data.error.code).toBe('campo_protegido');
+    expect((await poner(redactora, { precio: 1 })).data.error.code).toBe('campo_protegido');
+    expect((await poner(redactora, { checkout: 'https://malo.co' })).data.error.code).toBe('campo_protegido');
     expect((await poner(admin, { slug: 'otro' })).data.error.code).toBe('campo_protegido');
-    ok(await poner(editora, { titulo: 'Guía X, edición 2', puntos: ['a', 'b', 'c'] }));
+    ok(await poner(redactora, { titulo: 'Guía X, edición 2', puntos: ['a', 'b', 'c'] }));
     ok(await admin.post(`${S}/contenidos/${id}/estado`, { a: 'aprobado' }));
     ok(await admin.post(`${S}/contenidos/${id}/publicar`, {}));
     expect((await publico('/guia/guia-x')).contenido.cambios.sort((a, b) => (a.ruta > b.ruta ? -1 : 1))).toEqual([{ ruta: 'titulo', valor: 'Guía X, edición 2' }, { ruta: 'puntos', valor: ['a', 'b', 'c'] }]);

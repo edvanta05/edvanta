@@ -71,6 +71,10 @@ const clase = {
         p.push({ ruta: `bloques.${i}${m.campo ? `.data.${m.campo}` : ''}`, mensaje: `Bloque ${i + 1} (${BLOCK_TYPES[b.type].label}): ${m.mensaje}` });
       }
     });
+    d.bloques.forEach((b, i) => {
+      // Su autorización es un dato interno y la clase se guarda tal cual la leen los estudiantes.
+      if (b.type === 'documento' && (b.data?.bloques || []).some((x) => x.tipo === 'testimonio')) p.push({ ruta: `bloques.${i}`, mensaje: `Bloque ${i + 1}: los testimonios van en las páginas del sitio, no en una clase.` });
+    });
     if (d.completionRule === 'video' && !d.bloques.some((b) => b.type === 'video')) p.push({ ruta: 'completionRule', mensaje: 'La clase se completa al ver un video, pero no tiene ninguno.' });
     return p;
   },

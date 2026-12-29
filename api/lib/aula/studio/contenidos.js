@@ -7,7 +7,9 @@
  *  409 y no pisa a la otra persona. Las versiones no se reescriben.
  * ============================================================
  */
+import { fileAccess } from '../access.js';
 import { audit } from '../audit.js';
+import { blockFileIds } from '../blocks.js';
 import { many, one, whereBuilder } from '../db.js';
 import { badRequest, conflict, forbidden, notFound, oneOf, paging, pageResult, str } from '../http.js';
 import { rutaEnAula } from '../../slugs-publicos.js';
@@ -47,7 +49,7 @@ export async function cargar(db, id, studio = null, { bloquear = false } = {}) {
   if (bloquear) await db.query('SELECT id FROM aula_studio_contenidos WHERE id = $1 FOR UPDATE', [id]);
   const c = await one(db, `${SELECT} WHERE c.id = $1`, [id]);
   if (!c) throw notFound('No encontramos ese contenido.');
-  if (studio && c.course_id) exigirCurso(studio, c.course_id);
+  if (studio) exigirCurso(studio, c.course_id);
   return c;
 }
 
@@ -65,7 +67,7 @@ export async function listar(db, query, studio) {
   if (query.vencida === '1') w.and('c.proxima_revision < CURRENT_DATE');
   if (query.sinFuentes === '1') w.and(SIN_FUENTES);
   if (query.q) { const q = w.param(`%${String(query.q).slice(0, 120).replace(/[\\%_]/g, '\\$&')}%`); w.and(`(c.titulo ILIKE ${q} OR c.slug ILIKE ${q})`); }
-  if (studio.cursos) w.and(`(c.course_id IS NULL OR c.course_id = ANY(${w.param(studio.cursos)}::bigint[]))`);
+  if (studio.cursos) w.and(`c.course_id = ANY(${w.param(studio.cursos)}::bigint[])`);
   const { total } = await one(db, `SELECT count(*)::int AS total FROM aula_studio_contenidos c ${w.sql}`, w.params);
   const orden = { titulo: 'c.titulo', reciente: 'c.updated_at DESC', revision: 'c.proxima_revision NULLS LAST' }[query.orden] || 'c.updated_at DESC';
   const filas = await many(db, `${SELECT} ${w.sql} ORDER BY ${orden}, c.id DESC LIMIT ${w.param(p.size)} OFFSET ${w.param(p.offset)}`, w.params);
@@ -163,6 +165,7 @@ const leerMeta = (b) => ({
 
 export async function crear(db, body, { studio, actor, ip, now = new Date() }) {
   exigir(studio, 'contenido.editar');
+  exigirCurso(studio, null);
   const tipo = oneOf(body.tipo, 'tipo', 'El tipo', Object.keys(TIPOS));
   const def = TIPOS[tipo];
   if (!def.ruta) throw badRequest(tipo === 'clase' ? 'Las clases se crean desde su curso.' : 'Las páginas de este tipo tienen su diseño en el sitio: ábrelas desde su lista para editarlas.');
@@ -237,6 +240,7 @@ export async function traerDelAula(db, id, { studio, actor, now = new Date() }) 
 // ── Importar lo que hoy está en el código del sitio ─────────
 export async function importar(db, body, { studio, actor, ip, now = new Date() }) {
   exigir(studio, 'contenido.editar');
+  exigirCurso(studio, null);
   const tipo = oneOf(body.tipo, 'tipo', 'El tipo', Object.keys(TIPOS).filter((t) => t !== 'clase'));
   const def = TIPOS[tipo];
   const formato = body.formato === 'ficha' && def.admiteFicha ? 'ficha' : def.formato;
@@ -292,6 +296,16 @@ async function conFuentes(tx, datos, fuentes, actor, now) {
   return { ...datos, bloques, bibliografia: ids.filter((id) => id && !usados.has(id)) };
 }
 
+/** Un archivo que no estaba en la clase solo entra si quien edita puede verlo. */
+async function exigirArchivos(tx, c, datos, actor) {
+  const de = (d) => new Set(d.bloques.flatMap((b) => blockFileIds(b.type, b.data || {})).map(Number).filter((n) => n > 0));
+  const antes = de(c.datos);
+  const nuevos = [...de(datos)].filter((f) => !antes.has(f));
+  if (!nuevos.length) return;
+  const user = await one(tx, 'SELECT id, role FROM aula_users WHERE id = $1', [actor.id]);
+  for (const f of nuevos) if (!(await fileAccess(tx, user, f))?.canView) throw badRequest('Uno de los archivos no está en tu biblioteca. Súbelo o elígelo de nuevo.', { field: 'archivo' });
+}
+
 // ── Guardar ─────────────────────────────────────────────────
 export async function guardar(db, id, body, { studio, actor, ip, now = new Date(), clase = null, motivo = null }) {
   return db.tx(async (tx) => {
@@ -307,6 +321,7 @@ export async function guardar(db, id, body, { studio, actor, ip, now = new Date(
 
     const n = { ...c };
     if (body.datos !== undefined) n.datos = FORMATOS[c.formato].leer(c.formato === 'monografia' ? { ...body.datos, slug: c.slug } : body.datos, { base: c.datos, comercial: puede(studio, 'contenido.comercial') });
+    if (c.formato === 'clase') await exigirArchivos(tx, c, n.datos, actor);
     if (body.titulo !== undefined) n.titulo = str(body.titulo, 'titulo', 'El título', { max: 300 });
     if (c.formato === 'clase') n.titulo = n.datos.title;
     if (body.seo !== undefined) n.seo = leerSeo(body.seo);
@@ -447,12 +462,10 @@ async function revisarParaPublicar(db, c) {
     if (!c.seo?.descripcion) avisos.push({ ruta: 'seo.descripcion', mensaje: 'Falta la descripción para buscadores.' });
     if (SALUD.has(c.tipo) && !F.referenciasCitadas(c.datos).length) avisos.push({ ruta: 'referencias', mensaje: 'Un contenido de salud debería citar sus fuentes.' });
   }
-  if (c.formato !== 'clase') {
-    const claves = [...new Set(JSON.stringify(c.datos).match(/medio:[0-9a-f-]{36}/g) || [])].map((m) => m.slice(6));
-    if (claves.length) {
-      const pub = new Set((await many(db, 'SELECT clave::text FROM aula_studio_medios WHERE publico AND archivado_en IS NULL AND clave = ANY($1::uuid[])', [claves])).map((x) => x.clave));
-      if (claves.some((k) => !pub.has(k))) problemas.push({ ruta: 'medios', mensaje: 'Hay un archivo de la biblioteca que no es público. Márcalo como público o cámbialo.' });
-    }
+  const claves = [...new Set(JSON.stringify(c.datos).match(/medio:[0-9a-f-]{36}/g) || [])].map((m) => m.slice(6));
+  if (claves.length) {
+    const pub = new Set((await many(db, 'SELECT clave::text FROM aula_studio_medios WHERE publico AND archivado_en IS NULL AND clave = ANY($1::uuid[])', [claves])).map((x) => x.clave));
+    if (claves.some((k) => !pub.has(k))) problemas.push({ ruta: 'medios', mensaje: 'Hay un archivo de la biblioteca que no es público. Márcalo como público o cámbialo.' });
   }
   return { problemas, avisos };
 }

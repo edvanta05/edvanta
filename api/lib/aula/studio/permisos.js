@@ -91,7 +91,7 @@ export function exigir(studio, permiso) {
 export const conPermiso = (permiso) => (req, _res, next) => {
   try { exigir(req.studio, permiso); next(); } catch (err) { next(err); }
 };
-/** Con cursos asignados, solo se tocan las clases de esos cursos. */
+/** Con cursos asignados solo se ven y se tocan esas clases: ni otros cursos ni el resto del sitio. */
 export function exigirCurso(studio, courseId) {
   if (studio.cursos && !studio.cursos.includes(Number(courseId))) throw forbidden('Tu rol en Studio solo cubre los cursos que tienes asignados.');
 }

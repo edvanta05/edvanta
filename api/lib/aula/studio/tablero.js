@@ -3,7 +3,7 @@ import { many, one } from '../db.js';
 import { SIN_FUENTES } from './contenidos.js';
 
 export async function tablero(db, studio) {
-  const alcance = studio.cursos ? 'AND (c.course_id IS NULL OR c.course_id = ANY($1::bigint[]))' : 'AND $1::bigint[] IS NULL';
+  const alcance = studio.cursos ? 'AND c.course_id = ANY($1::bigint[])' : 'AND $1::bigint[] IS NULL';
   const p = [studio.cursos];
   const aula = await one(db, `SELECT
       count(*) FILTER (WHERE c.kind = 'edvanta')::int AS cursos, count(*) FILTER (WHERE c.kind = 'edvanta' AND c.status = 'publicado')::int AS "cursosPublicados",
