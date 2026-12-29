@@ -21,7 +21,7 @@ const boton = 'inline-flex min-h-9 items-center justify-center gap-1.5 rounded-l
 const activo = 'bg-[var(--aula-primary-soft)] text-[var(--aula-primary)]';
 const tenue = 'text-xs font-medium text-[var(--aula-muted)]';
 const tipos = { imagen: 'Imagen', pdf: 'PDF', drive: 'Drive', tabla: 'Tabla', pausa: 'Pregunta' };
-const piezas = ['figuras', 'pausas', 'acciones', 'presentaciones', 'ilustraciones'];
+const piezas = ['figuras', 'pausas', 'acciones', 'presentaciones', 'ilustraciones', 'dialogos'];
 
 function Boton({ nombre, icono: Icono, children, ...props }) {
   return <button type="button" title={nombre} aria-label={nombre} className={boton} {...props}>
