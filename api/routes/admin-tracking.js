@@ -321,19 +321,19 @@ router.get('/analytics', async (_req, res) => {
           (SELECT COALESCE(SUM(transaction_amount), 0) FROM orders WHERE status = 'approved') AS revenue_total
       ),
       daily AS (
-        SELECT to_char(d.d, 'YYYY-MM-DD') AS day, d.d AS date
-        FROM generate_series(NOW() - INTERVAL '29 days', NOW(), INTERVAL '1 day') AS d(d)
+        SELECT to_char(d.d, 'YYYY-MM-DD') AS day, d.d::date AS date
+        FROM generate_series((NOW() AT TIME ZONE 'America/Bogota')::date - 29, (NOW() AT TIME ZONE 'America/Bogota')::date, INTERVAL '1 day') AS d(d)
       ),
       leads_daily AS (
-        SELECT date_trunc('day', created_at) AS day, COUNT(*)::int AS n FROM leads
+        SELECT (created_at AT TIME ZONE 'America/Bogota')::date AS day, COUNT(*)::int AS n FROM leads
         WHERE created_at >= NOW() - INTERVAL '30 days' GROUP BY 1
       ),
       events_daily AS (
-        SELECT date_trunc('day', created_at) AS day, COUNT(*)::int AS n FROM lead_events
+        SELECT (created_at AT TIME ZONE 'America/Bogota')::date AS day, COUNT(*)::int AS n FROM lead_events
         WHERE created_at >= NOW() - INTERVAL '30 days' GROUP BY 1
       ),
       orders_daily AS (
-        SELECT date_trunc('day', COALESCE(date_approved, logged_at)) AS day, COUNT(*)::int AS n,
+        SELECT (COALESCE(date_approved, logged_at) AT TIME ZONE 'America/Bogota')::date AS day, COUNT(*)::int AS n,
                COALESCE(SUM(transaction_amount), 0) AS revenue
         FROM orders WHERE status = 'approved' AND COALESCE(date_approved, logged_at) >= NOW() - INTERVAL '30 days'
         GROUP BY 1

@@ -408,7 +408,7 @@
 :where(.pg,.c-raiz) .c-ov .c-vd{border-radius:24px}
 :where(.pg,.c-raiz) .c-ov .c-vd .c-po>b{font-size:17px;left:20px;right:20px;bottom:16px}
 p.c-cr:is(.c-ov *){color:#1a1a1a;font-size:15px;line-height:1.5}
-.c-raiz .c-ov .c-cr a{color:#1f666c}
+.c-raiz .c-ov .c-cr a,.pg.c-ov .c-cr a{color:#1f666c}
 /* Recordatorio del certificado y acompañamiento, sin tarjeta con sombra */
 .c-raiz :is(.aula-cert-tarjeta,.aula-cert-acompanamiento){border:0;box-shadow:none;border-radius:30px;background:linear-gradient(118deg,#efecfa,#e2f3f2);padding:28px 30px;margin:0}
 .c-raiz .camino-etiqueta{text-transform:none;letter-spacing:0;font-size:16px;color:#1f666c}

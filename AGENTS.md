@@ -105,6 +105,7 @@ Windows note: use `npm.cmd` if PowerShell blocks `npm.ps1`.
 | `src/App.jsx` | Public frontend routes |
 | `src/config/api.js` | Builds API URLs; empty `VITE_API_URL` means relative `/api` |
 | `src/lib/analitica.js` + `api/lib/aula/analitica.js` | First-party analytics: site tracker, collector `POST /api/aula/analitica/eventos`, reports and people segments. Panel `/aula/admin/analitica` (`/admin/tracking` redirects there; old panel at `/admin/tracking/anterior`). Privacy rules (consent, health pages area-only, 180-day retention) in `docs/ANALITICA.md` |
+- `api/lib/aula/estrategia/` + `src/aula/pages/admin/estrategia/`: commercial strategy panel at `/aula/admin/estrategia` (next actions, forecast, customer groups, campaigns and attribution, A/B tests, simulator). It proposes; it never sends, prices or publishes. Methods and limits in `docs/ESTRATEGIA-COMERCIAL.md`.
 | `src/config/links.js` | WhatsApp, Hotmart, email and social links |
 | `src/context/CartContext.jsx` | Global cart and localStorage persistence |
 | `src/data/products.js` | Visible Biblioteca KH products |

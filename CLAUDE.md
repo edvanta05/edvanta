@@ -55,6 +55,7 @@ node --check server.js
 - `api/routes/list-orders.js`: admin order listing.
 - `src/studio/` + `api/lib/aula/studio/` + `api/lib/estudio/`: Edvanta Studio, the CMS at `/studio` (editor, versions, approval, references, AI proposals). Start at `docs/studio/ARQUITECTURA.md`; status in `docs/studio/ESTADO.md`. AI agents only propose; never let them approve or publish.
 - `src/lib/analitica.js` + `api/lib/aula/analitica.js` + `api/routes/aula/analitica.js`: first-party analytics (traffic, behavior, funnel, live visits, people segments). Panel `/aula/admin/analitica`; `/admin/tracking` redirects there. Consent and health-page rules in `docs/ANALITICA.md`.
+- `api/lib/aula/estrategia/` + `src/aula/pages/admin/estrategia/`: commercial strategy panel at `/aula/admin/estrategia` (next actions, forecast, customer groups, campaigns and attribution, A/B tests, simulator). It proposes; it never sends, prices or publishes. Methods and limits in `docs/ESTRATEGIA-COMERCIAL.md`.
 - `api/migrations/001_orders.sql`: orders schema.
 - `docker-compose.yaml`: Coolify stack.
 - `nginx.conf`: SPA fallback and API proxy.
