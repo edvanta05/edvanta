@@ -48,15 +48,18 @@ export async function leadEventsRoute(req, res) {
     return res.json({ ok: true, stored: false });
   }
 
+  // El navegador (src/lib/leadEvents.js) manda la atribución en camelCase
+  // (utmSource, landingPath…); se aceptan las dos formas.
+  const m = (snake, camel) => metadata[snake] ?? metadata[camel];
   const safeMetadata = {
     source: clean(metadata.source, 80) || null,
-    utm_source: clean(metadata.utm_source, 160) || null,
-    utm_medium: clean(metadata.utm_medium, 160) || null,
-    utm_campaign: clean(metadata.utm_campaign, 160) || null,
-    utm_content: clean(metadata.utm_content, 160) || null,
-    utm_term: clean(metadata.utm_term, 160) || null,
-    landing_path: clean(metadata.landing_path, 255) || null,
-    source_page: clean(metadata.source_page, 1000) || null,
+    utm_source: clean(m('utm_source', 'utmSource'), 160) || null,
+    utm_medium: clean(m('utm_medium', 'utmMedium'), 160) || null,
+    utm_campaign: clean(m('utm_campaign', 'utmCampaign'), 160) || null,
+    utm_content: clean(m('utm_content', 'utmContent'), 160) || null,
+    utm_term: clean(m('utm_term', 'utmTerm'), 160) || null,
+    landing_path: clean(m('landing_path', 'landingPath'), 255) || null,
+    source_page: clean(m('source_page', 'sourcePage'), 1000) || null,
   };
 
   try {

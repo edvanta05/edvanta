@@ -43,6 +43,16 @@ import { ToastProvider } from './ui/Toast';
 const Resumen = lazy(() => import('./pages/admin/Resumen'));
 const Finanzas = lazy(() => import('./pages/admin/Finanzas'));
 const Estadistica = lazy(() => import('./pages/admin/Estadistica'));
+const AnaliticaLayout = lazy(() => import('./pages/admin/analitica/Analitica'));
+const AnaliticaResumen = lazy(() => import('./pages/admin/analitica/Analitica').then((m) => ({ default: m.AnaliticaResumen })));
+const AnaliticaTrafico = lazy(() => import('./pages/admin/analitica/Trafico'));
+const AnaliticaComportamiento = lazy(() => import('./pages/admin/analitica/Comportamiento'));
+const AnaliticaEmbudo = lazy(() => import('./pages/admin/analitica/Comportamiento').then((m) => ({ default: m.EmbudoAnalitica })));
+const AnaliticaVisitas = lazy(() => import('./pages/admin/analitica/Visitas'));
+const AnaliticaVisita = lazy(() => import('./pages/admin/analitica/Visitas').then((m) => ({ default: m.Visita })));
+const AnaliticaPersonas = lazy(() => import('./pages/admin/analitica/Personas'));
+const AnaliticaSegmentos = lazy(() => import('./pages/admin/analitica/Personas').then((m) => ({ default: m.Segmentos })));
+const AnaliticaPersona = lazy(() => import('./pages/admin/analitica/Persona'));
 const Embudo = lazy(() => import('./pages/admin/Embudo'));
 const Correos = lazy(() => import('./pages/admin/Correos'));
 const ImportarLista = lazy(() => import('./pages/admin/ImportarLista'));
@@ -161,6 +171,7 @@ const TITLES = [
   [/^(?:\/aula|\/campus)\/admin\/embudo/, 'Embudo de ventas'],
   [/^(?:\/aula|\/campus)\/admin\/finanzas/, 'Finanzas'],
   [/^(?:\/aula|\/campus)\/admin\/estadistica/, 'Estadística'],
+  [/^(?:\/aula|\/campus)\/admin\/analitica/, 'Analítica y segmentos'],
   [/^(?:\/aula|\/campus)\/admin\/participantes\/importar/, 'Importar participantes'],
   [/^(?:\/aula|\/campus)\/admin\/participantes/, 'Participantes'],
   [/^(?:\/aula|\/campus)\/admin/, 'Administración'],
@@ -296,6 +307,17 @@ export default function AulaApp({ base = AULA_PROFESIONAL }) {
               <Route path="afiliados/:id" element={<AdminAfiliado />} />
               <Route path="finanzas" element={<Finanzas />} />
               <Route path="estadistica" element={<Estadistica />} />
+              <Route path="analitica" element={<AnaliticaLayout />}>
+                <Route index element={<AnaliticaResumen />} />
+                <Route path="trafico" element={<AnaliticaTrafico />} />
+                <Route path="comportamiento" element={<AnaliticaComportamiento />} />
+                <Route path="embudo" element={<AnaliticaEmbudo />} />
+                <Route path="visitas" element={<AnaliticaVisitas />} />
+                <Route path="visita/:id" element={<AnaliticaVisita />} />
+                <Route path="personas" element={<AnaliticaPersonas />} />
+                <Route path="persona" element={<AnaliticaPersona />} />
+                <Route path="segmentos" element={<AnaliticaSegmentos />} />
+              </Route>
               <Route path="cursos" element={<Cursos />} />
               <Route path="cursos/:id" element={<CursoLayout />}>
                 <Route index element={<Contenido />} />

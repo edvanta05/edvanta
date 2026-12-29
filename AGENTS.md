@@ -104,6 +104,7 @@ Windows note: use `npm.cmd` if PowerShell blocks `npm.ps1`.
 |---|---|
 | `src/App.jsx` | Public frontend routes |
 | `src/config/api.js` | Builds API URLs; empty `VITE_API_URL` means relative `/api` |
+| `src/lib/analitica.js` + `api/lib/aula/analitica.js` | First-party analytics: site tracker, collector `POST /api/aula/analitica/eventos`, reports and people segments. Panel `/aula/admin/analitica` (`/admin/tracking` redirects there; old panel at `/admin/tracking/anterior`). Privacy rules (consent, health pages area-only, 180-day retention) in `docs/ANALITICA.md` |
 | `src/config/links.js` | WhatsApp, Hotmart, email and social links |
 | `src/context/CartContext.jsx` | Global cart and localStorage persistence |
 | `src/data/products.js` | Visible Biblioteca KH products |
@@ -409,6 +410,7 @@ Backend runtime:
 - `MP_WEBHOOK_SECRET` (Mercado Pago app > Webhooks > Configurar notificaciones; validates `x-signature`)
 - `MP_IVA_CERO` (optional, `si` = send IVA 0 in preferences; tax decision for the owner)
 - `PAYPAL_ENV` (`sandbox` | `live`), `PAYPAL_CLIENT_ID`, `PAYPAL_CLIENT_SECRET` (server only), `PAYPAL_WEBHOOK_ID`, `PAYPAL_MERCHANT_ID` (recommended), `PAYPAL_CONVERSION` (`apagada` = no TRM conversion), `PAYPAL_CONCILIACION` (`apagada` = no 15-min reconciliation). PayPal (USD) charges courses, ebooks and guides with files: `api/lib/paypal-tienda.js`, `/api/aula/paypal/*`, `/api/paypal-webhook` (register `https://api.edvanta.co/api/paypal-webhook`). USD prices: `paypal_precios_usd`, or COP / official TRM (fails closed), courses included. Course prices (COP): tiers in `aula_courses.certificate_price`, rules in `api/lib/precio-certificado.js`, see `docs/PRECIOS.md`. The button is hidden while the client id or secret is missing. See `docs/PAYPAL.md`.
+- `ANALITICA_DIAS_EVENTOS` (default 180, min 30): days analytics events are kept; `ANALITICA_DEPURACION=apagada` turns off the daily cleanup. See `docs/ANALITICA.md`.
 - `BREVO_API_KEY` (or `RESEND_API_KEY` as fallback), `BREVO_WEBHOOK_TOKEN`
 - `FROM_EMAIL`
 - `NOTIFY_EMAIL`

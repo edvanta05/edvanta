@@ -4,6 +4,7 @@ import { CheckCircle2, CheckSquare, MessageCircle } from 'lucide-react';
 import { enviarSolicitud } from '../../lib/solicitudes';
 import { waLink } from '../../config/links';
 import { trackEvent } from '../../utils/analytics';
+import { rememberLeadEmail } from '../../lib/leadIdentity';
 import {
   AREAS_CAPACITACION, MODALIDADES, PERFILES_CAPACITACION, TIPOS_DE_ORGANIZACION,
 } from '../../data/edvanta/capacitacion';
@@ -131,6 +132,7 @@ export default function FormularioCapacitacion({
     if (r.ok) {
       setEstado('listo');
       trackEvent('solicitud_enviada', { tipo: 'propuesta', referencia, areas: areas.length, paquete: datos.paquete || null });
+      rememberLeadEmail(datos.correo);
       return;
     }
     setEstado('editando');

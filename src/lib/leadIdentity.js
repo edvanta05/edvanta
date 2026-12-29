@@ -30,4 +30,7 @@ export function rememberLeadEmail(email) {
   } catch {
     /* almacenamiento no disponible: el evento sigue sin email */
   }
+  // El rastreador propio (lib/analitica.js) une la navegación a este correo,
+  // solo si la persona aceptó la analítica.
+  try { window.dispatchEvent(new CustomEvent('edvanta:identidad')); } catch { /* sin eventos */ }
 }

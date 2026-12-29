@@ -165,6 +165,7 @@ import CartToast     from './components/CartToast';
 import PaymentStatus from './components/PaymentStatus';
 import PosicionAlNavegar from './components/PosicionAlNavegar';
 import AnalyticsConsent from './components/AnalyticsConsent';
+import RastreadorAnalitica from './components/RastreadorAnalitica';
 import AcademiaLinkModal from './components/AcademiaLinkModal';
 import { DIRECCIONES_ANTIGUAS } from './data/edvanta/direcciones';
 
@@ -490,7 +491,9 @@ export default function App() {
         {/* Panel admin interno (oculto, ruta directa) */}
         <Route path="/admin/orders" element={<AdminOrders />} />
         <Route path="/admin/academia" element={<AdminAcademia />} />
-        <Route path="/admin/tracking" element={<AdminTracking />} />
+        {/* La analítica nueva vive en el aula (sesión de administración, sin token). El panel anterior sigue a mano. */}
+        <Route path="/admin/tracking" element={<Navigate to="/aula/admin/analitica" replace />} />
+        <Route path="/admin/tracking/anterior" element={<AdminTracking />} />
         <Route path="/admin/community" element={<AdminCommunityPage />} />
         <Route path="/admin/edvanta" element={<AdminEdvantaContent />} />
         <Route path="/admin/design" element={<AdminDesign />} />
@@ -541,6 +544,7 @@ export default function App() {
       {/* Globales: carrito, toast y resultado de pago (fuera del aula) y consentimiento */}
       <StoreGlobals />
       <AnalyticsConsent />
+      <RastreadorAnalitica />
       <AcademiaLinkModal />
       </ProfessionalProvider>
     </AuthProvider>

@@ -1,6 +1,7 @@
 import { apiUrl } from '../config/api';
 import { getAttribution } from '../utils/analytics';
 import { getLeadEmail } from './leadIdentity';
+import { registrarEvento } from './analitica';
 
 /**
  * Registra un evento comercial/educativo de Feliz Sin Tiroides
@@ -11,6 +12,8 @@ import { getLeadEmail } from './leadIdentity';
  */
 export function trackLeadEvent(eventType, extra = {}) {
   if (typeof window === 'undefined') return;
+  // También en la analítica del sitio, sin correo (va aparte, con permiso).
+  registrarEvento(eventType, { recurso: extra.resourceSlug || undefined, producto: extra.productId || undefined, origen: extra.source || undefined });
   const attribution = getAttribution();
   const payload = {
     eventType,

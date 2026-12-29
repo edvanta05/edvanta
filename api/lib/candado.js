@@ -29,6 +29,7 @@ export const CANDADOS = Object.freeze({
   CAMPANAS_PANEL: 7_420_007, // campañas escritas en el panel (lib/aula/correos-panel.js)
   PAYPAL: 7_420_008,         // conciliación de órdenes de PayPal (lib/paypal-tienda.js)
   ARCHIVOS_PAQUETES: 7_420_009, // PDF de Materiales de campo en las clases (lib/aula/paquetes-sembrados.js)
+  ANALITICA: 7_420_010,      // depuración de la analítica del sitio (lib/aula/analitica.js)
 });
 
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));

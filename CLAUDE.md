@@ -53,6 +53,7 @@ node --check server.js
 - `src/pages/Carrito.jsx`: `/carrito`, `/carrito/pago`, `/carrito/resultado` (payment logic in `src/lib/compra.js`).
 - `api/routes/mp-webhook.js`: payment confirmation, DB log, download email.
 - `api/routes/list-orders.js`: admin order listing.
+- `src/lib/analitica.js` + `api/lib/aula/analitica.js` + `api/routes/aula/analitica.js`: first-party analytics (traffic, behavior, funnel, live visits, people segments). Panel `/aula/admin/analitica`; `/admin/tracking` redirects there. Consent and health-page rules in `docs/ANALITICA.md`.
 - `api/migrations/001_orders.sql`: orders schema.
 - `docker-compose.yaml`: Coolify stack.
 - `nginx.conf`: SPA fallback and API proxy.

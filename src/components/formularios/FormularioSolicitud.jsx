@@ -22,6 +22,7 @@ import { CheckCircle2, MessageCircle } from 'lucide-react';
 import { enviarSolicitud } from '../../lib/solicitudes';
 import { waLink } from '../../config/links';
 import { trackEvent } from '../../utils/analytics';
+import { rememberLeadEmail } from '../../lib/leadIdentity';
 
 const ROLES = {
   auxiliar: 'Auxiliar de farmacia',
@@ -123,6 +124,7 @@ export default function FormularioSolicitud({
     if (r.ok) {
       setEstado('listo');
       trackEvent('solicitud_enviada', { tipo, referencia: referencia || datos.paquete || null });
+      rememberLeadEmail(datos.correo);
       return;
     }
     setEstado('editando');
