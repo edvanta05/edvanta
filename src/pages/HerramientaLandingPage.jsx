@@ -3,6 +3,7 @@ import ToolLanding from '../components/edvanta/ToolLanding';
 import NotFound from './NotFound';
 import { getHerramienta } from '../data/edvanta/herramientas';
 import { direccionNueva } from '../data/edvanta/direcciones';
+import { useFicha } from '../lib/contenidoStudio';
 
 /**
  * Landing individual de herramienta: /herramientas/:slug
@@ -13,8 +14,8 @@ import { direccionNueva } from '../data/edvanta/direcciones';
 export default function HerramientaLandingPage() {
   const { slug } = useParams();
   const nueva = direccionNueva(`/herramientas/${slug}`);
+  const tool = useFicha('herramienta', `herramientas/${slug}`, nueva ? undefined : getHerramienta(slug));
   if (nueva) return <Navigate to={nueva} replace />;
-  const tool = getHerramienta(slug);
   if (!tool) return <NotFound />;
   return <ToolLanding tool={tool} />;
 }

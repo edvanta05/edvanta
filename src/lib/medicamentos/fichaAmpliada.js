@@ -14,8 +14,18 @@ const citar = (t) => `${t.replace(/\.$/, '')} [1].`;
 
 const NOTA = 'Reúne lo que dice el prospecto y consejos farmacéuticos generales. Tu fórmula y tu equipo de salud mandan.';
 
-export function fichaAmpliada(slug) {
-  const f = Object.hasOwn(FICHAS_AMPLIADAS, slug) ? FICHAS_AMPLIADAS[slug] : null;
+const datosAmpliados = (slug) => (Object.hasOwn(FICHAS_AMPLIADAS, slug) ? FICHAS_AMPLIADAS[slug] : null);
+
+const juntas = new WeakMap();
+/** La ficha con su texto ampliado adentro: así Studio edita las dos partes como una sola página. */
+export function conAmpliada(ficha) {
+  const f = ficha && datosAmpliados(ficha.slug);
+  if (!f) return ficha;
+  if (!juntas.has(ficha)) juntas.set(ficha, { ...ficha, ampliada: f });
+  return juntas.get(ficha);
+}
+
+export function fichaAmpliada(slug, f = datosAmpliados(slug)) {
   if (!f) return null;
   const im = IMAGENES_AMPLIADAS[slug];
   const p = f.prospecto;

@@ -4,17 +4,14 @@
  * el precio que se cobra lo pone el servidor (api/lib/ebooks-a-la-venta.js).
  */
 import { apiUrl } from '../config/api';
+import { nombreDeEbook } from './nombreDeEbook.js';
 
 export const SITIO = 'https://edvanta.co';
 export const WHATSAPP = 'https://wa.me/573006332244';
 
 export const pesos = (n) => `$${Number(n || 0).toLocaleString('es-CO')}`;
 
-/** Nombre con colección y volumen, como lo ve el comprador en el carrito. */
-export function nombreDeEbook(e, coleccion) {
-  const col = coleccion?.nombre;
-  return e.volumen && col && !e.titulo.startsWith(col) ? `${col} · Vol. ${e.volumen.n}: ${e.titulo}` : e.titulo;
-}
+export { nombreDeEbook };
 
 /** Lo que va al carrito (CartContext): una unidad, precio de catálogo. */
 export const ebookParaCarrito = (e, coleccion) => ({

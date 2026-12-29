@@ -30,6 +30,8 @@ import {
 } from '../lib/casosClinicos/motor.js';
 import { guardarIntento, leerProgreso } from '../lib/casosClinicos/progreso.js';
 import { updatePageSeo } from '../utils/seo';
+import { useFicha } from '../lib/contenidoStudio';
+import RelacionadoDeFicha from '../components/studio/RelacionadoDeFicha';
 import '../styles/casos-clinicos.css';
 import { ElegirModo, Encabezado, Navegador, Opciones, Resultado, Retro } from '../components/estudio';
 import BotonesDeCompra from '../components/curso/BotonesDeCompra';
@@ -238,7 +240,7 @@ function respuestaEscrita(p, r) {
 
 export default function CasoClinicoPagina() {
   const { slug } = useParams();
-  const caso = casoPorSlug(slug);
+  const caso = useFicha('caso_clinico', `casos-clinicos/${slug}`, casoPorSlug(slug));
   const area = caso ? areaDe(caso) : null;
   const siguiente = caso ? siguienteCaso(caso) : null;
   const curso = caso?.enlaces?.find((e) => e[2] === 'Curso');
@@ -544,6 +546,7 @@ export default function CasoClinicoPagina() {
             <p className="es-nota">Material educativo para estudiantes y profesionales de la salud. Los casos son ficticios y no reemplazan las guías vigentes ni el criterio clínico.</p>
           </section>
         </div>
+        <RelacionadoDeFicha tipo="caso_clinico" slug={`casos-clinicos/${slug}`} />
       </main>
       <SiteFooter />
     </div>

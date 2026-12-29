@@ -6,10 +6,13 @@ import { MoreVertical } from 'lucide-react';
  * flecha abajo; las flechas recorren las opciones y Escape lo cierra
  * devolviendo el foco al botón.
  *
+ * `flotante`: para tablas y otras cajas con desplazamiento, que lo recortarían.
+ *
  * items: [{ label, icon?, onSelect, tone?: 'danger', disabled?, hint? } | 'separator']
  */
-export function ActionMenu({ items, label = 'Más acciones', icon: Icon = MoreVertical, align = 'right', size = 'md', buttonClassName = '' }) {
+export function ActionMenu({ items, label = 'Más acciones', icon: Icon = MoreVertical, align = 'right', size = 'md', buttonClassName = '', flotante = false }) {
   const [open, setOpen] = useState(false);
+  const [lugar, setLugar] = useState(null);
   const menuId = useId();
   const buttonRef = useRef(null);
   const menuRef = useRef(null);
@@ -27,9 +30,20 @@ export function ActionMenu({ items, label = 'Más acciones', icon: Icon = MoreVe
       if (!menuRef.current?.contains(e.target) && !buttonRef.current?.contains(e.target)) setOpen(false);
     };
     document.addEventListener('pointerdown', onDown);
+    const cerrar = (e) => { if (!menuRef.current?.contains(e.target)) setOpen(false); };
+    if (flotante) {
+      const b = buttonRef.current.getBoundingClientRect();
+      const alto = menuRef.current.offsetHeight;
+      const arriba = b.bottom + alto + 8 > window.innerHeight && b.top > alto;
+      setLugar({ position: 'fixed', margin: 0, top: arriba ? b.top - alto - 4 : b.bottom + 4, ...(align === 'right' ? { right: document.documentElement.clientWidth - b.right, left: 'auto' } : { left: b.left }) });
+      window.addEventListener('scroll', cerrar, true); window.addEventListener('resize', cerrar);
+    }
     requestAnimationFrame(() => focusItem(0));
-    return () => document.removeEventListener('pointerdown', onDown);
-  }, [open]);
+    return () => {
+      document.removeEventListener('pointerdown', onDown);
+      window.removeEventListener('scroll', cerrar, true); window.removeEventListener('resize', cerrar);
+    };
+  }, [open, flotante, align]);
 
   const close = (refocus = true) => {
     setOpen(false);
@@ -74,6 +88,7 @@ export function ActionMenu({ items, label = 'Más acciones', icon: Icon = MoreVe
           role="menu"
           aria-label={label}
           onKeyDown={onMenuKey}
+          style={flotante ? lugar || { position: 'fixed', opacity: 0 } : undefined}
           className={`absolute top-full z-40 mt-1 min-w-[220px] rounded-[var(--aula-radius)] border border-[var(--aula-border)] bg-white py-1.5 shadow-[var(--aula-shadow-lg)] ${align === 'right' ? 'right-0' : 'left-0'}`}
         >
           {items.map((item, i) => {

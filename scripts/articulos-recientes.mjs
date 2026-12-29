@@ -17,6 +17,7 @@ const dist = path.resolve(raiz, process.argv[2] || 'dist');
 const importar = (rel) => import(pathToFileURL(path.join(raiz, rel)).href);
 
 const { articulos } = await importar('src/data/articulos.js');
+(await importar('scripts/lib/contenido-studio.mjs')).mezclarArticulos(articulos); // Lo publicado en Edvanta Studio.
 const { recientesPorPublico, RUTA_RECIENTES } = await importar('src/lib/articulosRecientes.js');
 
 const datos = recientesPorPublico(articulos);

@@ -66,6 +66,8 @@ export function esLoteMasivo(articulo = {}) {
 }
 
 export function puedeIndexarse(articulo = {}) {
+  // «No indexar» marcado al publicarlo en Edvanta Studio.
+  if (articulo.indexar === false) return false;
   if (esNoticiaDePlantilla(articulo)) return false;
   if (esGuiaDeCursosDePlantilla(articulo)) return false;
   if (esLoteMasivo(articulo)) return false;

@@ -3,6 +3,7 @@ import {
   ArrowDown, ArrowUp, ClipboardCheck, Copy, FileText, HelpCircle, MessageSquare, Plus, Save,
   Send, Trash2,
 } from 'lucide-react';
+import { TIPOS_DE_PREGUNTA, tipoDe } from '../../../../api/lib/aula/tipos-de-pregunta.js';
 import { fileUrl, get, patch, post } from '../../api';
 import { fmtDate } from '../../labels';
 import { Badge } from '../../ui/Badge';
@@ -13,7 +14,7 @@ import {
   Checkbox, checkForm, errorsFrom, Field, isBlank, Select, TextArea, TextInput, Toggle,
 } from '../../ui/Form';
 import { RichText } from '../../ui/RichText';
-import RichTextEditor from '../../ui/RichTextEditor';
+import { RichTextField } from '../../ui/RichTextField';
 import { Alert, LoadingBlock, Spinner } from '../../ui/States';
 import { Segmented } from '../../ui/Tabs';
 import { useToast } from '../../ui/Toast';
@@ -140,6 +141,7 @@ function formFromQuiz(data, modules) {
     questions: (data.questions || []).length
       ? data.questions.map((q) => ({
         id: q.id,
+        type: q.type || 'unica',
         promptHtml: q.promptHtml || '',
         points: Number(q.points) || 25,
         explanation: q.explanation || '',
@@ -323,6 +325,9 @@ function RubricEditor({ value, onChange }) {
   );
 }
 
+/** Este editor solo escribe opción única; los demás tipos se editan en Studio. */
+const deStudio = (q) => tipoDe(q) !== 'unica';
+
 function QuestionEditor({ questions, onChange }) {
   const update = (index, patch) => onChange(questions.map((q, i) => (i === index ? { ...q, ...patch } : q)));
   const setOption = (qIndex, oIndex, patch) => {
@@ -373,6 +378,7 @@ function QuestionEditor({ questions, onChange }) {
                 size="sm"
                 variant="ghost"
                 icon={Copy}
+                disabled={deStudio(question)}
                 aria-label="Duplicar pregunta"
                 onClick={() => onChange([
                   ...questions.slice(0, qIndex + 1),
@@ -390,7 +396,13 @@ function QuestionEditor({ questions, onChange }) {
               />
             </div>
           </div>
-          <RichTextEditor
+          {deStudio(question) ? (
+            <>
+              <RichText html={question.promptHtml} />
+              <p className="mt-2 text-xs text-[var(--aula-muted)]">{TIPOS_DE_PREGUNTA[question.type]}. Se edita en Studio, en <a className="font-semibold text-[var(--aula-primary)] underline" href={`/studio/preguntas?pregunta=${question.id}`}>Banco de preguntas</a>; aquí se cambian su orden y sus puntos.</p>
+            </>
+          ) : (<>
+          <RichTextField
             label={`Enunciado de la pregunta ${qIndex + 1}`}
             value={question.promptHtml}
             onChange={(promptHtml) => update(qIndex, { promptHtml })}
@@ -473,6 +485,7 @@ function QuestionEditor({ questions, onChange }) {
               />
             </div>
           </details>
+          </>)}
         </section>
       ))}
     </div>
@@ -793,7 +806,7 @@ export function RecursoEditor({
 
             {type === 'quiz' && (
               <>
-                <RichTextEditor
+                <RichTextField
                   label="Instrucciones"
                   value={form.instructionsHtml}
                   onChange={(instructionsHtml) => set({ instructionsHtml })}
@@ -818,7 +831,7 @@ export function RecursoEditor({
 
             {type === 'activity' && (
               <>
-                <RichTextEditor
+                <RichTextField
                   label="Consigna pública"
                   value={form.instructionsHtml}
                   onChange={(instructionsHtml) => set({ instructionsHtml })}
@@ -828,13 +841,13 @@ export function RecursoEditor({
                 <details>
                   <summary className="cursor-pointer text-sm font-semibold text-[var(--aula-primary)]">Caso, puntos y producto esperado</summary>
                   <div className="mt-3 flex flex-col gap-4">
-                    <RichTextEditor label="Caso de estudio" value={form.caseHtml} onChange={(caseHtml) => set({ caseHtml })} hint="Opcional. Puedes usar la consigna para todo el caso." />
+                    <RichTextField label="Caso de estudio" value={form.caseHtml} onChange={(caseHtml) => set({ caseHtml })} hint="Opcional. Puedes usar la consigna para todo el caso." />
                     <ListEditor label="Punto a resolver" items={form.pointsToSolve} onChange={(pointsToSolve) => set({ pointsToSolve })} placeholder="Qué debe resolver el estudiante" />
                     <div className="grid gap-4 sm:grid-cols-2">
                       <TextInput label="Producto esperado" value={form.expectedProduct} onChange={(e) => set({ expectedProduct: e.target.value })} placeholder="Ensayo, informe, mapa conceptual…" />
                       <TextInput label="Extensión orientativa" value={form.extensionHint} onChange={(e) => set({ extensionHint: e.target.value })} placeholder="Ej. 2 a 3 páginas" />
                     </div>
-                    <RichTextEditor label="Recursos de apoyo" value={form.supportHtml} onChange={(supportHtml) => set({ supportHtml })} hint="Lecturas, plantillas o enlaces." />
+                    <RichTextField label="Recursos de apoyo" value={form.supportHtml} onChange={(supportHtml) => set({ supportHtml })} hint="Lecturas, plantillas o enlaces." />
                   </div>
                 </details>
 
@@ -879,7 +892,7 @@ export function RecursoEditor({
                 <details>
                   <summary className="cursor-pointer text-sm font-semibold text-[var(--aula-primary)]">Guía docente privada</summary>
                   <div className="mt-3">
-                    <RichTextEditor
+                    <RichTextField
                       label="Solución o guía para revisar"
                       value={form.teacherGuideHtml}
                       onChange={(teacherGuideHtml) => set({ teacherGuideHtml })}
@@ -893,7 +906,7 @@ export function RecursoEditor({
             {type === 'forum' && (
               <>
                 <TextInput label="Propósito" value={form.purpose} onChange={(e) => set({ purpose: e.target.value })} hint="Para qué discuten y qué se espera de la conversación." />
-                <RichTextEditor
+                <RichTextField
                   label="Caso, dilema o tema"
                   value={form.description}
                   onChange={(description) => set({ description })}
@@ -905,8 +918,8 @@ export function RecursoEditor({
                 <details>
                   <summary className="cursor-pointer text-sm font-semibold text-[var(--aula-primary)]">Instrucciones, reglas y fechas</summary>
                   <div className="mt-3 flex flex-col gap-4">
-                    <RichTextEditor label="Instrucciones de participación" value={form.participationHtml} onChange={(participationHtml) => set({ participationHtml })} hint="Intervención inicial, respuestas esperadas y extensión." />
-                    <RichTextEditor label="Reglas de convivencia" value={form.rulesHtml} onChange={(rulesHtml) => set({ rulesHtml })} hint="Respeto, fuentes, datos confidenciales y uso de IA." />
+                    <RichTextField label="Instrucciones de participación" value={form.participationHtml} onChange={(participationHtml) => set({ participationHtml })} hint="Intervención inicial, respuestas esperadas y extensión." />
+                    <RichTextField label="Reglas de convivencia" value={form.rulesHtml} onChange={(rulesHtml) => set({ rulesHtml })} hint="Respeto, fuentes, datos confidenciales y uso de IA." />
                     <div className="grid gap-4 sm:grid-cols-2">
                       <TextInput label="Abre el" type="date" value={form.opensAt} onChange={(e) => set({ opensAt: e.target.value })} hint="Opcional." />
                       <TextInput label="Cierra el" type="date" value={form.closesAt} error={fields.closesAt} onChange={(e) => set({ closesAt: e.target.value })} hint="Opcional. Después del cierre se conserva la lectura." />

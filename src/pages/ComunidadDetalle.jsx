@@ -18,6 +18,8 @@ import { DIFICULTADES } from '../data/encuestaComunidades';
 import { articulos } from '../data/articulos';
 import { articulosDeComunidad, TEXTO_GUIAS_COMUNIDAD, TITULO_GUIAS_COMUNIDAD } from '../lib/articulosRelacionados';
 import { updatePageSeo } from '../utils/seo';
+import { useFicha } from '../lib/contenidoStudio';
+import RelacionadoDeFicha from '../components/studio/RelacionadoDeFicha';
 import { descripcionDeComunidad, faqJsonLd, paraDeComunidad, preguntasDeComunidad, tituloSeoDeComunidad } from '../lib/comunidades/seo';
 import { trackEvent } from '../utils/analytics';
 
@@ -25,7 +27,7 @@ const SITIO = 'https://edvanta.co';
 
 export default function ComunidadDetalle() {
   const { slug } = useParams();
-  const comunidad = comunidadDeSlug(slug);
+  const comunidad = useFicha('comunidad', `comunidades/${slug}`, comunidadDeSlug(slug));
   const preguntas = comunidad
     ? preguntasDeComunidad(comunidad, (s) => articulos.find((a) => a.slug === s)?.title || null)
     : [];
@@ -256,6 +258,8 @@ export default function ComunidadDetalle() {
             </section>
           </div>
         </section>
+
+        <RelacionadoDeFicha tipo="comunidad" slug={`comunidades/${comunidad.slug}`} />
 
         <Cierre titulo="Entra cuando lo necesites" desc="Puedes leer, aprender y participar a tu ritmo, sin contar tu historia.">
           <Boton href={comunidad.entrar} target="_blank" rel="nofollow noopener noreferrer" onClick={entrar}>{textoEntrar}</Boton>

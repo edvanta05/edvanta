@@ -8,7 +8,7 @@
  *  actualización. Los textos son planos, con citas [n]; nunca HTML.
  * ============================================================
  */
-import { enlaceSeguro } from './documento.js';
+import { enlaceSeguro, medioSeguro } from './documento.js';
 
 /** Las secciones de una monografía. `clave`: las que no pueden faltar. */
 export const SECCIONES = [
@@ -77,6 +77,7 @@ export function leerMonografia(m = {}) {
   if (m.formula) opcionales.formula = uno(m.formula, 200);
   if (m.pesoMolecular) opcionales.pesoMolecular = uno(m.pesoMolecular, 60);
   if (/^[A-Za-z0-9@+\-[\]()=#$/\\%.:*]{1,1200}$/.test(m.smiles || '')) opcionales.smiles = m.smiles;
+  if (medioSeguro(m.estructura?.src)) opcionales.estructura = { src: medioSeguro(m.estructura.src), alt: uno(m.estructura.alt, 300) };
   if (Array.isArray(m.jurisdicciones) && m.jurisdicciones.length) {
     opcionales.jurisdicciones = lista(m.jurisdicciones, 12).map((j) => ({ pais: uno(j?.pais, 80), entidad: uno(j?.entidad, 80), estado: uno(j?.estado, 160), indicacion: cad(j?.indicacion, 2000) }));
   }
@@ -113,15 +114,24 @@ export function textosCitables(m) {
   return salida;
 }
 
+const conTexto = (v) => (typeof v === 'string' ? Boolean(v.trim()) : v && typeof v === 'object' ? Object.values(v).some(conTexto) : false);
+
 export function problemasDeMonografia(m, { numerosEn }) {
   const p = [];
   const falta = (v, ruta, nombre) => { if (!String(v || '').trim()) p.push({ ruta, mensaje: `Falta «${nombre}».` }); };
   falta(m.nombre, 'nombre', 'Nombre'); falta(m.titulo, 'titulo', 'Título'); falta(m.resumen, 'resumen', 'Resumen');
-  falta(m.seo.descripcion, 'seo.descripcion', 'Descripción para buscadores');
   if (m.tipo === 'medicamento') {
     falta(m.clase, 'clase', 'Clase farmacológica'); falta(m.atc, 'atc', 'Código ATC'); falta(m.grupo, 'grupo', 'Grupo terapéutico'); falta(m.mecanismo, 'mecanismo', 'Mecanismo de acción');
-    for (const [id, titulo, clave] of SECCIONES) if (clave && !m.secciones.some((s) => s.id === id && s.bloques.length)) p.push({ ruta: 'secciones', mensaje: `Falta la sección «${titulo}».` });
+    for (const [id, titulo, clave] of SECCIONES) {
+      const i = m.secciones.findIndex((s) => s.id === id);
+      if (clave && (i < 0 || !conTexto(m.secciones[i].bloques))) p.push({ ruta: i < 0 ? 'secciones' : `secciones.${i}`, mensaje: i < 0 ? `Falta la sección «${titulo}».` : `La sección «${titulo}» está vacía.` });
+    }
   }
+  if (m.estructura && !m.estructura.alt.trim()) p.push({ ruta: 'estructura', mensaje: 'La imagen de la estructura necesita un texto alternativo.' });
+  m.secciones.forEach((s, i) => s.bloques.forEach((b, j) => {
+    if (b.quiz && !b.quiz.opciones.some((o) => o.correcta)) p.push({ ruta: `secciones.${i}.bloques.${j}`, mensaje: `Una pregunta de «${s.titulo}» no tiene respuesta correcta.` });
+    if (b.cta && !b.cta.url) p.push({ ruta: `secciones.${i}.bloques.${j}`, mensaje: `Una invitación de «${s.titulo}» no tiene dirección.` });
+  }));
   const ids = m.secciones.map((s) => s.id);
   if (new Set(ids).size !== ids.length) p.push({ ruta: 'secciones', mensaje: 'Hay dos secciones con la misma clave.' });
   const n = m.referencias.length;

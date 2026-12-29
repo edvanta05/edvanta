@@ -19,6 +19,8 @@ import { crearVecinosDeSalud, TITULO_MAS_SALUD } from '../lib/articulosRelaciona
 // Los vecinos de la misma categoría (mismo cálculo que el HTML estático).
 const vecinosDeSalud = crearVecinosDeSalud(BIBLIOTECA_SALUD);
 import { updatePageSeo } from '../utils/seo';
+import { useFicha } from '../lib/contenidoStudio';
+import RelacionadoDeFicha from '../components/studio/RelacionadoDeFicha';
 
 const SITIO = 'https://edvanta.co';
 
@@ -54,7 +56,7 @@ const DUDAS = [
 
 export default function BibliotecaSaludArticulo() {
   const { slug } = useParams();
-  const articulo = articuloDeSalud(slug);
+  const articulo = useFicha('contigo', `salud/${slug}`, articuloDeSalud(slug));
   const vecinos = articulo ? vecinosDeSalud(articulo, 6) : [];
 
   useEffect(() => {
@@ -186,6 +188,7 @@ export default function BibliotecaSaludArticulo() {
             </div>
           </div>
         </div>
+        <RelacionadoDeFicha tipo="contigo" slug={`salud/${slug}`} />
       </main>
       <SiteFooter />
     </div>

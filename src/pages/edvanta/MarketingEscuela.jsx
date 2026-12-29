@@ -20,6 +20,7 @@ import {
   AREAS_MARKETING, ESCUELA_MARKETING, FAQ_MARKETING, PROCESO_MARKETING, PROGRAMAS_MARKETING, SERVICIOS_MARKETING, rutaDePrograma,
 } from '../../data/edvanta/marketing';
 import { updatePageSeo } from '../../utils/seo';
+import { useFicha } from '../../lib/contenidoStudio';
 
 const ICONOS_PROGRAMA = {
   'visita-medica-y-comunicacion-basada-en-evidencia': Stethoscope,
@@ -34,7 +35,7 @@ const programaDe = (slug) => PROGRAMAS_MARKETING.find((p) => p.slug === slug);
 const servicioDe = (slug) => SERVICIOS_MARKETING.find((s) => s.slug === slug);
 
 export default function MarketingEscuela() {
-  const e = ESCUELA_MARKETING;
+  const e = useFicha('marketing', `escuelas/${ESCUELA_MARKETING.slug}`, ESCUELA_MARKETING);
 
   useEffect(() => {
     updatePageSeo({
@@ -64,7 +65,7 @@ export default function MarketingEscuela() {
         },
       ],
     });
-  }, []);
+  }, [e]);
 
   return (
     <div className="min-h-screen bg-white">

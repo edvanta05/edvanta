@@ -13,13 +13,15 @@ import { articuloParaPacientes, jsonLdDePagina, SITIO, TEXTO_CLASES_VADEMECUM } 
 import { clasesDelVademecum, urlsAbsolutas } from '../../api/lib/enlaces-de-salud.js';
 import { TEXTO_CASOS, TITULO_CASOS, casosDeVademecum } from '../lib/casosClinicos/enlacesInversos.js';
 import { tieneRevisionClinica } from '../lib/seo/indexabilidad';
-import { tituloDeVademecum } from '../lib/vademecum/indexable.js';
+import { robotsDePaginaDelVademecum, tituloDeVademecum } from '../lib/vademecum/indexable.js';
 import { partesDe } from '../lib/vademecum/orden.js';
 import { updatePageSeo } from '../utils/seo';
 import BotonesDeCompra from '../components/curso/BotonesDeCompra';
 import FichaInteractiva from '../components/vademecum/FichaInteractiva';
 import EstructuraSalbutamol from '../components/vademecum/EstructuraSalbutamol';
 import { fichaInteractiva } from '../data/vademecum/interactivas';
+import { urlDeMedio, useDireccionMovida, usePublicado } from '../lib/contenidoStudio';
+import { monografiaPublicada } from '../lib/studio/mezcla.js';
 
 /** Lo que más se consulta con el paciente al frente. */
 const ATAJOS = [
@@ -84,7 +86,13 @@ const fecha = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString('es-CO', {
 /** Un grupo terapéutico o la monografía de un medicamento del vademécum. */
 export default function VademecumPagina() {
   const { slug } = useParams();
-  const p = paginaDelVademecum(slug);
+  // Lo publicado en Edvanta Studio manda sobre src/data/vademecum; si no hay nada, la página es la de siempre.
+  const { contenido, listo } = usePublicado('monografia', slug);
+  const p = useMemo(() => {
+    const original = paginaDelVademecum(slug);
+    return contenido?.monografia ? monografiaPublicada(original, contenido, urlDeMedio) : original;
+  }, [slug, contenido]);
+  const movida = useDireccionMovida(!p && listo ? `/vademecum/${slug}` : null);
   const grupo = p?.tipo === 'medicamento' ? grupoDe(p) : null;
   const hijos = p?.tipo === 'grupo' ? monografiasDelGrupo(p.slug) : [];
   const revisada = p ? tieneRevisionClinica(p) : false;
@@ -102,7 +110,7 @@ export default function VademecumPagina() {
       ...(casosPractica.length ? [['casos-clinicos', 'Casos clínicos']] : []),
       ['referencias', 'Referencias'],
     ]],
-  ], [slug]); // eslint-disable-line react-hooks/exhaustive-deps
+  ], [p, slug]); // eslint-disable-line react-hooks/exhaustive-deps
   const ids = useMemo(() => indice.flatMap(([, l]) => l.map(([id]) => id)), [indice]);
   const actual = useSeccionActual(ids);
   const dialogo = useRef(null);
@@ -131,9 +139,9 @@ export default function VademecumPagina() {
     return updatePageSeo({
       title: tituloDeVademecum(p),
       description: p.seo.descripcion,
-      canonical: url,
+      canonical: p.canonica ? p.canonica.replace(/^\//, `${SITIO}/`) : url,
       type: 'article',
-      robots: revisada ? 'index,follow' : 'noindex,follow',
+      robots: robotsDePaginaDelVademecum(p),
       jsonLdId: `vademecum-${p.slug}`,
       jsonLd: [
         {
@@ -158,7 +166,17 @@ export default function VademecumPagina() {
     });
   }, [p, grupo, hijos, revisada]);
 
-  if (!p) return <Navigate to="/vademecum" replace />;
+  if (!p && movida !== undefined) return <Navigate to={movida || '/vademecum'} replace />;
+  // Puede ser una monografía recién publicada: se espera la respuesta (tres segundos como máximo).
+  if (!p) {
+    return (
+      <div className="es min-h-screen">
+        <SiteHeader />
+        <main className="es-ancho es-cuerpo" role="status">Buscando la monografía…</main>
+        <SiteFooter />
+      </div>
+    );
+  }
 
   // Las monografías con ficha interactiva la muestran encima de la
   // monografía completa, que sigue abajo tal cual (23-dic-2026).

@@ -4,6 +4,7 @@ import {
   ArrowRight, BarChart3, ClipboardCheck, FileText, MessageSquare, Save, SlidersHorizontal, Users,
 } from 'lucide-react';
 import { get, patch, post } from '../../api';
+import RespuestasAbiertas from './RespuestasAbiertas';
 import { useAsync } from '../../hooks';
 import { fmtDate } from '../../labels';
 import { Badge, StatusBadge } from '../../ui/Badge';
@@ -143,6 +144,8 @@ export function ReviewPanel({ courseId, base, modules = [] }) {
             )}
             <Pagination page={d.page} pages={d.pages} total={d.total} pageSize={d.pageSize} onPage={(page) => setFilters((f) => ({ ...f, page }))} />
           </section>
+
+          <RespuestasAbiertas courseId={courseId} base={base} />
 
           <section>
             <h2 className="mb-3 flex items-center gap-2 text-lg font-bold"><MessageSquare className="h-5 w-5 text-[var(--aula-secondary)]" aria-hidden="true" />Foros pendientes de nota</h2>

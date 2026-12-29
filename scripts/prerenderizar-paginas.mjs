@@ -26,6 +26,7 @@ import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
 import { faqDeTextoDePortada, htmlDeTextoDePortada, textoDePortada } from '../src/data/edvanta/textosDePortada.js';
 import { GRUPOS, fechaDeFuentes } from './lib/fecha-de-fuentes.mjs';
 import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
+import { mezclarArticulos, mezclarFichas, mezclarVademecum } from './lib/contenido-studio.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 // DIST_DIR permite compilar en otra carpeta (pruebas sin tocar dist/).
@@ -34,6 +35,9 @@ const SITIO = 'https://edvanta.co';
 const importar = (rel) => import(pathToFileURL(path.join(raiz, rel)).href);
 
 const { articulos } = await importar('src/data/articulos.js');
+// Lo publicado en Edvanta Studio se mezcla antes de importar seo-rutas-fijas, que arma las páginas al cargarse.
+const deStudio = mezclarArticulos(articulos) + mezclarVademecum(await importar('src/data/vademecum/index.js')) + await mezclarFichas();
+if (deStudio) console.log(`Edvanta Studio: ${deStudio} contenidos publicados en las páginas`);
 const { HERRAMIENTAS } = await importar('src/data/edvanta/herramientas.js');
 const { PRODUCTOS } = await importar('src/data/edvanta/productos.js');
 const { ESCUELA_MARKETING, PROGRAMAS_MARKETING, SERVICIOS_MARKETING } = await importar('src/data/edvanta/marketing.js');

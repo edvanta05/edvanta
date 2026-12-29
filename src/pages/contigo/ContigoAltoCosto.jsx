@@ -27,6 +27,7 @@ import {
 } from '../../data/edvanta/contigoAltoCosto';
 import { apiUrl } from '../../config/api';
 import { updatePageSeo } from '../../utils/seo';
+import { useFicha } from '../../lib/contenidoStudio';
 
 export const DEPARTAMENTOS = [
   'Amazonas', 'Antioquia', 'Arauca', 'Atlántico', 'Bogotá D.C.', 'Bolívar', 'Boyacá', 'Caldas', 'Caquetá',
@@ -313,6 +314,7 @@ function Medicamentos() {
 const ICONOS_OFRECE = { BookOpen, Pill, ClipboardList, Users };
 
 export default function ContigoAltoCosto() {
+  const programa = useFicha('contigo', 'contigo/alto-costo', ALTO_COSTO);
   useEffect(() => {
     updatePageSeo({
       title: 'Contigo Alto Costo: acompañamiento para pacientes | Edvanta',
@@ -320,9 +322,9 @@ export default function ContigoAltoCosto() {
       canonical: 'https://edvanta.co/contigo/alto-costo',
       robots: 'noindex,follow',
     });
-  }, []);
+  }, [programa]);
 
-  const foto = ALTO_COSTO.imagen;
+  const foto = programa.imagen;
 
   return (
     <div className="contigo-page min-h-screen bg-white">
@@ -333,8 +335,8 @@ export default function ContigoAltoCosto() {
           <section className="hb" data-sin-revelado>
             <div className="wrap">
               <div className="tx">
-                <h1 className="h1 sm">{ALTO_COSTO.titulo}</h1>
-                <p className="ld">{ALTO_COSTO.lead}</p>
+                <h1 className="h1 sm">{programa.titulo}</h1>
+                <p className="ld">{programa.lead}</p>
                 <div className="act">
                   <Boton href="#registro">Quiero registrarme</Boton>
                   <Boton href="#medicamentos" tono="s">Entender mi medicamento</Boton>
@@ -348,7 +350,7 @@ export default function ContigoAltoCosto() {
                   sizes="(max-width:900px) 90vw, 560px"
                   width="1200"
                   height="800"
-                  alt={ALTO_COSTO.imagenAlt}
+                  alt={programa.imagenAlt}
                   loading="eager"
                   fetchpriority="high"
                   decoding="async"
@@ -363,7 +365,7 @@ export default function ContigoAltoCosto() {
                 <h2>Qué recibes en el programa</h2>
               </div>
               <div className="pc-inc cuatro">
-                {ALTO_COSTO.ofrece.map((o) => (
+                {programa.ofrece.map((o) => (
                   <div key={o.titulo}>
                     <span className="ci"><Icono de={ICONOS_OFRECE[o.icono] || HeartPulse} /></span>
                     <h3>{o.titulo}</h3>
@@ -378,12 +380,12 @@ export default function ContigoAltoCosto() {
             <div className="wrap pc-par">
               <div>
                 <div className="s2h"><h2>Cómo funciona</h2></div>
-                <Pasos items={ALTO_COSTO.pasos} />
+                <Pasos items={programa.pasos} />
               </div>
               <div className="pc-caja">
                 <span className="ci"><Icono de={Lock} /></span>
                 <h3>Nuestras promesas sobre tus datos</h3>
-                <ListaSi items={ALTO_COSTO.promesas} />
+                <ListaSi items={programa.promesas} />
               </div>
             </div>
           </section>
@@ -410,7 +412,7 @@ export default function ContigoAltoCosto() {
           <section className="s2 pl" id="preguntas">
             <div className="wrap">
               <div className="s2h"><h2>Preguntas frecuentes</h2></div>
-              <Preguntas items={ALTO_COSTO.preguntas.map((q) => ({ q: q.p, a: q.r }))} />
+              <Preguntas items={programa.preguntas.map((q) => ({ q: q.p, a: q.r }))} />
               <Aviso icono={ShieldCheck}>Edvanta educa y acompaña; no diagnostica, no prescribe y no cambia tratamientos. Ante una urgencia, acude a un servicio de salud.</Aviso>
               <div className="act">
                 <Boton href="#registro">Quiero registrarme</Boton>

@@ -20,6 +20,7 @@ import { datosDeClase, huellaDe, huellaDeClase, publicarClase } from './clases.j
 import { DEVUELVE, ESTADOS, siguientes, TRANSICIONES, VUELVE_A_BORRADOR } from './estados.js';
 import { enlacesDe, FORMATOS, leerSeo } from './formatos.js';
 import { exigir, exigirCurso, puede } from './permisos.js';
+import { fechaDeRevision, relacionesDe } from './seo/relacionesPublicas.js';
 import { SALUD, TIPOS } from './tipos.js';
 import { slugify } from '../../slugs-publicos.js';
 
@@ -58,6 +59,7 @@ export async function listar(db, query, studio) {
   const p = paging(query, { defaultSize: 25, maxSize: 100 });
   const w = whereBuilder();
   if (query.tipo) w.and(`c.tipo = ANY(${w.param(String(query.tipo).split(','))}::text[])`);
+  if (query.formato) w.and(`c.formato = ANY(${w.param(String(query.formato).split(','))}::text[])`);
   if (query.estado) w.and(`c.estado = ANY(${w.param(String(query.estado).split(','))}::text[])`);
   else if (query.archivados !== '1') w.and("c.estado <> 'archivado'");
   if (query.curso) w.and(`c.course_id = ${w.param(Number(query.curso) || 0)}`);
@@ -78,6 +80,15 @@ export async function listar(db, query, studio) {
 export const SIN_FUENTES = `c.formato <> 'ficha' AND NOT EXISTS (
   SELECT 1 FROM aula_studio_contenido_referencias cr JOIN aula_studio_referencias r ON r.id = cr.referencia_id
    WHERE cr.contenido_id = c.id AND r.estado = 'verificada')`;
+
+/** Todo lo de un tipo, sin textos: la sección lo une con lo que ya está en el sitio. */
+export async function indice(db, tipo, studio) {
+  exigirCurso(studio, null);
+  oneOf(tipo, 'tipo', 'El tipo', Object.keys(TIPOS).filter((t) => t !== 'clase'));
+  return many(db, `SELECT c.id, c.tipo, c.formato, c.slug, c.ruta, c.titulo, c.estado, c.categoria, c.origen, c.version_publicada_id IS NOT NULL AS publicado, c.updated_at AS "actualizadoEn",
+      c.proxima_revision AS "proximaRevision", COALESCE(c.proxima_revision < CURRENT_DATE, FALSE) AS vencida, ${SIN_FUENTES} AS "sinFuentes", NULLIF(btrim(concat_ws(' ', u.first_name, u.last_name)), '') AS "editadoPor"
+    FROM aula_studio_contenidos c LEFT JOIN aula_users u ON u.id = c.editado_por WHERE c.tipo = $1 ORDER BY c.updated_at DESC, c.id DESC LIMIT 6000`, [tipo]);
+}
 
 // ── Leer uno ────────────────────────────────────────────────
 export async function obtener(db, id, studio) {
@@ -141,6 +152,8 @@ async function sincronizar(tx, c) {
 }
 
 async function insertar(tx, c, { clase = 'inicial', motivo, actor, ip, now }) {
+  // Guías, landings, recursos y casos comparten /p/: la dirección es única entre todos los tipos.
+  if (c.ruta && await one(tx, 'SELECT 1 FROM aula_studio_contenidos WHERE ruta = $1', [c.ruta])) throw conflict('Ya existe un contenido con esa dirección.', { code: 'slug_ocupado', field: 'slug' });
   const huella = huellaDeContenido(c);
   const r = await one(
     tx,
@@ -320,7 +333,7 @@ export async function guardar(db, id, body, { studio, actor, ip, now = new Date(
     if (body.proximaRevision !== undefined && !puede(studio, 'contenido.editar')) exigir(studio, 'contenido.aprobar_cientifica');
 
     const n = { ...c };
-    if (body.datos !== undefined) n.datos = FORMATOS[c.formato].leer(c.formato === 'monografia' ? { ...body.datos, slug: c.slug } : body.datos, { base: c.datos, comercial: puede(studio, 'contenido.comercial') });
+    if (body.datos !== undefined) n.datos = FORMATOS[c.formato].leer(c.formato === 'monografia' ? { ...body.datos, slug: c.slug } : body.datos, { base: c.datos, ...(c.datos_base ? { original: c.datos_base } : {}), comercial: puede(studio, 'contenido.comercial') });
     if (c.formato === 'clase') await exigirArchivos(tx, c, n.datos, actor);
     if (body.titulo !== undefined) n.titulo = str(body.titulo, 'titulo', 'El título', { max: 300 });
     if (c.formato === 'clase') n.titulo = n.datos.title;
@@ -426,7 +439,7 @@ export async function duplicar(db, id, { studio, actor, ip, now = new Date() }) 
   if (!TIPOS[c.tipo].ruta || c.formato === 'ficha') throw badRequest('Este tipo de página no se duplica: su diseño está en el sitio.');
   for (let n = 1; n < 50; n += 1) {
     const slug = `${c.slug.slice(0, 180)}-copia${n > 1 ? `-${n}` : ''}`;
-    if (await one(db, 'SELECT 1 FROM aula_studio_contenidos WHERE tipo = $1 AND slug = $2', [c.tipo, slug])) continue;
+    if (await one(db, 'SELECT 1 FROM aula_studio_contenidos WHERE (tipo = $1 AND slug = $2) OR ruta = $3', [c.tipo, slug, TIPOS[c.tipo].ruta(slug)])) continue;
     const datos = c.formato === 'monografia' ? { ...c.datos, slug } : c.datos;
     const nuevo = { ...c, slug, titulo: `${c.titulo} (copia)`.slice(0, 300), ruta: TIPOS[c.tipo].ruta(slug), datos, datos_base: null, origen: 'studio', huella_base: null };
     return db.tx((tx) => insertar(tx, nuevo, { motivo: `Copia de «${c.titulo}»`, actor, ip, now }));
@@ -462,6 +475,7 @@ async function revisarParaPublicar(db, c) {
     if (!c.seo?.descripcion) avisos.push({ ruta: 'seo.descripcion', mensaje: 'Falta la descripción para buscadores.' });
     if (SALUD.has(c.tipo) && !F.referenciasCitadas(c.datos).length) avisos.push({ ruta: 'referencias', mensaje: 'Un contenido de salud debería citar sus fuentes.' });
   }
+  if (c.formato === 'monografia' && !c.seo?.descripcion && !c.datos.seo?.descripcion) avisos.push({ ruta: 'seo.descripcion', mensaje: 'Falta la descripción para buscadores.' });
   const claves = [...new Set(JSON.stringify(c.datos).match(/medio:[0-9a-f-]{36}/g) || [])].map((m) => m.slice(6));
   if (claves.length) {
     const pub = new Set((await many(db, 'SELECT clave::text FROM aula_studio_medios WHERE publico AND archivado_en IS NULL AND clave = ANY($1::uuid[])', [claves])).map((x) => x.clave));
@@ -524,7 +538,7 @@ export async function programar(db, id, cuando, { studio, actor, ip, now = new D
 
 /** Lo que lee el sitio: textos con sus citas ya resueltas y sin datos internos. */
 export async function armarPublico(db, c, now) {
-  const base = { tipo: c.tipo, formato: c.formato, slug: c.slug, ruta: c.ruta, titulo: c.titulo, seo: c.seo, categoria: c.categoria, etiquetas: c.etiquetas, audiencia: c.audiencia, actualizado: new Date(now).toISOString().slice(0, 10) };
+  const base = { tipo: c.tipo, formato: c.formato, slug: c.slug, ruta: c.ruta, titulo: c.titulo, seo: c.seo, categoria: c.categoria, etiquetas: c.etiquetas, audiencia: c.audiencia, relaciones: c.formato === 'clase' ? [] : await relacionesDe(db, c.id), revisadoEn: await fechaDeRevision(db, c), actualizado: new Date(now).toISOString().slice(0, 10) };
   if (c.formato === 'documento') {
     const ids = componentesDe(c.datos);
     const comp = new Map(ids.length ? (await many(db, "SELECT id, datos FROM aula_studio_plantillas WHERE clase = 'componente' AND id = ANY($1::bigint[])", [ids])).map((x) => [x.id, x.datos]) : []);
@@ -612,7 +626,7 @@ export async function cambiarSlug(db, id, nuevo, { studio, actor, ip, now = new 
     const c = await cargar(tx, id, studio, { bloquear: true });
     if (c.origen !== 'studio' || !TIPOS[c.tipo].ruta) throw badRequest('Esta dirección ya existe en el sitio y no se cambia desde aquí: tiene enlaces y posición en buscadores.');
     if (slug === c.slug) return fila(c);
-    if (await one(tx, 'SELECT 1 FROM aula_studio_contenidos WHERE tipo = $1 AND slug = $2', [c.tipo, slug])) throw conflict('Esa dirección ya está en uso.', { field: 'slug' });
+    if (await one(tx, 'SELECT 1 FROM aula_studio_contenidos WHERE (tipo = $1 AND slug = $2) OR ruta = $3', [c.tipo, slug, TIPOS[c.tipo].ruta(slug)])) throw conflict('Esa dirección ya está en uso.', { field: 'slug' });
     const ruta = TIPOS[c.tipo].ruta(slug);
     if (c.publicado_en) {
       await tx.query('DELETE FROM aula_studio_redirecciones WHERE desde = $1', [ruta]);

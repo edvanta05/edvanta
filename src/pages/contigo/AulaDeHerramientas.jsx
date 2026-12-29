@@ -27,6 +27,7 @@ import {
 } from '../../data/contigo/aulas-de-herramientas';
 import { AULAS_DE_CUIDADO, aulaPorSlug } from '../../data/contigo/rutas';
 import { updatePageSeo } from '../../utils/seo';
+import { useFicha } from '../../lib/contenidoStudio';
 
 const ICONOS = { Pill, HeartPulse, Users };
 
@@ -66,7 +67,7 @@ function Dimension({ dim, herramientas }) {
 
 export default function AulaDeHerramientas() {
   const { ruta } = useParams();
-  const aula = aulaPorSlug(ruta);
+  const aula = useFicha('contigo', `mi-cuidado/ruta/${ruta}`, aulaPorSlug(ruta));
 
   useEffect(() => {
     if (!aula) return;

@@ -9,7 +9,7 @@ import { ErrorDeDocumento, enlaceSeguro, leerDocumento, mapearTextos, medioSegur
 import { hojasDeFicha, leerFicha } from '../../estudio/ficha.js';
 import { leerMonografia, problemasDeMonografia, textosCitables } from '../../estudio/monografia.js';
 import { idsCitados, numerosEn } from '../../estudio/citas.js';
-import { ponerRuta, recorrerTextos } from '../../estudio/rutas.js';
+import { leerRuta, ponerRuta, recorrerTextos } from '../../estudio/rutas.js';
 import { BLOCK_TYPES, readBlockData } from '../blocks.js';
 import { AulaError, badRequest, str } from '../http.js';
 import { sanitizeRichText } from '../richtext.js';
@@ -38,6 +38,12 @@ export function sanear(v, clave = '', nivel = 0) {
 }
 
 const mensajeDe = (e) => (e instanceof AulaError ? { mensaje: e.message, campo: e.extra?.field ?? e.field ?? null } : null);
+
+/** Las indicaciones de una plantilla («Escribe aquí…») que nadie reemplazó. */
+const sinEscribir = (textos) => textos.filter((t) => /(^|>|\s)Escribe aquí\s/.test(t.texto)).map((t) => {
+  const plano = t.texto.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+  return { ruta: t.ruta, mensaje: `Falta escribir: «${plano.length > 90 ? `${plano.slice(0, 90).replace(/\s+\S*$/, '')}…` : plano}».` };
+});
 
 // ── Clase del aula ──────────────────────────────────────────
 const clase = {
@@ -76,6 +82,7 @@ const clase = {
       if (b.type === 'documento' && (b.data?.bloques || []).some((x) => x.tipo === 'testimonio')) p.push({ ruta: `bloques.${i}`, mensaje: `Bloque ${i + 1}: los testimonios van en las páginas del sitio, no en una clase.` });
     });
     if (d.completionRule === 'video' && !d.bloques.some((b) => b.type === 'video')) p.push({ ruta: 'completionRule', mensaje: 'La clase se completa al ver un video, pero no tiene ninguno.' });
+    p.push(...sinEscribir(clase.textos(d)));
     return p;
   },
   textos(d) {
@@ -111,7 +118,7 @@ const documento = {
     }
   },
   problemas(d) {
-    const p = problemasDeDocumento(d);
+    const p = [...problemasDeDocumento(d), ...sinEscribir(textosDeDocumento(d))];
     if (d.portada && !d.portada.alt.trim()) p.push({ ruta: 'portada.alt', mensaje: 'Describe la imagen de portada.' });
     return p;
   },
@@ -136,13 +143,31 @@ const monografia = {
 };
 
 // ── Ficha: textos de una página con diseño propio ───────────
+const ETIQUETA = /<[a-z!/]/i;
+/** Los textos de una ficha llegan a HTML ya armado (el prerender del sitio): solo lleva etiquetas lo que ya las llevaba, y limpias. */
+function sinCodigoNuevo(datos, base) {
+  let d = datos;
+  for (const h of hojasDeFicha(datos)) {
+    const antes = leerRuta(base, h.ruta);
+    if (typeof h.texto !== 'string' || h.texto === antes || !ETIQUETA.test(h.texto)) continue;
+    if (!ETIQUETA.test(antes || '')) throw badRequest('Este texto no admite etiquetas HTML: escribe solo el texto.', { code: 'campo_protegido', field: h.ruta });
+    d = ponerRuta(d, h.ruta, sanitizeRichText(h.texto));
+  }
+  return d;
+}
 const ficha = {
-  leer(datos, { base, comercial = false }) {
-    const r = leerFicha(datos, base, { comercial });
+  // La forma sale del original (una lista vaciada puede volver a llenarse); los datos de venta se comparan con el borrador vigente.
+  leer(datos, { base, original = base, comercial = false }) {
+    const r = leerFicha(datos, original, { comercial: true });
+    if (!comercial) {
+      const venta = (d) => new Map(hojasDeFicha(d).filter((h) => h.clase === 'comercial').map((h) => [h.ruta, h.texto]));
+      const [antes, ahora] = [venta(base), venta(r.datos)];
+      for (const k of new Set([...antes.keys(), ...ahora.keys()])) if (antes.get(k) !== ahora.get(k)) r.rechazados.push(k);
+    }
     if (r.rechazados.length) {
       throw badRequest(`Este cambio no se permite desde aquí: ${r.rechazados.slice(0, 3).join(', ')}. ${comercial ? 'Es un dato técnico de la página.' : 'Los datos técnicos no se editan; precios y condiciones de venta exigen un permiso aparte.'}`, { code: 'campo_protegido', field: r.rechazados[0] });
     }
-    return r.datos;
+    return sinCodigoNuevo(r.datos, original);
   },
   problemas: () => [],
   textos: (d) => hojasDeFicha(d).filter((h) => h.clase === 'texto' && typeof h.texto === 'string' && h.texto.trim()).map((h) => ({ ruta: h.ruta, texto: h.texto, html: /<[a-z][^>]*>/i.test(h.texto), max: 20000 })),

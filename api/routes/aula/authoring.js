@@ -6,11 +6,11 @@
 import express from 'express';
 import { id as idField, int, route, str } from '../../lib/aula/http.js';
 import {
-  activityEditor, archiveActivity, archiveForum, archiveQuiz, authoringData, closeForum,
+  activityEditor, attemptReview, archiveActivity, archiveForum, archiveQuiz, authoringData, closeForum,
   createActivity, createForum, createQuiz, duplicateActivity, duplicateForum, duplicateQuiz,
   forumEditor, getAcademicConfig, gradebook, moveActivity, moveForum, moveQuiz,
-  overrideAttemptScore, participationOverview, publishActivity, publishForum, publishQuiz,
-  quizEditor, readActivity, readForum, readQuiz, reviewQueue, updateAcademicConfig,
+  overrideAttemptScore, participationOverview, pendingAttempts, publishActivity, publishForum, publishQuiz,
+  quizEditor, readActivity, readForum, readQuiz, reviewAttempt, reviewQueue, updateAcademicConfig,
   updateActivity, updateForum, updateQuiz,
 } from '../../lib/aula/authoring.js';
 
@@ -53,6 +53,17 @@ export function authoringRouter() {
     }));
   }));
 
+  // Respuestas abiertas de los quizzes.
+  router.get('/courses/:courseId/attempts/pending', route(async (req, res) => {
+    res.json(await pendingAttempts(req.aula.db, req.aula.user, courseIdOf(req), req.query));
+  }));
+  router.get('/attempts/:attemptId/review', route(async (req, res) => {
+    res.json(await attemptReview(req.aula.db, req.aula.user, idOf(req, 'attemptId')));
+  }));
+  router.post('/attempts/:attemptId/review', route(async (req, res) => {
+    res.json(await reviewAttempt(req.aula.db, req.aula.user, idOf(req, 'attemptId'), req.body, ctx(req)));
+  }));
+
   router.get('/courses/:courseId/participation', route(async (req, res) => {
     res.json(await participationOverview(req.aula.db, req.aula.user, courseIdOf(req), {
       moduleId: optionalId(req.query.moduleId, 'moduleId'),
@@ -91,7 +102,7 @@ export function authoringRouter() {
     res.json({
       quiz: { ...data.quiz, preview: true },
       questions: data.questions.map((q) => ({
-        id: q.id, promptHtml: q.promptHtml, points: q.points, explanation: q.explanation,
+        id: q.id, type: q.type, promptHtml: q.promptHtml, points: q.points, explanation: q.explanation,
         generalFeedback: q.generalFeedback,
         options: q.options.map((o) => ({ id: o.id, text: o.text })),
       })),

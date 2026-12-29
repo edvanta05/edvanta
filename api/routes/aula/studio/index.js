@@ -7,10 +7,13 @@ import { audit } from '../../../lib/aula/audit.js';
 import { many, one } from '../../../lib/aula/db.js';
 import { badRequest, id as idField, notFound, oneOf, route, str } from '../../../lib/aula/http.js';
 import {
-  abrirClase, cambiarEstado, cambiarSlug, comentar, comparar, crear, duplicar, guardar, historial, importar, listar, listarVersiones, obtener,
+  abrirClase, cambiarEstado, cambiarSlug, comentar, comparar, crear, duplicar, guardar, historial, importar, indice, listar, listarVersiones, obtener,
   obtenerVersion, programar, publicar, restaurar, traerDelAula,
 } from '../../../lib/aula/studio/contenidos.js';
-import { arbolDeCurso, cambiarEstructura, listarCursos } from '../../../lib/aula/studio/cursos.js';
+import {
+  arbolDeCurso, cambiarEstructura, editarCurso, listarCertificaciones, listarClases, listarCursos, listarEscuelas, listarUnidades, publicarCurso, revisarCurso,
+} from '../../../lib/aula/studio/cursos.js';
+import { editarExterno, listarExternos, obtenerExterno } from '../../../lib/aula/studio/externos.js';
 import { ESTADOS } from '../../../lib/aula/studio/estados.js';
 import { FORMATOS } from '../../../lib/aula/studio/formatos.js';
 import { archivarMedio, crearMedio, editarMedio, listarMedios } from '../../../lib/aula/studio/medios.js';
@@ -41,6 +44,7 @@ export function studioRouter(deps) {
   router.post('/contenidos', route(async (req, res) => { const r = await crear(req.aula.db, req.body || {}, ctx(req)); res.status(201).json({ id: r.id }); }));
   router.post('/contenidos/importar', route(async (req, res) => res.status(201).json(await importar(req.aula.db, req.body || {}, ctx(req)))));
   router.post('/clases/:id/abrir', route(async (req, res) => res.json({ id: await abrirClase(req.aula.db, param(req), ctx(req)) })));
+  router.get('/contenidos/indice', route(async (req, res) => res.json({ contenidos: await indice(req.aula.db, String(req.query.tipo || ''), req.studio) })));
   router.get('/contenidos/:id', route(async (req, res) => res.json(await obtener(req.aula.db, param(req), req.studio))));
   router.put('/contenidos/:id', route(async (req, res) => res.json(await guardar(req.aula.db, param(req), req.body || {}, ctx(req)))));
   router.post('/contenidos/:id/duplicar', route(async (req, res) => { const r = await duplicar(req.aula.db, param(req), ctx(req)); res.status(201).json({ id: r.id }); }));
@@ -60,6 +64,17 @@ export function studioRouter(deps) {
   router.get('/cursos', route(async (req, res) => res.json({ cursos: await listarCursos(req.aula.db, req.query, req.studio) })));
   router.get('/cursos/:id', route(async (req, res) => res.json(await arbolDeCurso(req.aula.db, param(req), req.studio))));
   router.post('/cursos/:id/estructura', route(async (req, res) => res.json(await cambiarEstructura(req.aula.db, param(req), req.body || {}, ctx(req)))));
+
+  router.put('/cursos/:id', route(async (req, res) => res.json(await editarCurso(req.aula.db, param(req), req.body || {}, ctx(req)))));
+  router.get('/cursos/:id/publicar', route(async (req, res) => res.json(await revisarCurso(req.aula.db, param(req), req.studio))));
+  router.post('/cursos/:id/publicar', route(async (req, res) => res.json(await publicarCurso(req.aula.db, param(req), req.body || {}, ctx(req)))));
+  router.get('/escuelas', route(async (req, res) => res.json({ escuelas: await listarEscuelas(req.aula.db, req.studio) })));
+  router.get('/unidades', route(async (req, res) => res.json(await listarUnidades(req.aula.db, req.query, req.studio))));
+  router.get('/clases', route(async (req, res) => res.json(await listarClases(req.aula.db, req.query, req.studio))));
+  router.get('/certificaciones', route(async (req, res) => res.json(await listarCertificaciones(req.aula.db, req.query, req.studio))));
+  router.get('/externos', route(async (req, res) => res.json(await listarExternos(req.aula.db, req.query, req.studio))));
+  router.get('/externos/:id', route(async (req, res) => res.json(await obtenerExterno(req.aula.db, param(req), req.studio))));
+  router.put('/externos/:id', route(async (req, res) => res.json(await editarExterno(req.aula.db, param(req), req.body || {}, ctx(req)))));
 
   // ── Biblioteca multimedia ───────────────────────────────────
   router.get('/medios', route(async (req, res) => res.json(await listarMedios(req.aula.db, req.query))));

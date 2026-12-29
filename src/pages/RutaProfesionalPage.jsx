@@ -11,6 +11,7 @@ import { rutaDeCurso } from '../lib/slug';
 import { apiUrl } from '../config/api';
 import { getFeaturedCourse, getLearningRoute } from '../data/featuredCourses';
 import { updatePageSeo } from '../utils/seo';
+import { useFicha } from '../lib/contenidoStudio';
 import { metaDeRuta } from '../../api/lib/meta-seo.js';
 import { faqDeTextoDePerfil, textoDePerfil } from '../../api/lib/textos-de-perfiles.js';
 import TextoDePerfil from '../components/edvanta/TextoDePerfil';
@@ -51,7 +52,8 @@ function buildFallbackPath(slug) {
 
 export default function RutaProfesionalPage() {
   const { slug } = useParams();
-  const [path, setPath] = useState(null);
+  const [original, setPath] = useState(null);
+  const path = useFicha('ruta', `rutas/${slug}`, original);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
   const [reloadKey, setReloadKey] = useState(0);

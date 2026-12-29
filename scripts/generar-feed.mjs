@@ -27,6 +27,7 @@ if (!existsSync(dist)) {
 
 const importar = (rel) => import(pathToFileURL(path.join(raiz, rel)).href);
 const { articulos } = await importar('src/data/articulos.js');
+(await importar('scripts/lib/contenido-studio.mjs')).mezclarArticulos(articulos); // Lo publicado en Edvanta Studio.
 const { puedeIndexarse } = await importar('src/lib/seo/indexabilidad.js');
 const { esAutoraKarla } = await importar('src/lib/seo/autoria.js');
 const { textoPlano } = await importar('src/lib/articulos/markdown.js');

@@ -1,14 +1,15 @@
 import DOMPurify from 'dompurify';
 import { DOMParser as ProseParser } from '@tiptap/pm/model';
-import { createContext, useContext, useId, useMemo, useRef, useState } from 'react';
+import { createContext, useContext, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { EditorContent, Node, NodeViewWrapper, ReactNodeViewRenderer, useEditor, useEditorState } from '@tiptap/react';
 import StarterKit from '@tiptap/starter-kit';
 import { Placeholder } from '@tiptap/extensions';
 import {
-  ArrowDown, ArrowUp, Bold, CircleHelp, Eye, FileText, GripVertical, Heading3, Image,
+  ArrowDown, ArrowUp, Bold, BookMarked, CircleHelp, Eye, FileText, GripVertical, Heading3, Image,
   Italic, Link2, List, ListOrdered, Pencil, Plus, Quote, Redo2, Strikethrough,
   Table2, Trash2, Underline, Undo2, Unlink,
 } from 'lucide-react';
+import { agregarFuente, sumarCita } from '../../../api/lib/estudio/citas-de-clase.js';
 import { caracteresDeExperiencia, leerExperiencia, parrafosDeDocumento } from '../../../api/lib/experiencia.js';
 import { fileUrl } from '../api';
 import { FileUploader } from '../ui/FileUploader';
@@ -29,11 +30,23 @@ function Boton({ nombre, icono: Icono, children, ...props }) {
   </button>;
 }
 
-function Campo({ titulo, valor, cambiar, largo, max = 400, ...props }) {
+function Campo({ titulo, valor, cambiar, largo, max = 400, citar, ...props }) {
   const Control = largo ? 'textarea' : 'input';
-  return <label className="grid min-w-0 gap-1 text-sm font-semibold">
-    {titulo}<Control className={caja} maxLength={max} value={valor ?? ''} onChange={e => cambiar(e.target.value)} {...props} />
+  const zona = useRef(null);
+  const campo = <label className="grid min-w-0 gap-1 text-sm font-semibold">
+    {titulo}<Control ref={zona} className={caja} maxLength={max} value={valor ?? ''} onChange={e => cambiar(e.target.value)} {...props} />
   </label>;
+  if (!citar) return campo;
+  return <div className="grid gap-1">{campo}
+    <Boton nombre={`Citar una fuente en «${titulo}»`} icono={BookMarked} className={boton + ' justify-self-start'} onClick={async () => {
+      const pos = zona.current?.selectionEnd ?? String(valor || '').length;
+      const n = await citar();
+      if (!n) return;
+      const texto = String(zona.current?.value ?? valor ?? '');
+      const nuevo = sumarCita(texto.slice(0, pos), n) + texto.slice(pos);
+      if (nuevo.length <= max) cambiar(nuevo);
+    }}>Citar</Boton>
+  </div>;
 }
 
 function Tabla({ filas, cambiar }) {
@@ -119,7 +132,7 @@ export function documentoInicial(s) {
   })) };
 }
 
-function Herramientas({ editor }) {
+function Herramientas({ editor, citar }) {
   const [enlace, setEnlace] = useState(null);
   const seleccion = useEditorState({ editor, selector: ({ editor: e }) => e ? {
     marcas: ['bold','italic','underline','strike','heading','bulletList','orderedList','blockquote','link'].filter(m => e.isActive(m)),
@@ -138,6 +151,17 @@ function Herramientas({ editor }) {
     if (pos === fin) nodos.push({ type: 'paragraph' });
     editor.chain().focus().insertContent(nodos).run();
   }
+  async function alCitar() {
+    const { to, $to } = editor.state.selection;
+    if (!$to.parent.isTextblock) return;
+    const n = await citar();
+    if (!n || to > editor.state.doc.content.size) return;
+    const antes = editor.state.doc.textBetween(to - $to.parentOffset, to);
+    const texto = sumarCita(antes, n);
+    let i = 0;
+    while (i < antes.length && antes[i] === texto[i]) i += 1;
+    editor.chain().focus().insertContentAt({ from: to - (antes.length - i), to }, texto.slice(i)).run();
+  }
   return <div className="border-b border-[var(--aula-border)] p-2">
     <div role="group" aria-label="Formato del texto" className="flex flex-wrap items-center">
       {formato('Deshacer', Undo2, c => c.undo(), null, !seleccion.deshacer)}
@@ -152,6 +176,7 @@ function Herramientas({ editor }) {
       {formato('Cita', Quote, c => c.toggleBlockquote(), 'blockquote')}
       <Boton nombre="Enlace" icono={Link2} onMouseDown={e => e.preventDefault()} onClick={() => setEnlace(editor.getAttributes('link').href || '')} />
       {formato('Quitar enlace', Unlink, c => c.unsetLink(), 'link', !seleccion.marcas.includes('link'))}
+      {citar && <Boton nombre="Citar una fuente" icono={BookMarked} onMouseDown={e => e.preventDefault()} onClick={alCitar}>Citar</Boton>}
     </div>
     {enlace !== null && <div className="flex flex-wrap items-end gap-1 p-2">
       <Campo titulo="Dirección del enlace" valor={enlace} cambiar={setEnlace} placeholder="https://…" max={2048} />
@@ -250,7 +275,15 @@ function FuenteHTML({ editor, cambiarModo }) {
   </div>;
 }
 
-function Redaccion({ seccion, cambiar, editarHTML }) {
+/** Contenido puesto desde fuera (citas renumeradas, una versión restaurada): no se deshace con Ctrl+Z. */
+function ponerDocumento(editor, seccion) {
+  const { from, to } = editor.state.selection;
+  const foco = editor.isFocused;
+  editor.chain().setMeta('addToHistory', false).setContent(documentoInicial(seccion), { emitUpdate: false }).run();
+  if (foco) { const fin = editor.state.doc.content.size; editor.commands.setTextSelection({ from: Math.min(from, fin), to: Math.min(to, fin) }); }
+}
+
+function Redaccion({ seccion, cambiar, editarHTML, citar }) {
   const [enCodigo, codigo] = useState(false);
   const ultima = useRef(cambiar);
   ultima.current = cambiar;
@@ -269,10 +302,16 @@ function Redaccion({ seccion, cambiar, editarHTML }) {
       ultima.current({ documento, parrafos: parrafosDeDocumento(documento) });
     },
   });
+  useEffect(() => {
+    if (!editor || editor.isDestroyed) return;
+    const actual = editor.getJSON();
+    const distinto = seccion.documento ? JSON.stringify(actual) !== JSON.stringify(seccion.documento) : JSON.stringify(parrafosDeDocumento(actual)) !== JSON.stringify(seccion.parrafos.filter(Boolean));
+    if (distinto) ponerDocumento(editor, seccion);
+  }, [editor, seccion]);
   return <div className="overflow-hidden rounded-xl border border-[var(--aula-border)]">
     {editor && <FuenteHTML editor={editor} cambiarModo={v => { codigo(v); editarHTML(v); }} />}
     <div hidden={enCodigo}>
-      <Herramientas editor={editor} />
+      <Herramientas editor={editor} citar={citar} />
       <EditorContent editor={editor} />
     </div>
   </div>;
@@ -298,7 +337,11 @@ export function moverSeccion(d, de, a) {
   return copia;
 }
 
-export default function EditorDeClase({ value: d, onChange, files, onFile, allowDownload, errors = {} }) {
+/**
+ * `pedirFuente` (Studio): () => Promise<{ cita, url } | null>. Con ella aparece
+ * «Citar» y la fuente elegida entra a la lista de la clase.
+ */
+export default function EditorDeClase({ value: d, onChange, files, onFile, allowDownload, errors = {}, pedirFuente }) {
   const [pagina, ir] = useState(d.secciones[0]?.titulo ? 0 : -1);
   const [vista, ver] = useState(false);
   const [quitar, confirmar] = useState(false);
@@ -311,6 +354,13 @@ export default function EditorDeClase({ value: d, onChange, files, onFile, allow
   borrador.current = d;
   const set = patch => { borrador.current = { ...borrador.current, ...patch }; onChange(borrador.current); };
   const actualizar = patch => set({ secciones: d.secciones.map((s, i) => i === pagina ? { ...s, ...patch } : s) });
+  const citar = pedirFuente && (async () => {
+    const fuente = await pedirFuente();
+    if (!fuente) return null;
+    const { datos, numero } = agregarFuente(borrador.current, fuente);
+    if (numero && datos !== borrador.current) set({ referencias: datos.referencias });
+    return numero;
+  });
   const cambiarPagina = i => { ir(i); confirmar(false); };
   function mover(a) {
     onChange(moverSeccion(d, pagina, a));
@@ -347,7 +397,7 @@ export default function EditorDeClase({ value: d, onChange, files, onFile, allow
           {pagina === -1 && <>
             {d.bienvenida && <Campo largo max={1800} titulo="Bienvenida" valor={d.bienvenida.texto} cambiar={texto => set({ bienvenida: { ...d.bienvenida, texto } })} />}
             <Campo titulo="Título de apertura" max={160} valor={d.gancho.titulo} cambiar={titulo => set({ gancho: { ...d.gancho, titulo } })} />
-            <Campo titulo="Situación inicial" largo rows={4} max={1800} valor={d.gancho.texto} cambiar={texto => set({ gancho: { ...d.gancho, texto } })} />
+            <Campo titulo="Situación inicial" largo rows={4} max={1800} citar={citar} valor={d.gancho.texto} cambiar={texto => set({ gancho: { ...d.gancho, texto } })} />
             {d.bienvenida && <Campo titulo="Objetivo general" largo max={1800} valor={d.objetivo} cambiar={objetivo => set({ objetivo })} />}
             <Grupo nombre="objetivo" restringido={Boolean(d.pausas || d.comprueba?.length || d.caso || d.practica)} valores={d.objetivos} max={6} cambiar={objetivos => set({ objetivos })}
               render={(v, i, cambiar) => <Campo titulo={`Objetivo ${i + 1}`} valor={v} cambiar={cambiar} />} />
@@ -367,14 +417,14 @@ export default function EditorDeClase({ value: d, onChange, files, onFile, allow
                 copia.secciones.pop(); onChange(copia); cambiarPagina(0); nuevaVersion(n => n + 1);
               }}>Eliminar</Boton>
             </div>}
-            <Redaccion key={`${version}-${pagina}`} seccion={actual} cambiar={actualizar} editarHTML={v => { editarHTML(v); set({ htmlPendiente: v || undefined }); }} />
+            <Redaccion key={`${version}-${pagina}`} seccion={actual} cambiar={actualizar} citar={citar} editarHTML={v => { editarHTML(v); set({ htmlPendiente: v || undefined }); }} />
             {anexos.length > 0 && <div className={tenue}>Después de esta sección se conservan
               <ul className="ml-5 list-disc">{anexos.map((v, k) => <li key={k}>{v}</li>)}</ul>
             </div>}
           </>}
           {pagina === -2 && <>
             <Grupo nombre="idea" valores={d.resumen} max={8} cambiar={resumen => set({ resumen })}
-              render={(v, i, cambiar) => <Campo largo titulo={`Idea clave ${i + 1}`} valor={v} cambiar={cambiar} />} />
+              render={(v, i, cambiar) => <Campo largo titulo={`Idea clave ${i + 1}`} citar={citar} valor={v} cambiar={cambiar} />} />
             <Grupo nombre="referencia" restringido={d.estiloCitas === 'vancouver'} valores={d.referencias} max={25} cambiar={referencias => set({ referencias })}
               render={(v, i, cambiar) => <>
                 <Campo titulo={`Referencia ${i + 1}`} largo max={600} valor={v.cita} cambiar={cita => cambiar({ ...v, cita })} />
@@ -383,7 +433,7 @@ export default function EditorDeClase({ value: d, onChange, files, onFile, allow
           </>}
         </div>
       </div>
-      {!vista && <p className={tenue} aria-live="polite">{error || errors.json || 'Revisa la vista del estudiante y utiliza «Guardar bloque» para conservar los cambios.'}</p>}
+      {!vista && <p className={tenue} aria-live="polite">{error || errors.json || (pedirFuente ? 'Revisa la vista del estudiante antes de enviarla a revisión.' : 'Revisa la vista del estudiante y utiliza «Guardar bloque» para conservar los cambios.')}</p>}
     </div>
   </Archivos.Provider>;
 }

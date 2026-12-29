@@ -13,6 +13,7 @@ import {
   areaPorSlug, areasRelacionadas,
 } from '../../data/edvanta/capacitacion';
 import { updatePageSeo } from '../../utils/seo';
+import { useFicha } from '../../lib/contenidoStudio';
 import { metaDeArea } from '../../lib/seo/titulos';
 import NotFound from '../NotFound';
 
@@ -20,7 +21,7 @@ const ICONOS_MODALIDAD = { live: MonitorPlay, aula: BookOpen, mix: Layers, desig
 
 export default function CapacitacionArea() {
   const { slug } = useParams();
-  const area = areaPorSlug(slug);
+  const area = useFicha('institucion', `empresas/${slug}`, areaPorSlug(slug));
 
   useEffect(() => {
     if (!area) return;

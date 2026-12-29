@@ -1,0 +1,32 @@
+/* Controles de los tipos de pregunta que no son una lista de opciones. */
+.ent .e-ay{font-size:15px;line-height:1.5;color:var(--e-tx3);font-weight:500}
+.ent legend.e-ay{margin-bottom:10px;padding:0}
+.ent .e-op input[type=checkbox]~b{border-radius:14px}
+.ent .e-par{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:center;padding:12px 14px;border-radius:26px;border:1.5px solid var(--e-ln2)}
+.ent .e-par label{display:flex;align-items:center;gap:14px;font-size:16.5px;line-height:1.45;color:var(--e-tx2)}
+.ent .e-par label>b,.ent .e-ord li>b{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--e-lv2);font:700 14px/1 Manrope,sans-serif;color:var(--e-vi2)}
+.ent .e-par select{width:100%;min-height:46px;border-radius:24px;border:1.5px solid var(--e-ln2);background:#fbfaff;padding:0 14px;font:400 15.5px/1.4 Inter,sans-serif;color:var(--e-nv)}
+.ent .e-par select:focus-visible{outline:3px solid #9691bc;outline-offset:3px}
+.ent .e-ord{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.ent .e-ord li{display:grid;grid-template-columns:36px minmax(0,1fr) 40px 40px;gap:10px;align-items:center;min-height:60px;padding:8px 12px;border-radius:30px;border:1.5px solid var(--e-ln2);background:#fff;font-size:16.5px;line-height:1.4;color:var(--e-tx2)}
+.ent .e-ord button{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--e-ln2);background:#fff;display:grid;place-items:center;color:var(--e-vi2);cursor:pointer}
+.ent .e-ord button:hover:not(:disabled){border-color:var(--e-nv);color:var(--e-nv)}
+.ent .e-ord button:disabled{opacity:.35;cursor:default}
+.ent .e-ord button svg{width:18px;height:18px}
+.ent .e-num{display:flex;align-items:center;gap:12px;font-weight:600;color:var(--e-tx2)}
+.ent .e-num input{width:220px;max-width:100%;min-height:54px;border:1.5px solid var(--e-ln2);border-radius:20px;background:#fbfaff;padding:0 18px;font:600 19px/1.4 Inter,sans-serif;color:var(--e-nv)}
+.ent .e-mal{font-size:15px;font-weight:600;color:var(--e-ml)}
+.ent .e-caso{display:grid;gap:14px;margin-top:22px}
+.ent .e-paso{border-left:3px solid var(--e-ln2);padding:4px 0 4px 20px}
+.ent .e-paso.act{border-color:var(--e-tl2)}
+.ent .e-pq .e-paso .e-tx,.ent .e-fb .e-paso .e-tx{margin-top:0;font:400 17px/1.6 Inter,sans-serif;letter-spacing:0;color:var(--e-tx2)}
+.ent .e-paso>p{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;margin-top:8px;font-size:16px;color:var(--e-nv)}
+.ent .e-paso .e-ops{margin-top:16px}
+.ent .e-sol{display:grid;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.ent .e-sol li{border-radius:20px;border:1.5px solid var(--e-ln2);padding:12px 18px;font-size:15.5px;line-height:1.5;color:var(--e-tx2)}
+.ent .e-sol li>b,.ent .e-sol li>span,.ent .e-sol small{display:block}
+.ent .e-sol li>b{font-weight:600;color:var(--e-nv)}
+.ent .e-sol .ok{border-color:#8cc5c8;background:var(--e-aq)}
+.ent .e-sol .no{border-color:#e2b6bf;background:var(--e-mlf)}
+.ent .e-lit{white-space:pre-wrap;overflow-wrap:anywhere}
+@media (max-width:640px){.ent .e-par{grid-template-columns:1fr;gap:10px}}

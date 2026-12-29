@@ -30,6 +30,7 @@ import {
 } from '../../lib/ebooks';
 import { trackEvent } from '../../utils/analytics';
 import { updatePageSeo } from '../../utils/seo';
+import { useFicha } from '../../lib/contenidoStudio';
 import '../../styles/edvanta-ebooks.css';
 
 const seVende = (e) => Boolean(e && ['aprobado', 'revisado'].includes(e.estado) && e.precio);
@@ -105,7 +106,7 @@ function Comprar({ e, col, disponible, origen }) {
 
 export default function EbookVenta() {
   const { slug } = useParams();
-  const e = EBOOKS.find((x) => x.slug === slug);
+  const e = useFicha('guia', `ebooks/${slug}`, EBOOKS.find((x) => x.slug === slug));
   const col = e ? COLECCIONES_EBOOKS.find((c) => c.slug === e.coleccion) : null;
   const [disponible, setDisponible] = useState(null);
 

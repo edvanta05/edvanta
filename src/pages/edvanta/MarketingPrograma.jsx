@@ -24,11 +24,12 @@ import {
   ESCUELA_MARKETING, PROGRAMAS_MARKETING, SERVICIOS_MARKETING, programaMarketingPorSlug, rutaDePrograma,
 } from '../../data/edvanta/marketing';
 import { updatePageSeo } from '../../utils/seo';
+import { useFicha } from '../../lib/contenidoStudio';
 import NotFound from '../NotFound';
 
 export default function MarketingPrograma() {
   const { slug } = useParams();
-  const programa = programaMarketingPorSlug(slug);
+  const programa = useFicha('marketing', `escuelas/${ESCUELA_MARKETING.slug}/programas/${slug}`, programaMarketingPorSlug(slug));
   const relacionados = PROGRAMAS_MARKETING.filter((p) => p.slug !== slug).slice(0, 3);
   const servicios = SERVICIOS_MARKETING.filter((s) => programa && (
     (programa.area === 'marketing-farmaceutico' && ['estrategia-y-posicionamiento', 'landing-pages-y-campanas'].includes(s.slug))

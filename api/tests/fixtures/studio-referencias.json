@@ -1,0 +1,505 @@
+{
+ "_nota": "Respuestas reales de cada base (diciembre de 2026), recortadas.",
+ "pubmed_summary": {
+  "9500320": {
+   "uid": "9500320",
+   "pubdate": "1998 Feb 28",
+   "source": "Lancet",
+   "authors": [
+    {
+     "name": "Wakefield AJ",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Murch SH",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Anthony A",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Linnell J",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Casson DM",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Malik M",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Berelowitz M",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Dhillon AP",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Thomson MA",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Harvey P",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Valentine A",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Davies SE",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Walker-Smith JA",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "title": "Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children.",
+   "volume": "351",
+   "issue": "9103",
+   "pages": "637-41",
+   "pubtype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't",
+    "Retracted Publication"
+   ],
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "9500320"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1016/s0140-6736(97)11096-0"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "S0140673697110960"
+    }
+   ],
+   "references": [
+    {
+     "refsource": "Lancet. 1998 Feb 28;351(9103):611-2. doi: 10.1016/S0140-6736(05)78423-3.",
+     "reftype": "Comment in",
+     "pmid": 9500313,
+     "note": ""
+    },
+    {
+     "refsource": "Lancet. 1998 Mar 21;351(9106):905; author reply 908-9.",
+     "reftype": "Comment in",
+     "pmid": 9525390,
+     "note": ""
+    },
+    {
+     "refsource": "Lancet. 1998 Mar 21;351(9106):905-6; author reply 908-9. doi: 10.1016/S0140-6736(05)70316-0.",
+     "reftype": "Comment in",
+     "pmid": 9525391,
+     "note": ""
+    },
+    {
+     "refsource": "Lancet. 1998 Mar 21;351(9106):906; author reply 908-9. doi: 10.1016/s0140-6736(05)70317-2.",
+     "reftype": "Comment in",
+     "pmid": 9525392,
+     "note": ""
+    }
+   ]
+  },
+  "20137807": {
+   "uid": "20137807",
+   "pubdate": "2010 Feb 6",
+   "source": "Lancet",
+   "authors": [],
+   "title": "Retraction--Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children.",
+   "volume": "375",
+   "issue": "9713",
+   "pages": "445",
+   "pubtype": [
+    "Retraction Notice"
+   ],
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "20137807"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1016/S0140-6736(10)60175-4"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "S0140-6736(10)60175-4"
+    }
+   ],
+   "references": [
+    {
+     "refsource": "Lancet. 1998 Feb 28;351(9103):637-41. doi: 10.1016/s0140-6736(97)11096-0.",
+     "reftype": "Retraction of",
+     "pmid": 9500320,
+     "note": ""
+    }
+   ]
+  }
+ },
+ "crossref_retractado": {
+  "DOI": "10.1016/s0140-6736(97)11096-0",
+  "type": "journal-article",
+  "title": [
+   "RETRACTED: Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children"
+  ],
+  "author": [
+   {
+    "given": "AJ",
+    "family": "Wakefield"
+   },
+   {
+    "given": "SH",
+    "family": "Murch"
+   },
+   {
+    "given": "A",
+    "family": "Anthony"
+   },
+   {
+    "given": "J",
+    "family": "Linnell"
+   },
+   {
+    "given": "DM",
+    "family": "Casson"
+   },
+   {
+    "given": "M",
+    "family": "Malik"
+   },
+   {
+    "given": "M",
+    "family": "Berelowitz"
+   },
+   {
+    "given": "AP",
+    "family": "Dhillon"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1998,
+     2
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     1998,
+     2
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     1998,
+     2
+    ]
+   ]
+  },
+  "container-title": [
+   "The Lancet"
+  ],
+  "short-container-title": [
+   "The Lancet"
+  ],
+  "volume": "351",
+  "issue": "9103",
+  "page": "637-641",
+  "publisher": "Elsevier BV",
+  "URL": "https://doi.org/10.1016/s0140-6736(97)11096-0",
+  "updated-by": [
+   {
+    "DOI": "10.1016/s0140-6736(04)15715-2",
+    "type": "correction",
+    "label": "Correction",
+    "source": "retraction-watch",
+    "updated": {
+     "date-parts": [
+      [
+       2004,
+       3,
+       6
+      ]
+     ],
+     "date-time": "2004-03-06T00:00:00Z",
+     "timestamp": 1078531200000
+    },
+    "record-id": "17269"
+   },
+   {
+    "DOI": "10.1016/s0140-6736(10)60175-4",
+    "type": "retraction",
+    "label": "Retraction",
+    "source": "retraction-watch",
+    "updated": {
+     "date-parts": [
+      [
+       2010,
+       2,
+       6
+      ]
+     ],
+     "date-time": "2010-02-06T00:00:00Z",
+     "timestamp": 1265414400000
+    },
+    "record-id": "4036"
+   }
+  ],
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       1998,
+       2,
+       1
+      ]
+     ],
+     "date-time": "1998-02-01T00:00:00Z",
+     "timestamp": 886291200000
+    },
+    "content-version": "tdm",
+    "delay-in-days": 0,
+    "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+   }
+  ]
+ },
+ "crossref": {
+  "DOI": "10.1056/nejmoa2034577",
+  "type": "journal-article",
+  "title": [
+   "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine"
+  ],
+  "author": [
+   {
+    "given": "Fernando P.",
+    "family": "Polack"
+   },
+   {
+    "given": "Stephen J.",
+    "family": "Thomas"
+   },
+   {
+    "given": "Nicholas",
+    "family": "Kitchin"
+   },
+   {
+    "given": "Judith",
+    "family": "Absalon"
+   },
+   {
+    "given": "Alejandra",
+    "family": "Gurtman"
+   },
+   {
+    "given": "Stephen",
+    "family": "Lockhart"
+   },
+   {
+    "given": "John L.",
+    "family": "Perez"
+   },
+   {
+    "given": "Gonzalo",
+    "family": "Pérez Marc"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     31
+    ]
+   ]
+  },
+  "published": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     31
+    ]
+   ]
+  },
+  "published-print": {
+   "date-parts": [
+    [
+     2020,
+     12,
+     31
+    ]
+   ]
+  },
+  "container-title": [
+   "New England Journal of Medicine"
+  ],
+  "short-container-title": [
+   "N Engl J Med"
+  ],
+  "volume": "383",
+  "issue": "27",
+  "page": "2603-2615",
+  "publisher": "Massachusetts Medical Society",
+  "URL": "https://doi.org/10.1056/nejmoa2034577",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2020,
+       12,
+       31
+      ]
+     ],
+     "date-time": "2020-12-31T00:00:00Z",
+     "timestamp": 1609372800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "http://www.nejmgroup.org/legal/terms-of-use.htm"
+   }
+  ]
+ },
+ "europepmc": {
+  "id": "20137807",
+  "source": "MED",
+  "pmid": "20137807",
+  "doi": "10.1016/s0140-6736(10)60175-4",
+  "title": "Retraction--Ileal-lymphoid-nodular hyperplasia, non-specific colitis, and pervasive developmental disorder in children.",
+  "dataLinksTagsList": {
+   "dataLinkstag": [
+    "altmetrics",
+    "wikipedia"
+   ]
+  },
+  "journalInfo": {
+   "issue": "9713",
+   "volume": "375",
+   "journalIssueId": 1698508,
+   "dateOfPublication": "2010 Feb",
+   "monthOfPublication": 2,
+   "yearOfPublication": 2010,
+   "journal": {
+    "medlineAbbreviation": "Lancet",
+    "title": "Lancet (London, England)",
+    "essn": "1474-547X",
+    "issn": "0140-6736",
+    "isoabbreviation": "Lancet",
+    "nlmid": "2985213R"
+   },
+   "printPublicationDate": "2010-02-01"
+  },
+  "pubYear": "2010",
+  "pageInfo": "445",
+  "publicationStatus": "ppublish",
+  "language": "eng",
+  "pubModel": "Print",
+  "pubTypeList": {
+   "pubType": [
+    "Retraction Notice"
+   ]
+  },
+  "fullTextUrlList": {
+   "fullTextUrl": [
+    {
+     "availability": "Subscription required",
+     "availabilityCode": "S",
+     "documentStyle": "doi",
+     "site": "DOI",
+     "url": "https://doi.org/10.1016/S0140-6736(10)60175-4"
+    }
+   ]
+  },
+  "commentCorrectionList": {
+   "commentCorrection": [
+    {
+     "source": "MED",
+     "id": "9500320",
+     "reference": "Lancet. 1998 Feb 28;351(9103):637-41. doi: 10.1016/s0140-6736(97)11096-0",
+     "type": "Retraction of",
+     "orderIn": 1
+    }
+   ]
+  },
+  "isOpenAccess": "N",
+  "inEPMC": "N",
+  "inPMC": "N",
+  "citedByCount": 207,
+  "hasReferences": "Y",
+  "hasTextMinedTerms": "Y",
+  "hasDbCrossReferences": "N",
+  "hasPDF": "N",
+  "hasBook": "N",
+  "hasSuppl": "N",
+  "hasLabsLinks": "Y",
+  "hasData": "N",
+  "authMan": "N",
+  "epmcAuthMan": "N",
+  "nihAuthMan": "N",
+  "hasTMAccessionNumbers": "N",
+  "dateOfCompletion": "2010-03-08",
+  "dateOfCreation": "2010-02-09",
+  "dateOfRevision": "2025-01-03",
+  "firstPublicationDate": "2010-02-01",
+  "firstIndexDate": "2010-03-09",
+  "hasEvaluations": "N"
+ },
+ "ensayo": {
+  "protocolSection": {
+   "identificationModule": {
+    "nctId": "NCT04368728",
+    "briefTitle": "Study to Describe the Safety, Tolerability, Immunogenicity, and Efficacy of RNA Vaccine Candidates Against COVID-19 in Healthy Individuals",
+    "officialTitle": "A PHASE 1/2/3, PLACEBO-CONTROLLED, RANDOMIZED, OBSERVER-BLIND, DOSE-FINDING STUDY TO EVALUATE THE SAFETY, TOLERABILITY, IMMUNOGENICITY, AND EFFICACY OF SARS-COV-2 RNA VACCINE CANDIDATES AGAINST COVID-19 IN HEALTHY INDIVIDUALS"
+   },
+   "statusModule": {
+    "overallStatus": "COMPLETED",
+    "studyFirstPostDateStruct": {
+     "date": "2020-04-30",
+     "type": "ACTUAL"
+    }
+   },
+   "sponsorCollaboratorsModule": {
+    "leadSponsor": {
+     "name": "BioNTech SE",
+     "class": "INDUSTRY"
+    }
+   },
+   "descriptionModule": {
+    "briefSummary": "This is a Phase 1/2/3, randomized, placebo-controlled, observer-blind, dose-finding, vaccine candidate-selection, and efficacy study in healthy individuals.\n\nThe study consists of 2 parts: Phase 1: to identify preferred vaccine candidate(s) and dose level(s); Phase 2/3: an expanded cohort and effica"
+   }
+  }
+ }
+}

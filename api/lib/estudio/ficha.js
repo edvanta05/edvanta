@@ -35,17 +35,20 @@ const esObj = (v) => v && typeof v === 'object' && !Array.isArray(v);
 export function leerFicha(entrada, base, { comercial = false, enlaces = true } = {}) {
   const rechazados = [];
   const distinto = (a, b) => JSON.stringify(a ?? null) !== JSON.stringify(b ?? null);
-  const ver = (nuevo, viejo, ruta, clave, zona) => {
+  const ver = (nuevo, viejo, ruta, clave, zona, fija = false) => {
     const clase = claseDeClave(clave, viejo);
     const area = zona === 'comercial' || clase === 'comercial' ? 'comercial' : clase;
     if (Array.isArray(viejo)) {
       if (!Array.isArray(nuevo)) { if (nuevo !== undefined) rechazados.push(ruta); return viejo; }
       if (viejo.length && viejo.every((x) => typeof x === 'string')) {
         if (area === null || (area === 'comercial' && !comercial)) { if (distinto(nuevo, viejo)) rechazados.push(ruta); return viejo; }
+        // Un par [dato, texto] o las opciones de una pregunta: su cantidad la espera el código.
+        if ((fija || clave === 'opciones') && (nuevo.length !== viejo.length || nuevo.some((x) => typeof x !== 'string' || !x.trim()))) { rechazados.push(ruta); return viejo; }
         return nuevo.filter((x) => typeof x === 'string').slice(0, 80).map((t) => (area === 'enlace' ? enlaceSeguro(t) : t.slice(0, 8000))).filter((t) => t.trim());
       }
       if (nuevo.length !== viejo.length) rechazados.push(ruta);
-      return viejo.map((x, i) => ver(nuevo[i], x, `${ruta}.${i}`, clave, area === 'comercial' ? 'comercial' : zona));
+      const pares = viejo.every(Array.isArray);
+      return viejo.map((x, i) => ver(nuevo[i], x, `${ruta}.${i}`, clave, area === 'comercial' ? 'comercial' : zona, pares));
     }
     if (esObj(viejo)) {
       if (!esObj(nuevo)) { if (nuevo !== undefined) rechazados.push(ruta); return viejo; }

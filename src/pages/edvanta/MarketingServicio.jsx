@@ -22,11 +22,12 @@ import FormularioSolicitud from '../../components/formularios/FormularioSolicitu
 import { SERVICIOS_MARKETING, servicioMarketingPorSlug } from '../../data/edvanta/marketing';
 import { paquetePorSlug, paqueteTo } from '../../data/edvanta/servicios';
 import { updatePageSeo } from '../../utils/seo';
+import { useFicha } from '../../lib/contenidoStudio';
 import NotFound from '../NotFound';
 
 export default function MarketingServicio() {
   const { servicio: slug } = useParams();
-  const servicio = servicioMarketingPorSlug(slug);
+  const servicio = useFicha('marketing', `empresas/marketing/${slug}`, servicioMarketingPorSlug(slug));
   const relacionados = SERVICIOS_MARKETING.filter((s) => s.slug !== slug).slice(0, 3);
   const paquete = servicio?.paqueteRelacionado ? paquetePorSlug(servicio.paqueteRelacionado) : null;
 

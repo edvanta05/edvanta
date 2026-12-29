@@ -14,6 +14,7 @@ import {
 import { PAQUETES, paquetePorSlug, paqueteTo } from '../../data/edvanta/servicios';
 import { waLink } from '../../config/links';
 import { updatePageSeo } from '../../utils/seo';
+import { useFicha } from '../../lib/contenidoStudio';
 import { metaDePaquete } from '../../lib/seo/titulos';
 import NotFound from '../NotFound';
 
@@ -26,7 +27,7 @@ const ICONOS_PAQUETE = {
 
 export default function PaqueteInstitucional() {
   const { slug } = useParams();
-  const paquete = paquetePorSlug(slug);
+  const paquete = useFicha('institucion', `instituciones/paquetes/${slug}`, paquetePorSlug(slug));
 
   useEffect(() => {
     if (!paquete) return;

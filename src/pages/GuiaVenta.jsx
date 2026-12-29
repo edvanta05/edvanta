@@ -33,6 +33,7 @@ import { enviarSolicitud } from '../lib/solicitudes';
 import { trackEvent } from '../utils/analytics';
 import { conOrigen } from '../lib/hotmart';
 import { updatePageSeo } from '../utils/seo';
+import { useFicha } from '../lib/contenidoStudio';
 import { esPortadaFinal, portadaChica } from '../data/portadas';
 
 const SITIO = 'https://edvanta.co';
@@ -198,7 +199,7 @@ function LecturasDeGuia({ guia }) {
 
 export default function GuiaVenta() {
   const { slug } = useParams();
-  const guia = guiaPorSlug(slug);
+  const guia = useFicha('guia', `guia/${slug}`, guiaPorSlug(slug));
 
   useEffect(() => {
     if (!guia) return;

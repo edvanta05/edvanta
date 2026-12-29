@@ -10,9 +10,11 @@ export function leerRuta(obj, ruta) {
 export function ponerRuta(obj, ruta, valor) {
   const ks = partes(ruta);
   if (ks.some((k) => PROHIBIDAS.has(k)) || leerRuta(obj, ruta) === undefined) return obj;
-  const copia = structuredClone(obj);
+  // Se copia solo el camino: lo demás conserva su identidad (y puede tener funciones).
+  const de = (o) => (Array.isArray(o) ? [...o] : { ...o });
+  const copia = de(obj);
   let o = copia;
-  for (const k of ks.slice(0, -1)) o = o[k];
+  for (const k of ks.slice(0, -1)) { o[k] = de(o[k]); o = o[k]; }
   o[ks[ks.length - 1]] = valor;
   return copia;
 }

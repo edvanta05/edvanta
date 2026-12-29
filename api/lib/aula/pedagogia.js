@@ -15,6 +15,7 @@ import {
   activityState, attemptSummary, forumState, loadPolicy, pedagogyProgress, round2, submissionRow,
 } from './pedagogia-core.js';
 import { audit } from './audit.js';
+import { calificar, completa, DE_UNA_OPCION, leerRespuesta, publica, servir, solucionDe, tipoDe } from './tipos-de-pregunta.js';
 
 const asJson = (value) => {
   if (value === null || value === undefined) return null;
@@ -23,13 +24,6 @@ const asJson = (value) => {
   }
   return value;
 };
-
-const publicQuestion = (q) => ({
-  id: Number(q.id),
-  promptHtml: q.promptHtml,
-  points: Number(q.points),
-  options: (q.options || []).map((o) => ({ id: Number(o.id), text: o.text })),
-});
 
 function publicAttempt(attempt, answers = {}) {
   const served = asJson(attempt.served) || { questions: [] };
@@ -45,7 +39,7 @@ function publicAttempt(attempt, answers = {}) {
     scorePct: attempt.score_pct === null ? null : Number(attempt.score_pct),
     passed: attempt.passed,
     passingScore: Number(attempt.passing_score),
-    questions: (served.questions || []).map(publicQuestion),
+    questions: (served.questions || []).map(publica),
     answers,
   };
 }
@@ -63,7 +57,7 @@ async function loadAssessment(db, courseId, assessmentId, { includeDraft = false
   if (!assessment) throw notFound('No encontramos ese quiz en el curso.');
   const questions = await many(
     db,
-    `SELECT q.id, q.prompt_html, q.points, q.explanation, q.general_feedback, q.config, aq.sort_order
+    `SELECT q.id, q.type, q.prompt_html, COALESCE(aq.points_override, q.points) AS points, q.explanation, q.general_feedback, q.config, aq.sort_order
        FROM aula_assessment_questions aq
        JOIN aula_questions q ON q.id = aq.question_id AND q.deleted_at IS NULL
       WHERE aq.assessment_id = $1
@@ -74,7 +68,7 @@ async function loadAssessment(db, courseId, assessmentId, { includeDraft = false
   const options = ids.length
     ? await many(
       db,
-      `SELECT id, question_id, text, is_correct, feedback, sort_order
+      `SELECT id, question_id, text, is_correct, feedback, match_text, sort_order
          FROM aula_question_options
         WHERE question_id = ANY($1::bigint[]) AND deleted_at IS NULL
         ORDER BY sort_order, id`,
@@ -91,40 +85,39 @@ async function loadAssessment(db, courseId, assessmentId, { includeDraft = false
     title: assessment.title,
     passingScore: assessment.passing_score === null ? null : Number(assessment.passing_score),
     showAnswersAfterSubmit: Boolean(assessment.show_answers_after_submit),
-    questions: questions.map((q) => {
-      const opts = byQuestion.get(q.id) || [];
-      const correct = opts.find((o) => o.is_correct);
-      return {
-        id: Number(q.id),
-        promptHtml: q.prompt_html,
-        points: Number(q.points),
-        explanation: q.explanation,
-        generalFeedback: q.general_feedback,
-        options: opts.map((o) => ({
-          id: Number(o.id), text: o.text, isCorrect: Boolean(o.is_correct), feedback: o.feedback,
-        })),
-        correctOptionId: correct ? Number(correct.id) : null,
-      };
-    }),
+    questions: questions.map((q) => servir({
+      id: q.id, type: q.type, promptHtml: q.prompt_html, points: q.points, explanation: q.explanation,
+      generalFeedback: q.general_feedback, config: asJson(q.config),
+      options: (byQuestion.get(q.id) || []).map((o) => ({ id: o.id, text: o.text, isCorrect: o.is_correct, feedback: o.feedback, matchText: o.match_text })),
+    })),
   };
   return { assessment, served };
 }
 
-async function answersOf(db, attemptId) {
+/** Respuestas guardadas, por pregunta: { response, points, isCorrect, needsReview, feedback }. */
+export async function responsesOf(db, attemptId) {
   const rows = await many(
     db,
-    'SELECT question_id, response FROM aula_attempt_answers WHERE attempt_id = $1',
+    'SELECT question_id, response, is_correct, points_awarded, needs_review, reviewer_feedback FROM aula_attempt_answers WHERE attempt_id = $1',
     [attemptId],
   );
+  return new Map(rows.map((r) => [Number(r.question_id), {
+    response: asJson(r.response), isCorrect: r.is_correct, needsReview: r.needs_review,
+    points: r.points_awarded === null ? null : Number(r.points_awarded), feedback: r.reviewer_feedback,
+  }]));
+}
+
+/** Como las espera el navegador: el id de la opción, o la respuesta entera en los demás tipos. */
+function publicAnswers(responses) {
   const out = {};
-  for (const r of rows) {
-    const response = asJson(r.response);
-    if (response && response.optionId !== undefined && response.optionId !== null) {
-      out[String(r.question_id)] = Number(response.optionId);
-    }
+  for (const [id, r] of responses) {
+    if (!r.response) continue;
+    out[String(id)] = r.response.optionId !== undefined && r.response.optionId !== null ? Number(r.response.optionId) : r.response;
   }
   return out;
 }
+
+const answersOf = async (db, attemptId) => publicAnswers(await responsesOf(db, attemptId));
 
 async function openAttempt(db, assessmentId, enrollmentId, { lock = false } = {}) {
   return one(
@@ -265,73 +258,77 @@ async function saveAnswers(db, served, attempt, answers) {
     const questionId = idField(item?.questionId, 'questionId', 'La pregunta');
     const question = byQuestion.get(questionId);
     if (!question) throw badRequest('Una de las preguntas no pertenece a este quiz.');
-    if (item.optionId === null || item.optionId === undefined || item.optionId === '') {
+    let response;
+    try { response = leerRespuesta(question, item); } catch (e) { throw badRequest(e.message, { questionId }); }
+    if (!response) {
       await db.query('DELETE FROM aula_attempt_answers WHERE attempt_id = $1 AND question_id = $2', [attempt.id, questionId]);
       saved += 1;
       continue;
-    }
-    const optionId = idField(item.optionId, 'optionId', 'La opción');
-    if (!(question.options || []).some((o) => Number(o.id) === optionId)) {
-      throw badRequest('Una de las opciones no pertenece a la pregunta.');
     }
     await db.query(
       `INSERT INTO aula_attempt_answers (attempt_id, question_id, response, max_points)
        VALUES ($1, $2, $3::jsonb, $4)
        ON CONFLICT (attempt_id, question_id) DO UPDATE
           SET response = EXCLUDED.response, max_points = EXCLUDED.max_points, updated_at = NOW()`,
-      [attempt.id, questionId, JSON.stringify({ optionId }), Number(question.points)],
+      [attempt.id, questionId, JSON.stringify(response), Number(question.points)],
     );
     saved += 1;
   }
   return saved;
 }
 
-async function gradeAttempt(db, served, attempt, answers) {
+/** Nota de un detalle; null mientras falte leer una respuesta abierta. */
+export function gradeOf(detail, passingScore) {
+  const maxScore = detail.reduce((sum, d) => sum + d.maxPoints, 0);
+  if (detail.some((d) => d.pointsAwarded === null)) return { detail, score: null, maxScore, scorePct: null, passed: null };
+  const score = detail.reduce((sum, d) => sum + d.pointsAwarded, 0);
+  const scorePct = maxScore ? round2((score / maxScore) * 100) : 0;
+  return { detail, score, maxScore, scorePct, passed: scorePct >= Number(passingScore) };
+}
+
+function gradeAttempt(served, attempt, responses) {
   const questions = served.questions || [];
-  const missing = questions.filter((q) => answers[String(q.id)] === undefined);
+  const missing = questions.filter((q) => !completa(q, responses.get(Number(q.id))?.response));
   if (missing.length) {
     throw badRequest('Responde todas las preguntas antes de enviar.', { missingQuestionIds: missing.map((q) => q.id) });
   }
-  const detail = questions.map((q) => {
-    const optionId = Number(answers[String(q.id)]);
-    const selected = (q.options || []).find((o) => Number(o.id) === optionId);
-    if (!selected) throw badRequest('Una de las respuestas no pertenece a la pregunta.');
-    const isCorrect = optionId === Number(q.correctOptionId);
-    return {
-      questionId: Number(q.id), optionId, isCorrect,
-      pointsAwarded: isCorrect ? Number(q.points) : 0,
-      maxPoints: Number(q.points),
-    };
+  return gradeOf(questions.map((q) => calificar(q, responses.get(Number(q.id)).response)), attempt.passing_score);
+}
+
+/** Detalle de un intento enviado. Lo que calificó una persona sale de su fila. */
+export function detailOf(served, responses) {
+  return (served.questions || []).map((q) => {
+    const r = responses.get(Number(q.id));
+    const d = { ...calificar(q, r?.response), response: r?.response || null };
+    if (tipoDe(q) !== 'abierta' || !r || r.points === null) return d;
+    return { ...d, needsReview: false, pointsAwarded: r.points, isCorrect: r.points >= d.maxPoints, reviewerFeedback: r.feedback || null };
   });
-  const score = detail.reduce((sum, d) => sum + d.pointsAwarded, 0);
-  const maxScore = detail.reduce((sum, d) => sum + d.maxPoints, 0);
-  const scorePct = maxScore ? round2((score / maxScore) * 100) : 0;
-  const passed = scorePct >= Number(attempt.passing_score);
-  return { detail, score, maxScore, scorePct, passed };
 }
 
 function feedbackFor(served, detail, showAnswers) {
-  if (!showAnswers) {
-    return detail.map((d) => ({
-      questionId: d.questionId, isCorrect: d.isCorrect, pointsAwarded: d.pointsAwarded, maxPoints: d.maxPoints,
-    }));
-  }
   const byQuestion = new Map((served.questions || []).map((q) => [Number(q.id), q]));
   return detail.map((d) => {
     const q = byQuestion.get(d.questionId);
+    const base = {
+      questionId: d.questionId, isCorrect: d.isCorrect, pointsAwarded: d.pointsAwarded, maxPoints: d.maxPoints,
+      ...(d.needsReview ? { needsReview: true } : {}), ...(d.reviewerFeedback ? { reviewerFeedback: d.reviewerFeedback } : {}),
+    };
+    if (!showAnswers || !q) return base;
+    const solution = solucionDe(q, d.response);
     return {
-      questionId: d.questionId,
-      isCorrect: d.isCorrect,
-      pointsAwarded: d.pointsAwarded,
-      maxPoints: d.maxPoints,
-      explanation: q?.explanation || null,
-      options: (q?.options || []).map((o) => ({ id: o.id, text: o.text, isCorrect: o.isCorrect, feedback: o.feedback })),
+      ...base,
+      explanation: q.explanation || null,
+      // En relacionar, ordenar y los demás la solución va aparte.
+      options: DE_UNA_OPCION.has(tipoDe(q)) || tipoDe(q) === 'multiple'
+        ? (q.options || []).map((o) => ({ id: o.id, text: o.text, isCorrect: o.isCorrect, feedback: o.feedback })) : [],
+      ...(solution ? { solution } : {}),
     };
   });
 }
 
-async function resultAfterSubmit(db, attempt, served, detail, { showAnswers, maxAttempts }) {
-  const answers = Object.fromEntries(detail.map((d) => [String(d.questionId), d.optionId]));
+async function resultAfterSubmit(db, attempt, served, responses, { showAnswers, maxAttempts }) {
+  const answers = publicAnswers(responses);
+  const detail = detailOf(served, responses);
   const rows = await many(
     db,
     `SELECT id, attempt_number, status, score, max_score, score_pct, passing_score, passed,
@@ -361,18 +358,9 @@ export async function submitAttempt(db, user, courseId, assessmentId, answers, {
       const last = await latestAttempt(tx, assessment.id, enrollment.id);
       if (last) {
         const lastServed = asJson(last.served) || served;
-        const saved = await answersOf(tx, last.id);
-        const detail = (lastServed.questions || []).map((q) => {
-          const optionId = Number(saved[String(q.id)]);
-          return {
-            questionId: Number(q.id), optionId, isCorrect: optionId === Number(q.correctOptionId),
-            pointsAwarded: optionId === Number(q.correctOptionId) ? Number(q.points) : 0,
-            maxPoints: Number(q.points),
-          };
-        });
         return {
           alreadySubmitted: true,
-          ...(await resultAfterSubmit(tx, last, lastServed, detail, {
+          ...(await resultAfterSubmit(tx, last, lastServed, await responsesOf(tx, last.id), {
             showAnswers: Boolean(lastServed.showAnswersAfterSubmit ?? assessment.show_answers_after_submit),
             maxAttempts: Number(assessment.max_attempts || 1),
           })),
@@ -387,25 +375,27 @@ export async function submitAttempt(db, user, courseId, assessmentId, answers, {
     if (Array.isArray(answers) && answers.length) {
       await saveAnswers(tx, attemptServed, attempt, answers);
     }
-    const saved = await answersOf(tx, attempt.id);
-    const grade = await gradeAttempt(tx, attemptServed, attempt, saved);
+    const responses = await responsesOf(tx, attempt.id);
+    const grade = gradeAttempt(attemptServed, attempt, responses);
+    // Con respuestas abiertas la nota espera a quien las lee.
+    const status = grade.scorePct === null ? 'pendiente_revision' : 'calificado';
     const updated = await one(
       tx,
       `UPDATE aula_attempts
-          SET status = 'calificado', submitted_at = $2, score = $3, max_score = $4,
-              score_pct = $5, passed = $6, graded_at = $2,
+          SET status = $7, submitted_at = $2, score = $3, max_score = $4,
+              score_pct = $5, passed = $6, graded_at = $8,
               duration_seconds = GREATEST(0, floor(extract(epoch FROM ($2::timestamptz - started_at))))::int,
               updated_at = NOW()
         WHERE id = $1
         RETURNING *`,
-      [attempt.id, now, grade.score, grade.maxScore, grade.scorePct, grade.passed],
+      [attempt.id, now, grade.score, grade.maxScore, grade.scorePct, grade.passed, status, status === 'calificado' ? now : null],
     );
     for (const d of grade.detail) {
       await tx.query(
         `UPDATE aula_attempt_answers
-            SET is_correct = $3, points_awarded = $4, max_points = $5, updated_at = NOW()
+            SET is_correct = $3, points_awarded = $4, max_points = $5, needs_review = $6, updated_at = NOW()
           WHERE attempt_id = $1 AND question_id = $2`,
-        [attempt.id, d.questionId, d.isCorrect, d.pointsAwarded, d.maxPoints],
+        [attempt.id, d.questionId, d.isCorrect, d.pointsAwarded, d.maxPoints, d.needsReview],
       );
     }
     await recomputeEnrollment(tx, enrollment.id, { now });
@@ -422,8 +412,8 @@ export async function submitAttempt(db, user, courseId, assessmentId, answers, {
     const maxAttempts = Number(assessment.max_attempts || 1);
     return {
       alreadySubmitted: false,
-      attempt: publicAttempt(updated, Object.fromEntries(grade.detail.map((d) => [String(d.questionId), d.optionId]))),
-      feedback: feedbackFor(attemptServed, grade.detail, Boolean(attemptServed.showAnswersAfterSubmit ?? assessment.show_answers_after_submit)),
+      attempt: publicAttempt(updated, publicAnswers(responses)),
+      feedback: feedbackFor(attemptServed, detailOf(attemptServed, responses), Boolean(attemptServed.showAnswersAfterSubmit ?? assessment.show_answers_after_submit)),
       bestScore: best.best === null || best.best === undefined ? grade.scorePct : Number(best.best),
       used: rows[0].used,
       attemptsRemaining: Math.max(0, maxAttempts - rows[0].used),
@@ -441,21 +431,14 @@ export async function attemptResult(db, user, courseId, assessmentId, attemptId,
   );
   if (!attempt) throw notFound('No encontramos ese intento.');
   const attemptServed = asJson(attempt.served) || served;
-  const answers = await answersOf(db, attempt.id);
+  const responses = await responsesOf(db, attempt.id);
+  const answers = publicAnswers(responses);
   if (attempt.status === 'en_curso') {
     return { attempt: publicAttempt(attempt, answers), feedback: null };
   }
-  const detail = (attemptServed.questions || []).map((q) => {
-    const optionId = Number(answers[String(q.id)]);
-    return {
-      questionId: Number(q.id), optionId, isCorrect: optionId === Number(q.correctOptionId),
-      pointsAwarded: optionId === Number(q.correctOptionId) ? Number(q.points) : 0,
-      maxPoints: Number(q.points),
-    };
-  });
   return {
     attempt: publicAttempt(attempt, answers),
-    feedback: feedbackFor(attemptServed, detail, Boolean(attemptServed.showAnswersAfterSubmit ?? assessment.show_answers_after_submit)),
+    feedback: feedbackFor(attemptServed, detailOf(attemptServed, responses), Boolean(attemptServed.showAnswersAfterSubmit ?? assessment.show_answers_after_submit)),
   };
 }
 

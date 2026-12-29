@@ -30,6 +30,7 @@ import { cursoEnEscuela, escuelaPorSlug } from '../../data/edvanta/escuelas';
 import { PROGRAMAS } from '../../data/edvanta/programas';
 import { formatoPrecio, productosDeEscuela } from '../../data/edvanta/productos';
 import { updatePageSeo } from '../../utils/seo';
+import { useFicha } from '../../lib/contenidoStudio';
 import NotFound from '../NotFound';
 
 const VISTA_INICIAL = 9;
@@ -68,7 +69,7 @@ function Producto({ p, onVerKit }) {
 
 export default function Escuela() {
   const { slug } = useParams();
-  const escuela = escuelaPorSlug(slug);
+  const escuela = useFicha('escuela', `escuelas/${slug}`, escuelaPorSlug(slug));
   const { cursos: publicados, cargando, error, recargar } = useCursos();
   const [kit, setKit] = useState(null);
   const [todos, setTodos] = useState(false);

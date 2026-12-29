@@ -296,7 +296,9 @@ export async function importCourses(rawCourses, options = {}) {
         const dup = await findDuplicate(client, course);
 
         if (dup) {
-          if (updateExisting) {
+          // Lo corregido a mano en Studio no lo pisa el archivo de origen.
+          const { rows: [enStudio] } = await client.query('SELECT 1 FROM courses WHERE id = $1 AND editado_en_studio IS NOT NULL', [dup.id]);
+          if (updateExisting && !enStudio) {
             await updateCourse(client, dup.id, course, { preserveExistingLinks });
             report.updated++;
             report.details.push({
@@ -313,7 +315,7 @@ export async function importCourses(rawCourses, options = {}) {
               index,
               status: 'skipped',
               title: course.title,
-              reason: dup.reason,
+              reason: enStudio ? 'editado en Studio' : dup.reason,
             });
           }
         } else {

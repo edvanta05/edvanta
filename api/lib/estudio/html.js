@@ -210,7 +210,14 @@ export function htmlDeDocumento(doc, { medio = (s) => s, formula = (l) => `<code
   return `<div class="sd-doc">${cuerpo}${conReferencias ? htmlDeReferencias(referencias) : ''}</div>`;
 }
 
+/** Si la cita ya trae escrita la dirección, el enlace es esa; si no, va al final. */
+function citaConEnlace({ cita, url }) {
+  const texto = esc(cita);
+  if (!url) return texto;
+  const a = (dentro) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${dentro}</a>`;
+  return texto.includes(esc(url)) ? texto.replace(esc(url), () => a(esc(url))) : `${texto} ${a('Ver la fuente')}`;
+}
 export function htmlDeReferencias(referencias) {
   if (!referencias?.length) return '';
-  return `<section class="sd-referencias" aria-labelledby="referencias"><h2 id="referencias">Referencias</h2><ol>${referencias.map((r, i) => `<li id="ref-${i + 1}">${esc(r.cita)}${r.url ? ` <a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Ver la fuente</a>` : ''}</li>`).join('')}</ol></section>`;
+  return `<section class="sd-referencias" aria-labelledby="referencias"><h2 id="referencias">Referencias</h2><ol>${referencias.map((r, i) => `<li id="ref-${i + 1}">${citaConEnlace(r)}</li>`).join('')}</ol></section>`;
 }

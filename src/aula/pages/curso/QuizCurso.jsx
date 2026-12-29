@@ -18,6 +18,8 @@ import {
 import { get, post, put } from '../../api';
 import { useAsync } from '../../hooks';
 import { Ventana } from '../../../components/clase/piezas';
+import { completa, DE_UNA_OPCION, leerNumero, tipoDe } from '../../../../api/lib/aula/tipos-de-pregunta.js';
+import { ControlDeRespuesta, SolucionDePregunta } from '../../entregas/pregunta';
 import RecordatorioCertificado from '../../components/RecordatorioCertificado';
 import { useCourseData } from './CursoParticipante';
 import {
@@ -25,9 +27,12 @@ import {
   conPunto, contar, fechaYHora, hora, nota,
 } from '../../entregas/piezas';
 
-const LETRAS = 'ABCDEFGHIJ';
 const GUARDAR_MS = 700;
-const ESTADO = { en_curso: 'En curso', calificado: 'Calificado', pendiente: 'Pendiente', aprobado: 'Aprobado', finalizado: 'Finalizado' };
+/** Como lo espera el servidor: el id suelto en las de una opción, la respuesta entera en las demás. */
+const paraEnviar = (q, valor) => (DE_UNA_OPCION.has(tipoDe(q)) ? { questionId: q.id, optionId: valor ?? null } : { questionId: q.id, response: valor ?? null });
+/** A medio escribir, un número puede no serlo todavía: ese no se guarda. */
+const guardable = (q, valor) => tipoDe(q) !== 'numerica' || !valor || leerNumero(valor.valor) !== null;
+const ESTADO = { pendiente_revision: 'Por calificar', en_curso: 'En curso', calificado: 'Calificado', pendiente: 'Pendiente', aprobado: 'Aprobado', finalizado: 'Finalizado' };
 
 // ── Portada ──────────────────────────────────────────────────
 
@@ -75,7 +80,7 @@ function Portada({ assessment, onEmpezar, onVer, ocupado }) {
               <li key={a.id}>
                 <b>Intento {a.number}</b>
                 <small className="e-mu">{a.submittedAt ? fechaYHora(a.submittedAt) : ''}</small>
-                <span>{a.scorePct === null ? 'Pendiente' : `${nota(a.scorePct)}/100`}</span>
+                <span>{a.scorePct === null ? 'Por calificar' : `${nota(a.scorePct)}/100`}</span>
                 <Acciones>
                   <Pildora tono={a.passed ? 'ok' : a.passed === false ? 'rv' : ''}>{a.passed ? 'Aprobado' : a.passed === false ? 'No aprobado' : ESTADO[a.status] || a.status}</Pildora>
                   <button type="button" className="e-lk" onClick={() => onVer(a.id)}><Eye className="i" aria-hidden="true" />Ver</button>
@@ -98,7 +103,7 @@ function EstadoDeGuardado({ guardado }) {
   return <span className="e-sv"><Clock3 className="i" aria-hidden="true" />Tus respuestas se guardan solas</span>;
 }
 
-function Pregunta({ q, indice, total, elegida, onElegir, enfocar }) {
+function Pregunta({ q, indice, total, valor, onElegir, enfocar }) {
   const titulo = useRef(null);
   // Al cambiar de pregunta el foco va a su enunciado; al abrir el quiz, no.
   useEffect(() => { if (enfocar) titulo.current?.focus({ preventScroll: true }); }, [q.id, enfocar]);
@@ -106,22 +111,13 @@ function Pregunta({ q, indice, total, elegida, onElegir, enfocar }) {
     <section className="e-pq e-ap" key={q.id} aria-labelledby={`q-${q.id}`}>
       <small id={`q-${q.id}`} ref={titulo} tabIndex={-1}>Pregunta {indice + 1} de {total}, {contar(q.points, 'punto', 'puntos')}</small>
       <Texto html={q.promptHtml} />
-      <fieldset className="e-ops">
-        <legend className="e-sr">Elige una respuesta</legend>
-        {q.options.map((o, i) => (
-          <label key={o.id} className="e-op">
-            <input type="radio" name={`quiz-${q.id}`} value={o.id} checked={Number(elegida) === Number(o.id)} onChange={() => onElegir(q.id, o.id)} />
-            <b aria-hidden="true">{LETRAS[i] || i + 1}</b>
-            <span>{o.text}</span>
-          </label>
-        ))}
-      </fieldset>
+      <ControlDeRespuesta q={q} valor={valor} nombre={`quiz-${q.id}`} onChange={(v) => onElegir(q, v)} />
     </section>
   );
 }
 
 function Repaso({ preguntas, respuestas, onIr, enfocar }) {
-  const faltan = preguntas.filter((q) => !respuestas[q.id]).length;
+  const faltan = preguntas.filter((q) => !completa(q, respuestas[q.id])).length;
   const titulo = useRef(null);
   useEffect(() => { if (enfocar) titulo.current?.focus({ preventScroll: true }); }, [enfocar]);
   return (
@@ -133,9 +129,9 @@ function Repaso({ preguntas, respuestas, onIr, enfocar }) {
       </p>
       <div className="e-rv2">
         {preguntas.map((q, i) => (
-          <button key={q.id} type="button" className={respuestas[q.id] ? 'si' : 'no'} onClick={() => onIr(i)}>
-            <b aria-hidden="true">{respuestas[q.id] ? <Check className="i" style={{ width: 16, height: 16 }} /> : i + 1}</b>
-            <span>Pregunta {i + 1}<span className="e-sr">{respuestas[q.id] ? ', respondida' : ', sin responder'}</span></span>
+          <button key={q.id} type="button" className={completa(q, respuestas[q.id]) ? 'si' : 'no'} onClick={() => onIr(i)}>
+            <b aria-hidden="true">{completa(q, respuestas[q.id]) ? <Check className="i" style={{ width: 16, height: 16 }} /> : i + 1}</b>
+            <span>Pregunta {i + 1}<span className="e-sr">{completa(q, respuestas[q.id]) ? ', respondida' : ', sin responder'}</span></span>
           </button>
         ))}
       </div>
@@ -147,11 +143,11 @@ function Intento({ attempt, respuestas, onElegir, guardado, onEnviar }) {
   const preguntas = attempt.questions;
   const total = preguntas.length;
   const [indice, setIndice] = useState(() => {
-    const i = preguntas.findIndex((q) => !respuestas[q.id]);
+    const i = preguntas.findIndex((q) => !completa(q, respuestas[q.id]));
     return i < 0 ? total : i;
   });
   const enRepaso = indice >= total;
-  const respondidas = preguntas.filter((q) => respuestas[q.id]).length;
+  const respondidas = preguntas.filter((q) => completa(q, respuestas[q.id])).length;
   const todas = respondidas === total;
   const arriba = useRef(null);
   const movido = useRef(false);
@@ -176,9 +172,9 @@ function Intento({ attempt, respuestas, onElegir, guardado, onEnviar }) {
             <button
               key={q.id}
               type="button"
-              className={respuestas[q.id] ? 'si' : undefined}
+              className={completa(q, respuestas[q.id]) ? 'si' : undefined}
               aria-current={i === indice ? 'step' : undefined}
-              aria-label={`Pregunta ${i + 1}${respuestas[q.id] ? ', respondida' : ''}`}
+              aria-label={`Pregunta ${i + 1}${completa(q, respuestas[q.id]) ? ', respondida' : ''}`}
               onClick={() => ir(i)}
             >{i + 1}</button>
           ))}
@@ -190,7 +186,7 @@ function Intento({ attempt, respuestas, onElegir, guardado, onEnviar }) {
 
       {enRepaso
         ? <Repaso preguntas={preguntas} respuestas={respuestas} onIr={ir} enfocar={movido.current} />
-        : <Pregunta q={preguntas[indice]} indice={indice} total={total} elegida={respuestas[preguntas[indice].id]} onElegir={onElegir} enfocar={movido.current} />}
+        : <Pregunta q={preguntas[indice]} indice={indice} total={total} valor={respuestas[preguntas[indice].id]} onElegir={onElegir} enfocar={movido.current} />}
 
       <div className="e-qn">
         <Acciones>
@@ -217,21 +213,26 @@ function Resultado({ result, puedeOtro, onOtro, onVolver, rutas, ocupado }) {
   const titulo = useRef(null);
   useEffect(() => { titulo.current?.focus(); }, [a.id]);
   const feedback = result.feedback || [];
-  const conOpciones = feedback.some((f) => f.options?.length);
+  const conOpciones = feedback.some((f) => 'explanation' in f);
+  const pendiente = a.scorePct === null;
+  const porLeer = feedback.filter((f) => f.needsReview).length;
   const buenas = feedback.filter((f) => f.isCorrect).length;
   return (
     <div className="e-st">
       <section className={`e-cd ${a.passed ? 'aq' : 'lv'} e-ap`} aria-labelledby="t-resultado">
-        <div className="e-re">
-          <Anillo valor={a.scorePct} tono={a.passed ? '' : 'rv'} tamano={150} etiqueta={`Nota ${nota(a.scorePct)} de 100`}>
-            <b>{nota(a.scorePct)}</b><small>de 100</small>
-          </Anillo>
+        <div className="e-re" style={pendiente ? { display: 'block' } : undefined}>
+          {!pendiente && (
+            <Anillo valor={a.scorePct} tono={a.passed ? '' : 'rv'} tamano={150} etiqueta={`Nota ${nota(a.scorePct)} de 100`}>
+              <b>{nota(a.scorePct)}</b><small>de 100</small>
+            </Anillo>
+          )}
           <div>
-            <Pildora tono={a.passed ? 'ok' : 'rv'} icono={a.passed ? CheckCircle2 : RotateCcw}>{a.passed ? 'Aprobado' : `Apruebas con ${a.passingScore}`}</Pildora>
-            <h2 id="t-resultado" ref={titulo} tabIndex={-1} style={{ marginTop: 12 }}>{a.passed ? '¡Aprobaste este intento!' : 'Esta vez no alcanzaste la nota'}</h2>
+            <Pildora tono={pendiente ? 'bl' : a.passed ? 'ok' : 'rv'} icono={pendiente ? Clock3 : a.passed ? CheckCircle2 : RotateCcw}>{pendiente ? 'Por calificar' : a.passed ? 'Aprobado' : `Apruebas con ${a.passingScore}`}</Pildora>
+            <h2 id="t-resultado" ref={titulo} tabIndex={-1} style={{ marginTop: 12 }}>{pendiente ? 'Recibimos tus respuestas' : a.passed ? '¡Aprobaste este intento!' : 'Esta vez no alcanzaste la nota'}</h2>
             <p>
               {conPunto(`Intento ${a.number}${a.submittedAt ? `, ${fechaYHora(a.submittedAt)}` : ''}`)}
-              {feedback.length > 0 && ` Acertaste ${buenas} de ${feedback.length}.`}
+              {feedback.length > porLeer && ` Acertaste ${buenas} de ${feedback.length - porLeer}.`}
+              {pendiente && ` Un docente leerá ${porLeer === 1 ? 'tu respuesta abierta' : 'tus respuestas abiertas'}. La nota aparecerá aquí.`}
               {' '}Cuenta la mejor nota de tus intentos{result.bestScore !== undefined && result.bestScore !== null ? `; por ahora, ${nota(result.bestScore)}/100` : ''}.
             </p>
             {result.alreadySubmitted && <p className="e-mu">Este envío ya estaba registrado: no se creó otro intento.</p>}
@@ -251,38 +252,17 @@ function Resultado({ result, puedeOtro, onOtro, onVolver, rutas, ocupado }) {
           <div className="e-fb">
             {feedback.map((f, i) => {
               const q = a.questions.find((x) => x.id === f.questionId);
-              const elegida = Number(a.answers?.[String(f.questionId)] ?? a.answers?.[f.questionId]);
-              const Icono = f.isCorrect ? CheckCircle2 : XCircle;
+              const respuesta = a.answers?.[String(f.questionId)] ?? a.answers?.[f.questionId];
+              const parcial = !f.isCorrect && f.pointsAwarded > 0;
+              const Icono = f.needsReview ? Clock3 : f.isCorrect ? CheckCircle2 : parcial ? RotateCcw : XCircle;
               return (
                 <article key={f.questionId}>
                   <header>
-                    <small>Pregunta {i + 1}, {f.pointsAwarded} de {contar(f.maxPoints, 'punto', 'puntos')}</small>
-                    <Pildora tono={f.isCorrect ? 'ok' : 'ml'} icono={Icono}>{f.isCorrect ? 'Correcta' : 'Incorrecta'}</Pildora>
+                    <small>Pregunta {i + 1}, {f.needsReview ? contar(f.maxPoints, 'punto', 'puntos') : `${nota(f.pointsAwarded)} de ${contar(f.maxPoints, 'punto', 'puntos')}`}</small>
+                    <Pildora tono={f.needsReview ? 'bl' : f.isCorrect ? 'ok' : parcial ? 'rv' : 'ml'} icono={Icono}>{f.needsReview ? 'Por calificar' : f.isCorrect ? 'Correcta' : parcial ? 'En parte' : 'Incorrecta'}</Pildora>
                   </header>
                   {q && <Texto html={q.promptHtml} />}
-                  {q && (
-                    <div className="e-ops" role="list">
-                      {q.options.map((o, j) => {
-                        const info = f.options?.find((x) => Number(x.id) === Number(o.id));
-                        const tuya = elegida === Number(o.id);
-                        // Sin respuestas a la vista, solo se muestra la elegida, con su acierto.
-                        if (!conOpciones && !tuya) return null;
-                        const clase = conOpciones
-                          ? (info?.isCorrect ? 'ok' : tuya ? 'no' : '')
-                          : (f.isCorrect ? 'ok' : 'no');
-                        return (
-                          <div key={o.id} role="listitem" className={`e-op fb ${clase}`}>
-                            <b aria-hidden="true">{LETRAS[j] || j + 1}</b>
-                            <span>
-                              {o.text}
-                              {(tuya || info?.isCorrect) && <> <em>{[tuya && 'tu respuesta', info?.isCorrect && 'la correcta'].filter(Boolean).join(', ')}</em></>}
-                              {info?.feedback && <small>{info.feedback}</small>}
-                            </span>
-                          </div>
-                        );
-                      })}
-                    </div>
-                  )}
+                  {q && <SolucionDePregunta q={q} respuesta={respuesta} f={f} conSolucion={conOpciones} />}
                   {f.explanation && <p className="e-ex"><b>Por qué:</b> {f.explanation}</p>}
                 </article>
               );
@@ -325,21 +305,22 @@ export default function QuizCurso() {
   const guardarAhora = useCallback(async () => {
     clearTimeout(reloj.current);
     if (!porGuardar.current.size) return;
-    const lote = [...porGuardar.current].map(([questionId, optionId]) => ({ questionId, optionId }));
+    const lote = [...porGuardar.current].map(([, item]) => item);
     porGuardar.current = new Map();
     setGuardado({ estado: 'guardando' });
     try {
       await put(`/me/courses/${courseId}/assessments/${quizId}/attempt`, { answers: lote });
       setGuardado({ estado: 'ok', cuando: new Date() });
     } catch (err) {
-      lote.forEach(({ questionId, optionId }) => { if (!porGuardar.current.has(questionId)) porGuardar.current.set(questionId, optionId); });
+      lote.forEach((item) => { if (!porGuardar.current.has(item.questionId)) porGuardar.current.set(item.questionId, item); });
       setGuardado({ estado: 'mal', error: err.message });
     }
   }, [courseId, quizId]);
 
-  const elegir = (questionId, optionId) => {
-    setRespuestas((r) => ({ ...r, [questionId]: optionId }));
-    porGuardar.current.set(questionId, optionId);
+  const elegir = (q, valor) => {
+    setRespuestas((r) => ({ ...r, [q.id]: valor }));
+    if (!guardable(q, valor)) return;
+    porGuardar.current.set(q.id, paraEnviar(q, valor));
     clearTimeout(reloj.current);
     reloj.current = setTimeout(guardarAhora, GUARDAR_MS);
   };
@@ -367,7 +348,7 @@ export default function QuizCurso() {
     setOcupado(true);
     setError(null);
     try {
-      const lote = (attempt?.questions || []).map((q) => ({ questionId: q.id, optionId: respuestas[q.id] }));
+      const lote = (attempt?.questions || []).map((q) => paraEnviar(q, respuestas[q.id]));
       const res = await post(`/me/courses/${courseId}/assessments/${quizId}/attempt/submit`, { answers: lote });
       setResultado(res);
       setConfirmar(false);
@@ -405,6 +386,7 @@ export default function QuizCurso() {
   const estadoTexto = !assessment ? null
     : attempt ? { tono: 'nv', texto: 'Intento en curso' }
       : assessment.passed ? { tono: 'ok', texto: `Aprobado, ${nota(assessment.bestScore)}/100` }
+        : assessment.attempts?.some((a) => a.status === 'pendiente_revision') ? { tono: 'bl', texto: 'Por calificar' }
         : assessment.used ? { tono: assessment.canStart ? 'rv' : 'ml', texto: assessment.canStart ? `Mejor nota ${nota(assessment.bestScore)}/100` : 'No aprobado' }
           : { tono: 'bl', texto: 'Sin empezar' };
 

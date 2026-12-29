@@ -46,12 +46,27 @@ export function setJsonLd(id, data) {
   };
 }
 
+// Título, descripción, imagen y canónica que se publicaron desde Studio, por
+// dirección (src/lib/contenidoStudio.js). Mandan sobre los de la página; en
+// robots solo pueden cerrar una página, nunca abrir una que el código cierra.
+const publicados = new Map();
+const rutaDe = (u) => String(u || '').replace(/^https?:\/\/[^/]+/, '').replace(/(.)\/+$/, '$1');
+export function definirSeoPublicado(ruta, seo) { publicados.set(rutaDe(ruta), seo || {}); }
+
 /**
  * Último filtro antes de escribir el <head> (23-dic-2026): ningún título
  * pasa de 60 caracteres ni ninguna descripción de 155, venga de donde venga.
  * El HTML del servidor aplica el mismo recorte, así los dos coinciden.
  */
 export function updatePageSeo({ title, description, canonical, image, imageAlt, type = 'website', keywords, jsonLd, jsonLdId = 'page', robots = 'index,follow' }) {
+  const deStudio = canonical ? publicados.get(rutaDe(canonical)) : null;
+  if (deStudio) {
+    title = deStudio.titulo || title;
+    description = deStudio.descripcion || description;
+    if (deStudio.imagen) image = /^https?:/.test(deStudio.imagen) ? deStudio.imagen : `https://edvanta.co${deStudio.imagen}`;
+    if (deStudio.canonica) canonical = deStudio.canonica.startsWith('/') ? `https://edvanta.co${deStudio.canonica}` : deStudio.canonica;
+    if (deStudio.indexar === false) robots = 'noindex,follow';
+  }
   title = tituloCorto(title);
   description = recortarDescripcion(description);
   document.title = title;

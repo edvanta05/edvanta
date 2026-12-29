@@ -27,6 +27,8 @@
 .sd-doc :focus-visible { outline: 3px solid var(--sd-morado); outline-offset: 3px; border-radius: 4px; }
 .sd-doc hr { height: 0; border: 0; border-top: 1px solid var(--sd-linea); margin: 2.5rem auto; }
 .sd-doc blockquote { margin: 1.25rem 0; border-left: 3px solid var(--sd-morado); padding: .2rem 0 .2rem 1.2rem; color: var(--sd-apoyo); }
+/* En los artículos, la cita destacada es la misma caja lila de siempre (.bp-lee .ed-prose blockquote). */
+.bp-lee .sd-doc blockquote:not(.sd-testimonio blockquote) { border: 0; border-radius: 24px; padding: 1.4rem 1.6rem; background: #f1effa; color: #1a1a1a; }
 .sd-doc mark { background: #FFF1B8; color: inherit; padding: 0 .15em; border-radius: 3px; }
 .sd-doc code { border-radius: 5px; background: #EEF1F7; padding: .1em .35em; font-size: .88em; }
 .sd-doc pre { overflow-x: auto; border-radius: 12px; background: #14233F; padding: 1rem 1.2rem; color: #F1F5FC; }

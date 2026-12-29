@@ -30,14 +30,24 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { recortarDescripcion, tituloCorto } from '../api/lib/meta-seo.js';
 import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
+import { htmlDeRelacionado, mezclarArticulos, publicado, urlDeMedio } from './lib/contenido-studio.mjs';
+import { formulaMathML } from '../api/lib/estudio/formula.js';
+import { htmlDeDocumento } from '../api/lib/estudio/html.js';
+import { faqDeDocumento, robotsDePublicado } from '../src/lib/studio/mezcla.js';
 import { medidasDeImagen } from './lib/medidas-de-imagen.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const dist = path.join(raiz, 'dist');
+// DIST_DIR permite compilar en otra carpeta (pruebas sin tocar dist/).
+const dist = process.env.DIST_DIR ? path.resolve(process.env.DIST_DIR) : path.join(raiz, 'dist');
 const SITIO = 'https://edvanta.co';
 const importar = (rel) => import(pathToFileURL(path.join(raiz, rel)).href);
 
 const { articulos } = await importar('src/data/articulos.js');
+// Lo publicado en Edvanta Studio manda sobre el .md (y puede traer artículos nuevos).
+const deStudio = mezclarArticulos(articulos);
+const enStudio = new Map(publicado().items.filter((c) => c.tipo === 'articulo').map((c) => [c.slug, c]));
+const absoluta = (u) => (/^https?:/.test(u) ? u : `https://edvanta.co${u}`);
+const robotsDe = (a) => (a.studio ? robotsDePublicado(a) : robotsDeArticulo(a));
 // «Sigue leyendo» en anillo dentro de la categoría (no los mismos 4 para todos).
 const { crearSeries, crearVecinos, htmlDeSerie } = await importar('src/lib/articulosRelacionados.js');
 // Cada artículo generado con su serie y su página pilar (curso, monografía, grupo, materia).
@@ -48,7 +58,7 @@ const vecinosDeArticulo = crearVecinos(articulos);
 const {
   limpiarMarkdown, preguntasFrecuentes, relDeEnlaceExterno, slugify, textoPlano,
 } = await importar('src/lib/articulos/markdown.js');
-const { puedeIndexarse, robotsDeArticulo, tieneRevisionClinica } = await importar('src/lib/seo/indexabilidad.js');
+const { robotsDeArticulo, tieneRevisionClinica } = await importar('src/lib/seo/indexabilidad.js');
 const { entidadAutor, entidadRevisor, esAutoraKarla } = await importar('src/lib/seo/autoria.js');
 const { descripcionDeArticulo, tituloDeArticulo } = await importar('src/lib/seo/titulos.js');
 const { citasDeArticulo } = await importar('src/lib/seo/citas.js');
@@ -139,14 +149,15 @@ const faltantes = [];
 mkdirSync(path.join(dist, 'articulos'), { recursive: true });
 
 for (const art of articulos) {
-  const archivo = path.join(dist, art.mdPath);
-  if (!existsSync(archivo)) { faltantes.push(art.slug); continue; }
-  const md = readFileSync(archivo, 'utf8');
-  const canonical = `${SITIO}/articulos/${art.slug}`;
-  const image = `${SITIO}${art.image || '/img/og-edvanta.png'}`;
+  const archivo = art.studio ? null : path.join(dist, art.mdPath);
+  if (archivo && !existsSync(archivo)) { faltantes.push(art.slug); continue; }
+  const md = archivo ? readFileSync(archivo, 'utf8') : '';
+  const propia = `${SITIO}/articulos/${art.slug}`;
+  const canonical = art.canonica ? absoluta(art.canonica) : propia;
+  const image = absoluta(art.imagenSocial || art.image || '/img/og-edvanta.png');
   const imagenJsonLd = { '@type': 'ImageObject', url: image, caption: art.imageAlt || art.title };
   const autor = art.autor || (art.marca === 'fst' ? 'Karla Hernández' : 'Equipo editorial de Edvanta');
-  const faq = preguntasFrecuentes(md);
+  const faq = art.studio ? faqDeDocumento(art.studio.doc) : preguntasFrecuentes(md);
   const relacionados = vecinosDeArticulo(art, 4);
   const comunidad = comunidadDeArticulo(art.slug);
   const examen = examenDeArticulo(art.slug);
@@ -174,7 +185,7 @@ for (const art of articulos) {
       datePublished: art.date,
       dateModified: art.updated || art.date,
       publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO, logo: { '@type': 'ImageObject', url: `${SITIO}/img/logo-edvanta.png` } },
-      mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': propia },
       ...(relatedLink.length ? { relatedLink } : {}),
       ...(serie ? { isPartOf: { '@type': 'CreativeWorkSeries', name: serie.titulo, url: `${SITIO}${serie.pilar.ruta}` } } : {}),
     },
@@ -183,7 +194,7 @@ for (const art of articulos) {
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITIO}/` },
         { '@type': 'ListItem', position: 2, name: 'Artículos', item: `${SITIO}/articulos` },
-        { '@type': 'ListItem', position: 3, name: art.title, item: canonical },
+        { '@type': 'ListItem', position: 3, name: art.title, item: propia },
       ],
     },
   ];
@@ -203,7 +214,7 @@ for (const art of articulos) {
     <p>${esc(art.description)}</p>
     ${art.image ? `<img src="${esc(art.image)}" alt="${esc(art.imageAlt || art.title)}" width="1200" height="600" fetchpriority="high" decoding="async" style="width:100%;height:auto" />` : ''}
     <p><a href="${esAutoraKarla(art) ? '/autores/karla-hernandez' : '/equipo-editorial'}">${esc(autor)}</a>${art.revisor ? ` · Revisado por ${art.revisorUrl ? `<a href="${esc(art.revisorUrl)}" rel="noopener">${esc(art.revisor)}</a>` : esc(art.revisor)}${tieneRevisionClinica(art) ? ` el ${esc(fecha(art.reviewedAt || art.reviewed_at || art.fechaRevision))}` : ' · fecha de revisión pendiente'}` : ''} · Actualizado el ${esc(fecha(art.updated || art.date))}</p>
-    <div class="ed-prose">${markdownAHtml(limpiarMarkdown(md))}</div>
+    ${art.studio ? `${htmlDeDocumento(art.studio.doc, { medio: urlDeMedio, formula: formulaMathML, referencias: art.studio.referencias })}${htmlDeRelacionado(enStudio.get(art.slug), art.studio.relacionados)}` : `<div class="ed-prose">${markdownAHtml(limpiarMarkdown(md))}</div>`}
     ${comunidad ? `<section><h2>Grupo de apoyo de ${esc(cortoDeComunidad(comunidad))}</h2><p>Grupo de apoyo gratis por WhatsApp para ${esc(paraDeComunidad(comunidad))} y sus cuidadores.</p><p>${esc(comunidad.intro[0])}</p><ul>${comunidad.queEncuentras.map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p><a href="${esc(comunidad.ruta)}">Grupo de apoyo de ${esc(cortoDeComunidad(comunidad))}</a> · <a href="${esc(comunidad.whatsapp)}">Entrar por WhatsApp</a>${comunidad.curso ? ` · <a href="${esc(comunidad.curso.ruta)}">Curso: ${esc(comunidad.curso.nombre)}</a>` : ''}${comunidad.guiaPro ? ` · <a href="${esc(comunidad.guiaPro.ruta)}">Guía: ${esc(comunidad.guiaPro.nombre)}</a>` : ''}${comunidad.guia?.publico === 'pacientes' ? ` · <a href="${esc(comunidad.guia.ruta)}">Guía para pacientes: ${esc(comunidad.guia.nombre)}</a>` : ''}</p><p>Contenido educativo. No diagnostica ni prescribe.</p></section>` : ''}
     ${guiaArt ? `<aside><p>Guía recomendada: <a href="/guia/${esc(guiaArt.slug)}">${esc(guiaArt.titulo)}</a></p></aside>` : ''}
     ${htmlDeSerie(serie)}
@@ -216,7 +227,7 @@ for (const art of articulos) {
   ${relacionados.length ? `<aside><h2>Sigue leyendo</h2><ul>${relacionados.map((r) => `<li><a href="/articulos/${r.slug}">${esc(r.title)}</a></li>`).join('')}</ul></aside>` : ''}
 </main>`;
 
-  let html = conMeta(plantilla, { title: tituloDeArticulo(art), description: descripcionDeArticulo(art), canonical, image, imageAlt: art.imageAlt || art.title, robots: robotsDeArticulo(art) });
+  let html = conMeta(plantilla, { title: tituloDeArticulo(art), description: descripcionDeArticulo(art), canonical, image, imageAlt: art.imageAlt || art.title, robots: robotsDe(art) });
   html = conJsonLd(html, { '@context': 'https://schema.org', '@graph': grafo });
   html = conCuerpo(html, cuerpo);
   writeFileSync(path.join(dist, 'articulos', `${art.slug}.html`), html);
@@ -274,10 +285,10 @@ if (existsSync(rutaSitemapBase)) {
 if (existsSync(rutaSitemap)) {
   let xml = readFileSync(rutaSitemap, 'utf8');
   xml = xml.replace(/[ \t]*<url><loc>https:\/\/edvanta\.co\/articulos\/[^<]+<\/loc>[^\n]*\n/g, '');
-  const lineas = articulos.filter(puedeIndexarse).map((a) => `  <url><loc>${SITIO}/articulos/${a.slug}</loc><lastmod>${a.updated || a.date}</lastmod><priority>${a.publico === 'pacientes' || a.marca === 'contigo' ? '0.8' : '0.7'}</priority></url>`);
+  const lineas = articulos.filter((a) => robotsDe(a).startsWith('index')).map((a) => `  <url><loc>${SITIO}/articulos/${a.slug}</loc><lastmod>${a.updated || a.date}</lastmod><priority>${a.publico === 'pacientes' || a.marca === 'contigo' ? '0.8' : '0.7'}</priority></url>`);
   xml = xml.replace('</urlset>', `\n  <!-- Artículos (generado al compilar) -->\n${lineas.join('\n')}\n</urlset>`);
   writeFileSync(rutaSitemap, xml);
 }
 
-const sinRevision = articulos.filter((a) => !puedeIndexarse(a)).length;
-console.log(`Páginas estáticas de artículos: ${escritos}${faltantes.length ? ` · sin .md: ${faltantes.join(', ')}` : ''} · noindex por revisión: ${sinRevision}`);
+const sinRevision = articulos.filter((a) => !robotsDe(a).startsWith('index')).length;
+console.log(`Páginas estáticas de artículos: ${escritos}${faltantes.length ? ` · sin .md: ${faltantes.join(', ')}` : ''} · noindex por revisión: ${sinRevision}${deStudio ? ` · desde Studio: ${deStudio}` : ''}`);

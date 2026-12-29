@@ -17,10 +17,12 @@ import { crearVecinosDeFichas, TITULO_OTRAS_FICHAS } from '../lib/articulosRelac
 // Las fichas vecinas (mismo cálculo que el HTML estático de seo-rutas-fijas.mjs).
 const vecinosDeFicha = crearVecinosDeFichas(FICHAS);
 import { paginaDelVademecum } from '../data/vademecum';
-import { fichaAmpliada } from '../lib/medicamentos/fichaAmpliada';
+import { conAmpliada, fichaAmpliada } from '../lib/medicamentos/fichaAmpliada';
 import { siguientePasoDeFicha } from '../data/medicamentos/siguientePaso.js';
 import SiguientePaso from '../components/estudio/SiguientePaso.jsx';
 import { updatePageSeo } from '../utils/seo';
+import { useFicha } from '../lib/contenidoStudio';
+import RelacionadoDeFicha from '../components/studio/RelacionadoDeFicha';
 
 const SITIO = 'https://edvanta.co';
 
@@ -74,8 +76,8 @@ function Ampliada({ datos }) {
 
 export default function MedicamentoFicha() {
   const { slug } = useParams();
-  const ficha = fichaPorSlug(slug);
-  const ampliada = ficha ? fichaAmpliada(ficha.slug) : null;
+  const ficha = useFicha('contigo', `medicamentos/${slug}`, conAmpliada(fichaPorSlug(slug)));
+  const ampliada = ficha ? fichaAmpliada(ficha.slug, ficha.ampliada) : null;
   const vecinas = ficha ? vecinosDeFicha(ficha, 6) : [];
   const monografia = ficha ? paginaDelVademecum(ficha.slug) : null;
 
@@ -220,6 +222,7 @@ export default function MedicamentoFicha() {
             </div>
           </div>
         </div>
+        <RelacionadoDeFicha tipo="contigo" slug={`medicamentos/${slug}`} />
       </main>
       <SiteFooter />
     </div>

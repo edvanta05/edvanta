@@ -31,6 +31,7 @@ import {
 import FormularioCapacitacion from '../../components/formularios/FormularioCapacitacion';
 import { waLink } from '../../config/links';
 import { updatePageSeo } from '../../utils/seo';
+import { useFicha } from '../../lib/contenidoStudio';
 import { META_VISITA_MEDICA } from '../../lib/seo/titulos';
 import { VISITA_MEDICA } from '../../data/edvanta/visitaMedica';
 
@@ -38,10 +39,11 @@ const URL = 'https://edvanta.co/instituciones/visitadores-medicos';
 const WHATSAPP = waLink('Hola, equipo Edvanta. Quiero conocer el aula empresarial para mi fuerza de visita médica.');
 
 const ICONOS = { GraduationCap, FolderOpen, ShieldCheck, ClipboardList, BarChart3, BadgeCheck };
-const QUE_INCLUYE = VISITA_MEDICA.incluye.map((x) => ({ to: x.ancla, icono: ICONOS[x.icono], titulo: x.titulo, desc: x.desc, cta: x.cta }));
-const { formacion: UNIDADES, material: MATERIAL, canales: CANALES, seguimiento: SEGUIMIENTO, pasos: PASOS, preguntas: PREGUNTAS } = VISITA_MEDICA;
+const queIncluye = (v) => v.incluye.map((x) => ({ to: x.ancla, icono: ICONOS[x.icono], titulo: x.titulo, desc: x.desc, cta: x.cta }));
 
 export default function VisitaMedica() {
+  const v = useFicha('institucion', 'instituciones/visitadores-medicos', VISITA_MEDICA);
+  const { formacion: UNIDADES, material: MATERIAL, canales: CANALES, seguimiento: SEGUIMIENTO, pasos: PASOS, preguntas: PREGUNTAS } = v;
   useEffect(() => {
     updatePageSeo({
       title: META_VISITA_MEDICA.titulo,
@@ -88,7 +90,7 @@ export default function VisitaMedica() {
         },
       ],
     });
-  }, []);
+  }, [PREGUNTAS]);
 
   return (
     <div className="min-h-screen bg-white">
@@ -101,7 +103,7 @@ export default function VisitaMedica() {
             alt="Equipo de profesionales de la salud reunido alrededor de una mesa de trabajo"
             titulo={<>Capacitación para <em>visitadores médicos</em></>}
             talla="md"
-            lead={VISITA_MEDICA.lead}
+            lead={v.lead}
             acciones={(
               <>
                 <Boton href="#solicitar-propuesta">Solicitar propuesta</Boton>
@@ -122,7 +124,7 @@ export default function VisitaMedica() {
             <Titulo desc="Lo que un visitador necesita para estudiar su producto y salir a la calle con material vigente.">
               Qué recibe el equipo
             </Titulo>
-            <Tarjetas items={QUE_INCLUYE} />
+            <Tarjetas items={queIncluye(v)} />
           </div>
         </section>
 
@@ -179,11 +181,11 @@ export default function VisitaMedica() {
             <div className="wrap cat-dosrec">
               <div>
                 <h2 className="cat-h3">Para quién es</h2>
-                <Puntos items={VISITA_MEDICA.paraQuien} />
+                <Puntos items={v.paraQuien} />
               </div>
               <div>
                 <h2 className="cat-h3">Lo que decide tu laboratorio</h2>
-                <Puntos items={VISITA_MEDICA.decideElTitular} />
+                <Puntos items={v.decideElTitular} />
               </div>
             </div>
           </section>

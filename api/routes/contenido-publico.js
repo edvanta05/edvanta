@@ -5,6 +5,7 @@
  *   GET /api/contenido/redirecciones      direcciones movidas
  *   GET /api/contenido/medio/:clave       archivo público de la biblioteca
  *   GET /api/contenido/:tipo/:slug        { contenido } o { contenido: null }
+ *   GET /api/contenido/p/:slug            lo mismo, por su dirección /p/<slug>
  *
  * «No hay nada» responde 200 con null: la página muestra su versión de
  * siempre sin errores en la consola. Un minuto de caché: publicar se ve
@@ -12,6 +13,7 @@
  */
 import express from 'express';
 import { indicePublico, publicadoDe, redirecciones } from '../lib/aula/studio/publico.js';
+import { enlazadoDesde } from '../lib/aula/studio/seo/relacionesPublicas.js';
 import { medioPublico } from '../lib/aula/studio/medios.js';
 import { parseRange } from '../lib/aula/storage.js';
 
@@ -52,7 +54,8 @@ export function crearRutaDeContenido({ db, storage }) {
   // El slug puede llevar una barra (cursos/…): se toma todo lo que sigue.
   router.get(/^\/([a-z_]+)\/(.+)$/, leer(async (req) => {
     const r = await publicadoDe(db, req.params[0], req.params[1]);
-    return { contenido: r ? { ...r.publico, publicadoEn: r.publicado_en } : null };
+    // La dirección pudo cambiar después de publicar: manda la de ahora.
+    return { contenido: r ? { ...r.publico, slug: r.slug, ruta: r.ruta, publicadoEn: r.publicado_en, enlazadoDesde: await enlazadoDesde(db, r.ruta) } : null };
   }));
   return router;
 }

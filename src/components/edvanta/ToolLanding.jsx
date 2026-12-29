@@ -11,6 +11,7 @@ import { FOTOS_RECURSOS, Lista, Pagina, Pg } from './biblioteca';
 import { getRelatedByMeta } from '../../lib/edvanta/related';
 import { updatePageSeo } from '../../utils/seo';
 import { KIND_LABEL } from '../../data/edvanta/herramientas';
+import RelacionadoDeFicha from '../studio/RelacionadoDeFicha';
 
 /** La foto del héroe, según de qué trata la herramienta. */
 const HOJA = ['hoja-de-vida', 'Un hombre trabaja en su portátil en una oficina'];
@@ -116,6 +117,7 @@ export default function ToolLanding({ tool }) {
             </div>
           </section>
         )}
+        <RelacionadoDeFicha tipo="herramienta" slug={`herramientas/${tool.slug}`} />
       </Pg>
     </Pagina>
   );

@@ -17,8 +17,8 @@
  * ============================================================
  */
 
-import { Children, isValidElement, useEffect, useMemo, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Children, Suspense, isValidElement, lazy, useEffect, useMemo, useState } from 'react';
+import { Link, Navigate, useParams } from 'react-router-dom';
 import BotonesDeCompra from '../components/curso/BotonesDeCompra';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
@@ -54,6 +54,12 @@ import { robotsDeArticulo, tieneRevisionClinica } from '../lib/seo/indexabilidad
 import { updatePageSeo } from '../utils/seo';
 import { descripcionDeArticulo, tituloDeArticulo } from '../lib/seo/titulos';
 import { rutaDeCategoria, rutaDeCurso } from '../lib/slug';
+import { urlDeMedio, useDireccionMovida, usePublicado } from '../lib/contenidoStudio';
+import { articuloPublicado, faqDeDocumento, indiceDeDocumento, robotsDePublicado } from '../lib/studio/mezcla.js';
+import Relacionado from '../components/studio/Relacionado';
+
+// Solo se descarga cuando el artículo se publicó desde Edvanta Studio.
+const DocumentoStudio = lazy(() => import('../components/studio/DocumentoStudio'));
 
 const MARCA = {
   fst: { to: '/feliz-sin-tiroides', name: 'Feliz Sin Tiroides' },
@@ -75,6 +81,9 @@ const AUDIENCIA_PACIENTES = { '@type': 'MedicalAudience', audienceType: 'Pacient
 const vecinosDeArticulo = crearVecinos(articulos);
 // La serie del artículo y su página pilar (mismo cálculo que el HTML estático).
 const serieDeArticulo = crearSeries(articulos);
+
+const SIN_IDS = [];
+const absoluta = (u) => (/^https?:/.test(u) ? u : `https://edvanta.co${u}`);
 
 const fechaLarga = (iso) => {
   try {
@@ -103,6 +112,21 @@ function partirAntesDe(md, titulo) {
   const i = lineas.findIndex((l) => /^##\s/.test(l) && slugify(l.replace(/^##\s+/, '')) === objetivo);
   if (i < 0) return [md, ''];
   return [lineas.slice(0, i).join('\n'), lineas.slice(i).join('\n')];
+}
+
+/** Lo mismo con un documento de Studio: sus bloques antes y después de la sección. */
+function partirDocumento(doc, titulo) {
+  if (!doc || !titulo) return [doc, null];
+  const i = doc.bloques.findIndex((b) => b.tipo === 'encabezado' && b.datos.nivel === '2' && slugify(b.datos.texto.replace(/<[^>]+>/g, '')) === slugify(titulo));
+  return i < 0 ? [doc, null] : [{ bloques: doc.bloques.slice(0, i) }, { bloques: doc.bloques.slice(i) }];
+}
+
+function Renglones() {
+  return (
+    <div className="space-y-3" role="status" aria-label="Cargando artículo">
+      {[90, 100, 84, 96, 70].map((w) => <div key={w} className="h-4 animate-pulse rounded bg-edvanta-bg" style={{ width: `${w}%` }} />)}
+    </div>
+  );
 }
 
 // El id sale solo del texto del título: sin contadores, para que no
@@ -426,22 +450,27 @@ function SiguientePaso({ art }) {
 
 export default function ArticuloPage() {
   const { slug } = useParams();
-  const art = getArticulo(slug);
+  const original = getArticulo(slug);
+  // Lo publicado en Edvanta Studio manda sobre el .md; si no hay nada, la página es la de siempre.
+  const { contenido, listo } = usePublicado('articulo', slug);
+  const art = useMemo(() => (contenido?.doc ? articuloPublicado(original, contenido, urlDeMedio) : original), [original, contenido]);
+  const doc = art?.studio?.doc || null;
+  const movida = useDireccionMovida(!art && listo ? `/articulos/${slug}` : null);
   const [texto, setTexto] = useState('');
   const [estado, setEstado] = useState('cargando');
   const progreso = useProgresoDeLectura();
 
   useEffect(() => {
-    if (!art) return undefined;
+    if (!original || doc) return undefined;
     let vivo = true;
     setEstado('cargando');
-    fetch(art.mdPath)
+    fetch(original.mdPath)
       .then((r) => (r.ok ? r.text() : Promise.reject()))
       .then((t) => { if (vivo) { setTexto(t); setEstado('ok'); } })
       .catch(() => { if (vivo) setEstado('error'); });
-    registrarLectura(art.slug);
     return () => { vivo = false; };
-  }, [art]);
+  }, [original, doc]);
+  useEffect(() => { if (original) registrarLectura(original.slug); }, [original]);
 
   const comunidad = useMemo(() => (art ? comunidadDeArticulo(art.slug) : null), [art]);
   const examen = useMemo(() => (art ? examenDeArticulo(art.slug) : null), [art]);
@@ -451,14 +480,15 @@ export default function ArticuloPage() {
     () => partirAntesDe(cuerpo, herramienta?.antesDe),
     [cuerpo, herramienta],
   );
+  const [docAntes, docDespues] = useMemo(() => partirDocumento(doc, herramienta?.antesDe), [doc, herramienta]);
   const indice = useMemo(() => {
-    const propios = texto ? secciones(texto) : [];
+    const propios = doc ? indiceDeDocumento(doc) : texto ? secciones(texto) : [];
     return herramienta ? [...propios, { texto: herramienta.titulo, id: 'herramienta' }] : propios;
-  }, [texto, herramienta]);
+  }, [texto, doc, herramienta]);
   const ids = useMemo(() => indice.map((s) => s.id), [indice]);
-  const activa = useSeccionActiva(estado === 'ok' ? ids : []);
+  const activa = useSeccionActiva(doc || estado === 'ok' ? ids : SIN_IDS);
   const componentes = useMemo(() => crearComponentes(art?.imagenes), [cuerpo, art]);
-  const minutos = texto ? `${minutosDeLectura(texto)} min` : art?.readingTime;
+  const minutos = texto && !doc ? `${minutosDeLectura(texto)} min` : art?.readingTime;
 
   const relacionados = useMemo(() => {
     if (!art) return [];
@@ -472,10 +502,10 @@ export default function ArticuloPage() {
   useEffect(() => {
     if (!art) return;
     const canonical = `https://edvanta.co/articulos/${art.slug}`;
-    const imagen = `https://edvanta.co${art.image || '/img/og-edvanta.png'}`;
+    const imagen = absoluta(art.imagenSocial || art.image || '/img/og-edvanta.png');
     const imagenJsonLd = { '@type': 'ImageObject', url: imagen, caption: art.imageAlt || art.title };
     const autor = art.autor || (art.marca === 'fst' ? 'Karla Hernández' : 'Equipo editorial de Edvanta');
-    const faq = texto ? preguntasFrecuentes(texto) : [];
+    const faq = doc ? faqDeDocumento(doc) : texto ? preguntasFrecuentes(texto) : [];
     const clasesPro = clasesDelArticulo(art.slug);
     const relatedLink = urlsAbsolutas([...clasesPro.clases, ...clasesPro.cursos]);
     const grafo = [
@@ -515,16 +545,28 @@ export default function ArticuloPage() {
     updatePageSeo({
       title: tituloDeArticulo(art),
       description: descripcionDeArticulo(art),
-      canonical,
+      canonical: art.canonica ? absoluta(art.canonica) : canonical,
       image: imagen,
       imageAlt: art.imageAlt || art.title,
       keywords: art.keywords,
       type: 'article',
-      robots: robotsDeArticulo(art),
+      robots: doc ? robotsDePublicado(art) : robotsDeArticulo(art),
       jsonLdId: 'articulo',
       jsonLd: { '@context': 'https://schema.org', '@graph': grafo },
     });
-  }, [art, texto]);
+  }, [art, texto, doc]);
+
+  if (movida) return <Navigate to={movida} replace />;
+  // Puede ser un artículo recién publicado: se espera la respuesta (tres segundos como máximo).
+  if (!art && movida === undefined) {
+    return (
+      <div className="min-h-screen bg-white">
+        <SiteHeader />
+        <main className="mx-auto w-full max-w-[46rem] px-5 py-16"><Renglones /></main>
+        <SiteFooter />
+      </div>
+    );
+  }
 
   // Un enlace viejo no debe dejar a la persona en la portada sin
   // explicación: se dice que no está y se ofrece dónde seguir.
@@ -617,15 +659,18 @@ export default function ArticuloPage() {
               </details>
             )}
 
-            {estado === 'cargando' && (
-              <div className="space-y-3" role="status" aria-label="Cargando artículo">
-                {[90, 100, 84, 96, 70].map((w) => <div key={w} className="h-4 animate-pulse rounded bg-edvanta-bg" style={{ width: `${w}%` }} />)}
-              </div>
-            )}
-            {estado === 'error' && (
+            {!doc && estado === 'cargando' && <Renglones />}
+            {!doc && estado === 'error' && (
               <p role="alert" className="rounded-[20px] bg-red-50 p-5 font-semibold text-red-700">No pudimos cargar el artículo. Recarga la página en un momento.</p>
             )}
-            {estado === 'ok' && (
+            {doc && (
+              <Suspense fallback={<Renglones />}>
+                <DocumentoStudio doc={docAntes} referencias={art.studio.referencias} medio={urlDeMedio} conReferencias={!docDespues} />
+                {herramienta && <HerramientaArticulo herramienta={herramienta} comunidad={comunidad} articuloSlug={art.slug} />}
+                {docDespues && <DocumentoStudio doc={docDespues} referencias={art.studio.referencias} medio={urlDeMedio} />}
+              </Suspense>
+            )}
+            {!doc && estado === 'ok' && (
               <>
                 <div className="ed-prose">
                   <ReactMarkdown remarkPlugins={[remarkGfm]} components={componentes}>{cuerpoAntes}</ReactMarkdown>
@@ -644,6 +689,8 @@ export default function ArticuloPage() {
                 )}
               </>
             )}
+
+            {art.studio && <Relacionado grupos={art.studio.relaciones} lista={art.studio.relacionados} className="bp-cuadro" listaClase="bp-enl2" />}
 
             {esSalud && (
               <div className="mt-12 flex gap-3 rounded-[20px] bg-[#FFF6E0] p-6 text-[15px] leading-7 text-[#5B4212]">

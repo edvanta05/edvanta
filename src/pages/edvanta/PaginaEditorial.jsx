@@ -6,6 +6,7 @@ import { Boton, HeroeFoto } from '../../components/edvanta/instituciones';
 import { EnDosTonos, HeroeImagen, HeroeTexto, MenuDocumentos } from '../../components/edvanta/piezasCatalogo';
 import { AUTORA_PERFIL, PAGINAS_EEAT } from '../../data/edvanta/eeat';
 import { updatePageSeo } from '../../utils/seo';
+import { useFicha } from '../../lib/contenidoStudio';
 
 const URL_AUTORA = 'https://edvanta.co/autores/karla-hernandez';
 
@@ -21,7 +22,7 @@ const FOTOS = {
 const fechaLarga = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', year: 'numeric' });
 
 export default function PaginaEditorial({ slug }) {
-  const pagina = PAGINAS_EEAT.find((p) => p.slug === slug);
+  const pagina = useFicha('landing', slug, PAGINAS_EEAT.find((p) => p.slug === slug));
 
   useEffect(() => {
     if (!pagina) return;

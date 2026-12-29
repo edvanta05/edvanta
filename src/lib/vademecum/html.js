@@ -98,6 +98,7 @@ function htmlDeBloque(b) {
   if (b.nota) return `<p><strong>${conCitas(b.nota)}</strong></p>`;
   if (b.lista) return `<ul>${b.lista.map((t) => `<li>${conCitas(t)}</li>`).join('')}</ul>`;
   if (b.pasos) return `<ol>${b.pasos.map((t) => `<li>${conCitas(t)}</li>`).join('')}</ol>`;
+  if (b.imagen) return `<figure><img src="${esc(b.imagen.src)}" alt="${esc(b.imagen.alt)}" loading="lazy"></figure>`;
   if (b.mapa) {
     const ramas = b.mapa.ramas.map((r) => `<li><strong>${conCitas(r.titulo)}</strong><ul>${r.nodos.map((x) => `<li>${conCitas(x)}</li>`).join('')}</ul></li>`).join('');
     return `<figure><figcaption>Mapa conceptual: ${conCitas(b.mapa.centro)}</figcaption><ul>${ramas}</ul></figure>`;

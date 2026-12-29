@@ -14,6 +14,8 @@ import { articulosPorMarca } from '../data/articulos';
 import { entidadAutor, entidadRevisor } from '../lib/seo/autoria';
 import { tieneRevisionClinica } from '../lib/seo/indexabilidad';
 import { updatePageSeo } from '../utils/seo';
+import { useFicha } from '../lib/contenidoStudio';
+import RelacionadoDeFicha from '../components/studio/RelacionadoDeFicha';
 import { tituloDeEnfermedad } from '../lib/seo/titulos';
 
 // La pregunta de la introducción, con su artículo y sus mayúsculas: no
@@ -35,7 +37,7 @@ const GUIAS_A_LA_VISTA = 4;
 export default function EnfermedadPage({ slug: propSlug }) {
   const { slug: paramSlug } = useParams();
   const slug = propSlug || paramSlug;
-  const enf = getEnfermedad(slug);
+  const enf = useFicha('contigo', `enfermedades/${slug}`, getEnfermedad(slug));
 
   const [todasLasGuias, setTodasLasGuias] = useState(false);
   useEffect(() => { setTodasLasGuias(false); }, [slug]);
@@ -258,6 +260,7 @@ export default function EnfermedadPage({ slug: propSlug }) {
             </div>
           </section>
         </div>
+        <RelacionadoDeFicha tipo="contigo" slug={`enfermedades/${slug}`} />
       </main>
       <FstFooter />
     </div>

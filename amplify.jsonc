@@ -7,6 +7,8 @@
 // (carreras, rutas, competencias) que antes armaba nginx con la API;
 // redirecciones-antiguas escribe un HTML de redirección por cada dirección antigua (/api/direcciones);
 // amplify-urls-limpias copia x.html a x/index.html (Amplify no sirve /x desde x.html).
+// Lo publicado en Edvanta Studio se descarga dentro de npm run build (postbuild:
+// traer-contenido-studio y publicar-studio); si la API no responde, el sitio se compila igual.
 // spa_fallback: las secciones de la app (aula, fst-app, cuenta…) cargan __aplicacion__.html,
 // copia de index.html con noindex y sin canonical: una dirección que no existe ya no se
 // presenta como copia indexable del inicio. index.html queda intacto: la API lo usa

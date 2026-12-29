@@ -4,8 +4,8 @@
  * primero lo que se consulta con el paciente al frente.
  */
 export const PARTES = [
-  { titulo: 'Uso y seguridad', ids: ['indicaciones', 'posologia', 'contraindicaciones-y-advertencias', 'interacciones', 'reacciones-adversas', 'embarazo-y-lactancia'] },
-  { titulo: 'Atención farmacéutica', ids: ['atencion-farmaceutica', 'experiencia-farmacoterapeutica'] },
+  { titulo: 'Uso y seguridad', ids: ['indicaciones', 'posologia', 'contraindicaciones-y-advertencias', 'interacciones', 'reacciones-adversas', 'embarazo-y-lactancia', 'uso-pediatrico-y-geriatrico', 'insuficiencia-renal-y-hepatica', 'monitorizacion'] },
+  { titulo: 'Atención farmacéutica', ids: ['atencion-farmaceutica', 'prm', 'experiencia-farmacoterapeutica', 'educacion-del-paciente', 'para-pacientes'] },
   { titulo: 'Farmacología y evidencia', ids: ['farmacodinamia', 'farmacocinetica', 'farmacoquimica', 'evidencia', 'regulacion'] },
 ];
 

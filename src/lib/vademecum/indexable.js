@@ -7,7 +7,7 @@
 import { PAGINAS_VADEMECUM } from '../../data/vademecum/index.js';
 import { tieneRevisionClinica } from '../seo/indexabilidad.js';
 
-export const robotsDePaginaDelVademecum = (p) => (tieneRevisionClinica(p) ? 'index,follow' : 'noindex,follow');
+export const robotsDePaginaDelVademecum = (p) => (p.indexar !== false && tieneRevisionClinica(p) ? 'index,follow' : 'noindex,follow');
 
 export const robotsDelVademecum = () =>
   (PAGINAS_VADEMECUM.filter(tieneRevisionClinica).length >= 3 ? 'index,follow' : 'noindex,follow');

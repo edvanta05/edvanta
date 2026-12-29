@@ -68,7 +68,7 @@ const textosDeFigura = (f) => [
 ];
 
 /** Textos siempre visibles que pueden citar, en el orden en que se leen. */
-function visibles(d) {
+export function visibles(d) {
   const pies = (n) => (d.ilustraciones || []).filter((m) => m.despuesDe === n).map((m) => m.pie);
   return [
     ...(d.bienvenida ? [...pies(0), d.gancho.texto] : [d.gancho.texto, ...pies(0)]),

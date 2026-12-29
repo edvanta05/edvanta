@@ -17,6 +17,8 @@ import { htmlToText, richText, sanitizeRichText } from './richtext.js';
 import { audit } from './audit.js';
 import { pedagogyProgress, round2 } from './pedagogia-core.js';
 import { recomputeEnrollment } from './progress.js';
+import { detailOf, gradeOf, responsesOf } from './pedagogia.js';
+import { problemasDePregunta } from './tipos-de-pregunta.js';
 
 const has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
 const asJson = (value) => {
@@ -351,10 +353,10 @@ async function loadForum(db, forumId) {
   return row;
 }
 
-async function quizQuestions(db, quizId) {
+export async function quizQuestions(db, quizId) {
   const rows = await many(
     db,
-    `SELECT q.id, q.prompt_html, q.points, q.explanation, q.general_feedback, q.config, aq.sort_order
+    `SELECT q.id, q.type, q.prompt_html, COALESCE(aq.points_override, q.points) AS points, q.explanation, q.general_feedback, q.config, aq.sort_order
        FROM aula_assessment_questions aq
        JOIN aula_questions q ON q.id = aq.question_id
       WHERE aq.assessment_id = $1 AND q.deleted_at IS NULL
@@ -365,7 +367,7 @@ async function quizQuestions(db, quizId) {
   const options = ids.length
     ? await many(
       db,
-      `SELECT id, question_id, text, is_correct, feedback, sort_order
+      `SELECT id, question_id, text, is_correct, feedback, match_text, sort_order
          FROM aula_question_options WHERE question_id = ANY($1::bigint[]) AND deleted_at IS NULL
         ORDER BY sort_order, id`,
       [ids],
@@ -376,11 +378,11 @@ async function quizQuestions(db, quizId) {
     if (!byQuestion.has(option.question_id)) byQuestion.set(option.question_id, []);
     byQuestion.get(option.question_id).push({
       id: option.id, text: option.text, isCorrect: option.is_correct,
-      feedback: option.feedback || '', sortOrder: option.sort_order,
+      feedback: option.feedback || '', matchText: option.match_text || '', sortOrder: option.sort_order,
     });
   }
   return rows.map((q) => ({
-    id: q.id, promptHtml: q.prompt_html, points: Number(q.points),
+    id: q.id, type: q.type, promptHtml: q.prompt_html, points: Number(q.points),
     explanation: q.explanation || '', generalFeedback: q.general_feedback || '',
     config: asJson(q.config) || {}, sortOrder: q.sort_order,
     options: byQuestion.get(q.id) || [],
@@ -431,7 +433,7 @@ export async function forumEditor(db, actor, forumId) {
   };
 }
 
-async function ensureQuestionBank(db, quiz, actor) {
+export async function ensureQuestionBank(db, quiz, actor) {
   const linked = await one(
     db,
     `SELECT q.bank_id FROM aula_assessment_questions aq
@@ -472,6 +474,14 @@ async function saveQuestions(db, quiz, questions, actor) {
       throw badRequest('Una de las preguntas no pertenece a este quiz.', { field: 'questions' });
     }
     let questionId = question.id ? Number(question.id) : null;
+    // Este editor solo conoce la opción única. Las de otro tipo se editan en
+    // Studio: aquí conservan su contenido y solo cambian de orden y puntaje.
+    const otroTipo = questionId && !(await one(db, "SELECT 1 FROM aula_questions WHERE id = $1 AND type = 'unica'", [questionId]));
+    if (otroTipo) {
+      keep.add(questionId);
+      await db.query('UPDATE aula_assessment_questions SET sort_order = $3, points_override = $4 WHERE assessment_id = $1 AND question_id = $2', [quiz.id, questionId, index, question.points]);
+      continue;
+    }
     if (questionId) {
       await db.query(
         `UPDATE aula_questions
@@ -539,7 +549,9 @@ async function saveQuestions(db, quiz, questions, actor) {
     await db.query('DELETE FROM aula_assessment_questions WHERE assessment_id = $1 AND question_id = $2', [quiz.id, row.question_id]);
     const usedElsewhere = await one(
       db,
-      'SELECT 1 FROM aula_assessment_questions WHERE question_id = $1 LIMIT 1',
+      // Las clasificadas en el banco de Studio siguen en el banco.
+      `SELECT 1 FROM aula_assessment_questions WHERE question_id = $1
+       UNION ALL SELECT 1 FROM aula_studio_preguntas WHERE question_id = $1 LIMIT 1`,
       [row.question_id],
     );
     if (!usedElsewhere) {
@@ -548,30 +560,11 @@ async function saveQuestions(db, quiz, questions, actor) {
   }
 }
 
-function validateQuizForPublish(questions) {
+export function validateQuizForPublish(questions) {
   if (!questions.length) throw badRequest('Agrega al menos una pregunta antes de publicar.', { field: 'questions' });
   for (const [index, question] of questions.entries()) {
-    const number = question.sortOrder + 1 || index + 1;
-    if (!htmlToText(question.promptHtml)) {
-      throw badRequest(`La pregunta ${index + 1} no tiene enunciado.`, { field: 'questions' });
-    }
-    if (question.options.length < 2) {
-      throw badRequest(`La pregunta ${index + 1} necesita al menos dos opciones.`, { field: 'questions' });
-    }
-    const texts = new Set();
-    let correct = 0;
-    for (const [oi, option] of question.options.entries()) {
-      const text = cleanText(option.text, 1000);
-      if (!text) throw badRequest(`La opción ${String.fromCharCode(65 + oi)} de la pregunta ${index + 1} está vacía.`, { field: 'questions' });
-      const key = text.toLowerCase();
-      if (texts.has(key)) throw badRequest(`La pregunta ${index + 1} tiene opciones duplicadas.`, { field: 'questions' });
-      texts.add(key);
-      if (option.isCorrect) correct += 1;
-    }
-    if (correct !== 1) {
-      throw badRequest(`La pregunta ${index + 1} debe tener exactamente una respuesta correcta.`, { field: 'questions' });
-    }
-    if (number < 1) throw badRequest('El orden de las preguntas no es válido.', { field: 'questions' });
+    const [problema] = problemasDePregunta(question);
+    if (problema) throw badRequest(`La pregunta ${index + 1} ${problema}.`, { field: 'questions' });
   }
 }
 
@@ -684,6 +677,26 @@ export async function archiveQuiz(db, actor, quizId, reason, { ip } = {}) {
   });
 }
 
+/** Copia las preguntas de un quiz a otro, de cualquier tipo, con ids nuevos. */
+async function copyQuestions(db, quiz, copy, actor) {
+  const bankId = await ensureQuestionBank(db, quiz, actor);
+  for (const [index, q] of (await quizQuestions(db, quiz.id)).entries()) {
+    const { id } = await one(
+      db,
+      `INSERT INTO aula_questions (bank_id, type, prompt_html, points, explanation, general_feedback, config, created_by)
+       VALUES ($1, $2, $3, $4, $5, $6, $7::jsonb, $8) RETURNING id`,
+      [bankId, q.type, q.promptHtml, q.points, q.explanation || null, q.generalFeedback || null, JSON.stringify(q.config || {}), actor.id],
+    );
+    for (const [oi, o] of q.options.entries()) {
+      await db.query(
+        'INSERT INTO aula_question_options (question_id, text, is_correct, feedback, match_text, sort_order) VALUES ($1, $2, $3, $4, $5, $6)',
+        [id, o.text, o.isCorrect, o.feedback || null, o.matchText || null, oi],
+      );
+    }
+    await db.query('INSERT INTO aula_assessment_questions (assessment_id, question_id, sort_order, points_override) VALUES ($1, $2, $3, $4)', [copy.id, id, index, q.points]);
+  }
+}
+
 export async function duplicateQuiz(db, actor, quizId, { ip } = {}) {
   return db.tx(async (tx) => {
     const quiz = await loadQuiz(tx, quizId);
@@ -700,12 +713,7 @@ export async function duplicateQuiz(db, actor, quizId, { ip } = {}) {
         quiz.passing_score, quiz.max_attempts, quiz.show_answers_after_submit, quiz.weight,
         maxOrder?.n ?? 0, actor.id],
     );
-    const questions = await quizQuestions(tx, quiz.id);
-    await saveQuestions(tx, copy, questions.map((q) => ({
-      promptHtml: q.promptHtml, points: q.points, explanation: q.explanation,
-      generalFeedback: q.generalFeedback, config: q.config,
-      options: q.options.map((o) => ({ text: o.text, isCorrect: o.isCorrect, feedback: o.feedback })),
-    })), actor);
+    await copyQuestions(tx, quiz, copy, actor);
     await audit(tx, {
       actor, ip, action: 'quiz.duplicar', entityType: 'quiz', entityId: copy.id, courseId: quiz.course_id,
       summary: `Quiz “${quiz.title}” duplicado en borrador.`, after: { sourceId: quiz.id },
@@ -1421,7 +1429,7 @@ export async function overrideAttemptScore(db, actor, attemptId, input, { ip, no
     const updated = await one(
       tx,
       `UPDATE aula_attempts
-          SET score_pct = $2, score = round(($2::numeric * max_score) / 100, 2), passed = ($2 >= $3),
+          SET status = 'calificado', score_pct = $2, score = round(($2::numeric * max_score) / 100, 2), passed = ($2 >= $3),
               graded_at = $4, graded_by = $5, updated_at = NOW()
         WHERE id = $1 RETURNING *`,
       [attempt.id, score, passing, now, actor.id],
@@ -1440,5 +1448,102 @@ export async function overrideAttemptScore(db, actor, attemptId, input, { ip, no
       reason, before: { score: old }, after: { score },
     });
     return { attempt: updated, score };
+  });
+}
+
+// ── Respuestas abiertas de los quizzes ───────────────────────
+
+const PENDING_ATTEMPTS = `
+  FROM aula_attempts at
+  JOIN aula_assessments a ON a.id = at.assessment_id
+  JOIN aula_enrollments e ON e.id = at.enrollment_id
+  JOIN aula_users u ON u.id = e.user_id
+  LEFT JOIN aula_modules m ON m.id = a.module_id`;
+
+/** Intentos enviados que esperan a que alguien lea sus respuestas abiertas. */
+export async function pendingAttempts(db, actor, courseId, query = {}) {
+  await requireCourseTeacher(db, actor, courseId);
+  const pg = paging(query, { defaultSize: 25, maxSize: 100 });
+  const where = "WHERE a.course_id = $1 AND at.status = 'pendiente_revision'";
+  const { n } = await one(db, `SELECT count(*)::int AS n ${PENDING_ATTEMPTS} ${where}`, [courseId]);
+  const items = await many(
+    db,
+    `SELECT at.id, at.attempt_number AS number, at.submitted_at AS "submittedAt", a.id AS "assessmentId", a.title, m.title AS "moduleTitle",
+            btrim(concat_ws(' ', u.first_name, u.last_name)) AS student, u.email,
+            (SELECT count(*)::int FROM aula_attempt_answers x WHERE x.attempt_id = at.id AND x.needs_review) AS pending
+       ${PENDING_ATTEMPTS} ${where} ORDER BY at.submitted_at, at.id LIMIT ${pg.size} OFFSET ${pg.offset}`,
+    [courseId],
+  );
+  return pageResult(items, n, pg);
+}
+
+async function loadAttemptForReview(db, actor, attemptId, { lock = false } = {}) {
+  const attempt = await one(
+    db,
+    `SELECT at.*, a.course_id, a.title AS assessment_title, e.user_id, btrim(concat_ws(' ', u.first_name, u.last_name)) AS student
+       ${PENDING_ATTEMPTS} WHERE at.id = $1 ${lock ? 'FOR UPDATE OF at' : ''}`,
+    [attemptId],
+  );
+  if (!attempt) throw notFound('No encontramos ese intento.');
+  await requireCourseTeacher(db, actor, attempt.course_id);
+  return attempt;
+}
+
+/** Las preguntas abiertas de un intento, con lo que se esperaba y lo que se escribió. */
+export async function attemptReview(db, actor, attemptId) {
+  const attempt = await loadAttemptForReview(db, actor, attemptId);
+  if (attempt.status === 'en_curso') throw conflict('El intento sigue en curso.');
+  const served = asJson(attempt.served) || { questions: [] };
+  const responses = await responsesOf(db, attempt.id);
+  const detail = detailOf(served, responses);
+  return {
+    attempt: {
+      id: attempt.id, number: attempt.attempt_number, status: attempt.status, title: attempt.assessment_title,
+      student: attempt.student, submittedAt: attempt.submitted_at, maxScore: Number(attempt.max_score), passingScore: Number(attempt.passing_score),
+      autoScore: round2(detail.filter((d) => d.pointsAwarded !== null).reduce((sum, d) => sum + d.pointsAwarded, 0)),
+    },
+    questions: (served.questions || []).filter((q) => q.type === 'abierta').map((q) => {
+      const r = responses.get(Number(q.id));
+      return { id: Number(q.id), promptHtml: q.promptHtml, guide: q.guia || '', maxPoints: Number(q.points), text: r?.response?.texto || '', points: r?.points ?? null, feedback: r?.feedback || '' };
+    }),
+  };
+}
+
+/**
+ * Pone los puntos de las respuestas abiertas. Al completarlas, el intento
+ * queda calificado y recalcula la nota del curso. Una nota ya puesta no se
+ * cambia aquí: para eso está la rectificación, que deja constancia.
+ */
+export async function reviewAttempt(db, actor, attemptId, input, { ip, now = new Date() } = {}) {
+  return db.tx(async (tx) => {
+    const attempt = await loadAttemptForReview(tx, actor, attemptId, { lock: true });
+    if (attempt.status !== 'pendiente_revision') throw conflict('Este intento ya está calificado. Para cambiar la nota usa «Rectificar».');
+    const served = asJson(attempt.served) || { questions: [] };
+    const open = new Map((served.questions || []).filter((q) => q.type === 'abierta').map((q) => [Number(q.id), q]));
+    const answers = Array.isArray(input?.answers) ? input.answers : [];
+    if (!answers.length) throw badRequest('Escribe los puntos de al menos una respuesta.', { field: 'answers' });
+    for (const [i, a] of answers.entries()) {
+      const q = open.get(Number(a?.questionId));
+      if (!q) throw badRequest('Una de las preguntas no se califica a mano.', { field: `answers.${i}` });
+      const points = num(a.points, `answers.${i}.points`, 'Los puntos', { min: 0, max: Number(q.points) });
+      const feedback = str(a.feedback, `answers.${i}.feedback`, 'La retroalimentación', { max: 5000, optional: true });
+      await tx.query(
+        `UPDATE aula_attempt_answers SET points_awarded = $3, is_correct = $4, needs_review = FALSE, reviewer_feedback = $5, reviewed_by = $6, reviewed_at = $7, updated_at = $7
+          WHERE attempt_id = $1 AND question_id = $2`,
+        [attempt.id, Number(q.id), points, points >= Number(q.points), feedback || null, actor.id, now],
+      );
+    }
+    const grade = gradeOf(detailOf(served, await responsesOf(tx, attempt.id)), attempt.passing_score);
+    if (grade.scorePct === null) return { status: 'pendiente_revision', pending: grade.detail.filter((d) => d.pointsAwarded === null).length };
+    await tx.query(
+      `UPDATE aula_attempts SET status = 'calificado', score = $2, score_pct = $3, passed = $4, graded_at = $5, graded_by = $6, updated_at = $5 WHERE id = $1`,
+      [attempt.id, grade.score, grade.scorePct, grade.passed, now, actor.id],
+    );
+    await recomputeEnrollment(tx, attempt.enrollment_id, { now });
+    await audit(tx, {
+      actor, ip, action: 'nota.calificar', entityType: 'intento', entityId: attempt.id, courseId: attempt.course_id,
+      summary: `Intento ${attempt.attempt_number} de “${attempt.assessment_title}” calificado: ${grade.scorePct}/100.`, after: { score: grade.scorePct },
+    });
+    return { status: 'calificado', scorePct: grade.scorePct, passed: grade.passed };
   });
 }
