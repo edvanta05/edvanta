@@ -116,7 +116,7 @@ function sinEnlace(d) {
     ...(d.caso ? [d.caso.titulo, d.caso.pregunta, ...d.caso.opciones.map((o) => o.texto)].map((t) => ['caso', t]) : []),
     ...(d.acciones || []).flatMap((a, i) => [a.titulo, a.texto, a.boton].map((t) => [`acciones.${i}`, t])),
     // Las diapositivas citan con su campo `fuentes`, no en el texto.
-    ...(d.presentaciones || []).flatMap((p, i) => [p.titulo, p.descripcion, ...p.diapositivas.flatMap((s) => [s.titulo, ...s.puntos, s.dato?.valor, s.dato?.texto, s.nota])]
+    ...(d.presentaciones || []).flatMap((p, i) => [p.titulo, p.descripcion, ...p.diapositivas.flatMap((s) => [s.titulo, ...s.puntos, s.dato?.valor, s.dato?.texto, s.nota, s.frase, ...(s.compara || []).flatMap((c) => [c.titulo, ...c.puntos])])]
       .filter(Boolean).map((t) => [`presentaciones.${i}`, t])),
     ...d.comprueba.flatMap((c, i) => [c.pregunta, c.respuesta].map((t) => [`comprueba.${i}`, t])),
   ];

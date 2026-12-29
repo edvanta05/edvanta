@@ -51,6 +51,7 @@
 import { conCitasEnlazadas, revisarCitas, sinCitas, usaVancouver } from './citas-vancouver.js';
 import { htmlDeAcciones, htmlDeActivacion, htmlDeEjemplo, htmlDeFiguras, htmlDeIlustraciones, htmlDeDialogos, htmlDePausas, htmlDePractica, htmlDePresentaciones, leerPiezas, textosDePiezas } from './experiencia-piezas.js';
 import { opcionesEnOrden } from './orden-de-opciones.js';
+import { partesDeClase } from './partes-de-clase.js';
 
 /** Iconos disponibles (nombres de lucide-react). */
 export const ICONOS = [
@@ -221,6 +222,25 @@ export function archivosDeExperiencia(d) {
     .map(n => n.attrs));
 }
 
+/**
+ * Las diapositivas que siguen la voz nombran la parte con la que entran. Van
+ * todas o ninguna, en el orden en que se escucha la clase.
+ */
+function revisarVozDeDiapositivas(salida) {
+  for (const [i, p] of (salida.presentaciones || []).entries()) {
+    if (!p.diapositivas.some((s) => s.voz)) continue;
+    const orden = partesDeClase(salida).map((x) => x.id);
+    let ultima = -1;
+    for (const [j, s] of p.diapositivas.entries()) {
+      const n = orden.indexOf(s.voz);
+      const campo = `presentaciones.${i}.diapositivas.${j}.voz`;
+      if (n < 0) throw new ErrorDeExperiencia(`La diapositiva debe entrar con una parte de la clase: ${orden.join(', ')}.`, campo);
+      if (n <= ultima) throw new ErrorDeExperiencia('Las diapositivas siguen la voz en orden y cada una entra con una parte distinta.', campo);
+      ultima = n;
+    }
+  }
+}
+
 export function leerExperiencia(entrada) {
   const d = obj(entrada);
   const gancho = obj(d.gancho);
@@ -341,6 +361,7 @@ export function leerExperiencia(entrada) {
     texto, enLimite, obj, lista, icono, objetivoDe, ErrorDeExperiencia, MAX,
     secciones: salida.secciones.length, objetivos: salida.objetivos.length, referencias: salida.referencias.length,
   }));
+  revisarVozDeDiapositivas(salida);
   if (d.estiloCitas) {
     if (d.estiloCitas !== 'vancouver') throw new ErrorDeExperiencia('El estilo de citas debe ser «vancouver».', 'estiloCitas');
     salida.estiloCitas = 'vancouver';

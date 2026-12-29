@@ -7,6 +7,10 @@ Inter        · SIL Open Font License 1.1 · https://github.com/rsms/inter
 Manrope      · SIL Open Font License 1.1 · https://github.com/sharanda/manrope
              Copyright (c) 2018 The Manrope Project Authors.
 
+Caveat       · SIL Open Font License 1.1 · https://github.com/googlefonts/caveat
+             Copyright 2014 The Caveat Project Authors.
+             caveat-latin.woff2: peso 700, subconjunto latino de @fontsource/caveat.
+
 Los dos archivos .woff2 de esta carpeta son el subconjunto latino de las
 versiones variables publicadas por Google Fonts. La licencia permite
 alojarlos y servirlos desde este dominio; no se venden por separado y
