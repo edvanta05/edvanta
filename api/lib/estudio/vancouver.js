@@ -45,12 +45,14 @@ export function vancouver(r = {}) {
     const fecha = limpio(r.fecha_publicacion || r.anio);
     if (fecha || vol || pag) partes.push(punto(`${fecha}${vol ? `;${vol}` : ''}${pag ? `:${pag}` : ''}`));
   } else {
+    if (r.tipo === 'capitulo' && r.revista) partes.push(punto(`En: ${limpio(r.revista)}`));
     const casa = limpio(r.editorial || r.organismo);
     const lugar = [limpio(r.ciudad), casa].filter(Boolean).join(': ');
     const anio = limpio(r.anio);
     const consulta = r.url && r.fecha_consulta ? ` [citado ${fechaCita(r.fecha_consulta)}]` : '';
     const pie = [lugar, anio].filter(Boolean).join('; ') + consulta;
     if (pie.trim()) partes.push(punto(pie.trim()));
+    if (r.tipo === 'capitulo' && r.paginas) partes.push(`p. ${paginasCortas(r.paginas)}.`);
   }
   if (r.nct) partes.push(`Registro: ${limpio(r.nct)}.`);
   if (r.doi) partes.push(`doi:${limpio(r.doi)}`);

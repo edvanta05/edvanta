@@ -1,0 +1,9 @@
+/* Propuestas de los agentes. */
+.ia-cambio { border: 1px solid var(--aula-border); border-radius: 12px; background: #fff; padding: .85rem 1rem; }
+.ia-cambio.es-senalado { border-color: #F0CD8A; }
+.ia-lados { display: grid; gap: .75rem; font-size: .9rem; line-height: 1.6; }
+.ia-lados > div { min-width: 0; border-radius: 10px; background: var(--aula-surface-muted); padding: .65rem .85rem; }
+.ia-lado-t { font-size: .7rem; font-weight: 700; color: var(--aula-muted); }
+@media (min-width: 900px) { .ia-lados { grid-template-columns: 1fr 1fr; } }
+.ia-pie { position: sticky; bottom: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: .5rem; border-top: 1px solid var(--aula-border); background: #fff; padding: .75rem 0; }
+.ia-agente { display: flex; flex-direction: column; gap: .5rem; border: 1px solid var(--aula-border); border-radius: 14px; background: #fff; padding: 1.1rem 1.2rem; }

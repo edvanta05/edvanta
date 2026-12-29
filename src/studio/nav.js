@@ -42,6 +42,6 @@ export const NAV = [
     { a: '/aula/admin/participantes', nombre: 'Estudiantes', icono: Users, externo: true },
     { a: '/studio/certificaciones', nombre: 'Certificaciones', icono: Award },
     { a: '/studio/permisos', nombre: 'Usuarios y permisos', icono: ShieldCheck, permiso: 'permisos.administrar' },
-    { a: '/studio/configuracion', nombre: 'Configuración', icono: Settings, permiso: 'permisos.administrar' },
+    { a: '/studio/configuracion', nombre: 'Configuración', icono: Settings, permiso: 'ia.ajustes' },
   ] },
 ];

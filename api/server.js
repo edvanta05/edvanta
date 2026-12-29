@@ -69,6 +69,7 @@ import fstAppRoutes from './routes/fst-app.js';
 import { crearRutasAltoCosto } from './routes/contigo-alto-costo.js';
 import { crearRutaDeContenido } from './routes/contenido-publico.js';
 import { publicarProgramados } from './lib/aula/studio/contenidos.js';
+import { hayTrabajo, procesarCola } from './lib/aula/studio/ia/trabajos.js';
 import { createAulaRouter, startAula } from './routes/aula/index.js';
 import { fromPgPool } from './lib/aula/db.js';
 import { createAulaStorage } from './lib/aula/storage-s3.js';
@@ -855,6 +856,25 @@ async function start() {
     };
     setTimeout(vueltaStudio, 60 * 1000);
     setInterval(vueltaStudio, 60 * 1000);
+  }
+
+  // Agentes de IA de Studio: procesan su cola (lib/aula/studio/ia/trabajos.js).
+  // Un proceso a la vez; STUDIO_IA=apagado los detiene sin perder la cola.
+  if (process.env.DATABASE_URL && process.env.STUDIO_IA !== 'apagado') {
+    let ocupado = false;
+    const vueltaIA = async () => {
+      if (ocupado) return;
+      ocupado = true;
+      try {
+        if (!await hayTrabajo(aulaDb)) return;
+        const { corrio, resultado } = await conCandado(pool, CANDADOS.STUDIO_IA, () => procesarCola(aulaDb));
+        if (corrio && resultado?.procesados) console.log(JSON.stringify({ level: 'info', msg: 'Studio: agentes de IA', ...resultado }));
+      } catch (e) {
+        console.error(JSON.stringify({ level: 'error', msg: 'Falló la cola de IA de Studio', error: e.message }));
+      } finally { ocupado = false; }
+    };
+    setTimeout(vueltaIA, 90 * 1000);
+    setInterval(vueltaIA, 5 * 1000);
   }
 
   // CRM de contactos (lib/aula/crm-contactos.js): cada hora consolida las

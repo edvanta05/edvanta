@@ -169,7 +169,11 @@ CREATE TABLE IF NOT EXISTS aula_studio_referencias (
   creada_por     BIGINT REFERENCES aula_users(id) ON DELETE SET NULL,
   created_at     TIMESTAMPTZ NOT NULL DEFAULT NOW(),
   updated_at     TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-  archivada_en   TIMESTAMPTZ
+  archivada_en   TIMESTAMPTZ,
+  -- Repetida y unida a otra: sus citas [@id] siguen valiendo y muestran la
+  -- que quedó, también al restaurar una versión vieja.
+  fusionada_en   BIGINT REFERENCES aula_studio_referencias(id) ON DELETE RESTRICT,
+  CHECK (fusionada_en IS NULL OR (fusionada_en <> id AND archivada_en IS NOT NULL))
 );
 CREATE UNIQUE INDEX IF NOT EXISTS aula_studio_ref_doi_idx  ON aula_studio_referencias (lower(doi)) WHERE doi IS NOT NULL;
 CREATE UNIQUE INDEX IF NOT EXISTS aula_studio_ref_pmid_idx ON aula_studio_referencias (pmid) WHERE pmid IS NOT NULL;
@@ -236,9 +240,12 @@ CREATE TABLE IF NOT EXISTS aula_studio_trabajos (
   instruccion   TEXT NOT NULL DEFAULT '',
   alcance       JSONB NOT NULL,
   estado        TEXT NOT NULL DEFAULT 'en_cola' CHECK (estado IN ('en_cola', 'en_proceso', 'completado', 'cancelado', 'detenido_presupuesto')),
-  modelo        TEXT NOT NULL,
+  modelo        TEXT,
   tope_usd      NUMERIC(10,4) NOT NULL CHECK (tope_usd > 0),
   estimado_usd  NUMERIC(10,4) NOT NULL DEFAULT 0,
+  -- El supervisor revisa cada propuesta antes de mostrarla.
+  supervisar    BOOLEAN NOT NULL DEFAULT FALSE,
+  aviso         TEXT,
   creado_por    BIGINT REFERENCES aula_users(id) ON DELETE SET NULL,
   created_at    TIMESTAMPTZ NOT NULL DEFAULT NOW(),
   updated_at    TIMESTAMPTZ NOT NULL DEFAULT NOW(),
@@ -249,17 +256,21 @@ CREATE INDEX IF NOT EXISTS aula_studio_trabajos_estado_idx ON aula_studio_trabaj
 CREATE TABLE IF NOT EXISTS aula_studio_trabajo_items (
   id             BIGSERIAL PRIMARY KEY,
   trabajo_id     BIGINT NOT NULL REFERENCES aula_studio_trabajos(id) ON DELETE CASCADE,
-  contenido_id   BIGINT NOT NULL REFERENCES aula_studio_contenidos(id) ON DELETE CASCADE,
+  -- Una clase que nadie ha abierto en Studio entra por lesson_id y recibe
+  -- su contenido_id al procesarse.
+  contenido_id   BIGINT REFERENCES aula_studio_contenidos(id) ON DELETE CASCADE,
+  lesson_id      BIGINT REFERENCES aula_lessons(id) ON DELETE CASCADE,
   estado         TEXT NOT NULL DEFAULT 'pendiente' CHECK (estado IN (
                    'pendiente', 'en_proceso', 'propuesto', 'sin_cambios', 'aplicado', 'rechazado', 'error', 'cancelado'
                  )),
   intentos       INTEGER NOT NULL DEFAULT 0,
   tomado_en      TIMESTAMPTZ,
+  -- Reintento con espera: no se toma antes de esta hora.
+  no_antes       TIMESTAMPTZ,
   error          TEXT,
   -- Sobre qué revisión se hizo la propuesta: si el borrador cambió después,
   -- no se aplica a ciegas.
   base_revision  INTEGER,
-  base_datos     JSONB,
   propuesta      JSONB,
   tokens_entrada BIGINT NOT NULL DEFAULT 0,
   tokens_salida  BIGINT NOT NULL DEFAULT 0,
@@ -268,10 +279,28 @@ CREATE TABLE IF NOT EXISTS aula_studio_trabajo_items (
   resuelto_en    TIMESTAMPTZ,
   created_at     TIMESTAMPTZ NOT NULL DEFAULT NOW(),
   updated_at     TIMESTAMPTZ NOT NULL DEFAULT NOW(),
-  UNIQUE (trabajo_id, contenido_id)
+  UNIQUE (trabajo_id, contenido_id),
+  UNIQUE (trabajo_id, lesson_id),
+  CHECK (contenido_id IS NOT NULL OR lesson_id IS NOT NULL)
 );
 CREATE INDEX IF NOT EXISTS aula_studio_items_cola_idx ON aula_studio_trabajo_items (estado, id);
 CREATE INDEX IF NOT EXISTS aula_studio_items_contenido_idx ON aula_studio_trabajo_items (contenido_id, id DESC);
+
+-- Cada llamada al modelo, también las que fallaron o se cancelaron: es lo
+-- que se cobra. De aquí salen el gasto del mes y el de cada trabajo.
+CREATE TABLE IF NOT EXISTS aula_studio_ia_consumo (
+  id             BIGSERIAL PRIMARY KEY,
+  trabajo_id     BIGINT REFERENCES aula_studio_trabajos(id) ON DELETE SET NULL,
+  item_id        BIGINT REFERENCES aula_studio_trabajo_items(id) ON DELETE SET NULL,
+  agente         TEXT NOT NULL,
+  modelo         TEXT NOT NULL,
+  tokens_entrada BIGINT NOT NULL DEFAULT 0,
+  tokens_salida  BIGINT NOT NULL DEFAULT 0,
+  costo_usd      NUMERIC(10,6) NOT NULL DEFAULT 0,
+  created_at     TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE INDEX IF NOT EXISTS aula_studio_ia_consumo_fecha_idx ON aula_studio_ia_consumo (created_at);
+CREATE INDEX IF NOT EXISTS aula_studio_ia_consumo_trabajo_idx ON aula_studio_ia_consumo (trabajo_id);
 
 CREATE TABLE IF NOT EXISTS aula_studio_ajustes (
   clave       TEXT PRIMARY KEY,

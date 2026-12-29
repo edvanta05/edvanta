@@ -6,8 +6,9 @@ export const citaDe = (r) => (r.cita_libre && r.estado !== 'verificada' ? r.cita
 
 export async function cargarReferencias(db, ids) {
   if (!ids.length) return new Map();
-  const filas = await many(db, 'SELECT * FROM aula_studio_referencias WHERE id = ANY($1::bigint[])', [ids]);
-  return new Map(filas.map((r) => [r.id, r]));
+  // Una referencia unida a otra se lee como la que quedó, con el id que está escrito en el texto.
+  const filas = await many(db, `SELECT q.*, r.id AS pedida FROM aula_studio_referencias r JOIN aula_studio_referencias q ON q.id = COALESCE(r.fusionada_en, r.id) WHERE r.id = ANY($1::bigint[])`, [ids]);
+  return new Map(filas.map(({ pedida, ...r }) => [pedida, { ...r, id: pedida, vigente_id: r.id }]));
 }
 
 /** [{ id, cita, url }] en el orden pedido. */

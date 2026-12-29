@@ -19,6 +19,7 @@ import { catalogoLocal } from './lib/catalogo-local.mjs';
 import { seedUser } from '../api/tests/helpers.js';
 import { fromPglite } from '../api/lib/aula/db.js';
 import { createDiskStorage } from '../api/lib/aula/storage.js';
+import { procesarCola } from '../api/lib/aula/studio/ia/trabajos.js';
 import { createAulaRouter } from '../api/routes/aula/index.js';
 import { crearRutaDeContenido } from '../api/routes/contenido-publico.js';
 
@@ -42,12 +43,22 @@ export async function studioLocal({ puerto = 3000, studio = {} } = {}) {
   app.get('/api/health', (req, res) => res.json({ ok: true, entorno: 'studio-local' }));
   app.use('/api', (req, res) => res.status(404).json({ error: 'No está en el entorno local de Studio.' }));
   const servidor = await new Promise((r) => { const s = app.listen(puerto, '127.0.0.1', () => r(s)); });
-  return { db, pg, servidor, personas: { admin, editor, revisor, estudiante }, cerrar: async () => { await new Promise((r) => { servidor.close(r); servidor.closeAllConnections?.(); }); await pg.close(); } };
+  // La cola de los agentes de IA, como en el servidor, pero cada segundo. Con proveedor de prueba, o sin clave (Vancouver no la necesita): nunca gasta en la API real.
+  let cola = null; let vuelta = Promise.resolve();
+  if (studio.ia || !process.env.ANTHROPIC_API_KEY) {
+    let ocupado = false;
+    cola = setInterval(() => {
+      if (ocupado) return;
+      ocupado = true;
+      vuelta = procesarCola(db, { ia: studio.ia, fetch: studio.fetch }).catch((e) => console.error('Cola de IA:', e.message)).finally(() => { ocupado = false; });
+    }, 1000);
+  }
+  return { db, pg, servidor, personas: { admin, editor, revisor, estudiante }, cerrar: async () => { clearInterval(cola); await vuelta; await new Promise((r) => { servidor.close(r); servidor.closeAllConnections?.(); }); await pg.close(); } };
 }
 
 if (process.argv[1] && import.meta.url.endsWith(path.basename(process.argv[1]))) {
   const puerto = Number(process.argv[2]) || 3000;
-  const studio = process.env.STUDIO_IA_SIMULADA === 'si' ? { ia: (await import('../api/lib/aula/studio/ia/simulado.js')).proveedorSimulado() } : {};
+  const studio = process.env.STUDIO_IA_SIMULADA === 'si' ? { ia: (await import('../api/lib/aula/studio/ia/simulado.js')).proveedorSimulado({ demoraMs: 600 }) } : {};
   const t = Date.now();
   await studioLocal({ puerto, studio });
   console.log(`Studio local en http://127.0.0.1:${puerto} (${((Date.now() - t) / 1000).toFixed(0)} s)`);
