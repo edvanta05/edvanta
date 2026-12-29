@@ -1,0 +1,501 @@
+{
+  "slug": "hashimoto",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "guia",
+      "anio": 2023,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations"
+    },
+    {
+      "id": 2,
+      "tipo": "guia",
+      "anio": 2015,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng20/chapter/Recommendations"
+    },
+    {
+      "id": 3,
+      "tipo": "guia",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://thyroid.org/patient-thyroid-information/ct-for-patients/november-2026/vol-19-issue-11-p-3-4"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hashimotos-disease"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/hashimotos-thyroiditis/"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NLM",
+      "url": "https://medlineplus.gov/ency/article/000371.htm"
+    },
+    {
+      "id": 7,
+      "tipo": "revision-sistematica",
+      "anio": 2024,
+      "organismo": "Thyroid",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38243784/"
+    },
+    {
+      "id": 8,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "NIH ODS",
+      "url": "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/"
+    },
+    {
+      "id": 9,
+      "tipo": "revision-sistematica",
+      "anio": 2025,
+      "organismo": "Nutrients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41228508/"
+    },
+    {
+      "id": 10,
+      "tipo": "revision-sistematica",
+      "anio": 2023,
+      "organismo": "Front Endocrinol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37554764/"
+    },
+    {
+      "id": 11,
+      "tipo": "revision-sistematica",
+      "anio": 2016,
+      "organismo": "Thyroid",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27256300/"
+    },
+    {
+      "id": 12,
+      "tipo": "ensayo",
+      "anio": 2019,
+      "organismo": "NEJM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30907987/"
+    },
+    {
+      "id": 13,
+      "tipo": "revision",
+      "anio": 2026,
+      "organismo": "Case Rep Womens Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13542375/"
+    },
+    {
+      "id": 14,
+      "tipo": "guia",
+      "anio": 2025,
+      "organismo": "ETA",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12323320/"
+    },
+    {
+      "id": 15,
+      "tipo": "revision",
+      "anio": 2019,
+      "organismo": "Universidad del Cauca",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31061736/"
+    },
+    {
+      "id": 16,
+      "tipo": "agencia",
+      "anio": 2017,
+      "organismo": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/pregnancy-thyroid-disease"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Hashimoto es una enfermedad autoinmune: tus defensas atacan la tiroides, y eso puede causar hipotiroidismo [4].",
+      "fuente": 4,
+      "cita": "Hashimoto's disease is an autoimmune disorder that can cause hypothyroidism, or underactive thyroid"
+    },
+    {
+      "texto": "Tener anticuerpos altos con TSH y T4 libre normales no necesita tratamiento [5].",
+      "fuente": 5,
+      "cita": "If you have high thyroid antibody levels but normal thyroid function tests (TSH and Free T4), you do not require treatment with thyroid hormone"
+    },
+    {
+      "texto": "Lo que se vigila es la TSH, no los anticuerpos [5].",
+      "fuente": 5,
+      "cita": "Repeating and monitoring your thyroid antibody levels is not needed. However, you do need to monitor your TSH blood level"
+    },
+    {
+      "texto": "Cuando aparece el hipotiroidismo, se trata con levotiroxina [5].",
+      "fuente": 5,
+      "cita": "If you have clinical hypothyroidism (elevated TSH and low thyroid hormone levels), treatment is thyroid hormone replacement with levothyroxine"
+    },
+    {
+      "texto": "No está demostrado que dejar el gluten mejore la tiroides si no tienes celiaquía [9].",
+      "fuente": 9,
+      "cita": "the evidence was very uncertain about the effect of GFD … There were no significant results on fT3, fT4, and TSH"
+    },
+    {
+      "texto": "El selenio tampoco se recomienda de rutina [8].",
+      "fuente": 8,
+      "cita": "The authors concluded that the evidence does not support the use of selenium supplementation for AIT"
+    },
+    {
+      "texto": "En Hashimoto, el sistema inmune fabrica anticuerpos que atacan la tiroides [4].",
+      "fuente": 4,
+      "cita": "the immune system makes antibodies that attack the thyroid gland"
+    },
+    {
+      "texto": "Con los años, la inflamación puede agrandar la glándula (bocio) o dejarla sin fuerza para producir hormona [5].",
+      "fuente": 5,
+      "cita": "Over time, the inflammation can cause your thyroid gland to get bigger (goiter). have trouble making enough thyroid hormone (hypothyroidism)"
+    },
+    {
+      "texto": "Puedes tener la enfermedad y hormonas normales [5].",
+      "fuente": 5,
+      "cita": "Your thyroid antibody levels are high, but your thyroid hormone levels are normal"
+    },
+    {
+      "texto": "Puede permanecer estable durante años [6].",
+      "fuente": 6,
+      "cita": "The disease stays stable for years"
+    },
+    {
+      "texto": "No se sabe por qué unas personas la desarrollan y otras no [4].",
+      "fuente": 4,
+      "cita": "Researchers don't know why some people develop Hashimoto's disease"
+    },
+    {
+      "texto": "Los genes pesan: es más probable si hay casos en tu familia [4].",
+      "fuente": 4,
+      "cita": "Your chance of developing Hashimoto's disease increases if other family members have the disease"
+    },
+    {
+      "texto": "Es de 4 a 10 veces más común en mujeres que en hombres [4].",
+      "fuente": 4,
+      "cita": "Hashimoto's disease is 4 to 10 times more common in women than men"
+    },
+    {
+      "texto": "En ellas aparece más entre los 30 y los 50 años [4].",
+      "fuente": 4,
+      "cita": "it more often develops in women ages 30 to 50"
+    },
+    {
+      "texto": "No hay una forma conocida de prevenirla [6].",
+      "fuente": 6,
+      "cita": "There is no known way to prevent this disorder"
+    },
+    {
+      "texto": "Al comienzo muchas personas no sienten nada [4].",
+      "fuente": 4,
+      "cita": "Many people with Hashimoto's disease have no symptoms at first"
+    },
+    {
+      "texto": "Un cuello más grueso puede ser el único signo temprano [6].",
+      "fuente": 6,
+      "cita": "Enlarged neck or presence of a goiter, which may be the only early symptom"
+    },
+    {
+      "texto": "Puede dar sensación de llenura en la garganta y casi nunca duele [4].",
+      "fuente": 4,
+      "cita": "may create a feeling of fullness in your throat, though it is usually not painful"
+    },
+    {
+      "texto": "Si aparece el hipotiroidismo: cansancio, frío, estreñimiento, piel seca, caída del pelo y dificultad para concentrarse [6].",
+      "fuente": 6,
+      "cita": "Cold intolerance Constipation Difficulty concentrating or thinking Dry skin … Fatigue Hair loss"
+    },
+    {
+      "texto": "Al principio, el daño puede soltar demasiada hormona de golpe y dar síntomas contrarios, como palpitaciones [4].",
+      "fuente": 4,
+      "cita": "early in the course of the disease, thyroid damage may lead to the release of too much thyroid hormone into your blood"
+    },
+    {
+      "texto": "Es raro que cause hipertiroidismo [4].",
+      "fuente": 4,
+      "cita": "Rarely, the disease can cause hyperthyroidism, or overactive thyroid"
+    },
+    {
+      "texto": "Se confirma con sangre: TSH, T4 libre y anticuerpos antitiroideos [6].",
+      "fuente": 6,
+      "cita": "Free T4 test Serum TSH Thyroid autoantibodies"
+    },
+    {
+      "texto": "Uno de ellos, el anti-TPO, está presente en la mayoría de las personas con Hashimoto [4].",
+      "fuente": 4,
+      "cita": "thyroid peroxidase antibodies (TPO), a type of thyroid antibody that is present in most people with Hashimoto's disease"
+    },
+    {
+      "texto": "Casi nunca hacen falta ecografía ni biopsia para el diagnóstico [6].",
+      "fuente": 6,
+      "cita": "Imaging studies and fine needle biopsy are generally not needed to diagnose Hashimoto thyroiditis"
+    },
+    {
+      "texto": "La ecografía sirve cuando se sospecha Hashimoto y los anticuerpos salen negativos [4].",
+      "fuente": 4,
+      "cita": "if your doctor suspects Hashimoto's disease but you don't have antithyroid antibodies in your blood, you may have an ultrasound of your thyroid"
+    },
+    {
+      "texto": "Si tus hormonas están normales, solo se hace seguimiento [4].",
+      "fuente": 4,
+      "cita": "If you don't have hypothyroidism, your doctor may choose to simply check your symptoms and thyroid hormone levels regularly"
+    },
+    {
+      "texto": "Si la TSH está apenas alta y la T4 libre es normal, puede que no necesites medicamento de inmediato [5].",
+      "fuente": 5,
+      "cita": "If you have only a slightly elevated TSH (mild or subclinical hypothyroidism), you may or may not require medication right away"
+    },
+    {
+      "texto": "Si la T4 libre ya bajó, se formula levotiroxina, casi siempre de por vida [5].",
+      "fuente": 5,
+      "cita": "Most people with hypothyroidism due to Hashimoto's thyroiditis will need lifelong treatment with thyroid hormone replacement (levothyroxine)"
+    },
+    {
+      "texto": "Si estás embarazada o buscas estarlo, una TSH alta es distinta: consulta ya. El examen se repite en unas 3 semanas y a veces se trata [13][3].",
+      "fuente": 13,
+      "cita": "For SCH, repeat testing within 3 weeks is required before treatment start"
+    },
+    {
+      "texto": "Si estás embarazada o buscas estarlo, una TSH alta es distinta: consulta ya. El examen se repite en unas 3 semanas y a veces se trata [13][3].",
+      "fuente": 3,
+      "cita": "Levothyroxine therapy may be considered for persistent subclinical hypothyroidism prior to pregnancy or during the first trimester of pregnancy"
+    },
+    {
+      "texto": "Sin tratamiento, se mide la TSH una o dos veces al año [5].",
+      "fuente": 5,
+      "cita": "You may have your TSH level checked once or twice per year to see if you are developing clinical hypothyroidism"
+    },
+    {
+      "texto": "En adultos, los anticuerpos no se repiten [1].",
+      "fuente": 1,
+      "cita": "Consider measuring thyroid peroxidase antibodies (TPOAbs) for adults with TSH levels above the reference range, but do not repeat TPOAbs testing"
+    },
+    {
+      "texto": "Tampoco en el embarazo se usan para decidir el tratamiento si la tiroides está normal [3].",
+      "fuente": 3,
+      "cita": "it is no longer used for treatment decisions in patients who have normal thyroid function or subclinical hypothyroidism"
+    },
+    {
+      "texto": "Avisa antes de tu control si aparecen síntomas de hipotiroidismo [6].",
+      "fuente": 6,
+      "cita": "Contact your provider if you develop symptoms of chronic thyroiditis or hypothyroidism"
+    },
+    {
+      "texto": "Llama a la línea 123 si alguien con hipotiroidismo está muy confundido o no despierta. El hipotiroidismo grave sin tratar puede llevar al coma [6].",
+      "fuente": 6,
+      "cita": "Severe untreated hypothyroidism can lead to a change in consciousness, coma, and death"
+    },
+    {
+      "texto": "Consulta pronto si el cuello crece rápido, te cuesta tragar o tienes la voz ronca [1].",
+      "fuente": 1,
+      "cita": "red flag symptoms to look out for (for example, shortness of breath, rapid growth of nodules, hoarse voice, swallowing difficulties)"
+    },
+    {
+      "texto": "En casos raros puede aparecer un cáncer o un linfoma de tiroides [6].",
+      "fuente": 6,
+      "cita": "In rare cases, thyroid cancer… thyroid lymphoma may develop"
+    },
+    {
+      "texto": "Si te cuesta respirar, ve a urgencias o llama a la línea 123 [1].",
+      "fuente": 1,
+      "cita": "red flag symptoms to look out for (for example, shortness of breath, rapid growth of nodules, hoarse voice, swallowing difficulties)"
+    },
+    {
+      "texto": "Llama el mismo día si la prueba de embarazo sale positiva. En los primeros 3 meses, el bebé depende de tu hormona [3].",
+      "fuente": 3,
+      "cita": "During the 1st trimester, all the thyroid hormone that the baby gets comes from the mother"
+    },
+    {
+      "texto": "Dejar el gluten antes de hacerse el examen de celiaquía: el resultado deja de ser confiable [2].",
+      "fuente": 2,
+      "cita": "any test is accurate only if a gluten-containing diet is eaten during the diagnostic process"
+    },
+    {
+      "texto": "Tomar yodo o algas marinas «para la tiroides»: pueden causar hipotiroidismo o empeorarlo [4].",
+      "fuente": 4,
+      "cita": "such as kelp, dulse, or other kinds of seaweed, and certain iodine-rich medicines—may cause hypothyroidism or make it worse"
+    },
+    {
+      "texto": "En Colombia la sal ya viene yodada [15].",
+      "fuente": 15,
+      "cita": "In Colombia, the recommendations and standards for the production and commercialization of iodized salt are fully complied with"
+    },
+    {
+      "texto": "El embarazo es la excepción: ahí se necesita más yodo, así que no dejes tu vitamina prenatal [16].",
+      "fuente": 16,
+      "cita": "Experts recommend taking a prenatal vitamin with 150 micrograms of iodine"
+    },
+    {
+      "texto": "Hoy no existe una recomendación específica de dieta o suplementos para esta enfermedad [4].",
+      "fuente": 4,
+      "cita": "may affect Hashimoto's disease.2 However, no specific guidance is currently available"
+    },
+    {
+      "texto": "En 3 ensayos con 110 personas no se vio un cambio claro en la TSH ni en la T4 libre, y la evidencia es muy incierta [9].",
+      "fuente": 9,
+      "cita": "Only three studies were meta-analyzed, comprising 110 participants … the evidence was very uncertain about the effect of GFD … The GFD decreased anti-Tg and increased the anti-TPO levels, both significantly. There were no significant results on fT3, fT4, and TSH"
+    },
+    {
+      "texto": "Otro análisis, con 87 personas, vio una baja pequeña de la TSH y una subida de la T4 libre [10].",
+      "fuente": 10,
+      "cita": "4 studies with a total of 87 patients … TSH showed a reduction with ES: -0.35 (95% CI: -0.64 to -0.05; p = 0.02 … FT4 showed an increase"
+    },
+    {
+      "texto": "No se recomienda para todos [10].",
+      "fuente": 10,
+      "cita": "current lines of evidence are not yet sufficient to recommend this dietary approach to all patients with a diagnosis of HT"
+    },
+    {
+      "texto": "Bajó los anti-TPO, y un poco la TSH en quienes no tomaban levotiroxina, pero no cambió la T4 libre [7].",
+      "fuente": 7,
+      "cita": "selenium supplementation decreased TSH in patients without THRT … decreased in patients with and without THRT … No significant changes were observed in fT4, T4, fT3, T3, TGAb, thyroid volume"
+    },
+    {
+      "texto": "No de rutina. En exceso causa caída del pelo y uñas quebradizas [8].",
+      "fuente": 8,
+      "cita": "The most common clinical signs of chronically high selenium intakes, or selenosis, are hair loss and nail brittleness or loss"
+    },
+    {
+      "texto": "Con Hashimoto puedes ser más sensible a sus efectos dañinos [4].",
+      "fuente": 4,
+      "cita": "you may be sensitive to harmful side effects from iodine"
+    },
+    {
+      "texto": "Que baje un anticuerpo no significa que te vayas a sentir mejor: en otra revisión, el selenio solo no cambió la TSH ni la calidad de vida [8].",
+      "fuente": 8,
+      "cita": "did not affect TSH levels, thyroid echogenicity (ultrasound, a measure of hypothyroidism), or health-related quality of life"
+    },
+    {
+      "texto": "Hashimoto es más frecuente en personas con celiaquía, lupus, artritis reumatoide, síndrome de Sjögren o diabetes tipo 1 [4].",
+      "fuente": 4,
+      "cita": "You are more likely to develop Hashimoto's disease if you have other autoimmune disorders, including4 celiac disease"
+    },
+    {
+      "texto": "En casos raros se asocia con falla de las glándulas suprarrenales [6].",
+      "fuente": 6,
+      "cita": "In rare cases, the disease may be related to other hormone problems caused by the immune system. It can occur with poor adrenal function and type 1 diabetes"
+    },
+    {
+      "texto": "Cerca de 1 de cada 62 personas con enfermedad autoinmune de la tiroides tiene celiaquía confirmada [11].",
+      "fuente": 11,
+      "cita": "About 1/62 patients with ATD have biopsy-verified CD"
+    },
+    {
+      "texto": "La guía NICE pide ofrecer el examen de sangre al diagnosticar la tiroides, aunque no haya síntomas digestivos [2].",
+      "fuente": 2,
+      "cita": "Offer serological testing for coeliac disease to: people with any of the following … autoimmune thyroid disease, at diagnosis"
+    },
+    {
+      "texto": "Si tienes celiaquía, dejar el gluten puede reducir la dosis de levotiroxina que necesitas: pide un control de TSH [14].",
+      "fuente": 14,
+      "cita": "an increase of 49% in LT4 requirement, was described that was fully reversed by adherence to a gluten-free diet"
+    },
+    {
+      "texto": "Si tomas levotiroxina, no la suspendas [16].",
+      "fuente": 16,
+      "cita": "Levothyroxine is safe for your baby and especially important until your baby can make his or her own thyroid hormone"
+    },
+    {
+      "texto": "Lo probable es que necesites más dosis [3].",
+      "fuente": 3,
+      "cita": "Most individuals on levothyroxine for overt hypothyroidism will require an increase in the dose"
+    },
+    {
+      "texto": "Si solo tienes anticuerpos y tu tiroides funciona bien, no se recomienda tomar levotiroxina [13].",
+      "fuente": 13,
+      "cita": "thyroxine supplementation is not recommended in euthyroid women with positive thyroid peroxidase antibodies (TPOAb)"
+    },
+    {
+      "texto": "En un ensayo con 952 mujeres con anticuerpos y antecedente de pérdidas o infertilidad, no aumentó los nacimientos frente a placebo [12].",
+      "fuente": 12,
+      "cita": "We randomly assigned 952 women … did not result in a higher rate of live births than placebo"
+    },
+    {
+      "texto": "En un ensayo con 952 mujeres con anticuerpos y antecedente de pérdidas o infertilidad, no aumentó los nacimientos frente a placebo [12].",
+      "fuente": 12,
+      "cita": "euthyroid women who had thyroid peroxidase antibodies and a history of miscarriage or infertility"
+    },
+    {
+      "texto": "Lo que sí se hace es medir la tiroides cada 3 a 6 meses mientras buscas embarazo: entre 7 y 9 de cada 100 desarrollan hipotiroidismo antes o después de concebir [13].",
+      "fuente": 13,
+      "cita": "As there is a 7–9% risk of developing overt or subclinical hypothyroidism before or after conception in these women, TFTs should be monitored every 3–6 months preconception"
+    },
+    {
+      "texto": "Cuando la prueba salga positiva, pide el examen de tiroides de una vez, aunque te sientas bien [13].",
+      "fuente": 13,
+      "cita": "Thyroid antibody positivity seems to be the strongest risk factor and warrants TFTs upon pregnancy confirmation"
+    },
+    {
+      "texto": "No tomes selenio por tu cuenta en el embarazo [8].",
+      "fuente": 8,
+      "cita": "issued a weak recommendation against the use of selenium supplementation for pregnant women who are TPOAb positive"
+    },
+    {
+      "texto": "Después del parto, hasta la mitad de quienes tenían anticuerpos en el primer trimestre desarrolla una tiroiditis [8].",
+      "fuente": 8,
+      "cita": "Up to 50% of pregnant women who are TPOAb or TgAb positive in the first trimester will develop postpartum thyroiditis"
+    },
+    {
+      "texto": "Cuéntale pronto a tu médico si tienes palpitaciones, mucho cansancio o tristeza [16].",
+      "fuente": 16,
+      "cita": "If these symptoms occur in the first few months after your baby is born or you develop postpartum depression, talk with your doctor as soon as possible"
+    },
+    {
+      "texto": "Si llega el hipotiroidismo, se puede tratar reponiendo la hormona [6].",
+      "fuente": 6,
+      "cita": "If it does slowly progress to thyroid hormone deficiency (hypothyroidism), it can be treated with hormone replacement therapy"
+    },
+    {
+      "texto": "Es frecuente: la mayoría de las personas con Hashimoto lo desarrolla [4].",
+      "fuente": 4,
+      "cita": "Most people with Hashimoto's disease develop hypothyroidism"
+    },
+    {
+      "texto": "Puede tardar años [6].",
+      "fuente": 6,
+      "cita": "The disease stays stable for years"
+    },
+    {
+      "texto": "Ni siquiera hace falta volver a medirlos [5].",
+      "fuente": 5,
+      "cita": "Repeating and monitoring your thyroid antibody levels is not needed"
+    },
+    {
+      "texto": "Solo si un especialista confirma que tienes celiaquía. No lo quites antes, aunque el examen de sangre salga positivo [2].",
+      "fuente": 2,
+      "cita": "advise the person not to start a gluten-free diet until diagnosis is confirmed by a specialist, even if the results of a serological test are positive"
+    },
+    {
+      "texto": "Para que el examen sirva, come gluten en más de una comida al día durante al menos 6 semanas antes [2].",
+      "fuente": 2,
+      "cita": "eat some gluten in more than 1 meal every day for at least 6 weeks before testing"
+    },
+    {
+      "texto": "Es una enfermedad que suele repetirse en familias y puede aparecer a cualquier edad, también en niños [5].",
+      "fuente": 5,
+      "cita": "Hashimoto's thyroiditis often runs in families. It occurs most commonly in women, but it can also affect men. It is more common as you get older but can occur at any age, including in children"
+    },
+    {
+      "texto": "Cuéntaselo a su pediatra, sobre todo si están creciendo más despacio [5].",
+      "fuente": 5,
+      "cita": "irregular or heavy menstrual periods Slower increase in height in children"
+    }
+  ],
+  "discrepancias": [
+    "Embarazo y dosis: la página no dice que la persona suba la dosis sola; dice que llame el mismo día de la prueba positiva y que lo acuerde antes. RCOG 2025 y ATA 2026 sí recomiendan que la mujer la aumente por su cuenta entre 20 y 30 % (editorial PMC13542375). Karla decide si se publica.",
+    "Gluten sin celiaquía: el metaanálisis de 2023 (4 estudios, 87 personas) vio una baja pequeña de la TSH y una subida de la T4 libre; el de 2025 (3 ensayos, 110 personas) no vio cambios en TSH, T4 ni T3, el anti-Tg bajó y el anti-TPO subió, con evidencia muy incierta. La página cuenta los dos. El de 2023 concluye que no alcanza para recomendarla a todos.",
+    "Selenio: el metaanálisis de 2024 (35 estudios) encontró menos TSH en quienes no tomaban levotiroxina y menos anti-TPO con y sin ella; la ODS de los NIH cita otra revisión que no vio cambios en TSH ni en calidad de vida y concluye que la evidencia no apoya usarlo. Se escribió: no de rutina.",
+    "Selenio en el embarazo: la recomendación en contra que cita la ODS es de la guía ATA 2017, débil y ya reemplazada. El verificador no abre el texto completo de la ATA 2026; una copia de la Universidad de California (https://escholarship.org/uc/item/0pw091c0) dice que no se ofrezca (condicional). En la página solo se dice no tomarlo por cuenta propia.",
+    "Levotiroxina en embarazadas con anti-TPO y tiroides normal: un metaanálisis de 2025 (PMID 41341943) encontró menos pérdidas del embarazo, y más nacimientos solo en quienes tenían pérdidas recurrentes (RR 1,21; IC 1,03-1,42). ATA 2026 y el ensayo TABLET no la recomiendan. Se siguió la guía; Karla debe verlo.",
+    "Celiaquía: NICE pide ofrecer el examen a todos al diagnóstico; no se encontró una guía colombiana que diga lo mismo. Karla decide si mantiene el tono.",
+    "ATA 2026: en la página solo se cita el resumen de la propia ATA y el editorial que la compara con la del RCOG (2025), encargado y sin revisión externa por pares.",
+    "Recurso descargable «Guía rápida de alimentación antiinflamatoria»: su nombre contradice la página, que no recomienda una dieta específica. No se cambió porque es el nombre del recurso. Karla decide si se renombra o se retira de aquí. Lo mismo con la guía «Aprende a Comer con un Enfoque Antiinflamatorio», que se enlaza al final.",
+    "Recurso «Diario de síntomas y factores desencadenantes»: la página no afirma que haya desencadenantes que la persona pueda evitar. Karla decide si se renombra."
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "slug": "hipotiroidismo",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "guia",
+      "anio": 2023,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations"
+    },
+    {
+      "id": 2,
+      "tipo": "guia",
+      "anio": 2025,
+      "organismo": "ETA",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12323320/"
+    },
+    {
+      "id": 3,
+      "tipo": "guia",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://thyroid.org/patient-thyroid-information/ct-for-patients/november-2026/vol-19-issue-11-p-3-4"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NLM",
+      "url": "https://medlineplus.gov/ency/article/000353.htm"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "NLM",
+      "url": "https://medlineplus.gov/druginfo/meds/a682461.html"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/hyperthyroidism/"
+    },
+    {
+      "id": 8,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/thyroid-and-weight/"
+    },
+    {
+      "id": 9,
+      "tipo": "ficha-tecnica",
+      "anio": 2024,
+      "organismo": "AEMPS",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html"
+    },
+    {
+      "id": 10,
+      "tipo": "revision-sistematica",
+      "anio": 2018,
+      "organismo": "JAMA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30285179/"
+    },
+    {
+      "id": 11,
+      "tipo": "agencia",
+      "anio": 2017,
+      "organismo": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/pregnancy-thyroid-disease"
+    },
+    {
+      "id": 12,
+      "tipo": "revision",
+      "anio": 2019,
+      "organismo": "Universidad del Cauca",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31061736/"
+    },
+    {
+      "id": 13,
+      "tipo": "revision",
+      "anio": 2026,
+      "organismo": "Case Rep Womens Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13542375/"
+    },
+    {
+      "id": 14,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/thyroid-hormone-treatment/"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "El hipotiroidismo es la falta de hormona tiroidea: la tiroides no produce la que tu cuerpo necesita [4].",
+      "fuente": 4,
+      "cita": "is when the thyroid gland doesn't make enough thyroid hormones to meet your body's needs"
+    },
+    {
+      "texto": "No se diagnostica solo por los síntomas [4].",
+      "fuente": 4,
+      "cita": "A hypothyroidism diagnosis can't be based on symptoms alone because many of its symptoms are the same as those of other diseases"
+    },
+    {
+      "texto": "Se confirma con una muestra de sangre: TSH y, si sale alta, T4 libre [1].",
+      "fuente": 1,
+      "cita": "if the TSH is above the reference range, measure free thyroxine (FT4) in the same sample"
+    },
+    {
+      "texto": "El tratamiento de primera elección es la levotiroxina [1].",
+      "fuente": 1,
+      "cita": "Offer levothyroxine as first-line treatment for adults, children and young people with primary hypothyroidism"
+    },
+    {
+      "texto": "La mayoría la toma de por vida [5].",
+      "fuente": 5,
+      "cita": "Most people with an underactive thyroid will need to take this medicine for life"
+    },
+    {
+      "texto": "Si la tomas y la prueba de embarazo sale positiva, no la suspendas y llama a tu médico ese mismo día: muchas mujeres necesitan más dosis [4].",
+      "fuente": 4,
+      "cita": "Many women taking thyroid hormone medicine need a higher dose during pregnancy, so contact your doctor right away if you find out you're pregnant"
+    },
+    {
+      "texto": "Cuando faltan, muchas funciones del cuerpo se vuelven más lentas [4].",
+      "fuente": 4,
+      "cita": "many of your body's functions slow down"
+    },
+    {
+      "texto": "La hipófisis, una glándula de la cabeza, lo nota y sube la TSH para pedirle más hormona a la tiroides [7].",
+      "fuente": 7,
+      "cita": "A higher TSH level means that your pituitary gland wants your thyroid gland to make more thyroid hormone"
+    },
+    {
+      "texto": "Tiroiditis de Hashimoto, una enfermedad autoinmune. Es la causa más común [4].",
+      "fuente": 4,
+      "cita": "Hashimoto's disease, an autoimmune disorder, is the most common cause of hypothyroidism"
+    },
+    {
+      "texto": "Cirugía. Si te quitan toda la tiroides, siempre aparece [4].",
+      "fuente": 4,
+      "cita": "Removing the entire thyroid always results in hypothyroidism"
+    },
+    {
+      "texto": "Yodo radiactivo. Después de recibirlo, lo probable es que aparezca con el tiempo [4].",
+      "fuente": 4,
+      "cita": "If you receive radioactive iodine treatment, you probably will eventually develop hypothyroidism"
+    },
+    {
+      "texto": "Algunos medicamentos, como el litio y la amiodarona [5].",
+      "fuente": 5,
+      "cita": "Certain medicines, such as lithium and amiodarone"
+    },
+    {
+      "texto": "Con menos frecuencia, exceso o falta de yodo, o un problema de la hipófisis [4].",
+      "fuente": 4,
+      "cita": "Less often, hypothyroidism is caused by too much or too little iodine in the diet or by disorders of the pituitary gland or hypothalamus"
+    },
+    {
+      "texto": "También se puede nacer con él [4].",
+      "fuente": 4,
+      "cita": "congenital hypothyroidism, or hypothyroidism that is present at birth"
+    },
+    {
+      "texto": "Cansancio, aumento de peso y poca tolerancia al frío [4].",
+      "fuente": 4,
+      "cita": "fatigue weight gain trouble tolerating cold"
+    },
+    {
+      "texto": "Dolor en músculos y articulaciones y piel seca [4].",
+      "fuente": 4,
+      "cita": "joint and muscle pain dry skin or dry, thinning hair"
+    },
+    {
+      "texto": "Caída del pelo y uñas quebradizas [5].",
+      "fuente": 5,
+      "cita": "Hair loss and thin, brittle hair or fingernails"
+    },
+    {
+      "texto": "Estreñimiento [5].",
+      "fuente": 5,
+      "cita": "Hard stools or constipation"
+    },
+    {
+      "texto": "Menstruaciones abundantes o irregulares, o dificultad para quedar embarazada [4].",
+      "fuente": 4,
+      "cita": "heavy or irregular menstrual periods or fertility problems"
+    },
+    {
+      "texto": "Pulso lento y depresión [4].",
+      "fuente": 4,
+      "cita": "slowed heart rate depression"
+    },
+    {
+      "texto": "A veces no notas nada durante meses o años, porque avanza despacio [4].",
+      "fuente": 4,
+      "cita": "Because hypothyroidism develops slowly, you may not notice symptoms of the disease for months or even years"
+    },
+    {
+      "texto": "En adultos se empieza por la TSH. Si está alta, en la misma muestra se mide la T4 libre [1].",
+      "fuente": 1,
+      "cita": "if the TSH is above the reference range, measure free thyroxine (FT4) in the same sample"
+    },
+    {
+      "texto": "En niños, o si se sospecha un problema de la hipófisis, se miden las dos desde el comienzo [1].",
+      "fuente": 1,
+      "cita": "Consider measuring both TSH and FT4 for: adults when secondary thyroid dysfunction (pituitary disease) is suspected children and young people"
+    },
+    {
+      "texto": "Los anticuerpos TPO ayudan a saber si la causa es autoinmune; en adultos no hace falta repetirlos [1].",
+      "fuente": 1,
+      "cita": "Consider measuring thyroid peroxidase antibodies (TPOAbs) for adults with TSH levels above the reference range, but do not repeat TPOAbs testing"
+    },
+    {
+      "texto": "Avisa si tomas biotina, un suplemento para pelo y uñas, porque puede alterar el resultado [1].",
+      "fuente": 1,
+      "cita": "a high consumption of biotin from dietary supplements may lead to falsely high or low test results"
+    },
+    {
+      "texto": "Suspéndela al menos 2 días antes del examen [14].",
+      "fuente": 14,
+      "cita": "it is recommended to stop taking biotin containing supplements for 2-3 days prior to thyroid blood tests"
+    },
+    {
+      "texto": "Se toma en ayunas: al menos 30 minutos antes de comer, e idealmente 60 minutos antes del desayuno, o al acostarte, 3 horas o más después de la cena [2].",
+      "fuente": 2,
+      "cita": "The interval between drug and food or drink intake must be not less than 30 min in any case … either 60 min before breakfast or at bedtime (3 or more hours after the evening meal)"
+    },
+    {
+      "texto": "Si tienes 65 años o más, o una enfermedad del corazón, se empieza con una dosis baja y se sube poco a poco: cuéntalo antes de empezar [1][5].",
+      "fuente": 1,
+      "cita": "with titration for adults aged 65 and over and adults with a history of cardiovascular disease"
+    },
+    {
+      "texto": "Si tienes 65 años o más, o una enfermedad del corazón, se empieza con una dosis baja y se sube poco a poco: cuéntalo antes de empezar [1][5].",
+      "fuente": 5,
+      "cita": "If you have heart disease or you are older, your provider may start you on a very small dose"
+    },
+    {
+      "texto": "La T3 (liotironina) no se ofrece de rutina y el extracto natural de tiroides no se recomienda: no hay pruebas suficientes de que sean mejores, y sus riesgos a largo plazo no se conocen bien [1].",
+      "fuente": 1,
+      "cita": "Do not routinely offer liothyronine for primary hypothyroidism … Do not offer natural thyroid extract for primary hypothyroidism because there is not enough evidence that it offers benefits over levothyroxine, and its long-term adverse effects are uncertain"
+    },
+    {
+      "texto": "El primer control de sangre suele ser entre 6 y 8 semanas después de empezar, y cada cambio de dosis lleva otro [4].",
+      "fuente": 4,
+      "cita": "blood test about 6 to 8 weeks after you begin taking the medicine … Each time your dose is adjusted, you'll have another blood test"
+    },
+    {
+      "texto": "En adultos, la TSH se puede medir cada 3 meses hasta que se estabilice, y después una vez al año [1].",
+      "fuente": 1,
+      "cita": "consider measuring TSH every 3 months until the level has stabilised (2 similar measurements within the reference range 3 months apart), and then once a year"
+    },
+    {
+      "texto": "Los síntomas pueden tardar semanas o meses en mejorar [1].",
+      "fuente": 1,
+      "cita": "Symptoms may lag behind treatment changes for several weeks to months"
+    },
+    {
+      "texto": "Llama a la línea 123 si alguien con hipotiroidismo está confundido, no responde, respira muy poco o tiene el cuerpo frío [5].",
+      "fuente": 5,
+      "cita": "Below normal body temperature Decreased breathing Low systolic blood pressure Low blood sugar Unresponsiveness Changes in mood and consciousness"
+    },
+    {
+      "texto": "Puede ser un coma mixedematoso, una emergencia que se trata en el hospital [5].",
+      "fuente": 5,
+      "cita": "Myxedema crisis is a medical emergency that must be treated in the hospital"
+    },
+    {
+      "texto": "Ese cuadro es raro. Lo puede desencadenar una infección, el frío intenso, algunos medicamentos o dejar la levotiroxina [5][4].",
+      "fuente": 5,
+      "cita": "infection, illness, exposure to cold, or certain medicines … failure to take a prescribed thyroid hormone consistently or correctly"
+    },
+    {
+      "texto": "Ese cuadro es raro. Lo puede desencadenar una infección, el frío intenso, algunos medicamentos o dejar la levotiroxina [5][4].",
+      "fuente": 4,
+      "cita": "Rarely, severe untreated hypothyroidism may lead to myxedema coma"
+    },
+    {
+      "texto": "Dolor en el pecho, falta de aire o latido muy rápido o irregular mientras tomas levotiroxina: ve a urgencias o llama a la línea 123 [6].",
+      "fuente": 6,
+      "cita": "chest pain, rapid or irregular heartbeat or pulse, uncontrollable shaking of a part of the body … shortness of breath, or excessive sweating … those listed in the IMPORTANT WARNING section, call your doctor immediately or get emergency medical treatment"
+    },
+    {
+      "texto": "Con palpitaciones leves o temblor, llama a tu médico el mismo día [6].",
+      "fuente": 6,
+      "cita": "chest pain, rapid or irregular heartbeat or pulse, uncontrollable shaking of a part of the body … shortness of breath, or excessive sweating … those listed in the IMPORTANT WARNING section, call your doctor immediately or get emergency medical treatment"
+    },
+    {
+      "texto": "Dejar la pastilla porque ya te sientes bien [5].",
+      "fuente": 5,
+      "cita": "Do not stop taking the medicine, even when you feel better"
+    },
+    {
+      "texto": "Tomarla con hierro, calcio, multivitamínicos o antiácidos con aluminio o magnesio. Sepáralos al menos 4 horas [5][2].",
+      "fuente": 5,
+      "cita": "Wait at least 4 hours after taking thyroid hormone before you take fiber supplements, calcium, iron, multivitamins, aluminum hydroxide antacids"
+    },
+    {
+      "texto": "Tomarla con hierro, calcio, multivitamínicos o antiácidos con aluminio o magnesio. Sepáralos al menos 4 horas [5][2].",
+      "fuente": 2,
+      "cita": "Magnesium hydroxide Mg++ binding LT4 at pH 7 (intestinal level) Take LT4 at least 4 h before"
+    },
+    {
+      "texto": "Subir la dosis para adelgazar. No es para eso [6].",
+      "fuente": 6,
+      "cita": "should not be used alone or along with other treatments to treat obesity or cause weight loss"
+    },
+    {
+      "texto": "El exceso puede causar una arritmia (fibrilación auricular) u osteoporosis [4].",
+      "fuente": 4,
+      "cita": "Taking too much thyroid hormone medicine can cause serious problems, such as atrial fibrillation or osteoporosis"
+    },
+    {
+      "texto": "Cambiar de marca por tu cuenta. Si el cambio es inevitable, se miden TSH y T4 libre a las 6 semanas [2].",
+      "fuente": 2,
+      "cita": "the current treatment should be maintained on the same brand or preparation of levothyroxine. Should any change be necessary and in consideration of the clinical situation, a measurement of FT4 and TSH after 6 weeks is advised"
+    },
+    {
+      "texto": "Tomar yodo o algas marinas por tu cuenta: pueden empeorar el hipotiroidismo [4].",
+      "fuente": 4,
+      "cita": "such as kelp, dulse, or other kinds of seaweed—may cause or worsen hypothyroidism"
+    },
+    {
+      "texto": "La sal en Colombia ya viene yodada [12].",
+      "fuente": 12,
+      "cita": "In Colombia, the recommendations and standards for the production and commercialization of iodized salt are fully complied with"
+    },
+    {
+      "texto": "El embarazo es la excepción: ahí se necesita más yodo [4].",
+      "fuente": 4,
+      "cita": "If you are pregnant, you need more iodine because the baby gets iodine from your diet"
+    },
+    {
+      "texto": "En el embarazo el rango es otro [13].",
+      "fuente": 13,
+      "cita": "It is advised to use laboratory and trimester-specific TSH and fT4 reference ranges, where available"
+    },
+    {
+      "texto": "En mayores de 70 años que ya toman levotiroxina se acepta un rango de TSH más amplio [2].",
+      "fuente": 2,
+      "cita": "A more relaxed TSH reference interval should be adopted in older people (over age 70) with LT4-treated hypothyroidism"
+    },
+    {
+      "texto": "Hipotiroidismo claro. Se trata con levotiroxina [3].",
+      "fuente": 3,
+      "cita": "overt hypothyroidism (high TSH and low FT4) clearly requires treatment with levothyroxine"
+    },
+    {
+      "texto": "Hipotiroidismo subclínico. En adultos, se trata según cuánto suba la TSH, la edad y los síntomas [1].",
+      "fuente": 1,
+      "cita": "Subclinical hypothyroidism TSH levels above the reference range, with FT4 within the reference range … Consider a 6-month trial of levothyroxine for adults under 65 with subclinical hypothyroidism who have: a TSH above the reference range but lower than 10 mlU/litre on 2 separate occasions 3 months apart, and symptoms of hypothyroidism"
+    },
+    {
+      "texto": "Puede ser un problema de la hipófisis. Consulta pronto [1].",
+      "fuente": 1,
+      "cita": "Consider measuring both TSH and FT4 for: adults when secondary thyroid dysfunction (pituitary disease) is suspected"
+    },
+    {
+      "texto": "Sobra hormona. Puede ser hipertiroidismo [7].",
+      "fuente": 7,
+      "cita": "Lab test results in hyperthyroidism usually show high T4 and/or T3 and low TSH"
+    },
+    {
+      "texto": "Si tomas levotiroxina, puede ser una dosis demasiado alta [1].",
+      "fuente": 1,
+      "cita": "avoid using doses that cause TSH suppression or thyrotoxicosis"
+    },
+    {
+      "texto": "Si estás embarazada o buscas estarlo y tu TSH salió alta, pide cita ya, sin esperar los plazos de abajo. El examen se repite en unas 3 semanas y a veces se trata [13][3].",
+      "fuente": 13,
+      "cita": "For SCH, repeat testing within 3 weeks is required before treatment start"
+    },
+    {
+      "texto": "Si estás embarazada o buscas estarlo y tu TSH salió alta, pide cita ya, sin esperar los plazos de abajo. El examen se repite en unas 3 semanas y a veces se trata [13][3].",
+      "fuente": 3,
+      "cita": "Levothyroxine therapy may be considered for persistent subclinical hypothyroidism prior to pregnancy or during the first trimester of pregnancy"
+    },
+    {
+      "texto": "En niños los límites también son otros [1].",
+      "fuente": 1,
+      "cita": "Consider levothyroxine for children aged 2 years and over and young people with subclinical hypothyroidism who have: a TSH level of 20 mlU/litre or higher"
+    },
+    {
+      "texto": "En los demás adultos se considera tratar cuando la TSH está en 10 o más en dos exámenes separados por 3 meses [1].",
+      "fuente": 1,
+      "cita": "Consider levothyroxine for adults with subclinical hypothyroidism who have a TSH of 10 mlU/litre or higher on 2 separate occasions 3 months apart"
+    },
+    {
+      "texto": "Si las dos veces está alta, pero por debajo de 10, en menores de 65 años con síntomas se puede hacer una prueba de 6 meses [1].",
+      "fuente": 1,
+      "cita": "Consider a 6-month trial of levothyroxine for adults under 65 with subclinical hypothyroidism who have: a TSH above the reference range but lower than 10 mlU/litre on 2 separate occasions 3 months apart, and symptoms of hypothyroidism"
+    },
+    {
+      "texto": "Si la TSH se normaliza y sigues igual, se considera suspenderla [1].",
+      "fuente": 1,
+      "cita": "If symptoms persist when serum TSH is within the reference range, consider stopping levothyroxine"
+    },
+    {
+      "texto": "Tratar a todos no ayuda: en 21 estudios con adultos no embarazadas, la hormona no mejoró ni la calidad de vida ni los síntomas [10].",
+      "fuente": 10,
+      "cita": "21 of 3088 initially identified publications met the inclusion criteria … Among nonpregnant adults with subclinical hypothyroidism, the use of thyroid hormone therapy was not associated with improvements in general quality of life or thyroid-related symptoms"
+    },
+    {
+      "texto": "En los primeros 3 meses el bebé depende de tu hormona tiroidea [11].",
+      "fuente": 11,
+      "cita": "During the first trimester—the first 3 months of pregnancy—your baby depends on your supply of thyroid hormone"
+    },
+    {
+      "texto": "Sin tratar, el hipotiroidismo puede causar pérdida del embarazo o preeclampsia y afectar el desarrollo del cerebro del bebé [11].",
+      "fuente": 11,
+      "cita": "Untreated hypothyroidism during pregnancy can lead to preeclampsia—a dangerous rise in blood pressure in late pregnancy anemia miscarriage … can cause low IQ and problems with normal development"
+    },
+    {
+      "texto": "No suspendas la levotiroxina ni tu vitamina prenatal [9][11].",
+      "fuente": 9,
+      "cita": "El tratamiento con levotiroxina debe continuarse durante el embarazo"
+    },
+    {
+      "texto": "No suspendas la levotiroxina ni tu vitamina prenatal [9][11].",
+      "fuente": 11,
+      "cita": "Experts recommend taking a prenatal vitamin with 150 micrograms of iodine"
+    },
+    {
+      "texto": "Si la prenatal trae hierro o calcio, tómala al menos 4 horas después de la levotiroxina [5].",
+      "fuente": 5,
+      "cita": "Wait at least 4 hours after taking thyroid hormone before you take fiber supplements, calcium, iron, multivitamins, aluminum hydroxide antacids"
+    },
+    {
+      "texto": "Si tomas T3 o extracto de tiroides, avisa antes de buscar el embarazo: se recomienda cambiar a levotiroxina sola [3].",
+      "fuente": 3,
+      "cita": "Individuals using liothyronine (T3) or desiccated thyroid preparations … are recommended to switch to levothyroxine only"
+    },
+    {
+      "texto": "La mayoría de las mujeres que ya la tomaban necesita más dosis [3].",
+      "fuente": 3,
+      "cita": "Most individuals on levothyroxine for overt hypothyroidism will require an increase in the dose"
+    },
+    {
+      "texto": "La meta es una TSH dentro del rango normal. Se puede buscar por debajo de 2,5 para tener un margen de seguridad [3].",
+      "fuente": 3,
+      "cita": "The goal treatment target is a TSH in the normal range; however a TSH less than 2.5 mU/L can be targeted to create a safety margin for remaining in the normal range during pregnancy"
+    },
+    {
+      "texto": "El control se repite cada 4 a 6 semanas en la primera mitad del embarazo y al menos una vez después de la semana 30 [11].",
+      "fuente": 11,
+      "cita": "test your thyroid hormone levels every 4 to 6 weeks for the first half of your pregnancy, and at least once after 30 weeks"
+    },
+    {
+      "texto": "Después del parto se puede volver a la dosis anterior, con un control a las 6 semanas [3].",
+      "fuente": 3,
+      "cita": "following delivery levothyroxine can be switched back to the prepregnancy dose and thyroid function checked after six weeks"
+    },
+    {
+      "texto": "Casi nunca: la levotiroxina lo controla, pero no lo cura [6].",
+      "fuente": 6,
+      "cita": "Levothyroxine controls hypothyroidism but does not cure it"
+    },
+    {
+      "texto": "Algunos casos son pasajeros, como el que aparece después del parto [11].",
+      "fuente": 11,
+      "cita": "Your hypothyroidism may last up to a year after your baby is born. However, in some women, hypothyroidism doesn't go away"
+    },
+    {
+      "texto": "Tómala cuando te acuerdes. Si ya casi toca la siguiente, salta la olvidada y nunca tomes doble [6].",
+      "fuente": 6,
+      "cita": "Take the missed dose as soon as you remember it. However, if it is almost time for the next dose, skip the missed dose and continue your regular dosing schedule. Do not take a double dose to make up for a missed one"
+    },
+    {
+      "texto": "Por la tiroides, casi siempre poco: entre 2 y 5 kilos, y la mayor parte es agua y sal [8].",
+      "fuente": 8,
+      "cita": "Most of the weight gained is actually due to retaining salt and water. For most patients, about 5-10 pounds of weight gain may be related to the thyroid"
+    },
+    {
+      "texto": "Con la tiroides ya controlada, subes o bajas de peso igual que cualquier persona [8].",
+      "fuente": 8,
+      "cita": "the ability to gain or lose weight is the same as in patients who do not have thyroid problems"
+    },
+    {
+      "texto": "Puede haber otra causa, como otra enfermedad o el estado de ánimo [2].",
+      "fuente": 2,
+      "cita": "These complaints may be due to concomitant comorbidities, psychosocial factors"
+    },
+    {
+      "texto": "Con la TSH en la meta, los ajustes mínimos de dosis para sentirse mejor o bajar de peso no han mostrado utilidad [2].",
+      "fuente": 2,
+      "cita": "Once the target TSH is achieved, complicated regimens and minute adjustments of LT4 dose to improve quality of life or modulate body weight are not useful and not advised"
+    },
+    {
+      "texto": "Mejor no: deja pasar 1 hora entre la levotiroxina y el café [2].",
+      "fuente": 2,
+      "cita": "a 1 h break between coffee and LT4 intake is recommended to avoid any interaction"
+    },
+    {
+      "texto": "La soya, el calcio y la toronja también pueden reducir su absorción [2].",
+      "fuente": 2,
+      "cita": "Some types of foods and dietary supplements have been reported to reduce LT4 absorption, including soy, coffee, calcium, and grapefruit"
+    },
+    {
+      "texto": "Sí. El tratamiento debe continuar durante la lactancia [9][11].",
+      "fuente": 9,
+      "cita": "El tratamiento con levotiroxina debe continuarse durante el embarazo y en particular durante la lactancia"
+    },
+    {
+      "texto": "Sí. El tratamiento debe continuar durante la lactancia [9][11].",
+      "fuente": 11,
+      "cita": "so it's safe to take while you're breastfeeding"
+    }
+  ],
+  "discrepancias": [
+    "Embarazo y dosis: la página no dice que la persona suba la dosis sola; dice que llame el mismo día de la prueba positiva y que lo acuerde antes. RCOG 2025 y ATA 2026 sí recomiendan que la mujer la aumente por su cuenta entre 20 y 30 % (editorial PMC13542375). En el texto completo de la ATA 2026 (copia de la Universidad de California, https://escholarship.org/uc/item/0pw091c0) dice aumentar cerca del 25 % con la prueba positiva y avisa que puede quedar alta en algunas mujeres. También lo mencionan el NIDDK (2017) y la ATA para pacientes. Karla decide si se publica.",
+    "ATA 2026: el verificador no abre el texto completo. En la página solo se cita su resumen para pacientes y el editorial PMC13542375, encargado y sin revisión externa por pares.",
+    "Separación entre levotiroxina y hierro, calcio o antiácidos: la ficha técnica de Eutirox dice mínimo 2 horas; la guía ETA 2025 y MedlinePlus, 4 horas (ETA: 4-6 h para el calcio). Se escribió 4 horas.",
+    "Síntomas con TSH en meta: NICE NG145 permite ajustar más la dosis si persisten; ETA 2025 desaconseja los ajustes mínimos. Se siguió la más reciente.",
+    "Ayuno: la ficha técnica dice media hora antes del desayuno; ETA 2025 fija 30 minutos como mínimo y 60 como lo óptimo. Van las dos cifras.",
+    "Primer control: NIDDK dice 6-8 semanas; MedlinePlus, cada 2-3 meses al inicio; NICE, cada 3 meses. Se usó NIDDK para el primero y NICE para los siguientes.",
+    "Controles en el embarazo: NIDDK dice cada 4 a 6 semanas; ATA 2026 describe cada 4 semanas hasta la mitad del embarazo. Se dejó el dato del NIDDK, que el verificador sí abre.",
+    "Biotina: NICE pide preguntar por ella sin dar plazo; la ATA dice suspenderla 2 o 3 días antes. Se escribió «al menos 2 días».",
+    "La ficha de Eutirox contraindica empezar con insuficiencia suprarrenal sin tratar. No se puso en la página porque es decisión de quien formula; Karla decide si se añade."
+  ]
+}

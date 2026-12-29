@@ -1,0 +1,491 @@
+{
+  "slug": "nodulos-tiroideos",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "guia",
+      "anio": 2023,
+      "organismo": "ETA",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/"
+    },
+    {
+      "id": 2,
+      "tipo": "guia",
+      "anio": 2017,
+      "organismo": "ACR",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28372962/"
+    },
+    {
+      "id": 3,
+      "tipo": "revision",
+      "anio": 2026,
+      "organismo": "Cancers (Basel)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13257289/"
+    },
+    {
+      "id": 4,
+      "tipo": "guia",
+      "anio": 2023,
+      "organismo": "Sistema Bethesda",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37427847/"
+    },
+    {
+      "id": 5,
+      "tipo": "guia",
+      "anio": 2023,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations"
+    },
+    {
+      "id": 6,
+      "tipo": "cohorte",
+      "anio": 2015,
+      "organismo": "JAMA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25734734/"
+    },
+    {
+      "id": 7,
+      "tipo": "revision",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/thyroid-nodules/"
+    },
+    {
+      "id": 8,
+      "tipo": "guia",
+      "anio": 2023,
+      "organismo": "ATA",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10611977/"
+    },
+    {
+      "id": 9,
+      "tipo": "revision",
+      "anio": 2023,
+      "organismo": "Sisli Etfal Hastan Tip Bul",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10600596/"
+    },
+    {
+      "id": 10,
+      "tipo": "ficha-tecnica",
+      "anio": 2024,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "La mayoría de las veces un nódulo no es cáncer: más del 90 % de los nódulos tiroideos son benignos [7]",
+      "fuente": 7,
+      "cita": "Fortunately, over 90% of such nodules are benign."
+    },
+    {
+      "texto": "La ecografía ordena el riesgo con un sistema llamado TI-RADS; esa categoría y el tamaño del nódulo deciden si hace falta una biopsia [1]",
+      "fuente": 1,
+      "cita": "FNA indication should be based on the following size cut-offs: EU-TIRADS 5: >10 mm EU-TIRADS 4: >15 mm EU-TIRADS 3: >20 mm"
+    },
+    {
+      "texto": "La biopsia se informa en seis categorías, llamadas Bethesda [4]",
+      "fuente": 4,
+      "cita": "assignment of a single name for each of the 6 diagnostic categories"
+    },
+    {
+      "texto": "Un nódulo benigno que no molesta no necesita tratamiento, solo controles [1]",
+      "fuente": 1,
+      "cita": "Thus, most lesions are benign, asymptomatic, and do not warrant treatment."
+    },
+    {
+      "texto": "La cirugía se plantea si la biopsia es sospechosa o maligna, si el nódulo comprime el cuello o si mide 4 cm o más [1]",
+      "fuente": 1,
+      "cita": "Bethesda V and VI All nodules, regardless of EU-TIRADS class: recommend surgery … surgical treatment may be considered for nodules ≥4 cm … symptomatic nodules (airway or esophagus compression)"
+    },
+    {
+      "texto": "Un nódulo tiroideo es un crecimiento anormal de células que forma un bulto dentro de la tiroides [7]",
+      "fuente": 7,
+      "cita": "The term thyroid nodule refers to an abnormal growth of thyroid cells that forms a lump within the thyroid gland."
+    },
+    {
+      "texto": "Es muy común: hasta el 60 % de los adultos de la población general tiene uno o más [1]",
+      "fuente": 1,
+      "cita": "Up to 60% of adults in the general population harbor one or more thyroid nodules"
+    },
+    {
+      "texto": "Entre los nódulos encontrados en personas sin ninguna selección previa, del 1 % al 5 % son cáncer [1]",
+      "fuente": 1,
+      "cita": "the actual prevalence of cancer in unselected thyroid nodule populations generally ranges from 1 to 5%"
+    },
+    {
+      "texto": "En la mayoría de los casos no se conoce la causa [7]",
+      "fuente": 7,
+      "cita": "We do not know what causes most thyroid nodules"
+    },
+    {
+      "texto": "La [tiroiditis de Hashimoto](/enfermedades/hashimoto), que se asocia con más riesgo de tener nódulos [7]",
+      "fuente": 7,
+      "cita": "is associated with an increased risk of thyroid nodules"
+    },
+    {
+      "texto": "La falta de yodo en la alimentación [7]",
+      "fuente": 7,
+      "cita": "is also known to cause thyroid nodules"
+    },
+    {
+      "texto": "En una minoría, un cáncer de tiroides [7]",
+      "fuente": 7,
+      "cita": "a small proportion of thyroid nodules do contain thyroid cancer"
+    },
+    {
+      "texto": "Casi siempre ninguno: muchos aparecen en una imagen pedida por otro motivo [7]",
+      "fuente": 7,
+      "cita": "Most thyroid nodules do not cause symptoms. Often, thyroid nodules are discovered incidentally during a routine physical examination or on imaging tests"
+    },
+    {
+      "texto": "Un bulto en el cuello que notas al mirarte al espejo o al abotonarte la camisa [7]",
+      "fuente": 7,
+      "cita": "noticing a lump in their neck while looking in a mirror, buttoning their collar"
+    },
+    {
+      "texto": "Dificultad para tragar o respirar, si el nódulo es grande y comprime [7]",
+      "fuente": 7,
+      "cita": "it may cause difficulty with breathing, swallowing"
+    },
+    {
+      "texto": "Los del [hipertiroidismo](/enfermedades/hipertiroidismo), si el nódulo produce hormona de más [7]",
+      "fuente": 7,
+      "cita": "Thyroid nodules may produce excess amounts of thyroid hormone causing hyperthyroidism"
+    },
+    {
+      "texto": "Pide una cita pronto si el nódulo crece rápido, si tienes la voz ronca sin explicación o si cada vez te cuesta más tragar [5]",
+      "fuente": 5,
+      "cita": "red flag symptoms to look out for (for example, shortness of breath, rapid growth of nodules, hoarse voice, swallowing difficulties)"
+    },
+    {
+      "texto": "Consulta también si, además del nódulo, notas otro bulto en un lado del cuello: puede ser un ganglio, y la ecografía también los revisa [1]",
+      "fuente": 1,
+      "cita": "Investigate for the presence of suspicious lymph nodes."
+    },
+    {
+      "texto": "El estudio empieza con tus antecedentes y los de tu familia, el examen del cuello, un análisis de TSH y una ecografía [1]",
+      "fuente": 1,
+      "cita": "Initial evaluation should include personal and family history, physical evaluation, thyroid function testing, and neck US assessment"
+    },
+    {
+      "texto": "Si la TSH está baja, se pide una gammagrafía [1]",
+      "fuente": 1,
+      "cita": "Thyroid scintigraphy should be performed when serum TSH is subnormal"
+    },
+    {
+      "texto": "No se hace en el embarazo [10]",
+      "fuente": 10,
+      "cita": "la administración de sustancias radioactivas en las mujeres embarazadas está contraindicada"
+    },
+    {
+      "texto": "La gammagrafía muestra si el nódulo produce hormona de más, y los que lo hacen rara vez son malignos [1]",
+      "fuente": 1,
+      "cita": "hyperfunctioning nodules are rarely malignant"
+    },
+    {
+      "texto": "Una TSH normal no descarta nada: los análisis de tiroides suelen salir normales aunque haya un cáncer [7]",
+      "fuente": 7,
+      "cita": "Thyroid tests are most typically normal—even when cancer is present in a nodule."
+    },
+    {
+      "texto": "No se aconseja hacer ecografías de tiroides «por si acaso» a adultos sin síntomas [1]",
+      "fuente": 1,
+      "cita": "ultrasound (US) screening of asymptomatic adults is discouraged"
+    },
+    {
+      "texto": "Un nódulo benigno, con tiroides que funciona bien y sin molestias, no se trata [5]",
+      "fuente": 5,
+      "cita": "Do not offer treatment to adults with non-malignant thyroid enlargement, normal thyroid function and mild or no symptoms unless: they have breathing difficulty"
+    },
+    {
+      "texto": "Si es benigno pero comprime o molesta, se puede operar, encoger con calor (ablación) o vaciar si es un quiste [5]",
+      "fuente": 5,
+      "cita": "offer aspiration if it is causing compressive symptoms … consider the following if they have compressive symptoms relating to thyroid enlargement: surgery … percutaneous thermal ablation"
+    },
+    {
+      "texto": "Si la biopsia es sospechosa o maligna, se recomienda cirugía [1]",
+      "fuente": 1,
+      "cita": "Bethesda V and VI All nodules, regardless of EU-TIRADS class: recommend surgery"
+    },
+    {
+      "texto": "Si mide de 5 a 10 mm, sin ganglios sospechosos ni riesgo de que salga de la tiroides, también puede considerarse vigilarlo [1]",
+      "fuente": 1,
+      "cita": "Active surveillance and MIT may be considered in patients with 5-10 mm nodules, in the absence of suspicious lymph nodes or risk of extra-thyroidal extension"
+    },
+    {
+      "texto": "Tras una biopsia benigna, si el aspecto era de riesgo bajo o intermedio, la guía europea propone repetir la ecografía a los 3 a 5 años [1]",
+      "fuente": 1,
+      "cita": "Bethesda II EU-TIRADS 3 (>20 mm) and 4 (>15 mm): re-evaluate the nodule in 3–5 years"
+    },
+    {
+      "texto": "Si el aspecto era de alta sospecha (EU-TIRADS 5) o el nódulo crece de forma clara, se plantea repetir la biopsia aunque la primera fuera benigna [1]",
+      "fuente": 1,
+      "cita": "EU-TIRADS 5 (>10 mm): repeat FNA … Repeat FNA should be considered in case of … discrepancy between US risk score (i.e. high risk) and cytological findings (i.e. benign cytology), and significant nodule growth"
+    },
+    {
+      "texto": "Un nódulo de riesgo intermedio y pequeño, sin biopsia, se revisa al año; uno de alta sospecha y menor de 10 mm, cada 6 a 12 meses [1]",
+      "fuente": 1,
+      "cita": "EU-TIRADS 4 ( < 15 mm): Re-evaluate the nodule in 1 year … EU-TIRADS 5 ( < 10 mm):e Re-evaluate the nodule every 6–12 months"
+    },
+    {
+      "texto": "Si da síntomas y no se trató, se revisa antes de un año [1]",
+      "fuente": 1,
+      "cita": "symptomatic nodules not offered treatment, for whatever reason, should be re-evaluated within 1 year"
+    },
+    {
+      "texto": "No hay pruebas firmes sobre cuánto debe durar el seguimiento [1]",
+      "fuente": 1,
+      "cita": "There is no evidence for the length and modalities of follow-up and no consensus among the authors"
+    },
+    {
+      "texto": "Los sistemas TI-RADS se usan, precisamente, para evitar punciones innecesarias [1]",
+      "fuente": 1,
+      "cita": "As all TIRADS reduce the number of unnecessary FNAs"
+    },
+    {
+      "texto": "Tomar hormona tiroidea para encoger el nódulo: no está indicada si tu tiroides funciona bien [1]",
+      "fuente": 1,
+      "cita": "Thyroid hormone treatment is not indicated in euthyroid individuals with nodular thyroid disease"
+    },
+    {
+      "texto": "Tomar yodo o selenio para «disolverlo»: no están indicados si no te faltan [1]",
+      "fuente": 1,
+      "cita": "Iodine and/or selenium supplementation is not indicated unless individuals are deficient in these micronutrients"
+    },
+    {
+      "texto": "Se considera que creció si al menos dos medidas aumentan un 20 % o más, con un mínimo de 2 mm [1]",
+      "fuente": 1,
+      "cita": "An increase ≥20% in at least two nodule diameters with a minimum increase of 2 mm, or nodule volume increase >50%"
+    },
+    {
+      "texto": "TI-RADS clasifica el nódulo por su aspecto en la ecografía y orienta qué hacer [2]",
+      "fuente": 2,
+      "cita": "provide guidance regarding management of thyroid nodules on the basis of their ultrasound appearance"
+    },
+    {
+      "texto": "Hay varias versiones, como la del Colegio Americano de Radiología (ACR) y la europea (EU-TIRADS), y ninguna ha demostrado siempre ser mejor que otra [1]",
+      "fuente": 1,
+      "cita": "No system has consistently demonstrated superiority over another"
+    },
+    {
+      "texto": "Los tamaños cambian: en la del ACR, la biopsia se aconseja desde 25 mm en TR3, 15 mm en TR4 y 10 mm en TR5 [9]",
+      "fuente": 9,
+      "cita": "FNAB is recommended in TR3- mildly suspicious (3 points) nodule of ≥2.5 cm, TR4- moderately suspicious (4–6 points) nodule of ≥1.5 cm, and TR5-highly suspicious (≥7 points) nodule of ≥1 cm."
+    },
+    {
+      "texto": "Cerca de 0 % [1]",
+      "fuente": 1,
+      "cita": "EU-TIRADS 2: benign Pure cyst Entirely spongiform 0 1.4"
+    },
+    {
+      "texto": "No, salvo que se vaya a tratar [1]",
+      "fuente": 1,
+      "cita": "EU-TIRADS 2: benign Pure cyst Entirely spongiform 0 1.4 No, unless scheduled for treatment"
+    },
+    {
+      "texto": "2 a 4 % [1]",
+      "fuente": 1,
+      "cita": "EU-TIRADS 3: low risk Iso/hyperechoic No feature of high suspicion 2–4"
+    },
+    {
+      "texto": "Si mide más de 20 mm [1]",
+      "fuente": 1,
+      "cita": "EU-TIRADS 3: low risk Iso/hyperechoic No feature of high suspicion 2–4 3.5 If >20 mm"
+    },
+    {
+      "texto": "6 a 17 % [1]",
+      "fuente": 1,
+      "cita": "EU-TIRADS 4: intermediate risk Mildly hypoechoic No feature of high suspicion 6–17"
+    },
+    {
+      "texto": "Si mide más de 15 mm [1]",
+      "fuente": 1,
+      "cita": "EU-TIRADS 4: intermediate risk Mildly hypoechoic No feature of high suspicion 6–17 17 If >15 mm"
+    },
+    {
+      "texto": "26 a 87 % [1]",
+      "fuente": 1,
+      "cita": "Irregular shape Irregular margins Microcalcifications Marked hypoechogenicity 26–87"
+    },
+    {
+      "texto": "Si mide más de 10 mm [1]",
+      "fuente": 1,
+      "cita": "FNA indication should be based on the following size cut-offs: EU-TIRADS 5: >10 mm"
+    },
+    {
+      "texto": "Si hay ganglios sospechosos o el nódulo parece salirse de la tiroides, la biopsia se hace sin importar la categoría [1]",
+      "fuente": 1,
+      "cita": "FNA should be performed in nodules irrespectively of EU-TIRADS score if either pathological lymph nodes are present or the nodule is suspicious of extra-thyroidal extension"
+    },
+    {
+      "texto": "La edición de 2023 da a cada categoría un nombre y un riesgo medio de cáncer [4]",
+      "fuente": 4,
+      "cita": "The third edition offers an average ROM for each category, in addition to the expected range of cancer risk."
+    },
+    {
+      "texto": "En niños y adolescentes el riesgo es mayor: 28 % en la III y 50 % en la IV [3]",
+      "fuente": 3,
+      "cita": "Atypia of Undetermined Significance 28 (11–54) 22 (13–30) Follicular Neoplasm 50 (28–100) 30 (23–34)"
+    },
+    {
+      "texto": "A ellos los valora un equipo especializado [5]",
+      "fuente": 5,
+      "cita": "For children and young people with non-malignant thyroid enlargement and normal thyroid function, discuss management with a specialist multidisciplinary team."
+    },
+    {
+      "texto": "13 % [3]",
+      "fuente": 3,
+      "cita": "Nondiagnostic 13% Repeat FNA with ultrasound guidance"
+    },
+    {
+      "texto": "Repetir la punción guiada por ecografía [3]",
+      "fuente": 3,
+      "cita": "Nondiagnostic 13% Repeat FNA with ultrasound guidance"
+    },
+    {
+      "texto": "4 % [3]",
+      "fuente": 3,
+      "cita": "Benign 4% Clinical/sonographic follow-up"
+    },
+    {
+      "texto": "Controles y ecografía [3]",
+      "fuente": 3,
+      "cita": "Benign 4% Clinical/sonographic follow-up"
+    },
+    {
+      "texto": "22 % [3]",
+      "fuente": 3,
+      "cita": "Atypia of Undetermined Significance 22% Repeat FNA"
+    },
+    {
+      "texto": "Repetir la punción, prueba molecular, quitar un lóbulo para analizarlo o vigilar [3]",
+      "fuente": 3,
+      "cita": "Atypia of Undetermined Significance 22% Repeat FNA, molecular testing, diagnostic lobectomy, or surveillance"
+    },
+    {
+      "texto": "30 % [3]",
+      "fuente": 3,
+      "cita": "Follicular Neoplasm 30% Molecular testing"
+    },
+    {
+      "texto": "Prueba molecular o quitar un lóbulo para analizarlo [3]",
+      "fuente": 3,
+      "cita": "Follicular Neoplasm 30% Molecular testing, diagnostic lobectomy"
+    },
+    {
+      "texto": "74 % [3]",
+      "fuente": 3,
+      "cita": "Suspicious for Malignancy 74% Molecular testing"
+    },
+    {
+      "texto": "Prueba molecular; quitar un lóbulo o casi toda la tiroides [3]",
+      "fuente": 3,
+      "cita": "Suspicious for Malignancy 74% Molecular testing, lobectomy or near-total thyroidectomy"
+    },
+    {
+      "texto": "97 % [3]",
+      "fuente": 3,
+      "cita": "Malignant 97% Molecular testing"
+    },
+    {
+      "texto": "Quitar un lóbulo o casi toda la tiroides [9]",
+      "fuente": 9,
+      "cita": "Malignant Bethesda VI %97 (97-100) Lobectomy or near-total thyroidectomy"
+    },
+    {
+      "texto": "Además de la sospecha de cáncer, se puede operar un nódulo benigno que comprime la vía aérea o el esófago, que molesta por estética o que mide 4 cm o más [1]",
+      "fuente": 1,
+      "cita": "surgical treatment may be considered for nodules ≥4 cm (due to the ROM and increased probability of a false negative FNA) … symptomatic nodules (airway or esophagus compression), in case of cosmetic concern"
+    },
+    {
+      "texto": "Si el problema está en un solo lado, se recomienda quitar solo ese lóbulo [1]",
+      "fuente": 1,
+      "cita": "For diseases limited to one lobe, lobectomy/hemithyroidectomy is recommended."
+    },
+    {
+      "texto": "La ablación térmica encoge con calor un nódulo sólido benigno que molesta y es una alternativa a la cirugía [1]",
+      "fuente": 1,
+      "cita": "Consider TA for the treatment of solid benign thyroid nodules that cause local symptoms as an alternative to surgery"
+    },
+    {
+      "texto": "Estas técnicas reducen el volumen entre 57 % y 77 % a los 5 años y no necesitan anestesia general [1]",
+      "fuente": 1,
+      "cita": "MITs result in a relevant and long-lasting decrease of nodule volume (57–77% at 5 years) … These treatments do not require general anesthesia"
+    },
+    {
+      "texto": "Antes suelen pedirse dos biopsias benignas [8]",
+      "fuente": 8,
+      "cita": "Two benign biopsies are usually recommended."
+    },
+    {
+      "texto": "Sus límites: no está disponible en todas partes y faltan datos a largo plazo [1]",
+      "fuente": 1,
+      "cita": "a major limitation of TA procedures use is their limited availability and lack of long-term data"
+    },
+    {
+      "texto": "Un quiste que comprime se vacía con aguja; si se vuelve a llenar, se puede cerrar con alcohol [5]",
+      "fuente": 5,
+      "cita": "offer aspiration if it is causing compressive symptoms, with possible ethanol ablation if there is re-accumulation of cyst fluid later"
+    },
+    {
+      "texto": "En un estudio italiano de 992 personas con nódulos benignos seguidas 5 años, los nódulos se redujeron solos en el 18,5 % y crecieron en el 15,4 % [6]",
+      "fuente": 6,
+      "cita": "Nodule growth occurred in 153 patients (15.4% … In 184 individuals (18.5% [95% CI, 16.4%-20.9%]), nodules shrank spontaneously."
+    },
+    {
+      "texto": "Crecer no equivale a cáncer: solo el 0,3 % de los nódulos iniciales resultó maligno [6]",
+      "fuente": 6,
+      "cita": "Thyroid cancer was diagnosed in 5 original nodules (0.3%"
+    },
+    {
+      "texto": "El 4 % de la tabla se calculó en nódulos operados; al seguir a las personas por años, el riesgo baja a 1 o 2 % [9]",
+      "fuente": 9,
+      "cita": "Although it is 4% in resected nodules with benign cytology, the rate is around 1–2% when long-term follow-up nodules are taken into account."
+    },
+    {
+      "texto": "Tras dos biopsias benignas no hace falta repetirla [1]",
+      "fuente": 1,
+      "cita": "No need to repeat the biopsy after two Bethesda class II results"
+    },
+    {
+      "texto": "En la categoría III el riesgo medio es del 22 % [3]",
+      "fuente": 3,
+      "cita": "Atypia of Undetermined Significance 22% Repeat FNA"
+    },
+    {
+      "texto": "La guía europea aconseja repetir la punción [1]",
+      "fuente": 1,
+      "cita": "Bethesda III Repeat FNA regardless of EU-TIRADS class"
+    },
+    {
+      "texto": "En la IV se suele ofrecer cirugía, porque hay que analizar el nódulo completo para saberlo [1]",
+      "fuente": 1,
+      "cita": "Bethesda IV All nodules, regardless of EU-TIRADS class: offer surgery"
+    },
+    {
+      "texto": "La aguja es muy delgada y a veces ni siquiera hace falta anestesia local [7]",
+      "fuente": 7,
+      "cita": "the needle used is very small and a local anesthetic may not even be necessary"
+    },
+    {
+      "texto": "Avisa si tomas anticoagulantes o aspirina, y no los suspendas por tu cuenta: muchas veces se puede hacer sin dejarlos [1]",
+      "fuente": 1,
+      "cita": "the use of anticoagulant therapy does not, as long as INR is below 3. Antiaggregant therapy is not an absolute contraindication to FNA."
+    },
+    {
+      "texto": "Si te cuesta respirar o no puedes tragar [5]",
+      "fuente": 5,
+      "cita": "red flag symptoms to look out for (for example, shortness of breath, rapid growth of nodules, hoarse voice, swallowing difficulties)"
+    }
+  ],
+  "discrepancias": [
+    "Control de un nódulo benigno. ETA 2023: 3 a 5 años tras biopsia benigna, y repetir la biopsia si el aspecto era EU-TIRADS 5; admite que no hay evidencia firme ni consenso. NICE NG145: repetir si después se sospecha cáncer o compresión, y considerarlo si los síntomas aparecen o empeoran. ATA (página de pacientes): ecografía cada 6 a 12 meses. Consenso británico de 2026 (Moorthy, doi 10.1111/cen.70116): alta sin seguimiento para el nódulo U2 sin síntomas y, si se sigue, ecografía a los 12 meses. La página da el plazo europeo y dice que el médico puede pedirla antes.",
+    "Tamaños para biopsia: el ACR usa 25, 15 y 10 mm (TR3, TR4, TR5) y el europeo 20, 15 y 10 mm. La página da los dos.",
+    "Riesgo de cáncer con biopsia benigna: 4 % de promedio en Bethesda 2023 (nódulos operados), 1 a 2 % con seguimiento largo (Uludag 2023), menos de 3 % según la ATA y 0 a 3 % en la tabla de ETA 2023, que usa la edición anterior.",
+    "Los porcentajes de Bethesda 2023 no están en el resumen del artículo original: se toman de la revisión de Cancers 2026, que reproduce la tabla. Esa revisión pone «prueba molecular» también en la categoría VI; otras dos reproducciones (PMC10600596 y PMC11756370) no, y ETA recomienda cirugía. La página sigue a estas últimas.",
+    "Bethesda IV: ETA ofrece cirugía; la tercera edición de Bethesda pone antes la prueba molecular, que en Colombia puede no estar disponible (no se encontró fuente colombiana).",
+    "Anticoagulantes antes de la punción: ETA no los considera contraindicación si el INR es menor de 3; la ATA dice que a veces se suspenden unos días. La página pide avisar y no suspenderlos por cuenta propia."
+  ]
+}

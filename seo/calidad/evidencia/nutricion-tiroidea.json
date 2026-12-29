@@ -1,0 +1,496 @@
+{
+  "slug": "nutricion-tiroidea",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "NIDDK (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hashimotos-disease"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "NIH ODS",
+      "url": "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/"
+    },
+    {
+      "id": 3,
+      "tipo": "norma",
+      "anio": 1996,
+      "organismo": "Ministerio de Salud de Colombia",
+      "url": "https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0547_1996.htm"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "American Thyroid Association",
+      "url": "https://www.thyroid.org/ata-statement-on-the-potential-risks-of-excess-iodine-ingestion-and-exposure/"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "American Thyroid Association",
+      "url": "https://www.thyroid.org/thyroid-disease-cam/"
+    },
+    {
+      "id": 6,
+      "tipo": "revision-sistematica",
+      "anio": 2024,
+      "organismo": "Thyroid",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10951571/"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "NIH ODS",
+      "url": "https://ods.od.nih.gov/factsheets/Selenium-HealthProfessional/"
+    },
+    {
+      "id": 8,
+      "tipo": "revision-sistematica",
+      "anio": 2025,
+      "organismo": "Nutrients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41228508/"
+    },
+    {
+      "id": 9,
+      "tipo": "guia",
+      "anio": 2015,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng20/chapter/Recommendations"
+    },
+    {
+      "id": 10,
+      "tipo": "revision-sistematica",
+      "anio": 2016,
+      "organismo": "Thyroid",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27256300/"
+    },
+    {
+      "id": 11,
+      "tipo": "revision-sistematica",
+      "anio": 2019,
+      "organismo": "Scientific Reports",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30850697/"
+    },
+    {
+      "id": 12,
+      "tipo": "revision-sistematica",
+      "anio": 2024,
+      "organismo": "Int J Mol Sci",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38612798/"
+    },
+    {
+      "id": 13,
+      "tipo": "revision-sistematica",
+      "anio": 2023,
+      "organismo": "Nutrients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36839399/"
+    },
+    {
+      "id": 14,
+      "tipo": "ensayo",
+      "anio": 2025,
+      "organismo": "Nutrients",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39861493/"
+    },
+    {
+      "id": 15,
+      "tipo": "ensayo",
+      "anio": 2026,
+      "organismo": "J Endocr Soc",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42819508/"
+    },
+    {
+      "id": 16,
+      "tipo": "revision-sistematica",
+      "anio": 2024,
+      "organismo": "Ir J Med Sci",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37733226/"
+    },
+    {
+      "id": 17,
+      "tipo": "revision-sistematica",
+      "anio": 2021,
+      "organismo": "Pharmaceuticals (Basel)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8002057/"
+    },
+    {
+      "id": 18,
+      "tipo": "agencia",
+      "anio": 2022,
+      "organismo": "NIH ODS",
+      "url": "https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/"
+    },
+    {
+      "id": 19,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "OMS",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet"
+    },
+    {
+      "id": 20,
+      "tipo": "guia",
+      "anio": 2025,
+      "organismo": "European Thyroid Association",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12323320/"
+    },
+    {
+      "id": 21,
+      "tipo": "ficha-tecnica",
+      "anio": 2024,
+      "organismo": "DailyMed (FDA/NLM)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc"
+    },
+    {
+      "id": 22,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NLM",
+      "url": "https://medlineplus.gov/ency/article/000356.htm"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "No existe una dieta ni una vitamina que quite la enfermedad de la tiroides [5]",
+      "fuente": 5,
+      "cita": "there is no special diet or vitamin that eliminates cancer or removes thyroid disease"
+    },
+    {
+      "texto": "Evita las algas en cantidad, el kelp y los suplementos de yodo: pueden causar hipotiroidismo o empeorarlo [1]",
+      "fuente": 1,
+      "cita": "Eating foods that have large amounts of iodine—such as kelp, dulse, or other kinds of seaweed, and certain iodine-rich medicines—may cause hypothyroidism or make it worse. Taking iodine supplements can have the same effect"
+    },
+    {
+      "texto": "Brócoli, repollo y soya no están prohibidos [12]",
+      "fuente": 12,
+      "cita": "including brassica vegetables in the daily diet, particularly when accompanied by adequate iodine intake, poses no adverse effects on thyroid function"
+    },
+    {
+      "texto": "Brócoli, repollo y soya no están prohibidos [12][11]",
+      "fuente": 11,
+      "cita": "Soy supplementation has no effect on the thyroid hormones and only very modestly raises TSH levels"
+    },
+    {
+      "texto": "No quites el gluten hasta que un especialista confirme el diagnóstico, aunque el examen de sangre salga positivo [9]",
+      "fuente": 9,
+      "cita": "advise the person not to start a gluten‑free diet until diagnosis is confirmed by a specialist, even if the results of a serological test are positive"
+    },
+    {
+      "texto": "Si te van a dar yodo radiactivo, sigue la dieta baja en yodo que te indique tu equipo: esta página no aplica esas semanas [2]",
+      "fuente": 2,
+      "cita": "Patients preparing to undergo radioactive iodine treatment for differentiated thyroid cancer are usually instructed to follow a low iodine diet prior to treatment"
+    },
+    {
+      "texto": "La tiroides fabrica sus hormonas con yodo, un mineral que viene en la comida [1]",
+      "fuente": 1,
+      "cita": "The thyroid uses iodine, a mineral in some foods, to make thyroid hormones"
+    },
+    {
+      "texto": "Un adulto necesita 150 microgramos al día [2]",
+      "fuente": 2,
+      "cita": "19+ years 150 mcg 150 mcg 220 mcg 290 mcg"
+    },
+    {
+      "texto": "Demasiado yodo también frena la tiroides en personas sensibles y puede causar bocio e hipotiroidismo [2]",
+      "fuente": 2,
+      "cita": "High intakes of iodine can cause some of the same symptoms as iodine deficiency-including goiter, elevated TSH levels, and hypothyroidism"
+    },
+    {
+      "texto": "Con una enfermedad autoinmune, como Hashimoto, puede hacer daño una cantidad que otros toleran [2]",
+      "fuente": 2,
+      "cita": "those with autoimmune thyroid disease and iodine deficiency, may experience adverse effects with iodine intakes considered safe for the general population"
+    },
+    {
+      "texto": "Algunos alimentos y suplementos impiden que se absorba bien la levotiroxina [17]",
+      "fuente": 17,
+      "cita": "all resulting in decreased l-T4 absorption"
+    },
+    {
+      "texto": "Sí: frutas, verduras, legumbres y granos enteros como base [19]",
+      "fuente": 19,
+      "cita": "Carbohydrates in the diet should come primarily from whole grains, vegetables, fruits and pulses"
+    },
+    {
+      "texto": "En Colombia la sal de consumo humano debe llevar yodo por norma, de 50 a 100 partes por millón [3]",
+      "fuente": 3,
+      "cita": "La sal para consumo humano deberá contener YODO como yoduro en proporción de 50 a 100 partes por millón"
+    },
+    {
+      "texto": "Sí: pescado, huevo y lácteos, que aportan yodo [2]",
+      "fuente": 2,
+      "cita": "Other good sources include fish and other seafood as well as eggs"
+    },
+    {
+      "texto": "Sí: pescado, huevo y lácteos, que aportan yodo [2]",
+      "fuente": 2,
+      "cita": "Dairy products contain iodine. However, the amount of iodine in dairy products varies"
+    },
+    {
+      "texto": "Excepción: antes del yodo radiactivo por lo general se pide una dieta baja en yodo, 1 o 2 semanas [2]",
+      "fuente": 2,
+      "cita": "Patients preparing to undergo radioactive iodine treatment for differentiated thyroid cancer are usually instructed to follow a low iodine diet prior to treatment"
+    },
+    {
+      "texto": "Excepción: antes del yodo radiactivo por lo general se pide una dieta baja en yodo, 1 o 2 semanas [2]",
+      "fuente": 2,
+      "cita": "A low iodine diet typically limits iodine intake to 50 mcg/day or less for 1 to 2 weeks before treatment"
+    },
+    {
+      "texto": "Esos días se evitan la sal yodada, el pescado, los lácteos y el huevo [2]",
+      "fuente": 2,
+      "cita": "People following a low iodine diet should avoid many foods, including iodized salt, fish and other seafood, seaweed, milk and milk products, liver, and eggs"
+    },
+    {
+      "texto": "No: cápsulas de kelp o de yodo sin fórmula médica [1]",
+      "fuente": 1,
+      "cita": "Eating foods that have large amounts of iodine—such as kelp, dulse, or other kinds of seaweed, and certain iodine-rich medicines—may cause hypothyroidism or make it worse. Taking iodine supplements can have the same effect"
+    },
+    {
+      "texto": "«jugos detox» o mezclas para «activar» la tiroides en lugar del medicamento [5]",
+      "fuente": 5,
+      "cita": "Supplements and cleanses can act like drugs in your body"
+    },
+    {
+      "texto": "Sí hay uno que vale la pena: la guía británica NICE recomienda ofrecer la prueba de sangre para celiaquía cuando se diagnostica una enfermedad tiroidea autoinmune [9]",
+      "fuente": 9,
+      "cita": "autoimmune thyroid disease, at diagnosis"
+    },
+    {
+      "texto": "Al reunir los estudios, cerca del 1,6 % de estas personas tenía celiaquía confirmada por biopsia, y el 6,2 % de los niños [10]",
+      "fuente": 10,
+      "cita": "found a prevalence of biopsy-confirmed CD of 1.6%"
+    },
+    {
+      "texto": "Al reunir los estudios, cerca del 1,6 % de estas personas tenía celiaquía confirmada por biopsia, y el 6,2 % de los niños [10]",
+      "fuente": 10,
+      "cita": "The prevalence was higher in children with ATD (6.2%"
+    },
+    {
+      "texto": "Para que el resultado sirva, hay que estar comiendo gluten en más de una comida al día durante al menos 6 semanas [9]",
+      "fuente": 9,
+      "cita": "to eat some gluten in more than 1 meal every day for at least 6 weeks before testing"
+    },
+    {
+      "texto": "Si ya lo dejaste y no puedes volver a comerlo, pide remisión a gastroenterología [9]",
+      "fuente": 9,
+      "cita": "reluctant or unable to re‑introduce gluten into their diet before testing: refer the person to a gastrointestinal specialist"
+    },
+    {
+      "texto": "La Organización Mundial de la Salud propone al menos 400 gramos de frutas y verduras al día [19]",
+      "fuente": 19,
+      "cita": "Everyone older than 10 years of age should aim for at least 400 grams of fruits and vegetables per day"
+    },
+    {
+      "texto": "Si tienes hipertiroidismo, el exceso de yodo también importa: puede provocarlo [2]",
+      "fuente": 2,
+      "cita": "Iodine-induced hyperthyroidism can also result from high iodine intakes"
+    },
+    {
+      "texto": "Llama a tu médico el mismo día si después de tomar yodo o kelp tienes palpitaciones o temblor, y pide cita si notas mucho cansancio o el cuello más grande: el exceso puede acelerar o frenar la tiroides [2]",
+      "fuente": 2,
+      "cita": "Iodine-induced hyperthyroidism can also result from high iodine intakes"
+    },
+    {
+      "texto": "Llama a tu médico el mismo día si después de tomar yodo o kelp tienes palpitaciones o temblor, y pide cita si notas mucho cansancio o el cuello más grande: el exceso puede acelerar o frenar la tiroides [2]",
+      "fuente": 2,
+      "cita": "High intakes of iodine can cause some of the same symptoms as iodine deficiency-including goiter, elevated TSH levels, and hypothyroidism"
+    },
+    {
+      "texto": "Ve a urgencias o llama a la línea 123 si alguien tomó una cantidad grande de yodo y tiene ardor en la boca o la garganta, vómito o pulso débil [2]",
+      "fuente": 2,
+      "cita": "Acute poisoning symptoms include burning of the mouth, throat, and stomach; fever; abdominal pain; nausea; vomiting; diarrhea; weak pulse; and coma"
+    },
+    {
+      "texto": "Pide cita si tienes diarrea o dolor de barriga que no se va, pérdida de peso o falta de hierro sin explicación: puede ser celiaquía [9]",
+      "fuente": 9,
+      "cita": "persistent unexplained abdominal or gastrointestinal symptoms faltering growth prolonged fatigue unexpected weight loss severe or persistent mouth ulcers unexplained iron, vitamin B12 or folate deficiency"
+    },
+    {
+      "texto": "En embarazo no elimines el yodo por tu cuenta: el bebé depende del tuyo [1]",
+      "fuente": 1,
+      "cita": "if you are pregnant, you need to take enough iodine because the baby gets iodine from your diet"
+    },
+    {
+      "texto": "Dejar el gluten antes de confirmar el diagnóstico: puede ocultar una celiaquía real [9]",
+      "fuente": 9,
+      "cita": "any test is accurate only if a gluten‑containing diet is eaten during the diagnostic process"
+    },
+    {
+      "texto": "Cambiar la sal yodada por sal marina creyendo que es mejor: la que no está yodada casi no aporta yodo [2]",
+      "fuente": 2,
+      "cita": "noniodized sea salt provides virtually no iodine"
+    },
+    {
+      "texto": "Cada una trae entre 68 y 91 microgramos y en exceso intoxica [7]",
+      "fuente": 7,
+      "cita": "Brazil nuts contain very high amounts of selenium (68-91 mcg per nut) and could cause selenium toxicity if consumed regularly"
+    },
+    {
+      "texto": "Tomar biotina para el pelo y no contarlo antes del examen de tiroides [18]",
+      "fuente": 18,
+      "cita": "producing falsely normal or abnormal results"
+    },
+    {
+      "texto": "La ATA pide no tomar suplementos con más de 500 microgramos de yodo al día [4]",
+      "fuente": 4,
+      "cita": "advises against the ingestion of iodine and kelp supplements containing in excess of 500 mcg iodine daily"
+    },
+    {
+      "texto": "El yoduro de potasio puede subir el potasio si tomas lisinopril o espironolactona [2]",
+      "fuente": 2,
+      "cita": "Taking potassium iodide with ACE inhibitors can increase the risk of hyperkalemia"
+    },
+    {
+      "texto": "El yoduro de potasio puede subir el potasio si tomas lisinopril o espironolactona [2]",
+      "fuente": 2,
+      "cita": "Taking potassium iodide with potassium-sparing diuretics, such as spironolactone (Aldactone) and amiloride (Midamor), can increase the risk of hyperkalemia"
+    },
+    {
+      "texto": "Baja los anticuerpos, pero no está claro que eso cambie cómo te sientes [6]",
+      "fuente": 6,
+      "cita": "the clinical relevance of lowering TPOAb levels warrants further investigation"
+    },
+    {
+      "texto": "En tres ensayos con 110 personas, quitarlo no cambió la TSH ni la T4 de forma clara; un anticuerpo bajó y otro subió [8]",
+      "fuente": 8,
+      "cita": "The GFD decreased anti-Tg and increased the anti-TPO levels, both significantly"
+    },
+    {
+      "texto": "En tres ensayos con 110 personas, quitarlo no cambió la TSH ni la T4 de forma clara; un anticuerpo bajó y otro subió [8]",
+      "fuente": 8,
+      "cita": "Only three studies were meta-analyzed, comprising 110 participants…There were no significant results on fT3, fT4, and TSH"
+    },
+    {
+      "texto": "No cambia las hormonas tiroideas; sube muy poco la TSH [11]",
+      "fuente": 11,
+      "cita": "Soy supplementation has no effect on the thyroid hormones and only very modestly raises TSH levels"
+    },
+    {
+      "texto": "Toma la levotiroxina al menos 4 horas antes [20]",
+      "fuente": 20,
+      "cita": "Soy LT4 binding Take LT4 at least 4 h before"
+    },
+    {
+      "texto": "En cantidades normales no son un problema si recibes suficiente yodo [2]",
+      "fuente": 2,
+      "cita": "the consumption of reasonable amounts of foods containing goitrogens is not a concern"
+    },
+    {
+      "texto": "Con la tableta reduce lo que se absorbe [17]",
+      "fuente": 17,
+      "cita": "Compared to water, coffee significantly lowered the incremental rise of serum T4 level"
+    },
+    {
+      "texto": "Dejar pasar 1 hora [17]",
+      "fuente": 17,
+      "cita": "it was suggested that 1h break between coffee and l-T4 is enough to prevent the interaction"
+    },
+    {
+      "texto": "Dejar pasar 1 hora [17][20]",
+      "fuente": 20,
+      "cita": "a 1 h break between coffee and LT4 intake is recommended to avoid any interaction"
+    },
+    {
+      "texto": "En dosis altas falsea los exámenes de tiroides [18]",
+      "fuente": 18,
+      "cita": "Very high intakes of biotin may interfere with diagnostic assays that use biotin-streptavidin technology and are commonly used to measure levels of hormones (such as thyroid hormone)"
+    },
+    {
+      "texto": "Avisar, y suspenderla al menos 2 días antes de la muestra [21]",
+      "fuente": 21,
+      "cita": "Stop biotin and biotin-containing supplements for at least 2 days before assessing TSH and/or T4 levels"
+    },
+    {
+      "texto": "Una revisión de nueve estudios vio mejoras en algunos y ninguna en otros, y concluyó que hacen falta más estudios para saber si alguna dieta sirve [13]",
+      "fuente": 13,
+      "cita": "there is a great need for further experimental studies to determine whether any nutritional interventions are beneficial in Hashimoto's disease"
+    },
+    {
+      "texto": "En un ensayo piloto de 12 semanas con 45 personas con Hashimoto y hormonas normales, las 15 que siguieron la dieta mediterránea mejoraron marcadores de oxidación, pero no la TSH, la T4 ni los anticuerpos [14]",
+      "fuente": 14,
+      "cita": "The present pilot study…45 euthyroid HT patients…MedD (n = 15)…No significant differences in serum levels of TSH, FT4, Ab-Tg, Ab-TPO compared to baseline were found in any group"
+    },
+    {
+      "texto": "En 39 adultos con obesidad y diabetes tipo 2, sin enfermedad tiroidea conocida, comer solo en ciertas horas durante 6 semanas no cambió la TSH, la T4 ni la T3 [15]",
+      "fuente": 15,
+      "cita": "Thirty-nine participants without known thyroid disease…TRE did not exert a significant effect on thyroid function in individuals with obesity and early T2DM"
+    },
+    {
+      "texto": "En personas que toman levotiroxina, la TSH subió después del ayuno de Ramadán, aunque la T4 libre no cambió [16]",
+      "fuente": 16,
+      "cita": "TSH increases significantly after Ramadan"
+    },
+    {
+      "texto": "En personas que toman levotiroxina, la TSH subió después del ayuno de Ramadán, aunque la T4 libre no cambió [16]",
+      "fuente": 16,
+      "cita": "free thyroxine (FT4) was found to be stable"
+    },
+    {
+      "texto": "Lo que conviene evitar es el exceso de yodo: algas en cantidad, kelp y suplementos [1]",
+      "fuente": 1,
+      "cita": "Eating foods that have large amounts of iodine—such as kelp, dulse, or other kinds of seaweed, and certain iodine-rich medicines—may cause hypothyroidism or make it worse. Taking iodine supplements can have the same effect"
+    },
+    {
+      "texto": "La excepción es el embarazo, la lactancia o si los planeas: se necesitan 220 microgramos al día en el embarazo y 290 en la lactancia [2]",
+      "fuente": 2,
+      "cita": "19+ years 150 mcg 150 mcg 220 mcg 290 mcg"
+    },
+    {
+      "texto": "La excepción es el embarazo, la lactancia o si los planeas: se necesitan 220 microgramos al día en el embarazo y 290 en la lactancia [2], y la ATA recomienda un multivitamínico con 150 [4]",
+      "fuente": 4,
+      "cita": "recommends that women take a multivitamin containing 150 mcg iodine daily in the form of potassium iodide (KI) (3) during preconception, pregnancy, and lactation"
+    },
+    {
+      "texto": "En personas sin celiaquía, la evidencia sobre el efecto de quitarlo es muy incierta [8]",
+      "fuente": 8,
+      "cita": "the evidence was very uncertain about the effect of GFD compared to the control group"
+    },
+    {
+      "texto": "Se investiga la vitamina D y el selenio en Hashimoto, pero todavía no existe una guía para usarlos [1]",
+      "fuente": 1,
+      "cita": "Researchers are looking at other ways in which diet and supplements—such as vitamin D and selenium—may affect Hashimoto’s disease.2 However, no specific guidance is currently available"
+    },
+    {
+      "texto": "El máximo para adultos es 400 microgramos al día, sumando comida y suplementos [7]",
+      "fuente": 7,
+      "cita": "The Tolerable Upper Intake Level for selenium is 400 mcg for adults"
+    },
+    {
+      "texto": "Pasarse por mucho tiempo causa caída del pelo y uñas frágiles [7]",
+      "fuente": 7,
+      "cita": "It is most commonly characterized by hair loss and nail brittleness or loss"
+    },
+    {
+      "texto": "En el embarazo, la ATA sugirió en 2017 no usarlo si tienes anticuerpos positivos [7]",
+      "fuente": 7,
+      "cita": "In 2017, the American Thyroid Association issued a weak recommendation against the use of selenium supplementation for pregnant women who are TPOAb positive"
+    },
+    {
+      "texto": "Si el latido es muy rápido o irregular, ve a urgencias [22]",
+      "fuente": 22,
+      "cita": "Go to an emergency room or call 911 or the local emergency number if you have: Change in consciousness Dizziness Rapid, irregular heartbeat"
+    }
+  ],
+  "discrepancias": [
+    "Selenio: el metaanálisis de 2024 [6] encuentra una bajada pequeña de TSH (en personas sin tratamiento hormonal) y de anticuerpos, y concluye que el selenio es seguro y podría modificar la enfermedad, aunque pide más estudios y dice que la importancia clínica de bajar los anticuerpos está por investigar; NIH ODS [7] recoge que otra revisión concluyó que la evidencia no apoya usarlo; NIDDK [1] dice que no hay guía específica. Se escribió que baja anticuerpos, que no se sabe si eso mejora a la persona y que no se toma por rutina.",
+    "Gluten: un metaanálisis de 2023 (PMID 37554764, 87 personas) vio una mejora leve de TSH; el de 2025 [8], solo con ensayos aleatorizados, no la vio y calificó la evidencia de muy incierta. Se siguió el de 2025.",
+    "Celiaquía: NICE recomienda la prueba en toda persona al diagnosticar enfermedad tiroidea autoinmune [9]. La página decía consultarla solo con síntomas digestivos. Se siguió la guía. No se encontró una norma colombiana equivalente.",
+    "Límite de yodo: NIH ODS da un máximo de 1.100 mcg al día para adultos; la ATA pide no tomar suplementos con más de 500 mcg [4]. Se citó el de la ATA por ser específico para suplementos.",
+    "Soya: el metaanálisis [11] ve una subida mínima de TSH sin importancia clara; las fichas de levotiroxina advierten que reduce su absorción. Se separaron las dos ideas y la segunda se enlaza a /enfermedades/levotiroxina.",
+    "Dieta e inflamación: la revisión de 2023 [13] ve mejoras en algunos estudios pequeños, y el ensayo de 2025 [14] no encontró cambios en TSH, T4 ni anticuerpos con dieta mediterránea. Se escribió que no hay una dieta que trate la autoinmunidad.",
+    "El Decreto 547 de 1996 aparece en el normograma del INVIMA con modificaciones a otros artículos (Decreto 698 de 1998). No se encontró cambio del artículo 4; conviene que Karla confirme que sigue vigente.",
+    "Yodo en embarazo: la ATA recomienda un multivitamínico con 150 microgramos desde antes de concebir [4], pero la guía ATA 2026 de embarazo (PMID 42219800) reemplaza a la anterior y solo se pudo leer en resumen. Que Karla confirme si aplica igual a quien ya toma levotiroxina y con la sal yodada de Colombia.",
+    "Selenio en embarazo: la recomendación citada es de la guía ATA de 2017, contada por NIH ODS [7]; falta confirmar que la de 2026 la mantiene.",
+    "Biotina: la ficha de la FDA dice suspenderla al menos 2 días antes [21]; la ATA, 2 a 3 días. Se escribió «al menos 2 días», igual en todas las páginas.",
+    "Crucíferas: la revisión de 2024 [12] no condiciona su conclusión a cocinarlas. Parte de los estudios en personas usó verdura cocida y otra parte brotes crudos, y recoge casos aislados de daño por comer cantidades muy grandes de verdura cruda. La página habla solo de cantidades normales.",
+    "Recursos descargables: la página ofrece un «Plan semanal de alimentación antiinflamatoria», un ebook de dieta antiinflamatoria y otro de jugos funcionales. No se cambió su nombre, pero esta página dice que ninguna dieta ha demostrado frenar la autoinmunidad. Que Karla decida si se renombran."
+  ]
+}

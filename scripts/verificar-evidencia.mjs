@@ -124,10 +124,10 @@ if (valor('texto')) {
 
 const aplanar = (v) => (typeof v === 'string' ? [v] : v && typeof v === 'object' ? Object.values(v).flatMap(aplanar) : []);
 const numeros = (s) => [...s.matchAll(/\[(\d{1,2})\]/g)].map((m) => Number(m[1]));
-/** Frases con una cifra que hay que respaldar (no cuentan «T4», «paso 1» ni la línea 123). */
+/** Frases con una cifra que hay que respaldar (no cuentan «T4», «paso 1» ni las líneas 123 y 106). */
 const cifraSinCita = (texto) => texto.split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡])/)
   .filter((f) => !/\[\d{1,2}\]/.test(f))
-  .filter((f) => /\d/.test(f.replace(/\b(?:T3|T4|I-?131|B12|D3|FT4|HbA1c|TI-?RADS ?\d?|l[íi]nea 123|123|diabetes tipo [12]|tipo [12])\b/gi, '')));
+  .filter((f) => /\d/.test(f.replace(/\b(?:T3|T4|I-?131|B12|D3|FT4|HbA1c|TI-?RADS ?\d?|l[íi]nea 1(?:23|06)|123|diabetes tipo [12]|tipo [12])\b/gi, '')));
 
 /** Un artículo .md como { fuentes, textos }: una línea, una viñeta o una fila es un texto. */
 function leerMd(archivo) {

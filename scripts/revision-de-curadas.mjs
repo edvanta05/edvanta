@@ -85,7 +85,7 @@ for (const f of readdirSync(DIR).filter((x) => x.endsWith('.json'))) {
 }
 const limpio = (t) => t.replace(/\s*\[\d{1,2}\](?!\()/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\*\*/g, '').replace(/^\||\|$/g, '').replace(/\s*\|\s*/g, ' · ').trim();
 const html = `<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Revisión clínica: ${paginas.length} páginas de salud</title>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Revisión clínica: ${paginas.length} ${COMUNIDADES ? 'comunidades de pacientes' : 'páginas de salud'}</title>
 <style>
 :root{color-scheme:light;--tinta:#1b1a2b;--suave:#5d5b70;--linea:#dcd9e8;--fondo:#fff;--caja:#f5f3fb;--acento:#4b2fa0;--ojo:#fff6e3;--ojo-l:#e3b341}
 *{box-sizing:border-box}body{margin:0;overflow-wrap:anywhere;background:var(--fondo);color:var(--tinta);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
@@ -98,8 +98,8 @@ details{border:1px solid var(--linea);border-radius:8px;padding:12px 16px;margin
 @media(max-width:600px){body{font-size:16px}h1{font-size:26px}h2{font-size:23px}}
 @media print{details{border:0}article{break-before:page}}
 </style></head><body><div class="w">
-<h1>Revisión clínica: ${paginas.length} páginas de salud</h1>
-<p>Cada página se escribió con guías, fichas técnicas y estudios leídos el 29 de diciembre de 2026. Un programa buscó cada cita literal en su fuente y otro lector revisó que la frase en español diga lo mismo. Falta tu lectura: ninguna está publicada.</p>
+<h1>Revisión clínica: ${paginas.length} ${COMUNIDADES ? 'comunidades de pacientes' : 'páginas de salud'}</h1>
+<p>Cada página se escribió con guías, fichas técnicas y estudios leídos el 29 de diciembre de 2026. Un programa buscó cada cita literal en su fuente. Otro lector comparó el texto con las fuentes en dos pasadas, y se corrigió lo que encontró. Falta tu lectura: ninguna está publicada.</p>
 <p>Empieza por el recuadro amarillo de cada página: es lo que cambia frente a lo que hoy ve la gente. Para comprobar una frase, abre «De dónde sale cada dato» al final de la página.</p>
 <div class="t"><table class="indice"><thead><tr><th>Página</th><th>Correcciones</th><th>Para tu criterio</th><th>Citas halladas</th><th>Puntaje</th></tr></thead><tbody>${paginas.map((p) => `<tr><td><a href="#${p.slug}">${esc(p.titulo)}</a></td><td>${p.cambios.length}</td><td>${p.exp.discrepancias?.length || 0}</td><td>${p.halladas}</td><td>${p.puntaje}</td></tr>`).join('')}</tbody></table></div>
 ${paginas.map((p) => `<article id="${p.slug}"><h2>${esc(p.titulo)}</h2><p class="suave">edvanta.co${p.ruta} · ${p.fuentes.length} fuentes · ${p.halladas} citas halladas</p>

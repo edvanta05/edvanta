@@ -1,0 +1,536 @@
+{
+  "slug": "cancer-de-tiroides",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "guia",
+      "anio": 2025,
+      "organismo": "ATA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41173539/"
+    },
+    {
+      "id": 2,
+      "tipo": "revision",
+      "anio": 2025,
+      "organismo": "Sisli Etfal Hastan Tip Bul",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12821139/"
+    },
+    {
+      "id": 3,
+      "tipo": "revision",
+      "anio": 2025,
+      "organismo": "Sisli Etfal Hastan Tip Bul",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12821094/"
+    },
+    {
+      "id": 4,
+      "tipo": "revision",
+      "anio": 2025,
+      "organismo": "Sisli Etfal Hastan Tip Bul",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12821107/"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NCI (SEER)",
+      "url": "https://seer.cancer.gov/statfacts/html/thyro.html"
+    },
+    {
+      "id": 6,
+      "tipo": "revision",
+      "anio": 2026,
+      "organismo": "American Cancer Society",
+      "url": "https://www.cancer.org/cancer/types/thyroid-cancer/detection-diagnosis-staging/survival-rates.html"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "NCI",
+      "url": "https://www.cancer.gov/types/thyroid/hp/thyroid-treatment-pdq"
+    },
+    {
+      "id": 8,
+      "tipo": "guia",
+      "anio": 2022,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng230/chapter/Recommendations"
+    },
+    {
+      "id": 9,
+      "tipo": "ensayo",
+      "anio": 2025,
+      "organismo": "ESTIMABL2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39586309/"
+    },
+    {
+      "id": 10,
+      "tipo": "revision-sistematica",
+      "anio": 2019,
+      "organismo": "Thyroid",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31368412/"
+    },
+    {
+      "id": 11,
+      "tipo": "revision",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/thyroid-cancer/"
+    },
+    {
+      "id": 12,
+      "tipo": "revision",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/medullary-thyroid-cancer/"
+    },
+    {
+      "id": 13,
+      "tipo": "revision",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/post-operative-expectations/"
+    },
+    {
+      "id": 14,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NLM (MedlinePlus)",
+      "url": "https://medlineplus.gov/ency/article/000385.htm"
+    },
+    {
+      "id": 15,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "NIH ODS",
+      "url": "https://ods.od.nih.gov/factsheets/Iodine-Consumer/"
+    },
+    {
+      "id": 16,
+      "tipo": "guia",
+      "anio": 2023,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "La mayoría de las personas sobrevive: en Estados Unidos, entre 2016 y 2022, la supervivencia relativa a 5 años fue del 98,3 % [5]",
+      "fuente": 5,
+      "cita": "5-Year Relative Survival 98.3% Based on data from SEER 21"
+    },
+    {
+      "texto": "En el papilar y el folicular de menos de 2 cm, sin ganglios ni extensión fuera de la tiroides y con el otro lóbulo sano, hoy se prefiere quitar solo un lóbulo [2]",
+      "fuente": 2,
+      "cita": "In patients with thyroid cancer smaller than 2 cm (cT1N0M0), without gross extrathyroidal extension or metastases, surgery can be performed, when surgery is indicated, lobectomy should be the first treatment of choice, provided there are no bilateral tumors or other reasons to remove the contralateral lobe."
+    },
+    {
+      "texto": "El yodo radiactivo ya no se da a todos: en el cáncer de bajo riesgo no se recomienda de rutina [3]",
+      "fuente": 3,
+      "cita": "For ATA low-risk DTC patients, routine remnant ablation after total thyroidectomy is not recommended"
+    },
+    {
+      "texto": "La TSH muy baja tampoco es para todos: la meta se decide según tu riesgo y cómo respondiste [4]",
+      "fuente": 4,
+      "cita": "the decision to reduce TSH levels below the reference range should be individualized"
+    },
+    {
+      "texto": "Es el crecimiento descontrolado de células de la tiroides [11]",
+      "fuente": 11,
+      "cita": "Thyroid cancer happens when cells in the thyroid gland grow in an uncontrolled way."
+    },
+    {
+      "texto": "El tipo papilar es el más común, cerca del 80 % de los casos [11]",
+      "fuente": 11,
+      "cita": "Papillary thyroid cancer is the most common type, making up about 80% of thyroid cancers."
+    },
+    {
+      "texto": "El folicular es cerca del 5 % en Estados Unidos [11]",
+      "fuente": 11,
+      "cita": "Follicular thyroid cancer makes up about 5% of thyroid cancers in the United States."
+    },
+    {
+      "texto": "A estos dos se les llama «diferenciados» porque sus células aún se parecen a las normales [11]",
+      "fuente": 11,
+      "cita": "These are called differentiated thyroid cancers because the cancer cells still look and act somewhat like normal thyroid cells."
+    },
+    {
+      "texto": "El medular representa del 3 % al 4 % y nace de otras células, las que producen calcitonina [7]",
+      "fuente": 7,
+      "cita": "MTC accounts for 3% to 4% of all thyroid cancers. … Medullary carcinoma usually secretes calcitonin, a hormonal marker for the tumor"
+    },
+    {
+      "texto": "El anaplásico es poco común y agresivo [7]",
+      "fuente": 7,
+      "cita": "undifferentiated thyroid tumors (anaplastic thyroid cancer) are less common, aggressive, metastasize early, and have a poorer prognosis"
+    },
+    {
+      "texto": "En la mayoría de las personas no se sabe la causa [11]",
+      "fuente": 11,
+      "cita": "In most people, we do not know what causes thyroid cancer."
+    },
+    {
+      "texto": "Radioterapia en la cabeza o el cuello durante la infancia [7]",
+      "fuente": 7,
+      "cita": "Patients with a history of radiation therapy administered in infancy or childhood for benign conditions of the head and neck … have an increased risk of cancer"
+    },
+    {
+      "texto": "Familiares con enfermedad de la tiroides o con el síndrome de neoplasia endocrina múltiple [7]",
+      "fuente": 7,
+      "cita": "Family history of thyroid disease or multiple endocrine neoplasia (MEN) syndrome."
+    },
+    {
+      "texto": "En el medular, una alteración heredada: ocurre en cerca del 25 % de los casos [7]",
+      "fuente": 7,
+      "cita": "Approximately 25% of reported MTC cases are hereditary."
+    },
+    {
+      "texto": "Con frecuencia, ninguno, y los análisis de sangre suelen salir normales [11]",
+      "fuente": 11,
+      "cita": "Most thyroid cancers do not cause symptoms. Blood tests are also usually normal."
+    },
+    {
+      "texto": "Dolor en el cuello, la mandíbula o el oído [11]",
+      "fuente": 11,
+      "cita": "Pain in the neck, jaw, or ear"
+    },
+    {
+      "texto": "Dificultad para tragar o respirar, o cambios en la voz [11]",
+      "fuente": 11,
+      "cita": "Trouble breathing Trouble swallowing A hoarse or changed voice"
+    },
+    {
+      "texto": "Después de la cirugía, si el cuello se hincha o aprieta de golpe, llama a la línea 123 [13]",
+      "fuente": 13,
+      "cita": "rapid, sudden swelling of the neck that feels tight and affects your ability to breath and swallow is an emergency and requires immediate medical attention"
+    },
+    {
+      "texto": "Hormigueo en los labios o las manos, o calambres, después de la cirugía puede ser calcio bajo: llama el mismo día a tu equipo [13]",
+      "fuente": 13,
+      "cita": "If you experience any of these symptoms, you should contact your surgeon’s office."
+    },
+    {
+      "texto": "Si hay una convulsión, espasmos que no ceden o dificultad para respirar, llama al 123 [14]",
+      "fuente": 14,
+      "cita": "Seizures or breathing problems are an emergency. … People who have life-threatening attacks of low calcium levels or prolonged muscle contractions are given calcium through a vein (IV)"
+    },
+    {
+      "texto": "Un bulto que crece en días o semanas necesita valoración urgente: el cáncer anaplásico crece rápido [7]",
+      "fuente": 7,
+      "cita": "It grows rapidly and extends to structures beyond the thyroid."
+    },
+    {
+      "texto": "Pide una cita pronto si la ronquera no se va o si aparece un bulto nuevo en el cuello [11]",
+      "fuente": 11,
+      "cita": "Pain in the neck, jaw, or ear Trouble breathing Trouble swallowing A hoarse or changed voice"
+    },
+    {
+      "texto": "Se llega al diagnóstico con una ecografía y una biopsia con aguja fina, que a veces no da una respuesta clara [11]",
+      "fuente": 11,
+      "cita": "Sometimes the biopsy does not give a clear answer."
+    },
+    {
+      "texto": "La calcitonina en sangre no se pide a todos: solo si hay motivos para sospechar un cáncer medular [8]",
+      "fuente": 8,
+      "cita": "Do not use calcitonin testing to assess thyroid nodules unless there is a reason to suspect medullary thyroid cancer"
+    },
+    {
+      "texto": "En el papilar y el folicular la edad cuenta para la etapa: antes de los 55 años, la etapa más alta posible es la II [7]",
+      "fuente": 7,
+      "cita": "Stage II is the most advanced stage possible in a patient younger than 55 years."
+    },
+    {
+      "texto": "Si el tumor mide más de 4 cm, salió de la tiroides o llegó a los ganglios u otros órganos, se prefiere quitarla toda [2]",
+      "fuente": 2,
+      "cita": "Total thyroidectomy with lymph node dissection should be preferred as the initial surgical treatment in patients with thyroid cancer larger than 4 cm (cT3a), any tumor of any size with gross extrathyroidal extension (cT3b or cT4), or those with clinically evident nodal (cN1) or distant metastatic disease (cM1)"
+    },
+    {
+      "texto": "Entre 2 y 4 cm y con bajo riesgo, quitar un lóbulo también es una opción [2]",
+      "fuente": 2,
+      "cita": "in patients with low-risk, unilateral thyroid cancer measuring >2 cm but <4 cm (cT2N0M0), lobectomy may be preferred as the initial operation"
+    },
+    {
+      "texto": "Sin tiroides necesitarás hormona de por vida; con un lóbulo, cerca de 1 de cada 5 personas la necesita [11]",
+      "fuente": 11,
+      "cita": "If you have a total thyroidectomy, you will need to take thyroid hormone medicine every day for life. After a lobectomy, about 1 in 5 people may need thyroid hormone medicine."
+    },
+    {
+      "texto": "El medular se trata quitando toda la tiroides, salvo que haya metástasis [7]",
+      "fuente": 7,
+      "cita": "Patients with MTC are treated with total thyroidectomy unless there is evidence of distant metastasis"
+    },
+    {
+      "texto": "En el anaplásico se aconseja buscar la alteración BRAF V600E, porque hay medicamentos dirigidos contra ella [7]",
+      "fuente": 7,
+      "cita": "approved the combination of dabrafenib and trametinib for the treatment of unresectable or metastatic anaplastic thyroid cancer with a BRAF V600E variant. Molecular testing for the BRAF V600E variant is advised for patients with anaplastic thyroid cancer."
+    },
+    {
+      "texto": "En el papilar y el folicular se usan la ecografía del cuello y la tiroglobulina, una proteína que producen las células tiroideas normales y las de estos cánceres [11]",
+      "fuente": 11,
+      "cita": "Thyroglobulin is a protein made by normal thyroid cells and differentiated thyroid cancer cells."
+    },
+    {
+      "texto": "Sirve sobre todo si te quitaron toda la tiroides [11]",
+      "fuente": 11,
+      "cita": "This test is most useful after the entire thyroid has been removed"
+    },
+    {
+      "texto": "Sirve sobre todo si te quitaron toda la tiroides [11]; tras quitar un solo lóbulo no se pide de rutina [4]",
+      "fuente": 4,
+      "cita": "routine serum Tg measurement is not recommended in patients after lobectomy"
+    },
+    {
+      "texto": "Si está baja y empieza a subir, puede indicar que el cáncer volvió [11]",
+      "fuente": 11,
+      "cita": "If the level is low and then starts to rise, it may be a sign that thyroid cancer has returned."
+    },
+    {
+      "texto": "Pide que midan también los anticuerpos contra ella, porque dificultan leer el resultado [11]",
+      "fuente": 11,
+      "cita": "Thyroglobulin antibodies when detected in the blood can make thyroglobulin blood test harder to interpret."
+    },
+    {
+      "texto": "Si era de bajo riesgo y te quitaron toda la tiroides, tras 10 a 15 años sin señales de enfermedad se habla de remisión completa y ya no hacen falta los análisis de rutina para buscar el cáncer [4]",
+      "fuente": 4,
+      "cita": "In low-risk DTC patients treated with total thyroidectomy alone who demonstrate a sustained excellent response for 10–15 years, routine biochemical follow-up for thyroid cancer is not required; these patients can be considered in complete remission"
+    },
+    {
+      "texto": "La TSH se sigue midiendo de por vida [8]",
+      "fuente": 8,
+      "cita": "lifelong thyroid hormone replacement lifelong monitoring of thyroid function"
+    },
+    {
+      "texto": "En el medular se siguen la calcitonina y otro marcador, el CEA [12]",
+      "fuente": 12,
+      "cita": "Measurement of calcitonin and CEA are a necessary routine part of the follow-up of patients with MTC."
+    },
+    {
+      "texto": "NICE pide a los profesionales no hacerlo, porque muchas personas sienten que se minimiza lo que viven [8]",
+      "fuente": 8,
+      "cita": "Do not refer to thyroid cancer as a 'good cancer' because many people do not find this reassuring and it can cause them to feel that their diagnosis is unimportant."
+    },
+    {
+      "texto": "Pide citas adicionales si te ayudan a estar mejor de ánimo [8]",
+      "fuente": 8,
+      "cita": "Consider further appointments if they will benefit a person's psychological wellbeing, even if they are not indicated for physical reasons."
+    },
+    {
+      "texto": "Dejar los controles porque te sientes bien: puede volver muchos años después [11]",
+      "fuente": 11,
+      "cita": "thyroid cancer can return, sometimes many years after treatment"
+    },
+    {
+      "texto": "Supervivencia relativa a 5 años de personas diagnosticadas en Estados Unidos entre 2015 y 2021 [6]",
+      "fuente": 6,
+      "cita": "based on people diagnosed with thyroid cancer between 2015 and 2021"
+    },
+    {
+      "texto": "Sirve para la etapa en que se descubrió el cáncer, no para una recaída [6]",
+      "fuente": 6,
+      "cita": "These numbers apply only to the stage of the cancer when it is first diagnosed. They do not apply later on if the cancer grows, spreads, or comes back after treatment."
+    },
+    {
+      "texto": "Sirve para la etapa en que se descubrió el cáncer, no para una recaída [6], y no predice tu caso [5]",
+      "fuente": 5,
+      "cita": "they cannot be used to predict exactly what will happen to an individual patient"
+    },
+    {
+      "texto": "Más de 99 % [6]",
+      "fuente": 6,
+      "cita": "Papillary thyroid cancer SEER Stage 5-Year Relative Survival Rate Localized >99% Regional 99% Distant 71%"
+    },
+    {
+      "texto": "99 % [6]",
+      "fuente": 6,
+      "cita": "Papillary thyroid cancer SEER Stage 5-Year Relative Survival Rate Localized >99% Regional 99% Distant 71%"
+    },
+    {
+      "texto": "71 % [6]",
+      "fuente": 6,
+      "cita": "Papillary thyroid cancer SEER Stage 5-Year Relative Survival Rate Localized >99% Regional 99% Distant 71%"
+    },
+    {
+      "texto": "Más de 99 % [6]",
+      "fuente": 6,
+      "cita": "Follicular thyroid cancer SEER Stage 5-Year Relative Survival Rate Localized >99% Regional 97% Distant 62%"
+    },
+    {
+      "texto": "97 % [6]",
+      "fuente": 6,
+      "cita": "Follicular thyroid cancer SEER Stage 5-Year Relative Survival Rate Localized >99% Regional 97% Distant 62%"
+    },
+    {
+      "texto": "62 % [6]",
+      "fuente": 6,
+      "cita": "Follicular thyroid cancer SEER Stage 5-Year Relative Survival Rate Localized >99% Regional 97% Distant 62%"
+    },
+    {
+      "texto": "Más de 99 % [6]",
+      "fuente": 6,
+      "cita": "Medullary thyroid cancer SEER Stage 5-Year Relative Survival Rate Localized >99% Regional 94% Distant 50%"
+    },
+    {
+      "texto": "94 % [6]",
+      "fuente": 6,
+      "cita": "Medullary thyroid cancer SEER Stage 5-Year Relative Survival Rate Localized >99% Regional 94% Distant 50%"
+    },
+    {
+      "texto": "50 % [6]",
+      "fuente": 6,
+      "cita": "Medullary thyroid cancer SEER Stage 5-Year Relative Survival Rate Localized >99% Regional 94% Distant 50%"
+    },
+    {
+      "texto": "45 % [6]",
+      "fuente": 6,
+      "cita": "Anaplastic thyroid cancer SEER Stage 5-Year Relative Survival Rate Localized 45% Regional 14% Distant 5%"
+    },
+    {
+      "texto": "14 % [6]",
+      "fuente": 6,
+      "cita": "Anaplastic thyroid cancer SEER Stage 5-Year Relative Survival Rate Localized 45% Regional 14% Distant 5%"
+    },
+    {
+      "texto": "5 % [6]",
+      "fuente": 6,
+      "cita": "Anaplastic thyroid cancer SEER Stage 5-Year Relative Survival Rate Localized 45% Regional 14% Distant 5%"
+    },
+    {
+      "texto": "El yodo radiactivo (I-131) destruye restos de tiroides y células del cáncer que captan yodo [11]",
+      "fuente": 11,
+      "cita": "Normal thyroid cells and many differentiated thyroid cancer cells take up iodine. Radioactive iodine can destroy remaining thyroid tissue"
+    },
+    {
+      "texto": "En un ensayo que evaluó a 698 personas a los 5 años, no tuvo análisis ni imágenes anormales el 93,2 % sin yodo y el 94,8 % con yodo [9]",
+      "fuente": 9,
+      "cita": "enrolled, 698 were evaluable at 5 years. … The proportions of patients without events were 93·2% in the no-radioiodine group and 94·8% in the radioiodine group"
+    },
+    {
+      "texto": "Riesgo intermedio: se puede considerar; es una decisión compartida [3]",
+      "fuente": 3,
+      "cita": "For patients with low-intermediate or intermediate-high risk DTC, adjuvant RAI therapy after total thyroidectomy may be considered to reduce the risk of recurrence"
+    },
+    {
+      "texto": "Riesgo alto o metástasis: se recomienda [3]",
+      "fuente": 3,
+      "cita": "For ATA high-risk DTC patients, adjuvant RAI therapy after total thyroidectomy is routinely recommended (Strong recommendation, Moderate-quality evidence). In patients diagnosed with DTC who have distant metastases, RAI therapy after total thyroidectomy is routinely recommended"
+    },
+    {
+      "texto": "Cáncer medular: no se usa [7]",
+      "fuente": 7,
+      "cita": "Radioactive iodine is not used in the treatment of patients with MTC."
+    },
+    {
+      "texto": "Efectos posibles: boca seca e inflamación de las glándulas salivales, pasajeras en la mayoría, y un riesgo muy bajo de otro cáncer [8]",
+      "fuente": 8,
+      "cita": "there is the potential for dry mouth and salivary gland inflammation, both of which are temporary in most people there is a potential but very low risk of RAI causing new primary second cancers"
+    },
+    {
+      "texto": "También cambios del gusto, ojos secos y, en hombres con dosis repetidas, menos fertilidad [11]",
+      "fuente": 11,
+      "cita": "Temporary changes in taste Dry mouth Dry eyes Watery eyes … In men, repeated radioactive iodine treatments may affect fertility."
+    },
+    {
+      "texto": "No se da en el embarazo ni en la lactancia: se espera al menos 3 meses después de dejar de lactar, y luego se evita el embarazo al menos 6 meses [3]",
+      "fuente": 3,
+      "cita": "pregnancy should be avoided for at least 6 months after treatment (Good Practice Statement). B. RAI should not be administered to breastfeeding women. Based on the clinical situation, treatment should be postponed until at least 3 months after cessation of breastfeeding or milk expression."
+    },
+    {
+      "texto": "Antes del tratamiento suele pedirse una dieta baja en yodo durante 1 o 2 semanas [15]",
+      "fuente": 15,
+      "cita": "Patients preparing for this treatment are usually told to follow a low iodine diet (50 mcg or less per day) for 1 to 2 weeks before treatment begins."
+    },
+    {
+      "texto": "Hacerlo sin necesidad puede afectar el corazón y los huesos [8]",
+      "fuente": 8,
+      "cita": "reducing TSH suppression may lower the risk of developing bone and cardiac problems"
+    },
+    {
+      "texto": "TSH dentro del rango normal [4]",
+      "fuente": 4,
+      "cita": "in patients with an excellent response, TSH is recommended to be maintained within the normal reference range. In those with an indeterminate response, TSH is likewise recommended to be kept within the reference range"
+    },
+    {
+      "texto": "Si tu cáncer era de alto riesgo, se decide caso a caso [4]",
+      "fuente": 4,
+      "cita": "the decision to reduce TSH levels below the reference range should be individualized. … high-risk patients are likely to benefit more from subnormal TSH levels compared to low-risk patients"
+    },
+    {
+      "texto": "Riesgo bajo o intermedio sin recurrencia: no se aconseja mantenerla suprimida a largo plazo [4]",
+      "fuente": 4,
+      "cita": "long-term TSH suppression is not recommended in low- or intermediate-risk patients without biochemical or structural evidence of recurrence"
+    },
+    {
+      "texto": "Con señales de enfermedad en la sangre o en imágenes: por debajo del rango normal [4]",
+      "fuente": 4,
+      "cita": "In patients with biochemical or structural incomplete response, TSH suppression below the reference range is recommended"
+    },
+    {
+      "texto": "La guía británica NICE sí la mantiene por debajo de 0,1 mUI/L tras cirugía total y yodo, hasta la revisión de los 9 a 12 meses, salvo que otra enfermedad lo desaconseje [8]",
+      "fuente": 8,
+      "cita": "Do not offer thyroid-stimulating hormone (TSH) suppression to people who: … have significant comorbidities that mean low TSH levels should be avoided. … Offer thyroid hormone at doses that will suppress TSH to below 0.1 mIU/litre to people who have had total or completion thyroidectomy and RAI. … Continue TSH suppression until follow-up review at 9 to 12 months after initial treatment has been completed."
+    },
+    {
+      "texto": "En el medular no hace falta suprimirla [12]",
+      "fuente": 12,
+      "cita": "There is no need to keep TSH suppressed in patients with MTC."
+    },
+    {
+      "texto": "Muchas personas se curan con cirugía, a veces seguida de yodo radiactivo [11]",
+      "fuente": 11,
+      "cita": "Many people are cured with surgery, sometimes followed by radioactive iodine treatment."
+    },
+    {
+      "texto": "El resumen de la guía ATA de 2025 da más peso a la vigilancia activa [1]",
+      "fuente": 1,
+      "cita": "greater emphasis on active surveillance and lobectomy"
+    },
+    {
+      "texto": "Puede ser una opción para personas seleccionadas con un papilar de 1 cm o menos, sin ganglios ni metástasis, con ecografías periódicas del cuello [2]",
+      "fuente": 2,
+      "cita": "active surveillance may be an appropriate treatment strategy for selected patients with cT1aN0M0 papillary thyroid cancer … should be followed up using neck ultrasound"
+    },
+    {
+      "texto": "En los estudios reunidos, a los 5 años creció 3 mm o más el 5,3 % y llegó a los ganglios el 1,6 % [10]",
+      "fuente": 10,
+      "cita": "size enlargement of 3 mm or more … The pooled proportion of size enlargement occurring at 5 years was 5.3% [95% confidence interval (CI), 4.4-6.4%], and the pooled proportion of 5-year lymph node metastasis was 1.6%"
+    },
+    {
+      "texto": "Si un papilar o un folicular se detecta en el embarazo, la mayoría puede esperar la cirugía hasta después del parto [4]",
+      "fuente": 4,
+      "cita": "The majority of pregnant patients can safely postpone surgery until after delivery."
+    },
+    {
+      "texto": "Si no puede esperar, se prefiere el segundo trimestre [8]",
+      "fuente": 8,
+      "cita": "When surgery cannot be delayed until after pregnancy, do it during the second trimester, if possible."
+    },
+    {
+      "texto": "Si ya te trataron, la meta de TSH suele ser la misma de antes, con control cada 4 semanas hasta la semana 16 a 20 y otro entre la 26 y la 32 [4]",
+      "fuente": 4,
+      "cita": "TSH targets in pregnant patients are generally the same as those set before pregnancy. … TSH should be monitored approximately every 4 weeks until 16–20 weeks of gestation, and at least once between 26–32 weeks"
+    },
+    {
+      "texto": "Si tu cáncer es medular, sí conviene preguntar: se busca una alteración del gen RET y, si aparece, se estudia también a la familia [7]",
+      "fuente": 7,
+      "cita": "Patients with MTC (whether hereditary or sporadic) are tested for RET pathogenic variants, and if RET variants are detected, family members will also be tested."
+    },
+    {
+      "texto": "Si te cuesta respirar o no puedes tragar [16]",
+      "fuente": 16,
+      "cita": "red flag symptoms to look out for (for example, shortness of breath, rapid growth of nodules, hoarse voice, swallowing difficulties)"
+    }
+  ],
+  "discrepancias": [
+    "La guía ATA 2025 completa no se pudo leer (la editorial bloquea la consulta y PMC no entrega el texto). Sus recomendaciones se citan por tres revisiones de acceso abierto (Uludag 2025, partes 1 a 3) y por su resumen ejecutivo en PubMed. La lobectomía, la vigilancia y la remisión coinciden con otra reseña independiente (Nguyen 2026, doi 10.1002/ohn.70367). Las metas de TSH dependen de una sola fuente secundaria: Karla debe contrastarlas con el original.",
+    "TSH: NICE 2022 suprime por debajo de 0,1 mUI/L tras cirugía total y yodo hasta la revisión de 9 a 12 meses, salvo comorbilidades, y luego 0,3 a 2,0 si la respuesta es excelente. ATA 2025 individualiza desde el inicio. La página pone primero la guía más reciente y menciona la británica.",
+    "Yodo: NICE lo ofrece en T3, T4, N1 o M1 y lo considera en T2; ATA 2025 lo deja como opción en los dos grupos intermedios y lo recomienda en alto riesgo o metástasis.",
+    "Lactancia antes del yodo: ATA 2025, según Uludag, al menos 3 meses tras dejar de lactar; la página de pacientes de la ATA dice al menos 6 semanas. Se escribió el plazo de la guía.",
+    "Embarazo después del yodo: ATA 2025, al menos 6 meses; la página de pacientes de la ATA dice 6 a 12.",
+    "Seguimiento en bajo riesgo: NICE no sigue de rutina un microcarcinoma único operado (T1a), hace hasta 5 años sin yodo y 2 a 5 años tras el yodo; ATA 2025 habla de remisión completa a los 10 a 15 años. La página da el plazo de la ATA.",
+    "Dieta baja en yodo: el NIH dice que es lo habitual, pero que no está claro que mejore el resultado del tratamiento.",
+    "Supervivencia: SEER (2016-2022) y la American Cancer Society (2015-2021) usan periodos distintos. En el medular, el NCI da supervivencia global de 86 % a 5 años y la ACS supervivencia relativa de 93 %: miden cosas diferentes.",
+    "No se encontró supervivencia por tipo y etapa de Colombia con una fuente que se pudiera abrir y citar; la página lo dice."
+  ]
+}
