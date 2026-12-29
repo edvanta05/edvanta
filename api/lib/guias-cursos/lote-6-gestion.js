@@ -47,20 +47,32 @@ export const GUIAS_LOTE_6 = {
       ['¿Cómo aplicar lo aprendido en una farmacia?', 'Escogiendo un proceso, como la recepción técnica o la dispensación, y midiendo cómo funciona.'],
     ],
   },
+  // Ya no es un tercer nivel: desde dic-2026 el enlace sh-9949 lleva al
+  // «Curso de gestión de calidad» de Edutin (ISO 9001:2015). Migración 320.
+  // La duración, la práctica y el certificado que citan las preguntas se
+  // comprobaron en la página del curso en Edutin el 29-dic-2026.
   'gestion-de-calidad-iii-9949': {
-    tituloSeo: 'Curso de gestión de calidad III en Edutin',
-    meta: 'Tercer nivel de la ruta de gestión de calidad de Edutin Academy, en español, con la guía de Edvanta sobre análisis de causas y mejora.',
-    porQue: 'En la mitad de una ruta de calidad, el foco pasa de describir los procesos a mejorarlos: analizar causas, probar cambios y comprobar si funcionaron. Es la etapa en la que conviene practicar herramientas como el diagrama de causa y efecto o los cinco porqués con problemas reales.',
+    tituloSeo: 'Curso de gestión de calidad ISO 9001 gratis',
+    meta: 'Curso gratis de gestión de calidad ISO 9001:2015 en Edutin: procesos, riesgos, control documental, auditoría interna y mejora continua, a tu ritmo.',
+    porQue: 'La ISO 9001:2015 es el idioma común de la calidad. La usan laboratorios, distribuidoras, operadores logísticos, IPS y droguerías que buscan certificarse o, simplemente, trabajar con procesos claros y medibles. Conocer sus requisitos —contexto, riesgos, control documental, auditoría interna y mejora continua— te permite participar en una certificación, preparar una auditoría y proponer cambios con argumentos. En el sector farmacéutico, la norma ordena el sistema de gestión y convive con las buenas prácticas que exige el INVIMA, que fijan los requisitos técnicos del producto.',
     aplicaciones: [
-      'Analizar la causa raíz de un problema recurrente de tu área.',
-      'Proponer una acción correctiva y definir cómo medir su efecto.',
-      'Presentar el análisis al equipo con datos.',
+      'Levantar el mapa de procesos de tu área y caracterizar cada proceso con sus entradas, salidas, responsables e indicadores.',
+      'Construir la matriz de riesgos y oportunidades de un proceso y definir controles para los más críticos.',
+      'Preparar una auditoría interna y tratar sus no conformidades con análisis de causa y acciones correctivas.',
     ],
-    paraQuien: ['Quienes avanzan en la ruta de gestión de calidad', 'Analistas de calidad que inician en mejora continua'],
-    complementa: [['Curso gratis: Gestión de Desviaciones y CAPA', '/curso-de-gestion-de-desviaciones-y-capa'], ['Guía: CAPA y desviaciones', '/articulos/cursos-gratis-capa-desviaciones'], CALIDAD],
+    paraQuien: [
+      'Profesionales que implementan o mejoran un sistema de gestión de calidad en su organización',
+      'Químicos farmacéuticos, regentes y coordinadores de servicios farmacéuticos o bodegas',
+      'Técnicos y analistas que quieren fortalecer sus conocimientos en procesos y calidad',
+      'Estudiantes que buscan entender la aplicación práctica de la norma ISO 9001',
+    ],
+    complementa: [CALIDAD, ISO, ['Curso gratis: Gestión de Desviaciones y CAPA', '/curso-de-gestion-de-desviaciones-y-capa']],
     preguntas: [
-      ['¿Qué son los cinco porqués?', 'Una técnica que pregunta varias veces por qué ocurrió algo hasta llegar a una causa sobre la que se puede actuar.'],
-      ['¿Qué es una acción correctiva?', 'Una acción que elimina la causa de un problema para que no se repita.'],
+      ['¿El curso de gestión de calidad es gratis?', 'Sí. Se estudia gratis en Edutin Academy: creas tu cuenta y accedes a todas las clases. El certificado es opcional y Edutin lo cobra aparte.'],
+      ['¿Cuánto dura el curso?', 'Edutin estima seis semanas, con una dedicación de una a dos horas por semana. Son seis unidades y 27 clases en video que estudias a tu ritmo.'],
+      ['¿Incluye práctica?', 'Sí. A lo largo del curso construyes, paso a paso, el sistema de gestión de calidad de una empresa del sector agroindustrial que busca certificarse en la ISO 9001:2015.'],
+      ['¿Este curso me forma como auditor ISO 9001?', 'No. Te da las bases para participar en la implementación del sistema y en sus auditorías internas. La formación como auditor interno o auditor líder es un curso aparte, basado en la norma ISO 19011.'],
+      ['¿Sirve para la industria farmacéutica?', 'Sí, como base del sistema de gestión. Para los requisitos propios de los medicamentos, compleméntalo con las buenas prácticas de manufactura y con el curso gratis de Gestión de Calidad Farmacéutica de Edvanta.'],
     ],
   },
   'gestion-de-calidad-iv-15597': {

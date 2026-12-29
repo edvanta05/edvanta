@@ -25,7 +25,11 @@ function Clase({ clase, n, abierta, clinico }) {
   return <li>{clase.ruta ? <Link className={clases} to={clase.ruta}>{dentro}</Link> : <div className={clases}>{dentro}</div>}</li>;
 }
 
-export default function ProgramaDelCurso({ temario, unidad, onUnidad, claseAbierta, notaPrimera, clinico = false }) {
+/**
+ * fuente: el proveedor que publica el programa, en los cursos de otra
+ * plataforma. El temario es suyo y se dice.
+ */
+export default function ProgramaDelCurso({ temario, unidad, onUnidad, claseAbierta, notaPrimera, clinico = false, fuente = null }) {
   const unidades = temario.map((u, i) => ({ ...u, ...partesDeUnidad(u.title, i) }));
   const varias = unidades.length > 1;
   return (
@@ -33,6 +37,7 @@ export default function ProgramaDelCurso({ temario, unidad, onUnidad, claseAbier
       <span id="contenido" className="u-anc" />
       <div className="wrap">
         <h2>Programa del curso</h2>
+        {fuente && <p className="u-pfu">Programa publicado por {fuente}. Las clases se estudian en su plataforma.</p>}
         <div className={`u-pg${varias ? '' : ' u-una'}`}>
           {varias && (
             <div className="u-un" role="group" aria-label="Unidades">

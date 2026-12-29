@@ -602,3 +602,19 @@
   :where(.pg) .u-h.u-po .tx{width:100%}
   :where(.pg) .u-h.u-po .ph{height:auto;aspect-ratio:4/3;max-height:440px;object-position:0 0}
 }
+
+/* Héroe con la portada oficial de otra plataforma, en tarjeta (29-dic-2026).
+   La portada trae su título y su gráfico pintados: va entera, sin máscara. */
+:where(.pg) .u-h.u-tj{background:linear-gradient(115deg,#f4f1fb 0%,#f4f1fb 46%,#e9f1fa 100%)}
+:where(.pg) .u-h.u-tj:after{display:none}
+:where(.pg) .u-pz{margin:0}
+:where(.pg) .u-pz img{display:block;width:100%;height:auto;border-radius:24px;background:#fff;box-shadow:0 34px 80px -30px #152d6070}
+:where(.pg) .u-pz figcaption{margin-top:14px;font-size:15px;line-height:1.4;color:#4a436f;text-align:center}
+@media(min-width:901px){
+  :where(.pg) .u-pz{position:absolute;top:40px;bottom:118px;right:max(5%,calc((100% - 1300px)/2));width:min(45%,620px);display:flex;flex-direction:column;justify-content:center}
+}
+@media(max-width:900px){
+  :where(.pg) .u-pz{width:90%;margin:4px auto 92px}
+  :where(.pg) .u-pz img{border-radius:18px}
+}
+.pg .u-p .u-pfu{margin-top:12px;font-size:16px;color:#d9d6ec}

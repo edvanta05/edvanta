@@ -350,7 +350,7 @@ la ficha (`/curso-de-farmacologia-clinica`); si el código ya no existe, a
 | `/cursos/gestion-de-calidad-ii-9948` | `/curso-de-gestion-de-calidad-ii` | Gestión de calidad II |
 | `/cursos/gestion-de-proyectos` | `/curso-de-gestion-de-proyectos` | Gestión de proyectos |
 | `/cursos/lean-six-sigma` | `/curso-de-lean-six-sigma` | Lean Six Sigma |
-| `/cursos/gestion-de-calidad-iii-9949` | `/curso-de-gestion-de-calidad-iii` | Gestión de calidad III |
+| `/cursos/gestion-de-calidad-iii-9949` | `/curso-de-gestion-de-calidad-iii` | Gestión de calidad |
 | `/cursos/contabilidad-financiera-22588` | `/curso-de-contabilidad-financiera` | Contabilidad financiera |
 | `/cursos/auditoria-ii-13821` | `/curso-de-auditoria-ii` | Auditoría II |
 | `/cursos/asistente-administrativo-21034` | `/curso-de-asistente-administrativo` | Asistente administrativo |

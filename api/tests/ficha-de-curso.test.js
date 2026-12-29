@@ -137,6 +137,61 @@ describe('ficha de un curso curado', () => {
   });
 });
 
+describe('un curado con lo que publica el proveedor (provider_details)', () => {
+  const base = {
+    id: 120, title: 'Gestión de calidad', slug: 'gestion-de-calidad-iii-9949', provider: 'edutin',
+    affiliate_url: 'https://edutin.com/sh-9949', level: 'mixed', language: 'Spanish', skills: [],
+    instructor: 'Karina Ortiz', institution: 'Edutin Academy',
+  };
+  const conDetalles = fichaDeCursoCurado({
+    ...base,
+    provider_details: {
+      fuente: 'https://edutin.com/curso-de-gestion-de-calidad',
+      requisitos: 'No se requieren conocimientos previos.',
+      certificado: { nota: 'Edutin certifica un diplomado de 120 horas.', condiciones: 'Es opcional y se paga aparte.' },
+      temario: [
+        { title: 'Unidad 1. Fundamentos', lessons: [{ title: 'Introducción', hasVideo: true }, { title: 'Sistema de gestión', hasVideo: true }] },
+        { title: 'Unidad 2. Sin clases', lessons: [] },
+        { title: '', lessons: [{ title: 'Huérfana' }] },
+        { title: 'Unidad 3. Auditoría', lessons: [{ title: '  ' }, { title: 'No conformidades', hasVideo: 'sí' }] },
+      ],
+    },
+  });
+
+  it('enseña el temario revisado y cuenta unidades y clases, sin las vacías', () => {
+    expect(conDetalles.temario.map((u) => u.title)).toEqual(['Unidad 1. Fundamentos', 'Unidad 3. Auditoría']);
+    expect(conDetalles.unidades).toBe(2);
+    expect(conDetalles.clases).toBe(3);
+    expect(conDetalles.capacidades.verTemario).toBe(true);
+    // Solo un true de verdad marca el video.
+    expect(conDetalles.temario[1].lessons[0]).toEqual({ title: 'No conformidades', hasVideo: false });
+    expect(conDetalles.fuenteDelTemario).toBe('https://edutin.com/curso-de-gestion-de-calidad');
+  });
+
+  it('dice los requisitos y el certificado del proveedor, que sigue siendo suyo', () => {
+    expect(conDetalles.requisitos).toBe('No se requieren conocimientos previos.');
+    expect(conDetalles.certificado.estado).toBe('pending_confirmation');
+    expect(conDetalles.certificado.confirmado).toBe(true);
+    expect(conDetalles.certificado.nota).toMatch(/120 horas/);
+    // Las horas que certifica no son la duración del curso.
+    expect(conDetalles.certificado.horas).toBeNull();
+    expect(conDetalles.autoria).toBe('Karina Ortiz');
+  });
+
+  it('sin provider_details, o con basura, queda como antes', () => {
+    for (const provider_details of [null, 'texto', [], { temario: 'x', certificado: { nota: '' } }]) {
+      const f = fichaDeCursoCurado({ ...base, provider_details });
+      expect(f.temario).toEqual([]);
+      expect(f.unidades).toBeNull();
+      expect(f.clases).toBeNull();
+      expect(f.capacidades.verTemario).toBe(false);
+      expect(f.requisitos).toBeNull();
+      expect(f.certificado.confirmado).toBeUndefined();
+      expect(f.fuenteDelTemario).toBeNull();
+    }
+  });
+});
+
 
 describe('nada se rellena con ceros', () => {
   it('sin duración ni clases, los campos van en null y no en 0', () => {
