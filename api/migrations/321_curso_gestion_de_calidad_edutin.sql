@@ -1,5 +1,5 @@
 -- ============================================================
---  320 · «Gestión de calidad III» pasa a ser «Gestión de calidad»
+--  321 · «Gestión de calidad III» pasa a ser «Gestión de calidad»
 --
 --  El enlace de este curso curado (edutin.com/sh-9949) ya no lleva a un
 --  tercer nivel: Edutin lo redirige a su «Curso de gestión de calidad»

@@ -48,7 +48,7 @@ export const GUIAS_LOTE_6 = {
     ],
   },
   // Ya no es un tercer nivel: desde dic-2026 el enlace sh-9949 lleva al
-  // «Curso de gestión de calidad» de Edutin (ISO 9001:2015). Migración 320.
+  // «Curso de gestión de calidad» de Edutin (ISO 9001:2015). Migración 321.
   // La duración, la práctica y el certificado que citan las preguntas se
   // comprobaron en la página del curso en Edutin el 29-dic-2026.
   'gestion-de-calidad-iii-9949': {

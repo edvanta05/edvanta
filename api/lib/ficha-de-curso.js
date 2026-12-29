@@ -126,7 +126,7 @@ function certificado({ propio, curso }) {
 
 /**
  * Lo que el proveedor publica de su curso y Edvanta revisó en su página
- * (courses.provider_details, migración 320): temario, requisitos y
+ * (courses.provider_details, migración 321): temario, requisitos y
  * certificado, con la fuente y la fecha. Lo que no esté o no tenga la
  * forma esperada se descarta: la ficha calla antes que mostrar un
  * temario a medias.
