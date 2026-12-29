@@ -43,6 +43,15 @@ import { ToastProvider } from './ui/Toast';
 const Resumen = lazy(() => import('./pages/admin/Resumen'));
 const Finanzas = lazy(() => import('./pages/admin/Finanzas'));
 const Estadistica = lazy(() => import('./pages/admin/Estadistica'));
+const EstrategiaLayout = lazy(() => import('./pages/admin/estrategia/Estrategia'));
+const EstrategiaQueHacer = lazy(() => import('./pages/admin/estrategia/Estrategia').then((m) => ({ default: m.QueHacer })));
+const EstrategiaPronostico = lazy(() => import('./pages/admin/estrategia/Pronostico'));
+const EstrategiaClientes = lazy(() => import('./pages/admin/estrategia/Clientes'));
+const EstrategiaCampanas = lazy(() => import('./pages/admin/estrategia/Campanas'));
+const EstrategiaCursos = lazy(() => import('./pages/admin/estrategia/Rendimiento').then((m) => ({ default: m.CursosQueVenden })));
+const EstrategiaCorreos = lazy(() => import('./pages/admin/estrategia/Rendimiento').then((m) => ({ default: m.CorreosQueVenden })));
+const EstrategiaExperimentos = lazy(() => import('./pages/admin/estrategia/Experimentos'));
+const EstrategiaSimulador = lazy(() => import('./pages/admin/estrategia/Simulador'));
 const AnaliticaLayout = lazy(() => import('./pages/admin/analitica/Analitica'));
 const AnaliticaResumen = lazy(() => import('./pages/admin/analitica/Analitica').then((m) => ({ default: m.AnaliticaResumen })));
 const AnaliticaTrafico = lazy(() => import('./pages/admin/analitica/Trafico'));
@@ -172,6 +181,7 @@ const TITLES = [
   [/^(?:\/aula|\/campus)\/admin\/finanzas/, 'Finanzas'],
   [/^(?:\/aula|\/campus)\/admin\/estadistica/, 'Estadística'],
   [/^(?:\/aula|\/campus)\/admin\/analitica/, 'Analítica y segmentos'],
+  [/^(?:\/aula|\/campus)\/admin\/estrategia/, 'Estrategia comercial'],
   [/^(?:\/aula|\/campus)\/admin\/participantes\/importar/, 'Importar participantes'],
   [/^(?:\/aula|\/campus)\/admin\/participantes/, 'Participantes'],
   [/^(?:\/aula|\/campus)\/admin/, 'Administración'],
@@ -307,6 +317,16 @@ export default function AulaApp({ base = AULA_PROFESIONAL }) {
               <Route path="afiliados/:id" element={<AdminAfiliado />} />
               <Route path="finanzas" element={<Finanzas />} />
               <Route path="estadistica" element={<Estadistica />} />
+              <Route path="estrategia" element={<EstrategiaLayout />}>
+                <Route index element={<EstrategiaQueHacer />} />
+                <Route path="pronostico" element={<EstrategiaPronostico />} />
+                <Route path="clientes" element={<EstrategiaClientes />} />
+                <Route path="campanas" element={<EstrategiaCampanas />} />
+                <Route path="cursos" element={<EstrategiaCursos />} />
+                <Route path="correos" element={<EstrategiaCorreos />} />
+                <Route path="experimentos" element={<EstrategiaExperimentos />} />
+                <Route path="simulador" element={<EstrategiaSimulador />} />
+              </Route>
               <Route path="analitica" element={<AnaliticaLayout />}>
                 <Route index element={<AnaliticaResumen />} />
                 <Route path="trafico" element={<AnaliticaTrafico />} />

@@ -13,6 +13,7 @@ import { randomUUID } from 'node:crypto';
 import { afterAll, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { azar, suma } from '../lib/aula/estrategia/nucleo.js';
 import { armarEnlace, destinoDe } from '../lib/aula/estrategia/campanas.js';
+import { leer } from '../lib/aula/estrategia/experimentos.js';
 import { seedUser, startTestApp } from './helpers.js';
 
 const AHORA = new Date('2026-12-16T20:00:00Z'); // miércoles, 3 p. m. en Bogotá
@@ -364,7 +365,7 @@ describe('recomendaciones', () => {
     const x = (await a.get(`${E}/acciones`)).data.pendientes.find((y) => y.clave === 'pagos-sin-terminar');
     expect(x.titulo).toBe('Recupera 2 pagos sin terminar');
     expect(x.valor).toBe(160000 * 0.4);
-    expect(x.comoSeCalcula).toContain('40 %');
+    expect(x.comoSeCalcula).toContain('40\u00a0%');
   });
 });
 
@@ -376,5 +377,23 @@ describe('correos', () => {
     await pago(x, cursos[0], hace(3)); await pago(y, cursos[0], hace(5));
     const { data } = await a.get(`${E}/correos`);
     expect(data.items.map((c) => [c.clave, c.enviados, c.ventas, c.valor])).toEqual([['pago-pendiente', 2, 1, 80000], ['curso-completado', 1, 0, 0]]);
+  });
+});
+
+describe('lectura de una prueba A/B antes de completar la muestra', () => {
+  const e = { versiones: [{ clave: 'a', nombre: 'A' }, { clave: 'b', nombre: 'B' }], mejoraMinima: 0.5, inicio: hace(10), fin: null };
+  it('una diferencia normal todavía no decide', () => {
+    const r = leer(e, [{ n: 400, x: 20 }, { n: 400, x: 34 }], AHORA);
+    expect(r.versionesMedidas[1].contraControl.p).toBeLessThan(0.06);
+    expect(r.lectura.estado).toBe('falta');
+    expect(r.diasRestantes).toBeGreaterThan(0);
+  });
+  it('una diferencia enorme sí', () => {
+    const r = leer(e, [{ n: 560, x: 29 }, { n: 510, x: 62 }], AHORA);
+    expect(r.lectura).toMatchObject({ estado: 'gana', ganadora: 'b' });
+    expect(r.diasRestantes).toBeNull();
+  });
+  it('pero nunca con muy poca gente', () => {
+    expect(leer(e, [{ n: 60, x: 2 }, { n: 60, x: 30 }], AHORA).lectura.estado).toBe('falta');
   });
 });

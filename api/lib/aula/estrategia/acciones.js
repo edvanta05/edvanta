@@ -18,7 +18,9 @@ import { DIA, pronostico, sumarDias, vigilancia } from './ventas.js';
 import { tableroDeCampanas } from './campanas.js';
 
 const pesos = (n) => `$${Math.round(n).toLocaleString('es-CO')}`;
-const pct = (x) => `${Math.round(x * 100)} %`;
+const pct = (x) => `${Math.round(x * 100)}\u00a0%`;
+// Lo estimado se dice redondo: tres cifras ya son más de lo que se sabe.
+const cerca = (n) => { const e = 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, n))) - 1); return `$${(Math.round(n / e) * e).toLocaleString('es-CO')}`; };
 const cosas = (n, uno, varios) => `${n.toLocaleString('es-CO')} ${n === 1 ? uno : varios}`;
 const PANEL = '/aula/admin';
 
@@ -91,7 +93,7 @@ export async function calcularAcciones(db, { now = new Date() } = {}) {
     poner({
       clave: `ritmo-${pron.mes}`, tipo: 'alerta', urgencia: 3, titulo: 'Al ritmo actual, este mes no llega a la meta',
       detalle: `Faltan ${pesos(pron.faltaParaMeta)}: ${cosas(pron.ventasParaMeta, 'venta', 'ventas')} del valor promedio en ${cosas(pron.faltanDias, 'día', 'días')}.`,
-      evidencia: `Probabilidad de llegar: ${pct(pron.probabilidad)}. Cierre más probable: ${pesos(pron.cierre.medio)}.`, ir: `${PANEL}/estrategia/pronostico`, boton: 'Ver el pronóstico',
+      evidencia: `${pron.probabilidad < 0.01 ? 'Es casi imposible' : `Probabilidad: ${pct(pron.probabilidad)}`} si todo sigue igual. Cierre más probable: cerca de ${cerca(pron.cierre.medio)}.`, ir: `${PANEL}/estrategia/pronostico`, boton: 'Ver el pronóstico',
     });
   }
 

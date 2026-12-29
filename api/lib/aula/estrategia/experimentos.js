@@ -11,7 +11,7 @@ import { audit } from '../audit.js';
 import { many, one } from '../db.js';
 import { badRequest, conflict, id as idField, notFound, num, str } from '../http.js';
 import { campanaPorId } from './campanas.js';
-import { compararProporciones, muestraPorVersion, probabilidadDeSerMejor, wilson } from './nucleo.js';
+import { compararProporciones, muestraPorVersion, probabilidadDeSerMejor, suma, wilson } from './nucleo.js';
 import { todasLasVentas } from './ventas.js';
 
 const CLAVE = /^[a-z0-9]+([._-][a-z0-9]+)*$/;
@@ -89,17 +89,21 @@ export function leer(e, c, now) {
   const porDia = dias >= 1 ? menor / dias : null;
   const prob = total ? probabilidadDeSerMejor(c, { vueltas: 8000 }) : null;
   const versiones = e.versiones.map((v, i) => ({ ...v, ...c[i], intervalo: wilson(c[i].x, c[i].n), probabilidad: prob ? prob[i] : null, contraControl: i ? compararProporciones(control.x, control.n, c[i].x, c[i].n, confianza) : null }));
-  const lista = necesaria !== null && menor >= necesaria;
+  // Se decide al completar la muestra. Antes, solo si la diferencia es enorme
+  // (p < 0,001, Haybittle–Peto): mirar cada día con el 5 % normal daría falsas ganadoras.
+  const evidente = base !== null && menor >= 100 && suma(c.map((v) => v.x)) >= 25
+    && versiones.slice(1).every((v) => v.contraControl && v.contraControl.p < 0.001 / otras.length);
+  const lista = necesaria !== null && (menor >= necesaria || evidente);
   const conDiferencia = versiones.slice(1).filter((v) => v.contraControl && v.contraControl.p < 1 - confianza);
   const mejor = conDiferencia.filter((v) => v.contraControl.diferencia > 0).sort((a, b) => b.contraControl.tasaB - a.contraControl.tasaB)[0];
   let lectura;
   if (!total) lectura = { estado: 'sin-visitas', texto: 'Todavía no hay visitas con los enlaces de estas versiones.' };
   else if (necesaria === null) lectura = { estado: 'falta', texto: 'Faltan datos de la versión actual para calcular cuántas personas se necesitan (mínimo 30, con al menos un éxito).' };
-  else if (!lista) lectura = { estado: 'falta', texto: 'Aún no decidas: con esta muestra, la diferencia que se ve puede ser azar.' };
+  else if (!lista) lectura = { estado: 'falta', texto: 'Aún no decidas: falta gente para saber si la diferencia es real o azar.' };
   else if (mejor) lectura = { estado: 'gana', ganadora: mejor.clave, texto: `«${mejor.nombre}» funciona mejor. La diferencia no se explica por azar.` };
   else if (conDiferencia.length === otras.length) lectura = { estado: 'gana', ganadora: versiones[0].clave, texto: `Conserva «${versiones[0].nombre}»: las otras versiones rinden menos.` };
   else lectura = { estado: 'igual', texto: `No hay una diferencia de ${Math.round(e.mejoraMinima * 100)} % o más. Quédate con la que prefieras y prueba un cambio más grande.` };
-  return { ...e, versionesMedidas: versiones, necesaria, avance: necesaria ? Math.min(1, menor / necesaria) : null, dias: Math.floor(dias), diasRestantes: !lista && necesaria && porDia ? Math.ceil((necesaria - menor) / porDia) : null, lectura };
+  return { ...e, versionesMedidas: versiones, necesaria, avance: necesaria ? (lista ? 1 : Math.min(1, menor / necesaria)) : null, dias: Math.floor(dias), diasRestantes: !lista && necesaria && porDia ? Math.ceil((necesaria - menor) / porDia) : null, lectura };
 }
 
 export async function listarExperimentos(db, { now = new Date() } = {}) {

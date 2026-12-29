@@ -18,11 +18,12 @@ import { DIA, todasLasVentas } from './ventas.js';
 const HORIZONTE = 30;
 export const MINIMOS = Object.freeze({ compras: 40, examen: 10, auc: 0.62 });
 const VARIABLES = [
-  ['inscripciones', 'Cursos en los que está'], ['recientes', 'Se inscribió hace poco'], ['terminados', 'Cursos terminados'], ['porComprar', 'Terminó un curso y no ha pagado el certificado'],
+  ['inscripciones', 'Está en varios cursos'], ['recientes', 'Se inscribió hace poco'], ['terminados', 'Ha terminado cursos'], ['porComprar', 'Terminó un curso y no ha pagado el certificado'],
   ['pagoAbierto', 'Empezó un pago y no lo cerró'], ['comprasPrevias', 'Ya había comprado'], ['antiguedad', 'Tiempo desde que abrió la cuenta'], ['silencio', 'Tiempo sin actividad registrada'],
 ];
 
-const contar = (xs, f) => xs.reduce((t, x) => t + (f(x) ? 1 : 0), 0);
+// Ayudan a calcular, pero no le dicen nada a quien va a escribir.
+const NO_ES_RAZON = new Set(['antiguedad', 'silencio']);
 function foto(p, t) {
   const ins = p.inscripciones.filter((e) => e.alta <= t);
   const compras = p.ventas.filter((v) => v <= t);
@@ -81,6 +82,11 @@ export async function propension(db, { now = new Date(), limite = 200 } = {}) {
   const calidad = auc(puntajes, examen.y);
   if (calidad === null || calidad < MINIMOS.auc) return { ...base, motivo: 'no-acierta', auc: calidad };
 
+  // El modelo ordena bien, pero puede exagerar: el examen ajusta cuánto creerle (Platt).
+  const logit = (p) => { const q = Math.min(1 - 1e-6, Math.max(1e-6, p)); return Math.log(q / (1 - q)); };
+  const ajuste = entrenar(puntajes.map((p) => [logit(p)]), examen.y, { l2: 1 });
+  const calibrar = (p) => predecir(ajuste, [logit(p)]).p;
+
   // Cuántos compraron entre los de mayor puntaje, frente a escribirle a cualquiera.
   const orden = puntajes.map((p, i) => ({ p, y: examen.y[i] })).sort((a, b) => b.p - a.p);
   const top = orden.slice(0, Math.max(1, Math.round(orden.length * 0.1)));
@@ -88,8 +94,8 @@ export async function propension(db, { now = new Date(), limite = 200 } = {}) {
   const modelo = entrenar(fotos.flatMap((f) => f.X), fotos.flatMap((f) => f.y), { l2: 3 });
   const hoy = gente.map((p) => {
     const { p: prob, aportes } = predecir(modelo, foto(p, t0));
-    const porque = aportes.map((a, j) => ({ a, nombre: VARIABLES[j][1] })).filter((x) => x.a > 0.15).sort((a, b) => b.a - a.a).slice(0, 2).map((x) => x.nombre);
-    return { id: p.id, correo: p.correo, nombre: p.nombre, apto: p.apto, probabilidad: prob, porque };
+    const porque = aportes.map((a, j) => ({ a, clave: VARIABLES[j][0], nombre: VARIABLES[j][1] })).filter((x) => x.a > 0.15 && !NO_ES_RAZON.has(x.clave)).sort((a, b) => b.a - a.a).slice(0, 2).map((x) => x.nombre);
+    return { id: p.id, correo: p.correo, nombre: p.nombre, apto: p.apto, probabilidad: calibrar(prob), porque };
   }).sort((a, b) => b.probabilidad - a.probabilidad);
   return {
     ...base, listo: true, auc: calidad, tasaBase, esperadas: suma(hoy.map((p) => p.probabilidad)),
