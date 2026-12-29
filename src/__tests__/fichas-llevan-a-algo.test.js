@@ -9,7 +9,8 @@
  */
 import { describe, expect, it } from 'vitest';
 import { FICHAS } from '../data/medicamentos/fichas.js';
-import { siguientePasoDeFicha, temaDeFicha } from '../data/medicamentos/siguientePaso.js';
+import { siguientePasoDeFicha, siguientePasoDeSalud, temaDeFicha } from '../data/medicamentos/siguientePaso.js';
+import { BIBLIOTECA_SALUD } from '../data/salud/biblioteca.js';
 import { GUIAS_DEL_AULA } from '../data/ebooks/vitrina.js';
 
 const A_LA_VENTA = new Set(GUIAS_DEL_AULA.map((g) => g.slug));
@@ -50,6 +51,22 @@ describe('a dónde lleva una ficha de medicamento', () => {
     for (const ficha of FICHAS) {
       const urls = siguientePasoDeFicha(ficha).map((p) => p.url);
       expect(new Set(urls).size).toBe(urls.length);
+    }
+  });
+
+  it.each(BIBLIOTECA_SALUD.map((a) => [a.slug, a]))('/salud/%s también ofrece a dónde seguir', (_, articulo) => {
+    const pasos = siguientePasoDeSalud(articulo);
+    expect(pasos.length).toBeGreaterThanOrEqual(2);
+    expect(new Set(pasos.map((p) => p.url)).size).toBe(pasos.length);
+    for (const paso of pasos) {
+      expect(paso.para).toBeTruthy();
+      if (paso.url.startsWith('/ebooks/')) {
+        expect(A_LA_VENTA.has(paso.url.replace('/ebooks/', ''))).toBe(true);
+      } else if (paso.url.startsWith('/escuelas/')) {
+        expect(ESCUELAS.has(paso.url)).toBe(true);
+      } else {
+        expect(paso.url).toBe('/vademecum');
+      }
     }
   });
 

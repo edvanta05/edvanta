@@ -114,4 +114,87 @@ export function siguientePasoDeFicha(ficha) {
   return pasos;
 }
 
+/**
+ * Lo mismo para las 200 fichas de /salud/, que tampoco llevaban a ninguna
+ * parte: solo enlazaban unas a otras.
+ *
+ * Aquí el destino se decide primero por el tema de la ficha y, si no hay
+ * uno claro, por su categoría: una planta o un suplemento llevan a la guía
+ * de alimentación y plantas medicinales, que es exactamente su tema; un
+ * medicamento, a la guía de su condición cuando existe.
+ */
+const TEMAS_DE_SALUD = [
+  {
+    id: 'tiroides',
+    prueba: /metimazol|propiltiouracilo|tiroide|yodo-povidona|selenio/,
+    pacientes: guia('guia-de-la-tiroides-para-pacientes', 'Guía de la tiroides para pacientes', 'Guía para pacientes: el tratamiento, los controles y la vida diaria.'),
+  },
+  {
+    id: 'autoinmune',
+    prueba: /hidroxicloroquina|metotrexato|azatioprina|micofenolato|tacrolimus|ciclosporina|sirolimus/,
+    pacientes: guia('artritis-reumatoide-guia-para-pacientes', 'Artritis reumatoide: guía para pacientes', 'Guía para pacientes: el tratamiento de fondo, los controles y las alarmas.'),
+  },
+  {
+    id: 'huesos',
+    prueba: /alendronato|risedronato|denosumab|teriparatida|calcio|vitamina-d/,
+    pacientes: guia('dolor-huesos-piel-y-salud-mental', 'Dolor, huesos, piel y salud mental', 'Guía para pacientes: los huesos, el calcio y lo que de verdad los protege.'),
+  },
+  {
+    id: 'salud-mental',
+    prueba: /litio|valproato|lamotrigina|levetiracetam|carbamazepina|fenitoina|topiramato|metilfenidato|donepezilo|memantina|melatonina/,
+    pacientes: guia('dolor-huesos-piel-y-salud-mental', 'Dolor, huesos, piel y salud mental', 'Guía para pacientes: qué esperar del tratamiento y por qué no se suspende solo.'),
+  },
+  {
+    id: 'dolor',
+    prueba: /morfina|oxicodona|fentanilo|buprenorfina|lidocaina|sumatriptan|propranolol|glucosamina/,
+    pacientes: guia('dolor-huesos-piel-y-salud-mental', 'Dolor, huesos, piel y salud mental', 'Guía para pacientes: el dolor y su tratamiento, sin promesas.'),
+  },
+  {
+    id: 'piel',
+    prueba: /isotretinoina|adapaleno|peroxido-de-benzoilo|protector-solar|crema-hidratante|colageno/,
+    pacientes: guia('dolor-huesos-piel-y-salud-mental', 'Dolor, huesos, piel y salud mental', 'Guía para pacientes: la piel, el sol y lo que se le aplica.'),
+  },
+  {
+    id: 'urinario',
+    prueba: /tamsulosina|finasterida|dutasterida|sildenafilo|tadalafilo|oxibutinina|solifenacina|mirabegron|cranberry/,
+    pacientes: guia('digestion-rinones-y-respiracion', 'Digestión, riñones y respiración', 'Guía para pacientes: la próstata, la vejiga y los riñones.'),
+  },
+  {
+    id: 'digestivo',
+    prueba: /probiotico|fibra|sales-de-rehidratacion|carbon-activado|bicarbonato|jengibre|menta|hierbabuena|manzanilla/,
+    pacientes: guia('digestion-rinones-y-respiracion', 'Digestión, riñones y respiración', 'Guía para pacientes: molestias digestivas y cuándo consultar.'),
+  },
+  {
+    id: 'metabolico',
+    prueba: /canela|cromo|berberina|stevia|omega-3|coenzima|levodopa|cabergolina/,
+    pacientes: guia('diabetes-presion-alta-y-corazon', 'Diabetes, presión alta y corazón', 'Guía para pacientes: el azúcar, la presión y el corazón.'),
+  },
+];
+
+const POR_CATEGORIA = {
+  planta: guia('alimentacion-peso-y-plantas-medicinales', 'Alimentación, peso y plantas medicinales', 'Guía para pacientes: qué respalda la evidencia y qué no, planta por planta.'),
+  suplemento: guia('alimentacion-peso-y-plantas-medicinales', 'Alimentación, peso y plantas medicinales', 'Guía para pacientes: suplementos, para qué sirven y cuándo sobran.'),
+  vitamina: guia('alimentacion-peso-y-plantas-medicinales', 'Alimentación, peso y plantas medicinales', 'Guía para pacientes: vitaminas, de la comida y del frasco.'),
+  cuidado: guia('fichas-de-medicamentos-para-pacientes', 'Fichas de medicamentos para pacientes', 'Guía para pacientes: cómo leer una etiqueta y usar bien lo del botiquín.'),
+  medicamento: guia('fichas-de-medicamentos-para-pacientes', 'Fichas de medicamentos para pacientes', 'Guía para pacientes: cómo leer la caja, el prospecto y las alarmas.'),
+};
+
+export const temaDeSalud = (articulo) => {
+  if (!articulo) return null;
+  const texto = `${limpio(articulo.slug)} ${limpio(articulo.nombre)}`;
+  return TEMAS_DE_SALUD.find((t) => t.prueba.test(texto)) || null;
+};
+
+export function siguientePasoDeSalud(articulo) {
+  if (!articulo) return [];
+  const tema = temaDeSalud(articulo);
+  const propia = tema?.pacientes || POR_CATEGORIA[articulo.categoria] || POR_CATEGORIA.cuidado;
+  const pasos = [{ ...propia, para: 'Si lo tomas tú o alguien que acompañas' }];
+  if (articulo.categoria === 'medicamento') {
+    pasos.push({ ...VADEMECUM, para: 'Si lo formulas o lo dispensas' });
+  }
+  pasos.push({ ...ESCUELA_CLINICA, para: 'Si quieres formarte en el tema' });
+  return pasos;
+}
+
 export { ESCUELA_CLINICA, ESCUELA_REGULATORIA, VADEMECUM };

@@ -12,6 +12,8 @@ import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
 import { Aviso, Filas, HeroeCorto, NoEsta, Preguntas } from '../components/estudio/piezas';
 import { articuloDeSalud, BIBLIOTECA_SALUD, CATEGORIAS_SALUD, robotsDeArticuloSalud } from '../data/salud/biblioteca.js';
+import { siguientePasoDeSalud } from '../data/medicamentos/siguientePaso.js';
+import SiguientePaso from '../components/estudio/SiguientePaso.jsx';
 import { crearVecinosDeSalud, TITULO_MAS_SALUD } from '../lib/articulosRelacionados';
 
 // Los vecinos de la misma categoría (mismo cálculo que el HTML estático).
@@ -172,6 +174,9 @@ export default function BibliotecaSaludArticulo() {
                   <Filas items={[['Ver la biblioteca', '/salud'], ['Fichas de medicamentos', '/medicamentos'], ['Artículos de salud', '/articulos']]} />
                 </section>
               </aside>
+            </div>
+            <div className="wrap">
+              <SiguientePaso pasos={siguientePasoDeSalud(articulo)} nombre={articulo.nombre} />
             </div>
             <div className="wrap">
               <Aviso>

@@ -68,6 +68,10 @@ describe('fichas ampliadas', () => {
       const html = htmlDeFichaAmpliada(slug);
       for (const s of f.secciones) expect(html).toContain(`<h2>${s.titulo}</h2>`);
     }
-    expect(htmlDeFichaAmpliada('ketoprofeno')).toBe('');
+    // Una ficha sin versión ampliada no genera HTML. La cefpodoxima no
+    // tiene prospecto en CIMA (ni vigente ni histórico), así que sigue
+    // siendo el caso de control.
+    expect(FICHAS_AMPLIADAS.cefpodoxima).toBeUndefined();
+    expect(htmlDeFichaAmpliada('cefpodoxima')).toBe('');
   });
 });
