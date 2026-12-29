@@ -100,6 +100,21 @@ function certificado({ propio, curso }) {
     };
   }
   const p = PROVEEDORES[curso.provider];
+  // Lo que el proveedor publica de su certificado, revisado en su página
+  // (courses.provider_details). Sigue siendo suyo: el estado no cambia.
+  const delProveedor = detallesDelProveedor(curso).certificado;
+  if (delProveedor) {
+    return {
+      estado: 'pending_confirmation',
+      confirmado: true,
+      emisor: p?.nombre || texto(curso.provider),
+      condiciones: delProveedor.condiciones,
+      // Las horas que certifica el proveedor no son las que dura el curso:
+      // no se usan como duración.
+      horas: null,
+      nota: delProveedor.nota,
+    };
+  }
   return {
     estado: 'pending_confirmation',
     emisor: p?.nombre || texto(curso.provider),
@@ -107,6 +122,29 @@ function certificado({ propio, curso }) {
     horas: null,
     nota: 'Las condiciones del certificado las define el proveedor. Consúltalas en su sitio antes de inscribirte.',
   };
+}
+
+/**
+ * Lo que el proveedor publica de su curso y Edvanta revisó en su página
+ * (courses.provider_details, migración 321): temario, requisitos y
+ * certificado, con la fuente y la fecha. Lo que no esté o no tenga la
+ * forma esperada se descarta: la ficha calla antes que mostrar un
+ * temario a medias.
+ */
+export function detallesDelProveedor(curso) {
+  const d = curso?.provider_details;
+  if (!d || typeof d !== 'object' || Array.isArray(d)) return { temario: [], requisitos: null, certificado: null };
+  const temario = (Array.isArray(d.temario) ? d.temario : [])
+    .map((u) => ({
+      title: texto(u?.title),
+      lessons: (Array.isArray(u?.lessons) ? u.lessons : [])
+        .map((l) => ({ title: texto(l?.title), hasVideo: l?.hasVideo === true }))
+        .filter((l) => l.title),
+    }))
+    .filter((u) => u.title && u.lessons.length);
+  const c = d.certificado;
+  const certificado = c && texto(c.nota) ? { nota: texto(c.nota), condiciones: texto(c.condiciones) } : null;
+  return { temario, requisitos: texto(d.requisitos), certificado };
 }
 
 /**
@@ -198,6 +236,10 @@ export function fichaDeCursoPropio(curso, temario) {
 export function fichaDeCursoCurado(curso) {
   const p = PROVEEDORES[curso.provider] || { nombre: texto(curso.provider), accion: 'Ver el curso' };
   const enlace = texto(curso.affiliate_url) || texto(curso.original_url);
+  // El temario solo si el proveedor lo publica y está revisado (provider_details).
+  const detalles = detallesDelProveedor(curso);
+  const temario = detalles.temario;
+  const clases = temario.reduce((n, u) => n + u.lessons.length, 0);
   return {
     id: `${curso.provider}-${curso.id}`,
     variante: curso.provider,
@@ -211,7 +253,7 @@ export function fichaDeCursoCurado(curso) {
     descripcionHtml: null,
     objetivo: null,
     publico: null,
-    requisitos: null,
+    requisitos: detalles.requisitos,
     queAprenderas: Array.isArray(curso.skills) ? curso.skills.filter(Boolean) : [],
     categoria: texto(curso.category),
     area: texto(curso.professional_area),
@@ -220,22 +262,24 @@ export function fichaDeCursoCurado(curso) {
     modalidad: MODALIDADES[curso.modality] || null,
     duracionMinutos: null,
     duracionTexto: texto(curso.duration),
-    unidades: null,
-    clases: null,
+    unidades: temario.length || null,
+    clases: clases || null,
     portada: texto(curso.image_url),
     // El docente está vacío en los 176; la institución sí consta en 111.
     autoria: texto(curso.instructor) || texto(curso.institution),
     institucion: texto(curso.institution),
-    // De los curados no hay temario revisado: enseñar uno inventado
-    // sería lo peor que puede hacer esta página.
-    temario: [],
+    // De los curados no hay temario propio: solo el que publica el
+    // proveedor y Edvanta revisó en su página. Inventar uno sería lo peor
+    // que puede hacer esta página.
+    temario,
+    fuenteDelTemario: temario.length ? texto(curso.provider_details?.fuente) : null,
     precio: {
       tipo: texto(curso.price_type),
       // Un precio sin fecha de verificación no se enseña como vigente.
       verificado: false,
     },
     certificado: certificado({ propio: false, curso }),
-    capacidades: capacidades({ propio: false, temario: [], curso }),
+    capacidades: capacidades({ propio: false, temario, curso }),
     valoraciones: { promedio: null, total: 0, distribucion: null },
     // rating y review_count están vacíos en los 176: no hay nada que atribuir.
     valoracionesDelProveedor: null,

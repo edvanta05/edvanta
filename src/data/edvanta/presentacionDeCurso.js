@@ -43,10 +43,36 @@ const FOTO_POR_ESCUELA = {
   'marketing-y-comunicacion-farmaceutica': { src: '/img/escuelas/marketing.webp', chica: '/img/escuelas/marketing-640.webp', ancho: 1200, alt: 'Equipo de comunicación farmacéutica revisa piezas educativas para pacientes frente a una pantalla' },
 };
 
+/**
+ * El ancho de la portada en tarjeta (edvanta-curso.css, .u-pz). Lo usan
+ * FotoDeCurso y la precarga: si no coincidieran, el navegador se bajaría
+ * dos archivos distintos.
+ */
+export const SIZES_TARJETA = '(max-width: 900px) 90vw, 620px';
+
 /** Foto ancha con espacio para el texto: ocupa todo el héroe. */
 const FOTO_GENERAL = { ancha: true, src: '/img/inicio/aprende-a-tu-ritmo', movil: '/img/inicio/aprende-a-tu-ritmo-movil.webp', alt: 'Mujer con audífonos al cuello estudia en su computador en una sala con biblioteca' };
 
 const DESTACADOS = {
+  // Curso de Edutin (sh-9949 → su «Curso de gestión de calidad», 12938).
+  // La portada es la oficial del CDN de Edutin, sin retoques (29-dic-2026).
+  '/curso-de-gestion-de-calidad-iii': {
+    foto: {
+      tarjeta: true,
+      src: '/img/cursos/edutin/12938.jpg',
+      ancho: 800,
+      alto: 484,
+      grande: '/img/cursos/edutin/12938-1280.jpg',
+      anchoGrande: 1280,
+      alt: 'Portada oficial del curso de gestión de calidad de Edutin Academy, con el logo de la norma ISO 9001:2015',
+      credito: 'Portada oficial del curso en Edutin Academy',
+    },
+    corto: 'Gestión de calidad',
+    accion: 'Estudiar gratis',
+    lead: 'Diseña, implementa y mejora un sistema de gestión de calidad con la norma ISO 9001:2015, paso a paso y con un proyecto práctico de principio a fin. Sin conocimientos previos.',
+    nota: 'Gratis en Edutin Academy, a tu ritmo. El certificado es opcional y lo expide Edutin. Edvanta seleccionó el curso; no lo imparte.',
+    practicas: ['Ciclo PHVA', 'Contexto y partes interesadas', 'Caracterización de procesos', 'Riesgos y oportunidades', 'Control documental', 'Auditoría interna', 'No conformidades', 'Mejora continua'],
+  },
   '/curso-de-farmacoterapia-de-la-hipertension-arterial': {
     foto: { ancha: true, src: '/img/recursos/curso-hipertension', movil: '/img/recursos/curso-hipertension-800.webp', alt: 'Química farmacéutica de cabello castaño ajusta el manguito en el brazo descubierto de un paciente' },
     corto: 'Hipertensión arterial',
@@ -138,6 +164,13 @@ export function precargaDeFotoDeCurso(ficha) {
   const foto = fotoDeCurso(ficha);
   const esc = (t) => String(t ?? '').replaceAll('&', '&amp;').replaceAll('"', '&quot;');
   const soloEscritorio = 'media="not all and (max-width: 900px)"';
+  // La portada en tarjeta: el mismo srcset y sizes que FotoDeCurso.
+  if (foto.tarjeta) {
+    const variantes = foto.grande
+      ? ` imagesrcset="${esc(foto.src)} ${foto.ancho}w, ${esc(foto.grande)} ${foto.anchoGrande}w" imagesizes="${SIZES_TARJETA}"`
+      : '';
+    return `<link rel="preload" as="image" href="${esc(foto.src)}"${variantes} ${soloEscritorio} fetchpriority="high">`;
+  }
   if (foto.ancha) {
     return `<link rel="preload" as="image" href="${esc(foto.src)}.webp"`
       + ` imagesrcset="${esc(foto.src)}-1280.webp 1280w, ${esc(foto.src)}.webp 1920w" imagesizes="100vw"`

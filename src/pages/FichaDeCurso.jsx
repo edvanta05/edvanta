@@ -297,7 +297,7 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
       : `Curso completo con certificado: ${formatPrice(precioVisible)} COP.`)
     : '';
   const nota = !propio
-    ? `Se estudia en ${ficha.proveedor.nombre}. Edvanta lo seleccionó; no lo imparte.`
+    ? (destacado?.nota || `Se estudia en ${ficha.proveedor.nombre}. Edvanta lo seleccionó; no lo imparte.`)
     : estado === 'dentro'
       ? 'Ya estás inscrito. Puedes retomar el curso donde lo dejaste.'
       : precioVisible > 0
@@ -309,11 +309,13 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
   /**
    * El botón principal, según quién mira: crear la cuenta (en una ventana),
    * empezar la primera unidad, seguir el curso o ir a la otra plataforma.
+   * Un curso destacado de otra plataforma puede nombrar su botón
+   * («Estudiar gratis»): el enlace es el mismo, directo al curso.
    */
   const principal = (origen) => {
     if (!propio) {
       return ficha.capacidades.irAlProveedor && ficha.proveedor.enlace
-        ? <Boton href={ficha.proveedor.enlace} externo onClick={() => medirCta('proveedor', origen, ficha.url)}>{ficha.proveedor.accion}</Boton>
+        ? <Boton href={ficha.proveedor.enlace} externo onClick={() => medirCta('proveedor', origen, ficha.url)}>{destacado?.accion || ficha.proveedor.accion}</Boton>
         : null;
     }
     if (estado === 'dentro') return <Boton to={enAula}>Continuar el curso</Boton>;
@@ -382,6 +384,7 @@ export default function FichaDeCurso({ modo = 'propio', slugPublico = '' }) {
             claseAbierta={claseAbierta}
             clinico={escuela?.slug === 'salud-y-farmacia-clinica'}
             notaPrimera={conCertificado ? 'Gratis con tu cuenta' : null}
+            fuente={propio ? null : ficha.proveedor.nombre}
           />
         )}
         {claseAbierta && <ClasePorDentro clase={claseAbierta} destacada={destacado?.clase} onHay={setHayClase} />}

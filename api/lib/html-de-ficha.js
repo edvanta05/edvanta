@@ -93,7 +93,11 @@ export function preguntasDeCurso(ficha, emisor) {
   const propio = ficha.dondeSeEstudia === 'edvanta';
   const certificado = {
     available: `Sí. Al completar todas las clases obligatorias, emites desde tu aula el certificado de aprobación de ${emisor}: con tu nombre, el curso, sus horas y un código para verificarlo en edvanta.co/certificados.`,
-    pending_confirmation: `No lo tenemos confirmado. Las condiciones las define ${ficha.proveedor.nombre}; consúltalas en su sitio antes de inscribirte.`,
+    // Con lo que el proveedor publica de su certificado (revisado en su
+    // página), se dice; si no, que no está confirmado.
+    pending_confirmation: ficha.certificado?.confirmado
+      ? [ficha.certificado.nota, ficha.certificado.condiciones].filter(Boolean).join(' ')
+      : `No lo tenemos confirmado. Las condiciones las define ${ficha.proveedor.nombre}; consúltalas en su sitio antes de inscribirte.`,
     not_offered: 'Este curso no incluye certificado.',
   }[ficha.certificado?.estado];
   return [

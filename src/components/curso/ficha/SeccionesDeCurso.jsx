@@ -15,6 +15,7 @@ import { waLink } from '../../../config/links';
 import { AUTORA_PERFIL } from '../../../data/edvanta/eeat';
 import { esPortadaFinal, portadaChica } from '../../../data/portadas';
 import { guiasParaCurso } from '../../../data/guiaParaCurso';
+import { SIZES_TARJETA } from '../../../data/edvanta/presentacionDeCurso';
 import { MARCAS } from '../../../data/guiasVenta';
 import { EMISOR, FIRMA, textoDeHoras } from '../../../lib/certificado/formato';
 import { apartadosDeDescripcion, esCaso, nombreCorto, partesDeUnidad, partirComoPortada, partirTitulo, publicoEnLista } from '../../../lib/textosDeFicha';
@@ -41,8 +42,30 @@ const AFUERA = { target: '_blank', rel: 'noopener noreferrer' };
 
 /* ── Héroe ─────────────────────────────────────────────────── */
 
-/** La foto del héroe: ancha (con recorte para el celular) o la de la escuela. */
+/**
+ * La foto del héroe: ancha (con recorte para el celular), la de la escuela
+ * o, en tarjeta, la portada oficial de un curso de otra plataforma. La
+ * portada lleva su título y su gráfico pintados: se enseña entera, sin
+ * recortes ni máscaras, con su crédito debajo.
+ */
 export function FotoDeCurso({ foto }) {
+  if (foto.tarjeta) {
+    return (
+      <figure className="u-pz">
+        <img
+          src={foto.src}
+          srcSet={foto.grande ? `${foto.src} ${foto.ancho}w, ${foto.grande} ${foto.anchoGrande}w` : undefined}
+          sizes={foto.grande ? SIZES_TARJETA : undefined}
+          width={foto.ancho}
+          height={foto.alto}
+          alt={foto.alt}
+          decoding="async"
+          fetchpriority="high"
+        />
+        {foto.credito && <figcaption>{foto.credito}</figcaption>}
+      </figure>
+    );
+  }
   if (foto.ancha) {
     return (
       <picture>
@@ -68,6 +91,7 @@ export function marcoDeHeroe(foto) {
       style: { '--po-fondo': foto.fondo, '--po-a1': foto.arriba?.[0] || foto.fondo, '--po-a2': foto.arriba?.[1] || foto.fondo },
     };
   }
+  if (foto.tarjeta) return { className: 'ha l u-h u-tj' };
   return { className: `ha l u-h${foto.ancha ? '' : ' u-fe'}` };
 }
 

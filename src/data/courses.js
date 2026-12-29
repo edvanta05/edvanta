@@ -73,7 +73,7 @@ export const courses = [
   { id: 'sh-9948',  name: 'Gestión de calidad II',                category: 'Gestión Empresarial y Calidad', code: 'SH-9948',  url: 'https://edutin.com/sh-9948',  profiles: ['calidad'] },
   { id: 'sh-10262', name: 'Gestión de proyectos',                 category: 'Gestión Empresarial y Calidad', code: 'SH-10262', url: 'https://edutin.com/sh-10262', profiles: ['calidad'] },
   { id: 'sh-10218', name: 'Lean Six Sigma',                       category: 'Gestión Empresarial y Calidad', code: 'SH-10218', url: 'https://edutin.com/sh-10218', profiles: ['calidad'] },
-  { id: 'sh-9949',  name: 'Gestión de calidad III',               category: 'Gestión Empresarial y Calidad', code: 'SH-9949',  url: 'https://edutin.com/sh-9949',  profiles: ['calidad'] },
+  { id: 'sh-9949',  name: 'Gestión de calidad',                   category: 'Gestión Empresarial y Calidad', code: 'SH-9949',  url: 'https://edutin.com/sh-9949',  profiles: ['calidad'] },
   { id: 'sh-22588', name: 'Contabilidad financiera',              category: 'Gestión Empresarial y Calidad', code: 'SH-22588', url: 'https://edutin.com/sh-22588', profiles: [] },
   { id: 'sh-13821', name: 'Auditoría II',                         category: 'Gestión Empresarial y Calidad', code: 'SH-13821', url: 'https://edutin.com/sh-13821', profiles: ['calidad'] },
   { id: 'sh-21034', name: 'Asistente administrativo',             category: 'Gestión Empresarial y Calidad', code: 'SH-21034', url: 'https://edutin.com/sh-21034', profiles: ['empleabilidad'] },
