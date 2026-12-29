@@ -11,6 +11,7 @@ import { errorHandler, notFound } from '../../lib/aula/http.js';
 import { requireAulaHeader } from '../../lib/aula/security.js';
 import { adminAssistRouter } from './admin-assist.js';
 import { adminFinanzasRouter } from './admin-finanzas.js';
+import { adminEstrategiaRouter } from './admin-estrategia.js';
 import { adminOportunidadesRouter } from './admin-oportunidades.js';
 import { adminAuditRouter } from './admin-audit.js';
 import { adminCoursesRouter } from './admin-courses.js';
@@ -146,6 +147,8 @@ export function createAulaRouter({
   admin.use('/paypal', adminPayPalRouter(deps));
   // Analítica del sitio: tráfico, comportamiento, embudo, personas y segmentos.
   admin.use('/analitica', adminAnaliticaRouter({ now }));
+  // Estrategia comercial: qué hacer, pronóstico, clientes, campañas y pruebas.
+  admin.use('/estrategia', adminEstrategiaRouter());
   router.use('/admin', requireAdmin, admin);
 
   router.use((_req, _res, next) => next(notFound('Esta ruta del aula no existe.')));

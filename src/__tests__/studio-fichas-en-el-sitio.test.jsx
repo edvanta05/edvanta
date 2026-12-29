@@ -83,9 +83,15 @@ async function probar(ficha, [camino, Pagina], alternas) {
   hojas.forEach((h, i) => { nuevo = ponerRuta(nuevo, h.ruta, `${h.texto} zq${letras(i)}q`); });
   respuesta = { tipo: ficha.tipo, formato: 'ficha', slug: ficha.slug, ruta: ficha.ruta, seo: {}, cambios: cambiosDeFicha(datos, nuevo), publicadoEn: '2026-12-28T00:00:00Z' };
   const r = render(<CartProvider><MemoryRouter initialEntries={[ficha.ruta]}><Routes><Route path={camino} element={<Pagina slug={camino === '/:slug' ? ficha.slug : undefined} />} /></Routes></MemoryRouter></CartProvider>);
+  const buscar = () => {
+    const html = document.documentElement.outerHTML;
+    return [...new Set(hojas.filter((h, i) => !html.includes(`zq${letras(i)}q`) && !alternas?.test(h.ruta)).map((h) => h.ruta.replace(/\.\d+/g, '[]')))];
+  };
   await waitFor(() => expect(document.documentElement.outerHTML).toMatch(/zq[a-z]+q/), { timeout: 5000 });
-  const html = document.documentElement.outerHTML;
-  const faltan = [...new Set(hojas.filter((h, i) => !html.includes(`zq${letras(i)}q`) && !alternas?.test(h.ruta)).map((h) => h.ruta.replace(/\.\d+/g, '[]')))];
+  // El título y la descripción se escriben en un efecto, un instante después del
+  // cuerpo: con el equipo ocupado, mirar una sola vez daba un faltante falso.
+  await waitFor(() => expect(buscar()).toEqual([]), { timeout: 2000 }).catch(() => {});
+  const faltan = buscar();
   r.unmount();
   return faltan;
 }
