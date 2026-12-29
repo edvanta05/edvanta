@@ -82,10 +82,14 @@ export default function Marco() {
       {cajon && <button type="button" aria-label="Cerrar el menú" className="fixed inset-0 z-40 bg-black/30 lg:hidden" onClick={() => setCajon(false)} />}
       <aside className={`studio-lateral ${cajon ? 'translate-x-0' : '-translate-x-full'} lg:translate-x-0`}>
         <div className="flex h-16 items-center justify-between gap-2 px-4">
-          <Link to="/studio" className="flex min-w-0 items-center gap-2.5" aria-label="Edvanta Studio, inicio">
-            {corto ? <span aria-hidden="true" className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--studio-morado)] font-bold text-white">E</span> : <img src="/img/logo-edvanta.png" alt="" width="931" height="512" className="h-9 w-auto" />}
-            {!corto && <span className="border-l border-[var(--aula-border)] pl-2.5 text-sm font-bold text-[var(--studio-morado)]">Studio</span>}
-          </Link>
+          <div className="flex min-w-0 items-center gap-2.5">
+            {corto ? <Link to="/studio" aria-label="Edvanta Studio, tablero" className="flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--studio-morado)] font-bold text-white">E</Link> : (
+              <>
+                <Link to="/" aria-label="Ir al inicio de Edvanta"><img src="/img/logo-edvanta.png" alt="" width="931" height="512" className="h-9 w-auto" /></Link>
+                <Link to="/studio" className="border-l border-[var(--aula-border)] pl-2.5 text-sm font-bold text-[var(--studio-morado)]">Studio</Link>
+              </>
+            )}
+          </div>
           <button type="button" className="studio-icono lg:hidden" onClick={() => setCajon(false)} aria-label="Cerrar el menú"><X className="h-5 w-5" /></button>
         </div>
         <nav aria-label="Edvanta Studio" className="flex-1 overflow-y-auto px-3 pb-4">
@@ -93,7 +97,7 @@ export default function Marco() {
             const items = g.items.filter((i) => (!i.permiso || puede(i.permiso)) && (!i.sitio || !cursos) && (!i.externo || user?.role === 'admin'));
             return items.length > 0 && (
               <div key={g.titulo} className="mt-4 first:mt-1">
-                {!corto && <p className="px-3 pb-1 text-[11px] font-bold uppercase tracking-[0.1em] text-[var(--aula-subtle)]">{g.titulo}</p>}
+                {!corto && <p className="px-3 pb-1 text-xs font-bold uppercase tracking-[0.1em] text-[var(--aula-subtle)]">{g.titulo}</p>}
                 <ul className="space-y-0.5">{items.map(({ a, nombre, icono: Icono, fin, externo }) => (
                   <li key={a}><NavLink to={a} end={fin} title={corto ? nombre : undefined} aria-label={corto ? nombre : undefined} className={({ isActive }) => `studio-enlace ${isActive ? 'es-activo' : ''}`}>
                     <Icono className="h-[18px] w-[18px] shrink-0" aria-hidden="true" />{!corto && <span className="truncate">{nombre}</span>}{!corto && externo && <ArrowUpRight className="ml-auto h-3.5 w-3.5 text-[var(--aula-subtle)]" aria-label="se abre en el aula" />}

@@ -607,7 +607,7 @@ export default function ArticuloPage() {
 
       <header className="pg bp">
         <div className="hb in-h bp-hart">
-          <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Artículos', to: '/articulos' }, { label: art.category, to: rutaDeCategoria(art.category) }]} />
+          <Migas items={[{ label: 'Inicio', to: '/' }, { label: 'Artículos', to: '/articulos' }, ...(art.category === 'Artículos' ? [] : [{ label: art.category, to: rutaDeCategoria(art.category) }])]} />
           <div className="wrap">
             <div className="tx">
               <h1 className={art.title.length > 72 ? 'largo' : undefined}>{art.title}</h1>

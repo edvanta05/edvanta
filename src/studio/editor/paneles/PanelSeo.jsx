@@ -57,7 +57,7 @@ export default function PanelSeo({ contenido, seo, onChange, soloLectura = false
         <h2 className="text-sm font-bold">Al compartirla</h2>
         <div className="overflow-hidden rounded-xl border border-[var(--aula-border)]">
           <img src={urlDeMedioPublico(imagen)} alt="" className="aspect-[1.91/1] w-full bg-[var(--aula-surface-muted)] object-cover" />
-          <div className="bg-[var(--aula-surface-muted)] px-3 py-2"><p className="text-[11px] text-[var(--aula-muted)]">edvanta.co</p><p className="line-clamp-2 text-sm font-bold leading-snug">{titulo}</p><p className="line-clamp-1 text-xs text-[var(--aula-muted)]">{descripcion}</p></div>
+          <div className="bg-[var(--aula-surface-muted)] px-3 py-2"><p className="text-xs text-[var(--aula-muted)]">edvanta.co</p><p className="line-clamp-2 text-sm font-bold leading-snug">{titulo}</p><p className="line-clamp-1 text-xs text-[var(--aula-muted)]">{descripcion}</p></div>
         </div>
         <CampoMedio etiqueta="Imagen para compartir" clase="imagen" valor={s.imagen || ''} soloLectura={soloLectura} onChange={poner('imagen')} onMedio={(m) => poner('imagen')(m.ref)} />
         <p className="text-xs text-[var(--aula-muted)]">Horizontal, de 1200 × 630. Sin ella se usa la portada o la imagen general de Edvanta.</p>

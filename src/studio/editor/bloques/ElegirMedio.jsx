@@ -78,7 +78,7 @@ export default function ElegirMedio({ clase, onElegir, onCerrar }) {
                     <li key={m.id}>
                       <button type="button" onClick={() => onElegir(m)} className="block w-full overflow-hidden rounded-xl border border-[var(--aula-border)] text-left hover:border-[#5E51A8]">
                         <span className="block aspect-[4/3] bg-[var(--aula-surface-muted)]"><MiniaturaDeMedio m={m} /></span>
-                        <span className="block p-2"><span className="block truncate text-xs font-semibold">{m.titulo}</span><span className="flex items-center gap-1 text-[11px] text-[var(--aula-muted)]">{!m.publico && <Lock className="h-3 w-3" aria-label="Privado" />}{fmtBytes(m.peso)}</span></span>
+                        <span className="block p-2"><span className="block truncate text-xs font-semibold">{m.titulo}</span><span className="flex items-center gap-1 text-xs text-[var(--aula-muted)]">{!m.publico && <Lock className="h-3 w-3" aria-label="Privado" />}{fmtBytes(m.peso)}</span></span>
                       </button>
                     </li>
                   ))}

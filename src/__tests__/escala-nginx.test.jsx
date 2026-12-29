@@ -66,7 +66,7 @@ describe('microcaché de nginx', () => {
     const api = conCache.find((b) => b.cabecera.includes('/api/'));
     const permitidas = api.cabecera.match(/\(([^)]+)\)/)[1].split('|');
     expect(permitidas.sort()).toEqual([
-      'careers', 'certifications', 'clase-publica', 'companies', 'courses', 'cursos-edvanta', 'ficha',
+      'careers', 'certifications', 'clase-publica', 'companies', 'contenido', 'courses', 'cursos-edvanta', 'ficha',
       'groups', 'learning-paths', 'opportunities', 'projects', 'resources', 'search', 'skills',
     ]);
   });

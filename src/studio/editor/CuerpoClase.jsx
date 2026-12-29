@@ -170,7 +170,7 @@ function Bloque({ b, i, total, abierto, alternar, problemas, acciones, archivos,
             <span className="shrink-0 font-bold">{meta.label}</span>
             <span className="truncate text-[var(--aula-muted)]">{resumenDe(b)}</span>
           </button>
-          {lista.length > 0 && <span className="shrink-0 rounded-full bg-[var(--aula-warning-soft)] px-2 py-0.5 text-[11px] font-bold text-[var(--aula-warning)]">{lista.length === 1 ? '1 pendiente' : `${lista.length} pendientes`}</span>}
+          {lista.length > 0 && <span className="shrink-0 rounded-full bg-[var(--aula-warning-soft)] px-2 py-0.5 text-xs font-bold text-[var(--aula-warning)]">{lista.length === 1 ? '1 pendiente' : `${lista.length} pendientes`}</span>}
           {!soloLectura && (
             <>
               <span className="hidden sm:contents">

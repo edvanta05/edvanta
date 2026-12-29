@@ -207,7 +207,7 @@ for (const art of articulos) {
 
   const cuerpo = `
 <main class="mx-auto max-w-3xl px-4 py-10">
-  <nav aria-label="Ruta de navegación"><a href="/">Inicio</a> › <a href="/articulos">Artículos</a> › <a href="${rutaDeCategoria(art.category)}">${esc(art.category)}</a></nav>
+  <nav aria-label="Ruta de navegación"><a href="/">Inicio</a> › <a href="/articulos">Artículos</a>${art.category === 'Artículos' ? '' : ` › <a href="${rutaDeCategoria(art.category)}">${esc(art.category)}</a>`}</nav>
   <article>
     <p>${esc(art.category)}</p>
     <h1>${esc(art.title)}</h1>

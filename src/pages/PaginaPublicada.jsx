@@ -67,7 +67,7 @@ export default function PaginaPublicada() {
                   )}
                   <span className="inline-flex items-start gap-1.5"><CalendarDays className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />Actualizado el {fechaLarga(pagina.actualizado)}</span>
                 </p>
-                {pagina.portada?.src && <img src={urlDeMedio(pagina.portada.src)} alt={pagina.portada.alt || ''} className="mb-10 h-auto w-full rounded-[24px]" fetchpriority="high" decoding="async" />}
+                {pagina.portada?.src && <img src={urlDeMedio(pagina.portada.src)} alt={pagina.portada.alt || ''} className="mb-10 h-auto w-full rounded-[20px]" fetchpriority="high" decoding="async" />}
                 <Suspense fallback={<Renglones />}>
                   <DocumentoStudio doc={pagina.doc} referencias={pagina.referencias} medio={urlDeMedio} />
                 </Suspense>

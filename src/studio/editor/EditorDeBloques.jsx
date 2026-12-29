@@ -96,7 +96,7 @@ const Bloque = memo(({ b, i, total, plegado, errores, generales, acciones, soloL
             <Icono className="h-3.5 w-3.5 shrink-0 text-[#5E51A8]" aria-hidden="true" /><span className="shrink-0">{def.etiqueta}</span>
             {plegado && <span className="truncate font-normal">{resumenDe(b)}</span>}
           </button>
-          {n > 0 && <span className="rounded-full bg-[var(--aula-danger-soft)] px-2 py-0.5 text-[11px] font-bold text-[var(--aula-danger)]">{n === 1 ? '1 pendiente' : `${n} pendientes`}</span>}
+          {n > 0 && <span className="rounded-full bg-[var(--aula-danger-soft)] px-2 py-0.5 text-xs font-bold text-[var(--aula-danger)]">{n === 1 ? '1 pendiente' : `${n} pendientes`}</span>}
           {doc && !plegado && <IconButton size="sm" icon={vista ? EyeOff : Eye} label={vista ? 'Ocultar la vista' : 'Ver cómo queda'} onClick={() => setVista((v) => !v)} />}
           {!soloLectura && (
             <>

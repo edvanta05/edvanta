@@ -212,7 +212,7 @@ export default function CuerpoMonografia({ datos, onChange, soloLectura = false,
               <button type="button" aria-current={x.id === actual.id ? 'true' : undefined} onClick={() => abrir(x.id, false)} className={`flex w-full items-center gap-2 rounded-lg px-2.5 py-1.5 text-left text-[13px] leading-snug ${x.id === actual.id ? 'bg-white font-bold text-[var(--studio-morado)] shadow-sm' : x.falta ? 'text-[var(--aula-muted)] hover:bg-white' : 'font-medium hover:bg-white'}`}>
                 {x.lleno ? <Check className="h-3.5 w-3.5 shrink-0 text-[var(--studio-verde)]" aria-hidden="true" /> : <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--aula-border-strong)] mx-1" />}
                 <span className="min-w-0 flex-1">{x.nombre}<span className="sr-only">{x.lleno ? ', con contenido' : ', sin contenido'}</span></span>
-                {x.problemas.length > 0 && <span className="rounded-full bg-[var(--aula-danger-soft)] px-1.5 text-[11px] font-bold text-[var(--aula-danger)]">{x.problemas.length}<span className="sr-only"> por resolver</span></span>}
+                {x.problemas.length > 0 && <span className="rounded-full bg-[var(--aula-danger-soft)] px-1.5 text-xs font-bold text-[var(--aula-danger)]">{x.problemas.length}<span className="sr-only"> por resolver</span></span>}
               </button>
             </li>
           ))}
