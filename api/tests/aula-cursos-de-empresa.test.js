@@ -11,7 +11,7 @@ import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { seedUser, startTestApp } from './helpers.js';
-import { DIR_PAQUETES, cursoVigente, sembrarPaquetes, sincronizarArchivosDePaquetes } from '../lib/aula/paquetes-sembrados.js';
+import { DIR_PAQUETES, conteoDeMateriales, cursoVigente, materialesDeCampo, sembrarPaquetes, sincronizarArchivosDePaquetes } from '../lib/aula/paquetes-sembrados.js';
 import { asignarEmpresaPorDominio, leerDominios } from '../lib/aula/dominios-empresa.js';
 
 let t;
@@ -552,5 +552,89 @@ describe('revisión nueva de un paquete ya sembrado', () => {
     } finally {
       await rm(dir, { recursive: true, force: true });
     }
+  });
+
+  it('encuentra las piezas por las palabras de su título aunque el archivo se llame distinto, una pieza por archivo y solo del mismo tipo', async () => {
+    const paquete = JSON.parse(await readFile(path.join(DIR_PAQUETES, 'liratida-pharmarket.json'), 'utf8'));
+    // Otra empresa, para no mezclar con las piezas de las pruebas anteriores.
+    const { rows: [otra] } = await t.db.query("INSERT INTO aula_companies (name) VALUES ('Laboratorio de prueba palabras') RETURNING id");
+    const pieza = async (titulo, nombre, extension = 'pdf') => {
+      const { rows: [f] } = await t.db.query(
+        `INSERT INTO aula_files (storage_key, original_name, mime_type, extension, size_bytes, received_bytes, purpose, status)
+         VALUES ($1, $2, 'application/pdf', $3, 10, 10, 'material', 'listo') RETURNING id`,
+        [`material/${nombre}`, nombre, extension],
+      );
+      await t.db.query(
+        `INSERT INTO aula_field_materials (company_id, title, file_id, status, audience) VALUES ($1, $2, $3, 'borrador', 'interno')`,
+        [otra.id, titulo, f.id],
+      );
+      return Number(f.id);
+    };
+    const triptico = await pieza('LIRATIDA - TRIPTICO 2026', 'WhatsApp Document 2026-12-20.pdf');
+    const ficha = await pieza('Ficha Comercial LIRATIDA', 'ficha_final_v3.pdf');
+    await pieza('Ficha técnica (imagen)', 'ficha-tecnica.png', 'png');
+    const farmaco = await pieza('Material interno: Farmacología', 'cartilla1.pdf');
+    const halladas = await materialesDeCampo(t.db, paquete, otra.id);
+    // La ficha comercial sirve solo a un archivo; la imagen no va a un bloque PDF.
+    expect(Object.fromEntries(Object.entries(halladas).map(([k, v]) => [k, v.fileId]))).toEqual({
+      'ficha-comercial-v1': ficha, triptico, 'cartilla-farmacologia': farmaco,
+    });
+    expect(await conteoDeMateriales(t.db, otra.id)).toEqual({
+      total: 4, publicados: 0, porTipo: { pdf: 3, png: 1 }, conEnlace: 0, enlacesPorSitio: {}, archivosPorEstado: { listo: 4 },
+    });
+  });
+
+  it('una pieza que es un enlace (sin archivo en el aula) entra a sus clases como enlace, una sola vez', async () => {
+    const dir = await mkdtemp(path.join(tmpdir(), 'enlace-'));
+    try {
+      const paquete = JSON.parse(await readFile(path.join(DIR_PAQUETES, 'liratida-pharmarket.json'), 'utf8'));
+      await writeFile(path.join(dir, 'liratida-pharmarket.json'), JSON.stringify(paquete));
+      const { id: cursoId } = await cursoVigente(t.db, 'liratida-pharmarket');
+      const url = 'https://drive.google.com/file/d/1AbCdEf/view';
+      await t.db.query(
+        `INSERT INTO aula_field_materials (company_id, title, external_url, status, audience)
+         VALUES ($1, 'Cartilla de capacitación: Medicina interna', $2, 'borrador', 'interno')`,
+        [empresaId, url],
+      );
+      const usan = paquete.unidades.flatMap((u) => u.clases).filter((c) => c.bloques.some((b) => b.archivo === 'cartilla-medicina-interna'
+        || (b.type === 'archivos' && b.data.items.some((x) => x.archivo === 'cartilla-medicina-interna'))));
+      expect(usan.length).toBeGreaterThan(0);
+
+      const hechos = await sincronizarArchivosDePaquetes(t.db, { dir, storage: t.storage });
+      expect(hechos).toHaveLength(1);
+      expect(hechos[0].agregados).toBeGreaterThan(0);
+      const { rows: enlaces } = await t.db.query(
+        `SELECT l.title, b.data FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
+          WHERE l.course_id = $1 AND b.type = 'enlace' AND b.deleted_at IS NULL AND b.data->>'url' = $2`, [cursoId, url],
+      );
+      // Uno por clase que usa la cartilla, con el título del material.
+      expect(enlaces.map((e) => e.title).sort()).toEqual(usan.map((c) => c.title).sort());
+      expect(enlaces.every((e) => e.data.title.startsWith('Material de campo'))).toBe(true);
+      // Una segunda vuelta no repite nada.
+      expect(await sincronizarArchivosDePaquetes(t.db, { dir, storage: t.storage })).toEqual([]);
+      const c = await conteoDeMateriales(t.db, empresaId);
+      expect(c.conEnlace).toBe(1);
+      expect(c.enlacesPorSitio).toEqual({ 'drive.google.com': 1 });
+      expect(c.archivosPorEstado['sin archivo']).toBe(1);
+    } finally {
+      await rm(dir, { recursive: true, force: true });
+    }
+  });
+
+  it('usa también el tipo de la pieza (tríptico, ficha…) y dice, sin títulos, qué piezas quedaron sin usar', async () => {
+    const paquete = JSON.parse(await readFile(path.join(DIR_PAQUETES, 'liratida-pharmarket.json'), 'utf8'));
+    const { rows: [otra] } = await t.db.query("INSERT INTO aula_companies (name) VALUES ('Laboratorio de prueba tipos') RETURNING id");
+    const enlace = (titulo, kind, audience = 'medico') => t.db.query(
+      `INSERT INTO aula_field_materials (company_id, title, kind, audience, external_url, status)
+       VALUES ($1, $2, $3, $4, 'https://drive.google.com/file/d/x/view', 'borrador') RETURNING id`,
+      [otra.id, titulo, kind, audience],
+    );
+    await enlace('Pieza para la visita 2026', 'triptico');
+    await enlace('Lámina de inicio', 'lamina');
+    const halladas = await materialesDeCampo(t.db, paquete, otra.id);
+    expect(Object.keys(halladas)).toEqual(['triptico']);
+    expect(halladas.triptico).toMatchObject({ url: 'https://drive.google.com/file/d/x/view', estado: 'borrador' });
+    expect(halladas.sinUsar).toEqual([{ tipo: 'lamina', publico: 'medico', estado: 'borrador', comoEnlace: true }]);
+    expect(JSON.stringify(halladas)).not.toContain('Lámina');
   });
 });
