@@ -757,6 +757,13 @@ export const REVISION_ENFERMEDADES = Object.fromEntries([
 ].map((slug) => [slug, KARLA_2026_11_09]));
 
 /**
+ * Las mismas páginas reescritas con fuentes (src/data/enfermedadesCuradas/).
+ * La revisión del 9 de noviembre es la del texto anterior y no las cubre:
+ * cada una necesita su propia línea, después de que Karla la lea completa.
+ */
+export const REVISION_CURADAS = {};
+
+/**
  * Vademécum (src/data/vademecum/): grupos terapéuticos y monografías de
  * medicamentos. Mismas reglas: una línea por página, solo después de que
  * una química farmacéutica la lea completa y verifique dosis, indicaciones,

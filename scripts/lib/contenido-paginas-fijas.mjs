@@ -14,6 +14,8 @@
  * ============================================================
  */
 
+import { partesDeTexto, titulosDe } from '../../src/lib/enfermedades/texto.js';
+
 export const esc = (t) => String(t ?? '')
   .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 
@@ -387,6 +389,14 @@ export function contenidoReto(reto, dias = []) {
  */
 export function contenidoEnfermedad(e, { guias = [], articulos = [], pregunta = null } = {}) {
   const i = e.intro || {};
+  const r = titulosDe(e);
+  // Citas [n] y enlaces internos, igual que en la página.
+  const rico = (t) => partesDeTexto(t).map((p) => (p.cita
+    ? `<sup><a href="#fuente-${p.cita}">[${p.cita}]</a></sup>`
+    : p.ruta ? `<a href="${esc(p.ruta)}">${esc(p.texto)}</a>` : esc(p.texto))).join('');
+  const parrafo = (t) => (t ? `<p>${rico(t)}</p>` : '');
+  const lista = (v) => { const l = textos(v); return l.length ? `<ul>${l.map((t) => `<li>${rico(t)}</li>`).join('')}</ul>` : ''; };
+  const tabla = (t) => (t ? `<table><thead><tr>${t.columnas.map((c) => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${t.filas.map((f) => `<tr>${f.map((c) => `<td>${rico(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>` : '');
   const pasos = (e.learningPath || []).filter((p) => p && p.title);
   const sub = (titulo, html) => (html ? `<h3>${esc(titulo)}</h3>${html}` : '');
   const revision = e.revisor
@@ -395,13 +405,16 @@ export function contenidoEnfermedad(e, { guias = [], articulos = [], pregunta = 
   return [
     parrafo(e.heroText),
     seccion(pregunta || `Qué debes saber: ${e.name}`, [
+      sub('En breve', lista(e.enBreve)),
       sub('Definición', parrafo(i.what)),
-      sub('Causas frecuentes', lista(i.causes)),
-      sub('Síntomas más comunes', lista(i.symptoms)),
-      sub('¿Cómo se diagnostica?', parrafo(i.diagnosis)),
-      sub('Tratamiento', parrafo(i.treatment)),
-      sub('Importancia del seguimiento médico', parrafo(i.followUp)),
-      sub('Errores frecuentes que cometen los pacientes', lista(i.commonMistakes)),
+      sub(r.causes, lista(i.causes)),
+      sub(r.symptoms, lista(i.symptoms)),
+      sub('Cuándo buscar atención médica', lista(i.alarm)),
+      sub(r.diagnosis, parrafo(i.diagnosis)),
+      sub(r.treatment, parrafo(i.treatment)),
+      sub(r.followUp, parrafo(i.followUp)),
+      ...(e.extra || []).map((x) => sub(x.titulo, [...(x.parrafos || []).map(parrafo), lista(x.puntos), tabla(x.tabla)].join(''))),
+      sub(r.commonMistakes, lista(i.commonMistakes)),
       sub('¿Qué puedes aprender a gestionar?', parrafo(i.patientRole)),
     ].join('')),
     pasos.length
@@ -410,7 +423,8 @@ export function contenidoEnfermedad(e, { guias = [], articulos = [], pregunta = 
     seccion(`Recursos para ${String(e.name || '').toLowerCase()}`, enlaces(guias)),
     seccion('Aprende más sobre este tema', enlaces(articulos)),
     seccion('Recursos gratuitos', lista((e.recursosGratis || []).map((r) => r && r.title))),
-    seccion('Preguntas frecuentes', preguntas(e.faqs)),
+    seccion('Preguntas frecuentes', (e.faqs || []).filter((x) => x && x.q && x.a).map((x) => `<h3>${esc(x.q)}</h3>${parrafo(x.a)}`).join('')),
+    seccion('Fuentes', e.fuentes?.length ? `<ol>${e.fuentes.map((x, n) => `<li id="fuente-${n + 1}">${esc(x.texto)} <a href="${esc(x.url)}">Ver la fuente</a></li>`).join('')}</ol>` : ''),
     revision,
     '<p><strong>Descargo:</strong> esta información es educativa y no sustituye la consulta, el diagnóstico ni el tratamiento de un profesional de salud. <a href="/descargo-medico">Ver descargo médico</a></p>',
   ].join('');
