@@ -49,6 +49,7 @@
  * ============================================================
  */
 
+import { tutoraParaCorreo } from './avatares.js';
 import { PROMOCION, promoActiva } from './promocion.js';
 import { GRUPOS, GRUPOS_WHATSAPP } from './comunidades.js';
 import {
@@ -779,6 +780,9 @@ export function armarCorreo(plantilla, datos) {
   if (!fn) throw new Error(`No existe la plantilla ${plantilla}`);
   const siteUrl = String(datos.siteUrl || 'https://edvanta.co').replace(/\/+$/, '');
   const { asunto, ...carta } = fn({ ...datos, siteUrl });
+  const cursoUrl = datos.cursoUrl || String(datos.pagarUrl || datos.certificadoUrl || '').replace(/\/certificado$/, '');
+  const tutora = CON_TUTORA.has(plantilla) ? tutoraParaCorreo(cursoUrl) : null;
+  if (tutora) carta.tutora = { ...tutora, curso: datos.curso, url: `${cursoUrl}?tutora=1` };
   const correo = {
     subject: asunto,
     html: cartaCorreo({ ...carta, siteUrl, asunto, campana: 'ciclo', contenido: plantilla, bajaUrl: datos.bajaUrl }),
@@ -789,6 +793,12 @@ export function armarCorreo(plantilla, datos) {
   }
   return correo;
 }
+
+/** Los correos de un curso que presentan a su tutora virtual (avatares.js). */
+const CON_TUTORA = new Set([
+  'inscripcion-curso', 'bienvenida-curso', 'certificado-por-vencer', 'recordatorio-curso',
+  'pago-pendiente', 'curso-completado', 'reactivacion-curso', 'clase-semana',
+]);
 
 /** Los correos de un curso: su `clave` empieza por el id del curso. */
 const DE_CURSO = new Set([

@@ -48,6 +48,7 @@ node --check server.js
 - `api/lib/finanzas.js` + `api/lib/mp-comision.js`: P&L with Mercado Pago/PayPal fees read from each payment. Agent: `.claude/agents/agente-finanzas-ventas.md`.
 - `docs/NORMAS-VANCOUVER.md` + `scripts/referencias-vancouver.mjs`: Vancouver citations for health articles (`[@PMID]` drafts, checked against PubMed) and their own figures (`scripts/figuras-articulos.mjs`).
 - `docs/aula/PROFESIONALES-E-INSTITUCIONES.md`: the two aulas (professional who pays vs institution team with certificate included), where to sell and where not. Agent that turns a request into a programming prompt with these rules: `.claude/agents/agente-prompts-edvanta.md`.
+- `api/lib/aula/avatares.js` + `src/aula/avatar/`: virtual tutors, one per course (face, name, voice, course-grounded Q&A, email card). Always labelled "Tutora virtual", never as a human teacher. See `docs/aula/AVATARES.md`; agent `.claude/agents/agente-avatares-edvanta.md`.
 - `api/routes/create-preference.js`: Mercado Pago preference (products without a download are refused with 409).
 - `api/lib/descargas.js`: paid download map; when a link is set, add its id to `src/data/entregaInmediata.js`.
 - `api/lib/ebooks.js` + `api/routes/ebooks.js`: ebook delivery (private storage, signed download links); `api/lib/ebooks-a-la-venta.js` is GENERATED from `contenido/ebooks/plan.mjs` (ebook prices). Store: `/ebooks`, `/ebooks/:slug`. See `docs/EBOOKS.md`.

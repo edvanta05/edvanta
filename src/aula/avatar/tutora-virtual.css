@@ -1,0 +1,60 @@
+/* La tutora virtual del curso (TutoraVirtual.jsx). --tv es el color de cada avatar. */
+.tv-cara{position:relative;flex:none;display:block;width:var(--tam);height:var(--tam);border-radius:50%;background:var(--tv)}
+.tv-cara img{display:block;width:100%;height:100%;border:3px solid #fff;border-radius:50%;box-shadow:0 0 0 2px var(--tv);object-fit:cover}
+.tv-cara.habla::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:3px solid var(--tv);animation:tv-voz 1.3s ease-out infinite}
+@keyframes tv-voz{from{transform:scale(1);opacity:.7}to{transform:scale(1.28);opacity:0}}
+
+.tv-boton{position:fixed;right:16px;bottom:86px;z-index:32;display:flex;align-items:center;padding:0;border:0;border-radius:60px;background:none;font-family:Inter,sans-serif;cursor:pointer}
+.tv-boton .tv-cara{border-radius:50%;box-shadow:0 10px 26px -8px #152d6080}
+.tv-letrero{position:absolute;right:calc(100% + 12px);width:max-content;max-width:min(240px,calc(100vw - 110px));padding:12px 16px;border-radius:16px 16px 4px 16px;background:#fff;box-shadow:0 12px 30px -12px #152d6070;color:#1a1a1a;font-size:15.5px;line-height:1.4;text-align:left;opacity:0;visibility:hidden;transform:translateX(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.tv-letrero b{display:block;color:var(--tv)}
+.tv-boton:is(:hover,:focus-visible,.saluda) .tv-letrero{opacity:1;visibility:visible;transform:none}
+
+.tv-panel{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;width:400px;height:min(660px,calc(100dvh - 40px));overflow:hidden;border-radius:20px;background:#fff;box-shadow:0 30px 70px -20px #152d6080,0 0 0 1px #152d6014;color:#1a1a1a;font-family:Inter,sans-serif;animation:tv-abre .22s ease-out}
+@keyframes tv-abre{from{opacity:0;transform:translateY(16px)}}
+.tv-panel header{flex:none;display:flex;align-items:center;gap:14px;padding:16px 12px 16px 18px;border-bottom:1px solid #e6e8f0;background:color-mix(in srgb,var(--tv) 9%,#fff)}
+.tv-panel header div{flex:1;min-width:0}
+.tv-panel h2{margin:0;color:var(--tv);font:600 19px/1.25 Inter,sans-serif}
+.tv-panel header p{margin:2px 0 0;overflow:hidden;color:#4a5068;font-size:14.5px;line-height:1.4;text-overflow:ellipsis;white-space:nowrap}
+.tv-x{flex:none;align-self:flex-start;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:none;color:#4a5068;cursor:pointer}
+.tv-x:hover{background:#152d6012}
+
+.tv-hilo{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scroll-padding:14px;display:flex;flex-direction:column;gap:14px;padding:18px;font-size:16px;line-height:1.55}
+.tv-hilo p{margin:0}
+.tv-hilo :is(p,ul)+:is(p,ul){margin-top:8px}
+.tv-hilo ul{margin:0;padding-left:20px;list-style:disc}
+.tv-hilo li+li{margin-top:7px}
+.tv-ella{align-self:flex-start;max-width:94%;padding:12px 16px;border-radius:4px 16px 16px 16px;background:#f4f5fa}
+.tv-yo{align-self:flex-end;max-width:86%;padding:12px 16px;border-radius:16px 16px 4px 16px;background:var(--tv);color:#fff;overflow-wrap:anywhere}
+.tv-clases{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:12px;padding-top:10px;border-top:1px solid #dcdfea;font-size:15px}
+.tv-clases span{color:#4a5068}
+.tv-clases a{padding:3px 0;color:var(--tv);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.tv-oir{display:inline-flex;align-items:center;gap:7px;min-height:36px;margin-top:8px;padding:0;border:0;background:none;color:#4a5068;font:500 14.5px/1 Inter,sans-serif;cursor:pointer}
+.tv-oir:hover{color:var(--tv)}
+.tv-ideas{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.tv-ideas button{min-height:44px;padding:9px 16px;border:1px solid color-mix(in srgb,var(--tv) 45%,#fff);border-radius:22px;background:#fff;color:var(--tv);font:500 15.5px/1.35 Inter,sans-serif;text-align:left;cursor:pointer}
+.tv-ideas button:hover{background:color-mix(in srgb,var(--tv) 8%,#fff)}
+.tv-espera i{display:inline-block;width:5px;height:5px;margin-left:4px;border-radius:50%;background:var(--tv);animation:tv-punto 1.2s infinite}
+.tv-espera i:nth-of-type(2){animation-delay:.2s}.tv-espera i:nth-of-type(3){animation-delay:.4s}
+@keyframes tv-punto{0%,60%,100%{opacity:.25}30%{opacity:1}}
+
+.tv-panel form{flex:none;display:flex;align-items:flex-end;gap:8px;padding:12px 14px 8px;border-top:1px solid #e6e8f0}
+.tv-panel textarea{flex:1;min-width:0;max-height:120px;min-height:46px;padding:11px 16px;border:1px solid #c6cbdb;border-radius:23px;background:#fff;color:#1a1a1a;font:400 16px/1.4 Inter,sans-serif;resize:none;field-sizing:content}
+.tv-panel textarea::placeholder{color:#5f6580}
+.tv-mic,.tv-enviar{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;cursor:pointer}
+.tv-mic{border:1px solid #c6cbdb;background:#fff;color:#4a5068}
+.tv-mic.oye{border-color:var(--tv);background:var(--tv);color:#fff}
+.tv-enviar{border:0;background:var(--tv);color:#fff}
+.tv-enviar:disabled{background:#d9dce8;color:#5f6580;cursor:default}
+.tv-nota{flex:none;margin:0;padding:0 18px 14px;color:#565c74;font-size:13px;line-height:1.4}
+:is(.tv-boton,.tv-panel button,.tv-panel a,.tv-panel textarea):focus-visible{outline:3px solid var(--tv);outline-offset:2px}
+
+@media (max-width:900px){.tv-boton{bottom:calc(150px + env(safe-area-inset-bottom))}}
+@media (max-width:760px){
+  .tv-boton{right:12px;bottom:74px}
+  body:has(:is(.e-fj,.ac-fl)) .tv-boton{bottom:152px}
+  .tv-panel{inset:auto 0 0;width:auto;height:min(88dvh,720px);border-radius:20px 20px 0 0}
+  .tv-nota{padding-bottom:calc(14px + env(safe-area-inset-bottom))}
+}
+@media (prefers-reduced-motion:reduce){.tv-panel,.tv-cara.habla::after,.tv-espera i{animation:none}.tv-letrero{transition:none}}
+@media print{.tv-boton,.tv-panel{display:none!important}}
