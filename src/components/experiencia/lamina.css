@@ -89,12 +89,18 @@
   .lm-mapa>ul>li{overflow:visible}
   .lm-mapa>ul>li:before{content:"";position:absolute;left:50%;top:-26px;width:3px;height:24px;margin-left:-1.5px;background:#b9c3e6}
   .lm-mapa>ul>li>b{border-radius:12px 12px 0 0;min-height:62px}
+  .lm-mapa[data-muchas]>ul{gap:10px}
+  .lm-mapa[data-muchas]>ul>li>b{flex-direction:column;justify-content:center;gap:5px;padding:9px 5px;font-size:14.5px;text-align:center}
+  .lm-mapa[data-muchas] li ul{padding:10px 8px 12px 10px}
+  .lm-mapa[data-muchas] li li{font-size:14px;padding-left:12px}
 }
 
 /* Dos columnas que se comparan */
 .lm-comp{display:grid;gap:14px}
 .lm-comp section{--c:#c6203c;padding:16px 18px 18px;border-radius:18px;border:2.5px solid var(--c);background:#fff}
 .lm-comp section[data-lado=si]{--c:#0b7f87}
+.lm-comp[data-neutra] section{--c:#6a35c9}
+.lm-comp[data-neutra] section[data-lado=si]{--c:#1238a6}
 .lm .lm-comp h4{display:flex;align-items:center;gap:10px;margin:0 0 11px;color:var(--c);font:800 19px/1.22 Manrope,sans-serif}
 .lm-comp svg{flex:none;width:28px;height:28px;padding:5px;border-radius:50%;background:var(--c);color:#fff}
 .lm-comp ul{display:grid;gap:9px}

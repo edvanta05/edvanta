@@ -173,5 +173,881 @@
     "Tu tarea: escoge un cambio reciente en tu trabajo, llena la matriz y cuenta cuántos acuses faltan. Nos vemos en la próxima clase."
    ]
   }
+ },
+ "Evolución histórica de la calidad: de la inspección a la gestión total": {
+  "tipo": "podcast",
+  "url": "/audio/clases/gestion-calidad-texto-1/evolucion-historica-de-la-calidad-podcast-18d20624.mp3",
+  "segundos": 357.5,
+  "voz": "Andrea y Laura",
+  "modelo": "eleven_v4",
+  "caracteres": 5189,
+  "huella": "18d2062474949949",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    37,
+    "s1.1"
+   ],
+   [
+    37,
+    "s1.2"
+   ],
+   [
+    37,
+    "s1.3"
+   ],
+   [
+    37,
+    "i1"
+   ],
+   [
+    37,
+    "s1.0"
+   ],
+   [
+    74.7,
+    "s2.1"
+   ],
+   [
+    74.7,
+    "s2.0"
+   ],
+   [
+    113.4,
+    "s2.3"
+   ],
+   [
+    113.4,
+    "f0"
+   ],
+   [
+    113.4,
+    "f3"
+   ],
+   [
+    113.4,
+    "s2.2"
+   ],
+   [
+    138.5,
+    "f4"
+   ],
+   [
+    175.4,
+    "s3.1"
+   ],
+   [
+    175.4,
+    "s3.2"
+   ],
+   [
+    175.4,
+    "s3.3"
+   ],
+   [
+    175.4,
+    "s3.0"
+   ],
+   [
+    213.4,
+    "s4.1"
+   ],
+   [
+    213.4,
+    "s4.2"
+   ],
+   [
+    213.4,
+    "s4.3"
+   ],
+   [
+    213.4,
+    "i2"
+   ],
+   [
+    213.4,
+    "f1"
+   ],
+   [
+    213.4,
+    "s4.0"
+   ],
+   [
+    267.7,
+    "s5.1"
+   ],
+   [
+    267.7,
+    "s5.2"
+   ],
+   [
+    267.7,
+    "s5.3"
+   ],
+   [
+    267.7,
+    "f2"
+   ],
+   [
+    267.7,
+    "s5.0"
+   ],
+   [
+    306.9,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Hola, soy Andrea. Hoy la historia de la calidad cabe en una caneca.",
+    "Planta de jarabes, en Bucaramanga. Esneda lleva diecinueve años frente a una pantalla iluminada. Por delante le pasan diez mil frascos en cada lote. Los que quedan a medio llenar van a una caneca roja. Esta semana, una droguería devolvió dos que se escaparon. Fanor, el jefe de producción, ya tiene la solución: contratar a otra persona, para que revise después de Esneda. Ella solo pregunta:",
+    "Esneda: ¿Alguien ha mirado, en todos estos años, lo que hay dentro de la caneca?"
+   ],
+   "s1.0": [
+    "Durante mucho tiempo, cuidar la calidad fue mirar el producto terminado y separar el malo. Hagamos la cuenta con números redondos. En un lote de diez mil se fabrican cien frascos defectuosos. Con Esneda sola se retiran ochenta, y veinte se van a la calle. Con dos personas se retiran noventa y seis, y escapan cuatro. Mejora mucho para quien compra. Para la planta casi nada cambió: se fabrican los mismos cien, y ahora se pagan dos sueldos para encontrarlos. La inspección llega tarde. Cuando el defecto se ve, el jarabe, el frasco y la hora de máquina ya se gastaron."
+   ],
+   "s2.0": [
+    "En mil novecientos veinticuatro, Walter Shewhart les propuso a sus supervisores otra cosa: una gráfica para vigilar el proceso mientras ocurría. Hoy la llamamos gráfica de control. Piensa en una balanza de baño. Si te pesas todos los días, el peso sube y baja un poco. Eso es ruido: es normal, y no te asusta. Si un día aparecen tres kilos de más, algo pasó. Eso es una señal. Con una máquina funciona igual. La inspección pregunta si este frasco sirve. La gráfica pregunta si la máquina se está portando como siempre, y eso permite actuar antes del próximo frasco."
+   ],
+   "s2.2": [
+    "Volvamos a Bucaramanga. Esneda vacía la caneca sobre una mesa. Hay ochenta frascos, y cada uno trae marcada la boquilla que lo llenó. La llenadora tiene ocho. Los cuenta. De la boquilla cuatro salieron sesenta y cuatro. De las otras siete, dos o tres frascos cada una. Si fuera mala suerte, estarían repartidos. Ahí hay una señal, y llevaba años en la basura."
+   ],
+   "f4": [
+    "Ese conteo se llama estratificar. Mira la hoja. Tiene una fila por boquilla, con sus rechazos, su porcentaje y las veces que supera el promedio. Ochenta rechazos entre ocho boquillas dan un promedio de diez. La boquilla cuatro tiene sesenta y cuatro: el ochenta por ciento, más de seis veces lo que le tocaría. Esa se revisa primero. Las demás están por debajo del promedio, sin señal. Anota también los ceros. Un espacio vacío no dice si no hubo defectos, o si nadie contó. La hoja está en Excel, debajo de la clase, y marca sola el origen que concentra los rechazos."
+   ],
+   "s3.0": [
+    "La gráfica señala la boquilla cuatro. No explica por qué se dañó, ni evita que en seis meses se dañe la siete. Para eso hace falta un sistema. Un plan de mantenimiento. Un repuesto de buen proveedor. Alguien entrenado. Y un registro que otro turno pueda leer. A eso lo llamamos aseguramiento. En mil novecientos ochenta y siete, la organización ISO publicó la primera norma nueve mil uno, un modelo para asegurar la calidad. Pero aquí va un aviso: un certificado en la pared no arregla boquillas. No hay pruebas de que certificarse, por sí solo, mejore lo que se entrega."
+   ],
+   "s4.0": [
+    "Los medicamentos aprendieron de otra manera. En mil novecientos treinta y siete, en Estados Unidos, un jarabe se preparó con un disolvente tóxico, el dietilenglicol. Murieron ciento cinco personas. Al año siguiente, la ley empezó a exigir pruebas de seguridad. Después vino la talidomida, un sedante que muchas mujeres tomaron al comienzo del embarazo. Hubo más de diez mil niños afectados. El sobre de la foto decía que estaba libre de efectos indeseables. En mil novecientos sesenta y dos, la ley exigió también demostrar que el medicamento sirve. Esneda no habría detenido ninguno de los dos desastres: los frascos podían estar llenos hasta la marca. La respuesta mundial fueron las Buenas Prácticas de Manufactura, las BPM. La Organización Mundial de la Salud preparó el primer borrador en mil novecientos sesenta y siete."
+   ],
+   "s5.0": [
+    "Vamos al procedimiento. Seis pasos para estratificar tus rechazos, sin parar la línea. Uno: define el defecto. Si dos personas clasifican distinto el mismo frasco, la definición no sirve. Dos: identifica el origen de cada unidad. Puede ser una boquilla, un molde, un turno o un rollo. Tres: cuenta por origen, con los rechazos de un lote completo. Cuatro: compara con el reparto esperado. Cinco: corrige la causa. Cambia una sola cosa, y anota cuál fue. Y seis: vuelve a contar en los tres lotes siguientes. Si el número no baja, la causa era otra."
+   ],
+   "resumen": [
+    "Fanor cambió el empaque de la boquilla cuatro. Los defectos bajaron de cien a veinte por lote. Con Esneda sola se escapan cuatro, los mismos que con dos personas. La nueva plaza se abrió, pero en mantenimiento. Repasa el mapa. La inspección separa lo malo. El control estadístico mira el proceso. El aseguramiento prevé y documenta. La gestión total suma a todas las áreas. Y en los medicamentos, primero hubo que probar que son seguros, y después que sirven. Las etapas no se reemplazan. Se acumulan.",
+    "Tu tarea: agrupa los rechazos de una semana por máquina, por turno o por proveedor, y mira si se amontonan. Nos vemos en la próxima clase."
+   ]
+  }
+ },
+ "Aportes de Deming, Juran y Crosby a la gestión de calidad farmacéutica": {
+  "tipo": "podcast",
+  "url": "/audio/clases/gestion-calidad-texto-1/aportes-de-deming-juran-y-crosby-a-la-gestion-de-c-podcast-de795985.mp3",
+  "segundos": 361.3,
+  "voz": "Andrea y Laura",
+  "modelo": "eleven_v4",
+  "caracteres": 5085,
+  "huella": "de7959859f3411e3",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "s1.0"
+   ],
+   [
+    0,
+    "s1.1"
+   ],
+   [
+    0,
+    "s1.2"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    44.5,
+    "s2.1"
+   ],
+   [
+    44.5,
+    "s2.2"
+   ],
+   [
+    44.5,
+    "s2.3"
+   ],
+   [
+    44.5,
+    "i1"
+   ],
+   [
+    44.5,
+    "f0"
+   ],
+   [
+    44.5,
+    "s2.0"
+   ],
+   [
+    85.2,
+    "s3.1"
+   ],
+   [
+    85.2,
+    "s3.2"
+   ],
+   [
+    85.2,
+    "s3.3"
+   ],
+   [
+    85.2,
+    "s3.0"
+   ],
+   [
+    133.1,
+    "s4.0"
+   ],
+   [
+    159.4,
+    "s4.2"
+   ],
+   [
+    159.4,
+    "f1"
+   ],
+   [
+    159.4,
+    "s4.1"
+   ],
+   [
+    193.5,
+    "f4"
+   ],
+   [
+    232.9,
+    "s5.1"
+   ],
+   [
+    232.9,
+    "s5.2"
+   ],
+   [
+    232.9,
+    "s5.3"
+   ],
+   [
+    232.9,
+    "i2"
+   ],
+   [
+    232.9,
+    "f2"
+   ],
+   [
+    232.9,
+    "f3"
+   ],
+   [
+    232.9,
+    "s5.0"
+   ],
+   [
+    276,
+    "s6.1"
+   ],
+   [
+    276,
+    "s6.2"
+   ],
+   [
+    276,
+    "s6.0"
+   ],
+   [
+    312.2,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Hola, soy Andrea. Tres nombres aparecen en todos los libros de calidad: Deming, Juran y Crosby. Vamos a usarlos para resolver un caso.",
+    "Hospital de Pereira, servicio farmacéutico, final de mes. Tres personas reempacan tabletas en dosis unitaria. Este mes, ciento veinte sobres rechazados terminaron en las bandejas rojas. Emiro, el jefe, ordena los rechazos por persona. Damaris encabeza la lista, con cuarenta y ocho. El memorando ya está escrito, y dice: falta de atención. Solo falta la firma. Antes de firmar, Emiro abre el registro del mes, y ve una columna que no había mirado: cuántas dosis preparó cada quien."
+   ],
+   "s2.0": [
+    "Deming habría preguntado: ¿es ella, o es el sistema? Damaris preparó dos mil cuatrocientas dosis. Sus compañeros, dos mil cien y mil quinientas. Divide los rechazos entre las dosis, y los tres dan lo mismo: el dos por ciento. Damaris tiene más errores porque hace más trabajo. Si tres personas distintas se equivocan en la misma proporción, mira lo que comparten: la impresora, la mesa, el método y la luz. Cuidado con el otro extremo. Si Damaris tuviera seis de cada cien, y los demás dos, habría que sentarse con ella. Quizá para ayudarle. Quizá para descubrir que le toca la impresora vieja."
+   ],
+   "s3.0": [
+    "Damaris tiene una sospecha:",
+    "Damaris: La cinta de la impresora se seca hacia el final del rollo, y las etiquetas salen pálidas. ¿Y si la cambiamos a la mitad?",
+    "Emiro podría comprar cintas para todo el año, o descartar la idea por cara. Hay un camino intermedio: el ciclo de mejora. Planea el cambio, y escribe qué esperas. Haz la prueba en pequeño, con doscientas dosis. Estudia lo que pasó, y compáralo con lo esperado. Y decide si lo adoptas, lo ajustas o lo abandonas. Muchos llaman al tercer paso verificar. Deming decía estudiar, porque obliga a preguntarse qué aprendiste. Y una vuelta no basta. En una revisión de setenta y tres estudios en salud, menos de la quinta parte documentó ciclos encadenados."
+   ],
+   "s4.0": [
+    "Juran hace otra pregunta: ¿por dónde empiezas? Emiro ordena los ciento veinte rechazos por motivo. Etiqueta ilegible: cincuenta y cuatro. Sello abierto: treinta. Tableta partida: dieciocho. Lote sin anotar: doce. Y otros: seis. Con dos causas se explica el setenta por ciento. Eso es un Pareto: unas pocas causas pesan más que todas las demás juntas."
+   ],
+   "s4.1": [
+    "Juran agregó otra idea: la calidad es aptitud para el uso. El producto le tiene que servir a quien lo recibe. Una etiqueta pálida puede pasar la revisión en la farmacia, con buena luz. A las tres de la mañana, junto a la cama de un paciente dormido, es imposible de leer. La enfermera del turno de la noche también define la calidad. Juran dividió el trabajo en tres: planear, controlar y mejorar. Emiro llevaba un año controlando: contaba, llenaba formatos y reportaba el porcentaje. No había mejorado nada."
+   ],
+   "f4": [
+    "Frecuente no quiere decir grave. Por eso la matriz de prioridad junta las dos cosas: multiplica los casos por la gravedad, de uno a tres. La etiqueta ilegible tiene cincuenta y cuatro casos y gravedad tres, porque puede llevar a dar otro medicamento. Su puntaje es ciento sesenta y dos, el más alto. El sello abierto llega a sesenta. La tableta partida, a treinta y seis. El lote sin anotar, a veinticuatro. Los otros seis no llevan puntaje: se leen uno por uno, porque un error raro puede ser el más grave. La matriz está en Excel, debajo de la clase, y calcula sola los porcentajes y el puntaje."
+   ],
+   "s5.0": [
+    "Crosby pregunta cuánto cuesta hacerlo dos veces. Repetir un sobre toma unos cuatro minutos. Repetir ciento veinte sobres son ocho horas cada mes: una jornada completa, repartida en ratos que nadie ve. De ahí viene su meta de cero defectos. Bien entendida, es una forma de diseñar. Los blísteres de la foto se parecen tanto que un programa de reconocimiento los confundió. Separa en estantes distintos los que son casi iguales. Eso es más eficaz que pedirle a alguien que se fije mejor. Mal entendida, es una amenaza. Si miras feo a quien reporta un error, vas a tener cero reportes. La meta de cero se le pone al proceso. A la persona se le pide que avise."
+   ],
+   "s6.0": [
+    "Vamos al procedimiento. Seis pasos para priorizar y probar una mejora. Uno: convierte los conteos en tasas. Compara tasas, nunca totales. Dos: agrupa por motivo, de mayor a menor. Tres: agrega la gravedad, según el daño posible al paciente. Cuatro: escribe qué esperas, el tamaño de la prueba y la fecha para decidir. Cinco: prueba en pequeño. Cambia una sola cosa y registra todo, también lo que salió mal. Y seis: estudia y decide. Si la muestra fue corta, repite con más."
+   ],
+   "resumen": [
+    "Emiro rompió el memorando. En la prueba, con la cinta cambiada a la mitad, salió una sola etiqueta ilegible en doscientas dosis. Antes salía casi una de cada cien. Es buena señal, todavía no una prueba. Por eso la van a repetir con más dosis. Repasa las tres preguntas. Deming: ¿es la persona, o es el sistema? Juran: ¿por dónde empezamos, y le sirve a quien lo usa? Crosby: ¿cuánto cuesta repetirlo? En común, los tres miran procesos y trabajan con datos.",
+    "Tu tarea: toma un conteo de errores, divídelo entre lo que hizo cada quien, y mira si la lista cambia. Hasta la próxima clase."
+   ]
+  }
+ },
+ "Calidad del medicamento: por qué la industria farmacéutica requiere un sistema propio": {
+  "tipo": "podcast",
+  "url": "/audio/clases/gestion-calidad-texto-1/calidad-del-medicamento-podcast-eba5dc04.mp3",
+  "segundos": 386.1,
+  "voz": "Andrea",
+  "modelo": "eleven_v4",
+  "caracteres": 5641,
+  "huella": "eba5dc04cfbb43b0",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    39.1,
+    "s1.1"
+   ],
+   [
+    39.1,
+    "s1.2"
+   ],
+   [
+    39.1,
+    "s1.0"
+   ],
+   [
+    70.2,
+    "s2.1"
+   ],
+   [
+    70.2,
+    "s2.2"
+   ],
+   [
+    70.2,
+    "s2.0"
+   ],
+   [
+    115.1,
+    "i1"
+   ],
+   [
+    115.1,
+    "s2.3"
+   ],
+   [
+    146,
+    "s3.1"
+   ],
+   [
+    146,
+    "s3.2"
+   ],
+   [
+    146,
+    "s3.3"
+   ],
+   [
+    146,
+    "f0"
+   ],
+   [
+    146,
+    "f3"
+   ],
+   [
+    146,
+    "s3.0"
+   ],
+   [
+    187.4,
+    "s4.1"
+   ],
+   [
+    187.4,
+    "s4.2"
+   ],
+   [
+    187.4,
+    "s4.3"
+   ],
+   [
+    187.4,
+    "f1"
+   ],
+   [
+    187.4,
+    "f2"
+   ],
+   [
+    187.4,
+    "s4.0"
+   ],
+   [
+    230.5,
+    "s5.1"
+   ],
+   [
+    230.5,
+    "s5.2"
+   ],
+   [
+    230.5,
+    "i2"
+   ],
+   [
+    230.5,
+    "i3"
+   ],
+   [
+    230.5,
+    "s5.0"
+   ],
+   [
+    261.8,
+    "s6.1"
+   ],
+   [
+    261.8,
+    "s6.2"
+   ],
+   [
+    261.8,
+    "s6.0"
+   ],
+   [
+    299.8,
+    "f4"
+   ],
+   [
+    338,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Hola, soy Andrea. Hoy vas a leer un certificado de análisis, y a encontrar lo que no dice.",
+    "Laboratorio de jarabes, en Santa Marta. Jaime, de compras, trae una buena noticia. Un distribuidor nuevo vende el propilenglicol, el disolvente que usan en casi todo, un treinta por ciento más barato. Viene en tambores nuevos, bien sellados. Viviana, jefe de control de calidad, lee el certificado dos veces. Trae pureza, densidad y contenido de agua. Y se da cuenta por lo que falta: nadie dice si buscaron dietilenglicol. Producción pregunta a qué hora puede empezar."
+   ],
+   "s1.0": [
+    "Un niño con fiebre recibe una cucharada de jarabe. En casi cualquier producto, quien compra puede revisarlo, y es el último control. En un medicamento, no. Su mamá miró la fecha y el sello, pero no puede ver si la dosis es correcta. Tampoco ve qué disolvente usaron. Y quien lo toma suele estar enfermo. Por eso la carga se pone del otro lado. En Colombia, el fabricante responde por que el medicamento sirva para su uso, cumpla su registro sanitario y no ponga a nadie en riesgo."
+   ],
+   "s2.0": [
+    "El dietilenglicol se usa en anticongelantes y líquidos de frenos. Es transparente, espeso y dulce, se parece al propilenglicol, y es más barato. En el cuerpo se transforma en sustancias que dañan el riñón. Los puntos que brillan en la foto son cristales en un riñón. Los autores sospecharon de un disolvente de este tipo, aunque no lo analizaron. En mil novecientos treinta y siete, un elixir mató a ciento cinco personas. En dos mil veintidós, los hospitales de Indonesia recibieron a muchos niños con daño en el riñón. Y en dos mil veintitrés, la Organización Mundial de la Salud hizo un llamado urgente: más de trescientas muertes en tres países, casi todas de niños menores de cinco años."
+   ],
+   "s2.3": [
+    "Lo que más enseña es el camino. El contaminante no suele entrar por el principio activo, que todo el mundo vigila. Entra por el disolvente. Del fabricante sale el tambor. Con un intermediario se cambia la etiqueta. Con otro se pierde un papel. Y al final, el laboratorio que hace el jarabe puede no saber lo que tiene. Por eso la Organización Mundial de la Salud pide dos cosas: comprar los excipientes a proveedores calificados, y analizarlos al recibirlos, antes de usarlos."
+   ],
+   "s3.0": [
+    "Jaime propone algo razonable: fabricar el jarabe y analizarlo al final. Tiene dos huecos. El primero: un análisis solo encuentra lo que busca. Si nadie pide dietilenglicol, el resultado dirá que cumple. El segundo está en la gráfica. Supón que uno de cada cien frascos quedó mal tapado. Si revisas veinte frascos, la probabilidad de ver uno malo es del dieciocho por ciento. Con sesenta frascos, del cuarenta y cinco. Con ciento cincuenta, del setenta y ocho. Y con trescientos, del noventa y cinco. La guía ICH Q8 lo resume: la calidad no se le pone al producto analizándolo. Se construye desde el diseño."
+   ],
+   "s4.0": [
+    "Por eso hay controles que no dependen de que la empresa los considere convenientes. Los exige la norma colombiana, la Resolución 1160. El material puede no ser lo que dice: el proveedor se aprueba, y la identidad se comprueba en cada contenedor. El certificado puede callar algo: lee qué se analizó y qué no. El afán puede ganarle al criterio: producción y control de calidad tienen jefes independientes. La persona no puede juzgar el lote: alguien autorizado lo certifica antes de venderlo. Y el daño puede descubrirse tarde: tiene que haber trazabilidad, y una manera de retirar el producto del mercado. Cada regla tapa un agujero por el que alguna vez se coló algo."
+   ],
+   "s5.0": [
+    "El sistema no termina en la puerta del laboratorio. En Malaui, un equipo recogió veintiocho muestras de un tratamiento contra la malaria. En una, las tabletas eran otra cosa: paracetamol y un antibiótico. Mira la foto. A la izquierda, la tira original. A la derecha, la falsificada, con otras fechas. Tu servicio, por pequeño que sea, también es un control. Compra a quien está autorizado. Compara lote y fecha con la factura. Separa lo que no cuadra, y repórtalo."
+   ],
+   "s6.0": [
+    "Vamos al procedimiento para recibir un excipiente de riesgo. Uno: comprueba quién lo fabricó. El distribuidor no reemplaza al fabricante. Dos: inspecciona los contenedores: sellos, golpes y lote, tambor por tambor. Tres: rotula en cuarentena, antes de cualquier muestreo. Cuatro: lee el certificado contra los peligros. Busca dietilenglicol y etilenglicol por su nombre. Cinco: analiza una muestra de cada contenedor, porque la contaminación puede variar de un tambor a otro. Y seis: dictamina. Control de calidad libera, retiene o rechaza."
+   ],
+   "f4": [
+    "Así queda la matriz con los tambores de Santa Marta. Fabricante: solo aparece el distribuidor. Falta. Dietilenglicol: no informado. Falta. El criterio es no más de cero coma diez por ciento, el límite que reconoce la autoridad de Estados Unidos. Etilenglicol: tampoco informado. Falta. Identidad: sin analizar. Falta. La pureza cumple. La densidad y el agua cumplen. Los sellos y los rótulos cumplen. Pero un dato crítico que falta basta para retener. Dictamen: cuarentena. La matriz está en Excel, debajo de la clase."
+   ],
+   "resumen": [
+    "Viviana no acusó a nadie. Le preguntó al distribuidor quién fabricó el propilenglicol, en qué lote, y con qué método descartó los dos glicoles. A los seis días contestó que no conocía al fabricante. Los tambores se devolvieron cerrados. Nunca vamos a saber si estaban contaminados. Cuando este trabajo sale bien no pasa nada, y nadie da las gracias. Quédate con esto: quien usa un medicamento no puede juzgarlo, el daño no se devuelve, y una muestra no alcanza. Por eso los controles van antes.",
+    "Tu tarea: busca el certificado de un material que uses, y anota qué pruebas trae y cuáles faltan. Nos vemos en la próxima clase."
+   ]
+  }
+ },
+ "Los siete principios de la gestión de la calidad (ISO 9000:2026)": {
+  "tipo": "podcast",
+  "url": "/audio/clases/gestion-calidad-texto-1/los-siete-principios-de-la-gestion-de-la-calidad-podcast-7fd600e5.mp3",
+  "segundos": 347.6,
+  "voz": "Andrea",
+  "modelo": "eleven_v4",
+  "caracteres": 4935,
+  "huella": "7fd600e58188723f",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    41.4,
+    "s1.1"
+   ],
+   [
+    41.4,
+    "s1.2"
+   ],
+   [
+    41.4,
+    "s1.3"
+   ],
+   [
+    41.4,
+    "s1.0"
+   ],
+   [
+    77.9,
+    "s2.1"
+   ],
+   [
+    77.9,
+    "s2.2"
+   ],
+   [
+    77.9,
+    "i1"
+   ],
+   [
+    77.9,
+    "s2.0"
+   ],
+   [
+    114.6,
+    "s3.1"
+   ],
+   [
+    114.6,
+    "s3.2"
+   ],
+   [
+    114.6,
+    "f2"
+   ],
+   [
+    114.6,
+    "f3"
+   ],
+   [
+    114.6,
+    "s3.0"
+   ],
+   [
+    157.5,
+    "s4.1"
+   ],
+   [
+    157.5,
+    "s4.2"
+   ],
+   [
+    157.5,
+    "s4.3"
+   ],
+   [
+    157.5,
+    "i2"
+   ],
+   [
+    157.5,
+    "f1"
+   ],
+   [
+    157.5,
+    "s4.0"
+   ],
+   [
+    186.2,
+    "f4"
+   ],
+   [
+    227.8,
+    "s5.1"
+   ],
+   [
+    227.8,
+    "s5.2"
+   ],
+   [
+    227.8,
+    "s5.0"
+   ],
+   [
+    261.9,
+    "s6.1"
+   ],
+   [
+    261.9,
+    "s6.2"
+   ],
+   [
+    261.9,
+    "f0"
+   ],
+   [
+    261.9,
+    "s6.0"
+   ],
+   [
+    299.5,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Hola, soy Andrea. Hoy vas a conocer los siete principios de la gestión de la calidad, con un frasco que no abre.",
+    "Don Belisario tiene setenta y ocho años, artrosis en las manos y un frasco de vitamina D en gotas que no puede abrir. Llama al laboratorio, en Tunja, y le contesta Noralba, de servicio al cliente. Ella registra la queja y la pasa a calidad. En dos días vuelve cerrada: no procede, la tapa cumple especificación. Antes de llamar a decírselo, Noralba busca la palabra tapa en el registro del trimestre. Aparecen treinta y una quejas. Todas cerradas. Todas con la misma frase."
+   ],
+   "s1.0": [
+    "En mayo de dos mil veintiséis, ISO publicó la quinta edición de la norma nueve mil, la que explica las ideas de fondo de la gestión de la calidad. Sus principios son siete. ¿Qué son? Criterios para decidir. Funcionan juntos, y su peso cambia con la situación. ¿Qué no son? No son una lista de tareas, ni etapas en orden, ni algo para memorizar. Los vas a reconocer por lo que preguntan. Una aclaración: el texto completo de la norma se compra. Aquí usamos lo que ISO publica abiertamente, y las normas farmacéuticas, que puedes leer gratis."
+   ],
+   "s2.0": [
+    "Primero, el enfoque al cliente: ¿a quién le sirve? La especificación de la tapa habla de diámetro y de fuerza de giro. No menciona las manos de don Belisario. En la foto, un equipo hizo lo contrario: mostró varios diseños de un blíster infantil a familias y personal de salud, y con sus comentarios lo mejoró. Segundo, el liderazgo: ¿qué está premiando la dirección? En Tunja, la gerencia medía la rapidez para cerrar quejas. Dos días era un gran resultado. Nadie había pedido que se cerraran mal. Bastó con premiar la velocidad, y no preguntar por lo demás."
+   ],
+   "s3.0": [
+    "Tercero, el compromiso de las personas: ¿quién sabe algo y no lo ha dicho? Noralba oía las llamadas desde hacía meses, y en su puesto solo se esperaba que tomara nota. Cuarto, el enfoque a procesos: ¿a dónde llega el resultado? Sigue la queja. Servicio al cliente registra y transfiere. Control de calidad mide la tapa. Garantía de calidad cierra en dos días. Cada paso está bien hecho. Pero desarrollo de empaques no se entera, y la dirección ve un buen indicador. El proceso termina en cerrada, no en resuelta. La Resolución 1160 pide justo lo que faltó: revisar las quejas cada cierto tiempo, para descubrir problemas que se repiten."
+   ],
+   "s4.0": [
+    "Quinto, la mejora: ¿qué va a cambiar? Responderle bien a don Belisario es corregir. Cambiar la tapa para todos es mejorar. Sexto, la evidencia: ¿cómo lo sabes? Invitaron a veinte personas mayores, y les pidieron abrir tres frascos, sin ayuda. La tapa actual la abrieron ocho al primer intento. La alternativa A, once. La alternativa B, quince. Son pocas personas, pero bastan para saber hacia dónde mirar."
+   ],
+   "f4": [
+    "Mira el tablero del trimestre. Es el mismo registro, leído dos veces. Quejas cerradas a tiempo: treinta y una de treinta y una. Eso mide rapidez, no solución. El mismo motivo, no pude abrir el frasco: treinta y una. Es un problema recurrente, y se investiga como tendencia. De personas mayores de sesenta y cinco años: veinticuatro, casi ocho de cada diez. Que llegaron a desarrollo de empaques: cero. Y la última fila es la más honesta. Personas que no llamaron: no se sabe. Ese límite también se escribe en el informe. El tablero está en Excel, debajo de la clase, y avisa cuando un motivo supera el umbral."
+   ],
+   "s5.0": [
+    "Séptimo, la gestión de las relaciones: ¿con quién más hay que contar? Primero, con el proveedor. El fabricante de las tapas tenía otro diseño, de aletas más anchas. Nadie le preguntó. Y advirtió algo importante: una tapa fácil para el abuelo no puede ser fácil para el nieto. Había que comprobar las dos cosas. Y también, con la autoridad sanitaria. Cambiar el envase de un medicamento no es cambiar el color de la papelería. Se evalúa su efecto en la calidad, y se revisa si hay que informar o pedir autorización."
+   ],
+   "s6.0": [
+    "Vamos al procedimiento para buscar tendencias en las quejas. Una vez al mes, seis pasos. Uno: reúne todas las quejas del periodo, también las cerradas y las que no proceden. Dos: clasifica con las palabras del usuario. Tres: cuenta por producto y motivo, y compara con un umbral fijado antes de contar. Cuatro: mira a quién le pasa. Cruza con edad, presentación, lote o ciudad. Cinco: lleva el dato a quien puede cambiarlo, con responsable y fecha. Y seis: responde a los usuarios, y vuelve a medir después del cambio."
+   ],
+   "resumen": [
+    "Noralba llamó por fin a don Belisario. No le leyó la frase. Le contó que había más personas con su problema, y que estaban probando otra tapa. Él le preguntó si podía ir a probarla. Fue el número veintiuno. Repasa el mapa. Para quién y hacia dónde: enfoque al cliente y liderazgo. Con quién y cómo: personas y procesos. Cómo se avanza: mejora y evidencia. Y con quién más: las relaciones. Cumplir la especificación es el comienzo. Falta saber si le sirve a quien lo usa.",
+    "Tu tarea: ordena por motivo las quejas de un mes, y busca una que se repita. Hasta la próxima clase."
+   ]
+  }
+ },
+ "Vocabulario esencial del SGC: requisito, conformidad, proceso, eficacia, eficiencia": {
+  "tipo": "podcast",
+  "url": "/audio/clases/gestion-calidad-texto-1/vocabulario-esencial-del-sgc-podcast-f7f934c9.mp3",
+  "segundos": 366.4,
+  "voz": "Andrea y Laura",
+  "modelo": "eleven_v4",
+  "caracteres": 5223,
+  "huella": "f7f934c9842c2f87",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    39.1,
+    "s1.1"
+   ],
+   [
+    39.1,
+    "s1.2"
+   ],
+   [
+    39.1,
+    "s1.3"
+   ],
+   [
+    39.1,
+    "i1"
+   ],
+   [
+    39.1,
+    "s1.0"
+   ],
+   [
+    74.9,
+    "s2.1"
+   ],
+   [
+    74.9,
+    "s2.2"
+   ],
+   [
+    74.9,
+    "s2.3"
+   ],
+   [
+    74.9,
+    "i2"
+   ],
+   [
+    74.9,
+    "f3"
+   ],
+   [
+    74.9,
+    "s2.0"
+   ],
+   [
+    113.3,
+    "f4"
+   ],
+   [
+    153.1,
+    "s3.1"
+   ],
+   [
+    153.1,
+    "s3.2"
+   ],
+   [
+    153.1,
+    "s3.0"
+   ],
+   [
+    192.3,
+    "s4.1"
+   ],
+   [
+    192.3,
+    "s4.2"
+   ],
+   [
+    192.3,
+    "s4.3"
+   ],
+   [
+    192.3,
+    "f0"
+   ],
+   [
+    192.3,
+    "s4.0"
+   ],
+   [
+    230,
+    "s5.1"
+   ],
+   [
+    230,
+    "s5.2"
+   ],
+   [
+    230,
+    "f1"
+   ],
+   [
+    230,
+    "f2"
+   ],
+   [
+    230,
+    "s5.0"
+   ],
+   [
+    269.2,
+    "s6.1"
+   ],
+   [
+    269.2,
+    "s6.2"
+   ],
+   [
+    269.2,
+    "s6.0"
+   ],
+   [
+    309,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Hola, soy Andrea. Hoy vamos a ver cómo una sola palabra puede enredar una reunión.",
+    "Programa de entrega de medicamentos a domicilio, en Medellín. Libia, que lo coordina, presenta el informe de abril:",
+    "Libia: El proceso fue muy eficiente. Entregamos a tiempo el noventa y ocho por ciento, y no tuvimos no conformidades, solo ocho entregas tarde.",
+    "La dirección financiera entiende que ahora se gasta menos. La dirección médica entiende que los pacientes están mejor atendidos. Esa tarde, una persona pide recortar un mensajero, y la otra pide ampliar la ruta. Las dos citan el mismo informe."
+   ],
+   "s1.0": [
+    "Todo el vocabulario cuelga de una palabra: requisito. Es una necesidad o una expectativa. Puede estar escrito, como la hora que Libia le confirma a cada persona. Puede darse por entendido, como que la caja llegue cerrada y seca. Y puede ser obligatorio, porque lo pone una norma. ¿Cómo sabes si tienes un deseo o un requisito? Pregúntate cómo comprobarías que se cumplió. Entregar rápido es un deseo: no se puede comprobar. Entregar entre las ocho y las doce del día acordado es un requisito: eso sí se comprueba."
+   ],
+   "s2.0": [
+    "Con el requisito claro, lo siguiente casi se responde solo. Si se cumplió, hay conformidad. Si no se cumplió, hay una no conformidad. No es un insulto ni una sanción. Libia escribió que no hubo ninguna, solo ocho entregas tarde. La frase se contradice sola: son ocho. Un defecto es más específico: es una no conformidad que afecta el uso previsto. Y antes de escribir la palabra, revisa cómo mediste. En Nigeria, las dos metforminas de la foto se reportaron como no conformes, por la lectura de una placa. Un análisis más preciso mostró que cumplían."
+   ],
+   "f4": [
+    "Para escribir bien una no conformidad necesitas tres datos: qué se exigía, qué pasó y cómo lo sabes. Mira la matriz. Entregar en la franja confirmada: ocho de cuatrocientas entregas llegaron tarde, y la evidencia es la hora firmada. No conformidad. Llamar antes de salir: en una ruta acompañada no se hizo ninguna llamada. No conformidad. Caja cerrada y seca: una caja llegó mojada, con foto en la puerta. Es un defecto. Y un usuario pidió mensajes en vez de llamadas. Ahí no hay requisito escrito, así que es una observación. La matriz está en Excel, debajo de la clase."
+   ],
+   "s3.0": [
+    "Proceso y procedimiento tampoco son lo mismo. El proceso es lo que ocurre. Entra una fórmula vigente, y sale una persona con su medicamento, su información y su firma. Si algo falla, la pregunta es en qué paso se perdió el resultado. El procedimiento es el documento que describe cómo se hace. Ahí la pregunta es si se siguió el papel. Si el documento dice que se llama antes de salir, y los mensajeros nunca llaman, el proceso real no incluye la llamada. Siete de las ocho entregas tarde eran del mismo barrio, en la última vuelta. Eso no estaba en ningún documento. Lo contó un mensajero."
+   ],
+   "s4.0": [
+    "Vamos a los números. Entregas programadas: cuatrocientas en marzo, y cuatrocientas en abril. Entregas a tiempo: trescientas setenta y seis en marzo, trescientas noventa y dos en abril. Horas de mensajería: de cuarenta y siete a setenta. Eficacia es qué tanto se logró lo planeado: noventa y cuatro por ciento en marzo, noventa y ocho en abril, con una meta de noventa y cinco. Eficiencia es lo que se logró frente a lo que se gastó: ocho entregas a tiempo por hora en marzo, menos de seis en abril. Abril fue más eficaz y menos eficiente. El informe usó la palabra equivocada."
+   ],
+   "s5.0": [
+    "¿Qué palabra necesitas? Si hablas de un caso, di conforme o no conforme, y frente a qué requisito. Si hablas del desempeño de un periodo, piensa con qué lo vas a comparar. Con la meta: eficacia. Con horas, dinero o material: eficiencia. Con lo que la gente necesitaba: efectividad, la palabra que agrega la Resolución 1403. Libia llamó a ochenta personas. A todas les había llegado a tiempo, y veinte dijeron que la franja de la mañana les cuesta medio día de trabajo. Y una trampa: en farmacología, eficacia es el efecto de un medicamento. Escríbelo completo."
+   ],
+   "s6.0": [
+    "Vamos al procedimiento para redactar una no conformidad. Uno: busca el requisito, con su documento y su numeral. Dos: escribe el hecho. Qué pasó, cuántas veces, dónde y cuándo. Sin adjetivos, sin causas y sin nombres de personas. Tres: señala la evidencia, con el código del registro. Cuatro: protege primero. Retén el producto, llama al usuario o corrige la entrega, sin esperar el análisis de causa. Cinco: calcula el indicador del periodo. Y seis: haz la prueba del lector. Si dos personas de áreas distintas entienden cosas diferentes, corrige el texto."
+   ],
+   "resumen": [
+    "Libia volvió a escribir el informe esa noche. Escucha la diferencia:",
+    "Libia: En abril fuimos más eficaces: entregamos a tiempo trescientas noventa y dos de cuatrocientas. Fuimos menos eficientes: pasamos de ocho a menos de seis entregas a tiempo por hora. Hubo ocho no conformidades, siete en el mismo barrio.",
+    "Nadie puede salir de ahí con órdenes contrarias. Repasa el mapa. Requisito: ¿qué se exige? Conformidad: ¿se cumplió? Proceso: ¿qué entra y qué sale? Eficacia: ¿se logró? Eficiencia: ¿con cuánto? Efectividad: ¿le sirvió a la gente?",
+    "Tu tarea: toma el último informe de tu área, y cambia cada palabra vaga por una comparación. Con esto terminas la primera unidad. En la próxima vas a ver qué requisitos pone la ley en Colombia."
+   ]
+  }
  }
 }

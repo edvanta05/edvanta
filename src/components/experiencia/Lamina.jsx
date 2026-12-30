@@ -104,7 +104,7 @@ function Escena({ ilustracion: m, etiquetas }) {
 
 function Mapa({ mapa }) {
   return (
-    <div className="lm-mapa" style={{ '--n': mapa.ramas.length }}>
+    <div className="lm-mapa" data-muchas={mapa.ramas.length > 4 || undefined} style={{ '--n': mapa.ramas.length }}>
       <p className="lm-centro"><T>{mapa.centro}</T></p>
       <ul>
         {mapa.ramas.map((r, i) => {
@@ -179,10 +179,10 @@ export default function Lamina({ s, rotulo, imagen = null, figura = null, mapa =
           {s.mapa && mapa && <Mapa mapa={mapa} />}
           {junto ? <div className={`lm-dos${figura ? ' lm-dos-fig' : ''}`}><div className="lm-visual">{visual}</div><div className="lm-dicho">{dicho}{frase}</div></div> : <>{alLado && <div className="lm-visual">{visual}</div>}{pasos}{dicho}</>}
           {s.compara && (
-            <div className="lm-comp">
+            <div className="lm-comp" data-neutra={s.neutra || undefined}>
               {s.compara.map((c, i) => (
                 <section key={c.titulo} data-lado={i ? 'si' : 'no'}>
-                  <h4>{i ? <Check aria-hidden="true" strokeWidth={3} /> : <X aria-hidden="true" strokeWidth={3} />}<T>{c.titulo}</T></h4>
+                  <h4>{s.neutra ? null : i ? <Check aria-hidden="true" strokeWidth={3} /> : <X aria-hidden="true" strokeWidth={3} />}<T>{c.titulo}</T></h4>
                   <ul>{c.puntos.map((t) => <li key={t}><T>{t}</T></li>)}</ul>
                 </section>
               ))}
