@@ -95,6 +95,9 @@ export const cursoPropio = (c) => ({
   numero: c.id,
   origen: 'edvanta',
   titulo: tituloCorto(c.title),
+  // Para la portada de texto de los que aún no tienen imagen.
+  tituloCompleto: c.title,
+  categoria: c.category,
   to: c.to,
   area: areaDeCursoPropio(c),
   portada: c.coverUrl,

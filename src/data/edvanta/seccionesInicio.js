@@ -7,22 +7,6 @@
  * exige que coincidan con ese archivo y que las guías existan.
  */
 
-/** Filtros de la sección «Cursos», en el orden del diseño. */
-export const FILTROS_DE_CURSOS = [
-  ['farmacia-clinica', 'Farmacia clínica'],
-  ['farmacologia', 'Farmacología'],
-  ['calidad', 'Calidad y producción'],
-  ['regulatorios', 'Asuntos regulatorios'],
-  ['habilidades-blandas', 'Habilidades blandas'],
-  ['auxiliares', 'Auxiliares y regentes'],
-  // Áreas que hoy solo tienen cursos de Edutin.
-  ['datos-ia', 'Datos e IA'],
-  ['hseq', 'SST y ambiente'],
-  ['gestion', 'Gestión'],
-];
-
-export const nombreDeFiltro = (id) => FILTROS_DE_CURSOS.find(([k]) => k === id)?.[1] || null;
-
 /** Foto de cada escuela en el inicio (600 px). */
 export const FOTO_DE_ESCUELA = {
   'salud-y-farmacia-clinica': '/img/inicio/escuela-salud.webp',

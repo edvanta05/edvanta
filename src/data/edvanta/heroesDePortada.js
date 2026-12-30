@@ -10,11 +10,25 @@ export const HEROES_DE_PORTADA = {
       "#d4efee"
     ]
   },
+  "asuntos-regulatorios-colombia": {
+    "fondo": "#ced7ee",
+    "arriba": [
+      "#beb0d0",
+      "#d7c9e4"
+    ]
+  },
   "asuntos-regulatorios-invima": {
     "fondo": "#e7e0fc",
     "arriba": [
       "#d5dbfd",
       "#e1dffd"
+    ]
+  },
+  "auditoria-calidad-farmaceutica": {
+    "fondo": "#d7d1ec",
+    "arriba": [
+      "#a096bb",
+      "#d0cae4"
     ]
   },
   "autocuidado-tiroides": {
@@ -43,6 +57,20 @@ export const HEROES_DE_PORTADA = {
     "arriba": [
       "#e0d5f6",
       "#e7dff8"
+    ]
+  },
+  "bpm-industria-farmaceutica": {
+    "fondo": "#d0d0ed",
+    "arriba": [
+      "#abcce3",
+      "#c8d7eb"
+    ]
+  },
+  "buenas-practicas-documentacion": {
+    "fondo": "#daecef",
+    "arriba": [
+      "#beddd4",
+      "#cee7e6"
     ]
   },
   "buenas-practicas-laboratorio": {
@@ -192,6 +220,13 @@ export const HEROES_DE_PORTADA = {
       "#dff1e7"
     ]
   },
+  "fundamentos-marketing-farmaceutico": {
+    "fondo": "#d7d0e7",
+    "arriba": [
+      "#a19bbb",
+      "#cec8e2"
+    ]
+  },
   "gases-medicinales": {
     "fondo": "#d4e2fb",
     "arriba": [
@@ -206,11 +241,25 @@ export const HEROES_DE_PORTADA = {
       "#ddefe5"
     ]
   },
+  "gestion-desviaciones-capa": {
+    "fondo": "#d5e7f2",
+    "arriba": [
+      "#b1dadc",
+      "#cde3ed"
+    ]
+  },
   "gestion-documental-invima": {
     "fondo": "#d5ecf7",
     "arriba": [
       "#c6e1f4",
       "#d8edf8"
+    ]
+  },
+  "gestion-riesgos-calidad": {
+    "fondo": "#d9e7e3",
+    "arriba": [
+      "#afc9b5",
+      "#d6e3d8"
     ]
   },
   "homeopaticos": {
@@ -246,6 +295,27 @@ export const HEROES_DE_PORTADA = {
     "arriba": [
       "#cbeee9",
       "#dcf4f0"
+    ]
+  },
+  "manipulacion-alimentos": {
+    "fondo": "#d6cee7",
+    "arriba": [
+      "#f2ceb6",
+      "#d5cae0"
+    ]
+  },
+  "marketing-digital-farmaceutico": {
+    "fondo": "#cdcbe8",
+    "arriba": [
+      "#dac3d2",
+      "#cbc3e1"
+    ]
+  },
+  "marketing-droguerias-farmacias": {
+    "fondo": "#e0edec",
+    "arriba": [
+      "#b7cdb8",
+      "#d7e7dd"
     ]
   },
   "medicamentos-biologicos": {
@@ -304,6 +374,13 @@ export const HEROES_DE_PORTADA = {
       "#eee0f7"
     ]
   },
+  "publicidad-promocion-etica": {
+    "fondo": "#d4e7eb",
+    "arriba": [
+      "#bfdbca",
+      "#d1e5e4"
+    ]
+  },
   "quimioterapia-antineoplasica": {
     "fondo": "#def2f2",
     "arriba": [
@@ -316,6 +393,13 @@ export const HEROES_DE_PORTADA = {
     "arriba": [
       "#b8d2f5",
       "#d4e5fd"
+    ]
+  },
+  "registro-sanitario-medicamentos-invima": {
+    "fondo": "#c9dbc8",
+    "arriba": [
+      "#b6d6d6",
+      "#c9dccb"
     ]
   },
   "renovacion-registros-sanitarios": {
@@ -360,11 +444,88 @@ export const HEROES_DE_PORTADA = {
       "#d7f1f9"
     ]
   },
+  "validacion-metodos-analiticos": {
+    "fondo": "#c3d1f0",
+    "arriba": [
+      "#9ec1d9",
+      "#bed1e9"
+    ]
+  },
   "validaciones-calificaciones": {
     "fondo": "#e1f2f7",
     "arriba": [
       "#cbefef",
       "#d8f1f4"
+    ]
+  },
+  "visita-bexaroteno": {
+    "fondo": "#ccc6e6",
+    "arriba": [
+      "#aacce3",
+      "#bfcae4"
+    ]
+  },
+  "visita-cosmeticos": {
+    "fondo": "#d3cde6",
+    "arriba": [
+      "#d0b4be",
+      "#ddc8d8"
+    ]
+  },
+  "visita-dapoxetina": {
+    "fondo": "#bac7e8",
+    "arriba": [
+      "#a0c3d7",
+      "#b3c8e3"
+    ]
+  },
+  "visita-interferon-colirio": {
+    "fondo": "#dfeeeb",
+    "arriba": [
+      "#aed1d7",
+      "#d2e6e4"
+    ]
+  },
+  "visita-lidocaina-parche": {
+    "fondo": "#d9d3ea",
+    "arriba": [
+      "#a498b9",
+      "#cbc2dd"
+    ]
+  },
+  "visita-liraglutida": {
+    "fondo": "#c7dcef",
+    "arriba": [
+      "#a7cfd2",
+      "#ccdee8"
+    ]
+  },
+  "visita-medica-evidencia": {
+    "fondo": "#c1ceed",
+    "arriba": [
+      "#a9cce2",
+      "#bbcee8"
+    ]
+  },
+  "visita-metoprolol": {
+    "fondo": "#d5e9eb",
+    "arriba": [
+      "#bfddd1",
+      "#d2e7e5"
+    ]
+  },
+  "visita-pidotimod": {
+    "fondo": "#d2c7e2",
+    "arriba": [
+      "#eac5ba",
+      "#d7c1cd"
+    ]
+  },
+  "visita-vitamina-d": {
+    "fondo": "#e1edea",
+    "arriba": [
+      "#a8bda8",
+      "#d1e3db"
     ]
   },
   "vitales-no-disponibles": {

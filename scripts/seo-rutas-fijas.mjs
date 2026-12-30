@@ -191,7 +191,7 @@ const contenidoBibliotecaArticulo = (a) => `<section><h2>Para qué sirve</h2><p>
 
 const contenidoBiblioteca = () => `<section><h2>Artículos disponibles</h2><ul>${BIBLIOTECA_SALUD.map((a) => `<li><a href="/salud/${a.slug}">${a.nombre}: para qué sirve</a> — ${a.para}</li>`).join('')}</ul></section>`;
 
-add('/escuelas', 'Escuelas de Edvanta | Formación farmacéutica y habilidades', 'Cinco escuelas: Salud y Farmacia Clínica, Calidad y Producción, Asuntos Regulatorios, Habilidades Blandas, y Marketing y Comunicación.', { tipo: 'CollectionPage', seccion: 'Escuelas', enlaces: ESCUELAS.map((e) => [e.nombre, `/escuelas/${e.slug}`]), contenido: contenidoEscuelas(ESCUELAS) });
+add('/escuelas', 'Escuelas de Edvanta | Formación farmacéutica y habilidades', 'Cinco escuelas: Calidad y Producción, Salud y Farmacia Clínica, Asuntos Regulatorios, Habilidades Blandas, y Marketing y Comunicación.', { tipo: 'CollectionPage', seccion: 'Escuelas', enlaces: ESCUELAS.map((e) => [e.nombre, `/escuelas/${e.slug}`]), contenido: contenidoEscuelas(ESCUELAS) });
 
 for (const escuela of ESCUELAS) {
   if (escuela.slug === 'marketing-y-comunicacion-farmaceutica') continue;

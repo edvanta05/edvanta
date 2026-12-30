@@ -1,13 +1,16 @@
 /**
- * Las seis láminas del inicio (diseño de dic-2026) y sus imágenes.
+ * La apertura del inicio y las cinco láminas del carrusel, con sus imágenes.
  *
- * Las usan React (src/components/Hero.jsx) y el inicio
- * estático del build (scripts/lib/enlaces-del-inicio.mjs): el HTML ya trae
- * las láminas y la imagen de la primera, con el mismo srcset y sizes, para
- * que el navegador la pida desde el primer byte y no espere a la aplicación.
- * Es el elemento LCP del inicio. Si las dos versiones no coinciden, el
- * celular descarga dos archivos distintos y la página salta: lo compara
- * src/__tests__/inicio-nuevo.test.jsx.
+ * Desde el 30-dic-2026 lo primero que se ve son los cursos (pedido de Karla):
+ * la primera lámina pasó a ser una apertura baja, con un solo botón, y las
+ * filas de Calidad, Farmacología y Asuntos regulatorios van enseguida. El
+ * carrusel, con las otras cinco láminas, quedó debajo de esas filas.
+ *
+ * La apertura la usan React (src/components/AperturaInicio.jsx) y el inicio
+ * estático del build (scripts/lib/enlaces-del-inicio.mjs): el HTML la trae
+ * con el mismo srcset y sizes, para que el navegador pida la imagen desde el
+ * primer byte. Si las dos versiones no coinciden se descargan dos archivos y
+ * la página salta: lo compara src/__tests__/inicio-nuevo.test.jsx.
  *
  * Los iconos van por nombre (lucide-react): este archivo también lo lee Node.
  */
@@ -32,17 +35,30 @@ export const TRAZO = 'M3 17Q116 -5 263 5Q294 7 299 13Q298 17 290 16Q166 7 16 23Q
 /** Una clase abierta real (está en src/data/clases-abiertas.json). */
 export const CLASE_DE_MUESTRA = '/curso-de-farmacoterapia-de-la-hipertension-arterial/clase/introduccion-al-curso-la-hipertension-arterial-en-colombia';
 
+/**
+ * «Estudiar gratis»: crea la cuenta y, al terminar, abre el aula con todos
+ * los cursos. Quien ya tiene cuenta entra desde la misma página, y quien ya
+ * tiene la sesión abierta pasa directo.
+ */
+export const ESTUDIAR_GRATIS = '/cuenta?modo=registro&next=%2Faula';
+
 // titulo: [antes, en lavanda, palabra subrayada]
-export const LAMINAS = [
-  {
-    id: 'cursos',
-    fondo: 'l',
-    imagen: imagen('estudia-online', 'Profesional de la salud con bata blanca sonríe con una tableta en una clínica luminosa'),
-    titulo: ['Cursos de farmacia online ', 'con ', 'certificado.'],
-    texto: 'Para químicos farmacéuticos, regentes y auxiliares. La primera unidad es gratis y el curso completo incluye certificado verificable.',
-    botones: [['Explorar cursos', '/cursos'], ['Encontrar mi ruta', '/rutas']],
-    ficha: ['Zap', 'Exámenes interactivos', 'Pon a prueba lo que sabes', '/examenes'],
+export const APERTURA = {
+  imagen: {
+    ...imagen('estudia-online', 'Profesional de la salud con bata blanca sonríe con una tableta en una clínica luminosa'),
+    sizes: '46vw',
   },
+  titulo: ['Cursos de farmacia online ', 'con ', 'certificado.'],
+  texto: 'Para químicos farmacéuticos, regentes y auxiliares. La primera unidad es gratis y el curso completo incluye certificado verificable.',
+  boton: ['Estudiar gratis', ESTUDIAR_GRATIS],
+};
+
+/** Hasta este ancho la apertura va sin foto: los cursos suben. */
+export const MEDIA_SIN_FOTO = '(max-width: 900px)';
+/** Un punto transparente, para que el celular no descargue la foto. */
+export const SIN_FOTO = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
+
+export const LAMINAS = [
   {
     id: 'rutas',
     fondo: 'm',
@@ -90,5 +106,5 @@ export const LAMINAS = [
   },
 ];
 
-/** La imagen principal (LCP): la de la primera lámina. */
-export const HERO_INICIO = LAMINAS[0].imagen;
+/** La imagen principal del inicio: la de la apertura. */
+export const HERO_INICIO = APERTURA.imagen;

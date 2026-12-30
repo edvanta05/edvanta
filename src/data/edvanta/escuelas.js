@@ -12,10 +12,42 @@
  *  escuela. `area` es la categoría grande del curso (migración 046) y
  *  `categorias` suma etiquetas finas de otras áreas: un curso puede
  *  aparecer en dos escuelas sin duplicarse en el sistema.
+ *
+ *  El orden es el que se ve en el menú, el inicio, /escuelas y /cursos:
+ *  Calidad, Farmacia clínica y Regulatorios primero (Karla, 30-dic-2026).
  * ============================================================
  */
 
 export const ESCUELAS = [
+  {
+    slug: 'calidad-y-produccion-farmaceutica',
+    nombre: 'Escuela de Calidad y Producción Farmacéutica',
+    corto: 'Calidad y Producción',
+    menu: 'BPM, documentación, riesgos y validación',
+    icono: 'ShieldCheck',
+    imagen: '/img/escuelas/calidad.webp',
+    imagenAlt: 'Equipo con indumentaria de área limpia revisando un proceso de producción en una tableta',
+    tono: 'blue',
+    resumen:
+      'Sistemas de gestión de calidad, buenas prácticas, documentación, riesgos y validación para laboratorios, plantas y servicios farmacéuticos.',
+    catalogo: { area: 'Calidad', categorias: [] },
+    programas: [],
+    recorridos: [
+      {
+        id: 'talento',
+        titulo: 'Áreas de la escuela',
+        publico: 'profesionales',
+        texto: 'Para químicos farmacéuticos, regentes, auxiliares y profesionales de producción, aseguramiento y control de calidad que necesitan aplicar BPM, documentación, riesgos y validación en una operación farmacéutica colombiana.',
+        areas: [
+          { nombre: 'Sistemas de gestión de calidad', estado: 'disponible', nota: 'Aseguramiento, gestión y auditoría de calidad.' },
+          { nombre: 'Buenas prácticas de manufactura', estado: 'disponible', nota: 'BPM, BPL y BPE.' },
+          { nombre: 'Documentación', estado: 'disponible', nota: 'Buenas prácticas de documentación farmacéutica.' },
+          { nombre: 'Gestión de riesgos', estado: 'disponible', nota: 'Riesgos en calidad, desviaciones y CAPA.' },
+          { nombre: 'Validación y mejora de procesos', estado: 'disponible', nota: 'Validaciones, calificaciones y métodos analíticos.' },
+        ],
+      },
+    ],
+  },
   {
     slug: 'salud-y-farmacia-clinica',
     nombre: 'Escuela de Salud y Farmacia Clínica',
@@ -54,35 +86,6 @@ export const ESCUELAS = [
         areas: [
           { nombre: 'Salud tiroidea · Feliz Sin Tiroides', estado: 'disponible', to: '/contigo/tiroides' },
           { nombre: 'Rutas por otras condiciones de salud', estado: 'en_desarrollo', to: '/contigo/rutas' },
-        ],
-      },
-    ],
-  },
-  {
-    slug: 'calidad-y-produccion-farmaceutica',
-    nombre: 'Escuela de Calidad y Producción Farmacéutica',
-    corto: 'Calidad y Producción',
-    menu: 'BPM, documentación, riesgos y validación',
-    icono: 'ShieldCheck',
-    imagen: '/img/escuelas/calidad.webp',
-    imagenAlt: 'Equipo con indumentaria de área limpia revisando un proceso de producción en una tableta',
-    tono: 'blue',
-    resumen:
-      'Sistemas de gestión de calidad, buenas prácticas, documentación, riesgos y validación para laboratorios, plantas y servicios farmacéuticos.',
-    catalogo: { area: 'Calidad', categorias: [] },
-    programas: [],
-    recorridos: [
-      {
-        id: 'talento',
-        titulo: 'Áreas de la escuela',
-        publico: 'profesionales',
-        texto: 'Para químicos farmacéuticos, regentes, auxiliares y profesionales de producción, aseguramiento y control de calidad que necesitan aplicar BPM, documentación, riesgos y validación en una operación farmacéutica colombiana.',
-        areas: [
-          { nombre: 'Sistemas de gestión de calidad', estado: 'disponible', nota: 'Aseguramiento, gestión y auditoría de calidad.' },
-          { nombre: 'Buenas prácticas de manufactura', estado: 'disponible', nota: 'BPM, BPL y BPE.' },
-          { nombre: 'Documentación', estado: 'disponible', nota: 'Buenas prácticas de documentación farmacéutica.' },
-          { nombre: 'Gestión de riesgos', estado: 'disponible', nota: 'Riesgos en calidad, desviaciones y CAPA.' },
-          { nombre: 'Validación y mejora de procesos', estado: 'disponible', nota: 'Validaciones, calificaciones y métodos analíticos.' },
         ],
       },
     ],

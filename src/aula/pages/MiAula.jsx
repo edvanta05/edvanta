@@ -2,6 +2,10 @@
  * Mi aula: el inicio de quien estudia. En orden: seguir donde quedó, sus
  * cursos, las guías de lo que estudia, su ruta y el catálogo.
  *
+ * Quien acaba de crear su cuenta todavía no tiene cursos: ve el catálogo
+ * entero apenas entra, en filas por área que se deslizan (30-dic-2026). Es
+ * el destino del botón «Estudiar gratis» del inicio.
+ *
  * A una sola columna, a propósito: el ancho es para mostrar y vender los
  * cursos y las guías. Lo que acompañaba (metas, repaso, próxima sesión y
  * lo último del muro) quedó guardado en comunidad/, listo para reusar.
@@ -14,10 +18,10 @@
  *     le asignó, con el certificado incluido. El catálogo queda abajo,
  *     «por tu cuenta», y no se mezcla con lo que pagó la institución.
  */
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Link, useNavigate } from '../navegacion';
 import {
-  ArrowRight, Award, BadgeCheck, Bookmark, BookOpen, Building2, Check, ClipboardList, FolderOpen, Lock, Play, Target,
+  ArrowLeft, ArrowRight, Award, BadgeCheck, Bookmark, BookOpen, Building2, Check, ClipboardList, FolderOpen, Lock, Play, Target,
 } from 'lucide-react';
 import { del, get, patch, post, put } from '../api';
 import {
@@ -25,7 +29,9 @@ import {
 } from '../comunidad/piezas';
 import { useAsync } from '../hooks';
 import { fmtDate, fmtMinutes, plural } from '../labels';
+import { filasDelAula } from '../../data/edvanta/filasDeCursos';
 import { datosDeAfiliado } from '../../lib/afiliado';
+import { useFilaDeslizable } from '../../lib/useFilaDeslizable';
 import { rutaEnAula } from '../rutas';
 import { useAulaSession } from '../session';
 import GuiasParaTi from '../comunidad/GuiasParaTi';
@@ -95,6 +101,23 @@ function CursoNuevo({ curso, guardado, alGuardar, alEmpezar, ocupado }) {
         </div>
       </div>
     </article>
+  );
+}
+
+/** Los cursos de un área, en una fila que se desliza. */
+function FilaDelAula({ fila, tarjeta }) {
+  const { pista, puede, medir, mover } = useFilaDeslizable(fila.cursos.length);
+  return (
+    <div className="fda">
+      <div className="h0">
+        <h2>{fila.titulo}</h2>
+        <div className="fda-a">
+          <button type="button" aria-label={`Ver cursos anteriores: ${fila.titulo}`} disabled={!puede.atras} onClick={() => mover(-1)}><ArrowLeft className="i" aria-hidden="true" /></button>
+          <button type="button" aria-label={`Ver más cursos: ${fila.titulo}`} disabled={!puede.adelante} onClick={() => mover(1)}><ArrowRight className="i" aria-hidden="true" /></button>
+        </div>
+      </div>
+      <div className="fda-p" ref={pista} onScroll={medir}>{fila.cursos.map(tarjeta)}</div>
+    </div>
   );
 }
 
@@ -169,7 +192,6 @@ export default function MiAula() {
   const semana = useAsync(({ signal }) => get('/perfil/semana', { signal }), []);
   const perfil = useAsync(({ signal }) => get('/perfil', { signal }), []);
   const [vista, setVista] = useState('curso');
-  const [todos, setTodos] = useState(false);
   const [abriendo, setAbriendo] = useState(null);
   const { error, setError } = useAccion();
 
@@ -178,6 +200,7 @@ export default function MiAula() {
   const deLaInstitucion = esEquipo ? todosMios.filter((c) => c.institucional) : [];
   const mios = esEquipo ? todosMios.filter((c) => !c.institucional) : todosMios;
   const nuevos = catalogo.data || [];
+  const filas = useMemo(() => filasDelAula(catalogo.data || []), [catalogo.data]);
   const guardados = semana.data?.guardados || [];
   const actual = cursoActual(deLaInstitucion) || cursoActual(mios);
   const enCurso = mios.filter((c) => c.status !== 'completado');
@@ -201,6 +224,16 @@ export default function MiAula() {
   };
   const tarjetaNueva = (c) => <CursoNuevo key={c.courseId} curso={c} guardado={guardados.includes(c.courseId)} alGuardar={guardar} alEmpezar={empezar} ocupado={abriendo === c.courseId} />;
   const deGuardados = guardados.map((id) => mios.find((c) => c.courseId === id) || nuevos.find((c) => c.courseId === id)).filter(Boolean);
+
+  // Recién llegado por su cuenta: el catálogo va de primero.
+  const estrena = !esEquipo && Boolean(cursos.data) && !mios.length;
+  const elCatalogo = nuevos.length > 0 && (
+    <section className="cat-aula" id="cursos">
+      <div className="h0"><h2>{esEquipo ? 'Cursos de Edvanta por tu cuenta' : mios.length ? 'Más cursos para ti' : 'Elige tu primer curso'}</h2><Link className="lk" to="/cursos">Ver el catálogo completo<ArrowRight className="i" aria-hidden="true" /></Link></div>
+      {esEquipo && <p className="cap-n">Son aparte de tu capacitación: te inscribes gratis y, si quieres su certificado, lo pagas tú.</p>}
+      {filas.map((f) => <FilaDelAula key={f.id} fila={f} tarjeta={tarjetaNueva} />)}
+    </section>
+  );
 
   const saludo = esEquipo
     ? `Aquí está la capacitación que ${empresa || 'tu institución'} preparó para ti. Sigue las clases en orden y, si algo te frena, escríbenos.`
@@ -235,6 +268,7 @@ export default function MiAula() {
               </>
             )}
           </Carga>
+          {estrena && elCatalogo}
           {cursos.data && <GuiasParaTi cursos={mios} carrera={carrera} />}
           {/* La ruta de carrera es del profesional: al equipo lo guía el plan de su institución. */}
           {!esEquipo && perfil.data && cursos.data && (
@@ -243,14 +277,7 @@ export default function MiAula() {
               practicas={(semana.data?.repaso.vistas.length || 0) + perfil.data.constancias.length}
             />
           )}
-          {nuevos.length > 0 && (
-            <section>
-              <div className="h0"><h2>{esEquipo ? 'Cursos de Edvanta por tu cuenta' : mios.length ? 'Más cursos para ti' : 'Cursos para empezar'}</h2><Link className="lk" to="/cursos">Ver el catálogo completo<ArrowRight className="i" aria-hidden="true" /></Link></div>
-              {esEquipo && <p className="cap-n">Son aparte de tu capacitación: te inscribes gratis y, si quieres su certificado, lo pagas tú.</p>}
-              <div className="g3">{(todos ? nuevos : nuevos.slice(0, 6)).map(tarjetaNueva)}</div>
-              {nuevos.length > 6 && !todos && <button type="button" className="btn o mas" onClick={() => setTodos(true)}>Ver los {nuevos.length} cursos</button>}
-            </section>
-          )}
+          {!estrena && elCatalogo}
       </div>
     </main>
   );

@@ -259,6 +259,14 @@ Backend:
 - Public pages are prerendered in `scripts/prerenderizar-paginas.mjs`; plans, interest, profiles, Mi cuidado and professional/operation placeholders are `noindex`.
 - Route-card photos are cropped with CSS so the text baked into the source images is not shown; titles remain real HTML text.
 
+## Los cursos primero en el inicio (30-dic-2026)
+
+- Orden pedido por Karla: Calidad, Farmacología y Asuntos regulatorios. Vive en `src/data/edvanta/filasDeCursos.js` (filas del inicio, `/escuelas` y Mi aula) y en el orden de `ESCUELAS` (menú, pie, `/cursos`).
+- El inicio abre con `AperturaInicio.jsx` y un solo botón, «Estudiar gratis» → `/cuenta?modo=registro&next=%2Faula`. No sumar botones ahí. El carrusel (`Hero.jsx`, cinco láminas) va después de «Elige tu escuela».
+- La apertura y las primeras cinco tarjetas de cada fila van escritas en el HTML (`scripts/lib/enlaces-del-inicio.mjs`), iguales a las de React; `inicio-nuevo.test.jsx` las compara. Los cursos van también como datos en `#cursos-del-inicio`.
+- Mi aula, para quien aún no tiene cursos, muestra el catálogo entero por áreas apenas entra.
+- Un curso sin portada sale con una de texto, al final de su fila.
+
 ## Portadas de curso en el héroe (27-dic-2026)
 
 - La ficha `/curso-de-…` y su `/inscripcion` usan como héroe la portada editorial del curso (`public/img/cursos/portadas-2026/<clave>.webp`, la misma de la tarjeta del catálogo) sin el título pintado: persona a la izquierda, título y botones en HTML a la derecha (`.u-po` en `src/styles/edvanta-curso.css`).
