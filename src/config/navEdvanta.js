@@ -78,6 +78,8 @@ const FST = /^\/(feliz-sin-tiroides|academia|recetas|nutrifst|recurso|enfermedad
 export const contextoDe = (pathname) => {
   if (/^\/(pacientes|contigo|mi-cuidado|comunidades|medicamentos|salud)(\/|$)/.test(pathname) || FST.test(pathname)) return 'pacientes';
   if (/^\/(instituciones|empresas|alianzas)(\/|$)/.test(pathname)) return 'instituciones';
+  // La Escuela de Marketing vende servicios a empresas; sus programas son de formación.
+  if (/^\/escuelas\/marketing-y-comunicacion-farmaceutica(\/(?!programas(\/|$))|$)/.test(pathname)) return 'instituciones';
   // Páginas de la empresa: ninguna pestaña de público queda marcada.
   if (/^\/(sobre-edvanta|contacto|prensa)(\/|$)/.test(pathname)) return 'edvanta';
   return 'profesionales';

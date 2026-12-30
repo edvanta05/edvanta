@@ -28,6 +28,7 @@ const PRINCIPALES = [
   '/', '/contigo', '/escuelas', '/cursos', '/guias', '/instituciones', '/feliz-sin-tiroides', '/atenfarmaclinic',
   '/vida-360-pro', '/articulos', '/carreras', '/comunidad', '/vademecum', '/enfermedades/hipotiroidismo', '/empleo',
   '/recursos', '/emprendimiento-farmaceutico', '/contigo/alto-costo', '/escuelas/marketing-y-comunicacion-farmaceutica',
+  '/escuelas/marketing-y-comunicacion-farmaceutica/lanzamientos-y-eventos', '/escuelas/marketing-y-comunicacion-farmaceutica/materiales-con-evidencia', '/escuelas/marketing-y-comunicacion-farmaceutica/visitadores-medicos', '/escuelas/marketing-y-comunicacion-farmaceutica/linkedin-para-empresas', '/escuelas/marketing-y-comunicacion-farmaceutica/automatizacion-de-contenido',
   '/retos', '/linkedin-farmaceutico', '/sobre-edvanta', '/casos-clinicos', '/competencias',
 ];
 const PAGINAS = TODAS

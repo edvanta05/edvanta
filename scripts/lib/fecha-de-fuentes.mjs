@@ -33,6 +33,7 @@ export const GRUPOS = {
     'scripts/lib/contenido-paginas-fijas.mjs',
     'scripts/lib/contenido-grafo-profesional.mjs',
     'scripts/lib/contenido-catalogo.mjs',
+    'scripts/lib/contenido-escuela-marketing.mjs',
     'scripts/lib/contenido-brasil.mjs',
     'src/data/edvanta',
   ],

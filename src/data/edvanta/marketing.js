@@ -18,8 +18,8 @@ export const ESCUELA_MARKETING = {
   slug: 'marketing-y-comunicacion-farmaceutica',
   nombre: 'Escuela de Marketing y Comunicación Farmacéutica',
   corto: 'Marketing y Comunicación',
-  titulo: 'Conecta ciencia, estrategia y marketing',
-  lead: 'Formación para profesionales y soluciones para empresas que quieren comunicar con claridad en el sector farmacéutico y de la salud.',
+  titulo: 'Marketing farmacéutico que se sostiene frente al médico',
+  lead: 'Planeamos tu lanzamiento, escribimos cada pieza con su fuente en normas Vancouver y preparamos a quienes la van a presentar.',
   imagen: '/img/escuelas/marketing.webp',
   imagenAlt: 'Equipo revisando piezas de comunicación de salud en una pantalla',
 };

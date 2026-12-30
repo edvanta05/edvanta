@@ -99,7 +99,8 @@ aparezca entre los profesionales.
 | Ruta | Página | Para quién |
 | --- | --- | --- |
 | `/` | Inicio: qué es Edvanta, tres puertas, curso en vivo, escuelas, guías, instituciones, Karla, contacto | Todos |
-| `/escuelas` y `/escuelas/:slug` (`salud-y-farmacia-clinica`, `calidad-y-produccion-farmaceutica`, `asuntos-regulatorios`, `marketing-y-comunicacion-farmaceutica`) | Una plantilla para las cuatro escuelas | Profesionales |
+| `/escuelas` y `/escuelas/:slug` (`salud-y-farmacia-clinica`, `calidad-y-produccion-farmaceutica`, `asuntos-regulatorios`) | Una plantilla para las escuelas, menos la de Marketing | Profesionales |
+| `/escuelas/marketing-y-comunicacion-farmaceutica` y sus cinco páginas (`lanzamientos-y-eventos`, `materiales-con-evidencia`, `visitadores-medicos`, `linkedin-para-empresas`, `automatizacion-de-contenido`) | Diseño propio. Textos y direcciones en `src/data/edvanta/escuelaMarketing.js`; estilos en `src/styles/escuela-marketing.css` | Instituciones |
 | `/cursos` | Cursos de Edvanta por escuela + recomendados de otras plataformas, separados | Profesionales |
 | `/curso-de-operacion-segura-del-servicio-farmaceutico` | Ficha del curso en vivo con registro de interés | Profesionales |
 | `/curso-de-<nombre-del-curso>` | Ficha de curso virtual propio o de otra plataforma (las direcciones viejas `/curso/:id` y `/cursos/:slug` redirigen) | Profesionales |

@@ -169,8 +169,8 @@ export const ESCUELAS = [
         areas: [
           { nombre: 'Marketing farmacéutico', estado: 'disponible', nota: 'Fundamentos, publicidad y promoción ética, marketing digital y droguerías: cursos abiertos en el aula.', to: '/escuelas/marketing-y-comunicacion-farmaceutica#formacion' },
           { nombre: 'Visita médica', estado: 'disponible', nota: 'Visita médica y comunicación basada en evidencia: curso abierto en el aula.', to: '/curso-de-visita-medica-y-comunicacion-basada-en-evidencia' },
-          { nombre: 'Comunicación de evidencia', estado: 'en_desarrollo', to: '/escuelas/marketing-y-comunicacion-farmaceutica#formacion' },
-          { nombre: 'Contenidos educativos', estado: 'en_desarrollo', to: '/escuelas/marketing-y-comunicacion-farmaceutica#formacion' },
+          { nombre: 'Comunicación de evidencia', estado: 'en_desarrollo', to: '/escuelas/marketing-y-comunicacion-farmaceutica/programas/comunicacion-cientifica-y-evidencia' },
+          { nombre: 'Contenidos educativos', estado: 'en_desarrollo', to: '/escuelas/marketing-y-comunicacion-farmaceutica/programas/contenidos-educativos-en-salud' },
           { nombre: 'Estrategia y comunicación para empresas', estado: 'a_solicitud', to: '/empresas/marketing' },
           { nombre: 'Materiales, contenidos y formación de equipos', estado: 'a_solicitud', to: '/empresas/marketing' },
         ],

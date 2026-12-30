@@ -1,159 +1,210 @@
 /**
  * ============================================================
  *  MarketingEscuela.jsx — Escuela de Marketing y Comunicación
+ *  (diseño de diciembre de 2026)
  *
- *  Puerta de entrada a dos recorridos: formación para profesionales
- *  y servicios de marketing para empresas. Los programas nuevos se
- *  muestran como propuestas en desarrollo; no se presentan como cursos
- *  abiertos ni con fecha, precio o certificado inventados.
+ *  La portada de la escuela: qué hace por una empresa que lanza un
+ *  producto y los cursos para que su equipo sepa hacerlo. Cada paso
+ *  lleva a su página (src/pages/edvanta/marketing/). Los textos y las
+ *  direcciones están en src/data/edvanta/escuelaMarketing.js.
+ *
+ *  El ancla #formacion la enlazan otras páginas: no se quita.
  * ============================================================
  */
 
-import { useEffect } from 'react';
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ChartLine, FileText, Megaphone, NotebookPen, Sparkles, Stethoscope } from 'lucide-react';
-import SiteHeader from '../../components/edvanta/SiteHeader';
-import SiteFooter from '../../components/edvanta/SiteFooter';
-import { Boton, Flecha, Foto } from '../../components/edvanta/instituciones';
-import { Enlaces, HeroeImagen, Pasos, Preguntas, Puntos } from '../../components/edvanta/piezasCatalogo';
+import MarcoEscuela, {
+  BotonPedir, CampoProducto, ConCitas, Escena, Imagen, Titular, tamanoDeMarca, useProyecto,
+} from '../../components/edvanta/escuelaMarketing';
+import { ESCUELA_MARKETING } from '../../data/edvanta/marketing';
 import {
-  AREAS_MARKETING, ESCUELA_MARKETING, FAQ_MARKETING, PROCESO_MARKETING, PROGRAMAS_MARKETING, SERVICIOS_MARKETING, rutaDePrograma,
-} from '../../data/edvanta/marketing';
-import { updatePageSeo } from '../../utils/seo';
+  CURSOS_ESCUELA, CURSOS_POR_MOLECULA, FRASE_ANOTADA, INSERTO, RECORRIDO, SIN_RESPALDO, paginaMarketing, rutaMarketing,
+} from '../../data/edvanta/escuelaMarketing';
 import { useFicha } from '../../lib/contenidoStudio';
 
-const ICONOS_PROGRAMA = {
-  'visita-medica-y-comunicacion-basada-en-evidencia': Stethoscope,
-  'marketing-digital-farmaceutico': ChartLine,
-  'visita-medica-y-comunicacion-de-valor': Stethoscope,
-  'comunicacion-cientifica-y-evidencia': FileText,
-  'contenidos-educativos-en-salud': NotebookPen,
-  'ia-aplicada-al-marketing-farmaceutico': Sparkles,
-  'analitica-de-marketing-farmaceutico': ChartLine,
-};
-const programaDe = (slug) => PROGRAMAS_MARKETING.find((p) => p.slug === slug);
-const servicioDe = (slug) => SERVICIOS_MARKETING.find((s) => s.slug === slug);
+const PAGINA = paginaMarketing('escuela');
+
+function Portada({ ficha }) {
+  const { marca } = useProyecto();
+  return (
+    <section className="k-h1">
+      <div className="k-hx">
+        <Escena tipo="lanz">
+          <Imagen foto={PAGINA.foto} alt="Evento de lanzamiento: una expositora habla junto a una pantalla gigante ante médicos y directivos" prioridad sizes="(max-width: 640px) 140vw, 122vw" />
+          <div className="k-ov o-lanz k-led" aria-hidden="true">
+            <p>Lanzamiento para profesionales de la salud</p>
+            <b style={tamanoDeMarca(marca, 700, 40, 118)}>{marca}</b>
+            <span className="k-bar" />
+            <em>Cada afirmación, con su fuente.<sup>1</sup></em>
+          </div>
+        </Escena>
+      </div>
+      <div className="k-w">
+        <div className="k-tx">
+          <Titular partes={PAGINA.titulo} />
+          <p>{ficha.lead}</p>
+          <CampoProducto className="k-in1" etiqueta="Escribe el nombre de tu producto y míralo en pantalla" />
+          <div className="k-ac">
+            <BotonPedir tono={2}>Pedir una propuesta</BotonPedir>
+            <a className="k-l1" href="#cursos">Ver los cursos de la escuela</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function SinRespaldo() {
+  const s = SIN_RESPALDO;
+  return (
+    <section className="k-pt">
+      <div className="k-w">
+        <div>
+          <h2>{s.titulo[0]} <em>{s.titulo[1]}</em></h2>
+          <p><ConCitas>{s.texto}</ConCitas></p>
+          <p className="k-g">{s.clave}</p>
+        </div>
+        <figure role="img" aria-label={`${s.total} puntos; ${s.sin} marcados como afirmaciones sin respaldo`}>
+          <svg viewBox="0 0 506 176" aria-hidden="true">
+            {Array.from({ length: s.total }, (_, i) => (
+              <circle key={i} cx={13 + (i % 17) * 30} cy={13 + Math.floor(i / 17) * 30} r="10.5" fill={i < s.sin ? '#d2483c' : '#bfc7dc'} />
+            ))}
+          </svg>
+          <figcaption><span className="a">{s.sin} sin respaldo en la cita</span><span className="b">{s.total - s.sin} las demás</span></figcaption>
+        </figure>
+      </div>
+    </section>
+  );
+}
+
+function FraseAnotada() {
+  const [activa, setActiva] = useState(0);
+  const f = FRASE_ANOTADA;
+  const parte = f.partes[activa];
+  return (
+    <section className="k-an">
+      <div className="k-w">
+        <div className="k-ah"><h2>{f.titulo}</h2><p>{f.texto}</p></div>
+        <div className="k-ag">
+          {/* Las partes son texto corrido: un <button> no podría partirse en varias líneas. */}
+          <p className="k-fr">
+            {f.partes.map((p, i) => (
+              <span key={p.nota}>
+                <span
+                  role="button"
+                  tabIndex={0}
+                  className={i === activa ? 'on' : undefined}
+                  aria-pressed={i === activa}
+                  onClick={() => setActiva(i)}
+                  onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setActiva(i); } }}
+                >
+                  {p.t}
+                </span>
+                {' '}
+              </span>
+            ))}
+            <sup>2</sup>
+          </p>
+          <div className="k-ad" aria-live="polite">
+            <p className="k-at">{parte.nota}</p>
+            <p className="k-av">{parte.dato}</p>
+            <p className="k-ar">{parte.regla}</p>
+          </div>
+        </div>
+        <div className="k-aw">
+          <p className="k-az"><s>{f.mala}</s></p>
+          <p>{f.porque}</p>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Recorrido() {
+  return (
+    <section className="k-ru">
+      <div className="k-w"><h2>{RECORRIDO.titulo}</h2></div>
+      <div className="k-rr">
+        {RECORRIDO.pasos.map((p, i) => (
+          <Link key={p.titulo} className={`r${i + 1}`} to={`${rutaMarketing(p.pagina)}${p.ancla ? `#${p.ancla}` : ''}`}>
+            <Imagen foto={p.foto} alt={p.alt} sizes="(max-width: 640px) 100vw, (max-width: 1240px) 45vw, 480px" />
+            <small>{p.cuando}</small>
+            <h3>{p.titulo}</h3>
+            <p>{p.texto}</p>
+            <span className="r-u">{p.ver}</span>
+          </Link>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function Inserto() {
+  return (
+    <section className="k-is">
+      <div className="k-w">
+        <div className="k-ic1">
+          <h2>{INSERTO.titulo}</h2>
+          <p>{INSERTO.texto}</p>
+          <BotonPedir>Pedir una propuesta</BotonPedir>
+        </div>
+        <div className="k-if">
+          <header><b>{INSERTO.marca}</b><span className="r-u">{INSERTO.bajada}</span></header>
+          <div className="k-co" tabIndex={0} role="group" aria-label="Inserto del servicio">
+            {INSERTO.partes.map((p) => (
+              <div key={p.t} className={p.aviso ? 'k-ad2' : undefined}><h3>{p.t}</h3><p>{p.d}</p></div>
+            ))}
+          </div>
+          <footer>{INSERTO.pie}</footer>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Cursos() {
+  const { moleculas } = CURSOS_ESCUELA;
+  return (
+    <section className="k-cu" id="cursos">
+      <div className="k-w">
+        <div className="k-ch1" id="formacion"><h2>{CURSOS_ESCUELA.titulo}</h2><p>{CURSOS_ESCUELA.texto}</p></div>
+        <div className="k-cg">
+          {CURSOS_ESCUELA.items.map((c) => (
+            <Link key={c.ruta} to={c.ruta}>
+              <Imagen foto={c.foto} alt={c.alt} sizes="(max-width: 640px) 80vw, 640px" />
+              <h3>{c.titulo}</h3>
+              <p>{c.texto}</p>
+            </Link>
+          ))}
+        </div>
+        <div className="k-cv">
+          <div>
+            <h3>{moleculas.titulo}</h3>
+            <p>{moleculas.texto}</p>
+            <Link className="k-l2" to={`${rutaMarketing('visitadores')}#cursos-por-molecula`}>{moleculas.ver}</Link>
+          </div>
+          <ul>
+            {CURSOS_POR_MOLECULA.map((c) => (
+              <li key={c.slug}><Link to={c.ruta} title={c.nombre}><Imagen foto={c.foto} alt={`Curso de ${c.nombre} para visitadores médicos`} /></Link></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
+}
 
 export default function MarketingEscuela() {
-  const e = useFicha('marketing', `escuelas/${ESCUELA_MARKETING.slug}`, ESCUELA_MARKETING);
-
-  useEffect(() => {
-    updatePageSeo({
-      title: 'Escuela de Marketing y Comunicación Farmacéutica | Edvanta',
-      description: 'Formación para profesionales y soluciones para empresas que quieren comunicar con claridad en el sector farmacéutico y de la salud.',
-      canonical: 'https://edvanta.co/escuelas/marketing-y-comunicacion-farmaceutica',
-      image: 'https://edvanta.co/img/escuelas/marketing.webp',
-      keywords: ['marketing farmacéutico', 'comunicación científica', 'visita médica', 'formación farmacéutica'],
-      jsonLdId: 'escuela-marketing',
-      jsonLd: [
-        {
-          '@context': 'https://schema.org',
-          '@type': 'CollectionPage',
-          name: 'Escuela de Marketing y Comunicación Farmacéutica',
-          description: 'Formación y servicios de marketing y comunicación para profesionales y empresas del sector farmacéutico y de la salud.',
-          url: 'https://edvanta.co/escuelas/marketing-y-comunicacion-farmaceutica',
-          publisher: { '@type': 'Organization', name: 'Edvanta', url: 'https://edvanta.co' },
-        },
-        {
-          '@context': 'https://schema.org',
-          '@type': 'BreadcrumbList',
-          itemListElement: [
-            { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://edvanta.co/' },
-            { '@type': 'ListItem', position: 2, name: 'Escuelas', item: 'https://edvanta.co/escuelas' },
-            { '@type': 'ListItem', position: 3, name: 'Marketing y Comunicación', item: 'https://edvanta.co/escuelas/marketing-y-comunicacion-farmaceutica' },
-          ],
-        },
-      ],
-    });
-  }, [e]);
-
+  const ficha = useFicha('marketing', `escuelas/${ESCUELA_MARKETING.slug}`, ESCUELA_MARKETING);
   return (
-    <div className="min-h-screen bg-white">
-      <SiteHeader />
-      <main>
-        <div className="pg">
-          <HeroeImagen
-            imagen={e.imagen}
-            alt={e.imagenAlt}
-            titulo={<>Conecta ciencia, <em>estrategia y marketing</em></>}
-            talla="md"
-            lead={`${e.nombre}: ${e.lead.charAt(0).toLowerCase()}${e.lead.slice(1)}`}
-            acciones={(
-              <>
-                <Boton href="#formacion">Ver los programas</Boton>
-                <Boton to="/empresas/marketing" tono="s">Servicios para empresas</Boton>
-              </>
-            )}
-            migas={[{ label: 'Inicio', to: '/' }, { label: 'Escuelas', to: '/escuelas' }, { label: e.corto }]}
-          />
-
-          <Enlaces
-            id="formacion"
-            titulo="Cursos abiertos y programas en desarrollo"
-            desc="Los cinco primeros cursos de la escuela ya están abiertos en el aula, con doce clases cada uno. Los demás son propuestas: no tienen fecha, precio ni certificado anunciados."
-            boton={<Boton to="/cursos" tono="s">Ver cursos disponibles</Boton>}
-            items={PROGRAMAS_MARKETING.map((p) => ({
-              to: rutaDePrograma(p), icono: ICONOS_PROGRAMA[p.slug] || Megaphone, titulo: p.nombre, desc: p.resumen,
-            }))}
-          />
-
-          <section className="s2 mn cat-areasmk" id="areas">
-            <div className="wrap">
-              <div className="s2h"><h2>Cuatro áreas de trabajo</h2></div>
-              <ul>
-                {AREAS_MARKETING.map((a) => (
-                  <li key={a.id}>
-                    <h3>{a.nombre}</h3>
-                    <p>{a.aprende}</p>
-                    <Puntos items={a.aplicaciones} />
-                    <div className="cat-ligas">
-                      {a.programas.map((slug) => <Link key={slug} to={rutaDePrograma(programaDe(slug))} className="ul">{programaDe(slug)?.abierto ? 'Curso' : 'Programa'}: {programaDe(slug)?.nombre}</Link>)}
-                      {a.servicios.map((slug) => <Link key={slug} to={`/empresas/marketing/${slug}`} className="ul">Servicio: {servicioDe(slug)?.nombre}</Link>)}
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </section>
-
-          <section className="s2 ed dk" id="empresas">
-            <div className="wrap">
-              <div className="edh">
-                <div className="s2h">
-                  <h2>Servicios para empresas</h2>
-                  <p>Trabajamos con equipos de marketing, asuntos médicos, comunicación y formación. El alcance se define según la necesidad de cada organización.</p>
-                  <Boton to="/empresas/marketing#solicitar-propuesta" tono="w">Solicitar propuesta</Boton>
-                </div>
-                <Foto foto="comunicacion-y-estrategia" ancho={960} alto={768} alt="Una consultora explica una estrategia de comunicación a un médico en una mesa de trabajo" />
-              </div>
-              <ul>
-                {SERVICIOS_MARKETING.map((s) => (
-                  <li key={s.slug}>
-                    <Link to={`/empresas/marketing/${s.slug}`}>
-                      <h3>{s.nombre}</h3>
-                      <p>{s.resumen}</p>
-                      <Flecha />
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </section>
-
-          <Pasos
-            id="como-trabajamos"
-            titulo="De la necesidad a una entrega concreta"
-            desc="La revisión científica y de marca se integra cuando corresponde."
-            pasos={PROCESO_MARKETING.map((p) => ({ titulo: p.titulo, texto: p.trabajo, sale: p.salida }))}
-          />
-        </div>
-
-        <Preguntas
-          titulo="Lo que conviene saber antes de empezar"
-          items={FAQ_MARKETING}
-        />
-      </main>
-      <SiteFooter />
-    </div>
+    <MarcoEscuela id="escuela" escuela={ficha}>
+      <Portada ficha={ficha} />
+      <SinRespaldo />
+      <FraseAnotada />
+      <Recorrido />
+      <Inserto />
+      <Cursos />
+    </MarcoEscuela>
   );
 }
