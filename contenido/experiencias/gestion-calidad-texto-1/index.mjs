@@ -13,7 +13,7 @@ import { LAMINAS } from './laminas.mjs';
 import { conProcedimiento } from './procedimientos.mjs';
 
 export const CURSO = 'Curso de Gestión de Calidad Farmacéutica';
-export const MIGRACION = '325_calidad_unidad_1_procedimientos_y_audio.sql';
+export const MIGRACION = '327_calidad_unidad_1_laminas_y_audio.sql';
 export const CLASES = [introduccion, historia, aportes, sistemaPropio, principios, vocabulario]
   .map(conProcedimiento)
   .map((c, i) => (LAMINAS[i] ? { ...c, presentaciones: LAMINAS[i] } : c));
