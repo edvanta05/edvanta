@@ -1,48 +1,47 @@
-# Cabeceras HTTP de edvanta.co (AWS Amplify Hosting).
+# Cabeceras HTTP de edvanta.co, en el formato de Amplify Hosting.
 #
-# PageSpeed, 23-dic-2026: «duración de la caché 3 segundos» en CSS,
-# JavaScript e imágenes. Es la cabecera que Amplify pone por defecto
-# (public, max-age=3, s-maxage=31536000): el CDN sí guarda los archivos
-# un año, pero el navegador los da por vencidos a los tres segundos, así
-# que en cada página vuelve a preguntar por todos.
+# PageSpeed, 23 y 24-dic-2026: «duración de la caché 3 segundos» en
+# /assets/index-*.css y /assets/index-*.js. Es la cabecera que pone por
+# defecto el CloudFront que administra Amplify:
+#   public, max-age=3, s-maxage=31536000, stale-while-revalidate=31536000
+# El CDN guarda el archivo un año, pero el navegador lo da por vencido a
+# los tres segundos y en cada página vuelve a preguntar por él.
 #
-# Reglas:
-#  · /assets/* son los archivos compilados, con el hash del contenido en
-#    el nombre: cambiar el archivo cambia la dirección, así que se pueden
-#    guardar un año sin volver a preguntar («immutable»).
-#  · /fuentes/* y /favicon.svg no cambian salvo rediseño.
-#  · /img/* conserva el nombre al cambiar la foto: 30 días, y mientras se
-#    revalida se sigue mostrando la que haya («stale-while-revalidate»).
-#  · El HTML se revalida siempre que haga falta: un minuto en el
-#    navegador y el año de CloudFront, que Amplify limpia al desplegar.
-#    Sin esto, una página antigua podría quedarse fija en el navegador.
-#  · /api/*, el carrito, los pagos, la cuenta y el aula no se guardan
-#    nunca: devuelven datos de la persona que está conectada.
+# OJO: producción (Amplify Gen 3) no lee este archivo. Medido el
+# 24-dic-2026, con este archivo ya en main, /assets seguía saliendo con
+# max-age=3. Dónde aplicar la regla y cómo comprobarla: docs/CACHE-AMPLIFY.md
+# y scripts/verificar-cache.mjs. Este archivo queda como la política
+# acordada, en el formato que entiende Amplify Hosting.
+#
+# Reglas (24-dic-2026):
+#  · Solo los archivos compilados de /assets con extensión .js, .mjs o
+#    .css se guardan un año sin volver a preguntar («immutable»). Vite les
+#    pone el hash del contenido en el nombre: un archivo cambiado tiene
+#    otra dirección. Se nombran por extensión y no con /assets/** porque
+#    una dirección inventada como /assets/abc responde 200 con el HTML de
+#    la aplicación (el respaldo de la SPA), y ese HTML no puede quedarse
+#    un año en el navegador. Una dirección inventada con extensión
+#    (/assets/x.js) responde 404 sin caché, y Amplify solo aplica estas
+#    cabeceras a las respuestas 200.
+#  · Nada más cambia: el HTML, /fuentes, /img, el favicon y los sitemaps
+#    conservan la cabecera por defecto. No llevan hash en el nombre
+#    (inter-es.woff2 se regenera con el mismo nombre), así que una caché
+#    larga dejaría a la gente con la versión vieja.
+#  · /api, el carrito, la cuenta y el aula no se guardan nunca: son datos
+#    de la persona conectada.
 customHeaders:
-  - pattern: '/assets/**'
+  - pattern: '/assets/*.js'
     headers:
       - key: Cache-Control
         value: 'public, max-age=31536000, immutable'
-  - pattern: '/fuentes/**'
+  - pattern: '/assets/*.mjs'
     headers:
       - key: Cache-Control
         value: 'public, max-age=31536000, immutable'
-  - pattern: '/favicon.svg'
+  - pattern: '/assets/*.css'
     headers:
       - key: Cache-Control
-        value: 'public, max-age=2592000'
-  - pattern: '/img/**'
-    headers:
-      - key: Cache-Control
-        value: 'public, max-age=2592000, stale-while-revalidate=86400'
-  - pattern: '**/*.html'
-    headers:
-      - key: Cache-Control
-        value: 'public, max-age=60, s-maxage=31536000, stale-while-revalidate=86400'
-  - pattern: '/'
-    headers:
-      - key: Cache-Control
-        value: 'public, max-age=60, s-maxage=31536000, stale-while-revalidate=86400'
+        value: 'public, max-age=31536000, immutable'
   - pattern: '/api/**'
     headers:
       - key: Cache-Control
@@ -59,7 +58,3 @@ customHeaders:
     headers:
       - key: Cache-Control
         value: 'no-store'
-  - pattern: '/sitemap*.xml'
-    headers:
-      - key: Cache-Control
-        value: 'public, max-age=3600'

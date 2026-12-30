@@ -1,0 +1,232 @@
+{
+  "slug": "comunidad-epoc",
+  "modulo": "src/data/comunidadesCuradas/epoc.js",
+  "ruta": "/comunidades/epoc",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/chronic-obstructive-pulmonary-disease-copd/"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000698.htm"
+    },
+    {
+      "id": 3,
+      "tipo": "guia",
+      "anio": 2019,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng115/chapter/Recommendations"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/003079.htm"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a604018.html"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2016,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a682145.html"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "NHLBI",
+      "url": "https://www.nhlbi.nih.gov/health/copd/symptoms"
+    },
+    {
+      "id": 8,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NLM",
+      "url": "https://medlineplus.gov/ency/article/003322.htm"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Te falta mucho el aire, aunque estés quieto: jadeas, sientes que te ahogas o no logras decir una frase [1].",
+      "fuente": 1,
+      "cita": "you have severe difficulty breathing – you're gasping, choking or not able to get words out"
+    },
+    {
+      "texto": "La falta de aire empeoró de golpe, o estás tan mal que no puedes levantarte de la cama [3].",
+      "fuente": 3,
+      "cita": "Level of activity Good Poor/confined to bed"
+    },
+    {
+      "texto": "La falta de aire empeoró de golpe, o estás tan mal que no puedes levantarte de la cama [3].",
+      "fuente": 3,
+      "cita": "Rapid rate of onset No Yes Significant comorbidity"
+    },
+    {
+      "texto": "Los labios o la piel se ven muy pálidos, azules o grises. En piel oscura se nota mejor en las palmas de las manos [1].",
+      "fuente": 1,
+      "cita": "your lips or skin are turning very pale, blue or grey – on brown or black skin, this may be easier to see on the palms of the hands"
+    },
+    {
+      "texto": "Aparece confusión de repente [1], o la persona está mucho más dormida de lo normal [3].",
+      "fuente": 1,
+      "cita": "you feel suddenly confused – for example, you do not know where you are"
+    },
+    {
+      "texto": "Aparece confusión de repente [1], o la persona está mucho más dormida de lo normal [3].",
+      "fuente": 3,
+      "cita": "Level of consciousness Normal Impaired"
+    },
+    {
+      "texto": "Sientes el pecho apretado o pesado, o un dolor que pasa a los brazos, la espalda, el cuello o la mandíbula [1]. También si después de inhalar salbutamol te duele el pecho, el corazón late muy fuerte o irregular, o se te hincha la cara o la garganta [6].",
+      "fuente": 1,
+      "cita": "your chest feels tight or heavy you have pain that spreads to your arms, back, neck and jaw"
+    },
+    {
+      "texto": "Sientes el pecho apretado o pesado, o un dolor que pasa a los brazos, la espalda, el cuello o la mandíbula [1]. También si después de inhalar salbutamol te duele el pecho, el corazón late muy fuerte o irregular, o se te hincha la cara o la garganta [6].",
+      "fuente": 6,
+      "cita": "call your doctor immediately: fast, pounding, or irregular heartbeat chest pain rash hives itching swelling of the face, throat, tongue, lips, eyes"
+    },
+    {
+      "texto": "Dolor agudo y repentino en el pecho con falta de aire, más aún tras un viaje largo, una cirugía o varios días en cama, o con una pierna más hinchada que la otra. Puede ser un coágulo en el pulmón [4].",
+      "fuente": 4,
+      "cita": "You have sudden, sharp chest pain with shortness of breath, especially after a long trip, a stretch of bedrest (for example, following an operation), or other lack of movement, especially if one leg is swollen or more swollen than the other (this could be a blood clot, part of which has moved to the lungs)."
+    },
+    {
+      "texto": "Te falta el aire más que de costumbre [1], o toses más y la flema aumenta o cambia de color [2].",
+      "fuente": 1,
+      "cita": "you have chronic obstructive pulmonary disease (COPD) and you're more short of breath than usual"
+    },
+    {
+      "texto": "Te falta el aire más que de costumbre [1], o toses más y la flema aumenta o cambia de color [2].",
+      "fuente": 2,
+      "cita": "Coughing, sometimes with more mucus than usual or a change in the color of your mucus"
+    },
+    {
+      "texto": "Tienes fiebre, flema oscura o dolores de cabeza más seguidos [2], o se te hinchan los tobillos o las piernas más que antes [2][3].",
+      "fuente": 2,
+      "cita": "You are having headaches more often You feel sleepy or confused You have a fever You are coughing up dark mucus"
+    },
+    {
+      "texto": "Tienes fiebre, flema oscura o dolores de cabeza más seguidos [2], o se te hinchan los tobillos o las piernas más que antes [2][3].",
+      "fuente": 2,
+      "cita": "Swelling of the ankles or legs"
+    },
+    {
+      "texto": "Tienes fiebre, flema oscura o dolores de cabeza más seguidos [2], o se te hinchan los tobillos o las piernas más que antes [2][3].",
+      "fuente": 3,
+      "cita": "Worsening peripheral oedema No Yes"
+    },
+    {
+      "texto": "Toses con sangre, te duele o se te hincha una pierna, o sientes el corazón muy lento o irregular [1].",
+      "fuente": 1,
+      "cita": "you're coughing up blood you have pain or swelling in 1 of your legs you have heart palpitations – this may feel like your heart is racing, going too slowly or skipping a beat"
+    },
+    {
+      "texto": "Usas tiotropio y te duele un ojo, ves borroso o ves halos alrededor de las luces, o te duele o te cuesta orinar: llama de inmediato. Si se te hincha la cara o la garganta, ve a urgencias [5].",
+      "fuente": 5,
+      "cita": "call your doctor immediately: hives, skin rash, itching, difficulty breathing or swallowing, swelling of the face, throat, tongue, lips, or mouth"
+    },
+    {
+      "texto": "Usas tiotropio y te duele un ojo, ves borroso o ves halos alrededor de las luces, o te duele o te cuesta orinar: llama de inmediato. Si se te hincha la cara o la garganta, ve a urgencias [5].",
+      "fuente": 5,
+      "cita": "painful or difficult urination fast heart beat, chest pain eye pain, blurred vision, seeing halos around lights"
+    },
+    {
+      "texto": "Seguiste tu plan de acción y respiras más rápido que antes, o tienes que inclinarte hacia adelante o usar los músculos de las costillas para respirar después de un esfuerzo [2].",
+      "fuente": 2,
+      "cita": "After following your COPD action plan, contact your provider if your breathing is still: Getting harder Faster than before"
+    },
+    {
+      "texto": "Seguiste tu plan de acción y respiras más rápido que antes, o tienes que inclinarte hacia adelante o usar los músculos de las costillas para respirar después de un esfuerzo [2].",
+      "fuente": 2,
+      "cita": "You need to lean forward when sitting in order to breathe easily You are using muscles around your ribs to help you breathe"
+    },
+    {
+      "texto": "Más falta de aire que de costumbre [1].",
+      "fuente": 1,
+      "cita": "you have chronic obstructive pulmonary disease (COPD) and you're more short of breath than usual"
+    },
+    {
+      "texto": "Más tos o más flema, o flema que cambia de color [2].",
+      "fuente": 2,
+      "cita": "Coughing, sometimes with more mucus than usual or a change in the color of your mucus"
+    },
+    {
+      "texto": "Silbidos al respirar, nuevos o más fuertes [2].",
+      "fuente": 2,
+      "cita": "You may cough or wheeze more or produce more phlegm."
+    },
+    {
+      "texto": "Síntomas más fuertes que los de siempre durante dos días o más [2].",
+      "fuente": 2,
+      "cita": "A COPD flare-up means that increased signs and symptoms last 2 days or more and are more intense than your usual symptoms."
+    },
+    {
+      "texto": "Fiebre o dolores de cabeza más seguidos [2].",
+      "fuente": 2,
+      "cita": "You are having headaches more often You feel sleepy or confused You have a fever"
+    },
+    {
+      "texto": "Confusión o sueño fuera de lo normal [2].",
+      "fuente": 2,
+      "cita": "You feel sleepy or confused You have a fever"
+    },
+    {
+      "texto": "La confusión repentina, los labios azules o grises y la falta de aire que no te deja hablar son de urgencias: llama a la línea 123 [1]. El sueño fuera de lo normal también [3]. No empieces antibióticos ni corticoides por tu cuenta: solo los que tu médico te dejó en un plan de acción escrito [3].",
+      "fuente": 1,
+      "cita": "Call 999 or go to A&E if: you have severe difficulty breathing – you’re gasping, choking or not able to get words out … your lips or skin are turning very pale, blue or grey … you feel suddenly confused"
+    },
+    {
+      "texto": "La confusión repentina, los labios azules o grises y la falta de aire que no te deja hablar son de urgencias: llama a la línea 123 [1]. El sueño fuera de lo normal también [3]. No empieces antibióticos ni corticoides por tu cuenta: solo los que tu médico te dejó en un plan de acción escrito [3].",
+      "fuente": 3,
+      "cita": "Level of consciousness Normal Impaired"
+    },
+    {
+      "texto": "La confusión repentina, los labios azules o grises y la falta de aire que no te deja hablar son de urgencias: llama a la línea 123 [1]. El sueño fuera de lo normal también [3]. No empieces antibióticos ni corticoides por tu cuenta: solo los que tu médico te dejó en un plan de acción escrito [3].",
+      "fuente": 3,
+      "cita": "Offer people a short course of oral corticosteroids and a short course of oral antibiotics to keep at home as part of their exacerbation action plan if: they have had an exacerbation within the last year, and remain at risk of exacerbations they understand and are confident about when and how to take these medicines"
+    },
+    {
+      "texto": "Seguiste tu plan de acción y respirar te cuesta cada vez más, o el corazón te late muy rápido [7].",
+      "fuente": 7,
+      "cita": "Your heartbeat is very fast. The recommended treatment for your symptoms is not working"
+    },
+    {
+      "texto": "Aunque estés quieto, te inclinas hacia adelante [2] o la piel entre las costillas se hunde al respirar [8].",
+      "fuente": 2,
+      "cita": "You need to lean forward when sitting in order to breathe easily"
+    },
+    {
+      "texto": "Aunque estés quieto, te inclinas hacia adelante [2] o la piel entre las costillas se hunde al respirar [8].",
+      "fuente": 8,
+      "cita": "Seek medical help right away if intercostal retractions occur. This can be a sign of a blocked airway"
+    }
+  ],
+  "discrepancias": [
+    "Confusión, labios azules y no poder hablar: MedlinePlus dice «contacte a su médico» y el NHS dice llamar a emergencias. Se escribió lo del NHS, que es lo más estricto.",
+    "Somnolencia y falta de aire que empeora de golpe: salen de la tabla de NICE que ayuda a decidir entre tratar en casa o en el hospital. No es una lista escrita para pacientes; se tradujo a lo que la persona nota.",
+    "Tobillos hinchados: NICE lo cuenta entre las razones para tratar en el hospital y MedlinePlus solo como signo de exacerbación. Quedó en «llama hoy». Karla decide si sube a urgencias.",
+    "Niños: la guía de NICE es para mayores de 16 años y las demás fuentes describen la enfermedad en adultos. No se escribió ninguna señal de EPOC en niños; las señales respiratorias de los niños están en la comunidad de asma.",
+    "Tiotropio: MedlinePlus dice llamar al médico de inmediato en todos los casos. La hinchazón de cara o garganta se llevó a urgencias por prudencia. La ficha no dice suspenderlo; por eso la página no lo dice.",
+    "Inclinarse o usar los músculos de las costillas para respirar: MedlinePlus dice llamar al médico en EPOC, pero en asma cuenta inclinarse como motivo para llamar a emergencias. Aquí quedó en «llama hoy», como dice la fuente de EPOC. Karla decide si sube a urgencias.",
+    "Salbutamol: ante estas señales la ficha dice llamar al médico de inmediato; se llevó a urgencias por prudencia, igual que en asma. La ficha también dice no volver a usarlo, salvo indicación médica, si justo después de inhalarlo aumentan los silbidos o la falta de aire; no se escribió, para que nadie deje el rescate en una crisis.",
+    "Empeorar aunque se siga el plan, y el corazón muy rápido: el NHLBI los pone como emergencia; MedlinePlus [2] y el NHS dicen llamar al médico. Se escribió lo más estricto.",
+    "Inclinarse hacia adelante para respirar: MedlinePlus [2] dice llamar al médico y no distingue el reposo. Se puso en urgencias si pasa estando quieto, por prudencia. Karla decide."
+  ]
+}

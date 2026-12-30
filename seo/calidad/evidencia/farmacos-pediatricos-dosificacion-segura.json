@@ -1,0 +1,531 @@
+{
+  "slug": "farmacos-pediatricos-dosificacion-segura",
+  "pagina": "seo/calidad/borradores/farmacos-pediatricos-dosificacion-segura.md",
+  "ruta": "/articulos/farmacos-pediatricos-dosificacion-segura",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "DailyMed (ciprofloxacino)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7030109d-5ce0-43f1-a5ed-16a3562acd40"
+    },
+    {
+      "id": 2,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (ciprofloxacino)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/62768/FT_62768.html"
+    },
+    {
+      "id": 3,
+      "tipo": "guia",
+      "anio": 2018,
+      "organismo": "NICE NG111",
+      "url": "https://www.nice.org.uk/guidance/ng111/chapter/Recommendations"
+    },
+    {
+      "id": 4,
+      "tipo": "guia",
+      "anio": 2021,
+      "organismo": "NICE NG143",
+      "url": "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations"
+    },
+    {
+      "id": 5,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "DailyMed (cefalexina)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=5858b90a-a80d-40b4-9275-b89e9121ea42"
+    },
+    {
+      "id": 6,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (paracetamol pediátrico)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/57131/FT_57131.html"
+    },
+    {
+      "id": 7,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (paracetamol intravenoso)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/68474/FT_68474.html"
+    },
+    {
+      "id": 8,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (codeína)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/5255/FT_5255.html"
+    },
+    {
+      "id": 9,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "DailyMed (tramadol)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aea56ff9-94ac-47a8-8f15-8790d538973b"
+    },
+    {
+      "id": 10,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (tramadol)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/61617/FT_61617.html"
+    },
+    {
+      "id": 11,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (ácido acetilsalicílico)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/2011/FT_2011.html"
+    },
+    {
+      "id": 12,
+      "tipo": "revision",
+      "anio": 2023,
+      "organismo": "Biomedicines",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10046592"
+    },
+    {
+      "id": 13,
+      "tipo": "revision",
+      "anio": 2020,
+      "organismo": "Pediatric Nephrology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7248054"
+    },
+    {
+      "id": 14,
+      "tipo": "revision",
+      "anio": 2018,
+      "organismo": "Pharmaceutical Medicine",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6105181"
+    },
+    {
+      "id": 15,
+      "tipo": "revision-sistematica",
+      "anio": 2026,
+      "organismo": "JMIR Pediatrics and Parenting",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42684394"
+    },
+    {
+      "id": 16,
+      "tipo": "ensayo",
+      "anio": 2016,
+      "organismo": "Pediatrics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27621414"
+    },
+    {
+      "id": 17,
+      "tipo": "cohorte",
+      "anio": 2001,
+      "organismo": "JAMA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11311101"
+    },
+    {
+      "id": 18,
+      "tipo": "cohorte",
+      "anio": 2009,
+      "organismo": "Pediatric Nephrology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18846389"
+    },
+    {
+      "id": 19,
+      "tipo": "cohorte",
+      "anio": 2022,
+      "organismo": "Frontiers in Pediatrics",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9489993"
+    },
+    {
+      "id": 20,
+      "tipo": "ficha-tecnica",
+      "anio": 2024,
+      "organismo": "DailyMed (cloranfenicol)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aed29594-211d-49ef-813f-131975a8d0e3"
+    },
+    {
+      "id": 21,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "ISMP",
+      "url": "https://www.ismp.org/guidelines/best-practices-hospitals"
+    },
+    {
+      "id": 22,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (ibuprofeno)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/59166/FT_59166.html"
+    },
+    {
+      "id": 23,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (amoxicilina)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/63354/FT_63354.html"
+    },
+    {
+      "id": 24,
+      "tipo": "guia",
+      "anio": 2022,
+      "organismo": "NICE NG224",
+      "url": "https://www.nice.org.uk/guidance/ng224/chapter/Recommendations"
+    },
+    {
+      "id": 25,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "American Academy of Pediatrics",
+      "url": "https://www.healthychildren.org/English/news/Pages/aap-updates-guidance-on-urinary-tract-infections-%28utis%29-in-young-children.aspx"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "la dosis de 1 a 17 años en infección urinaria complicada es de 10 a 20 mg/kg en cada toma, cada 12 horas, no al día [1]",
+      "fuente": 1,
+      "cita": "Complicated Urinary Tract or Pyelonephritis (patients from 1 to 17 years of age) 10 mg/kg to 20 mg/kg (maximum 750 mg per dose; not to be exceeded even in patients weighing more than 51 kg) Every 12 hours"
+    },
+    {
+      "texto": "El pH es neutro al nacer y baja en pocas horas; después el promedio es de 2 a 3 a cualquier edad [13]",
+      "fuente": 13,
+      "cita": "In children, gastric pH is neutral at birth … a rapid decrease in pH is noticed … mean gastric pH remains around 2 or 3 in children of all ages"
+    },
+    {
+      "texto": "Más delgada e hidratada, con más superficie por kilo: absorbe más [12]",
+      "fuente": 12,
+      "cita": "Skin thickness and keratinization: reduced Hydration of the stratum corneum: increased Surface area to bodyweight ratio: higher than in adults … Increased absorption of drugs"
+    },
+    {
+      "texto": "Cerca del 73,8 % del peso en el recién nacido a término, más en el prematuro [12]",
+      "fuente": 12,
+      "cita": "the mean total body water for full-term newborns was 73.8% … it was higher in preterm infants"
+    },
+    {
+      "texto": "Los fármacos que se reparten en agua pueden necesitar más mg/kg [12]",
+      "fuente": 12,
+      "cita": "increased values of Vd of hydrophilic drugs and thus, leads to the need to use higher doses per kg"
+    },
+    {
+      "texto": "De 30 a 40 % del valor adulto al mes, 50 % entre los 6 y 12 meses y 100 % entre 1 y 5 años [12]",
+      "fuente": 12,
+      "cita": "it begins to increase after birth reaching 30–40% of the adult value after one month, 50% at 6–12 months, and 100% at age 1–5 years"
+    },
+    {
+      "texto": "Actividad adulta entre los 3 y 5 años [12]",
+      "fuente": 12,
+      "cita": "Adult activity is achieved by 3–5 years of age"
+    },
+    {
+      "texto": "UGT1A1 llega al 90 % de su máximo a los 3,8 meses y UGT1A6 a los 14 meses [12]",
+      "fuente": 12,
+      "cita": "minimum activity levels of UGT1A1 at birth with an increase of up to 90% of maximum values at 3.8 months of age. For UGT1A6 90% maximum activity was seen at 14 months of age"
+    },
+    {
+      "texto": "La filtración llega al 90 % del valor adulto hacia el primer año [18]",
+      "fuente": 18,
+      "cita": "At 1-year postnatal age, the GFR is predicted to be 90% of the adult GFR"
+    },
+    {
+      "texto": "puede acumularse hasta causar el «síndrome gris», con muertes descritas [20]",
+      "fuente": 20,
+      "cita": "Toxic reactions including fatalities have occurred in the premature and neonate; the signs and symptoms associated with these reactions have been referred to as the “gray syndrome.”"
+    },
+    {
+      "texto": "La causa es una glucuronidación inmadura [13]",
+      "fuente": 13,
+      "cita": "gray baby syndrome in neonates receiving chloramphenicol, which is a consequence of accumulation in the body due to immature glucuronidation by UGT2B7"
+    },
+    {
+      "texto": "El peso ausente, inexacto o en otra unidad es un problema de seguridad reconocido por el ISMP [21]",
+      "fuente": 21,
+      "cita": "Missing or inaccurate patient weights, and mix-ups between metric and non-metric units when measuring and documenting weight"
+    },
+    {
+      "texto": "el tope es de 750 mg por dosis, aun con más de 51 kg [1]",
+      "fuente": 1,
+      "cita": "Complicated Urinary Tract or Pyelonephritis (patients from 1 to 17 years of age) 10 mg/kg to 20 mg/kg (maximum 750 mg per dose; not to be exceeded even in patients weighing more than 51 kg) Every 12 hours"
+    },
+    {
+      "texto": "la fórmula de Mosteller es la raíz cuadrada de peso (kg) × talla (cm) ÷ 3600 [19]",
+      "fuente": 19,
+      "cita": "Mosteller BSA (m2) = weight ( kg ) × height ( cm ) / 3600"
+    },
+    {
+      "texto": "para niños de hasta 32 kg, reparte unos 60 mg/kg al día de una de estas dos formas [6]",
+      "fuente": 6,
+      "cita": "Gelocatil pediátrico está destinado a su uso en niños de hasta 32 kg … La dosis diaria recomendada de paracetamol es aproximadamente de 60 mg/kg/día, que se reparte en 4 ó 6 tomas diarias, es decir 15 mg/kg cada 6 horas ó 10 mg/kg cada 4 horas"
+    },
+    {
+      "texto": "15 mg/kg [6]",
+      "fuente": 6,
+      "cita": "La dosis diaria recomendada de paracetamol es aproximadamente de 60 mg/kg/día, que se reparte en 4 ó 6 tomas diarias, es decir 15 mg/kg cada 6 horas ó 10 mg/kg cada 4 horas"
+    },
+    {
+      "texto": "80 mg/kg al día con menos de 37 kg [6]",
+      "fuente": 6,
+      "cita": "La dosis total de paracetamol no debe sobrepasar los 80 mg/kg en niños con un peso menor de 37 kg"
+    },
+    {
+      "texto": "10 mg/kg [6]",
+      "fuente": 6,
+      "cita": "La dosis diaria recomendada de paracetamol es aproximadamente de 60 mg/kg/día, que se reparte en 4 ó 6 tomas diarias, es decir 15 mg/kg cada 6 horas ó 10 mg/kg cada 4 horas"
+    },
+    {
+      "texto": "nunca menos de 4 horas entre tomas, y al menos 8 horas en insuficiencia renal grave [6]",
+      "fuente": 6,
+      "cita": "un intervalo mínimo de 4 horas … En caso de insuficiencia renal grave (aclaramiento de creatinina inferior a 10 ml/min) el intervalo entre dos tomas será como mínimo de 8 horas"
+    },
+    {
+      "texto": "en menores de 10 años, no más de 3 días sin valoración médica [6]",
+      "fuente": 6,
+      "cita": "No utilizar en niños menores de 10 años más de 3 días sin evaluar la situación clínica"
+    },
+    {
+      "texto": "**Contraindicado** en enfermedad hepática grave [6]",
+      "fuente": 6,
+      "cita": "Pacientes con enfermedades hepáticas graves (con insuficiencia hepática o sin ella)"
+    },
+    {
+      "texto": "comprueba que los demás medicamentos no traigan acetaminofén [6]",
+      "fuente": 6,
+      "cita": "comprobar la ausencia de paracetamol en la composición de otros medicamentos que se estén tomando concomitantemente"
+    },
+    {
+      "texto": "Esa confusión puede causar sobredosis accidental y muerte, por lo que la orden debe llevar los mg y los mL [7]",
+      "fuente": 7,
+      "cita": "la confusión entre miligramos (mg) y mililitros (ml), que podría dar lugar a una sobredosis accidental y muerte … incluya tanto la dosis total en mg como la dosis total en volumen"
+    },
+    {
+      "texto": "NICE no recomienda usar antipiréticos solo para bajar la temperatura, ni dar acetaminofén e ibuprofeno al mismo tiempo [4]",
+      "fuente": 4,
+      "cita": "Do not use antipyretic agents with the sole aim of reducing body temperature in children with fever … do not give both agents simultaneously"
+    },
+    {
+      "texto": "Contraindicada en menores de 12 años, y en menores de 18 que se operan de amígdalas o adenoides por apnea del sueño [8]",
+      "fuente": 8,
+      "cita": "Pacientes menores de 18 años que vayan a ser intervenidos de amigdalectomía/adenoidectomía por síndrome de apnea obstructiva del sueño … En niños menores de 12 años debido a un mayor riesgo de sufrir reacciones adversas graves con riesgo para la vida"
+    },
+    {
+      "texto": "La ficha de Estados Unidos lo contraindica en menores de 12 años, y en menores de 18 tras operar amígdalas o adenoides [9]",
+      "fuente": 9,
+      "cita": "Tramadol hydrochloride oral solution is contraindicated in children younger than 12 years of age and in children younger than 18 years of age following tonsillectomy and/or adenoidectomy"
+    },
+    {
+      "texto": "no dispensar y llamar al prescriptor. De 12 a 18 años con apnea del sueño, obesidad o enfermedad pulmonar grave: llamar antes de entregar [9]",
+      "fuente": 9,
+      "cita": "Avoid the use of tramadol hydrochloride oral solution in adolescents 12 to 18 years of age who have other risk factors … Risk factors include conditions associated with hypoventilation such as postoperative status, obstructive sleep apnea, obesity, severe pulmonary disease"
+    },
+    {
+      "texto": "Contraindicado en menores de 16 años por su relación con el síndrome de Reye [11]",
+      "fuente": 11,
+      "cita": "niños menores de 16 años ya que el uso de ácido acetilsalicílico se ha relacionado con el Síndrome de Reye"
+    },
+    {
+      "texto": "No es de primera elección en niños, por eventos en articulaciones y tejidos cercanos [1]",
+      "fuente": 1,
+      "cita": "ciprofloxacin is not a drug of first choice in the pediatric population due to an increased incidence of adverse reactions compared to the controls, including events related to joints and/or surrounding tissues"
+    },
+    {
+      "texto": "Solo lo inicia un médico con experiencia en infecciones graves en niños [2]",
+      "fuente": 2,
+      "cita": "El tratamiento debe iniciarlo únicamente un médico que tenga experiencia en el tratamiento de la fibrosis quística y/o de las infecciones graves en niños y en adolescentes"
+    },
+    {
+      "texto": "De 20 a 30 mg/kg **al día**, en 3 tomas; no se recomienda en menores de 3 meses o con menos de 5 kg [22]",
+      "fuente": 22,
+      "cita": "la dosis diaria recomendada es de 20 a 30 mg/kg de peso dependiendo de la intensidad de los síntomas y se reparte en tres dosis individuales … No se recomienda el uso de este medicamento en niños menores de 3 meses o con peso inferior a 5 kg"
+    },
+    {
+      "texto": "Evitarlo en varicela; contraindicado con deshidratación grave [22]",
+      "fuente": 22,
+      "cita": "Pacientes con deshidratación severa (causada por vómitos, diarrea o ingesta insuficiente de líquidos) … es recomendable evitar el uso de ibuprofeno en caso de varicela"
+    },
+    {
+      "texto": "Con menos de 40 kg, de 20 a 90 o de 40 a 90 mg/kg **al día** en dosis divididas, según la indicación [23]",
+      "fuente": 23,
+      "cita": "Niños < 40 kg … De 20 a 90 mg/kg/día en dosis divididas … De 40 a 90 mg/kg/día en dosis divididas"
+    },
+    {
+      "texto": "Se han descrito depresión respiratoria y muertes en niños que recibieron tramadol, al menos una en un metabolizador ultrarrápido [9]",
+      "fuente": 9,
+      "cita": "Life-threatening respiratory depression and death have occurred in children who received tramadol … in at least one case, the child had evidence of being an ultra-rapid metabolizer of tramadol due to a CYP2D6 polymorphism"
+    },
+    {
+      "texto": "La ficha española de la solución oral de 100 mg/mL, con bomba dosificadora, lo admite desde los 3 años [10]",
+      "fuente": 10,
+      "cita": "en frasco con bomba dosificadora, contiene 100 mg de hidrocloruro de tramadol … Tratamiento del dolor moderado a intenso en adultos y niños a partir de 3 años"
+    },
+    {
+      "texto": "La codeína tampoco se usa durante la lactancia [8]",
+      "fuente": 8,
+      "cita": "En pacientes que se sepa que son metabolizadores ultra-rápidos de CYP2D6 ? Mujeres durante la lactancia"
+    },
+    {
+      "texto": "Vómito continuo o letargo después de una infección viral van a urgencias [11]",
+      "fuente": 11,
+      "cita": "ésta es una enfermedad muy grave que requiere atención médica inmediata … Si se presentan vómitos continuos o letargo, esto podría ser un síntoma"
+    },
+    {
+      "texto": "Contraindicado [14]",
+      "fuente": 14,
+      "cita": "Benzyl alcohol Contraindicated 5 mg/kg/day “for adults and children aged over 4 weeks”"
+    },
+    {
+      "texto": "Hasta 5 mg/kg al día desde las 4 semanas; precaución especial en menores de 3 años [14]",
+      "fuente": 14,
+      "cita": "contraindicated for use in neonates and of special concern in young children aged < 3 years … Benzyl alcohol Contraindicated 5 mg/kg/day “for adults and children aged over 4 weeks”"
+    },
+    {
+      "texto": "1 mg/kg al día [14]",
+      "fuente": 14,
+      "cita": "Propylene glycol 1 mg/kg/day 50 mg/kg/day for patients “aged 29 days to 4 years”"
+    },
+    {
+      "texto": "50 mg/kg al día, de los 29 días a los 4 años [14]",
+      "fuente": 14,
+      "cita": "Propylene glycol 1 mg/kg/day 50 mg/kg/day for patients “aged 29 days to 4 years”"
+    },
+    {
+      "texto": "No hay límite propio: al menos la misma cautela que en niños mayores [14]",
+      "fuente": 14,
+      "cita": "Ethanol No limit proposed At least similar to infants/children 6 mg/kg/day for “patients aged 2–6 years”"
+    },
+    {
+      "texto": "6 mg/kg al día, de los 2 a los 6 años [14]",
+      "fuente": 14,
+      "cita": "Ethanol No limit proposed At least similar to infants/children 6 mg/kg/day for “patients aged 2–6 years”"
+    },
+    {
+      "texto": "tuvieron acidosis, bradicardia, respiración jadeante, convulsiones y muerte [14]",
+      "fuente": 14,
+      "cita": "metabolic acidosis from the second day of exposure to benzyl alcohol. This was followed by progressive bradycardia, gasping, clinical seizures and subsequent death"
+    },
+    {
+      "texto": "encontró error en el 28 % de las prescripciones y en el 32 % de las administraciones [15]",
+      "fuente": 15,
+      "cita": "The pooled prescribing error rate was 28%, the pooled administration error rate was 32%"
+    },
+    {
+      "texto": "El riesgo fue mayor por vía intravenosa y con 3 o más medicamentos [15]",
+      "fuente": 15,
+      "cita": "intravenous administration (odds ratio [OR] 6.86, 95% CI 3.17-14.83) … prescription of 3 or more medications (OR 2.12, 95% CI 1.66-2.70)"
+    },
+    {
+      "texto": "la tasa de eventos adversos **potenciales** fue 3 veces mayor, mientras que la de eventos prevenibles fue similar [17]",
+      "fuente": 17,
+      "cita": "While the preventable ADE rate was similar to that of a previous adult hospital study, the potential ADE rate was 3 times higher"
+    },
+    {
+      "texto": "con vaso hubo más errores que con jeringa oral (razón de probabilidades de 4,6) [16]",
+      "fuente": 16,
+      "cita": "More errors were seen with cups than syringes (adjusted odds ratio = 4.6; 95% confidence interval, 4.2-5.1)"
+    },
+    {
+      "texto": "el 84,4 % de los padres falló al menos una medida de líquido por más del 20 %, y con vaso hubo más errores que con jeringa oral (razón de probabilidades de 4,6) [16]",
+      "fuente": 16,
+      "cita": "Outcome assessed was dosing error (>20% deviation … A total of 84.4% of parents made ≥1 dosing error"
+    },
+    {
+      "texto": "de 10 a 20 mg/kg en cada toma, dos veces al día, con un máximo de 750 mg por dosis [2]",
+      "fuente": 2,
+      "cita": "10 mg/kg de peso corporal a 20 mg/kg de peso corporal dos veces al día, con un máximo de 750 mg por dosis"
+    },
+    {
+      "texto": "primera opción oral de NICE desde los 3 meses [3]",
+      "fuente": 3,
+      "cita": "First-choice oral antibiotic for children aged 3 months and over Cefalexin"
+    },
+    {
+      "texto": "De 1 a 4 años, 12,5 mg/kg dos veces al día, de 7 a 10 días [3]",
+      "fuente": 3,
+      "cita": "First-choice oral antibiotic for children aged 3 months and over Cefalexin … 1 year to 4 years, 12.5 mg/kg twice a day or 125 mg three times a day for 7 to 10 days"
+    },
+    {
+      "texto": "Equivale al límite inferior de la ficha de Estados Unidos: de 25 a 50 mg/kg al día, y de 50 a 100 en infección grave [5]",
+      "fuente": 5,
+      "cita": "In severe infections, a total daily dose of 50 to 100 mg/kg may be administered … The recommended total daily dose of oral cephalexin for oral suspension for pediatric patients is 25 to 50 mg/kg given in equally divided doses"
+    },
+    {
+      "texto": "Preparada, dura 14 días en nevera [5]",
+      "fuente": 5,
+      "cita": "After mixing, store in refrigerator. May be kept for 14 days without significant loss of potency"
+    },
+    {
+      "texto": "muestra de orina para cultivo; si la bacteria es resistente, se cambia el antibiótico [3]",
+      "fuente": 3,
+      "cita": "In children and young people under 16 years with acute pyelonephritis, obtain a urine sample before antibiotics are taken and send for culture and susceptibility testing … change the antibiotic according to susceptibility results if the bacteria are resistant"
+    },
+    {
+      "texto": "desde los 3 meses, NICE pide considerar la valoración por un especialista en pediatría [24]",
+      "fuente": 24,
+      "cita": "Consider referring babies and children over 3 months with upper UTI to a paediatric specialist"
+    },
+    {
+      "texto": "prefiere desde 2026 cursos de 7 días o menos, y más largos si hay mayor riesgo o no mejoran [25]",
+      "fuente": 25,
+      "cita": "For most children with a UTI, shorter antibiotic courses of 7 days or less are preferred … Longer courses may be needed for infants, children at higher risk or those who are not improving as expected"
+    },
+    {
+      "texto": "No se toma con leche ni yogur [2]",
+      "fuente": 2,
+      "cita": "no deben tomarse con productos lácteos (por ejemplo, leche o yogur)"
+    },
+    {
+      "texto": "consultar si empeora o no empieza a mejorar en 48 horas [3]",
+      "fuente": 3,
+      "cita": "symptoms worsen at any time or symptoms do not start to improve within 48 hours of taking the antibiotic"
+    },
+    {
+      "texto": "Antes de esa edad, siempre pediatra y antibiótico intravenoso [3]",
+      "fuente": 3,
+      "cita": "Choice for children under 3 months Refer to paediatric specialist and treat with intravenous antibiotics"
+    },
+    {
+      "texto": "las de ciprofloxacino se tragan enteras y sin masticar [2]",
+      "fuente": 2,
+      "cita": "Los comprimidos deben ingerirse enteros sin masticar y con líquido"
+    },
+    {
+      "texto": "Todo menor de 3 meses con 38 °C o más está en el grupo de alto riesgo de enfermedad grave [4]",
+      "fuente": 4,
+      "cita": "children younger than 3 months with a temperature of 38°C or higher are in a high-risk group for serious illness"
+    },
+    {
+      "texto": "Excipientes revisados en menores de 3 años, sobre todo en recién nacidos y prematuros [14]",
+      "fuente": 14,
+      "cita": "benzyl alcohol is now contraindicated for use in neonates and of special concern in young children aged < 3 years … Neonates and primarily pre-term neonates may not be able to clear an excipient in the same way"
+    }
+  ],
+  "discrepancias": [
+    "Cefalexina del caso (decide Karla): se dejó la pauta de NICE NG111, 12,5 mg/kg dos veces al día por 7 a 10 días (25 mg/kg al día), la más baja de las citadas. La ficha de EE. UU. da 25-50 mg/kg al día y 50-100 en infección grave. La Academia Americana de Pediatría (2026) prefiere 7 días o menos en la mayoría. De la guía AAP solo se leyó el resumen de PubMed (42803578) y el resumen de HealthyChildren.org: la dosis no figura en ellos. La verificación independiente reportó dosis mayores en manuales de Texas Children's (25-33 mg/kg por dosis, tres veces al día) y Vanderbilt (50 mg/kg al día); el redactor no los leyó y no están en la página. No se revisaron guías colombianas ni la resistencia local.",
+    "Acetaminofén, máximo diario (decisión de la coordinación mientras Karla revisa): 60 mg/kg al día es la pauta; el tope de 80 mg/kg con menos de 37 kg se presenta como límite, no como meta. La ficha intravenosa (más de 33 kg) fija 60 mg/kg sin pasar de 3 g.",
+    "Tramadol (decisión de la coordinación mientras Karla revisa): la FDA lo contraindica en menores de 12 años; la ficha española de Adolonta, solución oral de 100 mg/mL con bomba dosificadora, lo admite desde los 3 años. Se escribió el límite más estricto: menor de 12 años, no dispensar y llamar al prescriptor. Los ejemplos de riesgo de 12 a 18 años se leyeron en la sección 5.5 de la ficha de DailyMed. No se encontró la edad vigente en el INVIMA.",
+    "Codeína en Colombia: la alerta del INVIMA (https://www.invima.gov.co/alertas-sanitarias/11743/pdf, acta 16 de 2014) la contraindica en menores de 18 años con amigdalectomía o adenoidectomía por apnea del sueño, en niños con compromiso de la respiración y en la lactancia, y la limita a mayores de 12 años. Coincide con la ficha española citada. No se cita en la página porque es un PDF que el verificador no puede leer.",
+    "Propilenglicol del acetaminofén (decide Karla): la ficha usada como fuente [6] declara 400 mg/mL. A 15 mg/kg cada 6 horas (0,6 mL/kg al día) son unos 240 mg/kg al día, por encima de los 50 mg/kg al día de la tabla de excipientes y del límite de 1 mg/kg del recién nacido. La ficha la admite desde los 0 meses. No se escribió en la página; conviene revisar el excipiente de las gotas que se venden en Colombia.",
+    "Ibuprofeno: la ficha de Dalsy recomienda evitarlo en varicela y lo contraindica con deshidratación severa. Se escribieron las dos cosas con esa fuerza.",
+    "CYP2D6: la revisión de 2023 da actividad adulta a los 3-5 años; el artículo publicado decía 1 mes. Los estudios no coinciden. Se escribió la revisión y se aclaró que los valores varían.",
+    "Filtración glomerular: la revisión de 2020 da «2–4 ml/min/1.73 m2» en el recién nacido a término, cifra que no concuerda con otros estudios (la revisión de 2023 cita unos 42 mL/min/1,73 m2). No se escribió valor al nacer; solo el 90 % del adulto al año (Rhodin). La misma revisión de 2020 da el valor adulto a los 12-24 meses.",
+    "pH gástrico: la revisión de 2020 lo da neutro solo en las primeras horas y luego 2-3; la de 2023 lo considera en discusión en prematuros (4,5-5,5 en un estudio). La tabla habla de promedio.",
+    "Ciprofloxacino en infección urinaria complicada pediátrica: las fichas lo autorizan; NICE no lo incluye en su tabla de menores de 16 años. Se escribió la dosis de ficha y la primera opción de NICE."
+  ],
+  "cambios": [
+    "GRAVE. Decía en el caso: ciprofloxacino «10-20 mg/kg/día en ITU pediátrica» y que 250 mg cada 12 h «duplica la dosis máxima recomendada». Las fichas dicen 10-20 mg/kg por dosis cada 12 h [1][2]: 17,9 mg/kg por toma está en rango. Se rehízo el caso.",
+    "Decía en el caso, como problema de forma: «Comprimido de 250 mg; no hay presentación pediátrica». No decía que ciprofloxacino no es de primera elección en niños por eventos articulares [1], que lo inicia un médico con experiencia ni que la tableta se traga entera [2]. Se añadió.",
+    "Decía en el caso: cambiar a cefixima 8 mg/kg/día. La ficha española de cefixima (CIMA 59733) solo indica infección urinaria no complicada. Se cambió por cefalexina, primera opción oral de NICE [3].",
+    "Decía en el caso «Verificar sensibilidad en antibiograma», sin momento. Se añadió la muestra de orina antes de la primera dosis y el control a las 48 horas [3], la remisión a pediatría [24] y la duración según la Academia Americana de Pediatría [25].",
+    "No mencionaba codeína, tramadol, ibuprofeno ni amoxicilina, ni ácido acetilsalicílico y síndrome de Reye. Se añadieron [8][9][11][22][23].",
+    "Decía: paracetamol 15 mg/kg por dosis con máximo de 1000 mg, sin intervalo, máximo diario ni duración. Se añadieron [6]. Los dos ejemplos (niño de 40 kg y adolescente de 70 kg) se quitaron.",
+    "Decía: «Dosis = mg/kg × peso (kg)», sin separar por toma y por día. Ahora hay una fórmula para cada caso.",
+    "Decía: «Evitar alcohol, propilenglicol, benzoatos en neonatos», sin límites. Se añadieron los de la Agencia Europea de Medicamentos [14].",
+    "Decía: «riesgo de error de medicación 3 veces mayor que los adultos». El estudio dice 3 veces más eventos adversos potenciales; los prevenibles fueron similares [17].",
+    "Decía: CYP3A4 «adulto a los 6-12 meses» y CYP2D6 «adulto al mes». La revisión da 1-5 años y 3-5 años [12]. Decía: filtración «adulto a los 2 años»; el modelo da 90 % al año [18].",
+    "Decía: pH gástrico «Elevado (>4) al nacer; desciende a los 2-3 años». La revisión da un pH neutro que baja en pocas horas, con promedio de 2 a 3 a cualquier edad [13].",
+    "Decía: glucuronidación «adulto a los 3-4 años». La revisión da por enzima 90 % a los 3,8 y a los 14 meses [12].",
+    "Decía: agua corporal del recién nacido de 75-80 %. La revisión da 73,8 % a término y más en el prematuro [12].",
+    "Sobre Clark y Young decía «No se recomienda», pero las dejaba «cuando no hay otra referencia». Ahora, si no hay dosis pediátrica, decide el especialista.",
+    "Sobre fiebre decía: en neonatos (<28 días) es una emergencia. Se amplió a todo menor de 3 meses con 38 °C o más [4].",
+    "Se quitaron tablas o filas sin fuente: vaciamiento gástrico, absorción intramuscular y rectal, fármacos ácidos y básicos, grasa corporal, unión a proteínas, barrera hematoencefálica, CYP1A2, sulfatación, filtración al nacer, secreción y reabsorción tubular, medicamentos de alto riesgo (se enlaza el artículo del tema), causas de error y formas farmacéuticas.",
+    "Se quitaron además: los dos videos sin enlace, la conclusión, el curso de Prácticas clínicas de Edutin (sigue el de Farmacología clínica), los tres artículos relacionados (embarazo y lactancia, farmacocinética, errores de medicación), los puntos de la lista sobre vía, función renal y hepática, las seis referencias sin enlace (se conserva Kaushal, ahora con enlace), el aviso editorial y el aviso médico."
+  ]
+}

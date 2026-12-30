@@ -71,7 +71,7 @@ export const OFERTA_CERTIFICADO = {
   lanzamiento: '2026-11-18T00:00:00-05:00',
   /** Fin de la campaña (ISO con zona). null: sin fecha. */
   hasta: null,
-  /** País que se asume si Cloudflare no lo dice (el precio de Colombia). */
+  /** País que se asume si no se sabe (el precio de Colombia). */
   paisPorDefecto: 'CO',
   /**
    * Promesa anterior (Ley 1480, art. 33: una oferta anunciada se respeta
@@ -99,14 +99,9 @@ export function listaDe(precio, oferta = OFERTA_CERTIFICADO) {
   return lista > Number(precio) ? lista : null;
 }
 
-const PAIS = /^[A-Z]{2}$/;
-
-/** País de quien pide, según Cloudflare (CF-IPCountry). null si no se sabe. */
-export function paisDeSolicitud(req) {
-  const raw = String(req?.headers?.['cf-ipcountry'] || '').trim().toUpperCase();
-  // XX: desconocido; T1: Tor.
-  return PAIS.test(raw) && raw !== 'XX' && raw !== 'T1' ? raw : null;
-}
+// El país de quien pide sale de su IP: paisDeSolicitud, en pais-por-ip.js.
+// No se reexporta desde aquí: este archivo también llega al navegador, y la
+// base de países solo funciona en el servidor.
 
 const DIA = 24 * 60 * 60 * 1000;
 

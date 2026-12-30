@@ -16,6 +16,7 @@ import ChallengeFilters from '../components/retos/ChallengeFilters';
 import GoalSelector, { getStoredGoal, storeGoal } from '../components/retos/GoalSelector';
 import { AvisoSalud, Boton, Cabeza, EstadoLista, Heroe, Icono, Pg, SinResultados } from '../components/programas/Piezas';
 import { useAuth } from '../context/AuthContext';
+import { RUTAS_PODADAS } from '../data/seo/podaPorRendimiento';
 import { updatePageSeo } from '../utils/seo';
 import { trackEvent } from '../utils/analytics';
 import { enrichChallenge, filterChallenges, levelLabel } from '../lib/retos';
@@ -46,6 +47,7 @@ export default function RetosIndex() {
       title: 'Retos FST | Retos semanales de movimiento | Feliz Sin Tiroides',
       description: 'Retos de 7 días de movimiento, fuerza, Pilates, caminatas y hábitos de alimentación para tu rutina. Elige tu objetivo y encuentra tu vibe.',
       canonical: 'https://edvanta.co/academia/retos',
+      robots: RUTAS_PODADAS.has('/academia/retos') ? 'noindex,follow' : 'index,follow',
     });
   }, []);
 

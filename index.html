@@ -57,8 +57,11 @@
     }
     </script>
 
-    <!-- Favicon -->
+    <!-- Favicon: el emblema del logo (public/img/logo-edvanta.svg). El .ico
+         (16, 32 y 48 px) es para Google y los navegadores sin SVG. -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
     <!-- Feed de artículos y noticias (scripts/generar-feed.mjs) -->
     <link rel="alternate" type="application/rss+xml" title="Edvanta: artículos y noticias" href="https://edvanta.co/feed.xml" />

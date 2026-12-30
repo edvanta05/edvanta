@@ -175,7 +175,15 @@ async function cursoDelSlug(db, entidad, id) {
     ficha.valoraciones = await valoracionesPublicas(db, 'aula', id);
     return ficha;
   }
-  const { rows } = await db.query('SELECT * FROM courses WHERE id = $1 AND active = TRUE', [id]);
+  // Con su dirección vigente, como en /api/ficha: sin ella la ficha salía
+  // con la vieja (/cursos/<slug>) y la aplicación no reconocía el curso
+  // (presentación destacada, precarga de la portada) hasta que respondía la API.
+  const { rows } = await db.query(
+    `SELECT c.*, ps.slug AS public_slug FROM courses c
+       LEFT JOIN public_slugs ps ON ps.entity = 'curado' AND ps.entity_id = c.id AND ps.is_current
+      WHERE c.id = $1 AND c.active = TRUE`,
+    [id],
+  );
   if (!rows[0]) return null;
   const ficha = fichaDeCursoCurado(rows[0]);
   ficha.valoraciones = await valoracionesPublicas(db, 'curado', id);

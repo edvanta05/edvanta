@@ -509,3 +509,20 @@ Rules:
 - Run `npm.cmd run build` after frontend changes.
 - Run `node --check` for backend files changed.
 - Report remaining production risks clearly.
+
+## Calidad del contenido de salud
+
+- Norma: `docs/CALIDAD-CONTENIDO-SALUD.md`. Cada afirmación clínica lleva su `[n]`, y cada `[n]` tiene en `seo/calidad/evidencia/<slug>.json` la frase literal de la fuente que lo respalda.
+- Agentes: `investigador-clinico`, `redactor-clinico`, `verificador-de-evidencia` y `depurador-de-contenido` (en `.claude/agents/`). Proponen; no aprueban, no publican, no fusionan ni borran.
+- `node scripts/auditar-contenido-salud.mjs` puntúa todas las páginas de salud y señala las que compiten entre sí. `node scripts/verificar-evidencia.mjs` busca cada cita en su fuente en vivo. `node scripts/revision-de-curadas.mjs` arma el documento que Karla lee para aprobar.
+- Un texto curado de `/enfermedades` se publica solo cuando está en `CURADAS` (`src/data/enfermedadesCuradas/index.js`) y tiene su línea en `REVISION_CURADAS` (`src/data/revisionClinica.js`), que se agrega únicamente con su aprobación escrita.
+- Qué sigue: `seo/calidad/plan-de-depuracion.md`.
+
+## Normas de las páginas para pacientes
+
+- Las reglas están en código: `src/lib/salud/normasPacientes.js` (qué no se dice, con qué norma, el aviso y las líneas de ayuda) y `src/lib/salud/paginasDeSalud.js` (qué rutas son de salud). Explicado en `docs/pacientes/NORMAS-DE-CONTENIDO.md`.
+- Toda ruta nueva de `src/App.jsx` se clasifica en `paginasDeSalud.js`; si no, falla `src/__tests__/normas-pacientes.test.jsx`.
+- El aviso de salud lo pone el pie (`src/components/salud/AvisoDeSalud.jsx`) y el HTML estático (`htmlDeAviso`). No se escribe a mano en cada página.
+- Después de `npm run build`, `npm run auditar:pacientes` revisa el sitio construido y sale con error si algo incumple.
+- No se relaja una regla para que pase un texto: se corrige el texto. Lo que depende de Karla va en `PENDIENTES_DE_KARLA`.
+- Las señales de alarma de una comunidad se publican solo con su línea en `CURADAS_COMUNIDADES` y en `REVISION_COMUNIDADES`, después de su aprobación escrita.

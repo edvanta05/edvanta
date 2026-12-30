@@ -1,0 +1,498 @@
+{
+  "slug": "salud-metabolica",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2022,
+      "organismo": "NHLBI (NIH)",
+      "url": "https://www.nhlbi.nih.gov/health/metabolic-syndrome/diagnosis"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "American Diabetes Association",
+      "url": "https://diabetes.org/about-diabetes/diagnosis"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "NIDDK (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes/prediabetes-insulin-resistance"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "American Thyroid Association",
+      "url": "https://www.thyroid.org/thyroid-and-weight/"
+    },
+    {
+      "id": 5,
+      "tipo": "revision-sistematica",
+      "anio": 2026,
+      "organismo": "Rev Endocr Metab Disord",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42814339/"
+    },
+    {
+      "id": 6,
+      "tipo": "revision-sistematica",
+      "anio": 2020,
+      "organismo": "J Clin Endocrinol Metab",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32954428/"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "NIDDK (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+    },
+    {
+      "id": 8,
+      "tipo": "cohorte",
+      "anio": 2016,
+      "organismo": "BMC Medicine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27686165/"
+    },
+    {
+      "id": 9,
+      "tipo": "agencia",
+      "anio": 2023,
+      "organismo": "OMS",
+      "url": "https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline"
+    },
+    {
+      "id": 10,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "OMS",
+      "url": "https://www.who.int/initiatives/behealthy/physical-activity"
+    },
+    {
+      "id": 11,
+      "tipo": "guia",
+      "anio": 2020,
+      "organismo": "European Society of Endocrinology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31855556/"
+    },
+    {
+      "id": 12,
+      "tipo": "ficha-tecnica",
+      "anio": 2024,
+      "organismo": "DailyMed (FDA/NLM)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc"
+    },
+    {
+      "id": 13,
+      "tipo": "cohorte",
+      "anio": 2014,
+      "organismo": "Annales d’Endocrinologie",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25145560/"
+    },
+    {
+      "id": 14,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "NIDDK (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/symptoms-causes"
+    },
+    {
+      "id": 15,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHLBI (NIH)",
+      "url": "https://www.nhlbi.nih.gov/health/metabolic-syndrome"
+    },
+    {
+      "id": 16,
+      "tipo": "agencia",
+      "anio": 2016,
+      "organismo": "NIDDK (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-type-2-diabetes"
+    },
+    {
+      "id": 17,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM)",
+      "url": "https://medlineplus.gov/lab-tests/insulin-in-blood/"
+    },
+    {
+      "id": 18,
+      "tipo": "guia",
+      "anio": 2025,
+      "organismo": "European Thyroid Association",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12323320/"
+    },
+    {
+      "id": 19,
+      "tipo": "agencia",
+      "anio": 2022,
+      "organismo": "NIDDK (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/tests-diagnosis"
+    },
+    {
+      "id": 20,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "CDC",
+      "url": "https://www.cdc.gov/stroke/signs-symptoms/index.html"
+    },
+    {
+      "id": 21,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "CDC",
+      "url": "https://www.cdc.gov/heart-disease/about/heart-attack.html"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "El hipotiroidismo suele explicar entre 5 y 10 libras de más, unos 2 a 4,5 kilos, y la mayor parte es agua y sal [4]",
+      "fuente": 4,
+      "cita": "Most of the weight gained is actually due to retaining salt and water. For most patients, about 5-10 pounds of weight gain may be related to the thyroid, depending on the severity of the hypothyroidism"
+    },
+    {
+      "texto": "También puede subir el colesterol, y ahí el tratamiento sí ayuda [6]",
+      "fuente": 6,
+      "cita": "Levothyroxine therapy in both overt and subclinical hypothyroidism leads to improvement in the lipid profile"
+    },
+    {
+      "texto": "Para buscar prediabetes se usa la glucosa en ayunas o la hemoglobina glicosilada (HbA1c); medir insulina no hace parte de lo habitual [3]",
+      "fuente": 3,
+      "cita": "Health care professionals may not test for insulin resistance. The test for insulin resistance is primarily used only for research studies"
+    },
+    {
+      "texto": "La hormona tiroidea no se usa para adelgazar: en dosis altas puede poner en riesgo la vida [12]",
+      "fuente": 12,
+      "cita": "should not be used for the treatment of obesity or for weight loss…Larger doses may produce serious or even life-threatening manifestations of toxicity"
+    },
+    {
+      "texto": "Cuando tres o más de esas medidas están alteradas, se habla de síndrome metabólico [15]",
+      "fuente": 15,
+      "cita": "You may have metabolic syndrome if you have three or more of the following conditions"
+    },
+    {
+      "texto": "Cuando tres o más de esas medidas están alteradas, se habla de síndrome metabólico [15], que aumenta el riesgo de enfermedad del corazón, diabetes y derrame cerebral [15]",
+      "fuente": 15,
+      "cita": "Metabolic syndrome is a group of conditions that together raise your risk of coronary heart disease, diabetes, stroke, and other serious health problems"
+    },
+    {
+      "texto": "La resistencia a la insulina significa que el cuerpo no responde a la insulina como debería [3]",
+      "fuente": 3,
+      "cita": "Insulin resistance is a condition in which your body doesn’t respond to insulin the way it should"
+    },
+    {
+      "texto": "Sobrepeso, obesidad o una cintura grande [3]",
+      "fuente": 3,
+      "cita": "having overweight, obesity, or a large waist size"
+    },
+    {
+      "texto": "La edad y tener familiares con diabetes, que no se pueden cambiar [3]",
+      "fuente": 3,
+      "cita": "risk factors, such as your age, your family history, or your race"
+    },
+    {
+      "texto": "Moverse poco y fumar, que sí se pueden cambiar [3]",
+      "fuente": 3,
+      "cita": "you may be able to change some risk factors by reaching and maintaining a healthy weight, being physically active, and stopping smoking"
+    },
+    {
+      "texto": "Hipotiroidismo sin tratar: puede contribuir al colesterol alto [7]",
+      "fuente": 7,
+      "cita": "Hypothyroidism can contribute to high cholesterol"
+    },
+    {
+      "texto": "Diabetes en un embarazo anterior, ovario poliquístico, apnea del sueño o algunos medicamentos, como los corticoides [3]",
+      "fuente": 3,
+      "cita": "having a history of gestational diabetes"
+    },
+    {
+      "texto": "Diabetes en un embarazo anterior, ovario poliquístico, apnea del sueño o algunos medicamentos, como los corticoides [3]",
+      "fuente": 3,
+      "cita": "polycystic ovary syndrome (PCOS), Cushing’s syndrome, acromegaly, sleep apnea"
+    },
+    {
+      "texto": "Diabetes en un embarazo anterior, ovario poliquístico, apnea del sueño o algunos medicamentos, como los corticoides [3]",
+      "fuente": 3,
+      "cita": "taking certain medicines over time, such as glucocorticoids"
+    },
+    {
+      "texto": "Una TSH más alta se asoció con un poco más de diabetes en un estudio de 8.452 personas, con edad media de 65 años [8]",
+      "fuente": 8,
+      "cita": "We included 8452 participants (mean age 65 years)…Higher TSH levels were associated with a higher diabetes risk"
+    },
+    {
+      "texto": "La mayoría no siente nada: la resistencia a la insulina y la prediabetes no suelen dar síntomas [3]",
+      "fuente": 3,
+      "cita": "People with insulin resistance and prediabetes usually have no symptoms"
+    },
+    {
+      "texto": "Piel oscura y gruesa en el cuello o las axilas (acantosis) [17]",
+      "fuente": 17,
+      "cita": "Acanthosis nigricans (dark, thick, velvety skin around the neck or armpits)"
+    },
+    {
+      "texto": "Presión de 130/85 o más de forma repetida [1]",
+      "fuente": 1,
+      "cita": "if your blood pressure is consistently 130/85 mmHg or higher"
+    },
+    {
+      "texto": "Se mide la cintura, la presión, la glucosa, el colesterol y los triglicéridos [1]",
+      "fuente": 1,
+      "cita": "your provider will check your blood pressure and do blood tests to measure your blood sugar, cholesterol, and triglyceride levels"
+    },
+    {
+      "texto": "Un resultado de diabetes suele confirmarse con una segunda prueba otro día, salvo que el azúcar esté muy alto o ya tengas síntomas claros [2]",
+      "fuente": 2,
+      "cita": "Each way usually needs to be repeated on a second day to diagnose diabetes"
+    },
+    {
+      "texto": "Un resultado de diabetes suele confirmarse con una segunda prueba otro día, salvo que el azúcar esté muy alto o ya tengas síntomas claros [2]",
+      "fuente": 2,
+      "cita": "your blood glucose (blood sugar) level is very high, or if you have classic symptoms of high blood glucose in addition to one positive test, your doctor may not require a second test"
+    },
+    {
+      "texto": "La HbA1c puede fallar en el embarazo avanzado o con algunas anemias [19]",
+      "fuente": 19,
+      "cita": "whether you are in your second or third trimester of pregnancy or whether you have certain types of anemia or another problem with your blood"
+    },
+    {
+      "texto": "Si tienes obesidad, una guía europea recomienda medir también la función de la tiroides [11]",
+      "fuente": 11,
+      "cita": "It is recommended to test all patients with obesity for thyroid function"
+    },
+    {
+      "texto": "Y si tienes el colesterol alto, conviene descartar hipotiroidismo [7]",
+      "fuente": 7,
+      "cita": "If you have high cholesterol, you should get tested for hypothyroidism"
+    },
+    {
+      "texto": "Si tienes sobrepeso, perder entre el 5 % y el 7 % del peso puede prevenir o retrasar la diabetes [3]",
+      "fuente": 3,
+      "cita": "losing 5% to 7% of their starting weight helped reduce their chance of developing the disease"
+    },
+    {
+      "texto": "Haz al menos 150 minutos por semana de actividad moderada, como caminar rápido [10]",
+      "fuente": 10,
+      "cita": "Should do at least 150 minutes of moderate-intensity physical activity throughout the week"
+    },
+    {
+      "texto": "Haz al menos 150 minutos por semana de actividad moderada, como caminar rápido [10], y fuerza dos o más días [10]",
+      "fuente": 10,
+      "cita": "Muscle-strengthening activities should be done involving major muscle groups on 2 or more days a week"
+    },
+    {
+      "texto": "Si llevas tiempo sin moverte, pregunta antes con qué empezar [16]",
+      "fuente": 16,
+      "cita": "If you have not been active, talk with your health care professional about which activities are best"
+    },
+    {
+      "texto": "Dormir lo suficiente también cuenta [3]",
+      "fuente": 3,
+      "cita": "consuming healthy foods and drinks being physically active managing your weight getting enough sleep"
+    },
+    {
+      "texto": "Si además tienes hipotiroidismo, tratarlo corrige la parte que le toca a la tiroides, no lo demás; ajustar la dosis para mover el peso no se aconseja [18]",
+      "fuente": 18,
+      "cita": "minute adjustments of LT4 dose to improve quality of life or modulate body weight are not useful and not advised"
+    },
+    {
+      "texto": "Si tienes diabetes y empiezas, cambias o suspendes la levotiroxina, vigila más la glucosa: puede cambiar la dosis de insulina o de pastillas que necesitas [12]",
+      "fuente": 12,
+      "cita": "may worsen glycemic control and result in increased antidiabetic agent or insulin requirements. Carefully monitor glycemic control after starting, changing, or discontinuing thyroid hormone therapy"
+    },
+    {
+      "texto": "Con prediabetes, el examen se repite cada año [3]",
+      "fuente": 3,
+      "cita": "If tests show you have prediabetes, you should be tested for type 2 diabetes every year"
+    },
+    {
+      "texto": "Si tienes factores de riesgo y salió normal, al menos cada 3 años [3]",
+      "fuente": 3,
+      "cita": "you may be retested at least every 3 years"
+    },
+    {
+      "texto": "Ve a urgencias o llama a la línea 123 si tienes diabetes o mucha sed y además dificultad para respirar, aliento con olor a fruta, vómito, dolor de barriga o desmayo [14]",
+      "fuente": 14,
+      "cita": "Symptoms of DKA may include feeling very tired having trouble breathing having fruity-smelling breath fainting from dehydration having pain in your abdomen, nausea, or vomiting"
+    },
+    {
+      "texto": "También ante dolor en el pecho [21]",
+      "fuente": 21,
+      "cita": "Chest pain or discomfort. Most heart attacks involve discomfort in the center or left side of the chest"
+    },
+    {
+      "texto": "También ante dolor en el pecho [21], debilidad repentina de un lado del cuerpo o dificultad para hablar [20]",
+      "fuente": 20,
+      "cita": "Numbness or weakness in the face, arm, or leg, especially on one side of the body. Confusion, trouble speaking"
+    },
+    {
+      "texto": "Pide cita pronto si orinas mucho, tienes mucha sed, ves borroso, las heridas no sanan o bajas de peso sin explicación [14]",
+      "fuente": 14,
+      "cita": "may also have an unexplained weight loss"
+    },
+    {
+      "texto": "Pide cita pronto si orinas mucho, tienes mucha sed, ves borroso, las heridas no sanan o bajas de peso sin explicación [14]",
+      "fuente": 14,
+      "cita": "increased urination feeling very thirsty feeling very hungry, even after you have eaten blurred vision fatigue sores that do not heal"
+    },
+    {
+      "texto": "Si tomas hormona tiroidea o un «quemagrasa» y sientes palpitaciones leves o temblor, llama a tu médico el mismo día: el exceso puede alterar el ritmo del corazón [4]",
+      "fuente": 4,
+      "cita": "Heart rhythm problems, which can lead to increased risk of stroke"
+    },
+    {
+      "texto": "Con la hormona en rango, subir o bajar de peso es igual que en cualquier persona [4]",
+      "fuente": 4,
+      "cita": "Once hypothyroidism has been treated and thyroid levels are normal, the ability to gain or lose weight is the same as in patients who do not have thyroid problems"
+    },
+    {
+      "texto": "El peso perdido suele volver al suspender el exceso [4]",
+      "fuente": 4,
+      "cita": "once the excess thyroid hormone is stopped, any weight loss is usually regained"
+    },
+    {
+      "texto": "Pasarse a edulcorantes para bajar de peso: la OMS sugiere no usarlos para eso [9]",
+      "fuente": 9,
+      "cita": "recommends against the use of NSS to control body weight or reduce the risk of noncommunicable diseases"
+    },
+    {
+      "texto": "La cintura puede tener otro corte según el origen de la persona [1]",
+      "fuente": 1,
+      "cita": "Your provider may use different measurement values for diagnosis, depending on your race and ethnicity"
+    },
+    {
+      "texto": "100 a 125 mg/dL [2]",
+      "fuente": 2,
+      "cita": "Prediabetes 100 mg/dl to 125 mg/dL"
+    },
+    {
+      "texto": "126 mg/dL o más [2]",
+      "fuente": 2,
+      "cita": "Diabetes is diagnosed at fasting blood glucose of greater than or equal to 126 mg/dl"
+    },
+    {
+      "texto": "5,7 % a 6,4 % [2]",
+      "fuente": 2,
+      "cita": "Normal less than 5.7% Prediabetes 5.7% to 6.4%"
+    },
+    {
+      "texto": "6,5 % o más [2]",
+      "fuente": 2,
+      "cita": "Diabetes is diagnosed at an A1C of greater than or equal to 6.5%"
+    },
+    {
+      "texto": "140 a 199 mg/dL [2]",
+      "fuente": 2,
+      "cita": "An OGTT two-hour blood glucose of 140–199 mg/dL"
+    },
+    {
+      "texto": "200 mg/dL o más [2]",
+      "fuente": 2,
+      "cita": "Diabetes is diagnosed at two-hour blood glucose of greater than or equal to 200 mg/dl"
+    },
+    {
+      "texto": "Más de 150 mg/dL [1]",
+      "fuente": 1,
+      "cita": "if your triglyceride levels are consistently more than 150 mg/dL"
+    },
+    {
+      "texto": "Menos de 50 mg/dL en mujeres y de 40 en hombres [1]",
+      "fuente": 1,
+      "cita": "if your HDL cholesterol levels are lower than 50 mg/dL for women and lower than 40 mg/dL for men"
+    },
+    {
+      "texto": "Más de 89 cm en mujeres y de 102 cm en hombres [1]",
+      "fuente": 1,
+      "cita": "if your waist measures more than 40 inches for men and 35 inches for women"
+    },
+    {
+      "texto": "La Asociación Americana de Tiroides calcula entre 5 y 10 libras, según qué tan fuerte sea el hipotiroidismo [4]",
+      "fuente": 4,
+      "cita": "For most patients, about 5-10 pounds of weight gain may be related to the thyroid, depending on the severity of the hypothyroidism"
+    },
+    {
+      "texto": "La Asociación Americana de Tiroides calcula entre 5 y 10 libras, según qué tan fuerte sea el hipotiroidismo [4], y dice que el tratamiento devuelve el peso de antes [4]",
+      "fuente": 4,
+      "cita": "Treatment of hypothyroidism returns body weight to what it was before the hypothyroidism started"
+    },
+    {
+      "texto": "Una revisión de 35 estudios midió qué pasa al tratarlo: las personas con hipotiroidismo clínico bajaron en promedio 2,15 kilos, la mayor parte en los tres primeros meses, y la grasa corporal no cambió; bajó un poco la masa magra [5]",
+      "fuente": 5,
+      "cita": "35 studies were included…LT4 reduced BW in CH (SMD - 0.24; CI -0.34, -0.15; MD -2.15 kg), primarily in the first 3 months of treatment; it did not change FM and led to a small reduction in LM/FFM"
+    },
+    {
+      "texto": "En el hipotiroidismo subclínico no hubo cambio de peso [5]",
+      "fuente": 5,
+      "cita": "LT4 showed no significant effects on BMI, BW, FM, or LM/FFM in SCH"
+    },
+    {
+      "texto": "El instituto de diabetes de Estados Unidos (NIDDK) explica que la prueba de resistencia a la insulina se usa sobre todo en investigación [3]",
+      "fuente": 3,
+      "cita": "Health care professionals may not test for insulin resistance. The test for insulin resistance is primarily used only for research studies"
+    },
+    {
+      "texto": "En un estudio pequeño, de 12 mujeres con hipotiroidismo marcado, la respuesta a la insulina mejoró tras seis meses de tratamiento [13]",
+      "fuente": 13,
+      "cita": "Twelve patients (mean age of 34±11.7years) without an evident disease except for primary hypothyroidism (TSH≥20mIU/L)…Treatment significantly improved M values of hypothyroid patients"
+    },
+    {
+      "texto": "Puede mejorar, e incluso revertirse, con comida saludable, movimiento, control del peso y buen sueño [3]",
+      "fuente": 3,
+      "cita": "Healthy living may help prevent or reverse insulin resistance and prediabetes"
+    },
+    {
+      "texto": "A largo plazo no se ha visto beneficio en la grasa corporal [9]",
+      "fuente": 9,
+      "cita": "use of NSS does not confer any long-term benefit in reducing body fat in adults or children"
+    },
+    {
+      "texto": "La OMS sugiere, en una recomendación condicional, no usarlos para controlar el peso [9]",
+      "fuente": 9,
+      "cita": "recommends against the use of NSS to control body weight or reduce the risk of noncommunicable diseases"
+    },
+    {
+      "texto": "La OMS sugiere, en una recomendación condicional, no usarlos para controlar el peso [9]",
+      "fuente": 9,
+      "cita": "the recommendation has been assessed as conditional, following WHO processes for developing guidelines"
+    },
+    {
+      "texto": "La OMS sugiere, en una recomendación condicional, no usarlos para controlar el peso [9]; no incluye a quienes ya tienen diabetes [9]",
+      "fuente": 9,
+      "cita": "The recommendation applies to all people except individuals with pre-existing diabetes"
+    },
+    {
+      "texto": "Eso no significa volver al azúcar: lo útil es bajar el dulce en general [9]",
+      "fuente": 9,
+      "cita": "People should reduce the sweetness of the diet altogether"
+    },
+    {
+      "texto": "En el clínico, el colesterol LDL bajó en promedio 41 mg/dL con el tratamiento [6]",
+      "fuente": 6,
+      "cita": "Levothyroxine therapy in overt hypothyroidism showed a statistically significant decrease in TC by -58.4 mg/dL…LDL-C by -41.11 mg/dL"
+    },
+    {
+      "texto": "En el clínico, el colesterol LDL bajó en promedio 41 mg/dL con el tratamiento [6]; en el subclínico, menos [6]",
+      "fuente": 6,
+      "cita": "with a smaller magnitude of improvement in subclinical hypothyroidism"
+    }
+  ],
+  "discrepancias": [
+    "Insulina en ayunas y HOMA-IR: NIDDK dice que la prueba de resistencia a la insulina se usa sobre todo en investigación [3]; MedlinePlus sí la menciona entre los motivos para medir insulina [17]. No se encontró una guía que la recomiende de rutina. Se siguió a NIDDK y se quitó de la lista de «errores» no medirla.",
+    "Criterios de diabetes: la edición vigente es ADA Standards of Care 2027 (PMID 43183006, publicada en diciembre de 2026), pero su texto completo no se pudo abrir y el resumen no trae cifras. Se citó la página de la ADA consultada el mismo día [2]. El comunicado de la edición 2027 no anuncia cambios en los puntos de corte. Conviene que Karla confirme las cifras en la sección 2 de 2027.",
+    "Control con prediabetes: NIDDK dice repetir el examen cada año [3]; la ADA, cada uno o dos años [2]. Se escribió cada año.",
+    "Peso: la ATA dice que tratar el hipotiroidismo devuelve el peso anterior [4]; el metaanálisis de 2026 mide una bajada media de 2,15 kg sin cambio en la grasa [5]. La página da los dos datos.",
+    "TSH en diabetes tipo 2: la guía NICE NG145 pide no medir la tiroides solo por tener diabetes tipo 2; un metaanálisis de 2015 (PMID 26270348) propone hacerlo a todos. No se incluyó en la página. En obesidad, la guía europea sí recomienda medirla [11].",
+    "Cintura: NHLBI usa 40 y 35 pulgadas y avisa que cambia según el origen de la persona [1]. No se citó un corte para Colombia porque no se comprobó una fuente.",
+    "Edulcorantes: la OMS calificó su recomendación como condicional [9]. La página lo dice.",
+    "Embarazo: los valores de la tabla no sirven para diabetes gestacional, que tiene criterios propios. No se incluyeron.",
+    "Síntomas de diabetes que aparecen en días o pocas semanas: NIDDK describe así la diabetes tipo 1 [14], pero no fija un plazo de consulta. «El mismo día» es criterio editorial y debe validarlo Karla.",
+    "Palpitaciones: urgencias si el latido es muy rápido o irregular, o hay dolor en el pecho, desmayo o falta de aire; leves o temblor, llamar el mismo día. Mismo criterio que en /enfermedades/levotiroxina; debe validarlo Karla.",
+    "Recursos descargables: la página ofrece un «Plan semanal de alimentación antiinflamatoria». No se cambió su nombre, aunque el texto ya no promete reducir la inflamación. Que Karla decida."
+  ]
+}

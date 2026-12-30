@@ -210,6 +210,24 @@ describe('certificados con costo', () => {
     expect(lista.data.pagos.some((x) => x.correo === u.email && x.origen === 'admin' && x.estado === 'aprobado')).toBe(true);
   });
 
+  it('la cortesía individual tiene monto cero, conserva la matrícula y exige completar el curso', async () => {
+    const { u, c } = await participante('cortesia@correo.co');
+    const { c: otro } = await participante('sin-cortesia@correo.co');
+    await c.post(`/me/catalog/${curso.id}/enroll`, {});
+    await otro.post(`/me/catalog/${curso.id}/enroll`, {});
+    const ruta = `/admin/courses/${curso.id}/certificate-payments`;
+    const ok = await a.post(ruta, { email: u.email, nota: 'Compensación de soporte', cortesia: true });
+    expect(ok.status).toBe(201);
+    const lista = await a.get(ruta);
+    expect(lista.data.pagos.find(x => x.correo === u.email)).toMatchObject({ monto: 0, estado: 'aprobado', origen: 'admin' });
+    expect((await c.get(`/me/courses/${curso.id}`)).data.acceso.completo).toBe(true);
+    expect((await c.post(`/me/courses/${curso.id}/certificate`, {})).status).toBe(409);
+    expect((await otro.get(`/me/courses/${curso.id}/certificate`)).data.pago.estado).toBe('sin_pagar');
+    expect((await a.post(ruta, { email: u.email, nota: 'Duplicado', cortesia: true })).status).toBe(409);
+    await completar(c);
+    expect((await c.post(`/me/courses/${curso.id}/certificate`, {})).status).toBe(201);
+  });
+
   it('una matrícula asignada por la institución no paga', async () => {
     const { u, c } = await participante('ines@clinica.co');
     await a.post('/admin/assignments', { courseIds: [curso.id], targetType: 'usuario', targetIds: [u.id] });

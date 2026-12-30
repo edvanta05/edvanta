@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { AVISO_BRASIL } from '../../lib/salud/normasPacientes';
 import { Link, useParams } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
@@ -160,6 +161,7 @@ export function BrasilProduto({ tipo }) {
               <div>
                 <div className="s2h"><h2>Para quem</h2><p>{item.publico || item.paraQuem}</p></div>
                 <p className="pr-pie">A lista de interesse mede a demanda e avisa quando a edição brasileira estiver pronta. Nenhuma cobrança é feita nesta etapa.</p>
+                {item.paraPacientes && <p className="pr-pie">{AVISO_BRASIL}</p>}
               </div>
             </div>
           </section>

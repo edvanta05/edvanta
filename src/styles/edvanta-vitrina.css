@@ -152,12 +152,7 @@
 .pg .vt-rut>div{display:flex;flex-direction:column;flex:1;padding:24px 26px 26px}
 .pg .vt-rut h3{font-size:23px;line-height:1.2}
 .pg .vt-rut h3 a:after{content:"";position:absolute;inset:0}
-.pg .vt-rut p{font-size:16px;margin:10px 0 16px}
-.pg .vt-rut b{font-weight:700;color:#215f64;font-size:16px}
-.pg .vt-rut ol{margin:8px 0 24px!important;display:grid;gap:6px;font-size:16px;line-height:1.35}
-.pg .vt-rut ol li{display:grid;grid-template-columns:20px 1fr;color:#152d60;counter-increment:vt}
-.pg .vt-rut ol{counter-reset:vt}
-.pg .vt-rut ol li:before{content:counter(vt) ".";font-weight:700}
+.pg .vt-rut p{font-size:16px;margin:10px 0 22px}
 .pg .vt-rut .vt-b{margin-top:auto;align-self:flex-start}
 
 @media(max-width:1180px){

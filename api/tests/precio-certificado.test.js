@@ -9,7 +9,8 @@
  */
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { seedUser, startTestApp } from './helpers.js';
-import { NIVELES_DE_PRECIO, OFERTA_CERTIFICADO, listaDe, paisDeSolicitud, precioDelCertificado } from '../lib/precio-certificado.js';
+import { NIVELES_DE_PRECIO, OFERTA_CERTIFICADO, listaDe, precioDelCertificado } from '../lib/precio-certificado.js';
+import { paisDeSolicitud } from '../lib/pais-por-ip.js';
 import { revisionIncluida } from '../lib/aula/checkout.js';
 
 const curso = { certificate_price: 60000 };

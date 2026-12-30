@@ -30,7 +30,7 @@ import {
   capturarOrdenPayPal, consultarOrdenPayPal, conciliarPayPal, cotizarPayPal, crearOrdenPayPal,
   guardarPrecioUsd, listarOrdenesPayPal, listarPreciosUsd, reembolsarOrdenPayPal,
 } from '../../lib/paypal-tienda.js';
-import { paisDeSolicitud } from '../../lib/precio-certificado.js';
+import { paisDeSolicitud } from '../../lib/pais-por-ip.js';
 import { actorOf } from './middleware.js';
 
 /** El cliente: el de las pruebas o el de las variables de entorno (uno por proceso). */

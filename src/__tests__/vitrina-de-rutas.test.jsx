@@ -4,6 +4,7 @@ import { MemoryRouter, useLocation } from 'react-router-dom';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { CartProvider } from '../context/CartContext';
 import { HeroeDeVitrina, PlanDeCursos, Vitrina, useVitrina } from '../components/edvanta/vitrina';
+import LearningPathsIndex from '../pages/LearningPathsIndex';
 import {
   COMPETENCIAS_CON_VITRINA, RUTAS_CON_VITRINA, TEMAS, catalogoDeCursos, cursosDe, enlaceDeCompra, enlaceGratis, minutosTotales, vitrinaDe,
 } from '../data/edvanta/vitrinaDeRutas';
@@ -26,6 +27,8 @@ const API = [
   { id: 17, title: 'Curso de Validación de Métodos Analíticos', to: '/curso-de-validacion-de-metodos-analiticos', area: 'Calidad', coverUrl: null, lessons: 33, durationMinutes: 1200 },
   { id: 57, title: 'Curso de Oratoria', to: '/curso-de-oratoria', area: 'Habilidades Blandas', coverUrl: null, lessons: 9, durationMinutes: 300 },
 ];
+
+vi.mock('../context/AuthContext', () => ({ useAuth: () => ({ user: null, profile: null }) }));
 
 describe('qué lleva la vitrina de cada ruta y competencia', () => {
   it('cubre las 11 rutas y las 50 competencias publicadas', () => {
@@ -99,17 +102,31 @@ const pintar = () => render(<MemoryRouter><CartProvider><Pagina /><Donde /></Car
 const enCarrito = () => JSON.parse(localStorage.getItem('bpkh_cart_v1') || '[]').map((i) => [i.id, i.price]);
 const caja = () => within(screen.getByRole('complementary', { name: 'Tu compra' }));
 
+describe('la página de todas las rutas', () => {
+  afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
+
+  it('cada tarjeta lleva a su ruta con un solo botón, sin listar los cursos', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => ({ ok: true, json: async () => ({ data: [{ slug: 'control-de-calidad', name: 'Control de calidad', summary: 'Resumen', step_count: 4 }] }) })));
+    render(<MemoryRouter><CartProvider><LearningPathsIndex /></CartProvider></MemoryRouter>);
+    const enlace = await screen.findByRole('link', { name: 'Control de calidad' });
+    expect(enlace.getAttribute('href')).toBe('/rutas/control-de-calidad');
+    const tarjeta = within(enlace.closest('.vt-rut'));
+    expect(tarjeta.getAllByText('Comprar ahora')).toHaveLength(1);
+    expect(tarjeta.queryByText(/horas|Buenas Prácticas/)).toBeNull();
+  });
+});
+
 describe('la vitrina en la página', () => {
   afterEach(() => { cleanup(); vi.unstubAllGlobals(); localStorage.clear(); });
 
-  it('suma los precios del servidor y lleva la ruta completa al carrito', async () => {
+  it('suma los precios del servidor y lleva la ruta completa al pago', async () => {
     vi.stubGlobal('fetch', conApi());
     pintar();
     expect(await screen.findByRole('heading', { name: 'Los 2 cursos de tu ruta' })).toBeTruthy();
     await waitFor(() => expect(caja().getByText(/240\.000/)).toBeTruthy());
     expect(caja().getByText(/Después, .*342\.000/)).toBeTruthy();
-    fireEvent.click(caja().getByRole('button', { name: 'Comprar la ruta' }));
-    await waitFor(() => expect(screen.getByTestId('donde').textContent).toBe('/carrito'));
+    fireEvent.click(caja().getByRole('button', { name: 'Finalizar compra' }));
+    await waitFor(() => expect(screen.getByTestId('donde').textContent).toBe('/carrito/pago'));
     expect(enCarrito()).toEqual([['certificado-10', 120000], ['certificado-17', 120000]]);
   });
 
@@ -118,14 +135,14 @@ describe('la vitrina en la página', () => {
     pintar();
     fireEvent.click(await screen.findByRole('checkbox', { name: 'Incluir en la compra: Validación de Métodos Analíticos' }));
     await waitFor(() => expect(caja().getByText(/120\.000/)).toBeTruthy());
-    fireEvent.click(caja().getByRole('button', { name: 'Comprar 1 curso' }));
+    fireEvent.click(caja().getByRole('button', { name: 'Finalizar compra' }));
     await waitFor(() => expect(enCarrito()).toEqual([['certificado-10', 120000]]));
   });
 
   it('si falta un precio no muestra un total ni arma un carrito incompleto', async () => {
     vi.stubGlobal('fetch', conApi({ 10: 120000 }));
     pintar();
-    fireEvent.click(await waitFor(() => caja().getByRole('button', { name: 'Comprar la ruta' })));
+    fireEvent.click(await waitFor(() => caja().getByRole('button', { name: 'Finalizar compra' })));
     expect((await screen.findByRole('alert')).textContent).toMatch(/No pudimos llevar los cursos/);
     expect(caja().queryByText(/\$/)).toBeNull();
     expect(enCarrito()).toEqual([]);

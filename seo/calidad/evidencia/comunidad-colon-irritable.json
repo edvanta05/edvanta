@@ -1,0 +1,217 @@
+{
+  "slug": "comunidad-colon-irritable",
+  "modulo": "src/data/comunidadesCuradas/colon-irritable.js",
+  "ruta": "/comunidades/colon-irritable",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/stomach-ache/"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/003120.htm"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/000246.htm"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/diarrhea/symptoms-causes"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a682280.html"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/symptoms/"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/000260.htm"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Dolor de abdomen repentino y agudo, o el abdomen duro y que duele al tocarlo [2].",
+      "fuente": 2,
+      "cita": "Have sudden, sharp abdominal pain … Have tenderness in your belly, or your belly is rigid and hard to the touch"
+    },
+    {
+      "texto": "No evacúas ni expulsas gases, y además te duele el abdomen [1], vomitas [2] o se te hincha el abdomen [7].",
+      "fuente": 1,
+      "cita": "You have a stomach ache and: it started suddenly and is severe … you cannot poo or fart at all"
+    },
+    {
+      "texto": "No evacúas ni expulsas gases, y además te duele el abdomen [1], vomitas [2] o se te hincha el abdomen [7].",
+      "fuente": 2,
+      "cita": "Are unable to pass stool, especially if you are also vomiting"
+    },
+    {
+      "texto": "No evacúas ni expulsas gases, y además te duele el abdomen [1], vomitas [2] o se te hincha el abdomen [7].",
+      "fuente": 7,
+      "cita": "Cannot pass stool or gas Have a swollen abdomen (distention) that does not go away Keep vomiting"
+    },
+    {
+      "texto": "El vómito tiene sangre [2], se ve verde o parece café molido [1], o hay sangre en las heces, sobre todo si es roja brillante, color vino o negra como alquitrán [2].",
+      "fuente": 2,
+      "cita": "Are vomiting blood or have blood in your stool (especially if bright red, maroon or dark, tarry black)"
+    },
+    {
+      "texto": "El vómito tiene sangre [2], se ve verde o parece café molido [1], o hay sangre en las heces, sobre todo si es roja brillante, color vino o negra como alquitrán [2].",
+      "fuente": 1,
+      "cita": "you're vomiting blood or your vomit looks green or like ground coffee"
+    },
+    {
+      "texto": "El dolor de abdomen viene con dolor en el pecho, el cuello o el hombro, o te cuesta respirar [2].",
+      "fuente": 2,
+      "cita": "Have chest, neck, or shoulder pain … Have difficulty breathing"
+    },
+    {
+      "texto": "Tienes dolor de abdomen y estás o podrías estar embarazada, recibes tratamiento para un cáncer o te golpeaste el abdomen hace poco [2].",
+      "fuente": 2,
+      "cita": "Are currently being treated for cancer … Are pregnant or could be pregnant Had a recent injury to your abdomen"
+    },
+    {
+      "texto": "Después de tomar loperamida, el corazón late muy rápido o irregular, te mareas o te desmayas. También si se te hincha o te duele el abdomen, o te da fiebre [5].",
+      "fuente": 5,
+      "cita": "call your/their doctor immediately or get emergency medical treatment: … fever; bloody stools stomach pain or swelling"
+    },
+    {
+      "texto": "Después de tomar loperamida, el corazón late muy rápido o irregular, te mareas o te desmayas. También si se te hincha o te duele el abdomen, o te da fiebre [5].",
+      "fuente": 5,
+      "cita": "call your doctor immediately or instruct a friend or caregiver to call local emergency services at 911: fast, irregular, or pounding heartbeat; dizziness; lightheadedness; unresponsiveness; or fainting"
+    },
+    {
+      "texto": "Bajaste mucho de peso sin razón, o notas un bulto o una hinchazón dura en el abdomen [6].",
+      "fuente": 6,
+      "cita": "you have lost a lot of weight for no reason you're bleeding from your bottom or have bloody diarrhoea you find a hard lump or swelling in your tummy"
+    },
+    {
+      "texto": "Te falta el aire, sientes palpitaciones y estás más pálido que de costumbre [6], o un examen de sangre muestra anemia [3].",
+      "fuente": 6,
+      "cita": "you have shortness of breath, noticeable heartbeats (palpitations) and skin that's paler than usual"
+    },
+    {
+      "texto": "Te falta el aire, sientes palpitaciones y estás más pálido que de costumbre [6], o un examen de sangre muestra anemia [3].",
+      "fuente": 3,
+      "cita": "You have abnormal blood tests (such as a low blood count)"
+    },
+    {
+      "texto": "Tienes fiebre con dolor de abdomen [2], o diarrea con fiebre alta, seis o más veces al día o con señales de deshidratación: mucha sed, boca seca u orinar menos [4].",
+      "fuente": 2,
+      "cita": "Fever, over 100°F (37.7°C) for adults or 100.4°F (38°C) for children, with pain"
+    },
+    {
+      "texto": "Tienes fiebre con dolor de abdomen [2], o diarrea con fiebre alta, seis o más veces al día o con señales de deshidratación: mucha sed, boca seca u orinar menos [4].",
+      "fuente": 4,
+      "cita": "You should also talk with a doctor right away if you or an adult in your care has symptoms such as5 diarrhea lasting more than 2 days high fever six or more loose stools per day"
+    },
+    {
+      "texto": "Tienes fiebre con dolor de abdomen [2], o diarrea con fiebre alta, seis o más veces al día o con señales de deshidratación: mucha sed, boca seca u orinar menos [4].",
+      "fuente": 4,
+      "cita": "Symptoms of dehydration may include extreme thirst or dry mouth urinating less than usual"
+    },
+    {
+      "texto": "Tomas loperamida y la diarrea empeora o dura más de 48 horas: no tomes más dosis y llama [5].",
+      "fuente": 5,
+      "cita": "If you are taking loperamide for diarrhea and your symptoms get worse or if your diarrhea lasts longer than 48 hours, stop taking this medication and call your doctor."
+    },
+    {
+      "texto": "El dolor te despierta por la noche, algo que no debería pasar en el colon irritable, o tu ritmo intestinal cambió y no vuelve a lo normal [3].",
+      "fuente": 3,
+      "cita": "The pain should not occur when you are sleeping, and should not wake you up from sleep."
+    },
+    {
+      "texto": "El dolor te despierta por la noche, algo que no debería pasar en el colon irritable, o tu ritmo intestinal cambió y no vuelve a lo normal [3].",
+      "fuente": 3,
+      "cita": "Contact your provider if you have symptoms of IBS or if you notice changes in your bowel habits that do not go away."
+    },
+    {
+      "texto": "Marca lo que tengas. La sangre en las heces y la pérdida de peso sin buscarla no son parte del colon irritable [3].",
+      "fuente": 3,
+      "cita": "However, blood in stools and unintentional weight loss are not a part of IBS."
+    },
+    {
+      "texto": "Sangre en las heces o heces negras [2].",
+      "fuente": 2,
+      "cita": "Are vomiting blood or have blood in your stool (especially if bright red, maroon or dark, tarry black)"
+    },
+    {
+      "texto": "Fiebre con dolor de abdomen [2] o con diarrea [4].",
+      "fuente": 2,
+      "cita": "Fever, over 100°F (37.7°C) for adults or 100.4°F (38°C) for children, with pain"
+    },
+    {
+      "texto": "Fiebre con dolor de abdomen [2] o con diarrea [4].",
+      "fuente": 4,
+      "cita": "diarrhea lasting more than 2 days high fever six or more loose stools per day"
+    },
+    {
+      "texto": "Pérdida de peso sin buscarla [3][6].",
+      "fuente": 3,
+      "cita": "However, blood in stools and unintentional weight loss are not a part of IBS."
+    },
+    {
+      "texto": "Pérdida de peso sin buscarla [3][6].",
+      "fuente": 6,
+      "cita": "you have lost a lot of weight for no reason"
+    },
+    {
+      "texto": "Palidez, falta de aire y palpitaciones [6], o un examen de sangre con anemia [3].",
+      "fuente": 6,
+      "cita": "you have shortness of breath, noticeable heartbeats (palpitations) and skin that's paler than usual"
+    },
+    {
+      "texto": "Palidez, falta de aire y palpitaciones [6], o un examen de sangre con anemia [3].",
+      "fuente": 3,
+      "cita": "You have abnormal blood tests (such as a low blood count)"
+    },
+    {
+      "texto": "Síntomas que empezaron a los 50 años o después [3].",
+      "fuente": 3,
+      "cita": "Symptoms began later in life (age 50 or over)"
+    },
+    {
+      "texto": "Dolor que te despierta por la noche [3].",
+      "fuente": 3,
+      "cita": "The pain should not occur when you are sleeping, and should not wake you up from sleep."
+    },
+    {
+      "texto": "Si hay sangre o heces negras, ve a urgencias o llama a la línea 123 [2]. Si marcaste otra, coméntala hoy con tu equipo de salud. No la atribuyas al colon irritable sin valoración.",
+      "fuente": 2,
+      "cita": "Get medical help right away or call 911 or the local emergency number if you: … Are vomiting blood or have blood in your stool"
+    }
+  ],
+  "discrepancias": [
+    "Sangre en las heces: MedlinePlus manda a buscar ayuda de inmediato. El NHS pide una cita urgente el mismo día si hay sangre en las heces con dolor, sangrado por el recto o diarrea con sangre, y emergencias si sale mucha sangre o las heces son negras. Se escribió lo más estricto. Karla decide si separa el sangrado escaso, como el de unas hemorroides ya conocidas.",
+    "Intestino tapado: la fuente [2] es más amplia. Manda a urgencias a quien no puede evacuar, «sobre todo si también vomita». La página exige que tampoco salgan gases y que haya dolor, vómito o hinchazón, para no alarmar a quien tiene un estreñimiento común. La hinchazón viene de [7], que pide contactar al médico, no ir a emergencias; se llevó a urgencias por prudencia. El NHS [1] sí manda a emergencias a quien tiene dolor de estómago y no puede evacuar ni expulsar gases.",
+    "Loperamida: MedlinePlus dice suspenderla si la diarrea empeora o pasa de 48 horas, y la página lo dice. Ante el corazón acelerado o el desmayo solo dice pedir ayuda de inmediato, y así quedó.",
+    "Diarrea nocturna: estaba en el test y se quitó por falta de fuente entre las leídas. Si Karla quiere conservarla, hay que citar una guía de colon irritable que la nombre.",
+    "Cambio del ritmo intestinal y dolor nocturno: MedlinePlus pide consultar, sin plazo. Aquí quedaron en «llama hoy».",
+    "Embarazo con dolor de abdomen: MedlinePlus [2] manda a buscar ayuda de inmediato y el NHS [1] pide una cita urgente el mismo día. Se escribió lo más estricto. El vómito verde o como café molido es señal de emergencia para el NHS cuando hay dolor de estómago; la página no exige el dolor."
+  ]
+}

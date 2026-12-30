@@ -1,0 +1,1400 @@
+{
+  "slug": "farmacos-embarazo-lactancia-seguridad",
+  "pagina": "seo/calidad/borradores/farmacos-embarazo-lactancia-seguridad.md",
+  "ruta": "/articulos/farmacos-embarazo-lactancia-seguridad",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "norma",
+      "anio": 2015,
+      "organismo": "FDA",
+      "url": "https://www.fda.gov/drugs/labeling-information-drug-products/pregnancy-and-lactation-labeling-drugs-final-rule"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "CDC",
+      "url": "https://www.cdc.gov/medicine-and-pregnancy/about/index.html"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2020,
+      "organismo": "FDA",
+      "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic"
+    },
+    {
+      "id": 4,
+      "tipo": "guia",
+      "anio": 2020,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng3/chapter/Recommendations"
+    },
+    {
+      "id": 5,
+      "tipo": "guia",
+      "anio": 2024,
+      "organismo": "NICE, BTS y SIGN",
+      "url": "https://www.nice.org.uk/guidance/ng245/chapter/Recommendations"
+    },
+    {
+      "id": 6,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/63957/FT_63957.html"
+    },
+    {
+      "id": 7,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html"
+    },
+    {
+      "id": 8,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/66949/FT_66949.html"
+    },
+    {
+      "id": 9,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "CDC",
+      "url": "https://www.cdc.gov/birth-defects/data-research/facts-stats/index.html"
+    },
+    {
+      "id": 10,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/60351/FT_60351.html"
+    },
+    {
+      "id": 11,
+      "tipo": "agencia",
+      "anio": 2023,
+      "organismo": "EMA",
+      "url": "https://www.ema.europa.eu/en/medicines/human/referrals/topiramate"
+    },
+    {
+      "id": 12,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/65334/FT_65334.html"
+    },
+    {
+      "id": 13,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/74726/FT_74726.html"
+    },
+    {
+      "id": 14,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/81580/FT_81580.html"
+    },
+    {
+      "id": 15,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/79580/FT_79580.html"
+    },
+    {
+      "id": 16,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/74344/FT_74344.html"
+    },
+    {
+      "id": 17,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/85082/FT_85082.html"
+    },
+    {
+      "id": 18,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/58403/FT_58403.html"
+    },
+    {
+      "id": 19,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/63064/FT_63064.html"
+    },
+    {
+      "id": 20,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/63355/FT_63355.html"
+    },
+    {
+      "id": 21,
+      "tipo": "norma",
+      "anio": 2025,
+      "organismo": "Invima",
+      "url": "https://www.invima.gov.co/alertas-sanitarias/restricciones-y-recomendaciones-para-el-uso-de-aines-durante-el-embarazo"
+    },
+    {
+      "id": 22,
+      "tipo": "revision-sistematica",
+      "anio": 2020,
+      "organismo": "Am J Psychiatry",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31623458/"
+    },
+    {
+      "id": 23,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/46406/FT_46406.html"
+    },
+    {
+      "id": 24,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/58766/FT_58766.html"
+    },
+    {
+      "id": 25,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/62765/FT_62765.html"
+    },
+    {
+      "id": 26,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/51885/FT_51885.html"
+    },
+    {
+      "id": 27,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/1171251003/FT_1171251003.html"
+    },
+    {
+      "id": 28,
+      "tipo": "cohorte",
+      "anio": 2026,
+      "organismo": "Lancet Glob Health",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42971231/"
+    },
+    {
+      "id": 29,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "EMA",
+      "url": "https://www.ema.europa.eu/en/news/use-paracetamol-during-pregnancy-unchanged-eu"
+    },
+    {
+      "id": 30,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/63910/FT_63910.html"
+    },
+    {
+      "id": 31,
+      "tipo": "guia",
+      "anio": 2024,
+      "organismo": "RCOG",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38311315/"
+    },
+    {
+      "id": 32,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/pregnancy/related-conditions/complications/severe-vomiting/"
+    },
+    {
+      "id": 33,
+      "tipo": "guia",
+      "anio": 2018,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng109/chapter/Recommendations"
+    },
+    {
+      "id": 34,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/58501/FT_58501.html"
+    },
+    {
+      "id": 35,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/kidney-infection/"
+    },
+    {
+      "id": 36,
+      "tipo": "guia",
+      "anio": 2023,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng133/chapter/Recommendations"
+    },
+    {
+      "id": 37,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/89082/FT_89082.html"
+    },
+    {
+      "id": 38,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://thyroid.org/patient-thyroid-information/ct-for-patients/november-2026/vol-19-issue-11-p-3-4"
+    },
+    {
+      "id": 39,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/hyperthyroidism-in-pregnancy/"
+    },
+    {
+      "id": 40,
+      "tipo": "revision-sistematica",
+      "anio": 2022,
+      "organismo": "Clin Endocrinol (Oxf)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34845757/"
+    },
+    {
+      "id": 41,
+      "tipo": "guia",
+      "anio": 2024,
+      "organismo": "AAN, AES y SMFM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38748979/"
+    },
+    {
+      "id": 42,
+      "tipo": "cohorte",
+      "anio": 2024,
+      "organismo": "JAMA Neurol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38497990/"
+    },
+    {
+      "id": 43,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "MHRA",
+      "url": "https://www.gov.uk/drug-safety-update/antiepileptic-drugs-in-pregnancy-updated-advice-following-comprehensive-safety-review"
+    },
+    {
+      "id": 44,
+      "tipo": "guia",
+      "anio": 2020,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/cg192/chapter/Recommendations"
+    },
+    {
+      "id": 45,
+      "tipo": "guia",
+      "anio": 2025,
+      "organismo": "Endocrine Society y ESE",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40652453/"
+    },
+    {
+      "id": 46,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/asthma/asthma-attack/"
+    },
+    {
+      "id": 47,
+      "tipo": "revision-sistematica",
+      "anio": 2017,
+      "organismo": "Drug Saf",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27878468/"
+    },
+    {
+      "id": 48,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MotherToBaby",
+      "url": "https://mothertobaby.org/lactrx/"
+    },
+    {
+      "id": 49,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "APILAM",
+      "url": "https://www.e-lactancia.org/"
+    },
+    {
+      "id": 50,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30000253/"
+    },
+    {
+      "id": 51,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30000045/"
+    },
+    {
+      "id": 52,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30000271/"
+    },
+    {
+      "id": 53,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30000319/"
+    },
+    {
+      "id": 54,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30000250/"
+    },
+    {
+      "id": 55,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29999642/"
+    },
+    {
+      "id": 56,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30000196/"
+    },
+    {
+      "id": 57,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30000112/"
+    },
+    {
+      "id": 58,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/22974/FT_22974.html"
+    },
+    {
+      "id": 59,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30000068/"
+    },
+    {
+      "id": 60,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30000144/"
+    },
+    {
+      "id": 61,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30000623/"
+    },
+    {
+      "id": 62,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30000212/"
+    },
+    {
+      "id": 63,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29999620/"
+    },
+    {
+      "id": 64,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/17558/FT_17558.html"
+    },
+    {
+      "id": 65,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29999621/"
+    },
+    {
+      "id": 66,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH/NLM (LactMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30000400/"
+    },
+    {
+      "id": 67,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/p/74726/P_74726.html"
+    },
+    {
+      "id": 68,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/p/81580/P_81580.html"
+    },
+    {
+      "id": 69,
+      "tipo": "guia",
+      "anio": 2019,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng121/chapter/Recommendations"
+    },
+    {
+      "id": 70,
+      "tipo": "revision-sistematica",
+      "anio": 2017,
+      "organismo": "Cardiovasc Ther",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28799251/"
+    },
+    {
+      "id": 71,
+      "tipo": "cohorte",
+      "anio": 2026,
+      "organismo": "JAMA Intern Med",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42371637/"
+    },
+    {
+      "id": 72,
+      "tipo": "norma",
+      "anio": 2024,
+      "organismo": "Invima",
+      "url": "https://www.invima.gov.co/alertas-sanitarias/actualizacion-de-riesgos-congenitos-derivados-del-consumo-de-valproato-y-sus-sales-si-los-consumen-hombres-en-edad-ferti"
+    },
+    {
+      "id": 73,
+      "tipo": "agencia",
+      "anio": 2017,
+      "organismo": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/pregnancy-thyroid-disease"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "La FDA retiró las categorías A, B, C, D y X de las etiquetas [1]",
+      "fuente": 1,
+      "cita": "The PLLR removes pregnancy letter categories – A, B, C, D and X."
+    },
+    {
+      "texto": "la alerta empieza en la semana 20 [3]",
+      "fuente": 3,
+      "cita": "use of nonsteroidal anti-inflammatory drugs (NSAIDs) around 20 weeks or later in pregnancy may cause rare but serious kidney problems in an unborn baby"
+    },
+    {
+      "texto": "rige desde el 30 de junio de 2015 [1]",
+      "fuente": 1,
+      "cita": "The labeling changes go into effect on June 30, 2015."
+    },
+    {
+      "texto": "Resumen de riesgos, consideraciones clínicas, datos y registro de embarazos expuestos, si existe [1]",
+      "fuente": 1,
+      "cita": "The Pregnancy subsection (8.1) includes information for a pregnancy exposure registry for the drug when one is available. … includes a Risk Summary, Clinical considerations, and Data."
+    },
+    {
+      "texto": "Cantidad que pasa a la leche y efectos posibles en el bebé [1]",
+      "fuente": 1,
+      "cita": "such as the amount of drug in breast milk and potential effects on the breastfed infant"
+    },
+    {
+      "texto": "Prueba de embarazo, anticoncepción e infertilidad [1]",
+      "fuente": 1,
+      "cita": "includes information, when necessary, about the need for pregnancy testing, contraception recommendations, and information about infertility as it relates to the drug"
+    },
+    {
+      "texto": "La regla no cambió las etiquetas de los productos de venta libre [1]",
+      "fuente": 1,
+      "cita": "Labeling for over-the-counter (OTC) medicines will not change; OTC drug products are not affected by the final rule."
+    },
+    {
+      "texto": "menos del 10 % de los medicamentos aprobados desde 1980 tiene información suficiente para establecer su seguridad en el embarazo [2]",
+      "fuente": 2,
+      "cita": "Fewer than 10% of medicines approved since 1980 have enough information to determine their safety during pregnancy."
+    },
+    {
+      "texto": "cerca de 1 de cada 33 bebés nace con un defecto congénito [9]",
+      "fuente": 9,
+      "cita": "About 1 in 33 babies is born with a birth defect."
+    },
+    {
+      "texto": "Malformaciones mayores en cerca del 11 %; retrasos del desarrollo temprano hasta en el 30-40 % [10]",
+      "fuente": 10,
+      "cita": "alrededor del 11% de los niños de madres epilépticas expuestas a valproato en monoterapia durante el embarazo tuvieron malformaciones congénitas mayores … hasta el 30-40% experimentan retrasos en el desarrollo temprano"
+    },
+    {
+      "texto": "Todo el embarazo; no se conoce una dosis sin riesgo [10]",
+      "fuente": 10,
+      "cita": "no se puede establecer el umbral de dosis por debajo del cual no existe riesgo … no se puede excluir la posibilidad de riesgo durante todo el embarazo"
+    },
+    {
+      "texto": "Defectos de nacimiento en 4 a 9 de cada 100 y bajo peso; posible daño del neurodesarrollo [11]",
+      "fuente": 11,
+      "cita": "Birth defects will occur in 4 to 9 out of every 100 children born to women who take topiramate during pregnancy … may have a two- to three-fold higher risk of neurodevelopmental disorders"
+    },
+    {
+      "texto": "Malformaciones del sistema nervioso, la cara y el corazón; más abortos [12]",
+      "fuente": 12,
+      "cita": "comprenden alteraciones del sistema nervioso central … rasgos dismórficos faciales … anomalías cardiovasculares … La incidencia de abortos espontáneos también aumenta."
+    },
+    {
+      "texto": "Durante el tratamiento y hasta 1 mes después [12]",
+      "fuente": 12,
+      "cita": "Si a pesar de estas recomendaciones se produce un embarazo durante el tratamiento con isotretinoína o durante el mes posterior a la finalización del mismo, el riesgo de malformaciones fetales muy graves y graves aumenta considerablemente."
+    },
+    {
+      "texto": "Malformaciones graves, con cualquier dosis o duración [13]",
+      "fuente": 13,
+      "cita": "El riesgo de nacimiento de un niño con deformaciones es excepcionalmente alto si se toma acitretina antes o durante el embarazo, independientemente de la duración del tratamiento o de la dosis"
+    },
+    {
+      "texto": "Anticoncepción hasta 3 años después [13]",
+      "fuente": 13,
+      "cita": "continuando con ellas hasta 3 años después de finalizar el tratamiento"
+    },
+    {
+      "texto": "Aborto en el 45-49 % y malformaciones en el 23-27 % de los nacidos vivos [14]",
+      "fuente": 14,
+      "cita": "Los abortos espontáneos se han notificado en un 45 a 49% de las mujeres embarazadas expuestas al micofenolato mofetilo … las malformaciones ocurrieron en un 23 a 27% de los nacidos vivos"
+    },
+    {
+      "texto": "Aborto, restricción del crecimiento y malformaciones [15]",
+      "fuente": 15,
+      "cita": "con un mayor riesgo de abortos espontáneos, restricción del crecimiento intrauterino y malformaciones congénitas en caso de exposición durante el embarazo"
+    },
+    {
+      "texto": "Todo el embarazo; anticoncepción al menos 6 meses después [15]",
+      "fuente": 15,
+      "cita": "deben utilizar métodos anticonceptivos efectivos durante el tratamiento con metotrexato y al menos 6 meses después … El metotrexato está contraindicado durante el embarazo en indicaciones no oncológicas"
+    },
+    {
+      "texto": "Se sospechan defectos graves [16]",
+      "fuente": 16,
+      "cita": "Se sospecha que el metabolito activo de la leflunomida, el A771726, provoca graves defectos natales si se administra durante el embarazo."
+    },
+    {
+      "texto": "Anticoncepción hasta 2 años después; un lavado de 11 días acorta la espera, con controles en sangre [16]",
+      "fuente": 16,
+      "cita": "durante el tratamiento y hasta 2 años después del mismo … Administrar 8 g de colestiramina, 3 veces al día, durante un periodo de 11 días. … es necesario que se verifique que los niveles plasmáticos del metabolito son inferiores a 0,02 mg/l"
+    },
+    {
+      "texto": "Defectos graves en cerca del 30 % [17]",
+      "fuente": 17,
+      "cita": "provoca muy frecuentemente (aprox. 30 %) defectos congénitos graves"
+    },
+    {
+      "texto": "Todo el embarazo; también exige preservativo en los hombres [17]",
+      "fuente": 17,
+      "cita": "todos los pacientes varones deben usar preservativos durante el tratamiento … Talidomida está contraindicada durante el embarazo"
+    },
+    {
+      "texto": "Aborto; unas 3 veces más malformaciones [18]",
+      "fuente": 18,
+      "cita": "aumenta el tono uterino y las contracciones que se asocian con abortos … un riesgo aproximadamente 3 veces mayor de malformaciones en los embarazos expuestos a misoprostol durante el primer trimestre"
+    },
+    {
+      "texto": "Todo el embarazo; las malformaciones, por exposición en el primer trimestre [18]",
+      "fuente": 18,
+      "cita": "Cytotec está contraindicado durante el embarazo … malformaciones en los embarazos expuestos a misoprostol durante el primer trimestre"
+    },
+    {
+      "texto": "Malformaciones; hemorragia fetal o placentaria [19]",
+      "fuente": 19,
+      "cita": "Se han descrito malformaciones congénitas y otros efectos adversos en el desarrollo fetal … con riesgo de hemorragia fetal o placentaria"
+    },
+    {
+      "texto": "Con IECA: daño renal fetal, poco líquido amniótico y osificación tardía del cráneo [20]",
+      "fuente": 20,
+      "cita": "produce toxicidad para el feto humano (descenso de la función renal, oligohidramnios, retraso en la osificación del cráneo)"
+    },
+    {
+      "texto": "IECA: contraindicados en segundo y tercer trimestre; no recomendados en el primero [20]",
+      "fuente": 20,
+      "cita": "No se recomienda el uso de inhibidores de la ECA durante el primer trimestre del embarazo (ver sección 4.4). El uso de inhibidores de la ECA está contraindicado durante el segundo y tercer trimestres del embarazo"
+    },
+    {
+      "texto": "Daño renal fetal y poco líquido amniótico; cierre prematuro del ductus [21]",
+      "fuente": 21,
+      "cita": "oligohidramnios (reducción del líquido amniótico en la madre), que puede afectar la función y el desarrollo renal del feto y ocasionar complicaciones en el neonato a nivel renal y cardiaco (cierre prematuro del ductus)"
+    },
+    {
+      "texto": "Más anomalías cardíacas; el riesgo absoluto es bajo [22]",
+      "fuente": 22,
+      "cita": "of cardiac anomalies (N=1,348,475, k=12; prevalence=1.2%, k=9; odds ratio=1.86 … The risk associated with lithium exposure at any time during pregnancy is low"
+    },
+    {
+      "texto": "Sobre todo primer trimestre y dosis altas [22]",
+      "fuente": 22,
+      "cita": "the risk is higher for first-trimester or higher-dosage exposure"
+    },
+    {
+      "texto": "Coloración de los dientes de leche y retraso del crecimiento [23]",
+      "fuente": 23,
+      "cita": "expone al feto a un riesgo de retraso en el crecimiento y coloración de los dientes de leche"
+    },
+    {
+      "texto": "Segundo y tercer trimestre; no se recomienda en el primero [23]",
+      "fuente": 23,
+      "cita": "Doxiciclina está contraindicada durante el segundo y tercer trimestre del embarazo … No se recomienda utilizar este medicamento durante el primer trimestre del embarazo"
+    },
+    {
+      "texto": "Posible daño del riñón y del oído interno [26]",
+      "fuente": 26,
+      "cita": "Debido al riesgo potencial de daño renal y del oído interno para el feto"
+    },
+    {
+      "texto": "Todo el embarazo; solo si hay riesgo vital y no hay alternativa [26]",
+      "fuente": 26,
+      "cita": "la gentamicina no debe usarse durante el embarazo a menos que se trate de una indicación que ponga en peligro la vida y si no hay alternativas de tratamiento disponibles"
+    },
+    {
+      "texto": "Datos limitados en humanos [27]",
+      "fuente": 27,
+      "cita": "Los datos relativos al uso de semaglutida en mujeres embarazadas son limitados. Por tanto, no se debe utilizar semaglutida durante el embarazo."
+    },
+    {
+      "texto": "Se suspende al menos 2 meses antes de un embarazo planeado [27]",
+      "fuente": 27,
+      "cita": "el tratamiento se debe interrumpir al menos 2 meses antes de un embarazo planeado"
+    },
+    {
+      "texto": "con más de 11.000 exposiciones desde la concepción no se detectó un aumento [28]",
+      "fuente": 28,
+      "cita": "No detectable increase in neural tube defects or major external structural abnormalities was noted among more than 11 000 exposures to dolutegravir at conception"
+    },
+    {
+      "texto": "El Invima pide preferir el acetaminofén [21]",
+      "fuente": 21,
+      "cita": "Se recomienda siempre preferir tratamientos con base en acetaminofén para manejo analgésico."
+    },
+    {
+      "texto": "Se usa la menor dosis eficaz, por el menor tiempo y con la menor frecuencia posible [29]",
+      "fuente": 29,
+      "cita": "it should be used at the lowest effective dose, for the shortest possible time and as infrequently as possible"
+    },
+    {
+      "texto": "Primero, antihistamínicos H1, fenotiazinas o doxilamina con piridoxina [31]",
+      "fuente": 31,
+      "cita": "There are safety and efficacy data for first line antiemetics such as anti (H1) histamines, phenothiazines and doxylamine/pyridoxine (Xonvea®)"
+    },
+    {
+      "texto": "Metoclopramida y ondansetrón son segunda línea; con ondansetrón en el primer trimestre hay un aumento absoluto muy pequeño de hendidura orofacial [31]",
+      "fuente": 31,
+      "cita": "Its use as a second line antiemetic should not be discouraged if first line antiemetics are ineffective. Women can be reassured regarding a very small increase in the absolute risk of orofacial clefting with ondansetron use in the first trimester … metoclopramide should be used as second-line therapy"
+    },
+    {
+      "texto": "Se toma urocultivo antes del antibiótico y se trata de inmediato [33]",
+      "fuente": 33,
+      "cita": "Offer an immediate antibiotic prescription (see the recommendations on choice of antibiotic) to pregnant women and men with lower UTI. … Obtain a midstream urine sample from pregnant women and men before antibiotics are taken"
+    },
+    {
+      "texto": "La nitrofurantoína es la primera opción, pero no se recomienda en el tercer trimestre salvo que el beneficio supere el riesgo, y se evita cerca del término [33]",
+      "fuente": 33,
+      "cita": "Not recommended in third trimester unless benefit outweighs risk; avoid around term, and during labour and delivery"
+    },
+    {
+      "texto": "Cefalexina o amoxicilina, esta última solo si el cultivo lo permite, son la segunda [33]",
+      "fuente": 33,
+      "cita": "Amoxicillin (only if culture results are available and susceptible): 500 mg three times a day for 7 days Cefalexin: 500 mg twice a day for 7 days"
+    },
+    {
+      "texto": "El trimetoprim-sulfametoxazol se evita: antagoniza el folato y, al final, puede agravar la ictericia del recién nacido [34]",
+      "fuente": 34,
+      "cita": "Trimetoprima es un antagonista del folato … puede haber un riesgo de precipitar o exacerbar una hiperbilirrubinemia neonatal"
+    },
+    {
+      "texto": "Los IECA y ARA-II se suspenden, de preferencia en 2 días hábiles tras avisar del embarazo, y se ofrece alternativa [36]",
+      "fuente": 36,
+      "cita": "Stop antihypertensive treatment in women taking ACE inhibitors or ARBs if they become pregnant (preferably within 2 working days of notification of pregnancy) and offer alternatives."
+    },
+    {
+      "texto": "En la hipertensión crónica se ofrece aspirina de dosis baja desde la semana 12 [36]",
+      "fuente": 36,
+      "cita": "Offer pregnant women with chronic hypertension aspirin 75 mg to 150 mg once daily from 12 weeks."
+    },
+    {
+      "texto": "Dolor de cabeza intenso, visión borrosa, dolor fuerte bajo las costillas o hinchazón súbita obligan a consultar de inmediato [36]",
+      "fuente": 36,
+      "cita": "Advise pregnant women to see a healthcare professional immediately if they experience symptoms of pre-eclampsia. Symptoms include: severe headache problems with vision, such as blurring or flashing before the eyes severe pain just below the ribs vomiting sudden swelling of the face, hands or feet"
+    },
+    {
+      "texto": "La levotiroxina no se suspende [7]",
+      "fuente": 7,
+      "cita": "El tratamiento con levotiroxina debe continuarse durante el embarazo y en particular durante la lactancia."
+    },
+    {
+      "texto": "la mayoría necesita subir la dosis cerca de 25 % hacia la semana 12 y 50 % hacia la 20 [38]",
+      "fuente": 38,
+      "cita": "Most individuals on levothyroxine for overt hypothyroidism will require an increase in the dose (by approximately 25% and 50% by weeks 12 and 20 respectively)"
+    },
+    {
+      "texto": "La guía prefiere lamotrigina, levetiracetam u oxcarbazepina cuando sirven para esa epilepsia [41]",
+      "fuente": 41,
+      "cita": "Clinicians must consider using lamotrigine, levetiracetam, or oxcarbazepine in PWECP when appropriate based on the patient's epilepsy syndrome"
+    },
+    {
+      "texto": "Se recomienda al menos 0,4 mg diarios de [ácido fólico](/articulos/acido-folico-para-que-sirve) desde antes de la concepción [41]",
+      "fuente": 41,
+      "cita": "Clinicians should prescribe at least 0.4 mg of folic acid supplementation daily preconceptionally and during pregnancy to any PWECP treated with an ASM"
+    },
+    {
+      "texto": "la agencia británica ofrece 5 mg [43]",
+      "fuente": 43,
+      "cita": "All women using antiepileptic drugs who are planning to become pregnant should be offered 5mg per day of folic acid before any possibility of pregnancy"
+    },
+    {
+      "texto": "Se elige según la respuesta previa y se usa la menor dosis eficaz [44]",
+      "fuente": 44,
+      "cita": "taking into account a woman's previous response to medication use the lowest effective dose"
+    },
+    {
+      "texto": "las malformaciones cardiovasculares pasan de cerca del 1 % a menos del 2 % [8]",
+      "fuente": 8,
+      "cita": "el riesgo de tener un recién nacido con una malformación cardiovascular tras la exposición materna a paroxetina es menor del 2%, comparado con el 1% aproximado esperado en la población general"
+    },
+    {
+      "texto": "Las benzodiacepinas se reservan para ansiedad o agitación grave y por corto plazo [44]",
+      "fuente": 44,
+      "cita": "Do not offer benzodiazepines to women in pregnancy and the postnatal period except for the short‑term treatment of severe anxiety and agitation."
+    },
+    {
+      "texto": "Insulina, con metformina como complemento o alternativa; los demás orales se suspenden antes del embarazo [4]",
+      "fuente": 4,
+      "cita": "Women with diabetes may be advised to use metformin as an adjunct or alternative to insulin in the preconception period and during pregnancy … Stop all other oral blood glucose‑lowering agents before pregnancy, and use insulin instead."
+    },
+    {
+      "texto": "En la diabetes tipo 2 que ya usa insulina, una guía de 2025 sugiere no agregar metformina de rutina y retirar los agonistas GLP-1 antes de concebir [45]",
+      "fuente": 45,
+      "cita": "we suggest discontinuation of glucagon-like peptide-1 receptor agonist (GLP-1RA) before conception … In pregnant individuals with T2DM already on insulin, we suggest against routine addition of metformin"
+    },
+    {
+      "texto": "Las estatinas también se suspenden [4]",
+      "fuente": 4,
+      "cita": "Stop statins before pregnancy, or as soon as pregnancy is confirmed."
+    },
+    {
+      "texto": "Salbutamol, beta-2 de acción larga y corticoides inhalados se usan como siempre [5]",
+      "fuente": 5,
+      "cita": "Advise using the following medicines as normal during pregnancy: short-acting and long-acting beta2 agonists inhaled corticosteroids"
+    },
+    {
+      "texto": "El montelukast no se suspende si hace falta para el control [5]",
+      "fuente": 5,
+      "cita": "If leukotriene receptor antagonists or long-acting muscarinic receptor antagonists are needed to achieve asthma control, they should not be stopped during pregnancy."
+    },
+    {
+      "texto": "Los antihistamínicos H1 no se asociaron con más malformaciones en un metaanálisis [47]",
+      "fuente": 47,
+      "cita": "H1 antihistamines are not associated with an increased risk of major malformation or other adverse fetal outcomes"
+    },
+    {
+      "texto": "La mayoría de los fármacos que pasan a la leche tiene poco o ningún efecto en el bebé [2]",
+      "fuente": 2,
+      "cita": "Although many medications do pass into breast milk, most have little or no effect on milk supply or on infant well-being."
+    },
+    {
+      "texto": "LactMed, de la Biblioteca Nacional de Medicina de Estados Unidos, se actualiza cada mes y tiene una aplicación, LactRx [48]",
+      "fuente": 48,
+      "cita": "The LactRx app provides easy access to the LactMed database, a resource from the National Library of Medicine (NLM). … that is updated monthly"
+    },
+    {
+      "texto": "hecha por pediatras y farmacéuticas [49]",
+      "fuente": 49,
+      "cita": "Las indicaciones de e-lactancia las realizan pediatras y farmacéuticas de APILAM"
+    },
+    {
+      "texto": "Sertralina [54]",
+      "fuente": 54,
+      "cita": "Most authoritative reviewers consider sertraline a preferred antidepressants during breastfeeding."
+    },
+    {
+      "texto": "Prematuros: puede acumularse, rara vez [54]",
+      "fuente": 54,
+      "cita": "Rarely, preterm infants with impaired metabolic activity might accumulate the drug"
+    },
+    {
+      "texto": "Enalapril [36] [55]",
+      "fuente": 36,
+      "cita": "Offer enalapril to treat hypertension in women during the postnatal period"
+    },
+    {
+      "texto": "Enalapril [36] [55]",
+      "fuente": 55,
+      "cita": "If a mother requires enalapril, it is not a reason to discontinue breastfeeding."
+    },
+    {
+      "texto": "La ficha técnica no lo recomienda en prematuros ni en las primeras semanas tras el parto [20]",
+      "fuente": 20,
+      "cita": "no se recomienda el uso de enalapril en la lactancia de niños prematuros y en las primeras semanas después del parto"
+    },
+    {
+      "texto": "Warfarina; el riesgo para el bebé es bajo [56]",
+      "fuente": 56,
+      "cita": "There is a consensus that maternal warfarin therapy during breastfeeding poses little risk to the breastfed infant."
+    },
+    {
+      "texto": "Nitrofurantoína en bebés mayores [57]",
+      "fuente": 57,
+      "cita": "it can be used while breastfeeding older infants"
+    },
+    {
+      "texto": "Otra opción si tiene menos de 8 días o déficit de G6PD [57]",
+      "fuente": 57,
+      "cita": "alternate drugs are preferred in mothers of infants under 8 days of age, or infants with G6PD deficiency of any age"
+    },
+    {
+      "texto": "la ficha técnica pide evitarla en menores de 3 meses [58]",
+      "fuente": 58,
+      "cita": "el uso de este antibiótico debe ser evitado por la madre en caso lactantes menores de tres meses"
+    },
+    {
+      "texto": "Loratadina a la menor dosis [59]",
+      "fuente": 59,
+      "cita": "recommends loratadine at its lowest dose as a preferred choice if an antihistamine is required during breastfeeding"
+    },
+    {
+      "texto": "La pseudoefedrina reduce la producción de leche [60]",
+      "fuente": 60,
+      "cita": "A single dose of pseudoephedrine decreases milk production acutely and repeated use seems to interfere with lactation."
+    },
+    {
+      "texto": "Levotiroxina [7]",
+      "fuente": 7,
+      "cita": "El tratamiento con levotiroxina debe continuarse durante el embarazo y en particular durante la lactancia."
+    },
+    {
+      "texto": "El yodo 131 obliga a terminar la lactancia de ese hijo [61]",
+      "fuente": 61,
+      "cita": "breastfeeding should be discontinued permanently for this child after administration of sodium iodide I 131"
+    },
+    {
+      "texto": "Somnolencia mayor de lo usual, dificultad para mamar o respirar, o flacidez en el bebé exigen atención médica inmediata [52]",
+      "fuente": 52,
+      "cita": "If the baby shows signs of increased sleepiness (more than usual), difficulty breastfeeding, breathing difficulties, or limpness, a physician should be contacted immediately."
+    },
+    {
+      "texto": "Con valproato, la remisión al especialista es inmediata [10]",
+      "fuente": 10,
+      "cita": "Si una mujer en tratamiento con valproato se queda embarazada, debe ser referida inmediatamente a un especialista"
+    },
+    {
+      "texto": "MotherToBaby responde sin costo en español o inglés, por teléfono, chat o correo [2]",
+      "fuente": 2,
+      "cita": "You can contact MotherToBaby, whose experts can answer questions in English or Spanish, by phone, chat, or email. This service is free and confidential."
+    },
+    {
+      "texto": "El Invima pide notificar cualquier sospecha de evento adverso [21]",
+      "fuente": 21,
+      "cita": "Reporte cualquier sospecha de evento adverso a medicamentos al Grupo de Farmacovigilancia"
+    },
+    {
+      "texto": "La FDA las retiró [1]",
+      "fuente": 1,
+      "cita": "The PLLR removes pregnancy letter categories – A, B, C, D and X."
+    },
+    {
+      "texto": "Un estudio que comparó hermanos, con 124.333 niños en el análisis de autismo, no encontró asociación [71]",
+      "fuente": 71,
+      "cita": "The final cohorts comprised 124 333 children for ASD analysis … prenatal paracetamol exposure was not associated with the risk of ASD"
+    },
+    {
+      "texto": "La agencia europea tampoco halló evidencia de que lo cause [29]",
+      "fuente": 29,
+      "cita": "we have found no evidence that taking paracetamol during pregnancy causes autism in children"
+    },
+    {
+      "texto": "aconsejan considerar evitarlo por precaución, aunque reconocen que no hay relación causal establecida [2]",
+      "fuente": 2,
+      "cita": "Although a direct causal relationship between acetaminophen and autism or ADHD has not been established, pregnant women should consider avoiding acetaminophen use during pregnancy as a precaution."
+    },
+    {
+      "texto": "El Invima recomienda evitar la automedicación con AINE en cualquier etapa del embarazo [21]",
+      "fuente": 21,
+      "cita": "Evite la automedicación con AINES en cualquier etapa del embarazo"
+    },
+    {
+      "texto": "La excepción es la aspirina de dosis baja para ciertas condiciones del embarazo, bajo indicación de un profesional [3]",
+      "fuente": 3,
+      "cita": "the use of the low 81 mg dose of the NSAID aspirin for certain pregnancy-related conditions at any point in pregnancy under the direction of a health care professional"
+    },
+    {
+      "texto": "El Invima recomienda a los hombres anticoncepción eficaz durante el tratamiento y 3 meses después de suspenderlo [72]",
+      "fuente": 72,
+      "cita": "Utilizar métodos anticonceptivos eficaces, incluso para la pareja femenina, mientras se utiliza valproato y durante 3 meses después de interrumpir el tratamiento."
+    },
+    {
+      "texto": "Pregunta siempre por ellas, por los suplementos y por los productos de venta libre [2]",
+      "fuente": 2,
+      "cita": "All medicines you take, including prescriptions, over-the-counter medicines, herbal and dietary supplements, and vitamins"
+    },
+    {
+      "texto": "a veces dejar un medicamento hace más daño que tomarlo [2]",
+      "fuente": 2,
+      "cita": "In some cases, avoiding or stopping a medicine during pregnancy may be more harmful than taking it."
+    },
+    {
+      "texto": "Los IECA y los ARA-II se cambian al planear el embarazo o, si ya ocurrió, apenas se confirma [4]",
+      "fuente": 4,
+      "cita": "receptor antagonists before conception, or as soon as pregnancy is confirmed. Use alternative antihypertensive agents that are suitable for pregnant women."
+    },
+    {
+      "texto": "El asma [5]",
+      "fuente": 5,
+      "cita": "Emphasise the importance and safety of maintaining good control of asthma during pregnancy"
+    },
+    {
+      "texto": "la epilepsia [6]",
+      "fuente": 6,
+      "cita": "En mujeres que reciben tratamiento para la epilepsia, debe evitarse una interrupción repentina de la terapia con FAE"
+    },
+    {
+      "texto": "el hipotiroidismo [7]",
+      "fuente": 7,
+      "cita": "El tratamiento con levotiroxina debe continuarse durante el embarazo y en particular durante la lactancia."
+    },
+    {
+      "texto": "un antidepresivo tampoco se corta de golpe [8]",
+      "fuente": 8,
+      "cita": "Se debe evitar la interrupción brusca del tratamiento durante el embarazo"
+    },
+    {
+      "texto": "Todo el embarazo y hasta 4 semanas después de suspenderlo. Nunca para migraña o peso; en epilepsia, solo si no hay otra opción [11]",
+      "fuente": 11,
+      "cita": "topiramate must not be used to prevent migraine or manage body weight during pregnancy … the medicine should not be used during pregnancy unless there is no other suitable treatment available … should use highly effective contraception during treatment and for at least 4 weeks after stopping topiramate treatment"
+    },
+    {
+      "texto": "Puede restar eficacia a los anticonceptivos hormonales [6]",
+      "fuente": 6,
+      "cita": "minución de la eficacia de los métodos anticonceptivos y un aumento del sangrado intermenstrual deben considerarse en pacientes que toman productos anticonceptivos hormonales sistémicos con Topamax"
+    },
+    {
+      "texto": "Todo el embarazo, salvo que no haya alternativa para evitar el rechazo del trasplante; anticoncepción hasta 6 meses después [14]",
+      "fuente": 14,
+      "cita": "durante el tratamiento y durante 6 meses después de interrumpir el tratamiento con ácido micofenólico … Ácido micofenólico está contraindicado durante el embarazo a menos que no exista un tratamiento alternativo disponible adecuado para prevenir el rechazo del trasplante."
+    },
+    {
+      "texto": "No se recomienda en todo el embarazo: malformaciones por exposición en el primer trimestre y hemorragia si se usa semanas antes del parto [19]",
+      "fuente": 19,
+      "cita": "no se recomienda su uso durante el embarazo … sometidas a esta medicación durante el primer trimestre … con riesgo de hemorragia fetal o placentaria cuando se administran semanas antes del parto"
+    },
+    {
+      "texto": "Ambos se cambian antes de concebir o al confirmar el embarazo [4]",
+      "fuente": 4,
+      "cita": "receptor antagonists before conception, or as soon as pregnancy is confirmed. Use alternative antihypertensive agents"
+    },
+    {
+      "texto": "Desde la semana 20, no usar salvo indicación médica, a la menor dosis y por el menor tiempo [3]",
+      "fuente": 3,
+      "cita": "Pregnant women should not use NSAIDs at 20 weeks or later unless specifically advised to do so by your health care professional"
+    },
+    {
+      "texto": "Desde la 29, contraindicados [21]",
+      "fuente": 21,
+      "cita": "El uso de AINES está contraindicado En el último trimestre del embarazo (semana 29 en adelante)"
+    },
+    {
+      "texto": "Más abortos; estudios contradictorios sobre malformaciones del corazón; anomalías descritas con dosis altas por meses [24]",
+      "fuente": 24,
+      "cita": "un mayor riesgo de aborto espontáneo en las mujeres tratadas con fluconazol … proporcionan resultados contradictorios … recibieron una dosis alta (entre 400 y 800 mg/día) de fluconazol en el embarazo durante tres meses o más"
+    },
+    {
+      "texto": "No usar salvo que sea claramente necesario [24]",
+      "fuente": 24,
+      "cita": "No debe utilizarse fluconazol durante el embarazo, a las dosis habituales y en tratamientos a corto plazo, a menos que sea claramente necesario"
+    },
+    {
+      "texto": "Los datos en embarazadas no muestran malformaciones; daño del cartílago en animales [25]",
+      "fuente": 25,
+      "cita": "no muestran toxicidad malformativa ni feto-neonatal a causa del ciprofloxacino … En animales juveniles y prenatales expuestos a quinolonas se han observado efectos sobre el cartílago inmaduro"
+    },
+    {
+      "texto": "Preferible evitarlo, por precaución [25]",
+      "fuente": 25,
+      "cita": "Como medida de precaución, es preferible evitar el uso del ciprofloxacino durante el embarazo."
+    },
+    {
+      "texto": "El tramadol prolongado puede causar abstinencia en el recién nacido [30]",
+      "fuente": 30,
+      "cita": "El uso crónico durante el embarazo puede dar lugar a síndrome de abstinencia neonatal."
+    },
+    {
+      "texto": "Si vomita seguido y no retiene la comida, orina poco o se marea, debe consultar cuanto antes [32]",
+      "fuente": 32,
+      "cita": "cannot keep food down, tell your midwife or doctor, or contact the hospital as soon as possible … symptoms include feeling thirsty, tired, dizzy or lightheaded, not peeing very much"
+    },
+    {
+      "texto": "Fiebre, escalofrío o dolor en la espalda bajo las costillas apuntan al riñón: valoración urgente [35]",
+      "fuente": 35,
+      "cita": "Ask for an urgent GP appointment or get help from NHS 111 if: You think you or your child may have a kidney infection and: have a very high temperature, or feel hot, cold or shivery … in the back, just under the ribs … you are pregnant"
+    },
+    {
+      "texto": "NICE sugiere considerar labetalol; si no es adecuado, nifedipino, y si tampoco, metildopa, según el tratamiento previo y los efectos adversos [36]",
+      "fuente": 36,
+      "cita": "Consider labetalol to treat chronic hypertension in pregnant women. Consider nifedipine for women in whom labetalol is not suitable, or methyldopa if both labetalol and nifedipine are not suitable. Base the choice on any pre-existing treatment, side-effect profiles"
+    },
+    {
+      "texto": "El labetalol no se usa si hay asma [37]",
+      "fuente": 37,
+      "cita": "Los betabloqueantes no selectivos no deben utilizarse en pacientes con asma o historia de obstrucción de las vías respiratorias"
+    },
+    {
+      "texto": "Con 160/110 mmHg o más va a urgencias: NICE la maneja como hipertensión grave, con ingreso, en su tabla de hipertensión gestacional [36]",
+      "fuente": 36,
+      "cita": "Management of pregnancy with gestational hypertension Management Hypertension: Severe hypertension: Admission to hospital Do not routinely admit to hospital Admit, but if BP falls below 160/110 mmHg, then manage as for hypertension"
+    },
+    {
+      "texto": "El antitiroideo no se suspende ni se cambia por cuenta propia: se avisa apenas se sepa del embarazo [39]",
+      "fuente": 39,
+      "cita": "Do not stop or change your thyroid medicine on your own. Contact your healthcare team as soon as you know you are pregnant"
+    },
+    {
+      "texto": "El riesgo de anomalías es pequeño, mayor con metimazol que con propiltiouracilo [40]",
+      "fuente": 40,
+      "cita": "ATD therapy carries a small risk of congenital anomalies which is higher for CMZ/MMI than for PTU"
+    },
+    {
+      "texto": "Antes de la semana 16 la ATA prefiere propiltiouracilo, y el equipo decide si conviene el cambio [39]",
+      "fuente": 39,
+      "cita": "It is also preferred before 16 weeks of pregnancy. If you take methimazole when you find out you are pregnant, your healthcare team may switch you to PTU."
+    },
+    {
+      "texto": "Sin buen control, la enfermedad puede causar preeclampsia, parto prematuro o pérdida del embarazo [39]",
+      "fuente": 39,
+      "cita": "Untreated or poorly controlled Graves’ disease can increase the risk of complications, including: Losing the pregnancy. High blood pressure during pregnancy, including preeclampsia. Giving birth too early"
+    },
+    {
+      "texto": "Las malformaciones mayores fueron 2,5 % con levetiracetam, 3,1 % con lamotrigina, 5,4 % con carbamazepina, 6,2 % con fenobarbital, 6,3 % con fenitoína y 9,9 % con valproato [42]",
+      "fuente": 42,
+      "cita": "for valproate (9.9%; … for phenytoin (6.3%; … for phenobarbital (6.2%; … for carbamazepine (5.4%; … for lamotrigine (3.1%; … for levetiracetam (2.5%;"
+    },
+    {
+      "texto": "La lamotrigina baja en sangre durante el embarazo y pueden volver las crisis: se mide antes, durante y después [43]",
+      "fuente": 43,
+      "cita": "decreased lamotrigine plasma levels during pregnancy with a potential risk of loss of seizure control … should be monitored before, during, and after pregnancy"
+    },
+    {
+      "texto": "Con un ISRS en el último mes puede aumentar la hemorragia posparto [8]",
+      "fuente": 8,
+      "cita": "un mayor riesgo (menos del doble) de hemorragia posparto tras la exposición a ISRS/IRSN en el mes previo al parto"
+    },
+    {
+      "texto": "al recién nacido se le vigila por un posible síndrome de adaptación [44]",
+      "fuente": 44,
+      "cita": "neonatal adaptation syndrome in the baby with most TCAs, SSRIs and (S)NRIs, in particular paroxetine and venlafaxine"
+    },
+    {
+      "texto": "En una crisis también se dan corticoides orales: el beneficio supera el riesgo [5]",
+      "fuente": 5,
+      "cita": "Offer oral corticosteroids during pregnancy if needed to treat exacerbations of asthma. Advise that the benefits of treatment with oral corticosteroids outweigh the risks."
+    },
+    {
+      "texto": "Si el inhalador de rescate no alivia, urgencias o línea 123 [46]",
+      "fuente": 46,
+      "cita": "Call 999 if: You or someone else is having an asthma attack and: start to feel worse at any time do not feel better after taking the maximum dose using an asthma reliever inhaler"
+    },
+    {
+      "texto": "Acetaminofén [50]",
+      "fuente": 50,
+      "cita": "Acetaminophen is a good choice for analgesia, and fever reduction in nursing mothers."
+    },
+    {
+      "texto": "ibuprofeno, de las opciones preferidas [51]",
+      "fuente": 51,
+      "cita": "ibuprofen is a preferred choice as an analgesic or anti-inflammatory agent in nursing mothers"
+    },
+    {
+      "texto": "Evitar codeína [52]",
+      "fuente": 52,
+      "cita": "other agents are preferred over codeine or to avoid codeine completely during breastfeeding"
+    },
+    {
+      "texto": "tramadol [53]",
+      "fuente": 53,
+      "cita": "The US Food and Drug Administration and the manufacturer recommend against the use of tramadol during breastfeeding."
+    },
+    {
+      "texto": "si son inevitables, 2 a 3 días a dosis baja y con vigilancia, sobre todo en recién nacidos [52] [53]",
+      "fuente": 52,
+      "cita": "Newborn infants seem to be particularly sensitive … limit maternal intake of oral codeine to 2 to 3 days at a low dosage with close infant monitoring"
+    },
+    {
+      "texto": "si son inevitables, 2 a 3 días a dosis baja y con vigilancia, sobre todo en recién nacidos [52] [53]",
+      "fuente": 53,
+      "cita": "Newborn infants seem to be particularly sensitive … limit maternal intake of oral tramadol to 2 to 3 days at a low dosage with close infant monitoring"
+    },
+    {
+      "texto": "NICE no anima a amamantar mientras se toma [44]",
+      "fuente": 44,
+      "cita": "Encourage women with a mental health problem to breastfeed, unless they are taking carbamazepine, clozapine or lithium"
+    },
+    {
+      "texto": "LactMed no lo ve como contraindicación absoluta en bebés sanos a término, sobre todo mayores de 2 meses y sin otros fármacos [62]",
+      "fuente": 62,
+      "cita": "most sources do not consider it an absolute contraindication in healthy-full-term infants, especially in infants over 2 months of age and during lithium monotherapy"
+    },
+    {
+      "texto": "Hay riesgo de toxicidad en recién nacidos, en prematuros o si hay deshidratación [62]",
+      "fuente": 62,
+      "cita": "lithium in milk can adversely affect the infant acutely when its elimination is impaired, as in dehydration or in newborn or premature infants"
+    },
+    {
+      "texto": "Puede llegar a la leche en cantidad alta, con posibles efectos en el corazón y la tiroides del bebé [63]",
+      "fuente": 63,
+      "cita": "are somewhat unpredictable, but can be high during breastfeeding … In addition to possible cardiac effects, these compounds contain a large amount of iodine which may be released during metabolism. Thyroid dysfunction was reported in one breastfed infant."
+    },
+    {
+      "texto": "isotretinoína [12], acitretina [13]",
+      "fuente": 12,
+      "cita": "está contraindicado el uso de isotretinoína por las madres lactantes"
+    },
+    {
+      "texto": "acitretina [13], micofenolato",
+      "fuente": 13,
+      "cita": "Las pacientes no deben dar el pecho durante el tratamiento con Acitretina IFC"
+    },
+    {
+      "texto": "micofenolato [14], leflunomida",
+      "fuente": 14,
+      "cita": "El ácido micofenólico está contraindicado en mujeres durante el periodo de lactancia"
+    },
+    {
+      "texto": "leflunomida [16], talidomida",
+      "fuente": 16,
+      "cita": "las mujeres en periodo de lactancia, no deben recibir tratamiento con leflunomida"
+    },
+    {
+      "texto": "talidomida [17], semaglutida",
+      "fuente": 17,
+      "cita": "debe interrumpirse la lactancia durante el tratamiento con talidomida"
+    },
+    {
+      "texto": "semaglutida [27] y ergotamina",
+      "fuente": 27,
+      "cita": "semaglutida no se debe utilizar durante la lactancia"
+    },
+    {
+      "texto": "ergotamina [64]",
+      "fuente": 64,
+      "cita": "Cafergot está contraindicado en madres lactantes"
+    },
+    {
+      "texto": "La ficha contraindica la doxiciclina [23]",
+      "fuente": 23,
+      "cita": "Doxiciclina está contraindicada durante la lactancia"
+    },
+    {
+      "texto": "el metotrexato [15]",
+      "fuente": 15,
+      "cita": "el tratamiento está contraindicado durante el período de lactancia"
+    },
+    {
+      "texto": "LactMed acepta la doxiciclina en cursos cortos [65]",
+      "fuente": 65,
+      "cita": "there is not likely to be harm in short-term use of doxycycline during lactation"
+    },
+    {
+      "texto": "el metotrexato semanal a dosis baja [66]",
+      "fuente": 66,
+      "cita": "(25 mg per week or less), are an acceptable alternative during breastfeeding"
+    },
+    {
+      "texto": "isotretinoína [12], acitretina [67]",
+      "fuente": 12,
+      "cita": "Si una mujer tratada con isotretinoína se queda embarazada, se interrumpirá inmediatamente el tratamiento"
+    },
+    {
+      "texto": "acitretina [67]",
+      "fuente": 67,
+      "cita": "deje de tomar el medicamento inmediatamente y consulte a su médico"
+    },
+    {
+      "texto": "talidomida [17] y misoprostol",
+      "fuente": 17,
+      "cita": "Si una mujer tratada con talidomida se queda embarazada, se debe interrumpir el tratamiento de manera inmediata"
+    },
+    {
+      "texto": "misoprostol [18]",
+      "fuente": 18,
+      "cita": "Si se sospecha un embarazo, se debe interrumpir el tratamiento de inmediato"
+    },
+    {
+      "texto": "También el topiramato para migraña [11]",
+      "fuente": 11,
+      "cita": "In the prevention of migraine and as treatment for weight management, topiramate is contraindicated during pregnancy. Topiramate must be discontinued if the patient becomes pregnant"
+    },
+    {
+      "texto": "está contraindicado en el embarazo cuando no se usa para cáncer [15]",
+      "fuente": 15,
+      "cita": "El metotrexato está contraindicado durante el embarazo en indicaciones no oncológicas"
+    },
+    {
+      "texto": "IECA y ARA-II: no esperan a la próxima cita; se interrumpen al confirmar el embarazo y se cambian por un tratamiento alternativo [20]",
+      "fuente": 20,
+      "cita": "Cuando se confirme el embarazo, el tratamiento con los inhibidores de la ECA debe interrumpirse inmediatamente y, si es apropiado, deberá iniciarse un tratamiento alternativo."
+    },
+    {
+      "texto": "se avisa al médico de inmediato y se sigue tomando hasta la valoración [68]",
+      "fuente": 68,
+      "cita": "debe informar a su médico inmediatamente. Sin embargo, siga tomando micofenolato hasta que vea a su médico."
+    },
+    {
+      "texto": "En epilepsia, el antiepiléptico no se corta de golpe: una convulsión puede tener consecuencias graves para la mujer y el feto [6]",
+      "fuente": 6,
+      "cita": "En mujeres que reciben tratamiento para la epilepsia, debe evitarse una interrupción repentina de la terapia con FAE dado que esto puede provocar convulsiones que podrían tener consecuencias graves para la mujer y el feto"
+    },
+    {
+      "texto": "La paroxetina no se interrumpe bruscamente [8]",
+      "fuente": 8,
+      "cita": "Se debe evitar la interrupción brusca del tratamiento durante el embarazo"
+    },
+    {
+      "texto": "el especialista valora retirarlo en unas 4 semanas, cambiarlo o seguir, por el riesgo de recaída [44]",
+      "fuente": 44,
+      "cita": "If a woman taking lithium becomes pregnant, consider stopping the drug gradually over 4 weeks if she is well. … there is a risk of relapse … switching gradually to an antipsychotic … continuing with lithium if she is at high risk of relapse"
+    },
+    {
+      "texto": "La warfarina no se deja sin reemplazo: la ficha recomienda heparina, sobre todo en el primer trimestre [19]",
+      "fuente": 19,
+      "cita": "En caso de terapia anticoagulante imprescindible, se recomienda el uso de heparina, especialmente durante el primer trimestre, ya que ésta no atraviesa la placenta."
+    },
+    {
+      "texto": "Con una válvula cardíaca mecánica el plan es individual y del equipo especialista [69]",
+      "fuente": 69,
+      "cita": "involve women with mechanical heart valves in multidisciplinary discussion of plans for anticoagulation … they will need individualised anticoagulation depending on their current treatment"
+    },
+    {
+      "texto": "con heparina hubo más trombosis de la válvula [70]",
+      "fuente": 70,
+      "cita": "warfarin was more effective in prevention valve thrombosis in the first trimester than heparin (OR: 14.58;"
+    },
+    {
+      "texto": "Con los psicofármacos de riesgo conocido, suspender después de confirmado el embarazo puede no eliminar el riesgo de malformación [44]",
+      "fuente": 44,
+      "cita": "has taken psychotropic medication with known teratogenic risk at any time in the first trimester … explain that stopping or switching the medication after pregnancy is confirmed may not remove the risk of fetal malformations"
+    },
+    {
+      "texto": "Puede haber un aumento pequeño del riesgo de malformaciones, que no está claro [20]",
+      "fuente": 20,
+      "cita": "no ha sido concluyente; sin embargo, no puede excluirse un pequeño aumento del riesgo"
+    },
+    {
+      "texto": "No debe suspenderlo a menos que su médico se lo indique [72]",
+      "fuente": 72,
+      "cita": "Por ningún motivo suspenda su tratamiento con ácido valproico o sus derivados, a menos que su médico se lo indique."
+    },
+    {
+      "texto": "si no responde el mismo día, a urgencias [73]",
+      "fuente": 73,
+      "cita": "yellowing of your skin or the whites of your eyes, called jaundice dull pain in your abdomen constant sore throat fever If you don’t hear back from your doctor the same day, you should go to the nearest emergency r"
+    },
+    {
+      "texto": "se interrumpen al confirmar el embarazo y se cambian por un tratamiento alternativo [20][36]",
+      "fuente": 36,
+      "cita": "Stop antihypertensive treatment in women taking ACE inhibitors or ARBs if they become pregnant"
+    },
+    {
+      "texto": "Leflunomida: se avisa al médico de inmediato, para valorar el lavado que la elimina [16]",
+      "fuente": 16,
+      "cita": "debe avisar al médico inmediatamente"
+    }
+  ],
+  "discrepancias": [
+    "POR CONFIRMAR (Karla). Metotrexato: «no se toma la siguiente dosis sin hablar ese mismo día con el médico» es una inferencia a partir de la contraindicación en el embarazo [15]; ninguna fuente leída lo dice con esas palabras. El prospecto pide no usarlo en el embarazo y consultar.",
+    "POR CONFIRMAR (Karla). Umbral 160/110 mmHg para ir a urgencias: NICE NG133 [36] lo usa como hipertensión grave con ingreso en la tabla 1 (hipertensión gestacional). En la hipertensión crónica, que es la del caso, NICE usa esa cifra para decidir el momento del parto, no para el ingreso. «Va a urgencias» es la traducción a la farmacia.",
+    "POR CONFIRMAR (Karla). Válvula mecánica: la página dice que el plan es individual y del equipo especialista [69] y no recomienda un anticoagulante. El metaanálisis [70] halló más trombosis con heparina en el primer trimestre (7 estudios prospectivos, hasta 2016) y sus autores se inclinan por la warfarina; la ficha [19] recomienda heparina sin mencionar la válvula. La guía ESC 2025 (PMID 40878294) no se pudo leer. NG121 trata sobre todo del parto.",
+    "POR CONFIRMAR (Karla). Señales de alarma: vómito [32], riñón [35] y crisis de asma [46] salen del NHS (Reino Unido). El NHS remite a 999 o al médico de cabecera; aquí se tradujo a urgencias o línea 123.",
+    "Litio en lactancia: NICE CG192 [44] no anima a amamantar mientras se toma; LactMed [62] no lo considera contraindicación absoluta en bebés sanos a término, sobre todo mayores de 2 meses y en monoterapia. La página cuenta las dos y deja la decisión al especialista.",
+    "Metotrexato y doxiciclina en lactancia: las fichas [15] [23] los contraindican; LactMed acepta el metotrexato hasta 25 mg por semana [66] y la doxiciclina en cursos cortos [65]. Se cuentan las dos posturas.",
+    "Amiodarona en lactancia: LactMed [63] dice que los niveles son impredecibles y pueden ser altos, y que algunos autores aceptan amamantar con control cardíaco y tiroideo. El publicado la ponía como contraindicada. Se escribió «solo con especialista».",
+    "Hipertiroidismo: la ATA [39] prefiere propiltiouracilo antes de la semana 16 y dice que el equipo puede hacer el cambio desde metimazol, o incluso suspender el antitiroideo en algunas mujeres con dosis baja y buen control; el metaanálisis [40] dice que cambiar durante el embarazo no pareció reducir el riesgo de anomalías. La página sigue a la ATA y no cuenta el dato del metaanálisis.",
+    "Hipotiroidismo: las cifras de 25 % y 50 % salen del resumen oficial de la ATA [38]. La guía completa 2026, abierta en eScholarship (escholarship.org/uc/item/0pw091c0), da las mismas; no se cita porque ese sitio rechaza al verificador (error 403).",
+    "Acetaminofén: el Invima (2025) [21] y la EMA [29] lo mantienen como opción; los CDC (sep-2026) [2] aconsejan considerar evitarlo por precaución y la FDA inició un cambio de etiqueta en sep-2025. El estudio de hermanos de 2026 [71] no halló asociación. Se escribió la postura del Invima y la EMA, y se contó la de los CDC.",
+    "AINE: la FDA [3] pide a la gestante no usarlos desde la semana 20 salvo indicación médica, y a quien formula limitarlos entre 20 y 30 y evitarlos después de la 30. El Invima [21] pide máxima precaución entre 20 y 30 y a la vez los contraindica desde la 29. La tabla une las dos: desde la 20 no, salvo indicación; desde la 29, contraindicados.",
+    "Fluconazol: la misma ficha [24] dice que hasta 150 mg acumulados no se ve aumento general de anomalías, cita un estudio con un pequeño aumento de anomalías musculoesqueléticas y un metaanálisis con 1,8 a 2 veces más malformaciones cardíacas, y llama contradictorios a los estudios del corazón. Se resumió como «contradictorios».",
+    "Ciprofloxacino: la ficha [25] no halla malformaciones en los datos disponibles pero prefiere evitarlo; un metaanálisis (PMID 30738954) tampoco halló más malformaciones. Se siguió la ficha. Vale para ciprofloxacino, no para todas las quinolonas.",
+    "Hipertensión: NICE [36] «sugiere considerar» labetalol, nifedipino y metildopa en ese orden, y reconoce que no hubo evidencia suficiente para preferir uno. No se comprobó la disponibilidad de labetalol oral en Colombia; la ficha citada sobre asma [37] es del inyectable.",
+    "IECA en el primer trimestre: la ficha técnica [20] dice que la evidencia no es concluyente y no excluye un aumento pequeño; NICE [36] habla de mayor riesgo de anomalías y un metaanálisis de 2021 (PMID 33779043) halla OR 1,82. Coinciden en suspender al confirmar el embarazo. El caso usa la redacción de la ficha.",
+    "Metformina: NICE NG3 [4] la acepta como complemento o alternativa a la insulina; la guía Endocrine Society/ESE 2025 [45] sugiere no agregarla de rutina en diabetes tipo 2 ya con insulina. Se cuentan las dos.",
+    "Ácido fólico en epilepsia: AAN/AES/SMFM [41] dice al menos 0,4 mg; MHRA [43] ofrece 5 mg. Se cuentan las dos y se deja la dosis a quien formula.",
+    "Nitrofurantoína en lactancia: LactMed [57] pide otra opción en menores de 8 días o con déficit de G6PD; la ficha técnica [58] la evita en menores de 3 meses. Se cuentan las dos.",
+    "Enalapril en lactancia: NICE [36] y LactMed [55] lo aceptan; la ficha técnica [20] no lo recomienda en prematuros ni en las primeras semanas. Se cuentan las dos.",
+    "Loratadina: la ficha técnica española (Clarityne) la desaconseja por precaución en embarazo y lactancia; el metaanálisis [47] no halla más malformaciones y LactMed [59] la prefiere a dosis mínima. Se siguieron el metaanálisis y LactMed.",
+    "NICE CG192 es de 2014 con enmiendas hasta 2021: buena parte de sus recomendaciones sobre psicofármacos, incluidas las de litio en el embarazo, conserva la fecha de 2014. En el expediente figura con el año 2020.",
+    "Las fichas técnicas citadas son españolas (AEMPS), no las del Invima: conviene cotejar la información para prescribir colombiana."
+  ],
+  "cambios": [
+    "ERROR. Valproato: decía «Defectos del tubo neural, alteraciones cognitivas», período crítico «Primer trimestre», y «Evitar siempre que sea posible». La ficha no excluye el riesgo en ningún momento del embarazo y describe retrasos del desarrollo hasta en el 30-40 % [10].",
+    "ERROR. AINE: en la tabla del primer trimestre decía «AINE (especialmente 3.er trimestre)» y en la del tercero, cierre del ductus y hemorragia. No mencionaba la semana 20 ni el daño renal fetal [3] [21].",
+    "ERROR. Metotrexato: decía período crítico «Primer trimestre». La ficha lo contraindica en todo el embarazo en usos no oncológicos y pide anticoncepción 6 meses después [15].",
+    "ERROR. Pregunta sobre el embarazo descubierto con un fármaco de riesgo: decía «No suspender bruscamente sin consultar al médico» para cualquier fármaco. Isotretinoína [12], acitretina [67], talidomida [17] y misoprostol [18] se interrumpen de inmediato. Se separó lo que se detiene de lo que no.",
+    "ERROR. Categorías A-X: el texto sí decía que «la FDA reemplazó las categorías de letras por un formato narrativo (PLLR) en 2015», pero añadía que «siguen siendo una referencia útil», clasificaba con ellas y mandaba «Clasificar cada fármaco según categoría de riesgo». Se contradecía: sertralina C en una tabla y B en otra; metformina C y B. Se dejó solo la PLLR [1].",
+    "ERROR. Segundo trimestre: decía «Período de menor riesgo teratogénico. La mayoría de los fármacos de categoría B pueden utilizarse. Continuar evitando los de categoría D y X». Que el riesgo de malformación sea menor no es el error: el párrafo se apoyaba en las letras y no avisaba de los daños fetales de esa etapa (IECA [20], doxiciclina [23] y, desde la semana 20, AINE [3]). La tabla de contraindicados sí ponía IECA y tetraciclinas en el 2.º y 3.er trimestre. Se eliminó el párrafo.",
+    "FALTABA. No mencionaba topiramato [11], micofenolato [14], acitretina [13], leflunomida [16], misoprostol [18], fluconazol [24], trimetoprim-sulfametoxazol [34], semaglutida [27] ni dolutegravir [28].",
+    "FALTABA. Codeína [52], tramadol [53] y pseudoefedrina [60] en lactancia.",
+    "IMPRECISO. Nitrofurantoína: figuraba como opción solo en la tabla del primer trimestre y no advertía de evitarla cerca del término [33].",
+    "IMPRECISO. Hipertensión: ponía metildopa y labetalol en primera línea y nifedipino en segunda. NICE sugiere considerar labetalol, luego nifedipino y luego metildopa [36].",
+    "IMPRECISO. Levotiroxina: decía «aumentar dosis 30-50%» en el primer trimestre. La ATA 2026 habla de cerca de 25 % en la semana 12 y 50 % en la 20 [38].",
+    "IMPRECISO. Montelukast: estaba en «Fármacos a evitar», con «limitada experiencia». La guía dice no suspenderlo si hace falta para el control [5].",
+    "IMPRECISO. Ondansetrón: estaba en «Fármacos a evitar» por «datos contradictorios», y la metoclopramida entre los seguros de entrada. La guía acepta los dos como segunda línea [31].",
+    "IMPRECISO. Antihistamínicos de primera generación: la fila de alergia los ponía «a evitar» por «sedación», no por malformaciones, mientras la de náuseas recomendaba doxilamina, que es uno. Se quitó la advertencia; el metaanálisis no halló más malformaciones con antihistamínicos H1 [47].",
+    "IMPRECISO. Quinolonas: decía «Artropatía en animales (datos limitados en humanos)», «Todo el embarazo», en la tabla de contraindicados. La ficha del ciprofloxacino dice que es preferible evitarlo por precaución [25].",
+    "IMPRECISO. Carbamazepina: decía «Defectos del tubo neural (1%)» y ácido fólico 5 mg/día, sin la tasa global. Se puso la de malformaciones mayores, 5,4 % [42], y las dos dosis de ácido fólico [41] [43].",
+    "IMPRECISO. Lactancia: la warfarina figuraba como segura porque «no pasa a leche»; LactMed habla de riesgo bajo [56]. El litio figuraba como contraindicación relativa y la amiodarona como contraindicada; ahora cada uno lleva sus fuentes [44] [62] [63].",
+    "SIN FUENTE, no error. Warfarina: decía «Embriopatía warfarínica, hemorragia», «6-12 semanas; 3.er trimestre». Se cambió por lo que dice la ficha [19] y se agregó la válvula mecánica [69].",
+    "SE CONSERVÓ. IECA y ARA-II: decía «Suspender al planificar embarazo». Es correcto y se mantiene, con fuente [4].",
+    "CASO. Decía «No suspender el enalapril por su cuenta sin alternativa» y pedía consulta prioritaria: el enfoque era correcto, pero sin plazo. Se agregó el de NICE, 2 días hábiles [36], y la presión que lleva a urgencias. Se quitaron la dosis de metildopa (250 mg/8 h), «Embarazo sin complicaciones» y las letras de categoría. Se agregó el naproxeno.",
+    "ELIMINADO. Tabla de riesgos del tercer trimestre: ductus, hemorragia neonatal, depresión neonatal, hipoglucemia neonatal y bradicardia fetal. Pasaron al texto, con fuente, los AINE [21], los ISRS [8] [44] y los opioides [30]. No se conservaron, por falta de fuente leída, los antiagregantes, las sulfonilureas y los betabloqueantes.",
+    "ELIMINADO. De la lista de contraindicados en lactancia: quimioterapia y radiofármacos en general (sin fuente leída). Siguen el yodo 131 [61] y la ergotamina [64].",
+    "ELIMINADO. Tabla de factores que determinan el paso a la leche (peso molecular, unión a proteínas, pKa): no tenía fuente.",
+    "ELIMINADO. Opciones de lactancia que se dejaron fuera por espacio o por falta de fuente leída: amoxicilina, cefalosporinas, macrólidos, cetirizina, paroxetina, metildopa, labetalol, nifedipino, insulina, metformina, salbutamol, corticoides inhalados y heparina. Su ausencia en la página no significa que se desaconsejen.",
+    "ELIMINADO. La lista de seis principios generales (primer trimestre, dosis mínima, fármacos con experiencia de uso, evitar combinaciones, balance y fuentes al día): lo esencial quedó en el primer párrafo.",
+    "ELIMINADO. Otras menciones que no se conservaron: hidroclorotiazida, glibenclamida por su nombre, fluoxetina, lorazepam y las plantas ruda, ajenjo, poleo y regaliz.",
+    "ELIMINADO. Los dos videos recomendados (no tenían enlace), la conclusión, la lista de chequeo, el aviso médico y los artículos relacionados de dosis pediátrica y farmacocinética. También el enlace al curso de Endocrinología; se mantiene el de Farmacología clínica.",
+    "ELIMINADO. Las seis referencias (libros de 2015 a 2021 y dos estudios de uso de medicamentos de 2004 y 2011): solo una estaba citada en el texto. Se reemplazaron por fuentes que se pueden abrir."
+  ]
+}

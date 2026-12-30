@@ -1,0 +1,95 @@
+{
+  "ok": true,
+  "data": {
+    "id": "edutin-123",
+    "variante": "edutin",
+    "dondeSeEstudia": "proveedor",
+    "proveedor": {
+      "clave": "edutin",
+      "nombre": "Edutin Academy",
+      "imparte": "Edutin Academy",
+      "accion": "Ir al curso en Edutin",
+      "enlace": "https://edutin.com/sh-21034"
+    },
+    "url": "/cursos/asistente-administrativo-21034",
+    "referencia": "asistente-administrativo-21034",
+    "titulo": "Asistente administrativo",
+    "resumen": "Curso de Asistente administrativo seleccionado para fortalecer competencias profesionales en Gestión Empresarial y Calidad.",
+    "descripcionHtml": null,
+    "objetivo": null,
+    "publico": null,
+    "requisitos": null,
+    "queAprenderas": [],
+    "categoria": "Gestión Empresarial y Calidad",
+    "area": "Empleabilidad",
+    "nivel": "Todos los niveles",
+    "idioma": "Español",
+    "modalidad": "A tu ritmo",
+    "duracionMinutos": null,
+    "duracionTexto": null,
+    "unidades": null,
+    "clases": null,
+    "portada": null,
+    "autoria": "Edutin Academy",
+    "institucion": "Edutin Academy",
+    "temario": [],
+    "precio": {
+      "tipo": "free_audit",
+      "verificado": false
+    },
+    "certificado": {
+      "estado": "pending_confirmation",
+      "emisor": "Edutin Academy",
+      "condiciones": null,
+      "horas": null,
+      "nota": "Las condiciones del certificado las define el proveedor. Consúltalas en su sitio antes de inscribirte."
+    },
+    "capacidades": {
+      "inscribirse": false,
+      "verTemario": false,
+      "comentarios": false,
+      "valoraciones": false,
+      "irAlProveedor": true
+    },
+    "valoraciones": null,
+    "valoracionesDelProveedor": null,
+    "guia": {
+      "tituloSeo": "Curso de asistente administrativo online",
+      "meta": "Curso en español de Edutin Academy para asistentes administrativos, con la guía de Edvanta sobre el trabajo administrativo en salud.",
+      "porQue": "El trabajo administrativo sostiene la operación de una IPS, un laboratorio o una droguería: agendas, archivo, correspondencia, facturación y atención telefónica. Hacerlo con orden y buena comunicación reduce errores y mejora la experiencia de pacientes y clientes.",
+      "aplicaciones": [
+        "Organizar el archivo físico y digital con un sistema claro.",
+        "Atender llamadas y correos con un protocolo de servicio.",
+        "Llevar agendas y recordatorios para el equipo."
+      ],
+      "paraQuien": [
+        "Personal administrativo de organizaciones de salud",
+        "Personas que buscan su primer empleo administrativo"
+      ],
+      "complementa": [
+        [
+          "Curso gratis: Servicio al Cliente",
+          "/curso-de-servicio-al-cliente"
+        ],
+        [
+          "Artículo: cursos de Excel para profesionales de la salud",
+          "/articulos/cursos-de-excel-para-profesionales-de-la-salud"
+        ],
+        [
+          "Curso gratis: Comunicación Asertiva",
+          "/curso-de-comunicacion-asertiva"
+        ]
+      ],
+      "preguntas": [
+        [
+          "¿Qué herramientas debe dominar un asistente administrativo?",
+          "Ofimática, en especial Excel, correo, agendas y el sistema de gestión de la organización."
+        ],
+        [
+          "¿Sirve para trabajar en salud?",
+          "Sí, aunque cada institución tiene sus propios procesos de facturación y archivo."
+        ]
+      ]
+    }
+  }
+}

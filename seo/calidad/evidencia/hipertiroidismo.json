@@ -1,0 +1,597 @@
+{
+  "slug": "hipertiroidismo",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "guia",
+      "anio": 2023,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations"
+    },
+    {
+      "id": 2,
+      "tipo": "guia",
+      "anio": 2018,
+      "organismo": "ETA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30283735/"
+    },
+    {
+      "id": 3,
+      "tipo": "guia",
+      "anio": 2022,
+      "organismo": "ATA/ETA",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9807259/"
+    },
+    {
+      "id": 4,
+      "tipo": "guia",
+      "anio": 2026,
+      "organismo": "ETA/BTA/SfE",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13506520/"
+    },
+    {
+      "id": 5,
+      "tipo": "ficha-tecnica",
+      "anio": 2020,
+      "organismo": "AEMPS",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/84928/FT_84928.html"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hyperthyroidism"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/graves-disease"
+    },
+    {
+      "id": 8,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/hyperthyroidism/"
+    },
+    {
+      "id": 9,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/radioactive-iodine/"
+    },
+    {
+      "id": 10,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NLM",
+      "url": "https://medlineplus.gov/ency/article/000400.htm"
+    },
+    {
+      "id": 11,
+      "tipo": "agencia",
+      "anio": 2017,
+      "organismo": "NLM",
+      "url": "https://medlineplus.gov/druginfo/meds/a682465.html"
+    },
+    {
+      "id": 12,
+      "tipo": "agencia",
+      "anio": 2017,
+      "organismo": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/pregnancy-thyroid-disease"
+    },
+    {
+      "id": 13,
+      "tipo": "revision",
+      "anio": 2026,
+      "organismo": "Case Rep Womens Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13542375/"
+    },
+    {
+      "id": 14,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NLM",
+      "url": "https://medlineplus.gov/ency/article/000356.htm"
+    },
+    {
+      "id": 15,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "CDC",
+      "url": "https://www.cdc.gov/heart-disease/about/heart-attack.html"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "El hipertiroidismo es el exceso de hormona tiroidea: la tiroides produce más de la que necesitas [6].",
+      "fuente": 6,
+      "cita": "is when the thyroid gland makes more thyroid hormones than your body needs"
+    },
+    {
+      "texto": "La causa más común es la enfermedad de Graves [6].",
+      "fuente": 6,
+      "cita": "Graves' disease, the most common cause of hyperthyroidism, is an autoimmune disorder"
+    },
+    {
+      "texto": "Se trata con medicamentos, yodo radiactivo o cirugía [6].",
+      "fuente": 6,
+      "cita": "Hyperthyroidism is usually treated with medicines, radioiodine therapy, or thyroid surgery"
+    },
+    {
+      "texto": "Si tomas metimazol o propiltiouracilo y te da fiebre o dolor de garganta, no tomes ninguna dosis más y ve hoy mismo a urgencias [8][5].",
+      "fuente": 8,
+      "cita": "If you develop a fever or severe sore throat while taking this medication, you should seek medical care immediately to get a complete blood count (CBC) checked and not take any more doses of the medication until you are cleared by your doctor to restart the medication"
+    },
+    {
+      "texto": "Si tomas metimazol o propiltiouracilo y te da fiebre o dolor de garganta, no tomes ninguna dosis más y ve hoy mismo a urgencias [8][5].",
+      "fuente": 5,
+      "cita": "Se han comunicado agranulocitosis entre el 0,3 y el 0,6% de los casos, y se debe informar al paciente sobre sus síntomas (estomatitis, faringitis, fiebre) antes de iniciar el tratamiento"
+    },
+    {
+      "texto": "Con hipertiroidismo, la fiebre alta con confusión, agitación o el corazón desbocado es una emergencia: línea 123 [10].",
+      "fuente": 10,
+      "cita": "Agitation Change in alertness (consciousness) Confusion Diarrhea Increased temperature Pounding heart (tachycardia) Restlessness Shaking Sweating … A thyroid storm is a medical emergency. It is life threatening"
+    },
+    {
+      "texto": "La hipófisis baja la TSH para pedirle que pare, pero la tiroides no obedece [8].",
+      "fuente": 8,
+      "cita": "the conditions that cause hyperthyroidism do not respond to (listen to) the TSH signal and continue to make (keep making) too much thyroid hormone"
+    },
+    {
+      "texto": "Sin tratamiento puede causar arritmias, coágulos, falla del corazón y huesos frágiles [6].",
+      "fuente": 6,
+      "cita": "an irregular heartbeat that can lead to blood clots, stroke, heart failure, and other heart-related problems … thinning bones, osteoporosis"
+    },
+    {
+      "texto": "Enfermedad de Graves: unos anticuerpos estimulan toda la tiroides [8].",
+      "fuente": 8,
+      "cita": "It is an autoimmune thyroid condition caused by antibodies that stimulate all the cells in the thyroid gland to make too much thyroid hormone"
+    },
+    {
+      "texto": "Nódulos tóxicos: uno o varios nódulos producen hormona de más [6].",
+      "fuente": 6,
+      "cita": "one or more nodules may become overactive and produce too much thyroid hormone"
+    },
+    {
+      "texto": "Tiroiditis: la glándula inflamada suelta la hormona guardada. Suele pasar sola en semanas o meses, y a veces deja hipotiroidismo [8].",
+      "fuente": 8,
+      "cita": "Hyperthyroidism due to thyroiditis is usually self-limited, meaning that it goes away on its own after a few weeks to months … In some cases, hypothyroidism (underactive thyroid) can occur after the hyperthyroidism stage of thyroiditis"
+    },
+    {
+      "texto": "Demasiada levotiroxina [6].",
+      "fuente": 6,
+      "cita": "Some people who take thyroid hormone medicine for hypothyroidism may take too much"
+    },
+    {
+      "texto": "Exceso de yodo: suplementos, algunos jarabes y medicinas para el corazón [6].",
+      "fuente": 6,
+      "cita": "Some cough syrups and medicines, including some heart medicines, may contain a lot of iodine"
+    },
+    {
+      "texto": "Avisa que tienes hipertiroidismo antes de un examen con contraste yodado [4].",
+      "fuente": 4,
+      "cita": "exposure to iodine-containing contrast agents"
+    },
+    {
+      "texto": "Bajar de peso aunque comas igual o más [6].",
+      "fuente": 6,
+      "cita": "weight loss despite an increased appetite"
+    },
+    {
+      "texto": "Corazón rápido o irregular [6].",
+      "fuente": 6,
+      "cita": "rapid or irregular heartbeat nervousness"
+    },
+    {
+      "texto": "Nervios, irritabilidad, mal sueño y cansancio [6].",
+      "fuente": 6,
+      "cita": "nervousness, irritability, trouble sleeping, fatigue"
+    },
+    {
+      "texto": "Temblor en las manos, debilidad, sudor y calor [6].",
+      "fuente": 6,
+      "cita": "shaky hands, muscle weakness sweating or trouble tolerating heat"
+    },
+    {
+      "texto": "Reglas más escasas o menos frecuentes [8].",
+      "fuente": 8,
+      "cita": "changes in menstrual periods, often lighter and/or less frequent"
+    },
+    {
+      "texto": "Ir más veces al baño y cuello más grueso [6].",
+      "fuente": 6,
+      "cita": "frequent bowel movements an enlargement in the neck, called a goiter"
+    },
+    {
+      "texto": "En personas mayores se puede confundir con depresión o demencia [6].",
+      "fuente": 6,
+      "cita": "In older adults, hyperthyroidism is sometimes mistaken for depression or dementia"
+    },
+    {
+      "texto": "Se confirma con sangre: la TSH sale baja y la T4 o la T3 salen altas [8].",
+      "fuente": 8,
+      "cita": "Lab test results in hyperthyroidism usually show high T4 and/or T3 and low TSH"
+    },
+    {
+      "texto": "Después se busca la causa. Los anticuerpos contra el receptor de TSH (TRAb) confirman Graves; si salen negativos, se puede hacer una gammagrafía [1].",
+      "fuente": 1,
+      "cita": "measuring TSH receptor antibodies (TRAbs) to confirm Graves' disease considering technetium scanning of the thyroid gland if TRAbs are negative"
+    },
+    {
+      "texto": "Avisa antes si estás o puedes estar embarazada, o si lactas: se usa otro examen [7].",
+      "fuente": 7,
+      "cita": "Your doctor may order this test if radioactive iodine uptake is not a good option for you, such as during pregnancy or breastfeeding"
+    },
+    {
+      "texto": "La ecografía se reserva para cuando se palpa un nódulo [1].",
+      "fuente": 1,
+      "cita": "Only consider ultrasound for adults with thyrotoxicosis if they have a palpable thyroid nodule"
+    },
+    {
+      "texto": "Mientras tanto, un betabloqueador puede aliviar el temblor y las palpitaciones en horas, pero no frena la producción de hormona [6].",
+      "fuente": 6,
+      "cita": "They can make you feel better within hours. Cons They don't stop thyroid hormone production"
+    },
+    {
+      "texto": "Avisa si tienes asma [5].",
+      "fuente": 5,
+      "cita": "propranolol u otros beta-bloqueantes (provocando broncoconstricción en hipertiroideos asmáticos o bronquíticos)"
+    },
+    {
+      "texto": "La tiroiditis no se trata con antitiroideos: basta con aliviar los síntomas mientras pasa [1][6].",
+      "fuente": 1,
+      "cita": "transient thyrotoxicosis without hyperthyroidism usually only needs supportive treatment (for example, beta-blockers)"
+    },
+    {
+      "texto": "La tiroiditis no se trata con antitiroideos: basta con aliviar los síntomas mientras pasa [1][6].",
+      "fuente": 6,
+      "cita": "are not used to treat hyperthyroidism caused by thyroiditis"
+    },
+    {
+      "texto": "Con antitiroideos se miden TSH, T4 y T3 cada 6 semanas hasta que la TSH se normalice, y luego la TSH cada 3 meses [1].",
+      "fuente": 1,
+      "cita": "TSH, FT4 and FT3 every 6 weeks until their TSH is within the reference range, then TSH (with cascading) every 3 months until antithyroid drugs are stopped"
+    },
+    {
+      "texto": "Al suspenderlos se sigue vigilando: en las primeras 8 semanas, cada 3 meses durante un año y después una vez al año [1].",
+      "fuente": 1,
+      "cita": "TSH (with cascading) within 8 weeks of stopping the drug, then TSH (with cascading) every 3 months for a year, then TSH (with cascading) once a year"
+    },
+    {
+      "texto": "Fiebre, dolor de garganta o llagas en la boca con metimazol o propiltiouracilo: no tomes ninguna dosis más y ve a urgencias hoy para un hemograma [8][5].",
+      "fuente": 8,
+      "cita": "If you develop a fever or severe sore throat while taking this medication, you should seek medical care immediately to get a complete blood count (CBC) checked and not take any more doses of the medication until you are cleared by your doctor to restart the medication"
+    },
+    {
+      "texto": "Fiebre, dolor de garganta o llagas en la boca con metimazol o propiltiouracilo: no tomes ninguna dosis más y ve a urgencias hoy para un hemograma [8][5].",
+      "fuente": 5,
+      "cita": "Se han comunicado agranulocitosis entre el 0,3 y el 0,6% de los casos, y se debe informar al paciente sobre sus síntomas (estomatitis, faringitis, fiebre) antes de iniciar el tratamiento"
+    },
+    {
+      "texto": "No lo reinicies hasta que un médico, con ese resultado, te lo autorice [8].",
+      "fuente": 8,
+      "cita": "If you develop a fever or severe sore throat while taking this medication, you should seek medical care immediately to get a complete blood count (CBC) checked and not take any more doses of the medication until you are cleared by your doctor to restart the medication"
+    },
+    {
+      "texto": "Puede ser agranulocitosis, una caída grave de las defensas [8].",
+      "fuente": 8,
+      "cita": "this is called agranulocytosis and can become a life-threatening problem"
+    },
+    {
+      "texto": "Piel u ojos amarillos, orina oscura, heces muy claras o dolor en la parte alta derecha del abdomen con esos medicamentos: no tomes más dosis y llama de inmediato a tu médico, porque puede ser el hígado [12][11].",
+      "fuente": 12,
+      "cita": "Stop your antithyroid medicine and call your doctor right away if you develop any of these symptoms while taking antithyroid medicines: yellowing of your skin or the whites of your eyes, called jaundice dull pain in your abdomen constant sore throat fever"
+    },
+    {
+      "texto": "Piel u ojos amarillos, orina oscura, heces muy claras o dolor en la parte alta derecha del abdomen con esos medicamentos: no tomes más dosis y llama de inmediato a tu médico, porque puede ser el hígado [12][11].",
+      "fuente": 11,
+      "cita": "dark urine, pale or light colored stools, yellowing of the skin or eyes, or pain in the upper right part of the stomach"
+    },
+    {
+      "texto": "Si no te responden el mismo día, ve a urgencias [12].",
+      "fuente": 12,
+      "cita": "If you don't hear back from your doctor the same day, you should go to the nearest emergency room"
+    },
+    {
+      "texto": "Rasquiña sin nada más: llama a tu médico el mismo día [8].",
+      "fuente": 8,
+      "cita": "if you notice yellowing of your eyes or skin, itching, or dark urine you should contact your doctor immediately as you may need to stop the medication"
+    },
+    {
+      "texto": "Dolor fuerte y persistente en la boca del estómago: ve a urgencias. El metimazol puede causar pancreatitis y en ese caso se suspende [5].",
+      "fuente": 5,
+      "cita": "Existen notificaciones poscomercialización de pancreatitis aguda en pacientes tratados con tiamazol o su profármaco carbimazol. En caso de pancreatitis aguda, se debe interrumpir de forma inmediata la administración de tiamazol"
+    },
+    {
+      "texto": "Fiebre alta con confusión, agitación o corazón muy rápido: línea 123. Puede ser una tormenta tiroidea; no esperes a tener todos los síntomas [10].",
+      "fuente": 10,
+      "cita": "Symptoms are severe and may include any of the following: Agitation"
+    },
+    {
+      "texto": "Fiebre alta con confusión, agitación o corazón muy rápido: línea 123. Puede ser una tormenta tiroidea; no esperes a tener todos los síntomas [10].",
+      "fuente": 10,
+      "cita": "Call 911 or the local emergency number if you have hyperthyroidism and experience symptoms of a thyroid storm"
+    },
+    {
+      "texto": "Si tienes Graves y pierdes visión o empiezas a ver borroso, busca atención urgente: los ojos pueden estar en riesgo [3].",
+      "fuente": 3,
+      "cita": "Urgent referral is required when sight-threatening TED is suspected or confirmed"
+    },
+    {
+      "texto": "Tratar la fiebre en casa con acetaminofén mientras tomas un antitiroideo, sin hacerte el hemograma [8].",
+      "fuente": 8,
+      "cita": "If you develop a fever or severe sore throat while taking this medication, you should seek medical care immediately to get a complete blood count (CBC) checked and not take any more doses of the medication until you are cleared by your doctor to restart the medication"
+    },
+    {
+      "texto": "Dejar el medicamento cuando te sientes mejor. Los antitiroideos controlan la hormona solo mientras los tomas [8].",
+      "fuente": 8,
+      "cita": "They do not cause a permanent reduction in your thyroid hormone levels but keep the levels controlled while you are taking the medication"
+    },
+    {
+      "texto": "Tomar yodo o algas marinas: pueden causar o empeorar el hipertiroidismo [6].",
+      "fuente": 6,
+      "cita": "such as kelp, dulse, or other kinds of seaweed—may cause or worsen hyperthyroidism"
+    },
+    {
+      "texto": "Fumar con Graves: empeora la enfermedad de los ojos [7].",
+      "fuente": 7,
+      "cita": "Smoking makes GO worse. If you smoke or use other tobacco products, stop"
+    },
+    {
+      "texto": "No hay un tratamiento único que sea el mejor para todos [8].",
+      "fuente": 8,
+      "cita": "There is no single treatment that is best for all patients with hyperthyroidism"
+    },
+    {
+      "texto": "En Graves, la guía europea suele empezar con metimazol durante 12 a 18 meses [2].",
+      "fuente": 2,
+      "cita": "Patients with newly diagnosed Graves' hyperthyroidism are usually medically treated for 12-18 months with methimazole (MMI) as the preferred drug"
+    },
+    {
+      "texto": "La inglesa ofrece primero el yodo, salvo embarazo cercano, enfermedad activa de los ojos o sospecha de cáncer [1].",
+      "fuente": 1,
+      "cita": "Offer radioactive iodine as first-line definitive treatment for adults with Graves' disease … it is unsuitable (for example, there are concerns about compression, malignancy is suspected, they are pregnant or trying to become pregnant or father a child within the next 4 to 6 months, or they have active thyroid eye disease)"
+    },
+    {
+      "texto": "Si el medicamento tiene buenas probabilidades de lograr la remisión, deja elegir entre los dos [1].",
+      "fuente": 1,
+      "cita": "Offer a choice of antithyroid drugs (a 12- to 18-month course) or radioactive iodine"
+    },
+    {
+      "texto": "Frena la producción. Tarda semanas o meses en normalizar la hormona [6].",
+      "fuente": 6,
+      "cita": "may take several weeks or months for thyroid hormone levels to move into the normal range"
+    },
+    {
+      "texto": "La agranulocitosis es rara: entre 0,3 y 0,6 % de los casos, casi siempre en las primeras semanas, aunque puede aparecer meses después o al volver a empezarlo [5].",
+      "fuente": 5,
+      "cita": "Se han comunicado agranulocitosis entre el 0,3 y el 0,6% de los casos … Se suele producir durante las primeras semanas del tratamiento, pero también se puede manifestar varios meses después del inicio del tratamiento y tras su reintroducción"
+    },
+    {
+      "texto": "Puede causar daño grave del hígado, por eso no es la primera opción fuera de los primeros 3 meses del embarazo [11].",
+      "fuente": 11,
+      "cita": "Propylthiouracil may cause severe liver damage in adults and children … should only be given to people who cannot receive other treatments … during the first months (about 12 weeks) of pregnancy"
+    },
+    {
+      "texto": "Destruye las células que producen de más [8].",
+      "fuente": 8,
+      "cita": "works by destroying the thyroid cells that are making thyroid hormones"
+    },
+    {
+      "texto": "Casi todas las personas terminan con hipotiroidismo [6].",
+      "fuente": 6,
+      "cita": "Almost everyone who gets radioiodine therapy later develops hypothyroidism"
+    },
+    {
+      "texto": "No se usa en embarazo ni lactancia [6].",
+      "fuente": 6,
+      "cita": "Radioiodine therapy isn't used for women who are pregnant or breastfeeding"
+    },
+    {
+      "texto": "Tampoco con enfermedad de los ojos activa o grave: puede empeorarla [2][1].",
+      "fuente": 2,
+      "cita": "RAI is contraindicated in Graves' patients with active/severe orbitopathy"
+    },
+    {
+      "texto": "Tampoco con enfermedad de los ojos activa o grave: puede empeorarla [2][1].",
+      "fuente": 1,
+      "cita": "radioactive iodine may precipitate or worsen thyroid eye disease"
+    },
+    {
+      "texto": "Después se limita el contacto con otras personas por unas semanas, sobre todo con niños y embarazadas, y los hombres también aplazan la paternidad [9][1].",
+      "fuente": 9,
+      "cita": "Maximize distance from children and pregnant women"
+    },
+    {
+      "texto": "Después se limita el contacto con otras personas por unas semanas, sobre todo con niños y embarazadas, y los hombres también aplazan la paternidad [9][1].",
+      "fuente": 1,
+      "cita": "radioactive iodine means limited contact with other people for a few weeks and a need to delay pregnancy or fathering a child"
+    },
+    {
+      "texto": "Quita la tiroides o el nódulo. Sirve si hay compresión o sospecha de cáncer [1].",
+      "fuente": 1,
+      "cita": "there are concerns about compression, or thyroid malignancy is suspected"
+    },
+    {
+      "texto": "Sin tiroides, tomarás levotiroxina de por vida [6].",
+      "fuente": 6,
+      "cita": "If your whole thyroid is removed, you will need to take thyroid hormone medicine for life"
+    },
+    {
+      "texto": "Busca un cirujano con mucha experiencia en tiroides [2].",
+      "fuente": 2,
+      "cita": "Thyroidectomy should be performed by an experienced high-volume thyroid surgeon"
+    },
+    {
+      "texto": "Mientras tomes metimazol, usa un método anticonceptivo efectivo si puedes quedar embarazada [5].",
+      "fuente": 5,
+      "cita": "Las mujeres en edad fértil deben utilizar métodos anticonceptivos efectivos durante el tratamiento"
+    },
+    {
+      "texto": "Si quieres un embarazo, consúltalo antes: se suele cambiar a propiltiouracilo al planearlo y en los primeros 3 meses [2][13].",
+      "fuente": 2,
+      "cita": "Women treated with MMI should be switched to propylthiouracil when planning pregnancy and during the first trimester of pregnancy"
+    },
+    {
+      "texto": "Si quieres un embarazo, consúltalo antes: se suele cambiar a propiltiouracilo al planearlo y en los primeros 3 meses [2][13].",
+      "fuente": 13,
+      "cita": "Propylthiouracil (PTU) remains the first-line agent for the first trimester of pregnancy and preconception"
+    },
+    {
+      "texto": "Con los dos son raras las malformaciones, pero el riesgo es algo mayor con metimazol [12].",
+      "fuente": 12,
+      "cita": "slightly more likely to cause serious birth defects than PTU. Birth defects with either type of medicine are rare"
+    },
+    {
+      "texto": "Preocupa más en el primer trimestre y a dosis altas [5].",
+      "fuente": 5,
+      "cita": "se sospecha que el tiamazol causa malformaciones congénitas cuando se administra durante el embarazo, en particular en el primer trimestre y a dosis altas"
+    },
+    {
+      "texto": "El propiltiouracilo puede causar problemas graves del hígado en la embarazada [11].",
+      "fuente": 11,
+      "cita": "may cause severe liver problems in pregnant women"
+    },
+    {
+      "texto": "La excepción son las señales de alarma: con fiebre, dolor de garganta o piel amarilla no tomes más dosis y busca atención hoy mismo [12].",
+      "fuente": 12,
+      "cita": "Stop your antithyroid medicine and call your doctor right away if you develop any of these symptoms while taking antithyroid medicines: yellowing of your skin or the whites of your eyes, called jaundice dull pain in your abdomen constant sore throat fever"
+    },
+    {
+      "texto": "Sin tratar, el hipertiroidismo puede causar pérdida del embarazo, parto prematuro y preeclampsia [12].",
+      "fuente": 12,
+      "cita": "Untreated hyperthyroidism during pregnancy can lead to miscarriage premature birth low birthweight preeclampsia"
+    },
+    {
+      "texto": "Los controles de tiroides son cada 2 a 4 semanas en la primera mitad y luego cada 4 a 8 [13].",
+      "fuente": 13,
+      "cita": "TFTs should be monitored every 2–4 weeks during the first half of pregnancy and every 4–8 weeks after week 20"
+    },
+    {
+      "texto": "Si tuviste Graves y te trataron con yodo o cirugía, cuéntalo en el embarazo aunque hoy tomes levotiroxina: los anticuerpos pueden llegar al bebé [12].",
+      "fuente": 12,
+      "cita": "Tell your doctor if you've had surgery or radioactive iodine treatment for Graves' disease so he or she can check your TSI levels"
+    },
+    {
+      "texto": "Si tuviste Graves y te trataron con yodo o cirugía, cuéntalo en el embarazo aunque hoy tomes levotiroxina: los anticuerpos pueden llegar al bebé [12].",
+      "fuente": 12,
+      "cita": "TSI may travel to your baby's bloodstream"
+    },
+    {
+      "texto": "Después del yodo radiactivo, el embarazo se aplaza al menos 6 a 12 meses [9].",
+      "fuente": 9,
+      "cita": "Pregnancy should be delayed until at least 6 – 12 months after I-131 RAI treatment"
+    },
+    {
+      "texto": "Con metimazol se puede lactar si la dosis es baja [5].",
+      "fuente": 5,
+      "cita": "La lactancia es posible durante el tratamiento con tiamazol; sin embargo, solo se pueden usar dosis bajas"
+    },
+    {
+      "texto": "Más de 1 de cada 3 personas con Graves tiene síntomas en los ojos: ardor, hinchazón, ojos salidos, molestia con la luz o visión doble [7].",
+      "fuente": 7,
+      "cita": "More than 1 in 3 people with Graves' disease develop an eye disease called Graves' ophthalmopathy (GO) … bulging eyes gritty, irritated eyes puffy eyes light sensitivity pressure or pain in the eyes blurred or double vision"
+    },
+    {
+      "texto": "La mayoría de los casos son leves [7].",
+      "fuente": 7,
+      "cita": "Most cases of GO are mild. The following tips"
+    },
+    {
+      "texto": "La tormenta tiroidea es rara y muy grave: en los estudios mueren entre 8 y más de 30 de cada 100 personas [4].",
+      "fuente": 4,
+      "cita": "ranging from approximately 8% to over 30% in published series"
+    },
+    {
+      "texto": "La puede desencadenar una infección, una cirugía, el parto o un contraste yodado [4].",
+      "fuente": 4,
+      "cita": "Precipitating events are common and include infection, surgery, trauma, myocardial infarction, stroke, parturition, diabetic ketoacidosis, and exposure to iodine-containing contrast agents"
+    },
+    {
+      "texto": "Dejar el medicamento aumenta el riesgo [4].",
+      "fuente": 4,
+      "cita": "older age, long-standing or poorly controlled hyperthyroidism, and non-adherence to antithyroid therapy"
+    },
+    {
+      "texto": "Rara vez aparece una semana o más después del yodo radiactivo [10].",
+      "fuente": 10,
+      "cita": "Rarely, a thyroid storm can be caused by radioactive iodine therapy for Graves disease. This can occur even a week or more after treatment"
+    },
+    {
+      "texto": "Depende de la causa. En algunas personas con Graves mejora y el medicamento se puede suspender [8].",
+      "fuente": 8,
+      "cita": "In some patients, Graves' disease gets better while taking ATDs and these drugs can be stopped"
+    },
+    {
+      "texto": "Puede volver, y entonces se recomienda un tratamiento definitivo: yodo o cirugía [2][1].",
+      "fuente": 2,
+      "cita": "If a patient relapses after completing a course of ATD, definitive treatment is recommended"
+    },
+    {
+      "texto": "Puede volver, y entonces se recomienda un tratamiento definitivo: yodo o cirugía [2][1].",
+      "fuente": 1,
+      "cita": "Offer radioactive iodine as first-line definitive treatment for adults with Graves' disease … Offer total thyroidectomy as first-line definitive treatment for adults with Graves' disease"
+    },
+    {
+      "texto": "Los nódulos tóxicos no remiten con medicamentos [8].",
+      "fuente": 8,
+      "cita": "toxic nodules do not go into remission from treatment with ATDs"
+    },
+    {
+      "texto": "Se piden antes de empezar [1].",
+      "fuente": 1,
+      "cita": "Before starting antithyroid drugs for adults, children and young people with hyperthyroidism, check full blood count and liver function tests"
+    },
+    {
+      "texto": "Después, NICE recomienda repetirlos solo si hay síntomas sospechosos [1].",
+      "fuente": 1,
+      "cita": "Do not monitor full blood count and liver function for adults, children and young people taking antithyroid drugs for hyperthyroidism unless there is a clinical suspicion of agranulocytosis or liver dysfunction"
+    },
+    {
+      "texto": "La ficha técnica del tiamazol sí aconseja vigilar el hemograma y, en los primeros meses, el hígado [5].",
+      "fuente": 5,
+      "cita": "Se recomienda una monitorización estrecha del hemograma antes y después del inicio del tratamiento"
+    },
+    {
+      "texto": "La ficha técnica del tiamazol sí aconseja vigilar el hemograma y, en los primeros meses, el hígado [5].",
+      "fuente": 5,
+      "cita": "así como el control de estos parámetros durante los primeros meses de tratamiento"
+    },
+    {
+      "texto": "Puede pasar, porque el cuerpo deja de gastar energía de más [5].",
+      "fuente": 5,
+      "cita": "La reducción del aumento patológico del consumo de energía en el hipertiroidismo puede causar un aumento de peso durante el tratamiento"
+    },
+    {
+      "texto": "Latido muy rápido o irregular, mareo fuerte o desmayo [14]",
+      "fuente": 14,
+      "cita": "Go to an emergency room or call 911 or the local emergency number if you have: Change in consciousness Dizziness Rapid, irregular heartbeat"
+    },
+    {
+      "texto": "dolor en el pecho [15]: ve a urgencias",
+      "fuente": 15,
+      "cita": "Chest pain or discomfort. Most heart attacks involve discomfort in the center or left side of the chest"
+    }
+  ],
+  "discrepancias": [
+    "Ejercicio: se buscó una fuente para evitar el ejercicio intenso hasta controlar la hormona (PubMed, NIDDK, ATA, NHS, MedlinePlus, British Thyroid Foundation y el consenso de 2026) y no apareció. Mayo Clinic aconseja ejercicio regular después de acordar el tratamiento, sin hablar de intensidad. Karla decide si el consejo protector vuelve como criterio profesional.",
+    "Rasquiña sola con antitiroideos: la ATA dice llamar de inmediato porque puede hacer falta suspender. La página dice llamar el mismo día, sin suspender. Karla decide si basta para suspender.",
+    "Primera línea en Graves: NICE NG145 ofrece primero el yodo radiactivo, con excepciones, y deja elegir si la remisión es probable; ETA 2018 describe 12-18 meses de metimazol como lo usual. Se escribieron las dos. No se encontró una guía colombiana.",
+    "Hemograma e hígado durante el tratamiento: NICE dice no hacerlos de rutina; la ficha técnica del tiamazol (2020) recomienda vigilar de cerca el hemograma, y el hígado al inicio y en los primeros meses. Se cuentan las dos y se deja la decisión al médico.",
+    "Embarazo después del yodo: la ATA (folleto) dice 6 a 12 meses; NICE no lo usa si se planea un embarazo o ser padre en 4 a 6 meses. Se escribió 6 a 12.",
+    "Lactancia con metimazol: la ficha técnica admite dosis bajas, hasta 10 mg al día; el NIDDK, hasta 20 mg; MedlinePlus dice no usarlo. Se escribió «si la dosis es baja», sin cifra. Karla decide.",
+    "Lactancia antes del yodo: la ATA (folleto) dice suspenderla del todo al menos 6 semanas antes. La página solo dice que no se usa en la lactancia.",
+    "ATA 2026: sobre hipertiroidismo en el embarazo solo se cita lo que dice el editorial PMC13542375, encargado y sin revisión externa por pares. El verificador no abre la guía completa.",
+    "Tormenta tiroidea: se cambió la serie japonesa (11 % de 356 pacientes) por el rango del consenso europeo y británico de 2026.",
+    "Recurso «Lista de alimentos a evitar durante el tratamiento»: la página solo respalda evitar el exceso de yodo. No se cambió el nombre; Karla decide si la lista dice lo mismo.",
+    "Ojos: el NIDDK dice más de 1 de cada 3 personas con Graves; el consenso ATA/ETA 2022, hasta 40 %. Son compatibles.",
+    "La guía ETA 2018 y la ficha del tiamazol de 2020 siguen vigentes en sus páginas; no se encontró una edición más nueva de la ATA para hipertiroidismo en adultos después de 2016."
+  ]
+}

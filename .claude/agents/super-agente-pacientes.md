@@ -134,3 +134,7 @@ Una tarea queda terminada cuando cumple todo esto:
 - Hiciste commit en la rama, solo con tus archivos.
 
 Al final, reporta a Karla qué cambió, qué falta revisar, qué no pudiste verificar y cuál es el siguiente paso, con su responsable.
+
+## Normas en código
+
+Antes de entregar una página para pacientes, cumple `docs/pacientes/NORMAS-DE-CONTENIDO.md`. Las reglas viven en `src/lib/salud/normasPacientes.js` y las prueba `npx vitest run src/__tests__/normas-pacientes.test.jsx`. Si una regla se dispara, se corrige el texto, no la regla.

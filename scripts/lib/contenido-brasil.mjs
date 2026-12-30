@@ -16,6 +16,7 @@
  *  `idioma` y `alternos` para escribir lang, og:locale y hreflang.
  * ============================================================
  */
+import { AVISO_BRASIL } from '../../src/lib/salud/normasPacientes.js';
 import { BRASIL_ARTIGOS_SEMENTE, BRASIL_CURSOS, BRASIL_GUIAS } from '../../src/data/brasil.js';
 
 const esc = (t) => String(t ?? '')
@@ -70,7 +71,7 @@ export function rutasBrasil() {
         h1: i.titulo,
         tipo: 'WebPage',
         alternos: { 'es-CO': i.origem },
-        contenido: `<section><p><strong>${esc(i.categoria)}</strong> · ${esc(i.estado)}</p><h2>${tipo === 'cursos' ? 'Conteúdo planejado' : 'O que você encontrará'}</h2><ul>${lista.map((t) => `<li>${esc(t)}</li>`).join('')}</ul><h2>Para quem</h2><p>${esc(i.publico || i.paraQuem)}</p><p>A lista de interesse mede a demanda e avisa quando a edição brasileira estiver pronta. Nenhuma cobrança é feita nesta etapa.</p><p><a href="${esc(i.origem)}">Ver referência em espanhol</a> · <a href="/br/${tipo}">${tipo === 'cursos' ? 'Todos os cursos' : 'Todos os guias'}</a></p></section>`,
+        contenido: `<section><p><strong>${esc(i.categoria)}</strong> · ${esc(i.estado)}</p><h2>${tipo === 'cursos' ? 'Conteúdo planejado' : 'O que você encontrará'}</h2><ul>${lista.map((t) => `<li>${esc(t)}</li>`).join('')}</ul><h2>Para quem</h2><p>${esc(i.publico || i.paraQuem)}</p><p>A lista de interesse mede a demanda e avisa quando a edição brasileira estiver pronta. Nenhuma cobrança é feita nesta etapa.</p>${i.paraPacientes ? `<p>${esc(AVISO_BRASIL)}</p>` : ''}<p><a href="${esc(i.origem)}">Ver referência em espanhol</a> · <a href="/br/${tipo}">${tipo === 'cursos' ? 'Todos os cursos' : 'Todos os guias'}</a></p></section>`,
       });
     }
   }

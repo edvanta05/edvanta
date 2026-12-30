@@ -1,0 +1,227 @@
+{
+  "slug": "comunidad-salud-mental",
+  "modulo": "src/data/comunidadesCuradas/salud-mental.js",
+  "ruta": "/comunidades/salud-mental",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/000926.htm"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a697048.html"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a682053.html"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a691001.html"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a682412.html"
+    },
+    {
+      "id": 7,
+      "tipo": "ficha-tecnica",
+      "anio": 2024,
+      "organismo": "AEMPS",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/48932/FT_48932.html"
+    },
+    {
+      "id": 8,
+      "tipo": "agencia",
+      "anio": 2023,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/mental-health/conditions/post-partum-psychosis/"
+    },
+    {
+      "id": 9,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/stevens-johnson-syndrome/"
+    },
+    {
+      "id": 10,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "Ministerio de Salud y Protección Social de Colombia",
+      "url": "https://minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx"
+    },
+    {
+      "id": 11,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a698019.html"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Si ya te hiciste daño, o sientes que puedes hacerlo ya, llama al 123 o ve a urgencias [1]. Si piensas en quitarte la vida o en hacerte daño, llama ahora a la línea 106: es gratis, confidencial y atiende a toda hora [10]. No te quedes a solas: busca a alguien de confianza que te acompañe [1]. Si fue otra persona quien lo intentó, llama al 123 y no la dejes sola, ni siquiera después de pedir ayuda [2].",
+      "fuente": 1,
+      "cita": "If you have seriously harmed yourself – for example, by taking a drug overdose – or you feel that you may be about to harm yourself, call 999 for an ambulance or go straight to A&E"
+    },
+    {
+      "texto": "Si ya te hiciste daño, o sientes que puedes hacerlo ya, llama al 123 o ve a urgencias [1]. Si piensas en quitarte la vida o en hacerte daño, llama ahora a la línea 106: es gratis, confidencial y atiende a toda hora [10]. No te quedes a solas: busca a alguien de confianza que te acompañe [1]. Si fue otra persona quien lo intentó, llama al 123 y no la dejes sola, ni siquiera después de pedir ayuda [2].",
+      "fuente": 10,
+      "cita": "Llama a la 106 siempre que necesites apoyo emocional, estés en crisis, te sientas en riesgo … Es gratuita, confidencial y funciona 24/7"
+    },
+    {
+      "texto": "Si ya te hiciste daño, o sientes que puedes hacerlo ya, llama al 123 o ve a urgencias [1]. Si piensas en quitarte la vida o en hacerte daño, llama ahora a la línea 106: es gratis, confidencial y atiende a toda hora [10]. No te quedes a solas: busca a alguien de confianza que te acompañe [1]. Si fue otra persona quien lo intentó, llama al 123 y no la dejes sola, ni siquiera después de pedir ayuda [2].",
+      "fuente": 1,
+      "cita": "Talk to someone you trust Let family or friends know what's going on for you. They may be able to offer support and help keep you safe … be around other people"
+    },
+    {
+      "texto": "Si ya te hiciste daño, o sientes que puedes hacerlo ya, llama al 123 o ve a urgencias [1]. Si piensas en quitarte la vida o en hacerte daño, llama ahora a la línea 106: es gratis, confidencial y atiende a toda hora [10]. No te quedes a solas: busca a alguien de confianza que te acompañe [1]. Si fue otra persona quien lo intentó, llama al 123 y no la dejes sola, ni siquiera después de pedir ayuda [2].",
+      "fuente": 2,
+      "cita": "If someone you know has attempted suicide, call 911 or the local emergency number right away. DO NOT leave the person alone, even after you have called for help"
+    },
+    {
+      "texto": "Sientes el impulso de hacerle daño a otra persona, o ves u oyes cosas que los demás no perciben. También si llevas días casi sin dormir, con mucha energía, pensamientos muy rápidos y conductas arriesgadas [2].",
+      "fuente": 2,
+      "cita": "Seek help right away if you: Have symptoms of mania Feel the urge to hurt yourself or others … See or hear things that are not there"
+    },
+    {
+      "texto": "Sientes el impulso de hacerle daño a otra persona, o ves u oyes cosas que los demás no perciben. También si llevas días casi sin dormir, con mucha energía, pensamientos muy rápidos y conductas arriesgadas [2].",
+      "fuente": 2,
+      "cita": "high activity or energy (mania) … The manic phase may last from days to months … Little need for sleep … Lack of self-control and reckless behavior … racing thoughts"
+    },
+    {
+      "texto": "Tuviste un bebé hace días o semanas y hay confusión, ideas o miedos sin base, ves u oyes cosas que no están, o tienes una energía y una velocidad que no son normales en ti. Puede ser una psicosis posparto y se trata como emergencia. Quien la vive puede no darse cuenta: si eres su familia, pide ayuda tú [8].",
+      "fuente": 8,
+      "cita": "should be treated as a medical emergency … Symptoms usually start suddenly within the first 2 weeks after giving birth … More rarely, they can develop several weeks after the baby is born … hallucinations – hearing, seeing, smelling or feeling things that are not there delusions – suspicions, fears, thoughts or beliefs that are unlikely to be true mania – feeling very \"high\" or overactive, for example, talking and thinking too much or too quickly … feeling very confused … you may not realise you're ill. Your partner, family or friends may spot the signs and have to take action"
+    },
+    {
+      "texto": "Tomas un antidepresivo como la sertralina [3] o un antipsicótico como la clozapina [5] y tienes fiebre con sudor, confusión, músculos rígidos o corazón muy rápido, o convulsionas. Si es clozapina, ve también si tienes solo fiebre, dolor de garganta, dolor en el pecho o te falta el aire [5].",
+      "fuente": 3,
+      "cita": "call your doctor immediately: seizures … agitation, hallucinations, fever, sweating, confusion, fast heartbeat, shivering, severe muscle stiffness or twitching"
+    },
+    {
+      "texto": "Tomas un antidepresivo como la sertralina [3] o un antipsicótico como la clozapina [5] y tienes fiebre con sudor, confusión, músculos rígidos o corazón muy rápido, o convulsionas. Si es clozapina, ve también si tienes solo fiebre, dolor de garganta, dolor en el pecho o te falta el aire [5].",
+      "fuente": 5,
+      "cita": "Clozapine can cause severe or life-threatening decrease in the number of white blood cells in your blood … call your doctor immediately: extreme tiredness; weakness; fever, sore throat, chills, or other signs of flu or infection … If you experience a seizure, call your doctor immediately or get emergency medical treatment. Clozapine may cause serious or life-threatening heart inflammation or swelling … difficulty breathing or fast breathing; fever; chest pain"
+    },
+    {
+      "texto": "Tomas un antidepresivo como la sertralina [3] o un antipsicótico como la clozapina [5] y tienes fiebre con sudor, confusión, músculos rígidos o corazón muy rápido, o convulsionas. Si es clozapina, ve también si tienes solo fiebre, dolor de garganta, dolor en el pecho o te falta el aire [5].",
+      "fuente": 5,
+      "cita": "fever, sweating, confusion, fast or irregular heartbeat, or severe muscle stiffness"
+    },
+    {
+      "texto": "Tomas litio y el temblor empeora o pasa a otras partes del cuerpo, tienes vómito o diarrea, debilidad en los músculos, habla enredada, visión borrosa o confusión, caminas con torpeza, o convulsionas. Puede ser un exceso de litio: ve a urgencias y no tomes la siguiente dosis hasta que un médico te diga cómo seguir. Sin estas señales, no lo dejes por tu cuenta [7].",
+      "fuente": 7,
+      "cita": "la dosis se debería ir reduciendo de forma gradual durante un periodo de tiempo razonable para evitar el riesgo de recaída … reacciones adversas que parecen estar directamente relacionadas con los niveles séricos de litio … confusión delirio … Una agravación del temblor o su extensión hacia otras partes del cuerpo pueden indicar intoxicación por litio … es importante que tanto el paciente como los familiares puedan detectar signos de toxicidad de forma precoz e interrumpir el tratamiento y consultar con el médico inmediatamente en caso de que aparezcan … Los síntomas iniciales de intoxicación por litio son diarrea, vómitos, cansancio, debilidad muscular, falta de coordinación y disartria … visión borrosa … convulsiones tónico-clónicas generalizadas"
+    },
+    {
+      "texto": "Tomas lamotrigina, carbamazepina o valproato y te salen llagas en la boca o los ojos, o un brote que se extiende, pica o duele, se ampolla o se pela. Puede ser una reacción grave: ve a urgencias antes de la siguiente dosis. Con cualquier medicamento, también es de urgencias que se te cierre la garganta o te cueste respirar [9].",
+      "fuente": 9,
+      "cita": "You can also get blisters and sores: on your lips and in your mouth and throat … on your eyes … have a rash spreading across the body, or a circular rash that's darker in the middle and lighter around the outside, after having an infection or starting a new medicine have a rash and the skin is itchy or painful, red, swollen, blistered or peeling are wheezing have tightness in the chest or throat are having trouble breathing or talking … Medicines commonly linked to Stevens-Johnson syndrome allopurinol carbamazepine lamotrigine"
+    },
+    {
+      "texto": "Tomas valproato y la piel o los ojos se ponen amarillos, la orina sale oscura, tienes vómito o te duele fuerte el abdomen. Puede ser un daño del hígado o del páncreas: ve a urgencias antes de la siguiente dosis [6].",
+      "fuente": 6,
+      "cita": "Valproic acid may cause serious or life-threatening damage to the liver … call your doctor immediately: excessive tiredness, lack of energy, weakness, pain on the right side of your stomach, loss of appetite, nausea, vomiting,, dark urine, yellowing of your skin or the whites of your eyes … Valproic acid may cause serious or life-threatening damage to the pancreas … call your doctor immediately: ongoing pain that begins in the stomach area but may spread to the back"
+    },
+    {
+      "texto": "Tomas una benzodiacepina, como el lorazepam, y respiras lento, tienes un sueño extremo o no respondes. También si la dejaste de golpe y tiemblas, convulsionas o pierdes contacto con la realidad [4].",
+      "fuente": 4,
+      "cita": "Call your doctor immediately or seek emergency medical care if you experience: unusual dizziness, lightheadedness, extreme sleepiness, slowed or difficult breathing, or unresponsiveness … class of medications called benzodiazepines"
+    },
+    {
+      "texto": "Tomas una benzodiacepina, como el lorazepam, y respiras lento, tienes un sueño extremo o no respondes. También si la dejaste de golpe y tiemblas, convulsionas o pierdes contacto con la realidad [4].",
+      "fuente": 4,
+      "cita": "Do not stop taking this medication or take fewer doses without talking to your doctor … Call your doctor or get emergency medical treatment if you experience any of the following symptoms … seizures; shaking … or losing touch with reality"
+    },
+    {
+      "texto": "Estás en los primeros meses con un antidepresivo o te cambiaron la dosis, y notas más tristeza, ansiedad, agitación o impulsividad. El riesgo de que aparezcan ideas de suicidio es mayor antes de los 24 años [3].",
+      "fuente": 3,
+      "cita": "This increase was found in children, teenagers, and young adults (less than 24 years of age). The risk may be more likely with the first few months of treatment and when the dose is increased. Call your doctor right away … new or worsening depression … agitation; panic attacks; new or worsening anxiety … acting without thinking"
+    },
+    {
+      "texto": "La desesperanza o el miedo te superan, no puedes salir de la casa o no logras cuidarte [2].",
+      "fuente": 2,
+      "cita": "Feel hopeless, scared, or overwhelmed … Feel you cannot leave the house Are not able to care for yourself"
+    },
+    {
+      "texto": "Tomas lamotrigina, carbamazepina o valproato y te sale cualquier otro brote, aunque parezca leve: llama antes de la siguiente dosis [6][9]. No los dejes de golpe por tu cuenta: con el valproato, eso puede causar una convulsión grave [6].",
+      "fuente": 6,
+      "cita": "If you suddenly stop taking valproic acid, you may experience a severe, long-lasting and possibly life-threatening seizure … call your doctor immediately: unusual bruising or bleeding … rash, hives, peeling or blistering skin"
+    },
+    {
+      "texto": "Tomas lamotrigina, carbamazepina o valproato y te sale cualquier otro brote, aunque parezca leve: llama antes de la siguiente dosis [6][9]. No los dejes de golpe por tu cuenta: con el valproato, eso puede causar una convulsión grave [6].",
+      "fuente": 9,
+      "cita": "Medicines commonly linked to Stevens-Johnson syndrome allopurinol carbamazepine lamotrigine"
+    },
+    {
+      "texto": "Dejaste el antidepresivo de golpe y tienes mareo, náusea, hormigueo o irritabilidad. No lo suspendas sin hablar con quien te lo formuló [3].",
+      "fuente": 3,
+      "cita": "If you suddenly stop taking sertraline, you may experience withdrawal symptoms such as nausea … irritability, anxiety, confusion, dizziness … numbness or tingling in the arms, legs, hands, or feet"
+    },
+    {
+      "texto": "Tomas un antipsicótico, como la clozapina [5] o la quetiapina [11], y haces movimientos que no puedes controlar en la cara o el cuerpo. También si tomas quetiapina y tienes fiebre con dolor de garganta [11]. No lo dejes sin hablarlo [5].",
+      "fuente": 5,
+      "cita": "Do not stop taking clozapine without talking to your doctor. Your doctor will probably want to decrease your dose gradually … unusual movements of your face or body that you cannot control"
+    },
+    {
+      "texto": "Tomas un antipsicótico, como la clozapina [5] o la quetiapina [11], y haces movimientos que no puedes controlar en la cara o el cuerpo. También si tomas quetiapina y tienes fiebre con dolor de garganta [11]. No lo dejes sin hablarlo [5].",
+      "fuente": 11,
+      "cita": "uncontrollable movements of your arms, legs, tongue, face, or lips … sore throat, fever, chills, difficult or painful urination, or other signs of infection"
+    },
+    {
+      "texto": "Tomas más benzodiacepina de la formulada, o se te va a acabar. Puede crear dependencia y se baja poco a poco, con quien te trata [4].",
+      "fuente": 4,
+      "cita": "Lorazepam may be habit forming. Do not take a larger dose, take it more often, or for a longer time than your doctor tells you to … Your doctor probably will decrease your lorazepam dose gradually"
+    },
+    {
+      "texto": "Si ya te hiciste daño, o sientes que puedes hacerlo ya, llama al 123 o ve a urgencias [1]. Si piensas en hacerte daño o en quitarte la vida, eso va antes que la cita: llama ahora a la línea 106, gratis y a toda hora [10].",
+      "fuente": 10,
+      "cita": "Es gratuita, confidencial y funciona 24/7"
+    },
+    {
+      "texto": "Si ya te hiciste daño, o sientes que puedes hacerlo ya, llama al 123 o ve a urgencias [1]. Si piensas en hacerte daño o en quitarte la vida, eso va antes que la cita: llama ahora a la línea 106, gratis y a toda hora [10].",
+      "fuente": 1,
+      "cita": "If you have seriously harmed yourself – for example, by taking a drug overdose – or you feel that you may be about to harm yourself, call 999 for an ambulance or go straight to A&E"
+    },
+    {
+      "texto": "Tomas valproato y estás en embarazo, o crees que puedes estarlo: llama de inmediato, porque puede dañar al bebé, y no lo dejes por tu cuenta [6].",
+      "fuente": 6,
+      "cita": "If you become pregnant while taking valproic acid, call your doctor immediately. Valproic acid can harm the fetus"
+    }
+  ],
+  "discrepancias": [
+    "Quetiapina con movimientos involuntarios o fiebre con dolor de garganta: MedlinePlus dice llamar al médico de inmediato o ir a urgencias [11]. Quedó en «llama hoy». Con clozapina la fiebre va a urgencias, porque puede bajar las defensas de forma grave [5].",
+    "MedlinePlus pide ayuda de inmediato para toda su lista [2]. Tres señales quedaron en «llama hoy»: desesperanza o miedo que supera, no poder salir de la casa y no lograr cuidarse. Si traen ideas de hacerse daño, aplica la primera frase de urgencias. Karla decide si suben.",
+    "Fiebre con rigidez y confusión, y fiebre, dolor de garganta o dolor en el pecho con clozapina: MedlinePlus dice llamar al médico de inmediato [3][5]. Se pusieron en urgencias, porque la página de la clozapina describe la baja de defensas y el daño del corazón como graves o potencialmente mortales.",
+    "Valproato: MedlinePlus dice llamar al médico de inmediato [6]; la guía NICE CG185 (1.10.30, https://www.nice.org.uk/guidance/cg185/chapter/recommendations) dice buscar ayuda médica inmediata. Se puso en urgencias. La náusea sola, que también está en la lista de MedlinePlus, no se incluyó porque es frecuente.",
+    "Litio: la ficha de la AEMPS pide al paciente interrumpirlo y consultar de inmediato ante signos de toxicidad (4.9), y bajarlo poco a poco en los demás casos (4.2) [7]. La frase separa las dos situaciones. La ficha dice que un temblor leve de las manos es común los primeros días y que lo que indica intoxicación es que empeore o se extienda (4.8): por eso no dice «temblor nuevo». La confusión está en la lista de reacciones ligadas al nivel de litio (4.8), no en la de sobredosis (4.9).",
+    "Psicosis posparto: el NHS pide valoración urgente el mismo día y emergencias si hay peligro inmediato, y la llama emergencia médica [8]. Se puso en urgencias.",
+    "Lamotrigina y carbamazepina: MedlinePlus dice llamar al médico de inmediato ante cualquier brote o llagas en la boca o alrededor de los ojos, y no suspenderlas sin hablarlo, porque pueden aparecer convulsiones (https://medlineplus.gov/druginfo/meds/a695007.html y https://medlineplus.gov/druginfo/meds/a682237.html). El NHS manda a urgencias si el brote se extiende, pica, duele, se ampolla o se pela [9]. Por eso la frase dice «antes de la siguiente dosis» y no «no tomes más».",
+    "Brote con ampollas o llagas por valproato: MedlinePlus dice llamar al médico de inmediato. Se puso en urgencias, junto a lamotrigina y carbamazepina, por prudencia."
+  ]
+}

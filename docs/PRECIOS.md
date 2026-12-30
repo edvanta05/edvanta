@@ -18,7 +18,7 @@ El precio del nivel es lo que paga en Colombia quien compra al inscribirse o en 
 
 ## Descuento por país
 
-Lo decide el país que informa Cloudflare (`CF-IPCountry`). Si Cloudflare no lo informa, se cobra el precio de Colombia. El descuento baja el precio y también la lista de ese país, así que el «antes» sigue siendo un precio que de verdad se cobra allí.
+Lo decide el país de la IP de quien compra (`api/lib/pais-por-ip.js`, con una base de datos incluida en la API: la IP no se envía a terceros). Si no se sabe el país, se cobra el precio de Colombia. Hasta el 28-dic-2026 dependía de la cabecera `CF-IPCountry` de Cloudflare, que no llega a `api.edvanta.co` («solo DNS»): en producción nadie recibía el descuento ni veía el equivalente en su moneda. Si algún día la API pasa por el proxy de Cloudflare, hay que poner `CLOUDFLARE_PROXY=si`. El descuento baja el precio y también la lista de ese país, así que el «antes» sigue siendo un precio que de verdad se cobra allí.
 
 | Descuento | Países |
 |---|---|

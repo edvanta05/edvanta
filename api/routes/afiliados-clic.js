@@ -10,7 +10,7 @@
 import { Router } from 'express';
 import { clientIp, createRateLimiter } from '../lib/aula/security.js';
 import { registrarClic } from '../lib/afiliados.js';
-import { paisDeSolicitud } from '../lib/precio-certificado.js';
+import { paisDeSolicitud } from '../lib/pais-por-ip.js';
 
 export function crearRutaDeClics({ db, limite = createRateLimiter({ windowMs: 60_000, max: 40 }) }) {
   const router = Router();

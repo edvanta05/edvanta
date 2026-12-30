@@ -171,6 +171,17 @@ import { ProfessionalProvider } from './context/ProfessionalContext';
 import CartToast     from './components/CartToast';
 import PaymentStatus from './components/PaymentStatus';
 import PosicionAlNavegar from './components/PosicionAlNavegar';
+import { avisarRutaLista } from './lib/precargaDeFichas';
+
+/**
+ * Está dentro del mismo Suspense que las rutas: su efecto corre cuando la
+ * primera página ya pintó su contenido (no el HTML de respaldo). Desde ahí
+ * se pueden precargar otras cosas sin competir con ella.
+ */
+function RutaLista() {
+  useEffect(() => { avisarRutaLista(); }, []);
+  return null;
+}
 import AnalyticsConsent from './components/AnalyticsConsent';
 import RastreadorAnalitica from './components/RastreadorAnalitica';
 import AcademiaLinkModal from './components/AcademiaLinkModal';
@@ -224,6 +235,7 @@ export default function App() {
       <Suspense fallback={<RouteFallback />}>
       <EdvantaTheme>
       <PosicionAlNavegar />
+      <RutaLista />
       <Routes>
         {/* Marca principal: Edvanta */}
         <Route path="/" element={<BibliotecaHome />} />

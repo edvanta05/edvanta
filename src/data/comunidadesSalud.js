@@ -39,6 +39,9 @@
  * ============================================================
  */
 
+import { comunidadConCurado } from '../lib/enfermedades/texto.js';
+import { CURADAS_COMUNIDADES } from './comunidadesCuradas/index.js';
+import { REVISION_COMUNIDADES } from './revisionClinica.js';
 import { FST_COMMUNITY_URL, waLink } from '../config/links.js';
 
 const C = (slug, nombre) => ({ slug, ruta: `/comunidades/${slug}`, nombre });
@@ -1493,7 +1496,7 @@ export const COMUNIDADES = [
   const whatsapp = whatsappDe(c);
   // `entrar`: el grupo de WhatsApp si ya existe; si no, el chat con Karla.
   return {
-    ...c,
+    ...comunidadConCurado(c, CURADAS_COMUNIDADES[c.slug], REVISION_COMUNIDADES[c.slug]),
     ruta: `/comunidades/${c.slug}`,
     whatsapp,
     entrar: c.grupoWhatsapp || whatsapp,

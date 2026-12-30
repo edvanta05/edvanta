@@ -53,6 +53,7 @@ export default function Vida360Pro() {
       title: 'Vida 360 Pro | Plataforma profesional multidisciplinaria en salud tiroidea',
       description: 'Plataforma profesional para la atención integral de la salud tiroidea. Herramientas para endocrinólogos, farmacéuticos, nutricionistas y psicólogos. Workspace clínico, calculadoras, casos y formación.',
       canonical: 'https://edvanta.co/vida-360-pro',
+      robots: 'noindex,follow',
       image: 'https://edvanta.co/img/feliz-sin-tiroides-hero-v2.webp',
       keywords: ['salud tiroidea', 'plataforma profesional', 'endocrinología', 'farmacia clínica', 'nutrición tiroidea', 'psicología de la salud', 'workspace clínico', 'herramientas profesionales', 'Feliz Sin Tiroides'],
     });

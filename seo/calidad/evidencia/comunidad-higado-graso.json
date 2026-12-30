@@ -1,0 +1,139 @@
+{
+  "slug": "comunidad-higado-graso",
+  "modulo": "src/data/comunidadesCuradas/higado-graso.js",
+  "ruta": "/comunidades/higado-graso",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/000255.htm"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/cirrhosis/"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a681004.html"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a618008.html"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/003079.htm"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/003120.htm"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Vomitas sangre [1], o las heces salen con sangre [1] o muy oscuras o negras [2].",
+      "fuente": 1,
+      "cita": "Rectal bleeding, vomiting blood, or blood in the urine"
+    },
+    {
+      "texto": "Vomitas sangre [1], o las heces salen con sangre [1] o muy oscuras o negras [2].",
+      "fuente": 2,
+      "cita": "you're vomiting blood your poo is very dark or black"
+    },
+    {
+      "texto": "Estás confundido o menos alerta de lo normal [1], o el habla se enreda [2]. También si la piel o los ojos se ponen amarillos por primera vez, o el color aumenta rápido [1].",
+      "fuente": 2,
+      "cita": "you suddenly become confused or have slurred speech"
+    },
+    {
+      "texto": "Estás confundido o menos alerta de lo normal [1], o el habla se enreda [2]. También si la piel o los ojos se ponen amarillos por primera vez, o el color aumenta rápido [1].",
+      "fuente": 1,
+      "cita": "Confusion or a change in alertness, or it gets worse … Yellowing skin or eyes (jaundice) that is new or gets worse quickly"
+    },
+    {
+      "texto": "Si te dijeron que tienes cirrosis: fiebre, falta de aire, dolor de abdomen, diarrea, vómito más de una vez al día, o un abdomen hinchado que antes no tenías o que empeora de repente [1].",
+      "fuente": 1,
+      "cita": "Abdominal or chest pain Abdominal swelling or ascites that is new or suddenly becomes worse A fever (temperature greater than 101°F or 38.3°C) Diarrhea … Shortness of breath Vomiting more than once a day"
+    },
+    {
+      "texto": "Dolor de abdomen repentino y agudo, o el abdomen duro y que duele al tocarlo [6]. Si usas semaglutida: un dolor en la parte alta del abdomen que no se quita y puede pasar a la espalda, hinchazón de la cara o la garganta, dificultad para respirar o desmayo [4].",
+      "fuente": 6,
+      "cita": "Have sudden, sharp abdominal pain … Have tenderness in your belly, or your belly is rigid and hard to the touch"
+    },
+    {
+      "texto": "Dolor de abdomen repentino y agudo, o el abdomen duro y que duele al tocarlo [6]. Si usas semaglutida: un dolor en la parte alta del abdomen que no se quita y puede pasar a la espalda, hinchazón de la cara o la garganta, dificultad para respirar o desmayo [4].",
+      "fuente": 4,
+      "cita": "ongoing pain that begins in the upper left or middle of the stomach but may spread to the back, with or without vomiting rash; itching; fainting or dizziness; swelling of the eyes, face, mouth, tongue, or throat; or difficulty breathing or swallowing"
+    },
+    {
+      "texto": "Presión o apretón repentino en el pecho, dolor que pasa a la mandíbula o al brazo izquierdo, o molestia en el pecho con sudor, náuseas o falta de aire. La diabetes, el colesterol y la presión altos aumentan el riesgo de infarto [5].",
+      "fuente": 5,
+      "cita": "You have sudden crushing, squeezing, tightening, or pressure in your chest. Pain spreads (radiates) to your jaw, left arm, or between your shoulder blades. You have nausea, dizziness, sweating, a racing heart, or shortness of breath. … You have high cholesterol, high blood pressure, or diabetes."
+    },
+    {
+      "texto": "Tomaste más acetaminofén del indicado, aunque te sientas bien: no tomes más dosis [3].",
+      "fuente": 3,
+      "cita": "stop taking your medication and call your doctor right away if you think you have taken too much acetaminophen, even if you feel well."
+    },
+    {
+      "texto": "Tomaste más acetaminofén del indicado, aunque te sientas bien: no tomes más dosis [3].",
+      "fuente": 3,
+      "cita": "If someone takes more than the recommended dose of acetaminophen, get medical help immediately, even if the person does not have any symptoms."
+    },
+    {
+      "texto": "Se te hinchan el abdomen, las piernas, los tobillos o los pies [2].",
+      "fuente": 2,
+      "cita": "you have a swollen tummy, legs, ankles or feet"
+    },
+    {
+      "texto": "Te salen moretones con facilidad: puede ser señal de que el hígado trabaja peor [1].",
+      "fuente": 1,
+      "cita": "As liver function worsens, symptoms may include: … Easy bruising and abnormal bleeding"
+    },
+    {
+      "texto": "Tomas acetaminofén y la orina se ve oscura o las heces, pálidas: no tomes más dosis y llama de inmediato [3].",
+      "fuente": 3,
+      "cita": "If you experience any of the following symptoms, stop taking acetaminophen and call your doctor immediately or get emergency medical attention: … yellowing of the skin or whites of the eyes; upper belly pain; dark urine; pale stools"
+    },
+    {
+      "texto": "Bajas de peso y pierdes el apetito, con mucho cansancio o náuseas [1].",
+      "fuente": 1,
+      "cita": "Early symptoms include: Fatigue and loss of energy Poor appetite and weight loss Nausea or belly pain"
+    },
+    {
+      "texto": "Usas semaglutida y orinas menos o te cambia la visión: llama de inmediato [4].",
+      "fuente": 4,
+      "cita": "decreased urination; or swelling of legs, ankles, or feet vision changes"
+    },
+    {
+      "texto": "Dolor de abdomen que no mejora en 24 a 48 horas [6].",
+      "fuente": 6,
+      "cita": "Abdominal pain that does not improve in 24 to 48 hours"
+    }
+  ],
+  "discrepancias": [
+    "Piel u ojos amarillos, abdomen hinchado y falta de aire: en cirrosis, MedlinePlus manda a emergencias y el NHS pide una cita urgente el mismo día. Se escribió lo más estricto. Las piernas hinchadas solo las nombra el NHS y quedaron en «llama hoy».",
+    "Las señales [1] y [2] están escritas para personas con cirrosis. El hígado graso puede llegar a cirrosis sin dar síntomas (NIDDK), por eso el sangrado, la confusión y la piel amarilla se piden a toda persona del grupo. Fiebre y vómito repetido se dejaron solo para quien ya sabe que tiene cirrosis. El abdomen que se hincha es de urgencias si ya hay cirrosis y de «llama hoy» en los demás.",
+    "Moretones, cansancio y pérdida de peso: MedlinePlus dice consultar si aparecen síntomas de cirrosis, sin plazo. Aquí quedaron en «llama hoy».",
+    "Acetaminofén: MedlinePlus dice suspenderlo ante un exceso de dosis o ante orina oscura o heces pálidas, y la página lo dice. Con la semaglutida, su ficha pide llamar o ir a urgencias, pero no dice suspenderla; por eso la página no lo dice.",
+    "Diarrea con cirrosis: MedlinePlus la pone como urgencia. Los laxantes que se formulan en la cirrosis también la causan. Karla decide si se aclara."
+  ]
+}

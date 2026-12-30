@@ -189,6 +189,19 @@
 .pg .practi-tabla table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.5}
 .pg .practi-tabla th,.pg .practi-tabla td{padding:12px 14px 12px 0;border-bottom:1px solid #d9d7e6;text-align:left;vertical-align:top}
 .pg .practi-tabla tbody th{font-weight:600;width:46%}
+/* En el celular cada fila es un bloque: así no se esconde la última columna,
+   que es la que dice qué hacer. */
+@media (max-width:640px){
+  .pg .practi-tabla-filas thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .pg .practi-tabla-filas table,.pg .practi-tabla-filas tbody,.pg .practi-tabla-filas tr,.pg .practi-tabla-filas td{display:block}
+  .pg .practi-tabla-filas tr{padding:14px 0;border-bottom:1px solid #d9d7e6}
+  .pg .practi-tabla-filas td{padding:0;border:0}
+  .pg .practi-tabla-filas td:first-child{font-weight:600}
+  .pg .practi-tabla-filas td+td{margin-top:6px}
+  .pg .practi-tabla-filas td+td::before{content:attr(data-columna) ": ";font-weight:600}
+}
+.pg #fuentes .practi-fuentes{margin-top:18px}
+.pg .practi-enlace{text-decoration:underline;text-underline-offset:3px}
 .pg .practi-pregunta+.practi-pregunta{margin-top:26px}
 .pg .practi-fuentes{padding-left:1.3em;list-style:decimal;font-size:16px;line-height:1.6}
 .pg .practi-fuentes li+li{margin-top:10px}

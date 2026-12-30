@@ -1,0 +1,737 @@
+{
+  "slug": "anticoagulacion-manejo-farmaceutico",
+  "pagina": "seo/calidad/borradores/anticoagulacion-manejo-farmaceutico.md",
+  "ruta": "/articulos/anticoagulacion-manejo-farmaceutico",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "guia",
+      "anio": 2023,
+      "organismo": "ACC/AHA/ACCP/HRS",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11095842"
+    },
+    {
+      "id": 2,
+      "tipo": "guia",
+      "anio": 2026,
+      "organismo": "American College of Chest Physicians",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228259"
+    },
+    {
+      "id": 3,
+      "tipo": "guia",
+      "anio": 2026,
+      "organismo": "Neurocritical Care Society / SCCM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42786382"
+    },
+    {
+      "id": 4,
+      "tipo": "guia",
+      "anio": 2022,
+      "organismo": "American College of Chest Physicians",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35964704"
+    },
+    {
+      "id": 5,
+      "tipo": "revision-sistematica",
+      "anio": 2019,
+      "organismo": "Blood Advances",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30850385"
+    },
+    {
+      "id": 6,
+      "tipo": "revision-sistematica",
+      "anio": 2023,
+      "organismo": "JACC",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36328154"
+    },
+    {
+      "id": 7,
+      "tipo": "revision-sistematica",
+      "anio": 2016,
+      "organismo": "J Clin Pharm Ther",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27677651"
+    },
+    {
+      "id": 8,
+      "tipo": "ensayo",
+      "anio": 2022,
+      "organismo": "NEJM (INVICTUS)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36036525"
+    },
+    {
+      "id": 9,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "NHS Specialist Pharmacy Service",
+      "url": "https://www.sps.nhs.uk/medicines/warfarin/"
+    },
+    {
+      "id": 10,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "FDA",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/update-safety-andexxa"
+    },
+    {
+      "id": 11,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "DailyMed (Jantoven)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=19a69a72-ac5d-45d5-a94d-a5aaecbe4730"
+    },
+    {
+      "id": 12,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (Eliquis)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/11691002/FT_11691002.html"
+    },
+    {
+      "id": 13,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (Xarelto)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/08472018/FT_08472018.html"
+    },
+    {
+      "id": 14,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (Pradaxa)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/08442011/FT_08442011.html"
+    },
+    {
+      "id": 15,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (Lixiana)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/115993018/FT_115993018.html"
+    },
+    {
+      "id": 16,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (Beriplex)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/69890/FT_69890.html"
+    },
+    {
+      "id": 17,
+      "tipo": "cohorte",
+      "anio": 2017,
+      "organismo": "J Thromb Thrombolysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28417267"
+    },
+    {
+      "id": 18,
+      "tipo": "revision",
+      "anio": 2013,
+      "organismo": "J Thromb Thrombolysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23494486"
+    },
+    {
+      "id": 19,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (paracetamol)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/57131/FT_57131.html"
+    },
+    {
+      "id": 20,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "EMA",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ondexxya"
+    },
+    {
+      "id": 21,
+      "tipo": "ficha-tecnica",
+      "anio": 2015,
+      "organismo": "AEMPS (Konakion)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/27262/FT_27262.html"
+    },
+    {
+      "id": 22,
+      "tipo": "guia",
+      "anio": 2026,
+      "organismo": "UK Kidney Association",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13772389"
+    },
+    {
+      "id": 23,
+      "tipo": "guia",
+      "anio": 2023,
+      "organismo": "NICE NG232",
+      "url": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations"
+    },
+    {
+      "id": 24,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "NHS (anticoagulantes)",
+      "url": "https://www.nhs.uk/conditions/anticoagulants/side-effects/"
+    },
+    {
+      "id": 25,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS (ictus)",
+      "url": "https://www.nhs.uk/conditions/stroke/symptoms/"
+    },
+    {
+      "id": 26,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "CDC",
+      "url": "https://www.cdc.gov/blood-clots/about/index.html"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "la guía estadounidense recomienda un anticoagulante oral directo (ACOD) antes que warfarina [1]",
+      "fuente": 1,
+      "cita": "In patients with AF who do not have a history of moderate to severe rheumatic mitral stenosis or a mechanical heart valve … DOACs are recommended over warfarin to reduce the risk of mortality, stroke, systemic embolism, and ICH"
+    },
+    {
+      "texto": "añadir vitamina K a la suspensión temporal de la warfarina no mostró beneficio [5]",
+      "fuente": 5,
+      "cita": "patients on VKA therapy who have an INR between 4.5 and 10.0 without bleeding are not likely to benefit from vitamin K administration in addition to temporary VKA cessation"
+    },
+    {
+      "texto": "Menos mortalidad, ictus, embolia sistémica y hemorragia intracraneal que con warfarina [1]",
+      "fuente": 1,
+      "cita": "In patients with AF who do not have a history of moderate to severe rheumatic mitral stenosis or a mechanical heart valve … DOACs are recommended over warfarin to reduce the risk of mortality, stroke, systemic embolism, and ICH"
+    },
+    {
+      "texto": "Se recomienda sobre los ACOD, sin importar el puntaje CHA2DS2-VASc [1]",
+      "fuente": 1,
+      "cita": "In patients with rheumatic mitral stenosis or mitral stenosis of moderate or greater severity and history of AF, long-term anticoagulation with warfarin is recommended over DOACs, independent of the CHA2DS2-VASc score"
+    },
+    {
+      "texto": "Dabigatrán está contraindicado si la prótesis requiere anticoagulación [14]",
+      "fuente": 14,
+      "cita": "Prótesis valvulares cardíacas que requieran tratamiento anticoagulante"
+    },
+    {
+      "texto": "[14] y apixabán no se recomienda en prótesis valvulares [12]",
+      "fuente": 12,
+      "cita": "no se recomienda el uso de apixabán en este grupo de pacientes"
+    },
+    {
+      "texto": "Los ACOD no se recomiendan, en particular con triple positividad [12]",
+      "fuente": 12,
+      "cita": "No se recomienda el uso de anticoagulantes orales de acción directa (ACOD) incluyendo apixabán en pacientes con antecedentes de trombosis a los que se les haya diagnosticado síndrome antifosfolipídico. Particularmente en pacientes con triple positividad"
+    },
+    {
+      "texto": "un ensayo tuvo menos eventos cardiovasculares o muertes con el antagonista de la vitamina K que con rivaroxabán [8]",
+      "fuente": 8,
+      "cita": "vitamin K antagonist therapy led to a lower rate of a composite of cardiovascular events or death than rivaroxaban therapy, without a higher rate of bleeding"
+    },
+    {
+      "texto": "un metaanálisis halló más trombosis arterial con los ACOD [6]",
+      "fuente": 6,
+      "cita": "increased odds of subsequent arterial thrombotic events (OR: 5.43; 95% CI: 1.87-15.75"
+    },
+    {
+      "texto": "Entre 2 y 3 [1]",
+      "fuente": 1,
+      "cita": "a target INR between 2 and 3 is recommended"
+    },
+    {
+      "texto": "Trombosis venosa o embolia pulmonar | 2,5 (rango de 2,0 a 3,0) [11]",
+      "fuente": 11,
+      "cita": "Adjust the warfarin dose to maintain a target INR of 2.5 (INR range, 2.0 to 3.0) for all treatment durations"
+    },
+    {
+      "texto": "Válvula mecánica aórtica bivalva o Medtronic Hall, en ritmo sinusal y sin aurícula izquierda grande | 2,5 (rango de 2,0 a 3,0) [11]",
+      "fuente": 11,
+      "cita": "For patients with a bileaflet mechanical valve or a Medtronic Hall (Minneapolis, MN) tilting disk valve in the aortic position who are in sinus rhythm and without left atrial enlargement, therapy with warfarin to a target INR of 2.5 (range, 2.0 to 3.0) is recommended"
+    },
+    {
+      "texto": "Válvula mecánica mitral, bivalva o de disco basculante | 3,0 (rango de 2,5 a 3,5) [11]",
+      "fuente": 11,
+      "cita": "For patients with tilting disk valves and bileaflet mechanical valves in the mitral position, therapy with warfarin to a target INR of 3.0 (range, 2.5 to 3.5) is recommended"
+    },
+    {
+      "texto": "La meta de tiempo en rango terapéutico es 70 % o más [1]",
+      "fuente": 1,
+      "cita": "achievement of higher time in therapeutic range (eg, ≥70%)"
+    },
+    {
+      "texto": "si es menor del 65 %, si hubo dos INR mayores de 5 o uno mayor de 8 en los últimos 6 meses, o dos menores de 1,5 en ese periodo [9]",
+      "fuente": 9,
+      "cita": "two INR values higher than 5, or one INR value higher than 8, occur within the past 6 months two INR values less than 1.5 occur within the past 6 months time in therapeutic range (TTR) is less than 65%"
+    },
+    {
+      "texto": "Pregunta primero por dosis olvidadas o repetidas, medicamentos nuevos, alcohol, tabaco, cambios de dieta o de peso y enfermedades recientes [9]",
+      "fuente": 9,
+      "cita": "missed or inadvertent change in dose interacting medicines change in alcohol intake change in smoking status significant change in diet weight changes intercurrent illnesses"
+    },
+    {
+      "texto": "Seguir igual, ajustar una vez o cambiar la dosis de mantenimiento, según la causa [18]",
+      "fuente": 18,
+      "cita": "1) change the maintenance warfarin dose, 2) give a one-time dose adjustment, followed by resumption of the previous warfarin dose, or 3) continue the same warfarin dose with no adjustment"
+    },
+    {
+      "texto": "El puente con heparina de bajo peso molecular no se justifica en la mayoría [18]",
+      "fuente": 18,
+      "cita": "Bridging with low-molecular-weight heparin for a single subtherapeutic INR is not warranted for most patients"
+    },
+    {
+      "texto": "Suspender temporalmente; la vitamina K añadida no mostró beneficio [5]",
+      "fuente": 5,
+      "cita": "patients on VKA therapy who have an INR between 4.5 and 10.0 without bleeding are not likely to benefit from vitamin K administration in addition to temporary VKA cessation"
+    },
+    {
+      "texto": "Omitir 1 o 2 dosis y reducir la dosis de mantenimiento [9]",
+      "fuente": 9,
+      "cita": "INR between 5 to 8 with no bleeding omit 1 or 2 doses of warfarin reduce subsequent maintenance dose"
+    },
+    {
+      "texto": "Suspender, consultar el protocolo local sobre vitamina K y reiniciar con INR menor de 5 [9]",
+      "fuente": 9,
+      "cita": "stop warfarin refer to local anticoagulation guidelines on giving phytomenadione (vitamin K) restart warfarin when INR less than 5"
+    },
+    {
+      "texto": "Suspender y dar fitomenadiona; repetirla si el INR sigue muy alto a las 24 horas; reiniciar con INR menor de 5 [9]",
+      "fuente": 9,
+      "cita": "INR greater than 8 with no or minor bleeding … stop warfarin give phytomenadione (vitamin K) … repeat dose of phytomenadione (vitamin K) if INR still too high after 24 hours restart warfarin when INR less than 5"
+    },
+    {
+      "texto": "el metaanálisis no encontró beneficio de la vitamina K hasta 10 [5]",
+      "fuente": 5,
+      "cita": "patients on VKA therapy who have an INR between 4.5 and 10.0 without bleeding are not likely to benefit from vitamin K administration in addition to temporary VKA cessation"
+    },
+    {
+      "texto": "el servicio británico la usa desde 8 [9]",
+      "fuente": 9,
+      "cita": "INR greater than 8 with no or minor bleeding … stop warfarin give phytomenadione (vitamin K)"
+    },
+    {
+      "texto": "La vitamina K no se inyecta en el músculo de un paciente anticoagulado, y por vena se pasa lentamente [21]",
+      "fuente": 21,
+      "cita": "se administrará lentamente (al menos durante 30 segundos) por vía intravenosa … no debe ser administrado intramuscularmente a pacientes bajo tratamiento anticoagulante"
+    },
+    {
+      "texto": "Amiodarona, cotrimoxazol, fluconazol, metronidazol [11]",
+      "fuente": 11,
+      "cita": "Enzyme Inhibitors Inducers CYP2C9 amiodarone, capecitabine, cotrimoxazole, etravirine, fluconazole, fluvastatin, fluvoxamine, metronidazole"
+    },
+    {
+      "texto": "Carbamazepina, fenobarbital, rifampicina [11]",
+      "fuente": 11,
+      "cita": "aprepitant, bosentan, carbamazepine, phenobarbital, rifampin"
+    },
+    {
+      "texto": "Vigilar de cerca el INR al iniciarlos o suspenderlos [11]",
+      "fuente": 11,
+      "cita": "Closely monitor INR when starting or stopping any antibiotic or antifungal in patients taking"
+    },
+    {
+      "texto": "con warfarina se asociaron a más sangrado (razón de probabilidades de 1,83) [1]",
+      "fuente": 1,
+      "cita": "observational studies for warfarin drug interactions found that the concomitant use of … nonsteroidal anti-inflammatory drugs (OR, 1.83 [95% CI, 1.29–2.59])"
+    },
+    {
+      "texto": "Más de 2 g al día | Puede aumentar el efecto anticoagulante; controla el INR [19]",
+      "fuente": 19,
+      "cita": "La administración crónica de dosis de paracetamol superiores a 2 g/día con este tipo de productos, puede provocar un incremento del efecto anticoagulante"
+    },
+    {
+      "texto": "Hierba de San Juan, ginkgo | No empezarlas ni dejarlas sin consultar [11]",
+      "fuente": 11,
+      "cita": "Not take or discontinue any other drug, including salicylates (e.g., aspirin and topical analgesics), other over-the-counter drugs, and botanical (herbal) products except on advice of your physician … ginkgo, goldenseal, St. John's wort"
+    },
+    {
+      "texto": "La guía pide ajustar la dosis según la tendencia del INR [1]",
+      "fuente": 1,
+      "cita": "Drug interaction management based on concomitant therapy of CYP3A4 inhibitors/p-glycoprotein inhibitors Adjust dose based on INR trends"
+    },
+    {
+      "texto": "El control se hace de 3 a 5 días después de empezar el medicamento que interactúa [9]",
+      "fuente": 9,
+      "cita": "Patients who are prescribed a drug that may interact with warfarin should have an INR test performed after 3 to 5 days"
+    },
+    {
+      "texto": "En un estudio retrospectivo de 50 pacientes con cotrimoxazol o metronidazol, quienes recibieron una reducción preventiva necesitaron menos controles, sin diferencia global en los INR en rango [17]",
+      "fuente": 17,
+      "cita": "Fifty patients were assessed … the patients in the intervention group required fewer follow-up visits … There were no statistically significant differences for the overall rate of therapeutic INR values between groups"
+    },
+    {
+      "texto": "una cantidad estable de vitamina K, sin cambios bruscos en las verduras de hoja verde [11]",
+      "fuente": 11,
+      "cita": "Eat a normal, balanced diet to maintain a consistent intake of vitamin K. Avoid drastic changes in dietary habits, such as eating large amounts of leafy, green vegetables"
+    },
+    {
+      "texto": "A 2,5 mg cada 12 horas con al menos dos: 80 años o más, 60 kg o menos, creatinina de 1,5 mg/dL o más [12]",
+      "fuente": 12,
+      "cita": "2,5 mg administrados dos veces al día para pacientes con FANV y al menos dos de las siguientes características: edad ≥ 80 años, peso corporal ≤ 60 kg, o creatinina sérica ≥ 1,5 mg/dl"
+    },
+    {
+      "texto": "También con aclaramiento de 15 a 29 mL/min [12]",
+      "fuente": 12,
+      "cita": "los pacientes con insuficiencia renal grave (aclaramiento de creatinina de 15‑29 ml/min) … los pacientes deben recibir una dosis menor de apixabán, de 2,5 mg dos veces al día"
+    },
+    {
+      "texto": "la guía estadounidense [1] y la británica",
+      "fuente": 1,
+      "cita": "end-stage CKD (CrCl <15 mL/min) or are on dialysis, it might be reasonable to prescribe warfarin (INR 2.0–3.0) or an evidence-based dose of apixaban"
+    },
+    {
+      "texto": "y la británica [22] lo admiten como opción",
+      "fuente": 22,
+      "cita": "CKD stage 5 (eGFR < 15 ml/min/1.73 m2not on dialysis) 3.5.2 For NVAF thromboprophylaxis, we suggest offering either: Apixaban 2.5 mg twice daily"
+    },
+    {
+      "texto": "Menor de 15 mL/min o diálisis: la ficha europea no lo recomienda [12]",
+      "fuente": 12,
+      "cita": "En pacientes con aclaramiento de creatinina < 15 ml/min, o en pacientes sometidos a diálisis, no hay experiencia clínica y por tanto apixabán no está recomendado"
+    },
+    {
+      "texto": "A 15 mg al día con aclaramiento de 15 a 49 mL/min [13]",
+      "fuente": 13,
+      "cita": "(aclaramiento de creatinina de 15 a 29 ml/min) se recomiendan las siguientes pautas posológicas: Para la prevención del ictus y de la embolia sistémica en pacientes con fibrilación auricular no valvular, la dosis recomendada es de 15 mg una vez al día"
+    },
+    {
+      "texto": "Se toma con alimentos [13]",
+      "fuente": 13,
+      "cita": "Los comprimidos deben administrarse con alimentos"
+    },
+    {
+      "texto": "Menor de 15 mL/min, o con azoles sistémicos o inhibidores de la proteasa del VIH: no recomendado [13]",
+      "fuente": 13,
+      "cita": "tratamiento sistémico concomitante con antimicóticos azólicos (p. ej., ketoconazol, itraconazol, voriconazol y posaconazol) o inhibidores de la proteasa del VIH … No se recomienda su uso en pacientes con un aclaramiento de creatinina < 15 ml/min"
+    },
+    {
+      "texto": "A 110 mg cada 12 horas desde los 80 años o con verapamilo [14]",
+      "fuente": 14,
+      "cita": "Pacientes de 80 años de edad o mayores dosis diaria de 220 mg de dabigatrán etexilato administrados en una cápsula de 110 mg dos veces al día Pacientes que reciben verapamilo de forma concomitante"
+    },
+    {
+      "texto": "Valorarlo de 75 a 80 años, con 30 a 50 mL/min, gastritis, esofagitis, reflujo u otro riesgo de sangrado [14]",
+      "fuente": 14,
+      "cita": "Se debe considerar la reducción de la dosis Pacientes de 75‑80 años … Pacientes con insuficiencia renal moderada (ACr 30‑50 ml/min) Pacientes con gastritis, esofagitis o reflujo gastroesofágico Otros pacientes con mayor riesgo de hemorragia"
+    },
+    {
+      "texto": "Menor de 30 mL/min, o con ketoconazol sistémico, itraconazol, ciclosporina, dronedarona o glecaprevir/pibrentasvir: contraindicado [14]",
+      "fuente": 14,
+      "cita": "ketoconazol por vía sistémica, ciclosporina, itraconazol, dronedarona y la asociación en dosis fijas glecaprevir/pibrentasvir … El tratamiento con dabigatrán etexilato en pacientes con insuficiencia renal grave (ACr < 30 ml/min) está contraindicado"
+    },
+    {
+      "texto": "A 30 mg al día con aclaramiento de 15 a 50 mL/min, peso de 60 kg o menos, o ciclosporina, dronedarona, eritromicina o ketoconazol [15]",
+      "fuente": 15,
+      "cita": "la dosis recomendada es de 30 mg de edoxabán una vez al día en pacientes con uno o más de los siguientes factores clínicos: Insuficiencia renal moderada o grave (aclaramiento de la creatinina 15-50 ml/min). Peso corporal bajo ≤ 60 kg. Uso concomitante de los siguientes inhibidores de la glucoproteína P (P-gp): ciclosporina, dronedarona, eritromicina o ketoconazol"
+    },
+    {
+      "texto": "Menor de 15 mL/min: no recomendado [15]",
+      "fuente": 15,
+      "cita": "No se recomienda el uso de edoxabán en pacientes con enfermedad renal terminal (ERT) (aclaramiento de creatinina < 15 ml/min)"
+    },
+    {
+      "texto": "Con aclaramiento alto, solo tras una evaluación minuciosa [15]",
+      "fuente": 15,
+      "cita": "un aclaramiento de creatinina elevado únicamente después de una evaluación minuciosa del riesgo de eventos tromboembólicos y de sangrado"
+    },
+    {
+      "texto": "la guía estadounidense lo contraindica por encima de 95 mL/min [1]",
+      "fuente": 1,
+      "cita": "DOAC CrCl (mL/min) >95 51–95 31–50 15–30 <15 or on dialysis … Edoxaban Contraindicated 60 mg once daily"
+    },
+    {
+      "texto": "La guía pide evitar dosis de ACOD sin respaldo, para prevenir trombosis y sangrados graves [1]",
+      "fuente": 1,
+      "cita": "nonevidence-based doses of DOACs should be avoided to minimize risks of preventable thromboembolism or major bleeding and to improve survival"
+    },
+    {
+      "texto": "pueden bajar los niveles del ACOD y aumentar el riesgo de ictus [1]",
+      "fuente": 1,
+      "cita": "strong CYP3A4 and/or p-glycoprotein inducers such as rifampin, phenytoin, phenobarbital, primidone, carbamazepine, or St. John’s wort may lower DOAC plasma levels and increase the risks of stroke or systemic embolism"
+    },
+    {
+      "texto": "Apixabán no se recomienda con inhibidores potentes de CYP3A4 y de la glucoproteína P por vía sistémica, según su ficha europea [12]",
+      "fuente": 12,
+      "cita": "No se recomienda el uso de apixabán en pacientes que reciben tratamiento sistémico concomitante con inhibidores potentes del CYP3A4 y de la P‑gp"
+    },
+    {
+      "texto": "«cubrir» con heparina no se recomienda [4]",
+      "fuente": 4,
+      "cita": "against the use of heparin bridging in patients with atrial fibrillation"
+    },
+    {
+      "texto": "La guía de 2023 lo clasifica como dañino, salvo en válvula mecánica o en ictus o ataque isquémico transitorio reciente, donde se individualiza [1]",
+      "fuente": 1,
+      "cita": "3: Harm B-R 6. … except in patients with mechanical valve or recent stroke or TIA, bridging anticoagulation with low-molecular-weight heparin should not be administered … in these scenarios, management should be individualized"
+    },
+    {
+      "texto": "Apixabán, aclaramiento mayor de 25 mL/min | 1 día | 2 días [1]",
+      "fuente": 1,
+      "cita": "Apixaban (CrCl >25 mL/min)* 1 d† 2 d"
+    },
+    {
+      "texto": "Rivaroxabán, aclaramiento mayor de 30 mL/min | 1 día | 2 días [1]",
+      "fuente": 1,
+      "cita": "Rivaroxaban (CrCl >30 mL/min) 1 d 2 d"
+    },
+    {
+      "texto": "Dabigatrán, aclaramiento mayor de 50 mL/min | 1 día | 2 días [1]",
+      "fuente": 1,
+      "cita": "Dabigatran (CrCl >50 mL/min) 1 d 2 d"
+    },
+    {
+      "texto": "Dabigatrán, aclaramiento de 30 a 50 mL/min | 2 días | 4 días [1]",
+      "fuente": 1,
+      "cita": "Dabigatran (CrCl 30–50 mL/min) 2 d 4 d"
+    },
+    {
+      "texto": "Edoxabán, aclaramiento mayor de 15 mL/min | 1 día | 2 días [1]",
+      "fuente": 1,
+      "cita": "Edoxaban (CrCl >15 mL/min) 1 d 2 d"
+    },
+    {
+      "texto": "5 días para un INR menor de 1,5 | 5 días [1]",
+      "fuente": 1,
+      "cita": "Warfarin 5 d for a target INR <1.5 2–3 d for a target INR <2 5 d"
+    },
+    {
+      "texto": "tampoco se toma el día de la cirugía [1]",
+      "fuente": 1,
+      "cita": "The drug is also not taken the day of surgery"
+    },
+    {
+      "texto": "Con un aclaramiento menor que el de la tabla hay pocos datos: se considera suspender de 1 a 3 días más [1]",
+      "fuente": 1,
+      "cita": "For patients on DOAC with creatinine clearance lower than the values in the table, few clinical data exist. Consider holding for an additional 1 to 3 days"
+    },
+    {
+      "texto": "Algunos procedimientos menores pueden hacerse sin suspender la warfarina: se pregunta antes [11]",
+      "fuente": 11,
+      "cita": "In patients undergoing minimally invasive procedures who must be anticoagulated … maintain the INR at the low end of the therapeutic range may safely allow for continued anticoagulation"
+    },
+    {
+      "texto": "Golpe en la cabeza, aunque la persona se sienta bien [23]",
+      "fuente": 23,
+      "cita": "should refer people who have sustained a head injury to a hospital emergency department if there are any of these risk factors … current anticoagulant or antiplatelet … have no other indications for a CT head scan, but are on anticoagulant treatment"
+    },
+    {
+      "texto": "Sangrado que no para, o por la nariz durante más de 10 minutos [24]",
+      "fuente": 24,
+      "cita": "prolonged nosebleeds (lasting longer than 10 minutes) … are unable to stop any bleeding"
+    },
+    {
+      "texto": "Vómito o tos con sangre, orina con sangre, heces negras o con sangre [24]",
+      "fuente": 24,
+      "cita": "passing blood in your urine passing blood when you poo or having black poo … vomiting blood or coughing up blood"
+    },
+    {
+      "texto": "Pierna hinchada y dolorosa [26]",
+      "fuente": 26,
+      "cita": "signs or symptoms of DVT that occur in the affected leg or arm: Swelling Pain or tenderness"
+    },
+    {
+      "texto": "Falta de aire o dolor de pecho [26]",
+      "fuente": 26,
+      "cita": "Signs and symptoms of PE can include: Difficulty breathing … Chest pain or discomfort … you should seek medical help immediately"
+    },
+    {
+      "texto": "Cara caída, debilidad de un lado del cuerpo, dificultad para hablar o dolor de cabeza muy fuerte, aunque se pase [25]",
+      "fuente": 25,
+      "cita": "one side of your face may droop … weakness or numbness down 1 side of your body … finding it difficult to speak … a severe headache … Symptoms of a stroke can sometimes stop after a short time, so you may think you're OK. Even if this happens, get medical help straight away"
+    },
+    {
+      "texto": "concentrado de complejo protrombínico de 4 factores más vitamina K intravenosa, antes que plasma [1]",
+      "fuente": 1,
+      "cita": "treatment with 4-factor prothrombin complex concentrate (if available) in addition to intravenous vitamin K is recommended to rapidly achieve INR correction over fresh frozen plasma"
+    },
+    {
+      "texto": "25 UI/kg de 2,0 a 3,9; 35 UI/kg de 4,0 a 6,0; y 50 UI/kg por encima de 6,0 [16]",
+      "fuente": 16,
+      "cita": "INR antes del tratamiento 2,0 – 3,9 4,0 – 6,0 > 6,0 … Dosis aproximada de Factor IX (UI)/kg de peso corporal 25 35 50"
+    },
+    {
+      "texto": "El peso se cuenta hasta 100 kg: máximo 2500, 3500 y 5000 UI [16]",
+      "fuente": 16,
+      "cita": "La dosis se basa en el peso corporal hasta, pero no superior a 100 kg … no debe exceder 2500 UI para un INR de 2,0 a 3,9, 3500 UI para un INR de 4,0 a 6,0 y 5000 UI para un INR superior a 6,0"
+    },
+    {
+      "texto": "Contraindicado con antecedente de trombocitopenia inducida por heparina; puede causar trombosis [16]",
+      "fuente": 16,
+      "cita": "Historia conocida de trombocitopenia inducida por heparina … se ha asociado a episodios de infarto de miocardio, coagulación intravascular diseminada, trombosis venosa y embolia pulmonar"
+    },
+    {
+      "texto": "la guía de 2026 sugiere revertir cuando eso pueda limitar o detener el sangrado [2]",
+      "fuente": 2,
+      "cita": "in DOAC-treated patients with major bleeding, we suggest anticoagulant reversal over no reversal when there is potential to limit or stop further bleeding"
+    },
+    {
+      "texto": "idarucizumab, 5 g por vía intravenosa [1]",
+      "fuente": 1,
+      "cita": "idarucizumab is recommended to rapidly reverse dabigatran’s anticoagulation effect … 5-g (2 separate vials of 2.5 g/vial) intravenous infusion"
+    },
+    {
+      "texto": "prefiere, con una recomendación condicional, el concentrado de 4 factores sobre andexanet alfa [3]",
+      "fuente": 3,
+      "cita": "the panel issued the following conditional recommendations: use 4F-PCC rather than andexanet alfa for the treatment of the anticoagulant effects of factor Xa inhibitors"
+    },
+    {
+      "texto": "En otra hemorragia que amenace la vida, la guía de 2023 también incluye ese concentrado [1]",
+      "fuente": 1,
+      "cita": "In patients with AF receiving factor Xa inhibitors who develop life-threatening bleeding, treatment with either andexanet alfa … or 4-factor prothrombin complex concentrate"
+    },
+    {
+      "texto": "el fabricante fijó el fin de la venta en Estados Unidos para el 22 de diciembre de 2025 [10]",
+      "fuente": 10,
+      "cita": "the serious risks including the increase in thromboembolic events are such that the FDA considers the risks of the product to outweigh its benefits … it will end U.S. commercial sales by December 22, 2025"
+    },
+    {
+      "texto": "En Europa figura con autorización condicional [20]",
+      "fuente": 20,
+      "cita": "This medicine received a conditional marketing authorisation"
+    },
+    {
+      "texto": "la guía de 2026 sugiere reanudar el anticoagulante [2]",
+      "fuente": 2,
+      "cita": "in VKA-treated and DOAC-treated patients with major bleeding, we suggest resuming anticoagulant therapy over not resuming"
+    },
+    {
+      "texto": "tomarla lo antes posible el mismo día. Nunca doble al día siguiente [11]",
+      "fuente": 11,
+      "cita": "the patient should take the dose as soon as possible on the same day. The patient should not double the dose the next day to make up for a missed dose"
+    },
+    {
+      "texto": "Dabigatrán: hasta 6 horas antes de la siguiente; después se omite, y nunca se dobla [14]",
+      "fuente": 14,
+      "cita": "Se puede tomar una dosis olvidada de dabigatrán etexilato hasta 6 horas antes de la próxima dosis programada. A partir de 6 horas antes de la próxima dosis programada, se debe omitir la dosis olvidada. No se debe tomar una dosis doble"
+    },
+    {
+      "texto": "de inmediato, y seguir al día siguiente. Nunca doble el mismo día [13]",
+      "fuente": 13,
+      "cita": "Si se olvida una dosis, el paciente debe tomar inmediatamente Xarelto y seguir al día siguiente con la dosis de una vez al día recomendada. La dosis no debe duplicarse en el mismo día"
+    },
+    {
+      "texto": "Nunca doble el mismo día [13][15]",
+      "fuente": 15,
+      "cita": "Si se olvida una dosis de edoxabán, se debe tomar la dosis inmediatamente y continuar al día siguiente … no debe tomar una dosis doble de la dosis prescrita en el mismo día"
+    },
+    {
+      "texto": "Rivaroxabán 15 mg dos veces al día (primeros 21 días de una trombosis): completar 30 mg ese día, aunque sean dos tabletas juntas [13]",
+      "fuente": 13,
+      "cita": "durante la fase de tratamiento de 15 mg dos veces al día (días 1 a 21), éste deberá tomar inmediatamente Xarelto para garantizar una toma de 30 mg de Xarelto al día. En este caso, se pueden tomar dos comprimidos de 15 mg a la vez"
+    },
+    {
+      "texto": "La de la noche, solo esa misma noche [12]",
+      "fuente": 12,
+      "cita": "Si se omite una dosis de la mañana, se debe tomar inmediatamente en cuanto se tenga consciencia de ello; se puede tomar junto con la dosis de la noche. Si se omite una dosis de la noche, solo se puede tomar durante esa misma noche"
+    },
+    {
+      "texto": "encías o nariz que sangran, moretones sin causa, orina oscura o rojiza, heces rojas o negras, dolor de cabeza, mareo o debilidad [11]",
+      "fuente": 11,
+      "cita": "nosebleeds, bleeding of gums from brushing, unusual bleeding or bruising, red or dark brown urine, red or tar black stools, headache, dizziness, or weakness"
+    },
+    {
+      "texto": "incluso de venta libre o natural, preguntar [11]",
+      "fuente": 11,
+      "cita": "other over-the-counter drugs, and botanical (herbal) products except on advice of your physician"
+    },
+    {
+      "texto": "decir que toma anticoagulante [11]",
+      "fuente": 11,
+      "cita": "To tell all of their healthcare professionals and dentists that they are taking JANTOVEN"
+    },
+    {
+      "texto": "puede aumentar el riesgo de hemorragia [14]",
+      "fuente": 14,
+      "cita": "Debe indicarse a los pacientes que no abran la cápsula debido a que el riesgo de hemorragia puede aumentar"
+    },
+    {
+      "texto": "distingue mal quién va a sangrar [1]",
+      "fuente": 1,
+      "cita": "discriminate poorly between patients with and without bleeding"
+    },
+    {
+      "texto": "mejora el tiempo en rango (3,66 puntos más), pero el metaanálisis no demostró menos sangrados [7]",
+      "fuente": 7,
+      "cita": "MD = 3·66, 95% CI 2·20-5·11 … the prevention of bleeding events (OR = 0·89, 95% CI, 0·56-1·44"
+    },
+    {
+      "texto": "Para pasar a apixabán se suspende la warfarina y se inicia con INR menor de 2 [12]",
+      "fuente": 12,
+      "cita": "se debe interrumpir el tratamiento con warfarina u otro tratamiento con AVK e iniciarse el tratamiento con Eliquis cuando el cociente internacional normalizado (INR) sea < 2"
+    },
+    {
+      "texto": "Está contraindicada, salvo en mujeres con válvula mecánica y alto riesgo de tromboembolia [11]",
+      "fuente": 11,
+      "cita": "JANTOVEN is contraindicated in women who are pregnant except in pregnant women with mechanical heart valves, who are at high risk of thromboembolism"
+    },
+    {
+      "texto": "Los ACOD no se recomiendan en el embarazo [1]",
+      "fuente": 1,
+      "cita": "Use of novel DOACs is not recommended during pregnancy in view of lack of evidence about safety"
+    },
+    {
+      "texto": "Hasta cada 12 semanas, o más seguido si hace falta, según el servicio británico [9]",
+      "fuente": 9,
+      "cita": "Every 12 weeks; more frequently if needed"
+    },
+    {
+      "texto": "La ficha estadounidense propone de 1 a 4 semanas [11]",
+      "fuente": 11,
+      "cita": "Obtain subsequent INR determinations every 1 to 4 weeks"
+    },
+    {
+      "texto": "Con orina con sangre, heces negras o con sangre [24]",
+      "fuente": 24,
+      "cita": "passing blood in your urine passing blood when you poo or having black poo"
+    },
+    {
+      "texto": "un dolor de cabeza muy fuerte [25], va a urgencias",
+      "fuente": 25,
+      "cita": "a severe headache … Symptoms of a stroke can sometimes stop after a short time, so you may think you're OK. Even if this happens, get medical help straight away"
+    }
+  ],
+  "discrepancias": [
+    "Pierna hinchada y dolorosa: el CDC pide ver al médico lo antes posible y reserva la atención inmediata para la embolia pulmonar. Se puso en la lista de urgencias por prudencia, por ser un paciente ya anticoagulado.",
+    "Golpe en la cabeza: el NHS habla de un golpe «significativo»; NICE NG232 pide remitir a urgencias toda lesión en la cabeza en quien toma anticoagulante. Se escribió la de NICE, más estricta.",
+    "Vitamina K en válvula mecánica (decide Karla): revertir puede exponer a trombosis de la válvula, y ninguna fuente leída da una pauta. Decisión de la coordinación mientras revisa: se escribió que lo decide el especialista, sin dosis.",
+    "Repetir el INR del caso (decide Karla): se escribió «en la fecha que fije el médico, en pocos días». El NHS SPS solo fija de 3 a 5 días después de empezar un medicamento que interactúa. El artículo publicado decía 48 horas, sin fuente.",
+    "Apixabán con aclaramiento menor de 15 mL/min o diálisis: la ficha europea no lo recomienda; la guía estadounidense de 2023 dice que «podría ser razonable» usar warfarina o apixabán (2b); la UK Kidney Association (2026) sugiere apixabán 2,5 mg cada 12 h o antagonista de la vitamina K, con fuerza débil (2C). Decisión de la coordinación: se cuentan las dos posturas y lo decide nefrología o cardiología.",
+    "Apixabán con 15 a 29 mL/min: la ficha europea baja a 2,5 mg solo por el aclaramiento; la guía estadounidense mantiene 5 mg salvo dos de los tres criterios. Se escribió la europea.",
+    "Edoxabán con aclaramiento alto: la ficha europea lo permite tras una evaluación minuciosa; la guía estadounidense lo contraindica por encima de 95 mL/min. Se escribieron las dos.",
+    "Dabigatrán antes de cirugía: la tabla estadounidense suspende 1 y 2 días con más de 50 mL/min; la ficha europea pide de 1 a 2 días y de 2 a 3 días con 50 a 80 mL/min, y de 2 a 3 y 4 días con 30 a 50. Se escribió la estadounidense: Karla debe decidir si se prefiere la más larga.",
+    "Guía ESC 2024 de fibrilación auricular (PubMed 39210723): es posterior a la guía estadounidense de 2023 que sirve de base. No se leyó (PubMed no trae resumen y el texto completo no se consultó). Conviene revisarla antes de aprobar.",
+    "Dosis habituales de cada ACOD: no se escribieron por espacio; el texto solo dice cuándo se bajan. Karla puede pedir que se añadan.",
+    "Vitamina K oral con INR alto: la ficha de Konakion (texto de 2015) da de 1 a 2,5 mg por vía oral con INR de 5 a 9 sin síntomas; el metaanálisis de 2019 no halla beneficio hasta 10. Se escribió el metaanálisis y no se dio dosis.",
+    "Vitamina K con INR alto y sin sangrado: el metaanálisis de 2019 no halla beneficio entre 4,5 y 10; el NHS SPS (2025) la da desde INR >8; la ficha española de Aldocumar (CIMA 63062) la indica con INR >6 (0,5 mg inyectable). Se escribió el metaanálisis, se mostró la franja 8-10 como desacuerdo y se remitió al protocolo local. La guía ASH 2018 no se pudo leer completa (solo el resumen): conviene que Karla la confirme en el texto original.",
+    "Andexanet alfa: la FDA concluye que los riesgos superan los beneficios y el fabricante fijó el fin de ventas en EE. UU. para el 22-dic-2025; el registro provisional en Australia caducó el 20-may-2026 (TGA); la EMA mantiene la ficha con autorización condicional. La guía ACC/AHA 2023 aún lo recomienda junto al concentrado; la NCS/SCCM 2026 prefiere el concentrado. Se escribió lo de 2026.",
+    "No se pudo confirmar el registro INVIMA de andexanet alfa ni de idarucizumab. El texto pide confirmarlo.",
+    "INR en válvula mecánica aórtica: la ficha de Jantoven (EE. UU.) da 2,0-3,0 si es bivalva o Medtronic Hall en ritmo sinusal; la ficha española de Aldocumar da 2,5-3,5 para todas las mecánicas. La guía ESC/EACTS 2025 de valvulopatías no fue accesible. Se escribió la de Jantoven y que el objetivo lo fija el cardiólogo.",
+    "Dabigatrán con aclaramiento de 15 a 30 mL/min: la FDA admite 75 mg cada 12 h; la ficha europea lo contraindica por debajo de 30. Se escribió la europea.",
+    "Rivaroxabán: la guía estadounidense baja a 15 mg con aclaramiento de 15 a 50; la ficha europea, de 15 a 49. Se escribió la europea.",
+    "Apixabán con inhibidores potentes de CYP3A4 y gp-P: la guía estadounidense reduce la dosis a 2,5 mg; la ficha europea no lo recomienda. Se escribió la europea y se dijo que es europea.",
+    "Reducción preventiva de warfarina con cotrimoxazol o metronidazol: solo un estudio retrospectivo pequeño; el grupo con reducción necesitó menos citas, sin diferencia global de INR en rango. No se propone un porcentaje.",
+    "Acetaminofén y warfarina: la ficha de Gelocatil Pediátrico advierte por encima de 2 g/día de forma crónica; la de Gelocatil 1 g habla de «aparentemente escasa relevancia clínica» en la mayoría. Se escribió controlar el INR si el uso es continuo.",
+    "Control de INR estable: hasta 12 semanas (SPS) frente a 1-4 semanas (ficha de EE. UU.). Se muestran las dos."
+  ],
+  "cambios": [
+    "Decía: con INR de 4,5 a 10 sin hemorragia, vitamina K 1-2,5 mg VO «si factores de riesgo». El metaanálisis no encontró beneficio [5].",
+    "Decía: andexanet alfa como antídoto de rivaroxabán y apixabán. La FDA considera que sus riesgos superan los beneficios y se fijó el fin de su venta en EE. UU. [10]; la guía de 2026 prefiere, con recomendación condicional, el concentrado de 4 factores en hemorragia intracraneal [3].",
+    "Decía: con INR <1,3, «valorar heparina puente si alto riesgo»; y en cirugía, puente «en pacientes de alto riesgo trombótico». La guía lo clasifica como dañino en fibrilación auricular, salvo válvula mecánica o ictus reciente [1][4]; no se justifica en la mayoría por un INR bajo aislado [18].",
+    "Decía: «Reducir warfarina 30-50%» con amiodarona, metronidazol o fluconazol. La guía ajusta según la tendencia del INR [1] y el control es a los 3-5 días [9].",
+    "De los ACOD solo decía «Requiere ajuste según TFG». Se añadieron los criterios de apixabán (dos de tres), los cortes renales de cada uno y las interacciones que contraindican o desaconsejan dabigatrán y rivaroxabán [12][13][14][15].",
+    "Ya decía, sin fuente, que la valvulopatía mitral reumática va con warfarina (ACOD contraindicados) y que en el síndrome antifosfolípido los ACOD no se recomiendan. Se conserva; se añadieron las citas y el porqué [1][6][8][12].",
+    "Decía: dosis olvidada de warfarina solo si han pasado <6 horas. La ficha dice el mismo día, sin doblar al siguiente [11]. No decía nada de los ACOD: se añadió la regla de cada uno [12][13][14][15].",
+    "Decía: «ACOD se suspenden 24-48 h antes (según TFG)». Se añadió la tabla por fármaco y aclaramiento: con dabigatrán y 30-50 mL/min son 2 a 4 días [1].",
+    "Decía: con INR de 3,0 a 3,5, reducir la dosis semanal 5-10 % o saltar 1 dosis; con 3,5 a 4,5, saltar 1-2 dosis y reiniciar a dosis reducida. Seguir con la misma dosis es una opción válida ante un valor aislado [18].",
+    "Decía: hemorragia grave, «CCP 25-50 UI/kg + vitamina K 10 mg IV». Se detalló la dosis del concentrado por INR, con su máximo, su contraindicación y el riesgo de trombosis [16]. No se da dosis de vitamina K.",
+    "Decía en el caso: paracetamol 1 g cada 8 horas con INR de 4,8. Más de 2 g al día de forma crónica puede subir el efecto anticoagulante [19]. El caso se rehízo con otra paciente.",
+    "Decía: en embarazo, categoría X y cambiar a heparina antes de la concepción o al confirmarlo. La ficha exceptúa a la mujer con válvula mecánica y alto riesgo [11]. Se quitó la indicación de pasar a heparina: se remite a consulta.",
+    "Decía: el manejo farmacéutico «reduce significativamente los eventos adversos». Mejora el tiempo en rango; no se demostró menos sangrado [7].",
+    "El INR objetivo de fibrilación auricular, trombosis venosa y válvula mecánica se conserva, ahora con fuente [1][11]. Se quitó la fila repetida «Prótesis de doble disco en posición aórtica».",
+    "Se quitó, por no tener fuente que lo respalde: los aumentos de dosis con INR bajo (10-15 % y 15-20 %), las dosis de vitamina K por gravedad de la hemorragia y con INR >10, los plazos para repetir el INR, la tabla de tiempo en rango (>70, 60-70, <60 %) y la acción «Valorar cambio a ACOD».",
+    "Se quitó de interacciones: ceftriaxona, ácido acetilsalicílico y clopidogrel, el desplazamiento de proteínas, la fenitoína como inductor de warfarina, los suplementos de vitamina K, la nutrición enteral y la colestiramina. De alimentos: el límite de bebidas (<2 al día) y el arándano.",
+    "Decía, sin fuente, señales de hemorragia (encías, moretones, sangre en orina o heces, nariz que no cede) y de trombosis (dolor, hinchazón o cambio de color en una pierna, dificultad para respirar, dolor torácico). Se conservan, salvo el cambio de color, y ahora son dos listas con fuente y línea 123; se añadieron el golpe en la cabeza aunque se sienta bien, el vómito o la tos con sangre y las señales de ictus [23][24][25][26].",
+    "Se quitó de la educación: tomar la warfarina siempre a la misma hora y acudir a los controles en la fecha indicada.",
+    "Se quitó la tabla comparativa de warfarina y ACOD (mecanismo, inicio de acción, monitorización, costo, adherencia), la fila de trombosis venosa en la tabla de indicaciones (queda su INR) y la tabla de puntos HAS-BLED; queda la advertencia de la guía sobre su uso [1].",
+    "Se quitaron además: los dos videos sin enlace, la conclusión, el curso de Farmacología clínica de Edutin (sigue el de Farmacología cardiovascular), los enlaces a medicamentos de alto riesgo y a farmacocinética, las seis referencias sin enlace (2008 a 2019), el aviso editorial y el aviso médico."
+  ]
+}

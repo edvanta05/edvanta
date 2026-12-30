@@ -14,7 +14,7 @@ import { iniciarPago } from '../../lib/aula/checkout.js';
 import { crearPreferenciaMercadoPago } from '../../lib/pagos.js';
 import { capturarOrdenPayPal, crearOrdenPayPal } from '../../lib/paypal-tienda.js';
 import { clienteDe, entregaDe } from './paypal.js';
-import { paisDeSolicitud } from '../../lib/precio-certificado.js';
+import { paisDeSolicitud } from '../../lib/pais-por-ip.js';
 import { resolverSlug } from '../../lib/slugs-publicos.js';
 import { anotarInscripcion, sinTumbar } from '../../lib/afiliados.js';
 import { enviarCorreoEmbudo } from '../../lib/aula/correos-embudo.js';

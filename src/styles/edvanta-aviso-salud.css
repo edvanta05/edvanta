@@ -1,0 +1,14 @@
+/* Aviso de salud de las páginas para pacientes (AvisoDeSalud.jsx). */
+.aviso-salud{background:#fff;border-top:1px solid #d5d2e6;color:#1a1a1a;font:400 16px/1.6 Inter,Arial,sans-serif}
+.aviso-salud__in{width:min(90%,1300px);margin:0 auto;padding:44px 0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 72px;align-items:start}
+.aviso-salud h2{margin:0;font:700 21px/1.25 Manrope,Inter,sans-serif;letter-spacing:-.03em;color:#152d60}
+.aviso-salud p{margin:12px 0 0;max-width:38em}
+.aviso-salud__quien{display:flex;flex-wrap:wrap;gap:0 20px;align-items:center}
+.aviso-salud__quien a{display:inline-flex;align-items:center;min-height:44px;color:#1f666c;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.aviso-salud__quien a:hover{color:#152d60}
+.aviso-salud__quien a:focus-visible{outline:3px solid #9691bc;outline-offset:2px;border-radius:6px}
+.aviso-salud__ya{background:#fdf1e7;border-radius:18px;padding:22px 24px}
+.aviso-salud__ya h3{display:flex;align-items:center;gap:10px;margin:0;font:700 18px/1.3 Manrope,Inter,sans-serif;color:#6b3410}
+.aviso-salud__ya svg{width:22px;height:22px;flex:none}
+.aviso-salud__ya p{margin:8px 0 0;color:#6b3410}
+@media(max-width:900px){.aviso-salud__in{grid-template-columns:minmax(0,1fr);padding:36px 0}}

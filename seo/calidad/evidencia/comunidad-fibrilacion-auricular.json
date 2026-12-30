@@ -1,0 +1,243 @@
+{
+  "slug": "comunidad-fibrilacion-auricular",
+  "modulo": "src/data/comunidadesCuradas/fibrilacion-auricular.js",
+  "ruta": "/comunidades/fibrilacion-auricular",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2022,
+      "organismo": "NHLBI (NIH)",
+      "url": "https://www.nhlbi.nih.gov/health/atrial-fibrillation/living-with"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000237.htm"
+    },
+    {
+      "id": 3,
+      "tipo": "guia",
+      "anio": 2023,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng232/chapter/Recommendations"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/001102.htm"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/druginfo/meds/a613032-es.html"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/druginfo/meds/a687009-es.html"
+    },
+    {
+      "id": 7,
+      "tipo": "ficha-tecnica",
+      "anio": 2025,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/90844/FT_90844.html"
+    },
+    {
+      "id": 8,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/druginfo/meds/a682277-es.html"
+    },
+    {
+      "id": 9,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NLM",
+      "url": "https://medlineplus.gov/spanish/ency/article/000184.htm"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "De repente: debilidad, o dificultad para hablar, caminar o ver, o un dolor de cabeza fuerte [1]",
+      "fuente": 1,
+      "cita": "If you think you recognize the signs of a stroke, such as sudden weakness, sudden trouble speaking, walking, or seeing, or sudden headache, call 9-1-1 immediately"
+    },
+    {
+      "texto": "también adormecimiento en la cara, un brazo o una pierna, o no entender lo que te dicen [2]",
+      "fuente": 2,
+      "cita": "Entumecimiento o debilidad en la cara, el brazo o la pierna … Problemas para hablar o entender el lenguaje"
+    },
+    {
+      "texto": "Dolor, presión o pesadez en el pecho, el brazo, el cuello o la mandíbula, o dificultad para respirar [2]",
+      "fuente": 2,
+      "cita": "Solicite ayuda urgente si siente: Dolor, presión, rigidez o pesadez en el pecho, el brazo, el cuello o la mandíbula Dificultad para respirar"
+    },
+    {
+      "texto": "Mareo, sudor frío o palidez, o latidos rápidos o irregulares que te hacen sentir mal. Cualquiera basta [2]",
+      "fuente": 2,
+      "cita": "Solicite ayuda urgente si siente … Sudor o si pierde color Mareos Latido cardíaco rápido, latido cardíaco irregular o su corazón está latiendo de manera incómoda"
+    },
+    {
+      "texto": "También si te desmayas de repente [1]",
+      "fuente": 1,
+      "cita": "Cardiac arrest is a possible explanation if someone suddenly faints"
+    },
+    {
+      "texto": "Si tomas anticoagulante: un sangrado que no para después de apretar 10 minutos, sangre en la orina, heces rojas o negras, dolor muy fuerte de cabeza o de abdomen [1]",
+      "fuente": 1,
+      "cita": "Symptoms may include bright red vomit; bright red blood in your stool or black, tarry stools; blood in your urine; severe pain in the abdomen or head … Excessive bleeding is bleeding that will not stop after you apply pressure to a wound for 10 minutes"
+    },
+    {
+      "texto": "tos con sangre, o vómito con sangre o como café molido [5]",
+      "fuente": 5,
+      "cita": "llame a su médico inmediatamente o busque tratamiento médico de emergencia … toser o vomitar sangre o material que se ve como café molido"
+    },
+    {
+      "texto": "Ve ya a urgencias; allí deciden sobre la próxima dosis [7]",
+      "fuente": 7,
+      "cita": "Se debe interrumpir la administración de apixabán en el caso de una hemorragia grave"
+    },
+    {
+      "texto": "Si tomas amiodarona: te falta el aire, te silba el pecho, toses sangre, el pulso se pone muy lento o te desmayas [6]",
+      "fuente": 6,
+      "cita": "llame a su médico de inmediato: fiebre, dificultad para respirar, sibilancias, otros problemas respiratorios, tos, o tos o expectoración con sangre … llame a su médico de inmediato: mareo, desmayo, latidos cardíacos rápidos, lentos o fuertes"
+    },
+    {
+      "texto": "Pide ayuda, pero no la dejes por tu cuenta [6]",
+      "fuente": 6,
+      "cita": "No deje de tomar amiodarona sin consultarlo antes con su médico"
+    },
+    {
+      "texto": "Si tomas anticoagulante: te golpeaste la cabeza, aunque te sientas bien [3]",
+      "fuente": 3,
+      "cita": "should refer people who have sustained a head injury to a hospital emergency department if there are any of these risk factors … current anticoagulant or antiplatelet (except aspirin monotherapy) treatment"
+    },
+    {
+      "texto": "Un brazo o una pierna se te pone frío y pálido, te duele, se duerme o no lo puedes mover [4]",
+      "fuente": 4,
+      "cita": "Brazos o piernas frías … Falta de movimiento en el brazo o la pierna Dolor en el área afectada Entumecimiento y hormigueo en el brazo o la pierna Brazo o pierna de color pálido … Acuda a la sala de emergencias o llame al 911 o al número local de emergencias si tiene síntomas de una embolia arterial"
+    },
+    {
+      "texto": "Se te está acabando el anticoagulante o quieres dejarlo, y no tienes un sangrado grave: no lo dejes por tu cuenta, porque suspender el apixabán aumenta el riesgo de un accidente cerebrovascular [5]",
+      "fuente": 5,
+      "cita": "presenta mayor riesgo de sufrir un accidente cerebrovascular al suspender este medicamento. no suspenda su uso sin consultarlo antes con su médico … Asegúrese de volver a surtir su receta médica antes de que se le agote el medicamento"
+    },
+    {
+      "texto": "Quedaste en embarazo y tomas amiodarona [6]",
+      "fuente": 6,
+      "cita": "Si se queda embarazada mientras está tomando amiodarona, llame a su médico de inmediato. La amiodarona puede ocasionar daño fetal"
+    },
+    {
+      "texto": "o warfarina [8]",
+      "fuente": 8,
+      "cita": "Si queda embarazada mientras toma warfarina, llame a su médico inmediatamente. La warfarina puede causar daños al feto"
+    },
+    {
+      "texto": "llama hoy mismo, porque pueden hacerle daño al bebé. No la dejes por tu cuenta: tu médico decide con qué reemplazarla [6]",
+      "fuente": 6,
+      "cita": "Si se queda embarazada mientras está tomando amiodarona, llame a su médico de inmediato. La amiodarona puede ocasionar daño fetal … No deje de tomar amiodarona sin consultarlo antes con su médico"
+    },
+    {
+      "texto": "llama hoy mismo, porque pueden hacerle daño al bebé. No la dejes por tu cuenta: tu médico decide con qué reemplazarla [6][8]",
+      "fuente": 8,
+      "cita": "No suspenda el uso de warfarina sin consultarlo antes con su médico … La warfarina puede causar daños al feto"
+    },
+    {
+      "texto": "Si tomas amiodarona: visión borrosa, halos o molestia con la luz, tos nueva o fiebre, piel u ojos amarillos, u orina oscura [6]",
+      "fuente": 6,
+      "cita": "llame a su médico si presenta sequedad ocular, sensibilidad a la luz, visión de halos, visión borrosa u otros problemas visuales … llame a su médico de inmediato: fiebre, dificultad para respirar, sibilancias, otros problemas respiratorios, tos … orina de color oscuro, cansancio extremo, coloración amarillenta de la piel o de los ojos"
+    },
+    {
+      "texto": "Si tomas anticoagulante: te salen moretones con facilidad [1]",
+      "fuente": 1,
+      "cita": "easy bruising or bleeding may mean that your blood is too thin"
+    },
+    {
+      "texto": "te sangran la nariz o las encías aunque pare solo, o tuviste una caída o un golpe fuerte que no fue en la cabeza [5]",
+      "fuente": 5,
+      "cita": "llame a su médico inmediatamente o busque tratamiento médico de emergencia: sangrado de encías, sangrado nasal … Llame a su médico de inmediato si sufre una caída o se lastima, especialmente si se golpea la cabeza"
+    },
+    {
+      "texto": "Si tomas anticoagulante: te van a sacar una muela o a hacer un procedimiento, y no has hablado con tu médico [1]",
+      "fuente": 1,
+      "cita": "If you are taking a blood thinner and need a dental or medical procedure, you will need to talk to your doctor first to see if you need to temporarily hold or adjust your blood thinner dose or schedule"
+    },
+    {
+      "texto": "Debilidad o adormecimiento en la cara, un brazo o una pierna [2]",
+      "fuente": 2,
+      "cita": "Entumecimiento o debilidad en la cara, el brazo o la pierna"
+    },
+    {
+      "texto": "Dificultad para hablar o entender [2]",
+      "fuente": 2,
+      "cita": "Problemas para hablar o entender el lenguaje Vértigo"
+    },
+    {
+      "texto": "Pérdida o cambio repentino de la visión [1]",
+      "fuente": 1,
+      "cita": "signs of a stroke, such as sudden weakness, sudden trouble speaking, walking, or seeing"
+    },
+    {
+      "texto": "Dolor o presión en el pecho [2]",
+      "fuente": 2,
+      "cita": "Solicite ayuda urgente si siente: Dolor, presión, rigidez o pesadez en el pecho"
+    },
+    {
+      "texto": "Desmayo [1]",
+      "fuente": 1,
+      "cita": "Cardiac arrest is a possible explanation if someone suddenly faints"
+    },
+    {
+      "texto": "mareo, o latidos rápidos o irregulares que te hacen sentir mal [2]",
+      "fuente": 2,
+      "cita": "Mareos Latido cardíaco rápido, latido cardíaco irregular o su corazón está latiendo de manera incómoda"
+    },
+    {
+      "texto": "Falta de aire [2]",
+      "fuente": 2,
+      "cita": "Solicite ayuda urgente si siente: Dolor, presión, rigidez o pesadez en el pecho, el brazo, el cuello o la mandíbula Dificultad para respirar"
+    },
+    {
+      "texto": "Sangrado que no se detiene, si tomas anticoagulante [1]",
+      "fuente": 1,
+      "cita": "Excessive bleeding is bleeding that will not stop after you apply pressure to a wound for 10 minutes"
+    },
+    {
+      "texto": "Los primeros tres son signos de un accidente cerebrovascular: cada minuto cuenta [1]",
+      "fuente": 1,
+      "cita": "signs of a stroke, such as sudden weakness, sudden trouble speaking, walking, or seeing, or sudden headache, call 9-1-1 immediately. Every minute matters"
+    },
+    {
+      "texto": "Con cualquiera de los siete, llama a la línea 123 o ve a urgencias ahora [2]",
+      "fuente": 2,
+      "cita": "Solicite ayuda urgente si siente: Dolor, presión, rigidez o pesadez en el pecho, el brazo, el cuello o la mandíbula Dificultad para respirar … Mareos Latido cardíaco rápido … Entumecimiento o debilidad en la cara, el brazo o la pierna Visión borrosa o disminuida Problemas para hablar o entender el lenguaje … Sangrado"
+    },
+    {
+      "texto": "Sientes los latidos más rápidos o irregulares que de costumbre, aunque te sientas bien [9].",
+      "fuente": 9,
+      "cita": "Comuníquese con su proveedor si tiene síntomas de FA o aleteo auricular"
+    }
+  ],
+  "discrepancias": [
+    "Golpe en la cabeza con anticoagulante: NICE NG232 manda al servicio de urgencias; MedlinePlus (apixabán y warfarina) dice «llame a su médico de inmediato». Se escribió urgencias. Karla decide.",
+    "NICE NG232 pide que el servicio de salud remita a urgencias; aquí se le dice directamente a la persona.",
+    "Desmayo: la fuente del NHLBI lo explica como posible paro cardíaco, no como síntoma habitual de la fibrilación auricular.",
+    "Sangrado grave con anticoagulante: MedlinePlus dice que no se suspenda sin consultar; la ficha técnica pide interrumpir el apixabán si hay una hemorragia grave. Por eso la frase de urgencias no dice que no lo deje, sino que en urgencias deciden. «No lo dejes por tu cuenta» quedó para cuando no hay sangrado grave.",
+    "Latidos rápidos o irregulares: MedlinePlus los pone en «ayuda urgente» sin más. Se agregó «que te hacen sentir mal», porque la misma línea habla de un corazón que late «de manera incómoda» y para no mandar a urgencias la palpitación habitual sin molestias. Karla decide.",
+    "Pulso muy lento o desmayo con amiodarona: MedlinePlus dice «llame a su médico de inmediato». Se puso en urgencias; es más protector que la cita.",
+    "Embarazo con amiodarona o warfarina: las dos páginas piden llamar de inmediato y no suspenderlas sin consultar. Que el médico decida el reemplazo es una deducción de esas dos frases.",
+    "Falta de aire, silbidos o tos con sangre con amiodarona: MedlinePlus dice «llame a su médico de inmediato». Se pusieron en urgencias porque el daño del pulmón puede ser mortal. Es más protector que la cita. La tos nueva y la fiebre quedaron en «hoy»."
+  ]
+}

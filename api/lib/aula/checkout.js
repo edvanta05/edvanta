@@ -321,16 +321,21 @@ export async function aprobarPagosDeCertificados(db, {
 }
 
 /** La administración registra un pago hecho por otro medio. */
-export async function concederPagoDeCertificado(db, actor, { courseId, email, nota } = {}, { now = new Date() } = {}) {
+export async function concederPagoDeCertificado(db, actor, { courseId, email, nota, cortesia = false } = {}, { now = new Date() } = {}) {
+  if (typeof cortesia !== 'boolean') throw badRequest('Indica si es una cortesía.', { field: 'cortesia' });
   const correo = normalizeEmail(email);
   if (!correo) throw badRequest('Escribe el correo de la persona.', { field: 'email' });
   const texto = String(nota ?? '').trim();
-  if (texto.length < 5) throw badRequest('Anota cómo se pagó (por ejemplo, «transferencia del 6 de noviembre»).', { field: 'nota' });
+  if (texto.length < 5) throw badRequest(cortesia ? 'Anota el motivo de la cortesía.' : 'Anota cómo se pagó (por ejemplo, «transferencia del 6 de noviembre»).', { field: 'nota' });
   return db.tx(async (tx) => {
     const curso = await one(tx, 'SELECT id, title, certificate_price FROM aula_courses WHERE id = $1 AND deleted_at IS NULL', [courseId]);
     if (!curso) throw notFound('No encontramos ese curso.');
     const persona = await one(tx, 'SELECT id, first_name, last_name FROM aula_users WHERE email = $1 AND deleted_at IS NULL', [correo]);
     if (!persona) throw notFound('No hay una cuenta del aula con ese correo.');
+    if (cortesia) {
+      const matricula = await one(tx, 'SELECT id FROM aula_enrollments WHERE user_id = $1 AND course_id = $2 AND withdrawn_at IS NULL LIMIT 1', [persona.id, curso.id]);
+      if (!matricula) throw notFound('La persona no tiene una matrícula activa en este curso.');
+    }
     const previo = await one(tx, "SELECT id FROM aula_certificate_payments WHERE user_id = $1 AND course_id = $2 AND status = 'aprobado'", [persona.id, curso.id]);
     if (previo) throw new AulaError(409, 'certificado_pagado', 'Esa persona ya tiene el certificado de este curso pagado.');
     const fila = await one(
@@ -338,11 +343,11 @@ export async function concederPagoDeCertificado(db, actor, { courseId, email, no
       `INSERT INTO aula_certificate_payments (user_id, course_id, status, source, amount, note, granted_by, approved_at)
        VALUES ($1, $2, 'aprobado', 'admin', $3, $4, $5, $6)
        RETURNING id`,
-      [persona.id, curso.id, Number(curso.certificate_price) || null, texto.slice(0, 500), actor?.id || null, now],
+      [persona.id, curso.id, cortesia ? 0 : (Number(curso.certificate_price) || null), (cortesia ? `Cortesía: ${texto}` : texto).slice(0, 500), actor?.id || null, now],
     );
     await audit(tx, {
-      actor, action: 'certificado.pago_manual', entityType: 'certificado', entityId: fila.id, courseId: curso.id,
-      summary: `Pago del certificado de «${curso.title}» registrado a mano para ${correo}: ${texto.slice(0, 120)}`,
+      actor, action: cortesia ? 'certificado.cortesia' : 'certificado.pago_manual', entityType: 'certificado', entityId: fila.id, courseId: curso.id,
+      summary: cortesia ? `Cortesía de «${curso.title}» concedida a ${correo}: ${texto.slice(0, 120)}` : `Pago del certificado de «${curso.title}» registrado a mano para ${correo}: ${texto.slice(0, 120)}`,
     });
     return { id: Number(fila.id), cursoId: Number(curso.id), usuarioId: Number(persona.id), estado: 'aprobado' };
   });

@@ -1,0 +1,219 @@
+{
+  "slug": "comunidad-gastritis-y-reflujo",
+  "modulo": "src/data/comunidadesCuradas/gastritis-y-reflujo.js",
+  "ruta": "/comunidades/gastritis-y-reflujo",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/gastritis/"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/003114.htm"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/000206.htm"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a693050.html"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2023,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a682159.html"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a685001.html"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/003079.htm"
+    },
+    {
+      "id": 8,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000092.htm"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Vomitas sangre roja o algo parecido al café molido [1].",
+      "fuente": 1,
+      "cita": "you're vomiting bright red blood or your vomit looks like ground coffee"
+    },
+    {
+      "texto": "Las heces salen negras, pegajosas y con muy mal olor [1], o tienen sangre o color vino [3].",
+      "fuente": 1,
+      "cita": "your poo is black, sticky and extremely smelly"
+    },
+    {
+      "texto": "Las heces salen negras, pegajosas y con muy mal olor [1], o tienen sangre o color vino [3].",
+      "fuente": 3,
+      "cita": "Vomit blood or have blood in your stool (especially if it is maroon or dark, tarry black)"
+    },
+    {
+      "texto": "Dolor muy fuerte y repentino en el abdomen o el pecho [1], o el abdomen duro y que duele al tocarlo [3]. También si te desmayas, sudas demasiado o estás confundido [3].",
+      "fuente": 1,
+      "cita": "you have severe tummy or chest pain that started suddenly"
+    },
+    {
+      "texto": "Dolor muy fuerte y repentino en el abdomen o el pecho [1], o el abdomen duro y que duele al tocarlo [3]. También si te desmayas, sudas demasiado o estás confundido [3].",
+      "fuente": 3,
+      "cita": "Have a rigid, hard abdomen that is tender to touch"
+    },
+    {
+      "texto": "Dolor muy fuerte y repentino en el abdomen o el pecho [1], o el abdomen duro y que duele al tocarlo [3]. También si te desmayas, sudas demasiado o estás confundido [3].",
+      "fuente": 3,
+      "cita": "Have symptoms of shock, such as fainting, excessive sweating, or confusion"
+    },
+    {
+      "texto": "Presión, apretón o peso en el pecho, con o sin ardor [2][7]: a veces lo que parece acidez es un infarto [2]. Más aún si el dolor pasa a los brazos, el cuello, los hombros o la mandíbula, o hay sudor, mareo, náuseas o falta de aire [4][7].",
+      "fuente": 2,
+      "cita": "You have a burning feeling and a squeezing, crushing, or pressure in your chest. Sometimes people who think they have heartburn are having a heart attack."
+    },
+    {
+      "texto": "Presión, apretón o peso en el pecho, con o sin ardor [2][7]: a veces lo que parece acidez es un infarto [2]. Más aún si el dolor pasa a los brazos, el cuello, los hombros o la mandíbula, o hay sudor, mareo, náuseas o falta de aire [4][7].",
+      "fuente": 7,
+      "cita": "You have sudden crushing, squeezing, tightening, or pressure in your chest. Pain spreads (radiates) to your jaw, left arm, or between your shoulder blades. You have nausea, dizziness, sweating, a racing heart, or shortness of breath."
+    },
+    {
+      "texto": "Presión, apretón o peso en el pecho, con o sin ardor [2][7]: a veces lo que parece acidez es un infarto [2]. Más aún si el dolor pasa a los brazos, el cuello, los hombros o la mandíbula, o hay sudor, mareo, náuseas o falta de aire [4][7].",
+      "fuente": 4,
+      "cita": "lightheadedness, sweating, or dizziness along with your heartburn; chest pain or shoulder pain; shortness of breath or wheezing; pain that spreads to your arms, neck, or shoulders"
+    },
+    {
+      "texto": "Tomas ibuprofeno y te duele el pecho, te falta el aire, se te debilita un lado del cuerpo o se te enreda el habla [5].",
+      "fuente": 5,
+      "cita": "Get emergency medical help right away if you experience any of the following symptoms: chest pain, shortness of breath, weakness in one part or side of the body, or slurred speech."
+    },
+    {
+      "texto": "Después de tomar omeprazol [4] o amoxicilina [6] se te hincha la cara, la lengua o la garganta, te cuesta respirar o la piel se ampolla o se pela. Si fue la amoxicilina, no tomes más dosis [6]. Con omeprazol, también si el corazón late irregular o hay convulsiones [4].",
+      "fuente": 4,
+      "cita": "call your doctor immediately, or get emergency medical help: blisters, peeling, or bleeding skin … swelling of the eyes, face, lips, mouth, throat, or tongue; difficulty breathing or swallowing … irregular, fast, or pounding heartbeat"
+    },
+    {
+      "texto": "Después de tomar omeprazol [4] o amoxicilina [6] se te hincha la cara, la lengua o la garganta, te cuesta respirar o la piel se ampolla o se pela. Si fue la amoxicilina, no tomes más dosis [6]. Con omeprazol, también si el corazón late irregular o hay convulsiones [4].",
+      "fuente": 4,
+      "cita": "excessive tiredness; lightheadedness; dizziness; or seizures"
+    },
+    {
+      "texto": "Después de tomar omeprazol [4] o amoxicilina [6] se te hincha la cara, la lengua o la garganta, te cuesta respirar o la piel se ampolla o se pela. Si fue la amoxicilina, no tomes más dosis [6]. Con omeprazol, también si el corazón late irregular o hay convulsiones [4].",
+      "fuente": 6,
+      "cita": "stop taking amoxicillin and call your doctor immediately or get emergency medical treatment: rash, itching, hives skin blisters or peeling wheezing; difficulty swallowing or breathing; swelling of the face, throat, tongue, lips"
+    },
+    {
+      "texto": "Te duele o te cuesta tragar [1], o sientes que la comida se queda atascada al bajar [2].",
+      "fuente": 1,
+      "cita": "it's painful or difficult to swallow"
+    },
+    {
+      "texto": "Te duele o te cuesta tragar [1], o sientes que la comida se queda atascada al bajar [2].",
+      "fuente": 2,
+      "cita": "You have trouble swallowing (food feels stuck as it goes down)."
+    },
+    {
+      "texto": "Bajaste de peso sin buscarlo, perdiste el apetito o te llenas con muy poca comida. También si vomitas una y otra vez o sientes un bulto en el abdomen [1].",
+      "fuente": 1,
+      "cita": "you've lost your appetite you feel full after a very small meal you've recently lost weight without trying to"
+    },
+    {
+      "texto": "Bajaste de peso sin buscarlo, perdiste el apetito o te llenas con muy poca comida. También si vomitas una y otra vez o sientes un bulto en el abdomen [1].",
+      "fuente": 1,
+      "cita": "it feels like you have a lump in your tummy it's painful or difficult to swallow you keep being sick"
+    },
+    {
+      "texto": "Tienes diarrea intensa, líquida o con sangre, mientras tomas amoxicilina o hasta dos meses después: no tomes más dosis y llama de inmediato [6]. Si tiene sangre, ve a urgencias [3].",
+      "fuente": 6,
+      "cita": "stop taking amoxicillin and call your doctor immediately or get emergency medical treatment: … severe diarrhea (watery or bloody stools) that may occur with or without fever and stomach cramps (may occur up to 2 months or more after your treatment)"
+    },
+    {
+      "texto": "Tomas ibuprofeno y te duele el estómago o tienes acidez: no tomes más dosis y llama. Si usas otro antiinflamatorio parecido, llama también [5]. La aspirina formulada para el corazón no la dejes sin hablarlo antes con tu médico [8].",
+      "fuente": 8,
+      "cita": "Always talk to your provider before you stop taking this medicine. If you have had a heart attack or a stent placed, be sure to ask your heart doctor if it is OK to stop taking aspirin."
+    },
+    {
+      "texto": "Tomas ibuprofeno y te duele el estómago o tienes acidez: no tomes más dosis y llama. Si usas otro antiinflamatorio parecido, llama también [5]. La aspirina formulada para el corazón no la dejes sin hablarlo antes con tu médico [8].",
+      "fuente": 5,
+      "cita": "NSAIDs such as ibuprofen may cause ulcers, bleeding, or holes in the esophagus"
+    },
+    {
+      "texto": "Tomas ibuprofeno y te duele el estómago o tienes acidez: no tomes más dosis y llama. Si usas otro antiinflamatorio parecido, llama también [5]. La aspirina formulada para el corazón no la dejes sin hablarlo antes con tu médico [8].",
+      "fuente": 5,
+      "cita": "If you experience any of the following symptoms, stop taking ibuprofen and call your doctor: stomach pain, heartburn"
+    },
+    {
+      "texto": "Tomas omeprazol y tienes diarrea líquida intensa, dolor de estómago o fiebre que no se quita [4].",
+      "fuente": 4,
+      "cita": "severe diarrhea with watery stools, stomach pain, or fever that does not go away"
+    },
+    {
+      "texto": "No. El tratamiento depende de la causa: pueden hacer falta antibióticos, medicamentos para controlar el ácido o revisar con tu médico los antiinflamatorios que tomas [1].",
+      "fuente": 1,
+      "cita": "Treatment for gastritis depends on what's causing it. You might need: antibiotics medicines to control stomach acid and stop it from rising into your food pipe (oesophagus), such as antacids, proton pump inhibitors or alginates to talk to your doctor about stopping anti-inflammatory painkillers"
+    },
+    {
+      "texto": "Sí. El médico formula antibióticos junto con un medicamento que baja el ácido [3]. Pregúntale si necesitas una prueba de control al terminar.",
+      "fuente": 3,
+      "cita": "the standard treatment uses different combinations of the following medicines for 7 to 14 days: Two different antibiotics to kill H pylori. PPIs such as omeprazole"
+    },
+    {
+      "texto": "Sí. El uso frecuente de aspirina, ibuprofeno, naproxeno u otros AINE aumenta el riesgo de úlcera [3]. El ibuprofeno puede causar sangrado sin avisar, y el riesgo es mayor en personas mayores o que lo toman por mucho tiempo. Cuéntale a tu médico si usas anticoagulantes [5].",
+      "fuente": 3,
+      "cita": "The following factors raise your risk for peptic ulcers: Drinking too much alcohol Regular use of aspirin, ibuprofen, naproxen, or other nonsteroidal anti-inflammatory drugs (NSAIDs)"
+    },
+    {
+      "texto": "Sí. El uso frecuente de aspirina, ibuprofeno, naproxeno u otros AINE aumenta el riesgo de úlcera [3]. El ibuprofeno puede causar sangrado sin avisar, y el riesgo es mayor en personas mayores o que lo toman por mucho tiempo. Cuéntale a tu médico si usas anticoagulantes [5].",
+      "fuente": 5,
+      "cita": "NSAIDs such as ibuprofen may cause ulcers, bleeding, or holes in the esophagus … These problems may develop at any time during treatment, may happen without warning symptoms, and may cause death. The risk may be higher for people who take NSAIDs for a long time, are older in age … Tell your doctor if you take any of the following medications: anticoagulants"
+    },
+    {
+      "texto": "No siempre: en la mayoría de los casos la acidez se reconoce por los síntomas [2]. Sí puede hacer falta con anemia, dificultad para tragar, vómito con sangre, heces negras o pérdida de peso [3]. Si hay sangre o heces negras, no esperes la cita: ve a urgencias.",
+      "fuente": 2,
+      "cita": "Heartburn is easy to diagnose from your symptoms in most cases."
+    },
+    {
+      "texto": "No siempre: en la mayoría de los casos la acidez se reconoce por los síntomas [2]. Sí puede hacer falta con anemia, dificultad para tragar, vómito con sangre, heces negras o pérdida de peso [3]. Si hay sangre o heces negras, no esperes la cita: ve a urgencias.",
+      "fuente": 3,
+      "cita": "or when you have: Low blood count (anemia) Trouble swallowing Bloody vomit Bloody or dark and tarry-looking stools Lost weight without trying"
+    },
+    {
+      "texto": "Si tiene sangre, ve a urgencias [3]",
+      "fuente": 3,
+      "cita": "Vomit blood or have blood in your stool (especially if it is maroon or dark, tarry black)"
+    }
+  ],
+  "discrepancias": [
+    "Sangrado: MedlinePlus lo pone como atención de urgencia en acidez y en úlcera. Su ficha del omeprazol y la del ibuprofeno solo dicen llamar al médico. Se escribió lo más estricto.",
+    "Prueba de control de Helicobacter pylori: el NIDDK dice que el médico puede pedirla al menos 4 semanas después del tratamiento. NICE (CG184) la ofrece en úlcera, no de rutina en los demás casos. Por eso el quiz solo sugiere preguntarle al médico.",
+    "Pérdida de peso o dificultad para tragar: la página las llamaba «valoración urgente». El NHS pide una cita urgente, no ir a emergencias, y así quedaron.",
+    "Omeprazol: ante una reacción alérgica o diarrea intensa, MedlinePlus dice llamar al médico de inmediato o buscar atención de emergencia, pero no dice suspenderlo; en otra parte pide no dejar el formulado sin hablar con el médico. Por eso la página manda a urgencias o a llamar y no agrega «no tomes más dosis». Karla decide si lo agrega para la reacción alérgica por criterio clínico; haría falta una fuente que lo diga.",
+    "Ibuprofeno: las fuentes [2] y [5] se contradicen. La página de acidez [2] pide no cambiar ni dejar un medicamento por cuenta propia si crees que te causa la acidez. La ficha del ibuprofeno [5] dice suspenderlo y llamar si hay dolor de estómago o acidez. Se siguió la ficha, que es específica de ese medicamento. No se extendió a los demás antiinflamatorios, y con la aspirina formulada para el corazón se dice lo contrario: no dejarla sin hablarlo antes [8].",
+    "Diarrea con sangre por amoxicilina: su ficha dice llamar de inmediato o ir a urgencias. Se puso urgencias si hay sangre, igual que la sangre en las heces."
+  ]
+}

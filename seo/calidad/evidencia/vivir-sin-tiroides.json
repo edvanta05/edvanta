@@ -1,0 +1,455 @@
+{
+  "slug": "vivir-sin-tiroides",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "CIMA (AEMPS)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html"
+    },
+    {
+      "id": 2,
+      "tipo": "guia",
+      "anio": 2023,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng145/chapter/Recommendations"
+    },
+    {
+      "id": 3,
+      "tipo": "revision",
+      "anio": 2025,
+      "organismo": "Sisli Etfal Hastan Tip Bul",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12821107/"
+    },
+    {
+      "id": 4,
+      "tipo": "guia",
+      "anio": 2018,
+      "organismo": "ATA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29848235/"
+    },
+    {
+      "id": 5,
+      "tipo": "guia",
+      "anio": 2022,
+      "organismo": "Taller Internacional de Hipoparatiroidismo",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36054621/"
+    },
+    {
+      "id": 6,
+      "tipo": "cohorte",
+      "anio": 2024,
+      "organismo": "Br J Surg",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37995259/"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIH (MedlinePlus)",
+      "url": "https://medlineplus.gov/ency/article/000385.htm"
+    },
+    {
+      "id": 8,
+      "tipo": "revision",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/thyroid-surgery/"
+    },
+    {
+      "id": 9,
+      "tipo": "revision",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/post-operative-expectations/"
+    },
+    {
+      "id": 10,
+      "tipo": "revision-sistematica",
+      "anio": 2021,
+      "organismo": "J Clin Endocrinol Metab",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33106852/"
+    },
+    {
+      "id": 11,
+      "tipo": "revision",
+      "anio": 2023,
+      "organismo": "J Clin Endocrinol Metab",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37071856/"
+    },
+    {
+      "id": 12,
+      "tipo": "guia",
+      "anio": 2021,
+      "organismo": "ATA, BTA y ETA",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33276704/"
+    },
+    {
+      "id": 13,
+      "tipo": "revision",
+      "anio": 2026,
+      "organismo": "Case Rep Womens Health",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13542375/"
+    },
+    {
+      "id": 14,
+      "tipo": "guia",
+      "anio": 2025,
+      "organismo": "ETA",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12323320/"
+    },
+    {
+      "id": 15,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "NLM (MedlinePlus)",
+      "url": "https://medlineplus.gov/druginfo/meds/a682461.html"
+    },
+    {
+      "id": 16,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/thyroid-hormone-treatment/"
+    },
+    {
+      "id": 17,
+      "tipo": "guia",
+      "anio": 2022,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng230/chapter/Recommendations"
+    },
+    {
+      "id": 18,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism"
+    },
+    {
+      "id": 19,
+      "tipo": "revision",
+      "anio": 2026,
+      "organismo": "ATA",
+      "url": "https://www.thyroid.org/medullary-thyroid-cancer/"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Sin tiroides tu cuerpo deja de fabricar hormona tiroidea; la reemplazas con levotiroxina, en general de por vida [1]",
+      "fuente": 1,
+      "cita": "La duración del tratamiento es, en general, de por vida en el caso de la terapia de sustitución del hipotiroidismo, tras una estrumectomía o tiroidectomía"
+    },
+    {
+      "texto": "El hormigueo en los labios o los dedos y los calambres pueden ser calcio bajo: avisa el mismo día [9]",
+      "fuente": 9,
+      "cita": "Signs of low calcium include numbness and tingling around the mouth or in the fingertips/fingers/hands. Very low calcium levels can lead to muscle spasms of the hands, face, or legs."
+    },
+    {
+      "texto": "Mientras se ajusta la dosis, la TSH se mide cada 3 meses; cuando está estable, una vez al año [2]",
+      "fuente": 2,
+      "cita": "consider measuring TSH every 3 months until the level has stabilised (2 similar measurements within the reference range 3 months apart), and then once a year"
+    },
+    {
+      "texto": "La levotiroxina es T4 fabricada, y el organismo no la distingue de la propia [1]",
+      "fuente": 1,
+      "cita": "El organismo no es capaz de distinguir entre levotiroxina endógena y exógena."
+    },
+    {
+      "texto": "Junto a la tiroides hay cuatro glándulas diminutas, las paratiroides, que controlan el calcio [8]",
+      "fuente": 8,
+      "cita": "The parathyroid glands are four tiny glands that live next to the thyroid and control our body’s calcium levels."
+    },
+    {
+      "texto": "Si te quitaron solo la mitad, no todo esto aplica: quizá no necesites hormona, y no se espera calcio bajo [8]",
+      "fuente": 8,
+      "cita": "When patients undergo thyroid lobectomy, there is no risk of low calcium."
+    },
+    {
+      "texto": "[Cáncer de tiroides](/enfermedades/cancer-de-tiroides), confirmado o con sospecha alta [8]",
+      "fuente": 8,
+      "cita": "Thyroid nodules that are suspicious for thyroid cancer based on thyroid biopsy (aka fine needle aspiration biopsy or FNA) and/or molecular testing Thyroid cancer"
+    },
+    {
+      "texto": "Bocio o nódulos que dificultan respirar o tragar [8]",
+      "fuente": 8,
+      "cita": "Enlarged thyroid gland (aka goiter) that is causing problems with difficulty laying down, swallowing, or breathing."
+    },
+    {
+      "texto": "Hipertiroidismo, por un nódulo o por la enfermedad de Graves [8]",
+      "fuente": 8,
+      "cita": "Hyperthyroidism that is caused by a thyroid nodule that is overproducing thyroid hormone (aka toxic nodule) or by conditions that affect the entire thyroid gland"
+    },
+    {
+      "texto": "El yodo radiactivo no quita la glándula, pero puede dejarla sin función [18]",
+      "fuente": 18,
+      "cita": "You are more likely to have hypothyroidism if you had a thyroid problem before, such as a goiter had surgery or radioactive iodine to correct a thyroid problem"
+    },
+    {
+      "texto": "Con poca hormona: cansancio, frío, piel seca, dolor muscular y ánimo bajo [18]",
+      "fuente": 18,
+      "cita": "fatigue weight gain trouble tolerating cold joint and muscle pain dry skin or dry, thinning hair heavy or irregular menstrual periods or fertility problems slowed heart rate depression"
+    },
+    {
+      "texto": "Con demasiada: palpitaciones, pulso rápido o arritmias [1]",
+      "fuente": 1,
+      "cita": "arritmias cardíacas (ej. fibrilación auricular y extrasístoles), taquicardia, palpitaciones, angor"
+    },
+    {
+      "texto": "Con calcio bajo: hormigueo en labios, dedos de las manos y de los pies, y calambres [7]",
+      "fuente": 7,
+      "cita": "Tingling lips, fingers, and toes (most common) Muscle cramps (most common)"
+    },
+    {
+      "texto": "En la voz: ronquera, menos fuerza al gritar o dificultad para los tonos altos [8]",
+      "fuente": 8,
+      "cita": "This nerve controls a muscle that helps you project your voice and reach a high pitch when singing. Risk of injury is low, but can result in change in singing voice and ability to yell."
+    },
+    {
+      "texto": "No esperes a que falte el aire [9]",
+      "fuente": 9,
+      "cita": "rapid, sudden swelling of the neck that feels tight and affects your ability to breath and swallow is an emergency and requires immediate medical attention"
+    },
+    {
+      "texto": "Hormigueo alrededor de la boca o en las manos, o calambres: llama el mismo día a tu equipo de cirugía [9]",
+      "fuente": 9,
+      "cita": "If you experience any of these symptoms, you should contact your surgeon’s office."
+    },
+    {
+      "texto": "El calcio muy bajo puede causarlos [7]",
+      "fuente": 7,
+      "cita": "Muscle spasms called tetany (can affect the larynx, causing breathing difficulties) … Seizures or breathing problems are an emergency."
+    },
+    {
+      "texto": "Consulta pronto si te atoras con el agua o la ronquera no mejora: puede ser el nervio de la voz [8]",
+      "fuente": 8,
+      "cita": "This can also cause difficulty swallowing thin liquids like water"
+    },
+    {
+      "texto": "Dolor en el pecho, falta de aire o latido muy rápido o irregular mientras tomas levotiroxina: ve a urgencias o llama a la línea 123 [15]",
+      "fuente": 15,
+      "cita": "chest pain, rapid or irregular heartbeat or pulse, uncontrollable shaking of a part of the body, nervousness, anxiety, irritability, difficulty falling asleep or staying asleep, shortness of breath"
+    },
+    {
+      "texto": "Si sigues con síntomas, se añade la T4 libre [2]",
+      "fuente": 2,
+      "cita": "Consider measuring FT4 as well as TSH for adults who continue to have symptoms of hypothyroidism after starting levothyroxine."
+    },
+    {
+      "texto": "Tras quitar toda la glándula se recomienda medir la hormona paratiroidea entre 12 y 24 horas después: ayuda a saber quién no quedará con un problema permanente [5]",
+      "fuente": 5,
+      "cita": "To predict which patients will not develop permanent postsurgical HypoPT, we recommend evaluating serum PTH within 12 to 24 hours post total thyroidectomy"
+    },
+    {
+      "texto": "Si sale baja, hay más riesgo de calcio bajo en esos días [4]",
+      "fuente": 4,
+      "cita": "a postoperative PTH level <15 pg/mL indicates increased risk for acute hypoPT"
+    },
+    {
+      "texto": "La biotina de los suplementos para el pelo y las uñas puede alterar los resultados: avisa al laboratorio [1]",
+      "fuente": 1,
+      "cita": "Si un paciente toma productos con biotina, se debe informar al personal de laboratorio"
+    },
+    {
+      "texto": "La biotina de los suplementos para el pelo y las uñas puede alterar los resultados: avisa al laboratorio [1] y suspéndela al menos 2 días antes [16]",
+      "fuente": 16,
+      "cita": "it is recommended to stop taking biotin containing supplements for 2-3 days prior to thyroid blood tests"
+    },
+    {
+      "texto": "La levotiroxina se ofrece a todas las personas a quienes les quitan toda la tiroides [2]",
+      "fuente": 2,
+      "cita": "Offer levothyroxine to adults, children and young people after a total thyroidectomy"
+    },
+    {
+      "texto": "Se toma en ayunas, al menos 30 minutos antes de comer e idealmente 60 antes del desayuno [14]",
+      "fuente": 14,
+      "cita": "The interval between drug and food or drink intake must be not less than 30 min in any case. However, to obtain an optimal therapeutic efficacy, levothyroxine should be consistently taken either 60 min before breakfast or at bedtime"
+    },
+    {
+      "texto": "Si también te formularon calcio o hierro, primero va la levotiroxina y 4 horas después lo demás [9]",
+      "fuente": 9,
+      "cita": "It is also important to avoid taking calcium, iron, fiber, or multivitamins within 4 hours of taking your thyroid hormone."
+    },
+    {
+      "texto": "El primer análisis de hormona suele pedirse unas 6 semanas después de la cirugía [9]",
+      "fuente": 9,
+      "cita": "Approximately 6 weeks following surgery, your doctor should request a blood test to evaluate your thyroid hormone level."
+    },
+    {
+      "texto": "Antes de eso el resultado puede engañar, porque la levotiroxina tarda en estabilizarse: cada 7 días se elimina solo la mitad [1]",
+      "fuente": 1,
+      "cita": "La semivida de la levotiroxina es aproximadamente de unos 7 días."
+    },
+    {
+      "texto": "Luego viene un control cada 3 meses hasta tener dos resultados parecidos y en rango, y después uno al año [2]",
+      "fuente": 2,
+      "cita": "consider measuring TSH every 3 months until the level has stabilised (2 similar measurements within the reference range 3 months apart), and then once a year"
+    },
+    {
+      "texto": "Pedir más dosis para bajar de peso: las hormonas tiroideas no deben usarse para eso [1]",
+      "fuente": 1,
+      "cita": "Las hormonas tiroideas no deben administrarse para reducción de peso."
+    },
+    {
+      "texto": "Si el cambio es inevitable, se miden TSH y T4 libre a las 6 semanas [14]",
+      "fuente": 14,
+      "cita": "the current treatment should be maintained on the same brand or preparation of levothyroxine. Should any change be necessary and in consideration of the clinical situation, a measurement of FT4 and TSH after 6 weeks is advised."
+    },
+    {
+      "texto": "Que las paratiroides funcionen poco (hipoparatiroidismo) es la complicación más común cuando se operan los dos lados de la tiroides [4]",
+      "fuente": 4,
+      "cita": "Hypoparathyroidism (hypoPT) is the most common complication following bilateral thyroid operations."
+    },
+    {
+      "texto": "Lo habitual es que se recuperen en semanas o meses [9]",
+      "fuente": 9,
+      "cita": "The parathyroid glands usually return to normal functioning within a few weeks or months."
+    },
+    {
+      "texto": "Se considera permanente si dura más de 12 meses [5]",
+      "fuente": 5,
+      "cita": "Clinicians may consider postsurgical HypoPT permanent if it persists for >12 months after surgery."
+    },
+    {
+      "texto": "En 1.636 personas a quienes quitaron toda la tiroides en Suecia, el 6,2 % quedó con un problema permanente confirmado y otro 2,5 % posible [6]",
+      "fuente": 6,
+      "cita": "A total of 1636 patients were included. … 102 (6.2 per cent) had definitive permanent hypoparathyroidism, whereas 41 (2.5 per cent) had possible permanent hypoparathyroidism"
+    },
+    {
+      "texto": "Se trata con calcio y vitamina D activa [5]",
+      "fuente": 5,
+      "cita": "the panel suggests conventional therapy with calcium and active vitamin D metabolites as first-line therapy"
+    },
+    {
+      "texto": "Necesita controles de sangre también para no pasarse: el exceso de calcio puede dañar el riñón [4]",
+      "fuente": 4,
+      "cita": "Monitoring for rebound hypercalcemia is necessary to avoid metabolic and renal complications."
+    },
+    {
+      "texto": "Pregunta cuándo y cómo intentar retirarlo: en el mismo estudio, algunas personas seguían en tratamiento sin que nadie hubiera probado a suspenderlo [6]",
+      "fuente": 6,
+      "cita": "Some patients are overtreated because attempts to stop the treatment are lacking."
+    },
+    {
+      "texto": "Dentro del rango normal del laboratorio, sin suprimirla [2]",
+      "fuente": 2,
+      "cita": "Aim to maintain TSH levels within the reference range when treating primary hypothyroidism with levothyroxine. … avoid using doses that cause TSH suppression or thyrotoxicosis"
+    },
+    {
+      "texto": "Dentro del rango normal [3]",
+      "fuente": 3,
+      "cita": "in patients with an excellent response, TSH is recommended to be maintained within the normal reference range"
+    },
+    {
+      "texto": "Por debajo del rango normal, según riesgos y beneficios [3]",
+      "fuente": 3,
+      "cita": "In patients with biochemical or structural incomplete response, TSH suppression below the reference range is recommended"
+    },
+    {
+      "texto": "Dentro del rango normal [19]",
+      "fuente": 19,
+      "cita": "the dose of levothyroxine adjusted to keep TSH in the normal range. There is no need to keep TSH suppressed in patients with MTC."
+    },
+    {
+      "texto": "Una referencia razonable es de 0,5 a 2,5 mUI/L; la confirma tu equipo [13]",
+      "fuente": 13,
+      "cita": "A reasonable treatment target for women with pre-existing hypothyroidism already on levothyroxine replacement should be 0.5–2.5 mU/L."
+    },
+    {
+      "texto": "En general, la misma de antes del embarazo [3]",
+      "fuente": 3,
+      "cita": "TSH targets in pregnant patients are generally the same as those set before pregnancy"
+    },
+    {
+      "texto": "Mantener la TSH suprimida ya no es la regla después de un cáncer: a largo plazo no se aconseja en riesgo bajo o intermedio sin recurrencia [3]",
+      "fuente": 3,
+      "cita": "long-term TSH suppression is not recommended in low- or intermediate-risk patients without biochemical or structural evidence of recurrence"
+    },
+    {
+      "texto": "La guía británica sí la mantiene muy baja los primeros meses, tras cirugía total y yodo radiactivo [17]",
+      "fuente": 17,
+      "cita": "Offer thyroid hormone at doses that will suppress TSH to below 0.1 mIU/litre to people who have had total or completion thyroidectomy and RAI. 1.4.3 Continue TSH suppression until follow-up review at 9 to 12 months"
+    },
+    {
+      "texto": "Voz: entre el 5 % y el 7 % de las personas tiene ronquera pasajera, y cerca del 0,5 %, una lesión permanente del nervio [8]",
+      "fuente": 8,
+      "cita": "There is a 5-7% risk of temporary hoarseness that gets better on its own as the nerve has time to recover. There is a 0.5% risk of permanent nerve injury."
+    },
+    {
+      "texto": "Si la voz no mejora, pide que te examinen las cuerdas vocales: aun con una lesión permanente hay procedimientos para recuperarla [8]",
+      "fuente": 8,
+      "cita": "If that occurs, the voice can still be brought back to normal with additional procedures."
+    },
+    {
+      "texto": "Peso: el aumento promedio fue de 1,55 kg si operaron un bocio, 1,3 kg si era un cáncer y 5,19 kg si era un hipertiroidismo [10]",
+      "fuente": 10,
+      "cita": "weight gain was more evident in patients undergoing thyroidectomy for hyperthyroidism: 5.19 kg, 95% CI (3.21, 7.17) vs goiter or malignancy 1.55 kg, 95% CI (0.82, 2.27) and 1.30 kg"
+    },
+    {
+      "texto": "Son promedios de estudios muy distintos entre sí [10]",
+      "fuente": 10,
+      "cita": "Severe heterogeneity across studies was observed."
+    },
+    {
+      "texto": "Cansancio con TSH normal: cerca del 15 % de las personas con hipotiroidismo tratado sigue con síntomas [11]",
+      "fuente": 11,
+      "cita": "about 15% of hypothyroid patients experience residual hypothyroid symptoms"
+    },
+    {
+      "texto": "Añadir T3 no ha dado un beneficio constante en catorce ensayos [12]",
+      "fuente": 12,
+      "cita": "Fourteen clinical trials have not shown a consistent benefit of combination therapy with levothyroxine (LT4) and liothyronine (LT3)."
+    },
+    {
+      "texto": "Caminar y las actividades de la casa se pueden desde el inicio [9]",
+      "fuente": 9,
+      "cita": "You will be able to walk and do routine activities of everyday living."
+    },
+    {
+      "texto": "Durante las primeras 2 semanas evita el esfuerzo intenso, girar o estirar mucho el cuello y levantar más de 4,5 kg [9]",
+      "fuente": 9,
+      "cita": "You should avoid lifting anything over 10 pounds, excessive turning or stretching of the neck, and strenuous activity for the first 2 weeks after surgery."
+    },
+    {
+      "texto": "La levotiroxina no se suspende, y puede hacer falta más dosis [1]",
+      "fuente": 1,
+      "cita": "El tratamiento con levotiroxina debe continuarse durante el embarazo y en particular durante la lactancia. Puede ser incluso necesario incrementar la dosis durante el embarazo."
+    },
+    {
+      "texto": "La TSH puede subir desde la semana 4 [1]",
+      "fuente": 1,
+      "cita": "Como el aumento de TSH en suero puede tener lugar a las 4 semanas de gestación"
+    },
+    {
+      "texto": "Acuerda antes con tu médico qué hacer, y llámalo el mismo día de la prueba positiva: las guías aconsejan ajustar la dosis sin esperar al primer control [13]",
+      "fuente": 13,
+      "cita": "Women with pre-existing hypothyroidism are advised to self-initiate levothyroxine dose up-titration by 20–30% once they have a positive pregnancy test"
+    },
+    {
+      "texto": "Tras el parto se vuelve a la dosis anterior y se mide la TSH entre las 6 y las 8 semanas [1]",
+      "fuente": 1,
+      "cita": "la dosis de levotiroxina debe volver a ser la misma que la anterior al embarazo inmediatamente después del parto. Entre 6 y 8 semanas después del parto, deben obtenerse datos de los niveles de TSH en suero."
+    },
+    {
+      "texto": "La mayoría vuelve al trabajo en 1 o 2 semanas [9]",
+      "fuente": 9,
+      "cita": "Most patients can return to work 1-2 weeks following surgery."
+    },
+    {
+      "texto": "Se aconseja medir TSH y T4 libre a los 2 y a los 6 meses de la cirugía, y luego la TSH una vez al año [2]",
+      "fuente": 2,
+      "cita": "Consider measuring TSH and FT4 at 2 and 6 months after surgery, and then TSH (with cascading) once a year for adults, children and young people who have had a hemithyroidectomy."
+    }
+  ],
+  "discrepancias": [
+    "Embarazo: la guía ATA 2026, según la fuente [13], aconseja a la mujer iniciar ella misma un aumento del 20 al 30 % con la prueba positiva. La página no lo dice así: pide llamar el mismo día y no suspender la levotiroxina. Decisión editorial para que Karla la confirme.",
+    "La fuente [13] es un editorial encargado y sin revisión externa por pares. Se usa porque reproduce la guía ATA 2026, que no se pudo leer completa; tampoco la ATA 2025 de cáncer, que se cita por Uludag 2025.",
+    "Separación entre levotiroxina y calcio o hierro: la ficha técnica de Eutirox pide al menos 2 horas; la ATA y la guía ETA 2025, 4 horas. La página dice 4.",
+    "Ayuno: la ficha técnica dice media hora antes del desayuno; ETA 2025, mínimo 30 minutos e idealmente 60; la ATA, 1 hora sin comer ni beber, tampoco café. La página sigue a ETA 2025.",
+    "Frecuencia del hipoparatiroidismo permanente: la ATA dice 1 a 3 %; el estudio regional sueco validado con historias clínicas, 6,2 % confirmado (8,7 % con los posibles); y el registro nacional sueco, 12,5 % en enfermedad benigna, 938 de 7.852 personas (Annebäck, Ann Surg 2021;274(6):e1202-e1208, PubMed 32032086). Se usa el dato validado.",
+    "TSH tras cáncer: NICE NG230 suprime por debajo de 0,1 mUI/L tras cirugía total y yodo hasta la revisión de 9 a 12 meses; ATA 2025 individualiza. La página menciona las dos.",
+    "Meta en el embarazo: 0,5 a 2,5 mUI/L es para hipotiroidismo previo. Tras un cáncer papilar o folicular se mantiene, en general, la de antes del embarazo."
+  ]
+}
