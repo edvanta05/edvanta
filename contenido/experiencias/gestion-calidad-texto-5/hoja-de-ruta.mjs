@@ -139,7 +139,7 @@ export default {
       hitos: [
         { cuando: 'Mes 1', titulo: 'Mirar', texto: 'Recorrido, 48 puntos y tres arreglos urgentes.', tono: 'alerta' },
         { cuando: 'Meses 2 a 4', titulo: 'Decidir', texto: 'Promesa, dueños, cinco procesos y cuatro medidas.', tono: 'normal' },
-        { cuando: 'Meses 5 a 9', titulo: 'Usar', texto: 'Nueve procedimientos, reportes con respuesta, cambios por escrito.', tono: 'normal' },
+        { cuando: 'Meses 5 a 9', titulo: 'Usar', texto: 'Nueve procedi\u00ADmientos, reportes con respuesta, cambios por escrito.', tono: 'normal' },
         { cuando: 'Mes 10', titulo: 'Revisarse', texto: 'Una sede mira a la otra. Once hallazgos.', tono: 'alerta' },
         { cuando: 'Mes 11', titulo: 'Revisión de la dirección', texto: 'Dos horas, tres decisiones.', tono: 'normal' },
         { cuando: 'Mes 12', titulo: 'Mostrar', texto: 'Visita de la clínica. El certificado se decide con datos.', tono: 'bien' },

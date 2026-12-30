@@ -9,7 +9,11 @@ import cambio from './gestion-del-cambio.mjs';
 import clasificacion from './clasificacion-de-cambios.mjs';
 import cultura from './cultura-de-calidad.mjs';
 import hojaDeRuta from './hoja-de-ruta.mjs';
+import { LAMINAS } from './laminas.mjs';
+import { conProcedimiento } from './procedimientos.mjs';
 
 export const CURSO = 'Curso de Gestión de Calidad Farmacéutica';
-export const MIGRACION = '240_clases_texto_gestion_calidad_farmaceutica_5.sql';
-export const CLASES = [introduccion, phva, kaizenLean, cambio, clasificacion, cultura, hojaDeRuta];
+export const MIGRACION = '336_calidad_unidad_5_laminas_y_audio.sql';
+export const CLASES = [introduccion, phva, kaizenLean, cambio, clasificacion, cultura, hojaDeRuta]
+  .map(conProcedimiento)
+  .map((c, i) => (LAMINAS[i] ? { ...c, presentaciones: LAMINAS[i] } : c));
