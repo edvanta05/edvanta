@@ -161,7 +161,7 @@ Escribir un correo breve y llenar un formulario.
 - Clase 1. **Dear Ms. Carter** Abre y cierra un correo.
 - Clase 2. **Please find attached** Envía un documento.
 - Clase 3. **Could you send me…?** Pide algo por escrito.
-- Clase 4. **Fill in the form** Llena un formulario.
+- Clase 4. **Fill out the form** Llena un formulario.
 - Clase 5. **Sorry for the delay** Responde, agradece y discúlpate.
 - Clase 6. **The inbox** Repaso y prueba de la unidad.
 

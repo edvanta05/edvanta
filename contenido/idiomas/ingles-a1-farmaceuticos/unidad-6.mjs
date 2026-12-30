@@ -175,7 +175,7 @@ export const CLASES = [
     cambia: ['in cash: en efectivo', 'your change: su cambio', 'each: cada uno', 'cheaper: más barato', 'dollars: dólares'],
     fijate: { regla: 'Los miles no llevan plural.', mal: 'Fifty thousands pesos.', bien: 'Fifty thousand pesos.', porque: 'thousand y hundred quedan igual después de un número. Uno: How much is it? Varios: How much are they?' },
     sonido: {
-      oido: 'Oyes un precio y dices cuál fue.',
+      oido: 'Oyes una de las dos y dices cuál fue.',
       pares: [['fourteen thousand', 'forty thousand', '14.000 / 40.000'], ['sixteen thousand', 'sixty thousand', '16.000 / 60.000'], ['card', 'cash', 'tarjeta / efectivo']],
       voz: 'Muestra el precio en la pantalla mientras lo dices. thousand empieza con la lengua entre los dientes.',
     },
@@ -209,7 +209,7 @@ export const CLASES = [
       ['Woman', 'Since this morning. Can you give me something?', 'Desde esta mañana. ¿Me puede dar algo?'],
       ['Laura', 'You need to see a doctor now. The hospital is across the street.', 'Necesita ver a un médico ya. El hospital está cruzando la calle.'],
       ['Woman', 'Is it serious?', '¿Es grave?'],
-      ['Laura', "I can't say, but please go now. Can I call someone for you?", 'No le puedo decir, pero vaya ahora, por favor. ¿Llamo a alguien?'],
+      ['Laura', "I can't say, but please don't go alone. Can I call an ambulance for you?", 'No le puedo decir, pero no vaya sola, por favor. ¿Le llamo una ambulancia?'],
     ],
     preguntas: [['¿Qué siente la mujer?', 'Fiebre y dolor en el pecho.'], ['¿Desde cuándo?', 'Desde esta mañana.'], ['¿Qué le dice Laura?', 'Que vaya al médico ya.']],
     frases: [

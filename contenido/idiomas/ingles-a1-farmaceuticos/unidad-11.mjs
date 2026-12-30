@@ -121,7 +121,7 @@ export const CLASES = [
       ['Can I speak to Daniel, please?', '¿Puedo hablar con Daniel, por favor?', 'can ai SPÍIK tu DÁ-niel, plíis'],
       ["Who's calling?", '¿De parte de quién?', 'júus CÓ-ling'],
       ['This is Laura Gómez.', 'Habla Laura Gómez.', 'DIS is …'],
-      ['Can I take a message?', '¿Le tomo el mensaje?', 'can ai téik a MÉ-sech'],
+      ['Can I take a message?', '¿Le tomo el mensaje?', 'can ai téik a MÉ-sidch'],
       ['Can he call me back?', '¿Me puede devolver la llamada?', 'can ji col mi BÁK'],
     ],
     cambia: ['leave a message: dejar un mensaje', 'hold, please: espere en la línea', 'wrong number: número equivocado', 'She is out today: hoy no está', "I'll call later: llamo más tarde"],
@@ -235,7 +235,7 @@ export const CLASES = [
     vueltas: ['Abres la reunión con las frases a la vista.', 'Abres otra y resuelves dos problemas técnicos, sin texto.', 'Diriges una reunión de dos minutos: saludo, tema, una pregunta y cierre.'],
     otra: {
       escena: 'Una reunión con mala conexión.',
-      dialogo: [['Zoe', "Ian, I can't hear you."], ['Ian', 'Sorry, the connection is bad.'], ['Zoe', 'Can you turn off your camera?'], ['Ian', 'OK. Is it better now?'], ['Zoe', 'Yes, much better.']],
+      dialogo: [['Zoe', "Ian, I can't hear you well."], ['Ian', 'Sorry, the connection is bad.'], ['Zoe', 'Can you turn off your camera?'], ['Ian', 'OK. Is it better now?'], ['Zoe', 'Yes, much better.']],
       pregunta: ['¿Cómo lo resuelven?', 'Ian apaga la cámara.'],
     },
     tarea: 'Haz una videollamada de tres minutos con otra persona del curso: solo en inglés, con saludo, tema, una pregunta y cierre.',

@@ -19,7 +19,7 @@ export const CLASES = [
       ['Daniel', 'Do I need safety glasses?', '¿Necesito gafas de seguridad?'],
       ['Laura', 'Yes. Always wear safety glasses here.', 'Sí. Use siempre gafas de seguridad aquí.'],
       ['Daniel', 'And my watch?', '¿Y mi reloj?'],
-      ['Laura', 'Take off your watch, please. You can leave it here.', 'Quítese el reloj, por favor. Puede dejarlo aquí.'],
+      ['Laura', 'Take off your watch before you wash your hands. You can leave it here.', 'Quítese el reloj antes de lavarse las manos. Puede dejarlo aquí.'],
     ],
     preguntas: [['¿Qué se pone Daniel primero?', 'La bata.'], ['¿Qué hace antes de ponerse los guantes?', 'Se lava las manos.'], ['¿Qué se quita?', 'El reloj.']],
     frases: [
@@ -78,7 +78,7 @@ export const CLASES = [
     cambia: ['drink: beber', 'smoke: fumar', 'use your phone: usar el teléfono', 'mix these: mezclar estos', 'It’s wet: está mojado'],
     fijate: { regla: "Para prohibir: don't y el verbo.", mal: 'No eat here.', bien: "Don't eat here.", porque: 'no va con una cosa: No food. Con una acción va don’t. En los avisos escritos se ve completo: Do not enter.' },
     sonido: {
-      oido: 'Oyes una de las dos y dices si se puede o no.',
+      oido: 'Oyes una de las dos y dices cuál fue.',
       pares: [['Open the door.', "Don't open the door.", 'ábrala / no la abra'], ['hot', 'hat', 'caliente / sombrero'], ['eat', 'it', 'comer / eso']],
       voz: 'eat lleva la i larga; it, corta. En don’t la fuerza es clara: que nadie oiga lo contrario.',
     },
@@ -115,7 +115,7 @@ export const CLASES = [
     preguntas: [['¿Qué le falta a Susan para entrar?', 'El tapabocas.'], ['¿Puede tomar fotos?', 'No, pero puede tomar notas.'], ['¿Qué le pide Laura al final?', 'Que se quede con ella.']],
     frases: [
       ['Can I go in now?', '¿Puedo entrar ya?', 'can ai góu ÍN náu'],
-      ["You can't go in without a mask.", 'No puede entrar sin tapabocas.', 'iu CÁNT góu in ui-ZÁUT a mask'],
+      ["You can't go in without a mask.", 'No puede entrar sin tapabocas.', 'iu CÁNT góu in ui-DÁUT a mask'],
       ['You can take notes.', 'Puede tomar notas.', 'iu can téik NÓUTS'],
       ["I'm sorry, you can't.", 'Lo siento, no puede.', 'aim SÓ-ri, iu CÁNT'],
       ['Please stay with me.', 'Por favor, quédese conmigo.', 'plíis STÉI uíd mi'],
@@ -123,7 +123,7 @@ export const CLASES = [
     cambia: ['take pictures: tomar fotos', 'use this door: usar esta puerta', 'come back later: volver más tarde', 'without gloves: sin guantes', 'without a badge: sin escarapela'],
     fijate: { regla: 'Después de can va el verbo solo.', mal: 'You can to take notes.', bien: 'You can take notes.', porque: 'can no lleva to ni s, y es igual para todos: I can, she can, they can.' },
     sonido: {
-      oido: 'Oyes una de las dos y dices si se puede o no.',
+      oido: 'Oyes una de las dos y dices cuál fue.',
       pares: [['I can go in.', "I can't go in.", 'puedo / no puedo'], ['You can touch it.', "You can't touch it.", 'puede / no puede'], ['now', 'no', 'ahora / no']],
       voz: 'can se dice rápido y sin fuerza: you c’n TAKE notes. can’t va fuerte: you CAN’T go in. Esa diferencia es la que se oye.',
     },
@@ -170,8 +170,8 @@ export const CLASES = [
     fijate: { regla: 'Con cosas de dos piezas: a pair of.', mal: 'I need one glasses.', bien: 'I need a pair of glasses.', porque: 'glasses y gloves van en plural. Una caja es a box of gloves; un par, a pair of gloves.' },
     sonido: {
       oido: 'Oyes una de las dos y dices cuál fue.',
-      pares: [['small', 'smell', 'pequeño / oler'], ['size', 'sides', 'talla / lados'], ['big', 'bag', 'grande / bolsa']],
-      voz: 'small empieza con s, sin e: small. En a box of se une todo: a-bók-sof.',
+      pares: [['small', 'smell', 'pequeño / oler'], ['size', 'side', 'talla / lado'], ['big', 'bag', 'grande / bolsa']],
+      voz: 'small empieza con s, sin e: small. En a box of se une todo: a-BÁK-sof.',
     },
     guiada: [
       ['Pide unas gafas.', 'I need a pair of glasses, please.'], ['Te preguntan la talla: grande.', 'Large, please.'], ['Di que los guantes te quedan pequeños.', 'These gloves are too small.'],

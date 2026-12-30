@@ -79,7 +79,7 @@ export const CLASES = [
     cambia: ['January: enero', 'July: julio', 'October: octubre', 'this month: este mes', 'next year: el próximo año'],
     fijate: { regla: 'En Estados Unidos el mes va primero.', mal: '05/06 = 5 de junio', bien: '05/06 = May 6', porque: 'En Colombia escribimos día y mes. Para no equivocarse, di el mes con su nombre. Con mes: in March; con día: on May 6.' },
     sonido: {
-      oido: 'Oyes un mes y dices cuál fue.',
+      oido: 'Oyes una de las dos y dices cuál fue.',
       pares: [['June', 'July', 'junio / julio'], ['March', 'May', 'marzo / mayo'], ['sixth', 'sixteenth', '6 / 16']],
       voz: 'Los años se dicen de a dos: 2028, twenty twenty-eight. La fuerza: Ju-LY, Oc-TO-ber, ex-PIRE.',
     },
@@ -234,7 +234,7 @@ export const CLASES = [
     vueltas: ['Comparas una etiqueta con la orden, con las dos a la vista.', 'La tutora lee y tú miras solo el documento: dices si es igual.', 'Tú lees en voz alta y otra persona verifica; hay dos errores escondidos.'],
     otra: {
       escena: 'Un farmacéutico revisa un pedido.',
-      dialogo: [['Kim', 'The order says sixty capsules.'], ['Ray', 'The label says sixteen.'], ['Kim', "I think there's a mistake. Can you check it?"], ['Ray', "You're right. It's sixteen in the box."]],
+      dialogo: [['Kim', 'The order says sixty capsules.'], ['Ray', 'The label says sixteen.'], ['Kim', "I think there's a mistake. Can you check it?"], ['Ray', "You're right. There are only sixteen in the box."]],
       pregunta: ['¿Qué dato no coincide?', 'La cantidad: 60 en la orden y 16 en la etiqueta.'],
     },
     tarea: 'Compara una etiqueta con otra del mismo producto. Graba cuatro frases: qué es igual y qué es distinto.',

@@ -31,7 +31,7 @@ export const CLASES = [
       ['The subject is «Audit visit».', 'El asunto es «Visita de auditoría».', 'de SÁB-yect is Ó-dit VÍ-sit'],
     ],
     cambia: ['Hi Daniel,: hola, Daniel:', 'Dear team,: estimado equipo:', 'Thank you,: gracias,', 'Kind regards,: saludos cordiales,', 'about your order: sobre su pedido'],
-    fijate: { regla: 'Después del saludo va coma, no dos puntos.', mal: 'Dear Ms. Carter: (al estilo del español)', bien: 'Dear Ms. Carter,', porque: 'En inglés se usa coma tras el saludo y la frase siguiente empieza con mayúscula. Dos puntos existen, pero suenan muy formales.' },
+    fijate: { regla: 'Ms. y Mr. van con el apellido, no con el nombre.', mal: 'Dear Ms. Susan,', bien: 'Dear Ms. Carter,', porque: 'Con el nombre solo se escribe Dear Susan. En un correo basta la coma tras el saludo; en cartas formales de Estados Unidos también verás dos puntos: Dear Ms. Carter:' },
     sonido: {
       oido: 'Oyes una de las dos y dices cuál fue.',
       pares: [['dear', 'here', 'estimado / aquí'], ['Ms.', 'Mr.', 'señora / señor'], ['regards', 'records', 'saludos / registros']],
@@ -78,7 +78,7 @@ export const CLASES = [
       ["I'm sending the pictures too.", 'También envío las fotos.', 'aim SÉN-ding de PÍC-chers tu'],
     ],
     cambia: ['the certificate: el certificado', 'the list: la lista', 'the signed document: el documento firmado', 'page three: la página tres', 'a link: un enlace'],
-    fijate: { regla: 'Adjuntar es attach; atender es otra cosa.', mal: 'I adjunt the report.', bien: 'Please find attached the report. / I attached the report.', porque: 'La primera es más formal; con un colega basta: Here is the report.' },
+    fijate: { regla: 'Adjuntar es attach.', mal: 'I adjunt the report.', bien: 'Please find attached the report. / I attached the report.', porque: 'La primera es más formal; con un colega basta: Here is the report.' },
     sonido: {
       oido: 'Oyes una de las dos y dices cuál fue.',
       pares: [['file', 'fill', 'archivo / llenar'], ['attached', 'attack', 'adjunto / ataque'], ['send', 'sent', 'enviar / enviado']],
@@ -119,7 +119,7 @@ export const CLASES = [
     frases: [
       ['Could you send me the certificate, please?', '¿Me podría enviar el certificado, por favor?', 'cud iu SÉND mi de cer-TÍ-fi-ket, plíis'],
       ['When do you need it?', '¿Para cuándo lo necesita?', 'uén du iu NÍID it'],
-      ['I need it by Thursday.', 'Lo necesito a más tardar el jueves.', 'ai níid it bai ZÚRS-dei'],
+      ['I need it by Thursday.', 'Lo necesito a más tardar el jueves.', 'ai níid it bai ZÉRS-dei'],
       ["I'll send both tomorrow.", 'Envío los dos mañana.', 'áil send BÓUZ tu-MÓ-rou'],
       ['Thank you for your help.', 'Gracias por su ayuda.', 'zénk iu for ior JÉLP'],
     ],
@@ -127,7 +127,7 @@ export const CLASES = [
     fijate: { regla: 'could you suena más amable que can you.', mal: 'Send me the certificate.', bien: 'Could you send me the certificate, please?', porque: 'La orden sola, por escrito, suena dura. Con could you y please pides lo mismo y te responden mejor.' },
     sonido: {
       oido: 'Oyes una de las dos y dices cuál fue.',
-      pares: [['could', 'good', 'podría / bueno'], ['both', 'boat', 'ambos / bote'], ['need it', 'needed', 'lo necesito / necesité']],
+      pares: [['could', 'good', 'podría / bueno'], ['both', 'boat', 'ambos / bote'], ['need', 'needed', 'necesito / necesité']],
       voz: 'En could la l no suena: cud. Se une con you: «cúd-yu».',
     },
     guiada: [
@@ -148,12 +148,12 @@ export const CLASES = [
     repaso: [['¿Me podría enviar el certificado?', 'Could you send me the certificate?'], ['¿Para cuándo lo necesita?', 'When do you need it?'], ['Lo necesito a más tardar el jueves.', 'I need it by Thursday.'], ['Gracias por su ayuda.', 'Thank you for your help.'], ['De la clase 2: Adjunto encontrará el informe.', 'Please find attached the report.']],
   },
   {
-    n: 4, titulo: 'Fill in the form', es: 'Llena un formulario',
+    n: 4, titulo: 'Fill out the form', es: 'Llena un formulario',
     puedo: ['Entender los campos de un formulario.', 'Dar mis datos con el formato correcto.'],
     recuerda: 'Sin mirar: pide un documento para el viernes. Después piensa: ¿qué te piden siempre en un formulario?',
     escena: 'Nina se inscribe a un congreso y Emma le ayuda por teléfono.',
     dialogo: [
-      ['Emma', "Let's fill in the form. What's your first name?", 'Llenemos el formulario. ¿Cuál es tu nombre?'],
+      ['Emma', "Let's fill out the form. What's your first name?", 'Llenemos el formulario. ¿Cuál es tu nombre?'],
       ['Nina', 'Nina. N-I-N-A.', 'Nina. N-I-N-A.'],
       ['Emma', 'And your last name?', '¿Y tu apellido?'],
       ['Nina', 'Vargas Ruiz. Do I write both?', 'Vargas Ruiz. ¿Escribo los dos?'],
@@ -165,7 +165,7 @@ export const CLASES = [
     ],
     preguntas: [['¿Cuántos apellidos escribe Nina?', 'Los dos.'], ['¿Cuándo nació?', 'El 9 de marzo de 2001.'], ['¿Qué hace al final?', 'Firma abajo y hace clic en «Enviar».']],
     frases: [
-      ['Fill in the form, please.', 'Llene el formulario, por favor.', 'FÍL in de FÓRM, plíis'],
+      ['Fill out the form, please.', 'Llene el formulario, por favor.', 'fil ÁUT de FÓRM, plíis'],
       ['What is your date of birth?', '¿Cuál es su fecha de nacimiento?', 'uát is ior DÉIT of BÉRZ'],
       ['What is your job title?', '¿Cuál es su cargo?', 'uát is ior YÁB TÁI-tol'],
       ['Where do I sign?', '¿Dónde firmo?', 'uér du ai SÁIN'],
@@ -183,17 +183,17 @@ export const CLASES = [
       ['¿Qué significa «Required field»?', 'Campo obligatorio.'], ['Di tu cargo.', "I'm a …"],
     ],
     conversa: [
-      ["Let's fill in a form. You can use invented data. What's your first name?", '…'], ["And your last name? How do you spell it?", '…'], ['What is your date of birth?', '…'],
+      ["Let's fill out a form. You can use invented data. What's your first name?", '…'], ["And your last name? How do you spell it?", '…'], ['What is your date of birth?', '…'],
       ['What is your job title?', "I'm …"], ['Great. Any questions?', 'Where do I sign?'],
     ],
     vueltas: ['Llenas el formulario de Nina, con ayuda.', 'Llenas otro distinto, sin ayuda y con datos inventados.', 'Entrevistas a otra persona y llenas su formulario; ella verifica cada dato.'],
     otra: {
       escena: 'En la entrada de un congreso.',
-      dialogo: [['Desk', 'Please fill in this form.'], ['Guest', 'Is the phone number required?'], ['Desk', "No, it isn't. Only your name and email."], ['Guest', 'OK. Can I use your pen?']],
+      dialogo: [['Desk', 'Please fill out this form.'], ['Guest', 'Is the phone number required?'], ['Desk', "No, it isn't. Only your name and email."], ['Guest', 'OK. Can I use your pen?']],
       pregunta: ['¿Qué datos son obligatorios?', 'El nombre y el correo.'],
     },
     tarea: 'Busca un formulario en inglés, léelo y escribe qué pide cada campo. No lo envíes ni pongas tus datos reales.',
-    repaso: [['Llene el formulario, por favor.', 'Fill in the form, please.'], ['¿Cuál es su fecha de nacimiento?', 'What is your date of birth?'], ['¿Dónde firmo?', 'Where do I sign?'], ['¿Cuál es su cargo?', 'What is your job title?'], ['De la clase 3: Lo necesito a más tardar el jueves.', 'I need it by Thursday.']],
+    repaso: [['Llene el formulario, por favor.', 'Fill out the form, please.'], ['¿Cuál es su fecha de nacimiento?', 'What is your date of birth?'], ['¿Dónde firmo?', 'Where do I sign?'], ['¿Cuál es su cargo?', 'What is your job title?'], ['De la clase 3: Lo necesito a más tardar el jueves.', 'I need it by Thursday.']],
   },
   {
     n: 5, titulo: 'Sorry for the delay', es: 'Responde, agradece y discúlpate',
@@ -211,7 +211,7 @@ export const CLASES = [
     ],
     preguntas: [['¿Cuándo escribió la señora Carter?', 'El lunes.'], ['¿Cuántas veces conviene disculparse?', 'Una.'], ['¿Para cuándo estará el informe?', 'A más tardar el lunes.']],
     frases: [
-      ['Thank you for your message.', 'Gracias por su mensaje.', 'zénk iu for ior MÉ-sech'],
+      ['Thank you for your message.', 'Gracias por su mensaje.', 'zénk iu for ior MÉ-sidch'],
       ['I am sorry for the delay.', 'Disculpe la demora.', 'ai am SÓ-ri for de di-LÉI'],
       ['You will have it by Monday.', 'Lo tendrá a más tardar el lunes.', 'iu uíl JÁV it bai MÁN-dei'],
       ['The report is not ready yet.', 'El informe todavía no está listo.', 'de ri-PÓRT is nat RÉ-di iét'],

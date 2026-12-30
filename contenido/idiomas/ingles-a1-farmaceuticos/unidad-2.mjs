@@ -34,7 +34,7 @@ export const CLASES = [
     sonido: {
       oido: 'Oyes una hora y dices cuál fue.',
       pares: [['four fifteen', 'four fifty', '4:15 / 4:50'], ['two', 'ten', '2 / 10'], ['six', 'seven', '6 / 7']],
-      voz: 'La hora va al final y lleva la fuerza: I start at SE-ven. En start no agregues una e al comienzo: start, no «estart».',
+      voz: 'La hora va al final y lleva la fuerza: I start at SE-ven. En start no agregues una e al comienzo: start, no «estart». La Z de estas guías no es nuestra s: es la th, con la lengua entre los dientes, como en ZÉR-ti.',
     },
     guiada: [
       ['Di en voz alta: 7:30, 9:00, 4:45', "seven thirty, nine o'clock, four forty-five"], ['Completa: I finish ___ five.', 'at'], ['Ordena: time / you / What / do / start / ?', 'What time do you start?'],
@@ -83,7 +83,7 @@ export const CLASES = [
     },
     guiada: [
       ['Completa: I test samples ___ the morning.', 'in'], ['Completa: I work ___ night.', 'at'], ['Une las dos ideas con then: check my email / test samples', 'I check my email. Then I test samples.'],
-      ['Corrige: I talk with the team in the night.', 'I talk to my team at night.'], ['Te preguntan: Do you work at night? (No)', "No, I don't."],
+      ['Corrige: I talk to my team in the night.', 'I talk to my team at night.'], ['Te preguntan: Do you work at night? (No)', "No, I don't."],
     ],
     conversa: [
       ['Hi! What do you do in the morning?', 'I … Then I …'], ['Interesting! And in the afternoon?', 'I …'], ['Do you write reports?', "Yes, I do. / No, I don't."],
@@ -120,10 +120,10 @@ export const CLASES = [
       ['Once a week.', 'Una vez a la semana.', 'uáns a UÍIK'],
     ],
     cambia: ['every day: todos los días', 'twice a week: dos veces a la semana', 'once a month: una vez al mes', 'sometimes: a veces', 'the temperature: la temperatura'],
-    fijate: { regla: 'always, usually y never van antes del verbo.', mal: 'I check always the balance.', bien: 'I always check the balance.', porque: 'En español podemos moverlos. En inglés van entre la persona y el verbo. Con never no se usa don’t.' },
+    fijate: { regla: 'always, usually y never van antes del verbo.', mal: 'I check always the balance.', bien: 'I always check the balance.', porque: 'En español podemos moverlos. En inglés van entre la persona y el verbo; solo con am, is y are van después: I’m always here. Con never no se usa don’t.' },
     sonido: {
-      oido: 'Oyes un día y dices cuál fue.',
-      pares: [['Tuesday', 'Thursday', 'martes / jueves'], ['Saturday', 'Sunday', 'sábado / domingo'], ['once', 'ones', 'una vez / unos']],
+      oido: 'Oyes una de las dos y dices cuál fue.',
+      pares: [['Tuesday', 'Thursday', 'martes / jueves'], ['Saturday', 'Sunday', 'sábado / domingo'], ['once', 'twice', 'una vez / dos veces']],
       voz: 'Los días llevan la fuerza al principio: MON-day, WENS-day, THURS-day. En Wednesday la primera d no suena.',
     },
     guiada: [
@@ -150,14 +150,14 @@ export const CLASES = [
     escena: 'Susan llama para saber quién la puede atender el sábado.',
     dialogo: [
       ['Susan', 'Hi, Laura. Do you work on Saturdays?', 'Hola, Laura. ¿Trabajas los sábados?'],
-      ['Laura', "No, I don't. I work from Monday to Friday.", 'No. Trabajo de lunes a viernes.'],
+      ['Laura', "No, I don't. I usually work from Monday to Friday.", 'No. Normalmente trabajo de lunes a viernes.'],
       ['Susan', 'Does Andrés work on Saturdays?', '¿Andrés trabaja los sábados?'],
       ['Laura', 'Yes, he does. He starts at eight.', 'Sí. Empieza a las ocho.'],
       ['Susan', 'Does he speak English?', '¿Habla inglés?'],
       ['Laura', "Yes, a little. But he doesn't work in quality assurance.", 'Sí, un poco. Pero no trabaja en aseguramiento de la calidad.'],
       ['Susan', "That's OK. Thank you!", 'Está bien. ¡Gracias!'],
     ],
-    preguntas: [['¿Qué días trabaja Laura?', 'De lunes a viernes.'], ['¿A qué hora empieza Andrés el sábado?', 'A las ocho.'], ['¿Andrés habla inglés?', 'Sí, un poco.']],
+    preguntas: [['¿Qué días trabaja Laura?', 'Normalmente, de lunes a viernes.'], ['¿A qué hora empieza Andrés el sábado?', 'A las ocho.'], ['¿Andrés habla inglés?', 'Sí, un poco.']],
     frases: [
       ['Do you work on Saturdays?', '¿Trabajas los sábados?', 'du iu uérk on SÁ-ter-deis'],
       ['I work from Monday to Friday.', 'Trabajo de lunes a viernes.', 'ai uérk from MÁN-dei tu FRÁI-dei'],
@@ -168,7 +168,7 @@ export const CLASES = [
     cambia: ['speak Spanish: hablar español', 'use this machine: usar esta máquina', 'work the night shift: trabajar en el turno de la noche', 'have a meeting: tener una reunión', 'need help: necesitar ayuda'],
     fijate: { regla: 'Con does y doesn’t, el verbo pierde la s.', mal: 'Does he works on Saturdays?', bien: 'Does he work on Saturdays?', porque: 'La s ya está en does. Se dice he works, pero does he work? y he doesn’t work.' },
     sonido: {
-      oido: 'Oyes una de las dos y dices si es sí o no.',
+      oido: 'Oyes una de las dos y dices cuál fue.',
       pares: [['I do', "I don't", 'sí / no'], ['he does', "he doesn't", 'sí / no'], ['Do you…?', 'Does he…?', 'tú / él']],
       voz: 'En una pregunta de sí o no, la voz sube al final: Do you work on SA-turdays? En el no, la fuerza va en don’t.',
     },
@@ -196,7 +196,7 @@ export const CLASES = [
     escena: 'Laura le presenta su equipo a Grace en una videollamada.',
     dialogo: [
       ['Grace', 'Tell me about your team, Laura.', 'Cuéntame de tu equipo, Laura.'],
-      ['Laura', 'We are four people. Andrés prepares the samples.', 'Somos cuatro personas. Andrés prepara las muestras.'],
+      ['Laura', 'There are four of us. Andrés prepares the samples.', 'Somos cuatro personas. Andrés prepara las muestras.'],
       ['Grace', 'And who checks the results?', '¿Y quién revisa los resultados?'],
       ['Laura', 'Marta. She checks the results and signs the reports.', 'Marta. Ella revisa los resultados y firma los informes.'],
       ['Grace', 'What does Leo do?', '¿Qué hace Leo?'],
@@ -205,7 +205,7 @@ export const CLASES = [
     ],
     preguntas: [['¿Cuántas personas son?', 'Cuatro.'], ['¿Qué hace Marta?', 'Revisa los resultados y firma los informes.'], ['¿Quién limpia los equipos?', 'Leo.']],
     frases: [
-      ['We are four people.', 'Somos cuatro personas.', 'uí ar for PÍI-pol'],
+      ['There are four of us.', 'Somos cuatro personas.', 'der ar FÓR of as'],
       ['Andrés prepares the samples.', 'Andrés prepara las muestras.', '… pri-PÉRS de SÁM-pols'],
       ['She checks the results.', 'Ella revisa los resultados.', 'shi CHÉKS de ri-SÁLTS'],
       ['What does Leo do?', '¿Qué hace Leo?', 'uát das LÍ-ou du'],
@@ -220,20 +220,20 @@ export const CLASES = [
     },
     guiada: [
       ['Completa: Marta ___ the reports. (sign)', 'signs'], ['Completa: Leo works here. ___ work is important.', 'His'], ['Pregunta qué hace Marta.', 'What does Marta do?'],
-      ['Corrige: We are four peoples.', 'We are four people.'], ['Di: Nuestro equipo prepara las muestras.', 'Our team prepares the samples.'],
+      ['Corrige: We are four.', 'There are four of us.'], ['Di: Nuestro equipo prepara las muestras.', 'Our team prepares the samples.'],
     ],
     conversa: [
-      ['Tell me about your team. How many people are there?', 'We are … people.'], ['Who prepares the work in the morning?', '… prepares …'], ['What does your boss do?', 'He … / She …'],
+      ['Tell me about your team. How many people are there?', 'There are … of us.'], ['Who prepares the work in the morning?', '… prepares …'], ['What does your boss do?', 'He … / She …'],
       ['And what do you do in the team?', 'I …'], ['It sounds like a great team!', 'Thank you! …'],
     ],
     vueltas: ['Presentas al equipo de Laura con la lista a la vista.', 'Presentas a tu equipo (con nombres inventados si prefieres), solo con los nombres.', 'Respondes a Grace qué hace cada uno, sin ayuda y en menos de 45 segundos.'],
     otra: {
       escena: 'El equipo de una farmacia de barrio.',
-      dialogo: [['Host', 'Who works here?'], ['Owner', 'We are three. Ana helps the patients.'], ['Owner', 'Tom orders the medicines.'], ['Owner', 'And Kim cleans and answers the phone.']],
+      dialogo: [['Host', 'Who works here?'], ['Owner', 'There are three of us. Ana helps the patients.'], ['Owner', 'Tom orders the medicines.'], ['Owner', 'And Kim cleans and answers the phone.']],
       pregunta: ['¿Quién pide los medicamentos?', 'Tom.'],
     },
     tarea: 'Graba la presentación de tu equipo: cuántos son, qué hacen dos personas y qué haces tú.',
-    repaso: [['Somos cuatro personas.', 'We are four people.'], ['Ella revisa los resultados.', 'She checks the results.'], ['¿Qué hace Leo?', 'What does Leo do?'], ['Su trabajo (de él) es importante.', 'His work is important.'], ['De la clase 4: ¿Él trabaja los sábados?', 'Does he work on Saturdays?']],
+    repaso: [['Somos cuatro personas.', 'There are four of us.'], ['Ella revisa los resultados.', 'She checks the results.'], ['¿Qué hace Leo?', 'What does Leo do?'], ['Su trabajo (de él) es importante.', 'His work is important.'], ['De la clase 4: ¿Él trabaja los sábados?', 'Does he work on Saturdays?']],
   },
 ];
 

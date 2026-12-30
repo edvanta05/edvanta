@@ -71,18 +71,18 @@ export const CLASES = [
     ],
     preguntas: [['¿Cuántos frascos están rotos?', 'Dos.'], ['¿Qué falta?', 'Un prospecto.'], ['¿Qué pide Daniel?', 'Fotos.']],
     frases: [
-      ['The box is damaged.', 'La caja está dañada.', 'de báx is DÁ-mechd'],
+      ['The box is damaged.', 'La caja está dañada.', 'de báx is DÁ-midchd'],
       ['Two bottles are broken.', 'Dos frascos están rotos.', 'tú BÁ-tols ar BRÓU-ken'],
       ['One leaflet is missing.', 'Falta un prospecto.', 'uán LÍIF-let is MÍ-sing'],
       ['Is anything missing?', '¿Falta algo?', 'is É-ni-zing MÍ-sing'],
       ["I'm sending the pictures now.", 'Envío las fotos ahora.', 'aim SÉN-ding de PÍC-chers náu'],
     ],
     cambia: ['open: abierto', 'dirty: sucio', 'scratched: rayado', 'the wrong color: de otro color', 'empty: vacío'],
-    fijate: { regla: 'Si algo falta: is missing.', mal: 'It lacks two bottles. / Miss two bottles.', bien: 'Two bottles are missing.', porque: 'En inglés lo que falta va primero, igual que con el dolor: my head hurts, two bottles are missing.' },
+    fijate: { regla: 'Si algo falta: is missing.', mal: 'Miss two bottles.', bien: 'Two bottles are missing.', porque: 'En inglés lo que falta va primero, igual que con el dolor: my head hurts, two bottles are missing.' },
     sonido: {
       oido: 'Oyes una de las dos y dices cuál fue.',
       pares: [['broken', 'open', 'roto / abierto'], ['missing', 'mixing', 'falta / mezclando'], ['dirty', 'thirty', 'sucio / treinta']],
-      voz: 'damaged se dice en dos golpes: DÁ-mechd. No digas «da-ma-ged».',
+      voz: 'damaged se dice en dos golpes: DÁ-midchd. No digas «da-ma-ged».',
     },
     guiada: [
       ['Di que tres cajas están abiertas.', 'Three boxes are open.'], ['Di que falta la etiqueta.', 'The label is missing.'], ['Corrige: Miss one box.', 'One box is missing.'],
@@ -127,7 +127,7 @@ export const CLASES = [
     cambia: ['last night: anoche', 'last week: la semana pasada', 'on Tuesday: el martes', 'three days ago: hace tres días', 'at noon: al mediodía'],
     fijate: { regla: 'ago va al final.', mal: 'Ago two hours.', bien: 'Two hours ago.', porque: 'En español «hace» va antes; en inglés ago va después del tiempo. was para uno; were para varios y para you.' },
     sonido: {
-      oido: 'Oyes una de las dos y dices si es ahora o antes.',
+      oido: 'Oyes una de las dos y dices cuál fue.',
       pares: [['it is', 'it was', 'está / estaba'], ['we are', 'we were', 'estamos / estábamos'], ['was', "wasn't", 'estaba / no estaba']],
       voz: 'was y were suenan suaves y rápidas. La fuerza va en lo importante: it was O-pen.',
     },
@@ -136,7 +136,7 @@ export const CLASES = [
       ['Pregunta quién estaba aquí.', 'Who was here?'], ['Di que no estabas aquí el lunes.', "I wasn't here on Monday."],
     ],
     conversa: [
-      ['When was the problem?', 'It was …'], ['Was the box open?', "Yes, it was. / No, it wasn't."], ['Were you here yesterday?', "Yes, I was. / No, I wasn't."],
+      ['When was this?', 'It was …'], ['Was the box open?', "Yes, it was. / No, it wasn't."], ['Were you here yesterday?', "Yes, I was. / No, I wasn't."],
       ['Who was here with you?', '… was here. / … were here.'], ['What was the temperature?', 'It was … degrees.'],
     ],
     vueltas: ['Respondes a Susan con el registro a la vista.', 'Respondes sobre otro caso, solo con las horas y los nombres.', 'Cuentas en orden: ayer, esta mañana, hace una hora, ahora.'],
@@ -176,7 +176,7 @@ export const CLASES = [
     sonido: {
       oido: 'Oyes una de las dos y dices si es ahora o ya pasó.',
       pares: [['we stop', 'we stopped', 'paramos / paramos ayer'], ['I call', 'I called', 'llamo / llamé'], ['we find', 'we found', 'encontramos / ya encontramos']],
-      voz: 'La -ed casi nunca suena como sílaba aparte: stopt, cold, chekt. No digas «sto-ped».',
+      voz: 'La -ed solo suena como sílaba aparte después de t o d: tested, printed. En los demás no: stopt, cold, chekt. No digas «sto-ped».',
     },
     guiada: [
       ['Pasado de call: Yesterday I ___ Daniel.', 'called'], ['Corrige: Did you stopped the line?', 'Did you stop the line?'], ['Di que no enviaron el lote.', "We didn't send the batch."],

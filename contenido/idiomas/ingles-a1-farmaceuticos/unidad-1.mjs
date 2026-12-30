@@ -149,8 +149,8 @@ export const CLASES = [
     vueltas: ['Presentas a Andrés, con sus datos a la vista.', 'Presentas a una compañera real (o inventada), solo con tres palabras clave.', 'Presentas a dos personas seguidas, sin ayuda y en menos de 30 segundos.'],
     otra: {
       escena: 'Un recorrido por la planta.',
-      dialogo: [['Guide', "This is Marta. She's a supervisor."], ['Guide', 'She works in production.'], ['Guide', "And this is Leo. He's a technician."], ['Guide', 'He works in quality assurance.']],
-      pregunta: ['¿Quién trabaja en producción?', 'Marta.'],
+      dialogo: [['Guide', "This is Julia. She's a supervisor."], ['Guide', 'She works in production.'], ['Guide', "And this is Tom. He's a technician."], ['Guide', 'He works in quality assurance.']],
+      pregunta: ['¿Quién trabaja en producción?', 'Julia.'],
     },
     tarea: 'Graba la presentación de dos compañeros (con nombres inventados si prefieres): quién es, qué hace y en qué área trabaja.',
     repaso: [['Él es mi colega.', 'This is my colleague.'], ['Ella es química farmacéutica.', "She's a pharmacist."], ['Él trabaja en el laboratorio.', 'He works in the lab.'], ['¿Dónde trabajas?', 'Where do you work?'], ['De la clase 2: ¿Puede repetirlo?', 'Can you repeat that, please?']],
