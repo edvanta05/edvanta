@@ -675,7 +675,7 @@ export function datosDeGuia(guia, { canonical, sitio = 'https://edvanta.co' }) {
     ...(seo ? { keywords: [seo.consulta, ...seo.consultas].join(', ') } : {}),
     inLanguage: 'es',
     url: canonical,
-    ...(guia.portada ? { image: `${sitio}${guia.portada}` } : {}),
+    ...(guia.portada ? { image: guia.portada.startsWith('/') ? `${sitio}${guia.portada}` : guia.portada } : {}),
     author: { '@type': 'Person', name: 'Karla Melissa Hernández Salcedo', jobTitle: 'Química Farmacéutica Clínica' },
     publisher: { '@type': 'Organization', name: 'Edvanta', url: sitio },
     ...(curso ? { provider: { '@type': 'Organization', name: marca.nombre } } : { bookFormat: 'https://schema.org/EBook' }),

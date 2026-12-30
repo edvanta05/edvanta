@@ -1,10 +1,12 @@
 /**
  * Los textos de una página con diseño propio. Se editan sobre el original:
- * ni la estructura ni las imágenes ni los datos técnicos cambian desde aquí.
+ * las guías también permiten elegir una portada pública.
  */
 import { memo, useCallback, useEffect, useId, useMemo, useRef, useState } from 'react';
 import { ArrowDown, ArrowUp, Lock, Plus, RotateCcw, Trash2 } from 'lucide-react';
 import { leerRuta, ponerRuta } from '../../../api/lib/estudio/rutas.js';
+import CampoMedio from './bloques/CampoMedio';
+import { portadaDe, portadaVisible } from '../../data/portadas';
 import { plural } from '../../aula/labels';
 import { Button, IconButton } from '../../aula/ui/Button';
 import { Checkbox } from '../../aula/ui/Form';
@@ -111,11 +113,23 @@ export default function CuerpoFicha({ datos, onChange, soloLectura = false, cont
   const grupos = [];
   for (const c of visibles) { let g = grupos.find((x) => x.clave === c.grupo); if (!g) { g = { clave: c.grupo, campos: [] }; grupos.push(g); } g.campos.push(c); }
   const abrirTodo = Boolean(buscar) || soloCambios || grupos.length <= 3;
+  const clave = contenido?.tipo === 'guia' && contenido.ruta?.startsWith('/guia/') ? contenido.ruta.slice(6) : '';
+  const tapa = portadaVisible(portadaDe(clave));
   const hayVenta = !comercial && campos.some((c) => c.clase === 'comercial');
 
   return (
     <div className="flex flex-col gap-5">
-      <p className="max-w-prose text-sm leading-relaxed text-[var(--aula-muted)]">Aquí cambias los textos de la página. Su diseño, las imágenes y los datos técnicos siguen iguales.{hayVenta ? ' Los precios y condiciones de venta los cambia quien tiene ese permiso.' : ''}</p>
+      {tapa && <section className="space-y-2">
+        <CampoMedio clase="imagen" etiqueta="Portada de la guía" soloBiblioteca soloLectura={soloLectura}
+          valor={datos.portada || tapa} onChange={(ref) => onChange((d) => ({ ...d, portada: ref }))} />
+        <p className="text-sm">Usa una imagen vertical 2:3, idealmente de 800 × 1200 px. Márcala como pública. La portada cambia en la página y el catálogo al publicar.</p>
+        {!soloLectura && datos.portada && <Button size="sm" variant="ghost" onClick={() => onChange((d) => {
+          const copia = { ...d };
+          delete copia.portada;
+          return copia;
+        })}>Restaurar portada original</Button>}
+      </section>}
+      <p className="max-w-prose text-sm leading-relaxed text-[var(--aula-muted)]">Aquí cambias los textos de la página. Se conservan el diseño y los datos técnicos.{hayVenta ? ' Los precios y condiciones de venta los cambia quien tiene ese permiso.' : ''}</p>
       <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
         <SearchInput value={q} onChange={setQ} label="Buscar en los textos" placeholder="Buscar en los textos" className="min-w-56 flex-1" />
         <Checkbox label={`Solo lo cambiado (${cambiados})`} checked={soloCambios} onChange={(e) => setSoloCambios(e.target.checked)} />

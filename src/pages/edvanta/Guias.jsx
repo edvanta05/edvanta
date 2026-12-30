@@ -19,6 +19,7 @@ import { waLink } from '../../config/links';
 import { useCart } from '../../context/CartContext';
 import { formatoPrecio, KITS_PROFESIONALES, PRODUCTOS } from '../../data/edvanta/productos';
 import { seCobraEnLinea } from '../../data/entregaInmediata';
+import PortadaStudio from '../../components/PortadaStudio';
 import { portadaChica } from '../../data/portadas';
 import { updatePageSeo } from '../../utils/seo';
 // Los textos viven en datos: el HTML para buscadores (prerender) dice lo mismo.
@@ -29,7 +30,7 @@ const PARA_PACIENTES = PRODUCTOS.filter((p) => p.publico === 'pacientes' && p.ti
 function Portada({ src, nombre }) {
   return (
     <span className="bk3">
-      <img src={portadaChica(src)} width="400" height="600" loading="lazy" decoding="async" alt={`Portada: ${nombre}`} />
+      <PortadaStudio src={portadaChica(src)} width="400" height="600" loading="lazy" decoding="async" alt={`Portada: ${nombre}`} />
     </span>
   );
 }

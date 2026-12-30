@@ -126,5 +126,23 @@ export function useDireccionMovida(ruta) {
   return r && r.ruta === ruta ? r.a : undefined;
 }
 
+// Una consulta compartida por todas las tarjetas, sin descargar los textos de cada guía.
+let indicePortadas;
+export function portadasPublicadas() {
+  if (!indicePortadas || indicePortadas.hasta < Date.now()) {
+    const promesa = pedir('/api/contenido?tipo=guia').then(r => {
+      const mapa = new Map();
+      for (const c of r?.contenidos || []) {
+        if (c.formato === 'ficha' && c.ruta?.startsWith('/guia/') && c.portada?.src) {
+          mapa.set(c.ruta.slice(6), c.portada.src);
+        }
+      }
+      return mapa;
+    });
+    indicePortadas = { hasta: Date.now() + VIGENCIA_MS, promesa };
+  }
+  return indicePortadas.promesa;
+}
+
 /** Para pruebas. */
-export function olvidarContenido() { memoria.clear(); enCurso.clear(); redirecciones = null; leido = false; }
+export function olvidarContenido() { indicePortadas = null; memoria.clear(); enCurso.clear(); redirecciones = null; leido = false; }

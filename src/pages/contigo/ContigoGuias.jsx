@@ -14,6 +14,7 @@ import {
   Boton, EnPreparacion, HeroTexto, Migas, Pg,
 } from '../../components/contigo/PacientesPg';
 import { PRODUCTOS } from '../../data/edvanta/productos';
+import PortadaStudio from '../../components/PortadaStudio';
 import { portadaChica, portadaDe } from '../../data/portadas';
 import { updatePageSeo } from '../../utils/seo';
 
@@ -74,7 +75,7 @@ export default function ContigoGuias() {
                     return (
                       <li key={g.slug}>
                         <span className="bk3">
-                          {portada && <img src={portadaChica(portada)} alt={`Portada de «${g.nombre}»`} width="400" height="600" loading="lazy" decoding="async" />}
+                          {portada && <PortadaStudio src={portadaChica(portada)} alt={`Portada de «${g.nombre}»`} width="400" height="600" loading="lazy" decoding="async" />}
                         </span>
                         <div>
                           <small>{g.tipoTexto}</small>
