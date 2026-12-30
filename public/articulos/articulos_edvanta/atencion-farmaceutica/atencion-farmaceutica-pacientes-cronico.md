@@ -244,11 +244,11 @@ El curso de [Gestión de calidad de Edutin](https://edutin.com/sh-9060) proporci
 ## Referencias
 
 1. World Health Organization. Global Status Report on Noncommunicable Diseases 2014. Geneva: WHO; 2014.
-2. Wagner EH. Chronic disease management: what will it take to improve care for chronic illness? Eff Clin Pract. 1998;1(1):2-4.
-3. Bodenheimer T, Wagner EH, Grumbach K. Improving primary care for patients with chronic illness. JAMA. 2002;288(14):1775-9.
+2. Wagner EH. Chronic disease management: what will it take to improve care for chronic illness? Eff Clin Pract. 1998;1(1):2-4. PMID: [10345255](https://pubmed.ncbi.nlm.nih.gov/10345255/).
+3. Bodenheimer T, Wagner EH, Grumbach K. Improving primary care for patients with chronic illness. JAMA. 2002;288(14):1775-9. doi: [10.1001/jama.288.14.1775](https://doi.org/10.1001/jama.288.14.1775). PMID: [12365965](https://pubmed.ncbi.nlm.nih.gov/12365965/).
 4. Grupo de Investigación en Atención Farmacéutica, Universidad de Granada. Método Dáder. Guía de Seguimiento Farmacoterapéutico. 3.ª ed. 2007.
-5. Chisholm-Burns MA, Kim Lee J, Spivey CA, Slack M, Herrier RN, Hall-Lipsy E, et al. US pharmacists' effect as team members on patient care: systematic review and meta-analyses. Med Care. 2010;48(10):923-33.
-6. Cranor CW, Bunting BA, Christensen DB. The Asheville Project: long-term clinical and economic outcomes of a community pharmacy diabetes care program. J Am Pharm Assoc. 2003;43(2):173-84.
+5. Chisholm-Burns MA, Kim Lee J, Spivey CA, Slack M, Herrier RN, Hall-Lipsy E, et al. US pharmacists' effect as team members on patient care: systematic review and meta-analyses. Med Care. 2010;48(10):923-33. doi: [10.1097/MLR.0b013e3181e57962](https://doi.org/10.1097/MLR.0b013e3181e57962). PMID: [20720510](https://pubmed.ncbi.nlm.nih.gov/20720510/).
+6. Cranor CW, Bunting BA, Christensen DB. The Asheville Project: long-term clinical and economic outcomes of a community pharmacy diabetes care program. J Am Pharm Assoc (Wash). 2003;43(2):173-84. doi: [10.1331/108658003321480713](https://doi.org/10.1331/108658003321480713). PMID: [12688435](https://pubmed.ncbi.nlm.nih.gov/12688435/).
 
 ## Aviso médico
 

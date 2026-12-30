@@ -105,4 +105,4 @@ Mejor con agua. La leche contiene calcio y puede reducir la absorción.
 
 1. MedlinePlus. Levothyroxine. https://medlineplus.gov/druginfo/meds/a682461.html
 2. American Thyroid Association. Thyroid Hormone Treatment. https://www.thyroid.org/thyroid-hormone-treatment/
-3. Wiesner A, et al. Levothyroxine Interactions with Food and Dietary Supplements: A Systematic Review. Pharmaceuticals. 2021. https://pubmed.ncbi.nlm.nih.gov/33801406/
+3. Wiesner A, Gajewska D, Paśko P. Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review. Pharmaceuticals (Basel). 2021;14(3). doi: [10.3390/ph14030206](https://doi.org/10.3390/ph14030206). PMID: [33801406](https://pubmed.ncbi.nlm.nih.gov/33801406/).

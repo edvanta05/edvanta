@@ -168,11 +168,11 @@ Las personas con epilepsia o convulsiones, miastenia gravis, enfermedad cerebral
 
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Robaxin 500 mg comprimidos, consultada el 16-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/32899/FT_32899.html)
 2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 16-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
-3. Cashin AG, Folly T, Bagg MK, et al. Efficacy, acceptability, and safety of muscle relaxants for adults with non-specific low back pain: systematic review and meta-analysis. BMJ. 2021;374:n1446. [Ver fuente](https://pubmed.ncbi.nlm.nih.gov/34233900/)
+3. Cashin AG, Folly T, Bagg MK, Wewege MA, Jones MD, Ferraro MC, et al. Efficacy, acceptability, and safety of muscle relaxants for adults with non-specific low back pain: systematic review and meta-analysis. BMJ. 2021;374:n1446. doi: [10.1136/bmj.n1446](https://doi.org/10.1136/bmj.n1446). PMID: [34233900](https://pubmed.ncbi.nlm.nih.gov/34233900/).
 
 - Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Robaxin 500 mg comprimidos [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/32899/FT_32899.html
 - Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Cashin AG, Folly T, Bagg MK, Wewege MA, Jones MD, Ferraro MC, et al. Efficacy, acceptability, and safety of muscle relaxants for adults with non-specific low back pain: systematic review and meta-analysis. BMJ. 2021;374:n1446. doi:10.1136/bmj.n1446
+- Cashin AG, Folly T, Bagg MK, Wewege MA, Jones MD, Ferraro MC, et al. Efficacy, acceptability, and safety of muscle relaxants for adults with non-specific low back pain: systematic review and meta-analysis. BMJ. 2021;374:n1446. doi: [10.1136/bmj.n1446](https://doi.org/10.1136/bmj.n1446). PMID: [34233900](https://pubmed.ncbi.nlm.nih.gov/34233900/).
 - Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
 
 ## Sobre este artículo

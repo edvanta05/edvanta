@@ -226,6 +226,6 @@ Para aprender más sobre alimentación y tiroides, te invitamos a explorar nuest
 
 ## Referencias
 
-1. Johnston CS, et al. Vinegar improves insulin sensitivity to a high-carbohydrate meal. *Diabetes Care*. 2004. <a href="https://pubmed.ncbi.nlm.nih.gov/14693969/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/14693969/</a>
-2. Kondo T, et al. Vinegar intake reduces body weight and serum triglyceride levels. *Biosci Biotechnol Biochem*. 2009. <a href="https://pubmed.ncbi.nlm.nih.gov/19661687/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/19661687/</a>
-3. Lhotta K, et al. Hypokalemia, hyperreninemia and osteoporosis in a patient ingesting large amounts of cider vinegar. *Nephron*. 1998. <a href="https://pubmed.ncbi.nlm.nih.gov/9736819/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/9736819/</a>
+1. Johnston CS, Kim CM, Buller AJ. Vinegar improves insulin sensitivity to a high-carbohydrate meal in subjects with insulin resistance or type 2 diabetes. Diabetes Care. 2004;27(1):281-2. doi: [10.2337/diacare.27.1.281](https://doi.org/10.2337/diacare.27.1.281). PMID: [14694010](https://pubmed.ncbi.nlm.nih.gov/14694010/).
+2. Kondo T, Kishi M, Fushimi T, Ugajin S, Kaga T. Vinegar intake reduces body weight, body fat mass, and serum triglyceride levels in obese Japanese subjects. Biosci Biotechnol Biochem. 2009;73(8):1837-43. doi: [10.1271/bbb.90231](https://doi.org/10.1271/bbb.90231). PMID: [19661687](https://pubmed.ncbi.nlm.nih.gov/19661687/).
+3. Lhotta K, Höfle G, Gasser R, Finkenstedt G. Hypokalemia, hyperreninemia and osteoporosis in a patient ingesting large amounts of cider vinegar. Nephron. 1998;80(2):242-3. doi: [10.1159/000045180](https://doi.org/10.1159/000045180). PMID: [9736833](https://pubmed.ncbi.nlm.nih.gov/9736833/).

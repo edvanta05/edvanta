@@ -361,4 +361,4 @@ Para más ideas de comidas compatibles con tu tratamiento, te invitamos a explor
 ## Referencias
 
 1. American Thyroid Association. Thyroid Hormone Treatment. <a href="https://www.thyroid.org/thyroid-hormone-treatment/" target="_blank" rel="noopener noreferrer">https://www.thyroid.org/thyroid-hormone-treatment/</a>
-2. Wiesner A, et al. Levothyroxine Interactions with Food and Dietary Supplements: A Systematic Review. *Pharmaceuticals*. 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/33801406/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/33801406/</a>
+2. Wiesner A, Gajewska D, Paśko P. Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review. Pharmaceuticals (Basel). 2021;14(3). doi: [10.3390/ph14030206](https://doi.org/10.3390/ph14030206). PMID: [33801406](https://pubmed.ncbi.nlm.nih.gov/33801406/).

@@ -172,8 +172,8 @@ Comienza a actuar en horas, pero el efecto completo puede tardar algunas semanas
 - Organización Mundial de la Salud. [Hipertensión](https://www.who.int/es/news-room/fact-sheets/detail/hypertension).
 
 - Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Enalapril Cinfa 10 mg comprimidos [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html
-- The SOLVD Investigators. Effect of enalapril on survival in patients with reduced left ventricular ejection fractions and congestive heart failure. N Engl J Med. 1991;325(5):293-302. doi:10.1056/NEJM199108013250501
-- The SOLVD Investigators. Effect of enalapril on mortality and the development of heart failure in asymptomatic patients with reduced left ventricular ejection fractions. N Engl J Med. 1992;327(10):685-91. doi:10.1056/NEJM199209033271003
+- Yusuf S, Pitt B, Davis CE, Hood WB, Cohn JN. Effect of enalapril on survival in patients with reduced left ventricular ejection fractions and congestive heart failure. N Engl J Med. 1991;325(5):293-302. doi: [10.1056/NEJM199108013250501](https://doi.org/10.1056/NEJM199108013250501). PMID: [2057034](https://pubmed.ncbi.nlm.nih.gov/2057034/).
+- Yusuf S, Pitt B, Davis CE, Hood WB Jr, Cohn JN. Effect of enalapril on mortality and the development of heart failure in asymptomatic patients with reduced left ventricular ejection fractions. N Engl J Med. 1992;327(10):685-91. doi: [10.1056/NEJM199209033271003](https://doi.org/10.1056/NEJM199209033271003). PMID: [1463530](https://pubmed.ncbi.nlm.nih.gov/1463530/).
 - Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
 
 ## Sobre este artículo

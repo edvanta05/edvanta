@@ -220,12 +220,12 @@ El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) propo
 
 ## Referencias
 
-1. Kearns GL, Abdel-Rahman SM, Alander SW, Blowey DL, Leeder JS, Kauffman RE. Developmental pharmacology: drug disposition, action, and therapy in infants and children. N Engl J Med. 2003;349(12):1157-67.
-2. Anderson BJ, Holford NH. Mechanism-based concepts of size and maturity in pharmacokinetics. Annu Rev Pharmacol Toxicol. 2008;48:303-32.
-3. Kaushal R, Bates DW, Landrigan C, McKenna KJ, Clapp MD, Federico F, et al. Medication errors and adverse drug events in pediatric inpatients. JAMA. 2001;285(16):2114-20.
+1. Kearns GL, Abdel-Rahman SM, Alander SW, Blowey DL, Leeder JS, Kauffman RE. Developmental pharmacology--drug disposition, action, and therapy in infants and children. N Engl J Med. 2003;349(12):1157-67. doi: [10.1056/NEJMra035092](https://doi.org/10.1056/NEJMra035092). PMID: [13679531](https://pubmed.ncbi.nlm.nih.gov/13679531/).
+2. Anderson BJ, Holford NH. Mechanism-based concepts of size and maturity in pharmacokinetics. Annu Rev Pharmacol Toxicol. 2008;48:303-32. doi: [10.1146/annurev.pharmtox.48.113006.094708](https://doi.org/10.1146/annurev.pharmtox.48.113006.094708). PMID: [17914927](https://pubmed.ncbi.nlm.nih.gov/17914927/).
+3. Kaushal R, Bates DW, Landrigan C, McKenna KJ, Clapp MD, Federico F, et al. Medication errors and adverse drug events in pediatric inpatients. JAMA. 2001;285(16):2114-20. doi: [10.1001/jama.285.16.2114](https://doi.org/10.1001/jama.285.16.2114). PMID: [11311101](https://pubmed.ncbi.nlm.nih.gov/11311101/).
 4. Taketomo CK, Hodding JH, Kraus DM. Pediatric & Neonatal Dosage Handbook. 26th ed. Hudson: Lexicomp; 2019.
 5. World Health Organization. Promoting Safety of Medicines for Children. Geneva: WHO; 2007.
-6. Allegaert K, van den Anker JN. Clinical pharmacology in neonates: small size, huge variability. Neonatology. 2014;105(4):344-9.
+6. Allegaert K, van den Anker JN. Clinical pharmacology in neonates: small size, huge variability. Neonatology. 2014;105(4):344-9. doi: [10.1159/000360648](https://doi.org/10.1159/000360648). PMID: [24931327](https://pubmed.ncbi.nlm.nih.gov/24931327/).
 
 ## Aviso médico
 

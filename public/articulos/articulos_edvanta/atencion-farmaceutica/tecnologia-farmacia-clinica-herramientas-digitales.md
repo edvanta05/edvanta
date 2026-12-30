@@ -222,12 +222,12 @@ El curso de [Telesalud y telemedicina de Edutin](https://edutin.com/sh-22313) es
 
 ## Referencias
 
-1. American Society of Health-System Pharmacists. ASHP Statement on the Pharmacist's Role in Clinical Informatics. Am J Health Syst Pharm. 2016;73(6):410-3.
-2. Kaushal R, Shojania KG, Bates DW. Effects of computerized physician order entry and clinical decision support systems on medication safety. Arch Intern Med. 2003;163(12):1409-16.
-3. Poon EG, Keohane CA, Yoon CS, Ditmore M, Bane A, Levtzion-Korach O, et al. Effect of bar-code technology on the safety of medication administration. N Engl J Med. 2010;362(18):1698-707.
-4. Ohashi K, Dalleur O, Dykes PC, Bates DW. Benefits and risks of using smart pumps to reduce medication error rates. Drug Saf. 2014;37(12):1011-20.
+1. ASHP Statement on the Pharmacist's Role in Clinical Informatics. Am J Health Syst Pharm. 2016;73(6):410-3. doi: [10.2146/ajhp150540](https://doi.org/10.2146/ajhp150540). PMID: [26953286](https://pubmed.ncbi.nlm.nih.gov/26953286/).
+2. Kaushal R, Shojania KG, Bates DW. Effects of computerized physician order entry and clinical decision support systems on medication safety: a systematic review. Arch Intern Med. 2003;163(12):1409-16. doi: [10.1001/archinte.163.12.1409](https://doi.org/10.1001/archinte.163.12.1409). PMID: [12824090](https://pubmed.ncbi.nlm.nih.gov/12824090/).
+3. Poon EG, Keohane CA, Yoon CS, Ditmore M, Bane A, Levtzion-Korach O, et al. Effect of bar-code technology on the safety of medication administration. N Engl J Med. 2010;362(18):1698-707. doi: [10.1056/NEJMsa0907115](https://doi.org/10.1056/NEJMsa0907115). PMID: [20445181](https://pubmed.ncbi.nlm.nih.gov/20445181/).
+4. Ohashi K, Dalleur O, Dykes PC, Bates DW. Benefits and risks of using smart pumps to reduce medication error rates: a systematic review. Drug Saf. 2014;37(12):1011-20. doi: [10.1007/s40264-014-0232-1](https://doi.org/10.1007/s40264-014-0232-1). PMID: [25294653](https://pubmed.ncbi.nlm.nih.gov/25294653/).
 5. American Telemedicine Association. Practice Guidelines for Live, On-Demand Primary and Urgent Care. 2020.
-6. Topol EJ. High-performance medicine: the convergence of human and artificial intelligence. Nat Med. 2019;25(1):44-56.
+6. Topol EJ. High-performance medicine: the convergence of human and artificial intelligence. Nat Med. 2019;25(1):44-56. doi: [10.1038/s41591-018-0300-7](https://doi.org/10.1038/s41591-018-0300-7). PMID: [30617339](https://pubmed.ncbi.nlm.nih.gov/30617339/).
 
 ## Aviso médico
 

@@ -301,5 +301,5 @@ Para más ideas de alimentación compatible con tu tratamiento, te invitamos a e
 
 ## Referencias
 
-1. Felker P, et al. Concentrations of thiocyanate and goitrin in human plasma. *J Clin Endocrinol Metab*. 2016. <a href="https://pubmed.ncbi.nlm.nih.gov/26963956/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/26963956/</a>
-2. Ihnatowicz P, et al. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. *Ann Agric Environ Med*. 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/32588591/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/32588591/</a>
+1. Felker P, Bunch R, Leung AM. Concentrations of thiocyanate and goitrin in human plasma, their precursor concentrations in brassica vegetables, and associated potential risk for hypothyroidism. Nutr Rev. 2016;74(4):248-58. doi: [10.1093/nutrit/nuv110](https://doi.org/10.1093/nutrit/nuv110). PMID: [26946249](https://pubmed.ncbi.nlm.nih.gov/26946249/).
+2. Ihnatowicz P, Drywień M, Wątor P, Wojsiat J. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. Ann Agric Environ Med. 2020;27(2):184-193. doi: [10.26444/aaem/112331](https://doi.org/10.26444/aaem/112331). PMID: [32588591](https://pubmed.ncbi.nlm.nih.gov/32588591/).

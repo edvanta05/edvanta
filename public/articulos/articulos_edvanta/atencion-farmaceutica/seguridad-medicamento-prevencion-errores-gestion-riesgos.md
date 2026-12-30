@@ -234,6 +234,6 @@ La seguridad del medicamento es un campo en constante evolución que requiere fo
 
 1. World Health Organization. Medication Without Harm: WHO Global Patient Safety Challenge. Geneva: WHO; 2017.
 2. Institute for Safe Medication Practices. ISMP List of High-Alert Medications in Acute Care Settings. 2018.
-3. Naranjo CA, et al. A method for estimating the probability of adverse drug reactions. Clin Pharmacol Ther. 1981;30(2):239-245.
-4. Reason J. Human error: models and management. BMJ. 2000;320(7237):768-770.
+3. Naranjo CA, Busto U, Sellers EM, Sandor P, Ruiz I, Roberts EA, et al. A method for estimating the probability of adverse drug reactions. Clin Pharmacol Ther. 1981;30(2):239-45. doi: [10.1038/clpt.1981.154](https://doi.org/10.1038/clpt.1981.154). PMID: [7249508](https://pubmed.ncbi.nlm.nih.gov/7249508/).
+4. Reason J. Human error: models and management. BMJ. 2000;320(7237):768-70. doi: [10.1136/bmj.320.7237.768](https://doi.org/10.1136/bmj.320.7237.768). PMID: [10720363](https://pubmed.ncbi.nlm.nih.gov/10720363/).
 5. National Coordinating Council for Medication Error Reporting and Prevention. Taxonomy of Medication Errors. 2001.

@@ -215,7 +215,7 @@ Para seguir aprendiendo sobre alimentación y salud digestiva en el contexto tir
 
 ## Referencias
 
-1. Ebert EC. The thyroid and the gut. *J Clin Gastroenterol*. 2010. <a href="https://pubmed.ncbi.nlm.nih.gov/20351569/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/20351569/</a>
-2. Surjushe A, et al. Aloe vera: a short review. *Indian J Dermatol*. 2008. <a href="https://pubmed.ncbi.nlm.nih.gov/19882025/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/19882025/</a>
-3. Foster M, et al. Evaluation of the nutritional and metabolic effects of Aloe vera. *J Altern Complement Med*. 2011. <a href="https://pubmed.ncbi.nlm.nih.gov/21612419/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/21612419/</a>
-4. Ulbricht C, et al. An evidence-based systematic review of Aloe vera. *J Diet Suppl*. 2011. <a href="https://pubmed.ncbi.nlm.nih.gov/22432725/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/22432725/</a>
+1. Ebert EC. The thyroid and the gut. J Clin Gastroenterol. 2010;44(6):402-6. doi: [10.1097/MCG.0b013e3181d6bc3e](https://doi.org/10.1097/MCG.0b013e3181d6bc3e). PMID: [20351569](https://pubmed.ncbi.nlm.nih.gov/20351569/).
+2. Surjushe A, Vasani R, Saple DG. Aloe vera: a short review. Indian J Dermatol. 2008;53(4):163-6. doi: [10.4103/0019-5154.44785](https://doi.org/10.4103/0019-5154.44785). PMID: [19882025](https://pubmed.ncbi.nlm.nih.gov/19882025/).
+3. Foster M, Hunter D, Samman S. Evaluation of the Nutritional and Metabolic Effects of Aloe vera. In: Herbal Medicine: Biomolecular and Clinical Aspects. 2nd. Boca Raton (FL): CRC Press/Taylor & Francis; 2011. PMID: [22593933](https://pubmed.ncbi.nlm.nih.gov/22593933/).
+4. Ulbricht C, Armstrong J, Basch E, Basch S, Bent S, Dacey C, et al. An evidence-based systematic review of Aloe vera by the natural standard research collaboration. J Herb Pharmacother. 2007;7(3-4):279-323. doi: [10.1080/15228940802153339](https://doi.org/10.1080/15228940802153339). PMID: [18928148](https://pubmed.ncbi.nlm.nih.gov/18928148/).

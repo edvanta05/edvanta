@@ -77,7 +77,7 @@ Sí, todavía puede haber embarazo. La anticoncepción se mantiene hasta 12 mese
 
 ## Fuentes
 
-- The North American Menopause Society. The 2023 nonhormone therapy position statement of The North American Menopause Society. Menopause. 2023;30(6):573-590. [Ver fuente](https://pubmed.ncbi.nlm.nih.gov/37252752/)
-- The North American Menopause Society. The 2023 Practitioner's Toolkit for Managing Menopause. Climacteric. 2023;26(6):517-536. [Ver fuente](https://pubmed.ncbi.nlm.nih.gov/37902335/)
+- The North American Menopause Society. The 2023 nonhormone therapy position statement of The North American Menopause Society. Menopause. 2023;30(6):573-590. doi: [10.1097/GME.0000000000002200](https://doi.org/10.1097/GME.0000000000002200). PMID: [37252752](https://pubmed.ncbi.nlm.nih.gov/37252752/).
+- Davis SR, Taylor S, Hemachandra C, Magraith K, Ebeling PR, Jane F, et al. The 2023 Practitioner's Toolkit for Managing Menopause. Climacteric. 2023;26(6):517-536. doi: [10.1080/13697137.2023.2258783](https://doi.org/10.1080/13697137.2023.2258783). PMID: [37902335](https://pubmed.ncbi.nlm.nih.gov/37902335/).
 - National Institute for Health and Care Excellence. Menopause: identification and management. NICE guideline NG23. [Ver fuente](https://www.nice.org.uk/guidance/ng23)
 - National Institute on Aging. Menopause. [Ver fuente](https://www.nia.nih.gov/health/menopause)

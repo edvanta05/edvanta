@@ -81,7 +81,7 @@ Pueden tener efectos prolongados, por eso se revisa la duración. No se suspende
 
 ## Fuentes
 
-- Rentzeperi E, Pegiou S, Tsakiridis I, Kalogiannidis I, Kourtis A, Mamopoulos A, et al. Diagnosis and Management of Osteoporosis: A Comprehensive Review of Guidelines. Obstet Gynecol Surv. 2023;78(11):657-681. [Ver fuente](https://pubmed.ncbi.nlm.nih.gov/38134337/)
-- The North American Menopause Society. The 2023 Practitioner's Toolkit for Managing Menopause. Climacteric. 2023;26(6):517-536. [Ver fuente](https://pubmed.ncbi.nlm.nih.gov/37902335/)
+- Rentzeperi E, Pegiou S, Tsakiridis I, Kalogiannidis I, Kourtis A, Mamopoulos A, et al. Diagnosis and Management of Osteoporosis: A Comprehensive Review of Guidelines. Obstet Gynecol Surv. 2023;78(11):657-681. doi: [10.1097/OGX.0000000000001181](https://doi.org/10.1097/OGX.0000000000001181). PMID: [38134337](https://pubmed.ncbi.nlm.nih.gov/38134337/).
+- Davis SR, Taylor S, Hemachandra C, Magraith K, Ebeling PR, Jane F, et al. The 2023 Practitioner's Toolkit for Managing Menopause. Climacteric. 2023;26(6):517-536. doi: [10.1080/13697137.2023.2258783](https://doi.org/10.1080/13697137.2023.2258783). PMID: [37902335](https://pubmed.ncbi.nlm.nih.gov/37902335/).
 - National Institute of Arthritis and Musculoskeletal and Skin Diseases. Osteoporosis. [Ver fuente](https://www.niams.nih.gov/health-topics/osteoporosis)
 - Bone Health and Osteoporosis Foundation. Osteoporosis. [Ver fuente](https://www.bonehealthandosteoporosis.org/)

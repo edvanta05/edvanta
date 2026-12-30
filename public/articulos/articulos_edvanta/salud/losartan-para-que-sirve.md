@@ -198,8 +198,8 @@ No tomes una dosis doble. Consulta a tu médico o químico farmacéutico para sa
 - ESC. 2024 ESC Guidelines for the Management of Elevated Blood Pressure and Hypertension. [Ver fuente](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension)
 
 - Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Losartán Cinfa 50 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/67729/FT_67729.html
-- Dahlöf B, Devereux RB, Kjeldsen SE, Julius S, Beevers G, de Faire U, et al. Cardiovascular morbidity and mortality in the Losartan Intervention For Endpoint reduction in hypertension study (LIFE): a randomised trial against atenolol. Lancet. 2002;359(9311):995-1003. doi:10.1016/S0140-6736(02)08089-3
-- Brenner BM, Cooper ME, de Zeeuw D, Keane WF, Mitch WE, Parving HH, et al. Effects of losartan on renal and cardiovascular outcomes in patients with type 2 diabetes and nephropathy. N Engl J Med. 2001;345(12):861-9. doi:10.1056/NEJMoa011161
+- Dahlöf B, Devereux RB, Kjeldsen SE, Julius S, Beevers G, de Faire U, et al. Cardiovascular morbidity and mortality in the Losartan Intervention For Endpoint reduction in hypertension study (LIFE): a randomised trial against atenolol. Lancet. 2002;359(9311):995-1003. doi: [10.1016/S0140-6736(02)08089-3](https://doi.org/10.1016/S0140-6736%2802%2908089-3). PMID: [11937178](https://pubmed.ncbi.nlm.nih.gov/11937178/).
+- Brenner BM, Cooper ME, de Zeeuw D, Keane WF, Mitch WE, Parving HH, et al. Effects of losartan on renal and cardiovascular outcomes in patients with type 2 diabetes and nephropathy. N Engl J Med. 2001;345(12):861-9. doi: [10.1056/NEJMoa011161](https://doi.org/10.1056/NEJMoa011161). PMID: [11565518](https://pubmed.ncbi.nlm.nih.gov/11565518/).
 - Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
 
 ## Sobre este artículo

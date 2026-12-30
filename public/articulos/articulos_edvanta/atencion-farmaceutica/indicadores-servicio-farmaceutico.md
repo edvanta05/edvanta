@@ -255,12 +255,12 @@ Para implementar un sistema de indicadores efectivo, se recomienda formación en
 
 ## Referencias
 
-1. Donabedian A. The quality of care: how can it be assessed? JAMA. 1988;260(12):1743-8.
-2. Donabedian A. Evaluating the quality of medical care. Milbank Mem Fund Q. 1966;44(3):166-206.
+1. Donabedian A. The quality of care. How can it be assessed? JAMA. 1988;260(12):1743-8. doi: [10.1001/jama.260.12.1743](https://doi.org/10.1001/jama.260.12.1743). PMID: [3045356](https://pubmed.ncbi.nlm.nih.gov/3045356/).
+2. Donabedian A. Evaluating the quality of medical care. Milbank Mem Fund Q. 1966;44(3):Suppl:166-206. PMID: [5338568](https://pubmed.ncbi.nlm.nih.gov/5338568/).
 3. World Health Organization. Quality Assurance of Pharmaceuticals: A Compendium of Guidelines and Related Materials. Geneva: WHO; 2007.
 4. International Pharmaceutical Federation. FIP Statement of Policy on Good Pharmacy Practice. The Hague: FIP; 2011.
-5. Mainz J. Defining and classifying clinical indicators for quality improvement. Int J Qual Health Care. 2003;15(6):523-30.
-6. Campbell SM, Braspenning J, Hutchinson A, Marshall MN. Research methods used in developing and applying quality indicators in primary care. BMJ. 2003;326(7393):816-9.
+5. Mainz J. Defining and classifying clinical indicators for quality improvement. Int J Qual Health Care. 2003;15(6):523-30. doi: [10.1093/intqhc/mzg081](https://doi.org/10.1093/intqhc/mzg081). PMID: [14660535](https://pubmed.ncbi.nlm.nih.gov/14660535/).
+6. Campbell SM, Braspenning J, Hutchinson A, Marshall MN. Research methods used in developing and applying quality indicators in primary care. BMJ. 2003;326(7393):816-9. doi: [10.1136/bmj.326.7393.816](https://doi.org/10.1136/bmj.326.7393.816). PMID: [12689983](https://pubmed.ncbi.nlm.nih.gov/12689983/).
 
 ## Aviso médico
 

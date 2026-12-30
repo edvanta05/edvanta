@@ -277,5 +277,5 @@ Para más recetas compatibles con tu tratamiento, te invitamos a explorar nuestr
 
 ## Referencias
 
-1. Katz DL, et al. Cocoa and chocolate in human health and disease. *Antioxid Redox Signal*. 2011. <a href="https://pubmed.ncbi.nlm.nih.gov/21470061/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/21470061/</a>
-2. Ihnatowicz P, et al. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. *Ann Agric Environ Med*. 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/32588591/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/32588591/</a>
+1. Katz DL, Doughty K, Ali A. Cocoa and chocolate in human health and disease. Antioxid Redox Signal. 2011;15(10):2779-811. doi: [10.1089/ars.2010.3697](https://doi.org/10.1089/ars.2010.3697). PMID: [21470061](https://pubmed.ncbi.nlm.nih.gov/21470061/).
+2. Ihnatowicz P, Drywień M, Wątor P, Wojsiat J. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. Ann Agric Environ Med. 2020;27(2):184-193. doi: [10.26444/aaem/112331](https://doi.org/10.26444/aaem/112331). PMID: [32588591](https://pubmed.ncbi.nlm.nih.gov/32588591/).

@@ -127,7 +127,7 @@ Para entender mejor cómo organizar tus horarios, consulta nuestro artículo [C�
 
 ### Interacción con anticoagulantes
 
-Tanto el jengibre como la cúrcuma tienen efectos antiagregantes plaquetarios leves. Las personas que toman warfarina, clopidogrel, aspirina en dosis altas o anticoagulantes de acción directa deben consultar a su médico antes de consumir esta infusión de forma regular [5].
+El jengibre y la cúrcuma podrían reducir la agregación de las plaquetas. En el caso del jengibre, los estudios en personas dan resultados contradictorios [5]. Por precaución, las personas que toman warfarina, clopidogrel, aspirina en dosis altas o anticoagulantes de acción directa deben consultar a su médico antes de consumir esta infusión de forma regular.
 
 ### Efecto sobre la vesícula biliar
 
@@ -218,8 +218,8 @@ Si quieres aprender más sobre cómo la alimentación puede apoyar tu salud tiro
 
 ## Referencias
 
-1. Mashhadi NS, et al. Anti-oxidative and anti-inflammatory effects of ginger in health and physical activity. *Int J Prev Med*. 2013. <a href="https://pubmed.ncbi.nlm.nih.gov/23717767/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/23717767/</a>
-2. Antonelli A, et al. Autoimmune thyroid disorders. *Autoimmun Rev*. 2015. <a href="https://pubmed.ncbi.nlm.nih.gov/25461470/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/25461470/</a>
-3. Hewlings SJ, Kalman DS. Curcumin: A Review of Its Effects on Human Health. *Foods*. 2017. <a href="https://pubmed.ncbi.nlm.nih.gov/29065496/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/29065496/</a>
-4. Ihnatowicz P, et al. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. *Ann Agric Environ Med*. 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/32588591/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/32588591/</a>
-5. Ulbricht C, et al. An evidence-based systematic review of ginger by the Natural Standard Research Collaboration. *J Diet Suppl*. 2011. <a href="https://pubmed.ncbi.nlm.nih.gov/22432725/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/22432725/</a>
+1. Mashhadi NS, Ghiasvand R, Askari G, Hariri M, Darvishi L, Mofid MR. Anti-oxidative and anti-inflammatory effects of ginger in health and physical activity: review of current evidence. Int J Prev Med. 2013;4(Suppl 1):S36-42. PMID: [23717767](https://pubmed.ncbi.nlm.nih.gov/23717767/).
+2. Antonelli A, Ferrari SM, Corrado A, Di Domenicantonio A, Fallahi P. Autoimmune thyroid disorders. Autoimmun Rev. 2015;14(2):174-80. doi: [10.1016/j.autrev.2014.10.016](https://doi.org/10.1016/j.autrev.2014.10.016). PMID: [25461470](https://pubmed.ncbi.nlm.nih.gov/25461470/).
+3. Hewlings SJ, Kalman DS. Curcumin: A Review of Its Effects on Human Health. Foods. 2017;6(10). doi: [10.3390/foods6100092](https://doi.org/10.3390/foods6100092). PMID: [29065496](https://pubmed.ncbi.nlm.nih.gov/29065496/).
+4. Ihnatowicz P, Drywień M, Wątor P, Wojsiat J. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. Ann Agric Environ Med. 2020;27(2):184-193. doi: [10.26444/aaem/112331](https://doi.org/10.26444/aaem/112331). PMID: [32588591](https://pubmed.ncbi.nlm.nih.gov/32588591/).
+5. Marx W, McKavanagh D, McCarthy AL, Bird R, Ried K, Chan A, et al. The Effect of Ginger (Zingiber officinale) on Platelet Aggregation: A Systematic Literature Review. PLoS One. 2015;10(10):e0141119. doi: [10.1371/journal.pone.0141119](https://doi.org/10.1371/journal.pone.0141119). PMID: [26488162](https://pubmed.ncbi.nlm.nih.gov/26488162/).

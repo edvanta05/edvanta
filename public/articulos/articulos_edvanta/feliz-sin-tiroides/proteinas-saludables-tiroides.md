@@ -228,5 +228,5 @@ Para más información sobre alimentación y tiroides, te invitamos a explorar n
 
 ## Referencias
 
-1. Ihnatowicz P, et al. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. *Ann Agric Environ Med*. 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/32588591/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/32588591/</a>
-2. Rayman MP. Selenium and human health. *Lancet*. 2012. <a href="https://pubmed.ncbi.nlm.nih.gov/22381456/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/22381456/</a>
+1. Ihnatowicz P, Drywień M, Wątor P, Wojsiat J. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. Ann Agric Environ Med. 2020;27(2):184-193. doi: [10.26444/aaem/112331](https://doi.org/10.26444/aaem/112331). PMID: [32588591](https://pubmed.ncbi.nlm.nih.gov/32588591/).
+2. Rayman MP. Selenium and human health. Lancet. 2012;379(9822):1256-68. doi: [10.1016/S0140-6736(11)61452-9](https://doi.org/10.1016/S0140-6736%2811%2961452-9). PMID: [22381456](https://pubmed.ncbi.nlm.nih.gov/22381456/).

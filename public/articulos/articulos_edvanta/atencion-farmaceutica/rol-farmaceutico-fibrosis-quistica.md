@@ -146,7 +146,7 @@ El manejo farmacéutico de la fibrosis quística requiere formación específica
 
 ## Referencias
 
-1. Castellani C, et al. ECFS best practice guidelines: the 2018 revision. J Cyst Fibros. 2018;17(2):153-178.
-2. Mogayzel PJ, et al. Cystic Fibrosis Foundation pulmonary guideline. Pharmacologic approaches to prevention and eradication of initial Pseudomonas aeruginosa infection. Ann Am Thorac Soc. 2014;11(10):1640-1650.
-3. Taylor-Cousar JL, et al. CFTR modulator therapy: transforming the landscape of clinical care in cystic fibrosis. Lancet. 2023;402(10408):1171-1184.
-4. Heijerman HGM, et al. Efficacy and safety of the elexacaftor plus tezacaftor plus ivacaftor combination regimen in people with cystic fibrosis homozygous for the F508del mutation. Lancet. 2019;394(10212):1940-1948.
+1. Castellani C, Duff AJA, Bell SC, Heijerman HGM, Munck A, Ratjen F, et al. ECFS best practice guidelines: the 2018 revision. J Cyst Fibros. 2018;17(2):153-178. doi: [10.1016/j.jcf.2018.02.006](https://doi.org/10.1016/j.jcf.2018.02.006). PMID: [29506920](https://pubmed.ncbi.nlm.nih.gov/29506920/).
+2. Mogayzel PJ Jr, Naureckas ET, Robinson KA, Brady C, Guill M, Lahiri T, et al. Cystic Fibrosis Foundation pulmonary guideline. pharmacologic approaches to prevention and eradication of initial Pseudomonas aeruginosa infection. Ann Am Thorac Soc. 2014;11(10):1640-50. doi: [10.1513/AnnalsATS.201404-166OC](https://doi.org/10.1513/AnnalsATS.201404-166OC). PMID: [25549030](https://pubmed.ncbi.nlm.nih.gov/25549030/).
+3. Taylor-Cousar JL, Robinson PD, Shteinberg M, Downey DG. CFTR modulator therapy: transforming the landscape of clinical care in cystic fibrosis. Lancet. 2023;402(10408):1171-1184. doi: [10.1016/S0140-6736(23)01609-4](https://doi.org/10.1016/S0140-6736%2823%2901609-4). PMID: [37699418](https://pubmed.ncbi.nlm.nih.gov/37699418/).
+4. Heijerman HGM, McKone EF, Downey DG, Van Braeckel E, Rowe SM, Tullis E, et al. Efficacy and safety of the elexacaftor plus tezacaftor plus ivacaftor combination regimen in people with cystic fibrosis homozygous for the F508del mutation: a double-blind, randomised, phase 3 trial. Lancet. 2019;394(10212):1940-1948. doi: [10.1016/S0140-6736(19)32597-8](https://doi.org/10.1016/S0140-6736%2819%2932597-8). PMID: [31679946](https://pubmed.ncbi.nlm.nih.gov/31679946/).

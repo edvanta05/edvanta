@@ -222,8 +222,8 @@ El stewardship farmacéutico es una competencia avanzada que requiere formación
 
 ## Referencias
 
-1. Barlam TF, et al. Implementing an Antibiotic Stewardship Program: Guidelines by the IDSA and SHEA. Clin Infect Dis. 2016;62(10):e51-e77.
+1. Barlam TF, Cosgrove SE, Abbo LM, MacDougall C, Schuetz AN, Septimus EJ, et al. Implementing an Antibiotic Stewardship Program: Guidelines by the Infectious Diseases Society of America and the Society for Healthcare Epidemiology of America. Clin Infect Dis. 2016;62(10):e51-77. doi: [10.1093/cid/ciw118](https://doi.org/10.1093/cid/ciw118). PMID: [27080992](https://pubmed.ncbi.nlm.nih.gov/27080992/).
 2. World Health Organization. Global Action Plan on Antimicrobial Resistance. Geneva: WHO; 2015.
 3. O'Neill J. Tackling Drug-Resistant Infections Globally: Final Report and Recommendations. The Review on Antimicrobial Resistance. 2016.
-4. Rybak MJ, et al. Therapeutic monitoring of vancomycin for serious methicillin-resistant Staphylococcus aureus infections. Am J Health Syst Pharm. 2020;77(11):835-864.
-5. Dellit TH, et al. IDSA/SHEA Guidelines for Developing an Institutional Program to Enhance Antimicrobial Stewardship. Clin Infect Dis. 2007;44(2):159-177.
+4. Rybak MJ, Le J, Lodise TP, Levine DP, Bradley JS, Liu C, et al. Therapeutic monitoring of vancomycin for serious methicillin-resistant Staphylococcus aureus infections: A revised consensus guideline and review by the American Society of Health-System Pharmacists, the Infectious Diseases Society of America, the Pediatric Infectious Diseases Society, and the Society of Infectious Diseases Pharmacists. Am J Health Syst Pharm. 2020;77(11):835-864. doi: [10.1093/ajhp/zxaa036](https://doi.org/10.1093/ajhp/zxaa036). PMID: [32191793](https://pubmed.ncbi.nlm.nih.gov/32191793/).
+5. Dellit TH, Owens RC, McGowan JE Jr, Gerding DN, Weinstein RA, Burke JP, et al. Infectious Diseases Society of America and the Society for Healthcare Epidemiology of America guidelines for developing an institutional program to enhance antimicrobial stewardship. Clin Infect Dis. 2007;44(2):159-77. doi: [10.1086/510393](https://doi.org/10.1086/510393). PMID: [17173212](https://pubmed.ncbi.nlm.nih.gov/17173212/).

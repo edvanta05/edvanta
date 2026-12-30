@@ -265,8 +265,8 @@ El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) abord
 2. Food and Drug Administration. Pregnancy and Lactation Labeling (Drugs) Final Rule. 2014.
 3. Schaefer C, Peters P, Miller RK, editors. Drugs During Pregnancy and Lactation: Treatment Options and Risk Assessment. 3rd ed. London: Academic Press; 2015.
 4. Hale TW. Hale's Medications & Mothers' Milk 2021: A Manual of Lactational Pharmacology. 19th ed. New York: Springer Publishing; 2021.
-5. Andrade SE, Gurwitz JH, Davis RL, Chan KA, Finkelstein JA, Fortman K, et al. Prescription drug use in pregnancy. Am J Obstet Gynecol. 2004;191(2):398-407.
-6. Mitchell AA, Gilboa SM, Werler MM, Kelley KE, Louik C, Hernández-Díaz S. Medication use during pregnancy, with particular focus on prescription drugs: 1976-2008. Am J Obstet Gynecol. 2011;205(1):51.e1-8.
+5. Andrade SE, Gurwitz JH, Davis RL, Chan KA, Finkelstein JA, Fortman K, et al. Prescription drug use in pregnancy. Am J Obstet Gynecol. 2004;191(2):398-407. doi: [10.1016/j.ajog.2004.04.025](https://doi.org/10.1016/j.ajog.2004.04.025). PMID: [15343213](https://pubmed.ncbi.nlm.nih.gov/15343213/).
+6. Mitchell AA, Gilboa SM, Werler MM, Kelley KE, Louik C, Hernández-Díaz S. Medication use during pregnancy, with particular focus on prescription drugs: 1976-2008. Am J Obstet Gynecol. 2011;205(1):51.e1-8. doi: [10.1016/j.ajog.2011.02.029](https://doi.org/10.1016/j.ajog.2011.02.029). PMID: [21514558](https://pubmed.ncbi.nlm.nih.gov/21514558/).
 
 ## Aviso médico
 

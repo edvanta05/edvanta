@@ -726,6 +726,23 @@ const REVISADOS_POR_KARLA_2026_12_13 = [
   'alimentos-suplementos-levotiroxina',
 ];
 
+/**
+ * 30 de diciembre de 2026: lote 3, seis artículos científicos de atención
+ * farmacéutica reescritos en estilo Vancouver. Karla recibió el resumen de
+ * cambios y la tabla de afirmaciones y fuentes, y aprobó por escrito su
+ * publicación: «Continua y luego despliegas».
+ */
+const KARLA_2026_12_30 = { ...KARLA_2026_11_09, reviewedAt: '2026-12-30' };
+
+const REVISADOS_POR_KARLA_2026_12_30 = [
+  'anticoagulacion-manejo-farmaceutico',
+  'hipertension-arterial-intervencion-farmaceutica',
+  'diabetes-mellitus-seguimiento-farmaceutico',
+  'dislipidemias-manejo-farmacologico',
+  'farmacos-geriatricos-criterios-beers',
+  'adherencia-terapeutica-intervenciones-efectivas',
+];
+
 export const REVISION_CLINICA = Object.fromEntries([
   ...REVISADOS_POR_KARLA_2026_11_09.map((slug) => [slug, KARLA_2026_11_09]),
   ...REVISADOS_POR_KARLA_2026_11_12.map((slug) => [slug, KARLA_2026_11_12]),
@@ -743,6 +760,7 @@ export const REVISION_CLINICA = Object.fromEntries([
   ...LIMPIADOS_POR_KARLA_2026_12_08.map((slug) => [slug, KARLA_2026_12_08]),
   ...REVISADOS_POR_KARLA_2026_12_12.map((slug) => [slug, KARLA_2026_12_12]),
   ...REVISADOS_POR_KARLA_2026_12_13.map((slug) => [slug, KARLA_2026_12_13]),
+  ...REVISADOS_POR_KARLA_2026_12_30.map((slug) => [slug, KARLA_2026_12_30]),
 ]);
 
 /**

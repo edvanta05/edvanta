@@ -274,8 +274,8 @@ El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) y el 
 2. Grupo de Investigación en Atención Farmacéutica, Universidad de Granada. Método Dáder. Guía de Seguimiento Farmacoterapéutico. 3.ª ed. 2007.
 3. Armando P, Semería N, Tenllado M, Sola N. Seguimiento farmacoterapéutico en pacientes ambulatorios. Seguim Farmacoter. 2005;3(2):58-64.
 4. Foro de Atención Farmacéutica en Farmacia Comunitaria. Guía Práctica para los Servicios Profesionales Farmacéuticos Asistenciales en Farmacia Comunitaria. Madrid: Consejo General de Colegios Oficiales de Farmacéuticos; 2019.
-5. Santschi V, Chiolero A, Burnand B, Colosimo AL, Paradis G. Impact of pharmacist care in the management of cardiovascular disease risk factors. Arch Intern Med. 2011;171(16):1441-53.
-6. Cranor CW, Bunting BA, Christensen DB. The Asheville Project: long-term clinical and economic outcomes. J Am Pharm Assoc. 2003;43(2):173-84.
+5. Santschi V, Chiolero A, Burnand B, Colosimo AL, Paradis G. Impact of pharmacist care in the management of cardiovascular disease risk factors: a systematic review and meta-analysis of randomized trials. Arch Intern Med. 2011;171(16):1441-53. doi: [10.1001/archinternmed.2011.399](https://doi.org/10.1001/archinternmed.2011.399). PMID: [21911628](https://pubmed.ncbi.nlm.nih.gov/21911628/).
+6. Cranor CW, Bunting BA, Christensen DB. The Asheville Project: long-term clinical and economic outcomes of a community pharmacy diabetes care program. J Am Pharm Assoc (Wash). 2003;43(2):173-84. doi: [10.1331/108658003321480713](https://doi.org/10.1331/108658003321480713). PMID: [12688435](https://pubmed.ncbi.nlm.nih.gov/12688435/).
 
 ## Aviso médico
 

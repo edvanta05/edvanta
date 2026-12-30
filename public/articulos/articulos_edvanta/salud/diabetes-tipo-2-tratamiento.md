@@ -87,8 +87,8 @@ Solo si el médico lo indica. Un buen control no significa que la diabetes haya 
 
 ## Fuentes
 
-- [ADA. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2026 (texto completo en PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185)
-- [ADA. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026](https://doi.org/10.2337/dc26-S006)
+- American Diabetes Association Professional Practice Committee for Diabetes. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Suppl 1):S183-S215. doi: [10.2337/dc26-S009](https://doi.org/10.2337/dc26-S009). PMID: [41358900](https://pubmed.ncbi.nlm.nih.gov/41358900/). [Texto completo en PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185).
+- American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Supplement 1):S132-S149. doi: [10.2337/dc26-S006](https://doi.org/10.2337/dc26-S006). PMID: [41358894](https://pubmed.ncbi.nlm.nih.gov/41358894/).
 - [Cuenta de Alto Costo. Día mundial de la diabetes 2024](https://cuentadealtocosto.org/noticias/dia-mundial-de-la-diabetes-2024/)
 - [INVIMA. Alerta sanitaria: Semaglutida + B12](https://www.invima.gov.co/alertas-sanitarias/semaglutida-b12)
 - [INVIMA. Alerta sanitaria: Ozempic® (1,34 mg/mL), semaglutida, lotes LP6F832, MP5E511, NAR0074 y NP5G443](https://www.invima.gov.co/alertas-sanitarias/ozempic-134-mgml-semaglutida-lotes-lp6f832-mp5e511-nar0074-np5g443)

@@ -154,7 +154,7 @@ Solo si el médico los indica después de revisar tus exámenes. Por tu cuenta p
 ## Fuentes
 
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Furosemida Cinfa 40 mg comprimidos EFG (revisión de febrero de 2024) [Internet]. Madrid: AEMPS; [citado 26 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/64140/FT_64140.html](https://cima.aemps.es/cima/dochtml/ft/64140/FT_64140.html)
-2. McDonagh TA, Metra M, Adamo M, Gardner RS, Baumbach A, Böhm M, et al. 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J. 2021;42(36):3599-726. [doi:10.1093/eurheartj/ehab368](https://doi.org/10.1093/eurheartj/ehab368)
+2. McDonagh TA, Metra M, Adamo M, Gardner RS, Baumbach A, Böhm M, et al. 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J. 2021;42(36):3599-3726. doi: [10.1093/eurheartj/ehab368](https://doi.org/10.1093/eurheartj/ehab368). PMID: [34447992](https://pubmed.ncbi.nlm.nih.gov/34447992/).
 3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Espironolactona Accord 25 mg comprimidos recubiertos con película EFG (revisión de abril de 2025) [Internet]. Madrid: AEMPS; [citado 26 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/81034/FT_81034.html](https://cima.aemps.es/cima/dochtml/ft/81034/FT_81034.html)
 4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
 

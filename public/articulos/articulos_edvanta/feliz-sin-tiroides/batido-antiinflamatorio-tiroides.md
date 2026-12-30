@@ -206,6 +206,6 @@ Para seguir aprendiendo sobre alimentación y tiroides, te invitamos a explorar 
 
 ## Referencias
 
-1. Antonelli A, et al. Autoimmune thyroid disorders. *Autoimmun Rev*. 2015. <a href="https://pubmed.ncbi.nlm.nih.gov/25461470/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/25461470/</a>
-2. Wiesner A, et al. Levothyroxine Interactions with Food and Dietary Supplements: A Systematic Review. *Pharmaceuticals*. 2021. <a href="https://pubmed.ncbi.nlm.nih.gov/33801406/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/33801406/</a>
-3. Felker P, et al. Concentrations of thiocyanate and goitrin in human plasma and thyroid gland. *J Clin Endocrinol Metab*. 2016. <a href="https://pubmed.ncbi.nlm.nih.gov/26963956/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/26963956/</a>
+1. Antonelli A, Ferrari SM, Corrado A, Di Domenicantonio A, Fallahi P. Autoimmune thyroid disorders. Autoimmun Rev. 2015;14(2):174-80. doi: [10.1016/j.autrev.2014.10.016](https://doi.org/10.1016/j.autrev.2014.10.016). PMID: [25461470](https://pubmed.ncbi.nlm.nih.gov/25461470/).
+2. Wiesner A, Gajewska D, Paśko P. Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review. Pharmaceuticals (Basel). 2021;14(3). doi: [10.3390/ph14030206](https://doi.org/10.3390/ph14030206). PMID: [33801406](https://pubmed.ncbi.nlm.nih.gov/33801406/).
+3. Felker P, Bunch R, Leung AM. Concentrations of thiocyanate and goitrin in human plasma, their precursor concentrations in brassica vegetables, and associated potential risk for hypothyroidism. Nutr Rev. 2016;74(4):248-58. doi: [10.1093/nutrit/nuv110](https://doi.org/10.1093/nutrit/nuv110). PMID: [26946249](https://pubmed.ncbi.nlm.nih.gov/26946249/).

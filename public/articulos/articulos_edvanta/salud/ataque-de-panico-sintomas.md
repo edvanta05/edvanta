@@ -89,7 +89,7 @@ Muchas personas mejoran con psicoterapia y cambios de estilo de vida. La decisiÃ
 
 ## Fuentes
 
-- Bandelow B, Allgulander C, Baldwin DS, Costa DLDC, Denys D, Dilbaz N, et al. World Federation of Societies of Biological Psychiatry (WFSBP) guidelines for treatment of anxiety, obsessive-compulsive and posttraumatic stress disorders â€“ Version 3. Part I: Anxiety disorders. World J Biol Psychiatry. 2023;24(2):79-117. [Ver fuente](https://www.tandfonline.com/doi/full/10.1080/15622975.2022.2086295)
+- Bandelow B, Allgulander C, Baldwin DS, Costa DLDC, Denys D, Dilbaz N, et al. World Federation of Societies of Biological Psychiatry (WFSBP) guidelines for treatment of anxiety, obsessive-compulsive and posttraumatic stress disorders - Version 3. Part I: Anxiety disorders. World J Biol Psychiatry. 2023;24(2):79-117. doi: [10.1080/15622975.2022.2086295](https://doi.org/10.1080/15622975.2022.2086295). PMID: [35900161](https://pubmed.ncbi.nlm.nih.gov/35900161/).
 - National Institute of Mental Health. Panic Disorder. [Ver fuente](https://www.nimh.nih.gov/health/topics/panic-disorder)
 - National Institute for Health and Care Excellence. Generalised anxiety disorder and panic disorder in adults: management. NICE guideline CG113. [Ver fuente](https://www.nice.org.uk/guidance/cg113)
 - American Psychological Association. Panic Disorder. [Ver fuente](https://www.apa.org/topics/anxiety/panic-disorder)

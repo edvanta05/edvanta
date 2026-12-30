@@ -241,6 +241,6 @@ El diseño de planes de cuidado farmacoterapéutico es una competencia central d
 ## Referencias
 
 1. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice: The Patient-Centered Approach to Medication Management. 3rd ed. New York: McGraw-Hill; 2012.
-2. American Pharmacists Association, National Association of Chain Drug Stores Foundation. Medication Therapy Management in Pharmacy Practice: Core Elements of an MTM Service Model. J Am Pharm Assoc. 2008;48(3):341-353.
+2. American Pharmacists Association. Medication therapy management in pharmacy practice: core elements of an MTM service model (version 2.0). J Am Pharm Assoc (2003). 2008;48(3):341-53. doi: [10.1331/JAPhA.2008.08514](https://doi.org/10.1331/JAPhA.2008.08514). PMID: [18595820](https://pubmed.ncbi.nlm.nih.gov/18595820/).
 3. Joint Commission of Pharmacy Practitioners. The Pharmacists' Patient Care Process. 2014.
 4. Ramalho de Oliveira D, et al. Pharmaceutical care in Brazil: from philosophy to practice. Pharm Pract. 2011;9(1):1-7.

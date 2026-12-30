@@ -242,8 +242,8 @@ El curso de [Gestión del riesgo de Edutin](https://edutin.com/sh-15970) proporc
 2. National Coordinating Council for Medication Error Reporting and Prevention. About Medication Errors. 2015.
 3. Institute for Safe Medication Practices. ISMP List of High-Alert Medications in Acute Care Settings. 2018.
 4. Cohen MR, editor. Medication Errors. 2nd ed. Washington, DC: American Pharmacists Association; 2007.
-5. Reason J. Human error: models and management. BMJ. 2000;320(7237):768-70.
-6. Otero-López MJ, Alonso-Hernández P, Maderuelo-Fernández JA, Garrido-Corro B, Domínguez-Gil A, Sánchez-Rodríguez A. Prevalencia y factores asociados a los acontecimientos adversos prevenibles por medicamentos. Farm Hosp. 2006;30(3):161-70.
+5. Reason J. Human error: models and management. BMJ. 2000;320(7237):768-70. doi: [10.1136/bmj.320.7237.768](https://doi.org/10.1136/bmj.320.7237.768). PMID: [10720363](https://pubmed.ncbi.nlm.nih.gov/10720363/).
+6. Otero López MJ, Alonso Hernández P, Maderuelo Fernández JA, Ceruelo Bermejo J, Domínguez-Gil Hurlé A, Sánchez Rodríguez A. \[Prevalence and factors associated with preventable adverse drug events leading to hospital admission\]. Farm Hosp. 2006;30(3):161-70. doi: [10.1016/s1130-6343(06)73967-8](https://doi.org/10.1016/s1130-6343%2806%2973967-8). PMID: [16999563](https://pubmed.ncbi.nlm.nih.gov/16999563/).
 
 ## Aviso médico
 

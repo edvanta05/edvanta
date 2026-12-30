@@ -160,9 +160,9 @@ Produce una pérdida modesta; no es un tratamiento para obesidad por sí sola.
 - Agencia Española de Medicamentos y Productos Sanitarios. Ficha técnica de Jardiance 10 mg. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/114930014/FT_114930014.html)
 
 - Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Jardiance 10 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/114930014/FT_114930014.html
-- Zinman B, Wanner C, Lachin JM, Fitchett D, Bluhmki E, Hantel S, et al. Empagliflozin, cardiovascular outcomes, and mortality in type 2 diabetes. N Engl J Med. 2015;373(22):2117-28. doi:10.1056/NEJMoa1504720
-- The EMPA-KIDNEY Collaborative Group, Herrington WG, Staplin N, Wanner C, Green JB, Hauske SJ, et al. Empagliflozin in patients with chronic kidney disease. N Engl J Med. 2023;388(2):117-127. doi:10.1056/NEJMoa2204233
-- Packer M, Anker SD, Butler J, Filippatos G, Pocock SJ, Carson P, et al. Cardiovascular and renal outcomes with empagliflozin in heart failure. N Engl J Med. 2020;383(15):1413-1424. doi:10.1056/NEJMoa2022190
+- Zinman B, Wanner C, Lachin JM, Fitchett D, Bluhmki E, Hantel S, et al. Empagliflozin, Cardiovascular Outcomes, and Mortality in Type 2 Diabetes. N Engl J Med. 2015;373(22):2117-28. doi: [10.1056/NEJMoa1504720](https://doi.org/10.1056/NEJMoa1504720). PMID: [26378978](https://pubmed.ncbi.nlm.nih.gov/26378978/).
+- Herrington WG, Staplin N, Wanner C, Green JB, Hauske SJ, Emberson JR, et al. Empagliflozin in Patients with Chronic Kidney Disease. N Engl J Med. 2023;388(2):117-127. doi: [10.1056/NEJMoa2204233](https://doi.org/10.1056/NEJMoa2204233). PMID: [36331190](https://pubmed.ncbi.nlm.nih.gov/36331190/).
+- Packer M, Anker SD, Butler J, Filippatos G, Pocock SJ, Carson P, et al. Cardiovascular and Renal Outcomes with Empagliflozin in Heart Failure. N Engl J Med. 2020;383(15):1413-1424. doi: [10.1056/NEJMoa2022190](https://doi.org/10.1056/NEJMoa2022190). PMID: [32865377](https://pubmed.ncbi.nlm.nih.gov/32865377/).
 
 ## Sobre este artículo
 

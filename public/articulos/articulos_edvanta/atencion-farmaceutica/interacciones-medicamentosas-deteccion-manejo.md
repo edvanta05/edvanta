@@ -263,10 +263,10 @@ El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) profu
 ## Referencias
 
 1. Baxter K, Preston CL, editors. Stockley's Drug Interactions. 12th ed. London: Pharmaceutical Press; 2019.
-2. Lynch T, Price A. The effect of cytochrome P450 metabolism on drug response, interactions, and adverse effects. Am Fam Physician. 2007;76(3):391-6.
-3. Juurlink DN, Mamdani M, Kopp A, Laupacis A, Redelmeier DA. Drug-drug interactions among elderly patients hospitalized for drug toxicity. JAMA. 2003;289(13):1652-8.
-4. Becker ML, Kallewaard M, Caspers PW, Visser LE, Leufkens HG, Stricker BH. Hospitalisations and emergency department visits due to drug-drug interactions. Eur J Clin Pharmacol. 2007;63(4):409-16.
-5. Mallet L, Spinewine A, Huang A. The challenge of managing drug interactions in elderly people. Lancet. 2007;370(9582):185-91.
+2. Lynch T, Price A. The effect of cytochrome P450 metabolism on drug response, interactions, and adverse effects. Am Fam Physician. 2007;76(3):391-6. PMID: [17708140](https://pubmed.ncbi.nlm.nih.gov/17708140/).
+3. Juurlink DN, Mamdani M, Kopp A, Laupacis A, Redelmeier DA. Drug-drug interactions among elderly patients hospitalized for drug toxicity. JAMA. 2003;289(13):1652-8. doi: [10.1001/jama.289.13.1652](https://doi.org/10.1001/jama.289.13.1652). PMID: [12672733](https://pubmed.ncbi.nlm.nih.gov/12672733/).
+4. Becker ML, Kallewaard M, Caspers PW, Visser LE, Leufkens HG, Stricker BH. Hospitalisations and emergency department visits due to drug-drug interactions: a literature review. Pharmacoepidemiol Drug Saf. 2007;16(6):641-51. doi: [10.1002/pds.1351](https://doi.org/10.1002/pds.1351). PMID: [17154346](https://pubmed.ncbi.nlm.nih.gov/17154346/).
+5. Mallet L, Spinewine A, Huang A. The challenge of managing drug interactions in elderly people. Lancet. 2007;370(9582):185-191. doi: [10.1016/S0140-6736(07)61092-7](https://doi.org/10.1016/S0140-6736%2807%2961092-7). PMID: [17630042](https://pubmed.ncbi.nlm.nih.gov/17630042/).
 6. Food and Drug Administration. Guidance for Industry: Drug Interaction Studies. 2020.
 
 ## Aviso médico

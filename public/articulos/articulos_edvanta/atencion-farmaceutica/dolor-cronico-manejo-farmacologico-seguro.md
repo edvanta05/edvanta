@@ -229,11 +229,11 @@ El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) profu
 ## Referencias
 
 1. World Health Organization. WHO Guidelines for the Pharmacological and Radiotherapeutic Management of Cancer Pain in Adults and Adolescents. Geneva: WHO; 2018.
-2. Dowell D, Haegerich TM, Chou R. CDC Guideline for Prescribing Opioids for Chronic Pain — United States, 2016. MMWR Recomm Rep. 2016;65(1):1-49.
-3. Finnerup NB, Attal N, Haroutounian S, McNicol E, Baron R, Dworkin RH, et al. Pharmacotherapy for neuropathic pain in adults: a systematic review and meta-analysis. Lancet Neurol. 2015;14(2):162-73.
-4. Chou R, Fanciullo GJ, Fine PG, Adler JA, Ballantyne JC, Davies P, et al. Clinical guidelines for the use of chronic opioid therapy in chronic noncancer pain. J Pain. 2009;10(2):113-30.
-5. Webster LR, Webster RM. Predicting aberrant behaviors in opioid-treated patients: preliminary validation of the Opioid Risk Tool. Pain Med. 2005;6(6):432-42.
-6. Mercadante S, Bruera E. Opioid switching: a systematic and critical review. Cancer Treat Rev. 2006;32(4):304-15.
+2. Dowell D, Haegerich TM, Chou R. CDC Guideline for Prescribing Opioids for Chronic Pain - United States, 2016. MMWR Recomm Rep. 2016;65(1):1-49. doi: [10.15585/mmwr.rr6501e1](https://doi.org/10.15585/mmwr.rr6501e1). PMID: [26987082](https://pubmed.ncbi.nlm.nih.gov/26987082/).
+3. Finnerup NB, Attal N, Haroutounian S, McNicol E, Baron R, Dworkin RH, et al. Pharmacotherapy for neuropathic pain in adults: a systematic review and meta-analysis. Lancet Neurol. 2015;14(2):162-73. doi: [10.1016/S1474-4422(14)70251-0](https://doi.org/10.1016/S1474-4422%2814%2970251-0). PMID: [25575710](https://pubmed.ncbi.nlm.nih.gov/25575710/).
+4. Chou R, Fanciullo GJ, Fine PG, Adler JA, Ballantyne JC, Davies P, et al. Clinical guidelines for the use of chronic opioid therapy in chronic noncancer pain. J Pain. 2009;10(2):113-30. doi: [10.1016/j.jpain.2008.10.008](https://doi.org/10.1016/j.jpain.2008.10.008). PMID: [19187889](https://pubmed.ncbi.nlm.nih.gov/19187889/).
+5. Webster LR, Webster RM. Predicting aberrant behaviors in opioid-treated patients: preliminary validation of the Opioid Risk Tool. Pain Med. 2005;6(6):432-42. doi: [10.1111/j.1526-4637.2005.00072.x](https://doi.org/10.1111/j.1526-4637.2005.00072.x). PMID: [16336480](https://pubmed.ncbi.nlm.nih.gov/16336480/).
+6. Mercadante S, Bruera E. Opioid switching: a systematic and critical review. Cancer Treat Rev. 2006;32(4):304-15. doi: [10.1016/j.ctrv.2006.03.001](https://doi.org/10.1016/j.ctrv.2006.03.001). PMID: [16624490](https://pubmed.ncbi.nlm.nih.gov/16624490/).
 
 ## Aviso médico
 
