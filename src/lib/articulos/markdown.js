@@ -54,11 +54,12 @@ export function slugify(texto) {
     .replace(/^-+|-+$/g, '');
 }
 
-/** Texto plano de una línea de markdown (sin énfasis ni enlaces). */
+/** Texto plano de una línea de markdown (sin énfasis, enlaces ni citas [1]). */
 export function textoPlano(md) {
   return String(md)
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
     .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+    .replace(/\s*\[\d{1,3}(?:\s*[,\-–]\s*\d{1,3})*\]/g, '')
     .replace(/[*_`~>#]/g, '')
     .replace(/\s+/g, ' ')
     .trim();

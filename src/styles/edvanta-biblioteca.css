@@ -189,6 +189,13 @@
 .bp-lee .ed-prose td a[href^="http"]:hover{background:none;color:#534d7b}
 .bp-lee .ed-prose img{border-radius:22px}
 .bp-lee .ed-prose hr{background:#dddeeb}
+/* Citas Vancouver: superíndice que lleva a la referencia, y su lista. */
+.bp-lee .ed-prose .bp-cita{margin-left:1px;font-size:.72em;line-height:0;vertical-align:super;white-space:nowrap}
+.bp-lee .ed-prose .bp-cita a{padding:.35em .15em;text-decoration:none}
+.bp-lee .ed-prose .bp-cita a:is(:hover,:focus-visible){text-decoration:underline}
+.bp-lee .ed-prose .bp-refs{font-size:.9375rem;line-height:1.6}
+.bp-lee .ed-prose .bp-refs>li{scroll-margin-top:8.5rem;border-radius:12px;overflow-wrap:anywhere}
+.bp-lee .ed-prose .bp-refs>li:target{background:#dff2f2;box-shadow:0 0 0 8px #dff2f2}
 
 .bp-cuadro{margin-top:48px;border-radius:30px;background:#f4f1fb;padding:34px 36px}
 .bp-cuadro.pg{background:#f4f1fb}

@@ -28,7 +28,7 @@ El workflow GEO/SEO de la web es otro: `/edvanta-geo-seo`. Allá van las fichas 
 4. **No cambies slugs.** Si es inevitable, deja una redirección 301 en `src/data/edvanta/direcciones.js` y en nginx. Nunca borres una redirección.
 5. **Enlaces de afiliado** solo desde el catálogo (`affiliate_url` de `/api/courses`), nunca de memoria. Las funciones de `src/lib/articulos/markdown.js` les ponen `rel="sponsored nofollow"`.
 6. **Cursos propios:** no se anuncian como «gratis», porque son pagos desde el 20-nov-2026 (la primera unidad sí es gratis). Nunca uses afiches de «Curso GRATIS».
-7. **Formato de los `.md`:** sin comentarios HTML, porque react-markdown los muestra como texto. Cada uno termina en `## Preguntas frecuentes` (alimenta FAQPage) y lleva `## Fuentes`.
+7. **Formato de los `.md`:** sin comentarios HTML, porque react-markdown los muestra como texto. Cada uno termina en `## Preguntas frecuentes` (alimenta FAQPage) y lleva `## Fuentes`. Los artículos para profesionales de la salud llevan `## Referencias` en estilo Vancouver, según `docs/NORMAS-VANCOUVER.md`.
 8. **Similitud menor de 0,30** con cualquier otro artículo. No clones estructura ni tablas genéricas.
 9. **Karla decide en el chat.** Preséntale la propuesta con tu recomendación y espera su «sí». No hagas commit ni push sin su OK: cada push a `main` despliega en producción.
 10. **Respeta el plan de recuperación vigente** (`seo/plan-recuperacion-core-update.md`, tras la caída del 22-nov-2026). Nada de lotes de plantilla ni de reindexar las carpetas congeladas. Primero se refuerzan a mano las páginas que Google ya premiaba. Una página nueva solo entra si responde una búsqueda real mejor que lo que ya existe; mientras tanto, genera el backlog con `--nuevas-por-lote=0`.
@@ -37,6 +37,8 @@ El workflow GEO/SEO de la web es otro: `/edvanta-geo-seo`. Allá van las fichas 
 
 - `node scripts/seo-backlog-articulos.mjs --csv=<csv>` convierte el CSV en el backlog: `seo/articulos/backlog.md`, `.csv` y `.json`.
 - `node scripts/seo-revisar-articulo.mjs <slug> [--grupo=N]` es el control de calidad SEO/GEO. Un ✗ bloquea la publicación.
+- `node scripts/referencias-vancouver.mjs compilar|verificar <slug>` numera las citas `[@PMID]`, escribe la lista en Vancouver con los datos de PubMed y comprueba que cada una exista y no esté retractada. `auditar <carpeta>` revisa las publicadas.
+- `node scripts/figuras-articulos.mjs <id>` genera las figuras propias de los artículos científicos.
 - `node scripts/verificar-fuentes.mjs` revisa que los enlaces internos existan y que las fuentes externas respondan.
 - `node scripts/pre-revision-clinica.mjs --todos` señala las frases de salud que hay que verificar (dosis, poblaciones, afirmaciones absolutas).
 - `node scripts/indexnow.mjs --rutas=/articulos/a,/articulos/b` avisa a Bing, que alimenta Copilot y la búsqueda de ChatGPT.

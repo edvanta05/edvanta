@@ -58,6 +58,7 @@ const vecinosDeArticulo = crearVecinos(articulos);
 const {
   limpiarMarkdown, preguntasFrecuentes, relDeEnlaceExterno, slugify, textoPlano,
 } = await importar('src/lib/articulos/markdown.js');
+const { contarReferencias, rehypeCitasVancouver } = await importar('src/lib/articulos/citasVancouver.js');
 const { robotsDeArticulo, tieneRevisionClinica } = await importar('src/lib/seo/indexabilidad.js');
 const { entidadAutor, entidadRevisor, esAutoraKarla } = await importar('src/lib/seo/autoria.js');
 const { descripcionDeArticulo, tituloDeArticulo } = await importar('src/lib/seo/titulos.js');
@@ -131,11 +132,15 @@ function markdownAHtml(md) {
       });
     },
     // Los mismos atributos que pone la página: los de afiliado, patrocinados.
-    a: ({ href = '', children }) => (href.startsWith('/') || href.startsWith('#')
-      ? React.createElement('a', { href }, children)
+    a: ({ href = '', children, 'aria-label': etiqueta }) => (href.startsWith('/') || href.startsWith('#')
+      ? React.createElement('a', { href, 'aria-label': etiqueta }, children)
       : React.createElement('a', { href, target: '_blank', rel: relDeEnlaceExterno(href) }, children)),
   };
-  return renderToStaticMarkup(React.createElement(ReactMarkdown, { remarkPlugins: [remarkGfm], components }, md));
+  return renderToStaticMarkup(React.createElement(ReactMarkdown, {
+    remarkPlugins: [remarkGfm],
+    rehypePlugins: [[rehypeCitasVancouver, { total: contarReferencias(md) }]],
+    components,
+  }, md));
 }
 
 const fecha = (iso) => {

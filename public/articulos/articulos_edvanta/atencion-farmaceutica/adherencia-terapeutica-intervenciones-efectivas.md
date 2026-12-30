@@ -1,248 +1,232 @@
 ---
-title: "Adherencia terapéutica: intervenciones farmacéuticas que funcionan"
-meta_title: "Adherencia terapéutica: intervenciones farmacéuticas efectivas"
-meta_description: "Estrategias farmacéuticas basadas en evidencia para mejorar la adherencia terapéutica: educación, simplificación, recordatorios, entrevista motivacional y seguimiento."
+title: "Adherencia terapéutica: intervenciones que funcionan"
+meta_title: "Adherencia terapéutica: qué intervenciones funcionan"
+meta_description: "Adherencia terapéutica: cómo medirla, causas, intervenciones con evidencia, límites del test de Morisky-Green, caso docente y referencias Vancouver."
 slug: "/articulos/adherencia-terapeutica-intervenciones-efectivas"
 canonical: "https://edvanta.co/articulos/adherencia-terapeutica-intervenciones-efectivas"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-07-17"
+date_modified: "2026-12-30"
 reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
-image_alt: "Farmacéutico educando a un paciente sobre la importancia de la adherencia terapéutica"
-og_title: "Adherencia terapéutica: intervenciones farmacéuticas que funcionan"
-og_description: "Guía de intervenciones farmacéuticas basadas en evidencia para mejorar la adherencia al tratamiento."
-og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
-twitter_card: "summary_large_image"
-robots: "index, follow"
+image_alt: "Farmacéutico conversando con un paciente sobre cómo toma sus medicamentos"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Adherencia terapéutica
+# Adherencia terapéutica: intervenciones que funcionan
 
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 12 minutos
+La adherencia terapéutica es el proceso por el cual una persona toma sus medicamentos como se acordó con su equipo de salud. Tiene tres fases: iniciar, tomar la dosis correcta y persistir [1]. Las intervenciones que mejor funcionan combinan educación, apoyo práctico y seguimiento en el tiempo [2].
 
-![Farmacéutico educando a un paciente sobre la importancia de la adherencia terapéutica](/images/articulos/que-es-atencion-farmaceutica.webp)
+**Al terminar esta lectura podrás:**
 
-# Adherencia terapéutica: intervenciones farmacéuticas que funcionan
+- distinguir si el paciente no empezó, toma mal o abandonó;
+- medir la adherencia y conocer los límites de cada método;
+- elegir la intervención según la causa, y no por costumbre;
+- llevar una entrevista breve que no haga sentir juzgada a la persona.
 
-La Organización Mundial de la Salud estima que en países desarrollados solo el 50% de los pacientes con enfermedades crónicas cumple adecuadamente su tratamiento. La falta de adherencia es un problema de salud pública que genera fracasos terapéuticos, hospitalizaciones evitables y un costo sanitario enorme. El farmacéutico es el profesional mejor posicionado para intervenir [1].
+> **En resumen**
+>
+> - Entre el 27 % y el 40 % de las personas con hipertensión no cumple su tratamiento, según cómo se mida [3].
+> - Ningún cuestionario es un patrón de oro: conviene combinar dos métodos [4].
+> - Reunir varios medicamentos en una sola tableta redujo los eventos cardiovasculares después de un infarto [5].
+> - El efecto de las intervenciones se debilita con los meses, así que el seguimiento es parte del tratamiento [6].
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+## ¿Qué es la adherencia terapéutica?
 
-## Tabla de contenido
+La Organización Mundial de la Salud la definió en 2003 como el grado en que la conducta de una persona corresponde con las recomendaciones **acordadas** con el profesional [7]. La palabra «acordadas» marca la diferencia: hay una decisión compartida, no una orden.
 
-1. [Magnitud del problema](#magnitud-del-problema)
-2. [Dimensiones de la adherencia según la OMS](#dimensiones-de-la-adherencia)
-3. [Evaluación de la adherencia](#evaluación-de-la-adherencia)
-4. [Intervenciones basadas en evidencia](#intervenciones-basadas-en-evidencia)
-5. [Estrategias por dimensión](#estrategias-por-dimensión)
-6. [Caso clínico](#caso-clínico)
-7. [Medición del impacto](#medición-del-impacto)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+Desde 2012 se usa una taxonomía que separa tres momentos. Es útil porque cada uno se resuelve de forma distinta [1].
 
-## Magnitud del problema
+![Las tres fases de la adherencia en una línea de tiempo: inicio, cuando se toma la primera dosis; implementación, cuando se toma según lo acordado; y persistencia, el tiempo hasta que se abandona. Cada fase tiene una pregunta para la consulta.](/img/articulos/cientificos/adherencia-tres-fases.webp)
 
-La OMS calificó la falta de adherencia como "un problema mundial de gran magnitud" [1]. Los datos son contundentes:
+*Figura 1. Fases de la adherencia y la pregunta que descubre cada problema. Elaboración de Edvanta a partir de la taxonomía ABC [1].*
 
-- 50% de pacientes crónicos no son adherentes en países desarrollados
-- La tasa es aún menor en países en desarrollo
-- 20-30% de las prescripciones nunca se dispensan
-- 50% de los medicamentos para enfermedades crónicas no se toman como fueron prescritos
-- La no adherencia causa aproximadamente 125,000 muertes anuales en EE.UU.
-- Representa el 10% de los ingresos hospitalarios
-- Cuesta entre 100,000 y 300,000 millones de dólares anuales en EE.UU.
+**Error frecuente:** tratar igual a quien nunca reclamó el medicamento y a quien olvida una dosis por semana. El primero suele tener una barrera de acceso o una duda. El segundo necesita un sistema para recordar.
 
-## Dimensiones de la adherencia según la OMS
+## ¿Por qué importa?
 
-La OMS identifica cinco dimensiones que influyen en la adherencia [1]:
+Porque se relaciona con infartos, hospitalizaciones y muertes. En un metaanálisis de prevención cardiovascular, cada 20 % más de adherencia se asoció con un 9 % menos de eventos, un 16 % menos de ACV y un 10 % menos de muertes [8]. Son estudios observacionales: quienes cumplen mejor también suelen cuidarse más en otros aspectos.
 
-| Dimensión | Factores | Ejemplos |
+El costo también pesa. Una revisión de 79 estudios encontró un gasto anual atribuible a la falta de adherencia de entre 949 y 44.190 dólares por persona, según la enfermedad [9].
+
+En Colombia hay datos propios. En población de bajos ingresos de Medellín, el 38,9 % de las personas con diagnóstico de hipertensión no cumplía el tratamiento [10].
+
+## ¿Por qué alguien no toma su medicamento?
+
+La OMS agrupa las causas en cinco dimensiones: la persona, la enfermedad, el tratamiento, el sistema de salud y las condiciones económicas y sociales [7]. En la práctica ayuda otra división: hay quien **no puede** y hay quien **no quiere**.
+
+**Tabla 1.** De la causa a la intervención.
+
+| Lo que dice la persona | Causa probable | Intervención que corresponde |
 |---|---|---|
-| Socioeconómica | Pobreza, analfabetismo, desempleo, costo de medicamentos | Paciente que no compra el medicamento por su precio |
-| Relacionada con el sistema de salud | Acceso, relación profesional-paciente, continuidad | Paciente sin cita de seguimiento en 6 meses |
-| Relacionada con la enfermedad | Gravedad, síntomas, comorbilidades | Paciente asintomático que no percibe beneficio |
-| Relacionada con el tratamiento | Complejidad, efectos adversos, duración | Pauta de 4 tomas diarias con efectos adversos molestos |
-| Relacionada con el paciente | Creencias, expectativas, olvidos, deterioro cognitivo | Paciente que cree que "los medicamentos son veneno" |
+| «Se me pasa» | Olvido | Asociar la toma a un hábito, alarma, pastillero |
+| «Son demasiadas» | Esquema complejo | Proponer combinaciones o menos tomas |
+| «Me cae mal» | Efecto adverso | Documentar y buscar alternativa con el médico |
+| «Ya me siento bien» | No percibe el riesgo | Explicar para qué sirve y mostrar sus cifras |
+| «Me da miedo depender» | Creencia | Preguntar, escuchar y dar información breve |
+| «No lo entregaron» | Acceso | Gestionar el pendiente o un equivalente |
+| «No alcanzo a leer la etiqueta» | Barrera visual o de lectura | Letra grande, dibujos, pedir que lo repita |
 
-## Evaluación de la adherencia
+## ¿Cómo se mide la adherencia?
 
-### Métodos validados
+Todos los métodos tienen fallas. La recomendación práctica es usar dos que se complementen y anotar cuáles fueron. La guía EMERGE pide justamente eso en investigación: decir qué fase se midió y con qué método [11].
 
-| Método | Descripción | Ventajas | Limitaciones |
-|---|---|---|---|
-| Test de Morisky-Green (MMAS-4) | 4 preguntas dicotómicas | Rápido, validado | Subjetivo |
-| Test de Morisky (MMAS-8) | 8 ítems con escala Likert | Más preciso | Más largo |
-| Test de Haynes-Sackett | Pregunta de omisión + estimación | Sencillo | Poco sensible |
-| Cuestionario SMAQ | 6 preguntas, validado en español | Adaptado culturalmente | Requiere entrenamiento |
-| Recuento de comprimidos | Conteo físico de medicación sobrante | Objetivo | No confirma ingesta |
-| Registro de dispensación | Fechas de retirada en farmacia | Poblacional | No mide uso real |
-| Monitores electrónicos (MEMS) | Registro de apertura del envase | Preciso | Costoso |
+**Tabla 2.** Métodos para medir la adherencia.
 
-### Test de Morisky-Green (MMAS-4)
-
-1. ¿Olvida alguna vez tomar sus medicamentos? (Sí=0, No=1)
-2. ¿Toma sus medicamentos a la hora indicada? (Sí=0, No=1)
-3. Cuando se encuentra bien, ¿deja de tomar su medicación? (Sí=0, No=1)
-4. Si alguna vez le sienta mal, ¿deja de tomar la medicación? (Sí=0, No=1)
-
-**Interpretación:** 4 puntos = adherente; 0-3 puntos = no adherente.
-
-## Intervenciones basadas en evidencia
-
-Una revisión Cochrane sobre intervenciones para mejorar la adherencia concluyó que las intervenciones efectivas son complejas, multicomponente y adaptadas al paciente individual. Las intervenciones simples y únicas rara vez funcionan [2].
-
-### Niveles de intervención
-
-| Nivel | Intervención | Evidencia |
+| Método | A favor | En contra |
 |---|---|---|
-| Información | Educación oral y escrita sobre el tratamiento | Necesaria pero insuficiente por sí sola |
-| Habilidades | Entrenamiento en uso de dispositivos, pastilleros | Efectiva en pacientes con barreras técnicas |
-| Motivación | Entrevista motivacional, establecimiento de metas | Efectiva en pacientes ambivalentes |
-| Soporte | Recordatorios, llamadas, mensajes, aplicaciones | Efectiva como complemento |
-| Estructural | Simplificación de pauta, combinaciones fijas | Alta efectividad |
+| Preguntar | Rápido y revela la causa | La persona puede exagerar lo que toma |
+| Cuestionario | Fácil de repetir | Ninguno es patrón de oro [4] |
+| Registro de entregas | Objetivo, sirve para muchas personas | Retirar no es tomar |
+| Conteo de tabletas | Barato | Se altera con facilidad |
+| Dispositivo electrónico | Muestra fecha y hora | Costoso |
+| Nivel en sangre u orina | Confirma la toma reciente | No muestra el patrón |
 
-### Intervenciones con mayor evidencia
+### ¿Qué dice y qué no dice el test de Morisky-Green?
 
-1. **Simplificación de la pauta posológica:** reducir el número de tomas diarias es la intervención más consistente. Pasar de 3 tomas a 1 toma diaria mejora la adherencia en 20-30%.
-2. **Combinaciones a dosis fijas:** un solo comprimido que contiene dos o más principios activos mejora la adherencia en hipertensión, diabetes y VIH.
-3. **Seguimiento farmacoterapéutico:** el contacto regular con el farmacéutico mejora la adherencia y los resultados clínicos.
-4. **Entrevista motivacional:** efectiva cuando la falta de adherencia es intencionada (creencias, miedos).
-5. **Sistemas personalizados de dosificación (SPD):** pastilleros semanales preparados por el farmacéutico mejoran la adherencia en pacientes polimedicados.
+Es un cuestionario de cuatro preguntas, publicado en 1986 para hipertensión. Pregunta si la persona olvida tomar el medicamento, si es descuidada con la hora, si lo deja cuando se siente bien y si lo deja cuando le cae mal [12].
 
-## Estrategias por dimensión
+**Cómo se interpreta.** Se considera adherente a quien responde «no» a las cuatro. Un solo «sí» señala un problema y, además, orienta la causa. En el estudio original, el 75 % de quienes tuvieron puntaje de alta adherencia tenía la presión controlada a los cinco años, frente al 47 % de quienes puntuaron bajo [12].
 
-### Dimensión socioeconómica
+**Sus límites.** La consistencia interna fue modesta (alfa de 0,61) [12]. Una revisión de 17 cuestionarios concluyó que ninguno cumple todos los requisitos para ser patrón de referencia [4]. Algunas versiones posteriores exigen licencia de uso; conviene verificarlo antes de aplicarlas.
 
-- Identificar barreras de costo en la entrevista
-- Recomendar alternativas genéricas
-- Informar sobre programas de acceso a medicamentos
-- Coordinar con trabajo social
+## ¿Qué intervenciones funcionan de verdad?
 
-### Dimensión del sistema de salud
+Funcionan, aunque menos de lo que se suele prometer. La revisión Cochrane analizó 182 ensayos. De los 17 con menor riesgo de sesgo, solo cinco mejoraron a la vez la adherencia y los resultados en salud, y ni siquiera los mejores lograron efectos grandes [13].
 
-- Programar citas de seguimiento regulares
-- Utilizar telefarmacia para pacientes con dificultad de desplazamiento
-- Coordinar con atención primaria la continuidad asistencial
-- Garantizar conciliación en transiciones
+Con esa cautela, estas son las estrategias con mejor respaldo.
 
-### Dimensión de la enfermedad
+### Simplificar el tratamiento
 
-- Educar sobre la relación entre tratamiento y prevención de complicaciones
-- Mostrar resultados de laboratorio y su evolución
-- Explicar el beneficio del tratamiento aunque no haya síntomas
+Es la que tiene evidencia más directa sobre infartos. En el ensayo SECURE, personas mayores que habían tenido un infarto recibieron una «polipíldora» con aspirina, ramipril y atorvastatina, o el tratamiento habitual por separado. Los eventos cardiovasculares mayores bajaron de 12,7 % a 9,5 % [5].
 
-### Dimensión del tratamiento
+El farmacéutico puede revisar tres cosas en cada fórmula: ¿hay una combinación disponible?, ¿se pueden unir horarios?, ¿sobra algún medicamento? La última pregunta se amplía en los [criterios de Beers](/articulos/farmacos-geriatricos-criterios-beers).
 
-- Simplificar la pauta (reducir número de tomas)
-- Utilizar combinaciones a dosis fijas cuando estén disponibles
-- Ajustar horarios a la rutina del paciente
-- Manejar efectos adversos (cambio de horario, dosis, alternativa)
-- Sistemas personalizados de dosificación
+### Conversar y acompañar en la farmacia
 
-### Dimensión del paciente
+En personas mayores, un metaanálisis de 40 ensayos encontró mejor adherencia con intervenciones dirigidas por farmacéuticos. El efecto fue mayor a los tres meses y se redujo con el tiempo, como muestra la figura 2 [6].
 
-- Entrevista motivacional para creencias limitantes
-- Educación adaptada al nivel de alfabetización
-- Implicar a la familia o cuidador
-- Estrategias para el olvido (alarmas, asociación a rutinas)
-- Refuerzo positivo de logros
+![Barras con el tamaño del efecto de las intervenciones farmacéuticas sobre la adherencia: 0,64 a los tres meses, 0,30 a los seis meses y 0,22 a los doce meses.](/img/articulos/cientificos/adherencia-efecto-tiempo.webp)
 
-## Caso clínico
+*Figura 2. Tamaño del efecto de las intervenciones farmacéuticas según el tiempo de seguimiento. Un valor de 0,2 se considera pequeño y uno de 0,5, mediano. Elaboración de Edvanta con datos de Marcum et al. [6].*
 
-**Paciente:** Hombre de 58 años con hipertensión, diabetes tipo 2 y dislipidemia.
+Otra revisión, con 62 ensayos sobre consejería farmacéutica, halló una posibilidad de adherencia cuatro veces mayor, pero con calidad de evidencia muy baja [14]. Ese número entusiasma y debe citarse con esa advertencia.
 
-**Medicación prescrita:**
-- Metformina 850 mg/12 h
-- Enalapril 20 mg/24 h
-- Atorvastatina 20 mg/24 h
-- AAS 100 mg/24 h
+### Combinar y sostener
 
-**Situación:** PA 158/94, HbA1c 9.1%, LDL 145. El paciente refiere tomar "la mayoría de los días" la medicación. Test de Morisky-Green: 1/4 (no adherente).
+Un metaanálisis en red comparó tipos de intervención. Los recordatorios y los incentivos ayudan al principio. La educación y el trabajo sobre las actitudes ganan peso después de siete meses. Las intervenciones con varios componentes son las que mejor se mantienen [2].
 
-**Entrevista:**
-- "A veces se me olvida la metformina de la noche"
-- "El enalapril me da tos, así que lo tomo día por medio"
-- "La atorvastatina es cara, la compro cuando puedo"
-- "El AAS sí lo tomo todos los días"
+La lectura práctica es sencilla: el pastillero resuelve el primer mes; la relación con el equipo sostiene el resto. Una revisión de revisiones de 2025 llegó a ocho grupos de estrategias aplicables en atención primaria, entre ellas el contacto cara a cara, las combinaciones en una tableta y la retroalimentación personal [15].
 
-**Intervenciones:**
+## ¿Cómo se conversa sin juzgar?
 
-| Problema | Intervención | Resultado a 3 meses |
-|---|---|---|
-| Olvido metformina | Cambio a metformina XR 1000 mg/día (dosis única) | Adherencia 90% |
-| Tos por enalapril | Cambio a losartán 50 mg/día (comunicado al médico) | PA 138/84, sin tos |
-| Costo atorvastatina | Cambio a genérico; información sobre programa de acceso | Adherencia 100% |
-| Global | Pastillero semanal; seguimiento mensual | Morisky-Green 4/4 |
+La forma de preguntar cambia la respuesta. «¿Se toma todo?» invita a decir que sí. En su lugar:
 
-## Medición del impacto
+1. **Normalizar.** «A casi todos se nos olvida alguna dosis. En las últimas dos semanas, ¿cuántas se le pasaron?»
+2. **Explorar.** «¿Qué es lo más difícil de este tratamiento?»
+3. **Reconocer.** «Lleva cinco años con esto, y eso no es fácil.»
+4. **Informar con permiso.** «¿Le cuento para qué sirve esta tableta?»
+5. **Acordar un paso pequeño.** «¿Qué le parece ponerla junto a la cafetera?»
+6. **Comprobar.** «¿Me explica con sus palabras cómo la va a tomar?»
 
-| Indicador | Línea base | 3 meses | 6 meses |
-|---|---|---|---|
-| Morisky-Green | 1/4 | 3/4 | 4/4 |
-| PA (mmHg) | 158/94 | 138/84 | 132/80 |
-| HbA1c (%) | 9.1 | 7.8 | 7.0 |
-| LDL (mg/dL) | 145 | 118 | 95 |
+El desarrollo de estas técnicas está en la guía de [entrevista farmacéutica](/articulos/entrevista-farmaceutica-tecnicas-comunicacion).
+
+## Caso docente: el hipoglucemiante que no servía
+
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
+
+**Situación.** Hombre de 54 años, conductor, con diabetes tipo 2. Su A1C es de 9,1 % y el médico piensa añadir otro medicamento. Toma metformina dos veces al día.
+
+**Paso 1. Medir con dos métodos.** El registro de entregas muestra que retiró cuatro de los últimos seis meses. Al preguntarle sin juicio, cuenta que casi nunca toma la dosis del mediodía.
+
+**Paso 2. Encontrar la causa.** Le produce diarrea y trabaja en carretera, lejos de un baño. No es olvido: es una decisión razonable.
+
+**Paso 3. Elegir la intervención.** Una alarma no serviría. El problema es el efecto adverso y el horario.
+
+**Paso 4. Proponer.** El farmacéutico le sugiere al médico valorar metformina de liberación prolongada en la cena, antes de añadir otro fármaco. Informa que la A1C refleja un tratamiento incompleto.
+
+**Paso 5. Sostener.** Llamada a la semana, otra al mes y nueva A1C a los tres meses.
+
+**Qué enseña el caso.** Sin esa conversación, el paciente habría salido con un medicamento más y el mismo problema.
+
+## Autoevaluación
+
+**1.** Una mujer retira todos los meses su antihipertensivo, pero su presión sigue alta. ¿Se puede afirmar que es adherente?
+
+**2.** Alguien responde «sí» a «¿lo deja cuando se siente bien?». ¿Qué intervención corresponde?
+
+**3.** ¿Por qué no basta con entregar un pastillero?
+
+**Respuestas.** 1: No. Retirar no equivale a tomar; hace falta un segundo método. 2: Explicar que la enfermedad no da síntomas y mostrar sus cifras; una alarma no resuelve esa creencia. 3: Porque solo atiende el olvido, y los efectos de los recordatorios son de corto plazo [2].
+
+## ¿Cuándo consultar con el médico?
+
+- **El mismo día:** suspendió anticoagulantes, antiepilépticos, insulina, corticoides o tratamiento psiquiátrico.
+- **Pronto:** efectos adversos que motivan el abandono, síntomas de depresión, fallas de memoria o dificultad para tragar.
+- **Trabajo social o aseguradora:** falta de entrega, costos o distancia. Son causas reales, y ninguna charla las corrige.
 
 ## Preguntas frecuentes
 
-### ¿La falta de adherencia es siempre culpa del paciente?
+### ¿Qué porcentaje se considera buena adherencia?
 
-No. La OMS enfatiza que la adherencia es un fenómeno multidimensional. Culpar al paciente es contraproducente y oculta barreras estructurales, del sistema y del tratamiento que deben abordarse.
+En investigación se usa a menudo el 80 % de las dosis, pero es un corte convencional. No sirve para todos los tratamientos. En anticoagulantes, antirretrovirales o anticonceptivos se necesita una constancia mayor. En la consulta es más útil saber cuántas dosis se omiten, cuáles y por qué, que quedarse con un porcentaje.
 
-### ¿Cuál es la intervención más efectiva?
+### ¿Cumplimiento y adherencia son lo mismo?
 
-No existe una intervención única. La evidencia muestra que las intervenciones multicomponente, adaptadas al paciente individual y mantenidas en el tiempo son las más efectivas. La simplificación de la pauta es la estrategia con mayor impacto aislado.
+No del todo. «Cumplimiento» sugiere que la persona obedece una indicación. «Adherencia» supone que participó en la decisión y estuvo de acuerdo. El cambio de palabra importa porque cambia la conversación: en lugar de preguntar por qué no obedeció, se pregunta qué impidió llevar a cabo lo que se acordó.
 
-### ¿Cómo sé si mi intervención funcionó?
+### ¿Los recordatorios en el celular sirven?
 
-Combinar métodos subjetivos (cuestionarios) y objetivos (parámetros clínicos, registros de dispensación). La mejoría en resultados clínicos (PA, HbA1c, LDL) es el indicador más sólido de que la adherencia ha mejorado.
+Ayudan cuando la causa es el olvido, sobre todo en los primeros meses. Su efecto tiende a perderse si no se acompañan de educación y seguimiento [2]. No funcionan cuando la persona tiene miedo, no puede pagar o sufre un efecto adverso. Por eso primero se busca la causa y después se elige la herramienta.
 
-## Video recomendado
+### ¿Qué hago si el paciente no quiere tomar el medicamento?
 
-**"Adherencia terapéutica: de la teoría a la práctica"** — Video que muestra intervenciones reales de farmacéuticos para mejorar la adherencia, con testimonios de pacientes y resultados clínicos.
+Escuchar la razón antes de insistir. A veces hay información equivocada; otras veces, un motivo válido. Resume lo que entendiste, ofrece información breve sobre beneficios y riesgos, y pregunta qué estaría dispuesto a hacer. Si mantiene su decisión, respétala, documéntala e infórmale al médico para buscar otra opción.
 
-**"Entrevista motivacional para mejorar la adherencia"** — Demostración práctica de una entrevista motivacional con un paciente no adherente, con análisis de las técnicas utilizadas.
+### ¿Se puede machacar o partir una tableta para facilitar la toma?
 
-## Conclusión
+Solo si el prospecto lo permite. Las tabletas de liberación prolongada y las que tienen cubierta entérica pierden su diseño al partirse, y pueden liberar toda la dosis de una vez. Si la dificultad es tragar, el farmacéutico puede buscar una presentación líquida, dispersable o de menor tamaño, y consultarla con el médico.
 
-La adherencia terapéutica no es un problema del paciente, sino un desafío del sistema de salud que requiere intervenciones profesionales, estructuradas y basadas en evidencia. El farmacéutico, por su conocimiento del medicamento y su accesibilidad, es el profesional clave para liderar estas intervenciones.
+## Lista de verificación para la consulta
 
-El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) proporciona la base para comprender los perfiles farmacológicos y anticipar barreras de adherencia. El curso de [Diabetes de Edutin](https://edutin.com/sh-20358) aborda específicamente la adherencia en una de las patologías donde más impacto tiene la intervención farmacéutica. Para el seguimiento de pacientes crónicos, el curso de [Prácticas clínicas de Edutin](https://edutin.com/sh-20798) ofrece herramientas de aplicación directa.
+- [ ] Fase del problema: inicio, implementación o persistencia
+- [ ] Dos métodos de medición anotados
+- [ ] Causa principal en palabras del paciente
+- [ ] Una sola intervención elegida según la causa
+- [ ] Comprobación con «explíqueme con sus palabras»
+- [ ] Propuesta de simplificación, si aplica
+- [ ] Fecha de la próxima llamada
+- [ ] Resultado clínico que se va a vigilar
 
-## Checklist de intervención en adherencia
+## Alcances y límites de esta guía
 
-- [ ] Evaluar adherencia con método validado (Morisky-Green, SMAQ)
-- [ ] Identificar la dimensión principal de la falta de adherencia
-- [ ] Explorar barreras específicas (costo, olvidos, efectos adversos, creencias)
-- [ ] Simplificar la pauta si es posible
-- [ ] Educar de forma personalizada
-- [ ] Utilizar entrevista motivacional si hay ambivalencia
-- [ ] Proporcionar herramientas (pastillero, alarmas, aplicaciones)
-- [ ] Implicar al cuidador si es necesario
-- [ ] Programar seguimiento
-- [ ] Medir resultados clínicos y de adherencia
+Los estudios sobre adherencia usan definiciones y métodos distintos, y por eso sus cifras no siempre se pueden comparar. La mayoría de las intervenciones se probó fuera de América Latina. El tamaño del efecto de la figura 2 es una medida estadística y no equivale a un porcentaje de pacientes que mejoran.
 
-## Artículos relacionados
+## Para seguir aprendiendo
 
-- [Técnicas de entrevista farmacéutica para mejorar la adherencia](/articulos/entrevista-farmaceutica-tecnicas-comunicacion)
-- [Paciente polimedicado: estrategias de manejo integral](/articulos/paciente-polidrogado-manejo-integral)
-- [Seguimiento farmacoterapéutico en diabetes mellitus tipo 2](/articulos/diabetes-mellitus-seguimiento-farmaceutico)
-
-## Referencias
-
-1. Sabaté E, editor. Adherence to Long-Term Therapies: Evidence for Action. Geneva: World Health Organization; 2003.
-2. Nieuwlaat R, Wilczynski N, Navarro T, Hobson N, Jeffery R, Keepanasseril A, et al. Interventions for enhancing medication adherence. Cochrane Database Syst Rev. 2014;(11):CD000011.
-3. Morisky DE, Green LW, Levine DM. Concurrent and predictive validity of a self-reported measure of medication adherence. Med Care. 1986;24(1):67-74.
-4. Haynes RB, Ackloo E, Sahota N, McDonald HP, Yao X. Interventions for enhancing medication adherence. Cochrane Database Syst Rev. 2008;(2):CD000011.
-5. Osterberg L, Blaschke T. Adherence to medication. N Engl J Med. 2005;353(5):487-97.
-6. Brown MT, Bussell JK. Medication adherence: WHO cares? Mayo Clin Proc. 2011;86(4):304-14.
+- Fórmate con el [curso de farmacología clínica](/curso-de-farmacologia-clinica) y explora todos los [cursos de Edvanta](/cursos).
+- Aplica lo aprendido en [diabetes tipo 2](/articulos/diabetes-mellitus-seguimiento-farmaceutico), en [hipertensión arterial](/articulos/hipertension-arterial-intervencion-farmaceutica) y en el [paciente polimedicado](/articulos/paciente-polidrogado-manejo-integral).
+- Complementa con [diabetes de Edutin](https://edutin.com/sh-20358) y [prácticas clínicas de Edutin](https://edutin.com/sh-20798).
 
 ## Aviso médico
 
-Este artículo tiene fines exclusivamente educativos e informativos. No constituye consulta médica, diagnóstico ni tratamiento. Las intervenciones para mejorar la adherencia deben realizarse en el contexto de la práctica profesional farmacéutica y en colaboración con el equipo de salud.
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura.
+
+## Referencias
+
+1. Vrijens B, De Geest S, Hughes DA, Przemyslaw K, Demonceau J, Ruppar T, et al. A new taxonomy for describing and defining adherence to medications. Br J Clin Pharmacol. 2012;73(5):691-705. doi: [10.1111/j.1365-2125.2012.04167.x](https://doi.org/10.1111/j.1365-2125.2012.04167.x). PMID: [22486599](https://pubmed.ncbi.nlm.nih.gov/22486599/).
+2. Wiecek E, Tonin FS, Torres-Robles A, Benrimoj SI, Fernandez-Llimos F, Garcia-Cardenas V. Temporal effectiveness of interventions to improve medication adherence: A network meta-analysis. PLoS One. 2019;14(3):e0213432. doi: [10.1371/journal.pone.0213432](https://doi.org/10.1371/journal.pone.0213432). PMID: [30861014](https://pubmed.ncbi.nlm.nih.gov/30861014/).
+3. Lee EKP, Poon P, Yip BHK, Bo Y, Zhu MT, Yu CP, et al. Global Burden, Regional Differences, Trends, and Health Consequences of Medication Nonadherence for Hypertension During 2010 to 2020: A Meta-Analysis Involving 27 Million Patients. J Am Heart Assoc. 2022;11(17):e026582. doi: [10.1161/JAHA.122.026582](https://doi.org/10.1161/JAHA.122.026582). PMID: [36056737](https://pubmed.ncbi.nlm.nih.gov/36056737/).
+4. Pareja-Martínez E, Esquivel-Prados E, Martínez-Martínez F, García-Corpas JP. Questionnaires on adherence to antihypertensive treatment: a systematic review of published questionnaires and their psychometric properties. Int J Clin Pharm. 2020;42(2):355-365. doi: [10.1007/s11096-020-00981-x](https://doi.org/10.1007/s11096-020-00981-x). PMID: [32026354](https://pubmed.ncbi.nlm.nih.gov/32026354/).
+5. Castellano JM, Pocock SJ, Bhatt DL, Quesada AJ, Owen R, Fernandez-Ortiz A, et al. Polypill Strategy in Secondary Cardiovascular Prevention. N Engl J Med. 2022;387(11):967-977. doi: [10.1056/NEJMoa2208275](https://doi.org/10.1056/NEJMoa2208275). PMID: [36018037](https://pubmed.ncbi.nlm.nih.gov/36018037/).
+6. Marcum ZA, Jiang S, Bacci JL, Ruppar TM. Pharmacist-led interventions to improve medication adherence in older adults: A meta-analysis. J Am Geriatr Soc. 2021;69(11):3301-3311. doi: [10.1111/jgs.17373](https://doi.org/10.1111/jgs.17373). PMID: [34287846](https://pubmed.ncbi.nlm.nih.gov/34287846/).
+7. World Health Organization. Adherence to long-term therapies: evidence for action. Geneva: World Health Organization; 2003. Disponible en: [iris.who.int/handle/10665/42682](https://iris.who.int/handle/10665/42682)
+8. Liu M, Zheng G, Cao X, Chang X, Zhang N, Liang G, et al. Better Medications Adherence Lowers Cardiovascular Events, Stroke, and All-Cause Mortality Risk: A Dose-Response Meta-Analysis. J Cardiovasc Dev Dis. 2021;8(11). doi: [10.3390/jcdd8110146](https://doi.org/10.3390/jcdd8110146). PMID: [34821699](https://pubmed.ncbi.nlm.nih.gov/34821699/).
+9. Cutler RL, Fernandez-Llimos F, Frommer M, Benrimoj C, Garcia-Cardenas V. Economic impact of medication non-adherence by disease groups: a systematic review. BMJ Open. 2018;8(1):e016982. doi: [10.1136/bmjopen-2017-016982](https://doi.org/10.1136/bmjopen-2017-016982). PMID: [29358417](https://pubmed.ncbi.nlm.nih.gov/29358417/).
+10. Londoño Agudelo E, Pérez Ospina V, Battaglioli T, Taborda Pérez C, Gómez-Arias R, Van der Stuyft P. Gaps in hypertension care and control: a population-based study in low-income urban Medellin, Colombia. Trop Med Int Health. 2021;26(8):895-907. doi: [10.1111/tmi.13599](https://doi.org/10.1111/tmi.13599). PMID: [33938098](https://pubmed.ncbi.nlm.nih.gov/33938098/).
+11. De Geest S, Zullig LL, Dunbar-Jacob J, Helmy R, Hughes DA, Wilson IB, et al. ESPACOMP Medication Adherence Reporting Guideline (EMERGE). Ann Intern Med. 2018;169(1):30-35. doi: [10.7326/M18-0543](https://doi.org/10.7326/M18-0543). PMID: [29946690](https://pubmed.ncbi.nlm.nih.gov/29946690/).
+12. Morisky DE, Green LW, Levine DM. Concurrent and predictive validity of a self-reported measure of medication adherence. Med Care. 1986;24(1):67-74. doi: [10.1097/00005650-198601000-00007](https://doi.org/10.1097/00005650-198601000-00007). PMID: [3945130](https://pubmed.ncbi.nlm.nih.gov/3945130/).
+13. Nieuwlaat R, Wilczynski N, Navarro T, Hobson N, Jeffery R, Keepanasseril A, et al. Interventions for enhancing medication adherence. Cochrane Database Syst Rev. 2014;2014(11):CD000011. doi: [10.1002/14651858.CD000011.pub4](https://doi.org/10.1002/14651858.CD000011.pub4). PMID: [25412402](https://pubmed.ncbi.nlm.nih.gov/25412402/).
+14. Kelly WN, Ho MJ, Smith T, Bullers K, Kumar A. Association of pharmacist intervention counseling with medication adherence and quality of life: A systematic review and meta-analysis of randomized trials. J Am Pharm Assoc (2003). 2023;63(4):1095-1105. doi: [10.1016/j.japh.2023.04.024](https://doi.org/10.1016/j.japh.2023.04.024). PMID: [37142053](https://pubmed.ncbi.nlm.nih.gov/37142053/).
+15. Mackridge AJ, Wood EM, Hughes DA. Improving medication adherence in the community: a purposive umbrella review of effective patient-directed interventions that are readily implementable in the United Kingdom National Health Service. Int J Clin Pharm. 2025;47(3):640-653. doi: [10.1007/s11096-025-01885-4](https://doi.org/10.1007/s11096-025-01885-4). PMID: [40085413](https://pubmed.ncbi.nlm.nih.gov/40085413/).
