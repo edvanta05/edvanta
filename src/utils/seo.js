@@ -1,3 +1,4 @@
+import { miniatura } from '../../api/lib/miniaturas.js';
 import { recortarDescripcion, tituloCorto } from '../../api/lib/meta-seo.js';
 
 export function setMeta(attr, key, content) {
@@ -78,6 +79,17 @@ export function updatePageSeo({ title, description, canonical, image, imageAlt, 
     document.head.querySelector('meta[name="keywords"]')?.remove();
   }
   setCanonical(canonical);
+  // El formulario de acceso puede abrirse al visitar una clase compartida.
+  // Conserva la vista previa del aula durante ese primer acceso.
+  const claseInicial = document.head.querySelector('meta[name="edvanta:aula"]');
+  if (claseInicial && (location.pathname.startsWith('/aula/') || /crea tu perfil profesional/i.test(title))) {
+    return jsonLd ? setJsonLd(jsonLdId, jsonLd) : undefined;
+  }
+  claseInicial?.remove();
+  if (!deStudio?.imagen) {
+    image = miniatura(canonical || location.pathname, title);
+    imageAlt = '';
+  }
   setMeta('property', 'og:title', title);
   setMeta('property', 'og:description', description);
   setMeta('property', 'og:type', type);

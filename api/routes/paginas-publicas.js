@@ -1,3 +1,4 @@
+import { miniatura } from '../lib/miniaturas.js';
 /**
  * ============================================================
  *  routes/paginas-publicas.js — Direcciones públicas de los cursos
@@ -88,10 +89,11 @@ export function conMetadatos(html, {
     .replace(/(<meta property="og:url" content=")[^"]*(")/, poner(esc(canonical)))
     .replace(/(<meta name="twitter:title" content=")[^"]*(")/, poner(t))
     .replace(/(<meta name="twitter:description" content=")[^"]*(")/, poner(d));
-  if (imagen) {
+  const social = miniatura(canonical, titulo);
+  {
     salida = salida
-      .replace(/(<meta property="og:image" content=")[^"]*(")/, poner(esc(imagen)))
-      .replace(/(<meta name="twitter:image" content=")[^"]*(")/, poner(esc(imagen)));
+      .replace(/(<meta property="og:image" content=")[^"]*(")/, poner(esc(social)))
+      .replace(/(<meta name="twitter:image" content=")[^"]*(")/, poner(esc(social)));
   }
   // La plantilla dice «index, follow»; una página que no se indexa lo
   // dice en la misma etiqueta, no en una segunda que la contradiga.
