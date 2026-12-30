@@ -1,0 +1,1443 @@
+{
+ "Introducción a la unidad: modelos de SGC aplicables al sector farmacéutico": {
+  "tipo": "podcast",
+  "url": "/audio/clases/gestion-calidad-texto-3/introduccion-a-la-unidad-podcast-f5a4412e.mp3",
+  "segundos": 309.8,
+  "voz": "Andrea y Laura",
+  "modelo": "eleven_v4",
+  "caracteres": 4334,
+  "huella": "f5a4412e1ec09215",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    38.2,
+    "s1.1"
+   ],
+   [
+    38.2,
+    "s1.2"
+   ],
+   [
+    38.2,
+    "s1.3"
+   ],
+   [
+    38.2,
+    "s1.4"
+   ],
+   [
+    38.2,
+    "s1.0"
+   ],
+   [
+    67.9,
+    "s2.1"
+   ],
+   [
+    67.9,
+    "s2.2"
+   ],
+   [
+    67.9,
+    "s2.0"
+   ],
+   [
+    97.9,
+    "i1"
+   ],
+   [
+    97.9,
+    "s2.3"
+   ],
+   [
+    124.3,
+    "s3.1"
+   ],
+   [
+    124.3,
+    "s3.2"
+   ],
+   [
+    124.3,
+    "s3.3"
+   ],
+   [
+    124.3,
+    "f0"
+   ],
+   [
+    124.3,
+    "s3.0"
+   ],
+   [
+    157,
+    "s4.1"
+   ],
+   [
+    157,
+    "s4.2"
+   ],
+   [
+    157,
+    "s4.0"
+   ],
+   [
+    183.5,
+    "s4.4"
+   ],
+   [
+    183.5,
+    "f1"
+   ],
+   [
+    183.5,
+    "f2"
+   ],
+   [
+    183.5,
+    "s4.3"
+   ],
+   [
+    210.2,
+    "s5.1"
+   ],
+   [
+    210.2,
+    "s5.2"
+   ],
+   [
+    210.2,
+    "s5.3"
+   ],
+   [
+    210.2,
+    "s5.4"
+   ],
+   [
+    210.2,
+    "i2"
+   ],
+   [
+    210.2,
+    "f3"
+   ],
+   [
+    210.2,
+    "s5.0"
+   ],
+   [
+    254,
+    "f4"
+   ],
+   [
+    284.5,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Hola, soy Andrea. Empezamos la tercera unidad: los modelos con los que se arma un sistema de calidad.",
+    "Es lunes en Cali. Duván trabaja en calidad para un grupo de tres empresas, y tiene tres correos. En el laboratorio, un cliente del exterior pregunta si cumplen con ICH Q10, y pide el certificado. A la bodega le exigen ISO 9001 para una licitación. Y la droguería escribe la frase más corta.",
+    "La droguería: Nosotros somos pequeños. No necesitamos sistema de calidad, ¿cierto?",
+    "Uno de los tres parte de una idea equivocada. ¿Cuál dirías tú?"
+   ],
+   "s1.0": [
+    "Primero, lo básico. ¿Qué tiene una empresa cuando dice que tiene un sistema de calidad? Muchas veces señala un archivador. Pero un sistema dirige y controla, y eso lo hacen personas. Haz esta prueba. Pregúntale a alguien de planta qué haría si encuentra algo raro a las once de la noche. Si te contesta con un nombre, un teléfono y un primer paso, hay sistema, aunque los formatos sean modestos. Si te dice que mañana busca el procedimiento, hay carpeta."
+   ],
+   "s2.0": [
+    "Vamos con el primer modelo. Este no es opcional. Quien fabrica medicamentos que se venden en Colombia cumple las buenas prácticas de la Resolución 1160, tenga la planta en Cali o en otro continente. El INVIMA lo verifica y expide el certificado. Y fíjate en todo lo que piden: una política autorizada por la alta dirección, investigar las desviaciones, aprobar los cambios antes de hacerlos. No son una lista de paredes lavables. Ya traen gestión por dentro."
+   ],
+   "s2.3": [
+    "¿Y quien no fabrica? Aquí está el error más frecuente: creer que entonces no hay obligación. La hay, en otra norma. El Decreto 780 y la Resolución 1403 cubren a quien almacena, distribuye o dispensa. Les piden desarrollar y mantener un sistema de gestión de la calidad. Y no hacen excepción por tamaño. Ya sabes cuál correo estaba equivocado: el de la droguería."
+   ],
+   "s3.0": [
+    "El segundo modelo es ICH Q10. Lo escribieron en dos mil ocho las autoridades y la industria de varias regiones, y está pensado para medicamentos. Aporta dos cosas grandes. Acompaña al producto desde que se desarrolla hasta que se deja de fabricar. Y convierte el papel de la gerencia en una lista de tareas. Pero es una recomendación, y no crea exigencias nuevas. Tampoco se certifica. Si alguien te ofrece un certificado de Q10, desconfía: ese programa no existe."
+   ],
+   "s4.0": [
+    "El tercero sirve para una fábrica de zapatos, un colegio o un laboratorio. ISO 9001 es la norma de gestión más general, y su edición vigente es de septiembre de dos mil veintiséis. Aquí la empresa decide si la usa y, aparte, si se certifica. El certificado lo da un organismo independiente. A veces lo pide un cliente o una licitación. Es una razón comercial válida. Llámala por su nombre."
+   ],
+   "s4.3": [
+    "¿Se pelean los tres? No. Se apoyan. Mira la casa. Las buenas prácticas son el piso que la ley te exige. Q10 levanta las paredes de una casa farmacéutica. ISO 9001 ofrece una estructura que cualquier visitante reconoce, aunque no sepa nada de medicamentos. Cuidado con una consecuencia: una pared no reemplaza al piso. Un certificado ISO no autoriza a fabricar."
+   ],
+   "s5.0": [
+    "Para saber qué te toca, sigue seis pasos. Uno: escribe qué hace cada sede, con verbos. Fabrica, almacena, distribuye, dispensa. Dos: anota la norma que la obliga. Tres: mide el punto de partida, con evidencia. Si lo hacen pero no queda escrito, cuenta como en parte. Cuatro: mira si los problemas se repiten. Si cumples y aun así se repiten, usa Q10 como plano. Cinco: pregunta quién pide algo más, y para qué. Y seis: responde y lleva el plan a la dirección. El orden importa. Hay empresas que persiguen un diploma con desviaciones sin investigar. Consiguen el diploma y conservan el problema."
+   ],
+   "f4": [
+    "Así quedaron las respuestas de Duván. Laboratorio: ese certificado no existe, y se adjunta el de buenas prácticas. Bodega: ISO es voluntario, y la dirección decide si lo busca. Droguería: sí necesitan un sistema, a su tamaño. ¿Y cómo se ve eso? Una hoja con las funciones de cada persona, un cuaderno de reclamos, una revisión mensual de vencimientos y media hora al mes para decidir qué cambia. La matriz está en Excel, debajo de la clase."
+   ],
+   "resumen": [
+    "Quédate con tres preguntas, siempre en este orden. ¿Qué me obliga? ¿Qué me falta para trabajar bien? ¿Quién pide algo más, y para qué?",
+    "Tu tarea: escribe con un verbo qué hace tu empresa y señala la norma que la obliga. Nos vemos en la próxima clase."
+   ]
+  }
+ },
+ "Modelo ICH Q10: objetivos, ciclo de vida y responsabilidad de la dirección": {
+  "tipo": "podcast",
+  "url": "/audio/clases/gestion-calidad-texto-3/modelo-ich-q10-podcast-2729f831.mp3",
+  "segundos": 311.2,
+  "voz": "Andrea y Laura",
+  "modelo": "eleven_v4",
+  "caracteres": 4457,
+  "huella": "2729f83177259ab7",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    38.1,
+    "s1.1"
+   ],
+   [
+    38.1,
+    "s1.2"
+   ],
+   [
+    38.1,
+    "s1.3"
+   ],
+   [
+    38.1,
+    "s1.4"
+   ],
+   [
+    38.1,
+    "s1.0"
+   ],
+   [
+    70.8,
+    "s2.1"
+   ],
+   [
+    70.8,
+    "s2.2"
+   ],
+   [
+    70.8,
+    "s2.0"
+   ],
+   [
+    104.4,
+    "i1"
+   ],
+   [
+    104.4,
+    "f0"
+   ],
+   [
+    104.4,
+    "s3.0"
+   ],
+   [
+    104.4,
+    "s3.1"
+   ],
+   [
+    104.4,
+    "s3.2"
+   ],
+   [
+    104.4,
+    "i2"
+   ],
+   [
+    104.4,
+    "s2.3"
+   ],
+   [
+    128,
+    "s4.1"
+   ],
+   [
+    128,
+    "s4.2"
+   ],
+   [
+    128,
+    "s4.3"
+   ],
+   [
+    128,
+    "s4.0"
+   ],
+   [
+    157.9,
+    "f2"
+   ],
+   [
+    157.9,
+    "f1"
+   ],
+   [
+    183.6,
+    "s5.1"
+   ],
+   [
+    183.6,
+    "s5.2"
+   ],
+   [
+    183.6,
+    "s5.3"
+   ],
+   [
+    183.6,
+    "s5.0"
+   ],
+   [
+    218.8,
+    "f4"
+   ],
+   [
+    249.8,
+    "s6.1"
+   ],
+   [
+    249.8,
+    "s6.2"
+   ],
+   [
+    249.8,
+    "f3"
+   ],
+   [
+    249.8,
+    "s6.0"
+   ],
+   [
+    281,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Hola, soy Andrea. Hoy vemos qué busca ICH Q10 y a quién le pide cuentas.",
+    "En un laboratorio de Manizales, Ingrid dirige la producción de unas tabletas. Los lotes cumplen, pero nadie está tranquilo. El tiempo de secado que está escrito nunca alcanza, y cada turno lo alarga a ojo. Esta semana, un lote quedó con la humedad por fuera del límite. El químico que desarrolló el producto renunció. Su informe tiene dos páginas. Ingrid sube a hablar con Rubiel, el gerente.",
+    "Rubiel: Eso es un tema de calidad. Resuélvanlo ustedes.",
+    "¿Tiene razón?"
+   ],
+   "s1.0": [
+    "Q10 empieza por el para qué, con tres metas. La primera: realizar el producto. Que salga como lo necesitan el paciente, el profesional y la autoridad. La segunda: mantener el control. Un proceso bajo control no es el que hoy cumplió. Es aquel en el que tienes buenas razones para confiar en mañana. Los lotes de Ingrid cumplían porque alguien ajustaba a ojo. Eso es suerte con uniforme. Y la tercera: facilitar la mejora, reducir la variación sin esperar a que algo falle."
+   ],
+   "s2.0": [
+    "¿Durante cuánto tiempo? Toda la vida del producto, en cuatro etapas. En el desarrollo se diseña la fórmula y también el proceso. En la transferencia, lo aprendido pasa a la planta. Después viene la fabricación, la más larga. Y al final, la descontinuación, que casi nadie nombra. Cuando un producto deja de fabricarse, todavía hay unidades en las casas de los pacientes. Alguien tiene que guardar los documentos y las muestras, y atender las quejas. En Manizales, el problema se vio en la tercera etapa. Pero nació en la segunda."
+   ],
+   "s2.3": [
+    "Mira este equipo: granula y seca de forma continua. Para manejarlo hace falta más que la receta. ¿Por qué ese tiempo de secado y no otro? ¿Qué pasa si te quedas corto? Eso es lo que se transfiere: conocimiento. A Manizales llegó un informe de dos páginas, sin esas razones. Si solo corriges el lote, el secado sigue siendo un misterio."
+   ],
+   "s4.0": [
+    "Llegamos a la pregunta incómoda. ¿Quién responde por todo esto? La alta dirección. Lo recomienda Q10, y en Colombia lo exige la Resolución 1160. Eso no significa que el gerente firme liberaciones. Para eso hay una unidad de calidad independiente. Significa que hay cosas que solo hace quien manda: definir quién responde por qué, aprobar la política, conseguir gente, equipos y tiempo, y revisar con datos si el sistema funciona."
+   ],
+   "f1": [
+    "Vuelve a la respuesta de Rubiel, y mira la tabla. Investigar la causa y decidir qué pasa con el lote: eso sí le toca a calidad. Pero rehacer el estudio de secado necesita personas, equipo y fechas, y eso lo aprueba la dirección. También le toca fijar una regla: ningún producto se recibe con un informe incompleto. Rubiel tenía razón a medias. La otra mitad estaba en su oficina."
+   ],
+   "s5.0": [
+    "¿Cómo se lleva un problema así a la dirección? En seis pasos. Uno: escribe la regla antes de necesitarla. Qué se avisa, a quién y en cuánto tiempo. Dos: lleva la cuenta de los ajustes, aunque el lote haya cumplido. Tres: nombra la meta que falla. No digas un lote malo. Di que el proceso no está bajo control, porque cumplió con ajustes. Cuatro: ubica la etapa donde nació. Cinco: separa las tareas y pide una decisión concreta. Y seis: deja esa decisión por escrito, con responsable y fecha."
+   ],
+   "f4": [
+    "Esta es la regla de Manizales. Un resultado fuera de límite en un lote ya distribuido sube a la gerencia el mismo día. Si el lote no ha salido, sube a la jefatura de calidad. Y mira la tercera fila: el mismo ajuste, por tercera vez, llega a la gerencia en la semana. En el registro de Ingrid, de doce lotes, nueve se habían ajustado. Con esta regla, el secado habría subido al tercer ajuste. No al primer lote perdido. La hoja en Excel lleva la cuenta y te avisa."
+   ],
+   "s6.0": [
+    "¿Y sirve de algo el modelo? Un grupo de la Universidad de Georgia comparó las autoevaluaciones de más de trescientas plantas, antes y después de Q10. En conjunto, las prácticas mejoraron. Pero mira las dos últimas barras. La gestión directiva casi no se movió. Hay que leerlo con cuidado: las plantas se calificaron a sí mismas, y un antes y un después no prueba la causa. Aun así, deja una idea. Es más fácil cambiar un procedimiento que cambiar una reunión de gerencia."
+   ],
+   "resumen": [
+    "Recuerda: tres metas, cuatro etapas y una dirección que responde al final. Y una prueba rápida de liderazgo. ¿Cuál fue la última vez que la gerencia gastó dinero, detuvo algo o cambió una fecha por una razón de calidad?",
+    "Tu tarea: escribe qué situación de tu área debe subir el mismo día, y a quién. Nos vemos en la próxima clase."
+   ]
+  }
+ },
+ "Habilitadores del PQS: gestión del conocimiento y gestión de riesgos de calidad": {
+  "tipo": "podcast",
+  "url": "/audio/clases/gestion-calidad-texto-3/habilitadores-del-pqs-podcast-4df808d3.mp3",
+  "segundos": 304.5,
+  "voz": "Andrea y Laura",
+  "modelo": "eleven_v4",
+  "caracteres": 4424,
+  "huella": "4df808d3ae64881b",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    37.7,
+    "s1.1"
+   ],
+   [
+    37.7,
+    "s1.2"
+   ],
+   [
+    37.7,
+    "s1.3"
+   ],
+   [
+    37.7,
+    "s1.0"
+   ],
+   [
+    69.1,
+    "s2.1"
+   ],
+   [
+    69.1,
+    "s2.2"
+   ],
+   [
+    69.1,
+    "s2.3"
+   ],
+   [
+    69.1,
+    "s2.4"
+   ],
+   [
+    69.1,
+    "s2.0"
+   ],
+   [
+    101.9,
+    "f0"
+   ],
+   [
+    101.9,
+    "s3.0"
+   ],
+   [
+    101.9,
+    "s3.1"
+   ],
+   [
+    101.9,
+    "s3.2"
+   ],
+   [
+    101.9,
+    "s3.3"
+   ],
+   [
+    101.9,
+    "i1"
+   ],
+   [
+    120.4,
+    "s4.1"
+   ],
+   [
+    120.4,
+    "s4.2"
+   ],
+   [
+    120.4,
+    "s4.3"
+   ],
+   [
+    120.4,
+    "s4.4"
+   ],
+   [
+    120.4,
+    "s4.5"
+   ],
+   [
+    120.4,
+    "s4.0"
+   ],
+   [
+    152.6,
+    "s5.0"
+   ],
+   [
+    152.6,
+    "f1"
+   ],
+   [
+    180.6,
+    "s5.1"
+   ],
+   [
+    208.7,
+    "s5.3"
+   ],
+   [
+    208.7,
+    "i2"
+   ],
+   [
+    208.7,
+    "f2"
+   ],
+   [
+    208.7,
+    "f3"
+   ],
+   [
+    208.7,
+    "s5.2"
+   ],
+   [
+    244.8,
+    "f4"
+   ],
+   [
+    276.4,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Hola, soy Andrea. Hoy hablamos de lo que sabe la gente y de lo que puede salir mal.",
+    "Eugenia opera el granulador de un laboratorio de Yumbo desde hace veintidós años.",
+    "Eugenia: Yo sé que la mezcla está lista por el sonido del motor. Y cuando llueve, le pongo menos agua.",
+    "Se jubila en un mes, y el procedimiento no dice nada de eso. Esa misma semana, un proveedor avisa que cambió su proceso. Escribe que es el mismo producto y que cumple la misma especificación. Arnulfo, de garantía de calidad, tiene una libreta en blanco y dos decisiones. ¿Por dónde empieza?"
+   ],
+   "s1.0": [
+    "Para decidir bien todos los días hacen falta dos cosas: saber, y medir el peligro. Q10 los llama habilitadores. Mira dos plantas que reciben la misma queja, una tableta partida. En la primera, alguien recuerda que hace tres años pasó lo mismo por una guía desajustada. Encuentra el informe y la revisa en una hora. En la segunda nadie sabe nada, y empiezan de cero. Tienen el mismo procedimiento de quejas. La diferencia es lo que cada una conserva."
+   ],
+   "s2.0": [
+    "El conocimiento se gestiona con cuatro verbos. Adquirir: Arnulfo se sienta tres mañanas junto a Eugenia y le pregunta en qué momento decide parar. Analizar: lo que ella dice es una pista, y hay que probarla. Compara el agua usada con la humedad del ambiente en los lotes anteriores. Guardar: si los datos lo confirman, entra al procedimiento, por control de cambios. Y difundir: quien la reemplaza hace tres lotes con ella al lado. No hace falta comprar un programa. Hace falta que alguien use lo que se guardó."
+   ],
+   "i1": [
+    "Mira estas fotos. Todas son manitol, un ingrediente muy común en las tabletas. Pero los cristales están organizados de otra forma, y por eso no se comportan igual en la máquina. ¿Lo dice la etiqueta? No. Alguien tiene que saberlo, y dejarlo escrito donde otra persona lo encuentre."
+   ],
+   "s4.0": [
+    "Vamos al riesgo. Tiene su propia guía, ICH Q9, y su corazón son dos principios. El riesgo se conecta siempre con la protección del paciente. Y el esfuerzo corresponde al riesgo. Para empezar bastan tres preguntas. ¿Qué puede salir mal? ¿Qué tan probable es? ¿Qué consecuencias tendría? Hazlas en voz alta, con dos personas de áreas distintas. Quien opera la máquina ve un peligro, y quien hace los análisis ve otro. Y si no se sabe, dilo. También es una respuesta."
+   ],
+   "f1": [
+    "¿Cuánta estructura ponerle? Mira tres cosas: cuánto no sabemos, qué tan importante es la decisión y qué tan complejo es el asunto. Cambiar el diseño de un formato interno se resuelve con una nota. Ajustar el agua de granulación pide reunir a producción y calidad, y dejar registro. Aceptar el nuevo proceso del proveedor tiene las tres altas. Ahí va un equipo, una herramienta y un informe. Y la falta de tiempo no justifica bajar la formalidad."
+   ],
+   "s5.1": [
+    "¿Qué pasa cuando no se hacen esas preguntas? En dos mil dieciocho empezaron los retiros mundiales de valsartán, un medicamento para la presión. Traía impurezas que pueden causar cáncer. El origen fue un cambio en el proceso del principio activo, y nadie consideró que pudiera formarse algo así. En el dibujo, las partículas rojas son una representación. En la vida real no se ven. Una especificación solo encuentra lo que alguien pensó en buscar."
+   ],
+   "s5.2": [
+    "Por eso, ante un correo como el de Arnulfo, sigue seis pasos. Uno: busca lo que ya se sabe del material. Lotes, quejas, y lo que recuerda quien opera el equipo. Dos: pregunta qué cambió, por qué y desde qué lote. Tres: haz las tres preguntas. Cuatro: define la formalidad. Cinco: pide lo que falta, y mientras llega sigue con el material anterior. Y seis: decide y difunde. Un límite firme: el análisis no sirve para justificar un incumplimiento. Te ayuda a decidir cómo, no si cumples."
+   ],
+   "f4": [
+    "Esta es la hoja de Arnulfo. Tres riesgos: residuos del solvente nuevo, gránulos más débiles y una tableta que se disuelve distinto. ¿Qué tan probable es cada uno? No se sabe, no se sabe y no se sabe. El dictamen es no aprobar todavía. Hay material para once semanas, así que hay tiempo de pedir el perfil de residuos y muestras de tres lotes. En esta clase usamos una regla: lo que no se sabe se trata como riesgo alto, hasta que llegue el dato. La evaluación está en Excel."
+   ],
+   "resumen": [
+    "Lo que aprendes reduce la incertidumbre. Y lo que temes te muestra qué te falta por aprender. Los dos habilitadores trabajan de la mano.",
+    "Tu tarea: busca a la persona con más años en tu área y pregúntale qué hace distinto, y por qué. Escríbelo con sus palabras. Nos vemos en la próxima clase."
+   ]
+  }
+ },
+ "Los cuatro elementos del PQS y su equivalente en las BPM europeas/PIC/S": {
+  "tipo": "podcast",
+  "url": "/audio/clases/gestion-calidad-texto-3/los-cuatro-elementos-del-pqs-y-su-equivalente-en-l-podcast-1fc206c1.mp3",
+  "segundos": 303.1,
+  "voz": "Andrea",
+  "modelo": "eleven_v4",
+  "caracteres": 4321,
+  "huella": "1fc206c1e35f50f1",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    35.2,
+    "s1.1"
+   ],
+   [
+    35.2,
+    "s1.2"
+   ],
+   [
+    35.2,
+    "s1.0"
+   ],
+   [
+    66.8,
+    "s2.1"
+   ],
+   [
+    66.8,
+    "s2.0"
+   ],
+   [
+    90.4,
+    "s2.3"
+   ],
+   [
+    90.4,
+    "i1"
+   ],
+   [
+    90.4,
+    "f0"
+   ],
+   [
+    90.4,
+    "s2.2"
+   ],
+   [
+    120.2,
+    "s3.1"
+   ],
+   [
+    120.2,
+    "s3.2"
+   ],
+   [
+    120.2,
+    "s3.3"
+   ],
+   [
+    120.2,
+    "s3.0"
+   ],
+   [
+    151.1,
+    "s4.1"
+   ],
+   [
+    151.1,
+    "s4.2"
+   ],
+   [
+    151.1,
+    "i2"
+   ],
+   [
+    151.1,
+    "f3"
+   ],
+   [
+    151.1,
+    "s4.0"
+   ],
+   [
+    178.3,
+    "s5.1"
+   ],
+   [
+    178.3,
+    "s5.2"
+   ],
+   [
+    178.3,
+    "f1"
+   ],
+   [
+    178.3,
+    "s5.0"
+   ],
+   [
+    212.9,
+    "f4"
+   ],
+   [
+    245.9,
+    "s6.1"
+   ],
+   [
+    245.9,
+    "s6.2"
+   ],
+   [
+    245.9,
+    "f2"
+   ],
+   [
+    245.9,
+    "s6.0"
+   ],
+   [
+    276.4,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Hola, soy Andrea. Hoy vas a juntar cuatro archivos que cuentan la misma historia.",
+    "Giovanny llega a coordinar la garantía de calidad de un laboratorio de Popayán. En producción, una tabla muestra que la dureza de una tableta baja un poco en cada lote. En quejas, dos droguerías reportan tabletas partidas. En mantenimiento, una nota dice que cambiaron la malla del molino mientras llega la original. Y en el acta de la gerencia hay una sola línea: sin novedades en producto. Cada archivo está al día. ¿Por qué nadie vio lo que pasaba?"
+   ],
+   "s1.0": [
+    "Q10 tiene cuatro elementos, y funcionan como una carrera de relevos. El seguimiento descubre que algo se mueve y entrega una señal. La investigación encuentra la causa. Casi siempre la solución es un cambio, y pasa a la gestión de cambios. Después, el seguimiento comprueba si funcionó. Y la dirección mira la carrera completa y pone los recursos. En Popayán, los cuatro corredores estaban en la pista. El problema fue el relevo: nadie le entregó nada a nadie."
+   ],
+   "s2.0": [
+    "Mira la gráfica. Ocho lotes, todos por encima del límite, que es ocho. Quien los revisó uno por uno escribió ocho veces: cumple. Y tenía razón. Pero desde el tercer lote la dureza baja siempre. Ninguno sube. Eso ya no es variación normal. Es un proceso que se está yendo. Vigilar no es mirar si cada lote cumple. Es mirar el conjunto."
+   ],
+   "s2.2": [
+    "¿Qué pide la norma colombiana? Evaluaciones regulares de la calidad, y revisar las quejas en busca de lo que se repite. La OMS va más al detalle: recomienda una revisión de cada producto, normalmente anual. En la foto, unos investigadores separaron las tabletas por lote y por defecto. Puestas así, se comparan de un vistazo. Tú puedes empezar con algo más sencillo. Al revisar un resultado, pon al lado los cinco anteriores. Es un minuto, y cambia lo que ves."
+   ],
+   "s3.0": [
+    "Llegó la señal, y toca ir por la causa. Aquí hay tres palabras que se confunden. Corrección: cambias las cajas partidas. Arreglas el caso, y la causa sigue viva. Acción correctiva: quitas la causa, para que no se repita. Acción preventiva: quitas una causa que todavía no ha hecho daño, por ejemplo en otros productos que usan el mismo molino. Y falta el paso que muchos se saltan: comprobar si sirvió. Eso se hace con un dato, no con una firma."
+   ],
+   "s4.0": [
+    "Ahora, el error de mantenimiento. Alguien puso otra malla, de buena fe, para no parar. La llamó temporal, y por eso no avisó. Pero al proceso no le importa si el cambio es temporal. La malla decide el tamaño del gránulo, y el gránulo influye en la dureza. La Resolución 1160 exige aprobar los cambios que puedan afectar la calidad. Una frase para el taller: si toca el proceso, se avisa antes."
+   ],
+   "s5.0": [
+    "El procedimiento tiene seis pasos. Uno: pon los datos en orden, un lote por fila. Dos: calcula a dónde llega. En Popayán la dureza cayó tres puntos en seis lotes, medio punto por lote. A ese ritmo, el lote diez toca el límite. Tres: busca qué cambió en esa fecha. Coincidir no es demostrar, así que se comparan gránulos de las dos mallas. Cuatro: cuida lo ya fabricado, también lo que está en el mercado. Cinco: separa las tres acciones. Y seis: cierra con el dato que escogiste antes de empezar."
+   ],
+   "f4": [
+    "Este es el plan. Corrección: una desviación para los lotes tres a ocho. Causa: la malla provisional da otro gránulo. Pero hay algo más de fondo. Faltó el repuesto, y nadie tenía que avisar. Acción correctiva: volver a la malla original, por control de cambios, porque regresar también es un cambio. Preventiva: repuestos críticos en inventario. Y el criterio de cierre: diez lotes con dureza cercana a doce. La hoja en Excel dibuja la tendencia y no deja cerrar un plan sin su dato."
+   ],
+   "s6.0": [
+    "Una precisión para tus documentos. En Colombia es obligatorio investigar y registrar desviaciones, y aprobar los cambios. La Resolución 1160 no describe un sistema completo de acciones correctivas y preventivas, ni nombra una revisión anual por la dirección. Eso lo recomiendan Q10 y la OMS. ¿Conviene hacerlo? Sí. Pero escribe con claridad qué pide la norma y qué decidió añadir tu empresa. En una inspección, esa diferencia importa."
+   ],
+   "resumen": [
+    "Giovanny no descubrió un dato nuevo. Puso cuatro archivos en orden. Señal, causa, cambio y decisión: ese es el relevo.",
+    "Tu tarea: toma los últimos ocho resultados de un producto o de un equipo, dibuja la línea y mira hacia dónde va. Nos vemos en la próxima clase."
+   ]
+  }
+ },
+ "Estructura armonizada de ISO 9001:2026, contexto y partes interesadas": {
+  "tipo": "podcast",
+  "url": "/audio/clases/gestion-calidad-texto-3/estructura-armonizada-de-iso-9001-podcast-4188403c.mp3",
+  "segundos": 302.6,
+  "voz": "Andrea",
+  "modelo": "eleven_v4",
+  "caracteres": 4315,
+  "huella": "4188403cbd572c28",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    40,
+    "s1.1"
+   ],
+   [
+    40,
+    "s1.2"
+   ],
+   [
+    40,
+    "s1.3"
+   ],
+   [
+    40,
+    "f0"
+   ],
+   [
+    40,
+    "s1.0"
+   ],
+   [
+    74,
+    "s2.1"
+   ],
+   [
+    74,
+    "s2.2"
+   ],
+   [
+    74,
+    "f1"
+   ],
+   [
+    74,
+    "s2.0"
+   ],
+   [
+    103.3,
+    "s3.1"
+   ],
+   [
+    103.3,
+    "s3.2"
+   ],
+   [
+    103.3,
+    "s3.3"
+   ],
+   [
+    103.3,
+    "f3"
+   ],
+   [
+    103.3,
+    "s3.0"
+   ],
+   [
+    131.9,
+    "s4.0"
+   ],
+   [
+    159.6,
+    "s4.2"
+   ],
+   [
+    159.6,
+    "s4.3"
+   ],
+   [
+    159.6,
+    "s4.4"
+   ],
+   [
+    159.6,
+    "i1"
+   ],
+   [
+    159.6,
+    "s4.1"
+   ],
+   [
+    186.2,
+    "s5.1"
+   ],
+   [
+    186.2,
+    "s5.2"
+   ],
+   [
+    186.2,
+    "s5.3"
+   ],
+   [
+    186.2,
+    "s5.0"
+   ],
+   [
+    224.8,
+    "f2"
+   ],
+   [
+    224.8,
+    "i2"
+   ],
+   [
+    243.6,
+    "f4"
+   ],
+   [
+    275.2,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Hola, soy Andrea. Hoy vas a aprender a llenar un contexto que sirva para algo.",
+    "Betty dirige la parte técnica de un operador logístico de Ibagué. Un hospital le pidió avanzar hacia ISO 9001, y ella llenó con juicio la plantilla del contexto. Sesenta renglones: inflación, globalización, trabajo en equipo. Quedó impecable. Una semana después, un derrumbe cerró la vía, y un camión con vacunas estuvo nueve horas detenido. Betty volvió a la matriz para ver qué decía de la carretera. No decía nada. ¿Cómo se llena una hoja con sesenta cosas y se olvida la única que importaba?"
+   ],
+   "s1.0": [
+    "Todas las normas ISO de gestión comparten un esqueleto, que se llama estructura armonizada. Tiene siete capítulos de trabajo, y cuentan una historia. Primero mira dónde estás. Decide quién dirige y hacia dónde. Consigue lo que necesitas, haz el trabajo, mide cómo te fue y corrige. ¿Para qué sirve que se repita? Si mañana quieres trabajar el tema ambiental, no montas otro sistema: le sumas al que tienes. Un aviso: el texto completo de la norma se compra. Esta clase no lo reemplaza."
+   ],
+   "s2.0": [
+    "La edición vigente salió el dieciséis de septiembre de dos mil veintiséis. La ISO la presenta como una evolución. Mantiene los capítulos y aclara lo que ya se pedía. Pone más acento en la dirección, en la cultura de calidad y en la ética, y separa los riesgos de las oportunidades. Si tu empresa tiene un certificado de dos mil quince, vale hasta el treinta de septiembre de dos mil veintinueve. Confirma esa fecha con tu organismo de certificación, y no la dejes para el último año."
+   ],
+   "s3.0": [
+    "¿Por qué fallaron los sesenta renglones? Porque describían el mundo, no la empresa. Globalización no cambia nada en la bodega el lunes. Que la vía se cerró seis veces el año pasado, sí. Un buen contexto son hechos con consecuencias, de afuera y de adentro. También toca preguntarse por el clima. En una bodega con carreteras de montaña, la respuesta sale sola. Usa la prueba del lunes: ¿qué haríamos distinto por esto? Si la respuesta es nada, bórralo."
+   ],
+   "s4.0": [
+    "La segunda pregunta es a quién le importa. Hospital, autoridad, laboratorio, conductor. Y una persona que se olvida con facilidad, porque no firma contratos ni manda correos: quien va a tomar el medicamento. Si la cadena de frío se rompe, la afectada es ella. ¿Cómo sabes qué necesita cada uno? Lee las quejas, los contratos y los informes de inspección. Y habla diez minutos con quien conduce el camión."
+   ],
+   "s4.1": [
+    "Hacer la lista es fácil. Falta decidir. No todo lo que alguien espera se vuelve requisito. Si lo pide una norma, entra siempre. Si está en un contrato, también compromete. Lo demás lo decide la empresa. Y ojo, porque en Colombia esto ya era tarea tuya. La Resolución 1403 pide que el sistema identifique a sus usuarios, a sus destinatarios y a sus proveedores. Con ISO o sin ISO."
+   ],
+   "s5.0": [
+    "Hazlo en seis pasos, en una reunión de dos horas. Uno: reúne hechos del último año, con fecha y con cifra. Dos: pasa el filtro. ¿Puede cambiar la calidad? ¿Qué haríamos distinto? ¿Quién lo vigila? Si falta una respuesta, sale. Tres: haz la cuenta. Las neveras protegían ocho horas, y el cierre duró nueve. Falta una hora. Cuatro: escribe a quién le importa. Cinco: decide qué se vuelve requisito. Y seis: pon alcance, responsable y fecha. El alcance dice qué sedes cubre el sistema, y no puede engañar a quien lo lee."
+   ],
+   "i2": [
+    "Mira estos códigos, grabados con láser en tabletas. Los de la derecha guardan más información. Pero para que quepa, los puntos quedan tan juntos que se montan. A la matriz de contexto le pasa lo mismo. Cuanto más metes, menos se lee. La de Betty bajó de sesenta renglones a siete."
+   ],
+   "f4": [
+    "Así se ve el antes y el después. Decía: desastres naturales, impacto alto. Ahora dice: la vía se cerró seis veces, el último cierre duró nueve horas y la nevera protege ocho. ¿Qué cambia el lunes? Neveras de doce horas para la cadena de frío y un punto de respaldo en la ruta. Vigila transporte. Ese renglón entra. ¿Y globalización? No hay un hecho, no cambia nada. Sale. La hoja en Excel hace las tres preguntas y te dice cuál se queda."
+   ],
+   "resumen": [
+    "El contexto cambia. Vuelve a leerlo cuando pase algo importante: un cliente nuevo, una norma nueva, un derrumbe. No esperes a la auditoría.",
+    "Tu tarea: escoge tres renglones de tu matriz y hazles la prueba del lunes. Si ninguno la pasa, ya sabes por dónde empezar. Nos vemos en la próxima clase."
+   ]
+  }
+ },
+ "Liderazgo, política y objetivos de calidad": {
+  "tipo": "podcast",
+  "url": "/audio/clases/gestion-calidad-texto-3/liderazgo-politica-y-objetivos-de-calidad-podcast-24f70dd8.mp3",
+  "segundos": 308,
+  "voz": "Andrea y Laura",
+  "modelo": "eleven_v4",
+  "caracteres": 4373,
+  "huella": "24f70dd8c79c958f",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "s1.0"
+   ],
+   [
+    0,
+    "s1.1"
+   ],
+   [
+    0,
+    "s1.2"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    35.8,
+    "s2.1"
+   ],
+   [
+    35.8,
+    "s2.2"
+   ],
+   [
+    35.8,
+    "s2.3"
+   ],
+   [
+    35.8,
+    "s2.4"
+   ],
+   [
+    35.8,
+    "f3"
+   ],
+   [
+    35.8,
+    "s2.0"
+   ],
+   [
+    69,
+    "s3.1"
+   ],
+   [
+    69,
+    "s3.2"
+   ],
+   [
+    69,
+    "s3.3"
+   ],
+   [
+    69,
+    "s3.0"
+   ],
+   [
+    102.3,
+    "f1"
+   ],
+   [
+    102.3,
+    "i1"
+   ],
+   [
+    124.5,
+    "s4.0"
+   ],
+   [
+    156.1,
+    "s4.2"
+   ],
+   [
+    156.1,
+    "s4.3"
+   ],
+   [
+    156.1,
+    "s4.4"
+   ],
+   [
+    156.1,
+    "s4.5"
+   ],
+   [
+    156.1,
+    "i2"
+   ],
+   [
+    156.1,
+    "s4.1"
+   ],
+   [
+    189.8,
+    "f2"
+   ],
+   [
+    189.8,
+    "f0"
+   ],
+   [
+    217.6,
+    "f4"
+   ],
+   [
+    245.7,
+    "s5.1"
+   ],
+   [
+    245.7,
+    "s5.2"
+   ],
+   [
+    245.7,
+    "s5.3"
+   ],
+   [
+    245.7,
+    "s5.0"
+   ],
+   [
+    276.5,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Hola, soy Andrea. Hoy bajamos la política de calidad de la pared.",
+    "Leidy envasa gotas en un laboratorio de Cali. En una inspección le preguntan cuál es la política de calidad.",
+    "Leidy: Es ese cuadro. Dice algo de satisfacer al cliente con excelencia.",
+    "¿Y qué haces tú, aquí, por esa política? Leidy se queda callada. Lleva seis años cuidando que ningún frasco salga mal cerrado, y nadie le dijo nunca que eso era la política. Fabián, el gerente, está a dos metros. ¿Quién de los dos falló en la respuesta?"
+   ],
+   "s2.0": [
+    "Escucha dos políticas. La primera: somos una empresa líder, comprometida con la excelencia. Le sirve a un banco, a un hotel o a una ferretería. La segunda: fabricamos gotas que una familia pueda usar con tranquilidad, y detenemos el proceso cuando hay una duda. Esa solo le sirve a este laboratorio, y le dice algo concreto a Leidy: puedes parar. Haz la prueba. Tapa el nombre de tu empresa y muéstrasela a alguien de afuera. Si no adivina a qué se dedican, reescríbela. Y no la escribas a solas."
+   ],
+   "s3.0": [
+    "Para quien fabrica en Colombia, esto no es opcional. La Resolución 1160 pide una política autorizada por la alta dirección. La guía de inspección pregunta si está documentada, y si hay registros de que se difundió. Ese último punto se califica como crítico, el nivel más alto. Un detalle: el registro prueba que hubo difusión. No prueba que se entendió. Para saberlo, hay que preguntarle a alguien, como le preguntaron a Leidy. La norma también pide personal suficiente, y comprobar que la capacitación sirvió."
+   ],
+   "i1": [
+    "Mira esta imagen. Es el mismo análisis y el mismo equipo, antes y después de capacitar a la gente. Arriba, las manchas quedaron disparejas. Abajo, alineadas. Las personas querían hacerlo bien desde el principio. Les faltaba un recurso: tiempo para aprender. Y ese tiempo no lo aprueba quien está en la mesa. Lo aprueba la dirección."
+   ],
+   "s4.0": [
+    "La política dice hacia dónde. El objetivo dice cuánto, cuándo y quién. ¿Cómo distingues un objetivo de un deseo? Con cuatro preguntas. ¿Podrías demostrar que se cumplió? ¿Tiene fecha y un responsable con nombre? ¿Tiene el tiempo, la gente o el dinero que necesita? ¿Alguien va a mirar el avance y decidir con él? Un solo no, y sigue siendo un deseo. ¿Tiene que ser un porcentaje? No siempre. Tener calificado el almacén en agosto se comprueba con un sí o un no."
+   ],
+   "s4.1": [
+    "El objetivo del año decía: garantizar la excelencia en el envasado. Fabián se sentó a escribirlo de nuevo, con la jefa de envasado y con Leidy. Revisaron doscientos cuarenta frascos, y dieciocho estaban mal cerrados. Son siete y medio de cada cien. La causa: los cabezales de la tapadora, gastados. Leidy recordó que en otra línea, con cabezales nuevos, el dato era mucho mejor. De ahí salió la meta: tres por ciento, antes del treinta de junio. Quien hace el trabajo sabe qué es alcanzable. Pregúntale."
+   ],
+   "f0": [
+    "Mira el hilo completo. La política promete gotas que una familia use con tranquilidad. El objetivo le pone cifra y fecha. El recurso son cabezales nuevos y dos horas de capacitación por turno. La tarea es la de Leidy: probar el cierre cada media hora, y parar si hay duda. Y el indicador se mira el lunes, en el tablero de la línea. Si falta un eslabón, todo se queda en papel. El que más se olvida es el recurso."
+   ],
+   "f4": [
+    "Compara el antes y el después. ¿De dónde partimos? Antes no se sabía. Ahora, dieciocho de doscientos cuarenta. ¿Quién responde? Antes, entre todos. Ahora, la jefatura de envasado. ¿Qué se necesita? Antes no se dijo. Ahora está escrito, y aprobado. ¿Cuándo se mira? Ya no es al final del año, es los lunes. La hoja está en Excel: escribes tu objetivo y te dice qué le falta."
+   ],
+   "s5.0": [
+    "Estos son los seis pasos. Mide de dónde partes. Escoge una meta posible. Ponle nombre y fecha. Aprueba el recurso ese mismo día, antes de anunciarla. Mira el dato en el sitio, cada semana. Y pregunta si se entendió. ¿Y si llega junio y vamos en cinco, no en tres? Eso es información. Pregunta qué cambió y qué faltó. Donde el dato malo se castiga, el próximo llega maquillado. Y con datos maquillados nadie puede dirigir."
+   ],
+   "resumen": [
+    "Fabián no cambió el marco. Empezó a pasar por envasado los lunes, con dos preguntas. ¿Qué los hizo parar la semana pasada? ¿Y qué necesitan de mí? El equipo aprende la política mirando qué pregunta y qué paga la dirección.",
+    "Tu tarea: pregúntale a alguien de tu área qué hace por la política de calidad. Escucha sin corregir. Nos vemos en la próxima clase."
+   ]
+  }
+ },
+ "Pensamiento basado en riesgos: riesgos y oportunidades en el SGC": {
+  "tipo": "podcast",
+  "url": "/audio/clases/gestion-calidad-texto-3/pensamiento-basado-en-riesgos-podcast-c7fe3e57.mp3",
+  "segundos": 307.6,
+  "voz": "Andrea y Laura",
+  "modelo": "eleven_v4",
+  "caracteres": 4398,
+  "huella": "c7fe3e579b54d33e",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    38.2,
+    "s1.1"
+   ],
+   [
+    38.2,
+    "s1.2"
+   ],
+   [
+    38.2,
+    "f2"
+   ],
+   [
+    38.2,
+    "s1.0"
+   ],
+   [
+    68.4,
+    "s2.1"
+   ],
+   [
+    68.4,
+    "s2.2"
+   ],
+   [
+    68.4,
+    "s2.3"
+   ],
+   [
+    68.4,
+    "i1"
+   ],
+   [
+    68.4,
+    "s2.0"
+   ],
+   [
+    97.9,
+    "s3.1"
+   ],
+   [
+    97.9,
+    "s3.2"
+   ],
+   [
+    97.9,
+    "s3.3"
+   ],
+   [
+    97.9,
+    "s3.4"
+   ],
+   [
+    97.9,
+    "s3.0"
+   ],
+   [
+    133.1,
+    "f0"
+   ],
+   [
+    161,
+    "s4.1"
+   ],
+   [
+    161,
+    "s4.2"
+   ],
+   [
+    161,
+    "s4.0"
+   ],
+   [
+    190,
+    "i2"
+   ],
+   [
+    190,
+    "f1"
+   ],
+   [
+    190,
+    "s4.3"
+   ],
+   [
+    217,
+    "f3"
+   ],
+   [
+    244.4,
+    "s5.1"
+   ],
+   [
+    244.4,
+    "s5.2"
+   ],
+   [
+    244.4,
+    "s5.3"
+   ],
+   [
+    244.4,
+    "s5.4"
+   ],
+   [
+    244.4,
+    "s5.0"
+   ],
+   [
+    281.6,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Hola, soy Andrea. Hoy vemos qué hacer cuando un problema y una buena idea llegan el mismo día.",
+    "Ómar compra materiales para un laboratorio de Cartagena. Le avisan que el puerto de origen está en huelga: la lactosa va a tardar setenta y cinco días. En la bodega hay para cuarenta. Esa misma mañana, otro fabricante le ofrece una lactosa granulada que fluye mejor. Ómar corre a la oficina de Xiomara, de garantía de calidad, y le dice que el problema se arregló.",
+    "Xiomara: Tenemos dos problemas distintos. O un problema y una oportunidad. Siéntate.",
+    "¿Qué vio ella que él no?"
+   ],
+   "s1.0": [
+    "Xiomara puso los dos correos en la mesa. Sobre el primero escribió: ¿qué nos puede salir mal? Sobre el segundo: ¿qué podríamos hacer mejor? La lactosa nueva no servía para cubrir la huelga, porque hay que probarla, y eso toma meses. La edición de dos mil veintiséis de ISO 9001 los trata por aparte. ¿Cómo saber si es una oportunidad de verdad? Que no falte material sigue hablando de un riesgo. Que la mezcla fluya mejor que hoy, eso sí es una oportunidad."
+   ],
+   "s2.0": [
+    "¿Qué pide cada norma? ISO pide pensar en riesgos al planear, y no obliga a usar un método. ICH Q9 conecta siempre la evaluación con la protección del paciente. En Colombia, la Resolución 1403 pide puntos de control sobre los riesgos más probables o de mayor impacto. Y a quien fabrica, la 1160 le exige evaluar los cambios y a los proveedores. No montes cuatro procesos. Haz uno solo, el que cumple la exigencia más alta."
+   ],
+   "s3.0": [
+    "La primera versión de Ómar tenía dos palabras: riesgo, proveedor. ¿Qué haces con eso? Nada. Un riesgo bien escrito cuenta una historia corta. Por qué podría pasar, qué pasaría y a quién le dolería. Escucha cómo quedó.",
+    "Xiomara: Compramos toda la lactosa a una sola fábrica. Si no llega a tiempo, paramos las tabletas en cuarenta días, y las personas que las toman podrían quedarse sin tratamiento.",
+    "Fíjate en el final. Que un medicamento falte también es un daño. Un producto perfecto que nunca llega tampoco cura."
+   ],
+   "f0": [
+    "Este es su registro. Mira la columna del peso: está en palabras, para que se pueda discutir. Que la lactosa no llegue: alto, probable y grave. Que la reserva se humedezca: medio. Que el proveedor cambie de papelería: bajo, y se acepta. Las dos últimas filas son oportunidades. Tienen lo mismo que un riesgo: una decisión y una forma de saber si sirvió. Así las buenas ideas no se pierden en un correo."
+   ],
+   "s4.0": [
+    "Con el riesgo escrito, hay cuatro salidas. Evitar: dejar de hacer lo que lo causa. Reducir: bajar la probabilidad o el daño. Compartir: repartir la carga, por ejemplo con un contrato que obligue al proveedor a guardar una reserva. Y aceptar: convivir con lo que queda, a sabiendas y por escrito. Sobre compartir, un cuidado. Se reparte el costo o el trabajo. La responsabilidad por el paciente no se reparte."
+   ],
+   "s4.3": [
+    "Y una pregunta que casi siempre se olvida: ¿lo que vamos a hacer trae un riesgo nuevo? Ómar podría llenar la bodega con un año de inventario. Suena seguro. Pero son más meses de calor y de humedad de Cartagena sobre el material. Cierra un riesgo y abre otro. La salida del dibujo de la derecha es más pequeña y más firme: una reserva de tres meses, en un área controlada, y un segundo proveedor ya evaluado."
+   ],
+   "f3": [
+    "Volvamos a los correos. Setenta y cinco días de demora, menos cuarenta de inventario: faltan treinta y cinco. Hay tres opciones. Esperar deja pacientes sin tratamiento. Traer lactosa de otra planta del grupo cubre cuarenta y cinco días, con el mismo material y el mismo proveedor aprobado. Esa sirve. Y comprar la granulada llega en veinte días, pero sin evaluar al proveedor ni validar el cambio. Llegar rápido no la hace apta."
+   ],
+   "s5.0": [
+    "El procedimiento, en seis pasos. Uno: mide el hueco, con una resta. Dos: separa lo urgente de lo interesante. Tres: escribe causa, consecuencia y afectado. Cuatro: compara las salidas, y descarta primero lo que no esté aprobado. Cinco: busca el riesgo nuevo. Cómo viajó el material, cómo se guardó y cuál es su fecha de reanálisis. Y seis: deja preparada la próxima, con un inventario mínimo de noventa días. La lactosa granulada también lleva responsable, fecha y una decisión. El registro está en Excel, debajo de la clase."
+   ],
+   "resumen": [
+    "Ómar llegó con una solución y se fue con dos planes. Uno resuelve el mes. El otro puede mejorar el proceso, y tiene tiempo para demostrarlo.",
+    "Tu tarea: escribe un riesgo de tu área en una sola frase, con causa, consecuencia y afectado. Nos vemos en la próxima clase."
+   ]
+  }
+ },
+ "ICH Q10 vs. ISO 9001 vs. BPM: comparación e integración": {
+  "tipo": "podcast",
+  "url": "/audio/clases/gestion-calidad-texto-3/ich-q10-vs-iso-9001-vs-bpm-podcast-4ccdc429.mp3",
+  "segundos": 301.9,
+  "voz": "Andrea y Laura",
+  "modelo": "eleven_v4",
+  "caracteres": 4351,
+  "huella": "4ccdc429fb41da5e",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "s1.0"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    33.9,
+    "s1.2"
+   ],
+   [
+    33.9,
+    "s1.1"
+   ],
+   [
+    65.9,
+    "s2.1"
+   ],
+   [
+    65.9,
+    "s2.2"
+   ],
+   [
+    65.9,
+    "s2.3"
+   ],
+   [
+    65.9,
+    "i1"
+   ],
+   [
+    65.9,
+    "s2.0"
+   ],
+   [
+    95.2,
+    "s3.0"
+   ],
+   [
+    126.1,
+    "s3.2"
+   ],
+   [
+    126.1,
+    "f0"
+   ],
+   [
+    126.1,
+    "f3"
+   ],
+   [
+    126.1,
+    "s3.1"
+   ],
+   [
+    153.6,
+    "s4.1"
+   ],
+   [
+    153.6,
+    "s4.2"
+   ],
+   [
+    153.6,
+    "s4.3"
+   ],
+   [
+    153.6,
+    "s4.4"
+   ],
+   [
+    153.6,
+    "i2"
+   ],
+   [
+    153.6,
+    "f1"
+   ],
+   [
+    153.6,
+    "s4.0"
+   ],
+   [
+    183.6,
+    "f4"
+   ],
+   [
+    214.4,
+    "s5.1"
+   ],
+   [
+    214.4,
+    "s5.2"
+   ],
+   [
+    214.4,
+    "s5.3"
+   ],
+   [
+    214.4,
+    "s5.4"
+   ],
+   [
+    214.4,
+    "s5.0"
+   ],
+   [
+    245.3,
+    "f2"
+   ],
+   [
+    271,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Hola, soy Andrea. Cerramos la unidad juntando los tres modelos en un solo sistema.",
+    "Magnolia llega como directora de calidad a un laboratorio de Manizales. El primer día aparece una tableta con una mancha gris. Un operario llena tres formatos: el de las BPM, el de ISO y el del cliente que pide Q10. En el primero, la causa es un sello gastado. En el segundo, error humano. En el tercero, en investigación. Es la misma tableta.",
+    "Magnolia: ¿Cuál de estas causas es la verdadera?"
+   ],
+   "s1.1": [
+    "Era el sello gastado, que soltaba partículas. Lo de error humano lo escribió alguien con prisa por cerrar el formato. Tener tres sistemas no la protegió tres veces. La protegió menos. Cada formato le quitó tiempo a la investigación, y la empresa quedó con tres versiones de un mismo hecho. ¿Cómo se llega a eso? Casi siempre con buena intención. Se añade una capa por cada cliente, y nunca se retira la anterior. La norma pide investigar la desviación. No pide contarla tres veces."
+   ],
+   "s2.0": [
+    "Lo bueno es que son familia. Q10 se construyó sobre las buenas prácticas y sobre las guías de la ISO. Los tres hablan de una dirección que responde, de una política, de gente capacitada, de documentos bajo control, de investigar y de mejorar. Un ejemplo de todos los días: la capacitación. ¿Necesitas tres planes? Con uno basta, si está bien pensado. Qué necesita saber cada quien, cuándo lo aprende y cómo compruebas que lo hace bien."
+   ],
+   "s3.0": [
+    "La diferencia está en lo que cada uno pone en el centro. Las buenas prácticas cuidan el lote: este, el que tienes delante. Q10 cuida el producto, desde que se desarrolla hasta que deja de fabricarse. ISO 9001 cuida la organización: a quién sirve y hacia dónde va. También cambia lo que pasa si no cumples. Sin buenas prácticas no puedes fabricar. Sin ISO puedes perder un cliente. Q10 recomienda. Y los tres, al final, cuidan a la misma persona."
+   ],
+   "s3.1": [
+    "Cada uno trae algo que los otros no tienen con el mismo detalle. Las buenas prácticas bajan a la presión del aire, a la limpieza de un equipo, a la firma que libera un lote. Q10 habla del desarrollo y de la transferencia de tecnología. ISO empieza por el contexto y las partes interesadas, y sirve también para compras o servicio al cliente. Por eso no basta con escoger uno y botar el resto. En la clase tienes la tabla, tema por tema."
+   ],
+   "s4.0": [
+    "Integrar no es pegar tres manuales con una portada nueva. Es hacer una pregunta por cada tema: ¿cuál es la exigencia más alta? Diseñas para esa, y los otros quedan cubiertos. Con las desviaciones queda así. Un solo registro, una sola causa, una acción con responsable y un dato que muestra que sirvió. Y una reunión en la que se miran juntas desviaciones, reclamos y auditorías. Ahí se nota si el sello gastado también explica un reclamo del mes pasado."
+   ],
+   "f4": [
+    "¿Y cómo le demuestras a cada auditor que lo suyo está? Con esta matriz. Una fila por paso, una columna por documento, y dónde se cumple. Registrar, investigar, definir acciones y aprobar el cambio vienen de la Resolución 1160. En la última columna dice: no se puede quitar, es ley. Comprobar que sirvió lo recomienda Q10, y lo eligió la empresa. El día que haya que recortar, esa columna te dice qué se puede tocar. La matriz está en Excel, debajo de la clase."
+   ],
+   "s5.0": [
+    "Hazlo en seis pasos. Uno: escoge el proceso que más se repite. Dos: pon los formatos en columnas. En Manizales, diecinueve campos se repetían, y solo cuatro eran propios de alguno, como el número de lote. Esos cuatro son los que se pierden con la prisa. Tres: busca la exigencia más alta. Cuatro: arma la matriz. Cinco: prueba un mes en una línea, por control de cambios. Y seis: archiva los formatos viejos y extiende. No se botan."
+   ],
+   "f2": [
+    "¿Vale la pena? Haz la cuenta. Catorce desviaciones al mes, por tres formatos, por cuarenta minutos: veintiocho horas. Con un formato más completo, de sesenta minutos, son catorce. Se libera la mitad. Esas horas no son para irse antes. Son para investigar mejor. Y no prometas de más: ningún modelo garantiza resultados por sí solo. Mide si las desviaciones dejan de repetirse."
+   ],
+   "resumen": [
+    "Al mes siguiente apareció otra mancha gris. Hubo un formato, una causa y una acción: cambiar los sellos cada cierto número de lotes. Con esto cierras la unidad. Ya sabes para qué sirve cada plano, y que la casa es una sola.",
+    "Tu tarea: escoge un proceso de tu empresa y cuenta cuántas veces se escribe el mismo dato. Nos vemos en la próxima unidad."
+   ]
+  }
+ }
+}

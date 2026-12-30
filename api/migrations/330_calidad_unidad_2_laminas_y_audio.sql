@@ -1,5 +1,5 @@
 -- ============================================================
---  329_calidad_unidad_2_laminas_y_audio.sql — Experiencias de clase: Curso de Gestión de Calidad Farmacéutica
+--  330_calidad_unidad_2_laminas_y_audio.sql — Experiencias de clase: Curso de Gestión de Calidad Farmacéutica
 --
 --  Generado por scripts/generar-migracion-experiencias.mjs gestion-calidad-texto-2
 --  a partir de contenido/experiencias/gestion-calidad-texto-2. No editar a mano.
@@ -215,7 +215,7 @@ BEGIN
 
   IF v_n > 0 THEN
     INSERT INTO aula_republicaciones_aprobadas (course_id, aprobado_por, nota)
-    SELECT v_curso, 'Dirección académica de Edvanta', 'Clases ampliadas con experiencia interactiva (329_calidad_unidad_2_laminas_y_audio.sql).'
+    SELECT v_curso, 'Dirección académica de Edvanta', 'Clases ampliadas con experiencia interactiva (330_calidad_unidad_2_laminas_y_audio.sql).'
      WHERE EXISTS (SELECT 1 FROM aula_courses WHERE id = v_curso AND current_version_id IS NOT NULL);
   END IF;
 

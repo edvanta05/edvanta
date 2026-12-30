@@ -10,9 +10,11 @@ import isoContexto from './iso-contexto.mjs';
 import liderazgo from './liderazgo.mjs';
 import riesgosOportunidades from './riesgos-oportunidades.mjs';
 import comparacion from './comparacion.mjs';
+import { LAMINAS } from './laminas.mjs';
+import { conProcedimiento } from './procedimientos.mjs';
 
 export const CURSO = 'Curso de Gestión de Calidad Farmacéutica';
-export const MIGRACION = '238_clases_texto_gestion_calidad_farmaceutica_3.sql';
+export const MIGRACION = '332_calidad_unidad_3_laminas_y_audio.sql';
 export const CLASES = [
   introduccion,
   modeloQ10,
@@ -22,4 +24,6 @@ export const CLASES = [
   liderazgo,
   riesgosOportunidades,
   comparacion,
-];
+]
+  .map(conProcedimiento)
+  .map((c, i) => (LAMINAS[i] ? { ...c, presentaciones: LAMINAS[i] } : c));

@@ -13,7 +13,7 @@ import { LAMINAS } from './laminas.mjs';
 import { conProcedimiento } from './procedimientos.mjs';
 
 export const CURSO = 'Curso de Gestión de Calidad Farmacéutica';
-export const MIGRACION = '329_calidad_unidad_2_laminas_y_audio.sql';
+export const MIGRACION = '330_calidad_unidad_2_laminas_y_audio.sql';
 export const CLASES = [
   introduccion,
   decreto677,

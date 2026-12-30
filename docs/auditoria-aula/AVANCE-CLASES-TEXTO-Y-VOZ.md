@@ -306,6 +306,23 @@ Así estaban los videos de YouTube frente al objetivo de cada clase, según su t
 | 6. Servicio farmacéutico | Listo | 5:52 min |
 | 7. Resolución 1403 de 2007 | Listo | 5:45 min |
 
-- Migraciones 329 (procedimientos, matrices, Excel, láminas y audio) y 330 (videos propios; los de YouTube quedan con borrado lógico).
+- Migraciones 330 (procedimientos, matrices, Excel, láminas y audio) y 331 (videos propios; los de YouTube quedan con borrado lógico).
 - Los siete audios se transcribieron y se compararon palabra por palabra con el guion. Los Excel se recalcularon y se compararon con cada caso.
 - **Sin comprobar:** el PDF de la Resolución 1160 no se pudo volver a bajar el 30-dic-2026 (el sitio del Ministerio respondió 429). Falta la lectura del asesor legal.
+
+## Gestión de Calidad Farmacéutica, unidad 3 (lista, 30-dic-2026)
+
+| Clase | Procedimiento, matriz y Excel | Láminas, audio y video |
+|---|---|---|
+| 1. Tres modelos de calidad | Listo | 5:10 min |
+| 2. Modelo ICH Q10 | Listo | 5:11 min |
+| 3. Conocimiento y riesgo | Listo | 5:05 min |
+| 4. Los cuatro elementos | Listo | 5:03 min |
+| 5. Contexto y partes interesadas | Listo | 5:03 min |
+| 6. Liderazgo, política y objetivos | Listo | 5:08 min |
+| 7. Riesgos y oportunidades | Listo | 5:08 min |
+| 8. Comparación e integración | Listo | 5:02 min |
+
+- Migraciones 332 (procedimientos, matrices, Excel, láminas y audio) y 333 (videos propios; los de YouTube quedan con borrado lógico). Las de la unidad 2 pasaron a ser 330 y 331, porque la 329 la tomó otro cambio.
+- Los ocho audios se transcribieron y se compararon palabra por palabra con el guion. Los Excel se recalcularon y se compararon con cada caso.
+- **Sin comprobar:** el texto completo de ISO 9001:2026 es de pago y no se leyó. Las clases citan lo que la ISO publica de forma abierta, y lo dicen. Falta la lectura del asesor legal.

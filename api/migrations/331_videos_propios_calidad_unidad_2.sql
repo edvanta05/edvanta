@@ -1,5 +1,5 @@
 -- ============================================================
---  330_videos_propios_calidad_unidad_2.sql — Videos propios: Curso de Gestión de Calidad Farmacéutica
+--  331_videos_propios_calidad_unidad_2.sql — Videos propios: Curso de Gestión de Calidad Farmacéutica
 --
 --  Generado por scripts/generar-migracion-videos.mjs gestion-calidad-texto-2. No editar a mano.
 --
@@ -61,7 +61,7 @@ BEGIN
 
   IF v_n > 0 THEN
     INSERT INTO aula_republicaciones_aprobadas (course_id, aprobado_por, nota)
-    SELECT v_curso, 'Dirección académica de Edvanta', 'Videos propios en lugar de los de YouTube (330_videos_propios_calidad_unidad_2.sql).'
+    SELECT v_curso, 'Dirección académica de Edvanta', 'Videos propios en lugar de los de YouTube (331_videos_propios_calidad_unidad_2.sql).'
      WHERE EXISTS (SELECT 1 FROM aula_courses WHERE id = v_curso AND current_version_id IS NOT NULL);
   END IF;
   RAISE NOTICE 'Videos propios: % clases.', v_n;
