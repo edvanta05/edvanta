@@ -311,7 +311,7 @@ describe('las categorías con las que se agrupan', () => {
     expect(new Set(urls).size).toBe(urls.length);
   });
 
-  it('asigna las 53 portadas editoriales entregadas a sus cursos', async () => {
+  it('asigna las 76 portadas editoriales (53 de la 118 y 23 de la 329) a sus cursos', async () => {
     const { rows } = await pglite.query(
       `SELECT title, cover_url FROM aula_courses
         WHERE kind = 'edvanta' AND deleted_at IS NULL
@@ -319,8 +319,8 @@ describe('las categorías con las que se agrupan', () => {
         ORDER BY title`,
     );
 
-    expect(rows).toHaveLength(53);
-    expect(new Set(rows.map((r) => r.cover_url)).size).toBe(53);
+    expect(rows).toHaveLength(76);
+    expect(new Set(rows.map((r) => r.cover_url)).size).toBe(76);
   });
 
   it('los de farmacología y farmacoterapia tienen portada', async () => {

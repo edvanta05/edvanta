@@ -30,6 +30,7 @@ import {
 import { useAsync } from '../hooks';
 import { fmtDate, fmtMinutes, plural } from '../labels';
 import { filasDelAula } from '../../data/edvanta/filasDeCursos';
+import { marcaDeEmpresa } from '../../data/marcasDeEmpresa';
 import { datosDeAfiliado } from '../../lib/afiliado';
 import { useFilaDeslizable } from '../../lib/useFilaDeslizable';
 import { rutaEnAula } from '../rutas';
@@ -55,7 +56,7 @@ function Continuar({ curso }) {
     <Link className="cn" to={rutaEnAula(curso)}>
       <PortadaDeCurso curso={curso} diferida={false} />
       <div>
-        {(curso.companyName || curso.category) && <span className="lb">{curso.companyName || curso.category}</span>}
+        {(curso.companyName || curso.category) && <span className="lb">{curso.companyName ? 'Capacitación empresarial' : curso.category}</span>}
         <h2>{curso.title}</h2>
         <p>{n >= 0 ? `${empezo ? 'Sigue en' : 'Empieza por'} la clase ${n + 1}: ${lista[n].title}` : 'Entra y sigue donde quedaste.'}</p>
         <Barra valor={curso.progressPct} etiqueta={`Avance en ${curso.title}`} />
@@ -126,11 +127,11 @@ function MiCapacitacion({ empresa, cursos }) {
   const hechos = cursos.filter((c) => c.status === 'completado').length;
   const pendientes = cursos.filter((c) => c.status !== 'completado');
   const proxima = pendientes.map((c) => c.dueAt).filter(Boolean).sort()[0] || null;
-  const titulo = empresa ? `Tu capacitación en ${empresa}` : 'Tu capacitación';
+  const titulo = 'Capacitación empresarial';
   if (!cursos.length) {
     return (
       <Vacio icono={Building2} titulo={titulo}>
-        Cuando tu institución te asigne un curso, aparece aquí con su certificado incluido.
+        Cuando {empresa || 'tu institución'} te asigne un curso, aparece aquí con su certificado incluido.
       </Vacio>
     );
   }
@@ -187,7 +188,9 @@ export default function MiAula() {
   // Quien pertenece a una institución: su nombre para hablarle como equipo.
   const esEquipo = Boolean(user.companyId);
   const inst = useAsync(({ signal }) => (esEquipo ? get('/me/institucion', { signal }) : Promise.resolve(null)), [esEquipo]);
-  const empresa = inst.data?.institucion?.nombre || null;
+  const razonSocial = inst.data?.institucion?.nombre || user.companyName || null;
+  const marca = esEquipo ? marcaDeEmpresa(razonSocial) : null;
+  const empresa = marca?.nombre || razonSocial;
   const catalogo = useAsync(({ signal }) => get('/me/catalog', { signal }), []);
   const semana = useAsync(({ signal }) => get('/perfil/semana', { signal }), []);
   const perfil = useAsync(({ signal }) => get('/perfil', { signal }), []);
@@ -243,7 +246,7 @@ export default function MiAula() {
 
   return (
     <main className="bd mi-aula">
-      <section className="hi"><div><h1>Hola, <em>{user.firstName}</em></h1><p>{saludo}</p></div></section>
+      <section className="hi"><div>{marca && <img className="hi-m" src={marca.logo} width={marca.ancho} height={marca.alto} alt={marca.nombre} />}<h1>Hola, <em>{user.firstName}</em></h1><p>{saludo}</p></div></section>
       <div className="cl">
           <Falla>{error}</Falla>
           <Carga estado={cursos} etiqueta="Cargando tus cursos">
