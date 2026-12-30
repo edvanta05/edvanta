@@ -99,8 +99,9 @@ export function listaDe(precio, oferta = OFERTA_CERTIFICADO) {
   return lista > Number(precio) ? lista : null;
 }
 
-/** El país sale de la IP de quien pide (pais-por-ip.js). */
-export { paisDeSolicitud } from './pais-por-ip.js';
+// El país de quien pide sale de su IP: paisDeSolicitud, en pais-por-ip.js.
+// No se reexporta desde aquí: este archivo también llega al navegador, y la
+// base de países solo funciona en el servidor.
 
 const DIA = 24 * 60 * 60 * 1000;
 

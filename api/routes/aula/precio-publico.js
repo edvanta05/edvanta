@@ -9,7 +9,8 @@
 import express from 'express';
 import { one } from '../../lib/aula/db.js';
 import { id as idField, notFound, route } from '../../lib/aula/http.js';
-import { paisDeSolicitud, precioDelCertificado } from '../../lib/precio-certificado.js';
+import { paisDeSolicitud } from '../../lib/pais-por-ip.js';
+import { precioDelCertificado } from '../../lib/precio-certificado.js';
 import { equivalenteLocal, obtenerTasas } from '../../lib/tasas-de-cambio.js';
 import { payPalActivo } from '../../lib/paypal.js';
 import { obtenerTrm, precioEnDolares } from '../../lib/paypal-precios.js';
