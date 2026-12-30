@@ -1,0 +1,168 @@
+{
+  "slug": "comunidad-colesterol-alto",
+  "modulo": "src/data/comunidadesCuradas/colesterol-alto.js",
+  "ruta": "/comunidades/colesterol-alto",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "Organización Mundial de la Salud",
+      "url": "https://www.who.int/es/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/druginfo/meds/a600045-es.html"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/medicines/atorvastatin/"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/000287.htm"
+    },
+    {
+      "id": 5,
+      "tipo": "revision-sistematica",
+      "anio": 2020,
+      "organismo": "American Heart Association",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31838890/"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "FDA",
+      "url": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-requests-removal-strongest-warning-against-using-cholesterol-lowering-statins-during-pregnancy"
+    },
+    {
+      "id": 7,
+      "tipo": "ficha-tecnica",
+      "anio": 2024,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/69534/FT_69534.html"
+    },
+    {
+      "id": 8,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/cholesterol.html"
+    },
+    {
+      "id": 9,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/triglycerides.html"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Dolor o presión en el centro del pecho, que puede pasar a los brazos, la mandíbula o la espalda, con o sin falta de aire, náuseas, sudor frío o desmayo [1]",
+      "fuente": 1,
+      "cita": "Los síntomas de un infarto de miocardio incluyen: dolor o molestias en el centro del pecho; y/o dolor o molestias en los brazos, el hombro izquierdo, los codos, la mandíbula o la espalda. Además, la persona puede experimentar dificultades para respirar o disnea, náuseas o vómitos, sensación de mareo o desmayo, sudores fríos y palidez … deben buscar atención médica de inmediato"
+    },
+    {
+      "texto": "De repente: debilidad en la cara, un brazo o una pierna, confusión, dificultad para hablar, entender, ver o caminar, o un dolor de cabeza muy fuerte sin causa conocida [1]",
+      "fuente": 1,
+      "cita": "El síntoma más habitual de un accidente cerebrovascular es una debilidad repentina en la cara, el brazo o la pierna, a menudo en un lado del cuerpo … confusión, dificultad para hablar o comprender lo que se dice; problemas visuales en uno o ambos ojos; dificultad para caminar, mareos y/o pérdida del equilibrio o la coordinación; dolor de cabeza intenso de causa desconocida … deben buscar atención médica de inmediato"
+    },
+    {
+      "texto": "Si tomas una estatina: dolor fuerte o debilidad en los músculos con orina roja o marrón [3]",
+      "fuente": 3,
+      "cita": "inflammation and damage to the muscles, which can cause muscle cramps, severe pain and weakness – you may also have other symptoms such as a high temperature and red or brown pee … Urgent advice: Call NHS 111"
+    },
+    {
+      "texto": "No tomes más dosis y busca atención: puede ser un daño grave del músculo [7]",
+      "fuente": 7,
+      "cita": "Debe interrumpirse el tratamiento con atorvastatina, si se produce una elevación clínicamente significativa de los niveles de CK (> 10 veces el valor máximo de normalidad), o si se diagnostica o sospecha rabdomiólisis"
+    },
+    {
+      "texto": "Si tomas una estatina como la atorvastatina: hinchazón de la cara, la lengua o la garganta, ronchas, o dificultad para respirar o tragar [2]",
+      "fuente": 2,
+      "cita": "llame a su médico o busque asistencia médica de emergencia … erupción cutánea, picor, urticaria, dificultad para respirar o tragar; hinchazón de la cara, garganta, lengua, labios"
+    },
+    {
+      "texto": "Dolor intenso y constante en la parte alta del abdomen, con o sin fiebre o vómito. Puede pasar a la espalda, y el riesgo es mayor si tienes los triglicéridos muy altos: puede ser una pancreatitis [4]",
+      "fuente": 4,
+      "cita": "Altos niveles de una grasa llamada triglicéridos … dolor que se siente en el cuadrante superior izquierdo o medio del abdomen … Puede propagarse (irradiarse) a la espalda … a menudo lucen enfermas y tienen fiebre, náuseas, vómitos y sudoración … Presenta dolor abdominal intenso y constante"
+    },
+    {
+      "texto": "Dolor, sensibilidad o debilidad muscular sin explicación mientras tomas una estatina, aunque la orina se vea normal [2]",
+      "fuente": 2,
+      "cita": "llame a su médico o busque asistencia médica de emergencia dolor muscular, sensibilidad o debilidad"
+    },
+    {
+      "texto": "Piel u ojos amarillos, orina oscura, cansancio extremo o dolor en la parte alta y derecha del abdomen mientras tomas atorvastatina [2]",
+      "fuente": 2,
+      "cita": "falta de energía, cansancio extremo o debilidad … dolor en la parte superior derecha del estómago; orina de color oscuro; coloración amarillenta de la piel o los ojos"
+    },
+    {
+      "texto": "Quedaste en embarazo, o crees que puedes estarlo, y tomas una estatina: llama hoy. La mayoría de las personas debe dejarla, pero si tu riesgo de infarto o de ACV es muy alto, tu médico puede decidir que sigas [6]",
+      "fuente": 6,
+      "cita": "most patients should stop statins once they learn they are pregnant … Patients taking statins should notify your health care professionals if you become pregnant or suspect you are pregnant. Your health care professional will be able to advise whether you should stop taking the medicine during pregnancy … consider the ongoing therapeutic needs of the individual patient, particularly those at very high risk for cardiovascular events during pregnancy"
+    },
+    {
+      "texto": "Se te acabó la estatina o quieres dejarla: no la cortes por tu cuenta [2]",
+      "fuente": 2,
+      "cita": "No deje de tomar la atorvastatina sin consultarlo con su médico"
+    },
+    {
+      "texto": "porque el colesterol puede volver a subir [3]",
+      "fuente": 3,
+      "cita": "If you stop taking it, your cholesterol levels may go up again"
+    },
+    {
+      "texto": "Casi siempre es silencioso. Se detecta con un examen de sangre, no por cómo se siente la persona [8]",
+      "fuente": 8,
+      "cita": "Por lo general, no hay signos o síntomas de que tenga colesterol alto. Un análisis de sangre puede medir"
+    },
+    {
+      "texto": "No a todo el mundo, pero tampoco da igual: los estudios no coinciden del todo, y en la mayoría comer más colesterol del habitual se relacionó con un colesterol total o LDL más alto [5]",
+      "fuente": 5,
+      "cita": "Although meta-analyses of intervention studies differ in their findings, most associate intakes of cholesterol that exceed current average levels with elevated total or low-density lipoprotein cholesterol concentrations"
+    },
+    {
+      "texto": "Por eso se recomienda cuidar toda la alimentación y no solo un alimento [5]",
+      "fuente": 5,
+      "cita": "Dietary guidance should focus on healthy dietary patterns"
+    },
+    {
+      "texto": "No. Al suspenderla, el colesterol puede volver a subir [3]",
+      "fuente": 3,
+      "cita": "If you stop taking it, your cholesterol levels may go up again"
+    },
+    {
+      "texto": "Cualquier cambio se decide antes con quien prescribió el tratamiento [2]",
+      "fuente": 2,
+      "cita": "No deje de tomar la atorvastatina sin consultarlo con su médico"
+    },
+    {
+      "texto": "Sí. El exceso de alcohol, de azúcar y de calorías puede elevarlos, y la actividad física regular ayuda a bajarlos [9]",
+      "fuente": 9,
+      "cita": "Comer regularmente más calorías de las que quema, especialmente si consume mucha azúcar … Uso excesivo de alcohol … pueda reducir sus niveles de triglicéridos con cambios en el estilo de vida: Controlando su peso Actividad física regular"
+    },
+    {
+      "texto": "Sí. La falta de actividad física reduce el colesterol bueno (HDL). Si los cambios de hábitos no bastan, también puede hacer falta un medicamento [8]",
+      "fuente": 8,
+      "cita": "Falta de actividad física, con mucho sedentarismo y poco ejercicio. Esto reduce el colesterol bueno (HDL) … Si estos cambios en el estilo de vida no son suficientes, es posible que también deba tomar medicamentos"
+    }
+  ],
+  "discrepancias": [
+    "Dolor muscular con orina roja o marrón: el NHS pide consejo urgente y la ficha técnica pide interrumpir la atorvastatina si se sospecha rabdomiólisis. Se escribió urgencias si hay cambio de la orina y «hoy» si solo hay dolor muscular.",
+    "Dolor abdominal intenso (pancreatitis): la página citada dice «comuníquese con su proveedor»; la de quilomicronemia (https://medlineplus.gov/spanish/ency/article/000405.htm), «busque atención médica inmediata». Se escribió urgencias. Es un criterio más protector que la cita: Karla decide.",
+    "Estatinas en el embarazo: MedlinePlus pide dejar la atorvastatina y llamar de inmediato, y la ficha española la contraindica. La FDA (2021) retiró su advertencia más fuerte: la mayoría debe dejarla al saber del embarazo, pero se puede valorar seguir si el riesgo cardiovascular es muy alto. Se escribió la versión de la FDA, con la orden de llamar hoy en vez de «no tomes más dosis». Karla decide."
+  ]
+}

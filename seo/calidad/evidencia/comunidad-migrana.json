@@ -1,0 +1,256 @@
+{
+  "slug": "comunidad-migrana",
+  "modulo": "src/data/comunidadesCuradas/migrana.js",
+  "ruta": "/comunidades/migrana",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/migraine/"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000424.htm"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a601116.html"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a601050.html"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/007272.htm"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/pre-eclampsia/"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/"
+    },
+    {
+      "id": 8,
+      "tipo": "guia",
+      "anio": 2025,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/cg150/chapter/recommendations"
+    },
+    {
+      "id": 9,
+      "tipo": "guia",
+      "anio": 2018,
+      "organismo": "International Headache Society",
+      "url": "https://ichd-3.org/6-headache-attributed-to-cranial-or-cervical-vascular-disorder/6-1-headache-attributed-to-ischaemic-stroke-or-transient-ischaemic-attack/6-1-2-headache-attributed-to-transient-ischaemic-attack-tia/"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "El dolor de cabeza empezó de golpe, como una explosión, o es el peor de tu vida. También si apareció justo después de hacer fuerza, ejercicio o tener relaciones sexuales [2], o si te golpeaste la cabeza hace poco [1].",
+      "fuente": 2,
+      "cita": "Your headache comes on suddenly and is explosive or violent. Your headache is \"the worst ever,\" even if you regularly get headaches … You develop a headache right after activities such as weightlifting, aerobics, jogging, or sex"
+    },
+    {
+      "texto": "El dolor de cabeza empezó de golpe, como una explosión, o es el peor de tu vida. También si apareció justo después de hacer fuerza, ejercicio o tener relaciones sexuales [2], o si te golpeaste la cabeza hace poco [1].",
+      "fuente": 1,
+      "cita": "have a headache that came on suddenly and is extremely painful … have recently had a head injury"
+    },
+    {
+      "texto": "Pierdes fuerza en un lado del cuerpo o de la cara, te cuesta hablar o recordar, o dejas de ver, ves borroso o doble [1], o pierdes el equilibrio [2]. Con más razón si es la primera vez [8] o si empezó de golpe: el aura de la migraña suele aparecer poco a poco [9].",
+      "fuente": 1,
+      "cita": "have problems speaking or remembering things lose your vision, or have blurred or double vision … cannot move or have weakness in the arms or legs on 1 side of your body, or 1 side of your face"
+    },
+    {
+      "texto": "Pierdes fuerza en un lado del cuerpo o de la cara, te cuesta hablar o recordar, o dejas de ver, ves borroso o doble [1], o pierdes el equilibrio [2]. Con más razón si es la primera vez [8] o si empezó de golpe: el aura de la migraña suele aparecer poco a poco [9].",
+      "fuente": 2,
+      "cita": "You also have slurred speech, a change in vision, problems moving your arms or legs, loss of balance, confusion, or memory loss with your headache"
+    },
+    {
+      "texto": "Pierdes fuerza en un lado del cuerpo o de la cara, te cuesta hablar o recordar, o dejas de ver, ves borroso o doble [1], o pierdes el equilibrio [2]. Con más razón si es la primera vez [8] o si empezó de golpe: el aura de la migraña suele aparecer poco a poco [9].",
+      "fuente": 8,
+      "cita": "new‑onset neurological deficit"
+    },
+    {
+      "texto": "Pierdes fuerza en un lado del cuerpo o de la cara, te cuesta hablar o recordar, o dejas de ver, ves borroso o doble [1], o pierdes el equilibrio [2]. Con más razón si es la primera vez [8] o si empezó de golpe: el aura de la migraña suele aparecer poco a poco [9].",
+      "fuente": 9,
+      "cita": "The mode of onset is crucial: the focal deficit is typically sudden in TIA and more frequently progressive in migrainous aura"
+    },
+    {
+      "texto": "Estás en embarazo o tuviste un bebé hace pocas semanas y te da un dolor de cabeza fuerte que no cede con un analgésico simple, ves borroso o con luces, te duele debajo de las costillas, vomitas, o se te hinchan de repente la cara, las manos o los pies. Más aún si te han encontrado la presión alta. Puede ser preeclampsia [6].",
+      "fuente": 6,
+      "cita": "Early signs of pre-eclampsia include high blood pressure (hypertension) … a severe headache that does not go away with simple painkillers vision problems, such as blurred vision or seeing flashing lights pain below the ribs sudden swelling of the face, hands or feet … being sick (vomiting) Any of these symptoms can be serious and need to be checked immediately … Get urgent medical help if: You're pregnant or have given birth in the last few weeks and: you have symptoms of pre-eclampsia"
+    },
+    {
+      "texto": "El dolor es muy fuerte en un solo ojo y el ojo está rojo [2].",
+      "fuente": 2,
+      "cita": "Your headache is severe and just in one eye, with redness in that eye"
+    },
+    {
+      "texto": "El dolor de cabeza viene con fiebre y cuello rígido, con o sin vómito [1][2], con confusión o mucho sueño, o con una convulsión [1].",
+      "fuente": 2,
+      "cita": "You also have fever, stiff neck, nausea, and vomiting with your headache"
+    },
+    {
+      "texto": "El dolor de cabeza viene con fiebre y cuello rígido, con o sin vómito [1][2], con confusión o mucho sueño, o con una convulsión [1].",
+      "fuente": 1,
+      "cita": "feel drowsy or confused have a seizure or fit have a very high temperature and symptoms of meningitis"
+    },
+    {
+      "texto": "Tomaste un triptán, como el sumatriptán, y sientes dolor o presión en el pecho, el cuello o la mandíbula, falta de aire, el corazón muy rápido, o se te duerme un brazo o una pierna [3].",
+      "fuente": 3,
+      "cita": "call your doctor immediately or get emergency medical treatment: pain, tightness, pressure, or heaviness in the chest, throat, neck, and/or jaw … shortness of breath weakness or numbness of an arm or leg fast, pounding, or irregular heartbeat"
+    },
+    {
+      "texto": "Tomas un triptán junto con un antidepresivo y aparecen agitación o confusión, fiebre, sudor, temblor y corazón muy rápido. Puede ser un síndrome serotoninérgico: sin tratamiento puede causar la muerte [5].",
+      "fuente": 5,
+      "cita": "you can develop this syndrome if you take migraine medicines called triptans together with antidepressants … Agitation or restlessness … Fast heartbeat … Heavy sweating not due to activity Fever Mental status changes, such as confusion or hypomania … Shivering Tremor … Untreated, serotonin syndrome can be deadly"
+    },
+    {
+      "texto": "Usas anticonceptivos con estrógeno y te da un dolor de cabeza fuerte y repentino, cambia tu vista, te cuesta hablar, se te duerme o debilita un brazo o una pierna, te falta el aire o te duele el pecho [4].",
+      "fuente": 4,
+      "cita": "call your doctor immediately or get emergency medical treatment: shortness of breath, leg pain, sudden chest pain, sudden severe headache, sudden changes in vision, weakness or numbness in an arm or leg, or trouble speaking"
+    },
+    {
+      "texto": "Estás en embarazo o acabas de tener un bebé y te da una crisis como las de siempre, sin ninguna señal de la lista de urgencias [1].",
+      "fuente": 1,
+      "cita": "You have a migraine attack and: it's lasted longer than 72 hours aura symptoms last longer than 1 hour at a time you're pregnant or just had a baby"
+    },
+    {
+      "texto": "La crisis lleva más de 72 horas, o tu aura de siempre (luces, zigzag, hormigueo) dura más de una hora y ya te había pasado [1]. Si es la primera vez que dura tanto [8], o pierdes fuerza o te cuesta hablar [1], ve a urgencias.",
+      "fuente": 1,
+      "cita": "it's lasted longer than 72 hours aura symptoms last longer than 1 hour at a time … have problems speaking or remembering things … weakness in the arms or legs on 1 side of your body"
+    },
+    {
+      "texto": "La crisis lleva más de 72 horas, o tu aura de siempre (luces, zigzag, hormigueo) dura más de una hora y ya te había pasado [1]. Si es la primera vez que dura tanto [8], o pierdes fuerza o te cuesta hablar [1], ve a urgencias.",
+      "fuente": 8,
+      "cita": "new‑onset neurological deficit … last for 5 to 60 minutes"
+    },
+    {
+      "texto": "Usas anticonceptivos con estrógeno y te duele o se te hincha una pierna. Puede ser un coágulo. Si además te falta el aire o te duele el pecho, ve a urgencias [7].",
+      "fuente": 7,
+      "cita": "throbbing pain in 1 leg … swelling in 1 leg … Ask for an urgent GP appointment … Call 999 or go to A&E if: You have symptoms of DVT (deep vein thrombosis), such as pain and swelling, and: feel short of breath have chest pain … take the combined contraceptive pill or use contraception that contains oestrogen"
+    },
+    {
+      "texto": "Empezaste a tener dolores de cabeza después de los 50 años, o te duele la mandíbula al masticar [2]. También si el dolor es nuevo y has tenido cáncer o tienes las defensas bajas [2].",
+      "fuente": 2,
+      "cita": "You just started getting headaches, especially if you are older than 50. You have headaches along with vision problems and pain while chewing, or weight loss. You have a history of cancer and develop a new headache. Your immune system is weakened by disease"
+    },
+    {
+      "texto": "Tienes migraña con aura y usas anticonceptivos con estrógeno. Pregunta hoy qué método te sirve: con esa combinación suelen desaconsejarse [4].",
+      "fuente": 4,
+      "cita": "migraines or headaches that come along with other symptoms such as vision changes, weakness, and dizziness … Your doctor will probably tell you that you should not take ethinyl estradiol and norethindrone oral contraceptives"
+    },
+    {
+      "texto": "Tomaste un triptán y, en las mismas 24 horas, otro triptán distinto o un medicamento con ergotamina: no deben juntarse [3].",
+      "fuente": 3,
+      "cita": "do not take sumatriptan if you have taken any of the following medications in the past 24 hours: other selective serotonin receptor agonists such as almotriptan … or ergot-type medications such as bromocriptine, cabergoline, dihydroergotamine, ergoloid mesylates, ergonovine, ergotamine"
+    },
+    {
+      "texto": "Es el peor dolor de cabeza de tu vida [2].",
+      "fuente": 2,
+      "cita": "Your headache is \"the worst ever,\" even if you regularly get headaches"
+    },
+    {
+      "texto": "Empezó de golpe, como una explosión [2].",
+      "fuente": 2,
+      "cita": "Your headache comes on suddenly and is explosive or violent"
+    },
+    {
+      "texto": "Viene con fiebre y cuello rígido, con o sin vómito [1][2], o con confusión, mucho sueño o una convulsión [1].",
+      "fuente": 2,
+      "cita": "You also have fever, stiff neck, nausea, and vomiting with your headache"
+    },
+    {
+      "texto": "Viene con fiebre y cuello rígido, con o sin vómito [1][2], o con confusión, mucho sueño o una convulsión [1].",
+      "fuente": 1,
+      "cita": "feel drowsy or confused have a seizure or fit have a very high temperature and symptoms of meningitis"
+    },
+    {
+      "texto": "Hay debilidad en un lado del cuerpo o de la cara, o dificultad para hablar [1]. Si tomas un triptán, también si se te duerme un brazo o una pierna [3].",
+      "fuente": 1,
+      "cita": "have problems speaking or remembering things … weakness in the arms or legs on 1 side of your body, or 1 side of your face"
+    },
+    {
+      "texto": "Hay debilidad en un lado del cuerpo o de la cara, o dificultad para hablar [1]. Si tomas un triptán, también si se te duerme un brazo o una pierna [3].",
+      "fuente": 3,
+      "cita": "weakness or numbness of an arm or leg"
+    },
+    {
+      "texto": "Dejas de ver, ves borroso o ves doble [1].",
+      "fuente": 1,
+      "cita": "lose your vision, or have blurred or double vision"
+    },
+    {
+      "texto": "Empezó después de un golpe en la cabeza [1].",
+      "fuente": 1,
+      "cita": "have recently had a head injury"
+    },
+    {
+      "texto": "Estás en embarazo o tuviste un bebé hace pocas semanas, y el dolor es fuerte y no cede, o viene con visión borrosa, dolor debajo de las costillas o hinchazón repentina [6].",
+      "fuente": 6,
+      "cita": "a severe headache that does not go away with simple painkillers vision problems, such as blurred vision or seeing flashing lights pain below the ribs sudden swelling of the face, hands or feet … You're pregnant or have given birth in the last few weeks and: you have symptoms of pre-eclampsia"
+    },
+    {
+      "texto": "Si marcaste alguno, llama a la línea 123 o ve a urgencias. No conduzcas tú [1] ni esperes a que pase con analgésicos. La única excepción es un aura que ya te diagnosticaron, igual a las de siempre: solo luces, zigzag u hormigueo, que aparecen poco a poco [9] y duran menos de una hora [1]. Si dura más y ya te había pasado, llama hoy [1]; si es la primera vez que dura tanto, ve a urgencias [8]. Aunque tengas aura, ve a urgencias si es la primera vez que te pasa algo así [8], empieza de golpe [9], pierdes fuerza, te cuesta hablar, ves doble o dejas de ver [1]. También si usas anticonceptivos con estrógeno y se te duerme un brazo o una pierna [4].",
+      "fuente": 1,
+      "cita": "such as seeing zigzag lines or flashing lights numbness or a tingling that feels like pins and needles … Aura symptoms should not last for longer than 1 hour … aura symptoms last longer than 1 hour at a time … have problems speaking or remembering things lose your vision, or have blurred or double vision … weakness in the arms or legs on 1 side of your body … Do not drive yourself to A&E"
+    },
+    {
+      "texto": "Si marcaste alguno, llama a la línea 123 o ve a urgencias. No conduzcas tú [1] ni esperes a que pase con analgésicos. La única excepción es un aura que ya te diagnosticaron, igual a las de siempre: solo luces, zigzag u hormigueo, que aparecen poco a poco [9] y duran menos de una hora [1]. Si dura más y ya te había pasado, llama hoy [1]; si es la primera vez que dura tanto, ve a urgencias [8]. Aunque tengas aura, ve a urgencias si es la primera vez que te pasa algo así [8], empieza de golpe [9], pierdes fuerza, te cuesta hablar, ves doble o dejas de ver [1]. También si usas anticonceptivos con estrógeno y se te duerme un brazo o una pierna [4].",
+      "fuente": 9,
+      "cita": "the focal deficit is typically sudden in TIA and more frequently progressive in migrainous aura. Furthermore, positive phenomena (eg, scintillating scotoma) are far more common in migrainous aura than in TIA"
+    },
+    {
+      "texto": "Si marcaste alguno, llama a la línea 123 o ve a urgencias. No conduzcas tú [1] ni esperes a que pase con analgésicos. La única excepción es un aura que ya te diagnosticaron, igual a las de siempre: solo luces, zigzag u hormigueo, que aparecen poco a poco [9] y duran menos de una hora [1]. Si dura más y ya te había pasado, llama hoy [1]; si es la primera vez que dura tanto, ve a urgencias [8]. Aunque tengas aura, ve a urgencias si es la primera vez que te pasa algo así [8], empieza de golpe [9], pierdes fuerza, te cuesta hablar, ves doble o dejas de ver [1]. También si usas anticonceptivos con estrógeno y se te duerme un brazo o una pierna [4].",
+      "fuente": 8,
+      "cita": "new‑onset neurological deficit … last for 5 to 60 minutes … atypical aura symptoms that meet the criteria in recommendation 1.2.2: motor weakness or double vision"
+    },
+    {
+      "texto": "Si marcaste alguno, llama a la línea 123 o ve a urgencias. No conduzcas tú [1] ni esperes a que pase con analgésicos. La única excepción es un aura que ya te diagnosticaron, igual a las de siempre: solo luces, zigzag u hormigueo, que aparecen poco a poco [9] y duran menos de una hora [1]. Si dura más y ya te había pasado, llama hoy [1]; si es la primera vez que dura tanto, ve a urgencias [8]. Aunque tengas aura, ve a urgencias si es la primera vez que te pasa algo así [8], empieza de golpe [9], pierdes fuerza, te cuesta hablar, ves doble o dejas de ver [1]. También si usas anticonceptivos con estrógeno y se te duerme un brazo o una pierna [4].",
+      "fuente": 4,
+      "cita": "call your doctor immediately or get emergency medical treatment … weakness or numbness in an arm or leg"
+    },
+    {
+      "texto": "Esta excepción no vale si estás en embarazo o tuviste un bebé hace poco [6], ni si tomaste un triptán y se te duerme un brazo o una pierna [3].",
+      "fuente": 6,
+      "cita": "vision problems, such as blurred vision or seeing flashing lights"
+    },
+    {
+      "texto": "Esta excepción no vale si estás en embarazo o tuviste un bebé hace poco [6], ni si tomaste un triptán y se te duerme un brazo o una pierna [3].",
+      "fuente": 3,
+      "cita": "weakness or numbness of an arm or leg"
+    }
+  ],
+  "discrepancias": [
+    "Aura: ninguna fuente dice que el aura habitual no necesite urgencias. El NHS manda a emergencias si hay problemas para ver o hablar, sin excepción, aunque también los lista como parte del aura [1]. La excepción de la nota se armó con el inicio poco a poco (ICHD-3) [9], la duración (NHS y NICE) [1][8] y sin ningún signo atípico (NICE 1.2.4) [8]. Decide Karla.",
+    "Aura de más de una hora: el NHS pide atención el mismo día, sin distinguir si es la primera vez [1]. La lista y la nota dicen lo mismo: «hoy» si ya había pasado; urgencias si es la primera vez que dura tanto, o si hay debilidad o dificultad para hablar. Lo de la primera vez es criterio clínico, apoyado en que el aura típica dura de 5 a 60 minutos y en que NICE pide evaluar todo déficit nuevo [8]. Decide Karla.",
+    "Primera vez: NICE pide evaluar todo déficit neurológico nuevo, sin decir en cuánto tiempo [8]. Se puso en urgencias, porque MedlinePlus manda llamar a emergencias sobre todo si esos síntomas no se habían tenido antes con una migraña (https://medlineplus.gov/ency/article/000709.htm).",
+    "Pierna dolorida con anticonceptivos: MedlinePlus la incluye entre las señales de «llame de inmediato o vaya a urgencias» [4]. El NHS pide atención el mismo día si va sola, y urgencias con falta de aire o dolor en el pecho [7]. Se siguió al NHS, igual que en osteoporosis y menopausia.",
+    "Anticonceptivos y aura: MedlinePlus dice que probablemente el médico los desaconseje [4]. La guía NICE CG150 (recomendación 1.3.30) dice no ofrecerlos de rutina en migraña con aura. El texto escrito vale para las dos.",
+    "Preeclampsia: el NHS pide atención urgente a la unidad de maternidad o al 111 [6], y la guía NICE NG133 (1.1.1) dice consultar de inmediato. Colombia no tiene el 111: se puso en urgencias."
+  ]
+}

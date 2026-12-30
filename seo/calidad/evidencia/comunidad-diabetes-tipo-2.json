@@ -1,0 +1,193 @@
+{
+  "slug": "comunidad-diabetes-tipo-2",
+  "modulo": "src/data/comunidadesCuradas/diabetes-tipo-2.js",
+  "ruta": "/comunidades/diabetes-tipo-2",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/000313.htm"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "CDC",
+      "url": "https://www.cdc.gov/diabetes/about/diabetic-ketoacidosis.html"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/druginfo/meds/a614015-es.html"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/druginfo/meds/a696005-es.html"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "Organización Mundial de la Salud",
+      "url": "https://www.who.int/es/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
+    },
+    {
+      "id": 6,
+      "tipo": "guia",
+      "anio": 2019,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng19/chapter/Recommendations"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NIDDK (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/prevenir-problemas/hipoglucemia"
+    },
+    {
+      "id": 8,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/001102.htm"
+    },
+    {
+      "id": 9,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/000022.htm"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Azúcar baja que no mejora después de comer algo dulce, o que sigue por debajo de 60 mg/dl [1]",
+      "fuente": 1,
+      "cita": "Si los signos de hipoglicemia continúan o su nivel de glucosa en sangre se mantiene por debajo de 60 mg/dL (3.3 mmol/L), vaya a la sala de emergencia"
+    },
+    {
+      "texto": "Desmayo, confusión, convulsiones o dificultad para respirar [1]",
+      "fuente": 1,
+      "cita": "Llame al 911 o al número local de emergencias de inmediato si tiene: Presión o dolor en el pecho Desmayo, confusión o pérdida del conocimiento Convulsiones Dificultad para respirar"
+    },
+    {
+      "texto": "Azúcar que se mantiene en 300 mg/dl o más, aliento con olor a fruta, o vómito que no te deja retener comida ni líquidos [2]",
+      "fuente": 2,
+      "cita": "Go to the emergency room or call 911 right away if you're having any of these signs: Your blood sugar stays at 300 mg/dL or above. Your breath smells fruity. You are vomiting and can't keep food or drinks down"
+    },
+    {
+      "texto": "Si tomas dapagliflozina: náuseas, vómito, dolor de estómago, cansancio o falta de aire, aunque el azúcar no esté muy alta. No tomes más dosis y busca atención [3]",
+      "fuente": 3,
+      "cita": "Si experimenta algunos de los siguientes síntomas de cetoacidosis, deje de tomar dapagliflozina y llame a su médico inmediatamente o busque atención médica de emergencia … incluso si el azúcar en su sangre es menor a 250 mg/dl: náuseas, vómitos, dolor de estómago, cansancio o dificultad para respirar"
+    },
+    {
+      "texto": "Si tomas metformina: respiración rápida y profunda, cansancio extremo, o frío en las manos o los pies. No tomes más dosis y busca atención [4]",
+      "fuente": 4,
+      "cita": "deje de tomar metformina y llame a su médico inmediatamente: cansancio extremo, debilidad o malestar … respiración profunda y rápida o dificultad para respirar … sensación de frío, especialmente en las manos o los pies"
+    },
+    {
+      "texto": "Un pie o un dedo que se pone negro [6]",
+      "fuente": 6,
+      "cita": "refer them immediately to acute services … Gangrene (with or without ulceration)"
+    },
+    {
+      "texto": "o frío, pálido y adolorido [8]",
+      "fuente": 8,
+      "cita": "Brazos o piernas frías … Dolor en el área afectada … Brazo o pierna de color pálido … Acuda a la sala de emergencias o llame al 911 o al número local de emergencias si tiene síntomas de una embolia arterial"
+    },
+    {
+      "texto": "o una herida del pie con fiebre o pus [6]",
+      "fuente": 6,
+      "cita": "refer them immediately to acute services … Ulceration with fever or any signs of sepsis … purulent discharge"
+    },
+    {
+      "texto": "Piel roja y dolorosa que se extiende rápido [1]",
+      "fuente": 1,
+      "cita": "Llame al 911 o al número local de emergencias de inmediato si tiene … Enrojecimiento y dolor en la piel que se propaga rápidamente"
+    },
+    {
+      "texto": "o fiebre con dolor, enrojecimiento o hinchazón en los genitales o cerca del ano si tomas dapagliflozina [3]",
+      "fuente": 3,
+      "cita": "fiebre y dolor, sensibilidad, enrojecimiento e hinchazón de los genitales o del área entre los genitales y el recto"
+    },
+    {
+      "texto": "Dolor o presión en el pecho, o de repente debilidad en la cara, un brazo o una pierna, o dificultad para hablar, ver o caminar [5]",
+      "fuente": 5,
+      "cita": "Los síntomas de un infarto de miocardio incluyen: dolor o molestias en el centro del pecho … El síntoma más habitual de un accidente cerebrovascular es una debilidad repentina en la cara, el brazo o la pierna … dificultad para hablar o comprender lo que se dice; problemas visuales en uno o ambos ojos; dificultad para caminar … deben buscar atención médica de inmediato"
+    },
+    {
+      "texto": "Una llaga en un pie, por pequeña que sea [1]",
+      "fuente": 1,
+      "cita": "Comuníquese también con su proveedor si tiene … Llagas o infecciones en los pies … Pequeñas llagas o fisuras en la piel pueden convertirse en llagas cutáneas más profundas (úlceras)"
+    },
+    {
+      "texto": "o una herida del pie que no mejora [6]",
+      "fuente": 6,
+      "cita": "Active diabetic foot problem: ulceration or infection … For all other active diabetic foot problems, refer the person within 1 working day"
+    },
+    {
+      "texto": "Azúcar por debajo de 70 mg/dl, o temblor, sudor y debilidad: primero come o bebe 15 gramos de azúcar de acción rápida, como jugo de naranja; mide otra vez a los 15 minutos y luego llama, aunque ya te sientas bien [1]",
+      "fuente": 1,
+      "cita": "Comuníquese también con su proveedor si tiene … Síntomas de que su nivel de azúcar en la sangre está bajando demasiado (debilidad o fatiga, temblores, sudoración … Lecturas de azúcar en la sangre que están por debajo de 70 mg/dL (3.9 mmol/L) Usted puede tratar los síntomas tempranos de hipoglicemia en casa tomando jugo de naranja … comer 15 gramos de hidratos de carbono de acción rápida y volver a comprobar el nivel de azúcar en sangre en 15 minutos"
+    },
+    {
+      "texto": "Es más importante si usas insulina o una sulfonilurea, como la glibenclamida [7]",
+      "fuente": 7,
+      "cita": "Las concentraciones bajas de glucosa en la sangre pueden ser un efecto secundario de la insulina o de otros medicamentos que ayudan al páncreas a liberar insulina en la sangre … Dos tipos de pastillas para la diabetes pueden causar concentraciones bajas de glucosa en la sangre: sulfonilureas"
+    },
+    {
+      "texto": "Azúcar por encima de tu meta, o mucha sed, visión borrosa o ganas de orinar a cada rato [1]",
+      "fuente": 1,
+      "cita": "Niveles de azúcar en la sangre que son más altos que los objetivos que usted y su proveedor establecieron … Síntomas de que su nivel de azúcar en la sangre está muy alto (sed, visión borrosa, piel seca, debilidad o fatiga, necesidad de orinar mucho)"
+    },
+    {
+      "texto": "Problemas nuevos de la vista, hormigueo o dolor en los pies, o tristeza o ansiedad frecuentes [1]",
+      "fuente": 1,
+      "cita": "Entumecimiento, hormigueo o dolor en sus pies o piernas Problemas de la vista Llagas o infecciones en los pies Sentimientos frecuentes de depresión o ansiedad"
+    },
+    {
+      "texto": "Marca lo que estés sintiendo. Si tu glucosa está por debajo de 70 mg/dl [1]",
+      "fuente": 1,
+      "cita": "Lecturas de azúcar en la sangre que están por debajo de 70 mg/dL (3.9 mmol/L) Usted puede tratar los síntomas tempranos de hipoglicemia en casa"
+    },
+    {
+      "texto": "Si no mejoras después de comer algo dulce, ve a urgencias. Si hay pérdida de conciencia o convulsión, llama a la línea 123 [1]",
+      "fuente": 1,
+      "cita": "Llame al 911 o al número local de emergencias de inmediato si tiene: Presión o dolor en el pecho Desmayo, confusión o pérdida del conocimiento Convulsiones … Si los signos de hipoglicemia continúan o su nivel de glucosa en sangre se mantiene por debajo de 60 mg/dL (3.3 mmol/L), vaya a la sala de emergencia"
+    },
+    {
+      "texto": "No des comida ni bebida a una persona inconsciente [9]",
+      "fuente": 9,
+      "cita": "No le suministre comida ni bebidas a una persona inconsciente"
+    },
+    {
+      "texto": "Tomas metformina y tienes vómito, dolor de estómago o diarrea fuerte: no tomes otra dosis y llama de inmediato [4]. Si además respiras rápido, tienes cansancio extremo o frío en las manos o los pies, ve a urgencias.",
+      "fuente": 4,
+      "cita": "deje de tomar metformina y llame a su médico inmediatamente: cansancio extremo, debilidad o malestar, náuseas, vómitos, dolor de estómago"
+    },
+    {
+      "texto": "Tomas metformina y tienes fiebre o una infección grave, o bebes mucho menos de lo normal: pregunta hoy si debes pausarla [4]",
+      "fuente": 4,
+      "cita": "infección grave; diarrea grave, vómitos o fiebre; o si bebe mucho menos líquido de lo habitual por cualquier motivo. Es posible que tenga que dejar de tomar metformina hasta que se recupere"
+    }
+  ],
+  "discrepancias": [
+    "Límite para ir a urgencias por azúcar baja: MedlinePlus dice que siga por debajo de 60 mg/dl o que los signos continúen; el CDC (https://www.cdc.gov/diabetes/about/low-blood-sugar-hypoglycemia.html) llama grave a menos de 54 mg/dl. Se escribió 60, que manda antes a urgencias.",
+    "Cetoacidosis: el CDC en inglés manda a urgencias con cualquiera de los signos; su versión en español agrega «si no puede comunicarse con su médico». Se siguió la versión en inglés.",
+    "Señales con metformina (acidosis láctica): MedlinePlus dice «llame a su médico inmediatamente», no urgencias. Se puso en urgencias porque la misma página la llama potencialmente mortal. Es un criterio más protector que la cita: Karla decide. El vómito y el dolor de estómago están en la misma lista, pero son frecuentes con metformina: el vómito quedó en «hoy» y, si no deja retener líquidos, en urgencias por la frase de la cetoacidosis.",
+    "La dapagliflozina se nombra como ejemplo de su grupo; la empagliflozina tiene la misma advertencia (https://medlineplus.gov/spanish/druginfo/meds/a614043-es.html). Karla decide si se agrega el nombre.",
+    "Herramienta: «Hambre intensa y náuseas» se conserva. Las náuseas no salen en las listas de hipoglucemia del CDC, pero sí en la página de gliburida de MedlinePlus.",
+    "Herida del pie con pus: NICE NG19 pide remisión inmediata si hay fiebre, sospecha de infección profunda, mala circulación o gangrena; el pus es para esa guía un signo de infección, que remite en 1 día hábil. Se puso en urgencias. Es más protector que la cita.",
+    "Pie frío, pálido y adolorido: la fuente describe la embolia arterial en cualquier persona, no solo en quien tiene diabetes.",
+    "La glibenclamida se nombra como ejemplo de sulfonilurea porque es el nombre que la persona ve en la caja. La fuente citada habla de «sulfonilureas»; MedlinePlus la pone en ese grupo con el nombre de gliburida."
+  ]
+}

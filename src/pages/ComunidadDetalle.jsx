@@ -21,6 +21,8 @@ import { updatePageSeo } from '../utils/seo';
 import { useFicha } from '../lib/contenidoStudio';
 import RelacionadoDeFicha from '../components/studio/RelacionadoDeFicha';
 import { descripcionDeComunidad, faqJsonLd, paraDeComunidad, preguntasDeComunidad, tituloSeoDeComunidad } from '../lib/comunidades/seo';
+import ConFuentes from '../components/enfermedades/ConFuentes';
+import { URGENCIA_CORTA } from '../lib/salud/normasPacientes';
 import { trackEvent } from '../utils/analytics';
 
 const SITIO = 'https://edvanta.co';
@@ -181,13 +183,32 @@ export default function ComunidadDetalle() {
                 <h2>Para quién es</h2>
                 <Lista items={comunidad.paraQuien} />
               </section>
+              {comunidad.alarma && (
+                <section id="alarma">
+                  <h2>Cuándo pedir ayuda</h2>
+                  <h3>Ve a urgencias o llama a la línea 123</h3>
+                  <ul>{comunidad.alarma.urgencias.map((t) => <li key={t}><ConFuentes texto={t} /></li>)}</ul>
+                  <h3>Llama hoy a tu equipo de salud</h3>
+                  <ul>{comunidad.alarma.hoy.map((t) => <li key={t}><ConFuentes texto={t} /></li>)}</ul>
+                </section>
+              )}
               <section id="reglas">
                 <h2>Reglas del grupo</h2>
                 <Numerada items={comunidad.reglas} />
                 <div className="ca-nota ca-nota--error" role="note">
                   <p><strong>Lo que no es.</strong> {comunidad.noEs}</p>
+                  <p>{URGENCIA_CORTA}</p>
                 </div>
               </section>
+              {comunidad.fuentes?.length > 0 && (
+                <section id="fuentes">
+                  <h2>Fuentes</h2>
+                  <p>Revisado por Karla Hernández, química farmacéutica, el {new Date(`${comunidad.reviewedAt}T12:00:00`).toLocaleDateString('es-CO', { day: 'numeric', month: 'long', year: 'numeric' })}.</p>
+                  <ol className="practi-fuentes">
+                    {comunidad.fuentes.map((f, i) => <li key={f.url} id={`fuente-${i + 1}`}>{f.texto} <a href={f.url} target="_blank" rel="noopener noreferrer">Ver la fuente</a></li>)}
+                  </ol>
+                </section>
+              )}
             </div>
 
             <aside className="ca-lado" aria-label="Cómo entrar y quién coordina">

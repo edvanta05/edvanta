@@ -18,6 +18,7 @@ import {
 import { FOOTER_COLUMNS, FOOTER_LEGAL, FOOTER_PRINCIPAL } from '../../config/navEdvanta';
 import { BotonWhatsAppFlotante, CierreDeVenta } from './embudo';
 import TextoDePortada from './TextoDePortada';
+import AvisoDeSalud from '../salud/AvisoDeSalud';
 
 export default function SiteFooter() {
   const year = new Date().getFullYear();
@@ -26,6 +27,8 @@ export default function SiteFooter() {
     <>
       {/* El texto editorial de las portadas que llegaban casi vacías a Google. */}
       <TextoDePortada />
+      {/* En las páginas para pacientes: educación, urgencias y quién responde. */}
+      <AvisoDeSalud />
       {/* Solo en artículos y fichas: las portadas ya traen su acción en el héroe. */}
       <CierreDeVenta />
       <BotonWhatsAppFlotante />

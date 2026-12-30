@@ -18,6 +18,7 @@ import { getStoredGoal } from '../components/retos/GoalSelector';
 import { AvisoSalud, Boton, Cabeza, Flecha, Heroe, Icono, Pg } from '../components/programas/Piezas';
 import { useAuth } from '../context/AuthContext';
 import { apiUrl } from '../config/api';
+import { RUTAS_PODADAS } from '../data/seo/podaPorRendimiento';
 import { updatePageSeo } from '../utils/seo';
 import { trackEvent } from '../utils/analytics';
 import { FST_COMMUNITY_URL, waLink } from '../config/links';
@@ -69,6 +70,7 @@ export default function RetoDetalle() {
       description: challenge.description?.substring(0, 155) || `Reto de 7 días: ${challenge.title}`,
       canonical: `https://edvanta.co/academia/retos/${challenge.slug}`,
       image: challenge.cover_image,
+      robots: RUTAS_PODADAS.has(`/academia/retos/${challenge.slug}`) ? 'noindex,follow' : 'index,follow',
     });
   }, [challenge]);
 

@@ -17,7 +17,9 @@
  * ============================================================
  */
 
-import { REVISION_ENFERMEDADES } from './revisionClinica.js';
+import { CURADAS } from './enfermedadesCuradas/index.js';
+import { conTextoCurado } from '../lib/enfermedades/texto.js';
+import { REVISION_CURADAS, REVISION_ENFERMEDADES } from './revisionClinica.js';
 
 const ENFERMEDADES_BASE = [
   // ═══════════════════════════════════════════════════════════
@@ -613,7 +615,10 @@ const ENFERMEDADES_BASE = [
   },
 ];
 
-// Revisor y fecha de la revisión clínica (revisionClinica.js), si la hubo.
-export const enfermedades = ENFERMEDADES_BASE.map((e) => ({ ...e, ...(REVISION_ENFERMEDADES[e.slug] || {}) }));
+// Revisor y fecha de la revisión clínica (revisionClinica.js), si la hubo, y
+// el texto curado con fuentes cuando Karla ya lo aprobó.
+export const enfermedades = ENFERMEDADES_BASE
+  .map((e) => ({ ...e, ...(REVISION_ENFERMEDADES[e.slug] || {}) }))
+  .map((e) => conTextoCurado(e, CURADAS[e.slug], REVISION_CURADAS[e.slug]));
 
 export const getEnfermedad = (slug) => enfermedades.find(e => e.slug === slug);

@@ -24,6 +24,7 @@ import { Link, Navigate, useNavigate, useParams } from 'react-router-dom';
 import { Check, FileText, Lock, Mail, ShoppingCart } from 'lucide-react';
 import { Boton, Migas } from '../../components/edvanta/instituciones';
 import { Pagina, Pg, Plegables } from '../../components/edvanta/biblioteca';
+import AvisoDeSalud from '../../components/salud/AvisoDeSalud';
 import { useCart } from '../../context/CartContext';
 import { COLECCIONES_EBOOKS, EBOOKS, PUBLICOS_EBOOKS } from '../../data/ebooks/catalogo';
 import { MUESTRAS } from '../../data/ebooks/muestras';
@@ -267,6 +268,7 @@ export default function EbookVenta() {
           </div>
         </section>
       </Pg>
+      {e.publico === 'pacientes' && <AvisoDeSalud siempre />}
     </Pagina>
   );
 }

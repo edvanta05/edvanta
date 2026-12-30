@@ -17,6 +17,9 @@ import { updatePageSeo } from '../utils/seo';
 import { useFicha } from '../lib/contenidoStudio';
 import RelacionadoDeFicha from '../components/studio/RelacionadoDeFicha';
 import { tituloDeEnfermedad } from '../lib/seo/titulos';
+import ConFuentes from '../components/enfermedades/ConFuentes';
+import { sinMarcas, titulosDe } from '../lib/enfermedades/texto';
+import { URGENCIA_CORTA } from '../lib/salud/normasPacientes';
 
 // La pregunta de la introducción, con su artículo y sus mayúsculas: no
 // todas las páginas son «el …» (la tiroiditis, los nódulos, la levotiroxina).
@@ -58,11 +61,12 @@ export default function EnfermedadPage({ slug: propSlug }) {
           {
             '@type': 'MedicalWebPage',
             headline: enf.heroTitle,
-            description: enf.heroText,
+            description: sinMarcas(enf.heroText),
             inLanguage: 'es-CO',
             author: entidadAutor({ autor: 'Karla Hernández' }),
             ...(entidadRevisor(enf) ? { reviewedBy: entidadRevisor(enf) } : {}),
             ...(tieneRevisionClinica(enf) ? { lastReviewed: enf.reviewedAt || enf.reviewed_at || enf.fechaRevision } : {}),
+            ...(enf.fuentes?.length ? { citation: enf.fuentes.map((f) => ({ '@type': 'CreativeWork', name: f.texto, url: f.url })) } : {}),
             publisher: {
               '@type': 'Organization',
               name: 'Feliz Sin Tiroides',
@@ -80,7 +84,7 @@ export default function EnfermedadPage({ slug: propSlug }) {
               name: faq.q,
               acceptedAnswer: {
                 '@type': 'Answer',
-                text: faq.a,
+                text: sinMarcas(faq.a),
               },
             })),
           },
@@ -99,6 +103,7 @@ export default function EnfermedadPage({ slug: propSlug }) {
 
   if (!enf) return <Navigate to="/feliz-sin-tiroides" replace />;
 
+  const t = titulosDe(enf);
   const guiasFiltradas = ebooks.filter(eb => enf.guias.includes(eb.id));
   const artsFST = articulosPorMarca('fst');
   const artsFiltrados = artsFST.filter(a => enf.articulos.includes(a.slug));
@@ -127,31 +132,58 @@ export default function EnfermedadPage({ slug: propSlug }) {
             <div className="wrap practi-hoja">
               <div className="practi-lee practi-lee--sub">
                 <h2>{PREGUNTA[enf.slug] || `Qué debes saber: ${enf.name}`}</h2>
-                <section><h3>Definición</h3><p>{enf.intro.what}</p></section>
+                {enf.enBreve?.length > 0 && (
+                  <section>
+                    <h3>En breve</h3>
+                    <ul className="practi-puntos">{enf.enBreve.map((x) => <li key={x}><ConFuentes texto={x} /></li>)}</ul>
+                  </section>
+                )}
+                <section><h3>Definición</h3><p><ConFuentes texto={enf.intro.what} /></p></section>
                 <section>
-                  <h3>Causas frecuentes</h3>
-                  <ul className="practi-puntos">{enf.intro.causes.map((c) => <li key={c}>{c}</li>)}</ul>
+                  <h3>{t.causes}</h3>
+                  <ul className="practi-puntos">{enf.intro.causes.map((c) => <li key={c}><ConFuentes texto={c} /></li>)}</ul>
                 </section>
                 <section>
-                  <h3>Síntomas más comunes</h3>
-                  <ul className="practi-puntos practi-puntos--dos">{enf.intro.symptoms.map((t) => <li key={t}>{t}</li>)}</ul>
+                  <h3>{t.symptoms}</h3>
+                  <ul className="practi-puntos practi-puntos--dos">{enf.intro.symptoms.map((x) => <li key={x}><ConFuentes texto={x} /></li>)}</ul>
                 </section>
-                <section><h3>¿Cómo se diagnostica?</h3><p>{enf.intro.diagnosis}</p></section>
-                <section><h3>Tratamiento</h3><p>{enf.intro.treatment}</p></section>
-                <section><h3>Importancia del seguimiento médico</h3><p>{enf.intro.followUp}</p></section>
+                {enf.intro.alarm?.length > 0 && (
+                  <section>
+                    <h3>Cuándo buscar atención médica</h3>
+                    <ul className="practi-puntos">{enf.intro.alarm.map((x) => <li key={x}><ConFuentes texto={x} /></li>)}</ul>
+                  </section>
+                )}
+                <section><h3>{t.diagnosis}</h3><p><ConFuentes texto={enf.intro.diagnosis} /></p></section>
+                <section><h3>{t.treatment}</h3><p><ConFuentes texto={enf.intro.treatment} /></p></section>
+                <section><h3>{t.followUp}</h3><p><ConFuentes texto={enf.intro.followUp} /></p></section>
+                {(enf.extra || []).map((x) => (
+                  <section key={x.titulo}>
+                    <h3>{x.titulo}</h3>
+                    {(x.parrafos || []).map((p) => <p key={p}><ConFuentes texto={p} /></p>)}
+                    {x.puntos?.length > 0 && <ul className="practi-puntos">{x.puntos.map((p) => <li key={p}><ConFuentes texto={p} /></li>)}</ul>}
+                    {x.tabla && (
+                      <div className="practi-tabla practi-tabla-filas">
+                        <table role="table" aria-label={x.titulo}>
+                          <thead role="rowgroup"><tr role="row">{x.tabla.columnas.map((c) => <th key={c} role="columnheader" scope="col">{c}</th>)}</tr></thead>
+                          <tbody role="rowgroup">{x.tabla.filas.map((f) => <tr key={f[0]} role="row">{f.map((c, i) => <td key={i} role="cell" data-columna={x.tabla.columnas[i]}><ConFuentes texto={c} /></td>)}</tr>)}</tbody>
+                        </table>
+                      </div>
+                    )}
+                  </section>
+                ))}
                 <section>
-                  <h3>Errores frecuentes que cometen los pacientes</h3>
-                  <ul className="practi-puntos">{enf.intro.commonMistakes.map((e) => <li key={e}>{e}</li>)}</ul>
+                  <h3>{t.commonMistakes}</h3>
+                  <ul className="practi-puntos">{enf.intro.commonMistakes.map((e) => <li key={e}><ConFuentes texto={e} /></li>)}</ul>
                 </section>
               </div>
               <aside className="practi-lado">
                 <section className="practi-caja practi-caja--menta">
                   <h3>¿Qué puedes aprender a gestionar?</h3>
-                  <p>{enf.intro.patientRole}</p>
+                  <p><ConFuentes texto={enf.intro.patientRole} /></p>
                 </section>
                 <section className="practi-caja practi-caja--ojo">
                   <h3><ShieldAlert className="i" aria-hidden="true" />Descargo de responsabilidad médica</h3>
-                  <p>Esta información es educativa y no sustituye la consulta, diagnóstico ni tratamiento de tu médico o profesional de salud. No suspendas ni modifiques tu medicación sin indicación profesional. Ante una urgencia, acude a tu servicio de salud.</p>
+                  <p>Esta información es educativa y no sustituye la consulta, diagnóstico ni tratamiento de tu médico o profesional de salud. No suspendas ni modifiques tu medicación sin indicación profesional. {URGENCIA_CORTA}</p>
                 </section>
               </aside>
             </div>
@@ -245,9 +277,22 @@ export default function EnfermedadPage({ slug: propSlug }) {
           <section className="s2">
             <div className="wrap">
               <div className="s2h"><h2>Preguntas frecuentes</h2></div>
-              <Preguntas items={enf.faqs.map((f) => [f.q, f.a])} />
+              <Preguntas items={enf.faqs.map((f) => [f.q, <ConFuentes key={f.q} texto={f.a} />])} />
             </div>
           </section>
+
+          {enf.fuentes?.length > 0 && (
+            <section className="s2" id="fuentes">
+              <div className="wrap practi-lee">
+                <div className="s2h"><h2>Fuentes</h2></div>
+                <ol className="practi-fuentes">
+                  {enf.fuentes.map((f, i) => (
+                    <li key={f.url} id={`fuente-${i + 1}`}>{f.texto} <a href={f.url} target="_blank" rel="noopener noreferrer">Ver la fuente</a></li>
+                  ))}
+                </ol>
+              </div>
+            </section>
+          )}
 
           <section className="s2 pl">
             <div className="wrap s2h">

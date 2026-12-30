@@ -1,0 +1,220 @@
+{
+  "slug": "comunidad-infeccion-urinaria",
+  "modulo": "src/data/comunidadesCuradas/infeccion-urinaria.js",
+  "ruta": "/comunidades/infeccion-urinaria",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/urinary-tract-infections-utis/"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-infection-pyelonephritis/symptoms-causes"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "CDC",
+      "url": "https://www.cdc.gov/uti/about/index.html"
+    },
+    {
+      "id": 4,
+      "tipo": "guia",
+      "anio": 2018,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng111/chapter/Recommendations"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a688016.html"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2022,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a682291.html"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a684026.html"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Hay confusión, mucho sueño o dificultad para hablar, en ti o en tu hijo [1], o un bebé menor de 3 meses tiene fiebre de 38 °C o más [3].",
+      "fuente": 1,
+      "cita": "you or your child are confused, drowsy, or have difficulty speaking"
+    },
+    {
+      "texto": "Hay confusión, mucho sueño o dificultad para hablar, en ti o en tu hijo [1], o un bebé menor de 3 meses tiene fiebre de 38 °C o más [3].",
+      "fuente": 3,
+      "cita": "Talk to a healthcare professional right away if your child is younger than 3 months old and has a fever of 100.4 °F (38 °C) or higher."
+    },
+    {
+      "texto": "Tienes fiebre, escalofríos o dolor en la espalda o el costado, con o sin náuseas o vómito: la infección puede haber llegado al riñón [2]. Respirar rápido, el corazón acelerado, la falta de aire o un dolor muy fuerte pueden ser sepsis, una complicación que pone en riesgo la vida [2].",
+      "fuente": 2,
+      "cita": "fever and chills cloudy, dark, bloody, or foul-smelling urine frequent, painful urination pain in your back, side, or groin nausea or vomiting … Seek care right away if you have kidney infection symptoms."
+    },
+    {
+      "texto": "Tienes fiebre, escalofríos o dolor en la espalda o el costado, con o sin náuseas o vómito: la infección puede haber llegado al riñón [2]. Respirar rápido, el corazón acelerado, la falta de aire o un dolor muy fuerte pueden ser sepsis, una complicación que pone en riesgo la vida [2].",
+      "fuente": 2,
+      "cita": "a kidney infection could lead to sepsis, which can be life threatening. Symptoms of sepsis may include fever and chills confusion rapid breathing and heart rate severe pain or discomfort shortness of breath"
+    },
+    {
+      "texto": "Después de tomar nitrofurantoína te sale un brote, se te hincha la cara o la garganta, te cuesta respirar, te duele el pecho o tienes una tos que no se quita. También si sientes hormigueo en las manos o los pies o debilidad muscular, o la piel o los ojos se ponen amarillos [6].",
+      "fuente": 6,
+      "cita": "call your doctor immediately or get emergency medical treatment: rash hives difficulty breathing or swallowing swelling of the eyes, face, mouth, lips, tongue, or throat fever or chills chest pain persistent cough numbness, tingling, or pinprick sensation in the fingers and toes muscle weakness yellowing of the skin or eyes"
+    },
+    {
+      "texto": "Después de tomar trimetoprim-sulfametoxazol te sale un brote, la piel se ampolla o se pela, te cuesta respirar, te desmayas o la piel y los ojos se ponen amarillos [7].",
+      "fuente": 7,
+      "cita": "call your doctor immediately or seek emergency medical treatment: rash, itching, redness, peeling or blistering of skin sore throat loss of consciousness … shortness of breath, cough, difficulty breathing … yellowing of skin and eyes"
+    },
+    {
+      "texto": "Tienes fiebre o dolor de costado y además estás embarazada, tienes un solo riñón u otro problema en las vías urinarias, diabetes o defensas bajas, o no logras tomar líquidos ni medicinas [4].",
+      "fuente": 4,
+      "cita": "are significantly dehydrated or unable to take oral fluids and medicines or are pregnant or have a higher risk of developing complications (for example, people with known or suspected structural or functional abnormality of the genitourinary tract or underlying disease [such as diabetes or immunosuppression])"
+    },
+    {
+      "texto": "Después de tomar ciprofloxacino se te hincha la cara o la garganta, te cuesta respirar, la piel se ampolla, te desmayas o sientes un dolor repentino en el pecho, el abdomen o la espalda: no tomes más dosis y pide ayuda ya [5].",
+      "fuente": 5,
+      "cita": "stop taking ciprofloxacin and call your doctor immediately or get emergency medical help: … swelling of the eyes, face, mouth, lips, tongue, throat, hands, feet, ankles or lower legs; hoarseness or throat tightness; difficulty breathing or swallowing peeling or blistering of the skin … fainting or loss of consciousness decreased urination sudden pain in the chest, stomach, or back"
+    },
+    {
+      "texto": "Tienes síntomas de infección urinaria y estás embarazada, eres hombre, tienes 65 años o más, diabetes, defensas bajas o una sonda [1]. También si los tiene un niño de 15 años o menos [1].",
+      "fuente": 1,
+      "cita": "you're aged 65 or older your child is aged 15 or younger … you're a man, or are trans or non-binary and were assigned male at birth you have diabetes … you use a catheter you're pregnant … you have a weakened immune system"
+    },
+    {
+      "texto": "Hay sangre en la orina, o te duele la parte baja del abdomen [1].",
+      "fuente": 1,
+      "cita": "you have pain in the lower tummy or in the back, just under the ribs you have blood in your pee – your pee may look bright pink, red or dark brown"
+    },
+    {
+      "texto": "Los síntomas empeoran rápido o no mejoran en las primeras 48 horas de tratamiento, o la infección se repite: dos veces en 6 meses o tres en un año [1].",
+      "fuente": 1,
+      "cita": "your symptoms get worse quickly, or do not improve within 48 hours (2 days) of starting treatment or treating it yourself"
+    },
+    {
+      "texto": "Los síntomas empeoran rápido o no mejoran en las primeras 48 horas de tratamiento, o la infección se repite: dos veces en 6 meses o tres en un año [1].",
+      "fuente": 1,
+      "cita": "you keep getting UTIs (2 within 6 months, or 3 within 12 months)"
+    },
+    {
+      "texto": "Tomas ciprofloxacino, o lo tomaste en los últimos meses, y te duele o se te hincha un tendón, como el de atrás del tobillo, o sientes hormigueo, adormecimiento o debilidad en brazos o piernas: no tomes más dosis y llama de inmediato [5]. Si oíste un chasquido en el tendón o no puedes apoyarte, es de urgencias [5].",
+      "fuente": 5,
+      "cita": "during your treatment or for up to several months afterward"
+    },
+    {
+      "texto": "Tomas ciprofloxacino, o lo tomaste en los últimos meses, y te duele o se te hincha un tendón, como el de atrás del tobillo, o sientes hormigueo, adormecimiento o debilidad en brazos o piernas: no tomes más dosis y llama de inmediato [5]. Si oíste un chasquido en el tendón o no puedes apoyarte, es de urgencias [5].",
+      "fuente": 5,
+      "cita": "stop taking ciprofloxacin, rest, and call your doctor immediately: pain, swelling, tenderness, stiffness, or difficulty in moving a muscle. If you experience any of the following symptoms of tendon rupture, stop taking ciprofloxacin and get emergency medical treatment: hearing or feeling a snap or pop in a tendon area, bruising after an injury to a tendon area, or cannot move or to put weight on an affected area"
+    },
+    {
+      "texto": "Tomas ciprofloxacino, o lo tomaste en los últimos meses, y te duele o se te hincha un tendón, como el de atrás del tobillo, o sientes hormigueo, adormecimiento o debilidad en brazos o piernas: no tomes más dosis y llama de inmediato [5]. Si oíste un chasquido en el tendón o no puedes apoyarte, es de urgencias [5].",
+      "fuente": 5,
+      "cita": "stop taking ciprofloxacin and call your doctor immediately: numbness, tingling, pain, burning, or weakness in the arms or leg"
+    },
+    {
+      "texto": "Tienes diarrea intensa, líquida o con sangre, mientras tomas ciprofloxacino [5], nitrofurantoína [6] o trimetoprim-sulfametoxazol [7], o hasta dos meses después: llama de inmediato, y si tiene sangre, ve a urgencias. Si es ciprofloxacino, no tomes más dosis [5].",
+      "fuente": 5,
+      "cita": "stop taking ciprofloxacin and call your doctor immediately or get emergency medical help: severe diarrhea (watery or bloody stools) that may occur with or without fever and stomach cramps (may occur up to 2 months or more after your treatment)"
+    },
+    {
+      "texto": "Tienes diarrea intensa, líquida o con sangre, mientras tomas ciprofloxacino [5], nitrofurantoína [6] o trimetoprim-sulfametoxazol [7], o hasta dos meses después: llama de inmediato, y si tiene sangre, ve a urgencias. Si es ciprofloxacino, no tomes más dosis [5].",
+      "fuente": 6,
+      "cita": "severe diarrhea (watery or bloody stools) that may occur with or without fever and stomach cramps (may occur up to 2 months or more after your treatment)"
+    },
+    {
+      "texto": "Tienes diarrea intensa, líquida o con sangre, mientras tomas ciprofloxacino [5], nitrofurantoína [6] o trimetoprim-sulfametoxazol [7], o hasta dos meses después: llama de inmediato, y si tiene sangre, ve a urgencias. Si es ciprofloxacino, no tomes más dosis [5].",
+      "fuente": 7,
+      "cita": "severe diarrhea (watery or bloody stools) that may occur with or without fever and stomach cramps (may occur up to 2 months or more after your treatment)"
+    },
+    {
+      "texto": "Marca lo que sientas. Cuando la infección llega al riñón puede dar fiebre, escalofríos y dolor en la espalda o el costado [2].",
+      "fuente": 2,
+      "cita": "Symptoms of kidney infections vary by age and may include fever and chills cloudy, dark, bloody, or foul-smelling urine frequent, painful urination pain in your back, side, or groin"
+    },
+    {
+      "texto": "Fiebre o escalofríos [2].",
+      "fuente": 2,
+      "cita": "Symptoms of a kidney infection may include fever and chills, frequent or painful urination, and nausea or vomiting."
+    },
+    {
+      "texto": "Dolor en la espalda o el costado [2].",
+      "fuente": 2,
+      "cita": "pain in your back, side, or groin nausea or vomiting"
+    },
+    {
+      "texto": "Náuseas o vómito, con fiebre o dolor de costado [2].",
+      "fuente": 2,
+      "cita": "pain in your back, side, or groin nausea or vomiting … Seek care right away if you have kidney infection symptoms."
+    },
+    {
+      "texto": "Confusión, mucho sueño o dificultad para hablar [1].",
+      "fuente": 1,
+      "cita": "you or your child are confused, drowsy, or have difficulty speaking"
+    },
+    {
+      "texto": "Embarazo, diabetes, defensas bajas, una sonda [1] o un problema en los riñones o las vías urinarias [4].",
+      "fuente": 1,
+      "cita": "you have diabetes … you use a catheter you're pregnant … you have a weakened immune system"
+    },
+    {
+      "texto": "Embarazo, diabetes, defensas bajas, una sonda [1] o un problema en los riñones o las vías urinarias [4].",
+      "fuente": 4,
+      "cita": "people with known or suspected structural or functional abnormality of the genitourinary tract"
+    },
+    {
+      "texto": "Síntomas en un hombre, en alguien de 65 años o más, o en un niño de 15 años o menos [1].",
+      "fuente": 1,
+      "cita": "you're aged 65 or older your child is aged 15 or younger … you're a man, or are trans or non-binary and were assigned male at birth"
+    },
+    {
+      "texto": "Con cualquiera de los cuatro primeros, ve a urgencias o llama a la línea 123 [1][2]. Con los dos últimos, consulta hoy [1]. No guardes ni reutilices antibióticos de una infección anterior [3].",
+      "fuente": 1,
+      "cita": "Call 999 or go to A&E now if: you or your child are confused, drowsy, or have difficulty speaking"
+    },
+    {
+      "texto": "Con cualquiera de los cuatro primeros, ve a urgencias o llama a la línea 123 [1][2]. Con los dos últimos, consulta hoy [1]. No guardes ni reutilices antibióticos de una infección anterior [3].",
+      "fuente": 2,
+      "cita": "Seek care right away if you have kidney infection symptoms."
+    },
+    {
+      "texto": "Con cualquiera de los cuatro primeros, ve a urgencias o llama a la línea 123 [1][2]. Con los dos últimos, consulta hoy [1]. No guardes ni reutilices antibióticos de una infección anterior [3].",
+      "fuente": 3,
+      "cita": "Take all doses as prescribed. Do not share them with others. Do not save them for later."
+    },
+    {
+      "texto": "Tienes síntomas de infección urinaria y vomitas [2].",
+      "fuente": 2,
+      "cita": "Seek care right away if you have kidney infection symptoms"
+    }
+  ],
+  "discrepancias": [
+    "Fiebre, dolor de costado y vómito: el NIDDK dice buscar atención de inmediato. El NHS pide una cita urgente el mismo día y reserva emergencias para la confusión, el sueño y la dificultad para hablar. Se escribió lo más estricto.",
+    "Un solo riñón: NICE habla de «anomalía estructural o funcional de las vías urinarias», sin nombrarlo. Se incluyó como ejemplo de esa condición. Es una interpretación: Karla la confirma o la quita.",
+    "NICE dice «considerar» remitir a la embarazada o a la persona con diabetes que tiene infección del riñón. La página lo lleva a urgencias por prudencia.",
+    "Ciprofloxacino: MedlinePlus dice suspenderlo y pedir ayuda ante la reacción alérgica, el dolor o la rotura de un tendón, el hormigueo o la debilidad, el dolor repentino y la diarrea intensa. La página lo dice con su cita. Es una excepción a la regla de no dejar un tratamiento por cuenta propia, porque seguir tomándolo es el riesgo. Para la diarrea, la ficha acepta llamar de inmediato o ir a urgencias; quedó en «llama hoy».",
+    "Nitrofurantoína y trimetoprim-sulfametoxazol: sus fichas dicen llamar de inmediato o buscar atención de emergencia, pero no dicen suspenderlos. Por eso la página manda a urgencias y no agrega «no tomes más dosis».",
+    "Náuseas o vómito: el NIDDK los pone entre los síntomas de infección del riñón, sin decir que deban venir con fiebre o dolor. La página los pide juntos, para no mandar a urgencias a quien solo tiene náuseas.",
+    "Diarrea intensa con antibióticos: las tres fichas aceptan llamar de inmediato o ir a urgencias; solo la del ciprofloxacino dice suspenderlo.",
+    "Hormigueo o debilidad: con nitrofurantoína va a urgencias y con ciprofloxacino a «llama hoy, no tomes más dosis». Las dos fichas piden contactar de inmediato; Karla decide si se igualan.",
+    "Diarrea con sangre por antibióticos: las fichas dicen llamar de inmediato o ir a urgencias. Se puso urgencias si hay sangre, como en las demás comunidades."
+  ]
+}

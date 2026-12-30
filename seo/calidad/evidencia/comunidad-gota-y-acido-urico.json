@@ -1,0 +1,203 @@
+{
+  "slug": "comunidad-gota-y-acido-urico",
+  "modulo": "src/data/comunidadesCuradas/gota-y-acido-urico.js",
+  "ruta": "/comunidades/gota-y-acido-urico",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2023,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/gout/"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/medicines/allopurinol/side-effects-of-allopurinol/"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a682711.html"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2023,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a682159.html"
+    },
+    {
+      "id": 5,
+      "tipo": "guia",
+      "anio": 2022,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/ng219/chapter/recommendations"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2019,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a609020.html"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/kidney-stones/"
+    },
+    {
+      "id": 8,
+      "tipo": "guia",
+      "anio": 2026,
+      "organismo": "EAU",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Una articulación duele y se hincha de repente, y además tienes fiebre, escalofríos o náusea, o no puedes comer. Parece gota, pero puede ser una infección dentro de la articulación [1], y esa no espera [5].",
+      "fuente": 1,
+      "cita": "You have a sudden pain and swelling in a joint and: the pain is getting worse you also have a very high temperature (or you feel hot, cold or shivery) you also feel sick or cannot eat These symptoms could mean you have an infection inside your joint and need urgent medical help"
+    },
+    {
+      "texto": "Una articulación duele y se hincha de repente, y además tienes fiebre, escalofríos o náusea, o no puedes comer. Parece gota, pero puede ser una infección dentro de la articulación [1], y esa no espera [5].",
+      "fuente": 5,
+      "cita": "If septic arthritis is suspected, refer immediately according to the local care pathway"
+    },
+    {
+      "texto": "Tomas alopurinol y tienes malestar como de gripa con un brote, ampollas o llagas. Es una reacción grave de la piel, rara pero de urgencias: no tomes más dosis [2].",
+      "fuente": 2,
+      "cita": "a rash or other skin reactions – stop taking allopurinol and speak to your doctor straight away if this happens … a severe skin reaction (Stevens-Johnson syndrome) – causing flu-like symptoms, a rash, blisters and sores … Call 999 if: you're taking allopurinol and think you might be having anaphylaxis, symptoms of Stevens-Johnson syndrome or symptoms of meningitis"
+    },
+    {
+      "texto": "Tomas alopurinol y se te hincha la garganta o la lengua, te sale un brote que pica o te cuesta respirar: no tomes más dosis. También es de urgencias el cuello rígido con dolor de cabeza muy fuerte y confusión [2].",
+      "fuente": 2,
+      "cita": "a rash or other skin reactions – stop taking allopurinol and speak to your doctor straight away if this happens … a severe allergic reaction (anaphylaxis) – causing symptoms such as a swollen throat or tongue, a raised, itchy rash or difficulty breathing"
+    },
+    {
+      "texto": "Tomas alopurinol y se te hincha la garganta o la lengua, te sale un brote que pica o te cuesta respirar: no tomes más dosis. También es de urgencias el cuello rígido con dolor de cabeza muy fuerte y confusión [2].",
+      "fuente": 2,
+      "cita": "meningitis – causing symptoms such as a stiff neck, feeling sick, a severe headache and feeling confused"
+    },
+    {
+      "texto": "Tomas febuxostat y la piel se ampolla o se pela, o se te hincha la cara, la boca o la garganta: ve a urgencias antes de la siguiente dosis [6].",
+      "fuente": 6,
+      "cita": "call your doctor immediately: rash; skin redness or pain; blistering of lips, eyes or mouth; skin peeling; or fever and other flu-like symptoms swollen face, lips, mouth, tongue or throat"
+    },
+    {
+      "texto": "Tomaste más colchicina de la formulada. El exceso puede causar la muerte; puede empezar con dolor de estómago, vómito y diarrea [3].",
+      "fuente": 3,
+      "cita": "In case of overdose, go to the nearest hospital emergency room immediately. Taking too much colchicine may cause death. Symptoms of overdose may include: stomach pain nausea vomiting diarrhea"
+    },
+    {
+      "texto": "Vomitas sangre o algo parecido al café molido, o la materia fecal sale negra o con sangre. Los antiinflamatorios que se usan en la crisis, como el ibuprofeno, pueden hacer sangrar el estómago: no tomes más dosis [4].",
+      "fuente": 4,
+      "cita": "NSAIDs such as ibuprofen may cause ulcers, bleeding, or holes in the esophagus (tube between the mouth and stomach), stomach, or intestine … may cause death … stop taking ibuprofen and call your doctor: stomach pain, heartburn, vomit that is bloody or looks like coffee grounds, blood in the stool, or black and tarry stools … gouty arthritis"
+    },
+    {
+      "texto": "Tomas febuxostat [6] o un antiinflamatorio como el ibuprofeno [4] y tienes dolor en el pecho, falta de aire, debilidad en un lado del cuerpo o te cuesta hablar. Si es el antiinflamatorio, no tomes más dosis [4].",
+      "fuente": 6,
+      "cita": "may be at a higher risk of heart-related death … call your doctor immediately: chest pain, shortness of breath, rapid or irregular heartbeat, numbness or weakness on one side of your body, dizziness, fainting, slurred speech"
+    },
+    {
+      "texto": "Tomas febuxostat [6] o un antiinflamatorio como el ibuprofeno [4] y tienes dolor en el pecho, falta de aire, debilidad en un lado del cuerpo o te cuesta hablar. Si es el antiinflamatorio, no tomes más dosis [4].",
+      "fuente": 4,
+      "cita": "Get emergency medical help right away if you experience any of the following symptoms: chest pain, shortness of breath, weakness in one part or side of the body, or slurred speech … those mentioned in the IMPORTANT WARNING section, call your doctor immediately. Do not take any more ibuprofen until you speak to your doctor"
+    },
+    {
+      "texto": "Te duele mucho un costado, la espalda baja o la ingle y además tienes fiebre o escalofríos [7]. La gota puede venir con cálculos en los riñones [1], y un riñón tapado con infección es una emergencia [8].",
+      "fuente": 7,
+      "cita": "Kidney stone pain: usually starts in the side of your tummy (abdomen) or lower back may spread to the area at the top of your inner thigh (groin) … you're in severe pain you have a high temperature, or you feel hot, cold or shivery"
+    },
+    {
+      "texto": "Te duele mucho un costado, la espalda baja o la ingle y además tienes fiebre o escalofríos [7]. La gota puede venir con cálculos en los riñones [1], y un riñón tapado con infección es una emergencia [8].",
+      "fuente": 1,
+      "cita": "it can lead to: damage in your joints … kidney stones"
+    },
+    {
+      "texto": "Te duele mucho un costado, la espalda baja o la ingle y además tienes fiebre o escalofríos [7]. La gota puede venir con cálculos en los riñones [1], y un riñón tapado con infección es una emergencia [8].",
+      "fuente": 8,
+      "cita": "The obstructed kidney with all signs of urinary tract infection (UTI) and/or anuria is a urological emergency"
+    },
+    {
+      "texto": "Tomas alopurinol y te sale un brote en la piel, aunque parezca leve: no tomes más dosis y llama de una vez [2].",
+      "fuente": 2,
+      "cita": "a rash or other skin reactions – stop taking allopurinol and speak to your doctor straight away if this happens"
+    },
+    {
+      "texto": "Tomas febuxostat y te sale un brote sin ampollas ni hinchazón, la piel o los ojos se ponen amarillos, o la orina sale oscura: llama de inmediato, antes de la siguiente dosis [6].",
+      "fuente": 6,
+      "cita": "call your doctor immediately: rash; skin redness or pain; blistering of lips, eyes or mouth; skin peeling; or fever and other flu-like symptoms swollen face, lips, mouth, tongue or throat yellow eyes or skin; dark urine"
+    },
+    {
+      "texto": "Tomas colchicina y tienes dolor o debilidad en los músculos, hormigueo en los dedos, moretones o sangrados raros, o fiebre con dolor de garganta: no tomes más dosis y llama de inmediato [3].",
+      "fuente": 3,
+      "cita": "stop taking colchicine and call your doctor immediately: muscle pain or weakness numbness or tingling in the fingers or toes unusual bruising or bleeding sore throat, fever, chills, and other signs of infection"
+    },
+    {
+      "texto": "Tomas ibuprofeno y se te hinchan los pies o las piernas, subes de peso sin explicación, orinas con sangre o te duele al orinar: no tomes más dosis y llama [4]. Si tomas otro antiinflamatorio, llama también.",
+      "fuente": 4,
+      "cita": "call your doctor immediately. Do not take any more ibuprofen until you speak to your doctor. unexplained weight gain … swelling of the abdomen, feet, ankles, or lower legs … cloudy, discolored, or bloody urine back pain difficult or painful urination"
+    },
+    {
+      "texto": "Es tu primer ataque, el dolor sigue subiendo o tu tratamiento de siempre no está sirviendo [1].",
+      "fuente": 1,
+      "cita": "you have symptoms of gout for the first time you have gout and your usual treatments are not helping … the pain is getting worse"
+    },
+    {
+      "texto": "Marca lo que aplique. Un ataque sin tratar suele durar de una a dos semanas; empezar pronto lo que ya te formularon ayuda [1].",
+      "fuente": 1,
+      "cita": "An attack of gout usually lasts 1 to 2 weeks if left untreated … take any medicine you've been prescribed as soon as possible"
+    },
+    {
+      "texto": "Dolor fuerte y repentino en una articulación, casi siempre el dedo gordo del pie [1].",
+      "fuente": 1,
+      "cita": "sudden severe pain in a joint – usually your big toe"
+    },
+    {
+      "texto": "Calor y enrojecimiento en la zona. En piel oscura el color se nota menos [1].",
+      "fuente": 1,
+      "cita": "hot, swollen, red skin over the affected joint – redness may be harder to see on black or brown skin"
+    },
+    {
+      "texto": "Fiebre o escalofríos: puede ser una infección, ve a urgencias [1].",
+      "fuente": 1,
+      "cita": "you also have a very high temperature (or you feel hot, cold or shivery) … These symptoms could mean you have an infection inside your joint and need urgent medical help"
+    },
+    {
+      "texto": "Ataques cada vez más seguidos: pregunta por el tratamiento para prevenirlos [1].",
+      "fuente": 1,
+      "cita": "If you have frequent attacks or high levels of uric acid in your blood, you may need to take uric acid-lowering medicine"
+    },
+    {
+      "texto": "Tomas diuréticos o tienes enfermedad renal: las dos cosas aumentan la probabilidad de gota [1].",
+      "fuente": 1,
+      "cita": "You might have a higher chance of getting gout if you … take medicines such as diuretics (water tablets) … kidney problems"
+    },
+    {
+      "texto": "La fiebre con una articulación inflamada no espera: ve a urgencias [1]. No empieces alopurinol por tu cuenta durante el ataque: se suele iniciar al menos 2 a 4 semanas después de que pase el ataque, y quien te trata decide si conviene antes [5]. Si ya lo tomas y no tienes un brote en la piel, consulta antes de suspenderlo.",
+      "fuente": 1,
+      "cita": "you also have a very high temperature (or you feel hot, cold or shivery) … These symptoms could mean you have an infection inside your joint and need urgent medical help"
+    },
+    {
+      "texto": "La fiebre con una articulación inflamada no espera: ve a urgencias [1]. No empieces alopurinol por tu cuenta durante el ataque: se suele iniciar al menos 2 a 4 semanas después de que pase el ataque, y quien te trata decide si conviene antes [5]. Si ya lo tomas y no tienes un brote en la piel, consulta antes de suspenderlo.",
+      "fuente": 5,
+      "cita": "Start ULT at least 2 to 4 weeks after a gout flare has settled. If flares are more frequent, ULT can be started during a flare"
+    }
+  ],
+  "discrepancias": [
+    "Alopurinol durante el ataque: la guía NICE NG219 (1.5.4) dice iniciarlo al menos 2 a 4 semanas después de que pase, pero acepta hacerlo durante el ataque si son muy frecuentes [5]. La página decía «no se empieza en plena crisis sin indicación», que es compatible.",
+    "Infección de la articulación: el NHS pide cita urgente el mismo día [1]; NICE pide remitir de inmediato [5]. Se siguió la guía y se puso en urgencias.",
+    "Sangrado digestivo: MedlinePlus dice suspender el ibuprofeno y llamar al médico [4]. Se puso en urgencias porque la misma página advierte que puede causar la muerte y el NHS manda a urgencias (https://www.nhs.uk/conditions/stomach-ulcer/).",
+    "Febuxostat: MedlinePlus dice llamar al médico de inmediato si hay dolor en el pecho o debilidad en un lado del cuerpo [6]. Se puso en urgencias, como para los antiinflamatorios. Dice lo mismo para el brote, las ampollas, la hinchazón de la cara y la piel amarilla: las ampollas y la hinchazón se pusieron en urgencias, y lo demás en «llama hoy», con «llama de inmediato». No dice suspenderlo, así que las frases tampoco. Su página es de 2019.",
+    "Dolor de costado con fiebre: el NHS pide atención urgente el mismo día [7]; la guía europea llama emergencia al riñón tapado con infección [8]. Se puso en urgencias, igual que en la comunidad de cálculos renales."
+  ]
+}

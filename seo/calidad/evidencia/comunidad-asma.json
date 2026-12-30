@@ -1,0 +1,185 @@
+{
+  "slug": "comunidad-asma",
+  "modulo": "src/data/comunidadesCuradas/asma.js",
+  "ruta": "/comunidades/asma",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/patientinstructions/000062.htm"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "NHLBI",
+      "url": "https://www.nhlbi.nih.gov/health/asthma/attacks"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/asthma/"
+    },
+    {
+      "id": 4,
+      "tipo": "guia",
+      "anio": 2024,
+      "organismo": "NICE, BTS y SIGN",
+      "url": "https://www.nice.org.uk/guidance/ng245/chapter/Recommendations"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a600014.html"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2016,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a682145.html"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Te cuesta caminar o hablar por la falta de aire, o respiras encorvado hacia adelante [1].",
+      "fuente": 1,
+      "cita": "You are having trouble walking or talking because it is so hard to breathe. You are hunching over."
+    },
+    {
+      "texto": "Los labios o las uñas se ven azules o grises, o la persona está confundida o responde menos de lo normal [1].",
+      "fuente": 1,
+      "cita": "Your lips or fingernails are blue or gray. You are confused or less responsive than usual."
+    },
+    {
+      "texto": "En una crisis: usaste el inhalador de rescate como dice tu plan y no mejoras, te sientes peor en cualquier momento o no tienes el inhalador contigo [3].",
+      "fuente": 3,
+      "cita": "start to feel worse at any time do not feel better after taking the maximum dose using an asthma reliever inhaler do not have an asthma inhaler"
+    },
+    {
+      "texto": "En un niño pequeño: está adormilado, confundido o angustiado, tiene la piel y los labios azulados o el corazón le late muy rápido [2]. A cualquier edad: la piel del pecho y del cuello se hunde al respirar [1].",
+      "fuente": 2,
+      "cita": "For young children with asthma, call 9-1-1 if they: Seem drowsy, confused, or troubled Have a blue tint to the skin and lips Have a fast heartbeat"
+    },
+    {
+      "texto": "En un niño pequeño: está adormilado, confundido o angustiado, tiene la piel y los labios azulados o el corazón le late muy rápido [2]. A cualquier edad: la piel del pecho y del cuello se hunde al respirar [1].",
+      "fuente": 1,
+      "cita": "When breathing gets very difficult, the skin of your chest and neck may suck inward."
+    },
+    {
+      "texto": "Después de inhalar salbutamol te duele el pecho, el corazón late muy fuerte o irregular, o se te hincha la cara o la garganta [6].",
+      "fuente": 6,
+      "cita": "call your doctor immediately: fast, pounding, or irregular heartbeat chest pain rash hives itching swelling of the face, throat, tongue, lips, eyes"
+    },
+    {
+      "texto": "Aparecen ideas de hacerse daño mientras se toma montelukast o después de dejarlo: no tomes más dosis hasta hablar con tu médico; también puedes llamar a la línea 106 [5].",
+      "fuente": 5,
+      "cita": "You should call your doctor right away and stop taking montelukast if you experience any of the following symptoms"
+    },
+    {
+      "texto": "Aparecen ideas de hacerse daño mientras se toma montelukast o después de dejarlo: no tomes más dosis hasta hablar con tu médico; también puedes llamar a la línea 106 [5].",
+      "fuente": 5,
+      "cita": "Montelukast may cause serious or life-threatening mental health changes while you are taking this medication or after treatment has stopped … suicidal thoughts or actions (thinking about harming or killing yourself or planning or trying to do so)"
+    },
+    {
+      "texto": "Tienes síntomas y en el último año te hospitalizaron por asma, alguna vez una crisis puso en riesgo tu vida, hace poco necesitaste corticoides por boca o tienes alergia a un alimento [2].",
+      "fuente": 2,
+      "cita": "You should seek care right away if you or your child have symptoms and: Have been hospitalized for asthma in the past year or had life-threatening asthma attacks in the past Recently needed corticosteroids taken by mouth to treat asthma … Have a food allergy"
+    },
+    {
+      "texto": "Necesitas el inhalador de rescate más seguido, o el asma te despierta por la noche o te impide hacer tus actividades. Vale también para tu hijo [3].",
+      "fuente": 3,
+      "cita": "you or your child have asthma and treatments are not helping, you're needing to use your inhaler more often … you or your child have asthma and your symptoms are not improving or are stopping you doing your usual activities or waking you up at night"
+    },
+    {
+      "texto": "Tienes síntomas y gastas más de un inhalador de rescate al mes, o no estás usando el corticoide inhalado que te formularon. También si tu medidor de flujo máximo marca un número bajo [2].",
+      "fuente": 2,
+      "cita": "You should seek care right away if you or your child have symptoms and: … Have not been using inhaled corticosteroids Use more than one canister of inhaled short-acting beta2-agonist (SABA) medicine, a reliever medicine, each month"
+    },
+    {
+      "texto": "Tienes síntomas y gastas más de un inhalador de rescate al mes, o no estás usando el corticoide inhalado que te formularon. También si tu medidor de flujo máximo marca un número bajo [2].",
+      "fuente": 2,
+      "cita": "Your peak flow number is low, if you use a peak flow meter"
+    },
+    {
+      "texto": "Tuviste una crisis y ya te sientes bien. Igual necesitas que te revisen en los dos días siguientes, para prevenir otra [3].",
+      "fuente": 3,
+      "cita": "Even if you feel better, it's important to see a GP within 2 days to discuss your treatment and get advice to help prevent another asthma attack."
+    },
+    {
+      "texto": "Con montelukast hay cambios en el ánimo o la conducta: agitación, agresividad, tristeza, sueños extraños o alucinaciones. No tomes más dosis hasta hablar con tu médico y llama hoy; tu familia también debe conocer estas señales [5]. No dejes los inhaladores: el preventivo se usa todos los días [3].",
+      "fuente": 3,
+      "cita": "a preventer inhaler to use every day to help prevent symptoms"
+    },
+    {
+      "texto": "Con montelukast hay cambios en el ánimo o la conducta: agitación, agresividad, tristeza, sueños extraños o alucinaciones. No tomes más dosis hasta hablar con tu médico y llama hoy; tu familia también debe conocer estas señales [5]. No dejes los inhaladores: el preventivo se usa todos los días [3].",
+      "fuente": 5,
+      "cita": "You should call your doctor right away and stop taking montelukast if you experience any of the following symptoms: agitation, aggressive behavior … unusual dreams, hallucinations (seeing things or hearing voices that do not exist), repeating thoughts that you cannot control, depression … Be sure that your family or caregiver knows which symptoms may be serious"
+    },
+    {
+      "texto": "Necesitas el inhalador de rescate tres o más días por semana [4].",
+      "fuente": 4,
+      "cita": "needing a reliever inhaler 3 or more days per week"
+    },
+    {
+      "texto": "El asma te despierta una o más noches por semana [4].",
+      "fuente": 4,
+      "cita": "having 1 or more nights per week when asthma causes night-time waking"
+    },
+    {
+      "texto": "El asma no te deja hacer tus actividades de siempre [3].",
+      "fuente": 3,
+      "cita": "your symptoms are not improving or are stopping you doing your usual activities or waking you up at night"
+    },
+    {
+      "texto": "Necesitas el inhalador más seguido que antes, o el tratamiento ya no te ayuda igual [3].",
+      "fuente": 3,
+      "cita": "you or your child have asthma and treatments are not helping, you're needing to use your inhaler more often"
+    },
+    {
+      "texto": "Te cuesta hablar o caminar por la falta de aire [1].",
+      "fuente": 1,
+      "cita": "You are having trouble walking or talking because it is so hard to breathe."
+    },
+    {
+      "texto": "Los labios o las uñas se ven azules o grises [1].",
+      "fuente": 1,
+      "cita": "Your lips or fingernails are blue or gray."
+    },
+    {
+      "texto": "Los dos últimos son signos de gravedad: llama a la línea 123 o ve a urgencias [1]. Haz lo mismo si usaste el inhalador de rescate como dice tu plan y no mejoras [3]. El inhalador azul de rescate no debe ser tu único tratamiento [3][4].",
+      "fuente": 1,
+      "cita": "Call 911 or the local emergency number right away if you have any of the following symptoms. These may be signs of a serious medical emergency."
+    },
+    {
+      "texto": "Los dos últimos son signos de gravedad: llama a la línea 123 o ve a urgencias [1]. Haz lo mismo si usaste el inhalador de rescate como dice tu plan y no mejoras [3]. El inhalador azul de rescate no debe ser tu único tratamiento [3][4].",
+      "fuente": 3,
+      "cita": "do not feel better after taking the maximum dose using an asthma reliever inhaler"
+    },
+    {
+      "texto": "Los dos últimos son signos de gravedad: llama a la línea 123 o ve a urgencias [1]. Haz lo mismo si usaste el inhalador de rescate como dice tu plan y no mejoras [3]. El inhalador azul de rescate no debe ser tu único tratamiento [3][4].",
+      "fuente": 3,
+      "cita": "you should not be given a blue reliever inhaler to use on its own"
+    },
+    {
+      "texto": "Los dos últimos son signos de gravedad: llama a la línea 123 o ve a urgencias [1]. Haz lo mismo si usaste el inhalador de rescate como dice tu plan y no mejoras [3]. El inhalador azul de rescate no debe ser tu único tratamiento [3][4].",
+      "fuente": 4,
+      "cita": "Do not prescribe short-acting beta2 agonists to people of any age with asthma without a concomitant prescription of an ICS."
+    }
+  ],
+  "discrepancias": [
+    "Pecho y cuello que se hunden al respirar: MedlinePlus lo describe como señal de que respirar se volvió muy difícil, pero no lo repite en su lista de «llame al 911». Se puso en urgencias por prudencia.",
+    "Usar más el inhalador o despertarse por la noche: el NHS lo pone como consulta no urgente. Aquí queda en «llama hoy» porque NICE lo define como asma no controlada. Karla decide si lo baja a «pide una cita pronto».",
+    "Montelukast: MedlinePlus dice suspenderlo y llamar al médico de inmediato si hay cambios de ánimo o de conducta. La página lo dice así: no tomar más dosis hasta hablar con el médico y llamar hoy, o ir a urgencias si hay ideas de hacerse daño. Es una excepción a la regla de no dejar un tratamiento por cuenta propia, porque seguir tomándolo es el riesgo. MedlinePlus no menciona los inhaladores; «no dejes los inhaladores» se apoya en que el NHS indica el preventivo todos los días [3].",
+    "Línea 106: el número es el que fija la política editorial para Colombia. La fuente [5] respalda el riesgo con montelukast, no el número; la cita va en la misma frase. Karla confirma que la línea atiende en todo el país.",
+    "Salbutamol: ante estas señales MedlinePlus dice llamar al médico de inmediato; se llevó a urgencias porque pueden ser del corazón o de una alergia. La ficha también dice no volver a usarlo, salvo indicación médica, si justo después de inhalarlo aparecen silbidos o falta de aire. No se escribió, porque en una crisis el NHS indica repetir las inhalaciones y la frase podría hacer que alguien deje el rescate. Quien empeora ya está en la lista de urgencias. Karla decide si se agrega.",
+    "Inhaladores de rescate: el NHLBI [2] pone la señal en más de uno al mes; NICE [4] ya considera de riesgo más de dos al año. En «llama hoy» quedó la del NHLBI. Karla decide si se menciona la otra."
+  ]
+}

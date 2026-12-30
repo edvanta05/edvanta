@@ -51,7 +51,8 @@ import { contarReferencias, rehypeCitasVancouver } from '../lib/articulos/citasV
 import { registrarLectura } from '../lib/articulos/lecturas';
 import { entidadAutor, entidadRevisor, esAutoraKarla } from '../lib/seo/autoria';
 import { citasDeArticulo, hoyEnColombia } from '../lib/seo/citas';
-import { robotsDeArticulo, tieneRevisionClinica } from '../lib/seo/indexabilidad';
+import { URGENCIA_CORTA } from '../lib/salud/normasPacientes';
+import { esContenidoDeSalud, robotsDeArticulo, tieneRevisionClinica } from '../lib/seo/indexabilidad';
 import { updatePageSeo } from '../utils/seo';
 import { descripcionDeArticulo, tituloDeArticulo } from '../lib/seo/titulos';
 import { rutaDeCategoria, rutaDeCurso } from '../lib/slug';
@@ -696,12 +697,12 @@ export default function ArticuloPage() {
 
             {art.studio && <Relacionado grupos={art.studio.relaciones} lista={art.studio.relacionados} className="bp-cuadro" listaClase="bp-enl2" />}
 
-            {esSalud && (
+            {esContenidoDeSalud(art) && (
               <div className="mt-12 flex gap-3 rounded-[20px] bg-[#FFF6E0] p-6 text-[15px] leading-7 text-[#5B4212]">
                 <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true" />
                 <p>
                   Este contenido es educativo y no reemplaza la consulta, el diagnóstico ni el tratamiento de un profesional de la salud.
-                  No inicies, cambies ni suspendas un medicamento sin indicación. <Link to="/descargo-medico" className="font-semibold underline">Descargo médico</Link>.
+                  No inicies, cambies ni suspendas un medicamento sin indicación. {URGENCIA_CORTA} <Link to="/descargo-medico" className="font-semibold underline">Descargo médico</Link>.
                 </p>
               </div>
             )}

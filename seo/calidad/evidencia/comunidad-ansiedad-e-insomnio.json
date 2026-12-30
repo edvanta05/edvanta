@@ -1,0 +1,178 @@
+{
+  "slug": "comunidad-ansiedad-e-insomnio",
+  "modulo": "src/data/comunidadesCuradas/ansiedad-e-insomnio.js",
+  "ruta": "/comunidades/ansiedad-e-insomnio",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "Ministerio de Salud y Protección Social de Colombia",
+      "url": "https://minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/000926.htm"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a682053.html"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a697048.html"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/heart-attack/"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/help-for-suicidal-thoughts/"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2019,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a693025.html"
+    },
+    {
+      "id": 8,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a605009.html"
+    },
+    {
+      "id": 9,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/medicines/zopiclone/"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Si ya te hiciste daño, o sientes que puedes hacerlo ya, llama al 123 o ve a urgencias [6]. Si piensas en quitarte la vida o en hacerte daño, llama ahora a la línea 106: es gratis, confidencial y atiende a toda hora [1]. No te quedes a solas: busca a alguien de confianza que te acompañe [6].",
+      "fuente": 6,
+      "cita": "If you have seriously harmed yourself – for example, by taking a drug overdose – or you feel that you may be about to harm yourself, call 999 for an ambulance or go straight to A&E"
+    },
+    {
+      "texto": "Si ya te hiciste daño, o sientes que puedes hacerlo ya, llama al 123 o ve a urgencias [6]. Si piensas en quitarte la vida o en hacerte daño, llama ahora a la línea 106: es gratis, confidencial y atiende a toda hora [1]. No te quedes a solas: busca a alguien de confianza que te acompañe [6].",
+      "fuente": 1,
+      "cita": "Llama a la 106 siempre que necesites apoyo emocional, estés en crisis, te sientas en riesgo … Es gratuita, confidencial y funciona 24/7"
+    },
+    {
+      "texto": "Si ya te hiciste daño, o sientes que puedes hacerlo ya, llama al 123 o ve a urgencias [6]. Si piensas en quitarte la vida o en hacerte daño, llama ahora a la línea 106: es gratis, confidencial y atiende a toda hora [1]. No te quedes a solas: busca a alguien de confianza que te acompañe [6].",
+      "fuente": 6,
+      "cita": "Talk to someone you trust Let family or friends know what's going on for you. They may be able to offer support and help keep you safe … be around other people"
+    },
+    {
+      "texto": "Sientes el impulso de hacerle daño a alguien, o ves u oyes cosas que los demás no perciben [2].",
+      "fuente": 2,
+      "cita": "Seek help right away if you: Have symptoms of mania Feel the urge to hurt yourself or others … See or hear things that are not there"
+    },
+    {
+      "texto": "Llevas días casi sin dormir y no te hace falta: tienes mucha energía, los pensamientos van muy rápido, te irritas fácil o haces cosas arriesgadas que no harías normalmente [2].",
+      "fuente": 2,
+      "cita": "Seek help right away if you: Have symptoms of mania … high activity or energy (mania) … The manic phase may last from days to months … Little need for sleep … Lack of self-control and reckless behavior … Very irritable mood, racing thoughts"
+    },
+    {
+      "texto": "Sientes el pecho apretado o un dolor que pasa al brazo, el cuello o la mandíbula, o te cuesta mucho respirar. Llama aunque pienses que es ansiedad [5].",
+      "fuente": 5,
+      "cita": "you have chest pain that feels tight or like squeezing on your chest you have chest pain that's spreading to your arms, neck or jaw you're having severe difficulty breathing"
+    },
+    {
+      "texto": "Tomas lorazepam u otra benzodiacepina [3], o zolpidem [7], y respiras lento, tienes un sueño extremo o no respondes. También si dejaste o bajaste de golpe la benzodiacepina y tiemblas, convulsionas, o ves u oyes cosas que no están [3].",
+      "fuente": 3,
+      "cita": "Call your doctor immediately or seek emergency medical care if you experience: unusual dizziness, lightheadedness, extreme sleepiness, slowed or difficult breathing, or unresponsiveness"
+    },
+    {
+      "texto": "Tomas lorazepam u otra benzodiacepina [3], o zolpidem [7], y respiras lento, tienes un sueño extremo o no respondes. También si dejaste o bajaste de golpe la benzodiacepina y tiemblas, convulsionas, o ves u oyes cosas que no están [3].",
+      "fuente": 3,
+      "cita": "Do not stop taking this medication or take fewer doses without talking to your doctor … Call your doctor or get emergency medical treatment if you experience any of the following symptoms … seizures; shaking; muscle twitching … seeing or hearing things that others do not see or hear … class of medications called benzodiazepines"
+    },
+    {
+      "texto": "Tomas lorazepam u otra benzodiacepina [3], o zolpidem [7], y respiras lento, tienes un sueño extremo o no respondes. También si dejaste o bajaste de golpe la benzodiacepina y tiemblas, convulsionas, o ves u oyes cosas que no están [3].",
+      "fuente": 7,
+      "cita": "has trouble breathing, or can't be awakened, immediately call emergency services at 911. Symptoms of overdose may include the following: drowsiness coma (loss of consciousness for a period of time) slowed breathing or heartbeat"
+    },
+    {
+      "texto": "Tomas un antidepresivo como la sertralina y tienes fiebre con sudor, confusión, músculos muy rígidos o corazón acelerado, convulsionas, o te sale un brote con hinchazón y dificultad para respirar [4].",
+      "fuente": 4,
+      "cita": "call your doctor immediately: seizures … agitation, hallucinations, fever, sweating, confusion, fast heartbeat, shivering, severe muscle stiffness or twitching … rash, hives, swelling, difficulty breathing"
+    },
+    {
+      "texto": "Tomas zolpidem o eszopiclona y caminaste, cocinaste, condujiste o hiciste otra cosa mientras dormías, aunque no lo recuerdes: no tomes más dosis y llama hoy [7][8]. Con la zopiclona puede pasar igual, pero no se deja de golpe: llama antes de la siguiente dosis [9].",
+      "fuente": 7,
+      "cita": "Some people who took zolpidem got out of bed and drove their cars, prepared and ate food, had sex, made phone calls, sleep-walked, or were involved in other activities while not fully awake. After they woke up, these people were unable to remember what they had done … Stop taking zolpidem and call your doctor right away if you find out that you have been driving or doing anything else unusual while you were sleeping"
+    },
+    {
+      "texto": "Tomas zolpidem o eszopiclona y caminaste, cocinaste, condujiste o hiciste otra cosa mientras dormías, aunque no lo recuerdes: no tomes más dosis y llama hoy [7][8]. Con la zopiclona puede pasar igual, pero no se deja de golpe: llama antes de la siguiente dosis [9].",
+      "fuente": 8,
+      "cita": "Some people who took eszopiclone got out of bed and drove their cars … unable to remember what they had done … Stop taking eszopiclone and call your doctor right away if you find out that you have been driving or doing any of the listed activities or anything else unusual while you were sleeping"
+    },
+    {
+      "texto": "Tomas zolpidem o eszopiclona y caminaste, cocinaste, condujiste o hiciste otra cosa mientras dormías, aunque no lo recuerdes: no tomes más dosis y llama hoy [7][8]. Con la zopiclona puede pasar igual, pero no se deja de golpe: llama antes de la siguiente dosis [9].",
+      "fuente": 9,
+      "cita": "Do not stop taking zopiclone suddenly because this can cause withdrawal symptoms … sleepwalking, or doing things while not fully awake, like eating, talking on the phone or driving … Call NHS 111 if: you're taking zopiclone and think you might be having serious side effects"
+    },
+    {
+      "texto": "Empezaste un antidepresivo o te subieron la dosis y te sientes peor: más ansiedad, mucha inquietud, irritabilidad o menos sueño. El riesgo de que aparezcan ideas de suicidio es mayor antes de los 24 años [4].",
+      "fuente": 4,
+      "cita": "This increase was found in children, teenagers, and young adults (less than 24 years of age). The risk may be more likely with the first few months of treatment and when the dose is increased. Call your doctor right away … new or worsening depression … new or worsening anxiety; difficulty falling asleep or staying asleep; aggressive behavior; irritability; acting without thinking; severe restlessness"
+    },
+    {
+      "texto": "Dejaste el antidepresivo de golpe y tienes mareo, náusea, hormigueo o cambios de ánimo. No lo suspendas sin hablar con quien te lo formuló [4].",
+      "fuente": 4,
+      "cita": "If you suddenly stop taking sertraline, you may experience withdrawal symptoms such as nausea, sweating, depression, mood changes … dizziness, headache, tiredness, seizures, ringing in the ears, numbness or tingling"
+    },
+    {
+      "texto": "Estás tomando más benzodiacepina de la formulada, o se te va a acabar. Puede crear dependencia y no se deja de golpe [3].",
+      "fuente": 3,
+      "cita": "Lorazepam may be habit forming. Do not take a larger dose, take it more often, or for a longer time than your doctor tells you to … Do not stop taking this medication or take fewer doses without talking to your doctor. Your doctor probably will decrease your lorazepam dose gradually"
+    },
+    {
+      "texto": "Sientes una desesperanza o un miedo que te supera, no puedes salir de la casa o no logras cuidarte [2].",
+      "fuente": 2,
+      "cita": "Feel hopeless, scared, or overwhelmed … Feel you cannot leave the house Are not able to care for yourself"
+    },
+    {
+      "texto": "Tomas un antidepresivo y te salen moretones o sangrados sin explicación [4].",
+      "fuente": 4,
+      "cita": "call your doctor immediately: seizures abnormal bleeding or bruising"
+    },
+    {
+      "texto": "Si ya te hiciste daño, o sientes que puedes hacerlo ya, llama al 123 o ve a urgencias [6]. Si piensas en hacerte daño, no esperes a la cita: llama ahora a la línea 106, gratis y a toda hora [1].",
+      "fuente": 6,
+      "cita": "If you have seriously harmed yourself – for example, by taking a drug overdose – or you feel that you may be about to harm yourself, call 999 for an ambulance or go straight to A&E"
+    },
+    {
+      "texto": "Si ya te hiciste daño, o sientes que puedes hacerlo ya, llama al 123 o ve a urgencias [6]. Si piensas en hacerte daño, no esperes a la cita: llama ahora a la línea 106, gratis y a toda hora [1].",
+      "fuente": 1,
+      "cita": "Es gratuita, confidencial y funciona 24/7"
+    }
+  ],
+  "discrepancias": [
+    "MedlinePlus pide ayuda de inmediato para toda su lista [2]. Tres señales quedaron en «llama hoy»: desesperanza o miedo que supera, no poder salir de la casa y no lograr cuidarse. Si traen ideas de hacerse daño, aplica la primera frase de urgencias. Karla decide si suben.",
+    "Fiebre con rigidez, convulsiones o alergia con sertralina: MedlinePlus dice llamar al médico de inmediato [4]. Se puso en urgencias porque, para los mismos síntomas con tramadol, la misma agencia dice urgencias (https://medlineplus.gov/druginfo/meds/a695011.html) y advierte que el síndrome serotoninérgico sin tratar puede causar la muerte (https://medlineplus.gov/ency/article/007272.htm).",
+    "Hacer cosas dormido: MedlinePlus dice suspender el zolpidem y la eszopiclona y llamar de inmediato [7][8]. El NHS dice llamar, y que la zopiclona no se suspende de golpe [9]. La página de MedlinePlus sobre la eszopiclona también advierte que dejarla de golpe da abstinencia, pero ante esta señal manda suspenderla. Se escribió lo que dice cada fuente."
+  ]
+}

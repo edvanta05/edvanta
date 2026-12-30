@@ -1,0 +1,169 @@
+{
+  "slug": "comunidad-piel-y-dermatologia",
+  "modulo": "src/data/comunidadesCuradas/piel-y-dermatologia.js",
+  "ruta": "/comunidades/piel-y-dermatologia",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/stevens-johnson-syndrome/"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/cellulitis/"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/necrotising-fasciitis/"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/atopic-eczema/"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2018,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a681043.html"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/melanoma-skin-cancer/symptoms/"
+    },
+    {
+      "id": 7,
+      "tipo": "guia",
+      "anio": 2025,
+      "organismo": "NICE",
+      "url": "https://www.nice.org.uk/guidance/cg57/chapter/recommendations"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Te sale un brote que se extiende por el cuerpo, o manchas redondas más oscuras en el centro, después de una infección o de empezar un medicamento [1].",
+      "fuente": 1,
+      "cita": "have a rash spreading across the body, or a circular rash that's darker in the middle and lighter around the outside, after having an infection or starting a new medicine"
+    },
+    {
+      "texto": "Te sale un brote y la piel duele, se ampolla o se pela, o tienes llagas o hinchazón en la boca, la garganta o los ojos. Es de urgencias aunque no hayas tomado ningún medicamento [1].",
+      "fuente": 1,
+      "cita": "have a rash and the skin is itchy or painful, red, swollen, blistered or peeling … have a swollen or sore mouth, face, lips, tongue, throat or eyes"
+    },
+    {
+      "texto": "La dermatitis se llena de ampollas o llagas dolorosas que se extienden rápido, vienen con fiebre o están cerca del ojo. Puede ser una infección por el virus del herpes [7].",
+      "fuente": 7,
+      "cita": "If eczema herpeticum involves the skin around the eyes, treat with systemic aciclovir and refer the child for same-day ophthalmological and dermatological advice … areas of rapidly worsening, painful eczema clustered blisters that look like early-stage cold sores punched-out erosions … possible fever, lethargy or distress"
+    },
+    {
+      "texto": "Se te hinchan la cara, los labios o la lengua, sientes apretada la garganta o el pecho, o te cuesta respirar o hablar [1].",
+      "fuente": 1,
+      "cita": "have tightness in the chest or throat are having trouble breathing or talking have a swollen or sore mouth, face, lips, tongue, throat or eyes"
+    },
+    {
+      "texto": "Una zona de la piel está caliente, hinchada y dolorosa, y además tienes fiebre o escalofríos, manchas moradas, el corazón o la respiración muy rápidos, mareo o confusión. También si la infección está en el ojo [2].",
+      "fuente": 2,
+      "cita": "You have cellulitis with: a very high temperature, or you feel hot, cold or shivery a fast heartbeat or fast breathing purple patches on your skin … feeling dizzy or faint confusion or disorientation … Cellulitis makes your skin painful, hot and swollen"
+    },
+    {
+      "texto": "Una zona de la piel está caliente, hinchada y dolorosa, y además tienes fiebre o escalofríos, manchas moradas, el corazón o la respiración muy rápidos, mareo o confusión. También si la infección está en el ojo [2].",
+      "fuente": 2,
+      "cita": "Cellulitis in your eye is very serious"
+    },
+    {
+      "texto": "Una herida o una zona hinchada duele mucho más de lo que parece, o le salen cerca ampollas o manchas negras, moradas o grises [3].",
+      "fuente": 3,
+      "cita": "you have a cut or wound, or red or swollen area of skin, that is much more painful than you would expect … you have black, purple or grey blotches or blisters near a cut or wound, or a red or swollen area of skin"
+    },
+    {
+      "texto": "Tomas isotretinoína y tienes dolor de cabeza con visión borrosa, náusea o vómito, dolor de estómago o de pecho, debilidad en un lado del cuerpo o una convulsión: no tomes más dosis. También si aparecen ideas de hacerte daño: llama a la línea 106 o, si hay peligro ahora, al 123 [5].",
+      "fuente": 5,
+      "cita": "stop taking isotretinoin and call your doctor or get emergency medical treatment immediately: headache blurred vision dizziness nausea vomiting seizures slow or difficult speech weakness or numbness of one part or side of the body stomach pain chest pain"
+    },
+    {
+      "texto": "Tomas isotretinoína y tienes dolor de cabeza con visión borrosa, náusea o vómito, dolor de estómago o de pecho, debilidad en un lado del cuerpo o una convulsión: no tomes más dosis. También si aparecen ideas de hacerte daño: llama a la línea 106 o, si hay peligro ahora, al 123 [5].",
+      "fuente": 5,
+      "cita": "You or your family should call your doctor right away if you experience any of the following symptoms … thinking about killing or hurting yourself, acting on dangerous thoughts"
+    },
+    {
+      "texto": "Ya tenías dermatitis y ahora tiene ampollas, costras, líquido o pus, duele, está caliente o empeora de golpe. Puede estar infectada [4]. Si tienes fiebre, o las ampollas o llagas se extienden rápido o están cerca del ojo, ve a urgencias [2][7].",
+      "fuente": 4,
+      "cita": "it's blistered, crusty, leaking fluid or has spots filled with pus it's painful, swollen or feels warm it suddenly gets worse or gets bigger you have a high temperature or feel generally unwell These can be signs that your eczema is infected"
+    },
+    {
+      "texto": "Ya tenías dermatitis y ahora tiene ampollas, costras, líquido o pus, duele, está caliente o empeora de golpe. Puede estar infectada [4]. Si tienes fiebre, o las ampollas o llagas se extienden rápido o están cerca del ojo, ve a urgencias [2][7].",
+      "fuente": 7,
+      "cita": "If eczema herpeticum involves the skin around the eyes … refer the child for same-day … areas of rapidly worsening, painful eczema clustered blisters that look like early-stage cold sores … possible fever, lethargy or distress"
+    },
+    {
+      "texto": "Una zona de la piel está caliente, hinchada y dolorosa, aunque no tengas fiebre. Tratarla pronto con antibióticos puede evitar que se complique [2].",
+      "fuente": 2,
+      "cita": "your skin is painful, hot and swollen Early treatment with antibiotics can stop cellulitis becoming more serious"
+    },
+    {
+      "texto": "Tomas isotretinoína y tienes un retraso, crees que estás en embarazo o tuviste relaciones sin la protección indicada: no tomes más dosis y llama. Puede causar pérdida del embarazo o daños graves al bebé [5].",
+      "fuente": 5,
+      "cita": "Stop taking isotretinoin and call your doctor right away if you think you are pregnant, you miss a menstrual period, or you have sex without using two forms of birth control … There is a high risk that isotretinoin will cause loss of the pregnancy, or will cause the baby to be born too early, to die shortly after birth, or to be born with birth defects"
+    },
+    {
+      "texto": "Tomas isotretinoína y tú o tu familia notan tristeza, llanto, irritabilidad, aislamiento o cambios en el sueño: no tomes más dosis y llama [5].",
+      "fuente": 5,
+      "cita": "those listed in the IMPORTANT WARNING or SPECIAL PRECAUTIONS sections, stop taking isotretinoin and call your doctor"
+    },
+    {
+      "texto": "Tomas isotretinoína y tú o tu familia notan tristeza, llanto, irritabilidad, aislamiento o cambios en el sueño: no tomes más dosis y llama [5].",
+      "fuente": 5,
+      "cita": "You or your family should call your doctor right away if you experience any of the following symptoms: anxiety,sadness, crying spells … difficulty falling asleep or staying asleep, irritability … withdrawing from friends or family"
+    },
+    {
+      "texto": "Tomas isotretinoína y la piel o los ojos se ponen amarillos, la orina sale oscura, o tienes debilidad en los músculos: no tomes más dosis y llama [5].",
+      "fuente": 5,
+      "cita": "stop taking isotretinoin and call your doctor or get emergency medical treatment immediately … yellowing of the skin or eyes dark colored urine back, bone, joint or muscle pain muscle weakness"
+    },
+    {
+      "texto": "No compartas cremas ni medicamentos; la isotretinoína, nunca [5]. Si te sale un brote que se extiende, se ampolla o se pela, ve a urgencias [1]. Si un lunar cambia de tamaño, forma o color, duele, pica, sangra o hace costra, pide una cita pronto: no es de urgencias, pero un melanoma que se encuentra temprano es más fácil de tratar [6].",
+      "fuente": 5,
+      "cita": "Do not share isotretinoin with anyone else, even someone who has the same symptoms that you have"
+    },
+    {
+      "texto": "No compartas cremas ni medicamentos; la isotretinoína, nunca [5]. Si te sale un brote que se extiende, se ampolla o se pela, ve a urgencias [1]. Si un lunar cambia de tamaño, forma o color, duele, pica, sangra o hace costra, pide una cita pronto: no es de urgencias, pero un melanoma que se encuentra temprano es más fácil de tratar [6].",
+      "fuente": 1,
+      "cita": "have a rash spreading across the body … have a rash and the skin is itchy or painful, red, swollen, blistered or peeling"
+    },
+    {
+      "texto": "No compartas cremas ni medicamentos; la isotretinoína, nunca [5]. Si te sale un brote que se extiende, se ampolla o se pela, ve a urgencias [1]. Si un lunar cambia de tamaño, forma o color, duele, pica, sangra o hace costra, pide una cita pronto: no es de urgencias, pero un melanoma que se encuentra temprano es más fácil de tratar [6].",
+      "fuente": 6,
+      "cita": "Non-urgent advice: See a GP if: you have a mole that's changed size, shape or colour you have a mole that's painful or itchy you have a mole that's inflamed, bleeding or crusty … Finding a melanoma as early as possible can mean it's easier to treat"
+    },
+    {
+      "texto": "Si tienes fiebre, o las ampollas o llagas se extienden rápido o están cerca del ojo, ve a urgencias [2][7]",
+      "fuente": 2,
+      "cita": "You have cellulitis with: a very high temperature, or you feel hot, cold or shivery"
+    }
+  ],
+  "discrepancias": [
+    "Dermatitis con posible herpes: NICE CG57 pide tratarla de inmediato y remitir el mismo día [7]; el NHS pide cita urgente si hay ampollas [4]. Se puso en urgencias porque el tratamiento no espera. La guía es para menores de 12 años, y aquí se aplicó también a adultos: Karla confirma.",
+    "Ampollas: el NHS manda a urgencias si hay un brote y la piel duele, se ampolla o se pela, con o sin medicamento [1], y pide atención el mismo día si una dermatitis atópica ya conocida tiene ampollas [4]. La lista las separa así: un brote que aparece y una dermatitis que ya estaba. Ninguna de las dos páginas habla de ampollas pequeñas y secas como algo sin importancia, así que no se escribió.",
+    "Lunar que cambia o sangra: la página lo daba como urgente. El NHS pide una cita no urgente con el médico general [6]. Se escribió «pide una cita pronto» porque la misma página dice que encontrarlo temprano ayuda.",
+    "Piel caliente e hinchada con fiebre: el NHS la manda a urgencias en la página de celulitis [2] y a cita urgente en la de dermatitis si la fiebre viene con el brote de eccema [4]. Se dejó como dice cada una: celulitis con fiebre en urgencias y dermatitis infectada el mismo día.",
+    "Ideas de hacerse daño con isotretinoína: MedlinePlus dice llamar al médico de inmediato [5]. Se puso en urgencias, como en las comunidades de salud mental.",
+    "La página de MedlinePlus sobre isotretinoína se revisó por última vez en 2018. Conviene compararla con la ficha del INVIMA.",
+    "Dermatitis infectada con fiebre: el NHS pide atención el mismo día en la dermatitis y urgencias en la celulitis con fiebre alta. Como en casa no es fácil distinguirlas, se puso urgencias. Karla decide.",
+    "Brote que duele o se ampolla, sin medicamento: el NHS lo manda a urgencias, y eso incluye casos como la culebrilla. Karla decide si se aclara."
+  ]
+}

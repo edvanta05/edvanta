@@ -12,6 +12,7 @@ import { pathToFileURL } from 'node:url';
 import { enLinea, esc } from './texto.mjs';
 import { imagenHtml } from './figuras.mjs';
 import { creditosHtml } from './ediciones.mjs';
+import { sinMarcas } from '../../../src/lib/enfermedades/texto.js';
 
 const SITIO = 'https://edvanta.co';
 const ORDEN = ['hipotiroidismo', 'hashimoto', 'levotiroxina', 'hipertiroidismo', 'nodulos-tiroideos', 'cancer-de-tiroides', 'vivir-sin-tiroides', 'salud-metabolica', 'nutricion-tiroidea'];
@@ -47,7 +48,7 @@ export function revisionDePaginas(paginas) {
  */
 export function libroDeTiroides({ paginas, imagenes, ctx }) {
   ctx.creditos = [];
-  const t = (s) => enLinea(sinDosis(s));
+  const t = (s) => enLinea(sinDosis(sinMarcas(s)));
   const lista = (items) => `<ul class="lista">${items.map((i) => `<li>${t(i)}</li>`).join('')}</ul>`;
   let nImg = 0;
   let nCap = 0;
