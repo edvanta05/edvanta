@@ -112,7 +112,11 @@ describe.each(LINEAS)('cursos de $categoria', ({ categoria, cursos: nCursos, uni
       `SELECT COUNT(*)::int AS rotos
          FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
         WHERE l.course_id = ANY($1)
-          AND ((b.type = 'video'  AND (b.data->>'videoId' IS NULL OR b.data->>'provider' IS NULL))
+          AND ((b.type = 'video'  AND b.data->>'source' IS DISTINCT FROM 'sitio'
+                AND (b.data->>'videoId' IS NULL OR b.data->>'provider' IS NULL))
+            -- El video propio de la clase (326): un MP4 del sitio, sin proveedor.
+            OR (b.type = 'video'  AND b.data->>'source' = 'sitio'
+                AND coalesce(b.data->>'url', '') !~ '^/videos/clases/[a-z0-9-]+/[a-z0-9-]+\\.mp4$')
             OR (b.type = 'enlace' AND (b.data->>'url' IS NULL OR b.data->>'title' IS NULL))
             OR (b.type = 'texto'  AND btrim(coalesce(b.data->>'html', '')) = ''))`,
       [ids],
@@ -124,6 +128,7 @@ describe.each(LINEAS)('cursos de $categoria', ({ categoria, cursos: nCursos, uni
       `SELECT COUNT(*)::int AS raros
          FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
         WHERE l.course_id = ANY($1) AND b.type IN ('enlace', 'video')
+          AND NOT (b.type = 'video' AND b.data->>'source' IS NOT DISTINCT FROM 'sitio')
           AND b.data->>'url' !~* '^https?://'`,
       [ids],
     )).rows;
