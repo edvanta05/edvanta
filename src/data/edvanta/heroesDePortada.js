@@ -4,10 +4,10 @@
 // en el celular (borde izquierdo y derecho de la foto chica).
 export const HEROES_DE_PORTADA = {
   "aseguramiento-calidad-farmaceutica": {
-    "fondo": "#e2f3f3",
+    "fondo": "#f5f9f9",
     "arriba": [
-      "#c6e9e6",
-      "#d4efee"
+      "#93afad",
+      "#d9e4e3"
     ]
   },
   "asuntos-regulatorios-colombia": {
@@ -25,10 +25,10 @@ export const HEROES_DE_PORTADA = {
     ]
   },
   "auditoria-calidad-farmaceutica": {
-    "fondo": "#d7d1ec",
+    "fondo": "#f9f8fd",
     "arriba": [
-      "#a096bb",
-      "#d0cae4"
+      "#b0abc8",
+      "#efedf7"
     ]
   },
   "autocuidado-tiroides": {
@@ -53,38 +53,38 @@ export const HEROES_DE_PORTADA = {
     ]
   },
   "bpe-preparaciones-magistrales": {
-    "fondo": "#ebe4f9",
+    "fondo": "#fbf7f5",
     "arriba": [
-      "#e0d5f6",
-      "#e7dff8"
+      "#eaccc0",
+      "#f9eae4"
     ]
   },
   "bpm-industria-farmaceutica": {
-    "fondo": "#d0d0ed",
+    "fondo": "#eef1fb",
     "arriba": [
-      "#abcce3",
-      "#c8d7eb"
+      "#d0d5ed",
+      "#eaedf8"
     ]
   },
   "buenas-practicas-documentacion": {
-    "fondo": "#daecef",
+    "fondo": "#f8faf9",
     "arriba": [
-      "#beddd4",
-      "#cee7e6"
+      "#cfe1d4",
+      "#ecf1ed"
     ]
   },
   "buenas-practicas-laboratorio": {
-    "fondo": "#d2f0ef",
+    "fondo": "#f7f6fc",
     "arriba": [
-      "#e0d3f4",
-      "#d8ecf4"
+      "#bdb5cf",
+      "#ece9f4"
     ]
   },
   "buenas-practicas-manufactura": {
-    "fondo": "#ece6fd",
+    "fondo": "#f4f1f9",
     "arriba": [
-      "#e0d1f7",
-      "#eae3fc"
+      "#e0dbea",
+      "#f1eef6"
     ]
   },
   "cannabis-medicinal": {
@@ -95,10 +95,10 @@ export const HEROES_DE_PORTADA = {
     ]
   },
   "central-mezclas-esteriles": {
-    "fondo": "#dae4fd",
+    "fondo": "#f8f8fd",
     "arriba": [
-      "#d0e6fc",
-      "#dce6fe"
+      "#b2b3cd",
+      "#e9eaf5"
     ]
   },
   "comunicacion-asertiva": {
@@ -109,10 +109,10 @@ export const HEROES_DE_PORTADA = {
     ]
   },
   "control-calidad-medicamentos": {
-    "fondo": "#dcf0f8",
+    "fondo": "#e7eff3",
     "arriba": [
-      "#c5e4f1",
-      "#d8eef8"
+      "#cddeeb",
+      "#e2ebef"
     ]
   },
   "dossiers-farmaceuticos": {
@@ -235,17 +235,17 @@ export const HEROES_DE_PORTADA = {
     ]
   },
   "gestion-calidad-farmaceutica": {
-    "fondo": "#e6f4eb",
+    "fondo": "#f9f9fb",
     "arriba": [
-      "#cfe6d5",
-      "#ddefe5"
+      "#a6bcad",
+      "#edf1f0"
     ]
   },
   "gestion-desviaciones-capa": {
-    "fondo": "#d5e7f2",
+    "fondo": "#f4f8f9",
     "arriba": [
-      "#b1dadc",
-      "#cde3ed"
+      "#bbd0d2",
+      "#e5eeee"
     ]
   },
   "gestion-documental-invima": {
@@ -256,10 +256,10 @@ export const HEROES_DE_PORTADA = {
     ]
   },
   "gestion-riesgos-calidad": {
-    "fondo": "#d9e7e3",
+    "fondo": "#f9fcfc",
     "arriba": [
-      "#afc9b5",
-      "#d6e3d8"
+      "#c2d4cf",
+      "#f1f8f6"
     ]
   },
   "homeopaticos": {
@@ -298,10 +298,10 @@ export const HEROES_DE_PORTADA = {
     ]
   },
   "manipulacion-alimentos": {
-    "fondo": "#d6cee7",
+    "fondo": "#fefdfb",
     "arriba": [
-      "#f2ceb6",
-      "#d5cae0"
+      "#e4cdbb",
+      "#fcf8f5"
     ]
   },
   "marketing-digital-farmaceutico": {
@@ -445,17 +445,17 @@ export const HEROES_DE_PORTADA = {
     ]
   },
   "validacion-metodos-analiticos": {
-    "fondo": "#c3d1f0",
+    "fondo": "#e7f1f8",
     "arriba": [
-      "#9ec1d9",
-      "#bed1e9"
+      "#85adc5",
+      "#d1e2ed"
     ]
   },
   "validaciones-calificaciones": {
-    "fondo": "#e1f2f7",
+    "fondo": "#f8fbfc",
     "arriba": [
-      "#cbefef",
-      "#d8f1f4"
+      "#a2c4c6",
+      "#ebf4f5"
     ]
   },
   "visita-bexaroteno": {
