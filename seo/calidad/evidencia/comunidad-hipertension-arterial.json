@@ -1,0 +1,175 @@
+{
+  "slug": "comunidad-hipertension-arterial",
+  "modulo": "src/data/comunidadesCuradas/hipertension-arterial.js",
+  "ruta": "/comunidades/hipertension-arterial",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "NHLBI (NIH)",
+      "url": "https://www.nhlbi.nih.gov/es/salud/presion-arterial-alta/sintomas"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "Organización Mundial de la Salud",
+      "url": "https://www.who.int/es/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2018,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/druginfo/meds/a695008-es.html"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/000846.htm"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "CDC",
+      "url": "https://www.cdc.gov/hearher/maternal-warning-signs/index.html"
+    },
+    {
+      "id": 6,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/druginfo/meds/a682864-es.html"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Tu presión está en 180/120 o más y además tienes dolor de cabeza intenso y repentino, falta de aire, dolor fuerte en el pecho, la espalda o el abdomen, adormecimiento, debilidad, cambios en la visión o dificultad para hablar: no esperes a repetir la toma [1]",
+      "fuente": 1,
+      "cita": "si tiene alguno de estos síntomas llame al 9-1-1: Dolor de cabeza intenso y repentino Dificultad para respirar Dolor súbito y fuerte en el abdomen, el pecho o la espalda Entumecimiento o debilidad Un cambio repentino de la visión Problemas para hablar No espere a ver si su presión baja espontáneamente"
+    },
+    {
+      "texto": "De repente: debilidad en la cara, un brazo o una pierna, confusión, dificultad para hablar, entender, ver o caminar, o un dolor de cabeza muy fuerte sin causa conocida [2]",
+      "fuente": 2,
+      "cita": "El síntoma más habitual de un accidente cerebrovascular es una debilidad repentina en la cara, el brazo o la pierna, a menudo en un lado del cuerpo … confusión, dificultad para hablar o comprender lo que se dice; problemas visuales en uno o ambos ojos; dificultad para caminar, mareos y/o pérdida del equilibrio o la coordinación; dolor de cabeza intenso de causa desconocida … deben buscar atención médica de inmediato"
+    },
+    {
+      "texto": "Dolor o presión en el centro del pecho, que puede pasar a los brazos, la mandíbula o la espalda, con o sin falta de aire, náuseas, sudor frío o desmayo [2]",
+      "fuente": 2,
+      "cita": "Los síntomas de un infarto de miocardio incluyen: dolor o molestias en el centro del pecho; y/o dolor o molestias en los brazos, el hombro izquierdo, los codos, la mandíbula o la espalda. Además, la persona puede experimentar dificultades para respirar o disnea, náuseas o vómitos, sensación de mareo o desmayo, sudores fríos y palidez … deben buscar atención médica de inmediato"
+    },
+    {
+      "texto": "Se te hinchan la cara, los labios, la lengua o la garganta mientras tomas losartán [3]",
+      "fuente": 3,
+      "cita": "llame a su médico inmediatamente: inflamación del rostro, la garganta, la lengua, los labios … ronquera dificultad para respirar o tragar"
+    },
+    {
+      "texto": "o enalapril: no tomes más dosis y pide ayuda ya, porque puede cerrarse el paso del aire [6]",
+      "fuente": 6,
+      "cita": "Puede producirse angioedema de la cara, extremidades, labios, lengua, glotis o laringe en cualquier momento … se debe suspender de inmediato la administración de enalapril … Si afecta a la lengua, la glotis o la laringe puede provocar obstrucción respiratoria"
+    },
+    {
+      "texto": "Es más grave si respiras con ruido, te ahogas o te desmayas [4]",
+      "fuente": 4,
+      "cita": "Vaya a la sala de emergencias o llame al número local de emergencias (como el 911) si presenta: Ruidos respiratorios anormales Dificultad respiratoria o sibilancias Desmayo"
+    },
+    {
+      "texto": "En el embarazo o hasta un año después del parto: dolor de cabeza que no se quita o empeora, luces o manchas en la vista, falta de aire, dolor de barriga fuerte o hinchazón extrema de la cara o las manos [5]",
+      "fuente": 5,
+      "cita": "Did you know some problems due to pregnancy can happen up to a year after delivery? … Seek medical care immediately if you experience any signs or symptoms that are listed below … Headache that won't go away or gets worse over time … You see flashes of light or bright spots … Extreme swelling of your hands or face … You feel short of breath suddenly or over time … Your belly pain starts suddenly and is severe, or gets worse over time"
+    },
+    {
+      "texto": "Tu presión está en 180/120 o más y no tienes los síntomas de la lista de urgencias: espera 5 minutos, mídela otra vez y, si sigue alta, llama hoy [1]",
+      "fuente": 1,
+      "cita": "Si su presión arterial es de 180/120 pero no tiene síntomas, espere 5 minutos y vuelva a tomársela. Si sigue alta, llame a su proveedor de atención médica"
+    },
+    {
+      "texto": "Quedaste en embarazo y tomas losartán o enalapril: no tomes más dosis y llama de inmediato, porque pueden hacerle un daño grave al bebé [3]",
+      "fuente": 3,
+      "cita": "Si queda embarazada mientras está tomando losartán, deje de tomarlo y llame a su médico de inmediato. El losartán puede causar la muerte o lesiones graves al feto cuando se toma en los últimos 6 meses del embarazo"
+    },
+    {
+      "texto": "Quedaste en embarazo y tomas losartán o enalapril: no tomes más dosis y llama de inmediato, porque pueden hacerle un daño grave al bebé [3][6]",
+      "fuente": 6,
+      "cita": "Cuando se confirme el embarazo, el tratamiento con los inhibidores de la ECA debe interrumpirse inmediatamente … durante el segundo y tercer trimestres del embarazo produce toxicidad para el feto humano"
+    },
+    {
+      "texto": "Tomas losartán y tienes vómito, diarrea o mareo, o estás bebiendo muy poco. Cualquiera basta: la presión puede bajar demasiado [3]",
+      "fuente": 3,
+      "cita": "debe saber que la diarrea, los vómitos, no beber suficiente líquido y sudar mucho pueden causar una disminución de la presión arterial, lo que puede causarle mareos y desmayos. Informe a su médico si tiene alguno de estos problemas"
+    },
+    {
+      "texto": "Se te acabó el medicamento o quieres dejarlo: no lo cortes por tu cuenta, aunque te sientas bien [3]",
+      "fuente": 3,
+      "cita": "No deje de tomar este medicamento sin consultarlo antes con su médico"
+    },
+    {
+      "texto": "El metoprolol, si se corta de golpe, puede causar problemas graves del corazón [7]",
+      "fuente": 7,
+      "cita": "Si interrumpe bruscamente el tratamiento con metoprolol puede experimentar problemas cardíacos graves"
+    },
+    {
+      "texto": "Dificultad para respirar [1]",
+      "fuente": 1,
+      "cita": "llame al 9-1-1: Dolor de cabeza intenso y repentino Dificultad para respirar"
+    },
+    {
+      "texto": "Debilidad o adormecimiento de la cara, un brazo o una pierna [2]",
+      "fuente": 2,
+      "cita": "debilidad repentina en la cara, el brazo o la pierna, a menudo en un lado del cuerpo. Otros síntomas incluyen la aparición súbita de: entumecimiento en la cara, el brazo o la pierna"
+    },
+    {
+      "texto": "Dificultad para hablar o ver [2]",
+      "fuente": 2,
+      "cita": "confusión, dificultad para hablar o comprender lo que se dice; problemas visuales en uno o ambos ojos"
+    },
+    {
+      "texto": "Dolor de cabeza intenso y repentino [1]",
+      "fuente": 1,
+      "cita": "llame al 9-1-1: Dolor de cabeza intenso y repentino"
+    },
+    {
+      "texto": "Desmayo o confusión [2]",
+      "fuente": 2,
+      "cita": "confusión, dificultad para hablar o comprender lo que se dice … desmayos o pérdida del conocimiento"
+    },
+    {
+      "texto": "Si marcaste uno o más, llama a la línea 123 o ve a urgencias ahora [2]",
+      "fuente": 2,
+      "cita": "Las personas que experimenten estos síntomas deben buscar atención médica de inmediato"
+    },
+    {
+      "texto": "No esperes a ver si la presión baja sola [1]",
+      "fuente": 1,
+      "cita": "No espere a ver si su presión baja espontáneamente"
+    },
+    {
+      "texto": "Dolor o presión en el pecho [2], o dolor fuerte en la espalda o el abdomen [1]",
+      "fuente": 2,
+      "cita": "dolor o molestias en el centro del pecho"
+    },
+    {
+      "texto": "Dolor o presión en el pecho [2], o dolor fuerte en la espalda o el abdomen [1]",
+      "fuente": 1,
+      "cita": "Dolor súbito y fuerte en el abdomen, el pecho o la espalda"
+    }
+  ],
+  "discrepancias": [
+    "Presión de 180/120 o más sin síntomas: el NHLBI pide repetirla a los 5 minutos y llamar al médico si sigue alta; NICE NG136 (https://www.nice.org.uk/guidance/ng136/chapter/Recommendations) pide estudios de daño en órganos lo antes posible, y valoración especializada el mismo día si hay síntomas graves. Se escribió «llamar hoy».",
+    "Presión de 180/120 o más con síntomas: la misma página del NHLBI dice «si la segunda medición también es alta y si tiene alguno de estos síntomas llame al 9-1-1». Los 5 minutos los pide para quien no tiene síntomas, y más abajo dice que no se espere a ver si la presión baja. Aquí se escribió «no esperes a repetir la toma», que es más protector que la frase de la segunda medición.",
+    "Hinchazón de la cara o la garganta: la ficha de enalapril pide suspenderlo de inmediato; MedlinePlus, con losartán, dice «llame a su médico inmediatamente», y la página de angioedema manda a urgencias si hay ruidos, dificultad para respirar o desmayo. Se puso toda en urgencias porque puede avanzar rápido. Es más protector que la cita de losartán.",
+    "La página de enalapril de MedlinePlus en español tiene un error de traducción en la advertencia de embarazo («mientras toma diltiazem»). Por eso se citó la ficha técnica."
+  ]
+}

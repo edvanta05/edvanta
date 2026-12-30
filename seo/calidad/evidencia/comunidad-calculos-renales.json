@@ -1,0 +1,190 @@
+{
+  "slug": "comunidad-calculos-renales",
+  "modulo": "src/data/comunidadesCuradas/calculos-renales.js",
+  "ruta": "/comunidades/calculos-renales",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "guia",
+      "anio": 2026,
+      "organismo": "EAU",
+      "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2017,
+      "organismo": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/symptoms-causes"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/000458.htm"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/kidney-stones/"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2023,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/abdominal-aortic-aneurysm/"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a698012.html"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Tienes dolor de cálculo y además fiebre, escalofríos o frío intenso [4]. Una infección con el riñón tapado es una emergencia [1].",
+      "fuente": 4,
+      "cita": "you have a high temperature, or you feel hot, cold or shivery"
+    },
+    {
+      "texto": "Tienes dolor de cálculo y además fiebre, escalofríos o frío intenso [4]. Una infección con el riñón tapado es una emergencia [1].",
+      "fuente": 1,
+      "cita": "The obstructed kidney with all signs of urinary tract infection (UTI) and/or anuria is a urological emergency."
+    },
+    {
+      "texto": "No orinas nada [1], o quieres orinar y sale muy poco [2].",
+      "fuente": 1,
+      "cita": "The obstructed kidney with all signs of urinary tract infection (UTI) and/or anuria is a urological emergency."
+    },
+    {
+      "texto": "No orinas nada [1], o quieres orinar y sale muy poco [2].",
+      "fuente": 2,
+      "cita": "inability to urinate or can only urinate a small amount"
+    },
+    {
+      "texto": "El dolor es muy fuerte [4], no cede con el medicamento que te indicaron [1] o viene con vómito, sobre todo si no logras retener líquidos [2].",
+      "fuente": 2,
+      "cita": "See a health care professional right away if you have any of these symptoms. … Along with pain, you may have nausea vomiting"
+    },
+    {
+      "texto": "El dolor es muy fuerte [4], no cede con el medicamento que te indicaron [1] o viene con vómito, sobre todo si no logras retener líquidos [2].",
+      "fuente": 4,
+      "cita": "You think you have kidney stones and: you're in severe pain"
+    },
+    {
+      "texto": "El dolor es muy fuerte [4], no cede con el medicamento que te indicaron [1] o viene con vómito, sobre todo si no logras retener líquidos [2].",
+      "fuente": 1,
+      "cita": "Offer renal decompression or ureteroscopic stone removal in case of analgesia-refractory colic pain."
+    },
+    {
+      "texto": "Después de tomar tamsulosina se te hincha la cara o la garganta, te cuesta respirar o tienes una erección dolorosa que dura horas [6].",
+      "fuente": 6,
+      "cita": "call your doctor immediately: painful erection of the penis that lasts for hours rash, itching, hives, difficulty breathing or shortness of breath swelling of the eyes, face, tongue, lips, throat"
+    },
+    {
+      "texto": "Tienes dolor de cálculo y un solo riñón, o estás embarazada [1].",
+      "fuente": 1,
+      "cita": "Immediate imaging is indicated with pyrexia or a solitary kidney, and when diagnosis is uncertain."
+    },
+    {
+      "texto": "Tienes dolor de cálculo y un solo riñón, o estás embarazada [1].",
+      "fuente": 1,
+      "cita": "Clinical management of a pregnant patient with urolithiasis is complex and demands close collaboration between the patient, radiologist, obstetrician and urologist … Patients with urolithiasis may be at increased risk of developing adverse maternal or neonatal outcomes"
+    },
+    {
+      "texto": "Un dolor repentino y muy fuerte en el abdomen o la espalda, con palidez, desmayo o dificultad para respirar, puede ser otra cosa: la rotura de la aorta, la arteria principal que lleva la sangre del corazón al abdomen [5].",
+      "fuente": 5,
+      "cita": "An abdominal aortic aneurysm happens when the main artery that carries blood from the heart to the tummy (the aorta) becomes weakened."
+    },
+    {
+      "texto": "Un dolor repentino y muy fuerte en el abdomen o la espalda, con palidez, desmayo o dificultad para respirar, puede ser otra cosa: la rotura de la aorta, la arteria principal que lleva la sangre del corazón al abdomen [5].",
+      "fuente": 5,
+      "cita": "have sudden, severe pain in your tummy or back are struggling to breathe or have stopped breathing have pale or grey skin … lose consciousness These could be signs of an abdominal aortic aneurysm bursting (rupturing)."
+    },
+    {
+      "texto": "La orina sale rosada, roja o marrón, turbia o con mal olor [2].",
+      "fuente": 2,
+      "cita": "pink, red, or brown blood in your urine, also called hematuria a constant need to urinate pain while urinating inability to urinate or can only urinate a small amount cloudy or bad-smelling urine"
+    },
+    {
+      "texto": "Te arde al orinar [3] o tienes ganas de orinar todo el tiempo [2].",
+      "fuente": 3,
+      "cita": "Urine that smells bad or looks cloudy A burning feeling when you urinate"
+    },
+    {
+      "texto": "Te arde al orinar [3] o tienes ganas de orinar todo el tiempo [2].",
+      "fuente": 2,
+      "cita": "a constant need to urinate pain while urinating"
+    },
+    {
+      "texto": "Tienes un dolor agudo en la espalda, el costado, la parte baja del abdomen o la ingle, aunque vaya y venga [2].",
+      "fuente": 2,
+      "cita": "sharp pains in your back, side, lower abdomen, or groin … Your pain may last for a short or long time or may come and go in waves."
+    },
+    {
+      "texto": "Te dijeron que un cálculo tapaba el paso de la orina y el dolor se quitó, pero nadie confirmó que salió. Estar sin dolor no lo confirma [3].",
+      "fuente": 3,
+      "cita": "If you have been diagnosed with blockage from a stone, passage must be confirmed either by capture in a strainer during urination or by follow-up x-ray. Being pain free does not confirm that the stone has passed."
+    },
+    {
+      "texto": "Fiebre o escalofríos con dolor de costado [4].",
+      "fuente": 4,
+      "cita": "you're in severe pain you have a high temperature, or you feel hot, cold or shivery"
+    },
+    {
+      "texto": "Vómito con el dolor, sobre todo si no te deja beber [2].",
+      "fuente": 2,
+      "cita": "Along with pain, you may have nausea vomiting"
+    },
+    {
+      "texto": "No orinas nada [1], o sale muy poca orina [2].",
+      "fuente": 1,
+      "cita": "The obstructed kidney with all signs of urinary tract infection (UTI) and/or anuria is a urological emergency."
+    },
+    {
+      "texto": "No orinas nada [1], o sale muy poca orina [2].",
+      "fuente": 2,
+      "cita": "inability to urinate or can only urinate a small amount"
+    },
+    {
+      "texto": "Dolor que no cede con el tratamiento indicado [1].",
+      "fuente": 1,
+      "cita": "Offer renal decompression or ureteroscopic stone removal in case of analgesia-refractory colic pain."
+    },
+    {
+      "texto": "Embarazo con dolor de cálculo [1].",
+      "fuente": 1,
+      "cita": "Clinical management of a pregnant patient with urolithiasis is complex and demands close collaboration between the patient, radiologist, obstetrician and urologist"
+    },
+    {
+      "texto": "Un solo riñón o insuficiencia renal [1].",
+      "fuente": 1,
+      "cita": "Immediate imaging is indicated with pyrexia or a solitary kidney, and when diagnosis is uncertain."
+    },
+    {
+      "texto": "Un solo riñón o insuficiencia renal [1].",
+      "fuente": 1,
+      "cita": "Indications for removal of ureteral stones are [191,408,410]: stones with a low likelihood of spontaneous passage; persistent pain despite adequate analgesic medication; persistent obstruction; and renal insufficiency (renal failure, bilateral obstruction, or single kidney)"
+    },
+    {
+      "texto": "Si marcaste alguno de los cuatro primeros, ve a urgencias o llama a la línea 123. Con los dos últimos, ve también si tienes dolor. Cuando hay infección y el riñón está tapado, muchas veces hay que drenarlo con urgencia y empezar antibióticos de inmediato [1].",
+      "fuente": 1,
+      "cita": "Urgent decompression is often necessary to prevent further complications in infected hydronephrosis secondary to stone-induced, unilateral or bilateral, renal obstruction. … antibiotics should be initiated immediately"
+    }
+  ],
+  "discrepancias": [
+    "Fiebre y dolor muy fuerte: el NHS pide una cita urgente el mismo día. La guía europea llama emergencia al riñón tapado con infección o sin orina. Se escribió lo más estricto.",
+    "Embarazo: la guía europea habla de manejo complejo y de más riesgo para la madre y el bebé, pero no dice «ir a urgencias». Se puso ahí por prudencia, igual que en el test publicado.",
+    "Un solo riñón: la guía pide una imagen inmediata. La página lo traduce como ir a urgencias si hay dolor.",
+    "La rotura de la aorta no es una complicación del cálculo. Se incluyó porque sus señales se pueden confundir con un cólico; que se parezcan es criterio clínico y no lo dice la fuente [5], que solo describe las señales. Karla decide si se queda.",
+    "Tamsulosina: MedlinePlus dice llamar al médico de inmediato y no dice suspenderla. Se llevó a urgencias por prudencia.",
+    "Insuficiencia renal: la guía europea la nombra como motivo para retirar el cálculo, no como urgencia. Aquí solo pesa si además hay dolor."
+  ]
+}

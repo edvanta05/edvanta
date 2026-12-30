@@ -1,0 +1,183 @@
+{
+  "slug": "comunidad-tiroides",
+  "modulo": "src/data/comunidadesCuradas/tiroides.js",
+  "ruta": "/comunidades/tiroides",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "American Thyroid Association",
+      "url": "https://www.thyroid.org/hyperthyroidism/"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/000358.htm"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/000353.htm"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2019,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "American Thyroid Association",
+      "url": "https://www.thyroid.org/post-operative-expectations/"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/000356.htm"
+    },
+    {
+      "id": 7,
+      "tipo": "ficha-tecnica",
+      "anio": 2020,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/84928/FT_84928.html"
+    },
+    {
+      "id": 8,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/000385.htm"
+    },
+    {
+      "id": 9,
+      "tipo": "guia",
+      "anio": 2022,
+      "organismo": "ATA y ETA",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9807259/"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Fiebre o dolor de garganta fuerte mientras tomas metimazol o propiltiouracilo: no tomes más dosis hasta que un médico lo autorice, y pide un examen de sangre (hemograma) de inmediato [1]",
+      "fuente": 1,
+      "cita": "If you develop a fever or severe sore throat while taking this medication, you should seek medical care immediately to get a complete blood count (CBC) checked and not take any more doses of the medication until you are cleared by your doctor to restart the medication"
+    },
+    {
+      "texto": "Dolor fuerte en la boca del estómago que no se quita, mientras tomas metimazol: no tomes más dosis y busca atención; puede ser una pancreatitis [7]",
+      "fuente": 7,
+      "cita": "Existen notificaciones poscomercialización de pancreatitis aguda en pacientes tratados con tiamazol o su profármaco carbimazol. En caso de pancreatitis aguda, se debe interrumpir de forma inmediata la administración de tiamazol"
+    },
+    {
+      "texto": "Si tienes hipertiroidismo: latidos rápidos e irregulares o mareo fuerte, aunque no tengas fiebre [6]",
+      "fuente": 6,
+      "cita": "Acuda a la sala de emergencias o llame al 911 o al número local de emergencias si presenta: Cambio en el estado de conciencia Mareo Latidos cardíacos rápidos e irregulares"
+    },
+    {
+      "texto": "También fiebre, confusión o mucho sueño, o falta de aire que empieza de repente [2]",
+      "fuente": 2,
+      "cita": "Acuda a la sala de emergencias o llame al 911 o al número local de emergencias si tiene síntomas de hipertiroidismo con: Disminución del estado de conciencia Fiebre Latidos cardíacos irregulares y rápidos Dificultad respiratoria repentina"
+    },
+    {
+      "texto": "Si tienes hipotiroidismo grave o llevas tiempo sin tomar la levotiroxina: cuerpo frío, respiración lenta, confusión, o la persona no responde cuando le hablan [3]",
+      "fuente": 3,
+      "cita": "También es comúnmente causada por no tomar de manera consiste o correcta una hormona tiroidea recetada. La crisis mixedematosa es una emergencia médica que se debe tratar en el hospital … Temperatura por debajo de la temperatura corporal normal Disminución de la respiración … Falta de reacción o respuesta Cambios en el estado de ánimo y la conciencia"
+    },
+    {
+      "texto": "Si tomas levotiroxina: dolor en el pecho, latidos acelerados o irregulares, ronchas, hinchazón o dificultad para respirar. Cualquiera basta [4]",
+      "fuente": 4,
+      "cita": "dolor de pecho, ritmo cardíaco o pulso acelerado o irregular … llame a su médico inmediatamente y busque tratamiento médico de emergencia. dificultad para respirar, sibilancia, urticaria, picazón, erupción cutánea, enrojecimiento, dolor de estómago, náuseas o hinchazón de las manos, pies, tobillos"
+    },
+    {
+      "texto": "Después de una cirugía de tiroides: el cuello se hincha o te aprieta de golpe, o te cuesta respirar o tragar. Cualquiera basta [5]",
+      "fuente": 5,
+      "cita": "rapid, sudden swelling of the neck that feels tight and affects your ability to breath and swallow is an emergency and requires immediate medical attention"
+    },
+    {
+      "texto": "Después de una cirugía de tiroides: una convulsión, espasmos en los músculos o dificultad para respirar; el calcio muy bajo puede causarlos [8]",
+      "fuente": 8,
+      "cita": "Espasmos musculares llamados tetania (que pueden afectar la laringe y causar dificultad para respirar) … Convulsiones … Las convulsiones y los problemas respiratorios son situaciones de emergencia. Llame al 911 o al número local de emergencias inmediatamente"
+    },
+    {
+      "texto": "Si tienes enfermedad de Graves: empiezas a perder visión [2]",
+      "fuente": 2,
+      "cita": "También se pueden presentar síntomas severos como reducción de la visión y daño a la cornea"
+    },
+    {
+      "texto": "Si tienes enfermedad de Graves: empiezas a perder visión [2][9]",
+      "fuente": 9,
+      "cita": "Urgent referral is required when sight-threatening TED is suspected or confirmed"
+    },
+    {
+      "texto": "Piel u ojos amarillos, orina oscura o picazón mientras tomas metimazol o propiltiouracilo: no tomes otra dosis sin hablar antes con tu médico [1]",
+      "fuente": 1,
+      "cita": "if you notice yellowing of your eyes or skin, itching, or dark urine you should contact your doctor immediately as you may need to stop the medication"
+    },
+    {
+      "texto": "Después de una cirugía de tiroides: hormigueo o adormecimiento alrededor de la boca o en los dedos [5]",
+      "fuente": 5,
+      "cita": "Signs of low calcium include numbness and tingling around the mouth or in the fingertips/fingers/hands … If you experience any of these symptoms, you should contact your surgeon's office"
+    },
+    {
+      "texto": "o calambres [8]",
+      "fuente": 8,
+      "cita": "Hormigueo en los labios, dedos de las manos y de los pies (frecuente) Calambres musculares (frecuentes) … Comuníquese con su proveedor si presenta cualquier síntoma de hipoparatiroidismo"
+    },
+    {
+      "texto": "Quedaste en embarazo y tomas levotiroxina [4]",
+      "fuente": 4,
+      "cita": "Llame a su médico si queda embarazada mientras toma levotiroxina"
+    },
+    {
+      "texto": "metimazol o propiltiouracilo: llama de inmediato [1]",
+      "fuente": 1,
+      "cita": "Extra precautions are needed if these medications are used in pregnancy. If you find out you are pregnant, you should contact your doctor immediately. A change in medications is sometimes necessary"
+    },
+    {
+      "texto": "y no dejes el medicamento por tu cuenta [4]",
+      "fuente": 4,
+      "cita": "No deje de tomar la levotiroxina sin consultarlo antes con su médico"
+    },
+    {
+      "texto": "y no dejes el medicamento por tu cuenta [4][7]",
+      "fuente": 7,
+      "cita": "El hipertiroidismo en mujeres embarazadas se debe tratar de forma adecuada para prevenir complicaciones"
+    },
+    {
+      "texto": "La excepción es si tienes fiebre, dolor de garganta fuerte o la piel amarilla con metimazol o propiltiouracilo: ahí no tomes otra dosis hasta que un médico te diga [1]",
+      "fuente": 1,
+      "cita": "if you notice yellowing of your eyes or skin, itching, or dark urine you should contact your doctor immediately as you may need to stop the medication … If you develop a fever or severe sore throat while taking this medication, you should seek medical care immediately to get a complete blood count (CBC) checked and not take any more doses"
+    },
+    {
+      "texto": "Temblor que no controlas, nerviosismo, insomnio o mucho sudor mientras tomas levotiroxina [4]",
+      "fuente": 4,
+      "cita": "Informe a su médico si presenta alguno de los siguientes síntomas mientras toma levotiroxina … temblor incontrolable de una parte del cuerpo, nerviosismo, ansiedad, irritabilidad, dificultad para quedarse dormido o quedarse dormido, falta de aliento o sudoración excesiva"
+    },
+    {
+      "texto": "Si tienes enfermedad de Graves: ves doble, o los ojos te duelen o se irritan más que antes [2]",
+      "fuente": 2,
+      "cita": "Los globos oculares pueden parecer sobresalidos y pueden doler. Puede sentir picazón en los ojos, que están irritados o llorosos más frecuentemente. Puede presentarse visión doble … Comuníquese con su proveedor si tiene síntomas de la enfermedad de Graves o si los problemas oculares o los síntomas generales empeoran"
+    }
+  ],
+  "discrepancias": [
+    "Pérdida de visión en la enfermedad de Graves: MedlinePlus la llama síntoma severo, pero solo pide comunicarse con el médico si los ojos empeoran; la guía ATA/ETA 2022 pide remisión urgente cuando la visión está en riesgo. Se escribió urgencias.",
+    "Dolor en el pecho con hipotiroidismo tratado: la página de hipotiroidismo de MedlinePlus dice «llame a su proveedor»; la de levotiroxina, «busque tratamiento médico de emergencia». Se escribió urgencias.",
+    "Dolor fuerte de estómago con metimazol: la ficha técnica dice que, si hay pancreatitis, el medicamento se interrumpe de inmediato, pero no describe el dolor ni dice adónde ir. Se escribió urgencias, igual que en la página curada de hipertiroidismo.",
+    "Espasmos musculares después de la cirugía: la ATA pide llamar al cirujano; MedlinePlus trata como emergencia las convulsiones y los problemas para respirar. Los espasmos se pusieron en urgencias porque pueden cerrar la garganta; el hormigueo y los calambres, en «hoy».",
+    "Hinchazón del cuello después de la cirugía: la ATA describe como emergencia una hinchazón rápida que aprieta y dificulta respirar y tragar, todo junto. Aquí basta una de las tres cosas. Es un criterio más protector que la cita.",
+    "Ronchas o hinchazón con levotiroxina: MedlinePlus las lista junto a la dificultad para respirar, sin exigir que vayan juntas. Por eso cualquiera basta.",
+    "Embarazo con metimazol o propiltiouracilo: MedlinePlus dice que el metimazol no debe usarse en el embarazo (https://medlineplus.gov/spanish/druginfo/meds/a682464-es.html); la ATA pide llamar de inmediato porque a veces se cambia el medicamento, y la ficha técnica pide tratar bien el hipertiroidismo. Ninguna de las dos últimas dice «no lo dejes por tu cuenta» con esas palabras: es una deducción. Karla decide.",
+    "Mareo con hipertiroidismo: MedlinePlus manda a urgencias por «mareo», sin decir cuánto. Se escribió «mareo fuerte», como en la página de hipertiroidismo, para no mandar a urgencias por un mareo leve. Karla decide."
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "slug": "comunidad-enfermedad-renal-cronica",
+  "modulo": "src/data/comunidadesCuradas/enfermedad-renal-cronica.js",
+  "ruta": "/comunidades/enfermedad-renal-cronica",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/000140.htm"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/001179.htm"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/000501.htm"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000706.htm"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2018,
+      "organismo": "NIDDK (NIH)",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/peritoneal-dialysis"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "National Kidney Foundation",
+      "url": "https://www.kidney.org/kidney-topics/hemodialysis"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000114.htm"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Te cuesta respirar estando quieto, sientes que te ahogas o no puedes acostarte por la falta de aire [1]",
+      "fuente": 1,
+      "cita": "Dificultad para respirar al acostarse (ortopnea) Sensación de \"falta de aire\" o \"asfixia\" … Acuda a la sala de urgencias o llame al 911 o al número local de emergencias si tiene problemas para respirar"
+    },
+    {
+      "texto": "Debilidad marcada [6]",
+      "fuente": 6,
+      "cita": "Fainting or severe weakness"
+    },
+    {
+      "texto": "dolor en el pecho, palpitaciones, pulso muy lento o desmayo: pueden ser señales de potasio muy alto en la sangre [2]",
+      "fuente": 2,
+      "cita": "Dolor de tórax Dificultad respiratoria Náuseas o vómitos Palpitaciones (latidos cardíacos irregulares o anormales) Pulso lento, débil o irregular Desmayo repentino, cuando las palpitaciones son muy lentas o incluso se detienen … Contacte a su proveedor de inmediato si está vomitando, tiene palpitaciones, debilidad o dificultad para respirar"
+    },
+    {
+      "texto": "Confusión o mucho sueño que no es normal en ti [4]",
+      "fuente": 4,
+      "cita": "comuníquese con su proveedor si alguno de los siguientes síntomas son graves o duran más de 2 días … Somnolencia, confusión, o problemas de concentración"
+    },
+    {
+      "texto": "cambios raros en el comportamiento, convulsiones, o dejas de orinar por completo, si no estás en diálisis [3]",
+      "fuente": 3,
+      "cita": "Los síntomas de la insuficiencia renal aguda pueden incluir cualquiera de los siguientes … Cambios en el estado mental o en el estado de ánimo … Convulsiones Dificultad para respirar … suspensión completa de la micción"
+    },
+    {
+      "texto": "Si estás en hemodiálisis: la fístula o el catéter sangra y no para, tienes fiebre o escalofríos, dolor en el pecho, te falta el aire o te desmayas [6]",
+      "fuente": 6,
+      "cita": "Call your dialysis center, doctor, or emergency services right away if you have: Chest pain Trouble breathing Fainting or severe weakness Fever or chills Bleeding that will not stop"
+    },
+    {
+      "texto": "Si estás en diálisis peritoneal: dolor de barriga, fiebre, vómito, el líquido que sale se ve turbio, o la salida del catéter está roja, hinchada, adolorida o con pus [5]",
+      "fuente": 5,
+      "cita": "Seek immediate care if you have signs of infection Signs of an exit site infection include redness, pus, swelling or bulging, and tenderness or pain at the exit site … Peritonitis may cause pain in the abdomen fever nausea or vomiting redness or pain around your catheter unusual color or cloudiness in used dialysis solution"
+    },
+    {
+      "texto": "Orinas mucho menos de lo normal, tienes hinchazón nueva en las piernas, los tobillos o los pies, o sangre en la orina o en las heces [3]",
+      "fuente": 3,
+      "cita": "Heces con sangre Orina con sangre … Hinchazón por retención de líquidos en el cuerpo (puede presentarse en las piernas, los tobillos y los pies) … Comuníquese con su proveedor si su cantidad de orina disminuye o se detiene o si tiene otros síntomas de insuficiencia renal aguda"
+    },
+    {
+      "texto": "Necesitas más almohadas que antes para dormir, o te despierta la falta de aire [7]",
+      "fuente": 7,
+      "cita": "Usted necesita sentarse o usar más almohadas en la noche debido a que tiene dificultad para respirar cuando está acostado. Usted se despierta 1 o 2 horas después de haberse dormido debido a la dificultad para respirar"
+    },
+    {
+      "texto": "Vómito que no para o no te deja comer ni beber [2]",
+      "fuente": 2,
+      "cita": "Contacte a su proveedor de inmediato si está vomitando"
+    },
+    {
+      "texto": "También sueño durante el día o dificultad para concentrarte que ya dura más de 2 días [4]",
+      "fuente": 4,
+      "cita": "comuníquese con su proveedor si alguno de los siguientes síntomas son graves o duran más de 2 días … Somnolencia, confusión, o problemas de concentración"
+    },
+    {
+      "texto": "Si estás en hemodiálisis: el sitio de la fístula o el catéter está rojo, caliente, hinchado o con pus, la mano de ese lado se pone fría, dormida o débil [4]",
+      "fuente": 4,
+      "cita": "Signos de infección, como enrojecimiento, hinchazón, sensibilidad, dolor, calor o pus alrededor del sitio … Su mano se pone fría, insensible o débil"
+    },
+    {
+      "texto": "o la fístula ya no vibra como siempre [6]",
+      "fuente": 6,
+      "cita": "A fistula or graft that stops buzzing or vibrating like usual"
+    },
+    {
+      "texto": "Faltaste a una sesión de hemodiálisis o no vas a poder llegar: llama lo antes posible, porque se acumulan líquido y potasio [6]",
+      "fuente": 6,
+      "cita": "Missing even one treatment can allow fluid, potassium, acid, and waste to build up. This can be dangerous. Call your dialysis center as soon as possible if you cannot make a treatment"
+    },
+    {
+      "texto": "Menos orina de lo habitual [3]",
+      "fuente": 3,
+      "cita": "Comuníquese con su proveedor si su cantidad de orina disminuye o se detiene"
+    },
+    {
+      "texto": "Hinchazón nueva en las piernas, los tobillos o los pies [3]",
+      "fuente": 3,
+      "cita": "Hinchazón por retención de líquidos en el cuerpo (puede presentarse en las piernas, los tobillos y los pies)"
+    },
+    {
+      "texto": "Falta de aire en reposo o que no te deja acostarte [1]",
+      "fuente": 1,
+      "cita": "Dificultad para respirar al acostarse (ortopnea) Sensación de \"falta de aire\" o \"asfixia\" … Acuda a la sala de urgencias o llame al 911 o al número local de emergencias si tiene problemas para respirar"
+    },
+    {
+      "texto": "Vómito que no para o no te deja comer ni beber [2]",
+      "fuente": 2,
+      "cita": "Contacte a su proveedor de inmediato si está vomitando"
+    },
+    {
+      "texto": "Confusión, mucho sueño que no es normal en ti [4]",
+      "fuente": 4,
+      "cita": "comuníquese con su proveedor si alguno de los siguientes síntomas son graves o duran más de 2 días … Somnolencia, confusión, o problemas de concentración"
+    },
+    {
+      "texto": "o debilidad marcada [6]",
+      "fuente": 6,
+      "cita": "Fainting or severe weakness"
+    },
+    {
+      "texto": "Dolor en el pecho, palpitaciones o desmayo [2]",
+      "fuente": 2,
+      "cita": "Dolor de tórax Dificultad respiratoria Náuseas o vómitos Palpitaciones (latidos cardíacos irregulares o anormales) Pulso lento, débil o irregular Desmayo repentino"
+    },
+    {
+      "texto": "Si marcaste falta de aire, confusión, mucho sueño, debilidad marcada, dolor en el pecho, palpitaciones o desmayo, llama a la línea 123 o ve a urgencias ahora [1]",
+      "fuente": 1,
+      "cita": "Acuda a la sala de urgencias o llame al 911 o al número local de emergencias si tiene problemas para respirar"
+    },
+    {
+      "texto": "Con las otras señales, llama hoy a tu equipo [3]",
+      "fuente": 3,
+      "cita": "Comuníquese con su proveedor si su cantidad de orina disminuye o se detiene o si tiene otros síntomas de insuficiencia renal aguda"
+    },
+    {
+      "texto": "No aumentes ni suspendas medicamentos por tu cuenta [2]",
+      "fuente": 2,
+      "cita": "No suspenda ni comience a tomar medicamentos sin hablar primero con su proveedor"
+    },
+    {
+      "texto": "No aumentes ni suspendas medicamentos por tu cuenta [2][7]",
+      "fuente": 7,
+      "cita": "Hable con su proveedor antes de cambiar la manera como toma sus medicamentos"
+    }
+  ],
+  "discrepancias": [
+    "Potasio alto (dolor en el pecho, palpitaciones, desmayo): MedlinePlus dice «contacte a su proveedor de inmediato», no urgencias. Se puso en urgencias porque puede parar el corazón. Es un criterio más protector que la cita: Karla decide.",
+    "Confusión y convulsiones: la página de insuficiencia renal aguda las lista como síntomas y pide comunicarse con el proveedor; se pusieron en urgencias por el mismo criterio.",
+    "Fístula o catéter que sangra y fiebre en hemodiálisis: la National Kidney Foundation dice llamar de inmediato al centro de diálisis, al médico o a emergencias; MedlinePlus, comunicarse con el proveedor. Se escribió urgencias.",
+    "Dejar de orinar por completo: MedlinePlus dice «comuníquese con su proveedor». Se puso en urgencias; es más protector que la cita. Orinar mucho menos quedó en «hoy».",
+    "Somnolencia y confusión: MedlinePlus, en la hoja de diálisis, pide comunicarse con el proveedor si son graves o duran más de 2 días. Se escribió urgencias si no es normal en la persona y «hoy» si es leve y ya dura más de 2 días. Es más protector que la cita.",
+    "Debilidad marcada: la frase de la National Kidney Foundation («desmayo o debilidad intensa») es para personas en hemodiálisis y dice llamar al centro, al médico o a emergencias; la página de potasio alto dice «contacte a su proveedor de inmediato». Se puso en urgencias para todas las personas con enfermedad renal.",
+    "Necesitar más almohadas: la fuente es la hoja de alta de insuficiencia cardíaca, porque el exceso de líquido da la misma señal. Quedó igual en las dos comunidades.",
+    "«No aumentes ni suspendas»: la página de potasio alto dice «no suspenda ni comience»; «aumentar» se apoya en «hable con su proveedor antes de cambiar la manera como toma sus medicamentos», de la hoja de insuficiencia cardíaca.",
+    "Infección en la salida del catéter peritoneal: el NIDDK pide atención inmediata; se escribió urgencias."
+  ]
+}

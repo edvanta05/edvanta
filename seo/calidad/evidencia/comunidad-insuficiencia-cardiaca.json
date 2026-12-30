@@ -1,0 +1,242 @@
+{
+  "slug": "comunidad-insuficiencia-cardiaca",
+  "modulo": "src/data/comunidadesCuradas/insuficiencia-cardiaca.js",
+  "ruta": "/comunidades/insuficiencia-cardiaca",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/000140.htm"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/000158.htm"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/druginfo/meds/a682858-es.html"
+    },
+    {
+      "id": 4,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/1151058001/FT_1151058001.html"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000114.htm"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2018,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/druginfo/meds/a682627-es.html"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "Organización Mundial de la Salud",
+      "url": "https://www.who.int/es/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
+    },
+    {
+      "id": 8,
+      "tipo": "agencia",
+      "anio": 2016,
+      "organismo": "MHRA",
+      "url": "https://www.gov.uk/drug-safety-update/sglt2-inhibitors-updated-advice-on-the-risk-of-diabetic-ketoacidosis"
+    },
+    {
+      "id": 9,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "AEMPS (CIMA)",
+      "url": "https://cima.aemps.es/cima/dochtml/ft/73300/FT_73300.html"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Te cuesta respirar estando quieto, sientes que te ahogas o no puedes acostarte por la falta de aire [1]",
+      "fuente": 1,
+      "cita": "Dificultad para respirar al acostarse (ortopnea) Sensación de \"falta de aire\" o \"asfixia\" … Acuda a la sala de urgencias o llame al 911 o al número local de emergencias si tiene problemas para respirar"
+    },
+    {
+      "texto": "También si toses sangre o espuma con sangre [1]",
+      "fuente": 1,
+      "cita": "Los síntomas del edema pulmonar pueden incluir: Expectorar sangre o espuma con sangre"
+    },
+    {
+      "texto": "Dolor o presión en el pecho [5]",
+      "fuente": 5,
+      "cita": "Usted siente dolor o presión en su pecho"
+    },
+    {
+      "texto": "Dolor o presión en el pecho [5][7]",
+      "fuente": 7,
+      "cita": "Los síntomas de un infarto de miocardio incluyen: dolor o molestias en el centro del pecho … deben buscar atención médica de inmediato"
+    },
+    {
+      "texto": "o te desmayas [2]",
+      "fuente": 2,
+      "cita": "Acuda a la sala de emergencias o llame al número local de emergencias (como el 911) si: Se desmaya"
+    },
+    {
+      "texto": "Latidos rápidos e irregulares, sobre todo si además sientes otra molestia [2]",
+      "fuente": 2,
+      "cita": "Acuda a la sala de emergencias o llame al número local de emergencias (como el 911) si: Se desmaya Tiene ritmo cardíaco irregular y acelerado (sobre todo si también tiene otros síntomas)"
+    },
+    {
+      "texto": "Si tomas furosemida: confusión, mucho sueño, debilidad marcada, o casi no orinas [3]",
+      "fuente": 3,
+      "cita": "llame a su médico inmediatamente o busque tratamiento médico de emergencia: disminución de la micción; boca seca; sed; náuseas; vómitos; debilidad; somnolencia; confusión"
+    },
+    {
+      "texto": "Si tomas un betabloqueador: tu pulso se pone muy lento [5]",
+      "fuente": 5,
+      "cita": "Su pulso o latido cardíaco, se pone muy lento o muy rápido, o no es constante"
+    },
+    {
+      "texto": "o te desmayas [2]",
+      "fuente": 2,
+      "cita": "Acuda a la sala de emergencias o llame al número local de emergencias (como el 911) si: Se desmaya"
+    },
+    {
+      "texto": "Pide ayuda, pero no dejes el medicamento de golpe por tu cuenta [5]",
+      "fuente": 5,
+      "cita": "Betabloqueadores e inhibidores de la ECA … Hable con su proveedor antes de cambiar la manera como toma sus medicamentos. Nunca deje simplemente de tomar estos medicamentos para el corazón"
+    },
+    {
+      "texto": "Si tomas enalapril [9]",
+      "fuente": 9,
+      "cita": "Puede producirse angioedema de la cara, extremidades, labios, lengua, glotis o laringe en cualquier momento … se debe suspender de inmediato la administración de enalapril"
+    },
+    {
+      "texto": "o sacubitrilo con valsartán: se te hinchan la cara, los labios, la lengua o la garganta. No tomes más dosis y pide ayuda ya, porque puede cerrarse el paso del aire [4]",
+      "fuente": 4,
+      "cita": "Si se produce angioedema, sacubitrilo/valsartán se debe interrumpir inmediatamente … la hinchazón se limitaba a cara y labios … El angioedema asociado con edema de laringe puede ser mortal. Cuando están involucradas la lengua, glotis o la laringe con probabilidad de causar obstrucción de la entrada de aire"
+    },
+    {
+      "texto": "Si tomas espironolactona: debilidad en los músculos, no puedes mover un brazo o una pierna, o cambia el ritmo de tu corazón [6]",
+      "fuente": 6,
+      "cita": "llame a su médico inmediatamente: debilidad muscular, dolor o calambres … incapacidad para mover brazos o piernas cambios en el ritmo cardíaco"
+    },
+    {
+      "texto": "Si tomas dapagliflozina o empagliflozina: náuseas, vómito, dolor de estómago, respiración rápida y profunda, mucho sueño o aliento dulce, aunque el azúcar esté casi normal. No tomes más dosis y busca atención ya: puede ser cetoacidosis [8]",
+      "fuente": 8,
+      "cita": "even if plasma glucose levels are near-normal … (canagliflozin, dapagliflozin, or empagliflozin): inform them of the signs and symptoms of diabetic ketoacidosis ( DKA ) – see below – and advise them to seek immediate medical advice if they develop any of these … discontinue treatment with the SGLT2 inhibitor immediately if DKA is suspected … feeling sick or being sick, stomach pain, fast and deep breathing, sleepiness, a sweet smell to the breath"
+    },
+    {
+      "texto": "Subes más de 1 kg en un día o 2 kg en una semana, o se te hinchan los pies, los tobillos o las piernas [5]",
+      "fuente": 5,
+      "cita": "Usted aumenta más de 2 libras (lb) (1 kilogramo, kg) en un día o 5 lb (2 kg) en una semana … Usted presenta hinchazón en sus pies, tobillos o piernas"
+    },
+    {
+      "texto": "Necesitas más almohadas que antes para dormir, o te despierta la falta de aire, o te falta el aire con actividades que antes hacías bien [5]",
+      "fuente": 5,
+      "cita": "Usted tiene mayor dificultad para respirar cuando está realizando sus actividades normales … Usted necesita sentarse o usar más almohadas en la noche debido a que tiene dificultad para respirar cuando está acostado. Usted se despierta 1 o 2 horas después de haberse dormido debido a la dificultad para respirar"
+    },
+    {
+      "texto": "Mareo, mucho cansancio, una tos que no se quita, o el pulso muy lento, muy rápido o irregular aunque no tengas otra molestia [5]",
+      "fuente": 5,
+      "cita": "Usted está muy cansado y débil. Usted esta mareado o aturdido … Usted tiene una tos que no desaparece"
+    },
+    {
+      "texto": "Si tomas furosemida: calambres o debilidad leve, mucha sed o boca seca [3]",
+      "fuente": 3,
+      "cita": "boca seca; sed; náuseas; vómitos; debilidad; somnolencia; confusión; dolor muscular o calambres"
+    },
+    {
+      "texto": "Quedaste en embarazo y tomas enalapril [9]",
+      "fuente": 9,
+      "cita": "Cuando se confirme el embarazo, el tratamiento con los inhibidores de la ECA debe interrumpirse inmediatamente"
+    },
+    {
+      "texto": "o sacubitrilo con valsartán: no tomes más dosis y llama de inmediato [4]",
+      "fuente": 4,
+      "cita": "está contraindicado durante el segundo y tercer trimestre de embarazo … Cuando se conozca el embarazo, se debe interrumpir inmediatamente el tratamiento con ARAs"
+    },
+    {
+      "texto": "Aumento de más de 1 kg en un día o de 2 kg en una semana [5]",
+      "fuente": 5,
+      "cita": "Usted aumenta más de 2 libras (lb) (1 kilogramo, kg) en un día o 5 lb (2 kg) en una semana"
+    },
+    {
+      "texto": "Hinchazón nueva o mayor en pies, tobillos o piernas [5]",
+      "fuente": 5,
+      "cita": "Usted presenta hinchazón en sus pies, tobillos o piernas"
+    },
+    {
+      "texto": "Falta de aire al acostarte o necesidad de dormir con más almohadas [5]",
+      "fuente": 5,
+      "cita": "Usted necesita sentarse o usar más almohadas en la noche debido a que tiene dificultad para respirar cuando está acostado"
+    },
+    {
+      "texto": "Cansancio o ahogo con actividades que antes hacías sin problema [5]",
+      "fuente": 5,
+      "cita": "Usted está muy cansado y débil … Usted tiene mayor dificultad para respirar cuando está realizando sus actividades normales"
+    },
+    {
+      "texto": "Tos que no se quita o silbidos al respirar [5]",
+      "fuente": 5,
+      "cita": "Usted está presentando sibilancias o teniendo problemas para respirar … Usted tiene una tos que no desaparece. Puede ser seca o persistente"
+    },
+    {
+      "texto": "Orinar mucho menos de lo habitual [3]",
+      "fuente": 3,
+      "cita": "llame a su médico inmediatamente o busque tratamiento médico de emergencia: disminución de la micción"
+    },
+    {
+      "texto": "Si marcaste uno o más, llama hoy a tu equipo [5]",
+      "fuente": 5,
+      "cita": "Comuníquese con su proveedor si: Usted aumenta más de 2 libras (lb) (1 kilogramo, kg) en un día o 5 lb (2 kg) en una semana"
+    },
+    {
+      "texto": "Si hay dolor o presión en el pecho [7]",
+      "fuente": 7,
+      "cita": "Los síntomas de un infarto de miocardio incluyen: dolor o molestias en el centro del pecho … deben buscar atención médica de inmediato"
+    },
+    {
+      "texto": "o desmayo [2]",
+      "fuente": 2,
+      "cita": "Acuda a la sala de emergencias o llame al número local de emergencias (como el 911) si: Se desmaya"
+    },
+    {
+      "texto": "o si te cuesta respirar en reposo o no puedes acostarte por la falta de aire [1]",
+      "fuente": 1,
+      "cita": "Dificultad para respirar al acostarse (ortopnea) Sensación de \"falta de aire\" o \"asfixia\" … Acuda a la sala de urgencias o llame al 911 o al número local de emergencias si tiene problemas para respirar"
+    },
+    {
+      "texto": "llama a la línea 123 o ve a urgencias. No cambies ni dejes tus medicamentos por tu cuenta [5]",
+      "fuente": 5,
+      "cita": "Hable con su proveedor antes de cambiar la manera como toma sus medicamentos. Nunca deje simplemente de tomar estos medicamentos para el corazón"
+    },
+    {
+      "texto": "o el pulso muy lento, muy rápido o irregular aunque no tengas otra molestia [5]",
+      "fuente": 5,
+      "cita": "Su pulso o latido cardíaco, se pone muy lento o muy rápido, o no es constante"
+    }
+  ],
+  "discrepancias": [
+    "Aumento de peso que obliga a llamar: MedlinePlus dice más de 1 kg en un día o 2 kg en una semana; otras publicaciones usan más de 2 kg en 3 días (por ejemplo, https://pmc.ncbi.nlm.nih.gov/articles/PMC10263126/), parecido a lo publicado. Se escribió la de MedlinePlus, que avisa antes. Karla decide cuál deja.",
+    "Dolor en el pecho: la página de insuficiencia cardíaca manda a urgencias por «dolor torácico intenso» y la hoja de alta pone «dolor o presión en su pecho» en «comuníquese con su proveedor». La OMS pide atención inmediata ante dolor o molestias en el centro del pecho. Se escribió urgencias para cualquier dolor o presión.",
+    "Falta de aire: la hoja de alta pone en «comuníquese con su proveedor» necesitar más almohadas y despertarse ahogado; la página de edema pulmonar lista la dificultad para respirar al acostarse y manda a urgencias si hay problemas para respirar. Se escribió «hoy» para lo primero y urgencias si no puede acostarse. Es igual en la comunidad de enfermedad renal.",
+    "Pulso muy lento con betabloqueador: la hoja de alta dice «comuníquese con su proveedor»; la página de carvedilol de MedlinePlus (https://medlineplus.gov/spanish/druginfo/meds/a697042-es.html) dice llamar de inmediato o buscar emergencias por ritmo lento o desvanecimiento. Se escribió urgencias.",
+    "Calambres y debilidad con furosemida: MedlinePlus los pone en la misma lista que la confusión y orinar menos («llame a su médico inmediatamente o busque tratamiento médico de emergencia»). Aquí los leves quedaron en «hoy», por indicación de la revisión. Es menos estricto que la cita: Karla decide.",
+    "Cetoacidosis: la MHRA habla de personas con diabetes tipo 2, que era el uso aprobado en 2016, y pide «consejo médico inmediato». Se escribió urgencias para cualquiera que tome estos medicamentos.",
+    "Señales con espironolactona: MedlinePlus dice «llame a su médico inmediatamente». Se pusieron en urgencias porque pueden deberse a potasio muy alto, que puede parar el corazón (https://medlineplus.gov/spanish/ency/article/001179.htm). Es más protector que la cita."
+  ]
+}

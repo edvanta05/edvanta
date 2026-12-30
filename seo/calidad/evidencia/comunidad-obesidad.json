@@ -1,0 +1,147 @@
+{
+  "slug": "comunidad-obesidad",
+  "modulo": "src/data/comunidadesCuradas/obesidad.js",
+  "ruta": "/comunidades/obesidad",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "CDC",
+      "url": "https://www.cdc.gov/blood-clots/about/index.html"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2021,
+      "organismo": "Organización Mundial de la Salud",
+      "url": "https://www.who.int/es/news-room/fact-sheets/detail/cardiovascular-diseases-(cvds)"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/druginfo/meds/a618008-es.html"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000172.htm"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "Ministerio de Salud y Protección Social",
+      "url": "https://minsalud.gov.co/salud/publica/salud-mental/Paginas/linea-106.aspx"
+    },
+    {
+      "id": 6,
+      "tipo": "ficha-tecnica",
+      "anio": 2026,
+      "organismo": "DailyMed (FDA/NLM)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus (NLM/NIH)",
+      "url": "https://medlineplus.gov/spanish/ency/article/000313.htm"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Falta de aire, tos con sangre, desmayo, o dolor en el pecho que empeora al respirar hondo: puede ser un coágulo en el pulmón [1]",
+      "fuente": 1,
+      "cita": "Signs and symptoms of PE can include: Difficulty breathing … Chest pain or discomfort, which usually worsens with a deep breath or coughing Cough or coughing up blood Very low blood pressure, lightheadedness, or fainting If you have any of these signs or symptoms, you should seek medical help immediately"
+    },
+    {
+      "texto": "Dolor o presión en el centro del pecho, que puede pasar a los brazos, la mandíbula o la espalda; o de repente debilidad en la cara, un brazo o una pierna, o dificultad para hablar [2]",
+      "fuente": 2,
+      "cita": "Los síntomas de un infarto de miocardio incluyen: dolor o molestias en el centro del pecho; y/o dolor o molestias en los brazos, el hombro izquierdo, los codos, la mandíbula o la espalda … debilidad repentina en la cara, el brazo o la pierna … dificultad para hablar … deben buscar atención médica de inmediato"
+    },
+    {
+      "texto": "Si usas semaglutida: dolor continuo en la parte alta del abdomen, que puede pasar a la espalda, con o sin vómito [3]",
+      "fuente": 3,
+      "cita": "llame a su médico de inmediato o busque atención médica de urgencia: dolor continuo que empieza en la parte superior izquierda o en el centro del estómago, pero que puede extenderse a la espalda, con o sin vómitos"
+    },
+    {
+      "texto": "No te apliques más dosis y busca atención: puede ser pancreatitis [6]",
+      "fuente": 6,
+      "cita": "If pancreatitis is suspected, discontinue"
+    },
+    {
+      "texto": "Si usas semaglutida: hinchazón de la cara, la lengua o la garganta, o dificultad para respirar o tragar [3]",
+      "fuente": 3,
+      "cita": "busque atención médica de urgencia … hinchazón de los ojos, rostro, boca, lengua o garganta, dificultad para respirar o tragar"
+    },
+    {
+      "texto": "No te apliques más dosis y pide ayuda ya: puede ser una alergia grave [6]",
+      "fuente": 6,
+      "cita": "Serious hypersensitivity reactions (e.g., anaphylaxis, angioedema) have been reported … If hypersensitivity reactions occur, discontinue use"
+    },
+    {
+      "texto": "Si usas semaglutida: te desmayas o notas cambios en la vista [3]",
+      "fuente": 3,
+      "cita": "llame a su médico de inmediato o busque atención médica de urgencia … desmayos o mareos … cambios en la vista"
+    },
+    {
+      "texto": "Después de una cirugía bariátrica: te cuesta respirar, tienes un dolor que no se quita con el analgésico, fiebre por encima de 37,7 °C durante más de 4 horas, o no puedes beber ni comer [4]",
+      "fuente": 4,
+      "cita": "Su temperatura está por encima de 100ºF (37.7ºC) durante más de 4 horas. Tiene dolor que no se alivia con un analgésico. Tiene problemas para respirar … No puede beber ni comer"
+    },
+    {
+      "texto": "Si piensas en hacerte daño o en quitarte la vida, llama a la línea 106: es gratuita, confidencial y atiende las 24 horas [5]",
+      "fuente": 5,
+      "cita": "Llama a la 106 siempre que necesites apoyo emocional, estés en crisis, te sientas en riesgo o simplemente necesites hablar con un profesional de salud mental. Es gratuita, confidencial y funciona 24/7"
+    },
+    {
+      "texto": "Una pierna o un brazo hinchado, caliente, rojo o adolorido: puede ser un coágulo [1]",
+      "fuente": 1,
+      "cita": "signs or symptoms of DVT that occur in the affected leg or arm: Swelling Pain or tenderness Warmth Redness or discoloration If you have any of these signs or symptoms, you should see your doctor as soon as possible"
+    },
+    {
+      "texto": "Si usas semaglutida: un bulto o hinchazón en el cuello, ronquera, piel u ojos amarillos, o heces muy claras [3]",
+      "fuente": 3,
+      "cita": "coloración amarillenta de la piel o los ojos o heces de color arcilla … llame a su médico inmediatamente: un bulto o hinchazón en el cuello; ronquera"
+    },
+    {
+      "texto": "Si usas semaglutida con insulina o con una sulfonilurea, como la glibenclamida: el azúcar puede bajar demasiado [6]",
+      "fuente": 6,
+      "cita": "Patients with diabetes mellitus taking WEGOVY in combination with insulin or an insulin secretagogue may have an increased risk of hypoglycemia, including severe hypoglycemia"
+    },
+    {
+      "texto": "Si sientes temblor, sudor, hambre o mareo [3]",
+      "fuente": 3,
+      "cita": "Los signos y síntomas de un nivel bajo de azúcar en la sangre pueden incluir mareos o aturdimiento, irritabilidad, sudoración, hambre, somnolencia, temblores"
+    },
+    {
+      "texto": "come o bebe algo dulce y llama hoy; si no mejoras, ve a urgencias [7]",
+      "fuente": 7,
+      "cita": "Usted puede tratar los síntomas tempranos de hipoglicemia en casa tomando jugo de naranja, comiendo azúcar o dulces … Si los signos de hipoglicemia continúan o su nivel de glucosa en sangre se mantiene por debajo de 60 mg/dL (3.3 mmol/L), vaya a la sala de emergencia"
+    },
+    {
+      "texto": "Si usas semaglutida: quedaste en embarazo, tienes diarrea o vómito, no logras beber líquidos, u orinas menos que antes [3]",
+      "fuente": 3,
+      "cita": "Si se queda embarazada mientras recibe la inyección de semaglutida, llame a su médico inmediatamente … diarrea, náusea o vómitos, o si no puede ingerir líquidos por vía oral, lo cual puede provocar deshidratación … micción menos frecuente"
+    },
+    {
+      "texto": "Después de una cirugía bariátrica: vomitas después de comer, o la herida está más roja, hinchada o con pus [4]",
+      "fuente": 4,
+      "cita": "Tiene más enrojecimiento, dolor, calor al tacto, hinchazón o sangrado alrededor de la incisión … tiene mal olor (pus) … Está vomitando después de comer"
+    }
+  ],
+  "discrepancias": [
+    "Pensamientos suicidas y medicamentos para el peso: la FDA retiró esa advertencia de la ficha de semaglutida en febrero de 2026 (https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b), pero MedlinePlus la mantiene para la liraglutida. La frase de la línea 106 se dejó para todas las personas, sin culpar al medicamento.",
+    "Señales después de la cirugía bariátrica: MedlinePlus dice «comuníquese con su cirujano». La dificultad para respirar, el dolor que no cede, la fiebre y no poder beber se pusieron en urgencias, porque pueden ser una fuga o un coágulo. Es un criterio más protector que la cita: Karla decide.",
+    "Cambio en la vista con semaglutida: MedlinePlus pide llamar de inmediato o ir a urgencias; la FDA advierte de pérdida de visión en un ojo y pide remisión rápida a oftalmología. Se dejó en urgencias.",
+    "La semaglutida se nombra como ejemplo; la liraglutida y la tirzepatida tienen advertencias parecidas en MedlinePlus. Karla decide si se nombran.",
+    "Azúcar baja con semaglutida: la ficha dice «insulina o un secretagogo de insulina» y pone de ejemplo las sulfonilureas. La glibenclamida se nombra porque es el nombre que la persona ve en la caja (MedlinePlus la pone en ese grupo como gliburida).",
+    "Bulto en el cuello o ronquera con semaglutida: MedlinePlus dice «llame a su médico inmediatamente»; se escribió «hoy». La dificultad para respirar o tragar ya está en urgencias."
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "slug": "comunidad-estrenimiento",
+  "modulo": "src/data/comunidadesCuradas/estrenimiento.js",
+  "ruta": "/comunidades/estrenimiento",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2018,
+      "organismo": "NIDDK",
+      "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/003120.htm"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/back-pain/"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/000262.htm"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a601027.html"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/stomach-ache/"
+    },
+    {
+      "id": 7,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/000260.htm"
+    },
+    {
+      "id": 8,
+      "tipo": "agencia",
+      "anio": 2024,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/ency/article/003125.htm"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "No evacúas ni expulsas gases, y además te duele el abdomen [6], vomitas [2] o se te hincha el abdomen [7].",
+      "fuente": 6,
+      "cita": "You have a stomach ache and: it started suddenly and is severe … you cannot poo or fart at all"
+    },
+    {
+      "texto": "No evacúas ni expulsas gases, y además te duele el abdomen [6], vomitas [2] o se te hincha el abdomen [7].",
+      "fuente": 2,
+      "cita": "Are unable to pass stool, especially if you are also vomiting"
+    },
+    {
+      "texto": "No evacúas ni expulsas gases, y además te duele el abdomen [6], vomitas [2] o se te hincha el abdomen [7].",
+      "fuente": 7,
+      "cita": "Cannot pass stool or gas Have a swollen abdomen (distention) that does not go away Keep vomiting"
+    },
+    {
+      "texto": "Dolor de abdomen repentino y agudo, o el abdomen duro y que duele al tocarlo [2].",
+      "fuente": 2,
+      "cita": "Have sudden, sharp abdominal pain … Have tenderness in your belly, or your belly is rigid and hard to the touch"
+    },
+    {
+      "texto": "El vómito tiene sangre [2], se ve verde o parece café molido [6], o hay sangre en las heces, sobre todo si es roja brillante, color vino o negra como alquitrán [2]. Si sangras por el recto y tomas bisacodilo, no tomes más dosis [5].",
+      "fuente": 2,
+      "cita": "Are vomiting blood or have blood in your stool (especially if bright red, maroon or dark, tarry black)"
+    },
+    {
+      "texto": "El vómito tiene sangre [2], se ve verde o parece café molido [6], o hay sangre en las heces, sobre todo si es roja brillante, color vino o negra como alquitrán [2]. Si sangras por el recto y tomas bisacodilo, no tomes más dosis [5].",
+      "fuente": 6,
+      "cita": "you're vomiting blood or your vomit looks green or like ground coffee"
+    },
+    {
+      "texto": "El vómito tiene sangre [2], se ve verde o parece café molido [6], o hay sangre en las heces, sobre todo si es roja brillante, color vino o negra como alquitrán [2]. Si sangras por el recto y tomas bisacodilo, no tomes más dosis [5].",
+      "fuente": 5,
+      "cita": "stop taking bisacodyl and call your doctor immediately: rectal bleeding"
+    },
+    {
+      "texto": "Tienes dolor de espalda y pierdes la sensibilidad en los genitales o el ano, te cuesta orinar, se te sale la orina o la materia fecal, o se te debilitan o duermen las dos piernas [3].",
+      "fuente": 3,
+      "cita": "You have back pain and: pain, tingling, weakness or numbness in both legs a loss of feeling around your genitals or anus changes in your bladder or bowels, such as difficulty peeing, or peeing or pooing yourself"
+    },
+    {
+      "texto": "Tienes dolor de abdomen y estás o podrías estar embarazada, recibes tratamiento para un cáncer o te golpeaste el abdomen hace poco [2].",
+      "fuente": 2,
+      "cita": "Are currently being treated for cancer … Are pregnant or could be pregnant Had a recent injury to your abdomen"
+    },
+    {
+      "texto": "Tienes estreñimiento y además alguna de estas señales: vómito, gases que no salen, dolor de abdomen que no se quita, fiebre o dolor en la parte baja de la espalda [1]. También si el abdomen sigue hinchado después de dos días [2].",
+      "fuente": 1,
+      "cita": "You should see a doctor right away if you have constipation and any of the following symptoms bleeding from your rectum blood in your stool constant pain in your abdomen inability to pass gas vomiting fever lower back pain"
+    },
+    {
+      "texto": "Tienes estreñimiento y además alguna de estas señales: vómito, gases que no salen, dolor de abdomen que no se quita, fiebre o dolor en la parte baja de la espalda [1]. También si el abdomen sigue hinchado después de dos días [2].",
+      "fuente": 2,
+      "cita": "Bloating that persists for more than 2 days"
+    },
+    {
+      "texto": "Estás estreñido y bajas de peso sin buscarlo, o alguien de tu familia tuvo cáncer de colon o de recto [1].",
+      "fuente": 1,
+      "cita": "You should see a doctor right away if you have constipation and any of the following symptoms … losing weight without trying"
+    },
+    {
+      "texto": "Estás estreñido y bajas de peso sin buscarlo, o alguien de tu familia tuvo cáncer de colon o de recto [1].",
+      "fuente": 1,
+      "cita": "You should see a doctor if your symptoms do not go away with self-care or you have a family history of colon or rectal cancer."
+    },
+    {
+      "texto": "Tu ritmo intestinal cambió, o las heces salen delgadas. Hay que revisarlo porque puede ser señal de cáncer de colon [4].",
+      "fuente": 4,
+      "cita": "the following may indicate colon cancer: Abdominal pain and tenderness in the lower abdomen Blood in the stool Diarrhea, constipation, or other change in bowel habits Narrow stools"
+    },
+    {
+      "texto": "Tomaste bisacodilo y no evacuaste: no tomes más y llama. Llama también si llevas más de una semana usándolo sin hablarlo con tu médico [5].",
+      "fuente": 5,
+      "cita": "Do not take bisacodyl more than once a day or for more than 1 week without talking to your doctor. … If you do not have a regular bowel movement after taking bisacodyl, do not take any more medication and talk to your doctor."
+    },
+    {
+      "texto": "Un bebé lleva tres días sin evacuar y vomita o está irritable, salvo que solo tome leche materna: llama de inmediato [8].",
+      "fuente": 8,
+      "cita": "An infant (except those who are only breastfed) goes 3 days without a stool and is vomiting or irritable"
+    },
+    {
+      "texto": "Sangre en las heces o sangrado por el recto [1].",
+      "fuente": 1,
+      "cita": "bleeding from your rectum blood in your stool constant pain in your abdomen"
+    },
+    {
+      "texto": "Dolor de abdomen que no se quita, vómito o imposibilidad de expulsar gases [1].",
+      "fuente": 1,
+      "cita": "constant pain in your abdomen inability to pass gas vomiting"
+    },
+    {
+      "texto": "Pérdida de peso sin buscarla [1].",
+      "fuente": 1,
+      "cita": "fever lower back pain losing weight without trying"
+    },
+    {
+      "texto": "Un cambio en tu forma de evacuar, como un estreñimiento que antes no tenías [4].",
+      "fuente": 4,
+      "cita": "Contact your provider if you have: Black, tar-like stools Blood during a bowel movement Change in bowel habits Unexplained weight loss"
+    },
+    {
+      "texto": "Heces delgadas [4].",
+      "fuente": 4,
+      "cita": "Diarrhea, constipation, or other change in bowel habits Narrow stools"
+    },
+    {
+      "texto": "Más de una semana con un laxante estimulante, como el bisacodilo, sin hablarlo con tu médico [5].",
+      "fuente": 5,
+      "cita": "Do not take bisacodyl more than once a day or for more than 1 week without talking to your doctor."
+    },
+    {
+      "texto": "La sangre en las heces y el dolor fuerte y repentino son de urgencias: línea 123 [2]. También no evacuar ni expulsar gases, si además hay dolor [6], vómito [2] o hinchazón del abdomen [7]. Si marcaste otra, como pérdida de peso, heces delgadas o un cambio en tu forma de evacuar, llama hoy [1][4]. Usar bisacodilo seguido puede hacer que el intestino dependa de los laxantes [5].",
+      "fuente": 6,
+      "cita": "You have a stomach ache and: it started suddenly and is severe … you cannot poo or fart at all"
+    },
+    {
+      "texto": "La sangre en las heces y el dolor fuerte y repentino son de urgencias: línea 123 [2]. También no evacuar ni expulsar gases, si además hay dolor [6], vómito [2] o hinchazón del abdomen [7]. Si marcaste otra, como pérdida de peso, heces delgadas o un cambio en tu forma de evacuar, llama hoy [1][4]. Usar bisacodilo seguido puede hacer que el intestino dependa de los laxantes [5].",
+      "fuente": 7,
+      "cita": "Cannot pass stool or gas Have a swollen abdomen (distention) that does not go away Keep vomiting"
+    },
+    {
+      "texto": "La sangre en las heces y el dolor fuerte y repentino son de urgencias: línea 123 [2]. También no evacuar ni expulsar gases, si además hay dolor [6], vómito [2] o hinchazón del abdomen [7]. Si marcaste otra, como pérdida de peso, heces delgadas o un cambio en tu forma de evacuar, llama hoy [1][4]. Usar bisacodilo seguido puede hacer que el intestino dependa de los laxantes [5].",
+      "fuente": 2,
+      "cita": "Are unable to pass stool, especially if you are also vomiting Are vomiting blood or have blood in your stool (especially if bright red, maroon or dark, tarry black) Have chest, neck, or shoulder pain Have sudden, sharp abdominal pain"
+    },
+    {
+      "texto": "La sangre en las heces y el dolor fuerte y repentino son de urgencias: línea 123 [2]. También no evacuar ni expulsar gases, si además hay dolor [6], vómito [2] o hinchazón del abdomen [7]. Si marcaste otra, como pérdida de peso, heces delgadas o un cambio en tu forma de evacuar, llama hoy [1][4]. Usar bisacodilo seguido puede hacer que el intestino dependa de los laxantes [5].",
+      "fuente": 1,
+      "cita": "You should see a doctor right away if you have constipation and any of the following symptoms … losing weight without trying"
+    },
+    {
+      "texto": "La sangre en las heces y el dolor fuerte y repentino son de urgencias: línea 123 [2]. También no evacuar ni expulsar gases, si además hay dolor [6], vómito [2] o hinchazón del abdomen [7]. Si marcaste otra, como pérdida de peso, heces delgadas o un cambio en tu forma de evacuar, llama hoy [1][4]. Usar bisacodilo seguido puede hacer que el intestino dependa de los laxantes [5].",
+      "fuente": 4,
+      "cita": "the following may indicate colon cancer: … Diarrhea, constipation, or other change in bowel habits Narrow stools"
+    },
+    {
+      "texto": "La sangre en las heces y el dolor fuerte y repentino son de urgencias: línea 123 [2]. También no evacuar ni expulsar gases, si además hay dolor [6], vómito [2] o hinchazón del abdomen [7]. Si marcaste otra, como pérdida de peso, heces delgadas o un cambio en tu forma de evacuar, llama hoy [1][4]. Usar bisacodilo seguido puede hacer que el intestino dependa de los laxantes [5].",
+      "fuente": 5,
+      "cita": "Frequent or continued use of bisacodyl may make you dependent on laxatives and cause your bowels to lose their normal activity."
+    }
+  ],
+  "discrepancias": [
+    "Sangre en las heces: MedlinePlus manda a buscar ayuda de inmediato y el NIDDK dice ver al médico «right away». Se escribió lo más estricto. Karla decide si separa el sangrado escaso, como el de unas hemorroides ya conocidas.",
+    "Intestino tapado: la fuente [2] es más amplia. Manda a urgencias a quien no puede evacuar, «sobre todo si también vomita», sin exigir nada más. La página pide el cuadro completo (ni heces ni gases, y además dolor, vómito o hinchazón) para no alarmar a quien tiene un estreñimiento común. El NIDDK pone los gases, el vómito y el dolor constante, cada uno, como razón para ver al médico de inmediato.",
+    "Abdomen hinchado: MedlinePlus [7] pide contactar al médico si no salen heces ni gases y el abdomen sigue hinchado; no dice ir a emergencias. Se llevó a urgencias por prudencia. La hinchazón sola, sin lo demás, quedó en «llama hoy» si dura más de dos días [2].",
+    "Edad: NICE (NG12) ofrece la prueba de sangre oculta a todo adulto con cambio del ritmo intestinal, sin edad mínima. Coincide con haber quitado los 50 años.",
+    "Cambio del ritmo intestinal y antecedente familiar de cáncer: las fuentes piden consultar, sin plazo. Aquí quedaron en «llama hoy».",
+    "Embarazo con dolor de abdomen: MedlinePlus [2] manda a buscar ayuda de inmediato y el NHS [6] pide una cita urgente el mismo día. Se escribió lo más estricto. El vómito verde o como café molido es señal de emergencia para el NHS cuando hay dolor de estómago; la página no exige el dolor."
+  ]
+}

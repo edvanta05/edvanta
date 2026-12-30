@@ -1,0 +1,146 @@
+{
+  "slug": "comunidad-artrosis-y-dolor-cronico",
+  "modulo": "src/data/comunidadesCuradas/artrosis-y-dolor-cronico.js",
+  "ruta": "/comunidades/artrosis-y-dolor-cronico",
+  "consultado": "2026-12-29",
+  "fuentes": [
+    {
+      "id": 1,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/back-pain/"
+    },
+    {
+      "id": 2,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "NHS",
+      "url": "https://www.nhs.uk/conditions/septic-arthritis/"
+    },
+    {
+      "id": 3,
+      "tipo": "agencia",
+      "anio": 2023,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a682159.html"
+    },
+    {
+      "id": 4,
+      "tipo": "agencia",
+      "anio": 2026,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a695011.html"
+    },
+    {
+      "id": 5,
+      "tipo": "agencia",
+      "anio": 2025,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a681004.html"
+    },
+    {
+      "id": 6,
+      "tipo": "agencia",
+      "anio": 2022,
+      "organismo": "MedlinePlus",
+      "url": "https://medlineplus.gov/druginfo/meds/a681029.html"
+    }
+  ],
+  "afirmaciones": [
+    {
+      "texto": "Con dolor de espalda, se te duermen o pierden fuerza las dos piernas, no sientes la zona de los genitales o el ano, te cuesta orinar, o se te escapa la orina o la materia fecal. También si el dolor empezó tras un accidente grave o viene con dolor en el pecho [1].",
+      "fuente": 1,
+      "cita": "pain, tingling, weakness or numbness in both legs a loss of feeling around your genitals or anus changes in your bladder or bowels, such as difficulty peeing, or peeing or pooing yourself … chest pain it started after a serious accident, such as a car accident"
+    },
+    {
+      "texto": "Una articulación duele mucho de repente, está hinchada o caliente, y no puedes moverla o apoyar el peso. También si una articulación te duele y tienes fiebre o escalofríos, aunque la puedas mover. Puede ser una infección [2].",
+      "fuente": 2,
+      "cita": "sudden severe pain in a joint not being able to move or put weight on the affected joint hot, swollen or red skin over the affected joint … You need urgent medical help if you think you have septic arthritis … you have pain in a joint and feel generally unwell and have a high temperature, or feel hot, cold or shivery"
+    },
+    {
+      "texto": "Vomitas sangre o algo parecido al café molido, o la materia fecal sale negra y pegajosa, o con sangre. Los antiinflamatorios como el ibuprofeno [3] y el naproxeno [6] pueden hacer sangrar el estómago sin avisar antes: no tomes más dosis.",
+      "fuente": 3,
+      "cita": "NSAIDs such as ibuprofen may cause ulcers, bleeding, or holes in the esophagus (tube between the mouth and stomach), stomach, or intestine. These problems may develop at any time during treatment, may happen without warning symptoms, and may cause death … stop taking ibuprofen and call your doctor: stomach pain, heartburn, vomit that is bloody or looks like coffee grounds, blood in the stool, or black and tarry stools"
+    },
+    {
+      "texto": "Vomitas sangre o algo parecido al café molido, o la materia fecal sale negra y pegajosa, o con sangre. Los antiinflamatorios como el ibuprofeno [3] y el naproxeno [6] pueden hacer sangrar el estómago sin avisar antes: no tomes más dosis.",
+      "fuente": 6,
+      "cita": "may happen without warning symptoms, and may cause death … stop taking naproxen and call your doctor: stomach pain, heartburn, vomit that is bloody or looks like coffee grounds, blood in the stool, or black and tarry stools"
+    },
+    {
+      "texto": "Tomas un antiinflamatorio como el ibuprofeno [3] o el naproxeno [6] y tienes dolor en el pecho, falta de aire, debilidad en un lado del cuerpo o te cuesta hablar. No tomes más dosis.",
+      "fuente": 3,
+      "cita": "Get emergency medical help right away if you experience any of the following symptoms: chest pain, shortness of breath, weakness in one part or side of the body, or slurred speech … those mentioned in the IMPORTANT WARNING section, call your doctor immediately. Do not take any more ibuprofen until you speak to your doctor"
+    },
+    {
+      "texto": "Tomas un antiinflamatorio como el ibuprofeno [3] o el naproxeno [6] y tienes dolor en el pecho, falta de aire, debilidad en un lado del cuerpo o te cuesta hablar. No tomes más dosis.",
+      "fuente": 6,
+      "cita": "Get emergency medical help right away if you experience any of the following symptoms: chest pain, shortness of breath, weakness in one part or side of the body, or slurred speech … those mentioned in the IMPORTANT WARNING section, call your doctor immediately. Do not take any more naproxen until you speak to your doctor"
+    },
+    {
+      "texto": "Tomas tramadol u otro opioide y respiras lento o con pausas, tienes un sueño del que cuesta despertarte, o convulsionas. Quien esté contigo debe llamar al 123. También es de urgencias la agitación o la confusión con fiebre, sudor, músculos rígidos o corazón muy rápido [4].",
+      "fuente": 4,
+      "cita": "slowed breathing, long pauses between breaths, or shortness of breath … had a seizure, has trouble breathing, or can't be awakened, immediately call emergency services … life-threatening effects of an opioid overdose … difficulty breathing slow or shallowing breathing extreme drowsiness or sleepiness"
+    },
+    {
+      "texto": "Tomas tramadol u otro opioide y respiras lento o con pausas, tienes un sueño del que cuesta despertarte, o convulsionas. Quien esté contigo debe llamar al 123. También es de urgencias la agitación o la confusión con fiebre, sudor, músculos rígidos o corazón muy rápido [4].",
+      "fuente": 4,
+      "cita": "call your doctor immediately or get emergency medical treatment … agitation, hallucinations (seeing things or hearing voices that do not exist), fever, sweating, confusion, fast heartbeat, shivering, severe muscle stiffness or twitching"
+    },
+    {
+      "texto": "Después de un medicamento para el dolor se te hinchan la cara, la lengua o la garganta, te cuesta respirar o tragar [4][5], o la piel se pone roja, se ampolla o se pela [5]. Si fue acetaminofén [5] o ibuprofeno [3], no tomes más dosis.",
+      "fuente": 4,
+      "cita": "hoarseness, difficulty swallowing or breathing chest pain swelling of the eyes, face, throat, tongue, lips"
+    },
+    {
+      "texto": "Después de un medicamento para el dolor se te hinchan la cara, la lengua o la garganta, te cuesta respirar o tragar [4][5], o la piel se pone roja, se ampolla o se pela [5]. Si fue acetaminofén [5] o ibuprofeno [3], no tomes más dosis.",
+      "fuente": 5,
+      "cita": "stop taking acetaminophen and call your doctor immediately or get emergency medical attention: red, peeling or blistering skin; rash; hives; itching; swelling of the face, throat, tongue, lips, hands, feet, ankles or lower legs; hoarseness; difficulty breathing or swallowing"
+    },
+    {
+      "texto": "Después de un medicamento para el dolor se te hinchan la cara, la lengua o la garganta, te cuesta respirar o tragar [4][5], o la piel se pone roja, se ampolla o se pela [5]. Si fue acetaminofén [5] o ibuprofeno [3], no tomes más dosis.",
+      "fuente": 3,
+      "cita": "call your doctor immediately. Do not take any more ibuprofen until you speak to your doctor … rash, blisters, or peeling skin itching hives swelling of the eyes, face, throat, arms, or hands difficulty breathing or swallowing"
+    },
+    {
+      "texto": "Tomaste más acetaminofén del indicado, solo o sumando varios productos que lo contienen, aunque te sientas bien: no tomes más dosis. El exceso puede dañar el hígado y causar la muerte. También si tomas acetaminofén y la piel o los ojos se ponen amarillos [5].",
+      "fuente": 5,
+      "cita": "Taking too much acetaminophen can cause liver damage, sometimes serious enough to require liver transplantation or cause death … if you take more than one product that contains acetaminophen … stop taking your medication and call your doctor right away if you think you have taken too much acetaminophen, even if you feel well … If someone takes more than the recommended dose of acetaminophen, get medical help immediately, even if the person does not have any symptoms"
+    },
+    {
+      "texto": "Tomaste más acetaminofén del indicado, solo o sumando varios productos que lo contienen, aunque te sientas bien: no tomes más dosis. El exceso puede dañar el hígado y causar la muerte. También si tomas acetaminofén y la piel o los ojos se ponen amarillos [5].",
+      "fuente": 5,
+      "cita": "stop taking acetaminophen and call your doctor immediately or get emergency medical attention … yellowing of the skin or whites of the eyes"
+    },
+    {
+      "texto": "Tomas acetaminofén y la orina sale oscura, las heces salen pálidas o te duele la parte alta del abdomen: no tomes más dosis y llama de inmediato [5].",
+      "fuente": 5,
+      "cita": "stop taking acetaminophen and call your doctor immediately or get emergency medical attention … upper belly pain; dark urine; pale stools"
+    },
+    {
+      "texto": "Tomas ibuprofeno y se te hinchan los pies o las piernas, subes de peso sin explicación, o la orina sale turbia o con sangre: no tomes más dosis y llama [3]. Si tomas otro antiinflamatorio, llama también.",
+      "fuente": 3,
+      "cita": "call your doctor immediately. Do not take any more ibuprofen until you speak to your doctor. unexplained weight gain … swelling of the abdomen, feet, ankles, or lower legs … cloudy, discolored, or bloody urine"
+    },
+    {
+      "texto": "Te empezó de repente un dolor de espalda muy fuerte, empeora rápido, o viene con fiebre, escalofríos o malestar [1].",
+      "fuente": 1,
+      "cita": "you feel hot, cold, shivery or generally unwell it's severe pain that starts suddenly, or it's getting worse quickly"
+    },
+    {
+      "texto": "Dejaste el tramadol de golpe y tienes nervios, sudor, escalofríos, diarrea o temblor. No lo suspendas sin hablar con quien te lo formuló [4].",
+      "fuente": 4,
+      "cita": "Do not stop taking tramadol without talking to your doctor … If you suddenly stop taking tramadol, you may experience withdrawal symptoms such as nervousness; panic; sweating … chills; nausea; uncontrollable shaking of a part of your body; diarrhea"
+    },
+    {
+      "texto": "Si una articulación está hinchada y caliente, te duele mucho de repente, o te duele y tienes fiebre, no esperes a la cita: ve a urgencias [2].",
+      "fuente": 2,
+      "cita": "sudden severe pain in a joint … hot, swollen or red skin over the affected joint … a high temperature (fever) … You need urgent medical help if you think you have septic arthritis"
+    }
+  ],
+  "discrepancias": [
+    "Sangrado digestivo por antiinflamatorios: MedlinePlus dice suspender el ibuprofeno y llamar al médico [3]. Se puso en urgencias porque la misma página advierte que puede causar la muerte y porque el NHS (Stomach ulcer, https://www.nhs.uk/conditions/stomach-ulcer/) manda a urgencias si hay vómito con sangre o materia fecal negra.",
+    "Infección de la articulación: el NHS pide cita urgente el mismo día o llamar al 111 [2], un servicio que Colombia no tiene. Se puso en urgencias."
+  ]
+}
