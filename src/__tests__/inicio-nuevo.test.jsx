@@ -19,14 +19,13 @@ vi.mock('../components/InicioEstudiante', () => ({ default: () => <div>inicio de
 
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import AperturaInicio from '../components/AperturaInicio';
 import FilaDeCursos from '../components/edvanta/FilasDeCursos';
 import Hero from '../components/Hero';
 import {
   EXPLORAR, EXPLORAR_MAS, FOOTER_COLUMNS, FOOTER_LEGAL, FOOTER_PRINCIPAL, CURSOS_PARA_EMPEZAR,
 } from '../config/navEdvanta';
 import { COMUNIDADES } from '../data/comunidadesSalud';
-import { APERTURA, CLASE_DE_MUESTRA, ESTUDIAR_GRATIS, LAMINAS } from '../data/edvanta/heroInicio';
+import { CLASE_DE_MUESTRA, ESTUDIAR_GRATIS, PORTADA } from '../data/edvanta/heroInicio';
 import { ESCUELAS } from '../data/edvanta/escuelas';
 import { FILAS_DE_CURSOS, filasDeCursos, filasDelAula } from '../data/edvanta/filasDeCursos';
 import { cursoPropio } from '../data/edvanta/catalogoInicio';
@@ -37,7 +36,7 @@ import { GUIAS_VENTA } from '../data/guiasVenta';
 import BibliotecaHome from '../pages/BibliotecaHome';
 import { safeNextPath } from '../lib/authRedirect';
 import {
-  aperturaDelInicio, datosDeCursosDelInicio, encabezadoDelInicio, filaDelInicio, primerasFilasDelInicio,
+  datosDeCursosDelInicio, encabezadoDelInicio, filaDelInicio, portadaDelInicio, primerasFilasDelInicio,
 } from '../../scripts/lib/enlaces-del-inicio.mjs';
 
 const raiz = path.resolve(__dirname, '../..');
@@ -88,9 +87,9 @@ describe('el inicio del HTML es igual al que dibuja la aplicación', () => {
     expect(esqueleto(deHtml(encabezadoDelInicio()))).toEqual(esqueleto(container.querySelector('.encabezado')));
   });
 
-  it('la apertura, con un solo botón', () => {
-    const { container } = montar(<AperturaInicio />);
-    expect(esqueleto(deHtml(aperturaDelInicio()))).toEqual(esqueleto(container.querySelector('.apt')));
+  it('la portada, con un solo botón', () => {
+    const { container } = montar(<Hero />);
+    expect(esqueleto(deHtml(portadaDelInicio()))).toEqual(esqueleto(container.querySelector('.hs')));
   });
 
   it('las filas de cursos, con y sin portada', () => {
@@ -157,86 +156,39 @@ describe('pie de página', () => {
   });
 });
 
-describe('carrusel del inicio', () => {
-  const activa = (c) => [...c.querySelectorAll('.sl')].findIndex((s) => s.classList.contains('on'));
-
-  it('sus láminas llevan h2 y las ocultas no reciben el foco', () => {
-    const { container } = montar(<Hero />);
-    expect(container.querySelectorAll('h1')).toHaveLength(0);
-    expect(container.querySelectorAll('.sl')).toHaveLength(5);
-    const ocultas = [...container.querySelectorAll('.sl:not(.on)')];
-    for (const s of ocultas) {
-      expect(s.getAttribute('aria-hidden')).toBe('true');
-      for (const a of s.querySelectorAll('a')) expect(a.getAttribute('tabindex')).toBe('-1');
-    }
-  });
-
-  it('avanza solo, se pausa y no sigue después de elegir una lámina', () => {
-    vi.useFakeTimers();
-    const { container } = montar(<Hero />);
-    act(() => { vi.advanceTimersByTime(7000); });
-    expect(activa(container)).toBe(1);
-    fireEvent.click(screen.getByRole('button', { name: 'Pausar las portadas' }));
-    act(() => { vi.advanceTimersByTime(21000); });
-    expect(activa(container)).toBe(1);
-    fireEvent.click(screen.getByRole('button', { name: 'Reproducir las portadas' }));
-    act(() => { vi.advanceTimersByTime(7000); });
-    expect(activa(container)).toBe(2);
-    fireEvent.click(screen.getByRole('button', { name: 'Portada 5 de 5' }));
-    act(() => { vi.advanceTimersByTime(21000); });
-    expect(activa(container)).toBe(4);
-    fireEvent.click(screen.getByRole('button', { name: 'Portada siguiente' }));
-    expect(activa(container)).toBe(0);
-    fireEvent.keyDown(screen.getByRole('button', { name: 'Portada siguiente' }), { key: 'ArrowLeft' });
-    expect(activa(container)).toBe(4);
-  });
-
-  it('con «reducir movimiento» no avanza solo', () => {
-    vi.useFakeTimers();
-    const antes = window.matchMedia;
-    window.matchMedia = () => ({ matches: true, addEventListener() {}, removeEventListener() {} });
-    try {
-      const { container } = montar(<Hero />);
-      act(() => { vi.advanceTimersByTime(30000); });
-      expect(activa(container)).toBe(0);
-    } finally { window.matchMedia = antes; }
-  });
-});
-
 describe('página de inicio', () => {
   const secciones = ['Calidad farmacéutica', 'Farmacología y farmacia clínica', 'Asuntos regulatorios', 'Elige tu escuela', 'Guías y ebooks', 'Comunidades a las que te puedes unir', 'Termina el curso y muestra lo que sabes', 'Guías y kits para tu trabajo'];
   beforeEach(() => { vi.stubGlobal('fetch', conCursos()); });
   afterEach(() => vi.unstubAllGlobals());
 
-  it('sin sesión abre con la apertura y los cursos: Calidad, Farmacología y Regulatorios', async () => {
+  it('sin sesión abre con una sola portada y los cursos: Calidad, Farmacología y Regulatorios', async () => {
     const { container } = montar(<BibliotecaHome />);
     await act(async () => {});
     const h1 = [...container.querySelectorAll('h1')].map((h) => h.textContent);
-    expect(h1).toEqual(['Cursos de farmacia online con certificado.']);
+    expect(h1).toEqual(['Estudia gratis y obtén un certificado de capacitación oficial.']);
     const titulos = [...container.querySelectorAll('h2')].map((h) => h.textContent);
     for (const t of secciones) expect(titulos).toContain(t);
-    // Nada va antes de los cursos, y el carrusel queda después.
-    const enOrden = [...container.querySelectorAll('.apt, .fdc, .hs')].map((e) => e.id);
-    expect(enOrden.slice(0, 5)).toEqual(['inicio', 'cursos-calidad', 'cursos-farmacologia', 'cursos-regulatorios', 'portadas']);
+    const enOrden = [...container.querySelectorAll('.fdc, .hs')].map((e) => e.id);
+    expect(enOrden.slice(0, 4)).toEqual(['inicio', 'cursos-calidad', 'cursos-farmacologia', 'cursos-regulatorios']);
+    expect(container.querySelectorAll('.hs .ha')).toHaveLength(1);
     expect(enOrden).toContain('cursos-marketing');
     expect(document.title).toBe('Edvanta | Cursos de farmacia online con certificado');
   });
 
-  it('con sesión abre con el inicio del estudiante, sin carrusel', async () => {
+  it('con sesión abre con el inicio del estudiante, sin portada', async () => {
     sesion.user = { id: 'u1' };
     const { container } = montar(<BibliotecaHome />);
     await act(async () => {});
     expect(screen.getByText('inicio del estudiante')).toBeTruthy();
-    expect(container.querySelector('.apt')).toBeNull();
     expect(container.querySelector('.hs')).toBeNull();
     expect(container.querySelector('#cursos-calidad')).toBeTruthy();
     expect(container.querySelectorAll('h1')).toHaveLength(1);
   });
 
-  it('la apertura tiene un solo botón: crear la cuenta y entrar al aula', async () => {
+  it('la portada tiene un solo botón: crear la cuenta y entrar al aula', async () => {
     const { container } = montar(<BibliotecaHome />);
     await act(async () => {});
-    const enlaces = [...container.querySelectorAll('.apt a')].map((a) => [a.textContent, a.getAttribute('href')]);
+    const enlaces = [...container.querySelectorAll('.hs a')].map((a) => [a.textContent, a.getAttribute('href')]);
     expect(enlaces).toEqual([['Estudiar gratis', '/cuenta?modo=registro&next=%2Faula']]);
     expect(safeNextPath(new URL(ESTUDIAR_GRATIS, 'https://edvanta.co').searchParams.get('next'))).toBe('/aula');
   });
@@ -267,13 +219,12 @@ describe('datos del inicio', () => {
     for (const slug of [...GUIAS_DEL_INICIO.profesionales, ...GUIAS_DEL_INICIO.pacientes]) {
       expect(GUIAS_VENTA.find((g) => g.slug === slug)?.portada, slug).toBeTruthy();
     }
-    expect(GUIAS_VENTA.some((g) => LAMINAS.some((l) => l.ficha[3] === `/guia/${g.slug}`))).toBe(true);
   });
 
   it('las imágenes existen', () => {
     const rutas = [
       '/img/logo-edvanta.svg', '/img/inicio/comunidades-tarjeta.webp',
-      ...[APERTURA, ...LAMINAS].flatMap(({ imagen: i }) => [i.src, i.movil, ...i.srcSet.split(', ').map((p) => p.split(' ')[0])]),
+      ...[PORTADA].flatMap(({ imagen: i }) => [i.src, i.movil, ...i.srcSet.split(', ').map((p) => p.split(' ')[0])]),
       ...ESCUELAS.map((e) => FOTO_DE_ESCUELA[e.slug]),
       ...GRUPOS_DEL_INICIO.map((g) => g.imagen),
       ...MUNDOS.flatMap((m) => [m.imagen, m.imagen.replace('.webp', '-480.webp')]),

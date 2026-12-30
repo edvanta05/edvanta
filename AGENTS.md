@@ -262,8 +262,8 @@ Backend:
 ## Los cursos primero en el inicio (30-dic-2026)
 
 - Orden pedido por Karla: Calidad, Farmacología y Asuntos regulatorios. Vive en `src/data/edvanta/filasDeCursos.js` (filas del inicio, `/escuelas` y Mi aula) y en el orden de `ESCUELAS` (menú, pie, `/cursos`).
-- El inicio abre con `AperturaInicio.jsx` y un solo botón, «Estudiar gratis» → `/cuenta?modo=registro&next=%2Faula`. No sumar botones ahí. El carrusel (`Hero.jsx`, cinco láminas) va después de «Elige tu escuela».
-- La apertura y las primeras cinco tarjetas de cada fila van escritas en el HTML (`scripts/lib/enlaces-del-inicio.mjs`), iguales a las de React; `inicio-nuevo.test.jsx` las compara. Los cursos van también como datos en `#cursos-del-inicio`.
+- El inicio abre con una sola portada (`Hero.jsx`, texto en `PORTADA` de `heroInicio.js`) y un solo botón, «Estudiar gratis» → `/cuenta?modo=registro&next=%2Faula`. Sin carrusel y sin más botones: lo pidió Karla. No reorganizar el inicio sin que ella lo pida.
+- La portada y las primeras cinco tarjetas de cada fila van escritas en el HTML (`scripts/lib/enlaces-del-inicio.mjs`), iguales a las de React; `inicio-nuevo.test.jsx` las compara. Los cursos van también como datos en `#cursos-del-inicio`.
 - Mi aula, para quien aún no tiene cursos, muestra el catálogo entero por áreas apenas entra.
 - Un curso sin portada sale con una de texto, al final de su fila.
 - La migración 329 puso portada a 23 cursos que no tenían: Calidad, Regulatorios, Marketing y los nueve para visitadores médicos. Pedido de Karla: todas mujeres; las cinco de Marketing rubias; las de visitadores, castañas claras o de cabello negro, unas con bata de laboratorio. Las fotos se generaron en Higgsfield **sin texto**; el icono y el título se montan aparte (Figtree 750, azul `#0f2453`, icono `#127c80`, texto desde x = 780 en un lienzo de 1440×810). El texto no puede empezar antes de x ≈ 770 ni tocar a la persona: `heroes-de-portadas.py` no lo borraría. Siguen sin portada los nueve cursos para pacientes («Mi Tratamiento»).

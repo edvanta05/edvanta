@@ -110,6 +110,11 @@ const HerramientaLandingPage = lazy(() => import('./pages/HerramientaLandingPage
 const Escuelas = lazy(() => import('./pages/edvanta/Escuelas'));
 const Escuela = lazy(() => import('./pages/edvanta/Escuela'));
 const MarketingEscuela = lazy(() => import('./pages/edvanta/MarketingEscuela'));
+const MarketingLanzamientos = lazy(() => import('./pages/edvanta/marketing/Lanzamientos'));
+const MarketingMateriales = lazy(() => import('./pages/edvanta/marketing/Materiales'));
+const MarketingVisitadores = lazy(() => import('./pages/edvanta/marketing/Visitadores'));
+const MarketingLinkedin = lazy(() => import('./pages/edvanta/marketing/LinkedinEmpresas'));
+const MarketingAutomatizacion = lazy(() => import('./pages/edvanta/marketing/Automatizacion'));
 const MarketingPrograma = lazy(() => import('./pages/edvanta/MarketingPrograma'));
 const MarketingServicios = lazy(() => import('./pages/edvanta/MarketingServicios'));
 const MarketingServicio = lazy(() => import('./pages/edvanta/MarketingServicio'));
@@ -226,6 +231,11 @@ export default function App() {
         {/* Escuelas, públicos y páginas de la empresa */}
         <Route path="/escuelas" element={<Escuelas />} />
         <Route path="/escuelas/marketing-y-comunicacion-farmaceutica" element={<MarketingEscuela />} />
+        <Route path="/escuelas/marketing-y-comunicacion-farmaceutica/lanzamientos-y-eventos" element={<MarketingLanzamientos />} />
+        <Route path="/escuelas/marketing-y-comunicacion-farmaceutica/materiales-con-evidencia" element={<MarketingMateriales />} />
+        <Route path="/escuelas/marketing-y-comunicacion-farmaceutica/visitadores-medicos" element={<MarketingVisitadores />} />
+        <Route path="/escuelas/marketing-y-comunicacion-farmaceutica/linkedin-para-empresas" element={<MarketingLinkedin />} />
+        <Route path="/escuelas/marketing-y-comunicacion-farmaceutica/automatizacion-de-contenido" element={<MarketingAutomatizacion />} />
         <Route path="/escuelas/marketing-y-comunicacion-farmaceutica/programas/:slug" element={<MarketingPrograma />} />
         <Route path="/escuelas/:slug" element={<Escuela />} />
         <Route path="/guias" element={<Guias />} />

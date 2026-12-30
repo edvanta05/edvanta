@@ -16,6 +16,29 @@ quien compra un medicamento casi nunca sabe tanto como quien se lo vende, el
 error se paga con salud y la comunicación está regulada. Cada curso enseña a
 vender y a comunicar dentro de esas tres condiciones, no a pesar de ellas.
 
+## Las seis páginas de la escuela
+
+Desde el 30-dic-2026 la escuela tiene portada y cinco páginas de servicio,
+con el diseño «Edvanta Marketing» para computador y celular.
+
+| Página | Dirección |
+|---|---|
+| Portada | `/escuelas/marketing-y-comunicacion-farmaceutica` |
+| Lanzamientos y eventos | `…/lanzamientos-y-eventos` |
+| Materiales | `…/materiales-con-evidencia` |
+| Visitadores médicos | `…/visitadores-medicos` |
+| LinkedIn | `…/linkedin-para-empresas` |
+| Automatización | `…/automatizacion-de-contenido` |
+
+- Textos y direcciones: `src/data/edvanta/escuelaMarketing.js`. El HTML para
+  buscadores sale del mismo archivo (`scripts/lib/contenido-escuela-marketing.mjs`).
+- Piezas compartidas: `src/components/edvanta/escuelaMarketing.jsx`; páginas en
+  `src/pages/edvanta/MarketingEscuela.jsx` y `src/pages/edvanta/marketing/`.
+- Estilos: `src/styles/escuela-marketing.css`. Fotos: `public/img/escuelas/marketing/`.
+- Las cifras de LinkedIn son de un perfil real y llevan fuente y fecha. Los
+  logos van siempre con el aviso de que no son clientes.
+- Sin precios ni plazos: todo servicio se cotiza en una propuesta.
+
 ## La ruta y por qué en este orden
 
 | Orden | Curso | Pregunta que responde | Por qué va aquí |

@@ -41,6 +41,8 @@ if (deStudio) console.log(`Edvanta Studio: ${deStudio} contenidos publicados en 
 const { HERRAMIENTAS } = await importar('src/data/edvanta/herramientas.js');
 const { PRODUCTOS } = await importar('src/data/edvanta/productos.js');
 const { ESCUELA_MARKETING, PROGRAMAS_MARKETING, SERVICIOS_MARKETING } = await importar('src/data/edvanta/marketing.js');
+const { PAGINAS_ESCUELA_MARKETING, fotoMarketing, jsonLdDePagina, rutaMarketing } = await importar('src/data/edvanta/escuelaMarketing.js');
+const { contenidoEscuelaMarketing } = await importar('scripts/lib/contenido-escuela-marketing.mjs');
 const { DIRECCIONES_ANTIGUAS } = await importar('src/data/edvanta/direcciones.js');
 const { nombreDeCurso, slugify } = await importar('src/lib/slug.js');
 const { RUTAS_FIJAS } = await importar('scripts/seo-rutas-fijas.mjs');
@@ -417,32 +419,22 @@ for (const [publico, u] of Object.entries(UNETE)) {
 
 /* ── Escuela de Marketing y servicios ────────────────────── */
 
-const rutaEscuelaMarketing = `/escuelas/${ESCUELA_MARKETING.slug}`;
-const canonicalEscuelaMarketing = `${SITIO}${rutaEscuelaMarketing}`;
-const htmlEscuelaMarketing = pagina({
-  titulo: 'Escuela de Marketing y Comunicación Farmacéutica | Edvanta',
-  descripcion: 'Formación para profesionales y soluciones para empresas que quieren comunicar con claridad en el sector farmacéutico y de la salud.',
-  canonical: canonicalEscuelaMarketing,
-  imagen: `${SITIO}${ESCUELA_MARKETING.imagen}`,
-  jsonLd: [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'CollectionPage',
-      name: 'Escuela de Marketing y Comunicación Farmacéutica',
-      description: 'Formación y servicios de marketing y comunicación para profesionales y empresas del sector farmacéutico y de la salud.',
-      url: canonicalEscuelaMarketing,
-      publisher: { '@type': 'Organization', name: 'Edvanta', url: SITIO },
-      ...(FECHA_DE_PAGINAS_FIJAS ? { dateModified: FECHA_DE_PAGINAS_FIJAS } : {}),
-    },
-    migas([['Inicio', `${SITIO}/`], ['Escuelas', `${SITIO}/escuelas`], ['Marketing y Comunicación', canonicalEscuelaMarketing]]),
-  ],
-  cuerpo: `<main><h1>${esc(ESCUELA_MARKETING.titulo)}</h1><p>${esc(ESCUELA_MARKETING.lead)}</p><p><a href="/empresas/marketing">Ver soluciones para empresas</a></p></main>`,
-});
-escribir(`${rutaEscuelaMarketing.slice(1)}.html`, htmlEscuelaMarketing);
-// La carpeta de programas existe: este index evita un 403 al abrir
-// la escuela con barra final.
-escribir(`${rutaEscuelaMarketing.slice(1)}/index.html`, htmlEscuelaMarketing);
-// La escuela ya figura en el sitemap base; no se duplica aquí.
+for (const p of PAGINAS_ESCUELA_MARKETING) {
+  const esPortada = p.id === 'escuela';
+  const html = pagina({
+    titulo: p.seoTitulo,
+    descripcion: p.descripcion,
+    canonical: `${SITIO}${p.ruta}`,
+    imagen: `${SITIO}${esPortada ? ESCUELA_MARKETING.imagen : fotoMarketing(p.foto).src}`,
+    jsonLd: jsonLdDePagina(p, { fecha: FECHA_DE_PAGINAS_FIJAS }),
+    cuerpo: contenidoEscuelaMarketing(p),
+  });
+  escribir(`${p.ruta.slice(1)}.html`, html);
+  // La escuela tiene carpeta propia: este index evita un 403 al abrirla
+  // con barra final. Ella ya figura en el sitemap base; no se duplica aquí.
+  if (esPortada) escribir(`${p.ruta.slice(1)}/index.html`, html);
+  else enSitemap.push({ ruta: p.ruta, prioridad: '0.8' });
+}
 
 // Programas en desarrollo: se prerenderizan para que una recarga directa
 // tenga contenido y noindex, pero no entran al sitemap ni al índice. Los
@@ -460,7 +452,7 @@ for (const p of PROGRAMAS_MARKETING.filter((x) => !x.abierto)) {
     jsonLd: [migas([
       ['Inicio', `${SITIO}/`],
       ['Escuelas', `${SITIO}/escuelas`],
-      ['Marketing y Comunicación', canonicalEscuelaMarketing],
+      ['Marketing y Comunicación', `${SITIO}${rutaMarketing('escuela')}`],
       [p.nombre, canonical],
     ])],
   }));
@@ -918,7 +910,7 @@ try {
   console.warn(`Inicio: no se pudo leer la API de cursos (${e.message}); va sin la lista de cursos.`);
 }
 const cuerpoInicio = cuerpoDelInicio({ cursos: cursosDelInicio, comunidades: COMUNIDADES, articulosPacientes });
-// La foto de la apertura se anuncia en el encabezado: es el elemento que
+// La foto de la portada se anuncia en el encabezado: es el elemento que
 // Google cronometra y así su descarga arranca antes. Los cursos van también
 // como datos, al final, para que la aplicación dibuje las filas de una vez.
 const inicioHtml = conContenidoEstatico(plantilla, cuerpoInicio)

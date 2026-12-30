@@ -1,3 +1,4 @@
+import PortadaStudio from '../components/PortadaStudio';
 /**
  * ============================================================
  *  AtenFarmaClinic.jsx — /atenfarmaclinic
@@ -163,7 +164,7 @@ export default function AtenFarmaClinic() {
                   {KITS.map((k) => (
                     <li key={k.slug}>
                       <Link to="/guias#lista">
-                        <img src={portadaChica(k.portada)} alt="" width="400" height="600" loading="lazy" decoding="async" />
+                        <PortadaStudio src={portadaChica(k.portada)} alt="" width="400" height="600" loading="lazy" decoding="async" />
                         <span><b>{k.nombre}</b><small>{k.dirigidoA}</small></span>
                       </Link>
                     </li>

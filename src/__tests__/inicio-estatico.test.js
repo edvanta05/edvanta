@@ -20,9 +20,9 @@ describe('inicio con contenido y enlaces para los buscadores', () => {
   it('el inicio enlaza las secciones, los cursos, los grupos de apoyo y los artículos para pacientes', () => {
     const html = cuerpoDelInicio({ cursos, comunidades: COMUNIDADES, articulosPacientes: pacientes });
     const hrefs = enlaces(html);
-    // Un solo h1: el de la primera lámina del carrusel.
+    // Un solo h1: el de la portada.
     const h1 = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map((m) => m[1].replace(/<[^>]+>/g, ''));
-    expect(h1).toEqual(['Cursos de farmacia online con certificado.']);
+    expect(h1).toEqual(['Estudia gratis y obtén un certificado de capacitación oficial.']);
     for (const [, href] of SECCIONES) expect(hrefs).toContain(href);
     for (const c of cursos) expect(hrefs).toContain(c.to);
     for (const c of COMUNIDADES) expect(hrefs).toContain(c.ruta);

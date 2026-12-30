@@ -4,18 +4,17 @@ import PortadaStudio from '../components/PortadaStudio';
  *  BibliotecaHome.jsx — Inicio de edvanta.co (profesionales)
  *
  *  Diseño de dic-2026:
- *   1. Apertura baja con un solo botón, «Estudiar gratis» (o el inicio del
- *      estudiante si ya entró).
+ *   1. Una sola portada con un solo botón, «Estudiar gratis»
+ *      (components/Hero.jsx), o el inicio del estudiante si ya entró.
  *   2. Los cursos, en filas que se deslizan y en este orden: Calidad,
  *      Farmacología y Asuntos regulatorios (pedido de Karla, 30-dic-2026;
  *      data/edvanta/filasDeCursos.js).
  *   3. Elige tu escuela.
- *   4. Carrusel de cinco láminas (components/Hero.jsx).
- *   5. Las demás áreas de cursos.
- *   6. Guías y ebooks, para profesionales y para pacientes.
- *   7. Comunidades de WhatsApp.
- *   8. El certificado, con una muestra del diploma.
- *   9. Las tres puertas: Pacientes, Instituciones y Profesionales.
+ *   4. Las demás áreas de cursos.
+ *   5. Guías y ebooks, para profesionales y para pacientes.
+ *   6. Comunidades de WhatsApp.
+ *   7. El certificado, con una muestra del diploma.
+ *   8. Las tres puertas: Pacientes, Instituciones y Profesionales.
  *  Y debajo, lo que ya tenía el inicio: kits, artículos, rutas y la
  *  encuesta corta.
  *
@@ -33,7 +32,6 @@ import {
 } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
-import AperturaInicio from '../components/AperturaInicio';
 import FilaDeCursos, { FilaDeCursosCargando } from '../components/edvanta/FilasDeCursos';
 import Hero from '../components/Hero';
 import InicioEstudiante from '../components/InicioEstudiante';
@@ -406,10 +404,9 @@ export default function BibliotecaHome() {
         {user && <h1 className="sr-only">Edvanta: tus cursos y todo el catálogo</h1>}
         {user && <InicioEstudiante nombre={nombreCorto} />}
         <div className="pg">
-          {!user && <AperturaInicio />}
+          {!user && <Hero />}
           <PrimerosCursos cargando={cargando} filas={filas} />
           <SeccionEscuelas />
-          {!user && <Hero />}
           <MasCursos filas={filas} />
           <SeccionGuias />
           <SeccionComunidades />

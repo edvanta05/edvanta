@@ -390,7 +390,7 @@ export const TEXTOS_DE_PORTADA = {
       { p: "¿Necesito formación en salud para esta escuela?", r: "No para empezar. Si vienes de mercadeo o comunicación, los cursos explican el vocabulario clínico que necesitas; si vienes de la salud, te darán la parte de comunicación que no se enseña en el pregrado." },
       { p: "¿Enseña a hacer publicidad de medicamentos?", r: "Enseña qué permite y qué prohíbe la norma, y cómo comunicar con evidencia dentro de esos límites. No enseña a saltarse requisitos: la publicidad de medicamentos tiene reglas y sanciones." },
     ],
-    enlaces: [['Ver todas las escuelas', '/escuelas'], ['Ver los cursos', '/cursos'], ['Ver las competencias', '/competencias']],
+    enlaces: [['Servicios de marketing para empresas', '/empresas/marketing'], ['Ver todas las escuelas', '/escuelas'], ['Ver los cursos', '/cursos'], ['Ver las competencias', '/competencias']],
   },
 
   '/empleo/plantillas-de-correo-para-recursos-humanos': {

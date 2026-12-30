@@ -214,7 +214,7 @@ const edicionWeb = new Set([
 export const portadaVisible = (ruta) => edicionWeb.has(ruta)
   ? ruta.replace('/img/ebooks/', '/img/ebooks-editorial/')
   : typeof ruta === 'string' && ruta.startsWith('/img/portadas/') && ruta.endsWith('.webp')
-  ? ruta + '?v=afc-2912' : ruta;
+  ? ruta + '?v=ed-3012' : ruta;
 
 export const portadaChica = (ruta) => (esPortadaFinal(ruta) && !ruta.endsWith('-400.webp') ? ruta.replace(/\.webp$/, '-400.webp') : ruta);
 
