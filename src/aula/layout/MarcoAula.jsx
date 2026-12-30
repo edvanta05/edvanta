@@ -21,6 +21,7 @@ import { get, post } from '../api';
 import { Avatar, Carga, cx, haceCuanto, inicialesDe } from '../comunidad/piezas';
 import { homeFor, useAulaSession } from '../session';
 import { esDeInstitucion } from '../institucion';
+import { marcaDeEmpresa } from '../../data/marcasDeEmpresa';
 import { AULA_INSTITUCIONAL, Link, LinkDeOtraAula, NavLink, useBaseAula } from '../navegacion';
 import '../aula-nueva.css';
 import '../aula-red.css';
@@ -214,6 +215,7 @@ export default function MarcoAula({ children }) {
   // En el campus manda la institución: su nombre en el menú y un acento
   // propio, para que nadie confunda su capacitación con el aula abierta.
   const institucion = user.companyName || 'tu institución';
+  const marca = campus ? marcaDeEmpresa(institucion) : null;
   // «Materiales» es de las empresas: quien no pertenece a una no lo ve.
   const visibles = MENU.filter((m) => !(m.exacto && user.role === 'empresa') && (!m.soloEmpresa || user.companyId) && (!m.soloRol || m.soloRol === user.role)
     && !(m.soloProfesional && esDeInstitucion(user)));
@@ -241,7 +243,12 @@ export default function MarcoAula({ children }) {
               <X className="i" aria-hidden="true" /><span className="sr-only">Cerrar el menú</span>
             </button>
           </div>
-          {campus && <p className="sdi"><Building2 className="i" aria-hidden="true" /><b>{institucion}</b><small>Capacitación de tu equipo</small></p>}
+          {campus && (
+            <p className="sdi">
+              {marca ? <img src={marca.logo} width={marca.ancho} height={marca.alto} alt={marca.nombre} /> : <><Building2 className="i" aria-hidden="true" /><b>{institucion}</b></>}
+              <small>Capacitación empresarial</small>
+            </p>
+          )}
           <nav className="nv" aria-label={campus ? 'Campus' : 'Aula'}>{enlaces(visibles)}</nav>
           <nav className="n2" aria-label="Aprender">
             <b>{campus ? 'Por tu cuenta' : 'Aprender'}</b>
@@ -262,7 +269,11 @@ export default function MarcoAula({ children }) {
               <span className="sr-only">{menu ? 'Cerrar el menú' : 'Abrir el menú'}</span>
             </button>
             <Link className="logo lm" to="/" aria-label="Edvanta, ir al inicio"><img src="/img/logo-edvanta.png" width="84" height="46" alt="Edvanta" /></Link>
-            {campus && <span className="tbi" title={institucion}><Building2 className="i" aria-hidden="true" />{institucion}</span>}
+            {campus && (
+              <span className={cx('tbi', marca && 'tbi-m')} title={institucion}>
+                {marca ? <img src={marca.logo} width={marca.ancho} height={marca.alto} alt={marca.nombre} /> : <><Building2 className="i" aria-hidden="true" />{institucion}</>}
+              </span>
+            )}
             <GlobalSearch />
             <BotonMensajes sinLeer={mensajes} activo={/^\/(?:aula|campus)\/mensajes(?:\/|$)/.test(pathname)} />
             <Avisos />

@@ -3,8 +3,9 @@
  *  Escuelas.jsx — /escuelas
  *
  *  Las cinco escuelas de Edvanta, cada una con lo que hoy tiene
- *  publicado. El número de cursos sale de la base de datos, no de un
- *  texto escrito a mano.
+ *  publicado y, debajo, sus cursos en filas que se deslizan por área
+ *  (data/edvanta/filasDeCursos.js). El número de cursos sale de la base
+ *  de datos, no de un texto escrito a mano.
  * ============================================================
  */
 
@@ -12,9 +13,12 @@ import { useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import SiteHeader from '../../components/edvanta/SiteHeader';
 import SiteFooter from '../../components/edvanta/SiteFooter';
+import FilaDeCursos from '../../components/edvanta/FilasDeCursos';
 import { Boton, Flecha } from '../../components/edvanta/instituciones';
 import { Estado, HeroeFondo, cuantos, useCursos } from '../../components/edvanta/piezasCatalogo';
 import { ESCUELAS, cursoEnEscuela, escuelaEnDesarrollo } from '../../data/edvanta/escuelas';
+import { cursoPropio } from '../../data/edvanta/catalogoInicio';
+import { filasDeCursos } from '../../data/edvanta/filasDeCursos';
 import { updatePageSeo } from '../../utils/seo';
 
 export default function Escuelas() {
@@ -23,10 +27,11 @@ export default function Escuelas() {
     () => Object.fromEntries(ESCUELAS.map((e) => [e.slug, cursos.filter((c) => cursoEnEscuela(c, e)).length])),
     [cursos],
   );
+  const filas = useMemo(() => filasDeCursos(cursos.map(cursoPropio), { edutin: [] }), [cursos]);
 
   useEffect(() => updatePageSeo({
     title: 'Escuelas de Edvanta | Formación farmacéutica y habilidades',
-    description: 'Cinco escuelas: Salud y Farmacia Clínica, Calidad y Producción, Asuntos Regulatorios, Habilidades Blandas, y Marketing y Comunicación.',
+    description: 'Cinco escuelas: Calidad y Producción, Salud y Farmacia Clínica, Asuntos Regulatorios, Habilidades Blandas, y Marketing y Comunicación.',
     canonical: 'https://edvanta.co/escuelas',
   }), []);
 
@@ -76,6 +81,15 @@ export default function Escuelas() {
             </ul>
           </div>
         </section>
+
+        {filas.length > 0 && (
+          <section className="s2 cursos-1" id="cursos">
+            <div className="wrap">
+              {filas.map((f) => <FilaDeCursos key={f.id} fila={f} />)}
+              <div className="act centro"><Boton to="/cursos" tono="s">Ver todos los cursos</Boton></div>
+            </div>
+          </section>
+        )}
       </main>
       <SiteFooter />
     </div>

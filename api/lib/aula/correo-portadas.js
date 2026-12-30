@@ -25,6 +25,13 @@ const EDITORIALES_2026 = [
   'oratoria-digital-camara', 'presentaciones-efectivas', 'psicofarmacologia', 'quimioterapia-antineoplasica',
   'radiofarmacos', 'renovacion-registros-sanitarios', 'respuesta-requerimientos-invima', 'servicio-cliente-paciente',
   'suplementos-dietarios', 'terapias-dirigidas-oncologia', 'vacunas', 'validaciones-calificaciones', 'vitales-no-disponibles',
+  // Migración 329 (30-dic-2026).
+  'asuntos-regulatorios-colombia', 'auditoria-calidad-farmaceutica', 'bpm-industria-farmaceutica', 'buenas-practicas-documentacion',
+  'fundamentos-marketing-farmaceutico', 'gestion-desviaciones-capa', 'gestion-riesgos-calidad', 'manipulacion-alimentos',
+  'marketing-digital-farmaceutico', 'marketing-droguerias-farmacias', 'publicidad-promocion-etica',
+  'registro-sanitario-medicamentos-invima', 'validacion-metodos-analiticos', 'visita-medica-evidencia',
+  'visita-bexaroteno', 'visita-cosmeticos', 'visita-dapoxetina', 'visita-interferon-colirio', 'visita-lidocaina-parche',
+  'visita-liraglutida', 'visita-metoprolol', 'visita-pidotimod', 'visita-vitamina-d',
 ];
 
 /** Portada del catálogo → JPG del correo. */

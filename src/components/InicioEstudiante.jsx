@@ -18,6 +18,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ChevronLeft, ChevronRight, GraduationCap } from 'lucide-react';
+import { portadaDeEmpresa } from '../data/marcasDeEmpresa';
 import { misCursos } from '../lib/misCursos';
 import { rutaEnAula } from '../aula/rutas';
 
@@ -45,7 +46,7 @@ function Tarjeta({ curso }) {
   // aula, con sesión y sin caché, que es como tiene que ir.
   const portada = curso.coverFileId
     ? (curso.kind === 'edvanta' ? `/api/cursos-edvanta/${curso.courseId}/portada` : `/api/aula/files/${curso.coverFileId}`)
-    : curso.coverUrl;
+    : curso.coverUrl || portadaDeEmpresa(curso);
   return (
     <article className="flex w-[17rem] shrink-0 snap-start flex-col overflow-hidden rounded-2xl border border-edvanta-border bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-lg sm:w-[19rem]">
       <div className="relative aspect-[16/9] shrink-0 bg-edvanta-light">
@@ -60,7 +61,10 @@ function Tarjeta({ curso }) {
         )}
       </div>
       <div className="flex flex-1 flex-col gap-3 p-4">
-        <h3 className="line-clamp-2 text-base font-bold leading-snug text-edvanta-deep">{curso.title}</h3>
+        <div>
+          {curso.kind === 'empresa' && <p className="mb-1 text-xs font-bold text-edvanta-tealdark">Capacitación empresarial</p>}
+          <h3 className="line-clamp-2 text-base font-bold leading-snug text-edvanta-deep">{curso.title}</h3>
+        </div>
         <div className="mt-auto flex flex-col gap-1.5">
           <div className="flex items-center justify-between text-xs font-semibold text-edvanta-muted">
             <span>{curso.lessons?.done ?? 0} de {curso.lessons?.required ?? 0} clases</span>

@@ -60,3 +60,9 @@ export const SIZES_DE_FILA = {
   // w-[84%] sm:w-[calc(50%-0.5rem)] lg:w-[calc(33.333%-0.667rem)]
   ruta: '(min-width: 1280px) 395px, (min-width: 1024px) calc(33.3vw - 32px), (min-width: 640px) calc(50vw - 32px), calc(84vw - 27px)',
 };
+
+/**
+ * sizes de las tarjetas de FilasDeCursos.jsx. Salen de los anchos de
+ * .fdc-p>.cd en edvanta-encabezado.css: si cambian allá, cambian aquí.
+ */
+export const SIZES_DE_DESLIZABLE = '(min-width: 1445px) 310px, (min-width: 1021px) calc(22.5vw - 15px), (min-width: 641px) 44vw, 72vw';

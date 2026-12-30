@@ -50,10 +50,13 @@ const LEVEL_LABELS = {
 
 /**
  * Reparte los cursos entre escuelas, uno de cada una, para que la primera
- * vista no sea de un solo tema. Los que no tienen portada van al final.
+ * vista no sea de un solo tema: abren Calidad, Farmacología y Asuntos
+ * Regulatorios. Los que no tienen portada van al final.
  */
+const AREAS_PRIMERO = ['Calidad', 'Farmacología', 'Asuntos Regulatorios'];
 function repartir(cursos) {
-  const grupos = [...new Set(cursos.map((c) => c.area))].map((a) => {
+  const areas = [...new Set(cursos.map((c) => c.area))];
+  const grupos = [...AREAS_PRIMERO.filter((a) => areas.includes(a)), ...areas.filter((a) => !AREAS_PRIMERO.includes(a))].map((a) => {
     const deEsta = cursos.filter((c) => c.area === a);
     return [...deEsta.filter((c) => c.coverUrl), ...deEsta.filter((c) => !c.coverUrl)];
   });

@@ -22,7 +22,7 @@
  * ============================================================
  */
 
-import { useCallback, useEffect, useId, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import {
   ArrowLeft, ArrowRight, Award, BookOpen, BrainCircuit, Briefcase, Check, ChevronDown, Clock, FileCheck2,
@@ -34,6 +34,7 @@ import { areaPorId, cursoPropio, portadaDeArticulo } from '../../data/edvanta/ca
 import { portadaDeRuta } from '../../data/edvanta/imagenes';
 import { formatoPrecio } from '../../data/edvanta/productos';
 import { enviarSolicitud } from '../../lib/solicitudes';
+import { useFilaDeslizable } from '../../lib/useFilaDeslizable';
 import { trackEvent } from '../../utils/analytics';
 import { BotonWhatsApp, enlaceWhatsApp, irAWhatsApp, prepararVentana } from './embudo';
 import { InsigniaDescuento } from './promo';
@@ -43,6 +44,35 @@ import { SIZES_DE_FILA, srcsetDe } from '../../data/imagenesResponsivas';
 import { cargarRecientes } from '../../lib/articulosRecientes';
 
 /* ── Datos ─────────────────────────────────────────────────── */
+
+/** Los cursos que el build dejó escritos en el HTML del inicio (prerenderizar-paginas.mjs). */
+function cursosDelHtml() {
+  try {
+    const datos = JSON.parse(document.getElementById('cursos-del-inicio')?.textContent || '[]');
+    return Array.isArray(datos) ? datos.map(cursoPropio) : [];
+  } catch { return []; }
+}
+
+/**
+ * Todos los cursos propios para profesionales, con o sin portada. Empieza con
+ * los que ya trae el HTML, para que las filas no parpadeen al cargar la
+ * aplicación, y los actualiza con la API.
+ */
+export function useCursosDelInicio() {
+  const [estado, setEstado] = useState(() => {
+    const cursos = cursosDelHtml();
+    return { cargando: cursos.length === 0, cursos };
+  });
+  useEffect(() => {
+    let vivo = true;
+    fetch(apiUrl('/api/cursos-edvanta?limit=400&publico=profesionales'))
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => { if (vivo) setEstado((e) => ({ cargando: false, cursos: j?.data?.length ? j.data.map(cursoPropio) : e.cursos })); })
+      .catch(() => { if (vivo) setEstado((e) => ({ ...e, cargando: false })); });
+    return () => { vivo = false; };
+  }, []);
+  return estado;
+}
 
 /** Cursos propios publicados, como tarjetas. Solo los que tienen portada. */
 export function useCursosConPortada(publico = 'profesionales') {
@@ -144,37 +174,10 @@ const ocultarSiFalla = (e) => { e.currentTarget.style.visibility = 'hidden'; };
 export function FilaDeCatalogo({
   id, titulo, subtitulo, icono, tono = 'blue', verTodo, items, render, ancho = 'curso',
 }) {
-  const pista = useRef(null);
-  const [puede, setPuede] = useState({ atras: false, adelante: false });
-
-  const medir = useCallback(() => {
-    const el = pista.current;
-    if (!el) return;
-    const atras = el.scrollLeft > 4;
-    const adelante = el.scrollLeft < el.scrollWidth - el.clientWidth - 4;
-    setPuede((p) => (p.atras === atras && p.adelante === adelante ? p : { atras, adelante }));
-  }, []);
-
-  // Se mide cuando el navegador ya calculó el diseño (ResizeObserver), no
-  // justo después de pintar las tarjetas: leer scrollWidth ahí forzaba un
-  // recálculo de diseño de unos 50 ms en el celular (PageSpeed, 21-dic-2026).
-  useEffect(() => {
-    const el = pista.current;
-    if (!el) return undefined;
-    if (typeof ResizeObserver === 'function') {
-      const ro = new ResizeObserver(() => medir());
-      ro.observe(el);
-      if (el.firstElementChild) ro.observe(el.firstElementChild);
-      return () => ro.disconnect();
-    }
-    const id = requestAnimationFrame(medir);
-    window.addEventListener('resize', medir);
-    return () => { cancelAnimationFrame(id); window.removeEventListener('resize', medir); };
-  }, [medir, items?.length]);
+  const { pista, puede, medir, mover } = useFilaDeslizable(items?.length);
 
   if (!items?.length) return null;
 
-  const mover = (dir) => pista.current?.scrollBy({ left: dir * pista.current.clientWidth * 0.9, behavior: 'smooth' });
   const flecha = 'inline-flex h-10 w-10 items-center justify-center rounded-full border border-edvanta-border bg-white text-edvanta-deep transition hover:-translate-y-0.5 hover:border-edvanta-blue/40 hover:text-edvanta-blue hover:shadow-[var(--ds-sh-sm)] disabled:pointer-events-none disabled:opacity-35';
 
   return (
