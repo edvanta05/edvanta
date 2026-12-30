@@ -258,7 +258,7 @@ El curso de [Gestión del riesgo de Edutin](https://edutin.com/sh-15970) complem
 1. International Pharmaceutical Federation. FIP Statement of Professional Standards: Code of Ethics for Pharmacists. The Hague: FIP; 2014.
 2. Beauchamp TL, Childress JF. Principles of Biomedical Ethics. 8th ed. New York: Oxford University Press; 2019.
 3. International Pharmaceutical Federation. FIP Statement of Policy on Good Pharmacy Practice. The Hague: FIP; 2011.
-4. World Medical Association. Declaration of Helsinki: Ethical Principles for Medical Research Involving Human Subjects. JAMA. 2013;310(20):2191-4.
+4. World Medical Association. World Medical Association Declaration of Helsinki: ethical principles for medical research involving human subjects. JAMA. 2013;310(20):2191-4. doi: [10.1001/jama.2013.281053](https://doi.org/10.1001/jama.2013.281053). PMID: [24141714](https://pubmed.ncbi.nlm.nih.gov/24141714/).
 5. American Pharmacists Association. Code of Ethics for Pharmacists. Washington, DC: APhA; 1994.
 6. Consejo General de Colegios Oficiales de Farmacéuticos. Código de Deontología de la Profesión Farmacéutica. Madrid: CGCOF; 2018.
 

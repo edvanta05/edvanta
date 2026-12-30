@@ -226,10 +226,10 @@ El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) profu
 ## Referencias
 
 1. World Health Organization. Global Action Plan on Antimicrobial Resistance. Geneva: WHO; 2015.
-2. Barlam TF, Cosgrove SE, Abbo LM, MacDougall C, Schuetz AN, Septimus EJ, et al. Implementing an antibiotic stewardship program: guidelines by the IDSA and SHEA. Clin Infect Dis. 2016;62(10):e51-77.
-3. Dellit TH, Owens RC, McGowan JE Jr, Gerding DN, Weinstein RA, Burke JP, et al. IDSA/SHEA guidelines for developing an institutional program to enhance antimicrobial stewardship. Clin Infect Dis. 2007;44(2):159-77.
-4. Metlay JP, Waterer GW, Long AC, Anzueto A, Brozek J, Crothers K, et al. Diagnosis and treatment of adults with community-acquired pneumonia. Am J Respir Crit Care Med. 2019;200(7):e45-67.
-5. Tamma PD, Avdic E, Li DX, Dzintars K, Cosgrove SE. Association of adverse events with antibiotic use in hospitalized patients. JAMA Intern Med. 2017;177(9):1308-15.
+2. Barlam TF, Cosgrove SE, Abbo LM, MacDougall C, Schuetz AN, Septimus EJ, et al. Implementing an Antibiotic Stewardship Program: Guidelines by the Infectious Diseases Society of America and the Society for Healthcare Epidemiology of America. Clin Infect Dis. 2016;62(10):e51-77. doi: [10.1093/cid/ciw118](https://doi.org/10.1093/cid/ciw118). PMID: [27080992](https://pubmed.ncbi.nlm.nih.gov/27080992/).
+3. Dellit TH, Owens RC, McGowan JE Jr, Gerding DN, Weinstein RA, Burke JP, et al. Infectious Diseases Society of America and the Society for Healthcare Epidemiology of America guidelines for developing an institutional program to enhance antimicrobial stewardship. Clin Infect Dis. 2007;44(2):159-77. doi: [10.1086/510393](https://doi.org/10.1086/510393). PMID: [17173212](https://pubmed.ncbi.nlm.nih.gov/17173212/).
+4. Metlay JP, Waterer GW, Long AC, Anzueto A, Brozek J, Crothers K, et al. Diagnosis and Treatment of Adults with Community-acquired Pneumonia. An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America. Am J Respir Crit Care Med. 2019;200(7):e45-e67. doi: [10.1164/rccm.201908-1581ST](https://doi.org/10.1164/rccm.201908-1581ST). PMID: [31573350](https://pubmed.ncbi.nlm.nih.gov/31573350/).
+5. Tamma PD, Avdic E, Li DX, Dzintars K, Cosgrove SE. Association of Adverse Events With Antibiotic Use in Hospitalized Patients. JAMA Intern Med. 2017;177(9):1308-1315. doi: [10.1001/jamainternmed.2017.1938](https://doi.org/10.1001/jamainternmed.2017.1938). PMID: [28604925](https://pubmed.ncbi.nlm.nih.gov/28604925/).
 6. O'Neill J. Tackling Drug-Resistant Infections Globally: Final Report and Recommendations. Review on Antimicrobial Resistance. 2016.
 
 ## Aviso médico

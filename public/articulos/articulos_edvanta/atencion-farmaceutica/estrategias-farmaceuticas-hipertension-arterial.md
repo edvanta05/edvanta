@@ -157,7 +157,7 @@ El manejo farmacéutico de la HTA requiere conocimientos actualizados y habilida
 
 ## Referencias
 
-1. Whelton PK, et al. 2017 ACC/AHA Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults. Hypertension. 2018;71(6):e13-e115.
-2. Williams B, et al. 2018 ESC/ESH Guidelines for the management of arterial hypertension. Eur Heart J. 2018;39(33):3021-3104.
-3. Santschi V, et al. Impact of pharmacist care in the management of cardiovascular disease risk factors: a systematic review and meta-analysis of randomized trials. Arch Intern Med. 2011;171(16):1441-1453.
+1. Whelton PK, Carey RM, Aronow WS, Casey DE Jr, Collins KJ, Dennison Himmelfarb C, et al. 2017 ACC/AHA/AAPA/ABC/ACPM/AGS/APhA/ASH/ASPC/NMA/PCNA Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. Hypertension. 2018;71(6):e13-e115. doi: [10.1161/HYP.0000000000000065](https://doi.org/10.1161/HYP.0000000000000065). PMID: [29133356](https://pubmed.ncbi.nlm.nih.gov/29133356/).
+2. Williams B, Mancia G, Spiering W, Agabiti Rosei E, Azizi M, Burnier M, et al. 2018 ESC/ESH Guidelines for the management of arterial hypertension. Eur Heart J. 2018;39(33):3021-3104. doi: [10.1093/eurheartj/ehy339](https://doi.org/10.1093/eurheartj/ehy339). PMID: [30165516](https://pubmed.ncbi.nlm.nih.gov/30165516/).
+3. Santschi V, Chiolero A, Burnand B, Colosimo AL, Paradis G. Impact of pharmacist care in the management of cardiovascular disease risk factors: a systematic review and meta-analysis of randomized trials. Arch Intern Med. 2011;171(16):1441-53. doi: [10.1001/archinternmed.2011.399](https://doi.org/10.1001/archinternmed.2011.399). PMID: [21911628](https://pubmed.ncbi.nlm.nih.gov/21911628/).
 4. World Health Organization. Guideline for the pharmacological treatment of hypertension in adults. Geneva: WHO; 2021.

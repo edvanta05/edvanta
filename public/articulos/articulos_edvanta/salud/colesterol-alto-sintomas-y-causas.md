@@ -87,6 +87,6 @@ En adultos sin factores de riesgo, cada 4 a 6 años puede ser suficiente. Con di
 ## Fuentes
 
 - European Society of Cardiology. 2019 ESC/EAS Guidelines for the management of dyslipidaemias. European Heart Journal 2020;41:111-188. [Ver fuente](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Dyslipidaemias-Management-of)
-- American Heart Association. 2018 AHA/ACC Guideline on the Management of Blood Cholesterol. Circulation 2019;139:e1082-e1143. [Ver fuente](https://www.ahajournals.org/doi/10.1161/CIR.0000000000000625)
+- Grundy SM, Stone NJ, Bailey AL, Beam C, Birtcher KK, Blumenthal RS, et al. 2018 AHA/ACC/AACVPR/AAPA/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Blood Cholesterol: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. Circulation. 2019;139(25):e1082-e1143. doi: [10.1161/CIR.0000000000000625](https://doi.org/10.1161/CIR.0000000000000625). PMID: [30586774](https://pubmed.ncbi.nlm.nih.gov/30586774/).
 - National Heart, Lung, and Blood Institute. Blood Cholesterol. [Ver fuente](https://www.nhlbi.nih.gov/health/blood-cholesterol)
 - Centers for Disease Control and Prevention. About Cholesterol. [Ver fuente](https://www.cdc.gov/cholesterol/about/index.html)

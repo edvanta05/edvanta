@@ -75,5 +75,5 @@ Puede, si es muy grande o si comes poca proteína y no haces ejercicio de fuerza
 
 ## Fuentes
 
-- Mifflin MD, St Jeor ST, et al. A new predictive equation for resting energy expenditure in healthy individuals. *American Journal of Clinical Nutrition*, 1990. [doi:10.1093/ajcn/51.2.241](https://doi.org/10.1093/ajcn/51.2.241).
+- Mifflin MD, St Jeor ST, Hill LA, Scott BJ, Daugherty SA, Koh YO. A new predictive equation for resting energy expenditure in healthy individuals. Am J Clin Nutr. 1990;51(2):241-7. doi: [10.1093/ajcn/51.2.241](https://doi.org/10.1093/ajcn/51.2.241). PMID: [2305711](https://pubmed.ncbi.nlm.nih.gov/2305711/).
 - Organización Mundial de la Salud. [Obesidad y sobrepeso](https://www.who.int/es/news-room/fact-sheets/detail/obesity-and-overweight).

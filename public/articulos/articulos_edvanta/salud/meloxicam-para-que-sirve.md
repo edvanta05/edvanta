@@ -187,7 +187,7 @@ Sí. En Colombia hay productos que combinan el meloxicam con otros principios ac
 
 - Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Meloxicam Cinfa 15 mg comprimidos EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/69094/FT_69094.html
 - Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Coxib and traditional NSAID Trialists' (CNT) Collaboration; Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi:10.1016/S0140-6736(13)60900-9
+- Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
 - Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
 
 ## Sobre este artículo

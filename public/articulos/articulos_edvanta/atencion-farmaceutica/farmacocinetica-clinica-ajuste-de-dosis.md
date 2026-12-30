@@ -266,10 +266,10 @@ El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) profu
 ## Referencias
 
 1. Rowland M, Tozer TN. Clinical Pharmacokinetics and Pharmacodynamics: Concepts and Applications. 4th ed. Philadelphia: Lippincott Williams & Wilkins; 2011.
-2. Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976;16(1):31-41.
-3. Levey AS, Stevens LA, Schmid CH, Zhang YL, Castro AF 3rd, Feldman HI, et al. A new equation to estimate glomerular filtration rate. Ann Intern Med. 2009;150(9):604-12.
-4. Pugh RN, Murray-Lyon IM, Dawson JL, Pietroni MC, Williams R. Transection of the oesophagus for bleeding oesophageal varices. Br J Surg. 1973;60(8):646-9.
-5. Rybak MJ, Le J, Lodise TP, Levine DP, Bradley JS, Liu C, et al. Therapeutic monitoring of vancomycin for serious methicillin-resistant Staphylococcus aureus infections. Am J Health Syst Pharm. 2020;77(11):835-64.
+2. Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976;16(1):31-41. doi: [10.1159/000180580](https://doi.org/10.1159/000180580). PMID: [1244564](https://pubmed.ncbi.nlm.nih.gov/1244564/).
+3. Levey AS, Stevens LA, Schmid CH, Zhang YL, Castro AF 3rd, Feldman HI, et al. A new equation to estimate glomerular filtration rate. Ann Intern Med. 2009;150(9):604-12. doi: [10.7326/0003-4819-150-9-200905050-00006](https://doi.org/10.7326/0003-4819-150-9-200905050-00006). PMID: [19414839](https://pubmed.ncbi.nlm.nih.gov/19414839/).
+4. Pugh RN, Murray-Lyon IM, Dawson JL, Pietroni MC, Williams R. Transection of the oesophagus for bleeding oesophageal varices. Br J Surg. 1973;60(8):646-9. doi: [10.1002/bjs.1800600817](https://doi.org/10.1002/bjs.1800600817). PMID: [4541913](https://pubmed.ncbi.nlm.nih.gov/4541913/).
+5. Rybak MJ, Le J, Lodise TP, Levine DP, Bradley JS, Liu C, et al. Therapeutic monitoring of vancomycin for serious methicillin-resistant Staphylococcus aureus infections: A revised consensus guideline and review by the American Society of Health-System Pharmacists, the Infectious Diseases Society of America, the Pediatric Infectious Diseases Society, and the Society of Infectious Diseases Pharmacists. Am J Health Syst Pharm. 2020;77(11):835-864. doi: [10.1093/ajhp/zxaa036](https://doi.org/10.1093/ajhp/zxaa036). PMID: [32191793](https://pubmed.ncbi.nlm.nih.gov/32191793/).
 6. Winter ME. Basic Clinical Pharmacokinetics. 5th ed. Philadelphia: Lippincott Williams & Wilkins; 2010.
 
 ## Aviso médico

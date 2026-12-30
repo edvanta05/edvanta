@@ -274,11 +274,11 @@ El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) propo
 
 ## Referencias
 
-1. Matzke GR, Aronoff GR, Atkinson AJ Jr, Bennett WM, Decker BS, Eckardt KU, et al. Drug dosing consideration in patients with acute and chronic kidney disease. Kidney Int. 2011;80(11):1122-37.
-2. Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976;16(1):31-41.
+1. Matzke GR, Aronoff GR, Atkinson AJ Jr, Bennett WM, Decker BS, Eckardt KU, et al. Drug dosing consideration in patients with acute and chronic kidney disease-a clinical update from Kidney Disease: Improving Global Outcomes (KDIGO). Kidney Int. 2011;80(11):1122-37. doi: [10.1038/ki.2011.322](https://doi.org/10.1038/ki.2011.322). PMID: [21918498](https://pubmed.ncbi.nlm.nih.gov/21918498/).
+2. Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976;16(1):31-41. doi: [10.1159/000180580](https://doi.org/10.1159/000180580). PMID: [1244564](https://pubmed.ncbi.nlm.nih.gov/1244564/).
 3. Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2012 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int Suppl. 2013;3:1-150.
-4. Munar MY, Singh H. Drug dosing adjustments in patients with chronic kidney disease. Am Fam Physician. 2007;75(10):1487-96.
-5. Hassan Y, Al-Ramahi R, Abd Aziz N, Ghazali R. Drug use and dosing in chronic kidney disease. Ann Acad Med Singap. 2009;38(12):1095-103.
+4. Munar MY, Singh H. Drug dosing adjustments in patients with chronic kidney disease. Am Fam Physician. 2007;75(10):1487-96. PMID: [17555141](https://pubmed.ncbi.nlm.nih.gov/17555141/).
+5. Hassan Y, Al-Ramahi R, Abd Aziz N, Ghazali R. Drug use and dosing in chronic kidney disease. Ann Acad Med Singap. 2009;38(12):1095-103. PMID: [20052447](https://pubmed.ncbi.nlm.nih.gov/20052447/).
 6. Aronoff GR, Bennett WM, Berns JS, Brier ME, Kasbekar N, Mueller BA, et al. Drug Prescribing in Renal Failure: Dosing Guidelines for Adults and Children. 5th ed. Philadelphia: American College of Physicians; 2007.
 
 ## Aviso médico

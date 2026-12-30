@@ -85,7 +85,7 @@ Induce sueño al principio, pero fragmenta el descanso y empeora la apnea. No es
 
 ## Fuentes
 
-- Riemann D, Espie CA, Altena E, Arnardottir ES, Baglioni C, Bassetti CLA, et al. The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023. J Sleep Res. 2023;32(6):e14035. [Ver fuente](https://onlinelibrary.wiley.com/doi/10.1111/jsr.14035)
-- American Academy of Sleep Medicine. Behavioral and psychological treatments for chronic insomnia disorder in adults: an AASM clinical practice guideline. J Clin Sleep Med. 2021;17(2):255-262. [Ver fuente](https://jcsm.aasm.org/doi/10.5664/jcsm.8986)
+- Riemann D, Espie CA, Altena E, Arnardottir ES, Baglioni C, Bassetti CLA, et al. The European Insomnia Guideline: An update on the diagnosis and treatment of insomnia 2023. J Sleep Res. 2023;32(6):e14035. doi: [10.1111/jsr.14035](https://doi.org/10.1111/jsr.14035). PMID: [38016484](https://pubmed.ncbi.nlm.nih.gov/38016484/).
+- Edinger JD, Arnedt JT, Bertisch SM, Carney CE, Harrington JJ, Lichstein KL, et al. Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. J Clin Sleep Med. 2021;17(2):255-262. doi: [10.5664/jcsm.8986](https://doi.org/10.5664/jcsm.8986). PMID: [33164742](https://pubmed.ncbi.nlm.nih.gov/33164742/).
 - National Heart, Lung, and Blood Institute. Insomnia. [Ver fuente](https://www.nhlbi.nih.gov/health/insomnia)
 - National Institute for Health and Care Excellence. Insomnia: management. [Ver fuente](https://www.nice.org.uk/guidance/cks/topics/insomnia)

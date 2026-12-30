@@ -251,12 +251,12 @@ El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) profu
 
 ## Referencias
 
-1. Verbeeck RK. Pharmacokinetics and dosage adjustment in patients with hepatic dysfunction. Eur J Clin Pharmacol. 2008;64(12):1147-61.
-2. Pugh RN, Murray-Lyon IM, Dawson JL, Pietroni MC, Williams R. Transection of the oesophagus for bleeding oesophageal varices. Br J Surg. 1973;60(8):646-9.
-3. Delcò F, Tchambaz L, Schlienger R, Drewe J, Krähenbühl S. Dose adjustment in patients with liver disease. Drug Saf. 2005;28(6):529-45.
-4. Björnsson E, Olsson R. Outcome and prognostic markers in severe drug-induced liver disease. Hepatology. 2005;42(2):481-9.
-5. Andrade RJ, Lucena MI, Fernández MC, Pelaez G, Pachkoria K, García-Ruiz E, et al. Drug-induced liver injury: an analysis of 461 incidences submitted to the Spanish registry over a 10-year period. Gastroenterology. 2005;129(2):512-21.
-6. Lewis JH, Stine JG. Review article: prescribing medications in patients with cirrhosis. Aliment Pharmacol Ther. 2013;37(12):1132-56.
+1. Verbeeck RK. Pharmacokinetics and dosage adjustment in patients with hepatic dysfunction. Eur J Clin Pharmacol. 2008;64(12):1147-61. doi: [10.1007/s00228-008-0553-z](https://doi.org/10.1007/s00228-008-0553-z). PMID: [18762933](https://pubmed.ncbi.nlm.nih.gov/18762933/).
+2. Pugh RN, Murray-Lyon IM, Dawson JL, Pietroni MC, Williams R. Transection of the oesophagus for bleeding oesophageal varices. Br J Surg. 1973;60(8):646-9. doi: [10.1002/bjs.1800600817](https://doi.org/10.1002/bjs.1800600817). PMID: [4541913](https://pubmed.ncbi.nlm.nih.gov/4541913/).
+3. Delcò F, Tchambaz L, Schlienger R, Drewe J, Krähenbühl S. Dose adjustment in patients with liver disease. Drug Saf. 2005;28(6):529-45. doi: [10.2165/00002018-200528060-00005](https://doi.org/10.2165/00002018-200528060-00005). PMID: [15924505](https://pubmed.ncbi.nlm.nih.gov/15924505/).
+4. Björnsson E, Olsson R. Outcome and prognostic markers in severe drug-induced liver disease. Hepatology. 2005;42(2):481-9. doi: [10.1002/hep.20800](https://doi.org/10.1002/hep.20800). PMID: [16025496](https://pubmed.ncbi.nlm.nih.gov/16025496/).
+5. Andrade RJ, Lucena MI, Fernández MC, Pelaez G, Pachkoria K, García-Ruiz E, et al. Drug-induced liver injury: an analysis of 461 incidences submitted to the Spanish registry over a 10-year period. Gastroenterology. 2005;129(2):512-21. doi: [10.1053/j.gastro.2005.05.006](https://doi.org/10.1053/j.gastro.2005.05.006). PMID: [16083708](https://pubmed.ncbi.nlm.nih.gov/16083708/).
+6. Lewis JH, Stine JG. Review article: prescribing medications in patients with cirrhosis - a practical guide. Aliment Pharmacol Ther. 2013;37(12):1132-56. doi: [10.1111/apt.12324](https://doi.org/10.1111/apt.12324). PMID: [23638982](https://pubmed.ncbi.nlm.nih.gov/23638982/).
 
 ## Aviso médico
 

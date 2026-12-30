@@ -193,6 +193,6 @@ La entrevista farmacéutica es una habilidad que se desarrolla con formación y 
 ## Referencias
 
 1. Miller WR, Rollnick S. Motivational Interviewing: Helping People Change. 3rd ed. New York: Guilford Press; 2013.
-2. Greenhill N, et al. Analysis of pharmacist-patient communication using the Calgary-Cambridge guide. Patient Educ Couns. 2011;83(3):423-431.
+2. Greenhill N, Anderson C, Avery A, Pilnick A. Analysis of pharmacist-patient communication using the Calgary-Cambridge guide. Patient Educ Couns. 2011;83(3):423-31. doi: [10.1016/j.pec.2011.04.036](https://doi.org/10.1016/j.pec.2011.04.036). PMID: [21640542](https://pubmed.ncbi.nlm.nih.gov/21640542/).
 3. Murad MS, et al. A meta-analysis of pharmaceutical care interventions to improve medication adherence. J Am Pharm Assoc. 2020;60(5):e64-e75.
 4. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice: The Patient-Centered Approach to Medication Management. 3rd ed. New York: McGraw-Hill; 2012.

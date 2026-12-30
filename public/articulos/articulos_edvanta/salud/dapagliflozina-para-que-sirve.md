@@ -163,9 +163,9 @@ Una cantidad modesta; no es un tratamiento para obesidad por sí sola.
 - Agencia Española de Medicamentos y Productos Sanitarios. Ficha técnica de Forxiga 10 mg. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/112795007/FT_112795007.html)
 
 - Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Forxiga 10 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 17 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/112795007/FT_112795007.html
-- Wiviott SD, Raz I, Bonaca MP, Mosenzon O, Kato ET, Cahn A, et al. Dapagliflozin and cardiovascular outcomes in type 2 diabetes. N Engl J Med. 2019;380(4):347-357. doi:10.1056/NEJMoa1812389
-- McMurray JJV, Solomon SD, Inzucchi SE, Køber L, Kosiborod MN, Martinez FA, et al. Dapagliflozin in patients with heart failure and reduced ejection fraction. N Engl J Med. 2019;381(21):1995-2008. doi:10.1056/NEJMoa1911303
-- Solomon SD, McMurray JJV, Claggett B, de Boer RA, DeMets D, Hernandez AF, et al. Dapagliflozin in heart failure with mildly reduced or preserved ejection fraction. N Engl J Med. 2022;387(12):1089-1098. doi:10.1056/NEJMoa2206286
+- Wiviott SD, Raz I, Bonaca MP, Mosenzon O, Kato ET, Cahn A, et al. Dapagliflozin and Cardiovascular Outcomes in Type 2 Diabetes. N Engl J Med. 2019;380(4):347-357. doi: [10.1056/NEJMoa1812389](https://doi.org/10.1056/NEJMoa1812389). PMID: [30415602](https://pubmed.ncbi.nlm.nih.gov/30415602/).
+- McMurray JJV, Solomon SD, Inzucchi SE, Køber L, Kosiborod MN, Martinez FA, et al. Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction. N Engl J Med. 2019;381(21):1995-2008. doi: [10.1056/NEJMoa1911303](https://doi.org/10.1056/NEJMoa1911303). PMID: [31535829](https://pubmed.ncbi.nlm.nih.gov/31535829/).
+- Solomon SD, McMurray JJV, Claggett B, de Boer RA, DeMets D, Hernandez AF, et al. Dapagliflozin in Heart Failure with Mildly Reduced or Preserved Ejection Fraction. N Engl J Med. 2022;387(12):1089-1098. doi: [10.1056/NEJMoa2206286](https://doi.org/10.1056/NEJMoa2206286). PMID: [36027570](https://pubmed.ncbi.nlm.nih.gov/36027570/).
 
 ## Sobre este artículo
 

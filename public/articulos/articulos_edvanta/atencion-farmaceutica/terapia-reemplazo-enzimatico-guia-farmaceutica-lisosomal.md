@@ -217,8 +217,8 @@ El manejo farmacéutico de la TRE requiere conocimientos especializados en enfer
 
 ## Referencias
 
-1. Desnick RJ, Schuchman EH. Enzyme replacement therapy for lysosomal diseases: lessons from 20 years of experience and remaining challenges. Annu Rev Genomics Hum Genet. 2012;13:307-335.
-2. Ortiz A, et al. Fabry disease revisited: management and treatment recommendations. Mol Genet Metab. 2018;123(4):416-427.
-3. Kishnani PS, et al. Pompe disease diagnosis and management guideline. Genet Med. 2006;8(5):267-288.
-4. Muenzer J, et al. Multidisciplinary management of Hunter syndrome. Pediatrics. 2009;124(6):e1228-e1239.
-5. Biegstraaten M, et al. Management goals for type 1 Gaucher disease: an expert consensus document. J Inherit Metab Dis. 2018;41(3):499-510.
+1. Desnick RJ, Schuchman EH. Enzyme replacement therapy for lysosomal diseases: lessons from 20 years of experience and remaining challenges. Annu Rev Genomics Hum Genet. 2012;13:307-35. doi: [10.1146/annurev-genom-090711-163739](https://doi.org/10.1146/annurev-genom-090711-163739). PMID: [22970722](https://pubmed.ncbi.nlm.nih.gov/22970722/).
+2. Ortiz A, Germain DP, Desnick RJ, Politei J, Mauer M, Burlina A, et al. Fabry disease revisited: Management and treatment recommendations for adult patients. Mol Genet Metab. 2018;123(4):416-427. doi: [10.1016/j.ymgme.2018.02.014](https://doi.org/10.1016/j.ymgme.2018.02.014). PMID: [29530533](https://pubmed.ncbi.nlm.nih.gov/29530533/).
+3. Kishnani PS, Steiner RD, Bali D, Berger K, Byrne BJ, Case LE, et al. Pompe disease diagnosis and management guideline. Genet Med. 2006;8(5):267-88. doi: [10.1097/01.gim.0000218152.87434.f3](https://doi.org/10.1097/01.gim.0000218152.87434.f3). PMID: [16702877](https://pubmed.ncbi.nlm.nih.gov/16702877/).
+4. Muenzer J, Beck M, Eng CM, Escolar ML, Giugliani R, Guffon NH, et al. Multidisciplinary management of Hunter syndrome. Pediatrics. 2009;124(6):e1228-39. doi: [10.1542/peds.2008-0999](https://doi.org/10.1542/peds.2008-0999). PMID: [19901005](https://pubmed.ncbi.nlm.nih.gov/19901005/).
+5. Biegstraaten M, Cox TM, Belmatoug N, Berger MG, Collin-Histed T, Vom Dahl S, et al. Management goals for type 1 Gaucher disease: An expert consensus document from the European working group on Gaucher disease. Blood Cells Mol Dis. 2018;68:203-208. doi: [10.1016/j.bcmd.2016.10.008](https://doi.org/10.1016/j.bcmd.2016.10.008). PMID: [28274788](https://pubmed.ncbi.nlm.nih.gov/28274788/).

@@ -193,10 +193,10 @@ Es el nombre completo de la metformina en las cajas y fórmulas: la metformina u
 ## Fuentes
 
 1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Metformina Cinfa 850 mg comprimidos recubiertos con película EFG (revisión de marzo de 2025) [Internet]. Madrid: AEMPS; [citado 8 dic 2026]. Disponible en: [https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
-2. American Diabetes Association Professional Practice Committee. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes—2026 [Internet]. [citado 12 nov 2026]. Disponible en: [https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185)
+2. American Diabetes Association Professional Practice Committee for Diabetes. 9. Pharmacologic Approaches to Glycemic Treatment: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Suppl 1):S183-S215. doi: [10.2337/dc26-S009](https://doi.org/10.2337/dc26-S009). PMID: [41358900](https://pubmed.ncbi.nlm.nih.gov/41358900/). [Texto completo en PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185).
 3. MedlinePlus en español. Metformina (actualizado el 15 nov 2026) [Internet]. Bethesda: Biblioteca Nacional de Medicina de EE. UU.; [citado 8 dic 2026]. Disponible en: [https://medlineplus.gov/spanish/druginfo/meds/a696005-es.html](https://medlineplus.gov/spanish/druginfo/meds/a696005-es.html)
 4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 8 dic 2026]. Disponible en: [https://www.datos.gov.co/d/i7cb-raxc](https://www.datos.gov.co/d/i7cb-raxc)
-5. UK Prospective Diabetes Study (UKPDS) Group. Effect of intensive blood-glucose control with metformin on complications in overweight patients with type 2 diabetes (UKPDS 34). Lancet. 1998;352(9131):854-65. doi:10.1016/S0140-6736(98)07037-8
+5. Effect of intensive blood-glucose control with metformin on complications in overweight patients with type 2 diabetes (UKPDS 34). UK Prospective Diabetes Study (UKPDS) Group. Lancet. 1998;352(9131):854-65. PMID: [9742977](https://pubmed.ncbi.nlm.nih.gov/9742977/).
 
 ## Sobre este artículo
 

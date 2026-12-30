@@ -281,10 +281,10 @@ Una notificación de calidad —con datos completos, evaluación de causalidad y
 
 1. World Health Organization. The Importance of Pharmacovigilance: Safety Monitoring of Medicinal Products. Geneva: WHO; 2002.
 2. World Health Organization. International Drug Monitoring: The Role of National Centres. WHO Technical Report Series No. 498. Geneva: WHO; 1972.
-3. Naranjo CA, Busto U, Sellers EM, Sandor P, Ruiz I, Roberts EA, et al. A method for estimating the probability of adverse drug reactions. Clin Pharmacol Ther. 1981;30(2):239-45.
-4. Edwards IR, Aronson JK. Adverse drug reactions: definitions, diagnosis, and management. Lancet. 2000;356(9237):1255-9.
+3. Naranjo CA, Busto U, Sellers EM, Sandor P, Ruiz I, Roberts EA, et al. A method for estimating the probability of adverse drug reactions. Clin Pharmacol Ther. 1981;30(2):239-45. doi: [10.1038/clpt.1981.154](https://doi.org/10.1038/clpt.1981.154). PMID: [7249508](https://pubmed.ncbi.nlm.nih.gov/7249508/).
+4. Edwards IR, Aronson JK. Adverse drug reactions: definitions, diagnosis, and management. Lancet. 2000;356(9237):1255-9. doi: [10.1016/S0140-6736(00)02799-9](https://doi.org/10.1016/S0140-6736%2800%2902799-9). PMID: [11072960](https://pubmed.ncbi.nlm.nih.gov/11072960/).
 5. Uppsala Monitoring Centre. The Use of the WHO-UMC System for Standardised Case Causality Assessment. Uppsala: UMC; 2018.
-6. Meyboom RHB, Hekster YA, Egberts ACG, Gribnau FWJ, Edwards IR. Causal or casual? The role of causality assessment in pharmacovigilance. Drug Saf. 1997;17(6):374-89.
+6. Meyboom RH, Hekster YA, Egberts AC, Gribnau FW, Edwards IR. Causal or casual? The role of causality assessment in pharmacovigilance. Drug Saf. 1997;17(6):374-89. doi: [10.2165/00002018-199717060-00004](https://doi.org/10.2165/00002018-199717060-00004). PMID: [9429837](https://pubmed.ncbi.nlm.nih.gov/9429837/).
 
 ## Aviso médico
 

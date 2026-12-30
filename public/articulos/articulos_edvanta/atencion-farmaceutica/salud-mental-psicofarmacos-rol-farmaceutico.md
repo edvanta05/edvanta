@@ -219,11 +219,11 @@ El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) profu
 ## Referencias
 
 1. American Psychiatric Association. Practice Guideline for the Treatment of Patients with Major Depressive Disorder. 3rd ed. Washington, DC: APA; 2010.
-2. Kennedy SH, Lam RW, McIntyre RS, Tourjman SV, Bhat V, Blier P, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) 2016 Clinical Guidelines for the Management of Adults with Major Depressive Disorder. Can J Psychiatry. 2016;61(9):540-60.
-3. Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med. 2005;352(11):1112-20.
+2. Kennedy SH, Lam RW, McIntyre RS, Tourjman SV, Bhat V, Blier P, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) 2016 Clinical Guidelines for the Management of Adults with Major Depressive Disorder: Section 3. Pharmacological Treatments. Can J Psychiatry. 2016;61(9):540-60. doi: [10.1177/0706743716659417](https://doi.org/10.1177/0706743716659417). PMID: [27486148](https://pubmed.ncbi.nlm.nih.gov/27486148/).
+3. Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med. 2005;352(11):1112-20. doi: [10.1056/NEJMra041867](https://doi.org/10.1056/NEJMra041867). PMID: [15784664](https://pubmed.ncbi.nlm.nih.gov/15784664/).
 4. Haddad PM, Anderson IM. Recognising and managing antidepressant discontinuation symptoms. Adv Psychiatr Treat. 2007;13(6):447-57.
-5. Yatham LN, Kennedy SH, Parikh SV, Schaffer A, Bond DJ, Frey BN, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) and International Society for Bipolar Disorders (ISBD) 2018 guidelines. Bipolar Disord. 2018;20(2):97-170.
-6. American Geriatrics Society Beers Criteria Update Expert Panel. AGS 2019 Updated Beers Criteria. J Am Geriatr Soc. 2019;67(4):674-94.
+5. Yatham LN, Kennedy SH, Parikh SV, Schaffer A, Bond DJ, Frey BN, et al. Canadian Network for Mood and Anxiety Treatments (CANMAT) and International Society for Bipolar Disorders (ISBD) 2018 guidelines for the management of patients with bipolar disorder. Bipolar Disord. 2018;20(2):97-170. doi: [10.1111/bdi.12609](https://doi.org/10.1111/bdi.12609). PMID: [29536616](https://pubmed.ncbi.nlm.nih.gov/29536616/).
+6. By the 2019 American Geriatrics Society Beers Criteria® Update Expert Panel. American Geriatrics Society 2019 Updated AGS Beers Criteria® for Potentially Inappropriate Medication Use in Older Adults. J Am Geriatr Soc. 2019;67(4):674-694. doi: [10.1111/jgs.15767](https://doi.org/10.1111/jgs.15767). PMID: [30693946](https://pubmed.ncbi.nlm.nih.gov/30693946/).
 
 ## Aviso médico
 

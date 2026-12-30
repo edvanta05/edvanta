@@ -157,7 +157,7 @@ Las personas con gota o hiperuricemia deben moderar el consumo de caldo de hueso
 
 ### Calidad de los huesos
 
-Siempre que sea posible, utiliza huesos de animales criados en pastoreo o con certificación orgánica. Los huesos pueden acumular metales pesados como el plomo, aunque estudios han encontrado que las concentraciones en caldos caseros son generalmente bajas y comparables a las del agua potable [3].
+Siempre que sea posible, utiliza huesos de animales criados en pastoreo o con certificación orgánica. Los huesos pueden acumular plomo. En un estudio pequeño, el caldo de hueso de pollo tuvo varias veces más plomo que el agua con la que se preparó (7,01 frente a 0,89 microgramos por litro) [3]. Por eso conviene tomarlo con moderación y consultar antes en el embarazo o si lo van a consumir niños.
 
 ## Caldo de huesos y levotiroxina
 
@@ -205,6 +205,6 @@ Para seguir aprendiendo, te invitamos a explorar la [Colección Sana tu Tiroides
 
 ## Referencias
 
-1. Alcock RD, et al. Bone broth unlikely to provide reliable concentrations of collagen precursors. *Int J Sport Nutr Exerc Metab*. 2019. <a href="https://pubmed.ncbi.nlm.nih.gov/29893587/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/29893587/</a>
-2. Lerner A, et al. The gut-thyroid axis and autoimmune thyroiditis. *Autoimmun Rev*. 2017. <a href="https://pubmed.ncbi.nlm.nih.gov/28131932/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/28131932/</a>
-3. Monro JA, et al. The risk of lead contamination in bone broth diets. *Med Hypotheses*. 2013. <a href="https://pubmed.ncbi.nlm.nih.gov/23375414/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/23375414/</a>
+1. Alcock RD, Shaw GC, Burke LM. Bone Broth Unlikely to Provide Reliable Concentrations of Collagen Precursors Compared With Supplemental Sources of Collagen Used in Collagen Research. Int J Sport Nutr Exerc Metab. 2019;29(3):265-272. doi: [10.1123/ijsnem.2018-0139](https://doi.org/10.1123/ijsnem.2018-0139). PMID: [29893587](https://pubmed.ncbi.nlm.nih.gov/29893587/).
+2. Knezevic J, Starchl C, Tmava Berisha A, Amrein K. Thyroid-Gut-Axis: How Does the Microbiota Influence Thyroid Function? Nutrients. 2020;12(6). doi: [10.3390/nu12061769](https://doi.org/10.3390/nu12061769). PMID: [32545596](https://pubmed.ncbi.nlm.nih.gov/32545596/).
+3. Monro JA, Leon R, Puri BK. The risk of lead contamination in bone broth diets. Med Hypotheses. 2013;80(4):389-90. doi: [10.1016/j.mehy.2012.12.026](https://doi.org/10.1016/j.mehy.2012.12.026). PMID: [23375414](https://pubmed.ncbi.nlm.nih.gov/23375414/).

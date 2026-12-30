@@ -102,5 +102,5 @@ No. La mayoría de las personas puede mantenerlo si organiza el horario.
 ## Referencias
 
 1. American Thyroid Association. Coffee interferes with the intestinal absorption of levothyroxine. https://www.thyroid.org/patient-thyroid-information/ct-for-patients/vol-1-issue-1/vol-1-issue-1-p-21/
-2. Wiesner A, et al. Levothyroxine Interactions with Food and Dietary Supplements: A Systematic Review. Pharmaceuticals. 2021. https://pubmed.ncbi.nlm.nih.gov/33801406/
+2. Wiesner A, Gajewska D, Paśko P. Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review. Pharmaceuticals (Basel). 2021;14(3). doi: [10.3390/ph14030206](https://doi.org/10.3390/ph14030206). PMID: [33801406](https://pubmed.ncbi.nlm.nih.gov/33801406/).
 3. MedlinePlus. Levothyroxine. https://medlineplus.gov/druginfo/meds/a682461.html

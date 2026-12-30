@@ -152,8 +152,8 @@ En roedores se observaron tumores de células C; en humanos no se ha confirmado 
 
 - Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Mounjaro 10 mg/dosis KwikPen solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/1221685055/FT_1221685055.html
 - National Library of Medicine (US). DailyMed: Zepbound (tirzepatide) injection, solution [Internet]. Bethesda (MD): NLM; [actualizado 2 sep 2026; citado 12 nov 2026]. Disponible en: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b
-- Coskun T, Sloop KW, Loghin C, Alsina-Fernandez J, Urva S, Bokvist KB, et al. LY3298176, a novel dual GIP and GLP-1 receptor agonist for the treatment of type 2 diabetes mellitus: From discovery to clinical proof of concept. Mol Metab. 2018;18:3-14. doi:10.1016/j.molmet.2018.09.009
-- Jastreboff AM, Aronne LJ, Ahmad NN, Wharton S, Connery L, Alves B, et al. Tirzepatide Once Weekly for the Treatment of Obesity. N Engl J Med. 2022;387(3):205-216. doi:10.1056/NEJMoa2206038
+- Coskun T, Sloop KW, Loghin C, Alsina-Fernandez J, Urva S, Bokvist KB, et al. LY3298176, a novel dual GIP and GLP-1 receptor agonist for the treatment of type 2 diabetes mellitus: From discovery to clinical proof of concept. Mol Metab. 2018;18:3-14. doi: [10.1016/j.molmet.2018.09.009](https://doi.org/10.1016/j.molmet.2018.09.009). PMID: [30473097](https://pubmed.ncbi.nlm.nih.gov/30473097/).
+- Jastreboff AM, Aronne LJ, Ahmad NN, Wharton S, Connery L, Alves B, et al. Tirzepatide Once Weekly for the Treatment of Obesity. N Engl J Med. 2022;387(3):205-216. doi: [10.1056/NEJMoa2206038](https://doi.org/10.1056/NEJMoa2206038). PMID: [35658024](https://pubmed.ncbi.nlm.nih.gov/35658024/).
 
 ## Sobre este artículo
 

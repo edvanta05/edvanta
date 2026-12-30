@@ -160,8 +160,8 @@ Solo con un plan del equipo. Algunos procedimientos no requieren suspenderlo; ot
 
 - Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Eliquis 5 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/111691009/FT_111691009.html
 - Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Granger CB, Alexander JH, McMurray JJV, Lopes RD, Hylek EM, Hanna M, et al. Apixaban versus warfarin in patients with atrial fibrillation. N Engl J Med. 2011;365(11):981-92. doi:10.1056/NEJMoa1107039
-- Connolly SJ, Eikelboom J, Joyner C, Diener HC, Hart R, Golitsyn S, et al. Apixaban in patients with atrial fibrillation. N Engl J Med. 2011;364(9):806-17. doi:10.1056/NEJMoa1007432
+- Granger CB, Alexander JH, McMurray JJ, Lopes RD, Hylek EM, Hanna M, et al. Apixaban versus warfarin in patients with atrial fibrillation. N Engl J Med. 2011;365(11):981-92. doi: [10.1056/NEJMoa1107039](https://doi.org/10.1056/NEJMoa1107039). PMID: [21870978](https://pubmed.ncbi.nlm.nih.gov/21870978/).
+- Connolly SJ, Eikelboom J, Joyner C, Diener HC, Hart R, Golitsyn S, et al. Apixaban in patients with atrial fibrillation. N Engl J Med. 2011;364(9):806-17. doi: [10.1056/NEJMoa1007432](https://doi.org/10.1056/NEJMoa1007432). PMID: [21309657](https://pubmed.ncbi.nlm.nih.gov/21309657/).
 
 ## Sobre este artículo
 

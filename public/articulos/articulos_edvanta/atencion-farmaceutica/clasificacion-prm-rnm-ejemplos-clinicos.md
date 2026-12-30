@@ -322,10 +322,10 @@ Para profundizar en el razonamiento clínico necesario para clasificar correctam
 
 1. Comité de Consenso. Tercer Consenso de Granada sobre Problemas Relacionados con Medicamentos (PRM) y Resultados Negativos asociados a la Medicación (RNM). Ars Pharm. 2007;48(1):5-17.
 2. Pharmaceutical Care Network Europe. PCNE Classification for Drug-Related Problems V9.1. 2020.
-3. Hepler CD, Strand LM. Oportunidades y responsabilidades en la atención farmacéutica. Am J Hosp Pharm. 1990;47(3):533-43.
+3. Hepler CD, Strand LM. Opportunities and responsibilities in pharmaceutical care. Am J Hosp Pharm. 1990;47(3):533-43. PMID: [2316538](https://pubmed.ncbi.nlm.nih.gov/2316538/).
 4. Grupo de Investigación en Atención Farmacéutica, Universidad de Granada. Método Dáder. Guía de Seguimiento Farmacoterapéutico. 3.ª ed. 2007.
-5. van Mil JWF, Westerlund LOT, Hersberger KE, Schaefer MA. Drug-related problem classification systems. Ann Pharmacother. 2004;38(5):859-67.
-6. Basger BJ, Moles RJ, Chen TF. Application of drug-related problem (DRP) classification systems: a review of the literature. Eur J Clin Pharmacol. 2014;70(7):799-815.
+5. van Mil JW, Westerlund LO, Hersberger KE, Schaefer MA. Drug-related problem classification systems. Ann Pharmacother. 2004;38(5):859-67. doi: [10.1345/aph.1D182](https://doi.org/10.1345/aph.1D182). PMID: [15054145](https://pubmed.ncbi.nlm.nih.gov/15054145/).
+6. Basger BJ, Moles RJ, Chen TF. Application of drug-related problem (DRP) classification systems: a review of the literature. Eur J Clin Pharmacol. 2014;70(7):799-815. doi: [10.1007/s00228-014-1686-x](https://doi.org/10.1007/s00228-014-1686-x). PMID: [24789053](https://pubmed.ncbi.nlm.nih.gov/24789053/).
 
 ## Aviso médico
 

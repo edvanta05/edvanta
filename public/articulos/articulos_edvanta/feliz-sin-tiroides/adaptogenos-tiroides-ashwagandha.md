@@ -220,7 +220,7 @@ Para profundizar en estrategias de autocuidado seguras y basadas en evidencia, t
 
 ## Referencias
 
-1. Panossian A, Wikman G. Effects of adaptogens on the central nervous system. *Pharmaceuticals*. 2010. <a href="https://pubmed.ncbi.nlm.nih.gov/27713370/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/27713370/</a>
-2. Sharma AK, et al. Efficacy and safety of ashwagandha root extract in subclinical hypothyroid patients. *J Altern Complement Med*. 2018. <a href="https://pubmed.ncbi.nlm.nih.gov/28829155/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/28829155/</a>
-3. Ishaque S, et al. Rhodiola rosea for physical and mental fatigue. *BMC Complement Altern Med*. 2012. <a href="https://pubmed.ncbi.nlm.nih.gov/22594733/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/22594733/</a>
-4. Cohen PA. Hazards of hindsight: monitoring the safety of nutritional supplements. *N Engl J Med*. 2014. <a href="https://pubmed.ncbi.nlm.nih.gov/24693888/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/24693888/</a>
+1. Panossian A, Wikman G. Effects of Adaptogens on the Central Nervous System and the Molecular Mechanisms Associated with Their Stress-Protective Activity. Pharmaceuticals (Basel). 2010;3(1):188-224. doi: [10.3390/ph3010188](https://doi.org/10.3390/ph3010188). PMID: [27713248](https://pubmed.ncbi.nlm.nih.gov/27713248/).
+2. Sharma AK, Basu I, Singh S. Efficacy and Safety of Ashwagandha Root Extract in Subclinical Hypothyroid Patients: A Double-Blind, Randomized Placebo-Controlled Trial. J Altern Complement Med. 2018;24(3):243-248. doi: [10.1089/acm.2017.0183](https://doi.org/10.1089/acm.2017.0183). PMID: [28829155](https://pubmed.ncbi.nlm.nih.gov/28829155/).
+3. Ishaque S, Shamseer L, Bukutu C, Vohra S. Rhodiola rosea for physical and mental fatigue: a systematic review. BMC Complement Altern Med. 2012;12:70. doi: [10.1186/1472-6882-12-70](https://doi.org/10.1186/1472-6882-12-70). PMID: [22643043](https://pubmed.ncbi.nlm.nih.gov/22643043/).
+4. Cohen PA. Hazards of hindsight--monitoring the safety of nutritional supplements. N Engl J Med. 2014;370(14):1277-80. doi: [10.1056/NEJMp1315559](https://doi.org/10.1056/NEJMp1315559). PMID: [24693886](https://pubmed.ncbi.nlm.nih.gov/24693886/).

@@ -233,5 +233,5 @@ Para seguir aprendiendo sobre nutrición y tiroides, te invitamos a explorar nue
 
 ## Referencias
 
-1. Moncayo R, Moncayo H. The WOMED model of benign thyroid disease. *J Clin Transl Endocrinol*. 2015. <a href="https://pubmed.ncbi.nlm.nih.gov/29159111/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/29159111/</a>
-2. Abbasi B, et al. The effect of magnesium supplementation on primary insomnia. *J Res Med Sci*. 2012. <a href="https://pubmed.ncbi.nlm.nih.gov/23853635/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/23853635/</a>
+1. Moncayo R, Moncayo H. The WOMED model of benign thyroid disease: Acquired magnesium deficiency due to physical and psychological stressors relates to dysfunction of oxidative phosphorylation. BBA Clin. 2015;3:44-64. doi: [10.1016/j.bbacli.2014.11.002](https://doi.org/10.1016/j.bbacli.2014.11.002). PMID: [26675817](https://pubmed.ncbi.nlm.nih.gov/26675817/).
+2. Abbasi B, Kimiagar M, Sadeghniiat K, Shirazi MM, Hedayati M, Rashidkhani B. The effect of magnesium supplementation on primary insomnia in elderly: A double-blind placebo-controlled clinical trial. J Res Med Sci. 2012;17(12):1161-9. PMID: [23853635](https://pubmed.ncbi.nlm.nih.gov/23853635/).

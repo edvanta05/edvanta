@@ -277,7 +277,7 @@ El farmacéutico clínico es el profesional clave para liderar estas estrategias
 2. Cohen MR, editor. Medication Errors. 2nd ed. Washington, DC: American Pharmacists Association; 2007.
 3. National Coordinating Council for Medication Error Reporting and Prevention. Recommendations to Enhance Accuracy of Prescription Writing. 2005.
 4. World Health Organization. Medication Without Harm: WHO Global Patient Safety Challenge. Geneva: WHO; 2017.
-5. Otero-López MJ, Alonso-Hernández P, Maderuelo-Fernández JA, Garrido-Corro B, Domínguez-Gil A, Sánchez-Rodríguez A. Prevalencia y factores asociados a los acontecimientos adversos prevenibles por medicamentos que causan el ingreso hospitalario. Farm Hosp. 2006;30(3):161-70.
+5. Otero López MJ, Alonso Hernández P, Maderuelo Fernández JA, Ceruelo Bermejo J, Domínguez-Gil Hurlé A, Sánchez Rodríguez A. \[Prevalence and factors associated with preventable adverse drug events leading to hospital admission\]. Farm Hosp. 2006;30(3):161-70. doi: [10.1016/s1130-6343(06)73967-8](https://doi.org/10.1016/s1130-6343%2806%2973967-8). PMID: [16999563](https://pubmed.ncbi.nlm.nih.gov/16999563/).
 6. Institute for Healthcare Improvement. How-to Guide: Prevent Harm from High-Alert Medications. Cambridge, MA: IHI; 2012.
 
 ## Aviso médico

@@ -86,7 +86,7 @@ No hay uno mejor para todos. La warfarina es útil en válvulas mecánicas y alg
 
 ## Fuentes
 
-- Joglar JA, Chung MK, Armbruster AL, Benjamin EJ, Chyou JY, Cronin EM, et al. 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation. Circulation. 2024;149(1):e1-e156. [Ver fuente](https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193)
+- Joglar JA, Chung MK, Armbruster AL, Benjamin EJ, Chyou JY, Cronin EM, et al. 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. 2024;149(1):e1-e156. doi: [10.1161/CIR.0000000000001193](https://doi.org/10.1161/CIR.0000000000001193). PMID: [38033089](https://pubmed.ncbi.nlm.nih.gov/38033089/).
 - Van Gelder IC, Rienstra M, Bunting KV, Casado-Arroyo R, Caso V, Crijns HJGM, et al. 2024 ESC Guidelines for the management of atrial fibrillation. Eur Heart J. 2024;45(36):3314-3414. [Ver fuente](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Atrial-Fibrillation)
 - U.S. National Library of Medicine. DailyMed: Warfarin sodium tablet. [Ver fuente](https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=warfarin)
 - American Heart Association. Warfarin and Vitamin K. [Ver fuente](https://www.heart.org/en/health-topics/arrhythmia/prevention--treatment-of-arrhythmia/warfarin-and-vitamin-k)
