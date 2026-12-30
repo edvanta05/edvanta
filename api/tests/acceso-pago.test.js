@@ -59,6 +59,8 @@ describe('cursos propios de pago', () => {
       const m = (await a.post(`/admin/courses/${curso.id}/modules`, { title: unidad })).data;
       const l = (await a.post(`/admin/modules/${m.id}/lessons`, { title: `Clase ${n}` })).data;
       await a.post(`/admin/lessons/${l.id}/blocks`, { type: 'texto', data: { html: `<p>Texto de la clase ${n}</p>` } });
+      await a.post(`/admin/lessons/${l.id}/blocks`, { type: 'video', data: { source: 'sitio', url: `/videos/clases/prueba/clase-${n}.mp4`, title: 'La clase en video' } });
+      await a.post(`/admin/lessons/${l.id}/blocks`, { type: 'video', data: { source: 'enlace', url: 'https://www.youtube.com/watch?v=vJVL4aME2Gc' } });
       clases[n] = l;
       quices[n] = await quiz(m.id, `Quiz ${n}`);
     }
@@ -83,6 +85,10 @@ describe('cursos propios de pago', () => {
     expect(u2.lessons[0].requierePago).toBe(true);
     expect(tipos(u2.lessons[0])).not.toContain('texto');
     expect(JSON.stringify(u2)).not.toContain('Texto de la clase 2');
+    // El video propio cuenta la clase entera: va con el curso completo. El de YouTube no se puede cerrar.
+    expect(u1.lessons[0].blocks.filter((b) => b.type === 'video').map((b) => b.data.source)).toEqual(['sitio', 'enlace']);
+    expect(u2.lessons[0].blocks.filter((b) => b.type === 'video').map((b) => b.data.source)).toEqual(['enlace']);
+    expect(JSON.stringify(u2)).not.toContain('/videos/clases/');
   });
 
   it('las clases y los quices de la unidad de pago piden el curso completo; los de la primera, no', async () => {

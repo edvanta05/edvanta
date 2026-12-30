@@ -42,6 +42,9 @@ export const TIPOS_DE_PRESENTACION = {
 const TONOS_DE_DIAPOSITIVA = ['normal', 'bien', 'alerta'];
 /** 'lamina': lámina ilustrada a color, que también se imprime (Lamina.jsx). */
 const ESTILOS_DE_PRESENTACION = ['lamina'];
+/** Formatos para descargar y usar en el trabajo: archivos propios, en public/descargas/. */
+const RUTA_DE_RECURSO = /^\/descargas\/[a-z0-9/-]+\.(xlsx|docx|pdf)$/;
+export const FORMATOS_DE_RECURSO = { xlsx: 'Excel', docx: 'Word', pdf: 'PDF' };
 const RUTA_DE_LAMINA = /^\/img\/clases\/laminas\/[a-z0-9-]+\.webp$/;
 
 /** Lee las piezas nuevas. `h` trae las ayudas de validación de experiencia.js. */
@@ -261,6 +264,19 @@ export function leerPiezas(d, h) {
       };
     });
   }
+  if (d.recursos) {
+    // Matrices y formatos editables que acompañan la clase.
+    salida.recursos = entre(lista(d.recursos), 1, 3, 'recursos', 'Recursos').map((r, i) => {
+      const x = obj(r);
+      const c = `recursos.${i}`;
+      if (!RUTA_DE_RECURSO.test(String(x.archivo || ''))) throw new Fallo('El recurso debe estar en /descargas/ y ser xlsx, docx o pdf.', `${c}.archivo`);
+      return {
+        titulo: texto(x.titulo, `${c}.titulo`, 'el título del recurso', MAX.corto),
+        texto: texto(x.texto, `${c}.texto`, 'para qué sirve el recurso', MAX.medio),
+        archivo: x.archivo,
+      };
+    });
+  }
   if (d.presentaciones) {
     // Las imágenes de una diapositiva son las de la clase: así llevan su crédito.
     const imagenes = new Map((salida.ilustraciones || []).map((m) => [m.src, m]));
@@ -456,6 +472,7 @@ export function textosDePiezas(d) {
     ...(d.pausas || []).flatMap((p) => [p.pregunta, ...p.opciones.flatMap((o) => [o.texto, o.retro])]),
     ...(d.ejemploResuelto ? [d.ejemploResuelto.titulo, d.ejemploResuelto.enunciado, ...d.ejemploResuelto.pasos.flatMap((p) => [p.titulo, p.accion, p.porque]), d.ejemploResuelto.conclusion] : []),
     ...(d.practica ? [d.practica.titulo, d.practica.enunciado, ...d.practica.preguntas, ...d.practica.pistas, ...d.practica.solucion] : []),
+    ...(d.recursos || []).flatMap((r) => [r.titulo, r.texto]),
     ...(d.ilustraciones || []).map((m) => m.pie),
     ...(d.dialogos || []).flatMap((dg) => [dg.titulo, dg.escena, dg.cierre, ...dg.turnos.flatMap((tu) => (tu.decision
       ? [tu.decision.pregunta, ...tu.decision.opciones.flatMap((o) => [o.texto, o.retro])]
@@ -540,6 +557,14 @@ export function htmlDeDialogos(d, seccion, enLinea) {
     }).join('');
     return `<section class="dialogo"><h2>Diálogo de visita: ${enLinea(dg.titulo)}</h2>${dg.codigo ? `<p><small>${enLinea(dg.codigo)}</small></p>` : ''}${dg.escena ? `<p><em>${enLinea(dg.escena)}</em></p>` : ''}<ol>${turnos}</ol>${dg.cierre ? `<p><strong>${enLinea(dg.cierre)}</strong></p>` : ''}</section>`;
   }).join('');
+}
+
+export const formatoDeRecurso = (archivo) => FORMATOS_DE_RECURSO[archivo.split('.').pop()];
+
+/** Matrices y formatos para descargar, después del procedimiento. */
+export function htmlDeRecursos(d, enLinea) {
+  if (!d.recursos?.length) return '';
+  return `<section id="recursos"><h2>Formatos para tu trabajo</h2><ul>${d.recursos.map((r) => `<li><strong>${enLinea(r.titulo)}</strong> ${enLinea(r.texto)} <a href="${r.archivo}" download>Descargar en ${formatoDeRecurso(r.archivo)}</a></li>`).join('')}</ul></section>`;
 }
 
 /** Llamados a practicar o consultar; `seccion` null son los del final. */

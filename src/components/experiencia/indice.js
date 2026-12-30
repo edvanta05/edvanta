@@ -29,6 +29,7 @@ export function indiceDeExperiencia(d, idBase) {
     d.ejemploResuelto && a('ejemplo', 'Ejemplo resuelto'),
     d.practica && a('practica', 'Práctica'),
     pasos > 0 && a('proceso', `${mayuscula(enLetras(pasos))} pasos`),
+    d.recursos?.length > 0 && a('recursos', 'Formatos para tu trabajo'),
     d.caso && a('caso', 'Caso para decidir'),
     d.errores?.length > 0 && a('errores', 'Errores frecuentes'),
     d.comprueba?.length > 0 && a('repaso', 'Repaso'),

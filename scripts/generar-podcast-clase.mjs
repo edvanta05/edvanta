@@ -15,7 +15,8 @@
  */
 import { createHash } from 'node:crypto';
 import { execFile, execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { promisify } from 'node:util';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -59,8 +60,39 @@ export function revisarPodcast(podcast, voces, d) {
   ];
 }
 
+const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+/**
+ * Arma el episodio con sus líneas en el tiempo ({ t, fin } en segundos).
+ * Con `soloGrabado` no gasta: si falta la grabación de una línea, se detiene.
+ */
+export async function armarPodcast(podcast, voces, { soloGrabado = false } = {}) {
+  const lineas = podcast.partes.flatMap((p) => p.lineas.map((l, i) => ({ ...l, parte: p, i })));
+  const cache = path.join(raiz, 'contenido', 'voz', '.cache');
+  mkdirSync(cache, { recursive: true });
+  const faltan = lineas.filter((l) => !existsSync(`${baseDe(l, voces[l.voz], cache)}.mp3`));
+  if (soloGrabado && faltan.length) throw new Error(`Faltan ${faltan.length} líneas por grabar: corre antes generar-podcast-clase.mjs.`);
+  let gastados = 0;
+  // De a cuatro: el servicio limita las peticiones a la vez.
+  const cola = [...lineas];
+  await Promise.all(Array.from({ length: 4 }, async () => {
+    while (cola.length) {
+      const l = cola.shift();
+      const nueva = await grabarLinea(l, voces[l.voz], cache);
+      if (nueva) gastados += pronunciar(l.texto).length;
+    }
+  }));
+  // Aparte, para poder armar varias clases a la vez.
+  const trabajo = mkdtempSync(path.join(tmpdir(), 'podcast-'));
+  const { voz, marcas, eventos, fin } = armarVoz(lineas, voces, trabajo);
+  const mezcla = mezclar({ voz, eventos, fin, cache: trabajo, pistas: path.join(raiz, 'contenido', 'voz', 'pistas') });
+  return { mezcla, marcas, lineas, gastados, segundos: duracionDe(mezcla) };
+}
+
+/** Nombre del archivo de una clase: su título hasta los dos puntos. */
+export const archivoDeClase = (titulo) => titulo.split(/[:(]/)[0].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
+
 async function principal() {
-  const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
   const [paquete, ...opciones] = process.argv.slice(2);
   const valor = (o) => (opciones.includes(o) ? opciones[opciones.indexOf(o) + 1] : null);
   const n = Number(valor('--clase'));
@@ -86,31 +118,16 @@ async function principal() {
   if (errores.length) { console.error(errores.map((e) => `  ✗ ${e}`).join('\n')); process.exit(1); }
   if (opciones.includes('--guion')) return;
 
-  const cache = path.join(raiz, 'contenido', 'voz', '.cache');
-  mkdirSync(cache, { recursive: true });
-  let gastados = 0;
-  // De a cuatro: el servicio limita las peticiones a la vez.
-  const cola = [...lineas];
-  await Promise.all(Array.from({ length: 4 }, async () => {
-    while (cola.length) {
-      const l = cola.shift();
-      const nueva = await grabarLinea(l, VOCES[l.voz], cache);
-      if (nueva) gastados += pronunciar(l.texto).length;
-    }
-  }));
-
-  const { voz, marcas, eventos, fin } = armarVoz(lineas, VOCES, cache);
-  const mezcla = mezclar({ voz, eventos, fin, cache, pistas: path.join(raiz, 'contenido', 'voz', 'pistas') });
+  const { mezcla, marcas, gastados, segundos: dura } = await armarPodcast(podcast, VOCES);
   const huella = huellaDePodcast(podcast, VOCES);
-  const slug = titulo.split(/[:(]/)[0].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
-  const url = `/audio/clases/${paquete}/${slug}-podcast-${huella.slice(0, 8)}.mp3`;
+  const url = `/audio/clases/${paquete}/${archivoDeClase(titulo)}-podcast-${huella.slice(0, 8)}.mp3`;
   mkdirSync(path.dirname(path.join(raiz, 'public', url)), { recursive: true });
   const etiquetas = ['-metadata', `title=${titulo}`, '-metadata', 'artist=Edvanta'];
   // Para el celular: voz clara y música, en unos 5 MB.
   ffmpeg('-i', mezcla, '-ac', '1', '-ar', '44100', '-b:a', '64k', ...etiquetas, path.join(raiz, 'public', url));
   if (valor('--master')) ffmpeg('-i', mezcla, '-b:a', '192k', ...etiquetas, valor('--master'));
 
-  const segundos = Math.round(duracionDe(mezcla) * 10) / 10;
+  const segundos = Math.round(dura * 10) / 10;
   const archivo = path.join(carpeta, 'audio.json');
   const manifiesto = existsSync(archivo) ? JSON.parse(readFileSync(archivo, 'utf8')) : {};
   manifiesto[titulo] = { tipo: 'podcast', url, segundos, voz: [...new Set(lineas.map((l) => VOCES[l.voz].nombre))].join(' y '), modelo: MODELO, caracteres, huella, marcas, textos: transcripcion(podcast) };
@@ -173,11 +190,13 @@ function armarVoz(lineas, voces, cache) {
       if (l.parte.pista) eventos.push({ pista: l.parte.pista, t: l.parte.cortina === undefined ? t - 1.6 : null });
     }
     const pausa = l.pausa ?? PAUSA;
-    const f = `${l.base}.listo.wav`;
+    const f = path.join(cache, `${piezas.length}.listo.wav`);
     const sala = voces[l.voz].consultorio ? 'highpass=f=130,aecho=1:0.95:17|29|43:0.13|0.09|0.06,' : '';
     ffmpeg('-i', `${l.base}.wav`, '-af', `${sala}volume=${ganancia[l.voz].toFixed(2)}dB,acompressor=threshold=-20dB:ratio=2.2:attack=12:release=180:makeup=1.3,alimiter=limit=0.8:level=0,apad=pad_dur=${pausa}`, '-ar', '44100', '-ac', '1', f);
     piezas.push(f);
+    l.t = t;
     t += duracionDe(f);
+    l.fin = t - pausa;
     if (l.parte.cortina === l.i) {
       eventos.push({ cortina: t - pausa - 0.2 });
       eventos.find((e) => e.t === null).t = t + 5;

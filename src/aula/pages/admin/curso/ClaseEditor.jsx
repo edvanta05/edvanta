@@ -160,6 +160,7 @@ function BlockCard({
             <p className="text-sm text-[var(--aula-muted)]">
               {block.data.source === 'enlace'
                 ? `${block.data.provider === 'youtube' ? 'YouTube' : block.data.provider === 'vimeo' ? 'Vimeo' : block.data.provider === 'google' ? 'Google Slides' : 'Canva'} · ${block.data.url}`
+                : block.data.source === 'sitio' ? 'Video de Edvanta: láminas y voz de la clase'
                 : fileNames ? `${fileNames.name} · ${fmtBytes(fileNames.size)}` : 'Archivo'}
             </p>
             <Button size="sm" variant="secondary" icon={Eye} onClick={() => setShowHeavy(true)}>Mostrar</Button>

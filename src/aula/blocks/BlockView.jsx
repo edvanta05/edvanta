@@ -47,9 +47,13 @@ function DownloadButton({ fileId, file, label = 'Descargar' }) {
 // ── Medios ──────────────────────────────────────────────────
 
 const RESUME_MIN_S = 5;
+/** Se reproduce con el reproductor del navegador: un archivo subido o un video propio. */
+const enElSitio = (d) => d.source === 'archivo' || d.source === 'sitio';
 
 function MediaFile({ kind, block, fileId, file, onMedia, startAt = 0 }) {
   const ref = useRef(null);
+  // Publicado con el sitio: portada y subtítulos con su mismo nombre.
+  const propio = block.data.source === 'sitio';
   const Tag = kind === 'video' ? 'video' : 'audio';
   const emit = (type) => {
     const el = ref.current;
@@ -64,7 +68,8 @@ function MediaFile({ kind, block, fileId, file, onMedia, startAt = 0 }) {
   return (
     <Tag
       ref={ref}
-      src={fileUrl(fileId)}
+      src={propio ? block.data.url : fileUrl(fileId)}
+      poster={propio ? block.data.url.replace(/mp4$/, 'webp') : undefined}
       controls
       preload="metadata"
       playsInline
@@ -84,6 +89,7 @@ function MediaFile({ kind, block, fileId, file, onMedia, startAt = 0 }) {
       className={kind === 'video' ? 'aspect-video w-full rounded-[var(--aula-radius)] bg-black' : 'w-full'}
       aria-label={block.data.title || file?.name || (kind === 'video' ? 'Video' : 'Audio')}
     >
+      {propio && <track kind="captions" src={block.data.url.replace(/mp4$/, 'vtt')} srcLang="es" label="Español" />}
       Tu navegador no puede reproducir este {kind === 'video' ? 'video' : 'audio'}.
     </Tag>
   );
@@ -219,7 +225,7 @@ function VideoBlock({ block, files, onMedia, startAt }) {
   const file = fileOf(files, data.fileId);
   return (
     <figure className="flex flex-col gap-2">
-      {data.source === 'archivo'
+      {enElSitio(data)
         ? <MediaFile kind="video" block={block} fileId={data.fileId} file={file} onMedia={onMedia} startAt={startAt} />
         : <EmbeddedVideo block={block} onMedia={onMedia} startAt={startAt} />}
       {(data.title || (block.allowDownload && data.source === 'archivo')) && (
@@ -237,20 +243,20 @@ function VideoBlock({ block, files, onMedia, startAt }) {
 /**
  * Un video de la clase en el reproductor del curso (diseño «Curso y
  * clase»): el de YouTube muestra su imagen y se carga al tocarlo, con el
- * mismo registro de avance de siempre. Los de Vimeo y los archivos traen
- * su propio reproductor. Va dentro de .c-raiz.
+ * mismo registro de avance de siempre. Los de Vimeo, los archivos y
+ * los propios traen su reproductor. Va dentro de .c-raiz.
  */
 export function VideoDeClase({ block, files, onMedia, startAt }) {
   const { data } = block;
   const [activo, setActivo] = useState(false);
   const file = fileOf(files, data.fileId);
-  const youtube = data.source !== 'archivo' && data.provider === 'youtube';
+  const youtube = !enElSitio(data) && data.provider === 'youtube';
   const c = data.credito || {};
   const titulo = data.title || 'Video de la clase';
   return (
     <div>
       <figure className="c-vd">
-        {data.source === 'archivo'
+        {enElSitio(data)
           ? <MediaFile kind="video" block={block} fileId={data.fileId} file={file} onMedia={onMedia} startAt={startAt} />
           : youtube && !activo
             ? <PosterDeVideo videoId={data.videoId} titulo={titulo} canal={c.canal} onReproducir={() => setActivo(true)} />

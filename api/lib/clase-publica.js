@@ -456,8 +456,11 @@ export function htmlDeRevision(revision = REVISION_DE_CLASES, modificada = null)
   return `<p class="revision">Verificada por <a href="${esc(revision.perfil)}">${esc(revision.nombre)}</a>, ${esc(revision.profesion.toLowerCase())} · Revisada el <time datetime="${esc(revision.fecha)}">${esc(fechaLarga(revision.fecha))}</time></p>`;
 }
 
-/** El video con su crédito: canal, YouTube y la licencia estándar de YouTube. */
+/** El video de la clase. El propio, con su portada y subtítulos; el de YouTube, con su crédito: canal, YouTube y la licencia estándar de YouTube. */
 export function htmlDeVideo(v) {
+  if (v.propio) {
+    return `<figure class="video"><video src="${esc(v.url)}" poster="${esc(v.portada)}" controls preload="none" playsinline width="1280" height="720"><track kind="captions" src="${esc(v.subtitulos)}" srclang="es" label="Español"></video><figcaption>${esc(v.titulo)}</figcaption></figure>`;
+  }
   const canal = v.canal
     ? (v.canalUrl ? `<a href="${esc(v.canalUrl)}" rel="nofollow noopener" target="_blank">${esc(v.canal)}</a>` : esc(v.canal))
     : 'su autor';

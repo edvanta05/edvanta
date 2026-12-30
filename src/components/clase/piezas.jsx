@@ -76,7 +76,10 @@ export function PosterDeVideo({ videoId, titulo, canal, onReproducir }) {
 /** Lleva al video de la clase y lo empieza: solo se llama desde un botón. */
 export function irAlVideo() {
   window.scrollTo({ top: 0, behavior: 'instant' });
-  requestAnimationFrame(() => document.querySelector('.c-st .c-po')?.click());
+  requestAnimationFrame(() => {
+    const propio = document.querySelector('.c-st video');
+    if (propio) propio.play(); else document.querySelector('.c-st .c-po')?.click();
+  });
 }
 
 export function PortadaDeClase({ portada, curso }) {

@@ -214,14 +214,16 @@ function GalleryForm({ value, onChange, errors, files, onFile }) {
 
 function VideoForm({ value, onChange, errors, files, onFile }) {
   const set = useSetter(value, onChange);
+  const propio = value.source === 'sitio';
   return (
     <div className="flex flex-col gap-4">
+      {propio && <p className="text-sm text-[var(--aula-muted)]">Video de Edvanta, hecho con las láminas y la voz de esta clase. Para cambiarlo, elige otro origen.</p>}
       <Segmented label="Origen del video" value={value.source || 'archivo'} onChange={set('source')}
-        options={[{ value: 'archivo', label: 'Subir archivo' }, { value: 'enlace', label: 'YouTube o Vimeo' }]} />
+        options={[{ value: 'archivo', label: 'Subir archivo' }, { value: 'enlace', label: 'YouTube o Vimeo' }, ...(propio ? [{ value: 'sitio', label: 'Video de Edvanta' }] : [])]} />
       {value.source === 'enlace' ? (
         <TextInput label="Enlace del video" required value={value.url || ''} onChange={set('url')} error={errors.url} inputMode="url"
           placeholder="https://www.youtube.com/watch?v=…" hint="Si el video de YouTube es privado, márcalo como «no listado» para que se pueda ver en el aula." />
-      ) : (
+      ) : !propio && (
         <SingleFile type="video" label="Archivo de video" value={value.fileId} onChange={set('fileId')} files={files} onFile={onFile} error={errors.fileId}
           hint="MP4 recomendado. La subida continúa por partes aunque el archivo sea grande." />
       )}

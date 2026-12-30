@@ -18,6 +18,7 @@
  * ============================================================
  */
 import { readFileSync } from 'node:fs';
+import { esVideoPropio } from './aula/blocks.js';
 
 let DATOS = {};
 try {
@@ -64,12 +65,22 @@ export function conCreditoDeVideo(blocks) {
   });
 }
 
-/** Videos de YouTube de una clase, listos para la página pública. */
+/** Los archivos de un video propio: todos llevan el mismo nombre. */
+const videoPropio = (d) => ({
+  propio: true,
+  url: d.url,
+  portada: d.url.replace(/mp4$/, 'webp'),
+  subtitulos: d.url.replace(/mp4$/, 'vtt'),
+  segundos: d.segundos || null,
+  titulo: String(d.title || '').trim() || 'Video de la clase',
+});
+
+/** Videos de una clase, listos para la página pública: los propios y los de YouTube. */
 export function videosDeClase(blocks) {
   return (blocks || [])
-    .filter((b) => b?.type === 'video' && b.data?.provider === 'youtube' && /^[A-Za-z0-9_-]{11}$/.test(b.data?.videoId || ''))
-    .filter((b) => videoDisponible(b.data.videoId))
-    .map((b) => ({
+    .filter((b) => b?.type === 'video' && (esVideoPropio(b.data)
+      || (b.data?.provider === 'youtube' && /^[A-Za-z0-9_-]{11}$/.test(b.data?.videoId || '') && videoDisponible(b.data.videoId))))
+    .map((b) => (esVideoPropio(b.data) ? videoPropio(b.data) : {
       videoId: b.data.videoId,
       titulo: String(b.data.title || '').trim() || 'Video de la clase',
       miniatura: `https://i.ytimg.com/vi/${b.data.videoId}/hqdefault.jpg`,

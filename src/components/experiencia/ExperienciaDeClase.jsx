@@ -27,7 +27,7 @@ import { fileUrl } from '../../aula/api';
 import Figura from './Figura';
 import Presentacion from './Presentacion';
 import Dialogo from './Dialogo';
-import { Accion, Activacion, Decision, EjemploResuelto, Ilustracion, Pausa, Practica } from './piezas';
+import { Accion, Activacion, Decision, EjemploResuelto, Ilustracion, Pausa, Practica, Recurso } from './piezas';
 import { Citas, Rico, volverAlTexto } from './texto';
 import { anclaDeLectura } from './indice';
 import '../../styles/edvanta-clase.css';
@@ -452,6 +452,13 @@ export default function ExperienciaDeClase({ data, permitirDescarga = false, mod
             <h2 id={titulo('proceso')}><Rico>{d.proceso.titulo}</Rico></h2>
             {d.proceso.intro && <p className="c-in"><Rico>{d.proceso.intro}</Rico></p>}
             <Proceso proceso={d.proceso} onPracticado={marcar.orden} />
+          </section>
+        )}
+
+        {d.recursos?.length > 0 && (
+          <section id={ancla('recursos')} aria-labelledby={titulo('recursos')}>
+            <h2 id={titulo('recursos')}>Formatos para tu trabajo</h2>
+            {d.recursos.map((r) => <Recurso key={r.archivo} recurso={r} />)}
           </section>
         )}
 

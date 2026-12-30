@@ -72,6 +72,13 @@ export function parseVideoUrl(raw) {
   return null;
 }
 
+/**
+ * Un video propio publicado con el sitio (scripts/generar-video-clase.mjs).
+ * La portada y los subtítulos llevan su mismo nombre.
+ */
+const VIDEO_PROPIO = /^\/videos\/clases\/[a-z0-9-]+\/[a-z0-9-]+\.mp4$/;
+export const esVideoPropio = (d) => d?.source === 'sitio' && VIDEO_PROPIO.test(d.url || '');
+
 export function parseSlidesUrl(raw) {
   let u;
   try { u = new URL(String(raw || '').trim()); } catch { return null; }
@@ -174,7 +181,7 @@ const READERS = {
   },
 
   video(d) {
-    const source = oneOf(d.source ?? 'archivo', 'source', 'El origen del video', ['archivo', 'enlace']);
+    const source = oneOf(d.source ?? 'archivo', 'source', 'El origen del video', ['archivo', 'enlace', 'sitio']);
     const common = {
       title: text(d.title, 'title', 'El título', 200) || '',
       transcriptHtml: sanitizeRichText(d.transcriptHtml) || '',
@@ -184,6 +191,10 @@ const READERS = {
         data: { source, fileId: Number(d.fileId), ...common },
         files: [fileRef(d.fileId, 'fileId', 'El video', VIDEO_EXT)],
       };
+    }
+    if (source === 'sitio') {
+      if (!esVideoPropio(d)) throw badRequest('Ese video no es de los publicados con el sitio.', { field: 'url' });
+      return { data: { source, url: d.url, segundos: Math.max(0, Number(d.segundos) || 0), ...common }, files: [] };
     }
     const url = text(d.url, 'url', 'El enlace del video', 2000, false);
     const parsed = parseVideoUrl(url);

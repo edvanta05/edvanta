@@ -32,6 +32,7 @@
  *    practica         un problema parecido, con pistas y solución
  *    ilustraciones    foto de contexto e imágenes de revistas científicas
  *    acciones         llamados a practicar o consultar en el sitio
+ *    recursos         matrices y formatos para descargar (Excel, Word o PDF)
  *    audio            la clase leída en voz alta y qué suena en cada segundo
  *    objetivo         (en pausas, practica, caso y comprueba) los números
  *                     de los objetivos que comprueba
@@ -49,7 +50,7 @@
  */
 
 import { conCitasEnlazadas, revisarCitas, sinCitas, usaVancouver } from './citas-vancouver.js';
-import { htmlDeAcciones, htmlDeActivacion, htmlDeEjemplo, htmlDeFiguras, htmlDeIlustraciones, htmlDeDialogos, htmlDePausas, htmlDePractica, htmlDePresentaciones, leerPiezas, textosDePiezas } from './experiencia-piezas.js';
+import { htmlDeAcciones, htmlDeActivacion, htmlDeEjemplo, htmlDeFiguras, htmlDeIlustraciones, htmlDeDialogos, htmlDePausas, htmlDePractica, htmlDePresentaciones, htmlDeRecursos, leerPiezas, textosDePiezas } from './experiencia-piezas.js';
 import { opcionesEnOrden } from './orden-de-opciones.js';
 import { partesDeClase } from './partes-de-clase.js';
 
@@ -440,6 +441,7 @@ export function htmlDeExperiencia(d) {
   if (d.proceso) {
     partes.push(`<section id="proceso"><h2>${enLinea(d.proceso.titulo)}</h2>${d.proceso.intro ? `<p>${enLinea(d.proceso.intro)}</p>` : ''}<ol>${d.proceso.pasos.map((p) => `<li><h3>${enLinea(p.titulo)}</h3><p>${enLinea(p.detalle)}</p>${p.evidencia ? `<p><em>Evidencia: ${enLinea(p.evidencia)}</em></p>` : ''}</li>`).join('')}</ol></section>`);
   }
+  partes.push(htmlDeRecursos(d, enLinea));
   if (d.caso) {
     const correcta = d.caso.opciones.find((o) => o.correcta);
     partes.push(`<section id="caso"><h2>Caso: ${enLinea(d.caso.titulo)}</h2><p>${enLinea(d.caso.contexto)}</p><p><strong>${enLinea(d.caso.pregunta)}</strong></p><ul>${opcionesEnOrden(d.caso).map((o) => `<li>${enLinea(o.texto)}</li>`).join('')}</ul><details><summary>Ver la respuesta</summary><p>${enLinea(correcta.texto)}. ${enLinea(correcta.retro)}</p></details></section>`);

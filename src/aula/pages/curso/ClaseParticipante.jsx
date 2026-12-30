@@ -260,9 +260,9 @@ export default function ClaseParticipante() {
           </>
         )}
         renderCompletion={(current) => (current.requierePago ? (
-          // Curso de pago (acceso-pago.js): de esta clase solo llegan el video y el inicio.
+          // Curso de pago (acceso-pago.js): de esta clase solo llega el inicio (y su video, si es de YouTube).
           <>
-            <p className="aula-cert-nota">Puedes ver el video y el inicio de cada clase. El resto de la clase, las evaluaciones, los foros y tu certificado vienen con el curso completo.</p>
+            <p className="aula-cert-nota">{current.blocks.some((b) => b.type === 'video') ? 'Puedes ver el video y el inicio de cada clase.' : 'Puedes leer el inicio de cada clase.'} El resto de la clase, las evaluaciones, los foros y tu certificado vienen con el curso completo.</p>
             <RecordatorioCertificado
               fijo
               courseId={courseId}

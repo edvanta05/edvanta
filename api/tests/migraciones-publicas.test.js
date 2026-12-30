@@ -140,7 +140,7 @@ describe('migraciones públicas, como en producción', () => {
     expect(vacios).toEqual([]);
   });
 
-  it('cada clase de Habilidades Blandas muestra su video de YouTube en la versión publicada', async () => {
+  it('cada clase de Habilidades Blandas muestra un solo video, propio o de YouTube, en la versión publicada', async () => {
     const cursos = await many(db, "SELECT title FROM aula_courses WHERE area = 'Habilidades Blandas' AND deleted_at IS NULL ORDER BY title");
     expect(cursos).toHaveLength(10);
     let videos = 0;
@@ -151,7 +151,8 @@ describe('migraciones públicas, como en producción', () => {
         for (const l of m.lessons) {
           const enClase = l.blocks.filter((b) => b.type === 'video');
           expect(enClase, `${title} · ${l.title}`).toHaveLength(1);
-          expect(enClase[0].data.url).toMatch(/^https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}$/);
+          expect(enClase[0].data.url).toMatch(/^(https:\/\/www\.youtube\.com\/watch\?v=[\w-]{11}|\/videos\/clases\/[a-z0-9-]+\/[a-z0-9-]+\.mp4)$/);
+          if (title === 'Curso de Servicio al Cliente y Comunicación con el Paciente') expect(enClase[0].data.source).toBe('sitio');
           videos += 1;
         }
       }

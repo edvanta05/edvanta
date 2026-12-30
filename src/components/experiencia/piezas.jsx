@@ -1,8 +1,8 @@
 /** Piezas para aprender: activación, pausa, ejemplo resuelto y práctica con pistas. No califican ni se envían. */
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ChevronDown, RotateCcw } from 'lucide-react';
-import { LICENCIAS } from '../../../api/lib/experiencia-piezas.js';
+import { ArrowRight, ChevronDown, Download, RotateCcw } from 'lucide-react';
+import { LICENCIAS, formatoDeRecurso } from '../../../api/lib/experiencia-piezas.js';
 import { opcionesEnOrden } from '../../../api/lib/orden-de-opciones.js';
 import { Rico } from './texto';
 
@@ -135,6 +135,18 @@ export function Ilustracion({ imagen: m }) {
 }
 
 /** Llamado a consultar o practicar lo que se acaba de leer. */
+export function Recurso({ recurso: r }) {
+  return (
+    <aside className="c-lla">
+      <div>
+        <p className="c-lla-t"><Rico>{r.titulo}</Rico></p>
+        <p><Rico>{r.texto}</Rico></p>
+      </div>
+      <a className="bt p" href={r.archivo} download>Descargar en {formatoDeRecurso(r.archivo)}<i aria-hidden="true"><Download className="i" /></i></a>
+    </aside>
+  );
+}
+
 export function Accion({ accion: a }) {
   return (
     <aside className="c-lla">

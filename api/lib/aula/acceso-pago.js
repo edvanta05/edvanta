@@ -105,13 +105,13 @@ export function vistaPreviaDeExperiencia(exp) {
 }
 
 /**
- * Una clase recortada para quien ve la muestra: conserva sus videos (nunca
- * se bloquean) y el inicio de su experiencia; quita textos, enlaces y
- * archivos. Marca `requierePago` para que el aula muestre la invitación.
+ * Una clase recortada para quien ve la muestra: conserva sus videos de
+ * YouTube (no se pueden bloquear) y el inicio de su experiencia; quita textos, enlaces,
+ * archivos y el video propio, que cuenta la clase entera. Marca `requierePago` para que el aula muestre la invitación.
  */
 export function claseDeMuestra(clase) {
   const blocks = (clase.blocks || [])
-    .filter((b) => b.type === 'video' || b.type === 'experiencia')
+    .filter((b) => (b.type === 'video' && b.data?.source !== 'sitio') || b.type === 'experiencia')
     .map((b) => (b.type === 'experiencia' ? { ...b, data: vistaPreviaDeExperiencia(b.data) } : b));
   return { ...clase, blocks, requierePago: true };
 }

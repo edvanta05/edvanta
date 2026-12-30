@@ -120,3 +120,13 @@ La clase en 8 o 9 hojas de medio minuto, que se pasan como diapositivas, siguen 
 - Los dibujos hechos con IA no llevan texto adentro y salen rotulados «Ilustración creada con IA para Edvanta». Van en `public/img/clases/laminas/`.
 - **Con audio:** `voz` es la parte de la clase con la que entra la lámina. En el podcast, una lámina es una parte. Así la hoja cambia cuando la voz cambia de tema.
 - **Para imprimir o vender:** `node scripts/generar-laminas-pdf.mjs <paquete> <salida.pdf> --dibujos <carpeta con los originales>`. Ese PDF no se guarda en el repositorio ni en `public/`, porque el repositorio es público.
+
+### La clase en video
+
+Las láminas y el podcast, en un MP4 de 1920 × 1080 con subtítulos. Reemplaza el video de YouTube de la clase.
+
+1. `node scripts/generar-video-clase.mjs <paquete> --clase <n> --prueba <carpeta>`: guarda una imagen de cada momento y dice en qué segundo aparece cada punto. Revisar que coincida con la voz.
+2. El mismo comando sin `--prueba` arma el MP4, la portada y los subtítulos en `public/videos/clases/<paquete>/` y lo anota en `videos.json`. No gasta voz: usa las líneas ya grabadas (`contenido/voz/.cache`). Si faltan, hay que grabar el podcast primero.
+3. `node scripts/generar-migracion-videos.mjs <paquete> <NNN_nombre.sql>`: retira los videos de YouTube de esas clases y pone los propios.
+
+Cada punto aparece en la frase que más palabras comparte con él: conviene que el guion nombre lo que la lámina muestra. Si el podcast se vuelve a grabar, el video se vuelve a armar (lo comprueba `api/tests/video-de-clase.test.js`). El video cuenta la clase entera, así que en las unidades de pago va con el curso completo.

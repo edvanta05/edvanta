@@ -261,7 +261,9 @@ Curso completo: 8 de 8 clases (migración 322) y las cuatro actividades con paso
 - **Sin comprobar:** no se pudo abrir el Decreto 4366 de 2006 y no se cita. No hay cifras de agresiones en droguerías de Colombia ni estudios de LAST en droguerías; las clases lo dicen.
 - **Para el asesor legal:** plazos de respuesta de una queja en un establecimiento privado y el texto de autorización de datos por WhatsApp.
 
-Videos de YouTube frente al objetivo de cada clase. Se revisaron título, canal y descripción; no se pudo ver el video completo ni sus subtítulos. Ninguno se borró.
+**Video de la clase (30-dic-2026, pedido de Karla):** las ocho clases cambian su video de YouTube por uno propio en MP4, hecho con sus láminas y su podcast (`scripts/generar-video-clase.mjs`, migración 324). Los de YouTube quedan retirados con borrado lógico.
+
+Así estaban los videos de YouTube frente al objetivo de cada clase, según su título, canal y descripción:
 
 | Clase | Video | Dictamen |
 |---|---|---|

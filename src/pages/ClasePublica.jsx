@@ -104,6 +104,15 @@ function descripcion(exp) {
  */
 function VideoDeClase({ video }) {
   const [activo, setActivo] = useState(false);
+  if (video.propio) {
+    return (
+      <figure className="c-vd">
+        <video src={video.url} poster={video.portada} controls preload="none" playsInline width="1280" height="720" aria-label={video.titulo}>
+          <track kind="captions" src={video.subtitulos} srcLang="es" label="Español" />
+        </video>
+      </figure>
+    );
+  }
   return (
     <div>
       <figure className="c-vd">
@@ -400,7 +409,7 @@ function Clase({ d, ruta }) {
           <article className={`c-ar${grande ? ' xl' : ''}`}>
             {videos.length > 1 && (
               <section className="pg" aria-label="Más videos de la clase">
-                <div className="c-ov">{videos.slice(1).map((v) => <VideoDeClase key={v.videoId} video={v} />)}</div>
+                <div className="c-ov">{videos.slice(1).map((v) => <VideoDeClase key={v.videoId || v.url} video={v} />)}</div>
               </section>
             )}
             <ExperienciaDeClase data={clase.experiencia} idBase={idBase} onAvance={setAvance} />
