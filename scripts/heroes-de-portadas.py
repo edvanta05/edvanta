@@ -137,10 +137,11 @@ def limpiar(img):
         if not persona:
             borrar |= m
 
-    # De vuelta al tamaño real, con margen para el borde suavizado de las letras.
+    # De vuelta al tamaño real, con margen para el borde suavizado de las letras
+    # y las motas que deja WebP en los bloques de al lado (se ven en fondos claros).
     grande = np.zeros((h, w), dtype=bool)
     grande[:hh * PASO, x_zona:x_zona + ww * PASO] = np.repeat(np.repeat(borrar, PASO, 0), PASO, 1)
-    mascara = Image.fromarray((grande * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(9))
+    mascara = Image.fromarray((grande * 255).astype(np.uint8)).filter(ImageFilter.MaxFilter(23))
     suave = np.asarray(mascara.filter(ImageFilter.GaussianBlur(3)), dtype=np.float32)[..., None] / 255
 
     # El polinomio no copia los matices del estudio (un halo más claro, un

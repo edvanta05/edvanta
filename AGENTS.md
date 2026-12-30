@@ -267,6 +267,7 @@ Backend:
 - Mi aula, para quien aún no tiene cursos, muestra el catálogo entero por áreas apenas entra.
 - Un curso sin portada sale con una de texto, al final de su fila.
 - La migración 329 puso portada a 23 cursos que no tenían: Calidad, Regulatorios, Marketing y los nueve para visitadores médicos. Pedido de Karla: todas mujeres; las cinco de Marketing rubias; las de visitadores, castañas claras o de cabello negro, unas con bata de laboratorio. Las fotos se generaron en Higgsfield **sin texto**; el icono y el título se montan aparte (Figtree 750, azul `#0f2453`, icono `#127c80`, texto desde x = 780 en un lienzo de 1440×810). El texto no puede empezar antes de x ≈ 770 ni tocar a la persona: `heroes-de-portadas.py` no lo borraría. Siguen sin portada los nueve cursos para pacientes («Mi Tratamiento»).
+- Portadas de la escuela de Calidad (las 15, rehechas el mismo día por pedido de Karla): mujeres europeas, elegantes y con aire de especialista; blazer claro o bata blanca, sonrisa serena, fondo pastel casi blanco y parejo, sin sombras de ventana. Mismos nombres de archivo que antes, así que no hubo migración. Ese es el estilo para las próximas de Calidad.
 - Marca de la empresa en su campus: `src/data/marcasDeEmpresa.js` (logo en menú, barra y saludo; portada de «Capacitación empresarial» para sus cursos privados sin portada). Hoy solo Pharmarket. El logo es el oficial, sin adornos de temporada, y la imagen no nombra productos: el repositorio y `/img` son públicos.
 
 ## Portadas de curso en el héroe (27-dic-2026)
