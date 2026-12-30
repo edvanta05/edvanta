@@ -61,6 +61,20 @@ describe('la página del carrito', () => {
     expect(decodeURIComponent(screen.getByRole('link', { name: 'Pedir por WhatsApp' }).href)).toContain('Kit de Atención');
   });
 
+  it('desde otro país dice cuánto es en su moneda, en el carrito y al pagar', async () => {
+    respuestas['precio-certificado'] = { precio: 120000, pais: 'MX', equivalente: { moneda: 'MXN', valor: 701 } };
+    abrir('/carrito', [CURSO]);
+    expect(await screen.findByText(/Cerca de MXN 701\. Se cobra en pesos colombianos/)).toBeTruthy();
+    cleanup();
+    abrir('/carrito/pago', [CURSO]);
+    expect(await screen.findByText(/Cerca de MXN 701/)).toBeTruthy();
+    cleanup();
+    // Con un producto sin equivalente, el total en otra moneda sería falso: no se muestra.
+    abrir('/carrito', [CURSO, EBOOK]);
+    await waitFor(() => expect(document.querySelector('.q-to').textContent).toContain('$220.000'));
+    expect(screen.queryByText(/Cerca de/)).toBeNull();
+  });
+
   it('quitar un producto se puede deshacer', () => {
     abrir('/carrito', [CURSO]);
     fireEvent.click(screen.getByRole('button', { name: 'Quitar Diabetes' }));
