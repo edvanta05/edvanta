@@ -1,3 +1,4 @@
+import PortadaStudio from '../components/PortadaStudio';
 /**
  * ============================================================
  *  Ofertas.jsx — /ofertas · La vitrina de guías
@@ -48,7 +49,7 @@ const nombreDe = (g) => g.titulo.split(' · ')[0];
 const alAbrir = (g) => () => trackEvent('ofertas_click', { slug: g.slug });
 
 function Portada({ g, alt = `Portada: ${nombreDe(g)}` }) {
-  if (g.portada) return <img src={portadaChica(g.portada)} width="400" height="600" loading="lazy" decoding="async" alt={alt} />;
+  if (g.portada) return <PortadaStudio src={portadaChica(g.portada)} width="400" height="600" loading="lazy" decoding="async" alt={alt} />;
   return <span className="bp-gen"><PortadaGenerada titulo={g.titulo} sello={MARCAS[g.marca].sello} tono={TONO[g.marca]} /></span>;
 }
 
