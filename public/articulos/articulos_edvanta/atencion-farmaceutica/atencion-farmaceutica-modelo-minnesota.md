@@ -303,11 +303,11 @@ El [vademécum de Edvanta](/vademecum) aplica el proceso de atención del Modelo
 ## Referencias
 
 1. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice: The Patient-Centered Approach to Medication Management. 3rd ed. New York: McGraw-Hill; 2012.
-2. Hepler CD, Strand LM. Oportunidades y responsabilidades en la atención farmacéutica. Am J Hosp Pharm. 1990;47(3):533-43.
-3. Strand LM, Cipolle RJ, Morley PC, Frakes MJ. The impact of pharmaceutical care practice on the practitioner and the patient in the ambulatory care setting: twenty-five years of experience. Curr Pharm Des. 2004;10(31):3987-4001.
+2. Hepler CD, Strand LM. Opportunities and responsibilities in pharmaceutical care. Am J Hosp Pharm. 1990;47(3):533-43. PMID: [2316538](https://pubmed.ncbi.nlm.nih.gov/2316538/).
+3. Strand LM, Cipolle RJ, Morley PC, Frakes MJ. The impact of pharmaceutical care practice on the practitioner and the patient in the ambulatory practice setting: twenty-five years of experience. Curr Pharm Des. 2004;10(31):3987-4001. doi: [10.2174/1381612043382576](https://doi.org/10.2174/1381612043382576). PMID: [15579084](https://pubmed.ncbi.nlm.nih.gov/15579084/).
 4. World Health Organization. Developing Pharmacy Practice: A Focus on Patient Care. Geneva: WHO; 2006.
-5. Ramalho de Oliveira D, Brummel AR, Miller DB. Medication therapy management: 10 years of experience in a large integrated health care system. J Manag Care Pharm. 2010;16(3):185-95.
-6. American Pharmacists Association, National Association of Chain Drug Stores Foundation. Medication therapy management in pharmacy practice: core elements of an MTM service model. J Am Pharm Assoc. 2008;48(3):341-53.
+5. Ramalho de Oliveira D, Brummel AR, Miller DB. Medication therapy management: 10 years of experience in a large integrated health care system. J Manag Care Pharm. 2010;16(3):185-95. doi: [10.18553/jmcp.2010.16.3.185](https://doi.org/10.18553/jmcp.2010.16.3.185). PMID: [20331323](https://pubmed.ncbi.nlm.nih.gov/20331323/).
+6. American Pharmacists Association. Medication therapy management in pharmacy practice: core elements of an MTM service model (version 2.0). J Am Pharm Assoc (2003). 2008;48(3):341-53. doi: [10.1331/JAPhA.2008.08514](https://doi.org/10.1331/JAPhA.2008.08514). PMID: [18595820](https://pubmed.ncbi.nlm.nih.gov/18595820/).
 
 ## Aviso médico
 

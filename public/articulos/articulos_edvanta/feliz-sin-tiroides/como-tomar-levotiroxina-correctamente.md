@@ -240,7 +240,7 @@ No. La levotiroxina reemplaza una hormona; no es un tratamiento para la obesidad
 3. American Thyroid Association. Coffee interferes with the intestinal absorption of levothyroxine. [https://www.thyroid.org/patient-thyroid-information/ct-for-patients/vol-1-issue-1/vol-1-issue-1-p-21/](https://www.thyroid.org/patient-thyroid-information/ct-for-patients/vol-1-issue-1/vol-1-issue-1-p-21/)
 4. American Thyroid Association. Hypothyroidism. [https://www.thyroid.org/hypothyroidism/](https://www.thyroid.org/hypothyroidism/)
 5. American Thyroid Association. Post Operative Expectations. [https://www.thyroid.org/post-operative-expectations/](https://www.thyroid.org/post-operative-expectations/)
-6. Wiesner A, et al. Levothyroxine Interactions with Food and Dietary Supplements: A Systematic Review. *Pharmaceuticals*. 2021. [https://pubmed.ncbi.nlm.nih.gov/33801406/](https://pubmed.ncbi.nlm.nih.gov/33801406/)
+6. Wiesner A, Gajewska D, Paśko P. Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review. Pharmaceuticals (Basel). 2021;14(3). doi: [10.3390/ph14030206](https://doi.org/10.3390/ph14030206). PMID: [33801406](https://pubmed.ncbi.nlm.nih.gov/33801406/).
 
 **Autora:** Karla Hernández, química farmacéutica y creadora de Feliz Sin Tiroides.  
 **Revisión editorial:** 6 de noviembre de 2026.  

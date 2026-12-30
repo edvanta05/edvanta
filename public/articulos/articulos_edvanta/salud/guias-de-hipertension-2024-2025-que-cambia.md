@@ -52,9 +52,9 @@ Este blog resume contenidos del Curso de Farmacoterapia de la Hipertensión Arte
 ## Fuentes
 
 - ESC. 2024 ESC Guidelines for the Management of Elevated Blood Pressure and Hypertension. [Ver fuente](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/elevated-blood-pressure-and-hypertension)
-- McEvoy JW, et al. Eur Heart J. 2024;45(38):3912-4018. [doi:10.1093/eurheartj/ehae178](https://doi.org/10.1093/eurheartj/ehae178)
+- McEvoy JW, McCarthy CP, Bruno RM, Brouwers S, Canavan MD, Ceconi C, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912-4018. doi: [10.1093/eurheartj/ehae178](https://doi.org/10.1093/eurheartj/ehae178). PMID: [39210715](https://pubmed.ncbi.nlm.nih.gov/39210715/).
 - ACC. New in Clinical Guidance: High Blood Pressure Focus of New ACC/AHA Guideline (01-10-2025). [Ver fuente](https://www.acc.org/latest-in-cardiology/articles/2025/10/01/01/new-in-clinical-guidance-hbp)
-- Jones DW, et al. J Am Coll Cardiol. 2025. [doi:10.1016/j.jacc.2025.05.007](https://doi.org/10.1016/j.jacc.2025.05.007)
+- Jones DW, Ferdinand KC, Taler SJ, Johnson HM, Shimbo D, Abdalla M, et al. 2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. J Am Coll Cardiol. 2025;86(18):1567-1678. doi: [10.1016/j.jacc.2025.05.007](https://doi.org/10.1016/j.jacc.2025.05.007). PMID: [40815242](https://pubmed.ncbi.nlm.nih.gov/40815242/).
 - OPS. PAHO launches the new HEARTS 2.0 clinical pathway (15-05-2026). [Ver fuente](https://www.paho.org/en/news/15-5-2026-paho-launches-new-hearts-20-clinical-pathway-hypertension-treatment-expanding)
 - Cuenta de Alto Costo. Día mundial de la hipertensión 2026. [Ver fuente](https://cuentadealtocosto.org/noticias/dia-mundial-de-la-hipertension-2026/)
 - AEMPS-CIMA. Fichas técnicas de losartán y enalapril (sección 4.5).

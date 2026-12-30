@@ -215,6 +215,6 @@ La gestión integral de la farmacoterapia es una competencia avanzada que requie
 ## Referencias
 
 1. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice: The Patient-Centered Approach to Medication Management. 3rd ed. New York: McGraw-Hill; 2012.
-2. Hepler CD, Strand LM. Opportunities and responsibilities in pharmaceutical care. Am J Hosp Pharm. 1990;47(3):533-543.
+2. Hepler CD, Strand LM. Opportunities and responsibilities in pharmaceutical care. Am J Hosp Pharm. 1990;47(3):533-43. PMID: [2316538](https://pubmed.ncbi.nlm.nih.gov/2316538/).
 3. Joint Commission of Pharmacy Practitioners. The Pharmacists' Patient Care Process. 2014.
 4. American College of Clinical Pharmacy. Comprehensive Medication Management in Team-Based Care. 2018.

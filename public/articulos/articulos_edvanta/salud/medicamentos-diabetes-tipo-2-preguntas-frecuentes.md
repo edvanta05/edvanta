@@ -42,5 +42,5 @@ No. Según su ficha técnica, no debe usarse durante el embarazo ni la lactancia
 - [Ficha técnica Forxiga (dapagliflozina) 10 mg comprimidos recubiertos con película (AEMPS-CIMA)](https://cima.aemps.es/cima/dochtml/ft/112795007/FT_112795007.html)
 - [Ficha técnica Ozempic (semaglutida) solución inyectable en pluma precargada (AEMPS-CIMA)](https://cima.aemps.es/cima/dochtml/ft/1171251005/FT_1171251005.html)
 - [Saxenda (liraglutida) - Anexo I ficha técnica, EPAR (EMA, español) (EMA)](https://www.ema.europa.eu/es/documents/product-information/saxenda-epar-product-information_es.pdf)
-- [ADA. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2026](https://doi.org/10.2337/dc26-S006)
+- American Diabetes Association Professional Practice Committee for Diabetes. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Supplement 1):S132-S149. doi: [10.2337/dc26-S006](https://doi.org/10.2337/dc26-S006). PMID: [41358894](https://pubmed.ncbi.nlm.nih.gov/41358894/).
 - [INVIMA. Alerta sanitaria: Ozempic® (1,34 mg/mL), semaglutida, lotes LP6F832, MP5E511, NAR0074 y NP5G443](https://www.invima.gov.co/alertas-sanitarias/ozempic-134-mgml-semaglutida-lotes-lp6f832-mp5e511-nar0074-np5g443)

@@ -45,4 +45,4 @@ Este contenido es educativo y no reemplaza la consulta médica. Ante cualquier d
 - [Ficha técnica Furosemida Cinfa 40 mg comprimidos EFG (AEMPS-CIMA)](https://cima.aemps.es/cima/dochtml/ft/64140/FT_64140.html)
 - [Ficha técnica Espironolactona Accord 25 mg comprimidos recubiertos con película EFG (AEMPS-CIMA)](https://cima.aemps.es/cima/dochtml/ft/81034/FT_81034.html)
 - [ESC. Major changes made to the ESC Guidelines on heart failure](https://www.escardio.org/news/press/press-releases/major-changes-made-to-the-esc-guidelines-on-heart-failure/)
-- McDonagh TA, Metra M, Adamo M, et al. 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J. 2021;42(36):3599-726. [doi:10.1093/eurheartj/ehab368](https://doi.org/10.1093/eurheartj/ehab368)
+- McDonagh TA, Metra M, Adamo M, Gardner RS, Baumbach A, Böhm M, et al. 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J. 2021;42(36):3599-3726. doi: [10.1093/eurheartj/ehab368](https://doi.org/10.1093/eurheartj/ehab368). PMID: [34447992](https://pubmed.ncbi.nlm.nih.gov/34447992/).

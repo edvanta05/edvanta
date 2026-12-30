@@ -288,9 +288,9 @@ Para implementar un programa de conciliación efectivo, se requiere protocolo, f
 
 1. Institute for Healthcare Improvement. How-to Guide: Prevent Adverse Drug Events by Implementing Medication Reconciliation. Cambridge, MA: IHI; 2011.
 2. World Health Organization. The High 5s Project: Standard Operating Protocol for Medication Reconciliation. Geneva: WHO; 2014.
-3. Mekonnen AB, McLachlan AJ, Brien JA. Pharmacy-led medication reconciliation programmes at hospital transitions: a systematic review and meta-analysis. J Clin Pharm Ther. 2016;41(2):128-44.
-4. Mueller SK, Sponsler KC, Kripalani S, Schnipper JL. Hospital-based medication reconciliation practices: a systematic review. Arch Intern Med. 2012;172(14):1057-69.
-5. Redmond P, Grimes TC, McDonnell R, Boland F, Hughes C, Fahey T. Impact of medication reconciliation for improving transitions of care. Cochrane Database Syst Rev. 2018;8:CD010791.
+3. Mekonnen AB, McLachlan AJ, Brien JA. Pharmacy-led medication reconciliation programmes at hospital transitions: a systematic review and meta-analysis. J Clin Pharm Ther. 2016;41(2):128-44. doi: [10.1111/jcpt.12364](https://doi.org/10.1111/jcpt.12364). PMID: [26913812](https://pubmed.ncbi.nlm.nih.gov/26913812/).
+4. Mueller SK, Sponsler KC, Kripalani S, Schnipper JL. Hospital-based medication reconciliation practices: a systematic review. Arch Intern Med. 2012;172(14):1057-69. doi: [10.1001/archinternmed.2012.2246](https://doi.org/10.1001/archinternmed.2012.2246). PMID: [22733210](https://pubmed.ncbi.nlm.nih.gov/22733210/).
+5. Redmond P, Grimes TC, McDonnell R, Boland F, Hughes C, Fahey T. Impact of medication reconciliation for improving transitions of care. Cochrane Database Syst Rev. 2018;8(8):CD010791. doi: [10.1002/14651858.CD010791.pub2](https://doi.org/10.1002/14651858.CD010791.pub2). PMID: [30136718](https://pubmed.ncbi.nlm.nih.gov/30136718/).
 6. Joint Commission International. Estándares para hospitales de la Joint Commission International. 7.ª ed. 2020.
 
 ## Aviso médico

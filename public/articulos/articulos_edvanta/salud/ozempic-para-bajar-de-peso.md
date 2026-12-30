@@ -72,4 +72,4 @@ Está contraindicada en personas con antecedente de carcinoma medular de tiroide
 
 - El Colombiano. [¿Para qué están aprobados Wegovy, Ozempic y Mounjaro en Colombia según el Invima?](https://www.elcolombiano.com/tendencias/medicamentos-aprobados-invima-bajar-peso-wegovy-ozempic-mounjaro-NA40373439), 27 de agosto de 2026.
 - INVIMA. [Alerta sanitaria 090-2024 sobre semaglutida + vitamina B12](https://www.invima.gov.co/biblioteca/alerta-sanitaria-semglutida-vitamina-b12-090-2024).
-- Wilding JPH, et al. Once-weekly semaglutide in adults with overweight or obesity. *New England Journal of Medicine*, 2021. [doi:10.1056/NEJMoa2032183](https://doi.org/10.1056/NEJMoa2032183).
+- Wilding JPH, Batterham RL, Calanna S, Davies M, Van Gaal LF, Lingvay I, et al. Once-Weekly Semaglutide in Adults with Overweight or Obesity. N Engl J Med. 2021;384(11):989-1002. doi: [10.1056/NEJMoa2032183](https://doi.org/10.1056/NEJMoa2032183). PMID: [33567185](https://pubmed.ncbi.nlm.nih.gov/33567185/).

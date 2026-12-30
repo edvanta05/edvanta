@@ -86,5 +86,5 @@ Puede serlo. La orina turbia, rojiza o con mal olor, junto con ardor al orinar o
 ## Fuentes
 
 - MedlinePlus en español. [Infecciones urinarias](https://medlineplus.gov/spanish/urinarytractinfections.html).
-- Williams G, et al. Cranberries for preventing urinary tract infections. *Cochrane Database of Systematic Reviews*, 2023. [doi:10.1002/14651858.CD001321.pub6](https://doi.org/10.1002/14651858.CD001321.pub6).
+- Williams G, Hahn D, Stephens JH, Craig JC, Hodson EM. Cranberries for preventing urinary tract infections. Cochrane Database Syst Rev. 2023;4(4):CD001321. doi: [10.1002/14651858.CD001321.pub6](https://doi.org/10.1002/14651858.CD001321.pub6). PMID: [37068952](https://pubmed.ncbi.nlm.nih.gov/37068952/).
 - Organización Mundial de la Salud. [Resistencia a los antimicrobianos](https://www.who.int/es/news-room/fact-sheets/detail/antimicrobial-resistance).

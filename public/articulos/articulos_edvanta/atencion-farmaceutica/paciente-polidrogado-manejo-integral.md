@@ -267,12 +267,12 @@ El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) propo
 
 ## Referencias
 
-1. Masnoon N, Shakib S, Kalisch-Ellett L, Caughey GE. What is polypharmacy? A systematic review of definitions. BMC Geriatr. 2017;17(1):230.
-2. American Geriatrics Society Beers Criteria Update Expert Panel. American Geriatrics Society 2019 Updated AGS Beers Criteria for Potentially Inappropriate Medication Use in Older Adults. J Am Geriatr Soc. 2019;67(4):674-94.
-3. O'Mahony D, O'Sullivan D, Byrne S, O'Connor MN, Ryan C, Gallagher P. STOPP/START criteria for potentially inappropriate prescribing in older people: version 2. Age Ageing. 2015;44(2):213-8.
-4. Scott IA, Hilmer SN, Reeve E, Potter K, Le Couteur D, Rigby D, et al. Reducing inappropriate polypharmacy: the process of deprescribing. JAMA Intern Med. 2015;175(5):827-34.
-5. Reeve E, Gnjidic D, Long J, Hilmer S. A systematic review of the emerging definition of 'deprescribing' with network analysis. Br J Clin Pharmacol. 2015;80(6):1254-68.
-6. Garfinkel D, Mangin D. Feasibility study of a systematic approach for discontinuation of multiple medications in older adults. Arch Intern Med. 2010;170(18):1648-54.
+1. Masnoon N, Shakib S, Kalisch-Ellett L, Caughey GE. What is polypharmacy? A systematic review of definitions. BMC Geriatr. 2017;17(1):230. doi: [10.1186/s12877-017-0621-2](https://doi.org/10.1186/s12877-017-0621-2). PMID: [29017448](https://pubmed.ncbi.nlm.nih.gov/29017448/).
+2. By the 2019 American Geriatrics Society Beers Criteria® Update Expert Panel. American Geriatrics Society 2019 Updated AGS Beers Criteria® for Potentially Inappropriate Medication Use in Older Adults. J Am Geriatr Soc. 2019;67(4):674-694. doi: [10.1111/jgs.15767](https://doi.org/10.1111/jgs.15767). PMID: [30693946](https://pubmed.ncbi.nlm.nih.gov/30693946/).
+3. O'Mahony D, O'Sullivan D, Byrne S, O'Connor MN, Ryan C, Gallagher P. STOPP/START criteria for potentially inappropriate prescribing in older people: version 2. Age Ageing. 2015;44(2):213-8. doi: [10.1093/ageing/afu145](https://doi.org/10.1093/ageing/afu145). PMID: [25324330](https://pubmed.ncbi.nlm.nih.gov/25324330/).
+4. Scott IA, Hilmer SN, Reeve E, Potter K, Le Couteur D, Rigby D, et al. Reducing inappropriate polypharmacy: the process of deprescribing. JAMA Intern Med. 2015;175(5):827-34. doi: [10.1001/jamainternmed.2015.0324](https://doi.org/10.1001/jamainternmed.2015.0324). PMID: [25798731](https://pubmed.ncbi.nlm.nih.gov/25798731/).
+5. Reeve E, Gnjidic D, Long J, Hilmer S. A systematic review of the emerging deﬁnition of 'deprescribing' with network analysis: implications for future research and clinical practice. Br J Clin Pharmacol. 2015;80(6):1254-68. doi: [10.1111/bcp.12732](https://doi.org/10.1111/bcp.12732). PMID: [27006985](https://pubmed.ncbi.nlm.nih.gov/27006985/).
+6. Garfinkel D, Mangin D. Feasibility study of a systematic approach for discontinuation of multiple medications in older adults: addressing polypharmacy. Arch Intern Med. 2010;170(18):1648-54. doi: [10.1001/archinternmed.2010.355](https://doi.org/10.1001/archinternmed.2010.355). PMID: [20937924](https://pubmed.ncbi.nlm.nih.gov/20937924/).
 
 ## Aviso médico
 

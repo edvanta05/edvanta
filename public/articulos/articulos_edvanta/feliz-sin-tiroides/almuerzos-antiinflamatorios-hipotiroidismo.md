@@ -368,5 +368,5 @@ Para más ideas de comidas, te invitamos a explorar nuestro [Menú Semanal para 
 
 ## Referencias
 
-1. Ihnatowicz P, et al. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. *Ann Agric Environ Med*. 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/32588591/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/32588591/</a>
-2. Calder PC. Omega-3 fatty acids and inflammatory processes. *Nutrients*. 2010. <a href="https://pubmed.ncbi.nlm.nih.gov/22254051/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/22254051/</a>
+1. Ihnatowicz P, Drywień M, Wątor P, Wojsiat J. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. Ann Agric Environ Med. 2020;27(2):184-193. doi: [10.26444/aaem/112331](https://doi.org/10.26444/aaem/112331). PMID: [32588591](https://pubmed.ncbi.nlm.nih.gov/32588591/).
+2. Calder PC. Omega-3 fatty acids and inflammatory processes. Nutrients. 2010;2(3):355-374. doi: [10.3390/nu2030355](https://doi.org/10.3390/nu2030355). PMID: [22254027](https://pubmed.ncbi.nlm.nih.gov/22254027/).

@@ -296,5 +296,5 @@ Para más recetas compatibles con tu tratamiento, te invitamos a explorar nuestr
 
 ## Referencias
 
-1. Ihnatowicz P, et al. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. *Ann Agric Environ Med*. 2020. <a href="https://pubmed.ncbi.nlm.nih.gov/32588591/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/32588591/</a>
-2. Alcock RD, et al. Bone broth unlikely to provide reliable concentrations of collagen precursors. *Int J Sport Nutr Exerc Metab*. 2019. <a href="https://pubmed.ncbi.nlm.nih.gov/29893587/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/29893587/</a>
+1. Ihnatowicz P, Drywień M, Wątor P, Wojsiat J. The importance of nutritional factors and dietary management of Hashimoto's thyroiditis. Ann Agric Environ Med. 2020;27(2):184-193. doi: [10.26444/aaem/112331](https://doi.org/10.26444/aaem/112331). PMID: [32588591](https://pubmed.ncbi.nlm.nih.gov/32588591/).
+2. Alcock RD, Shaw GC, Burke LM. Bone Broth Unlikely to Provide Reliable Concentrations of Collagen Precursors Compared With Supplemental Sources of Collagen Used in Collagen Research. Int J Sport Nutr Exerc Metab. 2019;29(3):265-272. doi: [10.1123/ijsnem.2018-0139](https://doi.org/10.1123/ijsnem.2018-0139). PMID: [29893587](https://pubmed.ncbi.nlm.nih.gov/29893587/).

@@ -297,5 +297,5 @@ Para más ideas de comidas, te invitamos a explorar nuestro [Menú Semanal para 
 
 ## Referencias
 
-1. Ebert EC. The thyroid and the gut. *J Clin Gastroenterol*. 2010. <a href="https://pubmed.ncbi.nlm.nih.gov/20351569/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/20351569/</a>
+1. Ebert EC. The thyroid and the gut. J Clin Gastroenterol. 2010;44(6):402-6. doi: [10.1097/MCG.0b013e3181d6bc3e](https://doi.org/10.1097/MCG.0b013e3181d6bc3e). PMID: [20351569](https://pubmed.ncbi.nlm.nih.gov/20351569/).
 2. American Thyroid Association. Thyroid Hormone Treatment. <a href="https://www.thyroid.org/thyroid-hormone-treatment/" target="_blank" rel="noopener noreferrer">https://www.thyroid.org/thyroid-hormone-treatment/</a>

@@ -177,8 +177,8 @@ En roedores se observaron tumores de células C; en humanos no se ha confirmado 
 
 - Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Wegovy 0,25 mg FlexTouch solución inyectable en pluma precargada [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/1211608006/FT_1211608006.html
 - National Library of Medicine (US). DailyMed: Wegovy (semaglutide) injection, solution; Wegovy (semaglutide) tablet [Internet]. Bethesda (MD): NLM; [actualizado 30 jun 2026; citado 12 nov 2026]. Disponible en: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b
-- Lau J, Bloch P, Schäffer L, Pettersson I, Spetzler J, Kofoed J, et al. Discovery of the Once-Weekly Glucagon-Like Peptide-1 (GLP-1) Analogue Semaglutide. J Med Chem. 2015;58(18):7370-80. doi:10.1021/acs.jmedchem.5b00726
-- Drucker DJ. Mechanisms of Action and Therapeutic Application of Glucagon-like Peptide-1. Cell Metab. 2018;27(4):740-756. doi:10.1016/j.cmet.2018.03.001
+- Lau J, Bloch P, Schäffer L, Pettersson I, Spetzler J, Kofoed J, et al. Discovery of the Once-Weekly Glucagon-Like Peptide-1 (GLP-1) Analogue Semaglutide. J Med Chem. 2015;58(18):7370-80. doi: [10.1021/acs.jmedchem.5b00726](https://doi.org/10.1021/acs.jmedchem.5b00726). PMID: [26308095](https://pubmed.ncbi.nlm.nih.gov/26308095/).
+- Drucker DJ. Mechanisms of Action and Therapeutic Application of Glucagon-like Peptide-1. Cell Metab. 2018;27(4):740-756. doi: [10.1016/j.cmet.2018.03.001](https://doi.org/10.1016/j.cmet.2018.03.001). PMID: [29617641](https://pubmed.ncbi.nlm.nih.gov/29617641/).
 
 ## Sobre este artículo
 

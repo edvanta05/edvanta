@@ -156,7 +156,7 @@ No sin hablar con el médico. Al suspenderla, el LDL vuelve a subir y el riesgo 
 - European Society of Cardiology. 2019 ESC/EAS Guidelines for the management of dyslipidaemias. [Ver fuente](https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Dyslipidaemias-Management-of)
 
 - Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Rosuvastatina Cinfa 10 mg comprimidos recubiertos con película EFG [Internet]. Madrid: AEMPS; [citado 12 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/80213/FT_80213.html
-- Ridker PM, Danielson E, Fonseca FA, Genest J, Gotto AM Jr, Kastelein JJ, et al. Rosuvastatin to prevent vascular events in men and women with elevated C-reactive protein. N Engl J Med. 2008;359(21):2195-207. doi:10.1056/NEJMoa0807646
+- Ridker PM, Danielson E, Fonseca FA, Genest J, Gotto AM Jr, Kastelein JJ, et al. Rosuvastatin to prevent vascular events in men and women with elevated C-reactive protein. N Engl J Med. 2008;359(21):2195-207. doi: [10.1056/NEJMoa0807646](https://doi.org/10.1056/NEJMoa0807646). PMID: [18997196](https://pubmed.ncbi.nlm.nih.gov/18997196/).
 - Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
 - Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
 

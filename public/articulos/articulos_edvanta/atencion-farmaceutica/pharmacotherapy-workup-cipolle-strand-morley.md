@@ -219,4 +219,4 @@ El Pharmacotherapy Workup es una metodología que requiere estudio y práctica p
 1. Cipolle RJ, Strand LM, Morley PC. Pharmaceutical Care Practice: The Patient-Centered Approach to Medication Management. 3rd ed. New York: McGraw-Hill; 2012.
 2. Strand LM, Cipolle RJ, Morley PC. Pharmaceutical Care: An Introduction. Kalamazoo: Upjohn; 1992.
 3. Ramalho de Oliveira D. Atenção Farmacêutica: da filosofia ao gerenciamento da terapia medicamentosa. São Paulo: RCN; 2011.
-4. American Pharmacists Association. Medication Therapy Management in Pharmacy Practice. J Am Pharm Assoc. 2008;48(3):341-353.
+4. American Pharmacists Association. Medication therapy management in pharmacy practice: core elements of an MTM service model (version 2.0). J Am Pharm Assoc (2003). 2008;48(3):341-53. doi: [10.1331/JAPhA.2008.08514](https://doi.org/10.1331/JAPhA.2008.08514). PMID: [18595820](https://pubmed.ncbi.nlm.nih.gov/18595820/).

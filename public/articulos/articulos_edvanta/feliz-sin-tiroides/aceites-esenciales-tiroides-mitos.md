@@ -81,7 +81,7 @@ Algunos aceites esenciales han mostrado actividad biológica en cultivos celular
 
 ### Estudios en animales
 
-Un número muy limitado de estudios en roedores ha explorado el efecto de algunos aceites esenciales sobre la función tiroidea. Estos estudios utilizan dosis que no son comparables al uso humano en aromaterapia y sus resultados no son concluyentes [2].
+Un número muy limitado de estudios en roedores ha explorado el efecto de algunos aceites esenciales sobre la función tiroidea. Estos estudios utilizan dosis que no son comparables al uso humano en aromaterapia y sus resultados no son concluyentes.
 
 ### Estudios en humanos
 
@@ -89,7 +89,7 @@ No existen ensayos clínicos controlados y aleatorizados que demuestren que alg�
 
 ### Aromaterapia para el bienestar general
 
-Donde sí existe cierta evidencia es en el uso de la aromaterapia para el manejo del estrés, la ansiedad y la calidad del sueño [3]. Estos beneficios son inespecíficos —no actúan sobre la tiroides— pero pueden ser relevantes para personas con enfermedades tiroideas que experimentan estos síntomas.
+Donde sí existe cierta evidencia es en el alivio de síntomas depresivos: 7 de los 12 ensayos de una revisión sistemática mostraron mejoría, sobre todo con masaje, aunque la mitad tenía baja calidad [2]. Muchas personas también la usan para el estrés o para dormir mejor. Estos beneficios son inespecíficos —no actúan sobre la tiroides— pero pueden ser relevantes para personas con enfermedades tiroideas que experimentan estos síntomas.
 
 ## Usos seguros de la aromaterapia
 
@@ -126,7 +126,7 @@ Añade 5-10 gotas de aceite esencial diluidas en una cucharada de aceite portado
 
 ### Irritación dérmica y sensibilización
 
-Los aceites esenciales son sustancias concentradas que pueden causar dermatitis de contacto, quemaduras químicas y fotosensibilización. La aplicación directa sobre la piel del cuello (donde se encuentra la tiroides) es particularmente peligrosa por la delgadez de la piel en esa zona.
+Los aceites esenciales son sustancias concentradas que pueden causar dermatitis de contacto, quemaduras químicas y fotosensibilización. Casi 80 aceites esenciales han producido alergia de contacto, la mayoría de las veces al aplicarlos puros o muy concentrados [3]. La aplicación directa sobre la piel del cuello (donde se encuentra la tiroides) es particularmente peligrosa por la delgadez de la piel en esa zona.
 
 ### Toxicidad por ingestión
 
@@ -218,6 +218,6 @@ Para conocer estrategias de autocuidado con respaldo científico, te invitamos a
 
 ## Referencias
 
-1. Burt S. Essential oils: their antibacterial properties and potential applications in foods. *Int J Food Microbiol*. 2004. <a href="https://pubmed.ncbi.nlm.nih.gov/15246235/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/15246235/</a>
-2. De Groot AC, Schmidt E. Essential oils: contact allergy and chemical composition. *Contact Dermatitis*. 2016. <a href="https://pubmed.ncbi.nlm.nih.gov/27061882/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/27061882/</a>
-3. Sánchez-Vidaña DI, et al. The effectiveness of aromatherapy for depressive symptoms. *Evid Based Complement Alternat Med*. 2017. <a href="https://pubmed.ncbi.nlm.nih.gov/28713437/" target="_blank" rel="noopener noreferrer">https://pubmed.ncbi.nlm.nih.gov/28713437/</a>
+1. Burt S. Essential oils: their antibacterial properties and potential applications in foods--a review. Int J Food Microbiol. 2004;94(3):223-53. doi: [10.1016/j.ijfoodmicro.2004.03.022](https://doi.org/10.1016/j.ijfoodmicro.2004.03.022). PMID: [15246235](https://pubmed.ncbi.nlm.nih.gov/15246235/).
+2. Sánchez-Vidaña DI, Ngai SP, He W, Chow JK, Lau BW, Tsang HW. The Effectiveness of Aromatherapy for Depressive Symptoms: A Systematic Review. Evid Based Complement Alternat Med. 2017;2017:5869315. doi: [10.1155/2017/5869315](https://doi.org/10.1155/2017/5869315). PMID: [28133489](https://pubmed.ncbi.nlm.nih.gov/28133489/).
+3. de Groot AC, Schmidt E. Essential Oils, Part IV: Contact Allergy. Dermatitis. 2016;27(4):170-5. doi: [10.1097/DER.0000000000000197](https://doi.org/10.1097/DER.0000000000000197). PMID: [27427818](https://pubmed.ncbi.nlm.nih.gov/27427818/).

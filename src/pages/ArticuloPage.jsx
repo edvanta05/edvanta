@@ -47,6 +47,7 @@ import {
 import {
   limpiarMarkdown, minutosDeLectura, preguntasFrecuentes, relDeEnlaceExterno, secciones, slugify,
 } from '../lib/articulos/markdown';
+import { contarReferencias, rehypeCitasVancouver } from '../lib/articulos/citasVancouver';
 import { registrarLectura } from '../lib/articulos/lecturas';
 import { entidadAutor, entidadRevisor, esAutoraKarla } from '../lib/seo/autoria';
 import { citasDeArticulo, hoyEnColombia } from '../lib/seo/citas';
@@ -157,9 +158,10 @@ function crearComponentes(imagenes = []) {
     // Las imágenes del cuerpo esperan a que se acerque la lectura: no le
     // quitan ancho de banda a la imagen principal (LCP, Search Console 11-dic).
     img: ({ src, alt }) => <img src={src} alt={alt || ''} loading="lazy" decoding="async" />,
-    a: ({ href = '', children }) => (href.startsWith('/')
+    a: ({ href = '', children, ...props }) => (href.startsWith('/')
       ? <Link to={href}>{children}</Link>
-      : <a href={href} target="_blank" rel={relDeEnlaceExterno(href)}>{children}</a>),
+      // «#ref-3» (una cita) y las demás anclas se quedan en la misma página.
+      : <a href={href} {...(href.startsWith('#') ? {} : { target: '_blank', rel: relDeEnlaceExterno(href) })} aria-label={props['aria-label']}>{children}</a>),
   };
 }
 
@@ -488,6 +490,8 @@ export default function ArticuloPage() {
   const ids = useMemo(() => indice.map((s) => s.id), [indice]);
   const activa = useSeccionActiva(doc || estado === 'ok' ? ids : SIN_IDS);
   const componentes = useMemo(() => crearComponentes(art?.imagenes), [cuerpo, art]);
+  // Se cuentan sobre el cuerpo completo: las referencias quedan en la segunda parte.
+  const complementos = useMemo(() => [[rehypeCitasVancouver, { total: contarReferencias(cuerpo) }]], [cuerpo]);
   const minutos = texto && !doc ? `${minutosDeLectura(texto)} min` : art?.readingTime;
 
   const relacionados = useMemo(() => {
@@ -673,7 +677,7 @@ export default function ArticuloPage() {
             {!doc && estado === 'ok' && (
               <>
                 <div className="ed-prose">
-                  <ReactMarkdown remarkPlugins={[remarkGfm]} components={componentes}>{cuerpoAntes}</ReactMarkdown>
+                  <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={complementos} components={componentes}>{cuerpoAntes}</ReactMarkdown>
                 </div>
                 {herramienta && (
                   <HerramientaArticulo
@@ -684,7 +688,7 @@ export default function ArticuloPage() {
                 )}
                 {cuerpoDespues && (
                   <div className="ed-prose">
-                    <ReactMarkdown remarkPlugins={[remarkGfm]} components={componentes}>{cuerpoDespues}</ReactMarkdown>
+                    <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={complementos} components={componentes}>{cuerpoDespues}</ReactMarkdown>
                   </div>
                 )}
               </>

@@ -291,8 +291,8 @@ Desarrollar estas habilidades requiere práctica, formación y reflexión sobre 
 
 1. Miller WR, Rollnick S. Motivational Interviewing: Helping People Change. 3rd ed. New York: Guilford Press; 2013.
 2. Rollnick S, Miller WR, Butler CC. Motivational Interviewing in Health Care: Helping Patients Change Behavior. New York: Guilford Press; 2008.
-3. Morisky DE, Green LW, Levine DM. Concurrent and predictive validity of a self-reported measure of medication adherence. Med Care. 1986;24(1):67-74.
-4. Haynes RB, Taylor DW, Sackett DL, Gibson ES, Bernholz CD, Mukherjee J. Can simple clinical measurements detect patient noncompliance? Hypertension. 1980;2(6):757-64.
+3. Morisky DE, Green LW, Levine DM. Concurrent and predictive validity of a self-reported measure of medication adherence. Med Care. 1986;24(1):67-74. doi: [10.1097/00005650-198601000-00007](https://doi.org/10.1097/00005650-198601000-00007). PMID: [3945130](https://pubmed.ncbi.nlm.nih.gov/3945130/).
+4. Haynes RB, Taylor DW, Sackett DL, Gibson ES, Bernholz CD, Mukherjee J. Can simple clinical measurements detect patient noncompliance? Hypertension. 1980;2(6):757-64. doi: [10.1161/01.hyp.2.6.757](https://doi.org/10.1161/01.hyp.2.6.757). PMID: [7007235](https://pubmed.ncbi.nlm.nih.gov/7007235/).
 5. Sabaté E, editor. Adherence to Long-Term Therapies: Evidence for Action. Geneva: World Health Organization; 2003.
 6. Berger BA. Communication Skills for Pharmacists: Building Relationships, Improving Patient Care. 3rd ed. Washington, DC: American Pharmacists Association; 2009.
 
