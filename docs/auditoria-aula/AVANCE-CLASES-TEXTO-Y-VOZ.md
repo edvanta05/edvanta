@@ -343,3 +343,20 @@ Así estaban los videos de YouTube frente al objetivo de cada clase, según su t
 - Los siete audios se transcribieron y se compararon con el guion. Los Excel se recalcularon y se compararon con cada caso.
 - En la clase 2 se corrigió un cruce de dos referencias (la de los frascos parecidos y la de la ISO).
 - **Sin comprobar:** el texto completo de ISO 9001 es de pago y no se leyó; la clase 6 lo dice. Falta la lectura del asesor legal.
+
+## Gestión de Calidad Farmacéutica, unidad 5 (lista, 30-dic-2026)
+
+| Clase | Procedimiento, matriz y Excel | Láminas, audio y video |
+|---|---|---|
+| 1. Un sistema vivo | Listo | 4:44 min |
+| 2. Ciclo PHVA | Listo | 4:40 min |
+| 3. Kaizen, Lean e ICH Q10 | Listo | 4:28 min |
+| 4. Gestión del cambio | Listo | 4:31 min |
+| 5. Cambio ante la autoridad | Listo | 4:36 min |
+| 6. Cultura de calidad | Listo | 4:22 min |
+| 7. Hoja de ruta | Listo | 4:49 min |
+
+- Migraciones 336 (procedimientos, matrices, Excel, láminas y audio) y 337 (videos propios; los de YouTube quedan con borrado lógico).
+- Los siete audios se transcribieron y se compararon con el guion. Los Excel se recalcularon y se compararon con cada caso.
+- **Para volver a mirar:** la clase 5 dice que en diciembre de 2026 no se encontró firmado el decreto que cambiaría el 334 de 2022. Si se expide, hay que corregir la lectura, la lámina 5 y el audio.
+- **Sin comprobar:** el texto completo de ISO 9001 es de pago y no se leyó. Falta la lectura del asesor legal.
