@@ -1,0 +1,469 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.123
+Te damos la bienvenida al curso de
+Gestión de Calidad Farmacéutica, de
+
+2
+00:00:04.123 --> 00:00:05.654
+Edvanta. Soy Andrea.
+
+3
+00:00:06.118 --> 00:00:07.218
+Empecemos con un caso.
+
+4
+00:00:08.618 --> 00:00:10.881
+Laboratorio de tabletas, en Medellín.
+
+5
+00:00:11.463 --> 00:00:15.940
+El lunes, compras recibe aluminio para
+blíster de otro proveedor, un poco más
+
+6
+00:00:15.940 --> 00:00:16.405
+delgado.
+
+7
+00:00:16.898 --> 00:00:21.023
+El miércoles, mantenimiento cambia una
+resistencia de la blistera y deja la
+
+8
+00:00:21.023 --> 00:00:22.288
+temperatura de siempre.
+
+9
+00:00:22.734 --> 00:00:28.737
+El viernes, producción pone en el turno
+a un operador que viene de otra
+
+10
+00:00:28.737 --> 00:00:30.841
+línea. Y el sábado, la prueba de fuga:
+
+11
+00:00:31.043 --> 00:00:32.192
+de veinte blísteres, tres
+pierden el sello.
+
+12
+00:00:32.676 --> 00:00:38.108
+Olga, de garantía de calidad, revisa
+los registros de las tres áreas.
+
+13
+00:00:38.632 --> 00:00:42.029
+Todos están en orden. Nadie hizo
+nada mal. ¿Entonces, qué falló?
+
+14
+00:00:43.029 --> 00:00:44.723
+Definamos primero la calidad.
+
+15
+00:00:45.221 --> 00:00:48.006
+Es el grado en que un producto
+cumple sus requisitos.
+
+16
+00:00:48.485 --> 00:00:49.608
+Unos están escritos:
+
+17
+00:00:49.887 --> 00:00:53.785
+en la especificación, en el registro
+sanitario, en una resolución.
+
+18
+00:00:54.375 --> 00:00:58.708
+Otros los pone el paciente, que espera
+una tableta seca, entera y con la
+
+19
+00:00:58.708 --> 00:01:00.092
+dosis que dice la caja.
+
+20
+00:01:00.805 --> 00:01:02.727
+La guía ICH Q9 lo aclara:
+
+21
+00:01:03.254 --> 00:01:05.658
+los requisitos no son solo los de la ley.
+
+22
+00:01:06.117 --> 00:01:10.085
+Con esa definición, el sábado hubo tres
+registros en orden y un sello
+
+23
+00:01:10.085 --> 00:01:12.125
+abierto. Los papeles cumplen.
+
+24
+00:01:12.463 --> 00:01:13.753
+El producto, no.
+
+25
+00:01:14.653 --> 00:01:16.606
+Olga dibuja la semana en un tablero.
+
+26
+00:01:17.176 --> 00:01:19.489
+Lunes, llega aluminio más delgado.
+
+27
+00:01:20.057 --> 00:01:23.121
+Miércoles, se ajusta la blistera
+para el aluminio anterior.
+
+28
+00:01:23.721 --> 00:01:28.797
+Viernes, turno con un operador nuevo,
+que no sabe de ninguno de los dos
+
+29
+00:01:28.797 --> 00:01:31.003
+cambios. Sábado, fallan tres de veinte:
+
+30
+00:01:31.311 --> 00:01:33.090
+el quince por ciento de la muestra.
+
+31
+00:01:33.830 --> 00:01:37.217
+Cada cambio, solo, tal vez no
+habría pasado de un susto.
+
+32
+00:01:37.752 --> 00:01:40.153
+Los tres juntos dejaron un sello débil.
+
+33
+00:01:41.053 --> 00:01:44.841
+La falla no estaba dentro de ningún área.
+
+34
+00:01:45.489 --> 00:01:47.314
+Estaba entre ellas.
+
+35
+00:01:47.483 --> 00:01:51.548
+La norma colombiana de manufactura, la
+Resolución 1160 de 2016, describe el
+
+36
+00:01:51.548 --> 00:01:53.554
+sistema de calidad con cuatro piezas.
+
+37
+00:01:54.130 --> 00:01:56.593
+La estructura dice quién
+tiene que enterarse.
+
+38
+00:01:57.209 --> 00:01:59.920
+El procedimiento, cuándo y cómo se avisa.
+
+39
+00:02:00.546 --> 00:02:03.520
+El proceso une la compra con el
+ajuste de la máquina.
+
+40
+00:02:04.064 --> 00:02:08.082
+Y los recursos incluyen algo tan concreto
+como una noche de acompañamiento
+
+41
+00:02:08.082 --> 00:02:09.331
+para el operador nuevo.
+
+42
+00:02:09.833 --> 00:02:13.405
+El formato de compra existía, y
+estaba bien diligenciado.
+
+43
+00:02:13.895 --> 00:02:15.639
+Lo que faltó fue una pregunta:
+
+44
+00:02:16.039 --> 00:02:18.915
+Olga: ¿A quién más le cambia el
+trabajo si traemos este aluminio?
+
+45
+00:02:19.815 --> 00:02:24.508
+Esa pregunta se responde con una matriz
+de impacto. Mira cómo se llena.
+
+46
+00:02:24.508 --> 00:02:27.029
+Una fila por cada área a la que
+le cambia el trabajo.
+
+47
+00:02:27.531 --> 00:02:31.379
+Con el aluminio, mantenimiento debe
+ajustar el sellado al espesor nuevo.
+
+48
+00:02:31.877 --> 00:02:35.472
+Control de calidad verifica el espesor
+y programa la prueba de fuga.
+
+49
+00:02:35.995 --> 00:02:38.751
+Garantía de calidad evalúa y
+aprueba el cambio.
+
+50
+00:02:39.204 --> 00:02:42.283
+Y producción le muestra al turno
+cómo se ve un sello débil.
+
+51
+00:02:42.792 --> 00:02:47.638
+Se suman la resistencia de la blistera
+y el operador de otra línea.
+
+52
+00:02:48.138 --> 00:02:49.607
+Son seis avisos.
+
+53
+00:02:49.812 --> 00:02:51.215
+Ahora lee la última
+columna, la del acuse.
+
+54
+00:02:51.410 --> 00:02:56.154
+No, en las seis. Con una sola fila sin
+acuse, el material sigue bloqueado.
+
+55
+00:02:56.681 --> 00:03:00.943
+La matriz está en Excel, debajo de la
+clase, con este ejemplo y un formato en
+
+56
+00:03:00.943 --> 00:03:01.331
+blanco.
+
+57
+00:03:02.231 --> 00:03:06.085
+Hay cuatro nombres que se confunden a
+diario, y cada uno responde una
+
+58
+00:03:06.085 --> 00:03:09.963
+pregunta distinta. Control de calidad:
+
+59
+00:03:10.414 --> 00:03:11.942
+¿este lote cumple?
+
+60
+00:03:12.386 --> 00:03:14.302
+Encontró los tres blísteres.
+
+61
+00:03:14.674 --> 00:03:16.934
+Las Buenas Prácticas de Manufactura:
+
+62
+00:03:17.412 --> 00:03:19.263
+¿se fabrica siempre igual y bajo
+control? Garantía de calidad:
+
+63
+00:03:19.263 --> 00:03:21.128
+¿está todo dispuesto para que salga bien?
+
+64
+00:03:21.631 --> 00:03:23.997
+Aprueba el cambio e
+investiga la desviación.
+
+65
+00:03:24.494 --> 00:03:25.726
+Y el sistema de gestión:
+
+66
+00:03:26.115 --> 00:03:28.965
+¿hacia dónde va la
+organización, y con qué recursos?
+
+67
+00:03:29.380 --> 00:03:30.860
+Ahí decide la dirección.
+
+68
+00:03:31.314 --> 00:03:35.466
+Por eso, si alguien propone resolver
+esto con más muestras, ya sabes qué
+
+69
+00:03:35.466 --> 00:03:38.338
+responder. Verías más blísteres abiertos.
+
+70
+00:03:38.567 --> 00:03:40.593
+Seguirías sin saber por qué se abren.
+
+71
+00:03:41.493 --> 00:03:43.189
+Esto también pasa en el mostrador.
+
+72
+00:03:43.567 --> 00:03:47.454
+En un servicio farmacéutico se agota el
+amlodipino de cinco miligramos.
+
+73
+00:03:47.989 --> 00:03:51.106
+Compras consigue el de diez,
+en una caja casi igual.
+
+74
+00:03:51.677 --> 00:03:53.692
+Quien recibe lo guarda en el mismo cajón.
+
+75
+00:03:54.153 --> 00:03:58.393
+Y quien dispensa por la tarde no
+estuvo cuando llegó el cambio.
+
+76
+00:03:58.829 --> 00:04:01.328
+Otra vez, tres personas
+cumplidas y un enlace vacío.
+
+77
+00:04:02.065 --> 00:04:06.933
+En Colombia, el Decreto 780 de 2016 le
+pide a todo servicio farmacéutico
+
+78
+00:04:06.933 --> 00:04:10.921
+desarrollar y mantener su sistema
+de gestión de la calidad.
+
+79
+00:04:11.584 --> 00:04:14.778
+Será más corto que el de una
+planta, pero no es opcional.
+
+80
+00:04:15.678 --> 00:04:16.906
+Vamos al procedimiento.
+
+81
+00:04:17.193 --> 00:04:20.275
+Seis pasos para evaluar un
+cambio antes de usarlo.
+
+82
+00:04:20.832 --> 00:04:23.352
+Uno: describe el cambio.
+
+83
+00:04:23.352 --> 00:04:25.538
+Escribir «aluminio nuevo» no alcanza.
+
+84
+00:04:25.935 --> 00:04:29.802
+Escribe de qué proveedor viene y que
+es más delgado que el aprobado.
+
+85
+00:04:30.056 --> 00:04:32.436
+Eso sí se puede evaluar. Dos:
+
+86
+00:04:32.752 --> 00:04:35.210
+lista las áreas afectadas. Tres:
+
+87
+00:04:35.536 --> 00:04:39.445
+pregunta qué debe hacer cada una, y que
+responda quien hace el trabajo.
+
+88
+00:04:39.950 --> 00:04:42.107
+Cuatro: recoge el acuse firmado.
+
+89
+00:04:42.476 --> 00:04:45.673
+Un correo sin respuesta no
+es un acuse. Cinco:
+
+90
+00:04:45.884 --> 00:04:49.884
+garantía de calidad decide, con la
+matriz completa. Y seis:
+
+91
+00:04:50.110 --> 00:04:53.767
+comprueba el primer uso, con una
+prueba definida antes de empezar.
+
+92
+00:04:54.204 --> 00:04:56.258
+Esta regla obliga a varias áreas.
+
+93
+00:04:56.507 --> 00:04:59.022
+Por eso la tiene que
+respaldar la alta dirección.
+
+94
+00:04:59.922 --> 00:05:02.274
+¿Qué hizo Olga? No sancionó a nadie.
+
+95
+00:05:02.781 --> 00:05:05.922
+Retuvo el lote, abrió una
+desviación y cambió una regla:
+
+96
+00:05:06.429 --> 00:05:09.853
+ningún material de empaque entra a la
+línea sin que mantenimiento y
+
+97
+00:05:09.853 --> 00:05:11.539
+producción firmen que lo conocen.
+
+98
+00:05:12.137 --> 00:05:16.471
+En el siguiente montaje, la
+prueba de fuga salió limpia.
+
+99
+00:05:16.978 --> 00:05:19.018
+Quédate con esto:
+
+100
+00:05:19.307 --> 00:05:22.848
+la calidad es cumplir requisitos, un
+sistema une las áreas, y su punto débil
+
+101
+00:05:22.848 --> 00:05:25.516
+suele ser el paso de una
+a otra. Tu tarea:
+
+102
+00:05:26.066 --> 00:05:30.578
+escoge un cambio reciente en tu trabajo,
+llena la matriz y cuenta cuántos
+
+103
+00:05:30.578 --> 00:05:33.589
+acuses faltan. Nos vemos en
+la próxima clase.

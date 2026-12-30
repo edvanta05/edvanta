@@ -108,7 +108,7 @@ En vez de la lectura en voz alta, una clase puede tener su versión contada: gui
 3. El mismo comando sin `--guion` graba y mezcla. Al corregir una línea solo se paga esa. En Claude Code, con `NODE_USE_ENV_PROXY=1` y la clave de ElevenLabs guardada en el entorno.
 4. Generar la migración del paquete con un número nuevo en `index.mjs`.
 
-Voces: Andrea (Medellín) conduce; Laura es la doctora. Música en `contenido/voz/pistas/`, sirve para las demás clases. Empezar una línea con `[clearly]` hace carraspear a la voz, y `[softly]` o `[quietly]` la ponen a susurrar: usarlas poco. Si la lectura cambia, el podcast no se publica hasta releer el guion y poner la huella nueva.
+Voces: Andrea (Medellín) conduce; Laura es la doctora. En los cursos para la industria (Calidad, BPM, CAPA) el tono es sobrio: Andrea habla de tú, con estabilidad 0,6 y casi sin etiquetas de emoción (modelo: `gestion-calidad-texto-1.mjs`). Música en `contenido/voz/pistas/`, sirve para las demás clases. Empezar una línea con `[clearly]` hace carraspear a la voz, y `[softly]` o `[quietly]` la ponen a susurrar: usarlas poco. Si la lectura cambia, el podcast no se publica hasta releer el guion y poner la huella nueva.
 
 ### Láminas ilustradas
 
@@ -120,6 +120,10 @@ La clase en 8 o 9 hojas de medio minuto, que se pasan como diapositivas, siguen 
 - Los dibujos hechos con IA no llevan texto adentro y salen rotulados «Ilustración creada con IA para Edvanta». Van en `public/img/clases/laminas/`.
 - **Con audio:** `voz` es la parte de la clase con la que entra la lámina. En el podcast, una lámina es una parte. Así la hoja cambia cuando la voz cambia de tema.
 - **Para imprimir o vender:** `node scripts/generar-laminas-pdf.mjs <paquete> <salida.pdf> --dibujos <carpeta con los originales>`. Ese PDF no se guarda en el repositorio ni en `public/`, porque el repositorio es público.
+
+### Matrices y formatos descargables
+
+`recursos` (1 a 3 por clase): `{ titulo, texto, archivo }`, con el archivo en `public/descargas/` (xlsx, docx o pdf). Sale después del procedimiento como «Formatos para tu trabajo». Los Excel se hacen con `scripts/matrices/` (modelo: `gestion-calidad-1.py`): el caso de la clase diligenciado, el formato en blanco con fórmulas y listas, y las instrucciones. Los números deben dar lo mismo que la clase. No llevan respuestas de evaluaciones.
 
 ### La clase en video
 

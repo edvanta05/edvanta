@@ -275,3 +275,15 @@ Así estaban los videos de YouTube frente al objetivo de cada clase, según su t
 | 6 | `LO2fl6oNbPk` | Parcial: conflicto en general, sin plan de seguridad |
 | 7 | `bHpo2JsNHnI` | Parcial: mercadeo, sin datos de salud |
 | 8 | `s_2FavJOX5E` | Parcial: solo CSAT, comercial |
+
+## Gestión de Calidad Farmacéutica, unidad 1 (en curso, 30-dic-2026)
+
+| Clase | Procedimiento y matriz | Excel | Láminas, audio y video |
+|---|---|---|---|
+| 1 | Listo | Listo | Muestra lista: 5:41 min, por aprobar |
+| 2 a 6 | Listo | Listo | Pendiente |
+
+- Nada de esto está publicado: la migración 325 se genera con la unidad completa.
+- Los números de los Excel se compararon con los de cada clase después de recalcularlos.
+- **Sin comprobar:** las normas ISO 9000 y 9001 son de pago y no se leyeron completas.
+- El curso conserva sus videos de YouTube hasta tener los propios.

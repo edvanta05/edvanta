@@ -9,7 +9,11 @@ import aportes from './deming-juran-crosby.mjs';
 import sistemaPropio from './sistema-propio-medicamento.mjs';
 import principios from './siete-principios.mjs';
 import vocabulario from './vocabulario-sgc.mjs';
+import { LAMINAS } from './laminas.mjs';
+import { conProcedimiento } from './procedimientos.mjs';
 
 export const CURSO = 'Curso de Gestión de Calidad Farmacéutica';
-export const MIGRACION = '236_clases_texto_gestion_calidad_farmaceutica_1.sql';
-export const CLASES = [introduccion, historia, aportes, sistemaPropio, principios, vocabulario];
+export const MIGRACION = '325_calidad_unidad_1_procedimientos_y_audio.sql';
+export const CLASES = [introduccion, historia, aportes, sistemaPropio, principios, vocabulario]
+  .map(conProcedimiento)
+  .map((c, i) => (LAMINAS[i] ? { ...c, presentaciones: LAMINAS[i] } : c));

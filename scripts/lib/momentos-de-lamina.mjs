@@ -55,7 +55,9 @@ export function momentos(elementos, frases, { desde, hasta, espacio = 0.6, libre
   const veces = (r) => suyas.filter((s) => s.has(r)).length;
   const puntos = suyas.map((s) => dichas.map((d) => {
     const comunes = [...new Set(d.map((x) => x.raiz))].filter((r) => s.has(r));
-    return comunes.reduce((k, r) => k + 1 / veces(r), 0) / Math.sqrt(s.size || 1);
+    // A igual número de palabras, gana la frase que casi no dice nada más.
+    const lleno = d.length ? 0.05 * (comunes.length / d.length) : 0;
+    return comunes.length ? comunes.reduce((k, r) => k + 1 / veces(r), 0) / Math.sqrt(s.size || 1) + lleno : 0;
   }));
   // La mejor asignación sin devolverse: cada elemento, en la misma frase del anterior o después.
   const mejor = [];
