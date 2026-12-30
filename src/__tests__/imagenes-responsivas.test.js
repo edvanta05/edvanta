@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { ANCHOS_RESPONSIVOS, CARPETAS_RESPONSIVAS, copiaDe, srcsetDe } from '../data/imagenesResponsivas.js';
-import { APERTURA, HERO_INICIO, LAMINAS } from '../data/edvanta/heroInicio.js';
+import { HERO_INICIO, PORTADA } from '../data/edvanta/heroInicio.js';
 import { PUBLICOS_NAV } from '../config/navEdvanta.js';
 import { PUBLICOS_DE_LA_CABECERA, cuerpoDelInicio, encabezadoDelInicio } from '../../scripts/lib/enlaces-del-inicio.mjs';
 import { marcarEstatico } from '../../scripts/lib/contenido-estatico.mjs';
@@ -46,7 +46,7 @@ describe('portadas con copias para srcset', () => {
 describe('imagen principal del inicio en el HTML estático', () => {
   it('el srcset declara el ancho real de cada archivo', async () => {
     const sharp = (await import('sharp')).default;
-    for (const { imagen } of [APERTURA, ...LAMINAS]) {
+    for (const { imagen } of [PORTADA]) {
       for (const parte of imagen.srcSet.split(', ')) {
         const [ruta, w] = parte.split(' ');
         const meta = await sharp(path.join(publico, ruta)).metadata();
@@ -62,14 +62,13 @@ describe('imagen principal del inicio en el HTML estático', () => {
 
   it('el inicio estático trae la cabecera y la misma imagen, con prioridad alta y sin carga diferida', () => {
     const html = marcarEstatico(cuerpoDelInicio({}));
-    const img = html.match(/<section id="inicio" class="apt"[^>]*>.*?<img ([^>]+)>/)?.[1] || '';
+    const img = html.match(/<section id="inicio" class="hs una"[^>]*>.*?<img ([^>]+)>/)?.[1] || '';
     expect(img).toContain(`srcset="${HERO_INICIO.srcSet}"`);
     expect(img).toContain(`sizes="${HERO_INICIO.sizes}"`);
     expect(img).toContain('fetchpriority="high"');
     expect(img).not.toMatch(/loading=/);
-    // En el celular va sin foto: un punto transparente, en <source>.
-    expect(html).toContain('<source media="(max-width: 900px)" srcset="data:image/gif;base64,');
-    // Una sola foto grande: las del carrusel llegan con la aplicación.
+    expect(html).toContain(`<source media="(max-width: 560px)" srcset="${HERO_INICIO.movil}"`);
+    // Una sola portada.
     expect(html.match(/class="ph" src=/g)).toHaveLength(1);
     // Primero el encabezado y después <main>, que lleva las clases del diseño
     // y no los estilos del contenido estático.

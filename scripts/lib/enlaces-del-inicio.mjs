@@ -23,7 +23,7 @@ import * as Iconos from 'lucide-react';
 import { cursoPropio } from '../../src/data/edvanta/catalogoInicio.js';
 import { filasDeCursos } from '../../src/data/edvanta/filasDeCursos.js';
 import {
-  APERTURA, MEDIA_SIN_FOTO, SIN_FOTO, TRAZO,
+  MEDIA_MOVIL, PORTADA, TRAZO,
 } from '../../src/data/edvanta/heroInicio.js';
 import { SIZES_DE_DESLIZABLE, srcsetDe } from '../../src/data/imagenesResponsivas.js';
 import { temaDePortada, textoDePortada } from '../../src/lib/portadaDeTexto.js';
@@ -94,30 +94,31 @@ const icono = (nombre, clase = 'i') => {
 };
 
 /**
- * El encabezado, la apertura y las primeras filas de cursos, en HTML.
+ * El encabezado, la portada y las primeras filas de cursos, en HTML.
  *
- * La foto de la apertura es el elemento LCP del inicio en el computador.
+ * La foto de la portada es el elemento LCP del inicio.
  * Antes solo la dibujaba React, y la aplicación se pide después de pintar
  * (js-despues-de-pintar.mjs): la descarga empezaba tarde (PageSpeed,
  * 21-dic-2026). El HTML la trae con el mismo srcset y sizes que
- * src/components/AperturaInicio.jsx, y el navegador la pide desde el primer
+ * src/components/Hero.jsx, y el navegador la pide desde el primer
  * byte.
  *
  * Las etiquetas y las clases son las de SiteHeader.jsx, GlobalSearch.jsx,
- * AperturaInicio.jsx y FilasDeCursos.jsx: así nada salta cuando la aplicación
+ * Hero.jsx y FilasDeCursos.jsx: así nada salta cuando la aplicación
  * reemplaza este HTML. Lo compara src/__tests__/inicio-nuevo.test.jsx. El
  * buscador ya funciona como formulario y las filas se deslizan con el dedo;
  * el menú, las flechas y el carrito llegan con React.
  */
 
 /**
- * La precarga del inicio: la foto de la apertura, solo donde se ve. En el
- * celular la apertura va sin foto y no se anuncia nada.
+ * Las precargas del inicio: la foto de la portada, con el mismo «media» que
+ * su <picture>, para que el celular no se baje la de escritorio.
  */
 export function precargasDelInicio() {
-  const im = APERTURA.imagen;
-  return `<link rel="preload" as="image" href="${esc(im.src)}" imagesrcset="${esc(im.srcSet)}" imagesizes="${esc(im.sizes)}"`
-    + ` media="not all and ${MEDIA_SIN_FOTO}" fetchpriority="high">`;
+  const im = PORTADA.imagen;
+  return `<link rel="preload" as="image" href="${esc(im.movil)}" media="${MEDIA_MOVIL}" fetchpriority="high">`
+    + `<link rel="preload" as="image" href="${esc(im.src)}" imagesrcset="${esc(im.srcSet)}" imagesizes="${esc(im.sizes)}"`
+    + ` media="not all and ${MEDIA_MOVIL}" fetchpriority="high">`;
 }
 
 export function encabezadoDelInicio(publicoActual = '/escuelas') {
@@ -139,17 +140,17 @@ export function encabezadoDelInicio(publicoActual = '/escuelas') {
     + '</div></header></div>';
 }
 
-/** La apertura del inicio, igual a src/components/AperturaInicio.jsx. */
-export function aperturaDelInicio() {
-  const { imagen: im, titulo: [antes, lavanda, subrayada], texto, boton: [accion, destino] } = APERTURA;
-  return '<section id="inicio" class="apt" data-sin-revelado="">'
-    + `<picture><source media="${MEDIA_SIN_FOTO}" srcset="${SIN_FOTO}">`
+/** La portada del inicio, igual a src/components/Hero.jsx. */
+export function portadaDelInicio() {
+  const { imagen: im, titulo: [antes, subrayada, despues], texto, boton: [accion, destino] } = PORTADA;
+  return '<section id="inicio" class="hs una" data-sin-revelado=""><div class="ha l">'
+    + `<picture><source media="${MEDIA_MOVIL}" srcset="${esc(im.movil)}" width="1000" height="815">`
     + `<img class="ph" src="${esc(im.src)}" srcset="${esc(im.srcSet)}" sizes="${esc(im.sizes)}" width="${im.ancho}" height="${im.alto}" alt="${esc(im.alt)}" fetchpriority="high"></picture>`
     + '<div class="wrap"><div class="tx">'
-    + `<h1 class="h1">${esc(antes)}<em>${esc(lavanda)}<span class="sw">${esc(subrayada)}<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="${TRAZO}"></path></svg></span></em></h1>`
+    + `<h1 class="h1">${esc(antes)}<em><span class="sw">${esc(subrayada)}<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="${TRAZO}"></path></svg></span></em>${esc(despues)}</h1>`
     + `<p class="ld">${esc(texto)}</p>`
     + `<div class="act"><a class="bt p" href="${esc(destino)}">${esc(accion)}<i>${icono('ArrowRight')}</i></a></div>`
-    + '</div></div></section>';
+    + '</div></div></div></section>';
 }
 
 /** Cuántas tarjetas de cada fila van escritas: las que se ven sin deslizar y una más. */
@@ -211,7 +212,7 @@ export function datosDeCursosDelInicio(cursos) {
 const AREAS_PRIMERO = ['Calidad', 'Farmacología', 'Asuntos Regulatorios'];
 const turno = (area) => { const n = AREAS_PRIMERO.indexOf(area); return n < 0 ? AREAS_PRIMERO.length : n; };
 
-/** Cuerpo estático del inicio: encabezado, apertura, cursos y, debajo, los enlaces del sitio. */
+/** Cuerpo estático del inicio: encabezado, portada, cursos y, debajo, los enlaces del sitio. */
 export function cuerpoDelInicio({ cursos = [], comunidades = [], articulosPacientes = [] }) {
   const porArea = new Map();
   for (const c of cursos) {
@@ -226,7 +227,7 @@ export function cuerpoDelInicio({ cursos = [], comunidades = [], articulosPacien
   const filas = primerasFilasDelInicio(paraProfesionales(cursos));
   // data-inicio: este <main> lleva las clases del diseño, no los estilos del
   // contenido estático (scripts/lib/contenido-estatico.mjs).
-  return `<div class="min-h-screen bg-white">${encabezadoDelInicio()}<main data-inicio><div class="pg">${aperturaDelInicio()}${filas.length ? `<section class="sec t cursos-1" id="cursos" data-sin-revelado=""><div class="wrap">${filas.map((f, i) => filaDelInicio(f, i === 0)).join('')}</div></section>` : ''}
+  return `<div class="min-h-screen bg-white">${encabezadoDelInicio()}<main data-inicio><div class="pg">${portadaDelInicio()}${filas.length ? `<section class="sec t cursos-1" id="cursos" data-sin-revelado=""><div class="wrap">${filas.map((f, i) => filaDelInicio(f, i === 0)).join('')}</div></section>` : ''}
 <div class="sec t"><div class="wrap enlaces-del-inicio">
 <p>Formación online para químicos farmacéuticos, regentes y auxiliares de farmacia: cursos con certificado verificable, en los que la primera unidad es gratis. Además, artículos de salud revisados por una química farmacéutica, vademécum, casos clínicos tipo parcial, exámenes de práctica y grupos de apoyo gratuitos para pacientes y cuidadores.</p>
 <nav aria-label="Secciones de Edvanta">${lista(SECCIONES)}</nav>
