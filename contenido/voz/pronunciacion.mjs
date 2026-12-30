@@ -72,6 +72,7 @@ export const REGLAS = [
   [/\bQ(\d+)\b/g, 'cu $1'],
   [/\bBPM\b/g, 'be pe eme'],
   [/\bSGC\b/g, 'ese ge ce'],
+  [/\bISO\b/g, 'Iso'],
   [/\bINVIMA\b/g, 'Invima'],
   [/\bPPAR(?:-?gamma|-?γ|γ)\b/gi, 'pe par gamma'],
   [/\bCAROLINA\b/g, 'Carolina'],

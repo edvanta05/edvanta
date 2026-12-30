@@ -333,6 +333,8 @@ export function leerPiezas(d, h) {
             puntos: entre(lista(obj(co).puntos), 1, 4, `${cd}.compara.${k}.puntos`, 'Puntos de la columna').map((t, n) => texto(t, `${cd}.compara.${k}.puntos.${n}`, 'el punto', MAX.corto)),
           }));
         }
+        // Dos ideas distintas, no una mala y una buena: sin ✗ ni ✓.
+        if (y.neutra === true && salidaDi.compara) salidaDi.neutra = true;
         if (!salidaDi.puntos.length && !['dato', 'imagen', 'figura', 'compara', 'ilustracion', 'mapa'].some((k) => salidaDi[k] !== undefined)) throw new Fallo('La diapositiva necesita puntos, un dato o una imagen.', cd);
         if (y.pasos === true) salidaDi.pasos = true;
         if (y.icono !== undefined) salidaDi.icono = icono(y.icono);

@@ -115,6 +115,7 @@ Voces: Andrea (Medellín) conduce; Laura es la doctora. En los cursos para la in
 La clase en 8 o 9 hojas de medio minuto, que se pasan como diapositivas, siguen el audio y se imprimen. Modelo: `contenido/experiencias/servicio-al-cliente/laminas.mjs`.
 
 - Van en `presentaciones` con `estilo: 'lamina'`. Cada lámina lleva `titulo` con lo importante entre `**`, y una sola pieza grande: `ilustracion` con `etiquetas`, `imagen` real con su crédito, `mapa`, `figura`, `compara` o `pasos`.
+- `compara` marca la primera columna con ✗ y la segunda con ✓. Si son dos ideas y no una mala y una buena, agrega `neutra: true`.
 - Una etiqueta es un punto del dibujo en porcentaje (`x`, `y`), un `titulo`, un `texto` corto y, si hace falta, `lado` y `color` (0 turquesa, 1 ámbar, 2 rojo, 3 violeta, 4 azul).
 - Solo datos que ya estén en la lectura. Las citas van en `fuentes`, no en el texto.
 - Los dibujos hechos con IA no llevan texto adentro y salen rotulados «Ilustración creada con IA para Edvanta». Van en `public/img/clases/laminas/`.
