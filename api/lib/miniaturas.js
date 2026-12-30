@@ -37,5 +37,5 @@ export function miniatura(ruta = '', titulo = '') {
   const path = String(ruta).replace(/^https?:\/\/[^/]+/, '').split(/[?#]/)[0];
   const texto = (path + ' ' + titulo).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
   const tema = !path || path === '/' ? 'inicio' : reglas.find(([, re]) => re.test(texto))?.[0] || 'inicio';
-  return 'https://edvanta.co/img/social/' + tema + '-v1.jpg';
+  return 'https://edvanta.co/img/social/' + tema + '-v2.jpg';
 }

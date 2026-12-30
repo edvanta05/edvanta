@@ -61,10 +61,10 @@ const titulos = {
 const base = readFileSync('dist/index.html', 'utf8').replace(/<meta property="og:url"[^>]*>/g, '');
 mkdirSync('dist/aula/previas', { recursive: true });
 for (const tema of Object.keys(temas)) {
-  const img = '/img/social/' + tema + '-v1.jpg';
+  const img = '/img/social/' + tema + '-v2.jpg';
   if (!existsSync('dist' + img)) throw Error(img);
   const clase = tema === 'sistema';
-  let html = meta(base, 'image', 'https://edvanta.co' + img);
+  let html = meta(base.replace('</head>', '<meta name="edvanta:aula" content="1"></head>'), 'image', 'https://edvanta.co' + img);
   html = meta(html, 'title', titulos[tema] + ' | Edvanta');
   html = meta(html, 'description', clase ? 'Clase introductoria del curso de Gestión de Calidad Farmacéutica. Descubre cómo se conectan los procesos de un sistema de calidad.' : 'Accede al aula de Edvanta para continuar tu formación farmacéutica.');
   writeFileSync('dist/aula/previas/' + tema + '.html', html);
