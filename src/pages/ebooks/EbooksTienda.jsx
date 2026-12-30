@@ -1,3 +1,4 @@
+import PortadaStudio from '../../components/PortadaStudio';
 /**
  * ============================================================
  *  EbooksTienda.jsx — /ebooks · La Biblioteca Edvanta en ebooks
@@ -121,7 +122,7 @@ export default function EbooksTienda() {
               {lista.map((e, i) => (
                 <li key={e.slug} hidden={!todas && i >= A_LA_VISTA}>
                   <Link to={`/ebooks/${e.slug}`}>
-                    <span className="bk3"><img src={e.portada} alt="" width="640" height="904" loading={i < 8 ? 'eager' : 'lazy'} decoding="async" /></span>
+                    <span className="bk3"><PortadaStudio src={e.portada} alt="" width="640" height="904" loading={i < 8 ? 'eager' : 'lazy'} decoding="async" /></span>
                     <small>{COLECCION[e.coleccion].nombre}{e.volumen ? ` · Vol. ${e.volumen.n}` : ''}</small>
                     <h3>{e.titulo}</h3>
                     <p>{PUBLICO_CORTO[e.publico]} · {e.paginas} páginas</p>

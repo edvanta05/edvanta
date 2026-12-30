@@ -335,7 +335,7 @@ export async function guardar(db, id, body, { studio, actor, ip, now = new Date(
 
     const n = { ...c };
     if (body.datos !== undefined) n.datos = FORMATOS[c.formato].leer(c.formato === 'monografia' ? { ...body.datos, slug: c.slug } : body.datos, { base: c.datos, ...(c.datos_base ? { original: c.datos_base } : {}), comercial: puede(studio, 'contenido.comercial') });
-    if (body.datos !== undefined && c.formato === 'ficha' && c.tipo === 'guia' && c.ruta.startsWith('/guia/') && body.datos?.portada) {
+    if (body.datos !== undefined && c.formato === 'ficha' && c.tipo === 'guia' && /^\/(?:guia|ebooks)\/[a-z0-9-]+$/.test(c.ruta) && body.datos?.portada) {
       const ref = body.datos.portada;
       if (typeof ref !== 'string' || !/^medio:[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/.test(ref)) {
         throw badRequest('Elige una portada de la biblioteca multimedia.', { field: 'portada' });
@@ -566,7 +566,7 @@ export async function armarPublico(db, c, now) {
   if (c.formato === 'monografia') return { ...base, monografia: c.datos };
   if (c.formato === 'ficha') {
     const cambios = cambiosDeFicha(c.datos_base, c.datos);
-    if (c.tipo === 'guia' && c.ruta.startsWith('/guia/') && c.datos.portada?.startsWith?.('medio:')) {
+    if (c.tipo === 'guia' && /^\/(?:guia|ebooks)\/[a-z0-9-]+$/.test(c.ruta) && c.datos.portada?.startsWith?.('medio:')) {
       const src = urlDeMedio(c.datos.portada);
       return { ...base, portada: { src, alt: c.titulo }, cambios: [...cambios.filter(x => x.ruta !== 'portada'), { ruta: 'portada', valor: src }] };
     }
