@@ -27,7 +27,7 @@
     "translate:br": "node scripts/traducir-edvanta-brasil.mjs",
     "predev": "node scripts/preparar-pdfjs.cjs",
     "prebuild": "node scripts/preparar-pdfjs.cjs",
-    "postbuild": "node scripts/traer-contenido-studio.mjs && node scripts/prerenderizar-articulos.mjs && node scripts/prerenderizar-paginas.mjs && node scripts/publicar-studio.mjs && node scripts/generar-sitemaps.mjs && node scripts/generar-feed.mjs && node scripts/articulos-recientes.mjs && node scripts/css-critico.mjs"
+    "postbuild": "node scripts/traer-contenido-studio.mjs && node scripts/prerenderizar-articulos.mjs && node scripts/prerenderizar-paginas.mjs && node scripts/publicar-studio.mjs && node scripts/generar-sitemaps.mjs && node scripts/generar-feed.mjs && node scripts/articulos-recientes.mjs && node scripts/css-critico.mjs && node scripts/miniaturas.mjs"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",
