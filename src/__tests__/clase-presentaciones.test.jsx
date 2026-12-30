@@ -122,3 +122,44 @@ describe('presentaciones dentro de la clase en texto', () => {
     expect(screen.getByText(/ya no está en este navegador/)).toBeTruthy();
   });
 });
+
+describe('láminas ilustradas', () => {
+  const ilustracion = { src: '/img/clases/laminas/jeringa-marcada.webp', ancho: 1200, alto: 779, alt: 'Una mano sostiene una jeringa oral con una línea amarilla.' };
+  const lamina = {
+    tipo: 'clase', estilo: 'lamina', titulo: 'La clase en láminas', despuesDe: 0,
+    diapositivas: [
+      { voz: 'bienvenida', titulo: 'Una **cucharadita** no mide', ilustracion, etiquetas: [{ titulo: 'Marca la línea', texto: 'Con esfero.', x: 39, y: 21 }, { titulo: 'No miden lo mismo', x: 82, y: 50, color: 2 }], fuentes: [1] },
+      { voz: 's1.0', titulo: 'No y sí', compara: [{ titulo: 'Se confunde', puntos: ['Vía oral'] }, { titulo: 'Se entiende', puntos: ['Por la boca'] }] },
+      { voz: 'resumen', titulo: 'Todo en un mapa', mapa: true },
+    ],
+  };
+  const con = (i, cambio) => () => leerExperiencia({ ...exp, presentaciones: [{ ...lamina, diapositivas: lamina.diapositivas.map((s, j) => (j === i ? { ...s, ...cambio } : s)) }] });
+
+  it('el servidor exige el dibujo de las etiquetas, su punto y el orden de la voz', () => {
+    expect(con(0, {})).not.toThrow();
+    expect(con(0, { ilustracion: { ...ilustracion, src: 'https://otro.co/x.webp' } })).toThrow();
+    expect(con(0, { ilustracion: undefined })).toThrow();
+    expect(con(0, { etiquetas: [{ titulo: 'Fuera', x: 140, y: 20 }, { titulo: 'Otra', x: 1, y: 2 }] })).toThrow();
+    expect(con(1, { voz: 'resumen' })).toThrow();
+    expect(con(1, { voz: undefined })).toThrow();
+  });
+
+  it('muestra logo, etiquetas, comparación y mapa, y dice que el dibujo es de IA', () => {
+    render(<ExperienciaDeClase data={con(0, {})()} idBase="m" />, { wrapper: MemoryRouter });
+    const deck = screen.getByRole('region', { name: /La clase en láminas/ });
+    expect(within(deck).getByText('cucharadita').tagName).toBe('MARK');
+    expect(within(deck).getAllByAltText('Edvanta')).toHaveLength(3);
+    expect(within(deck).getByAltText(ilustracion.alt).getAttribute('src')).toBe(ilustracion.src);
+    expect(within(deck).getByText('No miden lo mismo').closest('li').style.getPropertyValue('--c')).toBe('var(--lm-2)');
+    expect(within(deck).getByText('Ilustración creada con IA para Edvanta')).toBeTruthy();
+    expect(within(deck).getByText('Se entiende')).toBeTruthy();
+    expect(within(deck).getByText(exp.mapa.centro)).toBeTruthy();
+  });
+
+  it('sin JavaScript también se leen las etiquetas y el mapa', () => {
+    const html = htmlDeExperiencia(con(0, {})());
+    expect(html).toContain('Marca la línea');
+    expect(html).toContain('alt="Una mano sostiene una jeringa oral con una línea amarilla."');
+    expect(html).toContain(exp.mapa.ramas[0].titulo);
+  });
+});

@@ -34,7 +34,10 @@ function useSeguirLaVoz(activa) {
     // Solo acompaña a quien venía leyendo ese texto: no le quita la página a nadie.
     const previo = anterior.current;
     const r = previo?.getBoundingClientRect();
-    if (activa && r && r.bottom > 0 && r.top < window.innerHeight) {
+    // Tampoco a quien mira las láminas, que ya siguen la voz en su sitio.
+    const laminas = document.querySelector('.c-dk[data-sigue]')?.getBoundingClientRect();
+    const mirando = laminas && laminas.bottom > 120 && laminas.top < window.innerHeight - 120;
+    if (activa && !mirando && r && r.bottom > 0 && r.top < window.innerHeight) {
       const n = el.getBoundingClientRect();
       if (n.top < 80 || n.bottom > window.innerHeight - 110) {
         window.scrollTo({ top: n.top + window.scrollY - window.innerHeight * 0.24, behavior: window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });

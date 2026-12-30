@@ -7,6 +7,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, FileText, Play, Volume2, VolumeX, X } from 'lucide-react';
 import { useDialogoModal } from '../../../hooks/useDialogoModal';
 import Figura from '../../experiencia/Figura';
+import Lamina from '../../experiencia/Lamina';
 import { Credito, Pausa } from '../../experiencia/piezas';
 import { Citas } from '../../experiencia/texto';
 import '../../../styles/edvanta-clase.css';
@@ -28,6 +29,19 @@ function Pantalla({ p, d, marca, siguiente, onSalir, onVideo }) {
       </div>
     );
   }
+  if (p.tipo === 'lamina') {
+    const { lamina: s } = p;
+    return (
+      <>
+        <Lamina
+          s={s} nivel="h2" rotulo={`Lámina ${p.n} de ${p.total}`}
+          imagen={s.imagen ? d.ilustraciones.find((m) => m.src === s.imagen) : null}
+          figura={s.figura === undefined ? null : d.figuras[s.figura]} mapa={s.mapa ? d.mapa : null}
+        />
+        {onVideo && p.n === 1 && <button type="button" className="m-b2" onClick={onVideo}><Play className="i" aria-hidden="true" />Prefiero el video de la clase</button>}
+      </>
+    );
+  }
   if (p.tipo === 'lista') return <><h2>{p.titulo}</h2><ul className="m-li">{p.items.map((x) => <li key={x}><Check className="i" aria-hidden="true" /><span>{x}</span></li>)}</ul></>;
   if (p.tipo === 'imagen') return <figure className="m-img"><img src={p.imagen.src} alt={p.imagen.alt} width={p.imagen.ancho} height={p.imagen.alto} /><figcaption>{p.imagen.pie}<Credito credito={p.imagen.credito} /></figcaption></figure>;
   if (p.tipo === 'figura') return <div className="pg c-ex m-fig"><Citas.Provider value={SIN_CITAS}><Figura figura={p.figura} numero={0} /></Citas.Provider></div>;
@@ -43,7 +57,7 @@ export default function VerClase({ d, titulo, desde = null, conAudio, marca, sig
     if (u?.capitulo === p.capitulo) u.hasta = n; else a.push({ capitulo: p.capitulo, desde: n, hasta: n });
     return a;
   }, []), [pantallas]);
-  const [i, setI] = useState(() => Math.max(0, desde ? pantallas.findIndex((p) => p.voz === desde) : 0));
+  const [i, setI] = useState(() => Math.max(0, desde ? pantallas.findIndex((p) => p.voces.includes(desde)) : 0));
   const [conVoz, setConVoz] = useState(() => conAudio && ['sonando', 'cargando'].includes(estadoDeVoz().fase));
   const panel = useDialogoModal(true);
   const cuerpo = useRef(null);
@@ -80,9 +94,9 @@ export default function VerClase({ d, titulo, desde = null, conAudio, marca, sig
     if (!conVoz || !['sonando', 'fin'].includes(fase)) return;
     if (fase === 'fin') { setI(pantallas.length - 1); return; }
     const actual = pantallas[i];
-    if (actual.voz === parte || !actual.voz) return;
-    if (pantallas[i + 1]?.tipo === 'pausa' && pantallas.findIndex((x) => x.voz === parte) > i) { pausar(); setI(i + 1); return; }
-    const n = pantallas.findIndex((x) => x.voz === parte);
+    if (actual.voces.includes(parte) || !actual.voz) return;
+    if (pantallas[i + 1]?.tipo === 'pausa' && pantallas.findIndex((x) => x.voces.includes(parte)) > i) { pausar(); setI(i + 1); return; }
+    const n = pantallas.findIndex((x) => x.voces.includes(parte));
     if (n >= 0) setI(n);
     // `i` no entra: cambia aquí mismo y la voz ya va con ella.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -126,7 +140,7 @@ export default function VerClase({ d, titulo, desde = null, conAudio, marca, sig
         </div>
       </header>
       <div className="m-lona" ref={cuerpo} aria-live="polite">
-        <div className="m-caja" key={p.clave}>
+        <div className={`m-caja${p.tipo === 'lamina' ? ' m-lamina' : ''}`} key={p.clave}>
           <Pantalla p={p} d={d} marca={marca} siguiente={siguiente} onSalir={cerrar} onVideo={onVideo} />
         </div>
       </div>

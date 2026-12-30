@@ -3,6 +3,7 @@
  * Validación y HTML del servidor; en pantalla las dibuja
  * src/components/experiencia/. Todas son opcionales.
  */
+import { sinCitas } from './citas-vancouver.js';
 import { opcionesEnOrden } from './orden-de-opciones.js';
 
 export const TIPOS_DE_FIGURA = ['tabla', 'flujo', 'linea_de_tiempo', 'grafico', 'esquema', 'clave'];
@@ -39,8 +40,9 @@ export const TIPOS_DE_PRESENTACION = {
   visita: 'Guion de visita',
 };
 const TONOS_DE_DIAPOSITIVA = ['normal', 'bien', 'alerta'];
-/** 'apuntes': hoja de cuaderno con resaltador y notas (Apunte.jsx). */
-const ESTILOS_DE_PRESENTACION = ['apuntes'];
+/** 'lamina': lámina ilustrada a color, que también se imprime (Lamina.jsx). */
+const ESTILOS_DE_PRESENTACION = ['lamina'];
+const RUTA_DE_LAMINA = /^\/img\/clases\/laminas\/[a-z0-9-]+\.webp$/;
 
 /** Lee las piezas nuevas. `h` trae las ayudas de validación de experiencia.js. */
 export function leerPiezas(d, h) {
@@ -56,6 +58,10 @@ export function leerPiezas(d, h) {
     return v;
   };
   const tono = (v) => (TONOS_DE_FIGURA.includes(v) ? v : 'normal');
+  const lado = (v, campo) => {
+    if (!Number.isInteger(v) || v < 200 || v > 4000) throw new Fallo('Indica el ancho y el alto de la imagen en píxeles.', campo);
+    return v;
+  };
   const numero = (v, campo) => {
     if (typeof v !== 'number' || !Number.isFinite(v)) throw new Fallo('El valor debe ser un número.', campo);
     return v;
@@ -215,10 +221,6 @@ export function leerPiezas(d, h) {
       const c = `ilustraciones.${i}`;
       if (!TIPOS_DE_ILUSTRACION.includes(x.tipo)) throw new Fallo('La imagen es «foto», «revista» o «lamina».', `${c}.tipo`);
       if (!RUTA_DE_IMAGEN.test(String(x.src || ''))) throw new Fallo('La imagen debe estar en /img/ y ser webp, jpg, png o svg.', `${c}.src`);
-      const lado = (v, campo) => {
-        if (!Number.isInteger(v) || v < 200 || v > 4000) throw new Fallo('Indica el ancho y el alto de la imagen en píxeles.', campo);
-        return v;
-      };
       const credito = obj(x.credito);
       if (x.tipo === 'revista') {
         if (!LICENCIAS[credito.licencia]) throw new Fallo(`La licencia de la imagen debe ser una de estas: ${Object.keys(LICENCIAS).join(', ')}.`, `${c}.credito.licencia`);
@@ -271,7 +273,7 @@ export function leerPiezas(d, h) {
         const cd = `${c}.diapositivas.${j}`;
         const salidaDi = {
           titulo: texto(y.titulo, `${cd}.titulo`, 'el título de la diapositiva', MAX.corto),
-          puntos: entre(lista(y.puntos), 0, 6, `${cd}.puntos`, 'Puntos de la diapositiva').map((t, k) => texto(t, `${cd}.puntos.${k}`, 'el punto', MAX.medio)),
+          puntos: entre(lista(y.puntos), 0, y.pasos === true ? 8 : 6, `${cd}.puntos`, 'Puntos de la diapositiva').map((t, k) => texto(t, `${cd}.puntos.${k}`, 'el punto', MAX.medio)),
           tono: TONOS_DE_DIAPOSITIVA.includes(y.tono) ? y.tono : 'normal',
         };
         if (y.dato !== undefined) {
@@ -287,13 +289,35 @@ export function leerPiezas(d, h) {
           if (!Number.isInteger(y.figura) || !salida.figuras?.[y.figura]) throw new Fallo('La figura de la diapositiva es la posición de una figura de la clase, desde 0.', `${cd}.figura`);
           salidaDi.figura = y.figura;
         }
+        if (y.ilustracion !== undefined) {
+          // Dibujo propio de Edvanta: no lleva crédito de revista, sí el
+          // aviso de que se hizo con IA (lo escribe Lamina.jsx).
+          const m = obj(y.ilustracion);
+          const ci = `${cd}.ilustracion`;
+          if (!RUTA_DE_LAMINA.test(String(m.src || ''))) throw new Fallo('La ilustración de la lámina debe estar en /img/clases/laminas/ y ser .webp.', `${ci}.src`);
+          salidaDi.ilustracion = { src: m.src, ancho: lado(m.ancho, `${ci}.ancho`), alto: lado(m.alto, `${ci}.alto`), alt: texto(m.alt, `${ci}.alt`, 'el texto alternativo de la ilustración', MAX.medio) };
+          if (y.etiquetas !== undefined) {
+            // Señalan un punto del dibujo, en % desde arriba a la izquierda.
+            salidaDi.etiquetas = entre(lista(y.etiquetas), 2, 6, `${cd}.etiquetas`, 'Etiquetas de la lámina').map((e, k) => {
+              const z = obj(e);
+              const ce = `${cd}.etiquetas.${k}`;
+              for (const eje of ['x', 'y']) if (typeof z[eje] !== 'number' || z[eje] < 0 || z[eje] > 100) throw new Fallo('La etiqueta señala un punto entre 0 y 100.', `${ce}.${eje}`);
+              const t = texto(z.texto, `${ce}.texto`, 'el texto de la etiqueta', MAX.corto, true);
+              return { titulo: texto(z.titulo, `${ce}.titulo`, 'el título de la etiqueta', 48), ...(t ? { texto: t } : {}), x: z.x, y: z.y, lado: ['izq', 'der'].includes(z.lado) ? z.lado : (z.x < 50 ? 'izq' : 'der'), ...([0, 1, 2, 3, 4].includes(z.color) ? { color: z.color } : {}) };
+            });
+          }
+        }
+        if (y.mapa === true) {
+          if (!d.mapa) throw new Fallo('La lámina del mapa usa el mapa de ideas de la clase.', `${cd}.mapa`);
+          salidaDi.mapa = true;
+        }
         if (y.compara !== undefined) {
           salidaDi.compara = entre(lista(y.compara), 2, 2, `${cd}.compara`, 'Columnas que se comparan').map((co, k) => ({
             titulo: texto(obj(co).titulo, `${cd}.compara.${k}.titulo`, 'el título de la columna', 60),
             puntos: entre(lista(obj(co).puntos), 1, 4, `${cd}.compara.${k}.puntos`, 'Puntos de la columna').map((t, n) => texto(t, `${cd}.compara.${k}.puntos.${n}`, 'el punto', MAX.corto)),
           }));
         }
-        if (!salidaDi.puntos.length && !['dato', 'imagen', 'figura', 'compara'].some((k) => salidaDi[k] !== undefined)) throw new Fallo('La diapositiva necesita puntos, un dato o una imagen.', cd);
+        if (!salidaDi.puntos.length && !['dato', 'imagen', 'figura', 'compara', 'ilustracion', 'mapa'].some((k) => salidaDi[k] !== undefined)) throw new Fallo('La diapositiva necesita puntos, un dato o una imagen.', cd);
         if (y.pasos === true) salidaDi.pasos = true;
         if (y.icono !== undefined) salidaDi.icono = icono(y.icono);
         const frase = texto(y.frase, `${cd}.frase`, 'la frase que se dice', MAX.corto + 60, true);
@@ -494,8 +518,8 @@ export function htmlDePresentaciones(d, seccion, enLinea) {
   const imagenes = new Map((d.ilustraciones || []).map((m) => [m.src, m]));
   return (d.presentaciones || []).filter((p) => p.despuesDe === seccion).map((p) => {
     const diapositivas = p.diapositivas.map((s) => {
-      const m = s.imagen && imagenes.get(s.imagen);
-      return `<li><h3>${enLinea(s.titulo)}</h3>${s.dato ? `<p><strong>${enLinea(s.dato.valor)}</strong> ${enLinea(s.dato.texto)}</p>` : ''}${s.puntos.length ? `<${s.pasos ? 'ol' : 'ul'}>${s.puntos.map((t) => `<li>${enLinea(t)}</li>`).join('')}</${s.pasos ? 'ol' : 'ul'}>` : ''}${(s.compara || []).map((c) => `<p><strong>${enLinea(c.titulo)}</strong></p><ul>${c.puntos.map((t) => `<li>${enLinea(t)}</li>`).join('')}</ul>`).join('')}${s.frase ? `<blockquote>${enLinea(s.frase)}</blockquote>` : ''}${s.figura !== undefined ? `<p>${enLinea(sinCitas(d.figuras[s.figura].alt || d.figuras[s.figura].titulo))}</p>` : ''}${m ? `<img src="${attr(m.src)}" alt="${attr(m.alt)}" width="${m.ancho}" height="${m.alto}" loading="lazy">` : ''}${s.nota ? `<p><em>${enLinea(s.nota)}</em></p>` : ''}${fuentesEnHtml(s.fuentes)}</li>`;
+      const m = s.ilustracion || (s.imagen && imagenes.get(s.imagen));
+      return `<li><h3>${enLinea(s.titulo)}</h3>${s.dato ? `<p><strong>${enLinea(s.dato.valor)}</strong> ${enLinea(s.dato.texto)}</p>` : ''}${s.puntos.length ? `<${s.pasos ? 'ol' : 'ul'}>${s.puntos.map((t) => `<li>${enLinea(t)}</li>`).join('')}</${s.pasos ? 'ol' : 'ul'}>` : ''}${(s.compara || []).map((c) => `<p><strong>${enLinea(c.titulo)}</strong></p><ul>${c.puntos.map((t) => `<li>${enLinea(t)}</li>`).join('')}</ul>`).join('')}${s.frase ? `<blockquote>${enLinea(s.frase)}</blockquote>` : ''}${(s.etiquetas || []).length ? `<ul>${s.etiquetas.map((e) => `<li><strong>${enLinea(e.titulo)}</strong>${e.texto ? `: ${enLinea(e.texto)}` : ''}</li>`).join('')}</ul>` : ''}${s.mapa ? `<ul>${d.mapa.ramas.map((r) => `<li><strong>${enLinea(r.titulo)}</strong>: ${r.nodos.map(enLinea).join('; ')}</li>`).join('')}</ul>` : ''}${s.figura !== undefined ? `<p>${enLinea(sinCitas(d.figuras[s.figura].alt || d.figuras[s.figura].titulo))}</p>` : ''}${m ? `<img src="${attr(m.src)}" alt="${attr(m.alt)}" width="${m.ancho}" height="${m.alto}" loading="lazy">` : ''}${s.nota ? `<p><em>${enLinea(s.nota)}</em></p>` : ''}${fuentesEnHtml(s.fuentes)}</li>`;
     }).join('');
     return `<section class="presentacion"><h2>${TIPOS_DE_PRESENTACION[p.tipo]}: ${enLinea(p.titulo)}</h2>${p.descripcion ? `<p>${enLinea(p.descripcion)}</p>` : ''}<ol>${diapositivas}</ol></section>`;
   }).join('');

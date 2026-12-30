@@ -340,7 +340,7 @@ export default function ExperienciaDeClase({ data, permitirDescarga = false, mod
   const imagenesPorRuta = Object.fromEntries((d.ilustraciones || []).map((m) => [m.src, m]));
   const fuentesPorNumero = Object.fromEntries((d.referencias || []).map((r, i) => [i + 1, r]));
   const presentacionesDe = (n) => (d.presentaciones || []).filter((p) => p.despuesDe === n).map((p) => (
-    <Presentacion key={p.titulo} presentacion={p} imagenes={imagenesPorRuta} referencias={fuentesPorNumero} idBase={idBase} />
+    <Presentacion key={p.titulo} presentacion={p} imagenes={imagenesPorRuta} figuras={d.figuras} mapa={d.mapa} referencias={fuentesPorNumero} idBase={idBase} />
   ));
   const dialogosDe = (n) => (d.dialogos || []).filter((g) => g.despuesDe === n).map((g) => <Dialogo key={g.titulo} dialogo={g} />);
 

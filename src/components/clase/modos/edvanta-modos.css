@@ -154,3 +154,6 @@
 }
 /* En pantallas, la pregunta y las figuras van sobre blanco. */
 .m-lona .c-pa,.m-lona .m-fig>.fig{background:#fff}
+.m-caja.m-lamina{max-width:1120px}
+.m-lamina>.lm{padding:clamp(16px,2.6vw,34px);border-radius:24px}
+.m-lamina>.m-b2{margin-top:16px}

@@ -2,6 +2,7 @@ import { act, cleanup, fireEvent, render, screen, within } from '@testing-librar
 import { MemoryRouter } from 'react-router-dom';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import ModosDeClase from '../components/clase/modos/ModosDeClase';
+import { pantallasDeClase } from '../components/clase/modos/pantallas';
 import { estadoDeVoz, irALaParte, parteEn, pausar, vozSonando } from '../components/clase/modos/voz';
 import { leerExperiencia } from '../../api/lib/experiencia.js';
 import metformina from '../../contenido/experiencias/farmacoterapia-diabetes-texto-1/metformina.mjs';
@@ -89,5 +90,16 @@ describe('Escuchar, leer o ver la clase', () => {
     }
     expect(pausas).toBe(d.pausas.length);
     expect(v.getByText('Terminaste la clase')).toBeTruthy();
+  });
+
+  it('«Ver» usa las láminas de la clase y cada una dice qué partes del audio acompaña', () => {
+    const conLaminas = leerExperiencia({ ...exp, presentaciones: [{ tipo: 'clase', estilo: 'lamina', titulo: 'En láminas', despuesDe: 0, diapositivas: [
+      { voz: 'bienvenida', titulo: 'Uno', puntos: ['a'] }, { voz: 's1.0', titulo: 'Dos', puntos: ['b'] }, { voz: 'resumen', titulo: 'Tres', puntos: ['c'] },
+    ] }] });
+    const laminas = pantallasDeClase(conLaminas).filter((p) => p.tipo === 'lamina');
+    expect(laminas.map((p) => p.lamina.titulo)).toEqual(['Uno', 'Dos', 'Tres']);
+    expect(laminas[0].voces).toContain('situacion');
+    expect(laminas[1].voces).toEqual(expect.arrayContaining(['s1.0', 's1.1']));
+    expect(laminas[1].voces).not.toContain('resumen');
   });
 });

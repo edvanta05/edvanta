@@ -23,15 +23,19 @@ const { titulo, unidad: _u, ...exp } = CLASES[Number(numero) - 1];
 const datosDeLaClase = leerExperiencia(exp);
 // El archivo se abre solo: las imágenes van dentro.
 const MIME = { svg: 'image/svg+xml', webp: 'image/webp', jpg: 'image/jpeg', png: 'image/png' };
+const dentro = (src) => `data:${MIME[src.split('.').pop()]};base64,${readFileSync(path.join(raiz, 'public', src)).toString('base64')}`;
 const enLinea = new Map();
 for (const m of datosDeLaClase.ilustraciones || []) {
-  const dato = `data:${MIME[m.src.split('.').pop()]};base64,${readFileSync(path.join(raiz, 'public', m.src)).toString('base64')}`;
+  const dato = dentro(m.src);
   enLinea.set(m.src, dato);
   m.src = dato;
 }
 // Las diapositivas nombran la imagen por su ruta: se cambia por la misma copia.
 for (const p of datosDeLaClase.presentaciones || []) {
-  for (const s of p.diapositivas) if (s.imagen) s.imagen = enLinea.get(s.imagen);
+  for (const s of p.diapositivas) {
+    if (s.imagen) s.imagen = enLinea.get(s.imagen);
+    if (s.ilustracion) s.ilustracion.src = dentro(s.ilustracion.src);
+  }
 }
 const datos = JSON.stringify(datosDeLaClase).replaceAll('<', '\\u003c');
 
@@ -49,7 +53,7 @@ const { output } = (await build({
   }],
   build: { write: false, rollupOptions: { input: ENTRADA, output: { format: 'iife' } } },
 }));
-const js = output.find((f) => f.type === 'chunk').code.replaceAll('</script', '<\\/script');
+const js = output.find((f) => f.type === 'chunk').code.replaceAll('</script', '<\\/script').replaceAll('/img/logo-edvanta.svg', dentro('/img/logo-edvanta.svg'));
 const css = output.filter((f) => f.fileName.endsWith('.css')).map((f) => f.source).join('\n');
 const esc = (t) => t.replaceAll('&', '&amp;').replaceAll('<', '&lt;');
 writeFileSync(salida, `<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titulo)}</title>
