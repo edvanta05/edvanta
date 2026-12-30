@@ -43,7 +43,7 @@ export const esPortadaFinal = (ruta) => typeof ruta === 'string' && (ruta.starts
 /** La copia de 400×600 de una portada final, para tarjetas y miniaturas. */
 // Renovación editorial de diciembre. Mantiene las rutas de disco para el prerender.
 export const portadaVisible = (ruta) => typeof ruta === 'string' && ruta.startsWith('/img/portadas/') && ruta.endsWith('.webp')
-  ? ruta + '?v=41946bf' : ruta;
+  ? ruta + '?v=afc-2912' : ruta;
 
 export const portadaChica = (ruta) => (esPortadaFinal(ruta) && !ruta.endsWith('-400.webp') ? ruta.replace(/\.webp$/, '-400.webp') : ruta);
 
