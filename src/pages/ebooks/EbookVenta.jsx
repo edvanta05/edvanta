@@ -1,3 +1,4 @@
+import { portadaVisible } from '../../data/portadas';
 import PortadaStudio from '../../components/PortadaStudio';
 /**
  * ============================================================
@@ -45,7 +46,7 @@ export function datosDeEbook(e, col) {
     '@type': 'Book',
     name: nombreDeEbook(e, col),
     description: e.descripcion,
-    image: new URL(e.portada, SITIO).href,
+    image: new URL(portadaVisible(e.portada), SITIO).href,
     url,
     inLanguage: 'es',
     bookFormat: 'https://schema.org/EBook',
@@ -118,7 +119,7 @@ export default function EbookVenta() {
       title: `${nombreDeEbook(e, col)} | Ebook Edvanta`,
       description: e.descripcion,
       canonical: url,
-      image: new URL(e.portada, SITIO).href,
+      image: new URL(portadaVisible(e.portada), SITIO).href,
       imageAlt: `Portada de ${e.titulo}`,
       type: 'product',
       jsonLdId: 'ebook',
@@ -159,7 +160,7 @@ export default function EbookVenta() {
               </ul>
             </div>
             <div className="bp-tapa eb-tapa">
-              <span className="bk3"><img src={e.portada} alt={`Portada de «${e.titulo}»`} width="640" height="904" decoding="async" fetchpriority="high" /></span>
+              <span className="bk3"><img src={portadaVisible(e.portada)} alt={`Portada de «${e.titulo}»`} width="640" height="904" decoding="async" fetchpriority="high" /></span>
             </div>
           </div>
         </section>
