@@ -39,6 +39,7 @@ import { readFile, readdir, writeFile, mkdir, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import { extname, join, relative } from 'node:path';
+import { hojasDeLaFicha } from './lib/cabecera-de-curso.mjs';
 
 const RAIZ = new URL('..', import.meta.url).pathname;
 const DIST = join(RAIZ, 'dist');
@@ -58,6 +59,29 @@ const PLANTILLAS = [
     id: 'plantilla',
     muestras: ['/inicio.html', '/curso-de-operacion-segura-del-servicio-farmaceutico.html', '/cursos', '/vademecum/salbutamol', '/articulos/buscapina-para-que-sirve', '/carreras', '/examenes', '/contigo'],
     suyo: (r) => r === 'index.html' || r === '404.html',
+  },
+  // Las fichas de curso: la API las arma con la plantilla de index.html y
+  // scripts/prerenderizar-desde-api.mjs les pone la cabecera que dibuja la
+  // aplicación (scripts/lib/cabecera-de-curso.mjs). Ese paso es el que
+  // incrusta este archivo, por eso aquí no se aplica a ninguna página. Se
+  // mide con las cuatro hojas que usa la ficha, en su orden: el héroe vive
+  // en edvanta-curso.css, que la aplicación pide aparte.
+  // Muestras: cursos propios con certificado de pago (con foto de su
+  // escuela o con la foto ancha), uno gratis y dos de otras plataformas,
+  // con y sin foto de escuela.
+  {
+    id: 'curso',
+    hojasDeLaFicha: true,
+    muestras: [
+      '/curso-de-buenas-practicas-de-manufactura-bpm.html',
+      '/curso-de-farmacoterapia-de-la-diabetes.html',
+      '/curso-de-farmacoterapia-de-la-hipertension-arterial.html',
+      '/curso-de-oratoria.html',
+      '/curso-de-autocuidado-de-la-tiroides.html',
+      '/curso-de-advanced-certification-in-pharmacovigilance-and-drug-safety.html',
+      '/curso-de-asistente-administrativo.html',
+    ],
+    suyo: () => false,
   },
   {
     id: 'vademecum',
@@ -80,11 +104,12 @@ const PLANTILLAS = [
 const MINIMO = 120;
 
 /**
- * Recorre la hoja principal siempre en el mismo orden y numera cada regla.
- * El número vale entre páginas, así se pueden unir las de varias muestras.
- * `decidir(id, regla)` dice si la regla se queda.
+ * Recorre las hojas siempre en el mismo orden y numera cada regla. El
+ * número vale entre páginas, así se pueden unir las de varias muestras.
+ * `decidir(id, regla)` dice si la regla se queda; `hojas`, qué hojas se
+ * recorren y en qué orden (por omisión, solo la principal).
  */
-const RECORRIDO = `function (decidir) {
+const RECORRIDO = `function (decidir, hojas) {
   var n = 0;
   function paso(reglas) {
     var fuera = '';
@@ -101,9 +126,11 @@ const RECORRIDO = `function (decidir) {
     return fuera;
   }
   var texto = '';
-  for (var h of document.styleSheets) {
-    if (!h.href || h.href.indexOf('/assets/index-') === -1) continue;
-    try { texto += paso(h.cssRules); } catch (e) {}
+  for (var nombre of (hojas || ['/assets/index-'])) {
+    for (var h of document.styleSheets) {
+      if (!h.href || h.href.indexOf(nombre) === -1) continue;
+      try { texto += paso(h.cssRules); } catch (e) {}
+    }
   }
   return texto;
 }`;
@@ -173,14 +200,34 @@ export function conCriticoEnLinea(html, critico) {
   return html.replace(enlace[0], () => diferida);
 }
 
-/** La hoja llega después del HTML: sin esperarla, no hay reglas que leer. */
-async function conLaHoja(pagina, url) {
+/**
+ * Las hojas llegan después del HTML: sin esperarlas, no hay reglas que
+ * leer. `hojas`: las que hacen falta (por omisión, la principal).
+ */
+async function conLaHoja(pagina, url, hojas = ['/assets/index-']) {
   const res = await pagina.goto(url, { waitUntil: 'load', timeout: 60000 });
   await pagina.waitForFunction(
-    `[...document.styleSheets].some((h) => h.href && h.href.indexOf('/assets/index-') !== -1 && h.cssRules && h.cssRules.length > 100)`,
+    `${JSON.stringify(hojas)}.every((n) => [...document.styleSheets].some((h) => h.href && h.href.indexOf(n) !== -1 && h.cssRules && h.cssRules.length > (n === '/assets/index-' ? 100 : 0)))`,
     null, { timeout: 20000 },
   );
   return res;
+}
+
+/**
+ * Las hojas que mide una plantilla. Las fichas usan las de FichaDeCurso,
+ * leídas del build (scripts/lib/cabecera-de-curso.mjs); sin el hash, para
+ * reconocerlas en cualquier build.
+ */
+async function hojasDe(plantilla) {
+  if (!plantilla.hojasDeLaFicha) return ['/assets/index-'];
+  const assets = join(DIST, 'assets');
+  const archivos = [];
+  for (const nombre of (await readdir(assets)).filter((f) => f.endsWith('.js'))) {
+    archivos.push({ nombre, codigo: await readFile(join(assets, nombre), 'utf8') });
+  }
+  const hojas = hojasDeLaFicha(archivos);
+  if (!hojas) throw new Error('no encuentro las hojas de FichaDeCurso en dist/assets');
+  return hojas.map((h) => h.replace(/-[A-Za-z0-9_-]{6,}\.css$/, '-'));
 }
 
 /**
@@ -216,22 +263,33 @@ async function generar() {
   await ctx.route('**/*.js', (ruta) => ruta.abort());
 
   await mkdir(CRITICOS, { recursive: true });
+  // «--solo curso,inicio»: genera solo esas plantillas.
+  const solo = process.argv.includes('--solo') ? process.argv[process.argv.indexOf('--solo') + 1].split(',') : null;
   for (const plantilla of PLANTILLAS) {
+    if (solo && !solo.includes(plantilla.id)) continue;
+    const hojas = await hojasDe(plantilla);
     const ids = new Set();
+    let medida = null;
     for (const muestra of plantilla.muestras) {
       const pagina = await ctx.newPage();
-      const res = await conLaHoja(pagina, `http://127.0.0.1:${PUERTO}${muestra}`).catch(() => null);
+      const res = await conLaHoja(pagina, `http://127.0.0.1:${PUERTO}${muestra}`, hojas).catch(() => null);
       if (!res || res.status() !== 200) { console.warn(`  (sin muestra ${muestra})`); await pagina.close(); continue; }
-      const usadas = await pagina.evaluate(`(function(){ var usadas = []; (${RECORRIDO})(${ENCAJA}); return usadas; })()`);
+      // Una ficha sin su cabecera (la API la dio sin ella) no sirve de muestra.
+      if (plantilla.hojasDeLaFicha && !(await pagina.$('main.pg.cu .u-h h1'))) {
+        console.warn(`  (sin cabecera de ficha en ${muestra})`); await pagina.close(); continue;
+      }
+      const usadas = await pagina.evaluate(`(function(){ var usadas = []; (${RECORRIDO})(${ENCAJA}, ${JSON.stringify(hojas)}); return usadas; })()`);
       for (const id of usadas) ids.add(id);
+      medida ||= muestra;
       await pagina.close();
     }
     if (ids.size < MINIMO) throw new Error(`la plantilla ${plantilla.id} solo reunió ${ids.size} reglas: la medición falló`);
 
+    // El texto se copia de una página que tenga cargadas las mismas hojas.
     const pagina = await ctx.newPage();
-    await conLaHoja(pagina, `http://127.0.0.1:${PUERTO}/`);
+    await conLaHoja(pagina, `http://127.0.0.1:${PUERTO}${plantilla.hojasDeLaFicha ? medida : '/'}`, hojas);
     const texto = await pagina.evaluate(
-      `(function(){ var guardar = new Set(${JSON.stringify([...ids])}); return (${RECORRIDO})(function (id) { return guardar.has(id); }); })()`,
+      `(function(){ var guardar = new Set(${JSON.stringify([...ids])}); return (${RECORRIDO})(function (id) { return guardar.has(id); }, ${JSON.stringify(hojas)}); })()`,
     );
     await pagina.close();
     await writeFile(join(CRITICOS, `${plantilla.id}.css`), `${CABECERA(plantilla, ids.size)}\n${texto}\n`);

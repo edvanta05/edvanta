@@ -1,6 +1,6 @@
 # Caché del navegador en edvanta.co (Amplify Gen 3)
 
-Revisado el 21 de diciembre de 2026.
+Revisado el 21 de diciembre de 2026. Actualizado el 24 de diciembre de 2026 (ver «Revisión del 24-dic-2026» al final).
 
 ## Situación actual
 
@@ -30,8 +30,8 @@ Por eso este cambio no se puede hacer desde el repositorio sin probarlo antes en
 
 | Ruta | Cache-Control | Por qué |
 |---|---|---|
-| `/assets/*` | `public, max-age=31536000, immutable` | Vite les pone un hash en el nombre: un archivo distinto tiene otro nombre. |
-| `/img/*` | `public, max-age=604800, stale-while-revalidate=86400` | No llevan hash. Siete días es un tope seguro, y la convención del sitio ya es usar un nombre nuevo cuando una imagen cambia (ver abajo). |
+| `/assets/*.js`, `/assets/*.mjs`, `/assets/*.css` (solo respuestas 200) | `public, max-age=31536000, immutable` | Vite les pone un hash en el nombre: un archivo distinto tiene otro nombre. No `/assets/*` a secas: ver la revisión del 24-dic-2026. |
+| `/img/*`, `/fuentes/*` | Sin cambio por ahora (la cabecera por defecto). | No llevan hash. Una caché larga solo después de versionar los nombres (ver abajo). |
 | HTML (`/`, `/*.html`, rutas limpias) | `public, max-age=0, must-revalidate` (CloudFront puede conservar su `s-maxage`) | El HTML apunta a los `/assets` del despliegue vigente: el navegador debe revalidarlo siempre. |
 | `/sitemap*.xml`, `/robots.txt`, `/llms*.txt`, `/feed.xml` | `public, max-age=3600` | Cambian con cada despliegue. |
 | `/api/*` | No aplica. | La API vive en api.edvanta.co (EC2) y fija sus propias cabeceras. Las respuestas con sesión deben seguir con `private` o `no-store`, y nunca deben pasar por una caché compartida. |
@@ -64,13 +64,61 @@ Por eso este cambio no se puede hacer desde el repositorio sin probarlo antes en
 Esta opción cambia el recorrido del tráfico, así que conviene decidirla entre Diego y Karla.
 
 1. En Cloudflare, cambia el registro `edvanta.co` (y `www`) a **Proxied** y deja SSL en **Full (strict)**. CloudFront ya tiene el certificado de edvanta.co.
-2. Crea dos reglas en **Caching → Cache Rules**:
-   - URI path empieza con `/assets/`: Browser TTL → *Override origin* → 1 año.
-   - URI path empieza con `/img/`: Browser TTL → *Override origin* → 7 días.
-3. Comprueba que `curl -sI https://edvanta.co/assets/<archivo>.js` devuelve `max-age=31536000`, y que una ficha de curso y `/aula` siguen funcionando.
+2. Crea una regla en **Rules → Transform Rules → Modify Response Header** (no una Cache Rule sobre todo `/assets/`):
+   - Expresión:
+     ```
+     (starts_with(http.request.uri.path, "/assets/") and http.request.uri.path.extension in {"js" "mjs" "css"} and http.response.code eq 200)
+     ```
+   - Acción: *Set static* · `Cache-Control` · `public, max-age=31536000, immutable`.
+3. Comprueba con `node scripts/verificar-cache.mjs` (ver abajo) que los archivos de `/assets` salen con un año y que nada más cambió, y que una ficha de curso y `/aula` siguen funcionando.
 
 ## Cómo comprobar que la actualización entre versiones sigue bien
 
 1. Después de un despliegue, `/` debe traer el `index-<hash>.js` nuevo (está en el HTML).
 2. Un navegador que ya tenía el sitio en caché debe cargar el HTML nuevo, porque lo revalida, y pedir el `/assets` nuevo, que tiene otro nombre.
 3. `src/components/ErrorBoundary.jsx` recarga con `?v=<hora>` si falla un chunk viejo. Con `immutable` en `/assets` eso no cambia: los chunks viejos siguen en CloudFront mientras Amplify los conserva.
+
+## Revisión del 24-dic-2026
+
+PageSpeed (24-dic-2026) seguía marcando «duración de la caché 3 segundos» en `/assets/index-JPJeY1OW.css` y `/assets/index-D6grzImV.js`.
+
+### Qué se midió en producción (solo GET)
+
+```
+/assets/index-JPJeY1OW.css   200  cache-control: public, max-age=3, s-maxage=31536000, stale-while-revalidate=31536000  (server: CloudFront, x-amplify-cache: Hit)
+/assets/index-D6grzImV.js    200  cache-control: public, max-age=3, s-maxage=31536000, stale-while-revalidate=31536000
+/ (inicio)                   200  la misma cabecera por defecto
+fichas y artículos           200  cache-control: no-cache
+/assets/abc, /assets/sub/abc 200  text/html, no-cache  ← el respaldo de la SPA
+/assets/no-existe-XYZ.js     404  text/plain, no-store
+/fuentes/*, /img/*           200  la cabecera por defecto (max-age=3)
+seguridad                    x-content-type-options: nosniff · strict-transport-security: max-age=47304000
+```
+
+- **Quién pone los 3 s:** el CloudFront que administra Amplify Gen 3 (cabeceras `server: CloudFront` y `x-amplify-cache`). El despliegue lo hace `.github/workflows/deploy-amplify.yml` (`aws amplifygen3 deploy --env production`). nginx.conf y Coolify no sirven producción.
+- **`customHttp.yml` no se aplica:** está en `main` desde el 23-dic-2026 y producción sigue con `max-age=3`. Es el formato de Amplify Hosting; Gen 3 no lo lee.
+- **La regla del 23-dic-2026 tenía tres problemas**, que se habrían visto el día que se aplicara (comprobado con un servidor local que aplica las reglas como Amplify, por dirección y solo a respuestas 200):
+  1. `/assets/**` también alcanza `/assets/abc`, que responde 200 con el HTML de la aplicación: ese HTML se habría guardado un año en el navegador.
+  2. `/fuentes/**` con `immutable`: `inter-es.woff2` y `manrope-es.woff2` se regeneran con el mismo nombre (`scripts/fuentes-subconjunto.mjs`). Quien ya las tuviera se quedaría un año con la versión vieja, sin las letras nuevas.
+  3. `/img/**` 30 días e HTML con `max-age=60`: recursos sin versión y HTML, fuera de lo que se quería cambiar.
+
+### Política vigente (customHttp.yml)
+
+Solo `/assets/*.js`, `/assets/*.mjs` y `/assets/*.css` llevan `public, max-age=31536000, immutable`. Todo `dist/assets` son archivos `<nombre>-<hash de 8>.(js|mjs|css)` (24 css, 363 js y 1 mjs en el build del 24-dic-2026). `/api`, `/carrito`, `/cuenta` y `/aula` siguen con `no-store`. El resto queda con la cabecera por defecto.
+
+### Qué se validó en local y qué queda pendiente
+
+Validado con el build completo de esta rama, servido por un servidor HTTP/2 que imita Amplify (rutas de `amplify.jsonc`, URL limpias, respaldo de la SPA, 404 sin caché) y aplica `customHttp.yml`:
+
+- `node scripts/verificar-cache.mjs https://<servidor local>`: los archivos con hash responden 200 con un año; `/assets/no-existe…` (respaldo, 200 HTML) queda en `no-cache`; `/assets/…00000000.js` da 404 `no-store`; fuentes e imágenes sin cambio; las cabeceras de seguridad, iguales. Con las reglas anteriores, el mismo guion marca las cuatro fallas descritas arriba.
+- Segunda visita con caché tibia, 6 s después (ficha de BPM, celular simulado): con la cabecera actual, los 47 archivos de `/assets` salen de la memoria pero el navegador lanza además 47 peticiones de revalidación; con la regla, los 47 salen de la memoria y ninguno va a la red.
+- Cambiar un archivo cambia su dirección: el mismo código compilado con otra `VITE_API_URL` dio `index-BiSxBMxC.js` en local y `index-D6grzImV.js` en producción, mientras que `index-JPJeY1OW.css`, que no cambió, conserva el nombre en los dos.
+
+**Pendiente en producción:** aplicar la regla (opción A u opción B de arriba, con acceso a la cuenta de AWS o a Cloudflare) y comprobarla con:
+
+```
+node scripts/verificar-cache.mjs https://<url de preview>
+node scripts/verificar-cache.mjs                      # producción, después de publicar
+```
+
+Sale con 0 si todo está según la política, con 2 si la regla de `/assets` todavía no está y con 1 si algo que no debe guardarse quedó con una caché larga. El 24-dic-2026, en producción, sale con 2.

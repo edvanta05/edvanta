@@ -57,6 +57,7 @@ import { updatePageSeo } from '../utils/seo';
 import { descripcionDeArticulo, tituloDeArticulo } from '../lib/seo/titulos';
 import { rutaDeCategoria, rutaDeCurso } from '../lib/slug';
 import { urlDeMedio, useDireccionMovida, usePublicado } from '../lib/contenidoStudio';
+import { SIZES_DE_ARTICULO, srcsetDe } from '../data/imagenesResponsivas';
 import { articuloPublicado, faqDeDocumento, indiceDeDocumento, robotsDePublicado } from '../lib/studio/mezcla.js';
 import Relacionado from '../components/studio/Relacionado';
 
@@ -643,7 +644,8 @@ export default function ArticuloPage() {
             </div>
             {art.image && (
               <div className="bx">
-                <img src={art.image} alt={art.imageAlt || art.title} width="1200" height="600" loading="eager" fetchpriority="high" decoding="async" onError={(e) => { e.currentTarget.parentElement.style.display = 'none'; }} />
+                {/* Mismo srcset y sizes que el HTML estático: el navegador reutiliza el archivo que ya bajó. */}
+                <img src={art.image} srcSet={srcsetDe(art.image)} sizes={srcsetDe(art.image) ? SIZES_DE_ARTICULO : undefined} alt={art.imageAlt || art.title} width="1200" height="600" loading="eager" fetchpriority="high" decoding="async" onError={(e) => { e.currentTarget.parentElement.style.display = 'none'; }} />
               </div>
             )}
           </div>
