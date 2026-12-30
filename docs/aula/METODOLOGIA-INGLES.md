@@ -3,7 +3,7 @@
 
 La persona aprende a hacer algo de su trabajo en inglés. Lo escucha, entiende cómo se dice, lo practica con corrección, lo repite hasta que le sale sin leer y lo recupera de memoria días después. No avanza por haber visto la clase: avanza cuando lo puede hacer.
 
-Curso piloto: **Inglés A1 para químicos farmacéuticos**. La Unidad 1 está escrita en `contenido/idiomas/ingles-a1-farmaceuticos/unidad-1.mjs`.
+Curso piloto: **Inglés A1 para químicos farmacéuticos**. Las doce unidades están en `contenido/idiomas/ingles-a1-farmaceuticos/`. Para verlas en láminas: `node scripts/laminas-de-ingles.mjs 1 salida.pdf`.
 
 ## Qué dice la investigación y qué hacemos
 
@@ -51,22 +51,141 @@ Cambridge calcula entre 90 y 100 horas guiadas para llegar a A1 [15]. El curso c
 
 En A1 la persona se presenta, presenta a otros y hace y responde preguntas sobre datos personales, si el otro habla despacio y ayuda [15].
 
-Dos estudios de necesidades con estudiantes y auxiliares de farmacia en Indonesia señalan que hablar es lo que más necesitan y lo que más les cuesta [16,17]. Falta preguntarles a los nuestros: propongo una encuesta corta a los químicos farmacéuticos inscritos antes de escribir la Unidad 2.
+Dos estudios de necesidades con estudiantes y auxiliares de farmacia en Indonesia señalan que hablar es lo que más necesitan y lo que más les cuesta [16,17]. Falta preguntarles a los nuestros: propongo una encuesta corta a los químicos farmacéuticos inscritos antes de grabar las clases, para ajustar los temas.
 
 ## Mapa del curso
 
-1. **Nice to meet you.** Recibir a una visita de otro país.
-2. **My workday.** Contar qué haces cada día y a qué hora.
-3. **In the lab.** Decir qué hay en el laboratorio y dónde está.
-4. **Safety first.** Entender avisos y pedir el equipo de protección.
-5. **Read the label.** Leer una etiqueta: fecha, lote, concentración y temperatura.
-6. **At the counter.** Atender a una persona en la farmacia.
-7. **Take one tablet.** Explicar una indicación ya escrita en la etiqueta.
-8. **Right now.** Decir qué está pasando en una línea de producción.
-9. **Something is wrong.** Avisar de un problema con un producto.
-10. **Short messages.** Escribir un correo breve y llenar un formulario.
-11. **Can we meet on Monday?.** Acordar una reunión y atender una llamada.
-12. **Audit day.** Acompañar una visita de auditoría de principio a fin.
+### 1. Nice to meet you
+
+Recibir a una visita de otro país.
+
+- Clase 1. **Hi, I'm a pharmacist** Preséntate en tu trabajo.
+- Clase 2. **How do you spell that?** Deletrea tu nombre y pide que repitan.
+- Clase 3. **This is my colleague** Presenta a otra persona.
+- Clase 4. **Fifteen or fifty?** Di y confirma números.
+- Clase 5. **Welcome to our lab** Recibe a una visita.
+- Clase 6. **Three visitors** Repaso y prueba de la unidad.
+
+### 2. My workday
+
+Contar qué haces cada día y a qué hora.
+
+- Clase 1. **What time do you start?** Di a qué hora empiezas y terminas.
+- Clase 2. **In the morning** Cuenta qué haces en tu trabajo.
+- Clase 3. **How often?** Di con qué frecuencia haces algo.
+- Clase 4. **Do you work on Saturdays?** Pregunta y responde que sí o que no.
+- Clase 5. **My team** Cuenta qué hace tu equipo.
+- Clase 6. **A day with us** Repaso y prueba de la unidad.
+
+### 3. In the lab
+
+Decir qué hay en el laboratorio y dónde está.
+
+- Clase 1. **What's this?** Nombra los equipos.
+- Clase 2. **Where's the balance?** Di dónde está algo.
+- Clase 3. **There are two rooms** Di qué hay en un lugar.
+- Clase 4. **Is there a printer?** Pregunta si hay algo que necesitas.
+- Clase 5. **A short tour** Guía un recorrido.
+- Clase 6. **Show me around** Repaso y prueba de la unidad.
+
+### 4. Safety first
+
+Entender avisos y pedir el equipo de protección.
+
+- Clase 1. **Put on your gloves** Di qué equipo hay que usar.
+- Clase 2. **Don't eat here** Di qué no se debe hacer.
+- Clase 3. **Can I go in?** Pide y da permiso.
+- Clase 4. **I need a mask** Pide lo que te falta.
+- Clase 5. **It's an emergency** Pide ayuda y avisa.
+- Clase 6. **Ready to go in** Repaso y prueba de la unidad.
+
+### 5. Read the label
+
+Leer una etiqueta: fecha, lote, concentración y temperatura.
+
+- Clase 1. **What does it say?** Encuentra los datos de una etiqueta.
+- Clase 2. **When does it expire?** Di fechas y vencimientos.
+- Clase 3. **How much is in the bottle?** Di concentración y contenido.
+- Clase 4. **Keep it in the fridge** Di cómo se guarda.
+- Clase 5. **Is it the same?** Verifica una etiqueta contra un documento.
+- Clase 6. **The label check** Repaso y prueba de la unidad.
+
+### 6. At the counter
+
+Atender a una persona en la farmacia.
+
+- Clase 1. **How can I help you?** Saluda y averigua qué necesita.
+- Clase 2. **Do you have a prescription?** Pide y revisa la fórmula médica.
+- Clase 3. **Who is it for?** Haz las preguntas de seguridad.
+- Clase 4. **How much is it?** Di el precio y recibe el pago.
+- Clase 5. **Please see a doctor** Di que no hay y envía al médico.
+- Clase 6. **A busy morning** Repaso y prueba de la unidad.
+
+### 7. Take one tablet
+
+Explicar una indicación ya escrita en la etiqueta.
+
+- Clase 1. **Take one tablet** Di cuánto y cómo se usa.
+- Clase 2. **Twice a day** Di cuántas veces y por cuánto tiempo.
+- Clase 3. **Before or after meals?** Di en qué momento se toma.
+- Clase 4. **Don't drive** Explica las advertencias de la etiqueta.
+- Clase 5. **Tell me how you take it** Comprueba que la persona entendió.
+- Clase 6. **Clear and safe** Repaso y prueba de la unidad.
+
+### 8. Right now
+
+Decir qué está pasando en una línea de producción.
+
+- Clase 1. **What are you doing?** Di qué estás haciendo.
+- Clase 2. **The line is running** Cuenta qué pasa en la línea.
+- Clase 3. **Is it working?** Pregunta y responde qué no está funcionando.
+- Clase 4. **We're waiting for the results** Di qué esperas y cuándo estará.
+- Clase 5. **Every day or right now?** Distingue la rutina de lo que pasa hoy.
+- Clase 6. **The morning update** Repaso y prueba de la unidad.
+
+### 9. Something is wrong
+
+Avisar de un problema con un producto.
+
+- Clase 1. **There's a problem** Avisa de un problema.
+- Clase 2. **The box is damaged** Describe qué tiene el producto.
+- Clase 3. **It was open** Di cómo estaba y cuándo fue.
+- Clase 4. **We stopped the line** Cuenta qué hiciste.
+- Clase 5. **What do we do now?** Acuerda qué sigue.
+- Clase 6. **The damaged delivery** Repaso y prueba de la unidad.
+
+### 10. Short messages
+
+Escribir un correo breve y llenar un formulario.
+
+- Clase 1. **Dear Ms. Carter** Abre y cierra un correo.
+- Clase 2. **Please find attached** Envía un documento.
+- Clase 3. **Could you send me…?** Pide algo por escrito.
+- Clase 4. **Fill in the form** Llena un formulario.
+- Clase 5. **Sorry for the delay** Responde, agradece y discúlpate.
+- Clase 6. **The inbox** Repaso y prueba de la unidad.
+
+### 11. Can we meet on Monday?
+
+Acordar una reunión y atender una llamada.
+
+- Clase 1. **Are you free on Monday?** Propón un día.
+- Clase 2. **How about ten thirty?** Acuerda la hora y el lugar.
+- Clase 3. **Can I speak to Daniel?** Atiende y haz una llamada.
+- Clase 4. **Sorry, I can't make it** Cambia o cancela una cita.
+- Clase 5. **Can you hear me?** Participa en una videollamada.
+- Clase 6. **The meeting** Repaso y prueba de la unidad.
+
+### 12. Audit day
+
+Acompañar una visita de auditoría de principio a fin.
+
+- Clase 1. **Today we're going to…** Presenta la agenda del día.
+- Clase 2. **Can I see the record?** Muestra un registro.
+- Clase 3. **How do you clean it?** Explica un proceso en pasos.
+- Clase 4. **I don't know, but I can check** Responde con honestidad cuando no sabes.
+- Clase 5. **We found two things** Recibe los hallazgos y cierra la visita.
+- Clase 6. **Your audit day** Prueba final del curso.
 
 ## Dudas abiertas
 

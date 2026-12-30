@@ -10,18 +10,6 @@
  * habla español, no una transcripción fonética; siempre van con el audio.
  */
 
-/** Los ocho momentos de toda clase. `parte`: la de Nation a la que suma. */
-export const MOMENTOS = [
-  { id: 'recuerda', nombre: 'Recuerda y prueba', min: 3, parte: 'fluidez' },
-  { id: 'escucha', nombre: 'Escucha para entender', min: 8, parte: 'escuchar' },
-  { id: 'frases', nombre: 'Mira las frases', min: 5, parte: 'lengua' },
-  { id: 'sonido', nombre: 'Afina el oído y la voz', min: 6, parte: 'lengua' },
-  { id: 'guiada', nombre: 'Practica con ayuda', min: 4, parte: 'hablar' },
-  { id: 'conversa', nombre: 'Conversa con la tutora', min: 8, parte: 'hablar' },
-  { id: 'vueltas', nombre: 'Tres vueltas', min: 8, parte: 'fluidez' },
-  { id: 'otra', nombre: 'Otra escena', min: 3, parte: 'escuchar' },
-];
-
 export const UNIDAD = {
   numero: 1,
   titulo: 'Nice to meet you',
