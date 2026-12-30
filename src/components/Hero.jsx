@@ -1,16 +1,16 @@
 /**
  * ============================================================
- *  Hero.jsx — El carrusel del inicio: seis láminas
+ *  Hero.jsx — El carrusel del inicio: cinco láminas
  *
- *  Textos, enlaces e imágenes: src/data/edvanta/heroInicio.js. El build
- *  escribe este mismo HTML en inicio.html (scripts/lib/enlaces-del-inicio.mjs)
- *  y una prueba compara los dos: si cambias la estructura aquí, cámbiala allá.
+ *  Textos, enlaces e imágenes: src/data/edvanta/heroInicio.js. Desde el
+ *  30-dic-2026 va debajo de las primeras filas de cursos; el título de la
+ *  página (h1) está en AperturaInicio.jsx.
  *
  *  - Avanza cada 7 segundos. Se detiene al pasar de lámina a mano, con el
  *    botón «Pausar», con el puntero o el foco en el texto, con la pestaña oculta,
  *    con el menú o el buscador abiertos y con «reducir movimiento».
- *  - Las láminas 2 a 6 traen su texto desde el comienzo; sus imágenes se
- *    piden después de cargar la página, para no competir con la primera.
+ *  - Las imágenes se piden después de cargar la página, para no competir
+ *    con la apertura ni con las portadas de los cursos.
  * ============================================================
  */
 
@@ -29,9 +29,8 @@ const CADA_MS = 7000;
 
 const alPulsar = (lamina, destino) => () => trackEvent('hero_cta_clicked', { cta: destino, origen: `lamina-${lamina.id}` });
 
-function Lamina({ lamina, activa, primera, conImagen }) {
+function Lamina({ lamina, activa, conImagen }) {
   const { imagen: im } = lamina;
-  const Titulo = primera ? 'h1' : 'h2';
   const IconoFicha = ICONOS[lamina.ficha[0]];
   const [antes, lavanda, subrayada] = lamina.titulo;
   return (
@@ -48,14 +47,13 @@ function Lamina({ lamina, activa, primera, conImagen }) {
               width={im.ancho}
               height={im.alto}
               alt={im.alt}
-              fetchpriority={primera ? 'high' : undefined}
-              decoding={primera ? undefined : 'async'}
+              decoding="async"
             />
           </picture>
         ) : <picture><span className="ph" /></picture>}
         <div className="wrap">
           <div className="tx">
-            <Titulo className="h1">
+            <h2 className="h1">
               {antes}
               <em>
                 {lavanda}
@@ -64,7 +62,7 @@ function Lamina({ lamina, activa, primera, conImagen }) {
                   <svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d={TRAZO} /></svg>
                 </span>
               </em>
-            </Titulo>
+            </h2>
             <p className="ld">{lamina.texto}</p>
             <div className="act">
               {lamina.botones.map(([texto, to], i) => (
@@ -104,7 +102,7 @@ export default function Hero() {
     return () => mq.removeEventListener?.('change', revisar);
   }, []);
 
-  // Las otras cinco imágenes, cuando la página ya cargó.
+  // Las imágenes, cuando la página ya cargó.
   useEffect(() => {
     let espera;
     const pedir = () => { espera = setTimeout(() => setImagenes(true), 2500); };
@@ -138,7 +136,7 @@ export default function Hero() {
   return (
     <section
       ref={raiz}
-      id="inicio"
+      id="portadas"
       className="hs"
       aria-roledescription="carrusel"
       aria-label="Portadas de Edvanta"
@@ -147,7 +145,7 @@ export default function Hero() {
       onMouseLeave={() => { encima.current = false; }}
     >
       {LAMINAS.map((l, i) => (
-        <Lamina key={l.id} lamina={l} activa={i === actual} primera={i === 0} conImagen={i === 0 || imagenes} />
+        <Lamina key={l.id} lamina={l} activa={i === actual} conImagen={imagenes} />
       ))}
       <div className="ctl" role="group" aria-label="Controles de las portadas" onKeyDown={conTeclas}>
         <button className="ar" type="button" aria-label="Portada anterior" onClick={() => ir(actual - 1)}><ChevronLeft className="i" aria-hidden="true" /></button>

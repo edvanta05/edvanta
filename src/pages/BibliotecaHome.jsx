@@ -4,20 +4,23 @@ import PortadaStudio from '../components/PortadaStudio';
  *  BibliotecaHome.jsx — Inicio de edvanta.co (profesionales)
  *
  *  Diseño de dic-2026:
- *   1. Carrusel de seis láminas (components/Hero.jsx), o el inicio del
- *      estudiante si ya entró.
- *   2. Cursos con filtro por área: los propios, intercalados por área y
- *      del más nuevo al más antiguo, y los de Edutin en su área.
+ *   1. Apertura baja con un solo botón, «Estudiar gratis» (o el inicio del
+ *      estudiante si ya entró).
+ *   2. Los cursos, en filas que se deslizan y en este orden: Calidad,
+ *      Farmacología y Asuntos regulatorios (pedido de Karla, 30-dic-2026;
+ *      data/edvanta/filasDeCursos.js).
  *   3. Elige tu escuela.
- *   4. Guías y ebooks, para profesionales y para pacientes.
- *   5. Comunidades de WhatsApp.
- *   6. El certificado, con una muestra del diploma.
- *   7. Las tres puertas: Pacientes, Instituciones y Profesionales.
+ *   4. Carrusel de cinco láminas (components/Hero.jsx).
+ *   5. Las demás áreas de cursos.
+ *   6. Guías y ebooks, para profesionales y para pacientes.
+ *   7. Comunidades de WhatsApp.
+ *   8. El certificado, con una muestra del diploma.
+ *   9. Las tres puertas: Pacientes, Instituciones y Profesionales.
  *  Y debajo, lo que ya tenía el inicio: kits, artículos, rutas y la
  *  encuesta corta.
  *
- *  Solo salen cursos con portada; los de Edutin se señalan como de
- *  Edutin. Nada de cifras de ventas ni «más populares»: no hay datos
+ *  Un curso sin portada sale con una de texto. Los de Edutin se señalan
+ *  como de Edutin. Nada de cifras de ventas ni «más populares»: no hay datos
  *  que lo respalden.
  * ============================================================
  */
@@ -26,25 +29,28 @@ import { Suspense, lazy, useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight, Award, BadgeCheck, BookOpen, Clock, FileBadge, FlaskConical, HeartHandshake, HeartPulse, ListChecks,
-  Megaphone, MessageCircle, MessagesSquare, MonitorPlay, Newspaper, Plus, Route, Stethoscope,
+  Megaphone, MessageCircle, MessagesSquare, Newspaper, Route, Stethoscope,
 } from 'lucide-react';
 import SiteHeader from '../components/edvanta/SiteHeader';
 import SiteFooter from '../components/edvanta/SiteFooter';
+import AperturaInicio from '../components/AperturaInicio';
+import FilaDeCursos, { FilaDeCursosCargando } from '../components/edvanta/FilasDeCursos';
 import Hero from '../components/Hero';
 import InicioEstudiante from '../components/InicioEstudiante';
 import ProductModal from '../components/ProductModal';
 import {
-  AvisoNovedad, EncuestaRapida, useArticulosRecientes, useCursosConPortada, useRutasConPortada,
+  AvisoNovedad, EncuestaRapida, useArticulosRecientes, useCursosDelInicio, useRutasConPortada,
 } from '../components/edvanta/catalogo';
 import { useAuth } from '../context/AuthContext';
 import { EDVANTA_COMMUNITY_URL } from '../config/links';
 import {
-  CURSOS_EDUTIN, MODALIDADES_DE_APRENDER, ROLES_PROFESIONALES, portadaDeArticulo,
+  MODALIDADES_DE_APRENDER, ROLES_PROFESIONALES, portadaDeArticulo,
 } from '../data/edvanta/catalogoInicio';
 import { ESCUELAS } from '../data/edvanta/escuelas';
+import { FILAS_DE_CURSOS, filasDeCursos } from '../data/edvanta/filasDeCursos';
 import { KITS_PROFESIONALES, PRODUCTO_DESTACADO, formatoPrecio, productoPorSlug } from '../data/edvanta/productos';
 import {
-  CUANTOS_GRUPOS, FILTROS_DE_CURSOS, FOTO_DE_ESCUELA, GRUPOS_DEL_INICIO, GUIAS_DEL_INICIO, MUNDOS, nombreDeFiltro,
+  CUANTOS_GRUPOS, FOTO_DE_ESCUELA, GRUPOS_DEL_INICIO, GUIAS_DEL_INICIO, MUNDOS,
 } from '../data/edvanta/seccionesInicio';
 import { GUIAS_VENTA } from '../data/guiasVenta';
 import { SIZES_DE_FILA, srcsetDe } from '../data/imagenesResponsivas';
@@ -75,7 +81,6 @@ const medir = (fila, datos) => () => trackEvent('catalogo_click', { fila, ...dat
 
 /* ── Cursos ────────────────────────────────────────────────── */
 
-const POR_TANDA = 9;
 const SIZES_DE_CURSO = '(min-width: 1445px) 419px, (min-width: 1021px) 29vw, (min-width: 641px) 44vw, 90vw';
 
 /** El curso en vivo, como tarjeta: abre su ficha (próxima apertura). */
@@ -93,91 +98,27 @@ function cursoEnVivo() {
   };
 }
 
-/** Uno de cada área por turno, para que «Todos» no muestre una sola. */
-export function intercalarPorArea(cursos) {
-  const filas = new Map();
-  for (const c of cursos) {
-    if (!filas.has(c.area)) filas.set(c.area, []);
-    filas.get(c.area).push(c);
-  }
-  const salida = [];
-  for (let i = 0; salida.length < cursos.length; i += 1) {
-    for (const fila of filas.values()) if (fila[i]) salida.push(fila[i]);
-  }
-  return salida;
-}
+const PRIMERAS = FILAS_DE_CURSOS.filter((f) => f.primera);
 
-function Curso({ curso }) {
-  const srcSet = srcsetDe(curso.portada);
+/** Calidad, Farmacología y Asuntos regulatorios: lo primero que se ve. */
+function PrimerosCursos({ cargando, filas }) {
   return (
-    <Link className="cd tl" to={curso.to} onClick={medir('cursos', { curso: curso.id })}>
-      <img src={curso.portada} srcSet={srcSet} sizes={srcSet ? SIZES_DE_CURSO : undefined} width="640" height="360" loading="lazy" decoding="async" alt="" />
-      <div>
-        <h3>{curso.titulo}</h3>
-        <ul className="mt">
-          {nombreDeFiltro(curso.area) && <li className="area">{nombreDeFiltro(curso.area)}</li>}
-          {curso.horas > 0 && <li><Clock className="i" aria-hidden="true" />{curso.horas} h</li>}
-          {curso.clases > 0 && <li><MonitorPlay className="i" aria-hidden="true" />{curso.clases} clases</li>}
-          {curso.certificado && <li><Award className="i" aria-hidden="true" />Certificado</li>}
-          {curso.detalle && <li><Clock className="i" aria-hidden="true" />{curso.detalle}</li>}
-          {curso.origen === 'edutin' && <li><MonitorPlay className="i" aria-hidden="true" />Curso en Edutin</li>}
-        </ul>
-        <span className="lk">
-          {curso.origen === 'en-vivo' ? 'Registrar mi interés' : curso.origen === 'edutin' ? 'Estudiar gratis' : 'Ver el curso'}
-          <Flecha />
-        </span>
+    <section className="sec t cursos-1" id="cursos" data-sin-revelado="">
+      <div className="wrap">
+        {cargando
+          ? PRIMERAS.map((f) => <FilaDeCursosCargando key={f.id} fila={f} />)
+          : filas.filter((f) => f.primera).map((f, i) => <FilaDeCursos key={f.id} fila={f} alAbrir={i === 0} />)}
       </div>
-    </Link>
+    </section>
   );
 }
 
-function SeccionCursos({ cargando, propios }) {
-  const [filtro, setFiltro] = useState('todos');
-  const [cuantos, setCuantos] = useState(POR_TANDA);
-
-  const lista = useMemo(() => {
-    const nuevos = [...propios].sort((a, b) => b.numero - a.numero);
-    const enVivo = cursoEnVivo();
-    const todos = [...intercalarPorArea(nuevos), ...(enVivo ? [enVivo] : []), ...CURSOS_EDUTIN];
-    return filtro === 'todos' ? todos : todos.filter((c) => c.area === filtro);
-  }, [propios, filtro]);
-
-  const elegir = (id) => {
-    setFiltro(id);
-    setCuantos(POR_TANDA);
-    trackEvent('catalogo_filtro', { fila: 'cursos', area: id });
-  };
-
+function MasCursos({ filas }) {
   return (
-    <section className="sec t" id="cursos" data-sin-revelado="">
+    <section className="sec t" id="mas-cursos">
       <div className="wrap">
-        <div className="hd">
-          <div>
-            <h2>Cursos</h2>
-            <p>Farmacia clínica, farmacología, calidad y regulación, con la primera unidad gratis en los de Edvanta.</p>
-          </div>
-          <Link className="lk" to="/cursos">Ver todos los cursos<Flecha /></Link>
-        </div>
-        <div className="chs" role="group" aria-label="Filtrar por área">
-          {[['todos', 'Todos'], ...FILTROS_DE_CURSOS].map(([id, nombre]) => (
-            <button key={id} type="button" className={filtro === id ? 'ch on' : 'ch'} aria-pressed={filtro === id} onClick={() => elegir(id)}>{nombre}</button>
-          ))}
-        </div>
-        {cargando ? (
-          <div className="g3" aria-busy="true" aria-label="Cargando cursos">
-            {Array.from({ length: POR_TANDA }, (_, i) => <div key={i} className="cd tl cargando" aria-hidden="true"><i /><div /></div>)}
-          </div>
-        ) : (
-          <>
-            <div className="g3">{lista.slice(0, cuantos).map((c) => <Curso key={c.id} curso={c} />)}</div>
-            <p className="sr-only" role="status">{`${Math.min(cuantos, lista.length)} de ${lista.length} cursos a la vista`}</p>
-            {lista.length > cuantos && (
-              <div className="act centro">
-                <button className="btn o" type="button" onClick={() => setCuantos((n) => n + POR_TANDA)}><Plus className="i" aria-hidden="true" />Mostrar más cursos</button>
-              </div>
-            )}
-          </>
-        )}
+        {filas.filter((f) => !f.primera).map((f) => <FilaDeCursos key={f.id} fila={f} />)}
+        <div className="act centro"><Link className="btn o" to="/cursos">Ver todos los cursos<Flecha /></Link></div>
       </div>
     </section>
   );
@@ -441,7 +382,11 @@ export default function BibliotecaHome() {
   const nombreCorto = String(cuenta?.full_name || user?.user_metadata?.full_name || '')
     .trim().split(/\s+/)[0] || null;
 
-  const { cargando, cursos: propios } = useCursosConPortada('profesionales');
+  const { cargando, cursos: propios } = useCursosDelInicio();
+  const filas = useMemo(() => {
+    const enVivo = cursoEnVivo();
+    return filasDeCursos(propios, { extras: enVivo ? [enVivo] : [] });
+  }, [propios]);
   const [kit, setKit] = useState(null);
 
   useEffect(() => updatePageSeo({
@@ -451,7 +396,7 @@ export default function BibliotecaHome() {
   }), []);
 
   // Lo último publicado en el aula: el número de curso sube con cada publicación.
-  const masNuevo = useMemo(() => [...propios].sort((a, b) => b.numero - a.numero)[0], [propios]);
+  const masNuevo = useMemo(() => propios.filter((c) => c.portada).sort((a, b) => b.numero - a.numero)[0], [propios]);
 
   return (
     <div className="min-h-screen bg-white">
@@ -461,9 +406,11 @@ export default function BibliotecaHome() {
         {user && <h1 className="sr-only">Edvanta: tus cursos y todo el catálogo</h1>}
         {user && <InicioEstudiante nombre={nombreCorto} />}
         <div className="pg">
-          {!user && <Hero />}
-          <SeccionCursos cargando={cargando} propios={propios} />
+          {!user && <AperturaInicio />}
+          <PrimerosCursos cargando={cargando} filas={filas} />
           <SeccionEscuelas />
+          {!user && <Hero />}
+          <MasCursos filas={filas} />
           <SeccionGuias />
           <SeccionComunidades />
         </div>

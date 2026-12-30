@@ -20,7 +20,13 @@
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import * as Iconos from 'lucide-react';
-import { LAMINAS, MEDIA_MOVIL, TRAZO } from '../../src/data/edvanta/heroInicio.js';
+import { cursoPropio } from '../../src/data/edvanta/catalogoInicio.js';
+import { filasDeCursos } from '../../src/data/edvanta/filasDeCursos.js';
+import {
+  APERTURA, MEDIA_SIN_FOTO, SIN_FOTO, TRAZO,
+} from '../../src/data/edvanta/heroInicio.js';
+import { SIZES_DE_DESLIZABLE, srcsetDe } from '../../src/data/imagenesResponsivas.js';
+import { temaDePortada, textoDePortada } from '../../src/lib/portadaDeTexto.js';
 
 const esc = (t) => String(t ?? '')
   .replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -88,35 +94,30 @@ const icono = (nombre, clase = 'i') => {
 };
 
 /**
- * El encabezado y el carrusel del inicio, en HTML (21-dic-2026; diseño nuevo
- * del 22-dic-2026).
+ * El encabezado, la apertura y las primeras filas de cursos, en HTML.
  *
- * La imagen de la primera lámina es el elemento LCP del inicio. Antes solo la
- * dibujaba React, y la aplicación se pide después de pintar
- * (js-despues-de-pintar.mjs): en el celular la descarga empezaba tarde
- * (PageSpeed: LCP de 3,6 a 4,5 s). Ahora el HTML trae la misma imagen, con el
- * mismo srcset y sizes que src/components/Hero.jsx, y el navegador la pide
- * desde el primer byte.
+ * La foto de la apertura es el elemento LCP del inicio en el computador.
+ * Antes solo la dibujaba React, y la aplicación se pide después de pintar
+ * (js-despues-de-pintar.mjs): la descarga empezaba tarde (PageSpeed,
+ * 21-dic-2026). El HTML la trae con el mismo srcset y sizes que
+ * src/components/AperturaInicio.jsx, y el navegador la pide desde el primer
+ * byte.
  *
- * Las etiquetas y las clases son las de SiteHeader.jsx, GlobalSearch.jsx y
- * Hero.jsx: así nada salta cuando la aplicación reemplaza este HTML. Lo
- * compara src/__tests__/inicio-nuevo.test.jsx. El buscador ya funciona
- * como formulario; el menú, las sugerencias y el carrito llegan con React.
+ * Las etiquetas y las clases son las de SiteHeader.jsx, GlobalSearch.jsx,
+ * AperturaInicio.jsx y FilasDeCursos.jsx: así nada salta cuando la aplicación
+ * reemplaza este HTML. Lo compara src/__tests__/inicio-nuevo.test.jsx. El
+ * buscador ya funciona como formulario y las filas se deslizan con el dedo;
+ * el menú, las flechas y el carrito llegan con React.
  */
+
 /**
- * Las precargas del inicio: la imagen de la primera lámina (23-dic-2026).
- *
- * Es el elemento LCP del inicio. Aunque el HTML ya la trae con
- * fetchpriority="high", el navegador no la descubre hasta llegar al
- * cuerpo; anunciada en el encabezado, su descarga empieza unos 70 ms
- * antes. Son dos avisos con el mismo «media» que el <picture>, para que
- * el celular no se baje además la versión de escritorio.
+ * La precarga del inicio: la foto de la apertura, solo donde se ve. En el
+ * celular la apertura va sin foto y no se anuncia nada.
  */
 export function precargasDelInicio() {
-  const im = LAMINAS[0].imagen;
-  return `<link rel="preload" as="image" href="${esc(im.movil)}" media="${MEDIA_MOVIL}" fetchpriority="high">`
-    + `<link rel="preload" as="image" href="${esc(im.src)}" imagesrcset="${esc(im.srcSet)}" imagesizes="${esc(im.sizes)}"`
-    + ` media="not all and ${MEDIA_MOVIL}" fetchpriority="high">`;
+  const im = APERTURA.imagen;
+  return `<link rel="preload" as="image" href="${esc(im.src)}" imagesrcset="${esc(im.srcSet)}" imagesizes="${esc(im.sizes)}"`
+    + ` media="not all and ${MEDIA_SIN_FOTO}" fetchpriority="high">`;
 }
 
 export function encabezadoDelInicio(publicoActual = '/escuelas') {
@@ -138,40 +139,79 @@ export function encabezadoDelInicio(publicoActual = '/escuelas') {
     + '</div></header></div>';
 }
 
-function lamina(l, i) {
-  const im = l.imagen;
-  const [antes, lavanda, subrayada] = l.titulo;
-  const h = i ? 'h2' : 'h1';
-  const fuera = i ? ' tabindex="-1"' : '';
-  // Solo la primera trae su imagen; las demás guardan el lugar.
-  const foto = i
-    ? '<picture><span class="ph"></span></picture>'
-    : `<picture><source media="${MEDIA_MOVIL}" srcset="${esc(im.movil)}" width="1000" height="815">`
-      + `<img class="ph" src="${esc(im.src)}" srcset="${esc(im.srcSet)}" sizes="${esc(im.sizes)}" width="${im.ancho}" height="${im.alto}" alt="${esc(im.alt)}" fetchpriority="high"></picture>`;
-  const botones = l.botones
-    .map(([texto, href], n) => `<a class="bt ${n ? 's' : 'p'}" href="${esc(href)}"${fuera}>${esc(texto)}<i>${icono('ArrowRight')}</i></a>`).join('');
-  const [iconoFicha, arriba, abajo, destino] = l.ficha;
-  return `<div class="sl${i ? '' : ' on'}"${i ? ' aria-hidden="true"' : ''}><div class="ha ${l.fondo}">${foto}`
-    + `<div class="wrap"><div class="tx">`
-    + `<${h} class="h1">${esc(antes)}<em>${esc(lavanda)}<span class="sw">${esc(subrayada)}<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="${TRAZO}"></path></svg></span></em></${h}>`
-    + `<p class="ld">${esc(l.texto)}</p><div class="act">${botones}</div></div>`
-    + `<a class="fl" href="${esc(destino)}"${fuera}>${icono(iconoFicha)}<span><small>${esc(arriba)}</small><strong>${esc(abajo)}</strong></span>${icono('ArrowRight', 'i go2')}</a>`
-    + '</div></div></div>';
+/** La apertura del inicio, igual a src/components/AperturaInicio.jsx. */
+export function aperturaDelInicio() {
+  const { imagen: im, titulo: [antes, lavanda, subrayada], texto, boton: [accion, destino] } = APERTURA;
+  return '<section id="inicio" class="apt" data-sin-revelado="">'
+    + `<picture><source media="${MEDIA_SIN_FOTO}" srcset="${SIN_FOTO}">`
+    + `<img class="ph" src="${esc(im.src)}" srcset="${esc(im.srcSet)}" sizes="${esc(im.sizes)}" width="${im.ancho}" height="${im.alto}" alt="${esc(im.alt)}" fetchpriority="high"></picture>`
+    + '<div class="wrap"><div class="tx">'
+    + `<h1 class="h1">${esc(antes)}<em>${esc(lavanda)}<span class="sw">${esc(subrayada)}<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="${TRAZO}"></path></svg></span></em></h1>`
+    + `<p class="ld">${esc(texto)}</p>`
+    + `<div class="act"><a class="bt p" href="${esc(destino)}">${esc(accion)}<i>${icono('ArrowRight')}</i></a></div>`
+    + '</div></div></section>';
 }
 
-export function carruselDelInicio() {
-  const total = LAMINAS.length;
-  const puntos = LAMINAS
-    .map((_, i) => `<button class="dt${i ? '' : ' on'}" type="button" aria-label="Portada ${i + 1} de ${total}"${i ? '' : ' aria-current="true"'}></button>`).join('');
-  return '<section id="inicio" class="hs" aria-roledescription="carrusel" aria-label="Portadas de Edvanta" data-sin-revelado="">'
-    + LAMINAS.map(lamina).join('')
-    + '<div class="ctl" role="group" aria-label="Controles de las portadas">'
-    + `<button class="ar" type="button" aria-label="Portada anterior">${icono('ChevronLeft')}</button>${puntos}`
-    + `<button class="ar" type="button" aria-label="Portada siguiente">${icono('ChevronRight')}</button>`
-    + `<button class="ar" type="button" aria-label="Pausar las portadas">${icono('Pause')}</button></div></section>`;
+/** Cuántas tarjetas de cada fila van escritas: las que se ven sin deslizar y una más. */
+const EN_EL_HTML = 5;
+
+function tarjetaDeFila(c, prioridad) {
+  const srcSet = srcsetDe(c.portada);
+  let portada;
+  if (c.portada) {
+    portada = `<img src="${esc(c.portada)}"${srcSet ? ` srcset="${esc(srcSet)}" sizes="${esc(SIZES_DE_DESLIZABLE)}"` : ''} width="640" height="360"`
+      + `${prioridad ? '' : ' loading="lazy"'}${prioridad === 'alta' ? ' fetchpriority="high"' : ''} decoding="async" alt="">`;
+  } else {
+    const [, Icono, a, b] = temaDePortada(c.categoria);
+    const { entrada, nombre } = textoDePortada(c.tituloCompleto || c.titulo);
+    portada = `<span class="ptx" style="--pt-a:${a};--pt-b:${b}" aria-hidden="true">`
+      + renderToStaticMarkup(createElement(Icono, { className: 'i' }))
+      + `<span>${entrada ? `<small>${esc(entrada)}</small>` : ''}<b>${esc(nombre)}</b></span></span>`;
+  }
+  const datos = [
+    c.horas > 0 && `${icono('Clock')}${c.horas} h`,
+    c.clases > 0 && `${icono('MonitorPlay')}${c.clases} clases`,
+    c.certificado && `${icono('Award')}Certificado`,
+  ].filter(Boolean);
+  return `<a class="cd tl" href="${esc(c.to)}">${portada}<div><h3>${esc(c.titulo)}</h3>`
+    + `<ul class="mt">${datos.map((d) => `<li>${d}</li>`).join('')}</ul><span class="lk">Ver el curso${icono('ArrowRight')}</span></div></a>`;
 }
 
-/** Cuerpo estático del inicio: encabezado, carrusel y, debajo, los enlaces del sitio. */
+/** Una fila de cursos, igual a la de src/components/edvanta/FilasDeCursos.jsx. */
+export function filaDelInicio(fila, alAbrir = false) {
+  const cursos = fila.cursos.filter((c) => c.origen === 'edvanta').slice(0, EN_EL_HTML);
+  return `<div class="fdc" id="cursos-${esc(fila.id)}"><div class="hd"><div><h2>${esc(fila.titulo)}</h2><p>${esc(fila.texto)}</p></div>`
+    + `<div class="fdc-a"><a class="lk" href="${esc(fila.to)}">Ver todos${icono('ArrowRight')}</a>`
+    + `<button type="button" aria-label="Ver cursos anteriores: ${esc(fila.titulo)}" disabled="">${icono('ArrowLeft')}</button>`
+    + `<button type="button" aria-label="Ver más cursos: ${esc(fila.titulo)}" disabled="">${icono('ArrowRight')}</button></div></div>`
+    + `<div class="fdc-p">${cursos.map((c, i) => tarjetaDeFila(c, alAbrir && i < 4 ? (i ? 'normal' : 'alta') : undefined)).join('')}</div></div>`;
+}
+
+/** Los cursos propios para profesionales, que son los de las filas del inicio. */
+const paraProfesionales = (cursos) => cursos.filter((c) => c.publico !== 'pacientes');
+
+/** Calidad, Farmacología y Asuntos regulatorios, en ese orden. */
+export function primerasFilasDelInicio(cursos) {
+  return filasDeCursos(cursos.map(cursoPropio), { edutin: [] }).filter((f) => f.primera);
+}
+
+/**
+ * Los cursos, como datos, para que la aplicación dibuje las filas de una vez
+ * y no las deje en blanco mientras responde la API (useCursosDelInicio).
+ */
+export function datosDeCursosDelInicio(cursos) {
+  const datos = paraProfesionales(cursos).map((c) => ({
+    id: c.id, title: c.title, to: c.to, coverUrl: c.coverUrl, category: c.category, area: c.area, durationMinutes: c.durationMinutes, lessons: c.lessons,
+  }));
+  if (!datos.length) return '';
+  return `<script type="application/json" id="cursos-del-inicio">${JSON.stringify(datos).replaceAll('<', '\\u003c')}</script>`;
+}
+
+/** Las áreas que van primero en la lista de enlaces; las demás, de la más grande a la más chica. */
+const AREAS_PRIMERO = ['Calidad', 'Farmacología', 'Asuntos Regulatorios'];
+const turno = (area) => { const n = AREAS_PRIMERO.indexOf(area); return n < 0 ? AREAS_PRIMERO.length : n; };
+
+/** Cuerpo estático del inicio: encabezado, apertura, cursos y, debajo, los enlaces del sitio. */
 export function cuerpoDelInicio({ cursos = [], comunidades = [], articulosPacientes = [] }) {
   const porArea = new Map();
   for (const c of cursos) {
@@ -180,12 +220,13 @@ export function cuerpoDelInicio({ cursos = [], comunidades = [], articulosPacien
     porArea.get(area).push(c);
   }
   const bloquesDeCursos = [...porArea.entries()]
-    .sort((a, b) => b[1].length - a[1].length)
+    .sort((a, b) => (turno(a[0]) - turno(b[0])) || (b[1].length - a[1].length))
     .map(([area, cs]) => `<h3>Cursos de ${esc(area.toLowerCase())}</h3>${lista(cs.map((c) => [c.title, c.to]))}`)
     .join('');
+  const filas = primerasFilasDelInicio(paraProfesionales(cursos));
   // data-inicio: este <main> lleva las clases del diseño, no los estilos del
   // contenido estático (scripts/lib/contenido-estatico.mjs).
-  return `<div class="min-h-screen bg-white">${encabezadoDelInicio()}<main data-inicio><div class="pg">${carruselDelInicio()}
+  return `<div class="min-h-screen bg-white">${encabezadoDelInicio()}<main data-inicio><div class="pg">${aperturaDelInicio()}${filas.length ? `<section class="sec t cursos-1" id="cursos" data-sin-revelado=""><div class="wrap">${filas.map((f, i) => filaDelInicio(f, i === 0)).join('')}</div></section>` : ''}
 <div class="sec t"><div class="wrap enlaces-del-inicio">
 <p>Formación online para químicos farmacéuticos, regentes y auxiliares de farmacia: cursos con certificado verificable, en los que la primera unidad es gratis. Además, artículos de salud revisados por una química farmacéutica, vademécum, casos clínicos tipo parcial, exámenes de práctica y grupos de apoyo gratuitos para pacientes y cuidadores.</p>
 <nav aria-label="Secciones de Edvanta">${lista(SECCIONES)}</nav>

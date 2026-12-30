@@ -14,7 +14,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   CURSOS_PARA_EMPEZAR, EXPLORAR, EXPLORAR_MAS, FOOTER_COLUMNS, FOOTER_LEGAL, FOOTER_PRINCIPAL, PUBLICOS_NAV, contextoDe,
 } from '../config/navEdvanta';
-import { LAMINAS } from '../data/edvanta/heroInicio';
+import { APERTURA, LAMINAS } from '../data/edvanta/heroInicio';
 import { MUNDOS } from '../data/edvanta/seccionesInicio';
 import { ESCUELAS, cursoEnEscuela } from '../data/edvanta/escuelas';
 import { ESTADOS } from '../data/edvanta/estados';
@@ -46,6 +46,7 @@ describe('navegación', () => {
       ...CURSOS_PARA_EMPEZAR.map((l) => l.to),
       ...[...FOOTER_PRINCIPAL, ...FOOTER_COLUMNS].flatMap((c) => c.links.map((l) => l.to)),
       ...FOOTER_LEGAL.map((l) => l.to),
+      APERTURA.boton[1],
       ...LAMINAS.flatMap((l) => [...l.botones.map(([, to]) => to), l.ficha[3]]),
       ...MUNDOS.map((m) => m.to),
     ];
@@ -136,7 +137,7 @@ describe('profesionales y pacientes no se mezclan', () => {
   it('un curso de servicio farmacéutico aparece en Salud sin dejar Calidad', () => {
     const curso = { area: 'Calidad', category: 'Servicio farmacéutico' };
     const en = ESCUELAS.filter((e) => cursoEnEscuela(curso, e)).map((e) => e.slug);
-    expect(en).toEqual(['salud-y-farmacia-clinica', 'calidad-y-produccion-farmaceutica']);
+    expect(en).toEqual(['calidad-y-produccion-farmaceutica', 'salud-y-farmacia-clinica']);
   });
 });
 

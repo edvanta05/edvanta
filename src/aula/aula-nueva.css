@@ -509,9 +509,28 @@
 :where(.pa) .pt .pt-t b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font:800 clamp(19px,6.4cqw,40px)/1.1 Manrope,Inter,Arial,sans-serif;letter-spacing:-.035em;color:#10295a;text-wrap:balance}
 :where(.pa) .pt .pt-t .pt-p{color:#3d5370;font-weight:500}
 :where(.pa) .pt .pt-f{position:absolute;right:-6cqw;bottom:-12cqw;width:50cqw;height:50cqw;color:#1f666c;opacity:.11;stroke-width:1.1}
-/* Mi aula: aire parejo entre secciones y el «Ver los cursos» al centro. */
+/* Mi aula: aire parejo entre secciones. */
 :where(.pa) .mi-aula .cl{gap:44px}
-.pa .mi-aula .mas{display:flex;margin:24px auto 0}
+/* El catálogo por áreas: una fila que se desliza por cada una. */
+.pa .cat-aula{min-width:0}
+.pa .cat-aula>.h0 h2{font-size:clamp(25px,2.3vw,32px)}
+.pa .fda{min-width:0}
+.pa .fda+.fda{margin-top:30px}
+.pa .fda .h0{margin-bottom:8px;flex-wrap:nowrap}
+.pa .fda-a{display:flex;gap:8px;flex:none}
+.pa .fda-a button{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid #cecbe0;color:#152d60;transition:background .2s,color .2s}
+.pa .fda-a button:hover:not(:disabled){background:#152d60;color:#fff}
+.pa .fda-a button:disabled{opacity:.4;cursor:default}
+.pa .fda-a .i{width:19px;height:19px}
+.pa .fda-p{display:flex;gap:18px;margin:0 -6px;padding:6px 6px 18px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:6px;overscroll-behavior-x:contain;scrollbar-width:none}
+.pa .fda-p::-webkit-scrollbar{display:none}
+.pa .fda-p>.cd{flex:0 0 calc((100% - 36px)/3);min-width:0;scroll-snap-align:start}
+@media(max-width:1020px){.pa .fda-p>.cd{flex-basis:44vw}}
+@media(max-width:640px){
+  .pa .fda-a{display:none}
+  .pa .fda-p{gap:14px;margin:0 -5%;padding:4px 5% 14px;scroll-padding-left:5%}
+  .pa .fda-p>.cd{flex-basis:76vw}
+}
 :where(.pa) .ap .g3{gap:18px}
 :where(.pa) .ap .tl h3{font-size:18px}
 :where(.pa) .ap .tl>div{padding:18px 20px 20px}

@@ -108,16 +108,16 @@ describe('fuentes', () => {
 });
 
 describe('imagen de portada del inicio', () => {
-  it('se anuncia en el encabezado, sin bajar las dos versiones', async () => {
+  it('se anuncia en el encabezado, solo donde se ve', async () => {
     const { precargasDelInicio } = await import('../../scripts/lib/enlaces-del-inicio.mjs');
     const html = precargasDelInicio();
     expect(html).toContain('rel="preload" as="image"');
     expect(html).toContain('fetchpriority="high"');
-    expect(html).toContain('estudia-online-movil.webp');
+    expect(html).toContain('estudia-online.webp');
     expect(html).toContain('imagesrcset=');
-    // Un aviso para el celular y otro para lo demás: nunca los dos a la vez.
-    expect(html).toContain('media="(max-width: 560px)"');
-    expect(html).toContain('media="not all and (max-width: 560px)"');
+    // En el celular la apertura va sin foto: no se anuncia ninguna.
+    expect(html.match(/<link/g)).toHaveLength(1);
+    expect(html).toContain('media="not all and (max-width: 900px)"');
   });
 });
 

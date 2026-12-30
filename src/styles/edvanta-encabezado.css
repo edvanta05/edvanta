@@ -86,6 +86,62 @@
 /* En pantallas muy angostas los puntos ceden el espacio a los botones. */
 @media(max-width:384px){.pg .hs .ctl .dt{width:20px}}
 
+/* ── Apertura del inicio: título, una línea y un botón ───────────
+   Baja a propósito: los cursos se ven en la primera pantalla. */
+.pg .apt{position:relative;overflow:hidden;isolation:isolate;background:#f4f1fb}
+.pg .apt picture{display:contents}
+.pg .apt .ph{left:auto;right:0;width:46%;object-position:right 30%;pointer-events:none}
+.pg .apt .tx{width:min(62%,800px);padding:30px 0 32px}
+.pg .apt .h1{font-size:clamp(30px,2.85vw,41px)}
+.pg .apt .ld{margin-top:14px!important;max-width:36em}
+.pg .apt .act{margin-top:20px}
+@media(max-width:900px){
+  .pg .apt{display:block}
+  .pg .apt .ph{display:none}
+  .pg .apt .tx{width:100%;padding:24px 0 26px}
+}
+@media(max-width:640px){
+  .pg .apt .h1{font-size:31px}
+  .pg .apt .bt{width:100%}
+}
+
+/* ── Filas de cursos que se deslizan (FilasDeCursos.jsx) ──────── */
+.pg .sec.cursos-1{padding-top:34px}
+.pg .s2.cursos-1{padding-top:0}
+.pg .fdc+.fdc{margin-top:46px}
+.pg .fdc .hd{flex-direction:row;align-items:end;margin-bottom:14px}
+.pg .fdc .hd h2{font-size:clamp(23px,2.2vw,31px)}
+.pg .fdc .hd p{margin-top:4px;font-size:16.5px}
+.pg .fdc-a{display:flex;align-items:center;gap:8px;flex:none}
+.pg .fdc-a .lk{margin-right:10px;min-height:44px}
+.pg .fdc-a button{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid #cecbe0;color:#152d60;transition:background .2s,color .2s}
+.pg .fdc-a button:hover:not(:disabled){background:#152d60;color:#fff}
+.pg .fdc-a button:disabled{opacity:.4;cursor:default}
+.pg .fdc-a button .i{width:19px;height:19px}
+.pg .fdc-p{display:flex;gap:20px;margin:0 -6px;padding:6px 6px 18px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:6px;overscroll-behavior-x:contain;scrollbar-width:none}
+.pg .fdc-p::-webkit-scrollbar{display:none}
+.pg .fdc-p>.cd{flex:0 0 calc((100% - 60px)/4);min-width:0;scroll-snap-align:start}
+.pg .fdc-p>.cd>div{padding:16px 18px 18px}
+/* Tres renglones de título en todas: las filas miden lo mismo desde el HTML. */
+.pg .fdc-p h3{font-size:18px;line-height:1.25;min-height:3.75em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.pg .fdc-p .mt{margin:10px 0 12px!important;gap:4px 12px;font-size:14.5px;min-height:22px}
+.pg .fdc-p .cd.cargando>div{min-height:188px}
+.pg .ptx{position:relative;display:flex;align-items:center;width:100%;aspect-ratio:1.77;overflow:hidden;padding:0 9%;background:linear-gradient(120deg,var(--pt-a),var(--pt-b))}
+.pg .ptx>.i{position:absolute;right:-5%;bottom:-18%;width:46%;height:auto;color:#1f666c;opacity:.12;stroke-width:1.1}
+.pg .ptx>span{position:relative;max-width:92%}
+.pg .ptx small{display:block;margin-bottom:4px;font:600 14px/1.2 Manrope,Arial,sans-serif;color:#1f666c}
+.pg .ptx b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font:800 21px/1.12 Manrope,Arial,sans-serif;letter-spacing:-.035em;color:#10295a}
+@media(max-width:1020px){.pg .fdc-p>.cd{flex-basis:44vw}}
+@media(max-width:640px){
+  .pg .sec.cursos-1{padding-top:26px}
+  .pg .fdc+.fdc{margin-top:34px}
+  .pg .fdc-a button,.pg .fdc .hd p{display:none}
+  .pg .fdc .hd{align-items:center}
+  .pg .fdc-a .lk{margin-right:0}
+  .pg .fdc-p{gap:14px;margin:0 -5.6%;padding:4px 5.6% 14px;scroll-padding-left:5.6%}
+  .pg .fdc-p>.cd{flex-basis:72vw}
+}
+
 /* ── El inicio que trae el HTML, antes de la aplicación ─────── */
 .pg .enlaces-del-inicio h2{font-size:clamp(24px,2.2vw,32px);margin:34px 0 10px}
 .pg .enlaces-del-inicio h3{font-size:16px;margin:20px 0 8px;letter-spacing:-.02em}
