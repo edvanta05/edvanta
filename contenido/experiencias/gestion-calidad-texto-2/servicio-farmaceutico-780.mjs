@@ -170,8 +170,8 @@ export default {
       alt: 'El hospital y la droguería tienen procesos y dirección distintos, pero ambos deben tener sistema de gestión de la calidad.',
       origen: 'Decreto 780, capítulo del servicio farmacéutico',
       nodos: [
-        { titulo: 'El hospital de Ruth', efecto: 'Dependiente', texto: 'Prepara mezclas, distribuye en dosis unitaria, tiene comité y cumple habilitación [1].', tono: 'normal' },
-        { titulo: 'La droguería de Wílder', efecto: 'Independiente', texto: 'Recibe, almacena y dispensa. Informa sobre cinco temas [1].', tono: 'normal' },
+        { icono: 'Building2', titulo: 'El hospital de Ruth', efecto: 'Dependiente', texto: 'Prepara mezclas, distribuye en dosis unitaria, tiene comité y cumple habilitación [1].', tono: 'normal' },
+        { icono: 'Pill', titulo: 'La droguería de Wílder', efecto: 'Independiente', texto: 'Recibe, almacena y dispensa. Informa sobre cinco temas [1].', tono: 'normal' },
       ],
       resultado: 'Los dos deben tener un sistema de gestión de la calidad, del tamaño de lo que hacen.',
     },

@@ -133,8 +133,8 @@ export default {
       alt: 'La contaminación cruzada se frena con separación, limpieza y aire; la confusión, con despeje de línea, etiquetas y conciliación.',
       origen: 'Fabricar un medicamento',
       nodos: [
-        { titulo: 'Contaminación cruzada', efecto: 'Lleva algo que no debía', texto: 'Se frena con áreas separadas, limpieza comprobada, control del aire y cambio de ropa.', tono: 'alto' },
-        { titulo: 'Confusión', efecto: 'Está donde no debía', texto: 'Se frena con el despeje de línea, la identificación de cada recipiente y el conteo de etiquetas.', tono: 'alerta' },
+        { icono: 'Wind', titulo: 'Contaminación cruzada', efecto: 'Lleva algo que no debía', texto: 'Se frena con áreas separadas, limpieza comprobada, control del aire y cambio de ropa.', tono: 'alto' },
+        { icono: 'Shuffle', titulo: 'Confusión', efecto: 'Está donde no debía', texto: 'Se frena con el despeje de línea, la identificación de cada recipiente y el conteo de etiquetas.', tono: 'alerta' },
       ],
       resultado: 'Una buena práctica se entiende cuando sabes a cuál de los dos le cierra la puerta [1].',
     },

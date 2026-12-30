@@ -153,8 +153,8 @@ export default {
       origen: 'Solicitud de registro',
       nodos: [
         { dibujo: 'comprimido', titulo: 'Farmacéutica', efecto: '¿Está bien hecho?', texto: 'Fórmula, proceso, controles, estabilidad y capacidad del fabricante [1].', tono: 'bien' },
-        { titulo: 'Legal', efecto: '¿Quién responde?', texto: 'Titular, contratos de fabricación y derecho a la marca [1].', tono: 'normal' },
-        { titulo: 'Farmacológica', efecto: '¿Sirve y es seguro?', texto: 'Se agrega cuando el medicamento es nuevo [1].', tono: 'alerta' },
+        { icono: 'Scale', titulo: 'Legal', efecto: '¿Quién responde?', texto: 'Titular, contratos de fabricación y derecho a la marca [1].', tono: 'normal' },
+        { icono: 'Microscope', titulo: 'Farmacológica', efecto: '¿Sirve y es seguro?', texto: 'Se agrega cuando el medicamento es nuevo [1].', tono: 'alerta' },
       ],
       resultado: 'Con las evaluaciones completas, el INVIMA concede o niega el registro.',
     },

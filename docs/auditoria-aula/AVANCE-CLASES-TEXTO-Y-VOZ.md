@@ -293,3 +293,19 @@ Así estaban los videos de YouTube frente al objetivo de cada clase, según su t
 - **Sin comprobar:** las normas ISO 9000 y 9001 son de pago y no se leyeron completas.
 - Con la 328, la unidad 1 deja de usar YouTube. Las unidades 2 a 5 conservan sus videos hasta tener los propios.
 - La cita de lo que la OMS pide a los fabricantes (clase 4) apuntaba a otra fuente; se corrigió y se comprobó en la página de la OMS.
+
+## Gestión de Calidad Farmacéutica, unidad 2 (lista, 30-dic-2026)
+
+| Clase | Procedimiento, matriz y Excel | Láminas, audio y video |
+|---|---|---|
+| 1. Mapa de la regulación | Listo | 5:45 min |
+| 2. Decreto 677 de 1995 | Listo | 5:27 min |
+| 3. Cambios ante el INVIMA | Listo | 5:35 min |
+| 4. Resolución 1160 de 2016 | Listo | 5:44 min |
+| 5. Principios de las BPM | Listo | 5:32 min |
+| 6. Servicio farmacéutico | Listo | 5:52 min |
+| 7. Resolución 1403 de 2007 | Listo | 5:45 min |
+
+- Migraciones 329 (procedimientos, matrices, Excel, láminas y audio) y 330 (videos propios; los de YouTube quedan con borrado lógico).
+- Los siete audios se transcribieron y se compararon palabra por palabra con el guion. Los Excel se recalcularon y se compararon con cada caso.
+- **Sin comprobar:** el PDF de la Resolución 1160 no se pudo volver a bajar el 30-dic-2026 (el sitio del Ministerio respondió 429). Falta la lectura del asesor legal.
