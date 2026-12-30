@@ -418,6 +418,12 @@
 :where(.pa.campus) .tbi{display:inline-flex;align-items:center;gap:7px;max-width:260px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:7px 13px;border-radius:30px;background:#eaf1fb;font-weight:700;font-size:14px;color:#152d60}
 :where(.pa.campus) .tbi .i{width:17px;height:17px;flex:none;color:#1f666c}
 :where(.pa.campus) .hi em{color:#1f666c}
+/* La marca de la empresa (src/data/marcasDeEmpresa.js) sobre blanco. */
+:where(.pa.campus) .sdi img{width:150px;height:auto}
+:where(.pa.campus) .tbi-m{background:none;padding:0}
+:where(.pa.campus) .tbi-m img{width:128px;height:auto}
+:where(.pa) .hi-m{display:none;width:180px;height:auto;margin:0 0 16px}
+@media(max-width:700px){:where(.pa) .hi-m{display:block}}
 @media(max-width:700px){:where(.pa.campus) .tbi{display:none}}
 @media(prefers-reduced-motion:reduce){:where(.pa) .sd{transition:none}}
 :where(.pa) .sdt{display:flex;align-items:center;justify-content:space-between;gap:12px}

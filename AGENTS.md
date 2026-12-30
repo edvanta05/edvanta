@@ -266,6 +266,8 @@ Backend:
 - La apertura y las primeras cinco tarjetas de cada fila van escritas en el HTML (`scripts/lib/enlaces-del-inicio.mjs`), iguales a las de React; `inicio-nuevo.test.jsx` las compara. Los cursos van también como datos en `#cursos-del-inicio`.
 - Mi aula, para quien aún no tiene cursos, muestra el catálogo entero por áreas apenas entra.
 - Un curso sin portada sale con una de texto, al final de su fila.
+- La migración 329 puso portada a 23 cursos que no tenían: Calidad, Regulatorios, Marketing y los nueve para visitadores médicos. Pedido de Karla: todas mujeres; las cinco de Marketing rubias; las de visitadores, castañas claras o de cabello negro, unas con bata de laboratorio. Las fotos se generaron en Higgsfield **sin texto**; el icono y el título se montan aparte (Figtree 750, azul `#0f2453`, icono `#127c80`, texto desde x = 780 en un lienzo de 1440×810). El texto no puede empezar antes de x ≈ 770 ni tocar a la persona: `heroes-de-portadas.py` no lo borraría. Siguen sin portada los nueve cursos para pacientes («Mi Tratamiento»).
+- Marca de la empresa en su campus: `src/data/marcasDeEmpresa.js` (logo en menú, barra y saludo; portada de «Capacitación empresarial» para sus cursos privados sin portada). Hoy solo Pharmarket. El logo es el oficial, sin adornos de temporada, y la imagen no nombra productos: el repositorio y `/img` son públicos.
 
 ## Portadas de curso en el héroe (27-dic-2026)
 
