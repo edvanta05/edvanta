@@ -14,7 +14,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   CURSOS_PARA_EMPEZAR, EXPLORAR, EXPLORAR_MAS, FOOTER_COLUMNS, FOOTER_LEGAL, FOOTER_PRINCIPAL, PUBLICOS_NAV, contextoDe,
 } from '../config/navEdvanta';
-import { APERTURA, LAMINAS } from '../data/edvanta/heroInicio';
+import { PORTADA } from '../data/edvanta/heroInicio';
 import { MUNDOS } from '../data/edvanta/seccionesInicio';
 import { ESCUELAS, cursoEnEscuela } from '../data/edvanta/escuelas';
 import { ESTADOS } from '../data/edvanta/estados';
@@ -39,15 +39,14 @@ describe('navegación', () => {
   const rutas = rutasDeLaApp();
   const existe = (to) => rutas.some((r) => r.test(to.split(/[?#]/)[0]));
 
-  it('cada enlace del encabezado, del pie y del carrusel lleva a una ruta que existe', () => {
+  it('cada enlace del encabezado, del pie y de la portada lleva a una ruta que existe', () => {
     const enlaces = [
       ...[...EXPLORAR, ...EXPLORAR_MAS].flatMap((g) => g.items.map((i) => i.to)),
       ...PUBLICOS_NAV.map((l) => l.to),
       ...CURSOS_PARA_EMPEZAR.map((l) => l.to),
       ...[...FOOTER_PRINCIPAL, ...FOOTER_COLUMNS].flatMap((c) => c.links.map((l) => l.to)),
       ...FOOTER_LEGAL.map((l) => l.to),
-      APERTURA.boton[1],
-      ...LAMINAS.flatMap((l) => [...l.botones.map(([, to]) => to), l.ficha[3]]),
+      PORTADA.boton[1],
       ...MUNDOS.map((m) => m.to),
     ];
     const rotos = enlaces.filter((to) => !existe(to));

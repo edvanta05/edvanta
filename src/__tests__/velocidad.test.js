@@ -115,9 +115,10 @@ describe('imagen de portada del inicio', () => {
     expect(html).toContain('fetchpriority="high"');
     expect(html).toContain('estudia-online.webp');
     expect(html).toContain('imagesrcset=');
-    // En el celular la apertura va sin foto: no se anuncia ninguna.
-    expect(html.match(/<link/g)).toHaveLength(1);
-    expect(html).toContain('media="not all and (max-width: 900px)"');
+    // El celular pide su recorte y no la de escritorio.
+    expect(html.match(/<link/g)).toHaveLength(2);
+    expect(html).toContain('estudia-online-movil.webp" media="(max-width: 560px)"');
+    expect(html).toContain('media="not all and (max-width: 560px)"');
   });
 });
 

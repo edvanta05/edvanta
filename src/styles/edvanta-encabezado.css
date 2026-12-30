@@ -59,22 +59,14 @@
   .pg.pie .ft a{padding:8px 0}
 }
 
-/* ── Carrusel del inicio ────────────────────────────────────── */
+/* ── Portada del inicio (Hero.jsx) ──────────────────────────── */
 :where(.pg) .hs picture{display:contents}
 .pg .hs .ph{pointer-events:none}
 @media(max-width:900px){
-  /* Todas las láminas ocupan la misma celda: miden igual y la página no
-     salta cuando cambian (CLS 0). */
   .pg .hs{display:grid}
-  .pg .hs .sl{display:flex!important;grid-area:1/1;min-width:0}
   .pg .hs .ha{width:100%;height:auto;justify-content:flex-end}
   .pg .hs .ha .wrap{flex:1;justify-content:flex-start}
   .pg .hs .ph{flex:none}
-}
-@media(max-width:640px){
-  .pg .hs .ctl .dt{width:24px}
-  .pg .hs .ctl .dt.on{width:36px}
-  .pg .hs .ctl .dt.on:before{width:26px}
 }
 /* Computadores angostos: el texto alcanza la foto. Un velo del color de la
    lámina lo mantiene legible. */
@@ -83,26 +75,16 @@
   .pg .hs .ha.m::after{background:linear-gradient(90deg,#e9f6f5 34%,#e9f6f5d9 44%,#e9f6f500 58%)}
   .pg .hs .tx{width:44%;isolation:isolate}
 }
-/* En pantallas muy angostas los puntos ceden el espacio a los botones. */
-@media(max-width:384px){.pg .hs .ctl .dt{width:20px}}
-
-/* ── Apertura del inicio: título, una línea y un botón ───────────
-   Baja a propósito: los cursos se ven en la primera pantalla. */
-.pg .apt{position:relative;overflow:hidden;isolation:isolate;background:#f4f1fb}
-.pg .apt picture{display:contents}
-.pg .apt .ph{left:auto;right:0;width:46%;object-position:right 30%;pointer-events:none}
-.pg .apt .tx{width:min(62%,800px);padding:30px 0 32px}
-.pg .apt .h1{font-size:clamp(30px,2.85vw,41px)}
-.pg .apt .ld{margin-top:14px!important;max-width:36em}
-.pg .apt .act{margin-top:20px}
-@media(max-width:900px){
-  .pg .apt{display:block}
-  .pg .apt .ph{display:none}
-  .pg .apt .tx{width:100%;padding:24px 0 26px}
-}
+/* El trazo cruza el título por la mitad: más aire entre renglones. */
+.pg .hs.una .h1{line-height:1.16}
+@media(min-width:641px){.pg .hs.una .ha .wrap{padding-bottom:40px}}
+/* Va aquí y no en la hoja del inicio, que llega con la aplicación: así la
+   portada mide lo mismo desde el primer pintado. */
 @media(max-width:640px){
-  .pg .apt .h1{font-size:31px}
-  .pg .apt .bt{width:100%}
+  .pg .hs.una .ha .wrap{padding:26px 0 28px}
+  .pg .hs.una .ld{margin-top:16px!important}
+  .pg .hs.una .act{margin-top:24px}
+  .pg .hs.una .bt{flex:1 1 100%}
 }
 
 /* ── Filas de cursos que se deslizan (FilasDeCursos.jsx) ──────── */

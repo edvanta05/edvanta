@@ -918,7 +918,7 @@ try {
   console.warn(`Inicio: no se pudo leer la API de cursos (${e.message}); va sin la lista de cursos.`);
 }
 const cuerpoInicio = cuerpoDelInicio({ cursos: cursosDelInicio, comunidades: COMUNIDADES, articulosPacientes });
-// La foto de la apertura se anuncia en el encabezado: es el elemento que
+// La foto de la portada se anuncia en el encabezado: es el elemento que
 // Google cronometra y así su descarga arranca antes. Los cursos van también
 // como datos, al final, para que la aplicación dibuje las filas de una vez.
 const inicioHtml = conContenidoEstatico(plantilla, cuerpoInicio)
