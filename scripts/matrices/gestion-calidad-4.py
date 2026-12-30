@@ -246,7 +246,7 @@ def metricas():
         dato(ws, F1, 'Avisar si se multiplica por', 1.5 if e else '', '0.0')
         t = z + 1
         cambio = f'MAX(H{a}:H{z})'
-        b.dictamen(ws, F1 + 2, 'Lo que la gerencia debe oír', f'=IF(COUNT(H{a}:H{z})=0,"Escribe quejas y unidades de los dos períodos.",IF({cambio}>=IF($B${F1}="",1.5,$B${F1}),"INVESTIGAR YA: "&INDEX(A{a}:A{z},MATCH({cambio},H{a}:H{z},0))&" se multiplicó por "&TEXT({cambio},"0.0")&". El total "&IF(G{t}<F{t},"baja","sube")&" de "&TEXT(F{t},"0")&" a "&TEXT(G{t},"0")&" por millón.","SIN SALTOS por producto. Lee igual los casos."))', 9, 'INVESTIGAR', 'SIN SALTOS')
+        b.dictamen(ws, F1 + 2, 'Lo que la gerencia debe oír', f'=IF(COUNT(H{a}:H{z})=0,"Escribe quejas y unidades de los dos períodos.",IF({cambio}>=IF($B${F1}="",1.5,$B${F1}),"INVESTIGAR YA: "&INDEX(A{a}:A{z},MATCH({cambio},H{a}:H{z},0))&" se multiplicó por "&ROUND({cambio},1)&". El total "&IF(G{t}<F{t},"baja","sube")&" de "&TEXT(F{t},"0")&" a "&TEXT(G{t},"0")&" por millón.","SIN SALTOS por producto. Lee igual los casos."))', 9, 'INVESTIGAR', 'SIN SALTOS')
         tasa = lambda q, u: lambda f: f'=IF(OR({q}{f}="",{u}{f}="",{u}{f}=0),"",{q}{f}/{u}{f}*1000000)'
         fs = {6: tasa('B', 'C'), 7: tasa('D', 'E'), 8: lambda f: f'=IF(OR(F{f}="",G{f}=""),"",IF(F{f}=0,"",G{f}/F{f}))',
               9: lambda f: f'=IF(A{f}="","",IF(OR(F{f}="",G{f}=""),"Faltan datos",IF(AND(F{f}=0,G{f}>0),"NUEVA: antes no había quejas",IF(H{f}="","Sin quejas",IF(H{f}>=IF($B${F1}="",1.5,$B${F1}),"INVESTIGAR YA",IF(H{f}>1,"Sube: leer los casos","Baja")))&IF(AND(D{f}<12,H{f}<>""),". Son pocas: da el conteo",""))))'}
