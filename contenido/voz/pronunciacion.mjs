@@ -227,6 +227,14 @@ export const REGLAS = [
   [/\bDILI\b/g, 'dili'],
   [/\bRUCAM\b/g, 'rúcam'],
   [/\bRECAM\b/g, 'récam'],
+  // Servicio al cliente.
+  [/\bFerney\b/g, 'Férnei'],
+  [/\bNPS\b/g, 'ene pe ese'],
+  [/\bCSAT\b/g, 'ce sat'],
+  [/\bPQRS\b/g, 'pe cu erre ese'],
+  [/\bLAST\b/g, 'last'],
+  [/\bBLAST\b/g, 'blast'],
+  [/\bPHVA\b/g, 'pe hache uve a'],
   // Signos que no se leen. Tras una cita que ya cierra con «?» o «!» sobra el punto.
   [/([?!…])»\./g, '$1'],
   [/[«»“”"]/g, ''],

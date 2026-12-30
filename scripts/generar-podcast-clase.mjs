@@ -42,7 +42,7 @@ export const huellaDePodcast = (podcast, voces) => sha([MODELO, PARECIDO, voces,
 
 /** Transcripción de cada parte, línea por línea: lo que se oye, escrito como en la clase. */
 export const transcripcion = (podcast) => Object.fromEntries(podcast.partes.map((p) => [
-  p.id, p.lineas.map((l) => `${l.voz === 'doctora' ? 'Doctora: ' : ''}${sinIntencion(l.texto)}`),
+  p.id, p.lineas.map((l) => `${l.quien || l.voz === 'doctora' ? `${l.quien || 'Doctora'}: ` : ''}${sinIntencion(l.texto)}`),
 ]));
 
 /** Errores que se pueden ver sin oír: partes que no existen, sin contar o siglas sin regla. */

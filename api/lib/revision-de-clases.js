@@ -55,6 +55,8 @@ export const REESCRITOS_SIN_REVISAR = new Map([
   ['curso-de-visita-medica-y-comunicacion-basada-en-evidencia', '2026-12-23'],
   ['curso-de-marketing-digital-farmaceutico', '2026-12-23'],
   ['curso-de-marketing-en-droguerias-y-farmacias', '2026-12-23'],
+  // Texto, láminas, audio y actividades del 30-dic-2026: Karla todavía no lo ha leído.
+  ['curso-de-servicio-al-cliente', '2026-12-30'],
 ]);
 
 /** Revisiones de Karla posteriores: slug del curso → fecha (AAAA-MM-DD). */

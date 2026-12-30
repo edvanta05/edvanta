@@ -5,24 +5,29 @@ import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
 import { leerExperiencia } from '../lib/experiencia.js';
 import { huellaDeLectura, huellaDePodcast, revisarPodcast, sinIntencion, transcripcion } from '../../scripts/generar-podcast-clase.mjs';
-import { CLASES } from '../../contenido/experiencias/liraglutida-visita-1/index.mjs';
-import { PODCAST, VOCES } from '../../contenido/voz/podcast/liraglutida-visita-1.mjs';
 
 const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
-const AUDIO = JSON.parse(readFileSync(path.join(raiz, 'contenido/experiencias/liraglutida-visita-1/audio.json'), 'utf8'));
-const casos = Object.entries(PODCAST).map(([titulo, podcast]) => {
-  const { titulo: _, unidad, ...exp } = CLASES.find((c) => c.titulo === titulo);
-  return [titulo, podcast, exp];
-});
+const PAQUETES = ['liraglutida-visita-1', 'servicio-al-cliente'];
+const AUDIO = {};
+const casos = [];
+for (const paquete of PAQUETES) {
+  const { CLASES } = await import(`../../contenido/experiencias/${paquete}/index.mjs`);
+  const { PODCAST, VOCES } = await import(`../../contenido/voz/podcast/${paquete}.mjs`);
+  Object.assign(AUDIO, JSON.parse(readFileSync(path.join(raiz, `contenido/experiencias/${paquete}/audio.json`), 'utf8')));
+  for (const [titulo, podcast] of Object.entries(PODCAST)) {
+    const { titulo: _, unidad, ...exp } = CLASES.find((c) => c.titulo === titulo);
+    casos.push([titulo, podcast, exp, VOCES]);
+  }
+}
 
 describe('el podcast de la clase', () => {
-  it.each(casos)('cuenta todas las partes y se revisó con el texto vigente: %s', (titulo, podcast, exp) => {
+  it.each(casos)('cuenta todas las partes y se revisó con el texto vigente: %s', (titulo, podcast, exp, VOCES) => {
     const d = leerExperiencia(exp);
     expect(revisarPodcast(podcast, VOCES, d)).toEqual([]);
     expect(podcast.lectura).toBe(huellaDeLectura(titulo, d));
   });
 
-  it.each(casos)('el archivo publicado es el de este guion: %s', (titulo, podcast) => {
+  it.each(casos)('el archivo publicado es el de este guion: %s', (titulo, podcast, _exp, VOCES) => {
     const a = AUDIO[titulo];
     expect(a.huella).toBe(huellaDePodcast(podcast, VOCES));
     expect(a.textos).toEqual(transcripcion(podcast));
@@ -37,6 +42,14 @@ describe('el podcast de la clase', () => {
     const dicho = Object.values(transcripcion(podcast)).flat().join(' ');
     const cifras = [...new Set(dicho.match(/\d+(?:,\d+)?/g))];
     expect(cifras.filter((c) => !lectura.includes(c))).toEqual([]);
+  });
+
+  it.each(casos.filter(([, , exp]) => exp.presentaciones?.[0].estilo === 'lamina'))('cada lámina entra con su parte del audio: %s', (titulo, podcast, exp) => {
+    const laminas = exp.presentaciones[0].diapositivas.map((d) => d.voz);
+    expect(laminas).toEqual(podcast.partes.map((p) => p.id));
+    // Una clase contada dura de tres a siete minutos.
+    expect(AUDIO[titulo].segundos).toBeGreaterThan(180);
+    expect(AUDIO[titulo].segundos).toBeLessThan(420);
   });
 
   it('la transcripción no muestra las indicaciones de tono', () => {

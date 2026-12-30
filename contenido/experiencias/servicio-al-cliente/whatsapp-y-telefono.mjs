@@ -162,7 +162,7 @@ export default {
       { titulo: 'Repite la consulta bien', accion: 'Escribe en el grupo: «¿Hay losartán de 50 miligramos?».', porque: 'Con el producto bastaba desde el comienzo.' },
       { titulo: 'Cambia la rutina', accion: 'Sacan del grupo a quien ya no trabaja allí, activan la plantilla de autorización y revisan la galería cada noche.', porque: 'El error enseñó dónde estaba el hueco.' },
     ],
-    conclusion: 'El problema empezó al pulsar «reenviar». La consulta necesitaba cuatro palabras y Leidy compartió una historia clínica pequeña.',
+    conclusion: 'El problema empezó al pulsar «reenviar». La consulta necesitaba cinco palabras y Leidy compartió una historia clínica pequeña.',
   },
   practica: {
     titulo: 'El mensaje de las diez y media',

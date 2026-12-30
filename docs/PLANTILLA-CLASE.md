@@ -109,3 +109,14 @@ En vez de la lectura en voz alta, una clase puede tener su versión contada: gui
 4. Generar la migración del paquete con un número nuevo en `index.mjs`.
 
 Voces: Andrea (Medellín) conduce; Laura es la doctora. Música en `contenido/voz/pistas/`, sirve para las demás clases. Empezar una línea con `[clearly]` hace carraspear a la voz, y `[softly]` o `[quietly]` la ponen a susurrar: usarlas poco. Si la lectura cambia, el podcast no se publica hasta releer el guion y poner la huella nueva.
+
+### Láminas ilustradas
+
+La clase en 8 o 9 hojas de medio minuto, que se pasan como diapositivas, siguen el audio y se imprimen. Modelo: `contenido/experiencias/servicio-al-cliente/laminas.mjs`.
+
+- Van en `presentaciones` con `estilo: 'lamina'`. Cada lámina lleva `titulo` con lo importante entre `**`, y una sola pieza grande: `ilustracion` con `etiquetas`, `imagen` real con su crédito, `mapa`, `figura`, `compara` o `pasos`.
+- Una etiqueta es un punto del dibujo en porcentaje (`x`, `y`), un `titulo`, un `texto` corto y, si hace falta, `lado` y `color` (0 turquesa, 1 ámbar, 2 rojo, 3 violeta, 4 azul).
+- Solo datos que ya estén en la lectura. Las citas van en `fuentes`, no en el texto.
+- Los dibujos hechos con IA no llevan texto adentro y salen rotulados «Ilustración creada con IA para Edvanta». Van en `public/img/clases/laminas/`.
+- **Con audio:** `voz` es la parte de la clase con la que entra la lámina. En el podcast, una lámina es una parte. Así la hoja cambia cuando la voz cambia de tema.
+- **Para imprimir o vender:** `node scripts/generar-laminas-pdf.mjs <paquete> <salida.pdf> --dibujos <carpeta con los originales>`. Ese PDF no se guarda en el repositorio ni en `public/`, porque el repositorio es público.

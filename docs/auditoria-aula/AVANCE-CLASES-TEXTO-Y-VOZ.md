@@ -240,3 +240,36 @@ Interacciones de amiodarona: bajar la digoxina a la mitad sale de una revisión 
 - **Cuenta de Alto Costo:** las cifras de 2025 salen de su nota pública del 24-ago-2026. El libro completo pide registro y no se abrió.
 - **Triple combinación:** el metaanálisis de 2025 tiene certeza baja; la clase lo dice. Remitir el mismo día con potasio de 5,7 y creatinina que sube 43 % es criterio de la clase.
 - **Errata de una fuente:** la tabla 3 de Awdishu 2025 invierte las unidades de la RAC; se usan las correctas (30 y 300 mg/g).
+
+## Servicio al Cliente y Comunicación con el Paciente (30-dic-2026, sin publicar)
+
+| Clase | Control | Láminas | Audio | Lectura de Karla |
+|---|---|---|---|---|
+| Qué es el servicio al cliente en farmacia | Pasa | 9 | 4:22 | Pendiente |
+| Protocolo de atención al cliente en droguería | Pasa | 9 | 4:16 | Pendiente |
+| Comunicación con el paciente | Pasa | 9 | 4:11 | Pendiente |
+| Información de medicamentos en el mostrador | Pasa | 8 | 4:12 | Pendiente |
+| Manejo de clientes difíciles y quejas | Pasa | 9 | 4:19 | Pendiente |
+| Cómo calmar a un cliente agresivo | Pasa | 8 | 4:17 | Pendiente |
+| Atención al cliente por WhatsApp y teléfono | Pasa | 8 | 3:43 | Pendiente |
+| Cómo medir la satisfacción del cliente | Pasa | 8 | 3:57 | Pendiente |
+
+Curso completo: 8 de 8 clases (migración 322) y las cuatro actividades con paso a paso, caso, videos por enlace y PDF (migración 323). Agregado a `REESCRITOS_SIN_REVISAR`.
+
+- **Audio:** formato podcast con Andrea; Laura hace los personajes. Los guiones se compararon con una transcripción automática de cada archivo; falta que una persona los oiga completos.
+- **Cuaderno de práctica:** `public/descargas/cuaderno-servicio-al-cliente.pdf`, 18 hojas en blanco para las actividades (`scripts/generar-cuaderno-servicio-al-cliente.mjs`).
+- **Sin comprobar:** no se pudo abrir el Decreto 4366 de 2006 y no se cita. No hay cifras de agresiones en droguerías de Colombia ni estudios de LAST en droguerías; las clases lo dicen.
+- **Para el asesor legal:** plazos de respuesta de una queja en un establecimiento privado y el texto de autorización de datos por WhatsApp.
+
+Videos de YouTube frente al objetivo de cada clase. Se revisaron título, canal y descripción; no se pudo ver el video completo ni sus subtítulos. Ninguno se borró.
+
+| Clase | Video | Dictamen |
+|---|---|---|
+| 1 | `GSZWDcMjg6E` | Encaja; falta verlo completo |
+| 2 | `M0WqQBa3sRI` | Parcial: atención general, sin fórmula ni verificación |
+| 3 | `WszqqHEuZg8` | Cumple: enseñar de vuelta |
+| 4 | `3Y4vKUC3ejQ` | Débil: entorno hospitalario, no el mostrador |
+| 5 | `_gwKLHUouXo` | No cumple: comercio en línea, sin LAST en salud |
+| 6 | `LO2fl6oNbPk` | Parcial: conflicto en general, sin plan de seguridad |
+| 7 | `bHpo2JsNHnI` | Parcial: mercadeo, sin datos de salud |
+| 8 | `s_2FavJOX5E` | Parcial: solo CSAT, comercial |

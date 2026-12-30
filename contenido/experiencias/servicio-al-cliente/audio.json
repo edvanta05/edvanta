@@ -1,0 +1,1421 @@
+{
+ "Qué es el servicio al cliente en farmacia: de la venta a la experiencia del paciente": {
+  "tipo": "podcast",
+  "url": "/audio/clases/servicio-al-cliente/que-es-el-servicio-al-cliente-en-farmacia-podcast-a7065222.mp3",
+  "segundos": 262.3,
+  "voz": "Laura y Andrea",
+  "modelo": "eleven_v4",
+  "caracteres": 3904,
+  "huella": "a7065222541d663d",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    37.3,
+    "s1.1"
+   ],
+   [
+    37.3,
+    "s1.2"
+   ],
+   [
+    37.3,
+    "s1.3"
+   ],
+   [
+    37.3,
+    "f0"
+   ],
+   [
+    37.3,
+    "s1.0"
+   ],
+   [
+    68,
+    "s2.1"
+   ],
+   [
+    68,
+    "s2.2"
+   ],
+   [
+    68,
+    "s2.3"
+   ],
+   [
+    68,
+    "f1"
+   ],
+   [
+    68,
+    "s2.0"
+   ],
+   [
+    99.9,
+    "s3.0"
+   ],
+   [
+    133,
+    "s3.2"
+   ],
+   [
+    133,
+    "s3.1"
+   ],
+   [
+    157.3,
+    "i1"
+   ],
+   [
+    157.3,
+    "f2"
+   ],
+   [
+    157.3,
+    "s3.3"
+   ],
+   [
+    178.8,
+    "s4.1"
+   ],
+   [
+    178.8,
+    "s4.2"
+   ],
+   [
+    178.8,
+    "s4.3"
+   ],
+   [
+    178.8,
+    "f3"
+   ],
+   [
+    178.8,
+    "s4.0"
+   ],
+   [
+    207.5,
+    "s5.1"
+   ],
+   [
+    207.5,
+    "s5.2"
+   ],
+   [
+    207.5,
+    "s5.3"
+   ],
+   [
+    207.5,
+    "f4"
+   ],
+   [
+    207.5,
+    "s5.0"
+   ],
+   [
+    231,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Nohemí: Señorita… ¿esta sí es la misma caja?",
+    "Eso quería preguntar Nohemí. Y no lo preguntó. Hola, soy Andrea, y esta es la primera clase del curso de servicio al cliente, de Edvanta.",
+    "Nohemí compró cuatro años el losartán de su papá en la misma droguería. Un martes esperó veinte minutos. Nadie la saludó. Le entregaron la bolsa sin una palabra, y con una caja distinta. Hoy camina seis cuadras más… y paga lo mismo. ¿En qué momento exacto la perdieron?"
+   ],
+   "s1.0": [
+    "Empecemos por una diferencia. Vender es cobrar y entregar la bolsa. Dispensar es otra cosa: es entregar el medicamento y explicar cómo se usa bien. Eso no lo digo yo, lo dice la norma colombiana. Si faltó la información, hubo entrega, pero no hubo dispensación. Y hay un límite: vos no recomendás medicamentos, ni inducís a cambiar lo que la persona pidió. Entonces, ¿con qué te destacás? Con el saludo, la escucha y una explicación clara. Es bastante."
+   ],
+   "s2.0": [
+    "¿Y eso de verdad cambia algo? Una revisión juntó 55 estudios de hospitales y centros de atención primaria. La mejor experiencia del paciente suele ir de la mano con más seguridad y mayor cumplimiento del tratamiento. Ojo: es una asociación. No quiere decir que el buen trato cure. Ahora pensá en Nohemí con otro final. La auxiliar levanta la vista y le dice:",
+    "Auxiliar: El losartán cambió de caja. Es el mismo medicamento y la misma dosis.",
+    "Una frase. Y una duda menos en esa casa."
+   ],
+   "s3.0": [
+    "Para arreglar un servicio, primero hay que verlo completo. Coge una hoja y hacé cuatro filas. Arriba, lo que hace el cliente: llega, espera, recibe, sale. En la segunda, lo que él ve de tu equipo. En la tercera, lo que ustedes hacen y él no ve, como buscar en la estantería. Y abajo, los apoyos: el sistema, el inventario, el proveedor. Eso se llama plano del servicio. Y sirve para no discutir de memoria: ya nadie dice «aquí atendemos mal». Señalan la casilla."
+   ],
+   "s3.1": [
+    "Entre la segunda y la tercera fila hay una línea imaginaria: la línea de visibilidad. Imaginate la escena. Una clienta espera. Atrás, dos personas conversan. Una de ellas está llamando al proveedor, precisamente por ella. ¿Pero la clienta lo sabe? No. Ella solo ve que nadie la atiende. Contáselo. Lo que cruza esa línea se vuelve experiencia."
+   ],
+   "s3.3": [
+    "Y el recorrido no empieza en la puerta. Empieza cuando alguien llama a preguntar si hay. Después llega, espera, recibe la bolsa… y termina de noche, en la casa, con la caja en la mano y una pregunta: ¿cuántas eran? Agregale esos dos extremos a tu plano. Ahí se esconden los problemas que el mostrador nunca ve."
+   ],
+   "s4.0": [
+    "Ya tenés el plano. ¿Qué arreglás primero? Hacete tres preguntas por casilla. ¿Cuántas personas pasan por ahí al día? ¿Qué tan grave es que salga mal? ¿Y puedo cambiarlo sin pedir permiso? En la droguería de Nohemí, la llegada sin saludo pasa siempre, pero es menos grave. La entrega sin explicación pasa siempre y puede hacer daño. Esa gana. Si dudás, primero la dosis y después el saludo. Un mal saludo no intoxica a nadie."
+   ],
+   "s5.0": [
+    "Ahora escribí el cambio en una sola línea, con cuatro datos: qué se hace, quién lo hace, desde cuándo y cómo se comprueba. «Atender mejor» no sirve, porque nadie sabe si se cumplió. Esto sí: «Saludar y dar el tiempo de espera en cuanto la persona llega». Probalo una semana. Si funcionó, se vuelve regla del equipo. Y si no, cambiás una sola cosa y probás otra vez."
+   ],
+   "resumen": [
+    "Entonces, ¿cuándo perdieron a Nohemí? En la entrega muda: una caja de otro color y ninguna explicación. Corregirlo costaba tres frases: qué es, cómo se toma y si cambió la caja. Tu reto de hoy: trazá las cuatro filas de una visita y marcá en rojo un solo momento. Uno. Nos oímos en la próxima, con dos señoras que se apellidan igual."
+   ]
+  }
+ },
+ "Protocolo de atención al cliente en droguería: momentos de verdad paso a paso": {
+  "tipo": "podcast",
+  "url": "/audio/clases/servicio-al-cliente/protocolo-de-atencion-al-cliente-en-drogueria-podcast-1709b1f6.mp3",
+  "segundos": 255.9,
+  "voz": "Laura y Andrea",
+  "modelo": "eleven_v4",
+  "caracteres": 3757,
+  "huella": "1709b1f61b16df1b",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    37.1,
+    "s1.1"
+   ],
+   [
+    37.1,
+    "s1.2"
+   ],
+   [
+    37.1,
+    "s1.3"
+   ],
+   [
+    37.1,
+    "f0"
+   ],
+   [
+    37.1,
+    "s1.0"
+   ],
+   [
+    63.8,
+    "s2.1"
+   ],
+   [
+    63.8,
+    "s2.2"
+   ],
+   [
+    63.8,
+    "s2.3"
+   ],
+   [
+    63.8,
+    "s2.0"
+   ],
+   [
+    90.7,
+    "s3.0"
+   ],
+   [
+    117,
+    "s3.2"
+   ],
+   [
+    117,
+    "s3.3"
+   ],
+   [
+    117,
+    "i1"
+   ],
+   [
+    117,
+    "f1"
+   ],
+   [
+    117,
+    "f2"
+   ],
+   [
+    117,
+    "s3.1"
+   ],
+   [
+    144.5,
+    "s4.1"
+   ],
+   [
+    144.5,
+    "s4.2"
+   ],
+   [
+    144.5,
+    "s4.3"
+   ],
+   [
+    144.5,
+    "f4"
+   ],
+   [
+    144.5,
+    "s4.0"
+   ],
+   [
+    176.4,
+    "s5.1"
+   ],
+   [
+    176.4,
+    "s5.0"
+   ],
+   [
+    199.7,
+    "s5.3"
+   ],
+   [
+    199.7,
+    "f3"
+   ],
+   [
+    199.7,
+    "s5.2"
+   ],
+   [
+    223.1,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Señora Rodríguez: Perdón… yo también soy Rodríguez. ¿Y mi amlodipino?",
+    "Ya se lo llevó otra. Bienvenida, bienvenido a la segunda clase: el protocolo de atención, paso a paso.",
+    "Lunes, seis de la tarde, once personas en la fila. Edilberto grita: «¡Rodríguez, su medicina para la presión!». Una señora levanta la mano, paga y sale. Diez minutos después aparece la otra. El suyo era de 5 miligramos… y en el mostrador solo queda el de 10. ¿En cuál paso se rompió la atención?"
+   ],
+   "s1.0": [
+    "Un protocolo no es un cartel en la pared. Es la respuesta a una pregunta: ¿qué hacemos siempre, aunque haya once personas esperando? Si depende de quién esté de turno, no hay protocolo. Hay suerte. Y no hay que inventarlo: la norma ya pide recibir, entregar, informar y registrar. Nosotros le sumamos el trato. ¿Se demora? Una fórmula de una caja cabe en tres o cuatro minutos. Lo que alarga la fila son las vueltas."
+   ],
+   "s2.0": [
+    "Paso uno: levantá la vista, saludá y decí cuánto falta. Cinco segundos. Paso dos: saber a quién atendés. Pedí dos datos, y que los diga la persona:",
+    "Auxiliar: ¿Me dice su nombre completo y su número de documento?",
+    "Nunca preguntés «¿usted es María Rodríguez?», porque alguien distraído te dice que sí. Y fijate en lo otro que hizo Edilberto: gritó para qué era el medicamento. Eso no se cuenta en la fila."
+   ],
+   "s3.0": [
+    "Paso tres: leé toda la fórmula antes de caminar a la estantería. Quién la firma, qué medicamento, qué concentración, qué dosis y por cuánto tiempo. Paso cuatro: poné la caja al lado de la fórmula y leé en voz baja tres datos. Nombre… concentración… y forma. Si algo no cuadra, no se dispensa hasta aclararlo con quien la formuló. Y si falta algo, decilo ya, antes de cobrar."
+   ],
+   "s3.1": [
+    "¿Exagerado? Mirá este dato. En Finlandia, las farmacias reportaron 19.550 errores de dispensación en seis años. La mitad fue por entregar otra concentración. Igualito que el amlodipino de Edilberto. Y no es gente descuidada: los envases parecidos aparecieron en uno de cada cuatro errores. Dos cajas casi iguales, una al lado de la otra, invitan a equivocarse. Separalas y poneles una marca."
+   ],
+   "s4.0": [
+    "Paso cinco, mi favorito: sacá la caja y mostrala.",
+    "Auxiliar: Este es el amlodipino, de cinco miligramos, como dice su fórmula.",
+    "En ese mismo registro, uno de cada dos errores lo descubrió el propio paciente. Dale la oportunidad de verlo ahí, delante de vos, y no en su casa. Paso seis: explicá el uso. Paso siete: pedile que te cuente cómo lo va a tomar. ¿Hora pico? Explicá mientras empacás. Cada caja que entra a la bolsa lleva su frase."
+   ],
+   "s5.0": [
+    "Y bajá la voz. En una encuesta a 511 personas en Arabia Saudita, más de la mitad evitó alguna vez contar un problema de salud porque en la farmacia todo se oye. Quien calla por vergüenza deja de recibir ayuda. No hace falta remodelar: un rincón más tranquilo, la bolsa cerrada, una línea de espera en el piso. Y la oferta: «¿Prefiere que lo hablemos allí?»."
+   ],
+   "s5.2": [
+    "Paso ocho: registrá. Qué salió, cuánto y cuándo. Si algo quedó pendiente, el teléfono y la hora prometida. Ahora imaginate los pasos como barreras, una detrás de otra. A todas se les escapa algo. Pero si el error pasa el paso dos, el cinco todavía lo puede atrapar. Y si no, el siete. Por eso no vale decir «ya lo revisé antes»."
+   ],
+   "resumen": [
+    "¿Dónde se rompió la atención de Edilberto? En el paso dos. Y nadie la detuvo en el cinco. Repasemos, rapidito: saludar, identificar, leer, comparar, mostrar, explicar, comprobar y registrar. Tu reto: pegá la lista por dentro del mostrador y cronometrá cinco atenciones completas. En la próxima clase, una mamá, un jarabe… y tres cucharas."
+   ]
+  }
+ },
+ "Comunicación con el paciente: lenguaje sencillo y la técnica de enseñar de vuelta (teach-back)": {
+  "tipo": "podcast",
+  "url": "/audio/clases/servicio-al-cliente/comunicacion-con-el-paciente-podcast-2662bb7f.mp3",
+  "segundos": 251.4,
+  "voz": "Laura y Andrea",
+  "modelo": "eleven_v4",
+  "caracteres": 3726,
+  "huella": "2662bb7fd9a7963b",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "s1.0"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    29.1,
+    "s1.2"
+   ],
+   [
+    29.1,
+    "s1.3"
+   ],
+   [
+    29.1,
+    "f0"
+   ],
+   [
+    29.1,
+    "s1.1"
+   ],
+   [
+    56.9,
+    "s2.0"
+   ],
+   [
+    78,
+    "s2.2"
+   ],
+   [
+    78,
+    "s2.3"
+   ],
+   [
+    78,
+    "i1"
+   ],
+   [
+    78,
+    "f1"
+   ],
+   [
+    78,
+    "s2.1"
+   ],
+   [
+    105.4,
+    "s3.1"
+   ],
+   [
+    105.4,
+    "s3.2"
+   ],
+   [
+    105.4,
+    "s3.0"
+   ],
+   [
+    135.8,
+    "i2"
+   ],
+   [
+    135.8,
+    "s3.3"
+   ],
+   [
+    159.7,
+    "s4.1"
+   ],
+   [
+    159.7,
+    "s4.0"
+   ],
+   [
+    191.9,
+    "s4.3"
+   ],
+   [
+    191.9,
+    "s4.4"
+   ],
+   [
+    191.9,
+    "f2"
+   ],
+   [
+    191.9,
+    "f3"
+   ],
+   [
+    191.9,
+    "s5.0"
+   ],
+   [
+    191.9,
+    "s5.1"
+   ],
+   [
+    191.9,
+    "s5.2"
+   ],
+   [
+    191.9,
+    "s5.3"
+   ],
+   [
+    191.9,
+    "s4.2"
+   ],
+   [
+    215.5,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Yurani: ¿Cuál de estas es la de cinco?",
+    "Yurani está en la cocina, con tres cucharas en el cajón. Hola otra vez. Esta es la clase de comunicación con el paciente.",
+    "Su hijo Thiago tiene dos años. En la droguería le dijeron: «Cinco mililitros cada ocho horas, vía oral, agitar previamente». Ella dijo que sí con la cabeza. Y el auxiliar está seguro de que explicó bien. ¿Vos qué creés?"
+   ],
+   "s1.1": [
+    "Explicar es algo que hacés vos. Comunicar es algo que pasa en la otra persona. Y la memoria juega en contra: una revisión clásica calcula que entre el 40 y el 80 por ciento de lo que dice un profesional de la salud se olvida de inmediato. Mientras más datos das, más se pierde. Hablar más lo empeora. Además, quien no entiende suele ocultarlo: «eso lo leo en la casa», «se me quedaron las gafas». Por eso, hablale claro a todo el mundo."
+   ],
+   "s2.0": [
+    "Primer paso: traducir. «Vía oral» es… por la boca. «Agitar previamente» es: muévalo bien antes de cada toma. Y «cada ocho horas» se entiende mejor con el reloj de esa familia: a las seis de la mañana, a las dos de la tarde y a las diez de la noche. Una palabra común no le quita seriedad a lo que decís."
+   ],
+   "s2.1": [
+    "Segundo: la medida. En Sri Lanka midieron las cucharitas de cincuenta hogares. Unas recibían menos de tres mililitros. Otras, casi ocho. La misma instrucción, y dos dosis distintas. Así que no hablés de cucharas. Hacelo así: mostrá la jeringa de la caja. Marcá la dosis de la fórmula con esfero, delante de la persona. Enseñale a mover el frasco. Y pedile: «¿me muestra cómo lo hará?»."
+   ],
+   "s3.0": [
+    "Tercero: recortá. De todo lo que sabés del jarabe, ¿qué tiene que recordar Yurani esta noche? Tres cosas. Cuánto, cuándo y hasta cuándo.",
+    "Auxiliar: Llene la jeringa hasta esta raya. Déselo tres veces al día, durante siete días.",
+    "Cada frase empieza con un verbo. Y ponelo en su vida: cuando se levante, cuando llegue del jardín y antes de dormir. Si esos horarios no cuadran con la fórmula, no los acomodés por tu cuenta. Consultá."
+   ],
+   "s3.3": [
+    "¿Un dibujo ayuda? Sí. En el Líbano compararon cómo entendían 1.848 personas las indicaciones, con dibujos y sin ellos. Con pictogramas acertaron más, aunque la ventaja cambió según la edad y los estudios. O sea: el dibujo suma, pero no reemplaza la conversación. Señalalo y decí qué significa. La norma colombiana también lo pide."
+   ],
+   "s4.0": [
+    "Y ahora, la parte que cambia todo. En vez de preguntar si entendió, pedile que te lo cuente. Se llama enseñar de vuelta.",
+    "Auxiliar: Quiero asegurarme de que se lo expliqué bien. ¿Me cuenta cómo se lo va a dar esta noche?",
+    "¿Viste? La responsabilidad queda en vos, no en ella. No es un examen. Vos explicás, ella te lo muestra, vos escuchás sin corregir de afán, y si falta algo, aclarás y probás otra vez. En una revisión de veinte estudios, diecinueve encontraron buenos resultados."
+   ],
+   "s4.2": [
+    "¿Y si lo cuenta mal? No repitás lo mismo más despacio ni más duro. Cambiá el camino. Si olvidó un dato, diste demasiados. Si confundió dos, los dijiste muy juntos. Si hizo mal el movimiento, no lo vio bien: mostrale otra vez. Y un truco para el final. No digás «¿tiene alguna pregunta?». Decí «¿qué preguntas tiene?»… y contá en silencio hasta cinco."
+   ],
+   "resumen": [
+    "¿Y Yurani? Llenó la jeringa hasta la raya… pero no agitó. Entonces el auxiliar puso el frasco a contraluz y le mostró lo blanco en el fondo.",
+    "Yurani: Ah… ahí está el remedio.",
+    "Noventa segundos. Faltaban una raya y una pregunta distinta. Tu reto: hoy, en tres entregas, cambiá «¿entendió?» por «¿me cuenta cómo lo va a tomar?». Y en la próxima, un señor con mucho afán y una fiebre de cuatro días."
+   ]
+  }
+ },
+ "Información de medicamentos en el mostrador: qué decir, qué no decir y cuándo remitir": {
+  "tipo": "podcast",
+  "url": "/audio/clases/servicio-al-cliente/informacion-de-medicamentos-en-el-mostrador-podcast-e957d632.mp3",
+  "segundos": 251.7,
+  "voz": "Laura y Andrea",
+  "modelo": "eleven_v4",
+  "caracteres": 3826,
+  "huella": "e957d632334b3965",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    37.7,
+    "s1.1"
+   ],
+   [
+    37.7,
+    "s1.2"
+   ],
+   [
+    37.7,
+    "s1.3"
+   ],
+   [
+    37.7,
+    "f0"
+   ],
+   [
+    37.7,
+    "s1.0"
+   ],
+   [
+    66.6,
+    "s2.1"
+   ],
+   [
+    66.6,
+    "s2.2"
+   ],
+   [
+    66.6,
+    "s2.3"
+   ],
+   [
+    66.6,
+    "f1"
+   ],
+   [
+    66.6,
+    "s2.0"
+   ],
+   [
+    104.6,
+    "s3.1"
+   ],
+   [
+    104.6,
+    "s3.2"
+   ],
+   [
+    104.6,
+    "s3.3"
+   ],
+   [
+    104.6,
+    "s3.4"
+   ],
+   [
+    104.6,
+    "i1"
+   ],
+   [
+    104.6,
+    "s3.0"
+   ],
+   [
+    133.3,
+    "s4.1"
+   ],
+   [
+    133.3,
+    "s4.2"
+   ],
+   [
+    133.3,
+    "s4.3"
+   ],
+   [
+    133.3,
+    "s4.4"
+   ],
+   [
+    133.3,
+    "i2"
+   ],
+   [
+    133.3,
+    "s4.0"
+   ],
+   [
+    159.1,
+    "s5.0"
+   ],
+   [
+    182.6,
+    "s5.2"
+   ],
+   [
+    182.6,
+    "s5.3"
+   ],
+   [
+    182.6,
+    "f2"
+   ],
+   [
+    182.6,
+    "f3"
+   ],
+   [
+    182.6,
+    "s5.1"
+   ],
+   [
+    214.5,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Auxiliar: Claro que sí. Antes, le hago unas preguntas cortas. ¿Para quién es?",
+    "Esa pregunta puede cambiarlo todo. Bienvenida, bienvenido a la clase de información en el mostrador: qué decir, qué no decir y cuándo remitir.",
+    "Ferney entra de prisa, con el dinero en la mano. «Deme algo fuerte para la fiebre, que sea ibuprofeno. Es para mi esposa». Una venta de un minuto. Lo que Ferney no dice, porque nadie le preguntó, es que la fiebre lleva cuatro días, que ella vomita, y que esta mañana le sangraron las encías."
+   ],
+   "s1.0": [
+    "Empecemos por lo que te protege. Informar sobre el uso adecuado es tu obligación. Recomendar un medicamento está prohibido. Tampoco podés cambiar lo formulado: ni la concentración, ni la dosis, ni la cantidad. O sea: podés explicar cómo se toma lo que la persona lleva. No podés decirle qué tomar. ¿Y las interacciones o los efectos no deseados? De eso habla el químico farmacéutico, o el tecnólogo en regencia. Si no sos vos, llamalos."
+   ],
+   "s2.0": [
+    "Ahora, la mano. Cinco dedos, cinco preguntas, siempre en el mismo orden. ¿Lista? ¿Listo?",
+    "Auxiliar: Uno: ¿para quién es? Dos: ¿qué siente y desde cuándo? Tres: ¿tiene algo más, como fiebre, sangrado o dificultad para respirar? Cuatro: ¿toma algún medicamento o tiene alguna enfermedad? Cinco: ¿qué ha probado ya?",
+    "Parece obvio, pero no lo es. Enviaron pacientes simulados a 195 farmacias de Emiratos Árabes Unidos, y solo una de cada cuatro preguntó qué otros medicamentos tomaba la persona."
+   ],
+   "s3.0": [
+    "Si no hay alarma, entregá con tres mensajes. Uno, cómo se usa: cuánto, cuándo y por cuántos días, según la etiqueta. Dos, qué cuidado tiene: con comida, sin alcohol, sin manejar, lo que diga el envase. Y tres, el que casi todos olvidan: cuándo parar. «Si no mejora» es vago. «Si pasa del viernes», eso sí se entiende. Y si dudás, «déjeme confirmarlo» da más confianza que una respuesta rápida y equivocada."
+   ],
+   "s4.0": [
+    "Hay frases que suenan a ayuda y hacen daño. «Eso no es nada». «A mi mamá le sirvió este». «Llévese el antibiótico por si acaso». Todas ponen una opinión donde debía ir una pregunta. ¿Y cómo se dice que no? Reconocés, explicás el motivo y ofrecés una salida.",
+    "Auxiliar: Entiendo que le duele. Este no se lo puedo entregar sin fórmula, porque puede hacerle daño. A dos cuadras hay atención hasta las ocho."
+   ],
+   "s5.0": [
+    "Y hay señales que terminan la conversación sobre productos. Dificultad para respirar. Dolor en el pecho. Confusión, desmayo o convulsión. Sangrado. Hinchazón de la cara o los labios. Todo eso va a urgencias. También la fiebre en un bebé pequeño, y cualquier síntoma que empeora rápido en el embarazo. Es una guía general: acordala con el profesional a cargo y adaptala a tu zona."
+   ],
+   "s5.1": [
+    "Volvamos a Ferney. Fiebre de varios días, vómito y sangrado de encías hacen pensar en dengue. Y ahí la Organización Mundial de la Salud pide evitar el ibuprofeno y la aspirina, porque aumentan el riesgo de sangrado. Justo lo que él venía a comprar. Para remitir, decí qué te preocupa, a dónde ir y cuándo:",
+    "Auxiliar: Me preocupa el sangrado. Llévela ahora a urgencias, no espere a mañana. Diga que lleva cuatro días con fiebre.",
+    "Y escribilo en un papel. Una persona asustada olvida lo que oye."
+   ],
+   "resumen": [
+    "Se perdió una venta de un minuto… y una mujer llegó a tiempo a urgencias. Informar, sí. Recetar, no. Cinco preguntas antes de tomar la caja. Tres mensajes al entregar. Y si alguien vuelve y te dice «con esto me brotó todo el cuerpo», anotalo y llamá al profesional a cargo: toda sospecha se reporta. Tu reto: hacele las cinco preguntas a la próxima persona que pida un medicamento de venta libre. Nos vemos con doña Amparo, que viene por tercera vez."
+   ]
+  }
+ },
+ "Manejo de clientes difíciles y quejas: el método LAST paso a paso": {
+  "tipo": "podcast",
+  "url": "/audio/clases/servicio-al-cliente/manejo-de-clientes-dificiles-y-quejas-podcast-a00d87f8.mp3",
+  "segundos": 258.8,
+  "voz": "Laura y Andrea",
+  "modelo": "eleven_v4",
+  "caracteres": 3769,
+  "huella": "a00d87f8bb50e318",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    31.4,
+    "s1.1"
+   ],
+   [
+    31.4,
+    "s1.2"
+   ],
+   [
+    31.4,
+    "s1.3"
+   ],
+   [
+    31.4,
+    "s1.4"
+   ],
+   [
+    31.4,
+    "i1"
+   ],
+   [
+    31.4,
+    "f0"
+   ],
+   [
+    31.4,
+    "s1.0"
+   ],
+   [
+    62.2,
+    "s2.1"
+   ],
+   [
+    62.2,
+    "s2.0"
+   ],
+   [
+    87.9,
+    "s2.3"
+   ],
+   [
+    87.9,
+    "f3"
+   ],
+   [
+    87.9,
+    "s2.2"
+   ],
+   [
+    114.7,
+    "s3.1"
+   ],
+   [
+    114.7,
+    "s3.2"
+   ],
+   [
+    114.7,
+    "s3.3"
+   ],
+   [
+    114.7,
+    "s3.4"
+   ],
+   [
+    114.7,
+    "f2"
+   ],
+   [
+    114.7,
+    "s3.0"
+   ],
+   [
+    146.4,
+    "s4.1"
+   ],
+   [
+    146.4,
+    "s4.2"
+   ],
+   [
+    146.4,
+    "s4.3"
+   ],
+   [
+    146.4,
+    "s4.4"
+   ],
+   [
+    146.4,
+    "f1"
+   ],
+   [
+    146.4,
+    "s4.0"
+   ],
+   [
+    175.4,
+    "s5.1"
+   ],
+   [
+    175.4,
+    "s5.2"
+   ],
+   [
+    175.4,
+    "s5.0"
+   ],
+   [
+    202.9,
+    "s5.4"
+   ],
+   [
+    202.9,
+    "i2"
+   ],
+   [
+    202.9,
+    "f4"
+   ],
+   [
+    202.9,
+    "s5.3"
+   ],
+   [
+    222,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Doña Amparo: Es la tercera vez que vengo por lo mismo. ¡La tercera!",
+    "Uy. Respirá, que para esto es esta clase: cómo atender una queja con el método LAST.",
+    "Doña Amparo pone el recibo en el mostrador con un golpe seco. A Wilmer, el auxiliar, le arden las orejas. Él ni siquiera trabajaba los otros dos días. Y tiene la frase lista: «Señora, eso no es culpa mía». ¿La dice… o se la guarda?"
+   ],
+   "s1.0": [
+    "Una queja es como un iceberg: lo que oís es la punta. Debajo está el permiso que pidió en el trabajo, el otro viaje para nada, el dolor de un hijo, el dinero del bus. ¿Y de qué se queja la gente? Una revisión analizó más de ochenta y ocho mil quejas, en 59 estudios. Dos de cada tres no hablaban de la parte clínica. Hablaban de esperas, de trámites y de trato. Por eso, cambiá una palabra: no es un cliente difícil. Es un momento difícil."
+   ],
+   "s2.0": [
+    "LAST son cuatro pasos, y el orden importa. Las letras vienen del inglés. Escuchar. Disculparse. Solucionar. Y agradecer. Arrancamos por el más corto de explicar y el más difícil de hacer: escuchar hasta que la persona termine. Sin interrumpir y sin corregir. ¿Por qué? Porque si interrumpís para aclarar, ella vuelve a empezar. Y más fuerte."
+   ],
+   "s2.2": [
+    "Dejá lo que tenés en las manos y mirala. Cuando termine, demostrale que oíste. Así: «A ver si entendí: vino el lunes y el miércoles, le dijeron que hoy estaba, y no está».",
+    "Doña Amparo: Sí, señor. Eso fue lo que pasó.",
+    "¿Sentiste cómo bajó el tono? Ya no tiene que convencerte. Y cerrá con una pregunta: ¿qué necesita que resolvamos hoy? A veces esperás un pleito… y te piden una llamada."
+   ],
+   "s3.0": [
+    "Segundo paso, la disculpa. Vos no hablás por vos: hablás por la droguería. Y cabe en dos frases. «Usted vino tres veces y no le cumplimos. Lo siento mucho». Punto. Porque hay tres palabras que la arruinan. «Pero»: lo siento, pero hay mucha gente. «Si»: si se sintió mal, disculpe. Y «ellos»: eso es que los del otro turno no avisan. Quitalas. Una precaución: si hay un posible daño a la salud, primero la persona, y llamá de inmediato al profesional a cargo."
+   ],
+   "s4.0": [
+    "Tercero, la solución. Completa dice qué, quién y a qué hora. «Ya llamo a la bodega. Yo mismo le aviso, antes de las cuatro». Compará eso con «vamos a mirar». Si podés, da dos opciones:",
+    "Auxiliar: ¿Prefiere que se lo mandemos esta tarde, o que le consiga hoy dónde comprarlo?",
+    "Y cumplí la hora, aunque no tengas novedades. Cuarto paso: agradecer. Pero al final. Si lo decís de primero, suena a que querés salir del paso."
+   ],
+   "s5.0": [
+    "Resolverle a doña Amparo es la mitad del trabajo. La otra mitad es que no le pase a nadie más. Entonces, escribila. Siete datos: fecha, canal, qué pasó, qué pidió, qué se le ofreció, quién responde y cuándo. Lo hablado también vale. La ley fija un plazo general de quince días para las peticiones; revisá con tu asesor legal cuál es tu caso. Pero, por servicio, no esperés quince días para llamar."
+   ],
+   "s5.3": [
+    "Y una vez al mes, buscá la raíz. ¿Por qué vino tres veces? Porque nadie le avisó. ¿Por qué nadie le avisó? Porque nadie revisa la lista de pendientes. ¿Y por qué? Porque la lista no tiene responsable. Ahí está. Ya no buscás a quién regañar. Buscás a quién asignarle la lista."
+   ],
+   "resumen": [
+    "¿Y qué hizo Wilmer con su frase? Se la guardó. «No es culpa mía» era cierto… y aun así habría perdido a la clienta. Llamó a otra sede, encontró el producto y se lo mandó esa tarde.",
+    "Doña Amparo: Gracias, mijo. Así sí.",
+    "Tu reto: tres veces frente al espejo. «No le cumplimos. Lo siento mucho». Suena raro, ya sé. El día que alguien golpee el mostrador, va a salir sin temblar. Y de eso, precisamente, hablamos en la próxima."
+   ]
+  }
+ },
+ "Cómo calmar a un cliente agresivo: técnicas de desescalamiento y seguridad": {
+  "tipo": "podcast",
+  "url": "/audio/clases/servicio-al-cliente/como-calmar-a-un-cliente-agresivo-podcast-51bf1bc9.mp3",
+  "segundos": 257.2,
+  "voz": "Laura y Andrea",
+  "modelo": "eleven_v4",
+  "caracteres": 3772,
+  "huella": "51bf1bc9d1029112",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    36,
+    "s1.1"
+   ],
+   [
+    36,
+    "s1.0"
+   ],
+   [
+    65.1,
+    "s1.3"
+   ],
+   [
+    65.1,
+    "s1.4"
+   ],
+   [
+    65.1,
+    "f0"
+   ],
+   [
+    65.1,
+    "f1"
+   ],
+   [
+    65.1,
+    "s1.2"
+   ],
+   [
+    97.3,
+    "s2.1"
+   ],
+   [
+    97.3,
+    "s2.2"
+   ],
+   [
+    97.3,
+    "s2.3"
+   ],
+   [
+    97.3,
+    "i1"
+   ],
+   [
+    97.3,
+    "s2.0"
+   ],
+   [
+    126.7,
+    "s3.1"
+   ],
+   [
+    126.7,
+    "s3.2"
+   ],
+   [
+    126.7,
+    "s3.3"
+   ],
+   [
+    126.7,
+    "s3.4"
+   ],
+   [
+    126.7,
+    "s3.0"
+   ],
+   [
+    154.1,
+    "s4.1"
+   ],
+   [
+    154.1,
+    "s4.2"
+   ],
+   [
+    154.1,
+    "s4.3"
+   ],
+   [
+    154.1,
+    "s4.4"
+   ],
+   [
+    154.1,
+    "f2"
+   ],
+   [
+    154.1,
+    "s4.0"
+   ],
+   [
+    191.8,
+    "s5.1"
+   ],
+   [
+    191.8,
+    "s5.2"
+   ],
+   [
+    191.8,
+    "s5.3"
+   ],
+   [
+    191.8,
+    "f3"
+   ],
+   [
+    191.8,
+    "f4"
+   ],
+   [
+    191.8,
+    "s5.0"
+   ],
+   [
+    225.2,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Yesenia: Son las ocho de la noche… y estoy sola en el turno.",
+    "Al otro lado del vidrio, un hombre acaba de golpear el mostrador. Esta es la clase de desescalamiento: cómo bajar la tensión, y cuándo dejar de intentarlo.",
+    "Él pide un medicamento de control especial, sin fórmula. Yesenia dice que no. Él sube la voz: «¡A mí me lo vende porque me lo vende!». Junto a la puerta hay una señora con un niño. Yesenia tiene tres segundos para decidir qué hace con las manos, con la voz y con el cuerpo."
+   ],
+   "s1.0": [
+    "Empecemos con algo que quizá nadie te ha dicho: aguantar insultos no hace parte de tu oficio. Pasa mucho, eso sí. En una encuesta a 732 trabajadores de farmacias de cuatro países del sureste de Europa, más del 80 por ciento contó agresiones verbales en el último año. Cerca del 20 por ciento, agresiones físicas. No tenemos una cifra así para las droguerías de Colombia. Pero si trabajás en un mostrador, seguro ya tenés tu propia historia."
+   ],
+   "s1.2": [
+    "La agresión casi nunca llega de golpe. Sube por escalones. Primero la persona se queja. Luego repite lo mismo, más alto. Después se acerca, señala, golpea algo. Y al final, amenaza. En los primeros escalones se conversa. En el último, ya no. Mirá cuatro señales: la voz que sube, los puños apretados, el cuerpo que invade tu espacio y la frase que se repite sin oírte. Con dos de ellas, dejá de explicar y empezá a bajar la tensión."
+   ],
+   "s2.0": [
+    "A veces el fuego lo prende el lugar. Un equipo estudió la farmacia de dos hospitales: sala incómoda, sin turnos y con un recorrido confuso. Ahí, cualquier respuesta corta suena a desprecio. Dar un turno y un tiempo estimado es la técnica más barata que existe, porque actúa antes del grito. Y también encendemos con frases: «cálmese», «ya le dije que no». Si tu boca dice «lo entiendo» y tus brazos dicen «váyase», la persona les cree a los brazos."
+   ],
+   "s3.0": [
+    "Entonces, primero el cuerpo. Uno, distancia: al menos dos brazos entre los dos, y la salida libre. La tuya y la de la otra persona. Dos, postura: un poco de lado, las manos abiertas y a la vista, a la altura del pecho. Tres, la voz: más baja y más lenta que la suya. Soltá el aire antes de cada frase. Probalo ahora. ¿Sentís cómo cambia?"
+   ],
+   "s4.0": [
+    "Después, las palabras. Cuatro: que hable una sola persona. La otra aparta a los demás y pide ayuda. Cinco, seis y siete: emoción, límite y dos opciones. Oí a Yesenia.",
+    "Yesenia: Lo veo muy molesto. Quiero ayudarle. Para eso necesito que no golpee el vidrio. Puedo llamar a una clínica esta noche, o le anoto qué necesita para mañana.",
+    "Seamos honestos: lo que más se ha medido es la confianza del personal que se entrena, y mucho menos si bajan las agresiones. Vale la pena practicarlo. Y vale la pena no creer que siempre funciona."
+   ],
+   "s5.0": [
+    "Porque hay señales que terminan el diálogo: una amenaza directa, un arma, un intento de pasar al otro lado o un golpe. Ahí no convencés a nadie. Ninguna caja vale tu integridad. Decí la frase clave que acordó el equipo:",
+    "Yesenia: ¿Me traes la carpeta azul?",
+    "Quien la oye, llama a emergencias. En la mayoría de las ciudades es el 123; confirmá el de tu municipio. Vos, a un lugar seguro. Y después pará, tomá agua, llamá a alguien. El mismo día se conversa con el equipo y se escribe el reporte."
+   ],
+   "resumen": [
+    "¿Qué hizo Yesenia con sus tres segundos? Un paso atrás y a un lado. Las manos abiertas. La voz abajo. El hombre se pasó la mano por la cara: era para su hermano, y no sabía qué hacer. Y si hubiera intentado pasar, la conversación terminaba ahí. Desde esa semana, nadie cierra el turno solo. Tu reto: acordá hoy la frase clave con tu equipo, y ensáyenla con la puerta cerrada."
+   ]
+  }
+ },
+ "Atención al cliente por WhatsApp y teléfono: protocolo, tiempos y protección de datos": {
+  "tipo": "podcast",
+  "url": "/audio/clases/servicio-al-cliente/atencion-al-cliente-por-whatsapp-y-telefono-podcast-12880287.mp3",
+  "segundos": 223.3,
+  "voz": "Laura y Andrea",
+  "modelo": "eleven_v4",
+  "caracteres": 3245,
+  "huella": "12880287ccf2cb91",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    35.2,
+    "s1.1"
+   ],
+   [
+    35.2,
+    "s1.2"
+   ],
+   [
+    35.2,
+    "s1.3"
+   ],
+   [
+    35.2,
+    "f0"
+   ],
+   [
+    35.2,
+    "s1.0"
+   ],
+   [
+    59.5,
+    "s2.1"
+   ],
+   [
+    59.5,
+    "s2.2"
+   ],
+   [
+    59.5,
+    "s2.3"
+   ],
+   [
+    59.5,
+    "s2.4"
+   ],
+   [
+    59.5,
+    "s2.0"
+   ],
+   [
+    91.5,
+    "s3.1"
+   ],
+   [
+    91.5,
+    "s3.2"
+   ],
+   [
+    91.5,
+    "s3.3"
+   ],
+   [
+    91.5,
+    "s3.4"
+   ],
+   [
+    91.5,
+    "f1"
+   ],
+   [
+    91.5,
+    "s3.0"
+   ],
+   [
+    117,
+    "s4.1"
+   ],
+   [
+    117,
+    "s4.2"
+   ],
+   [
+    117,
+    "s4.3"
+   ],
+   [
+    117,
+    "i1"
+   ],
+   [
+    117,
+    "f2"
+   ],
+   [
+    117,
+    "s4.0"
+   ],
+   [
+    139.7,
+    "s5.1"
+   ],
+   [
+    139.7,
+    "s5.0"
+   ],
+   [
+    165.5,
+    "s5.3"
+   ],
+   [
+    165.5,
+    "s5.4"
+   ],
+   [
+    165.5,
+    "i2"
+   ],
+   [
+    165.5,
+    "f3"
+   ],
+   [
+    165.5,
+    "s5.2"
+   ],
+   [
+    190.8,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Leidy: Voy a mandar esto al grupo, a ver si alguien tiene…",
+    "No, Leidy. Esperá. Ya lo mandó. Hola. Hoy hablamos de WhatsApp y teléfono: cómo atender bien sin poner en riesgo a nadie.",
+    "Era la foto de la fórmula de don Rubén. Con su nombre, su cédula y su diagnóstico. En el grupo hay once personas. Una ya no trabaja allí. Y otra… es vecina de don Rubén. ¿En qué momento dejó de ser una consulta y se volvió un problema?"
+   ],
+   "s1.0": [
+    "En el mostrador leés gestos. Por teléfono solo tenés la voz. Y en el chat, ni eso. Un «ya le reviso», escrito así no más, parece un portazo. Entonces, tu cara es el horario: decí cuándo respondés y qué hacer si es urgente. Bien usado, el canal sirve mucho. En Sudáfrica, un chat de WhatsApp sobre diabetes conectó a más de ocho mil personas."
+   ],
+   "s2.0": [
+    "Para una llamada, seis pasos. El primero, saludar con tres datos. Y sonreí, que se oye.",
+    "Leidy: Droguería La Esquina, habla Leidy, ¿en qué le ayudo?",
+    "Dos: verificá con dos datos antes de confirmar nada. Ni siquiera «sí, él compra aquí». Tres: escuchá y repetí. Cincuenta: cinco, cero. Cuatro: respondé, o remitís. Cinco: confirmá lo acordado en una frase. Y seis: registrá, antes de contestar la próxima."
+   ],
+   "s3.0": [
+    "En el chat son los mismos seis pasos, con una ventaja: podés tener las frases listas. Cinco plantillas resuelven casi todo: bienvenida, verificación, disponibilidad, pendiente y despedida. Un mensaje, una idea. Y no prometás lo que no podés cumplir: decir cinco minutos y tardar cuarenta es peor que prometer una hora. ¿Tres mensajes y no se entienden? Llamá."
+   ],
+   "s4.0": [
+    "¿Qué va por cada canal? Por chat, el horario, las existencias y los pendientes. Llamada inmediata si alguien no puede respirar, le duele el pecho, sangra, o si un niño tomó algo por error. Llamá, decí a dónde ir y quedate en la línea. Y los domicilios tienen reglas: con fórmula, primero la presentan y garantizás el transporte. Los de control especial no se envían en ningún caso."
+   ],
+   "s5.0": [
+    "Volvamos a la foto. Una fórmula dice quién sos, dónde te atienden y qué tenés. Para la ley son datos sensibles: como regla, no se tratan sin una autorización explícita. Entonces, pedila antes: qué datos, para qué y qué derechos tiene la persona. Usá un teléfono de la droguería, con clave. Pasá lo importante al registro. Y borrá la foto, del chat y de la galería."
+   ],
+   "s5.2": [
+    "¿Y qué necesitaba escribir Leidy? Cinco palabras.",
+    "Leidy: ¿Hay losartán de 50 miligramos?",
+    "Ya. Sin foto y sin paciente. Se consulta el producto, no a la persona. ¿Y si el error ya pasó? No lo escondás. Pedí que la borren, avisale a quien responde por los datos, contale al paciente y anotalo. Un descuido reparado a tiempo duele menos que uno descubierto."
+   ],
+   "resumen": [
+    "Leidy llamó a don Rubén, le contó la verdad y le pidió disculpas. Desde ese día sacan del grupo a quien ya no trabaja allí, y revisan la galería cada noche. El horario es tu cara, los seis pasos sirven en los dos canales, y los datos de salud no se reenvían. Tu reto, ya mismo: abrí el grupo del trabajo y mirá quién sigue ahí. En la última clase, un nueve de diez… que no cuadra."
+   ]
+  }
+ },
+ "Cómo medir la satisfacción del cliente: NPS, CSAT, PQRS y mejora continua": {
+  "tipo": "podcast",
+  "url": "/audio/clases/servicio-al-cliente/como-medir-la-satisfaccion-del-cliente-podcast-38ac44aa.mp3",
+  "segundos": 236.9,
+  "voz": "Laura y Andrea",
+  "modelo": "eleven_v4",
+  "caracteres": 3507,
+  "huella": "38ac44aa3191af10",
+  "marcas": [
+   [
+    0,
+    "objetivo"
+   ],
+   [
+    0,
+    "objetivos"
+   ],
+   [
+    0,
+    "situacion"
+   ],
+   [
+    0,
+    "bienvenida"
+   ],
+   [
+    33.8,
+    "s1.1"
+   ],
+   [
+    33.8,
+    "s1.2"
+   ],
+   [
+    33.8,
+    "s1.3"
+   ],
+   [
+    33.8,
+    "s1.0"
+   ],
+   [
+    59.1,
+    "s2.1"
+   ],
+   [
+    59.1,
+    "s2.2"
+   ],
+   [
+    59.1,
+    "s2.3"
+   ],
+   [
+    59.1,
+    "i1"
+   ],
+   [
+    59.1,
+    "f0"
+   ],
+   [
+    59.1,
+    "s2.0"
+   ],
+   [
+    90.5,
+    "s3.1"
+   ],
+   [
+    90.5,
+    "s3.2"
+   ],
+   [
+    90.5,
+    "s3.3"
+   ],
+   [
+    90.5,
+    "s3.4"
+   ],
+   [
+    90.5,
+    "f1"
+   ],
+   [
+    90.5,
+    "s3.0"
+   ],
+   [
+    117.2,
+    "s4.0"
+   ],
+   [
+    140.9,
+    "s4.2"
+   ],
+   [
+    140.9,
+    "s4.3"
+   ],
+   [
+    140.9,
+    "i2"
+   ],
+   [
+    140.9,
+    "f2"
+   ],
+   [
+    140.9,
+    "s4.1"
+   ],
+   [
+    164.7,
+    "s5.1"
+   ],
+   [
+    164.7,
+    "s5.2"
+   ],
+   [
+    164.7,
+    "s5.3"
+   ],
+   [
+    164.7,
+    "s5.4"
+   ],
+   [
+    164.7,
+    "f3"
+   ],
+   [
+    164.7,
+    "f4"
+   ],
+   [
+    164.7,
+    "s5.0"
+   ],
+   [
+    193.8,
+    "resumen"
+   ]
+  ],
+  "textos": {
+   "bienvenida": [
+    "Marcela: ¡Nueve sobre diez! Nos fue de maravilla.",
+    "Mmm… ¿y entonces por qué faltan clientes de siempre? Bienvenida, bienvenido a la última clase: medir para mejorar.",
+    "Marcela administra una droguería. Su encuesta dio nueve. Pero en el cuaderno hay catorce quejas por esperas. ¿Mienten los números? Mirá un detalle: la encuesta la entregaba la misma persona que atendía. Y se quedaba al frente mientras respondían. ¿Quién va a poner un cuatro así?"
+   ],
+   "s1.0": [
+    "Antes de las fórmulas, cuidemos la pregunta. Una tarjeta y un buzón, o un mensaje al otro día. Pero que no la reciba quien atendió. Y hacé dos preguntas, nada más. Una con número, que te dice si algo cambió. Y una abierta: «¿por qué?», que te dice qué arreglar. Elegí dos días distintos, el lleno y el tranquilo. Y no pidás el nombre si no lo necesitás: así responden con más libertad."
+   ],
+   "s2.0": [
+    "Primera cuenta: el NPS. La pregunta es qué tan probable es que nos recomiende, de cero a diez. Nueve y diez, promotores. Siete y ocho, pasivos. De cero a seis, detractores. Hagámosla con un ejemplo inventado, de cien respuestas. Cincuenta y cinco promotoras, menos quince detractoras… más cuarenta. Ya está. Eso sí: comparate con vos, mes a mes. Si contestan veinte personas, una sola puede mover el número cinco o diez puntos."
+   ],
+   "s3.0": [
+    "El NPS mira la relación completa. El CSAT mira un instante: «¿Qué tan satisfecho quedó con la explicación que recibió hoy?», del uno al cinco. Contás quiénes marcaron cuatro o cinco, dividís entre el total y multiplicás por cien. Treinta y seis de cincuenta personas… setenta y dos por ciento. Preguntá por el momento que estás cambiando. Y si solo podés medir uno, empezá por este."
+   ],
+   "s4.0": [
+    "Las encuestas te dicen cómo vas. Las quejas te dicen dónde duele. Agrupalas por causa, no por persona. Marcela lo hizo. Veinticuatro en total.",
+    "Marcela: Catorce por esperas. Cinco por pendientes. Tres por trato. Y dos por cobros.",
+    "Las esperas solas pasan de la mitad. Entonces trabajá esa. No intentés las cuatro."
+   ],
+   "s4.1": [
+    "Ahora cruzalas con la hora. En una farmacia de Arabia Saudita midieron la espera de cada turno durante más de un año, y el problema se concentraba en la mañana, entre las nueve y las once. Con ese dato movieron los descansos y reforzaron esa franja. Y cuidado con una trampa: si las quejas bajan y el CSAT también, no celebrés. A lo mejor la gente se cansó de avisar."
+   ],
+   "s5.0": [
+    "Medir no mejora nada por sí solo. Mejora el cambio que probás después. Planear: una meta con número, un cambio, un responsable y una fecha. Hacer: en pequeño, un turno, una semana. Verificar: comparás con el dato de antes. Y actuar: se queda, se ajusta o se descarta. Y empezás otra vuelta. Casi nadie lo hace: en una revisión, menos de uno de cada cinco proyectos documentó varios ciclos seguidos."
+   ],
+   "resumen": [
+    "¿Y Marcela? Preguntó bien, y el nueve se convirtió en 45 por ciento de satisfacción con la espera. Once de las catorce quejas pasaban entre las cinco y las siete, cuando una caja cerraba por descanso. Movió el descanso a las cuatro… y las esperas largas bajaron de diez a cinco por día.",
+    "Marcela: Usted nos dijo que esperaba mucho. Cambiamos el horario de caja.",
+    "Tu último reto: un tablero con cuatro números, y llenalo el mismo día de cada semana. Gracias por llegar hasta acá. Ahora, andá y saludá a la próxima persona… mirándola a los ojos."
+   ]
+  }
+ }
+}
