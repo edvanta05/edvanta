@@ -65,7 +65,7 @@ describe('todas las páginas de pacientes', () => {
         expect(img.hasAttribute('alt'), img.src).toBe(true);
         if (img.closest('.pg')) expect(img.getAttribute('width') && img.getAttribute('height'), img.src).toBeTruthy();
         const archivos = [img.getAttribute('src'), ...(img.getAttribute('srcset') || '').split(',').map((x) => x.trim().split(' ')[0])].filter((x) => x?.startsWith('/'));
-        for (const a of archivos) expect(existsSync(path.join(process.cwd(), 'public', a)), a).toBe(true);
+        for (const a of archivos) expect(existsSync(path.join(process.cwd(), 'public', a.split('?')[0])), a).toBe(true);
       }
       const hero = main.querySelector('img[fetchpriority="high"]');
       expect(hero.getAttribute('alt').length).toBeGreaterThan(20);

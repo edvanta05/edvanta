@@ -76,7 +76,7 @@ describe('subpáginas de Contigo con el diseño nuevo', () => {
         expect(img.hasAttribute('alt'), img.src).toBe(true);
         expect(img.getAttribute('width') && img.getAttribute('height'), img.src).toBeTruthy();
         const archivos = [img.getAttribute('src'), ...(img.getAttribute('srcset') || '').split(',').map((x) => x.trim().split(' ')[0])].filter((x) => x?.startsWith('/'));
-        for (const a of archivos) expect(existsSync(path.join(process.cwd(), 'public', a)), a).toBe(true);
+        for (const a of archivos) expect(existsSync(path.join(process.cwd(), 'public', a.split('?')[0])), a).toBe(true);
         // Solo la foto del héroe se pide de inmediato.
         if (img.getAttribute('fetchpriority') !== 'high') expect(img.getAttribute('loading'), img.src).toBe('lazy');
       }
