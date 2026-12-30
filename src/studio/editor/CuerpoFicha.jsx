@@ -115,7 +115,7 @@ export default function CuerpoFicha({ datos, onChange, soloLectura = false, cont
   const abrirTodo = Boolean(buscar) || soloCambios || grupos.length <= 3;
   const clave = contenido?.tipo === 'guia' && contenido.ruta?.startsWith('/guia/') ? contenido.ruta.slice(6) : '';
   const ebook = contenido?.tipo === 'guia' && /^\/ebooks\/[a-z0-9-]+$/.test(contenido.ruta);
-  const tapa = ebook ? '/img' + contenido.ruta + '.webp' : portadaVisible(portadaDe(clave));
+  const tapa = portadaVisible(ebook ? '/img' + contenido.ruta + '.webp' : portadaDe(clave));
   const hayVenta = !comercial && campos.some((c) => c.clase === 'comercial');
 
   return (
