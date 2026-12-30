@@ -271,13 +271,13 @@ export default {
     'En los servicios farmacéuticos de Colombia, trabajar por procesos es una **obligación**.',
   ],
   referencias: [
-    ISO_USO,
+    WEIR,
     ISO_PROCESOS,
     ACEVES,
     R1403('Artículo 17'),
     D780('Artículos 2.5.3.10.12 y 2.5.3.10.14'),
     Q10('Numerales 2.1 y 2.5'),
-    WEIR,
+    ISO_USO,
   ],
   keywords: ['entradas y salidas de un proceso', 'dueño del proceso', 'interacción de procesos', 'servicio farmacéutico', 'Resolución 1403 de 2007', 'medicamentos de aspecto parecido', 'enfoque basado en procesos'],
 };

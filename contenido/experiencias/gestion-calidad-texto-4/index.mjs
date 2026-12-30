@@ -9,7 +9,11 @@ import indicadores from './diseno-de-indicadores.mjs';
 import metricas from './metricas-de-calidad.mjs';
 import revision from './revision-por-la-direccion.mjs';
 import caso from './caso-revision-laboratorio.mjs';
+import { LAMINAS } from './laminas.mjs';
+import { conProcedimiento } from './procedimientos.mjs';
 
 export const CURSO = 'Curso de Gestión de Calidad Farmacéutica';
-export const MIGRACION = '239_clases_texto_gestion_calidad_farmaceutica_4.sql';
-export const CLASES = [introduccion, enfoque, caracterizacion, indicadores, metricas, revision, caso];
+export const MIGRACION = '334_calidad_unidad_4_laminas_y_audio.sql';
+export const CLASES = [introduccion, enfoque, caracterizacion, indicadores, metricas, revision, caso]
+  .map(conProcedimiento)
+  .map((c, i) => (LAMINAS[i] ? { ...c, presentaciones: LAMINAS[i] } : c));

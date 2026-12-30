@@ -326,3 +326,20 @@ Así estaban los videos de YouTube frente al objetivo de cada clase, según su t
 - Migraciones 332 (procedimientos, matrices, Excel, láminas y audio) y 333 (videos propios; los de YouTube quedan con borrado lógico). Las de la unidad 2 pasaron a ser 330 y 331, porque la 329 la tomó otro cambio.
 - Los ocho audios se transcribieron y se compararon palabra por palabra con el guion. Los Excel se recalcularon y se compararon con cada caso.
 - **Sin comprobar:** el texto completo de ISO 9001:2026 es de pago y no se leyó. Las clases citan lo que la ISO publica de forma abierta, y lo dicen. Falta la lectura del asesor legal.
+
+## Gestión de Calidad Farmacéutica, unidad 4 (lista, 30-dic-2026)
+
+| Clase | Procedimiento, matriz y Excel | Láminas, audio y video |
+|---|---|---|
+| 1. Procesos y datos | Listo | 4:42 min |
+| 2. Enfoque basado en procesos | Listo | 4:52 min |
+| 3. Mapa y caracterización | Listo | 5:02 min |
+| 4. Diseño de indicadores | Listo | 4:57 min |
+| 5. Métricas de calidad | Listo | 4:52 min |
+| 6. Revisión por la dirección | Listo | 5:07 min |
+| 7. Caso de Rionegro | Listo | 5:10 min |
+
+- Migraciones 334 (procedimientos, matrices, Excel, láminas y audio) y 335 (videos propios; los de YouTube quedan con borrado lógico).
+- Los siete audios se transcribieron y se compararon con el guion. Los Excel se recalcularon y se compararon con cada caso.
+- En la clase 2 se corrigió un cruce de dos referencias (la de los frascos parecidos y la de la ISO).
+- **Sin comprobar:** el texto completo de ISO 9001 es de pago y no se leyó; la clase 6 lo dice. Falta la lectura del asesor legal.
