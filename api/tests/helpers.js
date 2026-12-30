@@ -40,7 +40,7 @@ export async function createTestDb() {
 }
 
 export async function startTestApp({
-  now, adminEmailHashes = [], notifyEmail = null, crearPreferencia = null, paypal = null, trm = undefined, apiUrl = null, paypalLimites = null, studio = {},
+  now, adminEmailHashes = [], notifyEmail = null, crearPreferencia = null, paypal = null, trm = undefined, apiUrl = null, paypalLimites = null, studio = {}, clienteDeIa = undefined,
 } = {}) {
   const { pglite, db } = await createTestDb();
   const dir = await mkdtemp(path.join(tmpdir(), 'aula-test-'));
@@ -62,6 +62,7 @@ export async function startTestApp({
     apiUrl,
     paypalLimites,
     studio,
+    clienteDeIa,
     mailer: { send: async (msg) => { mails.push(msg); return true; } },
     now: now || (() => clock.current || new Date()),
   }));

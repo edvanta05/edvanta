@@ -42,6 +42,7 @@
  *  la lista.
  * ============================================================
  */
+import { tutoraParaCorreo } from './avatares.js';
 import { publicoDe } from './clasificacion.js';
 import { OFERTA_CERTIFICADO, precioDelCertificado } from '../precio-certificado.js';
 import {
@@ -330,6 +331,13 @@ export function precioDelInscrito(curso, inscritoEl, ahora = new Date()) {
   };
 }
 
+/** La tutora virtual del curso que ofrece la campaña (avatares.js). */
+function tutoraDelCurso(sitio) {
+  const url = `${sitio}/aula/${CAMPANA.slugCurso}?tutora=1`;
+  const t = tutoraParaCorreo(url);
+  return t && { ...t, url };
+}
+
 /**
  * El correo de una persona: asunto, HTML y encabezados de baja.
  *
@@ -440,6 +448,7 @@ export function correoDeCampana(persona, { siteUrl = 'https://edvanta.co', curso
     marketing: true,
     bajaUrl,
     opciones: { certificado, whatsapp },
+    tutora: tutoraDelCurso(sitio),
   });
   const headers = bajaUrl ? {
     'List-Unsubscribe': `<${bajaUrl}>`,

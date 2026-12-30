@@ -12,6 +12,7 @@ import { get, post } from '../../api';
 import { useAsync } from '../../hooks';
 import { direccionVigente, rutasDelCurso } from '../../rutas';
 import { datosDeAfiliado } from '../../../lib/afiliado';
+import TutoraVirtual from '../../avatar/TutoraVirtual';
 import { AyudaFlotante, BotonAyuda, useNombre } from '../../components/AyudaWhatsApp';
 import { useAulaSessionOptional } from '../../session';
 import { Button } from '../../ui/Button';
@@ -223,6 +224,7 @@ export default function CursoParticipante() {
     <Suspense fallback={<PageLoader />}>
       <Outlet context={{ data: course.data, reload: course.reload, applyProgress, setVideoProgress, courseId, rutas }} />
       <AyudaFlotante curso={course.data.snapshot.course.title} />
+      <TutoraVirtual courseId={courseId} snapshot={course.data.snapshot} rutas={rutas} />
     </Suspense>
   );
 }

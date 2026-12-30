@@ -19,6 +19,7 @@
  *    - Nunca expone stack traces al cliente en producción
  * ============================================================
  */
+import { revisarAvataresPublicados } from './lib/aula/avatares.js';
 import { concursoPublico } from './lib/aula/concurso.js';
 import 'dotenv/config';
 import express from 'express';
@@ -893,6 +894,10 @@ async function start() {
     setTimeout(vueltaCrm, 2 * 60 * 1000);
     setInterval(vueltaCrm, 60 * 60 * 1000);
   }
+  // Las tutoras virtuales entran a los correos cuando su foto ya está en el sitio.
+  const vueltaAvatares = () => revisarAvataresPublicados(SITIO_PUBLICO);
+  vueltaAvatares();
+  setInterval(vueltaAvatares, 60 * 60 * 1000);
 }
 
 // Capturar errores no manejados a nivel proceso (no matar la API).

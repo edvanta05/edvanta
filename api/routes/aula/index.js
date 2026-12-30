@@ -32,6 +32,7 @@ import { adminComunidadesRouter, comunidadesRouter } from './comunidades.js';
 import { adminContactosRouter } from './admin-contactos.js';
 import { adminCorreosRouter } from './admin-correos.js';
 import { attachSession, requireAdmin, requireDocente, requireEmpresa, requireUser } from './middleware.js';
+import { avatarRouter } from './avatar.js';
 import { precioPublicoRouter } from './precio-publico.js';
 import { adminComunidadRouter } from './admin-comunidad.js';
 import { adminEbooksRouter } from './admin-ebooks.js';
@@ -65,6 +66,8 @@ export function createAulaRouter({
   // Edvanta Studio: red para las bases científicas y proveedor de IA
   // (lib/aula/studio); las pruebas ponen los suyos y no usan la red.
   studio = {},
+  // Cliente de IA de la tutora virtual (lib/aula/avatar-ia.js); las pruebas ponen el suyo.
+  clienteDeIa = undefined,
 }) {
   const deps = {
     db, storage, mailer, siteUrl, secureCookies, adminEmailHashes, notifyEmail, crearPreferencia, paypal, trm, apiUrl,
@@ -97,6 +100,8 @@ export function createAulaRouter({
   router.use('/mensajes', requireUser, mensajesRouter());
   router.use('/salas', requireUser, salasRouter());
   router.use('/concurso', requireUser, concursoRouter());
+  // La tutora virtual de cada curso (docs/aula/AVATARES.md).
+  router.use('/avatar', requireUser, avatarRouter({ clienteDeIa }));
   router.use('/proyectos', requireUser, proyectosRouter());
   // Programa de afiliados: enlaces, clics, comisiones y pagos.
   router.use('/afiliados', requireUser, afiliadosRouter(deps));

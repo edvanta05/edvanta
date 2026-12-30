@@ -190,6 +190,20 @@ export const segmentos = (vas, total) => {
   return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:4px 0 26px;"><tr>${Array.from({ length: n }, (_, i) => `<td height="26" bgcolor="${i < llenos ? '#A9DBDE' : '#3A4D80'}" style="height:26px;background:${i < llenos ? '#A9DBDE' : '#3A4D80'};border-right:2px solid ${COLOR.marino};font-size:0;line-height:0;">&nbsp;</td>`).join('')}</tr></table>`;
 };
 
+/**
+ * La tutora virtual del curso (avatares.js), en los correos de ese curso.
+ * Siempre con su rol a la vista: no firma ni se presenta como docente.
+ */
+export function tarjetaTutora(siteUrl, { nombre, foto, curso, url }) {
+  return `<table role="presentation" class="e-tutora" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:32px 0 0;border-top:1px solid ${COLOR.linea};border-bottom:1px solid ${COLOR.linea};"><tr>
+  <td width="88" valign="middle" style="padding:20px 0;"><img src="${siteUrl}${foto}" width="72" height="72" alt="" style="display:block;border-radius:36px;border:0;"></td>
+  <td valign="middle" style="padding:20px 0;">
+    <p class="e-t" style="margin:0;${SANS}font-size:17px;line-height:24px;font-weight:600;color:${COLOR.titulo};">${esc(nombre)}</p>
+    <p class="e-g" style="margin:0 0 4px;${SANS}font-size:14px;line-height:21px;color:${COLOR.gris};">Tutora virtual${curso ? ` de ${esc(curso)}` : ' del curso'}</p>
+    <p class="e-p" style="margin:0;${SANS}font-size:15px;line-height:22px;color:${COLOR.texto};">Resuelve tus dudas dentro del aula. <a class="e-l" href="${esc(url)}" style="color:${COLOR.turquesa};text-decoration:underline;">Hacerle una pregunta</a></p>
+  </td></tr></table>`;
+}
+
 function firma(siteUrl, despedida) {
   return `<p class="e-p" style="margin:32px 0 14px;${SANS}font-size:17px;line-height:26px;color:${COLOR.texto};">${despedida}</p>
 <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
@@ -316,16 +330,17 @@ ${reglasOutlook}`;
  * @param marketing si es un correo de novedades o de venta (lleva enlace de baja).
  * @param motivo por qué le llega este correo, en texto plano. Debe ser
  *   verdad para quien lo recibe.
+ * @param tutora la tutora virtual del curso ({ nombre, foto, curso, url }), en los correos de un curso.
  * @param opciones textos y enlaces de la franja «Tus opciones» ({ certificado, whatsapp }).
  */
 export function cartaCorreo({
-  siteUrl, asunto, pre, hero, encabezado, tono = 'lila', imagen = null, cuerpo = '', bandas = '', campana, contenido, marketing = false,
+  siteUrl, asunto, pre, hero, encabezado, tono = 'lila', imagen = null, cuerpo = '', bandas = '', campana, contenido, marketing = false, tutora = null,
   firmado = true, despedida = 'Cordialmente,', bajaUrl, opciones = {},
   motivo = marketing ? 'Recibes este correo porque pediste novedades de Edvanta.' : 'Recibes este correo por algo que hiciste en edvanta.co.',
 }) {
   const sitio = String(siteUrl || 'https://edvanta.co').replace(/\/+$/, '');
   const h = hero || (encabezado ? { tono, antes: encabezado[0], titulo: encabezado[1] } : { tono, titulo: esc(asunto) });
-  const interior = `${cuerpo}${firmado ? firma(sitio, despedida) : ''}`;
+  const interior = `${cuerpo}${tutora ? tarjetaTutora(sitio, tutora) : ''}${firmado ? firma(sitio, despedida) : ''}`;
   const delPie = `color:${COLOR.turquesa};text-decoration:underline;`;
 
   return `<!doctype html>

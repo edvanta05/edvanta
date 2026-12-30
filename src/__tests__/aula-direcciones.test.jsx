@@ -106,7 +106,8 @@ describe('aula · direcciones con nombre', () => {
   it('por su nombre abre directo, y las páginas reciben el id para la API', async () => {
     abrir(`${BASE}/clase/metformina`);
     await waitFor(() => expect(screen.getByTestId('sonda').textContent).toBe(`${BASE}/clase/metformina|53|${BASE}/clase/metformina`));
-    expect(get).toHaveBeenCalledTimes(1);
+    // El curso se pide una vez; la otra llamada es la de su tutora virtual.
+    expect(get.mock.calls.filter(([r]) => !r.startsWith('/avatar/'))).toHaveLength(1);
     expect(get).toHaveBeenCalledWith('/me/courses/curso-de-farmacoterapia-de-la-diabetes', expect.anything());
   });
 

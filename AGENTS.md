@@ -358,6 +358,7 @@ Backend:
 ## Saludos y WhatsApp en el aula
 
 - Los subtítulos de las páginas del aula saludan por el nombre y hablan en primera persona (Karla). No se describen a sí mismas («todo en un solo lugar»).
+- La tutora virtual de cada curso (`src/aula/avatar/`, `docs/aula/AVATARES.md`) va sobre el botón de WhatsApp y no lo reemplaza. Siempre dice «Tutora virtual»: nunca docente ni persona real.
 - Un solo acceso a WhatsApp por pantalla y sin bloques verdes: Karla pidió bajarle (26-dic). `src/aula/components/AyudaWhatsApp.jsx`: `AyudaFlotante` (botón redondo de cada curso, y del aula en el celular) y `AyudaDeKarla` (línea con avatar ilustrado; solo en «Tus entregas» y en la clase de quien ya pagó). Donde está la línea, el flotante se esconde. Su foto no va aquí.
 - El mensaje ya lleva el nombre, el curso y la página; nunca datos sensibles.
 - La respuesta en 48 horas hábiles es del certificado: solo se promete a quien ya pagó (`RecordatorioCertificado`).
