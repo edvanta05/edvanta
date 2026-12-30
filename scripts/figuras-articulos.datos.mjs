@@ -119,4 +119,105 @@ export const FIGURAS = {
     datos: [['A los 3 meses', 0.64], ['A los 6 meses', 0.30], ['A los 12 meses', 0.22]],
     fuente: 'Datos: Marcum et al., 2021. Personas mayores, 40 ensayos',
   },
+  // Ecuaciones: PMID 34554658 (CKD-EPI 2021) y 1244564 (Cockcroft-Gault). Caso docente: mujer, 78 años, 52 kg, 1,50 m, creatinina 1,3
+  'renal-tres-calculos': {
+    forma: 'barras', max: 42, formato: (n) => coma(n, 0), titulo: 'La misma persona, tres resultados',
+    sub: 'Mujer de 78 años, 52 kg, 1,50 m, creatinina de 1,3 mg/dL',
+    datos: [['CKD-EPI 2021 (mL/min/1,73 m²)', 42], ['CKD-EPI sin ajustar a superficie (mL/min)', 36], ['Cockcroft-Gault (mL/min)', 29]],
+    fuente: 'Cálculo propio con las ecuaciones publicadas',
+  },
+  // KDIGO 2024. PMID 38490803 y 40197825
+  'renal-ruta-ajuste': {
+    forma: 'pasos', titulo: 'Cómo ajustar un medicamento por función renal',
+    datos: [
+      ['Reunir el dato', 'Creatinina con fecha, edad, peso y talla'],
+      ['Estimar la función', 'Con la ecuación que pide la ficha técnica'],
+      ['Buscar el medicamento', 'Corte, dosis y contraindicaciones'],
+      ['Proponer por escrito', 'Dosis, intervalo o cambio de medicamento'],
+      ['Fijar el control', 'Examen, síntoma y fecha'],
+    ],
+    fuente: 'A partir de KDIGO 2024',
+  },
+  // Weersink RA, et al. Drug Saf 2018. PMID 29330714
+  'hepatica-seguridad-218': {
+    forma: 'barras', max: 60, formato: (n) => coma(n, 0), titulo: 'En cirrosis, muchas preguntas siguen abiertas',
+    sub: 'Recomendaciones de seguridad por categoría (218 en total)',
+    datos: [['Sin riesgos adicionales conocidos', 60], ['Depende de la gravedad', 57], ['Seguridad desconocida', 39], ['Inseguro', 30], ['Seguro', 29], ['Con riesgos adicionales', 3]],
+    fuente: 'Datos: Weersink et al., 2018. 209 medicamentos',
+  },
+  // LATINDILI. PMID 38992407
+  'hepatica-causas-latinoamerica': {
+    forma: 'barras', max: 31, formato: pct(0), titulo: 'Qué daña el hígado en Latinoamérica',
+    sub: 'Grupos responsables de daño hepático por medicamentos',
+    datos: [['Antiinfecciosos', 31], ['Musculoesqueléticos', 12], ['Antineoplásicos e inmunomoduladores', 11], ['Hierbas y suplementos', 9]],
+    fuente: 'Datos: red LATINDILI, 2024. 468 casos',
+  },
+  // PMID 29058038 y 24616171
+  'interacciones-potencial-real': {
+    forma: 'barras', max: 67, formato: (n) => (Number.isInteger(n) ? `${n} %` : `${coma(n)} %`), titulo: 'De la alerta al daño',
+    sub: 'Cuatro formas de medir las interacciones, en estudios distintos',
+    datos: [['Interacción potencial, cuidado intensivo', 67], ['Interacción potencial, hospitalización', 33], ['Ingresos por reacción adversa con interacción', 22.2], ['Ingresos causados por una interacción', 1.1]],
+    fuente: 'Datos: metaanálisis de 2018 y revisión sistemática de 2014',
+  },
+  'interacciones-cinco-preguntas': {
+    forma: 'pasos', titulo: 'Cinco preguntas antes de llamar al médico',
+    datos: [
+      ['¿Qué tan grave sería?', 'Muerte y hospitalización pesan más que un malestar'],
+      ['¿Esta persona tiene más riesgo?', 'Edad, riñón, hígado y número de medicamentos'],
+      ['¿Cuándo aparecería?', 'Días o semanas: define la fecha del control'],
+      ['¿Hay una alternativa?', 'Cambiar, separar las tomas o acortar'],
+      ['¿Cómo se vigila?', 'Un examen, un síntoma y una fecha'],
+    ],
+    fuente: 'Elaboración propia',
+  },
+  // GBD 2021 AMR, Lancet 2024. PMID 39299261
+  'antibioticos-muertes-2021-2050': {
+    forma: 'pares', max: 8.22, formato: (n) => coma(n, 2), series: ['2021', '2050 (proyección)'],
+    titulo: 'La resistencia bacteriana va en aumento', sub: 'Muertes en el mundo por año, en millones',
+    datos: [['Atribuibles a la resistencia', 1.14, 1.91], ['Asociadas a la resistencia', 4.71, 8.22]],
+    fuente: 'Datos: Global Burden of Disease, 2024',
+  },
+  // IDSA/SHEA. PMID 27080992
+  'antibioticos-pausa-48-horas': {
+    forma: 'pasos', titulo: 'La pausa de las 48 a 72 horas',
+    datos: [
+      ['¿Sigue pareciendo una infección bacteriana?', 'Si no, se propone suspender'],
+      ['¿Qué dice el cultivo?', 'Leer el antibiograma completo'],
+      ['¿Se puede reducir el espectro?', 'El más estrecho que cubra la bacteria'],
+      ['¿Puede pasar a vía oral?', 'Si come, absorbe y está estable'],
+      ['¿Qué día termina?', 'Fecha escrita en la historia clínica'],
+    ],
+    fuente: 'A partir de la guía IDSA/SHEA 2016',
+  },
+  // Budnitz DS, et al. N Engl J Med 2011. PMID 22111719
+  'alto-riesgo-hospitalizaciones': {
+    forma: 'barras', max: 33.3, formato: pct(1), titulo: 'Cuatro grupos, dos de cada tres hospitalizaciones',
+    sub: 'Reacciones a medicamentos que llevaron a hospitalización en mayores de 65 años',
+    datos: [['Warfarina', 33.3], ['Insulinas', 13.9], ['Antiagregantes orales', 13.3], ['Hipoglucemiantes orales', 10.7]],
+    fuente: 'Datos: Budnitz et al., 2011. Estados Unidos',
+  },
+  'alto-riesgo-niveles-barreras': {
+    forma: 'tarjetas', titulo: 'No todas las barreras protegen igual',
+    datos: [
+      ['1. Impiden el error', 'Potasio concentrado fuera del servicio; vincristina en bolsa pequeña', 'Las más firmes: no dependen de la memoria'],
+      ['2. Lo dificultan', 'Código de barras, una sola concentración, bombas con límites', 'Fallan si se ignoran las alertas'],
+      ['3. Piden atención', 'Etiquetas, carteles, capacitación, doble verificación', 'Las más débiles si van solas'],
+    ],
+    fuente: 'Elaboración propia',
+  },
+  // Cochrane 2023. PMID 37647086 (cohortes)
+  'embarazo-antiepilepticos': {
+    forma: 'barras', max: 9.8, formato: pct(1), apagada: ['Mujeres sin epilepsia'], titulo: 'No todos los antiepilépticos tienen el mismo riesgo',
+    sub: 'Hijos con malformaciones mayores, según el medicamento en el embarazo',
+    datos: [['Valproato', 9.8], ['Fenobarbital', 6.3], ['Fenitoína', 5.4], ['Carbamazepina', 4.7], ['Mujeres sin epilepsia', 2.1]],
+    fuente: 'Datos: revisión Cochrane, 2023. Estudios de cohorte',
+  },
+  // Ahlqvist VH, et al. JAMA 2024. PMID 38592388
+  'embarazo-paracetamol-hermanos': {
+    forma: 'pares', max: 1.07, formato: (n) => coma(n, 2), series: ['Toda la población', 'Comparación entre hermanos'],
+    titulo: 'Paracetamol: al comparar hermanos, la asociación desaparece',
+    sub: 'Razón de riesgo (HR). El valor 1 significa sin diferencia',
+    datos: [['Autismo', 1.05, 0.98], ['TDAH', 1.07, 0.98]],
+    fuente: 'Datos: Ahlqvist et al., 2024. 2,5 millones de niños en Suecia',
+  },
 };

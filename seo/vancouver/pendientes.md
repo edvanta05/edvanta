@@ -2,7 +2,7 @@
 
 Auditoría del 30 de diciembre de 2026 con `scripts/referencias-vancouver.mjs auditar` en `atencion-farmaceutica`, `salud`, `feliz-sin-tiroides` y `calidad-farmaceutica`.
 
-Las referencias que se comprobaron en PubMed ya quedaron en estilo Vancouver, con DOI y PMID. Eso prueba que el artículo existe y que el enlace lleva a él. **No prueba que respalde la frase**: ese cotejo solo se hizo en los seis artículos del lote 3 y en las frases corregidas de `feliz-sin-tiroides`.
+Las referencias que se comprobaron en PubMed ya quedaron en estilo Vancouver, con DOI y PMID. Eso prueba que el artículo existe y que el enlace lleva a él. **No prueba que respalde la frase**: ese cotejo solo se hizo en los doce artículos de los lotes 3 y 4 y en las frases corregidas de `feliz-sin-tiroides`.
 
 ## 1. Artículos de revista que no se localizaron en PubMed
 
@@ -14,7 +14,6 @@ Hay que encontrarlos en la revista original o cambiarlos por una fuente verifica
 - Armando P, Semería N, Tenllado M, Sola N. Seguimiento farmacoterapéutico en pacientes ambulatorios: adaptación del Método Dáder. Seguim Farmacoter. 2005;3(2):58-64. — en `metodo-dader-seguimiento-farmacoterapeutico`
 - Comité de Consenso. Tercer Consenso de Granada sobre Problemas Relacionados con Medicamentos (PRM) y Resultados Negativos asociados a la Medicación (RNM). Ars Pharm. 2007;48(1):5-17. — en `clasificacion-prm-rnm-ejemplos-clinicos`, `problemas-farmacoterapeuticos-identificacion-clasificacion`
 - Haddad PM, Anderson IM. Recognising and managing antidepressant discontinuation symptoms. Adv Psychiatr Treat. 2007;13(6):447-57. — en `salud-mental-psicofarmacos-rol-farmaceutico`
-- Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2012 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int Suppl. 2013;3:1-150. — en `insuficiencia-renal-ajuste-farmacos`
 - Machuca M, Fernández-Llimós F, Faus MJ. Método Dáder. Guía de seguimiento farmacoterapéutico. Pharm Care Esp. 2003;5:215-22. — en `metodo-dader-seguimiento-farmacoterapeutico`
 - Murad MS, et al. A meta-analysis of pharmaceutical care interventions to improve medication adherence. J Am Pharm Assoc. 2020;60(5):e64-e75. — en `entrevista-farmaceutica-claves-comunicacion-clinica`
 - Ramalho de Oliveira D, et al. Pharmaceutical care in Brazil: from philosophy to practice. Pharm Pract. 2011;9(1):1-7. — en `plan-cuidados-farmacoterapeutico-diseno-seguimiento`
@@ -79,11 +78,10 @@ No están en PubMed por su naturaleza. Falta añadirles enlace oficial y comprob
 - World Health Organization. The Importance of Pharmacovigilance: Safety Monitoring of Medicinal Products. Geneva: WHO; 2002. — en 1 artículo
 - World Health Organization. WHO Guidelines for the Pharmacological and Radiotherapeutic Management of Cancer Pain in Adults and Adolescents. Geneva: WHO; 2018. — en 1 artículo
 
-## 3. Artículos profesionales con pocas citas en el texto, o ninguna (33)
+## 3. Artículos profesionales con pocas citas en el texto, o ninguna (27)
 
 Tienen lista de referencias, pero el lector no puede saber qué dato respalda cada una. Son los candidatos a reescritura, en lotes de seis como máximo.
 
-- `antibioticos-uso-racional-resistencia` (2)
 - `atencion-farmaceutica-modelo-minnesota` (3)
 - `atencion-farmaceutica-pacientes-cronico` (1)
 - `conciliacion-medicamentosa-guia-practica` (3)
@@ -96,15 +94,10 @@ Tienen lista de referencias, pero el lector no puede saber qué dato respalda ca
 - `evidencia-cientifica-farmacia-practica-basada` (1)
 - `farmacia-comunitaria-servicios-profesionales` (1)
 - `farmacocinetica-clinica-ajuste-de-dosis` (1)
-- `farmacos-embarazo-lactancia-seguridad` (1)
 - `farmacos-pediatricos-dosificacion-segura` (1)
 - `farmacovigilancia-reporte-ram-paso-a-paso` (3)
 - `gestion-integral-farmacoterapia-fundamentos` (0)
 - `indicadores-servicio-farmaceutico` (2)
-- `insuficiencia-hepatica-ajuste-farmacos` (2)
-- `insuficiencia-renal-ajuste-farmacos` (1)
-- `interacciones-medicamentosas-deteccion-manejo` (1)
-- `medicamentos-alto-riesgo-estrategias-seguridad` (2)
 - `metodo-dader-seguimiento-farmacoterapeutico` (2)
 - `paciente-polidrogado-manejo-integral` (4)
 - `pharmacotherapy-workup-cipolle-strand-morley` (0)

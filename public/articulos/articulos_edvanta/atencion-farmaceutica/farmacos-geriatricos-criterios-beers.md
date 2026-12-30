@@ -207,7 +207,7 @@ La tabla 2 es una selección, no la lista completa. Los estudios de prevalencia 
 
 ## Para seguir aprendiendo
 
-- Fórmate con el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edvanta.
+- Fórmate con el [curso de farmacología renal](/curso-de-farmacologia-renal) de Edvanta.
 - Revisa el [ajuste de fármacos en insuficiencia renal](/articulos/insuficiencia-renal-ajuste-farmacos).
 - Mejora la constancia con la guía de [adherencia terapéutica](/articulos/adherencia-terapeutica-intervenciones-efectivas).
 - Complementa con [farmacología clínica de Edutin](https://edutin.com/sh-7429) y [prácticas clínicas de Edutin](https://edutin.com/sh-20798).
