@@ -1,3 +1,4 @@
+import PortadaStudio from '../../components/PortadaStudio';
 /**
  * ============================================================
  *  EbookVenta.jsx — /ebooks/:slug · La página de cada ebook
@@ -44,7 +45,7 @@ export function datosDeEbook(e, col) {
     '@type': 'Book',
     name: nombreDeEbook(e, col),
     description: e.descripcion,
-    image: `${SITIO}${e.portada}`,
+    image: new URL(e.portada, SITIO).href,
     url,
     inLanguage: 'es',
     bookFormat: 'https://schema.org/EBook',
@@ -117,7 +118,7 @@ export default function EbookVenta() {
       title: `${nombreDeEbook(e, col)} | Ebook Edvanta`,
       description: e.descripcion,
       canonical: url,
-      image: `${SITIO}${e.portada}`,
+      image: new URL(e.portada, SITIO).href,
       imageAlt: `Portada de ${e.titulo}`,
       type: 'product',
       jsonLdId: 'ebook',
@@ -230,7 +231,7 @@ export default function EbookVenta() {
                 {hermanos.map((h) => (
                   <li key={h.slug} className={h.slug === e.slug ? 'eb-actual' : undefined}>
                     <Link to={`/ebooks/${h.slug}`} aria-current={h.slug === e.slug ? 'page' : undefined}>
-                      <span className="bk3"><img src={h.portada} alt="" width="640" height="904" loading="lazy" decoding="async" /></span>
+                      <span className="bk3"><PortadaStudio src={h.portada} alt="" width="640" height="904" loading="lazy" decoding="async" /></span>
                       <small>{h.volumen ? `Volumen ${h.volumen.n}` : h.edicion}</small>
                       <h3>{h.titulo}</h3>
                       {seVende(h) && <span className="ul">{pesos(h.precio)}</span>}

@@ -1,3 +1,4 @@
+import PortadaStudio from '../components/PortadaStudio';
 /**
  * ============================================================
  *  BibliotecaHome.jsx — Inicio de edvanta.co (profesionales)
@@ -215,7 +216,7 @@ function FilaDeGuias({ fila, guias }) {
     <div className="bks">
       {guias.map((g) => (
         <Link key={g.slug} to={`/guia/${g.slug}`} onClick={medir(fila, { guia: g.slug })}>
-          <img src={portadaChica(g.portada)} width="400" height="600" loading="lazy" decoding="async" alt={`Portada: ${g.titulo}`} />
+          <PortadaStudio src={portadaChica(g.portada)} width="400" height="600" loading="lazy" decoding="async" alt={`Portada: ${g.titulo}`} />
           <b>{g.titulo}</b>
           <span className="lk">Ver la guía<Flecha /></span>
         </Link>
@@ -365,7 +366,7 @@ function SeccionKits({ onAbrir }) {
               aria-haspopup="dialog"
               onClick={(e) => { e.preventDefault(); medir('guias', { guia: k.slug })(); onAbrir(k.kit); }}
             >
-              <img src={k.portada ? portadaChica(k.portada) : k.imagen} width="400" height="600" loading="lazy" decoding="async" alt={`Portada: ${k.nombre}`} />
+              <PortadaStudio src={k.portada ? portadaChica(k.portada) : k.imagen} width="400" height="600" loading="lazy" decoding="async" alt={`Portada: ${k.nombre}`} />
               <b>{k.nombre}</b>
               <span className="precio">{formatoPrecio(k.precio)}</span>
               <span className="lk">Ver el kit<Flecha /></span>

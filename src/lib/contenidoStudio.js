@@ -133,8 +133,8 @@ export function portadasPublicadas() {
     const promesa = pedir('/api/contenido?tipo=guia').then(r => {
       const mapa = new Map();
       for (const c of r?.contenidos || []) {
-        if (c.formato === 'ficha' && c.ruta?.startsWith('/guia/') && c.portada?.src) {
-          mapa.set(c.ruta.slice(6), c.portada.src);
+        if (c.formato === 'ficha' && /^\/(?:guia|ebooks)\//.test(c.ruta) && c.portada?.src) {
+          mapa.set(c.ruta, c.portada.src);
         }
       }
       return mapa;

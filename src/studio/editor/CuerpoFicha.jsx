@@ -114,15 +114,16 @@ export default function CuerpoFicha({ datos, onChange, soloLectura = false, cont
   for (const c of visibles) { let g = grupos.find((x) => x.clave === c.grupo); if (!g) { g = { clave: c.grupo, campos: [] }; grupos.push(g); } g.campos.push(c); }
   const abrirTodo = Boolean(buscar) || soloCambios || grupos.length <= 3;
   const clave = contenido?.tipo === 'guia' && contenido.ruta?.startsWith('/guia/') ? contenido.ruta.slice(6) : '';
-  const tapa = portadaVisible(portadaDe(clave));
+  const ebook = contenido?.tipo === 'guia' && /^\/ebooks\/[a-z0-9-]+$/.test(contenido.ruta);
+  const tapa = ebook ? '/img' + contenido.ruta + '.webp' : portadaVisible(portadaDe(clave));
   const hayVenta = !comercial && campos.some((c) => c.clase === 'comercial');
 
   return (
     <div className="flex flex-col gap-5">
       {tapa && <section className="space-y-2">
-        <CampoMedio clase="imagen" etiqueta="Portada de la guía" soloBiblioteca soloLectura={soloLectura}
+        <CampoMedio clase="imagen" etiqueta={ebook ? 'Portada del ebook' : 'Portada de la guía'} soloBiblioteca soloLectura={soloLectura}
           valor={datos.portada || tapa} onChange={(ref) => onChange((d) => ({ ...d, portada: ref }))} />
-        <p className="text-sm">Usa una imagen vertical 2:3, idealmente de 800 × 1200 px. Márcala como pública. La portada cambia en la página y el catálogo al publicar.</p>
+        <p className="text-sm">Usa una imagen vertical de {ebook ? '640 × 904' : '800 × 1200'} px. Márcala como pública. La portada cambia en la página y el catálogo al publicar.</p>
         {!soloLectura && datos.portada && <Button size="sm" variant="ghost" onClick={() => onChange((d) => {
           const copia = { ...d };
           delete copia.portada;

@@ -1,3 +1,4 @@
+import PortadaStudio from '../components/PortadaStudio';
 /**
  * ============================================================
  *  RecursoLevotiroxina.jsx — /recurso/levotiroxina
@@ -162,7 +163,7 @@ export default function RecursoLevotiroxina() {
                   <h2>Recibe la guía</h2>
                   <p>Deja tu nombre y tu correo. El PDF se abre en esta misma página y lo puedes descargar.</p>
                 </div>
-                <img className="pr-portada" src="/img/portadas/como-tomar-la-levotiroxina-correctamente.webp" alt="Portada de la guía «Cómo tomar la levotiroxina correctamente», de Karla Hernández, química farmacéutica" width="800" height="1200" loading="lazy" decoding="async" />
+                <PortadaStudio className="pr-portada" src="/img/portadas/como-tomar-la-levotiroxina-correctamente.webp" alt="Portada de la guía «Cómo tomar la levotiroxina correctamente», de Karla Hernández, química farmacéutica" width="800" height="1200" loading="lazy" decoding="async" />
               </Pg>
               <div className="in-form prf-form">
                 <h3>Tu guía en PDF</h3>
@@ -219,7 +220,7 @@ export default function RecursoLevotiroxina() {
               <div>
                 <Cabeza titulo="Si quieres seguir leyendo" />
                 <div className="pr-libro">
-                  <img src="/img/portadas/coleccion-bienestar-tiroideo.webp" alt="Portada de la Colección Bienestar Tiroideo desde 0" width="800" height="1200" loading="lazy" decoding="async" />
+                  <PortadaStudio src="/img/portadas/coleccion-bienestar-tiroideo.webp" alt="Portada de la Colección Bienestar Tiroideo desde 0" width="800" height="1200" loading="lazy" decoding="async" />
                   <div>
                     <h3>Colección Bienestar Tiroideo</h3>
                     <p>Alimentación, síntomas del día a día, organización del tratamiento y cómo leer tus laboratorios (TSH, T4 y T3).</p>

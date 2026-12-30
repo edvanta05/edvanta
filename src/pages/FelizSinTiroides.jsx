@@ -1,3 +1,4 @@
+import PortadaStudio from '../components/PortadaStudio';
 /**
  * ============================================================
  *  FelizSinTiroides.jsx — /feliz-sin-tiroides
@@ -88,7 +89,7 @@ function Ebook({ e, oculto, onComprar }) {
     <Enlace {...destino} className="ebook" hidden={oculto} onClick={() => onComprar(e)}>
       <span className="bk3">
         {guia && <InsigniaDescuento className="absolute right-3 top-3 z-10" />}
-        <img
+        <PortadaStudio
           src={portadaChica(e.cover?.image)}
           alt={`Portada de ${e.name}`}
           width="400"
