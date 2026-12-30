@@ -35,7 +35,7 @@ import { conOrigen } from '../lib/hotmart';
 import { updatePageSeo } from '../utils/seo';
 import PortadaStudio from '../components/PortadaStudio';
 import { useFicha } from '../lib/contenidoStudio';
-import { esPortadaFinal, portadaChica } from '../data/portadas';
+import { esPortadaFinal, portadaChica, portadaVisible } from '../data/portadas';
 
 const SITIO = 'https://edvanta.co';
 const TONO_PORTADA = { edvanta: 0, atenfarma: 1, fst: 2 };
@@ -49,7 +49,7 @@ function Portada({ guia, principal = false }) {
   return (
     <span className="bk3">
       <Imagen
-        src={principal ? guia.portada : portadaChica(guia.portada)}
+        src={principal ? portadaVisible(guia.portada) : portadaChica(guia.portada)}
         alt={principal ? `Portada de «${guia.titulo}»` : ''}
         width={vertical ? 800 : 900}
         height={vertical ? 1200 : 900}

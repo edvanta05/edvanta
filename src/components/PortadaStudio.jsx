@@ -1,3 +1,4 @@
+import { portadaVisible } from '../data/portadas';
 import { useEffect, useState } from 'react';
 import { portadasPublicadas } from '../lib/contenidoStudio';
 
@@ -13,5 +14,5 @@ export default function PortadaStudio({ src, alt, onError, ...props }) {
     return () => { activa = false; };
   }, [clave]);
   const nueva = cambio?.clave === clave && cambio?.url;
-  return <img {...props} alt={alt} src={nueva || src} onError={nueva ? () => cambiar(null) : onError} />;
+  return <img {...props} alt={alt} src={nueva || portadaVisible(src)} onError={nueva ? () => cambiar(null) : onError} />;
 }

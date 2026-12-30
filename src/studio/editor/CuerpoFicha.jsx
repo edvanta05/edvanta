@@ -6,7 +6,7 @@ import { memo, useCallback, useEffect, useId, useMemo, useRef, useState } from '
 import { ArrowDown, ArrowUp, Lock, Plus, RotateCcw, Trash2 } from 'lucide-react';
 import { leerRuta, ponerRuta } from '../../../api/lib/estudio/rutas.js';
 import CampoMedio from './bloques/CampoMedio';
-import { portadaDe } from '../../data/portadas';
+import { portadaDe, portadaVisible } from '../../data/portadas';
 import { plural } from '../../aula/labels';
 import { Button, IconButton } from '../../aula/ui/Button';
 import { Checkbox } from '../../aula/ui/Form';
@@ -114,7 +114,7 @@ export default function CuerpoFicha({ datos, onChange, soloLectura = false, cont
   for (const c of visibles) { let g = grupos.find((x) => x.clave === c.grupo); if (!g) { g = { clave: c.grupo, campos: [] }; grupos.push(g); } g.campos.push(c); }
   const abrirTodo = Boolean(buscar) || soloCambios || grupos.length <= 3;
   const clave = contenido?.tipo === 'guia' && contenido.ruta?.startsWith('/guia/') ? contenido.ruta.slice(6) : '';
-  const tapa = portadaDe(clave);
+  const tapa = portadaVisible(portadaDe(clave));
   const hayVenta = !comercial && campos.some((c) => c.clase === 'comercial');
 
   return (
