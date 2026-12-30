@@ -194,6 +194,10 @@
    ]
   }
  ],
+ "piezasSinClave": {
+  "clase": "Procedimiento: uso de la ficha comercial, la guía rápida y las piezas de visita frente al prescriptor",
+  "descripcion": "Pieza de visita cargada en Materiales de campo. Ábrela antes de salir a campo, ubica en qué paso de la visita la usas y respeta lo que dice su uso: si es de uso interno, es para tu preparación y no se muestra ni se entrega al médico."
+ },
  "unidades": [
   {
    "title": "Unidad 1 · Fundamentos de LIRATIDA®: producto, farmacología y reglas de comunicación",

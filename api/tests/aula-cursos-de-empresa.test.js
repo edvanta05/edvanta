@@ -637,4 +637,54 @@ describe('revisión nueva de un paquete ya sembrado', () => {
     expect(halladas.sinUsar).toEqual([{ tipo: 'lamina', publico: 'medico', estado: 'borrador', comoEnlace: true }]);
     expect(JSON.stringify(halladas)).not.toContain('Lámina');
   });
+
+  it('las piezas que no son ningún archivo del paquete (las láminas) entran a la clase de piezas de visita con su propio título', async () => {
+    const dir = await mkdtemp(path.join(tmpdir(), 'laminas-'));
+    try {
+      const paquete = JSON.parse(await readFile(path.join(DIR_PAQUETES, 'liratida-pharmarket.json'), 'utf8'));
+      expect(paquete.piezasSinClave.clase).toMatch(/^Procedimiento: uso de la ficha comercial/);
+      await writeFile(path.join(dir, 'liratida-pharmarket.json'), JSON.stringify(paquete));
+      const { id: cursoId } = await cursoVigente(t.db, 'liratida-pharmarket');
+      for (const [titulo, url] of [['Lámina de apertura', 'https://drive.google.com/file/d/lam1/view'], ['Lámina de cierre', 'https://drive.google.com/file/d/lam2/view']]) {
+        await t.db.query(
+          `INSERT INTO aula_field_materials (company_id, title, kind, audience, external_url, status)
+           VALUES ($1, $2, 'lamina', 'interno', $3, 'borrador')`, [empresaId, titulo, url],
+        );
+      }
+      const contenido = Buffer.from('%PDF-1.4 lamina');
+      await t.storage.writeFile('material/lamina-3.pdf', contenido);
+      const { rows: [f] } = await t.db.query(
+        `INSERT INTO aula_files (storage_key, original_name, mime_type, extension, size_bytes, received_bytes, purpose, status)
+         VALUES ('material/lamina-3.pdf', 'lamina-3.pdf', 'application/pdf', 'pdf', $1, $1, 'material', 'listo') RETURNING id`, [contenido.length],
+      );
+      await t.db.query(
+        `INSERT INTO aula_field_materials (company_id, title, kind, audience, file_id, status, summary)
+         VALUES ($1, 'Lámina de dosificación', 'lamina', 'interno', $2, 'borrador', 'Se usa en el paso de presentar.')`, [empresaId, f.id],
+      );
+
+      const hechos = await sincronizarArchivosDePaquetes(t.db, { dir, storage: t.storage });
+      expect(hechos).toHaveLength(1);
+      const { rows: bloques } = await t.db.query(
+        `SELECT b.type, b.data FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
+          WHERE l.course_id = $1 AND l.title = $2 AND b.deleted_at IS NULL AND b.data->>'title' LIKE 'Material de campo · Lámina%'
+          ORDER BY b.sort_order`, [cursoId, paquete.piezasSinClave.clase],
+      );
+      expect(bloques.map((b) => [b.type, b.data.title])).toEqual([
+        ['enlace', 'Material de campo · Lámina de apertura'],
+        ['enlace', 'Material de campo · Lámina de cierre'],
+        ['pdf', 'Material de campo · Lámina de dosificación'],
+      ]);
+      expect(bloques[2].data.description).toBe('Se usa en el paso de presentar.');
+      expect(bloques[0].data.description).toMatch(/^Pieza de visita cargada en Materiales de campo/);
+      // Ninguna otra clase las recibe, y una segunda vuelta no repite nada.
+      const { rows: [{ n }] } = await t.db.query(
+        `SELECT count(*)::int AS n FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id
+          WHERE l.course_id = $1 AND b.deleted_at IS NULL AND b.data->>'title' LIKE 'Material de campo · Lámina%'`, [cursoId],
+      );
+      expect(n).toBe(3);
+      expect(await sincronizarArchivosDePaquetes(t.db, { dir, storage: t.storage })).toEqual([]);
+    } finally {
+      await rm(dir, { recursive: true, force: true });
+    }
+  });
 });

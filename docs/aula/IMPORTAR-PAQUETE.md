@@ -196,7 +196,12 @@ completo; sin tildes ni mayúsculas). Cada pieza sirve a un solo archivo, y
 solo si es del mismo tipo (un PDF para un PDF). Una pieza que es un enlace
 (Drive u otro sitio, sin archivo subido al aula) entra como bloque «enlace»
 en el lugar de su PDF, y después del kit si la clase no tiene ese PDF; el
-enlace abre donde esté guardado, así que quien lo abra necesita permiso allí. La copia como
+enlace abre donde esté guardado, así que quien lo abra necesita permiso allí.
+Con `"piezasSinClave": { "clase": "<título de la clase>", "descripcion": "…" }`,
+toda pieza de la empresa que no es ninguno de los archivos del paquete (las
+láminas, por ejemplo) entra al final de esa clase con su propio título
+(«Material de campo · <título>») y su resumen, o esa descripción si no tiene:
+como enlace, o como PDF copiado si la pieza tiene su PDF en el aula. La copia como
 contenido de clase (otro objeto en el almacenamiento, bajo `paquetes/`, para
 que retirar la pieza no rompa la clase). Una pieza publicada sigue su sello:
 si solo se muestra, queda en la clase sin descarga y no entra al kit de

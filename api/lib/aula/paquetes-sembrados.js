@@ -149,7 +149,7 @@ export async function materialesDeCampo(db, paquete, companyId) {
   if (!declarados.length || !companyId) return {};
   const filas = await many(
     db,
-    `SELECT m.id AS pieza_id, f.id, f.original_name, f.extension, m.title, m.kind, m.audience, m.code, m.status, m.external_url,
+    `SELECT m.id AS pieza_id, f.id, f.original_name, f.extension, m.title, m.summary, m.kind, m.audience, m.code, m.status, m.external_url,
             (m.valid_until IS NOT NULL AND m.valid_until < (now() AT TIME ZONE 'America/Bogota')::date) AS vencida,
             (m.status <> 'publicado' OR m.can_print OR m.can_email OR m.can_message OR m.can_social) AS descargable
        FROM aula_field_materials m
@@ -202,6 +202,17 @@ export async function materialesDeCampo(db, paquete, companyId) {
   Object.defineProperty(out, 'sinUsar', {
     enumerable: false,
     value: filas.filter((x) => !usadas.has(x.pieza_id)).map((x) => ({ tipo: x.kind, publico: x.audience, estado: x.status, comoEnlace: !x.id })),
+  });
+  // Las mismas, completas, para ponerlas en la clase de «piezasSinClave».
+  Object.defineProperty(out, 'piezasSinUsar', {
+    enumerable: false,
+    value: filas.filter((x) => !usadas.has(x.pieza_id)).map((x) => ({
+      piezaId: Number(x.pieza_id),
+      titulo: String(x.title || '').trim(),
+      resumen: String(x.summary || '').trim(),
+      ...(x.id ? { fileId: Number(x.id), extension: String(x.extension || '').toLowerCase() } : { url: x.external_url }),
+      descargable: Boolean(x.descargable),
+    })),
   });
   return out;
 }
@@ -257,7 +268,42 @@ export async function archivosParaRevision(db, paquete, { companyId, storage = n
       if (copia.nueva) copiados.push(k);
     }
   }
-  return { ids, sinDescarga, copiados, enlaces };
+  // Las piezas que no son ningún archivo del paquete van a la clase de
+  // «piezasSinClave», con su propio título: un enlace, o su PDF copiado.
+  const extras = [];
+  const destino = paquete?.piezasSinClave;
+  if (destino && destino.clase) {
+    const piezasSinUsar = [...(piezas.piezasSinUsar || [])].sort((a, b) => a.titulo.localeCompare(b.titulo, 'es') || a.piezaId - b.piezaId);
+    for (const p of piezasSinUsar) {
+      const title = `Material de campo · ${p.titulo || 'pieza de visita'}`.slice(0, 200);
+      const description = (p.resumen || String(destino.descripcion || '')).slice(0, 500);
+      if (p.url) {
+        extras.push({ type: 'enlace', deMaterial: true, data: { url: p.url, title, description } });
+      } else if (p.fileId && p.extension === 'pdf' && storage) {
+        const clave = `pieza-${p.piezaId}`;
+        const copia = await copiarComoContenido(db, storage, p.fileId, now);
+        ids.set(clave, copia.id);
+        if (copia.nueva) copiados.push(clave);
+        if (!p.descargable) sinDescarga.add(clave);
+        extras.push({ type: 'pdf', archivo: clave, allowDownload: p.descargable, data: { title, description } });
+      }
+    }
+  }
+  return { ids, sinDescarga, copiados, enlaces, extras };
+}
+
+/** El paquete con las piezas sin clave agregadas al final de su clase. */
+export function conPiezasSinClave(paquete, extras) {
+  const clase = paquete?.piezasSinClave?.clase;
+  if (!extras?.length || !clase) return paquete;
+  const t = (x) => String(x || '').normalize('NFC').trim().toLowerCase();
+  return {
+    ...paquete,
+    unidades: paquete.unidades.map((u) => ({
+      ...u,
+      clases: u.clases.map((c) => (t(c.title) === t(clase) ? { ...c, bloques: [...c.bloques, ...extras] } : c)),
+    })),
+  };
 }
 
 /** La revisión del paquete (2 en adelante), o null si es la primera. */
@@ -391,8 +437,8 @@ async function aplicarRevision(db, paquete, clave, revision, { now, log, hechos,
       const r = await db.tx(async (tx) => {
         const vigente = await cursoVigente(tx, clave);
         if (!vigente) throw new Error('No hay un curso publicado de este paquete donde aplicar la revisión.');
-        const { ids, sinDescarga, copiados, enlaces } = await archivosParaRevision(tx, paquete, { companyId: vigente.company_id, storage, now });
-        const resumen = await aplicarEnElLugar(tx, paquete, { cursoId: vigente.id, ids, sinDescarga, enlaces, revision, now });
+        const { ids, sinDescarga, copiados, enlaces, extras } = await archivosParaRevision(tx, paquete, { companyId: vigente.company_id, storage, now });
+        const resumen = await aplicarEnElLugar(tx, conPiezasSinClave(paquete, extras), { cursoId: vigente.id, ids, sinDescarga, enlaces, revision, now });
         resumen.copiadosDeMaterialesDeCampo = copiados;
         await tx.query(GUARDAR_HECHO, [fila, vigente.id, now]);
         await tx.query('UPDATE aula_paquetes_sembrados SET course_id = $2, updated_at = $3 WHERE clave = $1', [clave, vigente.id, now]);
@@ -451,9 +497,9 @@ export async function sincronizarArchivosDePaquetes(db, { dir = DIR_PAQUETES, st
       const r = await db.tx(async (tx) => {
         const vigente = await cursoVigente(tx, clave);
         if (!vigente) return null;
-        const { ids, sinDescarga, copiados, enlaces } = await archivosParaRevision(tx, paquete, { companyId: vigente.company_id, storage, now });
-        if (!ids.size && !enlaces.size) return null;
-        const resumen = await aplicarEnElLugar(tx, paquete, {
+        const { ids, sinDescarga, copiados, enlaces, extras } = await archivosParaRevision(tx, paquete, { companyId: vigente.company_id, storage, now });
+        if (!ids.size && !enlaces.size && !extras.length) return null;
+        const resumen = await aplicarEnElLugar(tx, conPiezasSinClave(paquete, extras), {
           cursoId: vigente.id, ids, sinDescarga, enlaces, revision: revisionDe(paquete) || 1, now, soloArchivos: true,
         });
         return resumen.agregados || resumen.actualizados ? { courseId: vigente.id, copiados, ...resumen } : null;
