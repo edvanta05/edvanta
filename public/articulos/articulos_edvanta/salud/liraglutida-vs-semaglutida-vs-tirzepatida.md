@@ -107,16 +107,16 @@ Sobre salud mental, la EMA concluyó en 2024 que la evidencia no apoya una relac
 
 - **Inhibidores de la DPP-4:** no se combinan. No suman control de la glucosa (9.18) [3].
 - **Warfarina:** vigilar el INR al iniciar [4,12].
-- **Anticonceptivos orales:** una dosis de tirzepatida redujo la concentración máxima del etinilestradiol en 59 %. La ficha recomienda anticoncepción durante el tratamiento [4]. Conviene que el médico revise el método, sobre todo al inicio y al subir la dosis.
+- **Anticonceptivos orales:** una dosis de tirzepatida redujo la concentración máxima del etinilestradiol en 59 %. La ficha europea no lo considera clínicamente relevante ni pide ajustar el anticonceptivo, pero recomienda anticoncepción durante el tratamiento [4]. La etiqueta de Estados Unidos es más estricta: pide pasar a un método que no sea por boca, o agregar uno de barrera, durante 4 semanas al empezar y 4 semanas después de cada aumento de dosis [16]. Pregunta a tu médico qué método te conviene.
 - **Embarazo:** no se usan. La semaglutida se suspende al menos 2 meses antes de un embarazo planeado [12]; la tirzepatida, al menos 1 mes [4].
 
 ## ¿Qué productos ilegales ha detectado el INVIMA?
 
-- «Semaglutida + B12», comercializada de forma fraudulenta (alerta 090-2024) [16].
-- Plumas falsificadas de semaglutida 1,34 mg/mL, lotes LP6F832, MP5E511, NAR0074 y NP5G443 [17].
-- «Tirzepatida inyectable 20 mg/mL» sin registro sanitario (alerta 95-2026) [18].
+- «Semaglutida + B12», comercializada de forma fraudulenta (alerta 090-2024) [17].
+- Plumas falsificadas de semaglutida 1,34 mg/mL, lotes LP6F832, MP5E511, NAR0074 y NP5G443 [18].
+- «Tirzepatida inyectable 20 mg/mL» sin registro sanitario (alerta 95-2026) [19].
 
-Ante la sospecha, compara lote y empaque, [consulta el registro sanitario](/articulos/como-consultar-registro-sanitario-invima), no dispenses y repórtalo. El INVIMA también publicó recomendaciones de uso adecuado para toda la clase [19].
+Ante la sospecha, compara lote y empaque, [consulta el registro sanitario](/articulos/como-consultar-registro-sanitario-invima), no dispenses y repórtalo. El INVIMA también publicó recomendaciones de uso adecuado para toda la clase [20].
 
 ## Caso para practicar: dos fórmulas y una nevera
 
@@ -191,7 +191,8 @@ En el [curso de farmacoterapia de la diabetes](/curso-de-farmacoterapia-de-la-di
 13. World Health Organization. The use of semaglutide medicines and risk of non-arteritic anterior ischemic optic neuropathy (NAION) [Internet]. Ginebra: WHO; 27 jun 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/news/item/27-06-2025-27-06-2025-semaglutide-medicines-naion)
 14. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Informe de seguridad No. 147-2025: riesgo de neuropatía óptica isquémica no arterial (NAION) con el uso de semaglutida [Internet]. Bogotá: INVIMA; 30 jul 2025 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/riesgo-de-neuropatia-optica-isquemica-no-arterial-naion-con-el-uso-de-semaglutida)
 15. European Medicines Agency (EMA). Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 8-11 April 2024 [Internet]. Ámsterdam: EMA; 12 abr 2024 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-8-11-april-2024)
-16. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria 090-2024: Semaglutida + B12, producto fraudulento [Internet]. Bogotá: INVIMA; 2024 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/semaglutida-b12)
-17. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria: Ozempic (1,34 mg/mL), semaglutida, lotes LP6F832, MP5E511, NAR0074 y NP5G443 [Internet]. Bogotá: INVIMA; 2024 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/ozempic-134-mgml-semaglutida-lotes-lp6f832-mp5e511-nar0074-np5g443)
-18. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria 95-2026: tirzepatida inyectable 20 mg/mL, producto fraudulento [Internet]. Bogotá: INVIMA; 2026 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/tirzepatida-inyectable-20mgml)
-19. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Informe de seguridad No. 143-2025: recomendaciones de uso adecuado de medicamentos análogos a GLP-1 [Internet]. Bogotá: INVIMA; 16 jul 2025 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/recomendaciones-de-uso-adecuado-de-medicamentos-con-el-grupo-de-principios-activos-analogos-a-glp-1)
+16. DailyMed [Internet]. Bethesda (MD): National Library of Medicine (US). Mounjaro (tirzepatide) injection, solution: prescribing information; actualizado en diciembre de 2026 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0)
+17. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria 090-2024: Semaglutida + B12, producto fraudulento [Internet]. Bogotá: INVIMA; 2024 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/semaglutida-b12)
+18. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria: Ozempic (1,34 mg/mL), semaglutida, lotes LP6F832, MP5E511, NAR0074 y NP5G443 [Internet]. Bogotá: INVIMA; 2024 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/ozempic-134-mgml-semaglutida-lotes-lp6f832-mp5e511-nar0074-np5g443)
+19. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria 95-2026: tirzepatida inyectable 20 mg/mL, producto fraudulento [Internet]. Bogotá: INVIMA; 2026 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/tirzepatida-inyectable-20mgml)
+20. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Informe de seguridad No. 143-2025: recomendaciones de uso adecuado de medicamentos análogos a GLP-1 [Internet]. Bogotá: INVIMA; 16 jul 2025 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/recomendaciones-de-uso-adecuado-de-medicamentos-con-el-grupo-de-principios-activos-analogos-a-glp-1)

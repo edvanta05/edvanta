@@ -78,7 +78,7 @@ Aquí conviene no mezclar fuentes.
 | Situación | Ficha técnica europea, 160/4,5 en polvo [7] | GINA 2026 [1] |
 |---|---|---|
 | En una sola ocasión | No más de 6 | No fija un número |
-| En un día, lo habitual | No más de 8 | No fija un número |
+| En un día, lo habitual | No más de 8. Si usa más, debe consultar para reevaluar el tratamiento | No fija un número |
 | Tope temporal | Hasta 12, por tiempo limitado | Más de 12 en 24 horas: consultar |
 | Niños de 6 a 11 años | MART no recomendado en menores de 12 | Con 80/4,5, más de 8 en 24 horas: consultar |
 
