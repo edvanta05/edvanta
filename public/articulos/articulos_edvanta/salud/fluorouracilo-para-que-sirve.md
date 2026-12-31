@@ -59,14 +59,16 @@ Busca atención de inmediato si tienes [1]:
 - Dolor en el pecho durante o después de la infusión
 - Palmas o plantas dolorosas, hinchadas o con ampollas
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Confusión, desorientación, somnolencia extrema, convulsiones o problemas para caminar o hablar
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Cuidados durante el tratamiento
 
-- Antes de empezar se puede estudiar la enzima DPD: si falta, la toxicidad es muy grave [1].
+- Antes de empezar se recomienda un examen de la enzima DPD: si falta, la toxicidad puede ser mortal. Pregunta si ya te lo hicieron [1].
 - Si tomas warfarina, avisa: el fluorouracilo aumenta su efecto [1].
 - Si llevas una bomba en casa, aprende qué hacer si se desconecta o se derrama, y cómo desechar los residuos.
+- No te apliques vacunas vivas durante el tratamiento [1].
 
 ## Embarazo y lactancia
 

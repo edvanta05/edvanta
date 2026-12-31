@@ -1,10 +1,10 @@
-El pertuzumab es un medicamento biológico: un anticuerpo monoclonal que bloquea al HER2 en un sitio distinto al del trastuzumab. Sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, junto con trastuzumab y quimioterapia. Se usa siempre en combinación: el doble bloqueo de HER2 es más completo que el de un solo anticuerpo.
+El pertuzumab es un medicamento biológico: un anticuerpo monoclonal que bloquea al HER2 en un sitio distinto al del trastuzumab. Sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, junto con trastuzumab y quimioterapia. Se usa siempre en combinación.
 
 > **En resumen**
 > - Sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, junto con trastuzumab y quimioterapia.
 > - Se administra por la vena (infusión) en un centro de salud, con vigilancia durante la aplicación.
 > - Lo formula y lo vigila un especialista en oncología.
-> - Los más frecuentes, en combinación con trastuzumab y quimioterapia y son la diarrea, entre otros.
+> - Entre los más frecuentes, en combinación con trastuzumab y quimioterapia, está la diarrea.
 > - No se recomienda en el embarazo.
 
 ## Para qué sirve el pertuzumab

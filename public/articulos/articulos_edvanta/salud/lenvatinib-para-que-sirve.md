@@ -54,6 +54,8 @@ Busca atención de inmediato si tienes [1]:
 - Dolor abdominal intenso
 - Falta de aire o hinchazón de piernas
 - Orina espumosa
+- Dolor en el pecho, debilidad de un lado del cuerpo o dificultad para hablar
+- Piel u ojos amarillos, orina oscura o somnolencia inusual
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -61,7 +63,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 - Mide tu presión arterial con la frecuencia indicada: estos medicamentos la suben con frecuencia [1].
 - Te harán controles de proteína en la orina, de hígado y de tiroides [1].
-- Avisa antes de una cirugía: puede afectar la cicatrización [1].
+- Avisa antes de una cirugía o un procedimiento dental: puede afectar la cicatrización y el hueso de la mandíbula [1].
 
 ## Embarazo y lactancia
 

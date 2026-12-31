@@ -24,7 +24,7 @@ Bloquea las proteínas CDK4 y CDK6 y frena la división de las células tumorale
 
 Según la ficha técnica [1]:
 
-- Se toma por boca una vez al día; en enfermedad avanzada, en ciclos de 21 días de toma y 7 de descanso
+- Se toma por boca una vez al día, en ciclos de 21 días de toma y 7 de descanso [1]
 - Se toma a la misma hora, con o sin comida, y se traga entero
 - Antes y durante el tratamiento se hacen hemogramas, pruebas del hígado y electrocardiogramas [1]
 
@@ -61,6 +61,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Evita la toronja (pomelo) y su jugo [1].
 - Antes de tomar cualquier otro medicamento, suplemento o producto natural, pregunta a tu equipo de oncología o al químico farmacéutico.
 - Asiste a los electrocardiogramas y controles programados [1].
+- No se recomienda combinarlo con tamoxifeno, y se evitan los medicamentos que alteran el ritmo del corazón, como algunos antibióticos y antiarrítmicos [1].
 
 ## Embarazo y lactancia
 

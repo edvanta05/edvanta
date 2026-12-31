@@ -54,6 +54,7 @@ Busca atención de inmediato si tienes [1]:
 - Piel u ojos amarillos, orina oscura o sangrado fácil
 - Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
 - Erupción extensa, ampollas o llagas en la boca
+- Debilidad muscular, hormigueo que avanza, párpados caídos, confusión o rigidez de cuello
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 

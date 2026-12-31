@@ -85,8 +85,9 @@ La información viene de la ficha técnica europea de cada uno; en Colombia rige
 - **Dasatinib y acidez.** El omeprazol y la famotidina pueden reducir su efecto [7]. No tomes nada para la gastritis sin preguntar.
 - **Dasatinib y falta de aire.** Puede acumular líquido alrededor del pulmón [7]. Si te falta el aire o tienes tos seca nueva, avisa.
 - **Hierba de San Juan.** Puede hacer que el imatinib falle [3].
+- **Levotiroxina.** Si te quitaron la tiroides, el imatinib puede hacer que la levotiroxina no te alcance: pide que controlen la TSH [3].
 - **Hepatitis B.** Estos medicamentos pueden reactivarla si la has tenido [6]. Pregunta si ya te hicieron la prueba.
-- **Embarazo.** No deben usarse sin una valoración especializada; con imatinib se han informado abortos y malformaciones [3]. Si quieres tener hijos, díselo a tu médico con tiempo: es una conversación posible.
+- **Embarazo.** No deben usarse sin una valoración especializada; con imatinib se han informado abortos y malformaciones, y no se debe dar pecho [3]. Se necesita un anticonceptivo eficaz durante el tratamiento y un tiempo después: con hidroxicarbamida también en los hombres, al menos 3 meses [8]. Si quieres tener hijos, díselo a tu médico con tiempo: es una conversación posible.
 
 ## Cómo asegurar tus pastillas en Colombia
 

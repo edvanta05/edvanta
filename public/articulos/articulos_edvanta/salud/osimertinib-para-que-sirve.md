@@ -14,7 +14,7 @@ Según su ficha técnica, el osimertinib está indicado para [1]:
 - Tratamiento después de la cirugía del cáncer de pulmón no microcítico estadios IB a IIIA con mutación del EGFR
 - Cáncer de pulmón no microcítico avanzado con mutación activadora del EGFR, solo o con quimioterapia
 - Cáncer de pulmón no microcítico avanzado con la mutación T790M
-- Otras situaciones de enfermedad localmente avanzada según la ficha técnica
+- Cáncer de pulmón no microcítico localmente avanzado e irresecable con mutación del EGFR, que no progresó con quimiorradioterapia
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -54,6 +54,8 @@ Busca atención de inmediato si tienes [1]:
 - Palpitaciones, mareo o desmayo
 - Ojo rojo, doloroso o visión borrosa
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Erupción con ampollas, descamación o llagas en la boca
+- Moretones, sangrados o palidez con cansancio intenso
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 

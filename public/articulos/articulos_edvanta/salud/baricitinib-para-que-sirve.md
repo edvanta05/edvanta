@@ -55,6 +55,7 @@ Busca atención de inmediato si tienes [1]:
 - Fiebre, tos o signos de infección
 - Ampollas dolorosas en una franja de la piel (herpes zóster)
 - Dolor en el pecho o síntomas de infarto
+- Dolor abdominal intenso o fiebre con cambios en las deposiciones
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -63,6 +64,9 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Antes de empezar te harán pruebas para descartar tuberculosis y hepatitis B, porque el tratamiento puede reactivarlas [1].
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
 - Te harán controles de glóbulos blancos, hemoglobina, lípidos y enzimas del hígado [1].
+- Si tienes 65 años o más, fumas o fumaste durante mucho tiempo, o tienes enfermedad del corazón, riesgo cardiovascular o riesgo de cáncer, la ficha técnica pide usarlo solo cuando no hay otra alternativa adecuada: háblalo con tu especialista [1].
+- Con este grupo de medicamentos se han visto linfomas, cáncer de pulmón y cáncer de piel: avisa si has tenido cáncer y muestra cualquier lesión nueva de la piel [1].
+- Si usas medicamentos para la diabetes, vigila la glucosa: se han notificado bajas de azúcar al empezar [1].
 
 ## Embarazo y lactancia
 
@@ -103,7 +107,7 @@ Consulta el [vademécum de Edvanta](/vademecum). Para profundizar, están el cur
 
 ### ¿El baricitinib sirve para la caída del cabello?
 
-Está aprobado para la alopecia areata grave en adultos, una enfermedad autoinmune. No está indicado para otras formas de caída del cabello.
+Está aprobado para la alopecia areata grave en adultos y en adolescentes desde los 12 años, una enfermedad autoinmune. No está indicado para otras formas de caída del cabello.
 
 ### ¿El baricitinib sube el colesterol?
 

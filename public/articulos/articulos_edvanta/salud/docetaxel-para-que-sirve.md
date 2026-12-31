@@ -58,6 +58,7 @@ Busca atención de inmediato si tienes [1]:
 - Ronchas, enrojecimiento, dolor en el pecho o dificultad para respirar durante la infusión
 - Diarrea intensa con dolor abdominal o fiebre
 - Dolor, ardor, enrojecimiento o hinchazón en el sitio de la vena durante o después de la infusión: avisa de inmediato al personal de enfermería
+- Visión borrosa o pérdida de visión
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 

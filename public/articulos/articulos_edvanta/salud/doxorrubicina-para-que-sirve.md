@@ -16,6 +16,7 @@ Según su ficha técnica, la doxorrubicina está indicado para [1]:
 - Cáncer de vejiga, por vía intravesical
 - Osteosarcoma, sarcoma de tejidos blandos y sarcoma de Ewing
 - Enfermedad de Hodgkin, linfoma no Hodgkin, leucemias agudas y mieloma múltiple avanzado
+- Cáncer de endometrio, de tiroides, tumor de Wilms y neuroblastoma, en etapas avanzadas o situaciones específicas
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -69,6 +70,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Asiste a los controles del corazón aunque no tengas síntomas [1].
 - Antes de cada ciclo te harán un hemograma para confirmar que tus defensas y plaquetas se han recuperado [1].
 - Toma los medicamentos contra las náuseas tal como te los indiquen, incluso antes de sentirlas.
+- No te apliques vacunas de virus vivos durante el tratamiento, y evita el contacto con personas vacunadas hace poco contra la polio [1].
 
 ## Embarazo y lactancia
 

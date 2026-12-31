@@ -60,8 +60,9 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 - Bebe la cantidad de agua que te indiquen, sobre todo dos días antes y durante los días de aumento de dosis [1].
 - Evita la toronja (pomelo), la naranja amarga y la carambola [1].
-- No te apliques vacunas vivas sin consultar [1].
+- No te apliques vacunas vivas durante el tratamiento ni después, hasta que tu hematólogo confirme que se recuperaron tus defensas [1].
 - Antes de tomar cualquier otro medicamento, suplemento o producto natural, pregunta a tu equipo de oncología o al químico farmacéutico.
+- Si tomas warfarina o digoxina, avisa: puede aumentar su nivel en la sangre [1].
 
 ## Embarazo y lactancia
 

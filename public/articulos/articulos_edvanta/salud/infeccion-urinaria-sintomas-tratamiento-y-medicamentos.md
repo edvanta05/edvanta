@@ -23,13 +23,13 @@ Los síntomas, los exámenes y los cuidados en casa están en [infección urinar
 - Confusión, mucho sueño o dificultad para respirar.
 - Hinchazón de cara o garganta, o ronchas, después de tomar el medicamento.
 
-**Consulta el mismo día** si estás en embarazo, eres hombre, tienes un trasplante, las defensas bajas o un solo riñón, o si el enfermo es un niño.
+**Consulta el mismo día** si estás en embarazo o eres hombre [5], tienes un trasplante, las defensas bajas o un solo riñón, o si el enfermo es un niño.
 
 ## Antibióticos para la infección de la vejiga
 
 | Antibiótico | Cuándo se usa | Quién debe evitarlo o avisar |
 |---|---|---|
-| [Nitrofurantoína](/articulos/nitrofurantoina-para-que-sirve) | De primera línea en la mujer [1] | Enfermedad renal avanzada, déficit de G6PD y final del embarazo [2] |
+| [Nitrofurantoína](/articulos/nitrofurantoina-para-que-sirve) | De primera línea en la mujer [1] | Función del riñón por debajo de 45 ml/min, déficit de G6PD, final del embarazo y lactancia de un bebé menor de 3 meses [2] |
 | [Fosfomicina](/articulos/fosfomicina-para-que-sirve) en sobre | De primera línea en la mujer [1] | Alergia a la fosfomicina [3] |
 | [Trimetoprim sulfametoxazol](/articulos/trimetoprim-sulfametoxazol-para-que-sirve) | Si en la zona hay poca resistencia o el cultivo muestra que sirve. También en hombres [1] | Alergia a las sulfas [7]; primeros y últimos meses del embarazo [1] |
 | [Cefalexina](/articulos/cefalexina-para-que-sirve) y otras cefalosporinas | Alternativa, no primera opción [1] | Alergia a cefalosporinas; avisa si eres alérgico a la penicilina |
@@ -48,7 +48,7 @@ Aquí hace falta un antibiótico que alcance buen nivel en el riñón y en la sa
 
 - **Por la boca**, si estás estable y no vomitas: la guía británica propone cefalexina. [Amoxicilina con ácido clavulánico](/articulos/amoxicilina-con-acido-clavulanico-para-que-sirve), solo si el cultivo muestra que sirve [8].
 - **Por la vena**, si estás muy enfermo o vomitas. La guía de Estados Unidos incluye cefalosporinas como la [ceftriaxona](/articulos/ceftriaxona-para-que-sirve) entre las primeras opciones [9].
-- **[Ciprofloxacino](/articulos/ciprofloxacino-para-que-sirve) o [levofloxacino](/articulos/levofloxacino-para-que-sirve)**, en casos escogidos.
+- **[Ciprofloxacino](/articulos/ciprofloxacino-para-que-sirve) o [levofloxacino](/articulos/levofloxacino-para-que-sirve)**, en casos escogidos. La guía británica deja el ciprofloxacino para cuando los demás no son adecuados [8].
 
 Más días no siempre es mejor. La guía de Estados Unidos sugiere tratamientos de cerca de una semana cuando la persona va mejorando, salvo en hombres con posible infección de la próstata [10]. La duración la define tu médico; no la acortes tú.
 
@@ -56,7 +56,7 @@ Más días no siempre es mejor. La guía de Estados Unidos sugiere tratamientos 
 
 Por dos razones:
 
-1. **Puede hacer daño duradero.** La Agencia Europea de Medicamentos restringió este grupo por lesiones en tendones, músculos y nervios que pueden no quitarse. No debe usarse en infecciones leves si hay otra opción [4]. Si te duele un tendón o sientes hormigueo, deja de tomarlo y llama a tu médico.
+1. **Puede hacer daño duradero.** La Agencia Europea de Medicamentos restringió este grupo por lesiones en tendones, músculos y nervios que pueden no quitarse. No debe usarse en infecciones leves si hay otra opción [4]. Si te duele un tendón o sientes hormigueo, deja de tomarlo y llama a tu médico. El riesgo en los tendones sube si tienes más de 60 años, enfermedad renal o un trasplante, o si usas corticoides [4]. Dilo antes de empezar.
 2. **Falla con frecuencia.** En un hospital del Caribe colombiano, casi la mitad de las *E. coli* encontradas en orina resistían al ciprofloxacino [11]. Es un solo hospital y puede variar en tu ciudad.
 
 ## Para el ardor mientras hace efecto
@@ -75,6 +75,8 @@ Se habla de infección repetida cuando hay tres o más en un año, o dos en seis
 | Antibiótico diario por meses | Última opción, con revisión periódica [16] |
 | Productos de arándano | Previenen en mujeres con infecciones repetidas, no en adultos mayores institucionalizados [17] |
 | D-manosa | En un ensayo con 583 mujeres no redujo las repeticiones [1] |
+
+Si tuviste cáncer de mama, pregunta antes de usar estrógeno vaginal [16].
 
 La metenamina no apareció con registro vigente en el INVIMA en la consulta del 31 de diciembre de 2026. Tampoco el pivmecilinam ni la gepotidacina, antibióticos que se usan en otros países [18].
 

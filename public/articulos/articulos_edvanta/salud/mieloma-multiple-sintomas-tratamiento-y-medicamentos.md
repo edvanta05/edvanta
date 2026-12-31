@@ -76,10 +76,10 @@ Los usos provienen de la ficha técnica europea de cada medicamento. En Colombia
 
 ### Seguridad: lo que más importa de cada uno
 
-- **Lenalidomida y pomalidomida.** Pueden causar malformaciones graves en el bebé. Por eso exigen un programa de prevención del embarazo [3,4]. No compartas las cápsulas con nadie. También aumentan el riesgo de coágulos; cuenta si fumas, si has tenido trombosis o si usas anticonceptivos con hormonas [3,4].
+- **Lenalidomida y pomalidomida.** Pueden causar malformaciones graves en el bebé. Por eso exigen un programa de prevención del embarazo: la mujer que puede quedar embarazada usa un anticonceptivo eficaz desde 4 semanas antes hasta 4 semanas después, y el hombre usa preservativo hasta una semana después, aunque tenga vasectomía [3,4]. No compartas las cápsulas ni dones sangre o semen durante el tratamiento ni en la semana siguiente [3,4]. También aumentan el riesgo de coágulos; cuenta si fumas, si has tenido trombosis o si usas anticonceptivos con hormonas [3,4].
 - **Bortezomib.** Puede dañar los nervios. Avisa pronto si sientes ardor, hormigueo o adormecimiento en manos o pies. Se recomienda un antiviral preventivo mientras lo recibes [10].
 - **Carfilzomib.** Puede subir mucho la presión: debe controlarse antes y durante el tratamiento [11].
-- **Daratumumab.** Puede confundir una prueba que se hace antes de una transfusión, hasta 6 meses después de la última dosis [9]. Lleva una nota en la billetera que diga que lo recibes.
+- **Daratumumab.** Puede confundir una prueba que se hace antes de una transfusión, hasta 6 meses después de la última dosis [9]. Lleva una nota en la billetera que diga que lo recibes. También puede reactivar la hepatitis B, con casos mortales: pregunta si ya te hicieron la prueba [9].
 
 ## Proteger los riñones y los huesos
 

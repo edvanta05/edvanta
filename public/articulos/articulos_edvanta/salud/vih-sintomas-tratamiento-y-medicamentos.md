@@ -30,7 +30,7 @@ Después la infección puede pasar años en silencio: sin tratamiento, los signo
 
 - Dolor de cabeza fuerte, confusión, convulsiones o cambios en la visión.
 - Falta de aire, o tos con fiebre.
-- Brote con fiebre, vómito, dolor abdominal o dificultad para respirar en las primeras semanas de tomar abacavir. Puede ser una alergia grave: suspenderlo o no se decide en urgencias ese mismo día, y si fue la causa no se debe volver a tomar nunca [4].
+- Brote con fiebre, vómito, dolor abdominal o dificultad para respirar mientras tomas abacavir, sobre todo en las primeras 6 semanas. Puede ser una alergia mortal si se demora la suspensión: ve de inmediato, antes de tomar la siguiente dosis. Si se sospecha que fue la causa, no se debe volver a tomar nunca [4].
 - Tristeza profunda o ideas de hacerte daño, sobre todo si tomas efavirenz [5]. También puedes llamar a la línea 106, donde esté disponible [6].
 
 **Pide cita pronto** si los efectos del tratamiento te hacen saltar dosis. Casi siempre hay otra opción.
@@ -90,7 +90,7 @@ Resumen según la ficha técnica europea; en Colombia aplica lo autorizado por e
 - **Hierba de San Juan (hipérico):** está contraindicada con varios antirretrovirales, como el darunavir y el bictegravir, porque les puede quitar el efecto [9,16].
 - **Antiácidos, calcio, hierro y multivitamínicos:** pregunta cómo separarlos del dolutegravir [12].
 - **Metformina:** el dolutegravir aumenta su cantidad en la sangre y puede hacer falta un ajuste [12].
-- **Rifampicina**, usada en la tuberculosis: cambia el efecto de varios antirretrovirales. Avisa siempre a los dos equipos [9,16].
+- **Rifampicina**, usada en la tuberculosis: está contraindicada con el bictegravir y el darunavir [9,16], y cambia el efecto de otros antirretrovirales. Avisa siempre a los dos equipos.
 
 ### Si también tienes hepatitis B
 
@@ -110,7 +110,7 @@ Si te dicen «no hay», pide la negativa por escrito y reclama ese mismo día en
 - **Ponle una rutina a la tableta.** Une la toma a algo que ya haces, como cepillarte los dientes, y guarda una reserva para los viajes.
 - **Pide tu próxima entrega con tiempo.** Una semana antes evita sustos.
 - **Mantén tus vacunas al día**, según la indicación de tu equipo.
-- **Si quieres tener hijos**, cuéntalo. El tratamiento de la madre, junto con uno corto para el bebé, puede prevenir la transmisión [2].
+- **Si quieres tener hijos**, cuéntalo. El tratamiento de la madre, junto con uno corto para el bebé, puede prevenir la transmisión [2]. El efavirenz se evita en el embarazo, salvo que sea necesario: pide que revisen tu combinación antes de buscarlo [5].
 - **Tú decides a quién contarle.** Buscar un grupo de pares o apoyo psicológico alivia mucho, sobre todo al inicio.
 
 Si alguien te contó que tiene VIH, agradécele la confianza y no lo compartas con nadie. Puedes abrazarlo y comer con él sin riesgo.

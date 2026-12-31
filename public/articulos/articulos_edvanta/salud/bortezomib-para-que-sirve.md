@@ -55,6 +55,7 @@ Busca atención de inmediato si tienes [1]:
 - Falta de aire o hinchazón de piernas
 - Ampollas dolorosas en una franja de la piel
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Convulsiones
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -63,6 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Te pueden indicar un antiviral para prevenir el herpes zóster [1].
 - Bebe suficientes líquidos y levántate despacio para evitar mareos [1].
 - Avisa pronto de cualquier hormigueo: ajustar la dosis a tiempo evita que la neuropatía avance [1].
+- No uses hierba de San Juan, y si tomas medicamentos para la diabetes vigila la glucosa [1].
 
 ## Embarazo y lactancia
 

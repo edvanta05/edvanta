@@ -23,7 +23,7 @@ No significa que la diabetes sea segura. Si quieres entender qué pasa antes de 
 
 Son los límites de la Asociación Americana de Diabetes [4]. Basta con que uno salga en el rango. A veces no coinciden: puedes tener la glucosa en ayunas normal y la A1C alterada.
 
-**La A1C puede engañar** si tienes anemia, enfermedad renal avanzada, estás en embarazo o te transfundieron hace poco. Dilo para que usen otro examen.
+**La A1C puede engañar** si tienes anemia, enfermedad renal avanzada, estás en embarazo o te transfundieron hace poco [4]. Dilo para que usen otro examen.
 
 ### ¿A quién se le hace?
 
@@ -75,7 +75,7 @@ Lo que debes saber:
 - Puede dar diarrea, náuseas y sabor metálico. Cuéntalo: hay formas de tolerarla mejor.
 - Usada por años puede bajar la vitamina B12 [13]. Pregunta cada cuánto medirla.
 - No es para todos: avisa si tienes enfermedad renal, del hígado o tomas mucho alcohol.
-- Si vomitas mucho o te deshidratas, llama antes de seguir tomándola.
+- Si vomitas mucho o te deshidratas, llama antes de seguir tomándola [13].
 - En la ficha que consultamos la indicación es la diabetes tipo 2 [13]. Si te la formulan antes, pide que te expliquen por qué.
 
 ### Semaglutida y tirzepatida
@@ -139,7 +139,7 @@ Puede influir la herencia, la edad, la grasa en el abdomen o algún medicamento.
 
 ### ¿Qué pasa si tuve diabetes en el embarazo?
 
-Tu riesgo es mayor y mereces seguimiento de por vida. Los cambios de hábitos y la metformina son dos opciones con buenos resultados en tu caso.
+Tu riesgo es mayor y mereces seguimiento de por vida. Los cambios de hábitos y la metformina son dos opciones con buenos resultados en tu caso [3].
 
 ## Referencias
 

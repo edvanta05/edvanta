@@ -91,10 +91,11 @@ En algunos esquemas se agrega [filgrastim](/articulos/filgrastim-para-que-sirve)
 
 - **Rituximab y hepatitis B.** Puede reactivar el virus, y ha habido casos mortales. La prueba se hace a todas las personas antes de la primera dosis [2].
 - **Rituximab y vacunas.** No se recomiendan las de virus vivos; las inactivadas sí se pueden aplicar, aunque pueden proteger menos [2].
-- **Ibrutinib y sangrado.** Aumenta el riesgo de hemorragias, más aún con anticoagulantes o medicamentos para las plaquetas [8]. Avisa antes de una cirugía o de ir al odontólogo.
+- **Ibrutinib y sangrado.** Aumenta el riesgo de hemorragias, más aún con anticoagulantes o medicamentos para las plaquetas [8]. No se debe tomar con warfarina: si la usas, dilo antes de empezar y no la dejes por tu cuenta. Avisa también antes de una cirugía o de ir al odontólogo.
+- **Ibrutinib y corazón.** Puede alterar el ritmo del corazón, a veces de forma grave. Si tienes palpitaciones, mareo, desmayo o falta de aire, ve a urgencias. Evita la toronja, y no lo combines con hierba de San Juan: está contraindicada [8].
 - **Ciclofosfamida y vejiga.** Consulta si ves sangre en la orina o te arde al orinar [6].
 - **Doxorrubicina y corazón.** Puede afectarlo durante el tratamiento o mucho después, por lo que se controla su función [7].
-- **Lenalidomida y embarazo.** Exige un programa estricto de prevención del embarazo [9].
+- **Embarazo.** La lenalidomida exige un programa estricto de prevención, también para los hombres [9]. Los demás tratamientos también pueden dañar al bebé: pregunta qué anticonceptivo usar y hasta cuándo. Con rituximab y con ciclofosfamida, las mujeres lo necesitan hasta 12 meses después [2,6].
 
 ## Tu atención en Colombia
 

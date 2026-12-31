@@ -15,6 +15,7 @@ Según su ficha técnica, el cisplatino está indicado para [1]:
 - Cáncer de ovario metastásico o avanzado
 - Carcinoma de vejiga metastásico o avanzado
 - Carcinoma de pulmón no microcítico y microcítico, metastásico o avanzado
+- Carcinoma de cabeza y cuello, y cáncer de cuello uterino junto con radioterapia
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -70,7 +71,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Bebe los líquidos que te indiquen en los días siguientes a la aplicación [1].
 - Te harán controles del riñón, de los electrolitos y, si es necesario, de la audición [1].
 - Antes de cada ciclo te harán un hemograma para confirmar que tus defensas y plaquetas se han recuperado [1].
-- No te apliques la vacuna de la fiebre amarilla [1].
+- No te apliques la vacuna de la fiebre amarilla ni otras vacunas de virus vivos durante el tratamiento ni en los 3 meses siguientes [1].
 
 ## Embarazo y lactancia
 

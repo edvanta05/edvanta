@@ -11,7 +11,7 @@ El efavirenz es un antirretroviral del grupo de los inhibidores no nucleósidos 
 
 Según su ficha técnica, el efavirenz está indicado para [1]:
 
-- Infección por VIH-1 en adultos, adolescentes y niños desde los 3 años, en combinación con otros antirretrovirales
+- Infección por VIH-1 en adultos, adolescentes y niños mayores de 3 meses que pesen al menos 3,5 kg, en combinación con otros antirretrovirales. Los comprimidos no son para niños de menos de 40 kg
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -53,6 +53,8 @@ Busca atención de inmediato si tienes [1]:
 - Convulsiones
 - Erupción con ampollas, fiebre o llagas
 - Piel u ojos amarillos
+- Confusión, lentitud para pensar o dificultad para caminar, aunque lleves meses o años con el tratamiento
+- Palpitaciones o desmayo
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -61,6 +63,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Tómalo todos los días y no lo suspendas por tu cuenta: los olvidos frecuentes permiten que el virus se vuelva resistente [1].
 - Muchos medicamentos, suplementos y productos naturales, como la hierba de San Juan, interactúan con los antirretrovirales: consulta antes de tomar cualquiera [1].
 - Evita conducir o manejar máquinas si te sientes mareado o somnoliento.
+- Avisa si tomas anticoagulantes, metadona, medicamentos para las convulsiones o para el ritmo del corazón: puede cambiar su efecto o su riesgo [1].
 
 ## Embarazo y lactancia
 

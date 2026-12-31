@@ -107,7 +107,7 @@ Lo que hoy **no** existe es un tratamiento aprobado que detenga a las defensas. 
 
 Un hipotiroidismo sin tratar puede traer problemas durante el embarazo [1]. Si tienes Hashimoto y buscas un bebé, cuéntalo **antes**, aunque te sientas bien y tu TSH esté normal. Si ya estás embarazada, llama hoy a tu equipo. No dejes la levotiroxina.
 
-¿Y si solo tengo anticuerpos? Los estudios no coinciden. Un ensayo con 187 mujeres que habían perdido embarazos no encontró más nacimientos con levotiroxina que con placebo [7]. Un análisis posterior de ocho ensayos vio menos pérdidas, pero no una diferencia clara en nacimientos [8]. Es una decisión para hablar con ginecología y endocrinología.
+¿Y si solo tengo anticuerpos? Los estudios no coinciden. Un ensayo con 187 mujeres que habían perdido embarazos no encontró más nacimientos con levotiroxina que con placebo [7]. Un análisis posterior de ocho ensayos vio menos pérdidas, pero no una diferencia clara en nacimientos en el conjunto; solo la vio en quienes ya habían tenido pérdidas repetidas [8]. Es una decisión para hablar con ginecología y endocrinología.
 
 ## Un ejemplo *(inventado)*
 
@@ -128,7 +128,7 @@ Su médica le explicó otra cosa: tiene Hashimoto, pero su tiroides cumple. No n
 
 **Pide cita** si sientes un bulto en el cuello o dificultad para tragar, si aparecen cansancio, frío, estreñimiento o menstruaciones más abundantes, o si piensas en embarazo.
 
-**Urgencias o línea 123:** dificultad para respirar, dolor en el pecho, confusión, mucho sueño con cuerpo frío, o desmayo.
+**Urgencias o línea 123:** dificultad para respirar, dolor en el pecho, confusión o mucho sueño con cuerpo frío [2], o desmayo.
 
 > **Guía relacionada — Guía digital de pago**  
 > **Nutrir tu tiroides — Tiroiditis de Hashimoto** es una guía educativa sobre alimentación y Hashimoto. No reemplaza el control médico.  

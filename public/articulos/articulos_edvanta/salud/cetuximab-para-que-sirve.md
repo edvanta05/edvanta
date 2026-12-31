@@ -62,6 +62,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Usa protector solar y evita el sol directo: el cetuximab puede empeorar las reacciones de la piel [1].
 - Hidrata la piel y pregunta por tratamientos preventivos de la erupción.
 - Te controlarán el magnesio y otros electrolitos en sangre [1].
+- Avisa si eres alérgico a la carne roja o has tenido reacciones a picaduras de garrapatas: el riesgo de una reacción alérgica grave es mucho mayor [1].
 
 ## Embarazo y lactancia
 

@@ -1,4 +1,4 @@
-El anastrozol es una hormonoterapia: un inhibidor de la aromatasa. Sirve para tratar el cáncer de mama con receptores hormonales positivos en mujeres posmenopáusicas. Es una de las opciones más usadas después de la cirugía del cáncer de mama hormonodependiente.
+El anastrozol es una hormonoterapia: un inhibidor de la aromatasa. Sirve para tratar el cáncer de mama con receptores hormonales positivos en mujeres posmenopáusicas.
 
 > **En resumen**
 > - Sirve para tratar el cáncer de mama con receptores hormonales positivos en mujeres posmenopáusicas.

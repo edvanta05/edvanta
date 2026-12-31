@@ -52,6 +52,7 @@ Busca atención de inmediato si tienes [1]:
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 - Llagas en la boca que no te dejan comer o beber
 - Sed y orina excesivas
+- Hinchazón de la cara, la lengua o la garganta, o dificultad para respirar
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -61,6 +62,8 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - No tomes toronja (pomelo) ni su jugo [1].
 - Te harán controles de glucosa, lípidos, riñón y hemograma [1].
 - No te apliques vacunas vivas [1].
+- Avisa si tomas medicamentos para la presión que terminan en «pril», como enalapril: juntos aumentan el riesgo de hinchazón de la lengua o la garganta. No los suspendas por tu cuenta [1].
+- Avisa si has tenido hepatitis B: puede reactivarse [1].
 
 ## Embarazo y lactancia
 

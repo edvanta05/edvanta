@@ -24,7 +24,7 @@ En la atrofia muscular espinal falta la proteína SMN, necesaria para las neuron
 Según la ficha técnica [1]:
 
 - Se administra por punción lumbar en un centro especializado [1]
-- Al inicio se aplican cuatro dosis de carga (días 0, 14, 28 y 63) y luego una dosis cada 4 meses [1]
+- Al inicio se aplican dosis de carga (dos o cuatro, según la pauta que elija el especialista) y luego una dosis cada 4 meses [1]
 - Antes de cada dosis se hacen exámenes de plaquetas, coagulación y orina [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
@@ -51,6 +51,7 @@ Busca atención de inmediato si tienes [1]:
 - Sangrados o moretones sin causa
 - Orina espumosa o con sangre
 - En bebés: crecimiento rápido de la cabeza, irritabilidad o vómitos, que pueden indicar hidrocefalia
+- Fiebre, rigidez de cuello, confusión o somnolencia que no es habitual, a cualquier edad
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -97,7 +98,7 @@ No la cura, pero puede mejorar o estabilizar la función motora. La respuesta va
 
 ### ¿Cada cuánto se aplica el nusinersén?
 
-Después de cuatro dosis de carga en los primeros dos meses, se aplica cada 4 meses.
+Después de las dosis de carga de las primeras semanas (dos o cuatro, según la pauta), se aplica cada 4 meses.
 
 ### ¿La punción lumbar duele?
 

@@ -55,6 +55,9 @@ Busca atención de inmediato si tienes [1]:
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 - Sangrados o moretones sin causa
 - Erupción extensa con ampollas
+- Piel u ojos amarillos, orina oscura o dolor abdominal
+- Hinchazón de la cara, los labios o la garganta, o dificultad para respirar
+- Confusión, cambios en la visión, el habla o la fuerza que empeoran
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -63,6 +66,8 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Aumenta el riesgo de trombosis: el médico decide si necesitas prevención [1].
 - No dones sangre, semen ni esperma durante el tratamiento ni un tiempo después [1].
 - Devuelve las cápsulas sobrantes a la farmacia [1].
+- Antes de empezar te harán pruebas de hepatitis B, porque puede reactivarse [1].
+- Puede causar mareo o confusión: evita conducir o usar máquinas si los sientes, y consulta antes de tomar otros medicamentos que den sueño o mareo [1].
 
 ## Embarazo y lactancia
 

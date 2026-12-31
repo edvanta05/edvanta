@@ -79,7 +79,7 @@ Hay dos límites. Son resultados de pocos meses, y la enfermedad dura años. Ade
 | Pastillas o inyección clásicas | Metotrexato, ciclosporina, acitretina | Psoriasis grave que no mejora con otras medidas [7-9] |
 | Pastilla dirigida | Deucravacitinib | Placas moderadas a graves en adultos [10] |
 | Biológicos anti-TNF | [Adalimumab](/articulos/adalimumab-para-que-sirve), [certolizumab](/articulos/certolizumab-para-que-sirve), [etanercept](/articulos/etanercept-para-que-sirve), [infliximab](/articulos/infliximab-para-que-sirve) | Placas moderadas a graves; los dos últimos, cuando otros tratamientos fallan o no se pueden usar [11-14] |
-| Biológicos contra interleucinas | Ustekinumab, secukinumab, ixekizumab, guselkumab, risankizumab | Placas moderadas a graves [15-19] |
+| Biológicos contra interleucinas | Ustekinumab, secukinumab, ixekizumab, guselkumab, risankizumab | Placas moderadas a graves; el ustekinumab, cuando otros tratamientos fallan o no se pueden usar [15-19] |
 | Solo si hay artritis psoriásica | [Golimumab](/articulos/golimumab-para-que-sirve), [tofacitinib](/articulos/tofacitinib-para-que-sirve), [upadacitinib](/articulos/upadacitinib-para-que-sirve) | Cuando los antirreumáticos clásicos no bastan [20-22] |
 
 Estos usos son los de la ficha técnica europea. En Colombia manda el registro del INVIMA, y no todo lo que lees en internet está disponible. El 31 de diciembre de 2026 no encontramos en su base de medicamentos vigentes la acitretina, el apremilast, el brodalumab, el bimekizumab ni el tildrakizumab [23].
@@ -87,11 +87,12 @@ Estos usos son los de la ficha técnica europea. En Colombia manda el registro d
 ### Lo que debes saber de cada grupo
 
 - **Cremas con corticoide.** Las potentes no van en la cara, los pliegues ni los genitales. Tampoco se usan de forma continua por meses: adelgazan la piel y pueden volver inestable la psoriasis [3]. Pregunta por cuánto tiempo y dónde aplicarla.
-- **Metotrexato.** Para la psoriasis se usa **una vez por semana**, nunca a diario. No se usa en el embarazo, y la mujer debe evitarlo durante al menos 6 meses después de terminar [7].
-- **Ciclosporina.** Evita el exceso de sol sin protección, porque sube el riesgo de cáncer de piel. No se combina con fototerapia [8].
+- **Metotrexato.** Para la psoriasis se usa **una vez por semana**, nunca a diario. No se usa en el embarazo. Como precaución, el anticonceptivo se mantiene al menos 6 meses después de terminar en las mujeres y 3 en los hombres. Evita el alcohol y avisa si tienes enfermedad del hígado o de los riñones. El antibiótico trimetoprim-sulfametoxazol puede aumentar su toxicidad: di que usas metotrexato antes de que te lo formulen [7].
+- **Ciclosporina.** Evita el exceso de sol sin protección, porque sube el riesgo de cáncer de piel. No se combina con fototerapia. Puede subir la presión y dañar los riñones, así que los dos se controlan [8].
 - **Acitretina.** Causa malformaciones graves. Una mujer que pueda quedar embarazada necesita anticoncepción estricta hasta 3 años después de suspenderla [9].
 - **Biológicos y deucravacitinib.** Antes de empezar se busca tuberculosis dormida con un examen de sangre [24]. En un análisis que sumó ensayos y estudios de la vida real, el adalimumab y el infliximab tuvieron más infecciones graves que varios otros [25].
 - **Ixekizumab.** No se recomienda si tienes enfermedad de Crohn o colitis ulcerosa [17].
+- **Tofacitinib y upadacitinib.** Si tienes 65 años o más, fumas o fumaste por muchos años, o tienes enfermedad del corazón o riesgo de cáncer, solo se usan cuando no hay otra alternativa adecuada [21,22].
 
 ## Artritis psoriásica: cuando la psoriasis llega a las articulaciones
 

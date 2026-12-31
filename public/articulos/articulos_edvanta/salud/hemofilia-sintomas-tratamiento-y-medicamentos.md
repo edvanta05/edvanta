@@ -83,8 +83,9 @@ Son los usos de la ficha técnica europea. En Colombia aplica el registro del IN
 ### Si usas emicizumab
 
 - **No sirve para la hemofilia B** ni reemplaza tu plan para un sangrado activo: su indicación es prevenir [4].
-- **Cuidado con el CCPa** (concentrado de complejo de protrombina activado). La mezcla ha causado coágulos y daño en vasos pequeños. Avisa en urgencias que usas emicizumab [4].
+- **Cuidado con el CCPa** (concentrado de complejo de protrombina activado). La mezcla ha causado coágulos y daño en vasos pequeños. Avisa en urgencias que usas emicizumab, incluso hasta 6 meses después de dejarlo [4].
 - **Altera exámenes** como el TPT y algunas mediciones del factor VIII. Un resultado normal puede engañar [4].
+- **Embarazo.** Si puedes quedar embarazada, usa un anticonceptivo eficaz durante el tratamiento y hasta 6 meses después [4].
 
 ### Si usas factor IX
 

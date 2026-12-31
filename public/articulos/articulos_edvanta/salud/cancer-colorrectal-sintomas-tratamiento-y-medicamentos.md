@@ -97,6 +97,8 @@ Para acortar el tiempo con defensas bajas, algunas personas reciben además [fil
 - **El frío con oxaliplatino.** Puede provocar hormigueo en manos y pies, y a veces una sensación de ahogo en la garganta [12]. Tu equipo te dirá cuánto tiempo evitar bebidas y objetos fríos.
 - **La diarrea con irinotecán.** Puede empezar más de 24 horas después de la aplicación. Hay que avisar rápido y seguir de inmediato las instrucciones que te dieron [13].
 - **La warfarina con capecitabina.** Juntas pueden causar sangrado: el INR se vigila de cerca [11].
+- **La brivudina, un antiviral para el herpes zóster.** No se puede tomar con fluorouracilo ni capecitabina, ni en las 4 semanas anteriores: ha causado muertes [10,11]. Avisa si la usaste.
+- **El embarazo.** Estos medicamentos pueden dañar al bebé. Mujeres y hombres necesitan un anticonceptivo eficaz durante el tratamiento y varios meses después; con oxaliplatino, 15 meses las mujeres y 12 los hombres [12].
 
 Con inmunoterapia, una diarrea, un dolor abdominal fuerte o la falta de aire pueden ser inflamación causada por el medicamento. No los trates en casa: llama a tu oncólogo [19].
 

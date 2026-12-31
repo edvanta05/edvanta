@@ -104,9 +104,11 @@ Estos usos provienen de las fichas técnicas europeas. Los autorizados en Colomb
 ### Cuidados que debes conocer
 
 - **Inmunoterapia.** Puede inflamar órganos sanos. Avisa si tienes tos o falta de aire nuevas, diarrea, piel u ojos amarillos, confusión o cansancio extremo [3].
-- **Osimertinib.** Las molestias más comunes son diarrea, erupción e inflamación alrededor de las uñas [7].
+- **Osimertinib.** Las molestias más comunes son diarrea, erupción e inflamación alrededor de las uñas. No se puede tomar con hierba de San Juan [7].
+- **Tos, falta de aire o fiebre nuevas con osimertinib o trastuzumab deruxtecán.** Avisa de inmediato: puede ser una inflamación del pulmón que llega a ser mortal [7,13].
 - **Pemetrexed.** Se acompaña de ácido fólico y vitamina B12 para reducir sus efectos tóxicos. No los dejes por tu cuenta y pregunta antes de tomar ibuprofeno, porque puede aumentar esos efectos [17].
 - **Cisplatino.** Avisa si oyes menos o sientes un pitido en los oídos [15].
+- **Embarazo.** Estos tratamientos pueden dañar al bebé. Usa un anticonceptivo eficaz y pregunta hasta cuándo: con osimertinib, 2 meses después de terminar en las mujeres y 4 en los hombres [7]; con pemetrexed, 6 meses en las mujeres [17].
 
 ## Cómo mover tu atención en Colombia
 

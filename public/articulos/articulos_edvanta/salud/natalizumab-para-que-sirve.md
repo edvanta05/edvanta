@@ -2,7 +2,7 @@ El natalizumab es un medicamento biológico: un anticuerpo monoclonal que impide
 
 > **En resumen**
 > - Sirve para tratar la esclerosis múltiple remitente-recurrente muy activa en adultos.
-> - Se aplica con una inyección en un centro de salud.
+> - Se aplica por la vena o con una inyección bajo la piel, por lo general en un centro de salud.
 > - Lo formula y lo vigila un especialista en neurología.
 > - Los más frecuentes son la nasofaringitis, la infección urinaria y el dolor de cabeza, entre otros.
 > - Si una mujer queda embarazada, se valora suspenderlo según el riesgo de que la enfermedad se reactive.
@@ -24,7 +24,7 @@ Bloquea una molécula (integrina α4) que los linfocitos usan para atravesar la 
 
 Según la ficha técnica [1]:
 
-- Se aplica cada 4 semanas, por la vena o bajo la piel, siempre por personal de salud [1]
+- Se aplica cada 4 semanas, por la vena o bajo la piel, por personal de salud; con la presentación bajo la piel, después de varias dosis bien toleradas y con entrenamiento, el neurólogo puede autorizar que la apliquen en casa el paciente o su cuidador [1]
 - Antes y durante el tratamiento se estudian los anticuerpos contra el virus JC y se hacen resonancias [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
@@ -55,6 +55,8 @@ Busca atención de inmediato si tienes [1]:
 - Fiebre, escalofríos, tos persistente, ardor al orinar o cualquier signo de infección
 - Ronchas, picor, dificultad para respirar o mareo durante la aplicación
 - Piel u ojos amarillos
+- Fiebre con dolor de cabeza y confusión: puede ser una infección del cerebro o sus membranas
+- Dolor u ojo rojo, o pérdida de visión
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -107,7 +109,7 @@ Es un virus común que suele no dar problemas. En personas con natalizumab puede
 
 ### ¿Cada cuánto se aplica el natalizumab?
 
-Cada 4 semanas, por la vena o bajo la piel, en un centro de salud.
+Cada 4 semanas, por la vena o bajo la piel. Se aplica en un centro de salud; en algunos casos el neurólogo autoriza la aplicación bajo la piel en casa.
 
 ### ¿Puedo amamantar con natalizumab?
 

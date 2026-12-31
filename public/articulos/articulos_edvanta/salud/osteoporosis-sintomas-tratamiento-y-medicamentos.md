@@ -49,10 +49,11 @@ Entonces, ¿por qué se empieza con alendronato? Porque es un bifosfonato, el gr
 ## Qué revisar antes de empezar
 
 - **Calcio en la sangre.** Si está bajo, se corrige primero. Aplica a los bifosfonatos, el denosumab y el romosozumab [4,8,11]. Con enfermedad renal grave, el denosumab puede bajarlo de forma peligrosa [11].
-- **Riñones.** El ácido zoledrónico no se usa si la función renal está muy baja [10].
+- **Riñones.** El ácido zoledrónico no se usa si la función renal está muy baja [10]. El alendronato y el ibandronato tampoco se recomiendan en ese caso [8,9].
 - **Esófago.** El alendronato no sirve si no puedes quedarte sentado o de pie media hora, o si tienes una estrechez del esófago [8].
 - **Trombos.** Si tuviste una trombosis o una embolia pulmonar, no puedes usar raloxifeno [14].
 - **Radioterapia o cáncer en los huesos.** Descartan la teriparatida y la abaloparatida [12,13].
+- **Embarazo.** El ácido zoledrónico, la teriparatida y la abaloparatida están contraindicados [10,12,13]. El denosumab no se recomienda, y hay que evitar el embarazo hasta al menos 5 meses después de la última inyección [11].
 - **Boca.** Cuéntale a tu odontólogo qué te van a formular. Un efecto raro de estos medicamentos es el daño del hueso de la mandíbula [7].
 
 ## Cómo tomar las tabletas
@@ -83,7 +84,7 @@ Por eso, antes de empezar pregunta también: «¿y después de este, cuál sigue
 - Calambres fuertes, hormigueo alrededor de la boca o convulsiones. Pueden indicar calcio muy bajo.
 - Una caída con dolor intenso de cadera o que no puedes apoyar la pierna.
 
-**Llama pronto a tu médico** si aparece dolor nuevo en el muslo, la ingle o la mandíbula, o si te duele al tragar [7]. El dolor del muslo puede avisar una fractura poco común del fémur.
+**Llama pronto a tu médico** si aparece dolor nuevo en el muslo, la ingle o la mandíbula, o si te duele al tragar [7]. También si aparece un dolor de espalda nuevo y fuerte, sobre todo si se atrasó el denosumab: puede ser una vértebra rota [3]. El dolor del muslo puede avisar una fractura poco común del fémur.
 
 ## Conseguir el tratamiento en Colombia
 
@@ -122,7 +123,7 @@ Puede pasar, pero es poco frecuente [7]. Ayuda tener la boca sana antes de empez
 
 ### ¿El romosozumab es peligroso para el corazón?
 
-Está prohibido si ya tuviste un infarto o un ataque cerebrovascular [4]. Un análisis de 18 ensayos no encontró más eventos cardiovasculares graves que con placebo [19], pero la contraindicación sigue vigente en la ficha.
+Puede serlo. Está prohibido si ya tuviste un infarto o un ataque cerebrovascular, y la ficha advierte que en los ensayos hubo más de estos eventos que en los grupos de comparación [4]. Un análisis de 18 ensayos no encontró más eventos cardiovasculares graves que con placebo [19], pero la advertencia sigue vigente. Cuéntale a tu médico si fumas o tienes presión alta, diabetes o colesterol alto.
 
 ### ¿Puedo tomar solo calcio?
 

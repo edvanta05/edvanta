@@ -74,9 +74,11 @@ Si te proponen un trasplante con células de un donante y has recibido inmunoter
 
 ## Antes de empezar: fertilidad y embarazo
 
-El tratamiento puede dejar infertilidad [1]. Congelar óvulos o semen se hace **antes** de la primera dosis, así que pide la remisión el mismo día del diagnóstico, aunque hoy no pienses en tener hijos.  Pregunta en tu EPS si lo cubre y qué documentos pide.
+El tratamiento puede dejar infertilidad [1]. Congelar óvulos o semen se hace **antes** de la primera dosis, así que pide la remisión el mismo día del diagnóstico, aunque hoy no pienses en tener hijos. Pregunta en tu EPS si lo cubre y qué documentos pide.
 
 ¿Estás embarazada? El linfoma de Hodgkin se puede tratar en el embarazo. El plan depende del trimestre, del estadio y de lo que tú decidas [2].
+
+Durante el tratamiento, en cambio, conviene evitar un embarazo nuevo, porque varios medicamentos pueden dañar al bebé. El anticonceptivo se mantiene después de la última dosis: con ciclofosfamida, por ejemplo, 12 meses en las mujeres y 6 en los hombres [8]. Pregunta el plazo de tu esquema.
 
 ## Después del tratamiento
 

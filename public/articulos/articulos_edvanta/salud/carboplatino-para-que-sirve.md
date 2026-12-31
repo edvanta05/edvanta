@@ -14,6 +14,7 @@ Según su ficha técnica, el carboplatino está indicado para [1]:
 - Carcinoma de ovario avanzado de origen epitelial, en primera o segunda línea
 - Carcinoma de pulmón de células pequeñas, junto con otros antineoplásicos
 - Carcinoma epidermoide de cabeza y cuello avanzado, en combinación
+- Carcinoma de vejiga
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -64,7 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 ## Cuidados durante el tratamiento
 
 - Antes de cada ciclo te harán un hemograma para confirmar que tus defensas y plaquetas se han recuperado [1].
-- No te apliques la vacuna de la fiebre amarilla durante el tratamiento [1].
+- No te apliques la vacuna de la fiebre amarilla ni otras vacunas de virus vivos durante el tratamiento [1].
 - Toma los medicamentos contra las náuseas tal como te los indiquen, incluso antes de sentirlas.
 - Bebe suficientes líquidos, salvo que te indiquen lo contrario.
 

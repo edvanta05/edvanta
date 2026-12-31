@@ -47,8 +47,9 @@ No todas las personas los presentan. Si un efecto te molesta, coméntalo con tu 
 
 Busca atención de inmediato si tienes [1]:
 
-- Dos o más de estos síntomas juntos: fiebre, erupción, náuseas, vómito, diarrea, dolor abdominal, cansancio intenso, tos o falta de aire. Puede ser una reacción de hipersensibilidad: suspende y consulta de inmediato
+- Una erupción en la piel, aunque sea el único síntoma, o dos o más de estos juntos: fiebre; náuseas, vómito, diarrea o dolor abdominal; cansancio intenso o malestar; tos, dolor de garganta o falta de aire. Puede ser una reacción de hipersensibilidad: contacta de inmediato a tu médico o ve a urgencias, donde te dirán si debes suspenderlo
 - Fiebre, ganglios inflamados o síntomas de una infección en las primeras semanas: al recuperarse, las defensas pueden reaccionar contra infecciones ocultas
+- Dolor en el pecho o síntomas de infarto
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -58,6 +59,8 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Lleva la tarjeta de alerta que viene con el medicamento [1].
 - Tómalo todos los días y no lo suspendas por tu cuenta: los olvidos frecuentes permiten que el virus se vuelva resistente [1].
 - Puede aumentar el peso, los lípidos o la glucosa: te harán controles periódicos [1].
+- Si dejaste de tomarlo por cualquier motivo, no lo reinicies por tu cuenta: consulta primero, porque puede aparecer una reacción grave en pocas horas [1].
+- Algunos estudios lo relacionan con más infartos: cuéntale a tu médico si fumas o tienes presión alta, diabetes, colesterol alto o enfermedad del corazón [1].
 
 ## Embarazo y lactancia
 

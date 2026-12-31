@@ -60,7 +60,7 @@ Hay más detalle en [levotiroxina con comida](/articulos/levotiroxina-con-comida
 | 6:45 a. m. | Desayuno con café o leche, si te gustan |
 | Desde las 9:45 a. m. | Calcio o hierro, si te los formularon. Muchas personas los dejan para el almuerzo |
 
-**Truco para los que salen corriendo:** toma la tableta apenas abras los ojos, sin levantarte, y llévate el desayuno 1 o el 7.
+**Truco para los que salen corriendo:** deja la tableta y un vaso lleno de agua en la mesa de noche, tómatela sentada apenas despiertes y llévate el desayuno 1 o el 7.
 
 ## Los siete desayunos, comparados
 

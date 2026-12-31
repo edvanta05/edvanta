@@ -15,6 +15,7 @@ Según su ficha técnica, el golimumab está indicado para [1]:
 - Artritis psoriásica
 - Espondilitis anquilosante y espondiloartritis axial no radiológica
 - Colitis ulcerosa
+- Artritis idiopática juvenil poliarticular, con la presentación de 50 mg y junto con metotrexato
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -66,6 +67,9 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
 - Lleva contigo la tarjeta de información para el paciente y muéstrala en urgencias o en cualquier consulta [1].
 - Avisa que recibes este tratamiento antes de una cirugía o de un procedimiento odontológico.
+- Se han notificado linfomas y otros cánceres, incluidos los de piel, en personas que usan este grupo de medicamentos: avisa si has tenido cáncer y muestra cualquier lesión nueva de la piel [1].
+- Si lo recibes durante el embarazo, avisa al pediatra: no se recomiendan las vacunas vivas, como la BCG, en el bebé durante los 6 meses siguientes a tu última inyección [1].
+- Si eres alérgico al látex, avisa antes de usarlo: la tapa de la aguja puede contenerlo [1].
 
 ## Embarazo y lactancia
 

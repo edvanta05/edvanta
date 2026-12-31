@@ -28,7 +28,7 @@ Bloquea una enzima que la célula necesita para fabricar ADN y frena la producci
 Según la ficha técnica [1]:
 
 - Se toma por boca, con la dosis que ajusta el hematólogo según los hemogramas
-- Las cápsulas no se abren; lávate las manos después de manipularlas
+- No abras las cápsulas por tu cuenta: si no puedes tragarlas, pregunta a tu equipo cómo tomarlas. Lávate las manos antes y después de manipularlas [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
 
@@ -57,6 +57,7 @@ Busca atención de inmediato si tienes [1]:
 - Úlceras o heridas en las piernas que no cierran
 - Sangrados o moretones sin causa
 - Lesiones nuevas en la piel
+- Fiebre con tos o falta de aire
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -65,6 +66,8 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Te harán hemogramas antes de cada ciclo o con la frecuencia que indique el especialista [1].
 - Protégete del sol y revisa tu piel: en tratamientos largos aumenta el riesgo de cáncer de piel [1].
 - Mujeres y hombres deben usar anticoncepción eficaz durante el tratamiento [1].
+- No te apliques vacunas vivas durante el tratamiento sin consultar al hematólogo: pueden causar infecciones graves [1].
+- Si usas un sensor continuo de glucosa, avisa: puede mostrar valores más altos de los reales. Confirma con glucómetro antes de aplicarte insulina [1].
 
 ## Embarazo y lactancia
 

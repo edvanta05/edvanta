@@ -1,7 +1,7 @@
-El tratamiento inyectable con cabotegravir y rilpivirina es un tratamiento contra el VIH de acción prolongada: dos antirretrovirales que se aplican con inyecciones en el músculo. Sirve para mantener controlado el VIH-1 en adultos que ya tienen la carga viral indetectable, con inyecciones en lugar de pastillas diarias. Exige cumplir las citas de aplicación: un retraso deja niveles bajos que pueden generar resistencia.
+El tratamiento inyectable con cabotegravir y rilpivirina es un tratamiento contra el VIH de acción prolongada: dos antirretrovirales que se aplican con inyecciones en el músculo. Sirve para mantener controlado el VIH-1 en adultos y adolescentes (desde los 12 años y 35 kg) que ya tienen la carga viral indetectable, con inyecciones en lugar de pastillas diarias. Exige cumplir las citas de aplicación: un retraso deja niveles bajos que pueden generar resistencia.
 
 > **En resumen**
-> - Sirve para mantener controlado el VIH-1 en adultos que ya tienen la carga viral indetectable, con inyecciones en lugar de pastillas diarias.
+> - Sirve para mantener controlado el VIH-1 en adultos y adolescentes (desde los 12 años y 35 kg) que ya tienen la carga viral indetectable, con inyecciones en lugar de pastillas diarias.
 > - Se aplica con una inyección en el músculo, siempre por personal de salud.
 > - Lo formula y lo vigila un especialista en infectología.
 > - Lo más frecuente son las reacciones en el sitio de la inyección: dolor, molestia y nódulos o endurecimiento, entre otros.
@@ -11,7 +11,7 @@ El tratamiento inyectable con cabotegravir y rilpivirina es un tratamiento contr
 
 Según su ficha técnica, el tratamiento inyectable con cabotegravir y rilpivirina está indicado para [1]:
 
-- Infección por VIH-1 en adultos con carga viral suprimida (menos de 50 copias/ml) con un tratamiento estable, sin resistencia conocida ni fracaso previo a inhibidores de la integrasa o a no nucleósidos
+- Infección por VIH-1 en adultos y adolescentes (desde los 12 años y 35 kg) con carga viral suprimida (menos de 50 copias/ml) con un tratamiento estable, sin resistencia conocida ni fracaso previo a inhibidores de la integrasa o a no nucleósidos
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -50,7 +50,7 @@ Busca atención de inmediato si tienes [1]:
 
 - Erupción con fiebre, ampollas o llagas en la boca
 - Piel u ojos amarillos
-- Tristeza profunda o cambios de ánimo
+- Tristeza profunda, cambios de ánimo o pensamientos de hacerte daño
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -59,6 +59,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Cumple las fechas de aplicación: es la base de su eficacia [1].
 - Los medicamentos permanecen en el cuerpo 12 meses o más después de la última inyección; si se suspende, hay que empezar otro tratamiento completo a tiempo [1].
 - Muchos medicamentos, suplementos y productos naturales, como la hierba de San Juan, interactúan con los antirretrovirales: consulta antes de tomar cualquiera [1].
+- Avisa si tienes hepatitis B: no se recomienda empezar este tratamiento en personas con esa infección [1].
 
 ## Embarazo y lactancia
 

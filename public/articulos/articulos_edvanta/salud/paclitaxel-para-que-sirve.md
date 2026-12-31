@@ -65,6 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Avisa de cualquier hormigueo: si la neuropatía avanza, el oncólogo puede ajustar la dosis [1].
 - Lávate las manos con frecuencia, evita el contacto con personas con infecciones y pregunta antes de aplicarte cualquier vacuna.
 - Toma los medicamentos contra las náuseas tal como te los indiquen, incluso antes de sentirlas.
+- No te apliques vacunas de virus vivos durante el tratamiento ni en los 3 meses siguientes a la última dosis [1].
 
 ## Embarazo y lactancia
 

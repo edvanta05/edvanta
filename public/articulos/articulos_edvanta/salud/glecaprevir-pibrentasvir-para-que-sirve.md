@@ -56,7 +56,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 ## Cuidados durante el tratamiento
 
 - Antes de empezar te harán pruebas de hepatitis B: el tratamiento de la hepatitis C puede reactivarla [1].
-- Si usas anticonceptivos con etinilestradiol, cámbialos antes de empezar: están contraindicados con este tratamiento [1].
+- Si usas anticonceptivos con etinilestradiol, pide a tu médico otro método antes de empezar: están contraindicados con este tratamiento [1].
 - Si tienes diabetes, mide tu glucosa con más frecuencia: al tratar la hepatitis C, el control de la glucosa puede mejorar y la dosis de tus medicamentos puede necesitar ajuste [1].
 - Termina las semanas completas del tratamiento aunque te sientas bien: el resultado se confirma con una prueba de carga viral después de terminar.
 

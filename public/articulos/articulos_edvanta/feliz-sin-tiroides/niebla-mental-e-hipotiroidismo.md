@@ -120,7 +120,7 @@ En otras enfermedades con niebla mental sirve la rehabilitación cognitiva, que 
 - Confusión que aparece de golpe, o la persona no sabe dónde está ni qué día es [12].
 - Cara torcida, debilidad en un brazo o una pierna, o dificultad para hablar [13].
 - Confusión con fiebre, después de un golpe en la cabeza, o en alguien con diabetes [12].
-- Mucho sueño, frío al tacto y respiración lenta en alguien con hipotiroidismo.
+- Mucho sueño, frío al tacto y respiración lenta en alguien con hipotiroidismo: puede ser una falta grave de hormona [1].
 
 **Pide cita pronto** si te pierdes en lugares conocidos, repites la misma pregunta, no logras seguir una receta que ya sabías [11] o la niebla te pone en riesgo al manejar o en el trabajo.
 

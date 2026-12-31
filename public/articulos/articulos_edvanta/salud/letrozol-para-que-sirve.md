@@ -62,6 +62,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Te pueden pedir una densitometría para vigilar la salud de los huesos; el calcio, la vitamina D y el ejercicio con carga ayudan [1].
 - Si aún tienes dudas sobre tu estado menopáusico, el médico puede confirmarlo con exámenes antes y durante el tratamiento [1].
 - Mantente activa: el ejercicio ayuda con el dolor articular.
+- No debe combinarse con tamoxifeno ni con medicamentos que contengan estrógenos: pueden disminuir su efecto [1].
 
 ## Embarazo y lactancia
 

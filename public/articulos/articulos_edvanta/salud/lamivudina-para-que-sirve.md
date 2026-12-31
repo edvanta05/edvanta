@@ -58,6 +58,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Si también tienes hepatitis B, no lo suspendas sin indicación: la hepatitis puede empeorar al dejarlo [1].
 - Si tus riñones funcionan menos, la dosis se ajusta [1].
 - Puede aumentar el peso, los lípidos o la glucosa: te harán controles periódicos [1].
+- No se toma junto con emtricitabina ni con otro medicamento que ya contenga lamivudina: revisa los nombres con tu farmacéutico [1].
 
 ## Embarazo y lactancia
 

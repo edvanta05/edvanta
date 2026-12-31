@@ -26,7 +26,7 @@ Según la ficha técnica [1]:
 
 - Se toma por boca, en la dosis y los días que define el oncólogo según la fase del tratamiento
 - Las cápsulas se tragan enteras con agua, sin abrir ni masticar
-- Se toma siempre en las mismas condiciones respecto a las comidas, como indique tu equipo [1]
+- Se toma en ayunas [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
 

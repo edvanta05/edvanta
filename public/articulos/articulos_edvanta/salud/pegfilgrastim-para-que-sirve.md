@@ -50,6 +50,7 @@ Busca atención de inmediato si tienes [1]:
 - Tos, fiebre y falta de aire
 - Hinchazón generalizada, orina escasa o mareo
 - Fiebre con dolor abdominal o de espalda
+- Ronchas, hinchazón de la cara, dificultad para respirar o mareo después de la inyección
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 

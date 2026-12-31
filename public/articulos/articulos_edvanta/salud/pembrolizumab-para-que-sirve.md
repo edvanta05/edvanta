@@ -17,6 +17,7 @@ Según su ficha técnica, el pembrolizumab está indicado para [1]:
 - Carcinoma urotelial (vejiga y vías urinarias)
 - Cáncer de cabeza y cuello, de riñón, de esófago y colorrectal con características específicas
 - Cáncer de mama triple negativo y otros tumores según su perfil molecular
+- Mesotelioma pleural, cáncer de endometrio, de cuello uterino, de estómago o de la unión con el esófago, de vías biliares y de ovario, en situaciones específicas
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -58,6 +59,7 @@ Busca atención de inmediato si tienes [1]:
 - Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
 - Erupción extensa, ampollas o llagas en la boca
 - Debilidad muscular, dolor en el pecho, palpitaciones o confusión
+- Escalofríos, fiebre, ronchas, mareo o dificultad para respirar durante la infusión
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 

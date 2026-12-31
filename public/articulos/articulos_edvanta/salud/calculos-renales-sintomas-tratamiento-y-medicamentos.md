@@ -36,7 +36,7 @@ Cómo reconocer un cólico, qué exámenes piden y cuándo hace falta un procedi
 
 La tamsulosina y la silodosina relajan el uréter. Se usan para piedras de 5 a 10 milímetros en su parte baja, si no hay infección ni daño del riñón [2].
 
-¿Cuánto ayudan? Una revisión de 2026 reunió 29 ensayos con 4.256 personas. Expulsaron la piedra el 71 % de quienes tomaron estos medicamentos y el 57 % de los demás, unos tres días antes [5]. En los ensayos más rigurosos, contra placebo, la ventaja fue menor [6].
+¿Cuánto ayudan? Una revisión de 2026 reunió 29 ensayos con 4.256 personas. Expulsaron la piedra el 71 % de quienes tomaron estos medicamentos y el 57 % de los demás, unos tres días antes [5]. En los ensayos más rigurosos, contra placebo, la ventaja fue menor y probablemente hubo algo más de efectos adversos importantes [6].
 
 Dos cosas que debes saber:
 
@@ -49,9 +49,9 @@ Aquí manda el tipo de piedra. Por eso conviene colar la orina y llevar la piedr
 
 | Tipo de cálculo | Qué puede formular el médico | Qué vigilar |
 |---|---|---|
-| Calcio, con citrato bajo en la orina | Citrato de potasio [8] | No se usa con insuficiencia renal, potasio alto o úlcera activa [9] |
+| Calcio, con citrato bajo en la orina | Citrato de potasio [8] | No se usa con insuficiencia renal, potasio alto, úlcera activa u obstrucción urinaria, ni con diuréticos como la espironolactona [9] |
 | Calcio, con mucho calcio en la orina | Tiazida, como la [hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve), o citrato [8] | Potasio bajo, gota y cáncer de piel: usa protector solar [10] |
-| Calcio, con mucho ácido úrico en la orina | [Alopurinol](/articulos/alopurinol-para-que-sirve) [8] | Si te brota la piel, suspéndelo y consulta de inmediato [11] |
+| Calcio, con mucho ácido úrico en la orina | [Alopurinol](/articulos/alopurinol-para-que-sirve) [8] | Si te brota la piel, suspéndelo y consulta de inmediato. No se combina con azatioprina ni mercaptopurina: ha habido muertes [11] |
 | Ácido úrico | Citrato para hacer la orina menos ácida; alopurinol en algunos casos [2] | Hay que medir la acidez de la orina con tirillas [2] |
 | Estruvita, por infección | Antibióticos [4], además de retirar la piedra | Fiebre o ardor al orinar |
 | Cistina | Mucha agua, citrato y, a veces, tiopronina [8] | Proteína en la orina [8] |

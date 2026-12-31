@@ -61,6 +61,8 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Avisa si has tenido convulsiones o tienes factores que las favorezcan [1].
 - Prevén las caídas: retira obstáculos en casa y levántate despacio [1].
 - Antes de tomar cualquier otro medicamento, suplemento o producto natural, pregunta a tu equipo de oncología o al químico farmacéutico.
+- Puede reducir el efecto de muchos medicamentos, como anticoagulantes, anticonvulsivantes y algunos para el corazón: muestra la lista completa de lo que tomas antes de empezar [1].
+- Traga cada cápsula o comprimido con suficiente agua: se han notificado atragantamientos [1].
 
 ## Embarazo y lactancia
 

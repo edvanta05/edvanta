@@ -66,6 +66,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Antes de empezar se descartan tuberculosis, hepatitis y VIH, y se revisan las defensas contra la varicela [1].
 - Si necesitas una transfusión, avisa: la sangre debe irradiarse [1].
 - Mantén al día los controles de cáncer que te correspondan [1].
+- No te apliques vacunas vivas durante el tratamiento ni después, hasta que el neurólogo confirme que tus defensas se recuperaron [1].
 
 ## Embarazo y lactancia
 
@@ -114,7 +115,7 @@ Es el efecto buscado. Se recuperan con el tiempo, y por eso se controla el hemog
 
 ### ¿Los hombres deben usar anticonceptivos con cladribina?
 
-Sí. Hombres y mujeres deben usar anticoncepción eficaz durante cada curso y al menos 6 meses después.
+Sí. Hombres y mujeres deben usar anticoncepción eficaz durante el tratamiento y después de la última dosis: al menos 3 meses los hombres y al menos 6 meses las mujeres.
 
 ## Referencias
 

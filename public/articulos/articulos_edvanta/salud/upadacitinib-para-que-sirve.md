@@ -17,6 +17,7 @@ Según su ficha técnica, el upadacitinib está indicado para [1]:
 - Arteritis de células gigantes
 - Dermatitis atópica
 - Colitis ulcerosa y enfermedad de Crohn
+- Artritis idiopática juvenil poliarticular, alopecia areata grave y vitíligo no segmentario
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -67,8 +68,11 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 - Antes de empezar te harán pruebas para descartar tuberculosis y hepatitis B, porque el tratamiento puede reactivarlas [1].
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
-- Revisa tu piel y consulta si aparece una lesión nueva o que cambia [1].
+- Con este grupo de medicamentos se han visto linfomas, cáncer de pulmón y cáncer de piel: avisa si has tenido cáncer y muestra cualquier lesión nueva de la piel [1].
 - Te harán controles de sangre, lípidos y enzimas del hígado [1].
+- Si tienes 65 años o más, fumas o fumaste durante mucho tiempo, o tienes enfermedad del corazón, riesgo cardiovascular o riesgo de cáncer, la ficha técnica pide usarlo solo cuando no hay otra alternativa adecuada: háblalo con tu especialista [1].
+- No tomes toronja (pomelo) ni su jugo [1].
+- Si usas medicamentos para la diabetes, vigila la glucosa: se han notificado bajas de azúcar al empezar [1].
 
 ## Embarazo y lactancia
 

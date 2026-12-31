@@ -56,6 +56,7 @@ Busca atención de inmediato si tienes [1]:
 - Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
 - Erupción extensa, ampollas o llagas en la boca
 - Debilidad muscular, dolor en el pecho, palpitaciones o confusión
+- Escalofríos, fiebre, ronchas, mareo o dificultad para respirar durante la infusión
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 

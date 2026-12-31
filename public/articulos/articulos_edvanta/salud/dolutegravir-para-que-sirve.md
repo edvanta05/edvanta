@@ -1,4 +1,4 @@
-El dolutegravir es un antirretroviral del grupo de los inhibidores de la integrasa. Sirve para tratar la infección por VIH en adultos, adolescentes y niños, junto con otros antirretrovirales. Es uno de los antirretrovirales más usados en los esquemas de primera línea.
+El dolutegravir es un antirretroviral del grupo de los inhibidores de la integrasa. Sirve para tratar la infección por VIH en adultos, adolescentes y niños, junto con otros antirretrovirales.
 
 > **En resumen**
 > - Sirve para tratar la infección por VIH en adultos, adolescentes y niños, junto con otros antirretrovirales.
@@ -24,7 +24,7 @@ Bloquea la integrasa del VIH, la enzima que el virus usa para insertar su materi
 Según la ficha técnica [1]:
 
 - Se toma por boca, una o dos veces al día según el caso, con o sin comida
-- Si tomas antiácidos o suplementos de calcio, hierro o magnesio, toma el dolutegravir 2 horas antes o 6 horas después; si lo tomas con comida, el calcio, el hierro y el magnesio pueden ir a la vez [1]
+- Si tomas antiácidos o suplementos de calcio, hierro o magnesio, toma el dolutegravir 2 horas antes o 6 horas después; si lo tomas con comida, los suplementos de calcio, hierro o magnesio pueden ir a la vez, pero los antiácidos con aluminio o magnesio no [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
 
@@ -58,6 +58,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Tómalo todos los días y no lo suspendas por tu cuenta: los olvidos frecuentes permiten que el virus se vuelva resistente [1].
 - Muchos medicamentos, suplementos y productos naturales, como la hierba de San Juan, interactúan con los antirretrovirales: consulta antes de tomar cualquiera [1].
 - Puede aumentar el peso, los lípidos o la glucosa: te harán controles periódicos [1].
+- Avisa si tomas metformina, rifampicina o medicamentos para las convulsiones: puede ser necesario ajustar las dosis [1].
 
 ## Embarazo y lactancia
 

@@ -56,6 +56,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Si has tenido reacciones a la infusión, te pueden dar antes un antihistamínico, un antipirético o un corticoide, y bajar la velocidad de la infusión [1].
 - Pide que registren el nombre y el lote de cada infusión en tu historia clínica [1].
 - Lleva un diario de infusiones y síntomas: ayuda a evaluar la respuesta y a detectar reacciones.
+- Avisa si tomas cloroquina o si te van a aplicar procaína: no se deben usar al mismo tiempo porque pueden quitarle efecto [1].
 
 ## Embarazo y lactancia
 

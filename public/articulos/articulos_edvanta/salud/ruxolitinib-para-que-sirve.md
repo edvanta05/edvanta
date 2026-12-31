@@ -54,6 +54,7 @@ Busca atención de inmediato si tienes [1]:
 - Ampollas dolorosas en una franja de la piel
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 - Confusión o problemas de memoria que empeoran
+- Dolor en el pecho, falta de aire, debilidad o entumecimiento de un lado del cuerpo, dificultad para hablar, o hinchazón y dolor en una pierna
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -63,6 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Revisa tu piel: aumenta el riesgo de cáncer de piel no melanoma [1].
 - Si se suspende, los síntomas pueden volver con fuerza; se hace de forma gradual [1].
 - Antes de tomar cualquier otro medicamento, suplemento o producto natural, pregunta a tu equipo de oncología o al químico farmacéutico.
+- Antes de empezar te evaluarán para tuberculosis y te preguntarán por hepatitis B. Cuéntale a tu médico si fumas o si has tenido un infarto, un derrame cerebral, una trombosis o cáncer [1].
 
 ## Embarazo y lactancia
 

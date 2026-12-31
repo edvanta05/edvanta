@@ -65,8 +65,9 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 ## Cuidados durante el tratamiento
 
 - Te harán controles de enzimas del hígado, hemograma y presión arterial [1].
-- Evita el alcohol o redúcelo al mínimo, por el riesgo para el hígado.
+- Evita el alcohol durante el tratamiento, por el riesgo para el hígado [1].
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
+- Si tomas warfarina u otro anticoagulante parecido, avisa: puede aumentar su efecto y hay que vigilar la coagulación [1].
 
 ## Embarazo y lactancia
 
@@ -107,11 +108,11 @@ Es un tratamiento corto con colestiramina o carbón activado que acelera la elim
 
 ### ¿Puedo tomar alcohol con leflunomida?
 
-Conviene evitarlo o reducirlo al mínimo, porque los dos pueden afectar el hígado.
+La ficha técnica recomienda evitarlo, porque los dos pueden afectar el hígado [1].
 
 ### ¿La leflunomida se toma con metotrexato?
 
-A veces se combinan, pero la combinación exige controles más estrictos del hígado y la sangre. Lo decide el reumatólogo.
+La ficha técnica no recomienda combinarlos, porque pueden sumarse los daños al hígado y a la sangre [1]. Si tu reumatólogo decide usarlos juntos, exige controles más estrictos.
 
 ## Referencias
 

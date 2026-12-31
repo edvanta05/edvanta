@@ -12,7 +12,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Adalimumab: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Adalimumab sirve para controlar la artritis reumatoide, la espondilitis, la artritis psoriásica, la psoriasis, la enfermedad de Crohn, la colitis ulcerosa y…",
+    "description": "Adalimumab sirve para controlar la artritis reumatoide, la espondilitis, la artritis psoriásica, la psoriasis y otros usos aprobados. Efectos y cuidados.",
     "readingTime": "6 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -22,7 +22,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Adalimumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Adalimumab sirve para controlar la artritis reumatoide, la espondilitis, la artritis psoriásica, la psoriasis, la enfermedad de Crohn, la colitis ulcerosa y…",
+    "seoDescription": "Adalimumab sirve para controlar la artritis reumatoide, la espondilitis, la artritis psoriásica, la psoriasis y otros usos aprobados. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Adalimumab, para qué sirve"
   },
   {
@@ -30,7 +30,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Etanercept: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Etanercept sirve para controlar la artritis reumatoide, la artritis idiopática juvenil, la artritis psoriásica, la espondiloartritis axial y la psoriasis en…",
+    "description": "Etanercept sirve para controlar la artritis reumatoide, la artritis idiopática juvenil, la artritis psoriásica y otros usos aprobados. Efectos y cuidados.",
     "readingTime": "6 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -40,7 +40,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Etanercept: para qué sirve y efectos secundarios",
-    "seoDescription": "Etanercept sirve para controlar la artritis reumatoide, la artritis idiopática juvenil, la artritis psoriásica, la espondiloartritis axial y la psoriasis en…",
+    "seoDescription": "Etanercept sirve para controlar la artritis reumatoide, la artritis idiopática juvenil, la artritis psoriásica y otros usos aprobados. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Etanercept, para qué sirve"
   },
   {
@@ -48,7 +48,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Infliximab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Infliximab sirve para tratar la artritis reumatoide, la enfermedad de Crohn, la colitis ulcerosa, la espondilitis anquilosante, la artritis psoriásica y la…",
+    "description": "Infliximab sirve para tratar la artritis reumatoide, la enfermedad de Crohn, la colitis ulcerosa, la espondilitis anquilosante y otros usos aprobados.",
     "readingTime": "6 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -58,7 +58,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Infliximab: para qué sirve y efectos secundarios",
-    "seoDescription": "Infliximab sirve para tratar la artritis reumatoide, la enfermedad de Crohn, la colitis ulcerosa, la espondilitis anquilosante, la artritis psoriásica y la…",
+    "seoDescription": "Infliximab sirve para tratar la artritis reumatoide, la enfermedad de Crohn, la colitis ulcerosa, la espondilitis anquilosante y otros usos aprobados.",
     "imageAlt": "Ficha para pacientes: Infliximab, para qué sirve"
   },
   {
@@ -66,7 +66,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Certolizumab pegol: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Certolizumab pegol sirve para controlar la artritis reumatoide, la espondiloartritis axial, la artritis psoriásica y la psoriasis en placas. Cómo se aplica…",
+    "description": "Certolizumab pegol sirve para controlar la artritis reumatoide, la espondiloartritis axial, la artritis psoriásica y la psoriasis en placas.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -76,7 +76,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Certolizumab pegol: para qué sirve y efectos secundarios",
-    "seoDescription": "Certolizumab pegol sirve para controlar la artritis reumatoide, la espondiloartritis axial, la artritis psoriásica y la psoriasis en placas. Cómo se aplica…",
+    "seoDescription": "Certolizumab pegol sirve para controlar la artritis reumatoide, la espondiloartritis axial, la artritis psoriásica y la psoriasis en placas.",
     "imageAlt": "Ficha para pacientes: Certolizumab pegol, para qué sirve"
   },
   {
@@ -84,7 +84,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Golimumab: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Golimumab sirve para controlar la artritis reumatoide, la artritis psoriásica, la espondiloartritis axial y la colitis ulcerosa. Cómo se aplica, efectos…",
+    "description": "Golimumab sirve para controlar la artritis reumatoide, la artritis psoriásica, la espondiloartritis axial y la colitis ulcerosa. Usos, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -94,7 +94,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Golimumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Golimumab sirve para controlar la artritis reumatoide, la artritis psoriásica, la espondiloartritis axial y la colitis ulcerosa. Cómo se aplica, efectos…",
+    "seoDescription": "Golimumab sirve para controlar la artritis reumatoide, la artritis psoriásica, la espondiloartritis axial y la colitis ulcerosa. Usos, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Golimumab, para qué sirve"
   },
   {
@@ -102,7 +102,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Tocilizumab: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Tocilizumab sirve para tratar la artritis reumatoide, la artritis idiopática juvenil sistémica y poliarticular, y la arteritis de células gigantes. Cómo se…",
+    "description": "Tocilizumab sirve para tratar la artritis reumatoide, la artritis idiopática juvenil sistémica y poliarticular, y la arteritis de células gigantes.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -112,7 +112,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Tocilizumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Tocilizumab sirve para tratar la artritis reumatoide, la artritis idiopática juvenil sistémica y poliarticular, y la arteritis de células gigantes. Cómo se…",
+    "seoDescription": "Tocilizumab sirve para tratar la artritis reumatoide, la artritis idiopática juvenil sistémica y poliarticular, y la arteritis de células gigantes.",
     "imageAlt": "Ficha para pacientes: Tocilizumab, para qué sirve"
   },
   {
@@ -120,7 +120,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Abatacept: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Abatacept sirve para tratar la artritis reumatoide, la artritis psoriásica y la artritis idiopática juvenil poliarticular. Cómo se aplica, efectos…",
+    "description": "Abatacept sirve para tratar la artritis reumatoide, la artritis psoriásica y la artritis idiopática juvenil poliarticular. Cómo se aplica y sus efectos.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -130,7 +130,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Abatacept: para qué sirve y efectos secundarios",
-    "seoDescription": "Abatacept sirve para tratar la artritis reumatoide, la artritis psoriásica y la artritis idiopática juvenil poliarticular. Cómo se aplica, efectos…",
+    "seoDescription": "Abatacept sirve para tratar la artritis reumatoide, la artritis psoriásica y la artritis idiopática juvenil poliarticular. Cómo se aplica y sus efectos.",
     "imageAlt": "Ficha para pacientes: Abatacept, para qué sirve"
   },
   {
@@ -138,7 +138,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Tofacitinib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Tofacitinib sirve para tratar la artritis reumatoide, la artritis psoriásica, la espondilitis anquilosante, la colitis ulcerosa y la artritis idiopática…",
+    "description": "Tofacitinib sirve para tratar la artritis reumatoide, la artritis psoriásica, la espondilitis anquilosante y otros usos aprobados. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -148,7 +148,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Tofacitinib: para qué sirve y efectos secundarios",
-    "seoDescription": "Tofacitinib sirve para tratar la artritis reumatoide, la artritis psoriásica, la espondilitis anquilosante, la colitis ulcerosa y la artritis idiopática…",
+    "seoDescription": "Tofacitinib sirve para tratar la artritis reumatoide, la artritis psoriásica, la espondilitis anquilosante y otros usos aprobados. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Tofacitinib, para qué sirve"
   },
   {
@@ -156,7 +156,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Baricitinib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Baricitinib sirve para tratar la artritis reumatoide, la dermatitis atópica, la alopecia areata y algunas formas de artritis idiopática juvenil. Cómo se…",
+    "description": "Baricitinib sirve para tratar la artritis reumatoide, la dermatitis atópica, la alopecia areata y algunas formas de artritis idiopática juvenil.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -166,7 +166,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Baricitinib: para qué sirve y efectos secundarios",
-    "seoDescription": "Baricitinib sirve para tratar la artritis reumatoide, la dermatitis atópica, la alopecia areata y algunas formas de artritis idiopática juvenil. Cómo se…",
+    "seoDescription": "Baricitinib sirve para tratar la artritis reumatoide, la dermatitis atópica, la alopecia areata y algunas formas de artritis idiopática juvenil.",
     "imageAlt": "Ficha para pacientes: Baricitinib, para qué sirve"
   },
   {
@@ -174,7 +174,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Upadacitinib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Upadacitinib sirve para tratar la artritis reumatoide, la artritis psoriásica, la espondiloartritis axial, la dermatitis atópica, la colitis ulcerosa, la…",
+    "description": "Upadacitinib sirve para tratar la artritis reumatoide, la artritis psoriásica, la espondiloartritis axial, la dermatitis atópica y otros usos aprobados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -184,7 +184,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Upadacitinib: para qué sirve y efectos secundarios",
-    "seoDescription": "Upadacitinib sirve para tratar la artritis reumatoide, la artritis psoriásica, la espondiloartritis axial, la dermatitis atópica, la colitis ulcerosa, la…",
+    "seoDescription": "Upadacitinib sirve para tratar la artritis reumatoide, la artritis psoriásica, la espondiloartritis axial, la dermatitis atópica y otros usos aprobados.",
     "imageAlt": "Ficha para pacientes: Upadacitinib, para qué sirve"
   },
   {
@@ -192,7 +192,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Leflunomida: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Leflunomida sirve para tratar la artritis reumatoide activa y la artritis psoriásica activa. Cómo se toma, efectos secundarios, cuidados y cuándo consultar…",
+    "description": "Leflunomida sirve para tratar la artritis reumatoide activa y la artritis psoriásica activa. Cómo se toma, efectos secundarios y cuándo consultar.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -202,7 +202,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Leflunomida: para qué sirve y efectos secundarios",
-    "seoDescription": "Leflunomida sirve para tratar la artritis reumatoide activa y la artritis psoriásica activa. Cómo se toma, efectos secundarios, cuidados y cuándo consultar…",
+    "seoDescription": "Leflunomida sirve para tratar la artritis reumatoide activa y la artritis psoriásica activa. Cómo se toma, efectos secundarios y cuándo consultar.",
     "imageAlt": "Ficha para pacientes: Leflunomida, para qué sirve"
   },
   {
@@ -210,7 +210,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Rituximab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Rituximab sirve para tratar el linfoma no Hodgkin, la leucemia linfática crónica, la artritis reumatoide, algunas vasculitis y el pénfigo vulgar. Cómo se…",
+    "description": "Rituximab sirve para tratar el linfoma no Hodgkin, la leucemia linfática crónica, la artritis reumatoide, algunas vasculitis y el pénfigo vulgar.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -220,7 +220,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Rituximab: para qué sirve y efectos secundarios",
-    "seoDescription": "Rituximab sirve para tratar el linfoma no Hodgkin, la leucemia linfática crónica, la artritis reumatoide, algunas vasculitis y el pénfigo vulgar. Cómo se…",
+    "seoDescription": "Rituximab sirve para tratar el linfoma no Hodgkin, la leucemia linfática crónica, la artritis reumatoide, algunas vasculitis y el pénfigo vulgar.",
     "imageAlt": "Ficha para pacientes: Rituximab, para qué sirve"
   },
   {
@@ -228,7 +228,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Trastuzumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Trastuzumab sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, y el cáncer gástrico metastásico HER2 positivo. Cómo se…",
+    "description": "Trastuzumab sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, y el cáncer gástrico metastásico HER2 positivo.",
     "readingTime": "6 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -238,7 +238,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Trastuzumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Trastuzumab sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, y el cáncer gástrico metastásico HER2 positivo. Cómo se…",
+    "seoDescription": "Trastuzumab sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, y el cáncer gástrico metastásico HER2 positivo.",
     "imageAlt": "Ficha para pacientes: Trastuzumab, para qué sirve"
   },
   {
@@ -246,7 +246,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Pertuzumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Pertuzumab sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, junto con trastuzumab y quimioterapia. Cómo se administra…",
+    "description": "Pertuzumab sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, junto con trastuzumab y quimioterapia. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -256,7 +256,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Pertuzumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Pertuzumab sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, junto con trastuzumab y quimioterapia. Cómo se administra…",
+    "seoDescription": "Pertuzumab sirve para tratar el cáncer de mama HER2 positivo, en etapa temprana o metastásica, junto con trastuzumab y quimioterapia. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Pertuzumab, para qué sirve"
   },
   {
@@ -264,7 +264,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Pembrolizumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Pembrolizumab sirve para tratar el melanoma, el cáncer de pulmón, el linfoma de Hodgkin y otros tumores como los de vejiga, riñón, cabeza y cuello, esófago…",
+    "description": "Pembrolizumab sirve para tratar el melanoma, el cáncer de pulmón, el linfoma de Hodgkin y otros tumores. Cómo se administra, efectos y cuidados.",
     "readingTime": "6 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -274,7 +274,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Pembrolizumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Pembrolizumab sirve para tratar el melanoma, el cáncer de pulmón, el linfoma de Hodgkin y otros tumores como los de vejiga, riñón, cabeza y cuello, esófago…",
+    "seoDescription": "Pembrolizumab sirve para tratar el melanoma, el cáncer de pulmón, el linfoma de Hodgkin y otros tumores. Cómo se administra, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Pembrolizumab, para qué sirve"
   },
   {
@@ -282,7 +282,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Nivolumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Nivolumab sirve para tratar el melanoma, el cáncer de pulmón, el cáncer de riñón, el linfoma de Hodgkin y tumores de cabeza y cuello, vejiga, esófago, hígado…",
+    "description": "Nivolumab sirve para tratar el melanoma, el cáncer de pulmón, el cáncer de riñón y otros usos aprobados. Efectos y cuidados.",
     "readingTime": "6 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -292,7 +292,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Nivolumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Nivolumab sirve para tratar el melanoma, el cáncer de pulmón, el cáncer de riñón, el linfoma de Hodgkin y tumores de cabeza y cuello, vejiga, esófago, hígado…",
+    "seoDescription": "Nivolumab sirve para tratar el melanoma, el cáncer de pulmón, el cáncer de riñón y otros usos aprobados. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Nivolumab, para qué sirve"
   },
   {
@@ -300,7 +300,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Atezolizumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Atezolizumab sirve para tratar el cáncer de pulmón (microcítico y no microcítico), el cáncer de vejiga, el cáncer de mama triple negativo y el carcinoma…",
+    "description": "Atezolizumab sirve para tratar el cáncer de pulmón (microcítico y no microcítico), el cáncer de vejiga y otros usos aprobados. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -310,7 +310,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Atezolizumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Atezolizumab sirve para tratar el cáncer de pulmón (microcítico y no microcítico), el cáncer de vejiga, el cáncer de mama triple negativo y el carcinoma…",
+    "seoDescription": "Atezolizumab sirve para tratar el cáncer de pulmón (microcítico y no microcítico), el cáncer de vejiga y otros usos aprobados. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Atezolizumab, para qué sirve"
   },
   {
@@ -318,7 +318,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Bevacizumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Bevacizumab sirve para tratar, junto con quimioterapia u otros medicamentos, el cáncer colorrectal metastásico, el cáncer de mama metastásico, el cáncer de…",
+    "description": "Bevacizumab sirve para tratar, casi siempre combinado, el cáncer colorrectal, de mama, de pulmón y otros tumores avanzados. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -328,7 +328,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Bevacizumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Bevacizumab sirve para tratar, junto con quimioterapia u otros medicamentos, el cáncer colorrectal metastásico, el cáncer de mama metastásico, el cáncer de…",
+    "seoDescription": "Bevacizumab sirve para tratar, casi siempre combinado, el cáncer colorrectal, de mama, de pulmón y otros tumores avanzados. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Bevacizumab, para qué sirve"
   },
   {
@@ -336,7 +336,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Cetuximab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Cetuximab sirve para tratar el cáncer colorrectal metastásico sin mutaciones en el gen RAS y el cáncer de cabeza y cuello. Cómo se administra, efectos…",
+    "description": "Cetuximab sirve para tratar el cáncer colorrectal metastásico sin mutaciones en el gen RAS y el cáncer de cabeza y cuello. Usos, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -346,7 +346,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Cetuximab: para qué sirve y efectos secundarios",
-    "seoDescription": "Cetuximab sirve para tratar el cáncer colorrectal metastásico sin mutaciones en el gen RAS y el cáncer de cabeza y cuello. Cómo se administra, efectos…",
+    "seoDescription": "Cetuximab sirve para tratar el cáncer colorrectal metastásico sin mutaciones en el gen RAS y el cáncer de cabeza y cuello. Usos, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Cetuximab, para qué sirve"
   },
   {
@@ -354,7 +354,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Imatinib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Imatinib sirve para tratar la leucemia mieloide crónica, la leucemia linfoblástica aguda Filadelfia positiva, los tumores del estroma gastrointestinal (GIST)…",
+    "description": "Imatinib sirve para tratar la leucemia mieloide crónica, la leucemia linfoblástica aguda Filadelfia positiva y otros usos aprobados. Efectos y cuidados.",
     "readingTime": "6 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -364,7 +364,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Imatinib: para qué sirve y efectos secundarios",
-    "seoDescription": "Imatinib sirve para tratar la leucemia mieloide crónica, la leucemia linfoblástica aguda Filadelfia positiva, los tumores del estroma gastrointestinal (GIST)…",
+    "seoDescription": "Imatinib sirve para tratar la leucemia mieloide crónica, la leucemia linfoblástica aguda Filadelfia positiva y otros usos aprobados. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Imatinib, para qué sirve"
   },
   {
@@ -372,7 +372,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Nilotinib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Nilotinib sirve para tratar la leucemia mieloide crónica con cromosoma Filadelfia, de nuevo diagnóstico o cuando el imatinib no funcionó o no se toleró. Cómo…",
+    "description": "Nilotinib sirve para tratar la leucemia mieloide crónica con cromosoma Filadelfia, de nuevo diagnóstico o cuando el imatinib no funcionó o no se toleró.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -382,7 +382,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Nilotinib: para qué sirve y efectos secundarios",
-    "seoDescription": "Nilotinib sirve para tratar la leucemia mieloide crónica con cromosoma Filadelfia, de nuevo diagnóstico o cuando el imatinib no funcionó o no se toleró. Cómo…",
+    "seoDescription": "Nilotinib sirve para tratar la leucemia mieloide crónica con cromosoma Filadelfia, de nuevo diagnóstico o cuando el imatinib no funcionó o no se toleró.",
     "imageAlt": "Ficha para pacientes: Nilotinib, para qué sirve"
   },
   {
@@ -390,7 +390,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Dasatinib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Dasatinib sirve para tratar la leucemia mieloide crónica y la leucemia linfoblástica aguda con cromosoma Filadelfia. Cómo se toma, efectos secundarios…",
+    "description": "Dasatinib sirve para tratar la leucemia mieloide crónica y la leucemia linfoblástica aguda con cromosoma Filadelfia. Cómo se toma, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -400,7 +400,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Dasatinib: para qué sirve y efectos secundarios",
-    "seoDescription": "Dasatinib sirve para tratar la leucemia mieloide crónica y la leucemia linfoblástica aguda con cromosoma Filadelfia. Cómo se toma, efectos secundarios…",
+    "seoDescription": "Dasatinib sirve para tratar la leucemia mieloide crónica y la leucemia linfoblástica aguda con cromosoma Filadelfia. Cómo se toma, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Dasatinib, para qué sirve"
   },
   {
@@ -408,7 +408,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Palbociclib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Palbociclib sirve para tratar el cáncer de mama avanzado o metastásico con receptores hormonales positivos y HER2 negativo, junto con hormonoterapia. Cómo se…",
+    "description": "Palbociclib sirve para tratar el cáncer de mama avanzado o metastásico con receptores hormonales positivos y HER2 negativo, junto con hormonoterapia.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -418,7 +418,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Palbociclib: para qué sirve y efectos secundarios",
-    "seoDescription": "Palbociclib sirve para tratar el cáncer de mama avanzado o metastásico con receptores hormonales positivos y HER2 negativo, junto con hormonoterapia. Cómo se…",
+    "seoDescription": "Palbociclib sirve para tratar el cáncer de mama avanzado o metastásico con receptores hormonales positivos y HER2 negativo, junto con hormonoterapia.",
     "imageAlt": "Ficha para pacientes: Palbociclib, para qué sirve"
   },
   {
@@ -426,7 +426,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Ribociclib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Ribociclib sirve para tratar el cáncer de mama con receptores hormonales positivos y HER2 negativo, en etapa temprana con alto riesgo o en etapa avanzada…",
+    "description": "Ribociclib sirve para tratar el cáncer de mama con receptores hormonales positivos y HER2 negativo, temprano o avanzado. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -436,7 +436,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Ribociclib: para qué sirve y efectos secundarios",
-    "seoDescription": "Ribociclib sirve para tratar el cáncer de mama con receptores hormonales positivos y HER2 negativo, en etapa temprana con alto riesgo o en etapa avanzada…",
+    "seoDescription": "Ribociclib sirve para tratar el cáncer de mama con receptores hormonales positivos y HER2 negativo, temprano o avanzado. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Ribociclib, para qué sirve"
   },
   {
@@ -444,7 +444,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Abemaciclib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Abemaciclib sirve para tratar el cáncer de mama con receptores hormonales positivos y HER2 negativo, en etapa temprana con alto riesgo o en etapa avanzada…",
+    "description": "Abemaciclib sirve para tratar el cáncer de mama con receptores hormonales positivos y HER2 negativo, temprano o avanzado. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -454,7 +454,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Abemaciclib: para qué sirve y efectos secundarios",
-    "seoDescription": "Abemaciclib sirve para tratar el cáncer de mama con receptores hormonales positivos y HER2 negativo, en etapa temprana con alto riesgo o en etapa avanzada…",
+    "seoDescription": "Abemaciclib sirve para tratar el cáncer de mama con receptores hormonales positivos y HER2 negativo, temprano o avanzado. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Abemaciclib, para qué sirve"
   },
   {
@@ -462,7 +462,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Tamoxifeno: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Tamoxifeno sirve para tratar el cáncer de mama con receptores hormonales positivos y reducir el riesgo de que reaparezca. Cómo se toma, efectos secundarios…",
+    "description": "Tamoxifeno sirve para tratar el cáncer de mama con receptores hormonales positivos y reducir el riesgo de que reaparezca. Cómo se toma, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -472,7 +472,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Tamoxifeno: para qué sirve y efectos secundarios",
-    "seoDescription": "Tamoxifeno sirve para tratar el cáncer de mama con receptores hormonales positivos y reducir el riesgo de que reaparezca. Cómo se toma, efectos secundarios…",
+    "seoDescription": "Tamoxifeno sirve para tratar el cáncer de mama con receptores hormonales positivos y reducir el riesgo de que reaparezca. Cómo se toma, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Tamoxifeno, para qué sirve"
   },
   {
@@ -480,7 +480,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Letrozol: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Letrozol sirve para tratar el cáncer de mama con receptores hormonales positivos en mujeres posmenopáusicas. Cómo se toma, efectos secundarios, cuidados y…",
+    "description": "Letrozol sirve para tratar el cáncer de mama con receptores hormonales positivos en mujeres posmenopáusicas. Cómo se toma, efectos secundarios y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -490,7 +490,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Letrozol: para qué sirve y efectos secundarios",
-    "seoDescription": "Letrozol sirve para tratar el cáncer de mama con receptores hormonales positivos en mujeres posmenopáusicas. Cómo se toma, efectos secundarios, cuidados y…",
+    "seoDescription": "Letrozol sirve para tratar el cáncer de mama con receptores hormonales positivos en mujeres posmenopáusicas. Cómo se toma, efectos secundarios y cuidados.",
     "imageAlt": "Ficha para pacientes: Letrozol, para qué sirve"
   },
   {
@@ -498,7 +498,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Anastrozol: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Anastrozol sirve para tratar el cáncer de mama con receptores hormonales positivos en mujeres posmenopáusicas. Cómo se toma, efectos secundarios, cuidados y…",
+    "description": "Anastrozol sirve para tratar el cáncer de mama con receptores hormonales positivos en mujeres posmenopáusicas. Cómo se toma, efectos y cuidados.",
     "readingTime": "4 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -508,7 +508,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Anastrozol: para qué sirve y efectos secundarios",
-    "seoDescription": "Anastrozol sirve para tratar el cáncer de mama con receptores hormonales positivos en mujeres posmenopáusicas. Cómo se toma, efectos secundarios, cuidados y…",
+    "seoDescription": "Anastrozol sirve para tratar el cáncer de mama con receptores hormonales positivos en mujeres posmenopáusicas. Cómo se toma, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Anastrozol, para qué sirve"
   },
   {
@@ -516,7 +516,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Enzalutamida: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Enzalutamida sirve para tratar el cáncer de próstata hormonosensible y el resistente a la castración, con o sin metástasis. Cómo se toma, efectos…",
+    "description": "Enzalutamida sirve para tratar el cáncer de próstata hormonosensible y el resistente a la castración, con o sin metástasis. Cómo se toma y sus efectos.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -526,7 +526,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Enzalutamida: para qué sirve y efectos secundarios",
-    "seoDescription": "Enzalutamida sirve para tratar el cáncer de próstata hormonosensible y el resistente a la castración, con o sin metástasis. Cómo se toma, efectos…",
+    "seoDescription": "Enzalutamida sirve para tratar el cáncer de próstata hormonosensible y el resistente a la castración, con o sin metástasis. Cómo se toma y sus efectos.",
     "imageAlt": "Ficha para pacientes: Enzalutamida, para qué sirve"
   },
   {
@@ -534,7 +534,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Abiraterona: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Abiraterona sirve para tratar el cáncer de próstata metastásico hormonosensible de alto riesgo y el resistente a la castración, junto con prednisona o…",
+    "description": "Abiraterona sirve para tratar algunos cánceres de próstata metastásicos, junto con prednisona o prednisolona. Cómo se toma, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -544,7 +544,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Abiraterona: para qué sirve y efectos secundarios",
-    "seoDescription": "Abiraterona sirve para tratar el cáncer de próstata metastásico hormonosensible de alto riesgo y el resistente a la castración, junto con prednisona o…",
+    "seoDescription": "Abiraterona sirve para tratar algunos cánceres de próstata metastásicos, junto con prednisona o prednisolona. Cómo se toma, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Abiraterona, para qué sirve"
   },
   {
@@ -552,7 +552,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Capecitabina: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Capecitabina sirve para tratar el cáncer de colon y recto, el cáncer gástrico y el cáncer de mama. Cómo se toma, efectos secundarios, cuidados y cuándo…",
+    "description": "Capecitabina sirve para tratar el cáncer de colon y recto, el cáncer gástrico y el cáncer de mama. Cómo se toma, efectos secundarios y cuándo consultar.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -562,7 +562,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Capecitabina: para qué sirve y efectos secundarios",
-    "seoDescription": "Capecitabina sirve para tratar el cáncer de colon y recto, el cáncer gástrico y el cáncer de mama. Cómo se toma, efectos secundarios, cuidados y cuándo…",
+    "seoDescription": "Capecitabina sirve para tratar el cáncer de colon y recto, el cáncer gástrico y el cáncer de mama. Cómo se toma, efectos secundarios y cuándo consultar.",
     "imageAlt": "Ficha para pacientes: Capecitabina, para qué sirve"
   },
   {
@@ -570,7 +570,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Osimertinib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Osimertinib sirve para tratar el cáncer de pulmón no microcítico con mutaciones del gen EGFR, en etapa temprana después de la cirugía o en etapa avanzada.…",
+    "description": "Osimertinib sirve para tratar el cáncer de pulmón no microcítico con mutaciones del gen EGFR, en etapa temprana después de la cirugía o en etapa avanzada.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -580,7 +580,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Osimertinib: para qué sirve y efectos secundarios",
-    "seoDescription": "Osimertinib sirve para tratar el cáncer de pulmón no microcítico con mutaciones del gen EGFR, en etapa temprana después de la cirugía o en etapa avanzada.…",
+    "seoDescription": "Osimertinib sirve para tratar el cáncer de pulmón no microcítico con mutaciones del gen EGFR, en etapa temprana después de la cirugía o en etapa avanzada.",
     "imageAlt": "Ficha para pacientes: Osimertinib, para qué sirve"
   },
   {
@@ -588,7 +588,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Lenalidomida: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Lenalidomida sirve para tratar el mieloma múltiple, algunos síndromes mielodisplásicos y linfomas como el de células del manto y el folicular. Cómo se toma…",
+    "description": "Lenalidomida sirve para tratar el mieloma múltiple, algunos síndromes mielodisplásicos y linfomas como el de células del manto y el folicular.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -598,7 +598,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Lenalidomida: para qué sirve y efectos secundarios",
-    "seoDescription": "Lenalidomida sirve para tratar el mieloma múltiple, algunos síndromes mielodisplásicos y linfomas como el de células del manto y el folicular. Cómo se toma…",
+    "seoDescription": "Lenalidomida sirve para tratar el mieloma múltiple, algunos síndromes mielodisplásicos y linfomas como el de células del manto y el folicular.",
     "imageAlt": "Ficha para pacientes: Lenalidomida, para qué sirve"
   },
   {
@@ -606,7 +606,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Bortezomib: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Bortezomib sirve para tratar el mieloma múltiple y el linfoma de células del manto. Cómo se administra, efectos secundarios, cuidados y cuándo consultar…",
+    "description": "Bortezomib sirve para tratar el mieloma múltiple y el linfoma de células del manto. Cómo se usa, efectos secundarios, cuidados y cuándo consultar.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -616,7 +616,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Bortezomib: para qué sirve y efectos secundarios",
-    "seoDescription": "Bortezomib sirve para tratar el mieloma múltiple y el linfoma de células del manto. Cómo se administra, efectos secundarios, cuidados y cuándo consultar…",
+    "seoDescription": "Bortezomib sirve para tratar el mieloma múltiple y el linfoma de células del manto. Cómo se usa, efectos secundarios, cuidados y cuándo consultar.",
     "imageAlt": "Ficha para pacientes: Bortezomib, para qué sirve"
   },
   {
@@ -624,7 +624,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Ibrutinib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Ibrutinib sirve para tratar la leucemia linfocítica crónica, el linfoma de células del manto y la macroglobulinemia de Waldenström. Cómo se toma, efectos…",
+    "description": "Ibrutinib sirve para tratar la leucemia linfocítica crónica, el linfoma de células del manto y la macroglobulinemia de Waldenström. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -634,7 +634,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Ibrutinib: para qué sirve y efectos secundarios",
-    "seoDescription": "Ibrutinib sirve para tratar la leucemia linfocítica crónica, el linfoma de células del manto y la macroglobulinemia de Waldenström. Cómo se toma, efectos…",
+    "seoDescription": "Ibrutinib sirve para tratar la leucemia linfocítica crónica, el linfoma de células del manto y la macroglobulinemia de Waldenström. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Ibrutinib, para qué sirve"
   },
   {
@@ -642,7 +642,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Venetoclax: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Venetoclax sirve para tratar la leucemia linfocítica crónica y la leucemia mieloide aguda. Cómo se toma, efectos secundarios, cuidados y cuándo consultar…",
+    "description": "Venetoclax sirve para tratar la leucemia linfocítica crónica y la leucemia mieloide aguda. Cómo se toma, efectos secundarios, cuidados y cuándo consultar.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -652,7 +652,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Venetoclax: para qué sirve y efectos secundarios",
-    "seoDescription": "Venetoclax sirve para tratar la leucemia linfocítica crónica y la leucemia mieloide aguda. Cómo se toma, efectos secundarios, cuidados y cuándo consultar…",
+    "seoDescription": "Venetoclax sirve para tratar la leucemia linfocítica crónica y la leucemia mieloide aguda. Cómo se toma, efectos secundarios, cuidados y cuándo consultar.",
     "imageAlt": "Ficha para pacientes: Venetoclax, para qué sirve"
   },
   {
@@ -660,7 +660,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Olaparib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Olaparib sirve para tratar el cáncer de ovario, de mama, de páncreas, de próstata y de endometrio con alteraciones específicas, como mutaciones BRCA. Cómo se…",
+    "description": "Olaparib sirve para tratar el cáncer de ovario, de mama, de páncreas, de próstata y de endometrio con alteraciones específicas, como mutaciones BRCA.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -670,7 +670,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Olaparib: para qué sirve y efectos secundarios",
-    "seoDescription": "Olaparib sirve para tratar el cáncer de ovario, de mama, de páncreas, de próstata y de endometrio con alteraciones específicas, como mutaciones BRCA. Cómo se…",
+    "seoDescription": "Olaparib sirve para tratar el cáncer de ovario, de mama, de páncreas, de próstata y de endometrio con alteraciones específicas, como mutaciones BRCA.",
     "imageAlt": "Ficha para pacientes: Olaparib, para qué sirve"
   },
   {
@@ -678,7 +678,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Docetaxel: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Docetaxel sirve para tratar el cáncer de mama, el cáncer de pulmón no microcítico, el cáncer de próstata, el adenocarcinoma gástrico y el cáncer de cabeza y…",
+    "description": "Docetaxel sirve para tratar el cáncer de mama, el cáncer de pulmón no microcítico, el cáncer de próstata y otros usos aprobados. Efectos y cuidados.",
     "readingTime": "6 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -688,7 +688,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Docetaxel: para qué sirve y efectos secundarios",
-    "seoDescription": "Docetaxel sirve para tratar el cáncer de mama, el cáncer de pulmón no microcítico, el cáncer de próstata, el adenocarcinoma gástrico y el cáncer de cabeza y…",
+    "seoDescription": "Docetaxel sirve para tratar el cáncer de mama, el cáncer de pulmón no microcítico, el cáncer de próstata y otros usos aprobados. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Docetaxel, para qué sirve"
   },
   {
@@ -696,7 +696,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Paclitaxel: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Paclitaxel sirve para tratar el cáncer de ovario, el cáncer de mama, el cáncer de pulmón no microcítico y el sarcoma de Kaposi asociado al sida. Cómo se…",
+    "description": "Paclitaxel sirve para tratar el cáncer de ovario, el cáncer de mama, el cáncer de pulmón no microcítico y el sarcoma de Kaposi asociado al sida.",
     "readingTime": "6 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -706,7 +706,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Paclitaxel: para qué sirve y efectos secundarios",
-    "seoDescription": "Paclitaxel sirve para tratar el cáncer de ovario, el cáncer de mama, el cáncer de pulmón no microcítico y el sarcoma de Kaposi asociado al sida. Cómo se…",
+    "seoDescription": "Paclitaxel sirve para tratar el cáncer de ovario, el cáncer de mama, el cáncer de pulmón no microcítico y el sarcoma de Kaposi asociado al sida.",
     "imageAlt": "Ficha para pacientes: Paclitaxel, para qué sirve"
   },
   {
@@ -714,7 +714,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Carboplatino: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Carboplatino sirve para tratar el cáncer de ovario avanzado, el cáncer de pulmón de células pequeñas y el cáncer de cabeza y cuello, entre otros tumores.…",
+    "description": "Carboplatino sirve para tratar el cáncer de ovario avanzado, el cáncer de pulmón de células pequeñas y el cáncer de cabeza y cuello, entre otros tumores.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -724,7 +724,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Carboplatino: para qué sirve y efectos secundarios",
-    "seoDescription": "Carboplatino sirve para tratar el cáncer de ovario avanzado, el cáncer de pulmón de células pequeñas y el cáncer de cabeza y cuello, entre otros tumores.…",
+    "seoDescription": "Carboplatino sirve para tratar el cáncer de ovario avanzado, el cáncer de pulmón de células pequeñas y el cáncer de cabeza y cuello, entre otros tumores.",
     "imageAlt": "Ficha para pacientes: Carboplatino, para qué sirve"
   },
   {
@@ -732,7 +732,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Cisplatino: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Cisplatino sirve para tratar el cáncer de testículo, de ovario, de vejiga y de pulmón (microcítico y no microcítico), en etapas avanzadas. Cómo se…",
+    "description": "Cisplatino sirve para tratar el cáncer de testículo, de ovario, de vejiga y de pulmón (microcítico y no microcítico), en etapas avanzadas.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -742,7 +742,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Cisplatino: para qué sirve y efectos secundarios",
-    "seoDescription": "Cisplatino sirve para tratar el cáncer de testículo, de ovario, de vejiga y de pulmón (microcítico y no microcítico), en etapas avanzadas. Cómo se…",
+    "seoDescription": "Cisplatino sirve para tratar el cáncer de testículo, de ovario, de vejiga y de pulmón (microcítico y no microcítico), en etapas avanzadas.",
     "imageAlt": "Ficha para pacientes: Cisplatino, para qué sirve"
   },
   {
@@ -750,7 +750,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Doxorrubicina: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Doxorrubicina sirve para tratar el cáncer de mama, sarcomas, linfomas, leucemias, el cáncer de pulmón microcítico, el cáncer de ovario y otros tumores. Cómo…",
+    "description": "Doxorrubicina sirve para tratar el cáncer de mama, sarcomas, linfomas, leucemias, el cáncer de pulmón microcítico, el cáncer de ovario y otros tumores.",
     "readingTime": "6 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -760,7 +760,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Doxorrubicina: para qué sirve y efectos secundarios",
-    "seoDescription": "Doxorrubicina sirve para tratar el cáncer de mama, sarcomas, linfomas, leucemias, el cáncer de pulmón microcítico, el cáncer de ovario y otros tumores. Cómo…",
+    "seoDescription": "Doxorrubicina sirve para tratar el cáncer de mama, sarcomas, linfomas, leucemias, el cáncer de pulmón microcítico, el cáncer de ovario y otros tumores.",
     "imageAlt": "Ficha para pacientes: Doxorrubicina, para qué sirve"
   },
   {
@@ -768,7 +768,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Ciclofosfamida: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Ciclofosfamida sirve para tratar leucemias, linfomas, mieloma múltiple, cáncer de mama y de ovario, sarcoma de Ewing, cáncer de pulmón microcítico y…",
+    "description": "Ciclofosfamida sirve para tratar leucemias, linfomas, mieloma múltiple, cáncer de mama y de ovario, sarcoma de Ewing y otros usos aprobados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -778,7 +778,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Ciclofosfamida: para qué sirve y efectos secundarios",
-    "seoDescription": "Ciclofosfamida sirve para tratar leucemias, linfomas, mieloma múltiple, cáncer de mama y de ovario, sarcoma de Ewing, cáncer de pulmón microcítico y…",
+    "seoDescription": "Ciclofosfamida sirve para tratar leucemias, linfomas, mieloma múltiple, cáncer de mama y de ovario, sarcoma de Ewing y otros usos aprobados.",
     "imageAlt": "Ficha para pacientes: Ciclofosfamida, para qué sirve"
   },
   {
@@ -786,7 +786,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Oxaliplatino: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Oxaliplatino sirve para tratar el cáncer de colon después de la cirugía (estadio III) y el cáncer colorrectal metastásico, junto con fluorouracilo y ácido…",
+    "description": "Oxaliplatino sirve para tratar el cáncer de colon después de la cirugía y el cáncer colorrectal metastásico, combinado. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -796,7 +796,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Oxaliplatino: para qué sirve y efectos secundarios",
-    "seoDescription": "Oxaliplatino sirve para tratar el cáncer de colon después de la cirugía (estadio III) y el cáncer colorrectal metastásico, junto con fluorouracilo y ácido…",
+    "seoDescription": "Oxaliplatino sirve para tratar el cáncer de colon después de la cirugía y el cáncer colorrectal metastásico, combinado. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Oxaliplatino, para qué sirve"
   },
   {
@@ -804,7 +804,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Filgrastim: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Filgrastim sirve para reducir la duración de las defensas bajas (neutropenia) y el riesgo de fiebre después de la quimioterapia, y movilizar células madre…",
+    "description": "Filgrastim sirve para acortar el tiempo con defensas bajas y reducir el riesgo de fiebre después de la quimioterapia. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -814,7 +814,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Filgrastim: para qué sirve y efectos secundarios",
-    "seoDescription": "Filgrastim sirve para reducir la duración de las defensas bajas (neutropenia) y el riesgo de fiebre después de la quimioterapia, y movilizar células madre…",
+    "seoDescription": "Filgrastim sirve para acortar el tiempo con defensas bajas y reducir el riesgo de fiebre después de la quimioterapia. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Filgrastim, para qué sirve"
   },
   {
@@ -822,7 +822,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Bictegravir/emtricitabina/tenofovir alafenamida: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Bictegravir/emtricitabina/tenofovir alafenamida sirve para tratar la infección por VIH-1 en adultos, con un solo comprimido al día. Cómo se toma, efectos…",
+    "description": "Bictegravir/emtricitabina/tenofovir alafenamida sirve para tratar la infección por VIH-1 en adultos, con un solo comprimido al día. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -831,8 +831,8 @@ export const ARTICULOS_ALTO_COSTO = [
     "publico": "pacientes",
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
-    "seoTitle": "Bictegravir/emtricitabina/tenofovir alafenamida: para qué…",
-    "seoDescription": "Bictegravir/emtricitabina/tenofovir alafenamida sirve para tratar la infección por VIH-1 en adultos, con un solo comprimido al día. Cómo se toma, efectos…",
+    "seoTitle": "Bictegravir, emtricitabina y tenofovir: para qué sirve",
+    "seoDescription": "Bictegravir/emtricitabina/tenofovir alafenamida sirve para tratar la infección por VIH-1 en adultos, con un solo comprimido al día. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Bictegravir/emtricitabina/tenofovir alafenamida, para qué sirve"
   },
   {
@@ -840,7 +840,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Dolutegravir: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Dolutegravir sirve para tratar la infección por VIH en adultos, adolescentes y niños, junto con otros antirretrovirales. Cómo se toma, efectos secundarios…",
+    "description": "Dolutegravir sirve para tratar la infección por VIH en adultos, adolescentes y niños, junto con otros antirretrovirales. Cómo se toma, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -850,7 +850,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Dolutegravir: para qué sirve y efectos secundarios",
-    "seoDescription": "Dolutegravir sirve para tratar la infección por VIH en adultos, adolescentes y niños, junto con otros antirretrovirales. Cómo se toma, efectos secundarios…",
+    "seoDescription": "Dolutegravir sirve para tratar la infección por VIH en adultos, adolescentes y niños, junto con otros antirretrovirales. Cómo se toma, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Dolutegravir, para qué sirve"
   },
   {
@@ -858,7 +858,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Efavirenz: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Efavirenz sirve para tratar la infección por VIH-1, junto con otros antirretrovirales. Cómo se toma, efectos secundarios, cuidados y cuándo consultar, según…",
+    "description": "Efavirenz sirve para tratar la infección por VIH-1, junto con otros antirretrovirales. Cómo se toma, efectos secundarios, cuidados y cuándo consultar.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -868,7 +868,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Efavirenz: para qué sirve y efectos secundarios",
-    "seoDescription": "Efavirenz sirve para tratar la infección por VIH-1, junto con otros antirretrovirales. Cómo se toma, efectos secundarios, cuidados y cuándo consultar, según…",
+    "seoDescription": "Efavirenz sirve para tratar la infección por VIH-1, junto con otros antirretrovirales. Cómo se toma, efectos secundarios, cuidados y cuándo consultar.",
     "imageAlt": "Ficha para pacientes: Efavirenz, para qué sirve"
   },
   {
@@ -876,7 +876,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Lamivudina: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Lamivudina sirve para tratar la infección por VIH en adultos y niños, siempre en combinación con otros antirretrovirales. Cómo se toma, efectos secundarios…",
+    "description": "Lamivudina sirve para tratar la infección por VIH en adultos y niños, siempre en combinación con otros antirretrovirales. Cómo se toma, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -886,7 +886,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Lamivudina: para qué sirve y efectos secundarios",
-    "seoDescription": "Lamivudina sirve para tratar la infección por VIH en adultos y niños, siempre en combinación con otros antirretrovirales. Cómo se toma, efectos secundarios…",
+    "seoDescription": "Lamivudina sirve para tratar la infección por VIH en adultos y niños, siempre en combinación con otros antirretrovirales. Cómo se toma, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Lamivudina, para qué sirve"
   },
   {
@@ -894,7 +894,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Abacavir: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Abacavir sirve para tratar la infección por VIH en adultos, adolescentes y niños, en combinación con otros antirretrovirales. Cómo se toma, efectos…",
+    "description": "Abacavir sirve para tratar la infección por VIH en adultos, adolescentes y niños, en combinación con otros antirretrovirales. Cómo se toma y sus efectos.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -904,7 +904,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Abacavir: para qué sirve y efectos secundarios",
-    "seoDescription": "Abacavir sirve para tratar la infección por VIH en adultos, adolescentes y niños, en combinación con otros antirretrovirales. Cómo se toma, efectos…",
+    "seoDescription": "Abacavir sirve para tratar la infección por VIH en adultos, adolescentes y niños, en combinación con otros antirretrovirales. Cómo se toma y sus efectos.",
     "imageAlt": "Ficha para pacientes: Abacavir, para qué sirve"
   },
   {
@@ -912,7 +912,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Darunavir: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Darunavir sirve para tratar la infección por VIH-1 en adultos y niños desde los 3 años, junto con otros antirretrovirales. Cómo se toma, efectos secundarios…",
+    "description": "Darunavir sirve para tratar la infección por VIH-1 en adultos y niños desde los 3 años, junto con otros antirretrovirales. Cómo se toma y sus efectos.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -922,7 +922,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Darunavir: para qué sirve y efectos secundarios",
-    "seoDescription": "Darunavir sirve para tratar la infección por VIH-1 en adultos y niños desde los 3 años, junto con otros antirretrovirales. Cómo se toma, efectos secundarios…",
+    "seoDescription": "Darunavir sirve para tratar la infección por VIH-1 en adultos y niños desde los 3 años, junto con otros antirretrovirales. Cómo se toma y sus efectos.",
     "imageAlt": "Ficha para pacientes: Darunavir, para qué sirve"
   },
   {
@@ -930,7 +930,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Raltegravir: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Raltegravir sirve para tratar la infección por VIH-1, junto con otros antirretrovirales. Cómo se toma, efectos secundarios, cuidados y cuándo consultar…",
+    "description": "Raltegravir sirve para tratar la infección por VIH-1, junto con otros antirretrovirales. Cómo se toma, efectos secundarios, cuidados y cuándo consultar.",
     "readingTime": "4 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -940,7 +940,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Raltegravir: para qué sirve y efectos secundarios",
-    "seoDescription": "Raltegravir sirve para tratar la infección por VIH-1, junto con otros antirretrovirales. Cómo se toma, efectos secundarios, cuidados y cuándo consultar…",
+    "seoDescription": "Raltegravir sirve para tratar la infección por VIH-1, junto con otros antirretrovirales. Cómo se toma, efectos secundarios, cuidados y cuándo consultar.",
     "imageAlt": "Ficha para pacientes: Raltegravir, para qué sirve"
   },
   {
@@ -948,7 +948,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Tenofovir disoproxilo: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Tenofovir disoproxilo sirve para tratar la infección por VIH-1, junto con otros antirretrovirales, y la hepatitis B crónica. Cómo se toma, efectos…",
+    "description": "Tenofovir disoproxilo sirve para tratar la infección por VIH-1, junto con otros antirretrovirales, y la hepatitis B crónica. Cómo se toma y sus efectos.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -958,7 +958,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Tenofovir disoproxilo: para qué sirve y efectos secundarios",
-    "seoDescription": "Tenofovir disoproxilo sirve para tratar la infección por VIH-1, junto con otros antirretrovirales, y la hepatitis B crónica. Cómo se toma, efectos…",
+    "seoDescription": "Tenofovir disoproxilo sirve para tratar la infección por VIH-1, junto con otros antirretrovirales, y la hepatitis B crónica. Cómo se toma y sus efectos.",
     "imageAlt": "Ficha para pacientes: Tenofovir disoproxilo, para qué sirve"
   },
   {
@@ -966,7 +966,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Cabotegravir y rilpivirina inyectables: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Cabotegravir y rilpivirina inyectables sirve para mantener controlado el VIH-1 en adultos que ya tienen la carga viral indetectable, con inyecciones en lugar…",
+    "description": "Cabotegravir y rilpivirina inyectables sirven para mantener controlado el VIH-1 en adultos y adolescentes con carga viral indetectable.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -975,8 +975,8 @@ export const ARTICULOS_ALTO_COSTO = [
     "publico": "pacientes",
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
-    "seoTitle": "Cabotegravir y rilpivirina inyectables: para qué sirve y…",
-    "seoDescription": "Cabotegravir y rilpivirina inyectables sirve para mantener controlado el VIH-1 en adultos que ya tienen la carga viral indetectable, con inyecciones en lugar…",
+    "seoTitle": "Cabotegravir y rilpivirina inyectables: para qué sirven",
+    "seoDescription": "Cabotegravir y rilpivirina inyectables sirven para mantener controlado el VIH-1 en adultos y adolescentes con carga viral indetectable.",
     "imageAlt": "Ficha para pacientes: Cabotegravir y rilpivirina inyectables, para qué sirve"
   },
   {
@@ -984,7 +984,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Sofosbuvir/velpatasvir: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Sofosbuvir/velpatasvir sirve para tratar la hepatitis C crónica de cualquier genotipo, en adultos y niños desde los 3 años. Cómo se toma, efectos…",
+    "description": "Sofosbuvir/velpatasvir sirve para tratar la hepatitis C crónica de cualquier genotipo, en adultos y niños desde los 3 años. Cómo se toma y sus efectos.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -994,7 +994,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Sofosbuvir/velpatasvir: para qué sirve y efectos secundarios",
-    "seoDescription": "Sofosbuvir/velpatasvir sirve para tratar la hepatitis C crónica de cualquier genotipo, en adultos y niños desde los 3 años. Cómo se toma, efectos…",
+    "seoDescription": "Sofosbuvir/velpatasvir sirve para tratar la hepatitis C crónica de cualquier genotipo, en adultos y niños desde los 3 años. Cómo se toma y sus efectos.",
     "imageAlt": "Ficha para pacientes: Sofosbuvir/velpatasvir, para qué sirve"
   },
   {
@@ -1002,7 +1002,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Glecaprevir/pibrentasvir: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Glecaprevir/pibrentasvir sirve para tratar la hepatitis C crónica de cualquier genotipo, en adultos y niños desde los 3 años. Cómo se toma, efectos…",
+    "description": "Glecaprevir/pibrentasvir sirve para tratar la hepatitis C crónica de cualquier genotipo, en adultos y niños desde los 3 años. Cómo se toma y sus efectos.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1012,7 +1012,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Glecaprevir/pibrentasvir: para qué sirve y efectos secundarios",
-    "seoDescription": "Glecaprevir/pibrentasvir sirve para tratar la hepatitis C crónica de cualquier genotipo, en adultos y niños desde los 3 años. Cómo se toma, efectos…",
+    "seoDescription": "Glecaprevir/pibrentasvir sirve para tratar la hepatitis C crónica de cualquier genotipo, en adultos y niños desde los 3 años. Cómo se toma y sus efectos.",
     "imageAlt": "Ficha para pacientes: Glecaprevir/pibrentasvir, para qué sirve"
   },
   {
@@ -1020,7 +1020,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Ledipasvir/sofosbuvir: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Ledipasvir/sofosbuvir sirve para tratar la hepatitis C crónica en adultos y niños desde los 3 años, según el genotipo del virus. Cómo se toma, efectos…",
+    "description": "Ledipasvir/sofosbuvir sirve para tratar la hepatitis C crónica en adultos y niños desde los 3 años, según el genotipo del virus. Usos, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1030,7 +1030,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Ledipasvir/sofosbuvir: para qué sirve y efectos secundarios",
-    "seoDescription": "Ledipasvir/sofosbuvir sirve para tratar la hepatitis C crónica en adultos y niños desde los 3 años, según el genotipo del virus. Cómo se toma, efectos…",
+    "seoDescription": "Ledipasvir/sofosbuvir sirve para tratar la hepatitis C crónica en adultos y niños desde los 3 años, según el genotipo del virus. Usos, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Ledipasvir/sofosbuvir, para qué sirve"
   },
   {
@@ -1038,7 +1038,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Factor VIII de coagulación: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Factor VIII de coagulación sirve para tratar y prevenir los sangrados en personas con hemofilia A, a cualquier edad. Cómo se aplica, efectos secundarios…",
+    "description": "Factor VIII de coagulación sirve para tratar y prevenir los sangrados en personas con hemofilia A, a cualquier edad. Cómo se usa, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1047,8 +1047,8 @@ export const ARTICULOS_ALTO_COSTO = [
     "publico": "pacientes",
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
-    "seoTitle": "Factor VIII de coagulación: para qué sirve y efectos…",
-    "seoDescription": "Factor VIII de coagulación sirve para tratar y prevenir los sangrados en personas con hemofilia A, a cualquier edad. Cómo se aplica, efectos secundarios…",
+    "seoTitle": "Factor VIII de coagulación: para qué sirve",
+    "seoDescription": "Factor VIII de coagulación sirve para tratar y prevenir los sangrados en personas con hemofilia A, a cualquier edad. Cómo se usa, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Factor VIII de coagulación, para qué sirve"
   },
   {
@@ -1056,7 +1056,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Factor IX de coagulación: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Factor IX de coagulación sirve para tratar y prevenir los sangrados en personas con hemofilia B, a cualquier edad. Cómo se aplica, efectos secundarios…",
+    "description": "Factor IX de coagulación sirve para tratar y prevenir los sangrados en personas con hemofilia B, a cualquier edad. Cómo se usa, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1066,7 +1066,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Factor IX de coagulación: para qué sirve y efectos secundarios",
-    "seoDescription": "Factor IX de coagulación sirve para tratar y prevenir los sangrados en personas con hemofilia B, a cualquier edad. Cómo se aplica, efectos secundarios…",
+    "seoDescription": "Factor IX de coagulación sirve para tratar y prevenir los sangrados en personas con hemofilia B, a cualquier edad. Cómo se usa, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Factor IX de coagulación, para qué sirve"
   },
   {
@@ -1074,7 +1074,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Emicizumab: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Emicizumab sirve para prevenir los sangrados en personas con hemofilia A, con o sin inhibidores, de cualquier edad. Cómo se aplica, efectos secundarios…",
+    "description": "Emicizumab sirve para prevenir los sangrados en personas con hemofilia A, con o sin inhibidores, de cualquier edad. Cómo se aplica, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1084,7 +1084,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Emicizumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Emicizumab sirve para prevenir los sangrados en personas con hemofilia A, con o sin inhibidores, de cualquier edad. Cómo se aplica, efectos secundarios…",
+    "seoDescription": "Emicizumab sirve para prevenir los sangrados en personas con hemofilia A, con o sin inhibidores, de cualquier edad. Cómo se aplica, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Emicizumab, para qué sirve"
   },
   {
@@ -1092,7 +1092,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Ocrelizumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Ocrelizumab sirve para tratar la esclerosis múltiple recurrente activa y la esclerosis múltiple primaria progresiva temprana. Cómo se administra, efectos…",
+    "description": "Ocrelizumab sirve para tratar la esclerosis múltiple recurrente activa y la esclerosis múltiple primaria progresiva temprana. Usos, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1102,7 +1102,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Ocrelizumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Ocrelizumab sirve para tratar la esclerosis múltiple recurrente activa y la esclerosis múltiple primaria progresiva temprana. Cómo se administra, efectos…",
+    "seoDescription": "Ocrelizumab sirve para tratar la esclerosis múltiple recurrente activa y la esclerosis múltiple primaria progresiva temprana. Usos, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Ocrelizumab, para qué sirve"
   },
   {
@@ -1110,7 +1110,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Natalizumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Natalizumab sirve para tratar la esclerosis múltiple remitente-recurrente muy activa en adultos. Cómo se administra, efectos secundarios, cuidados y cuándo…",
+    "description": "Natalizumab sirve para tratar la esclerosis múltiple remitente-recurrente muy activa en adultos. Cómo se usa, efectos secundarios y cuándo consultar.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1120,7 +1120,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Natalizumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Natalizumab sirve para tratar la esclerosis múltiple remitente-recurrente muy activa en adultos. Cómo se administra, efectos secundarios, cuidados y cuándo…",
+    "seoDescription": "Natalizumab sirve para tratar la esclerosis múltiple remitente-recurrente muy activa en adultos. Cómo se usa, efectos secundarios y cuándo consultar.",
     "imageAlt": "Ficha para pacientes: Natalizumab, para qué sirve"
   },
   {
@@ -1128,7 +1128,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Ofatumumab: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Ofatumumab sirve para tratar las formas recurrentes de esclerosis múltiple con enfermedad activa en adultos. Cómo se aplica, efectos secundarios, cuidados y…",
+    "description": "Ofatumumab sirve para tratar las formas recurrentes de esclerosis múltiple con enfermedad activa en adultos. Cómo se aplica, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1138,7 +1138,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Ofatumumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Ofatumumab sirve para tratar las formas recurrentes de esclerosis múltiple con enfermedad activa en adultos. Cómo se aplica, efectos secundarios, cuidados y…",
+    "seoDescription": "Ofatumumab sirve para tratar las formas recurrentes de esclerosis múltiple con enfermedad activa en adultos. Cómo se aplica, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Ofatumumab, para qué sirve"
   },
   {
@@ -1146,7 +1146,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Fingolimod: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Fingolimod sirve para tratar la esclerosis múltiple remitente-recurrente muy activa en adultos y en niños desde los 10 años. Cómo se toma, efectos…",
+    "description": "Fingolimod sirve para tratar la esclerosis múltiple remitente-recurrente muy activa en adultos y en niños desde los 10 años. Cómo se toma y sus efectos.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1156,7 +1156,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Fingolimod: para qué sirve y efectos secundarios",
-    "seoDescription": "Fingolimod sirve para tratar la esclerosis múltiple remitente-recurrente muy activa en adultos y en niños desde los 10 años. Cómo se toma, efectos…",
+    "seoDescription": "Fingolimod sirve para tratar la esclerosis múltiple remitente-recurrente muy activa en adultos y en niños desde los 10 años. Cómo se toma y sus efectos.",
     "imageAlt": "Ficha para pacientes: Fingolimod, para qué sirve"
   },
   {
@@ -1164,7 +1164,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Teriflunomida: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Teriflunomida sirve para tratar la esclerosis múltiple remitente-recurrente en adultos y en niños desde los 10 años. Cómo se toma, efectos secundarios…",
+    "description": "Teriflunomida sirve para tratar la esclerosis múltiple remitente-recurrente en adultos y en niños desde los 10 años. Cómo se toma, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1174,7 +1174,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Teriflunomida: para qué sirve y efectos secundarios",
-    "seoDescription": "Teriflunomida sirve para tratar la esclerosis múltiple remitente-recurrente en adultos y en niños desde los 10 años. Cómo se toma, efectos secundarios…",
+    "seoDescription": "Teriflunomida sirve para tratar la esclerosis múltiple remitente-recurrente en adultos y en niños desde los 10 años. Cómo se toma, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Teriflunomida, para qué sirve"
   },
   {
@@ -1182,7 +1182,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Fumarato de dimetilo: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Fumarato de dimetilo sirve para tratar la esclerosis múltiple remitente-recurrente en adultos y adolescentes desde los 13 años. Cómo se toma, efectos…",
+    "description": "Fumarato de dimetilo sirve para tratar la esclerosis múltiple remitente-recurrente en adultos y adolescentes desde los 13 años. Cómo se toma y sus efectos.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1192,7 +1192,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Fumarato de dimetilo: para qué sirve y efectos secundarios",
-    "seoDescription": "Fumarato de dimetilo sirve para tratar la esclerosis múltiple remitente-recurrente en adultos y adolescentes desde los 13 años. Cómo se toma, efectos…",
+    "seoDescription": "Fumarato de dimetilo sirve para tratar la esclerosis múltiple remitente-recurrente en adultos y adolescentes desde los 13 años. Cómo se toma y sus efectos.",
     "imageAlt": "Ficha para pacientes: Fumarato de dimetilo, para qué sirve"
   },
   {
@@ -1200,7 +1200,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Cladribina: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Cladribina sirve para tratar la esclerosis múltiple recurrente muy activa en adultos. Cómo se toma, efectos secundarios, cuidados y cuándo consultar, según…",
+    "description": "Cladribina sirve para tratar la esclerosis múltiple recurrente muy activa en adultos. Cómo se toma, efectos secundarios, cuidados y cuándo consultar.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1210,7 +1210,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Cladribina: para qué sirve y efectos secundarios",
-    "seoDescription": "Cladribina sirve para tratar la esclerosis múltiple recurrente muy activa en adultos. Cómo se toma, efectos secundarios, cuidados y cuándo consultar, según…",
+    "seoDescription": "Cladribina sirve para tratar la esclerosis múltiple recurrente muy activa en adultos. Cómo se toma, efectos secundarios, cuidados y cuándo consultar.",
     "imageAlt": "Ficha para pacientes: Cladribina, para qué sirve"
   },
   {
@@ -1218,7 +1218,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Interferón beta: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Interferón beta sirve para tratar la esclerosis múltiple en brotes. Cómo se aplica, efectos secundarios, cuidados y cuándo consultar, según su ficha técnica.",
+    "description": "Interferón beta sirve para tratar la esclerosis múltiple en brotes. Cómo se aplica, efectos secundarios, cuidados y cuándo consultar.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1228,7 +1228,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Interferón beta: para qué sirve y efectos secundarios",
-    "seoDescription": "Interferón beta sirve para tratar la esclerosis múltiple en brotes. Cómo se aplica, efectos secundarios, cuidados y cuándo consultar, según su ficha técnica.",
+    "seoDescription": "Interferón beta sirve para tratar la esclerosis múltiple en brotes. Cómo se aplica, efectos secundarios, cuidados y cuándo consultar.",
     "imageAlt": "Ficha para pacientes: Interferón beta, para qué sirve"
   },
   {
@@ -1236,7 +1236,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Nusinersén: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Nusinersén sirve para tratar la atrofia muscular espinal 5q en niños y adultos. Cómo se administra, efectos secundarios, cuidados y cuándo consultar, según…",
+    "description": "Nusinersén sirve para tratar la atrofia muscular espinal 5q en niños y adultos. Cómo se usa, efectos secundarios, cuidados y cuándo consultar.",
     "readingTime": "4 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1246,7 +1246,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Nusinersén: para qué sirve y efectos secundarios",
-    "seoDescription": "Nusinersén sirve para tratar la atrofia muscular espinal 5q en niños y adultos. Cómo se administra, efectos secundarios, cuidados y cuándo consultar, según…",
+    "seoDescription": "Nusinersén sirve para tratar la atrofia muscular espinal 5q en niños y adultos. Cómo se usa, efectos secundarios, cuidados y cuándo consultar.",
     "imageAlt": "Ficha para pacientes: Nusinersén, para qué sirve"
   },
   {
@@ -1254,7 +1254,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Risdiplam: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Risdiplam sirve para tratar la atrofia muscular espinal 5q tipos 1, 2 y 3, o con una a cuatro copias del gen SMN2. Cómo se toma, efectos secundarios…",
+    "description": "Risdiplam sirve para tratar la atrofia muscular espinal 5q tipos 1, 2 y 3, o con una a cuatro copias del gen SMN2. Cómo se toma, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1264,7 +1264,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Risdiplam: para qué sirve y efectos secundarios",
-    "seoDescription": "Risdiplam sirve para tratar la atrofia muscular espinal 5q tipos 1, 2 y 3, o con una a cuatro copias del gen SMN2. Cómo se toma, efectos secundarios…",
+    "seoDescription": "Risdiplam sirve para tratar la atrofia muscular espinal 5q tipos 1, 2 y 3, o con una a cuatro copias del gen SMN2. Cómo se toma, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Risdiplam, para qué sirve"
   },
   {
@@ -1272,7 +1272,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Elexacaftor/tezacaftor/ivacaftor: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Elexacaftor/tezacaftor/ivacaftor sirve para tratar la fibrosis quística en personas con al menos una mutación del gen CFTR que responde al tratamiento, según…",
+    "description": "Elexacaftor/tezacaftor/ivacaftor sirve para tratar la fibrosis quística con mutaciones del gen CFTR que responden. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1281,8 +1281,8 @@ export const ARTICULOS_ALTO_COSTO = [
     "publico": "pacientes",
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
-    "seoTitle": "Elexacaftor/tezacaftor/ivacaftor: para qué sirve y efectos…",
-    "seoDescription": "Elexacaftor/tezacaftor/ivacaftor sirve para tratar la fibrosis quística en personas con al menos una mutación del gen CFTR que responde al tratamiento, según…",
+    "seoTitle": "Elexacaftor/tezacaftor/ivacaftor: para qué sirve",
+    "seoDescription": "Elexacaftor/tezacaftor/ivacaftor sirve para tratar la fibrosis quística con mutaciones del gen CFTR que responden. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Elexacaftor/tezacaftor/ivacaftor, para qué sirve"
   },
   {
@@ -1290,7 +1290,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Imiglucerasa: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Imiglucerasa sirve para tratar la enfermedad de Gaucher tipo 1 y tipo 3 con manifestaciones como anemia, plaquetas bajas, enfermedad ósea o crecimiento del…",
+    "description": "Imiglucerasa sirve para tratar la enfermedad de Gaucher tipo 1 y tipo 3. Cómo se administra, efectos secundarios, cuidados y cuándo consultar.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1300,7 +1300,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Imiglucerasa: para qué sirve y efectos secundarios",
-    "seoDescription": "Imiglucerasa sirve para tratar la enfermedad de Gaucher tipo 1 y tipo 3 con manifestaciones como anemia, plaquetas bajas, enfermedad ósea o crecimiento del…",
+    "seoDescription": "Imiglucerasa sirve para tratar la enfermedad de Gaucher tipo 1 y tipo 3. Cómo se administra, efectos secundarios, cuidados y cuándo consultar.",
     "imageAlt": "Ficha para pacientes: Imiglucerasa, para qué sirve"
   },
   {
@@ -1308,7 +1308,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Agalsidasa beta: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Agalsidasa beta sirve para tratar a largo plazo la enfermedad de Fabry en adultos y niños desde los 8 años. Cómo se administra, efectos secundarios, cuidados…",
+    "description": "Agalsidasa beta sirve para tratar a largo plazo la enfermedad de Fabry en adultos y niños desde los 8 años. Cómo se administra, efectos y cuidados.",
     "readingTime": "4 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1318,7 +1318,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Agalsidasa beta: para qué sirve y efectos secundarios",
-    "seoDescription": "Agalsidasa beta sirve para tratar a largo plazo la enfermedad de Fabry en adultos y niños desde los 8 años. Cómo se administra, efectos secundarios, cuidados…",
+    "seoDescription": "Agalsidasa beta sirve para tratar a largo plazo la enfermedad de Fabry en adultos y niños desde los 8 años. Cómo se administra, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Agalsidasa beta, para qué sirve"
   },
   {
@@ -1326,7 +1326,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Alglucosidasa alfa: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Alglucosidasa alfa sirve para tratar a largo plazo la enfermedad de Pompe en adultos y niños de todas las edades. Cómo se administra, efectos secundarios…",
+    "description": "Alglucosidasa alfa sirve para tratar a largo plazo la enfermedad de Pompe en adultos y niños de todas las edades. Cómo se administra, efectos y cuidados.",
     "readingTime": "4 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1336,7 +1336,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Alglucosidasa alfa: para qué sirve y efectos secundarios",
-    "seoDescription": "Alglucosidasa alfa sirve para tratar a largo plazo la enfermedad de Pompe en adultos y niños de todas las edades. Cómo se administra, efectos secundarios…",
+    "seoDescription": "Alglucosidasa alfa sirve para tratar a largo plazo la enfermedad de Pompe en adultos y niños de todas las edades. Cómo se administra, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Alglucosidasa alfa, para qué sirve"
   },
   {
@@ -1344,7 +1344,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Laronidasa: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Laronidasa sirve para tratar las manifestaciones no neurológicas de la mucopolisacaridosis tipo I (MPS I). Cómo se administra, efectos secundarios, cuidados…",
+    "description": "Laronidasa sirve para tratar las manifestaciones no neurológicas de la mucopolisacaridosis tipo I (MPS I). Cómo se administra, efectos y cuidados.",
     "readingTime": "4 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1354,7 +1354,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Laronidasa: para qué sirve y efectos secundarios",
-    "seoDescription": "Laronidasa sirve para tratar las manifestaciones no neurológicas de la mucopolisacaridosis tipo I (MPS I). Cómo se administra, efectos secundarios, cuidados…",
+    "seoDescription": "Laronidasa sirve para tratar las manifestaciones no neurológicas de la mucopolisacaridosis tipo I (MPS I). Cómo se administra, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Laronidasa, para qué sirve"
   },
   {
@@ -1362,7 +1362,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Idursulfasa: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Idursulfasa sirve para tratar a largo plazo el síndrome de Hunter (MPS II). Cómo se administra, efectos secundarios, cuidados y cuándo consultar, según su…",
+    "description": "Idursulfasa sirve para tratar a largo plazo el síndrome de Hunter (MPS II). Cómo se administra, efectos secundarios, cuidados y cuándo consultar.",
     "readingTime": "4 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1372,7 +1372,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Idursulfasa: para qué sirve y efectos secundarios",
-    "seoDescription": "Idursulfasa sirve para tratar a largo plazo el síndrome de Hunter (MPS II). Cómo se administra, efectos secundarios, cuidados y cuándo consultar, según su…",
+    "seoDescription": "Idursulfasa sirve para tratar a largo plazo el síndrome de Hunter (MPS II). Cómo se administra, efectos secundarios, cuidados y cuándo consultar.",
     "imageAlt": "Ficha para pacientes: Idursulfasa, para qué sirve"
   },
   {
@@ -1380,7 +1380,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Pegfilgrastim: para qué sirve, cómo se aplica y efectos secundarios",
-    "description": "Pegfilgrastim sirve para reducir la duración de las defensas bajas y el riesgo de fiebre después de la quimioterapia, con una sola inyección por ciclo. Cómo…",
+    "description": "Pegfilgrastim sirve para reducir la duración de las defensas bajas y el riesgo de fiebre después de la quimioterapia, con una sola inyección por ciclo.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1390,7 +1390,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Pegfilgrastim: para qué sirve y efectos secundarios",
-    "seoDescription": "Pegfilgrastim sirve para reducir la duración de las defensas bajas y el riesgo de fiebre después de la quimioterapia, con una sola inyección por ciclo. Cómo…",
+    "seoDescription": "Pegfilgrastim sirve para reducir la duración de las defensas bajas y el riesgo de fiebre después de la quimioterapia, con una sola inyección por ciclo.",
     "imageAlt": "Ficha para pacientes: Pegfilgrastim, para qué sirve"
   },
   {
@@ -1398,7 +1398,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Vedolizumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Vedolizumab sirve para tratar la colitis ulcerosa, la enfermedad de Crohn y la reservoritis crónica. Cómo se administra, efectos secundarios, cuidados y…",
+    "description": "Vedolizumab sirve para tratar la colitis ulcerosa, la enfermedad de Crohn y la reservoritis crónica. Cómo se administra, efectos secundarios y cuidados.",
     "readingTime": "4 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1408,7 +1408,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Vedolizumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Vedolizumab sirve para tratar la colitis ulcerosa, la enfermedad de Crohn y la reservoritis crónica. Cómo se administra, efectos secundarios, cuidados y…",
+    "seoDescription": "Vedolizumab sirve para tratar la colitis ulcerosa, la enfermedad de Crohn y la reservoritis crónica. Cómo se administra, efectos secundarios y cuidados.",
     "imageAlt": "Ficha para pacientes: Vedolizumab, para qué sirve"
   },
   {
@@ -1416,7 +1416,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Belimumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Belimumab sirve para tratar el lupus eritematoso sistémico activo con autoanticuerpos y la nefritis lúpica, junto con el tratamiento de base. Cómo se…",
+    "description": "Belimumab sirve para tratar el lupus eritematoso sistémico activo con autoanticuerpos y la nefritis lúpica, junto con el tratamiento de base.",
     "readingTime": "4 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1426,7 +1426,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Belimumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Belimumab sirve para tratar el lupus eritematoso sistémico activo con autoanticuerpos y la nefritis lúpica, junto con el tratamiento de base. Cómo se…",
+    "seoDescription": "Belimumab sirve para tratar el lupus eritematoso sistémico activo con autoanticuerpos y la nefritis lúpica, junto con el tratamiento de base.",
     "imageAlt": "Ficha para pacientes: Belimumab, para qué sirve"
   },
   {
@@ -1434,7 +1434,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Eculizumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Eculizumab sirve para tratar la hemoglobinuria paroxística nocturna (HPN), el síndrome hemolítico urémico atípico y otras enfermedades mediadas por el…",
+    "description": "Eculizumab sirve para tratar la hemoglobinuria paroxística nocturna, el síndrome hemolítico urémico atípico y otras enfermedades. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1444,7 +1444,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Eculizumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Eculizumab sirve para tratar la hemoglobinuria paroxística nocturna (HPN), el síndrome hemolítico urémico atípico y otras enfermedades mediadas por el…",
+    "seoDescription": "Eculizumab sirve para tratar la hemoglobinuria paroxística nocturna, el síndrome hemolítico urémico atípico y otras enfermedades. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Eculizumab, para qué sirve"
   },
   {
@@ -1452,7 +1452,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Ruxolitinib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Ruxolitinib sirve para tratar la mielofibrosis, la policitemia vera y la enfermedad injerto contra receptor después de un trasplante. Cómo se toma, efectos…",
+    "description": "Ruxolitinib sirve para tratar la mielofibrosis, la policitemia vera y la enfermedad injerto contra receptor después de un trasplante. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1462,7 +1462,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Ruxolitinib: para qué sirve y efectos secundarios",
-    "seoDescription": "Ruxolitinib sirve para tratar la mielofibrosis, la policitemia vera y la enfermedad injerto contra receptor después de un trasplante. Cómo se toma, efectos…",
+    "seoDescription": "Ruxolitinib sirve para tratar la mielofibrosis, la policitemia vera y la enfermedad injerto contra receptor después de un trasplante. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Ruxolitinib, para qué sirve"
   },
   {
@@ -1470,7 +1470,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Azacitidina: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Azacitidina sirve para tratar los síndromes mielodisplásicos de riesgo intermedio-2 y alto, la leucemia mielomonocítica crónica y la leucemia mieloide aguda…",
+    "description": "Azacitidina sirve para tratar algunos síndromes mielodisplásicos y leucemias en personas no candidatas a trasplante. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1480,7 +1480,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Azacitidina: para qué sirve y efectos secundarios",
-    "seoDescription": "Azacitidina sirve para tratar los síndromes mielodisplásicos de riesgo intermedio-2 y alto, la leucemia mielomonocítica crónica y la leucemia mieloide aguda…",
+    "seoDescription": "Azacitidina sirve para tratar algunos síndromes mielodisplásicos y leucemias en personas no candidatas a trasplante. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Azacitidina, para qué sirve"
   },
   {
@@ -1488,7 +1488,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Gemcitabina: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Gemcitabina sirve para tratar el cáncer de vejiga, de páncreas, de pulmón no microcítico, de ovario y de mama. Cómo se administra, efectos secundarios…",
+    "description": "Gemcitabina sirve para tratar el cáncer de vejiga, de páncreas, de pulmón no microcítico, de ovario y de mama. Cómo se administra, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1498,7 +1498,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Gemcitabina: para qué sirve y efectos secundarios",
-    "seoDescription": "Gemcitabina sirve para tratar el cáncer de vejiga, de páncreas, de pulmón no microcítico, de ovario y de mama. Cómo se administra, efectos secundarios…",
+    "seoDescription": "Gemcitabina sirve para tratar el cáncer de vejiga, de páncreas, de pulmón no microcítico, de ovario y de mama. Cómo se administra, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Gemcitabina, para qué sirve"
   },
   {
@@ -1506,7 +1506,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Irinotecán: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Irinotecán sirve para tratar el cáncer colorrectal avanzado, solo o combinado. Cómo se administra, efectos secundarios, cuidados y cuándo consultar, según su…",
+    "description": "Irinotecán sirve para tratar el cáncer colorrectal avanzado, solo o combinado. Cómo se administra, efectos secundarios, cuidados y cuándo consultar.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1516,7 +1516,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Irinotecán: para qué sirve y efectos secundarios",
-    "seoDescription": "Irinotecán sirve para tratar el cáncer colorrectal avanzado, solo o combinado. Cómo se administra, efectos secundarios, cuidados y cuándo consultar, según su…",
+    "seoDescription": "Irinotecán sirve para tratar el cáncer colorrectal avanzado, solo o combinado. Cómo se administra, efectos secundarios, cuidados y cuándo consultar.",
     "imageAlt": "Ficha para pacientes: Irinotecán, para qué sirve"
   },
   {
@@ -1524,7 +1524,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Fluorouracilo: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Fluorouracilo sirve para tratar el cáncer colorrectal, gástrico, de páncreas, de esófago, de mama y de cabeza y cuello, entre otros. Cómo se administra…",
+    "description": "Fluorouracilo sirve para tratar el cáncer colorrectal, gástrico, de páncreas, de esófago, de mama y de cabeza y cuello, entre otros. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1534,7 +1534,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Fluorouracilo: para qué sirve y efectos secundarios",
-    "seoDescription": "Fluorouracilo sirve para tratar el cáncer colorrectal, gástrico, de páncreas, de esófago, de mama y de cabeza y cuello, entre otros. Cómo se administra…",
+    "seoDescription": "Fluorouracilo sirve para tratar el cáncer colorrectal, gástrico, de páncreas, de esófago, de mama y de cabeza y cuello, entre otros. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Fluorouracilo, para qué sirve"
   },
   {
@@ -1542,7 +1542,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Pemetrexed: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Pemetrexed sirve para tratar el mesotelioma pleural maligno y el cáncer de pulmón no microcítico de tipo no escamoso. Cómo se administra, efectos…",
+    "description": "Pemetrexed sirve para tratar el mesotelioma pleural maligno y el cáncer de pulmón no microcítico de tipo no escamoso. Cómo se administra y sus efectos.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1552,7 +1552,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Pemetrexed: para qué sirve y efectos secundarios",
-    "seoDescription": "Pemetrexed sirve para tratar el mesotelioma pleural maligno y el cáncer de pulmón no microcítico de tipo no escamoso. Cómo se administra, efectos…",
+    "seoDescription": "Pemetrexed sirve para tratar el mesotelioma pleural maligno y el cáncer de pulmón no microcítico de tipo no escamoso. Cómo se administra y sus efectos.",
     "imageAlt": "Ficha para pacientes: Pemetrexed, para qué sirve"
   },
   {
@@ -1560,7 +1560,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Temozolomida: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Temozolomida sirve para tratar el glioblastoma recién diagnosticado, junto con radioterapia, y otros gliomas malignos que reaparecen. Cómo se toma, efectos…",
+    "description": "Temozolomida sirve para tratar el glioblastoma recién diagnosticado, junto con radioterapia, y otros gliomas malignos que reaparecen. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1570,7 +1570,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Temozolomida: para qué sirve y efectos secundarios",
-    "seoDescription": "Temozolomida sirve para tratar el glioblastoma recién diagnosticado, junto con radioterapia, y otros gliomas malignos que reaparecen. Cómo se toma, efectos…",
+    "seoDescription": "Temozolomida sirve para tratar el glioblastoma recién diagnosticado, junto con radioterapia, y otros gliomas malignos que reaparecen. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Temozolomida, para qué sirve"
   },
   {
@@ -1578,7 +1578,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Everolimus: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Everolimus sirve para tratar el cáncer de mama avanzado con receptores hormonales positivos, tumores neuroendocrinos y el cáncer de riñón avanzado. Cómo se…",
+    "description": "Everolimus sirve para tratar el cáncer de mama avanzado con receptores hormonales positivos, tumores neuroendocrinos y el cáncer de riñón avanzado.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1588,7 +1588,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Everolimus: para qué sirve y efectos secundarios",
-    "seoDescription": "Everolimus sirve para tratar el cáncer de mama avanzado con receptores hormonales positivos, tumores neuroendocrinos y el cáncer de riñón avanzado. Cómo se…",
+    "seoDescription": "Everolimus sirve para tratar el cáncer de mama avanzado con receptores hormonales positivos, tumores neuroendocrinos y el cáncer de riñón avanzado.",
     "imageAlt": "Ficha para pacientes: Everolimus, para qué sirve"
   },
   {
@@ -1596,7 +1596,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Sunitinib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Sunitinib sirve para tratar el tumor del estroma gastrointestinal (GIST), el cáncer de riñón metastásico y los tumores neuroendocrinos de páncreas. Cómo se…",
+    "description": "Sunitinib sirve para tratar el tumor del estroma gastrointestinal (GIST), el cáncer de riñón metastásico y los tumores neuroendocrinos de páncreas.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1606,7 +1606,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Sunitinib: para qué sirve y efectos secundarios",
-    "seoDescription": "Sunitinib sirve para tratar el tumor del estroma gastrointestinal (GIST), el cáncer de riñón metastásico y los tumores neuroendocrinos de páncreas. Cómo se…",
+    "seoDescription": "Sunitinib sirve para tratar el tumor del estroma gastrointestinal (GIST), el cáncer de riñón metastásico y los tumores neuroendocrinos de páncreas.",
     "imageAlt": "Ficha para pacientes: Sunitinib, para qué sirve"
   },
   {
@@ -1614,7 +1614,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Sorafenib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Sorafenib sirve para tratar el carcinoma hepatocelular, el cáncer de riñón avanzado y el carcinoma diferenciado de tiroides que no responde al yodo…",
+    "description": "Sorafenib sirve para tratar el cáncer de hígado, el de riñón avanzado y algunos cánceres de tiroides. Cómo se toma, efectos y cuidados.",
     "readingTime": "4 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1624,7 +1624,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Sorafenib: para qué sirve y efectos secundarios",
-    "seoDescription": "Sorafenib sirve para tratar el carcinoma hepatocelular, el cáncer de riñón avanzado y el carcinoma diferenciado de tiroides que no responde al yodo…",
+    "seoDescription": "Sorafenib sirve para tratar el cáncer de hígado, el de riñón avanzado y algunos cánceres de tiroides. Cómo se toma, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Sorafenib, para qué sirve"
   },
   {
@@ -1632,7 +1632,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Lenvatinib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Lenvatinib sirve para tratar el carcinoma diferenciado de tiroides resistente al yodo radiactivo, el carcinoma hepatocelular y el cáncer de endometrio…",
+    "description": "Lenvatinib sirve para tratar algunos cánceres de tiroides, el cáncer de hígado y el de endometrio. Cómo se toma, efectos y cuidados.",
     "readingTime": "4 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1642,7 +1642,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Lenvatinib: para qué sirve y efectos secundarios",
-    "seoDescription": "Lenvatinib sirve para tratar el carcinoma diferenciado de tiroides resistente al yodo radiactivo, el carcinoma hepatocelular y el cáncer de endometrio…",
+    "seoDescription": "Lenvatinib sirve para tratar algunos cánceres de tiroides, el cáncer de hígado y el de endometrio. Cómo se toma, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Lenvatinib, para qué sirve"
   },
   {
@@ -1650,7 +1650,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Cabozantinib: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Cabozantinib sirve para tratar el cáncer de riñón avanzado, el carcinoma hepatocelular, el carcinoma diferenciado de tiroides y los tumores neuroendocrinos.…",
+    "description": "Cabozantinib sirve para tratar el cáncer de riñón avanzado, el de hígado, el de tiroides y tumores neuroendocrinos. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1660,7 +1660,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Cabozantinib: para qué sirve y efectos secundarios",
-    "seoDescription": "Cabozantinib sirve para tratar el cáncer de riñón avanzado, el carcinoma hepatocelular, el carcinoma diferenciado de tiroides y los tumores neuroendocrinos.…",
+    "seoDescription": "Cabozantinib sirve para tratar el cáncer de riñón avanzado, el de hígado, el de tiroides y tumores neuroendocrinos. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Cabozantinib, para qué sirve"
   },
   {
@@ -1668,7 +1668,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Durvalumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Durvalumab sirve para tratar el cáncer de pulmón (microcítico y no microcítico), el cáncer de vías biliares, el carcinoma hepatocelular y los cánceres de…",
+    "description": "Durvalumab sirve para tratar el cáncer de pulmón (microcítico y no microcítico), el cáncer de vías biliares y otros usos aprobados. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1678,7 +1678,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Durvalumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Durvalumab sirve para tratar el cáncer de pulmón (microcítico y no microcítico), el cáncer de vías biliares, el carcinoma hepatocelular y los cánceres de…",
+    "seoDescription": "Durvalumab sirve para tratar el cáncer de pulmón (microcítico y no microcítico), el cáncer de vías biliares y otros usos aprobados. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Durvalumab, para qué sirve"
   },
   {
@@ -1686,7 +1686,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Ipilimumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Ipilimumab sirve para tratar el melanoma y, junto con nivolumab, el cáncer de riñón, de pulmón, el mesotelioma, el cáncer de esófago y el hepatocelular. Cómo…",
+    "description": "Ipilimumab sirve para tratar el melanoma y, junto con nivolumab, el cáncer de riñón, de pulmón, el mesotelioma y otros usos aprobados. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1696,7 +1696,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Ipilimumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Ipilimumab sirve para tratar el melanoma y, junto con nivolumab, el cáncer de riñón, de pulmón, el mesotelioma, el cáncer de esófago y el hepatocelular. Cómo…",
+    "seoDescription": "Ipilimumab sirve para tratar el melanoma y, junto con nivolumab, el cáncer de riñón, de pulmón, el mesotelioma y otros usos aprobados. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Ipilimumab, para qué sirve"
   },
   {
@@ -1704,7 +1704,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Daratumumab: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Daratumumab sirve para tratar el mieloma múltiple, en combinación con otros medicamentos, de nuevo diagnóstico o en recaída. Cómo se administra, efectos…",
+    "description": "Daratumumab sirve para tratar el mieloma múltiple, en combinación con otros medicamentos, de nuevo diagnóstico o en recaída. Usos, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1714,7 +1714,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Daratumumab: para qué sirve y efectos secundarios",
-    "seoDescription": "Daratumumab sirve para tratar el mieloma múltiple, en combinación con otros medicamentos, de nuevo diagnóstico o en recaída. Cómo se administra, efectos…",
+    "seoDescription": "Daratumumab sirve para tratar el mieloma múltiple, en combinación con otros medicamentos, de nuevo diagnóstico o en recaída. Usos, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Daratumumab, para qué sirve"
   },
   {
@@ -1722,7 +1722,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Pomalidomida: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Pomalidomida sirve para tratar el mieloma múltiple en personas que ya recibieron tratamientos previos, incluida la lenalidomida. Cómo se toma, efectos…",
+    "description": "Pomalidomida sirve para tratar el mieloma múltiple en personas que ya recibieron tratamientos previos, incluida la lenalidomida. Usos, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1732,7 +1732,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Pomalidomida: para qué sirve y efectos secundarios",
-    "seoDescription": "Pomalidomida sirve para tratar el mieloma múltiple en personas que ya recibieron tratamientos previos, incluida la lenalidomida. Cómo se toma, efectos…",
+    "seoDescription": "Pomalidomida sirve para tratar el mieloma múltiple en personas que ya recibieron tratamientos previos, incluida la lenalidomida. Usos, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Pomalidomida, para qué sirve"
   },
   {
@@ -1740,7 +1740,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Carfilzomib: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Carfilzomib sirve para tratar el mieloma múltiple en personas que ya recibieron al menos un tratamiento. Cómo se administra, efectos secundarios, cuidados y…",
+    "description": "Carfilzomib sirve para tratar el mieloma múltiple en personas que ya recibieron al menos un tratamiento. Cómo se administra, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1750,7 +1750,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Carfilzomib: para qué sirve y efectos secundarios",
-    "seoDescription": "Carfilzomib sirve para tratar el mieloma múltiple en personas que ya recibieron al menos un tratamiento. Cómo se administra, efectos secundarios, cuidados y…",
+    "seoDescription": "Carfilzomib sirve para tratar el mieloma múltiple en personas que ya recibieron al menos un tratamiento. Cómo se administra, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Carfilzomib, para qué sirve"
   },
   {
@@ -1758,7 +1758,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Trastuzumab deruxtecán: para qué sirve, cómo se administra y efectos secundarios",
-    "description": "Trastuzumab deruxtecán sirve para tratar el cáncer de mama HER2 positivo y HER2 bajo, el cáncer de pulmón no microcítico con mutación de HER2, el cáncer…",
+    "description": "Trastuzumab deruxtecán sirve para tratar cánceres con HER2, como los de mama, pulmón y estómago. Cómo se administra, efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1768,7 +1768,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Trastuzumab deruxtecán: para qué sirve y efectos secundarios",
-    "seoDescription": "Trastuzumab deruxtecán sirve para tratar el cáncer de mama HER2 positivo y HER2 bajo, el cáncer de pulmón no microcítico con mutación de HER2, el cáncer…",
+    "seoDescription": "Trastuzumab deruxtecán sirve para tratar cánceres con HER2, como los de mama, pulmón y estómago. Cómo se administra, efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Trastuzumab deruxtecán, para qué sirve"
   },
   {
@@ -1776,7 +1776,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Hidroxicarbamida (hidroxiurea): para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Hidroxicarbamida (hidroxiurea) sirve para tratar la mielofibrosis, la trombocitemia esencial, la policitemia vera y la leucemia mieloide crónica, entre otras…",
+    "description": "Hidroxicarbamida (hidroxiurea) sirve para tratar la mielofibrosis, la trombocitemia esencial, la policitemia vera y otras. Efectos y cuidados.",
     "readingTime": "5 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1785,8 +1785,8 @@ export const ARTICULOS_ALTO_COSTO = [
     "publico": "pacientes",
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
-    "seoTitle": "Hidroxicarbamida (hidroxiurea): para qué sirve y efectos…",
-    "seoDescription": "Hidroxicarbamida (hidroxiurea) sirve para tratar la mielofibrosis, la trombocitemia esencial, la policitemia vera y la leucemia mieloide crónica, entre otras…",
+    "seoTitle": "Hidroxicarbamida (hidroxiurea): para qué sirve",
+    "seoDescription": "Hidroxicarbamida (hidroxiurea) sirve para tratar la mielofibrosis, la trombocitemia esencial, la policitemia vera y otras. Efectos y cuidados.",
     "imageAlt": "Ficha para pacientes: Hidroxicarbamida (hidroxiurea), para qué sirve"
   },
   {
@@ -1794,7 +1794,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "marca": "contigo",
     "category": "Medicamentos de alto costo",
     "title": "Eltrombopag: para qué sirve, cómo se toma y efectos secundarios",
-    "description": "Eltrombopag sirve para tratar la trombocitopenia inmune primaria (PTI) que no respondió a otros tratamientos, la anemia aplásica grave y las plaquetas bajas…",
+    "description": "Eltrombopag sirve para tratar la trombocitopenia inmune primaria que no respondió a otros tratamientos y otras causas de plaquetas bajas.",
     "readingTime": "4 min",
     "date": "2026-11-21",
     "updated": "2026-11-21",
@@ -1804,7 +1804,7 @@ export const ARTICULOS_ALTO_COSTO = [
     "autor": "Equipo editorial de Edvanta",
     "revisor": null,
     "seoTitle": "Eltrombopag: para qué sirve y efectos secundarios",
-    "seoDescription": "Eltrombopag sirve para tratar la trombocitopenia inmune primaria (PTI) que no respondió a otros tratamientos, la anemia aplásica grave y las plaquetas bajas…",
+    "seoDescription": "Eltrombopag sirve para tratar la trombocitopenia inmune primaria que no respondió a otros tratamientos y otras causas de plaquetas bajas.",
     "imageAlt": "Ficha para pacientes: Eltrombopag, para qué sirve"
   }
 ];

@@ -17,6 +17,7 @@ Según su ficha técnica, el nivolumab está indicado para [1]:
 - Linfoma de Hodgkin clásico
 - Cáncer de cabeza y cuello, carcinoma urotelial y cáncer de esófago
 - Carcinoma hepatocelular y cáncer colorrectal con inestabilidad de microsatélites
+- Cáncer de estómago, de la unión gastroesofágica o de esófago de tipo adenocarcinoma, con quimioterapia, en situaciones específicas
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -58,6 +59,7 @@ Busca atención de inmediato si tienes [1]:
 - Cansancio extremo, mareo, dolor de cabeza que no cede, sed intensa o cambios de peso sin razón
 - Erupción extensa, ampollas o llagas en la boca
 - Debilidad muscular, dolor en el pecho, palpitaciones o confusión
+- Escalofríos, fiebre, ronchas, mareo o dificultad para respirar durante la infusión
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 

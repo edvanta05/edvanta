@@ -54,19 +54,22 @@ No todas las personas los presentan. Si un efecto te molesta, coméntalo con tu 
 
 Busca atención de inmediato si tienes [1]:
 
-- Diarrea de más de 4 deposiciones al día por encima de lo habitual, o diarrea en la noche
-- Vómito que no permite tomar líquidos
+- Diarrea con 4 o más deposiciones al día por encima de lo habitual, o diarrea en la noche
+- Vómito más de una vez en 24 horas, o que no permite tomar líquidos
 - Palmas o plantas dolorosas, hinchadas o con ampollas
 - Dolor en el pecho
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Erupción con ampollas, descamación o llagas en la boca
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 ## Cuidados durante el tratamiento
 
-- Antes de empezar se puede estudiar la enzima DPD: si falta, la quimioterapia es muy tóxica [1].
+- Antes de empezar se recomienda una prueba de la enzima DPD: si falta, la capecitabina puede ser mortal. Pregunta si ya te la hicieron [1].
 - Si tomas warfarina, avisa: la capecitabina aumenta su efecto y el riesgo de sangrado [1].
 - Hidrata manos y pies, evita el calor y la fricción, y usa zapatos cómodos.
+- Si aparece alguno de los signos de «Cuándo consultar», no esperes a la siguiente cita: la ficha técnica pide interrumpir de inmediato los comprimidos ante una toxicidad moderada o grave. Llama a tu equipo antes de la siguiente toma [1].
+- Avisa si tomas fenitoína o si has usado brivudina, un antiviral para el herpes zóster: deben pasar al menos 4 semanas entre la brivudina y la capecitabina, porque juntas pueden ser mortales [1].
 
 ## Embarazo y lactancia
 

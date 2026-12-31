@@ -57,6 +57,8 @@ Busca atención de inmediato si tienes [1]:
 - Diarrea o vómito que no te dejan tomar líquidos
 - Ronchas, enrojecimiento o dificultad para respirar durante la infusión
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Dolor abdominal intenso o sangre en las heces
+- Palpitaciones, mareo o desmayo
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -66,6 +68,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Avisa de cualquier hormigueo: el oncólogo puede ajustar la dosis [1].
 - Antes de cada ciclo te harán un hemograma para confirmar que tus defensas y plaquetas se han recuperado [1].
 - Toma los medicamentos contra las náuseas tal como te los indiquen, incluso antes de sentirlas.
+- No te apliques vacunas de virus vivos durante el tratamiento [1].
 
 ## Embarazo y lactancia
 

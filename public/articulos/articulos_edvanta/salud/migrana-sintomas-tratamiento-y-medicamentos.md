@@ -31,7 +31,7 @@ Es muy común. En un estudio de 19 países de América la tuvo cerca de 1 de cad
 |---|---|---|
 | Analgésico simple | [Acetaminofén](/articulos/acetaminofen-para-que-sirve) | Quien tiene enfermedad del hígado o bebe mucho alcohol |
 | Antiinflamatorios | [Ibuprofeno](/articulos/ibuprofeno-para-que-sirve), [naproxeno](/articulos/naproxeno-para-que-sirve) | Quien tiene úlcera, enfermedad renal o embarazo |
-| Triptanes | Sumatriptán, naratriptán, eletriptán | Infarto, angina, ataque cerebrovascular o presión alta sin controlar [3] |
+| Triptanes | Sumatriptán, naratriptán, eletriptán | Infarto, angina, ataque cerebrovascular, mala circulación en las piernas, presión alta moderada, grave o sin controlar, o enfermedad grave del hígado [3] |
 | Gepantes | Rimegepant | Reservado para quien no puede o no mejora con lo anterior [8] |
 | Contra las náuseas | Metoclopramida | Útil aunque no haya vómito [8]; pregunta por sus efectos en los movimientos |
 
@@ -47,7 +47,7 @@ Eso no significa que el más nuevo sobre. El rimegepant es una salida para quien
 
 La guía del Colegio Americano de Médicos, de 2025, recomienda sumar un triptán al antiinflamatorio cuando este no alcanza. Con el acetaminofén también se puede, aunque con pruebas más débiles [2]. Si un triptán no te sirve, vale la pena ensayar otro [8].
 
-**Lo que no se recomienda:** opioides, como el tramadol, ni ergotamina para la crisis [8]. Si ya usas ergotamina, no la mezcles con un triptán; está contraindicado [3].
+**Lo que no se recomienda:** opioides, como el tramadol, ni ergotamina para la crisis [8]. Si ya usas ergotamina, no la mezcles con un triptán; está contraindicado. Tampoco se usa un triptán con antidepresivos del grupo IMAO ni en las dos semanas después de dejarlos [3]. Cuenta siempre qué antidepresivo tomas.
 
 ### Cuenta los días, no las pastillas
 
@@ -80,6 +80,12 @@ La guía británica pide que antes hayan fallado tres preventivos [8]. El precio
 En hijos de mujeres que usaron topiramato en el embarazo se han visto posibles problemas del desarrollo. Por eso está contraindicado en el embarazo y ya no se propone como primera opción en mujeres que pueden quedar embarazadas [6]. También puede quitarles efecto a algunos anticonceptivos hormonales [17].
 
 Si lo tomas y crees que estás embarazada, llama hoy a tu médico. No lo suspendas de golpe sin hablar con él.
+
+El valproato, otro anticonvulsivo, exige las mismas precauciones [6]. Para la crisis durante el embarazo, la guía británica ofrece primero acetaminofén [8].
+
+### Migraña con aura y anticonceptivos
+
+Si tienes aura, díselo a quien te formula el anticonceptivo. La guía británica no recomienda ofrecer de rutina los que combinan estrógeno y progestágeno [8].
 
 ## Cómo saber si el preventivo está funcionando
 

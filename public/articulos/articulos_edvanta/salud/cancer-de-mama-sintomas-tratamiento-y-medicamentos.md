@@ -112,11 +112,15 @@ Esta tabla resume en qué casos está indicado cada medicamento según su ficha 
 
 Con algunos esquemas de quimioterapia se añade [filgrastim](/articulos/filgrastim-para-que-sirve) o [pegfilgrastim](/articulos/pegfilgrastim-para-que-sirve), que acortan el tiempo con defensas bajas y reducen los episodios de fiebre por esa causa [23,24].
 
-### Tres cuidados que conviene conocer
+### Cuidados que conviene conocer
 
 - **Corazón.** Con trastuzumab se revisa la función del corazón antes de empezar y cada 3 meses durante el tratamiento [7]. La doxorrubicina también puede afectarlo, incluso meses o años después [16].
-- **Coágulos.** El tamoxifeno exige valorar antes tu riesgo de trombosis [10]. Cuéntale a tu médico si tú o un familiar han tenido coágulos.
+- **Coágulos.** El tamoxifeno exige valorar antes tu riesgo de trombosis [10]. Cuéntale a tu médico si tú o un familiar han tenido coágulos. Una pierna hinchada y dolorosa o una falta de aire repentina son motivo de urgencias.
+- **Tamoxifeno: sangrado y otros medicamentos.** Un sangrado vaginal fuera de lo normal, durante el tratamiento o después, debe estudiarse de inmediato. La paroxetina y la fluoxetina pueden reducir su efecto: avisa si las tomas, pero no las dejes por tu cuenta [10].
 - **Huesos.** Letrozol y anastrozol pueden debilitar los huesos; si tienes osteoporosis o riesgo de tenerla, se mide la densidad ósea antes y durante el tratamiento [11,12].
+- **Pulmones.** Con trastuzumab deruxtecán, avisa de inmediato si aparecen tos, falta de aire o fiebre. Puede ser una inflamación del pulmón que llega a ser mortal [9].
+- **Prueba de DPD.** Pregunta por ella antes de la capecitabina: a quienes les falta esa enzima, el medicamento puede causarles una toxicidad mortal [20].
+- **Embarazo.** El tamoxifeno está contraindicado en el embarazo [10], y varios de estos tratamientos pueden dañar al bebé. Pregunta qué anticonceptivo usar y hasta cuándo: con trastuzumab, por ejemplo, hasta 7 meses después de terminar [7].
 
 ## Tus derechos en Colombia durante el tratamiento
 

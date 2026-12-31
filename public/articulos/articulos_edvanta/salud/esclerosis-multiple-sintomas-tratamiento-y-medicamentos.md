@@ -83,20 +83,22 @@ La elección depende de la forma de la enfermedad, de qué tan activa está y de
 ### Qué vigilar con cada uno
 
 - **Interferón beta:** malestar parecido a una gripa, sobre todo al comienzo. No se usa si hay depresión grave activa o ideas suicidas. También se controla el hígado [6].
-- **Teriflunomida:** puede quedarse en el cuerpo hasta 2 años después de suspenderla. Existe un procedimiento para eliminarla más rápido [7].
+- **Teriflunomida:** puede quedarse en el cuerpo hasta 2 años después de suspenderla. Existe un procedimiento para eliminarla más rápido. Puede dañar el hígado, que se controla con exámenes: avisa si tienes piel amarilla, orina oscura o vómito sin explicación [7].
 - **Fumarato de dimetilo:** enrojecimiento y molestias del estómago. Tomarlo con comida ayuda. Se hace un hemograma cada 3 meses [8].
-- **Fingolimod:** la primera dosis se toma bajo vigilancia durante 6 horas, porque el corazón puede latir más lento. A los 3 o 4 meses se revisan los ojos [2].
+- **Fingolimod:** la primera dosis se toma bajo vigilancia durante 6 horas, porque el corazón puede latir más lento. No se usa si en los últimos 6 meses hubo infarto, angina inestable o ataque cerebrovascular, ni con ciertas arritmias. A los 3 o 4 meses se revisan los ojos [2].
 - **Ocrelizumab y ofatumumab:** antes de empezar se busca hepatitis B, porque se puede reactivar de forma grave [9,10].
 - **Natalizumab:** aumenta el riesgo de LMP, más después de dos años de uso. Se necesitan controles regulares [5].
-- **Cladribina:** no se usa si hay un cáncer activo [11].
+- **Cladribina:** no se usa si hay un cáncer activo, VIH, tuberculosis o hepatitis activas, ni si los riñones funcionan mal [11].
 
 ### Embarazo y anticoncepción
 
-- **Teriflunomida y fingolimod** están contraindicados en el embarazo. Se necesita un anticonceptivo eficaz [2,7].
-- **Cladribina:** hay que evitar el embarazo durante el tratamiento y al menos seis meses después de la última dosis. El hombre también debe usar un método eficaz [11].
+- **Teriflunomida y fingolimod** están contraindicados en el embarazo. Se necesita un anticonceptivo eficaz, que con fingolimod se mantiene hasta 2 meses después [2,7]. Con teriflunomida, si la regla se retrasa, suspéndela y avisa de inmediato [7].
+- **Cladribina:** hay que evitar el embarazo durante el tratamiento y al menos seis meses después de la última dosis. El hombre también debe usar un método eficaz, hasta al menos tres meses después [11].
+- **Ocrelizumab y ofatumumab:** el anticonceptivo se mantiene 4 meses después de la última dosis con ocrelizumab y 2 con ofatumumab [9,10].
+- **Lactancia:** teriflunomida y cladribina están contraindicadas [7,11].
 - **Interferón beta:** se puede considerar en el embarazo si es necesario [6].
 
-Si ya estás embarazada, no suspendas nada sin hablar antes: llama a tu neurólogo **hoy**.
+Con los demás, si ya estás embarazada, no suspendas nada sin hablar antes: llama a tu neurólogo **hoy**.
 
 ### Vacunas
 

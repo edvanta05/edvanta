@@ -64,6 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Te harán controles de enzimas del hígado, glóbulos blancos, plaquetas y colesterol [1].
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
 - Como puede ocultar la fiebre, consulta ante cualquier malestar aunque no tengas temperatura alta.
+- Avisa si tomas warfarina, atorvastatina, fenitoína u otros medicamentos de uso continuo: puede cambiar su efecto y necesitar un ajuste [1].
 
 ## Embarazo y lactancia
 

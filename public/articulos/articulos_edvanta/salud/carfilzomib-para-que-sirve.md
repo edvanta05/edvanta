@@ -51,6 +51,11 @@ Busca atención de inmediato si tienes [1]:
 - Dolor de cabeza intenso o presión muy alta
 - Orina escasa
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
+- Hinchazón o dolor en un brazo o una pierna, o tos con sangre
+- Convulsiones, confusión, pérdida de la visión o debilidad que empeora
+- Piel u ojos amarillos, u orina oscura
+- Sangrados o moretones sin causa
+- Fiebre, escalofríos, enrojecimiento, hinchazón de la cara o desmayo en las 24 horas siguientes a la infusión
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -59,6 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Mide tu presión arterial con la frecuencia indicada: estos medicamentos la suben con frecuencia [1].
 - Bebe los líquidos que te indiquen, salvo que tengas una restricción por el corazón [1].
 - Te harán hemogramas antes de cada ciclo o con la frecuencia que indique el especialista [1].
+- Antes de empezar te harán pruebas de hepatitis B, porque puede reactivarse [1].
 
 ## Embarazo y lactancia
 
@@ -99,7 +105,7 @@ Puede causar insuficiencia cardíaca u otros problemas del corazón. Por eso se 
 
 ### ¿En qué se diferencia del bortezomib?
 
-Los dos bloquean el proteasoma, pero el carfilzomib lo hace de forma irreversible y produce menos neuropatía.
+Los dos bloquean el proteasoma, pero el carfilzomib lo hace de forma irreversible. Cada uno tiene sus propios riesgos, y tu equipo elige según tu caso.
 
 ### ¿Por qué me hidratan con carfilzomib?
 

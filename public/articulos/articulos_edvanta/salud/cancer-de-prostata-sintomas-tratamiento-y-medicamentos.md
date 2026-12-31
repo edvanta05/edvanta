@@ -95,6 +95,7 @@ Los usos vienen de la ficha técnica europea de cada medicamento. En Colombia ap
 
 - **Abiraterona no se toma con comida**, porque los alimentos aumentan la cantidad que llega a la sangre. Tampoco suspendas la prednisona que la acompaña. Durante el tratamiento se vigilan el hígado, el potasio y la presión [10].
 - **Enzalutamida** puede causar cansancio, sofocos, presión alta, caídas y fracturas. Cuenta si has tenido convulsiones [9].
+- **Preservativo.** Úsalo si tu pareja está embarazada; si puede quedar en embarazo, súmale otro método anticonceptivo, porque estos medicamentos pueden dañar al bebé. Con abiraterona, durante el tratamiento [10]; con enzalutamida y olaparib, también en los 3 meses siguientes [8,9]. Pregunta el plazo si recibes docetaxel.
 
 ## Sexualidad, orina y ánimo: hablemos claro
 

@@ -1003,8 +1003,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-12-31',
     readingTime: '3 min',
     seoTitle: 'Vacuna nasal H5N1: ahora también para adultos',
-    seoDescription: 'Europa amplió la vacuna pandémica H5N1 de AstraZeneca a personas desde los 18 años. Dosis, evidencia, alergias, cadena de frío y qué debe preparar Colombia.',
-    description: 'Europa amplió la vacuna pandémica H5N1 de AstraZeneca a personas desde los 18 años. Dosis, evidencia, alergias, cadena de frío y qué debe preparar Colombia.',
+    seoDescription: 'Europa amplió la vacuna pandémica H5N1 de AstraZeneca a mayores de 18 años. Dosis, evidencia, alergias, cadena de frío y qué debe preparar Colombia.',
+    description: 'Europa amplió la vacuna pandémica H5N1 de AstraZeneca a mayores de 18 años. Dosis, evidencia, alergias, cadena de frío y qué debe preparar Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'chmp-recomienda-ampliar-indicacion-de-talvey': {

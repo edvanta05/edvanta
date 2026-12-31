@@ -51,6 +51,7 @@ Busca atención de inmediato si tienes [1]:
 - Erupción extensa con ampollas o descamación
 - Fiebre o signos de infección
 - Confusión, pérdida de memoria o cambios en la visión que empeoran
+- Ronchas, hinchazón de la cara, dificultad para respirar o mareo, incluso varios días después de la aplicación
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 

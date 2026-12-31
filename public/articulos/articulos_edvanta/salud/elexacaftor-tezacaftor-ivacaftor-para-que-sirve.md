@@ -57,6 +57,8 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Evita la toronja (pomelo) y sus jugos [1].
 - Te harán controles de las enzimas del hígado y, en niños, exámenes de los ojos por el riesgo de cataratas [1].
 - Consulta antes de tomar otros medicamentos: algunos antibióticos y antimicóticos cambian su dosis [1].
+- Avisa si tienes una enfermedad del hígado: si es grave, no se debe usar, y se han descrito casos de falla del hígado que llegaron a trasplante [1].
+- No lo combines con hierba de San Juan, y avisa si tomas rifampicina, carbamazepina o fenitoína: le quitan efecto [1].
 
 ## Embarazo y lactancia
 

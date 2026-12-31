@@ -11,7 +11,7 @@ El trastuzumab deruxtecán es un conjugado anticuerpo-fármaco: un anticuerpo an
 
 Según su ficha técnica, el trastuzumab deruxtecán está indicado para [1]:
 
-- Cáncer de mama HER2 positivo no resecable o metastásico, después de otros tratamientos
+- Cáncer de mama HER2 positivo no resecable o metastásico, como primer tratamiento junto con pertuzumab o después de otros tratamientos
 - Cáncer de mama HER2 bajo o ultrabajo, según la ficha técnica
 - Cáncer de pulmón no microcítico con mutación activadora de HER2
 - Adenocarcinoma gástrico HER2 positivo avanzado

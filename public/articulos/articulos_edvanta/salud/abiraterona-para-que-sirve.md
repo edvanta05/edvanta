@@ -62,6 +62,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Te harán controles de presión, potasio y enzimas del hígado, más seguidos al inicio [1].
 - No suspendas la prednisona por tu cuenta [1].
 - Si tienes diabetes, vigila la glucosa con más frecuencia [1].
+- No se recomienda usar espironolactona, y se evitan la hierba de San Juan y algunos anticonvulsivantes, porque interfieren con el tratamiento [1].
 
 ## Embarazo y lactancia
 

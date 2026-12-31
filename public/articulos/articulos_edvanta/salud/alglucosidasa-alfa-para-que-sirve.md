@@ -1,4 +1,4 @@
-La alglucosidasa alfa es una terapia de reemplazo enzimático para la enfermedad de Pompe. Sirve para tratar a largo plazo la enfermedad de Pompe en adultos y niños de todas las edades. En la forma infantil, empezar temprano marca una gran diferencia.
+La alglucosidasa alfa es una terapia de reemplazo enzimático para la enfermedad de Pompe. Sirve para tratar a largo plazo la enfermedad de Pompe en adultos y niños de todas las edades. En la forma infantil, consulta sin demora: el especialista define cuándo empezar.
 
 > **En resumen**
 > - Sirve para tratar a largo plazo la enfermedad de Pompe en adultos y niños de todas las edades.

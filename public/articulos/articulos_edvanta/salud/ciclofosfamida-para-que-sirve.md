@@ -15,6 +15,7 @@ Según su ficha técnica, la ciclofosfamida está indicado para [1]:
 - Enfermedad de Hodgkin, linfoma no Hodgkin y mieloma múltiple
 - Carcinoma de mama, incluido el tratamiento después de la cirugía, y carcinoma metastásico de ovario
 - Sarcoma de Ewing, cáncer pulmonar microcítico y neuroblastoma
+- Preparación para un trasplante de médula ósea y enfermedades autoinmunes graves, como la nefritis lúpica
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 
@@ -58,6 +59,7 @@ Busca atención de inmediato si tienes [1]:
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 - Tos o falta de aire nuevas
 - Piel u ojos amarillos o hinchazón del abdomen
+- Dolor en el pecho, palpitaciones o hinchazón de las piernas
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -67,6 +69,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Antes de cada ciclo te harán un hemograma para confirmar que tus defensas y plaquetas se han recuperado [1].
 - Lávate las manos con frecuencia, evita el contacto con personas con infecciones y pregunta antes de aplicarte cualquier vacuna.
 - Puede afectar la fertilidad de forma permanente: pregunta por opciones para preservarla antes de empezar [1].
+- Evita la toronja (pomelo) y la hierba de San Juan, y avisa si tomas alopurinol: pueden cambiar su efecto o su toxicidad [1].
 
 ## Embarazo y lactancia
 

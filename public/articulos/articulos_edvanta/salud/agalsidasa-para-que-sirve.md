@@ -55,6 +55,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Si has tenido reacciones a la infusión, te pueden dar antes un antihistamínico, un antipirético o un corticoide, y bajar la velocidad de la infusión [1].
 - Pide que registren el nombre y el lote de cada infusión en tu historia clínica [1].
 - Sigue los controles de riñón y corazón que indique tu equipo [1].
+- Avisa si tomas cloroquina, amiodarona o gentamicina: no se deben usar con este tratamiento porque pueden quitarle efecto. No los suspendas por tu cuenta [1].
 
 ## Embarazo y lactancia
 

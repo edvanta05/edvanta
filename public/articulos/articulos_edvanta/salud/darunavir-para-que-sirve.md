@@ -11,7 +11,7 @@ El darunavir es un antirretroviral del grupo de los inhibidores de la proteasa, 
 
 Según su ficha técnica, el darunavir está indicado para [1]:
 
-- Infección por VIH-1 en adultos y niños desde los 3 años y 15 kg, con ritonavir o cobicistat y otros antirretrovirales
+- Infección por VIH-1 en adultos (con ritonavir o cobicistat) y en niños desde los 3 años y 15 kg (con ritonavir), junto con otros antirretrovirales
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.
 

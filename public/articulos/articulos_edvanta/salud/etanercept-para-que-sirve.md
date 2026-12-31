@@ -68,6 +68,10 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Si tienes hepatitis C, avísalo: hay reportes de empeoramiento [1].
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
 - Lleva contigo la tarjeta de información para el paciente y muéstrala en urgencias o en cualquier consulta [1].
+- Se han notificado linfomas y otros cánceres, incluidos los de piel, en personas que usan este grupo de medicamentos: avisa si has tenido cáncer y muestra cualquier lesión nueva de la piel [1].
+- Si lo recibes durante el embarazo, avisa al pediatra: no se recomiendan las vacunas vivas, como la BCG, en el bebé durante las 16 semanas siguientes a tu última dosis; si lo usas mientras lactas, pregunta también antes de vacunarlo [1].
+- Si no has tenido varicela y estuviste cerca de alguien enfermo, llama a tu especialista: puede ser necesario interrumpir el tratamiento por un tiempo [1].
+- Si eres alérgico al látex, avisa antes de usarlo: el capuchón de la aguja puede contenerlo [1].
 
 ## Embarazo y lactancia
 

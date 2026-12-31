@@ -56,6 +56,7 @@ Busca atención de inmediato si tienes [1]:
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 - Sangrados o moretones sin causa
 - Erupción extensa con ampollas
+- Dolor en el pecho que se extiende al brazo o la mandíbula, debilidad de un lado del cuerpo o dificultad para hablar
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -64,6 +65,9 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Aumenta el riesgo de trombosis: el médico decide si necesitas un anticoagulante preventivo [1].
 - No dones sangre, semen ni esperma durante el tratamiento ni al menos 7 días después de suspenderlo [1].
 - No compartas las cápsulas y devuelve las que sobren a la farmacia [1].
+- Los anticonceptivos orales combinados (con estrógenos) no se recomiendan, porque aumentan el riesgo de trombosis: el programa te indica otras opciones [1].
+- Antes de empezar te harán la prueba de hepatitis B y durante el tratamiento, controles de la sangre y de la tiroides [1].
+- Se han observado otros cánceres nuevos en personas tratadas: el hematólogo valora ese riesgo y te hace controles [1].
 
 ## Embarazo y lactancia
 

@@ -14,7 +14,7 @@ Según su ficha técnica, el olaparib está indicado para [1]:
 - Cáncer de ovario, de trompa de Falopio o peritoneal, como mantenimiento después de quimioterapia con platino
 - Cáncer de mama HER2 negativo con mutaciones BRCA
 - Adenocarcinoma de páncreas metastásico con mutaciones BRCA
-- Cáncer de próstata metastásico resistente a la castración con mutaciones en genes de reparación
+- Cáncer de próstata metastásico resistente a la castración: solo, con mutaciones BRCA, o con abiraterona y prednisona cuando la quimioterapia no está indicada
 - Cáncer de endometrio en combinación, según la ficha técnica
 
 La ficha técnica citada es la de la agencia española, que se publica completa en español. Las indicaciones aprobadas en Colombia pueden variar: tu especialista confirma si tu caso es una de ellas.

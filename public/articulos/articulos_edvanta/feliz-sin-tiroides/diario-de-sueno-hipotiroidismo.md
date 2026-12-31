@@ -83,7 +83,7 @@ Una semana inventada de Patricia, que toma levotiroxina en ayunas y se queja de 
 | Jueves | 10:00 p. m. | 75 min | 15 min | 6:00 a. m. | 6 h 30 min | 5:00 p. m. | 4 |
 | Viernes | 11:30 p. m. | 15 min | 15 min | 7:00 a. m. | 7 h | 10:00 a. m. | 7 |
 
-¿Qué se ve? Los días de café en la tarde tarda más de una hora en dormirse. Los otros dos días, 20 minutos o menos. No es una prueba, pero ya tiene algo concreto que ensayar y una mejor pregunta que «duermo mal».
+¿Qué se ve? Los días de café en la tarde tarda una hora o más en dormirse. Los otros dos días, 20 minutos o menos. No es una prueba, pero ya tiene algo concreto que ensayar y una mejor pregunta que «duermo mal».
 
 ## Haz esta cuenta una vez por semana
 

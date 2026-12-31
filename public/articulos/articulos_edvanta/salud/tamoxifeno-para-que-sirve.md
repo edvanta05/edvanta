@@ -48,9 +48,10 @@ No todas las personas los presentan. Si un efecto te molesta, coméntalo con tu 
 Busca atención de inmediato si tienes [1]:
 
 - Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire repentina: pueden ser signos de trombosis
-- Sangrado vaginal después de la menopausia, sangrado irregular o dolor pélvico: el tamoxifeno aumenta el riesgo de cambios en el endometrio
+- Sangrado vaginal después de la menopausia, sangrado irregular o dolor pélvico: el tamoxifeno aumenta el riesgo de cáncer de endometrio y de sarcoma uterino
 - Debilidad de un lado del cuerpo, dificultad para hablar o cambios bruscos en la visión
 - Piel u ojos amarillos
+- Erupción con ampollas, descamación o llagas en la boca
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -59,6 +60,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Algunos antidepresivos, como la paroxetina y la fluoxetina, pueden reducir su efecto: avisa a quien te los formule [1].
 - Asiste a tus controles ginecológicos y consulta ante cualquier sangrado anormal [1].
 - Antes de tomar cualquier otro medicamento, suplemento o producto natural, pregunta a tu equipo de oncología o al químico farmacéutico.
+- Si tomas warfarina u otro anticoagulante parecido, avisa: el tamoxifeno aumenta mucho su efecto y el riesgo de sangrado [1].
 
 ## Embarazo y lactancia
 

@@ -51,6 +51,7 @@ Busca atención de inmediato si tienes [1]:
 - Confusión, cambios en la forma de pensar, pérdida de memoria, debilidad nueva de un lado, torpeza o cambios en la visión que empeoran durante días o semanas: pueden ser signos de leucoencefalopatía multifocal progresiva (LMP), una infección rara del cerebro. Avisa aunque creas que es un brote
 - Fiebre, escalofríos, tos persistente, ardor al orinar o cualquier signo de infección
 - Ronchas, hinchazón de la cara o dificultad para respirar
+- Piel u ojos amarillos, orina oscura o cansancio intenso
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -59,6 +60,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Tomarlo con comida reduce el enrojecimiento y las molestias digestivas [1].
 - Te harán hemogramas para vigilar los linfocitos, y controles de riñón e hígado [1].
 - Avisa si aparecen ampollas dolorosas en una franja de la piel (herpes zóster) [1].
+- No te apliques vacunas vivas durante el tratamiento, salvo que el neurólogo lo indique [1].
 
 ## Embarazo y lactancia
 

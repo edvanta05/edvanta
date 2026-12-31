@@ -54,6 +54,8 @@ Busca atención de inmediato si tienes [1]:
 - Dolor abdominal intenso
 - Dolor o hinchazón en una pierna, dolor en el pecho o falta de aire repentina
 - Cansancio extremo, frío o aumento de peso: puede bajar la tiroides
+- Ojos amarillos, orina oscura o dolor en el lado derecho del abdomen: puede haber daño del hígado
+- Dolor de cabeza muy fuerte, confusión, convulsiones o cambios en la visión
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -63,6 +65,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Te harán controles de tiroides y del corazón [1].
 - Evita la toronja (pomelo) y su jugo [1].
 - Si olvidas una dosis, no tomes una doble: sigue la indicación de tu equipo.
+- Avisa antes de una cirugía o un procedimiento dental: puede afectar la cicatrización y el hueso de la mandíbula [1].
 
 ## Embarazo y lactancia
 

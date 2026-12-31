@@ -29,6 +29,7 @@ Según la ficha técnica [1]:
 - Se inyecta bajo la piel una vez al día durante varios días después de la quimioterapia
 - Con entrenamiento, el paciente o su cuidador pueden aplicarlo en casa
 - La duración depende de la recuperación de los neutrófilos en los controles
+- La primera dosis se aplica al menos 24 horas después de la quimioterapia, nunca el mismo día [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
 
@@ -54,6 +55,7 @@ Busca atención de inmediato si tienes [1]:
 - Tos, fiebre y falta de aire
 - Hinchazón generalizada, orina escasa o mareo
 - Ronchas o dificultad para respirar
+- Fiebre con dolor en el abdomen o en la espalda y malestar general: puede ser inflamación de la aorta
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -62,6 +64,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Pregunta qué analgésico puedes usar para el dolor de huesos.
 - Si tienes anemia de células falciformes, avísalo [1].
 - Si te cambian de producto (original o biosimilar), anota el nombre y el lote [1].
+- Si eres alérgico al látex, avisa antes de usarlo: la cubierta de la aguja de la jeringa precargada puede contenerlo [1].
 
 ## Embarazo y lactancia
 

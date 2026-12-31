@@ -81,11 +81,12 @@ Estos usos son los de la ficha técnica europea. En Colombia, tu médico se guí
 
 ### Lo que debes saber de cada grupo
 
-- **Metotrexato.** Tomarlo a diario por error puede ser mortal. Elige un día fijo de la semana y escríbelo en la caja. No se usa en el embarazo ni si hay consumo excesivo de alcohol [3].
-- **Leflunomida.** Hay que descartar el embarazo antes de empezar y usar un anticonceptivo eficaz. Si quieres embarazarte, avisa con tiempo: el medicamento tarda en salir del cuerpo [7].
+- **Metotrexato.** Tomarlo a diario por error puede ser mortal. Elige un día fijo de la semana y escríbelo en la caja. No se usa en el embarazo ni en la lactancia, ni si hay consumo excesivo de alcohol. El anticonceptivo se mantiene hasta 6 meses después de dejarlo en las mujeres y 3 en los hombres [3].
+- **Alarmas con el metotrexato.** Tos seca, falta de aire, fiebre, llagas en la boca, vómito o diarrea pueden ser señal de toxicidad. No tomes la siguiente dosis sin hablar con tu médico y llama ese mismo día; si te falta el aire, ve a urgencias [3].
+- **Leflunomida.** Hay que descartar el embarazo antes de empezar y usar un anticonceptivo eficaz. Si quieres embarazarte, avisa con tiempo: el medicamento puede tardar hasta 2 años en salir del cuerpo, aunque hay un procedimiento para eliminarlo antes. Tampoco se usa en la lactancia ni si el hígado está enfermo [7].
 - **Anti-TNF.** Antes de empezar se busca tuberculosis, activa o dormida. Si la insuficiencia cardíaca es moderada o grave, el adalimumab no se puede usar [8].
-- **Inhibidores de JAK.** Desde los 65 años, si fumas o fumaste mucho tiempo, o si tienes riesgo cardiovascular o de cáncer, solo se usan cuando no hay otra opción adecuada. Tampoco se usan en el embarazo [5,15,16].
-- **Vacunas.** Ponte al día antes de empezar. Con adalimumab puedes vacunarte, excepto con vacunas de virus o bacterias vivos [8]; estas tampoco se recomiendan con upadacitinib o baricitinib [15,16].
+- **Inhibidores de JAK.** Desde los 65 años, si fumas o fumaste mucho tiempo, o si tienes riesgo cardiovascular o de cáncer, solo se usan cuando no hay otra opción adecuada. Tampoco se usan en el embarazo [5,15,16]. Antes de empezar también se busca tuberculosis [5,16].
+- **Vacunas.** Ponte al día antes de empezar. Con adalimumab puedes vacunarte, excepto con vacunas de virus o bacterias vivos [8]; con metotrexato estas últimas están contraindicadas [3], y tampoco se recomiendan con upadacitinib o baricitinib [15,16].
 
 ## Conseguir el tratamiento en Colombia
 

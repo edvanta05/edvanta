@@ -4,7 +4,7 @@ La combinación de sofosbuvir y velpatasvir es un tratamiento oral contra la hep
 > - Sirve para tratar la hepatitis C crónica de cualquier genotipo, en adultos y niños desde los 3 años.
 > - Se toma por boca. La dosis y el horario los define tu especialista.
 > - Lo formula y lo vigila un especialista en hepatología o infectología.
-> - En los estudios clínicos no se identificaron reacciones adversas propias del medicamento.
+> - Lo más frecuente es dolor de cabeza, cansancio y náuseas; también puede causar erupción y, con menos frecuencia, hinchazón de la cara o la garganta.
 > - Hay pocos datos y, como precaución, no se recomienda en el embarazo; planea el tratamiento con tu médico.
 
 ## Para qué sirve la combinación de sofosbuvir y velpatasvir
@@ -39,7 +39,7 @@ Antes de empezar, cuéntale a tu médico qué otros medicamentos, vitaminas o pr
 
 ## Efectos secundarios
 
-En los estudios clínicos no se identificaron reacciones adversas propias del medicamento. Las molestias que se describen con más frecuencia son el dolor de cabeza, el cansancio y las náuseas [1].
+Las molestias que se describen con más frecuencia son el dolor de cabeza, el cansancio y las náuseas, y en los estudios aparecieron con una frecuencia parecida con placebo. También puede causar erupción y, con menos frecuencia, hinchazón de la cara o la garganta (angioedema) [1].
 
 No todas las personas los presentan. Si un efecto te molesta, coméntalo con tu equipo tratante: muchas veces se puede manejar sin suspender el tratamiento.
 
@@ -50,6 +50,7 @@ Busca atención de inmediato si tienes [1]:
 - Latidos muy lentos, mareo intenso, desmayo o dolor en el pecho, sobre todo si tomas amiodarona
 - Piel u ojos amarillos, orina oscura o confusión
 - Mareo o temblor por glucosa baja, si tienes diabetes
+- Erupción con ampollas o descamación, o hinchazón de la cara, los labios o la garganta
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 

@@ -69,6 +69,8 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
 - Lleva contigo la tarjeta de información para el paciente y muéstrala en urgencias o en cualquier consulta [1].
 - Avisa que recibes este tratamiento antes de una cirugía o de un procedimiento odontológico.
+- Se han notificado linfomas y otros cánceres, incluidos los de piel, en personas que usan este grupo de medicamentos: avisa si has tenido cáncer y muestra cualquier lesión nueva de la piel [1].
+- Si lo recibes durante el embarazo, avisa al pediatra: no se recomiendan las vacunas vivas, como la BCG, en el bebé durante los 5 meses siguientes a tu última inyección [1].
 
 ## Embarazo y lactancia
 

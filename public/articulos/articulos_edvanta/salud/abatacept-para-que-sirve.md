@@ -60,8 +60,10 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 - Antes de empezar te harán pruebas de tuberculosis y hepatitis [1].
 - No se combina con anti-TNF como adalimumab o etanercept [1].
-- No te apliques vacunas de virus vivos, como la de la fiebre amarilla, sin consultar antes con tu especialista [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
+- No te apliques vacunas de virus vivos, como la de la fiebre amarilla, durante el tratamiento ni en los 3 meses siguientes a suspenderlo [1]. Ponte al día con las demás vacunas antes de empezar, si es posible.
 - Si tienes diabetes y usas glucómetro, pregunta: la presentación para infusión puede alterar algunas mediciones de glucosa [1].
+- Se han notificado casos de cáncer de piel: revisa tu piel con regularidad y muestra cualquier lesión nueva [1].
+- Si lo recibes durante el embarazo, avisa al pediatra: no se recomiendan las vacunas vivas, como la BCG, en el bebé durante las 14 semanas siguientes a tu última dosis [1].
 
 ## Embarazo y lactancia
 

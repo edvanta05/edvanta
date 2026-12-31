@@ -60,8 +60,9 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 
 - Avisa antes de cualquier cirugía o procedimiento: suele suspenderse unos días antes y después por el riesgo de sangrado [1].
 - No tomes toronja (pomelo) ni su jugo, ni naranja amarga, ni hierba de San Juan [1].
-- Si tomas anticoagulantes, antiagregantes o suplementos como aceite de pescado o vitamina E, avisa [1].
+- No debe combinarse con warfarina ni con otros anticoagulantes de ese grupo. Avisa si usas cualquier otro anticoagulante o antiagregante, y evita los suplementos de aceite de pescado y vitamina E [1].
 - Mide tu presión arterial: puede subir [1].
+- Antes de empezar te harán pruebas de hepatitis B, porque puede reactivarse [1].
 
 ## Embarazo y lactancia
 

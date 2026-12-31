@@ -54,6 +54,7 @@ Busca atención de inmediato si tienes [1]:
 - Fiebre de 38 °C o más, escalofríos o malestar general: con las defensas bajas, una infección puede volverse grave en pocas horas
 - Sangrados o moretones sin causa
 - Enrojecimiento, dolor intenso o piel oscura en una zona que empeora rápido
+- Falta de aire, fiebre, erupción, hinchazón o aumento rápido de peso: pueden ser signos del síndrome de diferenciación, que requiere atención urgente
 
 Si es una emergencia, ve a urgencias o llama a la línea 123.
 
@@ -96,7 +97,7 @@ La respuesta suele evaluarse después de varios ciclos: la ficha técnica recomi
 
 ### ¿La azacitidina es quimioterapia?
 
-Sí, es un agente hipometilante. Sus efectos son en general más suaves que los de la quimioterapia intensiva.
+Sí, es un agente hipometilante. Tiene efectos propios que se vigilan: pregunta cuáles son en tu caso.
 
 ### ¿Dónde se aplica?
 

@@ -80,7 +80,7 @@ La información viene de la ficha técnica europea. En Colombia, el uso autoriza
 |---|---|---|
 | [Sofosbuvir y velpatasvir](/articulos/sofosbuvir-velpatasvir-para-que-sirve) | Desde los 6 años y 17 kg | No se recomienda con omeprazol y similares; si son necesarios, el médico indica cómo separarlos [3] |
 | [Glecaprevir y pibrentasvir](/articulos/glecaprevir-pibrentasvir-para-que-sirve) | Desde los 3 años | No se usa si la cirrosis es avanzada. No se mezcla con atorvastatina, simvastatina, dabigatrán ni anticonceptivos con etinilestradiol [4] |
-| [Ledipasvir y sofosbuvir](/articulos/ledipasvir-sofosbuvir-para-que-sirve) | Desde los 3 años | Sirve para algunos genotipos. El omeprazol no se debe tomar antes [5] |
+| [Ledipasvir y sofosbuvir](/articulos/ledipasvir-sofosbuvir-para-que-sirve) | Desde los 3 años | Sirve para algunos genotipos. El omeprazol no se debe tomar antes. No se mezcla con rosuvastatina [5] |
 
 A veces se agrega ribavirina. Este medicamento puede causar daños graves al bebé en gestación, así que la mujer y la pareja deben evitar el embarazo [5].
 
@@ -148,7 +148,7 @@ Sí, algunas personas se infectan de nuevo, incluso con otro genotipo [1]. Haber
 
 ### ¿Puedo tratarme si estoy embarazada?
 
-Hay muy pocos datos de estos antivirales en el embarazo y, como precaución, se prefiere evitarlos [3,4]. Habla con tu médico sobre el mejor momento.
+Hay muy pocos datos de estos antivirales en el embarazo y, como precaución, se prefiere evitarlos [3,4]. Dos de ellos, sofosbuvir con velpatasvir y ledipasvir con sofosbuvir, tampoco se deben usar durante la lactancia [3,5]. Habla con tu médico sobre el mejor momento.
 
 ## Referencias
 

@@ -106,6 +106,8 @@ Lo que debes tener claro:
 - La mejoría parece venir de la pérdida de peso [12].
 - No dejes el CPAP porque empezaste el medicamento. Hay que repetir el estudio del sueño antes de decidirlo.
 - Puede dar náuseas, vómito, diarrea o estreñimiento [12].
+- No debe usarse si tú o un familiar tuvieron cáncer medular de tiroides, o si tienes neoplasia endocrina múltiple tipo 2 [12].
+- Un dolor muy fuerte de barriga que no pasa puede ser pancreatitis: ve a urgencias [12].
 - En Colombia tiene registro vigente (Mounjaro) [13]. Pregunta para qué uso está aprobada aquí y si tu caso entra en ese uso.
 
 Más detalles y precauciones en [tirzepatida: para qué sirve](/articulos/tirzepatida-para-que-sirve). No compres frascos ni jeringas por redes: el INVIMA alertó en 2026 por tirzepatida fraudulenta [14].
@@ -115,7 +117,7 @@ Más detalles y precauciones en [tirzepatida: para qué sirve](/articulos/tirzep
 Si usas bien el CPAP y sigues con sueño, primero hay que buscar otras causas: dormir poco, mascarilla con fugas, depresión o medicamentos. Solo después se piensa en modafinilo, solriamfetol o pitolisant. Los tres reducen el sueño del día [15], pero **no corrigen la apnea** ni reemplazan el CPAP.
 
 - El modafinilo tiene registro vigente en Colombia; el solriamfetol y el pitolisant no aparecieron en la consulta del 31 de diciembre de 2026 [13].
-- En Europa el modafinilo ya no se aprueba para la apnea, solo para la narcolepsia. No se usa con presión alta sin control ni con arritmias [16].
+- En Europa el modafinilo ya no se aprueba para la apnea, solo para la narcolepsia. No se usa con presión alta sin control ni con arritmias. Tampoco en el embarazo, y puede quitarles efecto a los anticonceptivos hormonales [16].
 
 ### Una pastilla en estudio
 

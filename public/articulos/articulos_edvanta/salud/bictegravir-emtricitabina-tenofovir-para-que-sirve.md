@@ -24,7 +24,7 @@ El bictegravir bloquea la integrasa, la enzima con la que el virus inserta su ma
 Según la ficha técnica [1]:
 
 - Se toma por boca un comprimido una vez al día, con o sin comida
-- Los antiácidos y los suplementos de hierro o calcio pueden disminuir su absorción: pregunta cómo separarlos [1]
+- Los antiácidos y suplementos con magnesio o aluminio, y los suplementos de hierro, pueden disminuir su absorción: pregunta cómo separarlos. Los de calcio se pueden tomar a la vez [1]
 
 La dosis, la frecuencia y la duración las define tu especialista según tu caso. No suspendas ni cambies el tratamiento por tu cuenta: si algo te preocupa, consulta primero.
 
@@ -60,6 +60,7 @@ Si es una emergencia, ve a urgencias o llama a la línea 123.
 - Muchos medicamentos, suplementos y productos naturales, como la hierba de San Juan, interactúan con los antirretrovirales: consulta antes de tomar cualquiera [1].
 - Si también tienes hepatitis B, no lo suspendas sin indicación: la hepatitis puede empeorar al dejarlo [1].
 - Puede aumentar el peso, los lípidos o la glucosa: te harán controles periódicos [1].
+- No se recomienda con carbamazepina, fenitoína, fenobarbital ni oxcarbazepina, usados para las convulsiones: avisa si tomas alguno [1].
 
 ## Embarazo y lactancia
 

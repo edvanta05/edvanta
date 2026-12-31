@@ -100,13 +100,13 @@ La insulina de una vez por semana tuvo más bajones de azúcar que la diaria en 
 ## Otros medicamentos
 
 - **Glucagón.** Sube el azúcar en un bajón grave. Hay inyección y, en algunos países, aerosol nasal [13]. En Colombia encontramos registro solo del inyectable [7]. Pide que te lo formulen y que enseñen a tu familia.
-- **Dapagliflozina, empagliflozina y similares.** Bajan un poco la A1C, pero **duplican el riesgo de cetoacidosis** en la tipo 1 [14]. No los tomes porque a un familiar con tipo 2 le sirvieron.
+- **Dapagliflozina, empagliflozina y similares.** Bajan un poco la A1C, pero **duplican el riesgo de cetoacidosis** en la tipo 1 [14]. La ficha europea de la dapagliflozina dice que no se use en la tipo 1 [15]. Con ellos la cetoacidosis puede aparecer aunque el azúcar no esté muy alta: si hay náuseas, vómito, dolor de barriga o respiración difícil, ve a urgencias [15].
 - **Semaglutida o liraglutida.** Pueden bajar peso y algo la A1C [14]. No reemplazan la insulina y su uso en la tipo 1 lo decide el especialista.
 - **Trasplante de páncreas o de islotes.** Para casos escogidos, como bajones graves repetidos que nada controla [9].
 
 ## Qué hacer si se te baja el azúcar
 
-Menos de 70 mg/dL es bajo [15]. Puedes temblar, sudar, tener hambre o ponerte irritable. Si estás despierto y puedes tragar [13]:
+Menos de 70 mg/dL es bajo [16]. Puedes temblar, sudar, tener hambre o ponerte irritable. Si estás despierto y puedes tragar [13]:
 
 1. Toma de 15 a 20 gramos de azúcar rápida: medio vaso de jugo o de gaseosa que no sea dietética.
 2. Espera 15 minutos y vuelve a medir.
@@ -120,7 +120,7 @@ El chocolate no sirve para empezar, porque su grasa retrasa el efecto. No conduz
 Todavía no hay forma de evitarla, pero esto cambió:
 
 - **Detección temprana.** La Asociación Americana de Diabetes recomienda ofrecer el examen de anticuerpos a familiares de personas con tipo 1 [2]. Saberlo antes evita llegar en cetoacidosis [4].
-- **Teplizumab.** En enero de 2026 se autorizó en Europa para personas desde los 8 años con enfermedad temprana y sin síntomas. En un estudio con 76 personas, la enfermedad tardó cerca de 50 meses en avanzar, frente a 25 con placebo [16]. No la cura ni sirve para quien ya usa insulina. En Colombia no apareció con registro [7].
+- **Teplizumab.** En enero de 2026 se autorizó en Europa para personas desde los 8 años con enfermedad temprana y sin síntomas. En un estudio con 76 personas, la enfermedad tardó cerca de 50 meses en avanzar, frente a 25 con placebo [17]. Puede causar una reacción inflamatoria grave, así que se aplica donde puedan tratarla [17]. No la cura ni sirve para quien ya usa insulina. En Colombia no apareció con registro [7].
 
 ## Vivir con diabetes tipo 1
 
@@ -134,8 +134,8 @@ Todavía no hay forma de evitarla, pero esto cambió:
 ## Conseguir el tratamiento en Colombia
 
 - Pide que la fórmula incluya todo: insulina de base, rápida, agujas, tirillas o sensor y glucagón.
-- Si algo te lo formulan por la plataforma MIPRES, basta una prescripción para las entregas sucesivas, sin repetir la autorización cada mes [17].
-- Si no te entregan completo, lo pendiente debe llegar en máximo 48 horas a tu casa o trabajo, si lo autorizas [18].
+- Si algo te lo formulan por la plataforma MIPRES, basta una prescripción para las entregas sucesivas, sin repetir la autorización cada mes [18].
+- Si no te entregan completo, lo pendiente debe llegar en máximo 48 horas a tu casa o trabajo, si lo autorizas [19].
 - **Quedarte sin insulina es una urgencia.** No esperes esas 48 horas: ve a urgencias.
 
 ## Lista para tu próxima cita
@@ -192,7 +192,8 @@ El riesgo es mayor que en otras familias, pero la mayoría no la desarrolla. Pre
 12. de Visser HS, Waraich S, Chhabra M, Yamamoto J, Zenlea I, Askin N, et al. Automated Insulin Delivery Systems and Glucose Management in Children and Adolescents With Type 1 Diabetes: A Systematic Review and Meta-Analysis. JAMA Pediatr. 2025;179(11):1162-1171. doi: [10.1001/jamapediatrics.2025.2740](https://doi.org/10.1001/jamapediatrics.2025.2740). PMID: [40920375](https://pubmed.ncbi.nlm.nih.gov/40920375/).
 13. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Concentración baja de glucosa en la sangre (hipoglucemia) [Internet]. Bethesda (MD): NIDDK; 2021 [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/diabetes/informacion-general/prevenir-problemas/hipoglucemia)
 14. Abdel-Rahman SM, Al-Shiab R, Shah E, Güldan M, Ak AB, Yilmaz ZY, et al. Efficacy and safety of GLP-1 receptor agonists and SGLT2 inhibitors as adjuncts to insulin in type 1 diabetes: Systematic review and meta-analysis. Diabetes Obes Metab. 2026;28(4):3165-3181. doi: [10.1111/dom.70506](https://doi.org/10.1111/dom.70506). PMID: [41605813](https://pubmed.ncbi.nlm.nih.gov/41605813/).
-15. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Bajo nivel de azúcar en la sangre; [revisado el 25 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000386.htm)
-16. Agencia Europea de Medicamentos (EMA). Teizeild (teplizumab) [Internet]. Ámsterdam: EMA; 2026 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/teizeild)
-17. Colombia. Ministerio de Salud y Protección Social. Resolución 1816 de 2026, por la cual se actualizan los procedimientos de acceso, prescripción, suministro, verificación, control, pago y análisis de la información de tecnologías en salud y servicios complementarios no financiados con recursos de la UPC [Internet]. Bogotá: Minsalud; 6 ago 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%201816%20de%202026.pdf)
-18. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)
+15. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Forxiga (dapagliflozina) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/112795007/FT_112795007.html)
+16. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Bajo nivel de azúcar en la sangre; [revisado el 25 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000386.htm)
+17. Agencia Europea de Medicamentos (EMA). Teizeild (teplizumab) [Internet]. Ámsterdam: EMA; 2026 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/teizeild)
+18. Colombia. Ministerio de Salud y Protección Social. Resolución 1816 de 2026, por la cual se actualizan los procedimientos de acceso, prescripción, suministro, verificación, control, pago y análisis de la información de tecnologías en salud y servicios complementarios no financiados con recursos de la UPC [Internet]. Bogotá: Minsalud; 6 ago 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%201816%20de%202026.pdf)
+19. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)
