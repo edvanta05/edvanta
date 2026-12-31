@@ -235,7 +235,7 @@ export const BLOG_MEJORES_CURSOS = [
   post({
     slug: 'cursos-de-gestion-de-proyectos-con-certificado',
     title: 'Cursos de gestión de proyectos con certificado: Google, Microsoft y opciones gratis',
-    seoTitle: 'Cursos de gestión de proyectos con certificado',
+    seoTitle: 'Cursos de gestión de proyectos con certificado y gratis',
     description: 'Los certificados de gestión de proyectos de Google y Microsoft, Clinical Project Management y un curso gratis en Edutin, aplicados al sector farmacéutico.',
     readingTime: '7 min',
     image: '/img/publicos/profesionales.webp',

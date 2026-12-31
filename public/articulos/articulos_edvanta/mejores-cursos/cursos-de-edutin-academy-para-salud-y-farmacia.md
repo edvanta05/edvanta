@@ -15,11 +15,11 @@ La plataforma ofrece acceso gratuito a sus cursos y vende el certificado [1]. La
 
 ### Fíjate en las horas del certificado
 
-Las horas que declara el certificado suelen ser muchas más que las que sugiere el calendario. El curso de gestión de calidad, por ejemplo, propone seis semanas a una o dos horas semanales y certifica 120 [2]. No es un error tuyo de cuentas. Si una convocatoria pide una intensidad mínima, pregunta antes cómo la verifican.
+Las horas que declara el certificado suelen ser muchas más que las que sugiere el calendario. El curso de [gestión de calidad](/curso-de-gestion-de-calidad), por ejemplo, propone seis semanas a una o dos horas semanales y certifica 120. No es un error tuyo de cuentas. Si una convocatoria pide una intensidad mínima, pregunta antes cómo la verifican.
 
 ### ¿«Diplomado» significa título?
 
-No. En Colombia los cursos y diplomados cortos no conducen a título [3]. Un «Diplomado en Cuidados de Enfermería» de Edutin no habilita para ejercer enfermería, y conviene escribirlo en la hoja de vida como lo que es: un curso.
+No. En Colombia los cursos y diplomados cortos no conducen a título [2]. Un «Diplomado en Cuidados de Enfermería» de Edutin no habilita para ejercer enfermería, y conviene escribirlo en la hoja de vida como lo que es: un curso.
 
 ## Curso de gestión de calidad, ISO 9001 y auditoría
 
@@ -61,7 +61,7 @@ Para profundizar en medicamentos con casos clínicos, Edvanta tiene [Farmacotera
 - [Manejo de sustancias químicas peligrosas](/curso-de-manejo-de-sustancias-quimicas-peligrosas) y [Manejo de materiales peligrosos](/curso-de-manejo-de-materiales-peligrosos): para laboratorios, bodegas y plantas. En ambos aparece como docente Karla Hernández.
 - [Gestión ambiental](/curso-de-gestion-ambiental): 5 unidades sobre ISO 14001.
 
-Ninguno sustituye el curso virtual de 50 horas que el Decreto 1072 de 2015 exige a los responsables del Sistema de Gestión de la Seguridad y Salud en el Trabajo [4]. La guía de [cursos de SST](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) explica dónde se hace.
+Ninguno sustituye el curso virtual de 50 horas que el Decreto 1072 de 2015 exige a los responsables del Sistema de Gestión de la Seguridad y Salud en el Trabajo [3]. La guía de [cursos de SST](/articulos/cursos-de-seguridad-y-salud-en-el-trabajo-sst-gratis) explica dónde se hace.
 
 ## Datos, Excel e inteligencia artificial
 
@@ -69,7 +69,7 @@ Ninguno sustituye el curso virtual de 50 horas que el Decreto 1072 de 2015 exige
 
 Si el análisis de datos te engancha, continúa con [Análisis de datos](/curso-de-analisis-de-datos), [SQL Server](/curso-de-sql-server) o [Python](/curso-de-python). El programa [Analista de datos con Power BI](/curso-de-analista-de-datos-con-power-bi) es mucho más largo. También hay cursos de [IA para gestión documental](/curso-de-ia-para-gestion-documental) e [IA para análisis de datos](/curso-de-ia-para-analisis-de-datos).
 
-Antes de subir datos a una herramienta de IA, quita todo lo que identifique a un paciente. La Ley 1581 de 2012 considera sensibles los datos de salud [5].
+Antes de subir datos a una herramienta de IA, quita todo lo que identifique a un paciente. La Ley 1581 de 2012 considera sensibles los datos de salud [4].
 
 ## Idiomas
 
@@ -83,7 +83,7 @@ El [Inglés básico A1](/curso-de-ingles-basico-a1) tiene 6 unidades y 29 clases
 4. Produce algo con lo aprendido: un tablero, un procedimiento corregido, una lista de auditoría.
 5. Solo entonces decide si el certificado vale su precio para ti.
 
-Terminar no es lo usual. En un curso masivo sobre antibióticos para estudiantes de medicina, el 23 % de los participantes llegó al examen final [6]. Una fecha en el calendario ayuda más que otra inscripción.
+Terminar no es lo usual. En un curso masivo sobre antibióticos para estudiantes de medicina, el 23 % de los participantes llegó al examen final [5]. Una fecha en el calendario ayuda más que otra inscripción.
 
 > **Contenido editorial:** Edvanta no administra ni certifica los cursos de Edutin Academy. Las fichas pueden tener enlaces de afiliado, por los que Edvanta recibiría una comisión sin costo para ti. Confirma condiciones y precio del certificado en Edutin.
 
@@ -116,8 +116,7 @@ Escoge un solo curso de esta página y ponle fecha de cierre. Cuando lo termines
 ## Referencias
 
 1. Edutin Academy. Cursos en línea [Internet]. Edutin; [citado 31 dic 2026]. Disponible en: [edutin.com](https://edutin.com/)
-2. Edutin Academy. Curso de Gestión de Calidad [Internet]. Edutin; [citado 31 dic 2026]. Disponible en: [edutin.com](https://edutin.com/curso-de-gestion-de-calidad)
-3. Ministerio de Educación Nacional (Colombia). Diplomado en pedagogía para efectos del requisito de programa de pedagogía para profesionales no licenciados: concepto 2016-EE-024139 [Internet]. Bogotá: Mineducación; 2 mar 2016 [citado 31 dic 2026]. Disponible en: [mineducacion.gov.co](https://www.mineducacion.gov.co/1780/articles-357084_archivo_pdf_Consulta.pdf)
-4. Colombia. Presidencia de la República. Decreto 1072 de 2015, por medio del cual se expide el Decreto Único Reglamentario del Sector Trabajo [Internet]. Diario Oficial 49.523; 26 may 2015 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_1072_2015.htm)
-5. Colombia. Congreso de la República. Ley 1581 de 2012, por la cual se dictan disposiciones generales para la protección de datos personales [Internet]. Bogotá: Congreso de la República; 2012 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)
-6. Wiese-Posselt M, Saydan S, Lâm TT, Rörig A, Bergmann C, Becker F, et al. Development and evaluation of a massive open online course (MOOC) to teach medical students the prudent use of antibiotics. Antimicrob Resist Infect Control. 2025;14(1):105. doi: [10.1186/s13756-025-01640-4](https://doi.org/10.1186/s13756-025-01640-4). PMID: [40983952](https://pubmed.ncbi.nlm.nih.gov/40983952/).
+2. Ministerio de Educación Nacional (Colombia). Diplomado en pedagogía para efectos del requisito de programa de pedagogía para profesionales no licenciados: concepto 2016-EE-024139 [Internet]. Bogotá: Mineducación; 2 mar 2016 [citado 31 dic 2026]. Disponible en: [mineducacion.gov.co](https://www.mineducacion.gov.co/1780/articles-357084_archivo_pdf_Consulta.pdf)
+3. Colombia. Presidencia de la República. Decreto 1072 de 2015, por medio del cual se expide el Decreto Único Reglamentario del Sector Trabajo [Internet]. Diario Oficial 49.523; 26 may 2015 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_1072_2015.htm)
+4. Colombia. Congreso de la República. Ley 1581 de 2012, por la cual se dictan disposiciones generales para la protección de datos personales [Internet]. Bogotá: Congreso de la República; 2012 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1581_2012.html)
+5. Wiese-Posselt M, Saydan S, Lâm TT, Rörig A, Bergmann C, Becker F, et al. Development and evaluation of a massive open online course (MOOC) to teach medical students the prudent use of antibiotics. Antimicrob Resist Infect Control. 2025;14(1):105. doi: [10.1186/s13756-025-01640-4](https://doi.org/10.1186/s13756-025-01640-4). PMID: [40983952](https://pubmed.ncbi.nlm.nih.gov/40983952/).

@@ -1,107 +1,131 @@
 # Cursos de hipertensión arterial para profesionales de la salud: farmacoterapia, riesgo cardiovascular y seguimiento
 
-La hipertensión arterial es el factor de riesgo cardiovascular más frecuente y, al mismo tiempo, uno de los peor controlados. La Organización Mundial de la Salud calculó 1.400 millones de personas con hipertensión en 2024, y solo algo más de una de cada cinco la tenía controlada. En Colombia, la Cuenta de Alto Costo reportó más de 6,7 millones de personas con hipertensión entre julio de 2024 y junio de 2025. Detrás de cada paciente no controlado suele haber un problema que el equipo de salud puede resolver: una técnica de medición deficiente, una combinación mal elegida, una interacción, un efecto adverso que nadie preguntó o un tratamiento que el paciente dejó porque no sentía nada.
-
-Por eso un buen curso de hipertensión no es un repaso de fisiología: es una actualización práctica para medir bien, elegir y ajustar el tratamiento según las guías vigentes y acompañar al paciente para que lo mantenga. Esta guía reúne los cursos disponibles en Edvanta y en su catálogo, para químicos farmacéuticos, regentes de farmacia, personal de enfermería, médicos generales y estudiantes.
+Si acompañas pacientes con hipertensión, el curso más directo es Farmacoterapia de la Hipertensión Arterial de Edvanta: 37 clases con casos, basadas en las guías de 2024 y 2025. Si primero necesitas repasar los medicamentos del corazón, empieza por Farmacología Cardiovascular.
 
 > **En resumen**
 >
-> - Para farmacoterapia de la hipertensión con casos: Farmacoterapia de la Hipertensión Arterial de Edvanta, con la primera unidad gratis y certificado en el curso completo.
-> - Para entender los mecanismos de los antihipertensivos y de los demás medicamentos del corazón: Farmacología Cardiovascular de Edvanta.
-> - Para complementar: los cursos de Electrocardiograma y de Farmacología cardiovascular de Edutin Academy, y Farmacoterapia de la Insuficiencia Cardíaca de Edvanta.
+> - Las guías europea y estadounidense más recientes no usan las mismas categorías. Un curso debe enseñarte ambas y cuál aplicar.
+> - El seguimiento a distancia hecho por farmacéuticos bajó la presión sistólica unos 7 mmHg más que la atención de comparación.
+> - Un brazalete pequeño en un brazo muy grande puede sumar casi 20 mmHg falsos.
+> - Los cursos de Edvanta son pagos, con la primera unidad gratis y certificado incluido.
 
-## Por qué actualizarse en hipertensión ahora
-Las guías cambiaron mucho en poco tiempo. La guía europea de 2024 (ESC) creó la categoría de «presión elevada» entre 120/70 y 139/89 mmHg, propuso una meta de presión sistólica de 120 a 129 mmHg en la mayoría de los pacientes tratados, siempre que la toleren, y recomendó empezar con combinaciones de dos fármacos en dosis bajas. La guía estadounidense de 2025 (ACC/AHA) mantuvo el diagnóstico desde 130/80 mmHg. Quien se formó con los criterios de hace diez años está usando metas y esquemas que ya no son los recomendados.
+## Por qué capacitarse en hipertensión
 
-El análisis de los diez cambios que más afectan la práctica del químico farmacéutico está en [Guías de hipertensión 2024 y 2025: qué cambia para el QF](/articulos/guias-de-hipertension-2024-2025-que-cambia).
+En el mundo hay 1.400 millones de adultos entre 30 y 79 años con hipertensión, y solo el 23 % la tiene controlada [1]. En Colombia se reportaron 6.703.467 casos entre julio de 2024 y junio de 2025 [2].
+
+La capacitación del equipo de farmacia tiene dónde notarse. En 13 ensayos con 3.969 personas, el seguimiento remoto por farmacéuticos redujo la presión sistólica 7,35 mmHg más que en el grupo de control, y funcionó mejor cuando los contactos estaban programados [3]. En personas con diabetes, 12 estudios encontraron una reducción parecida [4].
+
+### Qué cambió en las guías
+
+| | Guía europea 2024 (ESC) | Guía estadounidense 2025 (AHA/ACC) |
+|---|---|---|
+| Diagnóstico de hipertensión | Desde 140/90 mmHg | Desde 130/80 mmHg |
+| Categoría o herramienta nueva | «Presión elevada»: 120-139/70-89 mmHg | Cálculo de riesgo con la ecuación PREVENT |
+| Meta general del tratamiento | Sistólica de 120 a 129 mmHg, individualizada en fragilidad o desde los 85 años | Menos de 130/80 mmHg |
+| Fuente | [5,6] | [7,8] |
+
+Ninguna de estas cifras es una orden para un paciente concreto: la meta la define el médico tratante. El detalle, con diez cambios comentados, está en [Guías de hipertensión 2024 y 2025: qué cambia para el QF](/articulos/guias-de-hipertension-2024-2025-que-cambia).
+
+## Cursos de hipertensión comparados
+
+| Curso | Dónde | Contenido | Costo |
+|---|---|---|---|
+| [Farmacoterapia de la Hipertensión Arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial) | Edvanta | 6 unidades, 37 clases, 20 horas: metas, grupos, hipertensión resistente, adherencia y farmacovigilancia | COP 100.000 los primeros siete días; después, COP 143.000 |
+| [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular) | Edvanta | 5 unidades, 33 clases, 20 horas | Igual |
+| [Farmacoterapia de la Insuficiencia Cardíaca](/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca) | Edvanta | 6 unidades, 39 clases, 20 horas | Igual |
+| [Farmacología cardiovascular](/curso-de-farmacologia-cardiovascular-en-edutin) | Edutin | 3 unidades, 20 clases | Gratis; certificado de pago |
+| [Electrocardiograma](/curso-de-electrocardiograma) | Edutin | 6 unidades, 28 clases | Gratis; certificado de pago |
+| [Nutrición](/curso-de-nutricion) | Edutin | 5 unidades, 27 clases | Gratis; certificado de pago |
+
+En los tres de Edvanta la primera unidad es gratis. El certificado es de educación informal y se verifica con un código. Los datos de Edutin son los de su página el 31 de diciembre de 2026.
 
 ## Qué debe cubrir un curso de hipertensión útil
-Antes de inscribirte, revisa si el programa incluye estos temas. Son los que más se usan en la consulta, en el servicio farmacéutico y en el seguimiento ambulatorio:
 
-1. **Medición correcta:** técnica en consultorio, automedida en casa con protocolo de 3 a 7 días, monitoreo ambulatorio de 24 horas, hipertensión de bata blanca y enmascarada.
-2. **Clasificación y riesgo cardiovascular:** categorías actuales, daño de órgano blanco y cálculo del riesgo.
-3. **Los cuatro grupos de primera línea:** IECA, ARA-II, calcioantagonistas dihidropiridínicos y diuréticos tiazídicos o similares, con sus mecanismos, ventajas y precauciones.
-4. **Combinaciones:** por qué empezar con dos fármacos, cuáles combinar y cuáles no (por ejemplo, IECA con ARA-II).
-5. **Betabloqueadores:** en qué situaciones se prefieren, como angina, insuficiencia cardiaca o control de la frecuencia.
-6. **Hipertensión resistente:** cómo descartar pseudorresistencia, falta de adherencia y causas secundarias, y el lugar de la espironolactona.
-7. **Poblaciones especiales:** embarazo, adulto mayor frágil, enfermedad renal crónica y diabetes.
-8. **Urgencias y emergencias hipertensivas:** cuándo remitir y por qué no bajar la presión de golpe.
-9. **Seguimiento farmacoterapéutico y educación:** problemas relacionados con medicamentos, adherencia y comunicación con el paciente.
+1. **Medición:** en consultorio, en casa y ambulatoria de 24 horas; bata blanca e hipertensión enmascarada.
+2. **Riesgo cardiovascular** y daño de órganos.
+3. **Grupos principales:** IECA, ARA-II, calcioantagonistas y diuréticos tiazídicos, y el papel de los betabloqueadores.
+4. **Combinaciones:** cuáles tienen sentido y cuáles no.
+5. **Hipertensión resistente,** empezando por comprobar si la persona toma el tratamiento.
+6. **Situaciones especiales:** embarazo, fragilidad, enfermedad renal y diabetes.
+7. **Emergencia hipertensiva:** cuándo remitir de inmediato.
+8. **Seguimiento:** cómo detectar, comunicar y registrar problemas con los medicamentos.
 
-## Cursos recomendados
-| Curso | Plataforma | Enfoque | Costo |
-|---|---|---|---|
-| [Farmacoterapia de la Hipertensión Arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial) | Edvanta | Diagnóstico y metas, cada grupo de antihipertensivos, HTA resistente, poblaciones especiales, adherencia y farmacovigilancia; cada unidad cierra con un caso | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
-| [Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular) | Edvanta | Antihipertensivos, insuficiencia cardiaca, cardiopatía isquémica y antiarrítmicos, con el riesgo cardiovascular en Colombia | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
-| [Farmacoterapia de la Insuficiencia Cardíaca](/curso-de-farmacoterapia-de-la-insuficiencia-cardiaca) | Edvanta | El paso siguiente para quien atiende pacientes con hipertensión de larga evolución | Primera unidad gratis; curso completo con certificado: COP 100.000 en los primeros 7 días (lista: COP 143.000) |
-| [Farmacología cardiovascular](/curso-de-farmacologia-cardiovascular-en-edutin) | Edutin Academy | Repaso general de los medicamentos cardiovasculares | Sin costo; el certificado es de pago |
-| [Electrocardiograma](/curso-de-electrocardiograma) | Edutin Academy | Lectura básica del electrocardiograma, útil para reconocer la hipertrofia y las arritmias | Sin costo; el certificado es de pago |
-| [Nutrición](/curso-de-nutricion) | Edutin Academy | Bases de alimentación para orientar sobre sal, potasio y patrón DASH | Sin costo; el certificado es de pago |
+## Seis problemas que aprenderás a detectar
 
-Los cursos de Edvanta tienen unas 20 horas cada uno, nivel intermedio, y se toman a tu ritmo en el aula virtual, con quices, actividades y foros. Los de Edutin Academy se toman en su plataforma; Edvanta los selecciona para su catálogo y te lleva hasta allí.
+**Presión mal medida.** En un ensayo con 195 adultos, usar el brazalete corriente en quienes necesitaban uno extragrande elevó la lectura sistólica 19,5 mmHg en promedio [9]. Antes de hablar de tratamiento, mira el brazo y el brazalete.
 
-## Qué ruta seguir según tu rol
-**Químico farmacéutico en servicio farmacéutico, IPS o programa de riesgo cardiovascular**
-Empieza por Farmacoterapia de la Hipertensión Arterial y sigue con Farmacoterapia de la Insuficiencia Cardíaca. Para el componente de intervención, el artículo [Hipertensión arterial: intervención farmacéutica](/articulos/hipertension-arterial-intervencion-farmaceutica) y las [estrategias farmacéuticas en hipertensión arterial](/articulos/estrategias-farmaceuticas-hipertension-arterial) te dan el marco para documentar y proponer cambios al médico tratante.
+**Doble bloqueo.** Combinar un IECA con un ARA-II aumenta el riesgo de hipotensión, potasio alto y daño renal, y no se recomienda de rutina [10]. Puede aparecer cuando formulan dos médicos que no se comunican.
 
-**Médico general o personal de enfermería en atención primaria**
-Farmacoterapia de la Hipertensión Arterial para la selección y ajuste del tratamiento, y Electrocardiograma para reforzar la evaluación del daño de órgano blanco.
+**La triple combinación.** Diurético, más IECA o ARA-II, más antiinflamatorio: se asocia con el doble de probabilidad de lesión renal aguda, aunque la certeza de la evidencia es baja [11]. Pregunta siempre por los analgésicos que la persona compra sin fórmula.
 
-**Regente de farmacia o auxiliar de droguería**
-Farmacología cardiovascular para reconocer los grupos de medicamentos, y Nutrición para orientar sobre la sal y la alimentación. En el mostrador tu papel es enseñar a medir, detectar duplicaciones y remitir; los cambios de tratamiento corresponden al médico.
+**Potasio escondido.** Los sustitutos de la sal con potasio no se recomiendan junto con losartán [10]. Pregunta por ellos con nombre propio, porque es fácil no pensar en la sal como parte del tratamiento.
 
-**Estudiante de Química Farmacéutica, Medicina o Enfermería**
-Farmacología Cardiovascular primero, para tener claros los mecanismos, y Farmacoterapia de la Hipertensión Arterial cuando llegues a las prácticas clínicas.
+**Embarazo posible.** El losartán está contraindicado en el segundo y el tercer trimestre y no debe iniciarse durante el embarazo [10]. Quien lo toma y planea un embarazo, o ya lo tiene, necesita hablar con su médico cuanto antes.
 
-## Errores frecuentes que un buen curso te enseña a detectar
-- **Presión mal medida:** brazalete pequeño, paciente que habla o que acaba de llegar caminando. Un número falso puede llevar a subir dosis sin necesidad.
-- **Duplicaciones:** el paciente toma losartán con hidroclorotiazida en una sola tableta y, además, losartán solo de otra fórmula.
-- **Doble bloqueo del sistema renina-angiotensina:** IECA y ARA-II formulados al mismo tiempo por prescriptores distintos.
-- **Antiinflamatorios de uso crónico:** suben la presión, reducen el efecto de los antihipertensivos y, con IECA o ARA-II y diuréticos, aumentan el riesgo de daño renal.
-- **Potasio olvidado:** sustitutos de sal con potasio en pacientes con IECA, ARA-II o espironolactona.
-- **Abandono silencioso:** el paciente suspendió porque «ya estaba bien» o por la tos o la hinchazón de los tobillos, y nadie le preguntó.
-- **Embarazo no planeado** en una paciente que toma un IECA o un ARA-II.
+**Demasiadas tabletas.** Reunir los principios activos en una sola tableta mejoró la adherencia y la persistencia frente a tomarlos por separado [12]. Es una sugerencia que puedes llevarle al médico.
 
-Para clasificar y documentar estos hallazgos, la guía de [clasificación de PRM y RNM con ejemplos clínicos](/articulos/clasificacion-prm-rnm-ejemplos-clinicos) te da el lenguaje común con el equipo.
+Para escribir estos hallazgos con un lenguaje que el equipo reconozca, usa la [clasificación de PRM y RNM](/articulos/clasificacion-prm-rnm-ejemplos-clinicos).
 
-## Material para tus pacientes
-Si educas pacientes con hipertensión, Edvanta tiene una serie de artículos en lenguaje sencillo que puedes recomendar o usar como apoyo en la consulta:
-- [Presión alta: valores, síntomas, causas y cómo bajarla](/articulos/presion-alta-sintomas-y-como-bajarla)
+### Caso de práctica (ficticio)
+
+Doña Marta, de 68 años, reclama enalapril, hidroclorotiazida y losartán, formulados por dos médicos. Compra naproxeno para la rodilla. Su presión en la droguería es de 152/86 mmHg con un brazalete que apenas cierra. ¿Cuántos problemas ves? Hay cuatro: doble bloqueo, triple combinación, automedicación y una medición poco fiable. Tu tarea es medir bien, no retirarle ninguna fórmula por tu cuenta, desaconsejar la venta del naproxeno y llamar hoy al médico tratante.
+
+## ¿Qué curso te conviene según tu trabajo?
+
+- **Químico farmacéutico:** Farmacoterapia de la Hipertensión Arterial y después Insuficiencia Cardíaca. Acompáñalos con [intervención farmacéutica](/articulos/hipertension-arterial-intervencion-farmaceutica) y [estrategias farmacéuticas](/articulos/estrategias-farmaceuticas-hipertension-arterial).
+- **Medicina general y enfermería:** el mismo curso de farmacoterapia, y Electrocardiograma.
+- **Regente o auxiliar de droguería:** Farmacología cardiovascular de Edutin para reconocer los grupos. Tu papel es medir bien, detectar duplicidades y remitir.
+- **Estudiante:** Farmacología Cardiovascular primero.
+
+## Material para entregar a tus pacientes
+
+Estos artículos de Edvanta están escritos en lenguaje sencillo:
+
+- [Presión alta: valores, síntomas y causas](/articulos/presion-alta-sintomas-y-como-bajarla)
 - [Presión arterial normal por edad](/articulos/presion-arterial-normal-por-edad)
-- [Cómo tomar la presión arterial en casa](/articulos/como-tomar-la-presion-arterial-en-casa)
-- [Alimentos para bajar la presión alta](/articulos/alimentos-para-bajar-la-presion-alta)
+- [Cómo tomar la presión en casa](/articulos/como-tomar-la-presion-arterial-en-casa)
+- [Alimentos para bajar la presión](/articulos/alimentos-para-bajar-la-presion-alta)
 - [Medicamentos para la presión alta](/articulos/medicamentos-para-la-presion-alta)
 - [Crisis hipertensiva: qué hacer](/articulos/crisis-hipertensiva-que-hacer)
 - [Presión alta en el embarazo](/articulos/presion-alta-en-el-embarazo)
-
-## Cómo sacarle provecho al curso
-1. **Revisa la fórmula de tres pacientes reales (con los datos anonimizados)** mientras avanzas: grupo de cada antihipertensivo, dosis, combinaciones e interacciones.
-2. **Practica la técnica de medición** hasta poder enseñarla en dos minutos, con el protocolo de automedida en casa.
-3. **Prepara tu tabla de bolsillo:** meta de presión, primera línea, combinaciones recomendadas, contraindicaciones y exámenes de control.
-4. **Compara con la guía que usa tu institución:** si tu servicio sigue la guía europea, la estadounidense o una guía nacional, ten claras las diferencias en umbrales y metas.
 
 ## Preguntas frecuentes
 
 ### ¿Hay cursos de hipertensión gratis para profesionales de la salud?
 
-Sí. Farmacoterapia de la Hipertensión Arterial y Farmacología Cardiovascular de Edvanta son gratuitos, con certificado verificable opcional de COP 100.000 cada uno en tus primeros 7 días (lista: COP 143.000). Los cursos de Edutin Academy del catálogo se toman sin costo y su certificado es de pago.
+Los de Edutin se estudian sin pagar y cobran el certificado. En Edvanta la primera unidad es gratis y el curso completo es pago.
 
-### ¿Qué curso de hipertensión sirve para un químico farmacéutico?
+### ¿Los cursos incluyen las guías de 2024 y 2025?
 
-Farmacoterapia de la Hipertensión Arterial de Edvanta, porque trabaja la selección y combinación de antihipertensivos, el seguimiento y los problemas relacionados con medicamentos con casos clínicos.
+Farmacoterapia de la Hipertensión Arterial de Edvanta trabaja con la guía europea de 2024 y la estadounidense de 2025. En otras plataformas, busca el año en el temario.
 
-### ¿Los cursos incluyen las guías de hipertensión 2024 y 2025?
+### ¿Un curso me permite formular antihipertensivos?
 
-Farmacoterapia de la Hipertensión Arterial de Edvanta está verificado con la guía europea ESC 2024 y la guía estadounidense AHA/ACC 2025, además de documentos colombianos como los datos de la Cuenta de Alto Costo. En los cursos de otras plataformas, revisa el temario antes de inscribirte. Como complemento, el artículo de Edvanta sobre las guías de 2024 y 2025 resume los cambios que más afectan la práctica.
+No. Te da argumentos para proponerle un cambio al médico. Tus funciones legales siguen siendo las mismas.
 
-### ¿Un curso de hipertensión me permite formular antihipertensivos?
+### ¿Cuánto dura el curso de hipertensión de Edvanta?
 
-No. La educación continua actualiza tus conocimientos, pero no cambia las competencias legales de tu profesión. Lo que sí te da son herramientas para proponer ajustes al médico tratante con argumentos.
-
-### ¿Cuánto dura el curso de Farmacoterapia de la Hipertensión Arterial?
-
-Unas 20 horas, de nivel intermedio, y cada persona avanza a su ritmo en el aula virtual de Edvanta.
+Son 37 clases y certifica 20 horas. Avanzas a tu ritmo.
 
 ### ¿Sirve el curso de electrocardiograma si trabajo en farmacia?
 
-Sí, como complemento. Te ayuda a entender los hallazgos que aparecen en las historias clínicas, como la hipertrofia ventricular izquierda o la fibrilación auricular, y a conversar mejor con el equipo médico.
+Sirve para entender lo que lees en una historia clínica. No te habilita para interpretar un trazado ni para decidir a partir de él.
+
+## Siguiente paso
+
+Mañana revisa los brazaletes de tu servicio: cuántos tamaños hay y cuándo se calibró el equipo. No cuesta nada, toma diez minutos y te dirá si puedes confiar en las mediciones.
+
+## Referencias
+
+1. Organización Mundial de la Salud. Hipertensión [Internet]. Ginebra: OMS; 25 sep 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/hypertension)
+2. Cuenta de Alto Costo. Día mundial de la hipertensión 2026 [Internet]. Bogotá: CAC; 17 may 2026 [citado 31 dic 2026]. Disponible en: [cuentadealtocosto.org](https://cuentadealtocosto.org/noticias/dia-mundial-de-la-hipertension-2026/)
+3. Matsumoto N, Nakai T, Sakakibara M, Aimiya Y, Sugiura S, Lee JK, et al. Remote follow-up by pharmacists for blood pressure control in patients with hypertension: a systematic review and a meta-analysis of randomized controlled trials. Sci Rep. 2024;14(1):2535. doi: [10.1038/s41598-024-52894-8](https://doi.org/10.1038/s41598-024-52894-8). PMID: [38291114](https://pubmed.ncbi.nlm.nih.gov/38291114/).
+4. Gastens V, Tancredi S, Bonnan D, Kiszio B, Del Giovane C, Tsuyuki RT, et al. Pharmacist interventions to improve hypertension management among patients with diabetes: a systematic review and meta-analysis of randomized controlled trials. BMC Health Serv Res. 2025;25(1):1268. doi: [10.1186/s12913-025-13461-7](https://doi.org/10.1186/s12913-025-13461-7). PMID: [41034884](https://pubmed.ncbi.nlm.nih.gov/41034884/).
+5. McEvoy JW, McCarthy CP, Bruno RM, Brouwers S, Canavan MD, Ceconi C, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912-4018. doi: [10.1093/eurheartj/ehae178](https://doi.org/10.1093/eurheartj/ehae178). PMID: [39210715](https://pubmed.ncbi.nlm.nih.gov/39210715/).
+6. Schmieder RS, Schunkert H. \[Elevated blood pressure and hypertension : Focus of the 2024 ESC guidelines on risk reduction\]. Herz. 2025;50(1):17-24. doi: [10.1007/s00059-024-05285-8](https://doi.org/10.1007/s00059-024-05285-8). PMID: [39589443](https://pubmed.ncbi.nlm.nih.gov/39589443/).
+7. Jones DW, Ferdinand KC, Taler SJ, Johnson HM, Shimbo D, Abdalla M, et al. 2025 AHA/ACC/AANP/AAPA/ABC/ACCP/ACPM/AGS/AMA/ASPC/NMA/PCNA/SGIM Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. 2025;152(11):e114-e218. doi: [10.1161/CIR.0000000000001356](https://doi.org/10.1161/CIR.0000000000001356). PMID: [40811497](https://pubmed.ncbi.nlm.nih.gov/40811497/).
+8. American College of Cardiology. New in clinical guidance: high blood pressure focus of new ACC/AHA guideline [Internet]. Washington (DC): ACC; 1 oct 2025 [citado 31 dic 2026]. Disponible en: [acc.org](https://www.acc.org/latest-in-cardiology/articles/2025/10/01/01/new-in-clinical-guidance-hbp)
+9. Ishigami J, Charleston J, Miller ER 3rd, Matsushita K, Appel LJ, Brady TM. Effects of Cuff Size on the Accuracy of Blood Pressure Readings: The Cuff(SZ) Randomized Crossover Trial. JAMA Intern Med. 2023;183(10):1061-1068. doi: [10.1001/jamainternmed.2023.3264](https://doi.org/10.1001/jamainternmed.2023.3264). PMID: [37548984](https://pubmed.ncbi.nlm.nih.gov/37548984/).
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cozaar 50 mg comprimidos recubiertos con película (losartán) [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60913/FT_60913.html)
+11. Calvo DM, Saiz LC, Leache L, Celaya MC, Gutiérrez-Valencia M. Acute kidney injury and morbi-mortality associated with "triple whammy" combination: Systematic review and meta-analysis. Br J Clin Pharmacol. 2025;91(11):3031-3041. doi: [10.1002/bcp.70263](https://doi.org/10.1002/bcp.70263). PMID: [40876867](https://pubmed.ncbi.nlm.nih.gov/40876867/).
+12. Kengne AP, Brière JB, Le Nouveau P, Kodjamanova P, Atanasov P, Kochoedo M, et al. Impact of single-pill combinations versus free-equivalent combinations on adherence and persistence in patients with hypertension and dyslipidemia: a systematic literature review and meta-analysis. Expert Rev Pharmacoecon Outcomes Res. 2024;24(7):817-827. doi: [10.1080/14737167.2023.2293199](https://doi.org/10.1080/14737167.2023.2293199). PMID: [38088763](https://pubmed.ncbi.nlm.nih.gov/38088763/).

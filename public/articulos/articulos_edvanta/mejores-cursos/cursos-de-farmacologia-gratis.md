@@ -60,17 +60,17 @@ La farmacología explica cómo actúa un medicamento. La farmacoterapia pregunta
 
 Consultamos cada página el 31 de diciembre de 2026. Tres detalles que conviene saber antes de inscribirte:
 
-- El curso de Farmacología clínica de Edutin lo dicta Karla Hernández, química farmacéutica. Recorre antimicrobianos, antivirales, antiparasitarios, cardiovascular y psicofármacos con casos clínicos [1].
+- El curso de Farmacología clínica de Edutin lo dicta Karla Hernández, química farmacéutica. Recorre antimicrobianos, antivirales, antiparasitarios, cardiovascular y psicofármacos con casos clínicos.
 - *Pharmacokinetics*, de Novartis, está pensado para quien investiga moléculas nuevas. Si ajustas dosis en un hospital, te sirve más el de Taipei.
-- *Medication Prescribing* no es un curso general de prescripción: se dedica a personas mayores. Es buena compañía para los criterios de Beers, cuya última actualización salió en 2023 [2].
+- *Medication Prescribing* no es un curso general de prescripción: se dedica a personas mayores. Es buena compañía para los criterios de Beers, cuya última actualización salió en 2023 [1].
 
 ## Cómo estudiar farmacología para que no se olvide
 
-**Hazte preguntas antes de volver a leer.** En una revisión de 19 estudios con profesiones de la salud, intentar recordar superó a estudiar el mismo material en 21 de 23 medidas de retención [3].
+**Hazte preguntas antes de volver a leer.** En una revisión de 19 estudios con profesiones de la salud, intentar recordar superó a estudiar el mismo material en 21 de 23 medidas de retención [2].
 
-**Reparte el repaso.** En educación digital, los contenidos espaciados dieron más conocimiento que los concentrados en una sola tanda [4]. Un esquema sencillo: el mismo día, a los tres días, a la semana y al mes. Aquí explicamos la [repetición espaciada](/articulos/repeticion-espaciada-memoria-largo-plazo) paso a paso.
+**Reparte el repaso.** En educación digital, los contenidos espaciados dieron más conocimiento que los concentrados en una sola tanda [3]. Un esquema sencillo: el mismo día, a los tres días, a la semana y al mes. Aquí explicamos la [repetición espaciada](/articulos/repeticion-espaciada-memoria-largo-plazo) paso a paso.
 
-**No le pidas milagros a las tarjetas.** En dos facultades de medicina, los estudiantes valoraron bien las tarjetas digitales de farmacología, pero sus notas no fueron mejores que las de quienes no las usaron [5,6]. Son un medio; lo que cuenta es el esfuerzo de recordar y de explicar.
+**No le pidas milagros a las tarjetas.** En dos facultades de medicina, los estudiantes valoraron bien las tarjetas digitales de farmacología, pero sus notas no fueron mejores que las de quienes no las usaron [4,5]. Son un medio; lo que cuenta es el esfuerzo de recordar y de explicar.
 
 **Trabaja por grupos.** Arma una ficha por familia con cinco renglones: mecanismo, usos, efectos adversos frecuentes y graves, interacciones y quién no debería recibirla. Después compara dos miembros del mismo grupo y escribe en qué se diferencian.
 
@@ -81,7 +81,7 @@ Caso ficticio: una mujer de 72 años con enfermedad renal crónica toma un inhib
 ## Errores que hacen perder tiempo
 
 - **Aprender marcas.** Cambian entre países. El principio activo y el grupo no.
-- **Confiar en un solo verificador de interacciones.** En un estudio con 720 prescripciones de farmacia comunitaria, un programa señaló interacciones potenciales en 17,4 % y otro en 31,9 % [7]. Saber farmacología es lo que te permite decidir cuál alerta importa. La guía de [interacciones medicamentosas](/articulos/interacciones-medicamentosas-deteccion-manejo) enseña a priorizarlas.
+- **Confiar en un solo verificador de interacciones.** En un estudio con 720 prescripciones de farmacia comunitaria, un programa señaló interacciones potenciales en 17,4 % y otro en 31,9 % [6]. Saber farmacología es lo que te permite decidir cuál alerta importa. La guía de [interacciones medicamentosas](/articulos/interacciones-medicamentosas-deteccion-manejo) enseña a priorizarlas.
 - **Dejar para el final el embarazo, los niños, los adultos mayores y la falla renal o hepática.** Ahí cambian la elección y la dosis.
 - **Quedarse con la clase.** Para una decisión real, abre la ficha técnica aprobada y la guía vigente.
 
@@ -107,7 +107,7 @@ Los de Edvanta incluyen certificado de aprobación con el curso pago. En Edutin 
 
 ### ¿Sirve un curso online o necesito clases presenciales?
 
-Para conocimientos, sirve. Una revisión Cochrane encontró poca o ninguna diferencia entre la educación en línea y la tradicional en profesionales de la salud, con certeza baja [8]. Para habilidades prácticas necesitas entrenamiento con supervisión.
+Para conocimientos, sirve. Una revisión Cochrane encontró poca o ninguna diferencia entre la educación en línea y la tradicional en profesionales de la salud, con certeza baja [7]. Para habilidades prácticas necesitas entrenamiento con supervisión.
 
 ### ¿Cuál es la diferencia entre farmacología y farmacoterapia?
 
@@ -123,11 +123,10 @@ Escribe los cinco medicamentos que más dispensaste o revisaste esta semana. Si 
 
 ## Referencias
 
-1. Edutin Academy. Curso de Farmacología Clínica [Internet]. Edutin; [citado 31 dic 2026]. Disponible en: [edutin.com](https://edutin.com/curso-de-farmacologia-clinica)
-2. By the 2023 American Geriatrics Society Beers Criteria® Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71(7):2052-2081. doi: [10.1111/jgs.18372](https://doi.org/10.1111/jgs.18372). PMID: [37139824](https://pubmed.ncbi.nlm.nih.gov/37139824/).
-3. Green ML, Moeller JJ, Spak JM. Test-enhanced learning in health professions education: A systematic review: BEME Guide No. 48. Med Teach. 2018;40(4):337-350. doi: [10.1080/0142159X.2018.1430354](https://doi.org/10.1080/0142159X.2018.1430354). PMID: [29390949](https://pubmed.ncbi.nlm.nih.gov/29390949/).
-4. Martinengo L, Ng MSP, Ng TR, Ang YI, Jabir AI, Kyaw BM, et al. Spaced Digital Education for Health Professionals: Systematic Review and Meta-Analysis. J Med Internet Res. 2024;26:e57760. doi: [10.2196/57760](https://doi.org/10.2196/57760). PMID: [39388234](https://pubmed.ncbi.nlm.nih.gov/39388234/).
-5. Magro J, Oh SY, Košćica N, Poles M. Anki flashcards: Spaced repetition learning in the undergraduate medical pharmacology curriculum. Clin Teach. 2024;21(6):e13798. doi: [10.1111/tct.13798](https://doi.org/10.1111/tct.13798). PMID: [39155059](https://pubmed.ncbi.nlm.nih.gov/39155059/).
-6. Harder F, Barth H, Hafner S. Institute-created electronic flashcards, associated development effort, and exam performance in pharmacology education in human medicine. Naunyn Schmiedebergs Arch Pharmacol. 2026. doi: [10.1007/s00210-026-05954-x](https://doi.org/10.1007/s00210-026-05954-x). PMID: [42820988](https://pubmed.ncbi.nlm.nih.gov/42820988/).
-7. Abbas A, Al-Shaibi S, Sankaralingam S, Awaisu A, Kattezhathu VS, Wongwiwatthananukit S, et al. Determination of potential drug-drug interactions in prescription orders dispensed in a community pharmacy setting using Micromedex(®) and Lexicomp(®): a retrospective observational study. Int J Clin Pharm. 2022;44(2):348-356. doi: [10.1007/s11096-021-01346-8](https://doi.org/10.1007/s11096-021-01346-8). PMID: [34811600](https://pubmed.ncbi.nlm.nih.gov/34811600/).
-8. Vaona A, Banzi R, Kwag KH, Rigon G, Cereda D, Pecoraro V, et al. E-learning for health professionals. Cochrane Database Syst Rev. 2018;1(1):CD011736. doi: [10.1002/14651858.CD011736.pub2](https://doi.org/10.1002/14651858.CD011736.pub2). PMID: [29355907](https://pubmed.ncbi.nlm.nih.gov/29355907/).
+1. By the 2023 American Geriatrics Society Beers Criteria® Update Expert Panel. American Geriatrics Society 2023 updated AGS Beers Criteria® for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71(7):2052-2081. doi: [10.1111/jgs.18372](https://doi.org/10.1111/jgs.18372). PMID: [37139824](https://pubmed.ncbi.nlm.nih.gov/37139824/).
+2. Green ML, Moeller JJ, Spak JM. Test-enhanced learning in health professions education: A systematic review: BEME Guide No. 48. Med Teach. 2018;40(4):337-350. doi: [10.1080/0142159X.2018.1430354](https://doi.org/10.1080/0142159X.2018.1430354). PMID: [29390949](https://pubmed.ncbi.nlm.nih.gov/29390949/).
+3. Martinengo L, Ng MSP, Ng TR, Ang YI, Jabir AI, Kyaw BM, et al. Spaced Digital Education for Health Professionals: Systematic Review and Meta-Analysis. J Med Internet Res. 2024;26:e57760. doi: [10.2196/57760](https://doi.org/10.2196/57760). PMID: [39388234](https://pubmed.ncbi.nlm.nih.gov/39388234/).
+4. Magro J, Oh SY, Košćica N, Poles M. Anki flashcards: Spaced repetition learning in the undergraduate medical pharmacology curriculum. Clin Teach. 2024;21(6):e13798. doi: [10.1111/tct.13798](https://doi.org/10.1111/tct.13798). PMID: [39155059](https://pubmed.ncbi.nlm.nih.gov/39155059/).
+5. Harder F, Barth H, Hafner S. Institute-created electronic flashcards, associated development effort, and exam performance in pharmacology education in human medicine. Naunyn Schmiedebergs Arch Pharmacol. 2026. doi: [10.1007/s00210-026-05954-x](https://doi.org/10.1007/s00210-026-05954-x). PMID: [42820988](https://pubmed.ncbi.nlm.nih.gov/42820988/).
+6. Abbas A, Al-Shaibi S, Sankaralingam S, Awaisu A, Kattezhathu VS, Wongwiwatthananukit S, et al. Determination of potential drug-drug interactions in prescription orders dispensed in a community pharmacy setting using Micromedex(®) and Lexicomp(®): a retrospective observational study. Int J Clin Pharm. 2022;44(2):348-356. doi: [10.1007/s11096-021-01346-8](https://doi.org/10.1007/s11096-021-01346-8). PMID: [34811600](https://pubmed.ncbi.nlm.nih.gov/34811600/).
+7. Vaona A, Banzi R, Kwag KH, Rigon G, Cereda D, Pecoraro V, et al. E-learning for health professionals. Cochrane Database Syst Rev. 2018;1(1):CD011736. doi: [10.1002/14651858.CD011736.pub2](https://doi.org/10.1002/14651858.CD011736.pub2). PMID: [29355907](https://pubmed.ncbi.nlm.nih.gov/29355907/).

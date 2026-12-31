@@ -32,7 +32,7 @@ No es un problema solo nuestro. En una encuesta a 908 investigadores de varios p
 
 ## Curso de inglés básico y otros idiomas en Edutin
 
-El [Inglés Básico A1](/curso-de-ingles-basico-a1) de Edutin se organiza en 6 unidades y 29 clases, con un ritmo sugerido de seis semanas a una o dos horas semanales. Estudiar no cuesta; el certificado sí, y declara 180 horas [4]. Es el punto de partida si llevas años sin tocar el idioma.
+El [Inglés Básico A1](/curso-de-ingles-basico-a1) de Edutin se organiza en 6 unidades y 29 clases, con un ritmo sugerido de seis semanas a una o dos horas semanales. Estudiar no cuesta; el certificado sí, y declara 180 horas. Es el punto de partida si llevas años sin tocar el idioma.
 
 Al revisar los demás enlaces el 31 de diciembre de 2026, encontramos que abren estos cursos:
 
@@ -58,7 +58,7 @@ Cuando ya entiendes textos sencillos, estudiar tu propia materia en inglés resu
 | [Pharmacy Medication and Safety](/curso-de-pharmacy-medication-and-safety) | MedCerts | Intermedio, 3 módulos | Seguridad de medicamentos | [Ver en Coursera](https://imp.i384100.net/QYedkA) |
 | [The Social Dimensions of Antimicrobial Resistance](/curso-de-the-social-dimensions-of-antimicrobial-resistance) | Universidad de Ámsterdam | Intermedio, 4 módulos | Salud pública y comunidad | [Ver en Coursera](https://imp.i384100.net/enBZmj) |
 
-El nivel se refiere a farmacia, no al idioma. Coursera puede mostrar traducción automática al español; para practicar, desactívala y deja los subtítulos en inglés. En un experimento con 64 universitarios que aprendían inglés, los grupos que vieron el video con subtítulos en ese mismo idioma comprendieron más que quienes lo vieron sin texto [5].
+El nivel se refiere a farmacia, no al idioma. Coursera puede mostrar traducción automática al español; para practicar, desactívala y deja los subtítulos en inglés. En un experimento con 64 universitarios que aprendían inglés, los grupos que vieron el video con subtítulos en ese mismo idioma comprendieron más que quienes lo vieron sin texto [4].
 
 ## Vocabulario técnico para empezar
 
@@ -81,15 +81,15 @@ En español puedes repasar los conceptos detrás de esas siglas en las guías so
 
 ## Una rutina de 20 minutos que sí se sostiene
 
-1. **Cinco minutos de recuerdo.** Tapa la columna en inglés e intenta decir cada término antes de mirarlo. En un experimento de aprendizaje de vocabulario, intentar producir la palabra de memoria dio mejores resultados que oírla y repetirla, sin dañar la pronunciación [6].
-2. **Diez minutos de lectura.** Una alerta de seguridad de la FDA es ideal: es breve, trata de medicamentos y la agencia ofrece la sección también en español para comprobar lo que entendiste [7].
+1. **Cinco minutos de recuerdo.** Tapa la columna en inglés e intenta decir cada término antes de mirarlo. En un experimento de aprendizaje de vocabulario, intentar producir la palabra de memoria dio mejores resultados que oírla y repetirla, sin dañar la pronunciación [5].
+2. **Diez minutos de lectura.** Una alerta de seguridad de la FDA es ideal: es breve, trata de medicamentos y la agencia ofrece la sección también en español para comprobar lo que entendiste [6].
 3. **Cinco minutos hablando.** Explica en voz alta un procedimiento que conozcas bien: cómo recibes un pedido, cómo verificas una fórmula. Grábate una vez por semana.
 
 Las [noticias regulatorias de Edvanta](/noticias) enlazan la fuente original, otra forma de encontrar lecturas cortas de tu área.
 
 ## Cómo demostrar tu nivel
 
-Un certificado de curso prueba que estudiaste. Un examen estandarizado prueba el nivel al que llegaste. En Colombia, el Decreto 1075 de 2015 toma el Marco Común Europeo como referencia para los programas de idiomas de la educación para el trabajo y le asigna al Ministerio de Educación publicar la lista de exámenes que certifican el dominio [8].
+Un certificado de curso prueba que estudiaste. Un examen estandarizado prueba el nivel al que llegaste. En Colombia, el Decreto 1075 de 2015 toma el Marco Común Europeo como referencia para los programas de idiomas de la educación para el trabajo y le asigna al Ministerio de Educación publicar la lista de exámenes que certifican el dominio [7].
 
 Antes de pagar uno, confirma cuál acepta la empresa o la universidad y cuánto tiempo lo considera vigente. En la hoja de vida escribe el nivel, el examen y la fecha: «Inglés B2, examen X, 2026». «Inglés intermedio» no le dice nada a quien contrata.
 
@@ -126,8 +126,7 @@ Busca una alerta de la FDA de este año, léela sin ayuda y subraya lo que no en
 1. Consejo de Europa. Marco común europeo de referencia para las lenguas: cuadro 1, niveles comunes de referencia, escala global [Internet]. Madrid: Instituto Cervantes, Centro Virtual Cervantes; 2002 [citado 31 dic 2026]. Disponible en: [cvc.cervantes.es](https://cvc.cervantes.es/ensenanza/biblioteca_ele/marco/cap_03_01.htm)
 2. Ramírez-Castañeda V. Disadvantages in preparing and publishing scientific papers caused by the dominance of the English language in science: The case of Colombian researchers in biological sciences. PLoS One. 2020;15(9):e0238372. doi: [10.1371/journal.pone.0238372](https://doi.org/10.1371/journal.pone.0238372). PMID: [32936821](https://pubmed.ncbi.nlm.nih.gov/32936821/).
 3. Amano T, Ramírez-Castañeda V, Berdejo-Espinola V, Borokini I, Chowdhury S, Golivets M, et al. The manifold costs of being a non-native English speaker in science. PLoS Biol. 2023;21(7):e3002184. doi: [10.1371/journal.pbio.3002184](https://doi.org/10.1371/journal.pbio.3002184). PMID: [37463136](https://pubmed.ncbi.nlm.nih.gov/37463136/).
-4. Edutin Academy. Curso de Inglés Básico A1 [Internet]. Edutin; [citado 31 dic 2026]. Disponible en: [edutin.com](https://edutin.com/curso-de-ingles-basico-a1)
-5. Almusharraf A, Mahdi HS, Al-Nofaie H, Ghobain E, Aljasser A. Video Captioning and Subtitles in Second Language Listening Comprehension: Fast-Paced Versus Slow-Paced Speakers. J Psycholinguist Res. 2024;53(2):29. doi: [10.1007/s10936-024-10070-z](https://doi.org/10.1007/s10936-024-10070-z). PMID: [38488939](https://pubmed.ncbi.nlm.nih.gov/38488939/).
-6. Kang SH, Gollan TH, Pashler H. Don't just repeat after me: retrieval practice is better than imitation for foreign vocabulary learning. Psychon Bull Rev. 2013;20(6):1259-65. doi: [10.3758/s13423-013-0450-z](https://doi.org/10.3758/s13423-013-0450-z). PMID: [23681928](https://pubmed.ncbi.nlm.nih.gov/23681928/).
-7. U.S. Food and Drug Administration. Drug Safety Communications [Internet]. Silver Spring (MD): FDA; [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications)
-8. Colombia. Presidencia de la República. Decreto 1075 de 2015, por medio del cual se expide el Decreto Único Reglamentario del Sector Educación [Internet]. Diario Oficial 49.523; 26 may 2015 [citado 31 dic 2026]. Disponible en: [normas.cra.gov.co](https://normas.cra.gov.co/gestor/docs/decreto_1075_2015.htm)
+4. Almusharraf A, Mahdi HS, Al-Nofaie H, Ghobain E, Aljasser A. Video Captioning and Subtitles in Second Language Listening Comprehension: Fast-Paced Versus Slow-Paced Speakers. J Psycholinguist Res. 2024;53(2):29. doi: [10.1007/s10936-024-10070-z](https://doi.org/10.1007/s10936-024-10070-z). PMID: [38488939](https://pubmed.ncbi.nlm.nih.gov/38488939/).
+5. Kang SH, Gollan TH, Pashler H. Don't just repeat after me: retrieval practice is better than imitation for foreign vocabulary learning. Psychon Bull Rev. 2013;20(6):1259-65. doi: [10.3758/s13423-013-0450-z](https://doi.org/10.3758/s13423-013-0450-z). PMID: [23681928](https://pubmed.ncbi.nlm.nih.gov/23681928/).
+6. U.S. Food and Drug Administration. Drug Safety Communications [Internet]. Silver Spring (MD): FDA; [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/drug-safety-and-availability/drug-safety-communications)
+7. Colombia. Presidencia de la República. Decreto 1075 de 2015, por medio del cual se expide el Decreto Único Reglamentario del Sector Educación [Internet]. Diario Oficial 49.523; 26 may 2015 [citado 31 dic 2026]. Disponible en: [normas.cra.gov.co](https://normas.cra.gov.co/gestor/docs/decreto_1075_2015.htm)
