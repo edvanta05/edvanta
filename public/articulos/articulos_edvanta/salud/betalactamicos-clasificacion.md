@@ -1,105 +1,125 @@
-Los betalactámicos son la familia de antibióticos más usada en el mundo. Incluyen las penicilinas, las cefalosporinas, los carbapenémicos, los monobactámicos y los inhibidores de betalactamasa. Comparten un anillo betalactámico esencial y un mecanismo de acción común, pero difieren en espectro, estabilidad frente a enzimas y uso clínico.
+Los betalactámicos son la familia de antibióticos que reúne penicilinas, cefalosporinas, carbapenémicos y monobactámicos. Todos tienen un anillo betalactámico y matan la bacteria al impedir que forme su pared. Se diferencian en las bacterias que cubren y en las enzimas que resisten. Los inhibidores de betalactamasa se suman para protegerlos.
 
 > **En resumen**
-> - Son bactericidas que inhiben la síntesis de la pared bacteriana.
-> - El anillo betalactámico es su punto débil: las betalactamasas lo destruyen.
-> - Las penicilinas y cefalosporinas cubren distintos perfiles; los carbapenémicos son de reserva.
-> - Los inhibidores de betalactamasa protegen al antibiótico de algunas enzimas.
-> - La alergia es un motivo frecuente de consulta y requiere caracterización.
+> - Hay cuatro grupos de antibióticos y un grupo de acompañantes, los inhibidores.
+> - Las betalactamasas de la bacteria rompen el anillo y son la causa principal de resistencia en gramnegativos.
+> - Meropenem, imipenem y ertapenem son del grupo de **Vigilancia** de la OMS, no del de Reserva [1].
+> - Aztreonam es el único que solo cubre bacterias gramnegativas.
+> - Ser alérgico a la penicilina no siempre impide usar los demás [2].
 
 ## Qué son y cómo actúan
 
-Todos los betalactámicos comparten un anillo de cuatro miembros llamado betalactama. Se unen de forma covalente a las proteínas fijadoras de penicilina (PBP), que son transpeptidasas implicadas en la síntesis del peptidoglucano. Al inhibirlas, impiden la formación de la pared, activan autolisinas y producen la lisis bacteriana. Son bactericidas y su efecto depende del tiempo que la concentración libre se mantiene por encima de la CMI (T > CMI) [1,2].
+Se unen a unas enzimas de la bacteria llamadas **proteínas fijadoras de penicilina** (PBP), que arman la pared. Sin pared completa, la bacteria se rompe [3]. Son bactericidas.
 
-## Clasificación
+Su efecto depende del **tiempo** que el antibiótico permanece por encima de la concentración mínima inhibitoria (T>CMI) [4]. Por eso se dan varias veces al día o, en el hospital, en infusiones largas. En adultos con sepsis, la infusión prolongada se asoció con menos muertes a 90 días que la infusión corta (riesgo relativo 0,86) [5].
 
-| Grupo | Ejemplos | Características | Uso clínico |
+## Clasificación de los betalactámicos
+
+| Grupo | Ejemplos | Qué lo distingue | AWaRe 2025 |
 |---|---|---|---|
-| Penicilinas | Penicilina G, amoxicilina, dicloxacilina, piperacilina | Naturales, aminopenicilinas, resistentes a penicilinasa y antipseudomónicas | Sífilis, faringitis, otitis, piel, infecciones hospitalarias |
-| Cefalosporinas | Cefalexina, cefuroxima, ceftriaxona, cefepime, ceftarolina | Cinco generaciones con espectro creciente y distinto | Piel, respiratorias, meningitis, sepsis, *Pseudomonas* |
-| Carbapenémicos | Meropenem, imipenem, ertapenem | Muy amplio espectro; resistentes a muchas betalactamasas | Infecciones graves, BLEE, sepsis, neutropenia febril |
-| Monobactámicos | Aztreonam | Solo gramnegativos, incluida *Pseudomonas*; no cubre grampositivos | Alergia a penicilina, infecciones por gramnegativos |
-| Inhibidores de betalactamasa | Ácido clavulánico, tazobactam, sulbactam, avibactam | No son antibióticos por sí solos; protegen al betalactámico | Combinaciones con amoxicilina, piperacilina o ceftazidima |
+| [Penicilinas](/articulos/penicilinas-tipos-y-usos) | Penicilina G, amoxicilina, dicloxacilina, piperacilina | Van de muy dirigidas a muy amplias | Acceso; piperacilina, Vigilancia |
+| [Cefalosporinas](/articulos/cefalosporinas-generaciones) | Cefalexina, cefuroxima, ceftriaxona, cefepima, ceftarolina | Cinco generaciones, con espectros distintos | Primera generación, Acceso; de segunda a cuarta, Vigilancia; quinta, Reserva |
+| [Carbapenémicos](/articulos/carbapenemicos-antibioticos) | Meropenem, imipenem, ertapenem | El espectro más amplio; resisten las BLEE | Vigilancia |
+| Monobactámicos | Aztreonam | Solo gramnegativos aerobios, incluida *Pseudomonas* | Reserva |
 
-## Espectro y elección
+El grupo de la última columna viene de la clasificación de la OMS [1].
 
-El espectro cambia con el grupo y con la molécula. Los carbapenémicos son los de mayor cobertura, pero su uso indiscriminado favorece la resistencia. Los monobactámicos son útiles en pacientes alérgicos a penicilina con infecciones por gramnegativos. Los inhibidores de betalactamasa amplían la cobertura frente a productores de enzimas, pero no frente a carbapenemasas, salvo combinaciones específicas [1,2].
+### Inhibidores de betalactamasa
 
-La elección depende del microorganismo probable, el sitio de infección, la gravedad, la resistencia local y la alergia. En infecciones graves se recomienda tomar cultivos antes de iniciar el tratamiento y ajustar después según el antibiograma.
+No reemplazan al antibiótico: lo protegen. Cada uno bloquea enzimas distintas.
 
-## Resistencia
+| Inhibidor | Se combina con | Bloquea | No bloquea |
+|---|---|---|---|
+| Ácido clavulánico | [Amoxicilina](/articulos/amoxicilina-con-acido-clavulanico-para-que-sirve) | Parte de las betalactamasas de clase A, como las penicilinasas | Clases B, C y D [3] |
+| Tazobactam | Piperacilina | Muchas betalactamasas | AmpC ni metalobetalactamasas [4] |
+| Avibactam | Ceftazidima | BLEE, AmpC, KPC y OXA-48 | Metalobetalactamasas, como NDM [6] |
+| Vaborbactam | Meropenem | KPC y AmpC | OXA-48 ni metalobetalactamasas [7] |
+| Relebactam | Imipenem | KPC y AmpC | OXA-48 ni metalobetalactamasas [8] |
 
-Los betalactámicos enfrentan cuatro mecanismos principales [1,2]:
+Las tres últimas combinaciones son de Reserva [1].
 
-1. **Betalactamasas:** enzimas que hidrolizan el anillo betalactámico. Incluyen penicilinasas, cefalosporinasas, BLEE, AmpC y carbapenemasas.
-2. **Alteración de las PBP:** reduce la afinidad del antibiótico, como en *S. pneumoniae* resistente o MRSA.
-3. **Disminución de la permeabilidad:** por cambios en las porinas de la membrana externa de gramnegativos.
-4. **Bombas de expulsión:** disminuyen la concentración intracelular.
+## Resistencia: cuatro caminos
 
-Las BLEE y las carbapenemasas son un problema de salud pública. Los programas PROA y la vigilancia local son esenciales para conservar estos fármacos.
+1. **Betalactamasas.** Rompen el anillo. Las BLEE inactivan penicilinas y la mayoría de las cefalosporinas; las carbapenemasas, casi todos los betalactámicos.
+2. **Cambio del blanco.** El estafilococo resistente a la meticilina fabrica una PBP a la que casi ninguno se une. Ceftarolina y ceftobiprol son la excepción [9,10].
+3. **Menos entrada.** La bacteria cierra los poros de su membrana.
+4. **Más expulsión.** Bombas que sacan el antibiótico.
 
-## Alergia a betalactámicos
+Que el laboratorio reporte «sensible» no siempre basta. La guía IDSA de 2026 no sugiere piperacilina-tazobactam para infecciones por bacterias con BLEE fuera de la vía urinaria, aunque salga sensible; prefiere un carbapenémico [11].
 
-La alergia a penicilina es la más reportada. El riesgo de reacción cruzada con cefalosporinas depende de la cadena lateral y es mayor con cefalosporinas de primera generación. Una reacción no grave no contraindica automáticamente todos los betalactámicos, pero una anafilaxia exige precaución y evaluación especializada [1,2].
+## Alergia: qué se puede usar
 
-- Reacción inmediata grave: evitar el grupo implicado y usar alternativas.
-- Exantema no grave: evaluar si fue viral o farmacológico.
-- Prueba de alergia y desensibilización: opciones en pacientes que necesitan el fármaco.
+En personas con alergia a la penicilina **confirmada** con pruebas, un metaanálisis calculó cuántas reaccionan a otro betalactámico [2]:
 
-## Efectos adversos
+- **Cefalosporinas con la misma cadena lateral**, como cefalexina: 16,45 %.
+- **Cefalosporinas con cadena poco parecida:** 2,11 %, sin importar la generación.
+- **Carbapenémicos:** 0,87 %.
 
-- Diarrea, náuseas y candidiasis [1,2].
-- Erupción cutánea, urticaria y prurito.
-- Reacciones en el sitio de inyección.
-- Elevación de enzimas hepáticas y alteraciones del hemograma.
-- Colitis por *Clostridioides difficile*.
-- Raros pero graves: anafilaxia, reacciones cutáneas graves, convulsiones, nefritis intersticial y anemia hemolítica.
+Aztreonam casi no tiene reacción cruzada con las penicilinas. La excepción es **ceftazidima**: comparten una cadena lateral parecida, y quien es alérgico a una debe tener cuidado con la otra [12]. La ficha de aztreonam pide precaución si hubo anafilaxia con cualquier betalactámico [13]. Los carbapenémicos están contraindicados en quien tuvo una reacción **grave** a cualquier betalactámico [14], salvo que un especialista decida otra cosa.
 
-## Embarazo, lactancia y niños
+**Si eres paciente:** cuenta qué te pasó, con cuál medicamento y hace cuánto. No hagas la prueba en casa.
 
-La mayoría de los betalactámicos se consideran compatibles con el embarazo y la lactancia cuando están indicados. Las penicilinas y cefalosporinas tienen amplia experiencia. Los carbapenémicos se reservan para infecciones graves. En neonatos, algunas cefalosporinas tienen restricciones por el riesgo de precipitación con calcio o de encefalopatía bilirrubínica [1,2].
+## Efectos adversos comunes a la familia
+
+- Náuseas, diarrea y candidiasis.
+- Brotes en la piel.
+- Diarrea grave por *Clostridioides difficile*, incluso semanas después.
+- Anafilaxia y ampollas extensas en la piel, poco frecuentes.
+- Convulsiones o confusión, sobre todo con dosis altas o riñón enfermo [13,15].
+
+## Embarazo, lactancia y recién nacidos
+
+Las penicilinas y las cefalosporinas son los antibióticos con más experiencia en el embarazo. Aun así, se usan solo con fórmula médica. Con meropenem los datos son limitados y su ficha prefiere evitarlo como precaución [14].
+
+En recién nacidos, [ceftriaxona](/articulos/ceftriaxona-para-que-sirve) está contraindicada si necesitan calcio por la vena o tienen ictericia: puede formar cristales y desplazar la bilirrubina [16].
 
 ## Cómo estudiar los betalactámicos
 
-Usa una tabla mental con cuatro columnas: grupo, espectro, resistencia y uso. No memorices todos los fármacos; entiende el patrón:
+Hazte tres preguntas ante cada molécula:
 
-- **Penicilinas:** el grupo base, con modificaciones para gramnegativos, penicilinasa o *Pseudomonas*.
-- **Cefalosporinas:** cinco generaciones con énfasis cambiante.
-- **Carbapenémicos:** reserva para infecciones graves y resistentes.
-- **Monobactámicos:** gramnegativos y alergia a penicilina.
-- **Inhibidores:** protegen el anillo betalactámico.
+1. **¿Cubre *Pseudomonas*?** Sí: piperacilina, ceftazidima, cefepima, meropenem, imipenem y aztreonam. No: ceftriaxona ni ertapenem.
+2. **¿Cubre el estafilococo común?** Sí: dicloxacilina, cefalexina, cefazolina. No: aztreonam.
+3. **¿Resiste una BLEE?** Sí: los carbapenémicos.
+
+Con esas tres respuestas se entiende la mayoría de las fórmulas. Para practicar con casos, está el [curso de farmacología clínica](/curso-de-farmacologia-clinica).
 
 ## Preguntas frecuentes
 
 ### ¿Todos los betalactámicos son penicilinas?
 
-No. Las penicilinas son un grupo dentro de los betalactámicos; las cefalosporinas, los carbapenémicos y los monobactámicos también lo son.
+No. Las penicilinas son un grupo. Cefalosporinas, carbapenémicos y monobactámicos también tienen el anillo betalactámico.
 
-### ¿Los carbapenémicos son siempre la mejor opción?
+### ¿Un carbapenémico es mejor porque cubre más?
 
-No. Son de reserva para infecciones graves o resistentes. Su uso indiscriminado favorece la resistencia.
+No. Cubrir de más no cura mejor una infección sencilla y ayuda a que aparezcan bacterias resistentes. Se usa cuando la infección lo justifica.
 
-### ¿Puedo tomar un betalactámico si soy alérgico a la penicilina?
+### ¿Puedo tomar cefalexina si soy alérgico a la penicilina?
 
-Depende del tipo de reacción y del fármaco. Consulta antes de usarlo; no todas las alergias contraindican todos los betalactámicos.
+Consulta antes. Se parece a la ampicilina y es de las que más reacción cruzada tienen [2].
 
-### ¿Qué es un inhibidor de betalactamasa?
+### ¿El ácido clavulánico es un antibiótico?
 
-Una molécula que bloquea algunas betalactamasas y protege al antibiótico. No se usa sola como tratamiento antibacteriano.
+Solo, no se usa para tratar infecciones. Protege a la amoxicilina.
 
-## Términos clave
+## Cuándo pedir ayuda
 
-- PBP, betalactamasa, BLEE, carbapenémico, monobactámico, inhibidor.
+Si después de una dosis te falta el aire, se te hincha la cara o te salen ronchas por todo el cuerpo, llama al 123. Este texto es educativo y no reemplaza la consulta médica.
 
-## Fichas relacionadas
+## Referencias
 
-- [Cefalosporinas: generaciones](/articulos/cefalosporinas-generaciones)
-- [Penicilinas: tipos y usos](/articulos/penicilinas-tipos-y-usos)
-- [Dicloxacilina: para qué sirve](/articulos/dicloxacilina-para-que-sirve)
-- [Ceftriaxona: para qué sirve](/articulos/ceftriaxona-para-que-sirve)
-- [Penicilina benzatínica: para qué sirve](/articulos/penicilina-benzatinica-para-que-sirve)
-
-## Fuentes
-
-1. AEMPS-CIMA. Ficha técnica de Ceftriaxona Normon 1000 mg polvo y disolvente para solución inyectable y para perfusión EFG. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/62635/FT_62635.html)
-2. Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023. [Ver fuente](https://www.who.int/publications/i/item/9789240080379)
+1. Organización Mundial de la Salud. The selection and use of essential medicines, 2025: WHO AWaRe (Access, Watch, Reserve) classification of antibiotics for evaluation and monitoring of use [Internet]. Ginebra: OMS; 5 sep 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/publications/i/item/B09489)
+2. Picard M, Robitaille G, Karam F, Daigle JM, Bédard F, Biron É, et al. Cross-Reactivity to Cephalosporins and Carbapenems in Penicillin-Allergic Patients: Two Systematic Reviews and Meta-Analyses. J Allergy Clin Immunol Pract. 2019;7(8):2722-2738.e5. doi: [10.1016/j.jaip.2019.05.038](https://doi.org/10.1016/j.jaip.2019.05.038). PMID: [31170539](https://pubmed.ncbi.nlm.nih.gov/31170539/).
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Amoxicilina/Ácido clavulánico Normon 500 mg/125 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; actualizada en abril de 2023 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/70189/FT_70189.html)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Piperacilina/Tazobactam Kabi 4 g/0,5 g [Internet]. Madrid: AEMPS; actualizada en febrero de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/71601/FT_71601.html)
+5. Abdul-Aziz MH, Hammond NE, Brett SJ, Cotta MO, De Waele JJ, Devaux A, et al. Prolonged vs Intermittent Infusions of β-Lactam Antibiotics in Adults With Sepsis or Septic Shock: A Systematic Review and Meta-Analysis. JAMA. 2024;332(8):638-648. doi: [10.1001/jama.2024.9803](https://doi.org/10.1001/jama.2024.9803). PMID: [38864162](https://pubmed.ncbi.nlm.nih.gov/38864162/).
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Zavicefta (ceftazidima y avibactam) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1161109001/FT_1161109001.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Vaborem (meropenem y vaborbactam) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1181334001/FT_1181334001.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Recarbrio (imipenem, cilastatina y relebactam) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1191420001/FT_1191420001.html)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ceftarolina fosamilo Qilu 600 mg [Internet]. Madrid: AEMPS; actualizada en diciembre de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/90401/FT_90401.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Zevtera 500 mg (ceftobiprol medocaril) [Internet]. Madrid: AEMPS; actualizada en octubre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/78691/FT_78691.html)
+11. Tamma PD, Bonomo RA, Heil EL, Justo JA, Satlin MJ, Mathers AJ. IDSA 2026 guidance on the treatment of antimicrobial resistant gram-negative infections [Internet]. Arlington (VA): Infectious Diseases Society of America; 30 jul 2026 [citado 31 dic 2026]. Disponible en: [idsociety.org](https://www.idsociety.org/practice-guideline/amr-guidance/)
+12. Frumin J, Gallagher JC. Allergic cross-sensitivity between penicillin, carbapenem, and monobactam antibiotics: what are the chances? Ann Pharmacother. 2009;43(2):304-15. doi: [10.1345/aph.1L486](https://doi.org/10.1345/aph.1L486). PMID: [19193579](https://pubmed.ncbi.nlm.nih.gov/19193579/).
+13. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Azactam 1 g (aztreonam) [Internet]. Madrid: AEMPS; actualizada en octubre de 2021 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/57781/FT_57781.html)
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Meropenem Kabi [Internet]. Madrid: AEMPS; actualizada en mayo de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/72611/FT_72611.html)
+15. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Imipenem/Cilastatina Kabi [Internet]. Madrid: AEMPS; actualizada en julio de 2021 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/71285/FT_71285.html)
+16. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ceftriaxona Normon 1.000 mg polvo y disolvente para solución inyectable y para perfusión [Internet]. Madrid: AEMPS; actualizada en marzo de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/62635/FT_62635.html)
