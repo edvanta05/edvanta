@@ -50,9 +50,9 @@ export const NOTICIAS_REESCRITAS = {
   'invima-alerta-por-falsificacion-de-darzalex-sc-del-lote-pjs0c02': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-invima/invima-alerta-por-falsificacion-de-darzalex-sc-del-lote-pjs0c02.md',
-    updated: '2026-11-09',
-    readingTime: '3 min',
-    seoTitle: 'Darzalex SC falsificado, lote PJS0C02: alerta del INVIMA',
+    updated: '2026-12-31',
+    readingTime: '4 min',
+    seoTitle: 'Darzalex SC falsificado, lote PJS0C02: cómo reconocerlo',
     seoDescription: 'Alerta sanitaria 368-2026: siete diferencias para reconocer las unidades falsificadas de Darzalex SC 120 mg/mL y qué hacer si las recibió.',
     description: 'Alerta sanitaria 368-2026: siete diferencias para reconocer las unidades falsificadas de Darzalex SC 120 mg/mL y qué hacer si las recibió.',
     autor: 'Equipo editorial de Edvanta'
@@ -198,7 +198,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-09',
     readingTime: '2 min',
     seoTitle: 'Implantes hormonales y tirzepatida: medidas de la Anvisa',
-    seoDescription: 'La Anvisa suspendió implantes hormonales despachados sin pruebas de esterilidad y decomisó tirzepatida magistral y Xeomin falsificado. Lecciones.',
+    seoDescription: 'Implantes sin prueba de esterilidad y tirzepatida magistral decomisada: qué ordenó la Anvisa y cuándo un preparado magistral es legal en Colombia.',
     description: 'La Anvisa suspendió implantes hormonales despachados sin pruebas de esterilidad y decomisó tirzepatida magistral y Xeomin falsificado. Lecciones.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -290,7 +290,7 @@ export const NOTICIAS_REESCRITAS = {
     readingTime: '3 min',
     seoTitle: 'Gotas para los ojos falsificadas: alerta de la FDA',
     seoDescription: 'La FDA halló bacterias en cinco gotas oftálmicas falsas de Ocusan y manzanilla. Cómo reconocerlas, síntomas de alarma y qué revisar en Colombia.',
-    description: 'La FDA halló colirios Ocusan y Manzanilla falsificados y contaminados en tiendas hispanas de EE. UU. Cómo reconocerlos y qué hacer si los usó.',
+    description: 'La FDA halló bacterias en cinco gotas oftálmicas falsas de Ocusan y manzanilla. Cómo reconocerlas, síntomas de alarma y qué revisar en Colombia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-detecta-diclofenaco-y-dexametasona-no-declarados-en-rx7-articulaciones': {
@@ -316,8 +316,8 @@ export const NOTICIAS_REESCRITAS = {
   'mhra-refuerza-informacion-de-seguridad-de-antidepresivos': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/mhra-refuerza-informacion-de-seguridad-de-antidepresivos.md',
-    updated: '2026-11-09',
-    readingTime: '2 min',
+    updated: '2026-12-31',
+    readingTime: '4 min',
     seoTitle: 'Antidepresivos: nuevas advertencias en el Reino Unido',
     seoDescription: 'La MHRA reforzó la información sobre ideas suicidas y disfunción sexual persistente (PSSD) con antidepresivos. Por qué no debe suspenderlos solo.',
     description: 'La MHRA reforzó la información sobre ideas suicidas y disfunción sexual persistente (PSSD) con antidepresivos. Por qué no debe suspenderlos solo.',
@@ -463,8 +463,8 @@ export const NOTICIAS_REESCRITAS = {
   'fda-advierte-sobre-ingredientes-ocultos-en-10-day-forecast': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/fda-advierte-sobre-ingredientes-ocultos-en-10-day-forecast.md',
-    updated: '2026-11-12',
-    readingTime: '2 min',
+    updated: '2026-12-31',
+    readingTime: '4 min',
     seoTitle: '10 Day Forecast: sildenafil y acetaminofén ocultos',
     seoDescription: 'La FDA advierte que 10 Day Forecast, vendido para el desempeño sexual, contiene sildenafil y acetaminofén sin declarar. Riesgos y qué hacer.',
     description: 'La FDA advierte que 10 Day Forecast, vendido para el desempeño sexual, contiene sildenafil y acetaminofén sin declarar. Riesgos y qué hacer.',
@@ -536,7 +536,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Sugemalimab: Anvisa lo aprueba en cáncer de pulmón',
-    seoDescription: 'La Anvisa aprobó el sugemalimab (Cejemly) con quimioterapia en primera línea del cáncer de pulmón metastásico sin EGFR, ALK, ROS1 ni RET alterados.',
+    seoDescription: 'Cejemly con quimioterapia: supervivencia a 4 años, límites del estudio y por qué se exige perfil molecular. Qué hay registrado en Colombia en su clase.',
     description: 'La Anvisa aprobó el sugemalimab (Cejemly) con quimioterapia en primera línea del cáncer de pulmón metastásico sin EGFR, ALK, ROS1 ni RET alterados.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -546,7 +546,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Telisotuzumab vedotina: Anvisa aprueba Emrelis',
-    seoDescription: 'La Anvisa aprobó Emrelis, un conjugado anticuerpo-fármaco contra c-Met para cáncer de pulmón no escamoso avanzado ya tratado. Qué mostró el estudio.',
+    seoDescription: 'Emrelis en cáncer de pulmón con c-Met alto: tasa de respuesta, neuropatía, daño pulmonar y ocular. Qué hay registrado hoy en Colombia y qué preparar.',
     description: 'La Anvisa aprobó Emrelis, un conjugado anticuerpo-fármaco contra c-Met para cáncer de pulmón no escamoso avanzado ya tratado. Qué mostró el estudio.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -556,7 +556,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Elfabrio: Anvisa aprueba nuevo tratamiento para Fabry',
-    seoDescription: 'La Anvisa aprobó Elfabrio (pegunigalsidasa alfa), terapia de reemplazo enzimático para adultos con enfermedad de Fabry. Qué es la enfermedad y qué cambia.',
+    seoDescription: 'Brasil aprobó pegunigalsidasa alfa en octubre de 2026, pero en Colombia ya tenía registro INVIMA. Opciones, evidencia y qué vigilar en la infusión.',
     description: 'La Anvisa aprobó Elfabrio (pegunigalsidasa alfa), terapia de reemplazo enzimático para adultos con enfermedad de Fabry. Qué es la enfermedad y qué cambia.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -566,15 +566,15 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Axatilimab: Anvisa lo aprueba para injerto contra huésped',
-    seoDescription: 'La Anvisa aprobó el axatilimab (Niktimvo) para la enfermedad injerto contra huésped crónica tras dos tratamientos fallidos: 73,8 % de respuesta.',
+    seoDescription: 'Brasil aprobó Niktimvo para la enfermedad injerto contra huésped crónica. Dosis que mejor funcionó, controles de laboratorio y opciones registradas aquí.',
     description: 'La Anvisa aprobó el axatilimab (Niktimvo) para la enfermedad injerto contra huésped crónica tras dos tratamientos fallidos: 73,8 % de respuesta.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-aprueba-nueva-gota-oftalmica-sin-prescripcion-para-enrojecimiento-ocular': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/fda-aprueba-nueva-gota-oftalmica-sin-prescripcion-para-enrojecimiento-ocular.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
+    updated: '2026-12-31',
+    readingTime: '4 min',
     seoTitle: 'Brytly: la FDA aprueba gotas de venta libre para ojo rojo',
     seoDescription: 'La FDA aprobó Brytly, apraclonidina al 0,125 %, primera gota de venta libre con este activo para el ojo rojo. Cómo se usa y cuándo consultar.',
     description: 'La FDA aprobó Brytly, apraclonidina al 0,125 %, primera gota de venta libre con este activo para el ojo rojo. Cómo se usa y cuándo consultar.',
@@ -583,7 +583,7 @@ export const NOTICIAS_REESCRITAS = {
   'mhra-aprueba-triheptanoina-para-trastornos-hereditarios-de-oxidacion': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/mhra-aprueba-triheptanoina-para-trastornos-hereditarios-de-oxidacion.md',
-    updated: '2026-11-12',
+    updated: '2026-12-31',
     readingTime: '3 min',
     seoTitle: 'Triheptanoína: la MHRA aprueba Dojolvi',
     seoDescription: 'La MHRA aprobó la triheptanoína (Dojolvi) para trastornos de oxidación de ácidos grasos de cadena larga en adultos y niños. Qué son y qué cambia.',
@@ -593,17 +593,17 @@ export const NOTICIAS_REESCRITAS = {
   'mhra-aprueba-catumaxomab-para-ascitis-maligna': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/mhra-aprueba-catumaxomab-para-ascitis-maligna.md',
-    updated: '2026-11-12',
+    updated: '2026-12-31',
     readingTime: '3 min',
     seoTitle: 'Catumaxomab: la MHRA lo aprueba para ascitis maligna',
-    seoDescription: 'La MHRA autorizó el catumaxomab (Korjuny) para la ascitis maligna: en el estudio, 46 días sin drenaje frente a 11 con solo paracentesis.',
-    description: 'La MHRA autorizó el catumaxomab (Korjuny) para la ascitis maligna: en el estudio, 46 días sin drenaje frente a 11 con solo paracentesis.',
+    seoDescription: 'La MHRA autorizó el catumaxomab (Korjuny) para la ascitis maligna: en el estudio, 46 días de supervivencia sin punciones frente a 11.',
+    description: 'La MHRA autorizó el catumaxomab (Korjuny) para la ascitis maligna: en el estudio, 46 días de supervivencia sin punciones frente a 11.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-retira-un-lote-de-lercanidipino-por-mezcla-de-concentraciones': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/mhra-retira-un-lote-de-lercanidipino-por-mezcla-de-concentraciones.md',
-    updated: '2026-11-12',
+    updated: '2026-12-31',
     readingTime: '3 min',
     seoTitle: 'Lercanidipino: retiran un lote por mezcla de 10 y 20 mg',
     seoDescription: 'La MHRA retiró el lote M2510877 de lercanidipino de 10 mg porque una caja traía un blíster de 20 mg. Riesgos y qué deben revisar los pacientes.',
@@ -613,8 +613,8 @@ export const NOTICIAS_REESCRITAS = {
   'fda-aprueba-talazoparib-con-enzalutamida-en-cancer-de-prostata-hrr-mutado': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/fda-aprueba-talazoparib-con-enzalutamida-en-cancer-de-prostata-hrr-mutado.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
+    updated: '2026-12-31',
+    readingTime: '4 min',
     seoTitle: 'Talazoparib con enzalutamida: la FDA lo aprueba',
     seoDescription: 'La FDA aprobó talazoparib (Talzenna) con enzalutamida para cáncer de próstata metastásico con mutaciones HRR: redujo a la mitad el riesgo de progresión.',
     description: 'La FDA aprobó talazoparib (Talzenna) con enzalutamida para cáncer de próstata metastásico con mutaciones HRR: redujo a la mitad el riesgo de progresión.',
@@ -633,8 +633,8 @@ export const NOTICIAS_REESCRITAS = {
   'fda-aprueba-tucatinib-con-trastuzumab-y-pertuzumab-como-mantenimiento': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/fda-aprueba-tucatinib-con-trastuzumab-y-pertuzumab-como-mantenimiento.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
+    updated: '2026-12-31',
+    readingTime: '4 min',
     seoTitle: 'Tucatinib de mantenimiento en cáncer de mama HER2+',
     seoDescription: 'La FDA aprobó tucatinib (Tukysa) con trastuzumab y pertuzumab como mantenimiento en cáncer de mama HER2+: 24,9 frente a 16,3 meses sin progresión.',
     description: 'La FDA aprobó tucatinib (Tukysa) con trastuzumab y pertuzumab como mantenimiento en cáncer de mama HER2+: 24,9 frente a 16,3 meses sin progresión.',
@@ -643,18 +643,18 @@ export const NOTICIAS_REESCRITAS = {
   'fda-aprueba-pirtobrutinib-en-primera-linea-de-llc-o-linfoma-linfocitico': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/fda-aprueba-pirtobrutinib-en-primera-linea-de-llc-o-linfoma-linfocitico.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
-    seoTitle: 'Pirtobrutinib en primera línea de LLC: aprobación FDA',
-    seoDescription: 'La FDA aprobó pirtobrutinib (Jaypirca) como primer tratamiento de la leucemia linfocítica crónica: redujo cerca del 80 % el riesgo de progresión.',
-    description: 'La FDA aprobó pirtobrutinib (Jaypirca) como primer tratamiento de la leucemia linfocítica crónica: redujo cerca del 80 % el riesgo de progresión.',
+    updated: '2026-12-31',
+    readingTime: '4 min',
+    seoTitle: 'Pirtobrutinib en primera línea de LLC sin deleción 17p',
+    seoDescription: 'La FDA aprobó pirtobrutinib en primera línea de LLC o LLP sin deleción 17p. Datos de BRUIN CLL-313, interacciones y situación en Colombia.',
+    description: 'La FDA aprobó pirtobrutinib (Jaypirca) como primer tratamiento de la leucemia linfocítica crónica sin deleción 17p. Resultados y precauciones.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-retira-liquidos-orales-de-clopidogrel-por-contenido-inferior-al-rotulado': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/mhra-retira-liquidos-orales-de-clopidogrel-por-contenido-inferior-al-rotulado.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
+    updated: '2026-12-31',
+    readingTime: '4 min',
     seoTitle: 'Clopidogrel líquido: retiro por dosis incompleta',
     seoDescription: 'La MHRA retiró las soluciones orales de clopidogrel de Xeal Pharma porque tenían el 76 % de la dosis rotulada. Por qué no hay que suspenderlo solo.',
     description: 'La MHRA retiró las soluciones orales de clopidogrel de Xeal Pharma porque tenían el 76 % de la dosis rotulada. Por qué no hay que suspenderlo solo.',
@@ -673,11 +673,11 @@ export const NOTICIAS_REESCRITAS = {
   'mhra-consulta-uso-de-aerosoles-nasales-de-adrenalina-de-reserva-en-escuelas': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/mhra-consulta-uso-de-aerosoles-nasales-de-adrenalina-de-reserva-en-escuelas.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
+    updated: '2026-12-31',
+    readingTime: '4 min',
     seoTitle: 'Adrenalina nasal de reserva en colegios: consulta MHRA',
-    seoDescription: 'La MHRA propone que los colegios tengan adrenalina nasal de reserva para niños con riesgo de anafilaxia. Qué cambia y qué deben saber las familias.',
-    description: 'La MHRA propone que los colegios tengan adrenalina nasal de reserva para niños con riesgo de anafilaxia. Qué cambia y qué deben saber las familias.',
+    seoDescription: 'La MHRA consultó si los colegios pueden tener adrenalina nasal de reserva para una anafilaxia. Aún no hay decisión: qué deben saber las familias.',
+    description: 'La MHRA consultó si los colegios pueden tener adrenalina nasal de reserva para una anafilaxia. Aún no hay decisión: qué deben saber las familias.',
     autor: 'Equipo editorial de Edvanta'
   },
   'anvisa-suspende-lotes-de-simbeva-abevmy-y-solucion-de-ringer': {
@@ -686,7 +686,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Anvisa suspende lotes de Simbeva, Abevmy y Ringer',
-    seoDescription: 'La Anvisa suspendió lotes de Simbeva y Abevmy por endotoxinas y retiró un lote de Ringer con lactato por partículas. Qué significa para la farmacia.',
+    seoDescription: 'Brasil retiró lotes de Simbeva, Abevmy y Ringer lactato. Qué es un resultado fuera de especificación, qué pasa en Colombia y qué revisar en existencias.',
     description: 'La Anvisa suspendió lotes de Simbeva y Abevmy por endotoxinas y retiró un lote de Ringer con lactato por partículas. Qué significa para la farmacia.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -706,7 +706,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Fovlussea: biosimilar de ranibizumab recomendado',
-    seoDescription: 'El CHMP recomendó Fovlussea, biosimilar de ranibizumab para la degeneración macular húmeda y el edema macular diabético. Qué es un biosimilar.',
+    seoDescription: 'Europa autorizó Fovlussea y Colombia registró Ranivisio. Qué muestran los estudios de ranibizumab biosimilar y qué comparar antes de elegir uno.',
     description: 'El CHMP recomendó Fovlussea, biosimilar de ranibizumab para la degeneración macular húmeda y el edema macular diabético. Qué es un biosimilar.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -716,7 +716,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Neuzafy: biosimilar de filgrastim para neutropenia',
-    seoDescription: 'El CHMP recomendó Neuzafy, biosimilar de filgrastim para tratar la neutropenia en adultos y niños. Qué es el filgrastim y por qué importa.',
+    seoDescription: 'Europa autorizó Neuzafy, biosimilar de filgrastim. Diluyente, conservación, evidencia de la clase y qué revisar antes de cambiar de marca en Colombia.',
     description: 'El CHMP recomendó Neuzafy, biosimilar de filgrastim para tratar la neutropenia en adultos y niños. Qué es el filgrastim y por qué importa.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -736,16 +736,16 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Yartemlea (narsoplimab): la EMA confirma la negativa',
-    seoDescription: 'Tras un reexamen, el CHMP confirmó su recomendación de rechazar Yartemlea (narsoplimab) para la microangiopatía trombótica del trasplante.',
+    seoDescription: 'La EMA confirmó el rechazo de narsoplimab para la microangiopatía por trasplante. Qué faltó en los estudios y qué opciones hay registradas en Colombia.',
     description: 'Tras un reexamen, el CHMP confirmó su recomendación de rechazar Yartemlea (narsoplimab) para la microangiopatía trombótica del trasplante.',
     autor: 'Equipo editorial de Edvanta'
   },
   'solicitante-retira-ampliacion-de-indicacion-de-ibrance-en-la-ue': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/solicitante-retira-ampliacion-de-indicacion-de-ibrance-en-la-ue.md',
-    updated: '2026-11-12',
+    updated: '2026-12-31',
     readingTime: '3 min',
-    seoTitle: 'Ibrance: retiran la solicitud de una nueva indicación',
+    seoTitle: 'Ibrance: por qué se retiró su nueva indicación en Europa',
     seoDescription: 'La empresa retiró ante la EMA la solicitud para usar Ibrance (palbociclib) como mantenimiento en cáncer de mama HR+ y HER2+. Qué significa.',
     description: 'La empresa retiró ante la EMA la solicitud para usar Ibrance (palbociclib) como mantenimiento en cáncer de mama HR+ y HER2+. Qué significa.',
     autor: 'Equipo editorial de Edvanta'
@@ -753,9 +753,9 @@ export const NOTICIAS_REESCRITAS = {
   'solicitante-retira-ampliacion-de-indicacion-de-truqap-en-la-ue': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/solicitante-retira-ampliacion-de-indicacion-de-truqap-en-la-ue.md',
-    updated: '2026-11-12',
+    updated: '2026-12-31',
     readingTime: '3 min',
-    seoTitle: 'Truqap: retiran la solicitud en cáncer de próstata',
+    seoTitle: 'Truqap: por qué se retiró su indicación en próstata',
     seoDescription: 'La empresa retiró ante la EMA la solicitud para usar Truqap (capivasertib) en cáncer de próstata sensible a hormonas con deficiencia de PTEN.',
     description: 'La empresa retiró ante la EMA la solicitud para usar Truqap (capivasertib) en cáncer de próstata sensible a hormonas con deficiencia de PTEN.',
     autor: 'Equipo editorial de Edvanta'
@@ -766,15 +766,15 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Mylotarg en niños: la EMA agrega datos sin aprobar uso',
-    seoDescription: 'El CHMP no recomendó Mylotarg para niños con leucemia mieloide aguda, pero agregará los datos del estudio pediátrico a la ficha técnica.',
+    seoDescription: 'La EMA no aprobó Mylotarg para menores de 15 años, pero publicó los datos. Qué mostró MyeChild 01, el riesgo hepático y qué revisar en Colombia.',
     description: 'El CHMP no recomendó Mylotarg para niños con leucemia mieloide aguda, pero agregará los datos del estudio pediátrico a la ficha técnica.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-advierte-sobre-adsorcion-de-equinocandinas-en-filtros-pan-de-terapia-renal': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/mhra-advierte-sobre-adsorcion-de-equinocandinas-en-filtros-pan-de-terapia-renal.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
+    updated: '2026-12-31',
+    readingTime: '4 min',
     seoTitle: 'Caspofungina en terapia renal continua: alerta MHRA',
     seoDescription: 'La MHRA advierte que la caspofungina y otras equinocandinas pueden adherirse a filtros PAN de terapia renal continua. Qué recomienda a los hospitales.',
     description: 'La MHRA advierte que la caspofungina y otras equinocandinas pueden adherirse a filtros PAN de terapia renal continua. Qué recomienda a los hospitales.',
@@ -783,20 +783,20 @@ export const NOTICIAS_REESCRITAS = {
   'mhra-retira-lotes-de-pedmarqsi-por-riesgo-de-particulas': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/mhra-retira-lotes-de-pedmarqsi-por-riesgo-de-particulas.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
-    seoTitle: 'Pedmarqsi: la MHRA retira dos lotes por partículas',
-    seoDescription: 'La MHRA retiró dos lotes de Pedmarqsi (tiosulfato de sodio) por riesgo de partículas detectado en estudios de estabilidad. Qué deben hacer los hospitales.',
-    description: 'La MHRA retiró dos lotes de Pedmarqsi (tiosulfato de sodio) por riesgo de partículas detectado en estudios de estabilidad. Qué deben hacer los hospitales.',
+    updated: '2026-12-31',
+    readingTime: '4 min',
+    seoTitle: 'Pedmarqsi: retiro de lotes y filtro obligatorio',
+    seoDescription: 'Pedmarqsi solo puede usarse con filtro en el Reino Unido desde noviembre de 2026. Lotes retirados, inspección de los viales y qué aplica en Colombia.',
+    description: 'La MHRA retiró dos lotes de Pedmarqsi (tiosulfato de sodio) por riesgo de partículas y ahora exige usar un filtro. Qué deben hacer los hospitales.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-alerta-por-fallas-de-control-en-tiras-statstrip-para-cetonas': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/mhra-alerta-por-fallas-de-control-en-tiras-statstrip-para-cetonas.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
-    seoTitle: 'Tiras StatStrip para cetonas: alerta de la MHRA',
-    seoDescription: 'La MHRA alertó sobre fallas de control de calidad en tiras StatStrip para cetonas en sangre y su desabastecimiento. Qué hacer ante la cetoacidosis.',
+    updated: '2026-12-31',
+    readingTime: '4 min',
+    seoTitle: 'Tiras StatStrip para cetonas: 12 lotes con fallas',
+    seoDescription: 'La MHRA alertó por fallas de control en 12 lotes de tiras StatStrip para cetonas. Lotes, señales de cetoacidosis y qué revisar en un servicio farmacéutico.',
     description: 'La MHRA alertó sobre fallas de control de calidad en tiras StatStrip para cetonas en sangre y su desabastecimiento. Qué hacer ante la cetoacidosis.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -826,7 +826,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Anvisa incauta suplementos de origen desconocido',
-    seoDescription: 'La Anvisa ordenó incautar los productos de PSM Pennaforte: su dirección registrada era una vivienda. Cómo comprar suplementos seguros.',
+    seoDescription: 'Brasil decomisó suplementos cuyo fabricante era una casa. Qué es un suplemento fraudulento en Colombia y qué revisar en el INVIMA antes de comprarlos.',
     description: 'La Anvisa ordenó incautar los productos de PSM Pennaforte: su dirección registrada era una vivienda. Cómo comprar suplementos seguros.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -836,17 +836,17 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Glifit y Glicofit: Anvisa suspende su publicidad',
-    seoDescription: 'La Anvisa suspendió la publicidad de Glifit y Glicofit, suplementos que prometían controlar la glucosa. Por qué es peligroso para la diabetes.',
+    seoDescription: 'Brasil suspendió los anuncios de Glifit y Glicofit. Qué no puede prometer un suplemento en Colombia y cómo revisar una pieza antes de publicarla.',
     description: 'La Anvisa suspendió la publicidad de Glifit y Glicofit, suplementos que prometían controlar la glucosa. Por qué es peligroso para la diabetes.',
     autor: 'Equipo editorial de Edvanta'
   },
   'prac-revisa-reacciones-alergicas-con-lotes-de-inmunoglobulina-humana-normal': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/prac-revisa-reacciones-alergicas-con-lotes-de-inmunoglobulina-humana-normal.md',
-    updated: '2026-11-12',
+    updated: '2026-12-31',
     readingTime: '3 min',
-    seoTitle: 'Inmunoglobulina humana: la EMA revisa reacciones',
-    seoDescription: 'El PRAC revisa reacciones alérgicas con lotes de Flebogamma DIF, Yimmugo y Gamunex y abarca todas las inmunoglobulinas humanas normales.',
+    seoTitle: 'Inmunoglobulina y alergias: qué lotes revisa el PRAC',
+    seoDescription: 'El PRAC revisa reacciones alérgicas con lotes de inmunoglobulina humana. Productos señalados, plazo de enero de 2027 y qué debe registrar la farmacia.',
     description: 'El PRAC revisa reacciones alérgicas con lotes de Flebogamma DIF, Yimmugo y Gamunex y abarca todas las inmunoglobulinas humanas normales.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -856,7 +856,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Robo de medicamentos de alto costo: operación en Brasil',
-    seoDescription: 'La Anvisa participó en una operación contra el robo de medicamentos de alto costo para cáncer y trasplantes en Brasil. Riesgos y lecciones.',
+    seoDescription: 'Una red en Brasil revendía medicamentos de alto costo con facturas falsas. Qué controles aplicar en la recepción técnica y cuándo avisar al INVIMA.',
     description: 'La Anvisa participó en una operación contra el robo de medicamentos de alto costo para cáncer y trasplantes en Brasil. Riesgos y lecciones.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -876,7 +876,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Producto para uñas que prometía matar hongos: Anvisa',
-    seoDescription: 'La Anvisa ordenó recoger cosméticos para uñas que prometían eliminar el 99 % de hongos y bacterias. Diferencia entre cosmético y medicamento.',
+    seoDescription: 'La Anvisa retiró un «regenerador de uñas» que prometía eliminar hongos. Qué puede decir un cosmético en Colombia y qué tratamientos tienen estudios.',
     description: 'La Anvisa ordenó recoger cosméticos para uñas que prometían eliminar el 99 % de hongos y bacterias. Diferencia entre cosmético y medicamento.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -886,7 +886,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Sandbox regulatorio: Anvisa abre consulta pública',
-    seoDescription: 'La Anvisa abrió una consulta para regular su sandbox: un ambiente controlado para probar innovaciones en salud. Qué propone y hasta cuándo.',
+    seoDescription: 'Qué consultó la Anvisa sobre el sandbox regulatorio, qué permite el Decreto 1732 de 2021 en Colombia y cómo preparar una propuesta sin saltarse la norma.',
     description: 'La Anvisa abrió una consulta para regular su sandbox: un ambiente controlado para probar innovaciones en salud. Qué propone y hasta cuándo.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -903,7 +903,7 @@ export const NOTICIAS_REESCRITAS = {
   'investigacion-de-mhra-avanza-vacuna-intranasal-sin-aguja-contra-estreptococo-a': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/investigacion-de-mhra-avanza-vacuna-intranasal-sin-aguja-contra-estreptococo-a.md',
-    updated: '2026-11-12',
+    updated: '2026-12-31',
     readingTime: '3 min',
     seoTitle: 'Vacuna sin aguja contra estreptococo A: avance MHRA',
     seoDescription: 'Científicos de la MHRA probaron en ratones una vacuna nasal o sublingual contra el estreptococo A. No hay ninguna vacuna autorizada aún.',
@@ -913,9 +913,9 @@ export const NOTICIAS_REESCRITAS = {
   'mhra-publica-estrategia-2030-para-ia-y-medicina-personalizada': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/mhra-publica-estrategia-2030-para-ia-y-medicina-personalizada.md',
-    updated: '2026-11-12',
+    updated: '2026-12-31',
     readingTime: '3 min',
-    seoTitle: 'Estrategia 2030 de la MHRA: IA y regulación más rápida',
+    seoTitle: 'Estrategia 2030 de la MHRA: qué cambia con la IA',
     seoDescription: 'La MHRA publicó su Estrategia 2030: siete prioridades, IA y metas como evaluar en 14 días ciertos ensayos de fase 1. Qué significa.',
     description: 'La MHRA publicó su Estrategia 2030: siete prioridades, IA y metas como evaluar en 14 días ciertos ensayos de fase 1. Qué significa.',
     autor: 'Equipo editorial de Edvanta'
@@ -923,8 +923,8 @@ export const NOTICIAS_REESCRITAS = {
   'reino-unido-adopta-recomendaciones-sobre-ia-sanitaria-y-abre-nueva-fase-de-ai-airlock': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/reino-unido-adopta-recomendaciones-sobre-ia-sanitaria-y-abre-nueva-fase-de-ai-airlock.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
+    updated: '2026-12-31',
+    readingTime: '4 min',
     seoTitle: 'IA en salud: Reino Unido acepta 44 recomendaciones',
     seoDescription: 'El gobierno británico aceptó 44 recomendaciones sobre IA en salud y la MHRA abrió la tercera fase de AI Airlock. Qué cambia para los dispositivos.',
     description: 'El gobierno británico aceptó 44 recomendaciones sobre IA en salud y la MHRA abrió la tercera fase de AI Airlock. Qué cambia para los dispositivos.',
@@ -933,9 +933,9 @@ export const NOTICIAS_REESCRITAS = {
   'fda-finaliza-preguntas-y-respuestas-e14-y-s7b-sobre-riesgo-qt-qtc': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/fda-finaliza-preguntas-y-respuestas-e14-y-s7b-sobre-riesgo-qt-qtc.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
-    seoTitle: 'Riesgo de QT largo: la FDA finaliza la guía E14 y S7B',
+    updated: '2026-12-31',
+    readingTime: '4 min',
+    seoTitle: 'E14 y S7B: guía final de la FDA sobre riesgo QT',
     seoDescription: 'La FDA publicó la versión final de las preguntas y respuestas de las guías ICH E14 y S7B sobre el riesgo de prolongación del QT. Por qué importa.',
     description: 'La FDA publicó la versión final de las preguntas y respuestas de las guías ICH E14 y S7B sobre el riesgo de prolongación del QT. Por qué importa.',
     autor: 'Equipo editorial de Edvanta'
@@ -943,18 +943,18 @@ export const NOTICIAS_REESCRITAS = {
   'fda-publica-borrador-sobre-desempeno-de-dispositivos-que-administran-medicamentos': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/fda-publica-borrador-sobre-desempeno-de-dispositivos-que-administran-medicamentos.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
+    updated: '2026-12-31',
+    readingTime: '4 min',
     seoTitle: 'Plumas, inhaladores e inyectores: borrador de la FDA',
-    seoDescription: 'La FDA publicó un borrador sobre el desempeño de los dispositivos que administran medicamentos y los productos combinados. Comentarios hasta 2027.',
+    seoDescription: 'Borrador de la FDA sobre jeringas, autoinyectores e inhaladores: qué son las características EDDC, qué debe probar el fabricante y qué aplica en Colombia.',
     description: 'La FDA publicó un borrador sobre el desempeño de los dispositivos que administran medicamentos y los productos combinados. Comentarios hasta 2027.',
     autor: 'Equipo editorial de Edvanta'
   },
   'fda-finaliza-guia-para-estudiar-el-efecto-de-medicamentos-sobre-la-conduccion': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/fda-finaliza-guia-para-estudiar-el-efecto-de-medicamentos-sobre-la-conduccion.md',
-    updated: '2026-11-12',
-    readingTime: '3 min',
+    updated: '2026-12-31',
+    readingTime: '4 min',
     seoTitle: 'Medicamentos y conducción: guía final de la FDA',
     seoDescription: 'La FDA publicó su guía final para presentar los estudios que evalúan si un medicamento afecta la capacidad de conducir. Qué medicamentos vigilar.',
     description: 'La FDA publicó su guía final para presentar los estudios que evalúan si un medicamento afecta la capacidad de conducir. Qué medicamentos vigilar.',
@@ -966,7 +966,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Vacunas contra ébola Bundibugyo: requisitos de AMA y EMA',
-    seoDescription: 'La EMA y la Agencia Africana de Medicamentos fijaron los requisitos mínimos para ensayos de vacunas contra el ébola por virus Bundibugyo.',
+    seoDescription: 'Qué estudios en animales se pueden omitir, cuántos voluntarios pide la fase I y cómo va el ensayo que ya empezó. Guía para asuntos regulatorios.',
     description: 'La EMA y la Agencia Africana de Medicamentos fijaron los requisitos mínimos para ensayos de vacunas contra el ébola por virus Bundibugyo.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -976,7 +976,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'ACT EU: asesoría para ensayos clínicos será permanente',
-    seoDescription: 'La asesoría previa de ACT EU para solicitudes de ensayos clínicos en la Unión Europea será permanente desde enero de 2027. Qué significa.',
+    seoDescription: 'La asesoría previa a ensayos clínicos en la Unión Europea será permanente en 2027. Qué resuelve, qué no, y qué exige el INVIMA para investigar en Colombia.',
     description: 'La asesoría previa de ACT EU para solicitudes de ensayos clínicos en la Unión Europea será permanente desde enero de 2027. Qué significa.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -986,7 +986,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Kyinsu: el CHMP amplía su indicación en diabetes tipo 2',
-    seoDescription: 'El CHMP recomienda ampliar Kyinsu a adultos con diabetes tipo 2 mal controlada con insulina basal o GLP-1. Qué cambia y qué falta.',
+    seoDescription: 'Europa quitó el requisito previo de Kyinsu, la pluma semanal de icodec y semaglutida. Resultados de COMBINE 4, riesgo NAION y situación en Colombia.',
     description: 'El CHMP recomienda ampliar Kyinsu a adultos con diabetes tipo 2 mal controlada con insulina basal o GLP-1. Qué cambia y qué falta.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -996,7 +996,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Vacuna H5N1: el CHMP amplía su uso a niños y adolescentes',
-    seoDescription: 'El CHMP recomienda ampliar la vacuna pandémica H5N1 de AstraZeneca a niños desde los 12 meses. Qué significa y qué falta.',
+    seoDescription: 'Europa amplió la vacuna pandémica H5N1 de AstraZeneca a mayores de 18 años. Dosis, evidencia, alergias, cadena de frío y qué debe preparar Colombia.',
     description: 'El CHMP recomienda ampliar la vacuna pandémica H5N1 de AstraZeneca a niños desde los 12 meses. Qué significa y qué falta.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -1006,7 +1006,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Talvey: el CHMP amplía su indicación en mieloma múltiple',
-    seoDescription: 'El CHMP recomienda usar Talvey con daratumumab en mieloma múltiple en recaída tras una terapia previa. Qué cambia y qué falta.',
+    seoDescription: 'La EMA recomienda Talvey desde la primera recaída del mieloma. Resultados de MonumenTAL-3, efectos adversos, interacciones y qué hay en Colombia.',
     description: 'El CHMP recomienda usar Talvey con daratumumab en mieloma múltiple en recaída tras una terapia previa. Qué cambia y qué falta.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -1016,7 +1016,7 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '4 min',
     seoTitle: 'Tryngolza: el CHMP amplía su uso a triglicéridos muy altos',
-    seoDescription: 'El CHMP recomienda ampliar Tryngolza a adultos con triglicéridos de 880 mg/dL o más. Qué muestran CORE y CORE2 y qué falta.',
+    seoDescription: 'Europa autorizó Tryngolza desde 880 mg/dL de triglicéridos. Efecto sobre la pancreatitis, qué vigilar y qué revisar antes en un paciente en Colombia.',
     description: 'El CHMP recomienda ampliar Tryngolza a adultos con triglicéridos de 880 mg/dL o más. Qué muestran CORE y CORE2 y qué falta.',
     autor: 'Equipo editorial de Edvanta'
   },
@@ -1026,16 +1026,16 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-11-12',
     readingTime: '3 min',
     seoTitle: 'Tukysa: el CHMP amplía su uso en cáncer de mama HER2',
-    seoDescription: 'El CHMP recomienda Tukysa con trastuzumab y pertuzumab como mantenimiento en cáncer de mama HER2 metastásico. Qué cambia.',
+    seoDescription: 'Europa autorizó Tukysa como mantenimiento en cáncer de mama HER2 positivo. Resultados, control del hígado, interacciones y cómo se importa a Colombia.',
     description: 'El CHMP recomienda Tukysa con trastuzumab y pertuzumab como mantenimiento en cáncer de mama HER2 metastásico. Qué cambia.',
     autor: 'Equipo editorial de Edvanta'
   },
   'programa-arc-de-fda-publica-informe-anual-sobre-medicamentos-para-enfermedades-raras': {
     contenidoPropio: true,
     mdPath: '/articulos/articulos_edvanta/noticias-internacionales/programa-arc-de-fda-publica-informe-anual-sobre-medicamentos-para-enfermedades-raras.md',
-    updated: '2026-11-12',
-    readingTime: '4 min',
-    seoTitle: 'Programa ARC de la FDA: informe de su cuarto año',
+    updated: '2026-12-31',
+    readingTime: '3 min',
+    seoTitle: 'Programa ARC de la FDA: informe 2026 de enfermedades raras',
     seoDescription: 'La FDA publica el informe anual del programa ARC sobre enfermedades raras: plan 2025-2030, LEADER 3D, RDEA y participación de pacientes.',
     description: 'La FDA publica el informe anual del programa ARC sobre enfermedades raras: plan 2025-2030, LEADER 3D, RDEA y participación de pacientes.',
     autor: 'Equipo editorial de Edvanta'

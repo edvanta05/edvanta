@@ -1,60 +1,71 @@
-**La MHRA del Reino Unido autorizó el 2 de octubre de 2026 Korjuny (catumaxomab) para tratar la ascitis maligna, la acumulación de líquido con células cancerosas en el abdomen, en adultos para quienes el tratamiento estándar del cáncer ya no es posible.** El anuncio se publicó el 7 de octubre.
+El catumaxomab (Korjuny) recibió autorización de la MHRA el 2 de octubre de 2026 para la ascitis maligna, la acumulación de líquido con células cancerosas en el abdomen. Se usa en adultos cuando el tratamiento habitual del cáncer ya no es posible. No cura el tumor: busca espaciar los drenajes [1].
 
-## Lo que autorizó la MHRA
+> **En resumen**
+> - Se aplica dentro del abdomen por un catéter, en cuatro infusiones de dosis creciente.
+> - El tumor debe tener la proteína EpCAM.
+> - La mediana de tiempo vivo y sin nueva punción fue de 46 días, frente a 11 con drenaje solo.
+> - No aparece con registro vigente en Colombia.
 
-- **Medicamento:** catumaxomab (Korjuny), un anticuerpo monoclonal.
-- **Para quién:** adultos con ascitis maligna cuando el tratamiento estándar contra el cáncer ya no es factible.
-- **Cómo actúa:** se une a la molécula de adhesión de células epiteliales (EpCAM), una proteína presente en ciertas células cancerosas, incluidas las del líquido ascítico, y activa células del sistema inmune para que las destruyan.
-- **Titular:** Atnahs Pharma UK Limited. Se autorizó por el procedimiento de reconocimiento internacional.
+## ¿Cómo actúa el catumaxomab?
 
-## Cómo se administra
+Es un anticuerpo que se une a dos blancos a la vez: EpCAM, en la célula tumoral, y CD3, en el linfocito T. Al acercarlos, el sistema inmune ataca la célula cancerosa [2]. De ese mismo mecanismo vienen muchos efectos adversos: fiebre, escalofríos y síndrome de liberación de citocinas [1].
 
-Lo aplica un equipo con experiencia en cáncer, mediante un catéter directamente en la cavidad abdominal, en cuatro infusiones con dosis crecientes.
+## ¿Qué mostró el estudio?
 
-## La evidencia
+Se asignaron 258 personas a drenaje más catumaxomab o a drenaje solo [3].
 
-El estudio principal incluyó a 258 pacientes con ascitis maligna y cáncer EpCAM positivo, que ya no tenían opciones de quimioterapia o para quienes no era adecuada.
+| Resultado (medianas) [3] | Con catumaxomab | Drenaje solo |
+|---|---|---|
+| Supervivencia libre de punción | 46 días | 11 días |
+| Tiempo hasta el siguiente drenaje | 77 días | 13 días |
 
-| Tratamiento | Tiempo hasta necesitar un nuevo drenaje |
-|---|---|
-| Catumaxomab después de la paracentesis | Cerca de 46 días |
-| Solo paracentesis | 11 días |
+Los dos resultados se confunden con frecuencia. La **supervivencia libre de punción** cuenta como evento tanto una nueva punción como la muerte, y por eso es más corta. El **tiempo hasta el siguiente drenaje** mide solo eso.
 
-La paracentesis es el procedimiento con el que se drena el líquido del abdomen con una aguja. Alargar el tiempo entre drenajes significa menos procedimientos y menos molestias para el paciente.
+La supervivencia global mostró una tendencia favorable, sin diferencia concluyente en el conjunto. En las 66 personas con cáncer gástrico fue de 71 días frente a 44 [3]. Es un beneficio medido en semanas, que conviene explicar con claridad a la persona y a su familia.
 
-## Efectos adversos
+## ¿Qué debe revisar el servicio farmacéutico?
 
-Los más frecuentes son náuseas, vómito, diarrea, dolor abdominal, fiebre, escalofríos, fatiga y síndrome de liberación de citoquinas, una reacción inflamatoria que se vigila durante el tratamiento.
+- **Resultado de EpCAM** antes de solicitarlo: la ficha europea exige confirmarlo [2].
+- **Vía intraperitoneal.** El rótulo debe impedir que se confunda con una infusión intravenosa.
+- **Dosis distinta en cada infusión.** El ensayo usó 10, 20, 50 y 150 *micro*gramos en los días 0, 3, 7 y 10 [3]. Un error entre microgramos y miligramos sería de mil veces.
+- **Plan para la reacción inmune**, con vigilancia y manejo de fiebre, náusea, dolor abdominal e hipotensión.
+- **Infección activa o deterioro general**, que el equipo debe valorar antes de cada infusión.
 
-## Por qué importa
+El [curso de inmunoterapia oncológica](/curso-de-inmunoterapia-oncologica) prepara a químicos farmacéuticos para reconocer este tipo de toxicidad y coordinar su manejo.
 
-La ascitis maligna aparece en cánceres avanzados, como los de ovario, estómago, colon o páncreas. Produce distensión abdominal, dolor, falta de aire y pérdida del apetito. Es una noticia centrada en la calidad de vida: no cura el cáncer, pero puede reducir la carga de los drenajes repetidos.
+## ¿Qué significa para Colombia?
 
-## Qué significa para Colombia
+El catumaxomab no figura en el listado vigente del INVIMA [4]. La Unión Europea ya lo había autorizado el 10 de febrero de 2025 [2], y la MHRA usó su procedimiento de reconocimiento internacional [1]. Una autorización extranjera no permite ofrecerlo ni importarlo sin el trámite colombiano.
 
-La autorización de la MHRA aplica en el Reino Unido. En Colombia, el registro sanitario se consulta en la [base del INVIMA](https://www.invima.gov.co/consulta-registros-sanitarios). Los pacientes y sus familias deben revisar las opciones de manejo de la ascitis con el equipo de oncología y de cuidados paliativos.
+## Capacitación en inmunoterapia para químicos farmacéuticos
+
+El curso de Inmunoterapia Oncológica de Edvanta dura 20 horas virtuales. Cuesta COP 100.000 en los primeros 7 días y COP 143.000 después. Puedes revisar la primera unidad antes de comprar. El certificado es de educación informal.
 
 ## Preguntas frecuentes
 
-### ¿Qué es el catumaxomab?
+### ¿El catumaxomab cura el cáncer?
 
-Es un anticuerpo monoclonal que se une a la proteína EpCAM de las células cancerosas y activa el sistema inmune contra ellas.
+No. Trata la acumulación de líquido y busca reducir la necesidad de drenajes [1].
 
-### ¿Qué es la ascitis maligna?
+### ¿Reemplaza el drenaje?
 
-La acumulación de líquido con células cancerosas en el abdomen, frecuente en cánceres avanzados.
+No del todo. En el estudio se aplicó después de drenar el líquido [3].
 
-### ¿Qué beneficio mostró?
+### ¿Cuándo es urgente consultar por ascitis?
 
-En el estudio principal, los pacientes pasaron cerca de 46 días sin necesitar un nuevo drenaje, frente a 11 días con solo paracentesis.
-
-## Fuentes primarias
-
-- **MHRA approves catumaxomab to treat cancer-related fluid build-up in the abdomen.** Medicines and Healthcare products Regulatory Agency (MHRA). 7 de octubre de 2026. https://www.gov.uk/government/news/mhra-approves-catumaxomab-to-treat-cancer-related-fluid-build-up-in-the-abdomen (consultado el 12 de noviembre de 2026).
+Si hay fiebre, dolor abdominal fuerte, vómito que no cede, confusión o dificultad para respirar.
 
 *Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
 
 ## Contenido relacionado
 
-- [Curso gratuito de Inmunoterapia Oncológica](/curso-de-inmunoterapia-oncologica)
-- [Curso gratuito de Quimioterapia Antineoplásica](/curso-de-quimioterapia-antineoplasica)
+- [Curso de Inmunoterapia Oncológica](/curso-de-inmunoterapia-oncologica)
+- [Curso de Quimioterapia Antineoplásica](/curso-de-quimioterapia-antineoplasica)
+- [Medicamentos oncológicos de alto costo](/vademecum/medicamentos-oncologicos-de-alto-costo)
+
+## Referencias
+
+1. Medicines and Healthcare products Regulatory Agency (MHRA). MHRA approves catumaxomab to treat cancer-related fluid build-up in the abdomen [Internet]. Londres: MHRA; 7 oct 2026 [citado 31 dic 2026]. Disponible en: [gov.uk](https://www.gov.uk/government/news/mhra-approves-catumaxomab-to-treat-cancer-related-fluid-build-up-in-the-abdomen)
+2. European Medicines Agency (EMA). Korjuny: EPAR [Internet]. Ámsterdam: EMA; autorización del 10 feb 2025 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/korjuny)
+3. Heiss MM, Murawa P, Koralewski P, Kutarska E, Kolesnik OO, Ivanchenko VV, et al. The trifunctional antibody catumaxomab for the treatment of malignant ascites due to epithelial cancer: Results of a prospective randomized phase II/III trial. Int J Cancer. 2010;127(9):2209-21. doi: [10.1002/ijc.25423](https://doi.org/10.1002/ijc.25423). PMID: [20473913](https://pubmed.ncbi.nlm.nih.gov/20473913/).
+4. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)

@@ -1,50 +1,67 @@
-**Científicos de la MHRA del Reino Unido, junto con el GSK Vaccines Institute for Global Health, publicaron en octubre de 2026 un estudio preclínico sobre una vacuna contra el estreptococo del grupo A que se aplica sin aguja, por la nariz o debajo de la lengua.** En ratones, produjo respuestas inmunes fuertes en las mucosas, donde empieza la infección, y en todo el cuerpo. Todavía no existe ninguna vacuna autorizada contra esta bacteria.
+Todavía no existe una vacuna autorizada contra el estreptococo del grupo A. Científicos de la MHRA y de GSK probaron en ratones una candidata sin aguja, por la nariz o bajo la lengua, que produjo anticuerpos en sangre y en mucosas. Es un avance de laboratorio, no una vacuna disponible [1].
 
-## Lo que encontró el estudio
+> **En resumen**
+> - El estudio se hizo solo en ratones.
+> - Midió respuesta inmune. No demostró que los animales quedaran protegidos.
+> - Faltan los ensayos en personas, y muchas candidatas no los superan.
+> - Mientras tanto, la infección se diagnostica y se trata con los medios de siempre.
 
-- **Quiénes:** científicos de la MHRA y del GSK Vaccines Institute for Global Health. El estudio se publicó en la revista *Human Vaccines & Immunotherapeutics*.
-- **La vacuna:** usa la tecnología GMMA, pequeñas vesículas que las bacterias liberan de forma natural, como transportador del carbohidrato del estreptococo A y como adyuvante.
-- **La vía:** nasal o sublingual, sin aguja.
-- **El resultado:** respuestas inmunes fuertes en las mucosas y en todo el organismo, lo que apoya una posible protección contra la enfermedad invasiva.
-- **La etapa:** preclínica, en un modelo en ratones.
+## ¿Por qué se busca una vacuna contra el estreptococo A?
 
-## Por qué importa el estreptococo A
+Se calculan más de 600 millones de infecciones al año en el mundo y más de 500.000 muertes por sus complicaciones. La mayoría son leves, pero algunas dejan secuelas graves, sobre todo en países de ingresos bajos y medios [1]. Una de ellas es la enfermedad cardíaca reumática [2].
 
-Según la MHRA, el estreptococo del grupo A causa más de 600 millones de infecciones al año en el mundo, y sus complicaciones provocan más de 500.000 muertes, sobre todo en países de ingresos bajos y medios. La mayoría de las infecciones son leves, como la faringitis, pero algunas complicaciones dejan secuelas graves o son mortales.
+## ¿Qué probaron los investigadores?
 
-## Las ventajas de una vacuna sin aguja
+La bacteria suele entrar por la garganta o la nariz. La idea fue generar defensas justo allí. La candidata une un carbohidrato del estreptococo A a **GMMA**, pequeñas vesículas que las bacterias liberan de forma natural. Cumplen dos funciones: transportan el antígeno y estimulan la respuesta inmune [2].
 
-Una vacuna nasal o sublingual podría ser más fácil de aplicar, de transportar y de aceptar, sobre todo en campañas masivas y en niños. Además, al prevenir infecciones, las vacunas ayudan a reducir el uso de antibióticos y, con ello, la resistencia antimicrobiana.
+| Pregunta | Lo que muestra el estudio [2] |
+|---|---|
+| ¿Produjo anticuerpos en sangre? | Sí, IgG |
+| ¿Y en mucosas? | Sí, IgA en boca, nariz, intestino y vagina |
+| ¿Cómo quedó frente a otra vacuna conjugada con adyuvante? | Similar o mejor |
+| ¿Evitó la infección? | El resumen publicado no informa una prueba de protección |
+| ¿Funciona en personas? | No se sabe |
 
-## Lo que falta
+La última fila es la que más se pierde en los titulares. Los niveles de anticuerpos orientan, pero no reemplazan un ensayo clínico.
 
-Un resultado en ratones es un primer paso. Antes de llegar a las personas, una vacuna debe pasar por más estudios preclínicos y por ensayos clínicos de fase 1 a 3 que demuestren su seguridad y su eficacia.
+## ¿Qué falta para que sea una vacuna?
 
-## Qué significa para Colombia
+Fabricarla con calidad uniforme, probar su seguridad en voluntarios, definir dosis y número de aplicaciones, y demostrar que previene la enfermedad. En una vacuna nasal se suma otra pregunta: si la respuesta se mantiene cuando hay congestión o infecciones frecuentes.
 
-Es una investigación en etapa temprana. Las vacunas que se usan en Colombia requieren registro sanitario del INVIMA y se incorporan al programa nacional según las decisiones de las autoridades de salud.
+Para químicos farmacéuticos, el caso sirve como ejercicio de lectura crítica. El [curso de registro sanitario de vacunas](/curso-de-registro-sanitario-de-vacunas) dedica clases a las plataformas conjugadas, a las fases clínicas y a la diferencia entre inmunogenicidad y eficacia.
+
+## ¿Qué significa para Colombia?
+
+No hay un producto que solicitar, importar o registrar. Si una vacuna de este tipo llegara algún día, tendría que evaluarla el INVIMA como medicamento biológico, según el Decreto 1782 de 2014 [3].
+
+## ¿Qué curso enseña a evaluar una vacuna?
+
+El de Registro Sanitario de Vacunas de Edvanta, útil para quien trabaja en asuntos regulatorios o programas de inmunización. Dura 20 horas virtuales. Cuesta COP 100.000 en los primeros 7 días y COP 143.000 después. Entrega un certificado de educación informal.
 
 ## Preguntas frecuentes
 
-### ¿Ya existe una vacuna contra el estreptococo A?
+### ¿Puedo vacunarme hoy contra el estreptococo A?
 
-No. Según la MHRA, no hay ninguna vacuna autorizada contra esta bacteria.
+No. No hay ninguna vacuna autorizada contra esta bacteria [1].
 
-### ¿En qué etapa está esta vacuna?
+### ¿La vacuna del neumococo protege contra el estreptococo A?
 
-En etapa preclínica: se probó en ratones.
+No. Son bacterias distintas, aunque el nombre se parezca.
 
-### ¿Qué es la tecnología GMMA?
+### ¿Cuándo consultar por una infección de garganta?
 
-El uso de pequeñas vesículas que liberan las bacterias como transportador del antígeno y como adyuvante de la vacuna.
+Pide atención si hay fiebre con dolor fuerte al tragar. Ve a urgencias si hay dificultad para respirar, babeo, piel muy enrojecida y dolorosa, o decaimiento marcado. No tomes antibióticos que sobraron de otra ocasión.
 
-## Fuentes primarias
-
-- **New MHRA research puts needle-free Strep A vaccine within reach.** Medicines and Healthcare products Regulatory Agency (MHRA). 27 de octubre de 2026. https://www.gov.uk/government/news/new-mhra-researchputs-needle-free-strep-a-vaccinewithin-reach (consultado el 12 de noviembre de 2026).
-
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
 
 ## Contenido relacionado
 
-- [Curso gratuito de Registro Sanitario de Vacunas](/curso-de-registro-sanitario-de-vacunas)
-- [Guía: cursos de estudios preclínicos](/articulos/cursos-gratis-estudios-preclinicos)
+- [Curso de Registro Sanitario de Vacunas](/curso-de-registro-sanitario-de-vacunas)
+- [Curso de Registro Sanitario de Medicamentos Biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos)
+- [Guía: estudios preclínicos](/articulos/cursos-gratis-estudios-preclinicos)
+
+## Referencias
+
+1. Medicines and Healthcare products Regulatory Agency (MHRA). New MHRA research puts needle-free Strep A vaccine within reach [Internet]. Londres: MHRA; 27 oct 2026 [citado 31 dic 2026]. Disponible en: [gov.uk](https://www.gov.uk/government/news/new-mhra-researchputs-needle-free-strep-a-vaccinewithin-reach)
+2. Ozanne J, Saydam M, Palmieri E, Di Benedetto R, Aktar A, Carducci M, et al. GMMA as adjuvant and carrier for mucosal delivery of group A streptococcus glycoconjugate vaccine. Hum Vaccin Immunother. 2026;22(1):2740963. doi: [10.1080/21645515.2026.2740963](https://doi.org/10.1080/21645515.2026.2740963). PMID: [42895442](https://pubmed.ncbi.nlm.nih.gov/42895442/).
+3. Colombia. Ministerio de Salud y Protección Social. Decreto 1782 de 2014, por el cual se establecen los requisitos y el procedimiento para las evaluaciones farmacológica y farmacéutica de los medicamentos biológicos en el trámite del registro sanitario [Internet]. Bogotá: Minsalud; 2014 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_1782_2014.htm)

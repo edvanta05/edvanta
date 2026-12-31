@@ -160,6 +160,7 @@ for (const g of GUIAS_CONDICIONES) {
   if (vistos.has(slug)) throw new Error(`Repetida: ${slug}`);
   vistos.add(slug);
   const texto = markdown(g);
+  if (!process.argv.includes('--sobrescribir')) throw new Error('Los artículos publicados ya están reescritos con referencias que este generador borraría. Edítalos a mano. Para regenerarlos de todos modos, usa --sobrescribir.');
   writeFileSync(`${DIR_MD}/${slug}.md`, texto);
   const palabras = texto.split(/\s+/).length;
   entradas.push({

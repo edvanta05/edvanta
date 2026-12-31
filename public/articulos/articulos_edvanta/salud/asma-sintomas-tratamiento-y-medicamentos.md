@@ -60,7 +60,7 @@ Si te formularon prednisona más de una vez en el último año, pide que te vea 
 
 Cuando las crisis siguen con un tratamiento alto y bien usado, el especialista estudia qué tipo de inflamación hay. Según el resultado puede agregar un biológico: omalizumab [7], mepolizumab [8], benralizumab [9], dupilumab [10] o tezepelumab [11]. Son inyecciones que se suman a los inhaladores, no los reemplazan.
 
-Diferencias entre aparatos y dudas de uso en [inhaladores para el asma](/articulos/inhaladores-para-el-asma-preguntas-frecuentes). Si te preocupan los corticoides, lee [sus efectos secundarios](/articulos/corticoides-inhalados-efectos-secundarios).
+Diferencias entre aparatos y dudas de uso en [inhaladores para el asma](/articulos/inhaladores-para-el-asma-preguntas-frecuentes).
 
 ## La técnica: lo que más se corrige en consulta
 

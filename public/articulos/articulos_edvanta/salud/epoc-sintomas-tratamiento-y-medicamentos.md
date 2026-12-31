@@ -57,7 +57,6 @@ Es lo que propone la guía GOLD 2027 [2]. A todos se les formula además un inha
 - **Triple inhalado** (LABA, LAMA y corticoide): enjuágate la boca después. El corticoide puede aumentar el riesgo de neumonía, así que fiebre y flema nueva se consultan [7].
 - **[Salbutamol](/articulos/salbutamol-para-que-sirve):** alivia rápido. Puede dar temblor y palpitaciones [8].
 
-Más sobre los [corticoides inhalados y sus efectos](/articulos/corticoides-inhalados-efectos-secundarios).
 
 Si solo usas un inhalador de corticoide con LABA, pregunta si sigue siendo lo mejor. La guía actual no promueve esa combinación en la EPOC, salvo que también tengas asma [2].
 

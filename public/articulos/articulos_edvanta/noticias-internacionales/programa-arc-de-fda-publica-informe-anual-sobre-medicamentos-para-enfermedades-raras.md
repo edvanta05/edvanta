@@ -1,68 +1,71 @@
-**La FDA publicó el informe anual del cuarto año del programa Accelerating Rare disease Cures (ARC), la iniciativa del Centro de Evaluación e Investigación de Medicamentos (CDER) que coordina el trabajo regulatorio sobre enfermedades raras. El documento resume lo hecho entre julio de 2025 y julio de 2026 y presenta el plan estratégico 2025-2030.**
+El programa ARC (*Accelerating Rare disease Cures*) coordina el trabajo de la FDA para que haya más medicamentos contra enfermedades raras. Su cuarto informe anual destaca que 23 de los 46 medicamentos novedosos que aprobó el centro CDER en 2025, la mitad, fueron para estas enfermedades [1].
 
-## Qué es el programa ARC
+> **En resumen**
+> - ARC orienta, capacita y conecta. No aprueba medicamentos ni financia tratamientos.
+> - El informe cubre de julio de 2025 a julio de 2026.
+> - Sus casos y guías son gratuitos y sirven para aprender a diseñar estudios con pocos pacientes.
+> - Una aprobación de la FDA no da acceso automático en Colombia.
 
-Una enfermedad rara es la que afecta a menos de 200.000 personas en Estados Unidos. La FDA estima que entre 25 y 30 millones de estadounidenses, cerca de 1 de cada 10, viven con alguna de las aproximadamente 10.000 enfermedades raras conocidas. El desarrollo de medicamentos para estas enfermedades es complejo por el tamaño pequeño de las poblaciones, la falta de historia natural y la ausencia de precedentes regulatorios.
+## ¿Qué hizo el programa este año?
 
-El programa ARC nació en 2022 para coordinar las actividades de CDER en enfermedades raras y aumentar el número de tratamientos disponibles. Lo lidera la Oficina de Nuevos Medicamentos (OND), en colaboración con otras oficinas de CDER y con centros de la FDA como CBER, CDRH y el Centro de Excelencia en Oncología.
+| Actividad | Resultado informado [1] |
+|---|---|
+| LEADER 3D | Seis casos nuevos, para un total de 12, sobre diseño de estudios y desarrollo |
+| Reuniones externas con pacientes | 10 sobre desarrollo centrado en el paciente y 11 sesiones de escucha |
+| START | Siete programas de desarrollo con comunicación más frecuente con la FDA |
+| RDEA | Apoyo para crear medidas de eficacia. Segundo taller el 18 de mayo de 2026 |
+| Grupo de enfermedades raras FDA, EMA y Canadá | 12 reuniones en el periodo y 83 desde 2016 |
 
-## El plan estratégico 2025-2030
+Las enfermedades raras afectan, según el informe, a entre 25 y 30 millones de personas en Estados Unidos. Allá se considera rara la que tienen menos de 200.000 habitantes [1].
 
-El informe presenta un plan de cinco años organizado en tres objetivos:
+## ¿Por qué es tan difícil estudiar estos medicamentos?
 
-1. **Innovación científica y regulatoria:** desarrollar herramientas y marcos para estudiar enfermedades raras.
-2. **Participación y educación:** fortalecer el diálogo con la comunidad de enfermedades raras.
-3. **Operaciones:** construir la capacidad interna de CDER para acompañar la innovación.
+Con 40 pacientes en todo el mundo no se puede hacer el ensayo de siempre. Por eso las discusiones de ARC giran alrededor de tres preguntas:
 
-El plan se presenta como un documento vivo, que se adapta a medida que avanza la ciencia y cambian las necesidades de la comunidad.
+1. **¿Qué medir?** Muchas enfermedades raras no tienen una escala validada. Una buena medida debe reflejar algo que el paciente sienta o pueda hacer.
+2. **¿Contra qué comparar?** A veces se usan estudios de historia natural, que muestran cómo evoluciona la enfermedad sin tratamiento.
+3. **¿Cuánta incertidumbre se acepta?** Un beneficio grande en pocas personas puede bastar, siempre que después se sigan recogiendo datos.
 
-## Lo que se hizo en el cuarto año
+Leer un caso de LEADER 3D con estas preguntas es un buen ejercicio de grupo para un servicio farmacéutico o un comité.
 
-El informe detalla varias iniciativas:
+## ¿Qué significa para Colombia?
 
-- **LEADER 3D:** publicó seis nuevos casos de estudio, con lo que la biblioteca llega a 12, y un video animado sobre la selección de dosis en enfermedades raras.
-- **Programa piloto RDEA:** acompaña a los patrocinadores en el desarrollo de desenlaces novedosos para ensayos en enfermedades raras.
-- **Programa piloto START:** admitió siete programas de desarrollo para mejorar la comunicación con la FDA en hitos clave.
-- **RDCA-DAP:** plataforma de datos que reúne información de ensayos, registros y estudios observacionales para caracterizar enfermedades raras.
-- **Participación de pacientes:** la FDA apoyó diez reuniones de desarrollo de fármacos centradas en el paciente y once sesiones de escucha con pacientes.
-- **Divulgación:** el personal del programa participó en 15 eventos públicos y la página web del programa registró 18.869 visitas en el periodo.
+La Ley 1392 de 2010 reconoce las enfermedades huérfanas como de especial interés [2], y el Ministerio de Salud actualiza el listado oficial. La versión que consultamos es la Resolución 23 de 2023 [3].
 
-El informe también menciona la investigación en biomarcadores, los métodos estadísticos para poblaciones pequeñas y el uso de datos del mundo real.
+Un medicamento aprobado por la FDA todavía necesita una de dos cosas para usarse aquí: registro sanitario del INVIMA o una autorización excepcional, como la de los vitales no disponibles del Decreto 481 de 2004 [4]. El químico farmacéutico suele ser quien arma ese camino:
 
-## Por qué importa para asuntos regulatorios
+- Verifica si existe registro o si el medicamento figura en el listado de vitales no disponibles.
+- Reúne diagnóstico, justificación y evidencia.
+- Planea conservación, preparación y seguimiento.
+- Reporta las reacciones adversas. Con tan pocos pacientes, cada reporte pesa más.
 
-Aunque el documento es estadounidense, sirve como referencia para entender cómo un regulador de referencia organiza el trabajo en enfermedades raras. Para un equipo de asuntos regulatorios en Colombia, tres ideas son útiles:
-
-- **Los desenlaces novedosos son un tema central:** en enfermedades raras, los ensayos pequeños obligan a discutir qué mide el beneficio y con qué evidencia.
-- **La participación del paciente ya no es un accesorio:** la FDA la integra en el diseño de ensayos y en la evaluación de desenlaces.
-- **La coordinación entre oficinas importa:** un mismo producto puede tocar varias áreas del regulador, y la coherencia entre ellas acelera las decisiones.
-
-## Qué significa para Colombia
-
-El informe no autoriza ningún medicamento ni cambia las reglas colombianas. En Colombia, cada producto necesita su registro sanitario ante el INVIMA y las decisiones se toman con la evidencia presentada para ese trámite. El valor del documento está en la inteligencia regulatoria: anticipa preguntas que un equipo puede recibir al preparar un expediente para una enfermedad rara.
+El [curso de asuntos regulatorios farmacéuticos en Colombia](/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia) presenta el mapa de autoridades y normas que necesita un químico farmacéutico para moverse en estos trámites. Dura 20 horas virtuales y cuesta COP 100.000 en los primeros 7 días; después, COP 143.000. El certificado es de educación informal.
 
 ## Preguntas frecuentes
 
-### ¿Qué es el programa ARC de la FDA?
+### ¿ARC paga tratamientos o recibe pacientes?
 
-Una iniciativa de CDER, lanzada en 2022, que coordina el trabajo regulatorio sobre enfermedades raras y busca acelerar el desarrollo de tratamientos.
+No. Es un programa interno de la FDA que impulsa el desarrollo de medicamentos [1].
 
-### ¿El informe autoriza medicamentos?
+### ¿Rara y huérfana significan lo mismo?
 
-No. Es un informe de actividad institucional; no aprueba productos ni sustituye las decisiones de las autoridades sanitarias.
+Se usan como sinónimos, pero cada país fija su límite. No traslades la definición de Estados Unidos a un trámite colombiano.
 
-### ¿Cuántas personas viven con enfermedades raras en Estados Unidos?
+### ¿Dónde consulta un paciente si su medicamento está disponible?
 
-La FDA estima entre 25 y 30 millones, cerca de 1 de cada 10 habitantes, con unas 10.000 enfermedades raras conocidas.
-
-## Fuentes primarias
-
-- **Accelerating Rare disease Cures Program. Year Four: Annual Report.** U.S. Food and Drug Administration (FDA), CDER. https://www.fda.gov/media/195846/download?attachment= (consultado el 12 de noviembre de 2026).
+En el registro del INVIMA, con ayuda de su químico farmacéutico, y con el equipo que trata la enfermedad. Desconfía de quien ofrece importarlo sin autorización.
 
 *Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
 
 ## Contenido relacionado
 
-- [Artículo: cursos de ensayos clínicos y buenas prácticas clínicas](/articulos/cursos-de-ensayos-clinicos-y-buenas-practicas-clinicas)
-- [Curso gratuito de Asuntos Regulatorios Farmacéuticos en Colombia](/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia)
-- [Guía: regulación EMA](/articulos/cursos-gratis-regulacion-ema)
+- [Curso de Asuntos Regulatorios Farmacéuticos en Colombia](/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia)
+- [Curso de Importación de Medicamentos Vitales No Disponibles](/curso-de-medicamentos-vitales-no-disponibles)
+- [Cursos de ensayos clínicos y buenas prácticas clínicas](/articulos/cursos-de-ensayos-clinicos-y-buenas-practicas-clinicas)
+
+## Referencias
+
+1. U.S. Food and Drug Administration (FDA). Accelerating Rare disease Cures (ARC) Program. Year four: annual report [PDF en Internet]. Silver Spring (MD): FDA; 2026 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/media/195846/download)
+2. Colombia. Congreso de la República. Ley 1392 de 2010, por medio de la cual se reconocen las enfermedades huérfanas como de especial interés [Internet]. Diario Oficial 47.758; 2 jul 2010 [citado 31 dic 2026]. Disponible en: [secretariasenado.gov.co](http://www.secretariasenado.gov.co/senado/basedoc/ley_1392_2010.html)
+3. Colombia. Ministerio de Salud y Protección Social. Resolución 23 de 2023, por medio de la cual se actualiza el listado de enfermedades huérfanas-raras [Internet]. Bogotá: Minsalud; 4 ene 2023 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-023-de-2023.pdf)
+4. Colombia. Ministerio de la Protección Social. Decreto 481 de 2004, por el cual se dictan normas tendientes a incentivar la oferta de medicamentos vitales no disponibles en el país [Internet]. Diario Oficial 45.466; 19 feb 2004 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_0481_2004.htm)
