@@ -3,7 +3,7 @@
  *  correo-eventos.js — POST /api/correos/eventos
  *
  *  El webhook de Resend (eventos de correo). Configuración en Resend:
- *  Webhooks → Add endpoint → https://edvanta.co/api/correos/eventos,
+ *  Webhooks → Add endpoint → https://api.edvanta.co/api/correos/eventos,
  *  eventos email.* ; su «Signing secret» (whsec_…) va en Coolify como
  *  RESEND_WEBHOOK_SECRET. Sin esa variable responde 503 y no guarda nada.
  *

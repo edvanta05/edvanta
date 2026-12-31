@@ -41,7 +41,7 @@ const u = (url, correo) => conUtm(url, CAMPANA, correo);
 // herramienta de envío las reemplaza (codificadas, llegaban como «{{nombre}}»).
 const waVar = (texto) => `${WA}${texto.split(/({{\w+}})/).map((p) => (/^{{\w+}}$/.test(p) ? p : encodeURIComponent(p))).join('')}`;
 // Precio real del curso completo con certificado (api/lib/precio-certificado.js).
-const o = precioDelCertificado({ certificate_price: OFERTA_CERTIFICADO.porPais.CO }, { pais: 'CO' });
+const o = precioDelCertificado({ certificate_price: 100000 }, { pais: 'CO' });
 const cop = (n) => `COP ${Number(n).toLocaleString('es-CO')}`;
 const DIAS = OFERTA_CERTIFICADO.diasDeLaOferta;
 const CERTIFICADO = `cuesta ${cop(o.precio)} en Colombia si lo compras en tus primeros ${DIAS} días (precio de lista ${cop(o.lista)}), en un solo pago`;

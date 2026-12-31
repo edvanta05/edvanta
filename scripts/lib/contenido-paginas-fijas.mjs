@@ -325,17 +325,19 @@ export function contenidoRecursosEstudiantes(r, { cursosPorArea = [], herramient
 }
 
 /** /guias: kits, guías para pacientes y el aviso de otras plataformas. */
-export function contenidoGuias(guias, kits = [], paraPacientes = [], precio = (p) => String(p)) {
-  const kit = (k) => `<li><strong>${esc(k.nombre)}</strong>${k.tipoTexto ? ` (${esc(k.tipoTexto.toLowerCase())})` : ''}: ${esc(k.objetivo || '')}${k.dirigidoA ? ` Para: ${esc(k.dirigidoA)}` : ''}${typeof k.precio === 'number' ? ` Valor: ${esc(precio(k.precio))}.` : ''}</li>`;
-  const guia = (g) => {
-    const destino = g.to || g.accion?.to || g.accion?.href;
-    const nombre = destino ? `<a href="${esc(destino)}"${g.accion?.tipo === 'externo' ? ' rel="sponsored noopener"' : ''}>${esc(g.nombre)}</a>` : `<strong>${esc(g.nombre)}</strong>`;
-    return `<li>${nombre}: ${esc(g.objetivo || g.necesidad || '')}${typeof g.precio === 'number' ? ` ${esc(precio(g.precio))}.` : ''}${g.accion?.nota ? ` ${esc(g.accion.nota)}` : ''}</li>`;
-  };
+export function contenidoGuias(guias, publicos, coleccion) {
+  const item = (i) => `<li>${i.kit ? `<strong>${esc(i.nombre)}</strong>` : `<a href="${esc(i.to)}">${esc(i.nombre || i.titulo)}</a>`}${i.desc ? `: ${esc(i.desc)}` : ''}${i.para ? ` Para: ${esc(i.para)}.` : ''} ${esc(i.precio)}.${i.kit ? ` Incluye: ${esc(i.producto.kit.items.join('; '))}.` : ''}</li>`;
+  const publico = (p) => [
+    parrafo(p.lead),
+    seccion(p.catalogo.titulo, `${parrafo(p.catalogo.desc)}<ul>${p.items.map(item).join('')}</ul>`),
+    p.id === 'pacientes' ? seccion(coleccion.titulo, `${parrafo(`${coleccion.desc} ${coleccion.precio}.`)}<p><a href="${esc(coleccion.to)}">Quiero la colección</a></p>`) : '',
+    seccion('Lo escribe quien conoce el tema', parrafo(p.autora)),
+    seccion('Antes de pagar', p.preguntas.map(([q, r]) => `<h3>${esc(q)}</h3>${parrafo(r)}`).join('')),
+    parrafo(p.aviso),
+  ].join('');
   return [
-    parrafo(guias.lead),
-    kits.length ? seccion(guias.kits.titulo, `${parrafo(guias.kits.desc)}<ul>${kits.map(kit).join('')}</ul>`) : '',
-    paraPacientes.length ? seccion(guias.pacientes.titulo, `${parrafo(guias.pacientes.desc)}<ul>${paraPacientes.map(guia).join('')}</ul>`) : '',
+    publico(publicos.pacientes),
+    seccion(publicos.profesionales.h1.join(' '), publico(publicos.profesionales)),
     seccion('Cursos de otras plataformas', parrafo(guias.otrasPlataformas)),
   ].join('');
 }

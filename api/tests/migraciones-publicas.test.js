@@ -141,7 +141,7 @@ describe('migraciones públicas, como en producción', () => {
   });
 
   it('cada clase de Habilidades Blandas muestra un solo video, propio o de YouTube, en la versión publicada', async () => {
-    const cursos = await many(db, "SELECT title FROM aula_courses WHERE area = 'Habilidades Blandas' AND deleted_at IS NULL ORDER BY title");
+    const cursos = await many(db, "SELECT title FROM aula_courses WHERE area = 'Habilidades Blandas' AND title <> 'Curso de Inglés A1 para Químicos Farmacéuticos' AND deleted_at IS NULL ORDER BY title"); // el de inglés (344) sigue en borrador
     expect(cursos).toHaveLength(10);
     let videos = 0;
     for (const { title } of cursos) {

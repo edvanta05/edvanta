@@ -116,6 +116,7 @@ export const CURSOS_POR_AVATAR = {
     'curso-de-bpm-en-la-industria-farmaceutica',
     'curso-de-registro-sanitario-de-productos-fitoterapeuticos', 'curso-de-regulacion-de-medicamentos-homeopaticos',
     'curso-de-registro-sanitario-de-suplementos-dietarios', 'curso-de-regulacion-del-cannabis-medicinal',
+    'curso-de-ingles-a1-para-quimicos-farmaceuticos',
   ],
   'madison-clark': [
     'curso-de-bpe-y-preparaciones-magistrales',
@@ -180,6 +181,9 @@ export function avatarDelCurso({ slug, courseId } = {}) {
 
 /** Los cursos para pacientes: la tutora recuerda que no reemplaza la consulta. */
 export const esParaPacientes = (slug) => /-para-pacientes$|^curso-de-autocuidado-/.test(slug || '');
+
+/** Los cursos de inglés: la tutora también conversa y corrige en inglés. */
+export const esDeIngles = (slug) => /^curso-de-ingles-/.test(slug || '');
 
 /** Lo que necesita el aula para dibujarlo. El trato no sale: es de las instrucciones. */
 export function avatarPublico(avatar, curso) {

@@ -31,6 +31,9 @@ export const SALUD = [
   { patron: /^\/mi-cuidado(\/|$)/, tipo: 'herramienta', aviso: 'pie' },
   { patron: /^\/enfermedades\/[^/]+$/, tipo: 'enfermedad', aviso: 'propio' },
   { patron: /^\/articulos\/[^/]+$/, tipo: 'articulo', aviso: 'datos' },
+  // Desde el 31-dic-2026 abre con las guías para pacientes de tiroides.
+  { patron: /^\/guias$/, tipo: 'landing', aviso: 'pie' },
+  { patron: /^\/coleccion$/, tipo: 'landing', aviso: 'propio' },
   { patron: /^\/guia\/[^/]+$/, tipo: 'guia', aviso: 'datos' },
   { patron: /^\/ebooks\/[^/]+$/, tipo: 'ebook', aviso: 'datos' },
   { patron: /^\/br\/guias\/[^/]+$/, tipo: 'guia', aviso: 'propio' },
@@ -46,7 +49,7 @@ export const NO_SALUD = [
   'autores', 'br', 'buscar', 'campus', 'carreras', 'carrito', 'casos-clinicos', 'certificaciones', 'certificados',
   'competencias', 'comunidad', 'concurso-de-articulos-cientificos', 'conecta', 'contacto', 'cuenta', 'curso',
   'cursos', 'cursos-gratis', 'descargo-medico', 'diagnostico', 'ebooks', 'empleo', 'emprendimiento-farmaceutico',
-  'empresas', 'encuesta', 'equipo-editorial', 'escuelas', 'examenes', 'fuentes', 'guias', 'herramientas',
+  'empresas', 'encuesta', 'equipo-editorial', 'escuelas', 'examenes', 'fuentes', 'herramientas',
   'hoja-de-vida', 'instituciones', 'linkedin-farmaceutico', 'metodologia', 'noticias', 'ofertas', 'operacion',
   'oportunidades', 'orientacion-vocacional', 'p', 'politica-de-revision-clinica', 'politica-editorial',
   'practicas-profesionales-farmaceuticas', 'prensa', 'presentacion', 'privacidad', 'profesional',

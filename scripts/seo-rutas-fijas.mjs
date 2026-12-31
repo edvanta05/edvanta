@@ -38,6 +38,7 @@ import {
 import {
   ALIANZAS, CONTACTO, GUIAS, PRENSA, SOBRE_EDVANTA,
 } from '../src/data/edvanta/paginasInstitucionales.js';
+import { COLECCION_TIROIDES, META_GUIAS, PUBLICOS_DE_GUIAS } from '../src/data/edvanta/landingGuias.js';
 import { EDVANTA_EMAIL, EDVANTA_WHATSAPP_URL } from '../src/config/links.js';
 import {
   CONCURSO, EQUIPO_MAXIMO, FUENTES_DEL_CONCURSO, MESES, PALABRAS_MINIMAS, PLAN, RUBRICA, RUTA_CONCURSO,
@@ -206,7 +207,7 @@ for (const escuela of ESCUELAS) {
   });
 }
 
-add('/guias', 'Guías y recursos | Edvanta', 'Kits y guías de Edvanta para profesionales farmacéuticos, guías para pacientes, artículos y herramientas gratuitas para tu carrera.', { tipo: 'CollectionPage', seccion: 'Recursos', enlaces: [['Artículos', '/articulos'], ['Herramientas', '/herramientas'], ['Recursos profesionales', '/recursos']], h1: GUIAS.titulo, contenido: contenidoGuias(GUIAS, KITS_PROFESIONALES, PRODUCTOS.filter((p) => p.publico === 'pacientes' && p.tipo === 'guia'), formatoPrecio) });
+add('/guias', META_GUIAS.title, META_GUIAS.description, { tipo: 'CollectionPage', seccion: 'Recursos', enlaces: [['Guía gratis de levotiroxina', '/recurso/levotiroxina'], ['Artículos', '/articulos'], ['Herramientas', '/herramientas'], ['Recursos profesionales', '/recursos']], h1: PUBLICOS_DE_GUIAS.pacientes.h1.join(' '), contenido: contenidoGuias(GUIAS, PUBLICOS_DE_GUIAS, COLECCION_TIROIDES) });
 
 add('/instituciones', META_INSTITUCIONES.titulo, META_INSTITUCIONES.descripcion, { tipo: 'CollectionPage', seccion: 'Instituciones', enlaces: [['Áreas de capacitación', '/empresas/regentes-de-farmacia'], ['Paquetes institucionales', '/instituciones/paquetes/equipo-que-cuida'], ['Contacto', '/contacto']], contenido: contenidoInstituciones(AREAS_CAPACITACION, PAQUETES) });
 

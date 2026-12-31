@@ -145,6 +145,8 @@ Windows note: use `npm.cmd` if PowerShell blocks `npm.ps1`.
 | `src/pages/contigo/*` | Contigo public pages, Mi cuidado, interest, plans, network and placeholders |
 | `src/components/contigo/ContigoPieces.jsx` | Contigo cards, status chips and illustrative Mi cuidado visual |
 | `src/styles/contigo.css` | Contigo visual tokens and route-card image crops |
+| `src/pages/ColeccionLanding.jsx` + `src/data/coleccion.js` | `/coleccion`: TikTok Ads landing for the thyroid collection (Hotmart, noindex) |
+| `src/lib/tiktokPixel.js` + `src/config/anuncios.js` | TikTok pixel: only on `/coleccion`, only with consent. Setup in `docs/anuncios/tiktok-coleccion.md` |
 | `src/data/atenfarma.js` | AtenFarmaClinic content |
 | `api/server.js` | Express app and health endpoints |
 | `api/lib/catalog.js` | Server-side product prices; source of truth for checkout |
@@ -345,6 +347,17 @@ Backend:
 - Convocatoria pública: `/concurso-de-articulos-cientificos` (`src/pages/edvanta/ConcursoArticulos.jsx`). Plan, rúbrica y mínimos viven en `src/data/edvanta/concurso.js`, que también importa la API: si se mueve, actualizar `Dockerfile.api`. `GET /api/concurso` da premio y fecha solo cuando abre.
 - Ilustraciones: `src/aula/salas/ilustraciones.js` es la lista y `scripts/generar-ilustraciones.mjs` crea `public/img/ilustraciones.svg` (Streamline, CC BY 4.0: conservar el crédito de la caja de herramientas).
 
+## Correos de salas y grupos · Edvanta en territorio
+
+- Agente responsable: `.claude/agents/agente-comunidad-impacto.md`. Plan, reglas y textos: `docs/email-marketing/salas-y-grupos/PLAN-Y-TEXTOS.md`; vista previa con `node scripts/generar-correos-salas.mjs`.
+- `api/lib/aula/correos-salas.js`: seis correos para quien se une a una sala o a un equipo de proyecto (bienvenida, bienvenida a quien abre la sala, primer aporte, recordatorio de la sesión confirmada, resumen en cifras si deja de escribir, bienvenida al equipo según el rol, proyecto publicado) y la convocatoria de una iniciativa. Dos envíos automáticos del panel, **apagados** hasta encenderlos: `ciclo-salas` (`CORREOS_SALAS`) y `convocatorias-iniciativas` (`CORREO_CONVOCATORIAS`).
+- Reglas: ventana de 7 días (encender no escribe a quien se unió hace meses), un correo del ciclo por persona cada 24 horas, de 8 a 20 en Bogotá, nunca a administradores ni a `correos_bajas` (el recordatorio de sesión sí llega a quien se dio de baja de lo comercial, no a rebotes ni quejas). El resumen de la sala lleva solo cifras, nunca mensajes de otras personas.
+- Edvanta en territorio (`api/lib/aula/iniciativas.js`, migraciones `302_aula_iniciativas.sql` y `303_aula_iniciativas_reduccion_de_danos.sql`): seis líneas (salidas de campo, revisión de medicamentos, instituciones de difícil acceso, educación en salud, reducción de riesgos y daños, encuentros). Los correos llevan «Quiero participar» → `/api/correos/iniciativas` (firmado; GET muestra, solo el POST registra, con evidencia en `aula_iniciativas_interes`). Las convocatorias llegan solo a quien pidió esa línea.
+- Iniciativas: `/aula/admin/comunidad` › En territorio. Nacen en preparación; para convocar, el servidor y un CHECK exigen fecha futura, cupos, químico farmacéutico responsable y municipio (o virtual). «Realizada» guarda solo cifras (participantes, beneficiados). Sin datos de pacientes en ninguna parte.
+- Los enlaces de baja y de interés de estos correos usan `API_URL` (en `edvanta.co`, `/api` responde 404 en Amplify).
+- Portafolio de proyectos EET-01 a EET-06 (`api/lib/aula/territorio/`): una línea = un proyecto con acta, plan de gestión, jornada piloto, estrategia de marketing y referencias en norma Vancouver (ICMJE y Citing Medicine), con normas colombianas vigentes y artículos de PubMed en `fuentes.js`. Nada se cita de memoria. En el aula: Comunidad › En territorio › Proyectos (fase y cifras calculadas desde las jornadas; «Crear la jornada piloto» la guarda en preparación, sin correos). Documentos: `node scripts/generar-proyectos-territorio.mjs` → `docs/proyectos/edvanta-en-territorio/`. Pruebas: `api/tests/proyectos-territorio.test.js` (citas en orden y completas, documentos al día).
+- Pruebas: `api/tests/correos-salas.test.js`. La sala abre un canal con `?ver=conversacion&canal=dudas|casos|general`.
+
 ## Programa de afiliados
 
 - Página pública `/programa-de-afiliados` (`/afiliados` es el aviso legal, no el programa), panel `/aula/afiliados` y administración `/aula/admin/afiliados`. Textos y condiciones en `src/data/edvanta/programaAfiliados.js`; las cifras que se aplican (20 %, 30 días de atribución, 15 de validación) en `api/lib/afiliados.js`. Una prueba exige que coincidan. Si cambian las condiciones, sube `VERSION_CONDICIONES` en los dos.
@@ -409,6 +422,7 @@ Product IDs are cross-system keys. Do not change a product `id` unless you also 
 Frontend build-time:
 
 - `VITE_API_URL`: optional. Prefer empty in Coolify so frontend uses `/api` relative.
+- `VITE_TIKTOK_PIXEL_ID`: optional. TikTok pixel ID for `/coleccion`; empty = no TikTok code loads.
 - `VITE_FST_APP_REAL_DATA_ENABLED`: `true` enables real-data mode for the FST App (default `false`).
 
 Backend runtime:
@@ -430,6 +444,7 @@ Backend runtime:
 - `ADMIN_TOKEN`
 - `CAMPANA_GESTION_CALIDAD` (empty = off, `simular` = only logs counts per segment, `enviar` = sends in batches), with `CAMPANA_GESTION_CALIDAD_POR_HORA` (50), `CAMPANA_GESTION_CALIDAD_POR_DIA` (80, Bogotá day) and `CAMPANA_GESTION_CALIDAD_TOPE` (500). Marketing email for the quality management course, only to people who opted in (`acepta_novedades`): `api/lib/aula/campana-gestion-calidad.js`, `docs/email-marketing/campana-gestion-calidad/PLAN-Y-TEXTOS.md`.
 - `CORREO_CLASE_SEMANAL` and `CAMPANA_INSTITUCIONES` (empty = off, `simular` = only counts, `enviar` = sends): weekly class email (`api/lib/aula/correo-clases.js`) and one email to institutions that asked for information and opted in (`api/lib/aula/campana-instituciones.js`).
+- `CORREOS_SALAS` and `CORREO_CONVOCATORIAS` (empty = the admin panel switch decides, born off; `simular` = only counts; `enviar` = sends; `apagado` = off): study-room and project-group emails and the Edvanta en territorio calls (`api/lib/aula/correos-salas.js`). Their unsubscribe and interest links use `API_URL`.
 - `BAJAS_SECRET` (optional): signs the one-click unsubscribe links (`/api/correos/baja`, table `correos_bajas`). Falls back to `JWT_SECRET`, which is only read.
 - `RESEND_WEBHOOK_SECRET` (optional): Resend webhook signing secret (`whsec_…`). Enables `POST /api/correos/eventos` (delivered, opened, clicked, bounced, complained), which feeds the contacts CRM and suppresses hard bounces and complaints. Without it the endpoint answers 503. Karla pastes it with `set`.
 - `CRM_SINCRONIZACION` (optional): `apagado` stops the hourly CRM sync. Contacts CRM: `api/lib/aula/crm-contactos.js`, migration `203_aula_crm_contactos.sql`, admin page `/aula/admin/contactos`, controlled document `docs/crm/CRM-CONTACTOS-Y-CORREOS.md` (EDV-CRM-001). The CRM stores no health data: patient/caregiver is an audience, never a condition.

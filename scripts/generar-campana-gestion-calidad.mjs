@@ -24,7 +24,7 @@ const SALIDA = join(RAIZ, 'docs', 'email-marketing', 'campana-gestion-calidad');
 const SITIO = 'https://edvanta.co';
 const curso = { slug: CAMPANA.slugCurso, certificate_price: 60000 };
 const ahora = new Date();
-const bajaUrl = `${SITIO}/api/correos/baja?i=0&t=vista-previa`;
+const bajaUrl = 'https://api.edvanta.co/api/correos/baja?i=0&t=vista-previa';
 const esc = (v) => String(v ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 
 mkdirSync(SALIDA, { recursive: true });
