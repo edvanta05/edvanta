@@ -21,6 +21,7 @@ Production target: `https://edvanta.co`.
 - PayPal (USD, all chargeable products): `api/lib/paypal-tienda.js`, `api/routes/aula/paypal.js`, webhook `https://api.edvanta.co/api/paypal-webhook`. See `docs/PAYPAL.md`.
 - Webhook: `api/routes/mp-webhook.js`.
 - Emails: Brevo via `api/lib/correo.js` (Resend only as fallback). Events webhook: `/api/correos/brevo`.
+- Study rooms and project groups emails + Edvanta en territorio (social and field initiatives): `api/lib/aula/correos-salas.js`, `api/lib/aula/iniciativas.js`, admin `/aula/admin/comunidad` › En territorio. Both sends are off until switched on (`CORREOS_SALAS`, `CORREO_CONVOCATORIAS`). Six lines, each a project (EET-01..06, incl. harm reduction) with charter, plan, marketing and Vancouver references in `api/lib/aula/territorio/`; docs via `node scripts/generar-proyectos-territorio.mjs` → `docs/proyectos/edvanta-en-territorio/`. Agent: `.claude/agents/agente-comunidad-impacto.md`. See `docs/email-marketing/salas-y-grupos/PLAN-Y-TEXTOS.md`.
 - Deploy: Coolify Docker Compose using `docker-compose.yaml`.
 - Frontend image: `Dockerfile`.
 - Backend image: `Dockerfile.api`.

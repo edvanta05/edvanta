@@ -14,6 +14,7 @@ import { entero } from '../../formato';
 import { PenLine, Repeat, Timer, Users } from 'lucide-react';
 import { useToast } from '../../ui/Toast';
 import Concurso from './Concurso';
+import Iniciativas from './Iniciativas';
 
 const ESTADO = {
   propuesto: 'Propuesta por revisar', rechazado: 'No se abrió', proxima: 'Próxima convocatoria', convocatoria: 'Convocatoria abierta', borrador: 'En borrador',
@@ -114,7 +115,8 @@ function Proyecto({ p, hacer, ocupado }) {
   );
 }
 
-const PARTES = [['proyectos', 'Proyectos'], ['concurso', 'Concurso'], ['reportes', 'Reportes'], ['actividad', 'Actividad y retención']];
+const PARTES = [['proyectos', 'Proyectos'], ['iniciativas', 'En territorio'], ['concurso', 'Concurso'], ['reportes', 'Reportes'], ['actividad', 'Actividad y retención']];
+const PROPIAS = ['actividad', 'concurso', 'iniciativas'];
 const MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 const semanaCorta = (ymd) => `${Number(ymd.slice(8, 10))} ${MES[Number(ymd.slice(5, 7)) - 1]}`;
 const porc = (x) => (x === null || x === undefined ? '—' : `${String(x).replace('.', ',')} %`);
@@ -169,7 +171,8 @@ function Actividad() {
 
 export default function Comunidad() {
   const toast = useToast();
-  const [parte, setParte] = useState(useSearchParams()[0].get('ver') === 'concurso' ? 'concurso' : 'proyectos');
+  const pedida = useSearchParams()[0].get('ver');
+  const [parte, setParte] = useState(['concurso', 'iniciativas'].includes(pedida) ? pedida : 'proyectos');
   const [ocupado, setOcupado] = useState(false);
   const proyectos = useAsync(({ signal }) => get('/admin/comunidad/proyectos', { signal }), []);
   const reportes = useAsync(({ signal }) => get('/admin/comunidad/reportes', { signal }), []);
@@ -182,14 +185,15 @@ export default function Comunidad() {
   const resolver = (r, accion) => con(reportes)(() => post(`/admin/comunidad/reportes/${r.tipo}/${r.id}`, { accion }), accion === 'retirar' ? 'Retirado. Ya nadie lo ve.' : 'Reporte resuelto.');
   return (
     <div>
-      <PageHeader title="Muro, salas y proyectos" description="Revisa propuestas, arma los equipos y atiende lo que la gente reporta." />
+      <PageHeader title="Muro, salas y proyectos" description="Revisa propuestas, arma los equipos, abre las jornadas de Edvanta en territorio y atiende lo que la gente reporta." />
       <div className="mb-5 flex flex-wrap gap-2" role="group" aria-label="Qué quieres ver">
         {PARTES.map(([c, n]) => <Button key={c} variant={parte === c ? 'primary' : 'secondary'} aria-pressed={parte === c} onClick={() => setParte(c)}>{n}{c === 'reportes' && cola.length > 0 && ` (${cola.length})`}</Button>)}
       </div>
       {parte === 'actividad' && <Actividad />}
       {parte === 'concurso' && <Concurso />}
-      {!['actividad', 'concurso'].includes(parte) && actual.error && <p role="alert" className={TARJETA}>{actual.error.message} <button type="button" className="underline" onClick={actual.reload}>Volver a intentar</button></p>}
-      {!['actividad', 'concurso'].includes(parte) && !actual.data && !actual.error && <p role="status" className={TARJETA}>Cargando…</p>}
+      {parte === 'iniciativas' && <Iniciativas />}
+      {!PROPIAS.includes(parte) && actual.error && <p role="alert" className={TARJETA}>{actual.error.message} <button type="button" className="underline" onClick={actual.reload}>Volver a intentar</button></p>}
+      {!PROPIAS.includes(parte) && !actual.data && !actual.error && <p role="status" className={TARJETA}>Cargando…</p>}
       {parte === 'proyectos' && proyectos.data && <ul className="grid gap-3">{proyectos.data.proyectos.map((p) => <Proyecto key={p.id} p={p} ocupado={ocupado} hacer={con(proyectos)} />)}</ul>}
       {parte === 'reportes' && reportes.data && (cola.length ? (
         <ul className="grid gap-3">{cola.map((r) => (

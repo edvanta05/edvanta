@@ -20,7 +20,8 @@ import { many, one } from './db.js';
 import { badRequest, conflict, notFound } from './http.js';
 import { boton, cartaCorreo, conUtm, esc, parrafo, saludo } from './correo-diseno.js';
 import { armarCorreo } from './correos-embudo.js';
-import { enlaceDeBaja } from './bajas.js';
+import { enlaceDeBaja, secretoDeBajas } from './bajas.js';
+import { enlaceDeIniciativas } from './iniciativas.js';
 import { PORTADAS_DE_CORREO } from './correo-portadas.js';
 import { correrClaseSemanal } from './correo-clases.js';
 import { audienciaDeOpiniones, correrOpiniones, datosDeOpinion } from './correo-opiniones.js';
@@ -28,6 +29,7 @@ import { audienciaDeInstituciones, correoDeInstituciones, correrCampanaInstituci
 import { correrCorreosEquipo, datosDelEquipo } from './correos-equipo.js';
 import { audienciaDePerfil, correrCorreosPerfil, ejemploDePerfil } from './correos-perfil.js';
 import { HORARIO_DE_ENVIO, horaEnBogota, inicioDelDiaEnBogota, modoDeCampana, primerNombre } from './campana-gestion-calidad.js';
+import { audienciaDeConvocatorias, correoBienvenidaSala, correoConvocatoria, correrCicloSalas, correrConvocatorias } from './correos-salas.js';
 
 export const PLANTILLA_CAMPANA = 'campana-panel';
 const PRUEBA = 'prueba-de-campana';
@@ -35,6 +37,16 @@ export const RITMO = Object.freeze({ porHora: 40, porDia: 150, descansoHoras: 48
 const FRENO = Object.freeze({ quejas: 2, minimo: 20, rebotes: 0.05 });
 
 /* ── Automáticos ────────────────────────────────────────────── */
+
+/**
+ * En la prueba, «Quiero participar» se firma con el mismo envío de prueba
+ * que la baja: muestra la página completa sin registrar nada.
+ */
+function interesDePrueba(siteUrl, bajaUrl) {
+  const id = /[?&]i=(\d+)/.exec(String(bajaUrl || ''))?.[1];
+  const secreto = secretoDeBajas();
+  return id && secreto ? enlaceDeIniciativas(process.env.API_URL || siteUrl, id, secreto) : null;
+}
 
 export const AUTOMATICOS = Object.freeze({
   'opinion-curso': {
@@ -72,6 +84,28 @@ export const AUTOMATICOS = Object.freeze({
       first_name: nombre, correo: 'nombre@institucion.co', title: 'Entrenamiento de la fuerza comercial', empresa: 'Institución de ejemplo',
       course_id: 1, slug: null, lessons_required: 12, lessons_done: 0, duration_minutes: 360, due_at: null, hay_material: true,
     }, siteUrl)),
+  },
+  'ciclo-salas': {
+    nombre: 'Salas de estudio y grupos de proyecto', cuenta: 'cicloSalas', variable: 'CORREOS_SALAS', correr: correrCicloSalas,
+    aQuien: 'A quien se une a una sala o al equipo de un proyecto: bienvenida, primer aporte, recordatorio de la sesión que confirmó, resumen si deja de escribir y aviso de publicación. Con la invitación a Edvanta en territorio.',
+    contar: async (db, now, siteUrl, secreto) => (await correrCicloSalas(db, null, { modo: 'simular', now, siteUrl, secreto, tope: 5000 })).personas,
+    ejemplo: (siteUrl, nombre, bajaUrl) => correoBienvenidaSala({
+      nombre, sala: { id: 1, nombre: 'Insuficiencia cardíaca', descripcion: 'Los cuatro pilares, la titulación y cómo evitar que la persona vuelva al hospital.', area: 'farmacia-clinica', deEdvanta: true, integrantes: 12 },
+    }, { siteUrl, bajaUrl, interesUrl: interesDePrueba(siteUrl, bajaUrl) }),
+  },
+  'convocatorias-iniciativas': {
+    nombre: 'Convocatorias de Edvanta en territorio', cuenta: 'convocatorias', variable: 'CORREO_CONVOCATORIAS', correr: correrConvocatorias,
+    aQuien: 'Cuando abres la convocatoria de una iniciativa: a quienes pidieron las convocatorias de su línea. Una por iniciativa y persona.',
+    contar: async (db, now) => (await audienciaDeConvocatorias(db, { now, tope: 5000 })).length,
+    ejemplo: (siteUrl, nombre, bajaUrl) => correoConvocatoria({
+      nombre,
+      iniciativa: {
+        linea: 'revision-de-medicamentos', titulo: 'Jornada de revisión de medicamentos (ejemplo)', modalidad: 'presencial',
+        descripcion: 'Ejemplo de cómo se verá la convocatoria. Al enviarla, cada dato sale de la iniciativa que guardaste en la administración.',
+        lugar: 'Lugar de la jornada', municipio: 'Municipio', departamento: 'Departamento', iniciaEl: new Date(Date.now() + 14 * 86400000).toISOString(),
+        horas: 4, cupos: 10, requisitos: 'Requisitos de la jornada.', aliado: '', responsable: 'Nombre del químico farmacéutico responsable',
+      },
+    }, { siteUrl, bajaUrl }),
   },
 });
 

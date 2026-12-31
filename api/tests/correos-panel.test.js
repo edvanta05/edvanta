@@ -87,6 +87,7 @@ describe('correos del panel', () => {
     const antesDe = (await a.get('/admin/correos')).data;
     expect(Object.fromEntries(antesDe.automaticos.map((x) => [x.clave, x.encendido]))).toEqual({
       'opinion-curso': false, 'clase-semana': false, 'campana-instituciones': false, 'correos-perfil': true, 'correos-equipo': false,
+      'ciclo-salas': false, 'convocatorias-iniciativas': false,
     });
     expect(antesDe.automaticos.find((x) => x.clave === 'opinion-curso').personas).toBe(2);
 
