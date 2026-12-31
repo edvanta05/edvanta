@@ -25,7 +25,7 @@ const SALIDA = join(RAIZ, 'docs', 'email-marketing', 'ciclo');
 // avance salen de la base (api/lib/aula/correo-datos.js) y el precio de
 // api/lib/precio-certificado.js. Las clases de abajo son las del curso real.
 const SITIO = 'https://edvanta.co';
-const PRECIO_DEL_EJEMPLO = 90000; // el del curso de hipertensión, nivel Especializado
+const PRECIO_DEL_EJEMPLO = 100000; // nivel Avanzado (docs/PRECIOS.md), el de farmacoterapia
 const hoy = new Date();
 const o = precioDelCertificado({ certificate_price: PRECIO_DEL_EJEMPLO }, { pais: 'CO', inscritoEl: hoy, ahora: hoy });
 const cursoUrl = `${SITIO}/aula/curso-de-farmacoterapia-de-la-hipertension-arterial`;
