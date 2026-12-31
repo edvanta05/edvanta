@@ -20,6 +20,7 @@ import {
 import { EMAIL, waLink } from '../config/links';
 import { RUTA_COLECCION } from '../config/anuncios';
 import { clicEnComprar } from '../lib/tiktokPixel';
+import { URGENCIA_CORTA } from '../lib/salud/normasPacientes';
 import { trackEvent } from '../utils/analytics';
 import { updatePageSeo } from '../utils/seo';
 
@@ -95,7 +96,6 @@ export default function ColeccionLanding() {
   const [barra, setBarra] = useState(false);
 
   useEffect(() => {
-    window.scrollTo(0, 0);
     trackEvent('guia_vista', { slug: COLECCION.slug, marca: 'fst', origen: 'landing' });
     return updatePageSeo({
       title: META_COLECCION.titulo,
@@ -244,7 +244,7 @@ export default function ColeccionLanding() {
       <footer className="border-t border-edvanta-border bg-edvanta-bg">
         <div className={`${contenedor} py-8 text-[13px] leading-6 text-edvanta-muted`}>
           <p>Feliz Sin Tiroides es un programa de Edvanta S.A.S., NIT 902.120.527-6, Medellín, Colombia. Contacto: <a href={`mailto:${EMAIL}`} className="font-semibold text-edvanta-deep underline">{EMAIL}</a>. El pago lo procesa Hotmart.</p>
-          <p className="mt-2">Contenido educativo. No constituye diagnóstico ni tratamiento y no reemplaza a tu equipo de salud.</p>
+          <p className="mt-2">Contenido educativo. No constituye diagnóstico ni tratamiento y no reemplaza a tu equipo de salud. Lo escribe y responde por él Karla Hernández, química farmacéutica clínica. {URGENCIA_CORTA}</p>
           <nav aria-label="Políticas" className="mt-3 flex flex-wrap gap-x-5">
             {[['/privacidad', 'Privacidad'], ['/tratamiento-de-datos', 'Tratamiento de datos'], ['/terminos', 'Términos'], ['/reembolsos', 'Reembolsos'], ['/descargo-medico', 'Aviso médico']].map(([href, t]) => (
               <a key={href} href={href} className="inline-flex min-h-11 items-center font-semibold text-edvanta-deep underline underline-offset-4">{t}</a>

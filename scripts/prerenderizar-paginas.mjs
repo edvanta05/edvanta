@@ -23,7 +23,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { conContenidoEstatico } from './lib/contenido-estatico.mjs';
-import { htmlDeAviso } from '../src/lib/salud/normasPacientes.js';
+import { URGENCIA_CORTA, htmlDeAviso } from '../src/lib/salud/normasPacientes.js';
 import { ebookEsDePacientes, guiaEsDePacientes, llevaAvisoEnElPie } from '../src/lib/salud/paginasDeSalud.js';
 import { faqDeTextoDePortada, htmlDeTextoDePortada, textoDePortada } from '../src/data/edvanta/textosDePortada.js';
 import { GRUPOS, fechaDeFuentes } from './lib/fecha-de-fuentes.mjs';
@@ -405,7 +405,7 @@ for (const [publico, u] of Object.entries(UNETE)) {
     canonical: `${SITIO}/coleccion`,
     imagen: `${SITIO}${META_COLECCION.imagen}`,
     robots: 'noindex,follow',
-    cuerpo: `<main><h1>Tu tiroides, explicada por una química farmacéutica que vive sin la suya</h1><p>${esc(COLECCION.nombre)}: 11 guías digitales. Precio: ${esc(COLECCION.precio)} ${esc(COLECCION.moneda)}, un solo pago. ${COLECCION.garantiaDias} días de garantía.</p><p><a href="${esc(COLECCION.pago)}">Comprar en Hotmart</a></p>${GRUPOS.map((g) => `<h2>${esc(g.titulo)}</h2><ul>${g.guias.map((k) => `<li>${esc(GUIAS[k].titulo)}: ${esc(GUIAS[k].texto)}</li>`).join('')}</ul>`).join('')}<h2>Qué incluye</h2><ul>${INCLUYE.map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p>${esc(LIMITE)}</p><h2>Antes de comprar</h2>${PREGUNTAS.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}<p>Edvanta S.A.S., NIT 902.120.527-6, Medellín, Colombia. <a href="/privacidad">Privacidad</a> · <a href="/terminos">Términos</a> · <a href="/reembolsos">Reembolsos</a></p></main>`,
+    cuerpo: `<main><h1>Tu tiroides, explicada por una química farmacéutica que vive sin la suya</h1><p>${esc(COLECCION.nombre)}: 11 guías digitales. Precio: ${esc(COLECCION.precio)} ${esc(COLECCION.moneda)}, un solo pago. ${COLECCION.garantiaDias} días de garantía.</p><p><a href="${esc(COLECCION.pago)}">Comprar en Hotmart</a></p>${GRUPOS.map((g) => `<h2>${esc(g.titulo)}</h2><ul>${g.guias.map((k) => `<li>${esc(GUIAS[k].titulo)}: ${esc(GUIAS[k].texto)}</li>`).join('')}</ul>`).join('')}<h2>Qué incluye</h2><ul>${INCLUYE.map((t) => `<li>${esc(t)}</li>`).join('')}</ul><p>${esc(LIMITE)}</p><h2>Antes de comprar</h2>${PREGUNTAS.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join('')}<p>Lo escribe y responde por él Karla Hernández, química farmacéutica clínica. ${URGENCIA_CORTA}</p><p>Edvanta S.A.S., NIT 902.120.527-6, Medellín, Colombia. <a href="/descargo-medico">Aviso médico</a> · <a href="/privacidad">Privacidad</a> · <a href="/terminos">Términos</a> · <a href="/reembolsos">Reembolsos</a></p></main>`,
   }));
 }
 

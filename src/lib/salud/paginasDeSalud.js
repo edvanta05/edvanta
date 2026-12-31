@@ -32,7 +32,7 @@ export const SALUD = [
   { patron: /^\/enfermedades\/[^/]+$/, tipo: 'enfermedad', aviso: 'propio' },
   { patron: /^\/articulos\/[^/]+$/, tipo: 'articulo', aviso: 'datos' },
   // Desde el 31-dic-2026 abre con las guías para pacientes de tiroides.
-  { patron: /^\/guias$/, tipo: 'landing', aviso: 'propio' },
+  { patron: /^\/guias$/, tipo: 'landing', aviso: 'pie' },
   { patron: /^\/coleccion$/, tipo: 'landing', aviso: 'propio' },
   { patron: /^\/guia\/[^/]+$/, tipo: 'guia', aviso: 'datos' },
   { patron: /^\/ebooks\/[^/]+$/, tipo: 'ebook', aviso: 'datos' },

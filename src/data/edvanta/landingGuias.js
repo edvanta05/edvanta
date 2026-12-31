@@ -55,7 +55,7 @@ const PACIENTES = {
   ],
   items: [
     { guia: 'aprende-a-comer-con-hipotiroidismo', titulo: 'Qué comer con hipotiroidismo', tema: 'comer', claves: 'dieta comida alimentacion recetas desayuno metabolismo' },
-    { guia: 'desinflama-tu-estomago-21-dias', titulo: '21 días para desinflamar tu estómago', tema: 'comer', claves: 'alimentacion dieta digestion inflamacion gastritis colon plan antiinflamatorio' },
+    { guia: 'desinflama-tu-estomago-21-dias', titulo: 'Tu estómago: plan de alimentación de 21 días', tema: 'comer', claves: 'alimentacion dieta digestion inflamacion gastritis colon plan antiinflamatorio' },
     { guia: 'nutrir-tu-tiroides-hashimoto', titulo: 'Qué comer con Hashimoto', tema: 'comer', claves: 'alimentacion dieta comida autoinmune antiinflamatorio' },
     { guia: 'jugos-digestivos-para-tu-tiroides', titulo: 'Jugos antiinflamatorios para tu tiroides', tema: 'comer', claves: 'recetas alimentacion digestion bebidas' },
     { guia: 'alimentacion-antiinflamatoria', titulo: 'Alimentación antiinflamatoria para tu tiroides', tema: 'comer', claves: 'dieta comida recetas alimentacion inflamacion' },
