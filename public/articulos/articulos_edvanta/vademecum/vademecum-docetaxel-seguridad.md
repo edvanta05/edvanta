@@ -47,6 +47,13 @@ Advertencias principales:
 - Neutropenia: reducir la dosis en ciclos posteriores si hubo neutrófilos menores de 500/mm³ más de una semana o neutropenia febril [1].
 - Insuficiencia hepática: con bilirrubina por encima del límite normal, o transaminasas y fosfatasa alcalina muy elevadas, solo se usa si está estrictamente indicado [1].
 - Retención de líquidos y reacciones de hipersensibilidad: premedicación con corticoide [1].
+- Enterocolitis en pacientes con neutropenia, que puede ser mortal: el dolor abdominal con fiebre o diarrea se valora de inmediato [1].
+- Reacciones cutáneas graves: síndrome de Stevens-Johnson, necrólisis epidérmica tóxica y pustulosis exantemática [1].
+- Neumonitis y dificultad respiratoria aguda: interrumpir hasta tener el diagnóstico [1].
+- Insuficiencia cardíaca, sobre todo con trastuzumab y tras antraciclinas: evaluación cardíaca antes de iniciar [1].
+- Segundas neoplasias, incluida la leucemia mieloide aguda, y síndrome de lisis tumoral [1].
+- Neuropatía periférica grave, que exige reducir la dosis, y edema macular cistoide [1].
+- Daño fetal: anticoncepción hasta 2 meses después en mujeres y 4 meses después en hombres [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -54,7 +61,7 @@ Advertencias principales:
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir, voriconazol) | Aumentan la exposición y la toxicidad | Evitar el uso concomitante [1] |
+| Inhibidores potentes del CYP3A4 (ketoconazol, itraconazol, claritromicina, ritonavir, voriconazol) | Aumentan la exposición y la toxicidad | Evitar; si no se puede, vigilar de cerca y valorar un ajuste de la dosis [1] |
 | Medicamentos sensibles al alcohol | El alcohol del medicamento puede alterar sus efectos | Considerarlo en la validación [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.

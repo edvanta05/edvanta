@@ -49,6 +49,12 @@ Advertencias principales:
 
 - Mayor riesgo con irradiación mediastínica, otras antraciclinas, agentes cardiotóxicos como el trastuzumab o más de 70 años [1].
 - Mielosupresión y mucositis: hemograma e inspección diaria de la boca [1].
+- Extravasación: el ardor alrededor de la aguja obliga a detener la infusión de inmediato, porque puede causar necrosis [1].
+- Leucemia secundaria, con o sin fase previa, y síndrome de lisis tumoral [1].
+- Reducir la dosis si la bilirrubina está elevada [1].
+- La vía intravesical está contraindicada con tumor que invade la pared, infección urinaria, inflamación de la vejiga o hematuria [1].
+- Por vía intravenosa también está contraindicada con cardiopatía inflamatoria aguda [1].
+- Embarazo y lactancia: anticoncepción hasta 7 meses después en mujeres y 4 meses después en hombres; no amamantar hasta al menos 2 semanas después de la última dosis [1].
 - Administrar bajo la supervisión de un médico con experiencia en citotóxicos [1].
 - Hay más, con cifras de dosis: léelas completas en la [monografía de Doxorrubicina](/vademecum/doxorrubicina).
 
@@ -58,7 +64,13 @@ Advertencias principales:
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Otras antraciclinas y cardiotóxicos (trastuzumab) | Refuerzan la cardiotoxicidad | Solo con control estrecho de la función cardíaca [1] |
+| Trastuzumab | Alto riesgo de cardiotoxicidad | No combinar, salvo en estudios clínicos controlados [1] |
+| Otras antraciclinas y cardiotóxicos (fluorouracilo, ciclofosfamida, paclitaxel, antagonistas del calcio) | Refuerzan la cardiotoxicidad; el paclitaxel dado antes aumenta la concentración de doxorrubicina | Solo con control estrecho de la función cardíaca [1] |
+| Ciclosporina y otros inhibidores del CYP3A4 o la glicoproteína P (ritonavir) | Aumentan la exposición y la toxicidad | Puede requerir ajuste de la dosis [1] |
+| Rifampicina, barbitúricos y hierba de San Juan | Pueden reducir la concentración y la eficacia | Consultar a oncología antes de combinar [1] |
+| Warfarina | Aumento del INR y hemorragias | Vigilar de cerca el INR y ajustar la dosis [1] |
+| Vacunas vivas atenuadas | Infección grave o mortal en inmunodeprimidos | No aplicarlas [1] |
+| Fenitoína y digoxina | Puede disminuir su concentración | Vigilar niveles y efecto [1] |
 | Irradiación mediastínica | Aumenta el riesgo cardíaco | Ajustar la dosis acumulada [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.

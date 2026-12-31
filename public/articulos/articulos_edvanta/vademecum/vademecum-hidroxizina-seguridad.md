@@ -40,8 +40,10 @@ Contraindicada en [1]:
 
 - Hipersensibilidad a la hidroxizina, la cetirizina, otros derivados de la piperazina, la aminofilina o la etilendiamina.
 - Porfiria.
-- Intervalo QT prolongado, congénito o adquirido, o factores de riesgo de prolongación del QT.
+- Intervalo QT prolongado, congénito o adquirido, o factores de riesgo: enfermedad cardiovascular, potasio o magnesio bajos, antecedente familiar de muerte súbita, bradicardia importante o uso de otros fármacos que prolongan el QT.
 - Embarazo y lactancia.
+
+Advertencias: puede causar torsade de pointes; ante palpitaciones o desmayo, suspender y buscar atención inmediata. Precaución en glaucoma, obstrucción vesical, menor motilidad intestinal, miastenia grave, demencia y riesgo de convulsiones. No se recomienda en personas mayores. La dosis se reduce en insuficiencia renal o hepática, y se suspende al menos 5 días antes de una prueba de alergia [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -49,8 +51,10 @@ Contraindicada en [1]:
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Fármacos que prolongan el QT | Riesgo de arritmia (torsade de pointes) | Evitar la combinación [1] |
-| Depresores del sistema nervioso, alcohol | Más sedación | Evitar [1] |
+| Fármacos que prolongan el QT | Riesgo de arritmia (torsade de pointes) | Contraindicado [1] |
+| Fármacos que bajan el potasio o causan bradicardia | Aumentan el riesgo de arritmia | Precaución especial [1] |
+| Alcohol | Más sedación | Evitar [1] |
+| Otros depresores del sistema nervioso y anticolinérgicos | Se potencian los efectos | Ajustar la dosis en cada paciente [1] |
 | Inhibidores del CYP3A4 | Más concentración de hidroxizina | Vigilar [1] |
 | IMAO | Interacción descrita | Evitar [1] |
 
@@ -58,7 +62,7 @@ No memorices una lista suelta: pregúntate qué mecanismo explica la interacció
 
 ## Reacciones adversas
 
-Frecuentes: somnolencia, cefalea, fatiga, boca seca y sedación [1].
+Muy frecuente: somnolencia (13,7 %). Frecuentes: cefalea, fatiga, boca seca y sedación. De frecuencia no conocida: torsade de pointes y prolongación del QT [1].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

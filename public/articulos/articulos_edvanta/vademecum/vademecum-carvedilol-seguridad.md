@@ -36,7 +36,9 @@ La seguridad de Carvedilol se lee junto a su clase (Betabloqueador con acción a
 
 ## Advertencias y contraindicaciones
 
-Contraindicado en hipersensibilidad, insuficiencia cardiaca descompensada clase IV que requiere inotrópicos intravenosos, EPOC con componente broncoespástico en tratamiento y disfunción hepática, entre otras [1].
+Contraindicado en hipersensibilidad, insuficiencia cardiaca descompensada clase IV que requiere inotrópicos intravenosos, EPOC con componente broncoespástico en tratamiento, disfunción hepática manifiesta, asma bronquial, bloqueo auriculoventricular de segundo o tercer grado sin marcapasos, bradicardia grave (menos de 50 latidos por minuto), shock cardiogénico, enfermedad del nódulo sinusal e hipotensión grave (sistólica menor de 85 mmHg) [1].
+
+Advertencias: no suspender de golpe, sobre todo en la cardiopatía isquémica; al subir la dosis pueden empeorar la insuficiencia cardiaca o la retención de líquidos; puede ocultar los síntomas de la hipoglucemia y de la tirotoxicosis; precaución en vasculopatía periférica, angina de Prinzmetal, feocromocitoma, psoriasis y antecedente de alergia grave; y casos muy poco frecuentes de reacciones cutáneas graves [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -45,20 +47,27 @@ Contraindicado en hipersensibilidad, insuficiencia cardiaca descompensada clase 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Antihipertensivos, alfabloqueadores | Más hipotensión | Vigilar presión [1] |
-| Digoxina | Ambos enlentecen la conducción | Precaución [1] |
+| Digoxina | Ambos enlentecen la conducción; sube la digoxina hasta un 20 % | Controlar los niveles de digoxina [1] |
+| Verapamilo, diltiazem, amiodarona y otros antiarrítmicos | Alteraciones de la conducción y la presión | Vigilar electrocardiograma y presión [1] |
+| Insulina y antidiabéticos orales | Más hipoglucemia y con síntomas ocultos | Control regular de la glucemia [1] |
+| Ciclosporina, tacrolimus | Suben sus niveles | Medir niveles y ajustar [1] |
+| Clonidina | Más bradicardia; rebote al suspender | Retirar primero el carvedilol, varios días antes [1] |
+| Fluoxetina, paroxetina; rifampicina | Suben el carvedilol las primeras; la rifampicina lo baja cerca de un 60 % | Vigilar pulso y presión [1] |
+| AINE; broncodilatadores beta-agonistas | Peor control de la presión; menos broncodilatación | Vigilar [1] |
 | Sustratos e inhibidores de glicoproteína P | Carvedilol es sustrato e inhibidor | Vigilar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
 ## Reacciones adversas
 
-En los ensayos pivotales: muy frecuente, insuficiencia cardiaca; frecuentes, bradicardia, sobrecarga de líquidos, anemia, alteraciones de la visión y ojo seco, entre otras [1].
+En los ensayos pivotales: muy frecuentes, mareo, cefalea, fatiga, hipotensión e insuficiencia cardiaca; frecuentes, bradicardia, síncope, sobrecarga de líquidos, edema, disnea, asma en predispuestos, cambios de la glucemia, anemia, alteraciones de la visión y ojo seco, entre otras [1].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: no recomendado; los betabloqueadores reducen la perfusión placentaria [1].
+- Embarazo: no recomendado; los betabloqueadores reducen la perfusión placentaria y pueden causar muerte fetal, parto prematuro, e hipoglucemia y bradicardia en el recién nacido [1].
+- Lactancia: no se recomienda durante el tratamiento [1].
 
 ## Cómo documentar una señal de seguridad
 

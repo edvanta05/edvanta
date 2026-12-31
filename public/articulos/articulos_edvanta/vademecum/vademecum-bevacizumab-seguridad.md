@@ -45,6 +45,12 @@ Advertencias principales:
 
 - Perforación gastrointestinal y de la vesícula biliar, y fístulas [1].
 - Complicaciones graves de la cicatrización, incluidas complicaciones anastomóticas mortales [1].
+- Tromboembolismo arterial (infarto, accidente cerebrovascular) y venoso; el riesgo arterial es mayor con antecedente, diabetes o más de 65 años [1].
+- Hemorragia: no tratar a quien tuvo hemoptisis reciente; puede haber hemorragia pulmonar mortal en el cáncer de pulmón [1].
+- Fascitis necrosante, aneurismas y disecciones arteriales, y síndrome de encefalopatía posterior reversible [1].
+- Insuficiencia cardíaca, neutropenia con infección y reacciones a la perfusión, incluido el choque anafiláctico [1].
+- Osteonecrosis de la mandíbula: revisión odontológica previa y evitar procedimientos dentales invasivos con bifosfonatos intravenosos [1].
+- No está formulado para uso intravítreo: hubo reacciones oculares graves [1].
 - Hipertensión: mayor incidencia; tratarla de forma adecuada [1].
 - Proteinuria, con más riesgo en pacientes con antecedente de hipertensión [1].
 - Trazabilidad: registrar el nombre y el número de lote del medicamento biológico administrado [1].
@@ -56,6 +62,10 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Otros antineoplásicos | Sin interacciones clínicamente relevantes en su farmacocinética | Sin ajuste [1] |
+| Cetuximab y panitumumab | Con bevacizumab y quimioterapia en cáncer colorrectal metastásico, menor supervivencia y más toxicidad | No combinar [1] |
+| Sunitinib | Anemia hemolítica microangiopática en ensayos de cáncer renal | Reversible al retirar ambos medicamentos; consultar a oncología [1] |
+| Bifosfonatos intravenosos | Suman riesgo de osteonecrosis de la mandíbula | Usar con precaución [1] |
+| Anticoagulantes en dosis plenas | Sin datos de seguridad si se tomaban antes de iniciar | Usar con precaución y vigilar el sangrado [1] |
 | Soluciones de glucosa | Incompatibles | Diluir solo en los vehículos que indica la ficha técnica [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.

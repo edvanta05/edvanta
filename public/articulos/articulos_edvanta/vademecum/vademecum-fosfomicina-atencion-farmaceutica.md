@@ -38,10 +38,10 @@ La atención farmacéutica de Fosfomicina se apoya en su clase (Derivado del ác
 
 La fosfomicina trometamol está indicada en [1,2]:
 
-- Cistitis aguda no complicada en la mujer.
-- Bacteriuria asintomática en el embarazo, según el antibiograma y el criterio médico.
-- Profilaxis de infecciones urinarias en algunos pacientes, con esquemas específicos.
-- Infecciones urinarias bajas causadas por bacterias sensibles.
+- Cistitis aguda no complicada en mujeres adultas y adolescentes desde los 12 años.
+- Bacteriuria asintomática en el embarazo: no figura en la ficha técnica; solo con antibiograma y criterio médico.
+- Profilaxis de infecciones urinarias: no figura en la ficha técnica; la decide el especialista.
+- No está autorizada en niñas menores de 12 años ni está estudiada en hombres con esta indicación.
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -55,7 +55,7 @@ No debe usarse en pielonefritis porque las concentraciones séricas son bajas y 
 
 ## Situación regulatoria
 
-- Colombia: el CUM registra fosfomicina trometamol en granulado para solución oral [3].
+- Colombia: el CUM registra fosfomicina trometamol en granulado para solución oral y fosfomicina disódica en polvo para uso intravenoso [3].
 - Unión Europea: la fosfomicina está autorizada para cistitis no complicada [1].
 - Estados Unidos: la FDA mantiene etiquetas de fosfomicina trometamol [1].
 
@@ -74,7 +74,7 @@ La fosfomicina es un antibiótico de una sola dosis, pero eso no significa que n
 | --- | --- | --- |
 | Farmacoterapia innecesaria | Uso en pielonefritis o infección complicada | Cambiar el esquema [1,2] |
 | Dosis demasiado baja | Repetición o fraccionamiento sin indicación | Explicar la dosis única [1] |
-| Interacción | Metoclopramida o antiácidos | Separar o evitar [1] |
+| Interacción | Metoclopramida u otros procinéticos | Evitar [1] |
 | Incumplimiento | No completar la hidratación y el seguimiento | Educar [4] |
 
 ## Experiencia farmacoterapéutica
@@ -84,7 +84,7 @@ La fosfomicina se percibe como “un sobre y listo”. Esa simplicidad puede lle
 - Si tiene fiebre, dolor lumbar o vómito, que sugieran pielonefritis [1].
 - Si entiende que es una sola dosis y no debe repetirla [1].
 - Si está embarazada o lactando [1].
-- Si toma metoclopramida o antiácidos [1].
+- Si toma metoclopramida u otro procinético [1].
 - Si los síntomas no mejoran en 48 a 72 horas [1].
 
 ## Cómo convertir la monografía en seguimiento

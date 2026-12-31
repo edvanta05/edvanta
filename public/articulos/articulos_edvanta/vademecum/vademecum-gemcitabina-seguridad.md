@@ -46,6 +46,12 @@ Advertencias principales:
 - Mielosupresión: recuentos antes de cada dosis [1].
 - Síndrome de fuga capilar: suspender y dar soporte [1].
 - Toxicidad pulmonar, insuficiencia renal aguda y edema pulmonar [1].
+- Síndrome urémico hemolítico: suspender ante el primer signo de anemia hemolítica; el daño renal puede ser irreversible [1].
+- Reacciones cutáneas graves (síndrome de Stevens-Johnson, necrólisis epidérmica tóxica, DRESS, pustulosis exantemática): no reanudar nunca [1].
+- Síndrome de encefalopatía posterior reversible [1].
+- Precaución en insuficiencia renal o hepática, metástasis hepáticas, hepatitis, alcoholismo o cirrosis [1].
+- Alargar la perfusión o aumentar la frecuencia de las dosis aumenta la toxicidad [1].
+- Daño fetal: anticoncepción hasta 7 meses después en mujeres y 4 meses después en hombres [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -53,7 +59,8 @@ Advertencias principales:
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Radioterapia | Radiosensibilización y toxicidad grave según el momento de administración | Coordinar con radioterapia según la ficha técnica [1] |
+| Radioterapia simultánea o con 7 días o menos de diferencia | Radiosensibilización, con mucositis, esofagitis y neumonitis que pueden ser mortales | Coordinar los tiempos con radioterapia [1] |
+| Vacunas vivas atenuadas, incluida la de fiebre amarilla | Enfermedad sistémica, posiblemente mortal | No se recomiendan [1] |
 | Otros medicamentos | No se han realizado estudios de interacciones específicos | Revisar cada combinación [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.

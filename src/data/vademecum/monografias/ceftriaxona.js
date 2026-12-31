@@ -92,11 +92,13 @@ export default {
             ['Meningitis, endocarditis o neutropenia febril', '2 a 4 g al día, según gravedad [1]'],
             ['Gonorrea', '500 mg intramuscular en dosis única [1]'],
             ['Sífilis', '500 mg a 1 g al día; neurosífilis, 2 g al día durante 10 a 14 días [1]'],
+            ['Niños de 15 días a 12 años (menos de 50 kg)', '50 a 100 mg/kg al día según la infección; máximo 4 g al día [1]'],
+            ['Neonatos de 0 a 14 días', '20 a 50 mg/kg al día; no superar 50 mg/kg [1]'],
           ],
         } },
         { lista: [
           'Perfusión intravenosa de al menos 30 minutos o inyección intramuscular profunda [1].',
-          'No mezclar con soluciones que contengan calcio, especialmente en neonatos [1].',
+          'No mezclar ni administrar a la vez con soluciones intravenosas que contengan calcio, a ninguna edad; en neonatos está contraindicado [1].',
           'En insuficiencia renal preterminal (CrCl <10 ml/min) no superar 2 g al día [1].',
           'No requiere dosis suplementaria después de diálisis [1].',
         ] },
@@ -112,9 +114,10 @@ export default {
           'Antecedente de hipersensibilidad grave a cualquier betalactámico.',
           'Neonatos prematuros hasta las 41 semanas de edad posmenstrual.',
           'Neonatos con hiperbilirrubinemia, hipoalbuminemia o acidosis.',
-          'Neonatos que reciben soluciones intravenosas con calcio.',
+          'Neonatos hasta los 28 días que reciben o van a recibir soluciones intravenosas con calcio: se han descrito muertes.',
+          'Solución preparada con lidocaína: nunca por vía intravenosa; antes de la inyección intramuscular se descartan las contraindicaciones de la lidocaína.',
         ] },
-        'Advertencias: reacciones anafilácticas, anemia hemolítica, encefalopatía, litiasis biliar y renal, pancreatitis, colitis por C. difficile y reacción de Jarisch-Herxheimer [1].',
+        'Advertencias: reacciones anafilácticas, reacciones cutáneas graves (Stevens-Johnson, necrólisis epidérmica tóxica, DRESS), anemia hemolítica que puede ser mortal, encefalopatía, litiasis biliar y renal, pancreatitis, colitis por C. difficile y reacción de Jarisch-Herxheimer [1].',
       ],
     },
     {
@@ -124,7 +127,7 @@ export default {
         { tabla: {
           columnas: ['Medicamento o situación', 'Efecto', 'Qué hacer'],
           filas: [
-            ['Soluciones con calcio', 'Precipitación de ceftriaxona cálcica', 'No mezclar; en neonatos evitar [1]'],
+            ['Soluciones con calcio', 'Precipitación de ceftriaxona cálcica', 'Contraindicado en neonatos. A cualquier edad, no mezclar ni pasar al mismo tiempo, ni por otra línea [1]'],
             ['Warfarina', 'Aumento del INR', 'Controlar el INR [1]'],
             ['Aminoglucósidos', 'Posible mayor toxicidad renal', 'Vigilar función renal [1]'],
             ['Cloranfenicol', 'Antagonismo in vitro', 'Evitar si es posible [1]'],
@@ -139,9 +142,9 @@ export default {
       bloques: [
         'Las más frecuentes son eosinofilia, leucopenia, trombocitopenia, diarrea, rash y elevación de enzimas hepáticas [1].',
         { lista: [
-          'Frecuentes: diarrea, heces blandas, náuseas, vómito y reacciones en el sitio de inyección.',
-          'Poco frecuentes: candidiasis genital, cefalea, mareo, prurito y aumento de creatinina.',
-          'Raras: anafilaxia, anemia hemolítica, encefalopatía, pancreatitis, colelitiasis, precipitación renal y reacciones cutáneas graves.',
+          'Frecuentes: eosinofilia, leucopenia, trombocitopenia, diarrea, heces blandas, erupción y elevación de enzimas hepáticas.',
+          'Poco frecuentes: infección genital por hongos, anemia, coagulopatía, cefalea, mareo, náuseas, vómito, prurito, flebitis, reacciones en el sitio de inyección y aumento de creatinina.',
+          'Raras: colitis pseudomembranosa, encefalopatía, broncoespasmo y urticaria. De frecuencia no conocida: anafilaxia, anemia hemolítica, agranulocitosis, convulsiones, pancreatitis, colelitiasis, kernícterus, precipitación renal y reacciones cutáneas graves.',
         ] },
       ],
     },

@@ -38,7 +38,9 @@ La seguridad de Ondansetrón se lee junto a su clase (Antiemético antagonista 5
 
 Contraindicado en hipersensibilidad a antagonistas 5-HT3 y con apomorfina [1].
 
-Aumenta el tiempo de tránsito del colon: vigilar signos de obstrucción intestinal [1].
+Prolonga el QT de forma dependiente de la dosis: evitarlo en el QT largo congénito, corregir antes el potasio y el magnesio bajos y vigilar con insuficiencia cardiaca, bradiarritmias u otros fármacos que alarguen el QT. Con serotoninérgicos puede causar síndrome serotoninérgico [1].
+
+Aumenta el tiempo de tránsito del colon: vigilar signos de obstrucción intestinal. Puede causar isquemia miocárdica, sobre todo por vía intravenosa: consultar de inmediato ante dolor de pecho. Después de operar amígdalas o adenoides puede ocultar un sangrado [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -50,16 +52,16 @@ Aumenta el tiempo de tránsito del colon: vigilar signos de obstrucción intesti
 | Fenitoína, carbamazepina, rifampicina | Bajan el ondansetrón | Vigilar eficacia [1] |
 | ISRS, IRSN | Síndrome serotoninérgico | Vigilar [1] |
 | Tramadol | Puede reducir su efecto analgésico | Considerar en el posoperatorio [1] |
-| Fármacos que prolongan el QT | Más riesgo de arritmias | Evitar o vigilar [1] |
+| Fármacos que prolongan el QT y cardiotóxicos (antraciclinas) | Más riesgo de arritmias | Evitar o vigilar [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
 ## Reacciones adversas
 
-Frecuentes: cefalea, sensación de calor o enrojecimiento y estreñimiento [1].
+Muy frecuente: cefalea. Frecuentes: sensación de calor o enrojecimiento y estreñimiento [1].
 
 - Poco frecuentes: convulsiones, reacciones extrapiramidales, arritmias, bradicardia e hipotensión [1].
-- Raras o muy raras: anafilaxia, prolongación del QT con torsades de pointes y ceguera transitoria [1].
+- Raras o muy raras: anafilaxia, prolongación del QT con torsades de pointes, ceguera transitoria y necrólisis epidérmica tóxica. De frecuencia no conocida: isquemia miocárdica [1].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 

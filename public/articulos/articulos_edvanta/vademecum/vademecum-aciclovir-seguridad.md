@@ -38,26 +38,31 @@ La seguridad de Aciclovir se lee junto a su clase (Antiviral análogo de nucleó
 
 Contraindicado en hipersensibilidad al aciclovir o al valaciclovir [1].
 
+Advertencias: se elimina por el riñón, así que la dosis se reduce en insuficiencia renal; las personas mayores tienen más riesgo de reacciones neurológicas (confusión, alucinaciones, somnolencia, convulsiones), en general reversibles al suspender. Mantener buena hidratación. En inmunodepresión grave puede preferirse la vía intravenosa [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Probenecid, cimetidina | Aumentan el área bajo la curva del aciclovir | Vigilar, sobre todo en insuficiencia renal [1] |
-| Micofenolato de mofetilo | Aumentan ambos | Vigilar [1] |
+| Probenecid, cimetidina | Aumentan el área bajo la curva del aciclovir | No requiere ajuste, por su amplio margen; más atención en insuficiencia renal [1] |
+| Micofenolato de mofetilo | Suben el aciclovir y el metabolito inactivo del micofenolato | No requiere ajuste [1] |
+| Teofilina | Aumenta su exposición cerca de un 50 % | Controlar los niveles de teofilina [1] |
+| Otros fármacos que dañan el riñón | Más riesgo de insuficiencia renal | Vigilar la función renal y la hidratación [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
 ## Reacciones adversas
 
-Frecuentes: náuseas, vómitos, diarrea y dolor abdominal, entre otras. Raros: aumentos reversibles de bilirrubina y enzimas hepáticas [1].
+Frecuentes: cefalea, mareo, náuseas, vómitos, diarrea, dolor abdominal, prurito, erupción, fatiga y fiebre. Raras: anafilaxia, angioedema, disnea y aumentos reversibles de bilirrubina, enzimas hepáticas, urea y creatinina. Muy raras: insuficiencia renal aguda, confusión, alucinaciones, convulsiones, coma, hepatitis y alteraciones de la sangre [1].
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: solo si los beneficios superan los posibles riesgos; el registro posterior a la comercialización no mostró más defectos congénitos [1].
+- Lactancia: pasa a la leche; se aconseja precaución [1].
 
 ## Cómo documentar una señal de seguridad
 

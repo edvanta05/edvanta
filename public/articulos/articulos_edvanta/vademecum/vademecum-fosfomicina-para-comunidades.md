@@ -42,10 +42,10 @@ Inhibe la enzima MurA (UDP-N-acetilglucosamina enolpiruvil transferasa), que cat
 
 La fosfomicina trometamol está indicada en [1,2]:
 
-- Cistitis aguda no complicada en la mujer.
-- Bacteriuria asintomática en el embarazo, según el antibiograma y el criterio médico.
-- Profilaxis de infecciones urinarias en algunos pacientes, con esquemas específicos.
-- Infecciones urinarias bajas causadas por bacterias sensibles.
+- Cistitis aguda no complicada en mujeres adultas y adolescentes desde los 12 años.
+- Bacteriuria asintomática en el embarazo: no figura en la ficha técnica; solo con antibiograma y criterio médico.
+- Profilaxis de infecciones urinarias: no figura en la ficha técnica; la decide el especialista.
+- No está autorizada en niñas menores de 12 años ni está estudiada en hombres con esta indicación.
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 

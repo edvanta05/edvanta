@@ -84,7 +84,7 @@ export default {
             ['Mayores de 70 años', '5 mg', 'Ajustar según respuesta', '40 mg solo en casos seleccionados [1]'],
             ['Insuficiencia renal moderada (CrCl <60 ml/min)', '5 mg', 'Ajustar', '20 mg; 40 mg contraindicada [1]'],
             ['Origen asiático', '5 mg', 'Ajustar', '20 mg; 40 mg contraindicada [1]'],
-            ['Niños de 6 a 17 años con hipercolesterolemia familiar', '5 mg', '5 a 20 mg según edad', '20 mg [1]'],
+            ['Niños de 6 a 17 años con hipercolesterolemia familiar', '5 mg', '5 a 10 mg de 6 a 9 años; 5 a 20 mg de 10 a 17 años', '10 mg de 6 a 9 años; 20 mg de 10 a 17 años [1]'],
           ],
         } },
         { lista: [
@@ -111,6 +111,7 @@ export default {
         'Advertencias principales [1]:',
         { lista: [
           'Miopatía y rabdomiólisis, con riesgo mayor a dosis altas y en pacientes predispuestos.',
+          'Dolor, debilidad o calambres musculares sin causa, sobre todo con fiebre o malestar: consultar de inmediato y medir la CK. No usar durante sepsis, cirugía mayor, trauma u otro cuadro agudo grave que favorezca la rabdomiólisis.',
           'Proteinuria tubular, generalmente transitoria, más frecuente con 40 mg; evaluar la función renal en seguimiento.',
           'Hepatotoxicidad: controlar transaminasas antes de iniciar y a los 3 meses; suspender si superan 3 veces el límite superior normal.',
           'Reacciones cutáneas graves, incluidos síndrome de Stevens-Johnson y DRESS: suspender de inmediato y no reintroducir.',
@@ -127,8 +128,11 @@ export default {
           columnas: ['Medicamento', 'Efecto', 'Qué hacer'],
           filas: [
             ['Ciclosporina', 'Aumenta la exposición a rosuvastatina unas 7 veces', 'Contraindicada [1]'],
+            ['Sofosbuvir/velpatasvir/voxilaprevir', 'Aumenta la exposición a rosuvastatina unas 7 veces', 'Contraindicada [1]'],
+            ['Ácido fusídico sistémico', 'Rabdomiólisis, con muertes notificadas', 'No usar juntos: suspender la rosuvastatina durante el tratamiento y hasta 7 días después [1]'],
             ['Inhibidores de la proteasa (atazanavir/ritonavir, lopinavir/ritonavir)', 'Aumentan la exposición a rosuvastatina', 'Ajustar la dosis o evitar según el caso [1]'],
-            ['Gemfibrozilo y otros fibratos', 'Aumentan el riesgo de miopatía', 'Evitar gemfibrozilo; con fenofibrato, dosis inicial 5 mg [1]'],
+            ['Darolutamida, regorafenib, otros antivirales de la hepatitis C, clopidogrel en dosis de carga', 'Aumentan la exposición entre 2 y 5 veces', 'Revisar la dosis máxima de rosuvastatina o elegir otra estatina [1]'],
+            ['Gemfibrozilo y otros fibratos', 'Aumentan el riesgo de miopatía', 'Evitar gemfibrozilo; con fibratos, dosis inicial 5 mg y la de 40 mg está contraindicada [1]'],
             ['Ezetimiba', 'Aumento modesto de la exposición y posible interacción farmacodinámica', 'Vigilancia clínica [1]'],
             ['Antiácidos con aluminio y magnesio', 'Reducen la absorción de rosuvastatina', 'Separar al menos 2 horas [1]'],
             ['Ticagrelor', 'Puede aumentar la exposición y el riesgo renal y muscular', 'Vigilar función renal y CK [1]'],
@@ -142,12 +146,12 @@ export default {
       id: 'reacciones-adversas',
       titulo: 'Reacciones adversas',
       bloques: [
-        'Las reacciones más frecuentes son cefalea, mialgia, estreñimiento, náuseas, dolor abdominal, astenia y elevación de transaminasas [1].',
+        'Las reacciones más frecuentes son cefalea, mialgia, estreñimiento, náuseas, dolor abdominal, mareo, astenia y diabetes mellitus [1].',
         { lista: [
-          'Frecuentes: cefalea, mialgia, estreñimiento, náuseas, dolor abdominal, astenia, diabetes mellitus y aumento de transaminasas.',
-          'Poco frecuentes: mareo, pancreatitis, diarrea, prurito, exantema, urticaria, artralgia y proteinuria.',
-          'Raras: trombocitopenia, hipersensibilidad, polineuropatía, pérdida de memoria, ictericia, hepatitis, síndrome de Stevens-Johnson, DRESS y rabdomiólisis.',
-          'Muy raras o de frecuencia no conocida: miopatía necrosante inmunomediada, síndrome tipo lupus, rotura muscular, miastenia grave, hematuria y ginecomastia.',
+          'Frecuentes: cefalea, mareo, mialgia, estreñimiento, náuseas, dolor abdominal, astenia y diabetes mellitus.',
+          'Poco frecuentes: prurito, exantema y urticaria.',
+          'Raras: trombocitopenia, hipersensibilidad con angioedema, pancreatitis, aumento de transaminasas, miopatía, rabdomiólisis, síndrome tipo lupus y rotura muscular.',
+          'Muy raras o de frecuencia no conocida: polineuropatía, pérdida de memoria, ictericia, hepatitis, artralgia, hematuria, ginecomastia, diarrea, depresión, síndrome de Stevens-Johnson, DRESS, miopatía necrosante inmunomediada y miastenia grave.',
         ] },
         'La incidencia de rabdomiólisis, eventos renales graves y eventos hepáticos graves es mayor con la dosis de 40 mg que con las dosis menores [1].',
       ],

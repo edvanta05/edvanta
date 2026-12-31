@@ -42,6 +42,9 @@ Contraindicada con hipersensibilidad a clindamicina o lincomicina y con antecede
 - Esofagitis y úlcera esofágica si no se sigue la forma de administración [1].
 - Reacciones cutáneas graves: Stevens-Johnson, necrólisis epidérmica tóxica, DRESS y pustulosis exantemática aguda generalizada [1].
 - Precaución en enfermedad inflamatoria intestinal [1].
+- Ante diarrea por el antibiótico están contraindicados los medicamentos que frenan el intestino, como la loperamida [1].
+- Lesión renal aguda: vigilar la función renal si hay enfermedad renal previa o medicamentos nefrotóxicos [1].
+- No sirve para tratar la meningitis: no alcanza niveles adecuados en el líquido cefalorraquídeo [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -51,6 +54,8 @@ Contraindicada con hipersensibilidad a clindamicina o lincomicina y con antecede
 | --- | --- | --- |
 | Bloqueantes neuromusculares | Potenciación del bloqueo | Precaución en anestesia [1] |
 | Inductores potentes de la CYP3A4 (rifampicina) | Posible pérdida de eficacia | Vigilar la respuesta [1] |
+| Warfarina y otros antagonistas de la vitamina K | Puede aumentar el INR y el sangrado | Controlar el INR con frecuencia [1] |
+| Vacuna oral contra la fiebre tifoidea | El antibiótico la inactiva | No usar clindamicina en los 3 días anteriores ni en los 3 posteriores [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

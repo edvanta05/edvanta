@@ -45,7 +45,7 @@ Está contraindicado en [1]:
 - Uso con otros AINE, ácido acetilsalicílico, anticoagulantes a dosis plenas, probenecid, litio o pentoxifilina.
 - Embarazo, parto y lactancia; uso profiláctico antes o durante la cirugía.
 
-Advertencias: toxicidad digestiva grave en cualquier momento; aumento de urea y creatinina; retención de líquidos y edema; prolongación del tiempo de sangría; elevación de transaminasas; reacciones cutáneas graves muy raras; y mayor sensibilidad en personas mayores [1].
+Advertencias: toxicidad digestiva grave en cualquier momento; aumento de urea y creatinina; retención de líquidos y edema; prolongación del tiempo de sangría; elevación de transaminasas; reacciones cutáneas graves muy raras; fuga de la sutura intestinal después de cirugía digestiva; mayor sensibilidad en personas mayores; y no se recomienda en menores de 16 años [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -55,7 +55,8 @@ Advertencias: toxicidad digestiva grave en cualquier momento; aumento de urea y 
 | --- | --- | --- |
 | Otros AINE, ácido acetilsalicílico | Más úlcera y hemorragia | Contraindicado [1] |
 | Anticoagulantes a dosis plenas, pentoxifilina | Sangrado grave | Contraindicado [1] |
-| Antiagregantes, ISRS, IRSN, corticoides | Más sangrado digestivo | Precaución [1] |
+| Antiagregantes (clopidogrel, ticlopidina) | Se suma la inhibición de las plaquetas: más sangrado | No combinar [1] |
+| ISRS, IRSN, corticoides, trombolíticos | Más sangrado digestivo | Precaución [1] |
 | Probenecid | Sube los niveles de ketorolaco | Contraindicado [1] |
 | Litio | Sube el litio | Contraindicado [1] |
 | Metotrexato | Aumenta su toxicidad | Extremar precauciones [1] |

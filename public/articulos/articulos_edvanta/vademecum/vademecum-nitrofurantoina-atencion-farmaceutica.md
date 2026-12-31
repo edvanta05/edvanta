@@ -36,7 +36,7 @@ La atención farmacéutica de Nitrofurantoína se apoya en su clase (Nitrofurano
 
 ## Indicaciones y contexto
 
-Tratamiento de la cistitis aguda en mujeres adultas, adolescentes y niñas mayores de 6 años [1]. No está indicada en la pielonefritis ni en la profilaxis de infecciones urinarias recurrentes [1].
+Tratamiento de la cistitis aguda en mujeres adultas, adolescentes y niñas mayores de 6 años [1]. No está indicada en hombres, en la pielonefritis ni en la profilaxis de infecciones urinarias recurrentes [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 

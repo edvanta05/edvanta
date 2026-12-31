@@ -43,6 +43,7 @@ export default crearMonografia({
   posologia: [
     T(['Indicación', 'Inicio', 'Ajuste'], [
       ['Hipertensión', '12,5 mg al día durante 2 días; luego 25 mg [FT]', 'Cada 2 semanas hasta 50 mg al día [FT]'],
+      ['Cardiopatía isquémica', '12,5 mg dos veces al día durante 2 días; luego 25 mg dos veces al día [FT]', 'Cada 2 semanas hasta 100 mg al día en 2 tomas; en mayores, 50 mg al día [FT]'],
       ['Insuficiencia cardiaca', '3,125 mg dos veces al día, 2 semanas [FT]', '6,25 → 12,5 → 25 mg dos veces al día, cada 2 semanas [FT]'],
     ]),
     { ciclo: {
@@ -58,17 +59,24 @@ export default crearMonografia({
     'Si se interrumpe más de una semana, se reinicia desde 3,125 mg dos veces al día [FT].',
   ],
   contraindicaciones: [
-    'Contraindicado en hipersensibilidad, insuficiencia cardiaca descompensada clase IV que requiere inotrópicos intravenosos, EPOC con componente broncoespástico en tratamiento y disfunción hepática, entre otras [FT].',
+    'Contraindicado en hipersensibilidad, insuficiencia cardiaca descompensada clase IV que requiere inotrópicos intravenosos, EPOC con componente broncoespástico en tratamiento, disfunción hepática manifiesta, asma bronquial, bloqueo auriculoventricular de segundo o tercer grado sin marcapasos, bradicardia grave (menos de 50 latidos por minuto), shock cardiogénico, enfermedad del nódulo sinusal e hipotensión grave (sistólica menor de 85 mmHg) [FT].',
     { alerta: { tono: 'alto', titulo: 'No suspender de golpe', texto: 'Sobre todo en la cardiopatía isquémica: la retirada se hace en 1 a 2 semanas [FT].' } },
+    { alerta: { tono: 'medio', titulo: 'Diabetes y pulso', texto: 'Puede ocultar los síntomas de la hipoglucemia, sobre todo la taquicardia, y los de la tirotoxicosis. Si el pulso baja de 55 latidos por minuto, se reduce la dosis. En la insuficiencia cardiaca se toma con alimentos [FT].' } },
     { alerta: { tono: 'medio', titulo: 'Al subir la dosis', texto: 'La insuficiencia cardiaca o la retención de líquidos pueden empeorar; se aumenta el diurético y no se sube el carvedilol hasta estabilizar [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['Antihipertensivos, alfabloqueadores', 'Más hipotensión', 'Vigilar presión [FT]'],
-    ['Digoxina', 'Ambos enlentecen la conducción', 'Precaución [FT]'],
+    ['Digoxina', 'Ambos enlentecen la conducción; sube la digoxina hasta un 20 %', 'Controlar los niveles de digoxina [FT]'],
+    ['Verapamilo, diltiazem, amiodarona y otros antiarrítmicos', 'Alteraciones de la conducción y la presión', 'Vigilar electrocardiograma y presión [FT]'],
+    ['Insulina y antidiabéticos orales', 'Más hipoglucemia y con síntomas ocultos', 'Control regular de la glucemia [FT]'],
+    ['Ciclosporina, tacrolimus', 'Suben sus niveles', 'Medir niveles y ajustar [FT]'],
+    ['Clonidina', 'Más bradicardia; rebote al suspender', 'Retirar primero el carvedilol, varios días antes [FT]'],
+    ['Fluoxetina, paroxetina; rifampicina', 'Suben el carvedilol las primeras; la rifampicina lo baja cerca de un 60 %', 'Vigilar pulso y presión [FT]'],
+    ['AINE; broncodilatadores beta-agonistas', 'Peor control de la presión; menos broncodilatación', 'Vigilar [FT]'],
     ['Sustratos e inhibidores de glicoproteína P', 'Carvedilol es sustrato e inhibidor', 'Vigilar [FT]'],
   ])],
-  adversas: ['En los ensayos pivotales: muy frecuente, insuficiencia cardiaca; frecuentes, bradicardia, sobrecarga de líquidos, anemia, alteraciones de la visión y ojo seco, entre otras [FT].'],
-  embarazo: [L(['Embarazo: no recomendado; los betabloqueadores reducen la perfusión placentaria [FT].'])],
+  adversas: ['En los ensayos pivotales: muy frecuentes, mareo, cefalea, fatiga, hipotensión e insuficiencia cardiaca; frecuentes, bradicardia, síncope, sobrecarga de líquidos, edema, disnea, asma en predispuestos, cambios de la glucemia, anemia, alteraciones de la visión y ojo seco, entre otras [FT].'],
+  embarazo: [L(['Embarazo: no recomendado; los betabloqueadores reducen la perfusión placentaria y pueden causar muerte fetal, parto prematuro, e hipoglucemia y bradicardia en el recién nacido [FT].', 'Lactancia: no se recomienda durante el tratamiento [FT].'])],
   evidencia: [
     { barras: {
       titulo: 'Escalones de dosis en la insuficiencia cardiaca (mg dos veces al día)',

@@ -44,12 +44,15 @@ export default crearMonografia({
   posologia: [
     T(['Indicación', 'Dosis en adultos'], [
       ['Candidiasis vaginal aguda o balanitis', '150 mg en dosis única [FT]'],
-      ['Candidiasis vaginal recurrente (4 o más al año)', '150 mg los días 1, 4 y 7; luego 150 mg semanales por 6 meses [FT]'],
+      ['Candidiasis vaginal recurrente (más de 4 episodios al año)', '150 mg los días 1, 4 y 7; luego 150 mg semanales por 6 meses [FT]'],
       ['Meningitis criptocócica', '400 mg el primer día; luego 200 a 400 mg al día, 6 a 8 semanas [FT]'],
+      ['Candidiasis orofaríngea o esofágica', '200 a 400 mg el primer día; luego 100 a 200 mg al día, 7 a 21 días o 14 a 30 días [FT]'],
+      ['Candidiasis invasiva', '800 mg el primer día; luego 400 mg al día [FT]'],
+      ['Tinea pedis, corporis o cruris', '150 mg una vez a la semana o 50 mg al día, 2 a 4 semanas; la del pie puede requerir hasta 6 [FT]'],
     ]),
     T(['Aclaramiento de creatinina', 'Dosis en tratamientos de dosis múltiples'], [
       ['Más de 50 ml/min', '100 % [FT]'],
-      ['50 ml/min o menos, sin hemodiálisis', '50 % [FT]'],
+      ['50 ml/min o menos, sin hemodiálisis', 'Primera dosis completa; después, 50 % [FT]'],
       ['Hemodiálisis', '100 % después de cada sesión [FT]'],
     ]),
     'En dosis única no se ajusta por función renal [FT].',
@@ -57,17 +60,23 @@ export default crearMonografia({
   contraindicaciones: [
     'Contraindicado en hipersensibilidad a fluconazol u otros azoles; con terfenadina si se usan dosis múltiples de 400 mg o más; y con fármacos que prolongan el QT metabolizados por el CYP3A4, como cisaprida, astemizol, pimozida, quinidina y eritromicina [FT].',
     { alerta: { tono: 'alto', titulo: 'Anticoagulantes', texto: 'Con antifúngicos azólicos se han notificado hemorragias por aumento del tiempo de protrombina en pacientes con warfarina: vigilar el INR [FT].' } },
+    { alerta: { tono: 'alto', titulo: 'Hígado, piel y corazón', texto: 'Casos raros de daño hepático grave, incluso mortal: suspender y consultar ante cansancio intenso, falta de apetito, náusea persistente, vómito o piel amarilla. También reacciones cutáneas graves, anafilaxia, prolongación del QT e insuficiencia suprarrenal [FT].' } },
     { alerta: { tono: 'medio', titulo: 'Tinea capitis', texto: 'No debe usarse en la tiña de la cabeza en niños: su tasa de éxito fue inferior al 20 % [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
-    ['Cisaprida, pimozida, quinidina, eritromicina', 'Prolongación del QT y arritmias', 'Contraindicado [FT]'],
+    ['Cisaprida, astemizol, pimozida, quinidina, eritromicina', 'Prolongación del QT y arritmias', 'Contraindicado [FT]'],
+    ['Halofantrina; amiodarona', 'Prolongación del QT y arritmias', 'Evitar la halofantrina; precaución con amiodarona [FT]'],
     ['Warfarina y otros anticoagulantes', 'Más tiempo de protrombina y sangrado', 'Vigilar el INR [FT]'],
+    ['Atorvastatina, simvastatina, fluvastatina', 'Más riesgo de miopatía y rabdomiólisis', 'Vigilar dolor muscular y CK; suspender la estatina si suben [FT]'],
+    ['Sulfonilureas', 'Hipoglucemia', 'Vigilar la glucemia y reducir la sulfonilurea [FT]'],
+    ['Fenitoína, carbamazepina, tacrolimus, ciclosporina, sirolimus', 'Suben sus niveles y su toxicidad', 'Medir niveles y ajustar la dosis [FT]'],
+    ['Fentanilo, metadona, midazolam, triazolam', 'Más sedación y depresión respiratoria; hubo una muerte con fentanilo', 'Vigilar de cerca y ajustar la dosis [FT]'],
     ['Rifampicina', 'Reduce el área bajo la curva un 25 %', 'Considerar más dosis de fluconazol [FT]'],
   ])],
   adversas: [
     'Frecuentes: cefalea, dolor abdominal, diarrea, náuseas, vómitos, elevación de transaminasas y fosfatasa alcalina y erupción. Se ha notificado DRESS [FT].',
   ],
-  embarazo: [L(['Informar a la mujer en edad fértil del posible riesgo para el feto. Tras una dosis única se recomienda esperar una semana (5 a 6 semividas) antes de buscar un embarazo [FT].'])],
+  embarazo: [L(['Informar a la mujer en edad fértil del posible riesgo para el feto. Tras una dosis única se recomienda esperar una semana (5 a 6 semividas) antes de buscar un embarazo [FT].', 'Embarazo: estudios observacionales muestran más abortos espontáneos y, en el primer trimestre, más malformaciones musculoesqueléticas y cardiacas. No usar en dosis habituales salvo necesidad clara, ni en dosis altas o prolongadas salvo infección que amenace la vida [FT].', 'Lactancia: puede mantenerse después de una dosis única baja; no se recomienda con dosis repetidas o altas [FT].'])],
   evidencia: [
     { barras: {
       titulo: 'Esquema de la candidiasis vaginal recurrente',

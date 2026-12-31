@@ -45,7 +45,9 @@ export default crearMonografia({
     T(['Situación', 'Dosis'], [
       ['Ansiedad, adultos', '50 mg al día en 3 tomas (12,5 + 12,5 + 25 mg); hasta 100 mg en casos graves [FT]'],
       ['Prurito, adultos', '25 mg una hora antes de acostarse; luego hasta 25 mg 3 a 4 veces al día [FT]'],
-      ['Personas mayores', 'Iniciar con la mitad; máximo 50 mg al día [FT]'],
+      ['Personas mayores', 'No se recomienda; si es necesaria, iniciar con la mitad; máximo 50 mg al día [FT]'],
+      ['Insuficiencia renal', 'Filtración de 30 a menos de 60 ml/min: 50 % de la dosis; menos de 30 ml/min: 25 %; en diálisis, 25 % tres veces por semana [FT]'],
+      ['Insuficiencia hepática', 'Reducir la dosis diaria un 33 % [FT]'],
       ['Prurito, niños desde 12 meses', '1 a 2 mg/kg/día repartidos [FT]'],
       ['Máximo en niños', 'Hasta 40 kg: 2 mg/kg/día; más de 40 kg: 100 mg al día [FT]'],
     ]),
@@ -62,18 +64,20 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicada en [FT]:',
-    L(['Hipersensibilidad a la hidroxizina, la cetirizina, otros derivados de la piperazina, la aminofilina o la etilendiamina.', 'Porfiria.', 'Intervalo QT prolongado, congénito o adquirido, o factores de riesgo de prolongación del QT.', 'Embarazo y lactancia.']),
-    { alerta: { tono: 'alto', titulo: 'Corazón', texto: 'Riesgo de prolongación del QT: se evita con antiarrítmicos de clase IA y III, algunos antipsicóticos, antidepresivos, antimaláricos, antibióticos, antifúngicos y metadona [FT].' } },
-    { alerta: { tono: 'medio', titulo: 'Efecto anticolinérgico', texto: 'Precaución en glaucoma, obstrucción vesical, menor motilidad intestinal, miastenia grave y demencia [FT].' } },
+    L(['Hipersensibilidad a la hidroxizina, la cetirizina, otros derivados de la piperazina, la aminofilina o la etilendiamina.', 'Porfiria.', 'Intervalo QT prolongado, congénito o adquirido, o factores de riesgo: enfermedad cardiovascular, potasio o magnesio bajos, antecedente familiar de muerte súbita, bradicardia importante o uso de otros fármacos que prolongan el QT.', 'Embarazo y lactancia.']),
+    { alerta: { tono: 'alto', titulo: 'Corazón', texto: 'Riesgo de prolongación del QT y torsade de pointes. Ante palpitaciones o desmayo, suspender y buscar atención inmediata. Está contraindicada con antiarrítmicos de clase IA y III, algunos antipsicóticos, antidepresivos, antimaláricos, antibióticos, antifúngicos y metadona [FT].' } },
+    { alerta: { tono: 'medio', titulo: 'Efecto anticolinérgico', texto: 'Precaución en glaucoma, obstrucción vesical, menor motilidad intestinal, miastenia grave y demencia. También con riesgo de convulsiones, más frecuentes en niños. Suspenderla al menos 5 días antes de una prueba de alergia [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
-    ['Fármacos que prolongan el QT', 'Riesgo de arritmia (torsade de pointes)', 'Evitar la combinación [FT]'],
-    ['Depresores del sistema nervioso, alcohol', 'Más sedación', 'Evitar [FT]'],
+    ['Fármacos que prolongan el QT', 'Riesgo de arritmia (torsade de pointes)', 'Contraindicado [FT]'],
+    ['Fármacos que bajan el potasio o causan bradicardia', 'Aumentan el riesgo de arritmia', 'Precaución especial [FT]'],
+    ['Alcohol', 'Más sedación', 'Evitar [FT]'],
+    ['Otros depresores del sistema nervioso y anticolinérgicos', 'Se potencian los efectos', 'Ajustar la dosis en cada paciente [FT]'],
     ['Inhibidores del CYP3A4', 'Más concentración de hidroxizina', 'Vigilar [FT]'],
     ['IMAO', 'Interacción descrita', 'Evitar [FT]'],
   ])],
   adversas: [
-    'Frecuentes: somnolencia, cefalea, fatiga, boca seca y sedación [FT].',
+    'Muy frecuente: somnolencia (13,7 %). Frecuentes: cefalea, fatiga, boca seca y sedación. De frecuencia no conocida: torsade de pointes y prolongación del QT [FT].',
     { claves: [
       { icono: 'Moon', titulo: 'Sedación', texto: 'Somnolencia y menor capacidad de reacción [FT].' },
       { icono: 'HeartPulse', titulo: 'QT', texto: 'Prolongación del intervalo QT [FT].' },

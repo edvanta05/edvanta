@@ -2,7 +2,7 @@ import { F } from '../fuentes.js';
 import { crearMonografia, T, L } from '../lib/crear.js';
 import { CURSOS, GUIAS } from '../lib/ofertas.js';
 
-/** Ondansetrón. Verificado el 16-nov-2026: ficha técnica de CIMA (Ondansetrón Normon 8 mg) y CUM del INVIMA (21 registros con ATC A04AA01). */
+/** Ondansetrón. Verificado el 16-nov-2026: ficha técnica de CIMA (Ondansetrón Normon 8 mg) y CUM del INVIMA (19 registros con ATC A04AA01). */
 export default crearMonografia({
   slug: 'ondansetron',
   nombre: 'Ondansetrón',
@@ -19,7 +19,7 @@ export default crearMonografia({
     ['Dosis habitual', '8 mg antes de la quimioterapia y 8 mg cada 12 horas; 16 mg antes de la anestesia [FT]'],
     ['Metabolismo', 'Hepático por CYP3A4, CYP2D6 y CYP1A2 [FT]'],
     ['Semivida', 'Unas 3 horas [FT]'],
-    ['Colombia', '21 registros vigentes con el código ATC A04AA01 [CUM]'],
+    ['Colombia', '19 registros vigentes con el código ATC A04AA01 [CUM]'],
   ],
   quimica: ['La ficha técnica de referencia corresponde a comprimidos recubiertos de 4 y 8 mg [FT].', 'Se une en un 70 % a 76 % a las proteínas plasmáticas [FT].'],
   dinamia: [
@@ -51,24 +51,25 @@ export default crearMonografia({
   posologia: [T(['Situación', 'Dosis oral en adultos'], [
     ['Quimioterapia o radioterapia', '8 mg 1 a 2 horas antes; luego 8 mg cada 12 horas, hasta 5 días [FT]'],
     ['Quimioterapia altamente emetógena', '24 mg con 12 mg de dexametasona antes; luego 8 mg dos veces al día [FT]'],
-    ['Posoperatorio', '16 mg una hora antes de la anestesia [FT]'],
+    ['Posoperatorio, prevención', '16 mg una hora antes de la anestesia; para tratar el vómito ya presente se usa la vía inyectable [FT]'],
+    ['Niños desde 6 meses, quimioterapia', 'Inyectable antes de la quimioterapia; 12 horas después, por vía oral, 2 mg cada 12 horas si la superficie corporal es menor de 0,6 m² y 4 mg cada 12 horas si es mayor, hasta 5 días [FT]'],
     ['Insuficiencia hepática moderada o grave', 'Máximo 8 mg al día [FT]'],
   ])],
   contraindicaciones: [
     'Contraindicado en hipersensibilidad a antagonistas 5-HT3 y con apomorfina [FT].',
-    { alerta: { tono: 'alto', titulo: 'QT y serotonina', texto: 'Prolonga el QT de forma dependiente de la dosis: evitarlo en el QT largo congénito y vigilar con alteraciones electrolíticas, insuficiencia cardiaca, bradiarritmias u otros fármacos que alarguen el QT. Con serotoninérgicos puede causar síndrome serotoninérgico [FT].' } },
-    'Aumenta el tiempo de tránsito del colon: vigilar signos de obstrucción intestinal [FT].',
+    { alerta: { tono: 'alto', titulo: 'QT y serotonina', texto: 'Prolonga el QT de forma dependiente de la dosis: evitarlo en el QT largo congénito, corregir antes el potasio y el magnesio bajos y vigilar con alteraciones electrolíticas, insuficiencia cardiaca, bradiarritmias u otros fármacos que alarguen el QT. Con serotoninérgicos puede causar síndrome serotoninérgico [FT].' } },
+    'Aumenta el tiempo de tránsito del colon: vigilar signos de obstrucción intestinal. Puede causar isquemia miocárdica, sobre todo por vía intravenosa: consultar de inmediato ante dolor de pecho. Después de operar amígdalas o adenoides puede ocultar un sangrado [FT].',
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['Apomorfina', 'Hipotensión profunda y pérdida de conciencia', 'Contraindicado [FT]'],
     ['Fenitoína, carbamazepina, rifampicina', 'Bajan el ondansetrón', 'Vigilar eficacia [FT]'],
     ['ISRS, IRSN', 'Síndrome serotoninérgico', 'Vigilar [FT]'],
     ['Tramadol', 'Puede reducir su efecto analgésico', 'Considerar en el posoperatorio [FT]'],
-    ['Fármacos que prolongan el QT', 'Más riesgo de arritmias', 'Evitar o vigilar [FT]'],
+    ['Fármacos que prolongan el QT y cardiotóxicos (antraciclinas)', 'Más riesgo de arritmias', 'Evitar o vigilar [FT]'],
   ])],
   adversas: [
-    'Frecuentes: cefalea, sensación de calor o enrojecimiento y estreñimiento [FT].',
-    L(['Poco frecuentes: convulsiones, reacciones extrapiramidales, arritmias, bradicardia e hipotensión [FT].', 'Raras o muy raras: anafilaxia, prolongación del QT con torsades de pointes y ceguera transitoria [FT].']),
+    'Muy frecuente: cefalea. Frecuentes: sensación de calor o enrojecimiento y estreñimiento [FT].',
+    L(['Poco frecuentes: convulsiones, reacciones extrapiramidales, arritmias, bradicardia e hipotensión [FT].', 'Raras o muy raras: anafilaxia, prolongación del QT con torsades de pointes, ceguera transitoria y necrólisis epidérmica tóxica. De frecuencia no conocida: isquemia miocárdica [FT].']),
   ],
   embarazo: [L([
     'Primer trimestre: no debe usarse por un mayor riesgo de hendiduras y malformaciones bucofaciales; se recomienda prueba de embarazo y anticoncepción eficaz durante el tratamiento y 2 días después [FT].',
@@ -88,7 +89,7 @@ export default crearMonografia({
       nota: 'Ficha técnica [FT].',
     } },
   ],
-  regulacion: [L(['Colombia: 21 registros sanitarios vigentes con el código ATC A04AA01; consulta del 16-nov-2026 [CUM].', 'España: autorizado en comprimidos de 4 y 8 mg [FT].'])],
+  regulacion: [L(['Colombia: 19 registros sanitarios vigentes con el código ATC A04AA01; consulta del 16-nov-2026 [CUM].', 'España: autorizado en comprimidos de 4 y 8 mg [FT].'])],
   atencion: {
     intro: 'El ondansetrón suele acompañar a la quimioterapia. El farmacéutico revisa el QT, los serotoninérgicos y el estreñimiento, que puede sumar molestias al tratamiento oncológico [FT,MN].',
     necesidades: [

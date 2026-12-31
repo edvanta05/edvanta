@@ -38,6 +38,8 @@ La seguridad de Quetiapina se lee junto a su clase (Antipsicótico atípico) y s
 
 Contraindicada en hipersensibilidad y con inhibidores del CYP3A4 como los inhibidores de la proteasa del VIH, los antifúngicos azólicos, la eritromicina, la claritromicina y la nefazodona [1].
 
+Advertencias: no está aprobada para la psicosis por demencia, en la que hubo más muertes y más eventos cerebrovasculares; más eventos relacionados con el suicidio en menores de 25 años con depresión bipolar; no se recomienda en menores de 18 años; aumento de peso, glucosa y lípidos; neutropenia grave, por lo que la fiebre obliga a consultar; síndrome neuroléptico maligno; discinesia tardía; hipotensión al levantarse; apnea del sueño; y tromboembolismo venoso. La retirada es gradual [1].
+
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
 ## Interacciones
@@ -45,6 +47,9 @@ Contraindicada en hipersensibilidad y con inhibidores del CYP3A4 como los inhibi
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Inhibidores potentes del CYP3A4 (azoles, claritromicina, eritromicina) | Aumentan mucho su concentración | Contraindicado [1] |
+| Carbamazepina, fenitoína y otros inductores potentes | Bajan mucho la quetiapina | Usar solo si el beneficio supera el riesgo; los cambios del inductor son graduales [1] |
+| Fármacos que prolongan el QT o alteran electrolitos | Más riesgo de arritmia | Precaución [1] |
+| Anticolinérgicos | Se suman los efectos: estreñimiento, íleo, retención urinaria | Precaución [1] |
 | Alcohol y fármacos de acción central | Más sedación | Precaución [1] |
 | ISRS, IRSN, tricíclicos, IMAO | Síndrome serotoninérgico | Precaución [1] |
 
@@ -63,6 +68,8 @@ Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo t
 ## Embarazo, lactancia y fertilidad
 
 - Embarazo: los datos del primer trimestre no sugieren más malformaciones, pero no permiten una conclusión definitiva [1].
+- Tercer trimestre: el recién nacido puede presentar síntomas extrapiramidales o de abstinencia; vigilarlo de cerca [1].
+- Lactancia: hay pocos datos; se decide con el médico entre suspender la lactancia o el tratamiento [1].
 
 ## Cómo documentar una señal de seguridad
 

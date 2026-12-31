@@ -39,10 +39,13 @@ La seguridad de Loperamida se lee junto a su clase (Antidiarreico opioide de acc
 Contraindicada en [1]:
 
 - Menores de 12 años.
+- Hipersensibilidad a la loperamida o a los excipientes.
 - Disentería aguda con sangre en las heces y fiebre alta.
 - Colitis ulcerosa aguda y colitis pseudomembranosa por antibióticos.
 - Enterocolitis por Salmonella, Shigella o Campylobacter.
 - Cuando deba evitarse frenar el peristaltismo (riesgo de íleo o megacolon tóxico).
+
+Con sobredosis se han notificado prolongación del QT y del QRS, torsades de pointes, otras arritmias graves, paro cardiaco y síncope, algunos mortales. Suspenderla de inmediato si hay estreñimiento, distensión abdominal o íleo, y usarla con precaución en insuficiencia hepática [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -51,9 +54,10 @@ Contraindicada en [1]:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Quinidina, ritonavir, itraconazol, ketoconazol, gemfibrozilo | Aumentan la exposición a loperamida | Evitar dosis altas [1] |
-| Desmopresina | Interacción descrita en la ficha técnica | Vigilar [1] |
-| Analgésicos opioides | Suman efecto | Precaución [1] |
-| Antibióticos de amplio espectro | Riesgo de colitis pseudomembranosa | No usar si hay diarrea por antibióticos [1] |
+| Desmopresina oral | Triplica su concentración | Vigilar [1] |
+| Saquinavir | Puede bajar de forma importante el saquinavir | Evitar juntos [1] |
+| Analgésicos opioides | Más riesgo de estreñimiento grave y de depresión del sistema nervioso | Precaución [1] |
+| Antibióticos de amplio espectro | La loperamida puede empeorar o prolongar la diarrea que causan | No usar si hay diarrea por antibióticos [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

@@ -44,6 +44,14 @@ Advertencias principales:
 
 - Reacción cutánea mano-pie y exantema, por lo general de grado 1 o 2: tratamiento tópico, interrupción o ajuste de dosis [1].
 - Hipertensión, por lo general leve o moderada y al inicio, controlable con antihipertensivos [1].
+- Isquemia cardíaca e infarto [1].
+- Hemorragias: valorar la suspensión definitiva si requieren intervención [1].
+- Perforación gastrointestinal: interrumpir el tratamiento [1].
+- Prolongación del QT: electrocardiograma y electrolitos en pacientes con riesgo [1].
+- Aneurismas y disecciones arteriales, hipoglucemia y síndrome de lisis tumoral [1].
+- Suspender de forma transitoria ante una cirugía mayor [1].
+- En cáncer de tiroides, vigilar el calcio y la TSH [1].
+- Malformaciones en animales: anticoncepción eficaz durante el tratamiento [1].
 - Con warfarina, hemorragias o aumentos del INR [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
@@ -53,7 +61,11 @@ Advertencias principales:
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
 | Rifampicina, hierba de San Juan y otros inductores del CYP3A4 o la glucuronidación | Pueden reducir sus concentraciones | Vigilar la eficacia [1] |
-| Warfarina | Hemorragias o aumento del INR | Controlar el INR [1] |
+| Warfarina y fenprocumona | Hemorragias o aumento del INR | Controlar el INR [1] |
+| Quimioterapia con platino en cáncer escamoso de pulmón | Mayor mortalidad en los ensayos | No es una indicación del sorafenib: consultar a oncología [1] |
+| Irinotecán y docetaxel | Aumenta la exposición a ambos | Usar con precaución y vigilar la toxicidad [1] |
+| Neomicina y otros antibióticos que alteran la flora intestinal | Reducen la biodisponibilidad del sorafenib (un 54 % con neomicina) | Valorar el riesgo antes de iniciar el antibiótico [1] |
+| Medicamentos que prolongan el QT | Suman riesgo de arritmia ventricular | Precaución y electrocardiograma [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

@@ -59,6 +59,7 @@ export default crearMonografia({
     ['Alcohol', 'Sin potenciación en los estudios', 'Sin restricción específica [FT]'],
   ])],
   adversas: [
+    'Muy raras: hipersensibilidad con angioedema y anafilaxia, mareo, convulsión, taquicardia, palpitación, función hepática anormal, erupción y alopecia. También puede aumentar el peso [FT].',
     { barras: {
       titulo: 'Reacciones adversas más notificadas en adultos y adolescentes',
       unidad: '%',
@@ -71,7 +72,7 @@ export default crearMonografia({
       nota: 'Ficha técnica [FT]. En niños de 2 a 12 años: cefalea 2,7 %, nerviosismo 2,3 % y fatiga 1 %.',
     } },
   ],
-  embarazo: [L(['Embarazo: evitar como precaución [FT].', 'Lactancia: pasa a la leche; no se recomienda [FT].'])],
+  embarazo: [L(['Embarazo: más de 1.000 embarazos expuestos no mostraron malformaciones ni toxicidad fetal; aun así, es preferible evitarla como precaución [FT].', 'Lactancia: pasa a la leche; no se recomienda [FT].'])],
   evidencia: [
     'Su ficha técnica la sitúa como un antihistamínico con influencia nula o insignificante sobre la conducción, aunque muy raramente puede causar somnolencia [FT].',
     { triangulo: {

@@ -11,7 +11,7 @@ export default crearMonografia({
   atc: 'A02BC05',
   vias: ['Oral', 'Inyectable'],
   mecanismo: 'Inhibidor específico de la bomba de ácido de la célula parietal; reduce la secreción ácida basal y estimulada.',
-  resumenCorto: 'IBP con 63 registros en Colombia: reflujo, H. pylori, úlcera por AINE y prevención del resangrado; máximo 20 mg en insuficiencia hepática grave.',
+  resumenCorto: 'IBP para reflujo, H. pylori, úlcera por AINE y prevención del resangrado; máximo 20 mg en insuficiencia hepática grave.',
   resumen: 'El esomeprazol es un inhibidor de la bomba de protones indicado en el reflujo gastroesofágico, la erradicación de Helicobacter pylori, la úlcera asociada a AINE, la prevención del resangrado tras una úlcera tratada por vía intravenosa y el síndrome de Zollinger-Ellison. Comparte el perfil de seguridad de su grupo: en uso prolongado se asocia con hipomagnesemia y fracturas. En Colombia es el IBP con más registros vigentes. La atención farmacéutica se centra en la duración, las interacciones y la revisión del tratamiento crónico.',
   datosClave: [
     ['Clase', 'Inhibidor de la bomba de protones [FT]'],
@@ -19,7 +19,7 @@ export default crearMonografia({
     ['Dosis habitual', '20 a 40 mg una vez al día según la indicación [FT]'],
     ['Metabolismo', 'Citocromo P450, sobre todo CYP2C19 y CYP3A4 [FT]'],
     ['Semivida', 'Cerca de 1,3 horas con dosis repetidas [FT]'],
-    ['Colombia', '63 registros vigentes con el código ATC A02BC05 [CUM]'],
+    ['Colombia', '69 registros vigentes que lo contienen [CUM]'],
   ],
   quimica: [
     'La ficha técnica de referencia corresponde a comprimidos gastrorresistentes de 20 y 40 mg de esomeprazol magnésico [FT].',
@@ -68,22 +68,26 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicado en hipersensibilidad a los benzimidazoles sustituidos y con nelfinavir [FT].',
-    { alerta: { tono: 'medio', titulo: 'Tratamientos de más de un año', texto: 'Requieren seguimiento regular: riesgo de hipomagnesemia grave y aumento del riesgo de fracturas de cadera, muñeca y columna con dosis altas y periodos largos [FT].' } },
-    'Ante síntomas de alarma o úlcera gástrica, descartar malignidad [FT].',
+    { alerta: { tono: 'medio', titulo: 'Tratamientos de más de un año', texto: 'Requieren seguimiento regular: riesgo de hipomagnesemia grave, menor absorción de vitamina B12 y aumento del riesgo de fracturas de cadera, muñeca y columna con dosis altas y periodos largos [FT].' } },
+    'Ante síntomas de alarma (pérdida de peso, vómito repetido, dificultad para tragar, vómito con sangre o heces negras) o úlcera gástrica, descartar malignidad [FT].',
   ],
   interacciones: [
     T(['Medicamento', 'Efecto', 'Qué hacer'], [
       ['Nelfinavir', 'Baja su concentración', 'Contraindicado [FT]'],
       ['Atazanavir', 'Reducción sustancial de su exposición', 'No recomendado [FT]'],
       ['Clopidogrel', 'Menos metabolito activo', 'Desaconsejado [FT]'],
-      ['Metotrexato', 'Aumentan sus niveles', 'Vigilar toxicidad [FT]'],
+      ['Metotrexato', 'Aumentan sus niveles', 'Con dosis altas de metotrexato, considerar suspender el esomeprazol de forma temporal [FT]'],
       ['Tacrolimus', 'Aumentan sus niveles', 'Vigilar niveles [FT]'],
       ['Digoxina', 'Más biodisponibilidad', 'Vigilar [FT]'],
+      ['Ketoconazol, itraconazol, erlotinib', 'Se absorben menos', 'Puede perderse su efecto: consultar otra opción [FT]'],
+      ['Warfarina', 'Casos aislados de aumento del INR', 'Controlar el INR al iniciar y al terminar [FT]'],
+      ['Diazepam, citalopram, imipramina, clomipramina, fenitoína', 'Pueden aumentar sus niveles (CYP2C19)', 'Puede requerir menos dosis; con fenitoína, medir niveles [FT]'],
+      ['Rifampicina, hierba de San Juan', 'Bajan los niveles de esomeprazol', 'Vigilar la respuesta [FT]'],
     ]),
   ],
   adversas: [
     'Frecuentes: cefalea, dolor abdominal, estreñimiento, diarrea, flatulencia, náuseas o vómito y pólipos benignos de glándulas fúndicas [FT].',
-    L(['Graves: agranulocitosis o pancitopenia, shock anafiláctico, insuficiencia hepática con encefalopatía, nefritis intersticial y reacciones cutáneas graves [FT].']),
+    L(['Graves: agranulocitosis o pancitopenia, shock anafiláctico, insuficiencia hepática con encefalopatía, nefritis intersticial, lupus eritematoso cutáneo subagudo y reacciones cutáneas graves [FT].']),
   ],
   embarazo: [
     L([
@@ -109,7 +113,7 @@ export default crearMonografia({
   ],
   regulacion: [
     L([
-      'Colombia: 63 registros sanitarios vigentes con el código ATC A02BC05, el IBP con más registros de los consultados; consulta del 16-nov-2026 [CUM].',
+      'Colombia: 69 registros sanitarios vigentes que contienen esomeprazol; consulta del 31-dic-2026 [CUM].',
       'España: autorizado en comprimidos gastrorresistentes de 20 y 40 mg [FT].',
     ]),
   ],

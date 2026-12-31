@@ -47,6 +47,13 @@ Advertencias principales:
 - Toxicidad pulmonar: enfermedad intersticial, neumonitis y síndrome de dificultad respiratoria [1].
 - Hipertensión, incluida la crisis hipertensiva [1].
 - Vigilar la sobrecarga de volumen, sobre todo en pacientes con riesgo cardíaco [1].
+- Insuficiencia renal aguda y síndrome de lisis tumoral [1].
+- Microangiopatía trombótica (púrpura trombocitopénica trombótica o síndrome urémico hemolítico), con casos mortales: suspender ante la sospecha [1].
+- Trombosis venosa, trombocitopenia y hemorragias [1].
+- Insuficiencia hepática, con casos mortales: enzimas y bilirrubina antes de iniciar y cada mes [1].
+- Reactivación de la hepatitis B: tamizaje antes de iniciar [1].
+- Hipertensión pulmonar, prolongación del QT, encefalopatía posterior reversible y leucoencefalopatía multifocal progresiva [1].
+- Anticoncepción eficaz hasta 1 mes después en mujeres y 3 meses después en hombres [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -56,6 +63,9 @@ Advertencias principales:
 | --- | --- | --- |
 | Inhibidores o inductores del citocromo P450 | Poco probable que cambien su farmacocinética: se metaboliza por peptidasas y epóxido hidrolasa | Sin ajuste por esta vía [1] |
 | Lenalidomida | Riesgo de embarazo con un teratógeno | Cumplir el programa de prevención del embarazo de la lenalidomida [1] |
+| Anticonceptivos hormonales | Pueden perder eficacia y sumar riesgo de trombosis | Evitarlos y cambiar a otro método eficaz [1] |
+| Eritropoyéticos y terapia hormonal de reemplazo | Suman riesgo de trombosis | Valorar con cuidado [1] |
+| Digoxina, colchicina y otros sustratos de la glicoproteína P | Podría aumentar su exposición | Usar con precaución [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

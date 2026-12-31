@@ -43,6 +43,11 @@ Contraindicaciones según la ficha técnica [1]:
 Advertencias principales:
 
 - Reacciones adversas inmunorrelacionadas gastrointestinales, hepáticas, cutáneas, endocrinas y neurológicas: sin otra causa identificada, la diarrea, las heces con sangre o la elevación de pruebas hepáticas se consideran inmunorrelacionadas [1].
+- Pueden ser mortales: colitis con perforación gastrointestinal, insuficiencia hepática, síndrome de Guillain-Barré y, con nivolumab, neumonitis y miocarditis. Ante una reacción grave se suspende el tratamiento y se dan corticoides sistémicos en dosis altas [1].
+- Reacciones cutáneas graves: síndrome de Stevens-Johnson, necrólisis epidérmica tóxica y DRESS [1].
+- Endocrinas: hipofisitis, insuficiencia suprarrenal, alteraciones de la tiroides y diabetes con cetoacidosis [1].
+- Riesgo de rechazo en receptores de un trasplante de órgano sólido [1].
+- Función hepática y tiroidea antes de iniciar y antes de cada dosis [1].
 - Vigilancia continuada al menos hasta 5 meses después de la última dosis [1].
 - Con nivolumab: vigilar reacciones cardíacas y pulmonares, e interrumpir si son graves o recurrentes [1].
 - Trazabilidad: registrar el nombre y el número de lote del medicamento biológico [1].

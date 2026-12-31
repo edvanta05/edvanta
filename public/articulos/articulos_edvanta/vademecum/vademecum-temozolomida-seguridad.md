@@ -44,7 +44,11 @@ Contraindicaciones según la ficha técnica [1]:
 Advertencias principales:
 
 - Infecciones oportunistas como la neumonía por Pneumocystis jirovecii y reactivación de VHB o CMV [1].
-- Mielosupresión [1].
+- Mielosupresión, incluida pancitopenia prolongada y anemia aplásica que puede ser mortal; más riesgo en mayores de 70 años [1].
+- Lesión hepática, incluida insuficiencia mortal, a veces semanas después de la última dosis: pruebas hepáticas antes de iniciar y después de cada ciclo [1].
+- Síndrome mielodisplásico y neoplasias secundarias, incluida la leucemia mieloide [1].
+- Daño fetal: anticoncepción hasta 6 meses después en mujeres y 3 meses después en hombres; puede causar infertilidad masculina irreversible [1].
+- Se toma en ayunas; si hay vómito, no se repite la dosis ese día [1].
 - Meningoencefalitis herpética notificada tras la comercialización [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
@@ -55,6 +59,9 @@ Advertencias principales:
 | --- | --- | --- |
 | Ranitidina | No modificó la absorción | Sin ajuste [1] |
 | Otros mielosupresores | Suman toxicidad hematológica | Vigilar el hemograma [1] |
+| Carbamazepina, fenitoína y trimetoprim-sulfametoxazol | También se asocian a anemia aplásica y dificultan valorar la causa | Vigilar el hemograma [1] |
+| Ácido valproico | Disminuye un poco la eliminación de la temozolomida | Vigilar la toxicidad [1] |
+| Alimentos | Reducen la concentración máxima un 33 % | Tomar en ayunas [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 

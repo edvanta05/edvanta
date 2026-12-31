@@ -39,11 +39,11 @@ La seguridad de Fosfomicina se lee junto a su clase (Derivado del ácido fosfón
 Contraindicaciones y precauciones [1,2]:
 
 - Hipersensibilidad a fosfomicina.
-- Insuficiencia renal grave: valorar antes de usar.
-- Diarrea grave o colitis: evitar hasta evaluar.
+- Insuficiencia renal muy avanzada: no se recomienda.
+- Diarrea durante el tratamiento o después: descartar C. difficile; están contraindicados los medicamentos que frenan el intestino.
 - Embarazo y lactancia: consultar; se usa en el embarazo cuando está indicada.
 
-Advertencias: colitis por C. difficile, reacciones alérgicas graves, alteraciones hematológicas y falta de eficacia en infecciones del tracto urinario alto [1,2].
+Advertencias: colitis por C. difficile, reacciones alérgicas graves, que pueden ser mortales, y falta de eficacia en infecciones del tracto urinario alto [1,2].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -51,28 +51,28 @@ Advertencias: colitis por C. difficile, reacciones alérgicas graves, alteracion
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Metoclopramida | Reduce la absorción de fosfomicina | Evitar o separar [1] |
-| Antiácidos con aluminio o magnesio | Pueden reducir la absorción | Separar [1] |
-| Warfarina | No se ha descrito una interacción relevante | Vigilar si hay cambios [2] |
+| Metoclopramida | Reduce las concentraciones de fosfomicina en suero y orina | Evitar [1] |
+| Otros medicamentos que aceleran el tránsito digestivo | Pueden tener el mismo efecto | Evitar [1] |
+| Warfarina y otros anticoagulantes orales | Se ha notificado aumento de su efecto (INR) durante el tratamiento antibiótico | Controlar el INR [1] |
 | Otros antibióticos | Pueden alterar la flora | No combinar sin indicación [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
 ## Reacciones adversas
 
-Las más frecuentes son diarrea, náuseas, dolor abdominal, cefalea y vaginitis [1,2].
+Las más frecuentes son diarrea, náuseas, dispepsia, dolor abdominal, cefalea, mareo y vulvovaginitis [1,2].
 
-- Frecuentes: diarrea, náuseas, cefalea y candidiasis vaginal.
-- Poco frecuentes: vómito, dolor abdominal, rash y mareo.
-- Raras: colitis pseudomembranosa, anafilaxia y alteraciones hematológicas.
+- Frecuentes: diarrea, náuseas, dispepsia, dolor abdominal, cefalea, mareo y vulvovaginitis.
+- Poco frecuentes: vómito, exantema, urticaria y prurito.
+- De frecuencia no conocida: colitis asociada a antibióticos, anafilaxia, choque anafiláctico y angioedema.
 
 Distingue lo esperado de lo que obliga a consultar. La monografía y el equipo tratante son la referencia.
 
 ## Embarazo, lactancia y fertilidad
 
-- Embarazo: se ha usado para infecciones urinarias con indicación médica; no usar por cuenta propia [1,2].
-- Lactancia: pasa en pequeñas cantidades; se considera compatible en tratamientos cortos, pero consultar [1].
-- Fertilidad: no se han descrito efectos adversos [2].
+- Embarazo: solo si es estrictamente necesario y con indicación médica; los datos del primer trimestre son limitados [1,2].
+- Lactancia: pasa en pequeñas cantidades; si es estrictamente necesario, se puede usar una única dosis [1].
+- Fertilidad: no hay datos en humanos; en ratas no se afectó [1].
 
 ## Cómo documentar una señal de seguridad
 

@@ -169,22 +169,31 @@ export const HORMONOTERAPIA = [
     pos: [
       ['Dosis recomendada', '160 mg una vez al día (cuatro comprimidos de 40 mg o dos de 80 mg) [FT]'],
       ['Con un inhibidor potente del CYP2C8', 'Reducir a 80 mg una vez al día [FT]'],
+      ['Toxicidad de grado 3 o mayor', 'Suspender 1 semana o hasta que mejore a grado 2 o menos; luego, la misma dosis o 120 u 80 mg al día [FT]'],
     ],
     adm: [
       'Lo inicia y supervisa un especialista con experiencia en cáncer de próstata [FT].',
-      'Se mantiene la castración médica durante el tratamiento en los pacientes no castrados quirúrgicamente [FT].',
+      'En la enfermedad resistente a la castración o metastásica hormonosensible se mantiene la castración médica si no hubo castración quirúrgica; en la recidiva bioquímica no metastásica de alto riesgo puede usarse con o sin análogo de la LHRH [FT].',
       'Al iniciar, revisar todos los medicamentos concomitantes [FT].',
+      'Tragar los comprimidos enteros con agua, con o sin alimentos: no partir, triturar ni masticar [FT].',
     ],
     adv: [
       'Crisis epilépticas: la decisión de continuar se valora caso por caso [FT].',
       'Síndrome de encefalopatía posterior reversible: interrumpir el tratamiento [FT].',
       'Advertir que acudan de inmediato si notan sangrado gastrointestinal, hematuria macroscópica u otros síntomas de sangrado [FT].',
+      'Segundas neoplasias malignas primarias: vigilar, sobre todo, vejiga y colon [FT].',
+      'Reacciones cutáneas graves, incluido el síndrome de Stevens-Johnson, y reacciones de hipersensibilidad con edema de cara, lengua o faringe [FT].',
+      'La privación androgénica puede prolongar el QT: valorar el riesgo si hay antecedentes o medicamentos que también lo prolongan [FT].',
+      'Precaución en insuficiencia renal grave y en enfermedad cardiovascular reciente: no se estudiaron [FT].',
       'Es un inductor enzimático potente: puede reducir de forma sustancial el efecto de muchos medicamentos comunes [FT].',
     ],
     alerta: { tono: 'alto', titulo: 'Inductor potente', texto: 'Induce el CYP3A, CYP2B6, CYP2C9, CYP2C19 y transportadores: la reducción de las concentraciones de otros medicamentos puede ser sustancial [FT].' },
     int: [
       ['Gemfibrozilo y otros inhibidores potentes del CYP2C8', 'El AUC de la enzalutamida aumentó un 326 % con gemfibrozilo', 'Evitar o reducir a 80 mg al día [FT]'],
-      ['Sustratos del CYP3A, CYP2B6, CYP2C9 o CYP2C19', 'Reducción sustancial de sus concentraciones y posible pérdida de efecto', 'Revisar la lista completa al iniciar [FT]'],
+      ['Sustratos del CYP3A, CYP2B6, CYP2C9 o CYP2C19 (antiepilépticos, atorvastatina, simvastatina, omeprazol, tacrolimus, antagonistas del calcio, levotiroxina)', 'Reducción sustancial de sus concentraciones y posible pérdida de efecto', 'Evitar o usar con precaución; vigilar el efecto o los niveles y ajustar la dosis [FT]'],
+      ['Warfarina y acenocumarol', 'Reducción marcada de su concentración', 'Evitar; si no se puede, controles adicionales del INR [FT]'],
+      ['Medicamentos que prolongan el QT (amiodarona, sotalol, metadona, moxifloxacino, antipsicóticos)', 'Suman riesgo de arritmia ventricular', 'Valorar con cuidado antes de combinar [FT]'],
+      ['Digoxina', 'Algunas pruebas (CMIA) dan resultados falsamente altos', 'Confirmar con otro método antes de cambiar la dosis [FT]'],
       ['Inductores del CYP2C8 o CYP3A4', 'El AUC de enzalutamida más el metabolito activo disminuyó un 37 % con rifampicina', 'No es necesario ajustar la dosis [FT]'],
     ],
     est: [

@@ -45,6 +45,9 @@ export default crearMonografia({
       ['Esquizofrenia', 'Día 1: 50 mg; día 2: 100; día 3: 200; día 4: 300 mg, en 2 tomas [FT]', '300 a 450 mg al día; rango 150 a 750 [FT]'],
       ['Manía bipolar', 'Día 1: 100 mg; día 2: 200; día 3: 300; día 4: 400 mg, en 2 tomas [FT]', '400 a 800 mg al día [FT]'],
       ['Depresión bipolar', 'Día 1: 50 mg; día 2: 100; día 3: 200; día 4: 300 mg, al acostarse [FT]', '300 mg al día [FT]'],
+      ['Prevención de recurrencias', 'Continuar con la dosis que controló el episodio, en 2 tomas [FT]', '300 a 800 mg al día [FT]'],
+      ['Insuficiencia hepática', 'Iniciar con 25 mg al día y subir 25 a 50 mg cada día [FT]', 'Según respuesta [FT]'],
+      ['Personas mayores', 'Subir más despacio [FT]', 'Suele bastar una dosis menor [FT]'],
     ]),
     { barras: {
       titulo: 'Dosis del cuarto día según la indicación',
@@ -59,12 +62,16 @@ export default crearMonografia({
   ],
   contraindicaciones: [
     'Contraindicada en hipersensibilidad y con inhibidores del CYP3A4 como los inhibidores de la proteasa del VIH, los antifúngicos azólicos, la eritromicina, la claritromicina y la nefazodona [FT].',
-    { alerta: { tono: 'alto', titulo: 'Demencia', texto: 'No está aprobada para la psicosis relacionada con la demencia: con algunos antipsicóticos atípicos se observó un riesgo unas 3 veces mayor de eventos cerebrovasculares en estos pacientes [FT].' } },
-    { alerta: { tono: 'alto', titulo: 'Metabolismo y sangre', texto: 'Evaluar peso, glucosa y lípidos al inicio y durante el tratamiento. La neutropenia grave aparece sobre todo en los dos primeros meses [FT].' } },
+    { alerta: { tono: 'alto', titulo: 'Demencia', texto: 'No está aprobada para la psicosis relacionada con la demencia: con algunos antipsicóticos atípicos se observó un riesgo unas 3 veces mayor de eventos cerebrovasculares en estos pacientes, y en dos estudios la mortalidad fue del 5,5 % con quetiapina y del 3,2 % con placebo [FT].' } },
+    { alerta: { tono: 'alto', titulo: 'Metabolismo y sangre', texto: 'Evaluar peso, glucosa y lípidos al inicio y durante el tratamiento. La neutropenia grave aparece sobre todo en los dos primeros meses: con fiebre o dolor de garganta, consultar de inmediato [FT].' } },
+    { alerta: { tono: 'alto', titulo: 'Otras advertencias graves', texto: 'Síndrome neuroléptico maligno (fiebre alta, rigidez, confusión), discinesia tardía, hipotensión al levantarse, apnea del sueño, tromboembolismo venoso, cardiomiopatía, pancreatitis y obstrucción intestinal. Retirarla de forma gradual, en una a dos semanas como mínimo [FT].' } },
     { alerta: { tono: 'medio', titulo: 'Jóvenes y menores', texto: 'No se recomienda en menores de 18 años. En la depresión bipolar hubo más eventos relacionados con el suicidio en menores de 25 años que con placebo (3,0 % frente a 0 %) [FT].' } },
   ],
   interacciones: [T(['Medicamento', 'Efecto', 'Qué hacer'], [
     ['Inhibidores potentes del CYP3A4 (azoles, claritromicina, eritromicina)', 'Aumentan mucho su concentración', 'Contraindicado [FT]'],
+    ['Carbamazepina, fenitoína y otros inductores potentes', 'Bajan mucho la quetiapina', 'Usar solo si el beneficio supera el riesgo; los cambios del inductor son graduales [FT]'],
+    ['Fármacos que prolongan el QT o alteran electrolitos', 'Más riesgo de arritmia', 'Precaución [FT]'],
+    ['Anticolinérgicos', 'Se suman los efectos: estreñimiento, íleo, retención urinaria', 'Precaución [FT]'],
     ['Alcohol y fármacos de acción central', 'Más sedación', 'Precaución [FT]'],
     ['ISRS, IRSN, tricíclicos, IMAO', 'Síndrome serotoninérgico', 'Precaución [FT]'],
   ])],
@@ -76,7 +83,7 @@ export default crearMonografia({
       { icono: 'Droplet', titulo: 'Otros', texto: 'Boca seca, baja de hemoglobina y síntomas de retirada [FT].' },
     ] },
   ],
-  embarazo: [L(['Embarazo: los datos del primer trimestre no sugieren más malformaciones, pero no permiten una conclusión definitiva [FT].'])],
+  embarazo: [L(['Embarazo: los datos del primer trimestre no sugieren más malformaciones, pero no permiten una conclusión definitiva [FT].', 'Tercer trimestre: el recién nacido puede presentar síntomas extrapiramidales o de abstinencia; vigilarlo de cerca [FT].', 'Lactancia: hay pocos datos; se decide con el médico entre suspender la lactancia o el tratamiento [FT].'])],
   evidencia: [
     'Su ficha técnica distingue esquemas por indicación; en la depresión bipolar no se observó más beneficio con 600 mg que con 300 mg [FT].',
     { triangulo: {

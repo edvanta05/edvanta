@@ -20,7 +20,7 @@ export default {
     ['Dosis oral en adultos', '600 a 1.800 mg al día en 2 a 4 tomas [1]'],
     ['Semivida', '1,5 a 3,5 horas [1]'],
     ['Comida', 'Sin efecto cuantificable en la absorción [1]'],
-    ['Colombia', '61 registros sanitarios vigentes que la contienen, sola o combinada [4]'],
+    ['Colombia', '63 registros sanitarios vigentes que la contienen, sola o combinada [4]'],
   ],
   secciones: [
     { id: 'farmacoquimica', titulo: 'Farmacoquímica', bloques: [
@@ -52,6 +52,7 @@ export default {
       { lista: [
         'Adultos: 600 a 1.800 mg al día en 2, 3 o 4 dosis, según la gravedad, el sitio y la sensibilidad; duración en general de 7 a 14 días [1].',
         'Faringoamigdalitis por estreptococo betahemolítico: 300 mg dos veces al día durante 10 días [1].',
+        'Niños mayores de 1 mes que puedan tragar cápsulas: 8 a 25 mg/kg al día, en 3 o 4 dosis iguales [1].',
         'Tragar la cápsula entera con un vaso lleno de agua y no acostarse en los 30 minutos siguientes [1].',
       ] },
     ] },
@@ -62,12 +63,17 @@ export default {
         'Esofagitis y úlcera esofágica si no se sigue la forma de administración [1].',
         'Reacciones cutáneas graves: Stevens-Johnson, necrólisis epidérmica tóxica, DRESS y pustulosis exantemática aguda generalizada [1].',
         'Precaución en enfermedad inflamatoria intestinal [1].',
+        'Ante diarrea por el antibiótico están contraindicados los medicamentos que frenan el intestino, como la loperamida [1].',
+        'Lesión renal aguda: vigilar la función renal si hay enfermedad renal previa o medicamentos nefrotóxicos [1].',
+        'No sirve para tratar la meningitis: no alcanza niveles adecuados en el líquido cefalorraquídeo [1].',
       ] },
     ] },
     { id: 'interacciones', titulo: 'Interacciones', bloques: [
       { tabla: { columnas: ['Fármaco', 'Efecto', 'Manejo'], filas: [
         ['Bloqueantes neuromusculares', 'Potenciación del bloqueo', 'Precaución en anestesia [1]'],
         ['Inductores potentes de la CYP3A4 (rifampicina)', 'Posible pérdida de eficacia', 'Vigilar la respuesta [1]'],
+        ['Warfarina y otros antagonistas de la vitamina K', 'Puede aumentar el INR y el sangrado', 'Controlar el INR con frecuencia [1]'],
+        ['Vacuna oral contra la fiebre tifoidea', 'El antibiótico la inactiva', 'No usar clindamicina en los 3 días anteriores ni en los 3 posteriores [1]'],
       ] } },
     ] },
     { id: 'reacciones-adversas', titulo: 'Reacciones adversas', bloques: [
@@ -80,7 +86,7 @@ export default {
       'El principal mecanismo de resistencia es la mutación o la metilación del ARN 23S de la subunidad 50S, el sitio de unión del antibiótico; con menos frecuencia, la modificación del fármaco y las bombas de expulsión [1]. Alcanza en hueso cerca del 40 % de la concentración sérica, y la ficha técnica la indica en osteomielitis e infecciones odontógenas [1].',
     ] },
     { id: 'regulacion', titulo: 'Situación regulatoria', bloques: [
-      'Colombia: 61 registros sanitarios vigentes que contienen clindamicina, sola o combinada (por ejemplo, con clotrimazol), en crema vaginal, óvulos, cápsulas, solución inyectable y gel tópico [4]. En Estados Unidos se comercializa como Cleocin [2].',
+      'Colombia: 63 registros sanitarios vigentes que contienen clindamicina, sola o combinada (por ejemplo, con clotrimazol), en crema vaginal, óvulos, cápsulas, solución inyectable y gel tópico [4]. En Estados Unidos se comercializa como Cleocin [2].',
     ] },
     { id: 'atencion-farmaceutica', titulo: 'Atención farmacéutica (modelo de Minnesota)', destacado: true, bloques: [
       { tabla: { columnas: ['Necesidad', 'Qué revisar'], filas: [

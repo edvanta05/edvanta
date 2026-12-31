@@ -44,7 +44,11 @@ Contraindicaciones según la ficha técnica [1]:
 Advertencias principales:
 
 - Toxicidad hematológica: anemia, neutropenia y trombocitopenia; controles mensuales el primer año [1].
-- Síndrome mielodisplásico o leucemia mieloide aguda [1].
+- Síndrome mielodisplásico o leucemia mieloide aguda, en su mayoría mortales: si se confirma, suspender [1].
+- Trombosis venosa, sobre todo embolia pulmonar [1].
+- Neumonitis, con casos mortales: interrumpir ante disnea, tos o fiebre nuevas [1].
+- Hepatotoxicidad: medir las pruebas hepáticas ante síntomas [1].
+- Toxicidad fetal: prueba de embarazo antes de iniciar y dos métodos anticonceptivos hasta 6 meses después [1].
 
 > Las cifras de dosis se omiten a propósito en este artículo. La posología completa y revisada está en la monografía enlazada y se interpreta en contexto clínico.
 
@@ -52,8 +56,12 @@ Advertencias principales:
 
 | Medicamento | Efecto | Qué hacer |
 | --- | --- | --- |
-| Itraconazol y otros inhibidores potentes del CYP3A | Con itraconazol, el AUC aumentó un 170 % | Evitar la combinación [1] |
+| Inhibidores potentes (itraconazol, claritromicina) o moderados (fluconazol, eritromicina, diltiazem, verapamilo) del CYP3A | Con itraconazol, el AUC aumentó un 170 % | Evitar; si no se puede, reducir la dosis de olaparib [1] |
 | Inductores potentes o moderados del CYP3A | Pueden reducir la exposición y la eficacia | No se recomienda la combinación [1] |
+| Anticonceptivos hormonales | Pueden perder eficacia | Agregar un método no hormonal [1] |
+| Sustratos del CYP3A de margen estrecho (ciclosporina, tacrolimus, fentanilo, simvastatina, quetiapina) | Puede aumentar su exposición | Precaución y vigilancia clínica [1] |
+| Estatinas, metotrexato, digoxina, dabigatrán y colchicina | Puede aumentar su exposición por inhibición de transportadores | Precaución y vigilancia clínica [1] |
+| Otros antineoplásicos mielosupresores | Potencian y prolongan la mielosupresión | La dosis de monoterapia no es adecuada para esa combinación [1] |
 
 No memorices una lista suelta: pregúntate qué mecanismo explica la interacción y qué paciente tiene mayor riesgo.
 
