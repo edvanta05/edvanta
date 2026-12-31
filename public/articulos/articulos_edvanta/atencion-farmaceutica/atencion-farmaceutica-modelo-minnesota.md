@@ -106,18 +106,17 @@ El ciclo se cierra verificando si las intervenciones lograron los objetivos prop
 
 ## Categorización de problemas relacionados con medicamentos
 
-El Modelo de Minnesota propone una clasificación de PRM que ha influido en sistemas posteriores como la clasificación PCNE. Los autores identificaron ocho categorías fundamentales:
+El Modelo de Minnesota propone una clasificación de PRM que ha influido en sistemas posteriores como la clasificación PCNE. Los autores identificaron siete categorías [1]:
 
 | Categoría | Descripción | Ejemplo clínico |
 |---|---|---|
 | 1. Medicamento innecesario | El paciente toma un fármaco sin indicación válida | IBP crónico sin indicación documentada |
 | 2. Necesita medicamento adicional | Existe una condición no tratada que requiere farmacoterapia | Paciente diabético sin estatina con riesgo cardiovascular alto |
-| 3. Medicamento inapropiado | El fármaco no es la mejor opción para esa condición | AINE en paciente con insuficiencia renal |
+| 3. Medicamento inefectivo | El fármaco no logra el resultado esperado en esa condición | Antibiótico al que la bacteria es resistente |
 | 4. Dosis demasiado baja | La dosis es insuficiente para alcanzar el objetivo | IECA a dosis subóptima en hipertensión no controlada |
 | 5. Reacción adversa | El paciente experimenta un efecto no deseado | Tos persistente con IECA |
 | 6. Dosis demasiado alta | La dosis excede lo necesario o seguro | Digoxina sin ajuste en anciano con función renal reducida |
 | 7. Incumplimiento | El paciente no usa el medicamento según lo acordado | Omisión de dosis por costo o efectos secundarios |
-| 8. Necesita monitorización | Falta seguimiento para evaluar efectividad o seguridad | Anticoagulante oral sin control de INR |
 
 Esta clasificación permite estandarizar la documentación, facilitar la comunicación entre profesionales y medir el impacto del servicio.
 
