@@ -72,7 +72,8 @@ No se justifica para «cubrir todo», para una bacteria que solo coloniza ni por
 - ¿Hay cultivo y antibiograma? ¿Se sabe qué carbapenemasa es?
 - ¿El medicamento llega al sitio de la infección? Daptomicina, por ejemplo, no sirve en el pulmón.
 - ¿La dosis corresponde a la función renal de hoy?
-- ¿Toma antidepresivos (linezolid) o ácido valproico (combinaciones con carbapenémico)?
+- ¿Va a recibir linezolid? Está contraindicado con inhibidores de la MAO, como selegilina o moclobemida, y hasta 2 semanas después. Con antidepresivos ISRS o tricíclicos, triptanos o pseudoefedrina no se da sin vigilancia estrecha de la presión [3].
+- ¿Toma ácido valproico y le van a dar una combinación con carbapenémico?
 - ¿Qué día se reevalúa y cuándo termina?
 
 Es el trabajo diario de un [programa PROA](/articulos/stewardship-farmaceutico-proa-optimizacion-antimicrobianos). Si lideras uno, revisa el [curso de stewardship farmacéutico](/articulos/curso-stewardship-farmaceutico-proa).
@@ -101,7 +102,7 @@ No tomes antibióticos sin fórmula, no guardes sobrantes y lávate las manos al
 
 ## Cuándo pedir ayuda
 
-Si después del alta sigues con linezolid u otro de estos, consulta de inmediato por moretones, visión borrosa, agitación con sudor y temblor, dolor muscular fuerte o poca orina. Con dificultad para respirar, llama al 123. Este contenido es educativo y no reemplaza la consulta.
+Si después del alta sigues con linezolid u otro de estos, consulta de inmediato por moretones, visión borrosa, agitación con sudor y temblor, vómito repetido con respiración rápida, dolor muscular fuerte o poca orina. Con dificultad para respirar, llama al 123. Este contenido es educativo y no reemplaza la consulta.
 
 ## Referencias
 

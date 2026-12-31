@@ -17,8 +17,8 @@ Impiden que la bacteria agregue aminoácidos a sus proteínas. Son **bacteriost�
 |---|---|---|---|
 | [Doxiciclina](/articulos/doxiciclina-para-que-sirve) | Vida media de 12 a 22 horas; una o dos tomas al día [3] | Rickettsias, atípicas, clamidia, espiroquetas, acné | Acceso |
 | Tetraciclina | Varias tomas al día | *Helicobacter pylori*, dentro de un esquema con bismuto [5] | Acceso |
-| Minociclina oral | Puede dar mareo y vértigo [1] | Uretritis no gonocócica; acné, con recomendación condicional [6] | Vigilancia |
-| Oxitetraciclina | En pomada para los ojos, con polimixina B | Blefaritis y conjuntivitis bacterianas [7] | Vigilancia |
+| Minociclina oral | Puede dar mareo y vértigo; contraindicada si hay falla grave del riñón o del hígado [1] | Uretritis no gonocócica; acné, con recomendación condicional [6] | Vigilancia |
+| Oxitetraciclina | En pomada para los ojos | Blefaritis y conjuntivitis bacterianas [7] | Vigilancia |
 | Tigeciclina | Solo intravenosa y hospitalaria | Piel complicada e intraabdominal, si no hay otra opción [8] | Reserva |
 
 Eravaciclina, omadaciclina y la minociclina intravenosa también son de Reserva [9].
@@ -107,7 +107,7 @@ No tomes ningún antibiótico vencido ni sobrante. Llévalo a un punto de recole
 
 ## Cuándo consultar
 
-Ve a urgencias o llama al 123 por dificultad para respirar, hinchazón de la cara o pérdida de visión. Consulta pronto por dolor fuerte al tragar, dolor de cabeza que no cede o ampollas en la piel. Este contenido es educativo y no reemplaza la consulta médica.
+Ve a urgencias o llama al 123 por dificultad para respirar, hinchazón de la cara, visión borrosa o pérdida de visión, o ampollas en la piel. Consulta el mismo día por dolor fuerte al tragar o dolor de cabeza que no cede. Este contenido es educativo y no reemplaza la consulta médica.
 
 ## Fichas relacionadas
 
@@ -123,7 +123,7 @@ Ve a urgencias o llama al 123 por dificultad para respirar, hinchazón de la car
 4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Doxiclat 100 mg comprimidos recubiertos con película (doxiciclina) [Internet]. Madrid: AEMPS; actualizada en abril de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/50404/FT_50404.html)
 5. Chey WD, Howden CW, Moss SF, Morgan DR, Greer KB, Grover S, et al. ACG Clinical Guideline: Treatment of Helicobacter pylori Infection. Am J Gastroenterol. 2024;119(9):1730-1753. doi: [10.14309/ajg.0000000000002968](https://doi.org/10.14309/ajg.0000000000002968). PMID: [39626064](https://pubmed.ncbi.nlm.nih.gov/39626064/).
 6. Reynolds RV, Yeung H, Cheng CE, Cook-Bolden F, Desai SR, Druby KM, et al. Guidelines of care for the management of acne vulgaris. J Am Acad Dermatol. 2024;90(5):1006.e1-1006.e30. doi: [10.1016/j.jaad.2023.12.017](https://doi.org/10.1016/j.jaad.2023.12.017). PMID: [38300170](https://pubmed.ncbi.nlm.nih.gov/38300170/).
-7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Terramicina pomada oftálmica (oxitetraciclina y polimixina B) [Internet]. Madrid: AEMPS; actualizada en septiembre de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/41198/FT_41198.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Terramicina 10 mg/g pomada oftálmica (oxitetraciclina) [Internet]. Madrid: AEMPS; actualizada en septiembre de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/41198/FT_41198.html)
 8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Tigeciclina Normon 50 mg [Internet]. Madrid: AEMPS; actualizada en febrero de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/84604/FT_84604.html)
 9. Organización Mundial de la Salud. The selection and use of essential medicines, 2025: WHO AWaRe (Access, Watch, Reserve) classification of antibiotics for evaluation and monitoring of use [Internet]. Ginebra: OMS; 5 sep 2025 [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/publications/i/item/B09489)
 10. Yahav D, Lador A, Paul M, Leibovici L. Efficacy and safety of tigecycline: a systematic review and meta-analysis. J Antimicrob Chemother. 2011;66(9):1963-71. doi: [10.1093/jac/dkr242](https://doi.org/10.1093/jac/dkr242). PMID: [21685488](https://pubmed.ncbi.nlm.nih.gov/21685488/).

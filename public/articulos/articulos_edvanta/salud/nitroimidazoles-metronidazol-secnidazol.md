@@ -49,6 +49,7 @@ Si no mejoras, vuelve a consulta. No repitas la dosis por tu cuenta: la ficha de
 - Candidiasis vaginal, el efecto más frecuente con secnidazol [2].
 - Hormigueo o adormecimiento de manos y pies, sobre todo en tratamientos largos.
 - Raros y graves: convulsiones, confusión, ampollas en la piel y diarrea grave por *C. difficile* [1].
+- **Síndrome de Cockayne**, una enfermedad genética rara: secnidazol está contraindicado [2] y con metronidazol hubo daño del hígado mortal [1].
 
 ## Alcohol: qué dicen las fichas y qué dice la evidencia
 
@@ -64,6 +65,7 @@ La evidencia es débil. Los CDC revisaron el tema y no encontraron pruebas convi
 | Litio | Suben sus niveles; se vigilan |
 | Disulfiram | Confusión o psicosis; no se combinan |
 | Busulfán | Suben mucho sus niveles; se evita |
+| Fluorouracilo | Suben sus niveles; avisar a oncología |
 | Carbamazepina, fenitoína, ciclosporina, tacrolimus | Suben sus niveles; se vigilan |
 | Amiodarona | Riesgo de arritmia |
 | Fenobarbital y fenitoína | Bajan el metronidazol |

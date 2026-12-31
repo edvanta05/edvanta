@@ -115,7 +115,7 @@ export const BLOG_EDVANTA = [
   post({
     slug: 'cuanto-cuesta-certificado-edvanta',
     title: '¿Cuánto cuesta un certificado de Edvanta? Precio, qué incluye y cómo pagarlo',
-    description: 'La primera unidad es gratis. El curso completo, con certificado incluido, cuesta de COP 60.000 a 120.000 en tus primeros 7 días y de 86.000 a 171.000 después, en un pago único.',
+    description: 'El certificado va incluido en el curso: COP 60.000 a 120.000 en los primeros 7 días y 86.000 a 171.000 después. Qué incluye y cómo pagarlo.',
     readingTime: '5 min',
     imagenes: [
       ['portada', null, 'Captura de la ficha de un curso con el bloque del precio del curso completo con certificado y el botón de carrito.', 'Ficha de curso de Edvanta con el precio del certificado'],

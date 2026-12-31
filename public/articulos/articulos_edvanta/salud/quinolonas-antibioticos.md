@@ -57,18 +57,20 @@ También pueden causar diarrea por *Clostridioides difficile*, hepatitis y reacc
 - **Todas:** alergia a quinolonas.
 - **Levofloxacino, moxifloxacino, norfloxacino y delafloxacino:** antecedente de daño en tendones por este grupo, embarazo, lactancia y edad de crecimiento.
 - **Levofloxacino:** además, epilepsia [3].
-- **Moxifloxacino:** además, QT largo, potasio bajo, arritmias y otros medicamentos que alarguen el QT [7].
+- **Moxifloxacino:** además, QT largo, potasio bajo, pulso muy lento, arritmias, falla cardiaca con fracción de eyección reducida, daño grave del hígado y otros medicamentos que alarguen el QT [7].
+- **Miastenia grave:** no es una contraindicación escrita, pero la debilidad puede empeorar. Levofloxacino no se recomienda y ciprofloxacino pide precaución [2,3].
 - **Ciprofloxacino y norfloxacino:** no se combinan con tizanidina [2,4].
 
 ## Interacciones
 
 | Con | Qué pasa | Detalle |
 |---|---|---|
-| Hierro, zinc, antiácidos con aluminio o magnesio | Se absorben mucho menos | Levofloxacino: separar 2 horas [3]. Moxifloxacino: unas 6 horas [7] |
+| Hierro, zinc, antiácidos con aluminio o magnesio | Se absorben mucho menos | Ciprofloxacino: 1 a 2 horas antes o 4 horas después [2]. Levofloxacino: separar 2 horas [3]. Moxifloxacino: unas 6 horas [7] |
 | Calcio y lácteos | Reducen el ciprofloxacino [2] | En levofloxacino y moxifloxacino el efecto es mínimo [3,7] |
 | Warfarina | Sube el INR | Controlarlo [3] |
 | Corticoides, como prednisona | Más riesgo de rotura de tendón | Evitar la combinación [5] |
 | Teofilina | Ciprofloxacino y norfloxacino suben sus niveles [2,4] | Levofloxacino no los cambia, pero juntos facilitan convulsiones [3] |
+| Metotrexato | Ciprofloxacino puede subirlo y volverlo más tóxico | No se recomienda juntarlos [2] |
 | Amiodarona, algunos antidepresivos y antipsicóticos | Riesgo de arritmia | Revisar con el médico [3] |
 
 ## Embarazo, lactancia y niños
@@ -109,7 +111,7 @@ No. Puede empezar en las primeras 48 horas o meses después de terminar [3].
 
 ## Cuándo pedir ayuda
 
-Llama al 123 por dolor súbito y fuerte en el pecho, el abdomen o la espalda, desmayo, convulsión o dificultad para respirar. Este contenido es educativo y no reemplaza la consulta con tu médico.
+Llama al 123 o ve a urgencias por dolor súbito y fuerte en el pecho, el abdomen o la espalda, desmayo, convulsión, palpitaciones nuevas, dificultad para respirar, hinchazón repentina de piernas o abdomen, o ideas de hacerte daño. Este contenido es educativo y no reemplaza la consulta con tu médico.
 
 ## Fichas relacionadas
 

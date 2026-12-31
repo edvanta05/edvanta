@@ -48,7 +48,7 @@ No. La penicilina o la ampicilina sí necesitan ese apoyo en la sepsis, porque c
 La dosis la calcula el equipo con el peso y la función renal. Los puntos que conviene conocer:
 
 - **Una dosis diaria.** La ficha de gentamicina la prefiere: el riñón acumula menos medicamento que con varias dosis [1]. En fibrosis quística fue igual de eficaz que tres dosis, y en niños afectó menos la creatinina [11].
-- **Excepciones.** En algunas personas, como quienes tienen mala función renal, el esquema se individualiza.
+- **Excepciones.** La misma ficha no recomienda la dosis única diaria con defensas bajas, falla renal grave, ascitis, endocarditis, quemaduras extensas ni en el embarazo [1].
 - **Niveles en sangre.** El valle, justo antes de la siguiente dosis, indica si se está acumulando. Los métodos bayesianos calculan mejor la dosis que las tablas fijas [12].
 - **Creatinina.** Se mide antes de empezar y durante el tratamiento.
 
@@ -67,7 +67,7 @@ El detalle de los índices Cmáx/CMI y AUC/CMI está en [farmacocinética y PK/P
 | Con | Qué pasa |
 |---|---|
 | Furosemida y ácido etacrínico | Más daño del oído; la ficha pide no juntarlos [1,5] |
-| Vancomicina, anfotericina B, cisplatino, ciclosporina, colistina | Más daño del riñón o el oído [1] |
+| Vancomicina, anfotericina B, cisplatino, ciclosporina, colistina | Más daño del riñón o el oído; la ficha de gentamicina pide no darlos a la vez y, si es inevitable, vigilar de cerca el riñón [1] |
 | Relajantes musculares de la anestesia | Parálisis prolongada; avisar al anestesiólogo [1] |
 | Penicilinas y cefalosporinas | Se inactivan si se mezclan en la misma jeringa o bolsa [4] |
 

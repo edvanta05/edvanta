@@ -117,7 +117,7 @@ Ninguna lo es para todo. La mejor es la de espectro más estrecho que cubra la b
 
 ## Cuándo consultar
 
-Con hinchazón de la cara, dificultad para respirar o desmayo después de una dosis, llama al 123 o ve a urgencias. Consulta el mismo día si aparecen ampollas en la piel, diarrea con sangre o confusión. Esta guía es educativa y no reemplaza la consulta con un profesional de la salud.
+Con hinchazón de la cara, dificultad para respirar, desmayo, confusión o ampollas en la piel después de una dosis, llama al 123 o ve a urgencias. Consulta el mismo día si hay diarrea con sangre. Esta guía es educativa y no reemplaza la consulta con un profesional de la salud.
 
 ## Fichas relacionadas
 

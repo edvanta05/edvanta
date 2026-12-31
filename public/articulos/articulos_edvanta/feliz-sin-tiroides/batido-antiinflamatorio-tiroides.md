@@ -1,7 +1,7 @@
 ---
-title: "Batido antiinflamatorio para apoyar tu salud tiroidea"
-meta_title: "Batido antiinflamatorio para la tiroides: receta y beneficios"
-meta_description: "Receta de batido con ingredientes antiinflamatorios, aporte nutricional, cuándo tomarlo y cómo separarlo de tu medicación tiroidea."
+title: "Batido de espinaca, piña y chía con hipotiroidismo: receta y cuidados"
+meta_title: "Batido antiinflamatorio para la tiroides: receta y verdad"
+meta_description: "Receta de batido con espinaca, piña y chía, con sus calorías y calcio calculados. Qué dice la ciencia, a qué hora tomarlo con levotiroxina y precauciones."
 slug: "/articulos/batido-antiinflamatorio-tiroides"
 canonical: "https://edvanta.co/articulos/batido-antiinflamatorio-tiroides"
 category: "Feliz Sin Tiroides"
@@ -12,8 +12,8 @@ date_modified: "2026-12-31"
 reading_time: "7 minutos"
 image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 image_alt: "Batido verde antiinflamatorio en un vaso con ingredientes frescos alrededor"
-og_title: "Batido antiinflamatorio para apoyar tu salud tiroidea"
-og_description: "Aprende a preparar un batido con ingredientes antiinflamatorios, conoce su valor nutricional y cómo integrarlo de forma segura en tu rutina."
+og_title: "Batido antiinflamatorio para la tiroides: receta y verdad"
+og_description: "Receta de batido con espinaca, piña y chía, con sus calorías y calcio calculados. Qué dice la ciencia, a qué hora tomarlo con levotiroxina y precauciones."
 og_image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -29,7 +29,7 @@ robots: "index, follow"
 
 ![Batido verde antiinflamatorio en un vaso con ingredientes frescos alrededor](/images/articulos/como-tomar-levotiroxina-correctamente.webp)
 
-# Batido antiinflamatorio para apoyar tu salud tiroidea
+# Batido de espinaca, piña y chía con hipotiroidismo: receta y cuidados
 
 **Este batido de espinaca, piña, jengibre y chía es una merienda rica en fibra, pero no trata la tiroides ni baja los anticuerpos.** Ningún estudio ha probado un batido así en personas con hipotiroidismo o Hashimoto. Si tomas levotiroxina, déjalo para media mañana, unas 4 horas después de la tableta, sobre todo si usas bebida de almendra con calcio añadido [1].
 

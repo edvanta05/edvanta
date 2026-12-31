@@ -123,7 +123,7 @@ Puede pasar si ya habías tomado antibiótico o si la muestra no alcanzó. El m�
 
 **Llama al 123 o ve a urgencias** si tienes dificultad para respirar, hinchazón de la cara o la garganta, confusión, desmayo, ampollas en la piel o dolor en el pecho.
 
-**Consulta pronto** si la fiebre sigue o vuelve, si hay diarrea con sangre, si los ojos o la piel se ponen amarillos, o si no mejoras en 2 o 3 días.
+**Consulta el mismo día** si hay diarrea con sangre o si los ojos o la piel se ponen amarillos. **Pide cita pronto** si la fiebre sigue o vuelve, o si no mejoras en 2 o 3 días.
 
 ## Sobre este artículo
 

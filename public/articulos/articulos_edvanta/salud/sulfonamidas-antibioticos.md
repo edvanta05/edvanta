@@ -76,6 +76,8 @@ No suspendas tu diurético ni tu medicamento para el azúcar por este motivo. Pr
 - **Lactancia:** no se usa trimetoprim-sulfametoxazol si el bebé es prematuro, tiene ictericia o deficiencia de G6PD [1]. La sulfadiazina no se da si el bebé tiene menos de 2 meses [3].
 - **Niños:** contraindicado en prematuros y en menores de 6 semanas [1].
 
+**Otras contraindicaciones.** Trimetoprim-sulfametoxazol: porfiria aguda y uso de dofetilida [1]. Sulfadiazina: deficiencia de G6PD y falla grave del riñón o del hígado [3].
+
 ## Cómo estudiar las sulfonamidas
 
 1. **Dos frenos, una ruta:** sulfa más trimetoprim, sobre el folato.

@@ -71,7 +71,7 @@ Aztreonam casi no tiene reacción cruzada con las penicilinas. La excepción es 
 
 Las penicilinas y las cefalosporinas son los antibióticos con más experiencia en el embarazo. Aun así, se usan solo con fórmula médica. Con meropenem los datos son limitados y su ficha prefiere evitarlo como precaución [14].
 
-En recién nacidos, [ceftriaxona](/articulos/ceftriaxona-para-que-sirve) está contraindicada si necesitan calcio por la vena o tienen ictericia: puede formar cristales y desplazar la bilirrubina [16].
+En recién nacidos, [ceftriaxona](/articulos/ceftriaxona-para-que-sirve) está contraindicada en prematuros y en los que necesitan calcio por la vena o tienen ictericia: puede formar cristales y desplazar la bilirrubina [16].
 
 ## Cómo estudiar los betalactámicos
 
@@ -103,7 +103,7 @@ Solo, no se usa para tratar infecciones. Protege a la amoxicilina.
 
 ## Cuándo pedir ayuda
 
-Si después de una dosis te falta el aire, se te hincha la cara o te salen ronchas por todo el cuerpo, llama al 123. Este texto es educativo y no reemplaza la consulta médica.
+Si después de una dosis te falta el aire, se te hincha la cara o te salen ronchas por todo el cuerpo o ampollas en la piel, llama al 123. Este texto es educativo y no reemplaza la consulta médica.
 
 ## Referencias
 

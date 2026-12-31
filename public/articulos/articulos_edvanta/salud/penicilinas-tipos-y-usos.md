@@ -79,7 +79,7 @@ Los más comunes son náuseas, diarrea, candidiasis y brotes. Entre los graves y
 | Alopurinol y amoxicilina o ampicilina | Más riesgo de brote [6,10] |
 | Vancomicina y piperacilina-tazobactam | Más daño renal agudo que con vancomicina sola [11] |
 
-Con mononucleosis se evita la ampicilina, porque el brote es muy frecuente [10].
+Con mononucleosis se evita la ampicilina, porque el brote es muy frecuente. Tampoco se da a quien ya tuvo ictericia o daño del hígado por ella [10].
 
 ## Embarazo, lactancia y niños
 
@@ -116,7 +116,7 @@ No hay una sola respuesta, pero la amoxicilina es la que la OMS pone como primer
 
 ## Cuándo pedir ayuda
 
-Llama al 123 si después de una dosis hay hinchazón de la cara, dificultad para respirar o desmayo. Consulta pronto si salen ampollas o la diarrea trae sangre. Este contenido es educativo y no reemplaza la consulta médica.
+Llama al 123 si después de una dosis hay hinchazón de la cara, dificultad para respirar, desmayo o ampollas en la piel. Consulta el mismo día si la diarrea trae sangre o si los ojos se ponen amarillos. Este contenido es educativo y no reemplaza la consulta médica.
 
 ## Fichas relacionadas
 

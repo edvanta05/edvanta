@@ -1,7 +1,7 @@
 ---
 title: "Cómo mejorar tu perfil profesional con cursos gratuitos: guía estratégica"
 meta_title: "Cómo mejorar tu perfil profesional con cursos gratuitos"
-meta_description: "Cómo elegir cursos gratuitos que sumen a tu perfil, ordenarlos en una ruta y mostrarlos en tu hoja de vida, con ejemplos para farmacia y salud."
+meta_description: "Cómo elegir cursos gratuitos que sumen a tu perfil, ordenarlos en una ruta y mostrarlos en tu hoja de vida, con ejemplos para salud y farmacia."
 slug: "/articulos/como-mejorar-tu-perfil-profesional-con-cursos-gratuitos"
 canonical: "https://edvanta.co/articulos/como-mejorar-tu-perfil-profesional-con-cursos-gratuitos"
 category: "Profesiones"
@@ -11,7 +11,7 @@ date_published: "2026-07-17"
 date_modified: "2026-12-31"
 reading_time: "10 minutos"
 og_title: "Cómo mejorar tu perfil profesional con cursos gratuitos"
-og_description: "Cómo elegir cursos gratuitos, ordenarlos en una ruta y mostrarlos en tu hoja de vida y LinkedIn."
+og_description: "Cómo elegir cursos gratuitos que sumen a tu perfil, ordenarlos en una ruta y mostrarlos en tu hoja de vida, con ejemplos para salud y farmacia."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---

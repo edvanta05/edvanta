@@ -54,6 +54,8 @@ La pregunta «¿es alérgico?» se queda corta. Mucha gente llama alergia a una 
 | Antibiótico | Junto con | Qué puede pasar | Qué hacer |
 |---|---|---|---|
 | Claritromicina | Simvastatina o lovastatina | Daño muscular; está contraindicado [8] | No entregar; llamar |
+| Claritromicina | Colchicina, ergotamina, domperidona, ticagrelor o ivabradina | Intoxicación, arritmia o sangrado; están contraindicados [8] | No entregar; llamar |
+| Trimetoprim-sulfametoxazol | Metotrexato | Más metotrexato libre y daño de la médula ósea [9] | No entregar sin hablar con el médico |
 | Trimetoprim-sulfametoxazol | Warfarina | Sube el INR [9] | Llamar; control de INR |
 | Trimetoprim-sulfametoxazol | Losartán, enalapril o espironolactona | Potasio alto; con losartán o enalapril, casi 7 veces más hospitalizaciones que con amoxicilina en mayores de 65 años [10] | Llamar, sobre todo en mayores o con falla renal |
 | Metronidazol | Warfarina | Más riesgo de sangrado [11] | Llamar; control de INR |

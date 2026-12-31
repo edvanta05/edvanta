@@ -1,7 +1,7 @@
 ---
-title: "Semillas de lino y chía: omega-3 vegetal para tu bienestar tiroideo"
-meta_title: "Semillas de lino y chía para la tiroides: omega-3 y precauciones"
-meta_description: "Propiedades antiinflamatorias, cómo incorporarlas, cantidad diaria recomendada y su interacción con la levotiroxina."
+title: "Semillas de lino y chía con hipotiroidismo: usos y cuidados"
+meta_title: "Linaza y chía con hipotiroidismo: beneficios y cuidados"
+meta_description: "La linaza y la chía ayudan al estreñimiento, pero no tratan la tiroides. Cuánta fibra traen, cómo prepararlas y a qué distancia de la levotiroxina."
 slug: "/articulos/semillas-de-lino-tiroides"
 canonical: "https://edvanta.co/articulos/semillas-de-lino-tiroides"
 category: "Feliz Sin Tiroides"
@@ -12,8 +12,8 @@ date_modified: "2026-12-31"
 reading_time: "7 minutos"
 image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 image_alt: "Semillas de lino y chía en cucharas de madera sobre una mesa"
-og_title: "Semillas de lino y chía: omega-3 vegetal para tu bienestar tiroideo"
-og_description: "Descubre cómo incorporar semillas de lino y chía en tu alimentación, sus beneficios antiinflamatorios y las precauciones con la levotiroxina."
+og_title: "Linaza y chía con hipotiroidismo: beneficios y cuidados"
+og_description: "La linaza y la chía ayudan al estreñimiento, pero no tratan la tiroides. Cuánta fibra traen, cómo prepararlas y a qué distancia de la levotiroxina."
 og_image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -29,7 +29,7 @@ robots: "index, follow"
 
 ![Semillas de lino y chía en cucharas de madera sobre una mesa](/images/articulos/como-tomar-levotiroxina-correctamente.webp)
 
-# Semillas de lino y chía: omega-3 vegetal para tu bienestar tiroideo
+# Semillas de lino y chía con hipotiroidismo: usos y cuidados
 
 **Las semillas de lino (linaza) y de chía son buenas para el estreñimiento y dan mucha fibra, pero no tratan la tiroides ni bajan los anticuerpos.** Tampoco la dañan. Si tomas levotiroxina, déjalas a 4 horas de la tableta, porque la fibra concentrada puede reducir lo que absorbes [1].
 

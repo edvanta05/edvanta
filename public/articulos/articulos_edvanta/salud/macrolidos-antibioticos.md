@@ -61,7 +61,7 @@ No encontró una diferencia clara entre un macrólido y otro. También puede cam
 
 **Corazón.** Pueden alargar el QT y desencadenar una arritmia, *torsades de pointes*. Eritromicina y claritromicina están contraindicadas si hay QT largo, arritmia ventricular previa o potasio o magnesio bajos [2,3]. Con azitromicina se pide precaución [1]. Un estudio en Estados Unidos estimó 47 muertes cardiovasculares adicionales por cada millón de tratamientos con azitromicina frente a amoxicilina, y 245 en las personas con más riesgo cardiaco [12]. Es poco frecuente, pero no es cero.
 
-**Otros graves y raros:** hepatitis, reacciones severas en la piel, pérdida de audición y diarrea por *Clostridioides difficile* [1]. En recién nacidos, la eritromicina se ha asociado con estenosis del píloro: el vómito repetido se consulta [3].
+**Otros graves y raros:** hepatitis, reacciones severas en la piel, pérdida de audición y diarrea por *Clostridioides difficile* [1]. Azitromicina y eritromicina pueden empeorar la **miastenia grave** [1,3]. En bebés, la eritromicina se ha asociado con estenosis del píloro: si vomita o se irrita al comer, llama al médico [3].
 
 ## Interacciones
 
@@ -70,9 +70,11 @@ No encontró una diferencia clara entre un macrólido y otro. También puede cam
 | Simvastatina, lovastatina | Daño muscular grave | Contraindicadas con claritromicina y eritromicina [2,3] |
 | Colchicina | Intoxicación, con muertes reportadas | Contraindicada con claritromicina [2]; con azitromicina puede subir [1] |
 | Ergotamina | Cierre peligroso de los vasos sanguíneos | Contraindicada con claritromicina, eritromicina y roxitromicina [2,3,5] |
-| Domperidona, pimozida | Arritmia | Contraindicadas con claritromicina [2] |
+| Domperidona, pimozida, cisaprida | Arritmia | Contraindicadas con claritromicina [2]; pimozida y cisaprida, también con eritromicina y roxitromicina [3,5] |
+| Ticagrelor, ivabradina, ranolazina, midazolam por boca | Suben mucho sus niveles | Contraindicados con claritromicina [2] |
 | Amlodipino, nifedipino y similares | Presión baja y daño del riñón | Más riesgo con claritromicina que con azitromicina [13] |
-| Warfarina, dabigatrán, rivaroxabán | Más sangrado | Precaución con claritromicina y eritromicina [2,3] |
+| Warfarina, dabigatrán, rivaroxabán | Más sangrado | Precaución con claritromicina y eritromicina [2,3]; dabigatrán, también con azitromicina [1] |
+| Insulina, glibenclamida y similares | Bajón de azúcar | Vigilar la glucosa con claritromicina [2] |
 | Digoxina | Suben sus niveles | Vigilar, también con azitromicina [1] |
 
 La azitromicina interactúa menos porque inhibe poco el CYP3A4, pero sí frena la glicoproteína P. «Menos interacciones» no significa «ninguna».
@@ -118,7 +120,7 @@ Azitromicina es la que tiene más experiencia, y solo cuando hace falta. La deci
 
 ## Cuándo consultar de inmediato
 
-Llama al 123 si hay desmayo, palpitaciones fuertes, hinchazón de la cara o dificultad para respirar. Consulta pronto por ojos amarillos, dolor muscular intenso u orina oscura. Este contenido es educativo y no reemplaza la consulta con tu médico.
+Llama al 123 si hay desmayo, palpitaciones fuertes, hinchazón de la cara o dificultad para respirar. Suspéndelo y consulta el mismo día por ojos amarillos, orina oscura o dolor muscular intenso. Ve a urgencias si salen ampollas en la piel. Este contenido es educativo y no reemplaza la consulta con tu médico.
 
 ## Fichas relacionadas
 

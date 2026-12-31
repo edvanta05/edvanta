@@ -1,7 +1,7 @@
 ---
-title: "Aloe vera: apoyo digestivo para personas con hipotiroidismo"
-meta_title: "Aloe vera para el estreñimiento en hipotiroidismo: beneficios y precauciones"
-meta_description: "Beneficios del aloe para el estreñimiento asociado al hipotiroidismo, preparación segura, precauciones y contraindicaciones."
+title: "Aloe vera, estreñimiento e hipotiroidismo: qué riesgos tiene"
+meta_title: "Aloe vera para el estreñimiento y la tiroides: ¿es seguro?"
+meta_description: "Tomar aloe vera (sábila) no está probado para el estreñimiento ni la tiroides, y hay casos de hepatitis. Conoce los riesgos y qué opciones sí funcionan."
 slug: "/articulos/aloe-vera-tiroides-digestion"
 canonical: "https://edvanta.co/articulos/aloe-vera-tiroides-digestion"
 category: "Feliz Sin Tiroides"
@@ -12,8 +12,8 @@ date_modified: "2026-12-31"
 reading_time: "7 minutos"
 image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 image_alt: "Hoja de aloe vera cortada mostrando su gel transparente"
-og_title: "Aloe vera: apoyo digestivo para personas con hipotiroidismo"
-og_description: "Aprende cómo el aloe vera puede ayudar con el estreñimiento asociado al hipotiroidismo, cómo prepararlo de forma segura y qué precauciones tomar."
+og_title: "Aloe vera para el estreñimiento y la tiroides: ¿es seguro?"
+og_description: "Tomar aloe vera (sábila) no está probado para el estreñimiento ni la tiroides, y hay casos de hepatitis. Conoce los riesgos y qué opciones sí funcionan."
 og_image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -29,7 +29,7 @@ robots: "index, follow"
 
 ![Hoja de aloe vera cortada mostrando su gel transparente](/images/articulos/como-tomar-levotiroxina-correctamente.webp)
 
-# Aloe vera: apoyo digestivo para personas con hipotiroidismo
+# Aloe vera, estreñimiento e hipotiroidismo: qué riesgos tiene
 
 **No recomendamos tomar aloe vera (sábila) para el estreñimiento ni para la tiroides.** No hay prueba sólida de que el gel funcione, la parte amarilla de la hoja es un laxante irritante y se han descrito casos de hepatitis en personas que lo tomaban [1]. Para el estreñimiento hay opciones mejor estudiadas: ciruelas pasas, kiwi, psilio y algunos laxantes de farmacia [2].
 
@@ -41,7 +41,7 @@ robots: "index, follow"
 - La hoja tiene dos partes: gel transparente y **látex amarillo**. En la cocina es difícil separarlos del todo.
 - **No lo tomes** en embarazo o lactancia, si tienes una enfermedad del hígado o de los riñones, o si usas digoxina.
 - El estudio que dice que «mejora Hashimoto» tuvo 30 mujeres y muchos límites. Lo explicamos abajo.
-- Si ya lo tomas y tienes la piel amarilla, la orina oscura o mucho cansancio, para y consulta pronto.
+- Si ya lo tomas y tienes la piel amarilla o la orina oscura, suspéndelo y ve a urgencias.
 
 ## ¿Qué parte de la hoja es el problema?
 
