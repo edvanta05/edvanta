@@ -29,7 +29,7 @@ En octubre, la OMS indicaba que no había vacunas aprobadas ni tratamientos espe
 
 El documento pide generar datos en niños lo antes posible, porque también enferman y la mortalidad es alta. Los estudios pediátricos empezarían con los resultados de cuatro semanas en adultos y con reglas de suspensión propias, definidas de antemano [4].
 
-A las embarazadas se las podría incluir si la plataforma tiene evidencia suficiente de que no afecta al feto [4].
+El documento pide permitir que participen embarazadas, siempre que la plataforma tenga evidencia suficiente de que no afecta al feto [4].
 
 ## Qué significa para Colombia
 

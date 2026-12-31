@@ -24,7 +24,7 @@ Son grupos pequeños y miden anticuerpos, no casos evitados. Por eso la autoriza
 
 ## Puntos críticos para quien maneja vacunas
 
-- **Es un virus vivo atenuado.** Puede transmitirse a personas con defensas muy bajas. La ficha pide sopesar ese riesgo cuando el contacto es inevitable [1].
+- **Es un virus vivo atenuado.** Puede transmitirse a personas con defensas muy bajas. La ficha pide evitar, si se puede, el contacto estrecho con ellas durante 1 a 2 semanas, y sopesar el riesgo cuando es inevitable [1].
 - **Nunca se inyecta.** Es un aerosol nasal. Un error de vía es previsible en una campaña masiva.
 - **Alergias.** Contiene trazas de huevo y gentamicina, además de gelatina. En una pandemia podría aplicarse con equipo de reanimación a la mano [1].
 - **Aspirina en menores de 18 años.** Hay riesgo de síndrome de Reye con salicilatos [1].

@@ -14,7 +14,7 @@ En la enfermedad de Fabry falta la enzima alfa-galactosidasa A y se acumula una 
 
 ## Qué muestra la evidencia
 
-El ensayo BALANCE comparó pegunigalsidasa alfa con agalsidasa beta en 77 adultos cuya función renal venía empeorando. A los dos años, el filtrado glomerular cayó a un ritmo similar en ambos grupos: fue **no inferior**, no superior [3]. Las reacciones a la infusión leves o moderadas fueron menos frecuentes con pegunigalsidasa [3].
+El ensayo BALANCE comparó pegunigalsidasa alfa con agalsidasa beta en 77 adultos cuya función renal venía empeorando. A los dos años, el filtrado glomerular cayó a un ritmo similar en ambos grupos: fue **no inferior**, no superior [3]. El porcentaje de pacientes con reacciones a la infusión leves o moderadas fue parecido en los dos grupos; al ajustar por el tiempo de tratamiento, hubo menos con pegunigalsidasa [3].
 
 Es un estudio pequeño, algo habitual en enfermedades raras. No autoriza a decir que un producto es mejor que el otro.
 

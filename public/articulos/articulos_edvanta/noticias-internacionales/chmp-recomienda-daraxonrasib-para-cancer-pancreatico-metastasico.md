@@ -28,8 +28,9 @@ La dosis autorizada es de 300 mg una vez al día [1]. Los efectos más comunes [
 - **Erupción parecida al acné**, 62 %. Se previene **desde el primer día**: corticoide en crema para cara y pecho, crema hidratante y protector solar 30 o más. El médico valora un antibiótico oral, como doxiciclina.
 - **Llagas en la boca**, 56 %. La ficha recomienda enjuague con corticoide cuando aparecen.
 - **Inflamación del pulmón.** Es menos frecuente y puede ser grave. Tos nueva o falta de aire: consulta de inmediato.
+- **Perforación del estómago o el intestino.** Es poco frecuente (0,9 %), pero puede ser mortal. Dolor fuerte o abdomen duro, con fiebre o vómito: urgencias [1].
 
-**Interacciones.** Se evita con inductores e inhibidores potentes de CYP3A, como fenitoína, claritromicina e itraconazol. Sube la cantidad de dabigatrán en la sangre, así que hay que avisar si el paciente toma ese anticoagulante [1]. Además, no se sabe si altera los anticonceptivos hormonales: la ficha pide añadir un método de barrera [1].
+**Interacciones.** Se evita con inductores e inhibidores potentes de CYP3A, como fenitoína, claritromicina e itraconazol, y con ciclosporina. Sube la cantidad de dabigatrán en la sangre, así que hay que avisar si el paciente toma ese anticoagulante [1]. Además, no se sabe si altera los anticonceptivos hormonales: la ficha pide añadir un método de barrera [1].
 
 ## Qué significa para Colombia
 

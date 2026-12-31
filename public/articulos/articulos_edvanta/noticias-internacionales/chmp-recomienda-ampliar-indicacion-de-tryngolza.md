@@ -17,7 +17,7 @@ Participaron 1.061 personas. Frente al placebo, a los seis meses los triglicéri
 
 Ese 85 % es una reducción **relativa**. En números directos, entre quienes empezaron con 880 mg/dL o más, tuvo pancreatitis en un año el 10,5 % con placebo y el 1,7 % con olezarsen. Habría que tratar a 9 personas durante 12 meses para evitar un episodio [1].
 
-También hubo señales que vigilar. Con 80 mg fueron más comunes la elevación de enzimas hepáticas y las plaquetas por debajo de 100.000, y aumentó la grasa del hígado [2]. La ficha europea pide controlar el colesterol LDL, que puede subir, y aclara que se desconoce el efecto sobre el riesgo cardiovascular [1].
+También hubo señales que vigilar. Con 80 mg fueron más comunes la elevación de enzimas hepáticas y las plaquetas por debajo de 100.000, y aumentó la grasa del hígado [2]. La ficha europea pide controlar el colesterol LDL, que puede subir, y aclara que se desconoce el efecto sobre el riesgo cardiovascular. Ante una reacción alérgica grave, se suspende de inmediato [1].
 
 ## Cómo se usa
 

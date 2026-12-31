@@ -24,14 +24,15 @@ La triple combinación logró el mejor control, pero con más efectos graves. El
 
 Datos de la ficha europea, con talquetamab solo [3]:
 
-- **Síndrome de liberación de citocinas:** 77 % de los pacientes; casi siempre leve, y sobre todo en las primeras dosis.
+- **Síndrome de liberación de citocinas:** 77 % de los pacientes; casi siempre leve o moderado, y sobre todo en las primeras dosis.
+- **Neurotoxicidad.** Puede ser grave e incluso mortal. Confusión, desorientación o somnolencia: urgencias.
 - **Alteración del gusto:** 72 %. Parece menor, pero el 40 % perdió peso.
 - **Problemas en las uñas:** 56 %.
 - **Defensas bajas:** la hipogammaglobulinemia apareció en el 67 %.
 
 El inicio es escalonado. El paciente debe quedarse cerca de un centro de salud y con vigilancia durante 48 horas después de cada dosis de esa fase [3].
 
-**La interacción que se olvida:** las citocinas pueden frenar enzimas CYP. Entre el inicio y los nueve días posteriores a la primera dosis completa, vigile los medicamentos de margen estrecho [3]. En estos pacientes piense en warfarina, ciclosporina o fenitoína.
+**La interacción que se olvida:** las citocinas pueden frenar enzimas CYP. Entre el inicio y los nueve días posteriores a la primera dosis completa, y durante y después de una liberación de citocinas, vigile los medicamentos de margen estrecho [3]. En estos pacientes piense en warfarina, ciclosporina o fenitoína.
 
 ## Qué significa para Colombia
 

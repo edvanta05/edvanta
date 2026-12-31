@@ -23,7 +23,7 @@ Esas alteraciones guían el uso de terapias dirigidas. Por eso el perfil molecul
 
 La Anvisa usó una revisión optimizada con *reliance* parcial, según su Instrucción Normativa 289 de 2024. Tomó como referencia la evaluación de la EMA [1]. En asuntos regulatorios es un buen ejemplo de confianza en otra agencia sin renunciar a la decisión propia.
 
-En la Unión Europea, Cejemly tiene además otra indicación: cáncer en estadio III que no se puede operar, con PD-L1 en al menos el 1 % de las células, sin progresión después de quimiorradioterapia [4]. La nota de Brasil no la incluye.
+En la Unión Europea, Cejemly tiene además otra indicación: cáncer en estadio III que no se puede operar, sin mutaciones sensibilizantes de EGFR ni alteraciones de ALK o ROS1, con PD-L1 en al menos el 1 % de las células, sin progresión después de quimiorradioterapia [4]. La nota de Brasil no la incluye.
 
 ## Qué significa para Colombia
 

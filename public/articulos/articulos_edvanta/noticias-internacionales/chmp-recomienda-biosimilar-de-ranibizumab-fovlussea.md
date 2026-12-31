@@ -1,4 +1,4 @@
-**Fovlussea, un biosimilar de ranibizumab que se inyecta en el ojo, quedó autorizado en la Unión Europea el 9 de diciembre de 2026 [1].** Se compara con Lucentis y trata enfermedades de la retina en adultos. Colombia registró su propio biosimilar de ranibizumab nueve días antes: Ranivisio, el 30 de noviembre [2].
+**Fovlussea, un biosimilar de ranibizumab que se inyecta en el ojo, quedó autorizado en la Unión Europea el 9 de diciembre de 2026 [1].** Se compara con Lucentis y trata enfermedades de la retina en adultos. Colombia registró otro biosimilar de ranibizumab nueve días antes: Ranivisio, el 30 de noviembre [2].
 
 Eso hace la noticia muy local. El hospital que compre ranibizumab tendrá que elegir con argumentos. Cómo leer un ejercicio de comparabilidad se aprende en el [curso de Regulación de Medicamentos Biosimilares](/curso-de-regulacion-de-medicamentos-biosimilares).
 
