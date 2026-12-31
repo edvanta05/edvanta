@@ -1,15 +1,15 @@
 ---
 title: "Ajuste de fármacos en insuficiencia renal: guía para el farmacéutico"
 meta_title: "Ajuste de fármacos en insuficiencia renal: guía completa"
-meta_description: "Guía práctica para el ajuste de medicamentos en insuficiencia renal: cálculo de TFG, fármacos que requieren ajuste, nefrotoxicidad y monitorización."
+meta_description: "Ajuste de fármacos en insuficiencia renal: qué ecuación usar, tabla por grupos con puntos de corte, diálisis, contraste y un caso resuelto paso a paso."
 slug: "/articulos/insuficiencia-renal-ajuste-farmacos"
 canonical: "https://edvanta.co/articulos/insuficiencia-renal-ajuste-farmacos"
 category: "Atención Farmacéutica"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-07-17"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "9 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico ajustando dosis de medicamentos según la función renal del paciente"
 og_title: "Ajuste de fármacos en insuficiencia renal"
@@ -19,268 +19,243 @@ twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Atención Farmacéutica](/articulos/atencion-farmaceutica) > Ajuste en insuficiencia renal
-
-**Categoría:** Atención Farmacéutica  
-**Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
-**Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 12 minutos
-
-![Farmacéutico ajustando dosis de medicamentos según la función renal del paciente](/images/articulos/que-es-atencion-farmaceutica.webp)
-
 # Ajuste de fármacos en insuficiencia renal: guía para el farmacéutico
 
-La insuficiencia renal afecta la farmacocinética de numerosos medicamentos, alterando su eliminación, distribución y, en algunos casos, su metabolismo. El ajuste de dosis en estos pacientes es una de las intervenciones farmacéuticas de mayor impacto en seguridad, ya que la dosificación inapropiada es una causa frecuente y prevenible de eventos adversos [1].
+Para ajustar un medicamento en insuficiencia renal se siguen cuatro pasos: estimar la función renal actual, ver cuánto del fármaco sale por el riñón, leer el punto de corte en su ficha técnica y decidir entre menos dosis, más intervalo o cambio. No existe una regla porcentual que sirva para todos.
 
-> **Aviso editorial:** Este material tiene fines educativos y debe adaptarse a los protocolos, competencias profesionales y regulación aplicable en cada institución.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- Escoger la ecuación y saber cuándo desconfiar de ella.
+- Usar una tabla por grupos con puntos de corte de ficha técnica.
+- Reconocer combinaciones que dañan el riñón.
+- Manejar los días de enfermedad y el contraste yodado.
+- Presentar el ajuste al médico con datos.
 
-1. [Evaluación de la función renal](#evaluación-de-la-función-renal)
-2. [Clasificación de la ERC](#clasificación-de-la-erc)
-3. [Principios de ajuste](#principios-de-ajuste)
-4. [Fármacos que requieren ajuste](#fármacos-que-requieren-ajuste)
-5. [Fármacos nefrotóxicos](#fármacos-nefrotóxicos)
-6. [Ajuste en hemodiálisis y diálisis peritoneal](#ajuste-en-diálisis)
-7. [Caso clínico](#caso-clínico)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - KDIGO 2024 acepta las ecuaciones de filtración con creatinina para dosificar en la mayoría de las personas [1].
+> - Si la ficha exige un método, como dabigatrán con Cockcroft-Gault, use ese [2].
+> - La primera dosis de un antibiótico muchas veces no se reduce. En levofloxacino, la inicial es completa [3].
+> - Un inhibidor de la enzima convertidora no se suspende solo porque el filtrado baje de 30 [1].
 
-## Evaluación de la función renal
+## ¿Con qué número se ajusta?
 
-### Fórmula de Cockcroft-Gault
+**Tabla 1.** Tres cifras que se confunden
 
-Es la fórmula más utilizada en las guías de ajuste de fármacos.
-
-**Hombres:** ClCr (mL/min) = [(140 - edad) × peso (kg)] / [72 × Cr sérica (mg/dL)]
-**Mujeres:** ClCr = fórmula hombres × 0.85
-
-**Limitaciones:**
-- Sobreestima la TFG en obesos (usar peso ideal o ajustado)
-- Infraestima en pacientes con masa muscular reducida
-- No es precisa en insuficiencia renal aguda (la creatinina no está en equilibrio)
-
-### Fórmula CKD-EPI
-
-Más precisa para estimar la TFG, pero menos utilizada en guías de ajuste de fármacos.
-
-**Consideración importante:** La mayoría de las fichas técnicas y guías de dosificación se basan en Cockcroft-Gault. Se recomienda usar esta fórmula para ajuste de fármacos, a menos que se especifique lo contrario.
-
-## Clasificación de la ERC (KDIGO)
-
-| Estadio | TFG (mL/min/1.73 m²) | Implicación para fármacos |
+| Cifra | Unidad | Para qué |
 |---|---|---|
-| 1 | ≥90 (con daño renal) | Evitar nefrotóxicos; monitorizar |
-| 2 | 60-89 | Revisar fármacos de eliminación renal |
-| 3a | 45-59 | Ajuste de fármacos con eliminación renal significativa |
-| 3b | 30-44 | Ajuste de la mayoría de fármacos de eliminación renal |
-| 4 | 15-29 | Ajuste mayor; evitar nefrotóxicos siempre que sea posible |
-| 5 | <15 o diálisis | Ajuste según modalidad de diálisis |
+| Aclaramiento por Cockcroft-Gault (ClCr) | mL/min | Muchas fichas técnicas se escribieron con él |
+| Filtración estimada (TFGe) por CKD-EPI | mL/min por 1,73 m² | Clasificar la enfermedad renal; dosificar en la mayoría |
+| TFGe sin indexar | mL/min | Personas de tamaño muy pequeño o muy grande |
 
-## Principios de ajuste
+Para quitarle el «1,73 m²»: multiplique la TFGe por la superficie corporal del paciente y divida por 1,73 [1]. La fórmula de Cockcroft-Gault, paso a paso, está en [farmacocinética clínica y ajuste de dosis](/articulos/farmacocinetica-clinica-ajuste-de-dosis).
 
-### ¿Dosis, intervalo o ambos?
+### ¿Cuándo no creerle a la creatinina?
 
-| Estrategia | Cuándo usarla | Ejemplo |
+- **Está subiendo o bajando.** Ninguna ecuación sirve si no hay estabilidad. Se guía por niveles cuando se puede [1].
+- **Hay poca masa muscular.** Una creatinina baja hace ver un riñón mejor de lo que es, y la dosis puede quedar alta. Aquí ayuda la cistatina C [1].
+- **El margen es estrecho.** Se prefiere una ecuación con creatinina y cistatina C, o medir la filtración [1].
+
+La enfermedad renal crónica se define con alteraciones de al menos tres meses [1]. Una sola creatinina alta en urgencias no permite escribir «estadio 3b».
+
+## ¿Menos dosis o más intervalo?
+
+**Tabla 2.** Tres formas de ajustar, con ejemplo real
+
+| Forma | Cuándo conviene | Ejemplo de ficha |
 |---|---|---|
-| Reducir dosis | Mantener concentraciones estables | Digoxina: reducir dosis diaria |
-| Aumentar intervalo | Evitar acumulación | Aminoglucósidos: misma dosis, intervalo más largo |
-| Ambos | Ajuste fino | Vancomicina: reducir dosis y aumentar intervalo |
+| Bajar la dosis | Se busca un efecto parejo | Pregabalina: máximo 300 mg al día con ClCr de 30 a 59 [4] |
+| Alargar el intervalo | Se busca un pico alto | Ciprofloxacino: 250 a 500 mg cada 24 horas con menos de 30 [5] |
+| No usar | No sirve o es peligroso | Nitrofurantoína: contraindicada con menos de 45 [6] |
 
-### Regla general para ajuste renal
+**No reduzca por reflejo la primera dosis.** La carga depende del volumen, no del riñón. Con levofloxacino la primera es completa y desde la segunda se baja [3]. Reducirla en una infección grave es dejar al paciente sin tratamiento las primeras horas.
 
-| TFG | Ajuste típico |
+## ¿Qué medicamentos requieren ajuste?
+
+Las cifras son de fichas técnicas de la agencia española. **Confírmelas en el inserto aprobado por el INVIMA para el producto que tiene en la mano.** Se refieren a adultos.
+
+**Tabla 3.** Puntos de corte por grupo
+
+| Medicamento | Corte (mL/min) | Qué dice la ficha |
+|---|---|---|
+| **Diabetes** | | |
+| Metformina | 30 a 44 / menos de 30 | Máximo 1.000 mg al día / contraindicada [7] |
+| Dapagliflozina | Menos de 25 | No iniciar. No se ajusta la dosis [8] |
+| Glibenclamida | Insuficiencia grave | Contraindicada [9] |
+| **Antibióticos** | | |
+| Trimetoprim-sulfametoxazol | 15 a 30 / menos de 15 | Mitad de la dosis / no recomendado [10] |
+| Ciprofloxacino oral | 30 a 60 / menos de 30 | 250 a 500 mg cada 12 h / cada 24 h [5] |
+| Levofloxacino | 20 a 50 | Primera dosis completa y luego la mitad [3] |
+| Nitrofurantoína | Menos de 45 | Contraindicada [6] |
+| **Anticoagulantes** | | |
+| Enoxaparina, tratamiento | 15 a 30 | 1 mg/kg una vez al día [11] |
+| Enoxaparina, prevención | 15 a 30 | 20 mg una vez al día [11] |
+| Dabigatrán | Menos de 30 | Contraindicado [2] |
+| Rivaroxabán en fibrilación auricular | 15 a 49 | 15 mg una vez al día [12] |
+| Apixabán en fibrilación auricular | 15 a 29 | 2,5 mg dos veces al día [13] |
+| **Dolor y sistema nervioso** | | |
+| Gabapentina | 30 a 49 | 300 a 900 mg al día, repartidos [14] |
+| Pregabalina | 15 a 29 | Máximo 150 mg al día [4] |
+| Baclofeno | Cualquier deterioro | 5 mg al día [15] |
+| Ibuprofeno | Menos de 30 | Contraindicado [16] |
+| **Corazón y otros** | | |
+| Atenolol | 15 a 35 | 50 mg al día [17] |
+| Espironolactona | Moderada a grave | Contraindicada en esa ficha [18] |
+| Digoxina | Cualquier descenso | Dosis individual según edad, peso magro y riñón [19] |
+| Alopurinol | Cualquier deterioro | Empezar con máximo 100 mg al día y subir según ácido úrico [20] |
+
+### Tres detalles que se pasan por alto
+
+**Apixabán tiene otra regla.** En fibrilación auricular también se reduce si se cumplen dos de tres: 80 años o más, 60 kg o menos, creatinina de 1,5 mg/dL o más [13]. No basta una.
+
+**Las gliflozinas cambiaron.** El corte para iniciar no es 45. KDIGO recomienda usarlas en diabetes tipo 2 con enfermedad renal desde una TFGe de 20, y se pueden continuar si después baja de ahí [1]. Por debajo de 45 la dapagliflozina baja menos la glucosa [8], pero su indicación renal sigue en pie.
+
+**El baclofeno parece inocente.** En mayores con enfermedad renal que lo empezaban, la confusión grave fue más frecuente con 20 mg al día o más: 1,11 % frente a 0,42 % con dosis menores [21].
+
+## ¿Qué medicamentos dañan el riñón?
+
+**Tabla 4.** Combinaciones que justifican una llamada
+
+| Combinación | Qué se sabe |
 |---|---|
-| >50 mL/min | Generalmente no requiere ajuste |
-| 30-50 mL/min | Reducir dosis 25-50% o aumentar intervalo |
-| 10-30 mL/min | Reducir dosis 50-75% |
-| <10 mL/min | Reducir dosis 75% o evitar |
+| Antiinflamatorio + diurético + inhibidor del sistema renina-angiotensina | Cerca del doble de lesión renal aguda, con certeza baja [22] |
+| Vancomicina + piperacilina-tazobactam | Más lesión renal que con cefepima o meropenem; sin diferencia en diálisis o muerte [23] |
 
-**Excepción:** Esta regla no aplica a fármacos con metabolismo predominantemente hepático.
+La primera se arma en la droguería: la paciente trae formulados el enalapril y la hidroclorotiazida, y compra el ibuprofeno. **Pregunte por antihipertensivos antes de vender un antiinflamatorio.**
 
-## Fármacos que requieren ajuste
+### ¿Los inhibidores de la enzima convertidora son nefrotóxicos?
 
-### Antidiabéticos
+No se deben tratar así. KDIGO pide controlar creatinina, potasio y presión de dos a cuatro semanas después de iniciar o subir la dosis, y continuar salvo que la creatinina suba más de 30 %. El potasio alto primero se corrige con otras medidas [1]. Retirarlos sin razón quita protección.
 
-| Fármaco | TFG para ajuste | Recomendación |
+## ¿Qué hacer en los días de enfermedad y con el contraste?
+
+Con vómito, diarrea o fiebre alta, la metformina se interrumpe temporalmente y se consulta [7]. Otros medicamentos también pueden pausarse, como inhibidores de la enzima convertidora y gliflozinas. KDIGO advierte el error frecuente: **nadie dice cuándo reiniciar.** Ese plan debe quedar escrito [1].
+
+Una revisión sobre estas instrucciones encontró muy pocas pruebas de que funcionen en la práctica [24]. Por eso las decide el médico con cada paciente; no se reparte un volante igual para todos.
+
+**Contraste yodado.** La metformina se suspende antes o en el momento del examen y se reinicia al menos 48 horas después, con función renal comprobada y estable [7].
+
+## ¿Y si el paciente está en diálisis?
+
+No adivine según el tamaño de la molécula. Lea la ficha:
+
+- **Ciprofloxacino:** cada 24 horas, después de la diálisis [5].
+- **Pregabalina:** necesita una dosis complementaria después de la sesión [4].
+- **Levofloxacino:** no necesita dosis adicional [3].
+- **Digoxina:** la diálisis no la retira bien, tampoco en una intoxicación [19].
+- **Enoxaparina:** con menos de 15 mL/min no se recomienda, salvo para evitar coágulos en el circuito [11].
+
+Anote en el perfil los días y la hora de la sesión. Sin eso, ningún horario tiene sentido.
+
+## Caso docente: una creatinina de 1,3 que parecía normal
+
+*Caso ficticio, creado para enseñar. No corresponde a una persona real.*
+
+**Situación.** Mujer de 79 años, 52 kg, 1,52 m. Creatinina de 1,3 mg/dL, igual hace cuatro meses. Toma metformina 1.000 mg cada 12 horas, dabigatrán 110 mg cada 12 horas, enalapril e hidroclorotiazida. Le formulan nitrofurantoína y además compra ibuprofeno.
+
+**Paso 1. Calcular.**
+
+- Cockcroft-Gault: (140 − 79) × 52 ÷ (72 × 1,3) × 0,85 = **29 mL/min**.
+- CKD-EPI 2021 [25]: **42 mL/min por 1,73 m²**.
+- Sin indexar, con superficie de 1,48 m²: **36 mL/min**.
+
+**Paso 2. Escoger la cifra para cada medicamento.**
+
+| Medicamento | Cifra | Hallazgo |
 |---|---|---|
-| Metformina | <45: reducir; <30: contraindicada | Máximo 1000 mg/día si TFG 30-44 |
-| Sulfonilureas | <30: evitar glibenclamida | Usar glipizida o repaglinida |
-| Inhibidores SGLT2 | <45: no iniciar; <25: suspender | Variable según fármaco |
-| Insulina | <30: reducir dosis 25-50% | Mayor riesgo de hipoglucemia |
+| Dabigatrán | 29, porque la ficha exige Cockcroft-Gault | Contraindicado [2] |
+| Metformina | 42 o 36 | Dosis por encima del máximo de 1.000 mg al día [7] |
+| Nitrofurantoína | 29, 36 o 42 | Contraindicada con cualquiera [6] |
+| Ibuprofeno | Combinación | Completa la triple combinación de la tabla 4 |
 
-### Antibióticos
+**Paso 3. Ordenar.** Primero dabigatrán, por el sangrado. Después nitrofurantoína e ibuprofeno. La metformina hoy mismo, pero sin alarma.
 
-| Fármaco | TFG para ajuste | Recomendación |
-|---|---|---|
-| Amoxicilina/clavulánico | <30 | Aumentar intervalo a 12-24 h |
-| Ciprofloxacino | <30 | Reducir dosis 50% |
-| Levofloxacino | <50 | Ajustar según TFG |
-| Vancomicina | <60 | Ajustar intervalo según TFG; monitorizar niveles |
-| Aminoglucósidos | <60 | Aumentar intervalo; monitorizar niveles |
-| Trimetoprim/sulfametoxazol | <30 | Reducir dosis 50% |
-| Nitrofurantoína | <60 | Evitar (ineficaz + riesgo neuropatía) |
+**Paso 4. Comunicar.** «Doctora, con 52 kg y 79 años, el aclaramiento es de 29. El dabigatrán está contraindicado por debajo de 30. ¿Revisamos la alternativa? También le propongo cambiar la nitrofurantoína y bajar la metformina a 1.000 mg al día». La médica decide. **La paciente no suspende el anticoagulante por su cuenta.**
 
-### Anticoagulantes
+**Qué enseña el caso.** Una creatinina «casi normal» en una mujer mayor y delgada puede esconder un aclaramiento menor de 30.
 
-| Fármaco | TFG para ajuste | Recomendación |
-|---|---|---|
-| Enoxaparina | <30 | Reducir a 1 mg/kg/24 h (profilaxis: 20-30 mg/día) |
-| Heparina no fraccionada | No requiere ajuste renal | Monitorizar TTPa |
-| Warfarina | No requiere ajuste | Mayor riesgo hemorrágico; monitorizar INR |
-| Dabigatrán | <50: reducir; <30: contraindicado | Ajustar según TFG |
-| Rivaroxabán | <50: reducir; <15: evitar | Ajustar según TFG |
-| Apixabán | <25: reducir | Ajustar según peso y creatinina |
+## ¿Cuándo consultar con el médico?
 
-### Analgésicos
-
-| Fármaco | TFG para ajuste | Recomendación |
-|---|---|---|
-| Paracetamol | No requiere ajuste | Analgésico de elección en IRC |
-| AINE | <60: evitar si es posible | Riesgo de deterioro renal, HTA, edema |
-| Tramadol | <30 | Aumentar intervalo a 12 h |
-| Morfina | <30 | Reducir dosis; riesgo de acumulación de metabolitos |
-| Gabapentina/pregabalina | <60 | Ajustar según TFG |
-
-### Cardiovasculares
-
-| Fármaco | TFG para ajuste | Recomendación |
-|---|---|---|
-| IECA/ARA-II | Monitorizar | Reducir si descenso >30% TFG o K+ >5.5 |
-| Digoxina | <50 | Reducir dosis; monitorizar niveles |
-| Atenolol | <35 | Reducir dosis; aumentar intervalo |
-| Bisoprolol | No requiere ajuste | Preferible en IRC |
-| Espironolactona/eplerenona | <30: evitar | Riesgo de hiperpotasemia |
-
-## Fármacos nefrotóxicos
-
-| Grupo | Mecanismo | Prevención |
-|---|---|---|
-| AINE | Vasoconstricción arteriola aferente; nefritis intersticial | Evitar en IRC; hidratar; menor duración posible |
-| Aminoglucósidos | Necrosis tubular aguda | Monitorizar niveles; limitar duración; hidratar |
-| Vancomicina | Nefrotoxicidad (menor con preparaciones actuales) | Monitorizar niveles; evitar con otros nefrotóxicos |
-| Anfotericina B | Vasoconstricción + toxicidad tubular | Hidratación; formulaciones lipídicas |
-| Contraste yodado | Necrosis tubular + vasoconstricción | Hidratación; suspender metformina y AINE |
-| IECA/ARA-II | Reducción de TFG por vasodilatación eferente | Monitorizar creatinina y K+ a los 7-14 días |
-| Tenofovir | Toxicidad tubular proximal | Monitorizar TFG, fosfato, proteinuria |
-| Bifosfonatos | Toxicidad glomerular (poco frecuente) | Ajustar según TFG; evitar en TFG <30-35 |
-
-## Ajuste en hemodiálisis y diálisis peritoneal
-
-### Factores que determinan la dializabilidad
-
-| Factor | Favorece eliminación | Dificulta eliminación |
-|---|---|---|
-| Peso molecular | <500 Da | >1000 Da |
-| Unión a proteínas | Baja (<80%) | Alta (>90%) |
-| Volumen de distribución | Bajo (<1 L/kg) | Alto (>2 L/kg) |
-| Hidrosolubilidad | Hidrosoluble | Liposoluble |
-
-### Fármacos que requieren dosis post-diálisis
-
-- Aminoglucósidos (dosis post-HD)
-- Vancomicina (dosis post-HD en HD de alto flujo)
-- Meropenem (dosis post-HD)
-- Ceftazidima (dosis post-HD)
-- Vitaminas hidrosolubles (complejo B, vitamina C)
-
-### Fármacos no dializables (no requieren dosis post-HD)
-
-- Digoxina (Vd alto)
-- Amiodarona (Vd muy alto, liposoluble)
-- Warfarina (alta unión a proteínas)
-- Fenitoína (alta unión a proteínas)
-- Benzodiacepinas (alta unión a proteínas)
-
-## Caso clínico
-
-**Paciente:** Hombre de 68 años, 75 kg, Cr sérica 2.4 mg/dL. Ingresa por neumonía.
-
-**Cálculo de ClCr:**
-ClCr = [(140 - 68) × 75] / (72 × 2.4) = 31.3 mL/min → ERC estadio 3b
-
-**Medicación prescrita:**
-- Ceftriaxona 2 g/24 h IV
-- Azitromicina 500 mg/24 h IV
-- Enoxaparina 40 mg/24 h SC (profilaxis)
-- Paracetamol 1 g/8 h (fiebre)
-- Metformina 850 mg/12 h (medicación habitual)
-
-**Evaluación farmacéutica:**
-
-| Medicamento | ¿Requiere ajuste? | Recomendación |
-|---|---|---|
-| Ceftriaxona | No (eliminación biliar) | Mantener dosis |
-| Azitromicina | No (metabolismo hepático) | Mantener dosis |
-| Enoxaparina 40 mg | Sí (TFG <30) | Reducir a 20 mg/24 h |
-| Paracetamol | No | Mantener; analgésico seguro |
-| Metformina | Sí (TFG <45) | Reducir a 500 mg/12 h; monitorizar función renal |
-
-**Intervención:**
-1. Comunicar ajuste de enoxaparina a 20 mg/24 h
-2. Comunicar ajuste de metformina a 500 mg/12 h
-3. Monitorizar creatinina diariamente durante el ingreso
-4. Evitar AINE para el dolor
-5. Suspender metformina si la creatinina aumenta >30%
+- **Ya mismo a urgencias:** casi no orina, confusión, debilidad extrema, palpitaciones o sangrado con anticoagulante.
+- **El mismo día:** creatinina que sube más de 30 %, potasio alto, o vómito y diarrea en alguien con metformina, gliflozina o antihipertensivos.
+- **En la próxima cita:** dosis por encima de la ficha, sin síntomas.
 
 ## Preguntas frecuentes
 
-### ¿Cockcroft-Gault o CKD-EPI para ajuste de fármacos?
+### ¿Cockcroft-Gault o CKD-EPI para ajustar medicamentos?
 
-Cockcroft-Gault. La mayoría de las fichas técnicas y estudios de dosificación se basaron en esta fórmula. CKD-EPI es más precisa para diagnosticar y estadificar la ERC, pero para ajuste de fármacos se recomienda Cockcroft-Gault.
+Para la mayoría, CKD-EPI es apropiada según KDIGO 2024 [1]. Use Cockcroft-Gault si la ficha lo pide de forma expresa. Si las dos cifras caen a lados distintos del corte, no promedie: mire el riesgo del medicamento y consulte.
 
-### ¿Qué hago si el paciente es obeso?
+### ¿El paracetamol se puede usar sin ajuste?
 
-Usar peso ideal o peso ajustado en la fórmula de Cockcroft-Gault. El peso real sobreestima la TFG en obesos. Peso ideal (Devine): hombres = 50 + 2.3 × (talla en pulgadas - 60); mujeres = 45.5 + 2.3 × (talla en pulgadas - 60).
+No del todo. La ficha propone 500 mg cada 6 horas con filtración de 10 a 50, y cada 8 horas por debajo de 10 [26].
 
-### ¿Cuándo debo suspender metformina?
+### ¿La insulina se baja un 25 % automáticamente?
 
-- TFG <30 mL/min: contraindicada
-- TFG 30-44 mL/min: reducir dosis (máximo 1000 mg/día)
-- Antes de contraste yodado: suspender 24-48 h antes y reiniciar 48 h después si TFG estable
-- Durante enfermedad aguda con riesgo de deterioro renal
+En esta revisión no encontramos una fuente que respalde un porcentaje único. La dosis se decide con las glucometrías y el médico tratante, no con una tabla.
 
-## Video recomendado
+### ¿Vale la pena que intervenga el farmacéutico?
 
-**"Ajuste de fármacos en insuficiencia renal: casos prácticos"** — Video que muestra el ajuste de antibióticos, anticoagulantes y antidiabéticos en pacientes con distintos grados de insuficiencia renal.
+Sí. Una revisión de 49 estudios encontró que la mayor reducción de formulación inapropiada ocurrió cuando un farmacéutico clínico avisaba de inmediato al médico [27].
 
-**"Nefrotoxicidad por fármacos: cómo prevenirla"** — Revisión de los principales fármacos nefrotóxicos, mecanismos de daño renal y estrategias de prevención en la práctica clínica.
+### ¿Qué curso sirve para practicar estos ajustes?
 
-## Conclusión
+El [curso de farmacología renal](/curso-de-farmacologia-renal) trabaja el riñón de principio a fin, y el [curso de farmacología clínica](/curso-de-farmacologia-clinica) da la base de aclaramiento y vida media. Son opciones de formación y educación continua para químicos farmacéuticos y regentes.
 
-El ajuste de fármacos en insuficiencia renal es una intervención farmacéutica de alto impacto. Requiere calcular correctamente la función renal, conocer los fármacos que requieren ajuste y aplicar el principio adecuado (reducir dosis, aumentar intervalo o ambos).
+## Lista de verificación
 
-El curso de [Farmacología clínica de Edutin](https://edutin.com/sh-7429) proporciona las bases farmacocinéticas para comprender el impacto de la insuficiencia renal en cada grupo farmacológico. El curso de [Farmacología cardiovascular de Edutin](https://edutin.com/sh-20799) aborda específicamente el ajuste de fármacos cardiovasculares, los más frecuentemente implicados en errores de dosificación.
+- [ ] Creatinina reciente y comparada con una anterior.
+- [ ] Peso y talla reales.
+- [ ] Cifra escogida según la ficha.
+- [ ] Todos los medicamentos revisados, también los de venta libre.
+- [ ] Primera dosis de antibiótico completa, si la ficha lo indica.
+- [ ] Triple combinación descartada.
+- [ ] Plan escrito de cuándo reiniciar lo suspendido.
+- [ ] Fecha de la próxima creatinina.
 
-## Checklist de ajuste en insuficiencia renal
+## Límites de esta guía
 
-- [ ] Calcular TFG (Cockcroft-Gault)
-- [ ] Estadificar la ERC según KDIGO
-- [ ] Revisar todos los medicamentos del paciente
-- [ ] Identificar fármacos de eliminación renal
-- [ ] Verificar ajuste según TFG para cada fármaco
-- [ ] Identificar fármacos nefrotóxicos
-- [ ] Evaluar relación beneficio-riesgo de nefrotóxicos
-- [ ] Ajustar dosis o intervalo según recomendación
-- [ ] Documentar el ajuste y la justificación
-- [ ] Programar monitorización de función renal
-- [ ] Reevaluar si cambia la TFG
+La tabla 3 no es completa ni reemplaza el inserto colombiano. No cubre niños, embarazo, terapias continuas en cuidado intensivo ni quimioterapia. Las fichas y las guías no siempre coinciden, y KDIGO lo reconoce [1].
 
-## Artículos relacionados
+## Para seguir aprendiendo
 
-- [Farmacocinética clínica aplicada al ajuste de dosis](/articulos/farmacocinetica-clinica-ajuste-de-dosis)
 - [Ajuste de fármacos en insuficiencia hepática](/articulos/insuficiencia-hepatica-ajuste-farmacos)
-- [Medicamentos de alto riesgo: estrategias para reducir errores](/articulos/medicamentos-alto-riesgo-estrategias-seguridad)
-
-## Referencias
-
-1. Matzke GR, Aronoff GR, Atkinson AJ Jr, Bennett WM, Decker BS, Eckardt KU, et al. Drug dosing consideration in patients with acute and chronic kidney disease-a clinical update from Kidney Disease: Improving Global Outcomes (KDIGO). Kidney Int. 2011;80(11):1122-37. doi: [10.1038/ki.2011.322](https://doi.org/10.1038/ki.2011.322). PMID: [21918498](https://pubmed.ncbi.nlm.nih.gov/21918498/).
-2. Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976;16(1):31-41. doi: [10.1159/000180580](https://doi.org/10.1159/000180580). PMID: [1244564](https://pubmed.ncbi.nlm.nih.gov/1244564/).
-3. Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2012 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int Suppl. 2013;3:1-150.
-4. Munar MY, Singh H. Drug dosing adjustments in patients with chronic kidney disease. Am Fam Physician. 2007;75(10):1487-96. PMID: [17555141](https://pubmed.ncbi.nlm.nih.gov/17555141/).
-5. Hassan Y, Al-Ramahi R, Abd Aziz N, Ghazali R. Drug use and dosing in chronic kidney disease. Ann Acad Med Singap. 2009;38(12):1095-103. PMID: [20052447](https://pubmed.ncbi.nlm.nih.gov/20052447/).
-6. Aronoff GR, Bennett WM, Berns JS, Brier ME, Kasbekar N, Mueller BA, et al. Drug Prescribing in Renal Failure: Dosing Guidelines for Adults and Children. 5th ed. Philadelphia: American College of Physicians; 2007.
+- [Medicamentos de alto riesgo](/articulos/medicamentos-alto-riesgo-estrategias-seguridad)
+- [Conciliación medicamentosa](/articulos/conciliacion-medicamentosa)
+- [Dispensación de antibióticos en droguería](/articulos/dispensacion-de-antibioticos-en-drogueria)
+- [Estrategias farmacéuticas en hipertensión](/articulos/estrategias-farmaceuticas-hipertension-arterial)
+- [Todos los cursos](/cursos)
 
 ## Aviso médico
 
-Este artículo tiene fines exclusivamente educativos e informativos. No constituye consulta médica, diagnóstico ni tratamiento. El ajuste de fármacos debe realizarse según la ficha técnica del medicamento y la situación clínica individual, en el contexto de la práctica profesional.
+Este contenido es educativo y está dirigido a profesionales y estudiantes de la salud. No reemplaza la consulta, el diagnóstico ni la prescripción médica. Ningún paciente debe iniciar, cambiar o suspender un medicamento a partir de esta lectura.
+
+## Referencias
+
+1. Kidney Disease: Improving Global Outcomes (KDIGO) CKD Work Group. KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int. 2024;105(4S):S117-S314. doi: [10.1016/j.kint.2023.10.018](https://doi.org/10.1016/j.kint.2023.10.018). PMID: [38490803](https://pubmed.ncbi.nlm.nih.gov/38490803/).
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Pradaxa 150 mg cápsulas duras (dabigatrán etexilato) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/08442011/FT_08442011.html)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Levofloxacino Cinfa 500 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en mayo de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/75614/FT_75614.html)
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Lyrica 100 mg (pregabalina) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/104279015/FT_104279015.html)
+5. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ciprofloxacino Cinfa 500 mg (ciprofloxacino) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/62765/FT_62765.html)
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Furantoína 50 mg comprimidos (nitrofurantoína) [Internet]. Madrid: AEMPS; actualizada en febrero de 2019 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/22974/FT_22974.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Metformina Cinfa 850 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Forxiga 10 mg comprimidos recubiertos con película (dapagliflozina) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/112795007/FT_112795007.html)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Daonil 5 mg (glibenclamida) [Internet]. Madrid: AEMPS; actualizada en septiembre de 2017 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/48545/FT_48545.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Septrin 80 mg/400 mg comprimidos (trimetoprima y sulfametoxazol) [Internet]. Madrid: AEMPS; actualizada en julio de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/58501/FT_58501.html)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enoxaparina Rovi (enoxaparina sódica) [Internet]. Madrid: AEMPS; actualizada en febrero de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/82490/FT_82490.html)
+12. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Xarelto 20 mg comprimidos recubiertos con película (rivaroxabán) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/08472018/FT_08472018.html)
+13. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eliquis 5 mg comprimidos (apixabán) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/111691009/FT_111691009.html)
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Gabapentina Cinfa 300 mg cápsulas duras (gabapentina) [Internet]. Madrid: AEMPS; actualizada en septiembre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/67970/FT_67970.html)
+15. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Lioresal 10 mg (baclofeno) [Internet]. Madrid: AEMPS; actualizada en junio de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/52180/FT_52180.html)
+16. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Ibuprofeno Cinfamed 400 mg comprimidos recubiertos con película [Internet]. Madrid: AEMPS; actualizada en noviembre de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/67278/FT_67278.html)
+17. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Atenolol Cinfa 100 mg (atenolol) [Internet]. Madrid: AEMPS; actualizada en enero de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/63146/FT_63146.html)
+18. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Aldactone 25 mg (espironolactona) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/39059/FT_39059.html)
+19. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Digoxina Kern Pharma 0,25 mg (digoxina) [Internet]. Madrid: AEMPS; actualizada en octubre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/34566/FT_34566.html)
+20. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Alopurinol Cinfamed 100 mg (alopurinol) [Internet]. Madrid: AEMPS; actualizada en diciembre de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/84085/FT_84085.html)
+21. Muanda FT, Weir MA, Bathini L, Blake PG, Chauvin K, Dixon SN, et al. Association of Baclofen With Encephalopathy in Patients With Chronic Kidney Disease. JAMA. 2019;322(20):1987-1995. doi: [10.1001/jama.2019.17725](https://doi.org/10.1001/jama.2019.17725). PMID: [31705755](https://pubmed.ncbi.nlm.nih.gov/31705755/).
+22. Calvo DM, Saiz LC, Leache L, Celaya MC, Gutiérrez-Valencia M. Acute kidney injury and morbi-mortality associated with "triple whammy" combination: Systematic review and meta-analysis. Br J Clin Pharmacol. 2025;91(11):3031-3041. doi: [10.1002/bcp.70263](https://doi.org/10.1002/bcp.70263). PMID: [40876867](https://pubmed.ncbi.nlm.nih.gov/40876867/).
+23. Pan K, Li R, Li Y, Ding X, Li X, Lv Q. Vancomycin combined with piperacillin/tazobactam increases the risk of acute kidney injury compared with vancomycin plus other anti-pseudomonal beta-lactams: a systematic review and network meta-analysis. J Antimicrob Chemother. 2025;80(1):47-58. doi: [10.1093/jac/dkae410](https://doi.org/10.1093/jac/dkae410). PMID: [39533846](https://pubmed.ncbi.nlm.nih.gov/39533846/).
+24. Watson KE, Dhaliwal K, McMurtry E, Donald T, Lamont N, Benterud E, et al. Sick Day Medication Guidance for People With Diabetes, Kidney Disease, or Cardiovascular Disease: A Systematic Scoping Review. Kidney Med. 2022;4(9):100491. doi: [10.1016/j.xkme.2022.100491](https://doi.org/10.1016/j.xkme.2022.100491). PMID: [36046611](https://pubmed.ncbi.nlm.nih.gov/36046611/).
+25. Inker LA, Eneanya ND, Coresh J, Tighiouart H, Wang D, Sang Y, et al. New Creatinine- and Cystatin C-Based Equations to Estimate GFR without Race. N Engl J Med. 2021;385(19):1737-1749. doi: [10.1056/NEJMoa2102953](https://doi.org/10.1056/NEJMoa2102953). PMID: [34554658](https://pubmed.ncbi.nlm.nih.gov/34554658/).
+26. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Paracetamol Cinfa 1 g comprimidos [Internet]. Madrid: AEMPS; actualizada en febrero de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/70310/FT_70310.html)
+27. Tesfaye WH, Castelino RL, Wimmer BC, Zaidi STR. Inappropriate prescribing in chronic kidney disease: A systematic review of prevalence, associated clinical outcomes and impact of interventions. Int J Clin Pract. 2017;71(7). doi: [10.1111/ijcp.12960](https://doi.org/10.1111/ijcp.12960). PMID: [28544106](https://pubmed.ncbi.nlm.nih.gov/28544106/).
