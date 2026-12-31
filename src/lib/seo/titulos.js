@@ -53,11 +53,35 @@ export function metaDeCategoria(nombre, total) {
 
 /* ── Instituciones ───────────────────────────────────────── */
 
+/**
+ * Áreas cuyo encabezado no dice «capacitación», que es como se busca
+ * («capacitación BPM»: 140 al mes en Colombia, Semrush, 31-dic-2026).
+ */
+const CAPACITACION_POR_AREA = {
+  'farmacia-hospitalaria': 'Capacitación en farmacia hospitalaria',
+  'farmacia-clinica': 'Capacitación en farmacia clínica',
+  'farmacia-magistral': 'Capacitación en preparaciones magistrales',
+  'investigacion-y-desarrollo': 'Capacitación en desarrollo farmacéutico',
+  'aseguramiento-de-la-calidad': 'Capacitación en aseguramiento de la calidad',
+  'control-de-calidad': 'Capacitación en control de calidad farmacéutico',
+  'produccion-y-bpm': 'Capacitación en BPM para empresas farmacéuticas',
+  'asuntos-regulatorios': 'Capacitación en asuntos regulatorios',
+  farmacovigilancia: 'Capacitación en farmacovigilancia',
+  'validaciones-y-calificaciones': 'Capacitación en validaciones farmacéuticas',
+  'almacenamiento-y-distribucion': 'Capacitación en almacenamiento y cadena de frío',
+  'investigacion-clinica': 'Capacitación en buenas prácticas clínicas',
+  'ingenieria-y-metrologia': 'Capacitación en metrología farmacéutica',
+  'marketing-farmaceutico': 'Capacitación en marketing y visita médica',
+  'datos-e-inteligencia-artificial': 'Capacitación en datos e IA para farmacéuticos',
+  'liderazgo-y-gestion': 'Capacitación en liderazgo para equipos de farmacia',
+};
+
 /** /empresas/<área>: «Capacitación para regentes de farmacia | Edvanta». */
 export function metaDeArea(area = {}) {
-  const base = area.heroTitle || `Capacitación en ${enFrase(area.nombre)}`;
+  const base = CAPACITACION_POR_AREA[area.slug] || area.heroTitle || `Capacitación en ${enFrase(area.nombre)}`;
+  const empresas = CAPACITACION_POR_AREA[area.slug] && !/empresas|equipos/.test(base) ? `${base} para empresas` : '';
   return {
-    titulo: tituloQueCabe([`${base} | Edvanta`, base, `${area.nombre}: capacitación para equipos | Edvanta`, area.nombre]),
+    titulo: tituloQueCabe([empresas && `${empresas} | Edvanta`, `${base} | Edvanta`, base, `${area.nombre}: capacitación para equipos | Edvanta`, area.nombre]),
     descripcion: descripcionConCierre(area.resumen, [
       'Capacitación a la medida para equipos de la industria farmacéutica y de servicios de salud en Colombia.',
       'Capacitación a la medida para equipos en Colombia.',
