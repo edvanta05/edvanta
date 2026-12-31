@@ -22,6 +22,9 @@ import { fileURLToPath } from 'node:url';
 import { beforeAll, afterAll, describe, expect, it } from 'vitest';
 import { cleanMigrationSql } from '../lib/sql-text.js';
 import { fromPglite } from '../lib/aula/db.js';
+import { avatarAsignado, esDeIngles } from '../lib/aula/avatares.js';
+import { instrucciones } from '../lib/aula/avatar-ia.js';
+import { sanitizeRichText } from '../lib/aula/richtext.js';
 import { buildSnapshot, validateSnapshot } from '../lib/aula/snapshot.js';
 import { publicarAprobados } from '../lib/aula/publicaciones.js';
 import { REESCRITOS_SIN_REVISAR } from '../lib/revision-de-clases.js';
@@ -148,14 +151,16 @@ describe.each(LINEAS)('cursos de $categoria', ({ categoria, cursos: nCursos, uni
 
 // Escuela de Habilidades Blandas (075): un área propia, cuatro etiquetas
 // finas, y dos títulos que empiezan por «Curso para», por eso va aparte.
+const INGLES = 'Curso de Inglés A1 para Químicos Farmacéuticos'; // 344: en borrador, aparte
 describe('cursos de la Escuela de Habilidades Blandas', () => {
   let cursos;
 
   beforeAll(async () => {
     cursos = (await pglite.query(
       `SELECT id, title, status, category FROM aula_courses
-        WHERE area = 'Habilidades Blandas' AND kind = 'edvanta' AND deleted_at IS NULL
+        WHERE area = 'Habilidades Blandas' AND kind = 'edvanta' AND deleted_at IS NULL AND title <> $1
         ORDER BY id`,
+      [INGLES],
     )).rows;
   });
 
@@ -287,7 +292,7 @@ describe('las categorías con las que se agrupan', () => {
     expect(porArea['Calidad']).toBe(15);               // 10 sembrados + 4 anteriores + manipulación de alimentos (161)
     expect(porArea['Asuntos Regulatorios']).toBe(21);  // 10 + 10 + el que ya existía
     expect(porArea['Farmacología']).toBe(16);          // 12 de farmacología + 4 de farmacoterapia
-    expect(porArea['Habilidades Blandas']).toBe(10);   // la escuela de la migración 075
+    expect(porArea['Habilidades Blandas']).toBe(11);   // la escuela de la migración 075 y el de inglés (344)
     expect(porArea['Marketing Farmacéutico']).toBe(6); // los primeros cinco de la escuela (250) y el de inteligencia artificial (338)
     expect(porArea['Visita Médica por Producto']).toBe(9); // un curso por producto para visitadores (277)
     expect(porArea['Mi Tratamiento']).toBe(9);             // su curso hermano para pacientes (277)
@@ -432,8 +437,8 @@ describe('publicación aprobada al arrancar', () => {
     const POR_PRODUCTO = `COALESCE(area, '') IN ('Visita Médica por Producto', 'Mi Tratamiento')`;
     const [{ total }] = (await pglite.query(
       `SELECT count(*)::int AS total FROM aula_courses
-        WHERE kind = 'edvanta' AND deleted_at IS NULL AND NOT ${POR_PRODUCTO} AND title <> $1`,
-      [CON_IA],
+        WHERE kind = 'edvanta' AND deleted_at IS NULL AND NOT ${POR_PRODUCTO} AND title NOT IN ($1, $2)`,
+      [CON_IA, INGLES],
     )).rows;
     expect(total).toBeGreaterThanOrEqual(20);
     const hechos = await publicarAprobados(db);
@@ -529,5 +534,45 @@ describe('Auditoría de Calidad cita la edición vigente de ISO 19011', () => {
     expect(preguntas.filter((t) => /19011:2026,? (cláusula|capítulo|anexo)/.test(t))).toEqual([]);
     expect(preguntas).toContain('ISO 19011:2026 (muestreo).');
     expect(preguntas).toContain('ISO 19011:2026.');
+  });
+});
+
+// Inglés A1 (344): nace completo, en borrador y con su tutora virtual.
+const SLUG_INGLES = 'curso-de-ingles-a1-para-quimicos-farmaceuticos';
+describe('curso de inglés A1 para químicos farmacéuticos', () => {
+  let curso;
+  beforeAll(async () => {
+    [curso] = (await pglite.query("SELECT id, status, certificate_price FROM aula_courses WHERE title = 'Curso de Inglés A1 para Químicos Farmacéuticos'")).rows;
+  });
+
+  it('se siembra en borrador, con 12 unidades y 72 clases con texto', async () => {
+    expect(curso.status).toBe('borrador');
+    const { rows: [n] } = await pglite.query(
+      `SELECT (SELECT count(*)::int FROM aula_modules WHERE course_id = $1) AS unidades,
+              (SELECT count(*)::int FROM aula_lessons WHERE course_id = $1) AS clases,
+              (SELECT count(DISTINCT b.lesson_id)::int FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id WHERE l.course_id = $1 AND b.type = 'texto') AS con_texto`, [curso.id]);
+    expect(n).toEqual({ unidades: 12, clases: 72, con_texto: 72 });
+  });
+
+  it('el editor del aula no le quita nada al texto y no promete resultados', async () => {
+    const { rows } = await pglite.query("SELECT b.data->>'html' AS html FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id WHERE l.course_id = $1", [curso.id]);
+    const etiquetas = (h) => (h.match(/<[a-z0-9]+/g) || []).length;
+    for (const { html } of rows) {
+      expect(etiquetas(sanitizeRichText(html))).toBe(etiquetas(html));
+      expect(html).not.toMatch(/undefined|garantiz|\[object/i);
+    }
+  });
+
+  it('se puede publicar', async () => {
+    expect(validateSnapshot(await buildSnapshot(db, curso.id), { status: 'borrador', kind: 'edvanta' }).errors).toEqual([]);
+  });
+
+  it('su tutora es Olivia y conversa en inglés sin fingir que oye', () => {
+    const avatar = avatarAsignado(SLUG_INGLES);
+    expect(avatar.nombre).toBe('Olivia Reed');
+    expect(esDeIngles(SLUG_INGLES)).toBe(true);
+    const base = { avatar, curso: 'Inglés', clases: [] };
+    expect(instrucciones({ ...base, deIngles: true })).toMatch(/Práctica de inglés[\s\S]*no los oyes/);
+    expect(instrucciones(base)).not.toContain('Práctica de inglés');
   });
 });

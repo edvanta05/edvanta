@@ -15,6 +15,7 @@
 import { writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { leerCierres, revisarCurso } from './lib/cierres.mjs';
 import { M, MOMENTOS, UNIDADES, revisar } from './lib/ingles.mjs';
 
 const fallas = revisar();
@@ -87,6 +88,12 @@ const total = unidades.reduce((n, u) => n + u.clases.length, 0);
 const titulos = unidades.flatMap((u) => u.clases.map((c) => c.titulo));
 if (new Set(titulos).size !== total) throw new Error('Hay títulos de clase repetidos.');
 
+// Los minicasos de cierre (contenido/cierres) van en la misma migración.
+const cierres = leerCierres().find((c) => c.curso === curso.title);
+const esperadas = unidades.flatMap((u) => u.clases.map((c) => `${u.titulo}|${c.titulo}`));
+const malas = [...revisarCurso(cierres), ...cierres.clases.map((c) => `${c.unidad}|${c.titulo}`).filter((x, i) => x !== esperadas[i]).map((x) => `no coincide: ${x}`)];
+if (malas.length || cierres.clases.length !== total) { console.error(malas.join('\n')); process.exit(1); }
+
 const descripcion = `${p(curso.short)}<h2>Objetivo</h2>${p(curso.objective)}<h2>Para quién es</h2>${p(curso.audience)}`
   + `<h2>Cómo está organizado</h2><p>Son ${unidades.length} unidades de seis clases, de ${MINUTOS} minutos cada una. En cada clase entiendes una conversación, aprendes cinco frases, las practicas y las usas con tus datos. La sexta clase de cada unidad es de repaso y prueba.</p>`
   + `<h2>Tu tutora virtual</h2><p>Olivia es una tutora hecha con inteligencia artificial. Te pregunta por escrito, corrige un error a la vez y explica por qué.</p>`
@@ -133,12 +140,15 @@ unidades.forEach((u, ui) => {
   INSERT INTO aula_modules (course_id, title, sort_order) VALUES (v_curso, ${txt(u.titulo)}, ${ui}) RETURNING id INTO v_unidad;`);
   md.push(`\n## ${u.titulo}\n\n${u.meta}\n`);
   u.clases.forEach((c, ci) => {
+    const k = cierres.clases[ui * 6 + ci];
     md.push(`${ci + 1}. ${c.titulo}`);
     sql.push(`
   INSERT INTO aula_lessons (course_id, module_id, title, subtitle, sort_order, completion_rule, duration_minutes, is_required)
   VALUES (v_curso, v_unidad, ${txt(c.titulo)}, 'Unidad ${ui + 1} · Clase ${ui + 1}.${ci + 1}', ${ci}, 'manual', ${MINUTOS}, TRUE) RETURNING id INTO v_clase;
   INSERT INTO aula_lesson_blocks (lesson_id, type, sort_order, data) VALUES${c.bloques.map(([tipo, data], bi) => `
-    (v_clase, '${tipo}', ${bi}, ${json(data)})`).join(',')};`);
+    (v_clase, '${tipo}', ${bi}, ${json(data)})`).join(',')};
+  INSERT INTO aula_cierres_de_clase (lesson_id, tipo, situacion, pregunta)
+  VALUES (v_clase, '${k.tipo}', ${txt(k.situacion)}, ${txt(k.pregunta)});`);
   });
 });
 sql.push(`\nEND $${T}$;\n`);
