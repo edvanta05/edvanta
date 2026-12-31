@@ -89,7 +89,7 @@ export const CLASES = [
       ['Hi! What do you do in the morning?', 'I … Then I …'], ['Interesting! And in the afternoon?', 'I …'], ['Do you write reports?', "Yes, I do. / No, I don't."],
       ['Do you work at night?', "Yes, I do. / No, I don't."], ['Now ask me: what do I do in the morning?', 'What do you do in the morning, Megan?'],
     ],
-    vueltas: ['Le cuentas a Emma tu mañana y tu tarde, con las frases a la vista.', 'Se lo cuentas a Daniel con cuatro dibujos: correo, muestra, informe y equipo.', 'Lo cuentas en una reunión, sin ayuda y en menos de 30 segundos.'],
+    vueltas: ['Le cuentas a Emma tu mañana y tu tarde, con las frases a la vista.', 'Se lo cuentas a Daniel con cuatro palabras clave: correo, muestra, informe y equipo.', 'Lo cuentas en una reunión, sin ayuda y en menos de 30 segundos.'],
     otra: {
       escena: 'Un farmacéutico de hospital habla de su día.',
       dialogo: [['Host', 'What do you do in the morning, Paul?'], ['Paul', 'I check prescriptions. Then I talk to the nurses.'], ['Host', 'And in the afternoon?'], ['Paul', 'I prepare medicines and I help patients.']],

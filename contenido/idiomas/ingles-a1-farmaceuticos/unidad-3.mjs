@@ -43,7 +43,7 @@ export const CLASES = [
       ['I am in your lab! What is this?', "It's a …"], ['Oh, nice. And what are these?', "They're …"], ['What do you do with the balance?', 'We weigh samples.'],
       ['What is that, on the left?', "That's the …"], ['Now show me one thing from your job.', "This is a … It's for …"],
     ],
-    vueltas: ['Le muestras cuatro cosas a Daniel, con los nombres a la vista.', 'Le muestras otras cuatro a Emma, solo con dibujos.', 'Señalas seis cosas de tu trabajo real y las nombras sin parar.'],
+    vueltas: ['Le muestras cuatro cosas a Daniel, con los nombres a la vista.', 'Le muestras a Emma otras cuatro que tengas cerca, sin leer.', 'Señalas seis cosas de tu trabajo real y las nombras sin parar.'],
     otra: {
       escena: 'Un estudiante llega a la farmacia del hospital.',
       dialogo: [['Student', "What's that?"], ['Tutor', "That's a refrigerator. It's for insulin."], ['Student', 'And what are these?'], ['Tutor', "They're labels for the bottles."]],
@@ -88,7 +88,7 @@ export const CLASES = [
       ['Hi! I need the balance. Where is it?', "It's …"], ['Thank you. And where are the gloves?', "They're …"], ['Hmm, they are not there.', 'Sorry! They are …'],
       ['Where is your computer?', "It's on … next to …"], ['Ask me where the samples are.', 'Where are the samples?'],
     ],
-    vueltas: ['Le dices a Andrés dónde están cuatro cosas, con el plano a la vista.', 'Le dices dónde están otras cuatro, solo con el dibujo.', 'Una persona te pregunta por cosas de tu trabajo real y respondes sin ayuda.'],
+    vueltas: ['Le dices a Andrés dónde están cuatro cosas, con las frases a la vista.', 'Le dices dónde están cuatro cosas de tu trabajo, sin leer.', 'Una persona te pregunta por cosas de tu trabajo real y respondes sin ayuda.'],
     otra: {
       escena: 'Buscan una carpeta en la oficina.',
       dialogo: [['Joe', "Where's the blue binder?"], ['Amy', "It's on the shelf, behind the door."], ['Joe', "It isn't there."], ['Amy', "Look on my desk, next to the phone."]],
@@ -133,7 +133,7 @@ export const CLASES = [
       ['Tell me about your workplace. How many rooms are there?', 'There are …'], ["What's in the first room?", 'There is … and there are …'], ['Is it big or small?', "It's …"],
       ['What is the second room for?', "It's for …"], ['Thank you. I can see it now!', 'Thank you, Megan.'],
     ],
-    vueltas: ['Describes el plano de Laura, con las palabras a la vista.', 'Describes otro plano, solo con el dibujo.', 'Describes tu lugar de trabajo para que la otra persona lo dibuje; después comparan.'],
+    vueltas: ['Describes el sitio de Laura, con las palabras a la vista.', 'Describes tu lugar de trabajo, sin leer.', 'Describes tu lugar de trabajo para que la otra persona lo dibuje; después comparan.'],
     otra: {
       escena: 'Un aviso para los nuevos.',
       dialogo: [['Guide', 'Welcome! There are three floors.'], ['Guide', 'On the first floor there is a warehouse.'], ['Guide', 'On the second floor there are two labs.'], ['Guide', 'My office is on the third floor.']],
@@ -179,7 +179,7 @@ export const CLASES = [
       ['Excuse me, is there a computer here?', 'Yes, there is. / No, there isn’t.'], ['Are there any gloves?', 'Yes, there are some … / No, there aren’t any.'], ['OK. Is there any water?', '…'],
       ['Now you are the visitor. Ask me for something.', 'Excuse me, is there …?'], ['Yes, there is one next to the door.', 'Thank you. You are very kind.'],
     ],
-    vueltas: ['Eres Susan: pides tres cosas con las frases a la vista.', 'Eres Laura: respondes a tres pedidos mirando solo el dibujo del cuarto.', 'Improvisan: pides, no hay, y buscan una solución.'],
+    vueltas: ['Eres Susan: pides tres cosas con las frases a la vista.', 'Eres Laura: respondes a tres pedidos sin leer. Imagina el cuarto o usa uno que conozcas.', 'Improvisan: pides, no hay, y buscan una solución.'],
     otra: {
       escena: 'En un hotel, antes de una reunión.',
       dialogo: [['Guest', 'Excuse me, is there a meeting room?'], ['Desk', "Yes, there is. It's on the second floor."], ['Guest', 'Are there any markers?'], ['Desk', "No, there aren't. I can bring some."]],
@@ -225,7 +225,7 @@ export const CLASES = [
       ['Hello! I am ready for the tour.', "Great! Let's start here. This is …"], ['Nice! Where is the lab?', 'Go … and turn …'], ['Is the warehouse upstairs?', "Yes, it is. / No, it's …"],
       ['Excuse me, where is the restroom?', "It's …"], ['Thank you for the tour!', 'You are welcome.'],
     ],
-    vueltas: ['Guías a Kate por el plano de la clase, con las frases a la vista.', 'Guías a Daniel por otro plano, solo con flechas.', 'Guías a una visita por tu trabajo real, tres lugares y sin ayuda.'],
+    vueltas: ['Guías a Kate por el recorrido de la clase, con las frases a la vista.', 'Guías a Daniel por tu lugar de trabajo, sin leer.', 'Guías a una visita por tu trabajo real, tres lugares y sin ayuda.'],
     otra: {
       escena: 'Alguien pregunta en un hospital.',
       dialogo: [['Man', "Excuse me, where's the pharmacy?"], ['Nurse', 'Go straight and turn right.'], ['Man', 'Is it next to the cafeteria?'], ['Nurse', "Yes, it's across from the elevator."]],

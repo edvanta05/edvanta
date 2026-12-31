@@ -555,7 +555,7 @@ describe('curso de inglés A1 para químicos farmacéuticos', () => {
   });
 
   it('el editor del aula no le quita nada al texto y no promete resultados', async () => {
-    const { rows } = await pglite.query("SELECT b.data->>'html' AS html FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id WHERE l.course_id = $1", [curso.id]);
+    const { rows } = await pglite.query("SELECT b.data->>'html' AS html FROM aula_lesson_blocks b JOIN aula_lessons l ON l.id = b.lesson_id WHERE b.type <> 'imagen' AND l.course_id = $1", [curso.id]);
     const etiquetas = (h) => (h.match(/<[a-z0-9]+/g) || []).length;
     for (const { html } of rows) {
       expect(etiquetas(sanitizeRichText(html))).toBe(etiquetas(html));
@@ -567,9 +567,9 @@ describe('curso de inglés A1 para químicos farmacéuticos', () => {
     expect(validateSnapshot(await buildSnapshot(db, curso.id), { status: 'borrador', kind: 'edvanta' }).errors).toEqual([]);
   });
 
-  it('su tutora es Olivia y conversa en inglés sin fingir que oye', () => {
+  it('su tutora es Megan y conversa en inglés sin fingir que oye', () => {
     const avatar = avatarAsignado(SLUG_INGLES);
-    expect(avatar.nombre).toBe('Olivia Reed');
+    expect(avatar.nombre).toBe('Megan Collins');
     expect(esDeIngles(SLUG_INGLES)).toBe(true);
     const base = { avatar, curso: 'Inglés', clases: [] };
     expect(instrucciones({ ...base, deIngles: true })).toMatch(/Práctica de inglés[\s\S]*no los oyes/);

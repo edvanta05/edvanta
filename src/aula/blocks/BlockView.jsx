@@ -309,7 +309,7 @@ function ImageBlock({ block, files }) {
   return (
     <figure className={`flex flex-col gap-2 ${data.size === 'ancho' ? '' : 'mx-auto max-w-3xl'}`}>
       <img
-        src={fileUrl(data.fileId)}
+        src={data.fileId ? fileUrl(data.fileId) : data.url}
         alt={data.decorative ? '' : data.alt}
         loading="lazy"
         decoding="async"

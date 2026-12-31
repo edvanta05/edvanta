@@ -116,7 +116,6 @@ export const CURSOS_POR_AVATAR = {
     'curso-de-bpm-en-la-industria-farmaceutica',
     'curso-de-registro-sanitario-de-productos-fitoterapeuticos', 'curso-de-regulacion-de-medicamentos-homeopaticos',
     'curso-de-registro-sanitario-de-suplementos-dietarios', 'curso-de-regulacion-del-cannabis-medicinal',
-    'curso-de-ingles-a1-para-quimicos-farmaceuticos',
   ],
   'madison-clark': [
     'curso-de-bpe-y-preparaciones-magistrales',
@@ -151,6 +150,7 @@ export const CURSOS_POR_AVATAR = {
     'curso-de-vitamina-d-para-visitadores-medicos', 'curso-de-bexaroteno-para-visitadores-medicos',
     'curso-de-pidotimod-para-visitadores-medicos', 'curso-de-interferon-alfa-2b-en-colirio-para-visitadores-medicos',
     'curso-de-cosmeticos-para-visitadores-medicos',
+    'curso-de-ingles-a1-para-quimicos-farmaceuticos',
   ],
   'sarah-whitaker': [
     'curso-de-validacion-de-metodos-analiticos',

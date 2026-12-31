@@ -45,7 +45,7 @@ export const CLASES = [
       ["Good morning. I'm Megan Collins, the auditor today.", 'Good morning, Ms. Collins. Welcome!'], ['What is the plan for today?', "First, we're going to …"], ['And after that?', "Then we're going to …"],
       ['Who is going to help us?', '… is going to …'], ["When do we finish? Good. Let's start.", 'We finish at … This way, please.'],
     ],
-    vueltas: ['Presentas la agenda de la clase, con el horario a la vista.', 'Presentas otra agenda, solo con cuatro dibujos.', 'Presentas la agenda de un día en tu trabajo y respondes dos preguntas.'],
+    vueltas: ['Presentas la agenda de la clase, con el horario a la vista.', 'Presentas otra agenda, solo con cuatro palabras clave.', 'Presentas la agenda de un día en tu trabajo y respondes dos preguntas.'],
     otra: {
       escena: 'Una guía abre la visita de unos estudiantes.',
       dialogo: [['Guide', "Hello! Today we're going to see three areas."], ['Guide', "First, we're going to visit the warehouse."], ['Student', 'Are we going to see the lab?'], ['Guide', 'Yes, after the break.']],
@@ -140,7 +140,7 @@ export const CLASES = [
       ['Can you explain how you wash your hands before work?', 'First, …'], ['And then?', 'Then …'], ['And after that?', 'After that, …'],
       ['How do you finish?', 'Finally, …'], ['Where are the instructions?', "They're …"],
     ],
-    vueltas: ['Explicas la limpieza de la balanza, con los pasos a la vista.', 'Explicas otro proceso, solo con cuatro dibujos.', 'Explicas un proceso de tu trabajo en menos de un minuto y respondes una pregunta.'],
+    vueltas: ['Explicas la limpieza de la balanza, con los pasos a la vista.', 'Explicas otro proceso, solo con cuatro palabras clave.', 'Explicas un proceso de tu trabajo en menos de un minuto y respondes una pregunta.'],
     otra: {
       escena: 'Una farmacéutica explica cómo recibe un pedido.',
       dialogo: [['Lee', 'First, I check the temperature of the box.'], ['Lee', 'Then I check the lot numbers.'], ['Lee', 'After that, I put the products in the fridge.'], ['Lee', 'Finally, I sign the document.']],
@@ -258,5 +258,5 @@ export const CIERRE = cierre({
     ],
     preguntas: [['¿Qué visitan primero?', 'El almacén.'], ['¿Cada cuánto revisan la temperatura?', 'Dos veces al día.'], ['¿Sabe la persona quién firmó?', 'No; le va a preguntar a un colega.'], ['¿Qué falta?', 'Una fecha.'], ['¿Cuándo la van a revisar?', 'Hoy.']],
   },
-  pasa: 'Terminas el curso con 8 de 10 frases, 4 de 5 respuestas de escucha y los cuatro criterios logrados en la misión final. Un docente revisa la grabación. El curso prepara para el nivel A1; un certificado internacional de nivel se obtiene con un examen oficial.',
+  pasa: 'Terminas el curso con 8 de 10 frases, 4 de 5 respuestas de la conversación nueva y los cuatro criterios logrados en la misión final. Compara tu grabación con los cuatro criterios. El curso prepara para el nivel A1; un certificado internacional de nivel se obtiene con un examen oficial.',
 });

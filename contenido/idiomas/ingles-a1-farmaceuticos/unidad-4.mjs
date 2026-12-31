@@ -44,9 +44,9 @@ export const CLASES = [
       ['Hi! I want to go into the lab. What do I do first?', 'Put on … / Wash …'], ['OK. And then?', 'Then …'], ['Do I need safety glasses?', 'Yes. Always …'],
       ['And my ring?', 'Take off …'], ['Great. I am ready!', 'This way, please.'],
     ],
-    vueltas: ['Preparas a Daniel para entrar, con las frases a la vista.', 'Preparas a Susan, solo con cinco dibujos del equipo.', 'Preparas a una visita para tu área real, en orden y sin ayuda.'],
+    vueltas: ['Preparas a Daniel para entrar, con las frases a la vista.', 'Preparas a Susan, solo con los nombres de cinco elementos del equipo.', 'Preparas a una visita para tu área real, en orden y sin ayuda.'],
     otra: {
-      escena: 'Un video corto en la entrada de una planta.',
+      escena: 'Un aviso en la entrada de una planta.',
       dialogo: [['Voice', 'Welcome. Please take off your jewelry.'], ['Voice', 'Put on a hair cap and shoe covers.'], ['Voice', 'Wash your hands for twenty seconds.'], ['Voice', 'Then put on your gloves.']],
       pregunta: ['¿Qué se hace justo antes de los guantes?', 'Lavarse las manos.'],
     },
@@ -181,7 +181,7 @@ export const CLASES = [
       ['Good morning! How can I help you?', 'I need …'], ['What size do you need?', '…, please.'], ['Here you are. Anything else?', 'Yes. Can I have …?'],
       ['Sure. Is this size OK?', 'No, it is too … / Yes, it is.'], ['Anything else?', "No, that's all. Thank you."],
     ],
-    vueltas: ['Pides tres cosas a Sam, con la lista a la vista.', 'Pides otras tres con dibujos; una no te queda bien.', 'Tú eres Sam: atiendes a un compañero y preguntas talla y cantidad.'],
+    vueltas: ['Pides tres cosas a Sam, con la lista a la vista.', 'Pides otras tres sin leer; una no te queda bien.', 'Tú eres Sam: atiendes a un compañero y preguntas talla y cantidad.'],
     otra: {
       escena: 'Una llamada al almacén.',
       dialogo: [['Rita', 'Hi, Sam. We need three boxes of masks.'], ['Sam', 'OK. And gloves?'], ['Rita', 'Yes, two boxes. Large, please.'], ['Sam', 'No problem.']],
@@ -227,7 +227,7 @@ export const CLASES = [
       ['Oh no! What is that on the floor?', 'There is …'], ['Oh! What do I do?', "Don't … Move …"], ['Who do I call?', 'Call …'],
       ['Where is the emergency exit?', "It's … / Go …"], ['Thank you. Are you OK?', 'Yes, I am fine.'],
     ],
-    vueltas: ['Avisas del derrame, con las frases a la vista.', 'Avisas de otra emergencia, solo con un dibujo.', 'La tutora avisa de algo y tú das tres instrucciones claras en menos de 15 segundos.'],
+    vueltas: ['Avisas del derrame, con las frases a la vista.', 'Avisas de otra emergencia, sin leer.', 'La tutora avisa de algo y tú das tres instrucciones claras en menos de 15 segundos.'],
     otra: {
       escena: 'Un aviso por el altavoz.',
       dialogo: [['Voice', 'Attention, please. This is an emergency drill.'], ['Voice', 'Go to the emergency exit.'], ['Voice', "Don't use the elevator."], ['Voice', 'Wait outside. Thank you.']],

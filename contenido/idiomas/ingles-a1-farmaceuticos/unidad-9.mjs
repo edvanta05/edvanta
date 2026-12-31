@@ -45,7 +45,7 @@ export const CLASES = [
       ['Hello, this is Megan.', "Hi, Megan. It's … There's …"], ["Oh no! What's wrong?", '…'], ['Which box?', 'The box with …'],
       ['Where is it now?', "It's …"], ['Thank you for calling.', 'You are welcome.'],
     ],
-    vueltas: ['Llamas a Daniel por la caja mojada, con las frases a la vista.', 'Llamas por otro problema, solo con la foto.', 'Llamas por dos problemas distintos, sin ayuda y en menos de 40 segundos.'],
+    vueltas: ['Llamas a Daniel por la caja mojada, con las frases a la vista.', 'Llamas por otro problema, sin leer.', 'Llamas por dos problemas distintos, sin ayuda y en menos de 40 segundos.'],
     otra: {
       escena: 'Un cliente llama a una farmacia.',
       dialogo: [['Man', "Hello. There's a problem with my order."], ['Clerk', "I'm sorry. What's wrong?"], ['Man', 'The box is open.'], ['Clerk', 'Which product is it, please?']],
@@ -92,7 +92,7 @@ export const CLASES = [
       ['Can you describe the damage, please?', 'The box is … and …'], ['How many bottles are broken?', '…'], ['Is anything missing?', 'Yes, … / No, nothing is missing.'],
       ['Can I see it?', "Yes. I'm sending …"], ['Got them. Thank you!', 'You are welcome.'],
     ],
-    vueltas: ['Describes la foto de la clase, con las palabras a la vista.', 'Describes otra foto, sin las palabras.', 'Describes sin mostrar la foto; la otra persona la dibuja y comparan.'],
+    vueltas: ['Describes la caja de la clase, con las palabras a la vista.', 'Describes otra caja, sin las palabras.', 'Describes una tercera caja sin leer. Si estudias con alguien, esa persona la dibuja y comparan.'],
     otra: {
       escena: 'En la recepción de un almacén.',
       dialogo: [['Guard', 'Is everything OK with the delivery?'], ['Clerk', 'No. Five boxes are dirty.'], ['Guard', 'Is anything broken?'], ['Clerk', "No, but one seal is missing."]],
@@ -186,7 +186,7 @@ export const CLASES = [
       ['Hi. I heard there was a problem. What happened?', 'We found …'], ['What did you do first?', 'First, we …'], ['And then?', 'Then I …'],
       ['Did you use the product?', "No, we didn't."], ['Good work. Did you write a report?', 'Yes, I did. / Not yet.'],
     ],
-    vueltas: ['Le cuentas a Grace el caso, con los verbos a la vista.', 'Cuentas otro caso con cuatro dibujos en orden.', 'Cuentas un problema real que hayas resuelto, sin datos de la empresa.'],
+    vueltas: ['Le cuentas a Grace el caso, con los verbos a la vista.', 'Cuentas otro caso en cuatro pasos, en orden.', 'Cuentas un problema real que hayas resuelto, sin datos de la empresa.'],
     otra: {
       escena: 'Un farmacéutico cuenta su mañana.',
       dialogo: [['Pat', 'The fridge stopped at six.'], ['Lyn', 'What did you do?'], ['Pat', 'I moved the vials to the other fridge. Then I called the technician.'], ['Lyn', 'Did you write the temperature?'], ['Pat', 'Yes, I did.']],

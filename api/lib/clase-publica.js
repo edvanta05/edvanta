@@ -72,6 +72,8 @@ export function apoyoDeClase(blocks = []) {
       partes.push({ tipo: 'encabezado', titulo: d.text });
     } else if (b.type === 'texto' && d.html) {
       partes.push({ tipo: 'texto', html: sanitizeRichText(d.html) });
+    } else if (b.type === 'imagen' && /^\/img\/[a-z0-9/_-]+\.webp$/.test(d.url || '')) {
+      partes.push({ tipo: 'texto', html: `<figure><img src="${d.url}" alt="${esc(d.alt)}" loading="lazy"></figure>` });
     } else if (b.type === 'documento' && d.bloques?.length) {
       // Bloques del editor universal (Studio): diagramas, matrices, ecuaciones…
       partes.push({ tipo: 'documento', html: htmlDeBloquesDeStudio(d) });

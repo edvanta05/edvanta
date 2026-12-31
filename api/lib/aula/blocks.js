@@ -18,6 +18,9 @@ import { ErrorDeDocumento, leerDocumento, problemasDeDocumento } from '../estudi
 import { limpiarHtml } from './studio/limpieza.js';
 import { archivosDeExperiencia, ErrorDeExperiencia, leerExperiencia } from '../experiencia.js';
 
+/** Ilustraciones que viven en el sitio (public/img). */
+const ILUSTRACION_DEL_SITIO = /^\/img\/[a-z0-9/_-]+\.webp$/;
+
 const IMAGE_EXT = ['png', 'jpg', 'jpeg', 'webp', 'gif'];
 const VIDEO_EXT = Object.keys(FILE_TYPES).filter((e) => FILE_TYPES[e].kind === 'video');
 const AUDIO_EXT = Object.keys(FILE_TYPES).filter((e) => FILE_TYPES[e].kind === 'audio');
@@ -154,15 +157,17 @@ const READERS = {
     if (!decorative && !alt) {
       throw badRequest('Describe la imagen (texto alternativo) o márcala como decorativa.', { field: 'alt' });
     }
+    // Una ilustración del propio sitio (/img/…) no pasa por el almacén de archivos.
+    const propia = !d.fileId && ILUSTRACION_DEL_SITIO.test(d.url || '');
     return {
       data: {
-        fileId: Number(d.fileId),
+        ...(propia ? { url: d.url } : { fileId: Number(d.fileId) }),
         alt: alt || '',
         decorative,
         caption: text(d.caption, 'caption', 'La leyenda', 300) || '',
         size: oneOf(d.size ?? 'normal', 'size', 'El tamaño', ['normal', 'ancho']),
       },
-      files: [fileRef(d.fileId, 'fileId', 'La imagen', IMAGE_EXT)],
+      files: propia ? [] : [fileRef(d.fileId, 'fileId', 'La imagen', IMAGE_EXT)],
     };
   },
 
