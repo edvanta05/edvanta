@@ -12,7 +12,7 @@
  *  en Coolify). Sin la variable, el webhook responde 503 y no guarda nada.
  *
  *  Configurar en Hotmart: Herramientas → Webhook (API y notificaciones)
- *  → URL https://edvanta.co/api/hotmart/webhook, versión 2.0.0, eventos
+ *  → URL https://api.edvanta.co/api/hotmart/webhook, versión 2.0.0, eventos
  *  de compra y «Abandono de carrito».
  * ============================================================
  */

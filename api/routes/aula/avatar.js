@@ -10,7 +10,7 @@
 import express from 'express';
 import { badRequest, id as idField, int, route, str, tooMany } from '../../lib/aula/http.js';
 import { courseForParticipant } from '../../lib/aula/learning.js';
-import { avatarDelCurso, avatarPublico, esParaPacientes } from '../../lib/aula/avatares.js';
+import { avatarDelCurso, avatarPublico, esDeIngles, esParaPacientes } from '../../lib/aula/avatares.js';
 import { materialDelCurso, responderBuscando, sugerencias } from '../../lib/aula/avatar-contenido.js';
 import { conversar } from '../../lib/aula/avatar-ia.js';
 import { clienteIa } from '../../lib/cv-ia.js';
@@ -39,6 +39,7 @@ export function avatarRouter({ clienteDeIa = clienteIa } = {}) {
       avatar: avatarDelCurso({ slug: data.courseSlug, courseId }),
       material: materialDelCurso(data),
       paraPacientes: esParaPacientes(data.courseSlug),
+      deIngles: esDeIngles(data.courseSlug),
       // El material de una empresa es suyo: no sale hacia la IA.
       conIa: data.snapshot.course.kind === 'edvanta',
     };
@@ -51,6 +52,7 @@ export function avatarRouter({ clienteDeIa = clienteIa } = {}) {
       avatar: avatarPublico(c.avatar, c.curso),
       modo: c.conIa && clienteDeIa() ? 'ia' : 'busqueda',
       paraPacientes: c.paraPacientes,
+      deIngles: c.deIngles,
       sugerencias: sugerencias(c.material, claseId),
     });
   }));

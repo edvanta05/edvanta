@@ -185,3 +185,28 @@ describe('diseño de los correos (rediseño de dic-2026)', () => {
     }
   });
 });
+
+describe('la baja se respeta en los correos automáticos', () => {
+  const datos = { nombre: 'Laura', curso: 'Curso', cursoUrl: 'https://edvanta.co/aula/x', pagarUrl: 'https://edvanta.co/aula/x/certificado', certificadoUrl: 'https://edvanta.co/aula/x/certificado', siteUrl: 'https://edvanta.co', bajaUrl: 'https://api.edvanta.co/api/correos/baja?i=1&t=x' };
+  const VENTA = ['certificado-por-vencer', 'recordatorio-curso', 'reactivacion-curso', 'curso-completado', 'pago-pendiente'];
+
+  it('los que invitan a pagar o a volver llevan enlace de baja; la inscripción y el certificado no', () => {
+    for (const p of VENTA) {
+      const m = armarCorreo(p, datos);
+      expect(m.html, p).toContain('Dejar de recibir estos correos');
+      expect(m.html, p).not.toContain('pediste novedades');
+      expect(m.headers['List-Unsubscribe'], p).toContain('/api/correos/baja');
+    }
+    for (const p of ['inscripcion-curso', 'certificado-emitido', 'certificado-pagado']) expect(armarCorreo(p, datos).html, p).not.toContain('Dejar de recibir estos correos');
+  });
+
+  it('no salen a quien se dio de baja; los de su curso sí', async () => {
+    const enviados = [];
+    const db = { query: async (sql) => ({ rows: /INSERT INTO embudo_correos/.test(sql) ? [{ id: 1 }] : /FROM correos_bajas/.test(sql) ? [{}] : [] }) };
+    const mailer = { send: async (m) => { enviados.push(m.subject); return true; } };
+    const aula = {};
+    for (const plantilla of VENTA) expect(await enviarCorreoEmbudo(db, mailer, { correo: 'baja@x.co', plantilla, datos: { ...datos, aula } }), plantilla).toBe(false);
+    expect(enviados).toHaveLength(0);
+    expect(await enviarCorreoEmbudo(db, mailer, { correo: 'baja@x.co', plantilla: 'certificado-pagado', datos: { ...datos, aula } })).toBe(true);
+  });
+});

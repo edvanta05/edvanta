@@ -19,6 +19,7 @@ const AdminEdvantaContent = lazy(() => import('./pages/AdminEdvantaContent'));
 const AdminDesign = lazy(() => import('./pages/AdminDesign'));
 const AdminAuditoriaDiseno = lazy(() => import('./pages/AdminAuditoriaDiseno'));
 const GuiaVenta = lazy(() => import('./pages/GuiaVenta'));
+const ColeccionLanding = lazy(() => import('./pages/ColeccionLanding'));
 const EbooksTienda = lazy(() => import('./pages/ebooks/EbooksTienda'));
 const EbookVenta = lazy(() => import('./pages/ebooks/EbookVenta'));
 const EncuestaArea = lazy(() => import('./pages/EncuestaArea'));
@@ -169,6 +170,7 @@ function RouteFallback() {
 import { AuthProvider } from './context/AuthContext';
 import { ProfessionalProvider } from './context/ProfessionalContext';
 import CartToast     from './components/CartToast';
+import { esLandingDeAnuncio } from './config/anuncios';
 import PaymentStatus from './components/PaymentStatus';
 import PosicionAlNavegar from './components/PosicionAlNavegar';
 import { avisarRutaLista } from './lib/precargaDeFichas';
@@ -202,6 +204,8 @@ function StoreGlobals() {
   if (['/aula', '/campus', '/studio'].some((b) => pathname === b || pathname.startsWith(`${b}/`)) || pathname === '/br' || pathname.startsWith('/br/')) return null;
   // El carrito es una página (/carrito) y muestra sus propios resultados.
   if (pathname === '/carrito' || pathname.startsWith('/carrito/')) return null;
+  // La landing de anuncios vende en Hotmart: el carrito sobra y distrae.
+  if (esLandingDeAnuncio(pathname)) return null;
   return (
     <>
       <CartToast />
@@ -438,6 +442,8 @@ export default function App() {
             dentro del sitio. */}
         <Route path="/curso/:id" element={<FichaDeCurso modo="propio" />} />
         <Route path="/guia/:slug" element={<GuiaVenta />} />
+        {/* Landing de TikTok Ads para la colección de tiroides. */}
+        <Route path="/coleccion" element={<ColeccionLanding />} />
         {/* Biblioteca Edvanta en ebooks: tienda y página de cada ebook (Mercado Pago) */}
         <Route path="/ebooks" element={<EbooksTienda />} />
         <Route path="/ebooks/:slug" element={<EbookVenta />} />

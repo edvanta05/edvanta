@@ -107,7 +107,7 @@ Las variables se ponen en Coolify y están declaradas en `docker-compose.yaml`.
 
 ## 6. Baja de un clic
 
-- Cada correo lleva su propio enlace firmado, `https://edvanta.co/api/correos/baja?i=<envío>&t=<firma>`. Identifica el envío con un número; el correo de la persona no aparece en el enlace.
+- Cada correo lleva su propio enlace firmado, `https://api.edvanta.co/api/correos/baja?i=<envío>&t=<firma>`. Identifica el envío con un número; el correo de la persona no aparece en el enlace.
 - Al abrir el enlace, la página pregunta si quiere dejar de recibir los correos. La baja solo se hace al pulsar el botón, para que los antivirus que abren enlaces no den de baja a nadie.
 - Gmail y Apple Mail muestran su propio botón «Cancelar suscripción», que da de baja directamente. Funciona con los encabezados `List-Unsubscribe` y `List-Unsubscribe-Post` (RFC 8058).
 - La baja queda en la tabla `correos_bajas` y apaga `acepta_novedades` en `solicitudes` y `comunidad_inscripciones`.

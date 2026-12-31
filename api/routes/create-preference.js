@@ -69,7 +69,7 @@ export async function createPreferenceRoute(req, res) {
   const siteUrl = process.env.SITE_URL || 'https://edvanta.co';
   // En la arquitectura actual, nginx publica /api/* en el mismo dominio.
   // Si API_URL no está definido, usamos SITE_URL para que el webhook apunte a:
-  // https://edvanta.co/api/mp-webhook
+  // https://api.edvanta.co/api/mp-webhook
   const apiUrl = process.env.API_URL || siteUrl;
   // El correo que la persona escribió en /carrito/pago: ahí llega la descarga.
   const pagador = pagadorMP({ email: req.body?.payer?.email || req.body?.email, nombre: req.body?.payer?.name });

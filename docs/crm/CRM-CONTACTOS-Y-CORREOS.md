@@ -203,7 +203,7 @@ Los correos de sus cursos, pagos y certificados siguen llegando: no son comercia
 ### 10.1 Configuración (una vez)
 
 1. En Resend: **Webhooks → Add endpoint**.
-   - URL: `https://edvanta.co/api/correos/eventos`.
+   - URL: `https://api.edvanta.co/api/correos/eventos`.
    - Eventos: todos los `email.*` (sent, delivered, delivery_delayed, opened, clicked, bounced, complained, failed, suppressed).
 2. Copiar el **Signing secret** (`whsec_…`) y pegarlo en el servidor sin escribirlo en ningún archivo:
    `echo -n 'whsec_…' | ssh edvanta set RESEND_WEBHOOK_SECRET`, y luego `ssh edvanta deploy`.

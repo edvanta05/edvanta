@@ -780,6 +780,10 @@ export function armarCorreo(plantilla, datos) {
   if (!fn) throw new Error(`No existe la plantilla ${plantilla}`);
   const siteUrl = String(datos.siteUrl || 'https://edvanta.co').replace(/\/+$/, '');
   const { asunto, ...carta } = fn({ ...datos, siteUrl });
+  if (COMERCIALES[plantilla]) {
+    carta.marketing = true;
+    carta.motivo = carta.motivo || COMERCIALES[plantilla];
+  }
   const cursoUrl = datos.cursoUrl || String(datos.pagarUrl || datos.certificadoUrl || '').replace(/\/certificado$/, '');
   const tutora = CON_TUTORA.has(plantilla) ? tutoraParaCorreo(cursoUrl) : null;
   if (tutora) carta.tutora = { ...tutora, curso: datos.curso, url: `${cursoUrl}?tutora=1` };
@@ -793,6 +797,21 @@ export function armarCorreo(plantilla, datos) {
   }
   return correo;
 }
+
+/**
+ * Correos automáticos que invitan a seguir o a pagar. Nadie los pidió, así
+ * que llevan enlace de baja y no salen a quien ya se dio de baja (Ley 1581
+ * de 2012). El texto dice por qué le llegan. La inscripción, el pago y el
+ * certificado no están aquí: responden a algo que la persona hizo.
+ */
+const COMERCIALES = {
+  'certificado-por-vencer': 'Recibes este correo porque te inscribiste en un curso de Edvanta.',
+  'recordatorio-curso': 'Recibes este correo porque te inscribiste en un curso de Edvanta.',
+  'reactivacion-curso': 'Recibes este correo porque te inscribiste en un curso de Edvanta.',
+  'curso-completado': 'Recibes este correo porque terminaste un curso de Edvanta.',
+  'pago-pendiente': 'Recibes este correo porque empezaste el pago de un certificado en Edvanta.',
+};
+const respetaLaBaja = (plantilla) => Boolean(COMERCIALES[plantilla]) || ['novedades', 'clase-semana', 'opinion-curso'].includes(plantilla);
 
 /** Los correos de un curso que presentan a su tutora virtual (avatares.js). */
 const CON_TUTORA = new Set([
@@ -839,6 +858,11 @@ export async function enviarCorreoEmbudo(db, mailer, { correo, plantilla, clave 
       [correo, plantilla, String(clave)],
     );
     if (!rows.length) return false;
+    // La fila queda anotada como no enviada: así no se vuelve a intentar.
+    if (respetaLaBaja(plantilla)) {
+      const { rows: bajas } = await db.query('SELECT 1 FROM correos_bajas WHERE correo = lower($1)', [correo]);
+      if (bajas.length) return false;
+    }
     const siteUrl = String(datos.siteUrl || 'https://edvanta.co').replace(/\/+$/, '');
     const secreto = secretoDeBajas();
     const completos = await completarDatos(db, { correo, plantilla, clave, datos, siteUrl, now });

@@ -2,12 +2,14 @@ import { describe, expect, it } from 'vitest';
 import { existsSync } from 'node:fs';
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
+import { AuthProvider } from '../context/AuthContext';
 import { CartProvider } from '../context/CartContext';
 import { buscarGuias, COLECCION_TIROIDES, GUIA_GRATIS, PUBLICOS_DE_GUIAS } from '../data/edvanta/landingGuias';
 import { guiaPorSlug } from '../data/guiasVenta';
 import Guias from '../pages/edvanta/Guias';
 
-const abrir = (ruta) => render(<MemoryRouter initialEntries={[ruta]}><CartProvider><Guias /></CartProvider></MemoryRouter>);
+const abrir = (ruta) => render(<MemoryRouter initialEntries={[ruta]}><AuthProvider><CartProvider><Guias /></CartProvider></AuthProvider></MemoryRouter>);
+Element.prototype.scrollIntoView = () => {}; // jsdom no lo trae
 const { pacientes, profesionales } = PUBLICOS_DE_GUIAS;
 
 describe('/guias: guías y kits', () => {
