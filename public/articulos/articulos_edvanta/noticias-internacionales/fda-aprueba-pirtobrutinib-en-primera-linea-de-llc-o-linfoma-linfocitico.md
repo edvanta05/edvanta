@@ -25,7 +25,7 @@ Participaron 282 adultos: 141 recibieron pirtobrutinib y 141, bendamustina más 
 
 El cociente de riesgos fue 0,20 (IC 95 %: 0,11-0,37). Hubo 3 muertes con pirtobrutinib y 10 en el grupo de comparación, pero la FDA consideró inmaduro ese dato [1]. También hay que leerlo con cuidado porque más de la mitad de los pacientes que progresaron con quimioinmunoterapia pasó después a pirtobrutinib [4].
 
-Queda una pregunta abierta: el ensayo no lo comparó con otro inhibidor de BTK, que hoy también se usa en primera línea.
+Este ensayo no lo comparó con otro inhibidor de BTK, que hoy también se usa en primera línea.
 
 ## ¿Qué debe vigilar el químico farmacéutico?
 
@@ -35,7 +35,7 @@ La dosis de la etiqueta es de 200 mg una vez al día. La FDA informó reacciones
 - **Interacciones que la bajan.** Evitar inductores fuertes o moderados de CYP3A. La rifampicina redujo la exposición 71 %.
 - **Efecto sobre otros medicamentos.** Inhibe la glicoproteína P, CYP2C8 y BCRP. Revisa los de margen estrecho, como la digoxina.
 - **Sangrado.** Valora el riesgo si el paciente usa anticoagulantes o antiagregantes, y cuando se programa una cirugía.
-- **Controles.** Hemograma, signos de infección, ritmo cardíaco y función hepática.
+- **Controles.** Hemograma, signos de infección, ritmo cardíaco y función hepática. También segundos tumores, sobre todo de piel: aconseja protección solar.
 - **Embarazo.** Puede causar daño fetal; se requiere anticoncepción eficaz.
 
 ## ¿Qué significa para Colombia?

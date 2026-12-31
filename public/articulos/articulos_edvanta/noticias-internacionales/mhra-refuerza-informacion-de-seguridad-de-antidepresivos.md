@@ -23,9 +23,9 @@ El término PSSD se agregará a citalopram, escitalopram, duloxetina, fluvoxamin
 
 ## ¿El riesgo de ideas suicidas es igual a toda edad?
 
-No. Un análisis de la FDA reunió 372 ensayos con cerca de 100.000 adultos. Comparado con placebo, el resultado cambió con la edad [4]:
+No. Un análisis de la FDA reunió 372 ensayos con cerca de 100.000 adultos. Comparado con placebo, el resultado cambió con la edad en quienes los tomaban por un trastorno psiquiátrico [4]:
 
-- **Menores de 25 años:** posible aumento, sin certeza estadística.
+- **Menores de 25 años:** más comportamiento suicida (intentos o preparativos). Al sumar también las ideas suicidas, el aumento no fue concluyente. El riesgo se acerca al que se ve en niños y adolescentes.
 - **De 25 a 64 años:** sin aumento, y con posible reducción de las ideas suicidas.
 - **Desde los 65 años:** menor riesgo.
 

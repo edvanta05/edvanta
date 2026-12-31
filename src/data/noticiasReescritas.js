@@ -657,8 +657,8 @@ export const NOTICIAS_REESCRITAS = {
     updated: '2026-12-31',
     readingTime: '4 min',
     seoTitle: 'Clopidogrel líquido: retiro por dosis incompleta',
-    seoDescription: 'La MHRA retiró las soluciones orales de clopidogrel de Xeal Pharma porque tenían el 76 % de la dosis rotulada. Por qué no hay que suspenderlo solo.',
-    description: 'La MHRA retiró las soluciones orales de clopidogrel de Xeal Pharma porque tenían el 76 % de la dosis rotulada. Por qué no hay que suspenderlo solo.',
+    seoDescription: 'La MHRA retiró los líquidos orales de clopidogrel de Xeal Pharma porque tenían el 76 % de la dosis rotulada. Por qué no hay que suspenderlo solo.',
+    description: 'La MHRA retiró los líquidos orales de clopidogrel de Xeal Pharma porque tenían el 76 % de la dosis rotulada. Por qué no hay que suspenderlo solo.',
     autor: 'Equipo editorial de Edvanta'
   },
   'mhra-retira-lotes-de-movicol-plain-por-cantidades-incorrectas-de-activos': {

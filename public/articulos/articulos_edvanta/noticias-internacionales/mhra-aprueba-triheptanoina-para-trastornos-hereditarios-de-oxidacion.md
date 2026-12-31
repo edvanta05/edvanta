@@ -22,7 +22,7 @@ El estudio más citado revisó las historias de 20 pacientes antes y después de
 | Episodios de hipoglucemia | 0,92 | 0,04 |
 | Número de hospitalizaciones | 1,94 | 1,26 (diferencia no concluyente) |
 
-Son datos alentadores con límites claros: pocas personas, sin grupo de comparación y con mirada hacia atrás. Por eso la autorización es condicional.
+Son datos alentadores con límites claros: pocas personas, sin grupo de comparación y con mirada hacia atrás. Una revisión de 2025 menciona además un ensayo doble ciego frente a aceite MCT, con un efecto favorable en el corazón [3].
 
 El dolor de estómago, la diarrea y el vómito pueden afectar a más de una de cada diez personas [1].
 

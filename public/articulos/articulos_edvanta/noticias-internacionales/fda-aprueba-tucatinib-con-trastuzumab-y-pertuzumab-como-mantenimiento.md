@@ -17,7 +17,7 @@ El ensayo HER2CLIMB-05 incluyó 654 pacientes que no habían progresado después
 
 Son 8,6 meses más de mediana. El beneficio se midió en tiempo sin progresión. No equivale a una mejora demostrada de la supervivencia. Distinguir esos dos desenlaces es una destreza básica de la [formación en terapias dirigidas para químicos farmacéuticos](/curso-de-terapias-dirigidas-en-oncologia).
 
-En la publicación del ensayo, el 12,4 % tenía metástasis cerebrales al entrar. La diarrea fue el efecto más frecuente con tucatinib (72,7 %), y el 13,5 % suspendió el medicamento por eventos adversos [3].
+En la publicación del ensayo, el 12,4 % tenía metástasis cerebrales al entrar. La diarrea fue el efecto más frecuente con tucatinib (72,7 %), y el 13,5 % suspendió el medicamento por eventos adversos [3]. La etiqueta advierte que la diarrea puede ser grave, con deshidratación, daño renal e incluso muerte [4].
 
 ## ¿Por qué el hígado es el punto crítico?
 

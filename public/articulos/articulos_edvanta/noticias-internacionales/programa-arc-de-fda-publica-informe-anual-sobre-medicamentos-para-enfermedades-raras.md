@@ -14,7 +14,7 @@ El programa ARC (*Accelerating Rare disease Cures*) coordina el trabajo de la FD
 | Reuniones externas con pacientes | 10 sobre desarrollo centrado en el paciente y 11 sesiones de escucha |
 | START | Siete programas de desarrollo con comunicación más frecuente con la FDA |
 | RDEA | Apoyo para crear medidas de eficacia. Segundo taller el 18 de mayo de 2026 |
-| Grupo de enfermedades raras FDA, EMA y Canadá | 12 reuniones en el periodo y 83 desde 2016 |
+| Grupo de enfermedades raras FDA, EMA y Canadá | 12 temas discutidos en el periodo y 83 reuniones desde 2016 |
 
 Las enfermedades raras afectan, según el informe, a entre 25 y 30 millones de personas en Estados Unidos. Allá se considera rara la que tienen menos de 200.000 habitantes [1].
 

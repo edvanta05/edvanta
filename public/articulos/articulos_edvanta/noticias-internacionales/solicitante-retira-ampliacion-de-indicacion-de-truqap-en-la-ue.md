@@ -1,4 +1,4 @@
-AstraZeneca retiró el 16 de septiembre de 2026 la solicitud para usar Truqap (capivasertib) en la Unión Europea contra el cáncer de próstata metastásico con deficiencia de PTEN. La EMA iba en camino de rechazarla: consideró que los beneficios no superaban los riesgos. **Su uso en cáncer de mama sigue igual** [1].
+AstraZeneca retiró el 16 de septiembre de 2026 la solicitud para usar Truqap (capivasertib) en la Unión Europea contra el cáncer de próstata metastásico recién diagnosticado, sensible a hormonas y con deficiencia de PTEN. La EMA iba en camino de rechazarla: consideró que los beneficios no superaban los riesgos. **Su uso en cáncer de mama sigue igual** [1].
 
 > **En resumen**
 > - El medicamento retrasó la progresión, pero la mejoría fue pequeña.

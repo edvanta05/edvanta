@@ -31,7 +31,7 @@ El 4 de diciembre se publicaron los resultados informados por los propios pacien
 
 - **Anemia.** La de grado 3 o mayor afectó al 51 % de los tratados con la combinación [2]. La etiqueta pide hemograma mensual [4].
 - **Síndrome mielodisplásico o leucemia aguda.** Ocurrió en cerca del 1 % de los pacientes tratados con talazoparib en los estudios. Una citopenia que no se recupera obliga a estudiarla [4].
-- **Glicoproteína P.** Itraconazol, amiodarona, carvedilol, claritromicina y verapamilo aumentan la exposición [4]. Dos de ellos son frecuentes en pacientes con enfermedad cardíaca.
+- **Glicoproteína P.** Itraconazol, amiodarona, carvedilol, claritromicina y verapamilo aumentan la exposición al talazoparib solo. Con enzalutamida no se ha estudiado: hay que vigilar más los efectos adversos y ajustar la dosis si aparecen [4]. Varios de ellos son frecuentes en pacientes con enfermedad cardíaca.
 - **Función renal.** La dosis se reduce si está disminuida [4].
 - **Concentración de la cápsula.** La dosis de esta combinación es de 0,5 mg al día, distinta de la que se usa en cáncer de mama. Es un punto de confusión al prescribir y dispensar [4].
 - **Anticoncepción.** Los hombres con pareja que pueda quedar en embarazo deben usarla durante el tratamiento y cuatro meses después [4].

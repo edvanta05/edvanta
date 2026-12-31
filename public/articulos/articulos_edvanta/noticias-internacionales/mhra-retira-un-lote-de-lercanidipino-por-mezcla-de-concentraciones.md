@@ -25,6 +25,7 @@ Si alguien toma lercanidipino comprado en el Reino Unido:
 - Que mire el blíster, no solo la caja.
 - Si dice 10 mg, puede seguir como se lo indicaron.
 - Si dice 20 mg y su fórmula es de 10, no debe tomarlo y debe llamar a la farmacia.
+- Si ya tomó la de 20 mg y tiene mareo, dolor de cabeza, enrojecimiento o palpitaciones, debe pedir atención médica de inmediato [1].
 - Con desmayo, dolor en el pecho o confusión, debe ir a urgencias.
 
 ## ¿Y en Colombia?

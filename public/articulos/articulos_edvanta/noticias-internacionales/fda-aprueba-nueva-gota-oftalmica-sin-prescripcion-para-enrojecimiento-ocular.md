@@ -29,7 +29,7 @@ Detrás de un ojo rojo puede haber una conjuntivitis leve, pero también uveíti
 | Señal | Qué hacer |
 |---|---|
 | Herida penetrante, halos alrededor de las luces, náuseas, dolor de cabeza con visión borrosa | Urgencias |
-| Dolor, cambios en la visión, mucha sensibilidad a la luz | Consulta pronta |
+| Dolor, cambios en la visión, mucha sensibilidad a la luz | Consulta pronta; si duele y además ves mal, de inmediato |
 | Secreción amarilla o verdosa, posible cuerpo extraño | Consulta médica |
 | Toma anticoagulantes, o el enrojecimiento pasa de uno o dos días | Consulta médica |
 

@@ -2,7 +2,7 @@ La Estrategia 2030 de la MHRA es el plan con el que el regulador británico quie
 
 > **En resumen**
 > - Promete asesoría científica en 45 días, en lugar de 90, mediante un servicio de mayor costo.
-> - Quiere revisar en 14 días los ensayos de fase 1 que cumplan los requisitos.
+> - Quiere hacer en 14 días la primera evaluación de los ensayos de fase 1 que cumplan los requisitos.
 > - Prepara un plan de IA para el desarrollo de medicamentos en 2027.
 > - En diciembre de 2026 ya se conocieron los primeros avances.
 
