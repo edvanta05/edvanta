@@ -8,8 +8,8 @@ category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-10-28"
-reading_time: "9 minutos"
+date_modified: "2026-12-31"
+reading_time: "7 minutos"
 image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 image_alt: "Hoja de aloe vera cortada mostrando su gel transparente"
 og_title: "Aloe vera: apoyo digestivo para personas con hipotiroidismo"
@@ -24,198 +24,142 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
 **Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 9 minutos
+**Última actualización:** 31 de diciembre de 2026  
+**Tiempo de lectura:** 7 minutos
 
 ![Hoja de aloe vera cortada mostrando su gel transparente](/images/articulos/como-tomar-levotiroxina-correctamente.webp)
 
 # Aloe vera: apoyo digestivo para personas con hipotiroidismo
 
-El estreñimiento es uno de los síntomas más frecuentes y molestos del hipotiroidismo no controlado. La ralentización del metabolismo afecta también al tránsito intestinal, y muchas personas recurren a preparaciones naturales para aliviarlo. El aloe vera, conocido por sus propiedades digestivas y su capacidad para hidratar el contenido intestinal, puede ser un recurso complementario útil, siempre que se utilice de forma segura y con conocimiento de sus contraindicaciones.
+**No recomendamos tomar aloe vera (sábila) para el estreñimiento ni para la tiroides.** No hay prueba sólida de que el gel funcione, la parte amarilla de la hoja es un laxante irritante y se han descrito casos de hepatitis en personas que lo tomaban [1]. Para el estreñimiento hay opciones mejor estudiadas: ciruelas pasas, kiwi, psilio y algunos laxantes de farmacia [2].
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración médica o farmacéutica. Ninguna preparación casera sustituye la levotiroxina ni ningún otro medicamento prescrito. No suspendas ni modifiques tu medicación sin indicación médica. Consulta a tu médico antes de hacer cambios en tu alimentación.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta. El aloe no sustituye la levotiroxina ni sirve para bajar la dosis.
 
-## Tabla de contenido
+## En resumen
 
-1. [Por qué el hipotiroidismo causa estreñimiento](#por-qué-el-hipotiroidismo-causa-estreñimiento)
-2. [Propiedades digestivas del aloe vera](#propiedades-digestivas-del-aloe-vera)
-3. [Cómo preparar aloe vera de forma segura](#cómo-preparar-aloe-vera-de-forma-segura)
-4. [Dosis y frecuencia recomendada](#dosis-y-frecuencia-recomendada)
-5. [Precauciones y contraindicaciones](#precauciones-y-contraindicaciones)
-6. [Interacción con la levotiroxina](#interacción-con-la-levotiroxina)
-7. [Alternativas complementarias](#alternativas-complementarias)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+- En la **piel**, el gel suele tolerarse bien. **Tomado** es otra historia [1].
+- La hoja tiene dos partes: gel transparente y **látex amarillo**. En la cocina es difícil separarlos del todo.
+- **No lo tomes** en embarazo o lactancia, si tienes una enfermedad del hígado o de los riñones, o si usas digoxina.
+- El estudio que dice que «mejora Hashimoto» tuvo 30 mujeres y muchos límites. Lo explicamos abajo.
+- Si ya lo tomas y tienes la piel amarilla, la orina oscura o mucho cansancio, para y consulta pronto.
 
-## Por qué el hipotiroidismo causa estreñimiento
+## ¿Qué parte de la hoja es el problema?
 
-Las hormonas tiroideas regulan la velocidad de prácticamente todos los procesos metabólicos del organismo, incluyendo la motilidad intestinal. Cuando los niveles de T3 y T4 son insuficientes, el peristaltismo —las contracciones rítmicas que impulsan el contenido a través del intestino— se vuelve más lento [1].
-
-El resultado es un tránsito intestinal prolongado que permite una absorción excesiva de agua desde las heces, volviéndolas duras, secas y difíciles de evacuar. Este estreñimiento puede persistir incluso después de iniciar el tratamiento con levotiroxina si la dosis aún no está optimizada o si existen otros factores contribuyentes.
-
-### Factores que agravan el estreñimiento en hipotiroidismo
-
-- Baja ingesta de agua
-- Dieta pobre en fibra
-- Sedentarismo
-- Consumo insuficiente de magnesio
-- Uso de ciertos medicamentos (antiácidos con aluminio, suplementos de calcio, algunos antidepresivos)
-- Ignorar el reflejo de defecación
-
-El abordaje del estreñimiento debe ser integral: ajuste de la dosis de levotiroxina si es necesario, hidratación, fibra, actividad física y, en algunos casos, preparaciones complementarias como el aloe vera.
-
-## Propiedades digestivas del aloe vera
-
-El gel transparente contenido en el interior de las hojas de aloe vera (Aloe barbadensis miller) está compuesto principalmente por agua (aproximadamente 99%), polisacáridos, enzimas, aminoácidos, vitaminas y minerales [2].
-
-### Compuestos relevantes para la digestión
-
-| Componente | Función |
-|---|---|
-| Acemanano | Polisacárido con propiedades prebióticas e inmunomoduladoras |
-| Enzimas (amilasa, lipasa) | Facilitan la digestión de carbohidratos y grasas |
-| Antraquinonas (en la capa externa) | Efecto laxante estimulante (precaución) |
-| Mucílago | Hidrata y lubrica la mucosa intestinal |
-| Magnesio | Contribuye a la relajación muscular y al peristaltismo |
-
-### Mecanismo de acción sobre el estreñimiento
-
-El aloe vera actúa por dos vías principales:
-
-1. **Hidratación del contenido intestinal:** El mucílago del gel retiene agua en el intestino, ablandando las heces y facilitando su tránsito.
-2. **Efecto prebiótico:** Los polisacáridos del aloe pueden favorecer el crecimiento de bacterias beneficiosas en el colon, lo cual influye positivamente en la regularidad intestinal [3].
-
-Es importante distinguir entre el gel (pulpa transparente) y el látex (capa amarillenta entre la cáscara y el gel). El látex contiene antraquinonas con efecto laxante estimulante que puede causar cólicos, diarrea y dependencia si se usa de forma prolongada. **La preparación segura utiliza solo el gel.**
-
-## Cómo preparar aloe vera de forma segura
-
-### Material necesario
-
-- 1 hoja de aloe vera fresca (de preferencia de una planta madura, mayor a 3 años)
-- Cuchillo afilado
-- Tabla de cortar
-- Recipiente de vidrio con tapa
-- Licuadora
-
-### Paso a paso
-
-1. **Lava bien la hoja** con agua corriente para eliminar polvo e impurezas.
-2. **Corta los bordes espinosos** de la hoja con el cuchillo.
-3. **Corta la hoja en secciones** de aproximadamente 10 cm para facilitar el manejo.
-4. **Retira la cáscara verde:** Coloca cada sección sobre la tabla y, con el cuchillo, separa la cáscara del gel. También puedes filetear la hoja: corta longitudinalmente y raspa el gel con una cuchara.
-5. **Lava el gel** con agua para eliminar restos del látex amarillento (alofna). Este paso es crucial: el látex es irritante y laxante.
-6. **Deja el gel en remojo** en agua limpia durante 10-15 minutos. Cambia el agua una vez.
-7. **Escurre y licúa** el gel con un poco de agua fresca (aproximadamente 1/2 taza de agua por cada taza de gel).
-8. **Conserva en refrigeración** en un frasco de vidrio con tapa. Duración: 5-7 días.
-
-### Preparación para consumo diario
-
-**Ingredientes para un vaso de jugo de aloe:**
-- 2 cucharadas de gel de aloe licuado (30 ml)
-- 1 vaso de agua (250 ml)
-- Jugo de 1/2 limón (opcional, mejora el sabor)
-- 1 cucharadita de miel (opcional)
-
-Mezcla todo y consume en ayunas o entre comidas.
-
-## Dosis y frecuencia recomendada
-
-| Presentación | Dosis sugerida | Frecuencia |
+| Parte | Qué es | Qué se sabe |
 |---|---|---|
-| Gel fresco licuado | 1-2 cucharadas (15-30 ml) | 1 vez al día |
-| Jugo de aloe comercial (sin alofna) | Según etiqueta del producto | Según indicaciones |
-| Cápsulas de aloe (extracto seco) | Solo bajo supervisión profesional | No automedicarse |
+| **Gel** | La pulpa transparente del centro | En estudios, tomarlo hasta 42 días pareció seguro [1] |
+| **Látex** | El líquido amarillo pegado a la cáscara | Puede causar dolor, cólicos y diarrea [1] |
+| **Hoja entera** | Gel, látex y cáscara triturados | El extracto sin purificar está clasificado como posible causa de cáncer en humanos [1] |
 
-No se recomienda el uso continuo por más de 2-3 semanas sin evaluar la respuesta y consultar con un profesional de la salud. El objetivo no es depender del aloe, sino utilizarlo como apoyo temporal mientras se implementan otros cambios en la alimentación y el estilo de vida.
+En 2002, Estados Unidos ordenó sacar el látex de aloe de los laxantes de venta libre porque nadie había aportado datos suficientes de seguridad [1].
 
-## Precauciones y contraindicaciones
+Esos 42 días se estudiaron con productos preparados y controlados. **No valen para la penca del patio.** Por eso no damos una receta para tomarlo: lavarla y remojarla no garantiza que quede sin látex.
 
-### Quiénes NO deben consumir aloe vera sin valoración médica
+## ¿El aloe sirve para el estreñimiento?
 
-- **Mujeres embarazadas o en lactancia:** El aloe puede estimular contracciones uterinas y algunos compuestos pueden pasar a la leche materna.
-- **Personas con enfermedad inflamatoria intestinal activa:** Colitis ulcerosa, enfermedad de Crohn en brote.
-- **Personas con obstrucción intestinal o estenosis.**
-- **Personas con hemorroides activas o fisuras anales:** El efecto laxante puede agravar la irritación.
-- **Personas con diabetes en tratamiento farmacológico:** El aloe puede potenciar el efecto hipoglucemiante de algunos medicamentos.
-- **Personas que toman digoxina o diuréticos:** El aloe puede causar pérdida de potasio, lo cual es peligroso en combinación con estos fármacos [4].
-- **Personas programadas para cirugía:** Suspender al menos 2 semanas antes.
+El látex sí mueve el intestino, pero por irritación. Del gel solo no encontramos un ensayo que lo demuestre en personas con estreñimiento.
 
-### Efectos adversos posibles
+Hay un estudio de 1991 que suele citarse a favor. Treinta y cinco personas tomaron cápsulas con **tres** cosas (celidonia, aloe y psilio) o un placebo, y mejoraron con la mezcla [3]. No permite saber si ayudó el aloe o el psilio, que ya se sabe que sirve.
 
-- Cólicos abdominales (si se consume el látex)
-- Diarrea (dosis excesiva o presencia de alofna)
-- Hipopotasemia (uso prolongado o excesivo)
-- Reacciones alérgicas (poco frecuentes)
+En **colon irritable**, un análisis de tres ensayos con 151 personas encontró una mejoría modesta [4]. El centro del gobierno de Estados Unidos que evalúa estas terapias considera que todavía no hay información fiable suficiente para decir si ayuda [1].
 
-## Interacción con la levotiroxina
+## ¿Y para el hipotiroidismo o Hashimoto?
 
-El gel de aloe vera, consumido en cantidades moderadas y separado de la medicación, no tiene una interacción directa bien documentada con la levotiroxina. Sin embargo, existen dos consideraciones:
+Un solo estudio alimenta casi todo lo que se lee en internet. Treinta mujeres con Hashimoto y TSH alta, sin tratamiento, tomaron jugo de aloe durante nueve meses. La TSH bajó 61 % y los anticuerpos, 56 %. En otras 15 mujeres que no lo tomaron no hubo cambios [5].
 
-1. **Efecto sobre el tránsito intestinal:** Si el aloe acelera significativamente el tránsito, podría reducir el tiempo de contacto de la levotiroxina con la mucosa intestinal y, teóricamente, disminuir su absorción.
-2. **Precaución general:** Como con cualquier preparación que afecte la motilidad intestinal, se recomienda separar el consumo de aloe de la dosis de levotiroxina por al menos 3-4 horas.
+Suena impresionante. Estas son las razones para no salir a comprarlo:
 
-### Horario sugerido
+- **La idea nació de una de las autoras**, que notó el cambio en sus propios exámenes.
+- **Nadie recibió un jugo falso** y el artículo no describe un sorteo para formar los grupos. Eso deja abierta la puerta a otras explicaciones.
+- **Fueron 30 personas** y no encontramos otro estudio que lo repita.
+- **Hasta la cantidad es confusa:** el resumen habla de 50 ml al día y, al final, de 100 ml.
+- **Bajó también la T3**, la hormona más activa. No es claro que eso sea bueno.
 
-| Hora | Actividad |
+En resumen: es una pista que habría que estudiar mejor. No es un tratamiento, y dejar la levotiroxina por un jugo sí puede hacerte daño.
+
+## Los riesgos de tomarlo
+
+- **Hígado.** Hay casos de hepatitis aguda en personas que tomaban extractos de la hoja, desde las 3 semanas de uso [1]. Una mujer de 73 años terminó hospitalizada: usaba cápsulas de aloe **para el estreñimiento** y al principio no lo contó. Al dejarlas, sus exámenes del hígado volvieron a lo normal; los autores la consideraron una causa posible [6].
+- **Diarrea y potasio bajo.** También se han descrito daños en los riñones [7].
+- **Digoxina.** Abusar del látex puede aumentar los efectos adversos de este medicamento del corazón [1].
+- **Diabetes.** Podría bajar un poco el azúcar [1]. Si usas medicamentos para la glucosa, no lo sumes sin avisar.
+- **Embarazo y lactancia.** Tomado, en cualquier forma, puede no ser seguro [1].
+
+### ¿Interfiere con la levotiroxina?
+
+No encontramos un estudio que lo haya medido. Lo que sí es seguro es que una diarrea de varios días puede cambiar lo que absorbes de cualquier tableta. Si te pasó, cuéntalo antes de que te ajusten la dosis.
+
+## Qué sí probar para el estreñimiento
+
+El hipotiroidismo puede causar estreñimiento, pero también el hierro, el calcio, algunos antiácidos y la falta de fibra. Empieza por lo que tiene mejor respaldo:
+
+| Opción | Qué mostró |
 |---|---|
-| 6:30 a. m. | Levotiroxina con agua |
-| 7:30 a. m. | Desayuno |
-| 10:30 a. m. | Jugo de aloe vera (media mañana) |
+| **Kiwi verde, ciruelas pasas o psilio** | Se compararon en 79 personas durante 4 semanas. Los tres aumentaron las deposiciones; el kiwi dio menos molestias [8] |
+| **Jugo de ciruela pasa** | Contra placebo, redujo las heces duras [9] |
+| **Polietilenglicol o sen** | Son los laxantes sin fórmula con mejor evidencia [2]. Pregunta cuál y por cuánto tiempo |
+| **Más fibra y más líquido** | Sube poco a poco, hasta 22 a 34 g de fibra al día según edad y sexo [10] |
 
-Para más información, consulta [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente).
+La guía británica de 2025 sobre alimentación y estreñimiento incluye recomendaciones para el kiwi, las ciruelas pasas y el pan de centeno [11]. El aloe no aparece en el resumen de esas recomendaciones.
 
-## Alternativas complementarias
+Recuerda dejar 4 horas entre la levotiroxina y la fibra concentrada [12]. El paso a paso está en [fibra y estreñimiento con hipotiroidismo](/articulos/fibra-y-estrenimiento-hipotiroidismo).
 
-El aloe vera no es la única preparación natural que puede ayudar con el estreñimiento. Otras estrategias de autocuidado incluyen:
+**Un ejemplo** *(inventado)*: a Gloria su vecina le recomendó sábila en ayunas. En la farmacia revisaron su lista y vieron algo más simple: el estreñimiento empezó el mismo mes que el hierro. Habló con su médica, cambiaron la forma de tomarlo y agregó dos kiwis en las onces.
 
-- **Semillas de chía hidratadas:** Forman un gel que lubrica el intestino. Consulta nuestro artículo [Semillas de lino y chía para la tiroides](/articulos/semillas-de-lino-tiroides).
-- **Ciruelas pasas remojadas:** Ricas en sorbitol y fibra, con efecto laxante suave.
-- **Magnesio alimentario:** Presente en espinacas, almendras, semillas y aguacate. Para profundizar, lee [Magnesio y relajación muscular](/articulos/magnesio-relajacion-muscular-tiroides).
-- **Agua tibia con limón en ayunas:** Estimula el reflejo gastrocólico.
-- **Actividad física regular:** Caminar 20-30 minutos al día estimula el peristaltismo.
+## Cuándo consultar
 
-Si el estreñimiento persiste a pesar de estas medidas, consulta a tu médico. Podría ser necesario ajustar la dosis de levotiroxina o descartar otras causas.
+**Ve a urgencias o llama a la línea 123** si tienes:
+
+- dolor fuerte de barriga con vómito, o no puedes expulsar gases ni heces;
+- piel u ojos amarillos, orina muy oscura o confusión;
+- debilidad intensa, desmayo o latido irregular después de varios días de diarrea.
+
+**Pide cita** si hay sangre en las heces, si bajas de peso sin querer, si llevas más de tres semanas así o si el estreñimiento volvió con cansancio y frío. Puede tocar revisar tu TSH. Lleva la lista de **todo** lo que tomas, incluidas las bebidas naturales.
+
+> **Guía relacionada — Guía digital de pago**  
+> **Maneja los síntomas de la tiroides** explica, síntoma por síntoma, las posibles causas, qué revisar y cuándo consultar.  
+> [Ver qué incluye la guía](https://hotmart.com/es/marketplace/productos/maneja-los-sintomas-de-la-tiroides-de-manera-sencilla/V104730276Y) · [Comprar en Hotmart](https://pay.hotmart.com/V104730276Y)
 
 ## Preguntas frecuentes
 
-### ¿El aloe vera cura el hipotiroidismo?
+### ¿Puedo tomar jugo de aloe comercial?
 
-No. El aloe vera no contiene hormonas tiroideas ni puede restaurar la función de una glándula dañada. Su utilidad se limita al alivio sintomático del estreñimiento asociado al hipotiroidismo, como recurso complementario y temporal.
+Es menos riesgoso que prepararlo en casa si es solo gel y dice cuánta aloína tiene. Una revisión no encontró daño al material genético con bebidas de hasta 10 partes por millón de aloína [1]. Eso no demuestra que sirva. Pregunta antes si tomas medicamentos.
 
-### ¿Puedo tomar aloe vera todos los días?
+### ¿Me lo puedo aplicar en la piel?
 
-No se recomienda el uso diario prolongado sin supervisión. El aloe debe ser una ayuda temporal mientras se implementan cambios sostenibles en la alimentación, hidratación y actividad física.
+Por lo general se tolera bien. A veces da ardor, picazón o brote [1]. No lo pongas en una herida profunda.
 
-### ¿El aloe vera comprado en la tienda es igual de efectivo?
+### ¿El aloe limpia el colon?
 
-Los jugos comerciales de aloe vera pueden ser una alternativa práctica, pero debes verificar que:
-- Estén hechos con gel (pulpa), no con látex.
-- No contengan alofna ni antraquinonas.
-- No tengan azúcares añadidos en exceso.
-- Idealmente, que tengan certificación de pureza.
+No. El colon no necesita limpieza. Los laxantes irritantes provocan diarrea, y eso no es eliminar toxinas.
 
-### ¿Puedo aplicar aloe vera en la piel si tengo hipotiroidismo?
+### Llevo meses tomándolo y me va bien. ¿Lo dejo?
 
-Sí, el uso tópico de aloe vera es generalmente seguro y no interfiere con la levotiroxina. De hecho, la piel seca es otro síntoma frecuente del hipotiroidismo y el aloe puede ayudar a hidratarla.
+Coméntalo en tu próxima cita y pregunta si hace falta revisar el hígado, los riñones y el potasio. Si tienes alguna señal de alarma, suspéndelo y consulta ya.
 
-## Conclusión
+### ¿Sirve para la gastritis o el reflujo?
 
-El aloe vera puede ser un recurso complementario útil para aliviar el estreñimiento asociado al hipotiroidismo, siempre que se prepare correctamente (solo el gel, sin látex), se consuma en cantidades moderadas y se respete la separación horaria de la levotiroxina.
-
-Sin embargo, el aloe no sustituye un abordaje integral: la optimización de la dosis de levotiroxina, una alimentación rica en fibra e hidratación, la actividad física y la atención a otros factores que afectan el tránsito intestinal son las bases del manejo del estreñimiento en personas con hipotiroidismo.
-
-Para seguir aprendiendo sobre alimentación y salud digestiva en el contexto tiroideo, te invitamos a explorar nuestra guía [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo) y la [Guía de Autocuidado para la Tiroides](/guia/curso-autocuidado-de-la-tiroides).
+No hay prueba suficiente. Mira qué sí funciona en [gastritis: síntomas, causas y tratamiento](/articulos/gastritis-sintomas-causas-tratamiento).
 
 ## Artículos relacionados
 
-- [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
-- [Semillas de lino y chía para la tiroides](/articulos/semillas-de-lino-tiroides)
-- [Magnesio y relajación muscular](/articulos/magnesio-relajacion-muscular-tiroides)
-- [Cómo Comer con Hipotiroidismo](/guia/aprende-a-comer-con-hipotiroidismo)
-- [Hipotiroidismo: información completa](/enfermedades/hipotiroidismo)
+- [Estreñimiento e hipotiroidismo: causas y qué registrar](/articulos/estrenimiento-e-hipotiroidismo)
+- [Linaza y chía con hipotiroidismo](/articulos/semillas-de-lino-tiroides)
+- [Cómo evaluar consejos de alimentación para Hashimoto](/articulos/como-evaluar-consejos-de-alimentacion-para-hashimoto)
+- [Alimentos y suplementos que interfieren con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
 
 ## Referencias
 
-1. Ebert EC. The thyroid and the gut. J Clin Gastroenterol. 2010;44(6):402-6. doi: [10.1097/MCG.0b013e3181d6bc3e](https://doi.org/10.1097/MCG.0b013e3181d6bc3e). PMID: [20351569](https://pubmed.ncbi.nlm.nih.gov/20351569/).
-2. Surjushe A, Vasani R, Saple DG. Aloe vera: a short review. Indian J Dermatol. 2008;53(4):163-6. doi: [10.4103/0019-5154.44785](https://doi.org/10.4103/0019-5154.44785). PMID: [19882025](https://pubmed.ncbi.nlm.nih.gov/19882025/).
-3. Foster M, Hunter D, Samman S. Evaluation of the Nutritional and Metabolic Effects of Aloe vera. In: Herbal Medicine: Biomolecular and Clinical Aspects. 2nd. Boca Raton (FL): CRC Press/Taylor & Francis; 2011. PMID: [22593933](https://pubmed.ncbi.nlm.nih.gov/22593933/).
-4. Ulbricht C, Armstrong J, Basch E, Basch S, Bent S, Dacey C, et al. An evidence-based systematic review of Aloe vera by the natural standard research collaboration. J Herb Pharmacother. 2007;7(3-4):279-323. doi: [10.1080/15228940802153339](https://doi.org/10.1080/15228940802153339). PMID: [18928148](https://pubmed.ncbi.nlm.nih.gov/18928148/).
+1. National Center for Complementary and Integrative Health (NCCIH). Aloe vera: usefulness and safety [Internet]. Bethesda (MD): NCCIH; [citado 31 dic 2026]. Disponible en: [nccih.nih.gov](https://www.nccih.nih.gov/health/aloe-vera)
+2. Rao SSC, Brenner DM. Efficacy and Safety of Over-the-Counter Therapies for Chronic Constipation: An Updated Systematic Review. Am J Gastroenterol. 2021;116(6):1156-1181. doi: [10.14309/ajg.0000000000001222](https://doi.org/10.14309/ajg.0000000000001222). PMID: [33767108](https://pubmed.ncbi.nlm.nih.gov/33767108/).
+3. Odes HS, Madar Z. A double-blind trial of a celandin, aloevera and psyllium laxative preparation in adult patients with constipation. Digestion. 1991;49(2):65-71. doi: [10.1159/000200705](https://doi.org/10.1159/000200705). PMID: [1800188](https://pubmed.ncbi.nlm.nih.gov/1800188/).
+4. Hong SW, Chun J, Park S, Lee HJ, Im JP, Kim JS. Aloe vera Is Effective and Safe in Short-term Treatment of Irritable Bowel Syndrome: A Systematic Review and Meta-analysis. J Neurogastroenterol Motil. 2018;24(4):528-535. doi: [10.5056/jnm18077](https://doi.org/10.5056/jnm18077). PMID: [30153721](https://pubmed.ncbi.nlm.nih.gov/30153721/).
+5. Metro D, Cernaro V, Papa M, Benvenga S. Marked improvement of thyroid function and autoimmunity by Aloe barbadensis miller juice in patients with subclinical hypothyroidism. J Clin Transl Endocrinol. 2018;11:18-25. doi: [10.1016/j.jcte.2018.01.003](https://doi.org/10.1016/j.jcte.2018.01.003). PMID: [29527506](https://pubmed.ncbi.nlm.nih.gov/29527506/).
+6. Bottenberg MM, Wall GC, Harvey RL, Habib S. Oral aloe vera-induced hepatitis. Ann Pharmacother. 2007;41(10):1740-3. doi: [10.1345/aph.1K132](https://doi.org/10.1345/aph.1K132). PMID: [17726067](https://pubmed.ncbi.nlm.nih.gov/17726067/).
+7. Guo X, Mei N. Aloe vera: A review of toxicity and adverse clinical effects. J Environ Sci Health C Environ Carcinog Ecotoxicol Rev. 2016;34(2):77-96. doi: [10.1080/10590501.2016.1166826](https://doi.org/10.1080/10590501.2016.1166826). PMID: [26986231](https://pubmed.ncbi.nlm.nih.gov/26986231/).
+8. Chey SW, Chey WD, Jackson K, Eswaran S. Exploratory Comparative Effectiveness Trial of Green Kiwifruit, Psyllium, or Prunes in US Patients With Chronic Constipation. Am J Gastroenterol. 2021;116(6):1304-1312. doi: [10.14309/ajg.0000000000001149](https://doi.org/10.14309/ajg.0000000000001149). PMID: [34074830](https://pubmed.ncbi.nlm.nih.gov/34074830/).
+9. Koyama T, Nagata N, Nishiura K, Miura N, Kawai T, Yamamoto H. Prune Juice Containing Sorbitol, Pectin, and Polyphenol Ameliorates Subjective Complaints and Hard Feces While Normalizing Stool in Chronic Constipation: A Randomized Placebo-Controlled Trial. Am J Gastroenterol. 2022;117(10):1714-1717. doi: [10.14309/ajg.0000000000001931](https://doi.org/10.14309/ajg.0000000000001931). PMID: [35971232](https://pubmed.ncbi.nlm.nih.gov/35971232/).
+10. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Alimentación, dieta y nutrición para el estreñimiento [Internet]. Bethesda (MD): NIDDK; 2018 [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/estrenimiento/alimentacion-dieta-y-nutricion)
+11. Dimidi E, van der Schoot A, Barrett K, Farmer AD, Lomer MC, Scott SM, et al. British Dietetic Association Guidelines for the Dietary Management of Chronic Constipation in Adults. J Hum Nutr Diet. 2025;38(5):e70133. doi: [10.1111/jhn.70133](https://doi.org/10.1111/jhn.70133). PMID: [41081513](https://pubmed.ncbi.nlm.nih.gov/41081513/).
+12. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).

@@ -8,8 +8,8 @@ category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-07"
-date_modified: "2026-12-13"
-reading_time: "12 minutos"
+date_modified: "2026-12-31"
+reading_time: "8 minutos"
 image: "https://edvanta.co/images/articulos/alimentos-suplementos-levotiroxina.webp"
 image_alt: "Levotiroxina separada de café, suplemento de calcio, hierro y alimentos ricos en fibra"
 og_title: "Alimentos y suplementos que interfieren con levotiroxina"
@@ -24,308 +24,175 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
 **Publicación:** 7 de julio de 2026  
-**Última actualización:** 13 de diciembre de 2026  
-**Tiempo de lectura:** 12 minutos
+**Última actualización:** 31 de diciembre de 2026  
+**Tiempo de lectura:** 8 minutos
 
 ![Levotiroxina separada de café, suplemento de calcio, hierro y alimentos ricos en fibra](/images/articulos/alimentos-suplementos-levotiroxina.webp)
 
 # Alimentos y suplementos que pueden interferir con la levotiroxina
 
-Calcio, hierro, café, soya, fibra y algunos productos gastrointestinales pueden reducir o volver más variable la absorción de levotiroxina. Esto no significa que deban eliminarse de la alimentación. La estrategia habitual consiste en **separarlos de la dosis, mantener hábitos estables y controlar la función tiroidea cuando se introducen cambios importantes**.
+**Los que más interfieren con la levotiroxina son el calcio, el hierro, los antiácidos, el café, la soya y la fibra concentrada: reducen lo que el cuerpo absorbe [1].** Casi nunca hay que dejarlos. Se toma la tableta sola con agua, se espera una hora para desayunar y se dejan 4 horas para calcio, hierro y antiácidos [2,3].
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración médica o farmacéutica. No modifiques la dosis ni suspendas tus medicamentos sin indicación profesional.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta. No suspendas un suplemento o un medicamento indicado ni cambies tu dosis de levotiroxina sin hablar con tu equipo de salud.
 
 ## En resumen
 
-- **Toma la levotiroxina solo con agua:** la ficha técnica indica tomarla en ayunas, media hora antes del desayuno [11].
-- **Calcio, hierro, fibra y multivitamínicos:** la ATA aconseja no tomarlos dentro de las 4 horas cercanas a la hormona tiroidea [3]. La ficha técnica de Eutirox pide, como mínimo, tomar la levotiroxina 2 horas antes del hierro, el calcio o los antiácidos con aluminio [11].
-- **Café:** reduce la absorción si se toma junto con la pastilla [5][6]. La ATA aconseja no comer ni beber nada, ni siquiera café negro, durante una hora [3].
-- **Soya, omeprazol y orlistat** también pueden disminuir la absorción; la ficha técnica pide vigilar la función tiroidea [11].
-- **Biotina:** no bloquea la absorción, pero puede alterar los resultados de TSH y T4 [10].
-- **La clave es la constancia:** mismo horario y mismas condiciones todos los días.
+- **Una hora** para el desayuno, el café y el té. **Cuatro horas** para calcio, hierro, magnesio, antiácidos y fibra en polvo [2].
+- El que más se cuela es el **multivitamínico**: suele traer calcio, hierro o magnesio.
+- La **biotina** no bloquea la tableta. Lo que hace es dañar el resultado del examen [4].
+- Un cambio de rutina se ve en la TSH, no al día siguiente. Avisa cuando empieces **y cuando dejes** un producto.
 
-## Tabla de contenido
+## Tabla de consulta rápida
 
-1. [Por qué ocurren las interacciones](#por-qué-ocurren-las-interacciones)
-2. [Calcio](#calcio)
-3. [Hierro](#hierro)
-4. [Café](#café)
-5. [Soya](#soya)
-6. [Fibra](#fibra)
-7. [Magnesio, antiácidos y multivitamínicos](#magnesio-antiácidos-y-multivitamínicos)
-8. [Biotina y pruebas de laboratorio](#biotina-y-pruebas-de-laboratorio)
-9. [Cómo organizar un horario](#cómo-organizar-un-horario)
-10. [Preguntas frecuentes](#preguntas-frecuentes)
+Los tiempos son los de la guía de la Asociación Europea de Tiroides [2], salvo donde se indica otra fuente.
 
-## Por qué ocurren las interacciones
-
-Para producir su efecto, la levotiroxina oral debe desintegrarse o disolverse y atravesar el tracto gastrointestinal hasta absorberse principalmente en el intestino delgado. Diversos productos pueden modificar este proceso mediante unión física, cambios del pH gástrico, adsorción, aceleración del tránsito o alteración de la disolución [1].
-
-La consecuencia puede ser una menor cantidad de medicamento disponible. Si la interferencia es sostenida, la TSH puede aumentar y dar la impresión de que la dosis es insuficiente. Cuando el producto interferente se suspende sin ajustar la levotiroxina, la absorción puede aumentar y aparecer sobreexposición.
-
-### Interacción no significa toxicidad directa
-
-En la mayoría de estos casos, el alimento o suplemento no “daña” la tiroides ni convierte la levotiroxina en una sustancia tóxica. El problema es farmacocinético: modifica cuánto medicamento llega a la circulación.
-
-### La consistencia importa tanto como la separación
-
-Una persona que toma la levotiroxina siempre bajo las mismas condiciones puede tener resultados más estables que otra que alterna entre ayuno, desayuno, café, suplementos y diferentes horarios. Por eso, la recomendación no debe limitarse a una lista de prohibiciones. Debe convertirse en una rutina reproducible.
-
-## Tabla rápida de productos relevantes
-
-| Producto | Tipo de problema | Nivel de atención práctica |
+| Producto | Qué le hace a la levotiroxina | Cuánto separar |
 |---|---|---|
-| Suplementos de calcio | Reducción de absorción por unión o complejación | Alto; separar de la dosis |
-| Suplementos de hierro | Formación de complejos y menor absorción | Alto; evitar administración simultánea |
-| Café | Puede reducir o retrasar absorción | Moderado a alto si se consume junto a la tableta |
-| Soya | Puede reducir absorción en algunos contextos | Relevante si el consumo es cercano o cambia mucho |
-| Fibra concentrada | Puede adsorber o acelerar tránsito | Relevante en suplementos o cambios dietarios marcados |
-| Magnesio y antiácidos | Posible unión o adsorción | Revisar composición y separar |
-| Multivitamínicos | Pueden contener calcio, hierro o magnesio | Revisar etiqueta, no asumir que son neutros |
-| Biotina | Interferencia analítica, no principalmente de absorción | Informar antes de análisis tiroideos |
+| Desayuno | Baja la absorción | 60 minutos; mínimo 30 |
+| Café y té | Baja la absorción | 1 hora |
+| Leche | Baja un poco la absorción | Más de 1 a 2 horas |
+| Soya (bebida, proteína, harina) | Se une a la hormona | 4 horas |
+| Salvado de trigo y fibra concentrada | Se une a la hormona | 4 horas |
+| Proteína de suero en polvo | Baja la absorción; pocos datos | Más de 4 horas |
+| Jugo de toronja, papaya | Efecto pequeño o poco estudiado | 4 horas, por prudencia |
+| Calcio (carbonato, citrato, acetato) | Se une a la hormona | 4 horas o más |
+| Hierro | Se une a la hormona | 4 horas |
+| Antiácidos con aluminio o magnesio, sucralfato | Se unen a la hormona | 4 horas |
+| Resinas para el colesterol o el fósforo | Se unen con fuerza a la hormona | Lo más lejos posible; pregunta |
+| Omeprazol y similares | Bajan la acidez que disuelve la tableta | Avisa y controla la TSH |
+| Orlistat | Puede bajar la absorción [5] | Pregunta antes de empezar o dejarlo |
+| Biotina | No baja la absorción: altera el examen | Suspender al menos 2 días antes del examen, con aval médico [3] |
 
-## Calcio
+## ¿Cuánto baja de verdad?
 
-El calcio es una de las interacciones mejor reconocidas. Puede unirse a la levotiroxina en el tracto gastrointestinal y reducir su absorción. Esto incluye carbonato, citrato, acetato y otras sales, aunque el efecto puede variar según la formulación y las condiciones de uso [2].
+Depende del producto. Estos son los estudios que lo midieron en personas:
 
-Se encuentra en:
+- **Calcio.** En ocho adultos sanos, 500 mg de calcio tomados con la levotiroxina redujeron la absorción entre 20 y 25 %. Pasó igual con carbonato, citrato y acetato [6]. Cambiar de sal no resuelve el problema; separarla, sí.
+- **Hierro.** Catorce pacientes tomaron sulfato ferroso junto con su dosis durante 12 semanas. La TSH promedio pasó de 1,6 a 5,4 y nueve tuvieron más síntomas [7].
+- **Magnesio.** En 15 personas sanas, el aspartato bajó la absorción 12 %. Con el citrato la baja fue de 7 % y pudo deberse al azar [8].
+- **Fibra.** Trece pacientes necesitaban dosis altas mientras comían mucho pan integral, granola o salvado, o tomaban fibra en suplemento. Al reducirla, bajó la TSH o la dosis que necesitaban [9,10]. En cambio, una toma de psilio no mostró un efecto claro en ocho voluntarios [11].
+- **Proteína de soya.** Una mujer la tomaba justo después de la tableta y necesitaba dosis muy altas. Al separarlas, le bastó con menos [12].
 
-- suplementos para salud ósea;
-- calcio prescrito después de tiroidectomía;
-- algunos antiácidos;
-- multivitamínicos;
-- suplementos prenatales;
-- productos combinados con vitamina D.
+Son estudios pequeños y varios se hicieron con una sola dosis en gente sana. Sirven para saber **qué separar**, no para calcular cuánta hormona pierdes tú.
 
-En su guía posoperatoria, la ATA (American Thyroid Association) aconseja no tomar calcio, hierro, fibra ni multivitamínicos dentro de las 4 horas cercanas a la hormona tiroidea [3]. La ficha técnica de Eutirox establece un mínimo: tomar la levotiroxina al menos 2 horas antes de los medicamentos con hierro, sales de calcio o aluminio [11]. Tu médico te dirá qué intervalo seguir.
+## Suplementos: lee la etiqueta, no el nombre
 
-### ¿La leche también cuenta?
+«Cabello, piel y uñas», «prenatal», «energía», «huesos», «mujer 40+». El nombre no dice lo que importa. Busca en la composición estas palabras:
 
-La leche y los alimentos ricos en calcio pueden ser relevantes si se consumen junto con la dosis. El efecto no siempre es idéntico al de un suplemento concentrado, pero la conducta más predecible es tomar la levotiroxina con agua y dejar el desayuno para después del intervalo recomendado.
+- **Calcio, hierro o ferroso, magnesio, aluminio:** van a 4 horas de la levotiroxina.
+- **Picolinato de cromo:** en siete voluntarios bajó la absorción; los autores aconsejan separarlo varias horas [13].
+- **Biotina o vitamina B7:** anótala y dila antes del examen.
+- **Fibra, psilio, inulina, salvado:** lejos de la tableta.
+- **Yodo, kelp o alga:** el exceso puede causar o empeorar problemas de tiroides [14]. Pregunta antes de tomarlo.
+- **Extracto o concentrado de tiroides, T3 o T4:** no lo tomes por tu cuenta. Sería sumar hormona a la que ya te formularon.
 
-### Caso aplicado
+Aquí está la guía completa para [leer la etiqueta de un suplemento](/articulos/leer-etiqueta-suplemento-hashimoto).
 
-Una persona toma levotiroxina a las 7:00 a. m. y, al mismo tiempo, un suplemento de calcio indicado después de la cirugía. Meses después, la TSH sigue elevada. Antes de aumentar la dosis, el profesional revisa la administración y separa el calcio al mediodía. El ejemplo muestra por qué la entrevista farmacéutica es necesaria: el problema puede estar en el horario, no en la cantidad prescrita.
+### ¿Y la vitamina C?
 
-## Hierro
+Hace lo contrario: podría ayudar a absorber. En 31 pacientes con hipotiroidismo y gastritis que no estaban controlados, tomar la tableta con vitamina C disuelta en agua bajó la TSH [15]. Un ensayo más reciente terminó con solo 11 personas [16]. Es una pista interesante, no una receta: si la agregas por tu cuenta, puedes absorber más de la cuenta.
 
-Las sales de hierro pueden formar complejos con la levotiroxina y disminuir su absorción. El riesgo es especialmente importante en:
+### ¿Y la vitamina D, el zinc, el selenio o el colágeno?
 
-- tratamiento de anemia ferropénica;
-- embarazo;
-- suplementos prenatales;
-- multivitamínicos para cabello y uñas;
-- fórmulas que combinan hierro con calcio o magnesio.
+No aparecen en la lista de interferencias de la guía europea [2]. El problema es la compañía: muchas vitaminas D vienen con calcio, y muchos colágenos, con magnesio o biotina.
 
-No debe suspenderse el hierro cuando existe una indicación clínica. La solución suele ser diseñar horarios separados y comprobar la respuesta tiroidea después de iniciar o retirar el suplemento [1,4].
+## Biotina: el engaño está en el laboratorio
 
-### El color o la marca no revelan la interacción
+Muchos equipos de laboratorio usan biotina para medir hormonas. Si tomas dosis altas, sobra en la sangre y el resultado sale falso, más alto o más bajo de lo real [4]. Alguien puede parecer con exceso de hormona sin tenerlo.
 
-Dos productos con nombres comerciales distintos pueden contener la misma sal de hierro. La revisión debe hacerse por principio activo y cantidad, no solo por la marca.
+La etiqueta de una levotiroxina pide suspenderla **al menos 2 días** antes del examen [3], y la Asociación Americana de Tiroides habla de 2 a 3 días [17]. Si te la formularon para una enfermedad, no la dejes sin preguntar. Avisa también en el laboratorio.
 
-### Ejemplo de distribución
+## Un día completo, ya organizado
 
-- Levotiroxina: 6:30 a. m.
-- Desayuno: 7:15 a. m.
-- Hierro: 2:00 p. m., según la prescripción y tolerancia.
+**Un ejemplo** *(inventado)*: Rosa toma levotiroxina, calcio, un multivitamínico con hierro y le gusta el tinto temprano.
 
-Este ejemplo no sustituye una pauta individual, especialmente si el hierro debe tomarse con alimento o existe otro medicamento que también requiere separación.
-
-## Café
-
-El café puede reducir o retrasar la absorción cuando se consume junto con la levotiroxina o muy poco tiempo después. Un estudio difundido por la ATA encontró interferencia con café espresso, y revisiones posteriores han mantenido al café dentro de los productos clínicamente relevantes [5,6].
-
-No es necesario eliminarlo en todos los casos. Es preferible:
-
-1. tomar la levotiroxina con agua;
-2. esperar el intervalo indicado;
-3. consumir café dentro de una rutina estable;
-4. evitar cambios frecuentes entre café inmediato, café tardío y ausencia de café.
-
-### ¿Qué pasa con el café descafeinado?
-
-La evidencia es menos completa. Como la interferencia puede relacionarse con componentes distintos de la cafeína, no debe asumirse que el descafeinado es completamente neutro. La opción más segura es mantener la misma separación.
-
-### Café con leche
-
-Combina dos elementos potencialmente relevantes: café y calcio. Tomarlo al mismo tiempo que la tableta aumenta la incertidumbre sobre la absorción.
-
-## Soya
-
-La soya aparece en bebidas vegetales, tofu, proteína en polvo, fórmulas infantiles y alimentos procesados. La evidencia disponible sugiere que puede reducir la absorción de levotiroxina en ciertas circunstancias, especialmente cuando se consume de forma concomitante [6,7].
-
-No es correcto afirmar que toda persona con hipotiroidismo deba eliminarla. Una alimentación con soya puede ser compatible con el tratamiento si:
-
-- no se toma junto con la levotiroxina;
-- se mantiene un patrón relativamente estable;
-- se controla la TSH después de cambios marcados;
-- se revisan bebidas o batidos que se consumen al despertar.
-
-### Caso aplicado
-
-Una paciente cambia su desayuno habitual por un batido diario de proteína de soya tomado inmediatamente después de la levotiroxina. Semanas después, la TSH aumenta. El cambio no demuestra por sí solo causalidad, pero justifica revisar la proximidad, la adherencia y otros factores antes de ajustar la dosis.
-
-## Fibra
-
-La fibra es beneficiosa para la salud gastrointestinal, metabólica y cardiovascular. El problema no es “comer verduras”, sino consumir fibra concentrada junto con la dosis o cambiar bruscamente a una dieta muy rica en salvado, psyllium o suplementos.
-
-Se ha descrito que dietas enriquecidas con fibra pueden reducir la biodisponibilidad en algunas personas [8]. Los mecanismos propuestos incluyen adsorción y cambios del tránsito intestinal.
-
-### Recomendación razonable
-
-- No eliminar frutas, verduras, legumbres o granos integrales por miedo.
-- Separar suplementos de fibra de la levotiroxina.
-- Informar si se inicia psyllium, salvado concentrado o un plan dietario muy diferente.
-- Controlar TSH si el cambio es sostenido y clínicamente relevante.
-
-## Magnesio, antiácidos y multivitamínicos
-
-Los productos con aluminio, magnesio o combinaciones antiácidas pueden reducir la absorción por adsorción o unión. El sucralfato y las resinas secuestradoras de ácidos biliares también tienen interacciones bien descritas [1,4].
-
-Los multivitamínicos son especialmente fáciles de pasar por alto. Una etiqueta puede incluir:
-
-- hierro;
-- calcio;
-- magnesio;
-- zinc;
-- biotina;
-- fibra añadida.
-
-El hecho de que un producto sea “natural” o de venta libre no significa que sea farmacológicamente irrelevante.
-
-### Zinc y selenio
-
-No cuentan con el mismo grado de evidencia de interferencia directa que calcio o hierro. Sin embargo, muchas fórmulas los combinan con minerales que sí interfieren. Además, dosis altas pueden causar toxicidad. El selenio no debe utilizarse como estrategia universal para reducir anticuerpos, y el zinc en exceso puede provocar déficit de cobre.
-
-### Inhibidores de la bomba de protones
-
-Omeprazol y los demás inhibidores de la bomba de protones pueden reducir la absorción de la levotiroxina, porque aumentan el pH del estómago. La ficha técnica recomienda vigilar la función tiroidea durante el tratamiento conjunto y también al suspenderlos; puede ser necesario aumentar la dosis [11]. No los suspendas por tu cuenta.
-
-### Orlistat
-
-Según las fichas técnicas de Eutirox y de Xenical, tomar orlistat con levotiroxina puede producir hipotiroidismo o un peor control del hipotiroidismo, quizá por menor absorción de la levotiroxina [9][11]. Si empiezas orlistat, avisa a tu médico para controlar la TSH. Lee más en [orlistat para bajar de peso](/articulos/orlistat-para-bajar-de-peso).
-
-## Biotina y pruebas de laboratorio
-
-La biotina se comercializa para cabello, piel y uñas, a veces en dosis muy superiores a la ingesta nutricional habitual. Su principal riesgo tiroideo no es bloquear la absorción de levotiroxina, sino interferir con inmunoensayos que utilizan sistemas biotina-estreptavidina.
-
-Puede producir patrones de laboratorio que simulen hipertiroidismo, por ejemplo TSH falsamente baja y hormonas tiroideas falsamente elevadas, dependiendo del método [10]. También puede afectar otras pruebas, incluidas troponinas y hormonas.
-
-### Qué hacer
-
-- Informa al médico, farmacéutico y laboratorio.
-- Lleva el envase o una fotografía de la etiqueta.
-- No decidas el tiempo de suspensión por tu cuenta: depende de dosis, función renal, prueba y plataforma analítica.
-- Si los resultados no coinciden con los síntomas, menciona el uso de biotina antes de cambiar la levotiroxina.
-
-## Alimentos que suelen generar dudas sin suficiente fundamento
-
-### Crucíferas
-
-Brócoli, coliflor, repollo y similares no suelen representar un problema de absorción de levotiroxina cuando se consumen como parte de una dieta normal y separadas del medicamento. Las recomendaciones extremas de evitarlas carecen de base para la mayoría de las personas.
-
-### Gluten
-
-No todas las personas con hipotiroidismo necesitan una dieta sin gluten. En enfermedad celíaca confirmada, la malabsorción puede influir en los requerimientos de levotiroxina y el tratamiento dietario está indicado. Sin diagnóstico, eliminar gluten puede aumentar costos y restricciones sin beneficio demostrado.
-
-### Yodo
-
-Después de una tiroidectomía total, tomar yodo no reemplaza la levotiroxina. El yodo es materia prima para una glándula funcional; no se convierte por sí solo en hormona cuando la tiroides fue retirada. El exceso puede ser perjudicial en otros trastornos tiroideos.
-
-## Cómo organizar un horario
-
-### Modelo 1: levotiroxina en la mañana
-
-| Hora | Actividad |
+| Hora | Qué hace |
 |---|---|
-| 6:30 a. m. | Levotiroxina con agua |
-| 7:15 a. m. | Desayuno y café |
-| 12:30 p. m. | Calcio, si fue prescrito |
-| 4:00 p. m. | Suplemento de fibra, si corresponde |
-| 8:00 p. m. | Hierro, según indicación |
+| 5:30 a. m. | Levotiroxina con agua |
+| 6:30 a. m. | Desayuno y tinto |
+| 12:30 p. m. | Calcio con el almuerzo |
+| 7:00 p. m. | Multivitamínico con hierro, en la cena |
 
-### Modelo 2: levotiroxina en la noche
+Si prefieres la noche, la tableta va 3 horas o más después de la cena [2] y los minerales se quedan en la mañana o al almuerzo. Este horario es un modelo: el tuyo depende de lo demás que tomes.
 
-| Hora | Actividad |
-|---|---|
-| 7:00 p. m. | Cena |
-| 10:30 p. m. | Levotiroxina con agua |
-| Mañana o mediodía | Calcio, hierro o multivitamínico |
+## Lo que no tienes que quitar
 
-Antes de copiar cualquier modelo, revisa todos los medicamentos. Algunos requieren ayuno, otros se absorben mejor con alimentos y otros interactúan entre sí.
+- **Brócoli, coliflor y repollo.** Comidos en cantidades normales no figuran entre los alimentos que bloquean la levotiroxina [2].
+- **Lácteos, granos, frutas y pan integral.** Después de la hora de espera, caben en tu día.
+- **Soya.** No está prohibida. Que no coincida con la tableta y que no aparezca de golpe todos los días.
+- **Gluten.** Solo se quita si hay celiaquía u otra razón médica. La celiaquía sí puede aumentar la dosis que necesitas [2].
 
-## Lista de verificación para suplementos
+## Si ya lo tomabas todo junto
 
-Antes de iniciar un producto, responde:
+No corras a cambiarlo. Si llevas meses igual y tu TSH está bien, tu dosis pudo ajustarse **contando** con esa pérdida. Al separar de repente, podrías absorber más. Cuéntalo, organiza el nuevo horario con tu médico y pregunta cuándo repetir la TSH.
 
-- ¿Cuál es el ingrediente activo?
-- ¿Qué cantidad aporta por dosis?
-- ¿Contiene calcio, hierro, magnesio o fibra?
-- ¿Incluye biotina?
-- ¿Existe una deficiencia documentada o indicación profesional?
-- ¿En qué horario se tomará?
-- ¿Cuándo se repetirá la TSH si el cambio es relevante?
-- ¿Puede duplicar otro suplemento?
+Lo mismo ocurre al revés: si dejas el calcio, el hierro o el omeprazol, tu cuerpo puede recibir más hormona que antes. Y si la TSH sale rara después de un cambio de comida, la guía europea recomienda repetir el examen antes de subir la dosis; en el embarazo no se espera igual [2].
 
 ## Cuándo consultar
 
-Habla con tu médico o químico farmacéutico si:
+**Llama a la línea 123 o ve a urgencias** si tienes dolor en el pecho, falta de aire o un latido muy rápido o irregular [18].
 
-- Tu TSH cambió sin que se haya modificado tu dosis.
-- Vas a empezar o suspender calcio, hierro, omeprazol, orlistat o un suplemento de fibra o de soya.
-- Tomas biotina y tienes un análisis de tiroides próximo.
-- Notas cansancio, frío o estreñimiento nuevos, o palpitaciones y nerviosismo.
+**Llama el mismo día** a quien te trata si te confirman un embarazo [19].
+
+**Pide cita o habla con tu químico farmacéutico** si:
+
+- vas a empezar o dejar calcio, hierro, omeprazol, orlistat, fibra o proteína en polvo;
+- tu TSH cambió y tu dosis no;
+- tomas un prenatal con hierro y no sabes cómo separarlo;
+- volvieron el cansancio, el frío o el estreñimiento, o aparecieron palpitaciones y temblor.
+
+> **Guía relacionada — Guía digital de pago**  
+> **Levotiroxina sin sorpresas** trae un semáforo para consultar interacciones y un plan de 7 días para ordenar el horario.  
+> [Ver qué incluye la guía](https://hotmart.com/es/marketplace/productos/levotiroxina-sin-sorpresas/X107038343S) · [Comprar en Hotmart](https://pay.hotmart.com/X107038343S)
 
 ## Preguntas frecuentes
 
-### ¿Cuántas horas debo separar el calcio?
+### ¿Qué alimentos están prohibidos con levotiroxina?
 
-La ATA aconseja 4 horas en su guía posoperatoria [3]. La ficha técnica de Eutirox fija un mínimo de 2 horas entre la levotiroxina y el calcio [11]. Sigue el intervalo que te indique tu médico y mantenlo igual todos los días.
+Ninguno. Lo que cuenta es la hora. Toma la tableta con agua, espera 60 minutos y desayuna lo que acostumbras.
 
-### ¿Puedo tomar vitamina D junto con la levotiroxina?
+### ¿Puedo tomar un multivitamínico?
 
-La vitamina D por sí sola no es una interacción clásica. El problema aparece cuando está combinada con calcio o minerales. Revisa la formulación completa.
+Sí, si te lo indicaron o lo necesitas, a 4 horas de la levotiroxina. Revisa si trae biotina.
 
 ### ¿El limón afecta la levotiroxina?
 
-No es una interacción principal documentada. Aun así, la tableta debe tomarse con agua para mantener condiciones predecibles.
+No figura en las listas de interacciones que revisamos. Aun así, la tableta va solo con agua.
 
-### ¿Puedo tomar colágeno?
+### ¿El café descafeinado sí se puede?
 
-El colágeno no se considera una interacción directa principal, pero algunos productos contienen biotina, calcio, magnesio o hierro. Revisa la etiqueta.
+Trátalo como café: espera la hora. Lo explicamos en [levotiroxina y café](/articulos/levotiroxina-y-cafe).
 
-### ¿Qué sucede si siempre la he tomado con desayuno y mi TSH está estable?
+### ¿Es peligroso si un día los junté?
 
-No cambies sin consultar. La estabilidad puede reflejar que la dosis fue ajustada bajo esas condiciones. Cambiar de repente a ayuno podría aumentar la absorción y modificar la TSH.
-
-### ¿Debo tomar selenio para bajar anticuerpos?
-
-La evidencia no permite recomendarlo de forma universal. El beneficio puede variar y el exceso causa toxicidad. La decisión debe considerar dieta, dosis, diagnóstico y supervisión.
-
-## Conclusión
-
-Las interacciones con levotiroxina se manejan mejor con organización que con prohibiciones. Calcio, hierro, café, soya, fibra concentrada y algunos productos gastrointestinales merecen especial atención. La biotina debe reconocerse por su capacidad de alterar pruebas de laboratorio.
-
-Antes de aumentar la dosis ante una TSH elevada, conviene revisar cómo se toma el medicamento, qué suplementos se usan y si hubo cambios de dieta o formulación. Esta revisión puede evitar ajustes innecesarios y mejorar la seguridad.
-
-Si quieres profundizar, la colección [Sana tu Tiroides desde 0](https://go.hotmart.com/C99303085S?dp=1) amplía esta educación terapéutica. Usa también la lista de verificación de este artículo para organizar tus productos antes de la consulta. Encuentra más guías en la [página de Feliz Sin Tiroides](/feliz-sin-tiroides).
+Por una vez, no es una emergencia. No tomes otra tableta para compensar. Vuelve a tu horario al día siguiente.
 
 ## Artículos relacionados
 
-- [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
-- [Vivir sin tiroides después de una tiroidectomía](/articulos/vivir-sin-tiroides)
-- [Todos los artículos](/articulos)
+- [Levotiroxina con hierro o calcio: cómo separarlos](/articulos/levotiroxina-hierro-calcio)
+- [Levotiroxina y antiácidos](/articulos/levotiroxina-y-antiacidos)
+- [Levotiroxina y comidas: horarios y desayunos](/articulos/levotiroxina-con-comida)
+- [Cómo tomar la levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
+- [Orlistat para bajar de peso](/articulos/orlistat-para-bajar-de-peso)
 
-## Fuentes
+## Referencias
 
 1. Liu H, Lu M, Hu J, Fu G, Feng Q, Sun S, et al. Medications and Food Interfering with the Bioavailability of Levothyroxine: A Systematic Review. Ther Clin Risk Manag. 2023;19:503-523. doi: [10.2147/TCRM.S414460](https://doi.org/10.2147/TCRM.S414460). PMID: [37384019](https://pubmed.ncbi.nlm.nih.gov/37384019/).
-2. American Thyroid Association. Effects of calcium supplements on levothyroxine absorption. *Clinical Thyroidology for the Public*, vol. 6, n.º 11. [thyroid.org](https://www.thyroid.org/patient-thyroid-information/ct-for-patients/vol-6-issue-11/vol-6-issue-11-p-4/)
-3. American Thyroid Association. Post Operative Expectations. Consultado el 13 de diciembre de 2026. [thyroid.org](https://www.thyroid.org/post-operative-expectations/)
-4. Liwanpo L, Hershman JM. Conditions and drugs interfering with thyroxine absorption. Best Pract Res Clin Endocrinol Metab. 2009;23(6):781-92. doi: [10.1016/j.beem.2009.06.006](https://doi.org/10.1016/j.beem.2009.06.006). PMID: [19942153](https://pubmed.ncbi.nlm.nih.gov/19942153/).
-5. American Thyroid Association. Coffee interferes with intestinal absorption of levothyroxine. *Clinical Thyroidology for the Public*, vol. 1, n.º 1. [thyroid.org](https://www.thyroid.org/patient-thyroid-information/ct-for-patients/vol-1-issue-1/vol-1-issue-1-p-21/)
-6. Wiesner A, Gajewska D, Paśko P. Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review. Pharmaceuticals (Basel). 2021;14(3). doi: [10.3390/ph14030206](https://doi.org/10.3390/ph14030206). PMID: [33801406](https://pubmed.ncbi.nlm.nih.gov/33801406/).
-7. Bell DS, Ovalle F. Use of soy protein supplement and resultant need for increased dose of levothyroxine. Endocr Pract. 2001;7(3):193-4. doi: [10.4158/EP.7.3.193](https://doi.org/10.4158/EP.7.3.193). PMID: [11421567](https://pubmed.ncbi.nlm.nih.gov/11421567/).
-8. Liel Y, Harman-Boehm I, Shany S. Evidence for a clinically important adverse effect of fiber-enriched diet on the bioavailability of levothyroxine in adult hypothyroid patients. J Clin Endocrinol Metab. 1996;81(2):857-9. doi: [10.1210/jcem.81.2.8636317](https://doi.org/10.1210/jcem.81.2.8636317). PMID: [8636317](https://pubmed.ncbi.nlm.nih.gov/8636317/).
-9. AEMPS (CIMA). Ficha técnica de Xenical 120 mg cápsulas duras, secciones 4.4 y 4.5. Consultada el 13 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/98071003/FT_98071003.html)
-10. Samarasinghe S, Meah F, Singh V, Basit A, Emanuele N, Emanuele MA, et al. BIOTIN INTERFERENCE WITH ROUTINE CLINICAL IMMUNOASSAYS: UNDERSTAND THE CAUSES AND MITIGATE THE RISKS. Endocr Pract. 2017;23(8):989-998. doi: [10.4158/EP171761.RA](https://doi.org/10.4158/EP171761.RA). PMID: [28534685](https://pubmed.ncbi.nlm.nih.gov/28534685/).
-11. AEMPS (CIMA). Ficha técnica de Eutirox 100 microgramos comprimidos, secciones 4.2 y 4.5. Consultada el 13 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+2. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).
+3. Synthroid (levothyroxine sodium) tablets: prescribing information [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc)
+4. Samarasinghe S, Meah F, Singh V, Basit A, Emanuele N, Emanuele MA, et al. BIOTIN INTERFERENCE WITH ROUTINE CLINICAL IMMUNOASSAYS: UNDERSTAND THE CAUSES AND MITIGATE THE RISKS. Endocr Pract. 2017;23(8):989-998. doi: [10.4158/EP171761.RA](https://doi.org/10.4158/EP171761.RA). PMID: [28534685](https://pubmed.ncbi.nlm.nih.gov/28534685/).
+5. Agencia Española de Medicamentos y Productos Sanitarios. Ficha técnica: Eutirox comprimidos (levotiroxina sódica) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/64014/FT_64014.html)
+6. Zamfirescu I, Carlson HE. Absorption of levothyroxine when coadministered with various calcium formulations. Thyroid. 2011;21(5):483-6. doi: [10.1089/thy.2010.0296](https://doi.org/10.1089/thy.2010.0296). PMID: [21595516](https://pubmed.ncbi.nlm.nih.gov/21595516/).
+7. Campbell NR, Hasinoff BB, Stalts H, Rao B, Wong NC. Ferrous sulfate reduces thyroxine efficacy in patients with hypothyroidism. Ann Intern Med. 1992;117(12):1010-3. doi: [10.7326/0003-4819-117-12-1010](https://doi.org/10.7326/0003-4819-117-12-1010). PMID: [1443969](https://pubmed.ncbi.nlm.nih.gov/1443969/).
+8. Attinger MC, von Felten S, Rodrigues CL, Krützfeldt J, Risch L, Bonzon J. Single Center, Open-Label, Randomized Crossover Trial on Drug-Drug Interactions of Levothyroxine/Magnesium-Citrate and Levothyroxine/Magnesium-Aspartate in Healthy Subjects-The ThyroMag Trial. Clin Transl Sci. 2025;18(11):e70409. doi: [10.1111/cts.70409](https://doi.org/10.1111/cts.70409). PMID: [41221788](https://pubmed.ncbi.nlm.nih.gov/41221788/).
+9. Liel Y, Harman-Boehm I, Shany S. Evidence for a clinically important adverse effect of fiber-enriched diet on the bioavailability of levothyroxine in adult hypothyroid patients. J Clin Endocrinol Metab. 1996;81(2):857-9. doi: [10.1210/jcem.81.2.8636317](https://doi.org/10.1210/jcem.81.2.8636317). PMID: [8636317](https://pubmed.ncbi.nlm.nih.gov/8636317/).
+10. Wiesner A, Gajewska D, Paśko P. Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review. Pharmaceuticals (Basel). 2021;14(3). doi: [10.3390/ph14030206](https://doi.org/10.3390/ph14030206). PMID: [33801406](https://pubmed.ncbi.nlm.nih.gov/33801406/).
+11. Chiu AC, Sherman SI. Effects of pharmacological fiber supplements on levothyroxine absorption. Thyroid. 1998;8(8):667-71. doi: [10.1089/thy.1998.8.667](https://doi.org/10.1089/thy.1998.8.667). PMID: [9737361](https://pubmed.ncbi.nlm.nih.gov/9737361/).
+12. Bell DS, Ovalle F. Use of soy protein supplement and resultant need for increased dose of levothyroxine. Endocr Pract. 2001;7(3):193-4. doi: [10.4158/EP.7.3.193](https://doi.org/10.4158/EP.7.3.193). PMID: [11421567](https://pubmed.ncbi.nlm.nih.gov/11421567/).
+13. John-Kalarickal J, Pearlman G, Carlson HE. New medications which decrease levothyroxine absorption. Thyroid. 2007;17(8):763-5. doi: [10.1089/thy.2007.0060](https://doi.org/10.1089/thy.2007.0060). PMID: [17725434](https://pubmed.ncbi.nlm.nih.gov/17725434/).
+14. Office of Dietary Supplements. Yodo: datos en español [Internet]. Bethesda (MD): National Institutes of Health; [citado 31 dic 2026]. Disponible en: [ods.od.nih.gov](https://ods.od.nih.gov/factsheets/Iodine-DatosEnEspanol/)
+15. Jubiz W, Ramirez M. Effect of vitamin C on the absorption of levothyroxine in patients with hypothyroidism and gastritis. J Clin Endocrinol Metab. 2014;99(6):E1031-4. doi: [10.1210/jc.2013-4360](https://doi.org/10.1210/jc.2013-4360). PMID: [24601693](https://pubmed.ncbi.nlm.nih.gov/24601693/).
+16. Agha A, Afandi B, Yasin J, Sharma C, Alshaer MH, Alshamsi MAS, et al. Vitamin C supplementation in patients with hypothyroidism requiring high-dose levothyroxine: a proof-of-concept pilot study. Front Endocrinol (Lausanne). 2025;16:1679835. doi: [10.3389/fendo.2025.1679835](https://doi.org/10.3389/fendo.2025.1679835). PMID: [41210509](https://pubmed.ncbi.nlm.nih.gov/41210509/).
+17. American Thyroid Association. Thyroid hormone treatment [Internet]. Falls Church (VA): ATA; [citado 31 dic 2026]. Disponible en: [thyroid.org](https://www.thyroid.org/thyroid-hormone-treatment/)
+18. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Levotiroxina; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)
+19. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Hypothyroidism (underactive thyroid) [Internet]. Bethesda (MD): NIDDK; 2021 [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism)

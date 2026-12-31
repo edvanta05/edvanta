@@ -8,8 +8,8 @@ category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-11-06"
-date_modified: "2026-12-12"
-reading_time: "9 minutos"
+date_modified: "2026-12-31"
+reading_time: "7 minutos"
 image: "/img/port-hipotiroidismo.jpg"
 image_alt: "Frasco de levotiroxina guardado en un lugar fresco y seco"
 og_title: "Cómo guardar la levotiroxina: calor, humedad, pastillero y viajes"
@@ -24,144 +24,149 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** Karla Hernández — Química Farmacéutica  
 **Publicación:** 6 de noviembre de 2026  
-**Última actualización:** 12 de diciembre de 2026  
-**Tiempo de lectura:** 9 minutos
+**Última actualización:** 31 de diciembre de 2026  
+**Tiempo de lectura:** 7 minutos
 
 ![Frasco de levotiroxina guardado en un lugar fresco y seco](/img/port-hipotiroidismo.jpg)
 
 # Cómo guardar la levotiroxina: calor, humedad, pastillero y viajes
 
-**La levotiroxina se guarda en su empaque original, bien cerrada, lejos del calor, la humedad y la luz, y fuera del alcance de los niños.** MedlinePlus pide no guardarla en el baño [1], y el prospecto de Eutirox indica no conservarla por encima de 25 °C y mantenerla en su embalaje para protegerla de la luz [2].
+**Guarda la levotiroxina en su empaque original, en un lugar fresco y seco, lejos de la luz y del alcance de los niños.** Ni en el baño, ni junto a la estufa, ni en el carro [1]. El prospecto de Eutirox, por ejemplo, pide no pasar de 25 °C [2]. Si las tabletas cambiaron de color, olor o textura, no las tomes.
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta médica. Sigue siempre lo que diga la etiqueta de tu marca y la indicación de tu químico farmacéutico.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta. Sigue siempre lo que diga la caja de tu marca.
 
 ## En resumen
 
-- **Empaque original y bien cerrado**: el blíster o el frasco protegen la tableta de la luz y la humedad.
-- **Lugar fresco y seco**: un cajón o un armario de la habitación, nunca el baño ni la cocina junto a la estufa.
-- **Temperatura**: el prospecto de Eutirox dice no superar 25 °C [2]. Cada marca puede indicar algo distinto; **lee tu caja**.
-- **Pastillero**: sirve para la semana, no para guardar las tabletas durante meses.
-- **Vencidas**: no se usan, no se tiran al inodoro y se llevan a un punto de recolección [1][3].
+- **Un cajón de la habitación** suele ser mejor que el botiquín del baño.
+- **No saques las tabletas del blíster** hasta que las vayas a tomar.
+- **Pastillero:** para la semana, bien cerrado. No para el mes.
+- **Vencidas o dañadas:** no se toman. Se llevan a un Punto Azul.
+- Si tu TSH sube y no hay explicación, revisa también **dónde guardas la caja**.
 
-## Por qué importa cómo la guardas
+## ¿De verdad importa dónde la guardo?
 
-La levotiroxina es un medicamento de dosis muy pequeñas: se mide en microgramos, es decir, en millonésimas de gramo. Una diferencia mínima en la cantidad que absorbes puede notarse en tu TSH. Por eso conviene que cada tableta conserve intacto su contenido hasta el día en que te la tomas.
+Sí, y hay un estudio que lo muestra muy bien. Médicos italianos atendieron a ocho personas con la TSH alta que no bajaba, aunque les ajustaran la dosis. La causa estaba en la casa: una la guardaba en el baño sobre la calefacción, otra en un cajón a 20 centímetros de los fogones, otra en un vaso transparente debajo de la lámpara. Con una caja nueva, bien guardada, **a las ocho se les normalizó la TSH** [3].
 
-El calor, la humedad y la luz son los tres enemigos de la mayoría de los medicamentos sólidos. Pueden ablandar la tableta, cambiar su color o hacer que se desmorone, y en ese caso ya no hay garantía de que tenga la dosis completa. Para la mayoría de los medicamentos esto es un detalle; para la levotiroxina, que se ajusta con tanta precisión, vale la pena cuidarlo.
+Fueron cerca del 1 % de sus pacientes con hipotiroidismo. No es lo más común, pero es fácil de arreglar.
 
-## Dónde guardarla en casa
+La levotiroxina es delicada. En el laboratorio, el principio activo se degradó en 32 días cuando perdió su agua natural y quedó expuesto al aire [4]. La guía europea de 2025 también pide cuidar el almacenamiento, porque la luz, el calor y la pérdida de agua pueden contribuir a descomponerla [5]. El empaque está hecho para protegerla.
+
+## ¿Dónde sí y dónde no?
 
 | Lugar | ¿Sirve? | Por qué |
 |---|---|---|
-| Cajón de la mesa de noche | Sí | Fresco, seco, a mano para la rutina de la mañana |
-| Armario de la habitación | Sí | Protegido de la luz y de los cambios de temperatura |
-| Baño | No | El vapor de la ducha aumenta la humedad [1] |
-| Cocina, junto a la estufa o el horno | No | Calor intermitente |
-| Ventana o mesa con sol directo | No | Calor y luz |
-| Nevera | Solo si tu marca lo indica | La humedad de la nevera puede dañar la tableta |
-| Carro o moto | No | En un vehículo cerrado la temperatura sube mucho |
+| Cajón o armario de la habitación | Sí | Fresco, seco y oscuro |
+| Gabinete de la cocina **lejos** de la estufa y el lavaplatos | Sí | MedlinePlus lo acepta [1] |
+| Mesa de noche | Sí, dentro de su caja | Sin sol ni lámpara caliente encima |
+| Baño | No | El calor y la humedad de la ducha la dañan [1] |
+| Junto a la estufa, el horno o la nevera por detrás | No | Reciben calor |
+| Ventana | No | Sol y calor |
+| Guantera o tablero del carro | No | Se calienta demasiado [1] |
+| Dentro de la nevera | No, salvo que la caja lo diga | Hay humedad y no hace falta |
 
-Un consejo práctico: si dejas la levotiroxina en la mesa de noche, junto al vaso de agua, también te ayuda a no olvidarla, porque la tomas apenas te despiertas.
+**Con niños en casa**, que quede alto, cerrado y fuera de su vista. Una tableta puede parecer un dulce.
 
-## El clima de Colombia: calor y humedad
+## Vivo en tierra caliente. ¿Qué hago?
 
-Si vives en la Costa, en los Llanos o en cualquier zona cálida, la temperatura de la casa puede pasar de los 25 °C durante buena parte del día. ¿Qué hacer?
+En Barranquilla, Montería, Cúcuta o los Llanos, muchas casas pasan de 25 °C. No te angusties. Haz esto:
 
-- **Lee la caja de tu marca.** El límite de temperatura cambia entre fabricantes; el que dice tu empaque es el que aplica.
-- **Busca el lugar más fresco de la casa**, en general un armario interior lejos de paredes que reciban sol.
-- **No la saques del blíster antes de tiempo.** El blíster es la mejor protección contra la humedad.
-- **Evita guardarla en el carro**, aunque sea por unas horas.
-- **Revisa las tabletas.** Si notas que cambiaron de color, se ven húmedas o se desmoronan, no las uses y consulta en tu droguería.
+1. **Lee tu caja.** El límite cambia según la marca. En Estados Unidos, por ejemplo, una de ellas se guarda entre 20 y 25 °C y tolera variaciones cortas entre 15 y 30 °C [6].
+2. **Busca el cuarto más fresco.** Un cajón interior, lejos de la pared que recibe el sol.
+3. **Compra para uno o dos meses**, no para medio año, si tu EPS o tu bolsillo lo permiten.
+4. **Reclámala y llévala directo a casa.** Que no se quede en el carro mientras haces vueltas.
+5. **Pregunta en la droguería** qué recomienda el fabricante si tu casa siempre está caliente.
 
-Si tienes dudas sobre si tu casa es demasiado caliente para tu medicamento, pregúntale a tu químico farmacéutico: es exactamente el tipo de consulta que podemos resolver.
+## ¿Puedo usar pastillero?
 
-## ¿Puedo usar un pastillero?
+Sí, ayuda a no olvidar dosis. No encontramos un estudio que diga cuántos días aguanta la levotiroxina en un pastillero, así que lo prudente es usarlo poco tiempo:
 
-Sí, y de hecho puede ayudarte a no olvidar dosis. Pero hay que usarlo bien:
+- Llénalo para **una semana**.
+- Que **cierre bien** y no sea transparente, o guárdalo dentro de un cajón.
+- Si puedes, corta el blíster y mete la tableta **con su cubierta**.
+- Deja el resto en la caja. Ahí están el lote y la fecha de vencimiento.
+- Si te formularon dosis distintas según el día, pide ayuda para llenarlo la primera vez.
 
-1. **Llénalo para una semana**, no para un mes.
-2. **Elige uno que cierre bien**, que no deje entrar humedad.
-3. **No lo dejes en el baño ni al sol.**
-4. **Guarda el resto de las tabletas en su empaque original**, con la caja, para conservar el número de lote y la fecha de vencimiento.
-5. **No mezcles tabletas de distintas dosis** en el mismo compartimento si te formularon dosis alternas.
+**Si viene en frasco:** ciérralo apenas saques la tableta. Bota la mota de algodón, porque atrae humedad [1]. Si trae una bolsita desecante, déjala adentro y no te la comas.
 
-Si tomas dosis diferentes según el día de la semana, el pastillero es especialmente útil: deja cada compartimento listo y evita confusiones.
+## ¿Cómo sé si se dañó?
 
-## Cómo llevarla de viaje
+No la tomes si [1]:
 
-- **En el equipaje de mano**, nunca en la maleta que va en la bodega del avión.
-- **En su caja original**, con la fórmula médica si viajas fuera del país.
-- **Con dosis extra** por si el viaje se alarga.
-- **Lejos del calor de la playa o del carro**: una bolsa térmica sin hielo puede servir para mantenerla a la sombra.
-- **Con la misma rutina horaria**, aunque cambie el ritmo del día.
+- cambió de color, olor o textura;
+- está pegajosa, más dura o más blanda de lo normal;
+- está agrietada o se desmorona.
 
-Para más detalles, revisa [cómo preparar un viaje si tomas levotiroxina](/articulos/viajar-con-levotiroxina).
+Una tableta también puede perder fuerza **sin verse distinta**. Si la caja pasó un día al sol o se mojó, llévala a la droguería y pregunta. **No dejes de tomar el tratamiento mientras consigues otra:** llama ese mismo día para reponerla.
 
-## Fecha de vencimiento y tabletas vencidas
+No tomes dos tabletas dañadas «para compensar».
 
-El prospecto aclara que la fecha de caducidad es el último día del mes indicado en el envase [2]. Después de esa fecha, no la uses.
+**Un ejemplo** *(inventado)*: a don Álvaro le subieron la dosis dos veces y la TSH seguía alta. Tomaba la tableta en ayunas y nunca la olvidaba. En la farmacia le preguntaron dónde la guardaba: en un frasquito de vidrio, en la ventana de la cocina, «para verla». Caja nueva, cajón del cuarto y otro examen en la fecha que le dio su médica.
 
-¿Qué hacer con las tabletas que sobran o vencieron? MedlinePlus recomienda no tirarlas por el inodoro y usar un programa de devolución de medicamentos [1]. En Colombia existe **Punto Azul**, el programa de recolección de medicamentos posconsumo: recibe los medicamentos vencidos o sobrantes en contenedores ubicados en droguerías y otros puntos, y los destruye por incineración [3]. En su página puedes buscar el punto más cercano.
+## De viaje
 
-Llevar los medicamentos vencidos a un Punto Azul también ayuda a prevenir la falsificación: evita que esas cajas terminen reutilizadas en el comercio ilegal [3].
+- En el **equipaje de mano** y en su empaque original [1].
+- Con una copia de la fórmula y unos días extra.
+- En la playa o en el carro, a la sombra y dentro del bolso. **Sin hielo pegado a la caja**, porque se moja.
 
-## Errores frecuentes
+Hay más ideas en [cómo viajar con levotiroxina](/articulos/viajar-con-levotiroxina).
 
-- **Guardar todos los medicamentos de la familia en el botiquín del baño.** Es el lugar más húmedo de la casa.
-- **Sacar las tabletas del blíster y ponerlas en un frasco sin etiqueta.** Pierdes la protección y los datos del lote y del vencimiento.
-- **Dejar la caja en el tablero del carro** después de reclamarla en la droguería.
-- **Partir tabletas de más** y guardar las mitades sueltas durante semanas.
-- **Usar tabletas que cambiaron de color o se desmoronan** «para no desperdiciarlas».
+## Vencidas o sobrantes
 
-## Qué preguntarle a tu químico farmacéutico
+La fecha del empaque vale hasta el **último día de ese mes** [2]. Después, no la uses.
 
-1. ¿A qué temperatura máxima se puede guardar mi marca de levotiroxina?
-2. Mi casa es muy caliente: ¿dónde me recomiendas guardarla?
-3. ¿Puedo partir la tableta y guardar la otra mitad para mañana?
-4. ¿Dónde está el Punto Azul más cercano para llevar las tabletas vencidas?
-5. ¿Qué hago si la tableta se ve distinta a la de la caja anterior?
-
-Si quieres aprender a organizar todo tu tratamiento, el [curso de autocuidado de la tiroides](/curso-de-autocuidado-de-la-tiroides) dedica una clase a la levotiroxina en la vida diaria.
+No la tires por el lavamanos ni por el inodoro [1]. En Colombia hay contenedores **Punto Azul** en droguerías, grandes superficies y almacenes de cadena, para medicamentos vencidos o usados a medias [7]. Tampoco la regales: la dosis de otra persona no es la tuya.
 
 ## Cuándo consultar
 
-Consulta en tu droguería si las tabletas cambiaron de color, olor o textura, si el empaque llegó dañado o si la tableta es distinta a la que tomabas. Consulta a tu médico si cambiaste de marca y notas síntomas nuevos. Busca atención urgente si alguien, sobre todo un niño, tomó tabletas por accidente.
+**Llama a la línea 123 o ve a urgencias** si un niño o una mascota tragó tabletas, aunque se vea bien, o si alguien tomó muchas. Lleva la caja. Para una mascota, llama al veterinario.
+
+**Habla hoy con tu droguería o con quien te formula** si:
+
+- se te dañaron o se te acabaron las tabletas;
+- la caja llegó abierta, húmeda o sin fecha clara;
+- la tableta se ve distinta a la de siempre.
+
+**Pide cita** si tu TSH sigue alta aunque la tomas bien, o si volvieron el cansancio, el frío o el estreñimiento. Cuenta dónde la guardas. Casi nadie lo pregunta.
 
 > **Guía relacionada — Guía digital de pago**  
-> **Levotiroxina sin sorpresas** incluye un capítulo de rutina y recomendaciones para organizar el medicamento.  
+> **Levotiroxina sin sorpresas** incluye un capítulo de rutina y un plan de 7 días para organizar tu tratamiento.  
 > [Ver qué incluye la guía](https://hotmart.com/es/marketplace/productos/levotiroxina-sin-sorpresas/X107038343S) · [Comprar en Hotmart](https://pay.hotmart.com/X107038343S)
 
 ## Preguntas frecuentes
 
-### ¿Puedo guardar la levotiroxina en el baño?
+### ¿La levotiroxina va en la nevera?
 
-No es recomendable. MedlinePlus pide guardarla lejos del calor excesivo y la humedad, y menciona expresamente que no sea en el cuarto de baño. El vapor de la ducha puede dañar las tabletas con el tiempo. Elige un cajón o armario de la habitación, fresco, seco y fuera del alcance de los niños.
+La mayoría no. Se guarda a temperatura ambiente. Solo refrigérala si tu caja lo dice.
 
-### ¿Hay que guardar la levotiroxina en la nevera?
+### ¿Puedo guardar la otra mitad de una tableta partida?
 
-No, salvo que la etiqueta de tu marca lo indique. La mayoría de las presentaciones se conservan a temperatura ambiente; el prospecto de Eutirox, por ejemplo, pide no superar 25 °C. La nevera tiene humedad y puede dañar las tabletas. Si vives en un lugar muy caliente, busca el sitio más fresco de la casa y consulta a tu químico farmacéutico.
+Mejor no por muchos días. Pregunta si existe la concentración exacta y así no tienes que partirla.
 
-### ¿Puedo usar un pastillero para la levotiroxina?
+### Se me quedó en el carro toda la tarde. ¿Sirve?
 
-Sí, y puede ayudarte a no olvidar dosis. Llénalo para una semana, elige uno que cierre bien y guárdalo lejos del baño y del sol. El resto de las tabletas debe quedarse en su empaque original, con la caja, para conservar la protección y los datos del lote y del vencimiento.
+No se puede saber a simple vista. Lleva la caja a la droguería y pregunta. Si hizo mucho calor, lo prudente es cambiarla.
 
-### ¿Qué hago con la levotiroxina vencida?
+### ¿Puedo pasarla a un frasco más bonito?
 
-No la uses ni la tires al inodoro o a la basura. En Colombia puedes llevarla a un Punto Azul, el programa de recolección de medicamentos posconsumo, que destruye los medicamentos por incineración. En su página web hay un localizador de puntos, muchos de ellos en droguerías.
+No. Pierde la protección contra la luz y la humedad, y nadie sabrá cuál es ni cuándo vence.
 
-### ¿Qué hago si la tableta se ve diferente?
+### ¿Y si solo venció hace una semana?
 
-No la uses y consulta en tu droguería o con el laboratorio. Un cambio de color, olor o textura puede indicar que se dañó. También puede tratarse de un cambio de marca o de presentación: en ese caso, pregunta si la dosis es la misma y comenta el cambio con tu médico en el próximo control.
+No la uses y consigue una nueva. Si no tienes otra para mañana, llama a tu droguería o a quien te formula.
 
 ## Artículos relacionados
 
-- [Cómo tomar la levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
-- [Cómo preparar un viaje si tomas levotiroxina](/articulos/viajar-con-levotiroxina)
+- [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
+- [Cambio de marca de levotiroxina](/articulos/cambio-de-marca-levotiroxina)
 - [Olvidé tomar levotiroxina: qué hacer](/articulos/olvide-tomar-levotiroxina)
-- [Qué revisar si tomas levotiroxina junto con hierro o calcio](/articulos/levotiroxina-hierro-calcio)
+- [Qué significan la TSH y la T4 libre](/articulos/tsh-y-t4-libre)
 
-## Fuentes
+## Referencias
 
-1. MedlinePlus en español, Biblioteca Nacional de Medicina de EE. UU. Levotiroxina: «¿Cómo debo almacenar o desechar este medicamento?». Consultada el 12 de diciembre de 2026. [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682461-es.html)
-2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS), CIMA. Prospecto de Eutirox comprimidos, sección 5, Conservación. Consultado el 12 de diciembre de 2026. [cima.aemps.es](https://cima.aemps.es/cima/dochtml/p/64014/P_64014.html)
-3. Corporación Punto Azul, programa posconsumo de medicamentos en Colombia. Consultada el 12 de diciembre de 2026. [puntoazul.com.co](https://puntoazul.com.co/)
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Almacenamiento de sus medicamentos; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000534.htm)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Prospecto: Eutirox comprimidos (levotiroxina sódica) [Internet]. Madrid: AEMPS; [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/p/64014/P_64014.html)
+3. Benvenga S, Papi G, Antonelli A. Refractory Hypothyroidism Due to Improper Storage of Levothyroxine Tablets. Front Endocrinol (Lausanne). 2017;8:155. doi: [10.3389/fendo.2017.00155](https://doi.org/10.3389/fendo.2017.00155). PMID: [28740481](https://pubmed.ncbi.nlm.nih.gov/28740481/).
+4. Hamad ML, Engen W, Morris KR. Impact of hydration state and molecular oxygen on the chemical stability of levothyroxine sodium. Pharm Dev Technol. 2015;20(3):314-9. doi: [10.3109/10837450.2013.862635](https://doi.org/10.3109/10837450.2013.862635). PMID: [24295156](https://pubmed.ncbi.nlm.nih.gov/24295156/).
+5. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).
+6. Synthroid (levothyroxine sodium) tablets: prescribing information [Internet]. En: DailyMed. Bethesda (MD): National Library of Medicine; [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc)
+7. Punto Azul. Plan de medicamentos [Internet]. Colombia: Punto Azul; [citado 31 dic 2026]. Disponible en: [puntoazul.com.co](https://puntoazul.com.co/plan-de-medicamentos/)

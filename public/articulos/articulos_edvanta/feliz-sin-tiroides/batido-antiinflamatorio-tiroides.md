@@ -8,8 +8,8 @@ category: "Feliz Sin Tiroides"
 author: "Karla Hernández — Química Farmacéutica"
 author_url: "/autores/karla-hernandez"
 date_published: "2026-07-17"
-date_modified: "2026-10-28"
-reading_time: "9 minutos"
+date_modified: "2026-12-31"
+reading_time: "7 minutos"
 image: "/images/articulos/como-tomar-levotiroxina-correctamente.webp"
 image_alt: "Batido verde antiinflamatorio en un vaso con ingredientes frescos alrededor"
 og_title: "Batido antiinflamatorio para apoyar tu salud tiroidea"
@@ -24,188 +24,156 @@ robots: "index, follow"
 **Categoría:** Feliz Sin Tiroides  
 **Autora:** [Karla Hernández — Química Farmacéutica](/autores/karla-hernandez)  
 **Publicación:** 17 de julio de 2026  
-**Última actualización:** 17 de julio de 2026  
-**Tiempo de lectura:** 9 minutos
+**Última actualización:** 31 de diciembre de 2026  
+**Tiempo de lectura:** 7 minutos
 
 ![Batido verde antiinflamatorio en un vaso con ingredientes frescos alrededor](/images/articulos/como-tomar-levotiroxina-correctamente.webp)
 
 # Batido antiinflamatorio para apoyar tu salud tiroidea
 
-Un batido bien formulado puede ser mucho más que una bebida refrescante: es una oportunidad para concentrar nutrientes con propiedades antiinflamatorias en un formato fácil de digerir y rápido de preparar. Para las personas que viven con hipotiroidismo, tiroiditis de Hashimoto u otras enfermedades tiroideas, esta receta está diseñada como un recurso complementario dentro de una estrategia de autocuidado integral.
+**Este batido de espinaca, piña, jengibre y chía es una merienda rica en fibra, pero no trata la tiroides ni baja los anticuerpos.** Ningún estudio ha probado un batido así en personas con hipotiroidismo o Hashimoto. Si tomas levotiroxina, déjalo para media mañana, unas 4 horas después de la tableta, sobre todo si usas bebida de almendra con calcio añadido [1].
 
-> **Aviso editorial:** Este contenido es educativo y no reemplaza la valoración médica o farmacéutica. Ningún batido, alimento o preparación casera sustituye la levotiroxina ni ningún otro medicamento prescrito. No suspendas ni modifiques tu medicación sin indicación médica. Consulta a tu médico antes de hacer cambios en tu alimentación.
+> **Aviso editorial:** Este contenido es educativo y no reemplaza la consulta. Ningún batido sustituye la levotiroxina. No suspendas ni cambies tu tratamiento por una receta.
 
-## Tabla de contenido
+## En resumen
 
-1. [Por qué un batido antiinflamatorio](#por-qué-un-batido-antiinflamatorio)
-2. [Ingredientes y su justificación nutricional](#ingredientes-y-su-justificación-nutricional)
-3. [Receta base](#receta-base)
-4. [Variaciones de la receta](#variaciones-de-la-receta)
-5. [Aporte nutricional estimado](#aporte-nutricional-estimado)
-6. [Cuándo tomarlo y cómo separarlo de la levotiroxina](#cuándo-tomarlo-y-cómo-separarlo-de-la-levotiroxina)
-7. [Precauciones](#precauciones)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+- Un vaso aporta unas **142 calorías y 6 gramos de fibra** [2].
+- «Antiinflamatorio» describe lo que se ha visto en algunos ingredientes, casi siempre como suplemento. No es un efecto comprobado de este vaso.
+- La bebida de almendra fortificada puede traer **tanto calcio como una pastilla**. Por eso la distancia con la levotiroxina.
+- Si tomas **warfarina** o has tenido **cálculos en los riñones**, lee las precauciones antes de hacerlo costumbre.
 
-## Por qué un batido antiinflamatorio
+## La receta
 
-La inflamación crónica de bajo grado es un factor común en muchas enfermedades tiroideas, particularmente en la tiroiditis de Hashimoto, donde el sistema inmunológico ataca progresivamente la glándula [1]. Si bien la alimentación no sustituye el tratamiento médico, un patrón alimentario con propiedades antiinflamatorias puede ser una estrategia de autocuidado complementaria.
+**Para 1 vaso. Se hace en 5 minutos.**
 
-Un batido ofrece ventajas prácticas:
-
-- **Concentración de nutrientes:** Permite combinar varios ingredientes beneficiosos en una sola preparación.
-- **Facilidad digestiva:** Al estar licuado, reduce el trabajo mecánico de la digestión, lo cual puede ser útil en personas con digestión lenta asociada al hipotiroidismo.
-- **Rapidez:** Se prepara en menos de 5 minutos.
-- **Versatilidad:** Puede adaptarse a preferencias, estaciones y disponibilidad de ingredientes.
-
-Si quieres profundizar en el enfoque antiinflamatorio aplicado a la tiroides, te recomendamos nuestra guía [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria).
-
-## Ingredientes y su justificación nutricional
-
-Cada ingrediente de esta receta fue seleccionado por su perfil nutricional y su compatibilidad con la salud tiroidea:
-
-| Ingrediente | Cantidad | Propósito en la receta |
-|---|---|---|
-| Espinaca fresca | 1 taza (30 g) | Aporta magnesio, hierro, fibra y antioxidantes. Baja en calorías. |
-| Piña natural | 1/2 taza (80 g) | Contiene bromelina, enzima con propiedades antiinflamatorias. Aporta dulzor natural. |
-| Jengibre fresco | 1 rodaja pequeña (3 g) | Propiedades antiinflamatorias y digestivas. |
-| Semillas de chía | 1 cucharada (10 g) | Omega-3 vegetal, fibra soluble, calcio y magnesio. |
-| Bebida de almendra sin azúcar | 1 taza (250 ml) | Base líquida sin soya, baja en calorías. Alternativa: bebida de avena. |
-| Limón | Jugo de 1/2 unidad | Vitamina C, mejora la absorción de hierro no hemo de la espinaca. |
-| Cúrcuma en polvo | 1/4 cucharadita | Curcumina con propiedades antiinflamatorias. |
-
-### Por qué no incluimos ciertos ingredientes
-
-- **Sin soya:** La proteína de soya puede interferir con la absorción de levotiroxina si se consume cerca de la dosis [2].
-- **Sin lácteos:** El calcio de la leche puede reducir la absorción de levotiroxina. Además, muchas personas con Hashimoto reportan sensibilidad a los lácteos.
-- **Sin plátano en la receta base:** Aunque es nutritivo, algunas personas con hipotiroidismo prefieren moderar el índice glucémico. Se incluye como variación opcional.
-
-## Receta base
-
-### Ingredientes
-
-- 1 taza de espinaca fresca lavada (30 g)
-- 1/2 taza de piña natural en trozos (80 g)
-- 1 rodaja fina de jengibre fresco (aproximadamente 3 g)
-- 1 cucharada de semillas de chía (10 g)
+- 1 taza de espinaca cruda y lavada (30 g)
+- ½ taza de piña en trozos (80 g)
+- 1 rodaja delgada de jengibre fresco (3 g)
+- 1 cucharada de chía (10 g)
 - 1 taza de bebida de almendra sin azúcar (250 ml)
-- Jugo de 1/2 limón
-- 1/4 cucharadita de cúrcuma en polvo
-- 3-4 cubos de hielo (opcional)
+- El jugo de medio limón
+- Una pizca de cúrcuma, si te gusta
 
-### Preparación paso a paso
+1. Remoja la chía 10 minutos en la bebida de almendra. Se vuelve gel y queda menos arenosa.
+2. Agrega lo demás y licúa 45 segundos.
+3. Sirve de una vez, sin colar. La fibra está en lo que quedaría en el colador.
 
-1. Lava bien la espinaca y la piña.
-2. Coloca la bebida de almendra en la licuadora.
-3. Añade la espinaca, la piña, el jengibre, las semillas de chía, la cúrcuma y el jugo de limón.
-4. Licúa a velocidad alta durante 30-45 segundos, hasta obtener una textura homogénea.
-5. Si deseas una textura más fría, añade los cubos de hielo y licúa 10 segundos adicionales.
-6. Sirve inmediatamente.
+### Tres cambios que funcionan
 
-### Notas de preparación
+- **Que llene más:** cambia la bebida de almendra por un vaso de yogur natural entero (200 g). Pasa de 4 a 10 gramos de proteína y sube a unas 224 calorías [2].
+- **De mora o fresa:** usa una taza de fruta en lugar de la piña. Si está muy ácida, agrega medio banano, no azúcar.
+- **Más suave:** quita el jengibre si te da acidez.
 
-- Las semillas de chía pueden dejarse en remojo 10 minutos antes para que liberen su mucílago y faciliten la digestión.
-- Si no tienes bebida de almendra, puedes usar bebida de avena o de coco sin azúcar. Evita las bebidas de soya.
-- La cúrcuma mancha; limpia la licuadora inmediatamente después de usarla.
+## Qué trae un vaso
 
-## Variaciones de la receta
+Lo calculamos con la tabla de alimentos del Departamento de Agricultura de Estados Unidos [2]. Tu vaso puede variar según la marca y la fruta.
 
-### Batido verde detox (más fibra)
+| Aporte | Receta base |
+|---|---|
+| Calorías | 142 kcal |
+| Fibra | 6 g |
+| Proteína | 4 g |
+| Azúcares propios de los alimentos | 11 g |
+| Magnesio | 86 mg |
+| Vitamina C | 55 mg |
+| Hierro | 3 mg |
+| Calcio | 566 mg |
 
-Añade 1/2 tallo de apio y 1/4 de pepino con cáscara. Aumenta el contenido de fibra y agua, ideal para personas con estreñimiento asociado al hipotiroidismo.
+**Mira el calcio.** De esos 566 mg, 460 vienen de la bebida de almendra, porque la de la tabla tiene calcio añadido. Si la tuya no es fortificada, tendrá mucho menos. La etiqueta te lo dice.
 
-### Batido de frutos rojos (más antioxidantes)
+## ¿De verdad es antiinflamatorio?
 
-Sustituye la piña por 1/2 taza de arándanos o fresas congeladas. Los frutos rojos son ricos en antocianinas, potentes antioxidantes que complementan el perfil antiinflamatorio.
+Hay algo de verdad y mucho de título. Esto es lo que se sabe de cada ingrediente:
 
-### Batido tropical con cúrcuma
-
-Añade 1/4 de mango maduro. El mango aporta betacarotenos y un dulzor natural que combina bien con la cúrcuma.
-
-### Batido proteico (post-ejercicio)
-
-Añade 1 cucharada de proteína vegetal en polvo (arroz, chícharo o cáñamo; evita soya). Si consumes este batido después del ejercicio, asegúrate de que hayan pasado al menos 3-4 horas desde tu dosis de levotiroxina.
-
-## Aporte nutricional estimado
-
-| Nutriente | Cantidad aproximada | Relevancia para la tiroides |
+| Ingrediente | Lo que se ha estudiado | Lo que no se puede decir |
 |---|---|---|
-| Calorías | 150-180 kcal | Ligero, adecuado como merienda |
-| Fibra | 6-8 g | Favorece el tránsito intestinal |
-| Magnesio | 80-100 mg | Contribuye a la relajación muscular y función enzimática |
-| Vitamina C | 40-50 mg | Antioxidante; mejora absorción de hierro |
-| Omega-3 (ALA) | 1.5-2 g | Propiedades antiinflamatorias |
-| Hierro | 2-3 mg | Importante para la conversión de T4 a T3 |
-| Calcio | 150-200 mg | Aportado por la bebida de almendra y la chía |
+| **Chía** | Cuatro ensayos con 210 personas: bajó un marcador de inflamación, la proteína C reactiva, y otros dos no cambiaron [3] | Que mejore la tiroides |
+| **Piña** | La bromelina se ha probado en **suplemento**, en siete ensayos, con resultados mixtos [4] | Que media taza de fruta haga lo mismo |
+| **Cúrcuma** | No se sabe lo suficiente para afirmar que sirva para alguna enfermedad [5] | Que una pizca tenga efecto |
+| **Jengibre** | Puede ayudar con las náuseas del embarazo; se estudió sobre todo como suplemento [6] | Que calme a Hashimoto |
 
-## Cuándo tomarlo y cómo separarlo de la levotiroxina
+¿Y la dieta completa? En un ensayo con 45 personas con Hashimoto, doce semanas de alimentación mediterránea no cambiaron la TSH, la T4 libre ni los anticuerpos [7]. Si una dieta entera no los movió, no le pidas eso a un vaso. Puedes ver todos los estudios en [dieta antiinflamatoria y Hashimoto](/articulos/dieta-antiinflamatoria-hashimoto).
 
-La regla más importante: **este batido no debe tomarse junto con la levotiroxina ni dentro de la hora siguiente a la dosis.**
+**Entonces, ¿para qué tomarlo?** Porque es una forma fácil de sumar fruta, hojas verdes y fibra en un día sin ganas de cocinar. Con eso basta.
 
-### Horario recomendado (levotiroxina matutina)
+## A qué hora, si tomas levotiroxina
 
-| Hora | Actividad |
-|---|---|
-| 6:30 a. m. | Levotiroxina con agua, en ayunas |
-| 7:30 a. m. | Desayuno |
-| 10:30 a. m. | Batido antiinflamatorio (media mañana) |
+La guía europea pide 4 horas o más entre la levotiroxina y las sales de calcio, y también con la fibra concentrada [1]. Un vaso con bebida fortificada se parece más a un suplemento que a una fruta, así que lo prudente es darle esa distancia.
 
-### Horario recomendado (levotiroxina nocturna)
+| Hora | Levotiroxina en la mañana | Levotiroxina en la noche |
+|---|---|---|
+| 6:00 a. m. | Tableta con agua | — |
+| 7:00 a. m. | Desayuno | Desayuno; aquí cabe el batido |
+| 10:30 a. m. | **Batido** | — |
+| 7:00 p. m. | Cena | Cena, sin batido |
+| 10:30 p. m. | — | Tableta con agua |
 
-| Hora | Actividad |
-|---|---|
-| 10:30 a. m. | Batido antiinflamatorio (media mañana) |
-| 7:00 p. m. | Cena |
-| 10:30 p. m. | Levotiroxina con agua |
+Si le pones proteína en polvo, mantén también más de 4 horas [1]. Hay un caso publicado de una mujer cuya TSH subió al empezar un suplemento de proteína de suero y volvió a lo normal al dejarlo [8].
 
-### ¿Puede reemplazar el desayuno?
+## Cuándo tener cuidado
 
-No se recomienda usar este batido como sustituto del desayuno si tomas levotiroxina en la mañana, porque el intervalo de espera entre la dosis y el batido debe respetarse. Si tu levotiroxina es nocturna, el batido puede funcionar como un desayuno ligero, idealmente acompañado de una fuente de proteína adicional.
+- **Tomas warfarina.** La espinaca tiene vitamina K. No está prohibida, pero la cantidad debe ser parecida todos los días: un cambio brusco puede causar sangrado o coágulos [9]. No empieces un batido verde diario sin avisar.
+- **Tuviste cálculos de oxalato de calcio.** La espinaca está en la lista de alimentos que conviene evitar [10].
+- **Tienes diabetes.** Cuenta la fruta dentro de tu plan y no agregues miel ni jugo.
+- **Tienes acidez o reflujo.** El jengibre puede dar ardor, malestar y diarrea [6].
+- **No estás acostumbrado a la fibra.** Empieza con media cucharada de chía y toma agua durante el día.
+- **Alergia a frutos secos.** Usa yogur o leche en lugar de la bebida de almendra.
 
-Para más información sobre la correcta administración de tu medicamento, consulta [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente).
+### ¿Y los batidos «detox»?
 
-## Precauciones
+No limpian la tiroides ni el hígado. Una revisión no encontró investigación convincente de que esas dietas eliminen toxinas [11]. Pasar el día a punta de jugos verdes tampoco es inofensivo: muchos son altos en oxalato, un problema para quien forma cálculos [11].
 
-- **Cálculos renales:** La espinaca es rica en oxalatos. Si tienes antecedentes de cálculos renales de oxalato de calcio, consulta antes de consumir este batido a diario.
-- **Anticoagulantes:** La cúrcuma y el jengibre tienen efectos antiagregantes plaquetarios leves. Si tomas warfarina u otros anticoagulantes, consulta a tu médico.
-- **Diabetes:** La piña contiene azúcares naturales. Si tienes diabetes, monitorea tu respuesta glucémica y ajusta la porción de fruta según la indicación de tu nutricionista.
-- **Alergias:** Verifica que no seas alérgico a las almendras u otros frutos secos antes de usar bebida de almendra.
+## Cuándo consultar
+
+**Ve a urgencias o llama a la línea 123** si después de tomarlo tienes ronchas con hinchazón de la cara o dificultad para respirar.
+
+**Pide cita** si tomas anticoagulantes y quieres cambiar tu dieta, si has tenido cálculos, si el estreñimiento no mejora o si tu TSH cambió después de empezar batidos con proteína o calcio.
+
+> **Guía relacionada — Guía digital de pago**  
+> **Aprende a comer con hipotiroidismo** explica cómo armar el plato y qué errores son comunes, sin lista de prohibidos.  
+> [Ver qué incluye la guía](https://hotmart.com/es/marketplace/productos/interacciones-con-la-levotiroxina-lo-que-debes-evitar-y-como-protegerte/N100606654K) · [Comprar en Hotmart](https://pay.hotmart.com/N100606654K)
 
 ## Preguntas frecuentes
 
-### ¿Puedo preparar el batido la noche anterior?
+### ¿Puede reemplazar el desayuno?
 
-No es lo ideal, porque la oxidación reduce el contenido de vitamina C y otros antioxidantes. Si necesitas prepararlo con anticipación, guárdalo en un frasco hermético en la nevera por un máximo de 12 horas y agítalo bien antes de consumir.
+La receta base se queda corta: 142 calorías y 4 gramos de proteína. Con yogur y un huevo o un pan aparte, sí funciona como desayuno.
 
-### ¿Puedo usar espinaca congelada?
+### ¿La espinaca daña la tiroides?
 
-Sí, la espinaca congelada conserva gran parte de sus nutrientes. Usa aproximadamente 1/3 de taza de espinaca congelada (ya que está compactada) y ajusta la cantidad de líquido si es necesario.
+En una porción normal, no hay razón para evitarla. La fama viene de otras hojas: las coles de Bruselas y algunos tipos de col tienen suficiente goitrina para reducir la entrada de yodo a la tiroides. El brócoli comercial tiene tan poca que se considera de riesgo mínimo [12].
 
-### ¿Los batidos verdes interfieren con la tiroides?
+### ¿Lo puedo dejar listo desde la noche?
 
-No cuando se consumen en cantidades normales y separados de la levotiroxina. El mito de que las verduras de hoja verde "dañan la tiroides" proviene de estudios con consumo excesivo de vegetales crucíferos crudos en animales, no de batidos con espinaca en humanos [3].
+Sabe mejor recién hecho, y la chía lo espesa. Si te toca adelantar, guarda la espinaca y la fruta picadas en el congelador y licúa en la mañana. Con yogur o leche, no lo dejes más de 2 horas fuera de la nevera [13].
 
-### ¿Puedo tomar este batido si tengo Hashimoto?
+### ¿Lo puedo tomar todos los días?
 
-Sí. De hecho, los ingredientes fueron seleccionados pensando en personas con tiroiditis autoinmune. La espinaca, el jengibre, la cúrcuma y las semillas de chía tienen propiedades antiinflamatorias que pueden ser beneficiosas como parte de un plan integral de alimentación.
+Si no tienes ninguna de las condiciones de arriba, puede ser parte de tu alimentación. Cambia la fruta y las hojas para variar.
 
-## Conclusión
+### ¿Me ayuda a bajar de peso?
 
-Este batido antiinflamatorio es una preparación alimentaria sencilla, nutritiva y compatible con el tratamiento de la enfermedad tiroidea. No pretende curar ni reemplazar la medicación, sino ofrecer una herramienta práctica dentro de una estrategia de autocuidado basada en la alimentación.
-
-La clave está en la separación horaria de la levotiroxina, la moderación en las porciones y la comunicación con tu equipo de salud. Un batido no cambia el curso de una enfermedad tiroidea, pero una alimentación consciente, sostenida en el tiempo y guiada por información de calidad, sí puede marcar una diferencia en tu bienestar diario.
-
-Para seguir aprendiendo sobre alimentación y tiroides, te invitamos a explorar nuestra [Guía de Jugos Funcionales para la Tiroides](/guia/jugos-digestivos-para-tu-tiroides) y la [Colección Sana tu Tiroides](/guia/coleccion-bienestar-tiroideo).
+Por sí solo, no. Sirve si reemplaza algo con más calorías, como una gaseosa con un paquete.
 
 ## Artículos relacionados
 
-- [Cómo tomar levotiroxina correctamente](/articulos/como-tomar-levotiroxina-correctamente)
-- [Alimentos y suplementos que pueden interferir con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
-- [Dieta Antiinflamatoria para la Tiroides](/guia/alimentacion-antiinflamatoria)
-- [Jugos Funcionales para la Tiroides](/guia/jugos-digestivos-para-tu-tiroides)
+- [Desayunos compatibles con la levotiroxina](/articulos/desayunos-compatibles-levotiroxina)
+- [Snacks saludables para la tiroides](/articulos/snacks-saludables-tiroides)
+- [Alimentos y suplementos que interfieren con la levotiroxina](/articulos/alimentos-suplementos-levotiroxina)
 - [Nutrición tiroidea: guía de alimentos](/enfermedades/nutricion-tiroidea)
 
 ## Referencias
 
-1. Antonelli A, Ferrari SM, Corrado A, Di Domenicantonio A, Fallahi P. Autoimmune thyroid disorders. Autoimmun Rev. 2015;14(2):174-80. doi: [10.1016/j.autrev.2014.10.016](https://doi.org/10.1016/j.autrev.2014.10.016). PMID: [25461470](https://pubmed.ncbi.nlm.nih.gov/25461470/).
-2. Wiesner A, Gajewska D, Paśko P. Levothyroxine Interactions with Food and Dietary Supplements-A Systematic Review. Pharmaceuticals (Basel). 2021;14(3). doi: [10.3390/ph14030206](https://doi.org/10.3390/ph14030206). PMID: [33801406](https://pubmed.ncbi.nlm.nih.gov/33801406/).
-3. Felker P, Bunch R, Leung AM. Concentrations of thiocyanate and goitrin in human plasma, their precursor concentrations in brassica vegetables, and associated potential risk for hypothyroidism. Nutr Rev. 2016;74(4):248-58. doi: [10.1093/nutrit/nuv110](https://doi.org/10.1093/nutrit/nuv110). PMID: [26946249](https://pubmed.ncbi.nlm.nih.gov/26946249/).
+1. Centanni M, Duntas L, Feldt-Rasmussen U, Koehrle J, Peeters RP, Razvi S, et al. ETA guidelines for the use of levothyroxine sodium preparations in monotherapy to optimize the treatment of hypothyroidism. Eur Thyroid J. 2025;14(4):e250123. doi: [10.1530/ETJ-25-0123](https://doi.org/10.1530/ETJ-25-0123). PMID: [40622204](https://pubmed.ncbi.nlm.nih.gov/40622204/).
+2. U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: SR Legacy [base de datos en Internet]. Washington (DC): USDA; abril de 2018 [citado 31 dic 2026]. Disponible en: [fdc.nal.usda.gov](https://fdc.nal.usda.gov/download-datasets/)
+3. Pam P, Asemani S, Azizi MH, Jamilian P. Chia seed supplementation and inflammatory biomarkers: a systematic review and meta-analysis. J Nutr Sci. 2024;13:e91. doi: [10.1017/jns.2024.70](https://doi.org/10.1017/jns.2024.70). PMID: [39703891](https://pubmed.ncbi.nlm.nih.gov/39703891/).
+4. Pereira IC, Sátiro Vieira EE, de Oliveira Torres LR, Carneiro da Silva FC, de Castro E Sousa JM, Torres-Leal FL. Bromelain supplementation and inflammatory markers: A systematic review of clinical trials. Clin Nutr ESPEN. 2023;55:116-127. doi: [10.1016/j.clnesp.2023.02.028](https://doi.org/10.1016/j.clnesp.2023.02.028). PMID: [37202035](https://pubmed.ncbi.nlm.nih.gov/37202035/).
+5. National Center for Complementary and Integrative Health. Turmeric: usefulness and safety [Internet]. Bethesda (MD): NCCIH; [citado 31 dic 2026]. Disponible en: [nccih.nih.gov](https://www.nccih.nih.gov/health/turmeric)
+6. National Center for Complementary and Integrative Health (NCCIH). Ginger: usefulness and safety [Internet]. Bethesda (MD): NCCIH; [citado 31 dic 2026]. Disponible en: [nccih.nih.gov](https://www.nccih.nih.gov/health/ginger)
+7. Laganà M, Piticchio T, Alibrandi A, Le Moli R, Pallotti F, Campennì A, et al. Effects of Dietary Habits on Markers of Oxidative Stress in Subjects with Hashimoto's Thyroiditis: Comparison Between the Mediterranean Diet and a Gluten-Free Diet. Nutrients. 2025;17(2). doi: [10.3390/nu17020363](https://doi.org/10.3390/nu17020363). PMID: [39861493](https://pubmed.ncbi.nlm.nih.gov/39861493/).
+8. Kumarathunga PADM, Kalupahana NS, Antonypillai CN. Over-the-counter protein supplement resulting in impaired thyroxine absorption in a hypothyroid patient. Endocrinol Diabetes Metab Case Rep. 2021;2021(21-0070). doi: [10.1530/EDM-21-0070](https://doi.org/10.1530/EDM-21-0070). PMID: [34280893](https://pubmed.ncbi.nlm.nih.gov/34280893/).
+9. Institutos Nacionales de la Salud de EE. UU., Oficina de Suplementos Dietéticos. Vitamina K: hoja informativa para consumidores [Internet]. Bethesda (MD): NIH; revisada el 24 de febrero de 2020 [citado 31 dic 2026]. Disponible en: [ods.od.nih.gov](https://ods.od.nih.gov/factsheets/VitaminK-DatosEnEspanol/)
+10. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Eating, Diet, & Nutrition for Kidney Stones [Internet]. Bethesda (MD): NIDDK; [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition)
+11. National Center for Complementary and Integrative Health (NCCIH). “Detoxes” and “cleanses”: what you need to know [Internet]. Bethesda (MD): NCCIH; [citado 31 dic 2026]. Disponible en: [nccih.nih.gov](https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know)
+12. Felker P, Bunch R, Leung AM. Concentrations of thiocyanate and goitrin in human plasma, their precursor concentrations in brassica vegetables, and associated potential risk for hypothyroidism. Nutr Rev. 2016;74(4):248-58. doi: [10.1093/nutrit/nuv110](https://doi.org/10.1093/nutrit/nuv110). PMID: [26946249](https://pubmed.ncbi.nlm.nih.gov/26946249/).
+13. U.S. Food and Drug Administration. Safe food handling [Internet]. Silver Spring (MD): FDA; [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling)
