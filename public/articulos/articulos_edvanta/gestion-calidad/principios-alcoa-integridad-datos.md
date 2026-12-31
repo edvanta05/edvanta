@@ -1,489 +1,248 @@
 ---
 title: "Principios ALCOA+: integridad de datos en la industria farmacéutica"
-meta_title: "ALCOA+: principios de integridad de datos farmacéuticos"
-meta_description: "Comprende ALCOA+, ciclo de vida del dato, audit trails, registros en papel y controles para proteger la integridad de datos GxP."
+meta_title: "ALCOA+: integridad de datos para químicos farmacéuticos"
+meta_description: "Qué significa ALCOA+, letra por letra, con ejemplos de planta y laboratorio para químicos farmacéuticos y lo que exige la norma colombiana."
 slug: "/articulos/principios-alcoa-integridad-datos"
 canonical: "https://edvanta.co/articulos/principios-alcoa-integridad-datos"
 category: "Gestión de Calidad"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-07-07"
-date_modified: "2026-10-28"
-reading_time: "14 minutos"
+date_modified: "2026-12-31"
+reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/principios-alcoa-integridad-datos.webp"
 image_alt: "Registros farmacéuticos en papel y sistemas electrónicos protegidos mediante los principios ALCOA+"
-og_title: "Principios ALCOA+ e integridad de datos farmacéuticos"
-og_description: "Explicación práctica de ALCOA+, gobernanza de datos, audit trails y controles para registros GxP confiables."
+og_title: "ALCOA+: integridad de datos para químicos farmacéuticos"
+og_description: "Qué significa ALCOA+, letra por letra, con ejemplos de planta y laboratorio para químicos farmacéuticos y lo que exige la norma colombiana."
 og_image: "https://edvanta.co/images/articulos/principios-alcoa-integridad-datos.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Gestión de Calidad](/articulos/gestion-de-calidad) > Principios ALCOA+
-
-**Categoría:** Gestión de Calidad  
-**Autor:** Edvanta - Equipo editorial  
-**Publicación:** 7 de julio de 2026  
-**Última actualización:** 7 de julio de 2026  
-**Tiempo de lectura:** 14 minutos
+**Autor:** Edvanta · Equipo editorial
+**Publicación:** 7 de julio de 2026
 
 ![Registros farmacéuticos en papel y sistemas electrónicos protegidos mediante los principios ALCOA+](/images/articulos/principios-alcoa-integridad-datos.webp)
 
 # Principios ALCOA+: integridad de datos en la industria farmacéutica
 
-ALCOA+ reúne atributos utilizados para evaluar si un dato es confiable durante todo su ciclo de vida. En un entorno farmacéutico, un resultado no puede considerarse adecuado solo porque se encuentra dentro de especificación: también debe ser atribuible, legible, registrado en el momento correspondiente, original o una copia fiel, exacto, completo, consistente, duradero y disponible.
+**ALCOA+ resume lo que debe cumplir un dato para que se pueda confiar en él: ser atribuible, legible, contemporáneo, original y exacto; y además completo, consistente, duradero y disponible durante todo el tiempo de conservación** [1]. **Aplica al papel, a los sistemas electrónicos y a los mixtos.**
 
-> **Aviso editorial:** Este artículo resume conceptos con fines educativos. Para implementar o auditar un sistema de gestión deben consultarse las normas oficiales y los requisitos regulatorios aplicables.
+Un resultado dentro de especificación no basta. Si nadie puede probar quién lo obtuvo, cuándo y con qué muestra, no sirve para liberar un lote.
+
+> **Aviso editorial:** este artículo es educativo. Para implementar o auditar un sistema consulta las normas oficiales y los requisitos que apliquen a tu establecimiento.
+
+## Curso de documentación para químicos farmacéuticos
+
+¿Llenas, revisas o apruebas registros de lote o de laboratorio? El [curso de buenas prácticas de documentación farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica) trata ALCOA+, control de documentos, reglas de diligenciamiento y registros electrónicos.
+
+- **Dura** 20 horas, en 30 clases a tu ritmo.
+- **Cuesta** COP 120.000 si compras al inscribirte o en los 7 días siguientes; después, COP 171.000.
+
+La primera unidad es gratis. El certificado es de educación informal: acredita la capacitación, no es un título.
 
 ## Tabla de contenido
 
 1. [Qué es la integridad de datos](#que-es-la-integridad-de-datos)
-2. [Qué significa ALCOA+](#que-significa-alcoa)
-3. [Aplicación en papel y sistemas electrónicos](#como-se-aplica-en-registros-en-papel-y-electronicos)
-4. [Ciclo de vida y gobernanza](#ciclo-de-vida-y-gobernanza-de-datos)
-5. [Audit trails y metadatos](#audit-trails-metadatos-y-revision)
-6. [Riesgos frecuentes](#riesgos-frecuentes-de-integridad-de-datos)
-7. [Controles](#controles-para-proteger-la-integridad)
-8. [Ejemplos aplicados](#ejemplos-aplicados)
-9. [Investigación y remediación](#como-investigar-y-remediar-una-brecha)
-10. [Preguntas frecuentes](#preguntas-frecuentes)
+2. [ALCOA+ letra por letra](#alcoa-letra-por-letra)
+3. [Qué exige la norma colombiana](#que-exige-la-norma-colombiana)
+4. [Papel, sistemas y registros mixtos](#papel-sistemas-electronicos-y-registros-mixtos)
+5. [Audit trail](#audit-trail-que-es-y-como-se-revisa)
+6. [Gobernanza y riesgo](#gobernanza-de-datos-y-riesgo)
+7. [Ejemplos](#ejemplos-aplicados)
+8. [Qué hacer ante una brecha](#que-hacer-ante-una-brecha)
+9. [Preguntas frecuentes](#preguntas-frecuentes)
 
 ## Qué es la integridad de datos
 
-La FDA describe la integridad de datos como la completitud, consistencia y exactitud de los datos. Estos deben mantenerse con sus características de calidad durante generación, procesamiento, revisión, reporte, conservación y disposición [1].
+Para la FDA, es que los datos sean completos, consistentes y exactos. Es crítica en todo su ciclo de vida: creación, modificación, procesamiento, archivo, recuperación, transmisión y disposición final [2].
 
-La integridad de datos permite confiar en decisiones como:
+Conviene separar dos ideas que se confunden. La **integridad** no es lo mismo que la **calidad** del dato: los controles que protegen la primera no garantizan la segunda [3]. Un termómetro mal calibrado puede dar un registro impecable y una temperatura equivocada.
 
-- liberar o rechazar un lote;
-- aceptar un resultado analítico;
-- confirmar que un proceso permanece bajo control;
-- investigar una desviación;
-- demostrar que una actividad se ejecutó;
-- evaluar seguridad, calidad y eficacia;
-- reconstruir la historia de un producto o estudio.
+### Dato y metadato
 
-Una alteración no autorizada, un registro incompleto o la pérdida de contexto puede invalidar la interpretación, incluso cuando el valor final parece correcto.
+El **metadato** es la información de contexto que permite entender el dato. La FDA da un ejemplo sencillo: el número 23 no significa nada sin saber, entre otras cosas, su unidad [2].
 
-### Dato, información y metadato
+En cromatografía, el valor informado es solo la punta. El archivo original, la secuencia, el usuario, la hora, el método y los parámetros de integración cuentan el resto de la historia.
 
-- **Dato:** representación de una observación, medición o actividad.
-- **Información:** dato interpretado dentro de un contexto.
-- **Metadato:** información que describe el dato y permite comprender su significado, origen y procesamiento.
+## ALCOA+ letra por letra
 
-En cromatografía, el resultado reportado es solo una parte. El archivo original, fecha, usuario, secuencia, método, parámetros de integración, cambios y audit trail proporcionan contexto. Sin ellos, el número final puede no ser evaluable.
+ALCOA son las cinco letras históricas. El signo + agrega cuatro atributos. La autoridad británica MHRA aclara que la exigencia es la misma con cualquiera de las dos siglas, porque los datos siempre deben ser completos, consistentes, duraderos y disponibles [3].
 
-
-## Qué significa ALCOA+
-
-MHRA explica que ALCOA comprende cinco atributos históricos y que el signo “+” enfatiza cuatro atributos adicionales: completo, consistente, duradero y disponible [2]. Estos principios se aplican tanto a datos en papel como electrónicos o híbridos.
-
-## A: Attributable — Atribuible
-
-Debe ser posible identificar quién realizó una actividad, registró el dato, hizo una modificación o aprobó una decisión.
-
-Controles asociados:
-
-- usuarios individuales;
-- firmas identificables;
-- fecha y hora;
-- roles y permisos;
-- trazabilidad de cambios;
-- prohibición de credenciales compartidas.
-
-
-## L: Legible — Legible
-
-El dato debe poder leerse y comprenderse durante el periodo de retención. La legibilidad incluye preservar significado, unidades, contexto y secuencia.
-
-Controles asociados:
-
-- tinta permanente cuando aplica;
-- escritura clara;
-- formatos sin campos ambiguos;
-- archivos en formatos mantenibles;
-- protección frente a degradación;
-- migraciones verificadas.
-
-Un archivo electrónico técnicamente existente pero ilegible por obsolescencia del software no cumple el propósito.
-
-## C: Contemporaneous — Contemporáneo
-
-El registro debe realizarse en el momento en que ocurre la actividad o tan pronto como el procedimiento justificado lo permita. El registro retrospectivo aumenta el riesgo de omisión, reconstrucción y error.
-
-
-## O: Original — Original o copia fiel
-
-Debe conservarse el primer registro capturado o una copia que preserve de manera verificada el contenido, significado y metadatos relevantes.
-
-Una transcripción no se convierte automáticamente en original. Cuando se transcribe información, deben controlarse el registro fuente, la verificación y la relación entre ambos.
-
-
-## A: Accurate — Exacto
-
-El dato debe representar correctamente la observación o actividad. La exactitud depende de instrumentos, métodos, cálculos, transferencia, configuración y revisión.
-
-Controles asociados:
-
-- calibración y mantenimiento;
-- métodos validados o verificados;
-- fórmulas controladas;
-- revisión de transcripciones;
-- validación de sistemas computarizados;
-- controles de acceso y cambios.
-
-ALCOA no significa que todo dato deba ser perfecto desde el primer intento. Un error puede corregirse si se conserva el original, se identifica la corrección, se registra la razón cuando corresponde y se mantiene trazabilidad.
-
-## +: Complete — Completo
-
-Debe conservarse el conjunto de datos necesario, incluidos resultados repetidos, fallidos, descartados, modificaciones y metadatos pertinentes.
-
-Seleccionar solo datos favorables altera la historia. La FDA señala que los datos CGMP incluyen los generados durante pruebas y actividades requeridas, y que deben preservarse de acuerdo con los requisitos aplicables [1].
-
-
-## +: Consistent — Consistente
-
-La secuencia de eventos, fechas y tiempos debe seguir un orden lógico. Los datos deben utilizar unidades, formatos y criterios controlados.
-
-Señales de inconsistencia:
-
-- aprobación anterior a la ejecución;
-- resultados fechados antes de preparar la muestra;
-- lotes identificados de forma diferente entre sistemas;
-- marcas de tiempo desalineadas;
-- numeración sin secuencia ni explicación.
-
-## +: Enduring — Duradero
-
-Los datos deben conservarse en un medio controlado durante el periodo requerido. Una nota adhesiva o un archivo local temporal no son medios adecuados para datos regulados.
-
-Controles asociados:
-
-- registros oficiales;
-- almacenamiento protegido;
-- copias de seguridad;
-- planes de recuperación;
-- control de archivo;
-- verificación de migraciones;
-- protección física y lógica.
-
-## +: Available — Disponible
-
-Los datos deben estar accesibles para revisión, auditoría, inspección y toma de decisiones durante el periodo de conservación.
-
-Disponibilidad no significa acceso irrestricto. Significa recuperación oportuna por usuarios autorizados, con protección contra modificación o pérdida.
-
-## Resumen práctico de ALCOA+
-
-| Principio | Pregunta de control | Riesgo típico |
+| Principio | Pregunta de control | Señal de alarma |
 |---|---|---|
-| Atribuible | ¿Quién hizo o cambió esto? | Usuarios compartidos |
-| Legible | ¿Puede interpretarse durante toda la retención? | Escritura o archivo ilegible |
-| Contemporáneo | ¿Se registró cuando ocurrió? | Registro retrospectivo |
-| Original | ¿Se conserva la fuente o copia fiel? | Eliminar archivo y guardar impresión incompleta |
-| Exacto | ¿Representa correctamente la actividad? | Fórmula o transcripción errónea |
-| Completo | ¿Incluye todos los datos pertinentes? | Ocultar repeticiones o fallos |
-| Consistente | ¿La secuencia es lógica y controlada? | Fechas contradictorias |
-| Duradero | ¿Está en un medio permanente y protegido? | Notas temporales |
-| Disponible | ¿Puede recuperarse cuando se necesita? | Respaldo inaccesible |
+| **A**tribuible | ¿Quién lo hizo o lo cambió, y cuándo? | Usuario y clave compartidos |
+| **L**egible | ¿Se entenderá durante toda la conservación? | Tachones o archivos que ya no abren |
+| **C**ontemporáneo | ¿Se registró mientras ocurría? | Llenar el formato al final del turno |
+| **O**riginal | ¿Está la primera captura o una copia fiel? | Tirar la hoja donde se anotó primero |
+| **E**xacto (*accurate*) | ¿Dice la verdad de lo que pasó? | Fórmulas sin verificar |
+| **+** Completo | ¿Está todo, también lo que salió mal? | Repeticiones que nadie menciona |
+| **+** Consistente | ¿La secuencia tiene sentido? | Aprobado antes de ejecutado |
+| **+** Duradero | ¿El medio aguanta el tiempo exigido? | Notas adhesivas, papel térmico |
+| **+** Disponible | ¿Se puede recuperar cuando se pida? | Un respaldo que nadie ha probado |
 
-## Cómo se aplica en registros en papel y electrónicos
+### A: atribuible
 
-Los principios no pertenecen exclusivamente a sistemas informáticos. Cada medio tiene riesgos específicos.
+Debe poder identificarse a la persona o al sistema que hizo la tarea y el momento. Lo mismo vale para correcciones y eliminaciones [4]. Por eso las cuentas compartidas son un problema serio: la FDA indica que impiden identificar a un individuo y que un sistema así no cumple los requisitos de fabricación [2].
 
-### Registros en papel
+### L: legible
 
-Buenas prácticas:
+Cualquier persona autorizada debe poder leerlo y entenderlo sin dudas. En datos electrónicos, a veces legible incluye poder interactuar con ellos: buscar, ampliar, ver tendencias [4].
 
-- utilizar formatos vigentes y controlados;
-- registrar directamente en el documento oficial;
-- usar tinta indeleble cuando el procedimiento lo establezca;
-- no dejar espacios que puedan completarse indebidamente;
-- corregir sin ocultar el dato original;
-- identificar autor y fecha de la corrección;
-- justificar cambios cuando corresponda;
-- proteger los registros contra pérdida o deterioro.
+### C: contemporáneo
 
-Prácticas problemáticas:
+Se escribe mientras sucede [4]. Anotar la temperatura a las 6 de la tarde «porque se me pasó la de las 10» no es un registro contemporáneo. Lo correcto es registrar la omisión como desviación.
 
-- lápiz no autorizado;
-- corrector líquido;
-- sobreescritura;
-- hojas sueltas no controladas;
-- firmas anticipadas;
-- completar registros por otra persona sin trazabilidad;
-- copiar datos desde notas personales.
+### O: original o copia fiel
 
-### Sistemas electrónicos
+El original es la primera captura de la información. Si nació en formato dinámico, debe seguir disponible así [4]. Una impresión de un espectro no reemplaza el archivo, porque el archivo se puede reprocesar y la impresión no [2].
 
-Controles habituales:
+### A: exacto
 
-- cuenta única por usuario;
-- autenticación adecuada;
-- roles de mínimo privilegio;
-- audit trail habilitado;
-- relojes sincronizados;
-- respaldo y recuperación probados;
-- validación según uso previsto;
-- control de configuración;
-- revisión de accesos;
-- conservación de datos y metadatos;
-- gestión de cambios;
-- segregación de funciones cuando sea necesaria.
+El registro representa con verdad los hechos [4]. Detrás hay equipos calificados y calibrados, métodos validados, fórmulas controladas y una segunda persona que revisa.
 
-La FDA advierte que compartir credenciales dificulta atribuir acciones. También espera que los controles impidan modificación o exclusión no autorizada de datos [1].
+### Completo, consistente, duradero y disponible
 
-### Sistemas híbridos
+- **Completo:** incluye repeticiones, resultados fuera de especificación y pruebas abortadas. Mostrar solo lo que salió bien cambia la historia.
+- **Consistente:** fechas y horas en orden lógico, con unidades y formatos definidos.
+- **Duradero:** en un medio que resista. La OMS pide evitar el papel sensible al calor o a la luz, o sacar copias fieles certificadas cuando no se pueda [1].
+- **Disponible:** se recupera a tiempo para una revisión, una auditoría o una inspección.
 
-Cuando papel y sistemas electrónicos forman un mismo proceso, el procedimiento debe definir cuál es el registro oficial, qué metadatos se conservan, quién revisa cada componente y cómo se relacionan entre sí. Revisar solo una transcripción en papel puede ser insuficiente si el archivo electrónico contiene el contexto necesario.
+## Qué exige la norma colombiana
 
-## Ciclo de vida y gobernanza de datos
+En Colombia no hay una resolución que se llame «ALCOA». Pero el manual de Buenas Prácticas de Manufactura de la Resolución 1160 de 2016, obligatorio para quienes fabrican medicamentos que se comercializan en el país, pide casi lo mismo [5]:
 
-La integridad debe protegerse desde la creación hasta la disposición final.
-
-### Etapas habituales
-
-El ciclo comprende captura, procesamiento, revisión, reporte, transferencia, uso, almacenamiento, recuperación, archivo y disposición. Un control fuerte al inicio no compensa una migración defectuosa o un archivo inaccesible.
-
-### Gobernanza de datos
-
-La gobernanza define responsabilidades, procesos y controles para asegurar que los datos sean confiables. MHRA enfatiza que debe existir un enfoque organizacional, no únicamente controles técnicos [2].
-
-Incluye:
-
-- políticas;
-- roles y rendición de cuentas;
-- clasificación de criticidad;
-- diseño de procesos;
-- cultura de reporte;
-- capacitación;
-- supervisión;
-- métricas;
-- investigación;
-- gestión de proveedores;
-- revisión de la dirección.
-
-### Riesgo del dato
-
-No todos los datos tienen la misma criticidad. Deben considerarse:
-
-- impacto sobre calidad o seguridad;
-- influencia en decisiones;
-- posibilidad de detectar una alteración;
-- complejidad del proceso;
-- grado de intervención manual;
-- vulnerabilidad del sistema;
-- frecuencia y volumen.
-
-Un dato utilizado para liberar un lote requiere controles más rigurosos que una copia informativa sin función decisoria.
-
-## Audit trails, metadatos y revisión
-
-Un audit trail es un registro seguro, generado por el sistema y con marca de tiempo, que permite reconstruir creación, modificación o eliminación de datos y configuraciones relevantes.
-
-Debe permitir responder:
-
-- qué cambió;
-- quién realizó el cambio;
-- cuándo ocurrió;
-- cuál era el valor anterior;
-- cuál es el nuevo valor;
-- por qué se cambió, cuando el sistema lo exige.
-
-### Tener audit trail no es suficiente
-
-Debe estar:
-
-- habilitado;
-- protegido contra modificación;
-- incluido en la validación;
-- revisado con una frecuencia basada en riesgo;
-- disponible durante la retención;
-- vinculado al registro evaluado.
-
-MHRA indica que la necesidad y extensión de la revisión debe basarse en riesgo y en la capacidad del audit trail para aportar evidencia relevante [2,3].
-
-### Qué revisar
-
-Según el riesgo, la revisión puede incluir cambios de resultados, reintegraciones, anulaciones, cambios de método, modificaciones de fecha, secuencias abortadas, reanálisis, privilegios y configuraciones. Debe realizarla personal competente con independencia apropiada.
-
-## Riesgos frecuentes de integridad de datos
-
-Los fallos más habituales incluyen usuarios compartidos, registros retrospectivos, notas o archivos no oficiales, pruebas no reportadas, audit trails desactivados, hojas de cálculo modificables, transcripciones sin verificación, eliminación prematura de datos y accesos excesivos. También deben considerarse presiones de productividad o culturas que desincentivan reportar errores.
-
-## Controles para proteger la integridad
-
-| Área | Controles posibles |
+| Lo que pide la Resolución 1160 (anexo 1) | Principio que toca |
 |---|---|
-| Personas | Competencia, cuentas individuales, responsabilidades, cultura de reporte |
-| Procedimientos | Registro contemporáneo, correcciones, revisión, manejo de excepciones |
-| Sistemas | Validación, audit trail, permisos, respaldo, sincronización, recuperación |
-| Documentos | Formatos controlados, numeración, emisión y reconciliación |
-| Datos | Revisión completa, metadatos, archivo, migración verificada |
-| Gestión | Evaluación de riesgos, métricas, auditorías, proveedores y revisión directiva |
+| Formatos y registros claros, legibles e indelebles (15.6) | Legible, duradero |
+| Toda modificación firmada y fechada, dejando leer lo original y, si corresponde, el motivo (15.7) | Atribuible, original |
+| Registros conservados al menos un año después del vencimiento del producto terminado (15.8) | Duradero, disponible |
+| Solo personas autorizadas modifican datos electrónicos, con registro de cambios y supresiones, acceso restringido y copias de seguridad (15.9) | Atribuible, completo |
+| Información de fabricación registrada en el momento de cada acción, fechada y firmada (15.27) | Contemporáneo |
 
-### Diseñar el proceso para prevenir errores
+Es una buena respuesta para quien piensa que la integridad de datos es «cosa de la FDA». Si trabajas en control de calidad, compleméntalo con el [curso de Buenas Prácticas de Laboratorio](/curso-de-buenas-practicas-de-laboratorio-bpl).
 
-La integridad mejora cuando el flujo reduce oportunidades de alteración o transcripción:
+## Papel, sistemas electrónicos y registros mixtos
 
-- captura automática desde equipos;
-- campos obligatorios;
-- validaciones de rango;
-- menús controlados;
-- bloqueo de plantillas;
-- integración entre sistemas;
-- alertas por cambios críticos;
-- segregación de funciones.
+### En papel
 
-La automatización también puede introducir riesgos. Debe validarse y controlarse.
+La OMS recomienda, entre otros controles [1]:
 
-La revisión periódica debe confirmar que cada usuario necesita el acceso asignado, que las bajas fueron ejecutadas, que los privilegios administrativos son limitados y que los accesos temporales vencen. Los respaldos deben probarse; no sustituyen un archivo organizado y recuperable.
+- no usar lápiz, borrador ni corrector líquido;
+- corregir con una sola línea, dejando ver lo anterior, con autor, fecha y motivo;
+- controlar la entrega de hojas sueltas y de formatos en blanco numerados;
+- usar cuadernos empastados y foliados;
+- mantener un registro de firmas e iniciales.
+
+### En sistemas electrónicos
+
+La misma guía de la OMS pide controles como estos [1]:
+
+- validar el sistema para el uso que se le dará;
+- una cuenta por persona, sin accesos genéricos;
+- audit trail activo y protegido;
+- permisos según la función: quien genera los datos no debería administrar el sistema;
+- hora sincronizada y no editable por el usuario;
+- respaldos que incluyan los metadatos y que se prueben.
+
+Las hojas de cálculo merecen atención especial. Una plantilla sin proteger se cambia en segundos y no deja rastro.
+
+### En registros mixtos
+
+Si parte del registro está en papel y parte en un sistema, el procedimiento debe decir cuál es el registro oficial, cómo se conectan las dos partes y quién revisa cada una. Pasar de un sistema a papel, o al revés, no elimina la necesidad de controles [3].
+
+## Audit trail: qué es y cómo se revisa
+
+Es un registro electrónico seguro, generado por el computador y con marca de tiempo, que permite reconstruir cómo se creó, modificó o borró un dato [2]. Responde quién, qué, cuándo y por qué.
+
+Tenerlo no basta:
+
+- debe estar encendido, y los usuarios no deben poder modificarlo ni apagarlo; si un administrador lo apaga, eso también queda registrado [3];
+- hay que comprobar cada cierto tiempo que sigue activo [1];
+- alguien tiene que revisarlo.
+
+**¿Quién lo revisa?** La misma persona que revisa el registro, junto con el resto del registro [2].
+
+**¿Cada cuánto?** Si la norma fija una frecuencia para revisar el dato, se usa la misma para su audit trail. Si no la fija, se define con una evaluación de riesgos [2].
+
+**¿Hay que leer todo?** No. No es necesario revisar cada entrada y salida del sistema. Se puede trabajar por excepción, con un reporte validado que señale lo anormal [3]. En un cromatógrafo, por ejemplo, importa ver reintegraciones, inyecciones repetidas, secuencias abortadas y cambios de método.
+
+## Gobernanza de datos y riesgo
+
+La gobernanza es el conjunto de reglas, roles y cultura que cuida los datos. La alta dirección responde por ella y debe crear un ambiente donde se puedan reportar errores, omisiones y fallas con transparencia [1].
+
+La cultura pesa más de lo que parece. La MHRA advierte que no se debe subestimar la conducta que provocan los indicadores, los objetivos y el comportamiento de los directivos [3]. Si a un analista lo miden solo por resultados entregados a tiempo, el sistema lo empuja a callar una repetición.
+
+No todos los datos necesitan el mismo control. Pesan dos preguntas [3]:
+
+1. **Criticidad:** ¿qué decisión depende de este dato? Liberar un lote no es lo mismo que una nota informativa.
+2. **Riesgo:** ¿qué tan fácil es borrarlo, cambiarlo o excluirlo, y qué tan probable es que alguien lo note?
 
 ## Ejemplos aplicados
 
-### Ejemplo 1. Corrección en papel
+*Casos ficticios, con fines didácticos.*
 
-Un analista registra 25,6 °C, pero comprueba que la lectura era 23,6 °C.
+**Corrección en papel.** Una analista anota 25,6 °C y enseguida ve que la lectura era 23,6 °C. Traza una línea sobre 25,6 sin taparlo, escribe 23,6, firma, pone la fecha y anota «error de transcripción». No borra, no usa corrector y no cambia la hoja.
 
-Práctica adecuada:
+**Reintegración cromatográfica.** Un pico queda mal integrado. El analista puede reintegrar si el procedimiento lo permite, con criterio aprobado y justificación científica. Se conservan ambas integraciones y una segunda persona revisa el cambio en el audit trail. Informar solo el valor final no es suficiente.
 
-- conservar visible el valor original;
-- escribir el valor correcto;
-- firmar o identificar;
-- fechar;
-- explicar la razón cuando el procedimiento lo requiera.
+**Registro de cadena de frío.** El auxiliar de bodega encuentra vacía la casilla de las 10 a. m. No la llena «de memoria». Deja la casilla como está, reporta la omisión y busca el dato en el registrador electrónico de la nevera.
 
-Práctica inadecuada:
+## Qué hacer ante una brecha
 
-- borrar;
-- cubrir con corrector;
-- reescribir sin trazabilidad;
-- reemplazar la página.
+1. **Protege la evidencia.** Conserva archivos, audit trails y papeles; restringe accesos si hace falta.
+2. **Delimita el alcance.** Periodo, sistemas, usuarios, productos y decisiones que se apoyaron en esos datos.
+3. **Investiga la causa.** Mira también cargas de trabajo, incentivos y diseño del proceso, no solo a la persona.
+4. **Evalúa el impacto** en los pacientes y en los lotes.
+5. **Corrige en todos los sistemas afectados,** no solo donde se descubrió [3].
+6. **Notifica a la autoridad** cuando la falla sea significativa y pueda afectar la seguridad, la calidad o la eficacia [1].
+7. **Comprueba que la solución funcionó.**
 
-### Ejemplo 2. Reintegración cromatográfica
-
-El analista modifica parámetros de integración.
-
-Debe existir:
-
-- método y criterio aprobado;
-- trazabilidad del cambio;
-- comparación con integración original;
-- justificación científica;
-- revisión independiente;
-- conservación de todas las versiones pertinentes.
-
-No es suficiente reportar el resultado final conforme.
-
-
-## Cómo investigar y remediar una brecha
-
-Una sospecha de integridad de datos requiere respuesta objetiva y proporcional.
-
-### 1. Proteger evidencia
-
-- restringir accesos cuando sea necesario;
-- preservar archivos, registros y audit trails;
-- impedir sobreescritura;
-- documentar cadena de custodia;
-- asegurar respaldos.
-
-### 2. Evaluar alcance
-
-- periodo afectado;
-- sistemas y procesos;
-- productos o estudios;
-- usuarios;
-- decisiones basadas en los datos;
-- clientes o autoridades potencialmente afectados.
-
-### 3. Investigar causa
-
-Considere controles técnicos, procedimientos, competencia, supervisión, cultura, incentivos, recursos y diseño del proceso.
-
-### 4. Evaluar impacto
-
-Determine si los datos siguen siendo confiables y si se requieren análisis adicionales, retención, retiro, notificación o reevaluación de producto.
-
-### 5. Definir CAPA
-
-Las acciones pueden abarcar:
-
-- remediación de datos;
-- revisión retrospectiva;
-- cambios de acceso;
-- validación;
-- rediseño del flujo;
-- gobernanza;
-- supervisión;
-- capacitación específica;
-- indicadores y auditoría.
-
-### 6. Verificar eficacia
-
-La eficacia puede comprobarse mediante revisión de audit trails, muestreo de registros, reducción de excepciones, pruebas de acceso, auditorías dirigidas y seguimiento de tendencias.
-
-Una remediación técnica sin abordar cultura y presión operativa puede ser insuficiente.
+Para el plan de acción te sirven [cómo gestionar una no conformidad](/articulos/gestionar-no-conformidad) y el [curso de desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa).
 
 ## Preguntas frecuentes
 
-### ¿ALCOA+ es una norma certificable?
+### ¿ALCOA+ es una norma que se certifica?
 
-No. Es un conjunto de principios utilizado en guías y expectativas regulatorias para evaluar la confiabilidad de datos. Su aplicación concreta depende del marco GxP y los requisitos vigentes.
+No. Es una sigla que usan las guías de la OMS, la FDA, la MHRA y PIC/S para describir datos confiables. Lo que se inspecciona es el cumplimiento de las buenas prácticas.
 
-### ¿Se permite corregir un dato?
+### ¿Cuál es la diferencia entre ALCOA y ALCOA+?
 
-Sí, cuando la corrección es legítima y trazable. Debe conservarse el dato original, identificarse quién corrigió, cuándo y, cuando corresponda, por qué.
+El signo + agrega completo, consistente, duradero y disponible. En la práctica, la MHRA espera lo mismo con las dos siglas [3].
 
-### ¿Todo sistema debe tener audit trail?
+### ¿Se puede corregir un dato?
 
-Los controles dependen del uso y riesgo. Para sistemas GxP donde los datos pueden crearse, modificarse o eliminarse, el audit trail suele ser un control esencial. Deben consultarse los requisitos específicos y la capacidad técnica.
+Sí, si la corrección es legítima y deja rastro: lo original visible, quién corrigió, cuándo y por qué.
 
-### ¿Una impresión es el registro original?
+### ¿Qué hago si mi equipo es antiguo y no tiene audit trail?
 
-Depende de cómo se genera el dato y qué información conserva. Si el archivo electrónico contiene metadatos o funcionalidad necesaria para reconstruir y evaluar el resultado, la impresión aislada puede ser insuficiente.
+Un sistema antiguo puede apoyarse en controles alternativos, como bitácoras y procedimientos, si se demuestra que funcionan [3]. La OMS los acepta por periodos definidos y con justificación, no para siempre [1].
 
-### ¿Quién debe revisar el audit trail?
+### ¿Una impresión sirve como registro original?
 
-Personal competente, con autoridad y separación apropiada respecto a las actividades revisadas. La frecuencia y alcance deben definirse según riesgo.
-
-
-
-## Conclusión
-
-ALCOA+ permite evaluar si un registro puede sostener una decisión de calidad. Los principios no se limitan a escribir de forma legible o firmar un formato: abarcan identidad, oportunidad, fuente, exactitud, conjunto completo, secuencia, conservación y recuperación.
-
-La integridad de datos depende de tecnología, procedimientos y personas. Los mejores resultados se obtienen cuando los controles se diseñan según el riesgo, la dirección promueve transparencia y los errores pueden reportarse e investigarse sin incentivos para ocultarlos.
+Solo si conserva todo el contenido y el significado. Para datos dinámicos, como un cromatograma o un espectro, la impresión sola no alcanza [2].
 
 ## Lista de verificación ALCOA+
 
-Antes de aprobar un registro crítico, pregunta:
+- [ ] ¿Se sabe quién creó, revisó y modificó el dato?
+- [ ] ¿Se registró en el momento?
+- [ ] ¿Está el original o una copia fiel, con sus metadatos?
+- [ ] ¿Aparecen las repeticiones y los resultados no conformes?
+- [ ] ¿Las fechas y horas tienen un orden lógico?
+- [ ] ¿El audit trail está activo y alguien lo revisó?
+- [ ] ¿Se puede recuperar hoy un registro de hace un año?
+- [ ] ¿Cada persona entra con su propia cuenta?
 
-- [ ] ¿Se identifica quién creó, revisó y modificó el dato?
-- [ ] ¿El dato y su contexto son legibles?
-- [ ] ¿Se registró en el momento apropiado?
-- [ ] ¿Se conserva el original o una copia fiel?
-- [ ] ¿Los cálculos, transferencias y resultados son exactos?
-- [ ] ¿Están incluidos intentos, repeticiones y cambios pertinentes?
-- [ ] ¿La secuencia de eventos es consistente?
-- [ ] ¿El medio de conservación es duradero?
-- [ ] ¿El registro puede recuperarse durante la retención?
-- [ ] ¿Los metadatos y audit trails necesarios están disponibles?
-- [ ] ¿Los accesos y cambios están controlados?
-- [ ] ¿La revisión es proporcional al riesgo del dato?
+## Sigue aprendiendo
 
-**CTA:** [Aplica esta lista de verificación](#lista-de-verificacion-alcoa) en auditorías de registros, laboratorios y sistemas computarizados.
-
-## Artículos relacionados
-
-- [Cómo gestionar una no conformidad](/articulos/gestionar-no-conformidad)
+- [Curso de buenas prácticas de documentación farmacéutica](/curso-de-buenas-practicas-de-documentacion-farmaceutica): curso propio de pago; la primera unidad es gratis.
 - [ISO 9001 explicada de forma sencilla](/articulos/iso-9001-explicada)
-- [Todos los artículos](/articulos)
+- [Documentación del SGC: qué sí y qué no](/articulos/documentacion-sgc-que-si-y-que-no)
 
 ## Referencias
 
-1. U.S. Food and Drug Administration. Data Integrity and Compliance With Drug CGMP: Questions and Answers. 2018. <a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/data-integrity-and-compliance-drug-cgmp-questions-and-answers" target="_blank" rel="noopener noreferrer">Guía oficial FDA</a>
-2. Medicines and Healthcare products Regulatory Agency. GxP Data Integrity Guidance and Definitions. 2018; actualización de página 2021. <a href="https://www.gov.uk/government/publications/guidance-on-gxp-data-integrity" target="_blank" rel="noopener noreferrer">Guía oficial MHRA</a>
-3. Medicines and Healthcare products Regulatory Agency. MHRA GxP Data Integrity Guidance: a GCP perspective. 2019. <a href="https://mhrainspectorate.blog.gov.uk/2019/03/06/mhra-gxp-data-integrity-guidance-part-1-a-gcp-perspective/" target="_blank" rel="noopener noreferrer">Publicación oficial MHRA</a>
-4. International Council for Harmonisation. ICH Q10: Pharmaceutical Quality System. <a href="https://database.ich.org/sites/default/files/Q10%20Guideline.pdf" target="_blank" rel="noopener noreferrer">Guía oficial ICH</a>
-5. International Council for Harmonisation. ICH Q9(R1): Quality Risk Management. <a href="https://database.ich.org/sites/default/files/ICH_Q9%28R1%29_Guideline_Step4_2022_1219.pdf" target="_blank" rel="noopener noreferrer">Guía oficial ICH</a>
-6. U.S. Food and Drug Administration. Culture of Quality: Data Integrity and CGMP Compliance. 2022. <a href="https://www.fda.gov/media/165535/download" target="_blank" rel="noopener noreferrer">Material oficial FDA</a>
+1. World Health Organization. Guideline on data integrity. En: WHO Expert Committee on Specifications for Pharmaceutical Preparations: fifty-fifth report. WHO Technical Report Series, No. 1033, Annex 4 [Internet]. Ginebra: WHO; 2021 [citado 31 dic 2026]. Disponible en: [cdn.who.int](https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/inspections/trs1033-annex4-guideline-on-data-integrity.pdf)
+2. U.S. Food and Drug Administration. Data integrity and compliance with drug CGMP: questions and answers. Guidance for industry [Internet]. Silver Spring: FDA; 2018 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/media/119267/download)
+3. Medicines and Healthcare products Regulatory Agency. 'GXP' data integrity guidance and definitions. Revision 1 [Internet]. Londres: MHRA; mar 2018 [citado 31 dic 2026]. Disponible en: [assets.publishing.service.gov.uk](https://assets.publishing.service.gov.uk/media/5aa2b9ede5274a3e391e37f3/MHRA_GxP_data_integrity_guide_March_edited_Final.pdf)
+4. Pharmaceutical Inspection Co-operation Scheme. PI 041-1: good practices for data management and integrity in regulated GMP/GDP environments [Internet]. Ginebra: PIC/S; 1 jul 2021 [citado 31 dic 2026]. Disponible en: [picscheme.org](https://picscheme.org/docview/4234)
+5. Colombia. Ministerio de Salud y Protección Social. Resolución 1160 de 2016, por la cual se establecen los manuales de Buenas Prácticas de Manufactura y las guías de inspección de laboratorios o establecimientos de producción de medicamentos [Internet]. Diario Oficial 49.840; 10 abr 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1160_2016.htm)
