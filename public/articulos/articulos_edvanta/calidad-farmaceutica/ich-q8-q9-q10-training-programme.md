@@ -1,116 +1,161 @@
 ---
 title: "ICH Q8/Q9/Q10 Training Programme: desarrollo farmacéutico, gestión de riesgos y sistemas de calidad"
-meta_title: "ICH Q8/Q9/Q10 Training: guía del programa oficial"
-meta_description: "El programa de formación oficial de ICH sobre Q8, Q9 y Q10: cómo implementar conjuntamente desarrollo farmacéutico, gestión de riesgos y sistema de calidad."
+meta_title: "ICH Q8, Q9 y Q10: guía para químicos farmacéuticos"
+meta_description: "Qué dicen ICH Q8, Q9(R1) y Q10, cómo se conectan y qué material oficial usar para estudiarlas. Con tablas, caso de planta, autoevaluación y FAQ."
 slug: "/articulos/ich-q8-q9-q10-training-programme"
 canonical: "https://edvanta.co/articulos/ich-q8-q9-q10-training-programme"
 category: "Calidad farmacéutica"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-08-14"
-date_modified: "2026-10-28"
+date_modified: "2026-12-31"
 reading_time: "7 minutos"
-og_title: "ICH Q8/Q9/Q10 Training: guía del programa"
-og_description: "Material oficial de ICH sobre Q8, Q9 y Q10: desarrollo farmacéutico, calidad por diseño, gestión de riesgos y sistema de calidad farmacéutico."
+og_title: "ICH Q8, Q9 y Q10: guía para químicos farmacéuticos"
+og_description: "Qué dicen ICH Q8, Q9(R1) y Q10, cómo se conectan y qué material oficial usar para estudiarlas. Con tablas, caso de planta, autoevaluación y FAQ."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Calidad farmacéutica](/articulos?categoria=calidad-farmaceutica) > ICH Q8/Q9/Q10 Training
-
-**Categoría:** Calidad farmacéutica
-**Autor:** Edvanta · Equipo editorial
-**Publicación:** 14 de agosto de 2026
-**Tiempo de lectura:** 7 minutos
-
 # ICH Q8/Q9/Q10 Training Programme: desarrollo farmacéutico, gestión de riesgos y sistemas de calidad
 
-Si quieres crecer en Quality Assurance, validaciones, desarrollo farmacéutico o producción, este es un recurso que pondría casi como obligatorio. El programa de formación oficial de ICH integra las tres guías que definen la calidad farmacéutica moderna —Q8, Q9 y Q10— y explica cómo implementarlas conjuntamente: desarrollo farmacéutico, gestión del riesgo y sistemas de calidad como un solo sistema coherente.
+ICH Q8, Q9 y Q10 responden tres preguntas: cómo se diseña un medicamento, cómo se manejan sus riesgos y cómo se sostiene su calidad toda la vida del producto [1-3]. El ICH ofrece material de formación para aplicarlas juntas [4].
 
-> **Aviso editorial:** Este artículo ofrece orientación educativa. El material es de acceso abierto; verifica siempre la información en el sitio oficial de ICH.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- explicar en una frase qué aporta cada guía;
+- decir qué cambió en Q9(R1);
+- conectar las tres en un problema real de planta;
+- escoger el material oficial que te toca.
 
-1. [Qué son Q8, Q9 y Q10](#que-son)
-2. [Qué es el Training Programme](#que-es)
-3. [Por qué estudiarlas juntas](#por-que-juntas)
-4. [Para quién es](#para-quien)
-5. [Formato y certificación](#formato)
-6. [Cómo aprovecharlo](#como-aprovechar)
-7. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - Q8 diseña, Q9 decide y Q10 sostiene.
+> - La versión vigente de Q9 es la **R1**, adoptada el 18 de enero de 2023 [2]. Si tu procedimiento cita la de 2005, hay que revisarlo.
+> - En octubre de 2026 el ICH publicó una formación integrada de Q8 a Q12 [5]. Es el mejor punto de partida hoy.
+> - Para aplicar Q9 en tu cargo de calidad te sirve el [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) de Edvanta: 20 horas, COP 120.000 en Colombia si compras al inscribirte o en los primeros 7 días. Certificado de educación informal incluido y primera unidad sin costo.
 
-## Qué son Q8, Q9 y Q10
+## ¿Qué dice cada guía?
 
-Son tres guías de calidad de ICH (International Council for Harmonisation), el organismo que armoniza los requisitos técnicos para el registro de medicamentos entre las principales agencias del mundo:
+**Tabla 1.** Las tres guías en una mirada.
 
-- **ICH Q8 – Pharmaceutical Development.** Define el desarrollo farmacéutico y el concepto de Quality by Design (QbD): diseñar la calidad en el producto desde el desarrollo, no solo verificarla al final.
-- **ICH Q9 – Quality Risk Management.** Establece los principios de gestión de riesgos de calidad: cómo identificar, evaluar, controlar y comunicar los riesgos de forma sistemática.
-- **ICH Q10 – Pharmaceutical Quality System.** Define el sistema de calidad farmacéutico que cubre todo el ciclo de vida del producto, desde el desarrollo hasta la distribución.
+| Guía | Versión | Pregunta que responde | Palabras clave |
+|---|---|---|---|
+| Q8(R2), desarrollo farmacéutico | 2009 [1] | ¿Cómo diseño el producto para que salga bien? | Perfil objetivo, atributos críticos, espacio de diseño |
+| Q9(R1), gestión de riesgos | 2023 [2] | ¿Dónde pongo el esfuerzo? | Riesgo, formalidad, subjetividad |
+| Q10, sistema de calidad | 2008 [3] | ¿Cómo lo sostengo y lo mejoro? | Monitoreo, CAPA, cambios, revisión por la dirección |
 
-## Qué es el Training Programme
+## Q8: ¿qué es diseñar con calidad?
 
-Es el programa de formación oficial de ICH sobre estas tres guías, publicado en el sitio de la organización. Su valor está en que no explica cada guía por separado: muestra cómo se integran en la práctica, que es exactamente lo que las agencias esperan ver en una organización.
+Empieza por el final. Primero se describe el **perfil de calidad objetivo**: dosis, forma, vía y lo que el paciente necesita. De ahí salen los **atributos críticos**, y luego se estudia qué materiales y qué pasos del proceso los afectan [1].
 
-## Por qué estudiarlas juntas
+El **espacio de diseño** es la zona donde ya se demostró que el producto cumple. Moverse dentro de ella no se considera un cambio; salirse, sí [1]. Es una opción, no un requisito: el desarrollo tradicional sigue siendo aceptable.
 
-Las tres guías fueron diseñadas para funcionar como un sistema:
+## Q9(R1): ¿qué cambió?
 
-- **Q8 define el producto y el proceso** (diseño de calidad).
-- **Q9 define cómo se gestionan los riesgos** en cada decisión.
-- **Q10 define el sistema de calidad** que sostiene todo el ciclo de vida.
+Los dos principios se mantienen. La evaluación del riesgo se basa en ciencia y se conecta con la protección del paciente. Y el esfuerzo debe ser proporcional al riesgo [2].
 
-Estudiarlas por separado da una visión incompleta. El programa de ICH las presenta integradas, que es como se aplican en la industria real y como se evalúan en las inspecciones.
+La revisión desarrolló temas que se hacían mal:
 
-## Para quién es
+- **Formalidad.** Es una escala, no un sí o un no. Más incertidumbre, más importancia o más complejidad piden más rigor [2].
+- **Tiempo.** La falta de recursos no justifica usar menos formalidad de la que corresponde [2].
+- **Subjetividad.** Dos equipos pueden calificar distinto el mismo riesgo. Hay que reconocerlo y reducirlo [2].
 
-- **QbD y desarrollo farmacéutico:** el marco oficial de calidad por diseño.
-- **QA:** el sistema de calidad farmacéutico explicado por su autor.
-- **Risk Management:** la guía Q9 en contexto.
-- **Validaciones:** cómo se integran las validaciones en el sistema de calidad.
-- **Producción:** el ciclo de vida del producto y el control de procesos.
+En la práctica: no toda decisión necesita un análisis de modos de falla de veinte filas. Pero escribir «riesgo bajo» sin explicar por qué tampoco es gestión de riesgos.
 
-## Formato y certificación
+## Q10: ¿qué debe tener el sistema?
 
-El material es el training programme oficial de ICH, de acceso abierto y gratuito. No debe confundirse con una certificación profesional: su valor está en el contenido, no en un documento. Si tu objetivo es certificación, combínalo con formación certificada en tu área.
+Q10 busca tres objetivos: lograr el producto, mantener el estado de control y facilitar la mejora continua [3]. Se apoya en cuatro elementos:
 
-## Cómo aprovecharlo
+1. seguimiento del desempeño del proceso y la calidad del producto;
+2. acciones correctivas y preventivas (CAPA);
+3. gestión de cambios;
+4. revisión por la dirección [3].
 
-1. **Estúdialo después de los fundamentos.** Si eres nuevo, primero completa un curso de fundamentos de calidad (como el de la OPS) y luego este programa.
-2. **Conéctalo con tus procedimientos.** Revisa cómo tu organización aplica QbD, gestión de riesgos y el sistema de calidad frente a lo que enseña ICH.
-3. **Úsalo en entrevistas.** Poder explicar cómo se integran Q8, Q9 y Q10 es una señal clara de madurez profesional en calidad.
+Y en dos facilitadores que atraviesan todo: la gestión del conocimiento y la gestión de riesgos [3].
+
+## ¿Cómo se conectan?
+
+**Tabla 2.** El mismo problema visto por las tres guías. Ejemplo de Edvanta.
+
+| Momento | Pregunta | Guía |
+|---|---|---|
+| Desarrollo | ¿Qué humedad del granulado afecta la disolución? | Q8 |
+| Evaluación | Si se sale de rango, ¿qué tan grave es y con qué frecuencia pasa? | Q9 |
+| Rutina | ¿La tendencia de los últimos 30 lotes se está moviendo? | Q10 |
+| Cambio | ¿Un secador nuevo cambia lo que sabíamos? | Q8, Q9 y Q10 |
+
+Cuando una empresa trabaja las tres por separado, el conocimiento del desarrollo se queda en una carpeta y la planta vuelve a descubrirlo a punta de desviaciones.
+
+## ¿Rigen en Colombia?
+
+El INVIMA participa en el ICH como observador [6]. La norma que se inspecciona es la Resolución 1160 de 2016. Su anexo 1 pide investigar y registrar las desviaciones, y exige un plan maestro de validación [7]. Las guías ICH te ayudan a cumplirla mejor; no la reemplazan.
+
+## Caso docente: cinco desviaciones iguales
+
+*Caso ficticio, creado para enseñar.*
+
+**Situación.** En seis meses, cinco lotes de una tableta salieron con dureza baja. Cada vez se cerró la desviación con «se reentrenó al operario».
+
+**La mirada de Q10.** Cinco eventos iguales no son cinco casos: son una tendencia. La CAPA no sirvió.
+
+**La mirada de Q9.** Se reúnen producción, calidad y desarrollo. Antes de calificar, cada área escribe su puntaje por aparte. Producción pone la probabilidad en alta; calidad, en baja. Esa diferencia obliga a mirar datos.
+
+**La mirada de Q8.** El informe de desarrollo, de hace ocho años, decía que la dureza cae cuando el granulado queda muy seco. Nadie en planta lo había leído.
+
+**La solución.** Se controla la humedad final, se corrige el procedimiento y se sigue la tendencia por diez lotes.
+
+**Qué enseña el caso.** La respuesta ya existía. Faltaba gestión del conocimiento.
+
+## Autoevaluación
+
+**1.** ¿El espacio de diseño es obligatorio?
+
+**2.** Un equipo no tiene tiempo y hace una evaluación de riesgos ligera para un tema crítico. ¿Lo acepta Q9(R1)?
+
+**3.** Nombra los cuatro elementos de Q10.
+
+**Respuestas.** 1: No, es opcional. 2: No. La falta de recursos no justifica bajar la formalidad. 3: Seguimiento de proceso y producto, CAPA, gestión de cambios y revisión por la dirección.
 
 ## Preguntas frecuentes
 
-### ¿El programa es gratuito?
+### ¿La formación del ICH es gratuita?
 
-Sí. El training programme de ICH es de acceso abierto en el sitio oficial.
+Sus materiales se descargan de la página del ICH [4]. Están en inglés y no son un curso con tutor ni con evaluación.
 
-### ¿Otorga certificado?
+### ¿Cuál material uso, el de 2024 o el de 2026?
 
-No se anuncia certificación profesional. Es material oficial de capacitación, no un curso certificado.
+Empieza por el integrado de octubre de 2026, que incluye Q9 a Q12 y trae una visión general [5]. Usa el de marzo de 2024 para los talleres de aplicación conjunta.
 
-### ¿Necesito experiencia previa?
+### ¿Qué estudio primero?
 
-Es recomendable tener fundamentos de calidad farmacéutica antes de estudiarlo.
+Q9(R1). Es corta y la vas a usar desde el primer día, trabajes donde trabajes. Después Q10 y al final Q8.
 
-### ¿Está en español?
+### ¿Hay capacitación en español con casos?
 
-El material oficial de ICH está en inglés.
+Sí. En Edvanta están el curso de [gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica), el de [desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa) y el de [gestión de calidad](/curso-de-gestion-de-calidad-farmaceutica). Cuestan COP 120.000 cada uno en los primeros 7 días y duran 20 horas. El certificado es de educación informal y la primera unidad se ve sin costo.
 
-### ¿Dónde accedo?
+## Lista de verificación
 
-En el sitio oficial de ICH: [ich.org](https://ich.org/page/training-programme-q8q9q10-0).
+- [ ] Mis procedimientos citan Q9(R1), no la versión de 2005
+- [ ] Las evaluaciones de riesgo explican por qué se eligió su nivel de formalidad
+- [ ] Reviso desviaciones repetidas como tendencia
+- [ ] La planta tiene acceso a los informes de desarrollo
+- [ ] La dirección revisa la calidad con datos y deja decisiones escritas
 
----
+## Para seguir aprendiendo
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. Este recurso es oficial de ICH y de acceso abierto.
+- Lecturas: [ICH Q2(R2) y Q14](/articulos/ich-q2r2-q14-training-validacion-analitica) y [BPM: por dónde empezar](/articulos/ops-calidad-buenas-practicas-manufactura).
 
-**Referencias:**
+## Aviso editorial
 
-[1] ICH. *Training Programme for ICH Q8/Q9/Q10*.
+Contenido educativo para profesionales y estudiantes. No reemplaza la norma vigente. Edvanta no representa al ICH.
 
-## Fuentes y recursos
+## Referencias
 
-- [ich.org](https://ich.org/page/training-programme-q8q9q10-0)
-
-Enlaces consultados para esta guía. Verifica siempre la versión vigente del documento o de la ficha técnica.
+1. International Council for Harmonisation. ICH harmonised tripartite guideline: pharmaceutical development Q8(R2) [Internet]. Ginebra: ICH; 2009 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/Q8%28R2%29%20Guideline.pdf)
+2. International Council for Harmonisation. ICH harmonised guideline: quality risk management Q9(R1) [Internet]. Ginebra: ICH; 2023 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/ICH_Q9%28R1%29_Guideline_Step4_2022_1219.pdf)
+3. International Council for Harmonisation. ICH harmonised tripartite guideline: pharmaceutical quality system Q10 [Internet]. Ginebra: ICH; 2008 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/Q10%20Guideline.pdf)
+4. International Council for Harmonisation. Q8/Q9/Q10: implementation of Q8, Q9 and Q10: training material [Internet]. Ginebra: ICH; 2024 [citado 31 dic 2026]. Disponible en: [ich.org](https://ich.org/training-materials/q8-9-10-training/)
+5. International Council for Harmonisation. Q8–Q12: integrated training on pharmaceutical development, quality risk management, quality systems and lifecycle management: training material [Internet]. Ginebra: ICH; oct 2026 [citado 31 dic 2026]. Disponible en: [ich.org](https://ich.org/training-materials/q8-12-training/)
+6. International Council for Harmonisation. Members and observers: INVIMA, Colombia [Internet]. Ginebra: ICH; 2026 [citado 31 dic 2026]. Disponible en: [ich.org](https://ich.org/members-observers/)
+7. Colombia. Ministerio de Salud y Protección Social. Resolución 1160 de 2016, por la cual se establecen los manuales de Buenas Prácticas de Manufactura y las guías de inspección de laboratorios o establecimientos de producción de medicamentos [Internet]. Diario Oficial 49.840; 10 abr 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1160_2016.htm)

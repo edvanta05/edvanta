@@ -1,178 +1,213 @@
 ---
 title: "Cómo iniciar en gestión de proyectos sin experiencia previa"
-meta_title: "Cómo iniciar en gestión de proyectos sin experiencia: guía práctica"
-meta_description: "Pasos para construir una base inicial en gestión de proyectos y practicar con casos pequeños o internos. Ejercicios, herramientas y ruta de formación."
+meta_title: "Cómo iniciar en gestión de proyectos si eres farmacéutico"
+meta_description: "Guía para químicos farmacéuticos: haz tu primer proyecto en cuatro semanas, con acta, cronograma, riesgos y cierre. Incluye ejemplo y curso para seguir."
 slug: "/articulos/como-iniciar-en-gestion-de-proyectos"
 canonical: "https://edvanta.co/articulos/como-iniciar-en-gestion-de-proyectos"
 category: "Gestión de proyectos"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-07-08"
-date_modified: "2026-10-28"
-reading_time: "10 minutos"
-og_title: "Cómo iniciar en gestión de proyectos sin experiencia previa"
-og_description: "Guía práctica para empezar en gestión de proyectos desde cero: ejercicios, herramientas, errores que evitar y ruta de formación recomendada."
+date_modified: "2026-12-31"
+reading_time: "9 minutos"
+og_title: "Cómo iniciar en gestión de proyectos si eres farmacéutico"
+og_description: "Guía para químicos farmacéuticos: haz tu primer proyecto en cuatro semanas, con acta, cronograma, riesgos y cierre. Incluye ejemplo y curso para seguir."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Gestión de proyectos](/articulos?categoria=gestion-de-proyectos) > Cómo iniciar en gestión de proyectos
-
-**Categoría:** Gestión de proyectos
-**Autor:** Edvanta - Equipo editorial
-**Publicación:** 8 de julio de 2026
-**Última actualización:** 14 de julio de 2026
-**Tiempo de lectura:** 10 minutos
-
 # Cómo iniciar en gestión de proyectos sin experiencia previa
 
-Nadie te va a dar un proyecto de un millón de dólares para que aprendas. Pero puedes empezar con lo que tienes a mano: un evento, una mejora en tu área, una iniciativa personal. La gestión de proyectos se aprende haciendo, y cuanto más pequeño el primer proyecto, más rápido el aprendizaje. El [curso de gestión de proyectos](/curso-de-gestion-de-proyectos) te da las bases estructuradas para planificar, ejecutar y cerrar proyectos con método.
+Para iniciar en gestión de proyectos no necesitas un cargo: necesitas un problema pequeño, una fecha y cuatro documentos cortos. Escoge una mejora de tu servicio farmacéutico o laboratorio, termínala en cuatro semanas y guarda la evidencia. Ese primer proyecto vale más en una entrevista que una lista de definiciones.
 
-> **Aviso editorial:** Este artículo ofrece orientación educativa. La práctica de gestión de proyectos debe adaptarse al contexto y los requisitos de cada organización.
+Al terminar esta lectura podrás:
 
-## Tabla de contenido
+- reconocer qué es un proyecto y qué es trabajo de rutina;
+- escribir un acta de una página;
+- armar un cronograma y una lista de riesgos;
+- cerrar y contar el resultado con datos.
 
-1. [El mito de la experiencia previa](#el-mito-de-la-experiencia-previa)
-2. [Tu primer proyecto: dónde encontrarlo](#tu-primer-proyecto-donde-encontrarlo)
-3. [Ejercicio práctico guiado](#ejercicio-practico-guiado)
-4. [Herramientas gratuitas para empezar](#herramientas-gratuitas-para-empezar)
-5. [Cómo documentar tu experiencia](#como-documentar-tu-experiencia)
-6. [Errores del principiante](#errores-del-principiante)
-7. [Ruta de formación recomendada](#ruta-de-formacion-recomendada)
-8. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - Un proyecto es un esfuerzo **temporal** para lograr uno o más objetivos [1].
+> - Tus cuatro documentos: acta, cronograma, riesgos y cierre.
+> - En farmacia, muchos proyectos son de calidad. Por eso la capacitación que mejor complementa esta guía es el [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica): 20 horas, COP 120.000 en Colombia si compras al inscribirte o en los primeros 7 días, con certificado de educación informal incluido. La primera unidad se ve sin costo.
 
-## El mito de la experiencia previa
+## ¿Qué es un proyecto y qué no lo es?
 
-"Para gestionar proyectos necesitas experiencia, y para tener experiencia necesitas que te den un proyecto." Esa paradoja desanima a muchos. La realidad es que gestionas proyectos todo el tiempo sin llamarlos así:
+Un proyecto empieza y termina. La rutina se repite.
 
-- Organizar un evento de fin de año (presupuesto, proveedores, invitados, fecha límite).
-- Coordinar una mudanza (inventario, transporte, cronograma, imprevistos).
-- Implementar un cambio en tu área (nuevo formato, nuevo procedimiento, nuevo software).
-- Planificar unas vacaciones familiares (destino, vuelos, alojamiento, actividades, presupuesto).
+**Tabla 1.** Diferencias en farmacia.
 
-Cada una de estas actividades tiene alcance, tiempo, costo, interesados y riesgos. Si las abordas con método, estás gestionando proyectos. La diferencia entre el principiante y el profesional no es el tamaño del proyecto: es el método. Si además quieres que tus proyectos sean más eficientes eliminando desperdicios, el [curso de Lean](/curso-de-lean) te enseña a optimizar el flujo de trabajo y reducir lo que no agrega valor.
+| Trabajo de rutina | Proyecto |
+|---|---|
+| Registrar la temperatura cada día | Implementar un sistema nuevo de monitoreo |
+| Dispensar | Reducir los errores al dispensar medicamentos parecidos |
+| Hacer el análisis de un lote | Validar y transferir un método analítico |
+| Radicar un trámite | Preparar en seis meses el expediente de un producto |
 
-## Tu primer proyecto: dónde encontrarlo
+La gestión de proyectos reúne las prácticas para dirigir, iniciar, planear, controlar y cerrar ese esfuerzo, y para motivar a quienes participan [1].
 
-No esperes a que te asignen un proyecto formal. Busca uno en tu entorno inmediato:
+## ¿Por qué le sirve a un químico farmacéutico?
 
-- **En tu trabajo actual:** ¿hay un proceso que podría mejorarse? ¿un informe que nadie ha automatizado? ¿una capacitación que hace falta? Propón mejorarlo como un mini-proyecto: define el entregable, el plazo, los pasos y el resultado esperado.
-- **En tu comunidad o universidad:** organiza una charla, una jornada de limpieza, una colecta. Son proyectos reales con presupuesto, voluntarios, permisos y fecha límite.
-- **En tu vida personal:** planifica un evento familiar, una remodelación pequeña, un viaje. Aplica las cinco fases: inicia, planifica, ejecuta, monitorea y cierra.
+Porque ya haces proyectos, aunque no los llames así. La revista de los farmacéuticos de hospital de Estados Unidos dedicó un artículo en 2024 a cómo incorporar esta disciplina en la profesión [2].
 
-Lo importante no es la escala, sino que practiques el método completo: definir el alcance, planificar actividades, asignar responsables, controlar el avance y documentar el cierre.
+También se puede aprender haciendo. Un curso de dos semestres puso a estudiantes de farmacia a ejecutar un proyecto real de mejora en un sistema de salud: escribieron el acta, definieron entregables y presentaron resultados. Al final se sentían más capaces de gestionar proyectos y de innovar [3].
 
-## Ejercicio práctico guiado
+Estos son cargos y tareas donde se usa:
 
-Toma una iniciativa pequeña de tu entorno y aplícale este método:
+- **Asuntos regulatorios:** cronograma de un registro o una renovación.
+- **Calidad:** cierre de un plan de acción después de una auditoría.
+- **Validación:** plan, protocolos, ejecución e informe.
+- **Servicio farmacéutico:** apertura de un área o cambio de software.
 
-### Fase 1: Inicio (30 minutos)
+## Paso 1. Encuentra tu primer proyecto
 
-Responde por escrito:
+Debe cumplir cuatro condiciones:
 
-- ¿Qué problema resuelve o qué oportunidad aprovecha este proyecto?
-- ¿Qué se va a entregar al final? (sé específico: no "mejorar la comunicación", sino "un tablero de anuncios actualizado semanalmente con los indicadores del área").
-- ¿Qué NO incluye este proyecto? (tan importante como lo que sí).
-- ¿Quiénes son los interesados? (quién se beneficia, quién puede bloquear, quién necesita estar informado).
-- ¿Cuál es la fecha límite?
-- ¿Cuál es el presupuesto disponible (dinero, horas-persona, materiales)?
+1. Se puede terminar en **cuatro semanas**.
+2. Depende de ti y de dos o tres personas más.
+3. Alguien con autoridad lo aprueba.
+4. El resultado se puede **mostrar**.
 
-### Fase 2: Planificación (1 hora)
+**Buenas opciones:** ordenar el control de vencimientos, preparar la capacitación de un procedimiento, crear una lista de medicamentos de nombre parecido o digitalizar un registro.
 
-- **Desglosa el trabajo (EDT simple).** Divide el proyecto en 5-10 paquetes de trabajo. Ejemplo para un evento: conseguir lugar, contratar catering, invitar asistentes, preparar presentación, coordinar logística el día del evento.
-- **Crea un cronograma simple.** Para cada paquete, define: fecha de inicio, fecha de fin, responsable, dependencias (¿qué debe estar listo antes de empezar esto?).
-- **Identifica riesgos.** Haz una lista de al menos 5 cosas que podrían salir mal. Para cada una, define qué harías si ocurre.
-- **Define cómo medirás el éxito.** ¿Asistieron 50 personas? ¿El informe se entrega a tiempo? ¿El proceso redujo el tiempo en un 20%?
+**Malas opciones para empezar:** «mejorar la calidad», «implementar todo el sistema de gestión» o algo que nadie pidió.
 
-### Fase 3: Ejecución (la duración real del proyecto)
+## Paso 2. Escribe el acta en una página
 
-- Comunica el plan a los involucrados.
-- Asigna tareas con fechas claras.
-- Haz seguimiento semanal: ¿qué se logró? ¿qué está bloqueado? ¿qué sigue?
+El **patrocinador** es quien consigue los recursos y toma las decisiones que hacen posible el proyecto. Los **interesados** son quienes lo afectan o resultan afectados [1]. Sin el primero, no empieces.
 
-### Fase 4: Monitoreo (paralelo a la ejecución)
+**Tabla 2.** Un acta real, en versión corta.
 
-- Compara el avance real contra el plan.
-- Si hay desviación, ajusta: ¿renegocias el plazo? ¿reduces el alcance? ¿consigues más recursos?
-- Comunica el estado a los interesados (un correo breve cada semana basta).
+| Campo | Ejemplo: monitoreo de la nevera |
+|---|---|
+| Problema | En la revisión de los registros aparecen fines de semana sin lectura de temperatura |
+| Objetivo | Tener lectura completa los siete días, a partir del 30 del mes |
+| Entregables | Registrador instalado, instructivo aprobado, equipo capacitado |
+| Qué no incluye | Cambiar la nevera ni calificar otras áreas |
+| Patrocinador | Dirección del servicio farmacéutico |
+| Interesados | Auxiliares, mantenimiento, compras y calidad |
+| Fecha y recursos | Cuatro semanas; un registrador; dos horas de capacitación |
 
-### Fase 5: Cierre (30 minutos)
+La fila «qué no incluye» te va a salvar. Cuando alguien diga «ya que estamos…», la lees en voz alta.
 
-- Entrega formal del resultado.
-- Pregunta a los involucrados: ¿qué funcionó bien? ¿qué harías diferente?
-- Documenta tres lecciones aprendidas.
-- Celebra (aunque sea con un café).
+## Paso 3. Divide el trabajo y pon fechas
 
-## Herramientas gratuitas para empezar
+Divide el alcance en paquetes: cada uno con su entregable, su tiempo y su costo. Es lo que la norma llama estructura de desglose del trabajo [1].
 
-No necesitas software costoso. Estas herramientas gratuitas cubren el 90% de lo que necesitas:
+**Tabla 3.** Cronograma del ejemplo.
 
-- **Google Sheets o Excel:** para cronograma (diagrama de Gantt simple), presupuesto, matriz de riesgos, registro de decisiones.
-- **Trello:** para tablero Kanban con columnas "Por hacer", "En progreso", "Bloqueado", "Hecho". Ideal para equipos pequeños.
-- **Google Docs:** para el acta de constitución, el plan de proyecto y el informe de cierre.
-- **Google Calendar:** para hitos y recordatorios.
-- **Papel y post-its:** para lluvia de ideas, EDT y priorización inicial. A veces lo análogo es más rápido.
+| Semana | Paquete | Responsable | Depende de |
+|---|---|---|---|
+| 1 | Comparar y comprar el registrador | Compras | Acta aprobada |
+| 2 | Verificar certificado de calibración e instalar | Mantenimiento | Equipo recibido |
+| 2 y 3 | Escribir y aprobar el instructivo | Tú y calidad | Equipo definido |
+| 3 | Capacitar a los dos turnos | Tú | Instructivo aprobado |
+| 4 | Comprobar siete días completos y cerrar | Tú | Todo lo anterior |
 
-## Cómo documentar tu experiencia
+Con Excel, una hoja de cálculo en línea o un tablero de papel es suficiente. La herramienta no reemplaza la conversación semanal.
 
-Cuando no tienes experiencia laboral en gestión de proyectos, tu portafolio de mini-proyectos es tu mejor carta de presentación. Para cada proyecto que hagas, documenta:
+## Paso 4. Anticipa los riesgos
 
-- **Nombre del proyecto.**
-- **Problema u oportunidad que abordó.**
-- **Alcance:** qué se entregó.
-- **Duración:** fecha de inicio y fin.
-- **Presupuesto:** recursos utilizados.
-- **Equipo:** cuántas personas participaron y tu rol.
-- **Resultado:** qué se logró (con números si es posible: "redujo el tiempo de respuesta en un 30%", "asistieron 80 personas", "se implementó en 3 áreas").
-- **Lecciones aprendidas:** qué harías diferente.
+Pregunta: ¿qué puede salir mal?, ¿qué tan probable es?, ¿qué tanto daño haría? En la industria farmacéutica, la guía ICH Q9(R1) pide que el esfuerzo y la documentación sean proporcionales al nivel de riesgo [4]. Vale igual para tu proyecto.
 
-Guarda esta documentación. Cuando te pregunten en una entrevista "¿has gestionado proyectos?", no digas "no tengo experiencia". Di "organicé un evento para 80 personas con un presupuesto de $500, coordiné a 5 voluntarios y lo entregué en 3 semanas. Esto fue lo que aprendí."
+**Tabla 4.** Riesgos del ejemplo.
 
-## Errores del principiante
+| Riesgo | Probabilidad | Impacto | Qué haces |
+|---|---|---|---|
+| El equipo llega tarde | Media | Alto | Pedir dos cotizaciones con fecha de entrega |
+| Un turno no se capacita | Alta | Medio | Dos sesiones, en horarios distintos |
+| Alarma sin responsable | Media | Alto | Definir quién contesta y a qué número |
 
-- **Querer hacer un proyecto enorme.** Empieza con algo que puedas terminar en 2-4 semanas. El éxito temprano construye confianza; el fracaso en un proyecto sobredimensionado la destruye.
-- **No definir qué NO incluye el proyecto.** Si no pones límites claros, el alcance crecerá sin control. "Ya que estamos organizando la capacitación, ¿podemos también actualizar el manual?" No. Eso es otro proyecto.
-- **No comunicar el avance.** El gestor que solo habla cuando hay problemas genera desconfianza. Comunica semanalmente, aunque sea para decir "todo va según el plan".
-- **No pedir ayuda.** Si algo se está desviando, dilo pronto. Ocultar un retraso lo empeora. Un patrocinador prefiere saber con dos semanas de anticipación que el proyecto se atrasará una semana, a enterarse el día de la entrega.
-- **Confundir actividad con resultado.** "Tuvimos 5 reuniones" no es un logro. "Definimos el alcance y firmamos el acta de constitución" sí lo es.
+## Paso 5. Haz seguimiento y cierra
 
-## Ruta de formación recomendada
+Cada semana responde tres preguntas: ¿qué terminamos?, ¿qué está frenado?, ¿qué sigue? Diez minutos bastan.
 
-1. [Gestión de proyectos](/curso-de-gestion-de-proyectos) — Fundamentos, ciclo de vida, herramientas y roles.
-2. [Lean](/curso-de-lean) — Agrega eficiencia a tus proyectos eliminando desperdicios y mejorando el flujo.
-3. [Lean Six Sigma](/curso-de-lean-six-sigma) — Complementa con análisis de datos y metodología DMAIC para resolver problemas de raíz.
-4. [Power BI](/curso-de-power-bi) — Construye dashboards de avance de proyectos para comunicar con claridad.
-5. [Gestión de calidad](/curso-de-gestion-de-calidad) — Procesos, indicadores y mejora continua aplicados a la gestión de proyectos.
+Si te atrasas, dilo pronto y lleva opciones: más tiempo, menos alcance o más ayuda. En áreas reguladas, un cambio que afecte la calidad pasa por **control de cambios**. No se decide en el pasillo.
 
-También te recomendamos la [ruta de proyectos y mejora de procesos](/articulos/cursos-de-gestion-de-proyectos-con-certificado) de Edvanta, que integra estos cursos en un itinerario de aprendizaje.
+**Para cerrar:** entrega el resultado, recoge las firmas, compara con el objetivo y escribe tres lecciones aprendidas. La norma internacional les dedica un apartado propio [1].
+
+## ¿Método predictivo, ágil o mejora continua?
+
+- **Predictivo.** Planeas todo al inicio. Útil cuando el resultado está claro, como remodelar un área.
+- **Ágil.** Avanzas por ciclos cortos. En Scrum duran un mes o menos, con equipos de unas diez personas o menos [5]. Útil para un tablero de indicadores.
+- **PHVA.** Planear, hacer, verificar y actuar, con pruebas pequeñas. Ojo: de 73 estudios de salud revisados, menos del 20 % documentó por completo una secuencia de ciclos [6]. Si lo usas, mide y escribe.
+
+Lo habitual es mezclarlos: fechas fijas para lo regulado y ciclos cortos para lo que se está diseñando.
+
+## ¿Qué guía estudio: PMBOK o ISO 21502?
+
+La **PMBOK**, del Project Management Institute, va por su octava edición, publicada a finales de 2025. Simplifica la séptima y pone el valor por encima del simple entregable [7]. Muchos cursos todavía enseñan la séptima: pregunta antes de pagar.
+
+**ISO 21502:2020** es la guía internacional. No certifica personas.
+
+**CAPM y PMP** son certificaciones del PMI: la primera para quien empieza, la segunda para quien ya dirige proyectos. No pudimos abrir su página al escribir esta guía, así que no damos requisitos ni precios. Consúltalos en [pmi.org](https://www.pmi.org/certifications).
+
+## ¿Cómo lo pongo en la hoja de vida?
+
+Con hechos que puedas probar. Un modelo ficticio:
+
+> «Coordiné la implementación del monitoreo continuo de una nevera de medicamentos. Cuatro semanas, tres áreas, 11 personas capacitadas. Resultado: 100 % de lecturas en el primer mes».
+
+No digas que fuiste «gerente de proyectos» si no lo fuiste. Y no compartas documentos ni datos de tu empleador.
+
+## Caso para practicar: el proyecto que creció
+
+*Caso ficticio con fines docentes.*
+
+Óscar tiene tres semanas para actualizar el procedimiento de recepción. En la segunda, su jefa pide incluir almacenamiento y devoluciones, «ya que están en eso». La fecha no cambia. ¿Qué hace?
+
+**Análisis.** No dice que no ni que sí. Muestra el acta y lleva tres opciones: a) entregar recepción en la fecha y abrir un segundo proyecto; b) incluir todo con dos semanas más; c) mantener la fecha con otra persona de apoyo. La jefa, que es la patrocinadora, decide. Óscar deja la decisión por escrito.
 
 ## Preguntas frecuentes
 
-### ¿Puedo poner "gestión de proyectos" en mi CV si solo he hecho proyectos pequeños?
+### ¿Puedo empezar sin que me asignen un proyecto?
 
-Sí, siempre que seas honesto sobre la escala. "Gestioné un proyecto de mejora de proceso que redujo el tiempo de respuesta en un 30%" es válido y específico. "Gestioné proyectos" sin detalle no dice nada.
+Sí. Escribe el acta y preséntala. Es más fácil aprobar una página que una idea.
 
-### ¿Qué certificación me conviene si estoy empezando?
+### ¿Cuánto tiempo toma aprender?
 
-El CAPM (Certified Associate in Project Management) del PMI está diseñado para personas con poca experiencia. Requiere 23 horas de formación y un examen. Es un buen punto de partida antes del PMP. También hay certificaciones ágiles como Scrum Master (CSM) o Professional Scrum Master (PSM I).
+Lo básico, el tiempo de tu primer proyecto. Mejorar toma varios, con lecciones escritas en cada uno.
 
-### ¿Ágil o predictivo para empezar?
+### ¿Necesito un software pago?
 
-Aprende los fundamentos de ambos. El enfoque predictivo te da la disciplina de planificar. El enfoque ágil te da la flexibilidad de adaptarte. La mayoría de los proyectos reales usan un híbrido. El [curso de gestión de proyectos](/curso-de-gestion-de-proyectos) cubre las bases de ambos enfoques.
+No para un proyecto pequeño. Una hoja de cálculo y un calendario alcanzan.
 
----
+### ¿Qué curso de gestión de proyectos conviene?
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. El acceso al contenido académico puede ser gratuito. La certificación puede tener un costo opcional, determinado por la plataforma educativa. Edvanta no dicta, certifica ni controla las condiciones académicas de los cursos recomendados.
+Uno que te haga entregar un proyecto completo. Hay un [curso de gestión de proyectos](/curso-de-gestion-de-proyectos) de Edutin Academy, un tercero, que enlazamos, y comparamos otras opciones en [cursos de gestión de proyectos con certificado](/articulos/cursos-de-gestion-de-proyectos-con-certificado).
 
-**Referencias:**
+## Lista de verificación de tu primer proyecto
 
-[1] Project Management Institute. (2021). *A Guide to the Project Management Body of Knowledge (PMBOK Guide)*, 7th Edition.
+- [ ] Problema y objetivo con fecha
+- [ ] Patrocinador que aprobó por escrito
+- [ ] Lista de lo que no incluye
+- [ ] Cronograma con responsables
+- [ ] Al menos tres riesgos con su plan
+- [ ] Reunión semanal de diez minutos
+- [ ] Cierre con dato, firmas y lecciones
 
-[2] Sutherland, J. (2014). *Scrum: The Art of Doing Twice the Work in Half the Time*.
+## Para seguir aprendiendo
 
-## Fuentes y recursos
+**Tabla 5.** Cursos propios de Edvanta según el proyecto que quieras dirigir. Duran 20 horas cada uno.
 
-- [Project Management Institute](https://www.pmi.org/)
-- [ISO 21500: gestión de proyectos](https://www.iso.org/standard/83997.html)
+| Si vas a… | Curso | Precio de inscripción en Colombia |
+|---|---|---|
+| Priorizar riesgos y justificar decisiones | [Gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) | COP 120.000 |
+| Cerrar hallazgos con acciones que funcionen | [Gestión de desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa) | COP 120.000 |
+| Coordinar trámites | [Asuntos regulatorios farmacéuticos en Colombia](/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia) | COP 100.000 |
 
-Fuentes oficiales de referencia. Verifica la versión vigente y su aplicabilidad al contexto de tu organización.
+Ese precio aplica al inscribirte o en los primeros 7 días; después rige el precio de lista que muestra cada ficha. La primera unidad se ve sin costo. El certificado es de educación informal: demuestra lo que estudiaste, no es un título ni garantiza un empleo. Si quieres perfilar el cargo, lee [cómo ser gestor de proyectos sin experiencia](/articulos/como-ser-gestor-de-proyectos-sin-experiencia).
+
+*Contenido educativo. Adapta los formatos a los procedimientos de tu organización.*
+
+## Referencias
+
+1. International Organization for Standardization. ISO 21502:2020: project, programme and portfolio management — guidance on project management [Internet]. Ginebra: ISO; 2020 [muestra pública citada 31 dic 2026]. Disponible en: [cdn.standards.iteh.ai](https://cdn.standards.iteh.ai/samples/74947/d2f2b2e60a8249ab88240adc92be71ad/ISO-21502-2020.pdf)
+2. Ellinger LK, Devabhakthuni S, Linn BS, Posendek KD. Incorporating project management into the profession of pharmacy. Am J Health Syst Pharm. 2024;81(19):e567-e574. doi: [10.1093/ajhp/zxae121](https://doi.org/10.1093/ajhp/zxae121). PMID: [38807534](https://pubmed.ncbi.nlm.nih.gov/38807534/).
+3. Portillo EC, Rothbauer K, Meyer J, Look K, Wopat M, Gruber S, et al. Impact of a novel project management course sequence on innovative thinking in pharmacy students. Curr Pharm Teach Learn. 2021;13(8):982-991. doi: [10.1016/j.cptl.2021.06.005](https://doi.org/10.1016/j.cptl.2021.06.005). PMID: [34294264](https://pubmed.ncbi.nlm.nih.gov/34294264/).
+4. International Council for Harmonisation. ICH harmonised guideline: quality risk management Q9(R1) [Internet]. Ginebra: ICH; 2023 [citado 31 dic 2026]. Disponible en: [database.ich.org](https://database.ich.org/sites/default/files/ICH_Q9%28R1%29_Guideline_Step4_2022_1219.pdf)
+5. Schwaber K, Sutherland J. The Scrum Guide: the definitive guide to Scrum: the rules of the game [Internet]. Scrum Guides; nov 2020 [citado 31 dic 2026]. Disponible en: [scrumguides.org](https://scrumguides.org/scrum-guide.html)
+6. Taylor MJ, McNicholas C, Nicolay C, Darzi A, Bell D, Reed JE. Systematic review of the application of the plan-do-study-act method to improve quality in healthcare. BMJ Qual Saf. 2014;23(4):290-8. doi: [10.1136/bmjqs-2013-001862](https://doi.org/10.1136/bmjqs-2013-001862). PMID: [24025320](https://pubmed.ncbi.nlm.nih.gov/24025320/).
+7. University of Sydney, Centre for Continuing Education. Project management is changing – so what should you know? [Internet]. Sídney: CCE; [citado 31 dic 2026]. Disponible en: [cce.sydney.edu.au](https://cce.sydney.edu.au/article/project-management-is-changing)

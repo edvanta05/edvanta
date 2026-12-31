@@ -1,192 +1,253 @@
-La farmacología general es la materia que explica qué le hace el cuerpo al medicamento (farmacocinética) y qué le hace el medicamento al cuerpo (farmacodinamia). Es la base de todas las farmacologías por sistemas: si dominas la vida media, el volumen de distribución, el aclaramiento, los tipos de receptores y la diferencia entre potencia y eficacia, el resto de la carrera se vuelve mucho más fácil. Esta guía reúne lo que más se evalúa en los parciales, con fórmulas, ejemplos resueltos, errores típicos y preguntas de práctica.
+La farmacología general explica qué le hace el cuerpo al medicamento (farmacocinética) y qué le hace el medicamento al cuerpo (farmacodinamia). Para dominarla necesitas cuatro ideas: volumen de distribución, aclaramiento, vida media y curva dosis-respuesta. Aquí las tienes con fórmulas, ejercicios resueltos y un plan de cuatro semanas.
+
+Al terminar esta guía podrás:
+
+- calcular vida media, dosis de carga y dosis de mantenimiento;
+- leer una curva dosis-respuesta sin confundir potencia y eficacia;
+- predecir qué pasa cuando se agrega un inhibidor o un inductor;
+- escoger un libro y un curso según lo que necesitas.
 
 > **En resumen**
-> - Farmacocinética: absorción, distribución, metabolismo y excreción (ADME), y sus parámetros: biodisponibilidad, volumen de distribución, aclaramiento y vida media.
-> - Farmacodinamia: receptores, agonistas y antagonistas, potencia frente a eficacia e índice terapéutico.
-> - Interacciones y reacciones adversas: por qué ocurren y cómo se clasifican.
-> - Lo que más se pregunta: calcular la vida media y la dosis de carga, y reconocer un antagonismo competitivo en una curva dosis-respuesta.
+>
+> - El **volumen de distribución** decide la dosis de carga. El **aclaramiento** decide la de mantenimiento.
+> - La **vida media** depende de los dos.
+> - Un antagonista competitivo se supera con más agonista; uno no competitivo, no.
+> - ¿Ya eres químico farmacéutico y quieres actualizarte? El [curso de farmacología cardiovascular](/curso-de-farmacologia-cardiovascular) aplica todo esto en casos: 20 horas, COP 100.000 en Colombia si compras al inscribirte o en los primeros 7 días, con certificado de educación informal incluido. La primera unidad se ve sin costo.
 
-## Qué estudia la farmacología general
+## ¿Qué estudia la farmacología general?
 
-La materia se divide en tres bloques que se repiten en casi todos los programas de Química Farmacéutica, Medicina y Enfermería:
+Tres bloques, en casi todos los programas de química farmacéutica, medicina y enfermería:
 
-1. **Farmacocinética:** el recorrido del fármaco por el organismo y cómo se cuantifica.
-2. **Farmacodinamia:** cómo actúa el fármaco sobre su blanco y qué determina la intensidad del efecto.
-3. **Seguridad:** interacciones, reacciones adversas y poblaciones especiales (adultos mayores, embarazo, niños, enfermedad renal o hepática).
+1. **Farmacocinética.** Absorción, distribución, metabolismo y excreción.
+2. **Farmacodinamia.** Cómo actúa el medicamento y qué define la intensidad del efecto.
+3. **Seguridad.** Interacciones, reacciones adversas y poblaciones especiales.
 
-El programa exacto lo define tu universidad; usa esta guía para ordenar el estudio, no como reemplazo del programa.
+El programa exacto lo define tu universidad. Usa esta guía para ordenar el estudio.
 
-## Farmacocinética: el recorrido del fármaco
+## Farmacocinética: ¿qué camino sigue el medicamento?
 
 ### Absorción y biodisponibilidad
 
-La **biodisponibilidad (F)** es la fracción de la dosis que llega sin cambios a la circulación sistémica. Por vía intravenosa es 1 (100 %). Por vía oral suele ser menor porque el fármaco puede no absorberse por completo o ser metabolizado en el intestino y el hígado antes de llegar a la circulación: es el **efecto de primer paso**. Por eso algunos fármacos tienen dosis orales mucho mayores que las intravenosas, o no se usan por vía oral.
+La **biodisponibilidad** describe cuánto medicamento llega a la circulación y a qué velocidad [1]. En los cálculos usamos la fracción F: vale 1 por vía intravenosa y suele ser menor por vía oral.
 
-### Distribución y volumen de distribución
+¿Por qué menor? Por el **efecto de primer paso**: la pared del intestino y el hígado metabolizan una parte antes de que llegue a la sangre [1].
 
-El **volumen de distribución (Vd)** relaciona la cantidad de fármaco en el cuerpo con su concentración en el plasma:
+### Distribución
 
-**Vd = cantidad de fármaco en el cuerpo / concentración plasmática**
+El **volumen de distribución (Vd)** es el volumen teórico en el que tendría que diluirse la dosis para dar la concentración del plasma:
 
-No es un volumen anatómico real. Un Vd pequeño indica que el fármaco se queda sobre todo en el plasma (por ejemplo, porque se une mucho a proteínas plasmáticas); un Vd muy grande indica que se acumula en los tejidos. El Vd es el parámetro que determina la **dosis de carga**.
+**Vd = cantidad en el cuerpo / concentración en plasma**
+
+No es un lugar real. La warfarina se une mucho a proteínas y tiene un volumen pequeño. Otros medicamentos se van a los tejidos y su volumen supera el del cuerpo entero [2].
 
 ### Metabolismo
 
-El metabolismo convierte los fármacos en compuestos más fáciles de eliminar, sobre todo en el hígado:
+Ocurre sobre todo en el hígado [3]:
 
-- **Fase I** (oxidación, reducción, hidrólisis): la realizan principalmente las enzimas del citocromo P450. CYP3A4 participa en el metabolismo de una gran proporción de los medicamentos de uso común, por eso aparece en tantas interacciones.
-- **Fase II** (conjugación): glucuronidación, sulfatación, acetilación, conjugación con glutatión. Suele producir metabolitos más hidrosolubles y fáciles de excretar.
+- **Fase I:** oxidación, reducción o hidrólisis. La protagonista es la familia del citocromo P450.
+- **Fase II:** conjugación, por ejemplo con ácido glucurónico. Produce metabolitos más fáciles de excretar.
 
-Un ejemplo clásico para el parcial es el acetaminofén: a dosis terapéuticas se conjuga, pero en sobredosis se satura esa vía, aumenta un metabolito tóxico (NAPQI) y se agota el glutatión, lo que causa daño hepático. Lo puedes practicar en el [caso clínico de intoxicación por acetaminofén](/casos-clinicos/intoxicacion-por-acetaminofen).
+No siempre van en orden: algunos medicamentos solo pasan por una [3].
+
+**Ejemplo de parcial.** En sobredosis de acetaminofén se forma más NAPQI, un metabolito reactivo que agota el glutatión y daña el hígado [4]. Practícalo en el [caso de intoxicación por acetaminofén](/casos-clinicos/intoxicacion-por-acetaminofen).
 
 ### Excreción y aclaramiento
 
-El riñón elimina fármacos por filtración glomerular y secreción tubular, y parte se reabsorbe. El **aclaramiento (CL)** es el volumen de plasma depurado del fármaco por unidad de tiempo:
+El riñón es la vía principal de salida [5]. El **aclaramiento (CL)** relaciona la velocidad de eliminación con la concentración [6]:
 
-**CL = velocidad de eliminación / concentración plasmática**
+**CL = velocidad de eliminación / concentración en plasma**
 
-El aclaramiento determina la **dosis de mantenimiento**. Si baja la función renal y el fármaco se elimina por el riñón, baja el aclaramiento y hay que ajustar la dosis: lo ves en el [caso clínico de enfermedad renal crónica](/casos-clinicos/enfermedad-renal-cronica).
+Si el riñón falla y el medicamento sale por ahí, el aclaramiento baja y se acumula. Míralo en el [caso de enfermedad renal crónica](/casos-clinicos/enfermedad-renal-cronica).
 
 ### Vida media y estado estacionario
 
-La **vida media (t½)** es el tiempo que tarda la concentración plasmática en reducirse a la mitad. Depende del volumen de distribución y del aclaramiento:
+La **vida media** es el tiempo en que la concentración baja a la mitad:
 
 **t½ = 0,693 × Vd / CL**
 
-Dos consecuencias que se preguntan siempre:
+**Tabla 1.** ¿Por qué se habla de 4 a 5 vidas medias?
 
-- Con dosis repetidas, el **estado estacionario** se alcanza en unas **4 a 5 vidas medias**.
-- Al suspender el fármaco, se elimina casi por completo en unas **4 a 5 vidas medias**.
+| Vidas medias | Queda en el cuerpo al suspender | Avance hacia el estado estacionario |
+|---|---|---|
+| 1 | 50 % | 50 % |
+| 2 | 25 % | 75 % |
+| 3 | 12,5 % | 87,5 % |
+| 4 | 6,3 % | 93,8 % |
+| 5 | 3,1 % | 96,9 % |
 
-### Cinética de primer orden y de orden cero
+### Orden uno y orden cero
 
-En la **cinética de primer orden**, que siguen la mayoría de los fármacos a dosis terapéuticas, se elimina una *fracción* constante por unidad de tiempo y la vida media es constante. En la **cinética de orden cero**, la eliminación está saturada y se elimina una *cantidad* constante por unidad de tiempo: pequeños aumentos de dosis pueden disparar la concentración. Los ejemplos clásicos son el etanol, la fenitoína a dosis altas y el ácido acetilsalicílico a dosis altas.
+En **primer orden** se elimina una *fracción* constante. Es lo habitual. En **orden cero**, las enzimas están ocupadas y se elimina una *cantidad* fija por hora; ya no hay una vida media única [3]. Un pequeño aumento de dosis puede subir mucho la concentración. La fenitoína y el alcohol son los ejemplos clásicos.
 
-## Ejemplos resueltos
+## Ejercicios resueltos
 
-**Ejemplo 1. Vida media y estado estacionario.** Un fármaco tiene Vd = 50 L y CL = 5 L/h.
+**1. Vida media.** Vd = 50 L y CL = 5 L/h.
+t½ = 0,693 × 50 / 5 = **6,9 horas**. El estado estacionario llega entre 28 y 35 horas.
 
-- t½ = 0,693 × 50 / 5 = **6,9 horas**.
-- Estado estacionario: 4 a 5 vidas medias, es decir, entre **28 y 35 horas** de tratamiento.
+**2. Dosis de carga.** Meta: 10 mg/L. Vd = 40 L. Vía intravenosa, F = 1.
+10 × 40 / 1 = **400 mg**.
 
-**Ejemplo 2. Dosis de carga.** Se busca una concentración plasmática de 10 mg/L de un fármaco intravenoso (F = 1) con Vd = 40 L.
+**3. Dosis de mantenimiento.** Meta: 10 mg/L. CL = 5 L/h.
+10 × 5 = **50 mg por hora** en infusión.
 
-- Dosis de carga = concentración objetivo × Vd / F = 10 mg/L × 40 L / 1 = **400 mg**.
+**4. Baja el aclaramiento a la mitad.** El volumen no cambia.
+La vida media se **duplica**. Con la misma dosis de mantenimiento, la concentración final también. La dosis de carga queda igual.
 
-**Ejemplo 3. Qué pasa si baja el aclaramiento.** Si una persona con enfermedad renal tiene la mitad del aclaramiento de ese fármaco y el Vd no cambia, la vida media se duplica y, con la misma dosis de mantenimiento, la concentración en estado estacionario también se duplica. Por eso se reduce la dosis o se alarga el intervalo.
+**5. Vía oral.** El mismo medicamento del ejercicio 2, con F = 0,5.
+400 / 0,5 = **800 mg**.
 
-## Farmacodinamia: cómo actúa el fármaco
+Son números para estudiar. No corresponden a un medicamento ni a un paciente.
 
-### Tipos de receptores
+## Farmacodinamia: ¿cómo actúa?
 
-Los programas suelen agrupar los receptores en cuatro familias:
+### Receptores
 
-1. **Canales iónicos activados por ligando**, de respuesta muy rápida (por ejemplo, el receptor nicotínico y el GABA-A).
-2. **Receptores acoplados a proteína G**, la familia más numerosa entre los blancos farmacológicos (por ejemplo, los receptores adrenérgicos y muscarínicos).
-3. **Receptores con actividad enzimática**, como los de tirosina cinasa (por ejemplo, el receptor de insulina).
-4. **Receptores nucleares**, que regulan la transcripción y tienen respuestas más lentas (por ejemplo, los de corticoides y hormonas tiroideas).
+Tu programa suele pedir cuatro familias:
+
+**Tabla 2.** Familias de receptores.
+
+| Familia | Rapidez | Ejemplo |
+|---|---|---|
+| Canales activados por ligando | Milisegundos | Nicotínico, GABA-A |
+| Acoplados a proteína G | Segundos | Adrenérgicos, muscarínicos |
+| Con actividad enzimática | Minutos a horas | Insulina |
+| Nucleares | Horas | Corticoides, hormona tiroidea |
+
+La guía internacional IUPHAR 2025/26 organiza los blancos en seis grupos: suma enzimas y transportadores [7]. Muchos medicamentos actúan ahí, como los inhibidores de la enzima convertidora.
 
 ### Agonistas y antagonistas
 
-- **Agonista total:** produce la respuesta máxima del sistema.
-- **Agonista parcial:** aun ocupando todos los receptores, no alcanza la respuesta máxima; frente a un agonista total puede comportarse como antagonista.
-- **Agonista inverso:** reduce la actividad basal del receptor.
-- **Antagonista competitivo:** compite por el mismo sitio. Desplaza la curva dosis-respuesta a la derecha sin cambiar el efecto máximo, porque más agonista supera el bloqueo.
-- **Antagonista no competitivo:** reduce el efecto máximo, y más agonista no lo recupera.
+- **Agonista:** activa el receptor.
+- **Agonista parcial:** lo activa con menor eficacia y puede frenar a otro agonista.
+- **Agonista inverso:** estabiliza la forma inactiva.
+- **Antagonista competitivo reversible:** ocupa el mismo sitio. Más agonista lo supera. La naloxona frente a la morfina es un ejemplo.
+- **Antagonista no competitivo:** impide la acción aunque el agonista esté unido [8].
 
-### Potencia frente a eficacia
+**En la curva:** el competitivo la mueve a la derecha y conserva el máximo. El no competitivo baja el máximo.
 
-- **Potencia:** la dosis o concentración necesaria para producir un efecto; se suele expresar como CE50 (concentración que produce el 50 % del efecto máximo). Menor CE50, mayor potencia.
-- **Eficacia:** el efecto máximo que puede producir el fármaco (Emax).
+### Potencia, eficacia e índice terapéutico
 
-Un fármaco puede ser más potente y menos eficaz que otro. En la práctica clínica suele importar más la eficacia.
+- **Potencia:** cuánta dosis necesitas. Se compara con la CE50.
+- **Eficacia:** hasta dónde llega el efecto máximo.
 
-### Índice terapéutico
+Un medicamento puede ser más potente y menos eficaz que otro. El **índice terapéutico** compara la concentración tóxica mínima con la eficaz media: si es pequeño, subir la dosis aumenta el riesgo de toxicidad [9]. Warfarina, digoxina, litio y fenitoína son los que más se preguntan.
 
-El **índice terapéutico** compara la dosis tóxica con la dosis eficaz (en su forma clásica, DT50 / DE50). Los fármacos de **estrecho margen terapéutico**, como la warfarina, la digoxina, el litio y la fenitoína, requieren vigilancia de niveles o de efectos, porque pequeñas variaciones de concentración pueden causar toxicidad o pérdida de efecto.
+## ¿Cómo reconozco una interacción?
 
-## Interacciones medicamentosas
+- **Farmacocinética:** cambia la concentración. La claritromicina inhibe CYP3A4 y puede subirla. La rifampicina induce y puede bajarla.
+- **Farmacodinámica:** cambia el efecto sin cambiar la concentración. Dos benzodiacepinas suman sedación [10].
 
-- **Farmacocinéticas:** un fármaco cambia la absorción, la distribución, el metabolismo o la excreción de otro. Los **inhibidores** enzimáticos (por ejemplo, la claritromicina sobre CYP3A4) aumentan la concentración del otro fármaco; los **inductores** (por ejemplo, la rifampicina) la reducen, y su efecto tarda días en aparecer y en desaparecer.
-- **Farmacodinámicas:** los fármacos suman, potencian u oponen sus efectos sin cambiar sus concentraciones. Por ejemplo, combinar dos depresores del sistema nervioso central suma la sedación.
+La inducción puede tardar una semana o más en notarse [10]. Por eso el problema aparece cuando nadie lo espera. Practica en el [caso de anticoagulación con warfarina](/casos-clinicos/anticoagulacion-con-warfarina).
 
-Practica una interacción real en el [caso clínico de anticoagulación con warfarina](/casos-clinicos/anticoagulacion-con-warfarina), donde un antibiótico eleva el INR.
+## ¿Cómo se clasifican las reacciones adversas?
 
-## Reacciones adversas
+**Tabla 3.** Los seis tipos de Edwards y Aronson [11].
 
-La Organización Mundial de la Salud define la **reacción adversa a un medicamento** como una respuesta nociva y no intencionada que se produce a las dosis usadas normalmente en las personas para la profilaxis, el diagnóstico o el tratamiento de una enfermedad. La clasificación clásica de Rawlins y Thompson las divide en:
-
-- **Tipo A (aumentadas):** dependen de la dosis, se pueden predecir por la farmacología del medicamento y son las más frecuentes. Ejemplo: hipoglucemia por exceso de insulina.
-- **Tipo B (extrañas o idiosincráticas):** no dependen de la dosis ni se predicen por la farmacología; son menos frecuentes y pueden ser graves. Ejemplo: anafilaxia por penicilina.
-
-Reportar las sospechas de reacciones adversas es la base de la farmacovigilancia; puedes repasarla en el [examen de farmacovigilancia](/examenes/examen-de-farmacovigilancia).
-
-## Errores frecuentes en los parciales
-
-- **Confundir potencia con eficacia.** Una CE50 menor no significa un efecto máximo mayor.
-- **Creer que el Vd es un volumen real.** Puede ser de cientos de litros en un adulto.
-- **Olvidar que la vida media depende de dos parámetros.** Cambia si cambia el Vd o el aclaramiento.
-- **Usar el aclaramiento para la dosis de carga.** La dosis de carga depende del Vd; la de mantenimiento, del aclaramiento.
-- **Pensar que un inductor actúa de inmediato.** La inducción enzimática tarda días, y también su reversión.
-- **Confundir un antagonista competitivo con uno no competitivo** al leer la curva: el competitivo no cambia el efecto máximo.
-
-## Cómo estudiarla: plan de cuatro semanas
-
-| Semana | Tema | Qué producir |
+| Tipo | Idea | Ejemplo |
 |---|---|---|
-| 1 | ADME, biodisponibilidad, primer paso, Vd | Un esquema del recorrido del fármaco y tres ejercicios de Vd |
-| 2 | Metabolismo, excreción, aclaramiento, vida media, estado estacionario | Diez ejercicios de vida media y dosis de carga resueltos a mano |
-| 3 | Receptores, agonistas y antagonistas, curvas dosis-respuesta, índice terapéutico | Dibujar y explicar las curvas de los dos tipos de antagonismo |
-| 4 | Interacciones, reacciones adversas, poblaciones especiales | Dos casos clínicos resueltos y un simulacro de examen |
+| A, aumentada | Depende de la dosis | Hipoglucemia por insulina |
+| B, bizarra | No depende de la dosis | Anafilaxia por penicilina |
+| C, crónica | Dosis y tiempo | Supresión suprarrenal por corticoides |
+| D, demorada | Aparece tarde | Algunos cánceres secundarios |
+| E, al terminar | Por retiro | Abstinencia de opioides |
+| F, falla | No funciona | Anticonceptivo con un inductor |
 
-Estudia con preguntas, no solo leyendo: después de cada tema, intenta explicarlo sin mirar y resuelve ejercicios con números.
+Toda sospecha se reporta. Repásalo con el [examen de farmacovigilancia](/examenes/examen-de-farmacovigilancia).
+
+## ¿Qué libros de farmacología uso?
+
+**Tabla 4.** Tres libros de farmacología y para qué sirve cada uno.
+
+| Libro | Edición comprobada | Úsalo para |
+|---|---|---|
+| Rang y Dale | 10.ª, 2023 [12] | Entender mecanismos en el pregrado |
+| Goodman y Gilman | 14.ª, 2023 [13] | Profundizar y consultar |
+| Katzung | 16.ª, 2023 [14] | Unir farmacología y clínica |
+
+Elige uno como base. Antes de comprar, mira si tu biblioteca lo tiene en línea y qué edición pide tu profesor. La traducción al español suele salir después.
+
+## Plan de cuatro semanas
+
+**Tabla 5.** Qué estudiar y qué entregar.
+
+| Semana | Tema | Produce |
+|---|---|---|
+| 1 | Absorción, distribución, Vd | Un esquema y cinco ejercicios |
+| 2 | Metabolismo, aclaramiento, vida media | Diez ejercicios a mano |
+| 3 | Receptores y curvas | Dibuja los dos antagonismos y explícalos |
+| 4 | Interacciones y reacciones adversas | Dos casos y un simulacro |
+
+Hazte preguntas en vez de releer. La [repetición espaciada](/articulos/repeticion-espaciada-memoria-largo-plazo) te dice cuándo repasar.
 
 ## Preguntas tipo parcial
 
-**1. Un fármaco tiene una vida media de 8 horas. ¿Cuándo alcanza aproximadamente el estado estacionario con dosis repetidas?**
-Entre 32 y 40 horas (4 a 5 vidas medias).
+**1. La vida media es de 8 horas. ¿Cuándo llega el estado estacionario?** Entre 32 y 40 horas.
 
-**2. Se añade un antagonista y la curva dosis-respuesta del agonista se desplaza a la derecha con el mismo efecto máximo. ¿Qué tipo de antagonista es?**
-Competitivo.
+**2. La curva se mueve a la derecha y el máximo no cambia. ¿Qué se agregó?** Un antagonista competitivo.
 
-**3. ¿Qué parámetro determina la dosis de carga y cuál la de mantenimiento?**
-La dosis de carga depende del volumen de distribución; la de mantenimiento, del aclaramiento.
+**3. Falla el riñón y el medicamento sale por orina. ¿Cambia la dosis de carga?** En general no, si el volumen es el mismo. Cambia la de mantenimiento.
 
-**4. Un paciente estable con un fármaco metabolizado por CYP3A4 empieza un inhibidor potente de esa enzima. ¿Qué esperas?**
-Que aumente la concentración del primer fármaco y, con ella, el riesgo de efectos adversos; puede requerir ajuste o cambio.
+**4. Se agrega un inhibidor potente de CYP3A4. ¿Qué vigilas?** Aumento de la concentración y signos de toxicidad.
 
-**5. ¿Una reacción anafiláctica a la penicilina es tipo A o tipo B?**
-Tipo B: no depende de la dosis ni se predice por la acción farmacológica.
+**5. ¿CE50 menor significa más eficaz?** No. Significa más potente.
 
-Para más práctica con explicación de cada respuesta, haz el [examen de farmacología general](/examenes/examen-de-farmacologia-general).
+Haz el [examen de farmacología general](/examenes/examen-de-farmacologia-general) para seguir practicando con explicaciones.
 
-## Glosario rápido
+## Preguntas frecuentes
 
-- **ADME:** absorción, distribución, metabolismo y excreción.
-- **Biodisponibilidad (F):** fracción de la dosis que llega sin cambios a la circulación sistémica.
-- **Volumen de distribución (Vd):** relación entre la cantidad en el cuerpo y la concentración plasmática.
-- **Aclaramiento (CL):** volumen de plasma depurado del fármaco por unidad de tiempo.
-- **Vida media (t½):** tiempo en que la concentración plasmática se reduce a la mitad.
-- **CE50:** concentración que produce el 50 % del efecto máximo.
-- **Emax:** efecto máximo que puede producir un fármaco.
-- **Índice terapéutico:** relación entre la dosis tóxica y la eficaz.
+### ¿Qué curso de farmacología me conviene?
 
-## Siguiente paso: de la teoría a los sistemas
+Depende de dónde trabajas. Edvanta no tiene un curso de farmacología general; tiene cursos por sistemas, que aplican estas bases con casos.
 
-La farmacología general se aplica en cada farmacología por sistemas. En Edvanta no hay un curso de farmacología general, pero estos cursos la usan en cada clase, con casos y evaluación, y su primera unidad es gratis:
+**Tabla 6.** Cursos propios, de 20 horas y COP 100.000 al inscribirte o en los primeros 7 días.
 
-- [Curso de Farmacología Cardiovascular](/curso-de-farmacologia-cardiovascular)
-- [Curso de Farmacología Renal](/curso-de-farmacologia-renal)
-- [Curso de Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central)
+| Curso | Le sirve a quien… |
+|---|---|
+| [Farmacología cardiovascular](/curso-de-farmacologia-cardiovascular) | Atiende hipertensión, falla cardiaca o anticoagulación |
+| [Farmacología renal](/curso-de-farmacologia-renal) | Ajusta dosis o revisa nefrotóxicos |
+| [Farmacología del sistema nervioso central](/curso-de-farmacologia-del-sistema-nervioso-central) | Dispensa controlados o valida fórmulas de psiquiatría |
 
-Si quieres practicar con pacientes, entra a los [casos clínicos tipo parcial](/casos-clinicos), con nota de 0 a 5 y explicaciones citadas.
+Ese precio es para Colombia; después rige el de lista, que ves en cada ficha. El certificado es de educación informal: no es un título.
 
-> Contenido educativo para estudiantes. No indica dosis para pacientes ni reemplaza la práctica supervisada.
+### ¿La farmacología general es difícil?
 
-## Fuentes
+Se vuelve difícil cuando se memoriza. Con cuatro fórmulas y ejercicios resueltos a mano, muchas respuestas se deducen.
 
-1. Brunton LL, Knollmann BC, editores. Goodman & Gilman's The Pharmacological Basis of Therapeutics. 14.ª ed. Nueva York: McGraw Hill; 2023.
-2. Ritter JM, Flower RJ, Henderson G, Loke YK, MacEwan D, Robinson E, et al. Rang & Dale's Pharmacology. 10.ª ed. Edimburgo: Elsevier; 2023.
-3. Vanderah TW, editor. Katzung's Basic & Clinical Pharmacology. 16.ª ed. Nueva York: McGraw Hill; 2024.
-4. World Health Organization. International drug monitoring: the role of national centres. Technical Report Series No. 498. Ginebra: WHO; 1972.
-5. Rawlins MD, Thompson JW. Pathogenesis of adverse drug reactions. En: Davies DM, editor. Textbook of Adverse Drug Reactions. Oxford: Oxford University Press; 1977. p. 10-31.
+### ¿Necesito matemáticas avanzadas?
+
+No. Regla de tres, despejar una ecuación y entender un logaritmo.
+
+## Errores frecuentes
+
+- Usar el aclaramiento para la dosis de carga.
+- Creer que el Vd es un volumen real.
+- Decir que un inductor actúa de inmediato.
+- Confundir potencia con eficacia.
+- Olvidar las unidades: L/h no es mL/min.
+
+## Lista de verificación antes del parcial
+
+- [ ] Resuelvo una vida media sin mirar la fórmula
+- [ ] Dibujo los dos antagonismos
+- [ ] Doy un ejemplo de cada tipo de reacción adversa
+- [ ] Explico por qué baja la concentración con rifampicina
+- [ ] Resolví dos [casos clínicos](/casos-clinicos)
+
+*Contenido educativo. No indica dosis para pacientes ni reemplaza la práctica supervisada.*
+
+## Referencias
+
+1. Le J. Drug Bioavailability [Internet]. En: MSD Manual Professional Version. Rahway (NJ): Merck & Co., Inc.; 2026 [citado 31 dic 2026]. Disponible en: [msdmanuals.com](https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics/drug-bioavailability)
+2. Le J. Drug Distribution to Tissues [Internet]. En: MSD Manual Professional Version. Rahway (NJ): Merck & Co., Inc.; actualizado en noviembre de 2026 [citado 31 dic 2026]. Disponible en: [msdmanuals.com](https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics/drug-distribution-to-tissues)
+3. Le J. Drug Metabolism [Internet]. En: MSD Manual Professional Version. Rahway (NJ): Merck & Co., Inc.; 2026 [citado 31 dic 2026]. Disponible en: [msdmanuals.com](https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics/drug-metabolism)
+4. James LP, Mayeux PR, Hinson JA. Acetaminophen-induced hepatotoxicity. Drug Metab Dispos. 2003;31(12):1499-506. doi: [10.1124/dmd.31.12.1499](https://doi.org/10.1124/dmd.31.12.1499). PMID: [14625346](https://pubmed.ncbi.nlm.nih.gov/14625346/).
+5. Le J. Drug Excretion [Internet]. En: MSD Manual Professional Version. Rahway (NJ): Merck & Co., Inc.; 2026 [citado 31 dic 2026]. Disponible en: [msdmanuals.com](https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics/drug-excretion)
+6. Le J. Overview of Pharmacokinetics [Internet]. En: MSD Manual Professional Version. Rahway (NJ): Merck & Co., Inc.; [citado 31 dic 2026]. Disponible en: [msdmanuals.com](https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacokinetics/overview-of-pharmacokinetics)
+7. Alexander SPH, Davenport AP, Kelly E, Gibb AJ, Mathie AA, Peach CJ, et al. The Concise Guide to PHARMACOLOGY 2025/26: G protein-coupled receptors. Br J Pharmacol. 2025;182 Suppl 1(Suppl 1):S24-S151. doi: [10.1111/bph.70230](https://doi.org/10.1111/bph.70230). PMID: [41461581](https://pubmed.ncbi.nlm.nih.gov/41461581/).
+8. Farinde A. Drug–Receptor Interactions [Internet]. En: MSD Manual Professional Version. Rahway (NJ): Merck & Co., Inc.; revisado en junio de 2025 [citado 31 dic 2026]. Disponible en: [msdmanuals.com](https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacodynamics/drug-receptor-interactions)
+9. Farinde A. Dose-Response Relationships [Internet]. En: MSD Manual Professional Version. Rahway (NJ): Merck & Co., Inc.; actualizado en julio de 2026 [citado 31 dic 2026]. Disponible en: [msdmanuals.com](https://www.msdmanuals.com/professional/clinical-pharmacology/pharmacodynamics/dose-response-relationships)
+10. Lynch SS. Drug Interactions [Internet]. En: MSD Manual Professional Version. Rahway (NJ): Merck & Co., Inc.; actualizado en marzo de 2025 [citado 31 dic 2026]. Disponible en: [msdmanuals.com](https://www.msdmanuals.com/professional/clinical-pharmacology/factors-affecting-response-to-drugs/drug-interactions)
+11. Edwards IR, Aronson JK. Adverse drug reactions: definitions, diagnosis, and management. Lancet. 2000;356(9237):1255-9. doi: [10.1016/S0140-6736(00)02799-9](https://doi.org/10.1016/S0140-6736%2800%2902799-9). PMID: [11072960](https://pubmed.ncbi.nlm.nih.gov/11072960/).
+12. Ritter JM, Flower RJ, Henderson G, Loke YK, MacEwan D, Robinson E, et al. Rang & Dale's Pharmacology [Internet]. 10.ª ed. Elsevier; 2023 [ficha del editor citada 31 dic 2026]. Disponible en: [shop.elsevier.com](https://shop.elsevier.com/books/rang-and-dales-pharmacology/ritter/978-0-323-87395-6)
+13. Brunton LL, Knollmann BC. Goodman and Gilman's The Pharmacological Basis of Therapeutics [Internet]. 14.ª ed. Nueva York: McGraw Hill; 2023 [ficha del editor citada 31 dic 2026]. Disponible en: [mheducation.com](https://www.mheducation.com/highered/mhp/product/goodman-gilman-s-pharmacological-basis-therapeutics-14th-edition.html)
+14. Vanderah TW. Basic and Clinical Pharmacology [Internet]. 16.ª ed. McGraw Hill; 2023 [ficha bibliográfica citada 31 dic 2026]. Disponible en: [openlibrary.org](https://openlibrary.org/books/OL48406139M/Basic_and_Clinical_Pharmacology_16th_Edition)

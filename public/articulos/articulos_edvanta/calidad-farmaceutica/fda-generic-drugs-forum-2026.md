@@ -1,105 +1,147 @@
 ---
 title: "FDA Generic Drugs Forum 2026: grabaciones y diapositivas oficiales para Regulatory Affairs"
-meta_title: "FDA Generic Drugs Forum 2026: qué incluye y cómo acceder"
-meta_description: "El Generic Drugs Forum 2026 de la FDA publicó grabaciones y diapositivas sobre ANDA, Type II DMF, integridad de datos, deficiencias de manufactura y nitrosaminas."
+meta_title: "FDA Generic Drugs Forum 2026: temas y guía de estudio"
+meta_description: "Qué se trató en el foro de genéricos de la FDA: bioequivalencia, nitrosaminas, DMF, integridad de datos. Qué ver primero y qué aplica en Colombia."
 slug: "/articulos/fda-generic-drugs-forum-2026"
 canonical: "https://edvanta.co/articulos/fda-generic-drugs-forum-2026"
 category: "Calidad farmacéutica"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-08-14"
-date_modified: "2026-10-28"
-reading_time: "7 minutos"
-og_title: "FDA Generic Drugs Forum 2026: guía del recurso"
-og_description: "Grabaciones y diapositivas oficiales del Generic Drugs Forum 2026 de la FDA: ANDA, DMF, integridad de datos y más."
+date_modified: "2026-12-31"
+reading_time: "6 minutos"
+og_title: "FDA Generic Drugs Forum 2026: temas y guía de estudio"
+og_description: "Qué se trató en el foro de genéricos de la FDA: bioequivalencia, nitrosaminas, DMF, integridad de datos. Qué ver primero y qué aplica en Colombia."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Calidad farmacéutica](/articulos?categoria=calidad-farmaceutica) > FDA Generic Drugs Forum 2026
-
-**Categoría:** Calidad farmacéutica
-**Autor:** Edvanta · Equipo editorial
-**Publicación:** 14 de agosto de 2026
-**Tiempo de lectura:** 7 minutos
-
 # FDA Generic Drugs Forum 2026: grabaciones y diapositivas oficiales para Regulatory Affairs
 
-El Generic Drugs Forum (GDF) es uno de los eventos más importantes de la FDA para la industria de medicamentos genéricos. La edición 2026 ya publicó sus grabaciones y diapositivas de acceso abierto, y para quien quiera desarrollarse en Regulatory Affairs o Quality, es formación muy valiosa: no es un resumen de terceros, es la agencia explicando directamente sus expectativas.
+El Generic Drugs Forum 2026 de la FDA fue el 22 y 23 de abril. Las grabaciones y casi todas las diapositivas están abiertas en su página [1]. Son dos días de charlas de quienes evalúan los expedientes de genéricos en Estados Unidos. Esta guía te dice qué ver primero.
 
-> **Aviso editorial:** Este artículo ofrece orientación educativa. El contenido del foro puede actualizarse; verifica siempre la información en el sitio oficial de la FDA.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- ubicar el tema que te sirve sin ver dos días completos;
+- entender las siglas básicas;
+- separar lo que es solo de Estados Unidos de lo que ayuda en Colombia.
 
-1. [Qué es el Generic Drugs Forum](#que-es)
-2. [Qué incluye la edición 2026](#edicion-2026)
-3. [Para quién es](#para-quien)
-4. [Formato y acceso](#formato)
-5. [Cómo aprovecharlo](#como-aprovechar)
-6. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - Hubo ocho sesiones, cada una con preguntas al final [1].
+> - El tema con más charlas en una sola sesión fue el de nitrosaminas y sustancias extraíbles [1].
+> - En Colombia, la bioequivalencia se rige por la Resolución 1124 de 2016 [2]. Las guías de la FDA orientan, no la reemplazan.
+> - Para llevar esto a un expediente colombiano te sirve el [curso de bioequivalencia y requisitos regulatorios](/curso-de-bioequivalencia-y-requisitos-regulatorios-en-colombia) de Edvanta: 20 horas, COP 100.000 en Colombia si compras al inscribirte o en los primeros 7 días. Certificado de educación informal incluido y primera unidad sin costo.
 
-## Qué es el Generic Drugs Forum
+## ¿Qué siglas necesitas?
 
-El Generic Drugs Forum es un evento anual de la FDA centrado en el desarrollo y registro de medicamentos genéricos. Reúne a la industria, a los profesionales de asuntos regulatorios y a los equipos técnicos de la agencia para discutir los temas que definen la presentación y evaluación de solicitudes ANDA (Abbreviated New Drug Application).
+**Tabla 1.** Vocabulario mínimo antes de empezar.
 
-Su valor para la formación profesional es doble: por un lado, el contenido técnico; por otro, la oportunidad de escuchar directamente a los revisores de la FDA explicar qué buscan, qué errores repiten las empresas y qué esperan en los próximos años.
+| Sigla | Qué es |
+|---|---|
+| ANDA | Solicitud para aprobar un genérico en Estados Unidos |
+| DMF | Expediente del fabricante del principio activo o de otro componente |
+| LOA | Carta que autoriza a la FDA a consultar un DMF para una solicitud |
+| PSG | Guía de la FDA para un producto específico |
+| IID | Base de datos de ingredientes inactivos |
+| BE | Bioequivalencia |
 
-## Qué incluye la edición 2026
+## ¿Qué se trató en cada sesión?
 
-La edición 2026 incluye grabaciones y diapositivas sobre temas centrales del registro de genéricos:
+**Tabla 2.** Contenido del foro [1] y para quién es, según Edvanta.
 
-- **Type II DMF (Drug Master Files).** Cómo se presentan y evalúan los archivos maestros de medicamentos tipo II, clave para el registro de principios activos.
-- **Data Integrity en aplicaciones ANDA.** Expectativas de la FDA sobre integridad de datos en las solicitudes de genéricos.
-- **Deficiencias comunes de manufactura.** Los hallazgos que la agencia identifica con más frecuencia en las instalaciones.
-- **Deficiencias microbiológicas.** Errores frecuentes en los estudios y controles microbiológicos.
-- **Nitrosaminas.** Gestión del riesgo de nitrosaminas, uno de los temas regulatorios más relevantes de los últimos años.
+| Sesión | Temas | Te sirve si… |
+|---|---|---|
+| Día 1, sesión 1 | Correspondencia controlada, fallas en estudios de BE, fallas de radicación, madurez del sistema de calidad | armas expedientes |
+| Día 1, sesión 2 | Base de ingredientes inactivos, dosis máxima diaria, oligonucleótidos | formulas |
+| Día 1, sesión 3 | Prioridades de revisión, patentes, Orange Book | planeas lanzamientos |
+| Día 1, sesión 4 | Guías por producto, combinaciones con dispositivo | desarrollas productos complejos |
+| Día 2, sesión 5 | DMF tipo II y cartas de autorización | tratas con fabricantes de activo |
+| Día 2, sesión 6 | Reuniones previas, microbiología de suspensiones oftálmicas, manufactura de formas complejas, integridad de datos | trabajas en calidad |
+| Día 2, sesión 7 | Nitrosaminas, extraíbles y lixiviables | evalúas impurezas |
+| Día 2, sesión 8 | ICH M13A, bioanálisis con ICH M10, liofilización, las diez fallas más comunes en líquidos | haces BE o produces líquidos |
 
-## Para quién es
+## ¿Por dónde empezar?
 
-- **Regulatory Affairs:** entender las expectativas de la agencia en las solicitudes ANDA.
-- **CMC (Chemistry, Manufacturing and Controls):** contexto regulatorio del desarrollo de genéricos.
-- **QA y QC:** las deficiencias que la FDA encuentra en manufactura y control.
-- **Desarrollo farmacéutico:** cómo se evalúa la calidad de un producto genérico.
+- **Estudiante.** Fallas de radicación (sesión 1) y las diez fallas en líquidos (sesión 8). Muestran errores concretos y se entienden sin mucha base.
+- **Control o aseguramiento de calidad.** Integridad de datos (sesión 6) y nitrosaminas (sesión 7).
+- **Asuntos regulatorios.** Sesiones 1, 3 y 5.
+- **Bioequivalencia.** Sesiones 1, 4 y 8.
 
-## Formato y acceso
+Un método que funciona: lee primero las diapositivas, escribe dos preguntas y solo entonces mira la grabación. Si la charla no responde ninguna, pasa a otra.
 
-El material está disponible como grabaciones y presentaciones oficiales de la FDA, de acceso abierto y sin costo. Puedes ver las sesiones completas o revisar las diapositivas directamente, lo que permite estudiar a tu propio ritmo.
+## ¿Qué cambia en Colombia?
 
-## Cómo aprovecharlo
+**Tabla 3.** Mismo tema, distinta regla.
 
-1. **Prioriza por tu área.** Si estás en Regulatory Affairs, empieza por las sesiones de DMF y Data Integrity. Si estás en QA, por las de deficiencias de manufactura.
-2. **Estudia las diapositivas con las grabaciones.** Las diapositivas dan la estructura; las grabaciones aportan el contexto y los ejemplos de los revisores.
-3. **Convierte los hallazgos en listas de verificación.** Las deficiencias comunes que menciona la FDA son exactamente lo que debes prevenir en tu organización.
-4. **Mantente al día.** La FDA publica cada año una nueva edición del foro; revisa las versiones recientes.
+| Tema | Estados Unidos | Colombia |
+|---|---|---|
+| Trámite | ANDA ante la FDA | Registro sanitario ante el INVIMA |
+| Quién presenta BE | Según la guía de cada producto | Productos con activos o formas del anexo técnico 2 [2] |
+| Renovaciones y cambios | Reglas propias | También se pide BE si el cambio puede afectar la farmacocinética [2] |
+| Biológicos | Van por otra vía | Están excluidos de la Resolución 1124 [2] |
+
+La lista de principios activos se actualiza. El INVIMA publicó en diciembre de 2025 la clasificación biofarmacéutica de los que deben presentar estudios [3].
+
+## Caso docente: el excipiente que nadie revisó
+
+*Caso ficticio, creado para enseñar.*
+
+**Situación.** Un equipo prepara una solución oral genérica para exportar. Tiene lista la estabilidad y el estudio de bioequivalencia. La cantidad de un saborizante es el doble de la que aparece en productos ya aprobados por la misma vía.
+
+**El hallazgo.** Lo nota una practicante al buscar en la base de ingredientes inactivos. El equipo había revisado cada excipiente por separado, pero no la cantidad que recibe una persona al día con la dosis máxima.
+
+**La decisión.** Se calcula la exposición diaria. Como supera lo conocido, hay dos caminos: justificar su seguridad o bajar la cantidad y repetir pruebas. Bajan la cantidad.
+
+**Qué enseña el caso.** Dos charlas de la misma sesión, base de datos y dosis máxima diaria, sirven más juntas que separadas.
+
+## Autoevaluación
+
+**1.** ¿Qué permite una LOA?
+
+**2.** Tu producto es una vacuna. ¿Le aplica la Resolución 1124 de 2016?
+
+**3.** Trabajas con jarabes. ¿Qué sesión verías primero?
+
+**Respuestas.** 1: Que la FDA consulte un DMF para apoyar una solicitud. 2: No. Excluye los medicamentos de origen biológico. 3: La 8, por las diez fallas en líquidos.
 
 ## Preguntas frecuentes
 
-### ¿El foro es gratuito?
+### ¿Hay que pagar o registrarse?
 
-Sí. Las grabaciones y diapositivas de la edición 2026 son de acceso abierto en el sitio oficial de la FDA.
+Las grabaciones y diapositivas están enlazadas en la página del evento [1]. Si alguna plataforma te pide un registro, léelo antes de aceptar.
 
-### ¿Otorga certificado?
+### ¿Dan certificado por ver las grabaciones?
 
-No se anuncia certificado. El valor está en el contenido técnico de fuente primaria.
+La página no lo menciona. No lo pongas como curso certificado en tu hoja de vida; puedes ponerlo como actualización, con la fecha.
 
-### ¿Necesito experiencia en genéricos?
+### ¿Sirve si no trabajo con Estados Unidos?
 
-No es indispensable, pero el material es más aprovechable si ya conoces los conceptos básicos de ANDA y registro de medicamentos.
+Sí, en lo técnico: impurezas, integridad de datos, formulación y manufactura. Los trámites, plazos y tarifas no se trasladan.
 
-### ¿Dónde accedo?
+### ¿Dónde aprendo lo que pide el INVIMA?
 
-En el sitio oficial de la FDA: [fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/generic-drugs-forum-gdf-2026-04222026).
+En Edvanta están el curso de [bioequivalencia y requisitos regulatorios en Colombia](/curso-de-bioequivalencia-y-requisitos-regulatorios-en-colombia) y la capacitación en [registro sanitario de medicamentos](/curso-de-registro-sanitario-de-medicamentos-ante-el-invima). Duran 20 y 24 horas. Al inscribirte o en los primeros 7 días cuestan COP 100.000 y COP 120.000, con certificado de educación informal. La primera unidad se ve sin costo.
 
----
+## Lista de verificación para estudiar el foro
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. Este recurso es oficial de la FDA y de acceso abierto.
+- [ ] Elegí dos sesiones, no ocho
+- [ ] Leí las diapositivas antes de la grabación
+- [ ] Anoté tres fallas que podrían ocurrir en mi empresa
+- [ ] Separé lo de Estados Unidos de lo de Colombia
+- [ ] Compartí una página de resumen con mi equipo
 
-**Referencias:**
+## Para seguir aprendiendo
 
-[1] FDA. *Generic Drugs Forum (GDF) 2026*.
+- Lecturas: [medicamentos genéricos y de marca](/articulos/medicamentos-genericos-vs-de-marca) y [módulos de calidad de la FDA](/articulos/fda-pharmaceutical-quality-training-modules).
+- Fuente oficial: [página del foro](https://www.fda.gov/drugs/news-events-human-drugs/generic-drugs-forum-gdf-2026-04222026).
 
-## Fuentes y recursos
+## Aviso editorial
 
-- [fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/generic-drugs-forum-gdf-2026-04222026)
+Contenido educativo para profesionales y estudiantes. No es asesoría regulatoria. Edvanta no representa a la FDA ni al INVIMA.
 
-Enlaces consultados para esta guía. Verifica siempre la versión vigente del documento o de la ficha técnica.
+## Referencias
+
+1. U.S. Food and Drug Administration. Generic Drugs Forum (GDF) 2026: topics and presentations [Internet]. Silver Spring (MD): FDA; abr 2026 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/generic-drugs-forum-gdf-2026-04222026)
+2. Colombia. Ministerio de Salud y Protección Social. Resolución 1124 de 2016, por la cual se establece la Guía de Presentación de Estudios de Biodisponibilidad y Bioequivalencia [Internet]. Bogotá: Minsalud; 2016 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_minsaludps_1124_2016.htm)
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Sistema de clasificación biofarmacéutica para los principios activos que deben presentar estudios de bioequivalencia de acuerdo con el anexo técnico 2 y sus actualizaciones de la Resolución 1124 de 2016 [Internet]. Bogotá: INVIMA; 29 dic 2025 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/biblioteca/preview/143508)

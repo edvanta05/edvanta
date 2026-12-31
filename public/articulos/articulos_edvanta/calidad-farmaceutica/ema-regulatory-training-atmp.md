@@ -1,111 +1,156 @@
 ---
 title: "EMA Regulatory Training para ATMP: terapias avanzadas y Regulatory Affairs europeo"
-meta_title: "EMA ATMP Regulatory Training: guía de los módulos gratuitos"
-meta_description: "Módulos gratuitos de la EMA sobre terapias avanzadas (ATMP): clasificación, evaluación de riesgo ambiental, scientific advice, certificación y calidad clínica."
+meta_title: "Terapias avanzadas (ATMP): formación de la EMA explicada"
+meta_description: "Qué son las terapias avanzadas, qué módulos gratuitos ofrece la EMA en TransMed Academy y qué debe estudiar primero un químico farmacéutico en Colombia."
 slug: "/articulos/ema-regulatory-training-atmp"
 canonical: "https://edvanta.co/articulos/ema-regulatory-training-atmp"
 category: "Calidad farmacéutica"
 author: "Edvanta"
 author_url: "/"
 date_published: "2026-08-14"
-date_modified: "2026-10-28"
-reading_time: "7 minutos"
-og_title: "EMA ATMP Regulatory Training: guía del recurso"
-og_description: "La EMA ofrece módulos gratuitos sobre el entorno regulatorio de terapias génicas, celulares y de ingeniería tisular. Conoce qué incluyen."
+date_modified: "2026-12-31"
+reading_time: "6 minutos"
+og_title: "Terapias avanzadas (ATMP): formación de la EMA explicada"
+og_description: "Qué son las terapias avanzadas, qué módulos gratuitos ofrece la EMA en TransMed Academy y qué debe estudiar primero un químico farmacéutico en Colombia."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
 
-**Breadcrumb:** [Inicio](/) > [Artículos](/articulos) > [Calidad farmacéutica](/articulos?categoria=calidad-farmaceutica) > EMA ATMP Regulatory Training
-
-**Categoría:** Calidad farmacéutica
-**Autor:** Edvanta · Equipo editorial
-**Publicación:** 14 de agosto de 2026
-**Tiempo de lectura:** 7 minutos
-
 # EMA Regulatory Training para ATMP: terapias avanzadas y Regulatory Affairs europeo
 
-Las terapias avanzadas —medicamentos de terapia génica, terapia celular e ingeniería tisular— son el frente más dinámico de la biotecnología farmacéutica. La EMA ofrece módulos de formación gratuitos para comprender su entorno regulatorio, y la agencia confirma que están disponibles a través de TransMed Academy. Para quien quiera trabajar en biotecnología, productos biológicos o Regulatory Affairs europeo, es un recurso de primer nivel.
+Las terapias avanzadas (ATMP) son medicamentos hechos con genes, células o tejidos [1]. La Agencia Europea de Medicamentos (EMA) ofrece módulos en línea sin costo para quienes las desarrollan. Aquí te contamos qué cubren, para quién son y qué conviene estudiar antes.
 
-> **Aviso editorial:** Este artículo ofrece orientación educativa. La disponibilidad y las condiciones de los módulos pueden cambiar; verifica siempre la información en el sitio oficial de la EMA.
+**Al terminar esta lectura podrás:**
 
-## Tabla de contenido
+- clasificar una terapia avanzada en uno de sus tres tipos;
+- explicar quién evalúa y quién autoriza en Europa;
+- elegir qué módulo ver primero;
+- reconocer una oferta sospechosa.
 
-1. [Qué son los ATMP](#que-son)
-2. [Qué incluyen los módulos](#que-incluyen)
-3. [Para quién es](#para-quien)
-4. [Formato y acceso](#formato)
-5. [Por qué importa para tu carrera](#por-que-importa)
-6. [Preguntas frecuentes](#preguntas-frecuentes)
+> **En resumen**
+>
+> - Los módulos están en TransMed Academy, son gratuitos y piden registro [1].
+> - Los hizo la EMA con EATRIS dentro del proyecto europeo ADVANCE [1].
+> - No son para principiantes: antes hay que saber cómo funciona un registro sanitario.
+> - Si vas a registrar biológicos, empieza por el [curso de registro de medicamentos biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos) de Edvanta: 20 horas, COP 100.000 en Colombia si compras al inscribirte o en los primeros 7 días. Certificado de educación informal incluido y primera unidad sin costo.
 
-## Qué son los ATMP
+## ¿Qué es una terapia avanzada?
 
-Los ATMP (Advanced Therapy Medicinal Products) son medicamentos de terapia avanzada, clasificados en tres grandes grupos:
+**Tabla 1.** Los tres tipos según la EMA [1].
 
-- **Terapia génica.** Medicamentos que actúan mediante la introducción de material genético en las células.
-- **Terapia celular.** Medicamentos basados en células modificadas o seleccionadas.
-- **Ingeniería tisular.** Productos que regeneran, reparan o reemplazan tejidos humanos.
+| Tipo | Qué contiene | Para qué |
+|---|---|---|
+| Terapia génica | Genes que producen un efecto en el cuerpo | Tratar, prevenir o diagnosticar |
+| Terapia celular somática | Células o tejidos manipulados, o usados para una función distinta a la original | Tratar, prevenir o diagnosticar |
+| Ingeniería de tejidos | Células o tejidos modificados | Reparar, regenerar o reemplazar tejido |
 
-Son productos de alta complejidad técnica y regulatoria, y su marco normativo en Europa es uno de los más desarrollados del mundo.
+Si además llevan un dispositivo médico como parte del producto, se llaman **ATMP combinadas**. Un ejemplo es un grupo de células puesto en una matriz biodegradable [1].
 
-## Qué incluyen los módulos
+La frase que decide muchos casos es «manipulados o usados para una función distinta». Mover una célula de un lugar a otro sin cambiarla, y para lo mismo, no es igual que cultivarla y modificarla.
 
-La EMA ofrece módulos para comprender el entorno regulatorio de estos productos, que incluyen:
+## ¿Cómo se autorizan en Europa?
 
-- **Clasificación de ATMP.** Cómo se determina si un producto es un ATMP y en qué categoría entra.
-- **Evaluación de riesgo ambiental para GMO.** Los requisitos de evaluación de riesgo ambiental para organismos genéticamente modificados.
-- **Scientific advice.** Cómo funciona el asesoramiento científico de la EMA durante el desarrollo.
-- **Certificación.** Los procedimientos de certificación de calidad y datos no clínicos.
-- **Calidad durante el desarrollo clínico.** Los requisitos de calidad de los ATMP a lo largo del desarrollo clínico.
+Todas pasan por el procedimiento centralizado de la EMA y se rigen por el Reglamento 1394/2007 [1]. El camino tiene tres manos:
 
-## Para quién es
+1. El **Comité de Terapias Avanzadas (CAT)** prepara el borrador de opinión sobre calidad, seguridad y eficacia.
+2. El **Comité de Medicamentos de Uso Humano (CHMP)** adopta la opinión y recomienda autorizar o no.
+3. La **Comisión Europea** toma la decisión final [1].
 
-- **Biotecnología:** el marco regulatorio de los productos que desarrollas.
-- **Productos biológicos:** cómo se regula la frontera más avanzada de los biológicos.
-- **Regulatory Affairs:** el entorno regulatorio europeo de terapias avanzadas.
-- **I+D:** los requisitos de calidad y regulatorios desde el desarrollo.
-- **Profesionales interesados en trabajar en Europa:** formación de la agencia europea, en su idioma regulatorio.
+El CAT también recomienda cómo clasificar un producto y evalúa la certificación de datos de calidad y no clínicos de pequeñas y medianas empresas [1].
 
-## Formato y acceso
+## ¿Qué temas cubren los módulos?
 
-La EMA confirma que los módulos son gratuitos a través de TransMed Academy, la plataforma de formación en medicina traslacional. El acceso oficial se encuentra en el sitio de la EMA, en la sección de overview de productos de terapia avanzada.
+**Tabla 2.** Temas de la formación [1] y pregunta de estudio propuesta por Edvanta.
 
-## Por qué importa para tu carrera
+| Tema | Pregunta para llevar al módulo |
+|---|---|
+| Clasificación como ATMP | ¿Mi producto entra en la definición? |
+| Evaluación de riesgo ambiental si hay organismos genéticamente modificados | ¿Qué pasa si sale del laboratorio? |
+| Asesoría científica: qué preguntar y cuándo | ¿Qué duda me puede costar un año? |
+| Certificación para empresas pequeñas | ¿Qué datos ya se pueden revisar? |
+| Calidad durante el desarrollo clínico | ¿Cómo sé que el lote 10 se parece al 1? |
 
-Las terapias avanzadas son un área de crecimiento acelerado y con escasez de talento. Un profesional que entienda el entorno regulatorio de los ATMP —clasificación, scientific advice, certificación, calidad clínica— tiene una ventaja competitiva clara, especialmente si aspira a trabajar en Europa o en empresas biotecnológicas con proyección internacional. Además, es formación de la agencia que regula estos productos: fuente primaria, gratuita y verificable.
+La EMA también enlaza seminarios grabados en su canal de YouTube.
+
+## ¿Y en Colombia?
+
+Al preparar esta guía no encontramos una norma colombiana dedicada solo a terapias avanzadas. Lo que sí hay:
+
+- **Decreto 1782 de 2014.** Fija la evaluación de los medicamentos biológicos, que define como los derivados de organismos o células vivas o sus partes [2].
+- **Trabajo reciente del INVIMA.** La agenda de su congreso de julio de 2026 incluyó un análisis regulatorio de los medicamentos de terapia avanzada en Colombia frente a referentes internacionales [3].
+
+Si trabajas con uno de estos productos aquí, la clasificación se consulta con el INVIMA antes de mover un papel.
+
+## ¿Por qué hablar de seguridad desde el comienzo?
+
+La EMA advierte que las terapias avanzadas no reguladas pueden causar efectos graves sin beneficio demostrado [1]. Estas son sus señales de alerta:
+
+- el vendedor dice que es «experimental», pero no hay un ensayo clínico autorizado;
+- no puede confirmar que esté aprobada por una autoridad;
+- promete más que los tratamientos aprobados y no muestra literatura médica [1].
+
+Quien atiende en una farmacia va a oír preguntas sobre «células madre» compradas por redes. Saber responderlas también es asuntos regulatorios.
+
+## Caso docente: ¿trasplante o medicamento?
+
+*Caso ficticio, creado para enseñar.*
+
+**Situación.** Un grupo universitario toma células de la rodilla de una persona, las cultiva cuatro semanas y quiere ponerlas de nuevo para reparar cartílago. El investigador dice: «Son sus propias células, no es un medicamento».
+
+**El análisis.** La pregunta no es de quién son las células, sino qué se les hizo y para qué. Hubo cultivo, es decir, manipulación. Y el fin es reparar tejido.
+
+**La conclusión.** Con la definición europea, apunta a ingeniería de tejidos. El siguiente paso no es buscar pacientes: es pedir la clasificación a la autoridad.
+
+**Qué enseña el caso.** «Es natural» o «es suyo» no son categorías regulatorias.
+
+## Autoevaluación
+
+**1.** ¿Quién toma la decisión final de autorización en Europa?
+
+**2.** Un producto lleva células dentro de una matriz biodegradable. ¿Cómo se llama?
+
+**3.** ¿Para quién hizo la EMA estos módulos?
+
+**Respuestas.** 1: La Comisión Europea, con la opinión del CHMP, que se basa en la del CAT. 2: ATMP combinada. 3: Para desarrolladores de terapias avanzadas.
 
 ## Preguntas frecuentes
 
-### ¿Los módulos son gratuitos?
+### ¿Los módulos entregan certificado?
 
-Sí. La EMA confirma que los módulos de formación regulatoria para ATMP son gratuitos a través de TransMed Academy.
+La página de la EMA no lo dice. Revisa las condiciones en TransMed Academy al inscribirte.
 
-### ¿Otorgan certificado?
+### ¿Necesito saber inglés?
 
-Verifica las condiciones de certificación en la plataforma TransMed Academy.
+Sí. El vocabulario técnico es exigente: empieza por la página general de la EMA y arma un glosario antes de ver los módulos.
 
-### ¿Necesito experiencia en biotecnología?
+### ¿Qué estudio antes?
 
-Es recomendable tener fundamentos de productos biológicos o regulación farmacéutica, pero los módulos están diseñados para formar desde el entorno regulatorio.
+Tres cosas, en este orden: cómo se registra un medicamento, qué hace distinto a un biológico y cómo se controla su calidad. En Edvanta tienes el curso de [registro de medicamentos biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos) y el de [regulación de biosimilares](/curso-de-regulacion-de-medicamentos-biosimilares). Cuestan COP 100.000 cada uno en los primeros 7 días y duran 20 horas. El certificado es de educación informal y la primera unidad se ve sin costo.
 
-### ¿Están en español?
+### ¿Una terapia avanzada siempre es experimental?
 
-El material de la EMA está en inglés.
+No. Algunas ya están autorizadas, y la EMA sigue vigilando su seguridad y eficacia después de aprobarlas [1]. Lo que no es normal es que alguien venda una «experimental» fuera de un ensayo clínico.
 
-### ¿Dónde accedo?
+## Lista de verificación
 
-En el sitio oficial de la EMA: [ema.europa.eu](https://www.ema.europa.eu/en/human-regulatory-overview/advanced-therapy-medicinal-products-overview).
+- [ ] Puedo explicar los tres tipos de ATMP sin mirar
+- [ ] Me registré en TransMed Academy
+- [ ] Empecé por el módulo de clasificación
+- [ ] Leí las definiciones del Decreto 1782 de 2014
+- [ ] Sé responder a alguien que pregunta por «células madre» vendidas en redes
 
----
+## Para seguir aprendiendo
 
-**Nota de transparencia:** Edvanta organiza rutas de aprendizaje y puede enlazar a plataformas educativas. Este recurso es oficial de la EMA y de acceso abierto.
+- Capacitación: [asuntos regulatorios farmacéuticos en Colombia](/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia).
+- Lecturas: [confianza regulatoria o reliance](/articulos/who-good-reliance-practices) y [curso de la OMS sobre ensayos clínicos](/articulos/who-academy-buenas-practicas-ensayos-clinicos).
+- Fuente oficial: [página de terapias avanzadas de la EMA](https://www.ema.europa.eu/en/human-regulatory-overview/advanced-therapy-medicinal-products-overview).
 
-**Referencias:**
+## Aviso editorial
 
-[1] EMA. *Regulatory Training for Advanced Therapy Medicinal Products*.
+Contenido educativo para profesionales y estudiantes. No reemplaza la asesoría regulatoria ni la médica. Edvanta no representa a la EMA.
 
-## Fuentes y recursos
+## Referencias
 
-- [ema.europa.eu](https://www.ema.europa.eu/en/human-regulatory-overview/advanced-therapy-medicinal-products-overview)
-
-Enlaces consultados para esta guía. Verifica siempre la versión vigente del documento o de la ficha técnica.
+1. European Medicines Agency. Advanced therapy medicinal products: overview [Internet]. Ámsterdam: EMA [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/human-regulatory-overview/advanced-therapy-medicinal-products-overview)
+2. Colombia. Ministerio de Salud y Protección Social. Decreto 1782 de 2014, por el cual se establecen los requisitos y el procedimiento para las evaluaciones farmacológica y farmacéutica de los medicamentos biológicos en el trámite del registro sanitario [Internet]. Bogotá: Minsalud; 2014 [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/normograma/compilacion/docs/decreto_1782_2014.htm)
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Congreso de Investigación Sanitaria e Investigación Clínica: agenda [Internet]. Bogotá: INVIMA; jul 2026 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/biblioteca/preview/145148)
