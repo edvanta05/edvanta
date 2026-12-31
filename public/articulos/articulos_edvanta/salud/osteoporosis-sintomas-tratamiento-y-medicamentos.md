@@ -1,193 +1,155 @@
-La osteoporosis es una enfermedad en la que los huesos se vuelven frágiles y más propensos a quebrarse. Es el tipo más común de enfermedad ósea y no da síntomas en sus etapas iniciales: muchas personas se enteran de que la tienen cuando ya tuvieron una fractura. Por eso aquí importan dos cosas por igual: fortalecer el hueso y evitar la caída que lo rompe. Esta guía explica qué mide una densitometría, para qué sirven el calcio y la vitamina D, qué medicamentos existen y cómo hacer que la casa deje de ser un sitio peligroso.
+Los medicamentos para la osteoporosis bajan el riesgo de que un hueso se rompa. Unos frenan la pérdida de hueso y otros ayudan a formarlo. Aquí comparamos cómo se usan, cuánto duran y qué revisar antes de empezar. También explicamos por qué algunos no se pueden suspender sin un plan.
 
 > **En resumen**
-> - Es el tipo más común de enfermedad ósea: los huesos pierden densidad y se vuelven frágiles y propensos a fracturarse [1].
-> - No hay síntomas en las etapas iniciales; muchas veces la primera noticia es una fractura [1].
-> - Aproximadamente la mitad de las mujeres mayores de 50 años tendrá una fractura de cadera, de muñeca o de vértebras durante su vida, y las de columna son las más comunes [1].
-> - Se diagnostica con una densitometría ósea (DEXA), una radiografía de baja radiación que mide la densidad de minerales en la columna y la cadera [1].
-> - El tratamiento combina cambios en el estilo de vida, calcio y vitamina D, medicamentos para el hueso y prevención de caídas [1][2].
+> - Al comienzo no hay síntomas; muchas personas se enteran por una fractura [1].
+> - Los bifosfonatos, como el alendronato, son la primera opción para la mayoría [2].
+> - El denosumab se aplica cada 6 meses. Si se suspende sin reemplazo, pueden romperse varias vértebras [3].
+> - El romosozumab no se usa si ya tuviste un infarto o un ataque cerebrovascular [4].
+> - El calcio y la vitamina D no reemplazan estos medicamentos [5].
 
-## Qué es la osteoporosis
+## Qué es y cómo se nota
 
-Tu cuerpo necesita calcio y fosfato para formar y mantener huesos saludables. A lo largo de la vida el cuerpo reabsorbe hueso viejo y crea hueso nuevo; mientras haya equilibrio entre los dos, los huesos se mantienen fuertes. La pérdida ósea sucede cuando se reabsorbe más hueso viejo del hueso nuevo que se crea [1].
+El cuerpo cambia hueso viejo por nuevo toda la vida. Cuando pierde más del que forma, el hueso queda frágil. Las fracturas de columna son las más comunes y pueden aparecer sin un golpe [1].
 
-Con la edad el cuerpo puede empezar a sacar el calcio y el fosfato de los huesos en lugar de mantenerlos ahí, y eso los debilita. A veces la pérdida ósea ocurre sin una causa conocida y a veces es hereditaria [1].
+Un dolor de espalda nuevo, perder estatura o encorvarte pueden ser señales de una vértebra aplastada. Las pistas, la densitometría y cómo evitar caídas en casa están en [osteoporosis: qué es y cómo se detecta](/articulos/osteoporosis-sintomas-y-tratamiento).
 
-La osteoporosis es silenciosa porque el hueso se adelgaza sin doler. Las fracturas de los huesos de la columna, llamadas fracturas por compresión, a menudo ocurren sin una lesión y pueden causar dolor en casi cualquier lugar de la espalda, de forma repentina o lentamente. Con el tiempo puede haber pérdida de estatura y una postura encorvada [1].
+En Colombia hay más mujeres con este diagnóstico. Pero entre las personas diagnosticadas de 2017 a 2021 se fracturó el 14,6 % de las mujeres y el 16,7 % de los hombres [6]. Los hombres también necesitan estudio y tratamiento.
 
-## Síntomas de la osteoporosis
+## Quién necesita medicamento
 
-No hay síntomas en las etapas iniciales. Muchas veces las personas tienen una fractura antes de saber que padecen la enfermedad [1]. Cuando aparecen señales, suelen ser:
+No todo el que tiene huesos delgados. Suelen formularse cuando [7]:
 
-- Dolor en la espalda que empieza de repente o lentamente, por una fractura por compresión de una vértebra que puede ocurrir sin ninguna lesión [1]
-- Pérdida de estatura con el paso del tiempo [1]
-- Una postura encorvada, a veces llamada joroba de viuda [1]
-- Una fractura de cadera, de muñeca o de vértebras tras un golpe o una caída leve [1]
+- La densitometría muestra osteoporosis y tu riesgo de fractura es alto.
+- Tuviste una fractura y la densidad está baja, aunque no llegue a osteoporosis.
+- Un hueso se rompió sin un golpe importante.
 
-Una fractura que se produce sin ninguna lesión significativa es por sí sola una razón para evaluar el hueso [2].
+Si solo tienes osteopenia, la decisión se toma caso por caso [2].
+
+## Medicamentos para la osteoporosis comparados
+
+| Medicamento | Cómo se usa | Qué fracturas reduce o para quién es |
+|---|---|---|
+| Alendronato | Tableta | Columna y cadera [8] |
+| Ibandronato | Tableta | Columna; en cadera no está demostrado [9] |
+| Ácido zoledrónico | En la vena, por lo general una vez al año [7] | Mujeres después de la menopausia y hombres con riesgo alto [10] |
+| Denosumab | Inyección bajo la piel cada 6 meses [7] | Columna, cadera y otras [11] |
+| Teriparatida | Inyección en casa, casi siempre diaria [7] | Columna y otras, pero no se ha demostrado en cadera [12] |
+| Abaloparatida | Inyección, máximo 18 meses | Mujeres después de la menopausia con más riesgo [13] |
+| Romosozumab | Inyección mensual durante 12 meses | Mujeres con osteoporosis grave y riesgo alto [4] |
+| Raloxifeno | Tableta | Columna, no cadera [14] |
+
+Los usos vienen de fichas técnicas europeas. En la base del INVIMA encontramos vigentes los siete primeros. El risedronato, el raloxifeno y la calcitonina no aparecieron en la consulta del 31 de diciembre de 2026 [15].
+
+### ¿Cuál funciona mejor?
+
+Una revisión de 69 ensayos con más de 80.000 mujeres encontró que todos reducen las fracturas de columna. Los que forman hueso (teriparatida, abaloparatida y romosozumab) protegieron más que los bifosfonatos. La certeza fue de moderada a baja [16].
+
+Entonces, ¿por qué se empieza con alendronato? Porque es un bifosfonato, el grupo que el Colegio Americano de Médicos recomienda primero, con pruebas de alta certeza en mujeres. Esa guía reserva el romosozumab y la teriparatida para mujeres con riesgo muy alto, seguidos de un bifosfonato [2]. Los autores de la revisión no comparten ese límite [16]. Si ya tuviste una fractura de columna o de cadera, vale la pena preguntar por esta opción.
+
+## Qué revisar antes de empezar
+
+- **Calcio en la sangre.** Si está bajo, se corrige primero. Aplica a los bifosfonatos, el denosumab y el romosozumab [4,8,11]. Con enfermedad renal grave, el denosumab puede bajarlo de forma peligrosa [11].
+- **Riñones.** El ácido zoledrónico no se usa si la función renal está muy baja [10].
+- **Esófago.** El alendronato no sirve si no puedes quedarte sentado o de pie media hora, o si tienes una estrechez del esófago [8].
+- **Trombos.** Si tuviste una trombosis o una embolia pulmonar, no puedes usar raloxifeno [14].
+- **Radioterapia o cáncer en los huesos.** Descartan la teriparatida y la abaloparatida [12,13].
+- **Boca.** Cuéntale a tu odontólogo qué te van a formular. Un efecto raro de estos medicamentos es el daño del hueso de la mandíbula [7].
+
+## Cómo tomar las tabletas
+
+Los bifosfonatos pueden irritar el esófago y se absorben mal con comida o café [8]. Por eso las instrucciones son estrictas [7]:
+
+1. En ayunas, por la mañana, con un vaso de agua sola. Ni jugo ni agua con gas.
+2. Quédate sentado o de pie. No te acuestes.
+3. No comas ni bebas nada más durante 30 a 60 minutos, según el medicamento.
+
+Si es una tableta semanal o mensual, escribe el día en el calendario. Si la olvidas, pregunta a tu químico farmacéutico cómo seguir; no tomes dos juntas.
+
+## Cuánto dura el tratamiento y qué pasa al parar
+
+- **Bifosfonatos.** Se quedan en el hueso. Después de unos 5 años, el médico puede proponer un descanso para reducir efectos raros [7].
+- **Denosumab.** No admite descansos. Al suspenderlo, el hueso se pierde rápido, casi siempre en 6 a 12 meses. Sin otro tratamiento que lo reemplace, hasta el 10 % puede tener varias fracturas de columna [3]. El relevo debe empezar a los 6 meses de la última inyección [17].
+- **Teriparatida.** Máximo 24 meses, una sola vez en la vida [12].
+- **Romosozumab.** Al terminar los 12 meses se sigue con un medicamento que conserve lo ganado [4].
+
+Por eso, antes de empezar pregunta también: «¿y después de este, cuál sigue?».
 
 ## Señales de alarma: cuándo consultar
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+**Ve a urgencias o llama a la línea 123** si tienes:
 
-- Dolor de espalda que aparece de repente, o una caída seguida de dolor y de no poder apoyar una pierna o mover un brazo [1]
-- Si tomas un bifosfonato: dolor en el muslo o la cadera, o dolor en la mandíbula [2]
-- Si tomas un bifosfonato: dolor en el pecho, acidez gástrica o problemas para tragar, náuseas y vómitos o sangre en las heces [2]
-- Hinchazón, dolor o enrojecimiento en una de tus piernas, o latidos del corazón rápidos [2]
-- Erupción en la piel después de empezar un medicamento para el hueso [2]
+- Dolor en el pecho, falta de aire, debilidad de un lado del cuerpo o dificultad para hablar.
+- Una pierna hinchada, roja y dolorosa.
+- Calambres fuertes, hormigueo alrededor de la boca o convulsiones. Pueden indicar calcio muy bajo.
+- Una caída con dolor intenso de cadera o que no puedes apoyar la pierna.
 
-Si es una emergencia, llama a la línea 123.
+**Llama pronto a tu médico** si aparece dolor nuevo en el muslo, la ingle o la mandíbula, o si te duele al tragar [7]. El dolor del muslo puede avisar una fractura poco común del fémur.
 
-## Causas y factores de riesgo
+## Conseguir el tratamiento en Colombia
 
-- No consumir suficiente calcio, o que el cuerpo no absorba suficiente calcio y vitamina D, por ejemplo después de una cirugía de derivación gástrica o por otras afecciones [1]
-- La disminución del estrógeno en las mujeres en la menopausia y la de la testosterona en los hombres al envejecer, o la ausencia de periodos menstruales por mucho tiempo [1]
-- Tomar ciertos medicamentos: algunos anticonvulsivos, tratamientos hormonales para el cáncer de próstata o de mama y medicamentos esteroides tomados por más de 3 meses [1]
-- Tener afecciones que causan más inflamación en el cuerpo, como la enfermedad de Crohn o la artritis reumatoidea, o estar postrado en cama por una enfermedad prolongada [1]
-- Antecedentes familiares de osteoporosis, bajo peso corporal, fumar, tomar una gran cantidad de alcohol o tener un trastorno alimentario como la anorexia nerviosa [1]
+Con el denosumab, la fecha importa más que con casi cualquier otro medicamento. Pide la autorización y la cita de aplicación con varias semanas de anticipación, y anota la fecha de la inyección siguiente apenas te pongan la actual.
 
-## Cómo se diagnostica
-
-- La densitometría ósea (DEXA) es una radiografía de baja radiación que mide la densidad de minerales en los huesos, con más frecuencia en la columna y la cadera [1]
-- Sirve para diagnosticar la pérdida ósea, predecir el riesgo de fracturas futuras y ver cómo está funcionando un medicamento; para esto último suele repetirse cada 2 años o más [1]
-- Por lo general la prueba de detección se recomienda a las mujeres de 65 años o más y a los hombres mayores de 70, y antes si hay ciertos factores de riesgo [2]
-- Una radiografía simple de la columna o de la cadera puede mostrar una fractura o un aplastamiento vertebral; junto con la DEXA también pueden hacerse la evaluación de fractura vertebral y la puntuación de hueso trabecular [1]
-- Pueden pedirse exámenes de sangre y de orina si el proveedor cree que la causa es otra afección y no la pérdida ósea lenta del envejecimiento [1]
-
-## Tratamiento de la osteoporosis
-
-El tratamiento tiene cuatro frentes: el estilo de vida, el calcio y la vitamina D, los medicamentos para el hueso y la prevención de caídas. Qué medicamento y por cuánto tiempo depende de tu nivel de riesgo y lo decide tu equipo [1].
-
-**Cambios en el estilo de vida.** Cambiar la dieta y la rutina de ejercicio y dejar el tabaco y el alcohol. Demasiado alcohol daña los huesos y además aumenta el riesgo de caerse y romperse un hueso [1].
-
-**Calcio y vitamina D.** La vitamina D ayuda al cuerpo a absorber el calcio. La cantidad diaria depende de tu edad y de tu caso, y te la indica tu equipo; los suplementos se usan para completar lo que la alimentación no alcanza a dar, no para reemplazarla [1].
-
-**Medicamentos para el hueso.** Se usan cuando la densitometría muestra osteoporosis y el riesgo de fractura es alto, cuando ya hubo una fractura con huesos delgados, o cuando una fractura ocurrió sin ninguna lesión significativa [1][2].
-
-**Ejercicio que cuida el hueso.** El ejercicio es clave para preservar la densidad ósea en los adultos mayores: ejercicios de soporte de peso como caminar, trotar, jugar tenis o bailar al menos 30 minutos tres veces por semana, pesas y bandas elásticas, y ejercicios de equilibrio como taichí y yoga. Evita cualquier ejercicio con riesgo de caídas y los de alto impacto [1].
-
-**Prevenir caídas.** Es la otra mitad del tratamiento: la mayoría de las fracturas llegan con una caída, y las de cadera son una de las principales razones por las que las personas terminan en un hogar geriátrico [1].
-
-## Medicamentos para la osteoporosis
-
-Estos son los grupos de medicamentos que puedes escuchar en consulta. Esta guía no da dosis ni dice cuál te conviene: eso lo decide tu médico.
-
-### Bifosfonatos
-
-Son los principales medicamentos para prevenir y tratar la pérdida ósea; se toman por boca o se aplican por vena. Los efectos secundarios comunes de los orales son acidez gástrica, náuseas y dolor abdominal: por eso se toman en ayunas con un vaso de agua común, no con jugo ni agua con gas, y luego hay que quedarse sentado o de pie al menos 30 minutos sin comer ni beber nada [2].
-
-- Alendronato
-- Risedronato
-- Ibandronato
-- Ácido zoledrónico
-
-### Denosumab
-
-Disminuye la pérdida ósea y aumenta la densidad del hueso. Se aplica en una inyección debajo de la piel cada 6 meses y no es un tratamiento de primera línea; puede no ser buena opción para personas con el sistema inmunitario débil o que toman medicamentos que lo afectan [1][2].
-
-- Denosumab
-
-### Medicamentos que forman hueso
-
-La teriparatida y la abaloparatida son formas sintéticas de una hormona del propio cuerpo que aumentan la densidad ósea; la teriparatida se inyecta en casa, por lo general a diario. El romosozumab se aplica una vez al mes durante un año y puede aumentar el riesgo de ataque cardíaco y de accidente cerebrovascular [1][2].
-
-- Teriparatida
-- Abaloparatida
-- Romosozumab
-
-### Otros medicamentos
-
-El raloxifeno reduce el riesgo de fracturas de la columna, pero no de otros tipos, y tiene un riesgo muy pequeño de coágulos en las venas de la pierna o en los pulmones. La calcitonina es menos eficaz que los bifosfonatos y se usa sobre todo para el dolor de una fractura por compresión de la columna [1][2].
-
-- Raloxifeno
-- Calcitonina
-
-### Calcio y vitamina D
-
-Analiza siempre con tu proveedor si los suplementos son una buena opción para ti: algunos grupos de expertos no están seguros de que sus beneficios superen sus riesgos [1].
-
-- Calcio
-- Vitamina D
-
-## Osteoporosis: el tratamiento en Colombia
-
-En Colombia, la osteoporosis se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
-
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
-
-## Vivir con la osteoporosis
-
-- Retira del piso lo que te puede hacer tropezar: tapetes sueltos, cables y objetos en los pasillos. Es la medida más barata y la que más caídas evita [1].
-- Deja luces encendidas durante la noche para ver bien al caminar por la casa, e instala y usa barras de seguridad en el baño y pisos antideslizantes en la ducha o la tina [1].
-- Usa zapatos que ajusten bien y con tacón bajo, incluso en casa: las chancletas sin tacón pueden hacerte tropezar y caer [1].
-- Hazte revisar los ojos una vez al año, o antes si notas cambios en la vista: ver mal es una causa de caídas [1].
-- Si tomas medicamentos que dan sueño o te dejan inestable, coméntalo con tu equipo y ten mucho cuidado al levantarte y moverte: apóyate en mostradores o muebles macizos [1].
-
-## Si cuidas a alguien con osteoporosis
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- Recorre la casa buscando peligros: tapetes, cables, baños sin barras, escaleras sin pasamanos y zonas oscuras. Arreglar eso previene más fracturas que cualquier consejo [1].
-
-## Prevención y detección temprana
-
-- Asegúrate de obtener suficiente calcio y vitamina D para formar y mantener huesos sanos: una dieta sana y bien equilibrada ayuda a obtener esos y otros nutrientes importantes [1].
-- Si fumas, deja de fumar, y reduce el consumo de alcohol: demasiado alcohol daña los huesos y aumenta el riesgo de caerse [1].
-- Haz ejercicio de soporte de peso, de fuerza y de equilibrio con la orientación de tu equipo, y evita los ejercicios que te pongan en riesgo de caer [1].
-- Pregunta si te corresponde una densitometría: por lo general se recomienda a las mujeres de 65 años o más y a los hombres mayores de 70, y antes si tienes factores de riesgo [2].
+- Lleva a cada cita la densitometría más reciente y el informe de tus fracturas.
+- Si la entrega queda incompleta, lo pendiente debe llegar en máximo 48 horas a tu casa o trabajo, si lo autorizas [18].
+- Si la inyección se va a atrasar, avisa ese mismo día a tu médico. No esperes a la siguiente cita.
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Sé cuándo fue mi última densitometría y si ya tuve alguna fractura, aunque haya sido por un golpe leve.
-- [ ] Llevé la lista de mis medicamentos, incluidos los esteroides y los que me dan sueño o me dejan inestable.
-- [ ] Hice la lista de los peligros de caída que todavía tengo en casa.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+- [ ] ¿Mi riesgo de fractura es alto o muy alto? ¿Por qué?
+- [ ] ¿Por qué este medicamento y no otro?
+- [ ] ¿Cuánto tiempo lo voy a usar y qué sigue después?
+- [ ] ¿Me revisaron el calcio, la vitamina D y los riñones?
+- [ ] ¿Debo ir al odontólogo antes?
+- [ ] ¿Cuándo repito la densitometría?
 
 ## Acompañamiento de Edvanta Contigo
 
-No tienes que entender todo esto en soledad.
+- [Comunidad de osteoporosis y menopausia](/comunidades/osteoporosis-y-menopausia): ideas para adaptar la casa y no perder las fechas.
+- [Contigo Alto Costo](/contigo/alto-costo): orientación de químicos farmacéuticos sobre medicamentos de alto costo.
+- [Calcio y vitamina D](/articulos/calcio-y-vitamina-d-osteoporosis): cuánto aportan los alimentos y cuándo hace falta un suplemento.
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de osteoporosis y menopausia](/comunidades/osteoporosis-y-menopausia).** Para entender la densitometría, organizar el calcio y la vitamina D y encontrar ejercicio de fuerza y equilibrio seguro, con moderación profesional.
-- **[Comunidad de salud mental](/comunidades/salud-mental).** Para el ánimo, el estrés y la depresión que pueden aparecer con una enfermedad crónica.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con osteoporosis? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) y el [vademécum de Edvanta](/vademecum) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta médica. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
-### ¿Por qué no sentí nada antes de la fractura?
-
-Porque la osteoporosis no da síntomas en sus etapas iniciales: el hueso pierde densidad sin doler. Muchas personas tienen una fractura antes de saber que padecen la enfermedad [1].
-
-### ¿Qué es y qué mide una densitometría?
-
-Es una radiografía de baja radiación, llamada DEXA, que mide la densidad de minerales en los huesos, casi siempre en la columna y la cadera. Sirve para diagnosticar la pérdida ósea, predecir el riesgo de fracturas y ver si un medicamento está funcionando [1].
-
-### ¿Debo tomar calcio y vitamina D en pastillas?
-
-No necesariamente. La recomendación es seguir una dieta que aporte la cantidad adecuada y usar suplementos solo para compensar lo que falte. Tu proveedor define tu cantidad y si el suplemento te conviene, porque algunos grupos de expertos no están seguros de que sus beneficios superen sus riesgos [1].
-
 ### ¿Los medicamentos para el hueso se toman para siempre?
 
-No. El tiempo depende de tu nivel de riesgo, y con los bifosfonatos el proveedor puede pedirte que los dejes después de unos años para disminuir el riesgo de ciertos efectos secundarios: eso se llama descanso del tratamiento. Nunca lo decidas por tu cuenta [1][2].
+Depende de cuál uses. Con los bifosfonatos puede haber un descanso; con el denosumab no, a menos que otro medicamento tome el relevo [17].
 
-## Fuentes
+### ¿El alendronato daña la mandíbula?
 
-1. MedlinePlus en español. Osteoporosis (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000360.htm)
-2. MedlinePlus en español. Medicamentos para la osteoporosis (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/patientinstructions/000502.htm)
+Puede pasar, pero es poco frecuente [7]. Ayuda tener la boca sana antes de empezar y avisar al odontólogo.
+
+### ¿El romosozumab es peligroso para el corazón?
+
+Está prohibido si ya tuviste un infarto o un ataque cerebrovascular [4]. Un análisis de 18 ensayos no encontró más eventos cardiovasculares graves que con placebo [19], pero la contraindicación sigue vigente en la ficha.
+
+### ¿Puedo tomar solo calcio?
+
+Los suplementos tuvieron poco o ningún efecto sobre las fracturas en 69 ensayos con adultos que no usaban estos medicamentos [5]. Algunos tratamientos sí piden calcio y vitamina D como apoyo; tu médico te dirá si es tu caso.
+
+### ¿Qué pasa si se me pasó la fecha del denosumab?
+
+Llama hoy a tu médico o a tu EPS para aplicarla cuanto antes. No esperes al próximo control.
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Osteoporosis; [revisado el 28 ene 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000360.htm)
+2. Qaseem A, Hicks LA, Etxeandia-Ikobaltzeta I, Shamliyan T, Cooney TG, Cross JT Jr, et al. Pharmacologic Treatment of Primary Osteoporosis or Low Bone Mass to Prevent Fractures in Adults: A Living Clinical Guideline From the American College of Physicians. Ann Intern Med. 2023;176(2):224-238. doi: [10.7326/M22-1034](https://doi.org/10.7326/M22-1034). PMID: [36592456](https://pubmed.ncbi.nlm.nih.gov/36592456/).
+3. Degboé Y, Couture G. Strategies for denosumab discontinuation in postmenopausal osteoporosis. Joint Bone Spine. 2026;93(2):105954. doi: [10.1016/j.jbspin.2025.105954](https://doi.org/10.1016/j.jbspin.2025.105954). PMID: [40885300](https://pubmed.ncbi.nlm.nih.gov/40885300/).
+4. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Evenity 105 mg solución inyectable en pluma precargada (romosozumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1191411/FT_1191411.html)
+5. Massé O, Mercurio CM, Dupuis S, Al Sahwi M, Arruda A, Dallaire G, et al. Calcium, vitamin D, or combined supplementation to prevent fractures and falls: systematic review and meta-analysis. BMJ. 2026;393:e088050. doi: [10.1136/bmj-2025-088050](https://doi.org/10.1136/bmj-2025-088050). PMID: [42161415](https://pubmed.ncbi.nlm.nih.gov/42161415/).
+6. Correa-Gonzalez N, Fernández-Ávila DG, Rosselli D. Prevalence of fractures in adults over 50 years of age with osteoporosis in Colombia. Arch Osteoporos. 2024;19(1):92. doi: [10.1007/s11657-024-01412-4](https://doi.org/10.1007/s11657-024-01412-4). PMID: [39331251](https://pubmed.ncbi.nlm.nih.gov/39331251/).
+7. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Medicamentos para la osteoporosis; [revisado el 18 may 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000502.htm)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Acido alendronico semanal Cinfamed 70 mg comprimidos EFG (ácido alendrónico) [Internet]. Madrid: AEMPS; actualizada en abril de 2019 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/70911/FT_70911.html)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Acido ibandronico Cinfa 150 mg comprimidos recubiertos con película EFG (ácido ibandrónico) [Internet]. Madrid: AEMPS; actualizada en junio de 2022 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/74407/FT_74407.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Acido zoledronico Altan 5 mg/100 ml solución para perfusión EFG (ácido zoledrónico) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/78125/FT_78125.html)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Jubbonti 60 mg solución inyectable en jeringa precargada (denosumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1241813001/FT_1241813001.html)
+12. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Forsteo 20 microgramos/80 microlitros, solución inyectable (teriparatida) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/03247001/FT_03247001.html)
+13. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Eladynos 80 microgramos/dosis solución inyectable en pluma precargada (abaloparatida) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1221706001/FT_1221706001.html)
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Evista 60 mg comprimidos recubiertos con película (raloxifeno) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/98073002/FT_98073002.html)
+15. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+16. Händel MN, Cardoso I, von Bülow C, Rohde JF, Ussing A, Nielsen SM, et al. Fracture risk reduction and safety by osteoporosis treatment compared with placebo or active comparator in postmenopausal women: systematic review, network meta-analysis, and meta-regression analysis of randomised clinical trials. BMJ. 2023;381:e068033. doi: [10.1136/bmj-2021-068033](https://doi.org/10.1136/bmj-2021-068033). PMID: [37130601](https://pubmed.ncbi.nlm.nih.gov/37130601/).
+17. Tsourdi E, Zillikens MC, Meier C, Body JJ, Gonzalez Rodriguez E, Anastasilakis AD, et al. Fracture risk and management of discontinuation of denosumab therapy: a systematic review and position statement by ECTS. J Clin Endocrinol Metab. 2020. doi: [10.1210/clinem/dgaa756](https://doi.org/10.1210/clinem/dgaa756). PMID: [33103722](https://pubmed.ncbi.nlm.nih.gov/33103722/).
+18. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)
+19. Cheng SH, Chu W, Chou WH, Chu WC, Kang YN. Cardiovascular Safety of Romosozumab Compared to Commonly Used Anti-osteoporosis Medications in Postmenopausal Osteoporosis: A Systematic Review and Network Meta-analysis of Randomized Controlled Trials. Drug Saf. 2025;48(1):7-23. doi: [10.1007/s40264-024-01475-9](https://doi.org/10.1007/s40264-024-01475-9). PMID: [39227560](https://pubmed.ncbi.nlm.nih.gov/39227560/).

@@ -1,176 +1,156 @@
-El hígado graso es la acumulación de grasa en el hígado. Casi nunca duele y en muchas personas no causa síntomas ni problemas: lo habitual es que aparezca en unos exámenes de sangre de rutina o en una ecografía. MedlinePlus hoy lo llama esteatosis hepática y separa la que se asocia a la disfunción metabólica —ligada al peso, la diabetes, el colesterol y la presión— de la que produce el alcohol. Esta guía explica qué significa ese hallazgo, cómo se estudia, qué lo mejora y por qué importa aunque no sientas nada.
+La mayoría de las personas con hígado graso no necesita un medicamento para el hígado. Necesita bajar algo de peso, moverse y controlar el azúcar, las grasas y la presión. Los medicamentos aprobados fuera del país son para quienes ya tienen inflamación y cicatrices. Aquí te explicamos cuáles son, cuánto ayudan y cuáles no sirven.
 
 > **En resumen**
-> - Es la acumulación de grasa en el hígado; en muchas personas no causa síntomas ni problemas [1].
-> - Suele detectarse en pruebas de sangre de rutina que miran cómo está funcionando el hígado, o en una ecografía, no porque duela [1].
-> - Está relacionado con el sobrepeso y la obesidad, la prediabetes, la diabetes tipo 2, el colesterol y los triglicéridos altos y la presión arterial alta [1][2].
-> - Una forma más grave, la esteatohepatitis, inflama y dañal hígado y puede dejar cicatrices (fibrosis) y llevar a cirrosis o a cáncer de hígado [1][2].
-> - Bajar de peso y manejar la diabetes pueden retrasar y en ocasiones revertir el depósito de grasa en el hígado [1].
+> - Lo que decide si necesitas medicamento es la **fibrosis** (cicatriz), no la cantidad de grasa.
+> - Hay dos aprobados en Estados Unidos para la inflamación con cicatriz: resmetirom [1] y semaglutida [2].
+> - El resmetirom no aparece con registro en Colombia, según la consulta del 31 de diciembre de 2026 [3].
+> - La silimarina, la metformina y el ácido ursodesoxicólico no se recomiendan para tratar esta enfermedad [4].
+> - Las estatinas son seguras para la mayoría y protegen el corazón [4].
 
-## Qué es el hígado graso
+Si acabas de recibir la noticia y quieres entender síntomas, exámenes y alimentación, empieza por [hígado graso: síntomas y tratamiento](/articulos/higado-graso-sintomas-y-tratamiento).
 
-El hígado es el órgano más grande del cuerpo: ayuda a digerir los alimentos, almacena energía y elimina sustancias dañinas. Es normal tener cierta cantidad de grasa en sus células, pero un exceso puede causar problemas [2].
+## Los nombres que verás en tu informe
 
-MedlinePlus distingue dos tipos principales. La esteatosis hepática asociada a disfunción metabólica, antes llamada enfermedad del hígado graso no alcohólico, no es causada por el consumo excesivo de alcohol y es la enfermedad crónica del hígado más común, por el aumento de la obesidad, la diabetes tipo 2 y el colesterol alto. La enfermedad hepática asociada al alcohol se produce por el consumo excesivo de alcohol [2].
+- **Esteatosis hepática:** hay grasa en el hígado.
+- **MASLD** (antes «hígado graso no alcohólico»): grasa junto con un problema metabólico, como sobrepeso o diabetes, sin consumo dañino de alcohol [5].
+- **MASH** (antes NASH): además de grasa hay inflamación y daño.
+- **Fibrosis F0 a F4:** cuánta cicatriz hay. F0 es ninguna y F4 es cirrosis [6].
 
-Dentro de la primera hay dos escenarios: el hígado graso simple, con acumulación de grasa pero poca o ninguna inflamación, que por lo general no evoluciona hasta causar daño ni complicaciones; y la esteatohepatitis, en la que además hay inflamación y daño del hígado, con fibrosis o cicatrización que con el tiempo podría causar cirrosis o cáncer de hígado [2]. No está clara la razón por la que algunas personas pasan de uno a otro [1].
+## ¿Necesito un medicamento para el hígado?
 
-## Síntomas del hígado graso
+| Tu situación | Qué se suele hacer |
+|---|---|
+| Grasa, sin fibrosis importante (F0 o F1) | Hábitos y control de diabetes, colesterol, presión y peso |
+| Inflamación con fibrosis F2 o F3 | Lo anterior y valorar un medicamento específico con hepatología |
+| Cirrosis (F4) | Manejo por especialista. Ningún medicamento específico para la MASH se puede recomendar en esta etapa [5] |
 
-Lo habitual es no sentir nada: tanto la forma metabólica como la asociada al alcohol suelen presentar pocos síntomas o ninguno [1][2]. Cuando los hay, los más comunes son:
-
-- Fatiga [1][2]
-- Dolor o molestia en la parte superior derecha del abdomen [1][2]
-- Debilidad y pérdida de apetito, cuando ya hay daño del hígado [1]
-- Náuseas [1]
-- Picazón, color amarillo en la piel y los ojos (ictericia), o acumulación de líquido e hinchazón en las piernas y el abdomen, en la enfermedad avanzada [1]
-
-La mayoría de las personas que tienen hígado graso no saben que lo padecen [1]. Que no duela no quiere decir que no esté pasando nada: por eso el seguimiento importa.
+Para saber en qué fila estás no suele hacer falta una biopsia. Se empieza con una cuenta a partir de un examen de sangre, el FIB-4, y si sale alta se mide la rigidez del hígado con elastografía [7].
 
 ## Señales de alarma: cuándo consultar
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+**Ve a urgencias o llama a la línea 123** ante:
 
-- Fatiga o dolor abdominal que no tenías antes: MedlinePlus dice que consultes si comienzas a tener síntomas inusuales como esos [1]
-- Color amarillo en la piel o en la parte blanca de los ojos (ictericia) [1][2]
-- Acumulación de líquido e hinchazón en las piernas o en el abdomen [1]
-- Confusión mental [1]
-- Sangrado del tubo digestivo: vómito con sangre o heces negras [1]
+- vómito con sangre o deposiciones negras;
+- confusión o mucho sueño;
+- barriga hinchada con fiebre o dolor;
+- dolor muy fuerte en la parte alta de la barriga, sobre todo si usas semaglutida o tirzepatida.
 
-Si es una emergencia, llama a la línea 123.
+**Pide cita en pocos días** si la piel o los ojos se ponen amarillos, la orina se oscurece, te rasca todo el cuerpo o se te hinchan las piernas. Si empezó después de un medicamento o un producto natural, llévalo a la consulta.
 
-## Causas y factores de riesgo
+## Medicamentos aprobados para la inflamación con cicatriz
 
-- Tener sobrepeso u obesidad: cuanto mayor sea el sobrepeso, mayor será el riesgo [1]
-- Prediabetes (resistencia a la insulina) y diabetes tipo 2 [1][2]
-- Colesterol alto, triglicéridos altos y presión arterial alta [1][2]
-- Ciertos medicamentos, como los bloqueadores de los canales de calcio, los corticosteroides y algunos medicamentos para tratar el cáncer [1][2]
-- Una pérdida rápida de peso, la cirugía de derivación gástrica, la enfermedad intestinal, la hepatitis C y la falta de ejercicio; también se presenta en personas sin factores de riesgo conocidos [1][2]
+| | Resmetirom | Semaglutida |
+|---|---|---|
+| Cómo se usa | Tableta diaria | Inyección semanal |
+| La inflamación se resolvió | 26 a 30 de cada 100, frente a 10 con placebo [6] | 63 de cada 100, frente a 34 con placebo [8] |
+| La cicatriz mejoró | 24 a 26 de cada 100, frente a 14 [6] | 37 de cada 100, frente a 22 [8] |
+| Tiempo del estudio | 1 año | Cerca de año y medio |
+| Aprobación | Estados Unidos en 2024 y Europa en 2025, condicional [9] | Estados Unidos en 2025 [2] |
 
-## Cómo se diagnostica
+No compares las dos columnas como si fuera una carrera. Son estudios distintos, con grupos de placebo muy diferentes.
 
-- A menudo se detecta en pruebas de sangre de rutina que se usan para ver cómo está funcionando el hígado [1]
-- Exámenes de sangre: conteo sanguíneo completo, tiempo de protrombina, albúmina, transaminasas séricas y pruebas de sangre para medir la fibrosis hepática [1]
-- Ecografía para confirmar el diagnóstico y, según el caso, resonancia magnética, tomografía o elastografía (fibroscan) [1]
-- En algunos casos, una biopsia del hígado, para confirmar la esteatohepatitis, la forma más grave, e identificar el daño [1][2]
-- El médico también pregunta por el consumo de alcohol y por los medicamentos que tomas, mide la estatura y el peso y busca signos de enfermedad del hígado, como el aumento de su tamaño o la ictericia [2]
+**Lo que aún no se sabe.** Mejoran lo que se ve en la biopsia. Falta demostrar que eviten cirrosis avanzada, trasplantes o muertes [9]. Por eso las aprobaciones obligan a seguir los estudios.
 
-## Tratamiento del hígado graso
+### Resmetirom
 
-Aquí no hay una pastilla que lo resuelva: lo que se trata es lo que lo está alimentando. El plan lo define tu equipo contigo [1][2].
+Actúa en el hígado y ayuda a quemar la grasa. Puede dar diarrea y náuseas, sobre todo al comienzo. También hay avisos por daño del hígado y problemas de la vesícula, e interactúa con algunas estatinas [1]. No se usa en cirrosis descompensada.
 
-**Actividad física.** Hacer ejercicio con frecuencia hace parte del tratamiento y ayuda a reducir la grasa en el hígado [1][2].
+### Semaglutida
 
-**Peso, cuando tu equipo lo plantea.** MedlinePlus dice que el primer paso suele ser la pérdida de peso, porque reduce la grasa en el hígado, la inflamación y la fibrosis, y que bajar de peso y manejar la diabetes pueden retrasar y en ocasiones revertir el depósito de grasa [1][2]. Cuánto y cómo se acuerda con tu equipo, no con una báscula.
+Ayuda en parte porque baja el peso. Sus efectos más comunes son náuseas, vómito, diarrea o estreñimiento [2]. En Colombia la semaglutida tiene registro vigente [3], pero eso no significa que esté aprobada para el hígado. No pudimos comprobar esa indicación en el INVIMA: pregúntale a tu especialista. Más detalles en [semaglutida: para qué sirve](/articulos/semaglutida-para-que-sirve).
 
-**Controlar la glucosa, el colesterol y la presión.** El tratamiento incluye el control de los lípidos y de la glucosa, reducir el colesterol y los triglicéridos y manejar afecciones como la diabetes o la hipertensión arterial [1].
+## Medicamentos que se usan por otra razón y pueden ayudar
 
-**Alcohol.** No beber alcohol hace parte del cuidado del hígado graso [1]. En la enfermedad hepática asociada al alcohol, dejar de beber es lo más importante del tratamiento, y si necesitas ayuda hay consejería, programas de recuperación y medicamentos que ayudan a reducir el deseo de consumir [2].
+- **[Tirzepatida](/articulos/tirzepatida-para-que-sirve).** Se usa en diabetes tipo 2 y obesidad. En un estudio inicial con 190 personas, la inflamación se resolvió en 44 a 62 de cada 100, frente a 10 con placebo [10]. Faltan estudios más grandes.
+- **Pioglitazona.** Es para la diabetes tipo 2 y mejora la inflamación del hígado [4]. Puede hacer subir de peso y retener líquidos. No la encontramos con registro vigente en Colombia [3].
+- **Vitamina E en cantidades altas.** Mejoró la inflamación en algunas personas sin diabetes, pero no ha demostrado reducir la cicatriz y preocupa el riesgo de sangrado [4]. No la tomes por tu cuenta.
+- **Estatinas**, como [atorvastatina](/articulos/atorvastatina-para-que-sirve) o [rosuvastatina](/articulos/rosuvastatina-para-que-sirve). No tratan la grasa del hígado. Se usan para prevenir infartos, incluso con enfermedad del hígado [4]. En un estudio con más de 500.000 personas, quienes las tomaban tuvieron algo menos de complicaciones del hígado [11]. Eso no prueba que sea por la estatina.
 
-**Vacunas y cuidado con lo que tomas.** Con una enfermedad crónica del hígado hay más riesgo de infecciones, así que tu médico puede recomendarte vacunas contra la hepatitis A y la hepatitis B, la gripe y las infecciones neumocócicas [1][2]. Y habla con él antes de usar vitaminas, suplementos dietéticos o remedios herbarios: algunos pueden dañar tu hígado [2]. Tampoco suspendas un medicamento por tu cuenta, aunque sospeches que te está afectando el hígado [2].
+**No dejes la estatina porque tienes hígado graso.** Es un error frecuente. Si el examen sale alterado, tu médico decide.
 
-## Medicamentos para el hígado graso
+## Lo que no se recomienda para tratarlo
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+| Producto | Qué se sabe |
+|---|---|
+| Metformina | Sirve para la diabetes, pero no mejora el hígado en la biopsia [4] |
+| Silimarina (cardo mariano) | Bajó un poco las enzimas en algunos estudios, y sus autores piden confirmarlo [12]. La guía estadounidense no la recomienda [4] |
+| Ácido ursodesoxicólico | No mostró beneficio en la biopsia [4] |
+| Jugos, tés y productos «para limpiar el hígado» | Algunas hierbas pueden dañarlo [13] |
 
-### Para el colesterol y los triglicéridos
+Que la silimarina tenga registro y se venda en droguerías no quiere decir que cure el hígado graso. Si ya la tomas, cuéntalo.
 
-Reducir el colesterol y los triglicéridos hace parte del cuidado del hígado graso [1]; si hace falta un medicamento, y cuál, lo decide tu médico.
+## Cuidado con otros medicamentos
 
-- [Atorvastatina: para qué sirve, efectos secundarios y dolor muscular](/articulos/atorvastatina-para-que-sirve)
-- [Rosuvastatina: para qué sirve y efectos secundarios](/articulos/rosuvastatina-para-que-sirve)
+- **[Acetaminofén](/articulos/acetaminofen-para-que-sirve):** en exceso daña el hígado. No sumes varios productos para la gripa que lo contengan y pregunta cuál es tu límite.
+- **[Ibuprofeno](/articulos/ibuprofeno-para-que-sirve) y similares:** si tienes cirrosis, evítalos salvo indicación médica.
+- **Corticoides y algunos tratamientos para el cáncer:** pueden favorecer la grasa en el hígado. No los suspendas por tu cuenta.
+- **Suplementos para el gimnasio, para adelgazar y de té verde concentrado:** lleva el envase a la consulta.
 
-### Para la diabetes tipo 2, cuando también la hay
+## Lo que sigue siendo el centro del tratamiento
 
-Manejar la diabetes puede retrasar y en ocasiones revertir el depósito de grasa en el hígado [1]. Los medicamentos de la diabetes tipo 2 están explicados en la guía de diabetes tipo 2 de Edvanta, con su propia fuente.
+- **Bajar de peso sin afán, si te sobra.** Perder entre 7 y 10 % puede reducir la inflamación y la cicatriz. Hacerlo muy rápido puede empeorarla [13].
+- **Moverte**, aunque la báscula no cambie.
+- **No tomar alcohol** [14]. Con fibrosis F2 o más, la recomendación es nada [4]. Si te cuesta dejarlo, pide ayuda. Si bebes todos los días, no pares de golpe sin apoyo médico.
+- **Vacunarte** contra hepatitis A y B, según tu médico [14].
 
-- [Metformina: para qué sirve y cómo se toma (500 y 850 mg)](/articulos/metformina-para-que-sirve)
+## El tratamiento en Colombia
 
-### Para la presión arterial alta
-
-Manejar la hipertensión arterial hace parte de las medidas que cuidan el hígado [1].
-
-- [Losartán para qué sirve, cómo se toma y efectos secundarios](/articulos/losartan-para-que-sirve)
-- [Enalapril: para qué sirve y por qué produce tos](/articulos/enalapril-para-que-sirve)
-
-## Hígado graso: el tratamiento en Colombia
-
-En Colombia, el hígado graso se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
-
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
-
-## Vivir con el hígado graso
-
-- Pregunta siempre antes de tomar vitaminas, suplementos «para el hígado», hierbas o medicamentos de venta libre: algunos suplementos o remedios herbarios pueden dañar tu hígado [2].
-- En la mesa, MedlinePlus plantea una alimentación saludable que restringe la sal y el azúcar e incluye mucha fruta, vegetales y granos integrales [2]. Los detalles los ajusta tu nutricionista a lo que comes de verdad.
-- Deja el alcohol fuera: no beber alcohol hace parte del cuidado del hígado graso, aunque la causa no haya sido el alcohol [1].
-- Muévete con regularidad, con el plan que acuerdes con tu equipo: hacer ejercicio con frecuencia ayuda a reducir la grasa en el hígado [1][2].
-- No sueltes los controles porque no te duela nada: la mayoría de las personas con hígado graso no sabe que lo tiene, y el seguimiento es lo que deja ver si está avanzando [1].
-
-## Si cuidas a alguien con hígado graso
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- Acompaña sin juzgar el plato ni el cuerpo: lo que mueve la aguja aquí es sostener la actividad física, los controles y el tratamiento de la diabetes, el colesterol o la presión [1][2].
-
-## Prevención y detección temprana
-
-- Para prevenir el hígado graso, MedlinePlus plantea mantener un peso saludable, llevar una alimentación saludable, hacer ejercicio regularmente, limitar el consumo de alcohol y usar los medicamentos apropiadamente [1].
-- Si ya tienes diabetes, prediabetes, colesterol alto o presión arterial alta, controlarlas también cuida el hígado [1].
+- Pide que el informe diga el **grado de fibrosis**, no solo «hígado graso grado 2» de la ecografía. Ese grado habla de grasa, no de cicatriz.
+- Si el FIB-4 o la elastografía salen altos, pide remisión a hepatología o gastroenterología.
+- Si te ofrecen resmetirom por internet, no lo compres: sin registro no hay garantía de qué contiene.
+- Pregunta cuándo repetir el FIB-4. Con prediabetes, diabetes o varios factores de riesgo suele ser cada uno o dos años [4].
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Llevo mis últimos exámenes del hígado (transaminasas) y el informe de la ecografía, si me la hicieron.
-- [ ] Llevé la lista completa de lo que tomo, incluidos suplementos, hierbas y productos de venta libre.
-- [ ] Pregunté si en mi caso hay signos de fibrosis y cada cuánto debo controlarme.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+- [ ] ¿Tengo fibrosis? ¿De qué grado y con qué prueba se midió?
+- [ ] ¿Necesito un medicamento específico o basta con hábitos?
+- [ ] Si tengo diabetes u obesidad, ¿hay un medicamento que además ayude al hígado?
+- [ ] ¿Debo seguir con mi estatina?
+- [ ] ¿Puedo dejar los suplementos que tomo?
+- [ ] ¿Qué puedo tomar para el dolor?
 
 ## Acompañamiento de Edvanta Contigo
 
-No tienes que entender todo esto en soledad.
+- [Comunidad de hígado graso](/comunidades/higado-graso): para compartir dudas y resolverlas con apoyo.
+- [Comunidad de diabetes tipo 2](/comunidades/diabetes-tipo-2): si también tienes el azúcar alta.
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de hígado graso](/comunidades/higado-graso).** Para entender los exámenes del hígado sin alarmarse de más y sostener el plan entre consultas, con moderación profesional.
-- **[Comunidad de obesidad y metabolismo](/comunidades/obesidad).** Para hablar de peso y salud metabólica sin juicios, si ese es parte del cuadro.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con hígado graso? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) y el [vademécum de Edvanta](/vademecum) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta médica. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
-### ¿El hígado graso es grave?
+### ¿Cuál es el mejor medicamento para el hígado graso?
 
-Depende de cuál sea. En muchas personas es hígado graso simple: hay grasa, pero con poca o ninguna inflamación, y por lo general no evoluciona hasta causar daño ni complicaciones [2]. La forma más grave es la esteatohepatitis, en la que además hay inflamación y daño, y que puede llevar a fibrosis, cirrosis, insuficiencia hepática o cáncer de hígado [1][2]. Por eso el médico estudia en cuál de los dos escenarios estás.
+No hay uno para todos. Si no tienes fibrosis importante, el mejor tratamiento son los hábitos y controlar la diabetes, el peso y las grasas.
 
-### ¿Hay una pastilla para el hígado graso?
+### ¿Por cuánto tiempo se toman?
 
-El tratamiento central no es un medicamento: es ejercicio, pérdida de peso cuando tu equipo la plantea y control de los lípidos y de la glucosa [1]. MedlinePlus menciona que existe un medicamento aprobado recientemente para adultos con esteatohepatitis sin cirrosis y con fibrosis de moderada a avanzada, que se usa junto con dieta y ejercicio; si ese es tu caso, pregúntaselo a tu especialista [1]. En su tema de salud, la misma biblioteca señala que hacen falta más estudios para saber si otros medicamentos son seguros y efectivos en esta enfermedad [2].
+Aún no se sabe con certeza. El estudio de semaglutida seguirá hasta completar unos cuatro años y medio [8]. Si se deja y el peso vuelve, el hígado puede empeorar otra vez.
 
-### ¿Si no tomo alcohol, por qué tengo hígado graso?
+### Mis transaminasas salieron normales, ¿estoy bien?
 
-Porque la forma más común no la causa el alcohol. La esteatosis hepática asociada a disfunción metabólica —antes llamada enfermedad del hígado graso no alcohólico— aparece sobre todo en personas con diabetes tipo 2 o prediabetes, obesidad, colesterol o triglicéridos altos, presión arterial alta o síndrome metabólico, y es la enfermedad crónica del hígado más común [1][2]. También se presenta en personas sin ningún factor de riesgo conocido [1].
+No siempre. Se puede tener fibrosis con enzimas normales. Por eso se calcula el FIB-4, sobre todo si tienes diabetes tipo 2 u obesidad.
 
-### ¿El hígado graso se puede revertir?
+### ¿La cirrosis se devuelve con medicamentos?
 
-MedlinePlus dice que bajar de peso y manejar la diabetes pueden retrasar y en ocasiones revertir el depósito de grasa en el hígado, y que perder peso reduce la grasa, la inflamación y la fibrosis [1][2]. No es una promesa para todos los casos, y por eso el seguimiento sigue aunque te sientas bien.
+Con los que hay hoy no se puede contar con eso. El objetivo es frenar el daño y evitar complicaciones, con control por especialista.
 
-## Fuentes
+### ¿Sirve la cirugía para bajar de peso?
 
-1. MedlinePlus en español. Enfermedad de hígado graso no alcohólico (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/007657.htm)
-2. MedlinePlus en español. Esteatosis hepática (tema de salud), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/steatoticliverdisease.html)
-3. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+Puede ser una opción si tienes obesidad [5]. La explicamos en [obesidad: tratamiento y medicamentos](/articulos/obesidad-sintomas-tratamiento-y-medicamentos).
+
+## Referencias
+
+1. U.S. Food and Drug Administration. FDA approves first treatment for patients with liver scarring due to fatty liver disease [Internet]. Silver Spring (MD): FDA; 14 mar 2024 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-patients-liver-scarring-due-fatty-liver-disease)
+2. U.S. Food and Drug Administration. FDA approves treatment for serious liver disease known as ‘MASH’ [Internet]. Silver Spring (MD): FDA; 15 ago 2025 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-serious-liver-disease-known-mash)
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+4. Rinella ME, Neuschwander-Tetri BA, Siddiqui MS, Abdelmalek MF, Caldwell S, Barb D, et al. AASLD Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver disease. Hepatology. 2023;77(5):1797-1835. doi: [10.1097/HEP.0000000000000323](https://doi.org/10.1097/HEP.0000000000000323). PMID: [36727674](https://pubmed.ncbi.nlm.nih.gov/36727674/).
+5. European Association for the Study of the Liver (EASL). EASL-EASD-EASO Clinical Practice Guidelines on the management of metabolic dysfunction-associated steatotic liver disease (MASLD). J Hepatol. 2024;81(3):492-542. doi: [10.1016/j.jhep.2024.04.031](https://doi.org/10.1016/j.jhep.2024.04.031). PMID: [38851997](https://pubmed.ncbi.nlm.nih.gov/38851997/).
+6. Harrison SA, Bedossa P, Guy CD, Schattenberg JM, Loomba R, Taub R, et al. A Phase 3, Randomized, Controlled Trial of Resmetirom in NASH with Liver Fibrosis. N Engl J Med. 2024;390(6):497-509. doi: [10.1056/NEJMoa2309000](https://doi.org/10.1056/NEJMoa2309000). PMID: [38324483](https://pubmed.ncbi.nlm.nih.gov/38324483/).
+7. Akuta N, Kogiso T, Ikejima K, Otsuka M, Kawaguchi T, Kawanaka M, et al. Evidence-based clinical practice guidelines for metabolic dysfunction-associated steatotic liver disease (MASLD) 2026. J Gastroenterol. 2026;61(6):693-710. doi: [10.1007/s00535-026-02408-2](https://doi.org/10.1007/s00535-026-02408-2). PMID: [42120590](https://pubmed.ncbi.nlm.nih.gov/42120590/).
+8. Sanyal AJ, Newsome PN, Kliers I, Østergaard LH, Long MT, Kjær MS, et al. Phase 3 Trial of Semaglutide in Metabolic Dysfunction-Associated Steatohepatitis. N Engl J Med. 2025;392(21):2089-2099. doi: [10.1056/NEJMoa2413258](https://doi.org/10.1056/NEJMoa2413258). PMID: [40305708](https://pubmed.ncbi.nlm.nih.gov/40305708/).
+9. Agencia Europea de Medicamentos (EMA). Rezdiffra (resmetirom) [Internet]. Ámsterdam: EMA; [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/EPAR/rezdiffra)
+10. Loomba R, Hartman ML, Lawitz EJ, Vuppalanchi R, Boursier J, Bugianesi E, et al. Tirzepatide for Metabolic Dysfunction-Associated Steatohepatitis with Liver Fibrosis. N Engl J Med. 2024;391(4):299-310. doi: [10.1056/NEJMoa2401943](https://doi.org/10.1056/NEJMoa2401943). PMID: [38856224](https://pubmed.ncbi.nlm.nih.gov/38856224/).
+11. Yun B, Park H, Lee J, Kim BK, Yoon JH. Statin use and liver-related prognosis among patients with MASLD. JHEP Rep. 2025;7(4):101313. doi: [10.1016/j.jhepr.2024.101313](https://doi.org/10.1016/j.jhepr.2024.101313). PMID: [40124167](https://pubmed.ncbi.nlm.nih.gov/40124167/).
+12. Li S, Duan F, Li S, Lu B. Administration of silymarin in NAFLD/NASH: A systematic review and meta-analysis. Ann Hepatol. 2024;29(2):101174. doi: [10.1016/j.aohep.2023.101174](https://doi.org/10.1016/j.aohep.2023.101174). PMID: [38579127](https://pubmed.ncbi.nlm.nih.gov/38579127/).
+13. National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Tratamiento para la enfermedad del hígado graso no alcohólica y la esteatohepatitis no alcohólica [Internet]. Bethesda (MD): NIDDK; 2021 [citado 31 dic 2026]. Disponible en: [niddk.nih.gov](https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-higado/esteatohepatitis-no-alcoholica/tratamiento)
+14. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Enfermedad de hígado graso no alcohólico; [revisado el 21 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/007657.htm)

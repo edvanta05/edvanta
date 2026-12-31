@@ -1,180 +1,192 @@
-La apnea obstructiva del sueño es un problema que ocurre cuando la respiración se detiene mientras duermes, porque las vías respiratorias se estrechan o se bloquean parcialmente. El ronquido fuerte es su síntoma de aviso, y despertarse cansado o tener sueño todo el día no es «ser dormilón»: es lo que pasa cuando la respiración se interrumpe muchas veces cada noche. La mayoría de las personas con apnea no saben que su respiración arranca y se detiene; quien lo nota es la pareja o la familia. Esta guía explica cómo se confirma con un estudio del sueño, cómo funciona el CPAP y por qué las primeras noches cuestan tanto, y por qué dejarla sin tratar afecta la presión arterial y el corazón.
+La apnea obstructiva del sueño hace que dejes de respirar por momentos mientras duermes, porque la garganta se cierra. Da ronquidos fuertes, pausas, ahogos y sueño durante el día. El tratamiento que más la corrige es el CPAP, una máquina que mantiene abierto el paso del aire. Los medicamentos ayudan solo a algunas personas.
 
 > **En resumen**
-> - La respiración se detiene mientras duermes porque los tejidos de la garganta se cierran y bloquean la vía respiratoria; esa detención se llama apnea [1].
-> - El ronquido fuerte es un síntoma de aviso, pero no todas las personas que roncan tienen apnea del sueño [1].
-> - Se confirma con una polisomnografía, que se puede hacer en casa o en un laboratorio del sueño [1].
-> - El CPAP funciona mejor que cualquier otra opción para la mayoría de las personas con apnea obstructiva del sueño; acostumbrarse toma tiempo, y las primeras noches suelen ser las más difíciles [1][2].
-> - Sin tratar, la apnea puede provocar o empeorar enfermedades del corazón: arritmias, insuficiencia cardíaca, ataque cardíaco, presión arterial alta y accidente cerebrovascular [1].
+> - Quien duerme a tu lado suele notarla antes que tú [1].
+> - Se confirma con un estudio del sueño, en casa o en laboratorio [1].
+> - El CPAP es lo que más baja las pausas; siguen la tirzepatida, en personas con obesidad, y la férula dental [2].
+> - Las pastillas para dormir y el alcohol pueden empeorarla [1].
+> - **Si te da sueño al volante, no conduzcas** y pide la cita como prioritaria.
 
 ## Qué es la apnea del sueño
 
-Cuando duermes, todos los músculos del cuerpo se relajan más, incluidos los que mantienen la garganta abierta para que el aire llegue a los pulmones. En algunas personas la garganta es más estrecha y, al relajarse los músculos de su parte superior, los tejidos se cierran y bloquean la vía respiratoria [1].
+Al dormir se relajan los músculos de la garganta. En algunas personas el espacio se cierra, el aire no pasa y el cerebro las despierta un instante para respirar. Se repite muchas veces en la noche, casi siempre sin que lo recuerden.
 
-El patrón se repite toda la noche: el ronquido se vuelve más fuerte, lo interrumpe un largo silencio mientras la respiración se detiene, y después llega un fuerte resoplido y jadeo al tratar de respirar. La mayoría de las personas con apnea no se dan cuenta; lo oye quien duerme al lado [1].
+Es más probable si tienes obesidad, cuello grueso, amígdalas grandes o la mandíbula corta [1]. También hay personas delgadas con apnea. Existe otra forma menos común, la **apnea central**, en la que el cerebro deja de mandar la orden de respirar, y se trata distinto [1].
 
-La apnea central del sueño es un trastorno distinto, en el que la respiración también se detiene, pero porque el cerebro deja temporalmente de enviar señales a los músculos que regulan la respiración [1].
+En una encuesta en Bogotá, Bucaramanga y Santa Marta, entre 19 y 27 de cada 100 adultos tenían riesgo alto de apnea, según el cuestionario usado [3]. Riesgo alto no es diagnóstico: por eso existe el estudio del sueño.
 
-## Síntomas de la apnea del sueño
+## Síntomas
 
-Los síntomas de la noche los suele notar la familia; los del día los sientes tú [1]. Los más comunes son:
+**De noche**
 
-- Ronquido fuerte, a veces tan fuerte que se oye a través de las paredes, con silencios, resoplidos y jadeos [1]
-- Despertarse cansado en la mañana y tener sueño o somnolencia durante todo el día [1]
-- Quedarse dormido trabajando, leyendo, viendo televisión o incluso conduciendo [1]
-- Estar malhumorado, impaciente o irritable, y ser olvidadizo [1]
-- Dolores de cabeza difíciles de tratar, sobre todo en la mañana [1]
-- Presión arterial alta difícil de tratar, y en algunas personas ánimo bajo o depresión [1]
+- Ronquido fuerte que se corta con silencios y vuelve con un resoplido.
+- Despertar con sensación de ahogo.
 
-En ocasiones, las personas con apnea se despiertan tratando de respirar [1].
+**De día** [1]
+
+- Cansancio aunque hayas dormido varias horas.
+- Dolor de cabeza en la mañana.
+- Olvidos, irritabilidad o ánimo bajo.
+- Quedarte dormido leyendo, trabajando o manejando.
+- Presión alta difícil de controlar.
+
+No todas las personas que roncan tienen apnea. En las mujeres puede notarse más como cansancio, insomnio y dolor de cabeza [4].
 
 ## Señales de alarma: cuándo consultar
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+**Ve a urgencias o llama a la línea 123** si hay:
 
-- Te quedas dormido al conducir, o sientes sueño mientras conduces: la somnolencia del día aumenta el riesgo de accidentes de tránsito y de trabajo [1]
-- Tu familia nota que la respiración se detiene durante la noche, con silencios, resoplidos y jadeos [1]
-- Te despiertas tratando de respirar [1]
-- La presión arterial está alta y es difícil de controlar, o aparecen palpitaciones, falta de aire o dolor en el pecho [1]
-- Los síntomas no mejoran con el tratamiento, o aparecen síntomas nuevos [1]
+- Falta de aire estando despierto, o labios morados.
+- Dolor en el pecho o desmayo.
+- Mucha somnolencia con confusión, o no logran despertarte bien.
+- Debilidad de un lado del cuerpo o dificultad para hablar.
 
-Si es una emergencia, llama a la línea 123.
+**Pide cita prioritaria** si te da sueño al conducir o al manejar máquinas, si estás en embarazo o si tienes arritmia o presión que no baja con varios medicamentos. La guía británica NICE pide atender rápido estos casos [5].
 
-## Causas y factores de riesgo
+**Pide cita** si roncas con pausas o te levantas cansado casi todos los días.
 
-- La obesidad y el exceso de peso [1]
-- Tener el cuello ancho: desde unas diecisiete pulgadas, es decir cuarenta y tres centímetros, en los hombres, y desde dieciséis pulgadas, cuarenta y un centímetros, en las mujeres [1]
-- Un maxilar inferior corto en comparación con el superior, ciertas formas del paladar o de la vía respiratoria que la hacen colapsar con facilidad, y una lengua grande que puede retraerse y bloquearla [1]
-- Amígdalas y adenoides grandes, que pueden bloquear las vías respiratorias [1]
-- Dormir boca arriba, que también puede hacer que la vía respiratoria se bloquee o se estreche [1]
+## Cómo se confirma
 
-## Cómo se diagnostica
+El examen es la **polisomnografía**. Mide la respiración, el oxígeno y el sueño, y puede hacerse en casa en algunos casos [1]. El resultado trae un número, el **índice de apnea e hipopnea (IAH)**: cuántas veces por hora se corta o baja la respiración [5].
 
-- Historia clínica y examen físico: el profesional revisa la boca, el cuello y la garganta, y pregunta por la somnolencia del día, la calidad del sueño y los hábitos a la hora de acostarse [1]
-- Polisomnografía, el estudio del sueño que confirma el diagnóstico; se puede hacer en tu casa o en un laboratorio del sueño [1]
-- Oximetría de pulso y gasometría arterial, para ver el oxígeno [1]
-- Electrocardiografía y ecocardiografía, para mirar el corazón [1]
-- Estudios de la función tiroidea, cuando el equipo los considera necesarios [1]
+| IAH en adultos | Gravedad |
+|---|---|
+| De 5 a menos de 15 | Leve |
+| De 15 a menos de 30 | Moderada |
+| 30 o más | Grave |
 
-## Tratamiento de la apnea del sueño
+El número no lo es todo. También cuentan tus síntomas, tu oxígeno y tus otras enfermedades.
 
-El tratamiento busca mantener las vías respiratorias abiertas mientras duermes, para que la respiración no se detenga [1]. Estos son sus pilares:
+## Qué tratamiento funciona mejor
 
-**Cambios en los hábitos.** En la apnea leve pueden aliviar los síntomas: evitar el alcohol y los medicamentos para dormir antes de acostarse, porque pueden empeorarla; evitar dormir boca arriba; y bajar el exceso de peso [1].
+Una revisión de 2025 reunió 34 metaanálisis con más de 36.000 personas [2]. Esto encontró sobre las pausas por hora:
 
-**CPAP y otros equipos de presión positiva.** Es lo que mejor funciona en la mayoría de las personas. Te pones una mascarilla sobre la nariz, o sobre la nariz y la boca, conectada por una manguera a una máquina pequeña al lado de la cama que bombea aire a presión y mantiene la vía respiratoria abierta. Hay variantes: el CPAP da una presión estable, el APAP la ajusta durante la noche según tu respiración y el BiPAP da más presión al inhalar y menos al exhalar [1][2].
+| Tratamiento | Cuántas pausas por hora baja, en promedio | Para quién |
+|---|---|---|
+| CPAP | 31 | Primera opción si la apnea es moderada o grave, o leve con síntomas [5] |
+| Tirzepatida | 22 | Personas con obesidad |
+| Férula dental que adelanta la mandíbula | 12 | Si no toleras o no quieres CPAP [5] |
 
-**Acostumbrarse al equipo.** Toma tiempo, y las primeras noches suelen ser las más difíciles. La tentación es quitárselo a media noche, pero te acostumbras más rápido si lo usas la noche entera. Un buen control y el apoyo de un centro del sueño ayudan a superar los problemas [1][2].
+La certeza va de baja a moderada y los estudios no son iguales entre sí, así que la tabla orienta, pero no decide por ti.
 
-**Dispositivos dentales.** A algunas personas les sirven: se ponen en la boca al dormir para mantener la mandíbula hacia adelante y la vía respiratoria abierta [1].
+### CPAP
 
-**Cirugía, cuando las demás opciones no alcanzan.** Suele ser el último recurso, si otros tratamientos no funcionaron y los síntomas son graves: retirar tejido extra de la parte posterior de la garganta, corregir estructuras de la cara, extirpar amígdalas y adenoides, o implantar un dispositivo parecido a un marcapasos que estimula los músculos de la garganta. Puede no curar del todo la apnea y tener efectos secundarios a largo plazo [1].
+Mejora el ronquido, el sueño del día y el ánimo [6]. Donde hay que ser honestos es en el corazón. En los ensayos, formular CPAP no redujo los infartos ni los ataques cerebrales en el conjunto de los pacientes [6,7]. Sí hubo menos entre quienes lo usaron cuatro horas o más por noche [7]. Eso no prueba del todo que sea por la máquina, pero es una buena razón para resolver lo que te impide usarla.
+
+| Si te pasa esto | Prueba y consulta |
+|---|---|
+| Nariz tapada o seca | Suero nasal y humidificador [8] |
+| Marcas o heridas en la nariz | Otra talla o modelo de mascarilla |
+| Fuga de aire hacia los ojos | Reajustar la mascarilla acostado |
+| Sensación de encierro | Usarla un rato despierto; pedir una mascarilla más pequeña |
+| Te molesta la presión | Pedir que la revisen o un equipo que se ajuste solo |
+
+Las primeras noches son las más difíciles. Te acostumbras más rápido si la usas toda la noche [8].
+
+### Férula dental
+
+La hace un odontólogo entrenado. En un ensayo de un año con personas con presión alta y apnea moderada o grave, no fue inferior al CPAP para la presión de 24 horas [9]. No sirve si tienes pocos dientes, caries o enfermedad de las encías sin tratar [5].
+
+### Otras medidas
+
+- **Bajar de peso**, si hay exceso.
+- **Dormir de lado.** Ayuda a quienes tienen pausas sobre todo boca arriba. Baja menos las pausas que el CPAP, pero puede ser más fácil de sostener [10].
+- **Ejercicios de boca y garganta** con fonoaudiología. Probablemente reducen el sueño del día; los estudios son pequeños [4].
+- **Cirugía** de amígdalas, garganta o mandíbula, o un estimulador del nervio de la lengua. Se considera cuando lo demás no funcionó y puede no curar del todo [1].
 
 ## Medicamentos para la apnea del sueño
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+### Tirzepatida
 
-### Para la apnea obstructiva del sueño moderada o grave
+En dos ensayos con personas con obesidad y apnea moderada o grave, tras un año el IAH bajó unas 25 pausas por hora en quienes no usaban CPAP, frente a 5 con placebo [11]. La agencia de Estados Unidos (FDA) la aprobó para este uso en diciembre de 2024, junto con dieta y actividad física [12].
 
-En diciembre de 2024, la agencia de medicamentos de Estados Unidos aprobó la tirzepatida para el tratamiento de la apnea obstructiva del sueño moderada o grave [1]. No reemplaza al CPAP ni se inicia por cuenta propia: quién la recibe lo decide el equipo especialista.
+Lo que debes tener claro:
 
-- [Tirzepatida: para qué sirve y cómo se usa](/articulos/tirzepatida-para-que-sirve)
+- Los estudios fueron en personas con **obesidad**. Si no la tienes, estos resultados no aplican a tu caso.
+- La mejoría parece venir de la pérdida de peso [12].
+- No dejes el CPAP porque empezaste el medicamento. Hay que repetir el estudio del sueño antes de decidirlo.
+- Puede dar náuseas, vómito, diarrea o estreñimiento [12].
+- En Colombia tiene registro vigente (Mounjaro) [13]. Pregunta para qué uso está aprobada aquí y si tu caso entra en ese uso.
 
-### Lo que conviene evitar antes de dormir
+Más detalles y precauciones en [tirzepatida: para qué sirve](/articulos/tirzepatida-para-que-sirve). No compres frascos ni jeringas por redes: el INVIMA alertó en 2026 por tirzepatida fraudulenta [14].
 
-MedlinePlus señala que evitarlos antes de acostarse puede aliviar los síntomas en la apnea leve, porque pueden empeorarla [1]. Si tomas algo para dormir, no lo suspendas por tu cuenta: coméntalo en la consulta.
+### Medicamentos para mantenerse despierto
 
-- Alcohol
-- Medicamentos para dormir
+Si usas bien el CPAP y sigues con sueño, primero hay que buscar otras causas: dormir poco, mascarilla con fugas, depresión o medicamentos. Solo después se piensa en modafinilo, solriamfetol o pitolisant. Los tres reducen el sueño del día [15], pero **no corrigen la apnea** ni reemplazan el CPAP.
 
-### Para la nariz tapada o seca mientras te acostumbras al equipo
+- El modafinilo tiene registro vigente en Colombia; el solriamfetol y el pitolisant no aparecieron en la consulta del 31 de diciembre de 2026 [13].
+- En Europa el modafinilo ya no se aprueba para la apnea, solo para la narcolepsia. No se usa con presión alta sin control ni con arritmias [16].
 
-Los rociados nasales con agua salada ayudan con la nariz tapada que aparece al empezar con el CPAP, y un humidificador alivia la resequedad de la piel y de los conductos nasales [2].
+### Una pastilla en estudio
 
-- Solución salina nasal
+La combinación de aroxibutinina con atomoxetina se toma por la noche y activa los músculos de la garganta. En 646 personas que no toleraban el CPAP redujo las pausas, con un efecto modesto: cuatro por hora más que el placebo [17]. Como combinación para la apnea, no apareció con registro en Colombia [13].
 
-## Apnea del sueño: el tratamiento en Colombia
+### Lo que puede empeorarla
 
-En Colombia, la apnea del sueño se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
+Avisa si tomas pastillas para dormir, tranquilizantes u opioides para el dolor. **No los suspendas de golpe:** algunos causan abstinencia. Pide que los revisen.
 
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
+## Conseguir el tratamiento en Colombia
 
-## Vivir con la apnea del sueño
-
-- Usa el equipo la noche entera, aunque las primeras noches cuesten: te acostumbras más rápido así que quitándotelo a media noche [2].
-- Si la mascarilla molesta, no lo abandones: pide una más liviana y acolchada, o de las que solo van alrededor o dentro de las fosas nasales, y revisa que quede bien ajustada, sin escapes y sin quedar demasiado apretada ni demasiado suelta [2].
-- Para la nariz tapada, prueba rociados nasales con agua salada; para la resequedad, un humidificador. Mantén el equipo limpio y, si el ruido no te deja dormir, pon la máquina debajo de la cama y coméntalo en el control [2].
-- Evita el alcohol y los medicamentos para dormir antes de acostarte, y trata de no dormir boca arriba [1].
-- No conduzcas con sueño. Si te has quedado dormido al volante o en el trabajo, dilo en la consulta: es una señal de que la apnea no está controlada [1].
-
-## Si cuidas a alguien con apnea del sueño
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- Tú eres quien nota lo que la persona no ve: anota los ronquidos, los silencios, los resoplidos y los jadeos, y llévalo a la cita [1].
-- Acompaña las primeras noches con el equipo, que son las más difíciles, y ayuda a resolver lo concreto: la mascarilla que aprieta, la nariz seca, el ruido de la máquina [2].
-
-## Prevención y detección temprana
-
-- Bajar el exceso de peso puede aliviar los síntomas, sobre todo en la apnea leve [1]
-- Evitar el alcohol y los medicamentos para dormir antes de acostarse [1]
-- Evitar dormir boca arriba [1]
-- Tratar la apnea protege el corazón: sin tratamiento puede provocar o empeorar arritmias, insuficiencia cardíaca, ataque cardíaco, presión arterial alta y accidente cerebrovascular [1]
-- En las personas con presión arterial alta, usar la presión positiva de forma regular se asocia con una presión arterial más baja [2]
+- Pide que la orden diga «polisomnografía» y para qué: diagnóstico o ajuste de la presión.
+- Cuando te entreguen el equipo, pregunta quién cambia la mascarilla y los filtros, cada cuánto, y a qué número llamas si se daña.
+- Si viajas o te hospitalizan, lleva tu equipo y la fórmula con la presión.
+- Antes de una cirugía, avisa al anestesiólogo que tienes apnea.
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Llevo anotado lo que mi familia nota en la noche: ronquidos, silencios, resoplidos, jadeos.
-- [ ] Anoté cuántas horas uso el equipo cada noche y qué me molesta de la mascarilla.
-- [ ] Voy a preguntar por mi presión arterial y por el control con el centro del sueño.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+- [ ] ¿Cuál es mi IAH y qué tan bajo llega mi oxígeno?
+- [ ] ¿Es peor boca arriba?
+- [ ] ¿Puedo conducir mientras empieza el tratamiento?
+- [ ] ¿Qué opciones tengo si no tolero el CPAP?
+- [ ] ¿La máquina muestra cuántas horas la uso y si hay fugas?
+- [ ] ¿Alguno de mis medicamentos la empeora?
 
 ## Acompañamiento de Edvanta Contigo
 
-No tienes que entender todo esto en soledad.
+- [Comunidad de hipertensión arterial](/comunidades/hipertension-arterial): si además tienes la presión alta.
+- [Comunidad de obesidad](/comunidades/obesidad): apoyo sin juicios para quienes trabajan en su peso.
+- [Comunidad de ansiedad e insomnio](/comunidades/ansiedad-e-insomnio): si no logras dormir, incluso con tratamiento.
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de ansiedad e insomnio](/comunidades/ansiedad-e-insomnio).** Para el sueño que no repara, la somnolencia del día y la ansiedad que aparece cuando cuesta dormir, con moderación profesional y reglas claras.
-- **[Comunidad de hipertensión arterial](/comunidades/hipertension-arterial).** Para la presión alta que acompaña con frecuencia a la apnea del sueño: medición en casa, medicamentos y hábitos.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con apnea del sueño? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Problemas farmacoterapéuticos](/guia/problemas-farmacoterapeuticos) y el [vademécum de Edvanta](/vademecum) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta médica. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
-### Ronco fuerte, ¿eso significa que tengo apnea?
+### ¿La apnea del sueño se cura?
 
-El ronquido fuerte es un síntoma de aviso de la apnea obstructiva del sueño, porque lo produce el aire que pasa por una vía respiratoria estrecha o bloqueada, pero no todas las personas que roncan tienen apnea. Para saberlo hace falta una valoración y, casi siempre, una polisomnografía [1].
+A veces, si se corrige la causa, como las amígdalas grandes o el exceso de peso. En la mayoría se controla mientras se use el tratamiento.
 
-### ¿Por qué me despierto cansado si dormí toda la noche?
+### ¿Es peligrosa si no la trato?
 
-Porque en la apnea la respiración arranca y se detiene muchas veces, y la mayoría de las personas no se dan cuenta. Por eso se despiertan cansadas, tienen sueño todo el día, se vuelven olvidadizas o irritables y pueden quedarse dormidas trabajando, leyendo o conduciendo [1].
+Aumenta el riesgo de accidentes por sueño y se asocia con presión alta, arritmias, infarto y ataque cerebral [1].
 
-### ¿Por qué cuesta tanto acostumbrarse al CPAP?
+### ¿Tengo que usar el CPAP toda la vida?
 
-Porque al principio puede dar sensación de estar encerrado, molestia en el pecho, irritación en los ojos, enrojecimiento sobre el puente de la nariz, congestión, boca seca o sangrado nasal. Casi todo eso se puede aliviar o prevenir con una mascarilla distinta, un buen ajuste, agua salada, un humidificador y el acompañamiento del centro del sueño. Las primeras noches son las más difíciles, y se avanza más rápido usándolo la noche entera [1][2].
+Muchas personas sí. Si bajas bastante de peso o te operan, pide repetir el estudio antes de dejarlo.
 
-### ¿Qué pasa si no me trato la apnea?
+### ¿Sirven las tiras nasales o los aparatos que venden por internet?
 
-La apnea obstructiva sin tratar puede provocar o empeorar enfermedades del corazón: arritmias, insuficiencia cardíaca, ataque cardíaco, presión arterial alta y accidente cerebrovascular. También aumenta el riesgo de accidentes por somnolencia, y se asocia con ansiedad, depresión y bajo rendimiento. Con tratamiento, en la mayoría de los casos los síntomas se alivian por completo [1].
+Pueden bajar el ronquido, pero no hay buenas pruebas de que corrijan la apnea. Callar el ronquido sin tratarla puede retrasar el diagnóstico.
 
-## Fuentes
+### Mi hijo ronca, ¿también puede tener apnea?
 
-1. MedlinePlus en español. Los adultos con apnea obstructiva del sueño (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000811.htm)
-2. MedlinePlus en español. Tratamiento de presión positiva en las vías respiratorias (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/001916.htm)
-3. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+Sí. En los niños puede verse como inquietud o mal rendimiento, y a menudo se debe a amígdalas y adenoides grandes. Llévalo a consulta.
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Los adultos con apnea obstructiva del sueño; [revisado el 10 ene 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000811.htm)
+2. Figard C, Ben Messaoud R, Baillieul S, Joyeux-Faure M, Destors M, Tamisier R, et al. Effect of sleep apnoea interventions on multiple health outcomes: an umbrella review of meta-analyses of randomised controlled trials. EClinicalMedicine. 2025;89:103529. doi: [10.1016/j.eclinm.2025.103529](https://doi.org/10.1016/j.eclinm.2025.103529). PMID: [41140453](https://pubmed.ncbi.nlm.nih.gov/41140453/).
+3. Ruiz AJ, Sepúlveda MA, Martínez PH, Muñoz MC, Mendoza LO, Centanaro OP, et al. Prevalence of sleep complaints in Colombia at different altitudes. Sleep Sci. 2016;9(2):100-5. doi: [10.1016/j.slsci.2016.05.008](https://doi.org/10.1016/j.slsci.2016.05.008). PMID: [27656274](https://pubmed.ncbi.nlm.nih.gov/27656274/).
+4. Rueda JR, Mugueta-Aguinaga I, Vilaró J, Rueda-Etxebarria M. Myofunctional therapy (oropharyngeal exercises) for obstructive sleep apnoea. Cochrane Database Syst Rev. 2020;11(11):CD013449. doi: [10.1002/14651858.CD013449.pub2](https://doi.org/10.1002/14651858.CD013449.pub2). PMID: [33141943](https://pubmed.ncbi.nlm.nih.gov/33141943/).
+5. National Institute for Health and Care Excellence (NICE). Obstructive sleep apnoea/hypopnoea syndrome and obesity hypoventilation syndrome in over 16s. NICE guideline NG202 [Internet]. Londres: NICE; 2021 [citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/ng202/chapter/1-Obstructive-sleep-apnoeahypopnoea-syndrome)
+6. McEvoy RD, Antic NA, Heeley E, Luo Y, Ou Q, Zhang X, et al. CPAP for Prevention of Cardiovascular Events in Obstructive Sleep Apnea. N Engl J Med. 2016;375(10):919-31. doi: [10.1056/NEJMoa1606599](https://doi.org/10.1056/NEJMoa1606599). PMID: [27571048](https://pubmed.ncbi.nlm.nih.gov/27571048/).
+7. Almuzainy S, Lemine M, Aljubeh R, Alilo A, Altaher M, Almuzainy M, et al. Role of Continuous Positive Airway Pressure in the Prevention of Cardiovascular Events in Patients With Obstructive Sleep Apnea: A Systematic Review and Meta-analysis of Randomized Clinical Trials. J Saudi Heart Assoc. 2026;38(1):8. doi: [10.37616/2212-5043.1479](https://doi.org/10.37616/2212-5043.1479). PMID: [42110829](https://pubmed.ncbi.nlm.nih.gov/42110829/).
+8. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Tratamiento de presión positiva en las vías respiratorias; [revisado el 10 abr 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/001916.htm)
+9. Ou YH, Colpani JT, Cheong CS, Loke W, Thant AT, Shih EC, et al. Treatment of OSA using mandibular advancement versus CPAP in improving cardiovascular health. Am J Med. 2026;139(10):1375-1384.e4. doi: [10.1016/j.amjmed.2026.04.008](https://doi.org/10.1016/j.amjmed.2026.04.008). PMID: [42013991](https://pubmed.ncbi.nlm.nih.gov/42013991/).
+10. Srijithesh PR, Aghoram R, Goel A, Dhanya J. Positional therapy for obstructive sleep apnoea. Cochrane Database Syst Rev. 2019;5(5):CD010990. doi: [10.1002/14651858.CD010990.pub2](https://doi.org/10.1002/14651858.CD010990.pub2). PMID: [31041813](https://pubmed.ncbi.nlm.nih.gov/31041813/).
+11. Malhotra A, Grunstein RR, Fietze I, Weaver TE, Redline S, Azarbarzin A, et al. Tirzepatide for the Treatment of Obstructive Sleep Apnea and Obesity. N Engl J Med. 2024;391(13):1193-1205. doi: [10.1056/NEJMoa2404881](https://doi.org/10.1056/NEJMoa2404881). PMID: [38912654](https://pubmed.ncbi.nlm.nih.gov/38912654/).
+12. Administración de Alimentos y Medicamentos de Estados Unidos (FDA). FDA approves first medication for obstructive sleep apnea [Internet]. Silver Spring (MD): FDA; 20 dic 2024 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/news-events/press-announcements/fda-approves-first-medication-obstructive-sleep-apnea)
+13. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+14. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria 95-2026: tirzepatida inyectable 20 mg/mL, producto fraudulento [Internet]. Bogotá: INVIMA; 2026 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/tirzepatida-inyectable-20mgml)
+15. Pépin JL, Lehert P, Ben Messaoud R, Joyeux-Faure M, Caussé C, Asin J, et al. Comparative efficacy, safety and benefit/risk of alerting agents for excessive daytime sleepiness in patients with obstructive sleep apnoea: a network meta-analysis. EClinicalMedicine. 2024;76:102843. doi: [10.1016/j.eclinm.2024.102843](https://doi.org/10.1016/j.eclinm.2024.102843). PMID: [39346006](https://pubmed.ncbi.nlm.nih.gov/39346006/).
+16. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Modafinilo aristo 100 mg comprimidos EFG (modafinilo) [Internet]. Madrid: AEMPS; actualizada en noviembre de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/84141/FT_84141.html)
+17. Strollo PJ Jr, Farkas R, Taranto-Montemurro L, Cronin J, Patel SR. Aroxybutynin and atomoxetine (AD109) for obstructive sleep apnea: a randomized phase 3 trial (SynAIRgy). Am J Respir Crit Care Med. 2026;212(7):1569-1584. doi: [10.1093/ajrccm/aamag215](https://doi.org/10.1093/ajrccm/aamag215). PMID: [42148495](https://pubmed.ncbi.nlm.nih.gov/42148495/).

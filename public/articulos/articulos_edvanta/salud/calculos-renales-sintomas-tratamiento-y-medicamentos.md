@@ -1,199 +1,143 @@
-Los cálculos renales son masas sólidas compuestas de pequeños cristales que se forman en el riñón, y pueden aparecer uno o varios al mismo tiempo en el riñón o en el uréter. Muchas veces no se sienten hasta que el cálculo baja por el conducto que lleva la orina a la vejiga: ahí bloquea el flujo y produce el dolor que la gente recuerda toda la vida. La mayoría se eliminan sin dejar daño permanente, pero vuelven con frecuencia, sobre todo si no se encuentra y se trata su causa. Esta guía explica qué son, qué pasa durante un cólico, cómo se diagnostica, qué opciones de tratamiento hay y, lo que más importa a quien ya pasó por uno, cómo se previene el siguiente.
+Los medicamentos para los cálculos renales cumplen tres tareas: quitar el dolor, ayudar a que la piedra salga y evitar que se forme otra. Para lo último hay que saber de qué está hecha, porque lo que sirve para el ácido úrico no siempre sirve para el calcio. Aquí los comparamos.
 
 > **En resumen**
-> - Son masas sólidas de pequeños cristales que se forman en el riñón cuando la orina tiene mucha cantidad de ciertas sustancias; pueden tardar semanas o meses en formarse [1].
-> - Los cálculos de calcio son los más comunes, y el oxalato es la sustancia que más se combina con el calcio para formarlos [1].
-> - El principal factor de riesgo es no tomar suficiente líquido [1].
-> - El síntoma principal es un dolor intenso que empieza y desaparece de repente, en el abdomen o en un costado de la espalda, y que puede irradiarse hacia la ingle [1].
-> - Los cálculos reaparecen con frecuencia, sobre todo si no se encuentra y se trata su causa: por eso la prevención se decide según el tipo de cálculo [1][2].
+> - Para el cólico, la primera opción es un antiinflamatorio, si puedes tomarlo [1].
+> - La tamsulosina ayuda sobre todo con piedras de 5 a 10 milímetros que ya van en la parte baja del uréter [2].
+> - Los cálculos de ácido úrico son los únicos comunes que se pueden disolver con medicamentos [2].
+> - La hidroclorotiazida no previno mejor que un placebo en un ensayo grande [3].
+> - **Dolor de costado con fiebre es una urgencia.**
 
-## Qué es el cálculo renal
+## Qué son y cómo se sienten
 
-Un cálculo renal es un pedazo de material que se forma en un riñón. Puede atascarse al salir y alojarse en un uréter, que es el conducto que lleva la orina del riñón a la vejiga, en la vejiga o en la uretra. Puede ser del tamaño de arena o de grava, tan grande como una perla o más [2].
+Son masas de cristales que se forman en el riñón cuando la orina está muy concentrada. El dolor aparece cuando la piedra baja y tapa el paso: es intenso, va y viene, y puede correrse a la ingle [4].
 
-Hay cuatro tipos principales. El de calcio es el más común, y el calcio suele combinarse con oxalato, aunque también con fosfato o carbonato. El de ácido úrico se forma cuando la orina contiene demasiado ácido y es más frecuente en hombres; puede presentarse con la gota o después de quimioterapia para algunos cánceres. El de estruvita aparece sobre todo después de infecciones urinarias de repetición y puede crecer mucho y obstruir el riñón, los uréteres o la vejiga. El de cistina es poco común y se debe a la cistinuria, un trastorno hereditario [1][2].
-
-Los cálculos renales son dolorosos, pero la mayoría de las veces se eliminan del cuerpo sin causar daño permanente. El riesgo está en la demora: una obstrucción prolongada puede dejar daño o cicatrices en el riñón, y favorece la infección urinaria [1].
-
-## Síntomas del cálculo renal
-
-Puede que no sientas nada hasta que el cálculo baje por el uréter y bloquee el flujo de orina desde el riñón [1]. Cuando eso ocurre:
-
-- Dolor intenso que comienza y desaparece súbitamente, en la zona abdominal o en un costado de la espalda, el flanco [1]
-- Dolor que se irradia a la ingle, a los testículos en los hombres y a los labios en las mujeres [1]
-- Color anormal de la orina o sangre en la orina [1]
-- Náuseas y vómitos [1]
-- Escalofríos y fiebre [1]
-- Orina turbia, de mal olor, o sensación de ardor al orinar [1][2]
-
-No tener dolor no confirma que el cálculo ya salió. Si te diagnosticaron una obstrucción, la expulsión se confirma atrapando el cálculo en un filtro al orinar o con una radiografía de seguimiento [1].
+Cómo reconocer un cólico, qué exámenes piden y cuándo hace falta un procedimiento lo explicamos en [cálculos renales: síntomas y tratamiento](/articulos/calculos-renales-sintomas-y-tratamiento).
 
 ## Señales de alarma: cuándo consultar
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+**Ve a urgencias o llama a la línea 123** si tienes dolor de costado con:
 
-- Dolor intenso en la espalda o en el costado que no desaparece [1][2]
-- Fiebre y escalofríos [1][2]
-- Sangre en la orina [1][2]
-- Vómitos [1][2]
-- Orina que huele mal o luce turbia, o sensación de ardor al orinar [1][2]
+- Fiebre o escalofríos. Puede haber una infección detrás de la piedra.
+- Vómito que no te deja retener líquidos ni medicamentos.
+- Dolor que no cede con lo formulado.
+- Muy poca orina o ninguna.
+- Embarazo, un solo riñón o un trasplante.
 
-Si es una emergencia, llama a la línea 123.
+**Pide cita** si viste sangre en la orina, aunque no duela, o si ya expulsaste una piedra y nadie la ha analizado.
 
-## Causas y factores de riesgo
+## Medicamentos para el dolor
 
-- No tomar suficiente líquido es el principal factor de riesgo; el riesgo es mayor si produces poca orina al día [1]
-- El tipo de cálculo marca la causa: los de calcio se combinan sobre todo con oxalato, presente en alimentos como la espinaca y también en los suplementos de vitamina C [1]
-- Las enfermedades del intestino delgado aumentan el riesgo de los cálculos de calcio [1]
-- Las infecciones urinarias de repetición favorecen los cálculos de estruvita, y la gota o la quimioterapia para algunos cánceres, los de ácido úrico [1]
-- Algunos tipos son hereditarios, como los de cistina en la cistinuria, y ciertos medicamentos también pueden formar cálculos [1]
+- **Antiinflamatorios**, como el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve) o el [naproxeno](/articulos/naproxeno-para-que-sirve). Quitan el dolor y causan menos efectos adversos que otras opciones [1]. No los tomes sin consultar si tienes enfermedad renal, úlcera, falla cardíaca, embarazo o usas anticoagulantes.
+- **Acetaminofén en la vena.** Se usa en urgencias si no puedes recibir antiinflamatorios o si no alcanzan [1]. Esa ventaja no está demostrada con las tabletas.
+- **Opioides.** Quedan para cuando lo anterior no sirve o no se puede usar [1].
+- **Antiespasmódicos, como la hioscina.** La guía británica NICE pide no usarlos en el cólico renal: no alivian más que un antiinflamatorio [1].
 
-## Cómo se diagnostica
+## Medicamentos para que la piedra salga
 
-- Examen físico: la espalda o la zona del abdomen pueden estar adoloridas [1]
-- Análisis de orina para detectar cristales y glóbulos rojos, y análisis de sangre de calcio, fósforo, ácido úrico y electrólitos, además de exámenes de la función renal [1]
-- Tomografía computarizada del abdomen, radiografía del abdomen, ecografía del riñón o pielografía retrógrada, que muestran el cálculo o la obstrucción [1]
-- Análisis del cálculo para determinar el tipo: por eso se cuela la orina y se guarda el cálculo, porque de ahí sale todo el plan de prevención [1]
-- Esta guía no interpreta resultados: quien te explica los tuyos y define el plan es tu equipo tratante.
+La tamsulosina y la silodosina relajan el uréter. Se usan para piedras de 5 a 10 milímetros en su parte baja, si no hay infección ni daño del riñón [2].
 
-## Tratamiento del cálculo renal
+¿Cuánto ayudan? Una revisión de 2026 reunió 29 ensayos con 4.256 personas. Expulsaron la piedra el 71 % de quienes tomaron estos medicamentos y el 57 % de los demás, unos tres días antes [5]. En los ensayos más rigurosos, contra placebo, la ventaja fue menor [6].
 
-El tratamiento depende del tipo de cálculo y de la gravedad de los síntomas. Los cálculos pequeños casi siempre pasan solos por el aparato urinario [1]. Estos son sus pilares:
+Dos cosas que debes saber:
 
-**Líquidos y colar la orina.** Tomar bastante agua ayuda a producir mucha orina y a eliminar el cálculo. La orina se cuela para conservar el cálculo y poder analizarlo: saber de qué tipo es cambia por completo la prevención [1].
+- Es un uso distinto al que aparece en su ficha, que es para la próstata [2]. El médico debe explicártelo.
+- Puede marearte al levantarte. Si te van a operar de cataratas, avisa que la tomas o la tomaste [7].
 
-**Control del dolor.** El dolor puede ser muy fuerte. Los analgésicos de venta libre, por ejemplo el ibuprofeno y el naproxeno, solos o junto con otros analgésicos que indique el médico, pueden ser muy eficaces. Algunas personas con dolor fuerte necesitan hospitalización y líquidos por vía intravenosa [1].
+## Medicamentos para no volver a formar cálculos
 
-**Medicamentos que ayudan a que el cálculo pase o que evitan que se formen.** Según el tipo de cálculo, el médico puede recetar medicamentos para relajar el uréter y facilitar la expulsión, o para impedir que se vuelvan a formar [1].
+Aquí manda el tipo de piedra. Por eso conviene colar la orina y llevar la piedra al laboratorio [4].
 
-**Procedimientos y cirugía.** La litotricia usa ondas sonoras o de choque para romper cálculos pequeños cercanos al riñón o al uréter, y los fragmentos salen en la orina. La ureteroscopia sirve para cálculos de las vías urinarias bajas y rompe el cálculo con láser. En cálculos grandes se puede entrar por una pequeña incisión en la piel de la espalda, y en pocas ocasiones se necesita cirugía abierta [1].
+| Tipo de cálculo | Qué puede formular el médico | Qué vigilar |
+|---|---|---|
+| Calcio, con citrato bajo en la orina | Citrato de potasio [8] | No se usa con insuficiencia renal, potasio alto o úlcera activa [9] |
+| Calcio, con mucho calcio en la orina | Tiazida, como la [hidroclorotiazida](/articulos/hidroclorotiazida-para-que-sirve), o citrato [8] | Potasio bajo, gota y cáncer de piel: usa protector solar [10] |
+| Calcio, con mucho ácido úrico en la orina | [Alopurinol](/articulos/alopurinol-para-que-sirve) [8] | Si te brota la piel, suspéndelo y consulta de inmediato [11] |
+| Ácido úrico | Citrato para hacer la orina menos ácida; alopurinol en algunos casos [2] | Hay que medir la acidez de la orina con tirillas [2] |
+| Estruvita, por infección | Antibióticos [4], además de retirar la piedra | Fiebre o ardor al orinar |
+| Cistina | Mucha agua, citrato y, a veces, tiopronina [8] | Proteína en la orina [8] |
 
-**Autocuidado para que no vuelvan.** Es la parte larga del tratamiento: más agua y otros líquidos, comer más de algunos alimentos y menos de otros, y los medicamentos de prevención que correspondan a tu tipo de cálculo [1][2].
+En Colombia tienen registro vigente la tamsulosina, la silodosina, el alopurinol y un citrato de potasio en tabletas (Urocit-K). La tiopronina no apareció en la consulta del 31 de diciembre de 2026 [12].
 
-## Medicamentos para el cálculo renal
+**Ojo con los nombres.** Los sueros para la diarrea también contienen citrato de potasio, pero no sirven para tratar cálculos.
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+### ¿Funciona la hidroclorotiazida?
 
-### Para el dolor del cólico
+Se formula desde hace décadas, pero hoy está en discusión. En un ensayo con 416 personas que hacían cálculos de calcio, seguidas casi tres años, volvió a tener cálculos el 59 % con placebo y entre el 49 % y el 59 % con el medicamento. La diferencia no fue clara, y hubo más casos de potasio bajo, gota y diabetes [3].
 
-MedlinePlus menciona estos analgésicos de venta libre, solos o junto con otros que indique el médico, y señala que pueden ser muy eficaces. Si el dolor es incontrolable, es motivo de urgencias, no de más pastillas [1].
+Otra revisión de 2026, que sumó más estudios, concluye que las tiazidas podrían reducir las recaídas, con pruebas débiles [13]. Si la tomas, no la dejes por tu cuenta. Pregunta por qué la elegieron para ti y si la usas también para la presión.
 
-- [Ibuprofeno: para qué sirve, dosis y precauciones](/articulos/ibuprofeno-para-que-sirve)
-- [Naproxeno: para qué sirve y en qué se diferencia del ibuprofeno](/articulos/naproxeno-para-que-sirve)
+### ¿Y el citrato?
 
-### Para relajar el uréter y ayudar a que el cálculo pase
+Una revisión Cochrane de siete estudios encontró menos cálculos nuevos con citrato. También más personas lo dejaron por efectos adversos, sobre todo del estómago [14]. Tomarlo como te lo indiquen, y contar si te cae mal, es mejor que abandonarlo en silencio.
 
-MedlinePlus nombra la tamsulosina y el silodosin para relajar el uréter, el tadalafil y los bloqueadores de los canales de calcio como la nifedipina. No se inician por cuenta propia [1].
+## Lo que el agua logra y lo que no
 
-- Tamsulosina
-- Tadalafil
-- Nifedipina
+La meta para quien ya tuvo un cálculo es beber de 2,5 a 3 litros al día [8], salvo que tengas falla cardíaca o renal. La revisión de 2026 encontró que beber más puede reducir las recaídas [13].
 
-### Para que no se vuelvan a formar, según el tipo de cálculo
+No es fácil sostenerlo. En un ensayo con 1.658 personas, un programa con mensajes, asesores e incentivos logró que orinaran más, pero no bajó los cálculos: 19 % contra 20 % en dos años [15]. Si bebes bastante y aun así recaes, no es tu culpa. Es momento de estudiar la orina de 24 horas y hablar de medicamentos.
 
-MedlinePlus menciona el alopurinol para el oxalato de calcio o algunos cálculos de ácido úrico, el citrato de potasio, los diuréticos de tiazida y las soluciones de fosfato; cuál corresponde depende del tipo de cálculo que tengas, y por eso importa tanto analizarlo [1].
+En la comida, no quites el calcio y baja la sal. El plan según tu tipo de piedra está en [dieta para cálculos renales](/articulos/dieta-para-calculos-renales).
 
-- [Alopurinol: para qué sirve, dosis y efectos secundarios](/articulos/alopurinol-para-que-sirve)
-- Citrato de potasio
-- [Hidroclorotiazida: para qué sirve, cómo se toma y efectos secundarios](/articulos/hidroclorotiazida-para-que-sirve)
+## Conseguir el tratamiento en Colombia
 
-### Antibióticos, cuando el cálculo es de estruvita o hay infección
-
-Los cálculos de estruvita aparecen tras infecciones urinarias de repetición y MedlinePlus incluye los antibióticos entre sus tratamientos. Cuál y por cuánto tiempo lo define tu médico [1].
-
-- Antibiótico formulado por tu médico
-
-### Lo que conviene preguntar antes de tomar
-
-No tomes calcio ni vitamina D adicionales a menos que lo recomiende el profesional que está tratando tus cálculos, y ten cuidado con los antiácidos que contienen calcio. Pregunta también antes de tomar vitamina C o aceite de pescado, porque pueden ser dañinos en tu caso. Tu cuerpo sí necesita el calcio normal de la alimentación: limitarlo en realidad podría aumentar la probabilidad de que se formen cálculos [2].
-
-- Calcio
-- Vitamina D
-- Vitamina C
-- Aceite de pescado
-
-## Cálculos renales: el tratamiento en Colombia
-
-En Colombia, el cálculo renal se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
-
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
-
-## Vivir con el cálculo renal
-
-- Toma muchos líquidos, sobre todo agua, para producir suficiente orina: MedlinePlus habla de entre seis y ocho vasos de agua al día. La orina debe quedar de color claro; la amarilla oscura es señal de que estás tomando poco [1][2].
-- Reduce el café, el té y las bebidas de cola a una o dos tazas al día: la cafeína puede hacerte perder líquido demasiado rápido y deshidratarte [2].
-- Si tus cálculos son de calcio, come menos sal, limita las porciones diarias de alimentos ricos en calcio sin eliminarlos, reduce la proteína escogiendo carnes magras, come bajo en grasa y aprovecha los limones y las naranjas, porque el citrato que contienen evita la formación de cálculos [2].
-- Si son de oxalato de calcio, revisa con tu equipo los alimentos ricos en oxalato, como la espinaca, la remolacha, las nueces, el chocolate, el té y el café instantáneo [2].
-- Si son de ácido úrico, evita el alcohol y los alimentos que indica tu equipo, no comas grandes cantidades de carne en cada comida y, si estás bajando de peso, hazlo lentamente: la pérdida rápida de peso puede formar cálculos de ácido úrico [2].
-
-## Si cuidas a alguien con cálculos renales
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- Ayuda a colar la orina y a guardar el cálculo: de su análisis depende todo el plan de prevención [1][2].
-- Durante un cólico, lo que decide es ir a tiempo: fiebre, escalofríos, vómitos o dolor que no cede son motivo de atención, no de esperar en casa [1][2].
-
-## Prevención y detección temprana
-
-- Si ya tuviste un cálculo, toma muchos líquidos, entre seis y ocho vasos de agua al día, para producir suficiente orina [1]
-- Pueden hacer falta medicamentos o cambios en la dieta, según el tipo de cálculo [1]
-- Tu equipo puede pedir exámenes de sangre y de orina para encontrar las medidas de prevención apropiadas en tu caso [1]
-- Bebe suficiente líquido a lo largo de todo el día, no solo de una vez, para mantener la orina diluida: así es más difícil que se formen cálculos [2]
-- Come limones y naranjas o toma limonada fresca: el citrato de estos alimentos evita que se formen cálculos [2]
+- Pide que el análisis de la piedra y la orina de 24 horas queden ordenados antes de salir de urgencias o en el primer control.
+- La orina de 24 horas se hace por lo menos 20 días después del cólico, mejor cerca de los tres meses [8]. Si te citan antes, pregunta.
+- Si te entregan incompleto el medicamento, lo pendiente debe llegar en máximo 48 horas a tu casa o trabajo, si lo autorizas [16].
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Guardé el cálculo o pregunté si lo analizaron, y sé de qué tipo es el mío.
-- [ ] Anoté cuántos vasos de agua tomo al día y de qué color está quedando mi orina.
-- [ ] Voy a preguntar qué medidas de prevención corresponden a mi tipo de cálculo y si necesito exámenes de sangre y de orina.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+- [ ] ¿De qué tipo es mi cálculo? ¿Ya lo analizaron?
+- [ ] ¿Cuánto mide, dónde está y puede salir solo?
+- [ ] ¿Cuántos días espero y qué hago si no sale?
+- [ ] ¿Necesito orina de 24 horas?
+- [ ] ¿Qué medicamento me conviene para prevenir y por cuánto tiempo?
+- [ ] ¿Debo dejar alguna vitamina o antiácido?
 
 ## Acompañamiento de Edvanta Contigo
 
-No tienes que entender todo esto en soledad.
+- [Comunidad de cálculos renales](/comunidades/calculos-renales): ideas para tomar agua durante la jornada y organizar los controles.
+- [Comunidad de gota y ácido úrico](/comunidades/gota-y-acido-urico): si tus cálculos son de ácido úrico.
+- [Caso clínico de cálculos renales](/casos-clinicos/calculos-renales): para estudiantes que quieran repasar el tema.
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de cálculos renales](/comunidades/calculos-renales).** Para el cólico, la prevención según el tipo de cálculo, el agua, la sal y la dieta, con moderación profesional y reglas claras.
-- **[Comunidad de gota y ácido úrico](/comunidades/gota-y-acido-urico).** Para los cálculos de ácido úrico y la gota: alimentación, medicamentos y seguimiento.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con cálculos renales? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) y el [vademécum de Edvanta](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta médica. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
-### ¿Por qué duele tanto un cálculo renal?
+### ¿Hay una pastilla que disuelva los cálculos?
 
-Porque al bajar por el uréter bloquea el flujo de orina desde el riñón. El dolor es intenso, empieza y desaparece de repente, se siente en el abdomen o en un costado de la espalda y puede irradiarse a la ingle, a los testículos en los hombres y a los labios en las mujeres [1].
+Solo para los de ácido úrico. Al hacer la orina menos ácida, cerca de 8 de cada 10 se disuelven del todo o en parte [2]. Los de calcio no se disuelven así.
 
-### ¿Todos los cálculos necesitan cirugía?
+### ¿Puedo tomar bicarbonato para lograr lo mismo?
 
-No. Los cálculos pequeños casi siempre pasan solos por el aparato urinario. La cirugía suele necesitarse cuando el cálculo es demasiado grande para salir, está creciendo, bloquea el flujo de orina y causa infección o daño renal, el dolor es incontrolable o hay infección urinaria o fiebre. Hoy la mayoría de los tratamientos son mucho menos invasivos que antes [1].
+No por tu cuenta. Si la orina queda muy poco ácida, pueden formarse cálculos de fosfato de calcio [2]. Además, trae mucho sodio, malo para la presión.
 
-### ¿Debo dejar el calcio si tuve un cálculo de calcio?
+### ¿Puedo tomar vitamina C?
 
-No por tu cuenta. Tu cuerpo necesita la cantidad normal de calcio de la alimentación diaria, y limitarlo en realidad podría aumentar la probabilidad de que se formen cálculos. Lo que se recomienda es no tomar calcio ni vitamina D adicionales a menos que lo indique el profesional que trata tus cálculos, y tener cuidado con los antiácidos que contienen calcio extra [2].
+Su papel se discute, pero la guía europea aconseja evitar cantidades altas si tus cálculos son de oxalato de calcio [8]. La de las frutas no es problema.
 
-### ¿Cómo sé que ya expulsé el cálculo?
+### ¿El alopurinol es solo para la gota?
 
-No tener dolor no lo confirma. Si te diagnosticaron un bloqueo por un cálculo, la expulsión se confirma atrapándolo en un filtro mientras orinas o con una radiografía de seguimiento [1].
+No. También se usa para cálculos de ácido úrico y para algunos de calcio cuando la orina tiene mucho ácido úrico [11].
 
-## Fuentes
+### ¿Los medicamentos evitan la cirugía?
 
-1. MedlinePlus en español. Cálculos renales (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000458.htm)
-2. MedlinePlus en español. Cuidados personales en caso de cálculos renales (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/patientinstructions/000135.htm)
-3. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+A veces. Las piedras grandes, las que infectan o las que dañan el riñón necesitan un procedimiento, y esperar puede hacer daño.
+
+## Referencias
+
+1. National Institute for Health and Care Excellence (NICE). Renal and ureteric stones: assessment and management. NICE guideline NG118 [Internet]. Londres: NICE; 2019 [citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/ng118/chapter/Recommendations)
+2. European Association of Urology (EAU). EAU Guidelines on Urolithiasis [Internet]. Arnhem: EAU Guidelines Office; [citado 31 dic 2026]. Disponible en: [uroweb.org](https://uroweb.org/guidelines/urolithiasis/chapter/guidelines)
+3. Dhayat NA, Bonny O, Roth B, Christe A, Ritter A, Mohebbi N, et al. Hydrochlorothiazide and Prevention of Kidney-Stone Recurrence. N Engl J Med. 2023;388(9):781-791. doi: [10.1056/NEJMoa2209275](https://doi.org/10.1056/NEJMoa2209275). PMID: [36856614](https://pubmed.ncbi.nlm.nih.gov/36856614/).
+4. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Cálculos renales; [revisado el 12 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000458.htm)
+5. Almaghthawi MM, Alotaibi EA, Alotaibi MS, Alomari RW, Alsulami YD, Alahamdi MA, et al. Efficacy of alpha-blockers in medical expulsive therapy for ureteral stones: A systematic review and meta-analysis of randomized controlled trials between 2010 and 2025. Arab J Urol. 2026;24(1):1-14. doi: [10.1080/20905998.2025.2532196](https://doi.org/10.1080/20905998.2025.2532196). PMID: [41509089](https://pubmed.ncbi.nlm.nih.gov/41509089/).
+6. Campschroer T, Zhu X, Vernooij RW, Lock MT. Alpha-blockers as medical expulsive therapy for ureteral stones. Cochrane Database Syst Rev. 2018;4(4):CD008509. doi: [10.1002/14651858.CD008509.pub3](https://doi.org/10.1002/14651858.CD008509.pub3). PMID: [29620795](https://pubmed.ncbi.nlm.nih.gov/29620795/).
+7. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Tamsulosina; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a698012-es.html)
+8. European Association of Urology (EAU). EAU Guidelines on Urolithiasis: metabolic evaluation and recurrence prevention [Internet]. Arnhem: EAU Guidelines Office; [citado 31 dic 2026]. Disponible en: [uroweb.org](https://uroweb.org/guidelines/urolithiasis/chapter/metabolic-evaluation-and-recurrence-prevention)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Acalka 1080 mg comprimidos de liberación prolongada (citrato de potasio) [Internet]. Madrid: AEMPS; actualizada en junio de 2016 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60014/FT_60014.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: hidroclorotiazida Normon comprimidos [Internet]. Madrid: AEMPS; dic 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/90833/FT_90833.html)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Alopurinol Cinfamed 100 mg (alopurinol) [Internet]. Madrid: AEMPS; actualizada en diciembre de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/84085/FT_84085.html)
+12. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+13. Asher GN, Viprakasit DP, Aymes SE, Lusk JB, Ross S, Baker C, et al. Prevention of Recurrent Nephrolithiasis in Adults and Children : A Systematic Review. Ann Intern Med. 2026;179(5):696-707. doi: [10.7326/ANNALS-25-04452](https://doi.org/10.7326/ANNALS-25-04452). PMID: [41871357](https://pubmed.ncbi.nlm.nih.gov/41871357/).
+14. Phillips R, Hanchanale VS, Myatt A, Somani B, Nabi G, Biyani CS. Citrate salts for preventing and treating calcium containing kidney stones in adults. Cochrane Database Syst Rev. 2015;2015(10):CD010057. doi: [10.1002/14651858.CD010057.pub2](https://doi.org/10.1002/14651858.CD010057.pub2). PMID: [26439475](https://pubmed.ncbi.nlm.nih.gov/26439475/).
+15. Desai AC, Maalouf NM, Harper JD, Sivalingam S, Lieske JC, Lai HH, et al. Prevention of urinary stones with hydration: a randomised clinical trial of an adherence intervention. Lancet. 2026;407(10534):1171-1181. doi: [10.1016/S0140-6736(25)02637-6](https://doi.org/10.1016/S0140-6736%2825%2902637-6). PMID: [41864748](https://pubmed.ncbi.nlm.nih.gov/41864748/).
+16. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)

@@ -1,197 +1,187 @@
-La rinitis alérgica es un conjunto de síntomas que afectan la nariz y que aparecen cuando inhalas algo a lo que eres alérgico: ácaros del polvo, caspa de animales, moho o polen. También se le dice fiebre del heno cuando la causa es el polen de las plantas. No es «un resfriado que no se quita»: es una reacción alérgica que se puede tratar muy bien, y el tratamiento más eficaz es un aerosol nasal con corticoide, que casi nadie usa como debería. Esta guía explica qué la dispara dentro de la casa, cómo se relaciona con el asma, qué opciones hay y, paso a paso, cómo se aplica un aerosol nasal para que el medicamento llegue donde tiene que llegar.
+La rinitis alérgica es la inflamación de la nariz que aparece al respirar algo a lo que eres alérgico, como ácaros, polen o caspa de animales. Da estornudos, picazón, moco líquido y nariz tapada. Se controla bien, sobre todo con aerosoles nasales de corticoide usados a diario y con buena técnica.
 
 > **En resumen**
-> - Los síntomas aparecen cuando inhalas un alérgeno: polvo, ácaros, caspa de animales, moho o polen [1].
-> - Los aerosoles nasales con corticoide son el tratamiento más eficaz de la rinitis alérgica, y funcionan mejor cuando se usan todos los días [1][2].
-> - Pueden pasar dos semanas o más de uso constante antes de que los síntomas mejoren: hay que tener paciencia y no abandonarlo a los tres días [2].
-> - El tratamiento que te formulen tiene en cuenta tu edad y si tienes otras enfermedades, como el asma [1]; muchas personas con asma tienen antecedentes de alergia, entre ellos la rinitis alérgica [3].
-> - Los descongestionantes nasales en aerosol no se usan más de tres días seguidos [1][3].
+> - En seis ciudades de Colombia, 32 de cada 100 personas tenían síntomas de rinitis alérgica [1].
+> - El corticoide nasal es más eficaz que las pastillas para la alergia [2]. Puede tardar dos semanas o más en hacer todo su efecto [3].
+> - Los antialérgicos antiguos dan sueño; se prefieren los nuevos [2].
+> - Las gotas o aerosoles que destapan la nariz de inmediato no son para uso diario [4].
+> - **Si además te silba el pecho o te falta el aire, puede haber asma:** consulta.
 
 ## Qué es la rinitis alérgica
 
-La rinitis alérgica es un diagnóstico asociado con un conjunto de síntomas que afectan la nariz. Aparecen cuando una persona alérgica inhala un alérgeno, como polen, moho, caspa de animales o polvo: el cuerpo libera entonces sustancias químicas que producen los síntomas de alergia [1].
+Cuando respiras algo a lo que eres alérgico, el cuerpo libera sustancias que inflaman la nariz y los ojos [5]. Los desencadenantes más comunes son los ácaros del polvo, la caspa de animales, el moho y el polen.
 
-Cuando la causa es el polen de las plantas se le llama fiebre del heno o alergia estacional, porque puede presentarse solo en ciertas épocas del año. Las plantas que la causan son los árboles, los pastos y la ambrosía; el polen de las flores lo llevan los insectos y no produce fiebre del heno [1].
+En países con estaciones suele empeorar en épocas de polen. En casa, los ácaros y las mascotas pueden dar síntomas todo el año. Es más frecuente si tus padres tienen alergias [5].
 
-Las alergias y la fiebre del heno con frecuencia son hereditarias: si ambos padres las tienen, es más probable que tú también, y la probabilidad es mayor si quien las tiene es la madre [1].
+## Síntomas
 
-## Síntomas de la rinitis alérgica
+Aparecen poco después del contacto [5]:
 
-Algunos síntomas aparecen poco después del contacto con aquello a lo que eres alérgico, y otros se desarrollan más tarde [1]. Los más comunes son:
+- Estornudos seguidos.
+- Picazón en nariz, ojos o garganta.
+- Moco claro y líquido.
+- Ojos llorosos.
 
-- Estornudos, nariz que gotea y ojos llorosos [1]
-- Picazón en la nariz, la boca, los ojos, la garganta o la piel [1]
-- Nariz tapada (congestión nasal) y oídos tapados [1]
-- Problemas con el olfato o disminución del sentido del olfato [1]
-- Círculos oscuros e hinchazón debajo de los ojos [1]
-- Tos, dolor de garganta, dolor de cabeza, fatiga e irritabilidad [1]
+Más tarde pueden sumarse nariz tapada, tos, dolor de cabeza, ojeras, cansancio y menos olfato [5].
 
-Los síntomas también pueden aparecer por alimentos a los que eres alérgico, no solo por lo que inhalas [1].
+### ¿Alergia, resfriado o sinusitis?
+
+| | Rinitis alérgica | Resfriado | Sinusitis |
+|---|---|---|---|
+| Picazón de nariz y ojos | Frecuente | Rara | Rara |
+| Fiebre | No | A veces | A veces |
+| Moco | Claro | Claro al inicio, luego espeso | Espeso, con dolor en la cara |
+| Duración | Mientras haya contacto | Unos días | Se alarga, o empeora cuando ya ibas mejorando |
 
 ## Señales de alarma: cuándo consultar
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+**Ve a urgencias o llama a la línea 123** si tienes:
 
-- Síntomas de alergia graves, o síntomas que no mejoran aunque los estés tratando [1][3]
-- El tratamiento que antes funcionaba dejó de hacer efecto [1]
-- Empezaste a toser más o a tener silbidos en el pecho al respirar [3]
-- Sangrado por la nariz, irritación o cualquier síntoma nasal nuevo mientras usas el aerosol con corticoide [2]
-- Siguen los síntomas de alergia después de usar el corticoide nasal de forma constante, o tienes problemas para usar el medicamento [2]
+- Dificultad para respirar o para hablar de corrido.
+- Hinchazón de labios, lengua o garganta, o ronchas en todo el cuerpo.
+- Hinchazón o enrojecimiento alrededor de un ojo, visión doble o dolor de cabeza muy fuerte con fiebre.
 
-Si es una emergencia, llama a la línea 123.
+**Pide cita** si:
 
-## Causas y factores de riesgo
-
-- Inhalar un alérgeno: polen, moho, caspa de animales o polvo [1]
-- Los antecedentes familiares: las alergias y la fiebre del heno a menudo son hereditarias, y la probabilidad es mayor si es la madre quien las tiene [1]
-- Los días calientes, secos y ventosos, en los que hay más polen en el aire; en los días fríos, húmedos y lluviosos la mayor parte del polen cae al suelo [1]
-- Dentro de la casa: los ácaros del polvo, el moho, las alfombras y los muebles tapizados, y el lugar donde duermen y comen las mascotas [3]
-- Tener asma u otra enfermedad alérgica: el medicamento que te receten tiene en cuenta si tienes asma [1], y muchas personas con asma tienen antecedentes personales o familiares de alergia, como la rinitis alérgica o el eccema [3]
+- Los síntomas no mejoran con el tratamiento o te dejan dormir mal.
+- Toses de noche o te silba el pecho.
+- Sangras seguido por la nariz.
+- Solo se te tapa un lado, o por él sale moco con sangre o mal olor.
 
 ## Cómo se diagnostica
 
-- Un examen físico y preguntas sobre los síntomas: si cambian según el momento del día o la temporada, y a qué estuviste expuesto, como mascotas u otros alérgenos [1]
-- Las pruebas cutáneas son el método más común de pruebas para alergias y pueden revelar el polen u otras sustancias que disparan los síntomas [1]
-- Si no puedes hacerte pruebas cutáneas, hay exámenes de sangre especiales, conocidos como pruebas IgE RAST, que miden los niveles de sustancias relacionadas con las alergias [1]
-- Un conteo de glóbulos blancos eosinófilos en la sangre también puede ayudar a diagnosticar las alergias [1]
-- Esta guía no interpreta resultados: quien te explica qué significan los tuyos es tu equipo tratante.
+Casi siempre basta con contar los síntomas, cuándo aparecen y revisar la nariz. Las pruebas de alergia, en la piel o en sangre, ayudan a saber a qué [5]. Son útiles cuando el tratamiento no funciona o si se piensa en vacunas para la alergia.
 
-## Tratamiento de la rinitis alérgica
-
-El mejor tratamiento es evitar aquello que te produce los síntomas, aunque no siempre se pueda del todo. El medicamento que te receten depende del tipo y la gravedad de los síntomas, de tu edad y de si tienes otras enfermedades, como asma [1]. Estos son sus pilares:
-
-**Reducir la exposición a tus desencadenantes.** No es un añadido: es la base. Reducir los ácaros y el polvo de la casa, controlar el moho, cambiar dónde duermen y comen las mascotas y evitar ciertas tareas al aire libre son parte del tratamiento [3].
-
-**Aerosol nasal con corticoide.** Es el tratamiento más eficaz de la rinitis alérgica. Reduce la hinchazón y el moco del conducto nasal, funciona mejor usado todos los días y puede tardar dos semanas o más en mejorar los síntomas. Es seguro en adultos y en niños desde cierta edad, y también durante el embarazo; tu médico te dirá cuál tiene el mejor historial de seguridad en ese caso [2].
-
-**Antihistamínicos.** Funcionan bien y se usan sobre todo cuando los síntomas no son tan frecuentes o no duran mucho. Los antiguos dan somnolencia y no se debe conducir ni operar maquinaria con ellos; los más nuevos dan poca o ninguna [1][3].
-
-**Lavado nasal con solución salina.** En la rinitis alérgica leve ayuda a eliminar el moco de la nariz. Puedes comprar la solución salina en la farmacia [1][3].
-
-**Inmunoterapia: vacunas contra las alergias.** Se recomiendan a veces cuando no puedes evitar el alérgeno y los síntomas son difíciles de controlar. Son inyecciones regulares del alérgeno, cada una un poco mayor que la anterior, para que el cuerpo se ajuste; también existe una presentación que se pone debajo de la lengua para la alergia al polvo, al pasto y a la ambrosía [1].
+Un resultado positivo sin síntomas no es una enfermedad. Por eso no conviene hacerse paneles grandes sin consulta.
 
 ## Medicamentos para la rinitis alérgica
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+| Grupo | Ejemplos | Lo que debes saber |
+|---|---|---|
+| Corticoide nasal | Fluticasona, mometasona, budesonida | Mejora nariz y ojos. Se prefiere a las pastillas [2] y al antialérgico nasal [4] |
+| Antialérgico nasal | Azelastina, olopatadina | Actúa rápido; puede dejar sabor amargo [4] |
+| Los dos juntos en un frasco | Azelastina con fluticasona | Para síntomas fuertes o cuando uno solo no alcanza [4] |
+| Antialérgico en pastilla | [Loratadina](/articulos/loratadina-para-que-sirve), cetirizina, fexofenadina, bilastina | Para síntomas leves o de vez en cuando |
+| Antialérgico en gotas para ojos | Olopatadina | Alivio rápido de los ojos [2] |
+| Descongestionante nasal | Oximetazolina | Solo pocos días. No en niños, embarazo ni personas mayores [4] |
+| Montelukast | Montelukast | No es de primera línea para la rinitis [2] |
 
-### Aerosol nasal con corticoide
+La mometasona, la fluticasona, la budesonida, la azelastina, la olopatadina, la oximetazolina y los antialérgicos de la tabla tienen registros vigentes en Colombia, en una u otra presentación [6].
 
-Es el tratamiento más eficaz. Funciona mejor todos los días y puede tardar dos semanas o más en hacer efecto; algunas presentaciones se consiguen sin receta y otras la necesitan [1][2].
+### ¿Cuál funciona mejor?
 
-- Budesonida
-- Fluticasona
-- Mometasona
-- Beclometasona
+Una revisión de 2025 comparó 167 estudios de aerosoles nasales en adultos. La mezcla de antialérgico con corticoide quedó de primera, seguida del corticoide solo [7]. Todos mostraron buena seguridad.
 
-### Antihistamínicos en pastilla, cápsula o jarabe
+La guía internacional ARIA lo resume así: el corticoide nasal es mejor que la pastilla, y la mezcla puede ser mejor que el corticoide solo [2,4]. Añadir montelukast a un antialérgico no aporta una mejoría importante [2].
 
-Muchos se compran sin receta. Los antihistamínicos antiguos causan somnolencia y afectan la capacidad de conducir o de operar maquinaria; los más nuevos causan poca o ninguna [1][3].
+En los niños también sirven, aunque el efecto en la nariz parece algo menor que en los adultos [8].
 
-- [Loratadina: para qué sirve, dosis y si da sueño](/articulos/loratadina-para-que-sirve)
-- Desloratadina
-- Cetirizina
+### Corticoide nasal: cómo sacarle provecho
 
-### Antihistamínico en aerosol nasal y en gotas para los ojos
+Si «no te sirvió», revisa la técnica antes de cambiarlo [3]:
 
-Los antihistamínicos nasales en aerosol funcionan bien para la rinitis alérgica y solo se consiguen con receta; las gotas para los ojos se usan cuando hace falta, para la picazón o el lagrimeo [1][3].
+1. Suénate con suavidad y agita el frasco.
+2. Mantén la cabeza derecha, sin echarla hacia atrás.
+3. Apunta hacia la pared de afuera, no hacia el centro de la nariz. Así sangra menos.
+4. Aspira despacio mientras presionas.
+5. No te suenes ni estornudes enseguida, si puedes evitarlo.
 
-- Antihistamínico nasal en aerosol
-- Antihistamínico en gotas para los ojos
+Puede dar resequedad, ardor, estornudos o un poco de sangre [3]. No es lo mismo que tomar corticoide: actúa casi solo en la nariz.
 
-### Descongestionantes
+**En los niños**, el uso corto podría frenar un poco la velocidad de crecimiento; a largo plazo no está claro [9]. Por eso se usa lo mínimo que controle y se mide la talla en los controles. No lo suspendas sin hablar con el pediatra.
 
-Ayudan con la nariz tapada y se consiguen sin receta, pero el aerosol nasal descongestionante no se usa más de tres días seguidos. Si el que necesita el medicamento es un niño, habla antes con su médico [1][3].
+### Antialérgicos en pastilla
 
-- Descongestionante en aerosol nasal
-- Descongestionante en pastillas o jarabe
+Los nuevos, como la loratadina, dan menos sueño. Los antiguos, como la clorfeniramina o la difenhidramina, pueden afectar el aprendizaje de los niños y hacer peligroso conducir [10]. Muchos antigripales los traen escondidos: lee la etiqueta.
 
-### Lavado nasal con solución salina
+### Descongestionantes: alivio corto
 
-No es un medicamento para la alergia: limpia el moco de la nariz y ayuda en los casos leves. La puedes comprar en la farmacia [1][3].
+La guía ARIA sugiere no pasar de cinco días [4]; MedlinePlus aconseja máximo tres [10]. Sigue el límite más corto. Usarlos por semanas puede tapar la nariz todavía más.
 
-- Solución salina nasal
+Las pastillas con **fenilefrina**, muy comunes en los antigripales, no destapan la nariz. La autoridad de Estados Unidos (FDA) concluyó que no funcionan por vía oral y propuso retirarlas de ese uso [11]. Si tienes la presión alta, pregunta antes de tomar cualquier descongestionante.
 
-## Rinitis alérgica: el tratamiento en Colombia
+### Montelukast: con cuidado
 
-En Colombia, la rinitis alérgica se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
+El INVIMA recordó en 2024 que puede causar problemas de sueño, cambios de ánimo y otras reacciones mentales, también en niños [12]. Un estudio sueco con 74.291 niños no encontró más casos que con otro medicamento para el asma [13]. Aun así, la advertencia sigue vigente.
 
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
+Si lo tomas y notas pesadillas, agresividad, tristeza o ideas de hacerte daño, consulta de inmediato. En la ficha europea aparece para quienes tienen asma, no para la rinitis sola [14].
 
-## Vivir con la rinitis alérgica
+## Vacunas para la alergia (inmunoterapia)
 
-- Usa el aerosol nasal con corticoide todos los días, también cuando la nariz está mejor, y dale tiempo: pueden pasar dos semanas o más antes de que notes el cambio. Si eres alérgico al polen, empezarlo al comienzo de la temporada da los mejores resultados [2].
-- Aplícalo bien, que es donde casi todos fallan: lávate las manos, suénate suavemente, agita el frasco, mantén la cabeza erguida sin echarla hacia atrás, bota el aire, tapa una fosa nasal, apunta el aplicador hacia la pared externa de la otra fosa (no hacia el centro de la nariz), inhala despacio mientras presionas y repite en el otro lado. Después, evita estornudar o sonarte la nariz [2].
-- En la casa: reduce el polvo y los ácaros, controla el moho, usa filtros de aire o de horno, retira muebles tapizados y alfombras, seca el aire con un deshumidificador y cambia el lugar donde duermen y comen tus mascotas [3].
-- En la temporada de polen, quédate en espacios interiores con aire acondicionado si puedes, duerme con las ventanas cerradas y conduce con las ventanillas subidas [1].
-- Si empiezas a toser más o a tener silbidos en el pecho, pide cita: la rinitis y el asma viajan juntas con frecuencia y el tratamiento de la nariz se decide teniendo en cuenta el asma [1][3].
+Se aplica o se toma, en cantidades controladas, aquello a lo que eres alérgico para que el cuerpo lo tolere. Se ofrece a personas con alergia demostrada que siguen con síntomas a pesar del tratamiento. Requiere por lo menos tres años para buscar un beneficio duradero [15].
 
-## Si cuidas a alguien con rinitis alérgica
+En ocho ensayos con tabletas para ácaros, las personas tuvieron menos síntomas y usaron menos medicamentos [16]. No todas las marcas tienen los mismos estudios. Debe formularla un alergólogo, y las primeras dosis se ponen o se toman bajo observación.
 
-- Mira cómo se aplica el aerosol nasal y corrige lo que haga falta: la cabeza erguida, el aplicador hacia la pared externa de la fosa nasal y no hacia el centro, e inhalar despacio mientras se presiona [2].
-- Ayuda a que no se abandone a los pocos días: el corticoide nasal puede tardar dos semanas o más en hacer efecto y mucha gente lo deja antes de que funcione [2].
-- Haz con la persona los cambios de la casa que de verdad reducen la exposición: polvo, ácaros, moho, alfombras, filtros y el lugar donde duermen las mascotas [3].
-- Si es un niño, no le des descongestionantes sin hablar antes con su médico, y ten presente que los antihistamínicos antiguos pueden afectar su capacidad para aprender [3].
+## Lo que ayuda en casa
 
-## Prevención y detección temprana
+- **Lavado nasal con suero.** Puede aliviar, aunque las pruebas son de baja calidad [17]. Usa solo agua destilada o hervida y ya fría, nunca directa de la llave.
+- **Ácaros.** Cambiar solo las fundas del colchón y la almohada probablemente no baste [18]. Suma varias medidas: menos alfombras y peluches, buena ventilación y limpieza con trapo húmedo.
+- **Mascotas.** Que no duerman en tu cuarto.
+- **Humedad y moho.** Repara filtraciones y seca los rincones.
+- **Humo.** Evita el cigarrillo y el vapeo dentro de la casa.
 
-- Reduce los ácaros del polvo y el polvo del hogar, y cambia la manera de limpiar la casa [3]
-- Controla el moho dentro y fuera de la casa, y usa un deshumidificador para secar el aire [3]
-- Instala filtros de horno u otros filtros de aire, y retira los muebles tapizados y las alfombras de los pisos [3]
-- Cambia el lugar donde tus mascotas duermen y comen [3]
-- Durante la temporada de polen, permanece en espacios interiores con aire acondicionado si es posible, duerme con las ventanas cerradas y conduce con las ventanillas subidas [1]
+## Conseguir el tratamiento en Colombia
+
+- La mayoría la trata el médico general. Pide remisión a alergología si llevas semanas bien tratado y sigues mal, o si también tienes asma difícil.
+- Si te cambian la marca del aerosol, pide que te enseñen a usarlo: el aplicador puede ser distinto.
+- Si te lo entregan incompleto, lo pendiente debe llegar en máximo 48 horas a tu casa o trabajo, si lo autorizas [19].
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Llevo mi aerosol nasal para que me revisen cómo lo estoy aplicando.
-- [ ] Anoté en qué momentos y en qué lugares empeoran mis síntomas: casa, trabajo, mascotas, temporada.
-- [ ] Voy a preguntar si mis síntomas pueden estar relacionados con asma y si me convienen pruebas de alergia.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+- [ ] ¿Tengo rinitis alérgica o hay otra causa?
+- [ ] ¿Pueden ver cómo me aplico el aerosol?
+- [ ] ¿Cuánto espero antes de decidir si funciona?
+- [ ] ¿Debo revisarme el asma?
+- [ ] ¿Me conviene una prueba de alergia o la inmunoterapia?
+- [ ] ¿Qué puedo usar si estoy en embarazo o tengo la presión alta?
 
 ## Acompañamiento de Edvanta Contigo
 
-No tienes que entender todo esto en soledad.
+- [Comunidad de asma](/comunidades/asma): si además de la nariz te silba el pecho.
+- [Loratadina: para qué sirve](/articulos/loratadina-para-que-sirve): efectos, sueño y precauciones.
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de asma](/comunidades/asma).** Para la rinitis que se junta con el asma: desencadenantes de la casa, técnica de inhalación y control del día a día, con moderación profesional y reglas claras.
-- **[Comunidad de ansiedad e insomnio](/comunidades/ansiedad-e-insomnio).** Para el sueño que se daña cuando la nariz no deja dormir, con herramientas y acompañamiento con reglas claras.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con rinitis alérgica? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) y el [vademécum de Edvanta](/vademecum/alergia-y-vias-respiratorias) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta médica. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
-### ¿Cómo se usa bien un aerosol nasal con corticoide?
+### ¿La rinitis alérgica se cura?
 
-Lávate las manos, suénate suavemente la nariz, agita bien el frasco y mantén la cabeza erguida, sin inclinarla hacia atrás. Bota el aire, tapa una fosa nasal con el dedo, introduce el aplicador en la otra y apúntalo hacia la pared externa de la fosa, no hacia el centro de la nariz. Inhala lentamente mientras presionas, exhala, repite las aplicaciones que te hayan indicado y haz lo mismo en el otro lado. Después no estornudes ni te suenes la nariz. Apuntar al centro de la nariz es lo que, en casos poco frecuentes, puede llegar a perforar el tabique [2].
+No hay una cura segura. Se controla, y en algunas personas la inmunoterapia deja un beneficio que dura después de terminarla [15].
 
-### ¿Por qué no siento que el aerosol nasal haga nada?
+### ¿Puedo usar el corticoide nasal todos los días?
 
-Porque puede tardar dos semanas o más de uso constante en mejorar los síntomas. Funciona mejor cuando se usa todos los días, no solo en los días malos, y si tu alergia es al polen conviene empezarlo al comienzo de la temporada [2].
+Sí, si te lo indicaron así: es como mejor funciona [3]. Pide que te revisen la nariz de vez en cuando.
 
-### ¿La rinitis alérgica tiene que ver con el asma?
+### ¿Me voy a volver dependiente del aerosol?
 
-Con frecuencia van juntas. El medicamento que te receten para la rinitis tiene en cuenta si tienes asma u otra enfermedad [1], y muchas personas con asma tienen antecedentes personales o familiares de alergia, como la rinitis alérgica o el eccema, aunque otras no tienen ninguno [3]. Si empiezas a toser más o a tener silbidos, pide cita [3].
+Del corticoide nasal, no. La nariz tapada «de rebote» la producen los descongestionantes usados por muchos días.
 
-### ¿Puedo usar el aerosol descongestionante todos los días?
+### ¿Sirven los antibióticos?
 
-No. Los descongestionantes ayudan con la nariz tapada, pero el aerosol nasal descongestionante no se usa más de tres días seguidos, y no es lo mismo que un aerosol nasal con corticoide [1][2][3].
+No para la alergia. Solo se piensan si hay una infección bacteriana.
 
-## Fuentes
+### ¿Qué puedo usar en el embarazo?
 
-1. MedlinePlus en español. Rinitis alérgica (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000813.htm)
-2. MedlinePlus en español. Aerosoles nasales con corticosteroides (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/patientinstructions/000404.htm)
-3. MedlinePlus en español. Cuidados personales para la rinitis alérgica (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/patientinstructions/000547.htm)
-4. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+Empieza por el lavado nasal y consulta. Algunos corticoides nasales se consideran seguros [3]. Evita los descongestionantes nasales, sobre todo en los primeros tres meses [4].
+
+## Referencias
+
+1. Dennis RJ, Caraballo L, García E, Rojas MX, Rondon MA, Pérez A, et al. Prevalence of asthma and other allergic conditions in Colombia 2009-2010: a cross-sectional study. BMC Pulm Med. 2012;12:17. doi: [10.1186/1471-2466-12-17](https://doi.org/10.1186/1471-2466-12-17). PMID: [22551171](https://pubmed.ncbi.nlm.nih.gov/22551171/).
+2. Vieira RJ, Sousa-Pinto B, Bousquet J, Schünemann HJ, Zuberbier T, Bognanni A, et al. Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part II-Guidelines on Oral and Ocular Treatments. Allergy. 2026;81(6):1947-1970. doi: [10.1111/all.70305](https://doi.org/10.1111/all.70305). PMID: [41877472](https://pubmed.ncbi.nlm.nih.gov/41877472/).
+3. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Aerosoles nasales con corticosteroides; [revisado el 1 oct 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000404.htm)
+4. Sousa-Pinto B, Bousquet J, Vieira RJ, Schünemann HJ, Zuberbier T, Bognanni A, et al. Allergic Rhinitis and Its Impact on Asthma (ARIA)-EAACI Guidelines-2024-2025 Revision: Part I-Guidelines on Intranasal Treatments. Allergy. 2026;81(4):954-976. doi: [10.1111/all.70131](https://doi.org/10.1111/all.70131). PMID: [41324154](https://pubmed.ncbi.nlm.nih.gov/41324154/).
+5. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Rinitis alérgica; [revisado el 20 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000813.htm)
+6. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+7. Sousa-Pinto B, Vieira RJ, Bognanni A, Gil-Mata S, Ferreira-da-Silva R, Ferreira A, et al. Efficacy and safety of intranasal medications for allergic rhinitis: Network meta-analysis. Allergy. 2025;80(1):94-105. doi: [10.1111/all.16384](https://doi.org/10.1111/all.16384). PMID: [39548801](https://pubmed.ncbi.nlm.nih.gov/39548801/).
+8. Gil-Mata S, Vieira RJ, Borowiack E, Sadowska E, Bognanni A, Cardoso-Fernandes A, et al. Intranasal Treatments for Allergic Rhinitis in Preschool- and School-Age Children: Network Meta-Analysis. J Allergy Clin Immunol Pract. 2025;13(10):2826-2837. doi: [10.1016/j.jaip.2025.07.004](https://doi.org/10.1016/j.jaip.2025.07.004). PMID: [40675325](https://pubmed.ncbi.nlm.nih.gov/40675325/).
+9. Mener DJ, Shargorodsky J, Varadhan R, Lin SY. Topical intranasal corticosteroids and growth velocity in children: a meta-analysis. Int Forum Allergy Rhinol. 2015;5(2):95-103. doi: [10.1002/alr.21430](https://doi.org/10.1002/alr.21430). PMID: [25367369](https://pubmed.ncbi.nlm.nih.gov/25367369/).
+10. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Cuidados personales para la rinitis alérgica; [revisado el 10 abr 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000547.htm)
+11. Administración de Alimentos y Medicamentos de Estados Unidos (FDA). FDA proposes ending use of oral phenylephrine as OTC monograph nasal decongestant active ingredient after extensive review [Internet]. Silver Spring (MD): FDA; 7 nov 2024 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/news-events/press-announcements/fda-proposes-ending-use-oral-phenylephrine-otc-monograph-nasal-decongestant-active-ingredient-after)
+12. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Informe de seguridad No. 349-2024: riesgo de reacciones neuropsiquiátricas asociadas al tratamiento con montelukast [Internet]. Bogotá: INVIMA; 12 nov 2024 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/riesgo-de-reacciones-neuropsiquiatricas-asociadas-al-tratamiento-con-montelukast)
+13. Wintzell V, Brenner P, Halldner L, Rhedin S, Gong T, Almqvist C. Montelukast Use and the Risk of Neuropsychiatric Adverse Events in Children. JAMA Pediatr. 2025;179(4):418-427. doi: [10.1001/jamapediatrics.2024.5429](https://doi.org/10.1001/jamapediatrics.2024.5429). PMID: [39836401](https://pubmed.ncbi.nlm.nih.gov/39836401/).
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Singulair 10 mg comprimidos recubiertos con película (montelukast) [Internet]. Madrid: AEMPS; actualizada en octubre de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/61980/FT_61980.html)
+15. Roberts G, Pfaar O, Akdis CA, Ansotegui IJ, Durham SR, Gerth van Wijk R, et al. EAACI Guidelines on Allergen Immunotherapy: Allergic rhinoconjunctivitis. Allergy. 2018;73(4):765-798. doi: [10.1111/all.13317](https://doi.org/10.1111/all.13317). PMID: [28940458](https://pubmed.ncbi.nlm.nih.gov/28940458/).
+16. Kulalert P, Phinyo P, Lao-Araya M. Efficacy and safety of house dust mite sublingual immunotherapy tablets in allergic rhinitis: A systematic review and meta-analysis. World Allergy Organ J. 2022;15(9):100691. doi: [10.1016/j.waojou.2022.100691](https://doi.org/10.1016/j.waojou.2022.100691). PMID: [36119654](https://pubmed.ncbi.nlm.nih.gov/36119654/).
+17. Head K, Snidvongs K, Glew S, Scadding G, Schilder AG, Philpott C, et al. Saline irrigation for allergic rhinitis. Cochrane Database Syst Rev. 2018;6(6):CD012597. doi: [10.1002/14651858.CD012597.pub2](https://doi.org/10.1002/14651858.CD012597.pub2). PMID: [29932206](https://pubmed.ncbi.nlm.nih.gov/29932206/).
+18. Nurmatov U, van Schayck CP, Hurwitz B, Sheikh A. House dust mite avoidance measures for perennial allergic rhinitis: an updated Cochrane systematic review. Allergy. 2012;67(2):158-65. doi: [10.1111/j.1398-9995.2011.02752.x](https://doi.org/10.1111/j.1398-9995.2011.02752.x). PMID: [22103686](https://pubmed.ncbi.nlm.nih.gov/22103686/).
+19. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)

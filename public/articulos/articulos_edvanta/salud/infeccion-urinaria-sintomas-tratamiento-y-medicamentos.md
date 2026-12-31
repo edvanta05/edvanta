@@ -1,193 +1,157 @@
-Una infección de las vías urinarias es una infección del tracto urinario, y puede ocurrir en distintos puntos: la vejiga, que es lo más frecuente y se llama cistitis; los riñones, que es la pielonefritis; los uréteres o la uretra. La mayoría la causan bacterias que entran por la uretra y llegan a la vejiga. Es una de las consultas más frecuentes y también una de las más automedicadas, y ahí está el problema: el antibiótico no se elige por lo que funcionó la vez pasada, y no se suspende porque uno ya se sienta bien. Esta guía explica por qué es más frecuente en las mujeres, cómo se reconoce cuando la infección sube al riñón, en qué consiste el tratamiento y qué sirve de verdad para prevenir las que se repiten.
+La infección urinaria se trata casi siempre con un antibiótico formulado, pero no con cualquiera. Para la vejiga se prefieren unos y para el riñón otros, y los que antes se daban para todo hoy fallan más. Aquí encuentras para qué se usa cada uno, qué vigilar y qué opciones hay cuando la infección se repite.
 
 > **En resumen**
-> - La mayoría de las infecciones urinarias las causan bacterias que entran por la uretra y llegan a la vejiga; desde ahí pueden propagarse a los riñones [1].
-> - Las mujeres las tienen con más frecuencia porque su uretra es más corta y está más cerca del ano, y la menopausia también aumenta el riesgo [1].
-> - Hay que terminar todos los antibióticos aunque te sientas mejor: si no completas el tratamiento, la infección puede volver y ser más difícil de tratar después [1][2].
-> - El dolor de espalda o de costado, los escalofríos, la fiebre y los vómitos pueden ser señales de infección en el riñón: eso se consulta de inmediato [1][2].
-> - En la mayoría de los casos la infección de la vejiga mejora entre veinticuatro y cuarenta y ocho horas después de empezar el tratamiento; una infección del riñón puede tardar una semana o más [1].
+> - En la mujer con infección de la vejiga, la guía europea de 2026 prefiere fosfomicina o nitrofurantoína [1].
+> - Las dos están aprobadas para tratar la cistitis, no la infección del riñón [2,3].
+> - El ciprofloxacino no debe ser la primera opción para la vejiga: puede dejar daños duraderos en tendones y nervios [4].
+> - Si no mejoras 48 horas después de empezar el antibiótico, vuelve a consultar [5].
+> - **Fiebre con escalofríos o dolor en la espalda: ve a urgencias.**
 
 ## Qué es la infección urinaria
 
-El tracto urinario tiene varias partes y la infección puede asentarse en cualquiera: en la vejiga se llama cistitis o infección vesical, en uno o los dos riñones pielonefritis o infección renal, y en el conducto que lleva la orina al exterior, uretritis. Los uréteres rara vez son el único sitio de la infección [1].
+Es el crecimiento de bacterias en las vías urinarias. Si se queda en la vejiga se llama cistitis: arde al orinar y dan ganas a cada rato. Si sube al riñón se llama pielonefritis, y es más seria [6].
 
-La mayoría de las veces el cuerpo logra librarse de esas bacterias por sí solo, pero ciertas condiciones aumentan el riesgo: una sonda urinaria, una obstrucción de la vejiga o de la uretra, la diabetes, la próstata agrandada, los cálculos renales, el embarazo, la dificultad para vaciar por completo la vejiga, la edad avanzada o permanecer inmóvil mucho tiempo [1].
-
-La mayoría de las infecciones urinarias se curan. Las complicaciones aparecen cuando no se tratan: infección del riñón, cicatrización o daño renal y, en los casos graves, una reacción exagerada del cuerpo a la infección llamada sepsis, cuyo riesgo es mayor en los muy jóvenes, en los adultos de edad muy avanzada y en personas cuyo cuerpo no puede combatir bien las infecciones [1].
-
-## Síntomas de la infección urinaria
-
-Los síntomas de una infección en la vejiga son los más conocidos [1]:
-
-- Dolor o ardor al orinar [1]
-- Fuerte necesidad de orinar con frecuencia, incluso poco después de haber vaciado la vejiga [1]
-- Orina turbia o con sangre, que puede tener un olor fuerte o fétido [1]
-- Presión o calambres en la parte inferior del abdomen o en la espalda baja [1]
-- Dificultad para vaciar completamente la vejiga [2]
-- Fiebre baja en algunas personas [1]
-
-En las personas mayores, los cambios mentales o la confusión a menudo son los únicos signos de una infección urinaria [1].
+Los síntomas, los exámenes y los cuidados en casa están en [infección urinaria: síntomas y tratamiento](/articulos/infeccion-urinaria-sintomas-tratamiento).
 
 ## Señales de alarma: cuándo consultar
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+**Ve a urgencias o llama a la línea 123** si tienes:
 
-- Dolor de espalda, de costado o en la ingle [1][2]
-- Escalofríos y temblores, o sudoración nocturna [1][2]
-- Fiebre alta, por encima de treinta y ocho grados centígrados con tres décimas [1]
-- Náuseas y vómitos, o dolor abdominal intenso [1][2]
-- Cambios mentales o confusión, sobre todo en personas mayores, y piel ruborizada, enrojecida o caliente [1]
+- Fiebre con escalofríos o temblores.
+- Dolor en la espalda o el costado.
+- Vómito que no te deja retener el antibiótico.
+- Confusión, mucho sueño o dificultad para respirar.
+- Hinchazón de cara o garganta, o ronchas, después de tomar el medicamento.
 
-Si es una emergencia, llama a la línea 123.
+**Consulta el mismo día** si estás en embarazo, eres hombre, tienes un trasplante, las defensas bajas o un solo riñón, o si el enfermo es un niño.
 
-## Causas y factores de riesgo
+## Antibióticos para la infección de la vejiga
 
-- Ser mujer: la uretra es más corta y está más cerca del ano, lo que hace más probable la infección después de la actividad sexual o al usar un diafragma como método anticonceptivo [1]
-- La menopausia [1]
-- Una sonda urinaria, una obstrucción de la vejiga o de la uretra, la próstata agrandada, una uretra estrechada o cualquier cosa que bloquee el flujo de orina [1]
-- La diabetes, el embarazo, los cálculos renales, la retención urinaria y la pérdida del control intestinal [1]
-- La edad avanzada, sobre todo en personas que viven en centros de cuidado, permanecer inmóvil mucho tiempo, los procedimientos sobre el tracto urinario y las enfermedades que afectan el cuidado personal, como la enfermedad de Alzheimer y el delirio [1]
+| Antibiótico | Cuándo se usa | Quién debe evitarlo o avisar |
+|---|---|---|
+| [Nitrofurantoína](/articulos/nitrofurantoina-para-que-sirve) | De primera línea en la mujer [1] | Enfermedad renal avanzada, déficit de G6PD y final del embarazo [2] |
+| [Fosfomicina](/articulos/fosfomicina-para-que-sirve) en sobre | De primera línea en la mujer [1] | Alergia a la fosfomicina [3] |
+| [Trimetoprim sulfametoxazol](/articulos/trimetoprim-sulfametoxazol-para-que-sirve) | Si en la zona hay poca resistencia o el cultivo muestra que sirve. También en hombres [1] | Alergia a las sulfas [7]; primeros y últimos meses del embarazo [1] |
+| [Cefalexina](/articulos/cefalexina-para-que-sirve) y otras cefalosporinas | Alternativa, no primera opción [1] | Alergia a cefalosporinas; avisa si eres alérgico a la penicilina |
 
-## Cómo se diagnostica
+**La amoxicilina sola** ya no se recomienda para empezar sin cultivo, porque muchas bacterias la resisten [1].
 
-- Análisis de orina, que busca glóbulos blancos, glóbulos rojos, bacterias y sustancias como los nitritos; la mayoría de las veces este examen diagnostica la infección [1]
-- Urocultivo en muestra limpia, para identificar la bacteria y determinar el mejor antibiótico para el tratamiento [1]
-- Exámenes de sangre, como el conteo sanguíneo completo y el hemocultivo, cuando hacen falta [1]
-- Imágenes del aparato urinario, como tomografía del abdomen, ecografía del riñón, pielografía intravenosa o cistouretrograma miccional, para buscar otros problemas [1]
-- Control después de terminar los antibióticos, para constatar que la infección desapareció [2]
+### Lo que conviene vigilar
 
-## Tratamiento de la infección urinaria
+- **Nitrofurantoína:** es para tratamientos cortos. Consulta si aparece tos, falta de aire u hormigueo en manos o pies [2].
+- **Trimetoprim sulfametoxazol:** puede subir el potasio. Avisa si usas medicamentos para la presión o tienes enfermedad renal. Suspéndelo y ve a urgencias si te salen ampollas o llagas en la boca [7].
+- **Todos:** la diarrea fuerte o con sangre es motivo de consulta, incluso semanas después.
 
-Tu médico define primero tres cosas: si la infección está solo en la vejiga, si se propagó a los riñones y qué tan grave es [1]. De eso depende el tratamiento:
+## Antibióticos para la infección del riñón
 
-**Antibióticos, y completarlos.** En la mayoría de los casos se toma un antibiótico para evitar que la infección pase de la vejiga a los riñones. La duración depende del medicamento y de cada persona: en una infección vesical simple suele ser más corta en las mujeres y más larga en los hombres, y se alarga si hay embarazo, diabetes o una infección renal leve. Hay que terminarlos todos, aunque te sientas mejor [1][2].
+Aquí hace falta un antibiótico que alcance buen nivel en el riñón y en la sangre. Se toma urocultivo antes de empezar y se ajusta con el resultado.
 
-**Decirle a tu médico si podrías estar en embarazo.** Es una pregunta que cambia el antibiótico y la duración, y hay que resolverla antes de empezar el tratamiento [1][2].
+- **Por la boca**, si estás estable y no vomitas: la guía británica propone cefalexina. [Amoxicilina con ácido clavulánico](/articulos/amoxicilina-con-acido-clavulanico-para-que-sirve), solo si el cultivo muestra que sirve [8].
+- **Por la vena**, si estás muy enfermo o vomitas. La guía de Estados Unidos incluye cefalosporinas como la [ceftriaxona](/articulos/ceftriaxona-para-que-sirve) entre las primeras opciones [9].
+- **[Ciprofloxacino](/articulos/ciprofloxacino-para-que-sirve) o [levofloxacino](/articulos/levofloxacino-para-que-sirve)**, en casos escogidos.
 
-**Alivio de los síntomas mientras el antibiótico actúa.** Toma siempre mucha agua cuando tengas una infección de la vejiga o de los riñones. Tu médico también puede darte un medicamento para aliviar el ardor y la urgencia; no reemplaza al antibiótico, y suele teñir la orina de naranja o rojo [1][2].
+Más días no siempre es mejor. La guía de Estados Unidos sugiere tratamientos de cerca de una semana cuando la persona va mejorando, salvo en hombres con posible infección de la próstata [10]. La duración la define tu médico; no la acortes tú.
 
-**Infecciones del riñón más graves.** Puede ser necesario ir al hospital si estás muy enfermo, no toleras los medicamentos por boca o no puedes beber suficientes líquidos; también si eres adulto mayor, tienes cálculos renales o cambios en la anatomía urinaria, te operaron hace poco de las vías urinarias, tienes otras enfermedades importantes o estás embarazada con fiebre. En el hospital se administran líquidos y antibióticos por vena [1].
+### Por qué el ciprofloxacino perdió su lugar
 
-**Infecciones que se repiten.** Algunas mujeres tienen infecciones vesicales repetidas. El médico puede proponer una dosis de antibiótico después del contacto sexual, tener en casa un tratamiento corto para usar si aparece una infección, o una dosis diaria de antibiótico para prevenirlas. Si las infecciones no desaparecen o siguen volviendo, se llaman crónicas y pueden necesitar antibióticos más fuertes o por más tiempo [1].
+Por dos razones:
 
-## Medicamentos para la infección urinaria
+1. **Puede hacer daño duradero.** La Agencia Europea de Medicamentos restringió este grupo por lesiones en tendones, músculos y nervios que pueden no quitarse. No debe usarse en infecciones leves si hay otra opción [4]. Si te duele un tendón o sientes hormigueo, deja de tomarlo y llama a tu médico.
+2. **Falla con frecuencia.** En un hospital del Caribe colombiano, casi la mitad de las *E. coli* encontradas en orina resistían al ciprofloxacino [11]. Es un solo hospital y puede variar en tu ciudad.
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+## Para el ardor mientras hace efecto
 
-### Antibióticos que se usan en la infección de la vejiga
+El médico puede sugerirte acetaminofén. La fenazopiridina calma el ardor y pinta la orina de naranja o rojizo, sin peligro [12]. **No mata bacterias:** úsala solo si te la indican y no reemplaces con ella el antibiótico.
 
-Cuál te corresponde lo decide tu médico, muchas veces con el urocultivo, que identifica la bacteria y el mejor antibiótico [1]. Esta guía no indica antibióticos ni dosis.
+## Medicamentos para que no se repita
 
-- [Nitrofurantoína: para qué sirve en la infección urinaria](/articulos/nitrofurantoina-para-que-sirve)
-- [Fosfomicina: para qué sirve y cómo se toma](/articulos/fosfomicina-para-que-sirve)
-- [Trimetoprim sulfametoxazol: para qué sirve y precauciones](/articulos/trimetoprim-sulfametoxazol-para-que-sirve)
+Se habla de infección repetida cuando hay tres o más en un año, o dos en seis meses [1]. Antes de tomar antibiótico por meses, pregunta por estas opciones.
 
-### Antibióticos que se usan cuando la infección es complicada o subió al riñón
+| Opción | Qué se sabe |
+|---|---|
+| Estrógeno vaginal, después de la menopausia | En cinco ensayos redujo a menos de la mitad las repeticiones. El estrógeno en pastillas no sirvió [13] |
+| Metenamina, un antiséptico de la orina | En mujeres con infecciones repetidas no fue inferior al antibiótico diario [14]. En mayores de 70 bajó un 25 % los tratamientos, pero al dejarla las infecciones aumentaron [15] |
+| Antibiótico después de las relaciones | Una toma cuando hay un desencadenante claro, si lo demás no funcionó [16] |
+| Antibiótico diario por meses | Última opción, con revisión periódica [16] |
+| Productos de arándano | Previenen en mujeres con infecciones repetidas, no en adultos mayores institucionalizados [17] |
+| D-manosa | En un ensayo con 583 mujeres no redujo las repeticiones [1] |
 
-En una infección renal más grave puede hacer falta hospitalización, con líquidos y antibióticos por vía intravenosa [1].
+La metenamina no apareció con registro vigente en el INVIMA en la consulta del 31 de diciembre de 2026. Tampoco el pivmecilinam ni la gepotidacina, antibióticos que se usan en otros países [18].
 
-- [Ciprofloxacino: para qué sirve, cómo se toma y advertencias](/articulos/ciprofloxacino-para-que-sirve)
-- [Levofloxacino: para qué sirve, dosis y riesgos](/articulos/levofloxacino-para-que-sirve)
-- [Cefalexina: para qué sirve, cómo se toma y efectos secundarios](/articulos/cefalexina-para-que-sirve)
-- [Amoxicilina con ácido clavulánico: para qué sirve y cómo tomarla](/articulos/amoxicilina-con-acido-clavulanico-para-que-sirve)
-- [Ceftriaxona: para qué sirve, dosis y precauciones](/articulos/ceftriaxona-para-que-sirve)
+## Cuándo no se necesita antibiótico
 
-### Para el ardor y la urgencia, mientras el antibiótico hace efecto
+Si el cultivo sale positivo pero no tienes síntomas, por lo general no se trata. Las excepciones principales son el embarazo y algunos procedimientos en las vías urinarias [1]. En quien tiene infecciones repetidas, tratar un cultivo sin síntomas puede hacer daño [1].
 
-Tu médico puede darte un medicamento para aliviar el ardor y la necesidad urgente de orinar. No reemplaza al antibiótico: igual hay que tomarlo [2].
+## Tomar bien el antibiótico
 
-- Analgésico urinario que tiñe la orina de naranja o rojo
+- Tómalo a las horas indicadas y completa los días formulados.
+- No uses el que sobró ni el de un familiar.
+- Si vomitas poco después de tomarlo, llama y pregunta si debes repetirlo.
+- Entrega la muestra de orina **antes** de la primera toma, si te la pidieron.
+- Avisa si tomas anticoagulantes, medicamentos para la presión o para las convulsiones.
 
-### Para prevenir las infecciones que se repiten
+## Conseguir el tratamiento en Colombia
 
-MedlinePlus menciona estas opciones para las infecciones vesicales repetidas, incluida la crema de estrógenos alrededor de la vagina después de la menopausia. Todas se deciden con tu médico [1][2].
-
-- Antibiótico en dosis única después del contacto sexual
-- Crema vaginal con estrógenos
-- Arándano
-
-## Infección urinaria: el tratamiento en Colombia
-
-En Colombia, la infección urinaria se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
-
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
-
-## Vivir con la infección urinaria
-
-- Termina todos los antibióticos aunque te sientas mejor a los dos días: si no completas el tratamiento, la infección puede volver y ser más difícil de tratar [1][2].
-- No guardes ni reutilices antibióticos de otra vez, y no los compartas: el que te sirvió antes puede no servir ahora, y el urocultivo existe justamente para eso [1].
-- Toma muchos líquidos a lo largo del día y evita los que irritan la vejiga, como el alcohol y la cafeína [2].
-- Orina antes y después de la actividad sexual, límpiate de adelante hacia atrás, mantén limpia la zona genital y evita los productos con perfume, las duchas y los aerosoles o polvos de higiene femenina [2].
-- Prefiere la ducha al baño de tina, evita los pantalones apretados y usa ropa interior de algodón, cambiándola al menos una vez al día [2].
-
-## Si cuidas a alguien con infección urinaria
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- En una persona mayor, la confusión o un cambio de comportamiento pueden ser el único signo de una infección urinaria: no lo atribuyas a la edad [1].
-- Ayuda a que el tratamiento se complete y a que se asista al control después de terminar los antibióticos, para confirmar que la infección desapareció [2].
-
-## Prevención y detección temprana
-
-- Bebe muchos líquidos cada día y evita el alcohol y la cafeína, que irritan la vejiga [2]
-- Orina antes y después de la actividad sexual, y límpiate de adelante hacia atrás después de usar el baño [2]
-- No uses duchas vaginales, aerosoles ni polvos de higiene femenina, ni ningún producto con perfume en la zona genital [2]
-- Usa ropa interior de algodón y evita los pantalones apretados; prefiere la ducha a la tina [2]
-- Después de la menopausia, la crema de estrógenos alrededor de la vagina puede reducir las infecciones; consúltalo con tu médico [1][2]
+- El antibiótico no puede esperar. Pide que te lo entreguen el mismo día de la consulta y, si no lo hay, dile al médico para que valore otro.
+- Si queda algo pendiente, deben entregarlo en máximo 48 horas en tu casa o trabajo, si lo autorizas [19].
+- Reclama el resultado del urocultivo aunque ya te sientas bien, y guárdalo: orienta el tratamiento si la infección vuelve.
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Llevo el resultado de mi análisis de orina o de mi urocultivo, si ya me lo hicieron.
-- [ ] Anoté cuántas infecciones urinarias he tenido en el último año y qué antibióticos me han formulado.
-- [ ] Voy a preguntar cuántos días debo tomar el antibiótico y si necesito un control al terminarlo.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+- [ ] ¿La infección está en la vejiga o en el riñón?
+- [ ] ¿Me van a pedir urocultivo?
+- [ ] ¿Este antibiótico sirve con mis riñones, mis alergias y mis otros medicamentos?
+- [ ] ¿Cuántos días son y qué hago si no mejoro?
+- [ ] Si se repite: ¿me sirve el estrógeno vaginal u otra opción sin antibiótico?
 
 ## Acompañamiento de Edvanta Contigo
 
-No tienes que entender todo esto en soledad.
+- [Comunidad de infección urinaria](/comunidades/infeccion-urinaria): para quienes la tienen seguido y quieren organizar cultivos y controles.
+- [Comunidad de cálculos renales](/comunidades/calculos-renales): una piedra puede estar detrás de las infecciones repetidas.
+- [Caso clínico de infección urinaria](/casos-clinicos/infeccion-urinaria): práctica para estudiantes.
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de infección urinaria](/comunidades/infeccion-urinaria).** Para las infecciones que se repiten: síntomas, antibióticos sin automedicación, prevención y cuándo consultar, con moderación profesional.
-- **[Comunidad de cálculos renales](/comunidades/calculos-renales).** Para quienes además tienen cálculos renales, que son uno de los factores que aumentan el riesgo de infección urinaria.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con infección urinaria? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Problemas farmacoterapéuticos](/guia/problemas-farmacoterapeuticos) y el [vademécum de Edvanta](/vademecum/antibioticos-de-uso-ambulatorio) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta médica. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
-### ¿Por qué las mujeres tienen más infecciones urinarias?
+### ¿Cuál es el mejor antibiótico para la infección urinaria?
 
-Porque su uretra es más corta y está más cerca del ano que en los hombres. Por eso tienen mayor probabilidad de una infección después de la actividad sexual o al usar un diafragma como método anticonceptivo, y la menopausia también aumenta el riesgo [1].
+No hay uno para todos. Depende de si está en la vejiga o el riñón, de la bacteria, del embarazo y de tus riñones. Uno más nuevo o más fuerte no cura mejor una cistitis sencilla.
 
-### ¿Por qué hay que terminar el antibiótico si ya me siento bien?
+### ¿En cuánto tiempo hace efecto?
 
-Porque los síntomas de una infección de la vejiga suelen mejorar entre veinticuatro y cuarenta y ocho horas después de empezar el tratamiento, mucho antes de que la infección esté resuelta. Si no completas la dosis total del medicamento, la infección podría volver y ser más difícil de tratar después [1][2].
+En la vejiga, los síntomas suelen irse en 24 a 48 horas. En el riñón puede tardar una semana o más [6].
 
-### ¿Cómo sé si la infección subió al riñón?
+### ¿Qué antibióticos se usan en el embarazo?
 
-Las señales son dolor de espalda, de costado o en la ingle, escalofríos y temblores, sudoración nocturna, fiebre alta, náuseas y vómitos, fatiga, piel caliente o enrojecida y, en personas mayores, confusión. Ante cualquiera de ellas, comunícate de inmediato con tu médico [1][2].
+Entre las opciones están cefalosporinas, penicilinas, fosfomicina y nitrofurantoína, esta última no al final [1]. Lo decide quien lleva tu control prenatal.
 
-### Me vuelve una y otra vez, ¿qué se puede hacer?
+### ¿Puedo tratarla solo con arándano?
 
-Algunas mujeres tienen infecciones vesicales repetidas, y hay varias estrategias que tu médico puede proponer: una dosis de antibiótico después del contacto sexual, tener en casa un tratamiento corto para usarlo si aparece una infección, o una dosis diaria para prevenirlas. Después de la menopausia, la crema de estrógenos alrededor de la vagina puede reducirlas. Si no desaparecen o siguen volviendo, pueden necesitar antibióticos más fuertes o por más tiempo [1][2].
+No. Puede ayudar a prevenir, pero no hay pruebas suficientes de que cure una infección que ya empezó [1].
 
-## Fuentes
+### ¿Necesito repetir el cultivo al terminar?
 
-1. MedlinePlus en español. Infección urinaria en adultos (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000521.htm)
-2. MedlinePlus en español. Cuidados personales - las infecciones urinarias en las mujeres (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/patientinstructions/000391.htm)
-3. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+Si ya no tienes síntomas, por lo general no [1]. Sí se repite cuando los síntomas siguen o vuelven en dos semanas.
+
+## Referencias
+
+1. European Association of Urology. EAU guidelines on urological infections [Internet]. Arnhem: EAU Guidelines Office; [citado 31 dic 2026]. Disponible en: [uroweb.org](https://uroweb.org/guidelines/urological-infections/chapter/the-guideline)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Furantoína 50 mg comprimidos (nitrofurantoína) [Internet]. Madrid: AEMPS; actualizada en febrero de 2019 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/22974/FT_22974.html)
+3. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Monurol 3 g granulado para solución oral (fosfomicina) [Internet]. Madrid: AEMPS; actualizada en junio de 2021 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/76799/FT_76799.html)
+4. Agencia Europea de Medicamentos (EMA). Quinolone- and fluoroquinolone-containing medicinal products: disabling and potentially permanent side effects lead to suspension or restrictions [Internet]. Ámsterdam: EMA; 2018 [citado 31 dic 2026]. Disponible en: [ema.europa.eu](https://www.ema.europa.eu/en/medicines/human/referrals/quinolone-fluoroquinolone-containing-medicinal-products)
+5. National Institute for Health and Care Excellence (NICE). Urinary tract infection (lower): antimicrobial prescribing. NICE guideline NG109 [Internet]. Londres: NICE; 31 oct 2018 [citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/ng109/chapter/Recommendations)
+6. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Infección urinaria en adultos; [revisado el 22 jul 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000521.htm)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Septrin 80 mg/400 mg comprimidos (trimetoprima y sulfametoxazol) [Internet]. Madrid: AEMPS; actualizada en julio de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/58501/FT_58501.html)
+8. National Institute for Health and Care Excellence (NICE). Pyelonephritis (acute): antimicrobial prescribing. NICE guideline NG111 [Internet]. Londres: NICE; 2018 [citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/ng111/chapter/recommendations)
+9. Trautner BW, Cortés-Penfield NW, Gupta K, Hirsch EB, Horstman M, Moran GJ, et al. Clinical Practice Guidelines by Infectious Diseases Society of America: 2025 Guideline on Management and Treatment of Complicated Urinary Tract Infections-Selection of Antibiotic Therapy for Complicated Urinary Tract Infections. Clin Infect Dis. 2026;82(Suppl 3):i36-i67. doi: [10.1093/cid/ciaf460](https://doi.org/10.1093/cid/ciaf460). PMID: [41419213](https://pubmed.ncbi.nlm.nih.gov/41419213/).
+10. Trautner BW, Cortés-Penfield NW, Gupta K, Hirsch EB, Horstman M, Moran GJ, et al. Clinical Practice Guidelines by Infectious Diseases Society of America (IDSA): 2025 Guidelines on Management and Treatment of Complicated Urinary Tract Infections--Duration of Antibiotics for Complicated UTI. Clin Infect Dis. 2026;82(Suppl 3):i79-i88. doi: [10.1093/cid/ciaf462](https://doi.org/10.1093/cid/ciaf462). PMID: [41419448](https://pubmed.ncbi.nlm.nih.gov/41419448/).
+11. Villalobos EST, Ossa JAM, Meza YP, Gulloso ACR. \[Nine-year trend in Escherichia coli resistance to ciprofloxacin: cross-sectional study in a hospital in Colombia\]. Cad Saude Publica. 2024;40(7):e00031723. doi: [10.1590/0102-311XES031723](https://doi.org/10.1590/0102-311XES031723). PMID: [39194094](https://pubmed.ncbi.nlm.nih.gov/39194094/).
+12. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Fenazopiridina; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a682231-es.html)
+13. Chen YY, Su TH, Lau HH. Estrogen for the prevention of recurrent urinary tract infections in postmenopausal women: a meta-analysis of randomized controlled trials. Int Urogynecol J. 2021;32(1):17-25. doi: [10.1007/s00192-020-04397-z](https://doi.org/10.1007/s00192-020-04397-z). PMID: [32564121](https://pubmed.ncbi.nlm.nih.gov/32564121/).
+14. Harding C, Mossop H, Homer T, Chadwick T, King W, Carnell S, et al. Alternative to prophylactic antibiotics for the treatment of recurrent urinary tract infections in women: multicentre, open label, randomised, non-inferiority trial. BMJ. 2022;376:e068229. doi: [10.1136/bmj-2021-0068229](https://doi.org/10.1136/bmj-2021-0068229). PMID: [35264408](https://pubmed.ncbi.nlm.nih.gov/35264408/).
+15. Heltveit-Olsen SR, Arnljots ES, Sundvall PD, Gunnarsson R, Kowalczyk A, Godycki-Cwirko M, et al. Methenamine hippurate as prophylaxis for recurrent urinary tract infections in older women-a triple-blind, randomised, placebo-controlled, phase IV trial (ImpresU). Clin Microbiol Infect. 2025;31(11):1873-1879. doi: [10.1016/j.cmi.2025.07.006](https://doi.org/10.1016/j.cmi.2025.07.006). PMID: [40669691](https://pubmed.ncbi.nlm.nih.gov/40669691/).
+16. National Institute for Health and Care Excellence (NICE). Urinary tract infection (recurrent): antimicrobial prescribing. NICE guideline NG112 [Internet]. Londres: NICE; 2018; actualizada el 12 dic 2024 [citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/ng112/chapter/Recommendations)
+17. Williams G, Hahn D, Stephens JH, Craig JC, Hodson EM. Cranberries for preventing urinary tract infections. Cochrane Database Syst Rev. 2023;4(4):CD001321. doi: [10.1002/14651858.CD001321.pub6](https://doi.org/10.1002/14651858.CD001321.pub6). PMID: [37068952](https://pubmed.ncbi.nlm.nih.gov/37068952/).
+18. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+19. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)

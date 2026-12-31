@@ -1,203 +1,190 @@
-La psoriasis es una afección de la piel que causa enrojecimiento, escamas plateadas e irritación, casi siempre en placas gruesas y bien definidas. Es un trastorno autoinmunitario y no se contagia: nadie se contagia de la psoriasis de otra persona. Es una enfermedad de por vida que suele controlarse con tratamiento, y que puede desaparecer por periodos largos y luego volver. Esta guía explica sus tipos, cómo se trata por escalones, qué es la artritis psoriásica y qué hacer con lo que más pesa: la mirada de los demás.
+La psoriasis es una enfermedad de la piel en la que las defensas aceleran la formación de células y aparecen placas gruesas con escamas. No se contagia. Hoy no tiene cura, pero hay cremas, fototerapia, pastillas y biológicos que la controlan. Aquí verás cuándo se usa cada uno y qué cuidados pide.
 
 > **En resumen**
-> - Es un trastorno autoinmunitario de la piel, común, que casi siempre comienza antes de los 40 años [1].
-> - No es contagiosa: no se transmite a otras personas [1].
-> - En la psoriasis las células de la piel llegan a la superficie en 7 a 14 días en lugar de un mes, y las células muertas se acumulan formando escamas [1].
-> - El tratamiento va por escalones: primero cremas y ungüentos, luego pastillas o inyecciones que actúan sobre la respuesta inmunitaria, y la fototerapia [1].
-> - Entre el 7 % y el 42 % de las personas con psoriasis desarrollan artritis psoriásica, y el tratamiento oportuno previene el daño de las articulaciones [2].
+> - No es una infección: nadie se contagia por tocarte ni por compartir la piscina [1].
+> - La mayoría de las veces se trata con cremas o ungüentos; si es moderada o grave, se suman luz, pastillas o biológicos [1].
+> - En los estudios, los biológicos limpiaron más la piel que las pastillas clásicas [2].
+> - Dolor o hinchazón en las articulaciones puede ser artritis psoriásica. Conviene revisarlo cada año [3].
+> - Se asocia con más riesgo de hígado graso, infarto y ataque cerebrovascular [1].
 
 ## Qué es la psoriasis
 
-La psoriasis es una afección cutánea que provoca enrojecimiento, escamas de color blanco plateado e irritación de la piel. La mayoría de las personas presentan parches gruesos, rojos y bien definidos: eso se llama psoriasis en placa y es el tipo más común [1].
+Una célula de la piel tarda cerca de un mes en llegar desde lo profundo hasta la superficie. En la psoriasis lo hace en 7 a 14 días. Las células muertas se acumulan y forman escamas [1].
 
-Es un trastorno autoinmunitario y parece heredarse de familia, al menos hasta cierto punto. Las células normales de la piel nacen en lo profundo y suben a la superficie en el transcurso de un mes aproximadamente; en la psoriasis ese recorrido se hace en 7 a 14 días, y las células muertas se acumulan formando escamas [1].
+Hay cinco tipos principales, y una persona puede tener más de uno en su vida [1]:
 
-Existen cinco tipos principales: en placa, guttata (manchas pequeñas, a menudo tras una infección por estreptococo), inversa (en axilas, ingle y pliegues), pustular (ampollas con pus rodeadas de piel roja) y eritrodérmica (enrojecimiento muy intenso en una zona grande). Una misma persona puede tener más de un tipo a lo largo de la vida [1].
+- **En placas:** parches gruesos, rojos, con escamas plateadas. Es la más común.
+- **Guttata o en gotas:** manchas pequeñas, muchas veces después de una infección por estreptococo.
+- **Inversa:** enrojecimiento en axilas, ingles y pliegues.
+- **Pustular:** ampollas con pus rodeadas de piel roja.
+- **Eritrodérmica:** enrojecimiento muy intenso en una zona grande del cuerpo.
 
 ## Síntomas de la psoriasis
 
-El síntoma principal son placas de piel irritada, roja y descamativa, que se ven con más frecuencia en los codos, las rodillas y la parte media del cuerpo, pero que pueden aparecer en cualquier parte, incluidos el cuero cabelludo, las palmas, las plantas y los genitales [1]. La piel puede estar:
+Las placas salen sobre todo en codos, rodillas y tronco. También pueden aparecer en el cuero cabelludo, las palmas, las plantas y los genitales [1]. Puedes notar:
 
-- Con comezón [1]
-- Seca y cubierta de escamas plateadas [1]
-- De color entre rosa y rojo [1]
-- Levantada y gruesa [1]
-- Con cambios en las uñas: uñas gruesas, de color entre amarillo y marrón, con pequeños hoyuelos o que se despegan de la piel por debajo [1]
-- Con caspa abundante en el cuero cabelludo, o con dolor o malestar en las articulaciones y los tendones [1]
+- Picazón y piel seca que se descama.
+- Placas levantadas, de rosadas a rojas.
+- Caspa abundante.
+- Uñas gruesas, amarillentas, con hoyuelos o que se despegan.
+- Dolor en articulaciones o tendones.
 
-La psoriasis puede aparecer de forma repentina o lenta, y muchas veces desaparece y luego se reactiva [1]. Las personas con psoriasis tienen además mayor riesgo de hígado graso y de enfermedades del corazón y accidente cerebrovascular, así que el cuidado no se queda en la piel [1].
+Los brotes van y vienen, y la piel puede pasar temporadas largas limpia [1].
 
-## Señales de alarma: cuándo consultar
+## Cuándo consultar y cuándo ir a urgencias
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+**Pide cita** si las placas siguen a pesar del tratamiento, si te limitan en el trabajo, el sueño o la vida íntima, o si amaneces con dedos, talones o espalda baja rígidos o dolorosos.
 
-- Un brote grave que cubre todo el cuerpo o la mayor parte de él: MedlinePlus indica acudir al servicio de emergencias [1]
-- Fiebre junto con los brotes de psoriasis: cuéntaselo a tu proveedor [1]
-- Dolor en las articulaciones, sobre todo en los dedos, los pies o la espalda baja: puede ser artritis psoriásica y conviene consultar con el dermatólogo o el reumatólogo [1][2]
-- Ojos rojos o con dolor: algunas personas con artritis psoriásica tienen inflamación en los ojos y deben consultar al oftalmólogo [2]
-- Irritación de la piel que continúa a pesar del tratamiento, o signos de infección en una lesión [1]
+**Ve a urgencias o llama a la línea 123** si:
 
-Si es una emergencia, llama a la línea 123.
+- La piel se pone roja en casi todo el cuerpo [1].
+- Te salen muchas ampollas con pus de repente. Estas dos formas necesitan un especialista el mismo día [3].
+- Tienes fiebre o te sientes muy mal mientras usas un biológico, metotrexato o ciclosporina.
 
-## Causas y factores de riesgo
+## Causas y qué dispara un brote
 
-- Cualquiera puede desarrollarla, pero casi siempre comienza antes de los 40 años [1]
-- Parece heredarse de familia, al menos hasta cierto punto [1]
-- Desencadenan o empeoran los brotes: las infecciones bacterianas o virales, incluidas la faringitis estreptocócica y las infecciones respiratorias altas; el aire seco o la piel seca; las lesiones de la piel; el estrés; muy poca luz solar y también demasiada (quemadura solar) [1]
-- Algunos medicamentos pueden desencadenar un brote, entre ellos los antipalúdicos, los betabloqueadores y el litio: no los suspendas por tu cuenta, coméntalo con quien te los formuló [1]
-- Puede ser peor en personas con el sistema inmunitario debilitado, incluidas las personas con VIH [1]
+Es una enfermedad autoinmune y, en parte, viene de familia. Suele empezar antes de los 40 años. Estos factores pueden iniciar un brote o hacerlo más difícil de tratar [1]:
+
+- Infecciones, como la faringitis por estreptococo o una gripa fuerte.
+- Heridas, quemaduras, picaduras y piel seca.
+- Estrés.
+- Muy poco sol, o una quemadura solar.
+- Algunos medicamentos: antipalúdicos, betabloqueadores y litio. Si usas uno, no lo dejes por tu cuenta; pregunta si hay otra opción.
 
 ## Cómo se diagnostica
 
-- Casi siempre el proveedor la diagnostica observando la piel [1]
-- A veces se hace una biopsia de piel para descartar otros trastornos posibles [1]
-- Si hay dolor en las articulaciones, se piden pruebas de imagen para detectar artritis psoriásica, y el examen físico busca hoyuelos en las uñas, articulaciones sensibles o inflamadas e inflamación en los ojos [1][2]
-- No existen exámenes de sangre específicos para la psoriasis ni para la artritis psoriásica: el factor reumatoideo y los anticuerpos anti-CCP se piden para descartar otros tipos de artritis [2]
-- En quienes tienen síntomas de la columna, el proveedor puede pedir el gen HLA-B27, aunque la mayoría de las personas con HLA-B27 positivo no tienen artritis psoriásica [2]
+Casi siempre basta con mirar la piel. A veces se toma una biopsia para descartar otra enfermedad. No hay un examen de sangre para la psoriasis ni para la artritis psoriásica; si te duelen las articulaciones, pueden pedir radiografías y exámenes para descartar otros tipos de artritis [1,4].
+
+La extensión no lo es todo. Una placa pequeña en la cara, las manos o los genitales puede afectar mucho tu vida. Dilo en la consulta, porque cuenta para decidir el tratamiento.
 
 ## Tratamiento de la psoriasis
 
-El objetivo del tratamiento es regular los síntomas y prevenir una infección, y se sube de escalón solo cuando hace falta. Hay tres grandes opciones: tratamientos que se aplican en la piel, tratamientos sistémicos en pastillas o inyecciones, y fototerapia [1].
+1. **Tratamientos en la piel.** Cremas o ungüentos con corticoide, con derivados de la vitamina D o con ambos. También hay retinoides, alquitrán de hulla, ácido salicílico para ablandar escamas y humectantes [1].
+2. **Fototerapia.** Sesiones controladas de luz ultravioleta, solas o después de un medicamento que hace la piel más sensible a la luz [1]. No equivale a una cámara de bronceo.
+3. **Medicamentos para todo el cuerpo.** Pastillas o inyecciones que calman las defensas, para la psoriasis moderada o grave [1].
 
-**Primer escalón: tratamientos en la piel.** La mayoría de las veces la psoriasis se trata con medicamentos que se aplican sobre la piel o el cuero cabelludo: cremas y ungüentos de cortisona u otros antiinflamatorios, productos con alquitrán de hulla o antralina, cremas para quitar la descamación, champús para la caspa, humectantes y preparados con vitamina D o retinoides [1].
+No siempre hay que pasar por todos los escalones. Una guía alemana de 2026, adaptada de la europea, sugiere que, sobre todo en casos especialmente graves, el primer tratamiento para todo el cuerpo pueda ser un biológico o la deucravacitinib [5].
 
-**Segundo escalón: tratamientos sistémicos.** En la psoriasis de moderada a severa se usan medicamentos que inhiben la respuesta inmunitaria defectuosa del cuerpo, como el metotrexato o la ciclosporina, y retinoides como la acitretina [1].
+### ¿Cuál limpia mejor la piel?
 
-**Biológicos.** Son medicamentos que atacan de forma más específica las causas de la psoriasis y hoy se usan con más frecuencia. Bloquean proteínas que participan en la inflamación y funcionan tanto para la piel como para las articulaciones [1][2].
+Una revisión Cochrane reunió 204 estudios con 67.889 personas. A las 8 a 24 semanas, los biológicos lograron una piel limpia o casi limpia en más personas que las pastillas. Entre los más eficaces quedaron el infliximab, el ixekizumab y el risankizumab [2].
 
-**Fototerapia.** La piel se expone cuidadosamente a luz ultravioleta A o B, sola o después de un medicamento que la hace sensible a la luz. Es segura y puede ser muy efectiva [1].
-
-**Cuidado en casa.** Báñate o dúchate a diario sin frotarte con fuerza, porque frotar irrita la piel y puede desencadenar un ataque; los baños de avena calman y ayudan a aflojar las escamas; mantener la piel limpia e hidratada y evitar tus desencadenantes reduce la cantidad de reactivaciones [1].
+Hay dos límites. Son resultados de pocos meses, y la enfermedad dura años. Además, la mayoría de los estudios los pagó la industria [2]. El mejor para ti depende también de tus articulaciones, tus otras enfermedades y tus planes de embarazo.
 
 ## Medicamentos para la psoriasis
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+| Grupo | Medicamentos | Cuándo se usan |
+|---|---|---|
+| En la piel | Calcipotriol con betametasona | Placas de leves a moderadas y cuero cabelludo, en adultos [6] |
+| Pastillas o inyección clásicas | Metotrexato, ciclosporina, acitretina | Psoriasis grave que no mejora con otras medidas [7-9] |
+| Pastilla dirigida | Deucravacitinib | Placas moderadas a graves en adultos [10] |
+| Biológicos anti-TNF | [Adalimumab](/articulos/adalimumab-para-que-sirve), [certolizumab](/articulos/certolizumab-para-que-sirve), [etanercept](/articulos/etanercept-para-que-sirve), [infliximab](/articulos/infliximab-para-que-sirve) | Placas moderadas a graves; los dos últimos, cuando otros tratamientos fallan o no se pueden usar [11-14] |
+| Biológicos contra interleucinas | Ustekinumab, secukinumab, ixekizumab, guselkumab, risankizumab | Placas moderadas a graves [15-19] |
+| Solo si hay artritis psoriásica | [Golimumab](/articulos/golimumab-para-que-sirve), [tofacitinib](/articulos/tofacitinib-para-que-sirve), [upadacitinib](/articulos/upadacitinib-para-que-sirve) | Cuando los antirreumáticos clásicos no bastan [20-22] |
 
-### Tratamientos que se aplican en la piel
+Estos usos son los de la ficha técnica europea. En Colombia manda el registro del INVIMA, y no todo lo que lees en internet está disponible. El 31 de diciembre de 2026 no encontramos en su base de medicamentos vigentes la acitretina, el apremilast, el brodalumab, el bimekizumab ni el tildrakizumab [23].
 
-Son el primer escalón y los que más se usan. Las cremas para quitar la descamación suelen llevar ácido salicílico o ácido láctico [1].
+### Lo que debes saber de cada grupo
 
-- Corticoides tópicos
-- Preparados con vitamina D
-- Retinoides tópicos
-- Alquitrán de hulla
-- Ácido salicílico
+- **Cremas con corticoide.** Las potentes no van en la cara, los pliegues ni los genitales. Tampoco se usan de forma continua por meses: adelgazan la piel y pueden volver inestable la psoriasis [3]. Pregunta por cuánto tiempo y dónde aplicarla.
+- **Metotrexato.** Para la psoriasis se usa **una vez por semana**, nunca a diario. No se usa en el embarazo, y la mujer debe evitarlo durante al menos 6 meses después de terminar [7].
+- **Ciclosporina.** Evita el exceso de sol sin protección, porque sube el riesgo de cáncer de piel. No se combina con fototerapia [8].
+- **Acitretina.** Causa malformaciones graves. Una mujer que pueda quedar embarazada necesita anticoncepción estricta hasta 3 años después de suspenderla [9].
+- **Biológicos y deucravacitinib.** Antes de empezar se busca tuberculosis dormida con un examen de sangre [24]. En un análisis que sumó ensayos y estudios de la vida real, el adalimumab y el infliximab tuvieron más infecciones graves que varios otros [25].
+- **Ixekizumab.** No se recomienda si tienes enfermedad de Crohn o colitis ulcerosa [17].
 
-### Tratamientos sistémicos clásicos
+## Artritis psoriásica: cuando la psoriasis llega a las articulaciones
 
-Inhiben la respuesta inmunitaria defectuosa. La acitretina es un retinoide [1].
+Aparece en el 7 % al 42 % de las personas con psoriasis, según el estudio. Suele salir después de las placas, pero a veces antes. La psoriasis de las uñas y la extendida se relacionan con ella [4].
 
-- Metotrexato
-- Ciclosporina
-- Acitretina
+Afecta con frecuencia las puntas de los dedos, el talón o la espalda baja, y puede inflamar los ojos. El daño articular puede empezar en los primeros años, así que no esperes [4].
 
-### Biológicos anti-TNF
+Los expertos europeos recomiendan empezar pronto un antirreumático, de preferencia metotrexato, y pasar a un biológico si no basta. No recomiendan corticoides en pastillas [26], que además pueden empeorar la psoriasis [4].
 
-Bloquean proteínas de la inflamación y sirven para la piel y para las articulaciones [1][2].
+## Conseguir el tratamiento en Colombia
 
-- [Adalimumab: para qué sirve, cómo se aplica y efectos secundarios](/articulos/adalimumab-para-que-sirve)
-- [Etanercept: para qué sirve, cómo se aplica y efectos secundarios](/articulos/etanercept-para-que-sirve)
-- [Infliximab: para qué sirve, cómo se administra y efectos secundarios](/articulos/infliximab-para-que-sirve)
-- Certolizumab pegol
-- [Golimumab: para qué sirve, cómo se aplica y efectos secundarios](/articulos/golimumab-para-que-sirve)
+- Pide que en la historia clínica quede escrito cuánta piel está afectada, en qué zonas y qué tratamientos ya usaste. Es lo que justifica pasar a un biológico.
+- Si te lo formulan por MIPRES, un tratamiento sucesivo se entrega con una sola prescripción, sin autorizaciones nuevas cada mes [27].
+- Si te entregan incompleto, lo que falta debe llegar en máximo 48 horas a tu casa o trabajo, si lo autorizas [28].
 
-### Otros biológicos
+## Vivir con psoriasis
 
-- Ustekinumab
-- Secukinumab
-- Ixekizumab
-- Guselkumab
-- Risankizumab
-- Brodalumab
+- **Báñate a diario, sin frotar.** Restregar irrita y puede disparar un brote. Los baños de avena calman y aflojan las escamas [1].
+- **Humecta la piel.** Mantenerla hidratada ayuda a tener menos recaídas [1].
+- **Si tienes sobrepeso, bajar de peso ayuda a la piel.** En 13 estudios con 1.145 personas, quienes bajaron de peso mejoraron más las placas y la calidad de vida [29].
+- **Sol con cuidado.** Un poco puede ayudar; una quemadura dispara el brote [1].
+- **Cuida el corazón.** Pide que te midan la presión, el azúcar y el colesterol. Si tu psoriasis es grave, la guía británica recomienda evaluar el riesgo cardiovascular [3].
+- **Ten lista una frase.** «Es psoriasis, no se pega» corta muchas miradas en el gimnasio, el bus o el colegio.
 
-### Pastillas dirigidas
-
-El apremilast se usa en la psoriasis y en la artritis psoriásica. El tofacitinib y el upadacitinib son inhibidores de JAK aprobados para la artritis psoriásica y se toman por vía oral [1][2].
-
-- Apremilast
-- [Tofacitinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/tofacitinib-para-que-sirve)
-- [Upadacitinib: para qué sirve, cómo se toma y efectos secundarios](/articulos/upadacitinib-para-que-sirve)
-
-## Psoriasis: el tratamiento en Colombia
-
-En Colombia, la psoriasis se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
-
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Si un medicamento no está en el plan de beneficios, el médico lo formula por MIPRES, la herramienta del Ministerio de Salud para lo que no se financia con la UPC.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
-
-## Vivir con la psoriasis
-
-- Que nadie te diga lo contrario: la psoriasis no es contagiosa y no se transmite a otras personas. Es una frase corta que vale la pena tener lista, para el trabajo, el colegio o la piscina [1].
-- Lleva tu propia lista de desencadenantes: infecciones, piel seca, cortaduras y quemaduras, estrés, muy poco sol o una quemadura solar. Evitar los tuyos reduce la cantidad de brotes [1].
-- Cuida el estrés con las herramientas que te sirvan: está claro que el estrés puede desencadenar ataques de psoriasis, así que el manejo del estrés es parte del tratamiento [1].
-- Toma el sol con cuidado: puede ayudar a que los síntomas desaparezcan, pero una quemadura solar desencadena un brote [1].
-- Revisa tu corazón con tu médico: existe un vínculo fuerte entre la psoriasis y otras afecciones como la enfermedad del corazón, y también con el hígado graso [1].
-
-## Si cuidas a alguien con psoriasis
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- Ayuda con lo que no se ve: la psoriasis se nota y eso pesa. Acompañar sin minimizar, y repetir que no se contagia, hace parte del cuidado [1].
-
-## Prevención y detección temprana
-
-- No existe ninguna forma conocida de prevenir la psoriasis [1].
-- Mantener la piel humectada y limpia y evitar los desencadenantes ayuda a reducir la cantidad de reagudizaciones [1].
-- Si aparece dolor articular, consultarlo pronto importa: el tratamiento oportuno de la artritis psoriásica alivia el dolor y previene el daño de la articulación, incluso en casos muy graves [2].
+Si vives con alguien que tiene psoriasis, no le digas que «es solo piel». La picazón quita el sueño y la vergüenza aísla.
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Anoté en qué partes del cuerpo tengo las placas y cuánto me pican.
-- [ ] Anoté si tengo dolor, rigidez o hinchazón en alguna articulación, y en cuál.
-- [ ] Llevé la lista de los productos que me aplico en la piel y de los medicamentos que tomo por otras razones.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+- [ ] ¿Qué tan grave es mi psoriasis y cuál es la meta?
+- [ ] ¿Qué crema va en cada zona y por cuántos días?
+- [ ] ¿Alguno de mis otros medicamentos puede estar disparando los brotes?
+- [ ] ¿Mis dolores pueden ser artritis psoriásica?
+- [ ] ¿Ya me hicieron la prueba de tuberculosis?
+- [ ] Si quiero un embarazo, ¿qué debo cambiar y con cuánto tiempo?
 
 ## Acompañamiento de Edvanta Contigo
 
-No tienes que entender todo esto en soledad.
+- [Contigo Alto Costo](/contigo/alto-costo): orientación de químicos farmacéuticos sobre biológicos y otros medicamentos de alto costo.
+- [Comunidad de piel y dermatología](/comunidades/piel-y-dermatologia): cuidado diario y preguntas para la consulta.
+- [Comunidad de salud mental](/comunidades/salud-mental): para cuando la enfermedad pesa en el ánimo.
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de piel y dermatología](/comunidades/piel-y-dermatologia).** Para el cuidado diario de la piel, qué llevar a la consulta y qué tratamientos tienen respaldo, con moderación profesional.
-- **[Comunidad de salud mental](/comunidades/salud-mental).** Para el ánimo, el estrés y la depresión que pueden aparecer con una enfermedad crónica.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con psoriasis? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Seguridad del medicamento](/guia/seguridad-del-medicamento) y el [vademécum de Edvanta](/vademecum/corticoides-sistemicos) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta con tu dermatólogo. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
 ### ¿La psoriasis se contagia?
 
-No. La psoriasis no es contagiosa: no se transmite a otras personas. Es un trastorno autoinmunitario, no una infección [1].
+No. Es una enfermedad autoinmune, no una infección. No pasa por la ropa, las toallas ni el contacto [1].
 
 ### ¿La psoriasis tiene cura?
 
-Puede ser una afección de por vida, pero usualmente se controla con tratamiento. Puede desaparecer durante periodos extensos y luego volver, y con el tratamiento apropiado no afecta la salud general [1].
+Todavía no. Los tratamientos permiten mantener controlados los síntomas por mucho tiempo [2]. Desconfía de cremas o jarabes que prometan eliminarla para siempre.
 
-### ¿Qué es la artritis psoriásica?
+### ¿Los biológicos son peligrosos?
 
-Es un problema de las articulaciones que aparece junto con la psoriasis, entre el 7 % y el 42 % de las personas que la tienen. En la mayoría de los casos la psoriasis aparece antes que la artritis, y la psoriasis de las uñas se relaciona con ella. El tratamiento oportuno alivia el dolor y previene el daño de la articulación [2].
+Bajan parte de las defensas, por eso se revisa antes si hay infecciones. En los ensayos no se vio diferencia clara con el placebo en efectos graves, aunque los casos fueron pocos y la certeza es baja [2].
 
-### ¿Me pueden dar corticoide en pastillas para la psoriasis?
+### ¿Puedo vacunarme si uso un biológico?
 
-La mayoría de los expertos no recomienda los corticosteroides orales para tratar la artritis psoriásica: su uso puede empeorar la psoriasis e interferir con el efecto de otros medicamentos. Las articulaciones muy dolorosas sí se pueden tratar con inyecciones de esteroides cuando son pocas las afectadas [2].
+Depende de la vacuna. Con el secukinumab, por ejemplo, puedes recibir vacunas inactivadas, como la de la influenza inyectada, pero no vacunas vivas [16]. Lleva tu carné antes de empezar.
 
-## Fuentes
+### ¿Qué pasa si suspendo el tratamiento cuando la piel está limpia?
 
-1. MedlinePlus en español. Psoriasis (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000434.htm)
-2. MedlinePlus en español. Artritis psoriásica (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000413.htm)
-3. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+La enfermedad sigue ahí y las placas pueden volver. Habla con tu dermatólogo antes de espaciar o dejar cualquier medicamento.
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Psoriasis; [revisado el 26 ago 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000434.htm)
+2. Sbidian E, Chaimani A, Guelimi R, Tai CC, Beytout Q, Choudhary C, et al. Systemic pharmacological treatments for chronic plaque psoriasis: a network meta-analysis. Cochrane Database Syst Rev. 2025;8(8):CD011535. doi: [10.1002/14651858.CD011535.pub7](https://doi.org/10.1002/14651858.CD011535.pub7). PMID: [40767824](https://pubmed.ncbi.nlm.nih.gov/40767824/).
+3. National Institute for Health and Care Excellence (NICE). Psoriasis: assessment and management. Clinical guideline CG153 [Internet]. Londres: NICE; 24 oct 2012 [actualizada 1 sep 2017; citado 31 dic 2026]. Disponible en: [nice.org.uk](https://www.nice.org.uk/guidance/cg153/chapter/Recommendations)
+4. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Artritis psoriásica; [revisado el 28 ene 2025; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/000413.htm)
+5. Nast A, Altenburg A, Augustin M, Bachmann F, Boehncke WH, Cornberg M, et al. S3 Guideline for the treatment of psoriasis vulgaris, adapted from EuroGuiDerm - part 1: Treatment recommendations and monitoring. J Dtsch Dermatol Ges. 2026;24(1):122-137. doi: [10.1111/ddg.16002](https://doi.org/10.1111/ddg.16002). PMID: [41531416](https://pubmed.ncbi.nlm.nih.gov/41531416/).
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Daivobet 50 microgramos/0,5 mg/g gel (calcipotriol y betametasona) [Internet]. Madrid: AEMPS; actualizada en diciembre de 2019 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/70191/FT_70191.html)
+7. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Imeth 10 mg/0,4 ml solución inyectable en jeringa precargada (metotrexato) [Internet]. Madrid: AEMPS; actualizada en junio de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/79580/FT_79580.html)
+8. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Sandimmun Neoral 25 mg cápsulas blandas (ciclosporina) [Internet]. Madrid: AEMPS; actualizada en mayo de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60319/FT_60319.html)
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Neotigason 25 mg cápsulas duras (acitretina) [Internet]. Madrid: AEMPS; actualizada en julio de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/60302/FT_60302.html)
+10. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Sotyktu 6 mg comprimidos recubiertos con película (deucravacitinib) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1231718006/FT_1231718006.html)
+11. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Humira 40 mg solución inyectable en pluma precargada (adalimumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/103256017/FT_103256017.html)
+12. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cimzia 200 mg solución inyectable en jeringa precargada (certolizumab pegol) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/109544001/FT_109544001.html)
+13. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Enbrel 50 mg solución inyectable en plumas precargadas (etanercept) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/99126020/FT_99126020.html)
+14. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Remicade 100 mg polvo para concentrado para solución para perfusión (infliximab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/99116001/FT_99116001.html)
+15. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Pyzchiva 45 mg solución inyectable en jeringa precargada (ustekinumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1241801001/FT_1241801001.html)
+16. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Cosentyx 150 mg solución inyectable en jeringa precargada (secukinumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/114980003/FT_114980003.html)
+17. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Taltz 80 mg solución inyectable en pluma precargada (ixekizumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1151085001/FT_1151085001.html)
+18. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Tremfya 100 mg solución inyectable en jeringa precargada (guselkumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171234001/FT_1171234001.html)
+19. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Skyrizi 150 mg solución inyectable en jeringa precargada (risankizumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1191361003/FT_1191361003.html)
+20. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Simponi 100 mg solución inyectable en pluma precargada (golimumab) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/109546005/FT_109546005.html)
+21. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Xeljanz 10 mg comprimidos recubiertos con película (tofacitinib) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1171178007/FT_1171178007.html)
+22. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Rinvoq 15 mg comprimidos de liberación prolongada (upadacitinib) [Internet]. Madrid: AEMPS [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/1191404001/FT_1191404001.html)
+23. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+24. Nast A, Altenburg A, Augustin M, Bachmann F, Boehncke WH, Cornberg M, et al. S3 Guideline for the Treatment of Psoriasis vulgaris, adapted from EuroGuiDerm - part 2: Specific clinical and comorbid situations. J Dtsch Dermatol Ges. 2026;24(2):270-282. doi: [10.1111/ddg.16001](https://doi.org/10.1111/ddg.16001). PMID: [41641952](https://pubmed.ncbi.nlm.nih.gov/41641952/).
+25. Bright HRB, Phan DB, Zahid A, Motedayen Aval L, Manupati S, Smith CH, et al. Serious Infection Risk with Systemic Treatments for Psoriasis: A Systematic Review and Network Meta-analysis Combining Randomised and Non-randomised Evidence. Dermatol Ther (Heidelb). 2026;16(1):191-204. doi: [10.1007/s13555-025-01578-w](https://doi.org/10.1007/s13555-025-01578-w). PMID: [41171589](https://pubmed.ncbi.nlm.nih.gov/41171589/).
+26. Gossec L, Kerschbaumer A, Ferreira RJO, Aletaha D, Baraliakos X, Bertheussen H, et al. EULAR recommendations for the management of psoriatic arthritis with pharmacological therapies: 2023 update. Ann Rheum Dis. 2024;83(6):706-719. doi: [10.1136/ard-2024-225531](https://doi.org/10.1136/ard-2024-225531). PMID: [38499325](https://pubmed.ncbi.nlm.nih.gov/38499325/).
+27. Colombia. Ministerio de Salud y Protección Social. Resolución 1816 de 2026, por la cual se actualizan los procedimientos de acceso, prescripción, suministro, verificación, control, pago y análisis de la información de tecnologías en salud y servicios complementarios no financiados con recursos de la UPC [Internet]. Bogotá: Minsalud; 6 ago 2026 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/Normatividad_Nuevo/Resoluci%C3%B3n%20No%201816%20de%202026.pdf)
+28. Colombia. Ministerio de Salud y Protección Social. Resolución 1604 de 2013, por la cual se reglamenta el artículo 131 del Decreto Ley 019 de 2012 y se dictan otras disposiciones [Internet]. Bogotá: Minsalud; 17 may 2013 [citado 31 dic 2026]. Disponible en: [minsalud.gov.co](https://www.minsalud.gov.co/sites/rid/Lists/BibliotecaDigital/RIDE/DE/DIJ/resolucion-1604-de-2013.pdf)
+29. Morrow S, Hawkins P, Griffiths CEM, Tektonidis TG, Harriss E, Scragg J, et al. Impact of weight-loss interventions on psoriasis severity: A systematic review and meta-analysis. J Eur Acad Dermatol Venereol. 2026;40(6):980-993. doi: [10.1111/jdv.70247](https://doi.org/10.1111/jdv.70247). PMID: [41416383](https://pubmed.ncbi.nlm.nih.gov/41416383/).

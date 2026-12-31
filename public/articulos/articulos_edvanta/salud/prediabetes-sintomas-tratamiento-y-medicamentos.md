@@ -1,177 +1,158 @@
-La prediabetes se presenta cuando el nivel de azúcar en la sangre es más alto de lo normal, pero todavía no lo suficiente como para considerarse diabetes. No es una sentencia: MedlinePlus la llama una llamada de atención para tomar medidas y mejorar tu salud, y dice que perder algo de peso y hacer ejercicio con regularidad reducen las probabilidades de que se convierta en diabetes tipo 2. Casi nunca da síntomas, así que la única forma de saberlo es un examen de sangre. Esta guía explica qué significan esos números, qué cambia el curso, cada cuánto hay que controlarse y en qué momento el médico considera un medicamento.
+Prediabetes quiere decir que tu azúcar está más alta de lo normal, pero todavía no es diabetes. No da síntomas y muchas personas logran volver a valores normales. Lo que más ayuda es moverse y bajar algo de peso si te sobra. La metformina sirve en casos escogidos, no para todo el mundo.
 
 > **En resumen**
-> - Prediabetes significa que el azúcar en la sangre está demasiado alto, pero no lo suficiente como para considerarse diabetes [1].
-> - No tiene síntomas: la única manera de saberlo es un examen de sangre que el médico pide cuando hay factores de riesgo [1].
-> - Aumenta el riesgo de presentar diabetes tipo 2 en los próximos 10 años, y también el de enfermedad del corazón y accidente cerebrovascular [1].
-> - No es una sentencia: perder peso adicional y hacer ejercicio con regularidad reducen las probabilidades de que se convierta en diabetes tipo 2 [1].
-> - En algunos casos el médico receta metformina u otro medicamento para disminuir esa posibilidad [1].
+> - Se detecta solo con un examen de sangre [1].
+> - Los cambios de hábitos redujeron los casos nuevos de diabetes un 58 % y la metformina un 31 % en el estudio más conocido [2].
+> - La metformina ayuda más si tienes menos de 60 años con obesidad importante, azúcar en el límite alto o tuviste diabetes en el embarazo [3].
+> - Hay que repetir el examen al menos una vez al año [3].
+> - **Mucha sed, orinar mucho y bajar de peso sin buscarlo ya no son prediabetes:** consulta pronto.
 
 ## Qué es la prediabetes
 
-El cuerpo obtiene energía de la glucosa de la sangre, y la insulina es la hormona que ayuda a las células a usarla. En la prediabetes ese proceso no funciona tan bien como de costumbre y la glucosa se acumula en el flujo sanguíneo; si los niveles alcanzan cierto límite, ya se habla de diabetes [1].
+Es una zona intermedia. El cuerpo responde peor a la insulina y el páncreas ya no alcanza a compensar. Tenerla sube el riesgo de diabetes tipo 2, y también el de infarto y ataque cerebral [1].
 
-Los niveles altos de glucosa dañan los vasos sanguíneos y los nervios, y de ahí salen la enfermedad del corazón y el accidente cerebrovascular. Por eso la prediabetes no es solo un aviso de lo que puede venir: cuando aparece, los vasos sanguíneos ya pueden estar sufriendo daño [1].
+No significa que la diabetes sea segura. Si quieres entender qué pasa antes de este punto y qué señales aparecen en la piel, lee [resistencia a la insulina: síntomas](/articulos/resistencia-a-la-insulina-sintomas).
 
-Sus factores de riesgo son los mismos de la diabetes tipo 2, y por eso MedlinePlus la trata como un momento para actuar y no como un diagnóstico que haya que esperar sentado [1].
+## ¿Qué dice mi examen?
 
-## Síntomas de la prediabetes
+| Examen | Normal | Prediabetes | Diabetes |
+|---|---|---|---|
+| Glucosa en ayunas (mg/dL) | Menos de 100 | 100 a 125 | 126 o más |
+| Hemoglobina glicosilada, A1C (%) | Menos de 5,7 | 5,7 a 6,4 | 6,5 o más |
+| Glucosa 2 horas después de la bebida dulce (mg/dL) | Menos de 140 | 140 a 199 | 200 o más |
 
-La prediabetes es silenciosa: no es posible darse cuenta de que se padece, porque no tiene síntomas, y la única manera de saberlo es por medio de un examen de sangre [1]. Lo que sí puede haber alrededor:
+Son los límites de la Asociación Americana de Diabetes [4]. Basta con que uno salga en el rango. A veces no coinciden: puedes tener la glucosa en ayunas normal y la A1C alterada.
 
-- Ningún síntoma, que es lo más frecuente: por eso el diagnóstico siempre llega por un examen y no por lo que sientes [1]
-- Acantosis nigricans: piel más oscura y engrosada en pliegues como el cuello o las axilas, que MedlinePlus menciona entre las afecciones relacionadas con la resistencia a la insulina [1]
-- Presión arterial alta, colesterol HDL bajo o triglicéridos altos, que aparecen con frecuencia junto a la prediabetes [1]
-- Una circunferencia de la cintura grande, otro de los factores que el médico tiene en cuenta [1]
+**La A1C puede engañar** si tienes anemia, enfermedad renal avanzada, estás en embarazo o te transfundieron hace poco. Dilo para que usen otro examen.
 
-Que no se sienta nada no quiere decir que no esté pasando nada. Si tienes factores de riesgo, el examen se pide aunque te sientas perfectamente [1].
+### ¿A quién se le hace?
+
+A todos los adultos desde los 35 años. Antes, si tienes sobrepeso y otro factor de riesgo, como un familiar cercano con diabetes, presión alta o diabetes en el embarazo [4].
 
 ## Señales de alarma: cuándo consultar
 
-Consulta pronto, o ve a urgencias si es intenso, ante:
+La prediabetes no duele ni cansa. Si te sientes mal, hay que buscar otra causa.
 
-- Más sed de lo habitual, ganas de orinar con más frecuencia, hambre y cansancio, o visión borrosa: son síntomas de azúcar alto y conviene consultar sin esperar al próximo control [2]
-- Mucha sed, visión borrosa, piel seca, debilidad o fatiga y necesidad de orinar mucho: señales de que el azúcar está demasiado alto [2]
-- Infecciones de la vejiga, el riñón o la piel más frecuentes, o heridas que sanan lentamente [2]
-- Desmayo, confusión, pérdida del conocimiento, convulsiones o dificultad para respirar: llama a la línea de emergencias [2]
-- Presión o dolor en el pecho, o enrojecimiento y dolor en la piel que se propaga rápidamente: la prediabetes aumenta el riesgo de enfermedad del corazón y de accidente cerebrovascular [1][2]
+**Consulta en uno o dos días** si tienes mucha sed, orinas mucho, ves borroso o bajas de peso sin buscarlo.
 
-Si es una emergencia, llama a la línea 123.
+**Ve a urgencias o llama a la línea 123** si a eso se suman vómito, dolor de estómago, respiración rápida, confusión o mucho sueño. También ante dolor en el pecho, o debilidad repentina de un lado del cuerpo.
 
-## Causas y factores de riesgo
+## Qué funciona, comparado
 
-- Un padre, hermano o hijo con historial de diabetes, y una prueba previa que haya mostrado riesgo de diabetes [1]
-- Un estilo de vida inactivo y falta de ejercicio regular, sobrepeso u obesidad, y una circunferencia de la cintura grande [1]
-- Presión arterial alta, colesterol HDL (bueno) bajo o triglicéridos altos, e historial de enfermedad del corazón [1]
-- Haber tenido diabetes durante el embarazo (diabetes gestacional) [1]
-- Afecciones relacionadas con la resistencia a la insulina, como el síndrome de ovario poliquístico, la acantosis nigricans y la obesidad severa [1]
+| Medida | Qué se encontró |
+|---|---|
+| Comer distinto, moverse y bajar de peso | En 44 ensayos, 8 menos de cada 100 personas pasaron a diabetes, y 11 más de cada 100 volvieron a la normalidad [5] |
+| Metformina | Reduce o retrasa la diabetes frente al placebo, pero no supera un programa intenso de hábitos [6] |
+| Tirzepatida, en personas con obesidad | En tres años, 1,3 % desarrolló diabetes frente a 13,3 % con placebo [7] |
+| Vitamina D | Redujo un poco el riesgo: 3 menos de cada 100 en tres años [8] |
 
-## Cómo se diagnostica
+### El efecto dura, pero baja con los años
 
-- Glucosa en sangre en ayunas de 100 a 125 mg/dL, que se llama alteración de la glucosa en ayunas [1]
-- Glucosa en sangre de 140 a 199 mg/dL dos horas después de tomar una bebida azucarada especial, que se llama alteración de la tolerancia a la glucosa [1]
-- Hemoglobina A1C de 5.7 % a 6.4 % [1]
-- Cualquiera de esos tres resultados indica prediabetes: no hace falta que se alteren los tres [1]
-- Las pruebas se consideran de los 35 años en adelante; antes de esa edad, pregúntale a tu médico si debes hacértelas en caso de tener sobrepeso u obesidad y uno o más factores de riesgo [1]
+El estudio más largo siguió por unos 21 años a las personas del programa de prevención de Estados Unidos. La diabetes siguió siendo menos frecuente en quienes empezaron con hábitos, un 24 % menos [9]. Lo que **no** se vio fue menos infartos ni ataques cerebrales, ni con hábitos ni con metformina [10]. Por eso hay que cuidar también la presión, el colesterol y el cigarrillo.
 
-## Tratamiento de la prediabetes
+## El plan que más ayuda
 
-MedlinePlus lo resume así: tener prediabetes es una llamada de atención para tomar medidas y mejorar tu salud [1]. Esto es lo que el equipo plantea, y lo acuerda contigo:
+- **Muévete 150 minutos por semana** a paso rápido, repartidos como puedas [3]. Vale caminar al trabajo o bailar. Suma fuerza dos días si te es posible.
+- **Si te sobra peso, baja del 5 al 7 %** [3]. En una persona de 80 kilos son 4 a 6 kilos. Cada kilo cuenta, aunque no llegues a la meta [5].
+- **Si no logras bajar de peso, no abandones.** Un estudio de 2025 mostró que algunas personas normalizaron el azúcar sin adelgazar, y también quedaron más protegidas [11].
+- **Empieza por las bebidas.** Cambia gaseosa y jugo por agua. Después, llena medio plato de verduras y prefiere fríjol, lenteja y fruta entera.
+- **Deja de fumar y duerme bien.** Si roncas con pausas, consulta.
 
-**Alimentación acordada con tu equipo.** MedlinePlus menciona granos integrales, proteínas magras, lácteos bajos en grasa y vegetales, cuidar el tamaño de las porciones y evitar los dulces, los alimentos fritos y una cantidad excesiva de frutas [1]. Tu nutricionista adapta eso a lo que comes de verdad, en tu casa y con tu presupuesto.
-
-**Actividad física.** La recomendación que recoge MedlinePlus es de al menos 30 a 60 minutos de ejercicio moderado, por lo menos 5 días a la semana: caminatas enérgicas, bicicleta o natación. Se vale repartirlo en sesiones más cortas a lo largo del día, y hasta subir escaleras en lugar del ascensor cuenta para la meta semanal [1].
-
-**Peso, cuando tu equipo lo plantea.** Tan solo una ligera pérdida de peso puede hacer una gran diferencia para tu salud; MedlinePlus da como ejemplo que el proveedor sugiera alrededor del 7 % del peso corporal. La meta la define tu equipo contigo, no una tabla ni una báscula [1].
-
-**Medicamentos, cuando el médico los considera.** El médico puede recetar metformina u otro medicamento para disminuir la posibilidad de que la prediabetes progrese a diabetes. Y, según tus otros factores de riesgo de enfermedad del corazón, también puede recetar medicamentos para reducir el colesterol o la presión arterial [1].
-
-**Controles en el calendario.** Si las pruebas muestran prediabetes, el médico puede sugerirte repetirlas todos los años. Si los resultados son normales y tienes factores de riesgo, puede sugerir repetirlas cada 3 años [1].
+El programa colombiano PREDICOL acompañó por un año a adultos con prediabetes en dos ciudades. Cerca de 4 de cada 10 no terminaron [12]. Sostener el cambio cuesta: hacerlo con alguien y con metas pequeñas ayuda.
 
 ## Medicamentos para la prediabetes
 
-Estas fichas explican, con la ficha técnica como fuente, para qué sirve cada medicamento, cómo se aplica o se toma, sus efectos secundarios y cuándo consultar. Qué medicamento recibe cada persona lo decide su especialista.
+### Metformina
 
-### Para disminuir la posibilidad de que progrese a diabetes
+La [metformina](/articulos/metformina-para-que-sirve) es la que más se usa. La guía de 2026 pide considerarla sobre todo en quienes tienen [3]:
 
-MedlinePlus dice que el proveedor puede recetar metformina u otro medicamento con este fin [1]. Si la tomas, tu médico debe revisar tus niveles de vitamina B12 en la sangre [2].
+- de 25 a 59 años con un índice de masa corporal de 35 o más;
+- glucosa en ayunas de 110 o más, o A1C de 6 % o más;
+- antecedente de diabetes en el embarazo.
 
-- [Metformina: para qué sirve y cómo se toma (500 y 850 mg)](/articulos/metformina-para-que-sirve)
+Lo que debes saber:
 
-### Para el colesterol, según tu riesgo cardiovascular
+- Puede dar diarrea, náuseas y sabor metálico. Cuéntalo: hay formas de tolerarla mejor.
+- Usada por años puede bajar la vitamina B12 [13]. Pregunta cada cuánto medirla.
+- No es para todos: avisa si tienes enfermedad renal, del hígado o tomas mucho alcohol.
+- Si vomitas mucho o te deshidratas, llama antes de seguir tomándola.
+- En la ficha que consultamos la indicación es la diabetes tipo 2 [13]. Si te la formulan antes, pide que te expliquen por qué.
 
-Según tus otros factores de riesgo de enfermedad del corazón, el médico puede recetar medicamentos para reducir el nivel de colesterol en la sangre [1].
+### Semaglutida y tirzepatida
 
-- [Atorvastatina: para qué sirve, efectos secundarios y dolor muscular](/articulos/atorvastatina-para-que-sirve)
-- [Rosuvastatina: para qué sirve y efectos secundarios](/articulos/rosuvastatina-para-que-sirve)
+Son para tratar la **obesidad**, y de paso bajan mucho el riesgo de diabetes. No son un tratamiento para cualquier azúcar en el límite. Al dejar la tirzepatida, a las 17 semanas los casos de diabetes subieron de 1,3 % a 2,4 % [7]. Las comparamos en [obesidad: tratamiento y medicamentos](/articulos/obesidad-sintomas-tratamiento-y-medicamentos).
 
-### Para la presión arterial, cuando está alta
+### Vitamina D
 
-El mismo texto incluye los medicamentos para la presión arterial entre los que el médico puede recetar según tu riesgo [1].
+El beneficio es pequeño y se vio con cantidades altas, en personas con prediabetes [8]. No la tomes así por tu cuenta: el exceso puede subir el calcio y dañar los riñones.
 
-- [Losartán para qué sirve, cómo se toma y efectos secundarios](/articulos/losartan-para-que-sirve)
-- [Enalapril: para qué sirve y por qué produce tos](/articulos/enalapril-para-que-sirve)
-- [Amlodipino: para qué sirve, cómo se toma y efectos secundarios](/articulos/amlodipino-para-que-sirve)
+### Si ya tomas otros medicamentos
 
-## Prediabetes: el tratamiento en Colombia
+- **Estatinas**, como la [atorvastatina](/articulos/atorvastatina-para-que-sirve): pueden subir un poco el riesgo de diabetes [3]. No las dejes: protegen el corazón. Solo hay que controlar el azúcar.
+- **Corticoides**, como la [prednisona](/articulos/prednisona-para-que-sirve): suben el azúcar. No los suspendas de golpe.
 
-En Colombia, la prediabetes se atiende a través de tu EPS y su red de prestadores. Algunas ideas prácticas para que el tratamiento no se interrumpa:
+### Lo que no funciona
 
-- Pide copia de tu historia clínica, de tus resultados y de cada fórmula. Te sirven en cualquier trámite y si cambias de prestador.
-- Pregunta si te pueden formular para varios meses: menos trámites, menos riesgo de quedarte sin tratamiento.
-- Si una autorización o una entrega se demora, pide por escrito el motivo y la fecha probable, y avísale a tu especialista.
-- Si la EPS no responde, puedes presentar un derecho de petición y, si sigue sin solución, una queja ante la Superintendencia Nacional de Salud. Cuando la demora pone en riesgo tu salud, la acción de tutela protege el derecho a la salud.
+Ningún té, vinagre, canela o suplemento reemplaza estas medidas. Desconfía de los productos que ofrecen resultados garantizados.
 
-## Vivir con la prediabetes
+## Seguimiento en Colombia
 
-- Guarda el resultado que mostró la prediabetes y la fecha: así sabes cuándo toca el siguiente control y puedes comparar sin depender de la memoria [1].
-- Reparte el movimiento en el día si no tienes un bloque largo libre: MedlinePlus acepta sesiones más breves a lo largo de la jornada, y hasta subir escaleras en lugar de usar el ascensor [1].
-- Cuida las porciones antes que prohibirte alimentos: la lista de MedlinePlus habla de qué comer más y de evitar los dulces y los fritos, no de dejar de comer [1].
-- Trata también la presión arterial y el colesterol si los tienes altos: viajan con la prediabetes y suman al riesgo del corazón [1].
-- Si te recetan un medicamento, tómalo como se te indique y pregunta qué debe vigilarse mientras lo tomas [1].
-
-## Si cuidas a alguien con prediabetes
-
-- Acompaña a las citas y lleva por escrito las dudas: dos personas recuerdan más que una.
-- Ayuda a organizar los medicamentos, los horarios y las fechas de aplicación o de entrega.
-- Aprende las señales de alarma de la enfermedad y del tratamiento, y ten a mano los números del equipo tratante.
-- Cuida también tu salud y tu descanso: el agotamiento del cuidador es frecuente.
-- Acompaña sin convertir la casa en una dieta: lo que MedlinePlus plantea es actividad física regular y porciones cuidadas, sostenidas en el tiempo, no una restricción corta y dura [1].
-
-## Prevención y detección temprana
-
-- Perder peso adicional y hacer ejercicio con regularidad reducen las probabilidades de que la prediabetes se convierta en diabetes tipo 2 [1].
-- Mantener un peso corporal saludable con alimentos sanos, porciones controladas y un estilo de vida activo ayuda a prevenir la diabetes tipo 2; algunos medicamentos también pueden retardarla o prevenirla en personas con prediabetes y riesgo alto [2].
-- Considera hacerte la prueba de los 35 años en adelante, y antes si tienes sobrepeso u obesidad y uno o más factores de riesgo [1].
+- Pide que tu médico te incluya en el programa de riesgo cardiovascular de tu EPS o IPS y te remita a nutrición.
+- Repite glucosa o A1C cada año, o antes si subiste de peso o empezaste corticoides.
+- Guarda los resultados con la fecha. Comparar es más útil que mirar un número suelto.
+- Pide también presión, colesterol y función del riñón.
 
 ## Lista para tu próxima cita
 
-Márcala antes de entrar a consulta: te ayuda a no olvidar nada importante.
-
-- [ ] Llevo la lista de todos mis medicamentos, vitaminas y productos naturales.
-- [ ] Anoté mis síntomas de las últimas semanas: cuándo empezaron y qué tan fuertes son.
-- [ ] Llevo el resultado que mostró la prediabetes, con su fecha (glucosa en ayunas, A1C o la prueba de tolerancia).
-- [ ] Anoté qué actividad física estoy haciendo de verdad en una semana normal.
-- [ ] Pregunté cada cuánto debo repetir el examen y si en mi caso hay que considerar un medicamento.
-- [ ] Pregunté qué señales de alarma deben hacerme consultar antes de la próxima cita.
-- [ ] Sé cuándo es mi próximo control y qué exámenes debo llevar.
+- [ ] ¿Cuál de mis exámenes está alterado y qué tan cerca estoy de la diabetes?
+- [ ] ¿Hay que confirmarlo con otra prueba?
+- [ ] ¿Qué meta de peso y de ejercicio es realista para mí?
+- [ ] ¿Soy de los que se benefician de la metformina?
+- [ ] ¿Alguno de mis medicamentos sube el azúcar?
+- [ ] ¿Cuándo repito el examen?
 
 ## Acompañamiento de Edvanta Contigo
 
-No tienes que entender todo esto en soledad.
+- [Comunidad de diabetes tipo 2](/comunidades/diabetes-tipo-2): ideas de personas que ya cambiaron su rutina.
+- [Comunidad de obesidad](/comunidades/obesidad): si bajar de peso es parte de tu plan.
+- [Desayunos para personas con diabetes](/articulos/desayunos-para-diabeticos): también sirven en prediabetes.
 
-- **[Contigo Alto Costo](/contigo/alto-costo).** Programa de acompañamiento con químicos farmacéuticos para personas que usan medicamentos de alto costo y sus cuidadores. En su página ves cómo funcionará y cuándo abre el registro.
-- **[Comunidad de diabetes tipo 2](/comunidades/diabetes-tipo-2).** La comunidad de diabetes tipo 2 también es para personas con prediabetes: alimentación, rutina, controles y dudas sobre los medicamentos, con moderación profesional.
-- **[Comunidad de obesidad y metabolismo](/comunidades/obesidad).** Para hablar de peso y salud metabólica sin juicios ni dietas milagro, si ese es parte del cuadro.
-
-Edvanta educa y acompaña; no diagnostica, no formula y no reemplaza a tu equipo tratante.
-
-## Para profesionales de la salud
-
-¿Eres químico farmacéutico, regente o estudiante y acompañas a personas con prediabetes? En el curso de [Farmacología Clínica](/curso-de-farmacologia-clinica) de Edvanta aprendes el razonamiento farmacoterapéutico para tratamientos complejos, interacciones y seguimiento, con casos reales y certificado verificable. La primera unidad es gratis: empieza hoy y decide después.
-
-Para el día a día de la dispensación, la guía [Pharmacotherapy Workup](/guia/pharmacotherapy-workup-cipolle-strand-morley) y el [vademécum de Edvanta](/vademecum/medicamentos-para-la-diabetes-tipo-2) te ayudan a revisar interacciones, efectos y seguimiento.
+Esta información es educativa y no reemplaza la consulta médica. No inicies, cambies ni suspendas medicamentos por tu cuenta.
 
 ## Preguntas frecuentes
 
-### ¿Prediabetes quiere decir que ya tengo diabetes?
+### ¿La prediabetes se quita?
 
-No. Significa que el azúcar en la sangre está demasiado alto, pero no lo suficiente como para considerarse diabetes [1]. Sí quiere decir que hay más riesgo de desarrollar diabetes tipo 2 en los próximos 10 años, y también enfermedad del corazón y accidente cerebrovascular, y por eso es el momento de actuar [1].
+El azúcar puede volver a la normalidad, y en los ensayos ocurrió más con cambios de hábitos [5]. El riesgo no desaparece del todo: sigue con el control anual.
 
-### ¿Cada cuánto me tengo que controlar?
+### ¿Puedo comer arroz, pan y fruta?
 
-Si tus pruebas de sangre muestran prediabetes, el médico puede sugerirte repetirlas todos los años. Si los resultados son normales y tienes factores de riesgo, cada 3 años [1]. Las pruebas se consideran desde los 35 años, o antes si hay sobrepeso u obesidad y otros factores de riesgo [1].
+Sí. Importan la cantidad y con qué los acompañas. Sirve una porción, súmale verdura y proteína, y prefiere la fruta entera al jugo.
 
-### ¿Cuándo el médico considera un medicamento?
+### ¿Necesito un glucómetro?
 
-MedlinePlus dice que el proveedor puede recetar metformina u otro medicamento para disminuir la posibilidad de que la prediabetes progrese a diabetes, y que según tus otros factores de riesgo cardiovascular también puede recetar medicamentos para el colesterol o la presión arterial [1]. Es una decisión médica: no se compra ni se suspende por cuenta propia.
+Casi nunca. El seguimiento se hace en el laboratorio. Medirte todos los días puede preocuparte sin aportar.
 
-### ¿Si bajo de peso la prediabetes se va?
+### Soy una persona delgada, ¿por qué la tengo?
 
-Lo que dice la fuente es que perder peso adicional y hacer ejercicio con regularidad reducen las probabilidades de que la prediabetes se convierta en diabetes tipo 2 [1], y que tan solo una ligera pérdida de peso puede hacer una gran diferencia para tu salud [1]. No promete que el resultado vuelva a la normalidad para siempre: por eso los controles siguen.
+Puede influir la herencia, la edad, la grasa en el abdomen o algún medicamento. Si eres delgado y el azúcar sube rápido, pregunta si puede ser [diabetes tipo 1](/articulos/diabetes-tipo-1-sintomas-tratamiento-y-medicamentos).
 
-## Fuentes
+### ¿Qué pasa si tuve diabetes en el embarazo?
 
-1. MedlinePlus en español. Prediabetes (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/patientinstructions/000778.htm)
-2. MedlinePlus en español. Diabetes tipo 2 (enciclopedia médica), consultada el 22-nov-2026. [Ver fuente](https://medlineplus.gov/spanish/ency/article/000313.htm)
-3. Fichas técnicas de la AEMPS (CIMA) de cada medicamento, citadas en su ficha de Edvanta.
+Tu riesgo es mayor y mereces seguimiento de por vida. Los cambios de hábitos y la metformina son dos opciones con buenos resultados en tu caso.
+
+## Referencias
+
+1. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Prediabetes; [revisado el 14 ene 2026; citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/patientinstructions/000778.htm)
+2. Knowler WC, Barrett-Connor E, Fowler SE, Hamman RF, Lachin JM, Walker EA, et al. Reduction in the incidence of type 2 diabetes with lifestyle intervention or metformin. N Engl J Med. 2002;346(6):393-403. doi: [10.1056/NEJMoa012512](https://doi.org/10.1056/NEJMoa012512). PMID: [11832527](https://pubmed.ncbi.nlm.nih.gov/11832527/).
+3. American Diabetes Association Professional Practice Committee for Diabetes. 3. Prevention or Delay of Diabetes and Associated Comorbidities: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Supplement 1):S50-S60. doi: [10.2337/dc26-S003](https://doi.org/10.2337/dc26-S003). PMID: [41358891](https://pubmed.ncbi.nlm.nih.gov/41358891/).
+4. American Diabetes Association Professional Practice Committee for Diabetes. 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes-2026. Diabetes Care. 2026;49(Supplement 1):S27-S49. doi: [10.2337/dc26-S002](https://doi.org/10.2337/dc26-S002). PMID: [41358893](https://pubmed.ncbi.nlm.nih.gov/41358893/).
+5. Jayedi A, Soltani S, Emadi A, Najafi A, Zargar MS. Efficacy of lifestyle weight loss interventions on regression to normoglycemia and progression to type 2 diabetes in individuals with prediabetes: a systematic review and pairwise and dose-response meta-analyses. Am J Clin Nutr. 2024;120(5):1043-1052. doi: [10.1016/j.ajcnut.2024.08.031](https://doi.org/10.1016/j.ajcnut.2024.08.031). PMID: [39222689](https://pubmed.ncbi.nlm.nih.gov/39222689/).
+6. Madsen KS, Chi Y, Metzendorf MI, Richter B, Hemmingsen B. Metformin for prevention or delay of type 2 diabetes mellitus and its associated complications in persons at increased risk for the development of type 2 diabetes mellitus. Cochrane Database Syst Rev. 2019;12(12):CD008558. doi: [10.1002/14651858.CD008558.pub2](https://doi.org/10.1002/14651858.CD008558.pub2). PMID: [31794067](https://pubmed.ncbi.nlm.nih.gov/31794067/).
+7. Jastreboff AM, le Roux CW, Stefanski A, Aronne LJ, Halpern B, Wharton S, et al. Tirzepatide for Obesity Treatment and Diabetes Prevention. N Engl J Med. 2025;392(10):958-971. doi: [10.1056/NEJMoa2410819](https://doi.org/10.1056/NEJMoa2410819). PMID: [39536238](https://pubmed.ncbi.nlm.nih.gov/39536238/).
+8. Pittas AG, Kawahara T, Jorde R, Dawson-Hughes B, Vickery EM, Angellotti E, et al. Vitamin D and Risk for Type 2 Diabetes in People With Prediabetes : A Systematic Review and Meta-analysis of Individual Participant Data From 3 Randomized Clinical Trials. Ann Intern Med. 2023;176(3):355-363. doi: [10.7326/M22-3018](https://doi.org/10.7326/M22-3018). PMID: [36745886](https://pubmed.ncbi.nlm.nih.gov/36745886/).
+9. Knowler WC, Doherty L, Edelstein SL, Bennett PH, Dabelea D, Hoskin M, et al. Long-term effects and effect heterogeneity of lifestyle and metformin interventions on type 2 diabetes incidence over 21 years in the US Diabetes Prevention Program randomised clinical trial. Lancet Diabetes Endocrinol. 2025;13(6):469-481. doi: [10.1016/S2213-8587(25)00022-1](https://doi.org/10.1016/S2213-8587%2825%2900022-1). PMID: [40311647](https://pubmed.ncbi.nlm.nih.gov/40311647/).
+10. Goldberg RB, Orchard TJ, Crandall JP, Boyko EJ, Budoff M, Dabelea D, et al. Effects of Long-term Metformin and Lifestyle Interventions on Cardiovascular Events in the Diabetes Prevention Program and Its Outcome Study. Circulation. 2022;145(22):1632-1641. doi: [10.1161/CIRCULATIONAHA.121.056756](https://doi.org/10.1161/CIRCULATIONAHA.121.056756). PMID: [35603600](https://pubmed.ncbi.nlm.nih.gov/35603600/).
+11. Sandforth A, Arreola EV, Hanson RL, Wewer Albrechtsen NJ, Holst JJ, Ahrends R, et al. Prevention of type 2 diabetes through prediabetes remission without weight loss. Nat Med. 2025;31(10):3330-3340. doi: [10.1038/s41591-025-03944-9](https://doi.org/10.1038/s41591-025-03944-9). PMID: [41023486](https://pubmed.ncbi.nlm.nih.gov/41023486/).
+12. Montes YD, Anillo Arrieta LA, De La Hoz JJE, Acosta-Vergara T, Acosta-Reyes J, Flórez Lozano KC, et al. Effectiveness of a community intervention program on healthy lifestyles (PREDICOL) among adults with prediabetes in two Latin American cities: A quasi-experimental study. Prim Care Diabetes. 2025;19(3):277-287. doi: [10.1016/j.pcd.2025.03.010](https://doi.org/10.1016/j.pcd.2025.03.010). PMID: [40158901](https://pubmed.ncbi.nlm.nih.gov/40158901/).
+13. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Metformina Cinfa 850 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en marzo de 2025 [citado 30 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/68167/FT_68167.html)
