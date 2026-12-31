@@ -1,166 +1,175 @@
-El diclofenaco es un antiinflamatorio no esteroideo (AINE) que sirve para aliviar el dolor y la inflamación de golpes, torceduras, contracturas, artrosis, artritis, gota y cólico menstrual. En Colombia se vende en gel (que muchos llaman «crema»), en pastillas e inyectable. El gel pasa poco a la sangre; las pastillas tienen los riesgos digestivos y cardiovasculares de los antiinflamatorios.
+El diclofenaco es un antiinflamatorio que alivia el dolor y la hinchazón. El gel, que muchos llaman «crema», sirve para golpes, torceduras y dolores leves de una zona [1]. Las pastillas se usan en artritis, artrosis, gota y cólico menstrual [2]. El gel pasa poco a la sangre. Las pastillas tienen más riesgos para el corazón, el estómago y el riñón.
 
 > **En resumen**
-> - El gel sirve para dolores leves y localizados: rodilla, tobillo, cuello, espalda baja.
-> - Las pastillas que se venden en Colombia son de diclofenaco sódico, de liberación retardada: se tragan enteras.
-> - Para el dolor de muela no es la mejor opción y no reemplaza al odontólogo.
-> - No lo uses si se sospecha dengue, ni con úlcera, enfermedad del corazón o del riñón sin consultar.
+> - Para un dolor leve y localizado, el gel suele ser la opción con menos riesgos.
+> - Las pastillas se tragan enteras, sin partirlas ni masticarlas [2].
+> - No tomes pastillas si has tenido infarto, angina, derrame cerebral, insuficiencia cardiaca o una úlcera activa [2].
+> - Con fiebre y sospecha de dengue, no uses antiinflamatorios [3].
+> - Para el dolor de muela no reemplaza al odontólogo.
+
+## ¿Qué es el diclofenaco?
+
+Es un antiinflamatorio no esteroideo (AINE), de la familia del [ibuprofeno](/articulos/ibuprofeno-para-que-sirve) y el [naproxeno](/articulos/naproxeno-para-que-sirve). Frena las prostaglandinas, las sustancias que causan dolor, calor e hinchazón. Esas mismas sustancias protegen el estómago y ayudan al riñón. De ahí vienen sus efectos adversos.
 
 ## ¿Para qué sirve el diclofenaco?
 
-Depende de la presentación. Las fichas técnicas autorizadas por la AEMPS (Agencia Española de Medicamentos y Productos Sanitarios) le dan indicaciones distintas al gel y a las pastillas:
-
-| Presentación | Indicaciones según su ficha técnica |
+| Presentación | Para qué se usa, según su ficha técnica |
 | --- | --- |
-| Gel al 1 % | Alivio local del dolor y la inflamación leves y ocasionales por pequeñas contusiones, golpes, distensiones, tortícolis u otras contracturas, lumbalgias y esguinces leves |
-| Pastillas de 50 mg | Artritis reumatoide, espondilitis anquilosante y artrosis; reumatismo extraarticular (tendinitis, bursitis); ataque agudo de gota; dismenorrea primaria (cólico menstrual); inflamación e hinchazón después de un golpe o lesión |
+| Gel al 1 % | Dolor leve y ocasional por golpes, torceduras leves, tortícolis, contracturas y espalda baja [1] |
+| Pastillas de 50 mg | Artritis reumatoide, espondilitis, artrosis, tendinitis o bursitis, ataque de gota, cólico menstrual e hinchazón después de un golpe [2] |
 
-Lo que no aparece en ninguna de las dos listas: el dolor de cabeza, la fiebre de la gripa y el dolor de muela. Para esos casos hay opciones más adecuadas, como se explica más abajo.
+La gripa, el dolor de cabeza y el dolor de muela no están en esas listas.
 
-Funciona porque bloquea la producción de prostaglandinas, las sustancias que el cuerpo libera en una lesión y que causan dolor, hinchazón y calor.
+## Diclofenaco crema o gel: para qué sirve y cómo se usa
 
-## ¿Para qué sirve el diclofenaco en crema o gel?
+Sirve cuando el dolor está en una zona pequeña y cercana a la piel. En la [artrosis de rodilla](/articulos/artrosis-sintomas-y-tratamiento) también puede ayudar, aunque solo a una parte de las personas [4].
 
-En las droguerías de Colombia la gente pide «diclofenaco crema», pero lo que está registrado es gel. En el CUM (Código Único de Medicamentos) del INVIMA (Instituto Nacional de Vigilancia de Medicamentos y Alimentos) figuran 19 registros vigentes de diclofenaco de uso tópico, consultados el 6 de diciembre de 2026: 17 en gel y 1 en aerosol, ninguno en crema. La confusión tiene una razón: la ficha técnica describe el gel como «de apariencia cremosa».
+Según la ficha del gel al 1 % [1]:
 
-Sirve para el dolor leve de una zona pequeña y superficial: un golpe en el brazo, un tobillo torcido, un tirón en el cuello, la espalda baja después de cargar algo pesado. En la artrosis de rodilla o de manos, el médico también puede indicarlo.
+1. Aplica una capa sobre la zona, 3 o 4 veces al día, con un masaje suave.
+2. Usa entre 2 y 4 gramos: del tamaño de una cereza al de una nuez.
+3. Lávate las manos al terminar, salvo que sean la zona tratada.
+4. Deja secar antes de bañarte.
+5. Si a los 7 días sigue o empeora, consulta.
 
-### ¿Para qué sirve el diclofenaco gel al 1 %?
+No lo pongas en heridas, quemaduras, piel con eccema, ojos ni boca. No cubras la zona con un vendaje cerrado ni la expongas al sol [1]. Tampoco uses otra crema en el mismo sitio.
 
-El gel al 1 % contiene 1,16 g de diclofenaco dietilamina por cada 100 g, que equivalen a 1 g de diclofenaco sódico. Es la concentración más común en Colombia. También existe una presentación al 2,32 %, llamada «forte», con el doble de principio activo.
+El gel «forte» al 2,32 % tiene el doble de medicamento. Sigue las instrucciones de su caja y no las del gel al 1 %.
 
-Cómo se usa, según la ficha técnica del gel al 1 %:
+## Pastillas de diclofenaco: cómo se toman
 
-1. Se aplica sobre la zona adolorida 3 o 4 veces al día, con un masaje suave.
-2. La cantidad depende del tamaño de la zona: de 2 a 4 gramos, más o menos el tamaño de una cereza o de una nuez.
-3. Se lavan las manos después, salvo que las manos sean la zona tratada.
-4. Si a los 7 días el dolor sigue o empeora, hay que consultar.
+- **La menor dosis, el menor tiempo.** Así se reducen los riesgos [2].
+- **Enteras, con líquido y de preferencia antes de comer** [2]. Si te caen mal, pregunta si puedes tomarlas con comida.
+- **Nunca con otro antiinflamatorio**, ni de los que vienen en antigripales [2].
+- **Máximo diario:** la ficha recomienda no pasar de 100 a 150 mg en adultos. En el cólico menstrual, el médico puede indicar otra dosis [2]. Con riesgo cardiovascular, si se usa más de 4 semanas, no debe pasar de 100 mg [2].
 
-No se aplica sobre heridas, raspones, piel irritada ni cerca de los ojos o la boca, ni en zonas extensas del cuerpo. Tampoco se cubre con vendajes apretados. Lo más frecuente es irritación en la piel: enrojecimiento, picazón o un pequeño brote. Rara vez produce reacción al sol en la zona tratada.
+El recubrimiento evita que se deshagan en el estómago, pero no elimina el riesgo de úlcera.
 
-## ¿Para qué sirven las pastillas de diclofenaco?
+## Cuánto tarda en hacer efecto
 
-Las pastillas se usan cuando el dolor es más extenso o profundo, o cuando la inflamación viene de una enfermedad como la artritis o la gota. Su ficha técnica pide usar la dosis eficaz más baja durante el menor tiempo posible.
-
-En el CUM, las pastillas de diclofenaco vigentes en Colombia son de **diclofenaco sódico**, casi todas de 50 mg con recubrimiento entérico o de liberación retardada, y de 75 o 100 mg de liberación prolongada. Ese recubrimiento las protege del ácido del estómago, por eso:
-
-- **Se tragan enteras con líquido.** No se parten, no se mastican y no se trituran.
-- **Tardan más en empezar a actuar** que una pastilla de liberación inmediata, porque se disuelven en el intestino.
-- **No protegen del todo el estómago:** el riesgo de úlcera viene de cómo actúa el medicamento en todo el cuerpo, no solo del contacto con el estómago.
-
-El diclofenaco inyectable es la presentación con más registros vigentes en Colombia. Tiene los mismos riesgos que las pastillas y, además, el riesgo de reacciones alérgicas y lesiones donde se aplica. Solo debe aplicarse por indicación médica.
+La pastilla de 50 mg llega a su punto más alto en la sangre a las 2 horas, en promedio [2]. Con comida puede tardar más. Si necesitas alivio rápido, no repitas la dosis: pregunta por otra opción.
 
 ## ¿El diclofenaco sirve para el dolor de muela?
 
-Calma algo el dolor, pero no es la mejor opción y no trata la causa. La ficha técnica de las pastillas de 50 mg no incluye el dolor dental entre sus indicaciones.
+Puede calmar un poco, pero no trata la causa. El dolor de muela suele venir de una caries, una infección o la irritación del diente [5].
 
-La evidencia más útil es una revisión Cochrane de 2015 sobre diclofenaco en dolor agudo después de una cirugía, con 18 estudios y 3.714 participantes. Encontró que el **diclofenaco potásico** alivia bien el dolor: con 50 mg, por cada 2 personas tratadas, una más que con placebo logró aliviar al menos la mitad del dolor. El **diclofenaco sódico**, en cambio, tuvo un efecto mucho menor, y los autores concluyeron que tiene eficacia limitada y probablemente no debería usarse en el dolor agudo.
+Además, importa el tipo de diclofenaco. Una revisión Cochrane encontró buen alivio del dolor agudo con el **potásico**. Con el **sódico** la eficacia fue limitada [6]. Casi todas las tabletas y cápsulas registradas hoy en Colombia son de diclofenaco sódico [7].
 
-Eso importa en Colombia, porque las pastillas que se consiguen son de diclofenaco sódico. El gel tampoco sirve para la muela: es solo para la piel y no se aplica dentro de la boca.
-
-Lo que sí hay que hacer con un dolor de muela:
-
-- **Ir al odontólogo.** Casi siempre hay una caries profunda, un nervio inflamado o una infección que un analgésico no resuelve.
-- **Consultar el mismo día** si hay hinchazón de la cara o la encía, fiebre, pus o dificultad para abrir la boca o tragar: puede ser un absceso.
-- **Pedir orientación al farmacéutico** sobre un analgésico mientras llega la cita, según tus enfermedades y los medicamentos que tomas.
-
-## Contraindicaciones: quién no debe tomarlo
-
-La ficha técnica de las pastillas lo contraindica en estos casos:
-
-- Asma, urticaria, rinitis o hinchazón que alguna vez aparecieron con aspirina u otro antiinflamatorio.
-- Úlcera, sangrado o perforación del estómago activos, o dos o más episodios previos con antiinflamatorios.
-- Enfermedad de Crohn o colitis ulcerosa activas.
-- Insuficiencia hepática o renal grave y trastornos de la coagulación.
-- Insuficiencia cardiaca establecida, enfermedad coronaria (infarto, angina), enfermedad arterial periférica o accidente cerebrovascular.
-- Tercer trimestre del embarazo.
-
-Además, en Colombia hay que sumar una regla práctica: ante fiebre con sospecha de [dengue](/articulos/dengue-sintomas-de-alarma), no se toman antiinflamatorios como el diclofenaco, por el riesgo de sangrado. Para la fiebre se usa acetaminofén con indicación.
-
-El gel también está contraindicado en quien tuvo asma o alergia con antiinflamatorios, en el tercer trimestre del embarazo y en menores de 14 años.
+El gel no se aplica dentro de la boca [1]. Pide cita con el odontólogo. **Consulta el mismo día** si hay fiebre, hinchazón de la cara, pus o dolor al abrir la boca. Si te cuesta tragar o respirar, ve a urgencias.
 
 ## Efectos secundarios
 
-**Pastillas.** Según la ficha técnica, son frecuentes (hasta 1 de cada 10 personas) el dolor de cabeza, el mareo, el vértigo, las náuseas, el vómito, la diarrea, la indigestión, el dolor abdominal, los gases, la falta de apetito, la erupción en la piel y la elevación de las enzimas del hígado.
+**Pastillas.** Son frecuentes las náuseas, el vómito, la diarrea, el dolor abdominal, los gases, el dolor de cabeza, el mareo, el brote y las enzimas del hígado altas [2].
 
-Los efectos graves son poco comunes, pero importan: úlcera y sangrado digestivo (que puede ocurrir en cualquier momento del tratamiento), infarto o accidente cerebrovascular con dosis altas y uso prolongado, daño del riñón o del hígado y reacciones graves de la piel, sobre todo en el primer mes.
+Los graves son menos comunes: úlcera o sangrado digestivo, que puede aparecer sin aviso, infarto, derrame cerebral, daño del riñón o del hígado, y reacciones graves de la piel, casi siempre en el primer mes [2].
 
-**Gel.** Los efectos casi siempre son locales y pasajeros: enrojecimiento, picazón o dermatitis en la zona.
+**Gel.** Puede irritar la piel o causar brote. Si se usa en zonas grandes o por mucho tiempo, puede dar los mismos efectos de las pastillas [1].
 
-Suspende el diclofenaco y consulta de inmediato si aparecen heces negras, vómito con sangre, dolor en el pecho, falta de aire, hinchazón de la cara o ampollas en la piel.
+## Interacciones
 
-## Interacciones con otros medicamentos
+Estas son de las pastillas y las inyecciones. Con el gel son poco probables [1].
 
-| Medicamento | Qué pasa | Qué hacer |
+| Medicamento | Qué puede pasar | Qué hacer |
 | --- | --- | --- |
-| Warfarina, otros anticoagulantes y antiagregantes | Más riesgo de sangrado | Consultar antes de tomarlo |
-| Antidepresivos como sertralina o fluoxetina | Más riesgo de sangrado digestivo | Consultar antes de tomarlo |
-| Medicamentos para la presión ([losartán](/articulos/losartan-para-que-sirve), [enalapril](/articulos/enalapril-para-que-sirve), diuréticos) | Menos efecto sobre la presión y más riesgo para el riñón | Controlar presión y función renal |
-| Otro antiinflamatorio o corticoides | Más daño al estómago | No combinar dos antiinflamatorios |
-| Litio, metotrexato, ciclosporina | Aumenta su toxicidad | Solo con control médico |
+| [Warfarina](/articulos/warfarina-dieta-e-inr), otros anticoagulantes, aspirina | Más sangrado [2] | No combinar sin indicación médica |
+| [Sertralina](/articulos/sertralina-para-que-sirve), fluoxetina | Más sangrado digestivo [2] | Consultar antes |
+| Corticoides u otro antiinflamatorio | Más daño digestivo [2] | Evitar |
+| [Losartán](/articulos/losartan-para-que-sirve), [enalapril](/articulos/enalapril-para-que-sirve), diuréticos | Baja menos la presión y sufre más el riñón [2] | Controlar presión y creatinina |
+| Litio, digoxina, metotrexato | Suben en la sangre [2] | Solo con control médico |
+| Ciclosporina, tacrolimus | Más riesgo de potasio alto; con ciclosporina, más daño del riñón [2] | Solo con control médico |
+| Alcohol | Puede aumentar su toxicidad [2] | Evitar |
 
-Un error frecuente es tomar diclofenaco junto con un antigripal que ya trae otro antiinflamatorio. Revisa la caja o pregunta en la droguería.
+## Quién no debe tomar las pastillas
 
-## Embarazo y lactancia
+Están contraindicadas si tienes [2]:
 
-- **Primer y segundo trimestre:** solo si es estrictamente necesario y con indicación médica. Desde la semana 20, las pastillas pueden disminuir el líquido amniótico por su efecto sobre el riñón del bebé.
-- **Tercer trimestre:** contraindicado, tanto en pastillas como en gel.
-- **Lactancia:** la ficha técnica de las pastillas indica no usarlo durante la lactancia.
+- Asma, ronchas o rinitis causadas por la aspirina u otro antiinflamatorio.
+- Úlcera o sangrado digestivo activo, o dos o más episodios con antiinflamatorios.
+- Enfermedad de Crohn o colitis ulcerosa activas.
+- Insuficiencia grave del hígado o del riñón, o problemas de coagulación.
+- Insuficiencia cardiaca, infarto, angina, mala circulación en las piernas por arterias tapadas o derrame cerebral.
+- Tercer trimestre del embarazo.
 
-## Lo que pregunto antes de entregar diclofenaco
+El gel tampoco se usa si la aspirina u otro antiinflamatorio te dio asma o alergia, en el tercer trimestre ni en menores de 14 años [1].
 
-Como química farmacéutica, estas son las preguntas que hago en la droguería, y te sirven para decidir si es para ti:
+**Dengue.** La OMS indica no tomar antiinflamatorios, porque pueden aumentar el riesgo de sangrado. Para el dolor se usa [acetaminofén](/articulos/acetaminofen-para-que-sirve) [3]. Conoce las [señales de alarma del dengue](/articulos/dengue-sintomas-de-alarma).
 
-1. **¿El dolor está en un solo lugar y es superficial?** Si la respuesta es sí, empiezo por el gel.
-2. **¿Tiene fiebre?** Si puede ser dengue, nada de antiinflamatorios.
-3. **¿Sufre del corazón, del riñón, de úlcera o tiene la presión alta?** Con cualquiera de esas, las pastillas se consultan con el médico.
-4. **¿Qué más está tomando?** Anticoagulantes, antidepresivos, medicamentos para la presión y antigripales cambian la recomendación.
+## Embarazo, lactancia y niños
+
+- **Primeros dos trimestres:** solo si es estrictamente necesario [2]. Desde la semana 20 puede reducir el líquido que rodea al bebé, y la FDA recomienda evitar los antiinflamatorios [8].
+- **Tercer trimestre:** contraindicado, también en gel [1,2].
+- **Si buscas embarazo:** puede dificultarlo mientras lo tomas [2].
+- **Lactancia:** la ficha indica no tomar las pastillas [2]. El gel solo con indicación médica [1].
+- **Niños:** la pastilla de 50 mg no se recomienda en menores de 14 años [2]. Hay gotas pediátricas, que solo se usan con fórmula.
+
+## Diclofenaco en Colombia
+
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 82 registros vigentes con diclofenaco [7]:
+
+- 31 para la piel: 28 geles, 2 soluciones y 1 aerosol. Ninguno figura como crema.
+- 20 inyectables.
+- 27 en tabletas o cápsulas, casi todas de 50 o 100 mg. Algunas traen también tramadol, un opioide.
+- 2 en gotas orales y 2 en gotas para los ojos.
+
+Lee los componentes de la caja. Si dice tramadol, puede dar sueño y dependencia.
+
+## Qué dice la evidencia
+
+- **Golpes y torceduras:** los antiinflamatorios en gel dieron buen alivio, probablemente parecido al de las pastillas y con pocos efectos adversos. El diclofenaco en gel estuvo entre los mejores [9].
+- **Corazón:** en ensayos con dosis altas, el diclofenaco causó unos 3 eventos vasculares graves más por cada 1.000 personas en un año [10].
+- **Pocos días también cuentan:** en un estudio danés con más de un millón de personas que lo empezaron, los eventos cardiovasculares a 30 días fueron un 20 % más frecuentes que con ibuprofeno o acetaminofén [11].
 
 ## Cuándo consultar
 
-- Si el dolor no mejora en 7 días con el gel, o en pocos días con las pastillas.
-- Si el golpe deja la zona deformada, no puedes apoyar o mover la articulación, o hay mucha hinchazón.
-- Si tienes un dolor de muela, aunque se calme.
-- Si aparece cualquier signo de sangrado digestivo, dolor en el pecho o alergia.
+**De inmediato, línea 123:** dolor en el pecho, falta de aire, debilidad de un lado, dificultad para hablar, vómito con sangre, heces negras, hinchazón de la cara o ampollas en la piel.
+
+**Pronto:** orinas menos, se te hinchan las piernas, la piel se pone amarilla, no puedes apoyar o mover la articulación, o el dolor no mejora en 7 días.
 
 ## Para profesionales
 
-La [monografía de diclofenaco](/vademecum/diclofenaco) del vademécum de Edvanta reúne farmacocinética, interacciones y la evidencia cardiovascular de los metaanálisis CNT y del programa MEDAL, dentro del grupo de [medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion). El [curso de Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) incluye la clase sobre AINE y paracetamol en el manejo del dolor.
+La [monografía de diclofenaco](/vademecum/diclofenaco) reúne farmacocinética, interacciones y evidencia cardiovascular, dentro del grupo de [medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion).
 
 ## Preguntas frecuentes
 
-### ¿Para qué sirve el diclofenaco en crema?
-
-Sirve para aliviar el dolor y la inflamación leves de golpes, torceduras, tortícolis, contracturas y dolor de espalda baja. En Colombia no hay registros vigentes de diclofenaco en crema: lo que se vende es gel, que tiene apariencia cremosa. Se aplica 3 o 4 veces al día sobre piel sana y, si en 7 días no mejoras, hay que consultar.
-
 ### ¿Diclofenaco o ibuprofeno?
 
-Los dos alivian el dolor y la inflamación. En pastillas, el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve) en dosis bajas tiene menos riesgo cardiovascular que el diclofenaco, según el metaanálisis CNT publicado en The Lancet en 2013. Para un dolor localizado, el gel de diclofenaco es una opción con pocos riesgos, porque pasa poco a la sangre.
+Los dos alivian el dolor. En el estudio danés, el diclofenaco tuvo más eventos del corazón y más sangrado digestivo que el ibuprofeno [11]. Eso no hace inofensivo al ibuprofeno. Para un dolor leve de una zona, pregunta primero por el gel.
 
-### ¿Cuántos días se puede usar el diclofenaco?
+### ¿Cuántos días se puede usar?
 
-El gel, según su ficha técnica, se reevalúa si a los 7 días el dolor sigue o empeora. Las pastillas, sin indicación médica, solo unos pocos días y con la dosis más baja que funcione. El uso continuo durante semanas aumenta el riesgo de úlcera, de daño renal y de problemas del corazón, así que necesita control médico.
+El gel se revisa a los 7 días [1]. Las pastillas, sin control médico, solo pocos días. Si las necesitas por semanas, el médico debe vigilar presión, riñón, hígado y estómago.
 
-### ¿Se pueden partir las pastillas de diclofenaco?
+### ¿Se pueden partir las pastillas?
 
-No. Las pastillas de diclofenaco sódico que se venden en Colombia tienen recubrimiento entérico o son de liberación retardada o prolongada. Partirlas, masticarlas o triturarlas daña ese recubrimiento, cambia cómo se libera el medicamento y aumenta la irritación del estómago. Si te cuesta tragar pastillas, pregunta por otra presentación.
+No. Tienen recubrimiento o liberación lenta, y la ficha indica no dividirlas ni masticarlas [2].
 
-### ¿El diclofenaco sirve para el dolor de muela?
+### ¿Sirve para la gota?
 
-Puede calmar algo el dolor, pero no está indicado para eso en su ficha técnica, y la revisión Cochrane de 2015 encontró que el diclofenaco sódico, que es el de las pastillas en Colombia, tiene poca eficacia en el dolor agudo. Además, el dolor de muela casi siempre necesita tratamiento del odontólogo.
+Sí, las pastillas están indicadas en el ataque agudo [2], si no tienes contraindicaciones. No bajan el ácido úrico. Lee [Gota: síntomas y tratamiento](/articulos/gota-sintomas-y-tratamiento).
 
-### ¿El diclofenaco se puede usar en el embarazo?
+### ¿Puedo usar gel y pastillas a la vez?
 
-En el tercer trimestre está contraindicado, también en gel. En el primero y el segundo solo se usa si es estrictamente necesario y con indicación médica, porque desde la semana 20 puede disminuir el líquido amniótico. Si estás embarazada y tienes dolor, consulta antes de usar cualquier antiinflamatorio.
+No por tu cuenta. Es el mismo medicamento y se suman las dosis.
 
-## Fuentes
+## Artículos relacionados
 
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Diclofenaco Normon 50 mg comprimidos gastrorresistentes EFG (revisión del texto: agosto de 2025) [Internet]. Madrid: AEMPS; [citado 6 dic 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/62439/FT_62439.html
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Voltadol 11,6 mg/g gel (revisión del texto: agosto de 2024) [Internet]. Madrid: AEMPS; [citado 6 dic 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/71620/FT_71620.html
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes, ATC M01AB05 y M02AA15 [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 6 dic 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Derry S, Wiffen PJ, Moore RA. Single dose oral diclofenac for acute postoperative pain in adults. Cochrane Database Syst Rev. 2015;2015(7):CD004768. doi: [10.1002/14651858.CD004768.pub3](https://doi.org/10.1002/14651858.CD004768.pub3). PMID: [26151766](https://pubmed.ncbi.nlm.nih.gov/26151766/).
-- Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
-- MedlinePlus en español. [Diclofenaco tópico](https://medlineplus.gov/spanish/druginfo/meds/a611002-es.html). Biblioteca Nacional de Medicina de EE. UU.
+- [Meloxicam: para qué sirve](/articulos/meloxicam-para-que-sirve)
+- [Celecoxib: para qué sirve](/articulos/celecoxib-para-que-sirve)
+- [Dolor de rodilla: causas y cuidados](/articulos/dolor-de-rodilla-causas-y-cuidados)
+
+## Referencias
+
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Voltadol 11,6 mg/g gel (diclofenaco dietilamina) [Internet]. Madrid: AEMPS; actualizada en agosto de 2024 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/71620/FT_71620.html)
+2. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Diclofenaco Normon 50 mg comprimidos gastrorresistentes [Internet]. Madrid: AEMPS; actualizada en agosto de 2025 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/62439/FT_62439.html)
+3. Organización Mundial de la Salud. Dengue y dengue grave [Internet]. Ginebra: OMS; [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/dengue-and-severe-dengue)
+4. Derry S, Conaghan P, Da Silva JA, Wiffen PJ, Moore RA. Topical NSAIDs for chronic musculoskeletal pain in adults. Cochrane Database Syst Rev. 2016;4(4):CD007400. doi: [10.1002/14651858.CD007400.pub3](https://doi.org/10.1002/14651858.CD007400.pub3). PMID: [27103611](https://pubmed.ncbi.nlm.nih.gov/27103611/).
+5. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Dolor de muela; [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/ency/article/003067.htm)
+6. Derry S, Wiffen PJ, Moore RA. Single dose oral diclofenac for acute postoperative pain in adults. Cochrane Database Syst Rev. 2015;2015(7):CD004768. doi: [10.1002/14651858.CD004768.pub3](https://doi.org/10.1002/14651858.CD004768.pub3). PMID: [26151766](https://pubmed.ncbi.nlm.nih.gov/26151766/).
+7. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+8. U.S. Food and Drug Administration. FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later because they can result in low amniotic fluid [Internet]. Silver Spring (MD): FDA; 2020 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic)
+9. Derry S, Moore RA, Gaskell H, McIntyre M, Wiffen PJ. Topical NSAIDs for acute musculoskeletal pain in adults. Cochrane Database Syst Rev. 2015;2015(6):CD007402. doi: [10.1002/14651858.CD007402.pub3](https://doi.org/10.1002/14651858.CD007402.pub3). PMID: [26068955](https://pubmed.ncbi.nlm.nih.gov/26068955/).
+10. Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+11. Schmidt M, Sørensen HT, Pedersen L. Diclofenac use and cardiovascular risks: series of nationwide cohort studies. BMJ. 2018;362:k3426. doi: [10.1136/bmj.k3426](https://doi.org/10.1136/bmj.k3426). PMID: [30181258](https://pubmed.ncbi.nlm.nih.gov/30181258/).
 
 ## Sobre este artículo
 

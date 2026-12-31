@@ -1,170 +1,165 @@
-El celecoxib es un antiinflamatorio del grupo de los coxibs que sirve para aliviar el dolor y la inflamación de la artrosis, la artritis reumatoide y la espondilitis anquilosante en adultos. Irrita menos el estómago que otros antiinflamatorios, pero no se usa si tienes alergia a las sulfas o enfermedad del corazón establecida. En Colombia se conoce como Celebrex, entre otras marcas.
+El celecoxib es un antiinflamatorio que alivia el dolor y la hinchazón de la artrosis, la artritis reumatoide y la espondilitis anquilosante en adultos [1]. Daña menos el estómago que otros antiinflamatorios [2], pero no es inofensivo. Está contraindicado si has tenido un infarto, un derrame cerebral o alergia a las sulfas [1].
 
 > **En resumen**
-> - Sirve para el dolor y la inflamación de la artrosis y de algunas artritis.
-> - La dosis máxima es de 400 mg al día.
-> - No lo tomes si eres alérgico a las sulfas (sulfamidas).
-> - No se usa con angina, infarto previo o insuficiencia cardiaca.
-> - Interactúa con el fluconazol, la warfarina y algunos antidepresivos.
+> - La dosis máxima es de 400 mg al día, y siempre se busca la menor que funcione [1].
+> - No lo combines con ibuprofeno, naproxeno, diclofenaco ni otro antiinflamatorio [1].
+> - Si alguna vez una sulfa te causó alergia, dilo antes de tomarlo.
+> - Puede subir la presión y dañar el riñón [1].
+> - No reemplaza la aspirina que te formularon para el corazón [1].
 
 ## ¿Qué es el celecoxib?
 
-El celecoxib es un inhibidor selectivo de la COX-2 indicado en adultos para el alivio sintomático de la artrosis, la artritis reumatoide y la espondilitis anquilosante. En el ensayo PRECISION, a dosis moderadas, no fue inferior al ibuprofeno ni al naproxeno en seguridad cardiovascular y produjo menos eventos digestivos. Está contraindicado en la alergia a sulfamidas, la cardiopatía isquémica y la insuficiencia cardiaca, y tiene interacciones por CYP2C9 y CYP2D6. La atención farmacéutica se centra en la selección del paciente, la dosis más baja y la revisión de interacciones.
+Es un antiinflamatorio no esteroideo (AINE) del grupo de los coxibs. Frena sobre todo la COX-2, una enzima que participa en el dolor y la inflamación, y casi no toca la COX-1, que protege el estómago.
+
+No es un antibiótico ni un corticoide. Alivia los síntomas, pero no cura la artrosis ni detiene la artritis.
 
 ## ¿Para qué sirve el celecoxib?
 
-Según su ficha técnica, está indicado en adultos para el alivio de los síntomas de:
+En adultos, está indicado para aliviar los síntomas de [1]:
 
-- Artrosis.
+- [Artrosis](/articulos/artrosis-sintomas-y-tratamiento).
 - Artritis reumatoide.
 - Espondilitis anquilosante.
 
-## Cómo funciona
-
-Inhibe de forma selectiva la COX-2 en el intervalo de 200 a 400 mg al día; en voluntarios sanos no se observó inhibición significativa de la COX-1 a esas dosis.
-
-La selectividad reduce las complicaciones digestivas frente a los AINE clásicos, pero la ficha técnica advierte un aumento de eventos cardiovasculares graves, sobre todo infarto, por lo que se usa la dosis eficaz más baja durante el menor tiempo.
-
-## Cuánto tarda en hacer efecto
-
-| Parámetro | Valor |
-| --- | --- |
-| Absorción | Aumenta cerca de un 20 % con comidas ricas en grasas  |
-| Concentración máxima | 2 a 3 horas; unas 4 horas con alimentos  |
-| Unión a proteínas | 97 %  |
-| Metabolismo | Principalmente por CYP2C9  |
-| Semivida | 8 a 12 horas  |
-| Eliminación | Por metabolismo; menos del 1 % inalterado en orina  |
+No está indicado en niños [1]. Tampoco lo uses para el dolor o la fiebre si se sospecha [dengue](/articulos/dengue-sintomas-de-alarma): los antiinflamatorios pueden favorecer un sangrado [3].
 
 ## Cómo se toma
 
-La dosis la define tu médico. Como referencia, la ficha técnica indica 200 mg al día, en una o dos tomas, que pueden subir hasta 200 mg dos veces al día; el máximo es de 400 mg al día. Si a las 2 semanas no hay más beneficio, el médico debe considerar otra opción.
+La dosis la define el médico. Como referencia, la ficha técnica indica 200 mg al día en una o dos tomas. Puede subir hasta 400 mg al día, que es el máximo [1].
 
-- En personas mayores se empieza con 200 mg al día.
-- En enfermedad moderada del hígado se empieza con la mitad de la dosis.
+- Se toma con o sin comida [1].
+- Si no puedes tragar la cápsula, ábrela sobre una cucharadita de puré de manzana, yogur, arroz blanco o banano aplastado, y tómala enseguida con un vaso de agua [1].
+- Úsalo los días que diga la fórmula, no «por si acaso».
+- Si a las dos semanas no te ayuda, vuelve a consulta: puede convenir otra opción [1].
+- Mide tu presión al empezar y durante el tratamiento [1].
+
+Con una enfermedad moderada del hígado, o si tomas fluconazol, se empieza con la mitad de la dosis [1].
+
+## Cuánto tarda en hacer efecto
+
+El alivio puede notarse desde los primeros días. En la artrosis y la artritis se valora el beneficio a las dos semanas [1]. Si no mejoras, tomar más no lo soluciona y sí aumenta el riesgo.
 
 ## Efectos secundarios
 
-Los frecuentes son indigestión, dolor abdominal, diarrea, náuseas, mareo, dolor de cabeza, insomnio, hinchazón de las piernas, presión alta y erupción en la piel.
+**Frecuentes** [1]: indigestión, dolor abdominal, diarrea, náuseas, gases, mareo, dolor de cabeza, insomnio, brote en la piel, hinchazón de las piernas y aumento de la presión.
 
-Busca atención de inmediato si tienes dolor de pecho, falta de aire, heces negras, vómito con sangre, piel amarilla, fiebre con ampollas o manchas en la piel.
+**Graves, menos frecuentes** [1]:
 
-Frecuentes: infecciones respiratorias altas, sinusitis, faringitis, infección urinaria, insomnio, mareo, cefalea, hipertensión, dispepsia, dolor abdominal, diarrea, náuseas, erupción, edema periférico y retención de líquidos.
+- Infarto, derrame cerebral o insuficiencia cardiaca.
+- Úlcera, sangrado o perforación del estómago o del intestino.
+- Daño del riñón o del hígado.
+- Reacciones graves de la piel. Casi siempre aparecen en el primer mes.
 
-- La ficha técnica incluye el infarto de miocardio entre las reacciones frecuentes de los ensayos.
-- Graves: hemorragia y perforación digestiva, hepatitis e insuficiencia hepática, insuficiencia renal aguda, insuficiencia cardiaca, anafilaxia, síndrome de Stevens-Johnson, necrólisis epidérmica tóxica y DRESS.
+**No tomes más y busca atención** si te sale un brote, llagas en la boca o hinchazón de la cara.
 
-## Interacciones
+## Celecoxib y alergia a las sulfas
 
-| Medicamento | Qué puede pasar |
-|---|---|
-| Warfarina | Sangrados graves  |
-| Fluconazol | Sube mucho el celecoxib en la sangre  |
-| Metoprolol, algunos antidepresivos y el dextrometorfano | El celecoxib sube sus niveles  |
-| Medicamentos para la presión ([losartán](/articulos/losartan-para-que-sirve), [enalapril](/articulos/enalapril-para-que-sirve)) y diuréticos | Menos efecto y más riesgo para el riñón  |
-| Litio | Sube el litio  |
+La ficha técnica lo contraindica en personas con alergia conocida a las sulfamidas [1]. El celecoxib tiene en su estructura una parte parecida a la de esos medicamentos.
 
-No lo combines con otro antiinflamatorio como [ibuprofeno](/articulos/ibuprofeno-para-que-sirve), [naproxeno](/articulos/naproxeno-para-que-sirve) o [diclofenaco](/articulos/diclofenaco-para-que-sirve).
-
-| Medicamento | Efecto | Qué hacer |
-| --- | --- | --- |
-| Warfarina | INR más alto y hemorragias graves | Controlar el INR  |
-| Fluconazol (inhibidor del CYP2C9) | Celecoxib: Cmáx +60 % y AUC +130 % | Iniciar con la dosis más baja  |
-| Rifampicina, carbamazepina, barbitúricos | Bajan el celecoxib | Vigilar eficacia  |
-| Sustratos del CYP2D6 (metoprolol, dextrometorfano, antidepresivos) | Suben sus concentraciones | Puede requerir reducir su dosis  |
-| IECA, ARA-II, diuréticos, betabloqueadores | Menos efecto antihipertensivo y riesgo renal | Vigilar presión y función renal  |
-| Litio | Litio: Cmáx +16 % y AUC +18 % | Vigilar litemia  |
-
-## Quién no debe tomarlo
-
-No lo tomes si:
-
-- Eres alérgico a las sulfas o sulfamidas (por ejemplo, al antibiótico trimetoprim sulfametoxazol).
-- Tienes úlcera o sangrado del estómago, colitis ulcerosa o enfermedad de Crohn.
-- Te dio asma, ronchas o hinchazón con aspirina u otro antiinflamatorio.
-- Has tenido infarto, angina, accidente cerebrovascular o tienes insuficiencia cardiaca.
-- Estás embarazada, puedes quedar embarazada sin usar anticoncepción o estás lactando.
-- Tienes enfermedad grave del hígado o del riñón.
-
-Está contraindicado en:
-
-- Hipersensibilidad conocida a sulfamidas.
-- Úlcera péptica activa o hemorragia digestiva; enfermedad inflamatoria intestinal.
-- Asma, rinitis, pólipos nasales, angioedema o urticaria tras ácido acetilsalicílico u otros AINE.
-- Embarazo y mujeres que puedan quedar embarazadas sin anticoncepción eficaz; lactancia.
-- Insuficiencia hepática grave y aclaramiento de creatinina <30 ml/min.
-- Insuficiencia cardiaca NYHA II-IV, cardiopatía isquémica, enfermedad arterial periférica o cerebrovascular establecidas.
-
-Advertencias: complicaciones digestivas altas y bajas; eventos cardiovasculares graves; retención de líquidos, edema e hipertensión; toxicidad renal y reacciones hepáticas graves; reacciones cutáneas graves muy raras, incluido DRESS; puede enmascarar la fiebre; y hemorragias graves con warfarina.
-
-## Embarazo, lactancia y niños
-
-Está contraindicado en el embarazo y en mujeres que pueden quedar embarazadas sin un método anticonceptivo eficaz. Quien lo toma no debe amamantar.
-
-- Embarazo: contraindicado, también en mujeres que puedan quedar embarazadas sin anticoncepción eficaz; en el segundo y tercer trimestre puede producir cierre prematuro del ductus arterioso y disfunción renal fetal.
-- Lactancia: pasa en muy baja proporción, pero quienes lo toman no deben amamantar.
+La evidencia sobre el riesgo real es limitada. En un estudio controlado con personas alérgicas a sulfamidas no se encontró reacción cruzada con el celecoxib [4]. Eso no te autoriza a probarlo en casa. Cuéntale al médico qué sulfa fue, qué te pasó y hace cuánto, y él decide.
 
 ## ¿Es seguro para el corazón?
 
-En un ensayo con más de 24.000 personas con artritis y riesgo cardiovascular aumentado, el celecoxib a dosis moderadas no tuvo más eventos cardiovasculares que el ibuprofeno o el naproxeno, y causó menos problemas del estómago. Eso no lo hace inocuo: en personas con enfermedad del corazón establecida sigue contraindicado.
+Todos los antiinflamatorios de este tipo piden cuidado:
+
+- Frente a placebo, los coxibs en dosis altas causaron unos tres eventos vasculares graves más por cada 1.000 personas al año [5].
+- En el ensayo PRECISION, con 24.081 personas con artritis y riesgo cardiaco, el celecoxib en dosis moderada no fue peor que el naproxeno ni el ibuprofeno [2].
+
+Si ya tienes una enfermedad del corazón o de las arterias, está contraindicado [1]. Si tienes presión alta, diabetes, colesterol alto o fumas, el médico debe pesar el riesgo antes de formularlo [1].
+
+## Interacciones
+
+| Medicamento | Qué puede pasar | Qué hacer |
+| --- | --- | --- |
+| [Warfarina](/articulos/warfarina-dieta-e-inr), [apixabán](/articulos/apixaban-para-que-sirve) y otros anticoagulantes | Sangrado, a veces mortal [1] | Solo con control médico; vigilar el INR con warfarina |
+| Aspirina en dosis baja | Más riesgo de úlcera [1] | No suspender la aspirina; preguntar si necesitas protección para el estómago |
+| [Losartán](/articulos/losartan-para-que-sirve), [enalapril](/articulos/enalapril-para-que-sirve) y diuréticos | Menos efecto sobre la presión y riesgo de daño al riñón [1] | Controlar la presión, tomar suficiente agua y revisar la creatinina |
+| [Fluconazol](/articulos/fluconazol-para-que-sirve) | Sube el celecoxib a más del doble [1] | El médico baja la dosis a la mitad |
+| Metoprolol, dextrometorfano y algunos antidepresivos | El celecoxib los sube [1] | Avisar; puede requerir ajuste |
+| Litio | Sube el litio [1] | Controlar sus niveles |
+| Corticoides, como la [prednisona](/articulos/prednisona-para-que-sirve) | Más riesgo de úlcera [1] | Preguntar antes de combinarlos |
+
+## Quién no debe tomarlo
+
+Está contraindicado si [1]:
+
+- Eres alérgico al celecoxib o a las sulfamidas.
+- Tuviste asma, ronchas o hinchazón con la aspirina u otro antiinflamatorio.
+- Tienes una úlcera activa o un sangrado digestivo.
+- Tienes colitis ulcerosa o enfermedad de Crohn.
+- Tienes angina, infarto previo, derrame cerebral, mala circulación en las piernas o insuficiencia cardiaca de clase II a IV.
+- Tienes daño grave del hígado, o un aclaramiento de creatinina menor de 30 ml por minuto.
+- Estás embarazada, puedes quedar embarazada y no usas un método anticonceptivo eficaz, o estás lactando.
+
+Tampoco se usa poco antes ni poco después de una cirugía de puente coronario [6].
+
+## Embarazo, lactancia y niños
+
+Está contraindicado durante todo el embarazo [1]. Si quedas embarazada, deja de tomarlo y llama a tu médico. Los antiinflamatorios desde la semana 20 pueden dañar el riñón del bebé y bajar el líquido amniótico [7].
+
+También puede dificultar la ovulación mientras se usa [1]. Dilo si estás buscando un embarazo. No debe tomarse durante la lactancia, aunque pase poco a la leche [1].
 
 ## Celecoxib en Colombia
 
-El Código Único de Medicamentos del INVIMA registra 13 registros sanitarios vigentes con celecoxib, en cápsulas.
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA tenía 13 registros vigentes, todos en cápsulas: doce de 200 mg y uno de 100 mg [8]. Requiere fórmula médica. Si no hay la de 100 mg, no intentes dividir la cápsula: pide que te ajusten la fórmula.
 
 ## Qué dice la evidencia
 
-PRECISION aleatorizó a 24.081 pacientes con artrosis o artritis reumatoide y riesgo cardiovascular aumentado a celecoxib (dosis media 209 mg al día), naproxeno (852 mg) o ibuprofeno (2.045 mg), con un seguimiento medio de 34 meses.
+- **Artrosis:** una revisión Cochrane de 36 ensayos encontró que alivia el dolor un poco más que el placebo. La diferencia puede no ser importante para el paciente, y los autores advierten que muchos estudios fueron financiados por la industria [9].
+- **Estómago:** en PRECISION hubo menos eventos digestivos que con naproxeno o ibuprofeno [2]. En personas que ya habían sangrado y tomaban aspirina, volvieron a sangrar 5,6 de cada 100 con celecoxib y 12,3 con naproxeno, todos con protector gástrico [10].
 
-El desenlace cardiovascular primario ocurrió en 2,3 % con celecoxib, 2,5 % con naproxeno y 2,7 % con ibuprofeno; el celecoxib fue no inferior a ambos. Los eventos digestivos fueron menos con celecoxib que con naproxeno o ibuprofeno, y los renales, menos que con ibuprofeno.
-
-El metaanálisis CNT mostró que los coxibs aumentan los eventos vasculares mayores frente a placebo. La lectura conjunta: a dosis moderadas, el celecoxib no es más riesgoso para el corazón que el ibuprofeno o el naproxeno a dosis plenas, pero ninguno es inocuo.
+Si te alivia poco, dilo. En la artrosis de rodilla, el ejercicio y el control del peso también son parte del tratamiento.
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+**De inmediato, línea 123:** dolor en el pecho, falta de aire, debilidad de un lado del cuerpo, dificultad para hablar, vómito con sangre, heces negras o hinchazón de la garganta.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+**El mismo día:** brote en la piel, piel amarilla, orina muy escasa, hinchazón de las piernas que aumenta o presión muy alta.
 
 ## Para profesionales
 
-Consulta la [monografía de celecoxib](/vademecum/celecoxib), con el ensayo PRECISION, interacciones por CYP2C9 y CYP2D6 y atención farmacéutica, y el grupo de [medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion). El [curso de Farmacología del Sistema Nervioso Central](/curso-de-farmacologia-del-sistema-nervioso-central) de Edvanta incluye la clase «AINE y paracetamol en el manejo del dolor: visión desde el SNC».
+La [monografía de celecoxib](/vademecum/celecoxib) trata las interacciones por CYP2C9 y CYP2D6 y la atención farmacéutica.
 
 ## Preguntas frecuentes
 
-### ¿El celecoxib es un antibiótico?
-
-No. Es un antiinflamatorio. Su ficha técnica lo contraindica en personas alérgicas a las sulfamidas, por eso siempre te preguntarán por la alergia a las «sulfas».
-
-### ¿Celecoxib o etoricoxib?
-
-Ambos son coxibs con usos y riesgos parecidos. Lee también [para qué sirve el etoricoxib](/articulos/etoricoxib-para-que-sirve).
-
-### ¿Puedo tomar celecoxib para el dolor de cabeza?
-
-No es su indicación. Para dolores ocasionales, pregunta por opciones como el [acetaminofén](/articulos/acetaminofen-para-que-sirve).
-
 ### ¿Para qué sirve el celecoxib de 200 mg?
 
-Es la presentación más registrada en Colombia  y la dosis de inicio habitual para la artrosis, la artritis reumatoide y la espondilitis anquilosante: 200 mg al día en una o dos tomas, con un máximo de 400 mg al día.
+Para el dolor y la inflamación de la artrosis, la artritis reumatoide y la espondilitis anquilosante. Es la dosis diaria habitual en adultos [1].
+
+### ¿Celecoxib o ibuprofeno?
+
+El celecoxib causó menos daño digestivo que el [ibuprofeno](/articulos/ibuprofeno-para-que-sirve) y un riesgo cardiaco parecido [2]. Pero tiene contraindicaciones propias. El médico escoge según tu estómago, tu corazón y tu riñón.
+
+### ¿Puedo tomarlo con acetaminofén?
+
+Son medicamentos distintos y el médico puede combinarlos. Respeta la dosis de cada uno y revisa que el [acetaminofén](/articulos/acetaminofen-para-que-sirve) no esté repetido en otro producto.
+
+### ¿Puedo tomarlo para un dolor de cabeza o de muela?
+
+No son sus indicaciones [1]. Para un dolor ocasional suele haber opciones más sencillas.
+
+### ¿Qué hago si olvido una dosis?
+
+Tómala cuando te acuerdes, salvo que ya casi toque la siguiente. No tomes doble [6].
 
 ## Artículos relacionados
 
-- [Monografía de Celecoxib en el vademécum](/vademecum/celecoxib)
-- [Ibuprofeno: para qué sirve](/articulos/ibuprofeno-para-que-sirve)
+- [Artrosis: síntomas y tratamiento](/articulos/artrosis-sintomas-y-tratamiento)
+- [Etoricoxib: para qué sirve](/articulos/etoricoxib-para-que-sirve)
 - [Naproxeno: para qué sirve](/articulos/naproxeno-para-que-sirve)
-- [Medicamentos para el dolor y la inflamación](/vademecum/medicamentos-para-el-dolor-y-la-inflamacion)
 
-## Fuentes
+## Referencias
 
-1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Celecoxib Cinfa 200 mg cápsulas duras EFG, consultada el 16-nov-2026. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/78565/FT_78565.html)
-2. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 16-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
-3. Nissen SE, Yeomans ND, Solomon DH, Lüscher TF, Libby P, Husni ME, et al. Cardiovascular Safety of Celecoxib, Naproxen, or Ibuprofen for Arthritis. N Engl J Med. 2016;375(26):2519-29. doi: [10.1056/NEJMoa1611593](https://doi.org/10.1056/NEJMoa1611593). PMID: [27959716](https://pubmed.ncbi.nlm.nih.gov/27959716/).
-
-- Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica de Celecoxib Cinfa 200 mg cápsulas duras EFG [Internet]. Madrid: AEMPS; [citado 16 nov 2026]. Disponible en: https://cima.aemps.es/cima/dochtml/ft/78565/FT_78565.html
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 16 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Nissen SE, Yeomans ND, Solomon DH, Lüscher TF, Libby P, Husni ME, et al. Cardiovascular Safety of Celecoxib, Naproxen, or Ibuprofen for Arthritis. N Engl J Med. 2016;375(26):2519-29. doi: [10.1056/NEJMoa1611593](https://doi.org/10.1056/NEJMoa1611593). PMID: [27959716](https://pubmed.ncbi.nlm.nih.gov/27959716/).
-- Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+1. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Celecoxib Cinfa 200 mg cápsulas duras [Internet]. Madrid: AEMPS; actualizada en agosto de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/78565/FT_78565.html)
+2. Nissen SE, Yeomans ND, Solomon DH, Lüscher TF, Libby P, Husni ME, et al. Cardiovascular Safety of Celecoxib, Naproxen, or Ibuprofen for Arthritis. N Engl J Med. 2016;375(26):2519-29. doi: [10.1056/NEJMoa1611593](https://doi.org/10.1056/NEJMoa1611593). PMID: [27959716](https://pubmed.ncbi.nlm.nih.gov/27959716/).
+3. Organización Mundial de la Salud. Dengue y dengue grave [Internet]. Ginebra: OMS; [citado 31 dic 2026]. Disponible en: [who.int](https://www.who.int/es/news-room/fact-sheets/detail/dengue-and-severe-dengue)
+4. Figueroa J, Ortega N, Almeida L, Blanco C, Castillo R. Sulfonamide allergy without cross-reactivity to celecoxib. Allergy. 2007;62(1):93. doi: [10.1111/j.1398-9995.2006.01270.x](https://doi.org/10.1111/j.1398-9995.2006.01270.x). PMID: [17156357](https://pubmed.ncbi.nlm.nih.gov/17156357/).
+5. Bhala N, Emberson J, Merhi A, Abramson S, Arber N, Baron JA, et al. Vascular and upper gastrointestinal effects of non-steroidal anti-inflammatory drugs: meta-analyses of individual participant data from randomised trials. Lancet. 2013;382(9894):769-79. doi: [10.1016/S0140-6736(13)60900-9](https://doi.org/10.1016/S0140-6736%2813%2960900-9). PMID: [23726390](https://pubmed.ncbi.nlm.nih.gov/23726390/).
+6. MedlinePlus en español [Internet]. Bethesda (MD): Biblioteca Nacional de Medicina (EE. UU.). Celecoxib; actualizado el 15 mar 2021 [citado 31 dic 2026]. Disponible en: [medlineplus.gov](https://medlineplus.gov/spanish/druginfo/meds/a699022-es.html)
+7. U.S. Food and Drug Administration. FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later because they can result in low amniotic fluid [Internet]. Silver Spring (MD): FDA; 2020 [citado 31 dic 2026]. Disponible en: [fda.gov](https://www.fda.gov/drugs/drug-safety-and-availability/fda-recommends-avoiding-use-nsaids-pregnancy-20-weeks-or-later-because-they-can-result-low-amniotic)
+8. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+9. Puljak L, Marin A, Vrdoljak D, Markotic F, Utrobicic A, Tugwell P. Celecoxib for osteoarthritis. Cochrane Database Syst Rev. 2017;5(5):CD009865. doi: [10.1002/14651858.CD009865.pub2](https://doi.org/10.1002/14651858.CD009865.pub2). PMID: [28530031](https://pubmed.ncbi.nlm.nih.gov/28530031/).
+10. Chan FKL, Ching JYL, Tse YK, Lam K, Wong GLH, Ng SC, et al. Gastrointestinal safety of celecoxib versus naproxen in patients with cardiothrombotic diseases and arthritis after upper gastrointestinal bleeding (CONCERN): an industry-independent, double-blind, double-dummy, randomised trial. Lancet. 2017;389(10087):2375-2382. doi: [10.1016/S0140-6736(17)30981-9](https://doi.org/10.1016/S0140-6736%2817%2930981-9). PMID: [28410791](https://pubmed.ncbi.nlm.nih.gov/28410791/).
 
 ## Sobre este artículo
 

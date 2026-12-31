@@ -1,177 +1,163 @@
-El secnidazol es un antibiótico y antiparasitario del grupo de los nitroimidazoles. Se usa contra infecciones por bacterias anaerobias y por parásitos como la *Trichomonas vaginalis*, la *Entamoeba histolytica* y la *Giardia lamblia*. Se toma solo con fórmula médica y, como el metronidazol, exige evitar el alcohol.
+El secnidazol sirve para tratar la vaginosis bacteriana, la tricomoniasis y dos parásitos del intestino: las amebas y la giardia [1]. En muchos casos basta una sola toma, porque dura en el cuerpo más que el metronidazol [1]. Necesita fórmula médica, y no debes tomar alcohol hasta dos días después [2].
 
 > **En resumen**
-> - Sirve para vaginosis bacteriana, tricomoniasis, amebiasis y giardiasis.
-> - La ventaja frente al metronidazol es su vida media más larga: muchas veces se usa en dosis única.
-> - No sirve para infecciones virales ni para la gripa.
-> - Evita el alcohol durante el tratamiento y al menos 48 horas después.
-> - No se recomienda en el primer trimestre del embarazo.
+> - Trata infecciones por ciertas bacterias y parásitos; no sirve para la gripa ni para los hongos.
+> - Suele tomarse en dosis única [1].
+> - Nada de alcohol durante el tratamiento ni en los 2 días siguientes [2].
+> - En la tricomoniasis, la pareja se trata al mismo tiempo [2].
+> - Si amamantas, la etiqueta aconseja suspender la lactancia por 96 horas [2].
+> - En Colombia muchas tabletas mezclan secnidazol con fluconazol [3]: revisa la caja.
 
 ## ¿Qué es el secnidazol?
 
-El secnidazol es un nitroimidazol con actividad frente a bacterias anaerobias y protozoos. Su vida media más larga que la del metronidazol permite esquemas de dosis única en vaginosis bacteriana, tricomoniasis, amebiasis y giardiasis. Comparte con el metronidazol la interacción con el alcohol, el riesgo de neuropatía y las precauciones en el embarazo. La atención farmacéutica se centra en la adherencia, la pareja sexual, el alcohol y la identificación de infecciones que requieren otro tratamiento.
+Es un antibiótico y antiparasitario de la familia de los nitroimidazoles, la misma del [metronidazol y el tinidazol](/articulos/nitroimidazoles-metronidazol-secnidazol). Entra en la bacteria o en el parásito, se activa allí y daña su ADN [2].
+
+La diferencia está en el tiempo. Tarda entre 17 y 29 horas en bajar a la mitad en la sangre, más que los otros de su familia [1]. Por eso una sola toma puede reemplazar varios días de tratamiento.
 
 ## ¿Para qué sirve el secnidazol?
 
-El secnidazol pertenece a la familia del metronidazol y comparte sus indicaciones principales:
+- **Vaginosis bacteriana:** un desequilibrio de las bacterias de la vagina que puede dar flujo y mal olor [2].
+- **Tricomoniasis:** una infección de transmisión sexual causada por un parásito, en mujeres y en hombres [2].
+- **Amebiasis intestinal** [1]. En la amebiasis del hígado se ha usado por 5 a 7 días, pero con pocos estudios [1].
+- **Giardiasis** [1].
 
-- Vaginosis bacteriana.
-- Tricomoniasis urogenital, incluida la que requiere tratar a la pareja.
-- Amebiasis intestinal y hepática.
-- Giardiasis.
-- Infecciones por bacterias anaerobias sensibles, en esquemas combinados.
+No trata la candidiasis (hongos). De hecho, puede aparecer una candidiasis después de tomarlo [2]. Tampoco es el tratamiento habitual de una [infección urinaria](/articulos/infeccion-urinaria-sintomas-tratamiento).
 
-No es un antibiótico para infecciones urinarias comunes, faringitis, gripa ni infecciones por virus.
-
-## Cómo funciona
-
-Dentro del microorganismo, el secnidazol se reduce y forma compuestos reactivos que dañan el ADN. Ese mecanismo funciona en ambientes con poco oxígeno, propios de las bacterias anaerobias y de algunos parásitos.
-
-El secnidazol es un profármaco que se activa por reducción del grupo nitro dentro de microorganismos con metabolismo anaerobio. Los metabolitos reactivos dañan el ADN y otras macromoléculas, e inhiben la síntesis de ácidos nucleicos.
-
-Su actividad se dirige a bacterias anaerobias y a protozoos como Trichomonas vaginalis, Entamoeba histolytica y Giardia lamblia. No tiene actividad relevante frente a bacterias aerobias.
-
-## Cuánto tarda en hacer efecto
-
-| Parámetro | Valor |
-| --- | --- |
-| Absorción | Oral, rápida y casi completa  |
-| Concentración máxima | Aproximadamente 1 a 2 horas  |
-| Unión a proteínas | Baja  |
-| Metabolismo | Hepático  |
-| Semivida | 17 a 29 horas  |
-| Eliminación | Renal y biliar  |
+El flujo vaginal tiene varias causas, y cada una se trata distinto. Un examen evita tomar el medicamento equivocado.
 
 ## Cómo se toma
 
-La dosis y la duración las define el médico según la infección. Como referencia, en adultos se han utilizado esquemas de 2 g en dosis única para vaginosis bacteriana y tricomoniasis, y pautas de varios días para algunas parasitosis.
+La dosis depende de la infección, y en los niños, del peso. La define el médico.
 
-- Se puede tomar con alimentos para reducir las molestias digestivas.
-- No fracciones ni dupliques la dosis sin indicación.
-- Termina el esquema aunque te sientas mejor.
-- En tricomoniasis, la pareja sexual también debe recibir tratamiento para evitar la reinfección.
+Como referencia, la etiqueta aprobada en Estados Unidos indica 2 gramos en una sola toma, desde los 12 años, para la vaginosis bacteriana y la tricomoniasis [2]. En Colombia las tabletas son de 500 mg o de 1 gramo [3], así que esa dosis puede ser de varias tabletas juntas. Sigue lo que diga tu fórmula.
 
-## Efectos secundarios
+- Puedes tomarlo con comida o sin ella [2].
+- No repitas la dosis por tu cuenta si los síntomas tardan en irse. Consulta.
+- No lo uses de forma repetida o prolongada sin control [2].
 
-- Náuseas, dolor abdominal, diarrea, estreñimiento y sabor metálico o alterado.
-- Dolor de cabeza y mareo.
-- Candidiasis vaginal como sobreinfección.
-- Orina oscura, un cambio esperado y generalmente inofensivo.
-- Raros pero importantes: hormigueo o adormecimiento de manos y pies, convulsiones, confusión y reacciones cutáneas graves.
+## Cuánto tarda en hacer efecto
 
-Suspende y consulta de inmediato si aparecen ampollas, descamación, dificultad para respirar, confusión o diarrea intensa.
+Llega a su nivel más alto en la sangre en unas 4 horas y todavía queda una parte a los 4 días [2]. En el estudio de tricomoniasis, la curación se comprobó con un cultivo entre 6 y 12 días después de la toma [4].
 
-Las más frecuentes son náuseas, dolor abdominal, diarrea, estreñimiento, sabor metálico y cefalea.
-
-- Frecuentes: náuseas, vómito, diarrea, dolor abdominal, cefalea y candidiasis.
-- Poco frecuentes: mareo, sequedad de boca, insomnio y erupción cutánea.
-- Raras: neuropatía periférica, convulsiones, encefalopatía, pancreatitis y reacciones cutáneas graves.
-
-## Interacciones
-
-| Medicamento o sustancia | Qué puede pasar |
-|---|---|
-| Alcohol | Reacción tipo disulfiram: mareo, vómito y malestar  |
-| Warfarina | Aumento del efecto anticoagulante y del riesgo de sangrado  |
-| Litio | Aumento de sus concentraciones  |
-| Disulfiram | Confusión o reacciones psicóticas  |
-| Otros nitroimidazoles | No se combinan entre sí |
-
-| Medicamento o sustancia | Efecto | Qué hacer |
-| --- | --- | --- |
-| Alcohol | Reacción tipo disulfiram: rubor, náuseas, vómito y taquicardia | Evitar durante el tratamiento y 48 horas después  |
-| Warfarina | Aumento del INR y del riesgo de sangrado | Controlar el INR  |
-| Litio | Aumento de sus concentraciones | Vigilar niveles y signos de toxicidad  |
-| Disulfiram | Confusión o reacciones psicóticas | Evitar la combinación  |
-| Otros nitroimidazoles | Duplicación del efecto y de la toxicidad | No combinar  |
-
-## Quién no debe tomarlo
-
-- Alergia al secnidazol u otros nitroimidazoles.
-- Primer trimestre del embarazo; en el segundo y tercero solo si el beneficio supera el riesgo.
-- Enfermedad hepática grave, alteraciones sanguíneas o enfermedad del sistema nervioso: requiere valoración médica.
-- Lactancia: consulta antes de usarlo; puede ser necesario suspenderla durante el tratamiento.
-
-Contraindicaciones y precauciones principales:
-
-- Hipersensibilidad al secnidazol u otros nitroimidazoles.
-- Primer trimestre del embarazo.
-- Enfermedad hepática grave o alteraciones hematológicas: valorar riesgo-beneficio.
-- Enfermedad neurológica activa o antecedente de neuropatía por nitroimidazoles.
-- Lactancia: individualizar y valorar la suspensión temporal.
-
-Advertencias: evitar el alcohol durante el tratamiento y al menos 48 horas después; vigilar síntomas neurológicos en tratamientos prolongados; puede oscurecer la orina.
-
-## Embarazo, lactancia y niños
-
-En el embarazo se evita el primer trimestre. En el segundo y el tercero se usa solo cuando el médico considera que el beneficio supera el riesgo. Durante la lactancia se debe individualizar la decisión.
-
-- Embarazo: evitar en el primer trimestre. En el segundo y el tercero se usa solo si el beneficio supera el riesgo.
-- Lactancia: se excreta en la leche; se debe individualizar y, en algunos casos, suspender la lactancia durante el tratamiento.
-- Fertilidad: no se han descrito efectos relevantes en humanos.
+Si a la semana sigues con síntomas, vuelve a consulta: puede ser otra infección o una reinfección.
 
 ## Alcohol: la advertencia principal
 
-Al igual que el metronidazol, el secnidazol puede producir una reacción desagradable con el alcohol: mareo, náuseas, vómito, rubor y dolor de cabeza. Evita bebidas alcohólicas, jarabes y enjuagues con alcohol durante el tratamiento y al menos 48 horas después.
+No tomes bebidas con alcohol ni jarabes que lo contengan durante el tratamiento, ni en los 2 días siguientes. Se han notificado náuseas, vómito, diarrea, dolor abdominal, mareo y dolor de cabeza al mezclarlos [2]. La etiqueta también pide evitar los productos con propilenglicol [2].
+
+¿Qué tan frecuente es esa reacción? No se sabe bien. Una revisión de 2020 encontró pocos datos y no confirmó el riesgo con secnidazol [5]. Mientras la etiqueta lo advierta, lo prudente es esperar.
+
+## Efectos secundarios
+
+En los estudios de vaginosis bacteriana, con una dosis de 2 gramos [2]:
+
+- **Candidiasis vaginal:** cerca de 10 de cada 100 mujeres.
+- **Dolor de cabeza y náuseas:** cerca de 4 de cada 100 cada uno.
+- **Diarrea, dolor abdominal y picazón vaginal:** entre 2 y 3 de cada 100.
+- También se describen vómito y sabor metálico.
+
+Con el metronidazol, su pariente cercano, se han notificado además efectos muy raros: hormigueo en manos y pies, convulsiones, confusión y reacciones graves de la piel [6]. La orina puede verse más oscura [6].
+
+**Busca atención de inmediato** si aparecen ronchas con dificultad para respirar, hinchazón de la cara, ampollas en la piel, convulsiones o confusión.
+
+## Interacciones
+
+La etiqueta del secnidazol advierte sobre el alcohol y aclara que puede usarse con anticonceptivos orales combinados [2]. Las demás precauciones vienen del metronidazol [6], que es de la misma familia:
+
+| Medicamento | Qué puede pasar | Qué hacer |
+| --- | --- | --- |
+| [Warfarina](/articulos/warfarina-dieta-e-inr) | Más efecto anticoagulante y riesgo de sangrado | Avisar al médico; puede pedir un INR |
+| Litio | Sube el litio en la sangre | Vigilar sus niveles |
+| Disulfiram | Confusión o síntomas psicóticos | Evitar la combinación |
+| Fenitoína y carbamazepina | Suben sus niveles | Consultar antes |
+
+No suspendas ninguno de estos medicamentos por tu cuenta.
+
+## Quién no debe tomarlo
+
+Está contraindicado si [2]:
+
+- Eres alérgico al secnidazol, al metronidazol, al tinidazol o a otro de la familia.
+- Tienes síndrome de Cockayne, una enfermedad genética rara. Con el metronidazol hubo casos de falla grave del hígado.
+
+Con el metronidazol también se pide precaución si hay enfermedad grave del hígado, de la sangre o del sistema nervioso [6]. Cuéntalo en la consulta.
+
+## Embarazo, lactancia y niños
+
+- **Embarazo:** no hay datos suficientes sobre el secnidazol [2]. El metronidazol está contraindicado en el primer trimestre según su ficha técnica en España [6]. Di que estás embarazada, o que podrías estarlo, antes de tomarlo.
+- **Lactancia:** no se recomienda amamantar durante el tratamiento ni en las 96 horas siguientes. Puedes extraer la leche y desecharla ese tiempo [2].
+- **Niños:** la etiqueta de Estados Unidos no establece su seguridad en menores de 12 años [2]. En Colombia hay suspensión [3], y en los estudios de parásitos se ha usado calculada por peso [1]. Solo la formula el médico.
+
+## ¿Hay que tratar a la pareja?
+
+**En la tricomoniasis, sí.** La pareja debe tomar la misma dosis al mismo tiempo, aunque no tenga síntomas, para evitar la reinfección [2].
+
+**En la vaginosis bacteriana no es rutina.** La guía de Estados Unidos de 2021 no lo recomienda [7]. Un metaanálisis de 2026 tampoco encontró menos recaídas en general, aunque podría haber beneficio en parejas que cumplen bien tratamientos más completos [8]. Si la vaginosis te vuelve una y otra vez, pregúntalo.
 
 ## Secnidazol en Colombia
 
-El CUM del INVIMA registra presentaciones de secnidazol, solo y en combinaciones. Compra solo productos con registro sanitario vigente y fórmula médica. La disponibilidad y las presentaciones cambian; verifica el registro antes de dispensar.
+El 31 de diciembre de 2026, el Código Único de Medicamentos del INVIMA mostraba más de 30 registros vigentes con secnidazol [3]. Hay tabletas de 500 mg y de 1 gramo, y polvo para suspensión.
+
+Once de esos registros son combinaciones: nueve con fluconazol y dos con itraconazol [3], que son antifúngicos. No son lo mismo que el secnidazol solo. El fluconazol tiene sus propias interacciones y precauciones en el embarazo [9]; puedes verlas en [Fluconazol: para qué sirve](/articulos/fluconazol-para-que-sirve). Fíjate en que la caja diga exactamente lo que te formularon.
 
 ## Qué dice la evidencia
 
-La eficacia del secnidazol en vaginosis bacteriana y tricomoniasis está respaldada por ensayos clínicos y por su uso extendido dentro de la familia de los nitroimidazoles.
-
-La etiqueta de Solosec describe su uso en vaginosis bacteriana en mujeres adultas, con una dosis única de 2 g y una respuesta clínica comparable a otros nitroimidazoles. En tricomoniasis, la guía de práctica clínica recomienda tratar a la pareja sexual para evitar la reinfección.
-
-La vida media prolongada permite esquemas más cortos, lo que puede mejorar la adherencia, pero no sustituye la evaluación clínica ni el diagnóstico microbiológico.
-
-- La disponibilidad de presentaciones varía entre países; verificar el registro antes de dispensar.
+- **Vaginosis bacteriana:** un metaanálisis de seis ensayos no encontró diferencia entre la dosis única de 2 gramos y el metronidazol [10]. En la guía de Estados Unidos es una alternativa, no la primera opción, por su costo y por la falta de datos a largo plazo [7].
+- **Tricomoniasis:** en un ensayo con 147 mujeres, la infección desapareció en el 92 % con secnidazol y en el 1,5 % con placebo [4].
+- **Giardiasis:** al reunir los estudios, el tratamiento falló en cerca de 9 de cada 100 casos con secnidazol y en 25 de cada 100 con metronidazol [11]. Es una comparación indirecta: no prueba que uno sea mejor.
+- **Amebiasis:** los estudios son antiguos y pequeños. Una revisión de 1996 informó curación del 80 al 100 % en la forma intestinal [1].
 
 ## Cuándo consultar
 
-Consulta si el síntoma no mejora en el plazo esperado, si empeora rápido o si aparece un signo de alarma: dificultad para respirar, dolor en el pecho, desmayo, sangrado, hinchazón de cara o garganta, confusión, fiebre alta persistente o reducción de la orina.
+Pide una cita si tienes flujo con mal olor, picazón o dolor al orinar, o si la diarrea dura varios días. Vuelve si los síntomas no se van o regresan.
 
-Si estás embarazada, en lactancia, tienes enfermedad renal o hepática, tomas anticoagulantes o tienes varias enfermedades crónicas, consulta antes de empezar cualquier medicamento.
+Consulta el mismo día si estás embarazada y tienes flujo anormal, o si hay fiebre con dolor fuerte en la parte baja del abdomen. Ve a urgencias si hay sangre en las heces con fiebre, mucha sed o mareo al levantarte.
 
 ## Para profesionales
 
-El secnidazol se estudia en la clase [Nitroimidazoles: metronidazol y secnidazol](/articulos/nitroimidazoles-metronidazol-secnidazol) y en el grupo [Antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio) del vademécum. Para intervenir en la prescripción, revisa el curso *Stewardship Farmacéutico: PROA* y el artículo sobre [uso racional de antibióticos](/articulos/antibioticos-uso-racional-resistencia).
+La [monografía de secnidazol](/vademecum/secnidazol) trata la farmacología, las interacciones y la atención farmacéutica.
 
 ## Preguntas frecuentes
 
-### ¿Puedo tomar alcohol con secnidazol?
+### ¿El secnidazol y el metronidazol son lo mismo?
 
-No. Evítalo durante el tratamiento y al menos 48 horas después, por la reacción tipo disulfiram.
+No, pero son de la misma familia. El secnidazol dura más en el cuerpo y por eso suele darse en una sola toma [1]. Si eres alérgico a uno, no debes tomar el otro [2].
 
-### ¿Secnidazol y metronidazol son lo mismo?
+### ¿Cuántos días después puedo tomar alcohol?
 
-No son el mismo fármaco, pero pertenecen a la misma familia y comparten indicaciones, efectos adversos e interacciones. La elección depende de la infección, la disponibilidad y el criterio médico.
+Espera al menos 2 días completos después de la última toma [2].
 
-### ¿Sirve para la infección urinaria?
+### ¿El secnidazol corta el efecto de las pastillas anticonceptivas?
 
-No es el tratamiento habitual de la cistitis. Para ese tema, revisa la guía de [infección urinaria](/articulos/infeccion-urinaria-sintomas-tratamiento).
+Según la etiqueta, puede usarse con anticonceptivos orales combinados sin un cambio importante [2]. Si vomitas o tienes diarrea fuerte, revisa las instrucciones de tu anticonceptivo.
 
-### ¿Mi pareja debe tratarse?
+### ¿Sirve para los hongos vaginales?
 
-En la tricomoniasis sí. En la vaginosis bacteriana, sigue la indicación del médico.
+No. La candidiasis se trata con antifúngicos. Algunas tabletas traen los dos medicamentos, pero solo tienen sentido si el médico encontró las dos infecciones.
+
+### ¿Puedo tener relaciones durante el tratamiento?
+
+En la tricomoniasis, lo más seguro es esperar a que tú y tu pareja terminen el tratamiento [7]. Así evitan pasársela de nuevo.
 
 ## Artículos relacionados
 
-- [Monografía de Secnidazol en el vademécum](/vademecum/secnidazol)
 - [Nitroimidazoles: metronidazol y secnidazol](/articulos/nitroimidazoles-metronidazol-secnidazol)
-- [Antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio)
+- [Fluconazol: para qué sirve](/articulos/fluconazol-para-que-sirve)
+- [Uso racional de antibióticos](/articulos/antibioticos-uso-racional-resistencia)
 
-## Fuentes
+## Referencias
 
-1. AEMPS-CIMA. Ficha técnica de metronidazol, nitroimidazol de referencia. [Ver fuente](https://cima.aemps.es/cima/dochtml/ft/62223/FT_62223.html)
-2. DailyMed. Solosec (secnidazole) granule, for oral solution. [Ver fuente](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=056485b6-8bba-4a21-ae00-cdb4e7ae4bfa)
-3. INVIMA. Código Único de Medicamentos vigentes (datos.gov.co), consultado el 13-nov-2026. [Ver fuente](https://www.datos.gov.co/d/i7cb-raxc)
-
-- National Library of Medicine (US). DailyMed: Solosec (secnidazole) granule, for oral solution [Internet]. Bethesda (MD): NLM; [actualizado 19 sep 2025; citado 12 nov 2026]. Disponible en: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=056485b6-8bba-4a21-ae00-cdb4e7ae4bfa
-- Organización Mundial de la Salud. AWaRe classification of antibiotics for evaluation and monitoring of use, 2023 [Internet]. Ginebra: OMS; 2023 [citado 12 nov 2026]. Disponible en: https://www.who.int/publications/i/item/9789240080379
-- Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 12 nov 2026]. Disponible en: https://www.datos.gov.co/d/i7cb-raxc
-- Cipolle RJ, Strand LM, Morley PC. Pharmaceutical care practice: the patient-centered approach to medication management services. 3.ª ed. Nueva York: McGraw-Hill Medical; 2012.
+1. Gillis JC, Wiseman LR. Secnidazole. A review of its antimicrobial activity, pharmacokinetic properties and therapeutic use in the management of protozoal infections and bacterial vaginosis. Drugs. 1996;51(4):621-38. doi: [10.2165/00003495-199651040-00007](https://doi.org/10.2165/00003495-199651040-00007). PMID: [8706597](https://pubmed.ncbi.nlm.nih.gov/8706597/).
+2. National Library of Medicine (US). DailyMed: Solosec (secnidazole) granules [Internet]. Bethesda (MD): NLM; revisada en octubre de 2024 [citado 31 dic 2026]. Disponible en: [dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=056485b6-8bba-4a21-ae00-cdb4e7ae4bfa)
+3. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Código Único de Medicamentos vigentes [conjunto de datos en Internet]. Bogotá: Datos Abiertos Colombia; [citado 31 dic 2026]. Disponible en: [datos.gov.co](https://www.datos.gov.co/d/i7cb-raxc)
+4. Muzny CA, Schwebke JR, Nyirjesy P, Kaufman G, Mena LA, Lazenby GB, et al. Efficacy and Safety of Single Oral Dosing of Secnidazole for Trichomoniasis in Women: Results of a Phase 3, Randomized, Double-Blind, Placebo-Controlled, Delayed-Treatment Study. Clin Infect Dis. 2021;73(6):e1282-e1289. doi: [10.1093/cid/ciab242](https://doi.org/10.1093/cid/ciab242). PMID: [33768237](https://pubmed.ncbi.nlm.nih.gov/33768237/).
+5. Mergenhagen KA, Wattengel BA, Skelly MK, Clark CM, Russo TA. Fact versus Fiction: a Review of the Evidence behind Alcohol and Antibiotic Interactions. Antimicrob Agents Chemother. 2020;64(3). doi: [10.1128/AAC.02167-19](https://doi.org/10.1128/AAC.02167-19). PMID: [31871085](https://pubmed.ncbi.nlm.nih.gov/31871085/).
+6. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Metronidazol Normon 250 mg comprimidos [Internet]. Madrid: AEMPS; actualizada en enero de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/62223/FT_62223.html)
+7. Workowski KA, Bachmann LH, Chan PA, Johnston CM, Muzny CA, Park I, et al. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recomm Rep. 2021;70(4):1-187. doi: [10.15585/mmwr.rr7004a1](https://doi.org/10.15585/mmwr.rr7004a1). PMID: [34292926](https://pubmed.ncbi.nlm.nih.gov/34292926/).
+8. Aliyu Attahir Z, Chaithongwongwatthana S, Ibrahim A, Lawal B. Male Partner Treatment for Bacterial Vaginosis: A Systematic Review and Meta-Analysis of Randomized Trials. Sex Transm Dis. 2026;53(11):846-852. doi: [10.1097/OLQ.0000000000002368](https://doi.org/10.1097/OLQ.0000000000002368). PMID: [42861563](https://pubmed.ncbi.nlm.nih.gov/42861563/).
+9. Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Ficha técnica: Diflucan cápsulas duras (fluconazol) [Internet]. Madrid: AEMPS; actualizada en octubre de 2026 [citado 31 dic 2026]. Disponible en: [cima.aemps.es](https://cima.aemps.es/cima/dochtml/ft/58766/FT_58766.html)
+10. Elghazaly SM, Hamam KM, Badawy MM, Yakoub Agha NA, Samy A, Abbas AM. Efficacy and safety of single dose of oral secnidazole 2 g in treatment of bacterial vaginosis: A systematic review and meta-analysis. Eur J Obstet Gynecol Reprod Biol. 2019;238:125-131. doi: [10.1016/j.ejogrb.2019.05.013](https://doi.org/10.1016/j.ejogrb.2019.05.013). PMID: [31129560](https://pubmed.ncbi.nlm.nih.gov/31129560/).
+11. Asghari A, Maleki F, Shamsi L, Mahdavi F, Ghajarbeygi P, Cheraqi Z. Frequency of treatment failure after 5-nitroimidazole therapy for human giardiasis: a systematic review and meta-analysis. Trop Dis Travel Med Vaccines. 2026;12(1). doi: [10.1186/s40794-026-00334-y](https://doi.org/10.1186/s40794-026-00334-y). PMID: [43224581](https://pubmed.ncbi.nlm.nih.gov/43224581/).
 
 ## Sobre este artículo
 
