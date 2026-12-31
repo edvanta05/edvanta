@@ -1,7 +1,7 @@
 ---
 title: "Ajuste de fármacos en insuficiencia renal: guía para el farmacéutico"
 meta_title: "Ajuste de fármacos en insuficiencia renal: tabla y casos"
-meta_description: "Ajuste de fármacos en insuficiencia renal: qué ecuación usar, tabla por grupos con puntos de corte, diálisis, contraste y un caso resuelto paso a paso."
+meta_description: "Ajuste de fármacos en insuficiencia renal para químicos farmacéuticos: qué ecuación usar, tabla por grupos, diálisis, contraste y un caso paso a paso."
 slug: "/articulos/insuficiencia-renal-ajuste-farmacos"
 canonical: "https://edvanta.co/articulos/insuficiencia-renal-ajuste-farmacos"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "9 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico ajustando dosis de medicamentos según la función renal del paciente"
 og_title: "Ajuste de fármacos en insuficiencia renal: tabla y casos"
-og_description: "Ajuste de fármacos en insuficiencia renal: qué ecuación usar, tabla por grupos con puntos de corte, diálisis, contraste y un caso resuelto paso a paso."
+og_description: "Ajuste de fármacos en insuficiencia renal para químicos farmacéuticos: qué ecuación usar, tabla por grupos, diálisis, contraste y un caso paso a paso."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -57,6 +57,8 @@ Para quitarle el «1,73 m²»: multiplique la TFGe por la superficie corporal de
 - **El margen es estrecho.** Se prefiere una ecuación con creatinina y cistatina C, o medir la filtración [1].
 
 La enfermedad renal crónica se define con alteraciones de al menos tres meses [1]. Una sola creatinina alta en urgencias no permite escribir «estadio 3b».
+
+> **Si revisa creatininas todos los días.** El [curso de farmacología renal](/curso-de-farmacologia-renal) de Edvanta desarrolla lo que aquí va resumido: clasificación KDIGO, cambios farmacocinéticos, nefrotoxicidad por AINE, aminoglucósidos y vancomicina, y trasplante. Tiene 20 horas. Los químicos farmacéuticos pagan COP 100.000 en los primeros 7 días o COP 143.000 después, y reciben certificado de educación informal. Conozca gratis la primera unidad antes de comprar.
 
 ## ¿Menos dosis o más intervalo?
 
@@ -200,7 +202,7 @@ Sí. Una revisión de 49 estudios encontró que la mayor reducción de formulaci
 
 ### ¿Qué curso sirve para practicar estos ajustes?
 
-El [curso de farmacología renal](/curso-de-farmacologia-renal) trabaja el riñón de principio a fin, y el [curso de farmacología clínica](/curso-de-farmacologia-clinica) da la base de aclaramiento y vida media. Son opciones de formación y educación continua para químicos farmacéuticos y regentes.
+El [curso de farmacología renal](/curso-de-farmacologia-renal) trabaja el riñón de principio a fin, y el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin da la base de aclaramiento y vida media. Son opciones de formación y educación continua para químicos farmacéuticos y regentes.
 
 ## Lista de verificación
 
@@ -225,6 +227,8 @@ La tabla 3 no es completa ni reemplaza el inserto colombiano. No cubre niños, e
 - [Dispensación de antibióticos en droguería](/articulos/dispensacion-de-antibioticos-en-drogueria)
 - [Estrategias farmacéuticas en hipertensión](/articulos/estrategias-farmaceuticas-hipertension-arterial)
 - [Todos los cursos](/cursos)
+
+> **Practique con riñones que cambian.** El [curso de farmacología renal](/curso-de-farmacologia-renal) incluye casos de insuficiencia cardíaca con enfermedad renal y de toxicidad por litio: 20 horas, COP 100.000 en los primeros 7 días, certificado de educación informal. En libro, [Poblaciones especiales y antimicrobianos](/ebooks/poblaciones-especiales-y-antimicrobianos), COP 100.000, lleva el ajuste renal junto al hepático. Decida el formato antes de comprar.
 
 ## Aviso médico
 

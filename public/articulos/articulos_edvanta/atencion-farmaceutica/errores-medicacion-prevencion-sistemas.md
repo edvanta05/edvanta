@@ -1,7 +1,7 @@
 ---
 title: "Errores de medicación: sistemas de prevención y notificación"
 meta_title: "Errores de medicación: prevención y notificación"
-meta_description: "Errores de medicación: qué son, cómo clasificarlos con el índice NCC MERP, cómo notificarlos en Colombia y cómo analizarlos con el Protocolo de Londres."
+meta_description: "Errores de medicación para químicos farmacéuticos: índice NCC MERP, reporte en Colombia, Protocolo de Londres y curso de CAPA para cerrar los casos."
 slug: "/articulos/errores-medicacion-prevencion-sistemas"
 canonical: "https://edvanta.co/articulos/errores-medicacion-prevencion-sistemas"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico analizando un error de medicación en el sistema de notificación"
 og_title: "Errores de medicación: prevención y notificación"
-og_description: "Errores de medicación: qué son, cómo clasificarlos con el índice NCC MERP, cómo notificarlos en Colombia y cómo analizarlos con el Protocolo de Londres."
+og_description: "Errores de medicación para químicos farmacéuticos: índice NCC MERP, reporte en Colombia, Protocolo de Londres y curso de CAPA para cerrar los casos."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -49,6 +49,8 @@ Un error de medicación es un hecho prevenible, relacionado con medicamentos, qu
 | Evento adverso no prevenible | Ocurre aunque se cumplan [6] | Primera reacción alérgica, sin antecedentes |
 
 La definición de NCC MERP se actualizó hace poco. Ahora pone el foco en los procesos y no en el desempeño individual [1]. Si tu manual cita la versión de 1995, es buen momento para revisarlo.
+
+> **Reportar es la mitad del trabajo; la otra es que no se repita.** El [curso de gestión de desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa) de Edvanta enseña a investigar la causa raíz y a diseñar acciones correctivas y preventivas que se puedan verificar. Los ejemplos son de planta y el método sirve igual en un servicio farmacéutico. Son 20 horas, COP 120.000 en los primeros 7 días y COP 171.000 después, con certificado de educación informal. Prueba gratis la primera unidad antes de comprar.
 
 ## ¿Cómo se clasifica la gravedad?
 
@@ -213,9 +215,10 @@ La norma pide capacitación continua, no una charla al año [10]. Funcionan bien
 
 ## Para seguir aprendiendo
 
-- El [curso de gestión de desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa) y el [curso de auditoría de calidad farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) de Edvanta enseñan a investigar y cerrar hallazgos.
 - Lectura que sigue: [medicamentos de alto riesgo](/articulos/medicamentos-alto-riesgo-estrategias-seguridad).
 - Cursos externos: [gestión del riesgo de Edutin](https://edutin.com/sh-15970) y [gestión de calidad de Edutin](https://edutin.com/sh-9060).
+
+> **Para el comité de seguridad.** Quien lidera la investigación puede tomar el [curso de desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa); quien verifica el cierre, el de [auditoría de calidad farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica). Cada uno dura 20 horas, cuesta COP 120.000 en los primeros 7 días y da certificado de educación informal. Como libro de consulta está [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento), COP 100.000. Define el rol de cada persona antes de comprar.
 
 ## Aviso médico
 

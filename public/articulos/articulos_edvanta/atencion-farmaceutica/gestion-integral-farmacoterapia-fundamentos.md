@@ -1,7 +1,7 @@
 ---
 title: "Gestión integral de la farmacoterapia: fundamentos y aplicación clínica"
 meta_title: "Gestión integral de la farmacoterapia: guía práctica"
-meta_description: "Gestión integral de la farmacoterapia: qué es, cinco pasos, evidencia real y caso resuelto para químicos farmacéuticos que montan el servicio."
+meta_description: "Gestión integral de la farmacoterapia para químicos farmacéuticos: qué es, sus cinco pasos, la evidencia real y un caso resuelto para montar el servicio."
 slug: "/articulos/gestion-integral-farmacoterapia-fundamentos"
 canonical: "https://edvanta.co/articulos/gestion-integral-farmacoterapia-fundamentos"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico gestionando la farmacoterapia de un paciente"
 og_title: "Gestión integral de la farmacoterapia: guía práctica"
-og_description: "Gestión integral de la farmacoterapia: qué es, cinco pasos, evidencia real y caso resuelto para químicos farmacéuticos que montan el servicio."
+og_description: "Gestión integral de la farmacoterapia para químicos farmacéuticos: qué es, sus cinco pasos, la evidencia real y un caso resuelto para montar el servicio."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -51,6 +51,8 @@ En inglés se llama *comprehensive medication management*. Nace de la atención 
 | Gestión integral | ¿Esta persona está logrando sus metas con todo lo que toma? | No termina: se repite una revisión completa al menos cada año [1] |
 
 El modelo descansa en tres partes: una filosofía de práctica compartida, un proceso de atención y una organización que lo haga posible [1]. Sin la tercera —agenda, registro, tiempo—, el servicio depende del entusiasmo de alguien y se acaba cuando esa persona se va.
+
+> **Para montar el servicio con un texto de base.** El ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica) lleva este modelo junto al plan de cuidados, la clasificación de problemas y la entrevista. Son trece capítulos para químicos farmacéuticos por COP 100.000. Lee el índice en su ficha antes de comprar.
 
 ## ¿Cuáles son los cinco pasos?
 
@@ -181,9 +183,11 @@ Hacen falta dos cosas: farmacoterapia de las enfermedades frecuentes y práctica
 
 ## Para seguir aprendiendo
 
-- Edvanta tiene un [curso de farmacología clínica](/curso-de-farmacologia-clinica) y uno de [farmacoterapia de la diabetes](/curso-de-farmacoterapia-de-la-diabetes), y otros [cursos para químicos farmacéuticos y regentes](/cursos).
+- Para repasar bases, el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin. En Edvanta hay otros [cursos para químicos farmacéuticos y regentes](/cursos).
 - Lectura que sigue: [cómo diseñar un plan de cuidados farmacoterapéutico](/articulos/plan-cuidados-farmacoterapeutico-diseno-seguimiento).
 - Curso externo: [Fundamentos de la Gestión Integral de la Farmacoterapia, en Hotmart](https://go.hotmart.com/E107033125O?dp=1).
+
+> **Empieza por una enfermedad que ya atiendes.** Si es diabetes, el [curso de farmacoterapia de la diabetes](/curso-de-farmacoterapia-de-la-diabetes) de Edvanta recorre metformina, iSGLT2, agonistas de GLP-1, insulinas y seguimiento farmacoterapéutico. Son 20 horas: COP 100.000 en los primeros 7 días, COP 143.000 después. El certificado es de educación informal y puedes ver gratis la primera unidad antes de comprar.
 
 ## Aviso médico
 

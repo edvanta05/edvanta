@@ -1,7 +1,7 @@
 ---
 title: "Stewardship farmacéutico: el rol del farmacéutico en los programas PROA"
 meta_title: "PROA: rol del químico farmacéutico y cómo medirlo"
-meta_description: "PROA en Colombia: rol del químico farmacéutico, equipo según la Resolución 2471 de 2022, preautorización, auditoría, DDD, DOT e indicadores."
+meta_description: "PROA para químicos farmacéuticos: equipo según la Resolución 2471 de 2022, preautorización, auditoría con retroalimentación, DDD, DOT e indicadores."
 slug: "/articulos/stewardship-farmaceutico-proa-optimizacion-antimicrobianos"
 canonical: "https://edvanta.co/articulos/stewardship-farmaceutico-proa-optimizacion-antimicrobianos"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico participando en un programa PROA"
 og_title: "PROA: rol del químico farmacéutico y cómo medirlo"
-og_description: "PROA en Colombia: rol del químico farmacéutico, equipo según la Resolución 2471 de 2022, preautorización, auditoría, DDD, DOT e indicadores."
+og_description: "PROA para químicos farmacéuticos: equipo según la Resolución 2471 de 2022, preautorización, auditoría con retroalimentación, DDD, DOT e indicadores."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -45,6 +45,8 @@ Esta guía trata cómo montar y medir el programa. Para revisar una fórmula con
 En 2021, las bacterias resistentes se asociaron con 4,71 millones de muertes en el mundo, y 1,14 millones se atribuyen directamente a ellas [4]. La resistencia no se frena solo con medicamentos nuevos: también hay que usar bien los que quedan.
 
 Una revisión de estudios hospitalarios encontró que los programas se asociaron con 51 % menos bacterias gramnegativas multirresistentes, 37 % menos *Staphylococcus aureus* resistente a meticilina y 32 % menos infección por *Clostridioides difficile*. No cambiaron todos los tipos de resistencia, y los estudios eran muy distintos entre sí [2].
+
+> **Material para preparar su lugar en el comité.** El ebook [Poblaciones especiales y antimicrobianos](/ebooks/poblaciones-especiales-y-antimicrobianos) agrupa PROA, uso racional, PK/PD de antibióticos y ajuste de dosis para químicos farmacéuticos. Cuesta COP 100.000. En la ficha está la lista de capítulos: léala antes de comprar.
 
 ## ¿Quiénes forman el equipo según la norma colombiana?
 
@@ -207,7 +209,7 @@ En segundo nivel, la resolución permite que lidere un internista, pediatra, mé
 
 ### ¿Qué curso o capacitación necesita el farmacéutico de un PROA?
 
-Tres temas: farmacocinética, microbiología clínica y manejo de datos. En Edvanta puede empezar por el [curso de farmacología clínica](/curso-de-farmacologia-clinica). Reunimos además opciones de otras instituciones en la página del [curso de antibiotic stewardship](/curso-de-antibiotic-stewardship) y en la [guía de cursos de antibióticos y resistencia](/articulos/cursos-de-antibioticos-y-resistencia-antimicrobiana). Son capacitaciones útiles para químicos farmacéuticos y educación continua para regentes.
+Tres temas: farmacocinética, microbiología clínica y manejo de datos. Puede empezar por el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin. Reunimos además opciones de otras instituciones en la página del [curso de antibiotic stewardship](/curso-de-antibiotic-stewardship) y en la [guía de cursos de antibióticos y resistencia](/articulos/cursos-de-antibioticos-y-resistencia-antimicrobiana). Son capacitaciones útiles para químicos farmacéuticos y educación continua para regentes.
 
 ## Lista de verificación del programa
 

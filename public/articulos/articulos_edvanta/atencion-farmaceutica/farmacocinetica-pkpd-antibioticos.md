@@ -25,6 +25,8 @@ Las fórmulas, con ejercicios resueltos, están en [farmacocinética clínica y 
 
 Un informe «sensible» supone una dosis correcta y un sitio al que el fármaco llega. No garantiza el resultado si la dosis es baja o si hay un absceso sin drenar.
 
+> **La dosis del antibiótico pasa por el riñón.** El [curso de farmacología renal](/curso-de-farmacologia-renal) de Edvanta estudia la nefrotoxicidad por aminoglucósidos y vancomicina, y los cambios farmacocinéticos de la enfermedad renal. No es un curso de antibióticos. Son 20 horas para químicos farmacéuticos: COP 100.000 en los primeros 7 días y COP 143.000 después, con certificado de educación informal. Vea gratis la primera unidad antes de comprar.
+
 ## ¿Cuáles son los tres patrones PK/PD?
 
 **Tabla 2.** Índice que predice el efecto y metas usadas en adultos críticos [1]
@@ -146,7 +148,7 @@ Porque su vida media es de unas 4 horas [15], frente a 1 hora del meropenem [16]
 
 ### ¿Con qué curso puedo reforzar farmacocinética?
 
-El [curso de farmacología clínica de Edvanta](/curso-de-farmacologia-clinica) repasa las bases. Para capacitación en programas hospitalarios, revise el [curso de stewardship y PROA](/articulos/curso-stewardship-farmaceutico-proa).
+El [curso de farmacología clínica de Edutin](/curso-de-farmacologia-clinica) repasa las bases. Para capacitación en programas hospitalarios, revise el [curso de stewardship y PROA](/articulos/curso-stewardship-farmaceutico-proa).
 
 ## ¿Cuándo avisar de inmediato al médico?
 
@@ -165,6 +167,8 @@ Las metas de las tablas vienen de estudios en adultos críticos y algunas son de
 - [PROA: el rol del farmacéutico](/articulos/stewardship-farmaceutico-proa-optimizacion-antimicrobianos)
 - [Betalactámicos: clasificación](/articulos/betalactamicos-clasificacion)
 - [Carbapenémicos](/articulos/carbapenemicos-antibioticos)
+
+> **Para tenerlo a mano en la ronda.** El ebook [Poblaciones especiales y antimicrobianos](/ebooks/poblaciones-especiales-y-antimicrobianos), COP 100.000, trae PK/PD, uso racional, PROA y ajuste renal y hepático. Si prefiere clases con casos, está el [curso de farmacología renal](/curso-de-farmacologia-renal), COP 100.000 en los primeros 7 días, con certificado de educación informal. Compare los dos temarios antes de comprar.
 
 ## Referencias
 

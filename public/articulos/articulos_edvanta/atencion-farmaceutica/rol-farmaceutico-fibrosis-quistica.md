@@ -1,7 +1,7 @@
 ---
 title: "Rol del farmacéutico clínico en fibrosis quística: manejo integral"
 meta_title: "Farmacéutico clínico en fibrosis quística: guía completa"
-meta_description: "Rol del farmacéutico clínico en fibrosis quística: moduladores de CFTR, control hepático, interacciones, enzimas pancreáticas, adherencia y caso docente."
+meta_description: "Fibrosis quística para químicos farmacéuticos: moduladores de CFTR, control hepático, interacciones, enzimas pancreáticas y un caso docente resuelto."
 slug: "/articulos/rol-farmaceutico-fibrosis-quistica"
 canonical: "https://edvanta.co/articulos/rol-farmaceutico-fibrosis-quistica"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico clínico revisando el tratamiento de un paciente con fibrosis quística"
 og_title: "Farmacéutico clínico en fibrosis quística: guía completa"
-og_description: "Rol del farmacéutico clínico en fibrosis quística: moduladores de CFTR, control hepático, interacciones, enzimas pancreáticas, adherencia y caso docente."
+og_description: "Fibrosis quística para químicos farmacéuticos: moduladores de CFTR, control hepático, interacciones, enzimas pancreáticas y un caso docente resuelto."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -42,6 +42,8 @@ El farmacéutico clínico revisa todos los medicamentos de la persona con fibros
 Es una enfermedad genética recesiva. Las variantes del gen *CFTR* alteran las secreciones y llevan a infección crónica de los bronquios y obstrucción progresiva [5]. También afecta páncreas, hígado, intestino, huesos y metabolismo de la glucosa [6].
 
 En Colombia no hay un registro nacional específico. Un análisis de los registros de atención (RIPS) de 2015 a 2024 encontró 5,64 casos atendidos por cada 100.000 menores de 20 años, con poco uso de espirometría y de pruebas genéticas [7]. Es un dato administrativo: no equivale a la prevalencia real.
+
+> **La base que más se usa en este campo.** El [curso de farmacología respiratoria](/curso-de-farmacologia-respiratoria) de Edvanta enseña broncodilatadores, dispositivos de inhalación y educación del paciente. No es un curso de fibrosis quística, pero prepara para entender buena parte de la lista de medicamentos. Dura 20 horas y vale COP 100.000 en los primeros 7 días (COP 143.000 después), con certificado de educación informal. Puedes ver gratis la primera unidad antes de comprar.
 
 ## ¿Qué tratamientos encontrarás en la lista?
 
@@ -182,10 +184,12 @@ Base sólida en farmacología respiratoria, antibióticos, interacciones por CYP
 
 ## Para seguir aprendiendo
 
-- La base respiratoria se trabaja en el [curso de farmacología respiratoria](/curso-de-farmacologia-respiratoria) de Edvanta. Revisa también todos los [cursos para químicos farmacéuticos](/cursos).
+- Revisa todos los [cursos para químicos farmacéuticos](/cursos) de Edvanta.
 - Lecturas que completan esta guía: [adherencia terapéutica](/articulos/adherencia-terapeutica-intervenciones-efectivas), [interacciones medicamentosas](/articulos/interacciones-medicamentosas-deteccion-manejo) y [plan de cuidados farmacoterapéutico](/articulos/plan-cuidados-farmacoterapeutico-diseno-seguimiento).
 - Si estás decidiendo tu especialidad: [razones para formarte en fibrosis quística](/articulos/5-razones-especializarte-atencion-farmaceutica-fibrosis-quistica).
 - Curso externo: [Atención Farmacéutica en Fibrosis Quística, en Hotmart](https://go.hotmart.com/A107041181P).
+
+> **Para la otra mitad del tratamiento.** Las enzimas pancreáticas tienen clase propia en el [curso de farmacología gastrointestinal](/curso-de-farmacologia-gastrointestinal): 20 horas, COP 100.000 en los primeros 7 días y certificado de educación informal. El ebook [Poblaciones especiales y antimicrobianos](/ebooks/poblaciones-especiales-y-antimicrobianos), de COP 100.000, dedica un capítulo a la fibrosis quística. Revisa los temarios antes de comprar.
 
 ## Aviso médico
 

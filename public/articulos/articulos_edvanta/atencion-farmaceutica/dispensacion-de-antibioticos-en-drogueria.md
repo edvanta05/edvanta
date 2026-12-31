@@ -17,6 +17,8 @@ Poco, según los estudios disponibles:
 
 Son estudios de una sola ciudad cada uno y con métodos distintos, así que no se pueden comparar como una tendencia. Una razón frecuente es la dificultad para conseguir cita médica [3,5]. Reconocerla ayuda a responder con respeto, pero no autoriza la venta.
 
+> **Decir «sin fórmula no» sin perder al cliente.** El [curso de servicio al cliente y comunicación con el paciente](/curso-de-servicio-al-cliente) de Edvanta practica la explicación clara y el manejo de quejas en droguerías y farmacias. No enseña antibióticos: enseña a sostener la conversación. Son 14 horas, COP 60.000 en los primeros 7 días y COP 86.000 después, con certificado de educación informal. Conozca gratis la primera unidad antes de comprar.
+
 ## ¿Qué debe tener la fórmula?
 
 El Decreto 780 de 2016 pide, cuando apliquen, estos datos [1]:
@@ -163,7 +165,7 @@ El decreto acepta la prescripción por medio electrónico [1]. Verifique los mis
 
 ### ¿Qué curso sirve para mejorar en el mostrador?
 
-Busque una capacitación con casos de dispensación, interacciones y consejería. El [curso de farmacología clínica de Edvanta](/curso-de-farmacologia-clinica) refuerza las bases. También comparamos otros [cursos para regentes y auxiliares de farmacia](/articulos/cursos-para-regentes-y-auxiliares-de-farmacia).
+Busque una capacitación con casos de dispensación, interacciones y consejería. El [curso de farmacología clínica de Edutin](/curso-de-farmacologia-clinica) refuerza las bases. También comparamos otros [cursos para regentes y auxiliares de farmacia](/articulos/cursos-para-regentes-y-auxiliares-de-farmacia).
 
 ## Límites de esta guía
 
@@ -175,6 +177,8 @@ Las tablas reúnen los problemas más frecuentes, no todos. Antes de decidir, co
 - [Farmacocinética y farmacodinamia de los antibióticos](/articulos/farmacocinetica-pkpd-antibioticos)
 - [Vademécum: antibióticos de uso ambulatorio](/vademecum/antibioticos-de-uso-ambulatorio)
 - [Antibióticos: para qué sirven y qué tipos hay](/articulos/antibioticos-para-que-sirven-tipos)
+
+> **Consulta rápida en el mostrador.** El ebook [Antibióticos de uso ambulatorio](/ebooks/vademecum-antibioticos-de-uso-ambulatorio) del Vademécum Edvanta reúne 17 monografías para profesionales, por COP 100.000. Para la atención, el [curso de servicio al cliente](/curso-de-servicio-al-cliente) cuesta COP 60.000 en los primeros 7 días e incluye certificado de educación informal. Revise la lista de moléculas antes de comprar.
 
 ## Referencias
 

@@ -112,6 +112,8 @@ Sí. Se puede preparar una sesión cerrada según las brechas y los perfiles del
 
 Escribe la tarea que más te está costando este mes. Después revisa el [calendario de webinars](/webinars) y elige solo si hay una sesión que la toque. Si no la hay, deja tu correo para recibir el aviso y lleva la pregunta a la [comunidad de Edvanta](/comunidad).
 
+> **Si la tarea pide más que una hora.** Para cerrar una desviación antes de una auditoría, el [curso de desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa) dura 20 horas y cuesta COP 120.000 en los primeros 7 días (COP 171.000 después). Para la conversación con el paciente en la droguería, el de [servicio al cliente](/curso-de-servicio-al-cliente) dura 14 horas y cuesta COP 60.000 (COP 86.000 después). Los dos tienen evaluación, certificado de educación informal y primera unidad gratis.
+
 ## Referencias
 
 1. Froehlich L, Niedrich J, Hattesohl DBR, Behrends U, Kedor C, Haas JP, et al. Evaluation of a Webinar to Increase Health Professionals' Knowledge about Myalgic Encephalomyelitis/Chronic Fatigue Syndrome (ME/CFS). Healthcare (Basel). 2023;11(15). doi: [10.3390/healthcare11152186](https://doi.org/10.3390/healthcare11152186). PMID: [37570426](https://pubmed.ncbi.nlm.nih.gov/37570426/).

@@ -1,7 +1,7 @@
 ---
 title: "Plan de cuidados farmacoterapéutico: diseño, implementación y seguimiento"
 meta_title: "Plan de cuidados farmacoterapéutico: cómo diseñarlo"
-meta_description: "Plan de cuidados farmacoterapéutico paso a paso: metas medibles, prioridades, responsables, intervalos de control con fuente y un caso resuelto."
+meta_description: "Plan de cuidados farmacoterapéutico para químicos farmacéuticos: metas medibles, prioridades, responsables, fechas de control y un caso resuelto."
 slug: "/articulos/plan-cuidados-farmacoterapeutico-diseno-seguimiento"
 canonical: "https://edvanta.co/articulos/plan-cuidados-farmacoterapeutico-diseno-seguimiento"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "11 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico diseñando un plan de cuidados farmacoterapéutico"
 og_title: "Plan de cuidados farmacoterapéutico: cómo diseñarlo"
-og_description: "Plan de cuidados farmacoterapéutico paso a paso: metas medibles, prioridades, responsables, intervalos de control con fuente y un caso resuelto."
+og_description: "Plan de cuidados farmacoterapéutico para químicos farmacéuticos: metas medibles, prioridades, responsables, fechas de control y un caso resuelto."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -51,6 +51,8 @@ El plan de cuidados farmacoterapéutico es el acuerdo escrito que dice qué se q
 | Fecha y medio | ¿Cuándo y cómo se revisa? | Llamada el día 15; cita en la semana 8 |
 
 Una lista de medicamentos actualizada va siempre con el plan, y una copia se entrega a la persona.
+
+> **Un plan se escribe mejor cuando dominas la enfermedad.** Dos cursos de Edvanta para químicos farmacéuticos dan esa base y trabajan el seguimiento: [farmacoterapia de la hipertensión arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial) y [farmacoterapia de la diabetes](/curso-de-farmacoterapia-de-la-diabetes). Cada uno tiene 20 horas y cuesta COP 100.000 en los primeros 7 días (COP 143.000 después), con certificado de educación informal. En ambos la primera unidad es gratis, así decides antes de comprar.
 
 ## ¿Cómo se escribe una buena meta?
 
@@ -212,9 +214,10 @@ Se aprende haciendo y corrigiendo. Una buena capacitación para químicos farmac
 
 ## Para seguir aprendiendo
 
-- En Edvanta puedes profundizar con el [curso de farmacoterapia de la hipertensión arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial) o el de [farmacoterapia de la diabetes](/curso-de-farmacoterapia-de-la-diabetes).
 - Lecturas relacionadas: [gestión integral de la farmacoterapia](/articulos/gestion-integral-farmacoterapia-fundamentos) y [adherencia terapéutica](/articulos/adherencia-terapeutica-intervenciones-efectivas).
 - Curso externo: [Plan de Cuidados Farmacoterapéutico, en Hotmart](https://go.hotmart.com/S107033035L?dp=1).
+
+> **Elige según el paciente que más ves.** [Hipertensión arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial): metas, grupos de fármacos y adherencia. [Diabetes](/curso-de-farmacoterapia-de-la-diabetes): antidiabéticos, insulinas y seguimiento. COP 100.000 cada curso en los primeros 7 días, con certificado de educación informal. Para el método, el ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica), COP 100.000. Abre las fichas y compara antes de comprar.
 
 ## Aviso médico
 

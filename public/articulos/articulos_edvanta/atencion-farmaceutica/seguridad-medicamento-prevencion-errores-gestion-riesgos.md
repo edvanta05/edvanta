@@ -1,7 +1,7 @@
 ---
 title: "Seguridad del medicamento: prevención de errores y gestión de riesgos en farmacia"
 meta_title: "Seguridad del medicamento: errores y gestión de riesgos"
-meta_description: "Seguridad del medicamento para farmacia: barreras que sí funcionan, análisis de fallas, medicamentos de alto riesgo y plazos de reporte al INVIMA."
+meta_description: "Seguridad del medicamento para químicos farmacéuticos: barreras que funcionan, análisis de fallas, alto riesgo, reporte al INVIMA y curso para aplicarlo."
 slug: "/articulos/seguridad-medicamento-prevencion-errores-gestion-riesgos"
 canonical: "https://edvanta.co/articulos/seguridad-medicamento-prevencion-errores-gestion-riesgos"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico revisando la seguridad de la medicación"
 og_title: "Seguridad del medicamento: errores y gestión de riesgos"
-og_description: "Seguridad del medicamento para farmacia: barreras que sí funcionan, análisis de fallas, medicamentos de alto riesgo y plazos de reporte al INVIMA."
+og_description: "Seguridad del medicamento para químicos farmacéuticos: barreras que funcionan, análisis de fallas, alto riesgo, reporte al INVIMA y curso para aplicarlo."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -52,6 +52,8 @@ La seguridad del medicamento es el trabajo de evitar que un tratamiento cause un
 El último dato se lee con cuidado. Son errores *reportados*. Lo que nadie reporta no aparece.
 
 La OMS pide actuar primero en tres frentes: medicamentos de alto riesgo, personas con muchos medicamentos y traslados entre servicios [5].
+
+> **¿Te toca a ti hacer el análisis de fallas?** El [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) de Edvanta enseña el proceso de ICH Q9(R1): identificar el riesgo, priorizarlo, controlarlo y revisarlo, con sus herramientas. Son 20 horas para químicos farmacéuticos de calidad y de servicios. Cuesta COP 120.000 en los primeros 7 días y COP 171.000 después, con certificado de educación informal. La primera unidad se ve gratis antes de comprar.
 
 ## ¿Por qué fallan los procesos?
 
@@ -189,9 +191,11 @@ La norma exige un programa continuo de capacitación en farmacovigilancia [4]. E
 
 ## Para seguir aprendiendo
 
-- El [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) y el de [operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico) de Edvanta trabajan estos temas.
+- Para auxiliares y regentes, Edvanta prepara el curso en vivo de [operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico): por ahora se registra el interés, sin fecha ni precio.
 - Lecturas que siguen: [conciliación medicamentosa](/articulos/conciliacion-medicamentosa-guia-practica) e [indicadores del servicio farmacéutico](/articulos/indicadores-servicio-farmaceutico).
 - Curso externo: [Seguridad del Medicamento y Problemas Farmacoterapéuticos, en Hotmart](https://go.hotmart.com/P107032755V?dp=1).
+
+> **Dos formas de seguir.** Con clases y evaluación: el [curso de gestión de riesgos](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica), 20 horas, COP 120.000 en los primeros 7 días y certificado de educación informal. Para consulta en el servicio: el ebook [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento), COP 100.000, con capítulos de conciliación, errores, alto riesgo e interacciones. Mira el temario de cada uno antes de comprar.
 
 ## Aviso médico
 

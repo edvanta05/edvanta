@@ -1,7 +1,7 @@
 ---
 title: "Uso racional de antibióticos: el papel del farmacéutico clínico"
 meta_title: "Uso racional de antibióticos: guía para farmacéuticos"
-meta_description: "Uso racional de antibióticos para farmacéuticos: siete preguntas para revisar la fórmula, duración, paso a vía oral, alergia y norma en Colombia."
+meta_description: "Uso racional de antibióticos para químicos farmacéuticos: siete preguntas para revisar la fórmula, duración, paso a vía oral, alergia y norma colombiana."
 slug: "/articulos/antibioticos-uso-racional-resistencia"
 canonical: "https://edvanta.co/articulos/antibioticos-uso-racional-resistencia"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "11 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico clínico revisando un antibiograma para optimizar el tratamiento antimicrobiano"
 og_title: "Uso racional de antibióticos: guía para farmacéuticos"
-og_description: "Uso racional de antibióticos para farmacéuticos: siete preguntas para revisar la fórmula, duración, paso a vía oral, alergia y norma en Colombia."
+og_description: "Uso racional de antibióticos para químicos farmacéuticos: siete preguntas para revisar la fórmula, duración, paso a vía oral, alergia y norma colombiana."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -66,6 +66,8 @@ La lista de 2024 cambió frente a la de 2017 [9]:
 - **Prioridad media:** entre otras, *Streptococcus pneumoniae* resistente a macrólidos y *Haemophilus influenzae* resistente a ampicilina.
 
 *P. aeruginosa* bajó de crítica a alta. Muchos materiales de estudio siguen mostrando la lista anterior.
+
+> **Cuatro capítulos de antimicrobianos para el servicio.** El ebook [Poblaciones especiales y antimicrobianos](/ebooks/poblaciones-especiales-y-antimicrobianos) reúne uso racional, programas PROA, PK/PD y dispensación en droguería, además del ajuste de dosis en riñón e hígado. Está pensado para químicos farmacéuticos y cuesta COP 100.000. Vea el contenido completo antes de comprar.
 
 ## ¿Cómo revisar una prescripción de antibiótico?
 
@@ -174,7 +176,7 @@ Con niveles y función renal. En los últimos años se propone guiar la dosis po
 
 ### ¿Qué curso o capacitación sirve para mejorar en antibióticos?
 
-Busque una formación que trabaje casos, antibiogramas y ajuste de dosis, no solo listas de fármacos. El [curso de farmacología clínica de Edvanta](/curso-de-farmacologia-clinica) refuerza la base de farmacocinética y selección. En [cursos de antibióticos y resistencia antimicrobiana](/articulos/cursos-de-antibioticos-y-resistencia-antimicrobiana) comparamos otras capacitaciones para químicos farmacéuticos y regentes de farmacia.
+Busque una formación que trabaje casos, antibiogramas y ajuste de dosis, no solo listas de fármacos. El [curso de farmacología clínica de Edutin](/curso-de-farmacologia-clinica) refuerza la base de farmacocinética y selección. En [cursos de antibióticos y resistencia antimicrobiana](/articulos/cursos-de-antibioticos-y-resistencia-antimicrobiana) comparamos otras capacitaciones para químicos farmacéuticos y regentes de farmacia.
 
 ## Lista de verificación
 

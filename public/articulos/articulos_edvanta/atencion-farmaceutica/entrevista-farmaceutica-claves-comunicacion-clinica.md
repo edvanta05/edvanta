@@ -1,7 +1,7 @@
 ---
 title: "Entrevista farmacéutica: claves para una comunicación clínica efectiva"
 meta_title: "Entrevista farmacéutica: fases, preguntas y ejemplos"
-meta_description: "Entrevista farmacéutica paso a paso: fases, preguntas para una lista de medicamentos completa, situaciones difíciles, registro y caso docente."
+meta_description: "Entrevista farmacéutica para químicos farmacéuticos: fases, preguntas para una lista completa, situaciones difíciles, registro y curso de comunicación."
 slug: "/articulos/entrevista-farmaceutica-claves-comunicacion-clinica"
 canonical: "https://edvanta.co/articulos/entrevista-farmaceutica-claves-comunicacion-clinica"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico realizando una entrevista clínica a un paciente"
 og_title: "Entrevista farmacéutica: fases, preguntas y ejemplos"
-og_description: "Entrevista farmacéutica paso a paso: fases, preguntas para una lista de medicamentos completa, situaciones difíciles, registro y caso docente."
+og_description: "Entrevista farmacéutica para químicos farmacéuticos: fases, preguntas para una lista completa, situaciones difíciles, registro y curso de comunicación."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -47,6 +47,8 @@ Es el punto de partida del seguimiento. La Resolución 1403 de 2007 nombra cuatr
 La atención farmacéutica está a cargo del químico farmacéutico. En droguerías solo se ofrece si las dirige uno, y el regente de farmacia puede apoyar. En servicios de baja complejidad, el regente y el auxiliar ayudan a recoger información, cada uno según su competencia [3].
 
 La norma también pide comodidad para el usuario y privacidad de la información. Una entrevista en el mostrador, con fila detrás, no cumple ninguna de las dos.
+
+> **Preguntar bien también se entrena.** El [curso de comunicación asertiva](/curso-de-comunicacion-asertiva) de Edvanta trabaja la escucha, los desacuerdos con respeto y el manejo de conflictos, que es donde se atasca una entrevista. Son 14 horas: COP 60.000 en los primeros 7 días, COP 86.000 después. El certificado es de educación informal. Pruebe gratis la primera unidad antes de comprar.
 
 ## ¿Cómo se prepara antes de llamar al paciente?
 
@@ -213,6 +215,8 @@ Varios de los estudios citados son de consultas médicas en Estados Unidos, no d
 - [Técnicas de entrevista para mejorar la adherencia](/articulos/entrevista-farmaceutica-tecnicas-comunicacion)
 - [Método Dáder paso a paso](/articulos/metodo-dader-seguimiento-farmacoterapeutico)
 - [Paciente polimedicado: manejo integral](/articulos/paciente-polidrogado-manejo-integral)
+
+> **Mostrador o consulta.** Para el mostrador, el [curso de servicio al cliente y comunicación con el paciente](/curso-de-servicio-al-cliente); para conversaciones tensas, el de [comunicación asertiva](/curso-de-comunicacion-asertiva). Cada uno son 14 horas y COP 60.000 en los primeros 7 días, con certificado de educación informal. El ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica), COP 100.000, trae dos capítulos de entrevista. Escoja según su puesto antes de comprar.
 
 ## Aviso médico
 

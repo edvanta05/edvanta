@@ -1,7 +1,7 @@
 ---
 title: "FDA Pharmaceutical Quality Training Modules: formación oficial en calidad farmacéutica"
 meta_title: "Módulos de calidad farmacéutica de la FDA: qué estudiar"
-meta_description: "Los módulos de calidad de la FDA son grabaciones de tres eventos. Te decimos qué trae cada uno, un plan de cuatro semanas y cómo aplicarlo en Colombia."
+meta_description: "Módulos de calidad de la FDA para químicos farmacéuticos: qué trae cada grabación, plan de cuatro semanas y curso en español para aplicarlo en planta."
 slug: "/articulos/fda-pharmaceutical-quality-training-modules"
 canonical: "https://edvanta.co/articulos/fda-pharmaceutical-quality-training-modules"
 category: "Calidad farmacéutica"
@@ -11,7 +11,7 @@ date_published: "2026-08-14"
 date_modified: "2026-12-31"
 reading_time: "5 minutos"
 og_title: "Módulos de calidad farmacéutica de la FDA: qué estudiar"
-og_description: "Los módulos de calidad de la FDA son grabaciones de tres eventos. Te decimos qué trae cada uno, un plan de cuatro semanas y cómo aplicarlo en Colombia."
+og_description: "Módulos de calidad de la FDA para químicos farmacéuticos: qué trae cada grabación, plan de cuatro semanas y curso en español para aplicarlo en planta."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---

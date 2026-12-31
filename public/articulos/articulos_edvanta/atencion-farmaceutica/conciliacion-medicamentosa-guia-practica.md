@@ -1,7 +1,7 @@
 ---
 title: "Conciliación medicamentosa: guía práctica para cada transición asistencial"
 meta_title: "Conciliación medicamentosa: guía por transición"
-meta_description: "Guía práctica de conciliación medicamentosa: listas de chequeo para ingreso, UCI, cirugía y egreso, guion para llamar al médico y lista de salida."
+meta_description: "Guía de conciliación medicamentosa para químicos farmacéuticos: listas de chequeo de ingreso, UCI, cirugía y egreso, y guion para llamar al médico."
 slug: "/articulos/conciliacion-medicamentosa-guia-practica"
 canonical: "https://edvanta.co/articulos/conciliacion-medicamentosa-guia-practica"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico realizando conciliación medicamentosa durante el ingreso hospitalario"
 og_title: "Conciliación medicamentosa: guía por transición"
-og_description: "Guía práctica de conciliación medicamentosa: listas de chequeo para ingreso, UCI, cirugía y egreso, guion para llamar al médico y lista de salida."
+og_description: "Guía de conciliación medicamentosa para químicos farmacéuticos: listas de chequeo de ingreso, UCI, cirugía y egreso, y guion para llamar al médico."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -53,6 +53,8 @@ Esta página es la herramienta de trabajo. El método, las definiciones y la evi
 | Consulta o farmacia | Resumen de egreso contra lo que toma | El paciente usa la caja vieja y la nueva |
 
 *Elaboración propia. La guía de la OMS propone conciliar al ingreso, en el traslado y al egreso [2].*
+
+> **Las listas de chequeo, en un libro para el servicio.** El ebook [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento) incluye esta guía por transiciones y la completa con medicamentos de alto riesgo, errores e indicadores. Es útil para el químico farmacéutico que redacta el protocolo de su institución. COP 100.000. Consulta su contenido antes de comprar.
 
 ## Ingreso: ¿qué se resuelve primero?
 
@@ -206,7 +208,7 @@ Pide que los traigan o los muestren. Los suspendidos se separan el mismo día. N
 
 ### ¿Qué curso prepara para conciliar bien?
 
-Se combinan dos habilidades: conocer los medicamentos y saber preguntar. Sirven el [curso de farmacología clínica](/curso-de-farmacologia-clinica) y el [curso de comunicación asertiva](/curso-de-comunicacion-asertiva). Para montar el proceso ayuda la capacitación en [operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico).
+Se combinan dos habilidades: conocer los medicamentos y saber preguntar. Sirven el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin y el [curso de comunicación asertiva](/curso-de-comunicacion-asertiva) de Edvanta. Para montar el proceso ayuda una capacitación en [gestión de calidad farmacéutica](/curso-de-gestion-de-calidad-farmaceutica).
 
 ## Lista de verificación del servicio
 
@@ -226,6 +228,8 @@ Las listas de chequeo son herramientas de trabajo de Edvanta, no instrumentos va
 - Lecturas: [medicamentos de alto riesgo](/articulos/medicamentos-alto-riesgo-estrategias-seguridad), [errores de medicación](/articulos/errores-medicacion-prevencion-sistemas) y [paciente polimedicado](/articulos/paciente-polidrogado-manejo-integral).
 - Cursos de Edvanta: [catálogo de capacitaciones](/cursos).
 - Cursos externos, todos de Edutin: [farmacología clínica](https://edutin.com/sh-7429), [prácticas clínicas](https://edutin.com/sh-20798), [gestión de calidad](https://edutin.com/sh-9060), [auditoría](https://edutin.com/sh-9215) y [gestión del riesgo](https://edutin.com/sh-15970).
+
+> **Para que el proceso no dependa de una persona.** El [curso de gestión de calidad farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) de Edvanta enseña a caracterizar procesos, asignar responsables y diseñar indicadores. Dura 20 horas. Cuesta COP 120.000 en los primeros 7 días y COP 171.000 después, con certificado de educación informal. Entra gratis a la primera unidad antes de comprar.
 
 ## Aviso médico
 

@@ -1,7 +1,7 @@
 ---
 title: "Uso seguro de medicamentos en embarazo y lactancia"
 meta_title: "Medicamentos en embarazo y lactancia: guía farmacéutica"
-meta_description: "Medicamentos en embarazo y lactancia: por qué ya no se usan las letras de la FDA, qué evitar, opciones por enfermedad y caso docente."
+meta_description: "Medicamentos en embarazo y lactancia para químicos farmacéuticos: qué reemplazó las letras de la FDA, qué evitar, opciones por enfermedad y un caso."
 slug: "/articulos/farmacos-embarazo-lactancia-seguridad"
 canonical: "https://edvanta.co/articulos/farmacos-embarazo-lactancia-seguridad"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "11 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico asesorando a una mujer embarazada sobre la seguridad de los medicamentos"
 og_title: "Medicamentos en embarazo y lactancia: guía farmacéutica"
-og_description: "Medicamentos en embarazo y lactancia: por qué ya no se usan las letras de la FDA, qué evitar, opciones por enfermedad y caso docente."
+og_description: "Medicamentos en embarazo y lactancia para químicos farmacéuticos: qué reemplazó las letras de la FDA, qué evitar, opciones por enfermedad y un caso."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -42,6 +42,8 @@ El uso seguro de medicamentos en embarazo y lactancia se decide con tres datos: 
 Porque una letra resumía mal la información. La norma estadounidense de 2014 las retiró y pidió un resumen de riesgos, unas consideraciones clínicas y los datos que los sustentan [1]. La sección de embarazo debe decir de dónde sale cada afirmación, en este orden: datos en humanos, en animales y farmacología. Lactancia tiene su propia sección, con la misma estructura [10].
 
 La diferencia se nota en el mostrador. Dos medicamentos con la misma letra podían tener riesgos distintos: uno con daño fetal comprobado y otro sin estudios. Si una fuente todavía muestra letras, úsala para orientarte y confirma en la ficha técnica vigente.
+
+> **Un libro para las preguntas que llegan sin aviso.** El ebook [Poblaciones especiales y antimicrobianos](/ebooks/poblaciones-especiales-y-antimicrobianos) dedica un capítulo al embarazo y la lactancia, y otros a pediatría, adultos mayores, riñón e hígado. Es para químicos farmacéuticos y vale COP 100.000. Revisa el índice en la ficha antes de comprar.
 
 ## ¿Qué cambia según la semana de embarazo?
 
@@ -181,7 +183,7 @@ Depende del medicamento. Con metformina, por ejemplo, los niveles en la leche so
 
 ### ¿Qué curso sirve para profundizar en este tema?
 
-Uno que trate farmacocinética, porque de ahí salen el paso por la placenta y a la leche. En Edvanta puedes empezar por el [curso de farmacología clínica](/curso-de-farmacologia-clinica) y seguir con capacitaciones por sistema, como [farmacología endocrina](/curso-de-farmacologia-endocrina), útil en tiroides y diabetes.
+Uno que trate farmacocinética, porque de ahí salen el paso por la placenta y a la leche. Puedes empezar por el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin y seguir con capacitaciones por sistema de Edvanta, como [farmacología endocrina](/curso-de-farmacologia-endocrina), útil en tiroides y diabetes.
 
 ## Lista de verificación para la dispensación
 
@@ -203,6 +205,8 @@ Casi todos los datos en embarazo son observacionales: muestran asociaciones y no
 - [Farmacocinética clínica y ajuste de dosis](/articulos/farmacocinetica-clinica-ajuste-de-dosis)
 - [Cómo reportar una reacción adversa paso a paso](/articulos/farmacovigilancia-reporte-ram-paso-a-paso)
 - Todos los [cursos y capacitaciones para químicos farmacéuticos](/cursos)
+
+> **Si las consultas son por diabetes o tiroides.** El [curso de farmacología endocrina](/curso-de-farmacologia-endocrina) de Edvanta estudia esos medicamentos a fondo, en 20 horas. No es un curso de embarazo, pero da la base para entender las opciones. Cuesta COP 100.000 en los primeros 7 días y COP 143.000 después, con certificado de educación informal. La primera unidad es gratis; ábrela antes de comprar.
 
 ## Aviso médico
 

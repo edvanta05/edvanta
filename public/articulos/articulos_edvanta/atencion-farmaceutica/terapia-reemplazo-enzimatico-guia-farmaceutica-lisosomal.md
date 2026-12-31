@@ -1,7 +1,7 @@
 ---
 title: "Terapia de reemplazo enzimático: guía farmacéutica para enfermedades lisosomales"
 meta_title: "Terapia de reemplazo enzimático: guía farmacéutica"
-meta_description: "Terapia de reemplazo enzimático en Gaucher, Fabry, Pompe y mucopolisacaridosis: dosis de ficha, preparación, reacciones de infusión y seguimiento."
+meta_description: "Terapia de reemplazo enzimático para químicos farmacéuticos: Gaucher, Fabry, Pompe y mucopolisacaridosis, preparación, reacciones y seguimiento."
 slug: "/articulos/terapia-reemplazo-enzimatico-guia-farmaceutica-lisosomal"
 canonical: "https://edvanta.co/articulos/terapia-reemplazo-enzimatico-guia-farmaceutica-lisosomal"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "11 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico preparando terapia de reemplazo enzimático"
 og_title: "Terapia de reemplazo enzimático: guía farmacéutica"
-og_description: "Terapia de reemplazo enzimático en Gaucher, Fabry, Pompe y mucopolisacaridosis: dosis de ficha, preparación, reacciones de infusión y seguimiento."
+og_description: "Terapia de reemplazo enzimático para químicos farmacéuticos: Gaucher, Fabry, Pompe y mucopolisacaridosis, preparación, reacciones y seguimiento."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -43,6 +43,8 @@ La terapia de reemplazo enzimático (TRE) aporta por infusión la enzima que fal
 Son trastornos hereditarios en los que una molécula sin degradar se acumula dentro de los lisosomas [1]. El daño depende de qué se acumula y dónde. Por eso una afecta sobre todo el bazo y los huesos, y otra el corazón o el músculo.
 
 En Colombia, una enfermedad huérfana es la crónicamente debilitante, grave, que amenaza la vida y tiene una prevalencia menor de 1 por cada 5.000 personas [4]. La misma ley prevé una red de centros de diagnóstico, centros de tratamiento y farmacias para el suministro y el seguimiento. Ahí hay un papel propio para el químico farmacéutico.
+
+> **La preparación es la parte que más depende de la farmacia.** El [curso de central de mezclas](/curso-de-central-de-mezclas) de Edvanta forma a químicos farmacéuticos en áreas limpias, técnica aséptica, controles ambientales y trazabilidad. Cuesta COP 120.000 en los primeros 7 días y COP 171.000 después. Trae certificado de educación informal; no reemplaza el entrenamiento en cabina que exija su institución. Vea la primera unidad gratis antes de comprar.
 
 ## ¿Cómo funciona la terapia de reemplazo enzimático?
 
@@ -204,6 +206,8 @@ Las pautas se tomaron de fichas técnicas publicadas por la agencia española. N
 - [Medicamentos de alto riesgo: estrategias de seguridad](/articulos/medicamentos-alto-riesgo-estrategias-seguridad)
 - [Adherencia terapéutica: intervenciones efectivas](/articulos/adherencia-terapeutica-intervenciones-efectivas)
 - [Errores de medicación: prevención y sistemas](/articulos/errores-medicacion-prevencion-sistemas)
+
+> **Según su cargo.** Si prepara: [central de mezclas](/curso-de-central-de-mezclas), COP 120.000 en los primeros 7 días. Si tramita: [registro sanitario de medicamentos biológicos](/curso-de-registro-sanitario-de-medicamentos-biologicos), 20 horas, COP 100.000 en el mismo plazo. Los dos dan certificado de educación informal. El ebook [Poblaciones especiales y antimicrobianos](/ebooks/poblaciones-especiales-y-antimicrobianos), COP 100.000, incluye un capítulo sobre estas terapias. Lea las fichas antes de comprar.
 
 ## Aviso médico
 

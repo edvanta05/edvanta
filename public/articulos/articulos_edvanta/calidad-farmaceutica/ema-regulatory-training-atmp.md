@@ -1,7 +1,7 @@
 ---
 title: "EMA Regulatory Training para ATMP: terapias avanzadas y Regulatory Affairs europeo"
 meta_title: "Terapias avanzadas (ATMP): formación de la EMA explicada"
-meta_description: "Qué son las terapias avanzadas, qué módulos gratuitos ofrece la EMA en TransMed Academy y qué debe estudiar primero un químico farmacéutico en Colombia."
+meta_description: "Terapias avanzadas (ATMP) para químicos farmacéuticos: qué son, módulos gratuitos de la EMA y qué curso de biológicos estudiar primero en Colombia."
 slug: "/articulos/ema-regulatory-training-atmp"
 canonical: "https://edvanta.co/articulos/ema-regulatory-training-atmp"
 category: "Calidad farmacéutica"
@@ -11,7 +11,7 @@ date_published: "2026-08-14"
 date_modified: "2026-12-31"
 reading_time: "6 minutos"
 og_title: "Terapias avanzadas (ATMP): formación de la EMA explicada"
-og_description: "Qué son las terapias avanzadas, qué módulos gratuitos ofrece la EMA en TransMed Academy y qué debe estudiar primero un químico farmacéutico en Colombia."
+og_description: "Terapias avanzadas (ATMP) para químicos farmacéuticos: qué son, módulos gratuitos de la EMA y qué curso de biológicos estudiar primero en Colombia."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---

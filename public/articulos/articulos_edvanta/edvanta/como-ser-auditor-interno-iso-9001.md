@@ -1,7 +1,7 @@
 ---
 title: "Cómo ser auditor interno ISO 9001: requisitos, salario y plan de carrera"
 meta_title: "Cómo ser auditor interno ISO 9001: guía 2026"
-meta_description: "Cómo ser auditor interno ISO 9001: requisitos, cambios de ISO 9001:2026 e ISO 19011:2026, plan de carrera y cómo averiguar el salario."
+meta_description: "Cómo ser auditor interno ISO 9001: requisitos, cambios de 2026, plan de carrera y salario. Con cursos de auditoría para químicos farmacéuticos."
 slug: "/articulos/como-ser-auditor-interno-iso-9001"
 canonical: "https://edvanta.co/articulos/como-ser-auditor-interno-iso-9001"
 category: "Profesiones"
@@ -11,7 +11,7 @@ date_published: "2026-07-17"
 date_modified: "2026-12-31"
 reading_time: "11 minutos"
 og_title: "Cómo ser auditor interno ISO 9001: guía 2026"
-og_description: "Cómo ser auditor interno ISO 9001: requisitos, cambios de ISO 9001:2026 e ISO 19011:2026, plan de carrera y cómo averiguar el salario."
+og_description: "Cómo ser auditor interno ISO 9001: requisitos, cambios de 2026, plan de carrera y salario. Con cursos de auditoría para químicos farmacéuticos."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
@@ -48,6 +48,8 @@ Comprueba, con evidencias, si el sistema de gestión funciona como dice la norma
 La ISO distingue tres tipos de auditoría. La interna o de primera parte la hace la organización, o alguien en su nombre. La de segunda parte se hace a proveedores. La de tercera parte es la de certificación o la de una autoridad [1].
 
 ¿Sirve auditar? En la atención en salud, una revisión de 292 estudios encontró que auditar la práctica y devolver los resultados mejora el desempeño, aunque el tamaño del efecto varía. Funciona mejor si hay un plan de acción concreto y si la retroalimentación es verbal y escrita [2]. Esos estudios miden auditoría clínica, no auditorías ISO, pero la enseñanza es útil: un informe sin plan cambia poco.
+
+> **Si tu campo es el farmacéutico.** El [curso de auditoría de calidad farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) de Edvanta enseña a planear según ISO 19011, entrevistar, clasificar hallazgos y revisar un servicio farmacéutico. Dura 20 horas y cuesta COP 120.000 en los primeros 7 días; pasado ese plazo, COP 171.000. El certificado es de educación informal: no es una certificación de auditor expedida por un organismo. Empieza gratis por la primera unidad.
 
 ## Qué cambió en 2026
 
@@ -181,6 +183,8 @@ Depende del sector. En dispositivos médicos, ISO 13485; en ambiente, ISO 14001;
 ## Tu siguiente paso
 
 Pregunta en tu empresa cuándo es la próxima auditoría interna y pide acompañarla como observador. Mientras tanto, practica: escribe un hallazgo con criterio, evidencia y conclusión sobre algo que veas mañana.
+
+> **Para la fase 1 y la fase 2.** Primero la norma, con el [curso de gestión de calidad farmacéutica](/curso-de-gestion-de-calidad-farmaceutica); luego la técnica, con el de [auditoría](/curso-de-auditoria-de-calidad-farmaceutica). COP 120.000 cada uno en los primeros 7 días, con certificado de educación informal. Entre una auditoría y otra puedes leer el ebook [de auditoría farmacéutica dedicado a las competencias del auditor](/ebooks/auditoria-de-calidad-farmaceutica-guia-profesional-vol-2), COP 100.000.
 
 ## Referencias
 

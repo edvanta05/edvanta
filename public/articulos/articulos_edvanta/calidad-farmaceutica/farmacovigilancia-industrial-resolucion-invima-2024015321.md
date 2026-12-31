@@ -1,7 +1,7 @@
 ---
 title: "Farmacovigilancia industrial en Colombia: guía completa de la Resolución INVIMA 2024015321 de 2024"
 meta_title: "Farmacovigilancia industrial: Resolución 2024015321 INVIMA"
-meta_description: "Qué exige la Resolución INVIMA 2024015321 de 2024: responsable, plazos de 15 y 90 días, alertas, PSUR, PGR y terceros, artículo por artículo y con lista."
+meta_description: "Resolución INVIMA 2024015321 para químicos farmacéuticos: responsable, plazos de 15 y 90 días, PSUR, PGR, terceros y lista para revisar tu programa."
 slug: "/articulos/farmacovigilancia-industrial-resolucion-invima-2024015321"
 canonical: "https://edvanta.co/articulos/farmacovigilancia-industrial-resolucion-invima-2024015321"
 category: "Calidad farmacéutica"
@@ -11,7 +11,7 @@ date_published: "2026-09-22"
 date_modified: "2026-12-31"
 reading_time: "8 minutos"
 og_title: "Farmacovigilancia industrial: Resolución 2024015321 INVIMA"
-og_description: "Qué exige la Resolución INVIMA 2024015321 de 2024: responsable, plazos de 15 y 90 días, alertas, PSUR, PGR y terceros, artículo por artículo y con lista."
+og_description: "Resolución INVIMA 2024015321 para químicos farmacéuticos: responsable, plazos de 15 y 90 días, PSUR, PGR, terceros y lista para revisar tu programa."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---

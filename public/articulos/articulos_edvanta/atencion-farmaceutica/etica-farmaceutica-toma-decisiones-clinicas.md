@@ -1,7 +1,7 @@
 ---
 title: "Ética farmacéutica en la toma de decisiones clínicas"
 meta_title: "Ética farmacéutica: cómo decidir en casos difíciles"
-meta_description: "Ética farmacéutica con casos resueltos: método de seis pasos, qué dice la ley colombiana sobre autonomía, reserva y regalos, y cómo documentar la decisión."
+meta_description: "Ética farmacéutica para químicos farmacéuticos: método de seis pasos, autonomía, reserva y regalos en la ley colombiana, y casos difíciles resueltos."
 slug: "/articulos/etica-farmaceutica-toma-decisiones-clinicas"
 canonical: "https://edvanta.co/articulos/etica-farmaceutica-toma-decisiones-clinicas"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico reflexionando sobre un dilema ético en la práctica clínica"
 og_title: "Ética farmacéutica: cómo decidir en casos difíciles"
-og_description: "Ética farmacéutica con casos resueltos: método de seis pasos, qué dice la ley colombiana sobre autonomía, reserva y regalos, y cómo documentar la decisión."
+og_description: "Ética farmacéutica para químicos farmacéuticos: método de seis pasos, autonomía, reserva y regalos en la ley colombiana, y casos difíciles resueltos."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -56,6 +56,8 @@ En Colombia no son solo teoría. La Ley 1164 de 2007 los pide a quien ejerce una
 *Elaborada con la Ley 1164 de 2007 [3]. Los ejemplos son propios.*
 
 Un detalle de la norma suele pasarse por alto: también se responde por la *omisión* que pone en peligro a alguien [3]. Ver un problema y guardar silencio no es neutral.
+
+> **¿Tus dilemas vienen de muestras, eventos o regalos?** El [curso de publicidad y promoción ética de medicamentos](/curso-de-publicidad-y-promocion-etica-de-medicamentos) de Edvanta trata qué se puede anunciar en Colombia, las muestras, los eventos y la revisión de campañas. Son 6 horas y cuesta COP 80.000 en los primeros 7 días; después, COP 114.000. Trae certificado de educación informal. Hay una primera unidad gratis para mirarla antes de comprar.
 
 ## ¿Es un dilema o es una falta?
 
@@ -196,6 +198,8 @@ Es una orientación educativa y no un concepto jurídico. Las leyes se citan com
 
 - Lecturas: [técnicas de entrevista farmacéutica](/articulos/entrevista-farmaceutica-tecnicas-comunicacion), [criterios de Beers en adultos mayores](/articulos/farmacos-geriatricos-criterios-beers) y [qué es la atención farmacéutica](/articulos/que-es-atencion-farmaceutica).
 - Cursos: [catálogo de Edvanta](/cursos) y, en Edutin, [gestión del riesgo](https://edutin.com/sh-15970).
+
+> **Sigue por donde más te cueste decidir.** Relación con la industria: [curso de publicidad y promoción ética](/curso-de-publicidad-y-promocion-etica-de-medicamentos), 6 horas, COP 80.000 en los primeros 7 días. Conversaciones difíciles: [comunicación asertiva](/curso-de-comunicacion-asertiva), 14 horas, COP 60.000 en el mismo plazo. Ambos dan certificado de educación informal. El ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica), COP 100.000, incluye un capítulo de ética. Compáralos antes de comprar.
 
 ## Aviso médico
 

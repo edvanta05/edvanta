@@ -1,7 +1,7 @@
 ---
 title: "Atención farmacéutica en pacientes crónicos: modelo de gestión"
 meta_title: "Atención farmacéutica en pacientes crónicos: guía"
-meta_description: "Atención farmacéutica en pacientes crónicos: puntaje para priorizar, seis piezas del servicio, seguimiento y resultados que la evidencia sostiene."
+meta_description: "Atención a pacientes crónicos para químicos farmacéuticos: puntaje para priorizar, seis piezas del servicio, seguimiento, evidencia y cursos por tema."
 slug: "/articulos/atencion-farmaceutica-pacientes-cronico"
 canonical: "https://edvanta.co/articulos/atencion-farmaceutica-pacientes-cronico"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico gestionando la atención de pacientes crónicos en un modelo integrado"
 og_title: "Atención farmacéutica en pacientes crónicos: guía"
-og_description: "Atención farmacéutica en pacientes crónicos: puntaje para priorizar, seis piezas del servicio, seguimiento y resultados que la evidencia sostiene."
+og_description: "Atención a pacientes crónicos para químicos farmacéuticos: puntaje para priorizar, seis piezas del servicio, seguimiento, evidencia y cursos por tema."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -55,6 +55,8 @@ Al revisar 25 estudios que lo aplicaron en atención primaria, 18 informaron mej
 | Comunidad | Grupos de apoyo, programas de la EPS o del municipio |
 
 La pieza que más falta es la segunda. Sin una lista, atiendes al que llega y pierdes al que más te necesita.
+
+> **Tres enfermedades llenan casi cualquier programa de crónicos.** Para cada una hay un curso de Edvanta hecho para químicos farmacéuticos: [hipertensión arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial), [diabetes](/curso-de-farmacoterapia-de-la-diabetes) y [asma y EPOC](/curso-de-farmacoterapia-del-asma-y-la-epoc). Todos duran 20 horas y cuestan COP 100.000 en los primeros 7 días (COP 143.000 después), con certificado de educación informal. Empieza por la primera unidad gratis del que más necesites antes de comprar.
 
 ## ¿A quién atender primero?
 
@@ -187,9 +189,10 @@ Una formación en las enfermedades que más verás: hipertensión, diabetes y EP
 
 ## Para seguir aprendiendo
 
-- En Edvanta: [farmacoterapia del asma y la EPOC](/curso-de-farmacoterapia-del-asma-y-la-epoc), [farmacoterapia de la diabetes](/curso-de-farmacoterapia-de-la-diabetes) y [farmacoterapia de la hipertensión arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial).
 - Lecturas relacionadas: [paciente polimedicado](/articulos/paciente-polidrogado-manejo-integral) y [adherencia terapéutica](/articulos/adherencia-terapeutica-intervenciones-efectivas).
 - Cursos externos: [gestión de calidad de Edutin](https://edutin.com/sh-9060) y [prácticas clínicas de Edutin](https://edutin.com/sh-20798).
+
+> **Arma tu formación por prioridad.** Si tu puntaje pone primero la presión alta, ve al [curso de hipertensión](/curso-de-farmacoterapia-de-la-hipertension-arterial); si son las insulinas, al de [diabetes](/curso-de-farmacoterapia-de-la-diabetes); si son los inhaladores, al de [asma y EPOC](/curso-de-farmacoterapia-del-asma-y-la-epoc). COP 100.000 cada uno en los primeros 7 días, con certificado de educación informal. El ebook [Atención farmacéutica en enfermedades crónicas](/ebooks/atencion-farmaceutica-en-enfermedades-cronicas), COP 100.000, resume ocho temas. Decide cuál toca primero antes de comprar.
 
 ## Aviso médico
 

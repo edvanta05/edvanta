@@ -1,7 +1,7 @@
 ---
 title: "Interacciones medicamentosas: cómo detectarlas y manejarlas"
 meta_title: "Interacciones medicamentosas: detección y manejo"
-meta_description: "Interacciones medicamentosas para farmacia: mecanismos, diez combinaciones clave, cómo decidir si una alerta importa y un caso resuelto con fuentes."
+meta_description: "Interacciones medicamentosas para químicos farmacéuticos: mecanismos, diez combinaciones clave, cómo decidir si una alerta importa y un caso resuelto."
 slug: "/articulos/interacciones-medicamentosas-deteccion-manejo"
 canonical: "https://edvanta.co/articulos/interacciones-medicamentosas-deteccion-manejo"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico analizando interacciones medicamentosas en el perfil farmacoterapéutico de un paciente"
 og_title: "Interacciones medicamentosas: detección y manejo"
-og_description: "Interacciones medicamentosas para farmacia: mecanismos, diez combinaciones clave, cómo decidir si una alerta importa y un caso resuelto con fuentes."
+og_description: "Interacciones medicamentosas para químicos farmacéuticos: mecanismos, diez combinaciones clave, cómo decidir si una alerta importa y un caso resuelto."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -49,6 +49,8 @@ En Colombia, un grupo de 264 personas con 15 o más medicamentos tenía, en prom
 - edad avanzada, daño renal o hepático;
 - un medicamento de margen estrecho: warfarina, digoxina, litio, metotrexato, inmunosupresores;
 - un cambio reciente. *Casi toda interacción empieza cuando algo entra o sale*.
+
+> **Donde más duele una interacción: la anticoagulación.** El [curso de anticoagulantes y antiagregantes](/curso-de-anticoagulantes-y-antiagregantes) de Edvanta tiene una clase sobre las interacciones de la warfarina con medicamentos y alimentos, y sigue con anticoagulantes orales directos, pruebas de laboratorio y reversión. Son 20 horas para químicos farmacéuticos: COP 100.000 en los primeros 7 días, COP 143.000 después. Da certificado de educación informal y deja ver gratis la primera unidad antes de comprar.
 
 ## ¿Cómo se producen?
 
@@ -206,9 +208,10 @@ Una buena capacitación en interacciones enseña a priorizar y trabaja con casos
 
 ## Para seguir aprendiendo
 
-- En Edvanta: [curso de farmacología clínica](/curso-de-farmacologia-clinica) y [curso de anticoagulantes y antiagregantes](/curso-de-anticoagulantes-y-antiagregantes).
 - Lecturas relacionadas: [paciente polimedicado](/articulos/paciente-polidrogado-manejo-integral), [anticoagulación](/articulos/anticoagulacion-manejo-farmaceutico) y [farmacocinética clínica](/articulos/farmacocinetica-clinica-ajuste-de-dosis).
 - Cursos externos: [farmacología clínica de Edutin](https://edutin.com/sh-7429) y [farmacología cardiovascular de Edutin](https://edutin.com/sh-20799).
+
+> **Practica con el grupo de mayor riesgo.** [Curso de anticoagulantes y antiagregantes](/curso-de-anticoagulantes-y-antiagregantes): 20 horas, casos de sangrado y seguimiento, COP 100.000 en los primeros 7 días, certificado de educación informal. El ebook [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento), COP 100.000, suma polifarmacia, conciliación y alto riesgo. Revisa ambos índices antes de comprar.
 
 ## Aviso médico
 

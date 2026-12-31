@@ -1,7 +1,7 @@
 ---
 title: "FDA Generic Drugs Forum 2026: grabaciones y diapositivas oficiales para Regulatory Affairs"
 meta_title: "FDA Generic Drugs Forum 2026: temas y guía de estudio"
-meta_description: "Qué se trató en el foro de genéricos de la FDA: bioequivalencia, nitrosaminas, DMF, integridad de datos. Qué ver primero y qué aplica en Colombia."
+meta_description: "Foro de genéricos de la FDA 2026 para químicos farmacéuticos: bioequivalencia, nitrosaminas, DMF, qué ver primero y curso para aplicarlo en Colombia."
 slug: "/articulos/fda-generic-drugs-forum-2026"
 canonical: "https://edvanta.co/articulos/fda-generic-drugs-forum-2026"
 category: "Calidad farmacéutica"
@@ -11,7 +11,7 @@ date_published: "2026-08-14"
 date_modified: "2026-12-31"
 reading_time: "6 minutos"
 og_title: "FDA Generic Drugs Forum 2026: temas y guía de estudio"
-og_description: "Qué se trató en el foro de genéricos de la FDA: bioequivalencia, nitrosaminas, DMF, integridad de datos. Qué ver primero y qué aplica en Colombia."
+og_description: "Foro de genéricos de la FDA 2026 para químicos farmacéuticos: bioequivalencia, nitrosaminas, DMF, qué ver primero y curso para aplicarlo en Colombia."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---

@@ -114,6 +114,8 @@ No como programa. Ofrece cursos con revisión docente de las actividades, una co
 
 Escribe tu objetivo en una frase y el nombre de una persona a la que podrías pedirle 20 minutos. Envía el mensaje esta semana.
 
+> **Si te gusta acompañar a otros.** El [curso de liderazgo y trabajo en equipo](/curso-de-liderazgo-y-trabajo-en-equipo) de Edvanta trabaja el paso de técnico a líder: delegar, conducir reuniones y gestionar el cambio. Son 18 horas; COP 80.000 en los primeros 7 días y COP 114.000 después, con certificado de educación informal. La primera unidad se puede ver gratis.
+
 ## Referencias
 
 1. Sambunjak D, Straus SE, Marusić A. Mentoring in academic medicine: a systematic review. JAMA. 2006;296(9):1103-15. doi: [10.1001/jama.296.9.1103](https://doi.org/10.1001/jama.296.9.1103). PMID: [16954490](https://pubmed.ncbi.nlm.nih.gov/16954490/).

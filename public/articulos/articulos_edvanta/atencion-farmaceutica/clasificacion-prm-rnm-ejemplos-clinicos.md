@@ -1,7 +1,7 @@
 ---
 title: "Clasificación de PRM y RNM con ejemplos resueltos"
 meta_title: "Clasificación de PRM y RNM con ejemplos resueltos"
-meta_description: "Clasificación de PRM y RNM con un ejemplo resuelto de cada tipo, cuatro casos difíciles y cómo pasar un formato con PRM 1 a 6 a la versión vigente."
+meta_description: "Clasificación de PRM y RNM para químicos farmacéuticos: un ejemplo resuelto de cada tipo, casos difíciles y cómo actualizar un formato con PRM 1 a 6."
 slug: "/articulos/clasificacion-prm-rnm-ejemplos-clinicos"
 canonical: "https://edvanta.co/articulos/clasificacion-prm-rnm-ejemplos-clinicos"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico analizando la clasificación de PRM y RNM con fichas clínicas"
 og_title: "Clasificación de PRM y RNM con ejemplos resueltos"
-og_description: "Clasificación de PRM y RNM con un ejemplo resuelto de cada tipo, cuatro casos difíciles y cómo pasar un formato con PRM 1 a 6 a la versión vigente."
+og_description: "Clasificación de PRM y RNM para químicos farmacéuticos: un ejemplo resuelto de cada tipo, casos difíciles y cómo actualizar un formato con PRM 1 a 6."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -56,6 +56,8 @@ Dos aclaraciones evitan la mitad de los errores:
 
 - **Necesario** quiere decir que existe un problema de salud, o un riesgo, que justifica el uso. No significa que sea el mejor medicamento posible [1].
 - **Cuantitativo** quiere decir que el problema cambia con la cantidad: tomó menos, se absorbió menos, se acumuló o recibió de más.
+
+> **Más casos para entrenar el ojo.** El ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica) lleva la clasificación a la entrevista, al seguimiento y al plan de cuidados. Es para químicos farmacéuticos que documentan intervenciones y cuesta COP 100.000. Revisa qué trae cada capítulo antes de comprar.
 
 ## ¿Cómo se ve cada tipo de RNM?
 
@@ -206,7 +208,7 @@ Es normal en los casos difíciles. Reúnan cinco casos al mes, clasifíquenlos p
 
 ### ¿Hay cursos para practicar con casos?
 
-Busca una capacitación que corrija tus registros. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) da la base para decidir si un efecto depende de la dosis, y el de [farmacología renal](/curso-de-farmacologia-renal) ayuda con las dosis en riñón enfermo.
+Busca una capacitación que corrija tus registros. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin da la base para decidir si un efecto depende de la dosis, y el de [farmacología renal](/curso-de-farmacologia-renal) de Edvanta ayuda con las dosis en riñón enfermo.
 
 ## Lista de verificación
 
@@ -227,6 +229,8 @@ La clasificación de los casos aplica la guía Dáder de 2007; en los casos B y 
 - Lecturas: [Método Dáder](/articulos/metodo-dader-seguimiento-farmacoterapeutico), [modelo de Minnesota](/articulos/atencion-farmaceutica-modelo-minnesota) e [indicadores del servicio farmacéutico](/articulos/indicadores-servicio-farmaceutico).
 - Cursos de Edvanta: [capacitaciones para farmacéuticos y regentes](/cursos).
 - Cursos externos, todos de Edutin: [farmacología clínica](https://edutin.com/sh-7429), [prácticas clínicas](https://edutin.com/sh-20798), [gestión de calidad](https://edutin.com/sh-9060), [auditoría](https://edutin.com/sh-9215) y [gestión del riesgo](https://edutin.com/sh-15970).
+
+> **Muchos RNM de seguridad empiezan en el riñón.** El [curso de farmacología renal](/curso-de-farmacologia-renal) de Edvanta trata nefrotoxicidad, función renal y ajuste de dosis con casos clínicos. Tiene 20 horas y cuesta COP 100.000 en los primeros 7 días (COP 143.000 después). Da certificado de educación informal. Aprovecha la primera unidad gratis antes de comprar.
 
 ## Aviso médico
 

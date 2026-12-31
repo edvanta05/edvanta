@@ -17,6 +17,8 @@ Porque conocemos los dos extremos. De un lado, productos «milagrosos» que se o
 
 El marketing bien hecho empieza con una pregunta de servicio: **¿qué necesita entender esta persona, y cómo se lo digo para que lo recuerde y lo use?** Eso aplica a una campaña, a un artículo y a una clase.
 
+> **¿Vienes de un área técnica y ahora te toca vender?** El [curso de fundamentos del marketing farmacéutico](/curso-de-fundamentos-del-marketing-farmaceutico) explica cómo funciona el mercado de medicamentos y cómo armar una propuesta de valor con evidencia. Son 6 horas y cuesta COP 60.000 en los primeros 7 días; después, COP 86.000. Trae certificado de educación informal y la primera unidad es gratis.
+
 ## Nuestras reglas de comunicación
 
 1. **Nada de promesas de resultados.** No decimos «consigue trabajo en 30 días» ni «cura tu tiroides». Decimos qué vas a estudiar y qué podrás hacer con eso.
@@ -64,6 +66,8 @@ La [Escuela de Marketing y Comunicación Farmacéutica](/escuelas/marketing-y-co
 - **[Fundamentos del marketing farmacéutico](/curso-de-fundamentos-del-marketing-farmaceutico):** el punto de partida si vienes de un área técnica.
 - **[Publicidad y promoción ética de medicamentos](/curso-de-publicidad-y-promocion-etica-de-medicamentos):** qué se puede decir, dónde y con qué soporte.
 - **[Visita médica y comunicación basada en evidencia](/curso-de-visita-medica-y-comunicacion-basada-en-evidencia):** cómo conversar con un prescriptor a partir de los estudios.
+
+> **Precios y formatos.** Fundamentos cuesta COP 60.000; publicidad ética y visita médica, COP 80.000 cada uno. Son valores de los primeros 7 días, con certificado de educación informal incluido. Si prefieres un libro, el ebook [Fundamentos del marketing farmacéutico](/ebooks/fundamentos-del-marketing-farmaceutico-guia-profesional) vale COP 100.000.
 
 Si lo que necesitas es capacitar a un equipo comercial o de contenidos, existe la [modalidad para instituciones](/instituciones).
 

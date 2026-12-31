@@ -1,7 +1,7 @@
 ---
 title: "Farmacovigilancia: cómo reportar una sospecha de RAM paso a paso"
 meta_title: "Cómo reportar una sospecha de RAM en Colombia"
-meta_description: "Reporte de RAM paso a paso en Colombia: qué datos reunir, plazo de 72 horas, formulario del INVIMA, escala de Naranjo explicada y un caso resuelto."
+meta_description: "Reporte de RAM en Colombia para químicos farmacéuticos: datos que reunir, plazo de 72 horas, formulario del INVIMA, escala de Naranjo y un caso."
 slug: "/articulos/farmacovigilancia-reporte-ram-paso-a-paso"
 canonical: "https://edvanta.co/articulos/farmacovigilancia-reporte-ram-paso-a-paso"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico reportando una sospecha de reacción adversa a medicamento en el sistema de farmacovigilancia"
 og_title: "Cómo reportar una sospecha de RAM en Colombia"
-og_description: "Reporte de RAM paso a paso en Colombia: qué datos reunir, plazo de 72 horas, formulario del INVIMA, escala de Naranjo explicada y un caso resuelto."
+og_description: "Reporte de RAM en Colombia para químicos farmacéuticos: datos que reunir, plazo de 72 horas, formulario del INVIMA, escala de Naranjo y un caso."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -51,6 +51,8 @@ Se reporta aunque:
 - te falte algún dato que no sea de los cuatro mínimos.
 
 Una revisión de 45 artículos encontró qué frena a los profesionales. En el 95 % de los estudios apareció la idea de que solo se reporta lo grave; en el 72 %, el miedo a quedar en ridículo por una simple sospecha [4]. Ninguna de las dos razones coincide con la norma colombiana.
+
+> **Reportar es más fácil cuando el servicio está ordenado.** El ebook [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento) dedica un capítulo al reporte de reacciones adversas y otros a errores, alto riesgo e interacciones. Lo aprovecha el químico farmacéutico que responde por el programa. Cuesta COP 100.000: mira los doce capítulos antes de comprar.
 
 ## ¿Cómo sé si es un evento serio?
 
@@ -207,7 +209,7 @@ Sí, cuando sospechas un fracaso terapéutico que no se explica por la dosis o l
 
 ### ¿Hay un curso de farmacovigilancia?
 
-Hay varias opciones y conviene comparar temario y horas. Reunimos criterios en [cursos de farmacovigilancia](/articulos/cursos-de-farmacovigilancia). En Edvanta, la capacitación en [gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) ayuda a analizar los casos, y el [curso de farmacología clínica](/curso-de-farmacologia-clinica), a reconocerlos.
+Hay varias opciones y conviene comparar temario y horas. Reunimos criterios en [cursos de farmacovigilancia](/articulos/cursos-de-farmacovigilancia). En Edvanta, la capacitación en [gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) ayuda a analizar los casos, y el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin, a reconocerlos.
 
 ## Lista de verificación antes de enviar
 
@@ -228,6 +230,8 @@ Los plazos son los de la Resolución 1403 de 2007. Los formularios en línea cam
 
 - Lecturas: [seguridad del medicamento](/articulos/seguridad-medicamento-prevencion-errores-gestion-riesgos), [medicamentos de alto riesgo](/articulos/medicamentos-alto-riesgo-estrategias-seguridad) y [diferencia entre PRM y RNM](/articulos/diferencia-prm-rnm).
 - Cursos externos, en Edutin: [farmacología clínica](https://edutin.com/sh-7429) y [gestión del riesgo](https://edutin.com/sh-15970).
+
+> **Después del reporte viene la decisión.** El [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) de Edvanta enseña a evaluar el riesgo, controlarlo, comunicarlo y revisarlo. No es un curso de farmacovigilancia: la complementa. Son 20 horas, COP 120.000 en los primeros 7 días y COP 171.000 después, con certificado de educación informal. La primera unidad es gratis: pruébala antes de comprar.
 
 ## Aviso médico
 

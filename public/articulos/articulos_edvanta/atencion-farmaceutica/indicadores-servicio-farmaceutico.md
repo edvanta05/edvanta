@@ -1,7 +1,7 @@
 ---
 title: "Indicadores de calidad para servicios farmacéuticos"
 meta_title: "Indicadores de calidad para servicios farmacéuticos"
-meta_description: "Indicadores de calidad para servicios farmacéuticos: qué exige la norma en Colombia, diez fórmulas, ficha completa y un caso donde el número engaña."
+meta_description: "Indicadores de calidad del servicio farmacéutico para químicos farmacéuticos: norma en Colombia, diez fórmulas, ficha completa y curso para manejarlos."
 slug: "/articulos/indicadores-servicio-farmaceutico"
 canonical: "https://edvanta.co/articulos/indicadores-servicio-farmaceutico"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico analizando indicadores de calidad en un tablero de control de servicios farmacéuticos"
 og_title: "Indicadores de calidad para servicios farmacéuticos"
-og_description: "Indicadores de calidad para servicios farmacéuticos: qué exige la norma en Colombia, diez fórmulas, ficha completa y un caso donde el número engaña."
+og_description: "Indicadores de calidad del servicio farmacéutico para químicos farmacéuticos: norma en Colombia, diez fórmulas, ficha completa y curso para manejarlos."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -54,6 +54,8 @@ Los indicadores de calidad para servicios farmacéuticos son mediciones que mues
 | Servicio | Pendientes entregados dentro de las 48 horas |
 | Recurso humano | Personas del equipo con la capacitación anual completa |
 | Seguridad | Errores de dispensación por cada 10.000 unidades entregadas |
+
+> **¿Respondes por los indicadores de tu servicio?** El [curso de gestión de calidad farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) de Edvanta tiene una clase para diseñarlos (fórmula, meta, frecuencia y responsable) y otra sobre el sistema de calidad de la Resolución 1403 de 2007. Dura 20 horas y cuesta COP 120.000 en los primeros 7 días; luego, COP 171.000. Incluye certificado de educación informal y la primera unidad gratis, para que lo evalúes antes de comprar.
 
 ## ¿Estructura, proceso o resultado?
 
@@ -191,7 +193,7 @@ Pregunta qué cambió, revisa cinco casos reales, prueba *un* ajuste pequeño y 
 
 ### ¿Qué curso sirve para manejar indicadores?
 
-Una capacitación en gestión de calidad que incluya auditoría y análisis de datos. Edvanta tiene cursos para químicos farmacéuticos y regentes en las tres áreas; están enlazados más abajo. Como parte de la educación continua, lleva a la primera clase un indicador real de tu servicio.
+Una capacitación en gestión de calidad que incluya auditoría y análisis de datos. Edvanta tiene cursos propios de gestión y de auditoría para químicos farmacéuticos y regentes; están enlazados más abajo. Para el análisis de datos, el [curso de Power BI](/curso-de-power-bi) es de Edutin. Como parte de la educación continua, lleva a la primera clase un indicador real de tu servicio.
 
 ## Lista de verificación
 
@@ -207,9 +209,10 @@ Una capacitación en gestión de calidad que incluya auditoría y análisis de d
 
 ## Para seguir aprendiendo
 
-- En Edvanta: [gestión de calidad farmacéutica](/curso-de-gestion-de-calidad-farmaceutica), [auditoría de calidad farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica) y [Power BI](/curso-de-power-bi).
 - Lecturas relacionadas: [errores de medicación](/articulos/errores-medicacion-prevencion-sistemas), [método Dáder](/articulos/metodo-dader-seguimiento-farmacoterapeutico) y [atención a pacientes crónicos](/articulos/atencion-farmaceutica-pacientes-cronico).
 - Cursos externos, todos de Edutin: [gestión de calidad](https://edutin.com/sh-9060), [auditoría](https://edutin.com/sh-9215), [análisis de datos](https://edutin.com/sh-20360) y [Excel](https://edutin.com/sh-10219).
+
+> **Del tablero a la mejora.** Mide y revisa con el [curso de gestión de calidad farmacéutica](/curso-de-gestion-de-calidad-farmaceutica); comprueba en sitio con el de [auditoría de calidad](/curso-de-auditoria-de-calidad-farmaceutica). Cada uno tiene 20 horas, vale COP 120.000 en los primeros 7 días y da certificado de educación informal. El ebook [Enfoque por procesos, indicadores y revisión por la dirección](/ebooks/gestion-de-calidad-farmaceutica-guia-profesional-vol-4), COP 100.000, sirve de consulta. Mira qué te falta antes de comprar.
 
 ## Aviso médico
 

@@ -1,7 +1,7 @@
 ---
 title: "Psicofármacos: el rol del farmacéutico en salud mental"
 meta_title: "Psicofármacos: rol del farmacéutico y controles clave"
-meta_description: "Psicofármacos para químicos farmacéuticos: controles de litio y clozapina, interacciones, dejar antidepresivos o benzodiacepinas y qué hacer en crisis."
+meta_description: "Psicofármacos para químicos farmacéuticos: controles de litio y clozapina, interacciones, retiro de antidepresivos, crisis y curso de 20 horas."
 slug: "/articulos/salud-mental-psicofarmacos-rol-farmaceutico"
 canonical: "https://edvanta.co/articulos/salud-mental-psicofarmacos-rol-farmaceutico"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "9 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico asesorando sobre el uso seguro de psicofármacos en salud mental"
 og_title: "Psicofármacos: rol del farmacéutico y controles clave"
-og_description: "Psicofármacos para químicos farmacéuticos: controles de litio y clozapina, interacciones, dejar antidepresivos o benzodiacepinas y qué hacer en crisis."
+og_description: "Psicofármacos para químicos farmacéuticos: controles de litio y clozapina, interacciones, retiro de antidepresivos, crisis y curso de 20 horas."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -45,6 +45,8 @@ Conviene ser honestos. Una revisión Cochrane encontró menos abandono del trata
 Eso vale mucho, porque dejarlo antes de tiempo tiene costo. En un ensayo con personas que ya se sentían bien, recayó en un año el 56 % de quienes suspendieron y el 39 % de quienes continuaron [6].
 
 El dato tiene otra lectura: **el 44 % de quienes suspendieron no recayó.** Por eso la decisión es del paciente con su médico, no una orden desde el mostrador.
+
+> **Un curso entero sobre estos medicamentos.** El [curso de psicofarmacología](/curso-de-psicofarmacologia) de Edvanta tiene clases de ISRS e IRSN, benzodiacepinas, antipsicóticos, litio y niveles séricos, síndrome serotoninérgico y TDAH. Va dirigido a químicos farmacéuticos, dura 20 horas y cuesta COP 100.000 en los primeros 7 días (COP 143.000 después). El certificado es de educación informal y no habilita para diagnosticar. Vea gratis la primera unidad antes de comprar.
 
 ## ¿Qué explicar en la primera entrega de un antidepresivo?
 
@@ -211,6 +213,8 @@ Las fichas son de la agencia española: confirme con el inserto colombiano. No c
 - [Adherencia terapéutica: intervenciones que funcionan](/articulos/adherencia-terapeutica-intervenciones-efectivas)
 - [Fármacos en embarazo y lactancia](/articulos/farmacos-embarazo-lactancia-seguridad)
 - [Todos los cursos](/cursos)
+
+> **Del mostrador a la farmacología.** [Curso de psicofarmacología](/curso-de-psicofarmacologia): 20 horas, COP 100.000 en los primeros 7 días, certificado de educación informal. El ebook [Salud mental y sistema nervioso](/ebooks/vademecum-salud-mental-y-sistema-nervioso) del Vademécum Edvanta, COP 100.000, sirve para consultar cada medicamento. Mire qué moléculas incluye antes de comprar.
 
 ## Aviso médico
 

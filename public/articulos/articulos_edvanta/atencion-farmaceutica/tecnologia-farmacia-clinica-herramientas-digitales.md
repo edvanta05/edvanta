@@ -1,7 +1,7 @@
 ---
 title: "Tecnología aplicada a la farmacia clínica: herramientas digitales"
 meta_title: "Tecnología en farmacia clínica: herramientas e IA"
-meta_description: "Tecnología en farmacia clínica: código de barras, alertas, telefarmacia e inteligencia artificial, con cifras reales y las normas vigentes en Colombia."
+meta_description: "Tecnología en farmacia clínica para químicos farmacéuticos: código de barras, alertas, telefarmacia e inteligencia artificial, con cifras y normas."
 slug: "/articulos/tecnologia-farmacia-clinica-herramientas-digitales"
 canonical: "https://edvanta.co/articulos/tecnologia-farmacia-clinica-herramientas-digitales"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "9 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico utilizando herramientas digitales y tecnología en la práctica clínica"
 og_title: "Tecnología en farmacia clínica: herramientas e IA"
-og_description: "Tecnología en farmacia clínica: código de barras, alertas, telefarmacia e inteligencia artificial, con cifras reales y las normas vigentes en Colombia."
+og_description: "Tecnología en farmacia clínica para químicos farmacéuticos: código de barras, alertas, telefarmacia e inteligencia artificial, con cifras y normas."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -53,6 +53,8 @@ La tecnología ayuda al farmacéutico cuando quita un paso riesgoso: leer mala l
 **Fíjese en la prescripción electrónica.** Menos errores al formular no es lo mismo que menos pacientes lesionados. Además, el sistema crea errores nuevos: escoger la línea de abajo en una lista, o copiar una fórmula vieja.
 
 El detalle de las barreras está en [medicamentos de alto riesgo](/articulos/medicamentos-alto-riesgo-estrategias-seguridad).
+
+> **La herramienta no arregla un proceso que falla.** El ebook [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento) pone la tecnología junto a la conciliación, los errores de medicación, el alto riesgo y los indicadores. Está escrito para químicos farmacéuticos de hospital y de droguería. Cuesta COP 100.000; mire el índice antes de comprar.
 
 ## ¿Por qué nadie lee las alertas?
 
@@ -217,6 +219,8 @@ La inteligencia artificial cambia cada pocos meses y los estudios evalúan versi
 - [Práctica farmacéutica basada en evidencia](/articulos/evidencia-cientifica-farmacia-practica-basada)
 - [Indicadores del servicio farmacéutico](/articulos/indicadores-servicio-farmaceutico)
 - [Servicios de farmacia comunitaria](/articulos/farmacia-comunitaria-servicios-profesionales)
+
+> **Antes de aprobar un sistema nuevo.** El [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) le da método para preguntar qué puede fallar, con qué frecuencia y cómo se controla. Son 20 horas, COP 120.000 en los primeros 7 días y COP 171.000 después, con certificado de educación informal. Hay una primera unidad gratis para conocerlo antes de comprar.
 
 ## Aviso médico
 

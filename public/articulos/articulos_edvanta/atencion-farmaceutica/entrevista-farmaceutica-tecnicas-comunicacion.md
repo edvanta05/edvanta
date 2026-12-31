@@ -1,7 +1,7 @@
 ---
 title: "Técnicas de entrevista farmacéutica para mejorar la adherencia"
 meta_title: "Entrevista farmacéutica para mejorar la adherencia"
-meta_description: "Técnicas de entrevista farmacéutica para la adherencia: preguntas sin culpa, entrevista motivacional, cuestionario de Morisky y casos docentes."
+meta_description: "Entrevista para mejorar la adherencia, para químicos farmacéuticos: preguntas sin culpa, entrevista motivacional, cuestionario de Morisky y casos."
 slug: "/articulos/entrevista-farmaceutica-tecnicas-comunicacion"
 canonical: "https://edvanta.co/articulos/entrevista-farmaceutica-tecnicas-comunicacion"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "9 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico realizando una entrevista clínica con un paciente para evaluar la adherencia terapéutica"
 og_title: "Entrevista farmacéutica para mejorar la adherencia"
-og_description: "Técnicas de entrevista farmacéutica para la adherencia: preguntas sin culpa, entrevista motivacional, cuestionario de Morisky y casos docentes."
+og_description: "Entrevista para mejorar la adherencia, para químicos farmacéuticos: preguntas sin culpa, entrevista motivacional, cuestionario de Morisky y casos."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -54,6 +54,8 @@ La mayoría de la gente quiere quedar bien. Si usted pregunta «¿se toma todo j
 | «Tiene que ser más responsable» | «¿Qué es lo más difícil de este tratamiento?» |
 
 Vale la pena preguntar. En un estudio clásico con 134 hombres con presión alta, el 90 % de quienes admitieron fallar de verdad estaba fallando. El error iba para el otro lado: en promedio, los pacientes sobreestimaron su cumplimiento en un 17 % [4]. En la práctica, **crea el «sí, se me pasa» y verifique el «no, nunca».**
+
+> **La misma pregunta puede abrir o cerrar la conversación.** El [curso de servicio al cliente y comunicación con el paciente](/curso-de-servicio-al-cliente) de Edvanta practica la atención, la explicación clara y el manejo de quejas en droguerías y farmacias, también por WhatsApp y teléfono. Dura 14 horas y cuesta COP 60.000 en los primeros 7 días; después, COP 86.000. Entrega certificado de educación informal. Haga gratis la primera unidad antes de comprar.
 
 ## ¿No puede, no quiere o no sabe?
 
@@ -219,6 +221,8 @@ La mayor parte de los estudios viene de otros países y muchos miden la adherenc
 - [Adherencia terapéutica: intervenciones efectivas](/articulos/adherencia-terapeutica-intervenciones-efectivas)
 - [Método Dáder: seguimiento paso a paso](/articulos/metodo-dader-seguimiento-farmacoterapeutico)
 - [Paciente polimedicado: manejo integral](/articulos/paciente-polidrogado-manejo-integral)
+
+> **Dos caminos para practicar.** Trato con el paciente: [servicio al cliente y comunicación](/curso-de-servicio-al-cliente). Escucha y desacuerdos: [comunicación asertiva](/curso-de-comunicacion-asertiva). Cada curso son 14 horas y COP 60.000 en los primeros 7 días, con certificado de educación informal. El ebook [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento), COP 100.000, tiene un capítulo de adherencia. Piense qué conversación le cuesta más antes de comprar.
 
 ## Aviso médico
 

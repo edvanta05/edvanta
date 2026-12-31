@@ -24,6 +24,8 @@ Ese último punto importa: no hace falta renunciar para empezar. Un proceso que 
 
 La profesión da un campo amplio. En Colombia, la ley incluye en su ejercicio la dirección técnica, la industria, la asesoría, la investigación, y la docencia y capacitación. Exige título e inscripción en el Colegio Nacional de Químicos Farmacéuticos [2].
 
+> **La consultoría se vende con conocimiento demostrable.** Para ese modelo sirve el [curso de auditoría de calidad farmacéutica](/curso-de-auditoria-de-calidad-farmaceutica): enseña a planear una auditoría con ISO 19011, entrevistar y redactar hallazgos. Dura 20 horas y cuesta COP 120.000 en los primeros 7 días; luego, COP 171.000. Da certificado de educación informal, que no reemplaza la experiencia, y puedes ver gratis la primera unidad.
+
 ## 1. Una solución digital para un problema de la industria
 
 **El caso: Pharmarket.** Se presenta como una plataforma tecnológica que simplifica la búsqueda, el registro y la comercialización de medicamentos al por mayor. Conecta laboratorios y distribuidores, y ofrece líneas de licenciamiento, asuntos regulatorios, farmacovigilancia y medicamentos vitales no disponibles [3].
@@ -165,6 +167,8 @@ La del servicio que vas a vender. Después, algo de negociación y ventas: el cu
 ## Tu siguiente paso
 
 Escribe tres problemas que viste esta semana en tu trabajo y elige el que más dinero o tiempo cuesta. Mañana pregúntale a alguien cómo lo resuelve hoy.
+
+> **Un curso para cada modelo.** Consultoría en calidad: [auditoría](/curso-de-auditoria-de-calidad-farmaceutica), COP 120.000. Consultoría en trámites: [asuntos regulatorios en Colombia](/curso-de-asuntos-regulatorios-farmaceuticos-en-colombia), COP 100.000. Cobrar y negociar: [negociación y persuasión](/curso-de-negociacion-y-persuasion), COP 80.000. Son precios de los primeros 7 días, con certificado de educación informal. Ninguno garantiza clientes: te preparan para atenderlos bien.
 
 ## Referencias
 

@@ -1,7 +1,7 @@
 ---
 title: "Práctica farmacéutica basada en evidencia: cómo buscar y aplicar la literatura"
 meta_title: "Práctica farmacéutica basada en evidencia: guía con PICO"
-meta_description: "Práctica farmacéutica basada en evidencia paso a paso: pregunta PICO, búsqueda en PubMed, lectura crítica, número necesario a tratar y caso docente."
+meta_description: "Práctica basada en evidencia para químicos farmacéuticos: pregunta PICO, búsqueda en PubMed, lectura crítica y un caso docente resuelto con sus números."
 slug: "/articulos/evidencia-cientifica-farmacia-practica-basada"
 canonical: "https://edvanta.co/articulos/evidencia-cientifica-farmacia-practica-basada"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico consultando bases de datos científicas para la práctica basada en evidencia"
 og_title: "Práctica farmacéutica basada en evidencia: guía con PICO"
-og_description: "Práctica farmacéutica basada en evidencia paso a paso: pregunta PICO, búsqueda en PubMed, lectura crítica, número necesario a tratar y caso docente."
+og_description: "Práctica basada en evidencia para químicos farmacéuticos: pregunta PICO, búsqueda en PubMed, lectura crítica y un caso docente resuelto con sus números."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -52,6 +52,8 @@ La declaración de Sicilia, un consenso de docentes de este tema, los propone co
 | 5. Revisar | Compruebas qué pasó con tu recomendación y con tu proceso | ¿Se aceptó? ¿Cambió el resultado? |
 
 El consenso añade un «paso cero» que suele ser el más difícil: reconocer que uno no sabe [2].
+
+> **Para tener el método a mano.** El ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica) reúne trece capítulos para químicos farmacéuticos, uno de ellos sobre buscar y aplicar la literatura. Cuesta COP 100.000 y en su ficha puedes revisar el índice antes de comprar.
 
 ## ¿Cómo se formula una pregunta PICO?
 
@@ -230,10 +232,12 @@ Sí, y conviene elegir los que obliguen a practicar con preguntas reales. Una bu
 
 ## Para seguir aprendiendo
 
-- La evaluación de un tratamiento exige buena base farmacológica: empieza por el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edvanta. Los demás están en [cursos para el sector farmacéutico](/cursos).
+- La evaluación de un tratamiento exige buena base farmacológica: puedes reforzarla con el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin. Los demás están en [cursos para el sector farmacéutico](/cursos).
 - Aplica el método en [adherencia terapéutica](/articulos/adherencia-terapeutica-intervenciones-efectivas), [indicadores del servicio farmacéutico](/articulos/indicadores-servicio-farmaceutico) y [ética en la toma de decisiones](/articulos/etica-farmaceutica-toma-decisiones-clinicas).
 - Herramientas digitales para el servicio: [tecnología en farmacia clínica](/articulos/tecnologia-farmacia-clinica-herramientas-digitales).
 - Cursos externos: [análisis de datos de Edutin](https://edutin.com/sh-20360) y [farmacología clínica de Edutin](https://edutin.com/sh-7429).
+
+> **¿Presentas estudios a médicos?** El [curso de visita médica y comunicación basada en evidencia](/curso-de-visita-medica-y-comunicacion-basada-en-evidencia) enseña a leer un ensayo clínico y a explicarlo sin exagerar. Son 6 horas y cuesta COP 80.000 en los primeros 7 días; después, COP 114.000. Trae certificado de educación informal y la primera unidad se ve gratis antes de comprar.
 
 ## Aviso médico
 

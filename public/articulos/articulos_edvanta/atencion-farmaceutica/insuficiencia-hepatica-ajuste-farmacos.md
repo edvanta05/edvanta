@@ -1,7 +1,7 @@
 ---
 title: "Ajuste de fármacos en insuficiencia hepática: lo que debes saber"
 meta_title: "Ajuste de fármacos en insuficiencia hepática: guía"
-meta_description: "Ajuste de fármacos en insuficiencia hepática: Child-Pugh paso a paso, analgésicos, antibióticos, estatinas, señales de daño hepático y caso resuelto."
+meta_description: "Ajuste de fármacos en insuficiencia hepática para químicos farmacéuticos: Child-Pugh, analgésicos, antibióticos, estatinas, daño hepático y un caso."
 slug: "/articulos/insuficiencia-hepatica-ajuste-farmacos"
 canonical: "https://edvanta.co/articulos/insuficiencia-hepatica-ajuste-farmacos"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico evaluando la función hepática para ajustar la dosificación de medicamentos"
 og_title: "Ajuste de fármacos en insuficiencia hepática: guía"
-og_description: "Ajuste de fármacos en insuficiencia hepática: Child-Pugh paso a paso, analgésicos, antibióticos, estatinas, señales de daño hepático y caso resuelto."
+og_description: "Ajuste de fármacos en insuficiencia hepática para químicos farmacéuticos: Child-Pugh, analgésicos, antibióticos, estatinas, daño hepático y un caso."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -62,6 +62,8 @@ La clasificación de Child-Pugh reúne cinco datos. Se creó para pacientes de c
 - durante un sangrado, una infección o una cirugía, el puntaje sale más alto de lo habitual.
 
 La clasificación se pensó para *cirrosis*. En una hepatitis aguda no orienta igual la dosis.
+
+> **Este tema tiene clases propias en un curso.** El [curso de farmacología gastrointestinal](/curso-de-farmacologia-gastrointestinal) de Edvanta estudia los cambios farmacocinéticos en la cirrosis, los fármacos que dañan el hígado y cómo evaluar la causalidad con RUCAM y RECAM. Dura 20 horas. Los químicos farmacéuticos lo pagan a COP 100.000 en los primeros 7 días y a COP 143.000 después, con certificado de educación informal. La primera unidad gratis te deja conocerlo antes de comprar.
 
 ## ¿Qué cambia en el cuerpo?
 
@@ -210,9 +212,10 @@ Sí. Un curso de farmacología clínica da la base de metabolismo y ajuste. Para
 
 ## Para seguir aprendiendo
 
-- En Edvanta: [curso de farmacología clínica](/curso-de-farmacologia-clinica) y [curso de farmacología gastrointestinal](/curso-de-farmacologia-gastrointestinal).
 - Lecturas relacionadas: [ajuste en insuficiencia renal](/articulos/insuficiencia-renal-ajuste-farmacos), [farmacocinética clínica](/articulos/farmacocinetica-clinica-ajuste-de-dosis) e [interacciones](/articulos/interacciones-medicamentosas-deteccion-manejo).
 - Cursos externos: [farmacología clínica de Edutin](https://edutin.com/sh-7429) y [nutrición de Edutin](https://edutin.com/sh-9356).
+
+> **Hígado en curso o en libro.** El [curso de farmacología gastrointestinal](/curso-de-farmacologia-gastrointestinal) (20 horas, COP 100.000 en los primeros 7 días, certificado de educación informal) lo trabaja con casos. El ebook [Hígado y páncreas: cirrosis, hepatotoxicidad y enzimas pancreáticas](/ebooks/farmacologia-gastrointestinal-guia-profesional-vol-5), de COP 100.000, trae el ajuste según Child-Pugh con ficha técnica en mano. Mira las dos fichas antes de comprar.
 
 ## Aviso médico
 

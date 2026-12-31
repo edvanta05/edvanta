@@ -1,7 +1,7 @@
 ---
 title: "Cómo ser gestor de proyectos sin experiencia: guía para empezar"
 meta_title: "Cómo ser gestor de proyectos sin experiencia: guía completa"
-meta_description: "Cómo empezar en gestión de proyectos sin experiencia: qué aprender, cómo crear un portafolio con proyectos pequeños y qué certificación mirar primero."
+meta_description: "Cómo ser gestor de proyectos sin experiencia: qué aprender primero, un plan de seis meses y ejemplos para químicos farmacéuticos, laboratorios e IPS."
 slug: "/articulos/como-ser-gestor-de-proyectos-sin-experiencia"
 canonical: "https://edvanta.co/articulos/como-ser-gestor-de-proyectos-sin-experiencia"
 category: "Profesiones"
@@ -10,8 +10,8 @@ author_url: "/autores/edvanta"
 date_published: "2026-07-17"
 date_modified: "2026-12-31"
 reading_time: "10 minutos"
-og_title: "Cómo ser gestor de proyectos sin experiencia"
-og_description: "Guía para empezar en gestión de proyectos desde cero, con ejemplos del sector farmacéutico."
+og_title: "Cómo ser gestor de proyectos sin experiencia: guía completa"
+og_description: "Cómo ser gestor de proyectos sin experiencia: qué aprender primero, un plan de seis meses y ejemplos para químicos farmacéuticos, laboratorios e IPS."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
@@ -108,7 +108,7 @@ Para saber cuánto pedir, haz tu propia consulta: reúne diez vacantes recientes
 
 ## Plan de seis meses
 
-1. **Mes 1.** Aprende los fundamentos con un [curso de gestión de proyectos](/curso-de-gestion-de-proyectos) y escribe el acta de tu primer proyecto.
+1. **Mes 1.** Aprende los fundamentos con un [curso de gestión de proyectos](/curso-de-gestion-de-proyectos) de otra plataforma y escribe el acta de tu primer proyecto.
 2. **Meses 2 y 3.** Ejecútalo. Haz seguimiento semanal.
 3. **Mes 4.** Ciérralo y documenta el caso. Estudia [Lean](/curso-de-lean) si tu trabajo es de procesos.
 4. **Mes 5.** Dirige un segundo proyecto con más personas. Fortalece el trato con el equipo: el curso de [liderazgo y trabajo en equipo](/curso-de-liderazgo-y-trabajo-en-equipo) y el de [negociación y persuasión](/curso-de-negociacion-y-persuasion) apuntan a eso.
@@ -150,6 +150,8 @@ El plan de esta guía es de seis meses, a unas cuatro horas por semana. Consegui
 ## Tu siguiente paso
 
 Escribe hoy el acta de un proyecto pequeño: problema, objetivo, fecha y qué queda por fuera. Preséntala esta semana a quien pueda aprobarla. Encuentras más opciones de formación en [cursos de gestión de proyectos con certificado](/articulos/cursos-de-gestion-de-proyectos-con-certificado).
+
+> **Dos cursos propios para el tramo difícil.** El de [liderazgo y trabajo en equipo](/curso-de-liderazgo-y-trabajo-en-equipo) entrena delegar y conducir reuniones: 18 horas, COP 80.000 en los primeros 7 días. El de [gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) sirve a químicos farmacéuticos con proyectos de calidad: 20 horas, COP 120.000 en el mismo plazo. Los dos dan certificado de educación informal y abren gratis la primera unidad.
 
 ## Referencias
 

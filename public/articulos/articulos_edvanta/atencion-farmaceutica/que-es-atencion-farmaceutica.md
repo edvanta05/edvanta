@@ -1,7 +1,7 @@
 ---
 title: "Qué es la atención farmacéutica y cómo se aplica en la práctica"
 meta_title: "Atención farmacéutica: qué es, norma y ejemplos"
-meta_description: "Qué es la atención farmacéutica, qué exige la norma en Colombia, cómo se diferencia de dispensar y qué beneficios están demostrados, con un caso resuelto."
+meta_description: "Atención farmacéutica para químicos farmacéuticos: qué es, qué exige la norma en Colombia, en qué se diferencia de dispensar y un caso resuelto."
 slug: "/articulos/que-es-atencion-farmaceutica"
 canonical: "https://edvanta.co/articulos/que-es-atencion-farmaceutica"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Profesional farmacéutico revisando el tratamiento de una persona durante una consulta"
 og_title: "Atención farmacéutica: qué es, norma y ejemplos"
-og_description: "Qué es la atención farmacéutica, qué exige la norma en Colombia, cómo se diferencia de dispensar y qué beneficios están demostrados, con un caso resuelto."
+og_description: "Atención farmacéutica para químicos farmacéuticos: qué es, qué exige la norma en Colombia, en qué se diferencia de dispensar y un caso resuelto."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -47,6 +47,8 @@ Su definición habla de una provisión *responsable* del tratamiento, con el fin
 En 2013, la red europea PCNE revisó 19 definiciones y acordó una más corta: la contribución del farmacéutico al cuidado de las personas para optimizar el uso de los medicamentos y mejorar los resultados en salud [6].
 
 Las tres coinciden en lo esencial. Hay un responsable, una persona concreta y un resultado que se puede comprobar.
+
+> **De la definición a la práctica.** El ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica) sigue donde termina esta guía: modelos de práctica, seguimiento, plan de cuidados, entrevista y ética, en trece capítulos para químicos farmacéuticos. Cuesta COP 100.000. Hojea el índice en su página antes de comprar.
 
 ## ¿Qué dice la norma colombiana?
 
@@ -194,7 +196,7 @@ La norma pide comodidad y privacidad de la información [2]. Un espacio separado
 
 ### ¿Qué curso o capacitación sirve para empezar?
 
-Busca formación que combine dos cosas: farmacoterapia de las enfermedades que atiendes y práctica con casos. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) refuerza la primera, y el de [comunicación asertiva](/curso-de-comunicacion-asertiva) ayuda con la entrevista. El certificado es de educación informal y no reemplaza el título profesional.
+Busca formación que combine dos cosas: farmacoterapia de las enfermedades que atiendes y práctica con casos. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin refuerza la primera, y el de [comunicación asertiva](/curso-de-comunicacion-asertiva) de Edvanta ayuda con la entrevista. El certificado es de educación informal y no reemplaza el título profesional.
 
 ## Lista de verificación para abrir el servicio
 
@@ -214,6 +216,8 @@ Las definiciones se resumieron de sus documentos. Si vas a redactar un procedimi
 
 - Revisa los [cursos y capacitaciones para químicos farmacéuticos y regentes](/cursos) de Edvanta.
 - Lecturas que siguen: [gestión integral de la farmacoterapia](/articulos/gestion-integral-farmacoterapia-fundamentos), [conciliación medicamentosa](/articulos/conciliacion-medicamentosa) y [servicios profesionales en farmacia comunitaria](/articulos/farmacia-comunitaria-servicios-profesionales).
+
+> **Tu primera destreza: conversar.** El [curso de servicio al cliente y comunicación con el paciente](/curso-de-servicio-al-cliente) de Edvanta enseña a explicar claro y a manejar quejas en droguerías y farmacias. Son 14 horas; COP 60.000 en los primeros 7 días y COP 86.000 después, con certificado de educación informal. La primera unidad es gratis y la puedes ver antes de comprar.
 
 ## Aviso médico
 

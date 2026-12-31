@@ -1,7 +1,7 @@
 ---
 title: "Método Dáder: seguimiento farmacoterapéutico paso a paso"
 meta_title: "Método Dáder: seguimiento farmacoterapéutico"
-meta_description: "Método Dáder paso a paso: sus siete etapas, el estado de situación, cómo clasificar PRM y RNM, qué dicen los ensayos y un caso completo resuelto."
+meta_description: "Método Dáder para químicos farmacéuticos: sus siete etapas, el estado de situación, cómo clasificar PRM y RNM, qué dicen los ensayos y un caso resuelto."
 slug: "/articulos/metodo-dader-seguimiento-farmacoterapeutico"
 canonical: "https://edvanta.co/articulos/metodo-dader-seguimiento-farmacoterapeutico"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico aplicando el Método Dáder durante una consulta de seguimiento farmacoterapéutico"
 og_title: "Método Dáder: seguimiento farmacoterapéutico"
-og_description: "Método Dáder paso a paso: sus siete etapas, el estado de situación, cómo clasificar PRM y RNM, qué dicen los ensayos y un caso completo resuelto."
+og_description: "Método Dáder para químicos farmacéuticos: sus siete etapas, el estado de situación, cómo clasificar PRM y RNM, qué dicen los ensayos y un caso resuelto."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -44,6 +44,8 @@ Una asesoría resuelve una duda. El seguimiento farmacoterapéutico es un *compr
 La guía lo describe como un procedimiento sencillo que se puede usar con cualquier paciente y en cualquier lugar de atención [1]. Sirve en una droguería, un consultorio o un hospital.
 
 Si buscas el enfoque de Cipolle, Strand y Morley, está en [Pharmacotherapy Workup](/articulos/pharmacotherapy-workup-cipolle-strand-morley). Ambos hacen casi las mismas preguntas; el Dáder se apoya en un documento propio, el estado de situación.
+
+> **Dáder, Minnesota y el plan de cuidados en el mismo libro.** El ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica) sirve a quien monta un servicio de seguimiento: trae los modelos, la clasificación de PRM y RNM y la entrevista. Es para químicos farmacéuticos, vale COP 100.000 y puedes leer su índice antes de comprar.
 
 ## ¿Cuáles son las siete etapas?
 
@@ -189,7 +191,7 @@ Se registra y se busca otra vía: más datos, otra alternativa o una nueva conve
 
 ### ¿Hay un curso para aprender el método Dáder?
 
-Una buena capacitación incluye casos completos, desde la oferta hasta la segunda entrevista. Para químicos farmacéuticos, la base clínica es lo que más pesa: un [curso de farmacología clínica](/curso-de-farmacologia-clinica) ayuda en las fases de estudio y evaluación. Empieza con cinco pacientes, no con cincuenta.
+Una buena capacitación incluye casos completos, desde la oferta hasta la segunda entrevista. Para químicos farmacéuticos, la base clínica es lo que más pesa: el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin ayuda en las fases de estudio y evaluación. Empieza con cinco pacientes, no con cincuenta.
 
 ## Lista de verificación
 
@@ -206,7 +208,7 @@ Una buena capacitación incluye casos completos, desde la oferta hasta la segund
 
 ## Para seguir aprendiendo
 
-- En Edvanta: [curso de farmacología clínica](/curso-de-farmacologia-clinica) y [todos los cursos](/cursos).
+- En Edvanta: [cursos de farmacoterapia y farmacología para químicos farmacéuticos](/cursos), útiles para la fase de estudio de cada enfermedad.
 - Lecturas relacionadas: [modelo de Minnesota](/articulos/atencion-farmaceutica-modelo-minnesota), [entrevista farmacéutica](/articulos/entrevista-farmaceutica-tecnicas-comunicacion) e [indicadores del servicio](/articulos/indicadores-servicio-farmaceutico).
 - Cursos externos, todos de Edutin: [farmacología clínica](https://edutin.com/sh-7429), [prácticas clínicas](https://edutin.com/sh-20798), [farmacología cardiovascular](https://edutin.com/sh-20799) y [diabetes](https://edutin.com/sh-20358).
 

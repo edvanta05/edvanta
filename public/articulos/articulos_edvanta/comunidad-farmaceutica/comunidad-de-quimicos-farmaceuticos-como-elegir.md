@@ -125,6 +125,8 @@ Sí. Decir tu etapa ayuda a que te orienten. Hay una guía de [comunidad para es
 
 Elige una comunidad, obsérvala siete días y lleva una pregunta concreta. Puedes empezar por la [comunidad de químicos farmacéuticos de Edvanta](/comunidad).
 
+> **Cuando la misma duda vuelve cada semana, toca estudiarla.** Si es de calidad, el [curso de desviaciones y CAPA](/curso-de-gestion-de-desviaciones-y-capa) dura 20 horas; si es de trámites, el de [registro sanitario ante el INVIMA](/curso-de-registro-sanitario-de-medicamentos-ante-el-invima), 24 horas. Cada uno cuesta COP 120.000 en los primeros 7 días y COP 171.000 después, con certificado de educación informal y la primera unidad gratis.
+
 ## Referencias
 
 1. Benetoli A, Chen TF, Schaefer M, Chaar BB, Aslani P. Professional Use of Social Media by Pharmacists: A Qualitative Study. J Med Internet Res. 2016;18(9):e258. doi: [10.2196/jmir.5702](https://doi.org/10.2196/jmir.5702). PMID: [27663570](https://pubmed.ncbi.nlm.nih.gov/27663570/).

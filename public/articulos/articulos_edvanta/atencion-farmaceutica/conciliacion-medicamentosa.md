@@ -1,7 +1,7 @@
 ---
 title: "Conciliación medicamentosa paso a paso: ingreso, traslado y egreso"
 meta_title: "Conciliación medicamentosa: qué es y cómo se hace"
-meta_description: "Conciliación medicamentosa en cuatro pasos: lista verificada, comparación, discrepancias y egreso. Con norma colombiana, evidencia y un caso resuelto."
+meta_description: "Conciliación medicamentosa para químicos farmacéuticos: lista verificada, comparación, discrepancias y egreso, con norma colombiana y un caso."
 slug: "/articulos/conciliacion-medicamentosa"
 canonical: "https://edvanta.co/articulos/conciliacion-medicamentosa"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "11 minutos"
 image: "https://edvanta.co/images/articulos/conciliacion-medicamentosa.webp"
 image_alt: "Profesional comparando la lista domiciliaria de medicamentos con órdenes hospitalarias de ingreso y egreso"
 og_title: "Conciliación medicamentosa: qué es y cómo se hace"
-og_description: "Conciliación medicamentosa en cuatro pasos: lista verificada, comparación, discrepancias y egreso. Con norma colombiana, evidencia y un caso resuelto."
+og_description: "Conciliación medicamentosa para químicos farmacéuticos: lista verificada, comparación, discrepancias y egreso, con norma colombiana y un caso."
 og_image: "https://edvanta.co/images/articulos/conciliacion-medicamentosa.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -50,6 +50,8 @@ Los datos que cita la OMS dan una idea del tamaño del problema [1]:
 También se pierden tratamientos crónicos. En un estudio canadiense con 396.380 personas mayores, quienes estuvieron hospitalizados dejaron con más frecuencia estatinas, anticoagulantes, levotiroxina o inhaladores que quienes no lo estuvieron [4]. Los autores lo llaman suspensión *potencialmente no intencional*: la fórmula no se renovó en los 90 días siguientes al egreso.
 
 En Bogotá, un ensayo en tres hospitales universitarios comparó dos grupos. En uno, el médico de urgencias recibía la lista de medicamentos hecha por un farmacéutico. De las 811 discrepancias con potencial de daño que se detectaron, el 35 % ocurrió en ese grupo y el 65 % en el de atención habitual [5].
+
+> **Conciliar es una pieza de algo más grande.** El ebook [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento) abre con dos capítulos de conciliación y sigue con errores, interacciones, polifarmacia y adherencia. Está hecho para químicos farmacéuticos que trabajan con ingresos y egresos. Vale COP 100.000 y su índice es público, para que lo leas antes de comprar.
 
 ## ¿Qué dice la norma en Colombia?
 
@@ -215,7 +217,7 @@ Los farmacéuticos encuentran y resuelven discrepancias en la comunidad después
 
 ### ¿Hay un curso o capacitación sobre conciliación?
 
-El protocolo de la OMS pide entrenar al personal en dos cosas: la entrevista y el razonamiento para comparar listas [1]. Busca una capacitación con casos que tengan datos faltantes. El [curso de operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico) y el de [farmacología clínica](/curso-de-farmacologia-clinica) refuerzan la base.
+El protocolo de la OMS pide entrenar al personal en dos cosas: la entrevista y el razonamiento para comparar listas [1]. Busca una capacitación con casos que tengan datos faltantes. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin refuerza la base. Edvanta prepara además un curso en vivo de [operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico); por ahora solo registra interés.
 
 ## Lista de verificación del proceso
 
@@ -235,6 +237,8 @@ Las cifras de errores vienen de estudios de otros países y de distintas épocas
 
 - Revisa los [cursos y capacitaciones para químicos farmacéuticos y regentes](/cursos).
 - Lecturas que siguen: [qué es la atención farmacéutica](/articulos/que-es-atencion-farmaceutica), [diferencia entre PRM y RNM](/articulos/diferencia-prm-rnm) y [errores de medicación](/articulos/errores-medicacion-prevencion-sistemas).
+
+> **Si coordinas el proceso con enfermería y medicina.** Las discrepancias se resuelven hablando. El [curso de comunicación asertiva](/curso-de-comunicacion-asertiva) de Edvanta practica cómo expresar un desacuerdo con respeto y manejar un conflicto: 14 horas, COP 60.000 en los primeros 7 días, COP 86.000 después, con certificado de educación informal. Mira gratis la primera unidad antes de comprar.
 
 ## Aviso médico
 

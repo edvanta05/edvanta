@@ -116,6 +116,8 @@ Escribe en lugar de llamar, ve a eventos pequeños y prepara una pregunta. Tambi
 
 Entra a un espacio donde ya haya conversaciones profesionales, como la [comunidad de químicos farmacéuticos de Edvanta](/comunidad), y elige a una persona. Escríbele un mensaje con contexto esta semana y anota cuándo harás seguimiento.
 
+> **Si lo que te frena es hablar en público.** El [curso de oratoria](/curso-de-oratoria) de Edvanta practica comités, capacitaciones, visitas médicas y congresos, los lugares donde más se conoce gente del gremio. Son 16 horas y cuesta COP 60.000 en los primeros 7 días (COP 86.000 después). Incluye certificado de educación informal y una primera unidad gratis.
+
 ## Referencias
 
 1. Benetoli A, Chen TF, Schaefer M, Chaar BB, Aslani P. Professional Use of Social Media by Pharmacists: A Qualitative Study. J Med Internet Res. 2016;18(9):e258. doi: [10.2196/jmir.5702](https://doi.org/10.2196/jmir.5702). PMID: [27663570](https://pubmed.ncbi.nlm.nih.gov/27663570/).

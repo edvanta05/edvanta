@@ -1,7 +1,7 @@
 ---
 title: "Servicios profesionales farmacéuticos en farmacia comunitaria"
 meta_title: "Servicios de farmacia comunitaria en Colombia"
-meta_description: "Servicios de farmacia comunitaria en Colombia: qué permite la norma, inyectología, glucometría, atención farmacéutica, evidencia y un piloto de 90 días."
+meta_description: "Servicios de farmacia comunitaria para químicos farmacéuticos y regentes: norma en Colombia, inyectología, glucometría, evidencia y piloto de 90 días."
 slug: "/articulos/farmacia-comunitaria-servicios-profesionales"
 canonical: "https://edvanta.co/articulos/farmacia-comunitaria-servicios-profesionales"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "7 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico comunitario prestando servicios profesionales en la farmacia"
 og_title: "Servicios de farmacia comunitaria en Colombia"
-og_description: "Servicios de farmacia comunitaria en Colombia: qué permite la norma, inyectología, glucometría, atención farmacéutica, evidencia y un piloto de 90 días."
+og_description: "Servicios de farmacia comunitaria para químicos farmacéuticos y regentes: norma en Colombia, inyectología, glucometría, evidencia y piloto de 90 días."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -52,6 +52,8 @@ Los servicios profesionales de la farmacia comunitaria son los que van más all�
 | Toma de presión, perfil lipídico o vacunación | No aparecen entre los procedimientos permitidos al público | Consulte a su Secretaría de Salud antes de anunciarlos |
 
 La última fila sorprende, porque muchas guías extranjeras los recomiendan. **Lo que hace una farmacia en España no se copia sin leer la norma de aquí.**
+
+> **Un servicio nuevo también hay que saber ofrecerlo.** El [curso de marketing en droguerías y farmacias](/curso-de-marketing-en-droguerias-y-farmacias) de Edvanta trata surtido, precio, exhibición, servicios y domicilios sin perder la confianza del paciente. Son 6 horas y cuesta COP 60.000 en los primeros 7 días (COP 86.000 después), con certificado de educación informal. Revise gratis la primera unidad antes de comprar.
 
 ## ¿Cómo se monta inyectología?
 
@@ -171,7 +173,7 @@ No están entre los dos procedimientos que la Resolución 1403 permite ofrecer a
 
 ### ¿Qué curso o capacitación necesita el equipo?
 
-Quien dispensa tiene la obligación de capacitarse de forma continua [3]. El [curso de operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico) está pensado para auxiliares y regentes. El [curso de servicio al cliente](/curso-de-servicio-al-cliente) y el de [farmacoterapia de la hipertensión](/curso-de-farmacoterapia-de-la-hipertension-arterial) ayudan a montar el primer servicio. Estas capacitaciones no reemplazan la formación que exige la inyectología.
+Quien dispensa tiene la obligación de capacitarse de forma continua [3]. El [curso en vivo de operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico) está pensado para auxiliares y regentes; por ahora solo registra interés, sin fecha. El [curso de servicio al cliente](/curso-de-servicio-al-cliente) y el de [farmacoterapia de la hipertensión](/curso-de-farmacoterapia-de-la-hipertension-arterial) ayudan a montar el primer servicio. Estas capacitaciones no reemplazan la formación que exige la inyectología.
 
 ## Lista de verificación
 
@@ -192,6 +194,8 @@ Leímos la compilación de la Resolución 1403 que publica el INVIMA. Las secret
 - [Entrevista farmacéutica: técnicas de comunicación](/articulos/entrevista-farmaceutica-tecnicas-comunicacion)
 - [Adherencia terapéutica: intervenciones que funcionan](/articulos/adherencia-terapeutica-intervenciones-efectivas)
 - [Todos los cursos](/cursos)
+
+> **Para el piloto de 90 días.** Atención: [servicio al cliente y comunicación con el paciente](/curso-de-servicio-al-cliente), 14 horas, COP 60.000. Primer servicio clínico: [farmacoterapia de la hipertensión arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial), 20 horas, COP 100.000. Son precios de los primeros 7 días, con certificado de educación informal. Si prefiere leer, el ebook [Marketing en droguerías y farmacias](/ebooks/marketing-en-droguerias-y-farmacias-guia-profesional) cuesta COP 100.000. Escoja el servicio antes de comprar.
 
 ## Aviso médico
 

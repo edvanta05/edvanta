@@ -1,7 +1,7 @@
 ---
 title: "Farmacocinética clínica aplicada al ajuste de dosis"
 meta_title: "Farmacocinética clínica: guía para el ajuste de dosis"
-meta_description: "Farmacocinética clínica y ajuste de dosis: volumen, aclaramiento, vida media, función renal, niveles séricos y AUC de vancomicina con casos resueltos."
+meta_description: "Farmacocinética clínica para químicos farmacéuticos: aclaramiento, vida media, función renal, niveles y AUC de vancomicina, con casos y un curso."
 slug: "/articulos/farmacocinetica-clinica-ajuste-de-dosis"
 canonical: "https://edvanta.co/articulos/farmacocinetica-clinica-ajuste-de-dosis"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico calculando parámetros farmacocinéticos para ajuste de dosis"
 og_title: "Farmacocinética clínica: guía para el ajuste de dosis"
-og_description: "Farmacocinética clínica y ajuste de dosis: volumen, aclaramiento, vida media, función renal, niveles séricos y AUC de vancomicina con casos resueltos."
+og_description: "Farmacocinética clínica para químicos farmacéuticos: aclaramiento, vida media, función renal, niveles y AUC de vancomicina, con casos y un curso."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -72,6 +72,8 @@ La mayoría de los fármacos sigue una cinética de primer orden: se elimina una
 ### Biodisponibilidad: lo que de verdad llega
 
 La reducen el primer paso por intestino e hígado, la mala disolución, la cirugía bariátrica y la unión con otras sustancias, como las tetraciclinas con iones metálicos [14]. Antes de subir una dosis oral que «no funciona», pregunta con qué la toma.
+
+> **Si ajustas dosis en la ronda o en la central.** El [curso de farmacología renal](/curso-de-farmacologia-renal) de Edvanta trabaja los cambios farmacocinéticos de la enfermedad renal, los fármacos que dañan el riñón y casos clínicos. Son 20 horas; cuesta COP 100.000 si te decides en los primeros 7 días y COP 143.000 después. Incluye certificado de educación informal. La primera unidad es gratis: mírala antes de comprar.
 
 ## ¿Cuándo se alcanza el estado estable?
 
@@ -205,9 +207,11 @@ Busca una capacitación que use casos con niveles reales y te haga defender el a
 
 ## Para seguir aprendiendo
 
-- Continúa con el [curso de farmacología renal](/curso-de-farmacologia-renal) y el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edvanta, dos rutas de formación para químicos farmacéuticos.
+- Para repasar las bases está el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin.
 - Relaciona estos conceptos con las [interacciones medicamentosas](/articulos/interacciones-medicamentosas-deteccion-manejo) y con la [PK/PD de los antibióticos](/articulos/farmacocinetica-pkpd-antibioticos).
 - Cursos externos: [farmacología clínica de Edutin](https://edutin.com/sh-7429) y [farmacología cardiovascular de Edutin](https://edutin.com/sh-20799).
+
+> **Del cálculo al caso.** Practica con el [curso de farmacología renal](/curso-de-farmacologia-renal) (20 horas, COP 100.000 en los primeros 7 días, con certificado de educación informal). Si prefieres un libro de consulta, el ebook [Poblaciones especiales y antimicrobianos](/ebooks/poblaciones-especiales-y-antimicrobianos) cubre riñón, hígado, embarazo y pediatría por COP 100.000. Compara los dos índices antes de comprar.
 
 ## Aviso médico
 

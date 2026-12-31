@@ -1,7 +1,7 @@
 ---
 title: "Pharmacotherapy Workup: el método de Cipolle, Strand y Morley explicado"
 meta_title: "Pharmacotherapy Workup: método Cipolle, Strand y Morley"
-meta_description: "Pharmacotherapy Workup explicado paso a paso: las cuatro preguntas en orden, los siete problemas de farmacoterapia, el plan de cuidado y un caso docente."
+meta_description: "Pharmacotherapy Workup para químicos farmacéuticos: las cuatro preguntas en orden, los siete problemas, el plan de cuidado y un caso docente resuelto."
 slug: "/articulos/pharmacotherapy-workup-cipolle-strand-morley"
 canonical: "https://edvanta.co/articulos/pharmacotherapy-workup-cipolle-strand-morley"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "13 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico aplicando el método Pharmacotherapy Workup"
 og_title: "Pharmacotherapy Workup: método Cipolle, Strand y Morley"
-og_description: "Pharmacotherapy Workup explicado paso a paso: las cuatro preguntas en orden, los siete problemas de farmacoterapia, el plan de cuidado y un caso docente."
+og_description: "Pharmacotherapy Workup para químicos farmacéuticos: las cuatro preguntas en orden, los siete problemas, el plan de cuidado y un caso docente resuelto."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -51,6 +51,8 @@ En 1990, Strand y otros autores describieron ocho categorías de problemas relac
 | Pharmacotherapy Workup | El razonamiento clínico dentro de esa práctica |
 | Gestión integral de la medicación (CMM) | El servicio que se ofrece usando ese razonamiento |
 | Método Dáder | Otra metodología, con fases propias; la explicamos en [método Dáder](/articulos/metodo-dader-seguimiento-farmacoterapeutico) |
+
+> **El método, junto a los otros modelos.** En el ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica) tienes el Pharmacotherapy Workup al lado de Dáder, Minnesota y el plan de cuidados, para compararlos sin saltar de página en página. Está hecho para químicos farmacéuticos, cuesta COP 100.000 y muestra el índice completo antes de comprar.
 
 ## ¿Cuáles son los tres componentes de la práctica?
 
@@ -182,7 +184,7 @@ Con práctica supervisada. Una buena capacitación para químicos farmacéuticos
 
 ## Para seguir aprendiendo
 
-- Fortalece la base para decidir con el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edvanta, y consulta los demás [cursos y capacitaciones para farmacéuticos](/cursos).
+- Fortalece la base para decidir con el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin, y elige en el catálogo de Edvanta los [cursos de farmacoterapia para químicos farmacéuticos](/cursos) de la enfermedad que más atiendes.
 - Sigue con [gestión integral de la farmacoterapia](/articulos/gestion-integral-farmacoterapia-fundamentos), [plan de cuidados](/articulos/plan-cuidados-farmacoterapeutico-diseno-seguimiento) y [problemas farmacoterapéuticos](/articulos/problemas-farmacoterapeuticos-identificacion-clasificacion).
 - Curso externo: [Pharmacotherapy Workup, en Hotmart](https://go.hotmart.com/V107032692K?dp=1).
 

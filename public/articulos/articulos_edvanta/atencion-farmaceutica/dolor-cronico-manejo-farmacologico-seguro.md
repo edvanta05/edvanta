@@ -1,7 +1,7 @@
 ---
 title: "Manejo farmacológico seguro del dolor crónico"
 meta_title: "Dolor crónico: manejo farmacológico seguro"
-meta_description: "Dolor crónico: qué medicamento según el tipo de dolor, cálculo de equivalentes de morfina, combinaciones peligrosas y norma de control especial."
+meta_description: "Dolor crónico para químicos farmacéuticos: medicamento según el tipo de dolor, equivalentes de morfina, combinaciones peligrosas y control especial."
 slug: "/articulos/dolor-cronico-manejo-farmacologico-seguro"
 canonical: "https://edvanta.co/articulos/dolor-cronico-manejo-farmacologico-seguro"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "9 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico evaluando el manejo del dolor crónico con un paciente"
 og_title: "Dolor crónico: manejo farmacológico seguro"
-og_description: "Dolor crónico: qué medicamento según el tipo de dolor, cálculo de equivalentes de morfina, combinaciones peligrosas y norma de control especial."
+og_description: "Dolor crónico para químicos farmacéuticos: medicamento según el tipo de dolor, equivalentes de morfina, combinaciones peligrosas y control especial."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -54,6 +54,8 @@ La clasificación internacional separa el dolor crónico primario, en el que el 
 ### ¿Todavía sirve la escalera analgésica?
 
 La Organización Mundial de la Salud la propuso en 1986 para el **dolor por cáncer** [5]. Subir de escalón en una lumbalgia de años lleva casi siempre a un opioide, y ahí el beneficio es pequeño. En dolor crónico no oncológico se prefiere empezar por lo que no es opioide y por medidas sin medicamentos, como el ejercicio [6].
+
+> **Opioides, rotación y control especial, con casos.** El [curso de farmacología del sistema nervioso central](/curso-de-farmacologia-del-sistema-nervioso-central) de Edvanta tiene clases sobre la fisiopatología del dolor, la tolerancia y rotación de opioides y los medicamentos de control del Fondo Nacional de Estupefacientes. Dura 20 horas y está dirigido a químicos farmacéuticos. Precio: COP 100.000 en los primeros 7 días y COP 143.000 después, con certificado de educación informal. Vea gratis la primera unidad antes de comprar.
 
 ## ¿Qué medicamento tiene mejor balance según el dolor?
 
@@ -206,7 +208,7 @@ En la comparación de artrosis, los tópicos no aumentaron los efectos adversos 
 
 ### ¿Qué curso o capacitación sirve para el manejo del dolor?
 
-Empiece por las bases. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) cubre dosis, interacciones y poblaciones especiales, y el [curso de farmacología del sistema nervioso central](/curso-de-farmacologia-del-sistema-nervioso-central), los antidepresivos, anticonvulsivos y opioides. Son una formación útil para químicos farmacéuticos y regentes que atienden pacientes con dolor. Vea [todos los cursos y capacitaciones](/cursos).
+Empiece por las bases. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin cubre dosis, interacciones y poblaciones especiales, y el [curso de farmacología del sistema nervioso central](/curso-de-farmacologia-del-sistema-nervioso-central) de Edvanta, los antiepilépticos y los opioides. Son una formación útil para químicos farmacéuticos y regentes que atienden pacientes con dolor. Vea [todos los cursos y capacitaciones](/cursos).
 
 ## Lista de verificación
 
@@ -228,6 +230,8 @@ Trata dolor crónico en adultos, sobre todo no oncológico. No cubre cuidados pa
 - [Insuficiencia renal y ajuste de medicamentos](/articulos/insuficiencia-renal-ajuste-farmacos)
 - [Criterios de Beers en adultos mayores](/articulos/farmacos-geriatricos-criterios-beers)
 - [Interacciones medicamentosas: detección y manejo](/articulos/interacciones-medicamentosas-deteccion-manejo)
+
+> **Para seguir con el dolor.** El [curso de farmacología del sistema nervioso central](/curso-de-farmacologia-del-sistema-nervioso-central) incluye un caso de dolor oncológico con rotación de opioides: 20 horas, COP 100.000 en los primeros 7 días, certificado de educación informal. Para consultar molécula por molécula, el ebook [Medicamentos para el dolor y la inflamación](/ebooks/vademecum-dolor-e-inflamacion), COP 100.000, trae 13 monografías. Vea ambas fichas antes de comprar.
 
 ## Aviso médico
 

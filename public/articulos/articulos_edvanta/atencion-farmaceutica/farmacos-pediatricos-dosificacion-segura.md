@@ -1,7 +1,7 @@
 ---
 title: "Farmacoterapia pediátrica: principios de dosificación segura"
 meta_title: "Dosificación pediátrica segura: guía para farmacia"
-meta_description: "Dosificación pediátrica segura en seis pasos: peso, dosis por toma, dosis máxima, volumen y entrega. Con ejemplos numéricos y caso para farmacéuticos."
+meta_description: "Dosificación pediátrica segura para químicos farmacéuticos: peso, dosis por toma, dosis máxima, volumen y entrega, con ejemplos numéricos y un caso."
 slug: "/articulos/farmacos-pediatricos-dosificacion-segura"
 canonical: "https://edvanta.co/articulos/farmacos-pediatricos-dosificacion-segura"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "12 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico calculando la dosis de un medicamento para un paciente pediátrico"
 og_title: "Dosificación pediátrica segura: guía para farmacia"
-og_description: "Dosificación pediátrica segura en seis pasos: peso, dosis por toma, dosis máxima, volumen y entrega. Con ejemplos numéricos y caso para farmacéuticos."
+og_description: "Dosificación pediátrica segura para químicos farmacéuticos: peso, dosis por toma, dosis máxima, volumen y entrega, con ejemplos numéricos y un caso."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -53,6 +53,8 @@ Porque su cuerpo procesa los medicamentos de otra manera, y esa manera cambia en
 | Riñón | Filtración muy baja al nacer; alcanza la del adulto entre los 8 y los 12 meses | Intervalos más largos en las primeras semanas |
 
 **La idea que se lleva a la práctica:** en un recién nacido, dos semanas de diferencia pueden cambiar el intervalo. La edad después de la concepción predice mejor la eliminación que la edad desde el nacimiento, porque algunos nacen antes de tiempo [6]. Pregunta siempre las semanas de gestación.
+
+> **Pediatría, embarazo, riñón e hígado en un solo libro.** El ebook [Poblaciones especiales y antimicrobianos](/ebooks/poblaciones-especiales-y-antimicrobianos) está escrito para químicos farmacéuticos y dedica un capítulo a la dosificación en niños. Cuesta COP 100.000; el índice está a la vista antes de comprar.
 
 ## ¿Cómo verificar una dosis en seis pasos?
 
@@ -200,9 +202,10 @@ Cálculo de dosis con práctica supervisada, preparación de mezclas y comunicac
 
 ## Para seguir aprendiendo
 
-- En Edvanta: [curso de farmacología clínica](/curso-de-farmacologia-clinica) y [curso de central de mezclas](/curso-de-central-de-mezclas).
 - Lecturas relacionadas: [farmacocinética clínica y ajuste de dosis](/articulos/farmacocinetica-clinica-ajuste-de-dosis), [errores de medicación](/articulos/errores-medicacion-prevencion-sistemas) y [medicamentos en embarazo y lactancia](/articulos/farmacos-embarazo-lactancia-seguridad).
 - Cursos externos: [farmacología clínica de Edutin](https://edutin.com/sh-7429) y [prácticas clínicas de Edutin](https://edutin.com/sh-20798).
+
+> **Si preparas dosis pediátricas estériles.** El [curso de central de mezclas](/curso-de-central-de-mezclas) de Edvanta enseña áreas limpias, técnica aséptica, controles ambientales y trazabilidad. Vale COP 120.000 en los primeros 7 días y COP 171.000 después, con certificado de educación informal. La primera unidad es gratis; vela antes de comprar.
 
 ## Aviso médico
 

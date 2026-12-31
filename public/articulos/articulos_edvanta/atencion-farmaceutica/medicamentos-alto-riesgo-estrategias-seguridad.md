@@ -1,7 +1,7 @@
 ---
 title: "Medicamentos de alto riesgo: estrategias para reducir errores"
 meta_title: "Medicamentos de alto riesgo: lista y barreras"
-meta_description: "Medicamentos de alto riesgo: insulina, potasio, metotrexato, vincristina y anticoagulantes. Qué barreras funcionan y cómo verificar entre dos."
+meta_description: "Medicamentos de alto riesgo para químicos farmacéuticos: insulina, potasio, metotrexato, vincristina y anticoagulantes, barreras y doble verificación."
 slug: "/articulos/medicamentos-alto-riesgo-estrategias-seguridad"
 canonical: "https://edvanta.co/articulos/medicamentos-alto-riesgo-estrategias-seguridad"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "9 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico revisando medicamentos de alto riesgo con protocolos de doble verificación"
 og_title: "Medicamentos de alto riesgo: lista y barreras"
-og_description: "Medicamentos de alto riesgo: insulina, potasio, metotrexato, vincristina y anticoagulantes. Qué barreras funcionan y cómo verificar entre dos."
+og_description: "Medicamentos de alto riesgo para químicos farmacéuticos: insulina, potasio, metotrexato, vincristina y anticoagulantes, barreras y doble verificación."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -53,6 +53,8 @@ El Instituto para el Uso Seguro de los Medicamentos (ISMP) publica la lista de r
 7. Opioides.
 
 La lista completa incluye más, como sedantes, trombolíticos, agentes inotrópicos y nutrición parenteral [7]. Cada institución arma la suya con lo que realmente usa.
+
+> **Priorizar es más útil que poner etiquetas rojas en todo.** El [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) de Edvanta enseña a químicos farmacéuticos a evaluar un riesgo, escoger el control y revisar si funcionó. Tiene 20 horas y cuesta COP 120.000 en los primeros 7 días; pasado ese plazo, COP 171.000. Da certificado de educación informal. Entre gratis a la primera unidad antes de comprar.
 
 ## ¿Qué barreras funcionan mejor?
 
@@ -202,7 +204,7 @@ Empiece por uno: potasio. Es concreto, se comprueba caminando y nadie discute su
 
 ### ¿Qué curso o capacitación necesita el equipo?
 
-La formación es una barrera débil si va sola, y necesaria para que funcionen las demás. En Edvanta están el [curso de central de mezclas](/curso-de-central-de-mezclas), el [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) y el [curso de operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico). Son capacitaciones pensadas para químicos farmacéuticos, regentes y auxiliares.
+La formación es una barrera débil si va sola, y necesaria para que funcionen las demás. En Edvanta están el [curso de central de mezclas](/curso-de-central-de-mezclas), el [curso de gestión de riesgos en la calidad farmacéutica](/curso-de-gestion-de-riesgos-en-la-calidad-farmaceutica) y el [curso en vivo de operación segura del servicio farmacéutico](/curso-de-operacion-segura-del-servicio-farmaceutico), que aún no tiene fecha y solo recibe registro de interés. Son capacitaciones pensadas para químicos farmacéuticos, regentes y auxiliares.
 
 ## Lista de verificación
 
@@ -224,6 +226,8 @@ Las prácticas citadas vienen de Estados Unidos y España. No se encontró una l
 - [Conciliación medicamentosa](/articulos/conciliacion-medicamentosa)
 - [Cómo reportar una reacción adversa](/articulos/farmacovigilancia-reporte-ram-paso-a-paso)
 - [Todos los cursos](/cursos)
+
+> **Por grupo de medicamentos.** Anticoagulantes: [curso de anticoagulantes y antiagregantes](/curso-de-anticoagulantes-y-antiagregantes), 20 horas, COP 100.000. Citostáticos y potasio en la central: [central de mezclas](/curso-de-central-de-mezclas), COP 120.000. Son precios de los primeros 7 días y ambos dan certificado de educación informal. El ebook [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento), COP 100.000, reúne las estrategias generales. Identifique su punto débil antes de comprar.
 
 ## Aviso médico
 

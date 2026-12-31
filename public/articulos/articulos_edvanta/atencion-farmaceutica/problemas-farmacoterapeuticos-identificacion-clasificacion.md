@@ -1,7 +1,7 @@
 ---
 title: "Problemas farmacoterapéuticos: identificación, clasificación y resolución"
 meta_title: "Problemas farmacoterapéuticos: cómo clasificarlos"
-meta_description: "Problemas farmacoterapéuticos: cómo identificarlos con cuatro preguntas, clasificarlos (Cipolle, Dáder, PCNE), priorizarlos y resolverlos, con casos."
+meta_description: "Problemas farmacoterapéuticos para químicos farmacéuticos: cuatro preguntas para hallarlos, clasificación Cipolle, Dáder y PCNE, prioridad y casos."
 slug: "/articulos/problemas-farmacoterapeuticos-identificacion-clasificacion"
 canonical: "https://edvanta.co/articulos/problemas-farmacoterapeuticos-identificacion-clasificacion"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "9 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico analizando problemas farmacoterapéuticos"
 og_title: "Problemas farmacoterapéuticos: cómo clasificarlos"
-og_description: "Problemas farmacoterapéuticos: cómo identificarlos con cuatro preguntas, clasificarlos (Cipolle, Dáder, PCNE), priorizarlos y resolverlos, con casos."
+og_description: "Problemas farmacoterapéuticos para químicos farmacéuticos: cuatro preguntas para hallarlos, clasificación Cipolle, Dáder y PCNE, prioridad y casos."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -52,6 +52,8 @@ Varias siglas nombran cosas parecidas. En Colombia conviene conocer las cuatro.
 | RNM | Problema de salud, o cambio no deseado, atribuible al uso o desuso de medicamentos [2] | Presión arterial elevada |
 
 Fíjese en la diferencia. La definición colombiana de PRM se parece más a un resultado, y la española a una causa. Si su institución usa ambas, escriba en el procedimiento cuál rige. La explicación detallada está en [diferencia entre PRM y RNM](/articulos/diferencia-prm-rnm).
+
+> **Las clasificaciones, una al lado de la otra.** El ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica) dedica tres capítulos a PRM, RNM y problemas farmacoterapéuticos, y sigue con el plan de cuidados. Le sirve al químico farmacéutico que ya registra casos en su servicio. Cuesta COP 100.000; consulte el índice antes de comprar.
 
 ## ¿Qué tan frecuentes son?
 
@@ -215,7 +217,7 @@ Puede apoyar la atención farmacéutica, recoger información y remitir. El segu
 
 ### ¿Qué curso o capacitación ayuda a dominar esto?
 
-Practique con casos corregidos, no solo con teoría. El [curso de farmacología clínica de Edvanta](/curso-de-farmacologia-clinica) da la base para juzgar efectividad y seguridad. En el [catálogo de cursos](/cursos) hay capacitaciones por sistema para químicos farmacéuticos y regentes de farmacia que necesitan educación continua.
+Practique con casos corregidos, no solo con teoría. El [curso de farmacología clínica de Edutin](/curso-de-farmacologia-clinica) da la base para juzgar efectividad y seguridad. En el [catálogo de cursos de Edvanta](/cursos) hay capacitaciones por sistema para químicos farmacéuticos y regentes de farmacia que necesitan educación continua.
 
 ## Lista de verificación
 

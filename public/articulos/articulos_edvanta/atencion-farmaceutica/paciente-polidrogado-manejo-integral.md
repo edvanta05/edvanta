@@ -1,7 +1,7 @@
 ---
 title: "Paciente polimedicado: estrategias de manejo farmacoterapéutico integral"
 meta_title: "Paciente polimedicado: manejo integral paso a paso"
-meta_description: "Manejo del paciente polimedicado en cinco pasos: ordenar la lista, detectar cascadas de prescripción, priorizar qué retirar y simplificar horarios."
+meta_description: "Paciente polimedicado para químicos farmacéuticos: cinco pasos para ordenar la lista, detectar cascadas, priorizar qué retirar y simplificar horarios."
 slug: "/articulos/paciente-polidrogado-manejo-integral"
 canonical: "https://edvanta.co/articulos/paciente-polidrogado-manejo-integral"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico revisando la medicación de un paciente polimedicado para simplificar su tratamiento"
 og_title: "Paciente polimedicado: manejo integral paso a paso"
-og_description: "Manejo del paciente polimedicado en cinco pasos: ordenar la lista, detectar cascadas de prescripción, priorizar qué retirar y simplificar horarios."
+og_description: "Paciente polimedicado para químicos farmacéuticos: cinco pasos para ordenar la lista, detectar cascadas, priorizar qué retirar y simplificar horarios."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -55,6 +55,8 @@ El número sirve para decidir a quién revisar primero. En un análisis de estud
 | Dice «ya no sé para qué es esta» | Falta un motivo o una explicación |
 
 *Elaboración propia para organizar el trabajo. No es una escala validada.*
+
+> **El riñón decide media lista.** En el adulto mayor con muchos medicamentos conviene dominar la función renal. El [curso de farmacología renal](/curso-de-farmacologia-renal) de Edvanta estudia diuréticos, hiperpotasemia, la combinación de AINE con IECA o ARA-II y el ajuste de dosis. Son 20 horas para químicos farmacéuticos, COP 100.000 en los primeros 7 días y COP 143.000 después, con certificado de educación informal. Abre gratis la primera unidad antes de comprar.
 
 ## Paso 1. ¿Qué toma de verdad?
 
@@ -189,7 +191,7 @@ En la farmacia, no. Detecta, propone y hace seguimiento. El cambio lo ordena qui
 
 ### ¿Qué curso sirve para atender polimedicados?
 
-Conviene una capacitación en farmacología por sistemas y otra en función renal. Empieza por el [curso de farmacología clínica](/curso-de-farmacologia-clinica), sigue con [farmacología renal](/curso-de-farmacologia-renal) y suma [comunicación asertiva](/curso-de-comunicacion-asertiva) para hablar con el médico y la familia.
+Conviene una capacitación en farmacología por sistemas y otra en función renal. Empieza por el [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin, sigue con [farmacología renal](/curso-de-farmacologia-renal) y suma [comunicación asertiva](/curso-de-comunicacion-asertiva), los dos de Edvanta, para hablar con el médico y la familia.
 
 ## Lista de verificación de la revisión
 
@@ -210,6 +212,8 @@ Los estudios de polifarmacia usan definiciones distintas y la mayoría de los en
 
 - Lecturas: [conciliación en cada transición](/articulos/conciliacion-medicamentosa-guia-practica) y [ajuste de fármacos en insuficiencia renal](/articulos/insuficiencia-renal-ajuste-farmacos).
 - Cursos externos, en Edutin: [farmacología clínica](https://edutin.com/sh-7429), [prácticas clínicas](https://edutin.com/sh-20798) y [farmacología cardiovascular](https://edutin.com/sh-20799).
+
+> **Para la próxima revisión de medicación.** Estudia con el [curso de farmacología renal](/curso-de-farmacologia-renal): 20 horas, COP 100.000 en los primeros 7 días y certificado de educación informal. Consulta con el ebook [Seguridad del paciente y del medicamento](/ebooks/seguridad-del-paciente-y-del-medicamento), COP 100.000, que trae polifarmacia, interacciones y adherencia. Elige según cómo aprendes mejor antes de comprar.
 
 ## Aviso médico
 

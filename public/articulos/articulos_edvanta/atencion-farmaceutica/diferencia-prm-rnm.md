@@ -1,7 +1,7 @@
 ---
 title: "PRM y RNM: diferencias, clasificación y ejemplos clínicos"
 meta_title: "PRM y RNM: diferencia, tipos y ejemplos resueltos"
-meta_description: "El PRM es la causa y el RNM es la consecuencia. Aprende a diferenciarlos con casos, y por qué la norma colombiana y la guía Dáder usan la sigla distinto."
+meta_description: "PRM y RNM para químicos farmacéuticos: el primero es la causa y el segundo, la consecuencia. Casos resueltos y por qué la norma y Dáder difieren."
 slug: "/articulos/diferencia-prm-rnm"
 canonical: "https://edvanta.co/articulos/diferencia-prm-rnm"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "9 minutos"
 image: "https://edvanta.co/images/articulos/diferencia-prm-rnm.webp"
 image_alt: "Diagrama clínico que separa causas relacionadas con medicamentos de resultados negativos en salud"
 og_title: "PRM y RNM: diferencia, tipos y ejemplos resueltos"
-og_description: "El PRM es la causa y el RNM es la consecuencia. Aprende a diferenciarlos con casos, y por qué la norma colombiana y la guía Dáder usan la sigla distinto."
+og_description: "PRM y RNM para químicos farmacéuticos: el primero es la causa y el segundo, la consecuencia. Casos resueltos y por qué la norma y Dáder difieren."
 og_image: "https://edvanta.co/images/articulos/diferencia-prm-rnm.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -55,6 +55,8 @@ El RNM se mide con una variable clínica: un síntoma, un signo, un evento, un d
 | Cómo se detecta | Preguntando y revisando | Midiendo |
 | Ejemplo | Olvida la mitad de las dosis | Presión promedio de 160/100 |
 | Qué se hace | Corregirlo | Comprobar que mejoró |
+
+> **Para no volver a confundirlos.** El ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica) explica PRM, RNM y problemas farmacoterapéuticos en tres capítulos seguidos, y después los lleva al plan de cuidados. Es una guía para químicos farmacéuticos de COP 100.000. Comprueba en el índice que cubre lo que buscas antes de comprar.
 
 ## ¿Por qué los textos se contradicen?
 
@@ -189,7 +191,7 @@ Vienen del Segundo Consenso. Muchos formatos se quedaron con esa versión. Si he
 
 ### ¿Hay cursos para practicar esta clasificación?
 
-Se aprende con casos y corrección. Busca una capacitación que te haga escribir la nota completa, no solo marcar una casilla. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) ayuda con lo que más falla: reconocer qué efecto puede atribuirse a cada medicamento.
+Se aprende con casos y corrección. Busca una capacitación que te haga escribir la nota completa, no solo marcar una casilla. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin ayuda con lo que más falla: reconocer qué efecto puede atribuirse a cada medicamento.
 
 ## Lista de verificación antes de cerrar el registro
 
@@ -209,7 +211,7 @@ Las definiciones de Granada se tomaron de la guía Dáder de 2007, que recoge el
 - Compara todos los sistemas en [problemas farmacoterapéuticos: identificación y clasificación](/articulos/problemas-farmacoterapeuticos-identificacion-clasificacion).
 - Repasa el servicio completo en [qué es la atención farmacéutica](/articulos/que-es-atencion-farmaceutica) y en el [Método Dáder](/articulos/metodo-dader-seguimiento-farmacoterapeutico).
 - Si el paciente viene de un hospital, empieza por la [conciliación medicamentosa](/articulos/conciliacion-medicamentosa).
-- Conoce los [cursos y capacitaciones para farmacéuticos y regentes](/cursos).
+- Conoce los [cursos de farmacología y farmacoterapia para químicos farmacéuticos y regentes](/cursos) de Edvanta: ayudan a reconocer qué efecto viene de cada medicamento.
 
 ## Aviso médico
 

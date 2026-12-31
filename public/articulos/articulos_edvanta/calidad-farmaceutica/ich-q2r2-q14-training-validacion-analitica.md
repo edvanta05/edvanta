@@ -1,7 +1,7 @@
 ---
 title: "ICH Q2(R2)/Q14 Training: validación y desarrollo de métodos analíticos"
 meta_title: "Validación de métodos analíticos con ICH Q2(R2) y Q14"
-meta_description: "Qué cambia con ICH Q2(R2) y Q14, qué enseñan los siete módulos oficiales y qué se valida según el tipo de ensayo. Con tablas, caso y autoevaluación."
+meta_description: "Validación de métodos con ICH Q2(R2) y Q14 para químicos farmacéuticos: qué cambia, siete módulos oficiales, un caso y curso para hacer el protocolo."
 slug: "/articulos/ich-q2r2-q14-training-validacion-analitica"
 canonical: "https://edvanta.co/articulos/ich-q2r2-q14-training-validacion-analitica"
 category: "Calidad farmacéutica"
@@ -11,7 +11,7 @@ date_published: "2026-08-14"
 date_modified: "2026-12-31"
 reading_time: "6 minutos"
 og_title: "Validación de métodos analíticos con ICH Q2(R2) y Q14"
-og_description: "Qué cambia con ICH Q2(R2) y Q14, qué enseñan los siete módulos oficiales y qué se valida según el tipo de ensayo. Con tablas, caso y autoevaluación."
+og_description: "Validación de métodos con ICH Q2(R2) y Q14 para químicos farmacéuticos: qué cambia, siete módulos oficiales, un caso y curso para hacer el protocolo."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---

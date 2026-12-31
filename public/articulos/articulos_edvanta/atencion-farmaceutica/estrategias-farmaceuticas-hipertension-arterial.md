@@ -1,7 +1,7 @@
 ---
 title: "Estrategias farmacéuticas para mejorar el control de la hipertensión arterial"
 meta_title: "Control de la hipertensión: estrategias farmacéuticas"
-meta_description: "Estrategias farmacéuticas para controlar la hipertensión: programa de seguimiento, telemonitoreo, tableta única, indicadores y mensajes al médico."
+meta_description: "Control de la hipertensión para químicos farmacéuticos: seguimiento, telemonitoreo, tableta única, indicadores, mensajes al médico y curso de 20 horas."
 slug: "/articulos/estrategias-farmaceuticas-hipertension-arterial"
 canonical: "https://edvanta.co/articulos/estrategias-farmaceuticas-hipertension-arterial"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico midiendo la presión arterial y revisando medicación antihipertensiva"
 og_title: "Control de la hipertensión: estrategias farmacéuticas"
-og_description: "Estrategias farmacéuticas para controlar la hipertensión: programa de seguimiento, telemonitoreo, tableta única, indicadores y mensajes al médico."
+og_description: "Control de la hipertensión para químicos farmacéuticos: seguimiento, telemonitoreo, tableta única, indicadores, mensajes al médico y curso de 20 horas."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -50,6 +50,8 @@ Hay tres huecos distintos, y cada uno pide una estrategia diferente:
 3. **Se toma, pero nadie ajusta.** Es la inercia terapéutica: la cifra sigue alta y el esquema no cambia. En un servicio ambulatorio de Etiopía ocurrió en el 72 % de los pacientes sin control [6]. En una cohorte de Malasia con diabetes e hipertensión fue el 38,6 % [7].
 
 Un programa que solo «educa» atiende un hueco de tres.
+
+> **Para quien va a llevar el programa.** El [curso de farmacoterapia de la hipertensión arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial) de Edvanta cubre diagnóstico, riesgo, medicamentos, poblaciones especiales y adherencia, en 20 horas para químicos farmacéuticos. Se paga COP 100.000 dentro de los primeros 7 días y COP 143.000 después. Entrega certificado de educación informal. Recorra gratis la primera unidad antes de comprar.
 
 ## ¿Qué estrategias tienen mejor respaldo?
 
@@ -206,6 +208,8 @@ Casi todos los ensayos se hicieron fuera de Colombia y en sistemas donde el farm
 - [Adherencia terapéutica: intervenciones efectivas](/articulos/adherencia-terapeutica-intervenciones-efectivas)
 - [Insuficiencia renal y ajuste de fármacos](/articulos/insuficiencia-renal-ajuste-farmacos)
 - [Entrevista farmacéutica: claves de comunicación clínica](/articulos/entrevista-farmaceutica-claves-comunicacion-clinica)
+
+> **Lleve estas estrategias a sus propios casos.** Curso: [farmacoterapia de la hipertensión arterial](/curso-de-farmacoterapia-de-la-hipertension-arterial), 20 horas, COP 100.000 en los primeros 7 días, con certificado de educación informal. Libro: [Adherencia, seguimiento farmacoterapéutico y farmacovigilancia](/ebooks/farmacoterapia-de-la-hipertension-arterial-guia-profesional-vol-5), el volumen de la colección de hipertensión más cercano a este artículo, COP 100.000. Compare formatos antes de comprar.
 
 ## Aviso médico
 

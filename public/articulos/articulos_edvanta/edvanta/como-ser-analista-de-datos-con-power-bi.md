@@ -1,7 +1,7 @@
 ---
 title: "Cómo ser analista de datos con Power BI: ruta de aprendizaje y salidas laborales"
 meta_title: "Cómo ser analista de datos con Power BI: guía 2026"
-meta_description: "Cómo ser analista de datos con Power BI: qué aprender, plan de seis meses, ideas de portafolio y aplicaciones en farmacia y calidad."
+meta_description: "Cómo ser analista de datos con Power BI: qué aprender, plan de seis meses, portafolio y ejemplos para químicos farmacéuticos de calidad e industria."
 slug: "/articulos/como-ser-analista-de-datos-con-power-bi"
 canonical: "https://edvanta.co/articulos/como-ser-analista-de-datos-con-power-bi"
 category: "Profesiones"
@@ -11,7 +11,7 @@ date_published: "2026-07-17"
 date_modified: "2026-12-31"
 reading_time: "11 minutos"
 og_title: "Cómo ser analista de datos con Power BI: guía 2026"
-og_description: "Cómo ser analista de datos con Power BI: qué aprender, plan de seis meses, ideas de portafolio y aplicaciones en farmacia y calidad."
+og_description: "Cómo ser analista de datos con Power BI: qué aprender, plan de seis meses, portafolio y ejemplos para químicos farmacéuticos de calidad e industria."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
@@ -166,6 +166,8 @@ Sí. Su ventaja es entender el proceso y la norma detrás del indicador. Le falt
 ## Tu siguiente paso
 
 Elige un archivo que actualizas a mano cada mes y escribe la pregunta que debería responder. Ese será tu primer tablero.
+
+> **Lo que un tablero no te enseña.** Para saber qué indicador medir y con qué meta, el [curso de gestión de calidad farmacéutica](/curso-de-gestion-de-calidad-farmaceutica) de Edvanta dedica una clase a fórmula, frecuencia y responsable. Son 20 horas y cuesta COP 120.000 en los primeros 7 días (COP 171.000 después), con certificado de educación informal. No enseña Power BI. La primera unidad es gratis.
 
 ## Referencias
 

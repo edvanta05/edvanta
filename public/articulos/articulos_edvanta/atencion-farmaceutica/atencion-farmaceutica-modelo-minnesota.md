@@ -1,7 +1,7 @@
 ---
 title: "Modelo de Minnesota: atención farmacéutica centrada en el paciente"
 meta_title: "Modelo de Minnesota en atención farmacéutica"
-meta_description: "Modelo de Minnesota: filosofía, proceso y gestión, sus siete categorías, diferencias con Dáder y PCNE, y qué resultados se han publicado de verdad."
+meta_description: "Modelo de Minnesota para químicos farmacéuticos: filosofía, proceso y gestión, sus siete categorías y las diferencias con Dáder y PCNE."
 slug: "/articulos/atencion-farmaceutica-modelo-minnesota"
 canonical: "https://edvanta.co/articulos/atencion-farmaceutica-modelo-minnesota"
 category: "Atención Farmacéutica"
@@ -13,7 +13,7 @@ reading_time: "10 minutos"
 image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 image_alt: "Farmacéutico clínico revisando la farmacoterapia de un paciente según el Modelo de Minnesota"
 og_title: "Modelo de Minnesota en atención farmacéutica"
-og_description: "Modelo de Minnesota: filosofía, proceso y gestión, sus siete categorías, diferencias con Dáder y PCNE, y qué resultados se han publicado de verdad."
+og_description: "Modelo de Minnesota para químicos farmacéuticos: filosofía, proceso y gestión, sus siete categorías y las diferencias con Dáder y PCNE."
 og_image: "https://edvanta.co/images/articulos/que-es-atencion-farmaceutica.webp"
 twitter_card: "summary_large_image"
 robots: "index, follow"
@@ -42,6 +42,8 @@ El modelo de Minnesota es una forma de ejercer la farmacia en la que el farmacé
 En 1990 se publicaron dos artículos que marcaron el rumbo. En uno, Hepler y Strand propusieron la atención farmacéutica como filosofía de ejercicio, centrada en el paciente [5]. En el otro, Strand y sus colegas organizaron los problemas relacionados con medicamentos en ocho categorías. Querían hacer visible el papel del farmacéutico y darle un vocabulario que entendieran los demás profesionales [2].
 
 El grupo pasó luego de la teoría a la práctica. Formó a más de 300 profesionales, no con clases solamente, sino atendiendo pacientes. Para 2004, ellos habían atendido a más de 25.000 personas [6].
+
+> **Compara los modelos con calma.** Minnesota, Pharmacotherapy Workup, Dáder y la gestión integral de la farmacoterapia tienen cada uno su capítulo en el ebook [Fundamentos de la atención farmacéutica](/ebooks/fundamentos-de-la-atencion-farmaceutica). Le sirve al químico farmacéutico que debe escoger un modelo para su servicio. Precio: COP 100.000. Lee la lista de capítulos antes de comprar.
 
 ## ¿Qué piezas lo componen?
 
@@ -181,7 +183,7 @@ En las normas colombianas que revisamos no hay una certificación con ese nombre
 
 ### ¿Qué curso o capacitación ayuda a aplicarlo?
 
-El propio grupo formó a sus profesionales con pacientes, no solo con teoría [6]. Por eso conviene combinar una capacitación en farmacoterapia con práctica supervisada. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) cubre la base, y el de [comunicación asertiva](/curso-de-comunicacion-asertiva) ayuda con la entrevista.
+El propio grupo formó a sus profesionales con pacientes, no solo con teoría [6]. Por eso conviene combinar una capacitación en farmacoterapia con práctica supervisada. El [curso de farmacología clínica](/curso-de-farmacologia-clinica) de Edutin cubre la base, y el de [comunicación asertiva](/curso-de-comunicacion-asertiva) de Edvanta ayuda con la entrevista.
 
 ## Lista de verificación para una consulta con este modelo
 
@@ -203,7 +205,7 @@ El libro de Cipolle, Strand y Morley no es de acceso libre. Aquí se cita el mod
 
 ## Para seguir aprendiendo
 
-- Cursos de Edvanta: revisa las [capacitaciones para químicos farmacéuticos y regentes](/cursos).
+- Cursos de Edvanta: empieza por la enfermedad que más atiendes, por ejemplo [farmacoterapia de la diabetes](/curso-de-farmacoterapia-de-la-diabetes), 20 horas con seguimiento farmacoterapéutico, o revisa las demás [capacitaciones para químicos farmacéuticos y regentes](/cursos).
 - Lecturas: [qué es la atención farmacéutica](/articulos/que-es-atencion-farmaceutica) y [clasificación de PRM y RNM con ejemplos](/articulos/clasificacion-prm-rnm-ejemplos-clinicos).
 - Cursos externos, en Edutin: [Farmacología clínica](https://edutin.com/sh-7429), [Prácticas clínicas](https://edutin.com/sh-20798) y [Gestión de calidad](https://edutin.com/sh-9060).
 

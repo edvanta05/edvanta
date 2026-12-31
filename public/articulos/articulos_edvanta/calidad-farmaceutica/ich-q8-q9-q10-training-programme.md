@@ -1,7 +1,7 @@
 ---
 title: "ICH Q8/Q9/Q10 Training Programme: desarrollo farmacéutico, gestión de riesgos y sistemas de calidad"
 meta_title: "ICH Q8, Q9 y Q10: guía para químicos farmacéuticos"
-meta_description: "Qué dicen ICH Q8, Q9(R1) y Q10, cómo se conectan y qué material oficial usar para estudiarlas. Con tablas, caso de planta, autoevaluación y FAQ."
+meta_description: "ICH Q8, Q9(R1) y Q10 para químicos farmacéuticos: qué dicen, cómo se conectan, material oficial, un caso de planta y cursos para aplicarlas."
 slug: "/articulos/ich-q8-q9-q10-training-programme"
 canonical: "https://edvanta.co/articulos/ich-q8-q9-q10-training-programme"
 category: "Calidad farmacéutica"
@@ -11,7 +11,7 @@ date_published: "2026-08-14"
 date_modified: "2026-12-31"
 reading_time: "7 minutos"
 og_title: "ICH Q8, Q9 y Q10: guía para químicos farmacéuticos"
-og_description: "Qué dicen ICH Q8, Q9(R1) y Q10, cómo se conectan y qué material oficial usar para estudiarlas. Con tablas, caso de planta, autoevaluación y FAQ."
+og_description: "ICH Q8, Q9(R1) y Q10 para químicos farmacéuticos: qué dicen, cómo se conectan, material oficial, un caso de planta y cursos para aplicarlas."
 twitter_card: "summary_large_image"
 robots: "index, follow"
 ---
