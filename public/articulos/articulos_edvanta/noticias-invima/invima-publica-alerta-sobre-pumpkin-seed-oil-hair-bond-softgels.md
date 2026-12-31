@@ -1,59 +1,64 @@
-**El INVIMA emitió el 21 de octubre de 2026 la alerta sanitaria 358-2026 sobre Pumpkin Seed Oil-Hair Bond Softgels.** Se vende como suplemento para la caída del cabello, pero no tiene registro sanitario. Además, promete «equilibrar la DHT» (dihidrotestosterona), algo que para el INVIMA es una acción terapéutica que requiere supervisión médica y que ningún suplemento puede anunciar.
+**Pumpkin Seed Oil-Hair Bond Softgels se vende para la caída del cabello sin registro sanitario, y el INVIMA pide no comprarlo ni tomarlo.** Es la alerta 358-2026, del 21 de octubre de 2026 [1]. Son cápsulas de aceite de semilla de calabaza que prometen «equilibrar la DHT».
 
-## Cómo se está vendiendo
+Para el químico farmacéutico el caso enseña una diferencia: que un ingrediente tenga estudios no vuelve legal al producto que lo contiene. Esa evaluación es parte del [curso de Registro Sanitario de Suplementos Dietarios](/curso-de-registro-sanitario-de-suplementos-dietarios).
 
-- **Presentación:** cápsulas blandas, con la etiqueta en inglés y presentadas como suplemento dietario.
-- **Lo que dice la etiqueta:** «Fórmula para equilibrar la DHT».
-- **Lo que dice la publicidad:** que ayuda con la caída del cabello, con el crecimiento y a equilibrar la DHT.
-- **Canales:** el perfil de Instagram @hairbond.col y una página web de la marca, según la alerta.
+## Qué encontró el INVIMA
 
-## Por qué es irregular
+- **Etiqueta:** está en inglés, se presenta como suplemento dietario y dice «fórmula para equilibrar la DHT» [1].
+- **Venta:** por Instagram, en el perfil @hairbond.col, y por una página web de la marca [1].
+- **Motivo:** influir en la DHT (dihidrotestosterona) es una acción terapéutica que requiere supervisión médica. Un suplemento no puede anunciarla [1].
+- **Clasificación:** fraudulento. Nadie evaluó su calidad, seguridad ni eficacia, y no se conoce su contenido real [1].
 
-- No cumple la normatividad de suplementos dietarios y no tiene registro sanitario. El INVIMA lo considera fraudulento según el artículo 2 del Decreto 3249 de 2006.
-- **No ha sido evaluado** en calidad, seguridad ni eficacia.
-- **Usa propiedades no autorizadas.** Un suplemento puede complementar la alimentación, pero no puede anunciar efectos sobre hormonas ni tratar la alopecia.
+## ¿El aceite de semilla de calabaza sirve para el cabello?
 
-## Por qué importa la caída del cabello
+Hay indicios, pero son limitados. En un ensayo con 76 hombres con alopecia androgenética, 400 mg al día durante 24 semanas aumentaron el conteo de cabello un 40 %, frente a un 10 % con placebo [2]. Una revisión de 19 ensayos encontró mejor densidad que con placebo y pidió estudios grandes y de mejor calidad [3].
 
-La caída del cabello tiene muchas causas. Algunas, como los problemas de tiroides, la anemia o los cambios hormonales, necesitan diagnóstico.
+Tres razones para no trasladar ese resultado a este frasco:
 
-Un producto que promete resolverla sin evaluación médica puede retrasar la consulta. Y como no se conoce su contenido real, tampoco se sabe qué le está pasando a quien lo toma.
+1. Se estudió otra preparación, en hombres con un tipo concreto de alopecia.
+2. En Hair Bond no se sabe qué contiene ni en qué cantidad.
+3. En ratas, este aceite mostró un efecto antiandrogénico [2]. Por prudencia, no debe tomarse en el embarazo.
 
-## Qué hacer
+## Caída del cabello: cuándo remitir
 
-**Si lo compró o lo está tomando**
+La causa define el tratamiento. Los problemas de tiroides, la falta de hierro, el posparto, algunos medicamentos y la herencia producen caída distinta. Remita al médico si:
 
-1. Suspenda su uso.
-2. Si tuvo algún efecto adverso, repórtelo de inmediato.
-3. Informe al INVIMA o a la secretaría de salud dónde lo compró o vio que lo vendían.
-4. Si la caída del cabello le preocupa, consulte a un médico.
+- la caída es súbita o en parches;
+- hay dolor, costras o cicatriz en el cuero cabelludo;
+- hay cansancio, cambios de peso o menstruaciones irregulares;
+- empezó después de un medicamento nuevo.
 
-**Profesionales de la salud e IPS**
+Para el paciente, esta guía ordena [las preguntas que aclaran la causa](/articulos/caida-del-cabello-y-tiroides).
 
-- Explique los riesgos a los pacientes que lo usen.
-- Notifique al INVIMA la adquisición, con la dirección y el medio de compra.
+## Qué hacer con la alerta
 
-**Establecimientos y vendedores en línea**
+- **Quien lo toma:** suspenderlo y reportar cualquier reacción en el [formulario VigiFlow](https://vigiflow-eforms.who-umc.org/co/medicamentos) o en invimafv@invima.gov.co [1].
+- **Droguerías, peluquerías y tiendas en línea:** no venderlo. Pueden recibir medidas sanitarias [1].
+- **Profesionales e IPS:** informar al INVIMA la dirección y el medio de compra que cuente el paciente [1].
 
-- No lo distribuya ni lo comercialice: puede ser objeto de medidas sanitarias de seguridad.
+## Preguntas frecuentes
 
-**Secretarías de salud**
+### ¿Todos los productos con semilla de calabaza están prohibidos?
 
-- Hagan inspección, vigilancia y control en los establecimientos de su competencia.
-- Gestionen su destrucción, informen hallazgos en establecimientos o en la web y difundan la alerta.
+No. La alerta es sobre este producto. Cualquier otro debe tener su propio registro sanitario. Compruébelo con la [guía de consulta del INVIMA](/articulos/como-consultar-registro-sanitario-invima).
 
-## Cómo verificar y reportar
+### ¿Un suplemento puede decir que detiene la caída del cabello?
 
-- **Registro sanitario:** [consulta de registros del INVIMA](https://www.invima.gov.co/consulta-registros-sanitarios), en el grupo «suplemento dietario».
-- **Efectos adversos:** [formulario VigiFlow](https://vigiflow-eforms.who-umc.org/co/medicamentos) o invimafv@invima.gov.co.
+No puede presentarse como tratamiento de una enfermedad [4], y la alopecia lo es.
 
-## Fuentes primarias
+### ¿Lo puedo comprar si la página es extranjera?
 
-- **Alerta sanitaria No. 358-2026: Pumpkin Seed Oil-Hair Bond Softgels.** INVIMA. 21 de octubre de 2026. https://www.invima.gov.co/alertas-sanitarias/pumpkin-seed-oil-hair-bond-softgels (consultado el 9 de noviembre de 2026).
+No tiene registro en Colombia, así que nadie responde aquí por su calidad ni por una reacción.
 
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
+### ¿Qué curso trata la publicidad y el rotulado de suplementos?
 
-## Contenido relacionado
+El [curso de Registro Sanitario de Suplementos Dietarios](/curso-de-registro-sanitario-de-suplementos-dietarios) dedica una unidad a esos temas. Son 20 horas virtuales. Vale COP 100.000 en los primeros 7 días y COP 143.000 después. Entrega un certificado de educación informal.
 
-- [Noticias farmacéuticas y alertas del INVIMA](/noticias)
-- [Caída del cabello y tiroides: qué preguntas ayudan a aclarar la causa](/articulos/caida-del-cabello-y-tiroides)
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza la indicación médica.*
+
+## Referencias
+
+1. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria No. 358-2026: Pumpkin Seed Oil-Hair Bond Softgels [Internet]. Bogotá: INVIMA; 21 oct 2026 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/pumpkin-seed-oil-hair-bond-softgels)
+2. Cho YH, Lee SY, Jeong DW, Choi EJ, Kim YJ, Lee JG, et al. Effect of pumpkin seed oil on hair growth in men with androgenetic alopecia: a randomized, double-blind, placebo-controlled trial. Evid Based Complement Alternat Med. 2014;2014:549721. doi: [10.1155/2014/549721](https://doi.org/10.1155/2014/549721). PMID: [24864154](https://pubmed.ncbi.nlm.nih.gov/24864154/).
+3. Zhou L, Zhu W, Chen Y. Effects of dietary supplements on androgenetic alopecia: a systematic review and network meta-analysis. Front Nutr. 2025;12:1719711. doi: [10.3389/fnut.2025.1719711](https://doi.org/10.3389/fnut.2025.1719711). PMID: [41561175](https://pubmed.ncbi.nlm.nih.gov/41561175/).
+4. Colombia. Ministerio de la Protección Social. Decreto 3249 de 2006, por el cual se reglamenta la fabricación, comercialización, envase, rotulado o etiquetado, régimen de registro sanitario, de control de calidad, de vigilancia sanitaria y control sanitario de los suplementos dietarios; modificado por los Decretos 3863 de 2008 y 272 de 2009 [Internet]. Bogotá: normograma del INVIMA [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm)

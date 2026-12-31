@@ -1,61 +1,63 @@
-**El INVIMA publicó el 5 de octubre de 2026 la alerta sanitaria 265-2026 sobre Shape 1TM Tablet, que se vende como suplemento dietario sin registro sanitario y con una lista de promesas que ningún suplemento puede hacer.** Bajar de peso, controlar el apetito, reducir la glucosa y el colesterol LDL, prevenir la diabetes e intervenir en el sueño, el estrés, la memoria y el sistema hormonal. El INVIMA no autorizó ninguna de esas propiedades.
+**Shape 1TM Tablet no tiene registro sanitario en Colombia y no debe venderse ni tomarse.** El INVIMA lo advirtió en la alerta 265-2026, publicada el 5 de octubre de 2026. Se ofrece como suplemento dietario y promete bajar de peso, controlar el apetito, reducir la glucosa y prevenir la diabetes [1].
 
-## Lo que dice la alerta
+Si trabaja en una droguería, esta alerta sirve para dos cosas: retirar el producto y reconocer el siguiente que se le parezca. El [curso de Registro Sanitario de Suplementos Dietarios](/curso-de-registro-sanitario-de-suplementos-dietarios) forma al químico farmacéutico en rotulado, publicidad y productos fraudulentos.
 
-- **Estado:** no está registrado en la base de datos del INVIMA como suplemento, medicamento, fitoterapéutico ni homeopático, en ninguna modalidad.
-- **Clasificación:** producto fraudulento, conforme al artículo 2 del Decreto 3249 de 2006.
-- **Origen:** una denuncia. El documento de la alerta está fechado el 26 de agosto de 2026, y la publicación en el sitio del INVIMA es del 5 de octubre.
+## Qué dice la alerta
 
-## Cómo leer una etiqueta que promete demasiado
+- **Estado:** no está registrado como suplemento, medicamento, fitoterapéutico ni homeopático [1].
+- **Clasificación:** fraudulento, según el artículo 2 del Decreto 3249 de 2006 [1].
+- **Promesas de la etiqueta:** peso, apetito, glucosa, colesterol LDL, diabetes, sueño, estrés, memoria y hormonas. El INVIMA no aprobó ninguna [1].
+- **Fechas:** el documento es del 26 de agosto de 2026. La publicación en la web es del 5 de octubre.
 
-Cuantas más enfermedades dice resolver un producto, más desconfianza merece.
+La alerta **no** informa un análisis de laboratorio. No se sabe qué contiene, y tampoco se puede afirmar que tenga un fármaco oculto.
 
-Bajar de peso, controlar la glucosa y prevenir la diabetes son objetivos que requieren diagnóstico, seguimiento y, a veces, medicamentos con evidencia. Un suplemento sin registro que los promete todos a la vez reúne dos riesgos:
+## Por qué la duda es razonable
 
-- no se sabe qué contiene;
-- puede hacer que alguien abandone un tratamiento que sí funciona.
+Los productos para adelgazar son de los que más esconden medicamentos. Entre 2007 y 2016 la FDA identificó 776 suplementos adulterados en Estados Unidos: 317 eran para bajar de peso, y en 269 de esos había sibutramina [2].
 
-El INVIMA recuerda que estos productos suelen venderse por internet, redes sociales y cadenas de WhatsApp.
+No es un caso aislado. La FDA encontró [fenolftaleína en Demograss Premier](/articulos/fda-advierte-sobre-ingrediente-oculto-en-demograss-premier), otro producto para adelgazar.
 
-## Qué hacer
+## Tres señales que se ven sin laboratorio
 
-**Si lo compró o lo está tomando**
+1. **Promete tratar enfermedades.** La publicidad de un suplemento no puede decir que previene, trata o cura una enfermedad [3].
+2. **Sirve para todo.** Peso, memoria, sueño y hormonas en la misma tableta no tienen un mecanismo común creíble.
+3. **No aparece en la consulta del INVIMA.** Búsquelo por nombre y en el grupo «suplemento dietario». Aquí está la [guía para consultar un registro](/articulos/como-consultar-registro-sanitario-invima).
 
-1. Suspenda su uso de inmediato.
-2. Si tuvo algún efecto adverso, repórtelo.
-3. Informe al INVIMA o a la secretaría de salud dónde lo compró.
-4. Si busca bajar de peso o tiene glucosa o colesterol altos, consulte a un profesional de la salud.
+## Qué hacer según su caso
 
-**IPS y profesionales de la salud**
+| Si usted es… | Haga esto |
+| --- | --- |
+| Paciente que lo toma | Suspéndalo. No suspenda los medicamentos que le formuló el médico. Reporte cualquier reacción |
+| Droguería o vendedor | No lo distribuya ni lo exhiba: se expone a medidas sanitarias [1] |
+| Profesional o IPS | Pregunte por suplementos comprados en redes. Notifique al INVIMA dirección y medio de compra [1] |
+| Farmacovigilancia | Haga búsqueda activa de reacciones asociadas [1] |
 
-- Si un paciente lo consume, indique la suspensión y explique los posibles riesgos.
-- Notifique al INVIMA la adquisición, con la dirección y el medio de compra.
+**Vaya a urgencias** si hay palpitaciones, dolor en el pecho, desmayo, confusión o sudor frío después de tomarlo.
 
-**Titulares, distribuidores y comercializadores**
+Los efectos adversos se reportan en el [formulario VigiFlow](https://vigiflow-eforms.who-umc.org/co/medicamentos) o en invimafv@invima.gov.co [1].
 
-- No distribuya ni comercialice el producto: puede ser objeto de medidas sanitarias de seguridad.
+## Preguntas frecuentes
 
-**Secretarías de salud**
+### ¿Shape 1TM Tablet tiene registro INVIMA?
 
-- Hagan inspección, vigilancia y control en los establecimientos de su competencia.
-- Gestionen su destrucción, informen al INVIMA lo que encuentren en establecimientos o en la web y difundan la alerta.
+No. El INVIMA lo buscó en su base de datos y no está en ninguna modalidad [1].
 
-**Red Nacional de Farmacovigilancia**
+### Lo tomé y bajé de peso. ¿Puedo seguir?
 
-- Hagan búsqueda activa de reacciones adversas asociadas al producto y notifíquenlas al INVIMA.
+No. Que tenga efecto no demuestra que sea seguro: puede deberse a una sustancia no declarada. Hable con un médico.
 
-## Cómo verificar y reportar
+### ¿Hay suplementos aprobados para prevenir la diabetes?
 
-- **Registro sanitario:** [consulta de registros del INVIMA](https://www.invima.gov.co/consulta-registros-sanitarios).
-- **Efectos adversos:** [formulario VigiFlow](https://vigiflow-eforms.who-umc.org/co/medicamentos) o invimafv@invima.gov.co.
+No. Ningún suplemento puede anunciarse así en Colombia [3]. El peso y la glucosa altos se evalúan en consulta. Vea los [riesgos de las pastillas para adelgazar](/articulos/pastillas-para-adelgazar-riesgos).
 
-## Fuentes primarias
+### ¿Dónde se aprende a evaluar un suplemento dietario?
 
-- **Alerta sanitaria No. 265-2026: Shape 1TM Tablet.** INVIMA. Publicada el 5 de octubre de 2026. https://www.invima.gov.co/alertas-sanitarias/alerta-sanitaria-sobre-shape-1tm-tablet (consultado el 9 de noviembre de 2026).
+El [curso de Registro Sanitario de Suplementos Dietarios](/curso-de-registro-sanitario-de-suplementos-dietarios) para químicos farmacéuticos dura 20 horas virtuales. Vale COP 100.000 en los primeros 7 días y COP 143.000 después. Entrega un certificado de educación informal.
 
-*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra la fuente oficial. Es información educativa: no reemplaza la indicación de tu médico.*
+*Nota editorial: redactado por el equipo de Edvanta con apoyo de herramientas de inteligencia artificial y verificado contra las fuentes citadas. Es información educativa: no reemplaza la indicación médica.*
 
-## Contenido relacionado
+## Referencias
 
-- [Noticias farmacéuticas y alertas del INVIMA](/noticias)
-- [Pastillas para adelgazar: riesgos](/articulos/pastillas-para-adelgazar-riesgos)
+1. Instituto Nacional de Vigilancia de Medicamentos y Alimentos (INVIMA). Alerta sanitaria No. 265-2026: Shape 1TM Tablet [Internet]. Bogotá: INVIMA; 26 ago 2026 [citado 31 dic 2026]. Disponible en: [invima.gov.co](https://www.invima.gov.co/alertas-sanitarias/12809/pdf)
+2. Tucker J, Fischer T, Upjohn L, Mazzera D, Kumar M. Unapproved Pharmaceutical Ingredients Included in Dietary Supplements Associated With US Food and Drug Administration Warnings. JAMA Netw Open. 2018;1(6):e183337. doi: [10.1001/jamanetworkopen.2018.3337](https://doi.org/10.1001/jamanetworkopen.2018.3337). PMID: [30646238](https://pubmed.ncbi.nlm.nih.gov/30646238/).
+3. Colombia. Ministerio de la Protección Social. Decreto 3249 de 2006, por el cual se reglamenta la fabricación, comercialización, envase, rotulado o etiquetado, régimen de registro sanitario, de control de calidad, de vigilancia sanitaria y control sanitario de los suplementos dietarios; modificado por los Decretos 3863 de 2008 y 272 de 2009 [Internet]. Bogotá: normograma del INVIMA [citado 31 dic 2026]. Disponible en: [normograma.invima.gov.co](https://normograma.invima.gov.co/compilacion/docs/decreto_3249_2006.htm)
